@@ -1,0 +1,81 @@
+# Botol Adalah Pangkal Sengketa
+
+## Prolog dari Sudut Pandang Seorang Pensiunan yang Terlalu Banyak Waktu Luang
+
+Nama saya Jumanto. Usia saya, kalau boleh jujur, sudah masuk kategori 'lebih sering ditanya kabar cucu daripada rencana akhir pekan'. Saya adalah penghuni setia Blok C Nomor 12, Kompleks Griya Seribu Janji Palsu, sebuah nama yang, terus terang, semakin terasa ironis seiring berjalannya waktu dan retaknya tembok pembatas antar kavling. Tugas utama saya sehari-hari, selain memastikan tekanan darah tetap dalam batas wajar meskipun tayangan berita selalu berusaha sebaliknya, adalah mengamati. Ya, mengamati hiruk-pikuk tetangga, sebuah pekerjaan yang tidak terdaftar di Kementerian Tenaga Kerja namun menyita lebih banyak energi daripada lari maraton di usia dua puluhan (sesuatu yang tidak pernah saya lakukan, tapi saya bayangkan melelahkan).
+
+Dan percayalah, dari pos pengamatan saya di teras depan, ditemani secangkir kopi yang kadar gulanya selalu saya perdebatkan dengan istri, saya telah menyaksikan banyak drama. Mulai dari perseteruan sengit soal batas jemuran yang merembet ke silsilah keluarga tujuh turunan, hingga kepanikan massal gara-gara seekor kucing oranye diduga membawa pesan dari konstelasi Pleiades (itu ulah Mas Bejo yang iseng menyinari kucing pakai laser pointer, tapi jangan bilang siapa-siapa). Namun, semua itu tak ada apa-apanya dibandingkan dengan peristiwa yang kemudian dikenal—setidaknya dalam catatan mental saya—sebagai "Perang Dingin Beling Antar Gang". Pemicunya? Sesuatu yang begitu banal, begitu sehari-hari, namun di tangan manusia-manusia ambisius Kompleks Griya Seribu Janji Palsu, berubah menjadi epik absurditas: botol kaca.
+
+Semua dimulai dari sebuah surat edaran. Bukan sembarang surat, tapi surat dari Kelurahan Astakona Maju Jaya Sentosa (nama yang jelas dipilih oleh panitia yang dibayar per huruf), mengumumkan "Lomba Kebersihan dan Kreativitas Antar RT Se-Kelurahan" dengan hadiah utama sebuah piala bergilir yang, menurut desas-desus Ibu Ruminah si biang gosip Blok B, terbuat dari bekas kaleng biskuit yang disemprot cat emas murahan. Namun, bukan piala itu yang memicu api persaingan. Melainkan salah satu kategori lombanya: "Pemanfaatan Limbah Botol Kaca Menjadi Karya Seni Bernilai Estetika Tinggi dan Mungkin Berguna". Kalimat yang panjang dan agak memaksa itu, entah bagaimana, menyulut sumbu pendek dua tokoh paling berpengaruh di lingkungan kami: Pak Daryono Spektakuler, Ketua RT 07, dan Bu Titi Perpepsi, Ketua RT 08.
+
+## Dua Titan Lokal dan Ambisi Beling Mereka
+
+Pak Daryono Spektakuler bukanlah nama lahirnya, tentu saja. Nama aslinya, saya dengar, hanya Daryono. Tambahan 'Spektakuler' itu ia sematkan sendiri setelah berhasil membangun gapura RT 07 dari bambu bekas dan sisa spanduk caleg gagal, yang memang, harus diakui, terlihat… ada. Pak Daryono adalah tipe pria yang menganggap rapat RT sebagai forum debat PBB, lengkap dengan interupsi, poin klarifikasi, dan ancaman terselubung untuk membentuk fraksi sendiri. Ia memimpin RT 07, wilayah yang mencakup Blok A dan B, dengan tangan besi dan obsesi aneh pada simetri. Semua pot bunga di wilayahnya harus berjajar lurus sempurna, bahkan jika itu berarti memindahkan pot milik warga tanpa izin di tengah malam.
+
+Sementara itu, Bu Titi Perpepsi dari RT 08 (Blok C dan D, wilayah kekuasaan saya) adalah antitesis Pak Daryono. Jika Pak Daryono adalah badai yang berisik, Bu Titi adalah tekanan udara rendah yang tenang namun mematikan. Beliau mantan auditor di sebuah perusahaan yang namanya selalu ia sebut dengan desahan penuh kerahasiaan, membuatnya tampak seperti menyimpan kode nuklir di laci dapurnya. Bu Titi terobsesi dengan keteraturan, efisiensi, dan kebersihan absolut. Tempat sampah di wilayahnya dikelola dengan sistem kode warna yang rumit, dan ada denda tak tertulis bagi siapa saja yang salah memasukkan kulit pisang ke kantong 'Limbah Organik Tanpa Harapan'. Persaingan antara Pak Daryono dan Bu Titi sudah berlangsung lama, biasanya seputar hal-hal sepele seperti siapa yang berhasil menanam bugenvil paling rimbun atau siapa yang duluan mendapat jadwal fogging DBD dari kelurahan.
+
+Namun, lomba botol kaca ini membawa persaingan mereka ke level yang baru, level yang melibatkan strategi tingkat tinggi, spionase amatir, dan, yang paling mengkhawatirkan, potensi penggunaan sekop sebagai senjata tumpul. Ya, sekop. Pak Daryono punya sekop kesayangan berwarna hijau stabilo dengan gagang kayu yang sedikit melengkung. Sekop itu sering hilang secara misterius, biasanya muncul kembali di tempat tak terduga beberapa hari kemudian, seperti di atas atap pos ronda atau tersangkut di dahan pohon mangga Pak Haji Sobirin. Pak Daryono selalu menuduh 'kekuatan tak terlihat' atau 'sabotase tetangga' sebagai penyebabnya. Saya pribadi curiga itu hanya keteledorannya semata, tapi siapa saya berani membantah Ketua RT yang sedang berapi-api?
+
+## Eskalasi Senyap dan Perang Gerilya Sampah
+
+Awalnya, pengumpulan botol kaca berjalan normal, setidaknya menurut standar Kompleks Griya Seribu Janji Palsu. Warga kedua RT diminta menyumbangkan botol-botol bekas mereka. Di RT 07, Pak Daryono mendirikan 'Posko Pengumpulan Botol Spektakuler' di depan rumahnya, lengkap dengan spanduk kain bekas bertuliskan "RT 07 Menuju Juara Botol!" (font-nya seperti tulisan dokter yang sedang buru-buru). Di RT 08, Bu Titi menerapkan sistem yang lebih canggih: setiap rumah diberi kantong khusus berlabel 'Botol Kaca RT 08 - Harap Bilas Dahulu', yang akan diambil oleh 'Petugas Kebersihan Sukarela' (baca: anak-anak remaja yang diiming-imingi voucher pulsa) setiap dua hari sekali.
+
+Namun, kedamaian itu hanya fatamorgana. Minggu kedua, mulai terdengar bisik-bisik. Ibu Ruminah, dengan mata berbinar penuh semangat investigasi, melaporkan kepada saya bahwa tumpukan botol di Posko Spektakuler RT 07 tampak menyusut secara misterius di malam hari. "Pasti ada operasi intelijen dari RT 08, Pak Jumanto!" serunya, sambil mencomot rengginang dari toples saya. "Saya lihat sendiri bayangan mencurigakan dekat tumpukan botol, gerakannya gesit seperti ninja kurang gizi!"
+
+Di sisi lain, Mas Bejo, tukang ojek pangkalan yang mangkal di ujung Blok C dan mengklaim tahu semua pergerakan di kompleks karena 'sudut pandang strategis dari jok motor', melaporkan hal sebaliknya. "Bu Titi ngamuk, Pak," katanya suatu sore. "Katanya kantong-kantong botol RT 08 banyak yang raib sebelum sempat diambil petugas. Dicuri! Pasti kerjaan mata-mata Pak Daryono!"
+
+Situasi memanas. Pak Daryono mulai melakukan patroli malam di sekitar posko botolnya, bersenjatakan senter besar dan, tentu saja, sekop hijau stabilo kesayangannya. Saya pernah melihatnya dari balik jendela kamar, berjalan mengendap-endap seperti agen rahasia dalam film anggaran rendah, sesekali berhenti untuk menata ulang posisi batu kerikil yang dianggapnya tidak simetris. Sementara itu, Bu Titi memperketat keamanan pengumpulan botol RT 08. Ia menugaskan Satpam kompleks, Pak Ujang (seorang pria paruh baya yang lebih sering tertidur di pos daripada berjaga), untuk 'mengawasi secara intensif' pergerakan di perbatasan antar RT setelah jam 10 malam. Pak Ujang, yang jelas tidak dibayar untuk tugas tambahan ini, hanya mengangguk lesu sambil mengunyah kacang rebus.
+
+Dialog antara kedua kubu pun semakin absurd. Saya pernah tak sengaja mendengar percakapan Pak Daryono dengan salah satu warganya:  
+"Pastikan botol kecap merek 'Cap Tawon Liar' itu kau amankan, Warno! Itu botol legendaris, lehernya punya sudut kemiringan 73,4 derajat, sempurna untuk struktur menara botol saya!"  
+"Tapi Pak, itu kan masih ada isinya seperempat..."  
+"Tidak penting isinya! Selamatkan botolnya! Ini demi kehormatan RT 07!"
+
+Sementara di kubu RT 08, saya mendengar Bu Titi memberikan instruksi kepada tim remajanya:  
+"Ingat, prioritas kita adalah botol bening tanpa cacat. Botol bekas sirop impor palsu yang labelnya aneh itu juga kumpulkan, mungkin bisa jadi aksen unik. Hindari botol hijau, warnanya terlalu… provokatif."
+
+Ah, botol sirop impor palsu itu. Saya ingat pernah melihat satu di tempat sampah Bu Titi beberapa bulan lalu. Labelnya memang aneh, seperti tulisan tangan anak SD yang mencoba menulis aksara kuno setelah minum terlalu banyak limun. Saya sempat berpikir untuk mengambilnya, penasaran, tapi keburu diambil tukang sampah. Mungkin itu yang dicari Bu Titi? Entahlah. Fokus semua orang, atau setidaknya fokus yang terlihat, adalah pada jumlah dan keindahan botol untuk dijadikan karya seni.
+
+## Menuju Klimaks: Malam Penilaian yang Penuh Intrik
+
+Hari penilaian semakin dekat. Kedua RT bekerja lembur menyiapkan 'mahakarya' botol kaca mereka. RT 07, di bawah arahan Pak Daryono, membangun sebuah struktur yang ia sebut 'Piramida Agung Beling Nusantara'. Bentuknya memang mirip piramida, tapi terbuat dari ratusan botol bekas berbagai warna dan ukuran yang direkatkan dengan campuran semen dan lem kayu super kuat (yang baunya menyengat sampai ke Blok C). Puncaknya dihiasi botol kecap 'Cap Tawon Liar' yang legendaris itu. Harus saya akui, dalam keremangan lampu jalan, piramida itu tampak… mengkhawatirkan. Seperti monumen bagi dewa daur ulang yang pemarah.
+
+RT 08, dengan sentuhan efisiensi Bu Titi, menciptakan 'Taman Gantung Harmoni Kaca'. Mereka menggunakan kawat dan jaring untuk menggantung botol-botol bening yang telah dibersihkan mengkilap di dahan-dahan pohon trembesi di taman kecil perbatasan. Setiap botol diisi air berwarna-warni (saya curiga itu pewarna makanan) dan beberapa bahkan dimasuki lampu LED kecil bertenaga baterai. Hasilnya memang lebih estetik daripada piramida Pak Daryono, tapi ada kesan rapuh dan sedikit menyeramkan, seperti perangkap peri yang terlalu antusias.
+
+Malam penilaian tiba. Tim juri dari kelurahan—terdiri dari Pak Lurah Astakona sendiri (yang tampak lebih tertarik pada hidangan kue basah yang disajikan), seorang staf kelurahan bidang kebersihan (yang wajahnya menunjukkan kebosanan kronis), dan seorang seniman lokal (yang penampilannya lebih mirip teknisi AC daripada maestro seni)—dijadwalkan tiba pukul delapan malam. Suasana tegang. Warga kedua RT berkumpul di sekitar karya seni masing-masing, saling melirik penuh curiga. Pak Daryono mondar-mandir di depan piramidanya, sesekali merapikan posisi botol yang menurutnya miring sepersekian milimeter. Sekop hijaunya tersandar di dekat kakinya. Bu Titi berdiri tegak di dekat taman gantungnya, memegang clipboard dan pulpen, seolah siap mencatat setiap pelanggaran estetika yang dilakukan pihak lawan.
+
+Pukul 19:45. Tiba-tiba terdengar teriakan dari arah taman gantung RT 08.  
+"SABOTASE! ADA YANG MEMOTONG KAWAT GANTUNGAN!"  
+Semua mata tertuju ke sana. Benar saja, beberapa botol di 'Taman Gantung Harmoni Kaca' terjatuh dan pecah berantakan di tanah, menumpahkan air berwarna biru dan hijau. Bu Titi memucat, lalu wajahnya memerah karena marah. Matanya langsung menatap tajam ke arah Pak Daryono.
+
+"Anda! Pasti ini perbuatan Anda!" tuding Bu Titi, suaranya bergetar.  
+Pak Daryono, yang sedang mengelap botol kecap di puncak piramidanya, tersentak. "Sembarangan! Jangan menuduh tanpa bukti, Bu Auditor!" balasnya sengit. "Mungkin saja itu ulah kucing oranye pembawa pesan Pleiades yang sedang kambuh!"
+
+Saat itulah Mas Bejo, yang entah sejak kapan sudah berada di kerumunan, angkat bicara. "Permisi, Bu Titi, Pak Daryono," katanya sambil menunjuk ke tanah dekat lokasi sabotase. "Itu… bukannya sekop Pak Daryono?"
+
+Semua mata mengikuti arah telunjuk Mas Bejo. Dan di sanalah ia tergeletak, di antara pecahan kaca dan genangan air berwarna: sekop hijau stabilo kebanggaan Pak Daryono. Pak Daryono terbelalak. "Tidak mungkin! Sekop saya tadi ada di sini! Ini pasti fitnah! Ada yang mencuri sekop saya dan menggunakannya untuk menjebak saya!" serunya panik, lupa sejenak pada obsesi simetrinya.
+
+Keributan pun pecah. Kubu RT 07 menuduh RT 08 melakukan rekayasa. Kubu RT 08 balas menuduh RT 07 melakukan sabotase licik. Argumen beterbangan seperti pecahan kaca. Pak Lurah tampak semakin tidak nyaman, melirik jam tangannya berkali-kali. Staf kelurahan menguap lebar. Hanya seniman lokal yang tampak sedikit tertarik, mungkin menganggap ini bagian dari performance art.
+
+Di tengah kekacauan itu, perhatian saya—dan hanya saya, sepertinya—tertuju pada Bu Titi. Ia tidak lagi marah, tapi tampak… kecewa? Matanya bukan tertuju pada sekop atau Pak Daryono, melainkan pada salah satu botol sirop impor palsu yang ikut pecah di tanah. Ia berjongkok, memungut secarik kertas kecil yang basah dari dalam pecahan botol itu. Label aneh yang pernah saya lihat? Bukan, ini tampak seperti… resep?
+
+## Epilog yang Tidak Terlalu Penting (Menurut Saya)
+
+Tim juri akhirnya datang, terlambat setengah jam karena mobil Pak Lurah mogok (karma, mungkin?). Mereka melihat Piramida Agung Beling Nusantara yang berdiri angkuh (meskipun sedikit miring karena Pak Daryono panik dan tak sengaja menyenggolnya saat mengambil sekopnya kembali). Mereka juga melihat sisa-sisa Taman Gantung Harmoni Kaca yang tragis.
+
+Setelah berdiskusi singkat (yang sebagian besar diisi keluhan Pak Lurah soal bengkel langganannya), mereka mengumumkan hasilnya. Juara kategori botol kaca jatuh kepada… RT 09 dari kompleks sebelah, yang membuat 'Instalasi Dinding Botol Multifungsi' (yang ternyata hanya tumpukan botol di sudut lapangan voli). Alasannya? "Karya RT 07 terlalu agresif, karya RT 08 terlalu… rusak," begitu kata Pak Lurah sambil buru-buru pamit mengejar tukang derek.
+
+Pak Daryono dan Bu Titi terdiam. Kekalahan telak ini, entah bagaimana, meredakan ketegangan di antara mereka. Mungkin karena mereka sadar betapa konyolnya semua ini. Atau mungkin karena mereka terlalu lelah.
+
+Saya melihat Bu Titi meremas kertas resep basah di tangannya. Ia mendekati Pak Daryono. "Pak Daryono," katanya pelan, suaranya tidak lagi setajam silet. "Anda tahu… resep puding karamel warisan nenek buyut saya ternyata ada di dalam salah satu botol sirop itu. Saya hanya ingin menemukannya kembali."  
+Pak Daryono mengerjap. "Resep puding? Jadi… bukan soal jumlah botol atau estetika?"  
+Bu Titi menggeleng. "Saya hanya… terlalu kompetitif, kurasa."  
+Pak Daryono terdiam sejenak, lalu memandang piramidanya. "Dan saya… saya hanya ingin membuktikan kalau botol kecap 'Cap Tawon Liar' itu memang punya sudut kemiringan 73,4 derajat."
+
+Mereka berdua saling pandang, lalu entah kenapa, mulai tertawa kecil. Tawa yang lelah, tapi tulus. Perang Dingin Beling Antar Gang berakhir bukan dengan kemenangan gemilang atau kekalahan pahit, tapi dengan antiklimaks berupa resep puding basah dan obsesi sudut kemiringan botol kecap. Sekop hijau stabilo? Ternyata itu memang diambil salah satu remaja RT 08 yang kesal karena voucher pulsanya belum cair, lalu tak sengaja menyenggol kawat taman gantung saat mencoba menyembunyikannya. Konyol, bukan?
+
+Begitulah kehidupan di Kompleks Griya Seribu Janji Palsu. Satu drama berakhir, hanya untuk digantikan oleh drama lainnya. Minggu depannya, gosip terbaru dari Ibu Ruminah adalah tentang persaingan baru antara Pak Daryono dan Bu Titi: lomba memelihara jangkrik paling merdu suaranya. Saya hanya bisa menghela napas, menyeruput kopi saya, dan bersiap untuk mengamati lagi. Karena di sini, hal-hal sepele selalu punya potensi menjadi epik absurditas. Dan botol kaca? Yah, mereka kembali menjadi sekadar wadah kosong, menunggu giliran untuk didaur ulang atau, mungkin, menjadi pemicu sengketa berikutnya. Siapa tahu?
+
+---
+
+**Illustration:** "An absurdly tall, wobbly pyramid made entirely of various glass bottles (beer, soy sauce, medicine bottles) precariously balanced in a suburban neighborhood at night. At the very top sits a single, revered soy sauce bottle ('Cap Tawon Liar' brand visible). In front of it, a middle-aged man in a slightly-too-tight batik shirt (Pak Daryono) is arguing heatedly with a stern-looking middle-aged woman holding a clipboard (Bu Titi). Between them on the ground lies a bright green garden shovel. In the background, a few colorful glass bottles hang broken from tree branches ('Taman Gantung Harmoni Kaca' remnants). An old man (Pak Jumanto) peeks from a window, observing the scene with a knowing, slightly amused look. The overall style should be quirky, slightly chaotic, and humorous, capturing the essence of suburban absurdity, digital art."

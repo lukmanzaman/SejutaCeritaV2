@@ -1,0 +1,75 @@
+# Saga Manis Perebutan Sengat Wilayah
+
+## Awal Mula Kekacauan Berpollen
+
+Semua bermula, seperti kebanyakan bencana skala kecil yang melibatkan birokrasi tingkat terendah dan ego sebesar pot bunga terakota, karena seekor lebah. Bukan sembarang lebah, tentu saja. Ini adalah seekor Apis Djumintenesis, subspesies yang baru ditemukan (setidaknya menurut Pak Djuminten sendiri, Ketua RT 07 Gang Senggol Kanan), yang secara genetis cenderung lebih menyukai nektar dari bunga sepatu hibrida miliknya yang berwarna jingga menyala, hasil persilangan rumit yang melibatkan kesabaran, pupuk kandang pilihan, dan sedikit gumaman mantra Jawa kuno saat bulan purnama.
+
+Pak Djuminten adalah pria dengan rutinitas seketat jadwal keberangkatan kereta api Jepang dan kumis yang dipangkas dengan presisi geometris menggunakan gunting bonsai warisan. Sarangnya, yang ia sebut "Kubah Nektar Mahakarya", berdiri megah di sudut halaman belakangnya, dicat warna biru langit cerah dengan aksen awan putih—sebuah monumen dedikasinya pada dunia perlebahan skala mikro. Madu yang dihasilkan, menurut klaimnya yang sering diulang-ulang di rapat warga (meskipun tidak ada agenda khusus tentang itu), memiliki khasiat menyembuhkan segala penyakit mulai dari masuk angin hingga kesedihan akut akibat harga cabai yang fluktuatif. Dan yang terpenting, madu itu eksklusif milik wilayah RT 07.
+
+Masalah muncul ketika suatu pagi yang cerah—terlalu cerah, menurut Pak Djuminten, seolah mengejek ketenangannya yang terusik—ia menemukan populasi Kubah Nektar Mahakarya berkurang secara signifikan. Bukan berkurang karena siklus alamiah atau serangan semut rangrang oportunis. Ini adalah pengurangan yang terorganisir, nyaris seperti eksodus terencana. Dan yang lebih mencurigakan, jejak pollen berwarna jingga menyala khas bunga sepatu hibridanya terdeteksi—oleh hidungnya yang terlatih, tentu saja—mengarah lurus ke pagar bambu reyot yang membatasi wilayahnya dengan RT 08 Gang Senggol Kiri.
+
+RT 08 dipimpin oleh Bu Sritikawati, seorang wanita dengan semangat sekompetitif atlet Olimpiade cabang arisan ibu-ibu dan koleksi tanaman hias gantung yang mengalahkan jumlah vegetasi di beberapa taman nasional kecil. Bu Sritikawati, dengan sanggulnya yang menentang gravitasi dan senyum yang bisa membekukan lahar panas, adalah antitesis dari Pak Djuminten. Jika Pak Djuminten adalah presisi dan rutinitas, Bu Sritikawati adalah improvisasi dan ledakan warna. Dan baru-baru ini, ia memasang sebuah sarang lebah baru di halamannya. Sarang yang tampak mencurigakan mirip hotel bintang lima bagi serangga, lengkap dengan landasan helikopter mini (yang sebenarnya adalah tutup botol sirup) dan plang nama "Villa Madu Sejahtera".
+
+"Pencurian!" raung Pak Djuminten pagi itu, kumisnya bergetar hebat seperti seismograf mendeteksi gempa lokal. Ia menunjuk-nunjuk ke arah pagar bambu dengan tongkat penyiram tanaman kesayangannya, sebuah benda logam tua dengan nosel berbentuk kepala naga yang selalu tampak menyeringai sinis. "Ini jelas pembajakan aset teritorial! Pelanggaran kedaulatan nektar!"
+
+## Eskalasi Diplomasi Sengat-Menyengat
+
+Kabar tentang 'Insiden Eksodus Lebah' menyebar lebih cepat daripada gosip tentang diskon terbaru di supermarket. Dalam hitungan jam, Gang Senggol Kanan dan Kiri berdengung bukan hanya oleh lebah, tetapi juga oleh bisik-bisik dan spekulasi.
+
+Bu Sritikawati, saat dikonfrontasi oleh Pak Djuminten di garis demarkasi pagar bambu, hanya mengipasi dirinya dengan kipas batik bergambar merak jantan. "Pembajakan? Pak Djuminten, yang benar saja," ujarnya dengan nada tenang yang dibuat-buat. "Lebah itu makhluk bebas. Mungkin mereka hanya mencari suasana baru. Lingkungan yang lebih... berwarna," tambahnya, melirik penuh arti ke arah taman Bu Sritikawati yang memang lebih semarak dibandingkan halaman Pak Djuminten yang tertata rapi namun monoton. "Mungkin mereka bosan dengan warna jingga terus-menerus. Siapa yang bisa menyalahkan mereka?"
+
+"Bosan?" Pak Djuminten hampir tersedak ludahnya sendiri. "Mereka itu Apis Djumintenesis! Mereka secara biologis diprogram untuk menyukai bunga sepatu jingga saya! Ini pasti ada unsur pemikat ilegal! Feromon sintetis! Gula jawa oplosan!"
+
+"Tuduhan tak berdasar," balas Bu Sritikawati, senyumnya menajam. "Justru saya dengar dari Mbah Roso, lebah-lebah Bapak itu terlihat murung akhir-akhir ini. Mungkin mereka stres karena tekanan target produksi madu yang tidak realistis."
+
+Ah, Mbah Roso. Saksi kunci potensial, namun sumber informasi yang paling tidak bisa diandalkan di kedua RT. Mbah Roso adalah seorang pria tua yang sebagian besar komunikasinya terdiri dari gerakan tangan samar, anggukan kepala ambigu, dan sesekali gumaman yang terdengar seperti resep masakan yang terlupakan. Pagi itu, ia memang terlihat di dekat pagar, melakukan senam pernapasan paginya yang melibatkan gerakan-gerakan aneh menyerupai bangau mabuk. Ketika ditanya oleh kedua RT secara terpisah tentang apa yang dilihatnya, interpretasinya menjadi liar.
+
+Pak Djuminten yakin Mbah Roso menirukan gerakan tangan 'menggiring' atau 'memaksa', jelas bukti penculikan lebah. Bu Sritikawati, sebaliknya, bersikeras gerakan itu adalah 'melambai selamat jalan' atau 'menunjuk ke arah masa depan yang lebih cerah', bukti emigrasi sukarela. Kenyataannya, Mbah Roso mungkin hanya sedang mencoba mengusir seekor ngengat dari telinganya. Namun, kesaksiannya yang lentur ini menjadi bahan bakar utama konflik yang membara.
+
+Situasi memanas. Pak Djuminten mengeluarkan 'Peraturan RT 07/SK/VI/2024 tentang Batas Wilayah Udara Perlebahan', yang intinya melarang lebah dari RT 08 melintasi pagar bambu tanpa visa nektar yang disetujui. Bu Sritikawati membalas dengan mendirikan 'Posko Pemantauan Migrasi Serangga' di dekat pagar, lengkap dengan teropong mainan anaknya dan sebuah buku catatan tebal untuk mendokumentasikan setiap 'pelanggaran batas' oleh lebah Pak Djuminten yang mungkin 'tersesat' atau 'mencari suaka politik'.
+
+Perang dingin antar RT dimulai. Saling sindir di grup WhatsApp warga menjadi menu harian. Tanaman hias di perbatasan mulai layu secara misterius (diduga akibat semprotan larutan garam tengah malam). Ada laporan tentang layang-layang berbentuk lebah raksasa dengan slogan provokatif diterbangkan di atas wilayah lawan. Bahkan kucing-kucing di kedua gang tampak saling menatap dengan penuh permusuhan.
+
+Di tengah kekacauan ini, ada satu detail kecil yang luput dari perhatian semua orang. Pak Kusno, seorang pensiunan pegawai arsip yang hobi berkebun secara eksentrik di RT 07, baru-baru ini membeli sebotol pupuk cair merek baru bernama "Kilau Maksimal 3000". Botolnya berwarna ungu neon mencolok dan memiliki peringatan kecil dalam huruf cetak mikroskopis tentang 'efek tak terduga pada fauna sekitar jika digunakan berlebihan'. Pak Kusno, yang penglihatannya sudah tidak sebagus dulu dan semangatnya untuk membuat tomatnya lebih besar dari melon tetangga sangat tinggi, tentu saja mengabaikan peringatan itu dan menggunakannya dengan dosis tiga kali lipat dari yang dianjurkan, tepat di dekat sarang Pak Djuminten. Dia juga sering terlihat memoles koleksi patung kurcaci tamannya yang aneh, salah satunya adalah kurcaci penambang yang memegang beliung kecil, yang entah kenapa selalu sedikit hangat saat disentuh.
+
+## Operasi Nektar Rahasia dan Diplomasi Tingkat Kelurahan
+
+Konflik mencapai puncaknya ketika Pak Djuminten, didorong oleh paranoia dan kafein berlebih dari kopi tubruk paginya, melancarkan 'Operasi Fajar Jingga'. Misinya: memasang kamera pengintai mini (yang disamarkan sebagai kepik palsu) di wilayah Bu Sritikawati untuk membuktikan adanya 'kamp pelatihan lebah ilegal'. Operasi ini gagal total ketika kepik palsu itu jatuh dari ranting dan mendarat tepat di mangkuk bubur ayam Pak Bejo, penjual bubur keliling yang kebetulan sedang mangkal di wilayah RT 08. Insiden ini menyebabkan kehebohan kecil dan tuduhan baru tentang 'spionase kuliner'.
+
+Bu Sritikawati membalas dengan 'Operasi Serbuk Sari Balasan'. Ia mengumpulkan sekelompok ibu-ibu militan dari RT 08 untuk melakukan 'inspeksi mendadak' ke taman Pak Djuminten, berdalih mencari sumber 'polusi pollen ilegal' yang menyebabkan beberapa warga RT 08 bersin-bersin (kemungkinan besar karena debu biasa, tapi ini adalah perang). Inspeksi ini berubah menjadi adu mulut sengit tentang teknik pemangkasan bougenville yang benar.
+
+Di tengah kekacauan ini, Mbah Roso kembali muncul. Kali ini ia terlihat sedang menari-nari kecil sambil menunjuk ke arah selokan di antara kedua RT, sambil sesekali membuat gerakan seperti orang minum. Pak Djuminten mengartikannya sebagai lebah-lebahnya yang 'dipaksa minum ramuan pengendali pikiran'. Bu Sritikawati yakin itu adalah simbol 'sumber mata air kemakmuran baru' yang hanya bisa diakses dari wilayahnya. Keduanya kembali salah. Mbah Roso hanya mencoba memberi tahu bahwa pipa PDAM di dekat situ bocor lagi.
+
+Akhirnya, karena keluhan dari kedua belah pihak yang sudah memenuhi mejanya hingga tumpah ruah, Pak Lurah memutuskan untuk turun tangan. Pak Lurah Santoso adalah pria yang baik hati namun cenderung mudah bingung, terutama sebelum jam makan siangnya. Ia mengorganisir sebuah pertemuan mediasi darurat di balai kelurahan, sebuah ruangan yang pengap beraroma kamper dan dokumen-dokumen lama.
+
+Pertemuan itu adalah sebuah mahakarya kekacauan birokrasi. Pak Djuminten datang membawa grafik batang hasil produksi madu per kuartal dan sampel pollen di bawah mikroskop mainan. Bu Sritikawati membawa testimoni tertulis dari beberapa lebah (yang ia klaim bisa berkomunikasi dengannya melalui tarian khusus) dan sebuah presentasi PowerPoint tentang 'Potensi Ekonomi Kreatif Berbasis Madu Lokal'. Warga dari kedua RT hadir sebagai pendukung, siap bersorak atau mencemooh sesuai arahan ketua RT masing-masing.
+
+"Jadi," Pak Lurah memulai dengan hati-hati, menyesuaikan letak kacamatanya yang melorot. "Inti permasalahannya adalah... lebah?"
+
+"Bukan sekadar lebah, Pak Lurah!" sergah Pak Djuminten. "Ini tentang kedaulatan! Tentang hak paten Apis Djumintenesis!"
+
+"Justru ini tentang kebebasan memilih, Pak Lurah!" timpal Bu Sritikawati. "Lebah juga punya hak asasi untuk mencari lingkungan yang lebih kondusif!"
+
+Perdebatan berkecamuk. Argumen melompat dari hukum waris lebah (yang ternyata tidak ada) ke standar kelayakan sarang menurut konvensi perlebahan internasional (yang juga tidak ada). Mbah Roso, yang entah bagaimana ikut hadir, tertidur di pojokan sambil sesekali mendengkur dengan irama aneh. Pak Kusno dari RT 07 duduk diam, sesekali melirik cemas ke arah tas jinjingnya yang sedikit menggembung dan mengeluarkan bau samar seperti ozon dan gula gosong. Di dalam tas itu, tersembunyi botol pupuk "Kilau Maksimal 3000" yang hampir kosong dan kurcaci penambang yang kini terasa hangat seperti radiator mini.
+
+## Resolusi Absurd dan Epilog Beraroma Madu Aneh
+
+Di tengah perdebatan sengit tentang apakah lebah bisa dianggap sebagai 'aset bergerak' atau 'tenaga kerja sukarela', terjadi sesuatu yang tidak terduga. Dari luar jendela balai kelurahan, terdengar dengungan keras yang tidak biasa. Bukan dengungan marah atau defensif, tapi dengungan yang teratur, nyaris seperti... mars militer?
+
+Semua mata menoleh ke jendela. Di langit sore yang mulai menguning, terlihat pemandangan yang luar biasa. Ribuan lebah, baik yang berasal dari Kubah Nektar Mahakarya maupun Villa Madu Sejahtera, terbang dalam formasi V yang sempurna. Mereka tidak menuju ke RT 07 atau RT 08. Mereka terbang lurus ke arah barat, menuju kompleks industri kecil yang terbengkalai di pinggir kota.
+
+Pak Djuminten dan Bu Sritikawati ternganga. Warga lainnya ikut melongo. Bahkan Mbah Roso terbangun dan menunjuk-nunjuk ke arah lebah yang pergi dengan ekspresi yang bisa diartikan sebagai "Sudah kubilang?".
+
+Kenyataan pahit mulai meresap. Sementara kedua RT sibuk berperang memperebutkan hak eksklusif, lebah-lebah itu telah menemukan sumber nektar baru yang jauh lebih menarik. Sumber yang sama sekali tidak ada hubungannya dengan bunga sepatu jingga Pak Djuminten atau taman semarak Bu Sritikawati.
+
+Beberapa hari kemudian, investigasi amatir (dipimpin oleh Pak Kusno yang merasa bersalah dan ingin mengalihkan perhatian dari pupuknya) menemukan sumbernya. Di belakang kompleks industri tua itu, tersembunyi di antara reruntuhan gudang, ada sebuah pipa pembuangan yang bocor. Pipa itu berasal dari sebuah laboratorium riset makanan eksperimental yang sudah lama tutup, dan entah bagaimana, masih meneteskan sisa-sisa sirup glukosa hasil percobaan rasa permen karet rasa durian yang gagal total. Cairan manis, lengket, dan beraroma aneh inilah yang ternyata menjadi candu baru bagi para lebah Gang Senggol. Efek samping dari pupuk "Kilau Maksimal 3000" milik Pak Kusno, yang tanpa sengaja meningkatkan sensitivitas penciuman lebah Pak Djuminten terhadap gula tingkat tinggi, dan mungkin sedikit getaran frekuensi rendah dari kurcaci tamunya yang hangat, secara kolektif telah memicu eksodus massal ini.
+
+Pak Djuminten dan Bu Sritikawati terdiam. Perang mereka kehilangan objek sengketa. Kubah Nektar Mahakarya dan Villa Madu Sejahtera kini sepi. Pagar bambu reyot kembali menjadi sekadar pagar bambu reyot.
+
+Perdamaian yang canggung pun tercipta di Gang Senggol. Tidak ada jabat tangan atau permintaan maaf resmi, hanya anggukan kepala kaku saat berpapasan. Fokus warga kini beralih ke masalah baru: bagaimana cara menghentikan anak-anak mereka bersepeda terlalu kencang di gang.
+
+Namun, terkadang, jika angin bertiup dari arah barat, tercium aroma samar yang aneh di udara Gang Senggol. Aroma manis yang membingungkan, seperti perpaduan antara madu, durian, dan sesuatu yang tidak bisa dijelaskan, mungkin sedikit mirip karet terbakar. Dan sesekali, Pak Djuminten atau Bu Sritikawati akan terlihat menatap kosong ke arah kompleks industri, mungkin bertanya-tanya apakah madu rasa permen karet durian punya potensi pasar ekspor. Perang boleh berakhir, tetapi absurditas, tampaknya, selalu menemukan cara untuk tetap berdengung. Pak Kusno sendiri memutuskan beralih hobi dari berkebun menjadi merajut, merasa itu aktivitas yang lebih aman bagi ekosistem lokal, meskipun pola rajutannya yang menampilkan kurcaci memegang beliung sering membuat orang bertanya-tanya.
+
+---
+
+**Illustration:** "An absurdly detailed scene in a suburban Indonesian neighborhood: Two middle-aged neighborhood heads, one (Pak Djuminten) with a precise mustache holding a watering can shaped like a dragon's head, the other (Bu Sritikawati) with an elaborate traditional bun and fanning herself with a batik fan, glare angrily at each other over a rickety bamboo fence. Between them, an extremely old man (Mbah Roso) is doing bizarre crane-like yoga poses, completely oblivious. In the background, tiny bee figures wearing microscopic hard hats are seen 'defecting' from a brightly painted blue beehive (RT 07) towards a more luxurious beehive styled like a mini-hotel (RT 08). Nearby, another resident (Pak Kusno) nervously tries to hide a large, neon purple fertilizer bottle and a strangely glowing garden gnome holding a pickaxe."

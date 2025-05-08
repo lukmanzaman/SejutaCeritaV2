@@ -1,0 +1,115 @@
+# Riwayat Rumit Rotan Pulau Paprika
+
+## Kedatangan yang Kurang Agung
+
+Langit di atas Pulau Paprika Pedas berwarna jingga yang mencurigakan, seolah-olah baru saja menumpahkan segelas jus jeruk keprok kedaluwarsa ke seluruh cakrawala. Di bawahnya, di hamparan pasir yang terlalu putih untuk dianggap alami, lima individu berdiri dengan canggung. Mereka adalah kontingen terpilih, para gladiator modern yang dipersenjatai bukan dengan trisula atau jala, melainkan dengan sesuatu yang jauh lebih… berserat. Mereka adalah kontestan perdana "Anyaman Ambisi", reality show terbaru yang menjanjikan ketenaran, kekayaan (yang jumlahnya masih diperdebatkan dan kemungkinan besar dibayarkan dalam bentuk voucher belanja kerajinan tangan), dan pengalaman bertahan hidup yang tak terlupakan. Atau setidaknya, pengalaman bertahan hidup.
+
+Di depan mereka, dengan latar belakang helikopter sewaan yang baling-balingnya mulai melambat dengan enggan, berdiri Renggo Rakitan. Renggo adalah definisi berjalan dari kata "terlalu". Senyumnya terlalu lebar, giginya terlalu putih (memantulkan cahaya jingga langit dengan intensitas yang mengganggu), rambutnya ditata dengan gel hingga mencapai kekakuan struktural yang mengesankan, dan dia memegang mikrofon nirkabel berbentuk nanas mini berwarna emas.
+
+"Selamat datang, para pejuang serat!" seru Renggo, suaranya menggelegar melalui pengeras suara tersembunyi di balik beberapa batu karang yang tampak tidak nyaman. "Selamat datang di Pulau Paprika Pedas! Surga tropis terpencil ini akan menjadi rumah, medan perang, dan mungkin, hanya mungkin, nisan sementara bagi ambisi kalian selama tiga puluh hari ke depan!"
+
+Para kontestan bertukar pandang gugup. Juminah Jengger, seorang wanita paruh baya dengan kacamata tebal dan aura pustakawan yang tersesat di festival musik reggae, memeluk erat keranjang anyaman bambu miliknya. Dia bergumam pelan, "Sudah kubilang, pola di dasarnya ini adalah peta bintang konstelasi Pleiades Kuno..."
+
+Di sebelahnya, Bartholomeus Bubar, seorang pria kurus dengan setelan kantor yang sudah sedikit lecek dan ekspresi wajah seolah baru saja menemukan kesalahan pembulatan dalam laporan keuangan alam semesta, mengetuk-ngetuk keranjang rotannya yang kokoh. "Secara teoritis," katanya pada siapa saja yang mau (atau tidak mau) mendengar, "jika kita menganggap kapasitas tampung keranjang sebagai PDB individual dan sumber daya pulau sebagai pasar terbuka, kita bisa mencapai keseimbangan Nash melalui barter strategis tutup botol kepiting."
+
+Klakson Klise, seorang pemuda dengan rambut dicat warna matahari terbenam buatan dan senyum terpampang permanen yang lebih cocok untuk iklan pasta gigi rasa permen karet, sedang sibuk mengambil swafoto dengan keranjang plastiknya yang berwarna neon. "Oke, gengs! #AnyamanAmbisi #BasketLife #IslandVibes #Survivor wannabe! Jangan lupa like, comment, dan subscribe ke channelku kalau aku berhasil bikin api pakai pantulan dasar keranjang ini!" gumamnya pada ponselnya, mengabaikan fakta bahwa sinyal seluler di Pulau Paprika Pedas adalah mitos yang lebih sulit dipercaya daripada keberadaan unicorn yang bisa merajut.
+
+Di sisi lain, Profesor Guntur Gelagar, seorang pria tua dengan janggut putih lebat yang tampaknya lebih tertarik pada jenis lumut aneh yang tumbuh di sepatu bot Renggo, memandang keranjang anyaman daun pandannya dengan kebingungan. "Saya masih tidak yakin bagaimana ini relevan dengan simposium mikologi terapan," keluhnya pelan. "Formulir pendaftarannya agak ambigu."
+
+Dan terakhir, Seruni Serak, mantan penyanyi seriosa yang karirnya meredup setelah insiden malfungsi mikrofon di konser amal untuk pelestarian bekantan Kalimantan, memegang keranjang anyaman eceng gondoknya dengan putus asa. "Mungkin," bisiknya lirih, "gaung di dalam keranjang ini bisa membantu menemukan kembali nada G kres tinggiku yang hilang."
+
+Renggo berdeham, menarik perhatian kembali. "Aturannya sederhana, para penenun takdir! Kalian hanya punya satu benda: keranjang pribadi kalian! Gunakan dengan bijak! Gunakan untuk mencari makan, membangun tempat berlindung, berkomunikasi dengan peradaban kepiting darat yang maju secara mengejutkan, atau sekadar sebagai topi di kala terik!" Ia terkekeh sendiri. "Semua kebutuhan lain? Alam yang menyediakan! Atau tidak! Itu bagian dari keseruannya!"
+
+Helikopter akhirnya terbatuk untuk terakhir kalinya dan terdiam. Para kru kamera, makhluk-makhluk senyap berseragam khaki yang seolah menyatu dengan semak-semak, mengambil posisi. Renggo memberi isyarat dramatis ke arah hutan lebat di belakang pantai.
+
+"Petualangan menanti! Ingat, hanya satu yang akan dinobatkan sebagai Juara Anyaman Agung! Sekarang, pergilah! Dan coba jangan sampai dimakan sesuatu yang… bersisik dan tidak menghargai seni anyaman!" Dengan itu, Renggo Rakitan berbalik, melangkah ringan menuju helikopter (yang entah bagaimana sudah menyala lagi), dan menghilang ke langit jingga, meninggalkan lima jiwa dan lima keranjang di pantai antah berantah. Keheningan yang canggung menyelimuti mereka, hanya dipecahkan oleh suara ombak dan bunyi 'klik-klik' pelan dari capit kepiting darat yang mulai mendekat, tertarik oleh kilauan bros kumbang kecil di kerah baju Juminah.
+
+## Strategi Sintas Serat Sintetis dan Alami
+
+Hari-hari pertama di Pulau Paprika Pedas adalah sebuah komedi kesalahan yang berkepanjangan. Para kontestan, yang dilepaskan ke alam liar dengan bekal optimisme naif dan sebuah wadah anyaman, segera menyadari bahwa bertahan hidup itu jauh lebih rumit daripada yang terlihat di brosur acara (yang dicetak di atas kertas daur ulang beraroma serai, ironisnya).
+
+Bartholomeus Bubar segera mencoba menerapkan teori ekonominya. Dia mendekati seekor kepiting darat yang sedang sibuk menyusun tutup botol bekas menjadi piramida kecil. "Permisi, Tuan Kepiting," katanya sopan, sambil menawarkan keranjang rotannya. "Saya mengusulkan transaksi. Kapasitas angkut keranjang saya ini, saya nilai setara dengan, katakanlah, tiga tutup botol soda rasa jeruk dan satu tutup botol limun. Bagaimana jika Anda meminjamkannya selama satu siklus pasang surut untuk mengangkut koleksi Anda, dan sebagai imbalannya, Anda menunjukkan kepada saya sumber air tawar terdekat?"
+
+Kepiting itu berhenti sejenak, memiringkan kepalanya (atau apa pun yang berfungsi sebagai kepala bagi kepiting), lalu dengan cepat mengambil tutup botol paling mengkilap dari piramidanya dan melemparkannya ke arah Bartholomeus sebelum bergegas pergi dengan kecepatan yang mengejutkan, menyeret sisa koleksinya. Bartholomeus menatap tutup botol di kakinya. "Hmm, penolakan pasar yang jelas. Mungkin valuasi keranjang saya terlalu tinggi di ekosistem ini," gumamnya sambil mencatat sesuatu di buku agenda imajiner.
+
+Juminah Jengger, di sisi lain, menghabiskan waktunya menatap dasar keranjangnya, mencoba mencocokkan pola anyaman dengan peta bintang yang ada di kepalanya. "Garis melengkung ini pasti Sungai Eridanus surgawi," jelasnya kepada Profesor Guntur yang kebetulan lewat sambil mencari spesimen lumut langka. "Dan titik kecil di sudut ini… ah, ini pasti Nebula Kepala Kuda! Jika teoriku benar, sumber air seharusnya berada tepat di arah rasi bintang Orion terbenam, yang, berdasarkan posisi matahari saat ini dan kemiringan aksial pulau… berada di balik tumpukan kaleng cat magenta di ujung tanjung sana."
+
+Profesor Guntur mengangguk sopan, meskipun matanya lebih tertuju pada jamur berwarna jingga terang yang tumbuh di pegangan keranjang Juminah. "Menarik sekali, Nyonya Jengger. Omong-omong, apakah Anda tahu bahwa Mycena lux-coeli ini menunjukkan bioluminesensi yang menarik saat kadar kelembaban mencapai 87.4%?"
+
+Sementara itu, Klakson Klise sedang mengalami krisis eksistensial versinya sendiri. Upayanya membuat api dengan memantulkan sinar matahari dari dasar keranjang plastiknya hanya menghasilkan plastik yang sedikit meleleh dan bau yang tidak sedap. Usahanya membangun shelter dengan menumpuk keranjangnya di atas beberapa dahan rapuh berakhir dengan keranjang itu jatuh menimpa kepalanya setiap kali angin sepoi-sepoi bertiup. "Ini bencana untuk brand image-ku!" keluhnya pada kamera tersembunyi yang dia yakini ada di balik sebuah pohon kelapa yang mencurigakan. "Aku butuh konten viral! Mungkin aku bisa mengajari kepiting menari TikTok? Atau… review keranjang ini? 'Tes Ketahanan Ekstrem Keranjang Neon di Pulau Terkutuk!' Pasti trending!"
+
+Seruni Serak menemukan penggunaan unik untuk keranjangnya. Dia membawanya ke sebuah gua kecil di tepi pantai saat air surut, meletakkannya di atas kepalanya, dan mulai menyanyikan tangga nada. Akustik aneh yang dihasilkan oleh keranjang dan gua memang menciptakan gaung yang unik, tetapi alih-alih mengembalikan nada G kres tingginya, suara yang keluar lebih mirip lolongan sedih seekor anjing laut yang terjebak di dalam drum minyak. Namun, dia bersikeras, "Aku merasakannya! Getarannya! Nada itu hampir kembali!" Setiap sore, pantai akan diisi dengan serenada keranjang yang meragukan ini, yang tampaknya sangat mengganggu para kepiting pengumpul tutup botol.
+
+Makanan terbukti menjadi masalah terbesar. Pulau Paprika Pedas, ironisnya, tidak memiliki paprika yang bisa dimakan. Tumbuhannya eksotis dan indah, tetapi sebagian besar beracun atau rasanya seperti sabun cuci. Para kontestan mencoba menggunakan keranjang mereka sebagai jaring ikan darurat (hasil: nihil, ikan-ikan di sana tampaknya alergi terhadap anyaman), perangkap hewan kecil (hasil: seekor tikus pulau yang sangat cerdik berhasil mencuri umpan berupa buah beri terakhir Bartholomeus dan meninggalkan catatan permintaan maaf yang ditulis dengan rapi di atas selembar daun), dan bahkan sebagai alat penggali umbi-umbian (hasil: keranjang rusak ringan, umbi tidak ditemukan).
+
+Narator acara, seorang pria bernama Basuki Baskoro yang merekam narasinya dari sebuah studio nyaman ber-AC ribuan mil jauhnya, menggambarkan perjuangan ini dengan dramatisasi berlebihan. "Di tengah keputusasaan yang menganga," suara Basuki menggelegar diiringi musik menegangkan, "para pahlawan serat kita menghadapi ujian terberat! Akankah kecerdikan manusia mengalahkan keliaran alam? Akankah Bartholomeus berhasil menyeimbangkan neraca perdagangan dengan fauna lokal? Akankah Juminah menemukan Atlantis di dasar keranjangnya? Dan yang terpenting, akankah Klakson Klise akhirnya mendapatkan koneksi Wi-Fi?" Basuki terkekeh. "Jawabannya mungkin akan mengejutkan Anda! Atau tidak. Tergantung seberapa mudah Anda terkejut oleh hal-hal yang melibatkan keranjang."
+
+## Anyaman Intrik dan Aroma Magenta
+
+Memasuki minggu kedua, keputusasaan mulai berganti menjadi rutinitas yang aneh. Bartholomeus telah berhasil membangun sistem barter yang rumit dengan koloni kepiting tertentu, menukarkan layanan membersihkan area sarang mereka (menggunakan keranjangnya sebagai sekop dan pengki darurat) dengan beberapa kerang berisi air payau dan sesekali sepotong rumput laut yang bisa dimakan. Dia bahkan mulai membuat grafik pasokan dan permintaan tutup botol.
+
+Juminah, setelah gagal menemukan sumber air melalui navigasi bintang keranjang, memutuskan bahwa keranjangnya adalah alat komunikasi spiritual. Dia sering terlihat duduk bersila di pantai, meletakkan keranjang di pangkuannya, dan bermeditasi, mengklaim bahwa dia menerima "bisikan serat" tentang lokasi buah-buahan tersembunyi. Anehnya, dia beberapa kali berhasil menemukan beberapa buah beri ungu aneh yang, meskipun rasanya seperti kaus kaki basah, setidaknya tidak beracun. Profesor Guntur, tentu saja, lebih tertarik pada jamur mikroskopis yang tumbuh di buah beri tersebut.
+
+Klakson Klise, setelah menyerah pada pembuatan konten viral, menemukan bakat terpendamnya: menganyam. Dia mulai membongkar bagian-bagian kecil dari keranjang plastiknya (yang ternyata cukup modular) dan menganyamnya kembali menjadi benda-benda aneh: gelang persahabatan untuk kepiting favoritnya (yang segera dibuang oleh kepiting tersebut), hiasan kepala yang rumit (yang membuatnya terlihat seperti burung cendrawasih yang mengalami kecelakaan industri), dan bahkan upaya membuat sandal jepit (yang langsung hancur saat pertama kali dipakai).
+
+Seruni Serak terus berlatih vokal dengan keranjangnya di gua. Nada G kres tingginya masih belum kembali, tetapi dia menemukan bahwa gaung keranjang itu sangat efektif untuk menakut-nakuti burung camar yang mencoba mencuri ikan hasil tangkapan (yang sangat langka) Bartholomeus. Ini memberinya peran baru dalam mikro-ekonomi pulau: penjaga ikan bayaran, dibayar dengan sebagian kecil tangkapan.
+
+Namun, di tengah adaptasi yang aneh ini, beberapa kejanggalan mulai muncul. Renggo Rakitan sesekali muncul entah dari mana, biasanya saat matahari terbenam, mendarat dengan perahu karet kecil alih-alih helikopter. Dia akan memberikan "tantangan" yang semakin absurd. Suatu hari, tantangannya adalah "Lomba Menyeimbangkan Keranjang di Atas Kepala Sambil Berjalan Mundur di Atas Batu Licin". Pemenangnya, Juminah (yang mengklaim keseimbangannya dibantu oleh energi kosmik keranjangnya), mendapat hadiah berupa sabun batangan kecil beraroma melati. Hadiah yang disambut dengan antusiasme yang membingungkan mengingat tidak ada air tawar yang cukup untuk mandi.
+
+Di lain waktu, tantangannya adalah "Seni Instalasi Keranjang Pantai". Para kontestan harus membuat karya seni menggunakan keranjang mereka dan benda-benda alami yang ditemukan di pantai. Klakson Klise membuat patung abstrak yang dia sebut "Kekosongan Eksistensial dalam Plastik Neon". Bartholomeus membuat model tiga dimensi dari grafik tutup botolnya. Profesor Guntur mencoba merekonstruksi siklus hidup lumut menggunakan kerang dan ranting di dalam keranjangnya. Seruni menyusun keranjangnya dan beberapa batu karang untuk menciptakan "ruang resonansi akustik" mini. Juminah, tentu saja, menciptakan replika konstelasi Pleiades menggunakan pasir berwarna dan kerikil di dasar keranjangnya. Pemenangnya? Renggo menunjuk sebuah kepiting yang secara tidak sengaja menyeret keranjang Seruni beberapa senti, menciptakan "komposisi dinamis yang tak terduga". Hadiahnya: sekaleng kecil biskuit jahe basi.
+
+Narator Basuki Baskoro semakin tidak bisa diandalkan. Dia mulai menyisipkan opini pribadi ke dalam narasinya. "Dan lihatlah Bartholomeus," katanya suatu kali, "dengan perhitungan ekonominya yang membosankan. Jelas dia tidak akan menang. Penonton lebih suka drama! Seperti Juminah, yang mungkin sebenarnya cenayang, atau hanya kurang tidur. Itu misteri! Itulah televisi!" Di lain waktu, dia mengomentari teknik kamera. "Lihat sudut pengambilan gambar ini? Brilian! Menangkap keputusasaan di mata Klakson saat anyaman sandalnya terlepas. Nominasi Emmy, saya bilang!"
+
+Kejanggalan terbesar, bagaimanapun, adalah tumpukan kaleng cat kosong berwarna magenta di ujung tanjung. Awalnya diabaikan, tumpukan itu mulai menarik perhatian. Bartholomeus mencatat bahwa jumlah kaleng itu tampaknya bertambah secara berkala. Juminah, setelah konsultasi dengan "bisikan serat"-nya, menyatakan bahwa warna magenta memiliki "frekuensi getaran yang tidak harmonis dengan energi pulau". Klakson mencoba menggunakan satu kaleng sebagai drum, menghasilkan bunyi 'tong-tong' yang menyedihkan.
+
+Suatu sore, Profesor Guntur, saat sedang meneliti jenis ganggang aneh yang tumbuh di dekat tumpukan kaleng, secara tidak sengaja menyenggol salah satu kaleng. Kaleng itu menggelinding dan menabrak batu, mengeluarkan sisa-sisa cat magenta yang ternyata masih sedikit basah. Yang lebih aneh, cat itu berbau seperti… nanas? Persis seperti aroma samar yang kadang tercium di sekitar Renggo Rakitan. Dan di dasar kaleng itu, ada label kecil yang setengah terkelupas. Profesor Guntur menyipitkan matanya. Tulisannya kecil, tapi dia bisa membacanya: "Properti Departemen Props & Perlengkapan Absurd - Divisi Realitas Alternatif."
+
+Pada saat yang hampir bersamaan, Juminah, yang sedang bermeditasi di pantai, merasakan getaran aneh dari bros kumbang kecilnya. Bros itu tiba-tiba terasa hangat. Dia melepasnya dan melihat lebih dekat. Di bawah sayap kumbang yang berkilauan itu, ada sebuah tombol mikro yang hampir tak terlihat.
+
+## Pengungkapan di Bawah Langit Jingga Palsu
+
+Minggu terakhir di Pulau Paprika Pedas dipenuhi ketegangan yang aneh. Para kontestan, yang kini kurus, sedikit gosong, dan sangat akrab dengan keterbatasan multifungsi keranjang mereka, mulai mencium ada sesuatu yang lebih dari sekadar bertahan hidup dan tantangan konyol.
+
+Penemuan Profesor Guntur tentang kaleng cat beraroma nanas dan label aneh itu menyebar di antara mereka (kecuali mungkin Klakson, yang terlalu sibuk mencoba menganyam topi anti-sinar UV dari daun kelapa dan sisa keranjang plastiknya). Bartholomeus segera memasukkan data baru ini ke dalam model mentalnya. "Jika kaleng cat adalah properti produksi," gumamnya, "dan baunya cocok dengan… sumber eksternal tertentu… maka variabel 'alam liar murni' dalam persamaan kita perlu dikalibrasi ulang secara signifikan."
+
+Juminah, sementara itu, semakin yakin dengan teori konspirasinya. Bros kumbang yang bisa ditekan itu terasa seperti kunci menuju sesuatu. Tapi apa? Dia mencoba menekannya beberapa kali, tetapi tidak terjadi apa-apa. "Mungkin perlu diaktifkan oleh frekuensi tertentu," renungnya, "Mungkin frekuensi G kres tinggi?" Dia menatap Seruni dengan penuh harap, yang hanya bisa menggeleng sedih sambil menepuk keranjangnya.
+
+Ketidakandalan narator Basuki Baskoro mencapai puncaknya. Dia mulai berbicara langsung kepada penonton seolah-olah mereka adalah teman curhatnya. "Jujur saja, penonton," katanya suatu malam, "Saya sendiri tidak tahu apa yang sebenarnya terjadi. Produser hanya memberi saya naskah yang penuh dengan kata sifat bombastis dan instruksi untuk terdengar antusias tentang keranjang. Tapi kaleng cat magenta? Bros kumbang? Ini mulai terasa seperti episode misteri yang ditulis oleh penulis komedi yang terlalu banyak minum kopi."
+
+Puncaknya terjadi pada hari ke-29. Renggo Rakitan muncul lagi, kali ini dengan perahu karet yang lebih besar, membawa sebuah peti kayu berukir rumit. "Para pejuang serat terakhir!" serunya dengan senyum paling lebar (dan paling mencurigakan) sejauh ini. "Tantangan terakhir sebelum penobatan Sang Juara Anyaman Agung! Di dalam peti ini… ada hadiah utama! Tapi, hanya satu keranjang yang bisa membukanya!"
+
+Dia meletakkan peti itu di tengah lingkaran kontestan. Peti itu tidak memiliki lubang kunci atau pegangan yang terlihat. Permukaannya halus kecuali ukiran rumit berbentuk… pola anyaman.
+
+Para kontestan bertukar pandang. Klakson mencoba mencungkilnya dengan sisa keranjang plastiknya. Nihil. Seruni mencoba menyanyikan nada tinggi ke arah peti, berharap resonansi akan membukanya. Peti itu tetap tertutup rapat. Bartholomeus mulai mengukur dimensi peti, mencoba menghitung kemungkinan mekanisme internal berdasarkan prinsip-prinsip tuas dan katrol sederhana yang bisa dibuat dari rotan.
+
+Profesor Guntur mengamati ukiran itu dengan seksama. "Pola ini…" gumamnya, "Ini bukan sekadar anyaman biasa. Ini menyerupai struktur spora dari Lycoperdon pratense raksasa, tapi dengan modifikasi aneh pada… tunggu sebentar…"
+
+Juminah melangkah maju. Dia menatap ukiran di peti, lalu menatap dasar keranjangnya. Polanya… cocok. Bukan peta bintang, bukan simbol mistis. Itu adalah kunci. "Bisikan serat itu benar," bisiknya. Dia mengangkat keranjangnya, membaliknya, dan dengan hati-hati meletakkan dasarnya di atas ukiran peti. Terdengar bunyi 'klik' yang memuaskan. Ada bagian kecil dari ukiran peti yang sedikit menonjol, pas dengan sebuah lekukan kecil di dasar keranjang Juminah – lekukan yang selama ini dia anggap sebagai cacat produksi atau tanda bintang.
+
+Tapi bukan hanya itu. Saat keranjang diletakkan, bros kumbang di kerah bajunya (yang belum dia lepas) tiba-tiba berkedip merah. Terdengar bunyi 'bip' pelan. Dan peti kayu itu terbuka dengan desisan hidrolik yang tidak terduga.
+
+Di dalamnya bukan emas, bukan piala, bukan kontrak rekaman untuk Seruni. Di dalamnya ada sebuah layar tablet besar yang menyala, menampilkan wajah seorang wanita paruh baya berkacamata dengan senyum ramah. Di bawahnya ada tulisan: "Selamat Datang di Fase Beta Program Simulasi Lingkungan Ekstrim K-7. Keranjang Anda adalah Antarmuka Biometrik Anda. Silakan laporkan bug atau anomali."
+
+Keheningan total menyelimuti pantai. Bahkan kepiting-kepiting pun berhenti mengklik.
+
+Renggo Rakitan menjatuhkan mikrofon nanasnya. "Ups," katanya pelan. "Sepertinya saya salah briefing. Ini bukan 'Anyaman Ambisi', ya?"
+
+Wanita di layar tersenyum lebih lebar. "Oh, tidak, Renggo. Anda adalah bagian dari simulasi juga. Kami sedang menguji parameter 'Pembawa Acara Realitas yang Terlalu Antusias'. Anda lulus dengan nilai B+. Sedikit terlalu banyak penggunaan gel rambut."
+
+Bartholomeus pingsan. Klakson mulai panik mencari tombol 'logout'. Seruni tiba-tiba menyanyikan nada G kres yang sempurna, nyaring, dan penuh keterkejutan. Profesor Guntur tampak senang. "Simulasi! Tentu saja! Itu menjelaskan anomali pada pertumbuhan lumut!"
+
+Juminah menatap layar, lalu ke keranjangnya, lalu ke bros kumbangnya. Pola anyaman itu bukan peta bintang, tapi semacam kode QR biologis. Bros itu adalah transmitter. Dan seluruh pengalaman "bertahan hidup" ini? Sebuah eksperimen teknologi yang sangat rumit dan absurd.
+
+"Jadi… tidak ada Juara Anyaman Agung?" tanya Klakson dengan suara gemetar.
+
+Wanita di layar terkekeh. "Oh, ada hadiahnya. Semua kontestan mendapatkan voucher diskon 15% untuk pembelian produk keranjang generasi berikutnya dari perusahaan kami, 'Anyaman Semesta Corp'. Dan Anda boleh menyimpan keranjang antarmuka biometrik Anda sebagai suvenir."
+
+Narator Basuki Baskoro tiba-tiba menyela, suaranya terdengar melalui tablet. "Tunggu! Apakah ini berarti saya tidak akan mendapatkan bonus jika ratingnya bagus? Saya sudah berjanji pada istri saya liburan ke Bali!"
+
+Wanita di layar menghela napas. "Basuki, kita sudah bicarakan ini. Anda juga bagian dari sub-rutin 'Narator Tidak Terpercaya'. Anda akan mendapatkan evaluasi kinerja standar."
+
+Di tengah kekacauan itu, Juminah Jengger menatap keranjangnya sekali lagi. Mungkin itu bukan artefak kuno atau peta bintang, tapi entah bagaimana, benda anyaman sederhana itu telah membawanya pada petualangan yang lebih aneh dari yang pernah dia bayangkan saat bekerja di perpustakaan kota. Dia tersenyum kecil. Setidaknya, dia tahu cara membuka peti aneh sekarang. Dan dia punya voucher diskon 15%. Lumayan.
+
+---
+
+**Illustration:** "A bizarre reality show scene on a weirdly orange-skied tropical island. Five contestants stand around a large, intricately carved wooden chest that has just hissed open via hydraulics. Inside is a glowing tablet screen showing a smiling middle-aged woman. The contestants look shocked/confused: one man in a tattered suit has fainted, an influencer type is frantically poking his neon plastic basket, a librarian-type woman holds her bamboo basket over the chest like a key, an old professor looks delighted, and a former opera singer is belting out a high note in astonishment. The flamboyant host in a shiny suit has dropped his pineapple-shaped microphone in surprise. Annoyed-looking land crabs wearing bottle caps watch the scene."

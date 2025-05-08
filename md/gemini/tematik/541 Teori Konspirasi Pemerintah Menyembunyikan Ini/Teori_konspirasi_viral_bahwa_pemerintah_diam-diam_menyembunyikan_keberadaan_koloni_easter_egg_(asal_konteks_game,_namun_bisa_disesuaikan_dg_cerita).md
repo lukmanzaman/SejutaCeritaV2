@@ -1,0 +1,121 @@
+# Misteri Map Cokelat Kementerian Sepele
+
+## Bab Satu: Di Mana Kertas Klip Menemukan Takdirnya (Atau Tidak)
+
+Pargono Sutisna, Kepala Sub-Sub-Bagian Penataan Kertas Klip Bekas di Kementerian Hal-Hal Sepele (Kemenhalpele), adalah seorang pria yang menemukan kepuasan dalam keteraturan. Bukan keteraturan kosmik yang megah atau keteraturan sosial yang kompleks, melainkan keteraturan yang jauh lebih mendasar dan, jujur saja, lebih bisa dicapai: keteraturan kertas klip. Baginya, memisahkan klip berkarat dari yang masih berkilau, meluruskan yang bengkok (meskipun prosedur operasional standar menyatakan klip bengkok harus dibuang melalui Formulir Pemusnahan Barang Inventaris Minor 7B-Revisi 3), dan menyusunnya berdasarkan ukuran dalam wadah plastik bening yang diberi label rapi adalah puncak pencapaian eksistensi… maaf, maksud saya, puncak pencapaian efisiensi kerja.
+
+Hari itu, Selasa Kliwon menurut kalender dinding bergambar tim sepak bola divisi tiga yang entah kenapa menjadi sponsor resmi Kemenhalpele tahun itu, adalah hari yang istimewa. Bukan karena ada peristiwa penting atau kunjungan pejabat tinggi. Bukan. Istimewa karena Pargono baru saja berhasil mencapai rasio emas dalam penataan klip ukuran sedang: 15 baris vertikal dan 24 baris horizontal, membentuk persegi panjang sempurna di dalam Laci Nomor 4 Kabinet Arsip Kode Gamma-Tujuh. Sebuah prestasi yang, menurut perhitungannya yang cermat, akan menghemat waktu pencarian klip rata-rata 0,03 detik per permintaan. Multiplikasi dengan potensi frekuensi permintaan (sekitar 2-3 kali per semester, jika ada audit mendadak), ini adalah lompatan kuantum dalam produktivitas departemen. Setidaknya, begitulah Pargono meyakinkan dirinya sendiri saat mengagumi karyanya di bawah sorot lampu neon kantor yang berdengung monoton.
+
+Sebagai hadiah atas pencapaian ini, Pargono memutuskan untuk melakukan sesuatu yang sedikit di luar kebiasaan: merapikan tumpukan map tua berdebu di rak paling bawah, area yang biasanya dihindari karena dihuni oleh koloni tungau debu yang sangat teritorial dan beberapa fosil cicak yang mungkin berasal dari era pra-reformasi birokrasi. Di sanalah, terjepit di antara "Laporan Studi Banding Penggunaan Tinta Stempel Warna Biru Dongker vs. Biru Laut di Kantor Kecamatan Antah Berantah (1987)" dan "Risalah Rapat Koordinasi Penentuan Arah Kiblat Musholla Lantai 3 (Hasil Tidak Meyakinkan)", ia menemukannya.
+
+Sebuah map berwarna manila kusam, sedikit lebih tebal dari yang lain, dengan label tulisan tangan yang buru-buru namun tegas: "PROYEK: TELUR PASKAH - SANGAT RAHASIA SEKALI (JANGAN DIBACA!)".
+
+Perintah "JANGAN DIBACA!" bagi seorang birokrat seperti Pargono memiliki efek psikologis yang aneh. Itu bukan larangan absolut, melainkan tantangan terselubung terhadap otoritasnya sebagai pengelola arsip (meskipun hanya arsip kertas klip). Lagipula, bagaimana ia bisa mengarsipkan sesuatu dengan benar jika ia tidak tahu isinya? Bagaimana jika isinya memerlukan formulir klasifikasi keamanan khusus (Formulir 88-C Rahasia atau 88-D Sangat Rahasia)? Ketidaktahuan adalah musuh keteraturan. Dan Pargono adalah Ksatria Keteraturan, bersenjatakan stapler flamingo pink kesayangannya yang ia beri nama "Pinky".
+
+Dengan hati-hati (karena debu, bukan karena kerahasiaan), Pargono membuka map itu. Isinya bukan dokumen resmi yang ia kenal. Tidak ada kop surat, tidak ada nomor surat, tidak ada tanda tangan basah pejabat eselon II ke atas. Hanya selembar kertas grafik usang, seperti yang digunakan anak sekolah untuk pelajaran matematika, dengan beberapa coretan pensil samar. Ada gambar denah kasar yang tampak seperti labirin, beberapa angka koordinat yang tidak masuk akal (-17.88.90 , Lintang Kertas HVS), dan sebuah catatan kecil di pojok kanan bawah: "Lokasi Spesimen C-0KL4T. Akses via Lorong Ventilasi Belakang Gudang Arsip Non-Aktif Wing Z. Kata Sandi: 'Roti Buaya Rasa Keju'."
+
+Pargono mengerutkan kening. "Spesimen C-0KL4T"? Ini pasti kode. Birokrasi gemar sekali menggunakan kode. C-0KL4T… Cokelat! Tentu saja! Ini pasti berkaitan dengan pengadaan konsumsi rapat. Kementerian memang terkenal boros dalam hal kudapan. Mungkin ini adalah proyek rahasia untuk mencari vendor cokelat batangan termurah namun dengan kualitas premium? Sebuah 'Telur Paskah' bagi departemen logistik? Masuk akal. Gudang Arsip Non-Aktif Wing Z memang dekat dengan dapur pantry lantai bawah. Dan "Roti Buaya Rasa Keju"? Itu pasti merek atau jenis kudapan favorit pejabat tertentu yang harus disertakan dalam paket pengadaan.
+
+Pargono merasa secercah semangat investigasi (versi birokrat, yang lebih mirip audit internal) menyala dalam dirinya. Ini kesempatan untuk berkontribusi lebih dari sekadar menata kertas klip. Ia akan memecahkan misteri pengadaan cokelat ini dan mungkin, mungkin saja, mendapatkan promosi ke Sub-Sub-Bagian Verifikasi Faktur Kudapan. Sebuah lompatan karier yang signifikan.
+
+Tanpa menyadari bahwa rasa penasarannya yang salah arah baru saja memicu serangkaian alarm senyap di sudut paling paranoid dan paling tidak efisien dari aparatur negara, Pargono dengan hati-hati melipat kembali kertas grafik itu, memasukkannya ke saku kemeja batiknya, dan menutup map "JANGAN DIBACA!" itu dengan perasaan puas. Ia menaruhnya kembali ke tumpukan, tepat di sebelah laporan tinta stempel. Tugas pertamanya: mengunjungi Gudang Arsip Non-Aktif Wing Z saat istirahat makan siang. Mungkin ada sampel gratis.
+
+Sementara itu, di sebuah kantor tanpa jendela yang terletak tiga lantai di bawah tanah, di markas besar Badan Koordinasi Penyembunyian Fenomena Aneh (BKPFA) – sebuah badan yang keberadaannya bahkan lebih rahasia daripada resep rahasia sambal terasi warung makan di sebelah gedung parlemen – sebuah lampu merah kecil mulai berkedip di konsol mahoni besar milik Dra. Hj. Esmeralda Kusumaningtyas, M.Hum., M.Sc., Ph.D. (cand.).
+
+"Status Merah Muda di Sektor Kemenhalpele, Sub-Sektor Arsip Minor," sebuah suara robotik monoton mengumumkan dari interkom. "Terdeteksi akses tidak sah terhadap Dokumen Kode Paskah-Charlie-Nol-Kilo-Lima-Alfa-Tango."
+
+Dra. Esmeralda, seorang wanita paruh baya dengan sanggul sekokoh benteng pertahanan dan kacamata berbingkai tanduk yang bisa digunakan sebagai senjata tumpul dalam keadaan darurat, menghentikan sejenak aktivitasnya (yaitu, mencoba membuka bungkus permen jahe dengan pinset steril). Matanya menyipit. "Kemenhalpele? Kementerian Hal-Hal Sepele? Siapa gerangan makhluk kurang kerjaan yang berani mengusik Proyek Telur Paskah?" gumamnya. "Aktifkan Protokol Pembungkaman Level Gamma-Tiga. Kirim tim observasi pasif. Dan siapkan Formulir Mutasi Darurat Antar-Divisi Tak Relevan. Kita punya potensi kebocoran!"
+
+Lampu merah muda itu terus berkedip, memantulkan cahaya ganjil pada koleksi bola salju berisi miniatur bencana alam milik Dra. Esmeralda. Operasi penutupan paling absurd dalam sejarah birokrasi Indonesia baru saja dimulai. Dan Pargono Sutisna, sang pemicu, sama sekali tidak menyadarinya. Dia masih memikirkan kemungkinan rasa cokelat batangan: dark, milk, atau white? Mungkin ada varian rasa rendang? Kementerian memang suka aneh-aneh.
+
+## Bab Dua: Investigasi Cokelat dan Konspirasi Nyai
+
+Perjalanan Pargono menuju Gudang Arsip Non-Aktif Wing Z adalah sebuah epik tersendiri dalam skala mikro-birokratis. Ia harus mengisi Formulir Izin Meninggalkan Meja Kerja Sementara (Form 12-IMMK), mendapatkan paraf dari Kepala Seksi Penilaian Kinerja Stapler (yang sedang cuti sakit gigi, sehingga harus digantikan oleh Pelaksana Harian yang hanya mau memberi paraf setelah Pargono membantunya menyusun ulang koleksi perangko edisi terbatas miliknya), dan menavigasi lorong-lorong Kemenhalpele yang membingungkan, yang tampaknya sengaja didesain oleh arsitek yang dibayar per tikungan.
+
+Sebagai narator yang bertanggung jawab (setidaknya menurut standar Pargono sendiri), penting untuk dicatat bahwa lorong-lorong ini dilapisi ubin teraso pecah seribu warna krem pudar, dindingnya dihiasi oleh poster-poster motivasi yang sudah menguning ("Hari Ini Harus Lebih Baik Dari Kemarin, Kecuali Jika Kemarin Sudah Cukup Baik Sesuai Target Kinerja Minimal"), dan udaranya beraroma campuran unik antara kamper, debu arsip, dan sisa aroma makan siang kemarin (kemungkinan besar tumis pare).
+
+Akhirnya, setelah melewati Divisi Penggandaan Dokumen yang selalu berisik dan Divisi Pengembangan Sumber Daya Kapur Barus yang sunyi senyap, Pargono tiba di depan pintu kayu reyot bertuliskan "Gudang Arsip Non-Aktif Wing Z - Dilarang Masuk Tanpa Izin Tertulis dari Kepala Biro Umum atau Perwakilan Sahnya". Pintu itu tidak terkunci. Tentu saja tidak. Kunci terakhirnya mungkin hilang bersamaan dengan semangat reformasi birokrasi awal tahun 2000-an.
+
+Di dalam, suasana lebih pengap dan gelap. Rak-rak besi penuh dengan map dan boks kardus berlabel samar seperti "Lain-lain", "Dokumen Tidak Jelas", atau "Milik Siapa Ini?". Pargono menyalakan senter dari ponsel jadulnya (fitur yang paling sering ia gunakan selain kalkulator). Sesuai petunjuk di kertas grafik misterius itu, ia mencari lorong ventilasi di bagian belakang.
+
+Dan memang ada. Sebuah lubang ventilasi persegi, sekitar satu meter kali satu meter, tertutup kisi-kisi logam berkarat. Tampak terlalu kecil untuk dilewati orang dewasa normal. Tapi Pargono, yang bertahun-tahun duduk membungkuk di depan meja kerja telah memberinya fleksibilitas tulang belakang yang mengejutkan (dan sedikit bungkuk permanen), merasa tertantang. "Ini pasti jalan pintas rahasia ke gudang cokelat," pikirnya. Logika seorang birokrat memang bekerja dengan cara yang misterius.
+
+Dengan sedikit usaha, kisi-kisi itu terlepas. Pargono menyorotkan senternya ke dalam. Gelap, berdebu, dan berbau seperti kaus kaki lama yang dilupakan. Terdengar suara-suara aneh dari dalam – semacam gesekan ritmis dan gumaman pelan. "Pasti mesin pendingin khusus untuk cokelat premium," Pargono menyimpulkan dengan penuh keyakinan.
+
+Ia ragu sejenak. Ini terasa sedikit… tidak prosedural. Tapi rasa penasaran (dan bayangan cokelat gratis) mengalahkan keraguannya. Dengan hati-hati, ia mulai merangkak masuk ke dalam lorong ventilasi yang sempit itu, memastikan Pinky, stapler flamingo pink kesayangannya, terselip aman di saku dadanya. Tanpa ia sadari, saat ia meronta masuk, Pinky sedikit tersangkut dan jatuh keluar dari sakunya, mendarat tanpa suara di lantai gudang yang berdebu, tepat di dekat pintu masuk lorong ventilasi. Sebuah detail kecil yang terlupakan dalam misi pencarian cokelatnya.
+
+Sementara Pargono berjibaku dengan debu dan jaring laba-laba di dalam sistem ventilasi Kemenhalpele, di dunia maya, badai lain sedang terjadi. Brenda "Nyai Konspirasi" Latuconsina, seorang influencer dengan sejuta pengikut dan teori konspirasi untuk setiap hari dalam seminggu, baru saja mendapatkan 'bocoran' panas. Sumbernya? Seorang pegawai magang di bagian fotokopi Kemenhalpele yang tidak sengaja mendengar percakapan panik di telepon tentang "Spesimen C-0KL4T" dan "aktivasi protokol gamma".
+
+Brenda, dengan imajinasi liar yang didukung oleh kafein dosis tinggi dan algoritma media sosial, segera menyusun narasinya. "PEMIRSA SETIA NYAI!" ia memulai sesi live streaming-nya dengan mata melotot dan latar belakang peta dunia yang ditandai dengan pin-pin merah di lokasi-lokasi 'misterius' (termasuk pabrik tahu di dekat rumahnya). "BARU SAJA DAPAT INFO A1 DARI SUMBER TERPERCAYA! PEMERINTAH, MELALUI KEMENTERIAN YANG PURA-PURA SEPELE ITU, TERNYATA MENYEMBUNYIKAN KOLONI ALIEN! YA, ALIEN! Kodenya C-0KL4T! Mungkin karena mereka makan cokelat? Atau warna kulit mereka seperti cokelat? Atau mereka datang dari planet Coklatoria di gugus bintang Kakao Mayor? INTINYA, MEREKA ADA DI BAWAH TANAH GEDUNG PEMERINTAHAN! BANGUN! BUKA MATA KALIAN! #AlienCokelat #KonspirasiKemenhalpele #NyaiUngkapFakta"
+
+Dalam hitungan menit, tagar #AlienCokelat menjadi trending topic. Netizen berbondong-bondong membagikan teori mereka sendiri: alien itu reptilian yang menyamar, mereka mengendalikan pasokan cokelat dunia, mereka adalah dalang di balik kenaikan harga bahan bakar. Kegilaan viral telah dimulai.
+
+Di kantor BKPFA, Dra. Esmeralda semakin pusing. Bukan hanya harus melacak satu pegawai rendahan yang tersesat, kini ia juga harus menangani badai misinformasi di media sosial. "Gamma-Tiga tidak cukup!" perintahnya ke interkom. "Naikkan ke Protokol Pembungkaman Delta-Dua! Aktifkan tim siber untuk 'mengelola' narasi online. Sebarkan disinformasi tandingan – katakan itu hanya simulasi latihan kebakaran internal dengan tema 'invasi alien ramah lingkungan'. Dan segera temukan Sutisna itu sebelum dia benar-benar menemukan… yah, itu."
+
+Dra. Esmeralda kemudian mengeluarkan serangkaian memo internal yang membingungkan. Pargono Sutisna secara resmi 'dimutasi' ke Divisi Pengarsipan Debu di Sub-Direktorat Pemeliharaan Kebersihan Statis, sebuah posisi yang bahkan tidak ada sampai lima menit yang lalu. Tujuannya jelas: mengisolasi Pargono di area paling tidak penting dan paling berdebu di gedung, jauh dari potensi penemuan lebih lanjut. Ironisnya, Divisi Pengarsipan Debu yang baru dibentuk itu berlokasi persis di sebelah Gudang Arsip Non-Aktif Wing Z. Birokrasi, dalam kebijaksanaannya yang tak terbatas, terkadang bisa menjadi sekutu yang tidak disengaja bagi kekacauan.
+
+Namun, Pargono tidak tahu menahu tentang mutasi mendadaknya atau tentang status barunya sebagai buronan internal BKPFA dan pahlawan tak sengaja para penganut teori konspirasi alien cokelat. Dia masih merangkak di dalam lorong ventilasi yang gelap, mengikuti suara gumaman yang semakin jelas, masih yakin bahwa di ujung sana menanti surga cokelat batangan. Ia bahkan tidak menyadari bahwa stapler flamingo pink kesayangannya, Pinky, kini tergeletak sendirian di lantai gudang, kakinya yang panjang dan kurus sedikit mengganjal kisi-kisi ventilasi yang tadi ia buka, mencegahnya menutup kembali sepenuhnya. Sebuah pintu kecil menuju kekacauan tetap terbuka.
+
+## Bab Tiga: Pertemuan Tingkat Tinggi di Kota Miniatur
+
+Lorong ventilasi itu ternyata lebih panjang dan berliku dari perkiraan Pargono. Udara semakin pengap, tapi suara-suara aneh itu semakin jelas. Bukan lagi sekadar gumaman, tapi seperti… percakapan? Mungkin para pekerja sedang mendiskusikan varian rasa cokelat terbaru? Pargono mulai membayangkan dirinya memberikan masukan ahli berdasarkan pengalamannya mencicipi berbagai merek cokelat murah dari warung dekat kantor.
+
+Akhirnya, setelah melewati tikungan terakhir yang dilapisi sesuatu yang terasa mencurigakan seperti lumut kering, Pargono melihat cahaya remang-remang di depan. Sumber cahaya itu berasal dari sebuah celah ventilasi lain yang mengarah ke bawah. Dengan hati-hati, ia mengintip.
+
+Apa yang dilihatnya membuat otaknya yang terbiasa dengan formulir dan kertas klip mengalami error sementara. Di bawah sana, terhampar sebuah ruangan luas yang diterangi lampu-lampu kecil. Tapi bukan ruangan biasa. Ruangan itu dipenuhi oleh… sebuah kota miniatur. Sangat detail. Ada replika Monas kecil, gedung DPR/MPR versi mungil, rumah-rumah Betawi kuno, bahkan warteg mini dengan tulisan "Sedia Nasi Rames & Es Teh Manis" yang nyaris tak terbaca. Skalanya luar biasa.
+
+Namun, bukan itu yang paling aneh. Yang paling aneh adalah penghuni kota miniatur itu. Bergerak, berbicara, berinteraksi, adalah puluhan action figure karakter sinetron Indonesia era 90-an. Pargono mengenali mereka semua: Si Doel dengan kemeja flanelnya sedang berdebat sengit dengan Lupus yang memakai jambul khasnya di depan replika rumah Mak Nyak. Jin dari serial Jin & Jun tampak melayang-layang (dengan bantuan benang nilon yang sangat halus, Pargono mencatat dalam hati – efisiensi!) di atas replika gedung Sarinah. Ada juga Sarah dan Zaenab yang sedang duduk minum teh di teras miniatur, sementara Mandra terlihat sedang mencoba memperbaiki oplet mainan yang mogok.
+
+Mereka sedang… rapat? Ya, sepertinya begitu. Mereka berkumpul di alun-alun miniatur kota, di depan replika Istana Negara yang terbuat dari karton tebal.
+
+"Rating kita terus turun, Doel!" seru Lupus dengan gaya bicaranya yang khas, sambil merapikan jambul plastiknya. "Anak-anak zaman sekarang lebih suka nonton influencer pamer barang mewah daripada kisah moral tentang kerja keras dan cinta segitiga sederhana!"
+
+Si Doel menghela napas plastiknya. "Aye juga bingung, Pus. Udah coba kita bikin plot twist baru: Babe Sabeni ternyata agen rahasia KGB yang menyamar jadi supir oplet. Tapi kata tim penulis miniatur, itu terlalu out of character."
+
+"Bagaimana kalau kita kolaborasi?" usul Jin dari atas. "Jin & Jun featuring Keluarga Cemara? Atau Wiro Sableng ikut audisi Indonesian Idol Miniatur?"
+
+Pargono ternganga. Ini… ini bukan gudang cokelat. Ini… sesuatu yang lain. Sesuatu yang aneh. Sesuatu yang… tidak ada formulirnya. Otaknya mencoba memproses. Spesimen C-0KL4T… Koloni? Telur Paskah? Mungkinkah ini yang dimaksud map itu? Sebuah diorama hidup raksasa berisi karakter sinetron klasik? Tapi kenapa? Dan kenapa dirahasiakan? Apakah ini semacam proyek pelestarian budaya yang sangat, sangat aneh?
+
+Konsentrasinya buyar ketika ia mendengar suara langkah kaki tergesa-gesa dari arah lorong ventilasi yang tadi ia masuki. Suara sepatu hak tinggi yang beradu dengan logam. Lalu suara benturan pelan dan umpatan tertahan.
+
+"Bodoh! Siapa yang meninggalkan stapler flamingo ini di sini?!" terdengar suara wanita yang tajam dan berwibawa, namun terdengar panik. "Dia pasti sudah masuk! Tim Delta, kepung area diorama! Jangan sampai subjek keluar! Dan demi Tuhan, jangan sampai ada yang menginjak replika rumah Engkong Ali!"
+
+Pargono panik. Mereka mencarinya! Tapi kenapa? Apa salahnya mencari cokelat? Dalam kepanikannya, ia kehilangan keseimbangan. Tangannya terpeleset dari kisi-kisi ventilasi. Dengan teriakan tertahan yang lebih mirip suara decitan tikus terjepit, Pargono Sutisna, Kepala Sub-Sub-Bagian Penataan Kertas Klip Bekas (dan kini juga Pejabat Sementara Divisi Pengarsipan Debu), jatuh dari lorong ventilasi.
+
+Ia mendarat dengan bunyi 'gedebuk' yang tidak elegan di tengah-tengah alun-alun miniatur, tepat di antara Si Doel dan Lupus, merobohkan beberapa miniatur pohon palem dan membuat Jin terhuyung-huyung di benangnya.
+
+Keheningan melanda kota miniatur itu. Semua action figure menatap Pargono dengan mata plastik mereka yang terbelalak. Si Doel menjatuhkan miniatur gelas kopinya. Lupus lupa merapikan jambulnya.
+
+"Eh… permisi," Pargono tergagap, mencoba bangkit sambil merapikan kemeja batiknya yang kusut. "Maaf mengganggu rapatnya. Apakah… apakah ada yang punya cokelat?"
+
+Sebelum ada yang sempat menjawab (atau mungkin sebelum otak plastik mereka selesai memproses intrusi raksasa ini), pintu darurat di ujung ruangan terbuka dengan kasar. Dra. Hj. Esmeralda Kusumaningtyas masuk, diikuti oleh dua orang berpakaian serba hitam dengan kacamata hitam (meskipun di dalam ruangan bawah tanah yang remang). Wajah Dra. Esmeralda merah padam karena marah dan panik.
+
+"SUTISNA!" bentaknya, suaranya menggema di ruangan itu. "Apa yang kau lakukan di sini?! Kau telah melanggar setidaknya tujuh belas peraturan kerahasiaan internal dan mengganggu aset cagar budaya tak benda yang sangat sensitif!"
+
+Pargono bingung. "Aset cagar budaya? Tapi saya kira ini gudang cokelat…"
+
+"Cokelat?!" Dra. Esmeralda tampak seperti akan meledak. "Ini Proyek Telur Paskah! Koloni Spesimen C-0KL4T! Ciptaan Otentik Karakter Legendaris Terpadu! Sebuah mahakarya pelestarian nostalgia nasional yang dibangun diam-diam selama tiga dekade terakhir! Dan kau masuk begitu saja mencari cokelat?!"
+
+Tepat pada saat itu, kekacauan mencapai tingkat absurditas baru. Dari pintu darurat yang masih terbuka, menyelinap masuk sesosok figur lain. Brenda "Nyai Konspirasi" Latuconsina, dengan ponsel di tangan, sudah dalam mode live streaming. Rupanya ia berhasil mengikuti salah satu agen BKPFA yang panik atau mungkin hanya salah belok saat mencari toilet terdekat (fasilitas yang terkenal sulit ditemukan di gedung-gedung pemerintah).
+
+"PEMIRSA NYAI! INI DIA BUKTINYA!" seru Brenda ke ponselnya, matanya melotot tak percaya pada pemandangan di depannya. "PEMERINTAH BUKAN HANYA MENYEMBUNYIKAN ALIEN COKELAT! MEREKA JUGA MEMPERBUDAK PERADABAN KUNO YANG TELAH MENYUSUT! LIHAT! MEREKA DIPAKSA MEMBANGUN KOTA MINIATUR! INI KEJAHATAN KEMANUSIAAN ANTAR-SPESIES!"
+
+Ia mengarahkan kameranya ke Si Doel, Lupus, dan Pargono yang masih kebingungan. "SAKSIKAN! RAKSASA PENJAGA DAN PARA BUDAK MINIATUR YANG TERTINDAS!"
+
+Dra. Esmeralda memijat pelipisnya. Ini bencana. Kebocoran level Omega. Reputasi BKPFA (yang secara teknis tidak ada) berada di ujung tanduk. Para action figure mulai panik. Jin berputar-putar tak terkendali di benangnya. Mandra secara refleks bersembunyi di balik oplet mainannya.
+
+Pargono, entah bagaimana, di tengah kekacauan ini, otaknya mulai bekerja kembali ke mode birokratis. "Ibu Dra. Esmeralda," katanya dengan nada datar, "Melihat situasi ini, mungkin sebaiknya kita segera membuat Berita Acara Kejadian Luar Biasa dan membentuk Tim Investigasi Internal untuk menentukan langkah selanjutnya sesuai prosedur yang berlaku?"
+
+Dra. Esmeralda menatap Pargono. Ada secercah… bukan kekaguman, tapi mungkin keterkejutan atas ketenangannya yang absurd. Di tengah invasi influencer, kepanikan action figure, dan potensi skandal nasional, Pargono Sutisna masih berpikir tentang Berita Acara. Mungkin… mungkin orang ini tidak seberbahaya yang ia kira. Mungkin dia hanya… seorang birokrat sejati.
+
+"Berita Acara?" Dra. Esmeralda bergumam. Lalu matanya berbinar dengan ide cemerlang khas birokrasi. "Ya! Tentu saja! Sutisna, kau benar! Kita perlu dokumentasi!" Ia berpaling ke agen-agennya. "Amankan pintu! Tangkap influencer itu – gunakan Formulir Penahanan Sementara Subjek Sipil Pengganggu Keamanan Internal! Dan Sutisna," ia menoleh kembali ke Pargono, "Kau… kau ditunjuk sebagai Ketua Tim Pencatatan Aset dan Penilaian Situasi Darurat Diorama Sinetron Klasik!"
+
+Pargono mengerjap. Ketua Tim? Ini… ini promosi! Jauh lebih baik dari Sub-Sub-Bagian Verifikasi Faktur Kudapan! "Siap, laksanakan, Ibu!" jawabnya sigap, tanpa menyadari bahwa 'jabatan' itu baru saja diciptakan di tempat untuk membuatnya sibuk dan tidak bertanya lebih lanjut.
+
+Sementara agen-agen BKPFA mencoba menangkap Brenda yang lincah berlari di antara miniatur gedung sambil terus live streaming ("MEREKA MENCOBA MEMBUNGKAM KEBENARAN! NYAI TIDAK TAKUT! #SaveAlienMiniatur #PemerintahRepresif"), Pargono mengeluarkan buku catatan kecil dan pulpen dari sakunya. Tugas pertamanya: mendata kondisi miniatur rumah Mak Nyak pasca-insiden pendaratan daruratnya. Keteraturan harus ditegakkan, bahkan di tengah koloni action figure sinetron yang hidup.
+
+Di luar, di lantai gudang arsip yang berdebu, Pinky si stapler flamingo pink tergeletak sendirian, kakinya masih sedikit mengganjal kisi-kisi ventilasi, menjadi saksi bisu nan absurd atas terungkapnya salah satu rahasia negara yang paling tidak penting namun paling aneh. Mungkin suatu hari nanti, ia akan dimasukkan ke dalam arsip sebagai Barang Bukti Kode SF-01 (Stapler Flamingo). Tapi untuk saat ini, ia hanya sebuah stapler. Yang kebetulan berwarna pink dan berbentuk flamingo. Dan mungkin sedikit berjasa (atau bersalah) dalam mengungkap keberadaan Koloni Spesimen C-0KL4T.
+
+---
+
+**Illustration:** "An absurdly detailed diorama of a miniature Indonesian city populated by living 1990s soap opera action figures (like Si Doel with his flannel shirt, Lupus with his iconic hair, Jin from Jin & Jun floating awkwardly on thin strings) having a serious meeting that has been abruptly interrupted. In the foreground, a bewildered, nebbish Indonesian bureaucrat in a drab, slightly-too-large batik uniform (Pargono) has just crash-landed into the scene, looking confusedly around while holding a small notebook and pen, trying to restore order amidst the chaos. Tiny model palm trees are knocked over around him. In the background, a panicked, stern-faced female official in a severe dark suit and a tight bun (Dra. Esmeralda) is barking orders at two men in black suits who are clumsily trying to chase a frantic social media influencer (Brenda) filming everything with her phone as she dodges miniature buildings. The scene is set in a dimly lit, vast underground room resembling a forgotten archive. Style: humorous, slightly surreal, highly detailed, capturing the chaotic moment of discovery."

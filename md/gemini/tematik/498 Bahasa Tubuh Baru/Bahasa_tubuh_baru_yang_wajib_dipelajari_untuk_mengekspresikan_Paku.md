@@ -1,0 +1,107 @@
+# Gerakan Esensial Materi Ferrous Menusuk
+
+Gendhis Pusponegoro menatap surat di tangannya dengan ekspresi yang biasanya hanya muncul ketika seseorang mencoba menjelaskan aturan permainan papan yang melibatkan dadu bersisi tujuh belas dan konsep perjalanan waktu kausal. Surat itu resmi, berkop lambang aneh yang tampak seperti persilangan antara gurita yang mencoba bermain terompet dan diagram rangkaian listrik yang salah sambung. Lambang Institut Komunikasi Non-Verbal Terapan (IKNVT), demikian tertulis di bawahnya dengan jenis huruf yang terlalu antusias.
+
+Isi surat itulah yang membuat alis Gendhis bertaut seperti dua ulat bulu yang sedang bernegosiasi batas wilayah. Ia, Gendhis Pusponegoro, warga negara biasa yang pencapaian puncaknya minggu itu adalah berhasil memasak nasi tanpa membuatnya menjadi bubur atau kerak gosong, diwajibkan mengikuti "Kursus Sertifikasi Bahasa Tubuh Elementer: Modul Paku Tingkat Dasar (Kode: PKU-001)". Wajib. Ada penekanan di sana, mungkin dicetak miring atau digarisbawahi oleh mesin cetak birokrasi yang terlalu bersemangat.
+
+"Bahasa tubuh... paku?" gumam Gendhis pada cicak yang kebetulan sedang merenung di dinding dapur. Cicak itu, tampaknya lebih bijak dalam komunikasi non-verbal, hanya mengedipkan matanya perlahan, sebuah gestur yang bisa berarti apa saja mulai dari "Saya setuju, itu konyol" hingga "Ada nyamuk enak di dekat telinga kirimu."
+
+Gendhis awalnya mengira ini semacam penipuan canggih. Mungkin langkah berikutnya adalah diminta mentransfer sejumlah uang untuk "materi kursus eksklusif" berupa PDF berisi gambar-gambar paku. Atau mungkin ini lelucon rumit dari teman kantornya, Joko, yang humornya sekering kerupuk yang dibiarkan terbuka selama musim kemarau. Tapi cap resmi dan ancaman halus di bagian bawah surat—denda administratif setara harga sepeda motor bekas, potensi pencabutan lisensi memelihara kaktus hias (yang Gendhis bahkan tidak tahu dia memilikinya), dan kemungkinan akun media sosialnya dibanjiri resep masakan berbahan dasar lobak—membuatnya berpikir ulang. Mungkin ini nyata. Mungkin, di suatu tempat di labirin birokrasi yang tak terduga, seseorang memutuskan bahwa kemampuan mengekspresikan 'paku' melalui gestur adalah keterampilan hidup yang esensial.
+
+## Hari Pertama Kekakuan Artifisial
+
+Gedung IKNVT terletak terjepit di antara toko ban vulkanisir dan warung soto yang aromanya terus-menerus berperang dengan bau karet terbakar. Bangunannya sendiri tampak seperti hasil eksperimen arsitektur yang gagal, memadukan gaya minimalis brutal dengan atap joglo yang dipasang miring. Di dalamnya, suasana lebih mirip gudang mebel yang menyerah pada kekacauan daripada sebuah institusi pendidikan.
+
+Gendhis duduk di kursi plastik yang tidak nyaman, dikelilingi oleh calon-calon ahli bahasa tubuh paku lainnya. Ada seorang ibu paruh baya, Bu Retno, yang tampak luar biasa antusias, sesekali mempraktikkan gerakan menusuk imajiner ke udara sambil bergumam tentang "aplikasi pada pemasaran kue lapis legit". Di sebelahnya, Pak Tejo, seorang pria berkumis tebal, menatap kosong ke depan, jelas dikirim oleh atasannya yang mungkin baru membaca artikel motivasi tentang "komunikasi disruptif". Seorang remaja dengan headphone besar tertidur pulas di sudut, mungkin secara tidak sadar sedang mengekspresikan 'paku yang tertidur lelap di dalam kotak peralatan'.
+
+Di depan kelas, berdiri seorang pria kurus kering dengan kacamata setebal dasar botol soda. Jasnya sedikit kebesaran, dasinya agak miring, tapi matanya berkilat dengan semangat fanatik yang biasanya hanya ditemukan pada kolektor perangko langka atau orang yang yakin bumi itu datar dan berbentuk seperti piring terbang. Dialah Profesor Agastya Martopangrawit, M.Knv.T. (Master Komunikasi non-verbal Terapan), sang maestro paku.
+
+"Selamat datang, para pionir komunikasi kinestetik!" sapanya, suaranya nyaring dan sedikit bergetar, seolah-olah pita suaranya sendiri terbuat dari paku yang baru dipalu. "Hari ini, Anda memulai perjalanan transformatif untuk menguasai salah satu elemen komunikasi purba yang paling disalahpahami: ekspresi gestural dari ferrous fastening device—atau yang lebih dikenal sebagai... paku!"
+
+Profesor Agastya kemudian meluncurkan presentasi PowerPoint yang menampilkan slide demi slide gambar paku dalam berbagai bentuk dan ukuran, diselingi diagram anatomi manusia dengan panah-panah rumit menunjuk ke berbagai sendi dan otot. Ia menjelaskan dengan penuh semangat bagaimana 'paku' bukan sekadar benda logam runcing, tetapi metafora kuat untuk keteguhan, penetrasi gagasan, stabilitas struktural dalam dinamika kelompok, dan bahkan, dalam beberapa interpretasi esoteris, kondisi spiritual tertentu.
+
+"Bayangkan," katanya, "Anda sedang rapat penting. Anda ingin menyampaikan bahwa argumen Anda kokoh, tak tergoyahkan! Apa yang Anda lakukan? Mengatakan 'Argumen saya kokoh'? Terlalu verbal! Terlalu... biasa! Tapi dengan menguasai 'Gestur Paku Baja Menancap Sempurna'—" Profesor mendemonstrasikan gerakan kaku dengan lengan lurus, jari telunjuk menunjuk ke bawah, dan ekspresi wajah sekeras beton— "Audiens akan merasakan kekuatan argumen Anda secara visceral!"
+
+Ia juga sempat menyinggung tentang artefak linguistik-kinestetik legendaris, 'Paku Keramat Pringgodani', sebuah paku kuno yang konon gerakannya mampu menyelesaikan sengketa tanah atau bahkan meredakan badai. "Tentu saja, itu tingkat lanjut," katanya cepat, "Kita mulai dari dasar." Gendhis samar-samar teringat pernah melihat paku aneh berkarat dengan ukiran tak jelas di laci meja peninggalan kakeknya. Ah, mungkin hanya paku biasa.
+
+Latihan pertama adalah 'Paku Kecil Lurus'. Instruksinya: Jari telunjuk kaku menunjuk lurus ke depan, siku membentuk sudut 90 derajat, tatapan mata fokus pada satu titik imajiner di dinding seberang, napas ditahan selama tiga detik. Kedengarannya sederhana. Praktiknya adalah bencana komedi. Gendhis merasa seperti sedang mencoba meniru robot yang rusak. Bu Retno terlalu bersemangat, jarinya gemetar. Pak Tejo melakukannya dengan lesu, lebih mirip orang menunjuk arah toilet. Remaja di sudut masih tertidur, mungkin mengekspresikan 'paku yang hilang'.
+
+"Tidak, tidak, tidak!" seru Profesor Agastya, mondar-mandir dengan cemas. "Kekakuannya kurang terasa! Bayangkan Anda adalah paku itu sendiri! Dingin, keras, bertujuan! Jari Anda adalah ujung paku! Rasakan potensi penetrasinya!"
+
+Diskusi absurd pun terjadi. "Profesor," tanya Bu Retno, "Apakah sudut kemiringan pergelangan tangan mempengaruhi makna? Misalnya, apakah sedikit miring ke kiri berarti 'paku untuk kayu lunak'?"
+
+"Pertanyaan bagus, Ibu Retno!" jawab Profesor, wajahnya berseri-seri. "Presisi adalah kunci! Kemiringan 5 derajat ke kiri memang bisa diinterpretasikan sebagai 'paku kayu', tapi hati-hati! Jika lebih dari 7 derajat, itu bisa disalahartikan sebagai 'paku yang sedikit bengkok karena mengenai mata kayu keras', yang menyiratkan keraguan!"
+
+Gendhis hanya bisa menunduk, mencoba menyembunyikan tawa gugupnya. Ini akan menjadi minggu-minggu yang sangat, sangat panjang.
+
+## Eskalasi Paku dan Keputusasaan
+
+Minggu-minggu berikutnya berjalan persis seperti yang Gendhis khawatirkan, hanya saja jauh lebih absurd. Materi kursus PKU-001 berkembang dari 'Paku Kecil Lurus' ke tingkat kerumitan yang membuat teori relativitas Einstein tampak seperti instruksi merakit mainan anak-anak. Ada 'Gestur Paku Bengkok Akibat Salah Palu', yang melibatkan kemiringan kepala janggal dan kerutan dahi asimetris. Ada 'Ekspresi Halus Paku Berkarat', dicapai dengan sedikit mengernyitkan hidung dan mengeluarkan desahan nyaris tak terdengar yang meniru suara korosi. Favorit Profesor Agastya adalah 'Manuver Paku Payung Mendesak', sebuah gerakan melebarkan jari-jari tangan secara tiba-tiba sambil sedikit melompat, yang seharusnya menyimbolkan kebutuhan mendesak untuk menempelkan pengumuman penting di papan gabus.
+
+Gendhis berjuang keras. Koordinasinya payah, dan otaknya menolak untuk menerima bahwa mengerutkan bibir dengan cara tertentu bisa secara akurat menyampaikan konsep 'paku ulir untuk gipsum'. Akibatnya, kehidupan sehari-harinya mulai dipenuhi insiden-insiden aneh.
+
+Suatu pagi di kedai kopi favoritnya, saat mencoba memesan Americano panas tanpa gula, Gendhis tanpa sadar melakukan kombinasi antara 'Gestur Paku Beton Menancap di Dinding Lembab' (tangan mengepal kaku, tatapan tajam) dan sedikit 'Manuver Paku Payung Mendesak' (jari-jari sedikit melebar karena gugup). Barista muda di depannya, yang mungkin baru saja menonton film horor tentang konstruksi yang salah, menjadi pucat pasi. Alih-alih kopi, Gendhis mendapati dirinya disodori sekantong kecil semen instan dan nomor telepon darurat layanan konseling trauma.
+
+Di kantor, saat rapat evaluasi kinerja, Gendhis mencoba menunjukkan 'keteguhan' dan 'komitmen' seperti yang diajarkan Profesor Agastya, menggunakan 'Gestur Paku Baja Menancap Sempurna'. Sayangnya, karena lengannya sedikit terlalu tegang dan tatapannya terlalu intens, bosnya, Pak Budiman, yang memiliki pemahaman komunikasi non-verbal yang lebih konvensional (dan sedikit paranoid), menginterpretasikannya sebagai tantangan terbuka untuk duel fisik menggunakan alat tulis kantor. Rapat berakhir canggung dengan Pak Budiman menyarankan Gendhis mengambil cuti untuk 'mengelola stres'.
+
+Sementara itu, IKNVT terus membanjiri kotak masuk Gendhis dengan buletin mingguan. Isinya semakin aneh: "Studi Kasus: Penggunaan Gestur Paku Karat untuk Menyampaikan Ketidaksetujuan Halus dalam Rapat Anggaran", "Analisis Semiotik: Perbedaan Subtil Antara Paku Keling dan Paku Sekrup dalam Interaksi Sosial Informal", dan "Peringatan Keamanan: Bahaya Melakukan Gestur Paku Tajam Secara Tidak Sengaja di Dalam Lift Penuh". Tampaknya seluruh dunia, atau setidaknya bagian birokrasi yang bertanggung jawab atas IKNVT, telah sepenuhnya menerima kegilaan ini.
+
+Gendhis mulai merasakan keputusasaan yang nyata. Ia mulai melihat paku di mana-mana—di perabotan, di dinding, di iklan televisi. Setiap paku seolah mengejeknya, menantangnya untuk mengekspresikan esensinya melalui tarian jari yang rumit dan ekspresi wajah yang konyol. Ia serius mempertimbangkan untuk pindah ke komunitas Amish atau suku pedalaman yang belum mengenal teknologi paku. Mungkin di sana, bahasa tubuhnya yang kikuk tidak akan disalahartikan sebagai ancaman konstruksi atau deklarasi perang paku.
+
+Bahkan Paku Keramat Pringgodani warisan kakeknya di laci meja tampak menyeringai padanya setiap kali ia membukanya. Paku tua berkarat dengan ukiran spiral aneh itu seolah berkata, "Kau tidak akan pernah mengerti, Gendhis. Dunia paku terlalu dalam untukmu." Gendhis biasanya membanting laci itu hingga tertutup.
+
+## Ujian Akhir dan Paku Keramat
+
+Hari Ujian Sertifikasi PKU-001 tiba seperti awan mendung yang menggantung rendah di atas kepala Gendhis. Udara di ruang ujian IKNVT—yang hari itu didekorasi dengan poster-poster paku berukuran besar dan beberapa contoh paku asli yang dipajang dalam kotak kaca seperti relikui suci—terasa tegang. Bukan tegang biasa seperti ujian matematika atau tes mengemudi, melainkan tegang yang absurd, jenis ketegangan yang mungkin Anda rasakan jika diminta mendemonstrasikan cara kerja pemanggang roti menggunakan tarian interpretatif.
+
+Di meja penguji duduk Profesor Agastya Martopangrawit, tampak lebih kaku dan berkilauan dari biasanya, mungkin karena ia mengenakan dasi kupu-kupu berbentuk paku. Di sebelahnya adalah perwakilan dari otoritas yang lebih tinggi, seorang birokrat paruh baya berperut buncit dari 'Biro Regulasi Gestur Taktil', Bapak Sudarsono. Berbeda dengan Profesor yang antusias, Bapak Sudarsono tampak sangat bosan, sesekali melirik jam tangannya dan mengunyah kuaci dengan suara keras yang mengganggu konsentrasi para peserta ujian. Jelas, baginya ini hanyalah satu lagi tugas administratif yang menghalanginya dari makan siang nasi padang.
+
+Ujiannya terdiri dari serangkaian skenario praktis. Para peserta dipanggil satu per satu ke depan dan diminta merespons situasi hipotetis menggunakan repertoar bahasa tubuh paku yang telah mereka pelajari (atau gagal pelajari).
+
+"Saudari Retno," panggil Profesor Agastya. Bu Retno maju dengan percaya diri. "Skenario Anda: Anda baru saja mempresentasikan ide cemerlang dalam rapat. Bagaimana Anda secara non-verbal menegaskan bahwa ide tersebut solid, menancap kuat, dan tidak mudah goyah?"
+
+Bu Retno mengambil napas dalam-dalam, lalu melakukan serangkaian gerakan yang melibatkan hentakan kaki ringan, kepalan tangan yang diayunkan perlahan ke bawah, dan senyum lebar yang mungkin lebih cocok untuk iklan pasta gigi daripada metafora paku. Profesor Agastya mengangguk-angguk puas, sementara Bapak Sudarsono hanya mendengus pelan.
+
+Giliran Pak Tejo. "Saudara Tejo," kata Profesor. "Anda diminta oleh rekan kerja untuk mengoper paku dari seberang meja. Bagaimana Anda memberi isyarat 'Tolong oper paku itu, tapi hati-hati ujungnya tajam!' menggunakan gestur yang tepat?"
+
+Pak Tejo tampak bingung sejenak, lalu mengangkat tangannya ragu-ragu, jari telunjuk dan ibu jari hampir bersentuhan seolah memegang sesuatu yang kecil, sambil meringis sedikit. Itu lebih mirip orang yang mencoba mengambil remah roti terakhir dari piring daripada peringatan tentang benda tajam. Profesor Agastya mencatat sesuatu di formulirnya dengan ekspresi kecewa.
+
+Akhirnya, giliran Gendhis. Jantungnya berdebar kencang. Lututnya terasa seperti jeli. Saat berjalan ke depan, tangannya merogoh saku jaketnya, mencari permen mint penenang saraf yang ia yakini ada di sana. Namun, alih-alih permen, jari-jarinya malah menggenggam benda logam yang dingin dan kasar. Ia menariknya keluar sedikit. Itu adalah Paku Keramat Pringgodani, paku tua berkarat warisan kakeknya. Entah bagaimana paku itu bisa berakhir di sakunya pagi ini. Mungkin saat ia membanting laci kemarin, paku itu terlempar keluar dan masuk ke tumpukan pakaian kotor.
+
+"Saudari Gendhis," Profesor Agastya memulai, "Skenario Anda adalah yang paling menantang, hanya diberikan kepada kandidat dengan potensi tersembunyi. Anda berada dalam situasi negosiasi yang alot. Bagaimana Anda mengekspresikan kombinasi kompleks antara 'keteguhan prinsip' (Paku Baja), 'fleksibilitas taktis' (Paku Bengkok Halus), dan 'kesiapan untuk menembus kebuntuan' (Paku Beton Menusuk Cepat)?"
+
+Panik melanda Gendhis. Kombinasi tiga gestur? Otaknya kosong. Yang bisa ia pikirkan hanyalah paku aneh di tangannya dan tatapan bosan Bapak Sudarsono. Gugup, dan mencoba menyembunyikan paku itu tanpa menjatuhkannya, Gendhis mulai melakukan serangkaian gerakan yang sama sekali tidak disengaja. Tangannya yang memegang paku bergerak naik turun secara sporadis, sikunya menekuk dan melurus dengan irama ganjil, kepalanya miring ke kiri dan ke kanan, matanya berkedip cepat, dan entah kenapa, pinggulnya mulai sedikit bergoyang. Itu adalah tarian kekikukan dan kepanikan murni, campuran acak dari ingatan samar tentang gestur-gestur paku dan upaya putus asa untuk terlihat normal sambil memegang artefak logam misterius.
+
+## Kekacauan yang Tak Terhindarkan dan Kebenaran yang Aneh
+
+Keheningan melanda ruangan. Bapak Sudarsono berhenti mengunyah kuaci, mulutnya setengah terbuka. Profesor Agastya Martopangrawit terbelalak, kacamatanya hampir melorot dari hidungnya. Ia maju selangkah, lalu selangkah lagi, matanya terpaku pada gerakan Gendhis yang semakin kacau balau.
+
+"Itu... itu..." Profesor Agastya tergagap, suaranya bergetar karena emosi yang tak terbaca. "Tidak mungkin... Gestur legendaris! 'Paku Pringgodani Menari di Bawah Purnama'!" Ia menoleh ke Bapak Sudarsono dengan air mata berlinang. "Tingkat Master Tertinggi! Ini melampaui semua kurikulum kita! Bagaimana... bagaimana Anda bisa melakukannya, Nak?"
+
+Gendhis berhenti bergerak, sama bingungnya dengan orang lain. "Saya... saya hanya... gugup?" jawabnya lirih, sambil tanpa sadar mengacungkan Paku Keramat Pringgodani sedikit.
+
+Saat itulah kebenaran yang jauh lebih aneh—dan jauh lebih konyol—mulai terkuak. Profesor Agastya, dalam euforianya, mulai bercerita tentang bagaimana ia mengembangkan seluruh sistem bahasa tubuh paku ini. Ternyata, inspirasi utamanya bukan berasal dari studi komunikasi kuno atau analisis semiotik mendalam, melainkan dari salah interpretasi total terhadap sebuah manuskrip Jawa kuno yang ia temukan di pasar loak. Manuskrip itu, yang ia yakini berisi rahasia komunikasi non-verbal para empu masa lalu, sebenarnya adalah... buku resep masakan. Gambar-gambar yang ia anggap sebagai diagram gestur paku ternyata adalah ilustrasi cara menumbuk bumbu, memotong sayuran, dan mengulek sambal. 'Paku Baja Menancap Sempurna' sebenarnya adalah cara memegang ulekan. 'Paku Bengkok' adalah instruksi mematahkan batang serai. Dan 'Paku Payung Mendesak' adalah teknik menaburkan bawang goreng.
+
+Gestur 'Paku Pringgodani Menari di Bawah Purnama' yang legendaris itu? Profesor Agastya hanya melihatnya sekilas dalam mimpinya setelah terlalu banyak membaca manuskrip resep sambil minum kopi luwak, dan entah bagaimana menghubungkannya dengan nama paku yang pernah ia dengar. Gerakan Gendhis yang kacau balau, dipicu oleh kepanikan dan keberadaan fisik Paku Keramat Pringgodani di tangannya, secara kebetulan memicu memori visual yang salah dan sangat spesifik dalam otak Profesor yang sudah terprogram secara keliru.
+
+Bapak Sudarsono, yang awalnya bosan, tiba-tiba menjadi sangat antusias. Matanya berbinar bukan karena pemahaman komunikasi, tapi karena potensi birokrasi dan anggaran baru. "Luar biasa! Penemuan abad ini!" serunya, menepuk-nepuk bahu Profesor Agastya. "Kita harus segera mematenkan 'Gestur Paku Menari'! Buat modul baru, PKU-002! Seminar internasional! Kita bisa ekspor kurikulum ini! Akan ada subsidi besar! Saya akan segera buat memo ke Direktorat Jenderal Standardisasi Gestur Absurd!"
+
+Kekacauan pun meletus. Peserta lain, terinspirasi oleh 'kejeniusan' Gendhis dan antusiasme Bapak Sudarsono, mulai mencoba meniru gerakan 'Paku Menari'. Bu Retno yakin gestur ini akan merevolusi cara ia menjual kue lapis rasa pandan-paku (sebuah inovasi rasa yang sedang ia pertimbangkan). Pak Tejo mencoba meniru goyangan pinggul Gendhis dan langsung teriak kesakitan karena punggungnya terkilir. Remaja di sudut terbangun karena keributan, melihat sekeliling dengan bingung, lalu mengangkat bahu—sebuah gestur yang ironisnya tidak ada dalam kurikulum PKU-001.
+
+Di tengah kebingungan itu, Gendhis yang masih syok, tanpa sengaja menjatuhkan Paku Keramat Pringgodani. Paku tua itu menggelinding di lantai keramik licin, memantul beberapa kali, dan dengan ketepatan yang hanya mungkin terjadi dalam komedi absurd, mengenai sebuah tombol merah besar di dinding yang berlabel "Tombol Panik Evakuasi Gestur Gagal". Bentuk tombol itu, anehnya, menyerupai kepala paku raksasa.
+
+Alarm kebakaran meraung memekakkan telinga. Sprinkler di langit-langit aktif, menyemburkan air ke seluruh ruangan, membasahi peserta ujian, penguji, birokrat, poster paku, dan paku-paku dalam kotak kaca. Ruang ujian IKNVT berubah menjadi adegan kekacauan basah kuyup yang membingungkan.
+
+## Epilog yang Lembab
+
+Beberapa jam kemudian, Gendhis Pusponegoro berdiri di luar gedung IKNVT yang basah dan berantakan, memegang selembar sertifikat kelulusan PKU-001 yang tintanya sedikit luntur. Ia dinyatakan lulus dengan nilai tertinggi karena "demonstrasi intuitif tingkat master atas Gestur Paku Pringgodani Menari di Bawah Purnama dalam Kondisi Tekanan Tinggi". Ia bahkan ditawari posisi sebagai instruktur kepala untuk modul PKU-002 yang baru akan dibentuk.
+
+IKNVT, meskipun fondasi ilmiahnya terbukti sebagai kesalahpahaman kuliner, justru mendapatkan suntikan dana besar dari Biro Regulasi Gestur Taktil untuk "penelitian lanjutan dan pengembangan kurikulum inovatif". Bapak Sudarsono sudah merencanakan tur promosi global. Profesor Agastya sedang sibuk mencoba merekonstruksi 'resep' gerakan Paku Menari dari ingatan Gendhis yang kabur.
+
+Gendhis, dengan sopan namun tegas, menolak tawaran pekerjaan itu. Ia pulang ke rumah, mengeringkan Paku Keramat Pringgodani dengan handuk, dan memutuskan untuk menggunakannya sebagai ganjal pintu kamarnya—fungsi yang jauh lebih masuk akal, menurutnya.
+
+Sejak hari itu, Gendhis bersumpah pada dirinya sendiri. Ia akan kembali menggunakan bahasa tubuh yang normal dan membosankan: mengangguk, menggeleng, mengangkat bahu, mungkin sesekali mengacungkan jempol jika situasinya benar-benar mendesak. Ia tidak akan pernah lagi mencoba mengekspresikan kompleksitas sebuah paku melalui gerakan tubuh. Setidaknya, ia berharap begitu. Karena di dunia yang cukup aneh untuk mewajibkan kursus semacam itu, siapa yang tahu kewajiban absurd apa lagi yang menunggu di tikungan berikutnya? Mungkin kursus bahasa tubuh untuk sendok garpu, atau modul komunikasi non-verbal untuk mengekspresikan jenis awan tertentu. Gendhis hanya bisa berharap tidak. Tapi ia menyimpan Paku Keramat Pringgodani di dekatnya, untuk berjaga-jaga.
+
+---
+
+**Illustration:** "An absurdly panicked woman (Gendhis) holding an old rusty nail ('Paku Keramat Pringgodani') is performing a chaotic, nonsensical dance involving flailing arms, wobbly hips, and rapid blinking in front of two judges. One judge (Professor Agastya, thin, glasses, ecstatic) looks on in awe. The other judge (Bp. Sudarsono, bored bureaucrat) is mid-chew on sunflower seeds, looking stunned. The room is an odd mix of a classroom and a hardware store shrine, with large posters of nails and display cases. Water sprinklers are going off overhead, drenching everyone. The style should be humorous, slightly surreal, cartoonish realism."

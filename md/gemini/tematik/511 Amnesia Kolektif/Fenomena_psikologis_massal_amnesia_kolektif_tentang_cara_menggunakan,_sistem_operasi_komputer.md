@@ -1,0 +1,79 @@
+# Ketika Jendela Dunia Menjadi Buram
+
+## Epidemi Klik Tak Bertuan
+
+Dunia, seperti yang sering dilakukannya tanpa pemberitahuan atau formulir persetujuan rangkap tiga, memutuskan untuk melakukan lelucon kosmik berskala global. Pada suatu Selasa pagi yang seharusnya biasa saja—hari di mana jadwal rapat terasa lebih padat dari kamus Bahasa Sansekerta edisi saku—sebuah fenomena aneh mulai merayap masuk ke kesadaran kolektif. Atau lebih tepatnya, sesuatu merayap keluar dari kesadaran kolektif. Sesuatu yang fundamental. Sesuatu yang... kotak dan berkedip.
+
+Orang-orang terbangun, menyeret diri ke meja kerja mereka, menyeduh minuman pagi pilihan mereka (yang secara misterius masih bisa mereka operasikan pembuat kopinya, syukurlah untuk prioritas evolusi), dan kemudian menatap benda persegi panjang bercahaya di depan mereka dengan tatapan kosong seekor lembu yang baru saja diberi tahu tentang teori relativitas khusus. Komputer. Benda itu ada di sana. Menyala. Menampilkan gambar latar belakang pegunungan atau anak kucing yang menggemaskan atau, dalam kasus yang lebih berani, hanya warna biru solid yang menenangkan sekaligus mengganggu. Tapi apa yang harus dilakukan dengannya?
+
+Pertanyaan itu menggantung di udara seperti balon timah. Jari-jari yang biasanya lincah menari di atas papan ketik kini melayang ragu-ragu, seolah-olah keyboard itu adalah artefak alien yang mungkin menggigit jika disentuh dengan cara yang salah. Benda melengkung kecil di sampingnya, yang dulu dikenal sebagai 'tetikus', kini diperlakukan dengan kecurigaan yang sama. Beberapa mencoba menggulungnya di lantai seperti mobil mainan. Yang lain mencoba memberinya makan remah roti. Seorang manajer pemasaran di sebuah perusahaan multinasional besar dilaporkan mencoba menggunakannya sebagai pemberat kertas untuk tumpukan memo yang tiba-tiba menjadi relevan kembali. Memo kertas. Bayangkan saja.
+
+Ini bukan sekadar lupa kata sandi massal, atau pemadaman internet global yang sesekali terjadi dan membuat orang panik selama lima belas menit sebelum menyadari mereka bisa membaca buku. Tidak. Ini adalah amnesia fundamental tentang cara kerja antarmuka grafis pengguna, tentang konsep 'klik', 'seret', 'salin', 'tempel', bahkan tentang makna sebenarnya dari kursor yang berkedip-kedip itu. Sistem operasi, jendela ke dunia digital yang telah mendominasi kehidupan selama beberapa dekade, tiba-tiba menjadi teka-teki hieroglif modern yang tak terpecahkan.
+
+Narator cerita ini (yaitu saya, yang mencoba menyusun laporan koheren di tengah kekacauan ini menggunakan mesin tik tua yang berdebu dan membutuhkan pita baru setiap dua paragraf) menyaksikan pemandangan ini dengan campuran antara kengerian birokratis dan geli yang tak tertahankan. Kantor-kantor menjadi museum benda-benda elektronik yang tak berguna. Rapat-rapat dewan direksi dilakukan dengan proyektor slide manual dan pointer kayu. Pasar saham? Jangan ditanya. Itu seperti mencoba menjelaskan algoritma perdagangan frekuensi tinggi kepada suku pedalaman yang baru pertama kali melihat sendok.
+
+## Munculnya Para Ahli Baru dan Teori Konspirasi Papan Sirkuit
+
+Kekosongan pengetahuan, seperti halnya kekosongan alam, tidak suka dibiarkan kosong. Dalam beberapa jam, 'pakar-pakar' baru mulai bermunculan dari celah-celah masyarakat yang retak. Ada Profesor Agam Klikaldi, seorang mantan dosen filsafat post-strukturalis yang kini berkeliling memberikan seminar tentang "Makna Eksistensial di Balik Ikon Tempat Sampah Digital". Teorinya berkisar pada gagasan bahwa komputer sebenarnya adalah metafora untuk kesadaran manusia, dan hilangnya pengetahuan ini adalah tanda evolusi kolektif menuju pencerahan analog. Para hadirin mengangguk-angguk setuju, meskipun tidak ada yang benar-benar mengerti apa yang dia katakan, yang ironisnya, mirip dengan pengalamannya saat masih mengajar filsafat.
+
+Kemudian ada kelompok yang menamakan diri mereka "Pemulih Kursor Suci". Mereka percaya bahwa kemampuan menggunakan komputer adalah anugerah ilahi yang dicabut karena umat manusia terlalu sering mengklik "Saya Setuju" pada syarat dan ketentuan tanpa membacanya. Ritual mereka melibatkan menari-nari di sekitar tumpukan CPU bekas sambil meneriakkan kombinasi tombol acak yang mereka yakini sebagai mantra kuno (Ctrl+Alt+Del adalah favorit, meskipun tidak ada yang tahu apa fungsinya).
+
+Di sisi lain spektrum, teori konspirasi berkembang lebih cepat daripada jamur di musim hujan. Beberapa menyalahkan alien (selalu menjadi kambing hitam yang nyaman). Yang lain menyalahkan pemerintah (kambing hitam abadi lainnya). Ada juga teori populer yang melibatkan bebek kuantum yang secara tidak sengaja mengubah konstanta fundamental interaksi manusia-komputer saat bermigrasi melalui dimensi keempat. Teori ini mendapatkan daya tarik yang mengejutkan, terutama di kalangan fisikawan teoritis yang bosan karena tidak bisa lagi menjalankan simulasi superkomputer mereka.
+
+Sementara itu, di Departemen Rehabilitasi Digital Darurat (DRDD) yang baru dibentuk dengan tergesa-gesa—sebuah lembaga yang ironisnya tidak memiliki situs web atau alamat email—Ibu Ratmi Widyakertas sedang berjuang keras. Sebagai birokrat sejati, dia mencoba menerapkan solusi yang paling dia kenal: formulir. Banyak sekali formulir. Formulir Permohonan Pengingatan Fungsi Klik Kanan (Rangkap Lima). Formulir Laporan Kehilangan Memori Menu Start (Dengan Lampiran Peta Buta Keyboard). Formulir Investigasi Keberadaan Tombol 'Any Key' (Disertai Esai Reflektif). Masalahnya adalah, tanpa komputer untuk mendesain, mencetak, atau mengarsipkan formulir-formulir ini, usahanya menjadi latihan dalam kesia-siaan kaligrafi tingkat tinggi. Stafnya menghabiskan waktu berjam-jam mencoba menggambar ikon folder yang konsisten dengan tangan. Hasilnya lebih mirip kentang penyok daripada wadah file digital.
+
+Di tengah hiruk-pikuk ini, Karyo Kibordiatmoko, seorang mantan teknisi IT yang kini menganggur secara spektakuler, duduk di taman kota, menatap merpati dengan intensitas seorang ahli bedah saraf yang kehilangan pasiennya. Dulu, dia adalah dewa di kantornya, dipuja karena kemampuannya memperbaiki printer yang macet atau memulihkan file yang hilang. Sekarang, pengetahuannya sama berharganya dengan resep es krim rasa brokoli. Dia mencoba menjelaskan konsep 'driver perangkat keras' kepada sekelompok orang yang kebingungan, tetapi mereka lebih tertarik pada teori Profesor Klikaldi tentang aura digital tetikus.
+
+## Artefak dari Zaman yang Hilang
+
+Jauh dari pusat kekacauan metropolitan, di sebuah kota kecil bernama Tepian Disket, hiduplah seorang pria bernama Pak Gandrung Disketamaji. Dia adalah seorang kolektor barang-barang yang oleh orang lain dianggap sampah teknologi. Garasinya bukan sekadar garasi; itu adalah mausoleum bagi era digital yang terlupakan. Monitor CRT seukuran akuarium, printer dot matrix yang berisiknya bisa membangunkan orang mati, dan tumpukan floppy disk dalam berbagai ukuran dan warna memenuhi setiap sudut. Tetangganya menganggapnya eksentrik, mungkin sedikit gila. Anak-anak kadang-kadang melemparkan kerikil ke jendela garasinya.
+
+Di antara harta karunnya, ada satu benda yang sangat dia banggakan, meskipun dia sendiri tidak pernah benar-benar mengerti isinya. Sebuah buku tebal bersampul kusam dengan judul yang bombastis: "Menguasai MS-DOS 6.22: Panduan Komprehensif untuk Pengguna Tingkat Lanjut". Selama bertahun-tahun, buku itu berfungsi sebagai ganjal pintu garasi yang sangat efektif, mencegah angin meniup pintu hingga tertutup saat dia sedang mengagumi koleksi kabel serialnya. Dia sering menepuk-nepuk sampulnya dengan sayang, bukan karena isinya, tapi karena berat dan kekokohannya yang memuaskan.
+
+Ketika berita tentang "Amnesia Klik Global" (begitu media analog yang baru bangkit menjulukinya) mencapai Tepian Disket, Pak Gandrung awalnya tidak terlalu peduli. Komputer baginya adalah artefak masa lalu, bukan alat masa kini. Namun, ketika keponakannya yang panik menelepon (menggunakan telepon putar tua yang dipasang kembali dengan susah payah) dan mengeluh tidak bisa memesan pizza secara online, sesuatu dalam diri Pak Gandrung tergelitik. Dia teringat buku ganjal pintunya.
+
+Dengan susah payah, dia memindahkan buku tebal itu dari lantai ke meja kerjanya yang penuh dengan komponen komputer usang. Debu beterbangan. Dia membuka halaman pertama secara acak. Kata-kata seperti COMMAND.COM, AUTOEXEC.BAT, dan CONFIG.SYS menatapnya balik. Perintah seperti COPY, DIR, dan FORMAT C: (yang terakhir ini terdengar agak mengancam) memenuhi halaman-halaman berikutnya. Ini jelas bukan antarmuka grafis yang ramah pengguna. Ini adalah dunia teks murni, perintah yang harus diketik dengan presisi.
+
+Sebuah ide gila mulai terbentuk di benaknya. Mungkinkah... mungkinkah ini adalah 'bahasa asli' komputer yang telah dilupakan? Mungkinkah semua ikon dan jendela warna-warni itu hanyalah distraksi, fasad yang menyembunyikan kebenaran teksual yang keras? Dia merasa seperti seorang arkeolog yang baru saja menemukan Batu Rosetta untuk mesin.
+
+## Perang Format dan Kebangkitan Garis Perintah
+
+Pak Gandrung, didorong oleh semangat penemuan baru, mulai menyebarkan 'kebenaran' yang ditemukannya. Dia menghubungi stasiun radio lokal (yang beroperasi menggunakan pemancar tabung vakum darurat) dan mengumumkan penemuannya tentang "Kitab Perintah Suci". Berita menyebar seperti api di padang rumput kering (yang kini lebih mudah terjadi karena sistem peringatan dini kebakaran hutan berbasis komputer tidak berfungsi).
+
+Segera, dunia terbagi menjadi dua kubu utama (selain puluhan faksi kecil lainnya yang berdebat tentang bentuk optimal formulir kertas). Di satu sisi adalah para penganut Profesor Klikaldi dan Pemulih Kursor Suci, yang masih mencoba memahami makna filosofis dari layar biru atau melakukan ritual pemanggilan klik kanan. Di sisi lain adalah para pengikut "Jalan Perintah Murni" ala Pak Gandrung, yang mulai mencoba mengetikkan perintah DIR /W pada layar kosong komputer mereka dengan harapan direktori file akan muncul secara ajaib.
+
+Tentu saja, mengetik perintah MS-DOS pada antarmuka Windows atau MacOS modern sama efektifnya dengan mencoba menyalakan api unggun dengan menggosokkan dua ikan basah. Tapi detail kecil itu tampaknya terlewatkan dalam antusiasme kolektif. Orang-orang mulai menghafal perintah-perintah kuno. Perdebatan sengit terjadi di alun-alun kota (karena forum online tidak ada lagi) tentang keunggulan CHKDSK dibandingkan SCANDISK. Pasar gelap untuk keyboard mekanik tua dengan bunyi klik yang memuaskan meledak.
+
+Ibu Ratmi dari DRDD, melihat perkembangan ini, mencoba beradaptasi. Dia memerintahkan pencetakan massal "Formulir Pengajuan Perintah Baris Tunggal (Dengan Validasi Manual)" menggunakan mesin stensil tua. Hasilnya adalah dokumen yang hampir tidak terbaca dan berbau alkohol spiritus.
+
+Karyo Kibordiatmoko, sang mantan teknisi IT, merasa semakin putus asa. "Bukan begitu caranya!" dia mencoba menjelaskan kepada kerumunan yang sedang mencoba menjalankan perintah UNDELETE pada file yang tidak pernah dihapus di sistem file yang sama sekali berbeda. "Ini... ini semua salah paham! Ada lapisan abstraksi! Ada GUI! Ada..." Tapi kata-katanya tenggelam dalam dengungan kolektif orang-orang yang mencoba 'memformat' hard drive mereka dengan mengetik FORMAT C: dan menekan Enter, untungnya tanpa efek nyata karena sistem operasi modern memiliki perlindungan terhadap kebodohan semacam itu (biasanya).
+
+Narator (saya lagi, sekarang dengan jari yang sakit karena menekan tombol mesin tik yang keras) harus mengakui adanya keindahan absurd dalam semua ini. Kekacauan teknologi telah melahirkan bentuk baru kreativitas yang salah arah. Ada kompetisi nasional untuk "Pengetik Perintah Tercepat". Ada puisi-puisi yang ditulis hanya menggunakan perintah DOS. Bahkan ada tren mode baru yang melibatkan pemakaian floppy disk sebagai anting-anting atau kalung.
+
+## Secercah Harapan (atau Kebodohan Lebih Lanjut?)
+
+Di tengah kegilaan garis perintah ini, sebuah detail kecil yang hampir terlupakan mulai menarik perhatian. Seorang anak kecil bernama Binar Cilik, putra dari salah satu pengikut setia Profesor Klikaldi, terlihat asyik bermain di sudut ruangan saat ayahnya sedang mendengarkan ceramah tentang "Ontologi Ikon Kosong". Binar tidak tertarik pada filsafat atau garis perintah. Dia hanya bermain dengan mainan favoritnya: sebuah tetikus komputer tua berwarna krem yang sudah tidak berfungsi, peninggalan dari komputer pertama ayahnya.
+
+Binar melakukan sesuatu yang tidak terpikirkan oleh orang dewasa mana pun di dunia yang dilanda amnesia ini. Dia meletakkan tetikus itu di atas meja. Dia memegangnya dengan telapak tangannya. Dan kemudian... dia mengkliknya. Bunyi 'klik' mekanis yang samar terdengar di ruangan yang sunyi.
+
+Tidak ada yang terjadi di layar komputer mana pun, tentu saja. Tapi bunyi itu, bunyi sederhana yang pernah begitu akrab, menarik perhatian Karyo Kibordiatmoko yang kebetulan sedang lewat, mencari kedai kopi yang masih menerima pembayaran tunai. Dia berhenti. Dia menatap Binar. Dia menatap tetikus di tangan anak itu.
+
+"Tunggu," gumam Karyo. "Bunyi itu... aku... aku kenal bunyi itu."
+
+Sebuah ingatan samar, seperti gema dari masa lalu yang jauh, mulai terbentuk di benaknya. Bukan ingatan tentang perintah DOS atau filsafat ikon. Tapi ingatan tentang gerakan tangan. Ingatan tentang kursor yang bergerak di layar sebagai respons terhadap gerakan tetikus. Ingatan tentang mengklik sesuatu di layar untuk membuatnya melakukan sesuatu.
+
+Sementara itu, Pak Gandrung baru saja menemukan bagian dalam buku MS-DOS-nya yang membahas tentang program bernama EDIT.COM. Dia mengumumkannya sebagai "Pena Digital Suci", alat untuk menulis langsung ke dalam jiwa mesin. Pengikutnya bersorak.
+
+Karyo mendekati Binar. "Nak," katanya pelan, "Boleh paman pinjam mainanmu sebentar?"
+
+Binar, dengan kepolosan seorang anak kecil yang belum terkontaminasi oleh teori konspirasi bebek kuantum atau formulir rangkap lima, menyerahkan tetikus tua itu. Karyo memegangnya. Rasanya... benar. Dia melihat ke arah komputer terdekat yang menampilkan layar login Windows yang membingungkan. Dia menggerakkan tangannya di atas meja, membayangkan tetikus itu terhubung. Dia mengarahkan kursor imajiner ke ikon pengguna. Dan kemudian, dia menekan tombol kiri. Klik.
+
+Tidak ada yang terjadi. Tentu saja tidak. Tapi Karyo tersenyum untuk pertama kalinya dalam beberapa hari. "Aku ingat," bisiknya. "Aku ingat cara... mengklik."
+
+Apakah ini awal dari pemulihan? Atau hanya satu lagi jalan buntu dalam labirin kebingungan massal ini? Narator tidak yakin. Ibu Ratmi mungkin sudah menyiapkan "Formulir Verifikasi Klik Pertama Pasca-Amnesia". Profesor Klikaldi mungkin sedang menyiapkan ceramah tentang "Fenomenologi Bunyi Klik". Dan Pak Gandrung mungkin sedang mencoba mencari tahu cara menjalankan DEBUG.EXE.
+
+Dunia mungkin tidak akan pernah kembali normal seperti dulu. Mungkin 'normal' yang baru adalah dunia di mana orang berdebat tentang sintaks COPY *.* sambil mencoba menggambar ikon folder dengan tangan pada formulir stensil. Mungkin amnesia ini bukanlah bencana, melainkan hanya sebuah pembaruan sistem operasi kosmik yang sangat, sangat buruk dirancang. Satu hal yang pasti: setidaknya mesin tik saya masih berfungsi. Dan pita karbon masih tersedia, meskipun harganya sekarang setara dengan emas batangan kecil. Kemajuan, memang.
+
+---
+
+**Illustration:** "A chaotic office scene where confused adults in business attire are treating computer mice like pets (one is trying to feed it a biscuit, another has built a tiny leash for it), while one person fanatically types command lines from a dusty, oversized MS-DOS manual onto a modern laptop screen displaying a colorful, user-friendly graphical interface they can't comprehend. In the corner, a small child nonchalantly clicks a toy mouse, making a distinct 'click' sound, unnoticed by the surrounding adults."

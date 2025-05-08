@@ -1,0 +1,111 @@
+# Pertarungan Sengit Demi Ayunan di Arena Internasional
+
+Kompetisi adu argumen antar kaum mungil paling bergengsi di dunia kembali digelar di Kota Amplop Biru yang terkenal eksentrik. Di sini, bukan kebijakan fiskal atau hubungan internasional yang dibahas, melainkan isu krusial yang menyentuh hati setiap insan berpopok: masa depan taman kota. Para orator cilik dari berbagai penjuru dunia berkumpul, siap mempertahankan visi mereka tentang perosotan ideal dan filosofi di balik jungkat-jungkit, demi memperebutkan Piala Celemek Emas Berkilau yang legendaris.
+
+## Babak Penyisihan yang Mengejutkan: Popok dan Proklamasi
+
+Udara di Balai Sidang Kelereng Raksasa terasa tegang, meski diselingi aroma samar bedak bayi dan antusiasme orang tua yang overdosis kafein. Di tengah panggung megah yang didekorasi dengan replika ayunan ban raksasa dan perosotan spiral setinggi menara jam mini, duduklah sang moderator, Pak Jenggot Susu. Pensiunan guru taman kanak-kanak ini dikenal dengan ketenangannya yang legendaris, kecuali jika ada balok bangunan yang tidak tersusun rapi berdasarkan warna primer. Kumisnya yang seputih susu formula terbaik tampak bergetar sedikit karena antisipasi.
+
+Di hadapannya, tiga podium mini telah disiapkan. Masing-masing dilengkapi mikrofon yang tingginya bisa disesuaikan (dan tahan banting serta gigitan), kursi booster dengan sabuk pengaman lima titik, dan mangkuk kecil berisi biskuit gandum organik sebagai bahan bakar intelektual.
+
+"Selamat datang, para delegasi terhormat, orang tua yang terhormat, dan Anda, Kapibara Bijaksana di kursi juri," Pak Jenggot Susu memulai dengan suara baritonnya yang menenangkan, menunjuk ke arah panel juri yang tidak biasa. Selain sang kapibara yang mengunyah seledri dengan penuh pemikiran, ada juga Mantan Pesulap Signor Tumpah Susu, yang terkenal bisa menghilangkan dot dan menemukannya lagi di belakang telinga penonton, serta sebuah AI bernama Kalkulus Kelucuan 3000 yang kepalanya berupa layar tablet menampilkan grafik batang tingkat kegemasan.
+
+"Hari ini," lanjut Pak Jenggot Susu, "kita akan menyaksikan pertarungan ide-ide brilian mengenai jantung komunitas kita: taman kota! Mari kita sambut para finalis!"
+
+Podium pertama diduduki oleh Tim Pro-Taman Tradisional, dipimpin oleh Bambina von Windelweiss dari Jerman. Dengan pipi tembam kemerahan dan tatapan mata sekeras baja mainan, Bambina mengenakan gaun dirndl mini dan, yang paling penting, sebuah popok model terbaru: "Popok Anti-Gravitasi UltraMax 9000". Popok ini, menurut brosur yang dibagikan ayahnya dengan bangga kepada siapa saja yang mau melihat, dirancang dengan teknologi aero-gel eksperimental untuk kenyamanan maksimal dan, konon, sedikit efek daya angkat saat pemakainya sangat bersemangat. Orang tuanya bersikeras ini memberikan keunggulan strategis dalam debat.
+
+Podium kedua menjadi milik Tim Pro-Taman Modern Interaktif, diwakili oleh Kenjiro "Kenji" Boboyama dari Jepang. Mengenakan rompi teknologi mini dengan lampu LED berkedip samar, Kenji memegang sebuah dot pintar yang terhubung ke tablet mini milik ayahnya. Kenji adalah pendukung berat taman bermain yang dilengkapi sensor gerak, lantai yang menyala saat diinjak, dan mungkin, air mancur yang bisa menyanyikan lagu pengantar tidur dalam tiga bahasa.
+
+Podium ketiga, yang paling tidak terduga, ditempati oleh Tim Pro-Absurdisme Taman, yang diusung oleh Agnes Corong dari... yah, asalnya masih menjadi bahan perdebatan di kalangan panitia; paspornya hanya bergambar awan tersenyum. Agnes, dengan rambut acak-acakan yang artistik dan tatapan mata yang seolah merenungkan makna terdalam dari remah biskuit, datang tanpa persiapan catatan, hanya membawa sekantong biskuit berbentuk binatang dan boneka armadillo yang tampak lelah.
+
+"Ronde pertama: Argumen Pembuka!" seru Pak Jenggot Susu, memukul gong mini dengan palu karet berbentuk bebek. "Masing-masing tim punya waktu... selama perhatian mereka bertahan. Tim Tradisional, silakan!"
+
+Bambina von Windelweiss maju ke mikrofon. Ia menarik napas dalam-dalam, lalu menyampaikan pidato pembukaannya yang penuh semangat. Pidato itu sebagian besar terdiri dari serangkaian "Da!" yang tegas, diselingi dengan penunjukan jari ke arah gambar perosotan logam klasik di layar presentasi. Puncaknya adalah demonstrasi mini: ia mencoba meraih mikrofon, gagal, lalu menepuk-nepuk podium dengan kuat, menghasilkan suara 'buk-buk' yang bergema. Terjemahan simultan yang disediakan oleh ayahnya (seorang ahli lingustik bayi yang agak bias) menyatakan: "Yang Mulia Juri, hadirin sekalian! Taman sejati adalah tentang sensasi! Sensasi panasnya perosotan logam di bawah terik matahari yang mengajarkan kita tentang fisika dan penyesalan! Sensasi pasir yang masuk ke dalam sepatu, membangun karakter dan koleksi batuan mini pribadi! Ayunan sederhana yang deritnya adalah musik alam semesta! Tolak digitalisasi tempat bermain kita!" Argumennya ditutup dengan lemparan dot yang nyaris mengenai kepala Kalkulus Kelucuan 3000.
+
+Selanjutnya giliran Kenji Boboyama. Ia mendekati mikrofon dengan langkah terukur. Ia tidak banyak bicara, hanya mengeluarkan serangkaian bunyi "bip-bup" yang penuh arti sambil menekan-nekan dot pintarnya. Di layar besar, muncul animasi 3D taman bermain futuristik: anak-anak meluncur di perosotan hologram, bermain kejar-kejaran dengan robot ramah berbentuk tupai, dan belajar coding dasar melalui jungkat-jungkit interaktif. Ayahnya menerjemahkan (dengan bantuan aplikasi eksperimental): "Efisiensi! Stimulasi! Taman adalah laboratorium masa depan. Dengan teknologi, waktu bermain bisa dimaksimalkan untuk pengembangan kognitif. Bayangkan taman yang bisa beradaptasi dengan mood anak! Wi-Fi gratis untuk boneka adalah hak asasi!" Kenji mengakhiri presentasinya dengan membungkuk sopan, nyaris kehilangan keseimbangan.
+
+Terakhir, Agnes Corong. Ia merangkak ke mikrofon, menatapnya sejenak seolah itu adalah artefak alien, lalu menjilatnya. Setelah itu, ia duduk bersila, mengambil sebiskuit bentuk jerapah dari kantongnya, dan mengangkatnya tinggi-tinggi. "Nyah?" tanyanya pada hadirin dengan nada filosofis. Kemudian, tanpa peringatan, ia melemparkan biskuit itu ke arah juri kapibara, yang menangkapnya dengan cekatan di udara dan mulai mengunyahnya. Agnes lalu mulai menangis. Bukan tangisan sedih biasa, melainkan tangisan melodramatis yang naik turun nadanya, seolah sedang menyanyikan opera tentang tragedi remah-remah yang hilang. Ibunya, seorang penyair surealis, menerjemahkan tangisan itu sebagai: "Apa arti sebuah taman? Apakah ia sekadar ruang fisik, atau proyeksi hasrat kolektif kita akan... sesuatu yang hijau? Mengapa ayunan selalu kembali? Tidakkah itu simbol kesia-siaan? Saya usulkan taman yang terbuat dari jeli lemon! Atau taman di mana bangku-bangku bisa curhat tentang sakit punggung mereka!"
+
+Pak Jenggot Susu mengamati jam pasir mainannya. "Waktu habis untuk ronde pembuka! Argumen yang... menggugah selera," katanya, melirik sisa biskuit Agnes. Para juri tampak terkesan dengan caranya masing-masing. Kapibara mengunyah lebih cepat, Signor Tumpah Susu secara ajaib mengeluarkan segelas susu dari sakunya dan menumpahkannya sedikit sebagai tanda apresiasi, sementara Kalkulus Kelucuan 3000 menampilkan grafik pai yang menunjukkan "Tingkat Kegemasan Argumen: Cukup Tinggi Dengan Potensi Absurditas Signifikan." Babak pertama ditutup dengan gemuruh tepuk tangan sopan dari para orang tua yang diam-diam membandingkan catatan perkembangan anak mereka.
+
+## Babak Kedua: Interupsi, Intrik, dan Ilusi Optik Ringan
+
+Ronde kedua, babak sanggahan, dimulai dengan atmosfer yang sedikit lebih panas, secara harfiah maupun kiasan. Suhu di Balai Sidang Kelereng Raksasa mulai naik, dan kesabaran para orator cilik mulai menipis seiring kadar gula darah dari biskuit ronde pertama menurun.
+
+"Sekarang saatnya untuk saling menanggapi!" umum Pak Jenggot Susu, mencoba terdengar antusias sambil diam-diam meluruskan tumpukan kartu catatannya yang sedikit miring. "Tim Modern, silakan sanggah argumen Tim Tradisional!"
+
+Kenji Boboyama, didorong sedikit oleh ayahnya, mendekati mikrofon. Ia menatap tajam ke arah Bambina, lalu mengeluarkan serangkaian bunyi klik dan desir dari mulutnya, sambil menunjuk ke arah gambar perosotan logam di layar. Aplikasi penerjemah ayahnya bekerja lembur: "Perosotan logam? Relik barbar! Tidak efisien! Terlalu panas di musim panas, terlalu dingin di musim dingin! Risiko tetanus! Taman modern menawarkan perosotan komposit suhu terkontrol dengan fitur feedback haptik yang memberikan pijatan lembut saat meluncur!" Kenji kemudian mencoba mendemonstrasikan gerakan meluncur yang mulus, namun malah terpeleset dan jatuh terduduk dengan bunyi 'gedebuk' yang lembut.
+
+Bambina von Windelweiss tidak terima. Ia melompat dari kursinya (dengan sedikit bantuan tak terduga dari Popok Anti-Gravitasi UltraMax 9000-nya, membuatnya terangkat sepersekian detik lebih lama dari biasanya), berlari ke mikrofon Kenji, dan mencoba merebutnya. "Nein! Nein! Da!" teriaknya, yang diterjemahkan ayahnya sebagai "Bohong! Sensasi itu penting! Rasa sakit ringan membangun ketahanan! Lagipula, bagaimana Anda belajar tentang konduktivitas termal tanpa menjerit karena paha menempel di logam panas?" Perebutan mikrofon mini berlangsung sengit, diiringi suara statik dan pekikan balita bernada tinggi.
+
+Sementara itu, Agnes Corong tampak bosan dengan perdebatan teknis. Ia mulai membangun sebuah menara dari biskuit binatang di atas podiumnya. Seekor singa di atas gajah, gajah di atas badak. Struktur itu tampak rapuh secara arsitektural. Ketika ditanya oleh Pak Jenggot Susu apakah ia punya sanggahan, Agnes hanya menunjuk menara biskuitnya, lalu meniupnya hingga roboh. "Pffft," katanya, yang oleh ibunya diinterpretasikan sebagai "Semua argumen fana seperti menara biskuit di hadapan angin perubahan eks..." – ia berhenti sejenak, mencari kata lain – "...kehidupan."
+
+Drama tidak hanya terjadi di panggung. Di bangku penonton, para orang tua mulai terlibat dalam perang dingin non-verbal. Ayah Kenji mengacungkan tabletnya yang menampilkan grafik pertumbuhan superior anaknya. Ibu Bambina membalas dengan menunjukkan sertifikat kejuaraan merangkak tingkat regional putrinya. Seorang paman dari delegasi cadangan tim Agnes mencoba melakukan hipnosis massal menggunakan mainan putar berwarna pelangi, meyakini itu akan meningkatkan apresiasi juri terhadap absurdisme.
+
+Di tengah kekacauan halus ini, tanda-tanda kelelahan mulai muncul. Beberapa delegasi cadangan di barisan belakang sudah tertidur pulas di kereta dorong mereka. Di panggung, Kenji menguap lebar hingga lampu LED di rompinya berkedip-kedip tak beraturan. Bambina mulai menggosok-gosok matanya. Bahkan Agnes, di tengah perenungan filosofisnya tentang remah biskuit, tampak sedikit sayu. Pak Jenggot Susu melirik jam pasirnya lagi. Butir-butir terakhir hampir habis. "Waktu sanggahan hampir selesai!" serunya, sedikit terlalu keras, membuat beberapa bayi di barisan depan terlonjak kaget dan menangis. Ini adalah tanda-tanda yang tak terhindarkan: Waktu Tidur Siang mendekat.
+
+## Insiden Gravitasi Nol (Hampir) dan Kazoo Penyelamat
+
+Ketegangan mencapai puncaknya saat Bambina von Windelweiss kembali ke mikrofon untuk memberikan sanggahan terakhirnya terhadap visi taman bermain futuristik Kenji. Kali ini, ia membawa sebuah boneka beruang lusuh sebagai alat peraga.
+
+"Boneka... butuh... pasir!" serunya, menggoyangkan boneka itu dengan penuh semangat. Ayahnya menerjemahkan, "Argumen kami sederhana: teknologi tidak bisa menggantikan tekstur! Boneka Beruang Klasik ini, Herr Fluffernutter, setuju bahwa kebahagiaan sejati terletak pada kemampuan untuk mengubur diri sebagian di dalam bak pasir yang higienis namun tetap terasa otentik!"
+
+Saat itulah terjadi. Dalam puncak semangat argumentasinya, sambil mengangkat Herr Fluffernutter tinggi-tinggi seolah memproklamasikan kemenangan pasir atas piksel, Popok Anti-Gravitasi UltraMax 9000 milik Bambina mengalami lonjakan daya minor. Mungkin karena kombinasi gerakan melompat kecil dan emosi yang meluap-luap. Akibatnya, Bambina tidak kembali mendarat sepenuhnya di podium. Ia melayang! Hanya sekitar sepuluh sentimeter di atas permukaan podium, kakinya menggantung di udara, tapi itu sudah cukup untuk membuat seluruh hadirin terdiam.
+
+"Ooooh," desah kolektif dari penonton.
+
+Bambina sendiri tampak sedikit terkejut, lalu senang. Ia menggerak-gerakkan kakinya di udara seolah sedang berenang gaya dada di kolam tak terlihat. Herr Fluffernutter terlepas dari genggamannya dan jatuh dengan lembut ke lantai panggung.
+
+Kenji Boboyama menunjuk dengan mulut ternganga. Aplikasi ayahnya otomatis menerjemahkan keheranannya: "Anomali gravitasi lokal terdeteksi! Ini tidak ada dalam simulasi taman bermain saya!"
+
+Agnes Corong, untuk pertama kalinya, tampak benar-benar tertarik pada sesuatu selain biskuit. Ia memiringkan kepalanya, mengamati Bambina yang melayang dengan tatapan analitis seorang fisikawan kuantum mini.
+
+Para juri bereaksi sesuai karakter. Kapibara berhenti mengunyah seledri, matanya melebar. Signor Tumpah Susu hampir menjatuhkan topi tingginya karena takjub, sementara Kalkulus Kelucuan 3000 menampilkan pesan: "ERROR 404: Cuteness Overload. Recalibrating absurdity metrics..."
+
+Pak Jenggot Susu, melihat debatnya terancam berubah menjadi sirkus fisika aneh, segera bertindak. Ia meraih satu-satunya alat manajemen krisis yang selalu ia bawa: sebuah kazoo berwarna emas cerah. Ia meniup kazoo itu dengan nada panjang dan sedikit sumbang. Anehnya, suara itu berhasil memecah keheningan.
+
+"Tenang! Tenang!" seru Pak Jenggot Susu melalui kazoo-nya, yang membuat suaranya terdengar seperti bebek yang sedang memberi pengarahan militer. "Itu... eh... bagian dari presentasi Tim Tradisional! Demonstrasi... daya apung... kebahagiaan masa kecil! Ya! Mari kita lanjutkan!"
+
+Perlahan, efek anti-gravitasi popok Bambina mereda. Ia turun kembali ke podium dengan lembut, tampak sedikit kecewa karena petualangan melayangnya berakhir begitu cepat. Ayahnya buru-buru mencatat sesuatu di buku notanya, mungkin tentang potensi efek samping atau fitur baru untuk UltraMax 10000.
+
+Insiden singkat itu, bagaimanapun, telah mengubah dinamika ruangan. Suasana tegang debat sedikit mencair, digantikan oleh rasa heran kolektif dan pertanyaan diam-diam tentang di mana bisa membeli popok anti-gravitasi tersebut. Debat akan segera memasuki ronde terakhir, tetapi fokus semua orang kini sedikit... melayang.
+
+## Ronde Penutup: Proyeksi Gagal, Puisi Remah, dan Pemberontakan Tak Terelakkan
+
+Ronde ketiga dan terakhir, argumen penutup, dimulai di bawah bayang-bayang insiden popok melayang dan ancaman Waktu Tidur Siang yang semakin nyata. Pak Jenggot Susu mencoba mengembalikan fokus dengan menjanjikan stiker bintang emas bagi siapa saja yang bisa tetap terjaga dan koheren (standar koherensi balita berlaku).
+
+Kenji Boboyama, sedikit terguncang oleh fisika popok yang tak terduga, memutuskan untuk mengeluarkan senjata pamungkasnya. Ia mengaktifkan fitur proyeksi mini pada dot pintarnya, berniat menampilkan visi final taman bermain impiannya. "Masa depan... sekarang!" gumamnya, menekan tombol dengan jari mungilnya. Namun, alih-alih hologram taman bermain canggih, yang muncul di dinding di belakangnya adalah episode serial kartun populer berjudul "Sayuran Menari dan Misteri Brokoli Hilang". Rupanya, ia salah menekan playlist. Penonton terhibur, Kalkulus Kelucuan 3000 mencatat lonjakan tawa, tapi argumen Kenji sedikit kehilangan momentum di tengah irama lagu tema brokoli yang ceria.
+
+Agnes Corong mendapat giliran berikutnya. Ia mengabaikan mikrofon sama sekali. Sebagai gantinya, ia mengumpulkan semua remah biskuit yang tersisa di podiumnya dan mulai menyusunnya menjadi sebuah mosaik abstrak di lantai. Sesekali ia bergumam "Hmm..." atau "Ah!", seolah sedang memecahkan kode alam semesta melalui medium gandum olahan. Ketika waktunya hampir habis, ia menatap karyanya, menghela napas panjang penuh makna (yang mungkin juga karena mengantuk), lalu dengan lembut meniup remah-remah itu hingga tercerai-berai lagi. Ibunya, sambil menahan air mata haru, membisikkan interpretasinya kepada orang di sebelahnya: "Sebuah metafora yang kuat tentang kefanaan konstruksi sosial dan kerapuhan taman bermain di hadapan entropi..."
+
+Terakhir, Bambina von Windelweiss, masih sedikit bersemangat karena pengalaman melayangnya, memberikan argumen penutupnya. Ia tidak lagi berteriak "Da!" atau menunjuk-nunjuk. Ia hanya berdiri diam sejenak, menatap ke kejauhan (atau mungkin ke arah lampu sorot yang menarik perhatiannya). Lalu, ia mengeluarkan satu suara terakhir: serangkaian bunyi "Goo-goo... ga-ga..." yang lembut dan penuh perasaan, sambil melakukan gerakan tangan seolah sedang berguling menuruni bukit. Anehnya, ada sesuatu yang menyentuh dalam kesederhanaan itu. Ayahnya menerjemahkan dengan suara tercekat: "Pada akhirnya... bukankah ini semua tentang kebahagiaan murni? Kebahagiaan menggelinding di rumput hijau, merasakan bumi berputar di bawahmu, tanpa perlu Wi-Fi atau sensor gerak? Kembalikan kami pada rumput!"
+
+Saat argumen terakhir selesai disampaikan, suasana di Balai Sidang Kelereng Raksasa berubah drastis. Bukan karena pidato yang menginspirasi, tetapi karena jam biologis kolektif para peserta telah mencapai batasnya. Satu per satu, para orator cilik mulai menunjukkan tanda-tanda tak terbantahkan: menguap lebar, mengucek mata dengan lesu, beberapa bahkan mulai bersandar pada podium mereka seolah itu adalah bantal empuk. Pemberontakan Waktu Tidur Siang telah dimulai.
+
+## Keputusan Absurd dan Tidur Siang Massal
+
+Pak Jenggot Susu mengetuk mikrofonnya. "Baiklah! Para orator telah menyampaikan pandangan mereka dengan... penuh semangat! Sekarang, saatnya para juri terhormat memberikan penilaian mereka untuk menentukan pemenang Piala Celemek Emas Berkilau!" Ia menoleh ke panel juri, berharap prosesnya cepat sebelum pemberontakan tidur siang pecah sepenuhnya.
+
+Juri Kapibara Bijaksana, setelah mengunyah habis biskuit terakhir dari Agnes, maju ke sebuah tuas mini yang disediakan untuknya. Dengan hidungnya, ia mendorong tuas ke arah... tengah. Menandakan kebingungan atau mungkin netralitas filosofis yang mendalam.
+
+Signor Tumpah Susu melakukan trik sulap terakhirnya. Ia mengocok topi tingginya, mengucapkan mantra abal-abal ("Susu-kadabra!"), dan menarik keluar... seekor ayam karet. Ia mengangkat ayam karet itu tinggi-tinggi. Penonton menunggu interpretasi. Signor Tumpah Susu hanya mengangkat bahu. Ayam karet itu mungkin tidak ada dalam naskah.
+
+Kalkulus Kelucuan 3000 menampilkan hasil akhirnya di layar: "Analisis Multivariat Kegemasan, Koherensi Relatif, dan Faktor Kejutan Popok Anti-Gravitasi menyimpulkan: TIE! Skor Absurditas Maksimal dicapai oleh Tim Absurdisme melalui strategi biskuit terbang. Skor Kejutan Fisika diraih Tim Tradisional. Skor Upaya Teknologi Tertinggi oleh Tim Modern. Pemenang tidak dapat ditentukan secara logis maupun emosional."
+
+"Seri?!" pekik beberapa orang tua bersamaan, kecewa karena tidak ada hak membual eksklusif tahun ini.
+
+Namun, pengumuman hasil seri itu tenggelam oleh suara yang lebih mendesak: rengekan kolektif. Para finalis di panggung sudah menyerah pada pertempuran melawan kantuk. Kenji tertidur pulas dengan kepala di atas podium, lampu LED rompinya kini berkedip lembut seperti lagu ninabobo visual. Bambina meringkuk di lantai di sebelah podiumnya, memeluk boneka Herr Fluffernutter. Agnes Corong sudah menemukan posisi nyaman di bawah meja juri, menggunakan kaki Kapibara sebagai bantal (sang kapibara tampak tidak keberatan).
+
+Fenomena ini menular dengan cepat. Di seluruh penjuru Balai Sidang, balita-balita lain, baik delegasi cadangan maupun penonton muda, mulai menyerah pada panggilan alam. Satu per satu, mereka terkulai lemas di pelukan orang tua, di kereta dorong, atau di mana pun mereka berada. Kejuaraan Debat Balita Internasional telah berubah menjadi Festival Tidur Siang Internasional.
+
+Pak Jenggot Susu memandang lautan kepala kecil yang tertidur itu, lalu ke arah Piala Celemek Emas Berkilau yang berdiri megah namun kini tak bertuan di atas tumpukan balok bangunan berwarna pelangi. Ia menghela napas, lalu mengangkat kazoo emasnya sekali lagi.
+
+"Dengan kekuatan yang diberikan kepada saya oleh Komite Penyelenggara dan kebutuhan mendesak akan tidur siang," ia mengumumkan melalui kazoo, "Saya nyatakan Kejuaraan Debat Balita Internasional ke-7 ditutup! Hasilnya... tidak konklusif karena force majeure naps! Piala Celemek Emas Berkilau akan disimpan dengan aman hingga tahun depan, di mana kita mungkin akan membahas topik 'Teknik Mencelup Biskuit yang Optimal ke Dalam Susu'."
+
+Para orang tua mengangguk pasrah, mulai mengemasi anak-anak mereka yang tertidur, tas popok, dan harapan yang pupus. Beberapa bertukar nomor telepon, bukan untuk membahas strategi debat tahun depan, tetapi untuk berbagi tips tentang merek popok anti-gravitasi terbaru.
+
+Di sudut ruangan, juri kapibara, setelah tugasnya selesai, juga ikut tertidur dengan damai, sepotong seledri masih terjuntai dari mulutnya. Signor Tumpah Susu mencoba menyulap secangkir kopi, tetapi yang keluar malah lebih banyak susu. Kalkulus Kelucuan 3000 menampilkan pesan terakhir sebelum masuk mode hemat daya: "Tidur Siang: Solusi Paling Logis." Kota Amplop Biru sekali lagi membuktikan reputasinya sebagai tuan rumah acara-acara paling aneh dan paling mengantuk di dunia.
+
+---
+
+**Illustration:** "A slightly chaotic debate stage with three miniature podiums. On one podium, a toddler girl in a tiny dirndl (Bambina) is floating about 10cm off the surface, looking surprised but pleased, wearing an overly complex-looking diaper (UltraMax 9000). Another toddler in a tech vest (Kenji) stares with wide eyes, pointing a smart-pacifier that projects a cartoon of dancing vegetables onto the wall behind him. The third toddler (Agnes) is sitting cross-legged on her podium, calmly building a precarious tower out of animal crackers, ignoring the floating incident. In the background, a judge panel consisting of a wise-looking capybara chewing celery, a magician in a top hat accidentally spilling milk, and a tablet-headed AI displaying 'ERROR 404: Cuteness Overload'. The moderator, an old man with a milk-white beard (Pak Jenggot Susu), blows desperately into a golden kazoo."

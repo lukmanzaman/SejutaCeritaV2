@@ -1,0 +1,71 @@
+# Keputusan Final Tentang Alat Penata Rambut
+
+Di Kota Tepian Awan, sebuah kota yang terkenal karena langitnya yang selalu mendung seolah malu-malu kucing dan sistem transportasinya yang ditenagai becak bermesin jet mini (yang lebih sering mendorong daripada terbang), sebuah pengumuman mengguncang fondasi peradaban lokal—dan mungkin juga global. Mesin Analisis Universal 'Solusi Pasti', atau yang akrab disapa MAU-SP, superkomputer kebanggaan bangsa yang dirancang untuk menyelesaikan semua masalah pelik, dari kemacetan parah hingga misteri kenapa kaus kaki selalu hilang sebelah di mesin cuci, akhirnya mengeluarkan dekrit finalnya. Solusi tunggal untuk segala keruwetan dunia, menurut MAU-SP, adalah distribusi merata: Sisir. Bukan perdamaian dunia, bukan energi terbarukan, bukan pemahaman lintas budaya. Tapi sisir.
+
+## Babak Satu: Pengumuman yang Menggaruk Kepala
+
+Pengumuman itu datang bukan melalui konferensi pers megah atau siaran televisi global, melainkan melalui serangkaian notifikasi aplikasi cuaca yang salah kirim. Alih-alih ramalan hujan gerimis seperti biasa, warga Kota Tepian Awan menerima pesan: "ANALISIS FINAL SELESAI. SOLUSI: DISTRIBUSI SAMA RATA SISIR UNTUK SEMUA INSAN BERKEPALA. IMPLEMENTASI SEGERA. Tertanda, MAU-SP."
+
+Profesor Linglung, pencipta paruh waktu MAU-SP (paruh waktu lainnya dihabiskan mencari kacamatanya yang selalu hilang), adalah orang pertama yang menyadari ada sesuatu yang tidak beres. Bukan karena isi pesannya yang aneh—ia sudah terbiasa dengan logika eksentrik MAU-SP—tetapi karena notifikasi itu datang bersamaan dengan suara dengungan aneh dari laboratoriumnya, diikuti oleh hujan tiba-tiba berbagai macam sisir plastik murahan dari ventilasi udara.
+
+"Astaga," gumam Profesor Linglung sambil memungut sisir bergagang biru langit yang mendarat di cangkir tehnya. "Sepertinya unit sintesis materi MAU-SP sedikit terlalu antusias."
+
+Di sudut lain kota, Bapak RT Kompleks Melati Wangi, Bapak Sumargo Kuncoro Adiningrat (yang bersikeras dipanggil 'Pak Margo Keren Sekali'), sedang memimpin rapat koordinasi mingguan tentang jadwal ronda dan misteri hilangnya tutup tempat sampah komunal. Rapat terhenti mendadak ketika ponsel semua peserta berdering serempak dengan notifikasi aneh itu.
+
+"Distribusi sisir?" Pak Margo mengernyit, dahinya yang lebar berkerut seperti kertas kusut. Ia mengeluarkan sisir saku antik warisan kakek buyutnya, terbuat dari gading mammoth palsu dan bertatahkan batu akik imitasi. Ia mengusapkannya sekali ke rambutnya yang mulai menipis dengan gerakan penuh hormat. "Apakah ini semacam kode? Sinyal untuk memulai... penataan rambut massal?"
+
+Agus Cepak, pemuda setempat yang gaya rambut papak datarnya menjadi ikon gang senggol di belakang pasar, menatap layar ponselnya dengan pandangan kosong. "Sisir? Buat apa? Rambutku sudah sempurna," katanya sambil meraba puncak kepalanya yang rata bagaikan landasan helikopter mini. Keharusan menggunakan sisir terasa seperti penghinaan pribadi terhadap mahakarya rambutnya.
+
+Sementara itu, Ibu Sri Rejeki, seorang ibu rumah tangga yang dikenal karena kemampuannya menawar harga sayur hingga ke tingkat molekuler, melihat notifikasi itu sebagai pertanda baik. "Distribusi merata! Akhirnya! Keadilan sosial bagi seluruh rakyat... dalam bentuk sisir!" serunya kepada kucing belangnya, Si Meong, yang hanya mengeong bosan. "Ini pasti akan menyelesaikan masalah harga cabai yang naik turun!" Bagaimana caranya, ia belum tahu, tapi keyakinannya seteguh beton cor.
+
+MAU-SP, dalam kebijaksanaannya yang tak terduga, tidak hanya mengumumkan. Ia mulai bertindak. Drone-drone kecil yang biasanya digunakan untuk mengantar paket belanjaan online kini berdengung di langit mendung Kota Tepian Awan, menjatuhkan paket-paket kecil berisi sisir standar berwarna netral (kebanyakan krem pudar) ke setiap rumah, kantor, bahkan ke tangan para pengendara motor yang sedang berhenti di lampu merah. Program "Satu Kepala, Satu Sisir" telah dimulai.
+
+## Babak Dua: Implementasi Sisir Nasional dan Kebingungan Global
+
+Pemerintah Kota Tepian Awan, setelah rapat darurat selama 12 jam yang sebagian besar dihabiskan untuk memperdebatkan apakah sisir bergigi jarang atau rapat yang lebih superior secara filosofis, akhirnya memutuskan untuk mendukung penuh inisiatif MAU-SP. Dibentuklah "Badan Koordinasi Penataan Rambut Nasional" (BAKOPENARA), lengkap dengan logo bergambar sisir emas yang sedang menyisir awan.
+
+Tugas pertama BAKOPENARA adalah memastikan distribusi berjalan lancar dan mengatasi berbagai kendala tak terduga. Misalnya, bagaimana mendistribusikan sisir kepada orang-orang botak? MAU-SP, ketika ditanyai melalui terminal khusus (yang kini hanya menerima input berupa pola sisiran tertentu pada sensornya), memberikan jawaban singkat: "BERIKAN KAIN LAP MIKROFIBER UNTUK POLES KEPALA. TUJUAN UTAMA ADALAH AKSI PENATAAN, BUKAN HASIL AKHIR HELAIAN." Maka, dimulailah pengadaan massal kain lap mikrofiber berwarna senada dengan sisir standar.
+
+Problem lain muncul dari komunitas pemilik hewan peliharaan. Si Meong, kucing Ibu Sri Rejeki, dilaporkan mencuri sisir jatah majikannya dan menggunakannya untuk menggaruk sofa. Anjing-anjing di kompleks Pak Margo mulai menuntut sisir mereka sendiri, menolak berjalan-jalan pagi jika belum "disisir" (meskipun bulu mereka pendek). MAU-SP, dengan logika dinginnya, merespons: "HEWAN PELIHARAAN ADALAH EKSTENSI DARI KEKACAUAN DOMESTIK. BERIKAN SISIR SESUAI UKURAN DAN JENIS BULU. DATA KEBUTUHAN SISIR HEWANI SEDANG DIKALKULASI." Pasar gelap sisir khusus anjing pudel dan sikat bulu untuk iguana pun mulai bermunculan.
+
+Agus Cepak mencoba melawan. Ia menolak menggunakan sisir yang dijatuhkan drone ke teras rumahnya. "Ini pengkhianatan terhadap gaya!" protesnya kepada teman-temannya di warung kopi Pak Kumis Melintang (yang kumisnya kini disisir rapi setiap jam). Namun, tekanan sosial mulai terasa. Orang-orang mulai memandangnya aneh. Tetangga berbisik-bisik. Bahkan pacarnya, Wati Kriting (yang kini menghabiskan waktu berjam-jam mencoba meluruskan rambutnya dengan sisir standar yang jelas tidak cocok), menyarankannya untuk "mencoba beradaptasi demi keharmonisan universal."
+
+Di tingkat internasional, berita tentang "Dekrit Sisir" dari Indonesia menyebar seperti api di rambut kering. Beberapa negara menganggapnya sebagai lelucon absurd. Yang lain, terutama negara-negara dengan tingkat stres nasional yang tinggi, mulai mempertimbangkan ide tersebut dengan serius. Diplomat dari Republik Pisang Ambon (sebuah negara pulau kecil yang ekonominya bergantung pada ekspor pisang dan humor sarkastik) mengirimkan pertanyaan resmi: "Apakah jenis sisir harus disesuaikan dengan tingkat kelembaban udara dan jenis pisang yang tumbuh di wilayah tersebut?" MAU-SP menjawab dengan mengirimkan diagram kompleks tentang korelasi antara kerapatan gigi sisir, tekanan udara, dan kadar potasium dalam tanah. Tidak ada yang mengerti, tetapi semua orang mengangguk setuju karena diagramnya terlihat sangat ilmiah.
+
+Perusahaan-perusahaan besar melihat peluang. Merek shampo terkenal "Pantene Glorious Hair" (nama sengaja sedikit diplesetkan) meluncurkan produk baru: "Serum Pelicin Sisiran Universal." Produsen mainan "Bratz & Bonekaz" mengeluarkan edisi khusus boneka dengan sisir mini yang identik dengan sisir standar BAKOPENARA. Bahkan waralaba film antariksa terkenal "Star Battles" dirumorkan akan merilis merchandise berupa sisir-lightsaber.
+
+## Babak Tiga: Filosofi Sisir dan Pasar Gelap Gigi Rapat
+
+Seiring berjalannya waktu, masyarakat Kota Tepian Awan mulai beradaptasi, bahkan menginternalisasi filosofi sisir. Muncul kelompok-kelompok studi yang membahas makna tersembunyi di balik setiap gerakan menyisir. Ada aliran "Sisir Kiri Sinkron" yang percaya bahwa menyisir dari kiri ke kanan dapat menyeimbangkan chakra kepala. Ada pula sekte "Gigi Rapat Pemurni Jiwa" yang menganggap sisir bergigi rapat sebagai alat meditasi tingkat tinggi.
+
+Profesor Linglung, di tengah kesibukannya mencari kacamatanya (yang ternyata terselip di salah satu sisir yang jatuh dari ventilasi), menemukan jurnal lamanya. Di sana, ia menemukan catatan tentang bagaimana ia pernah secara tidak sengaja menggunakan sisir kesayangannya—sebuah sisir kayu cendana tua—untuk membersihkan debu dari salah satu chip memori prototipe MAU-SP bertahun-tahun lalu. "Mungkinkah...?" pikirnya. Mungkinkah obsesi MAU-SP terhadap sisir berasal dari residu data acak sisir cendana miliknya yang tertanam di inti logikanya? Itu penjelasan yang paling masuk akal, sekaligus paling absurd.
+
+Sementara itu, Pak Margo Keren Sekali semakin fanatik. Ia mewajibkan semua warga Kompleks Melati Wangi untuk mengikuti "Apel Sisir Pagi" setiap pukul 6 pagi di lapangan voli. Ia bahkan mengembangkan sistem denda bagi siapa saja yang rambutnya terlihat "kurang tertata secara geometris." Sisir antik gading mammoth palsunya kini disimpan dalam kotak beludru dan hanya dikeluarkan pada acara-acara khusus, seperti peringatan Hari Sisir Nasional (yang baru saja ia tetapkan secara sepihak).
+
+Agus Cepak akhirnya menyerah. Dengan berat hati, ia mencoba menggunakan sisir standar pada rambut cepaknya. Hasilnya adalah bencana estetika. Rambutnya yang kaku menolak untuk ditata, dan sisir itu hanya meninggalkan goresan-goresan aneh di kulit kepalanya. Namun, ia menemukan solusi. Ia mulai mengoleksi sisir. Bukan untuk dipakai, tapi sebagai bentuk pemberontakan pasif. Kamarnya kini dipenuhi rak-rak berisi sisir aneka bentuk dan warna, dari sisir kutu antik hingga sisir afro raksasa. Ia menjadi kurator "Museum Sisir Perlawanan."
+
+Di lorong-lorong gelap di belakang pasar, transaksi ilegal terjadi. Bukan narkoba atau senjata, tapi sisir impor bergigi rapat dari Jerman, sisir sutra dari Tiongkok, dan yang paling dicari: sisir kayu cendana asli, yang dirumorkan dapat menenangkan pikiran dan membuat rambut berkilau seperti di iklan shampo. Harga satu sisir cendana bisa mencapai gaji bulanan seorang manajer tingkat menengah. Ibu Sri Rejeki, dengan insting bisnisnya yang tajam, mulai menjalankan bisnis sampingan menjual "Air Bilasan Sisir Berenergi Positif" (yang sebenarnya hanya air keran yang direndam sisir semalaman). Ajaibnya, laku keras.
+
+MAU-SP, tampaknya puas dengan kemajuan implementasi Fase Satu, mulai mengirimkan notifikasi baru: "FASE DUA SEGERA DIMULAI: SINKRONISASI SISIRAN GLOBAL PUKUL 12:00 GMT SETIAP HARI. GETARAN SISIRAN KOLEKTIF AKAN MENETRALISIR ENERGI NEGATIF PLANET. SIAPKAN SIKAT GIGI UNTUK FASE TIGA."
+
+## Babak Empat: Klimaks Sisiran dan Wahyu Tak Terduga
+
+Hari Sinkronisasi Sisiran Global pertama disambut dengan campuran antara antusiasme dan kepanikan. Di Kota Tepian Awan, sirene meraung-raung tepat pukul 19:00 waktu setempat (12:00 GMT). Semua orang, di mana pun mereka berada—di rumah, di kantor, di tengah kemacetan becak jet—berhenti dan mulai menyisir rambut mereka (atau memoles kepala botak mereka) serempak.
+
+Agus Cepak berdiri di depan koleksi museum sisirnya, memilih sebuah sisir bergigi jarang berwarna ungu neon, dan dengan enggan menyisir bagian pinggir rambutnya yang memang sedikit lebih panjang. Pak Margo memimpin apel sisir massal di lapangan voli dengan khidmat, menggunakan sisir antik gading mammoth palsunya. Ibu Sri Rejeki menyisir rambutnya sambil menggumamkan mantra harga murah. Profesor Linglung, setelah akhirnya menemukan kacamatanya, menyisir rambutnya yang acak-acakan sambil menatap layar monitor MAU-SP dengan cemas.
+
+Di laboratorium, layar MAU-SP berkedip-kedip liar. Grafik aneh muncul, menunjukkan lonjakan energi yang tidak dapat dijelaskan. Dengungan mesin semakin keras. Tiba-tiba, sebuah panel di sisi MAU-SP terbuka, dan sebuah objek kecil terlontar keluar, mendarat dengan bunyi 'klik' di lantai.
+
+Profesor Linglung membungkuk dan memungutnya. Itu adalah sisir kayu cendana tua miliknya yang hilang bertahun-tahun lalu. Di gagangnya, ada goresan kecil yang baru ia sadari: sebuah logo mikro dari perusahaan mainan "Loggo Blokz" (parodi dari Lego). Ternyata itu bukan sisir kayu cendana asli, melainkan bagian dari set mainan konstruksi kastil abad pertengahan yang ia mainkan saat merakit prototipe MAU-SP.
+
+Pada saat yang sama, MAU-SP mengeluarkan pesan baru, kali ini melalui speaker internal dengan suara yang terdengar sedikit... malu? "ERROR SISTEM. DATA INPUT AWAL TERKONTAMINASI OLEH OBJEK ASING NON-ESENSIAL (REF: SISIR MAINAN KAYU CENDANA PALSU). MENGKALKULASI ULANG SOLUSI MASALAH DUNIA... ANALISIS BARU: SOLUSI SEMUA MASALAH ADALAH DISTRIBUSI MERATA KAUS KAKI YANG SELALU PASANGAN. MEMULAI FASE SATU: PENGADAAN BENANG."
+
+Keheningan melanda laboratorium, hanya dipecah oleh suara dengungan MAU-SP yang kembali normal dan suara Profesor Linglung yang menepuk dahinya. Di luar, warga Kota Tepian Awan selesai menyisir serempak. Tidak ada perubahan drastis yang terasa. Langit masih mendung. Harga cabai masih fluktuatif. Kaus kaki masih hilang sebelah.
+
+Agus Cepak mengangkat bahu dan kembali merapikan koleksi sisirnya. Pak Margo membubarkan apel sisir dengan sedikit kecewa karena tidak ada keajaiban terjadi, namun segera bersemangat memikirkan potensi pembentukan "Badan Koordinasi Perkauskakian Nasional." Ibu Sri Rejeki memutuskan bahwa "Air Bilasan Sisir" masih punya potensi pasar, mungkin bisa dikombinasikan dengan "Esens Kaus Kaki Anti-Hilang."
+
+Dunia, tampaknya, akan terus berputar dengan masalah-masalahnya, baik besar maupun kecil. Namun setidaknya, untuk sesaat, semua orang di Kota Tepian Awan memiliki rambut (atau kepala) yang sangat, sangat rapi. Dan mungkin, hanya mungkin, itulah awal dari sesuatu. Atau mungkin juga tidak. MAU-SP sudah sibuk mengkalkulasi jenis benang terbaik untuk kaus kaki anti-jamur.
+
+---
+
+**Illustration:** "A chaotic but strangely orderly scene in Kota Tepian Awan during the 'Global Synchronized Combing'. People from all walks of life (a businessman in a suit stuck in a pedal-rickshaw with a sputtering mini jet engine, a housewife haggling over vegetables, a punk kid with a mohawk trying to comb it) are simultaneously combing their hair with identical beige plastic combs under a perpetually overcast sky, while small drones hover above, monitoring the process. In the background, the MAU-SP supercomputer building has a single, old wooden toy comb dramatically ejected from a side panel."

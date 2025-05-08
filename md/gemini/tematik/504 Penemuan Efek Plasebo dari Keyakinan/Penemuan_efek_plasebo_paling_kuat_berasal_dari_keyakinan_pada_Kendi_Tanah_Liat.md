@@ -1,0 +1,117 @@
+# Tembikar Terapi Tuan Takur
+
+## Kota dengan Reputasi Retak
+
+Kota Gerabah Indah, sebuah nama yang dulunya membangkitkan citra pengrajin bertangan kapalan yang dengan sabar membentuk liat menjadi vas anggun atau celengan berbentuk babi gemuk yang meragukan secara anatomis. Namun, belakangan ini, reputasi tembikar kota tersebut sedikit retak, atau lebih tepatnya, tergantikan oleh jenis tembikar yang jauh lebih spesifik dan, menurut sebagian besar penduduknya yang kini antre berjam-jam di bawah terik matahari tropis, jauh lebih mujarab: Kendi Penyembuh 9000.
+
+Pusat dari revolusi keramik terapeutik ini adalah Klinik Kendi Ajaib Profesor Kligon Klembak. Jangan biarkan nama 'klinik' menipu Anda; tempat itu lebih mirip gudang yang separuh jadi, diapit oleh toko ban vulkanisir dan warung makan yang spesialisasinya adalah mi instan dengan tingkat kepedasan yang bisa membuat naga mempertimbangkan karier sebagai pemadam kebakaran. Di depan klinik inilah antrean mengular setiap hari, terdiri dari individu-individu yang menderita berbagai macam penyakit yang tampaknya luput dari radar kedokteran konvensional. Ada pria paruh baya yang mengeluh alergi terhadap hari Selasa, seorang wanita muda yang yakin suaranya tertukar dengan suara penyiar radio cuaca lokal setiap kali hujan gerimis, dan setidaknya tiga orang yang bersumpah bahwa kuku jempol kaki kiri mereka tumbuh ke dalam secara diagonal akibat terlalu sering menonton sinetron.
+
+Di jantung pusaran harapan dan keputusasaan ini berdirilah Profesor Kligon Klembak sendiri. Seorang pria kurus tinggi dengan rambut yang tampak seperti baru saja kalah dalam perdebatan sengit dengan sisir, Profesor Klembak memancarkan aura antusiasme yang nyaris berbahaya. Jas lab putihnya, yang mungkin pernah berwarna putih beberapa dekade lalu, kini dihiasi noda-noda misterius berwarna tanah liat dan sesuatu yang mencurigakan mirip saus kacang. Dia menyambut setiap 'pasien' dengan senyum lebar dan jabat tangan yang terlalu bersemangat, seolah-olah bertemu selebriti, padahal yang di hadapannya hanyalah seorang pria yang mengklaim bulu hidungnya bersiul nada sumbang setiap melewati kuburan.
+
+Produk andalannya, bintang pertunjukan ini, adalah Kendi Penyembuh 9000. Secara fisik, kendi itu tidak terlalu mengesankan. Terbuat dari tanah liat lokal berwarna coklat kemerahan, bentuknya sedikit tidak simetris, dan glasirnya tampak diaplikasikan oleh seseorang yang sedang dikejar waktu atau tawon. Namun, ada satu detail yang sering luput dari perhatian di tengah kehebohan khasiatnya: di bagian dasar setiap kendi 'resmi' buatan Profesor Klembak, tertera sebuah cap jempol yang aneh. Bukan sekadar lekukan biasa, tapi cap jempol dengan pola sidik jari yang rumit dan sedikit... penyok di satu sisi, seolah pemiliknya pernah mencoba membuka kaleng biskuit dengan ibu jarinya dan gagal total.
+
+Saya, sebagai pengamat yang ditugaskan (oleh siapa? Detailnya agak kabur, seperti ingatan saya tentang sarapan pagi ini) untuk mendokumentasikan fenomena ini, mencatat semua ini dengan campuran antara geli dan bingung. Ada sesuatu yang sangat meyakinkan dalam cara Profesor Klembak menjelaskan 'resonansi bio-keramik' dan 'matriks energi tanah liat', meskipun istilah-istilah itu terdengar seperti sesuatu yang Anda temukan di brosur spa New Age yang ditulis oleh robot penerjemah. Mungkin keyakinan Profesor Klembak sendiri yang menular? Atau mungkin udara di sekitar Klinik Kendi Ajaib memang mengandung sesuatu yang aneh. Sesuatu selain bau ban terbakar dan mi instan.
+
+## Kesaksian Lidah dan Intervensi Birokrasi
+
+Legenda urban (atau lebih tepatnya, legenda klinik pinggiran kota) tentang Kendi Penyembuh 9000 dimulai dengan kasus fenomenal Nyonya Rempong. Nyonya Rempong adalah seorang wanita paruh baya yang energinya meluap-luap, terutama saat mengeluhkan penyakitnya yang unik: 'keseleo lidah kronis'. Menurut penuturannya yang dramatis, lidahnya seringkali 'tergelincir' di tengah kalimat, menyebabkan dia mengucapkan kata-kata yang sama sekali berbeda dari yang dimaksudkannya. "Kemarin saya mau bilang 'tolong ambilkan garam', Dokter," ratapnya pada Profesor Klembak saat konsultasi pertama, "tapi yang keluar malah 'tolong panggangkan taplak meja'! Suami saya sampai bingung mau cari arang di mana!"
+
+Profesor Klembak mendengarkan dengan penuh perhatian, sesekali mengangguk seolah 'keseleo lidah kronis akibat taplak meja' adalah entri standar dalam jurnal medis. Setelah pemeriksaan singkat yang melibatkan penyinaran senter ke telinga Nyonya Rempong dan pertanyaan mendalam tentang preferensi warna taplak mejanya, Profesor Klembak memberikan diagnosis: "Ketidakseimbangan vibrasi lingual akibat paparan frekuensi rendah dari peralatan rumah tangga yang tidak di-grounding dengan benar!"
+
+Solusinya? Tentu saja, Kendi Penyembuh 9000. "Minumlah air yang telah bermalam di dalam Kendi ini setiap pagi saat matahari terbit, sambil berdiri dengan kaki kiri diangkat dan menghadap persis ke arah pabrik tahu di ujung jalan. Penting sekali menghadap pabrik tahu, Nyonya. Energi kedelainya membantu menstabilkan lidah," instruksi Profesor Klembak, disampaikan dengan keseriusan seorang ahli bedah saraf.
+
+Seminggu kemudian, Nyonya Rempong kembali dengan air mata berlinang, namun kali ini air mata kebahagiaan. "Berhasil, Profesor! Berhasil!" serunya, cukup keras untuk membuat kalender di dinding bergetar. "Lidah saya sekarang mulus seperti jalan tol baru! Saya bisa bilang 'supercalifragilisticexpialidocious' tanpa tergigit sekalipun!" Untuk mendemonstrasikannya, dia mengucapkan kata itu tiga kali berturut-turut, meskipun sedikit tersandung pada suku kata terakhir di percobaan ketiga, sebuah detail kecil yang dengan mudah diabaikan di tengah euforia kesembuhan.
+
+Kisah Nyonya Rempong menyebar lebih cepat daripada gosip di arisan ibu-ibu. Klinik Profesor Klembak kebanjiran pasien. Permintaan Kendi Penyembuh 9000 meroket. Segera, muncul kendi-kendi tiruan di pasar gelap lokal, mudah dikenali karena cap jempolnya lebih mirip cap kentang. Kontroversi kecil sempat merebak ketika seorang pasien mengklaim kendi membuatnya bisa berbicara dengan kucing tetangga, tapi itu dianggap sebagai efek samping minor yang menarik.
+
+Namun, kesuksesan fenomenal ini tak luput dari perhatian mata birokrasi yang selalu waspada (atau setidaknya, berusaha terlihat waspada). Masuklah Tuan Takur Takwil, Kepala Bidang Pengawasan Obat dan Makanan Tradisional Abal-abal, sebuah posisi yang diciptakan lebih karena kebutuhan akronim yang menarik (KABIDPOMTA) daripada fungsi yang jelas. Tuan Takur adalah antitesis Profesor Klembak: seorang pria gempal dengan kumis rapi, kemeja lengan pendek yang disetrika kaku, dan kecintaan yang mendalam pada formulir, prosedur standar, dan kopi instan tanpa kafein. Baginya, dunia adalah tempat yang teratur, dapat dikuantifikasi, dan idealnya, dapat diarsipkan dalam map berlabel rapi.
+
+Kabar tentang kendi ajaib yang menyembuhkan keseleo lidah dengan bantuan energi pabrik tahu sampai ke mejanya yang penuh tumpukan kertas. Alis Tuan Takur berkerut. Ini tidak sesuai dengan Peraturan Pemerintah No. 42/Tahun Entah Kapan tentang Standarisasi Khasiat Produk Berbasis Tanah Liat. Dia memutuskan untuk melakukan inspeksi mendadak.
+
+Kunjungan Tuan Takur ke Klinik Kendi Ajaib adalah bentrokan peradaban. Udara pengap klinik yang penuh aroma harapan (dan sedikit tanah liat basah) bertemu dengan aura skeptisisme birokratis Tuan Takur.
+
+"Profesor Klembak," Tuan Takur memulai, mengeluarkan buku catatan dan pena bersuara klik yang mengganggu, "Saya dari KABIDPOMTA. Kami menerima laporan tentang... aktivitas terapeutik Anda."
+
+"Ah, Tuan Inspektur!" sambut Klembak dengan senyum lebar, seolah kedatangan seorang pejabat pemerintah adalah puncak acara hari itu. "Selamat datang di garda depan revolusi kesehatan holistik berbasis tembikar! Anda pasti ingin melihat Kendi Penyembuh 9000 kami?"
+
+"Saya ingin melihat izin edar, hasil uji klinis, sertifikasi bahan baku, dan analisis dampak lingkungan dari ekstraksi tanah liat Anda," balas Takur datar, membolak-balik buku catatannya mencari halaman yang tepat untuk mencatat pelanggaran.
+
+Dialog yang terjadi selanjutnya adalah sebuah mahakarya kesalahpahaman linguistik dan benturan paradigma. Takur mencoba menjerat Klembak dengan pertanyaan tentang dosis efektif, kontraindikasi, dan mekanisme aksi farmakologis. Klembak menjawab dengan fasih tentang 'harmonisasi medan kuantum', 'memori molekuler air dalam struktur kristal tanah liat', dan 'pentingnya cap jempol sebagai penanda autentikasi bio-energetik'.
+
+"Cap jempol?" ulang Takur, alisnya semakin berkerut. "Apakah cap jempol ini sudah melalui proses validasi sidik jari sesuai standar kepolisian?"
+
+"Oh, ini lebih canggih dari itu, Tuan Inspektur!" seru Klembak antusias. "Ini adalah cap jempol yang terkoneksi secara vibrasional dengan sumber energi penyembuhan universal! Setiap lekukannya adalah saluran bagi chi kosmik!"
+
+Tuan Takur menghela napas panjang, sebuah suara yang menyiratkan kekalahan berlarut-larut melawan irasionalitas dunia. Dia mencatat sesuatu di bukunya: "Item Pemeriksaan 3.b: Verifikasi koneksi vibrasional cap jempol dengan chi kosmik (membutuhkan formulir tambahan XK-7b)." Investigasi baru saja dimulai, dan Tuan Takur sudah merasa membutuhkan aspirin. Atau mungkin... sebotol air dari kendi itu? Pikiran itu muncul sekilas sebelum dia menghalaunya dengan geraman birokratis.
+
+## Ritual Deterjen dan Cap Jempol yang Mencurigakan
+
+Investigasi Tuan Takur berjalan seperti mencoba menangkap asap dengan jaring kupu-kupu. Dia mengumpulkan 'bukti' dengan ketekunan seorang akuntan yang mencari selisih satu rupiah. Sampel air dari Kendi Penyembuh 9000 dianalisis di laboratorium pemerintah yang canggih (dan kekurangan dana). Hasilnya: H2O murni, dengan sedikit jejak mineral yang lazim ditemukan di air sumur mana pun di Kota Gerabah Indah. Sampel tanah liat kendi diuji. Hasilnya: tanah liat biasa, jenis yang sama persis dengan yang bisa Anda keruk dari belakang klinik Klembak jika Anda tidak keberatan sedikit kotor.
+
+Tuan Takur mewawancarai lebih banyak pasien. Kesaksian mereka semakin membingungkan. Ada Bapak Jumadi yang bersumpah sakit punggungnya hilang setelah minum air kendi, tapi hanya jika dia meminumnya sambil menyanyikan lagu tema serial ksatria baja hitam versi dangdut koplo. Ada Ibu Wati yang migrainnya sembuh total, dengan syarat air kendinya harus diembunkan semalaman di bawah pohon pisang kluthuk dan diaduk menggunakan sumpit bekas makan mi ayam.
+
+Di sinilah saya, sang narator yang semakin tidak yakin ini, mulai mencatat pola yang aneh. Semua orang terobsesi dengan Kendi Penyembuh 9000 itu sendiri – bentuknya, warnanya, cap jempolnya. Tapi tampaknya tidak ada yang terlalu memperhatikan ritual yang menyertai penggunaannya. Profesor Klembak selalu memberikan instruksi yang spesifik dan semakin aneh untuk setiap pasien. Minum sambil menghadap pabrik tahu, bersenandung lagu iklan deterjen tahun 80-an, mengaduk dengan sumpit bekas, berdiri satu kaki di atas keset selamat datang bergambar bebek. Bukankah ini sedikit... mencurigakan? Mungkinkah rahasianya bukan pada kendi itu sendiri, tetapi pada serangkaian tindakan absurd yang membuat orang merasa melakukan sesuatu yang sangat khusus dan berkhasiat? Pikiran ini melintas, tetapi sulit untuk dipegang, seperti mencoba mengingat mimpi setelah bangun tidur.
+
+Tuan Takur, yang logikanya terstruktur seperti diagram alir birokrasi, sama sekali mengabaikan aspek ritual ini. Baginya, itu hanyalah 'kebisingan latar' yang tidak relevan dengan analisis kimia air dan tanah liat. Dia semakin frustrasi. Tidak ada bukti penipuan ilmiah yang konkret, tidak ada bahan berbahaya, tidak ada klaim palsu yang bisa dibuktikan secara hukum (karena Klembak selalu menggunakan jargon pseudo-ilmiah yang licin). Namun, 'efek'-nya nyata, setidaknya di mata para pasien. Tekanan dari atasannya mulai terasa; rupanya istri sang atasan adalah penggemar berat Kendi Penyembuh 9000 dan mengklaim kendi itu telah menyembuhkan alerginya terhadap formulir pajak.
+
+Di tengah kebingungan ini, sebuah insiden kecil terjadi di 'laboratorium' Profesor Klembak (yang sebenarnya adalah sudut gudang tempat dia menyimpan tumpukan kendi). Saya, dalam kecanggungan yang entah bagaimana selalu berhasil menyelinap ke dalam tindakan saya, secara tidak sengaja menyenggol rak. Kendi Penyembuh 9000 asli – atau setidaknya, kendi pertama yang digunakan untuk Nyonya Rempong dan menjadi ikon klinik – jatuh dan pecah berkeping-keping di lantai.
+
+Panik melanda saya. Ini bencana! Bagaimana nasib para pasien? Bagaimana nasib reputasi Profesor Klembak? Saya membayangkan kerusuhan kecil, orang-orang menuntut pengembalian dana, Tuan Takur tersenyum penuh kemenangan.
+
+Profesor Klembak, yang sedang asyik mencoba mengajarkan seekor cicak untuk menyeimbangkan sendok di hidungnya, menoleh. Dia melihat pecahan kendi, lalu melihat wajah saya yang pucat pasi. Dia mengangkat bahu. "Oh, tidak apa-apa," katanya santai. "Ambil saja yang lain dari tumpukan itu."
+
+Dia menunjuk ke arah gunungan kendi yang identik (atau setidaknya, sangat mirip) di sudut. "Yang penting bukan wadahnya, Nak. Yang penting adalah ceritanya." Dia kemudian kembali fokus pada cicak yang tampak sama sekali tidak tertarik pada karir di dunia sirkus.
+
+Saya terpaku. Jadi... kendi itu tidak unik? Tidak ada 'energi khusus' yang tertanam di dalamnya? Profesor Klembak dengan santai mengganti 'artefak penyembuh' itu seolah mengganti bola lampu yang putus. Dan yang lebih membingungkan, keesokan harinya, tidak ada satu pun pasien yang menyadari perbedaannya. Mereka terus minum dari kendi 'baru' (yang diambil secara acak dari tumpukan) dengan ritual mereka masing-masing, dan melaporkan 'kemajuan' seperti biasa. Keraguan saya tentang seluruh operasi ini tumbuh sebesar balon udara panas.
+
+Sementara itu, Tuan Takur, yang tidak menyadari drama kendi pecah ini, memutuskan untuk mengambil langkah drastis. Dia akan mengadakan 'uji klinis terkontrol' versinya sendiri. Sebuah rencana yang dirancang dengan ketelitian birokratis, namun ditakdirkan untuk berakhir dalam kekacauan absurd.
+
+## Uji Klinis Kekacauan dan Pencerahan Cap Jempol
+
+Rencana 'uji klinis terkontrol' Tuan Takur Takwil adalah sebuah simfoni birokrasi yang sumbang. Tujuannya mulia: membuktikan secara ilmiah (atau setidaknya, secara birokratis) bahwa Kendi Penyembuh 9000 hanyalah plasebo. Pelaksanaannya, bagaimanapun, lebih mirip episode komedi situasi yang ditulis oleh komite.
+
+Dua kelompok 'relawan' direkrut dari antrean panjang di depan klinik Klembak, sebuah proses yang melibatkan pengisian formulir persetujuan rangkap tujuh dan tes urin yang tujuannya tidak pernah dijelaskan sepenuhnya. Kelompok A akan menerima Kendi Penyembuh 9000 'asli' (tanpa Tuan Takur sadari, ini adalah salah satu kendi pengganti dari tumpukan gudang Klembak) dan instruksi ritual standar dari Profesor Klembak (yang dengan senang hati bekerja sama, menganggapnya sebagai publisitas gratis). Kelompok B akan menerima kendi tanah liat biasa yang dibeli Tuan Takur dari toko suvenir di kota sebelah (yang secara ironis, mungkin juga dibuat di Kota Gerabah Indah) tetapi akan diberikan instruksi ritual yang sama persis dengan Kelompok A.
+
+Tuan Takur yakin Kelompok A akan melaporkan perbaikan signifikan, sementara Kelompok B tidak akan merasakan apa-apa, membuktikan bahwa kendinya Klembak-lah (atau ketiadaan efek pada kendi biasa) yang menjadi kunci.
+
+Hasilnya adalah bencana statistik. Kedua kelompok melaporkan tingkat 'perbaikan subjektif' yang hampir identik. Anggota Kelompok A ada yang merasa lebih baik, ada yang tidak. Anggota Kelompok B juga begitu. Seorang pria dari Kelompok B bahkan bersumpah kendi 'kontrol' dari Tuan Takur telah menyembuhkan cegukannya yang sudah berlangsung tiga minggu, meskipun dia harus meminum airnya sambil melakukan tarian ayam. Data yang terkumpul begitu kacau dan penuh anomali sehingga membuat grafik batang Tuan Takur lebih mirip lukisan abstrak karya seniman yang sedang mabuk cat.
+
+Di tengah kekacauan analisis data di kantornya yang sempit dan berbau kertas tua, Tuan Takur menatap frustrasi pada salah satu kendi 'kontrol' yang tersisa dari eksperimen gagalnya. Dia memutarnya tanpa sadar, jarinya menyusuri permukaan tanah liat yang kasar. Lalu, jarinya berhenti pada sesuatu di dasar kendi. Sebuah cap jempol.
+
+Bukan cap jempol 'ajaib' Profesor Klembak yang penyok itu. Bukan. Ini cap jempol yang berbeda, lebih bulat, lebih biasa, namun... familiar. Sangat familiar. Tuan Takur mengerutkan kening. Di mana dia pernah melihat cap jempol ini sebelumnya?
+
+Pikirannya berputar, melewati tumpukan formulir dan memo internal di benaknya. Lalu, sebuah kilasan ingatan menerobos kabut birokrasi. Formulir persetujuan Izin Mendirikan Bangunan untuk Klinik Kendi Ajaib Profesor Klembak! Saat itu, pena Tuan Takur kehabisan tinta tepat di kolom tanda tangan persetujuan akhir. Dalam kepanikan birokratis (karena formulir harus selesai sebelum jam makan siang), dan atas saran iseng dari petugas administrasi, Tuan Takur menggunakan bantalan stempel dan membubuhkan cap jempolnya sebagai tanda persetujuan resmi!
+
+Tunggu sebentar. Bukan itu. Ingatannya berputar lagi. Bukan formulir. Sesuatu yang lebih sederhana, lebih... bersahaja. Ya! Pak Bejo, tukang kebun paruh waktu di kompleks perkantoran pemerintah tempat KABIDPOMTA berada! Pak Bejo punya hobi sampingan membuat tembikar kecil-kecilan di waktu luangnya, menggunakan tanah liat dari taman kantor. Dan dia punya kebiasaan aneh: mencetak cap jempolnya di dasar setiap pot atau asbak buatannya sebagai 'tanda tangan'. Cap jempol yang bulat dan biasa itu... cap jempol Pak Bejo! Kendi 'kontrol' yang dibeli Tuan Takur dari toko suvenir ternyata buatan Pak Bejo!
+
+Pencerahan melanda Tuan Takur seperti sambaran petir (atau lebih tepatnya, seperti teguran keras dari atasannya karena terlambat menyerahkan laporan). Jika kendi biasa buatan Pak Bejo dengan ritual yang benar bisa menghasilkan 'efek' yang sama dengan kendi 'ajaib' Klembak, maka...
+
+Dia bergegas kembali ke Klinik Kendi Ajaib, menerobos antrean pasien yang kini menyanyikan lagu iklan deterjen secara serempak (rupanya instruksi ritual terbaru). Dia menemukan Profesor Klembak di halaman belakang, sedang mengobrol santai dengan... Pak Bejo! Tukang kebun kantor pemerintah itu rupanya juga bekerja paruh waktu di klinik Klembak, merawat tanaman herbal yang tumbuh subur di sekitar gudang. Dan di depan Pak Bejo, ada meja putar tembikar sederhana dan tumpukan tanah liat basah. Pak Bejo sedang membentuk sebuah kendi yang bentuknya sangat mirip Kendi Penyembuh 9000, dan baru saja akan membubuhkan cap jempol bulatnya di dasar kendi itu.
+
+"Profesor!" seru Takur, terengah-engah. "Kendi ini... ritualnya... Pak Bejo?!"
+
+Profesor Klembak tersenyum tenang, senyum seseorang yang tahu dia tidak akan pernah bisa dituntut secara hukum. "Ah, Tuan Inspektur Takur. Anda akhirnya melihat gambaran besarnya. Selamat."
+
+Dia memberi isyarat ke arah Pak Bejo yang tersenyum ramah. "Pak Bejo adalah seniman sejati. Tanah liatnya bagus, tangannya terampil. Tapi apakah kendinya ajaib? Tentu saja tidak. Sama seperti kendi-kendi lain di gudang saya."
+
+"Lalu... bagaimana?" tanya Takur, merasa fondasi logikanya runtuh seperti bangunan tanpa IMB.
+
+"Keyakinan, Tuan Takur. Keyakinan terstruktur," jelas Klembak, nadanya seperti dosen filsafat yang lelah. "Manusia butuh sesuatu untuk dipercaya. Kendi ini hanyalah fokus. Ritual aneh itu? Membuat mereka merasa melakukan sesuatu yang penting, sesuatu yang terkontrol. Lingkungan klinik ini?" Dia menunjuk ke tanaman herbal Pak Bejo yang rimbun dan mengeluarkan aroma menenangkan. "Udara segar, suasana tenang. Ditambah sedikit sugesti kuat dari saya. Voila! Efek plasebo paling kuat yang pernah Anda lihat, disajikan dalam wadah tembikar."
+
+Rahasia itu tersembunyi di tempat terbuka selama ini. Bukan kendinya, bukan cap jempol penyok Klembak (yang mungkin hanya gimmick marketing), tapi kombinasi dari ritual yang absurd, lingkungan yang mendukung, sugesti yang meyakinkan, dan mungkin, tanah liat biasa yang dibuat oleh tukang kebun yang rendah hati. Cap jempol Pak Bejo adalah simbol pamungkasnya: sumber 'keajaiban' itu seratus persen biasa dan ada di depan mata semua orang.
+
+## Epilog Tembikar dan Batu Akik
+
+Tuan Takur Takwil, seorang pria yang dibangun di atas fondasi peraturan dan logika biner, berdiri di tengah halaman belakang klinik Klembak, dikelilingi aroma tanah liat basah dan tanaman herbal, merasa seperti baru saja mencoba memahami diagram alir yang digambar menggunakan spageti. Dia kalah. Bukan karena Klembak lebih pintar, tapi karena dunia ternyata jauh lebih aneh dan kurang logis daripada yang diizinkan oleh formulir XK-7b.
+
+Laporannya ke atasan adalah sebuah mahakarya ambiguitas birokratis. Dia menulis tentang 'fenomena psikosomatis komunal yang difasilitasi oleh artefak keramik lokal', merekomendasikan 'pengawasan berkelanjutan dengan pendekatan antropologis yang sensitif', dan menyarankan 'pembentukan gugus tugas untuk mempelajari potensi sinergi antara ritual tradisional dan kepatuhan terapeutik'. Intinya: dia tidak tahu harus berbuat apa, tapi dia membuatnya terdengar sangat penting.
+
+Klinik Kendi Ajaib Profesor Kligon Klembak terus berkembang pesat. Kehebohan investigasi Tuan Takur justru menjadi iklan gratis. Orang-orang semakin yakin bahwa jika pemerintah sampai turun tangan, pasti ada sesuatu yang benar-benar istimewa dengan kendi itu. Profesor Klembak, yang tidak pernah melewatkan peluang bisnis, segera meluncurkan lini produk baru: 'Batu Akik Plasebo Premium – Rasakan Kekuatan Sugesti dalam Genggaman Anda!' lengkap dengan sertifikat keaslian vibrasional yang dicetak di kertas mengkilap.
+
+Saya sendiri, sang narator yang misinya kini terasa sama absurdnya dengan ritual minum air kendi sambil menari ayam, menyelesaikan catatan saya. Kebenaran? Keyakinan? Efek plasebo? Batasannya tampak kabur seperti tulisan tangan dokter. Suatu sore, karena tenggorokan terasa kering setelah berjam-jam mengamati antrean, saya tanpa sadar mengambil sebuah kendi dari tumpukan Pak Bejo yang baru jadi (cap jempolnya masih sedikit basah) dan meminum air dingin di dalamnya. Anehnya, setelah itu, sakit kepala ringan yang saya rasakan seharian tiba-tiba lenyap. Atau mungkin hanya kebetulan. Sulit untuk dikatakan.
+
+Antrean di depan klinik masih mengular, mungkin lebih panjang dari sebelumnya. Keluhan-keluhan baru bermunculan: seorang wanita mengklaim bayangannya berjalan dua langkah di belakangnya, seorang pria yakin dia bisa mendengar warna, dan seseorang mencari obat untuk ketakutan irasional terhadap sendok garpu. Revolusi tembikar terus berlanjut, satu kendi (dan satu ritual absurd) pada satu waktu. Dan di suatu tempat di Kota Gerabah Indah, sebuah kendi tanah liat biasa, mungkin dengan cap jempol Pak Bejo di dasarnya, sedang menunggu untuk menjadi fokus harapan berikutnya.
+
+---
+
+**Illustration:** "An eccentric, thin scientist (Professor Klembak) in a stained lab coat enthusiastically presents a slightly lopsided clay pot with a weird thumbprint on its base to a skeptical, sweaty, overweight bureaucrat (Tuan Takur) in a cramped office overflowing with stacks of paper. In the background, a middle-aged woman (Nyonya Rempong) is performing a bizarre ritual, standing on one leg facing a distant tofu factory window while drinking from a similar clay pot. Absurd, humorous, slightly chaotic scene."

@@ -1,0 +1,67 @@
+# Saga Perebutan Rongga Subteran Antar Tetangga
+
+Konflik teritorial antar Rukun Tetangga memang bukan hal baru, namun perseteruan antara RT 07 dan RT 08 di Kelurahan Sukamundur Maju mencapai level absurditas baru ketika objek sengketa bukanlah lahan parkir liar atau jadwal ronda malam, melainkan sebuah kota bawah tanah yang baru ditemukan di bawah lapangan voli terbengkalai. Perebutan hak eksklusif atas rongga subteran misterius ini memicu serangkaian kejadian ganjil yang melibatkan sapu lidi keramat, cacing tanah hias, dan interpretasi liar atas peta resep sambal.
+
+## ## Penemuan Tak Sengaja dan Rumput Teki Keras Kepala
+
+Semua bermula dari Profesor Ediwan Sinurat, seorang akademisi lokal dengan bidang keahlian yang agak kabur—beberapa warga menduga ia ahli "Filosofi Genangan Air Pasca Hujan", sementara yang lain yakin spesialisasinya adalah "Dampak Psikologis Warna Cat Tembok Pudar terhadap Semangat Gotong Royong". Suatu sore, saat sedang melakukan observasi lapangan (yang sebenarnya adalah mencari kelereng kesayangannya yang hilang entah ke mana), Profesor Sinurat tersandung akar rumput teki yang tumbuh dengan kegigihan luar biasa di sudut lapangan voli yang sudah lama tak tersentuh bola.
+
+Bukan sekadar tersandung biasa. Profesor terjatuh dengan gaya dramatis yang melibatkan putaran tak terduga dan pendaratan tepat di atas gundukan tanah yang anehnya terasa empuk. Ketika ia mencoba bangkit, tangannya menekan tanah... dan tanah itu amblas, menampakkan lubang gelap menganga. Rasa penasarannya (dan kemungkinan kelerengnya terguling ke sana) mengalahkan rasa sakit akibat terjatuh. Dengan bantuan senter dari ponselnya yang baterainya tinggal 7%, Profesor Sinurat mengintip ke dalam. Yang terlihat bukanlah sarang tikus got raksasa atau saluran pembuangan kuno, melainkan undakan batu yang menurun ke dalam kegelapan, dihiasi ukiran yang samar-samar mirip pola batik mega mendung, tapi kalau diperhatikan lebih saksama, lebih mirip diagram cara memasang tabung gas elpiji.
+
+Penemuan ini segera dilaporkan ke Ketua RT terdekat, yang kebetulan adalah Pak Broto dari RT 07. Pak Broto, seorang pria paruh baya dengan obsesi laten terhadap prestise dan selalu membawa sapu lidi yang entah kenapa selalu terasa agak lembap (konon warisan dari kakek buyutnya yang pernah menjadi juru kunci makam keramat), melihat ini sebagai kesempatan emas. Sebuah kota bawah tanah! Ini bisa jadi destinasi wisata! Bunker mewah! Atau setidaknya, tempat penyimpanan koleksi batu akik miliknya yang semakin memakan tempat di ruang tamu.
+
+Masalahnya, lubang itu terletak persis di garis perbatasan imajiner antara wilayah RT 07 dan RT 08. Dan kabar penemuan ini, seperti gosip terbaru tentang artis K-Pop yang salah potong rambut, menyebar lebih cepat dari kecepatan cahaya melalui grup WhatsApp "Warga Sukamundur Maju Bersatu (Tapi Beda RT)". Tak lama kemudian, Bu Susi, Ketua RT 08 yang terkenal pragmatis dan diam-diam memiliki hobi beternak cacing tanah hias jenis Lumbricus Pheretima Ornamentalis, datang ke lokasi dengan tatapan curiga.
+
+## ## Diplomasi Cabe Rawit dan Perang Dingin Skala RT
+
+Pertemuan pertama antara Pak Broto dan Bu Susi di bibir lubang berlangsung tegang. Pak Broto, sambil mengibas-ngibaskan sapu lidi lembapnya, mengklaim bahwa berdasarkan "analisis feng shui arah angin dan posisi matahari terbenam", lubang itu jelas masuk wilayah RT 07. Bu Susi, dengan tenang, menunjukkan arsip fotokopi denah kelurahan tahun 1987 yang tintanya sudah agak luntur, menyatakan bahwa titik rumput teki keras kepala itu secara historis adalah tempat pembuangan kompos bersama, yang pengelolaannya jatuh di bawah RT 08.
+
+"Ini bukan soal kompos, Bu Susi," ujar Pak Broto dengan nada sedikit gemetar, entah karena antusiasme atau kelembapan sapu lidinya. "Ini adalah... warisan peradaban! Mungkin Atlantis cabang Sukamundur!"
+
+"Atlantis atau bukan, kalau memang di bawah sana ada rongga besar, itu potensial untuk jadi septic tank komunal raksasa," balas Bu Susi, praktis seperti biasa. "Atau minimal, gudang penyimpanan stok kerupuk udang Pak Bejo yang selalu kelebihan produksi."
+
+Karena negosiasi verbal menemui jalan buntu (dan argumen tentang Atlantis versus septic tank komunal sulit menemukan titik temu), kedua RT mulai melakukan aksi klaim teritorial secara fisik. RT 07, di bawah komando Pak Broto, menandai "perbatasan" versinya dengan barisan pot-pot berisi tanaman cabe rawit merah menyala. Alasannya, menurut Pak Broto, adalah "untuk memberikan energi positif Yang Qi dan menghalau niat jahat dari seberang."
+
+RT 08 tidak mau kalah. Bu Susi mengerahkan warganya untuk memasang barikade tandingan berupa pot-pot berisi tanaman lidah mertua (Sansevieria trifasciata). "Selain menyerap polusi udara," jelas Bu Susi dalam rapat RT darurat, "bentuk daunnya yang tajam secara simbolis menunjukkan ketegasan kita dalam mempertahankan hak."
+
+Perang dingin skala RT pun dimulai. Jadwal ronda malam di sekitar lubang menjadi dua kali lipat lebih padat, dengan regu ronda dari kedua RT saling pandang penuh curiga di bawah sinar rembulan (atau lampu neon jalan yang kadang menyala kadang tidak). Terjadi insiden-insiden kecil yang menambah panas suasana: hilangnya beberapa pot cabe rawit RT 07 secara misterius (dicurigai dipindahkan oleh "agen rahasia" RT 08), munculnya patung gnome taman dengan posisi menghina tepat di depan barikade lidah mertua (diduga ulah iseng pemuda RT 07), hingga laporan adanya seekor kucing peliharaan warga RT 08 yang sengaja buang air di dekat sapu lidi keramat Pak Broto saat sedang diletakkan di dekat lubang.
+
+## ## Eksplorasi Terpisah dan Penemuan Absurd
+
+Sementara konflik di permukaan memanas, diam-diam baik Pak Broto maupun Bu Susi merencanakan ekspedisi terpisah ke dalam "Kota Bawah Rerumputan" (nama tidak resmi yang mulai populer). Pak Broto, dibantu beberapa pemuda karang taruna RT 07 yang lebih tertarik pada potensi konten media sosial daripada arkeologi, turun pertama kali dengan membawa perbekalan berupa senter besar, tali tambang pinjaman dari regu pramuka, dan sebungkus besar biskuit kelapa.
+
+Mereka menemukan lorong-lorong batu yang anehnya bersih, seolah baru saja disapu. Di beberapa dinding, terdapat mural-mural aneh yang menggambarkan aktivitas sehari-hari: sosok-sosok mirip manusia sedang mengantre di depan mesin yang tampak seperti ATM tapi mengeluarkan kaus kaki belang sebelah, adegan orang bermain catur dengan pion berbentuk buah durian, dan gambar besar seekor tapir mengenakan kacamata baca sedang mengajar di depan kelas berisi kelinci-kelinci yang tekun mencatat. Puncak penemuan tim RT 07 adalah sebuah ruangan luas dengan langit-langit tinggi, di tengahnya terdapat sebuah eskalator megah yang tidak bergerak dan ujung atasnya menempel ke langit-langit batu solid. Di samping eskalator, sebuah mesin penjual otomatis berdiri tegak, namun satu-satunya pilihan yang tersedia adalah "Udara Hangat Rasa Kemarin Sore" seharga tiga koin perak yang tidak dikenal.
+
+Ekspedisi tim RT 08, yang dipimpin langsung oleh Bu Susi dengan membawa peralatan berkebun mini dan sampel tanah, memiliki fokus berbeda. Mereka lebih tertarik pada aspek geologis dan biologis. Bu Susi, dengan keahliannya dalam dunia percacingan, segera menyadari bahwa tanah di lorong-lorong bawah tanah ini memiliki komposisi yang sangat ideal untuk perkembangan cacing tanah hiasnya. Bahkan, ia menemukan beberapa spesimen cacing lokal yang ukurannya tidak wajar dan memiliki pendaran samar berwarna hijau fosfor ketika lampu senter dimatikan. Temuan utama tim RT 08 adalah sebuah ruangan yang dipenuhi rak-rak berisi toples-toples kaca. Isinya? Acar lobak aneka warna yang diawetkan dengan sempurna. Tidak ada tanda-tanda peradaban maju, hanya acar lobak sejauh mata memandang.
+
+"Ini pasti semacam lumbung pangan darurat," simpul Bu Susi. "Sangat praktis. Saya salut dengan perencanaan mereka."
+
+Kedua tim kembali ke permukaan dengan membawa cerita dan bukti yang berbeda, yang semakin memperkeruh suasana. Pak Broto yakin ia menemukan sisa-sisa peradaban canggih (yang entah kenapa terobsesi dengan kaus kaki belang dan eskalator buntu), sementara Bu Susi yakin ia menemukan surga bagi cacing tanah dan gudang acar lobak terbesar di dunia.
+
+## ## Profesor Sinurat dan Peta Resep Sambal
+
+Di tengah ketegangan yang memuncak, Profesor Ediwan Sinurat kembali muncul. Setelah menghilang beberapa hari (ternyata ia tersesat di bagian lain kota bawah tanah saat mencoba mengikuti jejak seekor kecoa albino yang menurutnya membawa pesan filosofis), ia membawa sebuah artefak penting: gulungan perkamen kuno yang ditemukannya di dekat sebuah air mancur yang mengeluarkan air soda rasa sarsaparila.
+
+Gulungan itu berisi peta yang rumit, dengan garis-garis meliuk dan simbol-simbol aneh. Pak Broto segera mengklaimnya sebagai peta denah lengkap Kota Bawah Rerumputan, bukti definitif bahwa wilayah itu adalah milik RT 07 karena titik masuknya lebih dekat ke sisi lapangan mereka jika ditarik garis lurus imajiner menggunakan metode triangulasi bayangan tiang bendera pada pukul 14:07 WIB. Bu Susi, setelah meminjam kacamata bacanya, berpendapat bahwa peta itu lebih mirip pola aliran drainase bawah tanah, yang jelas merupakan tanggung jawab kebersihan RT 08.
+
+Perdebatan sengit terjadi di balai RW, dihadiri oleh perwakilan kedua RT, tokoh masyarakat, dan beberapa warga yang sekadar ingin tahu dan berharap ada pembagian konsumsi gratis. Profesor Sinurat mencoba menengahi dengan menjelaskan simbol-simbol di peta.
+
+"Simbol spiral ini," katanya sambil menunjuk sebuah gambar kecil, "bukanlah representasi lorong rahasia, melainkan instruksi untuk mengulek bahan dengan gerakan memutar." Ia menunjuk simbol lain yang mirip gunung meletus. "Dan ini, bukan menunjukkan lokasi harta karun vulkanik, tapi tingkat kepedasan yang direkomendasikan: 'Pedas Meledak di Mulut'."
+
+Perlahan tapi pasti, terungkaplah kebenaran yang absurd: peta kuno itu bukanlah denah kota bawah tanah, melainkan resep visual yang sangat detail untuk membuat Sambal Terasi Kuno Khas Peradaban Hilang. Titik-titik penting di peta menunjukkan lokasi bahan-bahan terbaik (cabai dari pot RT 07, terasi dari warung Bu Ida di RT 08, tomat dari kebun hidroponik Pak Lurah yang secara teknis netral). Air mancur sarsaparila rupanya adalah sumber "air perasan jeruk limau metaforis" yang dibutuhkan resep.
+
+## ## Rekonsiliasi Berbasis Sambal dan Cacing Berpendar
+
+Penemuan bahwa artefak terpenting dari kota bawah tanah adalah resep sambal membuat suasana menjadi canggung. Ambisi tentang destinasi wisata dan septic tank komunal mendadak terasa agak... berlebihan. Pak Broto terdiam, sapu lidinya terkulai lemas. Bu Susi tampak berpikir keras, mungkin mempertimbangkan potensi bisnis acar lobak dan sambal khas bawah tanah.
+
+Namun, justru dari kekecewaan inilah muncul solusi. Seorang warga nyeletuk, "Kalau resepnya butuh bahan dari kedua RT, kenapa tidak kita bikin sambalnya bareng-bareng saja?"
+
+Ide itu, sederhana namun brilian (dalam konteks absurditas yang sudah terjadi), diterima dengan antusiasme yang mengejutkan. Kedua RT sepakat untuk melakukan gencatan senjata pot bunga dan gnome taman. Mereka memutuskan untuk mengadakan "Festival Sambal Terasi Bawah Rerumputan" pertama, sebagai ajang kolaborasi. Pak Broto menyumbangkan cabai terpedas dari koleksinya, Bu Susi menyediakan terasi kualitas super (dan diam-diam menyelipkan sedikit tanah kaya nutrisi dari bawah tanah ke pot-pot tanamannya), dan warga lainnya bahu-membahu mempersiapkan acara.
+
+Kota Bawah Rerumputan sendiri tidak lantas dilupakan. Setelah negosiasi alot (yang melibatkan perdebatan apakah udara hangat rasa kemarin sore bisa dikemas ulang dan dijual), kedua RT sepakat untuk mengelola akses secara bersama. RT 07 fokus pada potensi "wisata misteri" lorong eskalator buntu dan mural tapir berkacamata, sementara RT 08 mendapatkan hak eksklusif untuk meneliti dan membudidayakan cacing tanah berpendar hijau fosfor yang ditemukan Bu Susi, yang ternyata laku keras di pasar pencinta hewan eksotis skala rumahan. Cacing-cacing ini, yang diberi nama Lumbricus Sukamundurensis Phosphoreus, menjadi maskot tidak resmi kerukunan baru antar RT.
+
+Profesor Ediwan Sinurat diangkat menjadi "Kurator Kehormatan Kota Bawah Rerumputan dan Ahli Interpretasi Resep Kuno", sebuah jabatan yang memberinya akses tak terbatas ke air mancur sarsaparila. Sapu lidi Pak Broto, setelah secara tidak sengaja terjatuh ke dalam lubang dan terendam genangan air misterius selama semalam, kini dilaporkan tidak hanya lembap tapi juga sesekali mengeluarkan aroma samar sambal terasi. Konflik memang telah usai, digantikan oleh aroma pedas kerukunan dan pendaran hijau samar dari komoditas ekspor baru Kelurahan Sukamundur Maju. Kelereng Profesor Sinurat? Tidak pernah ditemukan, mungkin sudah menjadi bagian dari mitologi lokal yang baru.
+
+---
+
+**Illustration:** "An absurdly detailed scene inside the 'Kota Bawah Rerumputan'. In the center, a grandiose but non-functional escalator leads straight into a solid rock ceiling. Next to it, a vintage vending machine displays only one option: 'Udara Hangat Rasa Kemarin Sore'. In the foreground, Pak Broto, holding his slightly damp signature broomstick, looks bewildered at the escalator. Bu Susi, wearing gardening gloves, kneels examining a patch of soil from which several large, faintly glowing green earthworms are emerging. Strange murals decorate the walls: tapirs in reading glasses teaching rabbits, people queueing for an ATM dispensing single socks."

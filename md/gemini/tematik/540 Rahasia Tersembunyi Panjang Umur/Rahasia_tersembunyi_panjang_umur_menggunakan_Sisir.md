@@ -1,0 +1,91 @@
+# Perihal Ritme Folikel dan Ketidaknyamanan Birokratis
+
+Profesor Erasmus Tunggul Pangaribuan, seorang pria yang namanya terdengar jauh lebih mengesankan daripada penampilannya yang sedikit kusut dan cenderung miring ke kiri saat berjalan, bukanlah ilmuwan biasa. Gelar 'Profesor' itu lebih merupakan gelar kehormatan yang ia berikan pada dirinya sendiri setelah berhasil menumbuhkan bonsai kaktus berbentuk replika Menara Pisa secara tidak sengaja. Spesialisasinya, setidaknya dalam pikirannya sendiri, bukanlah botani yang membosankan atau fisika kuantum yang bikin pening, melainkan bidang yang ia ciptakan sendiri: Folikulogi Komparatif Terapan. Laboratoriumnya, yang berlokasi di ruang bawah tanah rumahnya yang lembap di kota kecil nan damai bernama Kelurahan Rambutan Rontok, lebih mirip toko barang antik yang baru saja mengalami gempa bumi skala kecil, dipenuhi diagram anatomi helai rambut seukuran poster film, koleksi sisir dari berbagai era (termasuk satu yang diklaimnya berasal dari peradaban Atlantis, meski lebih mirip garpu plastik bekas makan mi instan), dan stoples-stoples berisi... yah, sebaiknya tidak ditanyakan.
+
+Erasmus menghabiskan sebagian besar waktunya merenungkan misteri terbesar alam semesta: mengapa rambut manusia kadang memutuskan untuk berdiri sendiri tanpa alasan jelas, terutama saat wawancara kerja atau kencan pertama. Ia percaya bahwa kunci menuju pemahaman mendalam tentang kosmos—dan mungkin, kunci menuju sumber pendanaan yang tidak terbatas—terletak pada kutikula yang sederhana namun kompleks.
+
+## Penemuan Tak Sengaja di Waktu yang Ganjil
+
+Semuanya dimulai pada suatu Selasa dini hari yang tidak istimewa, sekitar pukul 03:28 pagi. Erasmus, seperti biasa, terjaga karena mencoba memecahkan kode dalam pola kerontokan rambut kucing tetangganya (ia curiga kucing itu adalah agen rahasia yang menyamar). Merasa sedikit pegal di bagian pundak dan frustrasi karena kode kucing itu tampaknya hanya berarti "beri aku makan, bodoh", ia meraih sisir terdekat untuk merapikan rambutnya yang memang sudah menyerah pada gravitasi sejak lama.
+
+Sisir itu sendiri sama sekali tidak luar biasa. Sebuah artefak plastik murahan berwarna jingga neon yang menyilaukan, mungkin hadiah dari sereal sarapan atau ditemukan di dasar kotak mainan bekas. Satu-satunya ciri khasnya adalah salah satu giginya, yang ketiga dari ujung kiri, tampak sedikit bengkok ke arah yang janggal, seolah-olah pernah terlibat dalam perkelahian sengit dengan simpul rambut yang sangat keras kepala. Erasmus biasanya menghindari sisir itu karena warnanya menyakiti matanya di pagi hari, tetapi malam itu, dalam kegelapan ruang bawah tanah yang hanya diterangi cahaya redup dari diagram struktur keratin raksasa, ia tidak punya pilihan lain.
+
+Tanpa sadar, mungkin karena irama musik polka aneh yang selalu diputar tetangganya di lantai atas pada jam-jam mustahil, tangannya mulai bergerak dalam ritme yang tidak biasa. Tiga sisiran lembut ke sisi kiri, satu sapuan tegas ke kanan, berhenti sejenak seolah menunggu alam semesta memberikan persetujuan, lalu ulangi. Ia melakukannya beberapa kali, lebih karena gerakan monoton itu menenangkan pikirannya yang kacau daripada karena tujuan merapikan rambut. Tepat saat jam dinding digital tua di sudut ruangan berkedip menunjukkan 03:33, ia merasakan sensasi aneh. Bukan sensasi besar seperti disambar petir atau tiba-tiba memahami makna hidup, melainkan sesuatu yang jauh lebih halus: sedikit rasa geli di kulit kepalanya, seperti ada semut-semut kecil yang sedang melakukan senam pagi terkoordinasi.
+
+Ia mengabaikannya, menganggapnya hanya efek samping dari kurang tidur dan terlalu banyak kafein. Namun, keesokan paginya, saat bercermin untuk mengagumi (atau lebih tepatnya, menginventarisir) tingkat kekusutan rambutnya, ia melihat sesuatu yang aneh. Kerutan halus di sudut matanya tampak... sedikit kurang dalam? Dan apakah rambutnya terlihat sedikit lebih... bersemangat? Mungkin hanya efek cahaya pagi atau sisa mimpi tentang memenangkan lomba makan acar bawang.
+
+Tapi kejadian itu terulang lagi beberapa hari kemudian. Lagi-lagi terjaga di jam yang sama, lagi-lagi meraih sisir jingga neon itu, lagi-lagi menyisir dengan ritme tiga-kiri-satu-kanan-jeda-kuantum yang kini terasa hampir naluriah. Dan lagi-lagi, sensasi geli itu muncul tepat pukul 03:33. Dalam beberapa minggu, perubahannya menjadi tak terbantahkan. Kantung matanya menyusut, kulitnya tampak lebih segar, dan yang paling mencolok, rambutnya mulai tumbuh dengan kecepatan yang mengkhawatirkan, seolah sedang mengejar deadline yang hanya diketahui oleh folikelnya sendiri. Erasmus, sang Folikulog Komparatif Terapan, mulai curiga bahwa sisir plastik jingga neon dengan gigi bengkok itu bukanlah sekadar sisir. Itu adalah... sesuatu yang lain.
+
+## Dari Tikus Filsuf Hingga Tetangga Kepo
+
+"Ini revolusioner!" gumam Erasmus pada dirinya sendiri seminggu kemudian, sambil mengamati Algernon III, tikus laboratorium kesayangannya (Algernon I dan II telah pensiun dini setelah insiden dengan generator statis dan puding beras). Bulu Algernon III, setelah menerima perlakuan sisir ritmis pukul 03:33 selama beberapa hari (menggunakan versi mini sisir jingga yang dibuat Erasmus dengan susah payah dari tutup botol dan tusuk gigi), kini berkilau seperti sutra mahal dan, yang lebih aneh lagi, tikus itu mulai menatap dinding dengan tatapan penuh perenungan. Kemarin, Erasmus bersumpah mendengarnya mencicit sesuatu yang terdengar mencurigakan seperti, "Apa arti keberadaan sepotong keju dalam skema besar entropi?"
+
+Erasmus mulai mencatat dengan cermat. Subjek: Dirinya sendiri. Alat: Sisir Plastik Jingga Neon (SPJN), Model 'Gigi Bengkok'. Metode: Penyisiran ritmis (3Kiri, 1Kanan, Jeda Kuantum) tepat pukul 03:33 AM selama minimal 90 detik. Hasil Observasi Awal: Perlambatan penuaan visual superfisial, akselerasi pertumbuhan rambut signifikan, peningkatan kilau rambut subjek dan subjek kontrol (Algernon III), potensi efek samping filosofis pada rodensia. Hipotesis Sementara: SPJN, ketika digunakan dengan ritme dan waktu spesifik, menghasilkan medan bio-resonansi krono-kutikular yang memanipulasi aliran waktu lokal pada tingkat seluler folikel dan epidermis terdekat. Atau, mungkin sisirnya mengandung vitamin rahasia. Ia belum yakin.
+
+Namun, kerahasiaan eksperimennya mulai terancam oleh kekuatan yang lebih gigih daripada hukum fisika: Nyonya Esmeralda Jambulita, tetangga sebelah rumahnya. Nyonya Jambulita adalah seorang wanita paruh baya dengan rambut yang ditata menyerupai sarang burung tekukur yang baru saja diterpa badai, dan memiliki hobi utama mengamati dunia dari balik tirai renda jendela dapurnya. Ia adalah ketua, pendiri, dan satu-satunya anggota 'Klub Pengamat Tirai Jendela Kelurahan Rambutan Rontok'. Tidak ada daun jatuh atau kucing lewat yang luput dari pengawasannya.
+
+Dari sudut pandang Nyonya Jambulita, Profesor Erasmus yang eksentrik itu mulai bertingkah lebih aneh dari biasanya. Pertama, ia tampak semakin muda, yang sangat mencurigakan bagi seseorang yang diketahui hanya mengonsumsi mi instan dan acar bawang. Kedua, ia memiliki kebiasaan baru berdiri di balkon kamarnya pada jam tiga pagi, melakukan gerakan tarian tangan yang aneh dengan benda jingga terang di rambutnya.
+
+"Lihat itu, Pus," bisik Nyonya Jambulita pada kucingnya yang gemuk dan pemalas, sambil mengintip melalui celah tirai. "Dia melakukannya lagi! Tiga kali ke kiri, satu ke kanan... Apa itu? Semacam ritual pemujaan bulan? Atau mungkin dia mencoba mengirim sinyal ke alien? Jangan-jangan dia pakai krim malam ilegal dari pasar gelap!"
+
+Nyonya Jambulita mulai mencatat observasinya dalam buku catatan bersampul kulit imitasi murahan. Hari ke-15 Pengamatan Subjek E.T.P.: Subjek terlihat lebih... berkilau? Aktivitas ritual balkon pukul 03:33 masih berlangsung. Warna jingga dominan. Pertimbangkan kemungkinan keterlibatan jaringan penjualan kosmetik palsu antarplanet. Kecurigaannya tumbuh subur seperti jamur di ruang bawah tanah Erasmus.
+
+## Pertemuan dengan Tembok Birokrasi
+
+Merasa penemuannya terlalu penting untuk disimpan sendiri (dan menyadari bahwa Algernon III mulai menuntut royalti atas partisipasinya dalam bentuk biji bunga matahari organik), Erasmus memutuskan untuk berbagi kabar baik ini dengan otoritas tertinggi di Kelurahan Rambutan Rontok: Bapak Lurah Basuki Pusing Kepala.
+
+Kantor Kelurahan Rambutan Rontok adalah sebuah bangunan sederhana yang berbau campuran debu arsip, kopi basi, dan keputusasaan birokratis. Pak Lurah Basuki adalah pria berperut buncit dengan kumis melintang yang tampak lelah secara permanen. Hari itu, ia sedang disibukkan dengan masalah yang jauh lebih mendesak daripada potensi revolusi anti-penuaan: sengketa batas tanah antara dua warga gara-gara pohon nangka yang buahnya jatuh di halaman yang salah, dan persiapan lomba balap karung antar-RW yang terancam batal karena karung goni tahun lalu dimakan rayap.
+
+"Profesor Tunggul?" tanya Pak Lurah, menatap Erasmus dari balik tumpukan formulir berwarna pastel yang menggunung. "Ada yang bisa saya bantu? Kalau ini soal izin mendirikan observatorium folikel di atap rumah Anda lagi, jawabannya masih belum. Peraturan tata ruang..."
+
+"Bukan, Pak Lurah!" potong Erasmus dengan antusias, mengacungkan sisir jingga neonnya. "Ini jauh lebih besar! Saya telah menemukan... rahasia umur panjang! Atau setidaknya, rahasia tampil lebih muda dan berambut lebat!"
+
+Pak Lurah menghela napas panjang, suara yang menyiratkan pengalaman bertahun-tahun menghadapi keluhan warga yang aneh-aneh. "Umur panjang? Dengan... sisir?"
+
+"Tepat! Tapi bukan sembarang sisir! Ini Sisir Plastik Jingga Neon Model Gigi Bengkok! Dan kuncinya ada pada ritme penyisiran—tiga kiri, satu kanan, jeda kuantum—tepat pukul tiga lewat tiga puluh tiga menit dini hari!" Erasmus mendemonstrasikan gerakannya di udara dengan penuh semangat.
+
+Pak Lurah memijat pelipisnya. "Profesor, saya menghargai... kreativitas Anda. Tapi saat ini saya sedang pusing tujuh keliling. Drainase di RW 03 mampet lagi, katanya ada yang buang kasur bekas ke selokan. Dan Ibu-Ibu PKK protes karena hadiah lomba masak tahun ini cuma panci aluminium, mereka maunya panci anti lengket."
+
+"Tapi Pak Lurah, ini bisa mengubah dunia! Bayangkan, tidak ada lagi krim mahal, tidak ada lagi botoks! Hanya sisir jingga dan sedikit disiplin waktu!"
+
+"Hmm," Pak Lurah menatap sisir itu dengan pandangan menilai. "Jingga, ya? Lumayan mencolok. Kira-kira... bisa dipakai buat membersihkan lumut di dinding selokan tidak? Yang model gigi bengkok itu kelihatannya cocok untuk sudut-sudut sempit."
+
+Erasmus terdiam, mulutnya sedikit terbuka. Pembicaraan ini jelas tidak berjalan sesuai bayangannya. "Membersihkan lumut?"
+
+"Ya, Profesor. Kalau memang sisir ini bisa bikin awet muda, mungkin dia juga bisa bikin selokan kita awet bersih? Itu baru penemuan yang berguna bagi masyarakat Kelurahan Rambutan Rontok!" Pak Lurah tersenyum, jelas bangga dengan ide briliannya.
+
+Erasmus meninggalkan kantor kelurahan dengan perasaan campur aduk antara frustrasi dan keinginan untuk menguji hipotesis baru Pak Lurah pada selokan di depan rumahnya. Dunia jelas belum siap untuk Folikulogi Komparatif Terapan.
+
+## Demam Sisir dan Kekacauan Kutikula
+
+Namun, dunia—atau setidaknya Kelurahan Rambutan Rontok—punya rencananya sendiri. Entah bagaimana, mungkin melalui jaringan gosip bawah tanah Nyonya Jambulita yang lebih efisien daripada internet serat optik, kabar tentang 'sisir ajaib Profesor Erasmus' mulai menyebar. Tentu saja, detailnya terdistorsi habis-habisan.
+
+Versi pertama yang beredar adalah Profesor Erasmus menemukan mata air awet muda di bawah tanah rumahnya dan sisir jingga itu adalah alat untuk mengambil airnya. Versi kedua mengklaim sisir itu dibuat oleh alien dan bisa menyembuhkan segala penyakit, termasuk kebotakan dan tagihan listrik yang membengkak. Versi ketiga, yang paling populer, adalah bahwa menyisir rambut dengan gaya aneh pada jam tiga pagi bisa membuat orang kaya mendadak.
+
+Dalam semalam, Kelurahan Rambutan Rontok dilanda demam sisir. Toko kelontong satu-satunya di kelurahan itu, 'Warung Serba Ada Pak Gembul', kehabisan stok sisir plastik dalam hitungan jam, terutama yang berwarna jingga. Orang-orang mulai terlihat menyelinap keluar rumah pada dini hari, berdiri di balkon atau halaman mereka, menyisir rambut (atau kepala botak mereka) dengan berbagai interpretasi ritme 'tiga kiri, satu kanan'. Ada yang melakukannya sambil melompat-lompat, ada yang sambil menyanyikan lagu dangdut lawas, ada yang mencoba menyisir bulu kucing atau anjing mereka dengan harapan efeknya menular.
+
+Dan efek samping pun mulai bermunculan, jauh lebih aneh daripada tikus yang merenungkan eksistensi keju. Pak Bejo, pensiunan guru SD, melaporkan rambutnya tumbuh sepanjang tiga meter dalam semalam setelah mencoba ritme 'lima kiri, dua kanan, sambil bersiul'. Bu Ida, penjual gorengan, mengeluh warna rambutnya berubah menjadi hijau neon setiap kali ia marah pada pelanggan yang menawar harga tempe mendoan. Remaja bernama Udin mengaku bisa mendengar bisikan semut setelah menyisir dengan sisir biru (karena sisir jingga sudah habis), meskipun semut-semut itu kebanyakan hanya mengeluh tentang betapa sulitnya mencari remah-remah biskuit yang layak.
+
+Kekacauan memuncak ketika beberapa warga menyadari bahwa sisir jingga biasa tidak memberikan efek yang sama. Mereka mulai mencari sisir dengan 'gigi bengkok' yang legendaris itu. Perburuan sisir jingga bergigi bengkok pun dimulai, menyebabkan beberapa insiden kecil perebutan sisir bekas di tempat sampah dan pasar loak.
+
+Profesor Erasmus, yang awalnya merasa tersanjung dengan popularitas mendadak penemuannya, kini merasa ngeri. Ia mencoba memberikan klarifikasi di balai RW, menjelaskan tentang pentingnya ritme yang presisi, waktu yang tepat, dan ya, gigi yang sedikit bengkok pada sisir spesifik miliknya itu. Ia bahkan membawa Algernon III sebagai bukti (meskipun tikus itu lebih sibuk mencoba mencuri mikrofon). Namun, penjelasannya tenggelam dalam keriuhan warga yang saling berdebat tentang apakah jeda kuantum harus dilakukan sambil menahan napas atau sambil memikirkan angka tujuh.
+
+Gigi sisir yang bengkok itu, detail kecil yang awalnya tampak sepele, ternyata adalah kuncinya. Mungkin bengkokan itu menciptakan resonansi frekuensi yang unik, atau mungkin hanya karena sisir itu pernah terjatuh ke dalam larutan eksperimental aneh di laboratorium Erasmus bertahun-tahun lalu. Apapun alasannya, tanpanya, efeknya menjadi liar dan tak terduga. Sisir itu bukan sekadar alat, tapi artefak dengan spesifikasi yang sangat ketat.
+
+## Peraturan Darurat Tata Rambut dan Epilog yang Sedikit Lembap
+
+Pak Lurah Basuki Pusing Kepala benar-benar pusing sekarang. Laporan tentang warga yang terjaga semalaman untuk menyisir rambut, insiden rambut tumbuh tak terkendali, dan pertengkaran sengit soal teknik menyisir yang benar membanjiri mejanya. Masalah drainase dan lomba balap karung kini terasa seperti liburan yang menyenangkan.
+
+Dengan berat hati, ia mengeluarkan Peraturan Kelurahan Darurat No. 1 Tahun Ini: "Tentang Pembatasan Penggunaan Alat Tata Rambut Pribadi di Luar Jam Kewajaran dan/atau dengan Ritme yang Dapat Menimbulkan Keresahan Publik." Peraturan itu, yang ditempel di papan pengumuman kelurahan di antara iklan sedot WC dan jadwal ronda, pada intinya melarang warga menyisir rambut di tempat umum antara pukul 01:00 hingga 05:00 pagi, terutama jika menggunakan gerakan yang repetitif dan/atau melibatkan sisir berwarna jingga mencolok.
+
+Perlahan tapi pasti, demam sisir mulai mereda. Mungkin karena peraturan baru Pak Lurah, mungkin karena orang-orang mulai bosan bangun pagi, atau mungkin karena efeknya memang tidak permanen. Nyonya Jambulita, dalam upaya 'menyelidiki lebih lanjut', secara tidak sengaja menumpahkan sebotol kondisioner merek 'Anti Kusut Super Plus' ke sisir jingga Profesor Erasmus yang sedang dijemur di balkon (ia mengklaim sedang 'mengambil sampel debu'). Anehnya, setelah insiden kondisioner itu, sisir tersebut seolah kehilangan 'kekuatannya'. Bahkan Algernon III kembali menjadi tikus biasa yang hanya tertarik pada keju, bukan lagi pada makna keberadaan.
+
+Apakah kondisioner itu menetralkan medan bio-resonansi krono-kutikular? Atau apakah seluruh fenomena itu hanyalah kombinasi dari histeria massa, efek plasebo, dan pencahayaan dini hari yang menipu? Profesor Erasmus sendiri tidak yakin. Ia menyimpan sisir jingga bergigi bengkok itu di kotak beludru khusus, di samping bonsai kaktus Menara Pisa-nya, sebagai pengingat akan penemuan terbesarnya yang hampir saja mengubah (atau mengacaukan) Kelurahan Rambutan Rontok.
+
+Kehidupan di kelurahan kembali normal. Drainase RW 03 akhirnya diperbaiki (ternyata bukan kasur, tapi boneka badut seukuran manusia). Lomba balap karung sukses digelar (meski beberapa peserta tampak menyisir rambut mereka secara diam-diam sebelum start). Nyonya Jambulita kembali ke pos pengamatannya di jendela, kini mencari tanda-tanda aktivitas aneh berikutnya. Pak Lurah Basuki bisa kembali fokus pada masalah yang lebih bisa diprediksi, seperti sengketa pohon nangka.
+
+Namun, jika Anda berjalan-jalan di Kelurahan Rambutan Rontok pada malam hari, Anda mungkin masih melihat satu atau dua warga, secara sembunyi-sembunyi, mengeluarkan sisir plastik dari saku mereka, melirik ke kiri dan kanan, lalu dengan cepat melakukan gerakan tiga-kiri-satu-kanan-jeda, hanya untuk memastikan. Karena siapa tahu, mungkin suatu hari nanti, ritme itu akan bekerja lagi. Dan sehelai rambut yang berkilau adalah harapan yang sulit untuk dilepaskan begitu saja.
+
+---
+
+**Illustration:** "An eccentric, slightly disheveled professor (Erasmus) stands on his dimly lit basement laboratory balcony at 3:33 AM, illuminated by strange glowing diagrams of hair follicles on the walls behind him. He's meticulously combing his wild hair with a ridiculously bright neon orange plastic comb that has one noticeably bent tooth, performing a strange rhythmic motion (three strokes left, one stroke right). Next door, a nosy neighbor woman (Nyonya Jambulita) with absurdly styled hair peeks through her curtains with binoculars, scribbling notes furiously in a notepad. Below them, a sleek, philosophical-looking lab rat (Algernon III) sits on the balcony railing, gazing thoughtfully at the moon."

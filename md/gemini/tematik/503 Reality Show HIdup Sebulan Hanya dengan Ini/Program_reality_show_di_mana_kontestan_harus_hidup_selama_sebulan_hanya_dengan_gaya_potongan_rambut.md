@@ -1,0 +1,123 @@
+# Balada Belahan Pinggir
+
+## Prolog Menurut Pria yang Seharusnya Menang
+
+Dengar, namaku Barnabas Blencong. Seharusnya aku tidak perlu memperkenalkan diri, karena seharusnya wajahku terpampang di setiap kemasan kondisioner premium dan hologram iklan sampo anti-gravitasi. Akulah juara sejati Sirkuit Kutikula Kompetitif musim ketiga, sebelum insiden kecil yang melibatkan cat rambut warna ‘Ungu Ultra-Violet Permanen Non-Regulasi’ dan seekor alpaka milik juri kehormatan. Detailnya tidak penting. Yang penting adalah aku tahu seluk beluk acara terkutuk ini lebih baik dari siapa pun, terutama lebih baik dari para amatir menyedihkan yang akan kalian saksikan di musim ketujuh ini.
+
+Acara ini, Sirkuit Kutikula Kompetitif, adalah puncak peradaban manusia, atau setidaknya puncak dari apa yang terjadi ketika departemen pemasaran sebuah perusahaan produk rambut raksasa diberi anggaran tak terbatas dan akses ke pulau terpencil. Premisnya sederhana sekaligus jenius dalam kebodohannya: dua belas kontestan dikurung selama sebulan di kompleks mewah bernama "Folikel Fantasia". Di sana, mereka harus ‘bertahan hidup’ hanya dengan modal... gaya rambut mereka.
+
+Ya, kau tidak salah dengar. Bukan uang, bukan barter barang, bukan keterampilan bertahan hidup di hutan (meskipun kadang ada tantangan yang melibatkan penataan rambut di tengah badai tropis buatan). Mata uang di Folikel Fantasia adalah Poin Kutikula (PK). PK ini ditentukan setiap pagi oleh sistem pemindai folikel ultra-canggih yang, menurut rumor, ditenagai oleh hamster yang berlari di roda berlapis emas murni. Semakin sehat, berkilau, bervolume, dan—yang paling penting—semakin stylish (menurut algoritma tren yang berubah setiap tiga jam) rambutmu, semakin tinggi PK yang kau dapatkan. PK ini kemudian bisa ditukar dengan kebutuhan pokok: semangkuk bubur gandum rasa mousse (15 PK), akses ke kamar mandi dengan pancuran bertekanan kondisioner (25 PK per 5 menit), atau bahkan hak untuk tidur di kasur berbentuk sisir afro raksasa (50 PK per malam). Gagal mengumpulkan PK yang cukup? Bersiaplah tidur di lantai keramik dingin dan makan remah-remah roti kering rasa ketombe.
+
+Tentu saja, ada tantangan mingguan yang dirancang untuk menguji batas kreativitas dan ketahanan rambut para kontestan. Mulai dari menata rambut patung lilin David karya Michelangelo agar terlihat siap menghadiri pesta disko tahun 70-an, hingga lomba cepat mengepang rambut ekor kuda nil yang sengaja dibuat stres. Hadiah tantangan biasanya berupa bonus PK besar atau produk penataan rambut eksklusif dari sponsor utama, korporasi misterius bernama Kapilari Kapital. Ah, Kapilari Kapital. Jangan mulai bicara soal mereka. Aku punya teori.
+
+Musim ini, seperti biasa, diisi oleh sekumpulan individu yang tingkat kewarasannya berbanding terbalik dengan volume rambut mereka. Dipandu oleh Renata Rengganis, mantan bintang pop yang kariernya meredup secepat kilau rambutnya setelah era 'Air Mancur Abadi'-nya berakhir. Dia selalu membawa kaleng hairspray emas seukuran termos kecil, menyemprotkannya ke udara setiap kali mengucapkan kalimat dramatis. Menyedihkan.
+
+Tapi mari kita fokus pada para pemain utama sandiwara absurd ini. Karena aku, Barnabas Blencong, akan menjadi pemandu kalian—narator yang jujur dan tidak bias (oke, mungkin sedikit bias pada kenyataan bahwa aku seharusnya ada di sana, bukan mereka) melalui labirin helai dan intrik ini. Bersiaplah, karena di Folikel Fantasia, satu-satunya hal yang lebih licin dari lantai salon setelah tumpahan serum adalah moralitas para kontestannya.
+
+## Parade Para Pejuang Folikel
+
+Folikel Fantasia menyambut para kontestan barunya dengan kemegahan yang norak. Gerbang utama berbentuk sisir raksasa berwarna perak, dan jalan setapak menuju kompleks utama dilapisi karpet merah muda yang lembut seperti rambut bayi yang baru dikeramasi tiga kali. Udara dipenuhi aroma campuran sampo herbal, hairspray aerosol, dan keputusasaan samar.
+
+Renata Rengganis berdiri di podium berbentuk botol sampo terbalik, kaleng emasnya berkilauan di bawah lampu sorot. "Selamat datang, para pejuang folikel pemberani!" serunya, suaranya bergema sedikit terlalu keras, mungkin karena akustik aneh di dalam kompleks atau karena dia terlalu bersemangat menyemprotkan hairspray paginya. "Kalian adalah dua belas jiwa terpilih yang akan membuktikan pada dunia bahwa gaya rambut bukan hanya mahkota, tapi juga kunci bertahan hidup!" Semprotan emas mengiringi akhir kalimatnya.
+
+Mari kita lihat barisan calon korban mode ini.
+
+Pertama, ada **Gondo Garuk**. Pria paruh baya dengan perut buncit dan tatapan mata lelah seorang akuntan yang baru saja menyelesaikan audit pajak selama tiga minggu. Mahkotanya adalah sebuah comb-over yang sangat ambisius, berusaha menutupi area kebotakan yang luas dengan beberapa helai rambut panjang yang disisir melintang dengan presisi geometris. Dia memegangi sebuah sisir kayu tua berwarna kusam dengan erat, seolah itu adalah pelampung di lautan kepala plontos. "Ini bukan sekadar comb-over," gumamnya pada kontestan di sebelahnya yang tampak ngeri. "Ini adalah struktur penahan beban strategis. Investasi jangka panjang." Aku curiga investasi jangka panjangnya akan segera mengalami kebangkrutan kutikula. Sisir tuanya itu? Entahlah, tampak seperti barang rongsokan. Tapi siapa tahu, mungkin bisa dipakai menggaruk punggung.
+
+Di sebelahnya berdiri **Sisil Sasak**. Seorang wanita dengan postur tubuh mungil yang sepenuhnya dikompensasi oleh gaya rambut beehive setinggi menara kontrol bandara kecil. Rambutnya disasak begitu padat dan dipernis begitu keras hingga tampak seperti helm perang berwarna cokelat tua. Aku bersumpah aku melihat seekor burung kolibri mencoba membangun sarang di puncaknya tadi pagi. Desas-desus mengatakan dia menyimpan segala macam barang di dalamnya – dompet, ponsel, bekal makan siang, mungkin bahkan seekor chihuahua kecil. Praktis, tapi pasti berat di leher. Dia tersenyum manis, tapi matanya memancarkan aura kompetitif yang bisa membelah atom.
+
+Lalu ada **Kevin Kribo**. Pemuda berambut keriting tebal dan liar yang memancar ke segala arah seperti ledakan pabrik kasur. Dia mengenakan kaus oblong bertuliskan "Folikel adalah Akar Kehidupan" dan memandang sekeliling dengan tatapan idealis yang naif. "Aku di sini untuk membuktikan keindahan alami rambut," katanya pada Renata. "Tanpa produk kimia, tanpa paksaan gaya. Hanya kemurnian kutikula." Oh, anak muda. Di tempat ini, kemurnian kutikula hanya akan membawamu pada semangkuk bubur hambar dan tidur di sudut berdebu. Dia jelas akan menjadi korban pertama hukum rimba hairspray.
+
+Dan tentu saja, **Viona Von Mohawk**. Seorang veteran punk rock paruh baya dengan mohawk berwarna pelangi neon yang menantang gravitasi dan selera umum. Jaket kulitnya dipenuhi pin band-band yang mungkin hanya diketahui oleh tiga orang di dunia, termasuk dirinya sendiri. Tatapannya tajam, senyumnya sinis. "Aku di sini bukan untuk cari teman," geramnya, menyugar mohawk-nya yang runcing. "Aku di sini untuk menang dan menggunakan hadiah PK untuk membeli amplifier gitar baru." Dia tampak seperti tipe orang yang akan mengganti sampo lawannya dengan lem super. Aku menyukainya.
+
+Kontestan lainnya adalah campuran biasa dari orang-orang yang terlalu percaya diri, orang-orang yang jelas-jelas tersesat, dan beberapa yang tampaknya dibawa ke sana melawan keinginan mereka oleh agen pencari bakat yang terlalu bersemangat. Ada si kembar identik yang gaya rambutnya sama persis hingga ke helai terakhir, seorang pria yang mengklaim bisa berkomunikasi dengan folikel rambutnya, dan seorang wanita yang seluruh rambutnya di-dreadlock dan dibentuk menjadi replika Menara Eiffel skala kecil. Kerumunan yang menyedihkan, sungguh. Tidak ada yang memiliki aura juara sepertiku.
+
+## Ekonomi Kutikula dan Keseharian yang Aneh
+
+Hari-hari pertama di Folikel Fantasia adalah kejutan budaya bagi para kontestan, terutama bagi Kevin Kribo yang idealis. Sistem ekonomi berbasis PK dengan cepat menunjukkan taringnya. Pagi hari dimulai dengan antrean panjang di depan 'Kutikulometer 5000', sebuah mesin berkilauan yang memindai kepala setiap kontestan dengan laser hijau lembut. Layar akan menampilkan skor PK harian mereka, diiringi suara denting merdu jika skornya tinggi, atau suara 'buzz' menyedihkan jika rendah.
+
+Gondo Garuk, dengan comb-over strategisnya, secara mengejutkan berhasil mempertahankan skor PK yang stabil, meskipun tidak tinggi. "Lihat? Konsistensi adalah kunci," katanya bangga sambil menukar 10 PK untuk secangkir kopi rasa kondisioner. Dia selalu merapikan rambutnya dengan sisir kayu tuanya itu setelah pemindaian, seolah-olah sisir itu memiliki kekuatan magis. Aku mulai curiga sisir itu bukan sekadar sisir. Mungkin terbuat dari kayu pohon legendaris yang hanya tumbuh di puncak gunung tertinggi dan disambar petir tiga kali? Atau mungkin hanya sisir tua biasa. Sulit dikatakan di tempat ini.
+
+Sisil Sasak adalah ratu PK. Beehive raksasanya, meskipun tampak kaku, entah bagaimana selalu mendapat skor tinggi. "Volume adalah segalanya, sayang," katanya sambil mengedipkan mata, menukar 75 PK untuk akses VIP ke 'Salon Relaksasi Ionik' selama satu jam. Kevin Kribo, dengan rambut alaminya, berjuang keras. Skor PK-nya jarang melebihi 20. "Tapi... tapi ini sehat!" protesnya pada mesin Kutikulometer yang tidak peduli. Dia terpaksa makan bubur gandum hambar setiap hari dan tidur di dipan berbentuk rol rambut yang keras.
+
+Viona Von Mohawk menggunakan pendekatan agresif. Setiap hari mohawk-nya berubah warna dan gaya – hari ini runcing seperti landak laut, besok dikepang menjadi bentuk ular kobra, lusa diwarnai pola papan catur. Skor PK-nya fluktuatif tapi seringkali tinggi karena faktor 'kebaruan' dan 'keberanian'. Dia sering terlihat mengintai di dekat stasiun penataan rambut, mungkin mencari kesempatan untuk menyabotase.
+
+Kehidupan sehari-hari penuh dengan keanehan. Kamar tidur kontestan adalah pod individual berbentuk pengering rambut salon. Kantin menyajikan makanan seperti 'Spaghetti Aglio Olio dengan Ekstrak Lidah Buaya' dan 'Steak Kembang Sepatu'. Bahkan toiletnya memiliki tema rambut; tisu toiletnya bertekstur seperti rambut lurus yang baru di-rebonding (agak mengganggu, jujur saja).
+
+Percakapan selalu berputar di sekitar rambut.  
+"Punyamu terlihat sedikit kering hari ini, Gondo. Mungkin kurang serum?"  
+"Sisil, bagaimana kau bisa menjaga bentuk beehive itu saat tidur?"  
+"Kevin, coba sedikit gel. Sedikiiit saja. Demi PK."  
+"Viona, warna hijaumu kemarin lebih 'berbicara' padaku daripada biru neon hari ini."
+
+Ini adalah dunia di mana nilai diri seseorang secara harfiah diukur dari kepalanya. Sebuah metafora yang menyedihkan untuk masyarakat kita, jika dipikir-pikir. Tapi aku di sini bukan untuk berpikir. Aku di sini untuk mencibir. Dan untuk menunjukkan betapa tidak kompetennya mereka semua dibandingkan denganku, Barnabas Blencong, sang juara yang terbuang.
+
+## Tantangan Gila dan Benih Kecurigaan
+
+Tantangan mingguan adalah puncak dari absurditas Sirkuit Kutikula Kompetitif. Renata Rengganis akan mengumumkannya dengan penuh semangat, seringkali sambil mendemonstrasikan (dengan buruk) apa yang harus dilakukan.
+
+Tantangan pertama: "Patung Rambut Rontok". Para kontestan diberi waktu tiga jam untuk mengumpulkan rambut rontok mereka sendiri (dan mungkin 'meminjam' sedikit dari sikat rambut tetangga) dan membuat patung bertema 'Harapan di Tengah Keputusasaan Folikel'. Hasilnya bervariasi dari gumpalan rambut tak berbentuk hingga replika tikus kecil yang mengerikan. Viona Von Mohawk secara mengejutkan menang dengan membuat patung mikrofon punk rock yang detail. Dia merayakannya dengan menyemprotkan hairspray perak ke mohawk-nya. Kevin Kribo hanya berhasil membuat bola debu rambut kecil yang menyedihkan.
+
+Tantangan kedua lebih fisik: "Halang Rintang Hairspray". Kontestan harus melewati jalur berliku yang penuh dengan semprotan hairspray otomatis, kipas angin raksasa yang meniupkan bubuk glitter, dan kolam berisi gel rambut lengket, sambil menjaga gaya rambut mereka tetap utuh. Gondo Garuk, dengan comb-over-nya yang rapuh, secara ajaib berhasil melewati rintangan dengan gerakan lambat dan hati-hati, melindungi mahkotanya seperti membawa telur di sendok. Dia bahkan menggunakan sisir kayu tuanya untuk menangkis beberapa semprotan hairspray. Aku mulai benar-benar curiga pada sisir itu. Sisil Sasak, dengan beehive-nya yang kokoh, melaju seperti tank mini, meskipun dia keluar dari kolam gel dengan beberapa daun dan serangga menempel di sarangnya. Kevin Kribo menyerah di tengah jalan, rambut kribonya mengembang dua kali lipat karena kelembaban gel.
+
+Di tengah semua kegilaan ini, aku, Barnabas Blencong, mulai memperhatikan hal-hal aneh dari sudut pandangku sebagai narator yang (hampir) mahatahu. Mesin Kutikulometer 5000 terkadang mengeluarkan suara dengungan aneh setelah memindai kontestan tertentu. Staf berseragam Kapilari Kapital sering terlihat mondar-mandir di area terlarang dengan membawa tabung-tabung sampel misterius. Dan Profesor Poni Paripurna, sang juri ahli, sering mencatat sesuatu di buku catatannya dengan ekspresi yang terlalu serius untuk sekadar menilai kualitas ujung rambut bercabang.
+
+Teoriku mulai terbentuk. Kapilari Kapital bukan hanya sponsor. Mereka menggunakan acara ini sebagai laboratorium raksasa. Mereka tidak tertarik pada siapa yang menang; mereka tertarik pada rambut itu sendiri. Mungkin mereka sedang mengembangkan senjata biologis berbasis ketombe? Atau mencoba mengekstrak esensi vitalitas dari folikel untuk menciptakan serum keabadian bagi para eksekutif mereka yang botak? Atau mungkin mereka hanya sangat, sangat terobsesi dengan rambut. Sulit dibedakan di dunia modern ini.
+
+Dan sisir Gondo itu... semakin aku memikirkannya, semakin aneh rasanya. Di tantangan halang rintang, aku bersumpah melihat kilatan cahaya biru samar ketika sisir itu menangkis semprotan hairspray. Gondo sendiri tampaknya tidak menyadarinya, terlalu fokus menjaga comb-over-nya. Apakah sisir itu artefak kuno? Teknologi alien? Atau hanya sisir kayu biasa yang kebetulan memantulkan cahaya lampu studio dengan aneh? Aku harus terus mengamatinya. Karena jika ada satu hal yang aku pelajari dari pengalamanku sendiri, kejutan terbesar di Sirkuit Kutikula Kompetitif seringkali datang dari tempat yang paling tidak terduga. Seperti alpaka yang tiba-tiba alergi terhadap warna ungu.
+
+## Intrik di Sarang Lebah dan Sabotase Sisir
+
+Memasuki minggu ketiga, ketegangan di Folikel Fantasia semakin terasa, setebal lapisan hairspray di beehive Sisil Sasak. Aliansi terbentuk dan pecah secepat tren gaya rambut. Viona Von Mohawk membentuk 'Aliansi Anarki Kutikula' dengan beberapa kontestan lain yang tampak sangar, merencanakan strategi di sudut-sudut gelap sambil memoles sepatu bot mereka. Sisil Sasak, dengan pesona manisnya yang menipu, berhasil memanipulasi beberapa kontestan yang lebih naif untuk menjadi 'pengikut' setianya, seringkali dengan janji berbagi sedikit PK atau tips menata rambut (yang biasanya melibatkan banyak sasakan).
+
+Kevin Kribo, yang semakin putus asa karena skor PK-nya yang rendah, mulai mempertimbangkan untuk mengorbankan prinsip 'kemurnian folikel'-nya. Suatu malam, aku (melalui kamera tersembunyi yang aku tahu persis di mana letaknya) melihatnya ragu-ragu memegang sekaleng gel penata rambut 'Ekstra Kuat' sumbangan dari Sisil. Dia menatap pantulan rambut kribonya di cermin dengan ekspresi sedih, seperti seorang biarawan yang ditawari steak wagyu. Akhirnya, dengan helaan napas panjang, dia menyemprotkan sedikit gel ke ujung jarinya. Hasilnya? Rambutnya menjadi sedikit lebih teratur, tapi dia terlihat seperti kehilangan sebagian jiwanya. Skor PK-nya naik 5 poin keesokan harinya. Harga sebuah integritas, tampaknya, adalah 5 PK.
+
+Sementara itu, Gondo Garuk tetap menjadi sosok yang tenang dan agak menyedihkan di tengah kekacauan. Dia terus merawat comb-over-nya dengan ketelitian seorang ahli bedah saraf dan selalu membawa sisir kayu tuanya. Namun, sesuatu yang aneh mulai terjadi. Kontestan lain mulai mengeluh bahwa produk penataan rambut mereka hilang secara misterius, atau sampo mereka tiba-tiba berbau seperti ikan basi. Kecurigaan awal jatuh pada Viona dan gengnya, atau Sisil yang licik.
+
+Tapi kemudian, suatu pagi, Viona terbangun dan mendapati mohawk hijaunya telah berubah menjadi warna merah muda pucat yang mengerikan. Dia mengamuk, menuduh semua orang, terutama Sisil. Namun, saat Profesor Poni Paripurna memeriksa sampel rambut Viona di bawah mikroskop elektron portabelnya (ya, dia membawanya ke mana-mana), dia menemukan residu aneh. "Ini... ini bukan zat pewarna biasa," gumamnya. "Ini seperti... energi kutikula yang diserap dan diubah."
+
+Semua mata tertuju pada... tidak ada seorang pun secara khusus. Tapi aku, dari sudut pandangku yang superior, melihat Gondo Garuk di sudut ruangan, dengan gugup menyeka sisir kayu tuanya dengan sapu tangan. Apakah mungkin? Apakah pria paruh baya yang tampak tidak berbahaya ini adalah pelaku sabotase? Dan apakah sisir tua itu senjatanya? Mungkinkah sisir itu semacam 'vampir folikel', menyedot warna dan vitalitas dari rambut orang lain? Kedengarannya gila, tapi di Folikel Fantasia, 'gila' adalah norma baru.
+
+Renata Rengganis, tentu saja, memanfaatkan drama ini untuk rating. "Oh, intrik! Pengkhianatan! Siapakah dalang di balik 'Insiden Mohawk Pucat'?" serunya ke kamera, menyemprotkan hairspray emasnya dengan antusias. "Jangan lewatkan episode berikutnya, di mana kita akan melihat para kontestan saling menuduh dalam 'Sesi Interogasi Ikat Rambut'!" Aku mendesah. Acara ini benar-benar sampah. Tapi sampah yang membuat ketagihan.
+
+Dan Kapilari Kapital? Mereka tampak semakin aktif. Lebih banyak staf berseragam terlihat, beberapa membawa perangkat aneh yang tampak seperti pengering rambut yang dimodifikasi dengan antena parabola. Mereka mengarahkan perangkat itu ke kepala para kontestan saat mereka tidur. Apa yang mereka lakukan? Memanen mimpi indah tentang sampo? Mengunduh data tren gaya rambut langsung dari otak? Teoriku semakin liar. Mungkin sisir Gondo adalah kunci untuk memahami semua ini. Mungkin sisir itu adalah artefak yang dicari oleh Kapilari Kapital, dan Gondo tidak tahu apa yang dimilikinya. Atau mungkin Gondo tahu persis apa yang dilakukannya. Pria comb-over itu mungkin jauh lebih licik daripada yang terlihat.
+
+## Final Fantasia Folikel dan Wahyu Sisir
+
+Minggu terakhir tiba, membawa serta aura finalitas yang kental dan bau hairspray yang menyengat. Hanya lima kontestan tersisa: Gondo Garuk yang misterius, Sisil Sasak sang ratu lebah, Viona Von Mohawk yang warna rambutnya kini kembali normal (tapi menyimpan dendam), Kevin Kribo yang idealisme-nya telah ternoda gel, dan seorang kontestan pendiam bernama Budi Cepak yang entah bagaimana berhasil bertahan sejauh ini dengan potongan rambut cepak standar yang membosankan (mungkin karena dia tidak menarik perhatian siapa pun).
+
+Tantangan terakhir diumumkan oleh Renata Rengganis dengan kemegahan maksimal. "Para finalis!" serunya dari atas panggung yang dihiasi wig raksasa berkilauan. "Tantangan terakhir kalian adalah 'Mahakarya Kutikula Kolosal'! Kalian punya waktu 24 jam untuk menciptakan gaya rambut paling spektakuler, paling inovatif, paling... bernilai PK... dalam sejarah Folikel Fantasia! Gunakan semua sumber daya yang tersedia! Dan ingat... hanya satu yang akan dinobatkan sebagai Juara Sirkuit Kutikula Kompetitif!" Semprotan emas terakhir yang hampir membutakan.
+
+Folikel Fantasia berubah menjadi medan perang kreatif. Sisil mulai membangun ekstensi beehive-nya hingga mencapai langit-langit studio, menggunakan kaleng-kaleng hairspray kosong sebagai fondasi. Viona menciptakan 'Mohawk Api Unggun' yang menyala (dengan lampu LED kecil, untungnya) dan mengeluarkan asap beraroma pinus. Kevin Kribo, dalam upaya terakhir menebus 'dosa gel'-nya, mencoba membentuk rambut kribonya menjadi taman zen mini yang rumit. Budi Cepak... yah, dia hanya merapikan rambut cepaknya.
+
+Tapi fokusku tertuju pada Gondo Garuk. Dia tidak melakukan sesuatu yang spektakuler pada comb-over-nya. Sebaliknya, dia duduk di sudut, memoles sisir kayu tuanya dengan intensitas seorang biksu yang sedang bermeditasi. Sesekali, dia melirik ke arah staf Kapilari Kapital yang berkumpul di pinggir studio, memegang perangkat aneh mereka dengan antisipasi.
+
+Tiba-tiba, saat Sisil sedang memasang hiasan puncak berupa replika flamingo plastik di beehive-nya, terjadi lonjakan listrik. Lampu berkedip-kedip, mesin Kutikulometer 5000 mengeluarkan suara melengking, dan perangkat yang dipegang staf Kapilari Kapital mulai berasap.
+
+Di tengah kekacauan itu, Gondo Garuk berdiri. Dia mengangkat sisir kayu tuanya tinggi-tinggi. Sisir itu mulai bersinar dengan cahaya biru lembut yang semakin terang. "Aku tahu apa yang kalian inginkan!" teriak Gondo, suaranya tidak lagi terdengar lelah, tetapi penuh kekuatan. "Kalian pikir ini hanya acara realitas murahan, kan? Kalian pikir ini semua tentang sampo dan kondisioner?"
+
+Staf Kapilari Kapital tampak panik. Salah satu dari mereka, seorang pria berkacamata tebal, berteriak, "Aktifkan Protokol Penahanan Folikel Omega!"
+
+Tapi terlambat. Cahaya biru dari sisir Gondo menyebar ke seluruh studio. Rambut para kontestan mulai bereaksi aneh. Beehive Sisil bergetar hebat sebelum meledak, menghamburkan jepit rambut, permen karet bekas, dan seekor hamster kecil yang tampak bingung (jadi bukan chihuahua). Mohawk Viona padam. Taman zen Kevin Kribo runtuh. Bahkan rambut cepak Budi tampak sedikit lebih lepek.
+
+Hanya comb-over Gondo yang tetap utuh, bahkan tampak lebih tebal dan berkilau di bawah cahaya biru. Sisir itu tampaknya menyerap... sesuatu... dari rambut orang lain dan menyalurkannya ke Gondo. Bukan hanya warna atau vitalitas, tapi semacam energi fundamental.
+
+"Sisir ini," kata Gondo, menatap langsung ke kamera tersembunyi (dia tahu!), "bukan sekadar sisir. Ini adalah 'Konduktor Kutikula Kuantum', peninggalan peradaban kuno yang memahami bahwa rambut adalah antena kosmik! Kapilari Kapital tidak hanya ingin menjual produk, mereka ingin memanen energi ini untuk..."
+
+Tiba-tiba, layar menjadi hitam. Transmisi terputus.
+
+## Epilog (Masih) Menurut Pria yang Seharusnya Menang
+
+Yah, begitulah akhir musim ketujuh yang kacau itu. Siaran langsung terputus begitu saja. Tidak ada pengumuman pemenang. Tidak ada penjelasan resmi. Kapilari Kapital mengeluarkan pernyataan samar tentang 'gangguan teknis akibat badai geomagnetik tak terduga yang mempengaruhi peralatan penataan rambut'. Omong kosong, tentu saja.
+
+Apa yang terjadi pada Gondo dan sisirnya? Apa yang terjadi pada kontestan lain? Apa sebenarnya tujuan Kapilari Kapital? Siapa yang tahu? Cerita yang beredar simpang siur. Ada yang bilang Gondo naik ke surga folikel. Ada yang bilang dia ditangkap oleh Kapilari Kapital dan sisirnya disita. Ada yang bilang dia sekarang hidup damai di sebuah pulau terpencil, menggunakan sisirnya untuk menumbuhkan nanas berbentuk sempurna.
+
+Dan aku, Barnabas Blencong? Aku masih di sini, di apartemenku yang remang-remang, dikelilingi botol-botol kondisioner setengah pakai dan kenangan pahit tentang alpaka dan cat ungu. Mereka tidak pernah mengundangku kembali, tentu saja. Terlalu takut pada kebenaranku, mungkin. Atau mungkin hanya karena aku menuntut bayaran terlalu tinggi.
+
+Jadi, apakah ada pelajaran moral dari semua ini? Mungkin tentang bahaya obsesi penampilan. Mungkin tentang korporasi jahat. Mungkin tentang fakta bahwa seekor hamster bisa hidup cukup nyaman di dalam gaya rambut beehive. Atau mungkin, seperti kebanyakan hal dalam hidup, ini hanyalah serangkaian peristiwa absurd yang tidak memiliki makna lebih dalam sama sekali.
+
+Satu hal yang pasti: aku seharusnya menang musim ketiga. Dan sisir Gondo itu... aku yakin aku pernah melihat yang mirip di toko barang antik loak minggu lalu. Mungkin aku harus memeriksanya lagi. Siapa tahu?
+
+---
+
+**Illustration:** "A middle-aged man with a very thin, elaborate comb-over hairstyle (Gondo Garuk) stands defiantly in a chaotic TV studio setting. He holds aloft an ancient-looking wooden comb that glows with a bright blue light. Around him, other contestants react in shock and dismay: a woman with a collapsing, oversized beehive hairstyle (Sisil Sasak) from which small objects and a hamster are falling; a punk woman with a fizzling LED mohawk (Viona Von Mohawk); a young man with afro hair looking defeated (Kevin Kribo). In the background, menacing figures in corporate uniforms (Kapilari Kapital) panic, holding smoking, futuristic hairdryer-like devices. The style should be humorous, absurd, and slightly retro-sci-fi, reminiscent of Douglas Adams' aesthetic but visually distinct. Wires spark, glitter is everywhere."

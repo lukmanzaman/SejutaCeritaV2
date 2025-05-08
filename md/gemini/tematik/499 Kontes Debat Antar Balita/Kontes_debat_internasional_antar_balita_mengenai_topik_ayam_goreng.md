@@ -1,0 +1,78 @@
+# Perselisihan Sengit Seputar Unggas Goreng
+
+## Aula Megah dan Aroma Ambigu
+
+Gedung Konvensi Internasional Boks Bayi dan Diplomasi Popok (GKI-BBDP) adalah sebuah anomali arsitektural. Terjepit di antara kedutaan besar negara mikro yang nyaris bangkrut dan toko roti yang mengkhususkan diri pada croissant berbentuk hewan punah, gedung ini memancarkan aura keseriusan yang hampir mencekik. Dinding marmernya yang dingin menjulang tinggi, lampu kristal berkilauan seperti air mata malaikat yang bosan, dan karpetnya begitu tebal hingga mampu meredam suara tank yang sedang latihan manuver. Namun, hari ini, keseriusan itu tercemar oleh aroma yang membingungkan: campuran tajam antara ayam goreng berminyak, disinfektan beraroma lavender palsu, dan keputusasaan halus orang dewasa yang mempertanyakan pilihan hidup mereka.
+
+Di panggung utama, di bawah sorotan lampu yang lebih cocok untuk KTT G20, duduklah Dr. Ignatius Piffle. Dr. Piffle adalah pria yang wajahnya seolah dipahat dari adonan roti yang gagal mengembang. Jasnya sedikit kusut, dasinya miring dengan sudut yang menyiratkan pergulatan eksistensial singkat di pagi hari (meskipun kita dilarang menggunakan kata itu), dan matanya berkedip-kedip gugup di balik kacamata berbingkai kawat. Karirnya di bidang filologi komparatif bahasa Proto-Indo-Eropa yang terlupakan telah membawanya, melalui serangkaian penurunan pangkat yang memalukan dan satu insiden melibatkan terjemahan yang salah dari menu kantin universitas, ke posisi ini: Moderator Kejuaraan Debat Balita Internasional Pertama tentang Supremasi Ayam Goreng.
+
+Di hadapannya, dalam kursi-kursi tinggi yang dimodifikasi khusus dengan sabuk pengaman lima titik dan nampan anti tumpah, duduklah para finalis. Mereka adalah puncak dari diplomasi popok, gladiator cilik dari arena kuliner global.
+
+## Para Ksatria Meja Tinggi
+
+Di ujung kiri, mewakili Belanda dengan segala kejayaan tulip dan kincir anginnya (atau setidaknya, stereotipnya), adalah Brunhilda van Krukkenkraker. Usianya baru dua tahun sebelas bulan, tetapi tatapannya memiliki intensitas seorang filsuf yang sedang merenungkan sifat fana dari remah roti. Rambut pirangnya dikepang begitu kencang hingga tampak menyakitkan. Di pangkuannya, ia memeluk erat Profesor Waffles, boneka beruang kumal dengan satu mata kancing hilang dan ekspresi kebijaksanaan yang meragukan. "Profesor Waffles setuju," gumam Brunhilda sesekali, menepuk kepala boneka itu, "bahwa dualitas tekstural kulit ayam adalah metafora mikro-kosmik perjuangan antara keteraturan dan kekacauan." Orang tuanya, seorang profesor linguistik komparatif dan seorang ahli aerodinamika kulit ayam goreng (sebuah bidang yang, secara mengejutkan, ada), mengangguk bangga dari barisan depan, buku catatan di tangan.
+
+Di sebelahnya, dengan ketenangan seorang biksu Zen yang baru saja menemukan pencerahan dalam sepotong karaage, duduk Kenjiro "Kenji" Tanaka dari Jepang. Tiga tahun pas, Kenji mengenakan setelan miniatur yang sempurna dan rambutnya disisir rapi. Ia tidak banyak bicara, lebih memilih komunikasi melalui jeda yang penuh makna dan tatapan tajam yang mampu membuat koki sushi paling berpengalaman pun merasa terintimidasi. Fokusnya adalah pada umami, kesederhanaan yang kompleks, gigitan pertama yang transenden. Di dekat kakinya, bertengger sebuah bebek karet berwarna kuning cerah dengan ekspresi sedikit bingung. Bebek ini, entah bagaimana, selalu tampak mengeluarkan suara "kwek" lembut pada saat-saat paling tidak tepat. Kenji memiliki alergi aneh terhadap serbet kertas bergambar badut, sebuah fakta yang tercatat tebal dalam berkas panitia.
+
+Berikutnya adalah Bartholomew "Barty" Higginsbottom III, duta cilik dari Inggris Raya. Dengan usia dua tahun delapan bulan, Barty adalah yang termuda, tetapi ia membawa dirinya dengan keangkuhan seorang bangsawan kecil yang popoknya baru saja diganti oleh pelayan pribadi. Ia mengenakan rompi beludru dan celana pendek tartan. Di nampannya terdapat satu set teh mainan porselen mini. "Apakah Yang Mulia berkenan secangkir teh imajiner?" tanyanya kepada mikrofon dengan aksen yang berusaha keras meniru siaran BBC. "Sangat penting menjaga kesopanan saat melahap paha ayam." Ibunya, seorang socialite yang fotonya sering muncul di kolom gosip majalah karena topi-topi anehnya, memberinya senyum tegang. Ayahnya tampak lebih tertarik pada sendok perak di sakunya. Barty dikenal mudah meledak dalam tantrum jika protokol, sekecil apa pun, dilanggar.
+
+Terakhir, memancarkan energi fiesta yang terkandung dalam tubuh kecil, adalah Xiomara Guadalupe de la Cruz Rodriguez dari Meksiko. Tiga tahun satu bulan, Xiomara mengenakan gaun berwarna-warni yang berkilauan dan rambut hitamnya dihiasi bunga kertas besar. Ia menghentak-hentakkan kakinya yang hanya bersepatu sebelah (sepatu lainnya hilang di suatu tempat antara lobi dan panggung) mengikuti irama imajiner. "Ayam goreng tanpa cabai," ia menyatakan dengan lantang, "bagaikan hidup tanpa cinta! Bagaikan piñata tanpa permen! Hambar! Menyedihkan!" Ia memiliki kebiasaan melempar segenggam glitter ramah lingkungan (sesuai peraturan GKI-BBDP pasal 17, ayat 4b) saat argumennya mencapai puncak. Keluarganya, pemilik jaringan katering pollo frito yang resep rahasianya dijaga lebih ketat daripada formula minuman bersoda terkenal, bersorak dari belakang.
+
+## Pertarungan Argumen (dan Popok) Dimulai
+
+Dr. Piffle mengetuk mikrofonnya dengan gugup. Suara ketukan itu bergema di aula yang hening, terdengar seperti detak jantung seseorang yang menyadari telah mengambil belokan salah dalam hidup. "Baiklah, para debater terhormat, orang tua yang cemas, hadirin sekalian, dan... eh... entitas lain yang mungkin hadir," ia memulai, melirik sekilas ke arah balkon gelap tempat bayangan aneh tampak bergerak. "Selamat datang di final Kejuaraan Debat Balita Internasional Pertama tentang Supremasi Ayam Goreng. Tema kita hari ini, seperti yang Anda semua ketahui, adalah... ayam goreng."
+
+Keheningan canggung menyusul. Seekor merpati, yang entah bagaimana berhasil menyusup ke dalam gedung melewati tiga lapis keamanan, mendarat di salah satu lampu kristal dan berkuak dengan nada bertanya.
+
+"Putaran pertama," lanjut Dr. Piffle, mengabaikan si merpati, "adalah pernyataan pembuka. Masing-masing debater memiliki waktu tiga menit, atau sampai mereka perlu ganti popok, mana saja yang lebih dulu. Dimulai dari delegasi Belanda, Nona van Krukkenkraker."
+
+Brunhilda menyesuaikan posisi Profesor Waffles. "Terima kasih, Tuan Moderator yang... memadai," katanya datar. "Persoalan fundamental ayam goreng bukanlah sekadar nutrisi atau rasa. Ini adalah tentang dialektika antara crispus (kerenyahan) dan mollis (kelembutan). Kulit ayam, dalam manifestasi idealnya, adalah kanvas tempat hukum fisika dan metafisika berbenturan. Profesor Waffles berpendapat bahwa sudut optimal fraktur kulit saat digigit berkorelasi langsung dengan tingkat pencerahan eksis... eh... maksud saya, kebahagiaan pencernaan." Ia berhenti, menatap tajam ke arah penonton. "Tanpa tekstur yang tepat, ayam goreng hanyalah unggas yang dimasak dengan menyedihkan."
+
+Kenji Tanaka mendapat giliran. Ia hanya menatap lurus ke depan selama dua puluh detik penuh. Keheningan terasa begitu padat hingga bisa diiris dengan pisau mentega. Tepat ketika Dr. Piffle hendak batuk dengan canggung, Kenji berbicara, suaranya tenang namun menusuk. "Umami." Ia berhenti lagi. Penonton menahan napas. Bebek karet di kakinya mengeluarkan suara "kwek" pelan. "Gigitan pertama. Kesempurnaan. Sisanya... tidak relevan." Ia mengangguk sekali, seolah-olah argumennya sudah selesai dan tak terbantahkan.
+
+Barty Higginsbottom III mencondongkan tubuh ke mikrofonnya, hampir menjatuhkan teko mainannya. "Yang Mulia Ratu," ia memulai, meskipun tidak ada Ratu yang terlihat, "selalu menekankan pentingnya decorum. Ayam goreng, Tuan-tuan dan Nyonya-nyonya cilik, bukanlah makanan barbar! Harus dinikmati dengan jari kelingking sedikit terangkat! Dan jangan pernah, sekali lagi, jangan pernah, menyeka jari berminyak Anda di taplak meja! Kecuali jika taplaknya memang dirancang untuk itu, seperti taplak piknik kerajaan edisi terbatas kami." Ia berhenti untuk menawarkan secangkir teh imajiner kepada Kenji, yang hanya menatapnya kosong. Tersinggung, bibir bawah Barty mulai bergetar.
+
+Xiomara melompat dari kursinya, hampir kehilangan keseimbangan. "¡Sabor! ¡Pasión! ¡Picante!" serunya, menghentakkan kakinya yang bersepatu. "Ayam goreng adalah perayaan kehidupan! Harus ada bumbu! Harus ada warna! Harus membuat lidahmu menari salsa! Ayam goreng pucat tanpa bumbu itu seperti kaktus tanpa duri! Tidak berguna! Tidak menarik!" Untuk menekankan maksudnya, ia melempar segenggam glitter hijau dan emas ke udara, yang melayang turun perlahan ke atas kepala Dr. Piffle yang pasrah.
+
+## Kekacauan, Bebek Hilang, dan Intervensi Akademis
+
+Debat berlanjut ke babak sanggahan, yang dengan cepat berubah menjadi kekacauan terorganisir. Brunhilda dan Barty terlibat dalam perdebatan sengit tentang apakah remah roti Panko lebih unggul secara filosofis daripada tepung terigu biasa untuk lapisan ayam. Kenji tetap diam, sesekali menggumamkan "karaage" seolah itu adalah mantra suci. Xiomara mencoba mengajari Profesor Waffles cara menari cha-cha, yang ditanggapi boneka itu dengan keheningan stois.
+
+Di tengah hiruk-pikuk, sebuah tragedi kecil terjadi. Barty, yang masih kesal karena penolakan teh imajinernya, mencoba merebut bebek karet Kenji. Terjadi perebutan singkat yang melibatkan banyak teriakan "Punyaku!" dan "Tidak sopan!". Dalam kekacauan itu, bebek karet kuning cerah itu terbang ke udara, memantul dari kepala seorang juri bayangan di balkon (yang tidak bereaksi sama sekali), dan menghilang di balik tirai beludru tebal di belakang panggung. Kenji menatap kosong ke tempat bebeknya terakhir terlihat, ekspresinya tak terbaca, tetapi ada sedikit getaran di bibir bawahnya. Bebek karet itu, yang awalnya tampak seperti aksesori aneh, kini menjadi pusat misteri kecil.
+
+Dr. Piffle mencoba memulihkan ketertiban. "Anak-anak, eh, maksud saya, para delegasi terhormat," ia tergagap, menyeka glitter dari alisnya. "Mari kita kembali ke topik utama. Pertimbangkan, misalnya, implikasi sosio-ekonomi dari model distribusi ayam goreng cepat saji global dibandingkan dengan pendekatan artisanal lokal..."
+
+Perkataannya tenggelam oleh tangisan Barty yang kini telah berkembang menjadi tantrum penuh, menuntut biskuit berbentuk mahkota dan pengembalian bebek karet (yang bukan miliknya). Xiomara mulai menyanyikan lagu tentang ayam goreng dengan nada lagu rakyat Meksiko yang sangat keras. Brunhilda sedang menjelaskan kepada Profesor Waffles tentang teori string dalam konteks serat otot ayam. Kenji hanya diam, menatap ke arah tirai tempat bebeknya menghilang.
+
+"Mungkin... mungkin kita butuh istirahat sejenak?" usul Dr. Piffle dengan putus asa.
+
+## Juri Misterius dan Keputusan Absurd
+
+Setelah istirahat singkat yang diisi dengan penggantian popok darurat, negosiasi biskuit yang rumit, dan pencarian bebek karet yang sia-sia (meskipun seorang petugas kebersihan bersumpah melihat sesuatu yang kuning dan berdecit sedang dibawa pergi oleh sosok berjubah gelap), babak argumen penutup dimulai. Hasilnya tidak lebih koheren dari sebelumnya.
+
+Brunhilda menyimpulkan dengan monolog tentang "kekosongan inheren dalam pengejaran kerenyahan absolut". Kenji hanya berdiri, membungkuk dalam-dalam, dan kembali duduk dalam keheningan. Barty, setelah dibujuk dengan janji akan bertemu kuda poni (sebuah janji yang jelas tidak akan ditepati panitia), berhasil menyampaikan beberapa kalimat tentang pentingnya serbet linen sebelum kembali menangis karena bebek yang hilang. Xiomara menutup penampilannya dengan tarian energik sambil meneriakkan merek ayam goreng keluarganya berulang kali, diselingi lemparan glitter terakhir yang mengenai langsung lensa kacamata Dr. Piffle.
+
+Kemudian tiba saatnya penilaian. Panel juri, yang hingga kini tetap menjadi siluet misterius di balkon yang remang-remang, akhirnya mengungkapkan diri mereka. Atau setidaknya, layar besar di atas panggung menyala, menampilkan apa yang tampak seperti... tiga ekor kucing Persia berbulu panjang yang mengenakan kerah bertabur berlian imitasi. Di bawah gambar masing-masing kucing, muncul skor dengan kriteria yang membingungkan:
+
+  ---Kucing 1 (Snowball VII):** Koherensi Tangisan: Barty (9.8), Potensi Noda Popok: Xiomara (9.5), Kontak Mata Intens: Kenji (10.0), Penggunaan Kata-kata Panjang yang Tidak Perlu: Brunhilda (9.9).
+
+  ---Kucing 2 (Empress Fluffernutter):** Keanggunan Melempar Makanan/Glitter: Xiomara (10.0), Keheningan yang Mengintimidasi: Kenji (9.7), Pengutipan Sumber Meragukan (Profesor Waffles): Brunhilda (9.6), Volume Tantrum: Barty (9.9).
+
+  ---Kucing 3 (Chairman Meow):** Ketahanan Terhadap Teh Imajiner: Kenji (10.0), Ketepatan Penggunaan Jargon Pseudo-Intelektual: Brunhilda (9.8), Koreografi Spontan: Xiomara (9.7), Kualitas Permohonan Biskuit: Barty (9.5).
+
+
+
+
+Dr. Piffle menatap layar, lalu ke arah penonton, lalu kembali ke layar, mulutnya ternganga. Para orang tua bergumam bingung. Merpati di lampu kristal tampak mengangguk setuju.
+
+"Dan... pemenangnya adalah..." Suara Dr. Piffle bergetar. Ia menelan ludah. "Dengan skor rata-rata tertinggi dalam kategori 'Ketahanan Terhadap Teh Imajiner' dan 'Keheningan yang Mengintimidasi'... serta poin bonus misterius untuk 'Kemiripan Subliminal dengan Maskot Bebek Karet'... Delegasi dari Jepang, Kenjiro Tanaka!"
+
+Keheningan total menyelimuti aula. Kenji hanya menatap lurus ke depan, ekspresinya masih datar. Lalu, perlahan, sebuah senyum tipis, nyaris tak terlihat, muncul di wajahnya. Apakah itu kelegaan? Kemenangan? Atau sesuatu yang lain?
+
+Saat tepuk tangan yang ragu-ragu mulai terdengar, sebuah pintu samping di belakang panggung sedikit terbuka. Sesosok bayangan terlihat menyerahkan sesuatu kepada Kenji – sesuatu yang berwarna kuning cerah dan berdecit pelan saat ditekan. Bebek karet itu telah kembali. Namun, ada sesuatu yang berbeda. Di bagian bawah bebek itu, tertempel sebuah logo kecil yang samar-samar terlihat seperti logo perusahaan makanan hewan peliharaan multinasional terbesar di dunia, "Paws & Claws Corp.", yang kebetulan baru saja meluncurkan produk baru: "Kibble Ayam Goreng Revolusioner untuk Kucing Pemilih". Dan maskot baru mereka? Seekor bebek karet yang tampak sangat mirip dengan milik Kenji.
+
+Dr. Piffle memejamkan matanya. Apakah seluruh kontes ini hanyalah sebuah audisi terselubung yang rumit? Apakah para juri kucing itu benar-benar memilih berdasarkan argumen, atau hanya mencari duta merek berkaki dua yang paling mirip mainan favorit mereka? Dan apa sebenarnya isi kepala Profesor Waffles? Aula mulai kosong, menyisakan Dr. Piffle sendirian di panggung, dikelilingi oleh sisa-sisa glitter dan aroma samar ayam goreng, merenungkan absurditas alam semesta dan kemungkinan mencari pekerjaan di bidang yang sama sekali berbeda. Mungkin menjadi ahli aerodinamika kulit ayam goreng tidak terlalu buruk.
+
+---
+
+**Illustration:** "A ridiculously oversized, opulent conference hall stage. Center stage, a flustered man in a slightly rumpled suit (Dr. Piffle) stares in disbelief at a giant screen displaying scores given by three fluffy Persian cats wearing diamond collars. On stage, four toddlers sit in high chairs: one (Brunhilda) lecturing a worn teddy bear, one (Kenji) staring stoically forward while subtly being handed back a bright yellow rubber duck by a shadowy figure peeking from behind a curtain, one (Barty) mid-tantrum with imaginary tea spilled, and one (Xiomara) mid-air throwing glitter. A lone pigeon perches on a chandelier overhead. The overall atmosphere is chaotic, absurd, and slightly greasy."

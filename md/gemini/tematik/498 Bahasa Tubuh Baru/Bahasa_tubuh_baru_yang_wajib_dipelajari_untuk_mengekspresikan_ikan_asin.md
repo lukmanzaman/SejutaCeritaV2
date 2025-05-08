@@ -1,0 +1,123 @@
+# Dekrit Garam Dan Gestur Aneh
+
+Jatmiko Linglung adalah seorang pria yang mendambakan rutinitas semudah mengupas pisang yang terlalu matang. Pagi harinya terdiri dari kopi instan yang terlalu manis, perjalanan bus yang diiringi simfoni klakson dan batuk kering penumpang lain, serta delapan jam menatap layar komputer yang menampilkan angka-angka yang sepertinya berkembang biak saat dia tidak melihat. Sore harinya adalah kebalikan persis dari pagi harinya, hanya saja kopinya diganti teh celup yang terlupakan hingga dingin. Hidupnya, singkatnya, adalah sebuah mahakarya monoton yang membosankan. Sampai Dekrit Nomor 734/IKASAT-KUTER/IX/2024 diterbitkan.
+
+Dekrit itu, dicetak di atas kertas berwarna salmon pucat yang anehnya berbau samar-samar seperti laut saat air surut, mendarat di mejanya seperti meteor kecil yang ditakdirkan untuk menghancurkan dunianya yang teratur. Judulnya saja sudah cukup membuat alis Jatmiko bertaut begitu erat hingga nyaris menjadi satu garis: "Implementasi Wajib Bahasa Tubuh Ekspresi Ikan Asin (BATEIA) Demi Keharmonisan Komunikasi Interpersonal dan Efisiensi Birokrasi Kuliner."
+
+"Bahasa tubuh... ikan asin?" gumam Jatmiko pada Dudung, rekan kerjanya di kubikel sebelah yang sedang asyik mencoba menyeimbangkan sendok di hidungnya.
+
+Dudung, tanpa menghentikan usahanya, menjawab, "Oh, itu? Kudengar Profesor Quentin Quibble dari IKASAT KUTER yang merancangnya. Katanya sih, terobosan abad ini. Bisa mencegah kesalahpahaman saat pesan pecel lele, katanya." Sendok itu jatuh dengan bunyi 'klontang' yang menyedihkan. "Sial. Hampir saja."
+
+Jatmiko membaca lebih lanjut. Dekrit itu, dengan gaya bahasa birokrasi yang memabukkan, menjelaskan bahwa pemahaman mendalam tentang nuansa emosional dan kontekstual ikan asin melalui gestur non-verbal adalah kunci menuju masyarakat yang lebih berempati dan produktif. Ketidakmampuan mengekspresikan, katakanlah, "rasa asin yang pas dengan sedikit sentuhan fermentasi nostalgia masa kecil di pesisir," dapat menyebabkan friksi sosial yang tak perlu. Oleh karena itu, seluruh pegawai negeri, karyawan swasta dengan omzet di atas rata-rata regional, dan siapa saja yang pernah membeli ikan asin dalam tiga tahun terakhir (dibuktikan dengan struk belanja atau kesaksian dua tetangga yang tidak bermusuhan) wajib mengikuti pelatihan BATEIA dan lulus ujian sertifikasi.
+
+"Ini... ini tidak mungkin nyata," desah Jatmiko, merasakan dunianya yang nyaman mulai retak di bagian tepinya. "Bagaimana caranya mengekspresikan ikan asin dengan bahasa tubuh?"
+
+"Mungkin begini?" Dudung mencoba. Dia membungkukkan badan sedikit, menjulurkan kedua tangannya ke depan dengan jari-jari kaku, lalu menggoyangkan pinggulnya dengan gerakan patah-patah. "Ini 'Aku Ingin Ikan Asin Jambal Roti, Tapi yang Tidak Terlalu Keras'."
+
+Jatmiko menatapnya ngeri. "Kau lebih mirip kepiting mabuk yang mencoba dansa poco-poco, Dung."
+
+## Kursus Kilat Menggapai Makna Asin
+
+Pelatihan BATEIA diadakan di aula serbaguna balai kota, sebuah ruangan luas dengan langit-langit tinggi dan gema yang mampu mengubah bisikan menjadi pengumuman publik. Instrukturnya adalah Dr. Larasati Lekuk, seorang wanita dengan tatapan mata seintens laser dan postur tubuh sekaku penggaris baja. Di kerah bajunya tersemat bros perak kecil berbentuk aneh – Jatmiko tidak yakin apakah itu ikan pari mungil atau sejenis serangga pipih.
+
+"Selamat pagi, para calon maestro ekspresi ikan asin!" sapanya dengan suara nyaring yang memantul di dinding. "Hari ini, kita akan memulai perjalanan menakjubkan ke dalam jiwa ikan asin melalui medium paling primordial: tubuh kita!"
+
+Para peserta, termasuk Jatmiko yang duduk di barisan belakang sambil berharap bisa menyatu dengan kursi lipatnya, tampak sama bingungnya. Ada pegawai bank yang masih memakai dasi, ibu-ibu rumah tangga yang membawa tas belanja, bahkan beberapa remaja tanggung yang sepertinya dipaksa ikut oleh orang tua mereka yang paranoid akan sanksi dekrit.
+
+Dr. Larasati memulai dengan teori. "Bahasa Tubuh Ekspresi Ikan Asin," jelasnya sambil mondar-mandir di depan proyektor yang menampilkan diagram anatomi ikan gabus kering, "dibangun di atas lima pilar fundamental: Tekstur, Aroma, Tingkat Keasinan, Asal-Usul Regional, dan Potensi Kombinasi Kuliner!"
+
+Selama satu jam berikutnya, mereka dibombardir dengan istilah-istilah seperti "Lengkungan Dorsal Dehidrasi," "Kibasan Ekor Nostalgia Pantai Utara," dan "Sentuhan Jari Jemari Fermentasi Terkontrol." Narator dalam kepala Jatmiko, yang biasanya hanya mengomentari kualitas kopi instan, kini bersorak penuh semangat imajiner, "Sungguh sebuah koreografi puitis! Perhatikan keanggunan dalam gestur 'Tatapan Kosong Menanti Sambal Terasi'!" meski yang Jatmiko lihat hanyalah barisan orang dewasa yang tampak kebingungan mencoba memiringkan kepala 45 derajat sambil mengerutkan hidung.
+
+Lalu dimulailah sesi praktik. "Mari kita coba gerakan dasar pertama: 'Aku Melihat Ikan Asin'," instruksi Dr. Larasati. "Angkat tangan kanan setinggi bahu, telapak tangan menghadap ke depan. Julurkan jari telunjuk dan jari tengah, rapatkan jari lainnya. Ini melambangkan mata ikan yang waspada namun pasrah. Sekarang, putar pergelangan tangan sedikit ke dalam, seolah ikan itu baru saja selesai dijemur di bawah terik matahari tropis."
+
+Aula itu dipenuhi pemandangan surealis. Ratusan orang kaku mengangkat tangan, mencoba meniru instruksi dengan berbagai tingkat keberhasilan. Pak Tua di sebelah Jatmiko terlihat seperti sedang mencoba menghalau lalat tak terlihat. Seorang wanita muda di depannya malah seperti sedang memberi hormat ala Star Trek yang gagal. Jatmiko sendiri merasa pergelangan tangannya memprotes dengan bunyi 'krek' pelan.
+
+"Bagus! Bagus sekali!" seru Dr. Larasati, meskipun jelas-jelas sebagian besar peserta tampak seperti korban serangan stroke ringan. "Sekarang, tambahkan elemen 'Keasinan Standar'. Julurkan lidah sedikit saja, sentuhkan ujungnya ke bibir atas. Ingat, sedikit saja! Kita tidak sedang mengekspresikan acar timun!"
+
+Kekacauan meningkat. Beberapa orang menjulurkan lidah terlalu jauh, yang lain malah menggigit bibir. Jatmiko, dalam usahanya berkonsentrasi, tanpa sengaja menyikut Pak Tua di sebelahnya, yang membalas dengan tatapan "Ikan Asin Sepat Kering yang Terlalu Lama Disimpan".
+
+Puncak penderitaan datang saat mereka mempelajari "Kipas Sirip Pasrah," sebuah gerakan kompleks yang melibatkan goyangan pinggul asimetris, kepakan tangan cepat di samping tubuh, dan ekspresi wajah yang harus menyampaikan "Aku siap digoreng, tapi tolong jangan terlalu gosong." Jatmiko mencoba menirunya dan berakhir dengan hampir tersandung kakinya sendiri, memicu tawa tertahan dari beberapa peserta lain. Dr. Larasati menatapnya dengan sorot mata yang seolah berkata, "Potensi ekspresi ikan asinmu setipis kerupuk."
+
+Narator dalam kepala Jatmiko, yang tampaknya sudah sepenuhnya mabuk oleh absurditas ini, berbisik, "Ah, perhatikan ketidaksempurnaan yang justru menyiratkan kerapuhan eksistensi ikan asin di hadapan wajan panas! Sungguh metafora yang mendalam!" Jatmiko hanya bisa mendesah.
+
+## Birokrasi Beraroma Terasi
+
+Hari-hari berikutnya menjadi mimpi buruk gestural bagi Jatmiko. Dekrit BATEIA diimplementasikan dengan semangat birokrasi yang membara. Memo-memo internal kini wajib menyertakan notasi BATEIA di bagian bawah. Rapat-rapat dibuka dengan sesi pemanasan "Lengkungan Peda Merindu Nasi Hangat." Bahkan petugas keamanan di lobi kantor mulai menyapa dengan gerakan "Selamat Pagi, Semoga Hari Anda Seasin yang Diinginkan (Tapi Tidak Terlalu Asin)."
+
+Interaksi sosial menjadi medan ranjau komunikasi. Jatmiko mencoba memesan makan siang di kantin. "Mbak, nasi rames satu," katanya.  
+Mbak kantin, seorang wanita paruh baya bernama Yu Tum, menatapnya tajam. "Ekspresi ikan asin pendampingnya mana, Mas?"  
+Jatmiko panik. Dia mencoba mengingat pelajaran Dr. Larasati. Dia mengangkat tangannya dalam posisi "Mata Ikan Waspada," lalu mencoba menambahkan "Kibasan Ekor Nostalgia Pantai Utara" dengan menggoyangkan pergelangan tangannya. Hasilnya? Yu Tum memberinya seporsi gado-gado dengan tatapan kasihan. "Kayaknya Mas lagi pengen sayur, ya?"
+
+Dudung, entah bagaimana, tampak lebih cepat beradaptasi. Jatmiko pernah memergokinya sedang melakukan percakapan BATEIA penuh dengan mesin fotokopi. Saat ditanya, Dudung hanya menjawab, "Mesin ini sepertinya butuh diapresiasi tekstur kertasnya. Aku menggunakan variasi 'Belanak Kering yang Rapuh Namun Andal'."
+
+Kegagalan Jatmiko dalam menguasai BATEIA mulai berdampak. Atasannya, Pak Bronto, seorang pria berperut buncit dengan kumis lebat yang selalu tampak sedikit kecewa, memanggilnya ke ruangannya. Di dinding kantor Pak Bronto, tergantung sebuah poster besar bergambar Profesor Quentin Quibble yang sedang tersenyum misterius sambil memegang seekor ikan asin gabus raksasa. Di bawahnya tertulis kutipan: "Memahami Ikan Asin adalah Memahami Diri Sendiri."
+
+"Jatmiko," kata Pak Bronto, suaranya berat. "Laporan kinerja BATEIA-mu... mengkhawatirkan." Dia mengetuk-ngetuk selembar formulir berwarna salmon pucat. Itu adalah formulir evaluasi BATEIA Jatmiko, penuh dengan coretan merah dari Dr. Larasati. Komentar seperti "Koordinasi sirip dan ekor sangat kurang," "Ekspresi keasinan cenderung ke arah asam," dan "Potensi bahaya tersandung saat melakukan 'Lompatan Teri Medan Kegirangan'" menghiasi halaman itu.
+
+"Saya sudah berusaha, Pak," kata Jatmiko lirih. "Tapi pinggul saya sepertinya tidak dirancang untuk mengekspresikan fermentasi."
+
+Pak Bronto menghela napas panjang, suara napasnya mirip deburan ombak kecil di pantai berpasir. "Jatmiko, ini bukan hanya soal ikan asin. Ini soal... kepatuhan. Soal keselarasan. Bayangkan jika semua orang berjalan seenaknya, mengekspresikan ikan asin dengan gaya bebas? Kekacauan! Anarki kuliner!" Dia mencondongkan tubuhnya ke depan. "Kau tahu apa sanksinya jika tidak lulus ujian sertifikasi akhir bulan ini?"
+
+Jatmiko menelan ludah. "Dipotong... tunjangan transportasi?"
+
+"Lebih buruk," bisik Pak Bronto. "Wajib mengikuti kursus lanjutan BATEIA tingkat Master bersama Profesor Quibble sendiri. Di Pulau Karang Asin. Selama enam bulan."
+
+Wajah Jatmiko memucat. Pulau Karang Asin terkenal sebagai tempat paling terpencil dan paling banyak nyamuknya di seluruh kepulauan. Rumor mengatakan satu-satunya hiburan di sana adalah menghitung butir garam di pantai.
+
+"Tapi, Pak..."
+
+"Tidak ada tapi, Jatmiko!" potong Pak Bronto. "Perbaiki gesturmu, atau siapkan obat nyamuk. Sekarang, tunjukkan padaku 'Tatapan Haru Ikan Cucut Kering Melihat Mentari Terbenam'."
+
+Jatmiko mencoba. Dia memejamkan mata, membayangkan ikan cucut, mentari terbenam, rasa haru... Hasilnya, menurut kerutan di dahi Pak Bronto, lebih mirip orang kelilipan debu sambil menahan bersin.
+
+## Rahasia di Balik Bros dan Formulir
+
+Putus asa, Jatmiko menghabiskan malam-malamnya mempelajari buku panduan BATEIA setebal kamus. Buku itu penuh dengan diagram-diagram membingungkan dan penjelasan filosofis tentang mengapa lengkungan jari kelingking tertentu bisa menyampaikan perbedaan subtil antara ikan asin peda merah dan peda putih. Narator di kepalanya mulai terdengar lelah dan sedikit sarkastis.
+
+Suatu malam, saat sedang menatap nanar diagram "Siklus Hidup Emosional Ikan Teri Nasi," matanya tertumbuk pada foto Profesor Quentin Quibble di halaman sampul. Profesor itu tersenyum lebar, memamerkan bros aneh di kerah jasnya – bros yang sama seperti yang dipakai Dr. Larasati. Jatmiko menyipitkan mata. Dia selalu menganggapnya bros ikan pari, tapi dilihat lebih dekat... bentuknya tidak совсем pas. Siripnya terlalu lebar, ekornya terlalu pendek. Lebih mirip... capung gepeng? Atau mungkin kecoa yang diawetkan?
+
+Sebuah gagasan gila melintas di benak Jatmiko. Bagaimana jika... bagaimana jika sang pencipta BATEIA sendiri tidak benar-benar tahu bentuk ikan? Bagaimana jika seluruh sistem ini dibangun di atas fondasi identifikasi fauna yang keliru? Itu terlalu absurd, bahkan untuk standar BATEIA. Tapi, secercah harapan muncul.
+
+Dia teringat formulir pendaftaran kursus awal yang masih tersimpan di laci mejanya, di bawah tumpukan kertas tagihan dan brosur pinjaman online. Formulir berwarna salmon pucat itu tampak biasa saja, meminta data diri standar. Tapi Jatmiko ingat ada sesuatu yang aneh di bagian belakangnya. Dia mengeluarkannya dan membaliknya.
+
+Di sana, dicetak dengan huruf super kecil di bagian paling bawah, di bawah klausul tentang kebijakan pengembalian dana (yang menyatakan tidak ada pengembalian dana, bahkan jika peserta berubah menjadi ikan asin sungguhan), ada satu kalimat pendek:
+
+"Pengecualian dari kewajiban demonstrasi BATEIA dapat diberikan kepada individu yang dapat membuktikan secara tertulis (dengan tiga saksi atau satu cap notaris yang menyukai ikan teri) bahwa fokus mental utama mereka saat interaksi sosial adalah, dan selalu, udang rebus."
+
+Jatmiko membaca kalimat itu tiga kali. Udang rebus? Mengapa udang rebus? Tidak ada penjelasan lebih lanjut. Itu hanya ada di sana, tersembunyi di balik jargon hukum, sebuah klausul penyelamat yang sangat spesifik dan aneh. Siapa yang menambahkan ini? Apakah ini lelucon birokrat? Atau... sebuah petunjuk?
+
+Tiba-tiba, semuanya terasa masuk akal dalam ketidakmasukakalannya. Obsesi Profesor Quibble, bros aneh itu (mungkinkah itu udang kering yang dipipihkan?), klausul tersembunyi ini... Mungkin Profesor Quibble diam-diam adalah penggemar berat udang rebus dan menyisipkan jalan keluar bagi sesama pecinta udang? Atau mungkin dia hanya sangat, sangat eksentrik.
+
+Jatmiko merasakan gelombang kelegaan yang aneh, bercampur dengan rasa geli yang tak tertahankan. Solusinya bukanlah menguasai "Kipas Sirip Pasrah," tapi menyatakan preferensi kuliner yang berbeda secara formal.
+
+## Konfrontasi Udang Rebus
+
+Hari ujian sertifikasi tiba. Aula serbaguna kembali dipenuhi calon maestro ikan asin yang tegang. Kali ini, pengujinya adalah Profesor Quentin Quibble sendiri, didampingi oleh Dr. Larasati Lekuk yang tampak semakin kaku. Profesor Quibble adalah pria kecil kurus dengan rambut putih acak-acakan dan mata berbinar-binar di balik kacamata tebal. Dia memakai jas lab putih di atas kemeja batik, dan tentu saja, bros misterius itu tersemat di kerahnya.
+
+Satu per satu peserta maju, melakukan rangkaian gerakan BATEIA di bawah tatapan tajam sang profesor. Ada yang lulus dengan pujian ("Ekspresi 'Sepat Siam Menggugat Takdir'-mu sungguh menyentuh!"), ada yang gagal dengan komentar pedas ("Kau mengekspresikan ikan asin seperti sedang mencoba membuka kaleng biskuit!").
+
+Akhirnya, tiba giliran Jatmiko. Jantungnya berdebar kencang, bukan karena takut gagal melakukan gerakan, tapi karena takut rencananya tidak berhasil. Dia berjalan ke depan, menggenggam formulir pendaftaran yang sudah dibubuhi cap notaris (dia harus berjanji akan membelikan notaris itu sekilo udang galah segar).
+
+"Jatmiko Linglung," kata Profesor Quibble, suaranya mengejutkan lembut. "Tunjukkan padaku esensi dari 'Jambal Roti yang Merenungkan Keabadian'."
+
+Jatmiko menarik napas dalam-dalam. Alih-alih mencoba membengkokkan tubuhnya menjadi bentuk ikan asin filosofis, dia mengangkat formulir itu tinggi-tinggi.
+
+"Profesor," katanya dengan suara gemetar namun jelas. "Dengan segala hormat pada ikan asin dan kompleksitas ekspresinya, saya harus menyatakan, sesuai dengan klausul tersembunyi di formulir pendaftaran IKASAT KUTER nomor 734-B pasal 1 ayat C bagian sub-paragraf 4, bahwa fokus mental utama saya saat ini, dan kemungkinan besar selamanya, adalah udang rebus."
+
+Keheningan total menyelimuti aula. Dr. Larasati tampak terkejut. Para peserta lain menahan napas. Profesor Quibble memiringkan kepalanya, menatap Jatmiko dari balik kacamatanya.
+
+Untuk sesaat, Jatmiko mengira dia akan dimarahi, atau mungkin langsung dikirim ke Pulau Karang Asin dengan perahu bocor. Tapi kemudian, Profesor Quibble tersenyum tipis. Senyum itu mengubah wajahnya, membuatnya tampak sedikit kurang seperti ilmuwan gila dan lebih seperti kakek yang menyimpan rahasia lucu.
+
+"Ah," katanya pelan. "Udang rebus. Pilihan yang... menarik. Sangat menarik." Dia mengulurkan tangan dan mengambil formulir dari Jatmiko, memeriksanya sekilas. Dia mengangguk pelan. "Ya, ya, klausul itu. Aku hampir lupa pernah menambahkannya. Iseng saja waktu itu, setelah makan siang udang rebus yang sangat memuaskan."
+
+Dia menatap Jatmiko lagi, matanya berbinar geli. "Baiklah, Tuan Linglung. Dokumentasimu tampaknya sah. Sesuai peraturan yang saya buat sendiri dalam momen kelemahan kuliner, Anda... dibebaskan dari kewajiban demonstrasi BATEIA." Dia berpaling ke Dr. Larasati. "Larasati, tolong catat. Pengecualian karena preferensi krustasea."
+
+Dr. Larasati, meskipun tampak bingung, mengangguk kaku dan membuat catatan di clipboardnya. Jatmiko hampir pingsan karena lega. Narator di kepalanya bersorak, "Kemenangan udang atas ikan asin! Revolusi dekapoda!"
+
+Jatmiko berjalan kembali ke kursinya di tengah tatapan tak percaya dari peserta lain. Dia berhasil. Dia lolos dari tirani gestur ikan asin berkat sebuah klausul absurd tentang udang rebus.
+
+Dekrit BATEIA tidak dibatalkan hari itu. Sistem terus berjalan, memaksa ratusan orang lain untuk terus menyempurnakan "Kipas Sirip Pasrah" mereka. Tapi bagi Jatmiko, dunia kembali ke monotoninya yang nyaman. Kopinya tetap terlalu manis, busnya tetap penuh sesak, tapi setidaknya dia tidak perlu lagi khawatir tentang cara mengekspresikan nostalgia fermentasi dengan pinggulnya. Kadang-kadang, saat makan siang, dia sengaja memesan udang rebus, hanya untuk tersenyum kecil pada dirinya sendiri, mengenang absurditas yang baru saja dia lewati. Dan sesekali, dia bertanya-tanya, apakah bros Profesor Quibble itu benar-benar udang kering? Dunia mungkin tidak akan pernah tahu.
+
+---
+
+**Illustration:** "A dimly lit, chaotic community hall. A nervous, average-looking Indonesian man (Jatmiko Linglung) is mid-motion, failing spectacularly at a bizarre dance move meant to represent a dried fish ('Kipas Sirip Pasrah'), looking like he's about to trip. In front of him, a stern, rigid woman instructor (Dr. Larasati) watches with intense disapproval, wearing a strange, flat insect-like or maybe shrimpy brooch. Other participants in the background look equally confused and awkward trying the same move. The overall mood is surreal bureaucratic comedy."

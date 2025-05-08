@@ -1,0 +1,107 @@
+# Manifesto Kulit Keras Berbiji Banyak
+
+Dunia seni, seperti yang sering terjadi pada entitas yang terlalu serius memandang dirinya sendiri, sesekali membutuhkan guncangan. Bukan sekadar riak kecil di permukaan kolam apresiasi estetik, melainkan gelombang tsunami yang membawa serta serpihan kayu apung tak terduga, rumput laut filosofis, dan mungkin satu-dua kepiting pertapa yang sedang merenungkan makna keterasingan modern. Magnus Crotchet adalah tsunami itu, meskipun penampilannya lebih mirip badai debu lokal di sebuah toko barang antik yang pemiliknya sedang berlibur panjang.
+
+Magnus, seorang maestro avant-garde yang namanya bergema di lorong-lorong galeri paling pretensius hingga warung kopi tempat para mahasiswa seni berdebat tentang apakah cat akrilik memiliki jiwa, adalah sebuah anomali. Karya-karyanya, yang seringkali melibatkan benda-benda yang ditemukan di tempat sampah daur ulang mewah atau dipinjam secara permanen dari lokasi konstruksi terdekat, memicu perdebatan sengit. Kritikus memujinya sebagai "suara generasi yang bosan dengan suara generasi sebelumnya," sementara yang lain hanya menggaruk kepala, bertanya-tanya apakah instalasi terbarunya yang berjudul "Refleksi Kehampaan dalam Stoples Selai Kosong" benar-benar seni atau hanya alasan untuk tidak mencuci piring.
+
+Namun, sumber inspirasi terdalam Magnus, rahasia di balik ledakan kreativitasnya yang membingungkan, bukanlah pergulatan batin yang mendalam atau pengamatan tajam terhadap kondisi manusia. Bukan pula mimpi demam yang diinduksi oleh keju basi atau bisikan muse dari dimensi lain. Sumbernya, seperti yang akhirnya terungkap dalam sebuah wawancara eksklusif dengan majalah gaya hidup yang lebih tertarik pada merek sepatunya daripada filosofi seninya, adalah sesuatu yang jauh lebih… oranye. Dan bulat. Dan kadang bergelombang. Ya, Magnus Crotchet, sang visioner, sang perusak batas, ternyata mendapatkan ilham terbesarnya dari koleksi pribadi buah labu miliknya.
+
+## Studio Sang Alkemis Cucurbita
+
+Studio Magnus Crotchet bukanlah tempat bagi orang-orang yang alergi terhadap famili Cucurbitaceae. Terletak di lantai atas sebuah gudang bekas pabrik biskuit jahe yang kini lebih banyak menyimpan debu daripada kenangan manis, tempat itu lebih mirip kuil pagan yang didedikasikan untuk pemujaan labu daripada ruang kerja seorang seniman. Udara di dalamnya pengap dengan aroma tanah lembap, jerami kering, dan semacam wangi manis samar yang mungkin berasal dari labu yang mulai membusuk secara artistik di sudut ruangan.
+
+Ratusan labu, dalam segala bentuk, ukuran, dan warna yang bisa dibayangkan (dan beberapa yang tidak), memenuhi setiap permukaan datar. Ada labu raksasa yang tampak seperti bongkahan batu bulan berwarna jingga, labu-labu kecil berbintik yang menyerupai telur burung unta kosmik, labu panjang meliuk-liuk seperti ular kekenyangan, dan labu-labu gepeng yang seolah baru saja dilindas truk pengangkut metafora. Mereka ditata di rak-rak kayu reyot, digantung di langit-langit dengan jaring ikan tua, atau sekadar tergeletak anggun di atas tumpukan karung goni.
+
+Di tengah kekacauan terorganisir ini, Magnus Crotchet biasanya dapat ditemukan sedang bermeditasi. Bukan meditasi hening ala biksu Zen, melainkan semacam komunikasi intens dengan salah satu anggota koleksinya. Mungkin ia sedang menempelkan telinganya ke kulit labu jenis Butternut, seolah mencoba mendengar gosip terbaru dari dunia sayur-mayur. Atau mungkin ia sedang menatap tajam ke dalam lekukan labu Kabocha, mencari jawaban atas pertanyaan-pertanyaan besar kehidupan seperti "Mengapa sendok garpu selalu hilang?" atau "Apakah simetri itu hanyalah ilusi borjuis?"
+
+Asistennya, seorang pemuda kurus berambut gondrong bernama Pipit Sulinggih, adalah satu-satunya makhluk hidup lain yang diizinkan masuk secara teratur ke dalam sanktuari labu ini. Pipit, yang nama keluarganya terdengar seperti alat musik tiup yang sedang pilek, memiliki kesabaran seorang santo dan ekspresi wajah seseorang yang sudah terlalu sering melihat hal-hal aneh untuk bisa terkejut lagi. Tugas utamanya adalah menyiram labu (beberapa di antaranya masih memiliki akar, entah bagaimana), mengelap debu dari kulit mereka yang paling fotogenik, dan sesekali mengingatkan Magnus untuk makan sesuatu selain biji labu panggang.
+
+Pipit, dalam banyak hal, adalah narator tak resmi dari saga labu ini. Meskipun mengagumi kejeniusan (atau setidaknya keberanian) Magnus, ia tidak bisa mengabaikan absurditas situasi. Ia sering bertanya-tanya apakah Magnus benar-benar berkomunikasi dengan labu-labu itu, atau apakah ia hanya sangat, sangat kesepian. Namun, Pipit menyimpan keraguan ini untuk dirinya sendiri, sebagian karena ia dibayar cukup baik untuk tidak bertanya, sebagian lagi karena ia diam-diam mulai merasa bahwa labu Spaghetti Squash di dekat jendela memang memiliki tatapan yang penuh pengertian.
+
+Di antara ratusan spesimen labu, ada satu yang memegang tempat khusus di hati (dan mungkin di kanvas) Magnus: sebuah labu yang bentuknya menyerupai trombon yang patah dan sedikit penyok. Warnanya hijau pucat dengan bercak-bercak kuning seperti memar musikal. Magnus menyebutnya "Gourdium Trombonus Defectus," atau LBPTP untuk kepraktisan sehari-hari. LBPTP ini sering menjadi fokus meditasi Magnus yang paling intens. Ia akan duduk bersila di depannya selama berjam-jam, sesekali membuat suara dengungan rendah atau mengangguk-angguk setuju pada sesuatu yang tampaknya hanya bisa didengar olehnya dan labu berbentuk alat musik tiup yang rusak itu. Pipit memperhatikan LBPTP ini dengan campuran antara geli dan curiga; ada sesuatu pada lekukannya yang tampak terlalu… disengaja. Hampir seolah-olah ia menyimpan rahasia, atau setidaknya kunci loker yang hilang.
+
+## Kedatangan Sang Ratu Dengking dan Baron Pemburu Labu
+
+Ketenaran Magnus, seperti halnya jamur di musim hujan, tumbuh dengan cepat dan tak terduga. Pameran terbarunya, yang seluruhnya terdiri dari karya-karya yang terinspirasi oleh – atau bahkan terbuat dari – bagian-bagian koleksi labunya, menjadi buah bibir. Instalasi berjudul "Dialog Eksistensial Antara Kulit Labu dan Kesadaran Kolektif" (yang pada dasarnya adalah tumpukan kulit labu kering di sudut galeri) dipuji oleh beberapa kritikus sebagai "terobosan meta-tekstual," sementara yang lain hanya menyebutnya "kompos yang mahal."
+
+Namun, tidak semua orang terkesan. Aurora Dengking, kritikus seni paling ditakuti di seantero negeri, yang pena tajamnya bisa membuat seniman paling percaya diri pun mempertanyakan pilihan hidupnya, melihat Magnus Crotchet sebagai puncak dari segala kepura-puraan di dunia seni. Dengan rambut ungunya yang dipotong asimetris dan kacamata berbingkai tebal yang seolah dirancang untuk mendeteksi kebohongan artistik, Aurora bersumpah akan membongkar "mitos labu" Magnus.
+
+"Ini absurditas yang sudah kebablasan!" dengusnya dalam sebuah kolom opini pedas yang dicetak dengan tinta berwarna skeptis. "Seni seharusnya mengangkat jiwa, bukan hanya mengingatkan kita pada sup musim gugur! Crotchet ini entah penipu ulung atau orang yang benar-benar percaya bahwa sayuran bisa berfilsafat. Keduanya sama-sama menyedihkan."
+
+Di sisi lain spektrum obsesi, muncul Baron Augustus von Gourd-Hoarder III, seorang kolektor eksentrik dengan kekayaan yang hanya bisa disaingi oleh koleksi dasi kupu-kupunya yang sama-sama mencengangkan. Baron, yang leluhurnya konon adalah petani labu kerajaan yang diangkat menjadi bangsawan setelah menemukan labu emas (atau mungkin hanya labu yang sangat kuning), mendengar tentang koleksi Magnus dan langsung terobsesi. Baginya, labu bukan sekadar sumber inspirasi; mereka adalah artefak suci, peninggalan agung dari keagungan botanikal.
+
+"Magnus Crotchet," gumam Baron pada kepala pelayannya yang tampak bosan, sambil memoles labu hias peraknya, "Dia memiliki Gourdium Maksimum, jiwa dari semua labu. Aku harus memilikinya! Bayangkan, kepala pelayan, koleksi Crotchet digabungkan dengan milikku! Kita akan menguasai pasar labu hias global!" Kepala pelayan itu hanya mengangguk, bertanya-tanya apakah lowongan pekerjaan sebagai pencicip es krim masih terbuka.
+
+Maka, panggung pun tertata. Di satu sudut, Magnus dan Pipit, tenggelam dalam dunia labu mereka yang tenang namun aneh. Di sudut lain, Aurora Dengking, mengasah argumen kritisnya seperti pisau bedah. Dan di sudut ketiga, Baron von Gourd-Hoarder, merencanakan akuisisi botanikalnya dengan semangat seorang penakluk dunia. Udara di sekitar studio Magnus mulai terasa lebih tegang, seolah-olah labu-labu itu sendiri bisa merasakan drama yang akan datang. Atau mungkin hanya karena Pipit lupa membuka jendela lagi.
+
+## Intrik di Kebun Raya Absurditas
+
+Aurora Dengking tidak membuang waktu. Ia mengumumkan akan mengadakan debat publik dengan Magnus Crotchet, dengan tema "Labu: Muse atau Makanan Penutup?" Acara ini sontak menjadi tiket terpanas di kota, mengalahkan popularitas peluncuran ponsel pintar terbaru yang bisa memprediksi cuaca berdasarkan mood penggunanya.
+
+Magnus, yang biasanya menghindari sorotan publik seperti vampir menghindari toko bawang putih, secara mengejutkan menerima tantangan itu. "Ah, Nona Dengking," katanya pada Pipit sambil mengelus LBPTP dengan lembut, "Dia belum memahami bahasa kulit keras. Dia perlu pencerahan. LBPTP setuju." Pipit hanya bisa berharap pencerahan itu tidak melibatkan pelemparan labu busuk.
+
+Sementara itu, Baron von Gourd-Hoarder melancarkan strateginya sendiri. Ia mulai mengirimkan "hadiah-hadiah" anonim ke studio Magnus: pupuk organik langka dari lereng gunung berapi yang sudah punah, alat penyiram perak murni dengan ukiran monogram labu, bahkan seekor kumbang penyerbuk rekayasa genetika yang dijanjikan bisa membuat labu bernyanyi sopran (hasilnya masih mengecewakan). Tujuannya jelas: melunakkan Magnus sebelum mengajukan tawaran yang tak bisa ditolak untuk seluruh koleksinya.
+
+Pipit Sulinggih mendapati dirinya terjebak di tengah pusaran ini. Ia harus menangani telepon dari tim produksi debat, menangkis pertanyaan-pertanyaan licik dari asisten Baron yang menyamar sebagai pengantar pupuk, sambil terus memastikan labu-labu itu tetap dalam kondisi prima untuk inspirasi Magnus. Stres mulai mempengaruhi Pipit. Ia mulai bermimpi aneh tentang dikejar oleh labu raksasa yang meneriakkan teorema matematika, dan ia bersumpah pernah melihat LBPTP mengedipkan salah satu bintik kuningnya padanya.
+
+"Pipit," kata Magnus suatu sore, matanya berkaca-kaca setelah sesi meditasi panjang dengan labu jenis Acorn Squash. "Aku merasakan getaran aneh di udara. Ketidakselarasan dalam simfoni Cucurbita. Sesuatu akan terjadi."
+
+"Mungkin hanya truk sampah di luar, Tuan Magnus," jawab Pipit, mencoba terdengar menenangkan, meskipun ia sendiri merasakan firasat serupa. Ia melirik ke arah LBPTP yang tergeletak anggun di atas bantal beludru merahnya. Goresan aneh di dekat "corong" trombon patah itu tampak lebih jelas hari ini, hampir seperti… simbol? Pipit menggelengkan kepalanya. Terlalu banyak menghirup udara studio.
+
+Di tengah persiapan debat dan manuver Baron, sebuah peristiwa mengguncang fondasi dunia Magnus Crotchet hingga ke bijinya: LBPTP hilang.
+
+## Kehilangan Sang Muse Trombonik
+
+Kepanikan yang melanda studio saat hilangnya LBPTP lebih mirip adegan dari komedi slapstick daripada thriller menegangkan. Magnus berlari mondar-mandir seperti atom yang tereksitasi, menabrak tumpukan labu kecil dan sesekali berhenti untuk bertanya pada labu Hubbard biru raksasa apakah ia melihat sesuatu yang mencurigakan.
+
+"Dia tidak mungkin pergi begitu saja!" seru Magnus, rambutnya yang biasanya tertata acak-acakan kini tampak seperti sarang burung yang baru saja diterpa badai. "LBPTP adalah jangkar spiritualku! Tanpanya, bagaimana aku bisa menghadapi Nona Dengking? Bagaimana aku bisa menyelesaikan 'Simfoni Ketujuh dalam G Minor untuk Gesekan Kulit Labu Kering'?!"
+
+Pipit, meskipun juga khawatir (terutama karena LBPTP adalah satu-satunya labu yang tidak perlu disiram), mencoba menerapkan pendekatan yang lebih metodis. "Tuan Magnus, tenanglah. Mari kita runut kembali langkah kita. Kapan terakhir kali Anda melihatnya?"
+
+"Tadi pagi!" isak Magnus. "Aku sedang menjelaskan padanya tentang ironi postmodernisme dalam pola biji bunga matahari, dan dia tampak sangat… mengerti. Lalu aku pergi sebentar untuk merebus air teh herbal daun labu, dan ketika aku kembali…" Magnus menunjuk ke bantal beludru merah yang kini kosong melompong, tampak sangat tragis dalam kesendiriannya.
+
+Pikiran Pipit langsung tertuju pada dua tersangka utama: Aurora Dengking, yang mungkin melakukan sabotase pra-debat, atau Baron von Gourd-Hoarder, yang jelas-jelas menginginkan artefak labu paling berharga itu. Pipit bahkan sempat mencurigai dirinya sendiri sejenak – mungkinkah ia secara tidak sadar memindahkan LBPTP dalam tidurnya, terpengaruh oleh mimpi labu matematikawan? Ia segera menepis pikiran itu sebagai hal yang terlalu absurd, bahkan untuk standar studio ini.
+
+Pencarian pun dimulai. Mereka menggeledah setiap sudut studio, memeriksa di balik setiap labu raksasa, di dalam setiap karung goni kosong, bahkan di dalam teko teh herbal daun labu (siapa tahu LBPTP memutuskan untuk berendam air panas). Hasilnya nihil. LBPTP lenyap tanpa jejak, kecuali sedikit serbuk hijau pucat di lantai dekat bantalnya.
+
+Magnus semakin putus asa. Ia mulai berbicara dengan labu-labu lain, mencoba mendapatkan informasi. "Kalian pasti melihat sesuatu!" ia memohon pada sekelompok labu Pattypan yang tampak acuh tak acuh. "Siapa yang mengambil saudara kalian? Apakah dia tinggi? Pendek? Apakah dia membawa karung? Atau mungkin jaring kupu-kupu?" Labu-labu itu tetap diam membisu, menyimpan rahasia mereka di balik kulit keras mereka.
+
+Pipit memperhatikan serbuk hijau pucat di lantai. Ia berlutut, memeriksanya lebih dekat. Ini bukan serbuk biasa. Terlalu halus. Hampir seperti… pigmen? Pipit teringat pada goresan aneh di LBPTP, yang tampak seperti simbol. Mungkinkah LBPTP bukan sekadar labu biasa? Mungkinkah ia… sesuatu yang lain? Pikiran ini terasa begitu gila sehingga Pipit hampir tertawa. Tapi di studio Magnus Crotchet, batas antara gila dan jenius setipis kulit labu yang dikeringkan dengan sempurna.
+
+Sementara itu, berita hilangnya LBPTP menyebar seperti api di ladang kering di kalangan komunitas seni. Teori konspirasi bermunculan. Ada yang bilang LBPTP diculik oleh alien yang tertarik pada bentuknya yang aneh. Ada yang berspekulasi bahwa LBPTP sebenarnya adalah perangkat mata-mata yang ditanam oleh galeri saingan. Aurora Dengking mengeluarkan pernyataan singkat: "Hilangnya sebuah sayuran bukanlah berita seni. Ini adalah urusan departemen pertanian." Baron von Gourd-Hoarder, sebaliknya, tampak sangat tertarik, menawarkan hadiah besar bagi siapa saja yang bisa menemukan "artefak trombonik yang hilang" itu.
+
+Debat publik semakin dekat, dan Magnus tanpa muse tromboniknya tampak seperti konduktor tanpa tongkat – atau lebih tepatnya, seperti koki sup tanpa labu. Pipit tahu ia harus menemukan LBPTP, bukan hanya demi kewarasan Magnus, tetapi juga karena rasa penasarannya sendiri tentang labu misterius itu semakin membesar.
+
+## Pengungkapan di Bawah Sofa dan Simfoni yang Belum Selesai
+
+Hari debat tiba. Magnus tampak pucat dan lesu, lebih mirip hantu labu daripada seniman avant-garde. Ia mondar-mandir di belakang panggung, menggumamkan fragmen-fragmen filosofi labu yang tidak koheren. Pipit mencoba memberinya semangat, tetapi pikirannya terus kembali ke serbuk hijau misterius dan goresan simbolik di LBPTP.
+
+Tiba-tiba, Pipit teringat sesuatu. Kemarin, saat ia sedang menyapu di dekat sofa tua reyot di sudut studio – tempat yang biasanya dihindari karena diduga menjadi rumah bagi koloni tungau debu yang sangat artistik – ia merasa ada sesuatu yang menggelinding mengenai kakinya. Saat itu ia terlalu sibuk panik mencari LBPTP untuk memperhatikannya. Mungkinkah?
+
+Dengan firasat yang kuat, Pipit bergegas kembali ke studio. Ia mengabaikan debu dan potensi tungau, lalu berlutut dan mengintip ke bawah sofa. Di sana, terjepit di antara kaki sofa yang keropos dan tumpukan majalah seni usang, tergeletak LBPTP. Labu itu tampak sedikit berdebu tetapi utuh.
+
+"Ketemu!" seru Pipit pada dirinya sendiri. Ia meraih labu itu dengan hati-hati. Saat mengangkatnya, ia merasakan ada sesuatu yang bergerak di dalamnya. Bukan biji. Sesuatu yang lebih berat, lebih padat. Dan goresan simbolik itu… kini tampak lebih jelas. Itu bukan goresan alami. Itu ukiran.
+
+Pipit memeriksa ukiran itu lebih dekat. Bentuknya rumit, hampir seperti diagram sirkuit mini atau peta bintang yang sangat kecil. Dan di tengah ukiran itu, ada celah kecil, hampir tak terlihat. Dengan jari gemetar, Pipit mencoba menekan celah itu. Terdengar bunyi klik lembut, dan sebagian kecil dari kulit labu di dekat "corong" trombon terbuka seperti pintu rahasia.
+
+Di dalamnya bukanlah daging labu atau biji. Melainkan sebuah rongga kecil yang dilapisi semacam logam kusam. Dan di tengah rongga itu, tergeletak sebuah gulungan perkamen mini yang diikat dengan benang emas tipis.
+
+Jantung Pipit berdebar kencang. Ini bukan labu biasa. Ini… sesuatu yang lain. Entah apa. Ia dengan hati-hati mengambil gulungan perkamen itu dan membukanya. Isinya bukan resep acar labu atau peta harta karun bajak laut sayuran. Melainkan serangkaian not balok yang ditulis dengan tangan yang sangat rapi dan elegan. Di bagian atas tertulis: "Simfoni Ketujuh dalam G Minor untuk Gesekan Kulit Labu Kering – Fragmen Terakhir."
+
+Pipit tercengang. Jadi, Magnus tidak sedang berbicara dengan LBPTP. Magnus sedang membaca dari LBPTP! Labu itu bukanlah muse dalam arti spiritual, melainkan semacam… lembaran musik organik? Atau mungkin alat penyimpan data botanikal?
+
+Pipit melirik jam. Debat akan segera dimulai. Ia harus membawa LBPTP kembali ke Magnus. Tapi penemuan ini… ini mengubah segalanya. Magnus bukanlah seniman gila yang terobsesi labu. Dia adalah… yah, dia mungkin masih sedikit gila, tapi dia juga seorang jenius yang menemukan cara berkomunikasi dengan seni melalui medium yang paling tidak terduga. Dan Pipit, sang asisten yang sering merasa hanya sebagai pengelap debu labu, ternyata adalah orang yang memegang kunci untuk memahami karya terbesar Magnus. Narasi yang selama ini ia bangun di kepalanya – tentang seorang seniman eksentrik dan asistennya yang waras – runtuh seketika.
+
+Dengan LBPTP di tangannya dan gulungan perkamen di sakunya, Pipit berlari kembali ke tempat debat. Ia menyerahkan labu itu kepada Magnus tepat saat namanya dipanggil ke panggung. Mata Magnus berbinar melihat muse tromboniknya kembali. Ia tidak bertanya dari mana Pipit menemukannya; ia hanya memeluk labu itu erat-erat.
+
+Debat itu sendiri menjadi legenda. Magnus, dengan LBPTP di sisinya, berbicara bukan dengan argumen logis, melainkan dengan semangat yang baru ditemukan. Ia tidak mencoba meyakinkan Aurora Dengking tentang filosofi labu; ia hanya membiarkan kehadirannya dan keyakinannya yang absurd namun tulus memancar. Aurora, yang siap dengan serangan verbalnya, mendapati dirinya bingung. Ada sesuatu dalam cara Magnus memegang labu itu, cara ia berbicara tentang tekstur dan bentuk seolah-olah itu adalah bahasa universal, yang membuatnya… ragu.
+
+Pada akhirnya, tidak ada pemenang atau pecundang yang jelas dalam debat itu. Aurora Dengking pulang dengan kening berkerut, mempertanyakan dasar-dasar kritisisme seni yang selama ini ia anut. Baron von Gourd-Hoarder, yang duduk di barisan depan, tampak kecewa karena LBPTP telah ditemukan, tetapi juga terpesona oleh aura aneh di sekitar Magnus dan labunya.
+
+Kembali di studio, Magnus, dengan bantuan gulungan perkamen yang ditemukan Pipit (yang dengan bijak ia berikan tanpa banyak penjelasan, hanya mengatakan "ini terjatuh dari LBPTP"), akhirnya menyelesaikan "Simfoni Ketujuh dalam G Minor untuk Gesekan Kulit Labu Kering." Pertunjukan perdananya, yang dimainkan oleh orkestra yang menggunakan instrumen yang terbuat dari berbagai jenis labu kering, menjadi sensasi. Beberapa penonton menangis haru, yang lain tertawa terbahak-bahak, dan sisanya hanya duduk diam, benar-benar bingung tetapi anehnya merasa tercerahkan.
+
+Pipit Sulinggih tetap menjadi asisten Magnus. Ia tidak pernah sepenuhnya mengerti bagaimana LBPTP bisa menyimpan not musik, atau siapa yang mengukirnya di sana. Apakah itu Magnus sendiri dalam keadaan trance? Apakah itu peninggalan dari peradaban kuno pemuja labu? Ataukah itu hanya kebetulan kosmik yang sangat, sangat aneh? Ia memutuskan untuk tidak terlalu memikirkannya. Terkadang, dalam dunia seni dan labu, misteri adalah bagian terbaik dari mahakarya itu sendiri. Ia hanya terus menyiram labu, mengelap debu, dan sesekali, ia bersumpah, ia melihat LBPTP memberinya kedipan kecil yang penuh rahasia. Dunia tetap absurd, tetapi setidaknya kini ada musik latarnya.
+
+---
+
+**Illustration:** "An eccentric avant-garde artist, Magnus Crotchet, with wildly messy hair, is intensely 'communicating' with a strangely shaped pale green gourd resembling a broken trombone (LBPTP) in his cluttered studio filled floor-to-ceiling with hundreds of pumpkins and gourds of all shapes and sizes. His young, long-haired assistant, Pipit Sulinggih, peers nervously from behind a stack of giant orange pumpkins, holding a watering can, his expression a mixture of bewilderment and weary resignation. The lighting is dim and dusty, highlighting the bizarre textures of the gourds. One specific gourd near Pipit seems to have an unnervingly understanding gaze. The overall mood is surreal, cluttered, and comically serious."

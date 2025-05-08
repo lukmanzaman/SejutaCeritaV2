@@ -1,0 +1,85 @@
+# Sengketa Sepuluh Kaki Berlendir
+
+## Prolog Selokan dan Cephalopoda Misterius
+
+Perkenalkan, saya Jarwo. Bukan Jarwo Kuat, bukan pula Jarwo yang katanya punya boneka bisa bicara—meskipun kadang saya curiga kopi tubruk dagangan saya mulai berbisik strategi pemasaran di malam hari. Saya ini Jarwo, penjual Kopi Keliling "Kopling Kenangan", saksi mata tidak resmi segala keganjilan yang terjadi di perbatasan emas antara RT 07 "Mawar Melambai" dan RT 08 "Kenanga Menggoda" di kompleks Perumahan Harmoni Semu. Nama perumahannya saja sudah ironis, harmoninya lebih tipis dari ampas kopi paling encer.
+
+Konflik terbaru, dan jujur saja, yang paling lengket sekaligus amis dalam sejarah kedua RT ini, bukanlah soal rebutan lahan parkir motor bebek keluaran tahun '88, atau siapa yang berhak menyiram tanaman bugenvil di median jalan (yang notabene sudah layu sejak pemilu lurah periode lalu). Tidak. Kali ini, taruhannya jauh lebih tinggi, lebih licin, dan memiliki jumlah tentakel yang secara biologis membingungkan: cumi-cumi.
+
+Bukan sembarang cumi-cumi pasar yang bisa Anda tawar pakai senyum dan janji beli besok lagi. Oh, bukan. Ini cumi-cumi aristokrat. Cumi-cumi yang, entah bagaimana caranya, muncul secara berkala setiap Selasa Kliwon, tepat pukul tiga dini hari, di dalam got perbatasan yang airnya, mari kita akui, lebih mirip kuah rendang basi daripada sumber kehidupan. Jumlahnya tidak banyak, mungkin hanya selusin atau dua lusin setiap kemunculan. Tapi kualitasnya, menurut bisik-bisik tetangga yang kebetulan terjaga karena nonton siaran ulang Liga Dangdut Antar Galaksi, luar biasa. Dagingnya kenyal sempurna, tintanya pekat legam bagai malam tanpa bulan (atau tagihan listrik akhir bulan), dan konon, ada yang bersumpah melihatnya berpendar redup kehijauan saat bulan purnama—meskipun klaim terakhir ini biasanya datang dari Bapak Sudiro, penghuni RT 08 yang meyakini bumi itu datar dan berbentuk seperti martabak telur.
+
+Tentu saja, sebagai pengamat netral yang hanya berkepentingan menjual kopi dan sesekali mencuri dengar percakapan, saya punya teori sendiri. Mungkin ini semacam fenomena alam langka, seperti hujan ikan atau politisi menepati janji. Atau, bisa jadi ini ulah iseng alien tingkat magang yang sedang belajar teleportasi materi organik antar dimensi selokan. Tapi teori saya yang paling kuat, yang saya simpan rapat-rapat di balik kepulan asap rokok kretek saya, adalah bahwa cumi-cumi ini adalah reinkarnasi bendahara RT periode sebelumnya yang terkenal licin dan sulit ditagih iuran kasnya. Logis, bukan?
+
+## Dua Nahkoda, Satu Selokan
+
+Biang keladi utama dari sengketa berlendir ini, tentu saja, adalah kedua pemimpin agung wilayah masing-masing: Pak Urip Santoso dari RT 07 dan Bu Ratmi Wulandari dari RT 08. Dua kutub magnet yang jika didekatkan bukan menghasilkan gaya tarik menarik, melainkan medan distorsi realitas yang membuat jam dinding berputar mundur dan kucing tetangga mengeong dalam bahasa Sansekerta.
+
+Pak Urip Santoso adalah perwujudan formulir Excel yang berjalan. Mantan akuntan di sebuah perusahaan yang namanya terdengar seperti kombinasi acak suku kata dan angka, Pak Urip mendekati segala aspek kehidupan—termasuk kemunculan cumi-cumi misterius—dengan logika besi dan semangat pembukuan. Baginya, cumi-cumi ini adalah "Aset Tidak Terduga Komunal" yang harus didata, diklasifikasikan berdasarkan ukuran tentakel (dalam milimeter, tentu saja), berat bersih setelah dikurangi lendir residu, dan potensi kontribusi terhadap PDB (Pendapatan Domestik Bruto) RT 07. Beliau bahkan sudah merancang sistem kupon cumi-cumi berbasis poin loyalitas iuran keamanan, lengkap dengan grafis batang dan diagram lingkaran yang dicetak di kertas HVS bekas kalender tahun lalu. Saya pernah melihatnya, di suatu Selasa Kliwon dini hari, berdiri khidmat di tepi got dengan kalkulator sempoa antik kesayangannya—warisan dari kakek buyutnya yang konon pernah menghitung jumlah semut di satu kecamatan—mencatat setiap pergerakan cephalopoda itu dengan ketelitian seorang ahli bedah saraf yang sedang memisahkan kembar siam atom.
+
+Di seberang selokan, secara metaforis dan harfiah, berdirilah Bu Ratmi Wulandari. Jika Pak Urip adalah logika, Bu Ratmi adalah... yah, Bu Ratmi. Sosialita pensiunan yang gaya busananya selalu selangkah lebih maju dari tren ramalan cuaca, beliau mendekati masalah cumi-cumi ini dengan intuisi, gosip terbaru, dan keyakinan teguh bahwa segala sesuatu yang enak dan eksotis adalah hak alamiah RT 08. Argumennya berubah-ubah secepat mode warna jilbab. Kadang ia mengklaim cumi-cumi itu tertarik pada aura positif warga RT 08 yang gemar senam poco-poco. Di lain waktu, ia bersikeras bahwa posisi selokan relatif terhadap garis feng shui naga air hanya menguntungkan wilayah kekuasaannya. Puncaknya, ia pernah menyatakan bahwa leluhurnya adalah nelayan cumi legendaris dari Kerajaan Laut Selatan yang memberinya hak waris turun-temurun atas semua makhluk bertentakel di radius lima kilometer dari rumahnya. Klaim terakhir ini agak goyah mengingat rumahnya berada di tengah kota, ratusan kilometer dari pantai manapun.
+
+Bu Ratmi juga punya senjata andalannya. Bukan sempoa, tapi koleksi garpu makanan lautnya yang legendaris. Bukan garpu biasa dari stainless steel murahan. Oh, tidak. Ini garpu perak murni, beberapa bahkan bertatahkan batu akik imitasi, dengan ukiran yang rumit dan gagang berbentuk makhluk-makhluk laut mitologis—putri duyung bersirip lele, kuda laut berkepala badak, dan tentu saja, kraken mini yang tampak sedang sakit gigi. Beliau sering terlihat di tepi got, bukan untuk menghitung, tapi untuk "berkomunikasi secara batin" dengan para cumi, sambil sesekali mengacungkan garpu favoritnya—yang gagangnya berbentuk gurita melilit trisula—seolah sedang memberi restu atau ancaman halus. Menurut pengamatan saya (yang mungkin sedikit bias karena kopinya kurang laku hari itu), cumi-cumi itu tampak tidak terkesan.
+
+## Eskalasi Tinta dan Sindiran Terselubung
+
+Konflik dimulai secara halus. Awalnya hanya saling pandang sinis di tepi selokan saat "panen" Selasa Kliwon. Lalu meningkat menjadi klaim verbal yang makin kencang. Pak Urip memasang papan pengumuman kecil bertuliskan: "Zona Pendataan Aset Cephalopoda RT 07. Dilarang Mengambil Tanpa Formulir C-17/SKM (Surat Kuasa Mengambil)." Bu Ratmi membalas dengan spanduk kain ungu mencolok: "Wilayah Manifestasi Kuliner Bahari Eksklusif RT 08. Feng Shui Terjamin, Rasa Tak Tertandingi."
+
+Kemudian, perang dingin pun dimulai.
+
+RT 07, di bawah komando Pak Urip, melancarkan "Operasi Sapu Bersih Got". Tujuannya mulia: menjaga kebersihan lingkungan. Efek sampingnya: menyulitkan cumi-cumi untuk muncul karena dasar got jadi terlalu licin dan beraroma karbol lemon yang menyengat. Saya pribadi menduga cumi-cumi itu tidak suka aroma sitrus artifisial.
+
+RT 08 membalas dengan "Festival Seni Instalasi Selokan". Warga di bawah arahan Bu Ratmi menghiasi tepi got wilayah mereka dengan patung-patung abstrak dari botol plastik bekas, ban dalam sepeda, dan tutup panci penyok. Tujuannya, kata Bu Ratmi, adalah "memperindah lingkungan dan menarik energi positif cumi". Efeknya, menurut Pak Urip yang menggerutu sambil menghitung ulang data curah hujan tiga tahun terakhir, adalah "polusi visual akut" dan "potensi bahaya tersandung bagi petugas sensus cumi".
+
+Perang poster pun tak terhindarkan. RT 07 memasang poster berisi infografis rumit tentang kandungan gizi cumi-cumi (lengkap dengan persentase protein, omega-3, dan risiko asam urat jika dikonsumsi berlebihan tanpa kontrol akuntansi). RT 08 membalas dengan poster bergambar cumi-cumi tersenyum centil di atas piring saji mewah, dengan slogan: "Rasakan Kelezatan Hakiki, Hanya di RT 08!" lengkap dengan testimoni palsu dari chef selebriti yang namanya mirip gabungan nama penyanyi dangdut dan merek kecap.
+
+Puncaknya adalah Lomba Masak Cumi-Cumi Antar RT yang seharusnya menjadi ajang rekonsiliasi, namun malah berubah menjadi medan pertempuran kuliner. Pak Urip, mewakili RT 07, menyajikan "Cumi Asam Manis Terstruktur dengan Nasi Kalkulasi Presisi". Setiap potongan cumi diukur dengan jangka sorong, sausnya dibuat berdasarkan rasio matematis yang dirahasiakan, dan nasinya dicetak berbentuk prisma segitiga sama sisi. Bu Ratmi, dari RT 08, mempersembahkan "Cumi Bakar Intuisi Samudera dengan Sambal Matah Bisikan Leluhur". Proses memasaknya lebih mirip ritual daripada memasak, melibatkan taburan garam Himalaya yang dilempar dari jarak tertentu, bisikan mantra dalam bahasa yang tidak diketahui (mungkin campuran bahasa daerah dan katalog belanja online), dan penggunaan salah satu garpu antik miliknya untuk membolak-balik cumi di atas bara api.
+
+Acara berakhir ricuh ketika juri kehormatan—Pak Lurah Sepuh Abadi, yang lebih tertarik pada kue lapis gratis daripada sengketa cephalopoda—secara tidak sengaja menyatakan kedua hidangan "sama-sama... ada cuminya". Pernyataan ambigu ini memicu debat sengit tentang definisi "enak", validitas metode memasak berbasis data versus intuisi, dan apakah Pak Lurah sebenarnya sudah pikun atau hanya berusaha diplomatis secara canggung.
+
+## Misteri Garpu dan Bau Pabrik Tinta
+
+Di tengah semua kekacauan ini, saya, Jarwo si penjual kopi, mulai memperhatikan sesuatu yang aneh. Bukan, bukan soal cumi-cumi yang kini kadang muncul di hari Rabu Legi jika gerimis, atau Pak Sudiro yang mulai membangun replika UFO dari kardus bekas di halaman rumahnya. Ini soal Bu Ratmi dan garpu-garpu anehnya.
+
+Saya sering melihat beliau, di luar jadwal "panen" cumi, mondar-mandir di dekat got perbatasan pada jam-jam ganjil. Bukan untuk mencari cumi, tapi seolah mencari sesuatu yang lain. Beliau sering berjongkok, mengamati dinding got dengan saksama, lalu menggores-goreskan salah satu garpu antiknya—terutama yang bergagang gurita melilit trisula—ke permukaan beton yang lembab. Awalnya saya pikir beliau hanya iseng, atau mungkin sedang mengetes ketajaman garpu untuk duel kuliner berikutnya.
+
+Namun, suatu malam, saat saya sedang menghitung laba rugi harian (terinspirasi Pak Urip, tampaknya), saya melihatnya lagi. Kali ini lebih serius. Beliau tampak frustrasi, mencoba mencocokkan ujung garpu gurita itu ke sebuah celah kecil di dinding got yang biasanya tertutup lumut tebal. Celah itu tampak seperti lubang kunci yang sangat aneh. Saya mulai curiga. Teori alien magang saya mendadak terasa kurang meyakinkan dibandingkan teori konspirasi garpu pembuka portal selokan.
+
+Sementara itu, Pak Urip juga tidak tinggal diam. Obsesinya pada data membawanya pada penemuan lain. Setelah menganalisis sampel air got (yang entah bagaimana berhasil ia peroleh tanpa tergelincir atau muntah), ia menemukan adanya kandungan zat kimia aneh yang tidak seharusnya ada di ekosistem selokan perumahan. Zat itu, menurut catatannya yang rapi jali, memiliki komposisi mirip... tinta printer kualitas industri, tapi dengan aroma amis yang samar.
+
+"Ini janggal, Jarwo," katanya suatu pagi sambil menyeruput kopi saya dengan ekspresi berpikir keras. "Sangat janggal. Korelasi antara kemunculan cephalopoda dan anomali kimiawi ini tidak bisa diabaikan. Koefisien regresinya terlalu signifikan."
+
+Saya hanya mengangguk, pura-pura paham soal koefisien regresi, sambil diam-diam bertanya-tanya apakah tinta printer rasa cumi akan jadi tren minuman berikutnya.
+
+Kecurigaan saya dan data Pak Urip mulai mengerucut ke satu arah: sumber cumi-cumi ini mungkin tidak se-mistis yang dibayangkan. Mungkin lebih... industrial. Dan mungkin, garpu Bu Ratmi bukanlah sekadar alat makan atau jimat feng shui.
+
+## Klimaks di Lubang Kunci Selokan
+
+Selasa Kliwon berikutnya datang dengan atmosfer yang lebih tegang dari senar gitar yang ditarik terlalu kencang. Kedua RT sudah bersiaga di pos masing-masing sejak pukul dua dini hari. Pak Urip membawa tim "Sensus Cumi Kilat" lengkap dengan jaring halus, timbangan digital, dan formulir rangkap lima. Bu Ratmi membawa rombongan "Penyambut Tamu Bahari" dengan bunga tujuh rupa, dupa wangi (yang aromanya bentrok dengan bau got), dan tentu saja, koleksi garpu pusakanya.
+
+Namun, tepat pukul tiga, tidak ada cumi-cumi yang muncul. Selokan itu hening, hanya suara air keruh mengalir dan dengkuran Pak Satpam dari pos ujung jalan. Kekecewaan melanda kedua kubu. Pak Urip mulai memeriksa ulang perhitungan kalender Jawa-nya, curiga ada kesalahan konversi tanggal. Bu Ratmi tampak gelisah, bergumam tentang "energi negatif" dan "gangguan medan magnetik akibat terlalu banyak sinyal Wi-Fi".
+
+Saat itulah Bu Ratmi, didorong oleh keputusasaan atau mungkin firasat aneh, berjalan ke arah celah tersembunyi di dinding got yang sering ia amati. Dengan gerakan mantap, ia mengambil garpu bergagang gurita melilit trisula. Kali ini, ia tidak ragu. Ujung garpu yang berbentuk aneh itu—yang selama ini saya kira hanya hiasan—ternyata pas sekali dengan lubang kunci tersembunyi tersebut.
+
+Klik!
+
+Terdengar bunyi mekanisme tua berkarat. Sebagian dinding beton selokan itu bergeser pelan ke samping, memperlihatkan sebuah pipa logam besar yang bocor. Dan dari bocoran pipa itulah, bukan air limbah biasa, melainkan cairan hitam pekat berlendir mengalir keluar, bersama dengan... benda-benda kenyal bertentakel. Cumi-cumi itu.
+
+Semua terdiam. Pak Urip menjatuhkan sempoanya. Warga RT 07 dan 08 melongo. Saya hampir menumpahkan termos kopi saya.
+
+Ternyata, "cumi-cumi misterius" itu adalah limbah buangan dari sebuah pabrik tinta eksperimental ilegal yang beroperasi diam-diam di ruko kosong ujung kompleks. Mereka mengembangkan tinta bio-organik berbasis protein cephalopoda sintetis (entah apa tujuannya, mungkin untuk tato yang bisa berubah warna sesuai mood atau kontrak politik yang bisa mengingkari dirinya sendiri). Pipa pembuangan darurat mereka ternyata salah sambung dan bocor tepat di perbatasan RT 07 dan 08. Kemunculan berkala setiap Selasa Kliwon? Itu hanya jadwal pembuangan limbah produksi mingguan mereka. Pendaran kehijauan? Efek samping bahan kimia tambahan yang belum stabil.
+
+Dan garpu Bu Ratmi? Ternyata, almarhum suami Bu Ratmi, sebelum menjadi pengusaha properti yang (menurut gosip) agak meragukan, adalah salah satu teknisi awal di pabrik tinta tersebut. Garpu itu bukan pusaka leluhur nelayan, tapi kunci darurat yang dibuat khusus untuk membuka akses pipa pembuangan jika terjadi penyumbatan. Bu Ratmi mungkin tidak tahu persis apa fungsi garpu itu, tapi samar-samar ingat cerita suaminya tentang "akses rahasia dekat selokan" dan bentuk kunci yang aneh. Insting dan kenangan kaburlah yang menuntunnya.
+
+## Epilog: Harmoni (Semu) yang Baru
+
+Penemuan sumber "cumi-cumi" itu membawa antiklimaks yang luar biasa absurd. Tidak ada lagi perebutan hak eksklusif. Siapa juga yang mau berebut limbah pabrik tinta berbentuk cumi? Pak Urip langsung sibuk membuat laporan resmi setebal bantal ke Dinas Lingkungan Hidup, lengkap dengan analisis kimiawi dan proyeksi dampak jangka panjang terhadap populasi kecoa selokan. Bu Ratmi, setelah sedikit malu karena teori leluhur nelayannya terbantah, dengan cepat mengalihkan fokusnya. Ia mengklaim bahwa intuisinya sejak awal sudah merasakan "energi industrial yang tidak harmonis" dan kini ia akan memimpin gerakan penutupan pabrik ilegal demi "kesehatan holistik warga".
+
+Pabrik tinta itu akhirnya ditutup (lebih karena takut viral di media sosial daripada laporan Pak Urip, sejujurnya). Selokan perbatasan kembali menjadi selokan biasa yang membosankan. Tidak ada lagi cumi-cumi berpendar, tidak ada lagi aroma amis misterius, tidak ada lagi ritual panen dini hari.
+
+Anehnya, tanpa objek sengketa, permusuhan antara Pak Urip dan Bu Ratmi perlahan mencair. Mereka masih saling sindir sesekali di rapat kelurahan, tapi lebih karena kebiasaan daripada kebencian. Pak Urip bahkan pernah terlihat meminjam salah satu garpu antik Bu Ratmi (yang berbentuk ikan pari) untuk mengaduk kopi saya, sambil berdebat tentang metode penyeduhan optimal berdasarkan tekanan udara dan kelembaban relatif.
+
+Perumahan Harmoni Semu kembali ke rutinitasnya yang… yah, semu. Tapi setidaknya, kali ini tanpa ancaman perang saudara gara-gara limbah cephalopoda sintetis. Saya sendiri? Penjualan kopi saya agak menurun sejak tidak ada lagi keramaian dini hari di tepi got. Tapi setidaknya, saya punya cerita absurd ini untuk dibagikan. Dan siapa tahu, mungkin besok pagi ada fenomena aneh baru. Mungkin hujan roti buaya, atau kemunculan misterius mesin faks di tengah lapangan voli. Di Harmoni Semu, segala kemungkinan selalu terbuka. Termasuk kemungkinan kopi saya benar-benar mulai berbisik.
+
+---
+
+**Illustration:** "A dimly lit, grimy sewer ditch border between two suburban neighborhoods at 3 AM. On one side, a meticulous man in neat pajamas (Pak Urip) is intensely using an abacus to count slimy, faintly glowing synthetic squid waste emerging from a leaking pipe in the concrete wall. On the other side, a flamboyant elderly woman in a silk robe (Bu Ratmi) triumphantly holds aloft an ornate silver fork shaped like an octopus wrestling a trident, having just used it as a key to open a hidden panel revealing the leaking pipe. Bewildered neighbors in various states of sleepwear look on in stunned silence. Style: Absurdist cartoon, slightly surreal, humorous."
