@@ -1,0 +1,39 @@
+# Lembab Basah Jalan Doktorandus
+
+## Prolog Basah Kuyup
+
+Kalau saja ada mesin waktu, dan kalau saja mesin waktu itu tidak mengharuskan penggunanya mengisi formulir rangkap tujuh tentang tujuan perjalanan dan potensi paradoks temporal yang harus disetujui oleh Komite Etika Perjalanan Waktu Antar-Selasa-Pagi, saya, Dr. Alistair Puddlewick (gelar yang terasa lebih seperti diagnosis daripada pencapaian), akan kembali ke momen krusial itu. Momen ketika saya, seorang pemuda naif berambut acak-acakan dengan optimisme yang belum terkikis oleh asam birokrasi akademik, memutuskan topik disertasi S3 saya. Saat itu, di bawah tatapan mata Profesor Quentin Quibble yang berkilauan seperti genangan air di bawah lampu neon rusak, saya dengan mantap memilih: "Analisis Komparatif Dinamika Fluida Pigmen Suspensi dalam Medium Akuarel terhadap Pola Pikir Siput Kebun (Helix Aspersa) di Bawah Pengaruh Cahaya Bulan Purnama Parsial."
+
+Ya, cat air. Bukan fisika partikel, bukan ekonomi makro, bukan bahkan studi tentang sejarah penjepit kertas. Cat air. Dan bukan sekadar sejarah atau tekniknya. Oh, tidak. Itu terlalu mainstream. Saya harus menyelam lebih dalam, ke palung kebasahan yang paling tak terduga. Dan kini, bertahun-tahun kemudian, duduk di kantor yang secara permanen berbau seperti kanvas lembab dan penyesalan, saya menyadari betapa dalamnya saya telah tenggelam.
+
+## Kelembaban yang Meresap
+
+Profesor Quibble, pembimbing saya yang terhormat, adalah seorang pria yang berbicara dalam metafora cair. "Alistair," katanya suatu hari, sambil menatap genangan teh tumpah di mejanya seolah itu adalah nebula yang baru ditemukan, "kau harus merasakan aliran pigmennya. Biarkan dirimu larut dalam mediumnya. Kebenaran itu seperti cat air, Alistair, transparan namun meninggalkan jejak permanen." Nasihat yang indah, tentu saja, jika Anda seorang penyair atau penjual teh herbal. Tapi sebagai panduan penelitian ilmiah tentang siput dan cat air, itu sama bergunanya dengan payung di tengah badai meteor.
+
+Masalah utama dengan disertasi saya bukanlah topiknya yang obskur. Dunia akademis penuh dengan topik obskur. Saya pernah bertemu seorang doktorandus yang meneliti dampak psikologis suara gesekan styrofoam pada hamster Suriah. Tidak, masalah saya adalah bahwa penelitian cat air saya, entah bagaimana, mulai bekerja.
+
+Eksperimen saya melibatkan melukis pola-pola geometris yang rumit menggunakan cat air yang telah saya formulasikan secara khusus (campuran rahasia gum arabic, air mata penyesalan, dan sejumput bubuk dari meteorit yang jatuh di Siberia pada tahun 1908 – jangan tanya bagaimana saya mendapatkannya) pada substrat yang dirancang untuk beresonansi dengan frekuensi tertentu. Kemudian, saya akan menempatkan siput kebun di dekat lukisan tersebut di bawah kondisi cahaya bulan yang dikontrol ketat. Tujuannya adalah untuk melihat apakah pola pikir mereka (yang saya ukur menggunakan EEG siput buatan sendiri yang melibatkan banyak selotip dan harapan) berubah.
+
+Awalnya, tidak ada yang terjadi. Siput-siput itu hanya melakukan apa yang biasa dilakukan siput: bergerak sangat lambat, meninggalkan jejak lendir, dan tampak merenungkan makna keberadaan dengan kecepatan glasial. Tapi kemudian, pada malam purnama parsial ketiga bulan Agustus, sesuatu yang aneh terjadi. Salah satu siput, yang saya beri nama Eksperimen Subjek S-7 (atau "Gary" saat tidak ada orang lain di lab), mulai bergerak dalam pola spiral yang persis meniru lukisan cat air Ultramarine Blue Deep yang ada di dekatnya.
+
+## Lendir yang Semakin Rumit
+
+Ini baru permulaan. Tak lama kemudian, siput-siput saya tidak hanya meniru pola lukisan, tetapi juga mulai menunjukkan preferensi warna. Gary, misalnya, menjadi sangat agresif jika didekatkan dengan lukisan berwarna Cadmium Yellow. Sementara Subjek S-12 ("Sheila") hanya akan makan selada jika diletakkan di atas permukaan yang dicat dengan Burnt Sienna.
+
+Profesor Quibble sangat gembira. "Luar biasa, Alistair! Kau telah menjembatani kesenjangan antara estetika akuarel dan neurobiologi gastropoda! Ini akan merevolusi... sesuatu!" Beliau tidak pernah spesifik tentang apa yang akan direvolusi, tapi antusiasmenya menular.
+
+Namun, seiring berjalannya waktu, konsekuensinya menjadi semakin aneh. Saya mulai menyadari bahwa efek cat air tidak terbatas pada siput. Suatu pagi, saya menemukan petugas kebersihan universitas, Pak Mamat, sedang menata sapu dan alat pelnya dalam formasi spiral yang rumit di koridor, persis seperti pola Viridian Green yang sedang saya uji malam sebelumnya. Ketika saya bertanya apa yang sedang dilakukannya, dia hanya bergumam, "Harmoni... aliran... perlu lebih banyak sap green di sudut sana."
+
+Lalu ada insiden dengan Dr. Penelope Parchment, rival abadi saya dari departemen Sejarah Pemikiran Kapur Tulis. Dia menuduh saya "secara halus mencemari medan auriknya dengan residu Indigo" setelah dia tanpa sadar menulis seluruh makalahnya tentang Kant hanya menggunakan kalimat-kalimat yang berima.
+
+Penyesalan saya bukanlah karena topiknya tidak berguna. Justru sebaliknya. Penelitian cat air saya ternyata memiliki aplikasi dunia nyata yang mengerikan. Saya menemukan bahwa pigmen Payne's Grey, jika diaplikasikan dengan teknik wet-on-wet tertentu dan dinyanyikan lagu nina bobo Welsh, dapat membuat siapa saja dalam radius lima meter tiba-tiba merasa sangat ingin mengorganisir koleksi perangko mereka berdasarkan warna, bahkan jika mereka tidak punya koleksi perangko. Saya hampir menyebabkan kekacauan massal di konferensi Filsafat Timur tahunan hanya dengan membawa sampel lukisan saya yang belum kering.
+
+## Epilog Berwarna Sepia
+
+Jadi, inilah saya sekarang. Dr. Alistair Puddlewick, pakar terkemuka dunia dalam bidang interaksi cat air-siput-psikologi manusia yang tidak diinginkan. Universitas memberi saya kantor permanen di sudut paling lembab gedung Sains Terapan, mungkin berharap kelembaban itu akan menetralisir efek penelitian saya. Saya menerima dana penelitian yang cukup besar dari sebuah perusahaan yang sangat rahasia (mereka hanya berkomunikasi melalui pesan yang ditulis dengan tinta tak terlihat di belakang kartu pos bergambar kucing lucu) yang tampaknya tertarik pada potensi "aplikasi pengendalian kerumunan" dari pigmen Alizarin Crimson.
+
+Penyesalan saya? Bukan karena memilih cat air. Bukan karena penelitian ini aneh atau tidak berguna. Penyesalan saya adalah karena saya berhasil. Saya berhasil membuka kotak Pandora yang basah dan berwarna-warni, dan sekarang saya harus hidup dengan konsekuensi lengketnya. Kadang-kadang, di malam hari, ketika cahaya bulan menyinari tumpukan disertasi saya yang belum dijilid, saya bersumpah bisa mendengar bisikan samar dari dinding – suara yang terdengar seperti kuas basah di atas kertas, membisikkan saran tentang komposisi warna yang lebih baik untuk penyesalan saya. Dan terkadang, saya melihat Gary si siput (yang sekarang menjadi asisten lab tidak resmi saya) menatap saya dengan tatapan yang mengatakan, "Sudah kubilang, Ultramarine adalah jawabannya." Mungkin dia benar. Mungkin juga saya hanya perlu minum kopi lebih sedikit dan berhenti menghirup uap terpentin secara tidak sengaja. Sulit untuk memastikannya di dunia yang semakin hari semakin terasa seperti lukisan cat air yang dibiarkan kehujanan.
+
+---
+
+**Illustration:** "A slightly frazzled academic, Dr. Alistair Puddlewick, sits glumly in a damp, cluttered office. On his desk, a meticulously painted watercolor spiral pattern made with Ultramarine Blue. Next to it, a garden snail wearing a tiny, homemade EEG headset made of foil and wires is slowly tracing the exact same spiral pattern with its slime trail. In the background, visible through the window, the university janitor is arranging mops and brooms into a complex geometric shape on the lawn under a partially full moon. The overall mood is humorously absurd and slightly damp."

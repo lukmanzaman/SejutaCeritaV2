@@ -1,0 +1,39 @@
+# Laktosa Logika dan Lubang Kelinci Akademis
+
+### Sebuah Pengakuan Pagi Hari yang Lengket
+
+Penyesalan, seperti selai kacang yang menempel di langit-langit mulut setelah sarapan terburu-buru, adalah sensasi yang menetap dan agak memalukan. Bagi Dr. Alistair Finchley, Ph.D. (yang gelarnya terasa lebih seperti diagnosis daripada pencapaian), penyesalan itu berbentuk, secara spesifik dan mengerikan, botol susu bayi. Bukan botol susu bayi secara umum, tentu saja. Itu akan terlalu normal. Penyesalannya tertuju pada keputusan monumental yang diambilnya lima tahun lalu di bawah pengaruh tiga cangkir kopi instan dan keyakinan naif bahwa dunia akademis sangat membutuhkan analisis mendalam tentang "Implikasi Psiko-Ergonomis Desain Dot Silikon terhadap Pembentukan Karakter Dini: Sebuah Studi Longitudinal di Lingkungan Simulasi". Ya, disertasi S3-nya adalah tentang botol susu bayi.
+
+Setiap pagi, Alistair terbangun dengan perasaan samar bahwa ada sesuatu yang fundamental salah dengan alam semesta, atau setidaknya, dengan jalur kariernya. Perasaan ini biasanya mengkristal menjadi kepastian saat matanya menangkap tumpukan jurnal Laktasi Terapan Bulanan di meja samping tempat tidurnya, atau ketika ia tanpa sengaja menendang salah satu dari tujuh prototipe botol susu berbentuk dodekahedron yang berserakan di lantai apartemennya yang sempit. Prototipe ini, menurut catatan penelitiannya yang kini semakin tidak koheren, dirancang untuk "mengoptimalkan aliran susu sambil meminimalkan kecemasan eksistensial pra-verbal". Hasilnya sejauh ini kurang meyakinkan; subjek uji (boneka bayi yang dilengkapi sensor rengekan) cenderung terguling atau mengeluarkan suara dengungan rendah yang mengganggu.
+
+### Profesor Quibble dan Teori Kucing Schrödinger
+
+Sumber malapetaka akademis ini, setidaknya menurut narasi internal Alistair yang semakin tidak bisa diandalkan, adalah Profesor Quentin Quibble. Pembimbing disertasinya ini adalah seorang pria yang rambutnya tampak menentang gravitasi sebagai bentuk protes pribadi dan yang antusiasmenya terhadap topik penelitian mahasiswanya berfluktuasi liar, seperti pasar saham yang dikelola oleh tupai hiperaktif.
+
+"Alistair, anakku," kata Profesor Quibble suatu sore, sambil mengamati diagram aliran susu yang rumit yang telah susah payah digambar Alistair, "Kau harus memikirkan ini dari sudut pandang kuantum. Bayi itu, saat berinteraksi dengan botol, berada dalam superposisi keadaan kenyang dan tidak kenyang. Baru setelah observasi—biasanya dalam bentuk sendawa atau gumoh—keadaan itu runtuh menjadi kepastian."
+
+Alistair hanya bisa mengangguk pelan, mencoba mengabaikan fakta bahwa Profesor Quibble sedang mengaduk tehnya dengan ujung jangka sorong. Saat itulah Alistair pertama kali curiga bahwa mungkin, hanya mungkin, ia telah memasuki lubang kelinci akademis yang dilapisi silikon food-grade. Apakah Quibble benar-benar percaya pada fisika kuantum laktasi, atau dia hanya mencoba membuat Alistair cukup bingung untuk berhenti bertanya tentang dana penelitian yang tampaknya menguap lebih cepat daripada susu formula di bawah terik matahari? Ini adalah salah satu misteri yang membuat Alistair terjaga di malam hari, selain suara dengungan rendah dari boneka dodekahedron.
+
+### Umpan Merah Jambu Bernama Beatrice
+
+Penelitian Alistair bukannya tanpa drama. Ada insiden "Kehilangan Data Besar 2022", di mana hard drive eksternal yang berisi tiga tahun data simulasi aliran susu lenyap dari lab. Kecurigaan awal tertuju pada Dr. Penelope Pringle dari Departemen Studi Tekstil Anak, yang diketahui iri dengan akses Alistair ke printer 3D terbaru (ia bersikeras bahwa penelitiannya tentang "Dampak Psikologis Pola Bebek pada Kaus Kaki Rajut" memerlukan model tiga dimensi berskala penuh). Ini tampak seperti plot akademis klasik: persaingan, sabotase, mungkin sedikit pertumpahan teh chamomile di ruang dosen.
+
+Namun, kebenaran, seperti sering kali terjadi di Universitas St. Æthelred yang Agak Terlupakan, jauh lebih aneh. Hard drive itu kemudian ditemukan di sarang Beatrice Bumble, pustakawan arsip universitas. Beatrice, seorang wanita yang berkomunikasi terutama melalui desisan dan tatapan penuh makna di atas kacamata bacanya, rupanya mengira benda berkilauan itu adalah "spesimen menarik dari teknologi penyimpanan data abad ke-21" yang layak diawetkan bersama manuskrip abad pertengahan dan koleksi sendok teh bergambar uskup agung yang terlupakan. Alistair mendapatkan datanya kembali, meskipun sedikit tergores dan berbau samar kapur barus, tapi insiden itu mengalihkan perhatiannya untuk sementara waktu dari absurditas inti penelitiannya. Sebuah umpan palsu (red herring) yang efektif, jika sedikit berdebu.
+
+### Senjata Rahasia di Ruang Menyusui
+
+Titik balik sebenarnya, momen di mana penyesalan Alistair bermetamorfosis dari rengekan akademis menjadi kepanikan skala penuh, datang dari sebuah catatan kaki. Bukan catatan kaki biasa dalam jurnal ilmiah modern yang penuh jargon, tetapi sebuah catatan tulisan tangan yang tersembunyi di margin buku resep Victoria berjudul "Ramuan & Pengganti ASI untuk Bayi yang Rewel". Catatan itu, ditulis dengan tinta yang memudar, menyebutkan "Perangkat Pemberi Nutrisi Mekanis Otomatis Tuan Abernathy", yang dirancang tidak hanya untuk memberi makan bayi tetapi juga untuk "menenangkan semangat mereka yang paling bergolak dengan getaran sonik frekuensi rendah".
+
+Awalnya, Alistair menganggapnya sebagai keingintahuan sejarah yang aneh. Mungkin Tuan Abernathy adalah seorang penemu eksentrik yang mencoba menggabungkan waktu makan dengan terapi suara avant-garde. Namun, sebuah detail kecil—diagram kasar yang menyertai catatan itu—terus menghantuinya. Bentuk perangkat itu... sangat mirip dengan prototipe botol susu ergonomis paling populer di pasaran saat ini. Sangat, sangat mirip.
+
+Dengan bantuan Beatrice yang enggan (yang harus dibujuk dengan janji akses eksklusif ke katalog mikrofilm produsen dot bayi tahun 1950-an), Alistair menggali lebih dalam. Ternyata, "Perangkat Pemberi Nutrisi Mekanis Otomatis Tuan Abernathy" bukanlah sekadar botol susu canggih. Itu adalah prototipe senjata sonik yang gagal, dirancang untuk menenangkan kerusuhan massa, yang secara tidak sengaja ditemukan memiliki efek samping menenangkan bayi. Desainnya kemudian dicuri, disederhanakan, dan dipasarkan sebagai inovasi pengasuhan anak.
+
+Seluruh industri botol susu modern, fondasi penelitian Alistair selama lima tahun, ternyata dibangun di atas teknologi pengendalian pikiran era Victoria yang gagal. Disertasinya, yang bertujuan untuk mengoptimalkan desain ini, pada dasarnya adalah upaya untuk menyempurnakan senjata sonik mini yang secara tidak sengaja kita berikan kepada bayi kita.
+
+Penyesalan Alistair kini terasa jauh lebih berat daripada sekadar selai kacang akademis. Ia sekarang tahu terlalu banyak. Setiap kali ia melihat bayi dengan botol susu, ia tidak lagi melihat kepolosan; ia melihat potensi subjek uji coba senjata sonik mini. Profesor Quibble, dengan teori kuantumnya, tampak waras jika dibandingkan dengan kenyataan ini. Mungkin itulah sebabnya rambut sang profesor menentang gravitasi—ia tahu rahasia kelam di balik dot silikon.
+
+Alistair menatap prototipe dodekahedronnya. Suara dengungan rendah itu tiba-tiba terdengar jauh lebih menyeramkan. Mungkin sudah waktunya beralih karier. Mungkin menjadi penguji rasa biskuit anjing. Setidaknya, di sana, penyesalan hanya akan terasa seperti bulu anjing di lidah.
+
+---
+
+**Illustration:** "Alistair Finchley, a man with perpetually bewildered eyes and hair defying gravity like his professor's, wearing a slightly-too-small lab coat, nervously holding a dodecahedron-shaped baby bottle that emits a faint, ominous hum. In the background, Professor Quibble enthusiastically explains a complex diagram labeled 'Quantum Lactation Dynamics' using a caliper as a pointer, while librarian Beatrice Bumble peeks suspiciously from behind a towering stack of dusty tomes, clutching a hard drive."

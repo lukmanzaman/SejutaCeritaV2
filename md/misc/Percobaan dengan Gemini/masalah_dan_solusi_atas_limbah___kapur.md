@@ -1,0 +1,40 @@
+# Keputihan Massal di Pucangsari
+
+## Epidemi Bersin yang Tak Terduga
+
+Semua bermula pada suatu Selasa pagi yang cerah, jenis pagi di mana burung-burung berkicau melodi yang terdengar mencurigakan mirip lagu pembuka sinetron murahan, dan matahari bersinar dengan intensitas yang biasanya hanya ditemukan pada bohlam interogasi di kantor polisi. Namun, ketenangan pagi itu di Kota Pucangsari tercabik-cabik oleh fenomena baru yang aneh: keputihan massal. Bukan jenis keputihan yang memerlukan kunjungan ke dokter spesialis, melainkan jenis yang melapisi setiap atap, jalan, taman, dan bahkan topi Pak Lurah yang baru dicuci, dengan lapisan debu kapur halus berwarna putih pucat.
+
+Sumbernya adalah Pabrik Semen Megah Jaya Sentosa (PSMJS), sebuah entitas korporat yang namanya terdengar lebih seperti slogan motivasi daripada pabrik, yang baru saja mendirikan cerobong asap raksasanya di pinggir kota. Mereka berjanji membawa kemakmuran, lapangan kerja, dan semen berkualitas ekspor. Mereka lupa menyebutkan efek samping minor berupa hujan kapur abadi.
+
+Dalam beberapa hari, Pucangsari berubah menjadi versi miniatur Antartika tropis. Warga mulai berjalan dengan kacamata hitam bahkan di dalam rumah, bukan karena gaya, tetapi karena pantulan cahaya dari debu kapur membuat silau yang menyiksa. Lebih parah lagi, epidemi bersin melanda kota. Setiap sudut jalan dihiasi suara "Hatchiii!" yang menggema, menciptakan simfoni alergi yang mengerikan. Burung-burung merpati, makhluk yang biasanya memiliki akurasi navigasi setara GPS militer, kini sering menabrak jendela karena mengira itu adalah awan kumulus yang nyaman.
+
+## Departemen Kebingungan dan Solusi Setengah Matang
+
+Di tengah kepanikan kapur ini, hadirlah Barnaby Prawiro. Barnaby bukanlah pahlawan. Dia adalah pegawai golongan IIIA di Dinas Kebersihan, Pertamanan, dan Masalah-Masalah Ganjil Lainnya (DKPMGL). Tugas utamanya biasanya berkisar antara memastikan tempat sampah tidak melarikan diri dan memangkas bugenvil yang terlalu ambisius. Namun, atasannya, Pak Broto, sedang mengambil cuti sakit mendadak setelah insiden malang yang melibatkan acar mentimun eksperimental dan sistem pencernaannya. Dalam memo singkat yang ditulis tergesa-gesa di balik struk belanja warung, Pak Broto mendelegasikan "Masalah Debu Putih Aneh Itu" kepada Barnaby.
+
+Barnaby, yang ambisi tertingginya hari itu adalah menyelesaikan teka-teki silang di koran sore, mendadak merasa beban dunia (atau setidaknya beban kapur Pucangsari) ada di pundaknya. Rapat darurat diadakan di balai kota. Hadir di sana Walikota Purnomo, yang lebih sibuk memastikan debu kapur tidak merusak semir sepatunya; Profesor Erasmus Gultom, seorang akademisi yang didatangkan khusus dari universitas terdekat dengan gelar "Doktor Filsafat Manajemen Partikulat Atmosferik" (gelar yang mungkin diciptakannya sendiri); dan beberapa kepala dinas lain yang tampak sama bingungnya dengan Barnaby.
+
+Profesor Gultom, dengan kacamata tebal dan antusiasme yang berlebihan, mempresentasikan solusinya: "Mesin Vortex Penghisap Debu Skala Masif Bertenaga Geotermal Lokal!" Presentasinya penuh dengan diagram rumit, panah warna-warni, dan istilah yang bahkan kamus teknis pun akan kesulitan mendefinisikannya. Intinya, dia mengusulkan membangun penyedot debu raksasa di tengah alun-alun. Mengenai "geotermal lokal," Profesor Gultom dengan cerdik menyarankan memanfaatkan "sumber panas bawah tanah laten" yang, setelah diselidiki lebih lanjut oleh Barnaby, ternyata adalah pipa gas milik Perusahaan Gas Negara yang bocor sedikit.
+
+Mesin itu dibangun dalam waktu seminggu, menggunakan dana darurat bencana kapur. Bentuknya mirip persilangan antara lokomotif uap zaman Victoria dan gurita logam yang sedang sakit kepala. Pada hari peluncuran, dengan pidato berapi-api dari Walikota dan liputan antusias dari stasiun TV lokal (satu-satunya di kota itu), mesin dinyalakan. Hasilnya spektakuler, tapi bukan dalam artian yang diharapkan. Alih-alih menghisap kapur, mesin itu malah batuk-batuk, mengeluarkan kepulan asap hitam, lalu dengan raungan dahsyat, menyemburkan kembali semua kapur yang berhasil dihisapnya dalam radius lima kilometer, menciptakan badai kapur mini yang membutakan semua orang, termasuk kameramen TV lokal. Profesor Gultom menghilang secara misterius tak lama setelah itu, kemungkinan besar untuk mencari "sumber panas laten" di kota lain.
+
+## Ilham dari Botol Cuka
+
+Barnaby kembali ke mejanya, dikelilingi tumpukan laporan keluhan warga dan sampel debu kapur dalam kantong plastik. Dia menatap sedih bekal makan siangnya: salad sayur dengan saus cuka apel, bagian dari program dietnya yang selalu gagal. Sambil merenungi nasib Pucangsari dan lingkar pinggangnya, dia secara tidak sengaja menyenggol botol cuka apelnya. Cairan berwarna cokelat keemasan itu tumpah mengenai salah satu sampel kapur di mejanya.
+
+Seketika, keajaiban (atau lebih tepatnya, reaksi kimia dasar) terjadi. Kapur itu mulai mendesis, berbuih, dan larut seperti gula dalam teh panas. Barnaby ternganga. Sebuah memori samar dari pelajaran kimia SMP yang dipikirnya tidak berguna muncul kembali: Kalsium Karbonat (CaCO3, alias kapur) bereaksi dengan Asam Asetat (CH3COOH, alias cuka) menghasilkan Kalsium Asetat (larut dalam air), air (H2O), dan Karbon Dioksida (CO2, alias gelembung).
+
+Sebuah ide gila, absurd, namun secara ilmiah (agak) masuk akal, terbentuk di kepala Barnaby. Bagaimana jika... bagaimana jika mereka menyiram seluruh kota dengan cuka?
+
+Dia mengajukan proposalnya pada rapat darurat berikutnya. Awalnya, ide itu disambut dengan tatapan kosong dan beberapa tawa tertahan. Tapi, mengingat kegagalan spektakuler Mesin Vortex Profesor Gultom dan tekanan publik yang semakin meningkat (terutama dari asosiasi penderita alergi Pucangsari), Walikota Purnomo, dalam keputusasaan, menyetujuinya. "Lakukan saja!" katanya, "Lebih buruk dari badai kapur buatan sendiri, kan?"
+
+Operasi "Pembasahan Asam Skala Kota" pun diluncurkan. Mobil pemadam kebakaran, truk tangki air, bahkan gerobak penjual es dawet dikerahkan untuk menyemprotkan ribuan liter cuka ke seluruh penjuru kota. Pabrik acar lokal mengalami lonjakan permintaan yang belum pernah terjadi sebelumnya, pemiliknya mengira Pucangsari tiba-tiba terobsesi dengan acar massal.
+
+## Aroma Kemenangan (yang Asem)
+
+Hasilnya instan. Debu kapur yang melapisi kota mendesis dan menghilang, meninggalkan jalanan yang basah dan berkilauan (dan sedikit lengket). Udara menjadi lebih bersih, meskipun kini digantikan oleh aroma cuka yang sangat kuat, seolah-olah seluruh kota baru saja direndam dalam kuah pempek raksasa. Epidemi bersin berhenti, digantikan oleh keluhan baru tentang bau asam yang menusuk hidung dan ledakan populasi lalat buah yang tertarik pada aroma fermentasi.
+
+Barnaby Prawiro dipuji sebagai pahlawan lokal. Dia mendapat promosi (menjadi Kepala Sub-Bagian Penanggulangan Bau Asam dan Hama Lalat Buah) dan plakat penghargaan kecil (yang segera tertutup lalat buah). Pucangsari tidak lagi putih, tetapi kini dikenal di seluruh negeri sebagai "Kota Seribu Acar", sebuah julukan yang diterima warganya dengan campuran antara bangga dan mual. Pabrik semen? Mereka akhirnya memasang filter cerobong yang layak setelah didemo oleh asosiasi pedagang acar yang merasa citra produk mereka tercemar. Dan Barnaby? Dia sekarang sedang merancang solusi baru untuk masalah lalat buah, melibatkan semprotan ekstrak daun mint dan pasukan capung terlatih. Siklus solusi-menciptakan-masalah-baru di Pucangsari terus berlanjut, seperti biasa.
+
+---
+**Illustration:** "A slightly bewildered civil servant in a slightly-too-small uniform, accidentally spilling a bottle of apple cider vinegar onto a pile of white chalk dust on his desk, causing it to fizz dramatically. In the background, outside the office window, a ridiculously oversized, steampunk-style vacuum cleaner machine is coughing out clouds of white dust over a comically distressed small town landscape. The overall mood is bureaucratic absurdity meets low-budget science experiment gone right (or maybe wrong)."

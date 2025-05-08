@@ -1,0 +1,133 @@
+# Hikayat Spektroskopi Sengsara dan Alergi Warna Fuschia
+
+Dr. Alistair Quibble, pemegang gelar Doktor Filsafat yang diperoleh dengan susah payah (lebih banyak susah daripada payah, sejujurnya) dari Universitas Studi Keruh Berkepanjangan dan Matahari Sesekali Grimbleton, sedang merenungi pilihan hidupnya. Bukan pilihan-pilihan besar seperti "haruskah aku menikahi Mildred?" (dia tidak pernah punya Mildred) atau "apakah tujuan hidup ini sebenarnya?", melainkan pilihan yang jauh lebih spesifik dan, dalam retrospeksi, jauh lebih katastropik: memilih topik disertasinya. Topik itu, yang tertulis dengan tinta permanen pada sertifikat berbingkai mahal yang kini tergantung miring di dinding kantornya yang sempit, adalah: "Analisis Komprehensif Variansi Spektral Minor dalam Radiasi Matahari Langsung: Sebuah Studi Pendahuluan tentang Luminositas Wavelength Sigma-7 (LWS-7)."
+
+Kedengarannya tidak berbahaya, bukan? Bahkan membosankan. Matahari. Sinar. Cahaya. Benda-benda yang muncul setiap hari (kecuali di Grimbleton, di mana kemunculannya lebih merupakan peristiwa langka yang dirayakan dengan upacara minum teh hangat dan keluhan kolektif tentang betapa silaunya itu). Alistair memilihnya justru karena kedengarannya aman. Tidak kontroversial. Tidak mungkin meledak, atau bermutasi, atau mengembangkan kesadaran dan menuntut kenaikan gaji. Prediksi yang, seperti banyak prediksi akademis lainnya, terbukti salah secara spektakuler.
+
+Masalahnya dimulai, seperti kebanyakan masalah akademis, di laboratorium. Bukan laboratorium canggih seperti yang Anda bayangkan, dengan laser biru berkedip dan ilmuwan berjas putih bersih berjalan mondar-mandir sambil membawa tabung reaksi berasap. Laboratorium Alistair lebih mirip gudang yang lupa dibersihkan selama beberapa dekade, dijejali peralatan yang sebagian besar berasal dari masa ketika "komputer" masih seukuran lemari es dan dioperasikan dengan tuas dan kartu berlubang. Di sudut ruangan, bertengger di atas tumpukan jurnal ilmiah yang sudah menguning, terdapat sebuah barometer antik, warisan dari kakek buyutnya yang seorang kolektor alat cuaca eksentrik. Barometer itu tidak pernah berfungsi dengan baik – jarumnya cenderung menunjuk "Badai Dahsyat" bahkan saat langit cerah membiru, atau "Cerah Ceria" di tengah hujan es seukuran bola golf – tetapi Alistair menyimpannya sebagai kenang-kenangan, atau mungkin sebagai pengingat konstan akan ketidakandalan alam semesta.
+
+Disertasinya berfokus pada LWS-7, sebuah panjang gelombang sinar matahari yang sangat spesifik dan, menurut teorinya, diabaikan. Dia menghabiskan bertahun-tahun mencoba mengisolasi dan mengukurnya menggunakan spektrometer rakitan sendiri yang melibatkan banyak selotip, beberapa bagian dari pemanggang roti tua, dan lensa dari kacamata baca milik neneknya. Dan suatu sore yang mendung di Grimbleton (yaitu, setiap sore), dia berhasil. Atau lebih tepatnya, dia mengira dia berhasil. Spektrometernya berderak, mengeluarkan kepulan asap berwarna ungu aneh, dan memproyeksikan seberkas cahaya LWS-7 yang terkonsentrasi ke arah... yah, ke arah koleksi mug keramik promosional universitas yang berjejer di rak.
+
+Saat itulah keanehan dimulai. Mug bertuliskan "Fakultas Filsafat: Kami Berpikir, Maka Kami... Minum Teh" tiba-tiba mulai bergetar pelan. Lalu, dengan suara serak seperti kerikil digerus, mug itu berkata, "Permisi, bisakah sedikit ke kiri? Silau sekali."
+
+Alistair membeku. Dia melirik ke jendela. Mendung pekat. Tidak ada matahari. Dia melirik ke spektrometernya, yang kini diam membisu seolah tak bersalah. Dia menatap mug itu lagi. Mug itu balas menatapnya (atau setidaknya, memberikan ilusi tatapan dari gagangnya).
+
+"Mungkin aku terlalu banyak minum kopi," gumam Alistair, meskipun dia baru saja minum teh chamomile.
+
+Kejadian mug berbicara itu dengan cepat dia abaikan sebagai halusinasi akibat kurang tidur dan terlalu banyak menghirup asap solder. Namun, beberapa hari kemudian, fenomena aneh mulai menyebar di luar batas laboratoriumnya yang berdebu. Bukan, syukurlah, objek mati yang tiba-tiba cerewet. Efek LWS-7 yang bocor (kemungkinan melalui sistem ventilasi universitas yang terkenal keropos dan dihuni oleh keluarga luwak yang skeptis) ternyata jauh lebih halus, namun jauh lebih mengganggu: ia memicu alergi. Bukan alergi biasa terhadap serbuk sari atau kacang-kacangan. Alergi yang dipicu LWS-7 bersifat sangat spesifik, sangat acak, dan sangat, sangat merepotkan.
+
+## Epidemi Alergi Absurd dan Birokrasi yang Lebih Absurd
+
+Laporan pertama datang dari Departemen Sejarah Kuno. Profesor Armitage, seorang pria terhormat yang seluruh hidupnya didedikasikan untuk mempelajari pola gerabah Mesopotamia, tiba-tiba mengalami gatal-gatal hebat dan bersin tak terkendali setiap kali seseorang menggunakan kata "dan". Rapat departemen menjadi neraka linguistik. Presentasi berubah menjadi simfoni kih-kih-kih yang menyedihkan.
+
+Kemudian, mahasiswa di Fakultas Sastra Inggris melaporkan reaksi alergi akut terhadap metafora. Deskripsi puitis tentang "matahari terbenam seperti pipi bidadari yang merona" bisa memicu pembengkakan bibir dan kesulitan bernapas. Puisi menjadi berbahaya. Novel klasik harus diberi label peringatan.
+
+Situasi memburuk dengan cepat. Seorang pustakawan menjadi alergi terhadap keheningan. Dia terpaksa terus-menerus bersenandung atau mengetuk-ngetukkan pena agar tidak mengalami ruam. Kantin universitas dilanda kepanikan ketika beberapa staf dapur mengembangkan alergi terhadap warna fuschia – warna seragam mereka. Mereka harus bekerja dengan mata tertutup, yang secara signifikan menurunkan kualitas higienitas dan akurasi pemotongan sayuran.
+
+Grimbleton, kota yang biasanya tenang dan hanya diramaikan oleh perdebatan sengit tentang metode pembuatan selai plum terbaik, kini dilanda epidemi alergi yang membingungkan. Seorang tukang pos menjadi alergi terhadap huruf vokal. Surat-suratnya menjadi teka-teki konsonan yang membingungkan ("Kpd Yth Bpk Smth, Srry, Pkt tlh tb, Trm Ksh"). Pengendali lalu lintas udara di bandara kecil kota itu mengembangkan alergi terhadap pesawat terbang yang mendarat dengan mulus; hanya pendaratan yang sedikit bergelombang yang tidak memicu serangan bersinnya, menyebabkan peningkatan keluhan penumpang dan tagihan perbaikan roda pendarat. Yang paling parah mungkin menimpa Walikota Grimbleton sendiri, Mayor Puddifoot, yang tiba-tiba alergi terhadap optimisme. Setiap kali ajudannya mencoba melaporkan berita baik atau prospek cerah, sang walikota akan mengalami migrain parah dan keinginan tak tertahankan untuk mendengarkan musik mars pemakaman. Rapat dewan kota menjadi urusan yang sangat suram.
+
+Alistair Quibble, tentu saja, dilanda kepanikan yang dingin dan berkeringat. Hubungan antara kepulan asap ungu di labnya, mug yang cerewet (yang kini diam membisu lagi, mungkin karena kesal diabaikan), dan epidemi alergi kota tampak terlalu jelas untuk diabaikan, setidaknya baginya. Dia mencoba berbicara dengan supervisornya, Profesor Periwinkle.
+
+Profesor Periwinkle adalah seorang pria tua dengan janggut seputih salju yang tampak lebih tertarik pada catatan kaki dalam manuskrip abad ke-14 daripada krisis kesehatan masyarakat yang sedang berlangsung. Kantornya adalah labirin buku yang menggunung, berbau debu, kertas tua, dan sedikit aroma teh Earl Grey yang tumpah.
+
+"Alergi, katamu, Alistair?" Profesor Periwinkle bergumam, membalik halaman sebuah buku tebal dengan hati-hati. "Menarik. Sangat menarik. Mengingatkanku pada wabah Tarian St. Vitus di Strasbourg tahun 1518. Atau mungkin lebih mirip dengan Insiden Sendawa Massal di Ghent tahun 1602. Apakah kau sudah mempertimbangkan kemungkinan adanya jamur ergot di pasokan gandum kota?"
+
+"Profesor," kata Alistair, suaranya bergetar karena campuran putus asa dan kafein. "Saya pikir ini ada hubungannya dengan penelitian saya. LWS-7. Saya... saya mungkin secara tidak sengaja telah melepaskannya."
+
+Profesor Periwinkle akhirnya mengangkat kepalanya, matanya yang berair berkedip di balik kacamata setebal dasar botol. "LWS-7? Ah, ya. Panjang gelombang yang sulit dipahami itu. Aku selalu mengira itu hanya teori. Seperti monster Loch Ness atau politisi yang jujur. Jadi kau berhasil mengisolasinya? Luar biasa! Tapi jangan khawatir tentang alergi itu, Nak. Aku cukup yakin aku melihat wabah pertama dimulai di dekat Departemen Filsafat. Ada samovar tua di sana yang selalu mendidih. Mungkin uapnya? Atau mungkin argumen tentang sifat realitas yang terlalu panas?"
+
+Ini adalah kesaksian yang aneh. Departemen Filsafat terletak di ujung lain kampus. Apakah Profesor benar-benar melihatnya? Atau apakah ingatannya yang terkenal selektif sedang bermain trik lagi? Alistair merasa sedikit lega – mungkin bukan salahnya – tetapi juga semakin bingung. Profesor Periwinkle, saksi yang sangat tidak bisa diandalkan, baru saja memberikan kemungkinan alibi yang meragukan.
+
+Sementara Alistair bergulat dengan keraguannya, administrasi universitas, dalam wujud Agnes Pumble yang tangguh, mulai bergerak. Agnes Pumble adalah Kepala Divisi Penanganan Krisis Tak Terduga dan Pembuatan Formulir yang Berlebihan (KPKTPFB). Dia adalah seorang wanita dengan rambut disanggul ketat, tatapan sekeras baja, dan kecintaan mendalam pada akronim dan prosedur birokrasi. Baginya, epidemi alergi bukanlah tragedi kemanusiaan, melainkan "Insiden Penyimpangan Kesehatan Tak Terklasifikasi" (IPKTT) yang memerlukan pembentukan segera Komite Investigasi Lintas Departemen (KILD), Kelompok Kerja Penilaian Risiko Alergenik (KKPRA), dan, tentu saja, serangkaian formulir baru (Formulir IPKTT/001a hingga IPKTT/784f, termasuk lampiran).
+
+"Dr. Quibble," kata Agnes Pumble dalam rapat darurat KILD (yang diadakan di ruangan tanpa jendela dan dengan pencahayaan neon yang membuat semua orang terlihat sakit), "berdasarkan data awal dari KKPRA, kami telah mengidentifikasi beberapa vektor potensial untuk IPKTT ini. Kandidat utama termasuk: satu, emisi tak terjadwal dari Pabrik Acar Lobak Grimbleton di pinggir kota; dua, aktivitas seismik mikro yang tidak terdeteksi; tiga, kemungkinan adanya konspirasi yang melibatkan merpati pos yang dimodifikasi secara genetik – sebuah teori yang diajukan oleh Tuan Bartholomew Higgins dari Masyarakat Pemerhati Fenomena Ganjil Grimbleton."
+
+Alistair tersentak mendengar nama Bartholomew "Barty" Higgins. Barty adalah seorang pria paruh baya dengan mantel parit kusut dan keyakinan teguh bahwa segala sesuatu, mulai dari cuaca buruk hingga harga roti yang naik, adalah bagian dari konspirasi rumit yang melibatkan alien kadal, Illuminati, dan jaringan rahasia tukang ledeng. Dia sering terlihat berkeliaran di sekitar kampus, mengukur medan energi aneh dengan alat yang tampak seperti dua sendok garpu yang ditempelkan ke radio transistor tua. Menyebutnya sebagai sumber informasi yang kredibel adalah puncak keputusasaan birokrasi.
+
+"Merpati?" ulang Alistair, suaranya nyaris tak terdengar.
+
+"Memang," kata Agnes Pumble dengan tegas. "Tuan Higgins telah memberikan bukti fotografis yang... menarik. Meskipun sedikit buram. Dan sebagian besar tampaknya adalah foto jempolnya sendiri. Namun, sesuai Prosedur Operasional Standar pasal 7, ayat 14b, semua petunjuk harus diselidiki. Oleh karena itu, KILD telah membentuk Sub-Komite Investigasi Avian (SKIA)."
+
+Alistair ingin membenturkan kepalanya ke meja rapat yang dilapisi formika. Merpati? Pabrik acar? Ini adalah pengalihan perhatian yang sempurna. Sementara universitas mengejar unggas dan sayuran fermentasi, LWS-7 terus merembes keluar dari labnya, mengubah warga Grimbleton menjadi korban alergi terhadap konsep abstrak dan warna-warna cerah. Dia terjebak dalam mimpi buruk birokrasi, sebuah labirin formulir dan komite yang tampaknya dirancang khusus untuk mencegah penemuan solusi yang sebenarnya.
+
+## Kegilaan Meningkat dan Barometer yang Berperilaku Aneh
+
+Hari-hari berikutnya berubah menjadi parade absurditas. Di perpustakaan, mahasiswa yang alergi terhadap keheningan membentuk paduan suara bersenandung yang meresahkan. Di pasar, seorang penjual keju menjadi alergi terhadap lubang di keju Swiss, memaksanya menjual Gruyère dengan diskon besar-besaran. Tim sepak bola lokal, Grimbleton Rovers, kalah telak 0-12 setelah kiper mereka tiba-tiba mengembangkan alergi terhadap bola yang bergerak ke arahnya.
+
+Barty Higgins menjadi selebriti lokal sesaat, diwawancarai oleh Grimbleton Gazette (slogan: "Semua Berita yang Cocok untuk Dicetak, Ditambah Resep Selai Minggu Ini"). Dia dengan bersemangat menjelaskan teorinya tentang merpati pengendali pikiran yang menyebarkan "spora alergi" melalui kotoran mereka. SKIA, sementara itu, menghabiskan anggaran penelitian mereka untuk membeli jaring merpati raksasa dan menyewa seorang ahli bahasa burung (yang segera mengundurkan diri setelah mengembangkan alergi terhadap kata "berkicau").
+
+Alistair semakin putus asa. Dia menghabiskan malam tanpa tidur di labnya, mencoba mereplikasi kecelakaan awal, berharap menemukan cara untuk membalikkan efek LWS-7. Spektrometernya tetap diam, menolak untuk bekerja sama. Mug keramiknya tetap membisu. Satu-satunya hal yang menunjukkan aktivitas aneh adalah barometer antik kakek buyutnya.
+
+Jarum barometer itu, yang biasanya terpaku pada "Badai Dahsyat" apa pun cuacanya, mulai bergetar hebat setiap kali Alistair mencoba menyalakan peralatan yang berhubungan dengan LWS-7, sekecil apa pun itu. Getarannya tidak menentu, kadang berputar liar, kadang berdenyut pelan. Itu tidak masuk akal. Barometer mengukur tekanan udara, bukan panjang gelombang cahaya eksotis. Namun, perilakunya terlalu konsisten untuk diabaikan.
+
+"Kau tahu sesuatu, ya?" Alistair bergumam pada barometer itu suatu malam, merasa sedikit konyol berbicara pada alat cuaca yang rusak. Barometer itu hanya berdengung pelan sebagai jawaban, jarumnya bergetar seolah setuju.
+
+Dia mulai meneliti konstruksi barometer itu. Itu adalah model aneroid tua, dibuat oleh pembuat instrumen Swiss yang kurang dikenal bernama Jean-Pierre Pamplemousse pada akhir abad ke-19. Di dalamnya terdapat kapsul vakum yang terbuat dari paduan logam yang tidak biasa – sebagian besar kuningan, tetapi dengan jejak Beryllium, sedikit Neodymium, dan sesuatu yang dalam catatan Pamplemousse yang sulit dibaca tampak seperti "ekstrak lobak acar." Logika macam apa yang membuat seseorang menambahkan ekstrak lobak acar ke dalam barometer? Mungkin Pamplemousse sedang menikmati makan siang saat merancangnya?
+
+Kemudian sebuah ide gila, sebuah lompatan logika yang hanya mungkin terjadi pada pukul 3 pagi di laboratorium yang berbau debu dan keputusasaan, muncul di benak Alistair. Bagaimana jika paduan logam aneh di barometer itu, ditambah dengan... entahlah, esensi lobak acar yang samar itu, entah bagaimana berinteraksi dengan LWS-7? Mungkin tidak menyerapnya, tetapi... menetralisirnya? Atau mungkin mengubah frekuensinya menjadi sesuatu yang tidak berbahaya? Getaran jarum itu... mungkinkah itu resonansi?
+
+Dia perlu mengujinya. Tapi bagaimana? Dia tidak bisa begitu saja membawa barometer besar dan reyot itu berkeliling kota, mengarahkannya pada orang-orang yang bersin karena metafora. Dia membutuhkan cara untuk memfokuskan atau memproyeksikan apa pun efek yang dimiliki barometer itu.
+
+Pandangannya tertuju pada spektrometer buatannya yang gagal. Pemanggang roti tua, lensa kacamata nenek... dan sebuah unit fokus laser kecil yang dia selamatkan dari pemutar CD rusak. Mungkin... mungkin dia bisa memodifikasi spektrometer itu. Bukan untuk menciptakan LWS-7, tetapi untuk menggunakan barometer sebagai semacam... penangkal?
+
+Itu adalah rencana yang sangat tidak ilmiah, didasarkan pada firasat, kebetulan, dan kemungkinan halusinasi akibat kurang tidur. Tapi itu adalah satu-satunya rencana yang dia miliki. Sementara KILD masih sibuk memperdebatkan warna jaring merpati yang paling efektif (biru langit atau hijau dedaunan?), Alistair mulai membongkar spektrometernya sekali lagi, kali ini dengan tujuan yang sama sekali berbeda. Dia bekerja dengan semangat putus asa, sesekali melirik barometer yang berdengung setuju di sudut ruangan. Jarumnya kini menunjuk stabil ke arah tulisan "Harapan Tipis, Mungkin Hujan Gerimis." Itu sudah cukup baik baginya.
+
+## Klimaks di Festival Gherkin dan Konfrontasi Formika
+
+Rencana gila Alistair harus diuji, dan kesempatan emas (atau lebih tepatnya, hijau acar) muncul dengan sendirinya: Festival Gherkin Tahunan Grimbleton. Ini adalah acara puncak tahunan kota, perayaan segala hal yang berkaitan dengan mentimun acar. Ada lomba makan gherkin, kontes gherkin terbesar, parade kendaraan hias bertema gherkin, dan penobatan Ratu Gherkin (sebuah kehormatan yang biasanya jatuh pada putri pemilik Pabrik Acar Lobak Grimbleton).
+
+Namun, tahun ini, festival terancam batal. Epidemi alergi telah mencapai puncaknya. Beberapa juri lomba makan gherkin menjadi alergi terhadap rasa asam. Konduktor band kota mengembangkan alergi terhadap instrumen tiup logam. Dan yang terburuk, calon Ratu Gherkin saat ini, Petunia Pucker, tiba-tiba menjadi alergi terhadap warna hijau. Seluruh festival berada di ambang bencana acar.
+
+Agnes Pumble dan KILD melihat ini sebagai krisis PR tingkat tertinggi. Mereka menggandakan upaya mereka, yang berarti lebih banyak rapat, lebih banyak formulir, dan pengerahan Satuan Tugas Pengendalian Kerumunan Alergi (STPKA), yang anggotanya dilengkapi dengan jaring kupu-kupu besar dan semprotan air (atas dasar teori yang tidak jelas bahwa air dapat "membilas" alergen udara).
+
+Alistair tahu ini adalah kesempatannya. Kerumunan besar di alun-alun kota akan menjadi target sempurna untuk menguji perangkat "Penetralisir Barometrik" rakitannya – sebuah monstrositas yang kini tampak seperti persilangan antara penyedot debu tua, teleskop mainan, dan alat musik tiup yang sangat salah desain, dengan barometer antik terpasang canggung di bagian atas. Dia harus menyelinap ke posisi yang strategis, mungkin di menara jam balai kota, dan mengaktifkan perangkat itu saat kerumunan paling padat.
+
+Menyelinap melewati keamanan festival, yang terdiri dari anggota STPKA yang bingung dan beberapa sukarelawan lanjut usia yang lebih tertarik pada sampel gherkin gratis, ternyata lebih mudah dari yang diharapkan. Tantangan sebenarnya adalah menaiki tangga menara jam yang sempit dan berdebu sambil membawa perangkat Penetralisir Barometrik yang berat dan tidak stabil.
+
+Saat dia mencapai puncak, terengah-engah dan tertutup jaring laba-laba, pemandangan di bawahnya adalah kekacauan yang tragikomik. Walikota Puddifoot mencoba memberikan pidato pembukaan tetapi setiap kalimat positif ("Saya optimis festival ini akan sukses!") membuatnya meringis kesakitan. Petunia Pucker, calon Ratu Gherkin, berdiri kaku di panggung, mengenakan gaun putih pucat dan mencoba keras untuk tidak melihat spanduk hijau besar bertuliskan "Selamat Datang di Surga Gherkin!". Di tengah kerumunan, orang-orang bersin, menggaruk, dan menunjukkan gejala alergi aneh lainnya – seorang pria tampak alergi terhadap topi bowler, sementara seorang wanita di dekatnya mulai cegukan tak terkendali setiap kali mendengar kata "acar".
+
+"Baiklah, Kakek Buyut Pamplemousse," gumam Alistair pada barometernya. "Jangan mengecewakanku sekarang."
+
+Dia mengarahkan ujung perangkatnya yang seperti moncong ke alun-alun dan menekan tombol aktivasi (yang sebenarnya adalah tombol "Defrost" dari microwave tua). Perangkat itu bergetar hebat, mengeluarkan suara mendengung keras seperti lebah raksasa yang terjebak di dalam kaleng biskuit. Barometer di atasnya berputar liar, jarumnya menjadi kabur. Seberkas cahaya redup berwarna kuningan terpancar dari ujungnya, menyapu kerumunan di bawah.
+
+Selama beberapa detik, tidak terjadi apa-apa. Alistair menahan napas. Apakah ini kegagalan total? Apakah dia hanya membuat suara keras dan memalukan?
+
+Lalu, perlahan, sesuatu mulai berubah. Pria yang alergi topi bowler berhenti menggaruk kepalanya dan menatap topi di tangan orang di sebelahnya dengan ekspresi bingung. Wanita yang cegukan karena kata "acar" tiba-tiba terdiam. Di atas panggung, Walikota Puddifoot berkata, "Dan saya... saya merasa... cukup baik, sebenarnya!" tanpa sedikit pun meringis. Petunia Pucker mengerjap, melihat spanduk hijau, dan tersenyum ragu-ragu. Senyum pertama yang terlihat di wajahnya sepanjang hari.
+
+Di seluruh alun-alun, bersin mereda. Gatal-gatal menghilang. Keheningan yang aneh dan lega menyelimuti kerumunan saat orang-orang menyadari bahwa alergi aneh mereka telah lenyap secepat kemunculannya.
+
+Alistair merasakan gelombang kelegaan yang luar biasa. Berhasil! Rencana gilanya berhasil! Barometer lobak acar itu benar-benar bekerja!
+
+Namun, kemenangannya berumur pendek. Saat dia mulai menurunkan perangkatnya, pintu menara jam terbuka dan Agnes Pumble berdiri di sana, didampingi oleh dua anggota STPKA yang tampak garang memegang formulir penjepit.
+
+"Dr. Alistair Quibble," kata Agnes Pumble, suaranya sedingin es di puncak gunung. "Anda ditahan karena melanggar setidaknya tujuh belas peraturan universitas dan tiga ordonansi kota, termasuk Pengoperasian Peralatan Tak Berlisensi di Properti Publik (PPTB/04), Penyebab Gangguan Kebisingan Elektromagnetik Tingkat Rendah (PGKETR/11), dan Mengganggu Prosedur Resmi KILD (MPOK/01). Anda memiliki hak untuk tetap diam, meskipun kami lebih memilih Anda mengisi Formulir Pernyataan Saksi Pelaku (FPSP/003) sesegera mungkin."
+
+Alistair hanya bisa menatap. Dia baru saja menyelamatkan kota dari epidemi alergi absurd, dan tanggapan resminya adalah ancaman formulir.
+
+## Akibat yang Berdengung dan Penyesalan yang Abadi
+
+Penangkapan Dr. Quibble tidak berlangsung lama. Begitu jelas bahwa alergi telah hilang secara misterius tepat pada saat perangkatnya diaktifkan, dan setelah Barty Higgins muncul dengan teori baru bahwa Alistair sebenarnya adalah agen ganda yang bekerja melawan merpati pengendali pikiran, KILD mendapati diri mereka dalam posisi yang canggung. Menghukum penyelamat kota (betapapun tidak sengaja dan tidak konvensionalnya metode penyelamatannya) akan menjadi PR yang lebih buruk daripada membiarkan festival dibatalkan.
+
+Setelah serangkaian rapat tertutup yang melibatkan banyak gumaman, teh basi, dan pemeriksaan silang terhadap Prosedur Operasional Standar, diputuskan bahwa Alistair akan dibebaskan dengan "teguran keras tertulis" (yang memerlukan pengisian Formulir Penerimaan Teguran, FPT/012) dan ditempatkan pada "cuti penelitian administratif" (yang juga memerlukan formulir). Perangkat Penetralisir Barometrik disita sebagai "barang bukti potensial" (dan kemungkinan akan berakhir di gudang universitas yang sama dengan bahtera perjanjian yang hilang dan beberapa prototipe mesin waktu yang gagal).
+
+Grimbleton perlahan kembali normal, atau setidaknya, ke versi normalitas Grimbleton yang sedikit miring. Warga tidak lagi alergi terhadap konsep abstrak atau warna tertentu. Festival Gherkin berjalan lancar (meskipun Petunia Pucker memutuskan dia lebih suka warna biru langit daripada hijau). Pabrik acar lobak dibersihkan dari kecurigaan (meskipun inspeksi mengungkapkan beberapa praktik kebersihan yang meragukan). Merpati-merpati kota kembali menjadi sekadar unggas pengganggu biasa, bukan agen konspirasi.
+
+Namun, sesuatu telah berubah. Ada keanehan baru yang menetap di udara Grimbleton. Orang-orang mulai memperhatikan bahwa benda-benda mati tertentu tampak... sedikit lebih sadar dari sebelumnya. Sebuah kotak surat di sudut jalan terkadang terlihat sedikit menghakimi saat Anda memasukkan surat yang salah alamat. Teko teh tertentu mengeluarkan desahan samar saat diisi dengan air yang kurang panas. Dan barometer antik Alistair, yang entah bagaimana berhasil dia selundupkan kembali ke labnya dari gudang barang bukti (melibatkan penyamaran sebagai petugas kebersihan dan sogokan berupa biskuit jahe), kini tidak hanya berperilaku aneh – ia mengeluarkan dengungan rendah yang konstan. Dengungan yang hampir... puas.
+
+Jarumnya tidak lagi menunjuk ke kondisi cuaca. Sebaliknya, ia tampaknya menunjuk ke arah objek acak di dalam ruangan, seolah-olah sedang... mengamati. Kadang-kadang, jika cahaya jatuh tepat, Alistair bersumpah dia bisa melihat kilatan kesadaran di kaca barometer itu.
+
+Dr. Alistair Quibble duduk di kantornya yang sempit, sertifikat PhD-nya masih tergantung miring. Cuti penelitian administratifnya memberinya banyak waktu untuk berpikir. Dia telah memulai penelitian tentang sinar matahari, berharap pada jalur karier akademis yang tenang dan tidak rumit. Sebaliknya, dia secara tidak sengaja telah memberikan kesadaran sementara pada mug keramik, menyebabkan epidemi alergi kota terhadap metafora dan warna fuschia, menjadi tersangka utama dalam konspirasi merpati, dan akhirnya menyelamatkan situasi menggunakan barometer berisi lobak acar abad ke-19.
+
+Penyesalannya tentang memilih topik disertasi itu kini lebih dalam dari sebelumnya. Bukan hanya karena kekacauan yang ditimbulkannya, atau formulir yang harus dia isi. Itu adalah kesadaran yang meresahkan bahwa dia mungkin belum benar-benar memperbaiki apa pun. Dia telah menghentikan alergi, ya. Tapi apa efek jangka panjang dari "Penetralisir Barometrik" itu? Apa arti dengungan barometer yang terus-menerus itu? Apakah dia hanya menukar satu jenis absurditas dengan yang lain, yang lebih halus dan mungkin lebih meresahkan?
+
+Dia melirik barometer itu. Barometer itu sepertinya balas meliriknya, jarumnya sedikit bergeser ke arah tumpukan formulir FPT/012 yang belum diisi di mejanya.
+
+"Oh, diamlah," gumam Alistair.
+
+Barometer itu hanya berdengung sedikit lebih keras, seolah berkata, "Isi saja formulirnya, Alistair. Kita berdua tahu kau tidak punya pilihan lain."
+
+Dan dalam keheningan kantornya yang berdebu, di bawah tatapan waspada sebuah alat cuaca antik yang mungkin menyimpan rahasia alam semesta (atau hanya sangat menyukai acar), Dr. Alistair Quibble mulai mengisi formulir, penyesalannya menjadi teman yang setia dan berdengung. Dunia mungkin telah melupakan LWS-7, tetapi bagi Alistair, sinar matahari tidak akan pernah sama lagi. Itu adalah pengingat abadi akan ambisi akademis yang salah arah dan fakta tak terbantahkan bahwa terkadang, masalah paling rumit datang dari tempat yang paling tidak terduga – seperti seberkas cahaya atau barometer dengan selera humor yang aneh.
+
+---
+
+**Illustration:** "A frantic, bespectacled man (Dr. Alistair Quibble) standing precariously in a dusty clock tower, aiming a bizarre contraption made of vacuum cleaner parts, telescope pieces, and an antique barometer at a chaotic town square festival below. The square is filled with people exhibiting strange allergies (sneezing at green banners, recoiling from bowler hats). The contraption emits a faint brass-colored beam. The overall style should be whimsical, slightly cluttered, and absurdist."
