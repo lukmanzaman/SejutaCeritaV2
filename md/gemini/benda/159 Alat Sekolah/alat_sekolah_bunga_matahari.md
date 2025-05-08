@@ -1,0 +1,48 @@
+# Regulasi Bunga Matahari dan Kekacauan Geometris
+
+## Sebuah Permasalahan Alat Tulis yang Tidak Diharapkan
+
+Bambang Sutjipto bukanlah murid yang paling cemerlang di kelas Geometri Pak Hardjono. Sejujurnya, ia lebih sering memikirkan misteri mengapa saus kacang batagor di kantin terasa berbeda setiap hari Selasa daripada postulat sudut-sudut sejajar. Namun, bahkan Bambang pun menyadari ada sesuatu yang sangat, sangat aneh sedang terjadi di halaman SMA Harapan Bangsa Jaya Sentosa (dan Sekitarnya). Sesuatu yang melibatkan bunga matahari sekolah yang terkenal itu dan, yang lebih membingungkan lagi, alat tulis wajibnya.
+
+Sekolah ini, dalam kebijaksanaannya yang sering kali menyerempet batas kewajaran, memiliki kebun bunga matahari pemenang penghargaan. Bukan sembarang bunga matahari, tentu saja. Ini adalah *Helianthus Annuus Maximus Gloriosus*, hasil rekayasa genetika selama lima belas tahun oleh Ibu Ratmi, guru Biologi yang antusiasmenya terhadap klorofil hanya bisa disaingi oleh kecintaannya pada formulir laporan rangkap tiga. Bunga-bunga ini tidak hanya besar; mereka besar secara agresif, dengan kelopak kuning cerah yang seolah menantang matahari untuk adu panco.
+
+Masalahnya dimulai bukan dengan hama atau penyakit jamur eksotis, melainkan dengan diberlakukannya Peraturan Alat Tulis Wajib Bab IV, Pasal 12, Ayat c (Revisi 2023), yang mengharuskan setiap siswa menggunakan "Protaktor Presisi Model 7G". Benda ini bukan sekadar busur derajat plastik murahan. Oh, tidak. Protaktor 7G, menurut brosur yang menyertainya (yang lebih tebal dari buku teks Sejarah), dilapisi dengan "paduan logam langka yang dirancang secara ergonomis untuk meningkatkan kesadaran spasial melalui resonansi harmonik sub-atomik". Kebanyakan siswa, termasuk Bambang, menduga ini hanyalah cara mewah untuk mengatakan "lebih mahal dan mudah hilang".
+
+## Ketika Flora Bertemu Formula
+
+Keanehan pertama kali terlihat oleh Pak Hardjono sendiri. Seorang pria yang mendedikasikan hidupnya pada keindahan absolut garis lurus dan sudut siku-siku, ia merasa sangat terganggu ketika barisan bunga matahari mulai menunjukkan perilaku geometris yang tidak senonoh. Alih-alih menghadap matahari seperti bunga matahari normal yang sopan, mereka mulai memiringkan kepala raksasa mereka pada sudut-sudut yang aneh dan spesifik: 37,5 derajat, 112 derajat, bahkan (dan ini yang membuat Pak Hardjono nyaris pingsan) sudut tumpul imajiner yang melibatkan akar kuadrat dari dua.
+
+"Ini penghinaan terhadap Euclid!" raung Pak Hardjono di ruang guru, sambil mengacungkan Protaktor 7G milik seorang siswa yang tertinggal. "Mereka bahkan tidak konsisten! Lihat ini! Kemarin baris ketiga membentuk pola segi lima tak beraturan, hari ini mereka mencoba meniru fraktal Mandelbrot! Ini anarki floral!"
+
+Ibu Ratmi, tentu saja, punya teori lain. "Itu pasti karena radiasi ponsel 5G," katanya dengan yakin, sambil menyiram salah satu bunga matahari dengan larutan pupuk organik buatannya yang berbau mencurigakan. "Atau mungkin mereka sedang mengekspresikan kecemasan kolektif terhadap perubahan iklim melalui tarian interpretatif berbasis fotosintesis."
+
+Sementara itu, Bambang mulai memperhatikan pola yang lebih spesifik. Setiap kali ia berjalan melewati kebun bunga matahari sepulang sekolah, sambil tanpa sadar memutar-mutar Protaktor 7G di jarinya, bunga-bunga itu tampak... bereaksi. Kepala mereka akan berputar serempak, mengikuti gerakannya seolah ia adalah dirigen sebuah orkestra botani yang sangat membingungkan. Jika ia berhenti dan mencoba mengukur sudut daun terdekat (karena putus asa mencari inspirasi untuk PR Geometri), bunga itu akan mengeluarkan dengungan rendah yang aneh, seperti suara kulkas yang sedang merenungkan makna keberadaan.
+
+## Komite Investigasi dan Paduan Logam yang Merepotkan
+
+Situasi memuncak ketika sekelompok siswa kelas Fisika mencoba menggunakan bunga matahari sebagai jam matahari raksasa untuk proyek kelas, hanya untuk menemukan bahwa bunga-bunga itu sekarang beroperasi pada zona waktu yang tampaknya hanya diketahui oleh mereka sendiri, yang melibatkan konstanta Planck dan nomor telepon acak di Bucharest. Kepala Sekolah Widodo, seorang pria yang mottonya adalah "Masalah adalah Sesuatu yang Harus Didelegasikan ke Komite", segera membentuk Komite Investigasi Perilaku Heliotropik Anomali dan Non-Standar (KIPHANONS). Anggotanya? Pak Hardjono (Ketua, karena dia yang paling keras berteriak), Ibu Ratmi (Wakil Ketua, bidang Pembelaan Flora), dan Bambang (Anggota Perwakilan Siswa, karena dia kebetulan lewat saat rapat pembentukan komite dan tidak bisa lari cukup cepat).
+
+Rapat pertama KIPHANONS berlangsung kacau. Pak Hardjono bersikeras bahwa solusinya adalah "menegakkan kembali supremasi geometri Euclidean" dengan memangkas bunga-bunga itu menjadi bentuk segitiga siku-siku yang sempurna. Ibu Ratmi mengusulkan sesi terapi kelompok untuk bunga matahari, lengkap dengan musik new age dan aromaterapi lavender. Bambang hanya duduk diam, menggambar pola spiral di buku catatannya dengan Protaktor 7G-nya.
+
+Saat itulah ia tanpa sengaja menyenggol busur derajat itu ke dekat mikrofon di meja rapat. Terdengar bunyi *zzzzttt* singkat, diikuti oleh keheningan yang aneh dari luar jendela. Semua bunga matahari serentak membeku, miring pada sudut 45 derajat yang sempurna, seolah sedang memberi hormat.
+
+"Tunggu sebentar," kata Bambang, otaknya yang biasanya dipenuhi saus kacang batagor tiba-tiba berputar. Ia mengambil Protaktor 7G itu. "Benda ini... sepertinya ada hubungannya."
+
+Pak Hardjono mendengus. "Omong kosong. Itu hanya alat ukur."
+
+Tapi Bambang teringat brosur tebal itu. "Paduan logam langka... resonansi harmonik..." Ia menatap Protaktor 7G, lalu ke bunga matahari di luar. "Bagaimana jika... bagaimana jika benda ini tidak hanya mengukur sudut, tapi juga... *memproyeksikannya*?"
+
+Investigasi lebih lanjut (yang melibatkan pembongkaran satu Protaktor 7G dengan obeng pinjaman dari petugas kebersihan dan analisis spektral darurat menggunakan peralatan laboratorium Kimia yang agak ketinggalan zaman) mengungkapkan kebenaran yang absurd. Paduan logam langka dalam Protaktor 7G, yang dimaksudkan oleh sebuah departemen pemerintah yang kini sudah bubar untuk "menyelaraskan gelombang otak siswa dengan frekuensi geometris universal" (sebuah teori yang kemudian terbukti sama ilmiahnya dengan astrologi hamster), ternyata bereaksi aneh dengan profil genetik unik dari *Helianthus Annuus Maximus Gloriosus*. Ia tidak hanya merasakan sudut; ia *mengamplifikasi* niat geometris pengguna dan memancarkannya dalam frekuensi yang hanya bisa ditangkap oleh sistem saraf rudimenter bunga matahari rekayasa genetika tersebut. Pada dasarnya, setiap kali seorang siswa menggunakan protaktor itu di dekat kebun, mereka tanpa sadar memberi perintah geometris kepada pasukan bunga matahari yang terlalu bersemangat.
+
+## Resolusi Sudut Siku-Siku
+
+Konfrontasi terakhir terjadi di tengah kebun. Pak Hardjono, menolak menerima penjelasan resonansi paduan logam ("Tidak ada dalam buku teks Euclid!"), mencoba 'mengoreksi' bunga matahari pemimpin dengan busur derajat raksasa yang dibuatnya dari pipa PVC dan tali rafia. Hasilnya adalah bunga matahari itu mulai berputar tak menentu seperti gasing mabuk.
+
+Saat itulah Bambang mendapat ide. Mengabaikan teriakan Pak Hardjono dan ceramah Ibu Ratmi tentang "menghargai ekspresi diri flora", ia mengangkat Protaktor 7G-nya. Tapi alih-alih mencoba mengukur sesuatu, ia berkonsentrasi sekuat tenaga pada konsep sudut paling dasar, paling membosankan, paling stabil yang bisa ia pikirkan: 90 derajat. Sudut siku-siku yang sempurna. Ia memvisualisasikannya, memproyeksikannya melalui paduan logam sialan itu, langsung ke jantung bunga matahari pemimpin yang sedang pusing.
+
+Terjadi keheningan sesaat. Lalu, dengan suara kolektif yang mirip desahan lega dari seribu ban kempes, seluruh barisan bunga matahari itu *klik*, serempak meluruskan batang mereka, tegak lurus ke tanah, kepala mereka menatap lurus ke depan dengan ekspresi yang hanya bisa digambarkan sebagai kepasrahan botani.
+
+Setelah insiden itu, Protaktor Presisi Model 7G diam-diam ditarik dari peredaran dan digantikan oleh model plastik kuning standar yang membosankan. Pak Hardjono menerbitkan makalah di jurnal pendidikan lokal yang tidak jelas tentang "Implikasi Pedagogis dari Resonansi Geometris Lintas-Spesies", yang segera dilupakan. Ibu Ratmi mengklaim keberhasilan program "Harmonisasi Heliotropik Holistik"-nya. Dan Bambang? Ia berhasil lulus Geometri dengan nilai pas-pasan, namun mengembangkan fobia ringan terhadap bunga matahari dan keengganan permanen untuk mengukur sudut apa pun. Saus kacang batagor hari Selasa, untungnya, kembali normal. Semuanya baik-baik saja, dalam artian kembali ke tingkat absurditas yang biasa dan dapat dikelola.
+
+---
+**Illustration:** "A chaotic schoolyard scene where giant, genetically engineered sunflowers with oddly angled heads are menacingly leaning towards confused students holding overly complex protractors (model 7G). In the center, a frantic geometry teacher (Pak Hardjono) tries to measure a spinning sunflower with a ridiculously large homemade protractor made of PVC pipes, while a biology teacher (Ibu Ratmi) attempts to offer aromatherapy to another sunflower. One student (Bambang) stands apart, pointing his protractor like a remote control, causing one sunflower to snap rigidly upright. The style is cartoonish, absurd, and slightly manic."

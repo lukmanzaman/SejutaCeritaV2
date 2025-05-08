@@ -1,0 +1,48 @@
+# Misteri Rautan Berasap Atau Sesuatu
+
+## Senin Pagi dan Aroma Kapur Barus Blueberry
+
+Senin pagi di SMA Harapan Jaya Sekali biasanya dimulai dengan tingkat antusiasme yang setara dengan menonton cat mengering di hari hujan. Sekolah ini, dengan moto agungnya "Mencetak Generasi Biasa yang Luar Biasa Biasa", adalah tempat di mana ambisi datang untuk mati secara perlahan, digantikan oleh penerimaan pasrah terhadap siklus ulangan harian dan tugas kliping. Aku, Budi, adalah salah satu penghuni tetap ekosistem medioker ini, menjalani hari demi hari dengan observasi tajam yang sayangnya jarang berguna untuk nilai rapor.
+
+Hari Senin itu, bagaimanapun, memutuskan untuk sedikit keluar jalur dari kebosanan terjadwalnya. Sekitar pukul sembilan lewat tujuh belas menit—tepat setelah bel istirahat pertama yang disambut dengan kelegaan kolektif mirip tahanan yang mendapat grasi—sesuatu yang aneh mulai merayap di koridor lantai tiga. Bukan siswa yang terlambat dengan alasan ban sepeda kempes (lagi), bukan pula Pak Tarno, guru sejarah yang sering salah masuk kelas. Ini adalah asap. Asap tebal, putih keabuan, dengan aroma yang membingungkan indra penciuman: campuran antara kapur barus yang biasa ditaruh di lemari nenek, kaus kaki yang sudah menyerah pada kehidupan, dan sentuhan samar tapi pasti dari blueberry yang dipanggang terlalu lama. Asap itu menggantung di udara seperti permadani terbang yang kehilangan arah dan memutuskan untuk tidur siang di depan laboratorium kimia.
+
+## Komite Investigasi dan Teori Konspirasi Tingkat Sekolah
+
+Kepanikan, tentu saja, adalah reaksi pertama. Bukan kepanikan yang histeris seperti di film-film bencana Hollywood, tapi lebih ke kepanikan ala pegawai negeri sipil: kebingungan terstruktur, bisik-bisik khawatir, dan keinginan mendadak untuk membentuk rapat. Kepala Sekolah, Pak Basuki—seorang pria yang meyakini bahwa puncak peradaban manusia adalah ditemukannya kertas karbon—segera bertindak dengan cara yang paling ia kuasai: membentuk komite. Lahirlah Komite Investigasi Asap Tak Terjelaskan, atau disingkat KIAT, sebuah nama yang ironisnya terdengar lebih seperti slogan program diet.
+
+Anggota KIAT adalah cerminan sempurna dari prioritas sekolah: Pak Bondan, guru olahraga yang satu-satunya kontribusinya adalah bertanya apakah asap ini akan mengganggu jadwal latihan voli; Bu Ida, guru Bimbingan Konseling yang mencoba menerapkan teknik relaksasi pada gumpalan asap (“Tarik napas dalam-dalam, Asap… oh, maaf.”); dan Pak Slamet, petugas kebersihan yang sejak awal sudah punya teori kuat bahwa ini adalah ulah Jin Ifrit penghuni gudang alat tulis yang marah karena stok sapu ijuknya diganti sapu plastik murahan.
+
+Sementara KIAT sibuk menyusun notulen rapat pertama mereka (yang sebagian besar berisi perdebatan tentang jenis konsumsi rapat berikutnya), aku dan Siti—teman sekelasku yang memiliki obsesi aneh pada pola retakan di dinding dan diam-diam bercita-cita menjadi detektif partikelir spesialis kasus-kasus absurd—memulai investigasi kami sendiri. Kami menyusuri koridor berasap, mengabaikan instruksi Pak Basuki untuk "tetap tenang dan mengisi formulir laporan insiden rangkap tiga".
+
+## Alat Tulis Menggila dan Rautan Bercahaya
+
+Di sinilah keanehan meningkat dari level "aneh biasa" menjadi "apa-yang-sebenarnya-terjadi-di-alam-semesta-ini?". Asap itu, kami perhatikan, bereaksi aneh terhadap alat-alat tulis. Pensil 2B yang terkenal kokoh tiba-tiba menjadi lembek seperti mi rebus kelamaan saat didekatkan ke gumpalan asap pekat. Penghapus merek Kenko—biasanya diam membisu dalam tugas mulianya menghapus kesalahan—mulai mengeluarkan suara mencicit bernada tinggi, mirip suara bebek yang kakinya terjepit pintu lemari es.
+
+Tapi bintang utamanya adalah rautan pensil model engkol kuno yang terpasang permanen di meja dekat ruang OSIS. Rautan malang itu, biasanya hanya menjadi korban kekerasan siswa yang meraut pensil sampai tinggal puntung, kini bergetar hebat seolah sedang mengalami krisis paruh baya. Dan yang lebih mencengangkan, dari lubang tempat serutan pensil keluar, ia malah memuntahkan lebih banyak asap beraroma kapur barus-kaus kaki-blueberry hangus. Warnanya bahkan sedikit kehijauan, memancarkan cahaya redup yang tidak sehat.
+
+Teori konspirasi di kalangan siswa berkembang lebih cepat daripada jamur di musim hujan. Joni, si pendiam yang hobi mencampur Fanta dengan Cola dan Sprite (yang ia sebut "Minuman Pelangi Kematian"), langsung dicurigai sebagai dalang di balik eksperimen kimia gila. Bu Retno, guru kimia yang pernah keliru menjelaskan air (H2O) sebagai senyawa eksotis dari Helium dan Oksigen, juga masuk daftar tersangka. Bahkan ada yang menyalahkan Tim Debat SMA Karya Bangsa, sekolah rival kami, menuduh mereka menggunakan "senjata asap psikologis" untuk melemahkan mental kami sebelum lomba debat antar sekolah minggu depan.
+
+## Serpihan Kebenaran di Antara Serutan Pensil
+
+Siti, dengan semangat Sherlock Holmes yang kesurupan arwah MacGyver, mengumpulkan sampel: serpihan pensil lembek, rekaman suara lengkingan penghapus (yang anehnya terdengar seperti lagu pop lawas jika diputar terbalik), dan tentu saja, observasi mendetail terhadap rautan yang bergetar.
+
+"Ini bukan asap biasa, Bud," kata Siti, sambil mengendus hati-hati selembar kertas yang baru saja menyerap sedikit asap. "Ini… ini seperti emosi yang dikeringkan dan dijadikan bubuk."
+
+Aku mengangguk setuju, meskipun dalam hati aku tahu teorinya sedikit melenceng, tapi cukup menghibur. Penjelasan yang lebih mendekati kebenaran (menurut pamflet seminar motivasi berjudul "Fisika Kuantum untuk Kebahagiaan Instan" yang kutemukan di perpustakaan) adalah bahwa asap ini adalah semacam aerosol psikoaktif tingkat rendah. Aerosol ini, secara kebetulan yang sangat tidak mungkin, berinteraksi dengan residu grafit, karet sintetis, dan logam murah pada alat tulis, menyebabkan fenomena anomali yang kami saksikan. Tingkat stres kolektif siswa pasca-ujian matematika terberat abad ini rupanya menciptakan kondisi atmosfer yang sempurna bagi aerosol ini untuk… yah, melakukan apa pun yang sedang dilakukannya.
+
+Namun, itu baru sebagian cerita. Sumbernya? Rautan pensil hijau berpendar itu. Dan di sinilah peranku sebagai narator yang-tidak-sepenuhnya-bisa-dipercaya masuk. Aku sebenarnya tahu apa yang terjadi pada rautan itu. Aku melihatnya dengan mata kepalaku sendiri beberapa jam sebelum insiden asap.
+
+Dimas, siswa kelas sebelah yang terkenal karena otaknya bekerja lebih lambat dari koneksi internet di pedalaman, mencoba melakukan hal yang mustahil: meraut spidol permanen hitam menggunakan rautan engkol manual itu. Tentu saja, spidol itu tidak menjadi runcing. Yang terjadi adalah percikan api kecil, suara 'zzzt' yang menyedihkan, dan bau plastik terbakar samar. Rautan itu, yang ternyata (dan ini bagian krusial yang kusimpan sendiri) adalah prototipe gagal dari perusahaan mainan "Ceria Selalu Inc." yang mencoba membuat "Mesin Kabut Mini Rasa Permen Karet" untuk pesta anak-anak, mengalami korsleting fatal. Korsleting itu, dikombinasikan dengan residu kimia dari spidol permanen dan energi stres laten di udara sekolah, menghasilkan reaksi berantai yang memuntahkan aerosol kapur barus-kaus kaki-blueberry tadi.
+
+Kenapa aku tidak bilang? Jujur saja, aku terlalu menikmati kekacauan ini. Melihat Pak Basuki mencoba menyerahkan formulir keluhan kepada gumpalan asap adalah hiburan yang jauh lebih baik daripada pelajaran Fisika tentang hukum termodinamika.
+
+## Epilog: Rautan Pensiun dan Toilet Bersih
+
+Akhirnya, setelah merasa cukup terhibur oleh drama komite KIAT yang menemui jalan buntu dan teori konspirasi yang semakin liar (ada yang mulai menghubungkan asap ini dengan hilangnya kaus kaki Pak Bondan minggu lalu), aku memutuskan untuk "secara tidak sengaja" menemukan bukti kunci. Aku menunjuk rautan hijau itu kepada Pak Slamet, yang langsung mengaitkannya dengan Jin Ifrit gudang (meskipun kali ini dengan nada sedikit ragu).
+
+Singkat cerita, Ceria Selalu Inc. dihubungi. Mereka sangat malu dan segera mengirim teknisi (yang lebih terlihat seperti akuntan yang tersesat) untuk mengambil kembali prototipe gagal mereka, sambil menawarkan voucher diskon 10% untuk produk andalan mereka, "Peluncur Marshmallow Otomatis". Dimas, setelah diinterogasi dengan metode tatapan tajam Bu Ida, akhirnya mengaku dan dijatuhi hukuman standar sekolah: membersihkan toilet guru selama seminggu penuh.
+
+Asap itu perlahan menghilang seiring waktu, mungkin karena efek aerosolnya memudar, atau mungkin karena pengumuman pembatalan ujian susulan matematika minggu depan menurunkan tingkat stres secara drastis. Kehidupan di SMA Harapan Jaya Sekali kembali normal, atau setidaknya, senormal mungkin di tempat di mana rautan pensil bisa menyebabkan krisis asap skala kecil. Dan aku? Aku kembali menjadi pengamat diam, menyimpan cerita sebenarnya untuk diriku sendiri, sambil diam-diam bertanya-tanya alat tulis mana lagi yang akan berulah di kemudian hari. Mungkin spidol papan tulis akan mulai menulis puisi cinta? Siapa tahu. Di sekolah ini, segalanya mungkin terjadi.
+
+---
+**Illustration:** "A dimly lit, smoky school corridor where pencils are drooping like wet noodles, erasers are floating and emitting tiny musical notes, and a large, old-fashioned pencil sharpener mounted on a desk is glowing eerie green and vibrating violently, spewing out thick, comical smoke smelling faintly of mothballs and burnt blueberries, while a clueless janitor tries to sweep the smoke away with a broom."

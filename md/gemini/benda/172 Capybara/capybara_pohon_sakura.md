@@ -1,0 +1,44 @@
+# Misteri Mamalia Mengunyah Flora Musiman
+
+## Seekor Hewan Pengerat dan Kegelisahan Eksistensial Ringan
+
+Bambang "Bams" Suryadi, seorang pria yang kariernya bisa diringkas sebagai "menjaga agar rumput tidak terlalu panjang dan bebek tidak terlalu agresif," menemukan dirinya dalam posisi yang agak membingungkan. Posisi ini secara teknis disebut "Penanggung Jawab Sementara Zona Fauna Introduksi Baru," sebuah jabatan yang terdengar jauh lebih penting daripada kenyataannya, yang pada dasarnya berarti dia harus memastikan seekor kapibara tidak memakan tanaman hias yang mahal. Kapibara itu bernama Ferdinand, sebuah nama yang dipilih oleh komite penamaan hewan taman kota setelah perdebatan sengit selama tiga minggu yang melibatkan argumen tentang konotasi historis, daya tarik populer, dan apakah nama tersebut terdengar cukup "ramah pengerat".
+
+Ferdinand sendiri tampaknya tidak peduli dengan kerumitan penamaannya. Dia adalah makhluk dengan ketenangan filosofis yang mendalam, seolah-olah telah memahami lelucon kosmik alam semesta dan memutuskan itu tidak terlalu lucu, tetapi juga tidak layak untuk dikhawatirkan. Sebagian besar waktunya dihabiskan di bawah satu-satunya pohon sakura di area itu, sebuah anomali botani yang tampaknya mengabaikan kalender dan menumbuhkan beberapa kuntum bunga merah muda pucat sepanjang tahun, seperti seorang tamu pesta yang menolak untuk pulang meskipun musik sudah berhenti dan tuan rumah sudah memakai piyama.
+
+Bams, yang kecurigaaannya terhadap apa pun yang terlalu tenang sudah mendarah daging setelah insiden angsa tahun lalu (jangan tanya), mulai mengamati Ferdinand dengan minat yang dipaksakan. Ada sesuatu yang aneh tentang cara kapibara itu berinteraksi dengan pohon sakura. Itu bukan sekadar tempat berteduh. Rasanya lebih seperti... janji temu.
+
+## Ritual Kelopak dan Birokrasi Arboretum
+
+Pengamatan Bams segera membuahkan hasil, meskipun hasil itu lebih membingungkan daripada mencerahkan. Ferdinand tidak hanya duduk di bawah pohon; dia secara metodis mengunyah kelopak bunga sakura yang jatuh dengan ritme yang aneh dan presisi yang mengkhawatirkan. Bukan sekadar makan, ini lebih mirip partisipasi dalam semacam ritual kuno yang hanya dipahami oleh hewan pengerat semi-akuatik yang kelebihan berat badan. Bams pernah mencoba menghitung pola kunyahannya – dua kelopak cepat, satu lambat, jeda, tiga kelopak cepat – tetapi menyerah ketika menyadari dia lebih peduli pada kebiasaan makan kapibara daripada prospek kenaikan gajinya sendiri.
+
+Keanehan tidak berhenti di situ. Fauna taman lainnya, terutama sekawanan tupai yang tampaknya hidup dalam kondisi kecemasan permanen, mulai menunjukkan perilaku ganjil di sekitar zona Ferdinand. Mereka akan berlarian dalam pola spiral yang rumit di sekitar pohon sakura, berhenti tiba-tiba untuk berceloteh panik ke arah kapibara yang tidak peduli, lalu melesat pergi seolah dikejar oleh hantu pajak.
+
+Sementara itu, kantor pusat administrasi taman, sebuah entitas birokrasi yang tampaknya berfungsi berdasarkan prinsip ketidakefisienan maksimum, mulai membombardir Bams dengan memo. Memo-memo ini, dicetak di atas kertas berwarna salmon yang anehnya menenangkan, berisi instruksi yang semakin tidak masuk akal tentang perawatan Ferdinand. "Pastikan Kapibara Ferdinand mendapatkan paparan sinar matahari pagi setidaknya 17,3 menit, tetapi tidak lebih dari 18,1 menit," bunyi salah satu memo. Memo lain menyarankan "dialog internal terpandu" untuk Ferdinand, lengkap dengan daftar topik yang disarankan, termasuk "refleksi tentang sifat sementara keberadaan" dan "manfaat serat makanan yang cukup." Bams curiga seseorang di kantor pusat terlalu banyak membaca buku self-help murahan.
+
+Puncak kebingungan datang ketika Bams, saat membersihkan dedaunan di sekitar pohon sakura, menemukan serangkaian garis dan lekukan samar di tanah lembab di bawah pohon. Garis-garis itu membentuk pola geometris yang rumit, sesuatu yang tampak seperti diagram sirkuit atau mungkin peta sistem kereta bawah tanah yang sangat tidak efisien. Naluri pertamanya mengatakan Ferdinand yang membuatnya, mungkin dengan moncongnya, tetapi gagasan tentang kapibara yang menggambar diagram teknis terasa sangat tidak masuk akal, bahkan untuk standar taman kota ini. Mungkin itu hanya akar pohon yang aneh, atau mungkin tupai-tupai itu akhirnya benar-benar gila.
+
+## Simfoni Kapibara dan Wahyu yang Meragukan
+
+Suatu sore yang cerah, ketika Bams sedang mempertimbangkan apakah sandwich telur kemarin masih layak dimakan, sesuatu yang benar-benar di luar dugaan terjadi. Ferdinand, yang biasanya hanya mengeluarkan suara mendengkur puas atau geraman rendah ketika diganggu, tiba-tiba mengangkat kepalanya dan mulai mengeluarkan serangkaian nada siulan yang jernih dan kompleks. Itu bukan sekadar siulan acak; itu adalah melodi yang rumit, mengingatkan Bams pada sesuatu yang pernah dia dengar di konser musik klasik yang dia hadiri karena salah mengira itu adalah acara makan gratis. Seperti Bach, tetapi dengan lebih banyak... kapibara di dalamnya.
+
+Saat melodi aneh itu bergema di udara, pohon sakura bereaksi. Batangnya bergetar lembut, lalu lebih keras, dan tiba-tiba, semua bunga yang tersisa meledak dari cabang-cabangnya dalam hujan kelopak merah muda. Tapi kelopak-kelopak itu tidak jatuh begitu saja; mereka berputar dan menari di udara, membentuk pola-pola sekilas yang tampak hampir seperti... simbol? Huruf? Bams menyipitkan mata. Sejenak, dia yakin melihat bentuk yang sama persis dengan diagram misterius yang dia temukan di tanah. Apakah ini semacam komunikasi? Antara kapibara dan pohon?
+
+Tepat ketika otaknya mulai terasa seperti telur orak-arik, mesin faks kuno di kantor lapangannya berderak hidup. Dengan kecepatan glasial, mesin itu memuntahkan selembar kertas berwarna salmon lagi. Kali ini, pesannya begitu absurd sehingga Bams harus membacanya tiga kali.
+
+"PERHATIAN SEMUA STAF," bunyi pesan itu dengan huruf kapital yang mengancam. "BERDASARKAN PROTOKOL DARURAT INTERSPESIES 7-GAMMA: SUBJEK FERDINAND (KAPIBARA) TELAH MENGAKTIFKAN PROTOKOL KONTAK PRIMER. POHON SAKURA (PRUNUS SEROTINA VAR. EXTRA-TEMPORALIS) BERFUNGSI SEBAGAI TRANSMITTER SUAR LOKAL. HARAP JAGA JARAK AMAN 50 METER DAN JANGAN MENAWARKAN CAMILAN APAPUN. INI BUKAN LATIHAN. FERDINAND ADALAH OBSERVER DITUGASKAN DARI KONSORSIUM HEWAN PENGERAT ANTARGALAKSI. SALAM HORMAT, DEPARTEMEN KOORDINASI FLORA & FAUNA."
+
+Di bagian bawah, dengan tulisan tangan yang tergesa-gesa, ditambahkan: "PS: Informasi ini seharusnya bersifat Rahasia Tingkat Kriptonit, tapi sepertinya saya salah pencet tombol 'kirim ke semua'. Tolong abaikan saja. Anggap tidak pernah terjadi. Terutama bagian Antargalaksi."
+
+Bams menatap faks itu, lalu ke Ferdinand yang sekarang sudah berhenti bersiul dan kembali mengunyah kelopak bunga dengan ekspresi bosan yang sama. Pohon sakura itu diam, kelopak-kelopak bunganya tergeletak tak berarti di tanah. Diagram di tanah? Mungkin hanya pola akar yang aneh. Melodi Bach versi kapibara? Mungkin hanya gas perut yang musikal. Konsorsium Hewan Pengerat Antargalaksi? Jelas lelucon konyol dari seseorang di kantor pusat yang punya terlalu banyak waktu luang. Atau... jangan-jangan?
+
+## Kembali ke Normalitas yang Dipertanyakan
+
+Hari-hari berikutnya kembali ke rutinitas yang membosankan. Ferdinand tetap menjadi Ferdinand, tenang, mengunyah, dan sesekali menatap Bams dengan tatapan yang bisa diartikan sebagai kebijaksanaan kuno atau sekadar keinginan untuk wortel yang lebih besar. Pohon sakura itu tetap berbunga secara sporadis, mengabaikan musim seperti biasanya.
+
+Namun, sesuatu telah berubah, setidaknya bagi Bams. Dia tidak bisa lagi melihat kapibara itu tanpa sedikit rasa curiga dan, jujur saja, sedikit rasa hormat yang aneh. Dia mulai meninggalkan wortel ekstra di dekat pohon sakura, hanya untuk berjaga-jaga. Para tupai, di sisi lain, tampaknya telah sepenuhnya menerima status baru Ferdinand; mereka sering terlihat duduk dalam lingkaran khusyuk di sekelilingnya, seolah menunggu instruksi atau mungkin hanya remah-remah.
+
+Bams menghela napas, mengambil formulir permintaan pemeliharaan rutin. Di kolom "Catatan Tambahan," dia ragu sejenak, lalu mengangkat bahu dan menulis: "Mohon pertimbangkan untuk meng-upgrade koneksi Wi-Fi di dekat pohon sakura. Mungkin sinyalnya kurang bagus untuk komunikasi... antargalaksi." Dia tersenyum kecil. Mungkin sedikit absurditas adalah bumbu yang dibutuhkan pekerjaan ini. Setidaknya, itu lebih menarik daripada berdebat dengan angsa.
+
+---
+**Illustration:** "A capybara wearing a tiny, ill-fitting tinfoil hat sits serenely beneath a perpetually blooming cherry blossom tree. Around the tree, frantic squirrels are arranging fallen pink petals into complex geometric patterns on the ground, while a park keeper in the background scratches his head looking utterly confused at a fax machine spewing out a long sheet of paper with alien symbols and the words 'IGNORE THIS - TOP SECRET' visible."

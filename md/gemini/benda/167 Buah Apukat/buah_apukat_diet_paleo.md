@@ -1,0 +1,44 @@
+# Revolusi Hijau Manusia Gua Modern
+
+## Fase Pertama Menuju Kepurbaan
+
+Barnaby Klump bukanlah tipe pria yang mudah terpengaruh tren. Setidaknya, itulah yang selalu dia katakan kepada pantulan dirinya di cermin kamar mandi setiap pagi, tepat sebelum menyisir tiga helai rambut terakhirnya dengan gaya yang dia yakini sebagai "klasik abadi". Namun, ketika internet, dalam kebijaksanaannya yang tak terbatas dan seringkali meragukan, memperkenalkannya pada konsep Diet Paleo, sesuatu dalam diri Barnaby—bagian yang mungkin terakhir kali aktif saat leluhurnya dikejar-kejar *Smilodon*—terbangun.
+
+Masalahnya, pemahaman Barnaby tentang Zaman Paleolitikum sedikit… kabur. Dia membayangkan pria-pria berotot dengan potongan rambut mullet purba, menggerutu sambil memanggang mammoth utuh di atas api unggun, sesekali berhenti untuk memahat kalender di dinding gua. Dan entah bagaimana, melalui serangkaian lompatan logika yang hanya bisa dicapai oleh seseorang yang sangat ingin menurunkan berat badan tanpa benar-benar berolahraga, Barnaby sampai pada kesimpulan tunggal: kunci utama gaya hidup Paleo adalah buah apukat.
+
+Bukan sembarang konsumsi apukat, tentu saja. Berdasarkan artikel yang dia temukan di situs *KebijaksanaanLeluhurSejati.blogspot.co.id* (lengkap dengan latar belakang gif api unggun yang berkedip-kedip), apukat adalah satu-satunya buah yang bertahan tanpa perubahan signifikan sejak zaman es terakhir mencair. Artikel itu, yang ditulis oleh sosok misterius bernama "Guru Ag-Nar si Bijak dari Lembah", mengklaim bahwa manusia gua sejati mengonsumsi setidaknya dua belas apukat sehari untuk mempertahankan "keseimbangan energi primal" mereka. Dua belas. Barnaby merasa tertantang. Ini bukan sekadar diet; ini adalah panggilan leluhur.
+
+## Operasi Apukalisasi Massal
+
+Hari pertama diet apukat Barnaby dimulai dengan antusiasme yang biasanya hanya terlihat pada anak anjing yang baru menemukan gulungan tisu toilet. Sarapannya adalah tiga apukat utuh, ditumbuk kasar dengan garpu (karena sendok terlalu "modern") dan dimakan langsung dari kulitnya. Makan siangnya? Empat apukat lagi, kali ini diblender dengan sedikit air (karena blender, menurut interpretasi longgar Barnaby, meniru proses pengunyahan purba). Makan malam adalah puncak kemegahan Paleo-nya: lima apukat, dipanggang sedikit di atas api kompor gas (lagi-lagi, kompromi modern yang menyakitkan) hingga kulitnya sedikit menghitam.
+
+Dalam beberapa hari, rumah Barnaby mulai menyerupai kuil pemujaan buah hijau berdaging lembut itu. Tumpukan kulit dan biji apukat menggunung di tempat sampah daur ulang, menimbulkan pertanyaan cemas dari petugas kebersihan lingkungan. Lemari esnya hanya berisi apukat. Bahkan vas bunga di meja tamunya kini diisi beberapa biji apukat yang sedang dalam proses bertunas, yang Barnaby sebut sebagai "taman vertikal prasejarah".
+
+Efeknya pada Barnaby sendiri mulai terlihat, meskipun tidak persis seperti yang dia bayangkan. Alih-alih menjadi ramping dan berotot seperti leluhur imajinernya, Barnaby mendapati kulitnya mulai mengembangkan semburat kehijauan yang samar namun tak terbantahkan. Dia juga mulai merasa sangat, sangat tenang. Terlalu tenang. Suatu sore, dia mendapati dirinya menatap segerombolan semut di trotoar selama dua puluh menit penuh, terpesona oleh efisiensi kerja kolektif mereka, sebelum menyadari bahwa dia terlambat untuk janji temu dengan… yah, dia lupa.
+
+## Mata-Mata di Balik Tirai Renda
+
+Perubahan pada Barnaby tidak luput dari perhatian Agnes Periwinkle, tetangganya yang bermata setajam elang dan berhati sepenggosip stasiun radio lokal. Dari balik tirai renda jendelanya, Agnes mengamati transformasi Barnaby dengan campuran kengerian dan keingintahuan yang membara. Tumpukan kulit apukat yang mencurigakan, warna kulit Barnaby yang aneh, dan fakta bahwa dia baru-baru ini terlihat mencoba mengubur biji apukat besar di halaman belakang rumahnya pada tengah malam (Barnaby kemudian menjelaskan itu adalah "ritual kesuburan tanah leluhur"), semuanya mengarah pada satu kesimpulan di benak Agnes: Barnaby Klump telah bergabung dengan sekte buah berbahaya. Atau lebih buruk lagi, dia sedang membangun semacam senjata biologis berbasis apukat.
+
+Agnes mulai mencatat. Setiap pengiriman bahan makanan ke rumah Barnaby (yang secara eksklusif berisi peti-peti apukat), setiap kali Barnaby keluar rumah dengan tatapan mata sedikit kosong dan kulit yang tampak lebih hijau dari hari sebelumnya, semuanya dicatat dalam buku catatan kecil bersampul kulit imitasi merah jambu. Dia bahkan mulai mengumpulkan sampel "bukti"—selembar kulit apukat yang tertiup angin ke halamannya, setetes cairan hijau mencurigakan di trotoar (yang kemungkinan besar hanyalah sisa smoothie Barnaby).
+
+Suatu hari, keberanian Agnes mencapai puncaknya. Dia mencegat Barnaby saat pria itu sedang berusaha memasukkan lima belas apukat ke dalam bagasi mobilnya yang kecil.
+"Barnaby," Agnes memulai, suaranya bergetar karena adrenalin investigatif, "Apa *sebenarnya* yang sedang terjadi? Semua apukat ini… warna kulitmu… apakah kau baik-baik saja? Apakah *mereka* menyanderamu?"
+Barnaby, yang sedang dalam kondisi trans apukat pasca-makan siang, hanya tersenyum lembut. "Agnes, sayangku," katanya dengan suara yang tampak bergema dari kedalaman gua purba (atau mungkin hanya efek terlalu banyak lemak nabati), "Aku tidak pernah merasa lebih baik. Aku sedang menyatu dengan energi bumi. Apukat ini adalah kuncinya. Mereka berbicara padaku."
+Agnes mundur selangkah, matanya melebar. "Berbicara?"
+"Yah, tidak secara harfiah," Barnaby mengklarifikasi, sedikit mengernyit seolah mencoba mengingat detailnya. "Lebih seperti… bisikan nutrisi. Mereka memberitahuku resep sup tulang mammoth yang hilang." Dia mencondongkan tubuh lebih dekat, suaranya menjadi bisikan konspiratif. "Rahasia sebenarnya ada di bijinya, Agnes. Kekuatan leluhur terkunci di sana."
+
+## Pencerahan Hijau yang Berminyak
+
+Investigasi mandiri Agnes, yang melibatkan panggilan telepon panik ke beberapa saluran bantuan diet dan satu sesi konsultasi singkat dengan keponakannya yang belajar biologi, tidak membuahkan hasil. Sementara itu, Barnaby terus menenggelamkan dirinya lebih dalam ke dunia apukat. Dia mulai bereksperimen dengan "resep paleo otentik" yang dia dapatkan dari Guru Ag-Nar via email (yang selalu dijawab dalam waktu kurang dari 30 detik, menunjukkan betapa berdedikasinya sang guru pada murid-muridnya). Resep-resep ini termasuk "Puding Biji Apukat Mentah" (rasanya seperti tanah basah yang pahit) dan "Masker Wajah Lumpur Apukat Primal" (yang membuat wajahnya terasa sangat berminyak dan tetap hijau).
+
+Puncaknya datang ketika Barnaby, dalam upaya untuk "terhubung sepenuhnya dengan esensi apukat", memutuskan untuk tidur di bak mandi yang diisi dengan apukat matang yang ditumbuk. Pengalaman itu, menurut catatannya nanti (ditulis di belakang kwitansi toko bahan makanan), "transendental dan agak licin".
+
+Kebenaran, seperti yang sering terjadi dalam hidup, jauh lebih membosankan dan sedikit lebih kapitalistik daripada teori sekte buah Agnes atau visi mistik Barnaby. Suatu pagi, saat mencoba mengakses *KebijaksanaanLeluhurSejati.blogspot.co.id* untuk resep "Steak Apukat Zaman Batu", Barnaby malah disambut oleh halaman yang sama sekali berbeda. Latar belakang gif api unggun telah diganti dengan logo perusahaan pupuk organik bernama "Avogrow".
+
+Ternyata, "Guru Ag-Nar" adalah bagian dari kampanye pemasaran viral yang sangat cerdik (atau sangat ceroboh) yang dirancang untuk mempromosikan pupuk baru mereka yang dibuat dari limbah industri apukat. Artikel tentang diet paleo dua belas apukat sehari adalah umpan, dirancang untuk menciptakan buzz—meskipun mereka tidak menyangka ada orang yang akan benar-benar mencobanya dengan dedikasi seperti Barnaby. Email balasan cepat? Itu adalah chatbot AI canggih yang diprogram untuk menjawab pertanyaan tentang apukat dengan antusiasme berlebihan.
+
+Barnaby duduk di depan komputernya, dikelilingi oleh bukti fisik dari "pencerahan paleo"-nya—kulit apukat, biji yang bertunas, dan kulitnya sendiri yang masih berwarna hijau zaitun samar. Dia tidak marah. Dia tidak kecewa. Dia hanya merasa… sedikit kembung. Mungkin, pikirnya sambil meraih apukat terdekat untuk dijadikan camilan, leluhur sejati tidak terlalu peduli tentang diet. Mungkin mereka hanya sibuk mencoba untuk tidak dimakan. Dan mungkin, hanya mungkin, satu atau dua apukat sehari sudah lebih dari cukup.
+
+---
+**Illustration:** "A slightly greenish-skinned, bewildered man named Barnaby Klump sitting slumped in a bathtub filled to the brim with mashed avocados, avocado pits scattered around the bathroom floor. Outside the window, a nosy neighbor lady peeks through binoculars with a horrified expression. The overall style is cartoonish and absurdly humorous."

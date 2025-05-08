@@ -1,0 +1,50 @@
+# Pria Yang Tak Sengaja Membeku Tetangga
+
+## Tentang Selasa Pagi dan Teknologi Rumah Tangga yang Meragukan
+
+Barnaby Grumblesole menjalani hidup yang, jika diibaratkan sebagai warna, mungkin akan menjadi krem pucat yang sedikit ternoda kopi. Bukan warna yang menarik perhatian, tapi cukup fungsional untuk dinding kantor akuntan publik kelas menengah ke bawah – tempat Barnaby menghabiskan delapan jam sehari memverifikasi apakah angka-angka benar-benar cocok satu sama lain, sebuah pekerjaan yang memberinya kepuasan setara dengan menemukan kaus kaki yang hilang di laci pakaian dalam.
+
+Selasa pagi itu dimulai seperti Selasa pagi lainnya: dengan alarm yang berbunyi tepat pada pukul 6:17 (Barnaby percaya pada angka ganjil untuk keberuntungan ekstra yang tidak pernah terwujud), secangkir teh yang terlalu panas sehingga membakar lidahnya sedikit (ritual harian), dan kesadaran samar bahwa dunia mungkin akan lebih baik tanpanya, atau setidaknya tanpa kebutuhan untuk mencocokkan angka sebelum sarapan. Namun, Selasa ini sedikit berbeda. Ada kotak besar mengilap di sudut ruang tamunya, berisi VacuMax 9000 Gorgon Edition, sebuah pompa vakum yang dibelinya secara impulsif setelah melihat iklan yang menjanjikan "kebersihan setingkat laboratorium luar angkasa" dan menampilkan seorang wanita tersenyum bahagia sambil menyedot debu dari permukaan bulan (metafora, Barnaby menduga, meskipun dengan teknologi modern, siapa yang tahu?).
+
+Pompa vakum itu sendiri adalah sebuah keajaiban desain minimalis yang agresif. Warnanya perak mengkilap, bentuknya aerodinamis seolah-olah dirancang untuk menembus atmosfer dengan kecepatan tinggi, dan memiliki tombol-tombol yang lebih membingungkan daripada panel kontrol reaktor nuklir skala kecil. Manualnya, setebal novel pendek dan ditulis dalam bahasa yang tampaknya merupakan campuran antara jargon teknis, puisi haiku, dan resep kue yang gagal, tidak banyak membantu. Salah satu fitur unggulannya adalah "Pembersihan Udara Ionik Tingkat Lanjut dengan Spektrum Partikel Terpolarisasi", yang menurut manual akan "merevitalisasi lingkungan mikro Anda pada tingkat sub-atomik, menciptakan oasis ketenangan bebas alergen, mirip dengan kondisi sebelum Big Bang, hanya lebih bersih." Barnaby tidak yakin apa artinya itu, tapi kedengarannya mahal dan canggih.
+
+## Insiden Pak Jenggot dan Kekakuan yang Tidak Diinginkan
+
+Masalah dimulai sekitar pukul 7:30 pagi. Barnaby sedang mencoba fitur baru VacuMax 9000 di dekat jendela ruang tamu, berusaha memahami mengapa ada pengaturan "Debu Filosofis" di samping "Bulu Hewan Peliharaan". Tiba-tiba, dari rumah sebelah, terdengar ledakan musik dangdut koplo dengan volume yang bisa membangunkan orang mati dan membuat mereka ikut berjoget enggan. Itu Pak Jenggot, tetangganya yang memiliki selera musik berbanding terbalik dengan ketebalan jenggotnya yang mengesankan.
+
+Rasa kesal yang murni dan tak terfilter – jenis kekesalan yang hanya bisa dirasakan oleh seseorang yang kedamaian paginya dihancurkan oleh remix gendang elektronik – melonjak dalam diri Barnaby. Sambil menggerutu dan mengarahkan moncong VacuMax 9000 secara tak sadar ke arah rumah Pak Jenggot (lebih sebagai gestur frustrasi daripada niat membersihkan udara tetangga), dia menekan tombol "Max Power Ionize" – karena, yah, kenapa tidak?
+
+Dan kemudian sesuatu yang aneh terjadi. Musik berhenti mendadak. Melalui jendela, Barnaby melihat Pak Jenggot, yang sedang menyiram tanaman kaktusnya di teras, tiba-tiba membeku. Benar-benar membeku. Tangannya terangkat memegang selang air, ekspresi wajahnya campuran antara konsentrasi penyiraman dan kebingungan ringan, posturnya kaku seperti patung taman yang buruk. Air dari selang terus mengalir, membasahi sepatunya yang bermotif macan tutul.
+
+Barnaby mengerjap. Dia melihat ke VacuMax 9000, lalu kembali ke Pak Jenggot. Keheningan terasa begitu pekat, hampir bisa dirasakan seperti beludru berat. Lima detik kemudian, seolah-olah saklar tak terlihat ditekan, Pak Jenggot bergerak lagi, tampak sedikit bingung, melihat ke sepatunya yang basah, lalu melanjutkan menyiram seolah tidak terjadi apa-apa. Musik dangdut kembali menggelegar.
+
+Barnaby mematikan pompa vakumnya. Jantungnya berdebar lebih kencang daripada drum solo di lagu Pak Jenggot. *Apa tadi itu?* pikirnya. *Apakah aku... apakah aku baru saja mengubah Pak Jenggot menjadi batu sejenak?* Gagasan itu begitu absurd sehingga dia hampir tertawa, tapi kengerian dingin menjalari tulang punggungnya. Dia teringat nama edisi pompa vakumnya: Gorgon Edition. Kebetulan? Atau pemasaran yang sangat, sangat spesifik?
+
+## Spiral Paranoia dan Kacamata Hitam di Dalam Ruangan
+
+Selama beberapa hari berikutnya, Barnaby hidup dalam kecemasan yang semakin meningkat. Dia mulai memperhatikan pola yang mengganggu. Setiap kali dia merasa sangat marah atau frustrasi pada seseorang, dan kebetulan VacuMax 9000 berada di dekatnya (atau bahkan hanya dicolokkan ke stopkontak di ruangan yang sama), orang tersebut akan mengalami 'episode kekakuan' singkat yang sama seperti Pak Jenggot. Petugas kasir supermarket yang lamban, pengendara motor yang menyerobot jalurnya, bahkan presenter berita cuaca yang meramalkan hujan padahal Barnaby sudah merencanakan piknik – semuanya pernah menjadi 'patung' sesaat di bawah pengaruh amarah Barnaby (dan, mungkin, ion terpolarisasi).
+
+Dia mulai yakin bahwa dia telah, entah bagaimana, mengembangkan kekuatan Medusa. Bukan rambut ular (syukurlah, itu akan merepotkan saat keramas), tapi tatapan membatu – atau lebih tepatnya, aura kemarahan membatu. Dia mulai menghindari kontak mata, memakai kacamata hitam bahkan di dalam ruangan (yang membuatnya tampak seperti selebriti yang gagal atau seseorang yang baru saja menjalani operasi mata), dan mencoba teknik pernapasan dalam yang dia temukan di pamflet spa murahan. Hasilnya? Dia hanya terlihat seperti orang yang sedang menahan bersin sambil mencoba terlihat misterius.
+
+Dia kembali membaca manual VacuMax 9000, mencari petunjuk tersembunyi. Bagian tentang "Pembersihan Ionik" sekarang tampak lebih menyeramkan: "Peringatan: Jangan arahkan langsung ke makhluk hidup pada pengaturan maksimum saat mengalami gejolak emosi negatif, karena dapat menyebabkan disrupsi sementara pada medan bio-elektromagnetik lokal, yang termanifestasi sebagai... yah, Anda akan tahu jika itu terjadi. Nikmati udara bersih Anda!" Manual itu lebih mirip disclaimer dukun daripada instruksi alat elektronik.
+
+## Eksperimen Terkendali dan Penemuan yang Mengejutkan (dan Sedikit Mengecewakan)
+
+Didorong oleh keputusasaan dan keinginan untuk tidak secara tidak sengaja mengubah seluruh populasi kotanya menjadi pajangan taman, Barnaby memutuskan untuk melakukan eksperimen. Dia menunggu sampai petugas parkir yang sama menyebalkannya, yang selalu memberinya tiket karena parkir tiga sentimeter melewati garis putih, muncul.
+
+Pertama, Barnaby menatap petugas itu dengan kemarahan terkonsentrasi, sambil memastikan VacuMax 9000 mati total dan tercabut dari stopkontak. Tidak terjadi apa-apa, selain petugas itu menatap balik dengan curiga.
+
+Kedua, dia mencolokkan VacuMax 9000, menyalakannya pada pengaturan "Debu Filosofis" (yang paling tidak mengancam), dan kembali memelototi petugas parkir dengan intensitas penuh. Lagi-lagi, tidak ada. Petugas itu hanya menulis tiket dengan lebih cepat.
+
+Ketiga, dengan tangan gemetar, Barnaby menyetel VacuMax 9000 ke "Max Power Ionize" dan, tanpa melihat langsung, membiarkan gelombang kemarahannya pada ketidakadilan sistem perparkiran mengalir deras. Dia melirik sekilas. Bingo! Petugas parkir itu membeku, pena di udara, mulut sedikit terbuka, ekspresi ketidakpedulian birokratis terpatri di wajahnya. Lima detik kemudian, dia bergerak lagi, tampak sedikit pusing, lalu menyerahkan tiket kepada Barnaby seolah-olah pembekuan sementara adalah bagian normal dari pekerjaannya.
+
+Barnaby tidak pernah merasa begitu lega dan konyol pada saat yang bersamaan. Dia tidak memiliki kekuatan Medusa. Dia hanya memiliki pompa vakum yang terlalu kuat dan dirancang dengan buruk oleh insinyur yang mungkin menganggap efek samping mitologis sebagai fitur tersembunyi yang lucu. VacuMax 9000 Gorgon Edition bukanlah alat pembersih, melainkan senjata pembeku sementara yang diaktifkan oleh emosi negatif.
+
+## Kesimpulan yang Tidak Terlalu Klimaks
+
+Barnaby mencoba mengembalikan pompa vakum itu ke toko. Penjelasan panjang lebarnya tentang "efek pembekuan sementara yang diinduksi oleh kemarahan dan ion terpolarisasi" disambut dengan tatapan kosong dan saran untuk memeriksa ulang kabelnya. Garansi jelas tidak mencakup "transformasi sementara menjadi patung akibat fitur produk."
+
+Akhirnya, Barnaby menyerah. VacuMax 9000 Gorgon Edition kini mendekam di gudang bawah tanahnya, terbungkus kain lap tua dan diberi label tulisan tangan: "POMPA VAKUM. JANGAN DIGUNAKAN SAAT MARAH. ATAU SAAT SENANG. ATAU SEDIH. SEBAIKNYA JANGAN DIGUNAKAN SAMA SEKALI." Hidupnya kembali ke warna krem pucat yang familiar, meskipun sekarang dia sedikit lebih waspada terhadap diskon besar alat elektronik dan selalu memastikan untuk benar-benar tenang sebelum menyalakan penyedot debu lamanya yang berisik dan tidak efisien. Karena terkadang, teknologi yang kurang canggih adalah pilihan yang jauh lebih aman, terutama jika Anda cenderung mudah kesal pada tetangga yang menyetel dangdut koplo terlalu keras. Dan mungkin, hanya mungkin, mitos kuno hanyalah laporan bug dari teknologi masa depan yang bocor ke masa lalu. Siapa tahu?
+
+---
+**Illustration:** "A middle-aged man in a slightly-too-tight beige cardigan recoiling in wide-eyed horror from a ridiculously sleek, chrome vacuum cleaner humming ominously with faint blue sparks, while in the background through a window, his neighbor wearing a loud leopard-print shirt is frozen mid-watering a cactus, hose still spraying water onto his shoes, looking like a startled garden gnome."

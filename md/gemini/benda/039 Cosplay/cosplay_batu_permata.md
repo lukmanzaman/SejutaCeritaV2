@@ -1,0 +1,46 @@
+# Kegemparan Kristal Kostum Karnaval
+
+## Sebuah Kekeliruan Kolosal di Pusat Konvensi
+
+Pusat Konvensi Megah Nusantara (PKMN), sebuah bangunan yang lebih sering diingat karena toiletnya yang secara misterius selalu kehabisan tisu tepat di saat paling dibutuhkan daripada acara-acaranya yang spektakuler, hari itu menjadi tuan rumah bagi sebuah fenomena yang hanya bisa dijelaskan sebagai hasil dari konspirasi kosmik, atau lebih mungkin, kesalahan fatal pada sistem pemesanan berbasis disket yang dijalankan oleh satu-satunya komputer Commodore 64 yang masih berfungsi di kota itu. Secara bersamaan, PKMN dijadwalkan untuk menyelenggarakan dua acara yang sangat, sangat berbeda: "Simposium Tahunan Batuan Beku dan Permata Pilihan ke-47" (dikenal di kalangan geologis sebagai "Pesta Kerikil") dan "Konvensi Kostum Kolosal: Edisi Epik Pahlawan Palsu" (atau "Kumpul Bocah Aneh Berbaju Ketat").
+
+Brenda, manajer operasional PKMN yang energinya tampak bersumber dari campuran kafein murni dan keputusasaan eksistensial level rendah, berusaha keras memisahkan kedua kelompok ini. Usahanya melibatkan penggunaan tali beludru merah lusuh, beberapa pot tanaman plastik yang tampak depresi, dan tatapan tajam yang diharapkan bisa menghalau para penggemar mineralogi menjauh dari para ksatria berbaju zirah kardus, dan sebaliknya. Tentu saja, usahanya sama efektifnya dengan mencoba menggembalakan kucing menggunakan seruling.
+
+## Pertemuan Antara Batu dan Baju Aneh
+
+Di tengah kekacauan inilah Barnaby Bakpao, seorang pemuda yang dedikasinya pada seni kostum hanya dilampaui oleh ketidakmampuannya membedakan antara fantasi dan fakta (atau antara lem super dan selai kacang, pada satu insiden malang tahun lalu), melenggang masuk. Barnaby mengenakan kostum andalannya: "Imperator Obsidian, Penguasa Dimensi Dolomit," sebuah mahakarya yang melibatkan banyak sekali aluminium foil, dua bola pingpong yang dicat emas untuk pelindung bahu, dan helm yang terbuat dari ember bekas cat yang dimodifikasi secara kreatif. Yang kurang dari kostumnya adalah "Kristal Kekuatan Kalsit," properti permata pusatnya, yang terakhir terlihat terjepit di antara jok bus kota nomor 42.
+
+Saat menyusuri lorong yang penuh sesak oleh para geolog paruh baya yang berdebat sengit tentang inklusi feldspar dan para peri hutan remaja yang berdebat lebih sengit lagi tentang kanonitas episode terbaru serial anime *Pedang Pelangi Pembasmi Pluto*, mata Barnaby (yang mengintip dari balik celah sempit di helm embernya) tertuju pada sebuah etalase berkilauan di area "Pesta Kerikil". Di sana, di atas bantal beledu berwarna ungu muram, tergeletak sebuah batu permata seukuran telur angsa, berkilauan dengan cahaya internal yang tampak tidak wajar dan sedikit mencurigakan. Batu itu adalah "Berlian Biru Bintaro," sebuah spesimen legendaris yang terkenal bukan hanya karena kejernihan dan warnanya yang unik, tetapi juga karena kecenderungannya untuk menyebabkan gangguan sementara pada sinyal Wi-Fi di sekitarnya dan, menurut legenda urban yang belum terverifikasi, membuat pemakainya tiba-tiba fasih berbahasa Swahili dialek pesisir.
+
+"Aha!" seru Barnaby dalam hati, suaranya menggema di dalam helm embernya. "Kristal Kekuatan Kalsit-ku! Pasti terjatuh dari tasku dan seseorang yang baik hati meletakkannya di sini!" Logika ini, tentu saja, mengabaikan fakta bahwa Kristal Kekuatan Kalsit buatannya terbuat dari resin akrilik dan glitter, bukan karbon padat berusia jutaan tahun. Dengan kelincahan mengejutkan bagi seseorang yang terbungkus aluminium foil, Barnaby menyelinap ke dekat etalase. Melihat tidak ada yang memperhatikan (para geolog terlalu sibuk memeriksa urat kuarsa pada batu yang tampak membosankan, sementara para cosplayer sedang berfoto selfie massal), ia dengan cepat menukar Berlian Biru Bintaro dengan sebuah kerikil berbentuk menarik yang ia temukan di tempat parkir tadi pagi. Kerikil itu memiliki bercak hijau yang samar-samar mirip wajah Elvis Presley jika dilihat dari sudut tertentu sambil sedikit menyipitkan mata.
+
+## Kepanikan Para Pencinta Permata
+
+Profesor Reginald Rumple, kurator pameran permata dan seorang pria yang tekanan darahnya berkorelasi langsung dengan nilai karat batu terdekat, adalah orang pertama yang menyadari pertukaran tersebut. Pekikannya melengking tinggi, cukup untuk memecahkan kacamata seorang kolektor akik di dekatnya dan menyebabkan kebingungan sesaat di antara sekelompok cosplayer bertema alien serangga yang mengira itu adalah panggilan kawin spesies mereka.
+
+"Berliannya! Berlian Biru Bintaro! Hilang!" jerit Profesor Rumple, wajahnya memerah seperti batu rubi berkualitas rendah. Kepanikan menyebar di antara para ahli permata seperti api di toko kembang api. Mereka tahu bahaya yang mengintai. Bukan hanya nilai intrinsik berlian itu yang luar biasa, tetapi juga efek sampingnya yang aneh. Tanpa penanganan khusus, siapa pun yang memegangnya terlalu lama berisiko mengalami perubahan kepribadian minor, seperti keinginan tak tertahankan untuk merajut penutup teko atau keyakinan bahwa semua burung dara diam-diam bekerja untuk dinas pajak.
+
+Brenda, sang manajer, datang tergopoh-gopoh, clipboard-nya teracung seperti perisai. "Tenang, tenang!" katanya dengan nada yang sama sekali tidak menenangkan. "Mungkin hanya salah taruh? Coba cek di bawah meja?" Profesor Rumple hanya bisa menatapnya dengan pandangan ngeri, seolah Brenda baru saja menyarankan agar Mona Lisa mungkin terselip di belakang sofa.
+
+## Kekuatan Kristal yang Tak Terduga
+
+Sementara itu, Barnaby, yang kini merasa kostum Imperator Obsidian-nya lengkap, berjalan gagah melintasi area konvensi kostum. Ia menggenggam erat Berlian Biru Bintaro (yang ia anggap sebagai Kristal Kekuatan Kalsit), merasa kekuatannya (yang sebenarnya hanya efek plasebo dicampur sedikit radiasi aneh dari berlian) mengalir melalui sarung tangan foilnya. Anehnya, hal-hal ganjil mulai terjadi di sekelilingnya. Wig seorang cosplayer putri duyung tiba-tiba melayang beberapa senti di udara. Sistem suara yang sedang memutar musik J-Pop ceria mendadak beralih ke lagu mars pemakaman Prusia abad ke-18. Dan beberapa peserta yang berdandan sebagai vampir gothic mengeluh tentang keinginan mendadak untuk makan acar timun.
+
+Barnaby, tentu saja, tidak menyadari semua ini. Dia terlalu sibuk berlatih pose heroik di depan cermin kamar mandi pria, mengagumi bagaimana "Kristal Kekuatan Kalsit"-nya berkilauan begitu meyakinkan di bawah lampu neon yang berkedip-kedip.
+
+## Konfrontasi Klimaks di Panggung Kostum
+
+Puncak acara "Konvensi Kostum Kolosal" adalah kontes kostum. Barnaby, dengan penuh percaya diri, naik ke atas panggung, mengacungkan Berlian Biru Bintaro ke arah penonton yang bersorak (beberapa di antaranya kini berbicara dalam bahasa Swahili yang terpatah-patah). Tepat saat ia hendak menyampaikan pidato kemenangannya yang telah ia latih (yang sebagian besar berisi ancaman kosong kepada "Pasukan Fosil Fana"), Profesor Rumple menerobos kerumunan, diikuti oleh Brenda dan sekelompok kecil geolog yang tampak panik.
+
+"Berhenti!" teriak Profesor Rumple, menunjuk berlian di tangan Barnaby. "Itu bukan mainan! Itu artefak geologis yang tak ternilai dan berpotensi mengganggu jaringan seluler!"
+
+Barnaby mengerutkan kening di dalam helmnya. "Ah, Profesor Kerikil! Kau pasti iri dengan kehebatan Kristal Kekuatan Kalsit-ku!" balasnya, salah mengira kepanikan sang profesor sebagai kritik terhadap keakuratan propertinya. "Lihatlah kilaunya! Bukankah ini replika yang sempurna?"
+
+"Re-Replika?" gagap Profesor Rumple. "Anak muda, itu..."
+
+Sebelum Profesor Rumple bisa menjelaskan lebih lanjut tentang struktur kristal tetragonal dan risiko inheren dari memegang artefak yang teradiasi secara aneh, Barnaby tersandung kabel mikrofon yang tergeletak sembarangan. Ia terhuyung, dan Berlian Biru Bintaro terlepas dari genggamannya, terbang melintasi panggung dalam lengkungan yang anggun, dan mendarat dengan aman—hampir secara ajaib—di dalam topi tinggi milik seorang pria yang berdandan sebagai pesulap era Victoria, yang kebetulan sedang membungkuk untuk mengambil kelinci palsunya yang jatuh.
+
+Kerikil berbentuk wajah Elvis Presley kemudian ditemukan di etalase berlian, menyebabkan kebingungan ilmiah selama bertahun-tahun. Barnaby, meskipun gagal total dalam menjaga propertinya, secara mengejutkan memenangkan penghargaan "Penggunaan Aluminium Foil Paling Inovatif". Profesor Rumple membutuhkan liburan panjang dan dosis obat penenang yang signifikan. Brenda hanya menuang kopi lagi ke termosnya yang sudah kosong, bergumam tentang perlunya sistem pemesanan yang tidak melibatkan unggas. Dan di suatu tempat di kota, seorang pesulap amatir menemukan dirinya tiba-tiba memiliki pengetahuan mendalam tentang tata bahasa Swahili dan keinginan aneh untuk merajut.
+
+---
+**Illustration:** "A chaotic convention hall scene split down the middle. On one side, stuffy geologists peer at rocks with magnifying glasses. On the other side, brightly colored cosplayers pose dramatically. In the center, a panicked convention manager with a clipboard tries to separate a geologist fainting dramatically from a clueless cosplayer in a shiny foil costume who is proudly holding aloft a ridiculously large, glowing blue gemstone, oblivious to the floating wigs and confused-looking attendees dressed as elves and vampires around him."

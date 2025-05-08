@@ -1,0 +1,98 @@
+# Babad Benda Tajam dan Hidung Peramal Cuaca
+
+Di Desa Runcing Sejahtera, ketajaman ujung pensil bukanlah sekadar preferensi, melainkan sebuah filosofi hidup yang dianut dengan keseriusan setara upacara minum teh di negeri antah berantah. Di tengah komunitas unik ini, Profesor Panggul Unggul, seorang pensiunan ahli semiotika perabot rumah tangga, menemukan sebuah rautan pensil antik yang memicu wabah keganjilan bernama Sindrom Serutan Sentimental, mengubah desa menjadi panggung komedi observasi tentang hubungan manusia dengan benda mati dan imajinasinya sendiri.
+
+## Bab I: Penemuan di Lorong Barang Bekas
+
+Desa Runcing Sejahtera terletak di lembah yang diapit dua bukit kembar bernama Bukit Kanan Tumpul dan Bukit Kiri Lancip. Nama-nama ini, tentu saja, bukan kebetulan. Penduduk desa memiliki obsesi kolektif terhadap segala sesuatu yang berujung runcing, terutama pensil. Mereka mengadakan lomba meruncingkan pensil tahunan, memiliki museum yang didedikasikan untuk serutan pensil bersejarah, dan bahkan gosip terhangat seringkali berkisar pada siapa yang baru saja berhasil mencapai sudut keruncingan 17,8 derajat yang legendaris pada pensil HB kesayangannya.
+
+Di jantung komunitas eksentrik ini hiduplah Profesor Panggul Unggul. Setelah pensiun dari karier akademisnya yang cemerlang (disertasinya berjudul "Makna Tersembunyi di Balik Kenop Pintu yang Sedikit Longgar"), Profesor Panggul mengabdikan dirinya pada studi pensil dan perangkat pendukungnya. Suatu Selasa pagi yang cerah, saat sedang menelusuri lorong-lorong berdebu di Toko Kelontong Pak Kumat (yang juga merangkap sebagai balai desa tidak resmi dan tempat penitipan ayam sesekali), matanya tertumbuk pada sebuah objek mungil berkilauan di bawah tumpukan kalender kuda lumping kedaluwarsa.
+
+Itu adalah sebuah rautan pensil. Tapi bukan sembarang rautan. Benda itu terbuat dari logam aneh berwarna perunggu kehijauan, dihiasi ukiran rumit yang tampak seperti perpaduan antara pola batik Megamendung dan diagram sirkuit radio transistor era 1960-an. Bentuknya agak menyerupai miniatur bekicot yang sedang merenungkan nasib alam semesta. Tidak ada merek, tidak ada petunjuk asal-usul, hanya aura misterius dan, jika Profesor Panggul tidak salah dengar, dengungan samar berfrekuensi rendah yang seolah berkata, "Runcingkan aku, jika kau berani."
+
+Tentu saja, Profesor Panggul, yang adrenalinnya terpacu oleh penemuan alat tulis antik lebih dari secangkir kopi tubruk paling pekat sekalipun, segera membelinya. Pak Kumat, sang pemilik toko, hanya menggaruk-garuk kepalanya yang ditumbuhi rambut lebih lebat dari hutan Amazon mini. "Oh, yang itu? Saya kira itu pemberat kertas berbentuk aneh. Ambil saja, Prof. Gratis. Anggap saja bonus karena kemarin Profesor berhasil menebak dengan benar zodiak ayam jago saya."
+
+Profesor Panggul membawa pulang artefak barunya dengan perasaan campur aduk antara girang dan sedikit waswas, seolah baru saja mengadopsi hewan peliharaan eksotis yang mungkin bisa melipat ruang dan waktu jika diberi makan jenis serutan yang salah.
+
+## Bab II: Gejala Pertama yang... Meruncing
+
+Setibanya di rumah studinya yang dipenuhi rak-rak buku filsafat, tumpukan kertas berisi sketsa detail ujung pensil, dan koleksi rautan dari berbagai era (termasuk satu yang terbuat dari tulang ikan paus purba, konon katanya), Profesor Panggul tidak sabar untuk mencoba rautan barunya. Ia memilih sebatang pensil kayu Cedar Himalaya langka (hadiah dari korespondensi panjangnya dengan seorang pertapa Tibet yang juga penggemar alat tulis).
+
+Dengan hati-hati, ia memasukkan ujung pensil ke lubang rautan misterius itu. Seketika, dengungan samar tadi meningkat menjadi senandung lembut yang harmonis. Rautan itu bekerja dengan presisi luar biasa, menghasilkan serutan tipis nan elegan yang melingkar sempurna seperti gaun pesta Cinderella versi mikro. Ujung pensil yang dihasilkan begitu tajam, begitu sempurna, hingga Profesor Panggul merasa bisa menggunakannya untuk membelah atom atau setidaknya menulis catatan kaki yang sangat, sangat kecil.
+
+Namun, keajaiban tidak berhenti di situ. Saat Profesor Panggul mengamati tumpukan serutan yang baru saja ia hasilkan, sesuatu yang aneh terjadi. Ia mulai merasakan dorongan kuat yang tak tertahankan untuk... mengkategorikan serutan-serutan itu. Bukan berdasarkan ukuran atau warna kayu, melainkan berdasarkan *mood*.
+
+"Ah, yang ini," gumamnya pada diri sendiri sambil memungut sehelai serutan melingkar, "terlihat agak melankolis, mungkin teringat masa lalunya sebagai pohon." Ia meletakkannya di tumpukan 'Serutan Sedih'. "Kalau yang ini," ia mengambil serutan lain yang sedikit lebih kaku, "jelas-jelas optimis, penuh harapan akan kalimat-kalimat hebat yang akan ditulisnya." Serutan itu masuk ke tumpukan 'Serutan Ceria'. Tak lama kemudian, mejanya dipenuhi tumpukan-tumpukan kecil berlabel 'Serutan Gelisah', 'Serutan Sarkastik', 'Serutan Bingung Arah', dan bahkan 'Serutan yang Merasa Biasa Saja Hari Ini'.
+
+Pada awalnya, Profesor Panggul menganggap ini hanyalah efek samping dari kekagumannya pada rautan baru tersebut. Semacam euforia pecinta alat tulis. Namun, gejala aneh lainnya segera menyusul. Keesokan harinya, ia mendapati dirinya hanya bisa berkomunikasi melalui pantun atau syair pendek tentang grafit dan kayu. Ketika istrinya, Ibu Laksmi Sudut Siku, bertanya apakah ia mau sarapan nasi goreng atau bubur ayam, Profesor Panggul menjawab, "Wahai istriku, pelita kalbu / Grafit hitam di ujung rindu / Nasi goreng bolehlah ditunggu / Namun bubur, ah, tak perlu."
+
+Ibu Laksmi hanya menghela napas. Ia sudah terbiasa dengan keanehan suaminya, tapi berbicara dalam syair sepanjang hari adalah level baru bahkan untuk Profesor Panggul. Puncak keganjilan terjadi pada sore hari ketika mendung mulai menggantung di langit Desa Runcing Sejahtera. Profesor Panggul tiba-tiba berdiri tegak, mengangkat jari telunjuknya ke udara, dan mengumumkan dengan nada serius, "Hidung kiriku berdenyut tiga kali. Ini pertanda hujan akan turun dalam 27 menit, dengan intensitas sedang hingga lebat, disertai angin dari arah Barat Laut yang membawa aroma bunga kenanga layu."
+
+Anehnya, prediksinya tepat. Hujan turun persis 27 menit kemudian, dengan aroma kenanga layu yang samar tercium. Profesor Panggul kemudian menjelaskan kepada istrinya yang termangu bahwa kemampuan barunya ini terkait langsung dengan tingkat keruncingan pensil terdekat. Semakin runcing pensil di sekitarnya, semakin akurat prediksi cuaca dari lubang hidung kirinya.
+
+Malam itu, setelah merenung panjang di antara tumpukan serutan pensil yang kini telah dikatalogkan berdasarkan genre sastra (ada 'Serutan Fiksi Ilmiah', 'Serutan Drama Romantis', dll.), Profesor Panggul Unggul mendiagnosis dirinya sendiri. Ia menamakannya: Sindrom Serutan Sentimental. Sebuah kondisi, menurut teorinya, yang dipicu oleh interaksi unik antara medan bio-elektrik manusia dengan frekuensi resonansi spesifik dari rautan perunggu kehijauan misterius itu.
+
+## Bab III: Wabah Tawa atau Tangis?
+
+Berita tentang "Sindrom Serutan Sentimental" menyebar di Desa Runcing Sejahtera lebih cepat daripada gosip tentang siapa yang menggunakan rautan elektrik curang dalam lomba meruncing tahunan. Reaksi penduduk desa terbagi. Sebagian menganggap Profesor Panggul hanya sedikit... yah, lebih Panggul dari biasanya. Sebagian lagi merasa terinspirasi.
+
+Pak Bejo Tukang Pos, misalnya, setelah mendengar cerita Profesor Panggul (yang disampaikan dalam bentuk soneta epik selama setengah jam), tiba-tiba merasa bahwa setiap surat yang diantarnya memiliki kepribadian. Ia mulai berbicara pada amplop-amplop ("Tenang, surat tagihan listrik, kau akan segera sampai ke tujuanmu yang menyebalkan") dan menolak mengantar kartu pos bergambar pantai karena merasa kasihan pada pasir yang mungkin merasa kesepian.
+
+Lain lagi dengan Bu Parmi Penjual Jamu. Ia mulai meracik jamu baru bernama "Jamu Anti Serutan Galau", yang bahannya terdiri dari jahe, kunyit, dan serutan pensil 2B yang sudah direndam air doa selama tiga purnama. Khasiatnya? Menurut Bu Parmi, jamu itu bisa membuat peminumnya lebih memahami perasaan benda-benda tumpul di sekitarnya. Efek sampingnya termasuk keinginan kuat untuk memoles gagang pintu dan berbicara dengan nada datar seperti penyiar berita cuaca.
+
+Namun, tokoh yang paling terpengaruh oleh berita sindrom ini adalah Nona Lenting Kelingking. Nona Lenting adalah hipokondriak kronis desa tersebut. Setiap kali ada penyakit baru yang muncul di berita (atau bahkan di novel fiksi), ia yakin seratus persen bahwa ia mengidapnya. Ia pernah yakin menderita penyakit tidur abadi setelah menonton film "Puteri Saljuh dan Tujuh Kurcaci" versi parodi, dan pernah pula mengklaim terkena kutukan Firaun setelah salah membaca label pada sekotak teh celup Mesir.
+
+Mendengar tentang Sindrom Serutan Sentimental, Nona Lenting merasa *harus* mendapatkannya. Itu terdengar begitu eksotis, begitu puitis, begitu... *unik*. Ia mulai mencoba meniru gejala Profesor Panggul. Ia mencoba berbicara dalam pantun, tapi yang keluar malah terdengar seperti instruksi manual mesin cuci yang salah terjemahan. Ia mencoba mengkategorikan debu di rumahnya berdasarkan tingkat kebosanan, tapi akhirnya malah bersin-bersin hebat. Ia bahkan mencoba menggunakan lubang hidung kanannya untuk memprediksi harga cabai di pasar, tapi yang terjadi hanya hidungnya tersumbat.
+
+Kegagalan ini membuatnya semakin bertekad. Ia memutuskan bahwa satu-satunya cara untuk benar-benar tertular sindrom ini adalah dengan menggunakan rautan pensil keramat milik Profesor Panggul. Misinya pun dimulai: mendapatkan akses ke artefak pemicu sindrom tersebut.
+
+Sementara itu, Dokter Dendam Asmara, satu-satunya dokter di Desa Runcing Sejahtera (namanya adalah warisan dari kakek buyutnya yang seorang penyair patah hati, bukan indikasi praktik medisnya), mulai merasa pusing. Semakin banyak warga yang datang ke kliniknya mengeluhkan gejala-gejala aneh: Pak Sastro mengaku penggarisnya tiba-tiba bisa bernyanyi lagu keroncong sumbang, Ibu Wati bersumpah penghapusnya mulai memberikan nasihat keuangan yang buruk.
+
+Dokter Dendam, seorang pria pragmatis yang percaya pada sains dan obat batuk sirup, mencoba menerapkan diagnosis konvensional. Ia menduga ini adalah kasus histeria massal atau mungkin efek samping dari terlalu banyak menghirup uap cat tembok baru di balai desa. Ia meresepkan vitamin, menyarankan lebih banyak jalan pagi, dan bahkan sempat mempertimbangkan untuk mengadakan seminar tentang bahaya imajinasi berlebihan. Namun, jauh di lubuk hatinya, ia merasa ada sesuatu yang lebih ganjil sedang terjadi di Desa Runcing Sejahtera. Sesuatu yang berbau kayu Cedar dan sedikit ironi.
+
+## Bab IV: Eskalasi Serutan dan Teori Konspirasi Kayu
+
+Profesor Panggul Unggul, alih-alih merasa terganggu oleh "wabah" yang terinspirasi olehnya, justru semakin tenggelam dalam penelitiannya. Ia mulai mengembangkan teori-teori yang semakin rumit tentang Sindrom Serutan Sentimental. Ia berhipotesis bahwa rautan itu bukan sekadar alat, melainkan semacam "kondensator emosi kayu". Menurutnya, setiap kali pensil diraut, rautan itu menyerap sisa-sisa "memori pohon" dan "aspirasi grafit" yang kemudian ditransmisikan ke pengguna melalui getaran sub-sonik.
+
+"Ini menjelaskan segalanya!" serunya pada suatu sore kepada koleksi rautan antiknya yang lain (yang hanya diam membisu, mungkin karena terbuat dari plastik). "Kemampuan meramal cuaca hidung kiri adalah manifestasi dari kepekaan pohon terhadap perubahan atmosferik, sedangkan dorongan mengkategorikan serutan adalah cerminan dari struktur hierarkis hutan!"
+
+Ia bahkan mulai menulis sebuah makalah berjudul "Ontologi Serutan: Sebuah Studi Kasus Psiko-Xilologi Akibat Rautan Perunggu Misterius". Ia berencana mengirimkannya ke jurnal filsafat ternama, atau mungkin ke majalah hobi pertukangan kayu, ia belum memutuskan.
+
+Sementara itu, Nona Lenting Kelingking semakin nekat dalam usahanya mendapatkan rautan keramat. Ia mencoba menyuap Profesor Panggul dengan sekotak pensil warna edisi terbatas yang diklaim bisa melukis mimpi. Profesor Panggul menolak dengan sopan (dalam bentuk haiku, tentu saja): *Warna memang indah / Tapi rautanku kini / Jiwaku menyatu.*
+
+Nona Lenting kemudian mencoba menyamar sebagai petugas sensus alat tulis, berharap bisa masuk ke rumah Profesor dan menukar rautan itu dengan rautan plastik biasa saat sang profesor lengah. Rencananya gagal total ketika Profesor Panggul malah mengajaknya berdiskusi selama dua jam tentang perbedaan filosofis antara pensil H dan pensil B, yang membuat Nona Lenting tertidur di sofa ruang tamu.
+
+Di sisi lain, Dokter Dendam Asmara mulai melakukan "penelitian" versinya sendiri. Ia mengumpulkan sampel serutan pensil dari berbagai warga (termasuk beberapa helai 'Serutan Ceria' dari meja Profesor Panggul, yang ia ambil diam-diam). Ia mencoba menganalisisnya di bawah mikroskop tuanya, berharap menemukan mikroba aneh atau spora jamur halusinogen. Hasilnya nihil. Serutan itu tampak seperti serutan biasa, hanya saja beberapa di antaranya terlihat... lebih rapi dari biasanya.
+
+Frustrasi, Dokter Dendam mulai mengembangkan teorinya sendiri. Mungkin ini bukan penyakit, tapi semacam... *upgrade* kognitif kolektif? Mungkinkah penduduk Desa Runcing Sejahtera sedang berevolusi menjadi spesies baru yang memiliki hubungan simbiosis dengan alat tulis? Teori ini membuatnya merinding sekaligus sedikit bangga. Ia bahkan mulai membayangkan menulis buku self-help berjudul "Runcingkan Pikiranmu, Runcingkan Hidupmu".
+
+Situasi semakin memanas ketika muncul kelompok sempalan di desa yang dipimpin oleh Pak Hardjo Si Skeptis (pekerjaannya sehari-hari adalah memastikan sudut-sudut meja di desa benar-benar 90 derajat). Kelompok ini menolak teori Sindrom Serutan Sentimental. Mereka percaya bahwa rautan itu sebenarnya adalah alat mata-mata canggih yang diselundupkan oleh desa tetangga, Desa Tumpul Sentosa, untuk mencuri rahasia teknik meruncing superior Desa Runcing Sejahtera. Dengungan samar itu, menurut mereka, adalah sinyal transmisi data. Mereka mulai mengadakan patroli malam, mencari sinyal-sinyal mencurigakan yang dipancarkan oleh rautan atau pensil yang baru diraut.
+
+## Bab V: Klimaks di Pertigaan Runcing dan Resolusi Tumpul
+
+Ketegangan di Desa Runcing Sejahtera mencapai puncaknya pada hari diadakannya "Musyawarah Keruncingan Darurat" di Pertigaan Runcing, titik pertemuan tiga jalan utama desa yang, tentu saja, membentuk sudut-sudut tajam. Profesor Panggul datang membawa rautan keramatnya di atas bantal beludru merah, siap mempresentasikan temuan terbarunya tentang hubungan antara bentuk serutan dan pola migrasi burung layang-layang.
+
+Dokter Dendam Asmara hadir dengan membawa grafik dan diagram yang menunjukkan peningkatan tajam dalam penggunaan kata sifat puitis di kalangan pasiennya. Kelompok Pak Hardjo Si Skeptis datang membawa alat pendeteksi logam buatan sendiri yang terus berbunyi bip tanpa alasan jelas. Nona Lenting Kelingking menyelinap di kerumunan, matanya terpaku pada rautan di atas bantal beludru, menunggu kesempatan emas.
+
+Saat Profesor Panggul sedang menjelaskan teorinya tentang "resonansi xilo-semantik" (yang disambut anggukan bingung dari sebagian besar hadirin), Nona Lenting melihat celah. Dengan kelincahan mengejutkan seorang hipokondriak yang termotivasi, ia melesat maju, menyambar rautan dari bantal, dan berlari menuju tokonya Pak Kumat, berteriak, "Sindrom ini milikku! Akhirnya aku akan menjadi unik!"
+
+Terjadilah pengejaran paling absurd dalam sejarah Desa Runcing Sejahtera. Profesor Panggul (berteriak dalam syair), Dokter Dendam (meneriakkan diagnosis sementara), Pak Hardjo (meniup peluit sambil mengacungkan pendeteksi logamnya), dan separuh penduduk desa mengejar Nona Lenting yang berlari sambil mencoba meraut pensil alisnya dengan rautan curian.
+
+Pengejaran berakhir dramatis di depan Toko Kelontong Pak Kumat. Nona Lenting tersandung kaleng kerupuk udang yang diletakkan sembarangan (oleh ayam jago Pak Kumat, kemungkinan besar). Rautan perunggu itu terlepas dari genggamannya, terbang melayang di udara dalam gerakan lambat sinematik, dan mendarat dengan bunyi 'pluk' lembut di atas tumpukan karung berisi gabah.
+
+Hening sejenak. Semua mata tertuju pada rautan itu. Tiba-tiba, rautan itu bergetar hebat. Dengungannya berubah menjadi melodi riang yang samar-samar terdengar seperti lagu ulang tahun versi sumbang. Kemudian, dari lubang rautan, bukan serutan, melainkan kepulan asap berwarna pelangi tipis keluar, membawa aroma seperti campuran antara kayu manis, ozon setelah badai, dan kaus kaki bersih.
+
+Asap itu menyebar perlahan ke seluruh kerumunan. Saat asap itu memudar, sesuatu yang aneh terjadi. Atau lebih tepatnya, sesuatu yang *tidak* aneh terjadi. Profesor Panggul tiba-tiba berhenti bersyair dan bertanya dengan nada normal, "Eh, maaf, ada yang lihat kacamataku?" Pak Bejo Tukang Pos menatap tumpukan surat di tangannya dan bergumam, "Kenapa aku tadi bicara pada amplop ini ya?" Bu Parmi Penjual Jamu tiba-tiba merasa jamu serutannya terasa agak... aneh. Nona Lenting Kelingking berdiri, menepuk-nepuk debu di bajunya, dan mengeluh sakit pinggang biasa, tanpa embel-embel sindrom eksotis.
+
+Sindrom Serutan Sentimental lenyap secepat kemunculannya. Seolah-olah kepulan asap pelangi itu adalah semacam 'reset pabrik' untuk imajinasi kolektif desa.
+
+Apa yang terjadi pada rautan itu? Pak Kumat, setelah memastikan tidak ada yang terluka (kecuali harga diri Nona Lenting), memungut rautan itu. "Oh, ini," katanya sambil mengamatinya. "Saya ingat sekarang. Ini bukan rautan pensil. Ini bagian dari kotak musik mainan rusak yang dulu dijual keponakan saya. Pantesan bunyinya aneh."
+
+Ternyata, 'rautan keramat' itu hanyalah mekanisme pemutar musik yang kebetulan memiliki lubang seukuran pensil. Ukiran rumit itu? Goresan iseng keponakan Pak Kumat. Dengungan itu? Mungkin sisa-sisa pegas yang macet. Kemampuannya meraut? Murni kebetulan belaka, bilahnya mungkin aus sedemikian rupa sehingga pas untuk meruncingkan pensil.
+
+Desa Runcing Sejahtera kembali normal. Atau setidaknya, senormal desa yang terobsesi dengan ujung pensil. Profesor Panggul kembali meneliti kenop pintu, meskipun sesekali ia masih mencoba meramal cuaca dengan hidungnya (hasilnya tidak akurat lagi). Dokter Dendam membakar semua grafiknya dan kembali meresepkan vitamin. Nona Lenting Kelingking kini yakin ia menderita alergi langka terhadap gabah. Pak Hardjo menyalahkan semuanya pada sinyal ponsel yang buruk.
+
+Rautan—atau lebih tepatnya, kotak musik rusak berbentuk rautan—itu akhirnya digunakan oleh Pak Kumat sebagai ganjal pintu tokonya. Kadang-kadang, jika angin bertiup dengan sudut yang tepat, masih terdengar dengungan samar dari arah toko, seolah mengingatkan penduduk Desa Runcing Sejahtera tentang minggu-minggu ganjil ketika sebuah benda logam kecil berhasil meruncingkan imajinasi mereka hingga ke titik paling absurd. Dan di suatu tempat, sehelai 'Serutan Melankolis' mungkin masih tersimpan di laci meja Profesor Panggul, menjadi saksi bisu sebuah epidemi imajiner.
+
+---
+**Illustration:** "An ornate, oddly shaped bronze pencil sharpener resembling a snail contemplating the universe, resting precariously on a velvet cushion held by Professor Panggul Unggul (an elderly Indonesian man with spectacles and slightly wild hair), who is reciting poetry. In the background, Nona Lenting Kelingking (a woman with wide, eager eyes) peeks from behind a stack of philosophical books about doorknobs, ready to snatch the sharpener. Pencil shavings categorized by mood ('sad', 'cheerful', 'sarcastic') litter the Professor's desk. The setting is a study filled with books and pencil diagrams."

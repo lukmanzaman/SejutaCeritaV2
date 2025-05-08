@@ -1,0 +1,44 @@
+# Prosedur Pelicinan Partikel Padat
+
+## Departemen Distribusi Debu dan Derivatifnya
+
+Barnaby Buttercup menatap tumpukan batu di mejanya dengan tatapan yang biasanya diperuntukkan bagi laporan pajak akhir tahun atau prospek makan siang bersama bibi buyutnya yang tuli. Ini bukan sembarang batu. Ini adalah Spesimen LR-7B/alpha, batch pertama dari Inisiatif Dokumentasi Litik Akuatik, atau IDLA, sebagaimana para petinggi di lantai 12 dengan bangga menyebutnya dalam memo setebal 40 halaman yang baru saja mendarat di mejanya dengan bunyi gedebuk yang mengkhawatirkan.
+
+Departemen Distribusi Debu dan Derivatifnya, tempat Barnaby menghabiskan delapan jam terbaik (atau setidaknya paling terjaga) dalam hidupnya setiap hari, baru-baru ini mendapat mandat baru: mengkatalogkan setiap batu dari dasar Sungai Serpentine yang mengalir malas di belakang gedung kementerian. Mengapa? Memo itu berbicara panjang lebar tentang "sinergi geo-organisasional", "optimalisasi sumber daya alam terdekat", dan "peningkatan moral melalui integrasi elemen terestrial dalam alur kerja harian". Barnaby menerjemahkannya sebagai: Seseorang yang sangat penting mungkin melihat batu saat berjalan-jalan dan berpikir, "Hei, itu bisa jadi formulir baru!"
+
+Tugas Barnaby, seperti yang dijabarkan dalam sub-bagian 4, paragraf 12, ayat (c), adalah "Melakukan Verifikasi Tekstur Primer dan Kategorisasi Morfologis Awal" menggunakan Kit Integrasi Batu Sungai Standar (KIBSS). KIBSS, yang duduk dengan menyedihkan di sudut mejanya, berisi: satu kaca pembesar murah dengan bekas sidik jari yang mencurigakan, sepasang pinset yang terlalu besar untuk batu kerikil tetapi terlalu kecil untuk apa pun yang lebih besar, sebuah palu geologi mini yang tampak lebih cocok untuk memecahkan kacang kenari daripada batu, dan yang paling penting, setumpuk Formulir Batu-17B (Revisi 4.2).
+
+## Alat Tulis Menghadapi Alam
+
+Formulir Batu-17B adalah sebuah mahakarya birokrasi. Ia menanyakan hal-hal seperti "Indeks Kelicinan Relatif (Skala 1-10, 1=Kasar Seperti Amplas, 10=Licin Seperti Janji Politisi)", "Potensi Pantulan Cahaya Spekular (Ya/Tidak/Mungkin)", dan "Estimasi Tingkat Keacuhan Terhadap Gravitasi". Ada juga bagian untuk menempelkan sampel debu batu (diperoleh menggunakan palu mini dan kehati-hatian tingkat tinggi) menggunakan selotip standar kantor (Tipe III, Bening, Non-Reflektif).
+
+Barnaby mengambil batu pertama, Spesimen LR-7B/alpha-001. Bentuknya tidak menarik, warnanya abu-abu kusam, dan teksturnya... yah, seperti batu. Dia menatap formulir, lalu ke batu, lalu ke stapler di mejanya. Stapler itu, model Swingline klasik berwarna merah cerah, tampak menatapnya balik dengan pandangan menghakimi. Bisakah stapler digunakan untuk menilai indeks kelicinan? Mungkin jika dia mencoba menstaples batunya? Ide buruk.
+
+Dia meraih *hole puncher*-nya. Mungkin dia bisa membuat lubang identifikasi unik pada batu itu? Dia menekannya sekuat tenaga. Hasilnya: tidak ada lubang di batu, tetapi ada lekukan berbentuk bulan sabit yang menarik di permukaan *hole puncher*-nya. Dia mencatat ini di bagian "Observasi Tambahan" pada formulir: "Menunjukkan resistensi signifikan terhadap perforasi standar kantor."
+
+Selanjutnya, label. Barnaby memiliki *label maker* canggih yang bisa mencetak dalam delapan font berbeda dan menyertakan simbol-simbol tidak berguna seperti manusia salju dan hati. Dia dengan susah payah mengetik "LR-7B/alpha-001" dan menempelkannya pada batu. Label itu langsung terkelupas. Dia mencoba lagi dengan lem super dari laci pribadinya (secara teknis melanggar peraturan penggunaan perekat non-standar). Label itu menempel, tetapi jarinya juga ikut menempel pada batu. Setelah perjuangan singkat yang melibatkan banyak gumaman dan penggunaan pinset KIBSS secara tidak konvensional, jari Barnaby bebas, meskipun sedikit lebih kasar dari sebelumnya.
+
+## Konspirasi Kerikil
+
+Seminggu berlalu dalam kabut abu-abu pengarsipan batu. Meja Barnaby mulai menyerupai pantai mini pasca-tsunami. Rekan-rekannya mulai berbisik. Brenda dari Akuntansi bersumpah salah satu batu di mejanya bersinar redup saat dia menumpahkan kopi paginya. Kevin dari Logistik mengklaim dia mendengar batu-batu itu berbisik tentang strategi pengoptimalan rantai pasokan saat dia lembur.
+
+Sebuah memo baru beredar: "Peringatan Keamanan Tingkat Rendah: Potensi Aktivitas Mineral Tidak Biasa". Rupanya, seseorang di lantai atas telah membaca laporan geologi lama tentang Sungai Serpentine yang menyebutkan kemungkinan adanya kandungan mineral langka yang tidak signifikan secara komersial tetapi "berpotensi menarik secara estetika". Ini adalah umpan merah klasik birokrasi. Tiba-tiba, semua orang menjadi ahli geologi amatir, memeriksa batu mereka dengan kaca pembesar KIBSS, berharap menemukan batu keberuntungan yang akan membebaskan mereka dari monotonnya Formulir Batu-17B. Kecurigaan merajalela. Batu-batu yang lebih halus atau berwarna sedikit berbeda menjadi objek intrik kantor. Barnaby mendapati dirinya mengunci laci mejanya di malam hari, khawatir seseorang akan mencuri Spesimen LR-7B/gamma-042 miliknya yang memiliki urat kuarsa yang samar-samar menarik.
+
+## Titik Puncak Petrologi Perkantoran
+
+Puncaknya datang pada hari Selasa yang basah. Hujan deras di luar membuat Sungai Serpentine meluap sedikit, mengirimkan gelombang kecil air berlumpur ke tempat parkir basement. Bersamaan dengan itu, sistem pendingin udara gedung, yang terkenal rewel dan tampaknya memiliki dendam pribadi terhadap kenyamanan manusia, memutuskan untuk mati total. Kantor menjadi panas, lembap, dan berbau seperti tanah basah dan keputusasaan.
+
+Di tengah kekacauan ini, Barnaby sedang mencoba menggunakan penjepit kertas untuk mengukur "diameter rata-rata" sebuah batu yang sangat tidak rata. Penjepit kertas itu terlepas, terbang melintasi ruangan, dan mengenai potret Direktur Jenderal tepat di hidungnya. Tidak ada yang memperhatikan di tengah keriuhan tentang AC dan banjir kecil.
+
+Kemudian, datanglah memo terakhir hari itu, dibawa oleh seorang kurir internal yang tampak sama basahnya dengan batu-batu di meja Barnaby. Isinya singkat dan brutal: "MEMO PENTING: Proyek IDLA Ditangguhkan Sementara. Audit mendesak mengenai alokasi sumber daya perekat dan potensi kontaminasi silang antara spesimen mineral dan perlengkapan kantor standar. Semua batu harus dikembalikan ke Sungai Serpentine sesegera mungkin sesuai dengan Prosedur Dispersi Akuatik PD-3 (terlampir)."
+
+Ternyata, seluruh proyek IDLA bukanlah hasil dari pemikiran strategis tingkat tinggi atau penemuan mineral langka. Itu dimulai karena Herbert Finsbury, Wakil Asisten Direktur Urusan Internal Sementara, salah membaca email dari istrinya. Alih-alih membaca "Jangan lupa beli *rock salt* (garam batu) untuk jalan masuk," dia membacanya sebagai "Kita harus mengumpulkan *river rocks* (batu sungai) untuk jalan masuk," dan entah bagaimana, melalui serangkaian kesalahpahaman birokrasi yang spektakuler dan upaya seorang manajer menengah untuk tampak proaktif, itu berubah menjadi mandat kementerian. Audit dipicu bukan karena pemborosan waktu atau sumber daya, tetapi karena seseorang di Keuangan menyadari lonjakan penggunaan selotip sebesar 300% dan berasumsi ada pencurian perlengkapan kantor besar-besaran.
+
+## Kembali ke Arus
+
+Barnaby menatap tumpukan batu yang kini tidak berharga, Formulir Batu-17B yang setengah terisi, dan *hole puncher*-nya yang terluka. Dia mengambil batu terdekat, Spesimen LR-7B/delta-113, yang cukup halus dan pas di telapak tangannya. Untuk sesaat, dia mempertimbangkan untuk menyimpannya sebagai pemberat kertas.
+
+Kemudian, dia mengangkat bahu. Dengan keanggunan yang lahir dari absurditas murni, dia membuka jendela (pelanggaran peraturan lain, tetapi siapa yang peduli sekarang?) dan melemparkan batu itu keluar. Batu itu terbang melintasi tempat parkir yang tergenang air dan mendarat dengan bunyi 'plop' yang memuaskan di genangan lumpur, secara teknis lebih dekat ke Sungai Serpentine daripada sebelumnya. Satu selesai, tinggal beberapa ribu lagi. Mungkin dia bisa menggunakan stapler untuk melontarkannya lebih jauh? Itu patut dicoba.
+
+---
+**Illustration:** "A bewildered office worker, Barnaby Buttercup, sitting at a desk completely overflowing with river stones of various sizes, attempting to staple a label onto a particularly round, smooth stone using a bright red Swingline stapler that looks visibly strained. In the background, another office worker peers suspiciously at a dull grey rock through a cheap magnifying glass. Standard office supplies like paperclips and hole punchers are scattered amongst the stones. The scene should look bureaucratic, slightly damp, and utterly absurd."

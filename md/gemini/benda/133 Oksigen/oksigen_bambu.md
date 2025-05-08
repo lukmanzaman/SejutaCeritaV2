@@ -1,0 +1,48 @@
+# Regulasi Respirasi Rumpun Riuh
+
+## Bab Satu: Di Mana Udara Menjadi Komoditas Kena Pajak
+
+Semuanya dimulai pada hari Selasa yang sangat biasa, jenis Selasa di mana satu-satunya peristiwa penting biasanya adalah truk sampah yang datang terlambat tiga jam dari jadwal, menimbulkan debat filosofis singkat di antara warga kompleks perumahan Griya Asri Sejahtera III mengenai efisiensi manajemen limbah perkotaan. Namun, Selasa kali ini berbeda. Selasa kali ini membawa pengumuman. Bukan sembarang pengumuman, melainkan pengumuman yang membuat orang-orang berhenti sejenak dari kegiatan rutin mereka—seperti mengeluh tentang harga telur atau mempertanyakan pilihan gaya rambut tetangga—dan mulai mempertanyakan kewarasan kolektif para pembuat kebijakan.
+
+Pemerintah Kota, dalam kebijaksanaannya yang tak terbatas (dan sering kali membingungkan), telah memperkenalkan Pajak Oksigen Hirupan, atau POH. Idenya, yang dijelaskan dalam pamflet setebal 28 halaman dengan diagram alir yang lebih rumit dari sirkuit otak cacing tanah, adalah bahwa setiap warga negara bertanggung jawab atas oksigen yang mereka konsumsi dari atmosfer bersama. Pamflet itu meyakinkan bahwa ini adalah langkah maju menuju keberlanjutan fiskal dan kesadaran lingkungan, meskipun tidak ada yang benar-benar mengerti bagaimana memajaki sesuatu yang tidak terlihat bisa menyelamatkan lapisan ozon atau menyeimbangkan anggaran.
+
+Budi Pangaribuan, seorang pria yang hidupnya didedikasikan untuk menemukan cara paling efisien memindahkan angka dari satu kolom ke kolom lain dalam spreadsheet, membaca pengumuman itu dengan tingkat ketidakpercayaan yang biasanya hanya ia cadangkan untuk laporan pengeluaran klien yang mengklaim biaya "riset pasar" di kedai kopi eksotis selama tiga minggu berturut-turut. Memajaki udara? Sungguh? Apa selanjutnya? Pajak gravitasi? Iuran keanggotaan klub planet Bumi?
+
+## Bab Dua: Bambu Sebagai Solusi Fiskal dan Respiratori
+
+Tentu saja, seperti masalah rumit yang diciptakan birokrasi pada umumnya, ada solusi rumit yang menyertainya. Warga bisa mendapatkan keringanan pajak—bahkan pembebasan total—jika mereka menanam dan merawat spesies bambu tertentu di halaman rumah mereka: *Bambusa Respiratorius Magnificus* varietas X7-Alpha, atau lebih dikenal sebagai BSX7A. Spesies ini, menurut klaim pemerintah yang didukung oleh studi setebal bantal sofa dari Institut Penelitian Vegetasi Udara (yang kebetulan baru didirikan tiga minggu sebelumnya), mampu memproduksi "Oksigen Kualitas Premium Terfiltrasi Secara Alami" dalam jumlah yang signifikan, cukup untuk mengimbangi jejak karbon pernapasan satu keluarga standar (standar yang definisinya juga tercantum dalam lampiran pamflet, melibatkan rumus kompleks yang memperhitungkan jumlah hewan peliharaan, frekuensi mendengkur, dan kecenderungan menghela napas saat menonton berita).
+
+Masalah bagi Budi Pangaribuan bukan hanya pada absurditas konsep tersebut. Masalah utamanya adalah Budi alergi serbuk sari bambu. Bukan alergi ringan seperti bersin sesekali. Ini adalah jenis alergi epik yang mengubah wajahnya menjadi balon merah gatal dan membuat sistem pernapasannya memutuskan untuk mogok kerja total. Memiliki BSX7A di halamannya sama saja dengan mengundang seekor badak pemarah untuk tidur di ranjangnya.
+
+Sementara itu, tetangganya, Pak Joko, seorang pensiunan yang hobinya berganti setiap tiga bulan (sebelumnya ia terobsesi dengan merpati pos, lalu bonsai, lalu merakit kapal dalam botol), menyambut peraturan baru ini dengan antusiasme seorang martir yang baru menemukan tujuan hidup. Dalam semalam, halaman Pak Joko yang tadinya rapi dengan rumput jepang sintetis berubah menjadi hutan bambu mini. Ia bahkan mulai mengenakan topi caping dan berbicara dengan aksen petani subsisten, meskipun ia menghabiskan sebagian besar waktunya menonton tutorial YouTube tentang "Teknik Pemupukan Bambu Organik Menggunakan Ampas Kopi Bekas".
+
+## Bab Tiga: Teori Konspirasi dan Pasar Gelap Bibit
+
+Kepanikan melanda Griya Asri Sejahtera III. Harga bibit BSX7A yang asli—yang hanya bisa didapatkan dari distributor tunggal yang ditunjuk pemerintah, PT. Flora Oksigenika Lestari (yang dewan direksinya secara kebetulan mirip dengan daftar donatur kampanye walikota)—meroket hingga setara dengan harga ginjal sehat di pasar gelap organ (metaforis, tentu saja... mungkin).
+
+Ini, tentu saja, memicu munculnya pasar gelap bibit BSX7A palsu. Orang-orang menjual potongan bambu biasa yang dicat hijau sedikit lebih cerah, atau bahkan batang tebu yang ujungnya diruncingkan, diklaim sebagai "BSX7A Kualitas Super Grade B". Seorang pria bahkan mencoba menjual sapu ijuk bekas dengan janji bahwa jika ditanam terbalik, ia akan tumbuh menjadi bambu ajaib.
+
+Budi, dalam keputusasaannya, mencoba mencari celah. Dia menghabiskan berjam-jam mempelajari pamflet 28 halaman itu, mencari definisi ambigu, kontradiksi logis, atau sekadar salah ketik yang bisa dieksploitasi. Dia bahkan berkonsultasi dengan Profesor Agastya, seorang "ilmuwan independen" lokal yang laboratoriumnya berada di garasi rumahnya dan lebih sering menghasilkan ledakan kecil daripada penemuan ilmiah.
+
+Profesor Agastya, setelah memeriksa sampel daun BSX7A (yang didapat Budi dengan susah payah dari halaman Pak Joko saat tengah malam, menghindari tatapan curiga seekor kucing oranye yang sepertinya bekerja sebagai satpam tidak resmi kompleks), mengemukakan teori yang melibatkan medan bio-elektromagnetik bambu, resonansi Schumann, dan pengaruhnya terhadap persepsi petugas pajak. "Intinya," simpul Profesor Agastya sambil menyeka jelaga dari kacamatanya, "bukan oksigennya, Nak Budi. Ini soal *getarannya*." Budi memutuskan untuk tidak bertanya lebih lanjut.
+
+## Bab Empat: Desingan Aneh dan Kebenaran yang Lebih Aneh
+
+Budi mulai memperhatikan sesuatu yang aneh. Bukan hanya bersin-bersinnya yang semakin parah setiap kali angin bertiup dari arah rumah Pak Joko. Tapi juga suara. Pada malam hari, ketika kompleks menjadi sunyi kecuali suara jangkrik dan dengkuran kolektif warga, rumpun bambu BSX7A milik Pak Joko mengeluarkan suara mendesing bernada tinggi yang samar. Awalnya Budi mengira itu tinnitus akibat stres memikirkan pajak udara, tetapi suara itu terlalu konsisten, terlalu... *disengaja*.
+
+Suatu malam, didorong oleh rasa ingin tahu dan dosis antihistamin yang cukup untuk menenangkan seekor gajah kecil, Budi menyelinap lagi ke halaman Pak Joko. Dia membawa alat perekam suara tuanya. Suara desingan itu memang berasal dari bambu-bambu itu. Ketika dia mendekat, dia juga menyadari sesuatu yang lain: ada serangga-serangga kecil berpendar yang mengerubungi batang bambu, tertarik oleh desingan itu. Serangga yang belum pernah ia lihat sebelumnya.
+
+Penelitian lebih lanjut (melibatkan penyuapan seorang pegawai magang di Dinas Pertamanan dengan donat tiga lusin) mengungkap sebuah memo internal yang bocor. Memo itu berasal dari Departemen Pengendalian Hama dan Vektor Penyakit, bukan dari Institut Penelitian Vegetasi Udara. Isinya tentang proyek percontohan "Pengendalian Populasi Nging-Nging Nokturnal (spesies baru lalat pengganggu tidur) Menggunakan Resonator Akustik Berbasis Tumbuhan". Rupanya, BSX7A adalah hasil rekayasa genetika bukan untuk oksigen, tetapi untuk mengeluarkan suara ultrasonik yang menarik lalat Nging-Nging agar mereka berkumpul di satu tempat, di mana mereka kemudian (secara teori) akan dimangsa oleh predator alami yang juga akan tertarik ke sana (meskipun predator alaminya belum berhasil diidentifikasi atau dibiakkan).
+
+Pajak Oksigen Hirupan dan klaim oksigen premium hanyalah kedok rumit untuk mendanai dan mendistribusikan "perangkap lalat" sonik ini secara massal tanpa menimbulkan kepanikan publik tentang infestasi lalat Nging-Nging atau kegagalan proyek pengendalian hama yang mahal.
+
+## Bab Lima: Resolusi yang Tidak Memuaskan dan Bersin Terakhir
+
+Kebenaran akhirnya terungkap, bukan melalui investigasi heroik Budi, tetapi karena seorang auditor internal pemerintah menyadari bahwa formulir POH dicetak dengan kode warna Pantone yang salah (biru langit #87CEEB alih-alih biru ozon #B0E0E6), yang secara otomatis membatalkan seluruh peraturan berdasarkan sub-bagian 14b ayat 3c tentang Standarisasi Warna Dokumen Resmi.
+
+Pajak Oksigen Hirupan dibatalkan secepat ia diumumkan. Warga Griya Asri Sejahtera III dibiarkan dengan halaman penuh bambu BSX7A yang kini secara resmi tidak berguna kecuali sebagai pengundang lalat Nging-Nging (yang populasinya justru meledak karena predator alaminya tidak pernah muncul). Pak Joko kembali ke hobi lamanya, kali ini beternak jangkrik aduan. PT. Flora Oksigenika Lestari diam-diam berganti nama menjadi PT. Solusi Akustik Serangga.
+
+Budi Pangaribuan, meskipun lega karena tidak perlu membayar pajak untuk bernapas atau menanam sumber alerginya, mendapati dirinya terjebak dalam ironi terakhir. Kompleks perumahannya kini dipenuhi desingan aneh setiap malam dan awan lalat Nging-Nging yang berpendar. Dia masih bersin-bersin hebat, tetapi setidaknya sekarang dia tahu alasannya sedikit lebih rumit daripada sekadar menghirup udara. Udara, seperti yang ia pelajari, memang gratis. Hanya saja, konsekuensi dari mencoba meregulasinya bisa sangat, sangat mahal—dan sering kali sangat, sangat bodoh.
+
+---
+**Illustration:** "A man sneezing violently, face red and swollen, amidst a miniature bamboo forest crammed into a suburban front yard. Next to him, a neighbor wearing a ridiculous farmer's hat and rubber boots enthusiastically waters a bamboo stalk with a watering can shaped like a tax form. Tiny, glowing insects swarm around the bamboo, emitting faint musical notes. In the background, a sign reads: 'Griya Asri Sejahtera III - Formerly Oxygen Tax Exempt Zone (Terms and Conditions Apply)'."

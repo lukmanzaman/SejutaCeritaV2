@@ -1,0 +1,48 @@
+# Mencari Logika di Lubang Hitam Administratif
+
+## Departemen yang Hampir Tidak Ada dan Printer yang Terlalu Ada
+
+Departemen Pengarsipan Keluhan Terdampar (DPKT) adalah entitas birokrasi yang begitu mengambang dalam ketidakpentingannya sehingga gedungnya, sebuah struktur beton abu-abu yang tampak seperti hasil perkawinan paksa antara bunker Perang Dingin dan tempat parkir bertingkat yang gagal, sering kali menghilang dari peta kota digital tanpa alasan jelas. Para pegawainya, termasuk Barnaby Buttondown, seorang Arsiparis Tingkat Pratama (yang berarti tugas utamanya adalah memastikan debu di rak arsip tidak membentuk ekosistem baru yang dominan), telah lama menerima nasib mereka sebagai roda penggerak dalam mesin administrasi yang bahkan tidak yakin apakah mesin itu sendiri masih terhubung ke sesuatu yang lebih besar.
+
+Satu-satunya denyut kehidupan—atau setidaknya, bukti aktivitas mekanis—di DPKT berasal dari sudut ruangan yang remang-remang. Di sana bersemayam Printer Tua Berisik (PTB) model LX-300+, sebuah artefak teknologi dari zaman ketika komputer masih berwarna krem dan suara mesin cetak bisa digunakan sebagai metode interogasi ringan. PTB adalah satu-satunya printer yang tersisa di departemen, bukan karena efisiensinya, tetapi karena formulir keluhan got rangkap tujuh standar pemerintah hanya bisa dicetak dengan benar oleh mesin purba ini, atau setidaknya itulah yang dikatakan oleh manual prosedur setebal batu bata yang terakhir diperbarui pada tahun 1998. Suaranya—sebuah simfoni kertakan, deritan, dan hentakan jarum pada pita karbon—adalah *soundtrack* resmi keputusasaan birokratis DPKT.
+
+Masalah dimulai ketika Barnaby, saat melakukan tugasnya yang paling mendebarkan minggu itu (memilah tumpukan laporan keluhan got berdasarkan tingkat kebasahannya), menyadari sesuatu yang aneh. Cetakan dari PTB, selain menampilkan teks keluhan standar seperti "bau tak tertahankan menyerupai kaus kaki politisi yang terlupakan" atau "suara gemericik misterius di malam hari, mungkin konspirasi kadal raksasa", juga dihiasi pola titik-titik acak yang membentuk konstelasi abstrak di margin kertas. Awalnya, Barnaby mengira itu hanya pita karbon yang sekarat, sebuah metafora yang terlalu pas untuk departemen itu sendiri. Namun, pola itu berubah setiap hari, dan yang lebih mengkhawatirkan, Kepala Sub-Bagian Arsip Bau dan Lumpur (sebuah jabatan yang benar-benar ada) mulai mengeluh bahwa pola titik-titik itu tampak *berkorelasi* dengan laporan penyumbatan got terbaru yang semakin parah dan mengeluarkan aroma yang, bahkan menurut standar got, sangat inovatif dalam kengeriannya.
+
+## Aroma Birokrasi dan Realitas Bawah Tanah
+
+Dipersenjatai dengan memo resmi yang dicetak (tentu saja) oleh PTB dengan pola titik-titik baru yang menyerupai rasi bintang Pinguin Kebingungan, Barnaby diperintahkan untuk berkoordinasi dengan Dinas Tata Air dan Fauna Bawah Tanah (DTAFBT). Di sana, ia bertemu Guntur Selokan, seorang petugas lapangan veteran yang wajahnya tampak seperti peta topografi medan perang lumpur dan matanya menyimpan kearifan seseorang yang telah menatap terlalu lama ke dalam jurang—atau setidaknya, ke dalam lubang got.
+
+Guntur adalah antitesis Barnaby. Jika Barnaby hidup di dunia kertas berdebu dan klip penyatu yang berkarat, Guntur adalah penguasa dunia bawah tanah yang lembap, gelap, dan dihuni oleh hal-hal yang sebaiknya tidak dibayangkan saat makan siang. "Jadi," Guntur memulai, suaranya serak seperti kerikil yang digerus di bawah sepatu bot karetnya, "Kalian di DPKT akhirnya menyadari bahwa dunia tidak hanya terdiri dari formulir rangkap tujuh?"
+
+Barnaby, sedikit terintimidasi oleh aura Guntur yang seolah bisa mencium bau birokrasi dari jarak seratus meter, menjelaskan masalah pola titik-titik misterius dan korelasinya dengan penyumbatan dan bau aneh. Guntur mendengus. "Bau aneh? Di saluran got? Itu bukan berita, Nak. Itu fitur standar. Tapi pola titik-titik... itu baru." Guntur mengeluarkan peta saluran got kota yang lebih mirip karya seni abstrak daripada panduan navigasi, penuh coretan, simbol aneh, dan noda yang tidak ingin diketahui asal-usulnya. "Bau terakhir yang dilaporkan," Guntur menunjuk satu titik di peta dengan jari bersarung tangannya, "memiliki nuansa *bouquet* belerang halus dengan sentuhan keju busuk dan keputusasaan eksistensial ringan. Sangat tidak biasa, bahkan untuk Sektor Tujuh-Gamma."
+
+## Ekspedisi ke Perut Beton Kota
+
+Tidak ada jalan lain. Investigasi harus dilakukan di *locus delicti*, atau dalam bahasa Guntur, "turun ke sarang masalah". Dengan enggan, Barnaby mengenakan pakaian pelindung DTAFBT yang membuatnya terlihat seperti astronot yang tersesat dalam film horor anggaran rendah. Turun melalui lubang got yang menganga seperti mulut neraka versi pipa ledeng, mereka memasuki dunia lain.
+
+Saluran got ternyata bukan sekadar pipa beton berisi air kotor. Itu adalah labirin lembap yang bergema dengan suara tetesan air dan gumaman pipa yang tidak jelas. Dindingnya dilapisi lapisan lendir berwarna-warni yang berkilauan samar di bawah sorot senter mereka. Guntur bergerak dengan keanggunan seekor hewan pengerat raksasa yang tahu persis di mana harus menginjak agar tidak tenggelam dalam endapan misterius.
+
+Setelah berjalan (atau lebih tepatnya, menyeret kaki) selama apa yang terasa seperti tiga siklus pemilu, Guntur berhenti. "Ini dia," katanya, menyinari dinding terdekat. Dan di sana, terukir pada lapisan lendir kehijauan, adalah pola titik-titik yang sama persis dengan yang tercetak di laporan Barnaby pagi itu. "Ini bukan coretan biasa," gumam Guntur. "Ini... ini seperti... cetakan dot matrix alami."
+
+## Resonansi Pita Karbon dan Pertumbuhan Eksplosif Ganggang Purba
+
+Kembali di permukaan, diiringi aroma got yang kini melekat permanen pada serat pakaian dan jiwanya, Barnaby mendengarkan teori Guntur yang semakin liar. "Aku pernah membaca jurnal penelitian bawah tanah yang obskur," kata Guntur, membersihkan lumpur dari telinganya dengan obeng kecil. "Ada jenis ganggang purba di sistem got kita, *Algae burocratia*, biasanya dorman. Tapi sangat sensitif terhadap getaran frekuensi rendah tertentu."
+
+Barnaby mengerutkan kening. "Jadi, kau bilang..."
+
+"Printermu!" seru Guntur, matanya berbinar dengan cahaya penemuan yang gila. "LX-300+ itu! Getarannya saat mencetak, kertakan jarumnya! Itu mengirimkan resonansi melalui fondasi gedung, merambat lewat pipa, dan tepat mengenai frekuensi yang membangunkan *Algae burocratia*! Ganggang itu tumbuh gila-gilaan, menyumbat pipa, dan entah bagaimana... *meniru* pola titik-titik yang diterimanya di dinding lendir!"
+
+Teori itu sangat absurd, sangat tidak masuk akal, sehingga terdengar... mungkin. Hanya ada satu cara untuk mengetahuinya. Mereka kembali ke DPKT. Guntur, dengan ketelitian seorang ahli bedah saraf yang bekerja pada bom waktu, meminta Barnaby mencetak laporan keluhan got spesifik dengan pola titik-titik yang sudah mereka catat sebelumnya.
+
+Seluruh departemen menahan napas (terutama karena bau Barnaby dan Guntur) saat PTB mulai beraksi. Kertak... derit... hentak... Suara itu menggema di ruangan yang sunyi. Di markas DTAFBT, tim Guntur yang siaga di dekat Sektor Tujuh-Gamma melaporkan melalui radio: "Ada pergerakan, Pak! Lendir hijau itu... dia tumbuh! Dan membentuk pola... tunggu... ini seperti... logo DPKT yang sedikit miring?"
+
+## Epifani di Tengah Kertas Berlubang dan Lumpur Berlendir
+
+Saat itulah kenyataan, atau setidaknya versi kenyataan yang berlaku di persimpangan aneh antara birokrasi usang dan ekologi bawah tanah, menghantam Barnaby. PTB bukan sekadar *mencatat* keluhan tentang masalah got. PTB, dengan simfoni mekanisnya yang kuno, adalah *penyebab* masalah itu. Setiap laporan keluhan yang dicetaknya adalah perintah sonik bagi pasukan ganggang di bawah sana untuk menciptakan masalah yang dilaporkan. Itu adalah lingkaran umpan balik birokrasi-ekologis yang paling sempurna dan paling tidak masuk akal yang pernah ada.
+
+Solusinya tampak jelas: ganti printer terkutuk itu. Tapi ini adalah dunia birokrasi. Memo diajukan. Rapat diadakan. Komite dibentuk. Argumen tentang pelestarian teknologi warisan (PTB) versus pencegahan bencana ekologis lendir hijau (ganggang) berkecamuk selama berminggu-minggu.
+
+Akhirnya, sebuah kompromi brilian (atau setidaknya, sangat birokratis) tercapai. PTB LX-300+ tidak akan diganti. Namun, DPKT kini hanya diizinkan mencetak laporan "Tidak Ada Keluhan" atau formulir permintaan kopi dan donat. Ajaibnya, penyumbatan got berkurang drastis, meskipun sekarang dinding saluran got Sektor Tujuh-Gamma dilaporkan mulai ditumbuhi pola samar yang menyerupai resep donat kayu manis. Barnaby Buttondown dipromosikan menjadi Arsiparis Tingkat Madya Pengawas Resonansi Pita Karbon, sebuah jabatan yang membuatnya bertanya-tanya apakah menghilang dari peta kota digital mungkin bukan hal terburuk yang bisa menimpa sebuah departemen.
+
+---
+**Illustration:** "A vintage dot matrix printer (LX-300+) perched precariously on a stack of overflowing files in a dim, grey bureaucratic office. The printer is violently shaking as it prints, and sound/vibration waves are visibly traveling down through the floorboards into a cross-section view of a grimy sewer pipe below. In the sewer pipe, a layer of bright green slime is actively growing into a complex, dot-matrix-like pattern on the pipe wall, mirroring the pattern being printed above. A nervous-looking office worker in an ill-fitting suit (Barnaby) and a grizzled sewer worker in full gear (Guntur) are staring wide-eyed, one at the printer, the other at the sewer pipe diagram, having a moment of absurd realization. The overall mood is comically grim and Kafkaesque."

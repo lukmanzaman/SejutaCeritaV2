@@ -1,0 +1,93 @@
+# Perjalanan Tak Terduga Si Kencana dan Perekatnya
+
+Pak Tejo hanya ingin pulang. Setelah seharian berjibaku dengan angka-angka yang menolak untuk seimbang di kantor akuntan tempatnya bekerja—sebuah firma yang ironisnya bernama "Untung Terus Jaya"—yang ia dambakan hanyalah kelembutan sofa di rumah dan secangkir teh melati hangat. Namun, takdir—atau mungkin hanya jadwal bus yang aneh di Kota Anggrek Bulan—memaksanya menaiki Bus Rute 42, yang lebih dikenal warga sebagai "Si Kencana", armada kesayangan Mang Udin, seorang sopir dengan filosofi hidup yang lebih rumit dari peta rute bus itu sendiri. Di sakunya, Pak Tejo membawa sebuah tabung kecil Lem Perekat Maha Dahsyat, dibeli pagi itu untuk memperbaiki sol sepatunya yang menganga seperti mulut ikan mas koki kelaparan. Ia tak tahu, benda kecil itu akan menjadi katalisator sore yang paling tidak biasa dalam hidupnya, bahkan mungkin dalam sejarah per-bus-an Kota Anggrek Bulan.
+
+## Babak Satu: Insiden Lengket di Atas Roda Empat
+
+Bus Si Kencana berderak dan bergoyang laksana penari perut yang kelebihan berat badan saat melaju di jalanan kota yang lebih banyak lubang daripada aspalnya. Mang Udin, sang maestro di balik kemudi, tampak tenggelam dalam percakapan batin yang intens, sesekali menepuk dasbor dengan penuh kasih sayang sambil bergumam, "Tenang, Kencana, tenang... polisi tidur itu hanya ujian kesabaran." Para penumpang, campuran eklektik penduduk kota, menjalani ritual sore mereka: seorang ibu bernama Ratmi menjajakan jamu "Kebahagiaan Instan (Bersyarat)" dari keranjang bambu, seorang bocah bernama Budi Kecil tampak serius mengutak-atik kotak bekal bergambar robot luar angkasa, dan seorang pria berpenampilan akademis, Profesor Al Ghozali, tekun mencatat sesuatu di buku kumalnya sambil sesekali mengendus udara knalpot yang menyusup lewat jendela. Seekor kucing oranye gembul bernama Barbarossa tidur pulas di bawah kursi, tampaknya tak terganggu oleh kekacauan ritmis ini.
+
+Pak Tejo sendiri sedang berusaha mengeluarkan tabung Lem Perekat Maha Dahsyat dari sakunya. Rencananya sederhana: sedikit olesan di sol sepatu, tekan sebentar, masalah selesai. Namun, tepat saat tutup tabung berhasil dibuka, Mang Udin melakukan manuver mendadak untuk menghindari gerobak siomay yang parkir sembarangan dengan kelalaian kosmis. Bus mengerem keras, menimbulkan simfoni pekikan rem dan keluhan penumpang. Pak Tejo terdorong ke depan, dan tabung lem itu terlepas dari genggamannya.
+
+Dengan presisi balistik yang mengejutkan, tabung itu terbang, memuntahkan isinya dalam pola abstrak yang mengingatkan pada lukisan Jackson Pollock versi miniatur, sebelum mendarat dengan bunyi 'plok' lembut di lantai. Sepersekian detik hening, lalu... kenyataan yang lengket mulai meresap. Lem itu menyebar dengan kecepatan yang mengkhawatirkan. Tangan Pak Tejo, yang refleks mencoba menangkap tabung itu, kini merekat erat pada tiang pegangan di depannya. Ujung rok Ibu Ratmi tertempel di lantai, membuatnya terdiam di tengah kalimat promosinya. Kotak bekal Budi Kecil menempel di pangkuannya dengan soliditas permanen. Buku catatan Profesor Al Ghozali menyatu dengan lutut celananya. Dan yang paling tragis, ekor Barbarossa si kucing kini menjadi bagian tak terpisahkan dari dekorasi lantai bus.
+
+"Astaga naga!" pekik Pak Tejo, mencoba menarik tangannya, namun tiang itu seolah telah menjadi perpanjangan lengannya.
+"Waduh, jamu saya..." keluh Ibu Ratmi, menatap nanar keranjangnya yang sedikit miring, terjebak dalam radius lengket.
+Budi Kecil hanya menatap kotak bekalnya yang terpaku dengan ekspresi penasaran. "Hmm, daya rekatnya melampaui spesifikasi standar industri," gumamnya.
+Profesor Al Ghozali mengernyit. "Fenomena adhesi spontan yang menarik. Mungkin ada hubungannya dengan komposisi partikulat udara ambien?"
+Barbarossa membuka sebelah mata, mengeong pelan tanda protes minimalis, lalu kembali tidur. Kucing memang makhluk superior dalam menghadapi absurditas.
+
+Mang Udin, melalui kaca spion, mengamati kekacauan di belakangnya dengan ketenangan seorang biksu Shaolin. "Ah, penumpang sekalian," katanya dengan nada datar, "harap tenang. Si Kencana hanya sedang menguji ikatan batin kita. Semakin erat kita terikat padanya, semakin lancar perjalanan spiritual kita." Rupanya, bagi Mang Udin, insiden lem super ini hanyalah metafora eksistensial lain dalam opera sabun kosmisnya bersama Si Kencana. Perjalanan pulang Pak Tejo baru saja berubah menjadi sangat, sangat panjang. Dan lengket.
+
+## Babak Dua: Kehidupan Baru di Dalam Bus Perekat
+
+Kepanikan awal perlahan mereda, digantikan oleh semacam penerimaan yang aneh dan pasrah. Upaya awal untuk melepaskan diri—menarik, menggoyang, bahkan mencoba mengoleskan minyak angin cap Kaki Tiga (yang entah kenapa selalu ada di tas Ibu Ratmi)—terbukti sia-sia. Lem Perekat Maha Dahsyat, sesuai namanya, benar-benar dahsyat. Mungkin sedikit terlalu dahsyat.
+
+Pak Tejo, terpaku pada tiang, mulai merasakan sensasi kesemutan di lengannya. "Ini pasti lem kualitas ekspor," gumamnya getir. "Harusnya saya beli yang merek 'Cap Cicak' saja."
+Ibu Ratmi, meski roknya tertempel, tidak kehilangan jiwa wirausahanya. "Mumpung pada diem nggak bisa ke mana-mana, ada yang mau coba Jamu Kebahagiaan Instan? Syaratnya gampang kok, cukup bayar sekarang, bahagianya nanti kalau lemnya lepas." Beberapa penumpang yang tidak terjebak tampak mempertimbangkan tawaran itu.
+Profesor Al Ghozali, dengan buku catatan menempel di lututnya, mulai mengembangkan teori baru. "Saya menduga," katanya kepada siapa saja yang mau mendengar (yang tidak banyak, karena sebagian besar sibuk dengan kepanikan internal mereka), "bahwa lem ini bukan sekadar perekat kimiawi. Ini mungkin... perekat konseptual. Ia tidak hanya menyatukan materi, tapi juga gagasan. Perhatikan, kita semua kini 'terikat' pada konsep 'perjalanan' ini."
+
+Budi Kecil, si jenius cilik, adalah yang paling tenang. Ia mengeluarkan obeng mini dari sakunya (untungnya sakunya tidak ikut menempel) dan mulai mencoba membuka paksa kotak bekalnya yang terpaku di pangkuannya. "Kalkulasi saya menunjukkan ada kemungkinan 7.8% bahwa reaktor singularitas mini di dalam sini bisa menghasilkan medan anti-adhesi jika disetel ke frekuensi yang tepat," jelasnya pada Barbarossa, yang hanya menggeliat sedikit. "Tapi ada juga risiko 92.2% akan menciptakan lubang hitam seukuran kelereng yang bisa menelan seluruh bus. Jadi, mungkin nanti saja."
+
+Sementara itu, Mang Udin terus mengemudi dengan khidmat. Ia mulai berbicara pada dasbor lagi. "Lihat, Kencana? Mereka mulai menerima. Mereka menyatu denganmu. Ini adalah harmoni, Kencana, harmoni antara manusia, mesin, dan... lem." Ia sesekali melirik ke belakang melalui spion, bukan untuk memeriksa penumpang, tapi seolah mencari anggukan persetujuan dari badan bus itu sendiri.
+
+Narator cerita ini (yaitu saya, yang kebetulan juga sedang terjebak di dekat jendela, untungnya hanya ujung tas belanja saya yang kena) merasa perlu menambahkan sedikit konteks tentang Lem Perekat Maha Dahsyat ini. Menurut legenda urban Kota Anggrek Bulan, lem ini diciptakan secara tidak sengaja oleh seorang alkemis amatir bernama Pak Suroto di tahun 70-an. Tujuannya sebenarnya mulia: menciptakan selai kacang abadi yang tidak akan pernah basi. Namun, setelah mencampurkan ekstrak getah pohon randu alas, fermentasi tapai singkong tingkat lanjut, dan serbuk meteorit yang ia temukan di halaman belakang rumahnya (ia mengira itu batu biasa), hasilnya adalah zat perekat super kuat yang bisa menyatukan dua ekor badak yang sedang bertengkar sekalipun. Pak Suroto menghilang secara misterius tak lama setelah itu, meninggalkan resepnya yang kemudian diproduksi massal oleh perusahaan "Kimia Jaya Sentosa Abadi Makmur"—nama yang panjangnya seolah menjamin kualitasnya. Meski demikian, saya pribadi merasa posisi terpaku ini lumayan nyaman untuk tulang punggung saya. Mungkin ada benarnya kata Mang Udin.
+
+## Babak Tiga: Fenomena Bis Lengket dan Kabar Burung TV
+
+Berita tentang "Bis Lengket" menyebar lebih cepat dari lem itu sendiri. Dimulai dari cuitan seorang penumpang yang kebetulan tidak terjebak (tangannya terlalu sibuk main gim di ponsel), lalu diangkat oleh akun gosip lokal @InfoAnggrekBulanPanas, dan akhirnya sampai ke telinga stasiun TV lokal paling sensasional, Kabar Burung TV.
+
+Dalam waktu singkat, Si Kencana yang kini membawa muatan manusia setengah permanen itu menjadi selebriti dadakan. Di setiap halte, kerumunan orang berkumpul, bukan untuk naik, tapi untuk melihat, memotret, dan mungkin melempar pertanyaan filosofis kepada para penumpang yang terjebak.
+
+"Pak, Pak Tejo! Bagaimana rasanya menjadi satu dengan infrastruktur transportasi publik?" teriak seorang wartawan Kabar Burung TV yang berlari di samping bus dengan mikrofon terulur.
+Pak Tejo, yang lengannya mulai benar-benar kebas, hanya bisa melambaikan tangan yang bebas dengan lesu. "Rasanya... erat," jawabnya singkat.
+Ibu Ratmi memanfaatkan kesempatan itu untuk promosi. "Jamu Kebahagiaan Instan! Diskon khusus untuk penonton Kabar Burung TV! Kebahagiaan dijamin, syarat dan ketentuan berlaku, terutama syarat bisa lepas dari lem ini!"
+Profesor Al Ghozali, yang kini menganggap dirinya sebagai juru bicara de facto kelompok terpaku, memberikan pernyataan yang lebih berbobot. "Ini adalah mikrokosmos masyarakat modern," katanya pada kamera. "Kita semua terikat pada sistem, pada rutinitas, pada ekspekt—maksud saya, pada harapan-harapan kita. Bus ini hanya membuatnya lebih literal." (Saya, sang narator, harus mengakui, Profesor ini ada benarnya juga, meski saya curiga ia hanya ingin tampil di TV).
+
+Budi Kecil menjadi bintang tak terduga ketika ia berhasil, menggunakan jepit rambut yang ia pinjam dari seorang ibu-ibu (yang tidak terjebak), untuk sementara mengaktifkan lampu LED pada kotak bekalnya. Kerumunan bersorak, mengira itu semacam pertunjukan teknologi canggih, padahal Budi hanya mencoba memeriksa level baterai reaktor singularitas mininya. "Masih 87%," gumamnya kecewa. "Belum cukup untuk distorsi ruang-waktu skala kecil."
+
+Mang Udin, sang kapten kapal lengket ini, menikmati perhatian itu dengan caranya sendiri. Ia mulai membunyikan klakson dalam pola irama yang aneh, yang ia klaim sebagai cara Si Kencana berkomunikasi dengan para penggemarnya. "Dia bilang," terjemah Mang Udin, "bahwa keterikatan adalah bentuk kebebasan yang paling murni." Beberapa orang di kerumunan mengangguk-angguk setuju, mungkin karena mereka tidak mengerti, atau mungkin karena mereka hanya ingin ikut-ikutan viral.
+
+Perjalanan Si Kencana kini bukan lagi sekadar rute 42. Ia menjadi parade absurditas yang bergerak lambat melintasi Kota Anggrek Bulan. Orang-orang mulai membawa spanduk dukungan: "Kami Bersama Penumpang Lengket!", "Mang Udin & Si Kencana: Ikatan Abadi!", bahkan ada yang mencoba menjual merchandise tidak resmi berupa kaos bergambar denah tempat duduk bus yang terkena lem. Kota Anggrek Bulan memang punya cara unik dalam merayakan keanehan.
+
+Saya sendiri, sebagai narator yang juga korban keadaan, mulai merasa sedikit selebriti. Beberapa kali jepretan kamera menangkap profil saya yang sedang termenung menatap jendela (sebenarnya saya sedang menghitung berapa banyak cicak yang menempel di kaca luar, tapi biarlah mereka mengira saya sedang merenung). Mungkin ada hikmahnya juga terjebak di sini. Setidaknya, saya tidak perlu memikirkan makan malam.
+
+## Babak Empat: Klimaks di Simpang Tiga Menara Komunikasi
+
+Matahari mulai condong ke barat, mewarnai langit Kota Anggrek Bulan dengan semburat jingga dan ungu—warna yang kebetulan mirip dengan memar yang mulai timbul di lengan Pak Tejo. Si Kencana, dalam perjalanannya yang kini lebih mirip ziarah daripada transportasi publik, mendekati Simpang Tiga Menara Komunikasi, sebuah titik vital yang menjadi pusat jaringan seluler dan internet seluruh kota.
+
+Di sinilah drama mencapai puncaknya. Muncul sesosok pria berjaket kulit kusam dan berkacamata hitam (meskipun hari sudah sore), mengendarai sepeda motor butut yang knalpotnya bersuara seperti kaleng rombeng dipukuli. Pria itu adalah Jarwo Kompresor, mantan karyawan bagian kontrol kualitas di perusahaan Lem Perekat Maha Dahsyat yang dipecat karena terlalu sering menguji lem pada barang-barang milik bosnya (termasuk wig sang bos). Jarwo menyimpan dendam kesumat pada lem ciptaan Pak Suroto itu.
+
+"Hentikan bus itu!" teriak Jarwo, mencoba memotong jalan Si Kencana. "Lem itu berbahaya! Itu kutukan! Aku akan menghentikannya!" Rupanya, Jarwo berencana menyabotase Menara Komunikasi dan menyalahkan daya rekat lem super sebagai penyebab gangguan sinyal nasional, sebuah rencana balas dendam yang rumit dan terus terang, agak konyol.
+
+Mang Udin, melihat ancaman terhadap Si Kencana dan penumpangnya yang kini dianggapnya sebagai bagian dari keluarga besarnya, tidak gentar. "Kencana, tunjukkan kekuatanmu!" serunya, membanting setir untuk menghindari motor Jarwo. Bus bergoyang hebat. Di tengah kekacauan itu, Budi Kecil, yang sedang iseng menyetel frekuensi reaktornya, tanpa sengaja menjatuhkan obeng mininya. Obeng itu menggelinding dan mengenai tombol darurat pembuka kotak bekalnya.
+
+"Oh-oh," gumam Budi. Kotak bekal itu mulai bergetar hebat, mengeluarkan cahaya kehijauan redup dan bunyi mendengung bernada rendah. "Singularitasnya tidak stabil!"
+
+Di saat bersamaan, Jarwo Kompresor berhasil melompat dari motornya dan mencoba memanjat sisi bus, membawa sebuah alat aneh yang tampak seperti gabungan palu dan antena TV. Tujuannya: menghantam panel kontrol eksternal Si Kencana.
+
+Di sinilah Pak Tejo, sang akuntan yang terjebak, secara tak terduga menjadi pahlawan. Ia teringat masih ada sedikit sisa Lem Perekat Maha Dahsyat di dasar tabung yang kini menempel di lantai dekat kakinya. Dengan gerakan akrobatik yang mengejutkan (dibantu oleh fakta bahwa tangannya masih menempel di tiang, memberinya tumpuan aneh), ia berhasil meraih tabung itu dengan kakinya, mengarahkannya ke Jarwo, dan memencet sisa isinya dengan jempol kakinya. (Saya, sang narator, bersumpah saya melihat ini dengan mata kepala sendiri, meskipun beberapa detail mungkin sedikit dibumbui demi efek dramatis).
+
+Setetes terakhir Lem Perekat Maha Dahsyat mengenai tepat di sol sepatu Jarwo Kompresor saat ia hendak melompat ke atap bus. Dengan bunyi 'plek' yang memuaskan, sepatu Jarwo menempel erat pada aspal jalan. Ia terjebak, separuh badan mencoba naik, separuh lagi terpaku di jalan, dalam posisi yang sangat tidak nyaman dan memalukan.
+
+Hampir bersamaan, kotak bekal Budi Kecil mengeluarkan denyut energi kehijauan terakhir sebelum kembali diam. Anehnya, denyut energi itu tampaknya berinteraksi dengan sinyal dari Menara Komunikasi dan... lem yang merekatkan semua orang. Ada sensasi hangat yang menjalar, diikuti bunyi 'krek' lembut dari berbagai penjuru bus.
+
+## Babak Lima: Kebebasan yang Lengket dan Akhir Perjalanan
+
+Bunyi 'krek' itu adalah suara kebebasan. Entah karena interaksi aneh antara energi singularitas mini, sinyal menara, atau mungkin hanya karena komposisi kimia lem yang memang tidak stabil dalam jangka panjang (seperti dugaan awal Pak Suroto tentang selai kacangnya), Lem Perekat Maha Dahsyat itu tiba-tiba kehilangan daya rekatnya.
+
+Satu per satu, para penumpang yang terjebak merasakan ikatan mereka melonggar. Tangan Pak Tejo terlepas dari tiang. Rok Ibu Ratmi bebas dari lantai. Buku Profesor Al Ghozali terpisah dari lututnya. Kotak bekal Budi Kecil bisa diangkat dari pangkuannya. Bahkan ekor Barbarossa kembali merdeka, yang langsung direspons dengan jilatan demonstratif.
+
+Ada momen hening, diikuti oleh sorak-sorai lega. Orang-orang meregangkan anggota badan mereka yang kaku, memeriksa pakaian mereka yang sedikit ternoda lem, dan saling pandang dengan ekspresi campuran antara lega dan bingung. Perjalanan aneh ini telah berakhir.
+
+Mang Udin menghentikan Si Kencana di pinggir jalan, dekat Jarwo Kompresor yang masih terpaku di aspal sambil mengumpat. "Nah, Kencana," kata Mang Udin lembut pada dasbornya, "lihat? Setelah keterikatan, datanglah pembebasan. Ini adalah siklus kehidupan." Ia kemudian menoleh ke penumpangnya. "Sebagai tanda terima kasih atas partisipasi Anda dalam perjalanan spiritual ini, semua penumpang hari ini mendapatkan tiket gratis seumur hidup untuk Rute 42!" Tawaran yang disambut dengan sopan, meskipun beberapa penumpang tampak ragu apakah mereka ingin naik Si Kencana lagi dalam waktu dekat.
+
+Pak Tejo mengambil tabung lem kosong itu, memandangnya sejenak, lalu membuangnya ke tempat sampah terdekat. Ia merasa lelah, lengket, tapi anehnya... tidak terlalu kesal. Ada semacam rasa persaudaraan aneh yang terbentuk di antara para korban lem. Ia bahkan bertukar nomor telepon dengan Profesor Al Ghozali (yang ingin mewawancarainya untuk penelitian tentang "Psikologi Adhesi Paksa"). Budi Kecil memberinya permen robot, dan Ibu Ratmi memberinya sampel kecil Jamu Kebahagiaan Instan secara gratis (syaratnya sudah terpenuhi, katanya).
+
+Para penumpang turun satu per satu, melangkah hati-hati melewati Jarwo yang masih meronta. Barbarossa melompat turun dengan anggun, seolah tidak terjadi apa-apa. Polisi akhirnya datang, lebih tertarik pada Jarwo yang menempel di jalan daripada pada insiden bus lengket yang kini sudah berakhir.
+
+Kota Anggrek Bulan kembali normal, atau senormal biasanya. Namun, legenda tentang "Bis Lengket Fenomenal" Rute 42 akan terus diceritakan, menjadi bagian dari folklor urban kota itu, bersama cerita tentang Warung Kopi Telepati dan Jembatan Goyang Inul Daratista (parody nama penyanyi dangdut).
+
+Pak Tejo akhirnya sampai di rumah, jauh lebih malam dari biasanya. Ia merebahkan diri di sofa, melupakan sejenak teh melatinya. Ia menatap langit-langit, tangannya masih terasa sedikit lengket. Perjalanan pulang yang aneh. Tapi entah kenapa, ia merasa hidupnya sedikit lebih berwarna. Mungkin, pikirnya, sedikit kekacauan dan lem super sesekali memang diperlukan. Atau mungkin ia hanya terlalu lelah untuk berpikir jernih. Yang jelas, besok ia akan naik ojek online saja.
+
+---
+**Illustration:** "An Indonesian city bus ('Si Kencana') is parked awkwardly at a street corner next to a communications tower. Several passengers are visible inside, looking slightly dazed but free, stretching limbs. On the street beside the bus, a man in a worn leather jacket (Jarwo Kompresor) is stuck fast to the asphalt by one foot, yelling in frustration. A plump orange cat (Barbarossa) calmly walks away from the scene. The bus driver (Mang Udin) is patting the bus dashboard affectionately. In the background, a small crowd points and takes pictures. A discarded tube labeled 'Lem Perekat Maha Dahsyat' lies near the curb."

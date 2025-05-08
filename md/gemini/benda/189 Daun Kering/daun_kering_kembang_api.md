@@ -1,0 +1,52 @@
+# Serenada Keresek dan Ledakan Terjadwal
+
+## Protokol Foliase Presisi Tinggi
+
+Kota Parikesit bukanlah tempat yang terkenal karena pemandangannya yang spektakuler, masakannya yang menggugah selera, atau bahkan penduduknya yang ramah (meskipun beberapa mencoba, dengan hasil yang bervariasi). Parikesit terkenal karena satu hal, dan hanya satu hal: obsesinya yang nyaris patologis terhadap daun kering. Di Parikesit, musim gugur bukanlah waktu untuk menikmati udara sejuk atau warna-warni dedaunan; itu adalah periode kepanikan terstruktur yang dikenal secara lokal sebagai "Musim Operasi Pengendalian Foliase Tahunan," atau MOPFT.
+
+Pak Broto, seorang pria paruh baya yang baru pindah ke Parikesit dengan harapan menemukan ketenangan pinggiran kota (sebuah konsep yang ia curigai diciptakan oleh agen real estate yang terlalu optimis), mendapati dirinya terjebak dalam pusaran birokrasi daun kering yang lebih rumit daripada perjanjian damai antar galaksi. Aturannya sederhana, menurut pamflet selamat datang yang dicetak pada kertas daur ulang yang mencurigakan: semua daun kering harus dikumpulkan. Tidak boleh ada satu helai pun yang tersisa di halaman, trotoar, atau bahkan atap rumah (bagaimana cara memastikan ini masih menjadi misteri bagi Pak Broto).
+
+Namun, "sederhana" adalah kata yang digunakan di Parikesit dengan fleksibilitas yang mengkhawatirkan. Daun-daun tersebut harus dipisahkan berdasarkan spesies pohon (formulir DK-03A), tingkat kekeringan (skala 1-5, lihat lampiran B), dan potensi alergenik (wajib tes laboratorium mandiri, biaya ditanggung warga). Kemudian, daun-daun yang sudah tersortir rapi harus dimasukkan ke dalam kantong biodegradable berwarna ungu lavender spesifik (kode pantone #E6E6FA, bukan ungu lilac atau lembayung, kesalahan akan dikenai denda setara pajak bumi dan bangunan setahun). Pengambilan kantong hanya dilakukan setiap Selasa kedua dan Kamis keempat bulan berjalan, itupun jika fase bulan sedang tidak purnama atau bulan baru, karena alasan yang hanya diketahui oleh Komite Tertinggi Pengelolaan Daun Kering Kota Parikesit (KTPDKKP), sebuah badan yang anggotanya dipilih berdasarkan kemampuan mereka membedakan daun maple dari daun oak dari jarak 50 meter saat mata tertutup.
+
+Tahun ini, MOPFT bertepatan dengan persiapan perayaan akhir tahun, yang di Parikesit selalu ditandai dengan pertunjukan kembang api kolosal yang entah bagaimana selalu berhasil membuat semua anjing di radius sepuluh kilometer menyalak serempak selama tiga jam penuh. Kombinasi antara tumpukan daun kering yang memenuhi syarat birokrasi dan potensi percikan api liar dari langit menciptakan tingkat kecemasan kolektif yang biasanya hanya terlihat saat ada diskon besar-besaran tisu toilet.
+
+## Ancaman Percikan Eksplosif (Teoritis)
+
+Rapat warga darurat diadakan di balai kota yang pengap, dipimpin oleh Pak Lurah Wibisono, seorang pria yang senyumnya tampak permanen membeku dalam ekspresi "Saya mencoba terlihat kompeten padahal saya sama bingungnya dengan Anda." Agenda utama: "Mitigasi Risiko Kebakaran Foliase Akibat Piroteknik Atmosferik."
+
+"Saudara-saudara sekalian," Pak Lurah memulai, suaranya sedikit bergetar, mungkin karena AC balai kota yang lebih tua dari sebagian besar penduduknya, "kita menghadapi potensi... krisis. Daun kering. Kembang api. Anda tahu maksud saya."
+
+Seorang wanita di barisan depan, Bu Retno, yang dikenal sebagai aktivis anti-daun-kering-sembarangan-dan-segala-jenis-ledakan-rekreasional, berdiri. "Pak Lurah! Ini bencana yang menunggu! Saya masih trauma insiden tahun 2017 ketika daun palem tetangga saya yang belum terdaftar secara resmi terbakar oleh roket kembang api ilegal dan nyaris membakar kandang hamster kesayangan saya!"
+
+Argumen Bu Retno, meskipun secara teknis melibatkan hamster dan bukan bencana skala kota, disambut anggukan setuju dari banyak warga yang sudah membayangkan api menjalar dari tumpukan kantong ungu lavender mereka ke rumah mereka. Teori-teori liar mulai bermunculan. Ada yang bilang kembang api tahun ini sengaja dirancang untuk membakar daun kering secara "efisien". Ada yang berbisik bahwa KTPDKKP sebenarnya adalah kedok untuk operasi pengumpulan bahan bakar biomassa rahasia. Pak Broto hanya bisa menghela napas dan memijat pelipisnya, bertanya-tanya apakah pindah ke kawah gunung berapi aktif akan lebih menenangkan.
+
+Kegelisahan Pak Broto bukan tanpa alasan. Dia telah mencoba mengikuti semua aturan dengan cermat, bahkan mengunduh aplikasi "Identifikasi Daun Parikesit Pro" (berbayar, tentu saja) dan membeli higrometer mini untuk mengukur tingkat kekeringan daun elm di halaman belakangnya. Namun, prospek semua kerja kerasnya (dan biaya langganan aplikasi) lenyap dalam kobaran api akibat kembang api murahan membuatnya merasa sangat... terganggu.
+
+## Investigasi Amatir Berbahan Bakar Kafein
+
+Didorong oleh campuran kafein, kebosanan, dan firasat buruk yang samar, Pak Broto memutuskan untuk melakukan sedikit penyelidikan pribadi. Dia mulai mengamati truk-truk pengangkut kantong ungu lavender itu. Anehnya, alih-alih menuju Tempat Pembuangan Akhir di pinggir kota, truk-truk itu berbelok ke arah sebuah kompleks industri terbengkalai di dekat hutan kota, sebuah tempat yang menurut rumor lokal dihuni oleh rakun mutan dan pegawai pajak yang bersembunyi.
+
+Suatu sore, saat membuang sampah organiknya (yang juga memiliki peraturan tersendiri, melibatkan pemisahan berdasarkan tingkat pH dan potensi komposabilitas), Pak Broto menemukan secarik kertas kusut di dekat tempat sampah komunal. Itu tampak seperti memo internal KTPDKKP yang tidak sengaja tercecer. Isinya singkat dan membingungkan: "Proyek Krisan Emas: Fase Implementasi Piroteknik disetujui. Pastikan suplai DK-Maple Kering Sempurna (KKS) mencukupi. Gunakan Kembang Api 'Senyap Semesta' sesuai protokol."
+
+"Krisan Emas?" gumam Pak Broto. "Senyap Semesta?" Nama itu terdengar seperti merek teh herbal atau album musik new age, bukan kembang api. Rasa penasarannya terusik. Dia menghabiskan malam itu menjelajahi forum-forum online penggemar piroteknik (sebuah sudut internet yang lebih aneh dari yang dia bayangkan), mencari informasi tentang kembang api "Senyap Semesta". Hasilnya nihil. Merek itu tidak terdaftar di mana pun. Satu-satunya petunjuk adalah komentar samar di sebuah blog usang tentang "kembang api berbasis enzim generasi baru" yang katanya "lebih ramah lingkungan dan tidak berisik."
+
+## Malam Penuh Kilau (dan Sedikit Bau Kompos)
+
+Malam perayaan akhirnya tiba. Udara dipenuhi ketegangan yang bisa dipotong dengan pisau mentega tumpul. Warga berkumpul di alun-alun kota, menjaga jarak aman dari tumpukan besar kantong ungu lavender yang telah dikumpulkan secara strategis di tengah lapangan oleh petugas berseragam KTPDKKP. Bu Retno terlihat mencengkeram alat pemadam api mini dengan erat.
+
+Tepat pukul sembilan malam, serangkaian luncuran tanpa suara melesat ke langit malam. Tidak ada ledakan memekakkan telinga. Tidak ada percikan warna-warni yang menyilaukan. Sebaliknya, benda-benda itu pecah tanpa suara, melepaskan semacam kabut keemasan yang turun perlahan seperti salju aneh ke arah tumpukan kantong daun kering.
+
+Saat kabut itu menyentuh kantong-kantong ungu lavender, keajaiban (atau sesuatu yang sangat mirip keajaiban teknologi kimia aneh) terjadi. Kantong-kantong itu larut seketika, dan tumpukan daun kering di dalamnya mulai berasap lembut – bukan asap api, tapi uap hangat – dan dalam hitungan detik, seluruh tumpukan raksasa itu menyusut dan berubah menjadi gundukan tanah hitam yang kaya dan berbau seperti... kompos segar berkualitas tinggi. Seluruh proses itu diterangi oleh cahaya keemasan lembut yang berasal dari reaksi kimia tersebut, memberikan efek visual yang agak membingungkan namun tidak bisa dibilang tidak menarik.
+
+Warga terdiam, mulut mereka ternganga. Bu Retno menjatuhkan alat pemadam apinya dengan bunyi dentang pelan. Pak Lurah Wibisono menyeka keringat di dahinya, senyum bekunya sedikit mencair menjadi kelegaan murni.
+
+## Realitas yang Agak Lembab
+
+Keesokan paginya, sebuah pengumuman resmi ditempel di papan pengumuman balai kota (dan dikirim melalui aplikasi pesan instan kota, "ParikesitConnect," yang terkenal sering crash). Terungkap bahwa "Proyek Krisan Emas" adalah inisiatif rahasia pemerintah kota untuk mengatasi masalah sampah daun kering dan kekurangan pupuk berkualitas secara bersamaan. Bekerja sama dengan sebuah perusahaan start-up bioteknologi yang meragukan, mereka mengembangkan "Kembang Api Pengomposan Nano-Enzimatis Senyap Semesta™".
+
+Semua peraturan daun kering yang rumit itu? Ternyata dirancang untuk memastikan hanya jenis daun tertentu dengan tingkat kekeringan optimal yang terkumpul, memaksimalkan efisiensi proses pengomposan instan. Nama "Krisan Emas" merujuk pada warna kilauan akhir proses dan kualitas super pupuk yang dihasilkan. Kepanikan tentang kebakaran hanyalah efek samping dari kerahasiaan proyek tersebut (dan mungkin sedikit ketidakmampuan komunikasi dari pihak KTPDKKP). Trauma Bu Retno? Ternyata kompos hasil uji coba tahun lalu terlalu asam dan membunuh semua tanaman mawarnya, bukan karena api.
+
+Pak Broto berdiri di depan gundukan kompos raksasa di alun-alun, kini dijaga oleh petugas yang membagikan formulir baru (Formulir KP-01A: Permohonan Alokasi Kompos Krisan Emas). Dia menghela napas panjang, merasakan campuran antara kelegaan dan kekesalan yang aneh. Dia selamat dari MOPFT dan potensi kiamat piroteknik, tapi sekarang dia harus berurusan dengan birokrasi kompos. Sambil mulai mengisi formulir, dia tidak bisa tidak bertanya-tanya: peraturan absurd apalagi yang akan muncul tahun depan? Mungkin pemisahan debu berdasarkan ukuran partikel? Atau jadwal pembuangan jaring laba-laba berdasarkan spesies laba-labanya? Di Parikesit, sepertinya apa pun mungkin terjadi.
+
+---
+**Illustration:** "A bewildered man in slightly-too-small pajamas standing amidst a crowd of equally stunned townspeople in a brightly lit town square at night. In the center, bizarre, silent fireworks are spraying a shimmering golden mist onto a mountain of purple biodegradable bags filled with leaves, which are visibly shrinking and turning into dark, steaming compost. Several officials in ill-fitting suits nearby are frantically consulting oversized, complicated flowcharts titled 'FOLIAGE DECOMPOSITION PROTOCOL DK-07B: MAPLE VARIANT'."

@@ -1,0 +1,42 @@
+# Invasi Reptil di Departemen Rumah Tangga
+
+### Ketika Sarapan Menggigit Balik
+
+Budi Santoso adalah pria yang hidupnya diatur oleh presisi jadwal dan keandalan alat rumah tangganya. Pukul 06:17 setiap pagi, alarm digitalnya berbunyi dengan nada *default* yang menenangkan (pilihan nomor 3, "Embun Pagi"). Pukul 06:23, mesin kopi otomatisnya mulai mendesiskan *espresso* ganda. Dan tepat pukul 06:28, pemanggang roti kesayangannya, sebuah model canggih bernama "ToastMaster 5000 Turbo Deluxe" (yang menurut brosurnya memiliki "kecerdasan buatan untuk kerenyahan optimal"), akan melontarkan dua lembar roti gandum dengan tingkat kecokelatan nomor 4 yang sempurna. Setidaknya, biasanya begitu.
+
+Pagi itu, segalanya berjalan sesuai rencana hingga pukul 06:28. Alih-alih roti cokelat keemasan yang familiar, ToastMaster 5000 melontarkan dua lempengan arang hangus yang dihiasi pola aneh. Budi memicingkan mata. Pola itu... samar-samar menyerupai sisik. "Aneh," gumam Budi, sambil membuang artefak sarapan yang gagal itu. "Mungkin filamen pemanasnya perlu dibersihkan." Ia memutuskan untuk melewatkan roti hari itu dan langsung menyeruput kopinya, tidak menyadari bahwa ini hanyalah awal dari konspirasi perkakas yang jauh lebih besar dan, mungkin, bersisik.
+
+### Eskalasi Elektronik dan Teori Tetangga
+
+Masalah tidak berhenti di pemanggang roti. Beberapa hari kemudian, kulkas Budi, sebuah unit baja tahan karat mengkilap yang diberi nama "Arctic Fortress Z-Series" (dengan kompartemen khusus "Zona Kesegaran Kuantum" yang tidak pernah Budi pahami fungsinya), mulai mengeluarkan suara yang tidak biasa. Bukan dengungan lembut kompresor yang menenangkan, melainkan suara geraman rendah, seperti seekor anjing besar yang kesal karena tidurnya terganggu. Suatu malam, Budi bahkan bersumpah mendengar semacam dengusan berat dari balik pintu freezer.
+
+Lalu, mesin cuci "HydroClean 9 Pro" (yang iklannya menampilkan keluarga bahagia menari di sekitar pakaian bersih berkilauan) memutuskan untuk menambah daftar anomali. Di tengah siklus pembilasan, mesin itu tiba-tiba berhenti, mengeluarkan kepulan asap tipis berbau aneh – campuran belerang dan, entah kenapa, sedikit aroma jahe – sebelum melanjutkan tugasnya seolah tidak terjadi apa-apa.
+
+Budi mulai panik. Tiga alat utama dalam ekosistem domestiknya menunjukkan gejala yang tidak bisa dijelaskan oleh manual pengguna atau tutorial YouTube manapun. Ia teringat buku dongeng masa kecilnya, yang menampilkan gambar naga perkasa menyemburkan api. Ia juga teringat suara garukan aneh yang kadang terdengar dari loteng rumahnya. Mungkinkah? Tidak, itu konyol. Tapi pola sisik di roti bakar? Geraman kulkas? Asap belerang dari mesin cuci? Semua petunjuk, jika dilihat dari sudut pandang yang sangat spesifik dan mungkin sedikit paranoid, mengarah pada satu kesimpulan absurd: rumahnya telah disusupi naga.
+
+Ia mencoba mendiskusikan teorinya dengan Bu Wati, tetangga sebelah yang merupakan sumber informasi tak terbatas mengenai teori konspirasi, mulai dari pendaratan di bulan yang palsu hingga agenda rahasia para penjual lotek keliling. Bu Wati mendengarkan dengan saksama, matanya berbinar. "Naga, ya, Pak Budi?" katanya, menurunkan suaranya seolah berbagi rahasia negara. "Saya dengar pemerintah sedang mengembangkan senjata biologis reptil. Mungkin salah satunya kabur dan bersarang di sistem pendingin Bapak!" Budi merasa teorinya yang sudah gila kini terdengar jauh lebih masuk akal dibandingkan hipotesis Bu Wati.
+
+### Pertemuan dengan Teknisi Apatis
+
+Putus asa, Budi memutuskan untuk memanggil bantuan profesional. Pak Joko dari "Servis Elektronik Cepat Tanggap (Tapi Jangan Terlalu Berharap)" tiba tiga hari kemudian, terlambat dua jam dari jadwal, dengan noda saus di kemejanya. Budi dengan hati-hati menjelaskan gejalanya, menghindari kata "naga" dan menggantinya dengan deskripsi teknis yang samar seperti "anomali termal berpola unik" dan "emisi sulfur tak terduga".
+
+Pak Joko mengangguk-angguk tanpa minat, mengetuk-ngetuk sisi kulkas dengan kunci inggris, dan menyinari bagian belakang mesin cuci dengan senter ponselnya. "Hmm," gumamnya setelah lima belas menit pemeriksaan yang tampak asal-asalan. "Ini kayaknya... biasa, Pak. Lonjakan listrik. Atau mungkin kelembaban udara. Di negara tropis 'kan memang begini."
+
+"Tapi bagaimana dengan pola sisik di roti?" tanya Budi, hampir putus asa.
+
+"Ah, itu," kata Pak Joko, sambil menguap. "Mungkin remah roti lama yang terkarbonisasi secara acak. Atau mungkin Bapak pakai selai merek baru? Kadang gula karamelisasinya aneh." Ia lalu menyodorkan formulir servis dengan biaya kunjungan yang cukup untuk membeli pemanggang roti baru. "Kalau mau ganti suku cadang, biayanya lain lagi, ya, Pak. Prosesnya bisa dua sampai enam minggu, tergantung stok dari pusat." Budi menandatangani formulir itu dengan perasaan kalah. Sains modern jelas tidak siap menghadapi kemungkinan invasi reptil mitologis.
+
+### Penyelidikan Pribadi dan Kebenaran yang Lebih Aneh
+
+Ditolak oleh sains dan didorong oleh teori konspirasi Bu Wati, Budi memutuskan untuk mengambil tindakan sendiri. Berbekal senter besar, penutup panci sebagai perisai darurat, dan sekaleng semprotan serangga (yang menurutnya mungkin efektif melawan makhluk bersisik kecil), ia memberanikan diri naik ke loteng yang berdebu.
+
+Suara garukan itu terdengar lagi, lebih dekat. Budi menelan ludah, mengarahkan senternya ke sudut gelap. Di sana, meringkuk di antara kardus-kardus tua, bukanlah naga perkasa seperti dalam bayangannya. Itu adalah... sebuah perangkat drone kecil berwarna perak, dengan salah satu baling-balingnya patah dan mengeluarkan suara garukan saat mencoba berputar. Di sisinya terdapat logo kecil: "Nusantara DynamiTech – Proyek Naga – Unit Pengawas Beta".
+
+Kebingungan melanda Budi. Proyek Naga? Unit Pengawas Beta? Ia turun dari loteng dan mulai mencari informasi online tentang Nusantara DynamiTech. Ternyata, itu adalah perusahaan teknologi ambisius yang sedang mengembangkan sistem rumah pintar terintegrasi generasi berikutnya, dengan nama kode "Proyek Naga". Sistem ini dirancang untuk belajar dan beradaptasi dengan kebiasaan pengguna, mengoptimalkan penggunaan energi, bahkan memesan bahan makanan secara otomatis. Sayangnya, versi *beta* dari perangkat lunak ini secara tidak sengaja terdistribusi ke beberapa rumah acak sebagai bagian dari "uji coba lapangan rahasia", termasuk rumah Budi.
+
+Anomali pada alat-alatnya bukanlah ulah naga sungguhan, melainkan *bug* dalam sistem "Proyek Naga". Pola sisik di roti bakar adalah hasil dari algoritma pemanas yang salah kalibrasi, mencoba menciptakan "pola panas optimal" berdasarkan data acak. Geraman kulkas adalah sistem diagnostik audio yang gagal, mengeluarkan suara peringatan internal alih-alih mengirim notifikasi ke ponsel. Dan asap belerang dari mesin cuci? Itu adalah fitur "pembersihan ionik eksperimental" yang belum sempurna, yang bereaksi aneh dengan deterjen merek tertentu. Drone di loteng adalah unit pemantau yang seharusnya mengumpulkan data kinerja, tetapi mengalami kerusakan navigasi dan jatuh.
+
+Budi duduk termangu di sofa ruang tamunya. Jadi, tidak ada naga sungguhan. Hanya kecerobohan korporat dan ambisi teknologi yang kebablasan. Entah kenapa, kebenaran ini terasa lebih aneh dan sedikit lebih mengecewakan daripada invasi makhluk mitologis. Setidaknya naga bisa diusir dengan mantra atau perawan (meskipun Budi tidak yakin di mana menemukan salah satunya di kompleks perumahannya). Tapi bagaimana cara mengusir *bug* perangkat lunak yang menyamar sebagai reptil legendaris? Ia menghela napas, meraih ponselnya, dan mulai mengetik email keluhan yang sangat panjang kepada Nusantara DynamiTech, menuntut kompensasi atas stres emosional dan roti bakar yang hangus. Mungkin ia juga akan meminta ToastMaster 5000 baru. Yang model standar saja, tanpa kecerdasan buatan, terima kasih banyak.
+
+---
+**Illustration:** "A middle-aged man in pajamas looking utterly bewildered as his toaster ejects two perfectly burnt pieces of toast with clear scale patterns on them, while his stainless steel refrigerator next to it seems to be emitting a low growl (indicated by vibration lines) and a washing machine in the background puffs a small cloud of yellowish smoke smelling faintly of ginger and sulfur. The man holds a fire extinguisher defensively. The style should be comical and slightly absurd."

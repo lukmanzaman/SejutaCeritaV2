@@ -1,0 +1,68 @@
+# Pertarungan Abadi Sendok Plastik dan Tusuk Gigi Bekas
+
+Di Kota Kipas Angin Berkarat, sebuah metropolis yang terkenal karena koleksi kipas angin langit-langitnya yang selalu berderit dan sedikit miring, terdapat dua lembaga pemerintahan yang keberadaannya seringkali membuat warganya menggaruk-garuk kepala lebih sering daripada membersihkan debu di kipas angin mereka. Dua lembaga ini adalah Kementerian Barang Sekali Pakai Lalu Dilupakan (KemBaSePaLu) dan Kementerian Barang Yang Seharusnya Dipakai Lagi Tapi Nggak (KemBaYangSeDiLaTa). Persaingan mereka legendaris, sengit, dan seringkali berkutat pada hal-hal yang oleh orang waras dianggap... yah, tidak penting sama sekali.
+
+## ## Babak Pertama: Perang Dingin di Tataran Piring Kertas
+
+Konflik terbaru meletus karena sebuah isu krusial yang mengguncang fondasi birokrasi kota: status ontologis dari piring kertas yang baru dipakai sekali untuk menampung tiga biji kacang rebus di sebuah rapat kelurahan yang membosankan. KemBaSePaLu, di bawah kepemimpinan visioner Bapak Sudirman Kertas Tisu, bersikeras bahwa piring kertas tersebut telah memenuhi takdirnya. "Ia lahir, ia menampung kacang, ia ternoda saus sambal cap Jempol Kedut, dan kini saatnya ia beristirahat dalam keabadian tempat sampah," demikian pidato berapi-api Pak Sudirman dari podium yang terbuat dari kardus bekas kemasan televisi layar datar. Pak Sudirman, seorang pria paruh baya yang selalu mengenakan setelan jas yang disetrika rapi namun terbuat seluruhnya dari kertas koran bekas (edisi ekonomi), memandang barang sekali pakai sebagai metafora kehidupan itu sendiri: singkat, kadang ternoda, dan cepat dilupakan.
+
+Di seberang jalan, di gedung KemBaYangSeDiLaTa yang penuh dengan tumpukan barang "berpotensi", Ibu Retno Gelas Plastik mendengus mendengar argumen tersebut. Ibu Retno, wanita tangguh yang tas tangannya selalu menggembung penuh dengan botol air mineral kosong, sedotan bekas yang sudah diluruskan, dan jepitan rambut patah, melihat potensi di mana orang lain melihat sampah. "Piring kertas itu baru permulaan!" serunya dalam rapat staf mingguan, sambil menunjuk tumpukan piring kertas bernoda kacang yang berhasil 'diselamatkan' oleh agen-agen lapangannya. "Noda saus sambal itu bisa jadi inspirasi motif batik! Atau kita bisa melapisinya dengan resin epoksi dan menjadikannya alas cangkir yang artistik! Atau tatakan hamster! Potensinya tak terbatas!" Stafnya mengangguk patuh, meskipun beberapa terlihat agak ragu membayangkan hamster mereka berjalan di atas piring kertas berlapis resin dengan motif saus sambal abstrak.
+
+## ## Wawan dan Dilema Sendok Es Krim
+
+Di tengah pusaran konflik antar kementerian ini, hiduplah Wawan Sedotan Bengkok, seorang warga biasa yang pekerjaan sehari-harinya adalah memastikan mesin fotokopi di kantornya tidak memakan lebih banyak kertas daripada yang berhasil disalinnya. Suatu sore, Wawan membeli es krim rasa durian alpukat di taman kota. Ia menikmatinya dengan khidmat, merenungkan pilihan hidupnya sambil sesekali mengusir lalat yang tertarik pada aroma tajam es krimnya. Setelah selesai, ia memegang sendok plastik kecil bekas es krim itu. Dan di sinilah masalah dimulai.
+
+Sebuah pamflet baru dari KemBaSePaLu, yang dicetak di atas kertas daur ulang tipis (ironis, menurut Wawan), menyatakan bahwa sendok es krim adalah 'artefak kenikmatan sesaat' yang harus segera dibuang ke tempat sampah khusus bertanda 'Kenangan Manis yang Fana'. Namun, poster KemBaYangSeDiLaTa yang ditempel tepat di sebelahnya (menggunakan lem dari nasi basi, tentu saja) menampilkan gambar sendok plastik yang sama, namun dengan judul 'Calon Pengaduk Kopi Masa Depan atau Miniatur Perahu Cadik'. Wawan berdiri terpaku. Membuangnya terasa seperti mengkhianati semangat pelestarian Ibu Retno. Menyimpannya terasa seperti menentang filosofi kefanaan Pak Sudirman. Sendok plastik kecil itu kini terasa seberat tanggung jawab moral seluruh umat manusia.
+
+"Permisi," sebuah suara mekanis menyapanya. Wawan menoleh dan mendapati Robot Pemilah Sampah Model "Bingung Sendiri" berdiri di dekatnya. Robot ini adalah produk kompromi antara kedua kementerian, sebuah mesin canggih yang dilengkapi berbagai sensor namun dengan algoritma pemilahan yang terus-menerus diperbarui sesuai memo internal terbaru dari kedua belah pihak. Akibatnya, ia lebih sering terlihat 'bermeditasi' di depan tempat sampah daripada benar-benar memilah.
+
+"Saya mendeteksi Anda memegang item dengan status disposisi ambivalen," kata robot itu, matanya yang berupa lampu LED berkedip-kedip antara hijau (simpan) dan merah (buang). "Menurut direktif KemBaSePaLu nomor 78-Bis/Alpha, sendok es krim adalah limbah kategori 3. Namun, menurut amendemen KemBaYangSeDiLaTa nomor 45-K/Omega terhadap sub-paragraf 12, sendok tersebut adalah sumber daya terbarukan potensial tingkat 2."
+
+"Jadi... harus saya apakan?" tanya Wawan putus asa.
+
+Robot itu berdengung sejenak, prosesornya jelas kepanasan. "Sistem merekomendasikan... menempatkannya di kategori 'Mungkin Nanti Saja Dipikirkan'." Robot itu menunjuk sebuah lubang di tempat sampah yang menuju ke kompartemen tak berdasar yang misterius. Wawan, merasa tidak punya pilihan lain, memasukkan sendok itu ke sana. Ia bersumpah mendengar suara samar "Terima kasih telah menunda keputusan" dari dalam lubang.
+
+## ## Eskalasi Absurd: Dari Kapas Pembersih Telinga Hingga Gema di Lorong Kosong
+
+Persaingan kedua kementerian tidak berhenti di piring kertas dan sendok plastik. Perlahan tapi pasti, ranah perebutan definisi mereka meluas ke area yang semakin absurd. KemBaSePaLu mendeklarasikan kapas pembersih telinga sebagai 'pahlawan kebersihan sekali pakai yang tragis'. Mereka bahkan menggelar pameran seni instalasi yang seluruhnya terbuat dari kapas bekas, berjudul "Simfoni Kotoran Telinga yang Terlupakan".
+
+Tidak mau kalah, KemBaYangSeDiLaTa meluncurkan program "Satu Batang Kapas, Seribu Manfaat". Mereka mengklaim batang plastik kecil dari kapas pembersih telinga bisa dirangkai menjadi kerangka miniatur pesawat terbang, tusuk sate untuk semut, atau bahkan (jika dikumpulkan dalam jumlah sangat besar) bahan baku jembatan penyeberangan bagi hewan pengerat perkotaan. Mereka mengadakan lokakarya di balai kota, mencoba mengajarkan warga cara merakit menara Eiffel setinggi 5 cm dari batang kapas bekas. Tingkat kehadirannya, bisa ditebak, tidak terlalu menggembirakan.
+
+Konflik memuncak ketika KemBaSePaLu mengeluarkan dekrit kontroversial yang menyatakan bahwa lilin ulang tahun, setelah ditiup, secara otomatis masuk kategori 'sekali pakai'. "Api harapan telah padam, lilin telah memenuhi tugasnya," ujar Pak Sudirman dalam konferensi pers, sambil memegang sebatang lilin bekas yang meleleh dramatis.
+
+Ibu Retno merespons dengan kemarahan yang membara. "Lelehan lilin itu adalah kanvas! Lilin bekas bisa dicairkan lagi, diberi warna baru, diberi aroma serai untuk mengusir nyamuk! Itu adalah simbol ketahanan, bukan kepasrahan!" KemBaYangSeDiLaTa segera merilis buku panduan setebal 200 halaman berjudul "Reinkarnasi Lilin: Dari Pesta Ulang Tahun ke Aromaterapi Ruang Tamu".
+
+Bahkan fenomena non-benda pun tak luput dari persaingan mereka. KemBaSePaLu mulai mengkaji kemungkinan mengklasifikasikan gema sebagai 'fenomena auditori sekali pakai'. "Suara asli telah berlalu, gema hanyalah bayangannya yang fana," tulis seorang filsuf internal kementerian dalam sebuah memo yang bocor ke publik. KemBaYangSeDiLaTa segera membalas dengan proposal proyek "Penangkaran Gema" di gua-gua terpencil, dengan tujuan 'memanfaatkan kembali gelombang suara yang terbuang'. Detail teknisnya masih sangat kabur, melibatkan banyak cermin akustik dan teriakan terjadwal.
+
+Ada desas-desus tentang keberadaan kementerian ketiga yang jauh lebih tua dan misterius, Kementerian Urusan Hal-Hal yang Sebenarnya Tidak Ada Tapi Dibutuhkan (KemUrHaSeTeTaBu), yang konon mengawasi fenomena seperti keberuntungan, déjà vu, dan perasaan gatal di punggung yang tidak bisa digaruk. Namun, keberadaan mereka tidak pernah terkonfirmasi secara resmi, hanya sesekali disebut dalam dokumen-dokumen tua yang ditemukan di gudang arsip berdebu.
+
+## ## Debat Nasional Pembungkus Bekal Makan Siang
+
+Puncak perseteruan terjadi saat seorang pegawai rendahan di kantor pajak secara tidak sengaja meninggalkan bungkus bekas bekal makan siangnya di meja rapat antar kementerian. Bungkus itu terbuat dari kertas minyak standar, tapi yang membuatnya unik adalah coretan-coretan di permukaannya. Ada daftar belanjaan yang belum selesai ("Beli terasi, jangan lupa..."), beberapa perhitungan matematis yang salah ("2+2 = Ikan?"), dan sebuah pertanyaan filosofis singkat yang ditulis dengan spidol permanen: "Apakah ayam lebih dulu, ataukah telur rebus di bekalku?"
+
+Bungkusan ini menjadi *casus belli* terbaru. Pak Sudirman dan KemBaSePaLu melihatnya sebagai artefak puncak kefanaan: bekas makanan, coretan acak, pertanyaan tanpa jawaban. "Ini adalah monumen kesementaraan!" pekik Pak Sudirman, matanya berbinar.
+
+Ibu Retno dan KemBaYangSeDiLaTa, tentu saja, melihatnya berbeda. "Kertas minyak ini masih kuat! Coretan itu adalah seni mentah! Pertanyaan filosofisnya bisa jadi awal novel! Ini harus dilaminating dan dipajang di Museum Nasional Absurditas!" balas Ibu Retno, menunjuk-nunjuk bungkusan itu dengan penggaris kayu bekas.
+
+Perdebatan ini meluas menjadi isu nasional. Stasiun televisi lokal menyiarkan debat langsung antara Pak Sudirman dan Ibu Retno, dimoderatori oleh pembawa acara berita yang tampak sama bingungnya dengan penonton di rumah. Tagar #TimKertasBekalFana dan #TimKertasBekalAbadi menjadi trending topic di platform media sosial CicakTerbang. Wawan Sedotan Bengkok, ketika ditanya pendapatnya oleh wartawan jalanan, hanya bisa bergumam, "Saya cuma berharap dia tidak lupa beli terasi."
+
+## ## Resolusi Tak Terduga di Ruang Fotokopi
+
+Saat ketegangan mencapai puncaknya, sesuatu yang tak terduga terjadi. Bukan karena debat sengit atau intervensi dari kementerian misterius ketiga. Penyebabnya jauh lebih banal: kesalahan administrasi.
+
+Seorang petugas magang baru di bagian Tata Usaha Gabungan Antar Kementerian, yang bertugas memfotokopi memo internal, secara tidak sengaja salah memasukkan kode tujuan dokumen. Memo persetujuan anggaran tahunan untuk KemBaSePaLu malah terkirim ke sistem KemBaYangSeDiLaTa, dan sebaliknya. Lebih parah lagi, karena sistem komputerisasi baru yang terlalu canggih dan belum sepenuhnya dipahami siapa pun, sistem secara otomatis menginterpretasikan penerimaan memo anggaran dari kementerian 'lawan' sebagai proposal merger yang disetujui secara implisit oleh kedua belah pihak.
+
+Sebelum Pak Sudirman sempat menyesap kopi paginya dari cangkir kertas sekali pakai atau Ibu Retno selesai menyortir koleksi tutup botolnya berdasarkan warna, sebuah Surat Keputusan Bersama (SKB) otomatis tercetak di kantor masing-masing. Isinya mengumumkan pembentukan entitas baru: Kementerian Barang Bingung Mau Dipakai Lagi Atau Tidak (KemBaBiMaDiLaTa).
+
+Pak Sudirman dan Ibu Retno sama-sama terperangah. Mereka mencoba membatalkannya, tetapi birokrasi digital yang baru diimplementasikan ternyata lebih keras kepala daripada gabungan filosofi kefanaan dan semangat daur ulang mereka. Mereka kini terjebak sebagai Co-Direktur di kementerian baru yang tujuannya bahkan lebih tidak jelas dari sebelumnya.
+
+Rapat pertama KemBaBiMaDiLaTa berlangsung canggung. Pak Sudirman duduk tegang di kursinya yang terbuat dari anyaman sedotan bekas (kompromi desain interior), sementara Ibu Retno mencoba menyembunyikan kekesalannya dengan merapikan tumpukan karet gelang bekas di mejanya. Agenda rapat pertama: menentukan status definitif dari kertas pembungkus bekal makan siang yang memicu semua kekacauan ini.
+
+Setelah tiga jam perdebatan sengit yang berputar-putar, mereka mencapai konsensus pertama sebagai kementerian baru: kertas itu akan disobek menjadi dua. Setengah bagian akan dibingkai oleh divisi 'Kenangan Fana' (warisan KemBaSePaLu), setengahnya lagi akan dilaminating dan disimpan di divisi 'Potensi Masa Depan' (warisan KemBaYangSeDiLaTa).
+
+Di sudut ruangan, Robot Pemilah Sampah Model "Bingung Sendiri", yang juga diwariskan ke kementerian baru, hanya bisa berkedip-kedip lampu merah dan hijau secara bersamaan, menghasilkan warna oranye kebingungan yang aneh, sambil menggumamkan kategori barunya: "Dipakai separuh, dilupakan separuh... kalkulasi ulang probabilitas..."
+
+Kota Kipas Angin Berkarat pun kembali tenang, atau setidaknya, kembali ke tingkat kebingungan normalnya. Warga seperti Wawan Sedotan Bengkok masih belum yakin apa yang harus dilakukan dengan sendok es krim bekasnya, tetapi setidaknya sekarang hanya ada satu kementerian yang membuatnya bingung, bukan dua. Dan di suatu tempat, di kompartemen tak berdasar berlabel "Mungkin Nanti Saja Dipikirkan", tumpukan barang-barang ambivalen terus bertambah, menunggu keputusan yang mungkin tidak akan pernah datang.
+
+---
+**Illustration:** "A chaotic government office scene in Kota Kipas Angin Berkarat. In the center, Pak Sudirman (wearing a paper suit) and Ibu Retno (clutching a bag overflowing with plastic bottles and random junk) are angrily pointing at a single, greasy paper food wrapper covered in scribbles, placed dramatically on a meeting table. Around them, confused office workers look on. In the background, a slightly malfunctioning robot labeled 'Bingung Sendiri' has smoke coming out of its head, sorting trash into a bin labeled 'Mungkin Nanti Saja Dipikirkan'. Rusty ceiling fans hang crookedly overhead."

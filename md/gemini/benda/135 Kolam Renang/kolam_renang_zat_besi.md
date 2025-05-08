@@ -1,0 +1,42 @@
+# Air Kolam Besi Bukan Metafora
+
+## Krisis Hidrologi Lokal di Tirta Bahagia Sejahtera Selalu
+
+Kolam Renang Umum Tirta Bahagia Sejahtera Selalu, sebuah nama yang lebih menjanjikan kebahagiaan abadi daripada sekadar tempat berendam kaporit, sedang menghadapi masalah yang agak... padat. Bukan padat pengunjung, meskipun di akhir pekan kadang terasa seperti mencoba berenang di dalam kaleng sarden raksasa, melainkan padat secara harfiah. Airnya terasa aneh. Berat. Seperti mencoba mengayuh sepeda melewati adonan dodol Garut. Dan ada aroma samar, seperti bengkel sepeda motor yang baru saja mengalami kebocoran oli transmisi, bercampur dengan nostalgia kunci Inggris berkarat milik kakek.
+
+Nakhoda kapal karam potensial ini adalah Pak Bejo, penjaga kolam paruh baya yang dedikasinya pada kebersihan kolam hanya dilampaui oleh keyakinannya yang teguh bahwa pendaratan di bulan adalah rekayasa studio Hollywood yang melibatkan banyak kabel dan aktor kurang terkenal. Dari sudut pandangnya yang unik—seringkali melalui kacamata renang yang lensanya sudah lebih buram daripada masa depan ekonomi global—dunia adalah panggung konspirasi, dan kolam renang ini adalah pusat episentrumnya.
+
+"Ini pasti ulah mereka," gumam Pak Bejo pada suatu Selasa pagi yang lengket, sambil menatap permukaan air yang berkilauan aneh di bawah sinar matahari. "Mereka" dalam kamus Pak Bejo bisa berarti siapa saja: mulai dari agen pemerintah rahasia yang menyamar sebagai tukang es krim, reptilian dari pusat Bumi, hingga—yang paling mungkin menurutnya—manajemen kolam renang pesaing di ujung jalan, Aqua Ceria Sentosa Abadi, yang ia curigai menggunakan teknologi sonik bawah air untuk mengganggu keseimbangan kimia kolamnya.
+
+## Fenomena Metalurgi Massal
+
+Keluhan mulai berdatangan seperti laron mengerubungi lampu neon. Bukan keluhan biasa tentang terlalu banyak kaporit atau suhu air yang bikin gigi gemeretak. Tidak. Keluhan kali ini lebih... metalik. Ibu-ibu mengeluh baju renang motif bunga anak-anak mereka kini bernuansa coklat karat yang artistik, tapi jelas bukan itu desain awalnya. Seorang bapak bertubuh subur melaporkan bahwa setelah sesi renang gaya kataknya yang gagah berani, ia merasa sedikit tertarik pada pintu kulkas di rumah. "Seperti ada medan magnet mini di sekitar pusar saya, Pak," keluhnya, sambil menggaruk perutnya yang kini sedikit lengket pada kancing celananya.
+
+Pak Bejo, dengan semangat detektif swasta yang kebanyakan ditontonnya dari serial TV tahun 80-an, meluncurkan investigasi mandiri. Langkah pertama: analisis sensorik. Ia menciduk sedikit air dengan gayung plastik bergambar bebek ceria, mengendusnya dalam-dalam (aroma bengkel makin kuat), lalu dengan ragu menyesapnya. "Hmm," gumamnya, "Rasa dominan aki bekas, dengan *aftertaste* paku payung." Langkah kedua: pengukuran ilmiah. Ia mengeluarkan alat pengukur pH digital yang baterainya terakhir diganti saat ponsel masih sebesar batu bata. Angka yang muncul berkedip-kedip liar sebelum akhirnya menampilkan simbol yang tampak seperti hieroglif Mesir kuno. "Sabotase!" simpul Pak Bejo. Langkah ketiga: interogasi saksi kunci. Ia mendekati akuarium kecil di sudut kantornya, tempat Jenderal Sudirman, ikan mas koki kesayangannya, berenang dengan anggun. "Jenderal," bisik Pak Bejo, "Apa yang kau lihat?" Sang Jenderal hanya meniupkan serangkaian gelembung yang, jika diterjemahkan oleh Pak Bejo, berarti "Invasi alien sudah dekat, siapkan topi aluminium foil."
+
+## Kedatangan Sang Pakar Air Aneh
+
+Di tengah kebingungan yang semakin mengental (seperti air kolam itu sendiri), muncullah Dr. Aurora Puspita. Dia bukan tipe ilmuwan berjubah putih kaku yang Anda lihat di iklan deterjen. Dr. Aurora adalah ahli hidrologi anomali, seorang spesialis air-air aneh, mulai dari danau yang bisa menyanyikan lagu dangdut saat bulan purnama hingga sungai yang alirannya melawan hukum gravitasi (dan akal sehat). Peralatannya tampak seperti hasil perkawinan silang antara pemanggang roti industri dan bagian mesin waktu yang hilang.
+
+Dengan efisiensi seorang profesional, Dr. Aurora mengambil sampel air, memasukkannya ke dalam alatnya yang berdengung dan berkedip-kedip. Beberapa saat kemudian, layar kecil menampilkan grafik yang membuat alis Dr. Aurora terangkat sedikit—sebuah ekspresi yang setara dengan orang normal berteriak panik.
+
+"Pak Bejo," katanya dengan nada tenang yang justru menyeramkan, "Tingkat zat besi di air ini... yah, mari kita sebut saja 'berlebihan secara kosmik'. Ini sudah melampaui batas kontaminasi. Ini lebih mirip Anda mencoba mengisi kolam renang dengan lelehan Menara Eiffel."
+
+Pak Bejo manggut-manggut penuh pengertian. "Sudah kuduga. Alien. Mereka pasti sedang menambang inti Bumi melalui pipa pembuangan kita. Besi, kan? Bahan dasar pesawat luar angkasa."
+
+Dr. Aurora menghela napas panjang, suara yang mirip ban kempes perlahan. "Pak Bejo, kemungkinan besar ini sumber geologis tak terduga, atau mungkin limbah industri ilegal yang merembes..."
+
+"Atau," potong Pak Bejo, matanya berbinar, "Mungkin kutukan dari hantu tukang ledeng yang gentayangan karena dulu pipanya diganti tanpa izin?"
+
+## Gravitasi yang Berubah Pikiran dan Pengakuan di Bawah Papan Loncat
+
+Sementara Pak Bejo dan Dr. Aurora berdebat tentang asal-usul sup logam cair tersebut, sebuah peristiwa kecil namun signifikan terjadi di ujung kolam anak-anak. Seorang bocah bernama Dito, yang beberapa hari lalu menangis histeris karena robot mainan kesayangannya tenggelam tanpa jejak, tiba-tiba berteriak girang. Di permukaan air yang coklat keruh, mengambang dengan gagahnya, adalah robot mainan berbahan besi padat miliknya. Mengambang! Bukan karena sihir, tapi karena densitas air yang sudah begitu tinggi akibat larutan zat besi pekat, sehingga benda yang seharusnya tenggelam kini malah melawan gravitasi dengan santainya. Detail kecil ini, yang awalnya hanya dianggap sebagai rengekan anak-anak biasa, kini menjadi kunci.
+
+Kebenaran, seperti sering terjadi dalam hidup, ternyata jauh lebih absurd daripada teori konspirasi alien atau kutukan hantu ledeng. Sumber malapetaka metalik ini adalah Raka "Besi Cair" Pratama, seorang seniman patung kontemporer dengan antusiasme yang jauh melampaui kehati-hatiannya. Beberapa minggu sebelumnya, dalam sebuah momen "inspirasi pembersihan artistik", Raka memutuskan untuk membilas mahakarya terbarunya—sebuah patung abstrak setinggi tiga meter yang seluruhnya terbuat dari filamen besi murni super halus—di dalam tangki penampungan air utama Kolam Renang Tirta Bahagia Sejahtera Selalu. "Airnya kan mengalir, pasti bersih sendiri," pikirnya saat itu. Filamen besi yang super halus itu larut perlahan, melepaskan muatan besinya ke dalam sistem sirkulasi kolam sedikit demi sedikit, hingga mencapai konsentrasi yang bisa membuat kompas pelaut paling berpengalaman pun menunjuk ke arah rak handuk.
+
+Bagaimana ini terungkap? Secara tidak sengaja, tentu saja. Saat Pak Bejo sedang merangkak di bawah papan loncat untuk mencari bungkus kerupuk udang favoritnya yang terjatuh, tangannya menyentuh secarik kertas lusuh yang terselip di celah. Isinya adalah permintaan maaf singkat, ditulis dengan gaya bahasa puitis yang membingungkan, ditandatangani "Raka Besi Cair", lengkap dengan sketsa kecil patung abstrak dan catatan kaki: "Semoga karya saya menyatu dengan elemen air dan memberikan pengalaman akuatik yang tak terlupakan. PS: Mungkin agak berkarat."
+
+Kolam renang segera ditutup dengan pengumuman resmi yang samar-samar menyebutkan "pemeliharaan kimia mendesak". Raka Pratama, ketika dikonfrontasi, menawarkan ganti rugi dalam bentuk patung besi lagi, kali ini berbentuk bebek raksasa. Tawaran itu ditolak dengan sopan (dan sedikit panik). Pak Bejo masih bersikeras bahwa Raka adalah pion dalam konspirasi alien yang lebih besar. Dr. Aurora mendapatkan bahan untuk setidaknya tiga makalah ilmiah bereputasi tinggi tentang "Implikasi Hidro-Artistik dari Pelarutan Logam Skala Besar". Dan para pengunjung? Mereka hanya berharap bisa segera berenang lagi tanpa khawatir dompet mereka akan menempel di pagar besi pintu masuk.
+
+---
+**Illustration:** "A comical swimming pool scene with murky, rust-colored water. Pak Bejo, wearing an ill-fitting tinfoil hat and confused expression, attempts to lift a barbell that is inexplicably floating on the water's surface. At the pool's edge, Dr. Aurora, looking serious, analyzes the water with a bizarre, steampunk-like contraption. In the background, the eccentric artist Raka Pratama sheepishly sculpts an abstract iron figure, bits of metal flaking off into a nearby drain."

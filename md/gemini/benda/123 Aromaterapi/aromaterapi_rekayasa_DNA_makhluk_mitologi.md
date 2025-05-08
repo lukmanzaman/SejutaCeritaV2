@@ -1,0 +1,44 @@
+# Bau Naga Bisa Bikin Rileks Katanya
+
+## Di Mana Sains Bertemu Wewangian dan Sedikit Kebingungan Genetik
+
+Di sebuah bangunan yang terjepit di antara toko ban bekas dan kedai kopi yang berspesialisasi pada minuman yang terdengar seperti nama band indie gagal, berdirilah MythAroma Labs. Tempat ini bukanlah laboratorium biasa, kecuali jika laboratorium biasa Anda melibatkan usaha keras untuk mengekstrak minyak esensial dari makhluk yang seharusnya hanya ada dalam buku dongeng atau mimpi buruk setelah makan keju basi. Pendirinya adalah duet yang paling tidak mungkin sejak garpu bertemu stopkontak: Dr. Alistair Finch, seorang ahli genetika yang terobsesi dengan kemungkinan DNA naga bisa menyembuhkan kebotakan (spoiler: belum bisa), dan Brenda Blossom, seorang guru aromaterapi yang percaya bahwa semua masalah dunia dapat diselesaikan dengan kombinasi lavender, eucalyptus, dan pemasaran yang agresif.
+
+Tujuan mulia mereka, atau setidaknya tujuan yang tertulis di brosur mengkilap mereka (dicetak di atas kertas daur ulang yang ironisnya berbau seperti pinus sintetis), adalah untuk merevolusi industri *wellness* dengan memperkenalkan "Esensi Mitologis". Ide dasarnya, yang terdengar jauh lebih masuk akal setelah tiga gelas anggur organik, adalah bahwa makhluk mitologi, dengan segala kekuatan dan keagungan mereka, pasti menyimpan rahasia ketenangan atau vitalitas yang bisa dikemas dalam botol kecil seharga mahal. Proyek pertama mereka melibatkan seekor Griffin miniatur hasil rekayasa yang diberi nama Gerald. Gerald seharusnya memproduksi aroma chamomile yang menenangkan. Sayangnya, rekayasa genetika belum sampai pada tahap menghilangkan alergi serbuk sari bawaan Griffin, sehingga Gerald lebih sering bersin daripada mengeluarkan aroma menenangkan, dan setiap bersinnya melepaskan awan bulu halus yang membuat semua orang di laboratorium ikut bersin. Gerald kini menghabiskan hari-harinya di sudut laboratorium, merajuk di dalam kandang berlapis kapas anti-alergi.
+
+## Kelahiran Kadal Ungu Berasap
+
+Kegagalan Gerald tidak menyurutkan semangat (atau mungkin delusi) Dr. Finch dan Brenda. Fokus mereka beralih ke proyek mahakarya: Naga Miniatur Lavender. Naga, menurut riset ekstensif Dr. Finch (yang sebagian besar melibatkan menonton ulang film fantasi tahun 80-an), adalah makhluk yang agung, kuat, dan—ini bagian pentingnya—memiliki sistem pernapasan yang kompleks, sempurna untuk dimodifikasi agar mengeluarkan uap beraroma. Brenda, di sisi lain, melihat potensi branding yang luar biasa. "Bayangkan," katanya dengan mata berbinar, "Eau de Dragon Calm! Ketenangan Purba dalam Setiap Tetes!"
+
+Proses penciptaan melibatkan malam-malam panjang yang dipenuhi diagram DNA rumit, kopi yang lebih pekat dari aspal cair, dan momen krusial di mana Dr. Finch, dalam keadaan kurang tidur parah, mungkin secara tidak sengaja menggunakan peta silsilah keluarga kerajaan Skandinavia abad ke-12 sebagai referensi genom naga. Hasilnya bukanlah naga perkasa dalam versi mini, melainkan makhluk kecil bersisik ungu lembayung yang mendengkur dengan suara mirip mesin cuci yang sedang berjuang melawan selimut tebal. Makhluk ini, yang kemudian diberi nama Lavvy karena kepraktisan dan kurangnya imajinasi, memiliki kebiasaan aneh: ia cegukan. Dan setiap kali cegukan, kepulan asap tipis beraroma lavender lembut keluar dari lubang hidungnya yang mungil.
+
+"Sempurna!" seru Brenda, mengabaikan fakta bahwa cegukan bukanlah metode pelepasan aroma yang paling bisa diandalkan. Dr. Finch hanya mengangguk lelah, terlalu lelah untuk menunjukkan bahwa struktur sisik Lavvy lebih mirip kadal kebun daripada naga legendaris.
+
+## Euforia Pasar dan Efek Samping yang Berkilau
+
+Berbekal Lavvy (dan beberapa lusin klon cegukannya), Brenda melancarkan kampanye pemasaran "Eau de Dragon Calm" dengan keagresifan seorang jenderal yang menyerbu prasmanan. Botol-botol kecil berisi cairan ungu pucat itu terbang dari rak. Testimoni awal membanjiri situs web MythAroma Labs. "Saya belum pernah merasa setenang ini!" tulis seorang pelanggan. "Saya bahkan tidak peduli lagi kalau atap rumah saya bocor dan kucing saya belajar main piano jam 3 pagi." Yang lain melaporkan, "Stres pekerjaan saya hilang begitu saja! Bersama dengan ingatan saya tentang cara mengikat tali sepatu."
+
+Namun, di tengah euforia lavender itu, laporan-laporan aneh mulai bermunculan. Pengguna Eau de Dragon Calm melaporkan dorongan yang tak dapat dijelaskan untuk mengumpulkan benda-benda berkilau. Seorang akuntan terhormat kedapatan mencoba menukar laporan pajaknya dengan koleksi sendok teh perak antik milik bosnya. Seorang guru yoga tiba-tiba mulai berbicara dengan aksen yang terdengar seperti campuran bajak laut dan bangsawan Eropa Timur. Puncaknya adalah ketika seorang pensiunan melaporkan bahwa ia terbangun dan mendapati dirinya tidur nyenyak di atas tumpukan koin satu sen yang telah ia kumpulkan dengan susah payah dari seluruh penjuru rumah.
+
+Situasi menjadi benar-benar kacau ketika surat kabar lokal menurunkan berita utama: "Epidemi Kleptomania Sendok Garpu Melanda Kota: Apakah Aromaterapi Penyebabnya?"
+
+## Misteri Feromon Naga (atau Mungkin Kadal)
+
+Kantor MythAroma Labs berubah dari oasis ketenangan palsu menjadi pusat krisis manajemen. Telepon berdering tanpa henti, email keluhan menumpuk seperti gunung, dan seorang pria bersikeras menunggu di lobi, memeluk erat patung taman berbentuk flamingo emas yang jelas bukan miliknya.
+
+"Pasti ada yang salah dengan DNA-nya!" seru Dr. Finch, menunjuk diagram genom yang kini lebih mirip coretan anak TK. "Mungkin aku tidak seharusnya menggunakan diagram sirkuit pemanggang roti itu sebagai referensi silang."
+
+"Omong kosong, Alistair!" balas Brenda, sambil menata ulang kristal ametis di mejanya. "Ini pasti karena desain botolnya kurang selaras dengan *chi* positif. Mungkin kita perlu warna hijau giok, bukan ungu lembayung."
+
+Setelah perdebatan sengit yang melibatkan banyak istilah ilmiah yang salah diucapkan dan referensi *feng shui* yang meragukan, Dr. Finch melakukan analisis mendalam terhadap sampel uap cegukan Lavvy. Penemuannya sungguh mengejutkan, bahkan menurut standar MythAroma Labs. Ternyata, selain menghasilkan aroma lavender, Lavvy juga mengeluarkan feromon naga kuno—atau setidaknya, feromon kadal yang sangat ambisius—yang secara tidak sengaja memicu bagian primitif otak manusia yang bertanggung jawab atas insting "kumpulkan semua yang berkilau dan jaga baik-baik". Eau de Dragon Calm tidak benar-benar menenangkan; ia hanya membangunkan naga materialistis mini di dalam diri setiap penggunanya.
+
+## Rebranding Darurat dan Masa Depan Beraroma Mint
+
+Menghadapi potensi tuntutan hukum massal dan kemungkinan Lavvy akan mulai menuntut royalti dalam bentuk perhiasan, Brenda melakukan apa yang paling ia kuasai: *rebranding*. Dalam semalam, Eau de Dragon Calm menghilang, digantikan oleh "Dragon Hoard Motivation Mist". Slogan barunya: "Lepaskan Naga Finansial di Dalam Dirimu! (MythAroma Labs tidak bertanggung jawab atas perselisihan dengan tetangga mengenai kepemilikan sendok perak)." Anehnya, produk baru ini laku keras di kalangan pialang saham dan pemburu harta karun amatir.
+
+Sementara itu, Dr. Finch sudah beralih ke proyek berikutnya, mencoba memperbaiki kesalahannya dengan menciptakan penawar. Dia kini sibuk merekayasa Basilisk Beraroma Mint, berdasarkan teori (yang sangat tidak berdasar) bahwa tatapan membekukan Basilisk bisa diterjemahkan menjadi aroma mint yang "membekukan" keinginan impulsif untuk menimbun. Dia berharap "Eau de Basilisk Chilly Chill" bisa menetralkan efek Dragon Hoard Mist, meskipun ada kekhawatiran kecil bahwa produk itu mungkin juga akan membekukan rekening bank pengguna secara harfiah.
+
+Kisah MythAroma Labs terus berlanjut, sebuah simfoni absurd dari ambisi ilmiah, pemasaran gegabah, dan makhluk rekayasa yang lebih membingungkan daripada menakjubkan. Di sudut laboratorium, Lavvy, sang kadal ungu beraroma lavender, terus cegukan dengan bahagia, kini tidur di atas tumpukan tutup botol soda berkilauan yang ia anggap sebagai harta karun pribadinya, tidak menyadari kekacauan harum yang telah ia ciptakan.
+
+---
+**Illustration:** "A tiny, slightly plump, purple lizard-like creature named Lavvy, wearing a comically small monocle, is caught mid-hiccup, puffing out a visible lavender-scented cloud. Lavvy is proudly sitting atop a messy pile of shiny bottle caps and lost buttons inside a chaotic laboratory setting. In the background, a frantic scientist (Dr. Finch) is tangled in DNA double helix models, while a businesswoman (Brenda) is enthusiastically presenting a graph showing skyrocketing sales of 'Dragon Hoard Motivation Mist' to an unseen audience. The overall style is whimsical and absurd."

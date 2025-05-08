@@ -1,0 +1,42 @@
+# Ikan Berputar Menuju Nasib
+
+## Sebuah Restoran Dengan Tingkat Kepastian Yang Meragukan
+
+Baskoro, seorang pria yang menjalani hidup dengan tingkat antusiasme setara menunggu cat tembok kering, mendengar sebuah rumor di lorong kantornya yang berbau samar disinfektan dan ambisi yang tertahan. Rumor itu bukan tentang pemotongan anggaran terbaru atau siapa yang menghabiskan kopi terakhir tanpa membuat yang baru (meskipun itu juga topik hangat), melainkan tentang sebuah tempat makan bernama "Gulungan Takdir Sushi". Konon, ini bukan sekadar restoran sushi biasa. Di sini, nasib santapan Anda—apakah itu potongan tuna paling segar atau sesuatu yang lebih… eksperimental—ditentukan bukan oleh keinginan Anda, melainkan oleh putaran sebuah roda raksasa yang mencolok. Roda Keberuntungan Sushi, begitu mereka menyebutnya. Baskoro, yang keputusan terbesarnya hari itu adalah memilih antara kemeja biru pudar atau biru agak pudar, merasa terusik oleh konsep ketidakpastian yang begitu berani ini.
+
+Maka, didorong oleh kombinasi langka antara kebosanan dan rasa ingin tahu (ditambah janji makan siang gratis dari rekan kerjanya jika ia membawa bukti foto), Baskoro mengunjungi Gulungan Takdir Sushi. Tempat itu terjepit di antara toko reparasi mesin fotokopi yang sudah bangkrut dan sebuah binatu yang mengiklankan "Penghilangan Noda Misterius". Interiornya, secara mengejutkan, cukup normal—kecuali satu hal: di tengah ruangan, menjulang sebuah Roda Keberuntungan raksasa, berkilauan dengan lampu neon murahan dan dihiasi gambar-gambar ikan kartun yang tampak sedikit cemas. Setiap segmen roda bertuliskan nama-nama hidangan: "Salmon Klasik", "Tuna Sirip Biru (Jika Sedang Musim)", "Belut Panggang Manis", "Gulungan Alpukat Vegetarian yang Aman", dan yang paling menarik perhatian Baskoro, sebuah segmen berwarna emas mencolok bertuliskan: "Kejutan Ilahi dari Chef Kenji". Di sudut lain, terselip segmen kecil berwarna coklat kusam: "Tugas Dapur Kehormatan". Baskoro mengabaikannya sebagai lelucon dekoratif.
+
+Chef Kenji sendiri adalah perwujudan ketenangan Zen yang dicampur dengan ekspresi seseorang yang baru saja menyadari dompetnya hilang. Dia berdiri di belakang meja sushi, mengasah pisaunya dengan ritme meditatif, tampaknya tak terpengaruh oleh roda nasib yang mendominasi ruangannya.
+
+## Putaran Pertama dan Dilema Tamago
+
+"Selamat datang di Gulungan Takdir," sambut seorang pelayan dengan senyum yang terlalu lebar, seolah menyadari absurditas pekerjaannya. "Silakan putar Roda Keberuntungan untuk menentukan menu Anda hari ini. Satu putaran per kunjungan. Tidak ada pengembalian, penukaran, atau penyesalan yang diizinkan."
+
+Dengan sedikit keraguan, Baskoro mendekati roda itu. Rasanya seperti gabungan antara acara kuis televisi murahan dan ujian akhir yang penting. Dia memutar roda dengan kekuatan yang canggung. Roda berputar, lampu berkedip, suara *klik-klik-klik* memenuhi ruangan, membangun ketegangan yang terasa tidak pada tempatnya untuk urusan makan siang. Jarum penunjuk melambat, melewati "Unagi Mewah", menggoda di "Sashimi Campur Istimewa", dan akhirnya berhenti dengan mantap di... "Tamago Omelet Klasik".
+
+Telur dadar gulung. Dari semua kemungkinan eksotis, nasib memberinya telur dadar gulung. Baskoro merasakan gelombang kekecewaan yang familiar, mirip seperti saat ia menyadari serial TV favoritnya dibatalkan setelah satu musim. Namun, Chef Kenji, tanpa mengubah ekspresi datarnya, mulai menyiapkan tamago dengan presisi seorang ahli bedah saraf. Dan harus diakui, tamago itu luar biasa. Setiap lapisan lembut, manisnya pas, teksturnya sempurna. Mungkin nasib tahu apa yang dilakukannya. Atau mungkin telur memang sulit untuk dibuat gagal total.
+
+## Obsesi Pada Kejutan dan Teori Konspirasi Nori
+
+Kunjungan berikutnya tidak lebih beruntung. Baskoro mendapat "Gulungan Timun Standar" dan "Inari Tahu Manis". Enak, tentu saja, tapi tidak memuaskan dahaga petualangannya (atau setidaknya, dahaga untuk mendapatkan sesuatu yang layak difoto untuk rekan kerjanya). Perhatiannya kini tertuju pada segmen emas: "Kejutan Ilahi dari Chef Kenji". Rumor di antara pelanggan tetap (sekelompok kecil orang yang tampak menikmati ketidakpastian hidup sedikit berlebihan) mengatakan bahwa segmen itu hanya muncul jika bintang-bintang sejajar, atau jika Chef Kenji sedang dalam suasana hati yang sangat baik, atau mungkin hanya secara acak setahun sekali. Konon, isinya bisa berupa potongan ikan paling langka di dunia, atau resep rahasia keluarga Chef Kenji yang bisa mengubah hidup, atau mungkin hanya porsi ekstra acar jahe. Ketidakjelasan itu membuatnya semakin menarik.
+
+Baskoro mulai terobsesi. Dia datang setiap hari, mencoba waktu yang berbeda, menganalisis kecepatan putaran roda, bahkan mencoba menyuap pelayan dengan kupon diskon binatu sebelah (yang ditolak dengan sopan). Dia mulai mengembangkan teori: Apakah ada magnet tersembunyi? Apakah Chef Kenji mengendalikan roda dengan pikirannya? Apakah pola nori pada gulungan timunnya kemarin mengandung kode tersembunyi? Rekan kerjanya mulai khawatir, bukan karena obsesinya, tapi karena Baskoro mulai menjelaskan teori probabilitas kuantum menggunakan contoh mangkuk nasi dan sumpit saat rapat anggaran.
+
+Chef Kenji hanya mengamati kegilaan Baskoro dengan ketenangan yang sama. Suatu kali, ketika Baskoro mengeluh tentang nasibnya yang selalu biasa-biasa saja, Chef Kenji berhenti mengasah pisaunya sejenak dan berkata, "Roda itu seperti kehidupan, Baskoro-san. Kadang kau dapat salmon, kadang kau dapat timun. Yang penting bukan apa yang kau dapat, tapi bagaimana kau menikmatinya... atau setidaknya berpura-pura menikmatinya agar tidak terlihat canggung." Filosofi yang dalam, atau mungkin hanya cara halus untuk mengatakan "berhentilah mengeluh dan makan saja timunmu".
+
+## Momen Kebenaran dan Tugas Kehormatan Berkeringat
+
+Akhirnya, suatu sore yang mendung, saat Baskoro merasa putus asa dan hampir menyerah pada takdir tamago-nya, ia memutuskan untuk melakukan satu putaran terakhir dengan segenap sisa semangatnya. Dia memutar roda dengan kekuatan penuh, nyaris membuatnya terlepas dari engselnya. Roda berputar liar, lampu berkelap-kelip seperti disko ikan teri, suara *klik-klik-klik* berubah menjadi raungan mekanis. Semua mata di restoran tertuju pada roda itu. Jarum melambat... melewati "Kejutan Ilahi"... semakin lambat... dan berhenti. Tepat. Di. Segmen. Coklat. Kusam. "Tugas Dapur Kehormatan".
+
+Baskoro tertawa gugup. "Ah, lelucon yang bagus, Chef," katanya, mengharapkan Chef Kenji tersenyum atau setidaknya mengedipkan mata.
+
+Chef Kenji tidak tersenyum. Dia meletakkan pisaunya, berjalan keluar dari balik meja, dan menyerahkan sebuah celemek kotor dan spons basah kepada Baskoro. "Wastafel di belakang," katanya datar. "Jangan lupa sabunnya hemat."
+
+Ternyata, itu bukan lelucon. "Kejutan Ilahi" yang sebenarnya bukanlah hidangan eksotis, melainkan kesempatan langka untuk merasakan sisi lain dari industri kuliner: mencuci tumpukan piring berminyak bekas sushi. Baskoro, terperangah, mendapati dirinya berdiri di depan wastafel dapur yang mengepul, dikelilingi oleh panci kotor dan bau samar ikan mentah.
+
+Dia mencuci piring selama satu jam penuh, merenungkan ironi nasib. Dia datang mencari petualangan kuliner, malah berakhir dengan petualangan sanitasi. Saat dia menggosok noda kecap yang membandel dari piring ke-17, dia mulai memahami sesuatu. Mungkin Chef Kenji benar. Mungkin bukan tentang mendapatkan tuna sirip biru atau kejutan ilahi. Mungkin ini tentang menerima apa pun yang diberikan roda kehidupan—bahkan jika itu adalah tugas mencuci piring—dan melakukannya dengan sebaik mungkin (atau setidaknya cukup baik agar tidak disuruh mengulang).
+
+Ketika dia selesai, tangannya keriput dan berbau sabun lemon, Chef Kenji memberinya secangkir teh hijau hangat dan sepiring kecil tamago. "Kerja bagus, Baskoro-san," katanya, kali ini dengan sedikit senyum tipis yang nyaris tak terlihat. "Kadang, kejutan terbaik adalah yang tidak bisa dimakan." Baskoro tidak mendapatkan foto spektakuler untuk rekan kerjanya, tapi dia mendapatkan cerita yang jauh lebih baik. Dan anehnya, tamago itu terasa lebih enak dari sebelumnya.
+
+---
+**Illustration:** "A man in a slightly-too-small apron miserably scrubbing a mountain of dirty sushi plates next to a giant, flashy 'Wheel of Sushi Fortune' in a quirky Japanese restaurant. The chef, looking Zen, calmly sharpens a knife in the background, ignoring the chaos. Cartoon fish on the wheel look panicked."

@@ -1,0 +1,50 @@
+# Uap Suci dan Termos Ilahi
+
+### Dimensi Panas Desa Sukamaju Mundur
+
+Desa Sukamaju Mundur bukanlah tempat yang akan Anda temukan di peta wisata, kecuali jika peta tersebut secara spesifik menandai "Lokasi dengan Tingkat Absurditas Birokrasi Termal Tertinggi di Ekuator". Kehidupan di desa ini berputar, atau lebih tepatnya, berdesis dan mengepul, di sekitar sebuah entitas agung yang dikenal sebagai Mesin Uap Komunal "Si Jago Merah Putih Biru Langit Cerah". Mesin ini, sebuah peninggalan zaman kolonial yang suku cadangnya sudah lebih banyak terdiri dari tambalan lakban dan doa daripada logam asli, adalah jantung desa. Ia tidak hanya menggerakkan generator listrik satu-satunya, tetapi juga, menurut kepercayaan lokal yang dianut teguh oleh Kepala Desa, menjaga keseimbangan kosmik desa melalui uap panasnya yang dianggap sakral.
+
+Sumber energi mesin ini? Bukan batu bara, bukan kayu bakar, melainkan panas kolektif dari termos-termos berisi air teh panas yang disetorkan warga setiap pagi dalam sebuah ritual yang kerumitannya menyaingi protokol peluncuran roket antarplanet. Setiap warga wajib mengisi termos standar desa (warna hijau lumut pudar, kapasitas 1 liter pas) dengan air teh yang dimasak dengan suhu presisi antara 98.7 hingga 99.1 derajat Celcius (toleransi 0.05 derajat untuk hari Selasa Kliwon). Pengukuran suhu dilakukan oleh Departemen Energi Termal Desa, sebuah badan yang lebih banyak pegawainya daripada jumlah termos di desa itu sendiri.
+
+Di sinilah kita bertemu Budi Pekerti, seorang staf rendahan di departemen tersebut, yang tugas utamanya adalah mencatat suhu termos warga dengan termometer digital warisan kakeknya yang kadang menampilkan huruf hieroglif Mesir Kuno jika baterainya lemah. Pekerjaan ini monoton, membosankan, dan sering kali melibatkan perdebatan sengit tentang apakah angka "98.6" itu cukup dekat dengan "98.7" jika dibulatkan dengan penuh keikhlasan.
+
+### Insiden Termal yang Mengguncang Fondasi Desa
+
+Suatu pagi, rutinitas yang membosankan itu terkoyak oleh sebuah pekikan histeris yang berasal dari kediaman Pak Lurah Agung Wijaya Kusuma VII. Sumber kepanikan? Termos Keramat Milik Kepala Desa—sebuah termos standar yang dilapisi kertas emas imitasi murahan dan diyakini memiliki koneksi spiritual langsung ke piston utama Si Jago Merah Putih Biru Langit Cerah—telah hilang!
+
+Kepanikan segera menjalar lebih cepat daripada gosip terbaru tentang perselingkuhan ayam jago Pak RT. Pak Lurah, dengan wajah sepucat kain pel yang belum dicuci seminggu, segera mengumumkan keadaan darurat termal tingkat tiga. "Ini bukan sekadar kehilangan termos!" serunya dalam rapat darurat yang diadakan lima menit kemudian. "Ini adalah serangan terhadap stabilitas uap kita! Keseimbangan spiritual desa terancam! Si Jago bisa ngambek!"
+
+Benar saja, tak lama kemudian, Si Jago Merah Putih Biru Langit Cerah mulai mengeluarkan suara batuk-batuk yang mencurigakan, dan lampu-lampu di desa mulai berkedip seperti sedang disko murahan. Mang Ujang, penjaga mesin uap gaek yang lebih banyak menghabiskan waktu tidur di samping katup pelepas tekanan daripada mengawasinya, hanya bergumam, "Sudah kubilang, regulatornya minta ganti oli..." tapi suaranya tenggelam dalam hiruk-pikuk kepanikan massal.
+
+### Investigasi Lintas Spesies dan Pipa Misterius
+
+Pak Lurah, dalam kapasitasnya sebagai pemimpin tertinggi dan ahli termosologi terkemuka desa, membentuk "Tim Investigasi Khusus Termos Ilahi Hilang" (TIKTIIH), dengan dirinya sendiri sebagai ketua, wakil ketua, bendahara, dan juru bicara. Budi Pekerti ditunjuk sebagai sekretaris merangkap pencatat suhu lingkungan sekitar TKP (Tempat Kejadian Pertermosan).
+
+Investigasi dimulai dengan langkah-langkah logis yang hanya masuk akal di Sukamaju Mundur. Pertama, menginterogasi seekor ayam betina yang kebetulan sedang mencari cacing di dekat jendela ruang tamu Pak Lurah saat termos diduga lenyap. Ayam itu, tentu saja, hanya memberikan jawaban berupa kotekan bingung, yang oleh Pak Lurah diinterpretasikan sebagai "petunjuk samar tentang konspirasi pihak luar yang iri dengan supremasi termal kita".
+
+Kemudian, tim mengukur suhu udara di seluruh penjuru desa menggunakan termometer daging, karena termometer udara standar dianggap "kurang memiliki kepekaan spiritual". Hasilnya: suhu normal, kecuali di dekat kandang kambing Pak Bejo yang memang selalu lebih hangat karena alasan biologis yang tidak ingin dibahas lebih lanjut.
+
+Sementara Pak Lurah sibuk menyusun teori konspirasi yang melibatkan mata-mata dari desa seberang yang ingin mencuri resep teh panas rahasia (padahal resepnya hanya "air mendidih plus teh celup cap Kaki Tiga"), Budi, dalam kebosanannya mencatat suhu udara yang tidak berubah, tanpa sengaja memperhatikan sebuah detail kecil pada badan Si Jago Merah Putih Biru Langit Cerah. Sebuah pipa kecil di bagian samping, yang selalu dianggap sebagai hiasan atau mungkin tempat jemuran darurat oleh Mang Ujang, tampak sedikit longgar dan mengeluarkan desisan uap tipis secara konstan. Budi mencatatnya dalam buku agendanya di bawah judul "Hal Aneh yang Mungkin Tidak Penting Sama Sekali Tapi Lebih Menarik Daripada Mengukur Suhu Udara Dekat Ayam".
+
+Kecurigaan sempat dialihkan kepada Ibu Parmi, seorang janda paruh baya yang terkenal sangat patuh aturan, namun hari itu terlihat membawa dua termos ke pos penyetoran. "Itu termos cadangan!" belanya. "Siapa tahu termos utama saya tiba-tiba mengalami keretakan eksistensial!" Penjelasan yang cukup masuk akal di Sukamaju Mundur, tapi tetap saja membuatnya masuk daftar suspek sementara.
+
+### Ritual, Teriakan, dan Kebenaran yang Mengepul
+
+Hari berganti, termos belum ditemukan, dan Si Jago Merah Putih Biru Langit Cerah semakin sekarat. Desisannya melemah, kepulan uapnya menipis, dan lampu-lampu desa kini lebih sering mati daripada menyala. Pak Lurah memutuskan tindakan drastis: melakukan "Ritual Panggilan Termos Suci", sebuah upacara kuno yang melibatkan tarian mengelilingi mesin uap sambil menyanyikan lagu daerah yang liriknya telah dimodifikasi untuk memuja keagungan termos.
+
+Di tengah kekhusyukan ritual (yang lebih mirip senam pagi lansia yang tidak sinkron), Budi kembali menatap pipa kecil yang bocor itu. Desisannya kini lebih keras, uapnya lebih tebal. Tiba-tiba, sebuah ingatan samar muncul. Ia pernah, secara tidak sengaja karena salah mengambil buku di perpustakaan desa yang berdebu, membaca sekilas manual asli Si Jago Merah Putih Biru Langit Cerah (buku terlarang yang dianggap sesat oleh Pak Lurah karena ditulis dalam bahasa Belanda dan berisi "ilmu teknik kafir"). Di manual itu, pipa kecil tersebut diberi label "Veiligheidsklep"—katup pengaman. Dan katup pengaman, setahu Budi dari pelajaran fisika SMP yang hampir tidak ia lalui, seharusnya tidak bocor terus-menerus.
+
+Saat Pak Lurah mencapai puncak ritualnya, mengangkat kedua tangan ke langit sambil meneriakkan, "Wahai Termos Ilahi, kembalilah ke pangkuan uapmu!", Budi tidak tahan lagi. Didorong oleh kombinasi keputusasaan, kejengkelan pada absurditas ritual, dan secercah logika teknis yang langka, ia berteriak, "Pak Lurah! Masalahnya bukan termos! Mesinnya bocor!"
+
+Hening seketika. Tarian berhenti. Nyanyian terputus. Pak Lurah menatap Budi dengan pandangan membunuh karena ritual sakralnya diganggu oleh komentar teknis rendahan. Namun, sebelum Pak Lurah sempat mengeluarkan fatwa pengucilan, Mang Ujang, yang terbangun oleh teriakan Budi, nyeletuk dengan santai, "Nah, kan! Sudah kubilang regulator tekanannya soak! Makanya klep pengamannya kubikin longgar dikit biar nggak mbledos."
+
+### Epilog Termal yang Canggung
+
+Seluruh desa terdiam. Kebenaran, yang lebih mengejutkan daripada hilangnya termos keramat, kini mengepul di udara bersama sisa-sisa uap dari katup pengaman. Ternyata, selama bertahun-tahun, Mang Ujang telah melakukan tindakan sabotase kecil namun vital untuk menjaga mesin tetap beroperasi tanpa meledak, karena regulator tekanan utama sudah rusak parah dan desa tidak pernah punya anggaran untuk memperbaikinya. Kepanikan termos hilang hanyalah kebetulan yang mengalihkan perhatian dari masalah sebenarnya.
+
+Lalu, di mana Termos Keramat Pak Lurah? Seorang petugas kebersihan menemukannya beberapa menit kemudian, terselip di bawah kursi di balai desa, tersembunyi di balik tumpukan formulir pengajuan izin renovasi kandang ayam. Termos itu aman, sehat, dan sama sekali tidak ilahi.
+
+Si Jago Merah Putih Biru Langit Cerah akhirnya diperbaiki dengan solusi darurat melibatkan lebih banyak lakban, kawat jemuran, dan doa yang lebih khusyuk dari biasanya. Kehidupan di Sukamaju Mundur kembali normal, atau senormal mungkin di tempat seperti itu. Budi Pekerti mendapat pujian singkat sebelum kembali ke tugasnya mencatat suhu, kini dengan kesadaran baru yang agak menyedihkan tentang bagaimana sebuah desa bisa berjalan di atas kombinasi teh panas, birokrasi absurd, dan kebohongan mekanis yang ditutupi dengan baik. Pak Lurah, tentu saja, mengklaim bahwa ritualnyalah yang secara mistis membimbing Budi menuju "pencerahan teknis", dan segera mengusulkan pembentukan departemen baru: Departemen Pengawasan Kebocoran Pipa Spiritual. Karena di Sukamaju Mundur, solusi untuk setiap masalah adalah lebih banyak birokrasi.
+
+---
+**Illustration:** "A whimsical, slightly dilapidated giant steam engine named 'Si Jago Merah Putih Biru Langit Cerah' is the centerpiece. A pompous village head in overly formal attire is performing an awkward ritual dance around it. A nervous, bespectacled clerk (Budi Pekerti) is pointing frantically at a small leaking pipe on the engine, ignored by everyone. An old, sleepy mechanic (Mang Ujang) yawns nearby. In the foreground, a cleaning lady discovers a cheap-looking golden thermos under a chair piled high with bureaucratic forms. The overall style is absurdist, detailed, and humorously chaotic, reminiscent of quirky European comics."

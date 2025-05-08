@@ -1,0 +1,42 @@
+# Sepeda Statis Penyelamat Ozon Yang Agak Rewel
+
+## Debut Mesin Ajaib di Kompleks Griya Asri Sentosa Sejahtera
+
+Semua bermula dari sebuah selebaran berwarna hijau menyilaukan yang entah bagaimana bisa mendarat di setiap kotak surat di Kompleks Perumahan Griya Asri Sentosa Sejahtera (nama yang ironisnya dipilih oleh developer yang kemudian kabur membawa uang muka fasilitas umum). Selebaran itu mengiklankan "Eco-Cycle 5000: Kayuh Santai, Bumi Lestari!", sebuah sepeda statis revolusioner yang diklaim mampu mengubah lemak perut menjadi listrik murni, cukup untuk menyalakan kulkas, AC, televisi layar datar, dan mungkin satelit komunikasi tetangga jika Anda cukup bersemangat.
+
+Budi Santoso, seorang pria yang deskripsi pekerjaannya bisa diringkas sebagai "menatap layar komputer hingga mata perih", adalah salah satu korban pertama euforia ini. Didorong oleh kombinasi mematikan antara rasa bersalah laten karena tidak pernah berolahraga dan tekanan halus dari grup WhatsApp kompleks yang tiba-tiba berubah menjadi forum advokasi energi terbarukan, Budi memesan satu unit. Pengiriman dilakukan oleh dua orang kurir yang tampak kelelahan luar biasa, seolah-olah mereka baru saja mengayuh Eco-Cycle 5000 itu sendiri dari pabriknya di antah berantah.
+
+Peluncuran resmi di kompleks dihadiri oleh sang pencipta sendiri, Profesor Alamsyah, seorang pria dengan rambut yang tampak seperti baru saja berdebat sengit dengan generator Van de Graaff dan kacamata yang melorot ke ujung hidung. Dengan antusiasme yang menular (atau mungkin hanya mengganggu), Profesor Alamsyah menjelaskan cara kerja mesin itu menggunakan diagram yang lebih mirip coretan spageti acak daripada skema teknik. "Dengan konverter kinetik-bio-elektro-termal kuantum kami," ia menjelaskan dengan bangga, sambil menepuk badan sepeda yang terbuat dari logam berkilauan yang mencurigakan, "setiap putaran pedal Anda tidak hanya membakar kalori, tetapi juga menghasilkan energi bersih setara dengan... yah, setara dengan satu putaran pedal Eco-Cycle 5000!" Ia mengakhiri presentasinya dengan sebuah ledakan kecil dari soket listrik sepeda, yang ia klaim sebagai "fitur pelepasan energi berlebih yang telah dipatenkan".
+
+## Realitas Mengayuh yang Kurang Santai
+
+Antusiasme Budi menguap lebih cepat daripada embun pagi di Gurun Sahara saat ia pertama kali mencoba Eco-Cycle 5000 di ruang tamunya. Slogan "Kayuh Santai" ternyata adalah eufemisme paling kejam dalam sejarah periklanan. Tingkat resistensi terendah terasa seperti mencoba mengayuh sepeda menanjak di jalan berlumpur sambil menarik gerobak berisi batu bata. Setelah lima menit mengayuh dengan kecepatan yang ia anggap 'santai' (napasnya sudah seperti lokomotif uap tua), indikator daya menunjukkan angka yang menyedihkan: 0.001 kWh. Cukup untuk menyalakan lampu LED kecil di jam digitalnya selama sekitar tujuh detik.
+
+Untuk mencapai target 'menyalakan satu rumah tangga' seperti yang dijanjikan selebaran, Budi menghitung ia perlu mengayuh tanpa henti selama kurang lebih tiga bulan, dengan asumsi ia bisa bertahan hidup hanya dengan fotosintesis dan air hujan. Belum lagi efek sampingnya. Setiap kali pedal diputar melebihi kecepatan tertentu (kira-kira secepat orang berjalan santai), mesin itu mulai mengeluarkan suara mengerikan, perpaduan antara paus biru yang sedang sakit gigi dan pintu gudang berkarat yang dibanting-banting. Ditambah lagi, muncul bau aneh yang tajam, seperti udara setelah badai petir hebat, yang membuat hidung Budi berkedut dan kucing tetangga mengeong panik. Profesor Alamsyah, saat dihubungi, dengan ceria menjelaskan bahwa itu adalah "emisi ion negatif murni, sangat baik untuk menjernihkan udara dan mengusir roh jahat!" Budi tidak yakin bagian mana yang lebih mengkhawatirkan.
+
+## Perpecahan di Griya Asri dan Intervensi Ibu Ratna
+
+Kompleks Griya Asri terbelah. Di satu sisi adalah para pengadopsi awal Eco-Cycle 5000, yang dengan gigih memposting grafik energi harian mereka yang menyedihkan di grup WhatsApp, dibumbui dengan tagar #GreenWarrior dan #KayuhDemiBumi. Di sisi lain adalah kubu skeptis, yang secara diam-diam dipimpin oleh Ibu Ratna, seorang pensiunan guru Fisika yang memiliki tatapan setajam elang dan kesabaran setipis kertas tisu.
+
+Ibu Ratna sering terlihat mondar-mandir di depan rumah Budi, pura-pura menyiram tanaman sambil melirik curiga ke jendela ruang tamu Budi, terutama ketika suara mirip paus itu mulai terdengar, diikuti padamnya lampu teras Budi secara misterius. "Listrikmu sering anjlok ya, Bud?" tanyanya suatu sore, nadanya datar tapi matanya menyelidik. "Mungkin korslet. Atau mungkin... *sesuatu* di dalam sana menyedot daya lebih banyak daripada menghasilkan."
+
+Budi hanya bisa tersenyum kecut. Ia terjebak dalam perang dingin energi terbarukan ini. Ia terlalu malu untuk mengakui telah membeli alat olahraga seharga motor bebek yang lebih berfungsi sebagai generator suara aneh daripada pembangkit listrik. Profesor Alamsyah tidak membantu; ia terus mengirimkan 'pembaruan perangkat lunak' melalui email, yang isinya hanya gambar-gambar motivasi alam dan saran untuk "memvisualisasikan energi mengalir". Ia juga mengirim 'kit peningkatan' gratis, yang ternyata hanya sekumpulan stiker hologram dan seutas kabel USB yang tidak terhubung ke mana pun.
+
+## Malam Gelap Penuh Paus dan Ozon
+
+Bencana (atau kesempatan, tergantung sudut pandang Profesor Alamsyah) datang dalam bentuk pemadaman listrik total. Seekor tupai, dalam aksi akrobatik yang naas, memutuskan untuk menjadikan gardu listrik utama kompleks sebagai tempat latihan gigitannya. Griya Asri pun gelap gulita.
+
+Inilah momen yang ditunggu-tunggu para #GreenWarrior. Dengan semangat heroik, mereka mulai mengayuh Eco-Cycle 5000 mereka. Hasilnya adalah sebuah simfoni kekacauan. Dari berbagai penjuru kompleks terdengar lolongan mirip paus yang bersahut-sahutan, diselingi keluhan kelelahan dan sesekali bunyi 'klik' saat bohlam 5 watt berhasil menyala selama beberapa detik sebelum kembali padam. Udara malam yang biasanya segar kini dipenuhi bau ozon yang begitu pekat hingga orang bisa merasakannya di pangkal lidah. Rumah-rumah hanya diterangi kerlipan sporadis lampu hemat energi, menciptakan suasana yang lebih cocok untuk film horor anggaran rendah daripada bukti kemandirian energi.
+
+Profesor Alamsyah muncul di tengah kegelapan, tidak dengan solusi, melainkan dengan kamera ponsel dan buku catatan. "Fenomenal! Uji coba kolektif tak terduga!" serunya gembira, mengabaikan tatapan penuh kebencian dari para pengayuh yang kehabisan napas. "Data ini akan sangat berharga untuk publikasi saya tentang *dinamika bio-elektrikal komunal dalam kondisi krisis*!"
+
+## Kembali ke Kenyataan (dan PLN)
+
+Ketika lampu-lampu jalan tiba-tiba menyala kembali beberapa jam kemudian (berkat petugas PLN yang berhasil mengusir tupai residivis itu), keheningan yang canggung menyelimuti Griya Asri. Satu per satu, suara paus terdampar mereda. Bau ozon perlahan menipis. Keesokan harinya, beberapa unit Eco-Cycle 5000 muncul secara misterius di platform jual-beli online dengan deskripsi samar seperti "sepeda fitness kondisi 90%, jarang pakai, cocok untuk latihan berat" atau "alat unik penghasil suara alam".
+
+Budi Santoso dengan hati-hati menutup pintu gudangnya, tempat Eco-Cycle 5000 kini beristirahat di sebelah tumpukan koran bekas dan raket nyamuk rusak. Ia memutuskan bahwa berjalan kaki ke warung depan kompleks mungkin merupakan kontribusi energi hijaunya yang paling realistis untuk saat ini. Ibu Ratna, saat berpapasan dengannya pagi itu, hanya tersenyum tipis. Profesor Alamsyah, tak terpengaruh, sudah mengirimkan email baru ke seluruh kompleks, mengumumkan prototipe terbarunya: "HamsterWheel PowerGrid - Energi Tanpa Batas dari Sahabat Berbulu Anda!"
+
+Planet ini mungkin memang butuh diselamatkan, pikir Budi sambil menyeruput kopi paginya (yang dibuat dengan listrik dari PLN), tapi mungkin tidak dengan alat olahraga yang memiliki krisis identitas antara menjadi sepeda, paus, dan mesin ozon.
+
+---
+**Illustration:** "A man sweating profusely while riding a ridiculously complex stationary bike inside a dimly lit living room. The bike has pipes, wires, and gauges all over it, and is emitting faint sparks and a visible 'smell line' indicating a weird odor. Outside the window, a skeptical-looking woman peers in suspiciously. The overall style is cartoonish and exaggeratedly absurd, capturing the futility and humor of the situation."

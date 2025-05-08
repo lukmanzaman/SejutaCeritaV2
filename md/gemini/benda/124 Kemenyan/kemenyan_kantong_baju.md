@@ -1,0 +1,87 @@
+# Aroma Krusial dari Saku Keempat Belas Kiri Atas
+
+Pak Sobirin, pensiunan tukang sol sepatu yang kini mendedikasikan hidupnya pada seni agung pengumpulan kemenyan langka, sedang dalam kondisi panik level kelurahan. Bukan panik biasa yang melibatkan kecoa terbang atau tagihan listrik membengkak, melainkan kepanikan spesifik yang hanya bisa dipahami oleh kolektor kemenyan dan mungkin beberapa filsuf spesialis aroma. Kemenyan andalannya, varian "Anti-Salah Sambung Telepon" yang legendaris itu, lenyap dari tempat persemayamannya yang seharusnya aman: saku keempat belas di sisi kiri atas kemeja batik multi-sakunya yang masyhur. Kehilangan ini terjadi tepat beberapa jam sebelum final Kejuaraan Layang-Layang Tahunan Kota Awan Mengapung, sebuah acara yang tingkat keseriusannya hanya bisa disaingi oleh pemilihan ketua RT seumur hidup.
+
+## ## Di Mana Kau, Wahai Penangkal Panggilan Iseng?
+
+"Tidak mungkin... tidak mungkin!" gumam Pak Sobirin, tangannya merogoh-rogoh lusinan saku di kemejanya dengan kecepatan yang mengingatkan pada seekor tupai yang kehilangan kacang wasiatnya. Kemeja itu sendiri adalah sebuah mahakarya tekstil, dipesan khusus dari penjahit lokal yang terkenal mampu menyematkan saku di tempat-tempat yang secara anatomis maupun fisikal dianggap mustahil. Ada saku di kerah, saku tersembunyi di balik kancing manset, bahkan sebuah saku mikro di ujung motif parang rusak yang hanya bisa diakses dengan tusuk gigi.
+
+Setiap saku biasanya berisi sampel kemenyan yang berbeda, masing-masing dengan khasiat spesifik yang telah Pak Sobirin uji secara empiris (meskipun metodologinya mungkin akan membuat para ilmuwan mengernyitkan dahi sambil menyeruput kopi pahit). Ada Kemenyan Pengusir Nyamuk Kidal (hanya efektif untuk nyamuk yang menggigit pergelangan kaki kiri), Kemenyan Peningkat Kesabaran Antrean Toilet Umum, dan favorit pribadinya sebelum insiden ini, Kemenyan Peredam Suara Tetangga Karaokean Subuh-Subuh.
+
+Tapi Kemenyan Anti-Salah Sambung Telepon adalah bintangnya. Dalam kompetisi layang-layang Kota Awan Mengapung, komunikasi via telepon genggam antar anggota tim di darat dan sang *joki* layang-layang adalah krusial. Angin di kota ini terkenal plin-plan, bisa berubah arah hanya karena seekor kupu-kupu bersin di kecamatan sebelah. Strategi bisikan angin yang telah dirancang tim Pak Sobirin, "Angin Puyuh Lembayung Senja," sangat bergantung pada instruksi detik per detik yang akurat. Salah sambung sekali saja bisa berarti layang-layang mereka nyasar ke kandang bebek milik Pak Lurah atau, lebih buruk lagi, tersangkut di antena pemancar radio lokal yang selalu memutar lagu dangdut koplo bertema patah hati karena ditinggal penjual cilok.
+
+"Pasti ada di suatu tempat," desahnya, kini mulai memeriksa saku-saku cadangan di celana komprangnya, meskipun ia tahu ia selalu menyimpan kemenyan krusial di kemejanya. Mungkin terjatuh saat ia membeli bubur sumsum tadi pagi? Atau saat ia terpaksa melakukan manuver menghindar akrobatik dari sepeda motor yang dikendarai seekor kucing berhelm?
+
+## ## Jejak Aroma di Kota Awan Mengapung
+
+Pak Sobirin memutuskan untuk menelusuri kembali jejak langkahnya, sebuah proses yang di Kota Awan Mengapung selalu lebih mirip perjalanan labirin daripada garis lurus. Kota ini, dinamai demikian karena lapisan kabut tipis yang sering menggantung rendah bagai selimut raksasa yang lupa diangkat, memiliki tata ruang yang seolah didesain oleh arsitek yang sedang mabuk ciu sambil bermain tebak gambar.
+
+Perhentian pertamanya adalah lapak Ibu Rembulan, penjual petai fluoresen yang legendaris. Ibu Rembulan, seorang wanita paruh baya dengan tatapan setajam elang dan senyum semisterius iklan pasta gigi arang, berkomunikasi secara eksklusif melalui pantomim yang melibatkan peralatan dapur. Pak Sobirin mendekat.
+
+"Ibu," sapanya hati-hati. "Apakah Ibu melihat... sebongkah kecil resin wangi... mungkin terjatuh di sekitar sini?"
+
+Ibu Rembulan menghentikan aktivitasnya mengupas petai yang berpendar hijau lembut. Ia menatap Pak Sobirin, lalu mengambil sebuah spatula dan centong nasi. Dengan gerakan anggun yang tak terduga, ia mulai melakukan sandiwara singkat: spatula itu seolah terbang, berputar-putar, lalu mendarat dengan lembut di atas centong yang dipegangnya seperti piring. Ia mengakhirinya dengan mengangkat bahu, sambil menunjuk ke arah kerumunan orang yang sedang mengagumi awan berbentuk mirip tapir mengenakan topi fedora. Pak Sobirin mengartikannya sebagai "Tidak lihat, Pak. Mungkin terbang terbawa angin aneh pagi ini." Sebuah interpretasi yang, mengingat reputasi angin kota, cukup masuk akal. Anehnya, gagang spatula Ibu Rembulan memiliki ukiran kecil dengan pola yang samar-samar ia kenali, seperti gagang keris, tapi ia terlalu panik untuk memikirkannya lebih lanjut.
+
+Selanjutnya, ia mencari Mas Gareng, musisi jalanan eksentrik yang instrumen utamanya adalah seperangkat parabola bekas yang dimodifikasi menjadi gamelan. Mas Gareng sedang memainkan komposisi terbarunya, "Simfoni Awan Kumulonimbus Minor," yang menurutnya dapat mempengaruhi pola curah hujan lokal (klaim yang belum terverifikasi secara ilmiah, tapi juga belum pernah dibantah secara meyakinkan oleh BMKG cabang setempat).
+
+"Mas Gareng," panggil Pak Sobirin, sedikit berteriak agar suaranya terdengar di atas dentingan gamelan parabola. "Lihat kemenyan kecil, warna coklat keemasan, aroma seperti harapan yang belum pupus?"
+
+Mas Gareng berhenti memukul parabola terbesar (yang katanya bekas menangkap sinyal dari stasiun TV Pluto sebelum planet itu diturunkan pangkatnya). "Aroma harapan, Pak?" tanyanya, mengelus janggut tipisnya. "Harapan itu relatif. Kemarin saya berharap dapat inspirasi lagu baru, malah dapat panggilan dari debt collector pinjol. Tapi soal kemenyan, tidak lihat, Pak. Yang saya cium hanya aroma debu kosmik dan sedikit bau sangit dari warung nasi goreng sebelah." Ia kembali memainkan lagunya, dan Pak Sobirin bersumpah melihat awan di atas mereka sedikit berubah bentuk menjadi mirip tanda tanya raksasa. Lagi-lagi, Pak Sobirin melihat pola ukiran keris yang sama, kali ini tergores halus di salah satu parabola Mas Gareng. Kebetulan yang aneh.
+
+## ## Teori Konspirasi Teh dan Kain Magnetis
+
+Pikirannya melayang ke Toko Wangi Sejagat, sebuah toko kecil nan sesak yang menjual segala jenis teh impor dan, sebagai bisnis sampingan rahasia, kemenyan-kemenyan paling obskur di nusantara. Pemiliknya, Tuan Oolong, seorang pria keturunan Tionghoa yang lebih tua dari kalender Masehi itu sendiri (menurut rumor), adalah seorang filsuf teh dan kemenyan. Ia selalu berbicara dalam teka-teki yang berkaitan dengan durasi menyeduh teh.
+
+Pak Sobirin ingat percakapannya dengan Tuan Oolong beberapa minggu lalu saat membeli Kemenyan Anti-Salah Sambung.
+"Hati-hati dengan saku bajumu, Sobirin," kata Tuan Oolong sambil menimbang kemenyan dengan timbangan kuningan antik. "Beberapa lapisan kain, terutama yang dijahit pada hari Selasa Kliwon dengan benang dari ulat sutra yang hanya makan daun kelor albino, memiliki sifat... tarik-menarik yang aneh. Seperti menyeduh teh hijau Gyokuro, perlu wadah yang tepat agar aromanya tidak 'terjebak'."
+
+Saat itu Pak Sobirin hanya menganggapnya sebagai salah satu metafora teh Tuan Oolong yang puitis namun membingungkan. Tapi sekarang... Mungkinkah? Mungkinkah kemenyannya tidak hilang, tapi 'terjebak' di salah satu sakunya karena interaksi mistis antara kain dan resin?
+
+Teori ini sedikit terganggu oleh kecurigaan lain yang lebih duniawi: Doktor Zulkifli. Doktor Zulkifli adalah rival abadi Pak Sobirin dalam dunia perlayang-layangan Kota Awan Mengapung. Ia seorang mantan ahli meteorologi yang dipecat karena prediksinya terlalu akurat hingga membuat orang malas keluar rumah. Kini, ia banting setir menjadi peramal cuaca independen menggunakan metode yang sangat tidak ilmiah: menganalisis pola retakan pada roti gambang basi. Zulkifli terkenal licik dan layang-layangnya yang berbentuk durian raksasa seringkali memenangkan kompetisi dengan cara-cara yang... dipertanyakan. Mungkinkah Zulkifli, mengetahui pentingnya Kemenyan Anti-Salah Sambung, mencurinya untuk menyabotase tim Pak Sobirin? Logo layanan ramalan cuaca roti gambangnya? Sebuah pola ukiran keris yang identik dengan yang dilihatnya tadi. Semakin mencurigakan.
+
+Di tengah kepanikannya, pikiran Pak Sobirin berkelana sejenak ke sejarah singkat Kejuaraan Layang-Layang Kota Awan Mengapung. Dimulai seabad lalu sebagai cara untuk menentukan siapa yang berhak mendapat jatah air bersih paling banyak saat musim kemarau (layang-layang tertinggi dianggap paling dekat dengan 'dewa awan'), kini menjadi ajang adu gengsi, strategi angin, dan tentu saja, ketahanan benang gelasan. Pelatihan para joki layang-layang melibatkan meditasi pernapasan sinkron dengan lonceng angin dan kemampuan menafsirkan bahasa kedipan lampu dari rekan setim di darat. Ada pula risalah filosofis setebal bantal yang membahas makna putusnya benang layang-layang tepat pukul 15:17 (dianggap sebagai pertanda bahwa alam semesta sedang ingin memberitahu Anda untuk segera membeli martabak manis keju-coklat).
+
+## ## Final Dramatis di Bawah Awan Tapir Bertopi
+
+Lapangan luas tempat final diadakan sudah riuh rendah. Angin bertiup sepoi-sepoi bahasa, jenis angin yang paling menyebalkan bagi para pelayang karena arahnya bisa berubah seenaknya seperti mood remaja galau. Tim Pak Sobirin, "Elang Merunduk," tampak tegang. Layang-layang mereka, berbentuk burung elang abstrak dengan warna gradasi jingga ke ungu, sudah mengudara, namun terlihat kesulitan menjaga ketinggian.
+
+Di seberang lapangan, Doktor Zulkifli tampak jumawa di samping layang-layang durian raksasanya yang berduri tumpul (demi keamanan). Ia sedang sibuk mengamati sepotong roti gambang dengan kaca pembesar sambil sesekali meneriakkan instruksi pada jokinya melalui walkie-talkie model lama yang antenanya dilakban.
+
+Pak Sobirin, didorong oleh keputusasaan dan sedikit paranoia kemenyan, memutuskan untuk mengkonfrontasi rivalnya.
+"Zulkifli!" serunya, melintasi lapangan dengan langkah cepat. "Kembalikan kemenyanku!"
+
+Doktor Zulkifli menurunkan kaca pembesarnya, menatap Pak Sobirin dengan ekspresi campuran antara geli dan kesal. "Kemenyan? Kemenyan apa? Satu-satunya aroma di sini adalah aroma kekalahanmu yang sudah tercium jelas, Sobirin. Roti gambangku bilang angin akan berpihak padaku dalam tujuh menit... atau mungkin tujuh jam, interpretasinya agak ambigu hari ini."
+
+"Jangan pura-pura! Kemenyan Anti-Salah Sambung! Kau pasti mengambilnya!" tuduh Pak Sobirin.
+
+"Justru aku yang kehilangan!" balas Zulkifli sengit. "Jimat keberuntunganku! Si Kaus Kaki Bau Gula Gosong! Boneka kaus kaki yang selalu kubawa saat kompetisi, hilang entah ke mana! Mungkin kau yang mengambilnya untuk ritual pesugihan layang-layangmu!"
+
+Saat mereka berdebat, mata Pak Sobirin tertumbuk pada sosok Ketua Juri yang berdiri di panggung kehormatan. Bukan manusia, melainkan Paksi Angin, sebuah baling-baling penunjuk arah angin antik berbentuk ayam jago yang entah bagaimana memiliki kesadaran dan dihormati sebagai otoritas tertinggi dalam perlayang-layangan. Paksi Angin mengenakan selempang kehormatan kecil, dan di selempang itu... terbordir dengan jelas pola ukiran gagang keris yang sama!
+
+Tiba-tiba, ucapan Tuan Oolong tentang kain magnetis dan hari jahit Selasa Kliwon berdengung di telinga Pak Sobirin. Ia teringat satu saku yang jarang sekali ia gunakan. Saku terdalam, tersembunyi di balik lapisan kain kemejanya, dekat jantung. Saku itu dilapisi bahan aneh, agak kaku, berkilauan samar, yang ia ingat adalah kain bekas pembungkus radio transistor tua pemberian almarhum kakeknya. Penjahitnya dulu bilang kain itu "bagus untuk menahan energi statis."
+
+Dengan tangan gemetar, ia merogoh saku tersembunyi itu. Dan di sana! Menempel erat pada lapisan kain metalik itu, adalah sebongkah kecil resin coklat keemasan. Kemenyan Anti-Salah Sambung Telepon! Ia tidak hilang, hanya "terjebak" oleh daya tarik misterius kain lapis radio tua.
+
+Tanpa pikir panjang, Pak Sobirin mengeluarkan korek api dari saku lainnya (Saku Penyimpan Api Darurat, tentu saja) dan membakar secuil kecil kemenyan itu. Asap tipis beraroma harapan yang belum pupus (dan sedikit ozon) membubung ke udara.
+
+Keajaiban—atau mungkin kebetulan absurd—terjadi.
+Seketika, angin yang tadinya plin-plan berubah arah dengan mantap, meniup langsung ke arah layang-layang "Elang Merunduk," mengangkatnya tinggi melampaui layang-layang durian Zulkifli. Pada saat yang bersamaan, telepon genggam model lama Doktor Zulkifli berdering nyaring. Ia mengangkatnya dengan kesal.
+"Halo?! Siapa ini mengganggu saat genting?!" bentaknya. Terdengar suara samar dari seberang. Ekspresi Zulkifli berubah dari kesal menjadi tak percaya, lalu girang bukan kepalang. "Benarkah? Seumur hidup? Alpukat mentega kualitas ekspor? Saya ambil! Ya, ya, alamat saya..." Ia benar-benar lupa pada layang-layangnya, sibuk mencatat detail tawaran pasokan alpukat gratis seumur hidup yang datang entah dari mana.
+
+Tim "Elang Merunduk," memanfaatkan kelengahan lawan dan bantuan angin ajaib, berhasil mempertahankan ketinggian dan memenangkan Final Kejuaraan Layang-Layang Kota Awan Mengapung. Pak Sobirin tersenyum tipis, mencium sisa aroma kemenyan yang samar di udara.
+
+## ## Benang Merah Saku dan Kebetulan Komunikasi
+
+Beberapa hari setelah kemenangan yang agak membingungkan itu, Pak Sobirin merenung di warung kopi langganannya, sambil menikmati kopi tubruk dan pisang goreng yang tingkat kematangannya pas. Ia akhirnya mengerti beberapa hal, meskipun pengertian itu hanya menambah lapisan keabsurdan pada hidupnya.
+
+Ia berhasil melacak penjahit kemeja multi-sakunya, seorang pria tua bernama Pak Sutrisno Benang Sakti. Ternyata, Pak Sutrisno adalah anggota (kini sudah pensiun) dari sebuah perkumpulan rahasia turun-temurun: "Persatuan Penjahit Saku Ajaib." Mereka tidak menggunakan sihir dalam arti sebenarnya, melainkan pengetahuan kuno tentang sifat-sifat kain tertentu yang ditenun pada konstelasi bintang yang tepat, atau dijahit dengan benang yang direndam dalam embun pagi dari tujuh gunung berbeda. Kain pelapis radio tua di saku dalamnya, ternyata, ditenun pada malam Gerhana Bulan Parsial dan memiliki kemampuan "menarik dan menyimpan sementara energi komunikatif." Pola ukiran keris itu adalah lambang persatuan mereka. Itulah mengapa pola itu muncul di spatula Ibu Rembulan (yang gagangnya ternyata dibungkus kain sisa jahitan Pak Sutrisno) dan parabola Mas Gareng (yang ia beli dari pasar loak, mungkin dulunya milik anggota persatuan lain).
+
+Ia juga mengunjungi Tuan Oolong lagi. Kali ini, sang filsuf teh lebih blak-blakan.
+"Kemenyan itu, Sobirin," jelas Tuan Oolong sambil menyeduh teh Pu-erh berusia 50 tahun, "bukan benar-benar 'Anti-Salah Sambung'. Itu nama dagang yang dramatis. Nama aslinya lebih puitis: 'Resin Amplifikasi Kebetulan Komunikasi'. Saat dibakar, ia tidak memblokir panggilan salah, tapi secara halus meningkatkan probabilitas terjadinya komunikasi yang... kebetulan menguntungkan atau signifikan di sekitar pembakarnya. Telepon dari penawaran alpukat untuk Zulkifli? Mungkin saja murni kebetulan. Tapi mungkin juga kemenyanmu memberinya sedikit dorongan kosmik."
+
+Narator cerita ini, yang kadang merasa sedikit pusing mengikuti logika Kota Awan Mengapung, cenderung berpikir bahwa mungkin kemenyan itu memang tidak hilang, hanya menunggu momen paling dramatis untuk ditemukan di saku yang paling tidak terduga. Atau mungkin ini semua hanyalah rangkaian kebetulan yang sangat rumit melibatkan pola angin, preferensi alpukat, dan kain radio tua. Siapa yang tahu pasti di kota di mana awan bisa berbentuk tapir bertopi dan baling-baling ayam jago menjadi juri terhormat?
+
+Pak Sobirin, kini sedikit lebih bijak (atau mungkin hanya lebih terbiasa dengan keanehan), memutuskan untuk menerima saja misteri itu. Ia memesan kemeja baru dari Pak Sutrisno, kali ini dengan lebih banyak saku, dan mulai membuat katalog baru: tidak hanya aroma kemenyan dan khasiatnya, tapi juga potensi efek samping dari setiap jenis lapisan saku. Kemenyan Amplifikasi Kebetulan Komunikasi kini disimpan di saku khusus yang dilapisi daun pisang kering (yang menurut Pak Sutrisno bersifat 'netral secara energetik'). Ia hanya membakarnya sesekali, ketika sinyal Wi-Fi lemah, atau ketika ia diam-diam berharap mendapat pesan singkat berisi resep rahasia soto legendaris dari teman lamanya. Kota Awan Mengapung kembali ke rutinitasnya yang lembap dan penuh obsesi layang-layang, sedikit lebih aneh dari sebelumnya, meskipun tidak ada yang benar-benar menyadarinya kecuali seorang pensiunan tukang sol sepatu dengan kemeja penuh saku berisi harapan beraroma asap.
+
+---
+**Illustration:** "An elderly Indonesian man, Pak Sobirin, wearing a batik shirt covered in dozens of visibly distinct pockets, frantically searching one tiny pocket near his heart. He holds a tiny, glowing piece of golden-brown frankincense just pulled from the pocket lining, which has a faint metallic sheen like old radio fabric. In the background, slightly out of focus, is a chaotic kite festival scene under a misty sky featuring clouds shaped like tapirs wearing hats, and a giant durian-shaped kite plummeting while its owner (Doktor Zulkifli) excitedly talks on an old cell phone, ignoring the kite. A sentient weathercock judge wearing a sash with a keris hilt pattern looks on impassively."

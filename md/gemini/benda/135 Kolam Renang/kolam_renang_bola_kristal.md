@@ -1,0 +1,44 @@
+# Manual Perawatan Filter Jiwa dan Misteri Kaporit
+
+### Bab Satu: Di Mana Air Lebih Hijau dari Rumput Tetangga (Secara Literal)
+
+Barnaby "Barn" Button bukanlah tipe orang yang Anda bayangkan sebagai penjaga kolam renang. Wajahnya lebih cocok menghiasi bagian belakang kartu perpustakaan yang sudah kedaluwarsa, tempat ia menghabiskan sebagian besar waktunya sebelum insiden "salah urus katalog genre fiksi spekulatif" yang membuatnya, entah bagaimana, berakhir di Kolam Renang Umum Tirta Asri nan Meragukan. Kolam ini bukan sekadar tempat orang berenang; ia adalah anomali arsitektural dan kimiawi di tengah pinggiran kota yang membosankan. Airnya, misalnya, memiliki warna hijau neon yang mencolok, yang menurut brosur resmi disebabkan oleh "formula kaporit ramah lingkungan yang dipatenkan," meskipun rumor lokal lebih condong pada teori kebocoran limbah pabrik jeli atau portal menuju dimensi lain yang dihuni lumut sentient.
+
+Peraturan kolam terpampang pada papan besar di dekat pintu masuk, dicetak dalam huruf kecil yang menyiksa mata dan disusun dalam kalimat-kalimat yang tampaknya dirancang oleh komite pengacara yang dibayar per kata. Peraturan nomor 37b, sub-bagian IV, misalnya, menyatakan: "Pengguna kolam dilarang keras menimbulkan riak air yang secara estetika tidak selaras dengan desain gelombang arsitektural dasar kolam, kecuali jika riak tersebut merupakan hasil tak terhindarkan dari gaya renang yang telah disetujui sebelumnya oleh Dewan Pengawas Keindahan Akuatik (formulir persetujuan tersedia di loket, waktu pemrosesan 6-8 minggu kerja)." Barn tidak pernah melihat formulir itu, apalagi dewannya.
+
+### Bab Dua: Penemuan Benda Bulat yang Secara Mencurigakan Tidak Mengapung
+
+Suatu Selasa pagi yang lembap, saat Barn sedang menjalankan tugas pembersihan rutin yang melibatkan menyedot benda-benda aneh dari dasar kolam (daftar temuannya termasuk tiga garpu taman, sebuah topi bowler, dan kerangka ikan yang memakai kacamata hitam kecil – jangan tanya), sikat vakumnya membentur sesuatu yang keras dan tidak kooperatif. Setelah pergulatan singkat yang lebih mirip tarian canggung dengan selang panjang, ia berhasil mengangkat objek tersebut.
+
+Itu adalah sebuah bola kristal. Bukan bola kristal murahan yang biasa Anda lihat di toko suvenir pantai, melainkan bola padat sebening air mata bidadari (jika bidadari menangis dan air matanya membeku menjadi bola sempurna berdiameter 15 cm). Anehnya, bola itu tidak memantulkan cahaya matahari pagi yang menyilaukan, tetapi justru menyerapnya, memancarkan cahaya hijau lembut yang familiar, sangat mirip dengan warna air kolam itu sendiri. Dan yang lebih aneh, ia terasa sedikit hangat, seperti baru saja digunakan untuk merebus telur setengah matang.
+
+Naluri pertama Barn adalah melaporkannya. Tapi kepada siapa? Dewan Pengawas Keindahan Akuatik? Atau mungkin Komite Penanganan Objek Sferis Tak Dikenal yang mungkin ada atau tidak ada dalam struktur birokrasi kota? Akhirnya, didorong oleh kombinasi rasa ingin tahu dan kemalasan birokratis, Barn menyelipkan bola itu ke dalam tas kerjanya, di antara novel detektif bekas dan bekal roti lapis selai kacang. Ini mungkin bukan keputusan paling bijaksana, tapi jelas merupakan keputusan paling *mudah*.
+
+### Bab Tiga: Ketika Masa Depan Hanya Sepenting Kapan Mesin Kopi Rusak
+
+Kehidupan Barn mulai berubah, tetapi tidak dengan cara spektakuler yang mungkin Anda harapkan dari penemuan bola kristal ajaib. Tidak ada visi tentang kejatuhan pasar saham atau invasi alien. Sebaliknya, bola kristal itu, yang kini tersembunyi di laci mejanya di bawah tumpukan formulir kehilangan handuk, tampaknya hanya tertarik pada detail-detail kehidupan yang paling remeh.
+
+Suatu hari, saat sedang menatap bola itu (lebih karena bosan daripada mencari pencerahan), ia tiba-tiba mendapat 'firasat' kuat bahwa mesin penjual otomatis di lorong akan menelan koin terakhirnya tepat pukul 14:07. Dan benar saja, tepat pukul 14:07, seorang pengunjung yang malang terdengar mengumpat di lorong. Beberapa hari kemudian, bola itu 'memberitahunya' bahwa Nyonya Periwinkle, perenang gaya punggung fanatik, akan secara tidak sengaja menukar novel romannya dengan buku panduan perbaikan pompa air. Lagi-lagi, benar.
+
+Barn mulai bereksperimen. Ia mencoba bertanya pada bola tentang nomor lotre, tapi yang ia dapatkan hanyalah gambaran buram tentang pola jahitan sweter yang norak. Ia mencoba bertanya tentang makna hidup, dan bola itu malah menunjukkan resep sup tomat yang tampak lezat. Bola itu tampaknya memiliki selera humor yang sangat kering atau merupakan alat peramal paling tidak berguna di alam semesta.
+
+Sementara itu, para pengunjung kolam tetap dengan keanehan mereka. Pak Broto masih mengoleskan air kolam ke kepalanya yang botak, bersikeras bahwa ia merasakan "sensasi pertumbuhan folikel primordial". Nyonya Periwinkle kini terlihat kebingungan membaca diagram katup bola saat berenang gaya punggung. Kolam Tirta Asri berjalan seperti biasa, sebuah ekosistem keanehan yang mandiri.
+
+### Bab Empat: Hipotesis Router Psikokinetik dan Teori Filter Jiwa
+
+Barn, sebagai seorang pustakawan (walaupun sedang cuti paksa), memutuskan untuk melakukan riset. Ia mengobrak-abrik bagian "Okultisme Praktis dan Perbaikan Rumah Tangga" di perpustakaan lamanya. Setelah berjam-jam membaca buku tentang feng shui saluran air dan aura mistis peralatan dapur, ia menemukan sebuah catatan kaki kecil dalam buku berjudul "Perangkat Aneh yang Mungkin Ditemukan di Tempat Lembap". Catatan itu berbunyi: *"...beberapa artefak sferis kuarsa tertentu, terutama yang terpapar medan bio-energetik cair berkepanjangan (seperti, secara hipotetis, kolam renang umum yang kurang terawat), dapat secara tidak sengaja berfungsi sebagai 'repeater' atau 'router' untuk sinyal kesadaran kolektif tingkat rendah. Gejalanya termasuk firasat sporadis tentang hal-hal trivial dan keinginan mendadak untuk makan acar bawang."*
+
+Barn tidak yakin tentang acar bawang, tapi bagian 'router kesadaran kolektif' terdengar... masuk akal? Dalam konteks Kolam Tirta Asri, tentu saja. Mungkinkah bola itu hanya menangkap pikiran-pikiran acak para perenang? Firasat tentang mesin penjual otomatis adalah keinginan kolektif para staf yang haus? Resep sup tomat mungkin berasal dari pikiran Nyonya Periwinkle yang sedang melamun tentang makan malam?
+
+Atau mungkinkah ini berhubungan dengan sistem filter kolam yang konon "canggih" itu? Barn ingat pernah melihat cetak biru samar di ruang kontrol yang menyebutkan "Unit Filtrasi Psiko-Harmonis Model 7". Mungkinkah bola ini adalah komponen kunci yang hilang, semacam... filter jiwa, yang bertugas menyaring 'kotoran mental' para perenang? Dan sekarang, karena hilang, pikiran-pikiran remeh mereka bocor ke mana-mana melalui bola itu? Ini menjelaskan banyak hal. Termasuk mengapa airnya berwarna hijau neon. Mungkin itu warna dari emosi kolektif yang tidak tersaring.
+
+### Bab Lima: Resolusi yang Basah dan Sedikit Lengket
+
+Menghadapi kemungkinan bahwa ia secara tidak sengaja telah mengganggu keseimbangan psiko-harmonik sebuah kolam renang umum, Barn merasa sedikit bertanggung jawab. Ditambah lagi, ia mulai bosan mengetahui kapan kucing tetangga akan muntah di kesetnya.
+
+Malam itu, di bawah cahaya bulan purnama yang membuat air kolam tampak semakin radioaktif, Barn menyelinap kembali ke Tirta Asri. Dengan upacara kecil yang canggung, ia mengembalikan bola kristal itu ke dasar kolam, tepat di tempat ia menemukannya. Ada suara *'plop'* yang memuaskan, diikuti oleh dengungan rendah dari ruang mesin filter yang tidak pernah ia dengar sebelumnya. Air kolam tampak berdenyut sesaat, lalu kembali tenang, meskipun warnanya mungkin sedikit lebih hijau dari sebelumnya.
+
+Apakah hidup Barn kembali normal? Tidak juga. Keesokan harinya, mesin penjual otomatis secara misterius mulai mengeluarkan dua minuman untuk setiap koin yang dimasukkan. Pak Broto mengklaim sehelai rambut baru tumbuh di kepalanya (meskipun terlihat lebih mirip serat handuk). Dan Barn? Ia masih menjadi penjaga kolam renang. Tapi setidaknya, ia tidak lagi tahu kapan persediaan selai kacang di rumahnya akan habis. Beberapa misteri memang lebih baik dibiarkan tetap menjadi misteri. Terutama jika melibatkan jiwa kolektif perenang dan kemungkinan acar bawang.
+
+---
+**Illustration:** "A bewildered librarian-type man in a slightly-too-small lifeguard uniform nervously holding a faintly glowing green crystal ball that is projecting a blurry image of a rubber chicken swimming backstroke in a neon green swimming pool. In the background, eccentric swimmers (like a man rubbing pool water on his bald head and a woman reading a book upside down while floating) ignore the absurdity. The pool rules sign behind them is filled with ridiculously tiny, bureaucratic text."

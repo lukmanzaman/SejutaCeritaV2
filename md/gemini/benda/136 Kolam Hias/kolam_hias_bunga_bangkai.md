@@ -1,0 +1,70 @@
+# Balada Bau Semerbak dan Sirip Merenung di Planktonia Selatan
+
+Di Kota Planktonia Selatan, sebuah pemukiman yang terkenal karena koleksi tutup botol soda antiknya dan persaingan sengit antar klub penggemar capung kertas, hiduplah Pak Pujo Prabangkara. Beliau adalah seorang pensiunan auditor pajak silang antar-kecamatan yang kini mendedikasikan hidupnya pada kesempurnaan geometris kolam ikan hias di halaman belakang rumahnya. Kolam itu bukan sekadar kolam; ia adalah mahakarya keseimbangan feng shui, di mana setiap batu kerikil ditempatkan dengan presisi nanometer dan setiap ikan koi diharapkan berenang dalam pola fraktal yang menenangkan jiwa. Namun, ketenangan ini segera terusik oleh sebuah keputusan impulsif yang melibatkan umbi misterius dan kesalahpahaman botani tingkat tinggi.
+
+## Babak Satu: Umbi Takdir yang Disalahpahami
+
+Semua bermula di Pasar Kembang Apung Mingguan Planktonia Selatan, sebuah acara di mana para pedagang menjajakan tanaman eksotis yang tingkat keanehannya berbanding lurus dengan ketidakjelasan asal-usulnya. Pak Pujo, dengan mata terlatihnya mencari tambahan sempurna untuk lanskap akuatiknya, terpikat pada sebuah umbi seukuran bola boling kecil yang dijajakan oleh seorang pria berkumis melintang dengan logat yang terdengar seperti campuran Bahasa Sunda Kuno dan instruksi perakitan perabotan Swedia.
+
+"Ini umbi *Aqua Regia Mirabilis*," klaim si penjual, menunjuk umbi coklat kusam itu. "Tanam di dekat air, sirami dengan air embun pagi yang dikumpulkan oleh gadis perawan desa di bawah bulan purnama ketiga setelah titik balik musim semi, maka ia akan menghasilkan bunga lili air terbesar dan terindah se-Planktonia Raya, dengan kelopak yang berkilauan seperti sisik naga."
+
+Pak Pujo, yang lebih ahli dalam menelisik celah pajak daripada botani tropis, terpesona. Gagasan tentang lili air raksasa yang berkilauan sempurna sejalan dengan visinya tentang kolam yang transenden. Harga yang diminta setara dengan tiga bulan pasokan pelet ikan koi kualitas premium, tapi Pak Pujo tak ragu. Ia membawa pulang umbi itu dengan perasaan penuh kemenangan, membayangkan decak kagum para tetangga dan, yang lebih penting, keunggulan telak atas Bu Laksmi, tetangga sebelah yang Bougainvillea Ungu Hibridanya selalu memenangkan penghargaan ‘Tanaman Paling Mencolok Mata Tingkat RT’.
+
+Ia menanam umbi itu di pot terakota besar yang ditempatkan strategis di tepi kolam, tepat di titik yang menurut perhitungan kompas feng shui-nya akan memaksimalkan aliran energi *chi* positif ke arah ikan-ikan koinya. Ia bahkan berusaha keras memenuhi instruksi penyiraman yang aneh itu, meskipun harus berkompromi dengan menggunakan air mineral galon yang diembunkan semalam di balkon, karena menemukan gadis perawan desa di Planktonia Selatan terbukti lebih sulit daripada mencari jarum di tumpukan formulir pajak. Salah satu alat andalannya adalah sebuah gembor antik peninggalan kakek buyutnya, terbuat dari logam yang tidak dikenal, dengan ukiran rumit berbentuk siput memakai topi bowler. Gembor ini selalu terasa sedikit hangat saat disentuh.
+
+## Babak Dua: Kemunculan yang Kurang Ajar Baunya
+
+Bulan-bulan berlalu. Umbi itu mulai bertunas, menghasilkan sebatang tangkai hijau gemuk yang tumbuh dengan kecepatan mengkhawatirkan. Pak Pujo senang bukan kepalang. Ia membayangkan kelopak raksasa akan segera mekar. Para ikan koi di kolamnya, yang biasanya menghabiskan hari dengan berenang malas dan sesekali berdebat tentang kualitas alga di dasar kolam, tampak sedikit lebih gelisah, berenang dalam pola yang lebih acak, seolah merasakan sesuatu yang aneh di udara.
+
+Hingga suatu pagi yang cerah, Pak Pujo terbangun bukan oleh kicau burung atau suara truk sampah, melainkan oleh aroma yang… unik. Aroma itu kompleks, sebuah simfoni olfaktori yang dimulai dengan nada dasar bangkai tikus yang sudah tiga hari di bawah terik matahari, diikuti *middle note* kaos kaki basah yang terlupakan di tas gimnasium, dan diakhiri dengan *top note* keju limburger yang difermentasi dalam kaos kaki bekas tersebut.
+
+Dengan panik, Pak Pujo berlari ke halaman belakang. Sumber aroma itu tak diragukan lagi: tanaman misteriusnya. Tangkai hijau gemuk itu telah membuka sebuah kuncup raksasa berwarna merah marun keunguan, dengan bagian tengah seperti tongkol jagung berukuran jumbo. Itu jelas bukan *Aqua Regia Mirabilis*. Itu adalah *Amorphophallus Gigantum*, alias Bunga Bangkai Raksasa. Si penjual umbi jelas telah melakukan penipuan botani paling berani dalam sejarah Planktonia Selatan.
+
+Pak Pujo terduduk lemas di tepi kolam. Mahakarya feng shuinya kini memiliki episentrum aroma kematian. Ikan-ikan koinya berkerumun di sudut terjauh kolam, sirip mereka terkulai lesu, mata mereka menatap kosong ke arah bunga raksasa itu, seolah sedang merenungkan kefanaan siklus hidup dan penyesalan memilih kolam ini sebagai tempat tinggal. Pak Pujo menamai bunga itu ‘Si Jagad’, sebuah nama yang ironisnya berarti ‘alam semesta’, karena baunya kini telah memenuhi sebagian besar alam semesta kecil di lingkungan RT 05.
+
+## Babak Tiga: Diplomasi Aromatik dan Koi Filosofis
+
+Kehadiran Si Jagad mengubah dinamika lingkungan secara drastis. Bu Laksmi, yang Bougainvillea kebanggaannya mulai menunjukkan tanda-tanda layu misterius setiap kali angin bertiup dari arah rumah Pak Pujo, melancarkan protes keras. "Pujo!" serunya dari balik pagar tanaman pembatas, sambil mengipasi hidungnya dengan kipas sate. "Tanamanmu itu mengeluarkan aura negatif! Bougainvillea-ku stres! Kelopaknya jadi pucat pasi seperti habis melihat hantu pajak!"
+
+Pak Pujo, yang kini merasa bertanggung jawab atas Si Jagad (meski dengan berat hati), mencoba berbagai cara untuk 'menenangkan' bunga itu. Ia membaca artikel daring yang menyarankan bahwa *Amorphophallus* menyukai musik klasik. Maka, setiap sore, halaman belakang Pak Pujo dialiri alunan lembut Mozart dan Vivaldi, menciptakan kontras surealis antara keindahan musik dan kebusukan aroma. Anehnya, Si Jagad tampak 'merespons'. Jika diputarkan Beethoven's Symphony No. 5, baunya semakin tajam. Jika diputarkan Pachelbel's Canon, baunya sedikit mereda, digantikan aroma samar seperti durian matang yang dibiarkan di jok mobil selama akhir pekan.
+
+Efek paling aneh terjadi pada ikan koi. Mereka tidak lagi sekadar ikan. Di bawah pengaruh aromatik Si Jagad (atau mungkin karena terlalu banyak mendengarkan Pachelbel), mereka mulai menunjukkan perilaku yang sangat terstruktur. Mereka tidak lagi berenang acak, melainkan membentuk formasi-formasi geometris yang kompleks. Kadang mereka membentuk lingkaran konsentris sempurna, kadang segitiga sama sisi, dan pada suatu Selasa sore yang sangat bau, mereka terlihat mencoba membentuk logo sebuah merek minuman bersoda terkenal sebelum menyerah karena keterbatasan jumlah dan sirip.
+
+Pak Pujo mulai mencatat pengamatannya. Seekor koi berwarna oranye terang dengan bintik hitam di kepalanya, yang ia beri nama Komet, tampak menjadi pemimpin kelompok. Komet sering terlihat 'bermeditasi' dekat permukaan air, menatap Si Jagad, seolah sedang menerima instruksi telepatik. Pak Pujo bersumpah ia pernah melihat Komet mengedipkan sebelah matanya saat ia mendekat dengan membawa pelet ikan.
+
+"Mereka sedang mengembangkan kesadaran kolektif," gumam Pak Pujo pada dirinya sendiri, sambil menyiram Si Jagad dengan air dari gembor antik peninggalan kakeknya. Anehnya, saat air dari gembor itu menyentuh tanah di pot Si Jagad, aroma busuknya sedikit berkurang selama beberapa menit, digantikan wangi samar melati yang sangat tipis, seolah bunga itu sedang 'bersendawa' sopan.
+
+## Babak Empat: Persaingan Memuncak dan Tuntutan Bunga
+
+Menjelang Lomba Taman Paling Harmonis Tahunan tingkat RW, persaingan antara Pak Pujo dan Bu Laksmi mencapai titik didih. Bu Laksmi, yakin bahwa Si Jagad adalah senjata biologis yang dirancang untuk menyabotase Bougainvilleanya, memasang tiga lapis jaring anti-serangga dan sebuah pengusir bau ultrasonik bertenaga baterai AA di perbatasan halaman mereka.
+
+Pak Pujo, di sisi lain, merasa tertantang. Ia tidak bisa membiarkan Bu Laksmi menang hanya karena tanamannya berbau seperti neraka versi botani. Ia harus membuat Si Jagad dan kolam koinya tampak… harmonis. Ini adalah tugas yang monumental. Bagaimana cara membuat bunga bangkai raksasa terlihat serasi dengan ikan koi yang kini bertingkah seperti filsuf air tawar?
+
+Si Jagad, seolah merasakan tekanan kompetisi, mulai 'menuntut'. Baunya akan semakin menjadi-jadi jika Pak Pujo tidak memenuhi 'permintaan' implisitnya. Permintaan ini biasanya disampaikan melalui perubahan halus dalam intensitas atau nuansa bau. Bau seperti kaus kaki basah yang lebih kuat berarti ia ingin disiram dengan air dari gembor antik. Bau seperti keju busuk yang lebih tajam berarti ia ingin diputarkan lagu keroncong klasik. Suatu kali, ketika Pak Pujo lupa memberinya pupuk kompos organik impor dari Swiss (yang ia beli secara daring dengan harga selangit), Si Jagad mengeluarkan aroma kombinasi telur busuk dan ban terbakar yang begitu kuat hingga memaksa rapat RT dibubarkan lebih awal.
+
+Para koi pun semakin aneh. Mereka mulai menolak pelet ikan biasa. Mereka hanya mau makan jika peletnya dicampur sedikit serbuk glitter emas (yang menurut Pak Pujo tidak ada nilai gizinya sama sekali, tapi Komet si koi pemimpin bersikeras melalui serangkaian gerakan sirip yang kompleks). Mereka juga mulai melakukan koreografi yang lebih rumit saat Pak Pujo menyiram Si Jagad dengan gembor antik. Seolah-olah gembor itu bukan hanya menenangkan Si Jagad, tapi juga bertindak sebagai tongkat konduktor bagi orkestra ikan koi.
+
+Pak Pujo mulai curiga pada gembor itu. Terbuat dari apa sebenarnya logam itu? Mengapa terasa hangat? Mungkinkah kakek buyutnya bukan hanya kolektor barang antik biasa, melainkan seorang alkemis air atau semacamnya? Ia menepis pikiran itu. Terlalu absurd, bahkan untuk standar Planktonia Selatan.
+
+## Babak Lima: Hari Penghakiman dan Kejutan Aromatik
+
+Hari Lomba Taman Paling Harmonis pun tiba. Para juri, terdiri dari Ketua RW yang selalu mengantuk, seorang ahli feng shui lanskap dari kota sebelah yang hidungnya tersumbat permanen karena alergi serbuk sari, dan seorang selebgram tanaman hias lokal yang lebih tertarik mengambil swafoto daripada menilai taman, berkeliling lingkungan.
+
+Ketika tiba giliran rumah Pak Pujo, suasana tegang. Bu Laksmi berdiri di halaman rumahnya, menyeringai penuh kemenangan di samping Bougainvilleanya yang (berkat tiga lapis jaring dan pengusir bau ultrasonik) tampak lebih ungu dan mencolok dari biasanya. Pak Pujo menarik napas dalam-dalam (sebisa mungkin tanpa menghirup terlalu banyak aroma Si Jagad) dan menyambut para juri.
+
+Saat para juri mendekati kolam dan Si Jagad, keajaiban terjadi. Bunga bangkai raksasa itu, yang biasanya menebarkan teror aromatik, tiba-tiba mengeluarkan aroma yang sangat lembut dan menyenangkan. Wangi melati bercampur dengan aroma teh hijau dan sedikit aroma buku tua yang baru dibuka. Sangat harmonis. Sangat tidak terduga. Para juri tertegun. Ketua RW terbangun dari kantuknya. Ahli feng shui itu bahkan tampak bisa bernapas sedikit lebih lega. Selebgram tanaman hias lupa mengambil swafoto.
+
+"Luar biasa!" seru ahli feng shui. "Energi *chi* di sini sangat seimbang! Kombinasi antara… *spesimen* unik ini dan kolam koi sungguh menciptakan harmoni tak terduga!"
+
+Tepat pada saat itu, ikan-ikan koi di kolam, dipimpin oleh Komet, memulai pertunjukan mereka. Mereka berenang dalam formasi spiral yang presisi, lalu membentuk huruf-huruf mengambang di permukaan air. Dengan susah payah, mereka mengeja: "P-E-L-E-T K-O-I P-R-E-M-I-U-M S-E-K-A-R-A-N-G".
+
+Para juri mengira itu adalah bagian dari pertunjukan artistik. "Sungguh cerdas! Pesan ekologis yang mendalam!" komentar Ketua RW, salah mengerti.
+
+Pak Pujo hanya bisa tersenyum kaku. Ia melirik gembor antik yang tergeletak di samping pot Si Jagad. Gembor itu tampak sedikit lebih berkilau dari biasanya. Di bawah sinar matahari, ukiran siput bertopi bowler di sisinya seolah mengedipkan mata.
+
+Pak Pujo tidak memenangkan juara pertama (gelar itu, secara kontroversial, diberikan kepada taman minimalis milik Pak RT yang hanya berisi satu batu besar dan sepotong rumput sintetis), tapi ia mendapatkan Juara Harapan kategori 'Harmoni Paling Absurd'. Bu Laksmi hanya bisa melongo, tidak percaya Bougainvilleanya dikalahkan oleh bunga bau dan ikan penuntut.
+
+Malam itu, saat Planktonia Selatan kembali tenang, Pak Pujo duduk di tepi kolamnya. Si Jagad kembali mengeluarkan aroma normalnya, meski sedikit lebih lembut dari biasanya, seolah puas dengan hasil lomba. Ikan-ikan koi berenang dengan anggun setelah mendapatkan pasokan pelet premium (dengan tambahan glitter emas, tentu saja). Pak Pujo mengambil gembor antik itu. Rasanya masih hangat. Ia bertanya-tanya, apakah benar ini hanya gembor biasa? Atau apakah ia tanpa sengaja telah menjadi mediator antara bunga bangkai diplomatik dan komunitas ikan koi yang tercerahkan? Ia memutuskan untuk tidak terlalu memikirkannya. Di Planktonia Selatan, kadang-kadang lebih baik menerima saja keanehan yang ada, menyiram tanaman bau dengan gembor ajaib, dan memastikan ikan-ikan filosofisnya mendapatkan camilan yang mereka inginkan. Harmoni, bagaimanapun juga, datang dalam berbagai bentuk dan aroma.
+
+---
+**Illustration:** "A wide shot of a meticulously arranged Indonesian backyard garden featuring a perfect ornamental koi pond. Towering absurdly next to the pond is a giant, blooming Amorphophallus titanum (corpse flower) 'Si Jagad', looking imposing yet slightly comical. The owner, Pak Pujo, a middle-aged man in batik shirt, stands nearby holding an ornate, antique watering can shaped like a snail wearing a bowler hat, looking bewildered. In the pond, several large koi fish are arranged in a precise geometric pattern, spelling out 'PELET PREMIUM' with their bodies near the water surface. One prominent orange koi with a black spot seems to be directing the others. In the background, slightly obscured by a fence, a neighbor woman (Bu Laksmi) peers suspiciously over the fence, fanning her nose."

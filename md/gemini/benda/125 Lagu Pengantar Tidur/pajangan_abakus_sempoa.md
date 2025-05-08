@@ -1,0 +1,87 @@
+# Biji Geser Penentu Warna Kaus Kaki
+
+Di Kota Kwatjong, sebuah metropolis yang lebih terkenal karena koleksi tutup botol limun antiknya daripada inovasi teknologinya, berdiri sebuah bangunan megah yang terbuat dari batu apung daur ulang dan lem kanji super kuat. Di jantung bangunan ini, di atas tumpuan beludru berwarna ungu terong yang sedikit pudar, bersemayamlah artefak paling dihormati seantero kota: Sempoa Penentu Nasib. Benda ini bukanlah sempoa biasa; alih-alih menghitung laba rugi toko kelontong atau jumlah utang negara, sempoa ini dipercaya menentukan kejadian-kejadian remeh namun signifikan dalam kehidupan sehari-hari warga Kwatjong. Dan yang menjaganya adalah sosok paling khidmat di kota itu, Pak Dudung Kutilang, seorang pria yang menganggap pekerjaannya lebih serius daripada dokter bedah otak yang sedang menangani kasus migrain presiden.
+
+## Kota Kwatjong dan Benda Keramat Berbiji
+
+Kota Kwatjong sendiri merupakan tempat yang unik. Tata kotanya tampak seperti dirancang oleh seorang anak balita yang baru saja diberi spidol permanen dan peta kosong. Jalan-jalannya berkelok tanpa alasan jelas, kadang berakhir buntu di depan tembok pabrik tahu yang sudah bangkrut tiga dekade lalu. Lampu lalu lintasnya seringkali menampilkan warna-warna di luar spektrum standar, seperti magenta menyala atau hijau lumut kusam, yang maknanya hanya dipahami oleh para pengendara veteran yang telah tinggal di Kwatjong selama lebih dari satu siklus pemilihan lurah.
+
+Namun, di tengah segala keanehan ini, ada satu hal yang menyatukan warga Kwatjong: kepercayaan mereka pada Sempoa Penentu Nasib. Sempoa itu sendiri tampak antik, terbuat dari kayu cendana wangi yang konon berasal dari pohon yang hanya tumbuh saat gerhana bulan total bertepatan dengan musim kawin lalat buah. Biji-bijinya terbuat dari batu giok imitasi berkualitas tinggi, masing-masing diukir dengan simbol-simbol abstrak yang menurut legenda lokal mewakili berbagai aspek kehidupan trivial, seperti "kehilangan kunci motor sebelah kiri," "keinginan mendadak makan rujak cingur jam dua pagi," atau "perasaan bahwa ada yang memperhatikan dari balik tirai jendela padahal tidak ada siapa-siapa."
+
+Sempoa ini disimpan dalam Ruang Penghitungan Agung, sebuah ruangan berdinding tebal yang kedap suara, konon agar bisikan keraguan tidak dapat mengganggu konsentrasi biji-biji sempoa. Penerangannya remang-remang, hanya berasal dari beberapa lampu minyak kelapa sawit yang mengeluarkan aroma seperti gudeg basi. Pengunjung diwajibkan memakai sandal jepit khusus yang terbuat dari spons cuci piring bekas agar tidak menimbulkan getaran yang dapat "mengganggu kalibrasi kosmik" sempoa tersebut.
+
+## Pak Dudung Kutilang dan Sarung Tangan Daun Pisang Kering
+
+Penjaga resmi Sempoa Penentu Nasib adalah Pak Dudung Kutilang. Seorang pria paruh baya dengan kumis melintang yang dipilin rapi setiap pagi menggunakan campuran lilin lebah dan getah nangka. Ciri khasnya yang paling menonjol adalah sarung tangan yang selalu dikenakannya saat bertugas: sarung tangan yang terbuat dari anyaman daun pisang kering pilihan. Menurut Pak Dudung, bahan ini dipilih karena memiliki "frekuensi resonansi netral" yang tidak akan mencemari energi murni sempoa. Alasan sebenarnya, yang hanya diketahui oleh Pak Dudung sendiri, adalah karena ia alergi terhadap debu antik dan daun pisang kering adalah satu-satunya bahan yang tidak membuatnya bersin-bersin saat membersihkan area sekitar sempoa.
+
+Setiap pagi, tepat pukul tujuh kurang tiga menit, Pak Dudung akan memasuki Ruang Penghitungan Agung dengan langkah khidmat. Ia akan membungkuk hormat tiga kali ke arah sempoa, lalu dengan hati-hati mengenakan sarung tangan daun pisangnya yang berbunyi kresek-kresek merdu. Prosesi "penghitungan" dimulai. Dengan konsentrasi penuh, Pak Dudung akan menggeser satu atau dua biji sempoa secara acak—atau setidaknya, tampak acak bagi mata awam. Ia akan menatap kombinasi baru biji-biji itu selama beberapa menit, dahinya berkerut seolah sedang memecahkan teorema matematika paling rumit di alam semesta.
+
+Kemudian, ia akan mengambil selembar kertas kulit kambing imitasi dan sebuah pena bulu angsa sintetis, lalu menuliskan "Dekrit Harian" yang didapatnya dari posisi biji-biji tersebut. Dekrit ini bisa berupa apa saja. Suatu hari, dektrinya berbunyi: "Hari ini, tepat pukul 14:32, seekor kucing belang tiga di Gang Mawar akan salah mengira bayangannya sendiri sebagai musuh bebuyutan." Hari lain: "Akan terjadi kelangkaan relatif kerupuk kulit rasa barbekyu di warung-warung sebelah utara alun-alun." Dekrit ini kemudian akan dipajang di papan pengumuman kota, dan warga Kwatjong akan menerimanya sebagai panduan hidup yang tak terbantahkan untuk hari itu. Beberapa bahkan mengubah rencana mereka berdasarkan dekrit tersebut; misalnya, menunda membeli kerupuk kulit atau sengaja pergi ke Gang Mawar pukul 14:32 untuk menyaksikan drama kucing belang tiga.
+
+## Ambisi Seekor Siput dan Secangkir Kopi Pekat
+
+Salah satu warga Kwatjong yang paling sering berkonsultasi—atau lebih tepatnya, mencoba memohon—kepada Sempoa Penentu Nasib adalah Bu Retno Kelomang. Bu Retno adalah seorang pensiunan guru tata boga yang kini mencurahkan seluruh perhatiannya pada hobi barunya: melatih siput balap. Hewan kesayangannya, seekor siput kebun berukuran jumbo yang diberi nama Siput Kilat (ironis, tentu saja), adalah harapannya untuk memenangkan Lomba Balap Siput Tahunan Kota Kwatjong yang prestisius.
+
+Setiap minggu, Bu Retno akan datang ke Ruang Penghitungan Agung, membawa sesajen berupa onde-onde wijen hitam kesukaan Pak Dudung. "Pak Dudung," ia akan memulai dengan suara memelas, "tolonglah tanyakan pada Sempoa Agung, apakah Siput Kilat bisa menang tahun ini? Sedikit saja petunjuk, Pak. Apakah saya harus memberinya makan selada impor atau cukup kangkung dari kebun belakang?"
+
+Pak Dudung, dengan wajah datar tanpa ekspresi yang biasa, hanya akan menggeleng pelan. "Ibu Retno," jawabnya dengan nada monoton, "Sempoa Penentu Nasib tidak bekerja berdasarkan pesanan. Ia menentukan, bukan ditanya. Nasib Siput Kilat akan terungkap pada waktunya, mungkin melalui dekrit tentang pola lendir di trotoar atau harga diskon obat pembasmi hama. Kita tidak bisa memaksanya."
+
+Bu Retno akan pulang dengan kecewa, namun tidak pernah menyerah. Di rumah, ia terus melatih Siput Kilat dengan metode-metode inovatif. Salah satu metodenya yang paling radikal adalah memberinya setetes kecil kopi tubruk super pekat sesaat sebelum latihan lari di atas jalur khusus yang terbuat dari ubin keramik licin. Efeknya? Siput Kilat memang bergerak sedikit lebih cepat, meskipun arahnya menjadi agak tidak terduga dan matanya tampak berputar-putar lebih energetik dari biasanya. Bu Retno mencatat ini dalam buku latihannya, di bawah judul "Potensi Stimulan Berkafein pada Gastropoda Kompetitif."
+
+## Dekrit Harian yang Menggemparkan (Secara Lokal)
+
+Kehidupan di Kota Kwatjong terus berjalan mengikuti ritme dekrit harian Sempoa Penentu Nasib. Warga menganggapnya serius, bahkan ketika dekritnya terdengar sangat sepele. Pernah suatu ketika dekritnya adalah: "Besok, tiga orang warga secara bersamaan akan menyadari bahwa kaus kaki yang mereka kenakan warnanya tidak serasi." Keesokan harinya, terjadi fenomena menarik: banyak warga sengaja memeriksa kaus kaki orang lain di jalan, di pasar, di kantor kelurahan. Ketika akhirnya ditemukan tiga orang (seorang tukang pos, seorang penjual jamu gendong, dan kepala dinas pertamanan) yang memang memakai kaus kaki belang-belang tak serasi, berita itu menyebar secepat gosip artis terbaru. Ketiga orang itu mendadak menjadi selebriti lokal selama sehari, diwawancarai oleh buletin dinding RT setempat tentang "bagaimana rasanya terpilih oleh Sempoa untuk mengalami ketidakserasian alas kaki."
+
+Dekrit lain yang cukup menggemparkan adalah: "Pada hari Kamis pukul 10:00 pagi, sebuah awan berbentuk persis seperti wombat yang sedang merajuk akan melintas di atas menara jam kota." Pada hari yang ditentukan, alun-alun kota dipenuhi warga yang membawa teropong, kamera ponsel jadul, dan bahkan beberapa membawa sketsa wombat untuk perbandingan. Ketika awan yang dimaksud benar-benar muncul (meskipun bentuknya lebih mirip gabungan antara kentang penyok dan tapir yang kurang tidur), sorak-sorai membahana. Peristiwa ini dianggap sebagai bukti tak terbantahkan akan keakuratan Sempoa Penentu Nasib. Tak seorang pun mempertanyakan bagaimana Pak Dudung bisa tahu bentuk wombat, hewan yang notabene tidak ada di wilayah Kwatjong atau sekitarnya.
+
+Tentu saja, ada segelintir orang skeptis, namun suara mereka tenggelam oleh antusiasme mayoritas. Mereka dianggap sebagai orang-orang yang "kurang peka terhadap getaran subtil alam semesta" atau "terlalu banyak membaca buku logika."
+
+## Profesor Algebruk Membedah Misteri (dan Hampir Membedah Kewarasannya)
+
+Suatu hari, datanglah seorang akademisi terkemuka dari universitas ternama di luar Kota Kwatjong. Namanya Profesor Algebruk, seorang ahli matematika terapan dan teori chaos kuantum. Ia mendengar tentang Sempoa Penentu Nasib dan datang dengan tujuan mulia: untuk menganalisis secara ilmiah mekanisme di balik kemampuannya meramal kejadian-kejadian mikro.
+
+Profesor Algebruk menghabiskan waktu berminggu-minggu di Kwatjong. Ia mendapat izin khusus (setelah melalui proses birokrasi yang melibatkan pengisian formulir rangkap tujuh dan tes psikologi singkat yang menanyakan preferensi rasa es krim) untuk mengamati Pak Dudung bekerja. Ia membawa peralatan canggih: pencatat data frekuensi rendah, kamera termal, alat pengukur medan elektromagnetik kuasi-statis, dan sebuah kalkulator ilmiah yang bisa menghitung peluang jatuhnya sehelai bulu mata di kutub selatan.
+
+Namun, usahanya sia-sia. Data yang terkumpul tampak完全に (kanzen ni - completely) acak. Tidak ada pola dalam pergerakan biji sempoa. Tidak ada korelasi antara posisi biji dengan dekrit yang dihasilkan. Suhu ruangan stabil, medan elektromagnetik normal seperti di toko buku bekas. Profesor Algebruk mencoba membangun model matematis yang rumit, melibatkan variabel tersembunyi, dimensi ekstra imajiner, dan konstanta universal baru yang ia namakan "Konstanta Kebetulan Kwatjong." Hasilnya tetap nihil.
+
+"Ini tidak masuk akal!" seru Profesor Algebruk pada suatu sore, rambutnya acak-acakan dan matanya merah karena kurang tidur. "Secara matematis, ini mustahil! Bagaimana mungkin sebuah alat hitung manual sederhana bisa memprediksi warna kaus kaki atau bentuk awan? Pasti ada sesuatu yang saya lewatkan!"
+
+Pak Dudung, yang sedang membersihkan biji sempoa satu per satu dengan kuas lembut dari bulu tupai albino (sintetis, tentu saja), hanya menatap sang profesor dengan tenang. "Mungkin," katanya pelan, "tidak semua hal di dunia ini bisa dihitung dengan angka, Profesor. Beberapa hal hanya... terjadi. Dan Sempoa ini hanya menyadarinya sedikit lebih dulu."
+
+Jawaban filosofis yang ambigu itu hanya membuat Profesor Algebruk semakin frustrasi. Ia mulai curiga Pak Dudung menyembunyikan sesuatu.
+
+## Konspirasi Debu di Balik Bilah Bambu
+
+Di sudut-sudut Kota Kwatjong yang lebih gelap, di warung kopi remang-remang tempat para pemikir bebas dan penyebar teori alternatif berkumpul, beredar sebuah bisikan: Sempoa Penentu Nasib sebenarnya tidak bekerja sendiri. Ada kekuatan lain yang mengendalikannya. Bukan kekuatan kosmik atau ilahi, melainkan sesuatu yang jauh lebih... membumi.
+
+Teori konspirasi yang paling populer menyebutkan bahwa di bawah tumpuan beludru ungu terong tempat sempoa itu diletakkan, hiduplah seekor gumpalan debu purba yang memiliki kesadaran. Gumpalan debu ini, yang oleh para penganut teori disebut sebagai "Sang Maestro Mikroskopis" atau "Entitas Kapuk Kosmik," konon mampu memanipulasi medan energi halus di sekitar sempoa, menyebabkan biji-bijinya bergerak sesuai kehendaknya. Dekrit harian, menurut mereka, adalah cara Sang Maestro berkomunikasi dengan dunia luar, menyuarakan observasi-observasinya tentang hal-hal kecil yang sering terlewatkan oleh manusia.
+
+Profesor Algebruk sempat mendengar desas-desus ini dari seorang penjual gorengan yang juga merangkap sebagai informan lepas untuk teori-teori aneh. Awalnya ia menepisnya sebagai omong kosong. Namun, semakin ia gagal menemukan penjelasan logis, semakin teori gumpalan debu itu tampak... menarik. Setidaknya, itu lebih masuk akal daripada "getaran subtil alam semesta." Ia bahkan sempat berencana menyelinap ke Ruang Penghitungan Agung pada malam hari dengan membawa penyedot debu mini berkekuatan tinggi, namun niat itu ia urungkan setelah menyadari betapa absurdnya rencana tersebut. Lagipula, ia takut alarm anti-getaran sandal jepit spons akan berbunyi.
+
+## Penghitungan Agung Tahunan dan Wahyu Paling Dinanti
+
+Setahun sekali, pada malam pergantian musim hujan ke musim kemarau (yang tanggalnya ditentukan oleh Sempoa juga, biasanya jatuh pada hari Selasa ketiga bulan Mei atau ketika populasi capung mencapai puncaknya), diadakanlah acara "Penghitungan Agung Tahunan." Ini adalah saat di mana Sempoa Penentu Nasib akan mengeluarkan dekrit terpentingnya: ramalan utama untuk tahun yang akan datang.
+
+Seluruh kota menahan napas. Alun-alun dipenuhi warga yang menonton prosesi melalui layar besar yang dipasang khusus, menampilkan siaran langsung dari Ruang Penghitungan Agung. Pak Dudung mengenakan sarung tangan daun pisang kering edisi spesial, yang dihiasi dengan glitter ramah lingkungan. Suasana tegang. Profesor Algebruk berdiri di sudut ruangan, menggigit bibir sambil memegang kalkulatornya, berharap kali ini ada pola yang muncul. Bu Retno ada di barisan depan penonton di alun-alun, memeluk Siput Kilat dengan erat.
+
+Dengan gerakan lambat dan penuh makna, Pak Dudung menggeser tiga biji sempoa. Satu di baris atas, dua di baris bawah. Ia memejamkan mata sejenak, lalu membuka matanya lebar-lebar. Ia mengambil kertas kulit kambing imitasi terbesar yang ia miliki dan pena bulu angsa sintetis emas. Dengan tulisan kaligrafi yang megah, ia menuliskan Dekrit Agung Tahunan.
+
+Seorang petugas berlari membawa dekrit itu keluar dan membacakannya di depan mikrofon dengan suara bergetar karena gugup dan pentingnya momen tersebut:
+"Dekrit Agung Tahunan dari Sempoa Penentu Nasib! Untuk tahun yang akan datang... diprediksikan bahwa... harga kerupuk udang kualitas nomor dua... akan mengalami kenaikan moderat... sebesar... dua perak per kantong!"
+
+Hening sejenak. Lalu terdengar suara kolektif warga Kwatjong menarik napas lega, diikuti gumaman persetujuan. "Ah, syukurlah hanya dua perak," kata seseorang. "Sudah kuduga, inflasi kerupuk memang tak terhindarkan," timpal yang lain. Mereka menerima wahyu itu dengan lapang dada. Bagi mereka, kepastian, sekecil apa pun, lebih baik daripada ketidakpastian.
+
+Profesor Algebruk hanya bisa menepuk dahinya. Kalkulatornya tidak menunjukkan anomali apa pun.
+
+## Kemenangan Berkafein dan Misteri yang Tetap Misteri
+
+Beberapa minggu setelah Penghitungan Agung, Lomba Balap Siput Tahunan Kota Kwatjong pun digelar. Di garis start, Bu Retno dengan gugup memberikan setetes terakhir kopi tubruk super pekat kepada Siput Kilat. Saat peluit dibunyikan, keajaiban—atau mungkin efek kafein—terjadi. Siput Kilat melesat (dalam kecepatan siput, tentu saja, yang berarti sedikit lebih cepat dari pertumbuhan jamur) meninggalkan lawan-lawannya. Gerakannya masih sedikit zig-zag, tapi ia berhasil mencapai garis finis pertama!
+
+Bu Retno bersorak gembira, mengangkat Siput Kilat tinggi-tinggi. Ia tidak peduli lagi pada dekrit Sempoa. Ia telah menemukan caranya sendiri untuk menentukan nasib siputnya. Mungkin bukan cara yang direstui Sempoa, tapi berhasil.
+
+Profesor Algebruk akhirnya menyerah. Ia mengemasi peralatannya, meninggalkan Kota Kwatjong dengan sebuah disertasi yang belum selesai dan keyakinan baru bahwa beberapa fenomena di alam semesta mungkin memang berada di luar jangkauan logika manusia, atau setidaknya, di luar jangkauan kesabarannya. Ia pergi sambil bergumam tentang perlunya mengembangkan cabang matematika baru: Aljabar Absurditas Terapan.
+
+Di Ruang Penghitungan Agung, Pak Dudung Kutilang terus menjalankan tugasnya dengan khidmat seperti biasa. Setiap pagi ia menggeser biji-biji sempoa, mencatat dekrit harian tentang kucing, kaus kaki, atau kelangkaan bumbu dapur. Ia tetap mengenakan sarung tangan daun pisang keringnya, menjaga Sempoa Penentu Nasib dari debu dan keraguan. Apakah ia tahu tentang gumpalan debu di bawah tumpuan? Apakah ia diam-diam tersenyum di balik wajah datarnya setiap kali warga bereaksi serius terhadap dekrit paling sepele? Tak ada yang tahu. Sempoa itu tetap menjadi pajangan keramat, biji-bijinya terus bergeser, menentukan nasib-nasib kecil di Kota Kwatjong, sementara misteri sesungguhnya tetap tersimpan rapat, mungkin sekecil gumpalan debu di bawah beludru ungu terong.
+
+---
+**Illustration:** "A solemn, middle-aged Indonesian man (Pak Dudung Kutilang) wearing peculiar gloves made of dried banana leaves carefully moves a bead on an ornate, ancient-looking abacus (Sempoa Penentu Nasib) placed on a faded purple velvet cushion. In the dimly lit room background, an anxious elderly woman (Bu Retno Kelomang) clutches a large snail (Siput Kilat) with wide, caffeinated eyes. Nearby, a frustrated academic (Professor Algebruk) with messy hair throws his calculation notes into the air in exasperation."

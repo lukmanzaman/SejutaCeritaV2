@@ -1,0 +1,52 @@
+# Bunga Kentang Barbeque Mengguncang Kota
+
+## Pak Budi dan Tanggung Jawab Kosmiknya
+
+Budi Santoso adalah tipe pria yang menganggap pemangkasan rumput liar bukan sekadar pekerjaan, melainkan panggilan jiwa yang setara dengan misi penyelamatan dunia dari invasi jamur kuping raksasa. Sebagai Kepala Unit Pemeliharaan Sektor C Taman Kota Sejahtera Sentosa (sebuah gelar yang ia ciptakan sendiri karena 'tukang kebun' terdengar kurang memiliki gravitasi birokratis), Budi menjalankan tugasnya dengan keseriusan yang biasanya hanya ditemukan pada orang-orang yang mencoba merakit furnitur Swedia tanpa instruksi.
+
+Taman Kota Sejahtera Sentosa sendiri, sejujurnya, adalah sepetak lahan hijau yang terjepit di antara gedung fotokopi 24 jam dan depot air isi ulang, lebih sering digunakan sebagai jalur pintas oleh pengendara motor yang malas memutar atau tempat kucing liar mengadakan rapat tahunan. Namun di mata Budi, Sektor C adalah kanvasnya, simfoninya, magnum opusnya dalam bentuk petunia dan bugenvil.
+
+Suatu Selasa pagi yang cerah dan penuh potensi alergi serbuk sari, sebuah paket misterius tiba di pos jaga taman yang merangkap sebagai gudang alat dan tempat Budi menyimpan koleksi topi panama bekasnya. Paket itu terbungkus kertas coklat kusam, tanpa alamat pengirim yang jelas, hanya stempel besar bertuliskan: "DEPARTEMEN PERTAMANAN TINGKAT LANJUT". Di dalamnya, sekantong kecil benih berwarna ungu kehitaman yang berkilauan aneh, dan secarik kertas dengan instruksi singkat, padat, dan agak mengancam: "TANAM. AMATI. JANGAN TANYA."
+
+Budi, yang menganggap instruksi ambigu sebagai tanda kepercayaan tertinggi dari otoritas yang lebih tinggi (meskipun ia tidak yakin otoritas mana), merasa tersanjung sekaligus terbebani tanggung jawab kosmik. Benih ini jelas bukan benih marigold biasa. Ini pasti sesuatu yang revolusioner, mungkin spesies intergalaksi yang akan mengubah wajah pertamanan urban selamanya. Dengan upacara khidmat yang melibatkan penyiraman pertama menggunakan air mineral merek premium dan doa singkat agar tanaman itu tumbuh sesuai standar estetika taman kota (apapun itu), Budi menanam benih misterius tersebut di petak paling terhormat: Petak Bunga Teladan Bulan Ini (yang bulan lalu dimenangkan oleh kembang sepatu yang secara mengejutkan berhasil bertahan hidup meskipun disiram air cucian beras oleh warga sekitar).
+
+## Fenomena Flora yang Meresahkan Sekaligus Menggiurkan
+
+Benih dari Departemen Pertamanan Tingkat Lanjut itu rupanya tidak mengenal konsep kesabaran atau pertumbuhan bertahap yang membosankan. Dalam semalam, tunasnya menerobos tanah seperti rudal balistik kecil. Dalam tiga hari, ia telah menjadi semak setinggi lutut dengan daun-daun berwarna ungu gelap berbintik oranye neon yang tidak wajar. Seminggu kemudian, bunga-bunga aneh berbentuk spiral seperti pembuka botol mulai bermekaran, memancarkan aroma samar yang membingungkan indra penciuman: perpaduan antara tanah basah, ozon setelah hujan, dan... iga bakar?
+
+Keanehan ini, tentu saja, tidak luput dari perhatian warga kota yang biasanya hanya melirik taman sebagai latar belakang buram dalam perjalanan mereka menuju kesibukan masing-masing. Orang-orang mulai berhenti, menunjuk-nunjuk, dan berbisik. Teori-teori liar bermunculan lebih cepat daripada jamur di musim hujan. Ada yang bilang itu tanaman alien yang mendarat bersama meteor kecil (meskipun tidak ada laporan meteor). Ada yang yakin itu hasil mutasi genetik akibat limbah pabrik tahu di seberang jalan. Ibu Rumi, penjual gado-gado legendaris di sudut taman, dengan curiga menuduh tanaman itu memiliki kemampuan telekinetik untuk menyedot bumbu kacangnya dari jarak seratus meter, menjelaskan mengapa omzetnya sedikit menurun minggu itu.
+
+Budi, di tengah kekacauan teoretis ini, berusaha menjaga martabat ilmiahnya. Ia dengan tekun mencatat setiap perubahan pada tanamannya dalam buku catatan bersampul kulit imitasi, menggunakan istilah-istilah seperti "pertumbuhan eksponensial tak terduga", "pigmentasi kromatik atipikal", dan "emisi olfaktori berbasis protein hewani (?)". Ia merasa seperti Galileo yang baru saja menemukan teleskop, hanya saja objek pengamatannya berbau seperti acara barbeque. Ia mencoba mengabaikan kerumunan yang semakin padat dan pertanyaan-pertanyaan seperti, "Pak, itu nanti bisa dimakan nggak?" atau "Kalau disiram bensin jadi lebih gede nggak, Pak?". Instruksinya jelas: Amati. Jangan Tanya. Dan yang terpenting, jangan biarkan Ibu Rumi menyiramnya dengan kuah gado-gado sisa kemarin.
+
+## Eskalasi Aroma dan Krisis Identitas Hortikultura
+
+Situasi mencapai tingkat absurditas baru ketika tanaman misterius itu mulai berbuah. Buahnya kecil, bulat, berwarna merah menyala seperti lampu disko murahan, dan menggantung bergerombol seperti anggur yang salah kostum. Bersamaan dengan munculnya buah, aroma iga bakar yang samar tadi kini bertransformasi menjadi bau tajam dan menusuk hidung: persis seperti aroma keripik kentang rasa barbeque asam manis pedas yang baru dibuka dari bungkusnya.
+
+Aroma ini menyebar hingga radius tiga blok, menyebabkan kebingungan massal. Anjing-anjing liar berkumpul di sekitar Petak Bunga Teladan dengan air liur menetes, mencoba menggigit buah-buah merah itu seolah-olah itu adalah camilan gratis. Anak-anak sekolah pulang dengan rengekan meminta dibelikan "keripik pohon". Beberapa pegawai kantor di gedung sebelah dilaporkan mengalami halusinasi mencium bau barbeque saat rapat anggaran.
+
+Budi mulai panik. Ini di luar kendali. Ia mencoba menghubungi nomor telepon darurat yang tertera samar di balik stempel paket (yang ternyata nomor layanan sedot WC). Ia mengirim email ke alamat acak yang ia temukan di forum pecinta tanaman hias online (yang dibalas dengan tawaran pupuk kandang diskon). Departemen Pertamanan Tingkat Lanjut seolah lenyap ditelan bumi, atau mungkin tidak pernah benar-benar ada di luar imajinasinya yang terlalu bersemangat.
+
+Sementara Budi sibuk dengan krisis komunikasinya, beberapa warga yang lebih nekat (atau lebih lapar) memutuskan untuk mengambil tindakan sendiri. Di bawah keremangan malam, beberapa buah merah raib dari tangkainya. Keesokan paginya, Budi menemukan beberapa orang duduk termenung di bangku taman dengan ekspresi wajah yang campur aduk antara kepuasan kuliner dan kebingungan *mendalam* tentang klasifikasi botani. "Rasanya enak, Pak," ujar seorang pemuda sambil mengunyah pelan, "tapi kok saya jadi mempertanyakan tujuan hidup tomat, ya?"
+
+## Kebenaran yang Renyah di Balik Misteri Lembayung
+
+Tepat ketika Budi mulai mempertimbangkan untuk menyatakan Petak Bunga Teladan sebagai zona karantina mandiri dengan penjagaan 24 jam (yang akan ia lakukan sendiri dengan bersenjatakan sekop dan tatapan galak), seorang pria dengan seragam kurir yang lecek dan ekspresi wajah seperti baru saja berlari maraton sambil dikejar badak, terengah-engah menghampirinya.
+
+"Pak! Paket! Paket sebulan lalu!" seru kurir itu, menunjuk ke arah tanaman barbeque yang kini menjulang hampir setinggi pinggang Budi. "Salah alamat, Pak! Harusnya bukan ke Departemen Pertamanan! Itu buat Departemen *Pemasaran* Tingkat Lanjut di pabrik 'Kriuk Jaya Abadi'!"
+
+Budi mengerjap. Kriuk Jaya Abadi? Pabrik keripik kentang di ujung kota itu?
+
+Kurir itu, yang bernama Agus dan tampaknya baru saja mengonsumsi kafein dalam dosis yang berbahaya, menjelaskan dengan napas tersengal. Benih ungu itu adalah prototipe super rahasia (dan super gagal) dari divisi R&D Kriuk Jaya Abadi. Proyek ambisius bernama "Proyek Kress: Bawa Rasa ke Kebun Anda". Tujuannya adalah menciptakan tanaman yang buahnya memiliki rasa dan tekstur persis seperti produk andalan mereka: Keripik Kentang Rasa Barbeque Asam Manis Pedas. Instruksi "Tanam. Amati. Jangan Tanya." ditambahkan karena tim R&D sendiri tidak punya gambaran sedikit pun apa yang akan terjadi, dan mereka tidak mau diganggu pertanyaan sampai ada hasil (atau ledakan). Paket itu salah alamat karena Agus, sang kurir, sedikit pusing setelah minum kopi tubruk tiga gelas ditambah minuman energi rasa leci pagi itu, dan salah membaca tulisan tangan di label pengiriman.
+
+Seluruh dunia Budi serasa runtuh, atau lebih tepatnya, serasa digantikan oleh dunia yang terbuat dari kentang goreng. Dedikasi kosmiknya, pengamatan ilmiahnya, pertahanannya melawan teori konspirasi Ibu Rumi... semuanya hanya karena kesalahan administrasi logistik yang dipicu oleh kafein berlebih. Ia memandang tanamannya yang agung dan misterius itu. Kini, tanaman itu tidak lagi tampak seperti keajaiban botani, melainkan seperti iklan berjalan tiga dimensi untuk camilan sore hari.
+
+## Nasib Sebuah Taman dan Secuil Keripik di Tanah
+
+Setelah negosiasi yang alot, yang melibatkan perdebatan sengit tentang hak kekayaan intelektual atas rasa barbeque yang tumbuh di tanah publik dan ancaman terselubung dari Ibu Rumi untuk menuntut ganti rugi atas bumbu kacang yang "terhisap", tanaman aneh itu akhirnya dibongkar dengan hati-hati dan dipindahkan ke laboratorium Kriuk Jaya Abadi untuk "analisis lebih lanjut" (yang kemungkinan besar berarti akan berakhir sebagai sampel gratis di rapat pemegang saham).
+
+Taman Kota Sejahtera Sentosa Sektor C kembali seperti semula: sepi, sedikit diabaikan, dan hanya berbau samar knalpot motor dan air got. Budi kembali ke rutinitasnya merawat petunia dan bugenvil, mencoba mengembalikan martabat profesinya. Namun, kadang-kadang, ketika angin bertiup dari arah yang benar, ia bersumpah masih bisa mencium aroma samar barbeque asam manis pedas. Ibu Rumi mengklaim bumbu kacangnya kini terasa lebih "utuh".
+
+Suatu sore, saat sedang menyapu daun kering di dekat bekas Petak Bunga Teladan, Budi melihat sesuatu yang merah menyala tergeletak di tanah. Satu buah terakhir dari tanaman Kriuk Jaya Abadi yang tertinggal. Ia memungutnya, menimbangnya di tangan. Dengan keraguan yang mendalam, ia menggigitnya. Renyah. Asin. Manis. Pedas. Sedikit... mengecewakan, sebenarnya, setelah semua drama itu. Tapi, yah, lumayan juga untuk camilan sore.
+
+---
+**Illustration:** "A bewildered gardener in a slightly-too-official uniform staring in disbelief at a bizarre, spiral-flowered, purple-and-orange plant growing in a tiny city park patch, while townsfolk and stray dogs sniff the air excitedly towards the plant which emits visible 'barbeque scent' waves. In the background, a food stall owner shakes her fist suspiciously at the plant. The style should be cartoonish, slightly chaotic, and reminiscent of quirky British humor illustrations."

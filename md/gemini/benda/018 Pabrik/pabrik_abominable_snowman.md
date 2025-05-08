@@ -1,0 +1,44 @@
+# Produksi Bulu Dingin Tak Terduga
+
+## Sebuah Insiden Stapler dan Makhluk Salju yang Tak Terduga
+
+Semua bermula, seperti kebanyakan bencana besar dalam sejarah peradaban modern, dengan sebuah stapler. Bukan sembarang stapler, tentu saja, melainkan Stapler Otomatis Industri Mark VII “Jepit-Kilat 5000” yang baru saja dipasang di Departemen Pengarsipan Pabrik Pengolahan Widget Serbaguna Dinamis (PPWSD). PPWSD, bagi Anda yang belum tahu (dan jujur saja, mengapa juga Anda harus tahu?), adalah produsen terkemuka widget—benda-benda kecil yang sangat penting namun definisinya selalu luput dari pemahaman siapa pun, termasuk dewan direksi mereka sendiri.
+
+Stapler Jepit-Kilat 5000 seharusnya menjadi puncak efisiensi birokrasi. Ia mampu menjepit 500 lembar formulir P-38/Alpha-Biru (formulir standar untuk permintaan tisu toilet antar-departemen) dalam waktu kurang dari satu detik. Masalahnya, pada hari Selasa yang naas itu, stapler tersebut mengalami apa yang kemudian secara teknis disebut sebagai “lonjakan antusiasme mekanis yang tidak terjadwal.” Alih-alih menjepit formulir, ia malah, dengan kekuatan yang mengerikan, menembakkan serentetan staples baja nirkarat ke arah unit pendingin industri besar yang terletak tepat di seberang lorong.
+
+Unit pendingin ini, yang dikenal sebagai “Pembeku Arktik 9000X,” bertanggung jawab menjaga suhu gudang penyimpanan bulu yak impor—bahan baku utama untuk produk sampingan PPWSD yang paling tidak populer: penghangat telinga berbahan dasar yak. Kebocoran freon berskala epik terjadi, bertemu dengan muatan statis dari tumpukan bulu yak yang malang, dan dalam sekejap mata yang membingungkan secara termodinamika, terciptalah sesuatu yang seharusnya hanya ada dalam cerita rakyat pegunungan atau film petualangan berbujet rendah.
+
+## Kehadiran Bernard di Sumber Daya Manusia
+
+Makhluk itu—tinggi, berbulu putih lebat, dan beraroma samar seperti yak basah dan embun beku—berdiri membeku (secara kiasan, tentu saja; secara harfiah ia memang sudah beku) di tengah lorong. Karyawan pertama yang menemukannya adalah Brenda dari Akuntansi, yang awalnya mengira itu adalah bagian dari instalasi seni modern yang dipesan oleh departemen Pemasaran untuk “meningkatkan sinergi lintas sektoral.”
+
+Kepanikan, seperti yang sering terjadi dalam lingkungan korporat, berlangsung singkat dan tidak efisien. Setelah beberapa teriakan, satu pingsan (Agus dari Logistik, yang memang punya riwayat fobia bulu), dan perdebatan sengit tentang siapa yang harus mengisi Formulir Laporan Insiden Tak Terduga (Formulir Z-99/Omega-Merah Muda), makhluk itu akhirnya digiring—dengan sangat hati-hati dan banyak bujukan berupa biskuit jahe—ke kantor Sumber Daya Manusia.
+
+Di sinilah segalanya menjadi benar-benar absurd. Reginald Pumble, Kepala Departemen SDM yang lebih tertarik pada koleksi dasi kupu-kupunya daripada kesejahteraan karyawan, rupanya sedang mengharapkan kedatangan seorang konsultan efisiensi baru bernama Bernard Snowman. Karena serangkaian kesalahpahaman yang melibatkan sistem interkom yang rusak, aksen tebal kurir pengantar biskuit, dan fakta bahwa makhluk itu hanya bisa menggeram dengan nada yang bisa disalahartikan sebagai persetujuan, makhluk salju itu secara keliru diidentifikasi sebagai Tuan Snowman.
+
+“Ah, Bernard! Tepat waktu,” kata Reginald, sama sekali tidak terganggu oleh fakta bahwa ‘konsultan’ barunya setinggi lemari arsip dan ditutupi bulu setebal karpet ruang tamu. “Silakan duduk. Kopinya sudah datang? Teh? Air gletser yang baru dicairkan?”
+
+Makhluk itu menggeram lagi, yang oleh Reginald diartikan sebagai “Kopi saja, terima kasih, tanpa gula.” Dalam beberapa jam, berkat keajaiban birokrasi otomatis dan asumsi yang salah kaprah, sang Abominable Snowman—atau Bernard, begitu ia dikenal sekarang—secara resmi terdaftar sebagai karyawan PPWSD, lengkap dengan nomor identitas, kartu akses, dan kontribusi dana pensiun wajib. Departemennya? Secara ironis, ditugaskan ke Kontrol Kualitas Suhu di gudang pendingin.
+
+## Kehidupan Kantor Bersama Yeti
+
+Kehidupan di PPWSD berubah, tetapi dengan cara yang anehnya biasa saja. Bernard ternyata adalah pekerja yang… tenang. Dia menghabiskan sebagian besar waktunya duduk di sudut gudang yang dingin, memandangi termostat dengan intensitas yang hanya bisa disaingi oleh seorang filsuf yang merenungkan sifat alam semesta (atau seekor yeti yang merindukan puncak Himalaya). Produktivitas di departemennya secara misterius meningkat; tidak ada yang berani menyentuh pengaturan suhu lagi, takut membangunkan ‘tatapan dingin’ Bernard.
+
+Tentu saja, ada beberapa penyesuaian. Mesin penjual otomatis harus dimodifikasi untuk menerima geraman bernada rendah sebagai metode pembayaran. Rapat tim dipindahkan ke ruang konferensi terbesar, bukan karena jumlah peserta, tetapi karena Bernard membutuhkan ruang gerak ekstra dan cenderung meninggalkan jejak kaki basah di karpet. Isu terbesar adalah menemukan sarung tangan keselamatan yang pas, yang akhirnya diselesaikan dengan memesan sepasang sarung tangan oven industri ukuran XXXL.
+
+Beberapa orang mencoba berinteraksi. “Jadi, Bernard,” kata Susan dari Pemasaran suatu hari di ruang istirahat, sambil mengoleskan selai pada roti panggangnya, “Bagaimana pendapatmu tentang proyeksi kuartal keempat? Cukup dingin, bukan?” Bernard hanya menatapnya, lalu mengambil seluruh toples selai dan memakannya langsung, toplesnya sekalian. Interaksi sosial setelah itu cenderung dijaga seminimal mungkin.
+
+Ada desas-desus, tentu saja. Beberapa berteori Bernard adalah mata-mata industri dari pesaing pabrik widget di Greenland. Yang lain bersikeras dia adalah hasil eksperimen genetika pemerintah yang salah. Teori paling populer, yang diajukan oleh Gary si petugas kebersihan (yang memiliki banyak waktu untuk berpikir sambil mengepel), adalah bahwa Bernard hanyalah seorang akuntan dari divisi lain yang mengalami hari yang sangat, sangat buruk dengan kostum kantor.
+
+## Klimaks yang Hangat dan Tidak Memuaskan
+
+Kebenaran, seperti biasa, jauh lebih membosankan dan melibatkan lebih banyak formulir. Beberapa bulan kemudian, saat melakukan audit rutin, seorang auditor eksternal yang sangat teliti bernama Agnes Periwinkle menemukan anomali: Formulir P-38/Alpha-Biru asli yang seharusnya dijepit oleh Stapler Jepit-Kilat 5000 pada hari naas itu, ditemukan terselip di bawah tumpukan bulu yak cadangan. Formulir itu bukan permintaan tisu toilet, melainkan permintaan transfer darurat untuk unit pendingin cadangan—permintaan yang tidak pernah diproses.
+
+Penemuan ini memicu serangkaian peristiwa yang membingungkan. Ternyata, ‘Bernard Snowman’ yang asli, konsultan efisiensi yang sebenarnya, telah terjebak di lift barang selama berbulan-bulan, bertahan hidup dengan ransum darurat berupa permen mint basi dan air kondensasi. Sementara itu, Bernard si Yeti, setelah diperiksa lebih lanjut (dan dibandingkan dengan gambar di ensiklopedia satwa liar yang dipinjam dari perpustakaan kota), akhirnya diidentifikasi dengan benar.
+
+PPWSD dihadapkan pada dilema. Apa yang harus dilakukan dengan karyawan non-manusia yang secara teknis tidak pernah melanggar aturan perusahaan (karena tidak ada aturan spesifik tentang menjadi makhluk mitos di tempat kerja)? Solusinya, seperti biasa, bersifat birokratis. Bernard secara resmi ‘dipindahkan’ ke ‘posisi konsultasi jarak jauh’ di fasilitas penyimpanan dingin yang baru dibangun di Antartika (yang secara kebetulan didirikan untuk menyimpan surplus widget yang tidak terjual). Dia diberi pesangon yang layak berupa persediaan biskuit jahe seumur hidup dan tiket pesawat satu arah (kelas kargo, tentu saja).
+
+Kepergian Bernard hampir tidak disadari. Pabrik kembali ke ritme normalnya yang membosankan, memproduksi widget yang tidak jelas tujuannya. Stapler Jepit-Kilat 5000 diperbaiki dan sekarang dilengkapi dengan pelindung anti-serangan-pendingin. Reginald Pumble mendapatkan dasi kupu-kupu baru. Dan Tuan Snowman yang asli, setelah pulih dari pengalaman traumatisnya di lift, segera mengundurkan diri, menyatakan bahwa tingkat absurditas di PPWSD berada di luar kemampuannya untuk mengefisienkan. Satu-satunya pengingat akan seluruh episode itu adalah noda samar berbentuk Yeti di karpet ruang konferensi dan fakta bahwa suhu di gudang pendingin sekarang selalu tepat dua derajat lebih dingin dari yang seharusnya.
+
+---
+**Illustration:** "A large, fluffy white abominable snowman wearing an oversized employee ID badge awkwardly trying to use a standard office water cooler inside a drab factory setting. Other human employees in mundane office attire pretend not to notice him, focusing intently on their clipboards or mugs. One discarded industrial-sized oven mitt lies near the snowman's feet. The overall mood is hilariously bureaucratic and mundane despite the mythical creature."

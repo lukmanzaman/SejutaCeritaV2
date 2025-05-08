@@ -1,0 +1,50 @@
+# Kepala Penuh Rahasia dan Kerang Berharga
+
+## Fenomena Topi Lebar di Pantai Pasir Gumoh
+
+Pantai Pasir Gumoh, sejujurnya, adalah tempat yang namanya jauh lebih dramatis daripada kenyataannya. Pantai ini lebih sering dikunjungi oleh kepiting pemalu dan sesekali turis nyasar yang GPS-nya sedang mengalami krisis kepercayaan diri. Penduduknya, mayoritas nelayan paruh waktu dan pengumpul kerang penuh waktu, menjalani hidup dengan ritme ombak: kadang tenang, kadang sedikit bergejolak saat musim arisan tiba. Namun, ketenangan relatif ini sedikit terusik oleh kedatangan Melati Susanti.
+
+Bukan karena Melati membawa koper berisi emas batangan atau mengumumkan rencana membangun resor bintang tujuh (sesuatu yang pasti akan membuat Pak Lurah, Karman bin Sukarman, menari jaipong di balai desa). Tidak. Kehebohan disebabkan oleh pilihan busananya, spesifiknya, aksesori kepalanya. Melati tak pernah terlihat tanpa topi super lebar yang lebih mirip piring terbang anyaman atau kerudung tebal yang menyembunyikan tidak hanya rambutnya, tapi juga kemungkinan besar separuh bagian atas wajahnya, dagunya, dan mungkin seekor anak kucing yang sedang tidur siang.
+
+Hal ini, tentu saja, menjadi bahan gosip nomor satu, mengalahkan topik favorit sebelumnya: “Apakah ikan teri benar-benar bisa merasakan patah hati?” Bagi Budi Santoso, seorang pria yang mendedikasikan hidupnya pada pengumpulan kerang dengan semangat seorang ksatria mencari cawan suci (hanya saja cawannya terbuat dari kalsium karbonat dan berbau laut), topi Melati bukan sekadar anomali fesyen. Itu adalah sebuah misteri yang menjengkelkan, sebuah benteng yang menyembunyikan… sesuatu. Dan Budi punya teori.
+
+“Saya yakin seratus persen,” gumam Budi pada koleksi kerang lala-nya yang tersusun rapi berdasarkan tingkat kebosanan warnanya, “dia menyembunyikan Kerang Mutiara Pelangi Legendaris di bawah topi itu. Pasti berat makanya jalannya agak miring ke kiri.” Kerang Mutiara Pelangi adalah mitos lokal, sebuah kerang yang konon berkilauan dengan semua warna pelangi dan bisa menyembuhkan sakit gigi serta meningkatkan popularitas di media sosial. Pak Lurah sering menggembar-gemborkannya dalam pidato Hari Kemerdekaan, biasanya sebelum meminta sumbangan sukarela untuk “proyek infrastruktur desa yang belum terlihat tapi pasti ada.”
+
+## Operasi Pengintaian Kerang dan Konspirasi Topi
+
+Obsesi Budi mencapai tingkat yang mengkhawatirkan, bahkan untuk standar Pantai Pasir Gumoh. Dia mulai menghabiskan waktu berjam-jam mengamati rumah Melati dari balik pohon kelapa yang daunnya sudah mulai hafal jadwal makan siang Budi. Dia mencoba berbagai taktik pendekatan yang halus, seperti “secara tidak sengaja” menjatuhkan seember kerang remis di depan pagar Melati, berharap wanita itu akan membungkuk dan topinya sedikit terangkat. Hasilnya nihil, kecuali segerombolan kepiting yang menganggap kerang itu sebagai prasmanan gratis.
+
+“Ini mencurigakan, sangat mencurigakan,” Budi berbisik pada seekor camar yang hinggap di dekatnya, seolah camar itu adalah agen rahasia yang sedang menyamar. “Tidak ada orang normal yang memakai topi sebesar itu kecuali mereka menyembunyikan sesuatu yang sangat berharga atau kepala mereka berbentuk seperti nanas.”
+
+Sementara itu, Melati menjalani hidupnya dengan ketenangan yang membingungkan. Dia sesekali pergi ke pasar, membeli ikan segar dan sayuran, selalu dengan topi atau kerudung ikoniknya. Dia sopan, sedikit pendiam, dan tampaknya sama sekali tidak menyadari bahwa dirinya adalah pusat teori konspirasi skala desa. Kadang, jika angin bertiup agak kencang, Budi bersumpah melihat ada gerakan aneh di bawah pinggiran topi Melati, sesuatu yang menggeliat… seperti, yah, seperti rambut yang sangat tidak kooperatif.
+
+Pak Lurah Karman, di sisi lain, melihat situasi ini sebagai peluang. “Warga sekalian,” katanya dalam rapat desa dadakan yang diadakan di bawah pohon beringin (karena balai desa sedang digunakan untuk lomba karaoke tingkat RT), “kita harus waspada terhadap pendatang baru yang misterius ini. Siapa tahu dia… mata-mata dari desa sebelah yang ingin mencuri resep rahasia sambal terasi Bu Parmi!” Pak Lurah mengatakannya dengan nada serius, meskipun semua orang tahu satu-satunya “rahasia” sambal Bu Parmi adalah jumlah cabai yang bisa membuat naga sekalipun minta ampun. Tentu saja, tujuan sebenarnya Pak Lurah adalah mengalihkan perhatian dari fakta bahwa “proyek infrastruktur” yang didanainya sejauh ini hanya menghasilkan satu bangku taman reyot yang miring.
+
+## Hari Perhitungan Topi dan Ular Bersin
+
+Puncak ketegangan terjadi saat acara tahunan “Pesta Laut dan Lomba Balap Karung Antar Generasi”. Ini adalah acara terbesar di Pantai Pasir Gumoh, di mana semua orang berkumpul, makan kerupuk, dan berpura-pura tertarik pada hasil balap karung. Budi melihat ini sebagai kesempatan emas. Dengan keramaian dan keriuhan, mungkin saja topi Melati akan tersenggol atau terlepas.
+
+Dia menyiapkan rencana Cerdas (dengan C besar): menyewa sekelompok anak kecil untuk berlarian “secara acak” di dekat Melati sambil membawa layang-layang besar. Teorinya, benang layang-layang akan tersangkut di topi Melati dan *voila!* misteri terpecahkan. Rencana ini, seperti kebanyakan rencana Budi, berakhir dengan kekacauan. Anak-anak itu malah berakhir saling mengejar, salah satu layang-layang tersangkut di rambut palsu Pak Lurah (yang ternyata juga menyimpan rahasia), dan Melati tetap berdiri tenang, topinya tak tergoyahkan.
+
+Frustrasi, Budi memutuskan untuk melakukan tindakan nekat. Dia mendekati Melati yang sedang mencoba memenangkan boneka ikan paus di stan lempar gelang. “Permisi, Bu Melati,” kata Budi dengan suara bergetar, campuran antara gugup dan kehabisan napas karena mengejar anak-anak tadi. “Saya… saya hanya ingin bertanya…”
+
+Sebelum Budi bisa menyelesaikan kalimatnya (yang kemungkinan besar akan berbunyi, “Boleh saya pinjam topi Anda sebentar untuk eksperimen sains?”), terjadi sesuatu yang tidak terduga. Seekor kucing liar melompat ke atas meja stan lempar gelang, mengejar gelang plastik yang menggelinding, dan menabrak Melati. Topi lebarnya terlempar ke udara dalam gerakan lambat dramatis yang biasanya hanya ada di film-film laga murahan.
+
+Semua mata tertuju pada Melati. Waktu seolah berhenti. Dan kemudian, terungkaplah apa yang ada di balik topi itu. Bukan Kerang Mutiara Pelangi. Bukan kepala berbentuk nanas. Melainkan… rambut. Rambut yang sangat tidak biasa. Rambut yang terdiri dari puluhan ular kecil berwarna hijau zamrud yang menggeliat pelan, beberapa di antaranya tampak menguap, yang lain seperti sedang berbisik satu sama lain. Salah satu ular di dekat telinga Melati tiba-tiba bersin. Keras. *Hatchii!*
+
+Keheningan pecah. Orang-orang ternganga. Pak Lurah menjatuhkan rambut palsunya. Budi Santoso membeku di tempat, mulutnya terbuka cukup lebar untuk menampung seekor kepiting bakau ukuran sedang.
+
+Melati, alias Medusa yang sedang mencoba pensiun dini dari dunia mitologi Yunani, menghela napas panjang. “Oh, ya ampun,” katanya datar, sambil memungut topinya. “Saya harap tidak ada yang alergi bulu ular.” Ular-ular di kepalanya serempak mengangguk, atau setidaknya melakukan gerakan yang mirip mengangguk.
+
+## Epilog Kerang dan Kedamaian Ular
+
+Kebenaran akhirnya terungkap, meskipun tidak seperti yang dibayangkan Budi. Melati menjelaskan bahwa dia pindah ke Pantai Pasir Gumoh untuk mencari kedamaian, jauh dari paparazzi dewa-dewi Olympus dan turis yang terus-menerus meminta selfie sambil berteriak, “Jangan lihat matanya!” Dia sama sekali tidak tertarik pada kerang, mutiara, atau apa pun yang berbau laut, kecuali mungkin cumi goreng tepung. Ular-ularnya, ternyata, cukup ramah, meskipun sedikit cerewet dan punya selera humor yang aneh. Mereka bahkan membantu Melati memilih sayuran di pasar (“Yang itu layu, Mel! Ambil brokoli di sebelah kiri!” desis salah satu ular).
+
+Lalu bagaimana dengan Kerang Mutiara Pelangi? Ternyata itu memang hanya akal-akalan Pak Lurah untuk menarik perhatian investor (yang tidak pernah datang) dan membenarkan penggunaan dana desa untuk membeli mesin karaoke baru (yang akhirnya dipakai sendiri). Kerang paling berharga yang pernah ditemukan di Pantai Pasir Gumoh adalah kerang simping seukuran telapak tangan yang ditemukan Budi minggu lalu, yang sekarang dipajangnya dengan bangga di sebelah koleksi kerang lala-nya.
+
+Budi, setelah pulih dari keterkejutannya (dan memastikan tidak ada bagian tubuhnya yang berubah jadi batu – ternyata kontak mata biasa tidak cukup, perlu niat jahat dan pencahayaan yang dramatis), merasa sangat malu sekaligus lega. Dia meminta maaf kepada Melati. Anehnya, mereka malah menjadi teman. Budi kadang membantu Melati membeli sampo khusus ular, dan Melati (atau lebih tepatnya, ular-ularnya) memberikan tips memancing yang jitu kepada Budi.
+
+Pantai Pasir Gumoh kembali tenang, meskipun sedikit lebih aneh dari sebelumnya. Orang-orang mulai terbiasa dengan wanita bertopi lebar yang rambutnya kadang mendesiskan gosip terbaru. Dan Budi Santoso? Dia masih mengumpulkan kerang, tapi obsesinya sedikit berkurang. Dia belajar bahwa misteri terbesar kadang bukanlah apa yang tersembunyi di bawah topi, melainkan bagaimana seekor ular bisa bersin begitu keras tanpa hidung. Sebuah pertanyaan yang mungkin tidak akan pernah terjawab, bahkan oleh kerang paling bijaksana sekalipun.
+
+---
+**Illustration:** "A comical scene on a slightly run-down beach village fair. In the center, a woman (Medusa, but looking ordinary except for the tiny, slightly bored-looking green snakes replacing her hair) has just lost her ridiculously oversized straw hat, which is flying mid-air. A man (Budi) stands frozen mid-sentence, mouth agape. Nearby, a stout man in a cheap suit (Pak Lurah) has dropped his toupee, revealing a shiny bald head. One of Medusa's snakes is clearly in the middle of a loud sneeze, complete with tiny cartoonish sneeze-particles. In the background, kids are running chaotically with kites, and a cat is nonchalantly batting at plastic rings on a game stall."

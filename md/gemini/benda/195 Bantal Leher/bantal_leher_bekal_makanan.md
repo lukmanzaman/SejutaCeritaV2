@@ -1,0 +1,60 @@
+# Odisi Bantal Pengiring Santap Siang
+
+Purnomo Kuncoro adalah pria yang hidup berdasarkan presisi. Alarm paginya berbunyi tepat pukul 05:17, suhu air mandinya selalu 38,7 derajat Celsius, dan yang terpenting, bekal makan siangnya dirakit dengan ketelitian seorang ahli bedah saraf yang merangkap sebagai chef pemenang kontes masak antarplanet. Namun, elemen paling krusial dalam rutinitas hariannya bukanlah kotak bekal itu sendiri, melainkan pendamping setianya: sebuah bantal leher berwarna biru dongker pudar yang ia panggil Leherbert. Bagi Purnomo, Leherbert bukan sekadar penyangga kepala; ia adalah entitas dengan selera makan yang sangat spesifik dan metode komunikasi yang unik, melibatkan getaran halus dan perubahan suhu yang hanya bisa diinterpretasikan oleh Purnomo.
+
+Mereka tinggal di Klandestia Metropolis, sebuah kota yang terkenal karena trotoarnya yang suka berpindah tempat secara acak dan sistem transportasinya yang menentang hukum fisika dasar demi efisiensi (yang meragukan). Setiap pagi, Purnomo dan Leherbert memulai perjalanan epik mereka menuju kantor di Distrik Administrasi Angka Ganjil, menaiki Gravi-Bus, kendaraan umum yang melaju dengan kombinasi aneh antara levitasi magnetik dan pantulan kuantum tak terduga. Di sinilah peran Leherbert menjadi vital, bukan hanya sebagai penuntut bekal, tapi juga sebagai jangkar pribadi Purnomo dalam kekacauan kinetik Klandestia.
+
+## ## Diagnosis Pagi dan Resep Getar
+
+Pagi itu dimulai seperti biasa. Pukul 06:03, Purnomo meletakkan Leherbert di atas meja dapur yang steril. Ia menunggu. Setelah hening selama tepat dua belas detik, Leherbert bergetar lembut tiga kali, diikuti jeda, lalu dua getaran pendek, dan diakhiri dengan sensasi hangat samar yang menjalar di permukaannya. Purnomo mengangguk paham. "Ah, Nasi Goreng Petai Aroma Kayu Manis dengan Telur Mata Sapi Setengah Matang di sisi kiri, dan acar timun berbentuk jajar genjang," gumamnya. Leherbert sedikit menghangat sebagai tanda konfirmasi.
+
+Meracik bekal untuk Leherbert (yang secara teknis akan dinikmati Purnomo, namun atas 'persetujuan' Leherbert) adalah sebuah seni. Petai harus dipilih yang tingkat kepahitannya berada di skala 7,2 Richter (skala kepahitan petai Klandestia yang terkenal rumit). Nasi gorengnya dimasak menggunakan minyak kelapa murni hasil perasan tangan robotik generasi ketiga, dan kayu manisnya harus berasal dari Pegunungan Bisikan Angin, digiling dengan alu peninggalan kakek buyutnya yang konon pernah dipakai untuk menumbuk meteorit kecil. Telur mata sapi harus memiliki kuning telur yang masih cair sempurna, namun putihnya sudah matang merata, sebuah keseimbangan delikat yang Purnomo kuasai setelah 347 kali percobaan gagal. Acar timun berbentuk jajar genjang adalah tantangan tersendiri, membutuhkan penggaris khusus dan pisau bedah mikro.
+
+Sementara Purnomo sibuk berjibaku dengan geometri timun, ia merasakan getaran intermiten dari Leherbert. Getaran peringatan. Purnomo melirik kalender di dinding dapurnya. "Astaga, hari ini Gravi-Bus jalur 7 akan melewati Zona Gravitasi Anomali Sektor Gama," desahnya. Zona tersebut terkenal karena fluktuasi gravitasinya yang liar, mampu membuat isi perut bertukar tempat dengan isi pikiran dalam hitungan milidetik. Ini berarti Leherbert membutuhkan 'kalibrasi' ekstra. Purnomo membuka laci rahasia, mengeluarkan sebotol kecil berisi bubuk berkilauan – Serbuk Stabilitas Nebula Minor, rempah langka yang hanya bisa didapatkan dari Pasar Gelap Aksesori Emosional di Lorong Gema Klandestia. Menaburkan sejumput kecil serbuk itu ke dalam nasi goreng adalah langkah terakhir sebelum kotak bekal disegel vakum. Leherbert mengeluarkan dengungan puas yang rendah.
+
+## ## Perjalanan Menuju Episentrum Kekacauan Terkendali
+
+Pukul 07:11, Purnomo berdiri di halte Gravi-Bus, Leherbert terpasang nyaman di lehernya. Kotak bekal tergenggam erat di tangan kanan. Halte itu sendiri sedikit miring hari ini, mungkin akibat pergeseran lempeng tektonik trotoar semalam. Gravi-Bus jalur 7 tiba dengan bunyi 'WHOOMPH' lembut, diikuti serangkaian dentuman kecil saat sistem pantulan kuantumnya menyesuaikan diri dengan gravitasi lokal halte yang sedikit aneh.
+
+Memasuki Gravi-Bus adalah seperti memasuki mesin cuci raksasa yang sedang dalam siklus peras, namun dengan interior yang mencoba terlihat menenangkan dengan warna pastel dan musik instrumental yang nadanya selalu sedikit meleset. Purnomo segera mencari tempat duduk di dekat jendela anti-gravitasi, posisi strategis yang telah ia kalkulasi berdasarkan pola pantulan rata-rata bus. Leherbert segera bekerja, mengeluarkan medan peredam getaran subtil yang membuat Purnomo tetap tegak lurus relatif terhadap lantai bus, meskipun bus itu sendiri sedang melakukan manuver jungkir balik tiga perempat untuk menghindari kawanan burung merpati robot yang terbang terlalu rendah.
+
+"Selamat pagi, Pak Purnomo!" Sebuah suara ceria yang agak terlalu dekat menyentak Purnomo. Itu Bu Susi dari departemen Akuntansi Imajinatif, matanya yang besar berbinar penuh rasa ingin tahu, tertuju pada Leherbert. "Bantal Bapak tampak... lebih berisi hari ini?"
+
+Purnomo tersenyum tipis, senyum yang telah ia latih untuk menyembunyikan fakta bahwa bantalnya baru saja mengomunikasikan ketidaksukaannya pada parfum Bu Susi (aroma melon campur kamper) melalui serangkaian getaran mikro yang hanya ia rasakan. "Hanya ilusi optik, Bu Susi. Mungkin karena efek Zona Gravitasi Anomali yang akan kita lewati," jawab Purnomo, berharap itu cukup untuk mengalihkan perhatian.
+
+"Oh, Zona Gama ya? Saya dengar kemarin ada yang bekalnya sampai terlempar keluar jendela dan mendarat di topi walikota," Bu Susi terkikik. "Untung saya bawa bekal biskuit energi saja. Praktis!" Ia menepuk tasnya yang berbentuk seperti buah durian logam.
+
+Purnomo hanya mengangguk sopan, sementara Leherbert sedikit menegang di lehernya. Biskuit energi? Leherbert menganggap makanan seperti itu sebagai penghinaan terhadap seni kuliner. Sebuah getaran pelan, panjang, dan sedikit melankolis menjalar, yang Purnomo tafsirkan sebagai "Betapa rendahnya standar mereka."
+
+## ## Turbulensi Gastronomi di Zona Gama
+
+Saat Gravi-Bus memasuki Zona Gravitasi Anomali Sektor Gama, pengumuman otomatis berbunyi dengan suara robotik yang datar: "Perhatian penumpang. Memasuki Zona Gama. Disarankan untuk memikirkan hal-hal yang ringan dan tidak berbobot, seperti kapas atau janji politisi. Nikmati perjalanannya."
+
+Seketika, interior bus terasa melayang. Pena Bu Susi terlepas dari genggamannya dan mulai menari-nari lambat di udara. Beberapa penumpang yang tidak siap mulai melayang tak terkendali, tertawa atau menjerit kecil. Purnomo, berkat Leherbert, tetap kokoh di kursinya, meskipun ia merasakan tarikan aneh di ujung rambutnya. Leherbert mulai berdenyut dengan ritme yang stabil, medan peredamnya bekerja keras melawan fluktuasi gravitasi yang semakin liar.
+
+Tiba-tiba, bus menghantam 'lubang' gravitasi. Semua benda yang tidak terikat, termasuk Bu Susi yang sedang mencoba menangkap penanya, terlempar ke langit-langit bus dengan bunyi 'gedebuk' lembut, lalu jatuh kembali saat gravitasi normal pulih sesaat. Namun, guncangan itu berefek aneh pada Leherbert. Bantal itu mulai bergetar hebat, tidak terkendali, dan mengeluarkan semburat asap tipis berwarna ungu beraroma kayu manis yang kuat.
+
+"Leherbert!" Purnomo panik. Ia memeriksa kotak bekalnya – masih aman. Tapi Leherbert jelas sedang tidak baik-baik saja. Serbuk Stabilitas Nebula Minor sepertinya bereaksi tak terduga dengan anomali gravitasi tingkat tinggi. Getarannya semakin kencang, hampir seperti sedang kejang.
+
+"Pak Purnomo, bantal Anda berasap!" seru Bu Susi dari posisi terbaliknya di langit-langit (gravitasi kembali melemah). Matanya membelalak.
+
+Purnomo berpikir cepat. Ia ingat pernah membaca di manual perawatan Leherbert (sebuah pamflet lusuh yang ia temukan terselip di lapisan dalamnya saat pertama kali membelinya di Pasar Gelap) bahwa kondisi darurat seperti ini memerlukan 'intervensi sensorik spesifik'. Ia merogoh sakunya, mengeluarkan sebungkus kecil kerupuk udang berbentuk bintang, camilan darurat yang selalu ia bawa. Dengan tangan gemetar, ia mendekatkan kerupuk itu ke 'area reseptor' Leherbert (sebuah jahitan kecil yang sedikit menonjol di sisi kanan).
+
+Leherbert sejenak berhenti bergetar. Ia mengeluarkan bunyi 'kriuk' internal yang samar saat Purnomo menempelkan kerupuk. Asap ungu mulai menipis. Getarannya melambat menjadi dengungan normal. Krisis tampaknya teratasi, tepat saat Gravi-Bus keluar dari Zona Gama dengan sentakan terakhir yang membuat semua orang kembali ke posisi semula (atau posisi baru yang sama membingungkannya).
+
+Bu Susi mendarat kembali di kursinya dengan kurang anggun. Ia menatap Purnomo dengan campuran antara ngeri dan takjub. "Pak Purnomo... Anda... memberi makan bantal Anda?"
+
+Purnomo merapikan kerahnya, berusaha terlihat setenang mungkin. "Hanya prosedur standar kalibrasi pasca-turbulensi, Bu Susi," jawabnya datar. "Bantal ini dilengkapi fitur penyerapan aroma kinetik. Kerupuk udang menetralkan residu partikel Gama." Penjelasan itu terdengar cukup ilmiah dan membingungkan untuk menghentikan pertanyaan lebih lanjut. Leherbert sedikit menghangat di lehernya, sebuah apresiasi bisu atas penyelamatan cepat dan alasan yang dibuat-buat itu.
+
+## ## Harmoni Bekal di Meja Kerja
+
+Tiba di kantor Distrik Administrasi Angka Ganjil, suasana kembali normal – setidaknya senormal mungkin di Klandestia Metropolis. Purnomo meletakkan Leherbert dengan hati-hati di sandaran kursinya, memberinya tepukan lembut. Bantal itu merespons dengan getaran kepuasan yang tenang.
+
+Jam makan siang tiba tepat pukul 12:00. Purnomo membuka kotak bekalnya dengan khidmat. Aroma Nasi Goreng Petai Kayu Manis menguar, bercampur samar dengan sisa-sisa wangi Serbuk Stabilitas Nebula Minor dan kerupuk udang darurat. Telur mata sapi masih sempurna, acar timun jajar genjangnya tetap presisi. Ia mulai makan dengan perlahan, menikmati setiap suap.
+
+Dari sudut matanya, ia melihat Bu Susi memperhatikannya dari balik kubikelnya, pura-pura sibuk dengan tumpukan formulir pajak imajiner. Purnomo hanya tersenyum dalam hati. Biarlah orang lain menganggapnya eksentrik. Mereka tidak akan pernah mengerti hubungan simbiosis unik antara seorang pegawai teliti dan bantal lehernya yang berselera tinggi. Mereka tidak akan pernah tahu kepuasan menaklukkan kekacauan Klandestia setiap pagi, berbekal nasi goreng yang tepat dan medan peredam getaran personal.
+
+Saat suapan terakhir nasi goreng tandas, Leherbert mengeluarkan getaran lembut, panjang, dan hangat. Itu adalah getaran kepuasan tertinggi, setara dengan tepuk tangan meriah dari penonton konser musik klasik yang sangat pemilih. Purnomo menyandarkan kepalanya ke Leherbert sejenak, merasakan kehangatan dan dukungan familiar itu. Hari ini, misi bekal dan perjalanan berhasil diselesaikan. Besok, entah menu apa lagi yang akan diminta Leherbert, dan anomali apa lagi yang akan dihadirkan Klandestia. Tapi Purnomo Kuncoro siap. Selama ada Leherbert dan resep yang tepat, ia bisa menghadapi apa saja. Bahkan mungkin acar timun berbentuk dodekahedron, jika memang itu yang diinginkan sang bantal. Ia menutup kotak bekalnya yang kosong dengan bunyi klik yang memuaskan. Sebuah simfoni kecil untuk akhir makan siang yang absurd namun memuaskan.
+
+---
+**Illustration:** "A slightly disheveled Indonesian man, Purnomo Kuncoro, sitting rigidly upright on a chaotically tilted bus seat inside a wildly bouncing Gravi-Bus. His blue neck pillow, Leherbert, is emitting faint purple smoke with a cinnamon scent. He is calmly holding a star-shaped shrimp cracker near the pillow. Outside the window, the cityscape of Klandestia Metropolis is visible at odd angles, with floating robotic pigeons. Another passenger, Bu Susi, is momentarily stuck upside down on the ceiling, looking shocked at Purnomo feeding his pillow."

@@ -1,0 +1,40 @@
+# Kegemparan Gula di Ketinggian Tiga Meter
+
+## Epilog yang Lengket
+
+Mari kita mulai dari akhir, karena di situlah biasanya kekacauan paling menarik untuk diamati, seperti menonton tayangan ulang gol bunuh diri yang spektakuler. Festival Manisan Tahunan "Gula Gempita" edisi ke-17 berakhir bukan dengan tepuk tangan meriah atau perut kenyang bahagia, melainkan dengan pemandangan yang menyerupai medan perang pasca-serangan batalion permen kapas.
+
+Gula kapas berwarna merah muda dan biru langit, yang tadinya merupakan mahakarya setinggi dua meter bernama "Mont Blanc Manis", kini tersebar dalam gumpalan-gumpalan lengket di atas paving block, rambut pengunjung yang malang, dan bahkan janggut Pak RT yang entah bagaimana bisa tersangkut di stan jus tebu. Chef Antoine Dubois, sang maestro pencipta Mont Blanc Manis, duduk bersimpuh di tengah reruntuhan karyanya, meratap dalam bahasa Prancis yang campur aduk dengan keluhan tentang ketidakadilan kosmik dan kualitas benang gula yang kini terdegradasi.
+
+Ibu Siti, ketua panitia yang terkenal dengan efisiensi tingkat militernya, berlarian dengan clipboard dan pulpen, mencoba mendata kerusakan sambil sesekali meniup peluit untuk menenangkan kerumunan yang lebih tampak bingung daripada panik. Di pelukannya, seekor anjing pudel putih bernama Princess Fluffernutter III gemetar hebat, bulunya kini berwarna pelangi akibat kontaminasi gula kapas. Dan tinggi di atas segalanya, tersangkut di dahan pohon beringin keramat desa, sebuah balon udara mainan berwarna merah terang bergoyang lembut ditiup angin, seolah mengejek tragedi lengket di bawahnya. Pertanyaannya bukanlah *apa* yang terjadi, melainkan *bagaimana* sebuah balon mainan dan obsesi pada gula bisa memicu kekacauan semanis ini?
+
+## Detik-Detik Menuju Lengket Massal
+
+Jika kita memutar waktu beberapa menit sebelum bencana gula kapas melanda, kita akan melihat momen krusial yang menjadi katalisatornya. Balon udara mainan merah terang itu, yang sebelumnya berada dalam genggaman seorang bocah laki-laki yang kini menangis di pelukan ayahnya, Budi, terlepas dan memulai penerbangan solonya yang tak terencana.
+
+Didorong oleh hembusan angin sore yang iseng dan mungkin sedikit rasa ingin tahu aerodinamis, balon itu melayang dengan anggun, melewati stan es goyang, menghindari tipis tiang bendera panitia, dan kemudian—oh, takdir yang kejam—mengarah tepat ke puncak Mont Blanc Manis karya Chef Antoine.
+
+Di bawah, Princess Fluffernutter III, yang memiliki sejarah panjang salah mengidentifikasi objek bulat berwarna cerah sebagai mainan lempar pribadi, melihat balon itu sebagai undangan bermain yang tak tertahankan. Dengan gonggongan penuh semangat yang lebih mirip pekikan elang mini, ia melesat dari pangkuan Ibu Siti (yang sedang sibuk menghitung ulang jumlah kupon doorprize), melompati tumpukan donat kentang, dan meluncur bagai torpedo berbulu menuju mahakarya gula Chef Antoine, dengan pandangan terfokus pada balon merah yang melayang turun. Lompatannya, yang secara teknis mengesankan untuk seekor pudel, membawanya mendarat tepat di tengah struktur gula kapas yang rapuh itu.
+
+Chef Antoine, yang sedang memberikan sentuhan akhir berupa taburan glitter perak yang bisa dimakan, hanya bisa menjerit "Non!" dengan nada yang menyayat hati sebelum mahakaryanya runtuh seperti kerajaan biskuit yang terkena gempa bumi mini. Gula kapas meledak ke segala arah, menciptakan badai manis yang menempel pada apa saja dan siapa saja dalam radius lima meter. Termasuk, tentu saja, Princess Fluffernutter III dan Ibu Siti yang mencoba menangkapnya.
+
+## Akar Masalah yang Terlilit Kabel
+
+Tapi bagaimana balon itu bisa lepas? Ah, di sinilah ironi birokrasi festival kecil berperan. Budi, ayah si bocah pemilik balon, sedang menikmati es cendol ketika kakinya tersangkut sesuatu yang tidak seharusnya ada di sana: sebuah kabel sound system berwarna oranye terang yang melintang seenaknya di jalur pejalan kaki. Kabel ini, bagian dari sistem tata suara yang dipasang oleh tim panitia di bawah pengawasan ketat Ibu Siti (yang bersikeras menggunakan skema warna oranye agar "terlihat jelas", sebuah klaim yang kini tampak sangat optimis), menjadi penyebab Budi kehilangan keseimbangan sejenak.
+
+Dalam sepersekian detik kehilangan kontrol motorik itu, tali balon udara mainan terlepas dari genggaman anaknya. Sebuah insiden kecil, sepele, bahkan mungkin lucu jika tidak terjadi di dekat sebuah struktur gula kapas setinggi dua meter yang dijaga oleh seorang koki Prancis temperamental dan seekor pudel hiperaktif. Ibu Siti, jika ditanya nanti, mungkin akan menyalahkan vendor kabel atau bahkan standar keselamatan pemasangan kabel nasional, tapi kenyataannya, kabel itu ada di sana karena keputusannya untuk menempatkan speaker tambahan di dekat stan cendol demi "penyebaran suara yang optimal". Optimal untuk menyebabkan bencana, tampaknya.
+
+## Prolog yang Terlalu Manis dan Berangin
+
+Sebelum tragedi lengket ini, Festival "Gula Gempita" berjalan seperti biasa. Aroma wafel, donat, dan gulali berputar di udara, menciptakan lapisan atmosfer yang manis dan sedikit memabukkan. Chef Antoine Dubois, bintang tamu tahun ini, telah bekerja tanpa henti selama dua hari untuk membangun Mont Blanc Manis-nya, sebuah proyek ambisius yang menurutnya akan "merevolusi persepsi dunia tentang gula kapas". Ia menjaga kreasinya dengan kewaspadaan seekor naga yang menjaga harta karun, mengusir siapa saja yang mendekat dengan tatapan tajam dan semprotan air (yang anehnya selalu dibawanya).
+
+Ibu Siti, dengan efisiensinya yang legendaris, memastikan semuanya berjalan sesuai jadwal, meskipun jadwalnya sendiri tampak lebih rumit daripada diagram sirkuit pesawat ruang angkasa. Budi dan keluarganya hanyalah pengunjung biasa, mencoba menikmati sore yang cerah dengan membeli balon udara mainan dari seorang penjual keliling yang anehnya juga menjual pistol air mainan dengan kekuatan semprotan yang mencurigakan—detail yang tampaknya tidak penting saat itu. Ah, betapa naifnya kita di masa lalu yang belum lengket.
+
+## Kesimpulan yang Basah dan Tidak Memuaskan
+
+Jadi, kembali ke masa kini yang lengket. Bagaimana orang-orang bisa basah kuyup di tengah bencana gula kapas? Ternyata, dalam kepanikan awal, seseorang (saksi mata tidak konsisten, tetapi beberapa menunjuk pada Chef Antoine yang putus asa) mencoba "menyelamatkan" sisa-sisa Mont Blanc Manis atau mungkin hanya mencoba menghalau Princess Fluffernutter III dengan meraih benda terdekat yang bisa disemprotkan: pistol air super kuat milik penjual balon tadi. Hasilnya adalah semburan air dahsyat yang tidak mengenai si pudel atau balon, tetapi malah mengenai sekelompok pengunjung yang sedang mencoba selfie dengan latar belakang kekacauan, serta Pak RT yang sedang lewat.
+
+Pada akhirnya, tidak ada yang benar-benar bisa disalahkan secara tunggal. Apakah ini salah balon udara mainan yang memiliki aerodinamika tak terduga? Atau pudel yang terlalu antusias? Kabel sound system yang dipasang sembrono? Obsesi seorang koki pada gula? Atau pistol air yang terlalu kuat? Mungkin ini semua adalah konspirasi kosmik yang dirancang untuk mengingatkan kita bahwa bahkan hal semanis gula pun bisa menjadi sumber kekacauan yang luar biasa lengket dan sedikit basah. Ibu Siti masih mencatat, Chef Antoine masih meratap, Budi mencoba membersihkan pudelnya, dan balon merah itu masih tergantung di pohon, saksi bisu dari hari ketika Gula Gempita benar-benar menjadi gempita.
+
+---
+**Illustration:** "A chaotic scene at a food festival: sticky pink and blue cotton candy is splattered everywhere, clinging to people's hair and clothes. A distraught French chef in a tall hat sits amidst the sugary wreckage. A panicked woman in a committee uniform tries to control the crowd while holding a rainbow-colored poodle. High above, stuck in a large tree, a single red toy hot air balloon sways gently. Some people in the background are inexplicably soaking wet. The overall mood is absurdly disastrous yet comical."

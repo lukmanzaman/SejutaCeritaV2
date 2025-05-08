@@ -1,0 +1,48 @@
+# Perburuan Umbi Paling Bahagia Sedunia
+
+### Sebuah Obsesi yang Agak Lembab
+
+Algernon Pootle percaya pada kebahagiaan abadi. Bukan jenis kebahagiaan yang datang dari kepuasan batin atau hubungan yang bermakna, tentu saja tidak. Itu terlalu rumit dan membutuhkan terlalu banyak introspeksi, sesuatu yang dihindari Algernon seperti ia menghindari sayuran hijau dan tagihan pajak. Kebahagiaan abadi versi Algernon, yang ia simpulkan setelah membaca tiga setengah novel roman murahan dan sebuah pamflet tentang feng shui kamar mandi, dapat dicapai melalui kepemilikan satu benda spesifik: Jamur Truffle Kebahagiaan Abadi Legendaris dari Hutan Keluh Kesah.
+
+Jamur ini, menurut legenda yang lebih banyak didengar di kedai kopi pinggiran daripada di jurnal mikologi terkemuka, tidak hanya memiliki aroma paling memabukkan di dunia (deskripsi aromanya bervariasi dari "surga yang terkubur" hingga "kaki malaikat yang baru dicuci"), tetapi juga memiliki kemampuan mistis untuk memberikan kebahagiaan permanen kepada pemiliknya. Algernon, yang tingkat kebahagiaan hariannya berfluktuasi antara "sedikit kesal karena kaus kakinya tidak cocok" dan "sangat kesal karena alam semesta tampaknya berkomplot melawannya secara pribadi," melihat truffle ini sebagai tiket emasnya.
+
+Untuk membantunya dalam misi suci ini, Algernon memiliki Penelope. Penelope adalah seekor babi. Bukan sembarang babi, pikiran Anda, tetapi seekor babi Kune Kune berambut lebat yang, menurut Algernon, memiliki hubungan spiritual yang mendalam dengan bumi dan kemampuan luar biasa untuk mendeteksi getaran kebahagiaan subterranean. Kenyataannya, Penelope lebih tertarik pada genangan lumpur berkualitas tinggi dan sisa-sisa sandwich keju yang mungkin jatuh dari saku Algernon. Namun, Algernon menafsirkan setiap dengusan dan kibasan ekor Penelope sebagai wawasan mendalam tentang lokasi truffle atau kondisi metafisik alam semesta. Interpretasi ini biasanya salah.
+
+### Memasuki Hutan Penuh Keluhan (dan Lumpur)
+
+Perjalanan dimulai setelah Algernon mendapatkan peta compang-camping dari Madam Zuzu, seorang wanita eksentrik yang tinggal di tepi Hutan Keluh Kesah dan mengaku sebagai "Konsultan Truffle Tersertifikasi" (sertifikasinya dicetak di bagian belakang menu restoran pizza lokal). Peta itu digambar dengan krayon ungu di atas serbet kertas dan tampak lebih seperti coretan anak kecil yang bosan daripada panduan kartografi yang andal. Tapi Algernon, dibutakan oleh prospek kebahagiaan abadi (dan mungkin sedikit oleh asap dari dupa beraroma pinus yang dibakar Madam Zuzu), menerimanya sebagai Injil.
+
+Hutan Keluh Kesah dinamai demikian bukan karena pohon-pohonnya sering mengeluh – meskipun beberapa ilmuwan botani dengan terlalu banyak waktu luang pernah mencoba membuktikannya – tetapi karena siapa pun yang masuk cenderung keluar dengan daftar keluhan baru yang jauh lebih panjang dari daftar belanjaan mingguan seorang ibu rumah tangga yang panik. Medannya adalah campuran berbahaya antara akar pohon yang tampaknya sengaja diletakkan untuk menjegal, lumpur yang memiliki daya hisap sebuah lubang hitam mini, dan kabut tebal yang membuat arah mata angin terasa seperti konsep teoretis belaka.
+
+"Penelope, sayangku," kata Algernon, menepuk-nepuk sisi berlumpur babi itu setelah mereka tersandung untuk ketujuh belas kalinya dalam satu jam. "Apakah kau merasakan aura kebahagiaan di dekat sini? Mungkin di balik semak berduri yang tampak mengancam itu?"
+
+Penelope mendengus. Algernon mengangguk penuh pengertian. "Ah, benar juga. Terlalu jelas. Pasti sebuah tipuan alam. Truffle Kebahagiaan Abadi tidak akan bersembunyi di tempat yang begitu kentara. Ia pasti berada di tempat yang paling tidak terduga, seperti di bawah tumpukan daun busuk yang baunya mengingatkanku pada kaus kaki olahragaku yang terlupakan."
+
+Mereka melanjutkan perjalanan, dipandu oleh interpretasi Algernon yang semakin kreatif terhadap perilaku Penelope. Ketika Penelope berhenti untuk menggaruk punggungnya di pohon ek tua, Algernon menyimpulkannya sebagai "Meditasi Pohon untuk Mempertajam Indra Keenam." Ketika Penelope mencoba memakan jamur merah berbintik putih yang tampak mencurigakan, itu adalah "Tes Keberanian Alamiah untuk Menguji Kelayakan Sang Pencari." Ketika Penelope tertidur di genangan lumpur, itu jelas "Komuni Mendalam dengan Energi Bumi untuk Mengkalibrasi Lokasi Truffle." Algernon membawa serta alat andalannya: 'Detektor Kebahagiaan Personal 3000', sebuah perangkat rumit terbuat dari kaleng biskuit tua, antena radio rusak, dan beberapa kristal berwarna cerah yang ia beli dari saluran belanja televisi larut malam. Alat itu hanya berdengung pelan secara konstan, yang menurut Algernon menandakan "tingkat kebahagiaan latar belakang alam semesta yang stabil namun kurang memuaskan."
+
+### Aroma Kebahagiaan yang Meragukan
+
+Setelah berhari-hari berjalan berputar-putar (Algernon bersikeras itu adalah "spiral pencarian suci"), sesuatu yang luar biasa terjadi. Penelope, yang biasanya hanya tertarik pada prospek makanan atau lumpur, tiba-tiba mulai menggali dengan semangat yang belum pernah terjadi sebelumnya di pangkal sebuah pohon birch yang tampak biasa saja. Hidungnya berkedut, dan ia mengeluarkan serangkaian dengusan gembira yang, bahkan bagi Algernon, terdengar lebih otentik dari biasanya.
+
+Detektor Kebahagiaan Personal 3000 di tangan Algernon mulai bergetar hebat dan mengeluarkan suara *bip-bip-bip* yang panik, mirip alarm mobil yang kesal. "Ini dia!" seru Algernon, matanya berbinar. "Penelope, kau berhasil! Kebahagiaan abadi sudah di depan mata!"
+
+Dengan hati-hati, Algernon mulai membantu Penelope menggali. Tanah di situ lembab dan gelap. Dan kemudian, muncullah ia. Truffle itu. Ukurannya sebesar buah kelapa kecil, permukaannya kasar dan berwarna hitam legam. Namun, aromanya... oh, aromanya. Itu bukan aroma tanah yang kaya atau musk yang memabukkan seperti yang digambarkan legenda. Baunya lebih mirip campuran kompleks antara kaus kaki basah yang terfermentasi, lavender sintetis, sedikit keju Roquefort yang sudah lewat tanggal kedaluwarsa, dan samar-samar seperti pembersih toilet aroma pinus.
+
+Algernon ragu sejenak. "Apakah ini... kebahagiaan?" gumamnya. Detektor Kebahagiaan Personal 3000 sekarang mengeluarkan suara melengking tinggi yang menyakitkan telinga.
+
+Dengan gemetar, Algernon mengulurkan jari untuk menyentuh permukaan truffle aneh itu. Begitu ujung jarinya bersentuhan dengan kulit kasarnya, sensasi aneh menjalari tubuhnya. Bukan gelombang kebahagiaan euforik, bukan pencerahan spiritual. Melainkan dorongan yang sangat kuat, sangat mendesak, untuk... merapikan.
+
+Ya, merapikan. Tiba-tiba, tumpukan daun gugur yang berserakan di lantai hutan tampak sangat tidak teratur baginya. Ranting-ranting patah terlihat berantakan. Batu-batu kerikil tidak tersusun secara simetris. Algernon merasakan kepuasan yang aneh dan mendalam saat ia mulai memunguti daun-daun, memisahkannya berdasarkan warna (kuning kecoklatan, coklat tua, coklat dengan bercak hitam), dan menumpuknya dengan rapi.
+
+Sementara Algernon sibuk dengan proyek barunya menata ulang estetika hutan, Penelope terus menggali dengan gembira di samping "truffle" itu. Dengan sebuah *slurp* yang memuaskan, hidungnya menembus lapisan tanah terakhir dan menemukan sumber sebenarnya dari aroma aneh dan kebahagiaan Algernon yang baru ditemukan: sebuah pipa saluran pembuangan tua yang sedikit retak, mengalirkan cairan berwarna pelangi yang berbau tajam. Rupanya, pipa itu berasal dari reruntuhan pabrik parfum eksperimental yang ditinggalkan beberapa mil di hulu, yang terkenal karena mencoba menciptakan aroma "Kepuasan Birokratis" dan "Ketenangan Mengisi Formulir Pajak."
+
+### Dan Mereka Hidup... Yah, Begitulah
+
+Algernon tidak pernah merasakan kebahagiaan yang lebih murni. Bukan kebahagiaan riang gembira, tapi kebahagiaan yang tenang dan teratur dari pekerjaan yang dilakukan dengan baik. Ia menemukan panggilannya: menjadi Penata Daun Profesional Hutan Keluh Kesah. Ia menghabiskan hari-harinya menyusun mosaik daun, merapikan ranting, dan memastikan setiap batu kerikil berada di tempat yang tepat.
+
+Penelope? Ia menemukan surga pribadinya sendiri. Pipa bocor itu menciptakan genangan lumpur baru yang hangat dan beraroma aneh, tempat yang sempurna untuk berkubang dan merenungkan misteri kehidupan (atau mungkin hanya memikirkan makan malam).
+
+Madam Zuzu, jika ia pernah lewat dan melihat pemandangan ini, mungkin akan tertawa terbahak-bahak, mengakui bahwa peta itu hanyalah cara isengnya untuk menyingkirkan serbet bekas. Tapi Algernon tidak akan peduli. Ia telah menemukan "happily ever after"-nya, meskipun bentuknya sedikit berbeda dari yang ia bayangkan. Ternyata, kebahagiaan abadi itu memang subjektif. Kadang-kadang, ia berbau seperti lavender basi dan melibatkan banyak pekerjaan merapikan daun. Dan kadang-kadang, ia hanya berupa genangan lumpur yang sempurna. Siapa yang bisa bilang mana yang lebih baik?
+
+---
+**Illustration:** "An absurdly detailed scene in a misty, slightly gloomy forest. In the foreground, a middle-aged man (Algernon Pootle) wearing slightly mismatched clothes is meticulously arranging fallen leaves into neat piles sorted by color, a look of intense concentration and odd satisfaction on his face. Beside him, a plump, hairy pig (Penelope) wallows blissfully in a puddle of iridescent, rainbow-colored mud leaking from a cracked pipe disguised partially by tree roots. A strange device made of a biscuit tin and antenna lies discarded nearby, emitting a faint puff of smoke. The overall mood should be comically serene and utterly bizarre."

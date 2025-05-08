@@ -1,0 +1,50 @@
+# Matahari Manis Bapak Purnomo
+
+## Tentang Pensiun Energi dan Ambisi Kecap
+
+Bapak Purnomo bukanlah tipe orang yang Anda harapkan akan memulai revolusi energi terbarukan dari garasi rumahnya yang dipenuhi tumpukan koran bekas dan koleksi botol kecap manis antik (sebuah hobi yang, harus diakui, agak spesifik). Setelah bertahun-tahun mengabdikan diri pada seni mengarsipkan dokumen di Departemen Kelupaan Permanen—sebuah instansi pemerintah yang keberadaannya sering dilupakan bahkan oleh pegawainya sendiri—Pak Purnomo memutuskan bahwa masa pensiunnya akan diisi dengan sesuatu yang lebih… *berkilau*.
+
+Keputusan untuk memasang panel surya di atap rumah tipe 36-nya bukan didorong oleh kesadaran lingkungan yang mendalam atau keinginan menyelamatkan penguin di kutub yang entah bagaimana selalu tampak sedih di iklan layanan masyarakat. Motifnya jauh lebih mulia dari itu: mengalahkan Bu Wati, tetangga sebelah rumahnya yang baru saja membeli mesin pembuat kopi seharga sepeda motor dan tak henti-hentinya mengunggah foto *latte art* buatannya yang, jujur saja, lebih mirip noda kopi acak daripada angsa anggun. Pak Purnomo bertekad menunjukkan siapa yang lebih *avant-garde* dalam hal teknologi rumah tangga. Panel surya, pikirnya, jelas lebih keren daripada busa susu.
+
+Pemasangan panel dilakukan oleh sebuah perusahaan bernama "Sinar Abadi Jaya Selamanya Mandiri Sentosa"—nama yang panjangnya berbanding terbalik dengan durasi garansi yang mereka tawarkan. Para teknisinya bekerja dengan efisiensi yang mencurigakan, menyelesaikan pemasangan dalam waktu kurang dari separuh waktu yang dibutuhkan Pak Purnomo untuk memutuskan merek kecap manis mana yang paling cocok untuk nasi goreng. Semuanya tampak sempurna. Terlalu sempurna.
+
+## Misteri Tagihan dan Investigasi Berbahan Dasar Karbohidrat
+
+Beberapa minggu berlalu. Matahari bersinar terik seperti biasanya di kompleks perumahan Griya Asri Tentram Damai Sejahtera (nama yang ironis mengingat seringnya terjadi perselisihan soal tempat parkir). Panel surya berkilauan gagah di atap rumah Pak Purnomo, memantulkan cahaya ke jendela kamar Bu Wati, yang mungkin dianggap Pak Purnomo sebagai bonus kecil. Namun, ada satu masalah fundamental: tagihan listriknya tidak menunjukkan penurunan yang signifikan. Angkanya masih sama menyebalkannya seperti bulan-bulan sebelumnya, hanya sedikit lebih rendah dari tagihan AC Bu Wati yang sepertinya menyala 25 jam sehari.
+
+Pak Purnomo, yang otaknya terlatih untuk menemukan ketidakberesan dalam tumpukan formulir rangkap tujuh, merasa ada yang tidak beres. Dia memulai investigasi pribadinya. Berbekal topi fedora usang (peninggalan masa mudanya saat bercita-cita jadi detektif swasta setelah menonton terlalu banyak film hitam-putih) dan kaca pembesar yang lensanya lebih sering dipakai untuk memeriksa tanggal kedaluwarsa botol kecap, dia naik ke atap.
+
+Dia menghabiskan berjam-jam di sana, di bawah tatapan matahari yang membakar dan pandangan kasihan dari kucing liar setempat. Dia mengukur sudut datang sinar matahari dengan busur derajat pinjaman dari cucunya. Dia membersihkan setiap inci panel dengan sikat gigi bekas yang bulunya sudah mekar, karena menurut logikanya, "Presisi adalah kunci efisiensi, bahkan dalam kebersihan." Dia bahkan membuat diagram aliran foton yang sangat rumit di balik kertas bungkus nasi uduk semalam, lengkap dengan anotasi tentang kemungkinan adanya "kebocoran elektron kuantum akibat medan magnetik mesin kopi Bu Wati."
+
+Kecurigaannya pertama kali jatuh pada Bu Wati. Mungkinkah wanita itu, dengan kelicikan yang tersembunyi di balik senyum ramah dan aroma kopi mahalnya, secara diam-diam menyadap energi suryanya? Pak Purnomo mencoba melakukan pengintaian. Dia memanjat pohon jambu di depan rumahnya, bersembunyi di balik dedaunan lebat, dan mengarahkan teropong mainan peninggalan anaknya ke rumah Bu Wati. Sayangnya, karena lensa teropong itu terpasang terbalik, yang dia lihat hanyalah versi miniatur dan terbalik dari ruang tamunya sendiri, yang membuatnya pusing dan hampir jatuh dari pohon.
+
+Teori berikutnya lebih gelap: konspirasi korporat. Mungkin perusahaan listrik sengaja meretas panelnya agar tidak efisien? Atau mungkin perusahaan panel surya itu sendiri adalah bagian dari skema global untuk menjual harapan palsu tentang energi bersih? Dipenuhi amarah yang benar, dia duduk dan menulis surat protes sepanjang tujuh halaman. Karena kehabisan tinta pulpen dan merasa perlu melakukan aksi ramah lingkungan yang simbolis, dia meracik tinta sendiri dari campuran kecap manis kesayangannya (merek "Lele Terbang") dan bubuk arang sisa bakaran sate semalam. Surat itu, meskipun beraroma agak aneh, terasa sangat memuaskan untuk ditulis. Dia mengirimkannya ke alamat perusahaan panel surya, perusahaan listrik, dan untuk jaga-jaga, ke redaksi majalah misteri langganannya.
+
+Di tengah frustrasinya, saat sedang membersihkan panel untuk kesekian kalinya dengan sikat gigi keramatnya, matanya menangkap sesuatu yang ganjil. Sebuah kabel tipis berwarna cokelat tanah, yang jelas bukan bagian dari instalasi standar, menjulur dari salah satu sudut panel, meliuk-liuk di atas genteng, lalu menghilang ke arah… pohon mangga besar di halaman belakang rumahnya. Pohon mangga tua yang buahnya selalu kecil dan masam, tak peduli berapa banyak pupuk (atau siraman air cucian beras) yang diberikan.
+
+## Penemuan Lengket yang Mengubah Segalanya
+
+Dengan jantung berdebar (kombinasi antara penasaran dan efek kafein dari kopi instan yang diminumnya tadi pagi), Pak Purnomo mengikuti jalur kabel misterius itu. Kabel itu melilit batang pohon mangga seperti ular pemalu, lalu masuk ke sebuah celah tersembunyi di balik akar yang menonjol. Dengan hati-hati, dia menyibak dedaunan kering dan lumut yang menutupi celah itu.
+
+Di dalamnya, tersembunyi sebuah wadah plastik bekas cat tembok ukuran kecil. Dan di dalam wadah itu… ada cairan kental, hitam legam, berkilauan di bawah sinar matahari yang menerobos dedaunan. Cairan itu menetes perlahan dari ujung kabel yang terhubung entah bagaimana ke sistem internal panel surya. Aromanya samar-samar manis, dengan sedikit *hint* asam buah dan… sesuatu yang tak terlukiskan, seperti perpaduan antara karamel yang terbakar dan harapan masa pensiun yang damai.
+
+Pak Purnomo, didorong oleh naluri purba seorang kolektor kecap, mencolek sedikit cairan itu dengan ujung jarinya dan menjilatnya.
+
+Matanya terbelalak. Dunianya berhenti berputar sejenak. Rasa itu… kompleks, kaya, manisnya pas dengan sentuhan gurih yang dalam, dan ada *aftertaste* hangat yang anehnya mengingatkannya pada sinar matahari sore. Ini bukan sekadar cairan aneh. Ini… ini adalah kecap manis. Kecap manis terenak yang pernah dia cicipi seumur hidupnya, mengalahkan koleksi "Lele Terbang" edisi terbatasnya sekalipun.
+
+Sebuah bola lampu imajiner (yang ditenagai kecap manis, mungkin) menyala di atas kepala Pak Purnomo. Panel surya itu! Para teknisi dari "Sinar Abadi Jaya Selamanya Mandiri Sentosa" pasti salah memasang model. Ini bukan panel surya biasa. Ini pasti semacam prototipe bio-reaktor fotovoltaik eksperimental yang, melalui serangkaian proses fisika-kimia-biologi yang terlalu rumit untuk dipahami oleh otaknya yang terbiasa dengan formulir, mengubah getah pohon mangga yang tadinya tidak berguna menjadi nektar manis berwarna hitam ini, menggunakan energi matahari sebagai katalisatornya! Tagihan listriknya tidak turun drastis karena sebagian besar energi matahari dialihkan untuk… membuat kecap.
+
+## Era Baru Kecap Surya
+
+Awalnya, Pak Purnomo merasa sedikit kesal. Dia membeli panel surya untuk menghemat listrik dan pamer ke Bu Wati, bukan untuk membuka pabrik kecap rumahan. Tapi setelah mencicipi lagi kecap surya itu, kekesalannya menguap lebih cepat daripada air di genteng saat tengah hari. Ini adalah penemuan abad ini! Setidaknya, abad ini di kompleks Griya Asri Tentram Damai Sejahtera.
+
+Dia memutuskan untuk merahasiakan penemuannya. Biarlah dunia mengira dia hanya pensiunan biasa yang terobsesi dengan panel surya. Dia mulai 'memanen' kecapnya setiap sore, memindahkannya ke botol-botol bekas koleksinya. Dia bahkan mendesain label sendiri: "Kecap Manis Cap Surya Pagi - Dipanen Saat Matahari Tersenyum".
+
+Dia memberanikan diri menawarkan sebotol kecil kepada Bu Wati sebagai 'oleh-oleh dari eksperimen energi terbarukan'. Bu Wati, yang awalnya skeptis, mencicipinya dengan sesendok *croissant* sisa sarapannya. Ekspresinya berubah dari curiga menjadi takjub. "Ini… ini luar biasa, Pak Pur! Lebih enak dari sirup maple impor saya!" katanya. Bu Wati langsung memesan selusin botol dan menjadi pelanggan pertama sekaligus agen pemasaran tidak resmi Kecap Manis Cap Surya Pagi.
+
+Pak Purnomo kini menjalani kehidupan ganda. Siang hari, dia adalah pensiunan telaten yang sibuk 'mengoptimalkan' panel suryanya (baca: memastikan aliran getah mangga lancar dan membersihkan panel dengan sikat gigi untuk 'kemurnian rasa'). Malam hari, dia adalah maestro kecap misterius yang sibuk mengisi botol dan membalas pesan WhatsApp dari para tetangga yang ketagihan.
+
+Tagihan listriknya memang tidak pernah benar-benar turun. Tapi rekening banknya mulai menunjukkan tanda-tanda kehidupan yang tidak pernah terlihat selama dia bekerja di Departemen Kelupaan Permanen. Pak Purnomo telah menemukan pencerahan, dalam bentuk yang paling tidak terduga dan sedikit lengket. Dia tidak lagi peduli soal menjadi *avant-garde*. Dia hanya berharap pohon mangganya terus bergetah dan matahari terus bersinar manis.
+
+---
+**Illustration:** "A comical scene of an elderly Indonesian man, Pak Purnomo, wearing an old fedora and concentrating intensely while meticulously cleaning a single solar panel on his suburban house roof using a worn-out toothbrush. Next to him, a thin, inconspicuous cable snakes down from the panel towards a large mango tree in the background. A mischievous-looking cat watches him from the edge of the roof, looking utterly bewildered. The overall style should be quirky and slightly absurd, in the vein of Douglas Adams' book covers."

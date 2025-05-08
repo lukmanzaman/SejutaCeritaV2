@@ -1,0 +1,46 @@
+# Panduan Peramal Amatir Menuju Aviasi Pekarangan
+
+## Sebuah Pembelian Impulsif dan Penemuan Mengkilap
+
+Barnaby Bumble bukanlah tipe orang yang suka mengambil risiko. Hidupnya, yang sebagian besar dihabiskan sebagai penjaga mercusuar di tanjung paling membosankan di negeri itu (satu-satunya peristiwa menarik adalah ketika seekor burung camar mencoba mencuri topinya, dan gagal), berjalan dengan keteraturan metronom yang sedikit berkarat. Namun, pada suatu Selasa pagi yang cerah secara mencurigakan, sesuatu dalam dirinya bergeser. Mungkin karena teh paginya sedikit lebih kuat dari biasanya, atau mungkin karena iklan baris di koran lokal menjanjikan "Peluang Sekali Seumur Hidup untuk Memiliki Potongan Sejarah Penerbangan!". Apapun alasannya, sore itu Barnaby pulang membawa sebuah mesin jet bekas tipe GigaThrust 7000, yang dibelinya dari lelang barang rongsokan seharga tabungan pensiunnya dan kupon diskon pizza yang sudah kedaluwarsa.
+
+Mesin jet itu, harus diakui, sangat besar. Sangat, *sangat* besar. Ia memenuhi hampir seluruh halaman belakang rumah mungil Barnaby, ujung knalpotnya yang hangus menjulang canggung di atas pagar tetangga, Nyonya Higgins, yang terkenal alergi terhadap apa pun yang lebih besar dari pot bunga geranium miliknya. Barnaby sendiri agak terpesona. "Bentuknya seperti teko raksasa yang marah," gumamnya pada dirinya sendiri, sambil mengagumi lekukan logamnya yang kusam.
+
+Saat sedang melakukan inspeksi awal—yang melibatkan mengelap debu dengan kaos kaki lamanya dan mencoba mengintip ke dalam saluran bahan bakar menggunakan senter mainan cucunya—Barnaby menemukan sesuatu yang aneh. Tersangkut di salah satu pipa yang tampak penting, berkilauan redup di bawah cahaya senter yang berkedip-kedip, adalah sebuah bola kristal. Bukan bola kristal kecil murahan yang biasa dijual di toko suvenir, melainkan bola sebening air mata bidadari (jika bidadari memang menangis, dan air matanya berbentuk bola sempurna), dengan diameter sekitar dua puluh sentimeter. "Aneh," pikir Barnaby. "Aku tidak ingat memesan opsi tambahan bola kristal."
+
+## Interupsi Mistis dan Birokratis
+
+Penemuan bola kristal itu, seperti halnya mesin jet itu sendiri, tidak luput dari perhatian. Keesokan harinya, saat Barnaby sedang mencoba membersihkan bola itu menggunakan sikat gigi bekas (ia percaya bulu sikat yang lembut adalah kunci kebersihan optimal untuk artefak misterius) dan sedikit cairan pembersih jendela beraroma pinus, bel pintunya berdering dengan nada mendesak yang biasanya hanya digunakan oleh petugas pajak atau orang yang salah alamat.
+
+Di depan pintu berdiri seorang wanita berkaftan ungu berkilauan, dengan turban yang dihiasi bulu merak imitasi dan riasan mata yang bisa menyaingi aurora borealis. "Salam, wahai Penjaga Artefak!" serunya dengan suara serak dramatis. "Saya Madam Zoya, Peramal Tersohor Antar-RT, dan saya merasakan getaran kosmik yang kuat dari properti Anda!"
+
+Sebelum Barnaby bisa bertanya apakah getaran itu berasal dari mesin jet atau dari perutnya yang keroncongan, Madam Zoya sudah menerobos masuk. Matanya langsung tertuju pada bola kristal yang tergeletak di atas meja dapur, diapit oleh toples selai kosong dan katalog suku cadang mesin pemotong rumput. "Ah, itu dia! Orb Takdir! Pusaka keluarga saya yang hilang selama berabad-abad!" klaimnya, meskipun Barnaby cukup yakin bola itu paling banter baru hilang beberapa hari.
+
+Madam Zoya menjelaskan panjang lebar (sangat panjang, sebenarnya, sampai Barnaby mulai curiga wanita itu dibayar per kata) bahwa bola kristal itu bukan sembarang bola. Itu adalah "Naviglob Astral", alat kuno yang digunakan leluhurnya untuk meramal jalur penerbangan... burung dara pos. "Tapi kekuatannya bisa diadaptasi!" serunya, matanya berbinar menatap mesin jet di halaman. "Bayangkan potensinya!"
+
+Situasi menjadi semakin rumit ketika, tak lama setelah kedatangan Madam Zoya, seorang pria berkacamata tebal dengan setelan abu-abu yang tampak menyedihkan tiba. Dia memperkenalkan diri sebagai Reginald Piffle dari Departemen Barang Aneh dan Tidak Perlu (DBATP). "Kami menerima laporan," katanya datar, mengeluarkan map setebal batu bata, "mengenai adanya instalasi aviasi non-standar berukuran signifikan di zona residensial, ditambah laporan tentang objek sferis berkilauan yang berpotensi mengganggu kestabilan pasar properti lokal."
+
+Reginald kemudian memulai proses audit yang menyiksa, menanyakan serangkaian pertanyaan yang tampaknya tidak relevan, seperti "Apakah sikat gigi yang digunakan untuk membersihkan objek sferis tersebut telah didaftarkan sesuai Peraturan Kebersihan Benda Misterius No. 34B?" dan meminta Barnaby mengisi formulir rangkap lima mengenai "Niat Penggunaan Jangka Panjang untuk Struktur Logam Berbentuk Teko Marah".
+
+## Klimaks yang Tidak Terduga di Antara Kertas dan Kilauan
+
+Hari-hari berikutnya di rumah Barnaby menyerupai adegan dari komedi situasi yang ditulis oleh seseorang yang terlalu banyak minum kopi. Madam Zoya terus mencoba "meminjam" bola kristal itu, menggunakan berbagai penyamaran yang buruk (termasuk menyamar sebagai tukang kebun dengan kumis palsu yang miring dan petugas sensus populasi tupai). Reginald Piffle, sementara itu, berkemah di ruang tamu Barnaby, dikelilingi tumpukan formulir yang semakin tinggi, bersikeras bahwa semua harus sesuai prosedur sebelum ia bisa memutuskan apakah mesin jet itu "aneh yang dapat ditoleransi" atau "aneh yang memerlukan intervensi birokratis lebih lanjut".
+
+Barnaby sendiri, terjebak di antara peramal oportunis dan birokrat obsesif, hanya ingin menikmati masa pensiunnya dengan tenang, mungkin sambil menyortir koleksi label teh celup bekasnya yang berharga. Bola kristal itu sendiri tetap menjadi misteri. Barnaby mencoba berbagai metode untuk "mengaktifkannya", mulai dari membacakan ramalan cuaca dengan suara keras hingga mencoba memolesnya dengan jenis teh yang berbeda (hasilnya hanya bola kristal yang berbau Earl Grey).
+
+Klimaks terjadi pada suatu sore yang mendung, ketika Reginald sedang berjuang mengisi formulir XYZ-7b, "Laporan Investigasi Tingkat Lanjut Mengenai Potensi Kemilau Berlebih dari Objek Non-Geometris Standar". Dalam frustrasinya mencari kolom yang tepat untuk mencatat warna kaftan Madam Zoya ("Apakah 'ungu kosmik' adalah kategori warna resmi?"), ujung pulpen biro Reginald secara tidak sengaja menyenggol bola kristal yang tergeletak di dekat tumpukan formulir.
+
+Alih-alih menunjukkan masa depan atau jalur penerbangan burung dara, bola kristal itu berputar sedikit dengan bunyi *klik* yang memuaskan. Sesaat kemudian, sebuah panel tersembunyi di sisi mesin jet yang paling dekat dengan dapur terbuka dengan desisan hidrolik yang lembut.
+
+Madam Zoya ternganga. Reginald Piffle menjatuhkan pulpennya. Barnaby Bumble mendekat dengan hati-hati. Di dalam kompartemen rahasia itu, tersusun rapi dalam kantong-kantong plastik kedap udara, bukanlah emas, permata, atau bahkan teknologi alien. Melainkan koleksi lengkap label teh celup edisi terbatas dari seluruh penjuru dunia, termasuk seri "Teh Himalaya Fajar Menyingsing" tahun 1978 yang legendaris, yang selama ini hanya bisa diimpikan oleh Barnaby.
+
+Bola kristal itu ternyata bukan Orb Takdir atau objek sferis berkilauan yang mengganggu. Itu hanyalah kunci. Kunci yang sangat mewah dan tidak praktis untuk sebuah brankas berisi harta karun paling pribadi bagi Barnaby Bumble.
+
+## Kesimpulan yang Agak Berantakan
+
+Madam Zoya meninggalkan rumah Barnaby dengan gerutuan tentang "energi kosmik yang salah kalibrasi" dan "pasar mistis yang tidak bisa diandalkan". Reginald Piffle benar-benar bingung; tidak ada formulir standar untuk "Penemuan Koleksi Filatelik Teh di Dalam Perangkat Aviasi Pensiunan". Setelah bergumam tentang perlunya membentuk sub-komite baru, dia akhirnya pergi, membawa serta sebagian besar kebingungannya dan map-mapnya.
+
+Barnaby? Barnaby sangat bahagia. Mesin jet itu tetap berada di halamannya, menjadi monumen aneh bagi pembelian impulsifnya dan sekarang berfungsi ganda sebagai lemari pajangan paling aman (dan paling besar) untuk koleksi label tehnya. Nyonya Higgins masih mengeluh tentang pemandangan itu, tetapi Barnaby terlalu sibuk mengagumi kilau halus pada label teh Darjeeling edisi peraknya untuk peduli. Kadang-kadang, ia akan memoles bola kristal itu dengan sikat gigi bekasnya, bukan untuk mencari masa depan, tetapi hanya karena benda itu mengingatkannya bahwa kejutan paling aneh dalam hidup sering kali datang dalam bentuk yang paling tidak terduga, seperti label teh langka di dalam mesin jet bekas.
+
+---
+**Illustration:** "A whimsical scene in a suburban backyard dominated by a massive, slightly rusty jet engine. An elderly man (Barnaby) with a delighted expression is peering into an open compartment on the jet engine revealing rows of neatly arranged tea bag tags. Next to him, a woman in a flamboyant purple kaftan (Madam Zoya) looks utterly disgusted. A stiff-looking bureaucrat in a grey suit (Reginald) is standing bewildered, holding a pen and a ridiculously thick stack of forms, accidentally pointing the pen towards the crystal ball key still lodged near the compartment opening. The crystal ball itself glows faintly. The overall mood is absurdly cheerful chaos."

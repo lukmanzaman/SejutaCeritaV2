@@ -1,0 +1,44 @@
+# Peraturan Bungkus Batu Kota Kecil
+
+## Kota yang Terobsesi Batu dan Kertas
+
+Purbawangi adalah jenis kota yang namanya terdengar seperti baru saja ditemukan kemarin sore oleh komite penamaan yang sangat lelah, namun penduduknya akan bersikeras bahwa sejarahnya membentang kembali ke era ketika batu memutuskan untuk menjadi keras secara permanen. Kebanggaan utama Purbawangi—selain tim sepak bola lokalnya yang secara konsisten berhasil menghindari degradasi dengan selisih satu gol bunuh diri di pertandingan terakhir—adalah industri marmernya. Bukan sembarang marmer, tapi Marmer Purbawangi Asli™, yang terkenal karena warnanya yang abu-abu agak kecoklatan dengan bercak-bercak yang, jika Anda menatapnya cukup lama di bawah cahaya redup setelah makan malam yang terlalu berat, samar-samar bisa menyerupai wajah selebriti kelas C tahun 80-an.
+
+Namun, keunikan Purbawangi tidak terletak pada marmernya semata, melainkan pada Peraturan Kota Bab 17, Sub-bagian 4, Ayat 12a (revisi ketiga), yang mengatur tentang—dan ini benar-benar ada—pembungkusan wajib setiap lempengan, bongkahan, kerikil, atau debu marmer yang meninggalkan batas kota. Dan bukan dengan sembarang pembungkus. Oh, tidak. Harus menggunakan Kertas Kado Resmi Kota Purbawangi Tipe 7-Gamma: sebuah monstrositas visual berwarna kuning neon dengan motif berulang kucing oranye gemuk mengendarai sepeda roda tiga sambil membawa payung polkadot. Mengapa? Tidak ada yang benar-benar tahu. Legenda urban menyebutkan ini adalah hasil dari kesalahpahaman penerjemahan peraturan perdagangan antar-galaksi kuno, tapi teori yang lebih mungkin adalah bahwa keponakan walikota saat itu baru saja memulai bisnis percetakan kertas kado.
+
+## Seorang Pria dan Gulungan Kertasnya
+
+Di jantung operasi birokrasi yang membingungkan ini duduklah Barnaby Puttergill. Barnaby bukanlah pahlawan. Dia bahkan bukan tokoh sampingan yang menarik. Dia adalah tipe pria yang fotonya di kartu identitas pegawai terlihat lebih bersemangat daripada dirinya di kehidupan nyata. Pekerjaannya di Departemen Pembungkusan Marmer Kota (DPMK) adalah memastikan kepatuhan terhadap Ayat 12a. Tugasnya sehari-hari melibatkan pengukuran presisi lempengan marmer (hingga milimeter terdekat), penghitungan kebutuhan kertas kado Tipe 7-Gamma (dengan rumus algoritma yang melibatkan fase bulan dan harga kubis di pasar), dan pengawasan proses pembungkusan itu sendiri, yang seringkali membutuhkan tim yang terdiri dari enam orang kuat dan satu orang yang sangat pandai menggunakan selotip.
+
+Atasannya adalah Pak Sardjono, seorang pria yang tampaknya membangun seluruh kepribadiannya di sekitar dasi kupu-kupu yang terlalu kencang dan keyakinan teguh bahwa formulir yang diisi dengan benar dapat menyelesaikan semua masalah dunia, termasuk mungkin pemanasan global jika saja ada kolom yang tepat untuk itu. Pak Sardjono sangat menjunjung tinggi Ayat 12a. Baginya, kertas kado Tipe 7-Gamma bukan sekadar pembungkus; itu adalah simbol peradaban, keteraturan, dan mungkin serat optik berkualitas tinggi (dia tidak begitu yakin tentang bagian terakhir, tapi kedengarannya penting).
+
+Suatu Selasa pagi yang kelabu seperti biasanya (warna favorit Purbawangi), bencana melanda. Bukan gempa bumi atau invasi alien (meskipun keduanya pernah hampir terjadi karena kesalahan pengetikan dalam jadwal acara kota), melainkan sesuatu yang jauh lebih buruk dalam kosmologi Pak Sardjono: persediaan kertas kado Tipe 7-Gamma di gudang utama DPMK lenyap. Habis. Kosong. Melompong. Seperti janji kampanye setelah pemilihan usai.
+
+## Kepanikan, Konspirasi, dan Kurangnya Kucing Bersepeda
+
+"Lenyap?" pekik Pak Sardjono, dasi kupu-kupunya bergetar seperti sayap kolibri yang terlalu banyak minum kopi. "Bagaimana bisa lenyap, Puttergill? Kertas itu dijaga lebih ketat daripada resep rahasia saus kacang nenek saya!"
+
+Penjagaan gudang memang berlebihan. Selain kunci ganda, alarm tekanan, dan kamera pengawas yang merekam dalam format Betamax (karena pembaruan teknologi dianggap 'pemborosan anggaran'), ada juga Pak Bejo, petugas keamanan paruh baya yang teorinya tentang hilangnya kertas melibatkan sindikat pencuri kertas kado internasional yang beroperasi dari kapal selam di danau kota.
+
+Barnaby ditugaskan untuk menyelidiki. Ini adalah peningkatan signifikan dari tugas biasanya yang melibatkan perdebatan sengit tentang apakah sudut marmer yang sedikit membulat masih memerlukan pembungkusan penuh atau cukup ditutup plester bergambar. Dia memulai dengan mewawancarai staf gudang, yang masing-masing punya teori sendiri, mulai dari serangan ngengat kertas mutan hingga sabotase oleh kota tetangga, Gempoldonomulyo, yang iri dengan supremasi marmer Purbawangi (padahal Gempoldonomulyo lebih terkenal dengan industri kaus kakinya yang inovatif). Ini jelas umpan palsu, pikir Barnaby, terlalu dramatis.
+
+Satu-satunya petunjuk nyata adalah ketiadaan bukti. Tidak ada tanda-tanda pembobolan. Tidak ada rekaman CCTV yang berguna (Pak Bejo tidak sengaja merekam ulang kasetnya dengan episode sinetron favoritnya). Yang ada hanyalah rak-rak kosong yang menganga dan bau samar kapur barus. Di sudut ruangan, Barnaby melihat sesuatu yang hampir dia abaikan: setumpuk memo lama di mejanya sendiri. Salah satunya, dari beberapa tahun lalu, memiliki judul yang membosankan: "Prosedur Standar Pengamanan Aset Bernilai Tinggi Milik Departemen". Dia ingat pernah membacanya sekilas, menganggapnya tidak relevan dengan kucing bersepeda.
+
+## Misteri Sendok dan Salah Tafsir Birokrasi
+
+Merasa buntu, Barnaby memutuskan untuk memeriksa kembali area gudang. Dia memperhatikan sesuatu yang aneh di dekat pintu belakang darurat yang jarang digunakan: beberapa serpihan kecil selotip super lengket standar DPMK dan jejak samar debu marmer yang membentuk garis putus-putus menuju... kantor Pak Sardjono? Itu tidak mungkin. Pak Sardjono menganggap debu marmer sebagai musuh pribadi.
+
+Dengan perasaan campur aduk antara rasa ingin tahu dan ketakutan akan dipecat karena dianggap gila, Barnaby mengetuk pintu kantor atasannya. Tidak ada jawaban. Pintu sedikit terbuka. Mengintip ke dalam, dia melihat pemandangan yang begitu absurd sehingga otaknya perlu beberapa detik untuk memprosesnya.
+
+Ruangan itu penuh. Bukan dengan dokumen atau grafik kinerja, tapi dengan benda-benda yang dibungkus rapi menggunakan kertas kado Tipe 7-Gamma. Ratusan, mungkin ribuan. Bentuknya kecil, lonjong, dan agak melengkung. Di atas meja, tergeletak sebuah sendok sup perak antik, dan di sebelahnya, gulungan terakhir kertas kado Tipe 7-Gamma yang hilang, bersama selotip dan gunting.
+
+Pada saat itu, Pak Sardjono masuk, membawa nampan berisi teh dan biskuit. Melihat Barnaby dan ekspresi terkejutnya, dia hanya menghela napas. "Ah, Puttergill. Anda akhirnya tahu. Silakan duduk. Mau biskuit?"
+
+Dengan logika birokratis yang memutar dan berbelit-belit, Pak Sardjono menjelaskan. Dia baru-baru ini membaca kembali memo lama tentang "Pengamanan Aset Bernilai Tinggi Milik Departemen". Karena koleksi sendok antiknya (yang dia simpan di kantor karena istrinya menganggapnya 'mengumpulkan debu') jelas merupakan aset paling bernilai *baginya* yang kebetulan ada *di departemen*, dia merasa wajib mengamankannya sesuai prosedur. Dan prosedur pengamanan paling ketat yang dia tahu melibatkan pembungkusan dengan Kertas Kado Tipe 7-Gamma. "Saya pikir ini prioritas, Puttergill," katanya dengan nada tulus. "Sendok-sendok ini tak tergantikan. Patung Walikota? Mereka bisa selalu memesan marmer lagi."
+
+Informasi baru ini mengubah segalanya. Tidak ada sindikat internasional. Tidak ada sabotase. Hanya ada salah tafsir memo yang monumental dan obsesi seorang birokrat terhadap koleksi sendoknya. Krisis kertas kado yang mengancam reputasi marmer Purbawangi ternyata disebabkan oleh dedikasi yang salah arah pada prosedur.
+
+Patung Walikota yang baru, sebuah karya seni abstrak yang sebagian besar orang setuju tampak seperti perpaduan antara mesin cuci dan landak laut, akhirnya berhasil dibungkus tepat waktu, meskipun dengan beberapa tambalan kertas kado motif lain yang diselundupkan dari toko suvenir terdekat. Barnaby tidak mendapat promosi, tapi setidaknya dia punya cerita bagus untuk diceritakan—meskipun mungkin tidak ada yang akan percaya. Dan di Purbawangi, kehidupan kembali normal, yang berarti absurditas terus berjalan seperti biasa, dibungkus rapi dalam peraturan yang tidak masuk akal.
+
+---
+**Illustration:** "A cluttered, overly bureaucratic office where a middle-aged man in a tight bow tie (Pak Sardjono) is meticulously wrapping hundreds of antique spoons with brightly colored, garish wrapping paper featuring cartoon cats on tricycles. Another bewildered office worker (Barnaby) peeks through the door, his face a mask of disbelief. Rolls of the absurd wrapping paper are stacked high around the room, contrasting sharply with the drab office furniture."

@@ -1,0 +1,46 @@
+# Koleksi Perekat Laut Dalam Pak Bambang
+
+## Sebuah Handuk dan Awal Mula Segalanya
+
+Bambang Purnomo adalah seorang pria yang hidupnya bisa digambarkan sebagai rangkaian rutinitas yang nyaman dan tidak mengancam. Pagi harinya dimulai dengan alarm yang bunyinya lebih mirip permintaan maaf daripada perintah, diikuti sarapan roti tawar yang antusiasmenya setara dengan menonton cat mengering, dan perjalanan ke kantor yang melibatkan lebih banyak renungan tentang pola kemacetan daripada strategi bisnis global. Namun, pada suatu Selasa yang tampak sama membosankannya dengan Selasa lainnya, Bambang melakukan sesuatu yang sedikit di luar kebiasaan: ia membeli handuk mandi baru.
+
+Ini bukan handuk sembarang. Handuk ini dibeli dari "Toko Serba Ada (dan Kadang Aneh) Pak Ujang", sebuah etalase usaha yang terjepit di antara warung pecel lele futuristik (lengkap dengan lampu neon ungu) dan tempat reparasi jam tangan yang pemiliknya tampaknya membeku dalam waktu sejak tahun 1978. Handuk itu sendiri berwarna biru laut yang menenangkan, dengan tingkat kelembutan yang berada di spektrum antara "agak kasar" dan "mungkin bisa untuk mengampelas kayu". Harganya? Mencurigakan murah. Pak Ujang, pria dengan kumis yang seolah memiliki kehidupan sendiri dan tatapan mata yang menyiratkan ia tahu rahasia alam semesta tapi hanya bersedia membagikannya jika ditukar dengan sebungkus kerupuk udang, hanya bergumam, "Stok lama, Pak. Cuci gudang." Bambang, yang prinsip ekonominya sederhana ("murah berarti bagus"), tidak bertanya lebih lanjut. Sebuah keputusan yang, jika ia tahu konsekuensinya, mungkin akan membuatnya memilih menggunakan lap dapur saja selama sisa hidupnya.
+
+## Insiden Kamar Mandi dan Perekat Misterius
+
+Malam harinya, setelah melalui hari yang dipenuhi dengan formulir rangkap tiga dan mesin fotokopi yang mengunyah kertas lebih lahap daripada kambing kelaparan, Bambang memutuskan untuk mencoba handuk barunya. Proses mandi berjalan lancar, sebuah simfoni percikan air dan busa sabun yang biasa-biasa saja. Masalah dimulai ketika ia meraih handuk biru laut itu. Saat mengeringkan punggungnya – sebuah manuver akrobatik yang selalu membuatnya merasa seperti sedang mencoba melipat dirinya sendiri menjadi origami manusia – ia merasakan sesuatu yang aneh menempel di kain.
+
+Itu adalah stiker. Bukan sembarang stiker, tapi stiker hologram berpendar bergambar ikan buntal dengan ekspresi terkejut permanen di wajahnya. Stiker itu berkilauan dengan cahaya redup kehijauan, seolah-olah ikan buntal itu baru saja menelan kunang-kunang radioaktif. Bambang mencoba mengelupasnya. Stiker itu menolak. Ia mencoba lagi, mengerahkan kekuatan jari yang biasanya hanya digunakan untuk membuka toples selai yang membandel. Stiker itu tetap menempel, seolah menyatu dengan serat handuk pada tingkat molekuler. Anehnya, Bambang tidak merasa kesal. Sebaliknya, ia merasa... terpesona. Ikan buntal berpendar itu menatapnya dengan mata bulatnya yang kosong, dan Bambang merasa ada hubungan, sebuah pemahaman diam-diam antara pria paruh baya dan sepotong plastik berperekat.
+
+## Terjun ke Dunia Kelam Kolektor Stiker
+
+Rasa penasaran Bambang membawanya ke sudut-sudut internet yang biasanya hanya dihuni oleh orang-orang yang memperdebatkan apakah alien membangun piramida atau penggemar berat serial TV yang sudah tamat sepuluh tahun lalu. Ia menemukan sebuah forum daring bernama "Kilau Abisal: Komunitas Kolektor Stiker Laut Dalam Berpendar". Ternyata, stiker ikan buntal itu adalah bagian dari seri yang sangat dicari, "Fauna Fajar Lautan", yang diproduksi dalam jumlah terbatas oleh perusahaan mainan obskur yang bangkrut pada tahun 1997.
+
+Forum itu adalah tempat yang aneh. Para anggotanya berbicara tentang "tingkat kelangkaan", "gradasi pendaran", dan "integritas perekat" dengan keseriusan yang biasanya diperuntukkan bagi negosiasi perjanjian nuklir. Bambang, yang sebelumnya menganggap koleksi paling berharganya adalah nota pembayaran listrik dari tahun 2005, tiba-tiba merasa menemukan tujuan hidup baru. Ia mulai berburu stiker lain dari seri itu, menghabiskan jam makan siangnya menawar stiker "Ubur-ubur Uranium" di situs lelang daring dan bertukar pesan samar dengan pengguna bernama Agnes "Glitter" Sutanto, ratu tak terbantahkan di dunia stiker berpendar, yang dikenal karena kekejamannya dalam mengakuisisi stiker langka dan koleksi stiker guritanya yang legendaris.
+
+Narator (yang, harus diakui, memiliki sedikit bias karena pernah secara tidak sengaja menukar stiker kuda laut berpendar langka miliknya dengan penghapus berbentuk donat) merasa perlu menekankan bahwa ini bukan sekadar hobi. Ini adalah panggilan jiwa, sebuah pertempuran epik yang terjadi di dunia perekat dan pendaran, di mana harga diri seorang kolektor diukur dari kelangkaan ikan anglerfish hologram di album stikernya.
+
+## Ketika Handuk Mulai Bertingkah
+
+Sementara Bambang tenggelam dalam obsesi barunya, handuk biru laut itu mulai menunjukkan perilaku yang semakin aneh. Awalnya halus, nyaris tak kentara. Kadang-kadang, handuk itu terasa sangat kaku saat kering, seperti papan tipis yang dibungkus kain. Di lain waktu, saat basah, ia menjadi sangat licin, menyebabkan insiden kecil di kamar mandi yang melibatkan Bambang tergelincir dan hampir melakukan pendaratan darurat di kloset. Lalu, handuk itu mulai menunjukkan sifat aneh terkait air. Suatu pagi, ia secara tidak sengaja menyerap seluruh isi gelas air di meja samping tempat tidur dari jarak setengah meter. Di hari lain, ia menolak menyerap setetes pun air, membuat Bambang keluar dari kamar mandi dalam kondisi basah kuyup dan mempertanyakan hukum fisika dasar.
+
+Stiker ikan buntal itu tetap menempel, cahaya pendarannya seolah mengejek setiap kali Bambang terpeleset atau basah kuyup. Bambang, yang kini terlalu fokus pada perburuan stiker "Gurita Berkilau Edisi Terbatas" (artefak suci di dunia stiker berpendar), mengabaikan keanehan handuk itu, menganggapnya sebagai gangguan kecil dalam misi besarnya. Ia tidak menyadari bahwa handuk itu, bukan stikernya, adalah sumber kekacauan yang sesungguhnya. (Ini adalah contoh klasik dari apa yang oleh para filsuf kamar mandi disebut sebagai "Efek Fokus Salah Benda", di mana perhatian pada kilauan kecil mengabaikan potensi bencana dari kain penyerap di dekatnya).
+
+## Pertarungan Gurita dan Kebenaran yang Lembap
+
+Puncak obsesi Bambang datang saat lelang daring untuk stiker "Gurita Berkilau Edisi Terbatas". Ia bersaing ketat dengan Agnes "Glitter", saling menaikkan tawaran dengan kecepatan jari yang membuat juru ketik profesional terlihat lamban. Saat ia hendak memasukkan tawaran terakhir yang akan menguras tabungan pensiunnya, sebuah suara gemericik aneh terdengar dari kamar mandi. Penasaran, ia meninggalkan laptopnya sejenak.
+
+Apa yang dilihatnya membuatnya tercengang. Handuk biru laut itu, yang tergantung di pengait, entah bagaimana telah menyedot semua air dari bak mandi kecil di bawahnya. Handuk itu kini menggembung seperti balon air raksasa, meneteskan air dengan lambat, dan stiker ikan buntal di permukaannya tampak nyengir lebar. Saat itulah Bambang akhirnya menyadari: mungkin masalahnya bukan pada stiker, tapi pada handuk terkutuk itu sendiri.
+
+Dengan hati yang hancur (karena kalah lelang dari Agnes "Glitter") dan kamar mandi yang basah, Bambang kembali ke Toko Serba Ada (dan Kadang Aneh) Pak Ujang. Setelah didesak dengan kombinasi tatapan memelas dan ancaman halus untuk melaporkan praktik penjualan handuk abnormal ke asosiasi konsumen (yang mungkin tidak ada), Pak Ujang akhirnya mengaku.
+
+"Itu... eh... prototipe," gumam Pak Ujang, menghindari tatapan Bambang. "Handuk Super Absorben 3000. Eksperimen gagal dari pabrik tekstil sebelah. Seharusnya menyerap tumpahan minyak di kapal tanker, tapi terlalu... antusias. Menyerap apa saja yang cair dalam radius tertentu. Stiker itu? Oh, itu bonus promosi dari pabrik mainan di seberang jalan yang salah kirim. Tidak ada hubungannya."
+
+## Epilog yang Agak Basah
+
+Bambang pulang dengan perasaan campur aduk. Obsesi stikernya menguap begitu saja, digantikan oleh kesadaran pahit bahwa ia telah menghabiskan waktu dan uang untuk sepotong plastik berpendar yang nilainya hanya sedikit di atas bungkus permen. Namun, ia kini memiliki handuk dengan kemampuan super yang aneh.
+
+Beberapa minggu kemudian, saat keran dapur bocor dan menciptakan genangan air kecil, Bambang teringat handuknya. Dengan sedikit ragu, ia meletakkan Handuk Super Absorben 3000 di dekat genangan. Dalam hitungan detik, air itu lenyap, diserap oleh handuk biru laut yang kini tampak sedikit lebih sombong. Bambang tersenyum tipis. Mungkin ini bukan akhir yang ia harapkan, tapi setidaknya ia punya solusi unik untuk masalah rumah tangga. Dan ikan buntal berpendar itu? Ia tetap di sana, di handuk, sebagai pengingat abadi tentang betapa absurdnya sebuah obsesi bisa dimulai dari hal sepele seperti handuk diskon dan stiker anak-anak. Sebuah pelajaran hidup yang, harus diakui, agak lembap.
+
+---
+**Illustration:** "A middle-aged man, Bambang, looking bewildered in a slightly flooded bathroom. He's holding a ridiculously swollen blue towel that glows faintly green from a single fish sticker stuck on it. The towel seems to be sucking water vapor directly from the air. In the background, a laptop screen shows an online auction site with a picture of a sparkly octopus sticker and the words 'SOLD!'."

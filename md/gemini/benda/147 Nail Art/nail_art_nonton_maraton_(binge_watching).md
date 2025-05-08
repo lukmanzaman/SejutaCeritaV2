@@ -1,0 +1,46 @@
+# Manikur Maraton Menuju Nirwana Sofa
+
+### Di Mana Kebosanan Bertemu Kuteks
+
+Agnes Tumbler bukanlah pahlawan yang Anda harapkan. Dia tidak menyelamatkan galaksi, tidak bernegosiasi dengan peradaban alien yang birokratis, dan jelas tidak pernah membawa handuk untuk alasan praktis. Namun, di dunianya yang sangat spesifik, dunia kompetisi nonton maraton profesional, Agnes adalah legenda yang sedang berkembang. Targetnya: Kejuaraan Nasional Nonton Maraton (KNNM) tahunan ke-37, sebuah ajang di mana peserta diadu ketahanannya dalam menatap layar selama berjam-jam tanpa jeda, tanpa tidur, dan idealnya, tanpa kehilangan kewarasan sepenuhnya.
+
+Senjata rahasia Agnes bukanlah kafein dosis tinggi, bantal leher ergonomis, atau bahkan camilan berenergi tinggi yang dirancang khusus oleh ahli gizi olahraga sofa. Senjatanya ada di ujung jari-jarinya: sebuah mahakarya manikur yang rumit, diaplikasikan setiap minggu oleh seorang seniman kuku misterius yang hanya dikenal sebagai Brenda Si Jari Lentik. Salon Brenda, "Kuteks Kosmik," tidak terdaftar di direktori bisnis mana pun. Lokasinya hanya bisa ditemukan jika Anda tahu persis lorong mana yang harus diambil di belakang toko roti yang menjual roti basi secara eksklusif, lalu mengetuk pintu lemari pendingin minuman soda yang rusak dengan pola irama tertentu (tiga ketukan cepat, jeda, dua ketukan lambat, lalu bersin).
+
+Brenda mengklaim kuteksnya dibuat dari pigmen langka yang "dipanen secara etis dari spektrum emosi yang tidak terpakai" dan dicampur dengan "partikel sub-atomik fokus." Menurutnya, kombinasi ini tidak hanya membuat kuku tampak memesona dengan pola galaksi mini yang berputar perlahan, tetapi juga memancarkan frekuensi resonansi rendah yang secara halus menyelaraskan gelombang otak pemakainya dengan narasi apa pun yang sedang ditonton, meningkatkan konsentrasi dan menekan kebutuhan biologis dasar seperti tidur atau keinginan untuk berdiri dan meregangkan badan. Agnes, sejujurnya, tidak terlalu peduli pada penjelasannya yang berbelit-belit selama itu berhasil. Dan sejauh ini, berhasil. Terlalu berhasil, mungkin.
+
+### Rivalitas dan Teh Hangat Kuku
+
+Di sudut lain arena kompetisi nonton maraton, duduklah Reginald Puffy. Reginald adalah perwujudan tradisionalis dalam dunia nonton maraton. Dia percaya pada kekuatan tekad murni, disiplin mental baja, dan suplai teh Earl Grey hangat kuku yang tak ada habisnya. Dia memandang metode Agnes dengan campuran cemoohan dan kecurigaan yang mendalam.
+
+"Omong kosong!" gerutu Reginald pada boneka beruang usangnya, Tuan Snuggles, satu-satunya makhluk yang mau mendengarkan teorinya. "Seni kuku? Meningkatkan fokus? Itu tidak ilmiah! Itu pasti doping visual! Atau mungkin... hipnosis kuteks!" Reginald menghabiskan waktu luangnya mencoba mereplikasi efek tersebut dengan mengecat kukunya sendiri menggunakan cat akrilik murah dan menatap tajam ke arah dokumenter tentang pola migrasi siput kebun, tetapi hasilnya hanya kuku yang berantakan dan rasa kantuk yang luar biasa.
+
+Kecurigaan Reginald memuncak selama babak kualifikasi regional, di mana para peserta diharuskan menonton 48 jam non-stop serial drama Rumania tahun 1970-an tentang intrik di pabrik traktor. Sementara peserta lain berguguran seperti lalat—tertidur, menangis tanpa alasan, atau tiba-tiba mengembangkan obsesi aneh pada desain traktor era Soviet—Agnes tetap tegak, matanya terpaku pada layar, senyum tipis misterius tersungging di bibirnya. Satu-satunya tanda kehidupan adalah kilauan lembut dari pola galaksi mini di kukunya. Reginald yakin ada sesuatu yang sangat, sangat aneh sedang terjadi.
+
+### Latihan Keras di Spektrum Krem
+
+Pelatihan puncak Agnes melibatkan sesi intensif dengan Brenda. Kali ini, tantangan KNNM adalah menonton serial dokumenter baru yang sangat dinanti-nantikan: "Beige: Sebuah Odisei Monokromatik," sebuah eksplorasi mendalam selama 72 jam tentang sejarah, filsafat, dan dampak budaya dari warna krem. Kritikus menggambarkannya sebagai "pengalaman yang menantang" dan "ujian kesabaran tertinggi," yang dalam bahasa normal berarti sangat membosankan hingga bisa membuat batu menangis.
+
+Di salon Kuteks Kosmik yang remang-remang, beraroma aneh campuran aseton dan ozon, Brenda bekerja dengan konsentrasi seorang ahli bedah saraf yang sedang melakukan operasi pada puding. "Untuk Beige," gumam Brenda, matanya menyipit, "kita butuh sesuatu yang... *menyerap*. Pola nebula standar tidak akan cukup. Kita perlu pusaran kuantum ketidakpedulian."
+
+Dia mulai mengaplikasikan lapisan dasar berwarna aneh yang tampak seperti campuran pasir pantai dan debu bulan. Di atasnya, dia dengan hati-hati melukis pusaran-pusaran rumit berwarna krem pucat, gading antik, dan sesuatu yang dia sebut "ekstrak kehampaan pukul tiga sore." Ada satu detail kecil, sebuah noktah berwarna krem kecoklatan yang hampir tak terlihat di kuku jari manis kiri Agnes. "Ini," kata Brenda sambil menunjuk noktah itu dengan kuasnya yang setipis rambut peri, "adalah jangkar resonansi. Jangan sampai tergores." Dia juga menambahkan peringatan sambil lalu, "Mungkin ada efek samping ringan. Keinginan sementara untuk merapikan koleksi penjepit kertas berdasarkan gradasi warna, misalnya. Atau afinitas mendadak pada musik lift."
+
+Agnes, seperti biasa, hanya mengangguk. Yang penting dia bisa bertahan menonton dokumenter krem itu. Dan dia memang bertahan. Selama sesi latihan di apartemennya yang sengaja didekorasi dengan nuansa krem untuk "mendalami materi," Agnes duduk terpaku. Dia tidak mengantuk. Dia tidak bosan. Dia bahkan mulai menghargai nuansa halus antara *beige gandum* dan *beige jamur*. Satu-satunya hal aneh adalah kukunya. Pusaran krem di kukunya tampak... berdenyut? Dan noktah kecil di jari manis kirinya tampak bersinar sangat redup setiap kali narator dokumenter mengucapkan kata "beige" dengan nada sangat datar. Dia juga mendapati dirinya secara kompulsif menyusun kaus kakinya berdasarkan tingkat kebeige-an. Aneh, tapi bisa ditoleransi.
+
+### Final yang Menentukan (dan Sedikit Lengket)
+
+Hari final KNNM tiba. Atmosfer di auditorium pengap itu dipenuhi campuran antisipasi, bau kaus kaki yang belum dicuci, dan aroma samar putus asa. Layar raksasa di depan menampilkan adegan pembuka "Beige: Sebuah Odisei Monokromatik"—sebuah shot panjang selama lima menit pada dinding berwarna krem. Penonton menahan napas.
+
+Reginald, duduk beberapa kursi dari Agnes, matanya merah karena kurang tidur dan terlalu banyak teh, mengamati Agnes seperti elang. Dia membawa kaca pembesar dan catatan kecil, bertekad membuktikan kecurangan Agnes. Jam-jam berlalu dalam keheningan yang hanya dipecah oleh suara narator yang monoton dan sesekali suara dengkuran dari peserta yang sudah menyerah.
+
+Memasuki jam ke-60, hanya Agnes dan Reginald yang tersisa. Reginald mulai goyah, kelopak matanya terasa seberat batu bata. Tapi Agnes? Dia tampak segar bugar, matanya bersinar... atau apakah itu kukunya? Ya, kukunya sekarang jelas-jelas bersinar dengan cahaya krem yang lembut. Terutama noktah di jari manis kirinya, yang kini berdenyut seirama dengan kata "beige" yang diucapkan narator.
+
+Tiba-tiba, saat dokumenter mencapai puncaknya yang membosankan—sebuah wawancara panjang dengan kurator museum yang mengoleksi sampel cat krem dari berbagai era—sesuatu yang aneh terjadi. Noktah di kuku Agnes bersinar begitu terang hingga menyilaukan. Kemudian, dengan suara *plop* yang lembut, noktah itu terlepas dari kuku Agnes, melayang sejenak di udara, lalu melesat lurus ke arah... kaleng cat krem sampel tahun 1950-an yang sedang ditampilkan di layar.
+
+Terjadi kekacauan. Noktah bercahaya itu menabrak gambar kaleng cat di layar, dan entah bagaimana, cat krem *asli* dari era 1950-an mulai merembes keluar dari layar, membentuk genangan lengket di lantai panggung. Para juri panik. Penonton berteriak. Reginald, dalam keadaan setengah sadar, mengira itu adalah bagian dari efek khusus dan mencoba mencicipi genangan krem itu sebelum pingsan.
+
+Di tengah kebingungan, Agnes menatap tangannya. Kukunya tidak lagi bersinar. Dia merasa... normal. Dan sedikit mengantuk. Dia baru saja menyadari betapa membosankannya 72 jam menonton tentang warna krem.
+
+Brenda tidak pernah terlihat lagi setelah insiden itu. Salon Kuteks Kosmik menghilang, digantikan oleh mesin penjual otomatis yang secara misterius hanya menjual permen rasa krem. Agnes tidak memenangkan KNNM tahun itu (diskualifikasi karena "menyebabkan kebocoran realitas berbasis warna"), tetapi dia menemukan kedamaian baru dalam hobi yang lebih sederhana: merajut syal dengan warna-warna cerah. Reginald pulih, meskipun dia dilaporkan mengembangkan ketakutan irasional pada semua benda berwarna krem dan hanya mau minum teh hitam pekat. Dunia kompetisi nonton maraton kembali ke metode lama: tekad, kafein, dan sesekali halusinasi ringan akibat kurang tidur. Mungkin itu lebih baik. Atau setidaknya, tidak terlalu lengket.
+
+---
+**Illustration:** "A woman with wildly intricate, faintly glowing beige patterned nails staring intently at a TV screen showing a beige wall, while beside her, a pompous man in pajamas is falling asleep into a cup of tea, and a small blob of glowing beige paint is inexplicably leaking from the TV screen onto the floor in a fancy auditorium setting. The overall mood is absurdly mundane yet chaotic."

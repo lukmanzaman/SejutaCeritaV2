@@ -1,0 +1,42 @@
+# Operasi Optimalisasi Organisme Licin
+
+## Departemen yang Sama Sekali Tidak Berlebihan
+
+Barnaby Clutterbuck adalah individu yang menganggap dirinya berada di garis depan inovasi perkotaan, meskipun "garis depan" tersebut lebih sering melibatkan formulir rangkap tiga dan memo internal dengan tata bahasa yang meragukan. Posisi barunya sebagai "Koordinator Lapangan Senior Divisi Interaksi Benda Lancip dan Fauna Melata" di Departemen Pengelolaan Benda-Benda Lancip dan Organisme Licin (DPBLO) Kota Praja Gembrengan memberinya rasa bangga yang, sejujurnya, sedikit tidak proporsional dengan tugas sebenarnya. Tugas terbarunya adalah mengawasi implementasi aset kota yang paling mutakhir: Rautan Pensil Publik Model 'Titan Sharpener 3000', yang dipasang dengan megah di tengah Taman Kota Harmoni Sejahtera.
+
+Menurut Memo Internal No. 47-B/Sub-Seksi Pengadaan/2024 (yang kop suratnya sedikit miring dan berbau samar seperti teh basi), Titan Sharpener 3000 bukanlah sekadar rautan pensil biasa. Memo tersebut, dengan gaya prosa birokrasi yang bisa membuat filsuf paling tabah pun mempertanyakan makna eksistensi, menyatakan bahwa alat ini dirancang untuk "mengoptimalkan ekosistem tanah secara sinergis melalui deposisi partikulat berbasis selulosa secara terkontrol". Barnaby, setelah membacanya tiga kali dan berkonsultasi dengan kamus saku yang sudah agak lecek, menyimpulkan dengan penuh keyakinan: alat ini adalah mesin pengendali cacing tanah berteknologi tinggi. Jelas sekali. Bagaimana lagi cara "mengoptimalkan ekosistem tanah" kalau bukan dengan mengatur populasi makhluk menggeliat yang tinggal di dalamnya?
+
+## Pengamatan Lapangan dan Hipotesis Cemerlang
+
+Maka, setiap pagi, Barnaby akan berdiri di dekat Titan Sharpener 3000 dengan papan klip dan stopwatch, mencatat dengan cermat setiap penggunaan rautan oleh warga. Ia memperhatikan bagaimana serutan kayu halus berjatuhan ke petak bunga di bawahnya. "Ah," pikirnya dalam hati, "dispersi umpan yang presisi. Pasti ada formula kimia tertentu dalam kayu pensil standar yang menarik atau menolak cacing, tergantung pada kebutuhan mikro-habitat lokal." Ia bahkan mulai mengembangkan teori tentang jenis kayu pensil yang berbeda – Cedar untuk menenangkan cacing yang terlalu agresif, Pinus untuk menstimulasi cacing yang lesu. Ini revolusioner!
+
+Namun, observasinya mulai menunjukkan anomali. Agnes Periwinkle, seorang pensiunan guru yang rumahnya berbatasan langsung dengan taman dan memiliki dendam kesumat terhadap segala sesuatu yang menggeliat di bawah permukaan tanahnya, datang mengadu. "Petugas Clutterbuck," katanya dengan suara melengking yang bisa memecahkan kaca pada frekuensi yang tepat, "sejak benda mengerikan itu dipasang, cacing-cacing di halaman saya jadi *lebih* banyak! Dan gemuk-gemuk! Mereka hampir bisa dipakai sebagai tali sepatu!"
+
+Barnaby mencatat keluhan itu dengan senyum penuh pengertian. "Tentu saja, Nyonya Periwinkle," jawabnya menenangkan, "itu menunjukkan alatnya bekerja! Titan Sharpener 3000 sedang 'mengumpulkan' populasi cacing di area terkonsentrasi untuk 'optimalisasi' lebih lanjut. Ini bagian dari fase kalibrasi." Agnes menatapnya seolah dia baru saja menyarankan agar kucing kesayangannya mengikuti kursus menari tango, lalu berbalik dengan gusar.
+
+Di sisi lain spektrum ilmiah, Profesor Alistair Wigglebottom, seorang ahli cacing tanah lokal yang publikasinya cenderung berakhir di jurnal-jurnal yang hanya dibaca oleh editor jurnal itu sendiri, mencoba mendekati Barnaby. "Anak muda," kata Profesor dengan nada sabar yang dipaksakan, "saya ragu rautan pensil itu punya efek signifikan pada *Lumbricus terrestris*. Mungkin peningkatan populasi cacing disebabkan oleh program kompos baru yang diluncurkan dinas pertamanan bulan lalu? Atau siklus hujan?"
+
+Barnaby hanya menepuk bahu Profesor dengan ramah. "Profesor," katanya dengan nada merendahkan yang halus, "saya menghargai metode klasik Anda, tapi ini teknologi abad ke-21. Algoritma deposisi partikulat, resonansi frekuensi rendah, mungkin medan bio-elektromagnetik halus... Anda tidak akan paham." Profesor Wigglebottom hanya menghela napas, tatapannya menyiratkan bahwa menjelaskan relativitas umum pada seekor hamster mungkin lebih produktif. Sementara itu, laporan mulai berdatangan dari kantor-kantor di sekitar taman tentang pensil-pensil – terutama yang terbuat dari kayu Cedar berkualitas tinggi – yang menghilang secara misterius dari meja kerja. Barnaby mengabaikannya sebagai kasus pencurian alat tulis biasa yang tidak relevan dengan misi ekologisnya yang agung.
+
+## Ketika Rautan Macet dan Kebenaran Terburai
+
+Krisis terjadi pada suatu Selasa pagi yang mendung. Titan Sharpener 3000 macet total. Seorang anak kecil yang mencoba meraut pensil bergambar unicorn kesayangannya menangis tersedu-sedu karena rautannya tidak berfungsi. Barnaby, merasa inilah saatnya menunjukkan keahlian teknisnya (yang sebagian besar terbatas pada mengganti baterai remot TV), mencoba membongkar alat itu dengan obeng serbaguna yang meragukan. Hasilnya adalah beberapa sekrup hilang dan satu jari tergores.
+
+Akhirnya, teknisi ahli dari DPBLO, seorang wanita bernama Brenda yang memiliki tatapan tajam dan tidak punya waktu untuk omong kosong birokrasi, datang. Dalam lima menit, Brenda berhasil membuka panel samping Titan Sharpener 3000. Apa yang mereka temukan di dalamnya bukanlah sekadar tumpukan serutan pensil biasa. Memang ada serutan, tetapi tercampur dengan zat lengket berwarna coklat tua yang berbau manis dan... bersahaja. Dan di antara campuran itu, ada sisa-sisa pelet kecil berwarna hijau lumut.
+
+Brenda, sambil membersihkan tangannya dengan lap, memeriksa kembali Memo Internal No. 47-B/Sub-Seksi Pengadaan/2024 yang dibawa Barnaby. "Clutterbuck," katanya datar, "kau salah baca. Ini bukan 'mengoptimalkan ekosistem tanah', ada salah ketik di sini. Seharusnya 'mengoptimalkan *estetika* tanah'. Maksudnya, biar orang punya tempat meraut pensil, jadi serutannya nggak dibuang sembarangan dan merusak pemandangan taman."
+
+Barnaby merasa dunianya runtuh. "Tapi... tapi cacing-cacing itu?"
+
+"Oh, cacing-cacing itu," sebuah suara yang familiar menyela. Profesor Alistair Wigglebottom muncul dari balik semak-semak, membawa sebuah kotak pendingin kecil yang bergetar pelan. "Itu proyek saya."
+
+Ternyata, Profesor Wigglebottom, yang frustrasi karena penelitian cacingnya selalu kekurangan dana, memutuskan mengambil tindakan sendiri. Ia menyadari bahwa Titan Sharpener 3000, dengan lubangnya yang mengarah langsung ke tanah subur taman, adalah dispenser otomatis yang sempurna untuk makanan cacing super rahasianya – campuran serbuk kayu Cedar premium (yang ia peroleh dari pensil-pensil curian) dan molase organik (zat lengket coklat itu). Tujuannya? Membiakkan cacing tanah terbesar, tergemuk, dan (menurut teorinya) tercerdas di dunia untuk Kompetisi Cacing Tanah Internasional tahunan di Vaduz, Liechtenstein. Agnes Periwinkle benar, cacing-cacing itu memang bertambah subur, berkat diet gourmet yang tidak disengaja difasilitasi oleh birokrasi kota. Rautan itu hanyalah alat pengiriman makanan.
+
+## Epilog di Tengah Kekacauan Birokrasi dan Molase
+
+Profesor Wigglebottom, dengan senyum penuh kemenangan, menghilang secepat kemunculannya, mungkin sudah dalam perjalanan menuju bandara dengan juara-juara menggeliatnya di dalam kotak pendingin. Barnaby Clutterbuck ditinggalkan sendirian di depan Titan Sharpener 3000 yang kini berbau molase, dengan tugas yang jauh lebih rumit: menjelaskan kepada atasannya mengapa aset kota senilai ribuan dolar secara tidak sengaja digunakan sebagai bagian dari konspirasi cacing tanah internasional. Laporan rangkap tiganya kali ini akan sangat, sangat panjang.
+
+Ia menatap rautan pensil itu. Bukan alat pengendali cacing. Bukan pengoptimal estetika. Hanya sebuah benda logam dengan lubang. Tapi mungkin... mungkin jika dimodifikasi sedikit... bisa jadi pembuat spageti mini? Ide itu tampak menjanjikan.
+
+---
+**Illustration:** "A frantic-looking bureaucrat in an ill-fitting suit (Barnaby Clutterbuck) stares in bewildered horror at a giant, public pencil sharpener ('Titan Sharpener 3000') mounted in a park. The sharpener is clogged with sticky brown goo (molasses) and wood shavings, while ridiculously fat earthworms are happily munching on the mixture spilling onto the flowerbed below. In the background, a smug-looking old professor (Prof. Wigglebottom) sneaks away carrying a vibrating cooler box, leaving Barnaby alone amidst the absurdity."

@@ -1,0 +1,43 @@
+# Hari Huru Hara Almanak Berkilauan
+
+## Kepanikan Pagi dan Misteri Meja Kosong
+
+Senin pagi di kantor PT Gemilang Jaya Sentosa Abadi Sejahtera (nama yang dipilih komite setelah tiga bulan rapat alot dan satu insiden pelemparan stapler) biasanya dimulai dengan suara mesin kopi yang mendengkur enggan dan gumaman kolektif tentang betapa akhir pekan terasa seperti anomali waktu yang terlalu singkat. Namun, Senin ini berbeda. Senin ini dimulai dengan teriakan melengking yang hanya bisa berasal dari paru-paru seorang direktur yang baru saja kehilangan sesuatu yang dianggapnya, secara subjektif dan agak berlebihan, tak ternilai harganya.
+
+"KALENDER SAYA! MANA KALENDER MEJA SAYA?!" raung Pak Hartono, Direktur Utama, sambil menunjuk-nunjuk area kosong di mejanya yang sebelumnya ditempati oleh sebuah artefak bernama "Almanak Abadi Bertatahkan Permata Kemenangan"—sebuah kalender meja standar berbahan plastik imitasi kayu mahoni, yang setiap tanggalnya dihiasi lubang kecil tempat menancapnya sebutir benda berkilauan yang Pak Hartono *yakini* sebagai batu permata asli, meskipun dibelinya saat diskon 70% di toko daring bernama "Kilau Murah Meriah".
+
+Dalam hitungan detik, kantor yang tadinya lesu berubah menjadi sarang lebah yang disenggol tongkat. Mimin Lestari, sekretaris yang kemampuannya mengingat gosip terbaru jauh melampaui kemampuannya mengingat di mana ia meletakkan notulen rapat, hampir menumpahkan *latte art* berbentuk angsa abstraknya. Agus "Si Cemas" Setiawan, akuntan yang hidup dalam kondisi kewaspadaan tingkat tinggi permanen seolah dikejar auditor pajak internasional, langsung berkeringat deras dan mencengkeram kalkulatornya erat-erat. Joko "Sang Pemikir" Santoso, *office boy* yang lebih sering ditemukan merenung di dekat dispenser daripada membersihkan tumpahan kopi, hanya menghela napas panjang, seolah kehilangan kalender adalah metafora tak terhindarkan dari kefanaan eksistensi material.
+
+Di tengah kekacauan inilah, Pak Burhan, Kepala Keamanan Gedung yang memiliki kumis lebih tebal dari buku panduan keselamatan kebakaran dan keyakinan diri setara detektif film noir, dipanggil. "Tenang, Pak Direktur," ujar Pak Burhan dengan suara berat, mengelus kumisnya seolah sedang memecahkan kode sandi. "Tidak ada kasus yang terlalu kecil, hanya petunjuk yang terlalu tersembunyi. Saya akan tangani ini."
+
+## Tiga Saksi Mata Tiga Realitas Berbeda
+
+Metode investigasi Pak Burhan, yang ia klaim dipelajari dari kursus korespondensi detektif swasta (yang brosurnya ia temukan terselip di majalah teka-teki silang), dimulai dengan mewawancarai saksi mata potensial satu per satu di ruang rapat yang pengap, hanya diterangi lampu neon yang berkedip-kedip seperti sedang mengirim pesan morse putus asa.
+
+Saksi pertama, Mimin Lestari. "Jadi, Nona Mimin," Pak Burhan memulai, menyipitkan matanya. "Apa yang Anda lihat?"
+"Yah, Pak Burhan," Mimin memulai, membenarkan letak kacamatanya yang lensanya polos. "Tadi pagi itu aneh sekali. Saya lihat Pak Hartono sedang bicara di telepon, mukanya merah padam seperti kepiting rebus yang marah. Terus, tiba-tiba ada kilatan cahaya hijau dari arah mejanya, seperti... seperti UFO mini! Dan ada suara 'ngiiiing' pelan. Pas saya lihat lagi, kalendernya sudah hilang! Mungkin... mungkin diculik alien kolektor pernak-pernik kantor?" Mimin mengakhiri teorinya dengan mata berbinar penuh keyakinan, sama sekali mengabaikan fakta bahwa "kilatan hijau" itu kemungkinan besar pantulan dari kuteks barunya dan suara "ngiiiing" berasal dari ponselnya yang baterainya sekarat.
+
+Saksi kedua, Agus Setiawan. Ia duduk di tepi kursi, jemarinya mengetuk-ngetuk meja dengan gugup. "Saya tidak lihat jelas, Pak," bisiknya, menyeka keringat di dahi dengan saputangan kusut. "Tapi saya yakin ini konspirasi. Ada... ada bayangan! Bergerak cepat di dekat meja Pak Hartono. Gelap dan mengancam! Pasti ada hubungannya dengan audit triwulanan yang akan datang. Seseorang ingin menjebak saya! Mengambil kalender itu untuk mengalihkan perhatian dari... dari sesuatu!" Agus tidak merinci "sesuatu" itu apa, tapi raut wajahnya menyiratkan skandal keuangan berskala global yang melibatkan angka nol dalam jumlah yang tidak masuk akal. Fakta bahwa "bayangan" itu kemungkinan besar adalah Joko yang sedang membawa nampan kopi luwak pesanan Pak Hartono, luput dari radar paranoianya.
+
+Saksi ketiga, Joko Santoso. Ia masuk dengan langkah tenang, membawa aura filsuf yang baru saja tercerahkan oleh misteri mengapa donat memiliki lubang di tengahnya. "Kehilangan, Pak Burhan," Joko memulai dengan suara pelan, menatap langit-langit seolah mencari jawaban di sana. "Adalah konsep yang relatif. Apakah kalender itu benar-benar hilang, atau hanya berpindah eksistensi ke dimensi persepsi yang lain?"
+Pak Burhan mengernyit. "Maksud Anda, Anda melihat sesuatu?"
+"Saya melihat Pak Hartono," lanjut Joko. "Beliau tampak... terganggu oleh entitas kosmik yang kita kenal sebagai 'silau matahari pagi'. Beliau memindahkan objek persegi dari mejanya dengan gerakan yang menyiratkan ketidaksabaran eksistensial. Kemana objek itu pergi? Mungkin ia mencari tempat yang lebih teduh, tempat di mana penanggalan tidak lagi menjadi beban temporal." Joko lalu terdiam, tampaknya puas dengan penjelasannya yang puitis namun sama sekali tidak membantu.
+
+Pak Burhan memijat pelipisnya. Alien mini, konspirasi audit, atau kalender yang melakukan perjalanan spiritual? Kasus ini lebih rumit dari teka-teki silang di halaman belakang koran kemarin.
+
+## Klimaks di Bawah Sofa dan Kebenaran yang Berbulu
+
+Sementara Pak Burhan sibuk menyusun diagram konspirasi rumit yang melibatkan mata-mata industri dan sindikat pencuri kalender internasional di papan tulis ruang rapat, Joko, dalam menjalankan tugasnya yang lebih duniawi yakni menyapu lantai, melihat secercah kilatan di bawah sofa kulit imitasi di ruang tunggu tamu. Kilatan kecil, seperti bintang jatuh yang kehilangan arah.
+
+Dengan rasa ingin tahu yang mengalahkan perenungan filosofisnya sejenak, Joko membungkuk. Itu adalah salah satu "batu permata" dari kalender Pak Hartono. Ia memanggil Pak Burhan, yang segera datang tergopoh-gopoh, kaca pembesarnya siap sedia.
+
+"Aha!" seru Pak Burhan. "Petunjuk krusial!" Ia mulai merangkak, mengamati kolong sofa dengan saksama seolah mencari jejak kaki alien mini. Dan di sanalah, terselip di antara remah-remah biskuit dan debu peradaban kantor, tergeletak Almanak Abadi Bertatahkan Permata Kemenangan. Tidak diculik alien, tidak dicuri konspirator, tidak sedang bertapa. Kalender itu hanya... di sana.
+
+Dan di atasnya, tidur dengan pulas dalam kebahagiaan kucing yang tak terganggu oleh kepanikan manusia, adalah Si Belang, kucing kantor semi-liar yang diadopsi secara tidak sengaja setelah suatu hari ia masuk dan menolak untuk pergi. Perutnya naik turun dengan tenang, salah satu cakarnya dengan posesif melingkari sudut kalender.
+
+Rekonstruksi kejadian pun menjadi jelas, bahkan lebih jelas dari penjelasan Joko tentang dualitas partikel-gelombang pada sebutir gula: Pak Hartono, terganggu oleh silau matahari pagi yang menyinari "batu permata" palsunya, dengan gusar memindahkan kalender itu ke kolong sofa (tempat terdekat yang teduh dan tidak terpikirkan), lalu segera melupakannya karena panggilan telepon yang membuatnya marah. Si Belang, mencari tempat tidur siang yang nyaman dan sedikit berkilau, menemukan kalender itu dan menjadikannya alas tidur. Salah satu "batu permata" yang memang tidak terpasang dengan baik, lepas ketika Si Belang melompat ke atasnya.
+
+Pak Hartono merasa lega sekaligus malu luar biasa. Pak Burhan mengumumkan bahwa ini adalah salah satu kasusnya yang paling membingungkan dan memuaskan, meskipun ia sedikit kecewa tidak ada alien yang terlibat. Mimin kembali pada *latte art*-nya. Agus masih tampak curiga, mungkin kini mencurigai Si Belang sebagai agen ganda. Joko hanya tersenyum penuh makna, mungkin merenungkan hubungan simbiotik antara direktur pelupa, kucing oportunis, dan hukum fisika dasar tentang pantulan cahaya. Misteri Almanak Berkilauan telah terpecahkan, bukan dengan ledakan, tapi dengan dengkuran lembut seekor kucing.
+
+---
+**Illustration:** "A comically frantic office scene in the style of absurdist humor. In the foreground, a fat, smug-looking tabby cat is fast asleep on top of a cheap-looking plastic desk calendar studded with tiny, fake-looking jewels, hidden under a faux-leather sofa. In the background, a bald, panicked director is yelling, a secretary is gasping dramatically with spilled coffee, a paranoid accountant is sweating profusely clutching a calculator, and a security guard with an overly large magnifying glass and detective hat is interrogating a potted plant with intense seriousness. The overall atmosphere is chaotic yet mundane."

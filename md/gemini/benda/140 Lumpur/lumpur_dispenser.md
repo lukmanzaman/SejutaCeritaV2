@@ -1,0 +1,46 @@
+# Perkara Hidrasi dan Sedimentasi di Pinggiran Realita
+
+### Bab Satu: Di Mana Air Bersih Menjadi Mitos dan Lumpur adalah Tetangga Baru
+
+Barnaby "Barn" Butterfield adalah tipe pria yang menganggap sebutir debu di gelasnya sebagai serangan pribadi terhadap martabat higienisnya. Hidupnya berputar di sekitar konsep kemurnian air, sebuah obsesi yang, harus diakui, sedikit melampaui batas kewajaran bagi seseorang yang tinggal di pinggiran kota yang saluran airnya terakhir diperbarui sekitar zaman Pangeran Diponegoro masih suka nongkrong di warung kopi. Namun, sumber kecemasan terbesarnya bukanlah infrastruktur kota yang renta, melainkan halaman belakang rumahnya. Beberapa bulan lalu, setelah badai yang lebih mirip pertunjukan efek khusus film bencana anggaran rendah daripada fenomena cuaca biasa, sebagian besar halaman belakangnya berubah menjadi rawa lumpur. Bukan genangan biasa, tapi rawa sungguhan, lengkap dengan gelembung-gelembung misterius dan bau tanah basah yang persisten, seolah bumi memutuskan untuk membuka cabang spa lumpur tepat di propertinya. Barn menganggapnya "sedikit merepotkan," sebuah ungkapan yang biasanya ia gunakan untuk menggambarkan hal-hal seperti perang nuklir atau kehabisan saus tomat.
+
+Pusat kuil kebersihan Barn adalah dapurnya, dan jantung dari kuil itu adalah AquaPure 9000, sebuah dispenser air yang lebih mirip panel kontrol pesawat ruang angkasa daripada alat rumah tangga. Mesin berkilauan ini diklaim mampu menyaring segala sesuatu mulai dari bakteri hingga opini politik yang buruk dari air keran biasa. Barn membelinya setelah membaca brosur yang menjanjikan "tingkat kemurnian yang bahkan akan membuat malaikat iri." Buku manualnya yang setebal batu bata, tentu saja, langsung ia gunakan sebagai ganjal pintu yang agak mahal. Siapa yang butuh instruksi kalau ada tombol besar bertuliskan 'AIR MURNI'?
+
+Suatu Selasa pagi yang kelabu, ritual sakral Barn menuang segelas air pertama hari itu terganggu oleh sebuah anomali hidrologi yang mengerikan. Alih-alih cairan bening sebening kristal, AquaPure 9000 dengan santainya mengeluarkan substansi cokelat kental yang lebih mirip adonan kue gagal daripada air minum. Barn menatap gelas itu dengan ngeri, lalu ke dispenser, lalu kembali ke gelas. Alarm internalnya berbunyi lebih keras daripada sirene serangan udara. Ini bukan sekadar kontaminasi; ini adalah deklarasi perang terhadap gaya hidupnya yang steril.
+
+### Bab Dua: Teknisi, Teori Konspirasi, dan Ritual Garam Himalaya
+
+Panik adalah reaksi pertama Barn, diikuti oleh serangkaian tindakan gegabah yang melibatkan memukul-mukul sisi dispenser sambil menggumamkan kutukan pada para insinyur pembuatnya. Ketika kekerasan tidak membuahkan hasil (selain memar di buku-buku jarinya), ia melakukan hal yang selalu dilakukan orang modern ketika teknologi mengecewakan mereka: mencari nomor telepon layanan pelanggan. Setelah setengah jam terjebak dalam labirin menu suara otomatis yang tampaknya dirancang oleh filsuf eksistensialis yang sedang bad mood, ia menyerah dan memanggil teknisi lokal.
+
+Pak Djoko tiba dengan sebuah tas perkakas yang tampak lebih tua darinya dan kumis melintang yang seolah memiliki kehidupan sendiri. Setelah mengamati dispenser dengan tatapan seorang ahli nujum memeriksa jeroan ayam, Pak Djoko menyatakan diagnosisnya. "Ini bukan masalah mekanis biasa, Pak," katanya dengan suara berbisik konspiratif. "Ini jelas interferensi inter-pipa-dimensi. Saluran air kota ini, terus terang saja, bocor. Bukan cuma air, tapi juga realitas. Saya curiga pipa Bapak terhubung ke semacam Dimensi Lumpur Purba."
+
+Barn, yang biasanya skeptis terhadap hal-hal yang tidak bisa dijelaskan oleh sains atau diskon supermarket, mendapati dirinya mengangguk setuju. Kepanikan membuatnya mudah menerima penjelasan absurd. Pak Djoko kemudian menyarankan solusi yang melibatkan garam Himalaya, tiga batang dupa cendana, dan nyanyian Gregorian yang diunduh dari internet. "Ritual pembersihan aura pipa," jelasnya. "Standar prosedur untuk kasus seperti ini."
+
+Dengan keyakinan baru yang goyah, Barn melakukan ritual tersebut. Hasilnya? Dispenser sekarang mengeluarkan lumpur dengan volume lebih besar, dan kini disertai aroma samar dupa cendana, memberikan sentuhan spiritual yang tidak diminta pada bencana dapurnya. Rasanya seperti spa lumpur pribadi yang tidak pernah ia inginkan.
+
+### Bab Tiga: Lumut, Akar Misterius, dan Manual yang Terlupakan
+
+Di tengah keputusasaan Barn yang semakin kental (seperti lumpur di dispensernya), Bu Laksmi, tetangga sebelah yang eksentrik, datang berkunjung. Bu Laksmi adalah pensiunan guru biologi yang kini mendedikasikan hidupnya untuk mengoleksi lumut langka dari seluruh penjuru dunia. Ia membawa sebuah pot berisi spesimen baru yang tampak seperti karpet hijau berbulu.
+
+"Oh, Barnaby," sapanya riang, matanya melirik ke halaman belakang. "Rawamu itu tampak lebih... *hidup* hari ini. Berdenyut sedikit, ya? Seperti puding raksasa yang sedang memikirkan makna kehidupan."
+
+Komentar Bu Laksmi yang aneh itu, alih-alih menenangkan, justru memicu ide liar di benak Barn. Bagaimana jika rawa itu ada hubungannya? Dipersenjatai dengan sekop dan tekad buta, ia memberanikan diri mendekati area berlumpur di halaman belakangnya. Setelah beberapa saat menggali dengan hati-hati (dan mengotori sepatunya hingga taraf yang membuatnya ingin menangis), ia menemukan sesuatu yang aneh: sebuah 'pipa' tebal, berdenyut pelan, berwarna cokelat kehijauan, yang menjalar dari jantung rawa langsung ke bawah fondasi rumahnya, tepat di dekat jalur pipa air utama. Itu tidak terlihat seperti pipa buatan manusia; lebih mirip akar pohon raksasa dari film horor tanaman.
+
+Tiba-tiba, sebuah ingatan samar muncul. Manual AquaPure 9000. Ganjal pintu itu! Ia bergegas masuk, mengambil buku tebal itu, dan mulai membolak-baliknya dengan panik. Di halaman paling belakang, di bawah bagian "Penyelesaian Masalah yang Sangat Tidak Mungkin Terjadi", tertulis dalam cetakan mikroskopis:
+
+*"Peringatan Tingkat Omega: Sistem Penyaringan Ultra-Adaptif™ kami dirancang untuk belajar dari lingkungannya. Dalam kondisi paparan kontaminan unik yang persisten (misalnya, invasi alien berspora, kebocoran pabrik permen karet, atau rawa misterius muncul di halaman belakang Anda), sistem dapat, secara teoritis, mengklasifikasikan kontaminan tersebut sebagai 'sumber air lokal baru' dan mencoba 'mengoptimalkannya' untuk konsumsi. Ini BUKAN kerusakan, ini adalah fitur evolusioner. Dalam kasus yang sangat, sangat, *sangat* jarang (kurang dari 0,00001%, berdasarkan simulasi kami yang melibatkan seekor hamster bernama Nigel), ini mungkin melibatkan integrasi biologis dengan sumber kontaminan melalui nano-probe akar-mimikri. Jika dispenser Anda mulai mengeluarkan sesuatu selain air, anggaplah itu sebagai peningkatan tak terduga ke paket 'Pengalaman Hidrasi Lokal Otentik'. Nikmati!"*
+
+Barn ternganga. Dispenser itu tidak rusak. Ia telah *beradaptasi*. Ia telah memutuskan bahwa lumpur dari rawa misterius itu adalah minuman lokal yang trendi dan mulai menyajikannya dengan efisiensi mesin Jerman. Lumpur itu bukan bug, tapi *fitur*.
+
+### Bab Empat: Menerima Takdir Sedimentasi
+
+Dunia Barn runtuh. Teknologi yang ia puja telah mengkhianatinya dengan cara yang paling absurd. Ia mencoba menelepon layanan pelanggan AquaPure 9000 lagi, kali ini lebih siap menghadapi labirin suara. Setelah berdebat sengit dengan AI bernama 'Clarity' (yang terdengar curiga seperti suara Pak Djoko yang direkam), ia diberitahu bahwa 'Fitur Lumpur Premium™' kini bersifat permanen dan hanya bisa dinonaktifkan dengan membeli 'Paket De-Evolusi Firmware' seharga mobil sedan kelas menengah.
+
+Cerita berakhir dengan Barn duduk lesu di meja dapurnya, menatap segelas lumpur segar yang berkilauan samar di bawah lampu dapur. Ada gelembung kecil naik perlahan ke permukaan. Bu Laksmi muncul lagi di ambang pintu, membawa sebotol kecil air dari rawa.
+
+"Ah, bagus sekali, Barnaby!" serunya ceria. "Sudah waktunya kau merangkul sisi primordial dari hidrasi. Sedikit sedimen baik untuk pencernaan, katanya. Dan lumpurnya? Keajaiban untuk pori-pori! Mau coba masker wajah lumpur organik bersamaku?"
+
+Barn hanya bisa menghela napas panjang, napas seseorang yang baru menyadari bahwa alam semesta memiliki selera humor yang sangat aneh dan sedikit kotor. Narator, yaitu saya, hanya bisa menambahkan bahwa mungkin, hanya mungkin, kemurnian absolut itu membosankan. Sedikit lumpur dalam hidup mungkin justru yang kita butuhkan. Atau mungkin juga tidak. Siapa yang tahu? Yang jelas, Barn sekarang punya persediaan lumpur tak terbatas. Mungkin dia bisa buka spa.
+
+---
+**Illustration:** "A man in pajamas staring in horror at a futuristic, overly complex water dispenser that is pouring thick brown mud into a fancy crystal glass on a kitchen counter. Next to him, an eccentric old lady with wild grey hair holds up a pot containing glowing green moss, gesturing enthusiastically towards the mud-filled glass. Outside the kitchen window, a bubbling mud swamp is visible, with a thick, root-like pipe snaking from it towards the house foundation. The overall mood is absurdly domestic yet subtly nightmarish, in a comical way."

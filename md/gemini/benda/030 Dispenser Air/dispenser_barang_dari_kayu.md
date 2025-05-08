@@ -1,0 +1,38 @@
+# Monumen Mahoni Penawar Dahaga
+
+## Tentang Asal-Usul Sebuah Benda Cair dan Kemarahan Partikel Plastik
+
+Kantor kami, sebuah entitas arsitektural yang tampaknya didesain oleh seseorang yang sangat mengagumi warna krem dan kesunyian perpustakaan saat jam makan siang, baru-baru ini mengalami revolusi—setidaknya dalam skala departemen pengadaan air minum. Dispenser plastik putih pudar yang telah melayani kami dengan kesetiaan seekor anjing tua yang agak bocor, tiba-tiba digantikan. Penggantinya bukan sekadar alat, melainkan sebuah pernyataan, sebuah manifesto setinggi pinggang yang terbuat dari kayu mahoni solid.
+
+Benda ini adalah karya—atau mungkin lebih tepatnya, obsesi—Bambang "Serat Halus" Wijoyo, seorang pengrajin lokal yang kebetulan adalah sepupu jauh dari sepupu ipar Pak Direktur, sebuah koneksi nepotisme yang biasanya hanya menghasilkan kalender dinding gratis, bukan infrastruktur hidrasi berbahan dasar pohon. Bambang, seorang pria yang memandang polipropilena dengan kebencian yang sama seperti seorang vegan memandang barbekyu iga, telah meyakinkan manajemen (melalui presentasi PowerPoint selama 90 menit tentang "Bahaya Laten Polimer Sintetis Terhadap Aura Kantor") bahwa dispenser kayu adalah masa depan. Dispenser lama dibuang dalam upacara khidmat yang melibatkan Bambang membacakan puisi tentang kebebasan molekul air dari penjara plastik, sementara Siti "Polimer" Lestari, kepala HRD kami yang pragmatis, hanya memeriksa jam tangannya berulang kali.
+
+## Fase Bulan Madu Beraroma Serbuk Gergaji
+
+Minggu pertama dengan "Sang Mahoni Agung," begitu Bambang menjulukinya (nama yang tidak pernah benar-benar populer di kalangan staf), berjalan dengan kebingungan yang sopan. Dispenser itu memang indah, dengan ukiran rumit yang menggambarkan—sejauh yang bisa kami tebak—seekor elang bertarung melawan gurita di tengah hutan pinus. Namun, keindahan datang dengan harga. Pertama, keran airnya. Bukan tuas tekan sederhana atau tombol putar yang familiar. Tidak. Bambang, dalam kearifan artistiknya, telah merancang mekanisme yang melibatkan memutar kenop berbentuk tupai sambil menekan pedal kecil di bagian bawah dengan kaki kanan, sambil sedikit memiringkan dispenser ke kiri. Instruksi manual setebal brosur properti mewah ditempel di sebelahnya, lengkap dengan diagram yang membingungkan dan catatan kaki tentang "menyelaraskan energi kayu."
+
+Agus "Netral Air," rekan kerja saya yang filosofi hidupnya adalah menghindari komplikasi sejauh mungkin, butuh tiga hari hanya untuk mendapatkan segelas air tanpa membasahi sepatunya. "Rasanya... berkayu?" komentarnya suatu pagi, menatap curiga ke dalam gelasnya seolah mengharapkan serpihan kecil melambai kembali padanya.
+
+Bambang, yang sering mampir untuk "memeriksa kondisi spiritual" dispenser ciptaannya, menepis keluhan itu. "Itu bukan rasa kayu, Agus," katanya dengan nada sabar seorang guru menjelaskan relativitas umum kepada seekor amuba. "Itu adalah *bouquet* alami, esensi mineral yang diserap pohon selama berabad-abad. Jauh lebih sehat daripada residu petrokimia dari dispenser lama!"
+
+Kemudian, masalah galon. Mengganti galon kosong pada dispenser plastik lama adalah tugas dua menit yang biasanya diserahkan kepada siapa saja yang kebetulan berada di dekatnya saat air habis. Mengganti galon pada Sang Mahoni Agung adalah operasi yang membutuhkan perencanaan, koordinasi tim (minimal tiga orang: satu mengangkat, satu menstabilkan ukiran elang-gurita, satu mengoperasikan sistem katrol mini yang dipasang Bambang), dan kadang-kadang, doa singkat.
+
+## Ketika Misteri Mengental Seperti Getah Pinus
+
+Situasi memuncak ketika suara-suara aneh mulai terdengar dari arah dispenser di malam hari. Bukan suara gemericik air biasa, tapi lebih seperti... gesekan lembut, atau cakaran kecil. Tentu saja, rumor "dispenser berhantu" menyebar lebih cepat daripada gosip tentang bonus akhir tahun. Beberapa rekan kerja bahkan mulai meninggalkan sesajen kecil berupa biskuit atau permen di dekatnya, berharap menenangkan "roh kayu" yang mungkin terganggu oleh penggunaan keran yang tidak sesuai prosedur.
+
+Siti "Polimer" Lestari, yang kesabarannya menipis secepat persediaan air minum kami, memutuskan sudah cukup. Dia tidak percaya hantu, terutama hantu yang bersarang di furnitur kantor. Dia percaya pada efisiensi, anggaran, dan fakta bahwa setidaknya lima karyawan mengeluh tentang kemungkinan tertelan serpihan kayu. Dia mengumumkan "audit mendalam terhadap infrastruktur hidrasi," sebuah istilah korporat yang indah untuk mengatakan dia akan membongkar benda terkutuk itu.
+
+Di suatu sore yang tenang, ketika sebagian besar karyawan sudah pulang bermimpi tentang air kemasan botol, Siti, bersenjatakan obeng dan tekad baja, mendekati Sang Mahoni Agung. Bambang kebetulan sedang berkunjung, mondar-mandir dengan cemas di lobi, bukan karena audit Siti, tapi karena sesuatu yang lain. "Piko hilang," gumamnya pada siapa saja yang mau mendengarkan, "Hamster kesayanganku. Aku membawanya hari ini untuk menyerap energi positif kantor, tapi dia kabur dari kandang portabelnya."
+
+Sementara Bambang meratapi hamster peliharaannya, Siti berhasil membuka panel belakang dispenser kayu yang ternyata tidak serumit kelihatannya (Bambang lebih fokus pada estetika daripada keamanan). Apa yang dia temukan bukanlah mekanisme rumit, bukan pula roh kayu yang tersinggung. Di dalam ruang kosong di bawah tempat galon seharusnya duduk, di atas tumpukan serbuk kayu yang nyaman dan beberapa remah biskuit (jelas dari sesajen yang salah alamat), duduklah Piko si hamster, tampak sangat puas dengan rumah barunya yang luas dan berukir.
+
+Ternyata, Piko lah sumber suara garukan misterius itu. Dia juga yang, dalam usahanya membangun sarang, kadang-kadang menyumbat selang air dengan serbuk kayu, memberikan "rasa kayu" yang khas itu. Dan ya, dia juga yang menggigit kabel kecil yang terhubung ke lampu indikator, menyebabkan beberapa percikan api kecil yang disalahartikan sebagai aktivitas paranormal.
+
+## Epilog: Kembalinya Era Polipropilena
+
+Penemuan Piko mengakhiri era Sang Mahoni Agung. Bambang, lega karena menemukan Piko (meskipun sedikit malu karena hamster-nya ternyata adalah biang kerok), dengan enggan setuju untuk memindahkan dispensernya ke sudut lobi sebagai "instalasi seni interaktif" (label yang dibuat Siti agar Bambang tidak terlalu sedih). Dispenser plastik putih yang tua dan bocor itu ditarik kembali dari gudang, disambut dengan sorak-sorai kecil dari Agus dan beberapa karyawan lain yang haus.
+
+Bambang dihukum membersihkan remah-remah makanan hamster dari karpet kantor selama sebulan. Dia melakukannya dengan sungguh-sungguh, sambil sesekali menjelaskan kepada petugas kebersihan tentang superioritas serat alami dibandingkan nilon sintetis pada sikat pembersih. Siti kembali bekerja dengan efisiensi dinginnya, memastikan pasokan air galon tidak pernah lagi terganggu oleh fauna pengerat. Dan Agus? Agus akhirnya bisa minum air tanpa perlu konsultasi manual atau khawatir menelan serpihan furnitur. Airnya mungkin tidak memiliki *bouquet* alami, tapi setidaknya rasanya seperti... yah, air. Dan di dunia yang sudah cukup rumit ini, kadang-kadang itu sudah lebih dari cukup.
+
+---
+**Illustration:** "A frantic-looking hamster wearing a tiny miner's helmet peeking out from inside an overly ornate, carved wooden water dispenser. Next to it, a stern woman in a business suit holds a screwdriver triumphantly, while in the background, a man with wild hair searches desperately under office desks. Another office worker nearby looks utterly relieved while drinking from a plain, old plastic water cooler."

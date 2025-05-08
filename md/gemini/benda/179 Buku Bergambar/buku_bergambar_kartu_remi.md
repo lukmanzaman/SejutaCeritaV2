@@ -1,0 +1,46 @@
+# Pertarungan Sengit di Lorong Hobi
+
+## Ketika Kucing Bertemu Sekop
+
+Semua kekacauan ini dimulai, seperti kebanyakan kekacauan tingkat menengah yang melibatkan orang dewasa berpakaian rapi, di sebuah ruangan berkarpet abu-abu kusam dengan pencahayaan neon yang membuat semua orang terlihat sedikit sakit. Ruangan ini, yang secara resmi dikenal sebagai "Ruang Rapat Multifungsi No. 3 Balai Kota", lebih sering berfungsi sebagai tempat penyimpanan sementara untuk brosur-brosur pariwisata yang sudah kedaluwarsa dan kursi lipat yang reyot. Namun, pada hari Selasa yang kelabu itu, ruangan tersebut menjadi medan pertempuran intelektual (atau setidaknya, perdebatan sengit) antara dua faksi yang paling ditakuti di dunia hobi lokal: Klub Penggemar Buku Bergambar Kucing Bersepatu Boots (KPBKB) dan Persatuan Pecinta Permainan Kartu Strategis Kompleks (P3KSK).
+
+Subjek perselisihan? Sebuah gambar. Bukan sembarang gambar, tentu saja. Ini adalah ilustrasi yang sangat spesifik dari edisi ketujuh buku *Petualangan Puss dalam Sepatu Bot*, sebuah buku yang dicetak pada tahun 1978 dengan jumlah terbatas karena, menurut legenda urban para kolektor buku, mesin cetaknya mengalami gangguan teknis setelah secara tidak sengaja mencampur tinta biru dengan selai blueberry. Ilustrasi yang diperebutkan menampilkan sang protagonis kucing, dengan sepatu bot kulit imitasi merah marunnya yang ikonik, sedang memegang kartu As Sekop dengan seringai penuh teka-teki.
+
+Di satu sudut ring (metaforis, tentu saja; Ruang Rapat No. 3 tidak memiliki ring), duduklah Barnaby Button, ketua KPBKB. Barnaby adalah pria yang menganggap lipatan halaman sebagai kejahatan terhadap kemanusiaan dan percaya bahwa aroma kertas tua adalah parfum terbaik di dunia. Baginya, ilustrasi kucing memegang As Sekop adalah puncak ekspresi seni naratif visual. "Ini adalah representasi sempurna dari kecerdikan Puss," jelasnya dengan nada yang biasanya digunakan orang untuk membahas teori relativitas Einstein. "Kartu itu melambangkan kecerdasan strategisnya, kemampuannya untuk... yah, untuk memegang kartu. Dan sepatu botnya! Lihatlah detail jahitan pada sepatu bot itu!"
+
+Di sudut lain, dengan tatapan setajam pisau bedah dan kesabaran setipis kertas tisu, adalah Agnes Periwinkle, Presiden P3KSK. Agnes bisa menjelaskan perbedaan antara 17 varian aturan Bridge yang hanya dimainkan di Mongolia bagian utara dan percaya bahwa alam semesta pada dasarnya adalah permainan kartu raksasa yang sangat rumit. Baginya, As Sekop bukanlah sekadar kartu; itu adalah *simbol*. "As Sekop," katanya, suaranya bergetar karena emosi yang tertahan (atau mungkin karena AC ruangan yang disetel terlalu dingin), "adalah representasi tertinggi dari potensi tak terbatas, kekuatan tunggal yang dapat mengubah jalannya permainan. Penggambarannya di tangan seekor *kucing fiksi* dalam sepatu bot adalah sebuah penghinaan terhadap kesakralan permainan kartu!"
+
+Penengah dalam drama absurd ini adalah Pak Herman dari departemen "Koordinasi Hobi dan Penggunaan Simbol Publik Minor". Pak Herman adalah veteran birokrasi yang telah melihat semuanya, mulai dari perang perangko hingga perselisihan sengit mengenai warna benang rajut resmi untuk syal tim sepak bola lokal. Yang dia inginkan hanyalah agar formulir "Penyelesaian Sengketa Simbolik Minor Antar-Kelompok Hobi" (Formulir 7-B/Kucing/Sekop) diisi dengan benar, ditandatangani dengan tinta biru (bukan hitam atau, Tuhan melarang, hijau), dan diserahkan dalam rangkap tiga sebelum jam makan siang. "Baiklah, baiklah," katanya sambil memijat pelipisnya. "Mari kita fokus pada Pasal 3, Ayat 4b dari Peraturan Penggunaan Gambar Publik Non-Esensial Kota. Apakah kucing tersebut secara eksplisit *bermain* kartu, atau hanya *memegangnya*? Ini penting untuk klasifikasi."
+
+## Eskalasi Absurditas dan Penemuan Capung
+
+Perdebatan memanas. Barnaby mengeluarkan salinan buku edisi ketujuh yang dibungkus plastik kedap udara, menunjuk detail goresan pena yang menurutnya membuktikan niat artistik sang ilustrator untuk menekankan "ke-kucing-an" karakter, bukan "ke-kartu-an" objek. Agnes membalas dengan mempresentasikan diagram alir setebal kamus tentang signifikansi historis simbol sekop, mulai dari zaman ksatria hingga penggunaannya dalam trik sulap murahan.
+
+Pak Herman mencoba menengahi dengan menyarankan kompromi: mungkin mereka bisa menggunakan gambar kucing *tanpa* kartu, atau kartu *tanpa* kucing? Usulan ini ditolak mentah-mentah oleh kedua belah pihak dengan pandangan jijik yang sama, sebuah momen langka persatuan dalam ketidaksetujuan.
+
+Di tengah kekacauan argumen tentang apakah bulu di telinga kucing itu digambar searah jarum jam atau berlawanan (sebuah poin yang menurut Barnaby sangat relevan dengan interpretasi artistik), narator kita—seorang sukarelawan perpustakaan bernama Clara yang terjebak di sana karena dia satu-satunya yang tahu cara mengoperasikan proyektor tua—memperhatikan sesuatu yang aneh. Clara lebih tertarik pada kualitas penjilidan buku dan tekstur linen kartu remi daripada perdebatan itu sendiri. Sambil iseng membolak-balik salinan buku milik Barnaby (dengan sangat hati-hati, tentu saja), matanya menangkap detail kecil di sudut kanan bawah ilustrasi yang diperebutkan. Detail yang sama sekali tidak relevan dengan kucing, sepatu bot, atau kartu As Sekop. Itu adalah gambar capung kecil yang digambar dengan sangat halus.
+
+"Permisi," Clara menyela, suaranya hampir tidak terdengar di tengah hiruk-pikuk perdebatan. "Apakah... apakah ilustrator buku ini kebetulan punya nama belakang 'Flutterwing'?"
+
+Ruangan mendadak hening. Barnaby dan Agnes menatap Clara seolah dia baru saja mengumumkan bahwa bulan terbuat dari keju Gorgonzola. Pak Herman berhenti mencoba melipat Formulir 7-B/Kucing/Sekop menjadi bentuk pesawat kertas.
+
+"Arthur Flutterwing?" tanya Barnaby, alisnya terangkat. "Ya, itu nama ilustratornya. Bagaimana Anda tahu?"
+
+"Dan," lanjut Clara, kini gilirannya mengeluarkan satu set kartu remi P3KSK edisi kolektor dari tasnya (dia anggota pasif, lebih suka mengagumi desainnya daripada memainkannya), "apakah perancang set kartu edisi 'Simfoni Strategi' ini juga bernama Arthur Flutterwing?"
+
+Agnes menyipitkan matanya, memeriksa bagian belakang kotak kartu. "Ya. Arthur Q. Flutterwing. Mengapa?"
+
+Clara dengan hati-hati membuka kartu As Sekop dari set P3KSK di bawah cahaya proyektor yang berkedip-kedip. Dan di sana, di sudut bawah bilah sekop, tersembunyi di antara ukiran rumit, ada gambar capung kecil yang identik.
+
+## Epifani di Ruang Rapat Nomor 3
+
+Ternyata, Arthur Q. Flutterwing, seorang seniman eksentrik yang dikenal karena kecintaannya pada capung dan teh chamomile, adalah orang yang sama di balik ilustrasi buku *dan* desain kartu remi tersebut. Dalam sebuah catatan kaki yang terlupakan di formulir pendaftaran hak cipta (yang secara kebetulan ditemukan Pak Herman saat mencari penjepit kertas), Flutterwing menjelaskan bahwa dia sengaja menyatukan kedua elemen itu—kucing bersepatu bot dan As Sekop—sebagai "jembatan simbolik antara dunia narasi imajinatif dan logika strategis," dengan capung sebagai tanda tangannya yang tersembunyi. Dia berharap karyanya akan mendorong para penggemar buku untuk mencoba bermain kartu, dan para pemain kartu untuk menghargai seni ilustrasi. Ironisnya, karyanya malah memicu perang dingin antar-hobi.
+
+Barnaby dan Agnes terdiam, memproses informasi baru ini. Seluruh argumen mereka, semua analisis mendalam tentang dominasi simbolik, tiba-tiba tampak... agak konyol. Kucing itu tidak *merebut* simbol sakral kartu; kartu itu tidak *merendahkan* seni ilustrasi. Keduanya adalah bagian dari visi artistik yang sama, sebuah lelucon kosmik kecil dari seorang seniman yang mungkin sedang terkekeh di suatu tempat sambil menyeruput teh chamomile-nya.
+
+Pak Herman, merasakan kesempatan untuk akhirnya menyelesaikan kasus ini, dengan cepat mengetik kesimpulan di Formulir 7-B/Kucing/Sekop: "Sengketa diselesaikan. Kedua pihak sepakat bahwa simbol dapat digunakan bersama sebagai penghormatan kepada visi artistik Tuan Flutterwing. Direkomendasikan acara amal bersama dengan tema 'Kucing, Kartu, dan Capung'." Dia berhasil menyelesaikannya tepat sebelum bel makan siang berbunyi.
+
+Barnaby dan Agnes saling pandang, sebuah pemahaman baru (dan sedikit rasa malu) melintas di mata mereka. Mungkin, hanya mungkin, ada ruang di dunia ini untuk kucing bersepatu bot *dan* As Sekop. Dan mungkin, hanya mungkin, capung adalah kunci dari semuanya. Atau mungkin itu hanya detail kecil yang tidak penting. Sulit dikatakan dalam kekacauan dunia hobi yang rumit ini.
+
+---
+**Illustration:** "A slightly bewildered-looking tabby cat wearing oversized maroon boots, sitting awkwardly at a small meeting table across from a stern-looking woman holding a giant Ace of Spades card like a shield. Between them, a tired bureaucrat in a cheap suit is desperately trying to staple together a ridiculously long form titled 'Form 7-B/Cat/Spade'. In the background, barely visible in the corner of both the book illustration displayed on a flickering projector and the Ace of Spades card, is a tiny, almost invisible dragonfly. The room has drab grey carpets and fluorescent lighting."

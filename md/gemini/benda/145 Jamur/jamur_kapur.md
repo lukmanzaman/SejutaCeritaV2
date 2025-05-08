@@ -1,0 +1,44 @@
+# Prosedur Operasional Fungi
+
+### Di Mana Segalanya Dimulai (Seperti Biasa, Secara Tidak Sengaja)
+
+Departemen Dokumentasi dan Pengarsipan Redundansi (DDPR) adalah salah satu pilar kokoh pemerintahan yang keberadaannya sering dipertanyakan, terutama oleh mereka yang bekerja di dalamnya. Terletak di gedung beton tanpa jendela yang secara arsitektural tampak berusaha meminta maaf atas keberadaannya, DDPR memiliki satu tujuan mulia: menyimpan kertas. Banyak sekali kertas. Kertas-kertas ini berisi informasi yang pada suatu waktu dianggap cukup penting untuk ditulis, tetapi kini telah mencapai status legendaris karena tidak ada yang bisa mengingat mengapa.
+
+Di jantung operasi pengarsipan ini, atau lebih tepatnya di sudut paling berdebu dan terlupakan, duduklah Barnaby Butterfield. Barnaby bukanlah tipe pahlawan. Dia bahkan bukan tipe karakter sampingan yang menarik. Dia adalah tipe orang yang Anda lupakan bahkan saat Anda sedang berbicara dengannya. Pekerjaannya melibatkan pemindahan tumpukan dokumen dari satu rak ke rak lain, sesekali menandainya dengan sistem kapur berwarna yang begitu rumit sehingga penciptanya sendiri mungkin akan menyerah dan memutuskan untuk membakarnya saja.
+
+Suatu Selasa pagi yang secara khusus tidak luar biasa, saat Barnaby sedang berjuang melawan bundel dokumen setebal kamus dengan judul bombastis "Protokol Penanganan Teh Tumpah di Meja Rapat Komite ke-3 (Revisi 17b)", dia melihat sesuatu yang aneh. Tumbuh tepat di atas garis kapur *biru langit* yang menandai dokumen itu sebagai "Prioritas Rendah Sekali (Jangan Dibuka Kecuali Kiamat Sudah Dekat, Mungkin Setelahnya)", adalah sebuah jamur. Bukan jamur biasa yang membosankan seperti yang mungkin Anda temukan di roti basi. Jamur ini berwarna ungu neon yang menyilaukan dan tampak berdenyut dengan energi kosmik yang terpendam, atau mungkin hanya gangguan pencernaan jamur.
+
+### Sebuah Perkembangan yang Mengejutkan dan Birokratis
+
+Barnaby, yang respons utamanya terhadap hal tak terduga adalah kepanikan ringan diikuti keinginan kuat untuk tidak terlibat, mencoba mengikis jamur itu dengan ujung penggarisnya. Ini, tentu saja, adalah sebuah kesalahan. Jamur itu, merasa terganggu dari perenungan filosofisnya (atau apa pun yang dilakukan jamur ungu neon saat sendirian), melepaskan awan spora berkilauan. Spora itu melayang anggun di udara sebelum mendarat dengan lembut di lubang hidung Barnaby.
+
+Efeknya tidak langsung terasa. Tidak ada ledakan, tidak ada transformasi mengerikan. Hanya saja, tiba-tiba Barnaby merasakan dorongan yang tak tertahankan untuk merapikan formulir cuti rangkap tiga yang ada di mejanya. Bukan hanya merapikan, dia mengisinya dengan detail yang sempurna, menggunakan kalimat standar yang disetujui komite, dan bahkan berhasil membuatnya tampak... efisien. Ini sangat aneh, mengingat Barnaby biasanya membutuhkan tiga hari dan dua cangkir kopi dingin untuk mengisi formulir permintaan staples.
+
+Berita tentang "jamur efisiensi" ini (sebutan yang kurang imajinatif, tapi sangat birokratis) sampai ke telinga Tuan Reginald Pinstripe, atasan Barnaby. Tuan Pinstripe adalah pria yang percaya bahwa alam semesta akan berjalan lebih lancar jika semuanya diatur dalam sub-bagian bernomor dan diedarkan melalui memo internal. Mendengar tentang jamur yang membuat bawahannya tiba-tiba kompeten dalam tugas paling membosankan sekalipun, mata Tuan Pinstripe berbinar dengan cahaya yang biasanya hanya terlihat pada predator puncak yang menemukan prasmanan gratis.
+
+"Butterfield!" seru Tuan Pinstripe, menerobos masuk ke sudut Barnaby dengan energi seorang manajer yang baru saja menemukan cara untuk memotong anggaran teh sebesar 0.5%. "Aset fungi ini! Kita harus membudidayakannya! Bayangkan potensinya! Rapat akan dimulai tepat waktu! Laporan akan selesai sebelum tenggat! Kita bisa... kita bisa mencapai Tingkat Efisiensi Optimal!"
+
+### Eskalasi Fungi dan Dilema Kapur
+
+Barnaby, di bawah tekanan antusiasme manajerial yang menakutkan, mencoba membudidayakan jamur ungu itu. Anehnya, jamur itu menolak tumbuh di mana pun kecuali di dekat atau langsung di atas kapur *biru langit* spesifik yang sama yang ditemukan pada dokumen teh tumpah. Kapur merah, kuning, hijau, bahkan kapur putih standar yang membosankan, semuanya diabaikan oleh jamur pemilih ini. Seolah-olah jamur itu memiliki selera artistik yang sangat terbatas.
+
+Sementara itu, efek samping spora mulai menyebar di antara staf yang penasaran (atau sial) yang mendekati sudut Barnaby. Orang-orang mulai berbicara dalam kalimat pasif yang rumit. Rapat dadakan diadakan untuk membahas prosedur pengadaan penjepit kertas. Humor menjadi barang langka, digantikan oleh apresiasi mendalam terhadap keindahan struktur kalimat dalam manual prosedur operasional standar. Departemen Dokumentasi dan Pengarsipan Redundansi menjadi tempat yang sangat efisien, sangat teratur, dan sangat, sangat membosankan.
+
+Konflik pun muncul. Departemen Penomoran Stapler (DPS), yang selalu iri dengan anggaran kapur DDPR yang sedikit lebih besar, mencoba melakukan operasi intelijen gaya Perang Dingin untuk mencuri sampel jamur dan kapur biru langit. Operasi ini gagal total ketika agen DPS tersesat di labirin rak arsip dan akhirnya menyerahkan diri, meminta formulir pengakuan dosa (yang, berkat spora, diisi dengan sangat rapi). Semua orang terfokus pada jamur ungu sebagai sumber keajaiban (atau kutukan) ini, sebuah pengalih perhatian yang sempurna.
+
+### Klimaks Kapur dan Anti-Klimaks Birokratis
+
+Tuan Pinstripe, dibutakan oleh visinya tentang utopia birokrasi, memutuskan langkah selanjutnya yang logis (baginya): menyebarkan spora efisiensi ke seluruh gedung melalui sistem ventilasi saat rapat evaluasi kinerja tahunan. "Seluruh lembaga akan berjalan seperti mesin yang diminyaki dengan baik!" serunya, matanya berkilat-kilat.
+
+Barnaby, yang meskipun kini ahli mengisi formulir, masih memiliki sisa-sisa jiwa manusia yang mampu mengenali kengerian dalam sebuah dunia tanpa lelucon yang buruk, menyadari bahwa dia harus bertindak. Dalam kepanikannya, dia teringat sesuatu yang tidak penting yang dia arsipkan beberapa bulan lalu: kotak asli dari kapur biru langit itu. Karena peraturan DDPR nomor 47-sub-bagian-C-ayat-3a mengharuskan penyimpanan semua kemasan selama minimal setengah abad ("untuk tujuan audit historis yang tidak ditentukan"), dia mengambil kotak itu.
+
+Di sisi kotak, dalam cetakan kecil yang nyaris tak terbaca, tertulis: "Kapur Anti-Jamur Eksperimental X-7 (Peringatan: Dapat menyebabkan efek samping birokratis tak terduga jika terpapar pada Fungi Ungu Jenis Tertentu. Proyek Dihentikan.)". Tiba-tiba segalanya menjadi jelas. Bukan jamurnya yang ajaib. Jamur itu hanyalah jamur ungu biasa yang kebetulan menemukan lingkungan yang aneh. Kapur biru langit itulah biang keladinya – sebuah produk gagal dari Divisi Riset dan Pengembangan Hal-Hal Aneh DDPR yang sudah lama dibubarkan.
+
+Dengan pengetahuan ini, Barnaby berlari ke gudang penyimpanan kapur. Jika kapur biru menyebabkan masalah, mungkin kapur lain bisa memperbaikinya? Logikanya cacat, tapi dalam situasi putus asa, logika cacat seringkali merupakan satu-satunya jenis logika yang tersedia. Dia meraih sekotak kapur *merah padam* (berlabel "Eksperimen Pewarna Kain Gagal Z-9: Hindari Kontak Dengan Udara Kantor").
+
+Tepat saat Tuan Pinstripe hendak menekan tombol "Sebarkan Efisiensi", Barnaby menyerbu ruang kontrol ventilasi dan melemparkan segenggam debu kapur merah ke dalam saluran udara utama. Terjadi keheningan sesaat, diikuti oleh suara kolektif orang-orang yang tiba-tiba menyadari betapa konyolnya dasi yang mereka kenakan. Seseorang menceritakan lelucon tentang penguin dan mesin fotokopi, dan tawa canggung yang melegakan menggema di seluruh gedung.
+
+Tuan Pinstripe, terkena dosis penuh debu kapur merah, tidak kembali normal sepenuhnya. Dia menjadi sangat efisien dalam menulis permintaan maaf yang tulus dan mendalam, menghasilkan dokumen setebal 500 halaman rangkap lima yang merinci penyesalannya. Barnaby, secara tidak sengaja menjadi penyelamat departemen dari efisiensi absolut, dipromosikan menjadi Kepala Divisi Penanganan Insiden Fungi Tak Terduga dan Manajemen Kapur Eksperimental. Itu adalah posisi yang diciptakan khusus untuknya, dan kemungkinan besar tidak akan pernah ada insiden lain yang memerlukannya. Tapi setidaknya, kertas kerjanya sekarang sangat rapi.
+
+---
+**Illustration:** "A frantic, dishevelled office worker in a dull grey suit (Barnaby) throwing bright red chalk dust into an air vent, while a stern-faced manager in a pinstripe suit (Pinstripe) stands rigidly holding a massive stack of triplicate forms. In the background, glowing purple mushrooms sprout absurdly from a pile of old documents marked with blue chalk lines. The office setting is overwhelmingly beige and bureaucratic, making the colourful fungi and chalk dust stand out comically."

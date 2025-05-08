@@ -1,0 +1,46 @@
+# Hidung yang Berbicara Terlalu Banyak
+
+## Pil Kecil Penenang Jiwa (atau Tidak)
+
+Barnaby Button adalah pria yang hidupnya diatur oleh spreadsheet dan tenggat waktu. Sebagai seorang akuntan junior di firma akuntansi megah bernama "Hitung Mundur & Rekan" (nama yang ironisnya selalu membuatnya cemas), tingkat stres Barnaby sering kali mencapai level yang hanya bisa ditandingi oleh ketel teh yang lupa dimatikan. Dalam upayanya mencari ketenangan batin tanpa harus benar-benar melakukan yoga (yang menurutnya melibatkan terlalu banyak peregangan mencurigakan), Barnaby tersandung pada sebuah produk revolusioner di sudut gelap internet: AuraCapsules™.
+
+Brosur daringnya—yang didesain dengan perpaduan warna pastel yang menenangkan dan font yang tampak ditulis oleh peri mabuk—menjanjikan hal-hal luar biasa. "Rasakan Ketenangan dari Dalam!" serunya. "AuraCapsules™ adalah terobosan mutakhir dalam teknologi kesejahteraan personal. Kapsul nano kami yang dipatenkan secara lembut melepaskan esensi aromaterapi murni langsung ke aliran kesadaran Anda, menyeimbangkan *chi* dan menyelaraskan *vibe* Anda dengan frekuensi kosmik relaksasi." Barnaby, yang pemahamannya tentang *chi* dan *vibe* setara dengan pemahaman seekor lemming tentang pasar saham, hanya fokus pada kata "relaksasi" dan "langsung". Tanpa pikir panjang, dia memesan sebotol varian "Lavender Lelap Surgawi". Harganya cukup mahal untuk sesuatu yang ukurannya lebih kecil dari kacang polong, tapi Barnaby menganggapnya sebagai investasi untuk kewarasannya.
+
+Hari Senin datang lebih cepat dari kereta ekspres yang terlambat. Barnaby memiliki presentasi penting di depan Tuan Grimshaw, bosnya yang terkenal memiliki kesabaran setipis kertas tisu basah dan senyum yang tampak dipinjam dari patung gargoyle. Merasa gelombang panik mulai naik seperti air bah di musim hujan, Barnaby menelan satu AuraCapsule™ Lavender dengan segelas air keran yang rasanya agak seperti kaporit dan harapan.
+
+## Efek Samping yang Sedikit... Wangi
+
+Di ruang rapat, Barnaby merasa ada yang aneh. Bukan hanya rasa gugupnya yang menguap seperti embun pagi di Sahara, tapi ia merasa *sangat* tenang. Begitu tenang, hingga ia hampir tidak peduli ketika proyektor menampilkan slide-nya secara terbalik. Yang lebih aneh lagi, suasana di ruangan itu ikut berubah. Tuan Grimshaw, yang biasanya duduk tegak seperti tiang bendera, tampak melorot di kursinya, matanya setengah terpejam. Rekan-rekan Barnaby yang lain mulai menguap serempak, menciptakan paduan suara kantuk yang aneh. Puncaknya adalah ketika Tuan Grimshaw benar-benar tertidur pulas, kepalanya terkulai di atas tumpukan laporan keuangan, diiringi dengkuran lembut yang berirama. Presentasi Barnaby berakhir prematur dengan semua orang di ruangan itu, kecuali dirinya, terlelap dalam damai. Barnaby, meskipun bingung, merasa ini adalah presentasi tersuksesnya sejauh ini.
+
+Merasa kekuatan Lavender terlalu pasif untuk pekerjaan akuntansi yang membutuhkan fokus setajam silet, Barnaby memutuskan mencoba varian lain keesokan harinya: "Peppermint Pembuka Pikiran". Dia menelan satu kapsul dengan optimisme baru. Efeknya instan. Pikiran Barnaby terasa jernih, angka-angka menari di depan matanya dengan keteraturan yang indah. Dia merasa bisa menghitung jumlah atom dalam secangkir kopi jika diberi waktu cukup. Namun, ada konsekuensi tak terduga.
+
+Ketika dia perlu menyalin beberapa dokumen, mesin fotokopi di kantor—mesin tua rewel yang biasanya membutuhkan bujukan lembut dan sesekali tendangan—tiba-tiba bekerja dengan kecepatan supersonik. Anehnya, selain salinan dokumen, mesin itu juga mulai mencetak halaman-halaman berisi resep kue black forest dan diagram cara merakit rumah burung. Barnaby, dalam kejernihan pikirannya yang baru, *yakin* ini ada hubungannya dengan dirinya. Di mejanya, rekan kerjanya, Susan dari bagian penggajian, tiba-tiba menatap spreadsheet Barnaby dengan penuh kekaguman, sesuatu yang belum pernah terjadi sebelumnya. "Angka-angka ini... begitu... memikat," gumam Susan, matanya berkaca-kaca.
+
+Situasi semakin absurd ketika Barnaby mencoba kapsul "Mawar Memikat Hati" pada hari Rabu, berharap sedikit meningkatkan kharismanya untuk negosiasi dengan klien sulit. Saat makan siang di taman kota, dia mendapati dirinya tiba-tiba menjadi pusat perhatian—bukan dari manusia, tapi dari seluruh populasi merpati lokal. Mereka mengerumuninya, hinggap di bahu dan kepalanya, menatapnya dengan tatapan penuh puja. Puncaknya adalah ketika petugas kebersihan taman, seorang pria paruh baya bernama Pak Slamet, mendekatinya dengan setangkai dandelion layu dan menyatakan perasaan kagum yang mendalam pada "aura wangi nan agung" Barnaby. Barnaby melarikan diri kembali ke kantor, meninggalkan Pak Slamet dan merpati-merpati yang patah hati.
+
+## Investigasi Olfaktori Pribadi
+
+Barnaby mulai panik. Ini bukan sekadar efek plasebo atau kebetulan kosmik. Ada pola di sini. Dia mulai curiga bahwa bukan hanya *pikirannya* yang terpengaruh, tapi ada sesuatu yang lebih literal terjadi. Dengan ngeri, dia menyadari sebuah fakta yang mengerikan: *dia* mengeluarkan aroma-aroma ini. Bukan secara metaforis, tapi secara harfiah. Dia bisa mencium samar-samar wangi mawar yang menempel di bajunya, bahkan setelah mandi dua kali.
+
+Dia mencoba mencari informasi lebih lanjut tentang AuraCapsules™. Namun, situs web tempat dia membelinya kini menampilkan pesan error 404 dan sebuah animasi GIF berulang seekor hamster yang menari mengenakan topi sombrero. Tidak ada kontak, tidak ada penjelasan. Perusahaan itu seolah lenyap ditelan eter digital.
+
+Putus asa, Barnaby memeriksa kembali botol AuraCapsules™ yang hampir kosong itu. Dia memutarnya di tangannya, mencari petunjuk apa pun. Dan di sana, di bagian bawah botol, tertulis sesuatu dengan huruf yang sangat, sangat kecil, begitu kecil sehingga Barnaby harus menggunakan kaca pembesar yang biasa dia pakai untuk memeriksa keaslian faktur pajak.
+
+## Kebenaran yang Berbau Aneh
+
+Tulisan itu berbunyi: "PERINGATAN KERAS NAMUN DICETAK KECIL AGAR TIDAK MERUSAK ESTETIKA BOTOL: Hanya untuk penggunaan eksternal pada perangkat diffuser ultrasonik model Z-7 'Zenith AromaBlaster' (dijual terpisah, baterai tidak termasuk). Jangan, dalam kondisi apa pun, ditelan. Efek samping internal tidak diketahui secara pasti oleh departemen hukum kami, namun rumor di lab menyebutkan kemungkinan besar akan sangat aneh dan berpotensi menarik perhatian burung secara berlebihan."
+
+Jantung Barnaby serasa jatuh ke perutnya, lalu memantul kembali ke tenggorokannya. Dia telah menelan kapsul yang seharusnya dilarutkan di udara. Dia telah, secara efektif, mengubah dirinya menjadi diffuser berjalan. Ini menjelaskan segalanya: kantuk massal akibat Lavender, mesin fotokopi yang menggila karena Peppermint (mungkin sensornya bereaksi aneh terhadap molekul peppermint?), dan daya tarik fatalnya terhadap merpati dan Pak Slamet akibat Mawar. Dia adalah bom aromaterapi berjalan.
+
+## Resolusi Beraroma Kopi
+
+Bagaimana cara menghentikannya? Tidak ada tombol 'off' pada tubuh manusia. Barnaby panik menjelajahi forum-forum internet yang meragukan, mencari cara menetralkan efek aromaterapi internal. Sarannya bervariasi dari "mandi susu kambing di bawah sinar bulan purnama" hingga "bernyanyi mundur lagu kebangsaan". Akhirnya, sebuah utas menyarankan sesuatu yang terdengar sedikit lebih masuk akal (dalam konteks absurditas ini): kopi bubuk. Katanya, kopi bisa menyerap bau.
+
+Dengan tidak ada pilihan lain yang lebih baik, Barnaby menyendok satu sendok penuh bubuk kopi robusta murah langsung ke mulutnya. Rasanya mengerikan, seperti menjilat dasar asbak tua, tapi dia menelannya dengan tekad baja.
+
+Ajaibnya, atau mungkin hanya karena sistem tubuhnya akhirnya berhasil memetabolisme kapsul terakhir, efek aromatik itu perlahan memudar. Tidak ada lagi gelombang kantuk massal, mesin fotokopi kembali normal (rewel seperti biasa), dan merpati-merpati kembali mengabaikannya. Namun, ada efek samping baru: selama seminggu penuh, Barnaby mengeluarkan aroma samar tapi persisten seperti kedai kopi yang baru buka. Rekan-rekannya mulai memanggilnya "Barnabrew".
+
+Barnaby Button kembali ke kehidupannya yang diatur spreadsheet, sedikit lebih bijak, dan memutuskan bahwa cara terbaik untuk menghilangkan stres mungkin adalah dengan membeli satu set drum elektrik dan memainkannya dengan headphone di volume maksimal. Setidaknya, itu hanya akan mengganggu tetangganya, bukan seluruh ekosistem perkotaan. AuraCapsules™? Dia menyimpannya di laci paling bawah, sebagai pengingat bahwa solusi cepat seringkali datang dengan bau yang tak terduga.
+
+---
+**Illustration:** "A flustered accountant, Barnaby Button, sitting at his office desk, smelling faintly like coffee. Around him, subtle chaos reigns: a pigeon peeks curiously through the window, his boss is just waking up groggily from a nap on a pile of papers, and the office photocopier has a single sheet sticking out with a poorly printed drawing of a sombrero-wearing hamster. The overall style should be whimsical and slightly surreal, capturing the essence of mundane office life disrupted by absurdity."

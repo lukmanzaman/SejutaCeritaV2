@@ -1,0 +1,40 @@
+# Balada Keran Karatan dan Partikel Kebingungan
+
+## Sudut Pandang Seorang Pemerhati Hidrasi Urban Minor
+
+Di sebuah lekukan kota yang bahkan dilupakan oleh Google Street View, terjepitt di antara gudang yang memproduksi kaus kaki bermotif politisi gagal dan pabrik tahu yang beroperasi hanya saat bulan purnama ganjil, terdapat sebuah anomali hidrologi yang signifikan. Atau setidaknya, begitulah menurut Barnaby Wibisana, satu-satunya orang di radius lima kilometer yang peduli. Barnaby bukanlah detektif, ilmuwan, atau bahkan tukang ledeng. Profesinya, jika bisa disebut begitu, adalah "Pemerhati Fenomena Air Minor Tingkat Kelurahan Tak Diakui," sebuah jabatan yang ia ciptakan sendiri setelah dipecat dari posisi Junior Asisten Fotokopi Divisi Pengarsipan Keluhan Kertas Macet.
+
+Pojok terpencil ini, yang oleh penduduk setempat (kedua-duanya) hanya disebut "Situ," memiliki satu fitur menonjol: sebuah keran air publik model kuno, terbuat dari logam yang sudah lupa warna aslinya apa, dan terus-menerus meneteskan air dengan ritme yang mengganggu pola tidur jangkrik setempat. Ini bukan sembarang air. Ini adalah *air putih*. Air jernih, tak berbau, tak berwarna, persis seperti triliunan liter air putih lainnya di planet ini. Kecuali, tentu saja, air yang ini tidak persis seperti itu.
+
+Barnaby telah menghabiskan tiga bulan terakhirnya mendokumentasikan efek air dari keran Nomor Tujuh (dia menomorinya sendiri, karena tidak ada orang lain yang cukup peduli untuk melakukannya). Penelitiannya, yang terdiri dari catatan tangan di buku agenda bekas bertahun 2007 dan grafik yang digambar dengan spidol warna-warni di belakang kalender promosi toko bangunan, menunjukkan pola yang mengkhawatirkan, atau setidaknya, membingungkan. Siapapun yang meminum air dari keran Nomor Tujuh akan mengalami serangkaian efek samping yang aneh tapi spesifik selama tepat tujuh belas menit: dorongan tak tertahankan untuk merapikan barang-barang yang bukan miliknya, kemampuan sementara untuk berbicara dalam dialek pesisir utara Jawa Tengah yang nyaris punah, dan keinginan kuat untuk membeli asuransi jiwa untuk hewan peliharaan yang tidak mereka miliki.
+
+## Misteri Molekuler di Gang Senggol
+
+"Ini bukan sekadar H2O, Siti," ujar Barnaby suatu sore, sambil mengamati seorang kurir paket yang baru saja meminum air keran itu dan kini sedang sibuk menata ulang tumpukan ban bekas di seberang gang dengan presisi geometris yang mengagumkan.
+
+Siti, penjual gorengan satu-satunya di "Situ" yang menggunakan minyak jelantah berusia arkeologis, hanya mendengus. "Itu cuma air, Mas Barnaby. Mungkin kurirnya kurang tidur." Siti telah melihat banyak hal aneh di gang itu – mulai dari kucing yang bisa memprediksi hasil pertandingan liga dangdut hingga kompetisi menatap tembok antar preman pensiun – sehingga air yang membuat orang jadi sedikit rapi tidak masuk dalam daftar sepuluh besar keanehannya.
+
+"Tidak, tidak," bantah Barnaby, matanya berbinar dengan semangat seorang penemu yang baru saja salah mengidentifikasi jamur di roti tawarnya. "Ada sesuatu dalam struktur molekulernya. Mungkin isotop hidrogen yang tidak stabil? Atau kontaminasi partikel sub-atomik dari dimensi… eh, maksud saya, dari pipa yang sangat, sangat tua?" Barnaby dengan hati-hati menghindari teori pipa bocor dari pabrik acar di ujung jalan, karena itu terlalu *biasa*. Dia mendambakan penjelasan yang melibatkan fisika kuantum atau setidaknya, konspirasi tingkat PDAM.
+
+Penelitian Barnaby memasuki fase baru yang lebih absurd. Dia mencoba menganalisis sampel air menggunakan alat-alat yang dia miliki: sebuah saringan teh berlubang, mikroskop mainan hadiah sereal sarapan, dan mesin pembuat kopi espresso tua yang dia modifikasi dengan selotip dan tabung reaksi curian dari laboratorium sekolah menengah yang sudah tutup. Hasilnya? Air tersebut menghasilkan buih kopi yang tampak normal, tetapi beraroma samar seperti kaus kaki basah dan penyesalan. Kesimpulan ilmiahnya: "Tidak meyakinkan, tapi jelas mencurigakan."
+
+Dia bahkan membentuk panel uji rasa yang terdiri dari tiga kucing liar lokal yang terkenal pemilih. Kucing pertama, Si Belang, hanya menjilat air itu sekilas lalu pergi dengan ekspresi jijik yang biasanya hanya diperuntukkan bagi makanan kucing rasa brokoli. Kucing kedua, Gembrot, meminumnya sedikit lalu tertidur pulas selama dua jam (tidak biasa, karena Gembrot biasanya tidur 23 jam sehari). Kucing ketiga, Profesor Meow (dinamai karena tatapannya yang intelektual), menolak mendekati mangkuk air itu sama sekali, seolah-olah mendeteksi adanya pelanggaran fundamental terhadap hukum alam. Barnaby mencatat: "Subjek uji menunjukkan resistensi signifikan atau kebosanan akut. Perlu dana penelitian lebih lanjut untuk membeli ikan asin sebagai insentif."
+
+## Birokrasi, Kesimpulan, dan Sedikit Bau Acar
+
+Kegilaan Barnaby mencapai puncaknya ketika dia memutuskan untuk melaporkan temuannya ke otoritas terkait. Masalahnya, tidak ada otoritas yang merasa *terkait* dengan keran karatan di gang terlupakan. Departemen Sumber Daya Air menganggapnya masalah Dinas Pertamanan. Dinas Pertamanan melemparnya ke Dinas Kebersihan. Dinas Kebersihan menyarankannya menghubungi Balai Konservasi Benda Cagar Budaya, dengan alasan keran itu mungkin artefak bersejarah.
+
+Frustrasi, Barnaby memutuskan melakukan investigasi mandiri yang lebih mendalam. Berbekal kunci inggris pinjaman (tanpa izin) dan senter redup, dia mencoba menelusuri jalur pipa keran Nomor Tujuh. Penelusuran ini berakhir prematur ketika dia terperosok ke dalam lubang bekas galian kabel telepon yang ditutupi triplek lapuk, tepat di depan pabrik acar "Mak Nyuss" yang legendaris (legendaris karena baunya yang bisa tercium hingga kecamatan sebelah).
+
+Di dalam lubang itulah, sambil meratapi nasib tulang keringnya dan aroma cuka yang menusuk hidung, Barnaby menemukan jawabannya. Bukan partikel kuantum. Bukan isotop aneh. Bukan konspirasi PDAM. Melainkan sebuah pipa timah tua dari keran Nomor Tujuh yang berkarat parah dan mengalami kebocoran mikro. Tepat di sebelahnya, tertanam pipa pembuangan limbah dari pabrik acar "Mak Nyuss", yang juga bocor. Selama bertahun-tahun, rembesan mikro dari limbah acar – campuran cuka, garam, gula, kunyit, dan entah-apa-lagi resep rahasia keluarga Mak Nyuss – telah meresap dan bercampur dengan air bersih di pipa keran Nomor Tujuh.
+
+Air putih itu tidak ajaib. Ia hanya terkontaminasi secara unik oleh larutan acar encer dalam dosis homeopathic. Kombinasi spesifik mineral dalam acar itulah yang rupanya memicu efek neurologis ringan dan sementara pada otak manusia: dorongan merapikan (efek samping kunyit?), kefasihan dialek pesisir (pengaruh garam laut?), dan obsesi asuransi hewan (mungkin reaksi alergi terhadap residu terasi yang digunakan sebagai penyedap rahasia?). Semuanya masuk akal dalam cara yang paling membosankan dan sedikit berbau acar.
+
+Barnaby Wibisana, Pemerhati Fenomena Air Minor, duduk termangu di dalam lubang berbau cuka. Penemuan besarnya ternyata hanyalah kasus pipa bocor ganda yang banal. Dia mendongak, melihat Siti sedang cekikikan dari atas.
+
+"Sudah saya bilang, Mas," kata Siti sambil melempar seutas tali tambang bekas jemuran. "Cuma air biasa. Mungkin sedikit *berkarakter*."
+
+Barnaby menghela napas panjang, menghirup aroma kemenangan ilmiah yang berbau acar. Dia menyusun draf laporan akhir di kepalanya: "Studi Kasus Kontaminasi Silang Antar-Pipa di Lingkungan Urban Terabaikan: Implikasi Hidro-Acar Terhadap Perilaku Manusia Jangka Pendek." Laporan itu kemungkinan besar akan berakhir di tumpukan kertas daur ulang, tepat di sebelah kalender promosi toko bangunan. Tapi setidaknya, misteri air putih di pojok terpencil itu telah terpecahkan. Dengan cara yang paling tidak klimaks dan sedikit lengket.
+
+---
+**Illustration:** "A disheveled man (Barnaby) wearing mismatched socks is peering intensely into a ridiculously modified espresso machine that has test tubes taped to it, trying to analyze a beaker of plain water. Three unimpressed stray cats are sitting nearby, one yawning widely, another pointedly looking away, amidst the backdrop of a grimy, forgotten city alley with a rusty, dripping tap."

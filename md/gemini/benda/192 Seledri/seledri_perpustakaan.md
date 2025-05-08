@@ -1,0 +1,52 @@
+# Perang Dingin Sayuran di Rak Fiksi
+
+### Ancaman Hijau yang Mengintai
+
+Perpustakaan Umum Kota Astakona adalah sebuah bangunan yang tampak lelah. Dindingnya mengelupas dengan keanggunan yang hanya bisa dicapai oleh plesteran yang telah menyerah pada gravitasi selama beberapa dekade. Tempat ini lebih dikenal karena koleksi resep masakan kuno yang membingungkan daripada sistem katalogisasinya yang, sejujurnya, lebih mirip saran acak daripada metode ilmiah. Namun, di antara semua keanehannya, satu hal yang paling menonjol adalah Peraturan Nomor 7B, Ayat 3, Sub-bagian Delta: "Dilarang Keras Membawa, Menyimpan, Mengonsumsi, Memikirkan Terlalu Intens, atau Secara Tidak Sengaja Menyerupai Tanaman Jenis *Apium graveolens* (umumnya dikenal sebagai Seledri) di Seluruh Area Perpustakaan." Pelanggaran, seperti yang tertera dengan huruf kapital tebal di bawahnya, akan mengakibatkan denda yang agak spesifik: kewajiban menyumbangkan tiga buku masak bertema utama kubis.
+
+Mengapa seledri? Pertanyaan ini melayang di udara perpustakaan seperti spora jamur yang tak terlihat, diabaikan oleh sebagian besar pengunjung yang terlalu sibuk mencari novel roman picisan atau panduan memperbaiki keran bocor. Tetapi tidak bagi Barnaby "Barni" Wibisana. Barni adalah Petugas Arsip Junior yang baru dipindahkan ke departemen yang baru dibentuk (dan mungkin hanya ada di atas kertas): "Pengawasan Flora Non-Buku dan Potensi Bahayanya Terhadap Tatanan Dewey Decimal". Pekerjaan ini terdengar penting, setidaknya bagi Ibu Ratmi, Kepala Perpustakaan, yang menjelaskannya kepada Barni dengan serangkaian metafora kuliner yang rumit melibatkan keseimbangan rasa dalam semur dan bahaya laten jintan yang berlebihan. Barni hanya mengangguk, terlalu sopan untuk mengakui bahwa ia lebih mengerti tabel periodik daripada perbedaan antara adas dan adas manis.
+
+Hari itu, nasib (atau mungkin petugas kebersihan yang ceroboh) membawa Barni ke lorong Fiksi Ilmiah Kuno, sebuah area yang baunya seperti kertas lapuk dan mimpi masa depan yang tidak pernah terwujud. Di sanalah, terjepit di antara salinan lusuh "Invasi Kecoak dari Rigel VII" dan "Robot Pembantu yang Jatuh Cinta pada Pemanggang Roti", ia melihatnya. Sesuatu yang panjang, hijau pucat, berserat, dan tampak sangat, sangat… seledri.
+
+Jantung Barni berdebar kencang, ritme yang tidak sehat bagi seorang pria yang sarapannya terdiri dari sereal gandum utuh dan kecemasan ringan. Seledri! Di sini! Di jantung pertahanan literasi kota! Ini bukan sekadar pelanggaran peraturan; ini adalah deklarasi perang sayuran. Ia melirik ke kiri dan ke kanan. Lorong itu sepi, hanya diterangi oleh cahaya lampu neon yang berkedip-kedip seolah sedang mempertimbangkan untuk pensiun dini. Dengan gerakan yang dipinjam dari film mata-mata anggaran rendah, Barni meraih benda terlarang itu menggunakan saputangan (selalu siap sedia, untuk keadaan darurat debu atau, rupanya, sayuran ilegal). Rasanya dingin dan agak lembap. Pasti seledri. Atau mungkin sepupu dekatnya yang kurang terkenal, seledri-aspal.
+
+### Investigasi di Bawah Meja Katalog
+
+Membawa "barang bukti" kembali ke mejanya (sebuah pulau kecil kekacauan terorganisir di lautan kesunyian perpustakaan) terasa seperti menyelundupkan plutonium cair melewati keamanan bandara. Barni menyembunyikan batang hijau itu di dalam laci yang penuh dengan klip kertas bengkok dan formulir permintaan buku yang sudah kedaluwarsa. Sekarang apa? Melaporkannya ke Ibu Ratmi? Barni bergidik membayangkan rentetan analogi sup tomat yang akan menyambutnya. Atau mungkin ke Pak Joko, kepala keamanan?
+
+Pak Joko adalah pria gempal dengan kumis yang tampaknya memiliki kehidupan sendiri dan keyakinan teguh bahwa perpustakaan sebelah, Perpustakaan Cendekia Jaya, secara aktif menggunakan sayuran sebagai alat spionase. "Mereka mulai dengan timun, Barni," Pak Joko pernah berbisik padanya di dekat rak filsafat, matanya menyipit penuh curiga pada seorang wanita tua yang sedang membaca Plato sambil mengunyah wortel. "Timun itu alat penyadap jarak dekat. Tapi seledri? Itu sinyal jarak jauh, mungkin untuk mengganggu sistem katalog kita. Licik sekali."
+
+Barni memutuskan pendekatan yang lebih halus. Ia akan melakukan investigasinya sendiri. Langkah pertama: memeriksa kembali buku peraturan perpustakaan yang tebal dan membosankan itu. Setelah setengah jam membolak-balik halaman yang terasa seperti kertas amplas halus, ia menemukan sesuatu yang aneh. Di bawah Peraturan 7B, Ayat 3, Sub-bagian Delta, ada catatan kaki kecil bertinta pudar: "*Lihat Arsip Insiden S.B. 1972*".
+
+Insiden S.B. 1972? Barni belum pernah mendengarnya. Ini membutuhkan penyelaman ke dalam perut perpustakaan yang sebenarnya: ruang arsip bawah tanah. Tempat itu jarang dikunjungi, sebagian besar karena rumor tentang laba-laba seukuran kepalan tangan dan fakta bahwa AC-nya rusak sejak era disko.
+
+Sebelum turun, ia berpapasan dengan Ibu Ratmi di dekat mesin fotokopi. "Ah, Barni," sapanya, senyumnya setajam pisau ukir buah. "Sudah menemukan keseimbangan dalam tugas barumu? Ingat, terlalu banyak oregano bisa merusak seluruh hidangan."
+"Saya... saya sedang meneliti sejarah peraturan tertentu, Bu," jawab Barni hati-hati.
+"Sejarah itu seperti kaldu, Barni," kata Ibu Ratmi, matanya menerawang. "Perlu direbus lama agar saripatinya keluar. Tapi hati-hati jangan sampai gosong." Barni mengangguk lagi, merasa sama tercerahkan seperti sebelum percakapan dimulai.
+
+### Legenda Batang Berair
+
+Arsip bawah tanah ternyata persis seperti yang dibayangkan Barni, hanya saja lebih berdebu dan sedikit berbau seperti kaus kaki basah yang dilupakan. Udara terasa berat dan pengap. Dengan berbekal senter yang cahayanya gemetar (mungkin karena takut pada laba-laba juga), Barni mulai mencari berkas berlabel "Insiden S.B. 1972". Setelah perjuangan heroik melawan tumpukan laporan keuangan tahunan yang sudah menguning dan beberapa sarang laba-laba yang mencurigakan, ia menemukannya: sebuah map cokelat tipis yang diikat dengan pita merah pudar.
+
+Isinya bukanlah laporan tentang serangan alien bersenjata seledri atau wabah alergi misterius. Isinya adalah serangkaian potongan koran lokal dari tahun 1972, beberapa foto hitam putih, dan memo internal yang diketik dengan mesin tik. Semua berpusat pada satu peristiwa: Lomba Merangkai Sayur Tahunan Kota Astakona ke-5.
+
+Dan bintang dari insiden itu, atau lebih tepatnya, anti-bintangnya, adalah pendiri perpustakaan itu sendiri, Tuan Pustakawan Agung Wiranata. Tuan Wiranata, menurut potongan koran, adalah seorang pria yang sangat serius yang memandang humor sebagai kelemahan karakter dan perpustakaan sebagai benteng terakhir peradaban melawan kekacauan. Namun, entah bagaimana, ia berhasil dibujuk (atau mungkin ditantang) untuk mengikuti Lomba Merangkai Sayur.
+
+Foto-foto menunjukkan Tuan Wiranata yang tampak kaku berdiri di samping mahakaryanya: sebuah replika Gedung Perpustakaan Astakona yang seluruhnya terbuat dari sayuran. Fondasinya brokoli, dindingnya mentimun, atapnya kembang kol, dan menara jamnya... sebuah batang seledri tunggal yang menjulang gagah. Setidaknya, itulah rencananya.
+
+Menurut memo internal yang ditulis oleh asisten Tuan Wiranata saat itu (dengan nada yang jelas-jelas berusaha menahan tawa), terjadi tragedi kecil tepat sebelum penjurian. Seledri yang menjadi menara jam itu, karena alasan yang tidak pernah terungkap sepenuhnya (kemungkinan besar karena kualitasnya yang buruk atau sabotase dari peserta lain yang menggunakan lobak), tiba-tiba layu dan terkulai dengan menyedihkan. Kreasi Tuan Wiranata yang tadinya megah jadi tampak seperti gedung yang baru saja terkena serangan artileri ringan.
+
+Tuan Wiranata kalah telak. Juara pertama diraih oleh seorang ibu rumah tangga yang membuat replika angsa dari lobak putih. Kekalahan ini, terutama karena disebabkan oleh seledri yang tidak bisa diandalkan, rupanya meninggalkan luka mendalam pada harga diri Tuan Wiranata yang serapuh porselen antik. Hari berikutnya, ia mengeluarkan dekrit internal: tidak boleh ada seledri di perpustakaannya. Titik. Peraturan itu, karena inersia birokrasi yang legendaris, bertahan selama puluhan tahun, jauh setelah semua orang lupa mengapa seledri dianggap sebagai musuh publik nomor satu di antara rak-rak buku.
+
+### Resolusi yang Renyah
+
+Barni menutup map itu perlahan, debu beterbangan di bawah cahaya senternya. Jadi, inilah rahasia besar di balik Peraturan 7B. Bukan konspirasi, bukan alergi massal, bukan ancaman kosmik. Hanya ego seorang pria yang terluka oleh sayuran yang lembek. Kebenaran sering kali lebih aneh, dan jauh lebih konyol, daripada fiksi.
+
+Ia kembali ke mejanya, batang seledri yang menjadi inti dari semua kekacauan ini masih tersembunyi di lacinya. Apa yang harus dilakukan? Melaporkan temuannya akan membuka kaleng cacing birokrasi yang mungkin lebih menakutkan daripada laba-laba arsip. Mengungkapkan bahwa peraturan paling sakral di perpustakaan itu didasarkan pada kekesalan karena kalah lomba merangkai sayur? Ibu Ratmi mungkin akan mengalami krisis metafora kuliner. Pak Joko akan kecewa karena teorinya tentang mata-mata seledri terbantahkan.
+
+Barni memandang batang hijau itu. Tampaknya tidak berbahaya sekarang, hanya sepotong sayuran yang sedikit layu, terjebak di tempat dan waktu yang salah. Ia membuat keputusan. Dengan hati-hati, ia mengambil seledri itu dan berjalan menuju bagian buku masak. Ia menemukan buku resep sup krim koleksi Ibu Ratmi yang paling tebal. Dengan sedikit usaha, ia menyelipkan batang seledri itu di antara halaman resep "Sup Krim Asparagus dengan Sentuhan Mengejutkan". Anggap saja sebagai catatan kaki rahasia, arsip tersembunyi miliknya sendiri.
+
+Saat kembali ke mejanya, Barni merasa sedikit lebih ringan. Dunia mungkin penuh dengan peraturan absurd yang lahir dari insiden konyol, tetapi setidaknya hari ini, satu batang seledri telah menemukan tempat peristirahatan terakhir yang ironis. Dan mungkin, pikirnya sambil melihat tumpukan formulir permintaan buku yang belum diproses, kubis memang tidak seburuk itu. Setidaknya kubis tidak pernah membuat seorang Pustakawan Agung kalah lomba.
+
+---
+**Illustration:** "A nervous-looking librarian with glasses, Barnaby, secretly hiding a single celery stalk inside a very thick, old cookbook titled 'Cream Soup Fantasies' on a dusty library shelf. In the background, a paranoid security guard, Pak Joko, is suspiciously eyeing a cucumber on a nearby table. The style is whimsical and slightly absurd, capturing the mundane setting with a hint of bureaucratic dread and vegetable espionage."

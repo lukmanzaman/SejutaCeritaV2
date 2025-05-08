@@ -1,0 +1,40 @@
+# Regulasi Pelipatan Daun Demi Bangsa
+
+## Departemen yang Seharusnya Tidak Pernah Ada
+
+Di sebuah gedung pemerintahan yang warnanya bisa dideskripsikan sebagai "beige yang menyerah pada kehidupan", terdapat sebuah departemen baru yang lahir bukan karena kebutuhan mendesak, melainkan karena seseorang di tingkat atas terlalu banyak minum kopi luwak oplosan saat rapat anggaran. Departemen Optimalisasi Pembungkusan Nasional, atau DOPN, memiliki misi yang terdengar mulia jika Anda tidak memikirkannya lebih dari setengah detik: menstandarkan cara bangsa membungkus makanan menggunakan daun pisang. Fokus utama mereka? Interaksi fatal—atau setidaknya, agak berminyak—antara permukaan daun dan berbagai jenis minyak goreng yang beredar di pasaran.
+
+Dipimpin oleh seorang pria bernama Barnabas Purbawisesa, yang antusiasmenya terhadap serat daun pisang hanya bisa disaingi oleh koleksi penjepit kertasnya yang tertata rapi berdasarkan tahun produksi, DOPN bekerja tanpa kenal lelah. Barnabas percaya, dengan keyakinan yang biasanya hanya dimiliki oleh orang yang baru saja menemukan tombol 'caps lock', bahwa masa depan kuliner Indonesia bergantung pada sudut lipatan yang presisi dan tingkat penyerapan minyak yang terukur secara saintifik pada setiap bungkus nasi. "Ini bukan sekadar daun!" serunya dalam rapat mingguan yang dihadiri tiga stafnya yang tampak mengantuk dan seorang konsultan. "Ini adalah... adalah wadah peradaban yang sedikit lembap!"
+
+## Sang Ahli dan Perlawanan Tradisional
+
+Konsultan yang dimaksud adalah Dr. Arifin Lubis, pemegang gelar PhD ganda dalam bidang "Tribologi Kuliner Terapan" dan "Estetika Hidrofobik Permukaan Organik" dari universitas online yang iklannya sering muncul sebagai pop-up. Dr. Arifin fasih menjelaskan teori kompleks tentang "koefisien gesek antarmolekul minyak sawit pada struktur selulosa *Musa paradisiaca*" dengan grafik-grafik pai warna-warni yang entah bagaimana selalu tampak seperti pizza pepperoni yang gagal. "Kita harus memahami," jelasnya pada Barnabas, sambil menunjuk diagram alir yang lebih rumit dari silsilah kerajaan Eropa abad pertengahan, "bahwa tegangan permukaan minyak goreng varian curah berbeda secara signifikan dibandingkan minyak bermerek dalam kemasan bantal ketika diaplikasikan pada daun pisang yang dipanaskan pada suhu 73.4 derajat Celcius di bawah tekanan atmosfer standar Jakarta Selatan." Barnabas mengangguk penuh semangat, sama sekali tidak mengerti.
+
+Masalahnya, tidak semua orang seantusias Barnabas atau sepusing Dr. Arifin. Di sudut jalan yang ramai, Bu Susi, penjual nasi uduk legendaris yang resepnya diwariskan tujuh turunan (atau setidaknya begitu katanya), merasa regulasi baru ini adalah bentuk penghinaan terhadap akal sehat. "Lipatan daun? Minyak diukur?" dengusnya sambil cekatan membungkus nasi panas dengan daun pisang yang baru saja dilapnya dengan serbet yang mungkin terakhir dicuci saat Indonesia baru merdeka. "Saya membungkus nasi ini sejak Pak Barnabas itu masih belajar mengikat tali sepatu. Kalau enak, ya enak. Kalau minyaknya tembus sedikit, ya itu tandanya gurih!"
+
+Konfrontasi tak terhindarkan. Barnabas, didampingi Dr. Arifin yang membawa alat aneh menyerupai pengering rambut yang dimodifikasi dengan selang infus, mendatangi lapak Bu Susi untuk "inspeksi kepatuhan lipatan standar seri B-7". Bu Susi menyambut mereka dengan sodoran centong nasi. "Mau sarapan, Pak? Atau mau mengukur sudut kemiringan sambal saya?" tanyanya datar. Dr. Arifin mencoba mengukur "porositas daun pra-kontak minyak" menggunakan alatnya, yang mengeluarkan bunyi 'bip' menyedihkan sebelum mati total karena tersiram kuah semur jengkol secara tidak sengaja. Barnabas hanya bisa tergagap sambil menyeka percikan minyak dari kacamatanya.
+
+Sementara itu, Dr. Arifin terus melakukan "riset lapangan". Ini sebagian besar melibatkan membeli berbagai jajanan pasar berbungkus daun, membawanya ke kantor, dan menjatuhkannya dari ketinggian meja yang berbeda ke atas kertas grafik untuk mengukur pola sebaran minyak. Hasilnya selalu tidak meyakinkan, tetapi laporannya selalu tebal dan penuh jargon. Dalam salah satu laporan footnote halaman 37 paragraf 4, ia sempat menyebutkan anomali pada daun dari jenis "Pisang Kluthuk Super" yang tampaknya menyerap minyak dengan cara yang "tidak terduga secara Newtonian", sebelum kembali membahas pentingnya standarisasi warna karet gelang pengikat bungkus. Detail ini, tentu saja, diabaikan oleh semua orang, termasuk Dr. Arifin sendiri.
+
+## Festival Kegagalan Spektakuler
+
+Puncak dari kegilaan ini adalah saat Pesta Kuliner Nusantara tahunan. DOPN, melihat ini sebagai kesempatan emas untuk pamer, mendirikan stan megah (relatif, untuk ukuran departemen yang anggarannya sebagian besar habis untuk membeli kertas grafik dan minyak goreng sampel) untuk mendemonstrasikan "Masa Depan Pembungkusan Higienis Terstandar". Barnabas, dengan kemeja batik paling licinnya, berdiri di depan mikrofon. Dr. Arifin, dengan jas lab putih bersih (yang baru), bersiap di samping meja peraga yang menampilkan tumpukan daun pisang jenis Pisang Kluthuk Super (karena kebetulan hanya itu yang tersedia murah di pasar pagi itu) dan sejeriken besar "Minyak Goreng Standar DOPN™" (yang pada dasarnya adalah minyak goreng curah paling murah yang diberi label baru).
+
+"Hadirin sekalian!" Barnabas memulai pidatonya. "Hari ini, Anda akan menyaksikan revolusi! Sebuah lompatan kuantum dalam teknologi pembungkusan! Dengan Prosedur Lipat Presisi 7-Alfa dan Minyak Goreng Terkalibrasi kami..."
+
+Dr. Arifin mulai melipat daun dengan gerakan kaku yang dipelajarinya dari video tutorial internal DOPN. Ia menuangkan nasi, lauk, lalu dengan hati-hati menyiramkan sesendok Minyak Goreng Standar DOPN™ sesuai protokol. Ia melipatnya dengan presisi geometris, mengikatnya dengan karet gelang standar (warna: kuning stabilo, kode: KG-03b). Ia mengangkatnya tinggi-tinggi. "Inilah..."
+
+*PLOP.*
+
+Bungkus nasi itu tidak pecah. Tidak robek. Ia... meleleh. Atau lebih tepatnya, daun pisang itu kehilangan seluruh integritas strukturalnya dalam hitungan detik setelah kontak dengan minyak standar itu, berubah menjadi gumpalan hijau lembek yang meneteskan nasi dan minyak ke atas sepatu mengkilap Barnabas. Hening sesaat, lalu tawa membahana dari kerumunan, terutama dari arah stan Bu Susi yang kebetulan berada tepat di seberang.
+
+Dr. Arifin, pucat pasi, tergagap, "Anomali... interaksi selulosa... tak terduga secara Newtonian!" Ia baru ingat footnote di laporannya. Ternyata, Pisang Kluthuk Super memiliki struktur serat mikro yang unik, yang ketika bertemu dengan ester asam lemak spesifik dalam Minyak Goreng Standar DOPN™ (yang murahnya keterlaluan itu), mengalami reaksi katalitik yang merusak dinding sel daun secara instan. Standarisasi mereka justru menciptakan bencana.
+
+## Epilog yang Tidak Terlalu Penting
+
+Karir Barnabas di DOPN berakhir secepat daun pisang tadi kehilangan bentuk. Ia dipindahkan ke Sub-Divisi Pengarsipan Stapler Bekas dan Penjepit Kertas Abnormal. Dr. Arifin menghilang dari peredaran, kemudian muncul kembali sebagai penulis kolom "Sains Aneh Dapur Anda" di majalah wanita obskur. DOPN diam-diam dibubarkan, gedungnya kini menjadi gudang penyimpanan kursi lipat bekas acara pemerintahan.
+
+Bu Susi? Warung nasi uduknya semakin ramai. Ia tetap membungkus nasinya dengan daun pisang apa saja yang ia temukan, melipatnya sesuka hati, dan membiarkan minyaknya merembes secukupnya. Karena terkadang, solusi terbaik untuk masalah yang tidak ada adalah tidak melakukan apa-apa, selain mungkin menambahkan sedikit bawang goreng lagi. Dan dunia, entah bagaimana, terus berputar, sedikit lebih berminyak, tetapi jauh lebih masuk akal.
+
+---
+**Illustration:** "A slightly panicked bureaucrat in an ill-fitting batik shirt (Barnabas) standing ankle-deep in melted banana leaf wrap and greasy rice at a food festival stand labeled 'DOPN - Masa Depan Pembungkusan', while a nerdy scientist in a stained lab coat (Dr. Arifin) frantically consults a complex flowchart that looks like spaghetti, and an old lady street food vendor (Bu Susi) across the way laughs heartily while expertly wrapping food in a normal banana leaf."

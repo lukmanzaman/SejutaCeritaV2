@@ -1,0 +1,40 @@
+# Kegemparan Krim Hijau Sekali Pakai
+
+### Filosofi Praktis dan Kebencian Terpendam pada Buah Licin
+
+Mari kita luruskan satu hal: efisiensi adalah puncak peradaban. Dan puncak efisiensi, tentu saja, adalah barang sekali pakai. Pikirkan saja. Sebuah sikat gigi? Setelah beberapa minggu, bulu-bulunya mekar seperti bunga dandelion yang menyerah pada takdir, penuh bakteri masa lalu. Buang saja! Ganti baru! Pisau cukur? Mengasahnya adalah seni yang hilang, seperti menulis surat dengan tinta dan pena bulu angsa. Lebih praktis pakai yang sekali gesek, lalu lempar ke tempat sampah sejarah pribadi Anda. Piring keramik? Risiko pecah, butuh dicuci, memakan waktu berharga yang bisa digunakan untuk… yah, untuk memikirkan barang sekali pakai lainnya.
+
+Saya, Barnaby Klump, adalah penganut teguh filosofi ini. Garasi saya bukan sekadar tempat menyimpan mobil (yang jarang saya pakai karena lebih efisien berjalan kaki untuk jarak dekat), melainkan sebuah kuil dedikasi untuk benda-benda fana: tumpukan sendok plastik es krim dari berbagai merek (ini penting, detailnya nanti), gulungan tisu toilet yang menunggu giliran, bahkan prototipe kaos kaki kertas yang sedang saya kembangkan (masih perlu sedikit penyesuaian agar tidak larut saat hujan).
+
+Namun, ada satu hal di dunia ini yang secara fundamental bertentangan dengan prinsip efisiensi suci saya: buah apukat. Oh, jangan mulai membahasnya. Buah ini adalah antitesis dari kepraktisan. Teksturnya? Licin seperti politisi yang menghindari pertanyaan sulit. Dan bijinya? Benda bulat besar di tengah itu? Pemborosan ruang yang monumental! Bayangkan berapa banyak sendok plastik ekstra yang bisa muat jika biji itu tidak ada. Setiap kali saya melihat seseorang dengan susah payah mengupas, memotong, dan mengeluarkan biji apukat, sebagian kecil jiwa efisien saya menjerit dalam diam. Terlebih lagi di kota kami, Lower Crumpling, yang ironisnya, sangat terobsesi dengan buah ini.
+
+### Festival Tahunan dan Rencana Pembalasan Efisien
+
+Lower Crumpling menjadi tuan rumah Festival Raja Apukat tahunan. Sebuah perayaan yang hingar bingar untuk buah yang, sejujurnya, tumbuh dengan sangat buruk di iklim lokal kami. Apukat yang dipamerkan biasanya didatangkan dari tempat jauh, dengan harga selangit, atau merupakan replika gabus raksasa yang dicat hijau muram. Puncak festival adalah kompetisi "Ukiran Apukat Terkreatif", di mana warga berlomba mengubah buah licin itu menjadi bentuk-bentuk yang tidak masuk akal seperti miniatur Menara Eiffel atau potret kucing tetangga. Sungguh pemborosan sumber daya yang mulia.
+
+Pemicu terakhir bagi kesabaran saya datang beberapa minggu sebelum festival tahun ini. Saya melihat Nyonya Higgins, tetangga sebelah yang selalu tersenyum misterius, membuang separuh buah apukat ke tempat sampah komposnya. Separuh buah yang masih tampak sempurna, mungkin hanya ada sedikit noda cokelat di ujungnya. Noda cokelat! Apakah itu alasan untuk membuang sumber daya? Inkonsistensi ini membuat darah efisien saya mendidih. Di satu sisi memuja, di sisi lain membuang. Ini harus dihentikan. Sebuah rencana mulai terbentuk di benak saya, sebuah rencana yang melibatkan puncak efisiensi: barang sekali pakai.
+
+Saya mulai mengintensifkan pengumpulan. Bukan sekadar pengumpulan biasa, tetapi pengumpulan strategis. Sendok-sendok plastik es krim saya (ingat detail ini?), tabung-tabung pasta gigi kosong, botol-botol sampo bekas, semuanya memiliki potensi. Tetangga mulai berbisik melihat tumpukan barang yang semakin menggunung di garasi saya. Mereka pikir saya akhirnya benar-benar kehilangan akal, mungkin sedang membangun benteng pertahanan dari serangan tupai imajiner. Biarkan saja mereka menduga. Mereka tidak memahami keindahan rencana besar saya.
+
+### Malam Puncak dan Intervensi Krim Sekali Pakai
+
+Malam puncak Festival Raja Apukat tiba. Udara dipenuhi aroma makanan festival yang terlalu mahal dan antusiasme yang dipaksakan terhadap buah hijau licin itu. Di tengah alun-alun kota, berdiri megah replika apukat raksasa dari gabus, berkilauan di bawah lampu sorot. Di sekelilingnya, meja-meja memamerkan ukiran-ukiran apukat yang tampak semakin absurd dari tahun ke tahun.
+
+Di bawah keremangan malam dan hiruk pikuk keramaian, saya melancarkan operasi saya. Berbekal alat rakitan yang saya sebut "Dispenser Krim Efisien Mark IV" (terbuat dari botol deterjen bekas, selang akuarium, dan beberapa sendok plastik yang dimodifikasi dengan sangat presisi), saya menyelinap mendekati replika apukat gabus itu. Di dalam dispenser saya bukanlah krim apukat asli – tentu saja tidak, itu pemborosan! – melainkan ramuan buatan saya sendiri: campuran tepung jagung, pewarna makanan hijau, sedikit gliserin untuk efek kilap, dan setetes sabun cuci piring aroma lemon untuk memberikan tekstur licin yang autentik (dan sedikit membingungkan).
+
+Dengan beberapa tekanan pompa yang mantap, Dispenser Krim Efisien Mark IV mulai bekerja. "Krim apukat" palsu menyembur, melapisi sebagian besar replika gabus itu dengan lapisan hijau mengkilap yang tampak sangat meyakinkan dari kejauhan. Tujuan saya jelas: menunjukkan betapa mudahnya memalsukan kemewahan apukat ini, betapa ia sebenarnya tidak lebih istimewa dari produk sekali pakai yang bisa dibuat dan dibuang begitu saja. Ini adalah pernyataan artistik tentang efisiensi!
+
+Kekacauan tidak butuh waktu lama untuk terjadi. Beberapa pengunjung yang terlalu antusias mendekati replika itu dan terpeleset lapisan hijau licin saya. Seorang juri kompetisi ukiran, seorang pria berkumis tebal dengan selera seni yang dipertanyakan, justru tampak terkesan. "Ah, instalasi seni performatif yang berani!" serunya, sambil mencoba menjaga keseimbangan. "Sebuah kritik tajam terhadap komodifikasi alam!"
+
+### Resolusi yang Tidak Terduga dan Warisan Sendok Plastik
+
+Namun, seperti kebanyakan rencana brilian, ada konsekuensi tak terduga. Kamera pengawas festival, yang saya kira rusak seperti tahun-tahun sebelumnya (ternyata baru diperbaiki minggu lalu, sungguh tidak efisien!), menangkap seluruh aksi saya. Keesokan harinya, saya bersiap menghadapi amukan massa atau tuntutan hukum.
+
+Yang terjadi justru sebaliknya. Rekaman itu menjadi viral lokal. Bukan karena aksi vandalisme saya, tetapi karena detail kecil yang tidak saya perhitungkan. Sendok-sendok plastik yang saya gunakan untuk memodifikasi dispenser saya, ternyata adalah edisi terbatas dari merek es krim tahun 1980-an yang sangat langka dan dicari oleh para kolektor barang antik plastik (ya, mereka ada). Seorang kurator museum seni kontemporer melihat rekaman itu dan menyatakan tindakan saya sebagai "pernyataan meta-ironis tentang konsumerisme dan budaya nostalgia".
+
+Dan Nyonya Higgins? Ternyata dia bukan pemboros apukat. Senyum misteriusnya menyembunyikan identitasnya sebagai aktivis rahasia "Gerakan Selamatkan Apukat Terlantar", yang mengumpulkan buah-buah 'tidak sempurna' untuk dibagikan ke dapur umum. Saya telah salah menilainya, sebuah ironi yang tidak luput dari perhatian saya.
+
+Hasilnya? Saya tidak dipenjara. Sebaliknya, saya diundang untuk berbicara di seminar tentang "Seni Daur Ulang dan Estetika Kefanaan". Festival Raja Apukat tetap berjalan, tetapi kini ada acara tandingan yang semakin populer: "Pameran Efisiensi Sekali Pakai Barnaby Klump". Apakah rencana awal saya berhasil mendiskreditkan apukat? Mungkin tidak secara langsung. Tapi, saya berhasil membuktikan satu hal: bahkan obsesi paling aneh terhadap barang sekali pakai pun bisa memiliki nilai artistik (dan ekonomi) jika Anda menggunakan sendok plastik yang tepat. Dunia memang tempat yang aneh dan tidak efisien, tapi setidaknya sekarang sedikit lebih menarik. Dan garasi saya? Sekarang resmi menjadi studio seni.
+
+---
+**Illustration:** "A slightly bewildered middle-aged man, Barnaby Klump, stands proudly next to a giant green-painted cork avocado statue dripping with fake, bright green slime made from dish soap and cornstarch. He's holding a bizarre contraption made from a detergent bottle and plastic spoons. In the background, confused festival-goers slip on the slime while an art critic with a large mustache looks impressed. The scene is chaotic, colorful, and absurdly funny."

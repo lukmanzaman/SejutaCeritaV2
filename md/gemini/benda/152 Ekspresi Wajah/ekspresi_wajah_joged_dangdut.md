@@ -1,0 +1,78 @@
+# Tarian Kedutan Alis Kiri di Pasar Malam Minggu Kliwon
+
+Di Desa Kedutan Abadi, sebuah desa yang namanya diambil bukan karena warganya sering menang undian tapi karena tanahnya punya kebiasaan berkedut halus setiap jam tiga sore pas, ekspresi wajah bukanlah sekadar pajangan biologis di antara hidung dan dagu. Ia adalah mata uang sosial, kunci membuka pintu rezeki (terutama pintu diskon di warung Bu Ida), dan yang terpenting, elemen krusial dalam seni tertinggi desa: Joged Dangdut Ekspresif. Setiap tahun, desa ini mengadakan Lomba Goyang Sinkronisasi Wajah (LGWS), sebuah ajang prestisius yang pemenangnya akan mendapat kehormatan seumur hidup untuk fotonya dipajang di balai desa, tepat di sebelah kalender pabrik kecap kedaluwarsa tahun 1998.
+
+## Babak Penyisihan: Alis Naik Turun dan Tumit yang Berputar
+
+Kompetisi tahun ini terasa berbeda. Ada aura ketegangan yang lebih pekat dari biasanya, mungkin karena hadiah tambahannya berupa pasokan micin gratis selama setahun penuh, sumbangan dari sponsor utama, Pabrik Kerupuk Udang "Renyah Meski Lembek". Para peserta berlatih keras, tidak hanya meliukkan pinggul tetapi juga melatih otot-otot wajah mereka hingga mencapai tingkat kelenturan yang membuat para ahli fisiognomi dunia garuk-garuk kepala.
+
+Di sudut lapangan desa, di bawah tatapan skeptis seekor kambing bernama Sudiro yang terkenal kritis terhadap seni pertunjukan, berdirilah Pak Blangkon Basmati. Ia adalah juara bertahan tiga kali, terkenal dengan gaya "Ekspresi Datar Universal"-nya. Filosofinya sederhana: dangdut adalah tentang irama jiwa, bukan tentang kerutan dahi atau kedipan mata yang tak perlu. Wajahnya, yang selalu tampak seperti baru saja menerima tagihan listrik yang membengkak tiga kali lipat namun berusaha tetap tenang, adalah kanvas kosong yang, menurutnya, memungkinkan penonton fokus pada kesempurnaan gerak kakinya yang minimalis namun presisi. Ia mengklaim bisa melakukan goyang ngebor sambil mempertahankan ekspresi wajah seolah sedang menunggu giliran di kantor kelurahan. Banyak yang kagum, banyak pula yang diam-diam menganggapnya membosankan seperti mendengarkan ceramah tentang manfaat serat singkong.
+
+Namun, tahun ini, Pak Blangkon merasakan ancaman. Ancaman itu datang dalam wujud Mbak Melati Sungsang, seorang pendatang baru yang gaya dangdutnya sama sekali bertolak belakang. Wajah Mbak Melati adalah sebuah orkestra emosi yang tak terkendali. Alisnya bisa menari salsa secara independen, bibirnya mampu membentuk senyum dan cemberut secara bersamaan, dan pipinya berkedut mengikuti dentuman kendang dengan akurasi yang mencengangkan. Gaya khasnya, yang oleh para pengamat dangdut lokal disebut "Goyang Kedutan Seribu Makna", dianggap revolusioner sekaligus agak mengganggu.
+
+"Ekspresi itu jiwa dangdut, Pak Blangkon," kata Mbak Melati suatu sore, saat mereka tak sengaja bertemu di depan penjual es dawet teleportasi (penjualnya suka muncul tiba-tiba di lokasi acak). "Bagaimana bisa goyang patah hati kalau wajah kita datar kayak talenan habis diamplas?"
+
+Pak Blangkon hanya mendengus pelan, ekspresinya tetap sama seperti sedang memikirkan apakah kaus kakinya sudah kering atau belum. "Goyang itu dari kaki, Mbak. Dari pinggul. Wajah itu distraksi. Seni sejati itu subtil," jawabnya, sambil menyeruput es dawetnya dengan sangat hati-hati agar tidak ada setetes pun yang mengubah ekspresi datarnya. Di dekat mereka, kambing Sudiro mengunyah rumput dengan gaya mengkritik.
+
+Babak penyisihan dimulai. Peserta pertama, Mas Jono Kawat Gigi, mencoba menampilkan "Goyang Senggol Listrik" dengan ekspresi kaget konstan. Hasilnya lumayan, tapi ia didiskualifikasi karena senggolannya benar-benar menghasilkan listrik statis yang membuat rambut juri berdiri. Peserta kedua, Bu Tumini Rajut, menampilkan "Goyang Benang Kusut" dengan ekspresi bingung mencari ujung benang. Cukup artistik, tapi kurang menggigit.
+
+Lalu giliran Pak Blangkon. Musik mengalun, lagu dangdut klasik berjudul "Rindu Setengah Mati Listrik". Pak Blangkon mulai bergoyang. Gerakannya minimalis: sedikit ayunan pinggul, langkah kaki yang terukur, dan putaran tumit yang nyaris tak terlihat. Wajahnya? Tetap. Datar. Seperti permukaan danau di hari tanpa angin. Penonton terbagi dua: sebagian menguap, sebagian lagi terhipnotis oleh ketenangannya yang absurd. Para juri mencatat dengan serius, salah satunya bahkan menggambar diagram vektor tentang lintasan tumit Pak Blangkon.
+
+Kemudian, Mbak Melati naik panggung. Lagu yang dipilihnya adalah "Gebyar Sambal Terasi di Kala Purnama". Begitu musik dimulai, wajah Mbak Melati seolah meledak dalam kaleidoskop ekspresi. Senyum lebar, mata melotot, alis berkerut cemas, lalu tiba-tiba seringai licik, semua bergantian dalam sepersekian detik, sinkron sempurna dengan hentakan musik koplo yang memusingkan. Tubuhnya bergerak liar, pinggulnya berputar seperti gasing lepas kendali, tangannya menari-nari seperti sedang mengusir lalat tak kasat mata. Puncaknya adalah ketika ia melakukan "Goyang Pipit Terjepit Pintu", sebuah gerakan kompleks yang melibatkan kedutan pipi kanan yang intens sambil melompat satu kaki. Penonton terperangah. Kambing Sudiro berhenti mengunyah dan menatap dengan mulut sedikit terbuka, sebuah ekspresi yang belum pernah terlihat sebelumnya. Juri termuda tampak pucat, mungkin karena kombinasi gerakan Mbak Melati dan lirik lagu tentang sambal terasi.
+
+Hasilnya bisa ditebak: Pak Blangkon dan Mbak Melati lolos ke babak final. Persaingan memanas seperti wajan penggorengan di siang bolong.
+
+## Intrik di Balik Panggung: Rahasia Sambal dan Krim Malam
+
+Menjelang final, suasana Desa Kedutan Abadi semakin semarak sekaligus aneh. Orang-orang mulai mempraktikkan ekspresi wajah sambil menyapu halaman atau menunggu antrean di toilet umum. Ada yang mencoba meniru kedataran Pak Blangkon, berakhir dengan wajah kaku seperti habis disuntik botoks dosis tinggi. Ada pula yang mencoba meniru kegilaan ekspresif Mbak Melati, namun hanya berhasil membuat otot wajah mereka kram.
+
+Pak Blangkon, meski tampak tenang di permukaan, sebenarnya mulai gelisah. Ia merasa gaya minimalisnya mungkin tidak cukup untuk membendung tsunami ekspresi Mbak Melati. Diam-diam, ia mulai bereksperimen. Di kamarnya yang remang-remang, ia mencoba tersenyum tipis sambil melakukan goyang itik. Hasilnya? Ia hampir terjatuh karena kehilangan keseimbangan batin. Ia mencoba mengangkat satu alis sambil melangkah maju mundur. Hasilnya? Alisnya malah kram dan ia harus mengompresnya dengan air hangat berisi rendaman bunga melati (ironis, bukan?). Kegagalan ini semakin meyakinkannya bahwa ekspresi adalah musuh kestabilan dangdut.
+
+Sementara itu, Mbak Melati punya rahasianya sendiri. Kegilaan ekspresinya bukan semata-mata bakat alami. Ada 'doping' khusus yang ia gunakan: "Sambal Halilintar Senja", sebuah sambal legendaris buatan nenek buyutnya yang resepnya dirahasiakan turun-temurun. Konon, sambal ini dibuat dari cabai jenis langka yang hanya tumbuh di bawah sinar bulan sabit saat gerhana parsial, dicampur dengan rempah-rempah misterius dan sedikit air mata penyesalan mantan pacar. Efek sambal ini bukan hanya pedas luar biasa, tapi juga menyebabkan stimulasi acak pada saraf-saraf wajah, menghasilkan kedutan dan ekspresi spontan yang, secara kebetulan, sangat cocok dengan irama dangdut koplo modern.
+
+"Satu colek saja cukup, Mel," pesan nenek buyutnya dalam sebuah surat yang ditulis di daun lontar. "Lebih dari itu, wajahmu bisa stuck di ekspresi 'kaget melihat hantu pocong pakai kacamata hitam' selama seminggu."
+
+Mbak Melati selalu patuh. Satu colek kecil sebelum naik panggung. Tapi, tekanan final membuatnya berpikir. Bagaimana jika Pak Blangkon punya trik tersembunyi? Bagaimana jika kedataran absolutnya tiba-tiba memancarkan aura mistis yang memukau juri? Mbak Melati mulai mempertimbangkan untuk melanggar aturan satu colek.
+
+Ada satu elemen lagi yang bermain di balik layar: sebuah krim malam anti-kerut merek "Wajah Licin Abadi" yang diam-diam digunakan oleh Pak Blangkon. Krim ini diiklankan mampu membuat wajah sekaku papan triplek, sangat cocok untuk filosofi dangdutnya. Namun, ada efek samping kecil yang tidak disebutkan dalam brosur: penggunaan berlebihan bisa menyebabkan wajah memancarkan cahaya hijau samar saat terkena sinar bulan purnama langsung. Pak Blangkon tidak tahu ini, karena ia selalu memakai krim itu di dalam ruangan tertutup tirai tebal. Detail kecil yang tampak tidak penting ini, seperti remah kerupuk di dasar stoples, menunggu saat yang tepat untuk muncul.
+
+## Final Akbar: Goyang Gerhana Bulan Sabit Melawan Kedataran Kosmik
+
+Malam final tiba. Lapangan desa penuh sesak. Penjual kacang rebus berteriak lebih keras dari biasanya. Kambing Sudiro berhasil menyelinap ke barisan depan, mengenakan topi kertas kecil entah dari mana. Para juri duduk di kursi kehormatan yang terbuat dari bambu dan ban bekas, wajah mereka tegang. Juri ketua, Pak Lurah Kumis Melintang, memegang mikrofon dengan gagah, siap membuka acara.
+
+"Selamat malam, warga Desa Kedutan Abadi yang berbahagia dan berekspresi!" serunya, disambut tepuk tangan meriah dan beberapa kedipan mata massal yang mungkin disengaja atau tidak. "Malam ini, kita akan menyaksikan pertarungan dua titan dangdut ekspresif! Di sudut kanan, sang maestro kedataran, Pak Blangkon Basmati!"
+
+Pak Blangkon melangkah ke tengah panggung. Wajahnya datar sempurna, mungkin sedikit lebih kaku dari biasanya berkat aplikasi krim malam "Wajah Licin Abadi" yang agak berlebihan malam itu. Ia mengenakan kostum hitam-hitam, membuatnya tampak seperti ninja yang tersesat di acara hajatan.
+
+"Dan di sudut kiri, sang badai ekspresi, Mbak Melati Sungsang!"
+
+Mbak Melati muncul dengan kostum berwarna-warni cerah yang menyakitkan mata. Di belakang panggung, ia baru saja melakukan hal yang tak terpikirkan: mengambil *dua* colek Sambal Halilintar Senja. Wajahnya sudah mulai berkedut-kedut kecil, seperti permukaan air yang akan segera mendidih.
+
+Musik dimulai. Undian menentukan Pak Blangkon tampil pertama. Ia memilih lagu andalannya, "Diam Seribu Bahasa Menghentak Bumi". Seperti biasa, gerakannya minimalis, presisi, dan nyaris tanpa ekspresi. Namun, malam ini ada yang berbeda. Mungkin karena tekanan, mungkin karena efek krim malam yang mulai bekerja aneh di bawah sorotan lampu neon pasar malam, wajah datarnya tampak... lebih datar dari biasanya. Begitu datar hingga beberapa penonton mulai merasa pusing melihatnya, seolah menatap kehampaan geometris yang tak berujung. Keheningan aneh menyelimuti penonton, bukan karena bosan, tapi karena terpukau oleh kedataran absolut yang hampir terasa mistis.
+
+Kemudian giliran Mbak Melati. Ia memilih lagu baru yang sedang hits, "Goyang Gerhana Bulan Sabit". Efek dua colek sambal mulai terasa kuat. Begitu musik menghentak, wajah Mbak Melati menjadi kanvas liar bagi ribuan emosi yang saling bertabrakan. Senyum, tangis, marah, bingung, terkejut, geli, semua muncul bergantian dalam ritme yang gila namun sinkron dengan musik. Gerakannya pun tak kalah heboh. Ia melompat, berputar, berguling, melakukan split di udara (yang tidak ada dalam koreografi aslinya), semuanya sambil menjaga badai ekspresi di wajahnya.
+
+Puncaknya terjadi saat bagian reff lagu. Mbak Melati, dalam kondisi trance akibat sambal, melakukan gerakan improvisasi yang kemudian dikenal sebagai "Tarian Kaget Tujuh Turunan". Ia melotot lebar, mulutnya membentuk huruf 'O' sempurna, alisnya naik setinggi mungkin, dan pipinya berkedut hebat seirama dengan dentuman bass tercepat. Energi yang dipancarkannya begitu kuat hingga lampu-lampu panggung berkedip-kedip.
+
+Saat itulah hal aneh terjadi. Di langit malam yang cerah, bulan purnama bersinar terang. Cahayanya menyinari panggung. Wajah Pak Blangkon, yang sudah dilapisi krim "Wajah Licin Abadi" secara berlebihan, mulai memancarkan cahaya hijau samar! Penonton terkesiap. Wajah datarnya kini bersinar seperti layar ponsel low-batt.
+
+Di sisi lain, ekspresi "Kaget Tujuh Turunan" Mbak Melati yang intens, dikombinasikan dengan energi musik dan mungkin sedikit sisa-sisa magis dari sambal gerhana bulan sabit, tampaknya memicu resonansi aneh. Tiba-tiba, dari arah selatan, terdengar suara kepakan sayap. Sekawanan besar burung flamingo pink terang terbang rendah di atas lapangan desa, tertarik oleh kombinasi cahaya hijau dari wajah Pak Blangkon dan getaran ekspresi Mbak Melati. Mereka mendarat dengan anggun di sekitar panggung, lalu, entah bagaimana, mulai ikut bergoyang pelan mengikuti irama dangdut.
+
+Penonton terdiam membisu. Para juri saling pandang dengan mulut ternganga. Kambing Sudiro pingsan (atau mungkin hanya tidur siang mendadak). Pak Lurah Kumis Melintang menjatuhkan mikrofonnya.
+
+## Epilog: Juara Tak Terduga dan Filosofi Baru
+
+Kekacauan mereda perlahan. Flamingo-flamingo itu, setelah beberapa menit bergoyang canggung, terbang pergi secepat mereka datang, meninggalkan beberapa bulu pink sebagai bukti kehadiran absurd mereka. Pak Blangkon berhenti menari, wajahnya masih bersinar hijau samar, kini dengan ekspresi yang mungkin bisa dideskripsikan sebagai 'datar bingung'. Mbak Melati akhirnya berhenti berkedut, wajahnya kembali normal, meskipun sedikit pucat dan berkeringat deras.
+
+Para juri berunding selama hampir satu jam. Keputusannya mengejutkan semua orang. Bukan Pak Blangkon, bukan pula Mbak Melati yang dinyatakan sebagai juara. Juara LGWS tahun itu adalah... Kambing Sudiro.
+
+Alasannya? Menurut juri ketua, Pak Lurah Kumis Melintang, "Sementara kedua finalis menunjukkan ekstremitas ekspresi—yang satu ekstrem datar, yang satu ekstrem heboh—hanya Kambing Sudiro yang menunjukkan reaksi paling jujur dan representatif terhadap keseluruhan kejadian malam ini: pingsan total. Ini adalah puncak dari ekspresi pasrah yang otentik dalam menghadapi absurditas."
+
+Pak Blangkon dan Mbak Melati menerima keputusan itu dengan... yah, Pak Blangkon dengan wajah datar (meski masih sedikit hijau), dan Mbak Melati dengan senyum kecut yang agak berkedut. Mereka berjabat tangan, sebuah gencatan senjata tak resmi dalam perang ekspresi wajah.
+
+Sejak malam itu, Desa Kedutan Abadi memiliki filosofi baru tentang dangdut dan ekspresi. Bukan lagi tentang datar atau heboh, tapi tentang menemukan keseimbangan yang aneh di antaranya, dan mungkin sesekali siap menyambut kedatangan flamingo yang ikut bergoyang. Pak Blangkon mengurangi penggunaan krim malamnya, sesekali membiarkan seulas senyum tipis muncul saat tumitnya berputar sempurna. Mbak Melati belajar mengendalikan dosis sambalnya, menemukan bahwa satu setengah colek adalah takaran ideal untuk ekspresi yang memukau tanpa memanggil unggas eksotis.
+
+Dan Kambing Sudiro? Fotonya kini terpajang gagah di balai desa, di sebelah kalender kecap 1998, dengan plakat bertuliskan: "Sudiro - Juara LGWS, Pelopor Ekspresi Pingsan Otentik". Ia menjadi legenda, seekor kambing yang mengajarkan satu desa bahwa terkadang, ekspresi terbaik dalam menghadapi dunia yang absurd adalah tidur siang yang nyenyak.
+
+---
+**Illustration:** "A chaotic night scene at an Indonesian village festival stage. Center stage, a woman (Mbak Melati) in a brightly colored, clashing dangdut costume is frozen mid-dance with an exaggerated, wide-eyed, open-mouthed 'shocked' expression, her cheeks twitching violently. Opposite her, a man (Pak Blangkon) in a plain black outfit stands stiffly, his face completely blank but glowing with a faint, eerie green light. Around the stage, a flock of bright pink flamingos are awkwardly attempting dangdut dance moves. In the foreground, a goat (Sudiro) wearing a tiny paper hat is lying passed out on the ground. The crowd looks utterly bewildered."

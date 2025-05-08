@@ -1,0 +1,42 @@
+# Kejuaraan Nasional Melintasi Kegenangan Eksistensial
+
+## Sebuah Lompatan Kecil Untuk Manusia, Sebuah Cipratan Besar Untuk Media Sosial
+
+Semua berawal dari sebuah genangan. Bukan sembarang genangan, melainkan Genangan Agung Persimpangan Merdeka, sebuah fenomena hidrologi musiman yang muncul dengan keandalan yang melebihi jadwal kereta api lokal. Genangan ini begitu luas hingga memiliki zona waktu sendiri (menurut rumor yang tidak jelas sumbernya) dan cukup dalam untuk menyembunyikan ambisi politik seorang walikota. Di tepian inilah, Budi Pranoto, seorang pria yang deskripsi pekerjaannya bisa diringkas sebagai "mengisi formulir dalam rangkap tiga untuk hal-hal yang tidak seorang pun baca", menemukan dirinya dalam dilema eksistensial. Di tangannya tergenggam harapan terakhirnya akan kebahagiaan sore itu: sebuah donat berlapis gula klasik, satu-satunya yang tersisa di toko langganannya. Di depannya, terbentang Genangan Agung, mengancam integritas struktural donatnya dengan cipratan lumpur yang tak terhindarkan.
+
+Dalam momen kepanikan yang dipicu oleh kadar gula darah rendah dan ketakutan kehilangan donat, Budi melakukan sesuatu yang luar biasa. Dia melompat. Bukan lompatan biasa, tapi sebuah manuver akrobatik dadakan yang melibatkan putaran separuh badan, keseimbangan satu kaki di atas tutup botol yang mengambang, dan pendaratan sempurna di trotoar seberang, donatnya selamat tanpa setetes pun noda. Tanpa sepengetahuannya, aksinya terekam oleh seorang remaja dengan ponsel dan ambisi menjadi influencer kuliner (yang saat itu sedang merekam ulasan tentang tekstur aspal basah). Video berjudul "Pria Selamatkan Donat dari Tsunami Mini! #LompatanEpik #PahlawanGula" menjadi viral dalam hitungan jam. Budi Pranoto, sang pengisi formulir, mendadak menjadi selebriti lokal yang enggan.
+
+## Birokrasi Basah dan Ambisi yang Menggenang
+
+Berita tentang lompatan heroik Budi sampai ke telinga Drs. Ignatius Banjirejo, M.Air., Kepala Dinas Pertamanan, Drainase, dan Festival Musiman Kota Praja Genang. Ignatius adalah tipe birokrat yang percaya bahwa solusi untuk setiap masalah, termasuk sistem drainase yang dirancang oleh seseorang yang jelas-jelas membenci sepatu kering, adalah dengan mengadakan acara seremonial. Melihat potensi publisitas dan kesempatan untuk menggunakan anggaran "Peningkatan Moral Warga Melalui Aktivitas Bertema Air", Ignatius dengan gegap gempita mengumumkan penyelenggaraan "Kejuaraan Nasional Melintasi Kegenangan Eksistensial" yang pertama.
+
+"Ini adalah momen kebangkitan!" seru Ignatius dalam konferensi pers yang diadakan di tepi Genangan Agung (beberapa wartawan kehilangan sepatu). "Kita akan mengubah persepsi negatif tentang genangan menjadi sebuah perayaan ketangkasan, keindahan, dan kemampuan manusia untuk tidak basah kuyup saat membeli gorengan! Dan pahlawan kita, Budi Pranoto, akan menjadi bintang kehormatan!"
+
+Budi, yang saat itu sedang mencoba menjelaskan kepada atasannya mengapa formulir XYZ-7b terlambat diisi ("Ada... insiden donat, Pak"), tiba-tiba didaulat menjadi peserta unggulan. Protesnya bahwa dia hanya ingin menyelamatkan donatnya dan lebih suka menghabiskan akhir pekan dengan menyusun koleksi tutup botolnya diabaikan begitu saja. Dia bahkan diberi pelatih pribadi: Madam Zoya Aquamarina, mantan primadona balet Rumania yang karirnya berakhir tragis setelah terpeleset genangan misterius di belakang panggung La Scala. Madam Zoya melatih Budi dengan metode yang aneh, termasuk "Menari Tango dengan Ember Bocor" dan "Meditasi Menatap Genangan untuk Memahami Jiwanya". Budi lebih banyak menghabiskan waktu latihan dengan mengeringkan kaus kakinya.
+
+Muncul pula seorang rival: Herman 'Si Kaki Angin' Sutopo. Herman adalah mantan atlet lompat galah yang beralih ke disiplin lompat genangan setelah diskualifikasi karena menggunakan galah yang terbuat dari roti baguette basi (sebuah insiden yang masih diperdebatkan di forum-forum atletik daring). Herman menganggap lompat genangan sebagai bentuk seni tertinggi, perpaduan sempurna antara fisika, kelenturan, dan kebencian mendalam terhadap sepatu basah. Dia memandang Budi dengan jijik, menganggapnya sebagai amatir beruntung yang tidak menghargai "gravitasi cair" genangan.
+
+## Final Spektakuler di Genangan Keabadian
+
+Hari kejuaraan tiba. Udara dipenuhi antisipasi dan bau samar air selokan. Penonton berjejal di sepanjang tepi "Genangan Keabadian", sebuah cekungan legendaris di alun-alun kota yang konon tidak pernah benar-benar kering sejak zaman kolonial. Para juri, terdiri dari Ignatius Banjirejo, Madam Zoya (yang terus bergumam tentang "ekspresi jiwa melalui percikan"), dan seorang selebgram yang terkenal karena ulasan filter air minum, duduk di panggung darurat yang sedikit miring.
+
+Herman 'Si Kaki Angin' tampil memukau. Lompatannya adalah simfoni presisi: tolakan kuat, putaran tiga kali di udara (dengan tingkat kesulitan 9.8), dan pendaratan tanpa suara di seberang genangan. Penonton bersorak. Para juri mencatat nilai tinggi. Herman membungkuk angkuh.
+
+Giliran Budi. Dia berdiri di tepi Genangan Keabadian, menatap hamparan air keruh itu. Dia tidak memikirkan teknik, skor, atau bahkan medali. Pikirannya dipenuhi satu hal: bayangan donat berlapis gula yang hampir hilang hari itu. Donat itu (yang secara teknis sudah lama dicerna) menjadi metafora untuk semua hal sederhana dan menyenangkan dalam hidup yang selalu terancam oleh genangan-genangan tak terduga.
+
+Dengan teriakan yang lebih mirip pekikan kaget daripada seruan atletik, Budi melompat. Lompatannya adalah kekacauan murni. Dia tersandung, hampir jatuh, melakukan gerakan menggapai-gapai panik yang entah bagaimana terlihat seperti tarian interpretatif tentang perjuangan eksistensial manusia melawan kelembaban, dan mendarat dengan bunyi *cepluk* keras di sisi lain, separuh sepatunya terendam.
+
+Hening sejenak. Lalu, Ignatius Banjirejo berdiri dan bertepuk tangan meriah. "Brilian! Sungguh sebuah ekspresi mentah tentang kerapuhan manusia di hadapan elemen air!" serunya. Madam Zoya mengangguk setuju, air mata berlinang. "Jiwa... jiwa genangan berbicara melaluinya!" Selebgram juri dengan cepat memposting foto Budi dengan filter dramatis. Entah bagaimana, Budi dinyatakan sebagai pemenang. Alasannya? "Nilai Artistik yang Melampaui Teknik," begitu bunyi pengumuman resmi. Herman Sutopo pingsan karena marah.
+
+## Beban Sebuah Medali (dan Sedikit Basah)
+
+Budi Pranoto, Juara Nasional Melintasi Kegenangan Eksistensial pertama, berdiri di podium yang sedikit basah. Ignatius Banjirejo mengalungkan medali di lehernya. Medali itu berkilauan, besar, dan terasa sangat berat. Terbuat dari apa ini? Budi bertanya dalam hati.
+
+"Ini adalah tutup saluran air bersejarah dari bawah Genangan Keabadian!" bisik Ignatius bangga. "Kami poles sedikit. Simbol ketahanan kota kita!"
+
+Medali itu memang berat. Sangat berat. Cukup berat untuk membuatnya sedikit bungkuk dan menimbulkan pertanyaan tentang potensi cedera tulang belakang jangka panjang. Saat Budi mencoba tersenyum ke arah kamera wartawan, dia menyadari konsekuensi kemenangannya. Dia sekarang adalah ikon. Duta Anti-Sepatu Basah. Wajah dari kampanye "Mari Berteman dengan Genangan". Dia membayangkan sisa hidupnya dihabiskan untuk membuka festival air, meresmikan pompa drainase baru (yang mungkin tidak berfungsi), dan terus-menerus ditanya tips melompati genangan oleh orang asing.
+
+Dia menatap medali tutup saluran air di lehernya. Mungkin, pikirnya getir, dia seharusnya membiarkan donat itu tenggelam saja. Setidaknya formulir XYZ-7b akan selesai tepat waktu. Tapi kemudian, sekilas dia melihat pantulan samar donat di permukaan medali yang mengkilap. Mungkin, hanya mungkin, semua ini ada artinya. Atau mungkin dia hanya butuh tidur siang dan sepasang kaus kaki kering. Di Kota Praja Genang, sulit untuk membedakannya.
+
+---
+**Illustration:** "A bewildered office worker, Budi Pranoto, wearing slightly damp clothes and a comically oversized, shiny medal made from a manhole cover around his neck. He's standing awkwardly on a small, makeshift podium next to a large, murky puddle (the 'Genangan Keabadian'). In the background, an eccentric bureaucrat in a suit (Ignatius Banjirejo) is beaming proudly, while a disgruntled athlete in sleek sportswear (Herman 'Si Kaki Angin') fumes dramatically. The scene has a slightly absurd, bureaucratic-meets-low-budget-Olympics feel, capturing the bizarre triumph and Budi's utter confusion."

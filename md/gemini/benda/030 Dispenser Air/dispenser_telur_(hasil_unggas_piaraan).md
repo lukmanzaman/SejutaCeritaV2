@@ -1,0 +1,50 @@
+# Mesin Pemecah Pagi Hari
+
+## Tentang Tetangga dan Ambisi Suboptimal
+
+Pak Wito, seorang pria yang rutinitas hariannya bisa diprediksi seakurat pergerakan tektonik lempeng Eurasia (artinya, sangat lambat dan membosankan), memiliki satu sumber hiburan tak terduga: tetangganya, Barnaby Buttercup. Barnaby bukan orang jahat. Dia hanya... bersemangat dengan cara yang salah. Dia adalah tipe pria yang akan mencoba memperbaiki keran bocor dengan selotip dan harapan, lalu heran mengapa tagihan airnya menyerupai anggaran belanja negara kecil. Obsesi terbesarnya adalah "optimalisasi kehidupan domestik," sebuah frase yang dalam praktiknya berarti membuat barang-barang rumah tangga melakukan hal-hal yang tidak pernah dirancang untuk mereka lakukan, seringkali dengan hasil yang spektakuler dan lengket.
+
+Fokus terbaru Barnaby – setidaknya dalam seminggu terakhir, yang bagi Barnaby terasa seperti era geologi tersendiri – adalah sarapan. Lebih spesifik lagi, telur. Dan bukan sembarang telur, melainkan telur-telur pilihan yang dihasilkan oleh satu-satunya makhluk hidup yang tampaknya menghormati Barnaby (atau setidaknya mentolerir kehadirannya demi jagung): seekor ayam betina bernama Henrietta. Henrietta, menurut Barnaby, bukan sekadar unggas; dia adalah "produsen protein berbentuk oval dengan efisiensi aerodinamis yang mengagumkan." Telur-telurnya, bagi Barnaby, adalah puncak pencapaian evolusi unggas, masing-masing sebuah mahakarya nutrisi yang layak mendapatkan perlakuan lebih dari sekadar dipecahkan di pinggir wajan panas.
+
+Dan di sinilah masalah dimulai. Atau lebih tepatnya, di sinilah sebuah dispenser air tua berwarna krem kusam, yang telah menghabiskan dekade terakhir merenungi nasibnya di sudut garasi Barnaby, tiba-tiba mendapatkan panggilan tugas baru yang sangat tidak terduga. Pak Wito, dari pos pengamatannya yang strategis di balik tirai jendela ruang tamu, telah melihat dispenser itu diseret keluar, dibersihkan (dengan semprotan pembersih furnitur, tampaknya), dan kemudian menjadi subjek serangkaian suara yang mengganggu: bor, gerinda, palu, dan sesekali pekikan protes bernada tinggi yang hanya bisa berasal dari Henrietta, mungkin karena kandangnya terlalu dekat dengan zona "inovasi".
+
+## Ritual Unggas dan Rekayasa Cairan
+
+Beberapa hari berikutnya mengikuti pola yang aneh bahkan untuk standar Barnaby. Pagi hari, Barnaby akan mendekati kandang Henrietta dengan semangkuk porselen antik (yang biasanya hanya digunakan untuk permen jahe saat Lebaran) dan melakukan apa yang ia sebut "dialog pra-produksi." Ini melibatkan pembicaraan panjang lebar dengan Henrietta tentang pentingnya konsistensi kuning telur, kekuatan cangkang, dan bagaimana kontribusinya akan merevolusi efisiensi sarapan manusia modern. Henrietta biasanya merespons dengan mematuk-matuk tanah atau menatap kosong ke kejauhan, sebuah sikap yang Barnaby tafsirkan sebagai "kontemplasi mendalam."
+
+Telur yang dihasilkan kemudian diperlakukan dengan khidmat. Dibersihkan dengan kain mikrofiber, diukur diameternya dengan jangka sorong digital, dan akhirnya dipecahkan ke dalam blender bertenaga industri yang entah dari mana didapatkan Barnaby (Pak Wito curiga itu hasil barter dengan tukang loak keliling untuk satu set ensiklopedia yang salah cetak). Cairan telur kocok berwarna kuning cerah itu kemudian—dan ini bagian yang membuat Pak Wito sedikit mual—dituangkan dengan hati-hati ke dalam tangki dispenser air yang sudah dimodifikasi.
+
+Modifikasi itu sendiri adalah sebuah karya seni... jika seni yang dimaksud adalah kekacauan kabel dan tombol tambahan yang ditempel asal-asalan. Pak Wito bisa melihat dari jauh sebuah kabel merah tebal yang menjuntai dari belakang dispenser dan terhubung ke stop kontak dengan adaptor yang tampak mencurigakan besar. Ada juga tombol baru berwarna hijau terang dengan label tulisan tangan: "Mulai Keajaiban."
+
+Barnaby, tentu saja, sangat bangga. Dia menepuk-nepuk sisi dispenser itu seolah-olah itu adalah anak anjing yang baru belajar bersalaman. "Dispenser Omelet Cepat 3000!" serunya pada suatu sore ke arah garasi yang kosong, kecuali Henrietta yang sedang sibuk mencari cacing di bawah pot bunga terbalik. "Sarapan bergizi, higienis, dan instan hanya dengan menekan satu tombol! Ini masa depan, Henrietta! Masa depan!" Henrietta mendongak sejenak, lalu kembali mematuk tanah, tampaknya tidak terlalu terkesan dengan prospek masa depan berbasis telur cair dari dispenser.
+
+Malam sebelum hari-H peluncuran—sebab Barnaby menyebutnya demikian—Pak Wito sempat mencium bau aneh dari arah rumah tetangganya. Bau seperti belerang samar, bercampur dengan aroma plastik terbakar. Dia juga mendengar suara mendesis pelan, seperti teko yang lupa dimatikan. Pak Wito hanya mengangkat bahu. Mungkin Barnaby sedang mencoba membuat "asap cair" versinya sendiri. Dengan Barnaby, segala kemungkinan selalu terbuka.
+
+## Klimaks Kuning Telur dan Ledakan Gastronomi
+
+Pagi menjelang. Matahari baru saja mulai mengirimkan sinar pertamanya yang malu-malu, mencoba mengintip dunia yang masih setengah tertidur. Tapi tidak di rumah nomor 12. Di sana, Barnaby Buttercup, mengenakan piyama sutra palsu bermotif roket (karena "efisiensi dimulai dari pakaian tidur," katanya pernah), berdiri di depan altar teknologinya: Dispenser Omelet Cepat 3000. Di wajahnya terpasang senyum penuh keyakinan, senyum seorang visioner di ambang penemuan besar, atau mungkin senyum seseorang yang belum minum kopi paginya. Pak Wito, tentu saja, sudah siaga di pos pengintaiannya.
+
+Barnaby mengambil napas dalam-dalam, seolah hendak memimpin orkestra. Tangannya terulur, jari telunjuknya mengarah mantap ke tombol hijau "Mulai Keajaiban." Kontak terjadi.
+
+Selama sepersekian detik, tidak terjadi apa-apa. Kemudian, dispenser itu mulai bergetar. Awalnya pelan, seperti ponsel dalam mode senyap di atas meja kayu. Lalu getarannya menguat, menjadi gemuruh rendah yang membuat gelas-gelas di rak dapur Barnaby berdenting cemas. Suara mendesis dari malam sebelumnya kembali, kini lebih keras, lebih mendesak, seperti seekor ular kobra yang sangat marah karena dibangunkan terlalu pagi.
+
+Dan kemudian... terjadilah.
+
+Bukan aliran lembut adonan telur siap masak yang diharapkan Barnaby. Bukan pula omelet instan yang pulen. Melainkan sebuah letusan. Sebuah erupsi vulkanik berwarna kuning pucat. Dengan suara yang mirip kombinasi antara mesin pemotong rumput yang tersedak dan tawa histeris seekor hyena, dispenser itu *menyemprotkan* isinya ke segala arah. Cairan telur mentah—atau mungkin setengah matang, sulit dipastikan dari kejauhan—meluncur dengan kecepatan balistik, melapisi dinding, langit-langit, lemari es, dan tentu saja, Barnaby sendiri. Pola semprotannya tidak acak; entah bagaimana, dispenser itu berhasil menciptakan mural abstrak bergaya Jackson Pollock, hanya saja mediumnya adalah telur Henrietta.
+
+Bau belerang kemarin kini terasa sangat kuat, bercampur dengan aroma telur matang yang aneh dan sedikit amis. Kabel merah tebal yang dilihat Pak Wito rupanya terhubung langsung ke elemen pemanas dispenser, yang oleh Barnaby, dalam semangat "efisiensi pemanasan," disetel ke suhu maksimum. Dia telah secara tidak sengaja menciptakan bom telur bertekanan tinggi. Tombol "Mulai Keajaiban" rupanya lebih tepat dinamai "Mulai Bencana Kuliner."
+
+## Akibat dan Pembersihan Skala Industri
+
+Keheningan pasca-ledakan terasa lebih pekat dari adonan telur yang kini menetes perlahan dari hidung Barnaby. Dia berdiri membeku di tengah dapur, piyama roketnya kini lebih mirip kanvas pelukis gila. Ekspresinya kosong, campuran antara keterkejutan, ketidakpercayaan, dan kemungkinan besar, penyesalan mendalam karena tidak memilih sereal saja pagi itu.
+
+Dari jendela dapur, terlihat Henrietta. Ayam itu memiringkan kepalanya, menatap pemandangan di dalam. Lalu, ia mengeluarkan serangkaian suara "kluk-kluk" pelan. Pak Wito, dengan imajinasinya yang kadang terlalu aktif, bersumpah suara itu terdengar sangat, sangat mirip tawa ayam yang puas dan mengejek.
+
+Barnaby akhirnya bergerak. Dia mengusap wajahnya, menyisakan jejak kuning lengket. "Hmm," gumamnya pada diri sendiri, cukup keras untuk didengar Pak Wito jika angin bertiup ke arah yang benar. "Tampaknya ada isu minor terkait koagulasi protein prematur akibat transfer termal yang tidak terduga dalam sistem pengiriman fluida bertekanan. Perlu kalibrasi ulang pada parameter viskositas." Ya, tentu saja. Hanya "isu minor."
+
+Sisa akhir pekan itu dihabiskan Barnaby dengan aktivitas yang jauh dari glamor: mengikis telur setengah matang dari setiap permukaan dapurnya menggunakan spatula kue, selang taman, dan sepertinya, sejumlah besar kesabaran yang dipinjam dari santo pelindung para penemu gagal. Dispenser Omelet Cepat 3000 berakhir tragis di tumpukan sampah di depan rumah pada hari Senin pagi, dihiasi catatan tulisan tangan: "Dijual Murah: Instalasi Seni Dapur Interaktif. Tema: 'Fajar yang Gagal'. Kondisi: Dramatis."
+
+Sejak saat itu, Barnaby kembali membuat sarapannya dengan cara purba: menggunakan wajan. Namun, Pak Wito memperhatikan, dia kini selalu menatap wajan itu dengan sedikit keraguan, seolah-olah curiga benda itu bisa meledak kapan saja. Dan Henrietta? Dia mendapatkan jatah jagung ganda setiap hari selama seminggu. Barnaby menyebutnya "bonus kinerja unggul," tapi Pak Wito tahu itu lebih mirip uang tutup mulut versi unggas. Dunia kembali normal, atau setidaknya, senormal mungkin jika Anda tinggal di sebelah Barnaby Buttercup.
+
+---
+**Illustration:** "A man in rocket-patterned pajamas stands shell-shocked in a kitchen completely splattered yellow with raw egg, dripping from the ceiling and cabinets. An old, modified water dispenser sits smoking slightly on the counter, the epicenter of the mess. Outside the window, a single chicken peers in, looking smug. The style should be comical, slightly absurd, reminiscent of a cartoon catastrophe."

@@ -1,0 +1,50 @@
+# Persekutuan Ganjil Hewan Berbulu Lembap
+
+## Pengamatan Awal dan Kecurigaan yang Basah
+
+Namaku Budi Santoso, dan aku memiliki hobi yang, menurut beberapa orang (terutama atasan saya di kantor arsip), agak… spesifik. Aku mengamati kehidupan liar di Taman Kota Harapan Bangsa. Bukan singa atau gajah, tentu saja. Skala pengamatan saya lebih domestik, lebih… lembap. Fokus utamaku adalah seekor capybara jantan yang kunamai Pak Kumis, penghuni tetap kolam teratai yang airnya lebih sering berwarna cokelat daripada bening. Dan akhir-akhir ini, perhatianku juga tertuju pada sekawanan kelinci liar yang merumput di sekitar area piknik, dipimpin oleh seekor individu dengan telinga kiri yang terkulai secara dramatis, yang kuberi nama kode Si Kuping Mleyot.
+
+Masalahnya dimulai sekitar dua minggu lalu. Aku, seperti biasa, bersembunyi di balik rumpun bunga sepatu yang meranggas (pos pengamatan favoritku), ketika aku melihatnya. Pak Kumis, sang filsuf pengerat berukuran anjing gembala Jerman yang kelebihan berat badan, sedang duduk diam membisu di tepi kolam. Matanya setengah terpejam, ekspresinya menunjukkan ketenangan mendalam yang hanya bisa dicapai oleh makhluk yang tidak perlu khawatir tentang cicilan KPR atau presentasi PowerPoint besok pagi. Di seberang lapangan rumput, sekitar dua puluh meter darinya, Si Kuping Mleyot berdiri tegak dengan dua kaki belakangnya, hidungnya berkedut-kedut seolah menangkap sinyal rahasia dari udara.
+
+Lalu terjadilah. Pak Kumis perlahan membuka matanya. Bukan tatapan kosong capybara biasa. Ini adalah tatapan yang… *bertujuan*. Dia menoleh pelan ke arah Si Kuping Mleyot. Selama sepersekian detik yang terasa seperti keabadian (atau setidaknya sepanjang iklan sabun cuci di televisi), mata mereka bertemu. Aku bersumpah, aku melihat anggukan kepala yang nyaris tak kentara dari Si Kuping Mleyot sebelum ia kembali merumput seolah tak terjadi apa-apa. Pak Kumis, setelah itu, kembali memejamkan mata, melanjutkan meditasinya yang entah tentang apa. Mungkin tentang harga rumput segar yang terus naik.
+
+"Ini bukan kebetulan," gumamku pada buku catatanku. "Terlalu terkoordinasi. Terlalu… signifikan." Aku mencatat waktu, kondisi cuaca (cerah berawan dengan potensi gerimis konspirasi), dan tingkat kelembapan bulu Pak Kumis (standar). Ini jelas awal dari sesuatu. Sesuatu yang besar. Sesuatu yang melibatkan hewan pengerat dan mungkin, hanya mungkin, rencana pengambilalihan pasokan wortel dunia.
+
+## Eskalasi Penyelidikan dan Serpihan Bukti Oranye
+
+Hari-hari berikutnya, aku meningkatkan intensitas pengamatanku. Aku bahkan mengambil cuti sakit palsu selama dua hari dengan alasan "gangguan pencernaan akibat mengamati terlalu banyak makhluk mencerna rumput". Atasanku hanya mendengus di telepon, mungkin berpikir aku sudah benar-benar kehilangan kewarasan. Tapi aku tahu apa yang kulihat.
+
+Aku mulai memetakan pergerakan mereka. Pak Kumis memiliki rutinitas yang mencurigakan. Setiap sore, tepat pukul 16:47, dia akan keluar dari kolam, mengeringkan badan seadanya (lebih mirip menggoyangkan badan hingga airnya terciprat ke mana-mana), lalu berjalan santai menuju sebuah patung angsa semen tua yang sebagian cat putihnya sudah mengelupas, memperlihatkan semen abu-abu yang tampak sedih. Patung itu retak di bagian lehernya, seolah pernah terlibat perkelahian sengit dengan patung bebek di sebelahnya. Pak Kumis akan duduk di dekat patung itu selama tepat sebelas menit sebelum kembali ke kolam.
+
+Sementara itu, Si Kuping Mleyot dan pasukannya akan muncul di sekitar area patung angsa sekitar pukul 16:55. Mereka tidak langsung mendekat, melainkan berpura-pura sibuk mencari rumput paling hijau, padahal aku tahu, mereka sedang menunggu sinyal. Sinyal apa? Aku belum tahu. Tapi pasti ada.
+
+Setiap kali aku mencoba mendekat untuk mendengar percakapan bisik-bisik mereka (aku yakin mereka berkomunikasi secara telepatik, atau mungkin menggunakan frekuensi ultrasonik yang hanya bisa didengar oleh kelelawar dan agen rahasia hewan pengerat), selalu saja ada gangguan. Biasanya dalam bentuk Pak Jajang, petugas kebersihan taman yang berdedikasi pada pekerjaannya menyapu daun kering dengan tingkat kebisingan yang menyaingi konser rock skala kecil. Sapu lidinya seolah memiliki misi pribadi untuk menggagalkan penyelidikanku. "Permisi, Mas Budi," katanya riang, menyapu tepat di kakiku. "Lagi lihatin capybara ngelamun lagi, ya?" Dia sama sekali tidak mengerti gravitasi situasi ini.
+
+Suatu sore, setelah Pak Jajang dan sapu mautnya berlalu, aku memberanikan diri memeriksa area sekitar patung angsa. Di antara akar pohon beringin yang menonjol, aku menemukannya. Bukan sekadar wortel biasa. Ini adalah serpihan wortel, tapi ukurannya… janggal. Terlalu tebal, terlalu oranye terang, hampir seperti wortel hasil rekayasa genetika yang dirancang untuk memberi makan kelinci berukuran kuda poni. "Aha!" seruku pelan, mencatat temuan ini dengan tangan gemetar. "Bukti! Ini pasti pesan berkode, atau mungkin bagian dari ransum operasi rahasia mereka!" Aku membungkus serpihan wortel itu dengan hati-hati menggunakan saputangan bersih (yang biasanya kugunakan untuk menyeka keringat akibat terlalu tegang mengamati).
+
+## Malam Pengungkapan dan Realitas yang Mengecewakan
+
+Kecurigaanku memuncak. Aku memutuskan untuk melakukan operasi pengintaian malam hari. Dengan berbekal senter redup, termos berisi kopi pahit, dan semangat detektif amatir yang membara, aku menyelinap kembali ke taman setelah gerbang resmi ditutup (aku tahu celah di pagar belakang, jangan tanya bagaimana).
+
+Malam itu sunyi, hanya suara jangkrik dan sesekali bunyi klakson dari jalan raya di kejauhan. Aku merayap menuju pos pengamatanku di balik rumpun bunga sepatu. Jantungku berdegup kencang. Inilah saatnya. Saat kebenaran akan terungkap.
+
+Dan benar saja, sekitar pukul sembilan malam, di bawah cahaya remang lampu taman yang berkedip-kedip, aku melihat mereka. Pak Kumis sedang duduk tenang di dekat patung angsa, tampak lebih besar dan lebih misterius di kegelapan. Tak lama kemudian, Si Kuping Mleyot muncul, diikuti oleh lima atau enam kelinci lainnya. Mereka mendekati patung angsa tanpa ragu-ragu.
+
+Aku menahan napas, menyiapkan kamera ponselku untuk merekam pertemuan puncak konspirasi ini. Aku mengharapkan pertukaran dokumen rahasia, atau mungkin peta terowongan bawah tanah yang mereka gali untuk menyelundupkan… entahlah, mungkin keju?
+
+Namun, yang terjadi selanjutnya adalah antiklimaks terbesar dalam sejarah penyelidikan amatirku. Seorang wanita tua dengan rambut putih disanggul rapi muncul dari balik pohon besar, membawa sebuah keranjang. Dia berjalan ke arah patung angsa, tersenyum lembut pada Pak Kumis (yang hanya berkedip lambat sebagai respons), lalu meletakkan beberapa potong wortel berukuran raksasa – persis seperti serpihan yang kutemukan – di balik patung. Si Kuping Mleyot dan kawan-kawannya segera menyerbu wortel itu dengan antusiasme murni seekor herbivora yang menemukan prasmanan gratis.
+
+Wanita tua itu, yang kemudian kuketahui bernama Bu Ratih, seorang pensiunan penyayang binatang, menepuk-nepuk kepala Pak Kumis sebentar (yang diterima dengan stoicisme capybara yang legendaris) sebelum berjalan pergi sambil bersenandung kecil.
+
+Jadi… itu saja? Tidak ada konspirasi? Tidak ada rencana jahat? Hanya seekor capybara yang suka tempat teduh di dekat patung dan sekawanan kelinci yang tahu jadwal makan malam gratis dari seorang nenek baik hati? Patung angsa yang retak itu hanyalah… patung angsa yang retak? Tempat penjemputan wortel?
+
+Aku terduduk lemas di balik rumpun bunga sepatu. Seluruh teoriku runtuh berkeping-keping seperti kue kering yang diinjak gajah. Pak Kumis, merasakan kehadiranku atau mungkin hanya terbangun dari tidurnya, menoleh ke arahku. Dia menatapku selama beberapa detik dengan mata hitamnya yang bulat dan tanpa ekspresi. Tidak ada kebencian, tidak ada pengakuan, tidak ada apa-apa. Hanya kekosongan capybara yang dalam dan menenangkan. Lalu dia menguap lebar, memperlihatkan gigi-gigi besarnya, dan kembali memejamkan mata.
+
+Si Kuping Mleyot dan yang lainnya masih sibuk berpesta wortel, sama sekali tidak menyadari drama eksistensial (oops, maksudku, drama *pribadi*) yang baru saja kualami.
+
+Aku mengeluarkan buku catatanku. Dengan tangan yang sedikit gemetar karena campuran kafein, kekecewaan, dan rasa malu, aku menulis: "Pukul 21:17. Penyelidikan dihentikan. Indikasi kuat aktivitas konspiratif ternyata adalah jadwal makan malam yang terorganisir dengan baik oleh pihak ketiga (manusia, pensiunan). Subjek utama (Pak Kumis) menunjukkan tingkat ketidakpedulian yang absolut terhadap dinamika antarspesies. Mungkin ini adalah strategi pengalihan yang lebih canggih? Perlu observasi lebih lanjut mengenai efek wortel organik ukuran jumbo pada psikologi kelinci."
+
+Tepat saat aku menutup buku catatanku, suara sapu lidi yang familiar terdengar mendekat. Pak Jajang, entah bagaimana bisa bekerja lembur di malam hari, muncul dari kegelapan. "Lho, Mas Budi? Ngapain gelap-gelapan di sini? Nanti disangka mau nyuri patung angsa lho," katanya sambil terkekeh dan terus menyapu daun-daun imajiner di bawah lampu taman yang redup. Aku hanya bisa tersenyum kecut. Mungkin Pak Jajang yang sebenarnya agen rahasia di sini. Atau mungkin aku hanya butuh hobi baru. Memancing, misalnya. Ikan setidaknya tidak terlalu pandai berpura-pura tidak peduli.
+
+---
+**Illustration:** "A capybara wearing a tiny, ill-fitting fedora sitting stoically beside a cracked concrete goose statue, while a rabbit with one floppy ear nervously accepts an oversized, almost comically large carrot from a kindly old lady hiding behind a bush. In the background, a man resembling a confused office worker (Budi) peers through binoculars from behind another bush, looking utterly bewildered. The scene is set in a slightly neglected park under a flickering lamppost at dusk."

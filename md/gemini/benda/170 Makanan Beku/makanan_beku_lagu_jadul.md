@@ -1,0 +1,42 @@
+# Beku Bukan Berarti Bisu
+
+## Dentuman Disko Dari Dalam Freezer
+
+Barnaby Chumley adalah seorang pria yang dedikasinya pada masa lalu hanya bisa disaingi oleh ketergantungannya pada makanan beku masa kini. Apartemennya, sebuah monumen bagi debu dan kekacauan terorganisir, lebih mirip arsip daripada tempat tinggal. Rak-rak meluap dengan piringan hitam berisi lagu-lagu yang bahkan ibunya sudah lupa, kaset video berisi iklan sabun cuci tahun 70-an, dan tumpukan majalah yang mengulas teknologi revolusioner seperti "mesin faks pribadi". Sumber energi utama Barnaby, baik fisik maupun spiritual, berasal dari freezer-nya, yang berdengung seperti biksu mekanik yang sedang bermeditasi, penuh sesak dengan kotak-kotak berwarna cerah berisi lasagna beku, pai ayam, dan hidangan-hidangan lain yang menjanjikan kehangatan instan dan penyesalan ringan.
+
+Suatu Selasa malam yang biasa-biasa saja, diiringi gerimis yang mengetuk jendela seolah menagih utang, Barnaby sedang menikmati hidangan favoritnya: "Lasagna Galaktika Mama Bellisima". Bukan karena rasanya yang luar biasa (rasanya lebih mirip kardus yang diberi saus tomat), tetapi karena jingle iklannya. Oh, jingle itu! Sebuah mahakarya disko yang terlupakan dari tahun 1978, berjudul "Starlight Groove" oleh grup misterius bernama The Cosmic Crooners. Nadanya begitu menular hingga Barnaby sering mendapati dirinya bergumam "Mama Bellisima, oh yeah!" saat menyikat gigi atau mencoba mengingat di mana ia meletakkan kunci mobilnya (yang tidak ia miliki).
+
+Malam itu, sambil menusuk-nusuk lapisan keju beku yang keras kepala dengan garpu plastiknya, Barnaby menyalakan pemutar kaset antik untuk mendengarkan rekaman iklan Mama Bellisima yang ia dapatkan dari penjualan garasi. Aneh. Jingle itu terdengar... sedikit berbeda. Ada semacam *getaran* tambahan, nada rendah yang hampir tak terdengar, yang tidak ada dalam versi digital yang ia temukan di forum online para pencinta jingle absurd. "Mungkin kasetnya melar," gumamnya, lalu mengangkat bahu dan kembali fokus pada pertempurannya melawan lasagna beku. Ini pasti tidak penting. (Spoiler: ini sangat penting).
+
+## Misteri Lapisan Keju dan Frekuensi Subsonik
+
+Hari-hari berikutnya, pikiran Barnaby terusik oleh jingle itu. Seperti nada sumbang dalam sebuah simfoni yang sempurna, perbedaan halus itu mengganggunya. Ia mulai melakukan riset, menyelami kedalaman internet yang keruh, mencari informasi tentang The Cosmic Crooners. Hasilnya nihil. Mereka muncul entah dari mana pada tahun 1978, merilis "Starlight Groove" yang sempat nongkrong sebentar di tangga lagu bagian bawah, lalu menghilang tanpa jejak, seolah diculik oleh alien yang tidak suka disko.
+
+Ia juga menemukan beberapa utas forum aneh. Orang-orang mengklaim merasa ingin menari tak terkendali, atau tiba-tiba memiliki keinginan kuat untuk memakai celana cutbray setelah makan Lasagna Galaktika Mama Bellisima sambil mendengarkan jingle versi lama. "Omong kosong," cibir Brenda, tetangga sebelah Barnaby yang selalu skeptis, saat ia menceritakan temuannya. "Itu namanya keracunan makanan, Bar. Atau mungkin efek samping dari terlalu banyak menghirup debu piringan hitammu."
+
+Barnaby mengabaikan Brenda. Ia membeli lebih banyak lasagna Mama Bellisima, bukan untuk dimakan, tapi untuk dianalisis. Ia membandingkan kemasan lama (yang ia temukan di toko kelontong independen yang sepertinya terjebak dalam lorong waktu) dengan kemasan baru. Ada perbedaan desain kecil, daftar bahan yang sedikit dimodifikasi (lebih banyak kata yang terdengar seperti penyakit daripada makanan). Ia bahkan mencoba menganalisis komposisi kimia kejunya dengan alat tes kimia murahan yang ia beli online, yang hasilnya hanya menunjukkan bahwa keju itu "sangat kuning". Ini pasti petunjuk palsu yang sengaja disebar perusahaan.
+
+Puncaknya adalah ketika ia berhasil meminjam peralatan audio canggih dari seorang kenalan yang bekerja paruh waktu sebagai DJ di pesta pernikahan bertema tahun 80-an. Dengan peralatan itu, ia mengisolasi frekuensi subsonik misterius dari rekaman kaset jingle aslinya. Itu nyata. Sebuah frekuensi rendah yang berdenyut, tersembunyi di bawah irama disko yang ceria. Apa tujuannya? Mengendalikan pikiran? Membuat orang membeli lebih banyak lasagna?
+
+## Kebenaran di Balik Saus Tomat Beku
+
+Didorong oleh rasa penasaran dan mungkin sedikit efek samping dari menghirup uap lasagna selama berjam-jam, Barnaby melakukan tindakan nekat. Ia ingat sebuah supermarket tua di pinggir kota yang sudah tutup bertahun-tahun lalu, korban dari persaingan hipermarket raksasa. Berbekal linggis dan senter, ia menyelinap masuk ke bangunan yang membusuk itu. Di bagian belakang, di antara rak-rak kosong dan jejak kaki tikus, ia menemukan harta karun: sebuah freezer industri besar yang, secara ajaib, masih menyimpan beberapa kotak Lasagna Galaktika Mama Bellisima *versi paling awal*, lengkap dengan desain kemasan retro dan lapisan debu setebal buku telepon.
+
+Kembali ke apartemennya, Barnaby melakukan eksperimen terakhir. Ia memanaskan lasagna purba itu (dengan hati-hati, mengabaikan tanggal kedaluwarsa yang sudah lewat satu dekade lalu), memutar rekaman jingle asli dengan frekuensi subsonik yang telah ia isolasi, dan mengambil gigitan pertama. Tidak ada keinginan menari yang aneh. Tidak ada dorongan memakai celana cutbray. Yang ada hanyalah bunyi *klik* pelan dari dasar wadah aluminium lasagna itu.
+
+Dengan jari gemetar, ia mengangkat sisa lasagna. Di dasar wadah, sebuah kompartemen kecil terbuka, memperlihatkan gulungan mikrofilm mungil. Tentu saja. Di mana lagi menyembunyikan rahasia kalau bukan di dasar lasagna beku?
+
+Mikrofilm itu mengungkap kebenaran yang jauh lebih absurd dari dugaan Barnaby. The Cosmic Crooners bukanlah band. Mereka adalah sekelompok ilmuwan makanan jenius tapi eksentrik yang bekerja untuk perusahaan rival Mama Bellisima. "Starlight Groove" bukanlah lagu; itu adalah metode enkripsi sonik yang rumit untuk menyembunyikan formula revolusioner mereka: pengawet makanan super yang tidak hanya membuat makanan tahan lama tanpa batas, tetapi juga memiliki efek samping aneh: memicu euforia ringan dan keinginan untuk melakukan gerakan tarian disko secara spontan.
+
+Mama Bellisima Inc. mencuri jingle itu, tetapi tidak pernah berhasil mereplikasi formula pengawetnya dengan benar. Versi mereka hanya menyebabkan efek samping ringan dan membingungkan (seperti keinginan memakai cutbray). Karena takut formula aslinya terungkap atau efek sampingnya menjadi lebih buruk, mereka secara bertahap menghapus frekuensi subsonik dari jingle dan mengubah resep lasagna selama bertahun-tahun, berharap rahasia itu terkubur selamanya di bawah lapisan keju beku. Forum online itu? Kemungkinan besar diisi oleh orang-orang yang secara tidak sengaja menemukan kombinasi lasagna dan jingle versi semi-asli yang langka.
+
+## Epilog yang Agak Mengecewakan
+
+Barnaby menatap mikrofilm di tangannya. Formula untuk pengawet abadi dan pesta disko global. Kekuatan untuk mengubah industri makanan atau setidaknya memulai tren fesyen yang sangat dipertanyakan. Apa yang akan ia lakukan? Mengungkap kebenaran pada dunia? Memeras Mama Bellisima Inc.? Memulai bisnis pengawet disko sendiri?
+
+Seminggu kemudian, Brenda menemukan Barnaby sedang asyik menyusun koleksi tutup botol soda tahun 80-an miliknya. "Jadi, bagaimana dengan konspirasi lasagna diskonya?" tanya Brenda sambil mengunyah keripik kentang.
+
+"Oh, itu," kata Barnaby, tampak sedikit bosan. "Terlalu merepotkan. Aku menukarnya dengan persediaan keripik kentangmu selama sebulan." Ia mengambil sebuah tutup botol langka bergambar maskot minuman bersoda yang sudah lama punah. "Lagipula," tambahnya, sambil mulai bersenandung pelan jingle iklan sereal sarapan yang sangat, sangat tidak jelas, "ada misteri lain yang menunggu untuk dipecahkan." Freezer di sudut ruangan berdengung setuju, menjaga rahasia beku lainnya tetap aman. Untuk saat ini.
+
+---
+**Illustration:** "An extremely cluttered apartment room belonging to an obsessive collector, filled with stacks of vinyl records, old VHS tapes, and retro magazines. In the center, a man in pajamas (Barnaby) excitedly points a cheap chemistry set towards a half-eaten, sad-looking frozen lasagna on a TV tray, while his skeptical neighbor (Brenda) rolls her eyes from the doorway, munching chips. A vintage cassette player nearby has musical notes and subtle disco ball reflections subtly emanating from it. The overall vibe is chaotic, nerdy, and humorously mundane."

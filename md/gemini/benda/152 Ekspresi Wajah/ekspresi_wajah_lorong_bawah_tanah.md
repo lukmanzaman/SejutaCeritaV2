@@ -1,0 +1,84 @@
+# Perihal Kedutan di Bawah Kantor Pelayanan Terpadu
+
+Pak Minto, seorang pensiunan arsiparis yang mendedikasikan masa tuanya untuk mengatalogkan variasi kedutan alis manusia, tidak pernah menyangka obsesinya akan membawanya lebih dalam dari sekadar tumpukan formulir KTP lama. Penemuannya dimulai di bawah Kantor Kelurahan Kipas Angin Berkarat, sebuah bangunan yang catnya mengelupas seperti kulit jeruk keprok terlalu matang. Di sanalah, saat mencoba menganalisis sudut kemiringan bibir Pak Lurah yang secara konsisten menunjukkan ekspresi "Saya-lebih-baik-menonton-sinetron-daripada-mendengarkan-Anda", Pak Minto merasakan getaran aneh dari ubin retak di sudut ruang tunggu. Getaran itu, anehnya, terasa seperti dengkuran puas seekor kucing raksasa yang baru saja menelan seekor tikus seukuran kambing.
+
+## Bab Satu: Ubin yang Bergetar dan Ambisi Seorang Pengamat Wajah
+
+Pak Minto bukan sembarang pensiunan. Koleksi fotonya bukan berisi cucu-cucu menggemaskan atau pemandangan matahari terbenam di pantai Anyer. Tidak, album fotonya dipenuhi gambar *close-up* ekstrem berbagai ekspresi manusia: kernyitan dahi seorang pedagang kaki lima saat dagangannya ditawar terlalu rendah, senyum tipis seorang politisi saat berjanji tidak akan korupsi (lagi), hingga mata melotot seorang ibu yang melihat anaknya mencoba menggunakan panci presto sebagai helm sepeda. Baginya, wajah adalah lanskap paling menarik di alam semesta, peta menuju harta karun pemahaman—atau setidaknya, alasan bagus untuk menghindari percakapan basa-basi di acara arisan RT.
+
+Obsesinya mencapai puncak ketika ia mendengar legenda urban—yang biasanya hanya beredar di antara para petugas kebersihan malam dan kucing-kucing liar kantor kelurahan—tentang sebuah lorong rahasia di bawah bangunan tersebut. Lorong itu, konon katanya, adalah tempat disimpannya artefak legendaris: "Buku Panduan Wajah Datar Sempurna". Sebuah manual yang diidam-idamkan oleh para pemain poker, agen rahasia kelas teri, dan siapa saja yang ingin menyembunyikan rasa kecewa saat menerima kado ulang tahun berupa sepasang kaos kaki bergambar tapir.
+
+Maka, ketika ubin di sudut ruang tunggu itu bergetar dengan irama yang aneh—bukan getaran gempa, bukan pula getaran ponsel murahan—naluri pengamat wajah Pak Minto berteriak. Ini bukan sekadar getaran fisik. Ini adalah *ekspresi* dari lantai itu sendiri. Sebuah ekspresi rasa ingin tahu yang terpendam, atau mungkin hanya masalah pipa ledeng yang sangat, sangat butuh perhatian.
+
+Dengan kelincahan yang mengejutkan untuk pria seusianya (ditambah bantuan sendi lutut yang baru saja diminyaki dengan balsam cap Badak Ngamuk), Pak Minto berhasil mencongkel ubin tersebut menggunakan penggaris besi warisan ayahnya. Di bawahnya, terbentang sebuah lubang gelap yang menguarkan aroma unik: campuran antara tanah basah, jamur kancing yang terlalu antusias bertumbuh, dan samar-samar bau arsip kertas vergeeld yang terlupakan. Tanpa pikir panjang—karena berpikir panjang hanya akan menghasilkan kerutan di dahi yang merusak katalogisasinya—Pak Minto menyalakan senter di ponsel pintarnya (yang layarnya retak membentuk pola mirip senyum masam) dan mulai menuruni tangga batu yang licin.
+
+## Bab Dua: Geologi Emosional dan Fauna Berkedip
+
+Lorong di bawah Kantor Kelurahan Kipas Angin Berkarat ternyata jauh lebih luas dan aneh dari yang dibayangkan Pak Minto. Dindingnya tidak terbuat dari batu atau tanah biasa, melainkan semacam substansi yang warnanya berubah-ubah sesuai dengan emosi samar yang dirasakan Pak Minto. Saat ia merasa sedikit cemas karena lupa mematikan kompor gas di rumah, dinding berkilauan dengan warna hijau lumut pucat. Ketika ia teringat lelucon garing yang didengarnya kemarin dan hampir tersenyum, dindingnya memancarkan semburat jingga hangat seperti lampu pijar 15 watt.
+
+Stalaktit dan stalagmit di sini juga tidak biasa. Beberapa stalaktit tampak meneteskan cairan bening setiap kali Pak Minto mengernyitkan dahi karena bingung arah. Stalagmit lain berbentuk aneh, menyerupai berbagai bagian wajah: ada yang seperti hidung pesek raksasa, ada yang mirip bibir manyun abadi, bahkan ada formasi kristal yang jelas-jelas membentuk sepasang alis terangkat karena terkejut.
+
+"Luar biasa," gumam Pak Minto pada dirinya sendiri, "Sebuah ekosistem yang sepenuhnya didasarkan pada ekspresi. Atau mungkin hanya imajinasiku yang terlalu liar setelah makan tiga potong martabak telur semalam." Ponselnya tiba-tiba bergetar, notifikasi dari grup WhatsApp keluarga yang menanyakan keberadaannya. Pak Minto buru-buru mematikan notifikasi, khawatir getaran ponselnya akan memicu longsoran batu berbentuk dagu belah.
+
+Semakin dalam ia berjalan, semakin aneh pula makhluk yang ia temui. Bukan tikus atau kecoa, melainkan gumpalan-gumpalan lumut bercahaya yang berkomunikasi dengan cara berkedip serempak. Ada juga jamur-jamur setinggi lutut yang tangkainya bisa menekuk membentuk berbagai macam senyuman—dari senyum tulus hingga senyum sinis yang membuat bulu kuduk berdiri. Pak Minto mencoba menyapa salah satu jamur dengan senyum ramah versinya (yang menurut istrinya lebih mirip orang menahan sakit gigi). Jamur itu merespons dengan menekuk batangnya membentuk tanda tanya raksasa, lalu perlahan melunak menjadi bentuk koma, seolah sedang mempertimbangkan kelanjutan kalimat.
+
+Komunikasi di sini jelas berbeda. Bukan kata-kata, tapi kedutan, kerutan, tarikan sudut bibir, pelebaran pupil mata (jika saja lumut dan jamur punya pupil). Ini adalah surga bagi seorang pengamat wajah seperti Pak Minto. Sekaligus neraka, karena ia sadar betul bahwa ekspresinya sendiri kini menjadi bagian dari lanskap dan interaksi. Ia harus hati-hati. Salah memasang muka bisa berarti ia dianggap ancaman oleh koloni lumut pemalu atau, lebih buruk lagi, dianggap tidak lucu oleh jamur-jamur sarkastik.
+
+Ia terus berjalan, dipandu oleh cahaya senter ponselnya dan keyakinan absurd bahwa Buku Panduan Wajah Datar Sempurna benar-benar ada di ujung lorong ini. Setiap langkah terasa seperti menafsirkan puisi bisu yang ditulis oleh geologi dan biologi bawah tanah yang sangat sensitif.
+
+## Bab Tiga: Kaum Kedutan dan Bahasa Tanpa Kata
+
+Setelah berjalan melewati gua yang langit-langitnya dipenuhi kristal berbentuk air mata (yang hanya berkilauan jika ada yang merasa sedih di dekatnya), Pak Minto tiba di sebuah ruangan yang lebih besar. Di tengah ruangan itu, berkumpul makhluk-makhluk humanoid pucat dengan mata besar tanpa kelopak. Mereka tidak mengenakan pakaian, tetapi kulit mereka halus dan memantulkan cahaya remang-remang dari jamur-jamur di sekelilingnya. Yang paling mencolok adalah wajah mereka—atau lebih tepatnya, otot-otot wajah mereka yang terus bergerak dalam riak-riak mikro-ekspresi yang kompleks dan cepat.
+
+Mereka adalah Kaum Kedutan, penduduk asli lorong bawah tanah ini. Pak Minto, dengan pengetahuannya yang ensiklopedis tentang ekspresi wajah (setidaknya versi permukaan), mencoba memahami 'percakapan' mereka. Satu makhluk mengangkat sudut bibir kirinya sepersekian milimeter, yang segera dibalas oleh makhluk lain dengan kedutan singkat di bawah mata kanannya. Lalu, kelompok itu serempak sedikit mengernyitkan hidung, sebelum akhirnya kembali tenang.
+
+Pak Minto merasa seperti sedang menonton film bisu berbahasa asing tanpa teks terjemahan, tapi seratus kali lebih cepat dan membingungkan. Ia memutuskan untuk mencoba berkomunikasi. Ia melangkah maju perlahan, memasang ekspresi yang ia harap berarti "Saya-datang-dengan-damai-dan-sedikit-penasaran-apakah-kalian-tahu-arah-ke-perpustakaan-lokal".
+
+Responsnya seketika. Seluruh Kaum Kedutan menoleh ke arahnya. Gerakan mikro di wajah mereka berhenti total. Selama beberapa detik yang terasa seperti keabadian dalam slow motion, wajah mereka benar-benar datar. Tanpa ekspresi sama sekali. Ini adalah keheningan wajah yang paling absolut yang pernah Pak Minto saksikan. Bahkan patung lilin di museum tampak lebih ekspresif.
+
+Kemudian, serempak, mereka semua tersenyum. Bukan senyum ramah. Bukan senyum sinis. Tapi senyum lebar yang kaku, mekanis, dan sedikit mengerikan, seperti barisan boneka ventriloquist yang rusak. Gigi mereka rapi sempurna.
+
+Pak Minto mundur selangkah, jantungnya berdebar sedikit lebih kencang. Analisis cepatnya menyimpulkan: ini bukan ekspresi selamat datang. Ini lebih mirip ekspresi "Oh-lihat-menu-makan-malam-baru-saja-datang-sendiri". Ia buru-buru mengubah ekspresinya menjadi "Maaf-saya-salah-alamat-saya-cari-warung-pecel-lele".
+
+Salah satu Kaum Kedutan—yang tampaknya pemimpin mereka karena kedutan di dahinya sedikit lebih kompleks—maju selangkah. Ia tidak tersenyum lagi. Wajahnya kembali menjadi kanvas riak-riak mikro. Ia mengangkat tangannya yang pucat, jari-jarinya menunjuk ke sebuah lorong gelap di sisi lain ruangan. Lalu, ia membuat serangkaian ekspresi cepat: alis terangkat (pertanyaan?), bibir dikerucutkan (konsentrasi?), mata sedikit menyipit (penilaian?), dan akhirnya anggukan kepala yang nyaris tak terlihat.
+
+Pak Minto menafsirkan ini sebagai petunjuk arah. Mungkin menuju Buku Panduan? Atau mungkin menuju pintu keluar darurat? Atau jebakan? Dengan Kaum Kedutan, sulit untuk memastikan. Mengingat senyum kolektif mereka tadi, Pak Minto memutuskan untuk tidak bertanya lebih lanjut. Ia membalas dengan anggukan sopan (versi Pak Minto: kepala sedikit miring, satu alis naik sedikit, mulut membentuk garis lurus kaku) dan bergegas menuju lorong yang ditunjuk. Saat ia melangkah masuk, ia bisa merasakan tatapan—atau lebih tepatnya, getaran ekspresi kolektif—dari Kaum Kedutan di punggungnya. Rasanya seperti campuran antara rasa ingin tahu dan antisipasi, seolah mereka sedang menunggu bagian paling lucu dari sebuah lelucon yang hanya mereka yang mengerti.
+
+## Bab Empat: Penjaga Senyum Beku dan Ujian Kontraksi Wajah
+
+Lorong yang ditunjuk oleh Kaum Kedutan lebih sempit dan lebih gelap. Udara di sini terasa dingin dan berat, seolah dipenuhi oleh kesunyian yang membeku. Setelah beberapa meter, lorong itu terbuka ke sebuah ruangan bundar kecil. Di tengah ruangan, berdiri sebuah pedestal batu. Namun, jalan menuju pedestal itu dihalangi oleh sesuatu yang aneh: sebuah tirai energi tipis yang berdenyut lembut dengan cahaya biru pucat. Di depan tirai itu, melayang sebuah topeng batu raksasa dengan ekspresi senyum yang paling kaku dan dipaksakan yang pernah ada. Senyumnya lebar, memperlihatkan gigi-gigi batu yang rata, tetapi matanya kosong dan dingin.
+
+Ini pasti Penjaga Senyum Beku, pikir Pak Minto. Sebuah mekanisme pertahanan kuno yang didasarkan pada—tentu saja—ekspresi wajah. Di atas topeng itu, terukir tulisan dalam aksara aneh yang berdenyut: "Hanya Wajah yang Melampaui Pura-pura Dapat Melintas."
+
+Pak Minto menelan ludah. Ia mencoba berbagai ekspresi: senyum tulus, tawa terbahak-bahak (yang hanya menghasilkan suara serak aneh di keheningan lorong), muka sedih, muka marah, bahkan muka bingung saat mencoba mengingat di mana ia memarkir sepedanya pagi tadi. Tidak ada yang berhasil. Tirai energi tetap tak bergeming, dan senyum beku sang topeng seolah mengejek usahanya.
+
+Ia mulai putus asa. Mungkin Buku Panduan itu hanya mitos. Mungkin ia harus kembali ke atas, ke dunia di mana ekspresi hanya digunakan untuk mendapatkan diskon di pasar atau menghindari tugas ronda malam. Tapi kemudian, ia teringat pada Kaum Kedutan. Ekspresi mikro mereka. Mungkin kuncinya bukan pada ekspresi makro yang jelas, tapi pada nuansa yang paling halus?
+
+Ia berdiri tegak di depan topeng, mencoba mengosongkan pikirannya—tugas yang sulit bagi seseorang yang otaknya selalu menganalisis setiap kedutan di sekitarnya. Ia mencoba merasakan kembali getaran ubin di kantor kelurahan, aroma tanah basah, kedipan lumut bercahaya, senyum mekanis Kaum Kedutan. Ia membiarkan sensasi-sensasi itu mengalir di wajahnya, bukan sebagai emosi yang dipaksakan, tapi sebagai respons alami otot-ototnya terhadap pengalaman absurd yang baru saja ia lalui.
+
+Alisnya sedikit berkedut. Sudut bibirnya tertarik sepersekian milimeter ke atas, lalu ke bawah. Otot pipinya bergetar samar. Hidungnya sedikit mengembang. Itu bukan senyum, bukan kerutan, bukan pula muka datar. Itu adalah... sesuatu yang lain. Sesuatu yang jujur dalam kebingungannya, ketakjubannya, dan sedikit rasa laparnya karena belum makan siang.
+
+Topeng batu itu bereaksi. Senyum bekunya sedikit melunak di bagian sudut. Tirai energi biru berkedip lebih cepat, lalu perlahan memudar, membuka jalan menuju pedestal.
+
+Dengan hati berdebar, Pak Minto melangkah maju. Di atas pedestal, tidak ada buku tebal bersampul kulit kuno. Yang ada hanyalah sebuah cermin kecil berbingkai perak kusam dan selembar kertas vergeeld yang dilipat rapi.
+
+## Bab Lima: Panduan yang Tidak Terduga dan Kembalinya Sang Pengamat
+
+Pak Minto mengambil cermin itu. Wajahnya terpantul di permukaan yang sedikit buram. Ia melihat seorang pria tua dengan rambut beruban acak-acakan, mata yang lelah tapi penuh rasa ingin tahu, dan serangkaian kerutan baru di sekitar mata dan mulutnya—bukti perjalanannya di lorong aneh ini. Ekspresinya saat itu? Campuran antara lega, sedikit kecewa (karena tidak ada buku sihir), dan geli melihat betapa absurdnya situasi ini.
+
+Kemudian ia membuka lipatan kertas vergeeld itu. Di dalamnya, bukan teks panduan langkah demi langkah untuk mencapai wajah datar sempurna. Melainkan sebuah resep tulisan tangan yang rapi: "Resep Sambal Terasi Anti Ekspresi Nenek Ronggeng". Di bawahnya, ada daftar bahan-bahan (cabai rawit kualitas super pedas, terasi udang pilihan yang difermentasi selama tiga purnama, bawang merah dari kebun yang disiram air mata kebahagiaan, dll.) dan instruksi memasak yang sangat detail, diakhiri dengan catatan kaki: "*Peringatan: Konsumsi berlebihan dapat menyebabkan wajah kehilangan kemampuan berekspresi selama 2-3 hari kerja. Efek samping mungkin termasuk keinginan mendadak untuk menari jaipong dan berbicara dengan aksen Sunda halus.*"
+
+Pak Minto terdiam sejenak. Lalu ia tertawa. Tawa yang lepas, tulus, tanpa analisis, tanpa katalogisasi. Buku Panduan Wajah Datar Sempurna ternyata adalah resep sambal! Ini adalah puncak absurditas yang bahkan melampaui jamur sarkastik dan lumut pemalu.
+
+Ia melipat kembali resep itu dengan hati-hati dan memasukkannya ke dalam saku kemeja batiknya, di sebelah ponselnya yang retak. Ia menatap cermin sekali lagi, tersenyum pada pantulan dirinya sendiri—senyum yang terasa baru dan otentik.
+
+Perjalanan kembali ke atas terasa lebih mudah. Dinding lorong kini memancarkan warna-warni cerah: kuning kenari, merah jambu lembut, biru langit cerah. Kaum Kedutan menyambutnya di ruangan besar dengan anggukan kepala serempak yang nyaris tak terlihat—kali ini terasa seperti ucapan selamat, bukan ancaman. Pak Minto membalas dengan kedipan mata singkat, sebuah gestur yang ia rasa cukup sopan dalam konteks bawah tanah ini.
+
+Ketika ia akhirnya berhasil mendorong kembali ubin di ruang tunggu Kantor Kelurahan Kipas Angin Berkarat, hari sudah sore. Ruangan itu kosong, kecuali seekor kucing belang tiga yang tidur pulas di atas tumpukan brosur pajak bumi dan bangunan. Udara di atas terasa pengap dan membosankan dibandingkan dengan dunia ekspresif di bawah.
+
+Pak Minto berjalan pulang dengan langkah ringan. Ia tidak mendapatkan manual sihir, tapi ia mendapatkan sesuatu yang lebih berharga: sebuah resep sambal legendaris dan pemahaman baru bahwa ekspresi sejati bukanlah sesuatu yang bisa dikendalikan atau dipalsukan dengan sempurna. Kadang, wajah datar terbaik adalah wajah yang terlalu sibuk merasakan pedasnya sambal terasi super.
+
+Sejak hari itu, Pak Minto masih mengamati wajah orang-orang. Tapi kini dengan perspektif yang berbeda. Ia tidak lagi hanya mengatalogkan kedutan, tapi mencoba merasakan cerita di baliknya. Dan sesekali, saat ia merasa perlu menyembunyikan pikirannya—misalnya saat ditanya oleh istrinya mengapa ada bau tanah basah dan jamur di kemeja batiknya—ia akan membuat seporsi kecil Sambal Terasi Anti Ekspresi. Hasilnya? Wajahnya memang menjadi datar sempurna, tapi ia jadi sulit menahan diri untuk tidak bergumam "punten" setiap lima menit. Dunia di atas memang tidak se-ekspresif dunia di bawah, tapi setidaknya, sambalnya enak.
+
+---
+**Illustration:** "An elderly Indonesian man, Pak Minto, wearing a slightly muddy batik shirt, stands inside a dimly lit underground tunnel. The tunnel walls shimmer with faint, shifting colors (pale green, warm orange). Strange, face-like rock formations (a nose-shaped stalagmite, crystal eyebrows) are visible. In front of him, several pale, humanoid figures with large, lidless eyes (Kaum Kedutan) are observing him, their facial muscles rippling with subtle micro-expressions. One holds up a hand, pointing towards a darker passage. Glowing fungi shaped like various smiles dot the floor. Pak Minto holds a cracked smartphone emitting weak light, his own face a mixture of bewilderment and intense analytical focus."

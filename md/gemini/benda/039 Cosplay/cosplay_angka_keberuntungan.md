@@ -1,0 +1,76 @@
+# Konvensi Angka Ganjil
+
+## Ketika Akuntansi Bertemu Armor Kardus
+
+Bambang Purnomo bukan tipe orang yang percaya pada takdir, kecuali jika takdir itu bisa dihitung, dimasukkan ke dalam spreadsheet, dan menghasilkan angka yang jelas di kolom laba-rugi. Namun, pada hari Sabtu yang naas itu, takdir tampaknya memutuskan untuk bermain-main dengannya dalam bentuk konvensi cosplay yang diadakan di Gedung Serbaguna "Harapan Bangsa"—sebuah nama yang ironis mengingat kondisi bangunannya yang lebih mirip "Keputusasaan Struktural". Bambang seharusnya berada di seminar "Optimalisasi Pajak Penghasilan Badan Usaha Tetap", tetapi sebuah miskomunikasi kosmik (atau, lebih tepatnya, kesalahan membaca pamflet oleh putrinya yang berusia 15 tahun) membawanya ke sini, ke lautan manusia berkostum aneh yang tingkat kebisingannya menyaingi pasar ikan saat lelang tuna.
+
+Bambang, yang pakaiannya paling eksotis adalah kemeja batik lengan pendek dengan motif parang rusak, merasa seperti kalkulator di tengah pesta topeng. Lebih buruk lagi, dia baru saja menyadari bahwa dompetnya—wadah suci berisi KTP, SIM C (yang fotonya membuatnya tampak seperti tersangka utama kasus penipuan ringan), dan, yang paling penting, selembar kertas lotre dengan kombinasi angka keramat 13-13-13-13-13—telah lenyap. Angka 13 selalu menjadi angka keberuntungan Bambang, bukan karena dia percaya takhayul, tetapi karena angka itu secara statistik kurang populer, sehingga jika menang lotre, dia tidak perlu berbagi hadiah dengan terlalu banyak orang. Sebuah logika akuntansi yang sempurna, yang tentu saja sama sekali mengabaikan probabilitas astronomis untuk menang lotre itu sendiri.
+
+"Permisi," katanya pada sosok setinggi dua meter yang tampaknya merupakan persilangan antara robot raksasa dan mesin cuci rusak, lengkap dengan lampu kelap-kelip bertenaga baterai AA yang kedipannya tidak sinkron. "Apakah Anda melihat dompet kulit coklat, sedikit terkelupas di sudut kanan bawah, mungkin mengeluarkan aura keputusasaan finansial?"
+
+Sosok itu menoleh perlahan, sebuah gerakan yang disertai serangkaian bunyi derit, kertak, dan desisan yang mencurigakan, seolah-olah bagian dalamnya sedang mengalami konflik internal antara gir dan pegas. "Identifikasi target visual: Negatif," suara monoton bergema dari balik helm yang menyerupai tabung pengering. "Subjek 'dompet berkulit coklat dengan aura keputusasaan' tidak terdeteksi dalam radius pemindaian primer saya. Saran algoritmik: Perluas parameter pencarian ke Sektor 7 atau pertimbangkan kemungkinan disintegrasi molekuler acak." Lalu, dengan keanggunan seekor badak yang mencoba balet, sosok itu berjalan pergi, hampir menabrak stan penjual poster anime yang tampak rapuh. Sektor 7? Bambang mulai curiga gedung ini diorganisir oleh seseorang yang terlalu banyak bermain game strategi berbasis giliran.
+
+## Konsultasi Kosmik dan Kardus Bekas
+
+"Anda kehilangan dompet?" Suara melengking itu datang dari arah kiri Bambang, begitu tiba-tiba sehingga dia hampir melompat. Sumber suara adalah seorang wanita yang terbungkus dalam apa yang hanya bisa digambarkan sebagai ledakan pabrik kain tule berwarna pink dan biru langit. Dia memegang tongkat berbentuk bulan sabit yang ukurannya tidak proporsional dan tampak berbahaya jika diayunkan di ruang terbatas. Di name tag-nya, yang berkilauan karena taburan glitter, tertulis "Sailor Andromeda - Penjaga Keseimbangan Galaksi Bima Sakti (Koordinator Wilayah Jakarta Selatan & Sekitarnya)". Namanya, dalam kehidupan non-kosmik, adalah Wati Sutjipto, seorang veteran konvensi yang menganggap perannya menjaga keseimbangan—termasuk keseimbangan numerologi antargalaksi—dengan keseriusan yang biasanya hanya ditemukan pada pengendali lalu lintas udara atau ahli bedah otak.
+
+"Ya, benar," kata Bambang, berusaha menjaga nada suaranya tetap datar, sebuah teknik yang dia pelajari dari menghadapi auditor pajak yang terlalu bersemangat. "Isinya sangat penting. Ada... dokumen identifikasi dan beberapa nota pembelian yang belum direimburse." Dia masih merasa terlalu malu untuk mengakui keberadaan tiket lotre dengan angka yang sama berulang kali.
+
+Wati mengetuk-ngetukkan ujung tongkat bulannya ke dagu, sebuah gestur yang mungkin dimaksudkan agar terlihat bijaksana tetapi lebih mirip orang yang mencoba menggaruk gatal dengan alat yang tidak praktis. "Hmm, kehilangan barang di medan energi konvensi seperti ini sering kali merupakan manifestasi dari disrupsi aliran chi kosmik, atau mungkin Anda hanya ceroboh. Angka berapa yang paling beresonansi dengan matriks energi pribadi Anda saat ini?"
+
+"Tiga belas," jawab Bambang, merasa sedikit konyol mengatakannya pada seseorang yang berpakaian seperti kue ulang tahun raksasa.
+
+Wati tersentak mundur seolah Bambang baru saja mengaku sebagai agen pajak dari dimensi gelap. "Tiga belas? Angka yang secara energetik... menantang! Itu angka pemberontakan, ketidakpastian! Tapi jangan khawatir! Energi penyeimbang universal adalah 7! Ada tujuh keajaiban dunia kuno, tujuh warna pelangi, tujuh kurcaci... yah, mungkin yang terakhir tidak terlalu relevan, kecuali dompet Anda dicuri oleh sekelompok orang kerdil yang marah. Coba cari di dekat stan vendor nomor 7, atau mungkin di toilet ketujuh dari ujung koridor sebelah barat, tapi hindari yang pintunya rusak!"
+
+Sebelum Bambang bisa bertanya bagaimana cara membedakan toilet pintu rusak dari toilet yang memang dirancang dengan estetika dekonstruktivis, sesosok "ksatria" yang armornya jelas terbuat dari kardus bekas bungkus mi instan dan disatukan dengan lakban hitam mengkilap, mendekat dengan langkah berderap yang agak tidak stabil. Di helm kardusnya, yang sedikit penyok di satu sisi, tertulis spidol permanen "Kesatria Baja Hitam KW Super - Edisi Terbatas". Ini adalah Joko, seorang cosplayer pemula yang dedikasinya pada peran hanya disaingi oleh keterbatasan anggarannya.
+
+"Kehilangan dompet ya, Om?" tanya Joko, suaranya teredam oleh lapisan kardus dan mungkin sedikit oleh keputusasaan. "Wah, itu pasti kesedot sama anomali spasial temporer yang sering muncul di dekat area panggung utama. Tapi tenang, Om! Angka keberuntungan saya biasanya bisa narik barang hilang dari dimensi lain. Coba inget-inget nomor antrian terakhir yang Om dapet hari ini. Kalau Om tadi beli minuman di stan 'Minuman Sehat Ala Ninja', nomor antriannya berapa? Itu bisa jadi portal kuantum!"
+
+Bambang menatap Joko dengan tatapan kosong. "Saya... tidak beli minuman. Dan toilet tadi tidak pakai nomor antrian."
+
+"Oh," kata Joko, visor kardusnya tampak melorot sedikit karena kecewa. "Kalau gitu, coba inget plat nomor motor pertama yang Om lihat pas dateng tadi? Atau mungkin tiga digit terakhir nomor telepon panitia yang Om hubungi buat nanya arah? Angka-angka sepele itu sering jadi kunci, Om! Kayak *easter egg* di alam semesta gitu!" Joko sangat percaya pada signifikansi kosmik dari data administratif acak.
+
+Kepala Bambang mulai terasa seperti diaduk oleh mixer adonan berkecepatan tinggi. Angka 7 kosmik, angka 13 pemberontak, nomor antrian toilet imajiner, plat nomor motor acak... Ini jauh lebih membingungkan daripada mencoba menjelaskan amortisasi aset tak berwujud kepada klien yang percaya bahwa komputer kantornya dihuni oleh roh leluhur. Dengan sopan tapi tegas, dia memutuskan untuk mengabaikan kedua konsultan metafisika amatir tersebut dan memulai pencarian dengan metode yang lebih ia kuasai: metode audit investigatif. Yaitu, berjalan secara sistematis dalam pola grid, memeriksa setiap sudut dan celah, sambil bergumam tentang kemungkinan penipuan atau kelalaian.
+
+## Intervensi Penjaga Gerbang Realitas
+
+Pencarian sistematis Bambang, yang lebih mirip gerakan acak seekor kumbang yang kebingungan di lantai dansa, akhirnya membawanya ke sudut terpencil di dekat pintu keluar darurat yang tertutup debu tebal dan tampak seolah tidak pernah dimaksudkan untuk dibuka, kecuali mungkin dalam skenario kiamat zombie skala kecil. Di sana, bersandar pada dinding dengan kemalasan yang hampir artistik, sambil mengamati kekacauan manusia berkostum dengan ekspresi wajah yang menunjukkan bahwa dia telah melihat segalanya dan tidak terkesan oleh apapun, adalah Pak Herman. Penjaga gedung merangkap filsuf eksistensial paruh waktu, bersenjatakan sebuah sapu lidi yang gagangnya sudah aus karena terlalu sering digunakan untuk menyapu harapan dan impian yang berserakan.
+
+"Permisi, Pak," sapa Bambang, merasa sedikit lega menemukan sesama makhluk dari alam realitas normal. "Saya kehilangan dompet. Coklat, kulit, kondisinya mungkin sedikit menyedihkan."
+
+Pak Herman mengalihkan pandangannya dari seorang cosplayer berpakaian seperti brokoli raksasa yang sedang mencoba melakukan swafoto dengan latar belakang tempat sampah. "Dompet, ya?" nadanya datar seperti jalan tol yang baru diaspal. "Banyak yang hilang hari ini di sini. Ada yang hilang harga diri setelah kalah lomba kostum, ada yang hilang kewarasan setelah antri toilet selama dua jam. Dompet itu cuma kumpulan materi fana yang terikat oleh jahitan."
+
+"Tapi isinya penting bagi keberlangsungan finansial saya, Pak. Ada... kartu identitas dan beberapa lembar uang kertas yang sangat saya perlukan untuk membayar tagihan," kata Bambang, masih menari-nari di sekitar kebenaran tentang tiket lotre.
+
+"Identitas juga ilusi," gumam Pak Herman, lalu dengan gerakan lambat namun efisien, menyapu sehelai bulu palsu berwarna neon hijau yang tergeletak di lantai. "Tapi kalau dompet coklat yang agak menyedihkan itu, tadi saya nemu satu dekat tempat sampah di lorong belakang. Dekat toilet nomor 4."
+
+Jantung Bambang serasa melakukan lompatan kuantum. "Toilet nomor 4?" Bukan 7? Bukan terkait dengan antrian?
+
+"Iya. Toilet nomor 4. Bukan toilet nomor 7 yang katanya portal energi itu, bukan juga toilet yang nomor antriannya cuma ada di kepala si Mas Kardus. Cuma nomor 4. Angka yang normal dan tidak menarik," kata Pak Herman. "Saya hampir buang isinya, soalnya ada kertas aneh isinya angka 13 semua. Saya pikir itu kode rahasia sekte sesat atau semacamnya. Angka sial kok dipuja-puja."
+
+Bambang merasa seperti baru saja diselamatkan dari kapal karam oleh seekor lumba-lumba yang apatis. "Itu dompet saya! Dan kertas itu... itu tiket keberuntungan saya! Angka 13 itu angka pribadi saya!"
+
+Pak Herman mengangkat bahu, sebuah gerakan yang entah bagaimana berhasil menyampaikan ketidakpedulian universal. "Keberuntungan itu konsep yang cair. Seperti kebersihan lantai ini. Hari ini saya sapu, besok sudah kotor lagi oleh jejak sepatu aneh dan glitter. Tidak ada yang abadi." Dia menunjuk ke arah lorong remang-remang dengan dagunya. "Dompetnya ada di pos jaga saya. Tapi..."
+
+"Tapi apa, Pak?" tanya Bambang, firasat buruk mulai merayapi tulang punggungnya seperti laba-laba dingin.
+
+"Kertas lotre angka 13 itu... kebetulan pas ukurannya buat ganjal kaki meja pos jaga saya yang agak goyang. Jadi ya... saya pakai sebentar. Angkanya mungkin sedikit lecet sekarang, kena tekanan meja," kata Pak Herman dengan nada datar yang sama, seolah baru saja membahas ramalan cuaca.
+
+## Penemuan Kembali dan Epifani yang Sedikit Mengecewakan
+
+Dengan kecepatan yang mengejutkan bagi seorang pria yang sebagian besar aktivitas fisiknya melibatkan menekan tombol kalkulator, Bambang berlari menuju pos jaga Pak Herman, sebuah bilik kecil yang berbau campuran antara kopi basi dan cairan pembersih lantai murah. Di sana, di atas meja yang penuh dengan formulir-formulir usang dan sebuah kaleng biskuit kosong, tergeletak dompet coklatnya yang tampak lega karena telah kembali ke peradaban. Dan benar saja, di bawah salah satu kaki meja yang reyot, terselip kertas lotre keramatnya, sedikit terlipat dan ada bekas tekanan, tetapi angka 13 masih terlihat jelas.
+
+"Lho, kok bisa sampai di sini, Pak? Siapa yang nemu?" tanya Bambang sambil buru-buru menyelamatkan tiket lotrenya dari tugas strukturalnya.
+
+Pak Herman, yang telah mengikuti Bambang dengan langkah santai, bersandar di kusen pintu. "Oh, tadi ada anak kecil pakai kostum aneh, kayak persilangan antara landak raksasa sama bola disko. Dia yang nemu dompet ini tergeletak dekat toilet nomor 4. Katanya dia kesandung dompet Bapak pas lagi lari-lari ngejar temennya yang pakai kostum ayam goreng."
+
+Bambang terdiam. Toilet nomor 4. Bukan angka keberuntungannya yang diagung-agungkan, 13. Bukan angka kosmik 7 yang didengungkan Wati. Bukan pula nomor antrian imajiner Joko. Hanya 4. Angka yang selama ini dianggapnya biasa saja, tidak menarik, angka genap yang membosankan. Tapi kemudian, sebuah sirkuit di otaknya yang biasanya digunakan untuk menghitung penyusutan aset, tiba-tiba aktif. Kapan terakhir kali dia memegang dompetnya dengan sadar? Tadi pagi, saat membayar biaya parkir di gedung ini. Petugas parkir memberinya karcis dengan nomor urut... 44. Ukuran sepatunya yang selalu pas... 44. Nomor rumahnya... 4. Dan empat adalah jumlah sudut pada sebuah persegi, bentuk dasar dari banyak formulir pajak!
+
+Sebuah kesadaran yang aneh, sedikit menggelikan, dan sama sekali tidak memuaskan menyelimuti Bambang. Mungkinkah angka keberuntungannya yang sejati bukanlah 13 yang eksentrik, melainkan angka 4 yang solid, dapat diandalkan, dan sangat, sangat biasa? Atau mungkinkah alam semesta hanya sedang iseng, melemparkan serangkaian kebetulan numerik untuk membuatnya mempertanyakan seluruh sistem kepercayaannya, tepat di tengah-tengah acara di mana orang dewasa berdandan seperti karakter kartun?
+
+Dia memandang kertas lotre di tangannya, angka 13 yang sedikit lecek itu seolah mengejeknya. Mungkin angka ini tidak ditakdirkan untuk memberinya jackpot miliaran rupiah. Tapi setidaknya, ia telah membuktikan kegunaannya sebagai pengganjal meja yang efektif. Itu juga bisa dianggap semacam keberuntungan, bukan? Keberuntungan yang sangat, sangat membumi.
+
+Saat dia berjalan keluar dari Gedung Serbaguna "Harapan Bangsa" (yang kini terasa lebih seperti "Arena Kekacauan Terorganisir"), melewati Sailor Andromeda yang masih berdebat sengit dengan Kesatria Baja Hitam KW Super tentang superioritas energi bulan dibandingkan kekuatan lakban, Bambang merasa beban yang aneh terangkat dari pundaknya. Dia mungkin tidak akan menjadi miliarder mendadak, tapi dia berhasil selamat dari pusaran cosplay dengan dompet (dan sebagian besar kewarasannya) masih utuh. Lebih penting lagi, dia punya cerita yang luar biasa absurd untuk dibagikan di seminar pajak berikutnya—asumsi dia berhasil menemukan lokasi seminar yang benar kali ini. Mungkin dia harus mulai memberi perhatian lebih pada angka 4. Atau, mungkin solusi yang paling rasional adalah memastikan putrinya tidak lagi dipercaya untuk membaca peta atau pamflet. Ya, itu terdengar seperti pendekatan manajemen risiko yang jauh lebih solid.
+
+---
+**Illustration:** "A slightly disheveled middle-aged accountant in a batik shirt (Bambang) standing bewildered in a ridiculously chaotic cosplay convention hall. He's holding a slightly crumpled lottery ticket with the number '13' visible, looking down at his own shoe which has '44' subtly written on the sole. Around him, 'Sailor Andromeda' (Wati) argues dramatically with a 'Cardboard Knight' (Joko), while in the background, the janitor (Pak Herman) nonchalantly uses another identical lottery ticket to prop up a wobbly table leg at his guard post. The scene is filled with vibrant, clashing colors and absurd details."

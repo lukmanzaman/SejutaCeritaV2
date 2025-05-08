@@ -1,0 +1,42 @@
+# Mesin Makan Rumput
+
+## Sebuah Kotak Logam yang Menjanjikan Keajaiban (dan Sedikit Bau Jerami)
+
+Barnaby Klump menatap kotak logam berkilauan di meja dapurnya dengan campuran antara kekaguman dan kecemasan ringan, perasaan yang biasanya hanya muncul saat ia mencoba merakit furnitur Swedia atau menjelaskan kepada petugas pajak mengapa koleksi tutup botolnya adalah investasi yang sah. Kotak itu adalah Gastro-Fusion 9000, puncak teknologi kuliner yang dijanjikan akan merevolusi cara manusia berinteraksi dengan—yah, dengan makanan panggang, setidaknya. Brosurnya menampilkan gambar-gambar roti lapis keju yang meleleh sempurna, wafel emas kecokelatan, dan sesuatu yang tampak seperti ikan salmon asap yang tersenyum puas.
+
+Masalahnya dimulai ketika Barnaby mencoba membaca manual instruksi. Ditulis dalam gaya yang tampaknya merupakan campuran antara puisi haiku teknis dan ancaman terselubung, manual itu lebih banyak menimbulkan pertanyaan daripada jawaban. Bagian paling membingungkan adalah kebutuhan alat tersebut akan "sumber energi bio-organik granular terstandardisasi" yang, tentu saja, "dijual terpisah" dan saat ini "sedang dalam proses penyesuaian rantai pasokan global akibat insiden flamingo di fasilitas produksi utama."
+
+Frustrasi, mata Barnaby tertuju pada sekarung benda cokelat kecil berbentuk silinder yang teronggok di sudut dapur. Itu adalah pelet makanan premium untuk Humphrey, kelinci peliharaan putrinya yang telah memutuskan untuk mengejar karir di dunia liar (atau setidaknya, taman belakang tetangga) seminggu sebelumnya. Karung itu berlabel "Nutri-Bites: Formula Padang Rumput Bahagia untuk Pencernaan Optimal". Dalam momen keputusasaan yang hanya bisa dipahami oleh seseorang yang sangat menginginkan roti panggang, Barnaby mengangkat bahu. "Bio-organik? Granular? Cukup dekat," gumamnya, lalu dengan hati-hati menuangkan segenggam pelet Humphrey ke dalam slot bertanda samar "Input Energi Katalitik".
+
+Gastro-Fusion 9000 berdengung lembut, lampu-lampu kecil berkedip dalam urutan yang tampak cerdas, dan mengeluarkan kepulan uap kecil yang beraroma seperti hari musim panas di pedesaan yang sangat, sangat dekat dengan kandang sapi. Barnaby memasukkan dua potong roti tawar. Beberapa saat kemudian, alat itu berbunyi 'ding' yang memuaskan. Hasilnya adalah dua potong roti panggang dengan warna kehijauan yang aneh dan aroma jerami yang tak terbantahkan. Rasanya? Aneh. Tidak sepenuhnya buruk, tapi jelas bukan sesuatu yang akan Anda temukan di menu kafe hipster. Ada sedikit rasa rumput, sedikit rasa tanah setelah hujan, dan—Barnaby bersumpah—sedikit rasa puas diri seekor herbivora.
+
+## Eksperimen Gastronomi atau Kesalahan Pertanian?
+
+Hari-hari berikutnya menjadi serangkaian petualangan kuliner yang tidak diminta. Kopi yang diseduh melalui fitur "Infusi Aroma" Gastro-Fusion 9000 memiliki buih kehijauan dan rasa seperti embun pagi di ladang alfalfa. Telur orak-ariknya pulen, tetapi dengan aftertaste mineral yang mengingatkan Barnaby pada jilatan batu garam yang biasa diberikan pada ternak. Ia bahkan mencoba membuat wafel, yang keluar dengan tekstur sempurna tetapi beraroma seperti silo gandum yang baru dibuka.
+
+Tetangganya, Agnes Periwinkle, seorang wanita yang kecurigaannya terhadap dunia modern hanya dilampaui oleh kecintaannya pada kambing peliharaannya, Reginald, mulai mengeluh. "Barnaby," katanya suatu pagi, hidungnya berkerut saat berdiri di depan pintu Barnaby, "Ada bau aneh yang berasal dari rumahmu. Seperti... seperti peternakan yang mencoba menjadi toko roti. Reginald juga bertingkah aneh. Dia terus mencoba melompati pagar kita."
+
+Memang benar, Reginald si kambing tampak sangat tertarik pada dapur Barnaby. Setiap kali Barnaby membuka pintu belakang, kambing itu sudah ada di sana, menatap Gastro-Fusion 9000 dengan ekspresi yang bisa dibilang penuh kerinduan.
+
+Upaya Barnaby untuk menghubungi sang pencipta, Profesor Quentin Quibble, hanya menghasilkan serangkaian pesan suara otomatis yang semakin membingungkan. "Untuk pertanyaan tentang sinergi nutrisi lintas spesies, tekan satu," kata suara rekaman yang ceria. "Untuk keluhan mengenai emisi aroma ruminansia yang tidak terduga, tekan dua. Untuk membahas potensi filosofis dari sarapan berbasis silase, tetaplah di saluran ini dan renungkan keberadaan Anda." Barnaby menyerah.
+
+Secara tidak sengaja, ia menemukan sebuah forum online tersembunyi: "Penggemar Gastro-Fusion 9000 yang Tercerahkan". Isinya penuh dengan orang-orang seperti dirinya, yang secara kebetulan atau sengaja menemukan rahasia pelet ternak. Mereka berbagi resep seperti "Sup Ayam Esensi Domba", "Puding Wortel Ala Kandang Kelinci", dan "Steak Kembang Kol dengan Glasir Bit Gula Tetes". Ada perdebatan sengit tentang merek pelet mana yang menghasilkan *bouquet* jerami terbaik.
+
+## Misteri Pelet Terungkap (dan Seekor Kambing yang Berfilsafat)
+
+Di tengah kekacauan resep berbasis rumput kering, Barnaby menemukan kompartemen rahasia di bagian bawah Gastro-Fusion 9000 saat mencoba membersihkan remah-remah hijau yang membandel. Di dalamnya, tergulung rapi, ada sebuah dokumen berjudul: "Manifesto Gastronomi Granular: Membawa Padang Rumput ke Piring Anda".
+
+Dokumen itu, yang ditulis oleh Profesor Quibble sendiri, mengungkapkan kebenaran yang mengejutkan sekaligus absurd. Gastro-Fusion 9000 tidak pernah dirancang untuk roti panggang biasa. Alat itu adalah puncak dari obsesi seumur hidup Profesor Quibble untuk membuktikan bahwa nutrisi optimal bagi manusia tersembunyi dalam pakan ternak berkualitas tinggi. Pelet itu bukan sekadar sumber energi; itu adalah *bahan baku* utama. Dan pelet Humphrey bukanlah pelet biasa; itu adalah prototipe "Nutri-Bites Edisi Khusus" yang secara tidak sengaja salah kirim, ditingkatkan dengan apa yang disebut profesor sebagai "esensi kebahagiaan terkonsentrasi dari sapi perah Jersey pemenang penghargaan". Rupanya, menyamarkannya sebagai alat dapur mewah adalah satu-satunya cara agar idenya tidak langsung dicap gila oleh "otoritas kuliner yang berpikiran sempit".
+
+Saat Barnaby sedang mencerna wahyu ini (secara metaforis, bukan literal, untungnya), terdengar suara pecahan kaca dari dapur. Reginald akhirnya berhasil! Kambing itu berdiri di atas meja, dengan rakus melahap sisa pelet "Nutri-Bites Edisi Khusus" langsung dari karung. Setelah selesai, Reginald bersendawa pelan, menatap Barnaby dengan mata bijak yang baru ditemukannya, lalu mulai mengoceh dalam campuran bahasa Latin klasik dan kritik mendalam terhadap filsafat Kantian.
+
+Dihadapkan pada kambing yang berfilsafat dan alat dapur yang ingin mengubahnya menjadi herbivora, Barnaby melakukan satu-satunya hal yang masuk akal bagi seorang pria di ambang kewarasan: dia mengambil teleponnya dan memesan pizza terbesar yang bisa dia temukan, dengan ekstra keju dan tanpa sedikit pun aroma jerami. Gastro-Fusion 9000 berakhir di gudang, tersembunyi di balik mesin pemotong rumput tua dan tumpukan majalah berkebun.
+
+Tepat ketika kedamaian (dan aroma pepperoni) mulai kembali, Profesor Quibble muncul entah dari mana di depan pintu Barnaby, mengenakan jas lab yang ternoda saus hijau misterius. "Saya merasakan gangguan dalam matriks granular!" serunya. "Di mana prototipe saya? Jangan bilang Anda kembali ke pola makan karbohidrat olahan yang menyedihkan itu!"
+
+Sebelum Barnaby bisa menjawab, Reginald, yang kini sedang menjelaskan teori relativitas umum menggunakan kaleng bekas sebagai alat peraga, menyela dengan pidato fasih tentang keunggulan nutrisi alfalfa organik. Profesor Quibble menatap kambing itu dengan air mata berlinang. "Akhirnya! Makhluk yang mengerti!" Dia dan Reginald berjalan bergandengan (atau sedekat mungkin antara manusia dan kambing) menuju matahari terbenam, mungkin untuk mendirikan institut filsafat berbasis ternak mereka sendiri.
+
+Barnaby hanya bisa menggelengkan kepala dan menggigit pizzanya. Namun, terkadang, ketika ia menggunakan pemanggang roti lamanya, ia masih bersumpah mencium aroma samar jerami dan mendengar suara mengembik yang jauh, seolah dari padang rumput yang sangat, sangat bahagia.
+
+---
+**Illustration:** "A slightly frazzled man (Barnaby) stares in disbelief at a shiny, retro-futuristic kitchen appliance (Gastro-Fusion 9000) from which green-tinged toast is emerging. Next to him, a goat (Reginald) wearing a tiny monocle is attempting to lecture a pizza delivery box using hoof gestures, while pelets spill from a bag labelled 'Happy Pasture Formula'."

@@ -1,0 +1,44 @@
+# Salinan Karbon Takdir yang Agak Buram
+
+## Warisan yang Tidak Diharapkan, Terutama Bagian Mengkilapnya
+
+Barnaby Putterman menjalani hidup yang, jika digambarkan dalam spektrum warna, akan berada di suatu tempat antara krem pucat dan abu-abu kantor yang sedikit pudar. Profesinya sebagai akuntan junior di firma "Hitung, Periksa & Panik Sedikit" memastikan hari-harinya dipenuhi dengan angka, struk, dan tingkat kafein yang secara medis dipertanyakan. Jadi, ketika sepucuk surat dengan stempel lilin bergambar burung hantu memakai kacamata tiba, memberitahukan bahwa dia mewarisi sesuatu dari Bibi Buyut Esmeralda Periwinkle – seseorang yang samar-samar diingatnya pernah mencoba meramal cuaca menggunakan teh celup bekas – Barnaby merasa sedikit… terganggu dari rutinitasnya.
+
+Warisan itu ternyata bukan properti tepi pantai atau saham perusahaan teknologi obskur. Bukan. Itu adalah sebuah bola kaca besar, agak lengket, yang diletakkan di atas bantal beludru ungu yang sudah lapuk, dan satu kotak penuh kertas karbon kuno yang baunya seperti debu dan kekecewaan yang samar. Surat wasiat, yang ditulis tangan dengan gaya yang menunjukkan penulisnya mungkin sedang menyeimbangkan seekor kucing di kepalanya saat menulis, menyatakan bahwa bola itu adalah "Jendela Menuju Apa Yang Akan Terjadi, Mungkin" dan kertas karbon itu "Penting, jangan dibuat pesawat-pesawatan."
+
+Barnaby, yang keyakinan terkuatnya adalah pada kekuatan spreadsheet Excel dan tenggat waktu pajak, memandang bola kristal itu dengan skeptisisme yang biasanya dia cadangkan untuk klaim biaya perjalanan klien yang mencurigakan. Dia meletakkannya di sudut ruang tamunya yang berwarna krem pucat (tema warna yang konsisten), di antara tumpukan majalah akuntansi dan tanaman hias palsu yang tampak lebih hidup darinya.
+
+## Upaya Pertama dalam Nubuat yang Tidak Akurat
+
+Suatu malam, didorong oleh kebosanan akut dan sisa pizza dingin, Barnaby memutuskan untuk mencoba "Jendela Menuju Apa Yang Akan Terjadi, Mungkin". Dia meredupkan lampu (sesuai instruksi samar di catatan kaki surat wasiat yang juga merekomendasikan jenis biskuit tertentu untuk meningkatkan kejernihan visi), meletakkan tangannya di bola yang dingin dan agak lengket itu, dan berkonsentrasi. Dia mengharapkan visi tentang nomor lotere pemenang, atau setidaknya petunjuk tentang di mana dia meninggalkan kunci mobilnya.
+
+Apa yang muncul di kedalaman bola bukanlah masa depan gemilang atau kunci mobil. Itu adalah grafik pai tiga dimensi yang berputar perlahan, menunjukkan pangsa pasar global selai jeruk pahit antara tahun 1987 dan 1992. Sangat rinci, dengan legenda yang jelas dan sumber data yang dikutip (Badan Statistik Selai Internasional, rupanya sebuah lembaga nyata). Barnaby menjauhkan tangannya, yakin dia mungkin terlalu banyak menghirup uap dari pembersih keyboard.
+
+Percobaan kedua beberapa hari kemudian menghasilkan visualisasi animasi tentang siklus hidup kutu air tawar, lengkap dengan narasi dalam bahasa Denmark yang tidak jelas. Percobaan ketiga hanya menampilkan kata "SELASA" yang berkedip-kedip dengan warna magenta yang menyakitkan mata. Barnaby mulai curiga bahwa Bibi Buyut Esmeralda mungkin lebih eksentrik daripada yang dia kira, dan bahwa "Jendela Menuju Apa Yang Akan Terjadi, Mungkin" lebih akurat disebut "Generator Gambar Acak yang Buruk".
+
+## Misteri Alat Tulis Kantor Kuno
+
+Sementara bola kristal terus memberikan wawasan yang tidak berguna tentang topik-topik seperti pola migrasi burung camar Arktik atau popularitas relatif jenis-jenis peniti, Barnaby mulai memperhatikan kotak kertas karbon itu. Dia tidak tahu harus berbuat apa dengannya. Siapa yang masih menggunakan kertas karbon di era digital? Kertas-kertas tipis berwarna biru kehitaman itu tampak seperti relik dari zaman ketika komputer seukuran lemari es dan kopi instan dianggap sebagai puncak teknologi.
+
+Namun, ada sesuatu yang aneh. Kadang-kadang, ketika dia tidak sengaja menyenggol kotak itu saat membersihkan debu (aktivitas paling menarik di apartemennya), bola kristal itu akan berkedip dan menunjukkan gambar selembar kertas karbon yang terbakar, atau serangkaian angka acak yang tampak seperti nomor seri. Barnaby mengabaikannya sebagai gangguan visual lainnya, mungkin efek samping dari bola yang terlalu panas atau terlalu dingin, atau mungkin hanya bosan.
+
+Buku panduan tulisan tangan Bibi Esmeralda tidak banyak membantu. Sebagian besar isinya adalah ulasan mendalam tentang berbagai merek pulpen ("Pulpen merk 'Tinta Abadi' bagus untuk ramalan jangka panjang, tetapi cenderung bocor pada hari-hari lembab") dan resep kue jahe yang membutuhkan bahan-bahan yang tidak mungkin seperti "air mata unicorn" dan "ekstrak kesabaran". Satu-satunya referensi ke kertas karbon adalah catatan samar: "Untuk kejelasan rangkap dua, salin sumbernya." Barnaby menganggapnya sebagai omong kosong mistik lainnya.
+
+## Terobosan yang Tidak Disengaja dan Sedikit Berminyak
+
+Frustrasi mencapai puncaknya pada suatu Sabtu pagi yang hujan. Barnaby memutuskan untuk menyingkirkan warisan aneh itu. Saat dia mengangkat bola kristal yang berat itu, sikunya secara tidak sengaja menyenggol kotak kertas karbon, mengirim beberapa lembar beterbangan. Satu lembar mendarat tepat di atas permukaan bola kristal yang sedang aktif (menampilkan, kali ini, diagram alir yang sangat rumit tentang cara kerja ritsleting celana).
+
+Tiba-tiba, gambar ritsleting menghilang. Sebagai gantinya, bola kristal itu memproyeksikan visi yang sangat jelas, jernih, dan anehnya, sangat membosankan. Itu adalah rekaman time-lapse dari kehidupan selembar kertas karbon spesifik yang menempel di bola itu. Dimulai dengan pembuatannya di pabrik yang suram di pinggiran kota, kemudian perjalanannya dalam sebuah kotak, lalu penggunaannya oleh seorang pegawai yang tampak lelah untuk menyalin formulir aplikasi pinjaman rangkap tiga. Visi itu menunjukkan kertas karbon itu kemudian dibuang ke tempat sampah, diangkut ke tempat pembuangan sampah, perlahan terurai di bawah tumpukan sampah lainnya, dan akhirnya, berabad-abad kemudian, molekul-molekulnya mungkin berkontribusi pada pembentukan lapisan sedimen baru. Itu adalah biografi lengkap selembar kertas karbon.
+
+Barnaby menatap, mulutnya sedikit terbuka. Dia mengambil lembar kertas karbon lain, yang sedikit sobek di sudutnya. Dia meletakkannya di bola. Visi baru muncul: kertas karbon ini akan digunakan untuk menyalin daftar belanjaan ("telur, susu, roti, kaus kaki anti-gravitasi?"), kemudian secara tidak sengaja digunakan sebagai pembungkus permen karet bekas, dan akhirnya berakhir di saku jaket yang terlupakan di lemari selama bertahun-tahun.
+
+## Pencerahan yang Sangat Spesifik
+
+Saat itulah Barnaby Putterman, akuntan junior yang hidupnya berwarna krem pucat, memahami segalanya. Bibi Buyut Esmeralda Periwinkle, dalam kejeniusan atau kebodohannya yang eksentrik, tidak menciptakan jendela menuju takdir manusia. Dia telah menciptakan jendela menuju takdir *benda mati*. Dan, karena alasan yang hanya diketahui oleh logika seorang peramal paruh waktu yang terobsesi alat tulis, bola itu hanya berfungsi dengan baik jika "disalin" menggunakan kertas karbon. Catatan "salin sumbernya" bukanlah metafora mistik; itu adalah instruksi literal.
+
+Bibi Esmeralda mungkin menghabiskan hari-harinya meramal masa depan sendok teh favoritnya, atau nasib peniti yang hilang. Mungkin grafik pai selai jeruk itu muncul karena dia pernah menyalin label toples selai dengan kertas karbon. Kemungkinan besar, dia tidak pernah benar-benar meramal masa depan manusia, hanya masa depan benda-benda di sekitarnya.
+
+Barnaby dengan hati-hati meletakkan bola kristal itu kembali ke bantal beludrunya. Mengetahui nasib selembar kertas karbon, meskipun secara teknis menarik, sama sekali tidak berguna untuk audit akhir tahun atau mengisi formulir pajaknya. Dia memutuskan untuk menyimpan bola itu sebagai pemberat kertas yang paling aneh di dunia, dan kertas karbon itu sebagai pengingat bahwa alam semesta memiliki selera humor yang sangat, sangat kering dan sedikit terobsesi dengan duplikasi dokumen. Hidupnya mungkin masih krem pucat, tetapi setidaknya sekarang dia tahu bahwa bahkan objek paling biasa pun bisa memiliki biografi epik mereka sendiri, asalkan Anda memiliki bola kristal yang tepat dan cukup kertas karbon.
+
+---
+**Illustration:** "A slightly panicked-looking accountant in a beige office setting staring wide-eyed at a crystal ball which is projecting a brightly colored, spinning 3D pie chart about global marmalade sales figures from the late 80s. Next to the crystal ball is an overflowing, dusty box of old-fashioned carbon paper sheets, one of which seems to be faintly glowing."

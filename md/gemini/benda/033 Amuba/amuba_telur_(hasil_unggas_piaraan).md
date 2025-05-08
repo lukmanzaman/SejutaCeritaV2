@@ -1,0 +1,54 @@
+# Kegemparan Protozoa Pada Sarapan Pagi
+
+## Kehidupan Pinggiran yang Normal (Secara Statistik)
+
+Barnaby Pringgadigda adalah tipe pria yang keberadaannya nyaris tidak memengaruhi rata-rata statistik sensus penduduk. Dia tinggal di sebuah rumah di pinggiran kota yang dirancang dengan antusiasme seorang akuntan pajak menjelang tenggat waktu – fungsional, dapat diprediksi, dan sedikit membosankan. Satu-satunya penyimpangan Barnaby dari kurva normalitas adalah afeksinya yang agak berlebihan pada unggas peliharaannya, seekor ayam betina bernama Si Jengger Merona, yang diperlakukannya lebih seperti anggota keluarga kerajaan daripada sumber protein potensial.
+
+Setiap pagi, dengan ritual yang khidmatnya menyaingi pergantian penjaga istana (meskipun melibatkan lebih sedikit topi bulu dan lebih banyak piyama flanel), Barnaby akan melangkah ke halaman belakang untuk mengumpulkan upeti harian dari Si Jengger Merona: sebutir telur berwarna cokelat pucat yang sempurna. Baginya, telur ini bukan sekadar bahan sarapan; itu adalah simbol keberlanjutan domestik, bukti nyata dari siklus kehidupan yang damai di tengah kekacauan dunia modern yang penuh dengan iklan pinjaman online dan acara realitas TV tentang orang-orang yang mendekorasi ulang garasi mereka. Dia juga, secara diam-diam dan agak memalukan, memiliki mikroskop mainan yang sesekali digunakannya untuk mengamati kehidupan dramatis yang berlangsung di sampel air dari selokan depan rumah – sebuah hobi yang dianggapnya sebagai "penelitian independen tentang ekosistem mikro perkotaan" ketika dia mencoba menjelaskannya pada dirinya sendiri.
+
+## Anomali di Keranjang Anyaman
+
+Pagi itu, bagaimanapun, ada sesuatu yang tidak beres. Saat Barnaby mengambil telur dari sarang jerami yang nyaman, jemarinya mendeteksi getaran halus. Sangat halus, memang, seperti dengungan ponsel dalam mode senyap yang terkubur di bawah tumpukan cucian. Dia mengangkat telur itu ke telinganya. Tidak ada suara. Dia mengguncangnya sedikit. Tetap padat. Mungkin hanya sisa getaran dari truk sampah yang baru saja lewat, pikirnya, atau mungkin Si Jengger Merona sedang mencoba bereksperimen dengan teknik bertelur baru yang melibatkan resonansi frekuensi rendah. Ayam, seperti yang sering diyakini Barnaby, adalah makhluk yang penuh misteri dan kemungkinan besar memiliki kehidupan batin yang jauh lebih kompleks daripada yang diakui oleh komunitas ilmiah arus utama (yang, sejujurnya, tampaknya lebih tertarik pada quark dan lubang hitam daripada psikologi unggas).
+
+Dia membawa telur itu ke dapur, meletakkannya di keranjang anyaman kesayangannya, dan mencoba mengabaikan sensasi aneh bahwa telur itu mungkin sedang merencanakan sesuatu. Mungkin hanya perasaannya saja. Mungkin dia kurang tidur. Atau mungkin, hanya mungkin, kopi paginya telah diseduh dengan tingkat kafein yang secara teknis ilegal di tiga negara bagian dan satu teritori otonom.
+
+## Fenomena Sarapan yang Menggeliat
+
+Waktu sarapan tiba, dan Barnaby, dengan optimisme seorang pria yang belum pernah melihat omeletnya melakukan gerakan independen, memutuskan untuk memasak telur misterius itu. Dia memecahkannya ke dalam mangkuk. Semuanya tampak normal – kuning telur yang cerah, putih telur yang bening. Tidak ada tentakel, tidak ada mata ketiga yang berkedip, tidak ada bisikan samar tentang pengambilalihan dunia. Lega, dia mengocoknya dengan garpu dan menuangkannya ke wajan panas yang sudah diberi sedikit mentega.
+
+Saat itulah keanehan dimulai. Saat telur mulai matang, permukaannya tidak hanya menggelembung seperti omelet biasa. Ada... denyutan. Samar, tapi jelas. Seolah-olah ada jantung kecil yang tak terlihat berdetak di bawah permukaan keemasan itu. Omelet itu menggeliat pelan, seperti gundukan pasir yang diganggu oleh kepiting pemalu. Barnaby mundur selangkah, garpu tergenggam erat seperti senjata bela diri improvisasi.
+
+"Ini pasti gas," gumamnya pada dirinya sendiri, mencoba terdengar rasional meskipun jantungnya sendiri berdebar lebih kencang daripada omelet di depannya. "Ya, gas. Terperangkap di bawah protein yang menggumpal. Penjelasan ilmiah yang sempurna." Namun, bagian otaknya yang kurang optimis (dan mungkin lebih jujur) berbisik bahwa gas biasanya tidak berdenyut secara ritmis. Dia mulai mencurigai wajan anti lengket barunya – mungkin teknologi pelapisnya terlalu canggih, menciptakan medan gaya mikro yang menyebabkan kontraksi protein spontan? Atau mungkin kompornya, yang dibelinya dari obralan diskon, diam-diam adalah prototipe gagal dari mesin warp miniatur?
+
+## Intervensi Komite Kebersihan Lingkungan Tingkat RT
+
+Teriakan Barnaby yang tidak sengaja ("Kenapa kau bergerak, dasar produk unggas sialan?!") rupanya cukup keras untuk menembus dinding dan mencapai telinga Ibu Endang, Ketua RT setempat yang merangkap sebagai Kepala Komite Kebersihan, Keindahan, Ketertiban, Keamanan, dan Kemungkinan Invasi Alien Skala Kecil. Ibu Endang muncul di ambang pintu dapur Barnaby dengan kecepatan dan keheningan seorang ninja yang terlatih dalam seni birokrasi lingkungan.
+
+"Ada masalah, Pak Barnaby?" tanyanya, nadanya setenang permukaan danau sebelum badai meteor. Matanya yang tajam langsung tertuju pada wajan berisi omelet yang masih berdenyut samar.
+
+"I-itu... omelet saya... bergerak," gagap Barnaby, merasa konyol sekaligus ketakutan.
+
+Ibu Endang mendekat, mengamati omelet itu dengan ekspresi seorang ahli patologi yang memeriksa spesimen langka. "Hmm," gumamnya. "Tampak ada aktivitas kinetik spontan yang tidak terjadwal. Ini bisa jadi indikasi kontaminasi silang tak berizin, atau mungkin pelanggaran terhadap Peraturan Daerah Nomor 7 tentang Stabilitas Produk Makanan." Dia mengeluarkan buku catatan kecil dan pulpen dari saku daster batiknya. "Saya perlu mengambil sampel untuk analisis lebih lanjut di laboratorium kelurahan."
+
+Barnaby ragu laboratorium kelurahan benar-benar ada, apalagi dilengkapi untuk menganalisis omelet yang berdenyut, tapi dia terlalu bingung untuk berdebat. Ibu Endang dengan cekatan mengambil sebagian kecil omelet menggunakan sendok steril yang entah didapatnya dari mana, memasukkannya ke dalam kantong plastik bersegel, dan memberinya label dengan tulisan tangan yang rapi: "Spesimen Omelet Aktif - Potensi Ancaman Biohazard Tingkat 2 (Tentatif)".
+
+## Penyelidikan di Bawah Lensa (Yang Agak Berdebu)
+
+Ditinggal sendirian dengan sisa omelet yang kini tampak kelelahan (atau mungkin hanya menyerah pada nasib), Barnaby merasa putus asa. Lalu, sebuah ide muncul – sebuah ide yang melibatkan mikroskop mainannya yang terabaikan. Dengan semangat seorang detektif yang baru saja menemukan petunjuk penting (atau setidaknya sesuatu untuk mengalihkan perhatiannya), dia bergegas ke gudang.
+
+Dia menyiapkan dua sampel: satu dari telur mentah lain dari Si Jengger Merona (yang juga terasa sedikit hangat saat disentuh), dan satu lagi dari air keruh yang diambilnya dari selokan depan, tempat Si Jengger Merona terkadang terlihat mematuk-matuk dengan penuh minat, mungkin mencari kebijaksanaan tersembunyi atau hanya sisa remah biskuit.
+
+Di bawah lensa mikroskop yang agak berdebu, air selokan itu mengungkapkan dunia yang sibuk dan agak menjijikkan, penuh dengan makhluk-makhluk kecil yang berenang, menggeliat, dan umumnya menjalani kehidupan bersel satu mereka. Di antara mereka, ada beberapa amuba yang tampak luar biasa besar dan energik, berputar-putar dengan semangat yang biasanya diasosiasikan dengan balita setelah minum sirup obat batuk rasa anggur.
+
+Kemudian, dia memeriksa sampel dari kuning telur mentah. Awalnya tampak biasa saja, lautan lemak dan protein. Tapi kemudian, dia melihatnya. Sesuatu yang mirip dengan amuba dari selokan, tetapi lebih besar, lebih tembus cahaya, dan... berkilauan? Benda itu berdenyut pelan, selaras dengan irama samar yang masih bisa diingat Barnaby dari omelet tadi pagi. Sebuah teori liar mulai terbentuk di benaknya: Amuba selokan, mungkin bermutasi setelah mengonsumsi sisa roti gandum utuh organik yang dibuangnya minggu lalu (karena rasanya seperti karton), telah menginfeksi Si Jengger Merona melalui air minumnya. Di dalam sistem reproduksi ayam yang kompleks dan misterius, amuba itu telah mengalami transformasi lebih lanjut, menjadi semacam entitas bio-luminescent yang memberikan telur kemampuan untuk... berdenyut. Ini adalah penjelasan yang sangat tidak mungkin, tetapi pada saat itu, rasanya lebih masuk akal daripada teori kompor warp.
+
+## Resolusi yang Kurang Memuaskan dan Lebih Membingungkan
+
+Berbekal penemuannya yang mengejutkan (setidaknya baginya), Barnaby mencoba menjelaskan teorinya kepada Ibu Endang ketika wanita itu kembali keesokan harinya. Ibu Endang mendengarkan dengan sopan, mengangguk pada interval yang tepat, lalu menyerahkan kepada Barnaby satu set formulir keluhan lingkungan rangkap lima, menasihatinya untuk "mengajukan laporan resmi mengenai potensi simbiosis mikroba lintas spesies yang tidak terverifikasi" dan menyarankan agar dia memeriksa tanggal kedaluwarsa roti gandumnya. Analisis laboratorium kelurahan, katanya, "tidak meyakinkan tetapi menunjukkan kadar kolesterol yang sedikit di atas rata-rata" pada sampel omelet.
+
+Anehnya, telur-telur berikutnya dari Si Jengger Merona tampak normal kembali. Tidak ada getaran, tidak ada denyutan, tidak ada kilauan misterius. Mungkin amuba mutan itu memiliki siklus hidup yang sangat pendek? Mungkin panas internal ayam entah bagaimana menetralisirnya? Atau mungkin seluruh kejadian itu hanyalah halusinasi yang disebabkan oleh kombinasi kurang tidur dan kecemasan eksistensial ringan tentang kualitas pakan unggas? Barnaby tidak tahu pasti.
+
+Dia memutuskan, untuk sementara waktu, beralih ke sereal untuk sarapan dan memberi Si Jengger Merona air mineral kemasan impor, hanya untuk berjaga-jaga. Saat dia membersihkan mikroskop mainannya, dia menatap ke luar jendela, ke arah selokan yang tampak tenang. Dia bertanya-tanya makhluk aneh apa lagi yang mungkin mengintai di kedalaman keruhnya, menunggu kesempatan untuk mengubah sarapan paginya menjadi sebuah episode fiksi ilmiah domestik. Di halaman belakang, Si Jengger Merona berkokok keras, suara yang bagi Barnaby terdengar kurang seperti panggilan ayam biasa dan lebih seperti tawa kecil yang penuh rahasia. Atau mungkin dia hanya lapar. Dengan ayam, sulit untuk membedakannya.
+
+---
+**Illustration:** "A slightly panicked man in pajamas recoiling in horror from a frying pan on a stove. Inside the pan is a fluffy omelet that is subtly pulsing with a faint, weird glow. Next to him, a stern-looking neighborhood watch lady in a batik daster is taking notes in a tiny notepad, looking skeptically at the omelet. In the background, a single chicken peeks through the kitchen window with an unnervingly intelligent expression. The style should be cartoonish and absurdly mundane."

@@ -1,0 +1,44 @@
+# Misteri Wadah Penyimpan Suhu Optimal
+
+## Obsesi Logam dan Wadah Minuman
+
+Barnaby "Barn" Tumbler bukanlah orang yang bisa Anda ajak bicara tentang cuaca atau hasil pertandingan sepak bola semalam. Kecuali jika cuaca tersebut melibatkan hujan asam yang berpotensi melunturkan lapisan pernis pada koleksi kenop pintu abad ke-19 miliknya, atau jika tim sepak bola tersebut secara kebetulan memiliki sponsor pabrikan termos antik. Barnaby hidup dalam dunianya sendiri, dunia yang dipenuhi barang-barang yang menurut 99.9% populasi manusia normal (dan beberapa kucing yang sangat cerdas) adalah sampah.
+
+Dua objek mendominasi obsesinya saat ini. Pertama, sebuah termos. Bukan sembarang termos, tentu saja. Ini adalah Termos Agung Merk "Pelikan Terjepit", warisan dari kakek buyutnya, Archibald Tumbler, seorang pria yang lebih dikenal karena koleksi peta daerah yang belum pernah ia kunjungi daripada penemuan geografis aktual. Termos itu penyok di sana-sini, tutupnya sedikit miring seperti topi orang mabuk, dan mengeluarkan bunyi *gluk-gluk* aneh bahkan ketika kosong. Barnaby yakin termos ini menyimpan rahasia besar. Mungkin peta menuju peradaban hilang, atau teknologi alien, atau setidaknya resep sup kacang polong yang benar-benar enak. Di permukaannya terukir simbol-simbol ganjil yang Barnaby tafsirkan sebagai campuran hieroglif Mesir Kuno dan instruksi perakitan rak buku IKEA.
+
+Objek kedua adalah sepasang gagang pintu. Bukan sembarang gagang pintu, tentu saja (Anda mulai menangkap polanya, bukan?). Gagang pintu ini terpasang di pintu masuk utama Gedung Perkantoran Megah Jaya Sentosa Abadi Nomor 7, sebuah bangunan beton mengerikan yang dijadwalkan untuk digusur dan diganti dengan sesuatu yang mungkin lebih mengerikan lagi, seperti lapangan parkir bertingkat dengan tema hutan hujan tropis. Gagang pintu itu berkilauan dengan warna keemasan yang mencolok. Barnaby, setelah melakukan pengamatan intensif selama tiga minggu dari kedai kopi seberang jalan (yang membuatnya dilarang masuk karena hanya memesan air putih dan menatap gedung selama delapan jam), yakin seratus persen bahwa itu adalah emas murni. Dua puluh empat karat. Mungkin dua puluh lima, jika skala karat bisa dinegosiasikan. Fakta bahwa cat emasnya mulai mengelupas di beberapa bagian hanya dianggapnya sebagai "patina otentik yang menambah nilai historis".
+
+## Operasi Kilau yang Meragukan
+
+Mendapatkan gagang pintu itu menjadi misi hidup Barnaby. Mengingat gedung itu akan segera rata dengan tanah, ia merasa ini adalah panggilan takdir. Upaya pertamanya melibatkan penyamaran. Ia mengenakan kumis palsu yang terbuat dari bulu sikat sepatu dan topi fedora yang terlalu kecil, lalu mencoba menyelinap masuk dengan berpura-pura menjadi "Inspektur Kebersihan Gagang Pintu Internasional". Rencananya gagal total ketika petugas keamanan, seorang pria bernama Pak Slamet yang memiliki hobi mengoleksi label teh celup bekas, menanyakan kartu identitas resmi "Asosiasi Inspektur Kebersihan Gagang Pintu Sedunia" (AIKGPSD). Barnaby, yang tidak mempersiapkan kemungkinan birokrasi seremeh itu, hanya bisa tergagap sebelum melarikan diri sambil meninggalkan kumis palsunya tersangkut di tanaman hias lobi.
+
+Upaya kedua lebih teknis. Barnaby membaca manual "Pembobolan Amatir untuk Pemula yang Putus Asa" (yang ia temukan di bagian fiksi ilmiah perpustakaan daerah) dan memutuskan untuk menggunakan alat pemotong hidrolik mini. Masalahnya, alat itu terlalu berisik dan membutuhkan sumber listrik eksternal. Solusinya? Sebuah generator portabel yang ditenagai oleh hamster yang berlari di roda. Hamster bernama Giggles itu, sayangnya, lebih tertarik tidur siang daripada menggerakkan revolusi industri mini Barnaby. Rencana itu ditinggalkan setelah Giggles mogok kerja dan menuntut kenaikan gaji berupa biji bunga matahari ekstra.
+
+Di tengah keputusasaannya, mata Barnaby tertuju pada Termos Agung Merk "Pelikan Terjepit" yang duduk dengan angkuh di meja kerjanya. Simbol-simbol aneh itu... mungkin bukan peta, mungkin bukan teknologi alien. Mungkin... mungkin itu adalah *formula*? Semacam larutan kimia super yang bisa membantunya? Kakek buyut Archibald, selain menjadi penjelajah imajiner, juga seorang ahli kimia amatir yang terkenal karena menciptakan ramuan pembersih lantai yang secara tidak sengaja membuat lantai menjadi lebih lengket.
+
+## Reaksi Kimia yang Tak Disengaja dan Ide Gila
+
+Dengan semangat baru, Barnaby mencoba menguraikan simbol-simbol di termos. Setelah berjam-jam membandingkannya dengan kamus Bahasa Proto-Sumeria dan katalog suku cadang mesin cuci, ia menyerah dan memutuskan untuk menebak-nebak bahan-bahannya. Hasilnya adalah campuran mengerikan dari cuka, saus ikan, bubuk cabai kadaluwarsa, tiga jenis sabun cuci piring berbeda aroma (lemon, pinus, dan "lautan misterius"), serta sejumput bubuk glitter ungu yang ia temukan di laci meja. Ia memasukkan semuanya ke dalam termos, mengocoknya dengan kuat (menghasilkan bunyi *gluk-gluk-PLOP-desis* yang mengkhawatirkan), dan meletakkannya kembali di meja.
+
+Dalam prosesnya, sedikit cairan berwarna coklat kehijauan berbau seperti kaus kaki basah yang difermentasi tumpah ke sebuah sendok suvenir berlapis logam murahan yang tergeletak di dekatnya. Sendok itu bergambar Menara Eiffel yang miring dan bertuliskan "Souvnir dari Pranchis". Barnaby tidak terlalu memikirkannya, sampai beberapa jam kemudian ia menyadari sesuatu yang aneh. Lapisan logam keperakan pada sendok itu... hilang. Yang tersisa hanyalah logam kusam berwarna abu-abu jelek di bawahnya.
+
+Sebuah bola lampu imajiner (mungkin 15 watt, hemat energi) menyala di atas kepala Barnaby. Larutan itu! Larutan menjijikkan dari termos itu melarutkan lapisan logam murahan! Jika ia bisa melarutkan lapisan perak murahan, mungkinkah ia juga bisa melarutkan... lapisan emas murahan? Emas *sepuhan*?
+
+Tiba-tiba, keyakinan Barnaby pada emas 24 karat gagang pintu itu sedikit goyah. Tapi hanya sedikit. Mungkin larutan ini hanya bekerja pada emas palsu! Itu pasti penjelasannya. Ini adalah ujian terakhir dari alam semesta untuk membuktikan keaslian gagang pintu incarannya.
+
+## Klimaks Cair dan Realita Kusam
+
+Malam berikutnya, berbekal Termos Agung yang kini berisi ramuan paling ofensif bagi indra penciuman, Barnaby kembali ke Gedung Perkantoran Megah Jaya Sentosa Abadi Nomor 7. Pak Slamet sedang tertidur pulas di posnya, dikelilingi tumpukan label teh celup yang disusun rapi berdasarkan negara asal. Dengan hati-hati, Barnaby menyelinap ke pintu utama.
+
+Ia menuangkan sedikit cairan termos ke kain lap. Udara segera dipenuhi aroma yang bisa membuat bunga layu seketika. Dengan menahan napas, Barnaby menggosokkan kain itu ke salah satu gagang pintu emas. Ajaib! Lapisan emas itu mulai menggelembung, mengerut, lalu larut seperti gula dalam kopi panas, meninggalkan permukaan logam kusam berwarna timah di bawahnya. Emas sepuhan. Murahan. Mungkin bahkan bukan sepuhan emas, tapi cat semprot warna emas dari toko perangkat keras.
+
+Barnaby terpaku. Bertahun-tahun obsesi, minggu-minggu pengintaian, kumis palsu yang memalukan, hamster yang tidak kooperatif... semuanya untuk sepotong timah jelek. Termos warisan kakek buyutnya, yang ia yakini menyimpan rahasia alam semesta, ternyata hanya wadah resep untuk cairan pelarut cat murahan paling bau sedunia. Ukiran aneh itu? Kemungkinan besar adalah daftar belanjaan kakek buyutnya dalam sandi pribadi yang sangat buruk.
+
+Saat itulah Pak Slamet terbangun karena bau menyengat yang bahkan bisa menembus mimpinya tentang menemukan label teh edisi terbatas Ratu Elizabeth II. Melihat Barnaby berdiri terpaku di depan pintu dengan kain lap berbau aneh dan gagang pintu yang kini belang-belang, Pak Slamet hanya bisa menghela napas.
+
+"Sudah kuduga ini akan terjadi suatu hari nanti," gumam Pak Slamet sambil meraih telepon. "Ya, halo, polisi? Ada orang aneh lagi mencoba mencuri gagang pintu kami. Tidak, kali ini dia tidak pakai kumis palsu... tapi dia membawa termos yang baunya seperti kaus kaki iblis."
+
+Barnaby tidak melawan ketika polisi datang. Dia terlalu sibuk merenungkan ironi kosmik dari semua itu. Mungkin, pikirnya, nilai sebenarnya bukanlah pada emas atau termos, tapi pada perjalanan absurd itu sendiri. Atau mungkin dia hanya perlu mencari hobi baru. Mengoleksi awan, misalnya. Setidaknya awan tidak perlu dipoles atau dilindungi dari hujan asam.
+
+---
+**Illustration:** "A man in a slightly-too-small fedora looking utterly defeated, staring at a dull, tin-colored door handle on a grand but dilapidated office building entrance. Next to him sits a dented, old-fashioned thermos emitting faint green fumes. A security guard in the background is on the phone, looking bored, surrounded by teabag tags. The overall mood is comically underwhelming and absurd."

@@ -1,0 +1,68 @@
+# Palu Batu Mengguncang Senayan
+
+Di Negeri Kertarajasa, sebuah negara kepulauan yang peta geografisnya sering dikira tumpahan kecap di atas taplak meja, politik nasional biasanya berjalan seperti ritual minum teh sore yang membosankan: sopan, penuh basa-basi, dan sesekali ada remah biskuit yang jatuh ke pangkuan tanpa sengaja menimbulkan kehebohan sesaat. Namun, semua berubah ketika Budi Perkasa, seorang politisi dari partai yang nyaris terlupakan, Partai Batu Bersatu, membawa sebuah kapak batu ke sidang paripurna. Bukan sebagai alat, tentu saja, tapi sebagai… argumen.
+
+## ## Kemunculan Artefak Politik yang Meresahkan
+
+Semua bermula beberapa bulan sebelumnya. Budi Perkasa, yang karisma politiknya selama ini setara dengan daya tarik sebongkah batu kerikil di taman, melakukan kunjungan kerja ke daerah pemilihannya di Dataran Tinggi Berasap. Daerah ini terkenal bukan karena asapnya, melainkan karena penduduknya gemar sekali minum kopi pahit sambil mengeluh tentang cuaca, terlepas dari cerah atau mendungnya hari. Saat sedang beramah tamah (yang lebih mirip sesi saling tatap canggung) dengan tetua adat setempat, kakinya tersandung sesuatu yang keras. Bukan batu biasa, melainkan sebuah kapak batu yang bentuknya aneh, pipih di satu sisi dan menggembung di sisi lain, seolah pembuatnya ragu antara ingin membuat alat potong atau alat pukul untuk melunakkan daging dinosaurus imajiner.
+
+Tetua adat, Mbah Jenggot Putih (nama aslinya Sugondo, tapi Jenggot Putih terdengar lebih otentik untuk media), menjelaskan dengan nada datar bahwa itu adalah *Kapak Primordial Kebijaksanaan*. Konon, siapa pun yang memegangnya akan mampu melihat akar permasalahan bangsa dan menyelesaikannya dengan ketajaman setajam… yah, batu yang diasah dengan batu lain selama berbulan-bulan. Budi Perkasa, yang selama ini solusi politiknya berkisar antara "mari kita bentuk tim kajian" atau "perlu ada sinergi berkelanjutan", merasa ini adalah kesempatan emas. Ia membawa kapak itu kembali ke ibu kota, mengkilapkannya dengan semir sepatu (karena tidak ada manual perawatan kapak batu purba), dan mempersiapkan pidato yang akan mengubah lanskap politik Kertarajasa selamanya.
+
+Di sidang paripurna yang membahas anggaran subsidi pupuk kompos cacing tanah, ketika perdebatan mencapai tingkat kemonotonan yang bisa membuat lumut tumbuh di kursi dewan, Budi Perkasa bangkit. Dengan suara lantang yang mengejutkan pita suaranya sendiri, ia mengangkat Kapak Primordial Kebijaksanaan.
+
+"Saudara-saudara!" serunya, membuat beberapa anggota dewan yang tertidur sontak terbangun dan memeriksa apakah ada gempa tektonik. "Kita terlalu sibuk dengan ranting dan daun, sementara akar masalahnya terabaikan! Kebijakan kita harus setajam kapak ini! Memotong kerumitan birokrasi, membelah ketidakadilan!"
+
+Hening. Lalu tawa tertahan. Beberapa orang berbisik, "Budi sudah tidak waras?" atau "Itu properti museum mana yang dia pinjam?" Tapi Budi Perkasa tidak gentar. Ia melanjutkan pidatonya, setiap poin argumennya diakhiri dengan gestur mengayunkan kapak (untungnya tidak terlalu keras). Anehnya, retorika yang dibumbui metafora alat zaman batu ini mulai menarik perhatian.
+
+## ## Demam Batu Melanda Panggung Politik
+
+Apa yang terjadi selanjutnya melampaui ekspektasi paling liar sekalipun. Pidato Budi Perkasa, yang awalnya dianggap lelucon, menjadi viral. Tagar #PolitikKapakBatu trending di semua platform media sosial. Orang-orang mulai memperdebatkan makna filosofis di balik kapak batu. Apakah itu simbol kembali ke dasar? Kritik terhadap modernitas yang rapuh? Atau sekadar cara Budi Perkasa menutupi fakta bahwa ia tidak punya ide kebijakan yang konkret?
+
+Partai-partai lain, yang awalnya mencibir, mulai panik melihat elektabilitas Partai Batu Bersatu meroket. Mereka tidak bisa membiarkan Budi Perkasa memonopoli simbolisme purba ini. Retno Wulandari, ketua Koalisi Serpihan Tajam yang selama ini dikenal dengan gaya politiknya yang elegan dan berbasis data *spreadsheet* Excel, tiba-tiba muncul di konferensi pers membawa replika kapak batu yang terbuat dari kristal Swarovski. "Kapak kami melambangkan ketajaman yang berkelas," ujarnya, yang disambut tatapan bingung dari para wartawan.
+
+Politisi lain tak mau kalah. Ada yang membawa beliung neolitikum, ada yang mengklaim menemukan mata panah obsidian di halaman belakang rumahnya dan mengaitkannya dengan "fokus pada target pembangunan". Rapat-rapat komisi berubah menjadi pameran arkeologi dadakan. Perdebatan sengit terjadi bukan soal substansi undang-undang, tapi soal apakah kapak genggam paleolitikum lebih filosofis daripada kapak persegi neolitikum.
+
+Profesor Arkeo Gali dari Universitas Gajah Duduk mendadak menjadi selebriti. Setiap malam ia tampil di acara bincang-bincang televisi, memberikan interpretasi mendalam tentang artefak-artefak yang dibawa para politisi. "Lihatlah tekstur Kapak Primordial Kebijaksanaan milik Pak Budi," jelasnya pada suatu malam, menunjuk layar lebar yang menampilkan foto kapak itu. "Permukaannya yang kasar namun kokoh mencerminkan ketahanan rakyat kecil, sementara ujungnya yang, yah, lumayan tajam, melambangkan aspirasi untuk perubahan fundamental. Ini jelas berbeda dengan kapak kristal Ibu Retno yang indah tapi rapuh, mungkin menyimbolkan elitisme yang tercerabut dari..." Profesor Gali berhenti sejenak, mencari kata yang tepat, "...dari lumpur sejarah."
+
+Pasar loak dan toko barang antik kebanjiran pesanan kapak batu atau benda-benda yang menyerupainya. Pengrajin batu di seluruh negeri mendadak kaya raya, memproduksi massal "kapak kebijaksanaan" berbagai ukuran, dari gantungan kunci hingga replika seukuran aslinya yang beratnya bisa membuat orang sakit pinggang jika dibawa-bawa. Bahkan muncul tren mode baru: bros berbentuk kapak batu, dasi bermotif artefak, dan sepatu pantofel dengan sol berpola pahatan batu.
+
+## ## Kapak Sebagai Alat Diplomasi dan Perselisihan
+
+Kegilaan kapak batu ini tak hanya berhenti di dalam negeri. Dalam sebuah pertemuan tingkat tinggi dengan delegasi dari negara tetangga, Republik Pisang Emas (terkenal karena ekspor pisang dan skandal politik yang sama-sama matang), Menteri Luar Negeri Kertarajasa, alih-alih bertukar cinderamata berupa batik atau keris, memberikan sebuah replika kapak batu yang dipoles halus. "Ini simbol fondasi kuat hubungan bilateral kita," ujarnya dengan bangga. Delegasi Republik Pisang Emas menerimanya dengan senyum kaku, mungkin bertanya-tanya apakah ini ancaman terselubung atau sekadar bukti bahwa negara tetangga mereka sudah kehilangan akal sehat kolektif.
+
+Di internal pemerintahan, Kapak Primordial Kebijaksanaan milik Budi Perkasa menjadi semacam artefak keramat. Setiap kali ada rapat kabinet yang buntu, semua mata akan tertuju pada Budi, seolah menunggu ia mengangkat kapaknya dan memberikan semacam wangsit prasejarah. Budi sendiri sebenarnya mulai merasa terbebani. Kapak itu berat, dan ia terus-menerus khawatir akan menjatuhkannya atau secara tidak sengaja menggunakannya untuk tujuan yang tidak politis, seperti memotong buah mangga di kantornya.
+
+Persaingan politik pun semakin memanas, berpusat pada siapa yang memiliki interpretasi kapak batu paling "otentik". Koalisi Serpihan Tajam menuduh Partai Batu Bersatu menggunakan kapak batu "impor" (berdasarkan analisis spektral komposisi batu yang mereka lakukan secara diam-diam), sementara Partai Batu Bersatu membalas dengan mengatakan bahwa kapak kristal Swarovski milik Retno Wulandari adalah "simbol dekadensi borjuis yang tidak mewakili semangat juang rakyat jelata yang tangguh seperti batu kali". Perdebatan ini disiarkan langsung di televisi nasional, lengkap dengan grafis perbandingan kekerasan batu berdasarkan skala Mohs.
+
+Sebuah insiden kecil terjadi ketika seorang anggota parlemen dari partai oposisi mencoba membawa palu geologi ke dalam ruang sidang, mengklaim bahwa itu adalah "alat analisis kritis untuk membedah kebijakan yang rapuh". Ia dihentikan oleh petugas keamanan parlemen yang kini memiliki peraturan baru: "Hanya artefak batu prasejarah otentik atau replika berkualitas tinggi yang diizinkan masuk." Palu geologi dianggap terlalu modern dan "kurang memiliki kedalaman filosofis".
+
+## ## Sidang Buntu dan Intervensi Tak Terduga
+
+Puncak dari absurditas ini terjadi saat pembahasan Rancangan Undang-Undang tentang Standarisasi Ukuran Lubang Donat Nasional. RUU ini, yang dianggap sepele oleh sebagian orang namun krusial bagi industri donat Kertarajasa, menemui jalan buntu. Koalisi Serpihan Tajam menginginkan standar lubang donat yang lebih besar untuk "simbol keterbukaan dan transparansi", sementara Partai Batu Bersatu bersikeras pada lubang yang lebih kecil, mengutip Kapak Primordial Kebijaksanaan sebagai argumen bahwa "inti yang solid lebih penting daripada kekosongan di tengah". Perdebatan berlangsung selama berhari-hari. Lobi-lobi politik gagal. Bahkan upaya mediasi oleh Profesor Arkeo Gali, yang mencoba mencari korelasi antara ukuran lubang donat dengan pola migrasi manusia purba, tidak membuahkan hasil.
+
+Suasana di ruang sidang paripurna tegang. Para anggota dewan saling melotot. Di meja pimpinan sidang, bertumpuk dokumen-dokumen tebal berisi kajian, risalah rapat, dan lampiran foto berbagai jenis donat. Di tengah ruangan, Budi Perkasa berdiri, memegang Kapak Primordial Kebijaksanaan dengan kedua tangan. Ia tampak lelah dan sedikit bingung, seolah tidak yakin bagaimana sebuah kapak batu bisa relevan dengan ukuran lubang donat.
+
+Retno Wulandari bangkit, menunjuk ke arah Budi. "Lihat! Bahkan kapak purba Anda tidak bisa memecahkan kebuntuan ini! Ini membuktikan bahwa pendekatan Anda sudah usang!"
+
+Budi Perkasa, merasa tertantang, mengangkat kapaknya lebih tinggi. "Justru kapak ini mengajarkan kita untuk fokus pada esensi!" balasnya. Entah karena emosi, kelelahan, atau semir sepatu yang membuat gagangnya licin, kapak itu terlepas dari genggamannya.
+
+Kapak Primordial Kebijaksanaan melayang di udara dalam gerakan lambat yang dramatis (setidaknya begitulah yang akan diceritakan oleh para saksi mata nantinya). Semua mata terpaku. Kapak itu berputar sekali, dua kali, lalu meluncur dengan kecepatan yang mengkhawatirkan ke arah meja pimpinan sidang.
+
+Alih-alih mengenai ketua sidang atau mikrofon, kapak itu menghantam tumpukan tebal dokumen RUU Lubang Donat dengan presisi yang aneh. *KRAK!* Tumpukan dokumen itu terbelah dua dengan rapi, tepat di tengah. Hening seketika.
+
+Ketua sidang, yang baru saja berhasil menghentikan jantungnya yang melompat ke tenggorokan, mengintip ke celah dokumen yang terbelah. Matanya melebar. Di halaman yang terbuka secara acak itu, terdapat sebuah pasal kecil yang terlupakan, Pasal 37 Ayat C, yang ditulis dengan font kecil dan diselipkan di antara lampiran teknis. Pasal itu berbunyi: "Dalam hal terjadi kebuntuan pendapat mengenai standarisasi produk pangan berbentuk cincin, maka ukuran standar yang berlaku adalah rata-rata geometris dari proposal yang diajukan, dibulatkan ke milimeter terdekat."
+
+Sebuah solusi matematis yang elegan, tersembunyi di balik berton-ton kertas birokrasi, kini terungkap oleh sebuah kapak batu yang terbang tanpa sengaja.
+
+## ## Hikmah (atau Kebingungan) Paska Insiden
+
+Insiden "Kapak Terbang Pembelah Kebuntuan" menjadi legenda instan. Para politisi dari kedua kubu, terlalu kaget dan mungkin sedikit malu karena solusi sebenarnya begitu sederhana dan teknis, sepakat untuk menginterpretasikan kejadian itu sebagai tanda dari "Kebijaksanaan Primordial". Mereka dengan suara bulat menyetujui RUU tersebut berdasarkan Pasal 37 Ayat C.
+
+Budi Perkasa dielu-elukan sebagai pahlawan, Sang Pembawa Kapak Kebijaksanaan. Partai Batu Bersatu memenangkan pemilu berikutnya dengan suara mayoritas. Budi, meskipun masih tidak sepenuhnya mengerti apa yang terjadi, menerima pujian itu dengan rendah hati, sesekali mengelus kapaknya yang kini disimpan dalam kotak kaca antipeluru di kantornya.
+
+Kegilaan kapak batu perlahan mereda. Orang-orang mulai bosan membawa-bawa replika batu yang berat. Tren mode kembali ke hal-hal yang lebih praktis. Profesor Arkeo Gali kembali ke dunianya yang tenang di universitas, sesekali diundang ke acara reuni sekolah untuk menjelaskan makna filosofis dari batu bata kantin.
+
+Namun, warisan era kapak batu tetap ada. Di gedung parlemen, sebuah relief besar menggambarkan momen ketika Kapak Primordial Kebijaksanaan membelah tumpukan dokumen RUU Lubang Donat. Setiap kali ada perdebatan sengit, para politisi akan saling melirik ke arah relief itu, seolah mengingatkan diri mereka bahwa kadang-kadang, solusi paling tak terduga bisa datang dari arah yang paling absurd. Dan Budi Perkasa? Ia kini menjabat sebagai Menteri Urusan Prasejarah dan Masa Depan, sebuah kementerian baru yang tugas utamanya adalah memastikan kapak keramat itu tetap mengkilap dan sesekali memberikannya persembahan berupa donat dengan lubang berukuran standar nasional. Negeri Kertarajasa, dengan caranya yang aneh, terus bergerak maju, selangkah demi selangkah, kadang-kadang tersandung batu, kadang-kadang tercerahkan olehnya.
+
+---
+**Illustration:** "A chaotic parliamentary session in a slightly dilapidated but ornate hall. In the center, a middle-aged politician (Budi Perkasa) looks shocked as a primitive stone axe flies through the air, mid-arc. The axe is heading towards a tall stack of official documents on the Speaker's desk, which is already starting to split neatly in half. Other politicians in suits watch with stunned or confused expressions, some holding comical stone-age tool replicas (like a crystal axe or a geologist's hammer labeled 'Too Modern'). The overall mood is one of high drama mixed with utter absurdity."

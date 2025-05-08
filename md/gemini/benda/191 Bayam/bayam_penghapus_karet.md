@@ -1,0 +1,48 @@
+# Memo Hijau Penghapus Absolut
+
+## Sebuah Kesalahan Ketik yang Merambat
+
+Departemen Pengarsipan Hal-Hal Sepele dan Terlupakan (DPHTST) bukanlah tempat di mana karier meroket. Lebih mirip landasan di mana karier melakukan pendaratan darurat yang lambat dan menyakitkan, sebelum akhirnya menyerah pada kebosanan dan gravitasi birokrasi. Budi Santoso, staf golongan IIIA yang aspirasi tertingginya adalah pensiun tanpa pernah secara tidak sengaja membakar gedung arsip, memahami ini lebih baik dari siapa pun. Harinya biasanya diisi dengan memindahkan tumpukan kertas dari sisi kiri meja ke sisi kanan, lalu kembali lagi, dengan jeda strategis untuk minum kopi dan merenungi pilihan hidup.
+
+Semua berubah pada suatu Selasa yang sama sekali tidak istimewa, kecuali kenyataan bahwa itu adalah hari di mana Memo Interdepartemen 7-Gamma-Xi-Titik-Dua diterbitkan. Memo itu sendiri, seperti kebanyakan produk DPHTST, adalah mahakarya ambiguitas dan redundansi. Namun, di suatu tempat antara konsep dan pengetikan, sebuah jari yang lelah atau pikiran yang melayang telah melakukan dosa ketik fundamental. Permintaan anggaran *biaya* operasional tambahan secara ajaib bermetamorfosis menjadi permintaan anggaran *bayam* operasional tambahan. Kesalahan ini, yang seharusnya ditangkap oleh tiga lapis pemeriksaan silang yang ironisnya juga sedang cuti bersama, lolos begitu saja.
+
+Tak lama kemudian, truk pertama datang. Lalu yang kedua. Dan ketiga. Dalam seminggu, DPHTST tenggelam dalam lautan hijau daun. Lorong-lorong sempit dipenuhi karung-karung bayam. Ruang rapat kini berfungsi ganda sebagai gudang pendingin improvisasi (yang gagal total karena AC ruangan sudah menyerah pada eksistensi sejak tahun fiskal lalu). Udara di departemen itu kini memiliki aroma khas campuran kertas tua, debu, keputusasaan, dan kompos prematur. Budi mulai curiga bahwa vitamin K dosis tinggi yang merembes ke udara bertanggung jawab atas kedutan aneh di mata kirinya.
+
+## Logika Karet dan Sayuran
+
+Seolah-olah invasi bayam belum cukup, bagian kedua dari kesalahan ketik memo itu juga mulai menunjukkan akibatnya. Bersamaan dengan sayuran hijau itu, datanglah pasokan seumur hidup dari apa yang disebut "Penghapus Karet Tipe Z Pelenyap Total". Ini bukan penghapus karet merah muda lembut yang biasa menemani masa sekolah. Benda ini berwarna abu-abu mengancam, dengan kepadatan yang mengingatkan Budi pada batu apung dan bau samar seperti ozon dan penyesalan.
+
+Penghapus ini bekerja. Oh, sungguh bekerja. Terlalu baik, mungkin. Goresan pensil 2B lenyap seketika. Tapi tidak hanya itu. Budi bersumpah, setelah menghapus catatan rapat yang sangat membosankan, kertas di area itu terasa lebih tipis, hampir transparan. Dan yang lebih aneh, ia tidak bisa lagi mengingat satu detail pun dari rapat tersebut, padahal biasanya ia bisa mengingat tingkat kebosanan setiap rapat dengan akurasi mengerikan. Rekan kerjanya, Wati, mencoba menghapus nama mantan pacarnya dari buku telepon kantor (sebuah relik pra-digital yang entah kenapa masih dipertahankan) dan mengklaim bahwa setelah itu, ia merasa sedikit lebih ringan, seolah beban emosionalnya ikut terhapus. Tentu saja, semua orang menganggap Wati hanya kurang tidur atau terlalu banyak menghirup aroma bayam yang mulai membusuk.
+
+Ibu Puspita Wening, Kepala Departemen yang gaya rambut sanggulnya menentang hukum fisika dan selera umum, mencoba mengatasi situasi dengan optimisme paksa yang nyaris psikotik. "Ah, bayam!" serunya dalam rapat darurat (diadakan di lorong karena ruang rapat penuh sayur). "Ini adalah bagian dari Inisiatif Kesejahteraan Holistik Terpadu yang baru! Untuk meningkatkan asupan zat besi staf! Saya pasti lupa mengirim memo pengumumannya." Mengenai penghapus, beliau menambahkan dengan mata berbinar aneh, "Dan ini... ini adalah alat revolusioner untuk Meningkatkan Efisiensi Penghapusan Kesalahan Masa Lalu! Sangat sinergis!" Tak seorang pun berani bertanya sinergis dengan apa. Mungkin dengan tumpukan bayam yang mulai menarik lalat buah.
+
+## Aroma Birokrasi dan Klorofil
+
+Kehidupan di DPHTST kini berputar di sekitar dua kutub aneh: bayam dan penghapus. Staf mulai berkreasi. Ada yang mencoba membuat smoothie bayam dengan blender kantor yang suaranya mirip traktor sekarat. Ada yang menggunakan daun bayam sebagai pembatas buku atau hiasan meja yang layu secara depresif. Penghapus Tipe Z digunakan dengan campuran ketakutan dan kekaguman. Seseorang mencoba menghapus denda keterlambatan pengembalian buku perpustakaan kantor; dendanya hilang, tapi begitu juga ingatannya tentang pernah meminjam buku itu.
+
+Budi, dalam kapasitasnya sebagai Staf Paling Tidak Mungkin Melakukan Kesalahan Fatal (setidaknya minggu itu), ditugaskan untuk "mengoreksi" Memo 7-Gamma-Xi-Titik-Dua yang asli menggunakan Penghapus Tipe Z. Tugas ini membuatnya berkeringat dingin. Memo itu kini disimpan dalam wadah kedap udara, dijaga seperti artefak suci. Setiap kali Budi mendekat dengan penghapus di tangan, ia merasa kertas itu bergetar sedikit. Dan ia bersumpah lagi, ketika penghapus itu berada dekat tumpukan bayam segar (yang masih terus berdatangan entah dari mana), penghapus itu mengeluarkan cahaya hijau redup dan teks di sekitarnya tampak memudar sesaat, seolah malu-malu.
+
+Sementara itu, Departemen Klasifikasi Awan Kumulonimbus di lantai atas mulai mengirim memo protes (ditulis dengan pensil, mungkin karena takut penghapus mereka ikut-ikutan aneh) tentang "aroma agrikultural tak sedap" yang merayap naik melalui ventilasi. Mereka juga mengeluhkan kelangkaan penghapus karet standar secara misterius di seluruh gedung.
+
+## Hari Penghakiman Beraroma Pupuk Kompos
+
+Lalu tibalah hari audit. Hari yang ditakuti semua departemen, tapi bagi DPHTST tahun ini, rasanya seperti menunggu giliran di depan regu tembak yang bersenjatakan bayam layu. Auditornya adalah Pak Hardiman Kaku, seorang pria yang legenda mengatakan hanya berkedip setahun sekali, dan itu pun jika laporan keuangan benar-benar seimbang. Kehadirannya membuat suhu ruangan turun beberapa derajat dan tingkat kelembaban (yang sudah tinggi karena bayam) terasa semakin menyesakkan.
+
+Ibu Puspita, dengan senyum terpampang kaku dan sanggul yang tampak lebih menantang gravitasi dari biasanya, mencoba menjelaskan gunung bayam sebagai "instalasi seni bio-organik interaktif untuk merangsang kreativitas pegawai". Pak Hardiman hanya menatap tumpukan sayur dengan ekspresi yang bisa diartikan sebagai "tidak terkesan" atau "mempertimbangkan komposisi nutrisinya".
+
+Puncak acara adalah ketika Budi diminta mempresentasikan Memo 7-Gamma-Xi-Titik-Dua yang telah "dikoreksi". Tangannya gemetar saat mengeluarkan lembaran kertas yang kini rapuh dan penuh lubang transparan itu dari wadahnya. Sialnya, meja presentasi terletak persis di sebelah "hiasan tengah" berupa rangkaian bayam paling segar yang berhasil diselamatkan. Saat Budi mengangkat memo itu, dengan Penghapus Tipe Z di saku kemejanya berdenyut samar (atau mungkin itu hanya detak jantungnya), terjadi reaksi aneh.
+
+Memo itu tidak jatuh. Memo itu tidak robek. Memo itu, di depan mata Pak Hardiman yang (mungkin?) sedikit melebar, larut menjadi ketiadaan. Yang tersisa hanyalah kilauan hijau halus di udara selama sepersekian detik dan bau samar ozon bercampur aroma khas sayuran yang sudah terlalu lama keluar dari tanah. Keheningan yang menyusul begitu pekat, Budi bisa mendengar sel-sel otaknya menjerit panik. Pak Hardiman Kaku mengangkat sebelah alisnya – sebuah peristiwa seismik dalam skala ekspresi wajahnya.
+
+## Akibat dari Ketiadaan Kertas
+
+Saat Budi siap-siap pingsan atau melarikan diri ke negara tanpa perjanjian ekstradisi, Ibu Puspita melangkah maju dengan ketenangan seorang martir yang tahu ia akan dikanonisasi. "Nah!" serunya, memecah keheningan. "Itulah demonstrasi langsung dari Teknologi Dematerialisasi Arsip Usang Berbasis Bio-Kinetik kami yang baru! Sangat efisien, bukan? Mengurangi limbah kertas secara signifikan!"
+
+Pak Hardiman menatap ruang kosong tempat memo tadi berada, lalu ke Ibu Puspita, lalu ke tumpukan bayam. Tidak ada peraturan dalam buku pedoman audit tentang arsip yang menguap secara spontan. Setelah hening yang terasa seperti satu era geologis, ia hanya membuat catatan kecil di agendanya – sesuatu yang mungkin berbunyi "Perlu direvisi: Bab 7, Sub-bagian K, tentang integritas material dokumen" – lalu melanjutkan audit seolah tidak terjadi apa-apa.
+
+Gunung bayam itu akhirnya "dialihkan fungsikan", yang dalam bahasa birokrasi berarti didonasikan secara anonim ke kandang reptil di kebun binatang terdekat pada suatu malam gelap. Penghapus Tipe Z Pelenyap Total ditarik diam-diam, digantikan oleh penghapus merah muda standar yang membosankan, meskipun rumor tentang kekuatan latennya terus beredar di antara staf DPHTST saat jam makan siang.
+
+Budi Santoso menerima surat penghargaan untuk "Keberanian Luar Biasa dalam Menghadapi Disrupsi Paradigma Kearsipan". Ia masih tidak suka bayam, tapi kini ia memandang setiap penghapus karet dengan campuran hormat dan kecurigaan yang mendalam. Kehidupan di Departemen Pengarsipan Hal-Hal Sepele dan Terlupakan kembali normal – sebuah simfoni kesia-siaan yang tenang, kini dengan sedikit nada getir aroma klorofil dan ozon yang samar.
+
+---
+**Illustration:** "A bewildered office clerk in a drab cubicle surrounded by towering, wilting piles of spinach, nervously holding a sinister-looking grey eraser that glows faintly green, while a document in his other hand dissolves into shimmering green particles. In the background, his boss, a woman with an impossibly large bun hairdo, beams proudly at a stoic, unblinking auditor taking notes. The scene is absurdly bureaucratic yet slightly magical."

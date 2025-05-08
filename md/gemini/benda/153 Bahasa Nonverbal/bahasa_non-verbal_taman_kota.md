@@ -1,0 +1,46 @@
+# Taman Berbisik Tanpa Suara
+
+## Epidemi Kesalahpahaman di Ruang Terbuka Hijau
+
+Barnaby Sulingga menganggap dirinya sebagai pengamat ulung perilaku manusia, sebuah klaim yang agak berani mengingat sebagian besar waktunya dihabiskan untuk berdebat dengan mesin fotokopi mengenai definisi "rangkap tiga" dan memilah formulir klaim asuransi kesehatan yang ditulis dengan tulisan tangan mirip resep dokter yang sedang terburu-buru mengejar diskon akhir pekan. Namun, sore itu, di bangku Taman Kota Sejahtera Sentosa (nama yang ironis mengingat tingkat stres rata-rata pengunjungnya), Barnaby merasa intuisinya – yang biasanya setajam sendok mentega – sedang bekerja lembur.
+
+Objek pengamatannya adalah dua individu yang tampaknya terlibat dalam sebuah pertukaran informasi yang sangat penting, namun dilakukan sepenuhnya tanpa satu patah kata pun terucap. Di satu sisi, ada Pak Tejo, seorang pria sepuh dengan postur yang mengingatkan pada tanda tanya kelelahan, yang gerakannya lebih menyerupai interpretasi modern tarian kecak yang salah ketimbang komunikasi manusia normal. Di sisi lain, Ibu Ratmi, penjual jamu gendong legendaris yang konon resepnya diwariskan melalui mimpi basah leluhur, berdiri tegak laksana tiang listrik yang baru saja lulus meditasi, komunikasinya terbatas pada kedipan mata dan gestur tangan yang presisi nan membingungkan.
+
+Barnaby, berbekal pengetahuan dari artikel berjudul "Baca Pikiran Orang Lain dalam 5 Menit!" yang baru dibacanya sambil menunggu antrean toilet kantor, mulai menyusun teori. Gerakan Pak Tejo yang tiba-tiba menggaruk belakang telinga kiri sambil sedikit melompat – jelas bukan gatal biasa, pikir Barnaby. Itu adalah sinyal klasik dalam dunia spionase bawah tanah (atau setidaknya, dunia spionase yang dibayangkan Barnaby) untuk "Target Bergerak ke Sektor Gamma". Kemudian, Pak Tejo menunjuk ke arah awan berbentuk aneh yang lebih mirip brokoli raksasa daripada apa pun. "Kode lokasi pertemuan!" gumam Barnaby, mencatatnya di balik struk pembelian obat nyamuk.
+
+Ibu Ratmi merespons dengan kedipan mata kanan dua kali, diikuti kedipan mata kiri sekali, sangat cepat. "Konfirmasi diterima, sandi balasan 'Anggrek Layu di Musim Kawin'," tafsir Barnaby dengan keyakinan penuh. Interaksi non-verbal ini, menurut analisis tajam Barnaby, jelas bukan sekadar obrolan sore tentang cuaca atau harga cabai. Ini adalah sesuatu yang besar. Mungkin penyelundupan resep jamu terlarang? Atau koordinasi sindikat pencuri tutup pentil sepeda? Kemungkinannya tak terbatas dan semakin absurd.
+
+## Konspirasi yang Melibatkan Flora Fauna dan Alat Tulis
+
+Ketegangan (yang hanya dirasakan oleh Barnaby) meningkat ketika Pak Tejo membungkuk, berpura-pura mengikat tali sepatu (padahal beliau memakai sandal jepit), dan tampak menyelipkan sesuatu—yang tak terlihat oleh Barnaby, mungkin karena terhalang tanaman pucuk merah atau memang ketiadaan objek fisik—ke bawah pot bunga terdekat. Ibu Ratmi mengangguk pelan, hampir tak kentara, lalu menggerakkan jari telunjuk dan tengahnya membentuk huruf 'V' terbalik di depan dadanya.
+
+"Astaga! Dead drop!" seru Barnaby dalam hati, hampir menjatuhkan kacang rebusnya. "Dan sinyal 'V' terbalik itu... kode untuk 'Operasi Walang Sangit' telah dimulai!" Barnaby merasa jantungnya berdebar lebih kencang daripada saat ia menyadari salah memasukkan tanggal lahir di formulir pajak. Ini lebih besar dari yang ia duga.
+
+Tepat pada saat kritis itu, seekor tupai—makhluk yang biasanya sibuk menimbun kacang atau pura-pura mati saat didekati anak kecil—berlari melintasi jalur di antara Pak Tejo dan Ibu Ratmi, berhenti sejenak, mengendus udara, lalu berlari lagi ke atas pohon beringin tua. Barnaby membeku. "Kurir ketiga!" pikirnya panik. "Atau mungkin... pengalih perhatian yang cerdik! Mereka menggunakan fauna lokal untuk mengelabui pengamat!" Logika Barnaby kini melaju secepat mobil Formula 1 yang bannya kempes sebelah.
+
+Dia buru-buru mengeluarkan buku catatan kecilnya—yang sampulnya bergambar anak kucing lucu tapi isinya kini dipenuhi diagram panah acak dan kata-kata seperti "KONSPIRASI JAMU", "TUPEI AGEN GANDA?", dan "AWAN BROKOLI"—lalu mulai menggambar sketsa kasar posisi mereka, lengkap dengan vektor pergerakan tupai dan estimasi sudut kedipan mata Ibu Ratmi. Dia merasa seperti detektif dalam film noir, hanya saja tanpa topi fedora, jas hujan, atau klien misterius—hanya bangku taman yang agak lengket dan sebungkus kacang rebus.
+
+## Intervensi yang Kurang Diperlukan
+
+Pak Tejo tiba-tiba melakukan serangkaian gerakan yang bahkan lebih aneh. Dia mengangkat satu kaki, mencoba menyentuh lutut dengan siku berlawanan, terhuyung, nyaris jatuh, lalu menstabilkan diri dengan memegang sandaran bangku kosong di dekatnya. Ekspresinya adalah campuran antara penderitaan dan kebingungan, seolah baru saja mencoba memahami instruksi perakitan perabot dari Swedia. Sebagai respons, Ibu Ratmi mengedipkan kedua matanya tiga kali dengan sangat cepat, lalu memalingkan muka.
+
+Bagi Barnaby, ini adalah klimaksnya. Gerakan Pak Tejo yang kacau jelas merupakan sinyal darurat—"Misi Gagal! Abort! Abort!"—dan kedipan mata Ibu Ratmi adalah konfirmasi pahit, "Roger that, semua aset ditarik kembali, selamatkan dirimu sendiri!". Barnaby merasa terpanggil oleh tugas kewarganegaraan (yang tidak pernah benar-benar ada). Dia harus melakukan sesuatu. Mungkin tidak menangkap mereka—dia hanya bersenjatakan payung lipat dan pengetahuan psikologi pop yang goyah—tapi setidaknya mengintervensi, menggagalkan apa pun rencana jahat mereka.
+
+Dengan hati-hati, menyamar sebagai orang yang hanya ingin berjalan-jalan santai (padahal langkahnya kaku seperti robot yang kehabisan oli), Barnaby mendekati episentrum konspirasi non-verbal tersebut. Payung lipatnya tergenggam erat, siap digunakan untuk menangkis serangan jamu beracun atau kacang yang dilemparkan tupai agen ganda.
+
+## Realitas yang Jauh Lebih Prosaik
+
+Saat jaraknya tinggal beberapa meter, indra pendengarannya—yang biasanya hanya tajam menangkap suara diskon di mal—akhirnya berfungsi. Untuk pertama kalinya sore itu, suara manusia terdengar dari arah pasangan misterius tersebut.
+
+"Aduuuh, Bu Ratmi," keluh Pak Tejo, sambil memegangi pinggangnya. "Ini encok saya kalau sudah kumat, ampun betul. Tadi coba peregangan sedikit malah hampir kejungkel. Untung ada bangku."
+
+Ibu Ratmi menoleh, wajahnya penuh simpati tulus, bukan tatapan dingin seorang mata-mata internasional. "Makanya, Bapak, jangan diforsir gerakannya. Usia sudah nggak bisa bohong. Ini, jamu kunyit asamnya diminum rutin, biar aliran darah lancar," katanya lembut. Kedipan mata tiga kali tadi? Ternyata matanya kelilipan debu yang tertiup angin sore.
+
+Lalu, bahasa non-verbal yang rumit tadi? Terungkap bahwa Pak Tejo, seorang astronom amatir, sedang mencoba menjelaskan posisi gugus bintang Pleiades semalam kepada Ibu Ratmi (yang sedikit rabun dan lebih paham visualisasi gerak daripada diagram langit) menggunakan gerakan tubuh yang hiperbolis. Sementara Ibu Ratmi, dengan kedipan (karena silau atau kelilipan) dan gestur tangan (yang sebenarnya menirukan gerakan mengulek bumbu), sedang menjelaskan resep baru jamu pegal linu yang melibatkan jahe merah dan temulawak, bukan kode operasi rahasia. *Dead drop* di bawah pot bunga? Pak Tejo hanya membuang bungkus permen jahe. Tupai? Tetaplah seekor tupai yang motivasinya hanya seputar kacang dan keamanan teritorial dari kucing liar.
+
+Barnaby berdiri mematung. Seluruh bangunan teori konspirasinya runtuh lebih cepat daripada rumah kartu di tengah angin topan. Buku catatannya terasa seberat batu nisan bagi egonya sebagai "pengamat ulung". Dia perlahan mundur, berharap bisa menyatu dengan bayangan pohon atau setidaknya terlihat seperti bagian dari patung taman yang kurang terawat. Pak Tejo dan Ibu Ratmi melanjutkan obrolan mereka tentang manfaat kencur dan keluhan soal cucu yang kecanduan gawai, sama sekali tidak menyadari drama spionase imajiner yang baru saja berlangsung beberapa meter dari mereka.
+
+Kembali ke bangkunya yang lengket, Barnaby menatap kosong ke arah formulir asuransi yang belum selesai dipilahnya di dalam tas. Mungkin, pikirnya, dunia birokrasi yang monoton dan mesin fotokopi yang temperamental tidaklah seburuk itu. Setidaknya, di sana, kesalahpahaman hanya berujung pada revisi dokumen, bukan pada keyakinan bahwa penjual jamu dan pensiunan guru senam adalah dalang sindikat kejahatan internasional yang berkomunikasi via kedipan mata dan gerakan peregangan yang gagal. Sore itu, Barnaby belajar satu hal: bahasa non-verbal paling membingungkan di dunia mungkin adalah bahasa yang hanya ada di kepala pengamatnya sendiri. Saat petugas kebersihan taman menyapunya, ia tanpa sadar menggaruk hidung dengan jari telunjuk. Barnaby menahan napas. *Jangan mulai lagi, Barnaby. Jangan mulai lagi.*
+
+---
+**Illustration:** "A humorous, slightly surreal scene in a city park. In the foreground, a man (Barnaby) with wide, paranoid eyes peers from behind a bush, clutching a small notebook and a folded umbrella like a weapon. In the background, an elderly man (Pak Tejo) is mid-awkward stretch, looking pained, while an elderly woman in traditional attire (Ibu Ratmi) squints and gestures vaguely with her hands. A squirrel sits nearby, looking utterly indifferent. The overall style is colourful and slightly exaggerated, capturing the absurdity of Barnaby's misinterpretation."

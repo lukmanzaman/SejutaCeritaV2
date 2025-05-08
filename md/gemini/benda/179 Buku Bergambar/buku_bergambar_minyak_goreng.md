@@ -1,0 +1,50 @@
+# Krisis Literasi Berminyak di Gang Sempit
+
+## Di Mana Semuanya Bermula Dengan Gambar dan Gorengan
+
+Di sebuah sudut kota yang lebih terkenal karena kemacetan saluran airnya daripada pencapaian budayanya, hiduplah komunitas yang sedang dilanda dua krisis simultan yang, secara kosmik, seharusnya tidak memiliki hubungan apa pun. Krisis pertama adalah kelangkaan minyak goreng yang membuat para ibu rumah tangga mengelus dada sambil memelototi wajan kosong mereka seolah-olah itu adalah portal menuju dimensi tanpa lemak. Krisis kedua, yang jauh lebih aneh dan spesifik, adalah obsesi mendadak terhadap sebuah buku bergambar anak-anak berjudul "Petualangan Tito si Tetes Minyak".
+
+Buku ini, sebuah artefak peninggalan zaman ketika televisi masih hitam putih dan anak-anak benar-benar membaca buku, menceritakan kisah heroik setetes minyak jelantah bernama Tito yang bermimpi menjadi bagian dari hidangan paling lezat di dunia. Ceritanya cukup standar, dengan ilustrasi gaya tahun 70-an yang menampilkan Tito berguling-guling ceria di atas berbagai sayuran dan protein. Namun, entah bagaimana, di tengah kepanikan minyak goreng nasional, buku ini mendadak menjadi komoditas paling dicari setelah, tentu saja, minyak goreng itu sendiri.
+
+## Para Pelaku Utama dalam Drama Absurd Ini
+
+Adalah Pak Broto, seorang pensiunan juru arsip yang menghabiskan masa tuanya mengumpulkan segala macam barang cetakan dari era pra-internet, yang pertama kali menyebarkan teori aneh ini. Dengan keyakinan seorang nabi yang baru saja menerima wahyu melalui mimpi buruk setelah makan durian terlalu banyak, Pak Broto mengklaim bahwa "Petualangan Tito si Tetes Minyak" bukanlah sekadar buku cerita. Oh, tidak. Menurutnya, buku itu adalah peta kriptik yang ditinggalkan oleh leluhur (yang mungkin bekerja di departemen logistik pabrik minyak) untuk menunjukkan lokasi "Sumber Minyak Abadi".
+
+Teori Pak Broto didasarkan pada interpretasi yang sangat kreatif terhadap ilustrasi di halaman terakhir. Gambar tersebut menunjukkan Tito si Tetes Minyak sedang meluncur riang menuruni sebuah struktur berbentuk aneh yang dikelilingi oleh apa yang tampak seperti awan uap. "Lihat!" seru Pak Broto kepada siapa saja yang cukup malang untuk berada dalam jangkauan suaranya, sambil menunjuk-unjuk gambar itu dengan jari gemetar. "Itu jelas bukan awan biasa! Itu adalah uap geothermal! Dan struktur itu? Itu adalah denah instalasi penyulingan rahasia!" Kenyataannya, ilustrasi itu lebih mirip gambar pabrik kerupuk lokal yang cerobong asapnya memang sering mengepulkan uap berminyak yang mencurigakan.
+
+Di sisi lain spektrum kewarasan, ada Bu Wati. Bu Wati adalah perwujudan pragmatisme rumah tangga. Baginya, satu liter minyak goreng nyata jauh lebih berharga daripada seribu buku bergambar, bahkan jika buku itu konon bisa membawanya ke lautan minyak sekalipun. Setiap kali Pak Broto mulai berteori tentang Tito, Bu Wati hanya akan mendesah panjang dan kembali memikirkan cara menggoreng tahu tanpa menggunakan minyak (sebuah dilema filosofis yang jauh lebih mendesak).
+
+Dan tentu saja, di mana ada krisis, di situ ada oportunis. Joni, seorang pemuda lokal yang tingkat ambisinya jauh melampaui tingkat kemalasannya (meskipun tipis), melihat peluang emas. Dia mulai menjajakan fotokopian halaman-halaman kunci dari "Petualangan Tito" dengan harga yang tidak masuk akal, mengklaim bahwa kertas fotokopiannya memiliki "resonansi energetik" yang lebih baik untuk menemukan minyak. Dia juga menawarkan jasa "konsultasi interpretasi gambar" dengan tarif per jam, meskipun keahliannya dalam bidang seni terbatas pada menggambar kumis pada foto-foto di majalah bekas.
+
+## Eskalasi Kegilaan Kolektif
+
+Rumor menyebar lebih cepat daripada minyak panas di wajan. Segera, seluruh RT percaya bahwa kunci kelangkaan minyak goreng terletak di dalam halaman-halaman kumal buku anak-anak itu. Orang-orang mulai menggali loteng dan gudang mereka, mencari salinan "Petualangan Tito" yang mungkin telah mereka lupakan selama beberapa dekade. Harga buku bekasnya meroket di pasar loak online, mencapai angka yang biasanya hanya dicadangkan untuk artefak kuno atau ginjal yang masih berfungsi baik.
+
+Pak Broto, semakin tenggelam dalam obsesinya, mencoba metode interpretasi yang semakin aneh. Dia yakin bahwa ada pesan tersembunyi di dalam kertas itu sendiri, yang hanya bisa diaktifkan oleh... ya, Anda bisa menebaknya... minyak. Dalam sebuah tindakan ironi yang menyakitkan, dia mulai mengolesi halaman-halaman berharga dari satu-satunya salinan buku yang dimilikinya dengan sisa-sisa minyak goreng yang dia simpan dengan hati-hati. Tentu saja, yang terjadi hanyalah halaman-halaman itu menjadi semakin lepek dan berminyak, membuat gambar Tito terlihat seperti korban kecelakaan lalu lintas yang melibatkan truk tangki. "Lihat!" serunya lagi, "Garis-garis baru muncul! Ini pasti petunjuknya!" Padahal itu hanyalah noda minyak yang merembes tak beraturan.
+
+Bu Wati, di puncak keputusasaannya karena tidak bisa membuatkan pisang goreng kesukaan suaminya, hampir saja melakukan tindakan drastis. Dia mendengar desas-desus bahwa halaman 17 buku itu (yang menampilkan Tito sedang bersembunyi di balik seledri raksasa) adalah kunci utama. Dia nyaris menukarkan panci presto kesayangannya, warisan dari ibunya, dengan selembar halaman 17 yang ditawarkan oleh Joni. Untungnya, suaminya pulang tepat waktu dan mengingatkannya bahwa tanpa panci presto, mereka bahkan tidak bisa merebus ubi, apalagi menggorengnya.
+
+Joni, sementara itu, mengembangkan teorinya sendiri. Dia berkoar-koar di warung kopi bahwa kelangkaan minyak goreng dan popularitas mendadak buku Tito adalah konspirasi besar yang diatur oleh "Aliansi Produsen Margarin Internasional" untuk menjatuhkan industri minyak goreng lokal. Teorinya disambut dengan anggukan setuju oleh beberapa orang, terutama mereka yang kebetulan baru saja kehabisan minyak dan sedang mencari kambing hitam.
+
+## Ketika Kebenaran Lebih Aneh dari Fiksi (dan Lebih Bau)
+
+Di sinilah narator cerita ini, yang dengan rendah hati mengakui telah menyaksikan seluruh drama ini dari jendela sambil sesekali melempar kacang ke arah Joni, harus menyisipkan sebuah fakta kecil yang tampaknya tidak penting. Buku "Petualangan Tito si Tetes Minyak", seperti banyak buku anak-anak murah yang dicetak pada masanya, menggunakan tinta dengan komposisi yang agak tidak biasa. Salah satu komponen utamanya, yang dipilih karena harganya yang murah dan ketersediaannya yang melimpah saat itu, adalah ekstrak dari biji tanaman jarak pagar. Fakta ini biasanya hanya menarik bagi para ahli kimia forensik atau kutu buku tingkat akut. Namun, fakta ini akan segera menjadi sangat relevan.
+
+Puncak kegilaan terjadi pada suatu sore yang gerah. Pak Broto, yakin bahwa dia hanya selangkah lagi dari penemuan besar, memutuskan untuk mencoba "memurnikan" esensi minyak dari halaman buku yang sudah lepek itu. Dengan logika yang hanya bisa dipahami oleh pikirannya yang sudah terlalu lama terpapar uap arsip, dia meletakkan halaman yang paling berminyak di atas kompor gas dengan api kecil, berharap panas akan "mengekstrak" minyak tersembunyi.
+
+Apa yang terjadi selanjutnya bisa ditebak oleh siapa saja yang memiliki pemahaman dasar tentang fisika dan titik nyala kertas. Halaman itu tidak mengeluarkan minyak; halaman itu terbakar. Api dengan cepat menyambar tumpukan kertas lainnya dan, yang paling tragis, menjilat botol kecil berisi sisa minyak goreng terakhir milik Bu Wati yang kebetulan diletakkan Pak Broto terlalu dekat dengan kompor sebagai "katalisator".
+
+Kepanikan melanda. Api kecil namun berpotensi merusak itu berhasil dipadamkan dengan menggunakan karung goni basah dan teriakan-teriakan panik. Buku "Petualangan Tito si Tetes Minyak" yang legendaris kini hanyalah tumpukan abu hitam yang menyedihkan. Harapan akan Sumber Minyak Abadi padam bersama api itu.
+
+## Epilog yang Mengejutkan (dan Bebas Nyamuk)
+
+Namun, cerita ini tidak berakhir dengan tragedi total. Saat asap dari buku yang terbakar (campuran unik dari kertas tua, tinta biji jarak, dan minyak goreng berkualitas rendah yang gosong) membubung ke udara, sesuatu yang aneh terjadi. Aroma yang dihasilkan, yang sejujurnya cukup menyengat dan tidak menyenangkan bagi hidung manusia, ternyata memiliki efek yang sangat tidak disukai oleh populasi nyamuk lokal.
+
+Dalam beberapa jam, seluruh RT menyadari bahwa mereka tiba-tiba bebas dari gangguan nyamuk demam berdarah yang biasanya merajalela di musim itu. Asap ajaib dari pembakaran buku Tito telah bertindak sebagai obat nyamuk super ampuh. Selama seminggu penuh, tidak ada satu pun bunyi ‘nging’ yang terdengar di malam hari.
+
+Warga Gang Sempit, meskipun kecewa karena tidak menemukan minyak goreng, dengan cepat beradaptasi. Mereka menyadari bahwa kombinasi buku tua dan sedikit minyak goreng gosong memiliki manfaat tak terduga. Perburuan baru pun dimulai: bukan lagi mencari minyak, tetapi mencari buku-buku bekas lainnya dengan jenis tinta yang sama untuk dibakar sebagai "formula anti-nyamuk" revolusioner.
+
+Kelangkaan minyak goreng tetap menjadi masalah. Tapi setidaknya, sambil menunggu pasokan normal kembali, mereka bisa tidur nyenyak tanpa digigit nyamuk. Pak Broto kini dianggap sebagai pahlawan kesehatan masyarakat, meskipun secara tidak sengaja. Bu Wati akhirnya menemukan cara membuat tahu goreng tanpa minyak (dipanggang, rasanya memang tidak sama, tapi setidaknya tidak gosong). Dan Joni? Dia sekarang mencoba menjual "paket anti-nyamuk eksklusif" yang terdiri dari selembar kertas koran bekas dan setetes minyak jelantah. Entah bagaimana, beberapa orang masih saja ada yang membelinya. Manusia memang makhluk yang penuh harapan, dan seringkali, sedikit aneh.
+
+---
+**Illustration:** "A chaotic scene in a narrow alleyway kitchen: an old man (Pak Broto) accidentally setting a children's picture book on fire on a gas stove, flames licking towards a precious bottle of cooking oil, while a pragmatic woman (Bu Wati) throws her hands up in despair, and a shifty young man (Joni) tries to sell photocopied pages amidst the smoke. The smoke oddly forms shapes of fleeing mosquitoes."

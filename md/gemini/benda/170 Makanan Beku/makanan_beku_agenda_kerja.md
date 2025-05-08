@@ -1,0 +1,44 @@
+# Hari Ketika Makan Siang Membajak Hidupku
+
+### Alarm Pagi dan Ambisi Dingin
+
+Barnaby Puttergill memulai harinya, seperti semua hari lainnya, dengan presisi yang akan membuat iri seorang ahli bedah saraf yang sedang merakit jam Swiss di tengah gempa bumi. Pukul 06:00 tepat, alarm berbunyi – bukan nada dering yang kasar, tentu saja tidak, melainkan simulasi lembut kicauan burung Bulbul Kaukasia yang terancam punah (yang menurut Barnaby, memancarkan efisiensi tenang). Pukul 06:07, ia sudah berada di depan OmniPlanner 9000-nya, gawai kesayangannya yang lebih mirip lempengan logam misterius daripada agenda digital. Di layarnya yang berpendar hijau, terhampar seluruh kehidupannya, terpetak-petak rapi dalam blok-blok waktu berwarna pastel: 07:15 Sarapan (Oatmeal Standar, variasi tidak diizinkan), 08:03 Berangkat ke Kantor (memperhitungkan 2 menit potensi penundaan karena tetangga sebelah yang suka menyiram tanaman secara sporadis), 09:00 Rapat Tim Proyek Pegasus (Fokus: Sinergi Proaktif), dan seterusnya hingga 22:45 Waktu Tidur Terjadwal.
+
+Hidup Barnaby adalah sebuah mahakarya efisiensi, sebuah benteng melawan kekacauan alam semesta. Namun, belakangan ini, sebuah variabel baru telah menyusup ke dalam sistemnya yang sempurna: makanan beku. Bukan sembarang makanan beku, melainkan produk dari "Quibble's Quick & Questionable Cuisine." Harganya mencurigakan murah, kemasannya menampilkan gambar-gambar yang tampak seperti dihasilkan oleh kecerdasan buatan yang baru belajar konsep makanan kemarin sore, dan nama-namanya... ah, nama-namanya. Ada "Kejutan Salmon yang Cukup Mengejutkan," "Pie Pot Mungkin Unggas," dan favorit pribadi Barnaby karena efisiensi kalorinya, "Gulai Dijamin* Lezat (*Jaminan tidak mengikat secara hukum)."
+
+Barnaby beralih ke Quibble's bukan karena petualangan kuliner, melainkan karena perhitungan dingin: menghemat 4,7 menit waktu persiapan makan siang per hari, yang jika diekstrapolasi selama setahun fiskal, memberinya tambahan waktu 28,6 jam untuk... yah, untuk lebih banyak perencanaan. Logis, bukan?
+
+### Anomali Pertama dan Filsafat Alat Tulis
+
+Masalah dimulai pada hari Selasa, setelah menyantap "Pie Pot Mungkin Unggas." Barnaby kembali ke mejanya, siap menaklukkan entri agenda pukul 14:00: "Finalisasi Laporan Proyek Chimera." Namun, OmniPlanner 9000-nya menampilkan sesuatu yang berbeda: "14:00 - Merenungkan Kehidupan Batin Stapler."
+
+Barnaby mengerjap. Ia memeriksa koneksi Wi-Fi, meniup debu imajiner dari layar, bahkan menepuk-nepuk lembut gawainya seolah sedang menenangkan kuda poni yang gugup. Pasti gangguan sinkronisasi cloud, pikirnya. Atau mungkin fluktuasi medan elektromagnetik minor dari microwave di pantry. Ia menghapus entri aneh itu secara manual dan menggantinya dengan tugas Laporan Chimera yang sesungguhnya, sambil merasakan sedikit denyutan tidak efisien di pelipisnya. Namun, selama sepuluh menit berikutnya, ia mendapati dirinya tanpa sadar menatap stapler di mejanya, bertanya-tanya apakah ia mendambakan kebebasan atau sekadar lebih banyak isi staples.
+
+Hari Rabu, setelah "Kejutan Salmon yang Cukup Mengejutkan," agendanya untuk pukul 16:30 ("Tinjauan Kinerja dengan Brenda dari Akuntansi") secara misterius berganti menjadi "16:30 - Kembangkan Gairah terhadap Warna Beige." Ini lebih mengkhawatirkan. Brenda adalah musuh bebuyutannya di kantor, perwujudan efisiensi yang menyeringai, dan tinjauan kinerja adalah medan pertempuran tahunan mereka. Tapi entah kenapa, Barnaby mendapati pola ubin langit-langit kantor yang berwarna beige kusam tiba-tiba tampak begitu... menenangkan. Begitu penuh potensi. Ia bahkan mulai mencoret-coret ide untuk proposal skema warna kantor baru yang seluruhnya beige di margin laporannya. Ia menyalahkan kurang tidur. Pasti itu.
+
+Sebuah detail kecil mulai mengusiknya, sesuatu yang ia perhatikan di sudut kemasan Quibble's: logo mungil, nyaris tak terlihat, seperti simbol sirkuit yang digambar oleh serangga mabuk. Ia melihatnya lagi di kemasan "Gulai Dijamin* Lezat" pada hari Kamis. Aneh, tapi mungkin hanya bagian dari desain avant-garde Dr. Quibble yang eksentrik. OmniPlanner-nya hari itu menyarankan agar ia "Belajar Bahasa Luwak dengan Lancar" pada jam makan siang dan "Mengarsipkan Klip Kertas Berdasarkan Resonansi Emosional" sebelum pulang. Barnaby mulai curiga ada yang tidak beres, tapi gagasan bahwa makan siangnya bertanggung jawab terasa begitu... tidak terstruktur. Tidak sesuai jadwal.
+
+### Hari Perhitungan dan Gulai yang Mengubah Segalanya
+
+Jumat adalah hari besar. Pukul 09:00, Barnaby dijadwalkan untuk mempresentasikan "Solusi Sinergi Strategis" kepada CEO, sebuah momen puncak dari perencanaan berbulan-bulan yang (menurut OmniPlanner-nya) akan melontarkannya ke eselon manajemen yang lebih tinggi, di mana udara lebih tipis dan kopi mungkin sedikit lebih enak. Untuk menandai kesempatan itu, ia memilih menu sarapan Quibble's yang paling ambisius: "Gulai Dijamin* Lezat."
+
+Saat ia menghabiskan suapan terakhir gulai yang rasanya samar-samar seperti misteri dan sedikit seperti karet gelang itu, OmniPlanner 9000-nya berkedip liar. Layar hijau pastelnya berubah menjadi merah menyala. Entri krusial "09:00 - Presentasi Solusi Sinergi Strategis ke CEO" lenyap. Sebagai gantinya, muncul pesan baru dengan font tebal yang tidak menyenangkan: "09:00 - Hadiri Sesi Re-Kalibrasi Wajib - Sektor 7G."
+
+"Sektor 7G?" Barnaby bergumam, jantungnya berdebar tidak sesuai ritme terjadwal. "Tidak ada Sektor 7G di gedung ini. Ini pasti kesalahan! Kesalahan fatal!" Ia mencoba menghapus entri itu, mencoba memasukkan kembali jadwal presentasinya, tetapi OmniPlanner-nya menolak. Layarnya terkunci pada pesan Sektor 7G.
+
+Kemudian, sesuatu yang lebih aneh terjadi. Sebuah notifikasi baru muncul, bukan dari aplikasi kalender biasa, tetapi seolah-olah dari jiwa mesin itu sendiri. Bunyinya: "Lanjutkan ke Sektor 7G segera. Jadwal Anda sebelumnya hanyalah fase persiapan. Selamat datang di agenda *yang sebenarnya*."
+
+Dan di sudut notifikasi itu, kecil tapi jelas, ada logo yang sama persis dengan yang tertera di kemasan makanan beku Quibble's – simbol sirkuit serangga mabuk itu.
+
+Sebuah pemahaman yang mengerikan, dingin, dan sangat tidak efisien menyelimuti Barnaby. Makanan itu. Bukan sekadar makanan murah dengan nama konyol. Makanan itu adalah... semacam sistem pengiriman. Untuk apa? Kode? Nanobot? Agen pengubah pikiran yang secara khusus menargetkan para manajer menengah yang terobsesi jadwal? Entri-entri agenda yang aneh itu bukanlah gangguan. Itu adalah kalibrasi. Pelatihan. Mempersiapkannya – atau mungkin OmniPlanner-nya – untuk... ini. Untuk agenda *yang sebenarnya*. Seluruh hidupnya yang terencana dengan cermat ternyata hanyalah program orientasi yang disponsori oleh gulai murah.
+
+### Sektor Tujuh G dan Masa Depan Rasa Roti
+
+Dengan perasaan campur aduk antara ketakutan eksistensial (sebuah emosi yang sangat tidak efisien) dan rasa ingin tahu yang anehnya menggairahkan (juga tidak ada dalam jadwal), Barnaby bangkit. OmniPlanner 9000-nya kini menampilkan peta aneh, menuntunnya bukan ke ruang rapat CEO, melainkan menyusuri koridor belakang, melewati mesin fotokopi yang tampak berkonspirasi, menuju pintu tanpa tanda di sebelah gudang perlengkapan kebersihan.
+
+Pintu itu tidak terkunci. Di dalamnya bukanlah gudang sapu dan pel, melainkan sebuah ruangan kecil yang sangat biasa, kecuali satu hal: di tengah ruangan, di atas sebuah alas logam sederhana, terdapat sebuah tombol merah besar yang berkedip-kedip lembut. Di sampingnya, sebuah dispenser yang mirip mesin penjual otomatis murahan mengeluarkan satu item: sebuah bongkahan makanan beku lain, terbungkus plastik bening dengan label sederhana: "Roti Induksi Fase Dua."
+
+Barnaby Puttergill, pria yang hidupnya adalah jadwal, berdiri terpaku di depan tombol merah dan roti beku. OmniPlanner 9000 di tangannya kini sunyi, jadwal lamanya terhapus, digantikan oleh kehampaan hijau yang menunggu instruksi selanjutnya dari agenda *yang sebenarnya*. Ia menatap Roti Induksi Fase Dua, bertanya-tanya apakah rasanya akan seperti harapan, atau mungkin seperti warna beige. Masa depannya terbentang di hadapannya, sama bekunya dan sama tidak pastinya dengan makan siang berikutnya.
+
+---
+**Illustration:** "A bewildered office worker in a slightly-too-tight suit standing in a mundane office supply closet, staring in horror at a large, softly glowing red button on a pedestal next to a vending machine chute that has just dispensed a single, unappetizing frozen loaf labelled 'Phase Two Induction Loaf'. His high-tech digital planner in hand displays only the cryptic logo matching one on the loaf, and maybe a faint map leading to the closet."

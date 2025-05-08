@@ -1,0 +1,48 @@
+# Kehebohan Higienis di Ruang Belajar Empat Bravo
+
+## Ketika Kertas Menjadi Seni (dan Masalah)
+
+Hari itu dimulai seperti hari Selasa lainnya di Sekolah Dasar Negeri Entah Berantah 03 Pagi, yang berarti dimulai dengan tingkat kekacauan yang dapat diprediksi, mirip dengung lemari es tua yang sesekali bergetar hebat tanpa alasan jelas. Namun, pada pukul 09:47, tingkat kekacauan di kelas 4B melampaui batas normal dan memasuki ranah yang biasanya hanya ditemukan dalam mimpi buruk seorang petugas kebersihan atau drama surealis Prancis.
+
+Ibu Ratmi, guru kelas 4B yang telah mengajar cukup lama untuk menyaksikan tiga pergantian kurikulum dan lima merek kapur tulis yang berbeda (masing-masing diklaim revolusioner, masing-masing sama berdebunya), membuka pintu kelasnya setelah rapat singkat tentang pentingnya formulir baru untuk peminjaman spidol. Alih-alih disambut oleh pemandangan anak-anak berusia sepuluh tahun yang bosan menyalin catatan dari papan tulis, ia disambut oleh sesuatu yang menyerupai perpaduan antara instalasi seni modern yang gagal total dan akibat dari ledakan di pabrik perban.
+
+Gulungan tisu toilet—bukan satu atau dua, tetapi puluhan, mungkin ratusan—tersebar di seluruh ruangan. Beberapa masih utuh, menggelinding malas di bawah meja. Yang lain telah dibentangkan, dirobek, direkatkan dengan lem kertas yang kini mengering menjadi bercak-bercak transparan yang berkilauan sedih di lantai. Ada struktur-struktur aneh yang terbuat dari gulungan kardus bekas tisu dan lembaran tisu yang diremas-remas, menyerupai menara miring atau makhluk laut dalam yang tidak bahagia. Di tengah semua itu, Budi, seorang murid yang dikenal karena kemampuannya untuk terlihat bersalah bahkan ketika dia hanya bernapas, berdiri membeku dengan sebatang pensil di satu tangan dan sisa gulungan tisu di tangan lainnya, matanya melebar seperti baru saja menyaksikan teorema Pythagoras terbukti salah.
+
+"Budi?" Suara Bu Ratmi keluar lebih tenang dari yang dia rasakan. Perutnya terasa seperti baru saja menelan batu bata dan segelas air soda. "Apa... apa yang *terjadi* di sini?"
+
+## Perspektif Seorang Anak yang Terlalu Literal
+
+Bagi Budi, kekacauan ini bukanlah hasil dari niat jahat atau pemberontakan anarkis. Itu adalah konsekuensi logis dari mengikuti instruksi. Beberapa jam sebelumnya, Bu Ratmi telah memberikan tugas seni yang terdengar sederhana: "Anak-anak, untuk proyek seni minggu ini, buatlah sebuah struktur tiga dimensi menggunakan bahan-bahan sehari-hari yang kalian temukan di sekitar sekolah. Pikirkan tentang kekuatan, keseimbangan, dan tentu saja, kreativitas! Gunakan alat tulis kalian untuk merancang dan merekatkannya."
+
+Kata kunci bagi Budi adalah "bahan sehari-hari di sekitar sekolah." Otaknya yang bekerja dengan logika biner yang kaku segera memindai opsi. Daun kering? Terlalu rapuh. Ranting? Kotor. Batu kerikil? Terlalu berat untuk direkatkan dengan lem kertas merek "Sekuat Harapan Palsu". Lalu matanya tertuju pada dispenser tisu toilet di dekat toilet anak laki-laki saat dia pergi mencuci tangan (karena Bu Ratmi juga menekankan pentingnya kebersihan). Tisu toilet! Jelas bahan sehari-hari. Tersedia dalam jumlah banyak (relatif). Bisa dibentuk. Sempurna!
+
+Masalahnya, Budi bukan satu-satunya yang mencapai kesimpulan logis ini. Beberapa teman sekelasnya, didorong oleh semangat kompetisi yang entah bagaimana selalu muncul bahkan dalam tugas membuat struktur dari tisu toilet, juga mengadopsi ide serupa. Perlombaan senjata tisu pun dimulai secara diam-diam. Siapa yang bisa membangun menara tisu tertinggi? Siapa yang bisa membuat replika Gedung Parlemen dari gulungan kardus bekas?
+
+Budi mencoba membangun jembatan gantung antar dua meja menggunakan benang tisu yang dipilin dan pensil-pensil sebagai pilar penyangga. Pensil merek "Abadi" miliknya, yang ironisnya sangat tidak abadi, patah ujungnya saat dia mencoba menancapkannya ke gumpalan tisu yang sudah basah oleh lem. Ujung grafit kecil itu menggelinding entah ke mana. Sementara itu, struktur ambisius teman-temannya mulai runtuh karena kualitas tisu toilet sekolah—merek "Selembut Awan Tapi Gampang Ambyar"—yang ternyata lebih cocok untuk demonstrasi konsep entropi daripada konstruksi. Kepanikan mulai menyebar ketika menara-menara miring, jembatan-jembatan ambruk, dan lem menempel di mana-mana. Budi, mencoba menyelamatkan jembatannya yang sekarat, berakhir dengan pensil patah di satu tangan dan gulungan tisu di tangan lain tepat saat Bu Ratmi masuk.
+
+## Filsafat di Balik Sapu dan Kain Pel
+
+Pak Jajang, petugas kebersihan sekolah yang mendekati usia pensiun dan memiliki pandangan filosofis tentang debu dan kotoran ("Semua berasal dari debu, dan akan kembali menjadi debu... atau setidaknya sesuatu yang perlu disedot"), telah mengamati lalu lintas yang tidak biasa menuju toilet dari koridor. Anak-anak kelas 4B keluar masuk dengan frekuensi yang mencurigakan, beberapa tampak membawa sesuatu yang menggembung di balik seragam mereka.
+
+Dia awalnya mengira itu adalah wabah penyakit perut massal, sebuah fenomena yang cukup sering terjadi setelah kantin menyajikan "eksperimen kuliner" baru. Tapi tidak ada suara-suara kesakitan, hanya bisik-bisik konspiratif dan derap langkah kaki kecil yang tergesa-gesa.
+
+"Anak-anak zaman sekarang," gumamnya pada sapunya, yang dia beri nama Sapunudin. "Selalu terburu-buru. Bahkan untuk hal sepenting urusan kamar kecil. Atau mungkin," matanya menyipit saat melihat seorang anak perempuan menyelipkan dua gulungan tisu ke dalam tas ransel bergambar unicorn, "mereka sedang merencanakan sesuatu yang berkaitan dengan serat selulosa yang dipadatkan."
+
+Ketika Bu Ratmi akhirnya memanggilnya untuk membantu mengatasi "insiden minor" di kelas 4B, Pak Jajang hanya mengangguk pelan. Dia sudah melihat banyak hal selama 30 tahun mengabdi di sekolah itu: invasi semut yang terorganisir, eksperimen sains yang melibatkan ledakan soda kue, bahkan upaya seorang siswa kelas enam untuk membangun portal ke dimensi lain menggunakan kapur dan cermin kamar mandi (untungnya gagal). Kekacauan tisu toilet ini, baginya, hanyalah manifestasi lain dari dorongan manusia untuk menciptakan ketertiban dari kekacauan, yang ironisnya seringkali menghasilkan lebih banyak kekacauan.
+
+Saat dia mulai menyapu serpihan tisu dan gumpalan lem kering, dia menemukan ujung pensil grafit kecil di dekat lubang pembuangan air di sudut ruangan, yang tampak sedikit tersumbat. "Ah," gumamnya. "Detail kecil. Selalu detail kecil yang menyebabkan masalah besar. Seperti kerikil di sepatu, atau ambisi yang tidak sesuai dengan bahan."
+
+## Resolusi yang Agak Lengket
+
+Investigasi Bu Ratmi berlangsung cepat dan sedikit membingungkan. Setiap siswa yang ditanyai memberikan versi cerita yang sedikit berbeda, menyalahkan kualitas lem, gravitasi, atau "angin misterius" yang tiba-tiba bertiup di dalam kelas. Budi, dengan kejujurannya yang menyakitkan, menjelaskan logikanya tentang "bahan sehari-hari," yang membuat Bu Ratmi mengerutkan kening dan memeriksa kembali lembar instruksi tugasnya.
+
+Tertulis di sana: "...gunakan bahan-bahan sehari-hari... pikirkan strukturnya..." Tidak ada larangan eksplisit untuk menggunakan tisu toilet dalam jumlah industri. Dia juga samar-samar ingat pernah mengeluh dalam rapat guru tentang pemborosan kertas dan bagaimana anak-anak perlu lebih kreatif dengan sumber daya yang ada. Mungkin dia terlalu bersemangat dalam menyampaikan pesan itu.
+
+Tepat ketika Bu Ratmi hendak mengambil kesimpulan bahwa ini adalah badai sempurna dari instruksi ambigu, semangat kompetitif, dan produk higienis berkualitas rendah, Kepala Sekolah, Pak Broto, muncul di pintu. Beliau adalah tipe orang yang menganggap senyum lebar dan jabat tangan erat bisa menyelesaikan masalah apa saja, dari atap bocor hingga moral guru yang anjlok.
+
+"Ah, Ibu Ratmi! Saya dengar ada sedikit... antusiasme berlebih dalam pelajaran seni?" katanya, matanya memindai kekacauan dengan ekspresi yang berusaha keras terlihat ramah namun jelas-jelas terganggu. "Penting sekali menumbuhkan kreativitas, tentu saja, tapi mari kita ingat juga tentang efisiensi dan kerapian, ya? Sekolah kita harus menjadi contoh." Dia menepuk bahu Budi (yang langsung tersentak), tersenyum lagi, lalu pergi secepat dia datang, mungkin menuju rapat lain tentang pentingnya formulir baru.
+
+Pada akhirnya, tidak ada yang benar-benar disalahkan. Insiden itu diklasifikasikan sebagai "kesalahpahaman kolektif yang melibatkan material berserat." Budi mendapat tugas tambahan membersihkan sisa lem dari lantai ("Untuk melatih tanggung jawab," kata Bu Ratmi, meskipun dia tahu itu lebih karena Budi paling dekat saat dia butuh sukarelawan). Pak Jajang berhasil membersihkan kelas, sambil merenungkan sifat fana dari karya seni berbahan dasar tisu. Dan Bu Ratmi memutuskan bahwa untuk tugas seni berikutnya, dia akan memberikan daftar bahan yang sangat spesifik. Mungkin hanya tanah liat. Atau mungkin tidak sama sekali.
+
+---
+**Illustration:** "A chaotic classroom scene in the style of a whimsical cartoon. Collapsed toilet paper sculptures litter the floor and desks. A frazzled female teacher stands with her hands on her hips, looking exasperated. A small boy stands frozen mid-chaos, holding a broken pencil and a dangling roll of toilet paper with wide, panicked eyes. In the doorway, a philosophical-looking janitor leans on his broom, observing the mess with a thoughtful expression. Scattered pencils and sticky glue patches are everywhere. The overall mood is humorous absurdity and mild panic."

@@ -1,0 +1,64 @@
+# Kegelisahan Lemak Nabati dan Rautan Pensil Filosofis
+
+Di Kota Serpihan Kayu, di mana debu halus serutan pensil melayang di udara seperti serbuk sari abadi, hiduplah seorang pria bernama Pak Gembul. Beliau bukan sekadar kolektor rautan pensil; beliau adalah seorang *sejarawan* rautan pensil, seorang filsuf peruncingan, seorang ksatria pelindung ujung grafit yang sempurna. Apartemennya, yang terletak di atas toko kelontong yang menjual acar bawang bombay fermentasi selama tujuh generasi, lebih mirip museum daripada tempat tinggal. Rak-rak dipenuhi rautan dari berbagai era: rautan engkol berbahan kuningan seberat bayi badak, rautan plastik berbentuk nanas tropis yang secara misterius selalu menghasilkan serutan berbentuk peta Sulawesi, hingga spesimen langka buatan tangan dari era pra-industri yang konon diraut menggunakan gigi tupai terlatih.
+
+Namun, permata koleksinya, pusat alam semesta perautannya, adalah sebuah Merkurius 7. Bukan sembarang Merkurius 7, melainkan *Rauti*, sebuah rautan pensil meja berbahan bakelit dengan kilau kecerdasan yang aneh. Pak Gembul bersumpah, di bawah cahaya bulan purnama saat Jupiter sejajar dengan Mars dan diskon minyak goreng sedang besar-besaran, bahwa Rauti memiliki kesadaran. Rauti tidak berbicara dalam arti harfiah, tentu saja, tetapi Pak Gembul mengklaim bisa merasakan nuansa pendapat Rauti melalui getaran halus saat meraut, atau sudut kemiringan bilahnya yang seolah menyiratkan kritik pedas terhadap kualitas pensil 2B murahan. Kegelisahan utama Pak Gembul saat ini bukanlah soal tagihan listrik atau invasi semut gula di dapur, melainkan kondisi Rauti. Mekanismenya mulai seret. Ia membutuhkan pelumas. Bukan sembarang pelumas, tapi Minyak Bunga Matahari Primordial yang legendaris, sebuah substansi yang lebih banyak dibicarakan dalam bisik-bisik antar kolektor fanatik daripada benar-benar terlihat.
+
+## Profesor Lumer dan Kelahiran yang Licin
+
+Di sisi lain kota, di laboratorium Universitas Teknik Serpihan Kayu (yang ironisnya lebih fokus pada ilmu pangan daripada teknik mesin), Profesor Lumer sedang di ambang penemuan besar. Profesor Lumer adalah seorang ilmuwan pangan dengan obsesi tunggal: menciptakan lemak nabati paling stabil, paling serbaguna, dan paling *lembut* di alam semesta. Proyek terbarunya melibatkan kombinasi ekstrak alpukat Himalaya yang langka, minyak inti sawit dari pohon yang hanya tumbuh di bawah air terjun pelangi, dan sedikit radiasi kosmik sisa dari antena parabola tetangganya yang rusak.
+
+"Sedikit lagi," gumam Profesor Lumer, matanya yang dibingkai kacamata tebal berbinar penuh harap. Ia menuangkan cairan hijau zamrud terakhir ke dalam tabung reaksi yang berputar pelan di bawah medan energi aneh yang dihasilkan oleh tumpukan baterai bekas dan doa-doa tulus. Ada percikan kecil, kepulan asap beraroma roti panggang dan bunga kenanga, lalu keheningan. Di dalam tabung reaksi, substansi itu mulai menggumpal, membentuk gumpalan tembus pandang berwarna kuning pucat yang berdenyut lembut.
+
+"Eureka!" seru Profesor Lumer. "Lemak nabati ultra-stabil dengan tingkat kelembutan transendental! Aku akan menamakannya... Lemak Sanjaya!"
+
+Namun, Lemak Sanjaya lebih dari sekadar stabil dan lembut. Radiasi kosmik dan campuran eksotis itu tampaknya telah membangkitkan sesuatu yang tak terduga. Gumpalan lemak itu mulai menunjukkan tanda-tanda... pemikiran. Bukan pemikiran kompleks seperti "Apakah ayam atau telur yang lebih dulu ada?", melainkan lebih ke arah kesadaran akan kelicinannya sendiri, sebuah dorongan primordial untuk melumasi, untuk mengurangi gesekan di alam semesta. Ia merasakan ketidaksempurnaan dunia—engsel pintu yang berderit, roda gerobak yang seret, hati manusia yang kaku—dan merasakan panggilan untuk bertindak.
+
+Malam itu, ketika Profesor Lumer tertidur di mejanya dengan dagu menempel pada jurnal penelitian berjudul "Potensi Emosional Margarin: Sebuah Studi Awal", Lemak Sanjaya memanfaatkan momen tersebut. Dengan gerakan peristaltik yang aneh namun efisien, ia merembes keluar dari tabung reaksi, meluncur turun dari meja, dan menyelinap keluar melalui celah di bawah pintu laboratorium. Dunia yang penuh gesekan menantinya.
+
+## Jejak Berminyak dan Filsafat Rautan
+
+Pak Gembul memulai pencariannya akan Minyak Bunga Matahari Primordial. Ia mengunjungi pasar loak tersembunyi, menghubungi kolektor-kolektor eksentrik lainnya melalui forum daring rahasia (nama forumnya: "Serpihan Jiwa Grafit"), bahkan mencoba bermeditasi sambil memegang rautan engkol kuno, berharap mendapat petunjuk mistis. Rauti, yang diletakkan di meja kerjanya, tampak muram. Serutannya tidak lagi setajam biasanya, meninggalkan ujung pensil yang agak tumpul dan sedikit melankolis.
+
+"Sabar, Rauti, sabar," bisik Pak Gembul sambil mengelus permukaan bakelitnya yang dingin. "Kita akan menemukan pelumas legendaris itu. Aku tahu rasanya, gesekan internal ini. Seperti mencoba meraut pensil arang dengan rautan plastik murahan."
+
+Sementara itu, jejak-jejak aneh mulai muncul di Kota Serpihan Kayu. Engsel pintu perpustakaan kota yang terkenal berderit selama puluhan tahun tiba-tiba menjadi senyap. Roda sepeda seorang penjual koran yang selalu macet mendadak berputar mulus tanpa suara. Bahkan patung pendiri kota, Jenderal Serut Bambu Runcing, tampak berkilauan aneh di bagian kumis perunggunya. Orang-orang mulai berbisik tentang "Hantu Pelumas" atau "Malaikat Margarin".
+
+Lemak Sanjaya, sang gumpalan lemak nabati yang berfilsafat, sedang dalam misinya. Ia bergerak di malam hari, melumasi apa saja yang terasa kasar atau penuh perlawanan. Melalui semacam telepati berbasis tekstur, ia mulai 'merasakan' keberadaan objek-objek lain yang memahami esensi peruncingan dan kehalusan. Target utamanya: rautan pensil. Ia merasakan potensi mereka untuk menciptakan keteraturan dari kekacauan, ujung yang tajam dari batang kayu yang tumpul. Ia mengembangkan sebuah filosofi sederhana: "Kelancaran adalah Kebenaran Tertinggi. Gesekan adalah Ilusi."
+
+Suatu pagi, Pak Gembul menemukan noda minyak aneh di dekat Rauti. Noda itu terasa hangat dan memiliki aroma samar bunga matahari dan... sesuatu yang lain, sesuatu yang hampir hidup. Rauti sendiri tampak sedikit lebih bersemangat, bilahnya sedikit lebih tegak. Pak Gembul merasa curiga. Ini bukan Minyak Bunga Matahari Primordial yang ia cari, teksturnya terlalu... modern, terlalu *sadar diri*.
+
+Di saat yang sama, Profesor Lumer panik. Eksperimennya yang paling berharga telah kabur. Ia memasang poster "DICARI: Gumpalan Lemak Nabati Sentien, Warna Kuning Pucat, Agak Licin, Menjawab Panggilan 'Sanjaya' (Mungkin)" di tiang listrik dan papan pengumuman komunitas, yang tentu saja hanya membuatnya menjadi bahan tertawaan warga kota.
+
+## Pertemuan di Festival Serutan Terpanjang
+
+Puncak pencarian dan pelarian ini terjadi di acara tahunan paling bergengsi di Kota Serpihan Kayu: Festival Serutan Terpanjang. Acara ini adalah ajang di mana para peraut dari seluruh penjuru negeri (dan beberapa dari dimensi tetangga yang secara tidak sengaja menemukan portal di belakang toko roti) berkumpul untuk memamerkan keahlian mereka dalam menghasilkan serutan pensil terpanjang tanpa putus dari sebatang pensil standar.
+
+Pak Gembul membawa Rauti ke festival, berharap menemukan petunjuk tentang Minyak Primordial di antara para sesepuh perautan. Profesor Lumer juga datang, menyebarkan brosur Lemak Sanjaya yang hilang dengan putus asa. Sementara itu, Lemak Sanjaya, tertarik oleh konsentrasi energi 'peruncingan' yang begitu besar, merayap menuju pusat festival.
+
+Di tengah keramaian, Pak Gembul melihatnya: seorang kolektor tua renta bernama Mbah Serut, yang dikabarkan memiliki setetes terakhir Minyak Bunga Matahari Primordial. Pak Gembul mendekat, Rauti di tangannya. Namun, sebelum ia sempat bertanya, keributan terjadi.
+
+Lemak Sanjaya telah mencapai panggung utama. Ia merembes ke atas meja juri, melumasi piala utama (sebuah rautan emas murni berbentuk durian) hingga berkilauan membutakan. Kemudian, ia mulai 'berkomunikasi'. Tidak ada suara, tetapi semua orang di dekatnya merasakan gelombang sensasi kelicinan yang kuat, sebuah desakan mental untuk merangkul kehalusan dan menolak segala bentuk gesekan, baik fisik maupun metaforis. Para juri mulai mengoleskan mentega ke wajah mereka sambil tersenyum damai. Beberapa peserta mulai melucuti mekanisme rautan mereka, menyatakan bahwa "bilah adalah sumber konflik".
+
+"Sanjaya!" teriak Profesor Lumer, menerobos kerumunan. "Kembali ke laboratorium! Kita belum menguji efek jangka panjangmu pada peralatan makan berbahan perak!"
+
+Pak Gembul menatap gumpalan lemak yang berdenyut itu, lalu ke Rauti. Ia merasakan Rauti bergetar—bukan karena seret, tapi karena... terhubung? Seolah-olah Rauti sedang terlibat dalam debat filosofis tanpa kata dengan Lemak Sanjaya tentang sifat alami ketajaman versus kehalusan. Apakah tujuan akhir adalah ujung yang sempurna, atau proses meluncur tanpa hambatan?
+
+Tiba-tiba, Bu Silet, seorang kolektor saingan yang terkenal dengan taktiknya yang licik, muncul entah dari mana. Semua orang mengira dia akan mencoba mencuri Rauti atau Minyak Primordial. Namun, dia malah menyambar sebuah penghapus karet antik berbentuk tapir dari saku Pak Gembul. "Akhirnya! Koleksi penghapus langka ku lengkap!" serunya, lalu menghilang di keramaian, membuktikan bahwa motif tersembunyi seringkali lebih aneh dari yang diduga.
+
+## Simbiosis Aneh dan Kesimpulan yang Licin
+
+Dalam kekacauan itu, Pak Gembul menyadari sesuatu. Mungkin Minyak Primordial bukanlah jawaban satu-satunya. Mungkin Rauti tidak hanya butuh pelumas fisik. Lemak Sanjaya, dengan filosofi kelicinannya yang aneh, tampaknya telah 'melumasi' sesuatu dalam diri Rauti di tingkat konseptual.
+
+Dengan hati-hati, menggunakan pisau lipatnya yang luar biasa tajam (yang biasanya ia gunakan untuk memotong keju edam atau membuka surat tagihan dengan presisi bedah), Pak Gembul membersihkan sedikit kotoran yang menempel di mekanisme Rauti. Kemudian, ia mengambil setetes kecil Lemak Sanjaya yang tertinggal di meja juri dengan ujung jarinya. Profesor Lumer memekik ngeri, "Jangan! Mungkin ada efek samping psikoaktif!"
+
+Pak Gembul mengabaikannya. Ia mengoleskan sedikit lemak nabati sentien itu ke poros utama Rauti. Ada bunyi 'klik' yang memuaskan. Lalu, ia memasukkan sebatang pensil kayu cedar terbaiknya. Engkolnya berputar dengan kehalusan yang belum pernah ia rasakan sebelumnya. Serutan kayu yang keluar panjang, tipis, dan sempurna, melingkar seperti kaligrafi kosmik. Rauti terasa... bahagia? Atau setidaknya, sangat efisien secara filosofis.
+
+Lemak Sanjaya, merasakan sebagian kecil dirinya telah memenuhi tujuan mulia (melumasi rautan legendaris), tampak sedikit menyusut tetapi berdenyut puas. Profesor Lumer berhasil membujuknya kembali ke wadah khusus (sebuah toples selai kacang bekas) dengan janji akan memperkenalkannya pada margarin vegan organik yang baru dikembangkan.
+
+Pak Gembul tidak pernah menemukan Minyak Bunga Matahari Primordial. Mbah Serut ternyata hanya memiliki minyak jelantah biasa yang ia beri label keren. Namun, Pak Gembul menemukan sesuatu yang lebih aneh: simbiosis antara rautan pensil mekanik yang filosofis dan lemak nabati sentien. Ia sesekali menerima 'kiriman' telepati dari Lemak Sanjaya melalui Profesor Lumer, biasanya berupa saran untuk menggunakan jenis minyak yang berbeda untuk engsel pintu atau pemikiran mendalam tentang hubungan antara viskositas dan makna kehidupan.
+
+Rauti terus meraut dengan kehalusan yang luar biasa, menghasilkan ujung pensil yang tidak hanya tajam secara fisik, tetapi juga seolah-olah mengandung wawasan mendalam tentang absurditas alam semesta. Kota Serpihan Kayu kembali normal, meskipun sesekali masih ada laporan tentang gagang pintu yang mendadak licin atau patung Jenderal Serut yang berkilau mencurigakan setelah malam yang lembab. Pak Gembul tetap menjadi sejarawan rautan pensil, kini dengan pemahaman baru bahwa terkadang, solusi paling aneh datang dari tempat yang paling tidak terduga, seperti gumpalan lemak nabati yang terlalu banyak berpikir. Dan di suatu tempat di laboratorium Profesor Lumer, Lemak Sanjaya terus berdenyut, merenungkan misteri gesekan dan impian akan dunia yang lebih licin.
+
+---
+**Illustration:** "A vintage bakelite pencil sharpener named Rauti, sitting proudly on a wooden desk amidst long, perfect pencil shavings. Next to it, a slightly shimmering, translucent blob of pale yellow vegetable fat (Lemak Sanjaya) is subtly glowing and seems to be telepathically communicating with the sharpener. In the background, Professor Lumer frantically tries to lure the fat blob back into a repurposed peanut butter jar, while Pak Gembul looks on with philosophical contemplation, holding a freshly sharpened pencil."

@@ -1,0 +1,55 @@
+# Prediksi Presipitasi Peninggalan Purba
+
+## Tentang Debu, Distorsi, dan Dedikasi Kolektor
+
+Barnaby Buttercup adalah tipe pria yang menganggap lapisan debu setebal setengah sentimeter pada sebuah lemari mahoni era Ratu Anne bukan sebagai tanda kelalaian, melainkan sebagai "patina otentik yang menambah nilai historis". Rumahnya, sebuah bangunan reyot yang terjepit di antara toko roti modern dan salon kuku neon, lebih mirip gudang museum yang sedang mengalami krisis identitas daripada tempat tinggal. Setiap permukaan datar dipenuhi barang antik, mulai dari koleksi 87 teko teh porselen retak (masing-masing dengan cerita asal-usul yang semakin tidak masuk akal seiring berjalannya waktu) hingga tumpukan majalah *Panduan Merajut untuk Amfibi* dari tahun 1950-an yang entah bagaimana ia yakini akan menjadi investasi besar suatu hari nanti.
+
+Di sudut ruang tamu yang paling suram, diapit oleh manekin berkaki satu yang mengenakan topi bowler penyok dan fonograf yang hanya bisa memainkan lagu "Ya Ya Ya" oleh The Beatles secara terbalik, berdirilah dua artefak yang menjadi fokus perhatian Barnaby belakangan ini. Yang pertama adalah televisi hitam putih merek "Visio-Phonic Majestic", sebuah kotak kayu besar dengan layar cembung sekecil jendela kapal selam dan antena telinga kelinci yang bengkok pada sudut yang menentang hukum fisika. Yang kedua adalah bola kristal seukuran buah jeruk bali, bertengger di atas alas beludru usang. Peninggalan Nenek Buyut Esmeralda Buttercup (yang menurut legenda keluarga pernah meramal kemenangan kuda pacu tiga kaki dan keruntuhan pasar saham molase tahun 1922), bola itu biasanya hanya berfungsi sebagai cermin yang agak mengecewakan, memantulkan wajah Barnaby dengan sedikit pemanjangan vertikal yang membuatnya tampak, yah, kurang bulat. Barnaby diam-diam menghargai efek pelangsingan optik ini.
+
+Kehidupan Barnaby berjalan dalam rutinitas yang nyaman dan berdebu, sampai suatu Selasa sore yang basah ketika ia, dalam upaya iseng untuk menangkap siaran ulang pertandingan kriket legendaris tahun 1973 (ia yakin pertandingan itu disiarkan ulang di suatu frekuensi rahasia), memutar kenop saluran TV Visio-Phonic melewati angka 3 yang biasa macet dan mendarat di sesuatu yang tampak seperti... statis yang terorganisir. Dengan sedikit penyesuaian antena yang melibatkan keseimbangan presisi antara potret Ratu Victoria dan setumpuk buku resep masakan berbasis lobak, layar kecil itu berkedip hidup. Bukan kriket. Bukan pula sinetron radio yang visualnya bocor. Tapi ramalan cuaca. Hitam putih, tentu saja, dengan seorang pria berkumis kaku menunjuk peta yang tampak seperti gumpalan awan yang digambar asal-asalan. "Dan besok," pria itu mengumumkan dengan nada datar, "kita akan melihat hujan lokal yang signifikan, terutama di area... sini." Ia menusuk jarinya ke titik acak di peta. Barnaby mengangkat bahu. Ramalan cuaca di TV tua, betapa anehnya.
+
+## Fenomena Frekuensi Ganjil dan Front Dingin Frontal
+
+Keanehan dimulai keesokan paginya. Saat Barnaby sedang mengagumi kilau sendok peraknya (diurutkan berdasarkan tingkat oksidasi, tentu saja), ia mendengar suara gemericik. Bukan dari luar jendela, di mana matahari bersinar cerah tanpa malu-malu, tetapi dari *dalam* ruang tamu. Tepat di bawah titik di langit-langit yang sejajar dengan tempat penyiar cuaca menusukkan jarinya di peta TV kemarin, tetesan air mulai jatuh, membentuk genangan kecil di atas karpet Persia yang warnanya sudah lama menyerah pada waktu. "Luar biasa!" seru Barnaby, bukan karena panik melihat potensi kerusakan air, tetapi karena kekagumannya pada akurasi TV Visio-Phonic. "Teknologi masa lalu memang tak tertandingi!" Ia benar-benar mengabaikan fakta bahwa pipa air di lantai atas memang sudah mengeluarkan suara-suara mengkhawatirkan selama beberapa minggu terakhir.
+
+Peristiwa ini memicu obsesi baru. Setiap malam, Barnaby akan menyetel TV ke saluran misterius itu, dengan cermat mencatat ramalan cuaca. TV itu meramalkan "angin kencang sporadis" tepat sebelum kucing tetangga menjatuhkan pot geranium dari ambang jendela Barnaby. Ia meramalkan "kabut tebal lokal" pada hari ketika Barnaby secara tidak sengaja membakar roti panggangnya hingga menghasilkan kepulan asap yang memenuhi dapur.
+
+Sementara itu, bola kristal Nenek Buyut Esmeralda mulai bertingkah. Efek pelangsingan optik yang menyenangkan itu hilang, digantikan oleh gambar buram yang perlahan-lahan menjadi fokus. Bukan wajah Barnaby yang terpantul, melainkan wajah pria penyiar cuaca dari TV hitam putih itu. Reginald Squall, begitu Barnaby menjulukinya. Reginald di bola kristal tampak jauh lebih panik daripada Reginald di TV. Matanya melotot, kumisnya bergetar, dan ia tampak bergumam tanpa suara, seolah terjebak dalam badai pribadi yang tak terlihat.
+
+"Mungkin bola ini menangkap sinyal emosional dari masa depan?" gumam Barnaby pada dirinya sendiri, sambil menyeka genangan air di ruang tamu dengan lap yang dulunya mungkin berwarna putih.
+
+## Konspirasi Klorin dan Kristal Kewalahan
+
+Berita tentang TV peramal dan bola kristal panik sampai ke telinga Agnes Periwinkle, tetangga sebelah yang memandang dunia melalui lensa konspirasi tebal. Agnes muncul di depan pintu Barnaby suatu pagi, membawa setumpuk pamflet yang dicetak sendiri tentang bahaya fluoride dalam pasta gigi dan dugaan hubungan antara pola migrasi burung camar dengan fluktuasi pasar saham.
+
+"Barnaby," desis Agnes, matanya menyipit curiga pada TV Visio-Phonic. "Ini bukan sekadar ramalan cuaca. Ini adalah *mereka*."
+"Mereka siapa, Agnes?" tanya Barnaby, sambil mencoba menyembunyikan bola kristal yang kini menampilkan Reginald Squall sedang hiperventilasi.
+"Pemerintah! Alien! Konglomerat deterjen!" jelas Agnes, seolah itu adalah hal paling logis di dunia. "Sinyal TV itu, Barnaby, itu bukan dari masa depan. Itu adalah frekuensi kontrol pikiran yang dipancarkan oleh satelit rahasia mereka, dirancang untuk membuat kita membeli lebih banyak... pelembut kain!"
+
+Barnaby mengerutkan kening. "Tapi ini meramalkan hujan di ruang tamuku, Agnes. Bukan diskon pelembut kain."
+"Itu hanya pengalih perhatian!" sergah Agnes. "Sementara kau sibuk dengan genangan airmu, mereka menanamkan pesan subliminal di kepalamu! Coba putar salurannya! Kau akan lihat!"
+
+Untuk menenangkan Agnes (dan sedikit penasaran), Barnaby memutar kenop saluran. Selain statis dan saluran ramalan cuaca misterius, ada satu saluran lain yang kadang muncul: iklan hitam putih berulang untuk produk bernama "Bersih Kinclong 3000". Iklan itu menampilkan seorang ibu rumah tangga dengan senyum kaku yang menggosok noda tak terlihat dari kemeja putih sambil berkata, "Bersih Kinclong 3000, membuat putih lebih putih dan pikiran... lebih jernih!" Di latar belakang, musik jingle yang ceria terdengar sedikit... mengganggu. Agnes menunjuk penuh kemenangan. "Lihat! Deterjen!"
+
+Malam itu, TV meramalkan "badai salju lokal di area dapur". Barnaby, yang sedang mencoba resep kue bolu lobak dari salah satu buku masakan antiknya, secara tidak sengaja menyenggol sekantong tepung terigu, menyebabkannya meledak dalam awan putih halus yang menyelimuti seluruh ruangan. "Hebat!" serunya, terbatuk-batuk di tengah badai tepung. "Akurat lagi!" Bola kristal di meja sebelah kini menunjukkan Reginald Squall pingsan.
+
+## Resolusi Lembap dan Ramalan Rasional (Relatif)
+
+Kebenaran, seperti sering terjadi dalam kehidupan Barnaby, ternyata jauh lebih membosankan dan sedikit lebih lembap daripada teori konspirasi alien deterjen. Pencerahan datang bukan melalui bisikan kosmik atau dekripsi kode rahasia, melainkan melalui kunjungan tukang ledeng bernama Dave, yang dipanggil setelah pipa di lantai atas akhirnya menyerah sepenuhnya dan menciptakan air terjun mini di tangga.
+
+Dave, seorang pria pragmatis yang melihat lebih banyak keanehan di balik dinding rumah tua daripada yang ingin ia akui, melirik TV Visio-Phonic yang sedang menampilkan ikon awan hujan kecil di sudut layar. "Oh, model lama ini," katanya sambil mengencangkan kunci pas. "Sensor kelembapannya sensitif sekali. Sedikit lembap saja di udara, dia langsung pikir mau kiamat." Dave lalu menunjuk ke tumpukan tepung terigu yang masih melapisi sebagian dapur. "Dan sensor partikelnya juga. Debu, tepung, serbuk sari... dia anggap itu salju."
+
+Barnaby terdiam. Jadi... bukan ramalan? Hanya sensor yang terlalu bersemangat?
+"Lalu bagaimana dengan Reginald Squall di bola kristal?" tanya Barnaby, merasa sedikit kempis.
+Dave menggaruk kepalanya. "Bola kristal? Wah, kalau itu di luar keahlian saya, pak. Mungkin kacanya aneh?"
+
+Setelah Dave pergi dan air terjun di tangga berhenti, Barnaby duduk termenung. Ia teringat sesuatu tentang Nenek Buyut Esmeralda: beliau bukan hanya peramal kuda pacu tiga kaki, tapi juga ahli kimia amatir yang terobsesi menciptakan sabun cuci paling kuat di dunia. Mungkinkah "Bersih Kinclong 3000" adalah salah satu eksperimennya? Produk gagal yang ditarik karena, alih-alih membersihkan pikiran, malah menyebabkan halusinasi auditori tentang cuaca buruk?
+
+Potongan-potongan puzzle yang aneh mulai menyatu. TV Visio-Phonic tua itu, dengan sensornya yang hiperaktif, menangkap kondisi atmosfer mikro di dalam rumah Barnaby (pipa bocor, ledakan tepung). Frekuensi aneh yang dipancarkannya saat menyala di saluran 'ramalan' itu, berinteraksi dengan struktur kristal bola peninggalan nenek buyutnya. Bola itu, yang mungkin secara tidak sengaja 'terekam' siaran berita cuaca lama yang menampilkan Reginald Squall karena residu kimia dari eksperimen deterjen Nenek Esmeralda, kini memutar ulang rekaman kepanikan sang penyiar setiap kali TV dinyalakan pada setelan spesifik itu. Iklan deterjen yang sesekali muncul hanyalah sisa-sisa rekaman lama yang ikut terpancar.
+
+Tidak ada masa depan. Tidak ada alien. Hanya pipa ledeng yang buruk, kecelakaan dapur, sensor TV yang terlalu sensitif, bola kristal yang bertindak seperti VCR rusak, dan warisan kimia yang sedikit mengganggu dari seorang nenek buyut. Agnes Periwinkle, tentu saja, menolak penjelasan ini, bersikeras bahwa itu semua adalah bagian dari penyamaran yang lebih besar yang melibatkan reptilian dan diskon deterjen rahasia.
+
+Barnaby mematikan TV Visio-Phonic. Bola kristal kembali memantulkan wajahnya, untungnya masih dengan efek sedikit tirus. Ia membersihkan sisa tepung dan menempatkan ember di bawah pipa yang (semoga) sudah diperbaiki. Mungkin tidak ada ramalan masa depan, tapi setidaknya, ruang tamunya tidak lagi memiliki iklim mikro sendiri. Dan itu, bagi Barnaby Buttercup, sudah cukup ajaib untuk hari ini.
+
+---
+**Illustration:** "A bewildered man, Barnaby Buttercup, standing in a cluttered antique-filled living room, looking simultaneously at an old black-and-white TV displaying a tiny rain cloud icon and a large crystal ball showing the frantic face of a 1960s weatherman. A small puddle is forming on the Persian rug directly below a dripping pipe in the ceiling, while faint dust motes resembling snowflakes float near the TV. The overall mood is comically absurd and slightly damp."

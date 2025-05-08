@@ -1,0 +1,42 @@
+# Misteri Lembab Ulang Tahun Keberapakah Ini
+
+## Anomali Pagi yang Basah
+
+Barnaby Puddlewick terbangun bukan oleh alarm jam weker digitalnya yang melengking seperti burung camar sekarat, melainkan oleh sensasi dingin dan basah yang merayap di pergelangan kakinya. Ini ganjil, pikirnya, karena tempat tidurnya tidak dilengkapi fitur waterbed, apalagi fitur kebocoran massal. Membuka mata dengan enggan—karena pagi hari adalah konsep yang ia setujui secara teoretis tapi jarang dinikmati secara praktis—Barnaby mendapati dirinya menatap langit-langit kamarnya, yang untungnya masih kering. Namun, lantai kamarnya adalah cerita yang berbeda. Cerita yang sangat, sangat basah.
+
+Air setinggi mata kaki, bening namun berbau samar seperti kaus kaki yang terlupakan di dasar tas olahraga, telah mengubah apartemen studio sederhananya menjadi versi miniatur Venesia yang kurang romantis dan jelas tanpa gondola. "Oh, bagus," gumam Barnaby pada dirinya sendiri, atau mungkin pada genangan itu. Sulit dibedakan saat kau baru bangun tidur dan kakimu terendam. Hari ini adalah hari ulang tahunnya. Yang ke-47, mungkin? Atau 48? Detail seperti itu cenderung kabur setelah kau melewati angka empat puluh dan mulai menghitung usia berdasarkan berapa kali kau mengerang saat bangkit dari sofa. Yang jelas, kado ulang tahun berupa banjir dalam ruangan bukanlah sesuatu yang ada di daftar keinginannya.
+
+Dengan keanggunan seekor flamingo yang mencoba balet di atas es tipis, Barnaby menavigasi genangan menuju dapur, mengangkat kakinya tinggi-tinggi seperti sedang parade militer pribadi. Tujuan utamanya: teh. Karena masalah apa pun di dunia ini, entah itu invasi alien skala kecil atau genangan misterius di apartemenmu, terasa sedikit lebih bisa dihadapi dengan secangkir Earl Grey panas di tangan. Tentu saja, membuat teh menjadi tantangan tersendiri ketika ketel listrik harus diletakkan di atas tumpukan buku ensiklopedia yang sudah tidak relevan (siapa yang butuh ensiklopedia fisik saat ada internet, kecuali untuk meninggikan alat elektronik dari genangan?) dan kau harus berdiri di atas kursi makan agar tidak ikut terendam.
+
+## Teori Konspirasi dan Ketidakbecusan Birokrasi
+
+Belum sempat Barnaby menikmati tegukan pertama tehnya yang penuh perjuangan, bel pintu berbunyi. Bukan bunyi 'ding-dong' yang ceria, melainkan lebih seperti bunyi 'gluk-gluk-drrrrt' yang teredam, seolah belnya sendiri sedang berjuang melawan arus. Di depan pintu, atau lebih tepatnya, berdiri di ambang pintu dengan sepatu bot karet berwarna kuning cerah setinggi paha, adalah Agnes Periwinkle. Agnes adalah tetangga sebelah Barnaby, seorang wanita yang melihat konspirasi dalam pola awan dan pesan tersembunyi dalam struk belanjaan.
+
+"Barnaby, sayang!" seru Agnes, matanya membelalak melihat interior apartemen Barnaby yang kini lebih cocok disebut kolam renang dangkal. "Sudah kuduga! Getaran frekuensi rendah itu! Pusat bumi sedang mencoba mengirim pesan melalui medium cair di hunianmu!"
+
+Barnaby menghela napas, aroma tehnya kini bercampur dengan teori Agnes yang lebih pekat dari lumpur. "Pagi, Agnes. Aku ragu ini pesan dari pusat bumi. Mungkin pipa bocor?"
+
+"Pipa bocor?" Agnes mendengus. "Itu yang *mereka* ingin kau percayai, Barnaby! Ini jelas manifestasi energi telluric yang tidak stabil. Apakah kau merasakan dengungan halus semalam? Atau melihat burung-burung terbang dengan pola tak beraturan?"
+
+Barnaby hanya merasakan sakit punggung ringan dan tidak ingat memperhatikan pola terbang burung lokal. Ia mencoba menjelaskan bahwa ia akan menghubungi tukang ledeng, atau mungkin departemen tata air kota. Upaya ini, tentu saja, sia-sia belaka.
+
+Panggilan pertama ke layanan tukang ledeng 24 jam dijawab oleh mesin penjawab otomatis yang memberitahunya bahwa semua operator sedang sibuk membantu pelanggan lain (mungkin dengan masalah genangan yang lebih konvensional) dan menyarankan agar ia mencoba menelepon kembali "di lain waktu yang lebih nyaman bagi kami". Panggilan kedua ke departemen tata air kota menghasilkan percakapan berputar-putar dengan seorang birokrat bernama Suparman yang bersikeras bahwa masalahnya pasti ada pada "instalasi internal properti" dan bukan tanggung jawab mereka, kecuali jika genangan itu meluap ke jalan dan menyebabkan gangguan lalu lintas, yang mana belum terjadi. Suparman juga menyarankan Barnaby mengisi Formulir Keluhan Genangan Dalam Ruangan Tipe B-7, yang bisa diunduh dari situs web mereka—jika Barnaby bisa menemukan komputer dan printernya yang kini mungkin berfungsi sebagai terumbu karang buatan.
+
+Sepanjang hari, genangan itu seolah memiliki kehidupannya sendiri. Riak-riaknya kadang membentuk pola geometris yang rumit, mirip diagram sirkuit yang digambar oleh anak kecil yang terlalu banyak minum soda. Dan baunya berubah-ubah. Kadang seperti kaus kaki basah, kadang seperti bunga melati layu, dan pada satu titik yang sangat membingungkan, berbau seperti roti jahe yang baru keluar dari oven. Agnes, tentu saja, punya penjelasan untuk semua ini. "Itu pergeseran frekuensi, Barnaby! Pusat bumi sedang mencoba berbagai saluran komunikasi!"
+
+## Solusi Lilin yang Tidak Terduga
+
+Malam tiba, membawa serta kegelapan dan kesadaran bahwa Barnaby masih terjebak dalam genangan ulang tahunnya. Merasa bahwa situasi ini sudah cukup absurd untuk tidak dirayakan sama sekali, Barnaby memutuskan untuk tetap menandai hari spesialnya. Ia menemukan sepotong gabus bekas botol anggur (kenangan dari ulang tahun yang lebih kering) dan sebatang lilin ulang tahun keriput yang entah bagaimana selamat dari berbagai pembersihan lemari. Lilin itu berbentuk angka '3', tapi terbalik. Mungkin seharusnya angka '8'? Atau sisa dari perayaan ulang tahun keponakannya yang ketiga? Detailnya hilang ditelan waktu dan kelembaban.
+
+Dengan khidmat yang ironis, Barnaby menancapkan lilin '3' terbalik itu ke gabus dan mengapungkannya di tengah genangan ruang tamunya. Nyala api kecilnya menari-nari, memantulkan cahaya redup pada permukaan air yang tenang. Barnaby menarik napas dalam-dalam, memikirkan sebuah harapan (mungkin lantai yang kering?), lalu meniup lilin itu.
+
+Apa yang terjadi selanjutnya tidak ada dalam buku manual pemilik apartemen mana pun.
+
+Begitu api lilin padam, genangan air mulai bergolak pelan. Bukan golakan panik, lebih seperti desahan lega. Kemudian, air itu mulai bersinar dengan cahaya biru kehijauan yang lembut, mirip cahaya plankton di lautan tropis atau lampu neon rusak di lorong boling tua. Dan yang paling aneh, air itu mulai menyusut. Bukan menguap, bukan meresap, tapi benar-benar menyusut, seperti ditarik oleh sumbat tak terlihat di dasar lantai. Dalam beberapa menit yang terasa sangat lama dan sangat aneh, seluruh genangan lenyap, meninggalkan lantai yang kering kerontang, sedikit lengket, dan berbau seperti campuran aneh antara pembersih lantai aroma pinus dan kue vanila gosong.
+
+Barnaby berdiri terpaku, mulutnya sedikit terbuka. Agnes, yang masih setia menemani dari ambang pintu (sepatu botnya kini tampak berlebihan), terkesiap. "Portal! Lilin itu membuka portal penyerap kelembaban mini! Aku tahu ini bukan pipa bocor biasa!"
+
+Barnaby tidak yakin tentang teori portal Agnes. Ia lebih curiga pada lilin angka '3' terbalik itu. Mungkin itu bukan angka '3'. Mungkin itu simbol alkimia kuno untuk 'pengeringan instan'? Atau mungkin ia hanya terlalu lelah dan kurang tidur. Ia berjalan ke dapur, kini tanpa perlu gaya flamingo, dan menyeduh secangkir teh lagi. Lantainya kering, ulang tahunnya (yang ke-47 atau 48) hampir berakhir, dan ia memiliki cerita yang sangat aneh untuk dikenang. Mungkin ia harus mulai mengoleksi lilin ulang tahun dengan angka terbalik. Untuk jaga-jaga. Siapa tahu pusat bumi memutuskan untuk mengirim pesan lagi lain kali.
+
+---
+**Illustration:** "A slightly bewildered middle-aged man in pajamas standing ankle-deep in water inside his living room, holding a steaming mug of tea high above the water level while balancing precariously on a dining chair. Next to him, an elderly woman wearing enormous yellow rubber boots up to her thighs gestures wildly towards the rippling water, her face a mask of conspiratorial certainty. The room looks ordinary apart from the bizarre indoor flood, maybe a lampshade floating sadly in a corner."

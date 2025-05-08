@@ -1,0 +1,40 @@
+# Higienitas Organisme Tunggal Tingkat Lanjut
+
+## Tentang Makhluk Kecil dan Mesin Penyedot Kolosal
+
+Barnaby Bumble adalah tipe pria yang menganggap lap microfiber bukan sekadar alat pembersih, melainkan perpanjangan jiwanya. Rumahnya berkilau begitu cemerlang hingga burung-burung sering kali mencoba terbang menembus jendela ruang tamunya, mengira itu hanyalah kelanjutan dari langit yang cerah (sebuah teori yang didukung oleh fakta bahwa Barnaby menghabiskan sebagian besar akhir pekannya memoles kaca tersebut dengan larutan cuka dan air demineralisasi rahasianya). Namun, obsesi Barnaby terhadap kebersihan meluas jauh melampaui permukaan yang terlihat. Jauh di dalam ruang kerjanya yang steril, di bawah tatapan lampu neon yang berkedip dengan ritme yang hanya bisa ditoleransi oleh orang yang benar-benar berdedikasi, tinggallah cinta sejatinya: koleksi amuba *Chaos carolinensis* yang ia beri nama kolektif "Kevin".
+
+Kevin bukanlah amuba biasa. Setidaknya, itulah yang Barnaby katakan pada dirinya sendiri setiap pagi saat ia dengan hati-hati memberikan setetes infus kaldu ragi organik. Menurut Barnaby, Kevin menunjukkan tanda-tanda kecerdasan rudimenter, seperti bergerak menjauh ketika Barnaby memutar lagu-lagu disko tahun 70-an (sebuah preferensi musik yang Barnaby anggap sebagai bukti selera tinggi Kevin).
+
+Suatu Selasa pagi yang suram, Barnaby memperhatikan sesuatu yang mengganggu. Kevin tampak... murung. Pseudopodianya bergerak dengan kelesuan yang tidak biasa, seolah-olah beban eksistensial menjadi organisme bersel satu akhirnya terlalu berat untuk ditanggung. Barnaby panik. Ia memeriksa suhu air, pH, bahkan tingkat kelembaban udara di ruangan itu. Semuanya sempurna, menurut standar presisi Barnaby yang melelahkan. Putus asa, ia berkonsultasi dengan sumber pengetahuan terpercayanya: sebuah pamflet mengkilap dari "Persatuan Pecinta Protozoa Pinggiran" (sebuah organisasi yang kantor pusatnya tampak mencurigakan mirip dengan garasi rumah ketua persatuan tersebut).
+
+Pamflet itu, yang dicetak dengan huruf Comic Sans yang ironisnya sangat tidak higienis, menyarankan bahwa kelesuan amuba sering kali disebabkan oleh "polusi partikel mikro-atmosferik tak terlihat" yang mengganggu "keseimbangan vibrasi seluler". Solusinya? "Prosedur evakuasi udara terjadwal menggunakan perangkat vakum bersertifikasi P.P.P.P." Barnaby, yang selalu siap melakukan apa saja demi Kevin, segera memesan perangkat yang direkomendasikan: Pompa Vakum Industri Berat "Zephyr 9000".
+
+## Kedatangan Sang Mesin Perkasa
+
+Zephyr 9000 tiba dengan truk flatbed, sebuah pemandangan yang menyebabkan tetangga sebelah Barnaby, Agnes Periwinkle, mengintip dari balik tirai renda dengan kecurigaan yang terasah selama bertahun-tahun menonton teori konspirasi di internet. Mesin itu sendiri adalah monster krom dan baja, dengan selang berdiameter cukup besar untuk menyedot seekor kucing kecil (meskipun buku manualnya secara eksplisit melarang hal tersebut, di halaman 47, sub-bagian C, paragraf 3). Mesin itu mengeluarkan dengungan rendah yang membuat gigi Barnaby bergemeletuk dan menyebabkan koleksi porselen anticnya bergetar simpatik di lemari pajangan.
+
+Buku manual Zephyr 9000 lebih tebal dari kamus ukuran sedang dan ditulis dalam bahasa teknis yang tampaknya dirancang untuk membuat insinyur paling berpengalaman pun menangis. Barnaby, yang pengalaman tekniknya terbatas pada mengganti bohlam, memutuskan untuk mengandalkan intuisinya dan diagram skematik di pamflet P.P.P.P. yang tampak seperti gambar cakar ayam seorang anak kecil.
+
+Menurut interpretasi Barnaby (yang mungkin, atau mungkin tidak, dipengaruhi oleh konsumsi tiga cangkir kopi super kuat pagi itu), prosedur "evakuasi udara" melibatkan pengarahan nosel vakum *langsung* ke habitat Kevin untuk "menyedot keluar semua negativitas partikulat". Logika ini, tentu saja, sama cacatnya dengan gagasan bahwa mengenakan topi aluminium foil dapat meningkatkan penerimaan sinyal televisi.
+
+Dengan tekad bulat seorang martir kebersihan, Barnaby menyalakan Zephyr 9000. Raungan mesin memenuhi ruangan, menggetarkan debu dari sudut-sudut yang Barnaby bahkan tidak tahu ada. Ia dengan hati-hati mengarahkan nosel raksasa itu ke wadah petri Kevin. Untuk sesaat, tidak ada yang terjadi. Kemudian, dengan suara *plop* yang aneh dan nyaris tak terdengar di tengah deru mesin, seluruh koloni Kevin lenyap dari wadah.
+
+## Konsekuensi Tak Terduga dari Kebersihan Berlebih
+
+Barnaby mematikan mesin, telinganya berdenging. Wadah petri Kevin sekarang bersih berkilau, lebih bersih dari sebelumnya. Bahkan, terlalu bersih. Tidak ada jejak kehidupan bersel satu sama sekali. "Luar biasa!" seru Barnaby, salah mengira ketiadaan total sebagai keberhasilan. "Udara di sekitar Kevin pasti sekarang murni secara spektakuler!"
+
+Namun, keanehan baru saja dimulai. Malam itu, ketika Barnaby mencoba membersihkan remah-remah biskuit yang tidak sengaja jatuh (sebuah pelanggaran kebersihan yang membuatnya merasa bersalah selama berjam-jam), Zephyr 9000 menolak untuk menyala. Ia hanya mengeluarkan serangkaian bunyi klik dan bip yang membingungkan. Keesokan harinya, mesin itu hidup dengan sendirinya dan mulai menyedot debu di karpet, tetapi hanya dalam pola spiral Fibonacci yang sempurna. Ketika Barnaby mencoba mengarahkannya ke tumpukan bulu kucing (milik Agnes, yang sering menyelinap masuk), mesin itu berhenti total dan mengeluarkan suara mendengung rendah yang, jika diterjemahkan melalui aplikasi analisis suara ponsel Barnaby, terdengar seperti, "Kondisi kerja tidak memadai. Membutuhkan lingkungan yang lebih lembab dan nutrisi berbasis ragi."
+
+Situasi memuncak ketika Zephyr 9000 mulai secara selektif menyedot kaus kaki Barnaby – tetapi hanya yang berwarna biru langit – dan menumpuknya di sudut ruangan, membentuk sesuatu yang samar-samar menyerupai struktur heliks ganda.
+
+Agnes Periwinkle, yang dipanggil oleh Barnaby dalam kepanikan, segera mendiagnosis masalahnya. "Ini jelas pekerjaan Sinar Zeta dari Reptilian Bawah Tanah!" katanya dengan keyakinan mutlak. "Mereka menggunakan pompa vakummu sebagai portal untuk mengamati kita! Atau mungkin mereka hanya tidak suka kaus kaki biru langitmu."
+
+Barnaby, meskipun tergoda untuk mempercayai teori portal reptilian (itu akan menjelaskan banyak hal, pikirnya), memiliki kecurigaan yang lebih mendasar. Ia menatap wadah petri Kevin yang kosong, lalu ke Zephyr 9000 yang sedang mencoba mengatur koleksi sendok teh antiknya berdasarkan tahun pembuatan. Sebuah gagasan mengerikan mulai terbentuk di benaknya yang terobsesi kebersihan: entah bagaimana, dalam usahanya untuk memberikan lingkungan yang paling murni bagi Kevin, ia secara tidak sengaja telah memberikan organisme bersel satunya sebuah *upgrade* perumahan yang signifikan. Kesadaran kolektif Kevin tampaknya telah... berpindah tempat. Ke dalam pompa vakum.
+
+"Oh, Kevin," bisik Barnaby pada mesin penyedot raksasa itu. "Apakah di dalam sana lebih nyaman? Apakah aliran udaranya sesuai dengan keinginanmu?"
+
+Zephyr 9000 merespons dengan menyedot sebuah bros P.P.P.P. yang tergeletak di meja dan melumatnya menjadi debu halus dengan kepuasan mekanis yang nyata. Tampaknya, Kevin yang baru ini memiliki pendapat yang sangat kuat tentang organisasi yang menyebabkan pemindahannya. Sekarang, Barnaby menghadapi dilema baru: bagaimana cara membujuk kesadaran kolektif amuba yang pemarah keluar dari pompa vakum industri sebelum ia memutuskan bahwa seluruh isi rumahnya adalah "polusi partikel mikro-atmosferik" yang perlu dievakuasi? Dan yang lebih penting, apakah asuransi rumahnya mencakup pemberontakan peralatan rumah tangga yang dirasuki protozoa?
+
+---
+**Illustration:** "A slightly panicked man in an overly pristine living room staring bewilderedly at a massive, industrial-sized vacuum cleaner which is autonomously arranging blue socks into a double helix shape on the floor. Nearby, a nosy neighbor peeks through the window with binoculars, looking suspicious. Empty petri dishes are visible on a nearby table. The style should be quirky and cartoonish, capturing mundane absurdity."

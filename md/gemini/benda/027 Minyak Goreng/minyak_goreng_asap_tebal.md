@@ -1,0 +1,44 @@
+# Fenomena Penggorengan Subatomik Kelurahan Tepian Awan
+
+## Babak Satu Dimana Semuanya Dimulai Dengan Kerupuk
+
+Kelurahan Tepian Awan biasanya adalah tempat yang tenang. Saking tenangnya, peristiwa paling heboh dalam dekade terakhir adalah ketika seekor kucing berhasil membuka kaleng sardennya sendiri tanpa bantuan jempol opposable, sebuah prestasi yang dirayakan dengan upacara kecil di balai desa dan plakat peringatan (yang kemudian dicuri, mungkin oleh kucing yang sama, teori masih diperdebatkan). Namun, ketenangan itu pecah berkeping-keping pada suatu Selasa sore yang lembap, bukan karena invasi alien atau diskon besar-besaran di toko kelontong, melainkan karena seonggok minyak goreng dan ambisi kuliner yang melampaui batas kewajaran seorang pegawai negeri sipil.
+
+Pak Bambang Santoso, Kepala Seksi Pengarsipan Surat Masuk Tidak Terklasifikasi, adalah pria yang hidupnya diatur oleh formulir, map, dan rasa lapar yang muncul tepat pukul 15:07 setiap hari. Hari itu, di tengah pergulatannya dengan Formulir K-19/Gorengan/Camilan_Darurat (sebuah formulir yang secara ironis tidak ada hubungannya dengan gorengan atau camilan, tetapi mengatur prosedur pemusnahan kertas karbon bekas), perutnya berkeroncong dengan intensitas yang bisa menyaingi mesin pemotong rumput tetangga. Solusinya? Kerupuk Udang Super Istimewa Merk "Pasti Meledak".
+
+Di dapur kantor kelurahan yang mungil dan jarang digunakan—kecuali untuk memanaskan bekal atau menyeduh kopi yang rasanya seperti air bekas cucian kaus kaki—Pak Bambang menuangkan hampir seluruh isi botol minyak goreng merek "Kilau Abadi" ke dalam wajan yang ukurannya lebih cocok untuk menggoreng telur mata sapi tunggal. Minyak goreng "Kilau Abadi" terkenal bukan karena kualitasnya, tetapi karena harganya yang murah dan klaim di etiketnya bahwa ia "dimurnikan dengan teknologi sinar kosmik" (sebuah klaim yang mungkin benar jika "sinar kosmik" adalah istilah lain untuk "disaring pakai saringan teh bekas").
+
+Api kompor dinyalakan maksimal. Pak Bambang, terdistraksi oleh notifikasi ponsel tentang pembaruan aplikasi kalkulator, lalai mengawasi wajan. Minyak mencapai suhu yang biasanya hanya ditemukan di inti bintang katai coklat atau di dalam argumen sengit tentang siapa yang seharusnya mencuci piring. Ketika Pak Bambang akhirnya memasukkan segenggam kerupuk "Pasti Meledak", hasilnya bukanlah camilan renyah, melainkan ledakan kecil yang diikuti kepulan asap tebal berwarna abu-abu kehijauan yang aneh. Asap itu tidak seperti asap biasa. Ia pekat, berbau seperti udang gosong, ozon, dan sedikit aroma penyesalan birokratis, serta memiliki kecenderungan aneh untuk tidak mau menghilang.
+
+## Babak Dua Dimana Kepanikan Menyebar Lebih Cepat Dari Wifi Gratis
+
+Dalam hitungan menit, kantor Kelurahan Tepian Awan diselimuti asap. Bukan asap tipis yang bikin batuk, tapi asap pekat legam yang membuat orang tidak bisa melihat map di depan hidungnya sendiri, apalagi formulir K-19/Gorengan/Camilan_Darurat yang kini entah di mana. Pak Bambang, dalam kepanikan khas pegawai negeri yang takut tunjangan kinerjanya dipotong, melakukan satu-satunya hal logis yang terpikirkan: membuka jendela.
+
+Ini adalah kesalahan fatal.
+
+Asap itu, seolah memiliki kesadarannya sendiri (meskipun para ilmuwan fisika atmosfer kelak akan membantahnya dengan grafik dan persamaan rumit yang intinya sama saja: "kami tidak tahu"), meluncur keluar jendela seperti jin yang baru bebas dari teko ajaib. Dalam waktu satu jam, seluruh Kelurahan Tepian Awan diselimuti kabut minyak goreng beraroma udang gosong. Jarak pandang turun drastis menjadi sekitar setengah lengan orang dewasa normal, atau tiga perempat lengan Pak Bambang yang memang sedikit lebih pendek.
+
+Kepanikan melanda. Orang-orang keluar rumah, mengernyit, mengendus udara, dan bertanya-tanya apakah ini semacam efek samping aneh dari vaksin terbaru atau mungkin promosi unik dari restoran seafood terdekat. Teori konspirasi bermunculan lebih cepat daripada jamur di musim hujan: pabrik tahu Pak Bejo meledak, ada kebocoran gas dari pusat bumi, atau mungkin ini adalah serangan kabut dari kelurahan sebelah yang iri dengan prestasi kucing pembuka kaleng sarden.
+
+Di tengah kekacauan, muncullah Ibu Laksmi Wulandari, Ketua Komite Penanggulangan Bencana Asap Berbasis Partisipasi Masyarakat Gotong Royong (KPBA-BPMGR), sebuah komite yang baru dibentuk dua hari sebelumnya sebagai respons atas keluhan warga tentang asap sate di malam Minggu. Ibu Laksmi, bersenjatakan laptop, proyektor mini portabel, dan setumpuk makalah tentang "Manajemen Krisis Asap Skala Mikro-Regional", segera mendirikan posko darurat di depan minimarket terdekat.
+
+"Tenang, Bapak-bapak, Ibu-ibu!" serunya melalui megafon yang suaranya lebih mirip kaleng kerupuk dipukul-pukul. "KPBA-BPMGR telah mengambil alih situasi. Sesuai Prosedur Tetap (Protap) No. 03/ASAP/2024, langkah pertama adalah membentuk Sub-Komite Investigasi Penyebab Asap (SKIPAS) dan Sub-Komite Dampak Psikologis Asap (SKDPAS)."
+
+Warga menatapnya kosong, sebagian besar karena tidak bisa melihat wajahnya dengan jelas di balik kepulan asap, sebagian lagi karena mencoba mencerna akronim-akronim tersebut.
+
+## Babak Tiga Dimana Kebenaran Lebih Berminyak Dari Yang Diduga
+
+Sementara SKIPAS (yang terdiri dari Pak RT, seorang guru fisika pensiunan yang tuli sebelah, dan seorang remaja ahli game online yang dikira ahli komputer) mulai menyelidiki pabrik tahu Pak Bejo dengan membawa formulir wawancara setebal kamus, Pak Bambang berusaha keras menutupi jejaknya. Dia membersihkan wajan gosong dengan panik, menyemprotkan pengharum ruangan aroma pinus ke seluruh kantor (yang hanya menghasilkan kombinasi bau udang gosong, ozon, penyesalan, dan hutan pinus artifisial), dan berpura-pura sibuk mengarsip surat-surat imajiner.
+
+Namun, ada satu hal yang luput dari perhatiannya: label botol minyak goreng "Kilau Abadi". Di bagian paling bawah, dengan huruf super kecil yang hanya bisa dibaca oleh semut atau orang dengan tingkat kebosanan ekstrem, tertulis peringatan: "PERHATIAN: Mengandung partikel subatomik tak stabil hasil sampingan proses pemurnian sinar kosmik. Jangan dipanaskan di atas suhu 80°C atau digunakan untuk menggoreng kerupuk merek 'Pasti Meledak'. Efek samping meliputi asap pekat non-dispersif, anomali aroma temporal, dan potensi gangguan ringan pada persepsi warna hijau."
+
+Petunjuk ini ditemukan secara tidak sengaja oleh anggota termuda SKIPAS, si remaja gamer, yang sedang iseng mencari wifi gratis di dekat kantor kelurahan dan kakinya menyandung botol minyak kosong yang dibuang Pak Bambang ke tempat sampah daur ulang (kategori "plastik berpotensi aneh").
+
+Penemuan ini mengubah segalanya. Teori pabrik tahu Pak Bejo runtuh. Fokus beralih ke kantor kelurahan. Pak Bambang, ketika diinterogasi oleh Ibu Laksmi sambil ditayangkan slide PowerPoint berjudul "Potensi Sumber Asap Internal Berbasis Kelalaian Prosedural", akhirnya mengaku. Bukan karena tekanan interogasi, tapi karena dia melihat slide nomor 17 yang berisi diagram alir konsekuensi jika Formulir K-19/Gorengan/Camilan_Darurat hilang, yang ternyata jauh lebih mengerikan daripada bencana asap ini.
+
+Situasi akhirnya terkendali bukan oleh KPBA-BPMGR atau teknologi canggih, tetapi oleh hujan deras yang turun tiba-tiba (yang menurut BMKG setempat sama sekali tidak diprediksi dan mungkin juga merupakan anomali temporal akibat minyak goreng). Asap perlahan menghilang, meninggalkan Kelurahan Tepian Awan yang basah, sedikit berbau udang, dan jauh lebih bijak dalam urusan menggoreng kerupuk.
+
+Pak Bambang tidak dipecat, tetapi dipindahkan ke bagian Pengelolaan Arsip Surat Salah Alamat, sebuah posisi yang dianggap paling mendekati pengasingan internal dalam struktur birokrasi kelurahan. Minyak goreng "Kilau Abadi" ditarik dari peredaran, bukan karena berbahaya, tapi karena produsennya bangkrut setelah mencoba menggoreng kerupuk yang sama dalam skala industri. Kelurahan Tepian Awan kembali tenang, setidaknya sampai insiden berikutnya yang melibatkan selai kacang dan mesin fotokopi.
+
+---
+**Illustration:** "A frantic, short, balding bureaucrat in a badly fitting safari suit attempting to hide a catastrophically burnt frying pan behind his back, while outside his office window, an entire suburban neighbourhood is completely obscured by thick, swirling, greenish-grey smoke smelling faintly of shrimp and ozone. In the foreground, a stern woman in a headscarf is setting up a portable projector aimed at a bewildered crowd barely visible through the smog, displaying a PowerPoint slide filled with complex acronyms and flowcharts. A stray cat nonchalantly watches the chaos while trying to open a discarded bottle of cosmic-ray-purified cooking oil."

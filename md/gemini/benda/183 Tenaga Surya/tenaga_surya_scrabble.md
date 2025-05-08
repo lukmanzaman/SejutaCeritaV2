@@ -1,0 +1,40 @@
+# Panen Kata Bertenaga Matahari
+
+## Proyek Ambisius Desa Sumber Makmur
+
+Desa Sumber Makmur, sebuah pemukiman yang namanya terdengar jauh lebih optimistis daripada kondisi geografisnya yang terhimpit di antara dua bukit kapur dan satu pabrik kerupuk yang aromanya sering disalahartikan sebagai fenomena alam, baru-baru ini memutuskan untuk melakukan lompatan kuantum ke abad ke-21. Atau setidaknya, ke pertengahan abad ke-20, tergantung pada siapa Anda bertanya di balai desa. Inisiatif besarnya adalah: menjadi desa pertama di Indonesia yang sepenuhnya mandiri energi menggunakan tenaga surya.
+
+Ide ini, yang lahir di suatu sore berkabut saat rapat desa yang lebih banyak diisi dengan acara minum teh dan saling memuji motif batik, disambut dengan antusiasme yang biasanya hanya diperuntukkan bagi pembagian sembako gratis atau kedatangan sirkus keliling. Pak Bronto, kepala desa yang memiliki koleksi kumis lebih mengesankan daripada pemahamannya tentang energi terbarukan, mengumumkan proyek ini dengan pidato yang mengandung kata-kata seperti "revolusioner", "berkelanjutan", dan "pokoknya keren". Ia tampaknya yakin bahwa panel surya bekerja dengan menangkap sinar matahari dalam toples-toples kecil dan menyimpannya untuk digunakan saat mendung.
+
+Pemasangan panel-panel biru mengkilap itu menjadi tontonan warga selama berminggu-minggu. Para teknisi, yang didatangkan dari kota dengan biaya yang bisa menghidupi seluruh desa selama tiga bulan dengan ransum kerupuk, bekerja dengan efisiensi yang membingungkan. Mereka memasang kabel, mengencangkan baut, dan sesekali berhenti untuk menatap langit seolah bertanya apakah matahari benar-benar bisa diandalkan sebagai sumber daya. Warga desa, sementara itu, lebih sibuk berspekulasi apakah panel-panel itu bisa digunakan untuk menjemur ikan asin lebih cepat atau sebagai landasan pendaratan darurat untuk merpati pos yang kelelahan.
+
+## Kejuaraan Nasional yang Menyilaukan
+
+Bertepatan dengan peresmian jaringan tenaga surya desa yang diberi nama megah "Sinar Makmur Abadi" (yang menurut beberapa warga terdengar seperti merek sabun colek), Pak Bronto punya ide cemerlang lainnya. Untuk memamerkan kehebatan teknologi baru desa mereka (dan mungkin untuk mengalihkan perhatian dari fakta bahwa tagihan listrik pertama pasca-solar entah bagaimana malah lebih mahal), ia memutuskan Sumber Makmur akan menjadi tuan rumah Kejuaraan Scrabble Nasional.
+
+Mengapa Scrabble? Tidak ada yang benar-benar tahu. Mungkin karena Pak Bronto pernah secara tidak sengaja membentuk kata "ENERGI" dengan skor 50 poin saat bermain melawan istrinya dan menganggapnya sebagai pertanda kosmik. Atau mungkin karena persediaan papan Scrabble di koperasi desa tiba-tiba melimpah ruah setelah salah pesan grosir. Apapun alasannya, undangan disebar, spanduk dicetak (dengan sedikit kesalahan ketik menjadi "Kejuaran Skrabel Nasional"), dan balai desa disulap menjadi arena pertarungan leksikal.
+
+Masalah mulai muncul ketika hari H tiba. Jaringan "Sinar Makmur Abadi", yang dirancang untuk menerangi seluruh desa, ternyata memiliki beberapa keunikan desain. Misalnya, intensitas cahaya lampu di balai desa tampaknya berbanding lurus dengan jumlah huruf vokal yang diletakkan di papan Scrabble oleh para pemain. Setiap kali seseorang meletakkan kata seperti "AERODINAMIKA", lampu-lampu akan menyala seterang lampu sorot stadion. Sebaliknya, kata-kata konsonan-berat seperti "KRYPTON" membuat ruangan menjadi temaram seperti gua. Ini membuat beberapa pemain yang lebih tua mengeluh pusing, sementara yang lain menganggapnya sebagai "tantangan atmosferik".
+
+Lebih parah lagi, sistem pendingin ruangan, yang juga ditenagai oleh panel surya yang sama sensitifnya, tampaknya bereaksi terhadap penggunaan huruf 'X', 'Z', dan 'Q'. Setiap kali huruf-huruf bernilai tinggi ini dimainkan, AC akan mengeluarkan hembusan udara dingin yang menusuk tulang, seolah-olah panel surya itu sendiri merasa tersinggung oleh kata-kata langka tersebut. Seorang pemain dari Kalimantan nyaris hipotermia setelah berhasil membentuk kata "QUIXOTIC". (Teknisi jaringan "Sinar Makmur Abadi", seorang pria kurus bernama Dimas yang lebih mirip penyair gagal daripada insinyur listrik, hanya bisa mengangkat bahu dan bergumam tentang "fluktuasi kuantum pada lapisan silikon".)
+
+## Misteri Huruf Hilang dan Sekring Putus
+
+Di tengah kekacauan pencahayaan dan suhu yang fluktuatif, sebuah krisis kecil melanda meja unggulan. Bambang Perkasa, juara bertahan tiga kali yang terkenal karena kemampuannya menyusun anagram dalam tidurnya, tiba-tiba mengklaim bahwa huruf 'J' miliknya hilang. Kepanikan ringan menyebar. Bagaimana mungkin sebuah huruf Scrabble lenyap begitu saja di ruangan yang terang benderang (setidaknya secara sporadis)?
+
+Detektif part-time desa, Pak Gito (yang pekerjaan utamanya adalah menjaga perlintasan kereta api tak berpalang), dipanggil untuk menyelidiki. Ia memulai investigasinya dengan menanyai semua orang di ruangan, sebuah proses yang terhambat oleh fakta bahwa sebagian besar peserta hanya mau menjawab dalam bentuk kata-kata tujuh huruf.
+
+Sementara Pak Gito sibuk mengumpulkan petunjuk-petunjuk leksikal yang membingungkan, Dimas si teknisi menemukan sesuatu yang aneh di dekat panel inverter utama di luar balai desa. Di antara kabel-kabel yang semrawut dan sekring yang tampak sedikit gosong, terselip sebuah benda kecil dari kayu. Itu adalah huruf 'J' milik Bambang Perkasa. Di sebelahnya, sebuah catatan kecil tertulis tangan dengan ejaan yang buruk: "Matahari tida suka hurf J. Terlalu banyak bayangan."
+
+Ternyata, penyebab masalah bukanlah sabotase dari pemain saingan atau anomali kuantum seperti teori Dimas. Pelakunya adalah Mbah Karto, penjaga balai desa yang sudah pikun, yang percaya bahwa huruf 'J' yang bentuknya melengkung menciptakan "bayangan buruk" yang menghalangi sinar matahari mencapai panel surya secara optimal. Setiap kali melihat huruf 'J' dimainkan melalui jendela, ia akan menyelinap keluar dan mencoba "memperbaiki" aliran energi dengan mencabut sekring secara acak dan, pada kesempatan ini, menyita huruf yang dianggapnya biang kerok.
+
+## Resolusi Leksikal Bertenaga Surya
+
+Setelah Mbah Karto diberi pengertian (yang melibatkan banyak diagram sederhana dan janji pasokan kerupuk ekstra), dan huruf 'J' dikembalikan kepada Bambang Perkasa yang lega, kejuaraan dapat dilanjutkan. Anehnya, setelah insiden huruf 'J', sistem pencahayaan dan pendingin ruangan mulai berfungsi normal. Dimas mengklaim telah melakukan "rekalibrasi matriks foton", meskipun banyak yang curiga ia hanya menukar beberapa sekring.
+
+Kejuaraan akhirnya dimenangkan oleh seorang pustakawati pemalu dari kota kecil lain yang berhasil membentuk kata "FOTOVOLTAIK" di papan, memanfaatkan bonus tiga kali skor kata dan menyebabkan lampu balai desa menyala begitu terang hingga beberapa warga mengira ada supernova lokal.
+
+Desa Sumber Makmur mungkin tidak sepenuhnya berhasil dalam lompatan kuantumnya, dan jaringan "Sinar Makmur Abadi" masih memiliki kebiasaan anehnya sendiri (sekarang lampu cenderung berkedip setiap kali ada yang menyebut kata "kerupuk"). Tapi mereka berhasil menjadi tuan rumah Kejuaraan Scrabble Nasional yang paling berkesan, membuktikan bahwa bahkan di sudut terpencil dunia, kombinasi antara ambisi teknologi, kecintaan pada kata-kata, dan sedikit kekacauan manusiawi dapat menghasilkan sesuatu yang... yah, setidaknya menarik untuk diceritakan. Dan Pak Bronto? Ia sekarang sedang merencanakan Kejuaraan Catur Bertenaga Angin. Semoga berhasil.
+
+---
+**Illustration:** "A brightly lit, slightly chaotic village hall filled with intense Scrabble players under flickering lights. One player is wrapped in a thick blanket shivering despite the bright lights. Outside the window, an elderly man is comically fiddling with oversized, sparking solar panel wires, holding a single Scrabble 'J' tile triumphantly. The overall style is quirky cartoonish realism."

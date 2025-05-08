@@ -1,0 +1,54 @@
+# Saga Serabut dan Serpihan
+
+## Kota yang Terbagi Dua, Secara Licin dan Rapuh
+
+Lower Crumpling bukanlah kota yang akan Anda temukan di brosur wisata mana pun, kecuali mungkin brosur yang secara spesifik menargetkan para penggemar kelembapan berlebih dan kerapuhan musiman. Kota ini, terjepit di antara perbukitan yang selalu berkabut dan sungai yang antusiasmenya untuk meluap hanya bisa disaingi oleh semangat tim pemandu sorak yang baru saja menelan terlalu banyak minuman berenergi, memiliki obsesi ganda yang aneh: daun kering dan ganggang.
+
+Bukan sembarang daun kering atau ganggang, tentu saja. Ini adalah Lower Crumpling, tempat di mana hal-hal biasa dibawa ke tingkat absurditas birokratis yang membuat formulir pajak terlihat seperti puisi haiku yang menenangkan. Di satu sisi, ada Liga Pelestari Kekeringan Daun (LPKD), sebuah kelompok yang dipimpin oleh Agnes Periwinkle, seorang wanita yang keyakinannya pada kekudusan tumpukan daun kering yang sempurna hanya bisa ditandingi oleh ketidakpercayaannya pada permukaan yang tidak berderak saat diinjak. Anggota LPKD menghabiskan hari-hari mereka menyapu, menumpuk, dan mengagumi koleksi daun kering mereka, memperdebatkan nuansa warna cokelat dan tingkat kerenyahan yang ideal dengan semangat yang biasanya disediakan untuk debat filsafat tingkat tinggi atau hasil pertandingan kriket yang sangat penting.
+
+Di sisi lain, ada Front Pembasmi Kelembaban Abnormal (FPKA), yang dikomandoi oleh Mortimer Moss, pria yang memandang setiap bercak hijau licin di trotoar sebagai serangan pribadi terhadap keseimbangan dan gaya berjalan tegak. FPKA melihat dunia sebagai medan perang melawan invasi senyap dari spora licin, bersenjatakan sikat kawat, larutan cuka berkekuatan industri (yang aromanya bisa melumpuhkan seekor badak dari jarak dua puluh langkah), dan tingkat paranoia yang mengkhawatirkan.
+
+Konflik antara kedua faksi ini adalah legenda lokal, sama pastinya dengan hujan di bulan Juli atau fakta bahwa jam balai kota selalu sepuluh menit lebih lambat, kecuali pada hari Selasa ketiga setiap bulan ganjil, ketika ia memutuskan untuk maju tiga jam tanpa alasan yang jelas. LPKD menyalahkan ganggang karena merusak integritas struktural tumpukan daun kering mereka yang berharga ("Lendir itu meresap! Merusak kerapuhan!") sementara FPKA menuding tumpukan daun kering sebagai penyebab utama genangan air yang menjadi surga bagi musuh bebuyutan mereka ("Daun-daun itu menyumbat segalanya! Mereka adalah inkubator kehijauan!").
+
+## Sang Pustakawan yang Malang dan Sebuah Peraturan Kuno
+
+Di tengah pusaran perseteruan renyah dan licin ini, hiduplah Barnaby Button. Barnaby adalah Kepala Arsiparis Kota Lower Crumpling, sebuah posisi yang terdengar jauh lebih penting daripada kenyataannya. Sebagian besar pekerjaannya melibatkan pengarsipan dokumen-dokumen yang tampaknya tidak relevan, seperti risalah rapat dewan kota tahun 1957 tentang penempatan bangku taman yang optimal atau keluhan tertulis dari seorang warga tahun 1982 mengenai suara berisik dari mesin pembuat es krim tetangganya. Barnaby adalah pria yang mendambakan ketenangan, keteraturan, dan secangkir teh hangat yang tidak terkontaminasi spora ganggang atau serpihan daun maple. Sayangnya, takdir, dalam kejenakaannya yang tak terbatas, menempatkannya tepat di episentrum konflik.
+
+Suatu Selasa pagi yang lembap (seperti kebanyakan pagi di Lower Crumpling), saat mencoba menemukan dokumen tentang sejarah festival lobak tahunan kota (sebuah acara yang dibatalkan pada tahun 1974 setelah insiden lobak raksasa yang melibatkan ketapel dan jendela kantor walikota), Barnaby secara tidak sengaja menjatuhkan sebuah kotak berdebu berlabel "Peraturan Drainase dan Hal-Hal Lain yang Mungkin Tidak Penting". Di dalamnya, di antara diagram saluran air yang tampak seperti coretan anak kecil dan memo tentang bahaya bebek liar yang terlalu percaya diri, ia menemukan sebuah dokumen perkamen yang rapuh: "Peraturan Kota No. 7B/Sub-pasal Alpukat tentang Pengelolaan Limbah Organik dan Pencegahan Kelicinan Permukaan Publik".
+
+Peraturan itu, yang ditulis dalam bahasa hukum yang begitu berbelit-belit hingga membuat simpul pita Möbius terlihat sederhana, tampaknya tidak relevan. Isinya sebagian besar membahas tentang ukuran maksimum tumpukan kompos alpukat dan denda bagi siapa saja yang membiarkan biji alpukat menggelinding ke jalan umum. Namun, ada satu klausa kecil, tersembunyi di catatan kaki halaman terakhir, yang menyebutkan "penggunaan aditif berbasis *folium siccum* dan *alga viridis* dalam campuran drainase eksperimental". Daun kering dan ganggang hijau. Barnaby merasakan getaran kecil di ujung jarinya, jenis getaran yang biasanya ia rasakan ketika menemukan kesalahan katalogisasi yang sangat kecil atau ketika ia menyadari tehnya sudah dingin. Ini mungkin tidak berarti apa-apa. Tapi di Lower Crumpling, 'tidak berarti apa-apa' sering kali merupakan awal dari sesuatu yang sangat berarti dan sangat merepotkan.
+
+## Sudut Pandang yang Berbeda, Tingkat Obsesi yang Sama
+
+Sementara Barnaby merenungkan Sub-pasal Alpukat, ketegangan di jalanan semakin memuncak.
+
+**Dari Jurnal Agnes Periwinkle (LPKD):** "Hari ini adalah bencana! Mortimer Moss dan gerombolan penggosoknya terlihat berpatroli di dekat Tumpukan Maple Agung di Elm Street. Kehadiran mereka saja sudah mencemari udara dengan aroma cuka yang mengerikan, mengancam kerenyahan daun-daun kesayanganku. Aku melihat salah satu dari mereka *sengaja* mengarahkan selang air ke tepi tumpukan! Vandalisme licin! Ini deklarasi perang. Mereka tidak mengerti seni, keindahan fana dari serpihan musim gugur. Mereka hanya melihat... lendir."
+
+**Dari Log Aktivitas Mortimer Moss (FPKA):** "Operasi 'Sapuan Bersih' di Elm Street pagi ini menghadapi perlawanan tak terduga. Para penimbun daun itu, dipimpin oleh si Nyonya Periwinkle yang obsesif, membentuk barikade manusia di sekitar tumpukan sampah organik mereka. Mereka meneriakkan slogan-slogan tentang 'hak kerenyahan' sementara trotoar di belakang mereka berkilauan berbahaya dengan lapisan ganggang setebal selai kacang. Bukankah mereka sadar bahwa setiap daun yang menyumbat selokan adalah undangan terbuka bagi invasi hijau? Ini bukan tentang estetika, ini tentang keselamatan publik! Satu langkah salah di trotoar itu, dan pergelangan kakimu akan bernasib sama seperti harapan kota ini untuk masa depan yang tidak licin."
+
+**Dari Catatan Harian Barnaby Button:** "Teh pagiku terasa sedikit... berlumut. Mungkin hanya imajinasiku. Menemukan Peraturan 7B/Sub-pasal Alpukat. Sangat menarik, dalam artian bagaimana birokrasi bisa begitu spesifik tentang alpukat namun begitu kabur tentang hal lain. Berharap ini tidak ada hubungannya dengan keributan di luar. Suara sikat kawat dan teriakan tentang 'kerenyahan' mulai mengganggu konsentrasiku pada indeks festival lobak. Mungkin aku perlu penutup telinga. Dan mungkin filter air baru."
+
+## Klimaks di Persimpangan yang Licin dan Berisik
+
+Ketegangan akhirnya meledak pada hari Kamis sore di Persimpangan Willow & Vine, titik terkenal licin bahkan di hari-hari terbaik. LPKD menggelar protes "Pelukan Daun", di mana mereka secara seremonial memeluk tumpukan daun kering terbesar di kota. FPKA melihat ini sebagai provokasi dan meluncurkan "Operasi Pembilasan Akhir", mendekati persimpangan dengan penyemprot air bertekanan tinggi yang diisi larutan anti-ganggang andalan mereka.
+
+Apa yang terjadi selanjutnya akan selamanya dikenang dalam sejarah Lower Crumpling sebagai "Insiden Kerisik dan Cipratan". Anggota LPKD, merasa terancam, mulai melemparkan segenggam daun kering ke arah anggota FPKA, yang membalas dengan semburan larutan berbau tajam. Daun-daun beterbangan seperti konfeti muram, sementara cairan anti-ganggang menciptakan kabut asam yang membuat mata berair dan hidung mengerut. Di tengah kekacauan itu, Barnaby Button muncul, melambai-lambaikan salinan Peraturan 7B/Sub-pasal Alpukat.
+
+"Hentikan!" teriaknya, suaranya nyaris tak terdengar di tengah hiruk-pikuk. "Saya pikir saya tahu apa masalahnya! Ini tentang aditif drainase eksperimental!"
+
+Tidak ada yang mendengarkan. Agnes Periwinkle sibuk mencoba melindungi Tumpukan Maple Agung dari semprotan, sementara Mortimer Moss mengarahkan semprotannya ke sepatu bot Agnes yang tertutup daun. Kekacauan itu begitu absurd, begitu kacau, begitu... Lower Crumpling.
+
+## Kebenaran yang Berbau Teh Herbal
+
+Tepat ketika sebuah kantong penuh daun ek kering hendak bertemu dengan seember larutan cuka pekat di atas kepala Barnaby, sebuah suara melengking memecah keributan. "Hentikan semua ini!"
+
+Itu adalah Walikota Pringle sendiri, berdiri di balkon kantornya yang menghadap persimpangan, wajahnya pucat pasi. Di belakangnya, kepulan asap berwarna aneh membubung dari cerobong asap sebuah bangunan kecil yang sebelumnya tidak terlalu diperhatikan orang: Pabrik Teh Herbal Eksperimental Walikota Pringle.
+
+"Ada... ada sedikit kebocoran," gagap Walikota. "Eksperimen teh terbaru saya, 'Harmoni Hutan Lumut', menggunakan ekstrak ganggang *Chlorella superlativa* langka dan daun Ginkgo Biloba yang dikeringkan secara khusus. Sepertinya... kombinasinya menciptakan residu yang sangat efektif dalam mendorong pertumbuhan ganggang *dan* membuat daun kering menjadi luar biasa... kerisik dan tahan lama. Dan sedikit dari itu bocor ke sistem drainase."
+
+Keheningan menyelimuti persimpangan, hanya dipecahkan oleh suara tetesan terakhir dari penyemprot anti-ganggang dan desahan kolektif dari dua faksi yang bertikai. Jadi, bukan sabotase. Bukan konspirasi daun versus lendir. Hanya teh herbal yang salah resep. Peraturan 7B/Sub-pasal Alpukat? Sama sekali tidak relevan, kecuali jika seseorang berencana membuat kompos alpukat raksasa di tengah jalan.
+
+Barnaby Button hanya bisa menghela napas, melipat kembali dokumen kuno itu. Lower Crumpling kembali normal, atau setidaknya, senormal mungkin bagi kota yang baru saja hampir berperang karena daun kering dan ganggang yang disebabkan oleh teh herbal. LPKD dan FPKA, untuk pertama kalinya dalam sejarah, menemukan musuh bersama: minuman pagi Walikota. Barnaby memutuskan sudah waktunya untuk minum teh. Mungkin chamomile. Pasti bukan sesuatu yang berwarna hijau atau berbau seperti hutan basah.
+
+---
+**Illustration:** "A chaotic street corner in a quaint, slightly gloomy town. Two groups of comically serious-looking people are clashing: one group throwing heaps of dry leaves, the other spraying green goo from backpack sprayers. In the middle, a bewildered librarian in a tweed jacket is trying to show an old scroll (labeled 'Avocado Bylaw') to the oblivious fighters. In the background, smoke puffs from a small, quirky factory labeled 'Mayor Pringle's Experimental Herbal Teas'."

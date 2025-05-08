@@ -1,0 +1,40 @@
+# Isyarat Lembap Komite Genangan
+
+## Hujan yang Tak Pernah Minta Izin
+
+Di Distrik Voronoi Sembilan, hujan bukanlah fenomena cuaca; itu adalah anggota tetap dewan kota yang paling konsisten dan paling tidak populer. Ia datang tanpa diundang, pergi sesuka hati, dan memiliki kebiasaan buruk menumpahkan isi hatinya tepat di tengah acara-acara penting, seperti piknik tahunan Kelompok Apresiasi Lumut atau, yang lebih relevan dengan kisah ini, rapat pleno Komite Perencanaan Genangan Air Tahunan (KPGAT).
+
+KPGAT bukanlah sekumpulan orang iseng. Mereka memikul tanggung jawab monumental: memastikan setiap genangan air yang terbentuk pasca hujan di Distrik Voronoi Sembilan memenuhi standar estetika, kedalaman strategis, dan potensi cipratan artistik yang ditetapkan dalam Anggaran Dasar dan Rumah Tangga (AD/ART) distrik pasal 17, sub-pasal 3b(i), revisi keempat. Pekerjaan ini membutuhkan komunikasi yang presisi, debat yang sengit, dan pemahaman nuansa yang mendalam. Yang menjadi masalah, karena sebuah insiden lokal yang melibatkan ledakan pabrik permen pelega tenggorokan beberapa tahun silam, seluruh anggota komite mengalami alergi akut terhadap pengucapan kata-kata yang mengandung lebih dari dua suku kata secara berurutan. Akibatnya, mereka berevolusi menjadi pakar bahasa non-verbal yang paling fasih sekaligus paling rentan terhadap kesalahpahaman di belahan bumi tersebut.
+
+Rapat hari itu sangat krusial. Mereka harus memutuskan urutan lompatan dan gaya cipratan untuk Kejuaraan Lompat Genangan Sinkronis Distrik yang akan datang. Dan tentu saja, hujan turun sederas-derasnya, seolah langit sengaja ingin menguji batas kesabaran dan kemampuan interpretasi gestur mereka.
+
+## Rapat di Bawah Derasnya Argumen Cair
+
+Bertempat di lapangan parkir Balai Distrik yang kini lebih mirip kolam renang dangkal, empat anggota inti KPGAT berdiri melingkar, air menetes dari ujung hidung dan semangat mereka.
+
+Barnabas Klink, sang ketua komite, adalah pria dengan antusiasme yang meluap-luap, seringkali secara harfiah. Ia mencoba menyampaikan optimismenya mengenai potensi artistik genangan nomor lima (yang terletak persis di bawah saluran air rusak) dengan serangkaian lompatan kecil energik di tempat, mengirimkan gelombang-gelombang mini ke arah anggota lain. Sayangnya, karena cipratan tersebut mengenai wajah Cynthia Prattle tepat saat ia hendak menyarankan sesuatu yang penting (kemungkinan tentang tingkat keasaman air yang ideal untuk efek suara "plok" yang memuaskan), gestur Barnabas diartikan sebagai agresi pasif yang sangat tidak pantas.
+
+Cynthia, yang selalu cemas berlebihan dan memiliki suhu tubuh internal setara dengan ikan Antartika, mulai menggigil hebat. Dalam kamus non-verbal KPGAT yang rumit, menggigil biasanya menandakan penolakan keras atau ancaman untuk memveto proposal. Barnabas, yang melihat Cynthia menggigil setelah ia (tanpa sengaja) menyipratkan air padanya, mengartikannya sebagai deklarasi perang terbuka terhadap proposal genangan nomor lima. Ia membalas dengan menghentakkan kaki lebih keras, menciptakan tsunami skala mikro yang nyaris menumbangkan Reginald Pince-Nez.
+
+Reginald adalah bendahara komite sekaligus pakar presisi. Ia terobsesi dengan sudut dan vektor cipratan. Saat itu, ia sedang berusaha keras mengkomunikasikan ide briliannya tentang lintasan parabola ganda untuk lompatan pembuka menggunakan kedua tangannya, sambil berusaha menjaga kacamatanya agar tidak melorot dan tubuhnya agar tidak tergelincir di atas lapisan tipis alga yang mulai tumbuh di aspal. Kombinasi antara gerakan tangan yang rumit, ekspresi wajah terkonsentrasi yang mirip orang sembelit parah, dan postur tubuh yang terus berubah untuk menjaga keseimbangan, membuatnya tampak seperti sedang mencoba melakukan ritual pemanggilan Kraken level rendah. Esmeralda Flutterby, anggota keempat yang lebih mengandalkan gerakan interpretatif mirip balet air, mengira Reginald sedang menghina gaya lompatan andalannya ("Kupu-kupu Basah Menggapai Pelangi"). Ia membalas dengan serangkaian putaran anggun yang ironisnya justru membuatnya terpeleset dan jatuh dengan bunyi "gedebuk" yang sangat tidak puitis ke dalam genangan terdalam.
+
+Komunikasi telah sepenuhnya runtuh. Barnabas yakin Cynthia ingin merebut kekuasaannya. Cynthia yakin semua orang membencinya karena ia kedinginan. Reginald frustrasi karena tidak ada yang mengerti kejeniusan geometrisnya. Esmeralda sakit hati (dan basah kuyup) karena merasa diejek. Rapat penting itu berubah menjadi pantomim kekacauan basah.
+
+## Saputangan Penyelamat Umat
+
+Di puncak frustrasinya, Reginald melakukan sesuatu yang sangat tidak biasa baginya. Ia mengeluarkan saputangan sutra bermotif aneh dari saku jasnya yang basah – sebuah benda pusaka keluarga yang selalu ia bawa sebagai jimat keberuntungan dan sesekali untuk membersihkan kacamata. Biasanya ia hanya akan menyentuhnya dengan ujung jari. Tapi kali ini, didorong oleh keputusasaan murni, ia mengibaskannya dengan marah ke arah anggota lain seolah-olah itu adalah bendera menyerah, sebelum akhirnya melemparkannya dengan putus asa ke tengah genangan terbesar di antara mereka.
+
+Saputangan itu mendarat dengan lembut di permukaan air, mengapung sejenak, lalu perlahan-lahan terbentang oleh aliran air hujan yang merembes masuk ke serat kainnya. Dan saat itulah keajaiban (atau lebih tepatnya, kebetulan yang sangat spesifik) terjadi.
+
+Motif aneh pada saputangan itu, yang selama ini dianggap Reginald sebagai abstraksi geometris karya pamannya yang eksentrik, ternyata adalah sesuatu yang lain sama sekali. Pamannya, seorang pensiunan ahli hidrologi dengan hobi sampingan mendesain pola tekstil, telah menciptakan diagram koreografi lompat genangan yang sempurna, menggunakan tinta khusus yang hanya akan terlihat jelas ketika basah kuyup pada tingkat kejenuhan tertentu – tingkat yang kebetulan sama persis dengan kondisi hujan hari itu.
+
+Garis-garis, panah-panah, dan simbol-simbol kecil yang rumit kini terlihat jelas di permukaan saputangan yang terbentang: urutan lompatan yang presisi, sudut cipratan yang ideal, bahkan rekomendasi ekspresi wajah untuk setiap gerakan ("alis terangkat penuh tanya saat mendarat di genangan tiga," "senyum simpul misterius saat melakukan putaran balik di genangan tujuh"). Itu adalah solusi sempurna untuk perdebatan mereka, tersembunyi di depan mata, di dalam saku Reginald, menunggu momen basah yang tepat.
+
+Keempat anggota komite terdiam, menatap saputangan itu dengan mulut sedikit terbuka (sebuah pelanggaran ringan terhadap aturan non-verbal mereka, tapi bisa dimaafkan dalam situasi ini). Air hujan terus menimpa mereka, tetapi kini terasa seperti tepuk tangan lembut dari alam semesta atas penemuan brilian yang tidak disengaja itu.
+
+Barnabas perlahan mengangguk, cipratan lembut dari anggukannya adalah tanda setuju. Cynthia berhenti menggigil, kehangatan pemahaman (dan mungkin sedikit hipotermia ringan) menyelimutinya. Esmeralda, masih duduk di genangan, tersenyum lebar, melihat keindahan artistik dalam diagram basah itu. Reginald mendorong kacamatanya ke pangkal hidung, ekspresi kemenangan tenang terpancar di wajahnya yang basah.
+
+Tanpa perlu gestur lebih lanjut, mereka semua tahu apa yang harus dilakukan. Kejuaraan Lompat Genangan Sinkronis Distrik Voronoi Sembilan tahun itu akan menjadi yang paling terstruktur, paling presisi, dan paling tidak disengaja dalam sejarah. Semua berkat sebuah saputangan basah dan ketidakmampuan berkomunikasi secara verbal di tengah hujan lebat. Mungkin, pikir Reginald dalam hati sambil memeras air dari ujung lengan jasnya, ada gunanya juga memiliki paman yang sedikit sinting.
+
+---
+**Illustration:** "Four comically serious people in soggy business attire standing awkwardly in deep puddles during a heavy downpour. One man is enthusiastically splashing, another is shivering violently, a third with glasses is gesturing wildly while trying not to slip, and a fourth has just fallen into a puddle. In the center puddle floats a large, intricately patterned silk handkerchief, the wet patterns clearly forming a complex diagram of arrows and stick figures jumping between puddles."

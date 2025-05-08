@@ -1,0 +1,42 @@
+# Konspirasi Kacang di Sudut Kusam
+
+## Sebuah Geografi Ketidaksengajaan
+
+Di belahan kota yang bahkan aplikasi peta paling canggih pun menyerah dan hanya menampilkan area abu-abu bertuliskan "Mungkin Ada Sesuatu Di Sini?", tersembunyilah sebuah anomali geografis yang dikenal oleh segelintir orang (secara harfiah, mungkin hanya tiga orang, dan salah satunya tidak yakin) sebagai Sudut Kusam. Nama ini tidak resmi. Secara administratif, tempat itu mungkin memiliki kode pos atau nomor zona yang rumit—sesuatu seperti Sektor Pembendungan Vegetasi Minor 7-Gamma—tetapi upaya terakhir untuk memverifikasinya berakhir dengan seorang pegawai arsip kota yang menghilang selama tiga hari di gudang bawah tanah sebelum ditemukan sedang berdebat sengit dengan mesin fotokopi antik mengenai filosofi eksistensi kertas karbon.
+
+Sudut Kusam adalah hasil dari apa yang terjadi ketika tiga rencana tata ruang kota yang berbeda, masing-masing dirancang oleh komite yang tidak pernah berbicara satu sama lain, bertemu di satu titik koordinat. Hasilnya adalah sepetak tanah terlantar berbentuk trapesium yang canggung, diapit oleh dinding belakang pabrik acar yang sudah bangkrut, pagar kawat berkarat milik depo bus yang entah masih beroperasi atau tidak, dan sebuah taman bermain anak-anak yang ayunannya telah dicuri begitu lama sehingga legenda urban setempat mengklaim ayunan itu kini mengorbit Jupiter. Tempat ini adalah monumen bagi ketidaksengajaan birokrasi, sebuah simfoni aspal retak dan rumput liar yang tumbuh dengan semangat pemberontakan pasif.
+
+## Pengamat Tunggal dan Subjek Penelitiannya
+
+Satu-satunya pengunjung reguler Sudut Kusam adalah Reginald Pootle. Reginald bukanlah seorang tunawisma, bukan juga seorang seniman yang mencari inspirasi di tengah keburukan urban, atau agen rahasia yang menunggu kontak (meskipun ia pernah mencoba yang terakhir selama seminggu setelah menonton film mata-mata yang sangat meyakinkan). Reginald adalah seorang pengamat tupai.
+
+Bukan sembarang pengamat tupai. Reginald meyakini bahwa tupai-tupai di Sudut Kusam—populasi yang berjumlah sekitar tujuh ekor pada hari baik, lima pada hari biasa, dan delapan jika Anda menghitung yang ekornya agak aneh—bukanlah sekadar hewan pengerat biasa. Mereka adalah anggota sebuah organisasi rahasia yang sangat terstruktur, dengan hierarki yang rumit, tujuan yang tidak jelas namun pasti jahat, dan obsesi yang tidak wajar terhadap kacang kenari yang tumbuh di satu-satunya pohon yang layak disebut pohon di Sudut Kusam (sebuah pohon oak yang tampak sama lelahnya dengan lanskap sekitarnya).
+
+Reginald menghabiskan sore harinya duduk di satu-satunya bangku taman yang tersisa (yang kakinya satu goyah dan dilapisi lumut yang mencurigakan), mencatat dengan cermat "aktivitas tupai" dalam buku catatan bersampul kulit imitasi. Entrinya tidak seperti catatan naturalis biasa. Alih-alih "Tupai A mengumpulkan kacang," catatannya berbunyi: "Agen 'Ekor Berkedut' terlihat melakukan transfer aset (kemungkinan besar kacang kenari curian) kepada 'Si Cakar Kiri', jelas sebuah manuver untuk mengamankan pengaruh di Kuadran Barat Daya (area dekat tempat sampah yang meluap)."
+
+Pemimpin organisasi tupai ini, menurut Reginald, adalah seekor spesimen besar dengan tatapan mata yang dingin dan bekas luka samar di hidung kirinya, yang ia juluki "Profesor Moriarty Berbulu". Reginald yakin Profesor inilah dalang di balik "Operasi Kenari Besar"—sebuah rencana kompleks yang melibatkan pengumpulan semua kenari sebelum musim gugur tiba, mungkin untuk memicu krisis ekonomi di kalangan populasi burung pipit setempat atau sebagai bagian dari skema yang lebih besar untuk menguasai pasokan remah roti di taman kota.
+
+## Intervensi Birokrasi yang Tak Terhindarkan
+
+Kegelisahan Reginald mencapai puncaknya ketika ia menyaksikan apa yang ia yakini sebagai "latihan militer terkoordinasi" oleh para tupai (yang sebenarnya hanyalah lima tupai yang kebetulan berlari ke arah yang sama karena terkejut oleh suara kaleng jatuh). Merasa bahwa ancaman tupai ini tidak bisa lagi diabaikan, ia menulis surat—surat yang sangat panjang, ditulis tangan dengan huruf kapital semua, dan menyertakan diagram alir yang rumit tentang struktur komando tupai—kepada Balai Kota.
+
+Surat itu, setelah melakukan perjalanan yang membingungkan melalui berbagai departemen (dari Departemen Sanitasi, ke Divisi Pengendalian Hama, lalu secara keliru ke Departemen Urusan Festival Kembang Api), akhirnya mendarat di meja Clarissa Bumble, seorang pegawai junior di Departemen Interaksi Fauna Urban Minor dan Fenomena Tak Terjelaskan Tingkat Rendah. Departemen ini adalah produk sampingan dari reorganisasi birokrasi tahun 1978 yang tidak pernah sepenuhnya dipahami siapa pun, dan tugas utamanya tampaknya adalah menangani keluhan-keluhan yang terlalu aneh untuk departemen lain.
+
+Clarissa membaca surat Reginald dengan perpaduan antara kebingungan dan kelelahan eksistensial yang merupakan standar bagi posisinya. Namun, ada satu frasa dalam surat itu—"aktivitas tupai yang mencurigakan di Sektor 7-Gamma"—yang memicu alarm samar di sistem komputer kuno departemennya. Setelah berkonsultasi dengan manual prosedur setebal bantal (yang sebagian besar halamannya menempel karena tumpahan kopi bertahun-tahun), Clarissa menemukan referensi silang yang aneh.
+
+## Pengungkapan yang Lebih Aneh dari Tupai Itu Sendiri
+
+Ternyata, Sudut Kusam (alias Sektor 7-Gamma) pernah menjadi lokasi "Proyek Nutty", sebuah eksperimen rahasia pemerintah kota dari tahun 1960-an. Tujuannya? Untuk menentukan apakah tupai dapat dilatih menggunakan kode Morse berbasis kedutan ekor untuk menyampaikan pesan rahasia antar taman kota. Proyek ini dibatalkan setelah tiga minggu karena subjek tes terus-menerus mencoba memakan alat transmisi (yang terbuat dari kenari berlapis logam tipis) dan kepala peneliti mengundurkan diri setelah mengklaim bahwa salah satu tupai telah menghipnotisnya untuk menyerahkan dompetnya.
+
+Fakta bahwa area tersebut masih ditandai sebagai "Zona Eksperimental Fauna Aktif (Status Tidak Aktif, Mungkin)" dalam beberapa database usang berarti keluhan Reginald, betapapun gilanya, secara teknis harus diselidiki.
+
+Clarissa mengunjungi Sudut Kusam. Ia menemukan Reginald sedang berbisik instruksi strategis kepada seekor tupai yang sedang sibuk mengubur kacang (tupai itu mengabaikannya). Ia melihat "Profesor Moriarty Berbulu" sedang tidur siang di dahan pohon. Ia mengamati "manuver kompleks" yang ternyata hanyalah tupai-tupai yang saling mengejar tanpa alasan jelas.
+
+## Kesimpulan yang Tidak Memuaskan Semua Pihak
+
+Dalam laporannya, Clarissa dengan hati-hati menulis: "Observasi di Sektor 7-Gamma menunjukkan aktivitas *Sciurus carolinensis* standar. Tidak ada bukti komunikasi terstruktur berbasis kedutan ekor atau konspirasi kenari berskala besar. Namun, satu individu manusia menunjukkan minat yang tidak proporsional terhadap subjek. Merekomendasikan penurunan status zona menjadi 'Area Fauna Urban Biasa (Dengan Pengamat Antusias)'."
+
+Reginald Pootle, tentu saja, menolak laporan itu sebagai upaya penyesatan oleh pemerintah kota yang jelas-jelas berkolusi dengan para tupai. Ia terus mengamati, buku catatannya semakin tebal, yakin bahwa suatu hari nanti dunia akan menyadari kebenaran tentang konspirasi kacang di Sudut Kusam. Para tupai, sementara itu, terus melakukan apa yang tupai lakukan: mencari kacang, mengubur kacang, melupakan di mana mereka mengubur kacang, dan sesekali berlari tanpa tujuan yang jelas. Persis seperti yang diinginkan Profesor Moriarty Berbulu, mungkin. Atau mungkin tidak. Sulit untuk mengatakannya dengan tupai.
+
+---
+**Illustration:** "A slightly disheveled man (Reginald) in a trench coat sits on a wobbly park bench in a grungy, forgotten corner of a city, intensely observing a group of ordinary squirrels. He's holding a notepad filled with overly complex diagrams featuring arrows pointing between squirrels and nuts. One particularly plump squirrel sits on a branch above him, looking down with an expression that could be interpreted as either boredom or profound strategic contemplation. In the background, a bewildered-looking woman in a slightly-too-formal office suit (Clarissa) holds a thick, dusty binder labeled 'Project Nutty - CLASSIFIED (Possibly)' and stares at the scene with utter confusion."

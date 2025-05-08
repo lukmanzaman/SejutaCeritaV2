@@ -1,0 +1,42 @@
+# Invasi Viskositas Tak Diundang
+
+## Prolog Mengenai Ketidaknyamanan yang Melekat
+
+Perumahan Griya Tentram Sejahtera Sentosa Abadi Babak Tiga, sebuah nama yang dipilih oleh komite pemasaran yang tampaknya dibayar per suku kata, sedang mengalami apa yang oleh brosur penjualan mungkin disebut sebagai "tantangan estetika berskala lingkungan". Bagi Budi Santoso, seorang penduduk yang aspirasinya dalam hidup baru-baru ini menyusut menjadi sekadar kemampuan menggoreng tempe tanpa gangguan kosmik, istilah yang lebih tepat adalah "kiamat kecil yang lengket dan berbau agak tengik".
+
+Masalahnya adalah jaring laba-laba. Bukan jaring biasa yang anggun dan efisien karya insinyur berkaki delapan pada umumnya. Oh, tidak. Ini adalah jaring laba-laba versi *upgrade* yang tidak seorang pun minta. Jaring-jaring ini tebal, keperakan dengan nuansa kekuningan yang tidak sehat, dan yang paling mengganggu, memiliki tingkat kelengketan yang melampaui lem super dan rasa bersalah setelah makan sekotak donat sendirian. Dan baunya? Seperti warung gorengan yang sudah tiga hari tidak ganti minyak. Setiap sudut perumahan, dari gagang pintu hingga antena televisi parabola yang sudah karatan (yang anehnya masih dipertahankan warga sebagai simbol status era 90-an), kini terbungkus lapisan sutra berminyak ini.
+
+Budi, memegang spatula sebagai senjata pilihan melawan invasi domestik ini, mencoba membersihkan jaring yang membentang dengan kurang ajar di atas kompornya. Hasilnya adalah spatula yang kini dilapisi zat lengket misterius, dan jaring yang, seolah tersinggung, hanya meregang sedikit sebelum kembali ke posisi semula dengan getaran puas. Usahanya hanya berhasil memindahkan sedikit minyak dari jaring ke spatula, menciptakan keseimbangan baru yang sama sekali tidak membantu.
+
+## Birokrasi, Entomologi Amatir, dan Minyak Goreng Diskon
+
+Keluhan resmi diajukan. Pak Lurah Prabowo, seorang pria yang tampaknya menganggap birokrasi sebagai bentuk seni pertunjukan, menanggapi dengan memberikan Budi Formulir Keluhan Warga Seri JLM-004B (Jaring Laba-laba & Minyak), yang terdiri dari tujuh lembar karbon rangkap lima, menanyakan hal-hal seperti "Apakah frekuensi kemunculan jaring lebih tinggi pada hari Selasa ganjil?" dan "Sebutkan merek minyak goreng terakhir yang Anda gunakan untuk keperluan non-kuliner". Budi menyerah di halaman kedua, ketika pertanyaan mulai menyangkut silsilah laba-laba hingga tiga generasi ke belakang.
+
+Di tengah keputusasaan kolektif warga, muncullah Dr. Arifin Kusuma. Bukan dokter medis, bukan pula doktor filsafat. Gelar "Dr." itu didapatnya dari kursus online kilat tentang "Menjadi Ahli Apa Saja dalam Enam Minggu". Spesialisasinya berganti-ganti tergantung pada krisis lokal terbaru. Minggu lalu dia adalah pakar saluran air mampet; minggu ini, dia adalah entomolog-kuliner terkemuka (setidaknya di bloknya).
+
+"Ini jelas karya *Arachnis Oleosus Glorificus*," umum Dr. Arifin pada pertemuan warga dadakan di pos ronda, sambil menunjuk diagram laba-laba yang ia gambar di belakang kalender bekas bergambar pemandangan gunung. "Spesies baru yang berevolusi karena paparan berlebih terhadap trigliserida rantai panjang, kemungkinan besar dipicu oleh... nah, ini bagian menariknya... Minyak Goreng Cap Jempol Emas!"
+
+Teori Dr. Arifin, yang melibatkan medan kuantum, feromon berbasis lemak, dan kemungkinan konspirasi produsen minyak goreng, disambut dengan campuran antara kekaguman dan kebingungan total. Namun, karena tidak ada teori lain yang lebih baik (selain teori Bu Parmi tentang kutukan arwah penunggu pohon mangga yang ditebang), teori Dr. Arifin diterima sebagai kebenaran sementara. Warga mulai saling melirik curiga, mengingat siapa saja yang baru-baru ini memborong Minyak Goreng Cap Jempol Emas saat diskon besar-besaran di supermarket lokal.
+
+Sementara itu, Dinas Kebersihan Kota mengirim utusannya, Ibu Siti Nurhalimah. Seorang wanita tabah yang wajahnya menunjukkan ekspresi seseorang yang telah melihat terlalu banyak jenis sampah dalam hidupnya. Berbekal semprotan punggung berisi cairan ungu berbau seperti campuran lavender dan ban terbakar, dia menjalankan Prosedur Operasional Standar 7C: Penyemprotan Area Terdampak Fenomena Tak Terklasifikasi. Cairan ungu itu membuat jaring laba-laba sedikit mengkerut sebelum kembali ke kondisi lengket berminyak semula, kini dengan tambahan aroma lavender-ban. Sebelum pergi, Ibu Siti meminta Budi mengisi Formulir Evaluasi Efektivitas Penyemprotan F-78/Sub-bagian Jaring/Minyak/Ungu.
+
+## Titik Terang di Dasar Kaleng Minyak
+
+Budi, didorong oleh keinginan purba untuk menggoreng tempe dan muak dengan formulir, memutuskan melakukan investigasi independen. Mengikuti jejak samar bau minyak goreng tengik yang kini menjadi parfum resmi perumahan, dia mulai memperhatikan pola. Jaring terparah tampak terkonsentrasi di dekat area yang baru-baru ini "difogging" oleh petugas kelurahan – bukan oleh Ibu Siti, tapi oleh tim sukarelawan Pak Lurah sendiri.
+
+Penyelidikan membawanya ke gudang belakang kantor kelurahan. Di sana, di antara tumpukan kursi plastik rusak dan spanduk acara 17 Agustus tahun lalu, Budi menemukan sumber masalahnya. Bukan laba-laba mutan. Bukan konspirasi industri. Bukan pula kutukan arwah. Melainkan tumpukan jeriken kosong Minyak Goreng Cap Jempol Emas dan sebuah alat fogging rakitan yang tampak mencurigakan.
+
+Sebuah memo tulisan tangan Pak Lurah, tertempel di salah satu jeriken, menjelaskan segalanya: "Resep Anti Nyamuk Super Hemat V.2.0 (Sumber: BlogTipsRumahTanggaMurahMeriah.co.blog.net). Bahan: 1 bagian Minyak Goreng Bekas (kalau ada sisa diskonan lebih bagus!), 1/4 bagian Sabun Colek, 2 tetes Ekstrak Serai (opsional, kalau mau wangi). Campur, semprotkan. Dijamin nyamuk K.O.! Catatan: Mungkin sedikit lengket?"
+
+Pak Lurah, dalam upayanya menghemat anggaran pemberantasan nyamuk dan memanfaatkan surplus minyak goreng diskon yang hampir kedaluwarsa (yang dibelinya dalam jumlah masif karena "tidak bisa menolak harga bagus"), telah tanpa sadar menciptakan katalisator jaring super. Minyak goreng murah itu, ketika dipanaskan dan disemprotkan dalam bentuk aerosol, bereaksi secara kimia dengan protein sutra laba-laba biasa, mengubahnya menjadi polimer lengket mengerikan yang kini menghantui Perumahan Griya Tentram Sejahtera Sentosa Abadi Babak Tiga. Semprotan itu tidak membunuh nyamuk; itu hanya membuat mereka tergelincir dan mungkin sedikit bingung. Tapi bagi laba-laba, itu adalah undangan pesta.
+
+## Epilog yang Sedikit Kurang Lengket
+
+Konfrontasi dengan Pak Lurah berlangsung antiklimaks. Setelah serangkaian penyangkalan ("Itu bukan minyak goreng, itu... cairan pelumas serbaguna ramah lingkungan!"), pengalihan isu ("Tapi bukankah inflasi lebih penting?"), dan akhirnya menyalahkan kualitas resep di internet ("Blog itu tidak mencantumkan potensi efek samping pada artropoda!"), Pak Lurah setuju menghentikan program "fogging hemat" ciptaannya.
+
+Masalah jaring laba-laba berminyak tidak langsung hilang. Butuh berminggu-minggu pembersihan manual (yang kini melibatkan lebih banyak sabun colek daripada yang dianggap sehat oleh ahli dermatologi) untuk mengembalikan perumahan ke kondisi normal yang relatif kurang lengket. Dr. Arifin Kusuma dengan cepat merevisi teorinya, kini memperkenalkan *Arachnis Bureaucraticus Idioticus*, spesies yang berkembang karena kebodohan administratif. Ibu Siti Nurhalimah hanya mengangguk paham, lalu menyerahkan Formulir Penutupan Kasus Fenomena Tak Terklasifikasi Z-99/Final kepada Budi.
+
+Budi Santoso akhirnya bisa menggoreng tempenya. Rasanya lezat, renyah, dan yang terpenting, bebas dari kontaminasi sutra laba-laba berminyak. Namun, dia mendapati dirinya kini sedikit gemetar setiap kali melewati lorong promosi minyak goreng di supermarket. Terutama jika merek Cap Jempol Emas sedang diskon. Beberapa trauma memang meninggalkan bekas yang lengket.
+
+---
+**Illustration:** "A suburban neighborhood street ridiculously draped in thick, greasy, yellowish cobwebs smelling faintly of old cooking oil. A man in a stained apron (Budi) tries futilely to scrape a web off his frying pan with a spatula, getting it stuck. In the background, a pompous-looking local official (Pak Lurah) proudly holds a jury-rigged fogging machine made from a jerrycan labeled 'Golden Thumb Cooking Oil', while a stoic cleaning lady (Ibu Siti) sprays a bizarre purple liquid from a backpack sprayer onto another web, looking resigned. A quirky scientist-type (Dr. Arifin) excitedly points at a nonsensical spider diagram drawn on a discarded pizza box."

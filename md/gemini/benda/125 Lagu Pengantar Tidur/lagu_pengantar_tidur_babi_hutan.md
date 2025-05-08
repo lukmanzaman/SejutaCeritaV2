@@ -1,0 +1,44 @@
+# Konser Nokturnal untuk Babi Bersungut
+
+## Tentang Gangguan Harmonis yang Meresahkan
+
+Barnaby Button adalah pria yang hidupnya diatur oleh presisi katalogisasi desimal Dewey dan keheningan absolut yang seharusnya menyertai jam sembilan malam. Sebagai pensiunan kepala bagian katalogisasi arsip langka di Perpustakaan Daerah Lower Crumpling, dunianya adalah tentang urutan, label yang tepat, dan debu yang mengendap secara alfabetis. Jadi, ketika harmoni malamnya yang berharga diganggu, bukan oleh gonggongan anjing liar atau deru motor remaja tanggung yang kebut-kebutan (keduanya sudah masuk dalam katalog mentalnya di bawah sub-kategori "Gangguan Malam Hari, Dapat Diprediksi"), melainkan oleh sesuatu yang sama sekali baru dan tidak terkatalog, Barnaby merasa sangat, sangat terusik.
+
+Gangguan itu datang dalam dua bagian yang secara logis tidak mungkin berpasangan. Pertama, ada melodi. Bukan melodi hingar-bingar, melainkan senandung lembut, berulang, seperti lagu pengantar tidur yang dimainkan oleh seruling yang sedikit fals dan mungkin sedikit basah. Melodi itu, menurut analisis awal Barnaby (dilakukan sambil berbaring kaku di tempat tidur, mata menatap langit-langit dengan intensitas seorang ahli taksonomi yang menemukan spesies baru kecoa), memiliki struktur A-B-A-C yang menenangkan namun repetitif secara mencurigakan.
+
+Bagian kedua, yang mengikuti melodi seperti bassline yang tidak diinginkan, adalah serangkaian suara yang jelas-jelas berasal dari keluarga *Suidae*. Decakan basah, geraman rendah yang puas, dan sesekali, pekikan melengking yang terdengar seperti babi remaja yang baru saja menyadari ironi keberadaannya. Kombinasi lagu pengantar tidur dan konser babi hutan ini begitu absurd sehingga Barnaby awalnya mencurigai kebocoran gas halus atau efek samping dari teh kamomil merek baru yang dibelinya (merek "Tidur Lelap Atau Uang Kembali", yang membuatnya bertanya-tanya tentang prosedur pengembalian dana jika dia benar-benar tertidur lelap).
+
+## Investigasi Awal dan Hipotesis Liar
+
+Keesokan paginya, setelah malam yang hanya menghasilkan tiga jam tidur terfragmentasi (yang segera ia catat dalam jurnal tidurnya dengan kode referensi "Ggn.Nokt.TakDikenal.001"), Barnaby memulai penyelidikan. Misinya: mengidentifikasi, mengkatalog, dan jika mungkin, menghentikan anomali akustik ini.
+
+Petunjuk pertama adalah jejak kaki di petak bunga marigold kesayangannya. Jejak itu jelas bukan milik kucing Nyonya Higgins, tetangga sebelah yang memelihara armada felin dengan nama-nama seperti "Jenderal Cakar" dan "Ratu Meong". Jejak itu besar, terbelah, dan jelas-jelas milik sesuatu yang lebih suka berkubang daripada mengejar benang wol. Babi hutan. Tak diragukan lagi.
+
+Tapi lagu pengantar tidur? Dari mana asalnya? Hipotesis Barnaby berkisar dari yang masuk akal (seorang pekemah ceroboh meninggalkan radio menyala) hingga yang semakin fantastis seiring kadar kafeinnya meningkat. Mungkinkah Nyonya Higgins, dalam upaya memperluas repertoar kucingnya, kini melatih babi hutan untuk membentuk paduan suara nokturnal? Atau, dan ini yang paling menggelitik sisi pustakawannya, mungkinkah ini adalah manifestasi sonik dari legenda lokal yang terlupakan tentang "Roh Hutan Peninabobo"? (Dia segera memeriksa arsip perpustakaan mentalnya dan tidak menemukan entri semacam itu, yang sedikit mengecewakan).
+
+Kecurigaan utamanya tetap tertuju pada Nyonya Higgins. Wanita itu memiliki koleksi kaset musik relaksasi yang mencurigakan banyaknya, dan pernah terdengar menyenandungkan melodi yang mirip saat menyirami tanaman petunianya yang tampak agresif. Barnaby bahkan mulai mengembangkan teori rumit yang melibatkan hipnosis massal babi hutan menggunakan frekuensi subsonik yang disamarkan sebagai lagu anak-anak, mungkin sebagai bagian dari rencana jahat untuk menguasai pasokan truffle lokal. Itu adalah teori yang solid, pikirnya, kecuali bagian "rencana jahat" dan "truffle".
+
+## Penemuan yang Tidak Terduga di Tepi Hutan
+
+Berbekal senter dengan kekuatan setara mercusuar mini dan keberanian yang dipinjam dari bab ketiga buku panduan "Menghadapi Ketidakpastian Sehari-hari", Barnaby memutuskan untuk melakukan ekspedisi malam ke tepi hutan kecil yang membatasi halaman belakang rumahnya. Hutan itu, yang oleh penduduk desa disebut sebagai "Belantara Kecil yang Mungkin Ada Tupainya", biasanya dihindari setelah gelap, lebih karena takut tersandung akar pohon daripada ancaman nyata.
+
+Saat mendekat, melodi itu semakin jelas, begitu pula suara decakan babi yang kini terdengar seperti paduan suara dengkuran puas. Barnaby bergerak sepelan pustakawan yang mencoba menyelinap melewati bagian "Referensi Hening". Dia mengintip dari balik pohon ek tua yang tampak sama lelahnya dengan dirinya.
+
+Apa yang dilihatnya bukanlah Nyonya Higgins yang sedang memimpin orkestra babi, bukan pula roh hutan yang memainkan seruling ajaib. Pemandangannya jauh lebih... biasa, namun tetap absurd. Tersangkut di dahan rendah sebuah pohon maple adalah sebuah pemutar kaset portabel model lama, jenis yang tahan banting dan mungkin bisa selamat dari kiamat nuklir skala kecil. Dari speaker kecilnya mengalun lagu pengantar tidur instrumental yang sama, berulang tanpa henti.
+
+Dan di bawah pohon itu, dalam lingkaran cahaya bulan yang menembus dedaunan, berkumpullah sekelompok babi hutan. Bukan gerombolan liar yang mengancam, melainkan keluarga babi yang tampak sangat santai. Beberapa induk besar mendengkur keras, anak-anak babi yang lebih kecil meringkuk di sisi mereka, beberapa bahkan tampak tersenyum dalam tidur babinya (meskipun Barnaby mengakui ini mungkin interpretasi antropomorfik yang berlebihan). Di sekitar mereka berserakan sisa-sisa buah beri berwarna ungu tua yang tidak dikenal Barnaby.
+
+Tidak ada sekte, tidak ada konspirasi. Hanya pemutar kaset yang terlupakan dan sekelompok babi hutan yang menemukan soundtrack sempurna untuk tidur malam mereka, ditambah camilan penenang gratis.
+
+## Keteraturan Baru yang Aneh
+
+Investigasi lebih lanjut (yang melibatkan sedikit riset online yang canggung tentang "efek musik klasik pada pencernaan babi" dan "beri ungu misterius hutan Crumpling") mengungkapkan kemungkinan besar pelakunya. Seminggu sebelumnya, seorang ahli botani eksentrik dari universitas terdekat dilaporkan tersesat sebentar di Belantara Kecil saat mencari spesimen lumut langka. Pria itu dikenal pelupa dan memiliki kebiasaan mendengarkan musik relaksasi saat bekerja di lapangan. Tampaknya, dalam kepanikan saat bertemu keluarga babi hutan, dia menjatuhkan pemutar kasetnya dan ranselnya (yang berisi persediaan beri penenang eksperimental yang sedang ditelitinya) sebelum melarikan diri. Musik itu, secara tidak sengaja, malah menenangkan babi-babi itu, dan beri-beri itu menyempurnakan efeknya.
+
+Barnaby berdiri di sana, senter di tangan, dihadapkan pada sebuah dilema katalogisasi. Haruskah dia mematikan musik itu, mengembalikan keheningan malam yang "benar", tetapi mungkin mengganggu kedamaian babi-babi (dan berpotensi mengembalikan mereka ke petak marigoldnya)? Atau haruskah dia menerima absurditas ini sebagai bagian baru dari ekosistem lokal?
+
+Dalam momen impulsif yang benar-benar tidak seperti dirinya, Barnaby memilih yang terakhir. Dia bahkan melangkah lebih jauh. Beberapa hari kemudian, menyadari baterai pemutar kaset itu pasti akan habis, dia menyelinap kembali ke hutan dengan satu set baterai baru ukuran D. Dia menggantinya dengan cekatan seorang agen rahasia yang menyabotase jam alarm.
+
+Sejak saat itu, konser nokturnal untuk babi hutan menjadi bagian dari rutinitas malam Lower Crumpling, setidaknya di ujung jalan tempat Barnaby tinggal. Desa tetap tenang, babi hutan tetap damai dan tampak lebih gembul, dan Barnaby? Dia menemukan semacam keteraturan baru dalam kekacauan itu. Dia bahkan mulai membuat catatan tentang variasi dengkuran babi berdasarkan kunci musik lagu pengantar tidur. Hidupnya mungkin tidak lagi sunyi senyap, tetapi setidaknya, gangguan itu sekarang sudah terkatalog dengan rapi di bawah judul: "Simfoni Suidae, Op. 1, untuk Pemutar Kaset dan Beri Ungu". Nyonya Higgins, tentu saja, masih dalam daftar pengawasannya, terutama terkait hilangnya penjepit gula peraknya. Beberapa misteri memang lebih menarik jika dibiarkan tidak terpecahkan.
+
+---
+**Illustration:** "A slightly anxious, meticulously dressed old man (Barnaby Button) stealthily changing the batteries of a rugged, old-fashioned cassette player stuck in a low tree branch in a moonlit forest clearing. Around the base of the tree, several wild boars of various sizes are sleeping peacefully, looking utterly content and blissed out, surrounded by scattered dark purple berries. The scene should feel whimsically absurd and slightly surreal, with exaggeratedly peaceful expressions on the boars' faces."

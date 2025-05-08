@@ -1,0 +1,44 @@
+# Hidrasi Hegemonik Pensil Patriotik
+
+## Sebuah Epidemi Minor di Koridor Tiga
+
+Semua bermula, seperti kebanyakan hal penting yang tidak pernah tercatat dalam buku sejarah atau notulen rapat komite sekolah, di dekat dispenser air galon di koridor tiga Sekolah Menengah Harapan Jaya Bangsa Sentosa. Dispenser itu sendiri adalah sebuah monumen ketidakistimewaan: plastik putih pudar yang sedikit menguning di bagian tombol biru (air dingin) dan merah (air panas yang tidak pernah benar-benar panas), dihiasi bercak-bercak misterius yang diduga bekas tumpahan kopi guru atau jejak seni abstrak siswa iseng. Di atasnya bertengger galon air merek "Sumber Sehat Sejahtera", yang namanya terdengar seperti slogan kampanye politik yang gagal.
+
+Adalah Budi Hartono, seorang siswa kelas dua yang dikenal lebih karena kebiasaannya menggigiti ujung pensil daripada prestasi akademisnya, yang pertama kali menyadari ada sesuatu yang janggal. Bukan janggal dalam artian "hantu penjaga sekolah muncul dari keran", melainkan janggal dalam skala yang jauh lebih personal dan, terus terang, tidak berguna.
+
+Hari itu, setelah sesi Matematika yang menguras mental tentang probabilitas katak melompat ke dalam sumur (sebuah skenario yang tampaknya sangat relevan dengan kehidupan sehari-hari menurut kurikulum nasional), Budi merasa haus. Sambil berjalan gontai ke dispenser, ia tanpa sadar menggigiti ujung pensil "Pena Patriotik 2B" – pensil standar keluaran pemerintah yang dibagikan gratis di awal tahun ajaran, terkenal karena kayunya yang mudah terkelupas dan isinya yang gampang patah.
+
+Ia menekan tombol biru, mengisi gelas plastiknya yang sedikit penyok, dan meneguk airnya. Seketika, selama kurang lebih tujuh koma tiga detik, Budi mendapati dirinya mampu memahami secara akurat apa yang dipikirkan oleh seekor cicak yang sedang merayap di langit-langit koridor. Pikiran cicak itu, sayangnya, hanya berkisar pada "lalat... lalat... eh, debu... lalat?". Lalu, kemampuan itu lenyap secepat datangnya, meninggalkan Budi dengan rasa haus yang masih tersisa dan kebingungan ringan. "Aneh," gumamnya, lalu kembali ke kelas, melupakan kejadian itu sejenak demi menghadapi teror pelajaran Bahasa Indonesia tentang majas ironi.
+
+## Fenomena Air dan Grafit
+
+Kejadian aneh Budi mungkin akan terlupakan selamanya jika tidak terjadi lagi keesokan harinya, dan hari berikutnya. Selalu polanya sama: gigit pensil "Pena Patriotik 2B", minum air dari dispenser koridor tiga, lalu mengalami kemampuan super singkat yang sama sekali tidak relevan. Suatu kali ia bisa merasakan arah angin dengan presisi luar biasa hanya dengan cuping telinga kirinya. Di lain waktu, ia tiba-tiba fasih berbahasa Isyarat Gorila Dataran Rendah selama lima detik.
+
+Budi mulai curiga. Awalnya ia menyalahkan air dispenser. Mungkin mengandung mineral aneh? Atau jangan-jangan sabotase dari sekolah saingan yang iri dengan prestasi tim debat Harapan Jaya Bangsa Sentosa (yang sebenarnya biasa-biasa saja)? Ia mencoba minum air dari keran toilet (rasanya seperti besi tua), air dari kantin (terlalu manis), bahkan air hujan yang ditampung di tutup tempat sampah (tidak direkomendasikan). Tidak ada efek.
+
+Lalu ia mencoba menggigit pensil lain – pensil mekanik impor milik temannya, pensil warna adiknya, bahkan krayon lilin (yang meninggalkan rasa tidak enak di mulut). Tidak ada hasil. Hanya kombinasi spesifik antara pensil "Pena Patriotik 2B" dan air dari dispenser koridor tiga yang memicu fenomena absurd ini.
+
+Sementara itu, tanpa sepengetahuan Budi, siswa lain mulai mengalami hal serupa, meskipun dengan efek yang berbeda-beda. Siti, misalnya, setelah ritual pensil-dan-air yang sama, mendadak bisa melihat spektrum warna ultraviolet pada bunga sepatu di taman sekolah selama beberapa detik. Joko mendapati dirinya bisa bersiul mundur dengan nada sempurna. Agus, seorang wirausahawan muda yang oportunistik, menyadari bahwa setelah kombinasi tersebut, ia bisa menebak dengan akurasi 70% berapa jumlah kancing yang dimiliki oleh orang yang baru saja ia ajak bicara.
+
+Rumor mulai beredar. Ada yang bilang airnya "berenergi", ada yang mengklaim dispenser itu adalah peninggalan alien, ada pula yang menyalahkan MSG di jajanan kantin. Ibu Ratmi, perawat sekolah yang selalu siap sedia dengan minyak kayu putih dan saran "banyak istirahat", mendiagnosisnya sebagai "stres ujian kolektif". Pak Daryanto, guru Fisika yang berdedikasi, mencoba mengukur "radiasi anomali" di sekitar dispenser menggunakan kompas dan sendok garpu, namun tidak menemukan apa-apa selain sedikit medan magnet dari kabel listrik di dinding.
+
+## Konspirasi Tumpul Ujung Pensil
+
+Agus, dengan insting bisnisnya yang tajam (dan kini didukung kemampuan menghitung kancing), segera menyadari pola sesungguhnya. Bukan airnya saja, bukan pensilnya saja, tapi *kombinasi* keduanya. Dan yang terpenting, hanya pensil "Pena Patriotik 2B" yang berfungsi. Pensil-pensil ini, yang biasanya dianggap remeh dan sering hilang, mendadak menjadi komoditas panas.
+
+Agus memulai operasi pasar gelap skala kecil di belakang toilet pria. Ia menukar "Pena Patriotik 2B" yang masih utuh dengan jajanan kantin, contekan PR, atau bahkan janji tidak akan membocorkan rahasia kecil teman-temannya. "Pasokan terbatas, efek eksklusif!" begitu slogannya. Koridor tiga mendadak ramai, bukan karena antre air minum, tapi karena transaksi bisik-bisik melibatkan pensil pemerintah.
+
+Pak Guntur, Wakil Kepala Sekolah bidang Kesiswaan yang memiliki obsesi aneh pada kerapian baris-berbaris dan peraturan tak tertulis, mulai curiga melihat keramaian ini. Namun, fokusnya salah arah. Ia mengira ini adalah bentuk baru perjudian atau penyebaran pamflet ilegal. Ia mengeluarkan surat edaran baru: "Dilarang Berkerumun Lebih dari Tiga Orang di Dekat Fasilitas Air Minum Sekolah Tanpa Izin Tertulis". Peraturan ini, tentu saja, sama sekali tidak efektif dan hanya menambah tumpukan kertas di meja administrasi.
+
+Kebenaran di balik fenomena ini, seperti banyak hal dalam birokrasi, ternyata jauh lebih membosankan dan tidak sengaja daripada teori konspirasi mana pun. Puluhan tahun lalu, sebuah departemen pemerintah yang kini sudah bubar pernah menjalankan proyek percontohan rahasia untuk menambahkan *tracer* kimia non-radioaktif ke dalam grafit pensil standar. Tujuannya? Entah untuk melacak distribusi alat tulis gratis, memantau kebiasaan mencatat siswa, atau mungkin sekadar iseng karena ada sisa anggaran di akhir tahun fiskal. Proyek itu gagal total dan dilupakan, namun sisa batch pensil dengan formula aneh itu entah bagaimana masih beredar dan sampai ke Sekolah Menengah Harapan Jaya Bangsa Sentosa.
+
+Secara kebetulan yang luar biasa, komposisi mineral unik dalam air "Sumber Sehat Sejahtera" yang dipasok *khusus* untuk dispenser koridor tiga (karena tender pengadaan yang rumit dan melibatkan ipar jauh seorang pejabat) bereaksi dengan *tracer* kimia dalam pensil tersebut. Reaksi ini, yang tidak pernah diprediksi oleh siapa pun, menyebabkan gangguan neurologis super singkat dan acak pada siapa saja yang mengonsumsi kombinasi tersebut. Efeknya bervariasi karena perbedaan metabolisme dan, mungkin, keberuntungan kosmik semata. Semuanya adalah produk sampingan dari ketidakefisienan birokrasi dan kebetulan geologis.
+
+## Epilog di Ujung Galon
+
+Fenomena aneh ini berakhir secepat dimulainya. Suatu Senin pagi, galon "Sumber Sehat Sejahtera" di koridor tiga diganti dengan merek baru, "Tirta Murni Barokah", karena perusahaan lama bangkrut akibat salah urus. Pada saat yang sama, stok pensil "Pena Patriotik 2B" di gudang sekolah habis dan digantikan dengan merek baru yang lebih murah dan lebih mudah patah, "Cerdas Ceria 2B".
+
+Siswa yang mencoba ritual lama mereka mendapati tidak ada lagi efek aneh. Tidak ada lagi pemahaman bahasa cicak, penglihatan ultraviolet, atau kemampuan menghitung kancing. Kehidupan kembali normal, atau setidaknya senormal mungkin di sebuah sekolah menengah. Agus meratapi tumpukan pensil "Pena Patriotik 2B" miliknya yang kini tidak berharga. Budi kembali menggigiti pensil barunya, hanya menyisakan serpihan kayu dan rasa hampa. Koridor tiga kembali sepi, hanya menyisakan dispenser baru yang berkilau steril dan cicak di langit-langit yang pikirannya kembali menjadi misteri pribadi. Alam semesta, tampaknya, telah selesai bermain-main untuk saat ini.
+
+---
+**Illustration:** "A slightly stressed Indonesian student nervously chewing on the end of a generic-looking pencil while standing next to a mundane office water cooler. In a thought bubble above the student's head, a confused-looking gecko is thinking '...flies...? ...dust...?'. The scene should have a slightly absurd, bureaucratic feel, maybe with a nonsensical school poster in the background."

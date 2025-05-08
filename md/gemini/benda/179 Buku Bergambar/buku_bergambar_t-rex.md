@@ -1,0 +1,48 @@
+# Reptil Raksasa Riang Gembira
+
+## Bab Satu: Di Mana Pensil Lebih Tajam dari Gigi
+
+Barnaby Buttercup adalah seorang pria yang menjalani hidupnya dengan presisi seorang pembuat jam tangan Swiss yang menderita gangguan obsesif-kompulsif ringan dan alergi debu akut. Profesinya adalah ilustrator buku anak-anak, sebuah bidang yang, berlawanan dengan kepercayaan umum, membutuhkan tingkat ketelitian yang menyaingi perencanaan invasi skala kecil ke negara tetangga yang sedikit menyebalkan. Proyek terbarunya, yang kini memasuki minggu ke-delapan belas dari jadwal enam minggu yang optimis secara kriminal, adalah buku berjudul *Terry si Tiranosaurus Toleran*.
+
+Judul ini, harus diakui, adalah produk kompromi antara Barnaby (yang awalnya mengusulkan *Studi Anatomi Kadal Tyrannosaurus dalam Konteks Perilaku Sosial Prasejarah Hipotetis*) dan editornya, Fiona Ficklebottom, yang berpendapat bahwa anak-anak lebih menyukai aliterasi daripada akurasi paleontologis. Barnaby, setelah perdebatan sengit selama tiga jam melalui email yang melibatkan lampiran jurnal ilmiah dan diagram tulang panggul dinosaurus, akhirnya mengalah. Namun, dia bersumpah dalam hati bahwa Terry, meskipun toleran, akan menjadi T-Rex paling akurat secara anatomis yang pernah menghiasi halaman buku bergambar—lengkap dengan jumlah gigi yang tepat, postur yang benar secara ilmiah (tidak diseret ekornya seperti monster film murahan tahun 50-an), dan, atas desakan Fiona, sebuah topi pesta kerucut berwarna pelangi yang tampak janggal di atas kepalanya yang sebesar mobil sedan kecil.
+
+Rutinitas Barnaby adalah simfoni keteraturan. Pukul 06:17, alarm berbunyi (nada deringnya adalah rekaman suara paus bungkuk, yang menurutnya menenangkan). Pukul 06:25, yoga peregangan selama tepat 12 menit. Pukul 06:37, sarapan oatmeal tanpa gula dengan tujuh buah kismis (tidak lebih, tidak kurang). Pukul 07:00 tepat, dia duduk di meja gambarnya, di bawah tatapan menghakimi koleksi penghapus pensil antiknya, siap untuk bergulat dengan tantangan eksistensial hari itu: bagaimana cara menggambar senyum ramah pada rahang yang dirancang untuk meremukkan tulang.
+
+## Bab Dua: Bayangan Keraguan dan Jejak Kaki Misterius (Mungkin)
+
+Semuanya dimulai pada suatu Selasa sore yang biasa-biasa saja, ketika Barnaby sedang berjuang keras menentukan gradasi warna hijau yang tepat untuk sisik di punggung Terry. Haruskah hijau lumut kusam, menyiratkan kehidupan yang keras di hutan Cretaceous? Atau hijau limau cerah, menunjukkan disposisi ceria yang tidak biasa untuk predator puncak? Saat itulah dia merasakannya—getaran samar di lantai. Terlalu ritmis untuk truk sampah, terlalu berat untuk tetangga lantai atas yang hobi aerobik dengan sepatu bot ski.
+
+Lalu ada bayangan. Sesuatu yang besar dan berbentuk aneh melintas cepat di luar jendela apartemennya di lantai tiga. Barnaby, yang refleksnya diasah oleh bertahun-tahun menghindari tumpahan tinta India, melompat dari kursinya dan berlari ke jendela, nyaris menabrak tumpukan buku referensi tentang flora Zaman Kapur. Tidak ada apa-apa di sana kecuali langit kelabu London yang biasa dan burung merpati yang tampak bosan.
+
+"Aneh," gumam Barnaby pada dirinya sendiri, atau lebih tepatnya pada kaktus di ambang jendela yang dia beri nama 'Spike'. "Sangat aneh."
+
+Keesokan harinya, keanehan itu meningkat. Tanaman pakis kesayangannya di balkon, 'Ferninand', ditemukan gepeng seperti panekuk yang malang. Tidak ada tanda-tanda angin kencang. Lalu, saat dia sedang menelepon Fiona untuk berdebat (lagi) tentang apakah Terry harus memakai dasi kupu-kupu selain topi pesta ("Itu akan merusak siluet aerodinamisnya!" protes Barnaby), dia mendengar suara gemuruh rendah dari suatu tempat di dalam gedung. Seperti perut raksasa yang keroncongan, atau mungkin sistem pipa ledeng yang sangat tidak bahagia.
+
+Kecurigaan mulai merayap ke dalam pikiran Barnaby yang biasanya teratur seperti lumut pada batu lembab. Mungkinkah...? Tidak, itu tidak masuk akal. Tapi... mungkinkah Terry, ciptaannya sendiri, entah bagaimana... bermanifestasi? Pikiran itu absurd, tentu saja. Sama absurdnya dengan T-Rex memakai topi pesta. Tapi Barnaby adalah pria yang memperhatikan detail. Dan detail-detail aneh ini mulai menumpuk seperti tagihan kartu kredit setelah liburan yang gegabah.
+
+Dia mulai memeriksa ilustrasinya dengan intensitas baru. Warna mata Terry—apakah dia secara tidak sadar menggambarnya dengan kilatan nakal yang menyeramkan? Pola sisiknya—apakah ada pesan tersembunyi di dalamnya, seperti kode Morse prasejarah? Dia bahkan menghabiskan satu sore penuh mencoba menerjemahkan suara gemuruh pipa menjadi bahasa dinosaurus hipotetis menggunakan aplikasi penerjemah online yang meragukan. Hasilnya sebagian besar omong kosong, kecuali satu frasa yang diterjemahkan sebagai "lebih banyak kue tar, tolong". Ini sangat mengganggu Barnaby, karena dia baru saja membeli selusin kue tar buah untuk dirinya sendiri.
+
+## Bab Tiga: Tersangka Utama dan Teori Konspirasi Kadal
+
+Pikiran Barnaby, yang kini berputar lebih cepat dari mesin cuci yang kelebihan muatan, mulai mencari penjelasan rasional—atau setidaknya, penjelasan yang melibatkan makhluk hidup selain karakter ciptaannya. Fokusnya segera tertuju pada Nyonya Higginsbottom, tetangga sebelahnya yang eksentrik. Nyonya Higginsbottom adalah seorang wanita paruh baya yang berkomunikasi terutama melalui teriakan bernada tinggi dan memelihara seekor iguana peliharaan bernama 'Godzilla Junior', yang ukurannya lebih mirip Godzilla Senior dan memiliki tatapan dingin yang bisa membekukan lahar.
+
+Mungkinkah Godzilla Junior yang bertanggung jawab atas tanaman gepeng? Mungkinkah suara gemuruh itu adalah dengkuran reptil raksasa itu? Barnaby mencoba menginterogasi Nyonya Higginsbottom, tetapi percakapan itu dengan cepat berubah menjadi monolog satu jam tentang manfaat teh herbal chamomile untuk pencernaan iguana dan teori konspirasi yang melibatkan pemerintah yang diam-diam mengganti gula di minuman bersoda dengan serbuk gergaji. Barnaby mundur perlahan, tidak lebih bijaksana dari sebelumnya, tetapi dengan pengetahuan baru yang tidak diinginkan tentang sistem pencernaan reptil.
+
+Kegagalannya menemukan penjelasan yang memuaskan hanya memperkuat kecurigaan awalnya. Dia mulai melihat tanda-tanda di mana-mana. Noda lumpur berbentuk aneh di keset depan pintunya (jelas jejak kaki T-Rex). Kucingnya, Chairman Meow, yang tiba-tiba menolak tidur di dekat jendela (jelas merasakan kehadiran predator). Bahkan iklan di televisi tentang sereal sarapan baru yang "mengandung raungan rasa" tampak seperti pesan tersembunyi.
+
+Dia memutuskan tindakan drastis diperlukan. Malam itu, dia membangun benteng pertahanan di ruang tamunya menggunakan bantal sofa, ensiklopedia tebal, dan dua lampu lantai. Dia mempersenjatai dirinya dengan penggaris logam panjang dan semprotan fiksatif gambar (dia tidak yakin apa efeknya pada T-Rex, tapi baunya sangat menyengat). Dia menempatkan kue tar buah sebagai umpan di tengah ruangan. Lalu dia menunggu, jantungnya berdebar seperti drum solo yang panik.
+
+## Bab Empat: Kebenaran yang Mengecewakan dan Topi yang Menggantung
+
+Malam berlalu dengan lambat dan menegangkan. Setiap derit lantai, setiap suara dari jalanan, membuat Barnaby melompat. Dia menghabiskan sebagian besar malam bersembunyi di balik sofa, sesekali mengintip melalui celah di antara bantal, penggaris teracung.
+
+Menjelang fajar, sumber suara gemuruh akhirnya terungkap. Itu adalah mesin pengering pakaian baru Nyonya Higginsbottom, yang tampaknya memiliki siklus putaran yang meniru gempa bumi kecil. Bayangan besar di luar jendela? Itu adalah balon promosi berbentuk hotdog raksasa dari toko daging lokal yang talinya putus dan tersangkut di antena TV gedung seberang selama beberapa jam sebelum akhirnya terbang menjauh. Dan Ferninand yang gepeng? Barnaby, dalam analisis post-mortem yang cermat terhadap ingatannya yang panik, menyadari bahwa dialah yang secara tidak sengaja menjatuhkan tumpukan buku *Ensiklopedia Jamur Beracun* ke atasnya saat berlari ke jendela tempo hari.
+
+Barnaby duduk di tengah bentengnya yang runtuh, dikelilingi remah-remah kue tar (dia memakannya sendiri sekitar pukul 3 pagi karena stres). Dia merasa sangat, sangat konyol. Tentu saja tidak ada T-Rex. Dia hanyalah seorang ilustrator yang terlalu banyak bekerja, terlalu banyak kafein, dan terlalu banyak imajinasi. Dia tertawa getir, suara yang kering seperti tulang dinosaurus di padang pasir.
+
+Saat itulah matanya menangkap sesuatu di luar jendela. Di sana, tersangkut dengan jelas di antena TV gedung seberang—tempat balon hotdog itu tersangkut kemarin—adalah sebuah topi pesta kerucut berwarna pelangi. Topi yang persis sama dengan yang susah payah dia gambar di kepala Terry si Tiranosaurus Toleran.
+
+Barnaby menatap topi itu lama sekali. Angin pagi yang sejuk meniup tirai jendelanya. Mungkin, pikirnya, hanya mungkin, Terry memang toleran. Cukup toleran untuk sekadar meminjam topinya sebentar. Atau mungkin dia hanya perlu liburan panjang. Sangat panjang. Dan mungkin beralih menggambar sesuatu yang lebih aman. Seperti batu. Batu tidak punya topi pesta. Biasanya.
+
+---
+**Illustration:** "A highly detailed, anatomically correct T-Rex (albeit wearing a ridiculously small, brightly colored party hat) awkwardly attempting to sneak a fruit tart off a plate sitting on a windowsill of a third-floor apartment, while a nervous illustrator peeks from behind a sofa barricade made of encyclopedias and pillows inside the room. The style is whimsical but slightly unsettling, capturing the absurdity and paranoia."

@@ -1,0 +1,74 @@
+# Riwayat Wangi Penyelesaian Sengketa Antar Tetangga
+
+Di Desa Keseleo Lidah, tempat matahari bersinar dengan intensitas yang agak membingungkan dan ayam berkokok dalam tiga nada minor yang berbeda, komunikasi verbal dianggap sebagai pemborosan air liur yang tidak perlu. Warga desa lebih memilih metode yang jauh lebih efisien dan, menurut mereka, lebih beradab: Bahasa Gosok Universal, atau yang secara lokal dikenal sebagai *Balmseologi Terapan*. Ini adalah sistem komunikasi non-verbal yang rumit, melibatkan aplikasi strategis berbagai jenis balsem gosok di titik-titik tubuh tertentu, yang aromanya kemudian diinterpretasikan sebagai pesan kompleks.
+
+## Bab Satu: Perkenalan pada Aroma Tutur
+
+Di jantung desa, di bawah pohon beringin yang daunnya selalu terlihat sedikit curiga, duduklah Pak Sobari, sesepuh desa dan ahli *Balmseologi* yang tak tertandingi. Jemarinya, yang keriput namun lincah, dengan cekatan mengoleskan setitik Balsem Cap Kipas Angin Rusak di pelipis kirinya. Gerakan ini, dalam leksikon *Balmseologi*, adalah ungkapan standar untuk "Saya sedang berpikir keras tentang makna filosofis dari cicak yang jatuh tapi tidak gepeng."
+
+Di seberangnya, Jeng Tuminah, pemilik warung 'Sedia Segala Macam Aroma Kehidupan', merespons dengan menggosokkan Balsem Aroma Melati Kuburan di pergelangan tangan kanannya. Ini bukan berarti dia setuju atau tidak setuju dengan perenungan filosofis Pak Sobari. Tidak, ini adalah cara sopan untuk mengatakan, "Kopi Anda sudah siap, Pak, tapi gulanya agak menggumpal karena kelembaban eksistensial pagi ini."
+
+Komunikasi di Keseleo Lidah adalah simfoni aroma dan gestur yang halus. Salah mengoleskan Balsem Cap Naga Ngambek di lutut alih-alih di siku bisa mengubah permintaan tolong membetulkan genteng bocor menjadi ajakan duel gulat tradisional menggunakan sayur lodeh sebagai senjata. Kesalahan semacam ini sering terjadi, terutama di kalangan generasi muda seperti Agus Cepirit, yang pemahamannya tentang *Aroma Tutur* masih setara dengan kemampuan bayi memahami teori relativitas umum.
+
+Agus pagi itu sedang berusaha menyampaikan kepada ayahnya bahwa ia ingin meminjam sepeda motor untuk kencan dengan Sumi Kembang Desa. Alih-alih menggunakan Balsem Wangi Cinta Pertama (olesan lembut di dada kiri), ia secara keliru mengambil Balsem Pengusir Nyamuk Cap Tapir Galau dan menggosokkannya dengan kasar di belakang telinga. Ayahnya, seorang praktisi *Balmseologi* konservatif, menginterpretasikan ini sebagai pernyataan pemberontakan terbuka dan ancaman untuk bergabung dengan sirkus keliling sebagai penyeimbang bola-bola durian. Akibatnya, Agus dihukum membersihkan kandang bebek selama seminggu penuh, sementara Sumi Kembang Desa akhirnya pergi ke pasar malam bersama tukang reparasi radio keliling yang kebetulan mahir mengoleskan Balsem Cap Keharmonisan Rumah Tangga di punggung tangannya.
+
+Narator, yang kebetulan adalah seekor kucing kampung dengan kecenderungan mengamati dan sedikit kemampuan telepatik terbatas (hanya bisa membaca pikiran tentang ikan asin), seringkali bingung dengan kerumitan ini. Mengapa tidak bicara saja? Tapi kemudian, melihat bagaimana Pak Sobari bisa menenangkan keributan antar pedagang pasar hanya dengan mengoleskan Balsem Dingin Cap Kutub Selatan Meleleh di kedua bahunya secara bersamaan, si kucing mulai berpikir mungkin ada gunanya juga sistem ini. Efisien, walau kadang berbau sangat menyengat.
+
+## Bab Dua: Krisis Balsem dan Konsekuensi Aromatiknya
+
+Masalah besar dimulai ketika pasokan Balsem Cap Kipas Angin Rusak—balsem standar untuk pemikiran mendalam dan kontemplasi tingkat menengah—mulai menipis di warung Jeng Tuminah. Ini bukan sekadar kelangkaan produk biasa; ini adalah krisis komunikasi fundamental bagi Desa Keseleo Lidah. Tanpa balsem tersebut, bagaimana warga bisa mengekspresikan keraguan intelektual mereka? Bagaimana mereka bisa merenungkan misteri mengapa kaus kaki selalu hilang sebelah di mesin cuci?
+
+Pak Sobari mencoba mengatasinya dengan menyarankan penggunaan Balsem Otot Cap Badak Bercula Satu sebagai pengganti sementara. Namun, aroma balsem ini terlalu agresif. Ketika seorang warga mencoba menggunakannya untuk mengekspresikan kebingungan tentang jadwal ronda malam, ia malah secara tidak sengaja menantang kepala desa untuk adu panco menggunakan tiang listrik sebagai meja. Situasi menjadi tegang. Aroma perselisihan—campuran tajam antara Balsem Otot dan Balsem Anti Masuk Angin Cap Jahe Kesepian—mulai menyelimuti desa.
+
+Jeng Tuminah, merasakan potensi kekacauan aromatik, mencoba menenangkan suasana dengan menyemprotkan Balsem Semprot Aroma Laut Tenang (produk baru yang meragukan) di sekitar warungnya. Sayangnya, efeknya justru sebaliknya. Beberapa warga yang alergi terhadap aroma laut sintetis mulai bersin-bersin tak terkendali. Dalam *Balmseologi*, bersin berulang kali saat mencium aroma laut artifisial adalah deklarasi perang terhadap semua jenis kerang-kerangan. Nelayan desa, yang ekonominya bergantung pada kerang hijau ajaib yang bisa bernyanyi lagu dangdut, merasa tersinggung berat.
+
+Agus Cepirit, dalam upaya untuk memperbaiki reputasinya setelah insiden sepeda motor, mencoba menengahi. Ia ingat pernah membaca di buku *Balmseologi* tingkat pemula bahwa mengoleskan Balsem Hangat Cap Kompor Meleduk di pusar adalah gestur permintaan maaf universal. Namun, ia lupa detail krusial: gestur itu hanya berlaku jika dilakukan sambil berdiri dengan satu kaki dan menirukan suara burung perkutut. Agus melakukannya sambil duduk dan bersiul lagu pop terbaru. Akibatnya, ia secara tidak sengaja menyatakan bahwa seluruh perselisihan itu disebabkan oleh konspirasi alien kadal yang menyamar sebagai penjual tahu bulat.
+
+Ketegangan di desa mencapai puncaknya. Pak Sobari menyadari bahwa tindakan drastis diperlukan. Ia mengumumkan akan diadakannya *Sesi Gosok Bersama Darurat* di alun-alun desa saat bulan purnama berikutnya. Ini adalah ritual kuno yang hanya dilakukan dalam situasi krisis komunikasi terparah.
+
+## Bab Tiga: Persiapan Menuju Sesi Gosok Bersama
+
+Persiapan *Sesi Gosok Bersama Darurat* bukanlah perkara mudah. Setiap keluarga ditugaskan membawa jenis balsem spesifik yang mewakili peran dan status mereka dalam komunitas. Keluarga petani membawa Balsem Cap Cangkul Terbang (untuk kesuburan dan kerja keras). Keluarga nelayan membawa Balsem Aroma Amis Tapi Jujur (untuk keberanian menghadapi laut dan ikan cerewet). Para guru membawa Balsem Cap Buku Tulis Kebanjiran (untuk kebijaksanaan dan kesabaran menghadapi murid yang bertanya kenapa langit biru tapi krayonnya warna ungu).
+
+Jeng Tuminah bertugas memastikan distribusi balsem berjalan lancar, sebuah tugas logistik yang rumit mengingat preferensi aroma pribadi setiap warga. Ia harus memastikan Bu Parmi yang sensitif tidak duduk di dekat Pak Bejo yang gemar menggunakan Balsem Bawang Putih Tunggal Ekstra Pedas sebagai deodoran. Ia juga harus menyembunyikan semua Balsem Cap Tapir Galau dari jangkauan Agus Cepirit.
+
+Pak Sobari sendiri menghabiskan waktu berhari-hari bermeditasi di bawah pohon beringin, hanya mengoleskan setitik kecil Balsem Netral Cap Udara Pagi di ujung hidungnya. Ia sedang merancang koreografi gosokan massal yang diharapkan dapat menyelaraskan kembali frekuensi aromatik desa. Koreografi ini melibatkan gerakan menggosok yang sinkron, pola pernapasan yang teratur, dan pada puncaknya, aplikasi serentak Balsem Legendaris Cap Harmoni Semesta (yang konon dibuat dari embun pagi di puncak gunung keramat dan air mata buaya yang bertobat).
+
+Sementara itu, Agus Cepirit, merasa bertanggung jawab atas sebagian kekacauan, memutuskan untuk melakukan penebusan. Ia mendengar desas-desus tentang sebuah gua tersembunyi di balik air terjun Pelangi Kecewa, tempat tumbuhnya tanaman langka *Gosokia Balsamica*, bahan utama Balsem Cap Kipas Angin Rusak yang hilang. Dengan berbekal tekad bulat dan sebotol Balsem Anti Nyamuk (kali ini digunakan dengan benar di pergelangan kaki), ia berangkat dalam misi berbahaya untuk memulihkan pasokan balsem krusial tersebut.
+
+Perjalanannya penuh liku. Ia harus melewati hutan yang dijaga oleh monyet-monyet yang hanya bisa berkomunikasi melalui lemparan kulit pisang (bahasa non-verbal versi primata). Ia harus menyeberangi sungai yang airnya beraroma seperti Balsem Tolak Angin kadaluarsa. Akhirnya, ia tiba di gua tersebut. Di dalamnya, alih-alih tanaman *Gosokia Balsamica*, ia menemukan sebuah mesin aneh yang berdengung pelan, dengan label bertuliskan "Mesin Sintesis Aroma Balsem - Properti PT Aroma Jadi Jaya". Ternyata, kelangkaan balsem itu bukan karena bencana alam, tapi karena mesin produksinya rusak akibat disabotase oleh seekor tupai yang dendam karena pohon kenarinya ditebang untuk perluasan pabrik. Agus, dengan keahlian memperbaiki radio rusak yang ia pelajari secara otodidak (untuk mengesankan Sumi Kembang Desa), berhasil memperbaiki mesin tersebut. Ia kembali ke desa membawa kabar baik dan beberapa sampel Balsem Cap Kipas Angin Rusak hasil produksi pertama setelah perbaikan.
+
+## Bab Empat: Klimaks Aromatik di Alun-Alun
+
+Malam bulan purnama tiba. Alun-alun Desa Keseleo Lidah bermandikan cahaya lembut sang rembulan dan aroma tajam dari ratusan jenis balsem yang berbeda. Warga desa berkumpul dalam formasi melingkar, masing-masing memegang botol atau wadah balsem yang telah ditentukan. Di tengah lingkaran, Pak Sobari berdiri tegak, siap memimpin ritual.
+
+Suasana hening, hanya terdengar suara jangkrik yang sesekali diselingi oleh bunyi 'krotak' dari botol balsem yang dibuka. Pak Sobari mengangkat tangannya, sebuah gestur universal untuk "Mari kita mulai proses penyembuhan aromatik ini."
+
+Dengan aba-aba dari Pak Sobari, warga mulai mengoleskan balsem sesuai koreografi yang telah ditentukan. Gerakan pertama: olesan lembut Balsem Cap Kejujuran Hati di dada kiri. Aroma menthol yang menenangkan mulai memenuhi udara. Gerakan kedua: gosokan melingkar Balsem Cap Pengertian Bersama di kedua pelipis. Udara terasa semakin hangat dan penuh empati.
+
+Namun, ketegangan masih terasa. Kelompok nelayan dan kelompok petani masih saling melirik curiga, aroma Balsem Aroma Amis Tapi Jujur dan Balsem Cap Cangkul Terbang masih beradu sengit di beberapa sudut alun-alun.
+
+Saat itulah Agus Cepirit maju ke tengah lingkaran, membawa Balsem Cap Kipas Angin Rusak yang baru diproduksi. Ia tidak melakukan gerakan rumit. Ia hanya membuka tutup botolnya dan meletakkannya di tengah alun-alun. Aroma khas balsem itu—campuran unik antara kamper, menthol, dan sedikit aroma mesin tik tua—mulai menyebar perlahan.
+
+Ajaibnya, aroma familiar itu bekerja seperti katalisator. Warga yang tadinya tegang mulai rileks. Aroma Balsem Cap Kipas Angin Rusak mengingatkan mereka pada momen-momen kontemplasi pribadi, pada saat-saat mereka merenungkan hal-hal sepele namun penting dalam hidup. Itu adalah aroma keraguan yang sehat, aroma pemikiran yang jernih.
+
+Pak Sobari mengangguk puas. Ia memberikan isyarat untuk gerakan puncak: aplikasi serentak Balsem Legendaris Cap Harmoni Semesta. Setiap warga mengambil sejumput kecil balsem langka itu dan mengoleskannya tepat di ulu hati.
+
+Ledakan aroma yang terjadi selanjutnya sulit digambarkan. Bukan sekadar wangi, tapi sebuah sensasi. Udara dipenuhi kehangatan, kedamaian, dan sedikit aroma jahe panggang yang entah dari mana datangnya. Warga desa saling pandang, bukan dengan kecurigaan, tapi dengan pemahaman baru. Mereka mungkin tidak berbicara, tapi dalam keheningan yang harum itu, mereka semua mengerti. Perselisihan nelayan dan petani menguap begitu saja. Kekhawatiran tentang alien kadal terlupakan. Bahkan Jeng Tuminah tersenyum tulus, tidak lagi khawatir tentang kelembaban eksistensial yang menggumpalkan gula.
+
+*Sesi Gosok Bersama Darurat* berhasil. Harmoni aromatik Desa Keseleo Lidah telah pulih. Semua berkat kombinasi antara tradisi kuno, keberanian seorang pemuda yang sering salah paham, dan kembalinya Balsem Cap Kipas Angin Rusak.
+
+## Bab Lima: Epilog Beraroma Menthol
+
+Sejak malam itu, kehidupan di Desa Keseleo Lidah kembali normal, atau senormal mungkin di desa yang berkomunikasi pakai balsem. Agus Cepirit, walau masih kadang salah mengoles, kini lebih dihormati. Ia bahkan berhasil mengajak Sumi Kembang Desa makan bakso bersama, setelah dengan hati-hati mengoleskan Balsem Wangi Cinta Pertama (kali ini di lokasi yang benar dan tanpa menirukan suara hewan apapun).
+
+Mesin sintesis aroma di gua belakang air terjun terus berproduksi, memastikan pasokan balsem penting tidak lagi terganggu oleh tupai pendendam (yang kabarnya sudah pindah ke kota dan memulai karir sebagai pengkritik seni abstrak).
+
+Pak Sobari terus memimpin desa dengan kebijaksanaan aromatiknya, sesekali memperkenalkan gestur gosok baru untuk konsep-konsep modern seperti " buffering saat streaming video" (gosokan cepat dan frustrasi Balsem Cap Sinyal Hilang di dahi) atau "notifikasi media sosial yang tidak penting" (colekan acuh tak acuh Balsem Cap Receh di ujung jari kelingking).
+
+Jeng Tuminah tetap menjadi pusat distribusi aroma, kini dengan sistem inventaris yang lebih baik untuk mencegah krisis serupa. Warungnya tetap menjadi tempat favorit warga untuk bertukar kabar (melalui gosokan) sambil menikmati kopi dengan gula yang (kadang-kadang) tidak menggumpal.
+
+Dan si kucing narator? Ia masih duduk di bawah pohon beringin, mengamati dunia yang aneh ini. Ia masih belum sepenuhnya paham mengapa manusia memilih cara berkomunikasi yang begitu rumit dan berbau tajam. Tapi, ia harus mengakui, setidaknya desa ini tidak pernah membosankan. Dan kadang, jika angin bertiup dari arah yang benar, aroma campuran dari alun-alun terasa cukup menenangkan. Mungkin, pikirnya sambil menjilat bulunya (bahasa non-verbal kucing untuk "semua ini absurd, tapi ikan asin tetaplah ikan asin"), ada sedikit kebijaksanaan dalam kegilaan aromatik ini. Atau mungkin, itu hanya efek samping dari terlalu banyak menghirup uap balsem. Siapa tahu? Di Desa Keseleo Lidah, kepastian adalah konsep yang cair, seperti balsem yang meleleh di bawah terik matahari.
+
+---
+**Illustration:** "A chaotic village square in Desa Keseleo Lidah at night under a full moon. Villagers in colorful traditional Indonesian attire are frantically rubbing various glowing balms onto different parts of their bodies, creating visible, colorful aromatic clouds that clash mid-air. In the center, an old man (Pak Sobari) calmly conducts the chaos with subtle hand gestures, while a young man (Agus Cepirit) nervously presents a jar of mundane-looking rubbing balm (Balsem Cap Kipas Angin Rusak) that emits a surprisingly powerful, calming golden aura. A cynical-looking kampung cat watches the scene from under a banyan tree with an expression of profound confusion."

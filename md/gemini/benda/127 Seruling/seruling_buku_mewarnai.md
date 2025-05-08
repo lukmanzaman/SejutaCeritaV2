@@ -1,0 +1,56 @@
+# Orkestra Krayon dan Melodi Monokrom
+
+## Tentang Auditor Pajak dan Kesenangan Kaktus
+
+Barnaby Buttercup menjalani kehidupan yang, jika digambarkan dalam grafik, akan terlihat seperti garis datar yang membosankan di tengah-tengah spektrum antara "sangat membosankan" dan "luar biasa membosankan". Profesinya sebagai auditor pajak untuk firma akuntansi ternama, Messrs. Grimble, Grumble & Gloom, berkontribusi besar pada kedataran grafik tersebut. Namun, Barnaby punya rahasia. Sebuah oasis kecil keanehan di padang pasir rutinitasnya. Dia memainkan seruling. Bukan sembarang seruling, tapi sebuah seruling bambu tua yang dia temukan di toko barang antik dengan label harga yang ditulis tangan "Mungkin Berhantu, Mungkin Tidak. Diskon 10% Jika Anda Berani". Dan dia tidak memainkannya untuk penonton manusia – oh, tidak, manusia terlalu menghakimi. Barnaby memainkan serulingnya secara eksklusif untuk koleksi kaktusnya yang berjumlah dua belas, yang dengan penuh kasih sayang dia beri nama berdasarkan jenis awan (Cirrus, Cumulus, Stratus, dan seterusnya, hingga Nimbus yang berduri paling tajam). Dia yakin, dengan keyakinan teguh seorang pria yang menghabiskan delapan jam sehari meneliti seluk-beluk formulir pajak 17B-Lampiran Zeta, bahwa kaktus adalah pendengar musik yang jauh lebih superior.
+
+Suatu Selasa pagi yang sama datarnya dengan grafik kehidupan Barnaby, sebuah paket tiba. Bukan tagihan, bukan surat edaran firma, bukan pula katalog pupuk kaktus terbaru. Paket itu berbentuk persegi tipis, dibungkus kertas cokelat biasa, dengan alamat Barnaby ditulis tangan dalam huruf kapital yang agak goyah. Pengirimnya tercatat sebagai: "Departemen Harmonisasi Kromatik Internal (Sub-seksi Fauna Prasekolah), Alamat Tidak Relevan Saat Ini". Di dalamnya, terdapat sebuah buku mewarnai. Judulnya: "Warna-warni Dunia Binatang yang Tidak Terlalu Mengancam: Edisi Pemula". Isinya penuh dengan gambar-gambar sederhana – seekor gajah gemuk, monyet tersenyum canggung, zebra dengan garis-garis yang mencurigakan lurus. Barnaby, yang tidak memiliki keturunan, kerabat muda, atau minat sedikit pun pada kegiatan mewarnai fauna prasekolah, menatap buku itu dengan kebingungan seorang filsuf yang baru saja disajikan teka-teki silang tingkat taman kanak-kanak.
+
+## Disonansi Krayon dan Kegelisahan Berduri
+
+Barnaby mencoba mengabaikan buku itu. Dia meletakkannya di tumpukan surat yang belum dibuka, berharap buku itu akan secara ajaib menghilang atau setidaknya tertimbun cukup dalam hingga terlupakan. Namun, buku itu seolah memiliki daya tarik gravitasi sendiri. Setiap kali pandangannya menyapu meja, matanya tertuju pada sampul bergambar jerapah berleher pendek yang tersenyum naif.
+
+Kegelisahannya merembes ke dalam sesi musik kaktusnya. Malam itu, alih-alih memainkan melodi ceria yang biasanya membuat Cumulus tampak sedikit lebih hijau (atau mungkin itu hanya efek pencahayaan), Barnaby memainkan nada-nada minor yang muram. Seruling bambunya mengeluarkan suara yang lebih mirip rintihan pipa ledeng bocor daripada musik. Anehnya, Cirrus, kaktus favoritnya yang paling toleran, tampak sedikit layu di ujung-ujungnya. Stratus menjatuhkan satu durinya dengan suara *plink* yang menyedihkan di atas pot keramiknya. Tentu saja, ini mungkin hanya imajinasi Barnaby, produk sampingan dari terlalu banyak menatap angka dan kini menghadapi anomali buku mewarnai.
+
+Masalahnya bertambah rumit dengan kehadiran Henrietta Higgins, tetangga sebelah Barnaby dan presiden seumur hidup "Komite Pengawasan Kebisingan Lingkungan, Aktivitas Mencurigakan, dan Penempatan Pot Bunga yang Tidak Estetis". Henrietta memiliki mata setajam elang pemburu diskon dan telinga yang mampu mendeteksi bisikan konspirasi dari jarak tiga blok. Pagi berikutnya, saat membuang sampah, Barnaby dengan ragu-ragu menyelipkan buku mewarnai itu di antara karton susu bekas dan kulit pisang. Kesalahan fatal. Henrietta, yang sedang melakukan patroli rutinnya dengan membawa meteran untuk mengukur ketinggian rumput tetangga lain, melihat sampul jerapah naif itu. Matanya menyipit. Seorang pria lajang paruh baya dengan buku mewarnai anak-anak? Di lingkungan yang dia jaga ketat? Ini lebih mencurigakan daripada diskon pajak yang tidak bisa dijelaskan. Teorinya langsung terbentuk: Barnaby pasti terlibat dalam jaringan pemalsuan seni prasekolah internasional. Atau semacamnya.
+
+## Ketika Zebra Ungu Mengguncang Realitas Minor
+
+Frustrasi dan merasa diawasi (baik oleh buku mewarnai maupun oleh Henrietta), Barnaby akhirnya menyerah. Dia mengambil buku itu dari tempat sampah (setelah memastikan Henrietta tidak mengintip dari balik tirai jendelanya), menemukan sekotak krayon tua peninggalan keponakannya dari kunjungan lima tahun lalu, dan duduk di depan kaktus-kaktusnya. "Baiklah," gumamnya pada Nimbus, "mari kita lihat apa yang begitu istimewa dari mewarnai ini."
+
+Dia membuka halaman bergambar zebra. Entah karena iseng atau pemberontakan bawah sadar terhadap konformitas garis hitam-putih, Barnaby mengambil krayon ungu dan mulai mewarnai tubuh zebra itu dengan sapuan liar. Begitu ujung krayon menyentuh kertas, seruling bambu yang tergeletak di meja sebelahnya bergetar hebat. Barnaby, terkejut, mengambil seruling itu dan meniupnya. Alih-alih nada biasa, seruling itu mengeluarkan suara *SKREEEEEECH* melengking yang mengerikan, diikuti oleh suara *KRAK!* keras. Pot keramik tempat Nimbus berdiri retak menjadi dua. Kaktus itu sendiri tampak terguncang, duri-durinya berdiri tegak seperti tentara kecil yang panik.
+
+Barnaby menatap ngeri dari krayon ungu ke seruling, lalu ke Nimbus yang malang. Ini tidak masuk akal. Dia mencoba lagi, kali ini dengan halaman bergambar monyet. Dia memilih krayon hijau limau. Saat dia mewarnai ekor monyet itu, serulingnya, tanpa ditiup, mulai memainkan melodi yang sangat familiar – nada pembuka acara kuis murahan dari tahun 70-an yang bahkan Barnaby sendiri hampir lupakan. Bersamaan dengan itu, semua lampu di apartemennya mulai berkedip-kedip seperti diskotik yang kehabisan dana.
+
+Sebuah kesadaran mengerikan, seperti secangkir kopi basi yang tumpah di laporan audit penting, mulai merayap di benak Barnaby. Buku mewarnai ini. Seruling ini. Ada hubungan. Hubungan yang sangat, sangat aneh.
+
+## Petunjuk Tersembunyi dan Birokrasi Absurd
+
+Dengan semangat seorang auditor yang mencium ketidakberesan dalam pembukuan, Barnaby memeriksa buku mewarnai itu lebih teliti. Alamat pengirim – Departemen Harmonisasi Kromatik Internal (Sub-seksi Fauna Prasekolah) – jelas merupakan omong kosong birokrasi tingkat tinggi. Pencarian online cepat tidak menghasilkan apa-apa kecuali forum penggemar teori konspirasi yang membahas hubungan antara warna cat tembok dan pola migrasi burung dara.
+
+Namun, di halaman terakhir, terselip di bawah gambar seekor flamingo yang tampak sangat puas diri, ada selembar catatan kecil yang dicetak dengan huruf mikroskopis: "PERINGATAN: Penggunaan spektrum warna yang tidak sesuai pada medium fauna yang ditentukan dapat mengakibatkan disonansi realitas minor hingga sedang. Untuk kalibrasi optimal frekuensi kebosanan basal, ikuti panduan warna terlampir (hilang dalam pengiriman, kemungkinan besar). Sebagai tindakan darurat: Gunakan Biru Langit (#87CEEB) untuk menenangkan Gajah Marah."
+
+Frekuensi kebosanan basal? Kalibrasi? Gajah marah? Kepala Barnaby mulai berdenyut. Ini lebih rumit daripada mencoba menjelaskan aturan pajak capital gains kepada seseorang yang mengira 'capital' adalah nama ibu kota negara bagian.
+
+## Invasi Penggaris dan Penjelasan yang Lebih Aneh dari Buku Mewarnai Itu Sendiri
+
+Tepat ketika Barnaby sedang panik membolak-balik halaman, mencari gambar badak (yang entah kenapa terasa sangat penting untuk diwarnai jingga), pintu apartemennya didobrak terbuka. Henrietta Higgins berdiri di ambang pintu, wajahnya merah padam karena amarah yang benar, mengacungkan senjata paling mengancam yang bisa dia temukan dengan cepat: sebuah penggaris kayu sepanjang 30 sentimeter.
+
+"Aha!" seru Henrietta, matanya menyapu ruangan yang kini dipenuhi suara dengungan aneh dari seruling, lampu yang masih berkedip, dan dua belas kaktus yang bergoyang tak menentu seolah sedang menikmati konser rock yang sangat buruk. "Saya tahu Anda menyembunyikan sesuatu! Jaringan pemalsuan seni prasekolah internasional, kan? Atau mungkin... Anda mengajari kaktus-kaktus ini menari ilegal?"
+
+Sebelum Barnaby bisa menjelaskan (atau bahkan memahami apa yang perlu dijelaskan), seorang pria kecil berkacamata tebal dengan jas yang tampak seperti baru saja digunakan untuk tidur siang muncul dari balik tirai kamar mandi Barnaby. Dia sama sekali tidak terlihat terkejut dengan pemandangan di hadapannya.
+
+"Ah, ini dia," kata pria itu dengan nada datar, mengambil buku mewarnai dari tangan Barnaby yang gemetar dan seruling dari meja. "Ada sedikit kesalahan administrasi di Sub-seksi Fauna Prasekolah. Alat kalibrasi frekuensi kebosanan ini seharusnya dikirim ke sektor 7G, bukan 7B. Spesies kaktus Anda, sayangnya, tidak kompatibel dengan matriks kromatik kami. Menyebabkan sedikit... um... riak."
+
+Pria itu dengan cekatan membuka buku ke halaman flamingo, mengambil krayon pink pucat dari kotak (yang entah bagaimana sudah ada di sakunya), dan mewarnai flamingo itu dengan presisi seorang ahli bedah saraf. Seketika, suara dengungan berhenti. Lampu berhenti berkedip. Kaktus-kaktus berhenti bergoyang. Seruling itu diam membisu.
+
+"Nah, sudah beres," kata pria itu, memasukkan buku dan seruling ke dalam tas kantor kulit yang usang. "Maaf atas ketidaknyamanannya. Anggap saja ini tidak pernah terjadi. Departemen sangat menghargai kerahasiaan Anda." Lalu, secepat dia muncul, dia berjalan keluar pintu, mengabaikan Henrietta yang mulutnya ternganga dan Barnaby yang tampak seperti baru saja diaudit oleh alien.
+
+Henrietta menatap Barnaby. Barnaby menatap Henrietta. Penggaris kayu itu terlepas dari genggaman Henrietta dan jatuh ke lantai dengan bunyi *klak* yang sunyi.
+
+"Jadi," kata Henrietta akhirnya, memecah keheningan yang canggung, "terapi seni alternatif, ya? Menarik." Dia memutuskan saat itu juga bahwa melaporkan 'gangguan frekuensi kebosanan basal yang disebabkan oleh krayon' ke komite hanya akan menghasilkan tatapan kosong dan kemungkinan pemecatan dirinya sendiri.
+
+Barnaby hanya bisa mengangguk pelan. Kehidupannya mungkin akan kembali ke grafik datar yang membosankan. Tapi sekarang, setiap kali dia melihat kaktus-kaktusnya, atau mendengar suara seruling dari jauh, dia akan selalu bertanya-tanya tentang warna yang tepat untuk seekor badak dan betapa berbahayanya seekor gajah yang marah jika diberi warna yang salah.
+
+---
+**Illustration:** "A frantic, wide-eyed man in pajamas (Barnaby) is desperately coloring a picture of a rhino orange with a crayon in a messy coloring book, while simultaneously trying to play a bamboo flute. Around him, potted cacti are wobbling precariously, and lights flicker erratically like a disco. Bursting through the door is an indignant woman (Henrietta) wielding a wooden ruler like a sword. The scene is chaotic, brightly colored in clashing hues, and utterly absurd, capturing the style of Douglas Adams."

@@ -1,0 +1,42 @@
+# Kiamat Mikroba di Lantai Tujuh Belas
+
+## Ritual Pagi Sang Penjaga Kebersihan
+
+Barnaby Button memulai harinya bukan dengan kopi, alarm, atau bahkan kesadaran penuh, melainkan dengan ritual penyucian spons cuci piring. Ini bukan spons biasa, tentu saja. Ini adalah Spons Seri Omega XK-7, sebuah mahakarya rekayasa selulosa sintetis yang dirancang untuk memiliki nol retensi mikroba absolut, setidaknya menurut brosur tiga halaman penuh warna yang menyertainya (dicetak pada kertas yang dapat didaur ulang dan diresapi larutan anti-bakteri ringan, tentu saja). Setiap pagi, tepat pukul 06:03 (karena 06:00 terlalu klise dan 06:05 menunjukkan kelalaian), Barnaby akan merendam spons tersebut dalam larutan natrium bikarbonat murni—yang ia sebut sebagai 'Debu Malaikat'—selama tepat tujuh menit dua puluh detik. Mengapa durasi spesifik itu? "Karena tujuh adalah bilangan prima yang menenangkan dan dua puluh detik adalah waktu yang dibutuhkan molekul NaHCO₃ untuk mencapai penetrasi seluler optimal pada suhu kamar standar," jelasnya kepada siapa saja yang cukup malang untuk bertanya, atau bahkan hanya berdiri terlalu dekat saat ia bermonolog.
+
+Barnaby bekerja di Departemen Pengawasan Kebersihan Sanitasi Interdepartemental (DPKSI), sebuah entitas birokrasi yang begitu terspesialisasi hingga tugas utamanya tampak berkisar pada pembuatan memo tentang penggunaan tatakan gelas yang benar dan penyelenggaraan seminar wajib tentang "Bahaya Tersembunyi di Balik Gagang Pintu Bersama". Kantor mereka, yang menempati seluruh lantai tujuh belas Gedung Monolith Corp, adalah monumen bagi fobia kuman yang dilembagakan. Karpetnya di-shampoo tiga kali sehari, udara disaring melalui tujuh lapisan filter berbeda (salah satunya dikabarkan mengandung debu bulan asli untuk 'efek pemurnian kosmik'), dan setiap meja dilengkapi dengan dispenser pembersih tangan otomatis yang mengeluarkan gel dengan aroma sitrus yang agresif.
+
+## Anomali Porous yang Mengguncang
+
+Kehidupan di lantai tujuh belas berjalan dalam ritme steril yang dapat diprediksi hingga kedatangan Brenda Fickle. Brenda adalah anomali berjalan—ceroboh, ceria secara membingungkan, dan yang paling mengerikan, pemilik sebuah spons cuci piring berwarna kuning cerah dengan gambar wajah tersenyum yang jelas-jelas *tidak* sesuai standar DPKSI. Spons ini, yang ia bawa dari rumah untuk membersihkan cangkir teh pribadinya ("Lebih hemat!" katanya riang), adalah pelanggaran langsung terhadap setidaknya empat belas peraturan departemen dan tiga undang-undang sanitasi federal minor yang hanya diketahui oleh Reginald Pinter, kepala DPKSI.
+
+Insiden itu terjadi pada Selasa pagi yang lembap. Brenda, dengan kepolosan yang hampir kriminal, menggunakan spons berwajah senyumnya di wastafel dapur kantor. Dalam hitungan detik, sensor kelembapan anomali yang tertanam di keran (Model S-3NS0R, mampu mendeteksi tingkat kelembapan permukaan non-standar hingga tingkat molekuler) memicu Alarm Kontaminasi Tingkat Tiga. Sirene berbunyi—bukan suara keras yang mengganggu, melainkan dengungan bernada rendah yang dirancang khusus untuk menimbulkan kecemasan tanpa menyebabkan kepanikan massal—dan lampu darurat berwarna biru steril mulai berkedip.
+
+Reginald Pinter muncul dari kantornya seperti hantu pembalas dendam yang alergi terhadap spora jamur. Wajahnya, yang biasanya pucat pasi, kini memerah karena kemarahan birokratis. "Prosedur Karantina Bikarbonat!" perintahnya, suaranya serak karena urgensi. "Aktifkan Protokol Debu Malaikat!"
+
+## Eskalasi Busa dan Debat Filosofis
+
+Apa yang terjadi selanjutnya menyerupai adegan dari film bencana anggaran rendah yang disutradarai oleh seseorang dengan obsesi aneh pada produk pembersih rumah tangga. Tim Tanggap Cepat Higienis (terdiri dari tiga pegawai magang yang mengenakan jas hazmat improvisasi dari taplak meja plastik sekali pakai) menyerbu dapur. Mereka membawa ember-ember berisi pasta kental yang terbuat dari baking soda murni dan air suling ganda. Tugas mereka: melapisi setiap permukaan di dapur dengan lapisan 'Debu Malaikat' setebal minimal dua sentimeter untuk 'menetralisir ancaman biologis tak dikenal'.
+
+Barnaby, melihat kesempatan untuk menerapkan teori pemurnian pribadinya, ikut serta dengan antusias. Ia mengeluarkan kantong Ziploc berisi baking soda pribadinya—merek "Kemurnian Abadi"—dan mulai menaburkannya dalam pola geometris yang rumit di lantai. "Ini bukan sekadar pembersihan," gumamnya pada Brenda yang tampak bingung, "Ini adalah penataan ulang matriks higienis fundamental. Kita harus menenangkan medan bio-resonansi sebelum kontaminasi menyebar ke tingkat sub-partikel!"
+
+Sementara itu, Reginald menginterogasi Brenda tentang spons terkutuk itu. "Dari mana asal artefak porous ini?" desaknya. "Apakah ia pernah bersentuhan dengan... *keju*?" Pertanyaan terakhir diucapkan dengan nada ngeri, seolah-olah keju adalah zat paling berbahaya di alam semesta.
+
+Di tengah kekacauan pasta baking soda yang beterbangan dan dengungan alarm yang membuat saraf tegang, perdebatan filosofis pun pecah. Salah satu anggota tim hazmat taplak meja mulai mempertanyakan apakah baking soda benar-benar 'memurnikan' atau hanya 'menyamarkan' kekotoran pada tingkat molekuler. Barnaby membalas dengan ceramah panjang tentang sifat dualistik natrium bikarbonat sebagai agen pembersih *dan* pencerah spiritual. Reginald hanya berteriak tentang pentingnya formulir laporan insiden rangkap tiga.
+
+## Epifani Berbusa dan Pendidikan Ulang
+
+Klimaks terjadi ketika salah satu anggota tim hazmat, dalam usahanya melapisi bagian bawah microwave, secara tidak sengaja menyemprotkan selang berisi larutan baking soda pekat langsung ke wajah Reginald Pinter. Terjadi keheningan sesaat, diikuti oleh suara mendesis lembut saat pasta baking soda mulai bereaksi dengan minyak alami di kulit Reginald, menciptakan busa putih yang lembut dan melimpah.
+
+Reginald berdiri membeku, tertutup busa dari kepala hingga bahu, tampak seperti manusia salju yang sangat tidak puas. Anehnya, bukannya marah, ekspresinya melunak. Sesuatu dalam sensasi menggelitik dari jutaan gelembung karbon dioksida kecil yang meletus di kulitnya tampaknya telah memicu semacam epifani higienis. "Mungkin... mungkin kita terlalu kaku," bisiknya, suara teredam oleh busa. "Mungkin... kebersihan sejati... bukanlah ketiadaan... tapi... keseimbangan..."
+
+Barnaby menatap pemandangan itu dengan takjub. "Luar biasa!" serunya. "Debu Malaikat telah mencapai transendensi! Ia tidak lagi hanya membersihkan objek, tapi kini memurnikan *subjek*!"
+
+Brenda, yang masih memegang spons kuningnya, hanya menyarankan, "Bagaimana kalau kita coba sabun dan air hangat saja?"
+
+Saran praktis yang masuk akal itu disambut dengan tatapan ngeri kolektif. Itu adalah bid'ah terbesar di kuil kebersihan DPKSI.
+
+Alarm akhirnya dimatikan. Reginald, setelah dibilas (menggunakan air mineral Fiji yang diimpor khusus), mengumumkan penurunan status insiden menjadi 'Anomali Higienis Minor'. Brenda dijatuhi hukuman mengikuti 'Lokakarya Kesadaran Bikarbonat' selama seminggu penuh. Spons berwajah senyum itu disita, disegel dalam kotak akrilik, dan dipajang di lobi sebagai 'Pengingat Abadi Akan Bahaya Kepolosan yang Tidak Higienis'. Barnaby menghabiskan sisa hari itu menulis memo setebal dua puluh halaman berjudul "Pengamatan Awal Terhadap Fenomena Pembusaan Subjek Spontan dan Implikasinya pada Paradigma Kebersihan Pasca-Modern". Lantai tujuh belas kembali tenang, meskipun sekarang ada aroma samar baking soda yang persisten dan sedikit lengket di udara. Semuanya kembali normal, atau senormal mungkin di tempat di mana spons cuci piring bisa memicu krisis eksistensial.
+
+---
+**Illustration:** "A frantic office scene inside a sterile, futuristic-looking kitchenette. Three figures in makeshift hazmat suits made of clear plastic tablecloths are chaotically slathering thick white baking soda paste everywhere. One figure accidentally sprays a hose of baking soda solution directly onto a stern-looking man in a suit (Reginald Pinter), covering him head-to-shoulders in comical white foam. Another man (Barnaby Button) is on his knees drawing complex geometric patterns on the floor with baking soda powder from a Ziploc bag. A confused woman (Brenda Fickle) stands holding a bright yellow smiley-face sponge, looking utterly bewildered amidst the chaos. Blue emergency lights flash."

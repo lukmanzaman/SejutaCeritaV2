@@ -1,0 +1,70 @@
+# Partikel Berpakaian Pahlawan Super
+
+## Invasi Mikroskopis di Balai Agung
+
+Balai Agung Megah Sentosa, sebuah nama yang dipilih oleh komite yang jelas lebih mementingkan aliterasi daripada akurasi deskriptif. Tempat itu memang agung dan megah, tapi juga rumah bagi koloni debu yang bisa menyaingi populasi kota kecil. Dan hari ini, kota kecil itu sedang terusik. Konvensi Cosplay Tahunan Intergalaksi (nama yang lagi-lagi ambisius, mengingat pesertanya paling jauh datang dari kabupaten sebelah) sedang berlangsung, mengubah lorong-lorong yang biasanya bergema dengan kesunyian birokratis menjadi parade kain sintetik, lem panas, dan harapan yang dijahit tangan.
+
+Di tengah hiruk-pikuk ini, Barnaby Wijaya bergerak seperti ninja berbekal kain pel. Pekerjaannya adalah Staf Kebersihan Senior (gelar yang dia berikan sendiri; secara resmi dia hanya "Pak Kebersihan"), tapi jiwanya adalah penjaga gerbang melawan invasi partikel tak kasat mata. Barnaby tidak hanya membersihkan debu; dia *memahaminya*. Dia bisa membedakan debu konstruksi sisa renovasi tahun lalu dari debu tekstil yang baru berumur beberapa jam, hanya dari baunya yang samar dan cara mereka menari di bawah sorotan lampu neon. Hobinya yang lain? Mengagumi cosplay dari kejauhan, dunia yang terasa berkilauan dan bebas debu, setidaknya di permukaannya. Ironis, mengingat alerginya yang legendaris terhadap musuh bebuyutannya itu.
+
+## Tragedi Jubah Ksatria Galaksi Z-9
+
+Puncak acara hari itu adalah kontes kostum utama. Bintangnya adalah Elara Vanya, seorang maestro cosplay yang kostum terbarunya, "Ksatria Galaksi Z-9 Pelindung Debu Kosmik" (ironi yang menusuk bagi Barnaby), telah menjadi buah bibir selama berbulan-bulan. Kostum itu adalah mahakarya teknik jahit dan keputusasaan finansial: lampu LED berkelap-kelip, pelat baja imitasi yang mengkilap, dan jubah yang terbuat dari serat *ultrafine* yang diklaim bisa menahan badai asteroid (atau setidaknya tumpahan kopi).
+
+Barnaby sedang menjalankan misi pengintaian rutin di area belakang panggung – misi yang melibatkan menyapu sudut-sudut gelap tempat peradaban debu berkembang biak – ketika dia mendengar jeritan yang melengking, diikuti oleh serangkaian umpatan yang sangat tidak heroik. Dia bergegas menuju sumber suara, botol semprotan pembersih andalannya (ramuan rahasia yang baunya seperti lemon yang sedang mengalami krisis paruh baya) tergenggam erat.
+
+Pemandangannya mengerikan. Elara berdiri kaku, matanya terbelalak ngeri menatap kostum Ksatria Galaksi Z-9 miliknya yang teronggok di manekin. Jubah serat *ultrafine* itu tampak... compang-camping. Bukan robek biasa, tapi seperti digerogoti oleh gerombolan ngengat mikroskopis yang sangat pemilih. Pelat "baja"-nya kusam dan berbintik-bintik aneh. Lampu LED-nya berkedip tak menentu, seolah sedang mengirimkan kode morse minta tolong.
+
+"Debu!" desis Elara, nadanya penuh tuduhan. "Pasti debu terkutuk di tempat ini! Mereka menyerang kostumku!"
+
+Barnaby mendekat, hidungnya mulai berkedut – tanda bahaya yang dikenalnya dengan baik. Dia mengamati kerusakan itu dengan mata terlatih seorang ahli partikel. Ini bukan kerjaan debu biasa. Debu biasa itu malas, mereka lebih suka menumpuk dan menunggu. Ini... ini agresif. Ini terorganisir.
+
+"Ini bukan debu biasa, Mbak Elara," kata Barnaby serius, mengabaikan sengatan pertama alerginya. "Ini... ini Debu Taktis. Varian langka yang biasanya hanya ditemukan di ventilasi AC yang sudah tidak diservis sejak zaman Pangeran Diponegoro."
+
+Elara menatapnya kosong. "Debu Taktis?"
+
+"Ya," Barnaby mengangguk, matanya menyipit. "Mereka bergerak dalam formasi, menargetkan serat kain tertentu. Lihat polanya? Ini jelas serangan terkoordinir." Dia menunjuk ke area yang rusak. "Mereka tahu kelemahan Serat Ultrafine Z-9. Seseorang... atau *sesuatu*... pasti membocorkan informasi ini." Keyakinan dalam suaranya hampir menutupi rasa gatal di tenggorokannya. Dia merasa seperti detektif di film noir, hanya saja lawannya berukuran mikron dan membuat matanya berair.
+
+## Investigasi Partikulat dan Teori Konspirasi Serat
+
+Kabar tentang sabotase kostum Elara menyebar lebih cepat dari spora jamur di kamar mandi umum. Kepanikan (dan spekulasi liar) melanda area belakang panggung. Ada yang menyalahkan rival Elara, cosplayer bertema steampunk bernama Viktor "Geargrinder" Pratama, yang terlihat mondar-mandir dengan senyum mencurigakan dan membawa kaleng semprotan pelumas beraroma jahe. Ada juga yang menunjuk pada panitia acara, menuduh mereka sengaja menciptakan drama untuk menaikkan rating *live stream*, sebuah teori yang didukung oleh fakta bahwa kamera *live stream* kebetulan mengarah tepat ke kostum saat insiden "serangan debu" terjadi.
+
+Tapi Barnaby, dalam keyakinan alerginya, mengabaikan semua itu sebagai pengalih perhatian murahan. Fokusnya tetap pada musuh utama: debu. Dia mulai mengumpulkan sampel dari sekitar kostum yang rusak, menggunakan selotip bening dan pinset dengan ketelitian seorang ahli forensik yang sedang memeriksa remah roti di TKP perampokan toko kue. Dia bahkan mengeluarkan kaca pembesar sakunya (yang biasanya dia gunakan untuk memeriksa tingkat kekusutan benang kain pel).
+
+"Menarik," gumamnya pada dirinya sendiri, sambil mengamati sebutir partikel di bawah kaca pembesar. "Bentuknya tidak beraturan, tapi ada kilau metalik halus. Seperti... serpihan harapan yang hancur, tapi lebih kecil. Bukan debu bangunan. Bukan juga serat tekstil biasa." Hidungnya berkedut lagi, kali ini dengan intensitas yang mengkhawatirkan. Matanya mulai berair deras, seolah menangisi tragedi serat sintetis ini. Sesuatu tentang debu ini... sangat provokatif bagi sistem pernapasannya, seperti pidato politisi yang terlalu panjang.
+
+Dia mewawancarai beberapa saksi mata, yang ternyata lebih sulit dari yang dibayangkan. Para cosplayer lain terlalu sibuk memperbaiki wig mereka yang miring atau mengatur pose dramatis untuk foto selfie. Keterangan mereka kabur dan kontradiktif, lebih banyak membahas *lore* karakter mereka daripada kronologi kejadian. Satu orang elf hutan mengklaim melihat "awan berkilauan aneh, seperti debu peri yang sedang bad mood" di dekat kostum beberapa saat sebelum kejadian. Seorang cyborg dari masa depan bersumpah mendengar suara "desisan samar seperti sistem hidrolik yang bocor, atau mungkin hanya suara perutku".
+
+Barnaby merangkai teori di kepalanya, sebuah narasi epik tentang perang partikel. Debu Taktis ini pasti dibawa oleh seseorang. Mungkin diselipkan di dalam properti cosplay lain? Pedang busa raksasa? Atau jangan-jangan... ini adalah jenis debu sintetis? Debu yang *diciptakan* khusus untuk merusak? Sebuah senjata biologis skala mikro? Hidungnya terasa seperti akan meledak. Dia butuh antihistamin, segera. Dan mungkin secangkir teh chamomile untuk menenangkan sarafnya yang tegang oleh konspirasi debu.
+
+## Ledakan Bersin dan Pencerahan yang Lembab
+
+Dia berlari kecil menuju ruang staf kebersihan, surga pribadinya yang beraroma disinfektan dan kesendirian, tempat persediaan obat alerginya disimpan seperti harta karun. Saat dia membuka pintu, dia melihat sesuatu yang membuatnya berhenti lebih cepat daripada kereta api yang kehilangan rem. Di sudut ruangan, tersembunyi di balik tumpukan karung sampah daur ulang yang menunggu reinkarnasi menjadi sesuatu yang kurang jorok, ada sebuah tabung semprotan aerosol berukuran industri dengan label tulisan tangan yang nyaris tak terbaca: "Pembersih Super Ekstra Kuat – JANGAN KENA KAIN HALUS ATAU KULIT SENSITIF ATAU APAPUN YANG BERHARGA!". Itu adalah ramuan eksperimental yang dia racik minggu lalu dalam upaya putus asa menciptakan solusi pembersih yang bisa melenyapkan noda kopi paling membandel sekalipun dari karpet lobi, noda yang konon ditinggalkan oleh seorang diplomat asing yang sangat ceroboh.
+
+Dan di samping tabung itu, menempel pada nozelnya, ada setitik... *kilau*. Kilau metalik halus yang sama persis seperti yang dia lihat pada sampel debu dari kostum Elara yang malang.
+
+Saat itulah ingatan itu menghantamnya, muncul dari kabut alergi seperti monster dari rawa – kabur, terdistorsi, dan berbau aneh. Sekitar satu jam yang lalu, dia sedang menjalankan patroli kebersihannya di dekat manekin Elara. Alerginya mulai kambuh hebat, dipicu bukan oleh debu biasa, tapi oleh aroma kimiawi aneh yang menguar dari... *ya Tuhan, dari jubah serat ultrafine terkutuk itu sendiri!* Material eksotis itu rupanya mengeluarkan senyawa volatil yang bertindak seperti undangan pribadi bagi sistem imunnya untuk berpesta pora.
+
+Dalam puncak serangan bersinnya yang paling dahsyat – sebuah ledakan sonik yang tercatat oleh seismograf di gedung sebelah sebagai "anomali minor" – dia secara refleks menyambar *sesuatu* untuk disemprotkan, otaknya yang kekurangan oksigen berteriak, "Serangan debu! Balas!" Dalam kepanikannya, dia salah mengambil tabung. Dia tidak menyemprotkan pembersih biasa yang lembut dan beraroma pinus. Dia menyemprotkan Pembersih Super Ekstra Kuat ciptaannya, sebuah cairan yang mampu melarutkan peradaban kecil, langsung ke mahakarya Elara. Desisan yang didengar saksi mata cyborg itu bukanlah sistem hidrolik, melainkan reaksi kimia antara cairan pembersih super korosifnya dan serat polimer ultrafine yang malang. Kilauan metalik itu adalah residu dari formula rahasianya yang terlalu efektif.
+
+Dia adalah Debu Taktis itu. Dia adalah konspirasi serat itu. Dia, Barnaby Wijaya, Staf Kebersihan Senior (gadungan), adalah *pelakunya*. Seluruh narasi heroiknya tentang pertempuran epik melawan partikel jahat hanyalah produk sampingan dari respons histamin yang berlebihan dan rasa bersalah yang terpendam, sebuah cerita yang dia karang untuk menenangkan egonya yang sedang bersin-bersin.
+
+## Pengakuan Bersin dan Masa Depan Anti-Partikel
+
+Dengan langkah gontai seorang ksatria yang baru saja menyadari pedangnya terbuat dari karton basah, dan dengan hidung yang kini berfungsi sebagai air mancur mini, Barnaby kembali ke kerumunan yang masih ramai berspekulasi tentang teori sabotase yang semakin fantastis. Dia mengangkat tangannya, sebuah gerakan yang terasa lebih berat dari mengangkat karung berisi debu basah.
+
+"Eh, permisi semuanya," katanya, suaranya serak dan sedikit bergetar, bukan karena emosi tapi karena lendir. "Saya rasa... saya mungkin punya sedikit klarifikasi... mengenai insiden partikulat yang menimpa kostum Ksatria Galaksi Z-9."
+
+Pengakuannya disambut dengan keheningan yang begitu pekat hingga Barnaby bisa mendengar tungau debu di sudut ruangan sedang bergosip. Keheningan itu kemudian pecah menjadi gelombang gumaman tak percaya, seperti dengungan sekumpulan lebah yang baru saja diberi tahu bahwa madu sebenarnya tidak sehat. Elara menatapnya, ekspresinya merupakan perpaduan kompleks antara marah, bingung, dan sesuatu yang mirip geli yang tertahan. Viktor "Geargrinder" Pratama berhenti memoles monocle steampunk-nya dan mengangkat alis mekanisnya.
+
+Barnaby menjelaskan semuanya, sebuah narasi yang canggung dan tergagap-gagap, diselingi antara permintaan maaf yang tulus dan penjelasan ilmiah yang membingungkan tentang volatilitas pembersih eksperimentalnya ketika bertemu dengan serat polimer eksotis berikatan silang, ditambah beberapa bersin kecil yang berfungsi sebagai tanda baca yang tidak disengaja.
+
+Anehnya, reaksi kerumunan tidak separah yang dia bayangkan. Mungkin karena absurditas situasinya sudah melampaui batas toleransi kewarasan, bahkan untuk standar dunia cosplay yang fleksibel. Elara, setelah beberapa saat terdiam memproses informasi tersebut, malah tertawa. Bukan tawa kecil yang sopan, tapi tawa terbahak-bahak yang menggema, membuat beberapa cosplayer peri di dekatnya sedikit terlonjak.
+
+"Jadi," katanya sambil menyeka air mata (entah karena sedih atas kostumnya atau geli atas ceritanya), "kostum kebanggaanku, hasil kerja keras berbulan-bulan, dikalahkan bukan oleh rival licik atau serangan alien dari dimensi ke-5, tapi oleh petugas kebersihan yang alergi terhadap bahan kostumku sendiri dan secara tidak sengaja menembakkan senjata kimia pembersih saat sedang bersin?"
+
+"Secara teknis... ya, Mbak," jawab Barnaby getir, merasa lebih kecil dari partikel debu terkecil sekalipun.
+
+Epilog dari kisah tragikomedi ini sungguh tak terduga. Meskipun Barnaby mendapat teguran keras dari manajemen gedung (disertai memo internal berjudul "Protokol Penanganan Cairan Pembersih dan Fungsi Pernapasan Karyawan") dan dilarang keras mendekati laboratorium kimia daruratnya lagi, komunitas cosplay malah memberinya julukan baru yang anehnya penuh hormat: "The Sneeze Avenger" (Sang Pembalas Bersin). Elara, dalam sebuah langkah yang mengejutkan semua orang termasuk dirinya sendiri, menawarinya pekerjaan paruh waktu sebagai "Konsultan Keamanan Partikulat dan Manajemen Alergi Acara" untuk konvensi berikutnya. Tugas utamanya: memastikan tidak ada petugas kebersihan (terutama dirinya sendiri) yang bersin di dekat kostum mahal sambil membawa sesuatu yang lebih kuat dari air sabun. Barnaby menerima tawaran itu, merasa ini adalah langkah pertama yang aneh dan tidak terduga menuju karir impiannya di dunia gemerlap cosplay, meskipun jalurnya ternyata lebih... berdebu, lembab, dan melibatkan banyak tisu. Setidaknya, sekarang dia punya alasan resmi untuk mengamati kostum-kostum itu dari dekat, selama dia ingat membawa persediaan antihistamin seukuran batu bata dan meninggalkan ramuan pembersihnya terkunci rapat di rumah.
+
+---
+**Illustration:** "A cartoonish scene inside a convention hall backstage area. A janitor, Barnaby, mid-epic-sneeze, accidentally spraying a powerful cleaning chemical from an industrial-sized can onto a magnificent but now melting sci-fi knight costume displayed on a mannequin. Tiny, angry-looking dust bunny creatures with microscopic pitchforks are depicted floating around him in the spray cloud. A female cosplayer in elaborate, partly-dissolved knight attire looks on in stunned, comical horror, facepalming dramatically. Nearby, a steampunk cosplayer with intricate goggles polishes his brass monocle, looking amusedly confused at the chaos."

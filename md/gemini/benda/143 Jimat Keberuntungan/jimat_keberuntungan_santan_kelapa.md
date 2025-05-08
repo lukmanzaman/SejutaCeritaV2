@@ -1,0 +1,50 @@
+# Manual Keberuntungan Yang Merepotkan
+
+## Tentang Penemuan Yang Tidak Direncanakan dan Kelapa Kering
+
+Bambang Supratignyo adalah pria yang hidupnya begitu teratur hingga membosankan. Jadwal hariannya bisa diprediksi dengan akurasi yang akan membuat iri para ahli meteorologi paling pesimis sekalipun. Pagi: bangun, gosok gigi (dua menit tiga puluh detik, gerakan vertikal dominan), sarapan roti tawar tanpa selai (karena selai terlalu tidak terduga), berangkat kerja ke kantor arsip kecamatan (selalu lewat jalan yang sama), pulang, makan malam, nonton berita lokal (hanya segmen cuaca), tidur. Siklus ini berulang dengan ketepatan metronom yang sedikit rusak.
+
+Suatu Sabtu pagi yang sama membosankannya dengan Sabtu-sabtu sebelumnya, terjadi anomali. Rantai sepedanya putus tepat di depan satu-satunya pasar loak di kota itu, sebuah tempat yang biasanya dihindari Bambang karena dianggap sebagai episentrum kekacauan partikel dan barang-barang bekas yang diragukan higienitasnya. Terpaksa menunggu bengkel sepeda terdekat buka (yang tentu saja terlambat, karena ketepatan waktu adalah konsep teoretis bagi sebagian besar penghuni planet ini), Bambang berkeliling dengan canggung.
+
+Di antara tumpukan piringan hitam penyanyi lawas yang namanya terdengar seperti penyakit kulit dan setrika arang yang tampak menyimpan dendam kesumat, matanya menangkap sebuah objek aneh: kelapa kering. Bukan sembarang kelapa kering, tapi kelapa yang permukaannya dipenuhi ukiran geometris rumit yang tampak seperti hasil karya seniman yang sangat berbakat atau orang yang kelebihan waktu luang secara ekstrem. Tertempel di batoknya secarik kertas lusuh bertuliskan tangan dengan huruf kapital yang tidak rata: "JIMAT KEU BERUN TUNG AN. MANDIKAN SETIAP PAGI DENGAN SANTAN MURNI PERASAN PERTAMA DARI KELAPA YANG DIPETIK SAAT FAJAR MENYINGSING OLEH PEMETIK YANG BERSIUL LAGU DANGDUT KLASIK. KEGAGALAN BERAKIBAT... KONSEKUENSI."
+
+Bambang, yang tingkat kepercayaannya pada hal mistis setara dengan kepercayaannya pada politisi yang menepati janji kampanye (yaitu, nol mutlak), merasa geli. "Konsekuensi," gumamnya. "Sangat spesifik." Namun, entah karena dorongan impulsif yang sangat langka atau sekadar ingin memiliki sesuatu untuk dijadikan ganjalan pintu yang eksotis, dia membelinya seharga lima ribu rupiah – harga yang sama dengan sebungkus keripik kentang rasa barbekyu ukuran sedang.
+
+## Eksperimen Awal dan Fenomena Kaus Kaki Tunggal
+
+Sesampainya di rumah (setelah drama rantai sepeda yang melibatkan tiga kunci pas berbeda ukuran dan sumpah serapah pelan), Bambang meletakkan kelapa itu di meja dapur. Instruksi konyol itu terus terngiang. "Santan murni perasan pertama... pemetik bersiul dangdut klasik..." Kedengarannya seperti resep masakan yang ditulis oleh penyair mabuk.
+
+Karena rasa penasaran ilmiah (atau kebosanan akut, sulit dibedakan), keesokan paginya Bambang mencoba ritual itu. Tentu saja, dia tidak punya pemetik kelapa bersiul dangdut. Dia hanya punya santan instan dalam kemasan karton. Dia menuangkan sedikit santan kemasan itu ke atas kelapa kering sambil bersenandung lagu pop generik karena hanya itu yang dia hafal.
+
+Hasilnya? Tidak ada hujan emas atau tiket lotre pemenang yang muncul. Namun, saat berjalan ke kantor, dia menemukan selembar uang dua puluh ribu rupiah tergeletak di trotoar. "Hmm," pikir Bambang, "kebetulan yang menarik." Tapi saat tiba di kantor, dia menyadari sesuatu yang ganjil: dia hanya memakai satu kaus kaki. Yang sebelah lagi lenyap tanpa jejak, seolah-olah menguap ke dimensi lain yang khusus menampung kaus kaki-kaus kaki hilang. "Konsekuensi," bisiknya ngeri.
+
+Hari berikutnya, dia mencoba santan segar yang dibeli dari pasar, tapi bukan perasan pertama. Kali ini, dia mendapat diskon tak terduga saat membeli makan siang, tapi pulangnya dia mendapati semua sendok di dapurnya telah berubah posisi menghadap ke arah barat daya. Keesokan harinya lagi, dia menggunakan santan perasan pertama, tapi dari kelapa yang dipetik kemarin sore. Hasilnya: bosnya tiba-tiba memuji kerapian arsipnya (sesuatu yang belum pernah terjadi dalam sejarah umat manusia), namun dia mendapati dirinya hanya bisa berkomunikasi menggunakan peribahasa selama sisa hari itu ("Seperti pungguk merindukan bulan," jawabnya saat ditanya laporan bulanan).
+
+## Eskalasi Absurditas dan Teori Konspirasi Tingkat RT
+
+Bambang mulai terobsesi. Hidupnya yang monoton kini dipenuhi misi mencari kombinasi ritual yang sempurna. Dia mulai bangun sebelum fajar, menyelinap ke kebun-kebun warga (dengan risiko dikejar anjing penjaga yang galaknya setara sipir penjara), mencari pohon kelapa dan pemetik potensial. Dia bahkan mencoba menyogok Pak Udin, penjual kelapa tua di ujung jalan yang terkenal bijaksana sekaligus pelit senyum, untuk memetik kelapa sambil bersiul "Gadis atau Janda". Pak Udin menatapnya seolah Bambang baru saja meminta resep rahasia alam semesta dengan imbalan permen karet bekas.
+
+"Nak Bambang," kata Pak Udin pelan, sambil membelah kelapa dengan presisi seorang ahli bedah saraf, "Ada hal-hal di dunia ini yang lebih rumit dari sekadar membedakan kelapa tua dan kelapa muda. Misalnya, memahami mengapa manusia rela bangun pagi buta hanya untuk menyiram batok kering dengan air perasan buah sambil menirukan suara burung."
+
+Sementara itu, Bu RT, yang jendela dapurnya menghadap langsung ke halaman belakang Bambang, mulai mengembangkan teori konspirasi. Aktivitas pagi buta Bambang yang mencurigakan, ditambah frekuensi pembelian kelapa yang melonjak drastis, membuatnya yakin Bambang sedang terlibat praktik pesugihan. "Pasti dia mau kaya mendadak!" bisik Bu RT pada suaminya sambil mengintip dari balik tirai motif bunga matahari. "Lihat saja, sebentar lagi dia beli mobil sport warna kuning ngejreng!"
+
+Kesialan-kesialan kecil terus menghantui Bambang. Suatu hari, semua pulpennya tiba-tiba hanya bisa menulis dengan tinta tak terlihat. Hari lain, dia secara misterius terpilih menjadi ketua panitia lomba makan kerupuk tingkat RW, padahal dia tidak pernah mendaftar. Keberuntungannya juga aneh: dia selalu menemukan tempat parkir kosong tepat di depan tujuannya, tapi selalu diapit dua mobil besar yang membuat keluar masuk menjadi manuver akrobatik. Dia memenangkan undian berhadiah voucher pijat refleksi, tapi terapisnya ternyata mantan pacarnya yang dia putuskan lewat SMS.
+
+## Puncak Ritual dan Pertarungan Melawan Takdir (dan Seekor Monyet)
+
+Klimaksnya datang saat Bambang menerima surat resmi: dia diundang menjadi delegasi kehormatan mewakili kecamatan dalam "Simposium Nasional Pelestarian Seni Ukir Batok Kelapa Tradisional" di ibu kota. Panik melanda. Bambang tahu tentang seni ukir batok kelapa sebanyak dia tahu tentang fisika partikel – yaitu, tidak sama sekali. Dia yakin ini adalah "konsekuensi" terbesar karena gagal melakukan ritual sempurna.
+
+Malam itu, dia tidak tidur. Dia menyusun rencana. Dia berhasil meyakinkan (dengan upah yang cukup besar) seorang pemuda pengangguran bernama Jajang, yang kebetulan hafal di luar kepala semua lagu Rhoma Irama dan memiliki kemampuan memanjat pohon kelapa seperti siluman kera, untuk melakukan tugas pemetikan fajar. Tepat pukul 4:59 pagi, Jajang sudah di atas pohon, bersiul "Begadang" dengan nada sumbang. Bambang menunggu di bawah dengan parang dan baskom, siap menangkap kelapa dan memeras santan murninya.
+
+Saat kelapa jatuh, seekor monyet liar (yang entah bagaimana selalu muncul di saat-saat krusial di lingkungan itu) melesat turun dari pohon lain, mencoba merebut kelapa itu. Terjadilah perebutan sengit antara Bambang dan monyet, diiringi siulan Jajang yang semakin fals karena panik dan Pak Udin yang kebetulan lewat untuk salat Subuh, berhenti sejenak untuk mengamati dengan ekspresi datar. Bambang akhirnya berhasil mengamankan kelapa itu, berlari ke dapur, memeras santan perasan pertama dengan tangan gemetar, dan menyiramkannya ke jimat kelapa kering tepat saat jam dinding berdentang pukul 5:30.
+
+## Resolusi yang Tidak Terlalu Megah
+
+Apakah berhasil? Sulit dikatakan. Undangan simposium itu memang dibatalkan beberapa jam kemudian karena "kesalahan administratif tingkat tinggi" (yang kemungkinan besar berarti panitianya salah kirim surat). Namun, sebagai gantinya, Bambang menerima tagihan pajak susulan untuk lima tahun ke belakang yang jumlahnya cukup untuk membeli beberapa gerobak kelapa.
+
+Menatap kelapa kering di tangannya, Bambang menghela napas panjang. Keberuntungan yang ditawarkannya terlalu merepotkan, terlalu acak, terlalu... *administratif*. Dengan langkah mantap, dia berjalan ke halaman belakang, menggali lubang kecil di bawah pohon jambu, dan mengubur jimat kelapa kering itu. Dia tidak tahu apakah ini akan menghentikan "konsekuensi" atau malah memicu bencana ekologis skala kecil, tapi setidaknya dia bisa kembali memakai kaus kaki berpasangan dan memesan makanan tanpa harus menggunakan peribahasa.
+
+Hidupnya mungkin kembali membosankan, tapi setidaknya dia tidak perlu lagi bernegosiasi dengan monyet atau menjelaskan kepada Bu RT mengapa dia membutuhkan santan segar sebelum ayam berkokok. Terkadang, pikir Bambang sambil menyeruput kopi paginya (tanpa roti, karena dia memutuskan untuk sedikit memberontak), ketidakberuntungan yang bisa diprediksi jauh lebih menenangkan daripada keberuntungan yang membutuhkan manual instruksi setebal buku telepon dan siulan dangdut di pagi buta.
+
+---
+**Illustration:** "A bewildered man in pajamas (Bambang) frantically trying to pour coconut milk from a fresh coconut onto a intricately carved dried coconut, while simultaneously wrestling the coconut away from a mischievous monkey wearing a tiny fez hat. In the background, another man (Jajang) is perched precariously on a palm tree whistling badly, and an old man (Pak Udin) watches the chaos with a completely deadpan expression. The scene is set at dawn in a suburban backyard, with random socks hanging inexplicably from a clothesline."

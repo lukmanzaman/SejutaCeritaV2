@@ -1,0 +1,74 @@
+# Ketika Gumpalan Jelly Beradu Dendam di Dasar Genangan
+
+Perang paling sengit dalam sejarah mikroorganisme baru saja pecah di sudut terlupakan sebuah kolam lele di Karawang. Bukan perang memperebutkan ideologi atau wilayah dalam skala sentimeter, melainkan perebutan sengit atas remah-remah pelet ikan premium yang baru saja tenggelam. Dua faksi amuba terkemuka, Aliansi Alga Hijau Lumut pimpinan Jenderal Klemer yang visioner namun mudah panik, dan Dominion Debu Elegan di bawah komando Baron Von Serpih yang artistik tapi temperamental, kini saling mengukur kekuatan pseudopoda dalam konflik yang kelak dikenal sebagai "Perang Kriuk Pertama". Nasib keseimbangan nutrisi di dasar kolam kini berada di ujung lendir mereka.
+
+## Babak Satu: Deklarasi Lendir dan Strategi Mengambang
+
+Semua bermula dari sebutir pelet lele merek "Lele Juara" yang tenggelam dengan anggun, mendarat tepat di perbatasan antara zona hijau alga yang diklaim oleh Jenderal Klemer dan area kaya detritus yang menjadi kebanggaan Baron Von Serpih. Bagi para amuba, ini bukan sekadar makanan; ini adalah simbol status, sumber energi utama untuk pembelahan diri, dan yang terpenting, rasanya luar biasa lezat menurut standar sitoplasma mereka.
+
+Jenderal Klemer, sebuah amuba dengan nukleus yang tampak selalu berkerut cemas, segera mengeluarkan dekrit perang. Dekrit itu tidak ditulis, tentu saja, melainkan disebarkan melalui getaran membran sel yang terkoordinasi, menghasilkan semacam dengungan frekuensi rendah yang hanya bisa ditangkap oleh reseptor protein amuba lain. Pesannya kira-kira berbunyi: "Saudara-saudara sebangsa Alga Hijau Lumut! Sumber kehidupan kita, pelet agung itu, telah dicemari oleh kehadiran para penyembah debu! Maju, kepung, dan serap sebelum mereka sempat mencicipi kerenyahannya! Demi klorofil!"
+
+Di sisi lain, Baron Von Serpih, yang sitoplasmanya memiliki kilau keemasan yang unik berkat partikel-partikel mikro yang diserapnya secara selektif, menanggapi dengan penghinaan yang elegan. Melalui serangkaian perubahan bentuk pseudopoda yang artistik, ia menyampaikan: "Makhluk-makhluk hijau primitif itu berani mengklaim mahakarya nutrisi yang jelas-jelas jatuh di wilayah estetika kita? Sungguh tidak berkelas! Pasukan Debu Elegan, tunjukkan pada mereka bagaimana cara mengonsumsi dengan gaya! Kepung dengan formasi spiral Fibonacci! Demi keindahan partikel!"
+
+Pertempuran pertama terjadi beberapa mikrometer dari pelet yang diperebutkan. Tidak ada dentuman meriam atau pekik perang yang heroik. Yang ada hanyalah bentrokan lambat antara gumpalan-gumpalan protoplasma. Pseudopoda saling dorong, mencoba mengurung lawan atau sekadar menghalangi jalan menuju pelet. Taktik Jenderal Klemer adalah "Tembok Lendir Bergerak", mengerahkan barisan amuba untuk membentuk dinding semi-padat yang merayap maju. Sementara itu, Baron Von Serpih menerapkan strategi "Badai Debu Anggun", memerintahkan pasukannya untuk berputar-putar di sekitar musuh, melepaskan partikel-partikel kecil untuk mengganggu penglihatan (atau apa pun yang setara dengan penglihatan bagi amuba) dan keseimbangan osmotik lawan. Hasilnya adalah kekacauan yang lambat dan agak lengket.
+
+## Babak Dua: Sang Ilmuwan Eksentrik dan Alga Pelangi Misterius
+
+Jauh dari garis depan yang berlendir, Profesor Blobbert, seorang amuba tua yang vakuola kontraktilnya berdenyut sedikit tidak teratur, sibuk dengan penelitiannya. Profesor Blobbert tidak peduli dengan perang; fokusnya adalah katalogisasi dan analisis nutrisi berbagai jenis mikroorganisme dan detritus di kolam tersebut. Laboratoriumnya adalah sebuah cangkang diatom kosong yang luas, dipenuhi sampel-sampel alga, bakteri, dan serpihan misterius.
+
+"Menarik, sungguh menarik," gumam Profesor Blobbert pada dirinya sendiri (atau lebih tepatnya, pada bagian membran selnya yang berfungsi sebagai mulut sementara), sambil mengamati sampel terbarunya di bawah lensa air yang dibentuknya secara alami. "Alga jenis ini... belum pernah kulihat sebelumnya. Berkilauan seperti... seperti tumpahan oli di atas genangan air hujan, tapi dalam skala mikroskopis."
+
+Alga yang dimaksud Profesor Blobbert tumbuh subur di dekat sebuah objek aneh berwarna metalik yang sebagian terkubur di lumpur dasar kolam – sebuah pembungkus permen usang yang entah bagaimana bisa sampai di sana. Alga itu tidak hanya berwarna hijau, tetapi memancarkan spektrum warna pelangi yang lembut ketika cahaya (dari matahari yang menembus permukaan air) mengenainya dari sudut tertentu. Profesor Blobbert menamakannya *Algamaris Prismatica Karawangensis*.
+
+"Harus kuuji nilai nutrisinya," lanjut Profesor Blobbert, dengan hati-hati mengambil sejumput kecil *Algamaris Prismatica* menggunakan pseudopoda presisinya. Ia memasukkannya ke dalam vakuola makanan khusus untuk analisis. Efeknya hampir seketika. Sitoplasma Profesor Blobbert mulai berdenyut lebih cepat, lalu lebih lambat, lalu sangat cepat lagi. Pseudopodanya meregang dan menarik diri secara acak. Selama beberapa mikrodetik, ia merasa seperti baru saja memahami rahasia alam semesta, sebelum sensasi itu lenyap digantikan oleh keinginan kuat untuk menempel pada sebutir pasir.
+
+"Luar biasa!" seru Profesor Blobbert setelah kembali normal (atau senormal dirinya yang biasa). "Efek psikoaktif pada tingkat seluler! Atau mungkin hanya gangguan pencernaan yang sangat berwarna. Perlu penelitian lebih lanjut!" Ia tidak menyadari bahwa penemuannya yang aneh ini kelak akan memainkan peran penting dalam perang yang sedang berkecamuk tak jauh darinya.
+
+Sementara itu, seorang amuba muda bernama Kutilang, anggota rendahan dari Aliansi Alga Hijau Lumut, merasa bosan dengan perang. Tugasnya hanya berdiri di barisan belakang "Tembok Lendir Bergerak", sesekali didorong maju mundur oleh rekan-rekannya. Ia lebih tertarik menjelajahi lingkungan sekitar. Saat sedang menyelinap menjauh dari formasinya, ia tanpa sengaja melayang di dekat laboratorium Profesor Blobbert dan melihat kilauan aneh dari *Algamaris Prismatica*. Penasaran, ia mendekat, tertarik oleh warnanya yang tidak biasa.
+
+## Babak Tiga: Eskalasi Lendir dan Pengepungan Koloni Bakteri
+
+Perang berlanjut tanpa henti. Jenderal Klemer mulai frustrasi dengan taktik Baron Von Serpih yang sulit ditebak. "Mereka bergerak seperti... seperti kumpulan debu tertiup angin! Tidak disiplin! Tidak teratur!" keluhnya melalui getaran membran. Ia memutuskan untuk meningkatkan serangan. "Operasi Penyerapan Total!" perintahnya. Tujuannya: mengepung dan menyerap pos komando sementara Baron Von Serpih, yang didirikan di atas koloni bakteri *Bacillus Subtilis* yang sangat bergizi.
+
+Pengepungan dimulai. Pasukan Alga Hijau Lumut membentuk lingkaran rapat di sekitar koloni bakteri, perlahan-lahan merayap maju, mencoba memutus jalur suplai nutrisi (yaitu, akses ke air di sekitarnya) bagi pasukan Debu Elegan yang bertahan di sana. Baron Von Serpih menanggapi dengan manuver pertahanan yang ia sebut "Benteng Partikel Berputar". Amuba-amubanya melepaskan aliran terkontrol partikel halus dan lendir pengeras untuk menciptakan penghalang sementara.
+
+Pertempuran ini menjadi tontonan mikroskopis yang absurd. Amuba-amuba saling mendorong, mencoba menelan sebagian kecil pseudopoda lawan, atau melepaskan enzim pencernaan ke arah musuh (yang sebagian besar hanya larut tanpa efek berarti di air sekitarnya). Beberapa amuba bahkan mencoba menggunakan fragmen cangkang diatom sebagai senjata lempar, namun karena kurangnya lengan atau momentum yang signifikan, proyektil tersebut biasanya hanya melayang beberapa mikrometer sebelum tenggelam kembali ke lumpur.
+
+Di tengah kekacauan itu, Kutilang, yang masih terpesona oleh alga pelangi, tanpa sengaja menyerap beberapa helai *Algamaris Prismatica*. Efeknya berbeda padanya. Alih-alih menjadi bingung seperti Profesor Blobbert, Kutilang merasakan dorongan energi yang aneh. Pseudopodanya bergerak lebih cepat, lebih gesit. Ia merasa bisa bergerak menembus kerumunan amuba lain dengan mudah. Tanpa sadar, ia mulai bergerak zig-zag melewati medan pertempuran, meninggalkan jejak lendir berwarna pelangi tipis di belakangnya.
+
+Beberapa amuba dari kedua belah pihak yang bersentuhan dengan jejak lendir Kutilang mulai menunjukkan perilaku aneh. Beberapa menjadi sangat lamban, seolah-olah sitoplasma mereka berubah menjadi agar-agar padat. Yang lain menjadi hiperaktif, berputar-putar tak menentu dan menabrak rekan mereka sendiri. Kekacauan mulai menyebar, tidak lagi terkoordinasi oleh strategi para jenderal, tetapi oleh efek tak terduga dari alga pelangi.
+
+Profesor Blobbert, yang memantau pertempuran dari jauh dengan periskop air buatannya, mencatat fenomena ini dengan penuh semangat. "Luar biasa! Tampaknya metabolit sekunder dari *Algamaris Prismatica* memiliki efek neuro-modulatorik yang bervariasi tergantung pada kondisi fisiologis individu amuba! Atau mungkin hanya kebetulan belaka. Perlu lebih banyak data!"
+
+## Babak Empat: Klimaks Kriuk dan Intervensi Tak Terduga
+
+Kedua pemimpin, Jenderal Klemer dan Baron Von Serpih, sama-sama menyadari bahwa pertempuran untuk koloni bakteri telah berubah menjadi kekacauan yang tidak produktif. Fokus harus kembali pada hadiah utama: pelet "Lele Juara". Dengan susah payah, mereka berhasil menarik kembali pasukan mereka yang tersisa dan yang masih koheren secara mental, menuju lokasi pelet.
+
+"Pasukan Alga! Konsentrasikan seluruh kekuatan penyerapan pada pelet itu! Abaikan gangguan warna-warni itu!" perintah Klemer, meskipun sebagian dari dirinya bertanya-tanya apakah warna pelangi itu sebenarnya taktik baru musuh.
+
+"Para Ksatria Debu! Bentuk formasi 'Serapan Elegan Terakhir'! Kita akan mengklaim pelet itu dengan keanggunan yang tak tertandingi!" seru Von Serpih, sambil berusaha merapikan partikel emas di sitoplasmanya yang sedikit acak-acakan akibat pertempuran sebelumnya.
+
+Kedua pasukan merayap maju dalam apa yang seharusnya menjadi konfrontasi terakhir. Mereka bertemu tepat di atas permukaan pelet yang mulai melunak dan melepaskan molekul-molekul lezat ke air sekitarnya. Pseudopoda terulur, siap untuk memulai pesta penyerapan besar-besaran sambil terus saling dorong.
+
+Pada saat itulah Kutilang, yang masih dalam kondisi hiperaktif berwarna pelangi, secara tidak sengaja menabrak tumpukan besar *Algamaris Prismatica* di dekat laboratorium Profesor Blobbert. Tabrakan itu menyebabkan gumpalan besar alga aneh itu terlepas dan melayang tepat ke tengah-tengah kerumunan amuba yang sedang bersiap bertempur di atas pelet.
+
+Efeknya dahsyat dalam skala mikroskopis. Sejumlah besar amuba dari kedua belah pihak terpapar konsentrasi tinggi metabolit alga pelangi secara bersamaan. Hasilnya adalah simfoni kekacauan sitoplasmik. Sebagian membeku di tempat, pseudopoda mereka terkunci dalam pose aneh. Sebagian lagi mulai berputar tak terkendali, menabrak satu sama lain seperti bola-bola biliar mikroskopis. Beberapa bahkan mulai membelah diri secara prematur dan tidak teratur, menghasilkan amuba-amuba kecil yang kebingungan. Jenderal Klemer mendapati dirinya menempel erat pada sebutir pasir, tidak bisa bergerak. Baron Von Serpih berputar perlahan, mengeluarkan semburan partikel emas secara acak.
+
+Pertempuran terakhir untuk pelet "Lele Juara" berubah menjadi pesta dansa disko mikroskopis yang kacau balau dan tidak disengaja. Tidak ada lagi pihak yang bertikai, hanya sekumpulan amuba yang bingung dan berwarna-warni (bagi mereka yang dekat dengan alga) yang bergerak tak menentu.
+
+Dan seolah-olah itu belum cukup absurd, sebuah bayangan raksasa tiba-tiba menyelimuti medan perang. "Bayangan Raksasa" yang selama ini hanya menjadi bisik-bisik legenda amuba, kini menjadi kenyataan. Seekor lele dumbo berukuran sedang, tertarik oleh aroma pelet yang larut, turun ke dasar kolam. Dengan satu sedotan kuat dari mulutnya yang besar, ia menyedot pelet "Lele Juara", sebagian besar *Algamaris Prismatica*, lumpur di sekitarnya, dan sejumlah besar amuba yang sedang bertikai (atau berdisko).
+
+## Babak Lima: Kedamaian Sementara dan Riset Lanjutan
+
+Keheningan (jenis keheningan yang hanya bisa dialami oleh organisme bersel tunggal) turun di area yang tadinya merupakan medan perang. Sebagian besar kombatan utama, termasuk Jenderal Klemer dan Baron Von Serpih (meskipun nasib mereka di dalam perut lele tidak pasti), telah lenyap. Pelet yang diperebutkan juga hilang.
+
+Amuba-amuba yang tersisa, termasuk Kutilang yang efek alganya mulai memudar, perlahan-lahan kembali ke kesadaran normal mereka, atau apa pun yang dianggap normal bagi amuba. Mereka mendapati diri mereka berada di lanskap yang sedikit berubah, tanpa tujuan perang yang jelas. Beberapa mulai mengonsumsi bakteri yang tersisa dari koloni yang diperebutkan sebelumnya. Yang lain hanya melayang tanpa arah, menunggu partikel makanan berikutnya lewat. Perang Kriuk Pertama berakhir bukan dengan kemenangan atau kekalahan, tetapi dengan intervensi pencernaan skala besar.
+
+Profesor Blobbert, yang laboratoriumnya untungnya berada sedikit di luar jangkauan sedotan lele, mengamati akibatnya dengan penuh minat ilmiah. "Fenomenal! Intervensi eksternal skala makro! Dan efek *Algamaris Prismatica* tampaknya berumur pendek tetapi sangat disruptif dalam konsentrasi tinggi. Harus segera mempublikasikan ini di 'Jurnal Protoplasma Terkemuka'," gumamnya, sambil mulai mendiktekan catatannya ke sepotong membran sel yang bergetar.
+
+Kutilang, kini bebas dari tugas militernya yang membosankan dan efek pelangi yang membingungkan, kembali ke kebiasaan lamanya: menjelajahi dasar kolam. Ia menemukan sepotong kecil alga hijau biasa dan mulai menyerapnya dengan tenang. Baginya, perang itu adalah pengalaman yang aneh dan penuh warna, tetapi sekarang sudah berakhir. Ada dunia mikroskopis yang luas untuk dijelajahi, penuh dengan bakteri lezat dan partikel menarik lainnya.
+
+Di sudut lain kolam, dua amuba yang tidak terlibat dalam perang baru saja menemukan sebutir kecil remah biskuit yang tenggelam. Salah satu berkata (melalui getaran halus), "Hei, lihat ini! Kelihatannya enak." Yang lain menjawab, "Ya, tapi itu di wilayahku." Sebuah perselisihan baru mungkin akan segera dimulai, tetapi kali ini, mungkin tanpa alga pelangi atau intervensi lele raksasa. Setidaknya untuk sementara waktu. Dunia amuba kembali ke ritme lambatnya yang biasa, penuh dengan penyerapan nutrisi dan pembelahan diri yang tenang, sampai krisis makanan berikutnya muncul.
+
+---
+**Illustration:** "Microscopic view of a chaotic battle scene in murky pond water. Various amoebas, some slightly iridescent, are bumping into each other randomly around a half-dissolved fish pellet. Some amoebas are frozen mid-movement, others are spinning wildly. Above them looms the giant, blurry silhouette of a catfish mouth opening wide, sucking everything upwards in a vortex of water and debris."

@@ -1,0 +1,50 @@
+# Putaran Logam Pengingat Pengulangan
+
+## Jam yang Sedikit Terlalu Familiar
+
+Barnaby Buttercup bukanlah tipe orang yang hidupnya dipenuhi kejutan. Rutinitasnya begitu terstruktur hingga kalender dindingnya tampak lebih sebagai artefak sejarah daripada alat perencanaan. Setiap Selasa, misalnya, dia akan membeli sebungkus biskuit jahe dari toko kelontong yang sama, yang dijaga oleh seorang wanita yang senyumnya tampak membeku sejak tahun 1998. Setiap Kamis, dia akan kehilangan kunci rumahnya tepat pukul 17:03, hanya untuk menemukannya lagi di saku mantel yang tidak dia kenakan hari itu. Hidupnya adalah simfoni monoton yang menenangkan, sampai dia menemukan jam saku itu.
+
+Jam itu tergeletak di dasar sebuah peti tua berdebu di loteng rumah mendiang Bibi Mildred, seorang wanita yang koleksi topinya bisa menyaingi museum dan keyakinannya bahwa kucing bisa meramal cuaca hanya sedikit kurang kuat dari keyakinannya pada teh herbal. Jam saku itu terbuat dari logam keperakan yang kusam, diukir dengan pola sulur yang rumit dan tampak sangat, sangat penting. Sayangnya, seperti kebanyakan hal penting lainnya dalam hidup Barnaby (misalnya, tagihan pajak dan tanggal kedaluwarsa susu), jam itu tidak berfungsi. Jarum-jarumnya membeku pada pukul 3:17, seolah-olah waktu sendiri memutuskan untuk menyerah pada titik itu.
+
+Namun, ada sesuatu yang aneh tentang jam itu. Sesuatu yang samar-samar... akrab. Barnaby merasa pernah melihatnya sebelumnya, meskipun dia yakin tidak pernah menginjakkan kaki di loteng Bibi Mildred seumur hidupnya. "Aneh," gumamnya, memasukkan jam itu ke sakunya. "Rasanya seperti bertemu teman lama yang namanya lupa."
+
+## Gema yang Semakin Keras
+
+Sensasi aneh itu adalah awal dari segalanya. Beberapa hari kemudian, saat sedang menyeruput teh paginya (Earl Grey, dua gula, tanpa susu, seperti biasa), Barnaby merasakan gelombang deja vu yang kuat. Dia *yakin* dia pernah duduk di kursi yang sama persis, memegang cangkir yang sama persis, merasakan kehangatan teh yang sama persis merambat di tenggorokannya, sambil memikirkan hal yang sama persis tentang betapa membosankannya pola taplak mejanya.
+
+Awalnya, dia mengabaikannya sebagai kelelahan atau mungkin efek samping dari biskuit jahe yang mungkin sudah sedikit melewati masa jayanya. Tapi deja vu itu terus datang. Semakin sering, semakin kuat, semakin spesifik. Dia merasa pernah mendengar lelucon hambar bosnya sebelumnya (dan memang benar, bosnya hanya punya tiga lelucon). Dia merasa pernah melihat seekor burung merpati mendarat di jendela dengan sudut yang persis sama. Dia bahkan merasa pernah melakukan percakapan canggung dengan tetangganya, Nyonya Higgins (yang curiga Barnaby adalah agen rahasia yang menyamar sebagai kolektor perangko), tentang cuaca yang sama persis, dengan awan berbentuk kelinci yang sama persis melayang di atas kepala.
+
+"Ini mulai sedikit mengganggu," pikir Barnaby saat dia mendapati dirinya menjawab pertanyaan kasir supermarket sebelum kasir itu selesai bertanya, "Anda mau kantong plastik?"
+
+Dunia di sekitar Barnaby mulai terasa seperti rekaman yang diputar ulang oleh operator yang agak ceroboh. Orang-orang menatapnya dengan aneh ketika dia secara refleks menghindar dari kulit pisang yang *belum* dibuang oleh seorang pejalan kaki di depannya. Dia mulai menyelesaikan kalimat orang lain, bukan karena dia intuitif, tetapi karena dia benar-benar *ingat* pernah mendengarnya beberapa saat sebelumnya, atau mungkin kemarin, atau mungkin di putaran realitas sebelumnya yang mulai terasa sangat mirip dengan yang ini.
+
+## Mencari Jawaban di Tempat yang Salah
+
+Bertekad untuk mengembalikan hidupnya ke tingkat kebosanan yang dapat diprediksi, Barnaby memulai penyelidikan. Pertama, dia mengunjungi Tuan Wensleydale, seorang ahli jam tua yang tokonya berbau minyak dan waktu yang terhenti. Alih-alih memeriksa jam saku Barnaby, Tuan Wensleydale malah menghabiskan satu jam penuh menjelaskan seluk-beluk mekanisme pegas jam dinding Jerman era Bavaria, sesekali menyela dirinya sendiri untuk menawarkan Barnaby secangkir teh encer dan biskuit basi. Jam saku itu, menurutnya, "cukup standar, mungkin buatan Swiss, mungkin juga tidak," sebelum kembali mengagumi koleksi obeng miniaturnya.
+
+Selanjutnya, Barnaby mencoba berkonsultasi dengan Dr. Penelope Piffle, seorang psikolog yang kantornya dipenuhi bantal berwarna pastel dan patung-patung kucing yang merenung. Setelah mendengarkan cerita Barnaby dengan penuh perhatian (sambil sesekali melirik jam tangannya yang sangat modern dan digital), Dr. Piffle mendiagnosisnya dengan "Sindrom Keakraban Berlebihan Kronis dengan Kecenderungan Pra-Kognitif Minor." Solusinya? Lebih banyak tidur, lebih sedikit kafein, dan mungkin mencoba hobi baru seperti merajut atau mengumpulkan tutup botol.
+
+Putus asa, Barnaby bahkan mencari "Konsultan Fenomena Temporal Alternatif," seorang pria bernama Zorp (dia bersikeras itu nama aslinya) yang kantornya terletak di sebuah ruangan tak bernomor di antara lantai lobi dan lantai dua sebuah gedung perkantoran yang tampak normal. Zorp, yang mengenakan jubah berkelap-kelip dan kacamata hitam di dalam ruangan, mengklaim bahwa Barnaby mungkin mengalami "kebocoran realitas minor" atau "gema kronologis akibat gangguan medan kuantum lokal." Sarannya adalah Barnaby harus mencoba menyelaraskan frekuensi vibrasinya dengan alam semesta menggunakan kristal khusus (yang kebetulan dia jual dengan harga diskon). Barnaby sopan menolak.
+
+## Perangkat Pengingat yang Rusak
+
+Melalui semua petualangan yang membingungkan ini, Barnaby mulai memperhatikan satu pola: deja vu terasa paling kuat, paling memusingkan, ketika jam saku itu ada di dekatnya. Dia mencoba menyingkirkannya. Dia membuangnya ke tempat sampah, tetapi keesokan paginya jam itu kembali, terselip rapi di antara koran dan botol susu kosong di depan pintunya. Dia mencoba menguburnya di taman belakang, tetapi seekor anjing tetangga menggalinya kembali dan meletakkannya di keset dengan bangga. Dia bahkan mencoba mengirimkannya ke alamat acak di negeri antah berantah, tetapi tiga minggu kemudian, seorang petugas pos yang tampak kelelahan mengembalikannya, bergumam sesuatu tentang "paket yang terus berputar dalam sistem tanpa tujuan yang jelas."
+
+Akhirnya, pada suatu Selasa sore yang terasa sangat, sangat seperti Selasa sore sebelumnya, saat Barnaby menatap jam saku itu dengan putus asa, sebuah suara datar dan birokratis tiba-tiba terdengar dari jam tersebut. Itu bukan suara yang agung atau misterius, melainkan suara seseorang yang terjebak dalam pekerjaan layanan pelanggan seumur hidupnya.
+
+"Unit 734-Omega. Perangkat Pengingat Jadwal Kosmik Tingkat Rendah. Status: Operasional... sebagian. Terdeteksi anomali pengulangan persepsi pada subjek biologis terdekat. Harap abaikan. Ini adalah fitur, bukan bug. Atau mungkin bug. Dokumentasinya agak tidak jelas. Terima kasih atas kesabaran Anda. Waktu setempat sekarang... tidak relevan."
+
+Barnaby menatap jam itu. Jam itu menatap balik (secara metaforis, tentu saja, karena jam tidak punya mata, kecuali Anda menghitung dua lubang kecil tempat jarumnya dulu terpasang).
+
+Ternyata, jam saku itu bukanlah mesin waktu atau portal ke dimensi lain. Itu adalah produk dari semacam birokrasi kosmik yang terlalu bersemangat dan kurang terorganisir – Departemen Penyesuaian Kontinuitas Temporal Minor, Sub-Divisi Peristiwa Lokal Berulang. Tugasnya adalah memastikan peristiwa-peristiwa kecil yang sepele namun penting untuk stabilitas lokal (seperti Nyonya Higgins selalu kehilangan kunci gudangnya setiap Rabu ketiga) terjadi tepat waktu. Namun, unit khusus ini rusak. Alih-alih memicu peristiwa itu sendiri, ia malah memutar ulang *persepsi* Barnaby tentang peristiwa di sekitarnya, menciptakan deja vu tanpa henti. Itu seperti notifikasi kalender yang macet, tetapi untuk seluruh realitas pribadinya.
+
+## Hidup dengan Gema
+
+Apa yang terjadi selanjutnya agak antiklimaks. Tidak ada pertempuran epik melawan entitas waktu atau perjalanan mendebarkan melintasi paradoks. Barnaby mencoba beberapa metode untuk "mematikan" jam itu, termasuk merendamnya dalam semangkuk puding tapioka (yang hanya membuat jam itu lengket) dan membacakan buku telepon mundur (yang hanya membuatnya sakit tenggorokan).
+
+Akhirnya, seorang pria kecil berkacamata tebal dan membawa koper penuh formulir rangkap lima muncul di depan pintunya. Dia memperkenalkan diri sebagai Petugas Pengecekan Lapangan dari Departemen Penyesuaian Kontinuitas Temporal Minor. Dengan nada meminta maaf yang tulus namun terdengar sangat lelah, dia mengambil jam saku itu, meminta Barnaby menandatangani Formulir Pengakuan Paparan Anomali Temporal (dalam tiga salinan), dan menghilang dengan kepulan asap berwarna beige yang berbau seperti kertas tua dan penyesalan birokrasi.
+
+Deja vu Barnaby perlahan memudar, kembali ke tingkat normal yang sesekali muncul saat melihat orang asing yang mirip pamannya. Hidupnya kembali ke rutinitas yang nyaman dan dapat diprediksi. Namun, terkadang, saat membeli biskuit jahe pada hari Selasa atau kehilangan kuncinya pada hari Kamis pukul 17:03, senyum tipis muncul di wajahnya. Setidaknya, hidupnya pernah sedikit... berulang. Dan entah bagaimana, itu membuatnya sedikit kurang membosankan. Meskipun dia masih tidak yakin apakah awan itu benar-benar berbentuk kelinci. Mungkin saja itu hanya awan biasa yang kebetulan terlihat seperti kelinci. Atau mungkin tidak. Siapa yang tahu pasti di alam semesta yang tampaknya dijalankan oleh panitia yang sedikit linglung?
+
+---
+**Illustration:** "A man with a bewildered expression (Barnaby Buttercup) staring at an antique pocket watch that is inexplicably sitting on top of his breakfast cereal. In the background, a series of identical ghostly images of Barnaby performing mundane tasks (drinking tea, looking for keys, talking to a suspicious old lady neighbor) overlap each other, creating a visual representation of intense deja vu. The overall style should be whimsical, slightly cluttered, and reminiscent of slightly inefficient cosmic bureaucracy."

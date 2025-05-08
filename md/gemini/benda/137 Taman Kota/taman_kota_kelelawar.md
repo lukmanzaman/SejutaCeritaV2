@@ -1,0 +1,68 @@
+# Elegi Malam Penghuni Pohon Beringin Tua
+
+Di sudut Kota Kembang Sepatu yang hiruk pikuk oleh deru knalpot dan teriakan pedagang kaki lima yang menjajakan tahu bulat digoreng dadakan, tersembunyi sebuah oase ketenangan bernama Taman Harmoni Sentosa. Taman ini bukanlah taman biasa. Siang hari, ia dipenuhi tawa anak-anak yang bermain petak umpet di balik patung gajah semen yang catnya mulai pudar, dan pasangan lansia yang bernostalgia di bangku-bangku kayu jati imitasi. Namun, ketika matahari mulai tergelincir di ufuk barat dan lampu-lampu taman berpendar kekuningan, Taman Harmoni Sentosa bertransformasi menjadi panggung bagi opera malam yang tak kasat mata, dengan para kelelawar sebagai primadonanya.
+
+## ## Sang Dirigen Malam dan Simfoni Ultrasonik
+
+Adalah Pak Bronto, penjaga taman paruh baya dengan kumis melintang bagai gagang sapu ijuk dan perut yang menjadi saksi bisu kecintaannya pada nasi uduk pinggir jalan, yang menganggap dirinya sebagai dirigen tak resmi simfoni malam ini. Setiap senja, dengan seragam khaki yang sedikit kekecilan di bagian pinggang, ia akan berdiri di bawah pohon beringin paling tua di taman, sebuah pohon keramat yang akarnya menjulur seperti tentakel gurita malas, dan mulai bersiul. Bukan siulan biasa, melainkan repertoar opera Italia yang ia pelajari dari kaset loak. Pak Bronto percaya, siulan nada tinggi dari "Nessun Dorma" adalah kunci komunikasi antarspesies dengan para penghuni malam bersayap kulit itu.
+
+"Do... re... miii... Kliwir, dengarkan melodi ketertiban ini!" gumamnya, mata menyipit menatap tajuk beringin yang gelap. Ia yakin betul bahwa kelelawar-kelelawar itu menghargai upayanya menjaga harmoni lalu lintas udara di taman. Ia bahkan sudah membuat peta imajiner jalur penerbangan mereka, lengkap dengan zona larangan senggol dan area parkir udara darurat di dahan-dahan pohon asam jawa. Tentu saja, para kelelawar tidak pernah benar-benar mengonfirmasi teori Pak Bronto. Mereka terlalu sibuk dengan urusan mereka sendiri, yang ternyata jauh lebih kompleks daripada sekadar mencari nyamuk dan buah-buahan.
+
+Di dalam relung-relung gelap pohon beringin tua dan atap-atap gazebo yang terlupakan, komunitas kelelawar Taman Harmoni Sentosa memiliki struktur sosial yang, jika boleh dibilang, cukup feodalistik dengan sentuhan absurditas modern. Mereka dipimpin oleh Dewan Dengung Tinggi, sebuah majelis yang terdiri dari kelelawar-kelelawar paling senior dan paling pandai berfilsafat tentang aerodinamika dalam kegelapan. Pemimpin dewan ini adalah Kliwir, seekor kelelawar buah tua yang bulunya sudah mulai memutih di sekitar moncongnya dan sayapnya sedikit robek di bagian tepi, bekas perselisihan sengit mengenai hak teritorial atas buah jambu biji terakhir musim lalu.
+
+Kliwir adalah pemikir ulung. Ia sering menghabiskan waktu berjam-jam tergantung terbalik, merenungkan makna gema, ironi keberadaan serangga malam, dan apakah benar warna hitam itu melangsingkan. Pidato-pidatonya di hadapan dewan seringkali dimulai dengan analisis mendalam tentang kecepatan angin relatif dan diakhiri dengan pertanyaan retoris mengenai preferensi rasa antara laron dan ngengat bulan. "Saudara-saudara sebangsa kegelapan," Kliwir pernah berujar dengan suara seraknya yang menggema di rongga pohon, "Kita harus mempertahankan tradisi! Jalur penerbangan warisan leluhur adalah manifestasi kearifan yang teruji oleh ribuan kepakan sayap. Jangan biarkan ide-ide sinkronisasi formasi dan penggunaan tutup botol sebagai mata uang mengikis jati diri kita sebagai penerbang malam yang elegan!"
+
+## ## Friksi di Dalam Kegelapan dan Aroma Tak Diundang
+
+Namun, seperti halnya masyarakat mana pun, bahkan yang beroperasi dengan frekuensi ultrasonik, perubahan tak terhindarkan. Generasi muda kelelawar, yang menamakan diri mereka Kawanan Kelelawar Progresif, mulai merasa jengah dengan kepemimpinan Kliwir yang dianggap terlalu konservatif. Mereka, yang lebih sering menghabiskan waktu di dekat menara pemancar sinyal ponsel di pinggir taman (yang mereka yakini mempertajam kemampuan ekolokasi, meskipun Kliwir bersikeras itu hanya menyebabkan pusing tujuh keliling), menginginkan pendekatan yang lebih modern.
+
+"Formasi sinkron!" pekik seekor kelelawar muda bernama Ziiip, yang bercita-cita menjadi koreografer udara. "Bayangkan, kita terbang dalam pola geometris yang memukau! Itu akan meningkatkan efisiensi perburuan ngengat hingga 12,7 persen, berdasarkan simulasi gema yang saya lakukan pada kaleng bekas minuman soda!"
+
+"Dan tutup botol!" sahut yang lain, seekor kelelawar pemakan nektar bernama Nguing. "Mengapa kita harus terus bergantung pada barter buah atau lokasi tidur strategis? Dengan sistem moneter berbasis tutup botol, kita bisa menciptakan ekonomi mikro yang dinamis! Saya sudah menyusun proposal nilai tukar: satu tutup botol soda setara dengan tiga laron gemuk atau lima menit tidur di dahan paling tinggi!"
+
+Perdebatan antara kaum tradisionalis pimpinan Kliwir dan kaum progresif pimpinan Ziiip dan Nguing semakin memanas setiap malam. Dewan Dengung Tinggi seringkali berakhir dengan saling berteriak dalam frekuensi yang hanya bisa ditangkap oleh alat pendengar paling canggih (atau mungkin oleh beberapa jenis anjing pudel yang sangat sensitif). Pak Bronto, tentu saja, hanya mendengar keheningan yang ia interpretasikan sebagai tanda persetujuan atas siulan operanya. "Ah, mereka menikmati 'La Donna è Mobile' malam ini," gumamnya puas, sama sekali tidak menyadari krisis konstitusional yang sedang melanda komunitas bersayap di atas kepalanya.
+
+Di tengah ketegangan internal ini, muncul masalah eksternal yang tak kalah pelik. Beberapa minggu sebelumnya, tim pertamanan kota, dalam sebuah program yang disebut "Reboisasi Estetika Spontan", secara tidak sengaja menanam bibit Bunga Busuk Bahagia (sejenis *Rafflesia Arnoldii* varian urban yang langka dan beraroma tajam) tepat di bawah pohon beringin tua. Awalnya, bibit itu tidak menarik perhatian. Namun, ketika kelopak raksasanya mulai merekah, mengeluarkan aroma khas yang merupakan perpaduan antara kaus kaki basah yang terlupakan, durian terlalu matang, dan sedikit nada keju busuk, masalah pun dimulai.
+
+Aroma ini, meskipun menjijikkan bagi hidung manusia (Pak Bronto harus memakai tiga lapis masker kain motif batik saat berpatroli di area itu), ternyata merupakan undangan pesta bagi spesies kumbang malam raksasa bernama Kumbang Gedebug Riang. Kumbang-kumbang ini tidak hanya besar dan berisik saat terbang (suara kepakan sayap mereka mirip helikopter mini kehabisan oli), tetapi juga sangat teritorial dan tidak punya sopan santun ekolokasi. Mereka seringkali menabrak kelelawar yang sedang terbang, mengganggu sesi meditasi Kliwir, dan yang terparah, memakan laron-laron primadona sebelum para kelelawar sempat menangkapnya.
+
+"Ini bencana!" keluh Kliwir dalam rapat darurat Dewan Dengung Tinggi. "Aroma neraka dari tanaman aneh itu telah mengundang para barbar bersayap keras! Harmoni malam kita tercabik-cabik oleh suara 'gedebug-gedebug' mereka!"
+
+Pak Bronto juga menyadari gangguan ini, meskipun interpretasinya berbeda. "Hmm, sepertinya ada gangguan frekuensi malam ini," catatnya dalam buku log hariannya. "Mungkin siulan 'O Sole Mio'-ku kurang merdu. Besok coba nada yang lebih tinggi. Atau mungkin kumbang-kumbang itu alergi terhadap opera?" Ia mencoba berbagai solusi: menyemprotkan parfum melati di sekitar bunga (yang hanya membuat aromanya semakin aneh), memasang lonceng angin kecil (yang suaranya tenggelam oleh dengung kumbang), bahkan mencoba bersiul lagu dangdut koplo (yang tampaknya hanya membuat kumbang-kumbang itu semakin bersemangat).
+
+## ## Debat Agung Ekolokasi dan Pengeras Suara Tak Terduga
+
+Situasi mencapai puncaknya pada suatu malam yang sangat lembap, ketika bulan sabit menggantung tipis di langit seperti senyum misterius. Kawanan Kelelawar Progresif menuntut diadakannya Debat Agung Ekolokasi untuk menentukan arah masa depan komunitas. Kliwir, meskipun enggan, terpaksa menyetujuinya demi menjaga wibawa Dewan Dengung Tinggi.
+
+Lokasi debat dipilih: sebuah dahan besar yang menjorok tepat di atas tempat Pak Bronto biasa berdiri untuk sesi siulan malamnya. Tanpa mereka sadari, malam itu Pak Bronto membawa properti baru: sebuah megafon bertenaga baterai yang ia temukan di gudang taman, peninggalan acara senam massal yang gagal total tahun lalu. Ia bermaksud menggunakannya untuk "memproyeksikan harmoni opera" lebih jauh ke dalam tajuk pohon.
+
+Debat dimulai tepat saat Pak Bronto menyalakan megafonnya dan mulai bersiul aria pembuka dari "Carmen". Kliwir membuka argumennya dengan serangkaian klik dan pekikan bernada rendah yang kompleks, menjelaskan pentingnya tradisi dan bahaya perubahan yang gegabah. "Gema leluhur," dengungnya, "adalah peta jiwa kita di tengah kegelapan abadi!"
+
+Kemudian giliran Ziiip. Dengan penuh semangat, ia membalas dengan rentetan ultrasonik berkecepatan tinggi, memaparkan visi formasi terbang sinkron yang akan merevolusi perburuan. "Efisiensi! Presisi! Keindahan geometris!" pekiknya nyaring. Nguing menambahkan argumen tentang sistem ekonomi tutup botol, menghasilkan serangkaian bunyi 'pop' dan 'klik' ritmis yang ia sebut sebagai "simulasi pasar bebas ultrasonik".
+
+Argumen-argumen ini, yang seharusnya hanya terdengar oleh sesama kelelawar, secara tidak sengaja tertangkap dan diperkuat oleh megafon Pak Bronto. Hasilnya adalah sebuah kakofoni suara ultrasonik yang memantul-mantul di seluruh taman dengan intensitas yang belum pernah terjadi sebelumnya. Bagi telinga manusia, itu mungkin hanya terdengar seperti gangguan statis aneh atau suara jangkrik yang terlalu bersemangat. Tapi bagi Kumbang Gedebug Riang yang sedang berpesta di Bunga Busuk Bahagia, suara itu adalah mimpi buruk sonik.
+
+Frekuensi tinggi yang diperkuat secara acak itu ternyata sangat mengganggu sistem navigasi sederhana para kumbang. Mereka mulai terbang tak menentu, menabrak satu sama lain, berputar-putar pusing, dan akhirnya, dalam kepanikan massal, terbang menjauh dari taman secepat mungkin, meninggalkan Bunga Busuk Bahagia dalam kesendiriannya yang beraroma tajam.
+
+Di tengah kekacauan sonik itu, para kelelawar yang sedang berdebat pun terdiam. Mereka saling pandang (atau lebih tepatnya, saling merasakan gema satu sama lain) dengan bingung. Suara bising para kumbang yang mengganggu tiba-tiba lenyap.
+
+Pak Bronto, tidak menyadari perannya dalam eksodus kumbang, menurunkan megafonnya dengan puas. "Ah, 'Habanera' memang selalu berhasil menenangkan suasana," gumamnya. Ia mengira keheningan mendadak itu adalah tanda bahwa para kelelawar akhirnya mencapai pencerahan musikal berkat siulannya yang diperkuat.
+
+## ## Harmoni Baru (atau Semacamnya)
+
+Setelah kejutan sonik mereda, Kliwir dan Ziiip saling bertukar gema yang lebih tenang. Kejadian tak terduga itu entah bagaimana meredakan ketegangan.
+
+"Mungkin," ujar Kliwir perlahan, nadanya lebih reflektif, "ada sedikit ruang untuk inovasi dalam tradisi. Mungkin formasi terbangmu itu, Ziiip, bisa dicoba... sesekali... untuk acara-acara khusus."
+
+Ziiip, sedikit terkejut dengan konsesi itu, membalas, "Dan mungkin, Kliwir yang terhormat, kebijaksanaan jalur terbang leluhur memang memiliki nilai yang tak tergantikan untuk navigasi sehari-hari."
+
+Nguing mencoba menyela tentang tutup botol, tetapi dengungannya ditenggelamkan oleh kesepakatan tak terucapkan antara Kliwir dan Ziiip. Ekonomi tutup botol ditunda untuk sementara waktu, dianggap "terlalu disruptif untuk harmoni pasca-gedebug".
+
+Malam itu, sebuah kompromi absurd tercapai di dahan beringin tua. Para kelelawar sepakat untuk menggabungkan beberapa elemen modern (seperti latihan formasi terbang seminggu sekali, dipimpin oleh Ziiip) dengan tetap mempertahankan sebagian besar tradisi lama di bawah pengawasan Kliwir. Bunga Busuk Bahagia tetap dibiarkan mekar, namun tanpa gangguan Kumbang Gedebug Riang, aromanya menjadi semacam monumen aneh yang tidak terlalu mengganggu.
+
+Pak Bronto, dalam laporannya keesokan paginya, menulis: "Operasi Harmonisasi Malam berjalan sukses. Siulan opera yang diperkuat terbukti efektif mengusir hama kumbang pengganggu. Komunitas kelelawar tampak lebih tenang dan teratur. Direkomendasikan pengadaan megafon permanen untuk patroli malam."
+
+Dan begitulah, kehidupan di Taman Harmoni Sentosa kembali ke ritme malamnya yang unik. Para kelelawar terbang dalam formasi yang kadang kaku tradisional, kadang sedikit lebih eksperimental. Kliwir masih sering merenung terbalik, kini memikirkan tentang potensi filosofis dari megafon. Ziiip sibuk merancang pola terbang baru yang melibatkan manuver melewati patung gajah semen. Dan Pak Bronto, sang dirigen tak sadar, terus bersiul opera ke dalam malam, yakin bahwa ia adalah penjaga harmoni agung, tidak menyadari bahwa harmoni sejati di taman itu terbuat dari campuran tradisi kuno, ide-ide baru yang aneh, aroma bunga busuk, dan sedikit keberuntungan akustik yang tidak disengaja. Taman itu tetap menjadi panggung opera malamnya, sebuah simfoni absurd yang hanya bisa dipahami sepenuhnya oleh para penghuni bersayapnya.
+
+---
+**Illustration:** "A whimsical night scene in an Indonesian city park. In the foreground, a slightly overweight park ranger in a khaki uniform (Pak Bronto) proudly whistles into a large, old-fashioned megaphone aimed upwards. Above him, hanging upside down from the thick branches of a huge, ancient banyan tree, is a council of bats. One elderly bat with slightly white fur (Kliwir) looks thoughtful, while younger bats nearby strike dynamic, almost synchronized flying poses mid-air. In the background, slightly out of focus, is a giant, ludicrously large Rafflesia flower emitting faint, smelly-looking green vapour. Several large, cartoonishly panicked beetles are flying away from the flower in comical terror."

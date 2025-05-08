@@ -1,0 +1,46 @@
+# Ramalan Selada Esok Pagi
+
+## Sebuah Investasi Mengkilap di Masa Depan Pertanian Perkotaan
+
+Nama saya Barnaby Buttercup, meskipun saya lebih suka dipanggil Barnaby saja karena 'Buttercup' terdengar seperti nama kuda poni yang terlalu optimis. Dan optimisme, percayalah, adalah komoditas yang saya miliki dalam jumlah yang, menurut beberapa orang (terutama akuntan saya), berlebihan. Saat ini, saya berdiri di tengah-tengah apa yang saya sebut sebagai "Imperium Hidroponik Buttercup", yang sejujurnya lebih mirip balkon apartemen yang terlalu padat dengan pipa PVC dan lampu LED ungu yang membuat tetangga saya curiga saya sedang menjalankan operasi ilegal jenis lain. Tapi tidak, ini adalah pertanian urban masa depan! Saya menanam selada. Bukan sembarang selada, tentu saja. Ini adalah Selada Romaine 'Pencerahan Kosmik', varietas yang saya kembangkan sendiri (dengan sedikit bantuan dari beberapa benih yang saya pesan online dan instruksi yang saya abaikan).
+
+Kunci kesuksesan saya? Bukan pupuk organik dari kotoran kelelawar Himalaya atau air murni dari gletser Antartika yang dicairkan dengan hati-hati. Oh, tidak. Rahasia saya jauh lebih… berkilauan. Namanya adalah Orb Ramalan Cuaca Kuantum Agrikultural, atau ORCKA, sebuah bola kristal seukuran buah jeruk bali kecil yang saya dapatkan dari toko barang antik bernama "Relik & Probabilitas Acak". Pemiliknya, seorang pria dengan kumis yang tampaknya memiliki medan gravitasinya sendiri, meyakinkan saya bahwa ini bukan bola kristal biasa. "Ini menyelaraskan diri dengan fluktuasi kuantum lokal," bisiknya, seolah berbagi rahasia negara. "Memberikan prediksi mikro-meteorologi yang hiper-spesifik untuk area seluas… yah, kira-kira seluas balkon Anda." Sempurna! Harganya? Setara dengan biaya sewa apartemen saya selama tiga bulan, tapi hei, investasi!
+
+ORCKA ini tidak menampilkan awan atau matahari seperti bola ramalan cuaca rendahan di TV. Tidak. Ia menampilkan pusaran warna psikedelik, titik-titik cahaya yang berkedip acak, dan sesekali, apa yang tampak seperti resep kue jahe dalam bahasa yang belum ditemukan. Menurut manualnya (yang lebih mirip pamflet sekte daripada buku petunjuk), interpretasi adalah kunci.
+
+## Instruksi Operasional dari Dimensi Lain (Atau Sekitar Situ)
+
+Mengoperasikan ORCKA adalah seni tersendiri. Setiap pagi, saya menyajikannya secangkir kecil teh chamomile (tanpa gula, sesuai instruksi Bab 3, Pasal 2a: "Entitas Kuantum Tidak Menyukai Pemanis Buatan") dan menanyakan pertanyaan spesifik tentang nasib selada saya hari itu. Misalnya, kemarin ia menampilkan pola spiral berwarna nila dengan tiga titik kuning berkedip cepat di tepi kiri bawah. Manual mengatakan ini berarti: "Potensi serangan hama mikroskopis dari vektor udara tak terduga antara pukul 10:13 dan 10:17. Direkomendasikan: penghalang sonik frekuensi tinggi." Tentu saja saya tidak punya penghalang sonik, jadi saya memutar lagu death metal Skandinavia dengan volume maksimal selama empat menit. Saya tidak melihat hama apa pun setelah itu. Sukses!
+
+Prediksinya sering kali aneh. "Waspadai anomali kelembapan sporadis di kuadran D7 pada pukul 15:02, kemungkinan disebabkan oleh kerinduan kolektif varietas Lollo Rossa." Solusinya? Saya membacakan puisi cinta yang agak canggung kepada barisan selada merah keriting itu. Mereka tampak sedikit lebih segar setelahnya, atau mungkin itu hanya efek lampu ungu. Kadang-kadang, saat meramal kondisi yang sangat genting (seperti "kemungkinan foton liar yang beresonansi negatif dengan klorofil"), ORCKA mengeluarkan suara mendesis pelan, seperti ban sepeda yang kempes secara perlahan dan dramatis. Manual menyebutnya "pelepasan energi entropik sisa". Saya anggap itu pertanda baik, semacam dengkuran kosmik.
+
+## Fenomena Meteorologis Lokal dan Keluhan Konsumen yang Tidak Logis
+
+Anehnya, beberapa ramalan ORCKA tampak menjadi kenyataan, meski dengan cara yang sedikit melenceng. Ketika ia memprediksi "presipitasi padat minor tak terjadwal di sektor utara-barat", saya bersiap menghadapi hujan es. Yang terjadi adalah merpati tetangga menjatuhkan separuh bagel basi tepat di atas pot selada yang dimaksud. Cukup dekat, bukan? Ketika ia meramalkan "gangguan elektromagnetik akibat nostalgia berlebihan dari perangkat elektronik era 90-an", radio tua saya di dapur tiba-tiba menyala sendiri dan memainkan lagu Spice Girls. Ini memperkuat keyakinan saya. ORCKA tahu segalanya!
+
+Masalahnya, pelanggan saya tampaknya tidak sepaham dengan kehebatan selada saya. Awalnya pesanan mengalir deras, tertarik dengan embel-embel 'Pencerahan Kosmik'. Tapi kemudian keluhan mulai datang. "Selada Anda rasanya… seperti memikirkan makna kehidupan di hari Senin pagi," tulis seorang pelanggan. "Agak getir dan membuat saya ingin tidur siang." Yang lain mengeluh, "Teksturnya bagus, tapi kenapa rasanya seperti ada yang diam-diam menghakimi pilihan hidup saya?" Seorang chef dari restoran mewah menelepon saya, berteriak, "Selada Anda membuat *sous-chef* saya mempertanyakan realitas! Apa yang Anda masukkan ke dalamnya?!" Tentu saja, saya menjelaskan kepada mereka bahwa ini adalah efek samping dari selada yang tumbuh selaras dengan irama kuantum alam semesta. Mereka hanya belum siap untuk pencerahan kuliner. Dasar kaum barbar. Saya, sebagai narator yang bisa diandalkan dari kisah sukses saya sendiri, tahu bahwa mereka salah.
+
+## Penyingkapan yang Kurang Spektakuler Namun Tetap Meresahkan
+
+Kemudian, segalanya mulai berantakan, secara harfiah. Pompa air sistem hidroponik saya mulai mengeluarkan suara seperti seekor badger yang tersedak sendok. Lampu LED ungu mulai berkedip seperti lampu disko murahan sebelum akhirnya padam total. Larutan nutrisi mulai berbau seperti kaus kaki atlet yang terlupakan di dasar tas olahraga selama sebulan. Selada saya, alih-alih tercerahkan, tampak sangat depresi. Mereka layu dengan cara yang menyiratkan kepasrahan total terhadap ketidakadilan alam semesta.
+
+Dalam kepanikan, saya berlari ke ORCKA, menyajikan teh chamomile terbaik saya, bahkan menambahkan sepotong biskuit jahe (melanggar aturan, saya tahu, tapi ini darurat!). Saya memohon petunjuk. Bola itu hanya menampilkan layar statis abu-abu, seperti TV tua yang kehilangan sinyal, dan suara mendesisnya kini lebih keras, seperti ular kobra yang sedang kesal karena dibangunkan dari tidur siangnya. Frustrasi, putus asa, dan mungkin sedikit terpengaruh oleh aroma larutan nutrisi yang memabukkan, saya melakukan hal yang tak terpikirkan: Saya membanting ORCKA ke lantai.
+
+Ia tidak pecah menjadi serpihan kristal magis. Ia hanya terbelah menjadi dua bagian plastik akrilik murahan, mengungkapkan isi perutnya yang sangat tidak kuantum. Di dalamnya ada beberapa kabel acak-acakan, baterai AA yang bocor (oh, itu sumber desisannya!), dan sebuah papan sirkuit kecil dengan chip bertuliskan "Generator Pola Acak Deluxe - Model Anak-Anak". Tidak ada kristal, tidak ada kuantum, hanya teknologi murah yang dirancang untuk menampilkan pola warna-warni acak di layar LCD kecil yang sekarang retak. Itu bahkan bukan bola kristal, hanya bola mainan glorifikasi.
+
+Sebuah kesadaran yang dingin dan lembap mulai merayapi saya. Mungkin… mungkin saja… kegagalan panen saya tidak ada hubungannya dengan foton liar atau kerinduan kolektif selada. Mungkin itu karena saya menyiram tanaman dengan teh chamomile, memutar death metal pada jam-jam aneh, dan sepenuhnya mengabaikan pH larutan nutrisi karena "ORCKA bilang hari ini energinya sedang positif". Mungkin saya hanya seorang petani hidroponik yang sangat, sangat buruk.
+
+## Sebuah Epilog yang Sedikit Lembap dan Penuh Pertanyaan
+
+Saya duduk di balkon saya, dikelilingi reruntuhan pipa PVC dan selada yang tampak siap menyambut kematian. Aroma kegagalan (dan baterai bocor) memenuhi udara. Saya menatap chip 'Generator Pola Acak Deluxe' di tangan saya. Mainan anak-anak. Sungguh memalukan.
+
+Tapi kemudian… sebuah pikiran kecil yang mengganggu muncul. Bagaimana jika… generator pola acak itu *tidak* sepenuhnya acak? Bagaimana jika, dalam skala kuantum yang tak terbayangkan, ia *memang* menangkap semacam gema dari probabilitas kosmik? Bagaimana jika bagel merpati itu *bukan* kebetulan?
+
+Saya mengambil satu pot selada terakhir yang masih menunjukkan tanda-tanda kehidupan yang samar – sehelai daun yang sedikit kurang layu dari yang lain. Dengan hati-hati, saya menempelkan chip generator pola acak yang rusak itu ke tanah pot menggunakan selotip. Lalu, saya menyiramnya dengan sisa larutan nutrisi yang berbau aneh itu.
+
+"Kita lihat saja," gumam saya pada selada yang tampak skeptis itu. "Mungkin sedikit kekacauan acak adalah yang kau butuhkan."
+
+Di langit, awan berkumpul membentuk formasi yang anehnya mirip wajah pria berkumis yang menjual bola itu padaku. Atau mungkin itu hanya awan biasa. Sulit untuk memastikannya akhir-akhir ini.
+
+---
+**Illustration:** "A bewildered man in an apron standing on a cramped apartment balcony overflowing with malfunctioning hydroponic pipes and wilting lettuce under flickering purple LED lights. He is holding a cracked acrylic ball revealing cheap electronics and leaking batteries, staring intently at a single surviving lettuce plant that has a small computer chip taped to its pot with duct tape. In the background, a pigeon drops a half-eaten bagel onto the setup."

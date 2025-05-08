@@ -1,0 +1,38 @@
+# Kepanikan Berminyak di Kompleks Kembang Sepatu
+
+## Awal Mula Kegemparan Jamur
+
+Semuanya dimulai pada hari Selasa yang luar biasa membosankan di Kompleks Perumahan Kembang Sepatu VII, sebuah tempat yang namanya jauh lebih eksotis daripada kenyataannya. Kenyataan di Kembang Sepatu VII biasanya berkisar pada jadwal pembuangan sampah yang membingungkan dan perdebatan sengit tentang siapa yang anjingnya buang air di taman depan rumah siapa. Namun, Selasa itu berbeda. Selasa itu adalah hari di mana Barnaby Purnomo, seorang pria yang hidupnya diatur oleh spreadsheet Excel dan ketakutan irasional terhadap gluten, menemukan *sesuatu* di halaman belakang rumahnya.
+
+Sesuatu itu adalah jamur. Bukan jamur biasa yang muncul setelah hujan dan cocok untuk tumisan (meskipun Barnaby tetap tidak akan memakannya karena potensi kontaminasi silang dengan sesuatu yang mungkin mengandung gluten). Tidak, jamur ini aneh. Warnanya ungu kebiruan yang mencolok dan, yang paling meresahkan, tampak bersinar redup dalam keremangan sore. Barnaby, yang naluri pertamanya adalah menyalahkan tetangga sebelah karena mungkin membuang limbah eksperimen kimia ilegal (dia selalu curiga pada Pak Broto yang hobi merakit drone dari kaleng biskuit), segera menyadari bahwa jamur serupa bermunculan di seluruh kompleks. Dan semuanya tampak memiliki satu kesamaan: pemilik rumah adalah pengguna setia "Minyak Goreng Cap Bawang Berkilau".
+
+## Teori Konspirasi dan Ilmuwan Garasi
+
+Dalam hitungan jam, Kembang Sepatu VII dilanda kepanikan ringan hingga sedang. Grup WhatsApp kompleks meledak dengan teori-teori yang semakin liar. Ada yang yakin ini adalah invasi jamur alien pertama, pertanda kiamat ekologis, atau, menurut Bu Laras yang baru saja mengikuti seminar motivasi daring, manifestasi fisik dari energi positif kolektif warga (meskipun dia tidak bisa menjelaskan mengapa energi positif terlihat seperti jamur bercahaya yang agak licin).
+
+Di tengah kekacauan ini, muncullah Profesor (gadungan) Herman Wasito. Profesor Wasito adalah pensiunan guru fisika yang menghabiskan masa tuanya di garasi, mencoba membuktikan teori relativitas menggunakan pemanggang roti bekas dan sejumlah besar selotip. Dia mendeklarasikan dengan penuh wibawa (sambil menyeka oli dari kacamatanya) bahwa jamur-jamur itu adalah "Entitas Fungal Lintas Dimensi" yang tertarik oleh struktur molekul unik dalam Minyak Goreng Cap Bawang Berkilau. "Minyak itu," katanya dengan suara bergetar karena antusiasme (atau mungkin karena terlalu banyak kopi), "bertindak sebagai semacam mercusuar kuantum, memanggil spora dari realitas alternatif!" Tentu saja, tidak ada yang mengerti apa maksudnya, tetapi kedengarannya sangat ilmiah sehingga banyak yang mulai menimbun garam dan aluminium foil, berdasarkan saran samar Profesor Wasito tentang "menangkal frekuensi interdimensional". Barnaby, tentu saja, termasuk di antara mereka. Spreadsheet-nya sekarang memiliki kolom baru: "Probabilitas Invasi Jamur Alien vs Biaya Aluminium Foil".
+
+Barnaby mencoba melakukan penyelidikan sendiri. Dia mewawancarai tetangganya, mengumpulkan sampel jamur dengan penjepit salad (yang kemudian dia buang karena takut kontaminasi), dan menghabiskan berjam-jam menatap label komposisi Minyak Goreng Cap Bawang Berkilau, mencari petunjuk tersembunyi. Petunjuk yang dia temukan hanyalah daftar standar asam lemak dan vitamin A yang diperkaya, yang sama sekali tidak membantu kecuali jika alien kebetulan kekurangan vitamin A. Satu-satunya "bukti" nyata yang dia kumpulkan adalah kesaksian Pak Bejo, penjaga malam kompleks, yang bersumpah melihat salah satu jamur itu "berkedip seperti lampu disko murahan" sekitar pukul tiga pagi. Namun, kredibilitas Pak Bejo agak diragukan mengingat reputasinya yang suka tidur sambil berjalan dan klaim sebelumnya bahwa dia pernah melihat Elvis mengendarai sepeda roda tiga di taman bermain.
+
+## Minyak, Jamur, dan Kebenaran yang Mengecewakan
+
+Kegemparan mencapai puncaknya pada pertemuan darurat warga di balai serba guna kompleks. Profesor Wasito sudah menyiapkan presentasi PowerPoint yang dibuat dengan buruk (lengkap dengan efek suara laser setiap kali slide berganti) tentang teori lintas dimensinya. Warga menahan napas, siap menerima takdir mereka sebagai tuan rumah bagi jamur alien atau sebagai subjek eksperimen pemerintah yang serba salah.
+
+Namun, sebelum Profesor Wasito sempat menekan tombol "play" pada proyektor pinjamannya, pintu balai terbuka dan masuklah Ibu Ratna, ketua Klub Berkebun "Asoka Ceria" Kembang Sepatu VII. Ibu Ratna adalah wanita paruh baya yang tenang, yang antusiasme terbesarnya biasanya dicurahkan pada varietas baru bugenvil dan perang tanpa henti melawan kutu putih.
+
+"Maaf mengganggu," kata Ibu Ratna dengan suaranya yang lembut namun tegas, mengabaikan Profesor Wasito yang tampak kecewa karena momen kejayaannya terinterupsi. "Saya rasa ada sedikit kesalahpahaman mengenai jamur-jamur itu."
+
+Dia kemudian menjelaskan, dengan kesabaran seorang guru taman kanak-kanak yang menjelaskan mengapa kita tidak boleh makan lem, bahwa jamur bercahaya itu adalah hasil karyanya. Itu adalah varietas jamur bioluminesen eksperimental yang dia kembangkan sendiri, yang dia beri nama *Mycena Luminosara Ratnae* (meskipun dia mengakui nama itu masih dalam proses). Dia sedang menguji coba pupuk organik baru yang dia buat, dan salah satu bahan utamanya, untuk menambah kandungan lipid, adalah… ya, tebak saja… minyak goreng bekas.
+
+"Saya mengumpulkan minyak jelantah dari beberapa tetangga," jelasnya, "dan kebetulan, merek Cap Bawang Berkilau tampaknya cukup populer di sini. Sepertinya ada senyawa spesifik dalam minyak itu, mungkin setelah proses pemanasan tertentu, yang bereaksi dengan substrat kompos saya dan secara signifikan meningkatkan kemampuan bioluminesensi jamur."
+
+Dia bermaksud menjadikan jamur itu kejutan besar untuk Lomba Taman Kompleks tahunan, sebuah acara yang tingkat persaingannya bisa menyaingi Olimpiade. "Saya hanya ingin membuat sesuatu yang sedikit berbeda tahun ini," katanya sambil tersenyum tipis. "Saya tidak menyangka akan menyebabkan kepanikan antar-dimensi."
+
+Keheningan menyelimuti balai serba guna. Profesor Wasito diam-diam mematikan proyektornya. Barnaby merasakan campuran aneh antara kelegaan dan kekecewaan yang mendalam. Tidak ada alien. Tidak ada konspirasi. Hanya seorang wanita paruh baya yang terlalu bersemangat dengan hobinya berkebun dan penggunaan minyak goreng bekas yang tidak konvensional. Spreadsheet-nya terasa sangat tidak relevan sekarang.
+
+Warga bubar dengan perasaan campur aduk. Beberapa tertawa, beberapa menggerutu tentang waktu yang terbuang, dan beberapa masih curiga bahwa penjelasan Ibu Ratna hanyalah bagian dari konspirasi yang lebih besar (karena, ayolah, jamur bercahaya?).
+
+Malam itu, Barnaby berdiri di halaman belakangnya, menatap jamur ungu kebiruan yang bersinar lembut. Mereka tidak lagi tampak mengancam atau misterius. Mereka hanya... jamur. Mungkin agak aneh, tapi tetap saja jamur. Dia bertanya-tanya apakah jamur itu bisa dimakan. Mungkin tidak. Tapi setidaknya, dia tidak perlu lagi khawatir tentang invasi alien. Kekhawatiran terbesarnya kini kembali ke jadwal pembuangan sampah yang membingungkan dan potensi kontaminasi gluten. Dan entah kenapa, itu terasa sangat melegakan.
+
+---
+**Illustration:** "A slightly panicked man in pajamas (Barnaby) peering suspiciously over his fence at a neighbor's garden which is dotted with bizarre, faintly glowing blue-purple mushrooms. In the background, another neighbor (Professor Wasito) wearing a lab coat over a t-shirt is adjusting a contraption made of a toaster, tin cans, and lots of wires, pointing it towards the mushrooms with intense concentration. The scene should have a slightly absurd, suburban-nightmare feel."

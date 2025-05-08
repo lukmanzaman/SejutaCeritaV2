@@ -1,0 +1,47 @@
+# Perihal Tujuh Belas dan Kekacauan Flora
+
+## Sebuah Taman Bernama Kegelisahan
+
+Taman Kota Harapan Sentosa, demikian nama resminya tertera pada plakat perunggu yang sudah agak kehijauan karena oksidasi dan, kemungkinan besar, lumut eksotis yang tak teridentifikasi. Namun, bagi para pengunjung tetapnya—sekelompok individu yang keunikannya hanya bisa disaingi oleh koleksi jamur langka di sudut paling lembap taman—tempat itu lebih dikenal sebagai Arena Kegelisahan Arboretum. Bukan karena tanamannya gelisah, tentu saja tidak. Tanaman cenderung cukup tenang dalam menghadapi krisis eksistensial, tidak seperti manusia. Kegelisahan itu milik Barnaby Buttondown.
+
+Barnaby adalah pria yang hidupnya diatur oleh presisi numerik yang biasanya hanya ditemukan pada program komputer yang ditulis dengan buruk atau jadwal kereta api antarkota. Angka keramatnya, pusat dari alam semesta pribadinya yang rapi namun rapuh, adalah tujuh belas. Bukan enam belas, bukan delapan belas. Tujuh belas. Angka prima yang gagah, berdiri tegak di antara kerumunan angka-angka genap yang membosankan dan angka-angka ganjil lain yang kurang memiliki karisma matematis. Setiap pagi, tepat pukul 07:17, Barnaby akan memasuki taman melalui Gerbang Timur (gerbang ketiga dari utara, jika Anda menghitung tiang penyangganya yang berjumlah... yah, tujuh belas), melangkah tujuh belas kali di jalur kerikil utama, berbelok ke kiri, lalu duduk di bangku nomor tujuh belas. Di sana, ia akan mengeluarkan tujuh belas biji bunga matahari pilihan (organik, tentu saja) dan mencoba memberi makan tepat tujuh belas merpati. Ini bukan sekadar rutinitas; ini adalah ritual sakral, sebuah negosiasi halus dengan kosmos untuk secercah keberuntungan.
+
+## Peraturan, Penjaga, dan Pertanda Merpati
+
+Taman ini sendiri beroperasi di bawah serangkaian peraturan yang tampaknya dirancang oleh komite yang terdiri dari birokrat, penyair surealis, dan seekor badger yang sangat bingung. Salah satu peraturan, yang tertulis dengan huruf kecil di bagian bawah papan pengumuman yang sebagian besar tertutup iklan les piano hilang, berbunyi: "Dilarang keras memberi makan unggas air dengan roti tawar setelah pukul 14:53 pada hari-hari yang namanya mengandung huruf 'R'." Peraturan lain menyatakan: "Pengunjung dihimbau untuk tidak merenungkan makna awan kumulonimbus secara berlebihan, terutama jika berbentuk seperti teko."
+
+Penjaga taman, seorang wanita bernama Agnes Quillwort, tampaknya adalah satu-satunya orang yang memahami (atau setidaknya berpura-pura memahami) logika di balik peraturan ini. Agnes memiliki pandangan filosofis tentang ekosistem taman. Baginya, taman bukanlah sekadar kumpulan pohon dan bangku, melainkan sebuah organisme kompleks dengan "arus keberuntungan"-nya sendiri, yang katanya lebih sering beresonansi dengan angka delapan (jumlah bebek di kolam utama) atau tiga (jumlah pohon elm yang secara misterius tumbuh miring ke arah barat daya).
+
+"Angka tujuh belas itu terlalu... runcing, Barnaby," katanya suatu pagi, sambil mengamati Barnaby yang sedang frustrasi karena merpati kedelapan belas terus mencoba mencuri jatah biji bunga matahari merpati ketujuh belas. "Kau mencoba memaksakan sudut pada sesuatu yang mengalir bulat seperti kolam bebek. Coba pikirkan angka delapan. Angka delapan itu seperti kacamata, membantumu melihat dunia dua kali."
+
+Barnaby hanya mendengus. Memikirkan angka delapan terasa seperti pengkhianatan terhadap prinsip intinya. Itu seperti meminta seorang ksatria untuk menukar pedangnya dengan sendok sup.
+
+Masalahnya, alam semesta tampaknya berkonspirasi melawan ritual tujuh belas Barnaby. Suatu hari, bangku nomor tujuh belas tiba-tiba dicat ulang dengan warna oranye neon yang menyakitkan mata, warna yang menurut perhitungan rumit Barnaby berada pada frekuensi getaran yang sangat tidak beruntung. Di hari lain, tepat saat ia akan meletakkan biji bunga matahari ketujuh belas, sekelompok Pengamat Burung Lokal (yang lebih sibuk berdebat sengit tentang apakah siulan burung pipit tadi bernada B-flat atau A-sharp) tanpa sengaja menumpahkan termos berisi teh herbal panas di dekat kakinya, menyebabkan seluruh populasi merpati di area itu terbang panik, termasuk target ketujuh belasnya.
+
+"Ini sabotase kosmik!" keluh Barnaby kepada Agnes, sambil membersihkan percikan teh dari sepatunya yang praktis.
+"Mungkin alam semesta hanya sedang mencoba memberitahumu sesuatu, Barnaby," jawab Agnes dengan tenang, "Mungkin ia ingin kau mencoba menghitung jumlah kelopak bunga aster di sana. Aku cukup yakin ada dua puluh tiga. Angka yang menarik, dua puluh tiga."
+
+## Festival Kekacauan dan Angsa Pendendam
+
+Puncak dari perjuangan numerik Barnaby terjadi selama Festival Taman Tahunan, sebuah acara yang dirancang untuk merayakan ketenangan alam namun secara ironis selalu berakhir dengan kekacauan ringan dan setidaknya satu insiden yang melibatkan selai dan alat musik tiup. Barnaby melihat ini sebagai kesempatan emas. Dengan keramaian festival sebagai kamuflase, dia akan melakukan "Ritual Agung Tujuh Belas": memberi makan tujuh belas tupai yang berbeda dengan tujuh belas kacang almond pilihan yang telah ia urutkan berdasarkan tingkat kekilapan cangkangnya.
+
+Rencananya, seperti kebanyakan rencana yang melibatkan hewan liar dan obsesi numerik, segera berantakan. Tupai pertama menyambar kacang dan langsung kabur. Tupai kedua menatap kacang dengan curiga, lalu menggigit jari Barnaby. Tupai ketiga hingga keenam tampaknya sedang rapat serikat pekerja di dahan pohon terdekat dan menolak untuk turun. Upayanya untuk mendekati tupai ketujuh membuatnya tersandung akar pohon yang (dia bersumpah) tidak ada di sana semenit yang lalu, menumpahkan sisa kacang almondnya ke jalur lari anak-anak yang sedang mengikuti lomba balap karung.
+
+Dalam kepanikannya untuk mengumpulkan kacang-kacangnya yang berharga, Barnaby tanpa sengaja terlalu dekat dengan Kolam Delapan. Ini adalah kesalahan fatal. Kolam Delapan adalah wilayah kekuasaan seekor angsa jantan besar bernama Jenderal Von Fluffernutter, seekor unggas dengan temperamen buruk dan pandangan teritorial yang ekstrem. Sang Jenderal, melihat intrusi Barnaby sebagai provokasi pribadi, segera melancarkan serangan dengan kepakan sayap yang mengintimidasi dan suara desisan yang mirip ketel bocor.
+
+Barnaby berlari menyelamatkan diri, melupakan sejenak angka tujuh belas, tupai, dan martabatnya. Dia berlari zig-zag melintasi lapangan festival, dikejar oleh angsa yang marah, melewati stan lempar gelang, panggung pertunjukan boneka, dan kerumunan orang yang menonton lomba makan pai blueberry. Di tengah kekacauan itulah, selembar kertas kecil berwarna biru muda, yang tertiup angin dari meja undian amal, menempel di wajahnya.
+
+Setelah berhasil mengelabui Jenderal Von Fluffernutter dengan bersembunyi di balik patung perunggu pendiri taman (yang secara kebetulan memiliki tujuh belas kancing di rompinya, sebuah fakta yang biasanya akan membuat Barnaby gembira tetapi saat ini terlewatkan), Barnaby mencabut kertas dari wajahnya. Itu adalah tiket undian. Nomor 384. Angka yang sama sekali tidak berarti baginya.
+
+Lima belas menit kemudian, saat MC festival yang berkeringat mengumumkan pemenang hadiah utama undian amal, nomor 384 dipanggil. Barnaby, masih agak syok dan berlumuran sedikit lumpur kolam, maju ke depan dengan ragu. Hadiahnya? Bukan perjalanan mewah, bukan mobil baru, bukan bahkan voucher belanja. Hadiahnya adalah persediaan pupuk kompos berkualitas tinggi seumur hidup, disumbangkan oleh perusahaan daur ulang lokal "Hijau Selamanya".
+
+## Epilog Pupuk dan Perspektif Baru
+
+Malam itu, Barnaby Buttondown duduk di sebuah bangku taman—bukan nomor tujuh belas, tetapi nomor dua puluh tiga, karena bangku tujuh belas sedang diduduki oleh pasangan muda yang sedang berdebat tentang nama yang cocok untuk kucing baru mereka. Di tangannya tergenggam sertifikat kepemilikan pupuk kompos seumur hidup. Itu bukanlah pencerahan kosmik yang dia harapkan dari angka tujuh belas. Itu bahkan bukan sesuatu yang dia inginkan. Apartemennya tidak memiliki taman.
+
+Agnes Quillwort berjalan mendekat, membawa secangkir minuman herbal yang beraroma samar seperti tanah basah dan optimisme hati-hati. "Nah, Barnaby," katanya lembut, "Terkadang, keberuntungan datang dalam bentuk yang paling... subur. Mungkin alam semesta tidak peduli dengan angka tujuh belasmu, tapi ia jelas berpikir kau perlu mulai berkebun."
+
+Barnaby menatap sertifikat itu, lalu ke langit malam yang dipenuhi bintang-bintang yang acuh tak acuh. Mungkin Agnes ada benarnya. Mungkin alam semesta memang punya selera humor yang aneh. Mungkin keberuntungan bukanlah tentang menemukan angka yang tepat, tetapi tentang tersandung ke dalam tumpukan kompos saat dikejar angsa. Itu adalah pemikiran yang aneh, sedikit membingungkan, dan sama sekali tidak dapat dihitung. Dan untuk pertama kalinya dalam waktu yang lama, Barnaby Buttondown merasa sedikit... bebas. Atau mungkin itu hanya efek dari aroma pupuk yang samar-samar terbawa angin.
+
+---
+**Illustration:** "A middle-aged man in slightly rumpled office clothes (Barnaby) being chased through a chaotic park festival scene by a very angry, large white goose. In the background, stalls are overturned, children in sack race outfits look bewildered, and a small, blue lottery ticket is stuck squarely on Barnaby's forehead. The overall mood is frantic but comical, in a slightly absurd, British humor style."

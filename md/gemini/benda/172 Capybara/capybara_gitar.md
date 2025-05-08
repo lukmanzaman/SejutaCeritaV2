@@ -1,0 +1,74 @@
+# Nada Tenang Dari Tepi Sungai
+
+Di Kampung Tepian Seruling, ketenangan bukanlah sekadar keadaan pikiran, melainkan sebuah industri kecil yang dikelola secara kolektif dan tak sengaja oleh para penduduknya, termasuk fauna setempat. Kisah ini berpusat pada salah satu warganya yang paling tenang, seekor kapibara bernama Kordian, dan hubungannya yang tak terduga namun mendalam dengan sebuah gitar akustik usang yang nasibnya, seperti banyak hal di kampung itu, agak melenceng dari tujuan awalnya.
+
+## Awal Mula Sebuah Legenda (Yang Mungkin Sedikit Berlebihan)
+
+Semua bermula ketika Pak Bejo, seorang mantan musisi keliling yang kini lebih fokus pada budidaya lumut untuk akuarium, memutuskan bahwa gitar lamanya—sebuah instrumen merek "Genta Senja" dengan leher yang sedikit melengkung akibat terlalu sering bersandar di dinding yang lembap—lebih cocok menjadi penghuni alam bebas ketimbang pengumpul debu di sudut gudangnya. Dengan upacara pelepasan yang khidmat namun hanya disaksikan oleh seekor cicak yang skeptis, Pak Bejo meletakkan gitar itu di bawah pohon Randu Alas di tepi sungai, berharap alam akan mendaur ulangnya menjadi sesuatu yang lebih berguna, mungkin sarang burung atau tempat jamur eksotis tumbuh.
+
+Alam, dalam kebijaksanaannya yang tak terduga, memiliki rencana lain. Dan rencana itu melibatkan Kapibara Kordian. Kordian bukanlah kapibara biasa, jika memang ada yang namanya kapibara biasa. Ia memiliki aura ketenangan yang begitu pekat sehingga burung-burung sering salah mengiranya sebagai batu berlumut dan mencoba mematuk serangga imajiner dari punggungnya. Kordian menjalani hari-harinya dengan rutinitas yang sakral: berendam, mengunyah rumput pilihan, berjemur, dan sesekali menatap cakrawala dengan tatapan yang oleh beberapa penduduk dianggap filosofis, padahal kemungkinan besar ia hanya sedang memproses pencernaannya yang kompleks.
+
+Suatu sore, saat sedang melakukan inspeksi rutin terhadap vegetasi tepi sungai, Kordian menemukan artefak baru di wilayahnya: gitar Genta Senja. Ia mendekatinya dengan kewaspadaan seekor herbivora yang terbiasa dengan predator, meskipun predator terbesar di Tepian Seruling hanyalah rasa kantuk yang menyerang setelah makan siang. Setelah beberapa menit mengendus dan menatap gitar itu dari berbagai sudut—sebuah proses yang oleh pengamat manusia mungkin disalahartikan sebagai kontemplasi mendalam tentang seni dan bentuk—Kordian tampaknya mencapai kesimpulan. Gitar itu, dengan bodinya yang cekung dan senar-senarnya yang sedikit kendur, ternyata sangat ideal untuk beberapa keperluan praktis.
+
+## Fungsi Baru Sebuah Instrumen Tua
+
+Awalnya, Kordian menggunakan gitar itu sebagai sandaran punggung yang nyaman saat berjemur. Lengkungan leher gitar yang cacat itu secara ergonomis (menurut standar kapibara) pas dengan kontur punggungnya. Kemudian, ia menemukan fungsi lain: rongga gitar ternyata tempat yang sejuk untuk menyimpan beberapa helai rumput segar pilihannya, menjaganya dari terik matahari langsung. Penduduk kampung yang melihatnya hanya tersenyum maklum. "Kordian memang kreatif," komentar Bu Lastri, penjual getuk lindri, saat melihat kapibara itu tidur siang dengan kepala bersandar pada badan gitar. "Mungkin dia sedang mencari inspirasi."
+
+Namun, fungsi paling revolusioner—dan yang menjadi inti dari legenda ini—muncul beberapa minggu kemudian. Kordian memiliki kegemaran khusus pada jenis alga sungai tertentu, yang hanya tumbuh di dasar bebatuan licin. Alga ini, yang disebut penduduk lokal sebagai "Lumut Sutra Kehijauan", memiliki rasa yang lezat (lagi-lagi, menurut standar kapibara) tetapi cenderung basah dan sulit dikunyah jika tidak dikeringkan sedikit. Biasanya, Kordian akan menjemurnya di atas batu datar. Tapi suatu hari, entah karena batu favoritnya sedang ditempati keluarga berang-berang yang sedang piknik atau karena percikan ide genius yang hanya bisa dipahami oleh mamalia pengerat semi-akuatik, Kordian mencoba metode baru.
+
+Dengan hati-hati, ia mengambil sejumput Lumut Sutra Kehijauan dan menyampirkannya di antara dua senar gitar Genta Senja yang paling tebal. Posisi gitar yang bersandar di pohon membuat senar-senar itu terpapar angin sepoi-sepoi dan sinar matahari sore secara optimal. Kordian tampak puas. Ia kemudian menambahkan beberapa jumput lagi di senar-senar lainnya.
+
+Saat angin bertiup lembut melintasi senar-senar yang kini dihiasi untaian alga hijau, terciptalah suara yang aneh. Bukan nada musik yang jernih, melainkan dengungan rendah yang bergetar, campuran antara desahan angin, gesekan alga kering, dan resonansi kayu tua. *Ngggg... ngiing... nggong...* Bunyi itu samar, hampir tak terdengar oleh telinga manusia biasa yang sibuk dengan obrolan warung kopi atau suara sinetron dari televisi tetangga.
+
+Tapi Kordian, dengan pendengarannya yang mungkin lebih peka terhadap frekuensi tertentu (atau mungkin hanya karena ia berada tepat di sebelah sumber suara), tampak menikmati efeknya. Ia duduk diam di samping gitar, matanya setengah terpejam, seolah sedang mendengarkan simfoni pribadi yang dimainkan oleh angin dan alga.
+
+## Resonansi Tak Terduga dan Interpretasi Liar
+
+Fenomena "musik alga" Kordian mungkin akan tetap menjadi rahasia pribadinya jika tidak karena efek samping yang tak terduga. Ternyata, dengungan halus yang dihasilkan oleh kombinasi angin, alga spesifik, dan senar gitar Genta Senja (terutama yang sedikit berkarat) memiliki pengaruh aneh pada fauna air di sekitarnya.
+
+Pak Sobirin, pemancing veteran yang biasa mangkal tak jauh dari pohon Randu Alas, adalah orang pertama yang menyadari keanehan itu. Biasanya, ikan lele di area itu terkenal pemalu dan baru keluar di malam hari. Tapi beberapa sore terakhir, setiap kali Kordian memulai "ritual pengeringan alga"-nya, sekawanan lele akan muncul ke permukaan dan berenang berputar-putar dengan gerakan yang anehnya tampak... terkoordinasi. Hampir seperti sedang menari waltz, jika ikan lele punya konsep tentang dansa ballroom.
+
+"Saya kira mata saya sudah rabun," cerita Pak Sobirin di warung kopi Mbah Karto. "Tapi kemarin jelas-jelas saya lihat ada dua lele dumbo berdansa tango di bawah gitar Kordian. Yang satu bahkan seperti mencoba memimpin!"
+
+Cerita Pak Sobirin disambut tawa, tapi kemudian Bu Lastri menambahkan pengamatannya. "Saya juga lihat yang aneh. Kupu-kupu! Biasanya kupu-kupu Gajah Papilio hanya terbang sore hari kalau ada bunga Kembang Sepatu mekar. Tapi kemarin, waktu Kordian 'main gitar' itu, puluhan kupu-kupu Gajah terbang berputar-putar di atas gitar, sayapnya berkilauan kena matahari sore. Indah sekali, seperti ada pesta dansa peri."
+
+Berita tentang "konser kapibara" mulai menyebar di Kampung Tepian Seruling. Interpretasi pun bermacam-macam. Ada yang menganggapnya pertanda baik, bahwa alam sedang bersuka cita. Ada yang menduga Kordian adalah reinkarnasi seorang musisi hebat yang kini berkomunikasi melalui media yang tidak konvensional. Pak Bejo, sang pemilik gitar asli, merasa campur aduk antara geli dan sedikit tersinggung. "Saya dulu belajar main gitar bertahun-tahun, tidak pernah bisa bikin lele menari," keluhnya, meskipun diam-diam ia mulai tertarik dan sesekali mengamati Kordian dari kejauhan, bahkan pernah meletakkan sejumput rumput gajah berkualitas premium di dekat gitar sebagai bentuk apresiasi (atau mungkin sogokan agar Kordian tidak merusak senarnya lebih parah).
+
+Seorang mahasiswa biologi yang sedang melakukan penelitian tentang pola migrasi burung Bulbul Cabul secara tidak sengaja merekam suara dengungan gitar Kordian beserta kepakan sayap kupu-kupu yang sinkron. Tanpa mengetahui konteksnya, ia mengunggah rekaman audio berjudul "Suara Alam Eksotis Tepian Sungai Jawa" ke sebuah forum online pencinta suara alam. Anehnya, rekaman itu memenangkan penghargaan bulanan kategori "Komposisi Bio-Akustik Paling Inovatif", mengalahkan rekaman suara paus bungkuk bernyanyi opera dan simfoni katak pohon Amazon. Ketenaran Kordian, meskipun bersifat virtual dan salah paham, mulai menggema di sudut-sudut internet yang aneh.
+
+## Kedatangan Sang Ahli dan Pertunjukan Cahaya Alami
+
+Kabar tentang kapibara musisi dari Tepian Seruling akhirnya sampai ke telinga Budi Seriosa, seorang kritikus musik ternama dari ibu kota. Budi dikenal dengan ulasannya yang tajam, sinis, dan seringkali meremehkan segala bentuk musik yang tidak sesuai dengan kanon klasik Eropa atau jazz improvisasi era 1950-an. Ia menganggap berita ini sebagai hoax pedesaan yang menggelikan, kesempatan bagus untuk menulis artikel sarkastik tentang kebodohan masyarakat udik dan mendapatkan sedikit publisitas.
+
+Dengan membawa notes, pena bermerek mahal, dan sikap skeptis yang dipoles sempurna, Budi Seriosa tiba di Kampung Tepian Seruling. Ia disambut dengan keramahan khas desa, yang justru membuatnya semakin curiga. "Pasti ada udang di balik batu," gumamnya sambil menyesap teh melati yang disuguhkan Mbah Karto.
+
+Ia meminta diantar ke lokasi "pertunjukan". Sore itu, seperti biasa, Kordian sedang bersiap untuk ritual pengeringan alganya. Ia baru saja kembali dari penyelaman singkat dan membawa beberapa jumput Lumut Sutra Kehijauan segar. Dengan gerakan lambat dan metodis, ia mulai menatanya di senar-senar gitar Genta Senja. Budi Seriosa mengamati dengan cermat, senyum sinis tersungging di bibirnya, siap mencatat setiap detail absurd untuk artikelnya.
+
+Angin sore mulai bertiup. Dengungan halus itu mulai terdengar. *Ngggg... ngiing...* Budi mendengus. "Ini? Ini yang disebut musik? Ini bahkan tidak bisa disebut noise," catatnya. Ia melirik ke sungai, mencari lele yang menari. Tidak ada. Ia mendongak, mencari kupu-kupu berpesta. Hanya ada beberapa lalat buah yang terbang tanpa arah. "Sudah kuduga. Tipuan belaka," tulisnya lagi.
+
+Namun, malam itu berbeda. Kebetulan, malam itu adalah malam bulan purnama, dan air sungai sedang surut pada titik terendahnya, memperlihatkan beberapa formasi batuan aneh di dasar sungai yang biasanya terendam. Dan secara kebetulan pula, Kordian memilih jenis Lumut Sutra Kehijauan yang sedikit lebih tebal dari biasanya.
+
+Saat bulan purnama mencapai puncaknya, cahayanya jatuh tepat pada gitar Genta Senja. Leher gitar yang sedikit melengkung itu—cacat produksi yang dulu dikeluhkan Pak Bejo—secara tak sengaja berfungsi seperti lensa atau cermin cekung yang aneh. Cahaya bulan terkumpul dan terpantul dari permukaan kayu yang dipernis tipis, lalu secara presisi terfokus pada satu titik di permukaan air sungai yang tenang di depan gitar.
+
+Tepat di titik fokus cahaya bulan itu, hidup sekelompok plankton bioluminesen yang sangat langka, yang biasanya hanya aktif dalam kondisi pencahayaan dan getaran spesifik. Dengungan frekuensi rendah dari senar gitar yang dijemuri alga tebal, ditambah dengan fokus cahaya bulan dari leher gitar yang melengkung, ternyata merupakan kombinasi sempurna untuk memicu reaksi mereka.
+
+Perlahan, titik di permukaan air itu mulai berpendar dengan cahaya hijau kebiruan yang lembut. Dengungan gitar Kordian, *ngggong... ngggiiing...*, seolah menjadi irama bagi pendaran cahaya itu. Semakin kuat angin bertiup, semakin keras dengungannya, dan semakin terang pendaran plankton. Cahaya itu menyebar, membentuk pola-pola abstrak yang bergerak mengikuti arus kecil di permukaan air.
+
+Kawanan lele yang tadinya bersembunyi kini muncul, bukan untuk menari waltz, tetapi tertarik oleh cahaya dan getaran itu, siluet gelap mereka bergerak-gerak di dalam pendaran hijau kebiruan. Di udara, bukan kupu-kupu, melainkan ribuan kunang-kunang yang entah datang dari mana, mulai berkerlap-kerlip serempak, seolah merespons pertunjukan cahaya di air.
+
+Seluruh tepian sungai diterangi oleh cahaya bulan, pendaran plankton, dan kerlipan kunang-kunang, diiringi oleh dengungan monoton namun menghipnotis dari gitar alga Kordian. Pemandangan itu surealis, indah, dan benar-benar tidak disengaja.
+
+Budi Seriosa berdiri terpaku. Notes dan penanya terlepas dari genggaman. Senyum sinisnya lenyap, digantikan oleh ekspresi bingung, takjub, dan sedikit ketakutan. Ia mencoba mencari penjelasan rasional: ilusi optik, gas rawa, halusinasi akibat teh melati Mbah Karto. Tapi tak ada penjelasan yang memuaskan. Ia menyaksikan fenomena itu sampai bulan mulai turun dan pendaran cahaya memudar seiring dengan meredanya angin dan Kordian yang mulai mengantuk lalu tertidur di samping gitarnya.
+
+## Epilog di Tepi Sungai
+
+Keesokan paginya, Budi Seriosa meninggalkan Kampung Tepian Seruling dalam diam. Artikel sarkastiknya tidak pernah ditulis. Sebaliknya, beberapa minggu kemudian, muncul esai panjang di sebuah jurnal seni avant-garde berjudul "Hydro-Acoustic Expressionism dan Planktonic Light Orchestra: Menemukan Kembali Musik di Tepian Sungai Jawa", yang ditulis dengan gaya sangat akademis dan penuh jargon, memuji kejeniusan "Maestro Kapibara Anonim" dalam menciptakan instalasi seni multisensori yang melampaui batas-batas konvensional. Esai itu membuat Budi Seriosa menjadi bahan tertawaan di kalangan kritikus musik arus utama, tetapi memberinya status kultus di kalangan seniman eksperimental dan ahli biologi kelautan yang bingung.
+
+Di Kampung Tepian Seruling, kehidupan kembali normal. Kordian tetap melanjutkan rutinitas pengeringan alganya di gitar Genta Senja, tidak menyadari status barunya sebagai maestro avant-garde atau penyebab kebingungan seorang kritikus kota. Para lele kembali menjadi pemalu, kupu-kupu Gajah kembali mengejar bunga Kembang Sepatu, dan kunang-kunang hanya muncul jika cuaca memungkinkan. Pertunjukan cahaya plankton hanya terjadi lagi beberapa kali setahun, ketika kondisi bulan, air, angin, dan jenis alga yang dipilih Kordian secara kebetulan selaras.
+
+Pak Bejo kadang-kadang masih meletakkan rumput berkualitas atau bahkan sepotong kecil buah pepaya di dekat gitar, sebagai bentuk penghormatan diam-diam kepada sang "musisi". Ia bahkan mulai membersihkan gitar itu sesekali, memastikan senarnya tidak terlalu berkarat, meskipun ia tidak pernah mencoba memainkannya lagi. Gitar itu kini sepenuhnya milik Kordian dan alam.
+
+Dan begitulah, di tepi sungai yang tenang itu, sebuah kapibara terus menjalani hidupnya yang damai, sesekali menciptakan keajaiban tak sengaja dengan sebuah gitar tua dan beberapa helai alga, sebuah pengingat bahwa seni, atau setidaknya sesuatu yang menyerupainya, bisa ditemukan di tempat-tempat paling tak terduga, bahkan jika sang seniman sendiri lebih tertarik pada cemilan sorenya.
+
+---
+**Illustration:** "A serene capybara (Kordian) sitting calmly beside an old, slightly warped acoustic guitar resting against a tree by a riverbank at twilight. Stringy green algae are draped over the guitar strings. In the river water in front of the guitar, patches of water glow with soft blue-green bioluminescent light, swirled into abstract patterns. A few large catfish swim through the glowing patches. In the air, numerous fireflies sparkle synchronously. The overall mood is peaceful, magical, and slightly absurd."

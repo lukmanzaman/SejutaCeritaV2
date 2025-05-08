@@ -1,0 +1,46 @@
+# Riuh Rendah Roda Gila dan Gerak Jiwa
+
+## Tentang Pekan Raya dan Sedikit Tragedi Koreografi
+
+Pekan Raya Ceria Sentosa Abadi, sebuah nama yang terdengar seperti hasil rapat panitia yang terlalu banyak minum es teh manis dan kehabisan ide, kembali digelar tahun ini. Terletak di lapangan yang lebih mirip medan perang lumpur pasca-hujan daripada pusat hiburan keluarga, karnaval ini adalah tradisi tahunan yang dijalankan dengan semangat optimisme yang berbatasan dengan delusi. Wahana-wahananya adalah monumen berjalan untuk karat dan improvisasi teknik. Ada Komidi Putar "Kecepatan Siput" yang enggan berputar melawan arah jarum jam karena, menurut operatornya yang berminyak, "melawan takdir itu tidak baik." Ada juga Rumah Hantu "Istana Kegelapan Minim Bujet" di mana sebagian besar hantunya tampaknya sedang mengambil cuti bersamaan, digantikan oleh poster Drakula yang diprint buram dan beberapa sarang laba-laba asli yang lebih menakutkan daripada properti mana pun.
+
+Namun, magnet utama Pekan Raya tahun ini, setidaknya menurut brosur yang dicetak miring di kertas HVS tipis, adalah Kompetisi Tari Interpretif Beregu Tingkat Kelurahan. Sebuah acara yang dianggap sebagai puncak ekspresi artistik lokal, atau setidaknya alasan yang bagus untuk mengenakan kostum aneh di depan umum. Panggung utama, sebuah konstruksi kayu lapuk yang sedikit miring ke kiri, berdiri gagah (atau setidaknya, berdiri) di sebelah wahana Bianglala "Roda Nasib" yang mengeluarkan bunyi derit misterius setiap kali angin bertiup lebih kencang dari bisikan. Konon, kompetisi ini sangat penting untuk menjaga moral warga kelurahan, sebuah klaim yang sulit dibuktikan mengingat sebagian besar penonton tampak lebih tertarik pada antrean penjual arum manis.
+
+## Parade Para Penari Batin
+
+Menjelang sore, ketika matahari mulai memanggang aspal retak di sekitar lapangan, para peserta kompetisi mulai berdatangan. Mereka adalah kumpulan jiwa-jiwa artistik yang unik, atau mungkin hanya orang-orang yang tidak punya kegiatan lain di hari Minggu.
+
+Yang pertama muncul adalah Tim "Gerak Batin Semesta". Kostum mereka adalah pernyataan fashion yang berani: karung goni yang dimodifikasi dengan sentuhan artistik daun pisang kering dan beberapa tutup botol bekas sebagai aksen berkilauan. Pemimpin mereka, seorang pria kurus dengan tatapan mata menerawang bernama Pak Tejo, menjelaskan bahwa tarian mereka akan mengeksplorasi "koneksi primordial antara manusia, alam semesta, dan paket data internet yang hampir habis."
+
+Menyusul di belakang mereka adalah Tim "Ekspresi Jiwa Merdeka". Kelompok ini seluruhnya terdiri dari lansia enerjik, dipimpin oleh Ibu Ratmi, seorang wanita berusia 78 tahun yang gerakannya mungkin lambat, tapi tatapan matanya setajam silet. Mereka mengenakan seragam batik cerah dan membawa properti berupa kartu antrean palsu. Tema tarian mereka, menurut selebaran yang mereka bagikan, adalah "Sebuah Ode untuk Kesabaran: Menunggu Giliran di Fasilitas Kesehatan Tingkat Pertama." Sangat relevan, sangat membumi.
+
+Dan terakhir, datanglah sang unggulan, Tim "Harmoni Raga Sukma". Dipimpin oleh koreografer eksentrik yang menuntut dipanggil "Madame Esmeralda" (nama aslinya kemungkinan besar Siti), tim ini terdiri dari penari-penari muda yang tampak sangat serius. Kostum mereka berkilauan, riasan mereka tebal, dan aura ambisi mereka begitu kuat hingga hampir bisa dirasakan seperti medan gaya. Madame Esmeralda, dengan gaun ungu menyala dan kacamata hitam besar meskipun hari sudah mulai gelap, mengklaim bahwa tarian mereka bukan sekadar gerakan, melainkan "ramalan cuaca dalam bentuk koreografi puitis." Sebuah klaim yang disambut dengan kerutan dahi oleh sebagian besar orang.
+
+Sebelum acara dimulai, terjadi sedikit kehebohan. Salah satu penari dari Tim "Harmoni Raga Sukma" tiba-tiba panik karena kehilangan sebelah sepatunya. Insiden kecil ini segera memicu berbagai teori konspirasi di antara penonton: sabotase dari tim lain, pencurian oleh makhluk halus penghuni Bianglala, atau mungkin sepatunya memutuskan untuk memulai karir solo. Madame Esmeralda hanya tersenyum misterius, menambah aura teka-teki di sekitar timnya.
+
+## Ketika Seni Bertemu Derit Besi Tua
+
+Kompetisi pun dimulai. Tim "Gerak Batin Semesta" tampil pertama. Gerakan mereka aneh dan tersentak-sentak, lebih mirip orang yang putus asa mencari sinyal Wi-Fi gratis daripada mengeksplorasi koneksi primordial. Pak Tejo mengakhiri penampilan dengan membeku dalam posisi menempelkan ponsel ke telinga, sebuah pose yang sangat dipahami oleh penonton modern.
+
+Berikutnya adalah Tim "Ekspresi Jiwa Merdeka". Penampilan mereka adalah mahakarya realisme. Mereka bergerak sangat lambat, duduk, berdiri, mengipasi diri dengan kartu antrean, sesekali menghela napas panjang. Begitu meyakinkan, hingga beberapa penonton di barisan depan tanpa sadar ikut tertidur lelap. Ibu Ratmi menutup tarian dengan mengangkat kartu antreannya tinggi-tinggi, seolah baru saja dipanggil setelah menunggu berjam-jam. Tepuk tangan meriah membahana, sebagian mungkin karena lega penampilan itu akhirnya selesai.
+
+Akhirnya, tiba giliran Tim "Harmoni Raga Sukma". Musik mengalun dramatis. Gerakan mereka kompleks, penuh putaran, lompatan, dan ekspresi wajah yang intens. Apakah ini benar-benar meramalkan cuaca? Sulit dikatakan. Ada gerakan yang tampak seperti awan berkumpul, ada yang seperti angin kencang, ada juga yang entah kenapa mirip orang mencoba membuka toples selai yang macet. Madame Esmeralda berdiri di tepi panggung, memberikan instruksi bisik-bisik yang terdengar seperti "Lebih banyak petir! Rasakan badainya!"
+
+Tepat di puncak penampilan mereka, ketika para penari membentuk formasi rumit yang mungkin melambangkan tekanan udara rendah atau diskon besar-besaran di supermarket, terjadi interupsi. Wahana Bianglala "Roda Nasib" di sebelah panggung tiba-tiba mengeluarkan suara deritan yang memekakkan telinga, diikuti bunyi "KRAAAK!" yang mengerikan. Salah satu kabinnya terlihat miring pada sudut yang sangat tidak sehat. Semua mata, termasuk mata para juri, sontak tertuju pada drama mekanik yang berlangsung di ketinggian. Petugas wahana berlarian panik, penonton menahan napas.
+
+Setelah beberapa menit penuh ketegangan (dan beberapa teriakan dari penumpang di kabin yang miring), situasi berhasil dikendalikan. Perhatian pun kembali ke panggung. Anehnya, Tim "Harmoni Raga Sukma" sudah selesai. Mereka berdiri membeku dalam pose akhir yang sangat ambigu – beberapa menunjuk ke langit, beberapa menutupi mata, satu orang tampak sedang memeriksa ponselnya. Musik sudah berhenti. Tidak ada yang tahu pasti apa yang terjadi pada beberapa menit terakhir tarian mereka.
+
+## Keputusan Juri dan Misteri Sepatu yang Terpecahkan
+
+Dewan juri, yang terdiri dari Bapak Lurah (yang tampak lebih tertarik pada ponselnya), Mas Bejo si penjual gulali (yang matanya terus melirik dagangannya), dan seekor kucing belang tiga bernama Belang (yang tertidur pulas di atas meja nilai), tampak sangat kebingungan. Setelah berdiskusi singkat yang lebih banyak diisi dengan suara dengkuran Belang, mereka mengambil keputusan.
+
+Juara pertama diberikan kepada Tim "Ekspresi Jiwa Merdeka". Alasannya? "Penampilan mereka paling menyentuh realitas kehidupan kita sehari-hari dan memiliki nilai edukasi tentang pentingnya kesabaran," umum Bapak Lurah dengan nada datar. Ibu Ratmi dan timnya menerima piala plastik emas dengan senyum puas.
+
+Madame Esmeralda naik pitam. "Tidak mungkin! Karya kami terlalu agung untuk dipahami pikiran dangkal!" teriaknya, gaun ungunya berkibar dramatis. "Kalian tidak melihat ramalannya? Tarian kami tadi memprediksi... memprediksi insiden Bianglala itu! Itu adalah metafora badai masalah teknis yang melanda pekan raya ini!"
+
+Lalu, bagaimana dengan sepatu yang hilang? Ternyata, itu bukan sabotase atau fenomena gaib. "Oh, sepatu itu?" kata Madame Esmeralda dengan santai, seolah baru teringat. "Itu bagian dari metode. Saya menyuruhnya melepas satu sepatu untuk mengukur tingkat kelembapan dan daya cengkeram panggung kayu lapuk ini. Variabel penting dalam koreografi ramalan cuaca, tahu?"
+
+Pekan Raya Ceria Sentosa Abadi ditutup dengan pengumuman resmi bahwa Bianglala akan segera diperbaiki, "kemungkinan besar sebelum pekan raya tahun depan, atau tahun depannya lagi." Penonton pulang dengan perasaan campur aduk antara terhibur dan bingung. Seni interpretif memang misterius, hampir semisterius kenapa ada orang yang mau naik wahana Bianglala yang berderit itu. Tapi setidaknya, masih ada arum manis dan harapan bahwa tahun depan, hantu di Rumah Hantu akan kembali dari cuti bersama mereka.
+
+---
+**Illustration:** "A chaotic carnival scene at dusk. In the foreground, a panel of bizarre judges (a bored official, a cotton candy vendor, a sleeping tabby cat) look confusedly at a group of elderly interpretive dancers in bright batik holding fake queue numbers triumphantly on a rickety wooden stage. In the background, a rusty Ferris wheel cabin hangs precariously sideways, with tiny figures inside waving frantically. Another dance troupe in sackcloth costumes is trying to get phone signal nearby. The overall mood is absurdly humorous and slightly dilapidated."

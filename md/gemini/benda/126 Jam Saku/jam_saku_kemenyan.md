@@ -1,0 +1,38 @@
+# Detik Berlalu Dalam Kepulan Asap
+
+## Tentang Presisi dan Partikel Tersuspensi
+
+Barnabas Prawirotomo bukanlah orang yang akan Anda tuduh sembrono terhadap waktu. Sebaliknya, Barnabas memperlakukan waktu dengan penghormatan yang biasanya hanya diberikan kepada pajak penghasilan atau prospek bertemu calon mertua untuk pertama kalinya. Sumber devosinya ini adalah sebuah jam saku perak peninggalan kakek buyutnya, seorang pria yang, menurut legenda keluarga yang agak kabur, pernah mencoba meramal cuaca menggunakan sempoa dan sekantong kacang polong beku (dengan tingkat keberhasilan yang, terus terang saja, tidak jauh berbeda dari ramalan cuaca modern).
+
+Jam saku tersebut, meskipun indah dengan ukiran sulur daun yang rumit dan rantai yang selalu kusut di kantong celana Barnabas pada saat-saat paling tidak tepat, memiliki kebiasaan kecil yang aneh: ia cenderung kehilangan sekitar 3,7 detik setiap hari Selasa dan entah bagaimana mendapatkan kembali 2,1 detik pada hari Jumat sebelum makan siang. Barnabas tidak melihat ini sebagai cacat mekanis; baginya, itu adalah bisikan halus dari alam semesta, semacam kode morse temporal yang hanya bisa dipahami oleh mereka yang cukup peka (atau cukup bosan) untuk memperhatikannya.
+
+Namun, ketepatan waktu yang dijunjung tinggi Barnabas sering kali harus bersaing dengan praktik lain yang sama pentingnya dalam rutinitas hariannya: pembakaran kemenyan. Ini bukan kemenyan biasa yang Anda temukan di toko suvenir turis, yang baunya seperti campuran kapur barus dan harapan palsu. Tidak, Barnabas menggunakan resep warisan dari Bibi Rukmini, seorang wanita yang percaya bahwa jenis kemenyan yang tepat, dibakar pada sudut fase bulan yang benar (informasi yang ia peroleh dari kalender astrologi yang dibeli dari saluran belanja TV kabel), dapat "menyetel ulang frekuensi keberuntungan pribadi seseorang". Barnabas, yang merasa frekuensi keberuntungannya sering kali terdengar seperti siaran radio rusak, dengan patuh mengikuti ritual ini setiap pagi di sudut apartemennya yang sempit, berharap asapnya akan membawa aura positif atau setidaknya mengusir bau kaus kaki bekas dari kamar sebelah.
+
+## Upaya Sinkronisasi di Lingkungan Birokratis
+
+Kantor tempat Barnabas bekerja, Departemen Penyesuaian Detail Minor dan Reklasifikasi Formulir (DPDMRF), adalah sebuah labirin kubikel berwarna krem pucat dan koridor yang diterangi lampu neon yang berdengung dengan nada mengancam. Hari itu, Barnabas memiliki misi penting: memastikan presentasinya tentang "Optimalisasi Penggunaan Stapler di Lingkungan Kerja Modern" berjalan tepat waktu dan, yang lebih penting, mengesankan Ibu Laksmi Wulandari, kepala departemen yang efisiensinya legendaris dan senyumnya sejarang komet Halley.
+
+Merasa bahwa jam sakunya mungkin memerlukan sedikit 'dorongan kosmik' ekstra, Barnabas memutuskan untuk menggabungkan kedua obsesinya. Pagi itu, setelah menyetel jam sakunya dengan sinyal waktu radio (yang ironisnya selalu terlambat beberapa detik), ia menyelipkan sebongkah kecil kemenyan 'Penarik Kesempatan Emas' (menurut labelnya yang ditulis tangan dengan spidol ungu) ke dalam sakunya. Rencananya sederhana, jika sedikit tidak lazim: tepat sebelum presentasi, ia akan menyelinap ke ruang utilitas dan membakar sedikit kemenyan di dekat saluran ventilasi utama, berharap asap keberuntungan akan menyelimuti ruang rapat.
+
+Tentu saja, seperti kebanyakan rencana yang melibatkan penyelundupan bahan mudah terbakar ke dalam gedung pemerintah, ada beberapa hambatan. Pertama, ruang utilitas terkunci. Kedua, ketika ia akhirnya berhasil membuka paksa kuncinya menggunakan pembuka surat (yang secara permanen merusak pembuka surat tersebut), ia menemukan saluran ventilasi utama dijaga oleh jaring laba-laba yang tampak begitu kuno dan kokoh sehingga mungkin terdaftar sebagai cagar budaya.
+
+Tidak putus asa, Barnabas menemukan saluran ventilasi yang lebih kecil di bawah meja di sudut ruang rapat, tepat sebelum presentasi dimulai. Dengan cekatan seorang agen rahasia yang menyamar sebagai pegawai kantoran yang canggung, ia menyalakan kemenyannya dengan korek api yang ia pinjam (dan lupa kembalikan) dari petugas keamanan, meniup apinya hingga hanya tersisa bara membara, dan menempatkannya dengan hati-hati di bawah kisi-kisi ventilasi.
+
+## Ketika Asap Bertemu Ekspektasi
+
+Presentasi dimulai. Barnabas, berdiri di depan proyektor yang menampilkan slide berjudul "Stapler: Lebih Dari Sekadar Alat Penjepit Kertas", memulai dengan penjelasan tentang sejarah stapler, sebuah topik yang ia yakini sangat menarik. Sementara itu, kepulan tipis asap beraroma manis-pedas mulai merayap keluar dari ventilasi di bawah meja.
+
+Awalnya, tidak ada yang memperhatikan. Kemudian, Pak Hardiman dari bagian Arsip mulai bersin-bersin hebat, menyalahkan alerginya pada "debu birokrasi". Lalu, Ibu Ratna dari Keuangan mulai mengipasi dirinya dengan map, mengeluh tentang suhu ruangan yang tiba-tiba terasa "anehnya tropis".
+
+Puncaknya adalah ketika asap mencapai Ibu Laksmi. Alih-alih mengerutkan kening karena gangguan itu, ekspresinya melembut. Matanya menerawang. "Aroma ini..." gumamnya, cukup keras untuk didengar semua orang. "Mengingatkanku pada balsem gosok Nenek saat aku kecil. Beliau selalu mengoleskannya saat aku masuk angin setelah bermain hujan-hujanan di kebun mangga..."
+
+Seluruh ruang rapat terdiam. Barnabas membeku. Presentasi tentang optimalisasi stapler terlupakan seketika. Ibu Laksmi, biasanya seorang paragon efisiensi yang dingin, kini tenggelam dalam nostalgia masa kecil yang dipicu oleh kemenyan ilegal Barnabas. Rapat itu berakhir dengan Ibu Laksmi memutuskan bahwa departemen memerlukan "Hari Apresiasi Kenangan Indah" bulanan, sebuah ide yang disambut dengan kebingungan oleh semua orang kecuali Barnabas, yang merasa ritualnya telah berhasil, meskipun dengan cara yang sama sekali tidak terduga. Jam sakunya, yang ia lirik diam-diam, menunjukkan waktu yang 5,2 detik lebih lambat dari seharusnya, sebuah anomali yang ia catat dengan cermat untuk analisis nanti.
+
+## Sebuah Kesimpulan yang Berasap
+
+Hari itu, Barnabas tidak mendapatkan pujian untuk presentasi staplernya. Namun, ia pulang dengan keyakinan baru akan kekuatan gabungan antara presisi temporal yang meragukan dan partikel asap aromatik. Ia mungkin belum sepenuhnya menguasai penyetelan frekuensi keberuntungan, tetapi ia secara tidak sengaja telah membuka portal nostalgia di benak atasannya.
+
+Di apartemennya malam itu, sambil membersihkan sisa abu kemenyan dari bawah kisi-kisi ventilasi darurat (yaitu, lubang di dinding yang ditutupi karton), Barnabas berkonsultasi dengan jam sakunya dan kalender astrologi Bibi Rukmini. Besok adalah hari yang baru, kesempatan baru untuk sinkronisasi. Mungkin ia akan mencoba kemenyan 'Penolak Kesialan Finansial' di dekat mesin kopi kantor. Potensinya, pikir Barnabas sambil tersenyum tipis, tidak terbatas. Atau setidaknya, cukup berasap untuk membuat segalanya sedikit lebih menarik.
+
+---
+**Illustration:** "A comical scene in a drab office meeting room. In the foreground, a man in slightly rumpled office attire (Barnabas) is crouched awkwardly under the meeting table, secretly burning incense with a match, wisps of smoke curling upwards towards a vent. On the table above, an antique pocket watch lies next to a stack of boring documents. Around the table, other office workers look bewildered, sneezing, or fanning themselves, while the stern-looking female boss at the head of the table has a dreamy, nostalgic expression. The overall style is whimsical and slightly absurd cartoon."

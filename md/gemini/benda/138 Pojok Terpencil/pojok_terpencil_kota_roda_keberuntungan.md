@@ -1,0 +1,52 @@
+# Peruntungan di Persimpangan Buntu
+
+## Sudut Dunia yang Terlupakan Waktu (dan Tukang Pos)
+
+Gang Senggol Nasib bukanlah tempat yang akan Anda temukan di brosur pariwisata, kecuali mungkin di bagian "Contoh Tempat yang Sebaiknya Dihindari Jika Anda Menghargai Kewarasan Anda". Terletak di sudut kota yang begitu terpencil, Google Maps sering kali menyerah dan hanya menampilkan pesan ambigu: "Mungkin ada jalan di sekitar sini, tapi kami tidak yakin dan, sejujurnya, agak takut untuk memastikannya." Gang ini adalah sebuah cul-de-sac eksistensial, tempat di mana ambisi datang untuk mati pelan-pelan diiringi suara dengung samar dari gardu listrik yang sudah uzur.
+
+Saya, Budi Pengkor, adalah salah satu artefak hidup di gang ini. Disebut 'Pengkor' bukan karena cedera heroik dalam menyelamatkan anak kucing dari pohon (meskipun saya pernah mempertimbangkannya, tapi pohonnya tampak terlalu tinggi dan kucingnya terlihat agak judes), melainkan karena insiden memalukan melibatkan pot bonsai kesayangan almarhumah Nenek dan seekor kecoa terbang yang punya dendam pribadi. Saya mengelola satu-satunya warung kelontong di sini, sebuah etalase suram berisi barang-barang yang tanggal kedaluwarsanya lebih merupakan saran daripada aturan. Dari singgasana plastik saya di depan warung, saya memiliki pemandangan sempurna ke arah panggung utama sandiwara absurditas sehari-hari Gang Senggol Nasib.
+
+Kehidupan di sini berjalan dalam ritme yang membosankan dan dapat diprediksi, seperti detak jantung kakek-kakek yang kebanyakan tidur. Hari-hari berlalu dengan rutinitas monoton: Bu Parmi menggoreng pisang yang tingkat kematangannya ditentukan oleh gosip terbaru, Mas Jangkung bersandar di tembok yang sama, memimpikan pekerjaan yang tidak melibatkan mengangkat apa pun yang lebih berat dari remot TV, dan saya menghitung semut yang berbaris di lantai warung (rekor saya 47, jika Anda penasaran). Sampai suatu Selasa pagi yang cerah dan mencurigakan, rutinitas itu dihancurkan oleh kedatangan Pak Broto dan… benda itu.
+
+## Kedatangan Mesin Harapan (atau Keputusasaan?)
+
+Pak Broto adalah Lurah kami yang baru, seorang pria dengan senyum sekelas iklan pasta gigi dan antusiasme yang biasanya hanya ditemukan pada orang yang baru saja memenangkan lotre atau berhasil menjual asuransi jiwa kepada patung. Pagi itu, dia muncul diiringi dua pria berwajah lelah yang mendorong sebuah konstruksi kayu raksasa berwarna-warni yang tampak seperti hasil persilangan antara kincir angin Belanda dan meja rolet kasino murahan.
+
+"Warga Gang Senggol Nasib yang saya banggakan!" seru Pak Broto melalui megafon yang suaranya mirip kaleng kerupuk digebuk. "Dalam rangka meningkatkan indeks kebahagiaan komunal dan mengoptimalisasi potensi keberuntungan laten di wilayah kita, dengan bangga saya persembahkan… Roda Keberuntungan Gang Senggol Nasib!"
+
+Kami semua menatap benda itu. Sebuah roda kayu besar, dicat dengan warna-warna primer yang menyakitkan mata, dibagi menjadi puluhan segmen kecil. Di setiap segmen tertulis hadiah-hadiah yang tampaknya dirancang oleh komite yang mabuk tuak: "Voucher Potong Rambut Gratis di Pangkas Rambut Pak Gendut (Model Cepak Saja)", "Persediaan Kerupuk Udang Selama Seminggu Penuh", "Kesempatan Mengelus Kucing Anggora Milik Pak RT (Selama 30 Detik)", dan yang paling menggiurkan, "Liburan Eksotis ke Tambak Lele Pak Kumis (Termasuk Umpan)".
+
+"Setiap putaran hanya seribu rupiah!" lanjut Pak Broto, senyumnya semakin lebar. "Sebuah investasi kecil untuk kesempatan mengubah nasib! Siapa yang mau mencoba peruntungan pertama?"
+
+Keheningan menyelimuti gang. Bahkan lalat pun berhenti berdengung, mungkin sedang mempertimbangkan probabilitas hadiah. Akhirnya, Bu Parmi, dengan keyakinan takhayul yang hanya bisa disaingi oleh imannya pada khasiat batu akik, maju ke depan sambil merogoh recehan dari balik kebayanya.
+
+## Putaran Nasib dan Aroma Terasi
+
+Dengan upacara khidmat seolah sedang meluncurkan roket ke bulan, Bu Parmi memutar roda itu. Roda berderit, berputar pelan, lalu semakin pelan, jarum penunjuk bergetar melewati "Tiket Nonton Layar Tancap Gratis (Jika Masih Ada)" dan "Bonus Sebungkus Mie Instan Rasa Soto", sebelum akhirnya berhenti dengan bunyi 'klik' yang antiklimaks di segmen bertuliskan: "Diskon Spesial 5% untuk Pembelian Terasi Berikutnya di Warung Budi".
+
+Bu Parmi menatap hadiahnya, lalu menatap saya, lalu kembali menatap hadiahnya. Ekspresinya adalah campuran antara kebingungan, kekecewaan, dan kecurigaan bahwa terasi saya mungkin penyebab utama kesialannya. Saya hanya bisa mengangkat bahu, merasa sedikit bersalah sekaligus terhibur. Pak Broto bertepuk tangan dengan semangat palsu. "Luar biasa! Penghematan adalah awal dari kekayaan, Bu Parmi!"
+
+Setelah 'kesuksesan' Bu Parmi, antusiasme warga sedikit meningkat, didorong oleh campuran antara harapan putus asa dan rasa penasaran morbid. Mas Jangkung mencoba peruntungannya berkali-kali, menghabiskan uang jajan terakhirnya. Hasilnya? Tiga kali "Kesempatan Memutar Lagi (Dengan Biaya Tambahan Seribu Rupiah)" dan sekali "Ucapan Terima Kasih dari Pak Lurah (Secara Lisan)". Dia mundur dengan wajah lebih kusut dari peta Gang Senggol Nasib itu sendiri.
+
+Sementara itu, saya, dari pos pengamatan saya, mulai mencium bau amis – dan kali ini bukan dari stok ikan asin saya. Ada sesuatu yang janggal. Roda itu tampak sedikit miring. Senyum Pak Broto terlihat sedikit terlalu kaku setiap kali seseorang membayar biaya tambahan. Dan yang paling aneh, setiap kali jarum mendekati hadiah yang lumayan seperti "Voucher Makan Bakso Gratis Dua Mangkok", roda itu seolah memiliki kemauan sendiri untuk melambat dan berhenti di hadiah yang lebih trivial, seperti "Hak Istimewa Menyapu Halaman Balai RW". Saya mulai curiga, Pak Lurah ini pasti menjalankan semacam skema penipuan tingkat kelurahan yang canggih. Mungkin dia mengendalikan roda itu dengan remot tersembunyi, atau ada magnet di balik segmen hadiah bagus. Ini pasti cara dia mengumpulkan dana taktis untuk membeli pot bunga baru atau mungkin membiayai ambisi politiknya yang lebih tinggi (menjadi ketua arisan RT sebelah, misalnya).
+
+## Rahasia di Balik Pelangi Kayu
+
+Rumor mulai beredar tentang "Hadiah Misterius Super Spesial" yang tersembunyi di salah satu segmen yang belum pernah kena. Ini, tentu saja, adalah umpan klasik. Orang-orang semakin terobsesi. Warung saya semakin sepi, karena semua recehan warga lari ke kantong Pak Broto (atau setidaknya, ke dalam kotak kayu di bawah roda). Puncaknya adalah ketika terjadi keributan kecil antara dua ibu-ibu yang berebut giliran memutar, nyaris saling jambak karena perbedaan pendapat tentang siapa yang lebih berhak mendapatkan "Bonus Satu Sisir Pisang Ambon".
+
+Malam itu, didorong oleh kombinasi kebosanan, kejengkelan karena omzet menurun, dan rasa ingin tahu ilmiah (oke, lebih banyak kejengkelan), saya memutuskan untuk melakukan investigasi kecil-kecilan. Dengan langkah mengendap-endap yang agak terhambat oleh kaki pengkor saya, saya mendekati Roda Keberuntungan yang berdiri angkuh di bawah cahaya remang lampu jalan satu-satunya di gang kami. Saya memeriksa mekanisme putarnya, mencari kabel tersembunyi atau tuas rahasia. Tidak ada.
+
+Namun, saat saya meraba-raba bagian belakang roda yang kasar, jari saya menyentuh sebuah panel kayu yang sedikit longgar. Dengan sedikit usaha, panel itu terbuka, bukan memperlihatkan mekanisme curang seperti yang saya duga, melainkan sebuah kompartemen tersembunyi. Dan isinya? Bukan uang receh hasil 'penipuan' Pak Broto. Bukan pula remot kontrol canggih. Melainkan setumpuk tebal formulir berkop resmi kelurahan, berjudul: "Formulir Pendaftaran Program Relokasi Sukarela Warga Terdampak Penataan Ruang Kota – Tahap Awal: Gang Senggol Nasib".
+
+Kepala saya terasa seperti baru saja diputar di roda itu sendiri. Jadi, ini semua bukan tentang keberuntungan atau penipuan kecil-kecilan. Ini adalah operasi birokrasi terselubung! Roda Keberuntungan ini adalah alat survei psikologis massal! Pak Broto tidak sedang mencoba menipu kami untuk membeli terasi diskon; dia sedang mengukur tingkat keputusasaan kami, mencari tahu siapa saja yang cukup putus asa untuk rela pindah ke tempat yang kemungkinan besar lebih terpencil dari Gang Senggol Nasib, hanya demi menghindari hadiah "Kesempatan Menyiram Bunga di Kantor Kelurahan". Hadiah-hadiah absurd itu bukan ketidakbecusan, tapi kalibrasi keputusasaan yang jenius!
+
+## Epilog di Persimpangan Absurd
+
+Keesokan paginya, saya membocorkan temuan saya. Reaksi warga bervariasi dari kemarahan ("Jadi saya bayar seribu untuk mengisi survei?!"), kebingungan ("Relokasi? Ke mana? Apakah di sana ada Roda Keberuntungan juga?"), hingga, yang paling mengejutkan, ketertarikan ("Hmm, relokasi... setidaknya tidak perlu lihat muka Mas Jangkung setiap hari," gumam Bu Parmi pelan).
+
+Pak Broto, ketika dikonfrontasi, hanya tersenyum lebih lebar (jika itu mungkin) dan menjelaskan dengan jargon birokrasi yang membuat kepala pusing bahwa ini semua demi "sinergi pembangunan berkelanjutan" dan "optimalisasi aset lahan tidur". Anehnya, beberapa warga justru mulai serius mempertimbangkan untuk mengisi formulir itu. Mungkin prospek pindah ke tempat baru, bahkan yang lebih buruk, terasa lebih menarik daripada memenangkan "Voucher Isi Angin Ban Sepeda Gratis".
+
+Roda Keberuntungan itu masih berdiri di tengah gang, kini menjadi monumen bisu bagi absurditas birokrasi dan sifat aneh harapan manusia. Kadang-kadang, jika angin bertiup cukup kencang, roda itu berputar sendiri, jarumnya menari-nari di atas hadiah-hadiah konyol, seolah menertawakan kami semua. Dan saya? Saya kembali ke singgasana plastik saya, menghitung semut, dan merenung. Mungkin keberuntungan sejati di Gang Senggol Nasib bukanlah memenangkan hadiah dari roda itu, tapi memiliki kewarasan untuk tidak pernah tergoda memutarnya sama sekali. Atau mungkin, hanya tidak tersandung pot bonsai. Sulit untuk memutuskan.
+
+---
+**Illustration:** "A ridiculously oversized, garishly painted wooden wheel of fortune standing crookedly in a narrow, grimy back alley. Several eccentric-looking residents stare at it with mixed expressions of hope and confusion. One resident, a grumpy man with a slight limp (Budi), peeks suspiciously from his dimly lit, cluttered shop storefront. In the background, a cheerful official in an ill-fitting suit (Pak Broto) beams proudly next to the wheel, holding a megaphone. Prize examples visible on the wheel include 'A Slightly Used Comb' and 'Free Smelling Rights to Neighbor's Durian'."

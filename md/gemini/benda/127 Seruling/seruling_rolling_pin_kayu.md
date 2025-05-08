@@ -1,0 +1,46 @@
+# Simfoni Dapur Nan Sumbang
+
+## Prolog: Nada Sumbang di Gang Buntu
+
+Di sebuah sudut kota yang lebih terkenal karena kemacetan daripada keharmonisan, tepatnya di Gang Buntu Nomor Tak Jelas, hiduplah dua jiwa yang dunianya, secara harfiah dan kiasan, saling bertabrakan setiap hari. Yang pertama adalah Agus Nada, seorang pria yang meyakini dirinya adalah reinkarnasi Pan si dewa seruling Yunani, meskipun penampilannya lebih mirip akuntan yang baru saja kalah taruhan. Satu-satunya warisan dewata yang ia klaim miliki adalah sebuah seruling bambu kusam yang ia sebut "Peniup Sukma". Setiap sore, tepat pukul lima lewat tiga menit, Agus akan duduk di jendela apartemen mungilnya di lantai dua dan mulai meniupkan melodi-melodi yang menurutnya agung dan menyentuh kalbu, namun menurut tetangga lebih mirip suara kucing kejepit pintu kulkas.
+
+Tepat di seberang apartemen Agus, di lantai dasar, berdiri sebuah toko roti bernama "Adonan Mengembang Bahagia". Pemiliknya adalah Bu Laras Adonan, seorang wanita enerjik dengan lengan sekokoh pilar jembatan layang, hasil dari dedikasinya yang tak tergoyahkan pada seni menggilas adonan. Alat andalannya adalah sebuah *rolling pin* kayu mahoni tua berukir motif geometris aneh, yang ia panggil dengan penuh hormat "Si Pemipih Jiwa". Bagi Bu Laras, menggilas adonan bukan sekadar pekerjaan; itu adalah ritual suci, sebuah dialog tanpa kata antara dirinya, tepung, air, ragi, dan Si Pemipih Jiwa. Sayangnya, ritual ini melibatkan hentakan dan getaran yang cukup kuat untuk membuat lukisan di dinding apartemen Agus miring tiga derajat setiap harinya.
+
+## Babak Satu: Resonansi yang Rusak dan Ragi yang Resah
+
+Konflik pertama meletus pada suatu Selasa sore yang gerah. Agus sedang mencoba mencapai nada F# oktaf ketujuh yang legendaris pada Peniup Sukma, sebuah nada yang menurut buku panduan serulingnya (yang ia tulis sendiri) mampu "membuka portal menuju ketenangan batin". Tepat saat ia hampir mencapainya, lantai apartemennya bergetar hebat, diiringi bunyi *dug-dug-dug* ritmis dari seberang gang. Nada F# itu meleset menjadi sesuatu yang lebih mirip klakson truk tronton kehabisan rem.
+
+"Bu Laras!" teriak Agus dari jendelanya, serulingnya bergetar karena amarah (atau mungkin sisa getaran dari bawah). "Getaran barbar dari *rolling pin* Anda itu merusak medan energi Peniup Sukma! Frekuensi alfanya kacau!"
+
+Di bawah, Bu Laras berhenti menggilas adonan roti gandum utuh spesialnya. Ia menyeka keringat di dahi dengan punggung tangannya yang bertepung. "Mas Agus! Justru suara seruling Mas yang mirip peluit kapal karam itu bikin ragi saya stres! Ini adonan jadi *insecure*, nggak mau mengembang dia!" sahutnya tak kalah sengit, sambil mengacungkan Si Pemipih Jiwa yang berlumuran tepung. "Lihat ini ukirannya? Ini bukan sembarang ukiran, ini penenang ragi!"
+
+Pertengkaran itu, seperti banyak pertengkaran hebat lainnya dalam sejarah manusia, berakhir dengan jalan buntu dan ancaman saling lapor ke otoritas tertinggi di gang tersebut: Pak RT Wibawa.
+
+## Babak Dua: Intervensi Birokrasi dan Biola Misterius
+
+Pak RT Wibawa adalah seorang pria paruh baya yang menjalankan tugasnya dengan semangat birokrasi yang membara. Baginya, tidak ada masalah sosial yang tidak bisa diselesaikan dengan formulir yang tepat. Dipanggil untuk menengahi perseteruan Agus dan Bu Laras, ia datang membawa map tebal berisi "Formulir Keluhan Gangguan Ketertiban Antar-Warga Akibat Aktivitas Artistik dan Kuliner", lengkap dengan lampiran karbon rangkap lima.
+
+"Baik, mari kita selesaikan ini secara prosedural," kata Pak RT dengan nada datar, sambil membentangkan formulir di atas meja reyot di depan toko Bu Laras. "Mas Agus, mohon jelaskan tingkat gangguan dalam skala desibel subjektif. Bu Laras, mohon uraikan tingkat stres ragi dalam persentase kemungkinan gagal mengembang."
+
+Agus mencoba menjelaskan tentang frekuensi alfa, sementara Bu Laras bersikeras tentang psikologi ragi. Pak RT mendengarkan dengan saksama, sesekali mengangguk dan mencatat sesuatu di formulirnya menggunakan pensil tukang kayu. Setelah satu jam yang terasa seperti tiga abad, Pak RT mengumumkan solusinya: "Program Mediasi Berbasis Pantun". Setiap kali merasa terganggu, mereka harus saling mengirim pantun keluhan melalui aplikasi pesan singkat khusus RT. Program ini gagal total di hari pertama ketika pantun Agus ("*Rolling pin* bergetar tiada henti, serulingku sedih merana kini") dibalas Bu Laras dengan emoji marah dan gambar roti bantat.
+
+Situasi semakin keruh dengan munculnya variabel baru: seorang pengamen biola berjaket lusuh yang muncul entah dari mana setiap beberapa hari sekali, memainkan melodi melankolis tepat di tengah gang. Agus curiga dia mata-mata Bu Laras, dikirim untuk menambah polusi suara. Bu Laras yakin dia suruhan Agus, memainkan frekuensi khusus untuk menyabotase raginya. Keduanya melaporkan kecurigaan ini ke Pak RT, yang dengan sigap menambahkan "Formulir Laporan Potensi Provokator Eksternal dalam Sengketa Warga" ke dalam mapnya.
+
+## Babak Tiga: Pengungkapan Alat Ajaib (yang Agak Gagal)
+
+Titik balik terjadi ketika Bu Laras, saat membersihkan gudang warisan leluhurnya (yang lebih mirip tumpukan barang rongsokan berdebu), menemukan sebuah buku catatan usang bersampul kulit kambing. Di dalamnya, tertulis dalam aksara Jawa kuno campur istilah kimia abad pertengahan, penjelasan tentang Si Pemipih Jiwa. Ternyata, *rolling pin* itu bukan sekadar kayu mahoni biasa. Ukiran geometris aneh itu (yang selama ini dikira Bu Laras hanya hiasan biar keren) adalah bagian dari mekanisme akustik pasif yang dirancang oleh kakek buyutnya, seorang alkemis roti eksentrik. Alat itu dirancang untuk menyerap gelombang suara frekuensi tinggi tertentu (seperti, katakanlah, suara seruling sumbang) dan mengubahnya menjadi getaran mikro-harmonik yang, secara teori, dapat merangsang aktivitas ragi dan membuat adonan mengembang lebih sempurna. Ukiran itu adalah *sound dampener* sekaligus *yeast vibrator*!
+
+Hampir bersamaan, Agus, saat mencari plester untuk jarinya yang tergores Peniup Sukma (karena terlalu bernafsu meniup), menemukan sebuah kotak sepatu tua berisi catatan-catatan pamannya, seorang insinyur akustik yang sedikit gila. Terungkaplah bahwa Peniup Sukma bukanlah seruling bambu biasa. Itu adalah prototipe gagal dari "Alat Pengusir Hama Ultrasonik Berbasis Seruling Bambu". Pamannya mencoba menciptakan alat yang bisa mengusir tikus dari sawah dengan frekuensi yang hanya bisa didengar hewan pengerat. Sayangnya, eksperimennya gagal total. Frekuensi yang dihasilkan Peniup Sukma ternyata tidak berpengaruh pada tikus, malah secara misterius menarik perhatian semua kucing liar di radius lima kilometer dan, seperti yang baru disadari Agus dengan ngeri, memiliki efek samping mengganggu proses fermentasi ragi *Saccharomyces cerevisiae*.
+
+Informasi baru ini mengubah segalanya. Getaran yang dikeluhkan Agus bukanlah getaran barbar, melainkan efek samping dari Si Pemipih Jiwa yang sedang bekerja menyerap suara serulingnya. Dan stres ragi Bu Laras bukanlah akibat suara sumbang semata, melainkan efek langsung dari frekuensi aneh Peniup Sukma. Mereka bukan musuh, melainkan korban teknologi leluhur dan paman yang sama-sama eksentrik dan sedikit ceroboh.
+
+## Epilog: Harmoni (yang Dipaksakan) di Gang Senggol
+
+Dengan kebenaran yang kini terhampar seperti adonan pizza yang baru digilas, Agus dan Bu Laras menatap alat masing-masing dengan pandangan baru. Bukan lagi senjata dalam perang kebisingan, melainkan warisan unik yang sedikit merepotkan. Pengamen biola? Ternyata hanya mahasiswa jurusan musik yang sedang galau karena skripsinya ditolak dosen pembimbing.
+
+Pak RT Wibawa, merasa kasus ini telah "terselesaikan secara administratif" setelah kedua pihak menandatangani "Formulir Pernyataan Saling Memahami Kesalahpahaman Teknologi Akustik-Kuliner", mengusulkan sebuah acara akbar: "Festival Harmoni Gang Senggol". Dalam festival itu, Agus diminta memainkan Peniup Sukma (setelah pamannya ditelepon dan setuju memodifikasinya agar frekuensinya lebih ramah ragi), sementara Bu Laras mendemonstrasikan penggunaan Si Pemipih Jiwa (yang getaran mikro-harmoniknya kini, atas permintaan khusus Pak RT, diarahkan untuk memijat lembut telapak kaki Pak RT yang pegal karena terlalu banyak mengisi formulir).
+
+Perdamaian pun tercipta di Gang Buntu Nomor Tak Jelas. Bukan perdamaian yang lahir dari pengertian mendalam, tapi lebih karena kelelahan kolektif dan kesadaran absurd bahwa hidup memang kadang seaneh kombinasi seruling pengusir tikus dan *rolling pin* pemijat ragi. Dan entah bagaimana, roti Bu Laras hari itu terasa sedikit lebih mengembang dari biasanya.
+
+---
+**Illustration:** "A comical scene in a narrow alleyway. On one side, a man (Agus) awkwardly plays a bamboo flute out of a second-floor window, surrounded by confused-looking stray cats. Opposite him on the ground floor, a stout woman (Bu Laras) energetically kneads dough with a large wooden rolling pin covered in strange geometric carvings. Between them, a flustered official (Pak RT) tries to mediate using ridiculously long forms, while a sad-looking violinist plays unnoticed in the background. The overall style is whimsical and slightly chaotic."

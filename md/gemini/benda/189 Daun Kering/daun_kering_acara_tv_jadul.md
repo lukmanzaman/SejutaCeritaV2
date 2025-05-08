@@ -1,0 +1,48 @@
+# Simfoni Serasah di Saluran Analog
+
+## Departemen Daun dan Debu Masa Lalu
+
+Arsip Nasional Daun Gugur (ANDG) bukanlah tempat yang sering muncul dalam brosur pariwisata kota, atau bahkan dalam percakapan sopan sekalipun. Terletak di lantai basement sebuah gedung pemerintahan yang warnanya menyerupai kesedihan birokratis yang dipadatkan, ANDG adalah tempat di mana helai-helai sisa pepohonan datang untuk menghabiskan masa pensiun mereka yang kering dan rapuh. Di sinilah Barnaby Tepung menghabiskan sebagian besar jam sadarnya, sebuah tugas yang oleh sebagian orang dianggap meditatif, oleh sebagian lainnya dianggap sebagai hukuman ilahi atas dosa yang tidak pernah mereka ingat pernah lakukan.
+
+Tugas Barnaby, secara teori, cukup sederhana: mengkatalogisasi daun. Bukan sembarang daun, tentu saja. Hanya daun-daun yang memiliki "Signifikansi Historis atau Potensi Nostalgia", sebuah definisi yang berubah-ubah tergantung pada memo terakhir yang dikeluarkan oleh atasannya, Dr. Agamemnon Puspawirya, seorang pria yang tampaknya percaya bahwa alam semesta akan runtuh jika sehelai daun diletakkan di laci yang salah. Saat ini, fokus Barnaby tertuju pada tumpukan kecil daun *Maple Merah Jambu*, spesies yang sangat langka dan lebih rapuh daripada janji politisi. Dr. Puspawirya menganggapnya sampah kelas tiga, tapi Barnaby menyimpannya di sudut mejanya, seperti harta karun pribadi yang tak seorang pun mengerti nilainya.
+
+Hari itu, seperti banyak hari lainnya, dimulai dengan secangkir kopi suam-suam kuku dan perasaan samar bahwa ada sesuatu yang lebih penting yang seharusnya ia lakukan, meskipun ia tidak tahu apa. Sambil memutar-mutar sehelai Maple Merah Jambu di bawah lampu mejanya yang berkedip-kedip, sesuatu menarik perhatiannya. Bukan jamur aneh atau lubang serangga eksotis, melainkan pola urat daun yang tampak... familier. Sangat familier. Dengan jantung yang sedikit berdebar (aktivitas fisik yang langka di ANDG), Barnaby menyadari: pola itu menyerupai logo stasiun TV lokal era 70-an, stasiun yang dulu menayangkan acara favorit masa kecilnya, "Detektif Kacamata Kuda".
+
+## Memo, Misteri, dan Maple Merah Jambu
+
+"Tepung!" Suara Dr. Puspawirya memecah keheningan kantor yang biasanya hanya diisi oleh desah pelan pendingin udara dan gemerisik daun yang menyerah pada entropi. "Sudahkah Anda membaca Memo K-99 pasal 12 ayat C tentang Prosedur Pengukuran Tingkat Kekeringan Menggunakan Metode Higrometer Kapasitif yang Dikalibrasi Ulang?"
+
+Barnaby buru-buru menyembunyikan daun berpola logo itu di bawah tumpukan formulir Aplikasi Penilaian Potensi Nostalgia (APPN). "Sedang saya pelajari, Doktor," jawabnya, mencoba terdengar sibuk dan tidak kompeten secara bersamaan, sebuah keahlian yang ia asah selama bertahun-tahun di ANDG.
+
+Dr. Puspawirya mendengus, sebuah suara yang mirip dengan ban kempes di jalanan sepi. "Pastikan Anda menggunakannya pada semua spesimen dengan Indeks Kerapuhan di atas 7. Dan jangan lupa mengisi Formulir Laporan Deviasi Kelembaban rangkap tiga!" Dengan itu, sang Doktor berputar dengan tumitnya yang mengkilap dan menghilang kembali ke sarangnya, meninggalkan Barnaby dengan perasaan lega bercampur firasat buruk.
+
+Penelitian Barnaby tentang daun aneh itu terhambat oleh serangkaian gangguan birokratis dan seorang wanita misterius bernama Clarissa Gerimis. Clarissa muncul entah dari mana, memperkenalkan diri sebagai perwakilan dari "Komunitas Pelestari Gema Audiovisual" (sebuah organisasi yang kedengarannya dibuat-buat bahkan untuk standar ANDG). Ia terus bertanya tentang daun Maple Merah Jambu dengan intensitas yang membuat Barnaby curiga, apakah wanita ini mata-mata industri daun kering kompetitor, atau hanya sangat, sangat aneh?
+
+Melalui serangkaian kebetulan yang hanya mungkin terjadi dalam cerita seperti ini (atau dalam sistem birokrasi yang sangat tidak efisien), Barnaby menemukan korelasi yang membingungkan. Pola urat pada daun Maple Merah Jambu itu tampak berubah sedikit demi sedikit, mengikuti... jadwal tayang ulang "Detektif Kacamata Kuda" di saluran TV kabel nomor 873B, saluran yang iklannya kebanyakan tentang obat nyeri sendi dan panci anti lengket. Ini sangat tidak masuk akal, bahkan untuk ANDG.
+
+Pencerahan datang dari sebuah manual ANDG kuno yang ditemukan Barnaby terjepit di antara dua lemari arsip yang sudah lama dilupakan. Manual itu menyebutkan sesuatu tentang "Protokol Resonansi Vegetal Frekuensi Rendah" yang secara spesifik melibatkan daun Maple Merah Jambu. Tujuannya? Tidak jelas, karena halaman berikutnya disobek dengan rapi. Tepat ketika Barnaby merasa selangkah lebih dekat pada jawaban (atau setidaknya pertanyaan yang lebih baik), Dr. Puspawirya menyerbu mejanya, menyita seluruh tumpukan Maple Merah Jambu dengan alasan resmi "Potensi Ketidakstabilan Struktural Akibat Paparan Gelombang Nostalgia Berlebihan".
+
+## Episode yang Hilang dan Mesin yang Meragukan
+
+Didorong oleh rasa penasaran dan sedikit putus asa (karena sekarang mejanya terasa sangat kosong tanpa daun-daun merah jambu itu), Barnaby memutuskan untuk bertindak. Malam itu, bertepatan dengan penayangan ulang episode final "Detektif Kacamata Kuda" yang legendaris di saluran 873B, ia dan Clarissa Gerimis (yang ternyata memang hanya penggemar fanatik yang terobsesi dengan mitos seputar acara itu) menyelinap ke ruang penyimpanan pribadi Dr. Puspawirya. Ruangan itu dijaga oleh kunci kombinasi yang, ironisnya, adalah tanggal episode pertama "Detektif Kacamata Kuda" ditayangkan.
+
+Apa yang mereka temukan di dalam bukanlah tumpukan memo rahasia atau skema penggelapan dana daun kering. Mereka menemukan Dr. Puspawirya, berkeringat deras di bawah cahaya lampu neon redup, sedang sibuk menghubungkan daun-daun Maple Merah Jambu ke sebuah mesin rakitan yang tampak seperti hasil persilangan antara pemutar kaset portabel tahun 80-an, antena TV tulang ikan, dan alat pembuat kopi yang sangat murung.
+
+"Jangan ganggu!" seru Dr. Puspawirya, terkejut. "Saya hampir berhasil!"
+
+Ternyata, Dr. Agamemnon Puspawirya bukanlah sekadar birokrat pengganggu. Ia adalah seorang ilmuwan frustrasi, seorang visioner yang disalahpahami, yang percaya bahwa daun Maple Merah Jambu yang langka, jika distimulasi dengan frekuensi yang tepat dari siaran TV jadul, dapat berfungsi sebagai medium perekam organik. Tujuannya: untuk menangkap "Episode ke-13" dari "Detektif Kacamata Kuda" – sebuah episode mitos yang konon dibuat tetapi tidak pernah ditayangkan karena kontennya yang terlalu... aneh, bahkan untuk standar tahun 70-an. Halaman yang hilang dari manual itu, rupanya, berisi prosedur kalibrasi yang krusial, yang tentu saja diabaikan oleh sang Doktor dalam semangat ilmiahnya yang membara.
+
+Tepat ketika Detektif Kacamata Kuda di layar TV kecil di sudut ruangan mengucapkan kalimat ikoniknya, "Kasus ini sekusut benang layangan di musim hujan!", mesin rakitan Dr. Puspawirya mulai bergetar hebat. Daun-daun Maple Merah Jambu bersinar dengan cahaya merah jambu yang lembut, lalu semakin terang, semakin berdenyut.
+
+## Kekacauan Analog dan Debu Merah Jambu
+
+Namun, alih-alih merekam episode yang hilang, daun-daun itu melakukan sesuatu yang jauh lebih spektakuler dan jauh lebih kacau. Mereka mulai memancarkan gelombang energi nostalgia yang tidak stabil. Dalam hitungan detik, setiap layar televisi di gedung ANDG – dari monitor keamanan hingga TV di ruang istirahat – menyala serentak, menayangkan potongan-potongan acak dari "Detektif Kacamata Kuda". Adegan kejar-kejaran mobil diputar dengan dialog dari adegan interogasi yang penuh air mata. Close-up dramatis sang detektif diiringi oleh jingle iklan sereal sarapan dari episode lain. Itu adalah simfoni audiovisual yang kacau balau, sebuah mahakarya surealis dari kesalahan kalibrasi.
+
+Dr. Puspawirya panik. Clarissa Gerimis malah tampak terpesona. Barnaby, dalam kebingungannya, tanpa sengaja menyandarkan tangannya pada panel kontrol mesin, tepat di atas stiker kecil bergambar Kacamata Kuda sang detektif. Terdengar bunyi *klik* pelan. Mesin itu berhenti. Getaran mereda.
+
+Daun-daun Maple Merah Jambu, setelah memberikan penampilan terakhir mereka yang gemilang, perlahan-lahan hancur menjadi debu merah jambu halus yang melayang turun seperti salju yang sangat kering dan sedikit menyedihkan. Episode ke-13 tetap menjadi mitos.
+
+Dr. Puspawirya, atas insiden "Pelepasan Energi Nostalgia Tak Terkendali", diturunkan pangkatnya menjadi Pengawas Variasi Kelembaban Relatif di Gudang Penyimpanan Sekunder. Clarissa Gerimis menghilang secepat ia muncul, mungkin sudah menemukan obsesi audiovisual baru. Barnaby kembali ke mejanya yang kini bersih dari Maple Merah Jambu. Namun, di sana tergeletak sehelai daun baru, berwarna ungu pekat, jenis *Oak*. Di sebelahnya ada catatan kecil bertulis tangan: "Mungkin yang ini punya potensi? - CG". Barnaby menghela napas panjang, mengambil formulir APPN baru, dan mulai bekerja. Lagi pula, selalu ada daun lain untuk dikatalogisasi di Arsip Nasional Daun Gugur.
+
+---
+**Illustration:** "A frantic, balding scientist in a lab coat (Dr. Puspawirya) wrestling with a bizarre machine made of old cassette players, TV antennas, and coffee machine parts, connected by wires to glowing pink maple leaves. In the background, a timid office worker (Barnaby) and an overly enthusiastic woman (Clarissa) watch in bewildered amusement as multiple TV screens on the wall simultaneously display mismatched scenes from a cheesy 70s detective show. The air is filled with floating pink dust."

@@ -1,0 +1,48 @@
+# Kronik Umbi Pengaudit Neraca Jiwa
+
+## Ketika Spreadsheet Bertemu Lumpur Keramat
+
+Budi Santoso adalah pria yang menjalani hidupnya dengan keyakinan teguh bahwa alam semesta akan jauh lebih baik jika semuanya bisa dimasukkan ke dalam spreadsheet Excel, diberi kode warna, dan dianalisis tren kuartalannya. Hari-harinya dihabiskan di bilik kantor yang diterangi lampu neon redup, mengaudit angka-angka yang bagi orang normal tampak seperti coretan acak alien yang sedang bosan. Inventori adalah agamanya. Ia punya daftar inventori untuk koleksi penjepit kertasnya (dipisahkan berdasarkan warna dan tingkat kelenturan), jumlah langkah kaki yang ia ambil dari pintu depan ke mejanya (rata-rata 37,4 langkah, dengan deviasi standar 0.8 karena potensi hambatan berupa petugas kebersihan yang pel), bahkan helai rambut yang menyumbat saluran pembuangan kamar mandinya setiap pagi (yang ia catat dengan cermat dalam grafik garis untuk memantau tingkat stres dan/atau kebotakan).
+
+Maka, bisa dibayangkan betapa kacaunya sistem Budi ketika sepucuk surat tiba, ditulis tangan (betapa primitif!) di atas kertas berwarna krem pudar yang beraroma seperti kamper dan penyesalan samar. Surat itu memberitahukan bahwa Paman Barnabas, saudara jauh dari pihak ibu yang hanya pernah ia dengar namanya disebut dalam bisik-bisik bernada prihatin saat arisan keluarga, telah berpulang ke pangkuan entah siapa dan mewariskan sepetak tanah kepadanya. Lokasinya: Desa Sumber Makmur. Nama yang ironis, pikir Budi, mengingat pamannya meninggal dalam kondisi, menurut surat pengacara yang menyertainya, "secara finansial agak kurang optimal".
+
+Budi, yang menganggap warisan ini sebagai aset baru yang harus segera diinventarisasi, memutuskan untuk mengambil cuti (setelah mengisi formulir rangkap tujuh dan mendapat persetujuan dari tiga departemen berbeda) dan mengunjungi Desa Sumber Makmur. Desa itu terletak di lembah yang sepertinya dilupakan oleh waktu, Tuhan, dan petugas sensus. Udaranya berbau tanah basah, pupuk kandang, dan ambisi yang tidak kesampaian.
+
+## Misteri Truffle Biru dan Babi Filosofis
+
+Setibanya di sana, Budi mendapati bahwa tanah warisannya bukanlah sepetak lahan pertanian biasa. Tanah itu, menurut Pak Lurah yang giginya lebih banyak ompong daripada utuh, adalah situs keramat tempat tumbuhnya legenda lokal: Truffle Langit Biru. Bukan, truffle ini tidak berwarna biru. Warnanya coklat kehitaman biasa, seperti truffle pada umumnya yang harganya selangit. Nama "Langit Biru" berasal dari efek sampingnya yang aneh: konon, siapa pun yang mencium aromanya akan tiba-tiba teringat semua janji yang belum ditepati, hutang yang belum dibayar, dan momen memalukan di pesta kantor tahun lalu. Sebuah alat introspeksi alami yang brutal.
+
+"Setiap musim panen, seluruh desa berlomba mencari umbi keramat itu, Nak Budi," jelas Pak Lurah, sambil menepuk pundak Budi dengan kekuatan yang mengejutkan untuk pria seusianya. "Hadiahnya? Yah, selain kepuasan batin karena berhasil membuat tetangga sebelah merasa bersalah atas pinjaman cangkul yang belum dikembalikan, harganya lumayan di pasar gelap kolektor makanan aneh."
+
+Budi, tentu saja, tidak tertarik pada kepuasan batin atau pasar gelap. Ia hanya melihat potensi aset yang belum terinventarisasi. Maka, dengan semangat seorang auditor yang menemukan ketidaksesuaian senilai lima rupiah dalam laporan keuangan triliunan, ia memulai misinya. Alatnya? Bukan anjing atau babi pelacak, tapi laptop tuanya yang berisi spreadsheet "Inventori Properti Warisan - Sumber Makmur", lengkap dengan tab untuk "Komposisi Tanah per Meter Persegi", "Kelembaban Relatif Udara di Ketinggian Lutut", dan "Potensi Serangan Hama (Sub-kategori: Serangga Penggerutu)".
+
+Kompetisi ternyata sengit. Ada Mbah Juminten, seorang nenek lincah yang metode pelacakannya melibatkan menari-nari sambil menyanyikan lagu-lagu pop lawas dengan lirik yang diubah sekenanya tentang jamur. Ada juga duet kakak beradik, Karto dan Karti, yang selalu bertengkar tentang arah mata angin mana yang lebih beruntung hari itu. Dan tentu saja, ada Profesor Alistair Crumblebottom.
+
+Profesor Crumblebottom (yang nama aslinya ternyata Slamet tapi ia bersikeras dipanggil Alistair setelah menonton serial detektif Inggris) adalah figur paling menonjol. Dengan topi fedora miring dan jaket tweed yang jelas tidak cocok untuk iklim tropis, ia berjalan mondar-mandir di tanah Budi, menggumamkan sesuatu tentang "energi telluric" dan "resonansi fungal". Metodenya melibatkan penggunaan sendok perak antik (yang ia klaim bisa mendeteksi "aura truffle") dan membacakan puisi-puisi dari buku kumpulan peraturan daerah tentang retribusi sampah dengan suara monoton, yang katanya bisa "menenangkan bumi dan membujuk truffle untuk menampakkan diri". Ia ditemani seekor babi berperut buncit bernama Horace, yang tampaknya lebih tertarik mengendus-endus sepatu pantofel Budi yang malang daripada mencari jamur mahal.
+
+"Hewan ini punya intuisi, Tuan Santoso," kata Profesor Crumblebottom ketika Budi mempertanyakan efektivitas Horace. "Mungkin sepatu Anda mengeluarkan feromon yang mirip dengan bau truffle... atau mungkin ia hanya lapar. Sulit dibedakan kadang-kadang."
+
+## Penemuan Absurd di Tengah Tumpukan Birokrasi
+
+Hari-hari berlalu. Budi dengan tekun mengisi spreadsheet-nya. Ia mengukur pH tanah dengan kertas lakmus yang ia bawa dari lab kimia kantor. Ia mencatat jenis-jenis lumut yang tumbuh di batu-batu. Ia bahkan mencoba membuat "inventori aroma" menggunakan skala subjektif dari 1 (bau tanah biasa) hingga 10 (bau kaus kaki Paman Barnabas yang belum dicuci). Semua usahanya tampak sia-sia. Mbah Juminten hanya berhasil menemukan beberapa jamur kancing biasa. Karto dan Karti masih bertengkar. Profesor Crumblebottom sudah sampai pada bab tentang denda keterlambatan pembayaran PBB dalam pembacaan puisinya, dan Horace si babi sukses mengunyah salah satu tali sepatu Budi.
+
+Keputusasaan mulai merayapi Budi, sebuah emosi yang tidak tercatat dalam inventori perasaannya. Namun, pada suatu sore yang mendung, ketika ia sedang membandingkan data kelembaban tanah yang ia kumpulkan selama seminggu, ia menemukan sebuah anomali. Ada satu titik di sudut petak tanahnya, dekat pohon mangga tua, di mana tingkat kelembaban tanah secara konsisten 5.7% lebih tinggi dari area sekitarnya, sebuah deviasi yang tidak bisa dijelaskan oleh curah hujan atau pola irigasi alami (yang memang tidak ada).
+
+Penasaran, Budi mendekati titik itu. Tidak ada yang aneh di permukaan. Hanya tanah biasa dan beberapa helai rumput liar. Namun, ketika ia mulai menggali sedikit dengan sekop kecil yang ia bawa (tercatat dalam inventori sebagai "Alat Bantu Investigasi Lapangan #3"), sekopnya membentur sesuatu yang lunak namun padat, terbungkus dalam plastik kusam.
+
+Dengan hati-hati, ia menggalinya. Bukan truffle. Itu adalah tumpukan tebal formulir pajak Paman Barnabas dari tahun 1985 hingga 2005, terbungkus plastik agar tidak basah, dan terkubur begitu saja. Entah mengapa pamannya melakukan itu. Mungkin sebagai bentuk protes pasif terhadap sistem perpajakan, atau mungkin ia hanya kehabisan tempat penyimpanan.
+
+Budi hampir menyerah ketika ia melihat sesuatu yang aneh di bawah tumpukan formulir itu. Sesuatu yang bulat, kehitaman, dan berakar di tanah yang lembab karena terlindung oleh tumpukan kertas birokrasi itu. Baunya samar-samar tercium, bukan seperti janji yang diingkari atau hutang yang terlupakan, tapi lebih seperti... kantor akuntan publik di akhir tahun fiskal. Bau kertas tua, tinta printer, dan kepanikan ringan.
+
+Itu dia. Truffle Langit Biru. Atau mungkin seharusnya dinamai Truffle Audit Mendadak.
+
+Profesor Crumblebottom, yang kebetulan lewat, ternganga. "Luar biasa! Pasti puisi tentang denda tadi yang berhasil!" serunya, mengabaikan tumpukan formulir pajak yang jelas-jelas menjadi penyebab kelembaban ekstra. Horace si babi hanya mendengus, seolah berkata, "Sudah kubilang, kan? Semua ini soal birokrasi."
+
+## Epilog dalam Spreadsheet
+
+Budi tidak menjual truffle itu. Ia membawanya pulang dengan hati-hati, membersihkannya, menimbangnya (157.3 gram), mengukurnya (diameter rata-rata 8.2 cm), dan mencatat jumlah bintil di permukaannya (47). Ia lalu memasukkannya ke dalam toples kedap udara dan menempatkannya di rak khusus di ruang kerjanya, memberinya kode inventori #AsetLangka-001-TB. Truffle itu kini duduk manis di antara koleksi stabilo bekasnya dan sebuah disket floppy berisi game lawas yang sudah tidak bisa dimainkan lagi.
+
+Penduduk Desa Sumber Makmur kembali ke rutinitas mereka, menunggu musim depan dengan harapan baru (dan mungkin metode pelacakan yang lebih aneh). Profesor Crumblebottom mulai bereksperimen membacakan buku telepon untuk mencari truffle. Dan Budi Santoso? Ia kembali ke bilik kantornya, sedikit lebih berantakan dari biasanya, tapi dengan satu baris tambahan yang sangat memuaskan di spreadsheet inventori aset pribadinya. Terkadang, harta karun paling aneh ditemukan bukan dengan peta atau intuisi, tapi dengan analisis data kelembaban tanah dan sedikit keberuntungan birokratis. Dan Horace? Ia dilaporkan terlihat mencoba mengunyah mesin fotokopi di kantor kelurahan. Mungkin ia sedang mencari formulir pajak yang lebih enak.
+
+---
+**Illustration:** "A meticulously dressed accountant with thick glasses and a calculator clipped to his belt, staring in bewildered awe at a large, lumpy black truffle emerging from a pile of dusty, old tax forms half-buried in the ground. Beside him, a plump pig nonchalantly chews on one of the accountant's shiny dress shoes. The background shows a slightly dilapidated rural landscape under a gloomy sky. The style should be cartoonish and absurd."

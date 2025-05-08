@@ -1,0 +1,40 @@
+# Mamalia Menguasai Tombol Dunia
+
+## Perkenalan Dengan Pengerat Perusak Prosa
+
+Barnaby Buttercup adalah seorang pria yang mendedikasikan hidupnya pada seni yang agung dan, terus terang, agak kurang diapresiasi: menulis novel *slice-of-life* dari sudut pandang lumut yang tumbuh di nat keramik kamar mandi. Karyanya, "Epik Embun Pagi di Tepi Silikon," dianggap oleh satu-satunya editor yang mau membacanya (ibunya sendiri) sebagai "berpotensi... menarik bagi kalangan tertentu." Namun, proses kreatif Barnaby baru-baru ini menghadapi hambatan yang tidak terduga, berbulu, dan berukuran seperti anjing berukuran sedang yang terlalu banyak makan. Hambatan itu bernama Cuthbert, capybara peliharaannya.
+
+Cuthbert, pada dasarnya, adalah makhluk yang damai. Sebagian besar harinya dihabiskan untuk merendam diri di bak mandi khusus yang dimodifikasi Barnaby (lengkap dengan dispenser wortel otomatis) atau menatap dinding dengan intensitas filosofis yang biasanya hanya dimiliki oleh patung-patung batu kuno. Namun, belakangan ini, Cuthbert mengembangkan ketertarikan baru yang mengganggu: keyboard komputer Barnaby. Bukan sekadar ketertarikan biasa seperti mengendus atau menjilat (yang sudah cukup aneh), tapi ketertarikan operasional. Cuthbert sering ditemukan duduk tegak di kursi kerja Barnaby, cakar depannya melayang di atas tombol-tombol, seolah sedang menyusun manifesto pengerat global atau sekadar mencari tombol *caps lock*.
+
+## Sabotase Huruf dan Teori Konspirasi Keju
+
+Awalnya, Barnaby menganggapnya lucu. "Lihat si jenius kecil ini," katanya pada dirinya sendiri, "mungkin dia sedang menulis sekuel 'Epik Embun Pagi'." Tapi kelucuan itu menguap lebih cepat daripada genangan air di bawah tatapan Cuthbert ketika keyboardnya mulai bertingkah aneh. Tombol 'P', misalnya, mulai membutuhkan tekanan setara dengan usaha membuka toples selai yang membatu. Spasi, di sisi lain, menjadi terlalu bersemangat, sering kali melompat dua atau tiga kali dengan sekali tekan, mengubah prosa puitis Barnaby tentang spora menjadi rentetan kata-kata terpisah yang membingungkan.
+
+"Ini pasti ulah Cuthbert," gerutu Barnaby, menatap tajam ke arah capybara yang kini kembali merenung di bak mandinya, tampak sama sekali tidak bersalah, yang justru membuatnya semakin mencurigakan. Barnaby yakin ini adalah sabotase. Cuthbert, dengan kecerdasan hewaninya yang licik, jelas berusaha menggagalkan karir sastranya. Mungkin Cuthbert iri? Mungkin dia bekerja untuk sindikat penerbitan rival yang fokus pada cerita dari sudut pandang jamur kuku? Teori-teori liar bermekaran di benak Barnaby seperti... yah, seperti lumut di kamar mandi.
+
+Upaya Barnaby untuk mengamankan properti intelektualnya (dan perangkat inputnya) terbukti sia-sia. Meletakkan keyboard di rak buku tinggi hanya memicu demonstrasi kemampuan memanjat Cuthbert yang mengejutkan. Menguncinya di laci meja hanya berakhir dengan Cuthbert yang entah bagaimana berhasil mempelajari seni dasar membuka kunci (Barnaby curiga dia menonton tutorial di YouTube saat dia tidur). Bahkan solusi teknologi tinggi seperti keyboard virtual di layar sentuh gagal; Cuthbert hanya akan duduk di depan layar, matanya setengah terpejam, seolah sedang mengunggah virus pikiran langsung ke prosesor. Sementara itu, keyboard fisik semakin memburuk. Tombol 'A' kini mengeluarkan suara klakson kapal feri setiap kali ditekan, yang sangat mengganggu konsentrasi saat mencoba mendeskripsikan keheningan syahdu pertumbuhan miselium.
+
+## Investigasi Interspesies dan Kebuntuan Digital
+
+Dipenuhi paranoia dan kafein, Barnaby memutuskan untuk melakukan investigasi mendalam. Dia mulai mencatat 'pola ketikan' Cuthbert setiap kali dia berhasil mendekati keyboard. Hasilnya adalah rentetan huruf acak yang membingungkan: "jjjjjjjjkkkk,,,, ppppppppp aaaaaaa zzzzzz." Apakah ini kode? Pesan terenkripsi dari jaringan mata-mata capybara internasional? Atau hanya cara Cuthbert mengatakan "beri aku lebih banyak wortel"?
+
+Putus asa, Barnaby mencari bantuan online. Dia menemukan sebuah forum berjudul "Pemilik Capybara Cerdas (dan Mungkin Agak Jahat)". Setelah menjelaskan masalahnya, dia menerima balasan dari pengguna bernama 'CapyGuru42'. Saran 'CapyGuru42' sangat mendalam: "Capybara suka air. Coba rendam keyboardmu." Barnaby curiga 'CapyGuru42' mungkin adalah bot AI yang kurang diprogram, atau lebih buruk lagi, Cuthbert sendiri yang telah belajar menggunakan internet. Dia memutuskan untuk tidak merendam keyboardnya.
+
+Namun, di tengah kegilaan ini, sebuah detail kecil mulai menarik perhatian Barnaby. Detail yang selama ini terabaikan, tersembunyi di depan mata seperti gajah di toko porselen (atau, dalam kasus ini, capybara di depan komputer). Ada serbuk halus berwarna oranye terang yang menempel samar di sekitar beberapa tombol keyboard, terutama di sekitar 'P', 'A', dan spasi yang terlalu aktif itu. Warnanya familier. Baunya... samar-samar pedas dan keju.
+
+Ingatan Barnaby melesat kembali ke Selasa malam minggu lalu. Malam itu, dia sedang tenggelam dalam maraton serial dokumenter Norwegia tentang bahaya kompetisi merajut syal ekstrem, sambil mengunyah sebungkus besar keripik jagung rasa keju nacho super pedas. Ada momen ketika dia tersedak sedikit karena adegan klimaks yang melibatkan benang wol dan ketegangan tinggi, menyebabkan hujan remah keripik oranye turun ke area meja kerjanya. Dia ingat membersihkannya... yah, *agak* membersihkannya.
+
+## Wahyu Remah dan Penebusan Pengerat
+
+Dengan perasaan campur aduk antara harapan dan rasa malu, Barnaby mengambil sekaleng udara bertekanan dan sebotol cairan pembersih elektronik. Dia membongkar keyboardnya dengan hati-hati, meniup, menyeka, dan mengorek setiap celah. Gunung kecil remah keripik oranye terkumpul di atas mejanya, cukup untuk memberi makan pasukan semut selama seminggu.
+
+Setelah dirakit kembali, keajaiban terjadi. Tombol 'P' kembali responsif. Spasi berfungsi dengan sopan. Dan yang terpenting, tombol 'A' tidak lagi membunyikan klakson kapal feri. Keyboard itu kembali normal.
+
+Saat itu, Cuthbert keluar dari kamar mandi, mengibaskan air dari bulunya dengan gaya seekor anjing golden retriever yang baru saja menemukan makna hidup di genangan lumpur. Dia berjalan ke arah meja, mengendus keyboard yang kini bersih, lalu mendengus kecewa. Dia melirik tumpukan remah keripik di meja dengan penuh kerinduan, lalu, tampaknya menyadari sumber kelezatan tersembunyinya telah hilang, dia berbalik dan kembali ke bak mandinya, mungkin untuk merenungkan kekejaman alam semesta yang menghilangkan camilan favoritnya.
+
+Barnaby menatap capybara itu, lalu ke keyboardnya yang berfungsi sempurna. Bukan sabotase. Bukan konspirasi pengerat. Hanya seekor capybara yang menyukai rasa pedas keju nacho dan menemukan cara paling tidak efisien untuk menjilati sisa-sisanya dari sela-sela tombol. Narator (Barnaby) merasa sangat bodoh, tetapi juga lega.
+
+Novelnya, "Epik Embun Pagi di Tepi Silikon," akhirnya selesai. Terinspirasi oleh kejadian itu, dia menambahkan subplot tentang koloni lumut pemberani yang berjuang melawan invasi jamur oranye misterius yang rasanya aneh seperti keju. Secara tak terduga, novel itu menjadi hit kultus di kalangan ahli botani, penggemar makanan ringan, dan, entah kenapa, pelaut kapal feri. Cuthbert, sebagai permintaan maaf, dihadiahi pasokan keripik keju (versi aman untuk capybara, tentu saja) seumur hidup. Semuanya kembali normal, kecuali kecurigaan baru Barnaby bahwa burung merpati di jendelanya diam-diam sedang mencoba mengunduh data otaknya melalui gelombang mikro. Tapi itu cerita untuk lain hari.
+
+---
+**Illustration:** "A slightly stressed man in pajamas staring suspiciously at his computer keyboard, while a large, very calm capybara sits contentedly in a nearby bathtub filled with water and carrots. Tiny orange nacho cheese dust particles are subtly visible around the keyboard keys. The overall style is quirky and slightly absurd cartoon realism."

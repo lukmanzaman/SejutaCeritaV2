@@ -1,0 +1,50 @@
+# Observatorium Rumahan Yang Goyah
+
+## Balkon Menuju Entah Berantah
+
+Barnaby Button adalah seorang pria yang menemukan pelipur lara dalam ketidakterbatasan kosmos, atau setidaknya, versi miniatur dari ketidakterbatasan itu yang bisa dilihat dari balkon apartemennya yang berukuran sedikit lebih besar dari keset selamat datang. Senjatanya dalam penaklukan langit malam adalah "Bintang Kejora 3000 (Edisi Diskon)", sebuah instrumen optik yang ia peroleh melalui iklan baris yang menjanjikan "pengalaman galaksi seharga sebungkus kacang rebus". Secara visual, teleskop itu lebih mirip hasil persilangan antara pipa pembuangan dan terompet yang menyerah pada karirnya.
+
+Teman setia Barnaby dalam pengembaraan angkasanya adalah sebuah kursi goyang kayu ek tua, warisan dari Nenek Mildred. Kursi ini bukan sembarang kursi goyang. Ia memiliki ritme yang khas, sebuah tarian mekanis yang membingungkan: dua ayunan mantap ke depan, satu sentakan ragu ke belakang, jeda canggung sejenak, diikuti getaran lateral halus ke kiri. Barnaby, dalam kebijaksanaannya yang tak terbatas, menganggap ini sebagai fitur "kalibrasi ergonomis intuitif". Baginya, kursi itu memahami postur tubuhnya lebih baik daripada ahli kiropraktik manapun.
+
+Malam itu, Barnaby bertujuan mulia: mengamati Komet Halley. Fakta bahwa komet tersebut sedang berada di sisi lain tata surya dan baru akan kembali beberapa dekade lagi adalah detail teknis kecil yang tidak relevan bagi semangat eksplorasinya. Ia mengarahkan Bintang Kejora 3000 ke sepetak langit yang tampak cukup kosong, menyetel fokus dengan kenop yang terasa agak longgar, dan menempelkan matanya ke lensa okuler.
+
+Alih-alih nebula berkilauan atau cincin Saturnus yang megah, Barnaby disuguhi pemandangan yang agak membingungkan: pola wallpaper bermotif bunga aster merah muda yang samar-samar dikenalnya. Dengan sedikit penyesuaian, gambar berubah menjadi interior dapur seseorang, lengkap dengan pemanggang roti yang sedang bekerja keras menghasilkan mahakarya berwarna cokelat keemasan. Beberapa detik kemudian, gambar bergeser lagi, kali ini menampilkan close-up seekor kucing oranye gembul yang menatap balik dengan ekspresi campuran antara kebosanan dan tuduhan.
+
+"Hmm," gumam Barnaby pada kursi goyangnya, yang merespons dengan ayunan ke depan, lalu satu lagi, sebelum tersentak mundur. "Interferensi atmosferik yang aneh malam ini."
+
+## Intrik Antar Tetangga dan Paket Misterius
+
+Di unit sebelah, Agnes Periwinkle sedang melakukan ritual malamnya: mengawasi Barnaby melalui celah tirai jendelanya. Agnes adalah wanita dengan imajinasi yang terlalu aktif dan kecenderungan untuk menyimpulkan skenario terburuk dari informasi paling minim. Aktivitas Barnaby di balkon, dengan perangkat mirip meriam mini dan kursi yang bergerak-gerak sendiri, hanya bisa berarti satu hal di benak Agnes: spionase tingkat rendah.
+
+"Dia pasti mengamati pola migrasi burung merpati," bisik Agnes pada kaktusnya, Reginald. "Atau lebih buruk lagi, dia mencoba mencari tahu merek teh apa yang biasa kuminum di pagi hari. Dasar penguntit langit!" Keesokan paginya, Barnaby menemukan secarik kertas terselip di bawah pintunya, bertuliskan dengan huruf kapital yang marah: "MERPATI PUNYA HAK PRIVASI! DAN TEH SAYA BUKAN URUSAN ANDA!" Barnaby hanya mengangkat bahu, menganggapnya sebagai kampanye kesadaran lingkungan yang agak salah alamat.
+
+Keanehan berlanjut ketika seorang kurir muncul di depan pintu Barnaby. Kurir ini adalah sosok misterius, selalu mengenakan helm sepeda motor full-face berwarna hitam pekat dan kacamata hitam reflektif, bahkan saat mengantar paket di lorong apartemen yang remang-remang pada pukul sebelas malam. Dia menyerahkan sebuah kotak kardus penyok dengan label tulisan tangan yang hampir tidak terbaca. "Paket untuk Tuan Buton," katanya dengan suara teredam helm. "Aksesori teleskop."
+
+Barnaby, yang tidak ingat memesan apa pun, membuka kotak itu dengan penuh semangat. Di dalamnya terdapat dua benda aneh. Yang pertama, berlabel "Filter Nebula Ultra-Realistis", tampak mencurigakan seperti saringan teh tua yang sudah berkarat. Yang kedua, "Adaptor Lubang Cacing Miniatur", memiliki kemiripan yang luar biasa dengan pembuka botol anggur model 'sayap malaikat'.
+
+"Teknologi canggih!" seru Barnaby, mengabaikan suara hatinya yang berbisik skeptis. Dia segera kembali ke balkon, bertekad meningkatkan kemampuan Bintang Kejora 3000-nya. Memasang "Filter Nebula" (saringan teh) ke ujung teleskop menghasilkan efek yang tidak terduga: lensa okuler sekarang menampilkan siaran hitam putih buram dari episode acara kuis tahun 1970-an, lengkap dengan pembawa acara berambut mengembang dan hadiah berupa satu set panci presto.
+
+Sedikit kecewa, Barnaby mencoba "Adaptor Lubang Cacing" (pembuka botol). Saat dia mencoba memasangkannya ke salah satu kenop fokus teleskop, kursi goyang Nenek Mildred tiba-tiba mulai bergetar hebat, mengeluarkan suara dengungan rendah yang aneh, seolah-olah sedang mencoba memulai percakapan dalam bahasa mesin cuci.
+
+## Pengungkapan yang Goyah dan Frekuensi yang Salah
+
+Saat itulah kepingan-kepingan puzzle yang absurd mulai jatuh ke tempatnya, meskipun tidak membentuk gambar yang koheren sama sekali. Pertama, kursi goyang. Getaran ritmisnya yang aneh bukanlah kalibrasi ergonomis. Itu adalah kode Morse. Sangat, sangat lambat. Ternyata, Nenek Mildred, yang dikenal karena koleksi benang rajutnya yang luas dan kemampuan membuat teh yang sempurna, diam-diam adalah operator lapangan untuk "Liga Observasi Variabilitas Atmosferik Antar-Rasi Bintang Minor" (LOVAARBM), sebuah organisasi bawah tanah yang begitu rahasia bahkan anggotanya sendiri sering lupa kalau mereka ada. Mereka berkomunikasi melalui getaran subsonik yang disalurkan melalui furnitur antik. Goyangan kursi itu adalah laporan cuaca mingguan Nenek Mildred tentang tingkat kelembaban relatif di sektor Orion-Beta.
+
+Kedua, teleskop. "Bintang Kejora 3000 (Edisi Diskon)" sama sekali bukan teleskop. Iklan baris itu adalah korban salah cetak katastropik. Seharusnya tertulis "Penyadap Frekuensi Rendah Antar-Dinding 3000 (Edisi Diskon)", produk unggulan (dan satu-satunya) dari "Solusi Pengawasan Subtil Amador", sebuah perusahaan mata-mata rumahan yang bangkrut bahkan sebelum sempat mencetak kartu nama. Kemampuannya untuk menangkap siaran TV tua dan interior dapur tetangga kini masuk akal. Kucing oranye itu, tentu saja, adalah Bartholomew milik Agnes. Fokus Barnaby yang gigih pada "bintang" sebenarnya adalah upaya tak sengaja untuk menyadap percakapan tentang resep kue bolu di unit 3B.
+
+Ketiga, paket misterius. Aksesori "canggih" itu? Bagian dari kit perbaikan radio ham model "Aristokrat Elektrik" tahun 1958, dikirim oleh kurir yang sama bingungnya ke alamat yang salah. Kurir itu sebenarnya sedang mencari "Tuan Bruton", seorang pensiunan insinyur radio di gedung seberang.
+
+## Resolusi yang Menggelinding dan Hobi Baru
+
+Dalam upaya terakhirnya untuk "memperbaiki" teleskop/penyadap dengan pembuka botol anggur/Adaptor Lubang Cacing, Barnaby secara tidak sengaja memutar kenop frekuensi ke setelan yang aneh. Setelan ini, secara kebetulan kosmik yang luar biasa, cocok dengan frekuensi darurat sekunder LOVAARBM. Dengungan kursi goyang Nenek Mildred meningkat menjadi getaran hebat, mengirimkan sinyal SOS dalam kode Morse Nenek: "PERINGATAN. ANOMALI. GRAVITASI. BERBENTUK. ROTI. BAKAR. DI. SEKTOR. LOKAL. ULANGI. ROTI. BAKAR."
+
+Sistem respons otomatis LOVAARBM di satelit pengorbit jauh (yang sebenarnya adalah pemanggang roti tua yang dimodifikasi dan diluncurkan pada tahun 1973) menafsirkan ini sebagai peringatan Kelas-Gamma tentang fenomena selancar matahari yang tidak stabil. Prosedur standarnya adalah mengirimkan informasi keselamatan. Beberapa menit kemudian, hujan pamflet berwarna cerah tentang "Teknik Pengereman Darurat di Gelombang Plasma Matahari" dan "Memilih Papan Selancar Foton yang Tepat" turun melalui cerobong asap palsu di atap gedung apartemen, mendarat dengan lembut di balkon Barnaby.
+
+Agnes Periwinkle, yang menyaksikan hujan pamflet dari balik tirainya, akhirnya mencapai kesimpulan yang tak terhindarkan. Barnaby jelas bukan hanya penguntit merpati; dia adalah anggota kultus pemuja matahari yang berbahaya, mungkin sedang mempersiapkan ritual pengorbanan menggunakan teleskop anehnya. Keesokan harinya, Agnes memasang tanda "DIJUAL" di jendelanya dan mulai mengepak barang-barangnya untuk pindah ke sebuah desa terpencil di mana satu-satunya benda langit yang perlu dikhawatirkan adalah bulan purnama sesekali.
+
+Barnaby, berdiri di tengah lautan pamflet selancar matahari, menatap teleskopnya yang kini secara permanen hanya menampilkan iklan statis untuk merek deterjen yang sudah tidak ada lagi. Dia menghela napas panjang. Mungkin alam semesta memang terlalu rumit. Dia memutuskan untuk meninggalkan astronomi dan merangkul hobi baru yang lebih membumi: mengumpulkan tutup botol soda langka.
+
+Kursi goyang Nenek Mildred terus berayun dengan ritme khasnya di sudut balkon, dua kali maju, satu kali mundur, jeda, getaran ke samping. Mungkin ia masih mengirimkan laporan cuaca intergalaksi yang sangat spesifik tentang kondisi roti bakar ke satelit pemanggang roti yang kesepian. Mungkin juga tidak. Tak ada yang benar-benar tahu, dan sejujurnya, tak ada yang peduli. Bintang Kejora 3000 akhirnya menemukan tujuan sejatinya sebagai tempat payung yang agak terlalu tinggi di dekat pintu depan. Setidaknya dalam peran barunya, ia tidak lagi menyadap siapa pun.
+
+---
+**Illustration:** "A man in pajamas on a tiny apartment balcony peering into a bizarre telescope made of plumbing parts, while his antique rocking chair vibrates erratically beside him. Pink wallpaper patterns and a surprised-looking orange cat are visible through the telescope lens instead of stars. Pamphlets about 'Solar Surfing Safety' are raining down around him. The overall mood should be whimsically chaotic and slightly absurd."

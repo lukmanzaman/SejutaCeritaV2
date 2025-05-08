@@ -1,0 +1,40 @@
+# Serangan Fajar Divisi Alat Tulis
+
+## Epidemi Stapler Pagi Hari
+
+Barnaby Pringgabaya adalah seorang pria yang percaya pada keteraturan. Bukan keteraturan jenis zen yang damai dan mengalir, melainkan jenis keteraturan panik yang hanya bisa dicapai dengan penggaris, label, dan spreadsheet berkode warna untuk mengatur koleksi kaus kakinya. Meja kerjanya adalah monumen presisi geometris. Namun, meja makannya... meja makannya adalah medan perang.
+
+Setiap pagi, tanpa gagal, selama dua minggu terakhir, Barnaby akan turun dari kamar tidurnya yang rapi jali, menuju dapur mungilnya yang (relatif) terorganisir, hanya untuk menemukan pemandangan yang merusak selera sarapannya dan mengancam kewarasannya: invasi alat kantor. Bukan sembarang alat kantor, tetapi *alat kantornya*. Stapler merah kesayangannya (Model: Swingline 747, warna: Rio Red, kapasitas: 20 lembar, status: sempurna) akan duduk dengan angkuh di tempat seharusnya mangkuk serealnya berada. Di sebelahnya, perforator dua lubang (Merk: Kangaro, model: DP-520, kondisi: sedikit berdebu di sudut kiri atas) akan berjaga seperti penjaga gerbang neraka birokrasi. Dan yang paling mengerikan, sekumpulan klip kertas (Jenis: standar, ukuran: jumbo, lapisan: vinil warna-warni, jumlah: tidak tentu, disposisi: berantakan) akan tersebar seperti ranjau darat kecil di atas taplak meja bermotif bunga matahari yang ironisnya ceria.
+
+"Ini tidak bisa diterima," gumam Barnaby pada dirinya sendiri, atau mungkin pada teko listrik yang sedang bekerja keras menghasilkan air panas untuk teh paginya. Teko itu, tentu saja, tidak menjawab, karena ia adalah teko listrik dan umumnya tidak tertarik pada dilema eksistensial terkait alat tulis.
+
+Malam sebelumnya, Barnaby telah melakukan tindakan pencegahan ekstrem. Stapler, perforator, dan sekotak penuh klip kertas telah diamankan di dalam laci meja kerjanya, yang kemudian dikunci. Kuncinya disembunyikan di dalam kaleng biskuit kosong (yang diberi label "Berisi Kunci Laci Meja Kerja, Jangan Dimakan"), yang kemudian diletakkan di rak paling atas lemari dapur, di belakang sekantong tepung gandum utuh kadaluwarsa yang dia simpan untuk keadaan darurat kuliner yang tidak pernah datang. Namun, di sinilah mereka, kembali ke meja makan, seolah-olah mereka memiliki kunci sendiri dan jadwal sarapan yang harus dipenuhi.
+
+## Investigasi, Spekulasi, dan Secangkir Teh Dingin
+
+Barnaby mulai mencatat. Bukan karena dia pikir itu akan membantu, tetapi karena mencatat adalah respons alaminya terhadap kekacauan. Dia membuat diagram posisi alat tulis setiap pagi. Apakah stapler selalu menghadap ke barat? Apakah perforator cenderung berkumpul di dekat tepi meja? Apakah ada pola dalam warna klip kertas yang muncul?
+
+Grafiknya mulai terlihat seperti konstelasi bintang yang sangat membosankan. Ada "Gugus Stapler Mayor", "Nebula Perforator", dan "Galaksi Klip Kertas Berwarna Acak". Tidak ada pola yang jelas, kecuali pola kekesalan yang terus meningkat di dalam diri Barnaby.
+
+Dia mempertimbangkan berbagai teori:
+1.  **Amnesia Disosiatif Terkait Alat Tulis:** Mungkinkah dia sendiri yang memindahkannya saat tidur sambil berjalan, didorong oleh stres bawah sadar dari pekerjaannya di Departemen Digitalisasi Arsip Kota Praja, sebuah tempat di mana kegembiraan terbesar adalah menemukan format file yang kompatibel? Dia mencoba mengikat pergelangan kakinya ke kaki tempat tidur dengan dasi kupu-kupu cadangannya, tetapi hanya berakhir dengan pergelangan kaki yang sakit dan dasi yang kusut.
+2.  **Intervensi Hewan Peliharaan:** Mildred, kucingnya yang gemuk dan apatis, memang memiliki ketertarikan pada benda-benda kecil yang bisa didorong jatuh dari permukaan tinggi. Tapi bisakah seekor kucing membuka laci terkunci, mengambil tiga jenis alat kantor spesifik, dan mengaturnya di meja makan? Barnaby mengamati Mildred. Kucing itu balas menatap dengan ekspresi yang mengatakan, "Aku mungkin telah melihat segalanya, tetapi aku tidak akan memberitahumu apa pun. Sekarang beri aku makan." Teori ini dibatalkan karena kurangnya bukti dan keengganan saksi kunci untuk bekerja sama.
+3.  **Fenomena Kuantum Lokal:** Mungkin alat tulis itu tidak benar-benar *dipindahkan*, tetapi secara spontan *bermanifestasi* di meja makan melalui beberapa anomali fisika yang hanya terjadi di apartemennya antara pukul 3 dan 5 pagi. Teori ini terdengar paling menarik, tetapi juga paling tidak mungkin dibuktikan, dan Barnaby tidak punya waktu atau dana untuk membangun akselerator partikel di ruang tamunya.
+4.  **Tetangga Usil dengan Kunci Cadangan dan Selera Humor Aneh:** Nyonya Perwita di sebelah memang suka meminjam gula dan mengembalikan wadahnya dengan sedikit lebih sedikit gula dan banyak gosip. Tapi apakah dia akan melakukan hal sejauh ini? Rasanya tidak seperti gayanya. Leluconnya lebih cenderung melibatkan menukar keset selamat datang.
+
+Harapan muncul ketika Barnaby menemukan sebuah catatan kecil terselip di bawah perforator suatu pagi. Jantungnya berdebar. Akhirnya, sebuah petunjuk! Komunikasi dari entitas misterius! Dia membuka lipatan kertas itu dengan hati-hati. Tulisannya dicetak rapi: "Paket ke-7 dari 12. Mohon konfirmasi penerimaan area konsumsi nutrisi utama. - Layanan Kurir Kilat Antar Departemen (LKKaD)".
+
+## Wahyu di Dasar Kotak Sereal
+
+LKKaD? Barnaby mengerutkan kening. Dia baru saja pindah ke departemen baru, Departemen Digitalisasi Arsip. Kepala departemennya, Pak Broto, seorang pria dengan antusiasme yang sedikit berlebihan terhadap efisiensi birokrasi, memang menyebutkan tentang "paket orientasi komprehensif" yang akan dikirimkan. Tapi... alat tulis? Dikirim satu per satu? Ke meja makan?
+
+Barnaby teringat sesuatu. Saat pertama kali pindah ke apartemen ini, dia mengisi formulir aplikasi yang sangat panjang dan membosankan. Salah satu bagian menanyakan tentang "Area Penerimaan Paket Utama Jika Tidak Ada di Tempat". Karena meja kerjanya saat itu masih berantakan dengan kardus pindahan, dan ruang tamunya dipenuhi sofa yang belum dirakit, satu-satunya permukaan datar yang terlihat representatif adalah... meja makan. Dan entah bagaimana, dalam kebingungan birokrasi antara administrasi gedung dan LKKaD yang terkenal tidak kompeten, instruksi itu diterjemahkan menjadi: "Letakkan SEMUA paket untuk Barnaby Pringgabaya di atas meja tempat dia biasanya makan." Kurir LKKaD, yang jadwalnya tampaknya mengharuskan pengiriman subuh, dengan patuh menjalankan instruksi absurd tersebut setiap hari.
+
+Paket orientasi itu, ternyata, berisi *seluruh* perlengkapan kantor standar, dikirim satu item per hari sebagai bagian dari program "Integrasi Bertahap Sumber Daya Kerja". Stapler adalah paket ke-5, perforator ke-6, klip kertas ke-7. Masih ada selotip, penghapus, set pulpen, buku catatan, dan mungkin, jika Barnaby tidak beruntung, sebuah mesin fotokopi mini.
+
+Barnaby menatap stapler merahnya, lalu ke perforator, lalu ke klip kertas warna-warni. Mereka bukan lagi penjajah misterius, tetapi artefak birokrasi yang salah arah. Misteri itu terpecahkan, bukan dengan ledakan kosmik atau konspirasi jahat, tetapi dengan kebodohan prosedural yang membosankan. Rasanya... antiklimaks.
+
+Dia mengambil stapler itu. Terasa solid di tangannya. Mungkin, pikirnya, meja makan memang bukan tempat yang buruk untuk memulai hari kerja. Setidaknya pemandangannya lebih bagus daripada kubikelnya. Dia menuangkan sereal ke mangkuk, dengan hati-hati menyusun klip kertas menjadi piramida kecil di sebelahnya. Keteraturan bisa ditemukan di tempat yang paling tidak terduga, bahkan jika itu adalah keteraturan yang dipaksakan oleh kurir subuh yang terlalu patuh.
+
+---
+**Illustration:** "A man with overly neat hair staring in bewildered horror at his breakfast table, where a bright red stapler sits menacingly in his cereal bowl, a hole puncher stands guard next to the milk carton, and colorful paper clips are scattered like confetti across a floral tablecloth. A fat, indifferent cat watches from a nearby chair. The style should be slightly cartoonish and absurd, capturing mundane objects in a hilariously out-of-place situation."

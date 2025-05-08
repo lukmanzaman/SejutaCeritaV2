@@ -1,0 +1,54 @@
+# Konvensi Kostum Kontra Angin Puyuh
+
+## Sebuah Permulaan yang Lumrahnya Tidak Lumrah
+
+Barnaby Klump tidak pernah mengerti daya tarik mengenakan kostum karakter fiksi yang bahkan penciptanya sendiri mungkin sudah lupa pernah membuatnya. Namun, di sinilah dia, terjebak dalam keriuhan "Kumpul Kreator Khayalan Kabupaten Karangpucung" (atau K5, bagi mereka yang suka akronim dan benci mengetik panjang), berkostum sebagai Lemari Arsip Berperasaan dari sandiwara radio obskur berjudul "Administrasi Antarbintang Amburadul" yang dibatalkan setelah tiga episode karena pendengarnya rata-rata tertidur sebelum iklan pertama. Kostumnya, yang terbuat dari kardus bekas kulkas dan dilapisi kertas aluminium murahan, terasa panas, sesak, dan mengeluarkan bunyi berderit setiap kali ia mencoba bernapas – sebuah simulasi akurat, pikirnya getir, tentang kehidupan kantornya sehari-hari.
+
+Di sekelilingnya, lautan manusia berkostum hilir mudik seperti parade mimpi demam. Ada ksatria dengan perisai kardus bergambar logo pizza, penyihir yang tongkatnya jelas-jelas gagang sapu yang dicat ulang, dan setidaknya tujuh belas individu yang mengklaim sebagai "protagonis utama dari anime yang belum pernah kamu dengar tapi sangat populer di Finlandia Utara." Suasana begitu padat oleh aroma lem tembak, cat semprot, dan keputusasaan tingkat rendah yang umum ditemukan di acara-acara yang menjanjikan pelarian dari kenyataan namun hanya menyajikan antrean panjang ke toilet.
+
+Mengawasi kekacauan ini (atau lebih tepatnya, berdiri canggung di sudut sambil berharap tidak ada yang mengajaknya bicara) adalah Reginald Pumble, Kepala Keamanan Konvensi. Reginald adalah tipe pria yang percaya bahwa masalah serumit apa pun dapat diatasi dengan formulir yang tepat dan peluit yang ditiup dengan nada otoritas yang ragu-ragu. Seragamnya terdiri dari setelan abu-abu yang identik untuk Senin sampai Rabu, dan dua lagi untuk Kamis dan Jumat (Sabtu-Minggu ia gunakan untuk mencuci), dilengkapi lencana bertuliskan "KEPALA KEAMANAN" yang dicetak miring. Tugas utamanya hari ini adalah memastikan tidak ada yang mencoba menyelundupkan minuman bersoda merek pesaing ke dalam gedung.
+
+Di ujung lain aula, seorang wanita dengan rambut ungu terang dan pedang busa sepanjang lengan orang dewasa sedang memberikan ceramah penuh semangat kepada sekelompok remaja berkostum kucing. Dialah Seraphina "SparkleFang" Wigget, seorang cosplayer veteran yang sangat yakin bahwa properti busa miliknya memiliki potensi magis laten yang hanya menunggu momen krisis untuk aktif. "Ingat," katanya dengan nada dramatis, mengacungkan pedang busanya yang diberi nama 'Pembelah Angin Takdir', "kekuatan sejati bukan pada bahan kostumnya, tapi pada keyakinan pemakainya!" Beberapa remaja mengangguk khidmat, sementara yang lain sibuk memperbaiki telinga kucing mereka yang terkulai.
+
+## Interupsi Atmosferik yang Tidak Sopan
+
+Di tengah hiruk-pikuk itulah, Dr. Quentin Quibble, seorang pria dengan kacamata setebal dasar botol soda dan dasi kupu-kupu yang sedikit miring, sedang mempresentasikan teorinya di sebuah panggung kecil yang diabaikan banyak orang. "…dan dengan demikian," ia menjelaskan kepada hadirin yang sebagian besar terdiri dari kursi kosong dan satu orang yang tertidur pulas di baris depan, "analisis spektral saya menunjukkan korelasi tak terbantahkan antara konsentrasi poliester di atmosfer lokal dan peningkatan insiden 'Gangguan Vortikular Skala Mikro Tak Terjelaskan'. Sederhananya, terlalu banyak kostum murah di satu tempat bisa memicu… yah… sesuatu yang berputar." Presentasinya diiringi slide Powerpoint yang menampilkan grafik garis rumit dan gambar clipart angin puting beliung yang tersenyum.
+
+Tepat ketika Dr. Quibble hendak menunjukkan 'Bukti Matematis Tak Terbantahkan Bagian 7C', alam semesta tampaknya memutuskan untuk memberikan demonstrasi langsung. Atap gedung mulai bergetar. Lampu-lampu berkedip-kedip seperti disko yang kehabisan dana. Dan kemudian, suara gemuruh rendah yang awalnya disangka banyak orang sebagai efek suara dari stan game sebelah, berubah menjadi raungan memekakkan telinga.
+
+Sebuah bagian atap terlepas dengan bunyi robekan yang memuakkan, dan melalui lubang itu, tampaklah pemandangan yang membuat bahkan cosplayer paling fantantis pun terdiam: corong angin puyuh berwarna abu-abu kecoklatan yang berputar ganas, mengoyak langit-langit seolah-olah terbuat dari kertas tisu basah.
+
+Untuk sesaat, terjadi keheningan yang aneh. Beberapa orang mengira itu bagian dari pertunjukan – mungkin efek khusus yang sangat canggih dari penyelenggara. Seorang pria berkostum robot raksasa bahkan mulai bertepuk tangan.
+
+"Lihat?" seru Dr. Quibble penuh kemenangan, menunjuk ke arah tornado dengan penunjuk lasernya. "Poliester! Sudah kubilang! Pasti gara-gara gerombolan pahlawan super warna-warni di dekat pintu masuk itu!"
+
+## Kekacauan, Kardus, dan Kepanikan Terstruktur
+
+Kenyataan pahit mulai merayap masuk ketika angin puyuh itu mulai menyedot stan-stan pameran, poster-poster, dan beberapa cosplayer sial yang kostumnya terlalu aerodinamis. Kepanikan massal pun pecah, namun dalam gaya K5 yang unik. Para ksatria mencoba menangkis puing-puing beterbangan dengan perisai kardus mereka (hasilnya bisa ditebak). Para penyihir merapal mantra-mantra yang terdengar seperti campuran bahasa Latin palsu dan resep masakan nenek. Reginald Pumble meniup peluitnya dengan panik, mencoba mengimplementasikan "Prosedur Darurat 7B: Penanganan Angin Dalam Ruangan Tingkat Ringan," yang isinya sebagian besar melibatkan saran untuk "tetap tenang dan mencari pintu keluar terdekat dengan tertib." Sayangnya, angin puyuh itu tampaknya tidak membaca memo prosedur tersebut.
+
+Di tengah kekacauan, Barnaby Klump terdorong ke sana kemari. Kostum lemari arsipnya yang kaku membuatnya sulit bergerak, dan sebuah hembusan angin kencang merobek salah satu 'laci' kardusnya, mengirimnya terbang ke dalam pusaran angin. Laci itu bukan laci biasa; itu adalah bagian yang paling rumit, tempat ia menyimpan sandwich keju dan formulir pajak tahunannya – dan, tanpa ia sadari, terbuat dari potongan logam aneh yang ia temukan di tempat parkir pagi itu dan ia gunakan sebagai pemberat karena kardusnya terlalu ringan. Potongan logam itu berasal dari fasilitas riset sebelah yang terkenal karena dua hal: anggaran tak terbatas dan kecerobohan legendaris.
+
+Seraphina "SparkleFang" Wigget, di sisi lain, melihat ini sebagai panggilannya. "Jangan takut, warga sipil!" teriaknya, melompat ke atas meja yang bergoyang. "SparkleFang akan mengusir badai ini!" Ia mengangkat pedang busa 'Pembelah Angin Takdir' tinggi-tinggi, mengucapkan serangkaian kalimat heroik yang ia hafal dari kartun Sabtu pagi favoritnya. Angin menerpa rambut ungunya, membuatnya tampak… yah, seperti orang aneh yang berteriak di tengah tornado sambil mengacungkan mainan busa.
+
+Anehnya, angin puyuh itu tampak sedikit goyah. Bukan karena teriakan Seraphina, tentu saja. Itu adalah kebetulan kosmik tingkat tinggi yang hanya bisa terjadi dalam situasi seperti ini. Angin puyuh itu, yang entah bagaimana tertarik oleh frekuensi resonansi aneh yang dipancarkan oleh potongan logam eksperimental dari laci kostum Barnaby yang hilang, mulai bergerak tak menentu. Ia berputar menuju pusat aula, tempat panggung utama berada, mengabaikan teori poliester Dr. Quibble yang kini sibuk mencoret-coret buku catatannya dengan ekspresi bingung bercampur gembira.
+
+## Resolusi yang Tidak Terlalu Rapi
+
+Barnaby, yang kini hanya mengenakan sebagian kostum lemari arsipnya, tersandung ke dekat panggung, berusaha mencari tempat berlindung di balik speaker besar. Reginald Pumble ada di sana juga, mencoba menelepon seseorang – mungkin ibunya, mungkin layanan darurat, sulit dikatakan dari ekspresinya yang panik. Tiba-tiba, laci kardus Barnaby yang hilang jatuh dari langit-langit, mendarat dengan bunyi 'buk' lembut tepat di kakinya. Potongan logam aneh di dalamnya berdengung pelan.
+
+Angin puyuh itu kini melayang tepat di atas mereka, raungannya memekakkan telinga. "Ini saatnya!" jerit Seraphina, melompat turun dari mejanya. Ia berlari ke arah Barnaby, pedang busanya teracung. Tujuannya mungkin adalah melakukan pose heroik di depan tornado, atau mungkin ia hanya kehilangan keseimbangan. Apapun alasannya, ia tersandung kabel speaker dan jatuh menimpa laci kardus itu. Ujung pedang busa 'Pembelah Angin Takdir' menghantam potongan logam itu dengan bunyi 'pok' yang tidak mengesankan.
+
+Dan kemudian… keheningan.
+
+Angin puyuh itu bergetar hebat, seperti mesin cuci yang kelebihan muatan, lalu menyusut dengan cepat, dan lenyap begitu saja, meninggalkan hujan debu, serpihan kostum, dan kebingungan massal.
+
+Di tengah reruntuhan, Dr. Quibble sudah mulai merumuskan teori baru: "Resonansi Paduan Sonik dalam Kondisi Atmosfer Berdekatan Poliester dengan Interferensi Busa Poliuretan!" Reginald Pumble, setelah memastikan dasinya lurus, mengumumkan kepada siapa saja yang mau mendengarkan bahwa "Strategi Pembubaran Vortikular Tak Terduga 14F" telah berhasil dilaksanakan.
+
+Seraphina berdiri, membersihkan debu dari kostumnya. "Sudah kubilang," katanya dengan bangga, menepuk pedang busanya. "Keyakinan!"
+
+Barnaby hanya menatap laci kardusnya yang penyok dan potongan logam yang kini sunyi. Ia mengambil logam itu, memasukkannya ke saku celananya, dan memutuskan bahwa cosplay mungkin bukan untuknya. Ia hanya ingin pulang, mengisi formulir pajaknya, dan mungkin mempertimbangkan karir di bidang yang lebih tidak terlalu rentan terhadap anomali cuaca yang dipicu oleh properti kostum.
+
+Konvensi dibatalkan, tentu saja. Tapi rumor tentang "Tornado Cosplay Karangpucung" menyebar cepat, dan rencana untuk "SurvivorCon K5" tahun depan sudah mulai dibicarakan, lengkap dengan zona aman tornado dan lokakarya "Cara Membuat Perisai Kardus Tahan Angin." Di fasilitas riset sebelah, seorang teknisi junior dengan gugup melaporkan kehilangan sampel paduan eksperimental XG-7, menyalahkan lonjakan listrik statis dan bersumpah tidak akan pernah lagi membuang sisa prototipe di tempat sampah dekat tempat parkir umum. Dan di sakunya, Barnaby Klump bisa merasakan dengungan samar dari potongan logam kecil itu, sebuah pengingat bahwa kadang-kadang, hal paling absurd di alam semesta bisa dimulai dari sebuah laci kardus.
+
+---
+**Illustration:** "A bewildered man dressed as a dented cardboard filing cabinet, missing one drawer, standing amidst the chaotic debris of a convention hall after a tornado. Around him, costumed figures in various states of disarray look confused, while a woman with bright purple hair proudly holds up a foam sword. In the background, a scientist excitedly scribbles notes, and a security guard adjusts his tie. The overall tone should be comical and absurdly messy."

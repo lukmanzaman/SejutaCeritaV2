@@ -1,0 +1,52 @@
+# Balada Bising Buah Beku
+
+## Prolog: Di Ambang Kewarasan yang Mengantuk
+
+Barnaby Buttercup adalah pria yang hidup di tepi jurang. Bukan jurang finansial, atau jurang romansa yang gagal, melainkan jurang yang jauh lebih mengerikan: jurang kekurangan tidur kronis. Selama lima belas tahun, delapan jam tidur tanpa gangguan baginya hanyalah mitos urban, setara dengan keberadaan unicorn yang bisa bermain saksofon atau politisi yang menepati janji kampanye. Matanya memiliki kantung yang lebih besar dari kantung kangguru yang sedang membawa belanjaan mingguan, dan otaknya terasa seperti spons bekas yang telah digunakan untuk membersihkan tumpahan saus kari misterius.
+
+Upayanya untuk merebut kembali hak tidurnya sudah legendaris, setidaknya di kalangan toko perabotan lokal dan forum online tentang insomnia. Dia telah berinvestasi pada kasur busa memori yang konon dibuat dari awan yang dipadatkan oleh malaikat yang menganggur, bantal berisi bulu angsa dari angsa yang secara pribadi bermeditasi, dan tirai kedap suara yang diiklankan mampu meredam suara ledakan supernova tetangga sebelah. Namun, setiap malam, Barnaby tetap terjaga, menatap langit-langit dengan intensitas seorang filsuf yang mencoba memecahkan teka-teki mengapa kaus kaki selalu hilang sebelah di mesin cuci.
+
+Masalahnya, Barnaby yakin, adalah ketiadaan lagu pengantar tidur yang sempurna. Sebuah melodi lembut yang bisa membujuk kesadarannya yang gelisah untuk akhirnya menyerah dan mengembara ke alam mimpi, bukannya terus-menerus memikirkan apakah dia sudah mematikan keran atau mengapa serial TV favoritnya dibatalkan begitu saja.
+
+## Babak I: Simfoni Kegagalan dan Saran Tetangga
+
+Pencarian Barnaby akan lagu pengantar tidur ilahi membawanya ke sudut-sudut tergelap internet dan rak-rak paling berdebu di toko musik bekas. Dia mencoba segalanya. Rekaman suara paus bungkuk yang sedang bersenandung lagu-lagu Barry Manilow? Terlalu melankolis. Suara hujan tropis di atap seng? Hanya membuatnya ingin ke toilet setiap lima menit. Kompilasi "Suara Paling Membosankan di Alam Semesta", yang menampilkan rekaman penuh rapat dewan kota tentang peraturan zonasi tempat sampah? Anehnya, itu hampir berhasil, tetapi suara ketua dewan yang batuk di menit ke-47 selalu membuatnya kaget terjaga.
+
+Di tengah keputusasaan inilah Agnes Periwinkle, tetangga sebelah Barnaby yang eksentrik, memutuskan untuk turun tangan. Agnes adalah tipe wanita yang kebunnya lebih mirip laboratorium alkemis daripada taman bunga, dan yang percaya bahwa semua penyakit dunia bisa disembuhkan dengan kombinasi teh jelatang dan berpikir positif (dengan dosis teh jelatang yang jauh lebih besar).
+
+"Barnaby, sayang," katanya suatu sore, muncul di ambang pintu Barnaby seperti jin dari botol teh herbal, "Saya dengar Anda kesulitan tidur. Saya punya solusinya!"
+
+Solusi pertama Agnes adalah rekaman yang dia buat sendiri: simfoni nokturnal yang menampilkan duet antara jangkrik yang sedang jatuh cinta dan kucing Persia kesayangannya, Sir Reginald Fluffernutter III, yang mendengkur dengan volume setara mesin pemotong rumput kecil. Hasilnya adalah suara gesekan kaki jangkrik yang panik diselingi dengkuran menggelegar yang membuat jendela Barnaby bergetar. Barnaby menghabiskan malam itu dengan lebih terjaga dari seekor burung hantu yang baru saja menenggak tiga cangkir espresso.
+
+Tak gentar, Agnes kembali keesokan harinya dengan ramuan berwarna hijau lumut yang berbau seperti kaus kaki basah dan harapan yang pupus. "Ini ramuan tidur kuno dari resep nenek buyut saya," bisiknya konspiratif. "Bahan utamanya lumut langka dari Islandia dan embun pagi yang dikumpulkan dari puncak Gunung Fuji saat bulan purnama." Barnaby, dalam kabut kelelahannya, menenggaknya tanpa bertanya bagaimana Agnes mendapatkan embun Gunung Fuji di kota pinggiran yang bahkan tidak memiliki bukit itu. Ramuan itu tidak membuatnya tidur, tetapi memberinya cegukan selama enam jam yang mengeluarkan gelembung berwarna ungu pucat.
+
+## Babak II: Blender di Latar Belakang dan Dengkungan Misterius
+
+Di sudut dapur Barnaby yang jarang digunakan, duduklah sebuah alat yang tampak futuristik: blender The Vortex 5000. Barnaby membelinya beberapa bulan lalu dalam gelombang optimisme kesehatan yang singkat, berencana membuat smoothie kale-spirulina setiap pagi. Rencana itu bertahan tepat satu hari sebelum kelelahannya mengambil alih dan blender itu menjadi pajangan mahal yang mengumpulkan debu. Dia samar-samar mengingat salah satu fitur andalannya: mode "Smoothie Senyap", yang brosurnya dengan bangga mengklaim menghasilkan suara "tidak lebih keras dari bisikan konspirasi politik". Barnaby mendengus. Blender, senyap atau tidak, jelas bukan alat bantu tidur. Pikiran itu dibuangnya semudah dia membuang gagasan tentang lari pagi.
+
+Upaya mencari tidur berlanjut. Barnaby mencoba menyewa seorang pemain harpa profesional, seorang wanita bernama Celeste, untuk memainkan melodi lembut di samping tempat tidurnya. Idenya brilian, sampai Celeste, yang jelas lebih terbiasa tampil di aula konser daripada kamar tidur yang remang-remang, tertidur di tengah-tengah lagu "Twinkle, Twinkle, Little Star", harpanya merosot dengan bunyi *twang* yang menyedihkan.
+
+Dan kemudian, mulailah dengungan itu. Suara rendah, monoton, hampir tak terdengar, yang muncul entah dari mana setiap kali malam mulai larut. Awalnya Barnaby mengira itu hanya imajinasinya, produk sampingan dari otaknya yang terlalu lelah. Tapi suara itu persisten, seperti nyamuk yang berdengung tepat di luar jangkauan tepukan. Dia menyalahkan pipa air tua di gedung apartemennya. Lalu dia curiga pada tikus mutan yang mungkin membangun sarang di dinding. Akhirnya, dia mulai mengembangkan teori konspirasi rumit yang melibatkan satelit pemerintah yang memancarkan frekuensi subsonik untuk menguji senjata pengendali pikiran baru pada populasi yang tidak menaruh curiga. Dengkungan itu menjadi fokus baru obsesi malamnya, musuh tak terlihat yang merampas sisa-sisa kewarasannya yang rapuh. Dia bahkan melaporkannya ke manajemen gedung, yang mengirim petugas pemeliharaan bernama Gary yang hanya mengangkat bahu dan berkata, "Kedengarannya seperti suara gedung tua biasa bagi saya," sebelum menagih Barnaby untuk biaya panggilan.
+
+## Babak III: Epifani Smoothie Tengah Malam
+
+Suatu malam, sekitar pukul 3 pagi, Barnaby mencapai titik terendahnya. Dia begitu lelah sehingga dia mulai berhalusinasi melihat domba-domba melompati pagar kamarnya, masing-masing memainkan ukulele mungil dan menyanyikan lagu tema serial detektif tahun 70-an. Dalam keputusasaan mencari dorongan energi instan, dia terhuyung-huyung ke dapur, berniat membuat minuman kopi super kuat yang mungkin bisa membuatnya tetap berfungsi sampai matahari terbit.
+
+Dengan tangan gemetar, dia meraih blender The Vortex 5000, berniat mencampur biji kopi, minuman energi, beberapa vitamin, dan mungkin sejumput keputusasaan murni. Dalam kebingungannya, alih-alih menekan tombol "Pulse" atau "Liquefy", jarinya secara tidak sengaja menekan tombol kecil bertuliskan "Silent Smoothie".
+
+Blender itu menyala, tetapi tidak dengan raungan perkasa yang diharapkan Barnaby. Sebaliknya, ia mengeluarkan suara dengungan rendah yang familier. Sangat, sangat familier. Itu adalah suara yang sama persis yang telah menyiksanya selama berminggu-minggu.
+
+Dan kemudian, keajaiban terjadi. Atau lebih tepatnya, ketiadaan keajaiban terjadi. Saat blender berdengung lembut di meja dapur, *dengkungan misterius yang menghantui tidurnya lenyap seketika*. Bukan karena blender menenggelamkannya, tetapi karena *blender itulah sumbernya*.
+
+Sebuah bola lampu imajiner meledak di atas kepala Barnaby dengan kecerahan supernova mini. Dia tiba-tiba teringat: ketika dia pertama kali memasang blender itu berbulan-bulan yang lalu, dia pasti secara tidak sengaja mengaktifkan semacam timer tersembunyi atau fitur demo untuk mode "Smoothie Senyap". Setiap malam, pada waktu yang hampir bersamaan, blender itu menyala sendiri dalam mode super-tenangnya, menghasilkan dengungan frekuensi rendah yang monoton. Karena dia tidak tahu sumbernya, otaknya yang sudah kelelahan dan paranoid menafsirkannya sebagai ancaman eksternal yang mengganggu. Dia begitu fokus mencari *lagu pengantar tidur* sehingga dia tidak pernah mempertimbangkan bahwa *kebisingan* yang tepat mungkin adalah jawabannya.
+
+## Epilog: Tidur Nyenyak Berkat Teknologi Dapur
+
+Malam itu, dan setiap malam sesudahnya, Barnaby Buttercup tidur seperti bayi. Bayi yang sangat bahagia dengan blender menyala di dapur. Dia menemukan bahwa dengungan monoton The Vortex 5000, begitu dia tahu apa itu dan berhenti menganggapnya sebagai serangan sonik misterius, ternyata merupakan *white noise* paling efektif yang pernah dia temukan. Suara itu menenangkannya, membungkusnya dalam kepompong sonik yang lembut, menghalau pikiran-pikiran gelisah dan halusinasi domba bermain ukulele.
+
+Agnes Periwinkle, tentu saja, mengklaim kemenangan. "Sudah kubilang, Barnaby," katanya dengan senyum penuh kemenangan, "Suara alami yang monoton adalah kuncinya! Seperti dengkuran Sir Reginald, hanya saja... lebih mekanis." Barnaby hanya tersenyum dan mengangguk, terlalu bahagia akhirnya bisa tidur untuk memperdebatkan logika absurd wanita itu.
+
+Keesokan paginya, untuk pertama kalinya dalam ingatan baru-baru ini, Barnaby bangun dengan perasaan segar dan berenergi. Dia berjalan ke dapur, menyapa The Vortex 5000-nya seperti teman lama, dan akhirnya membuat smoothie kale-spirulina pertamanya dalam berbulan-bulan. Rasanya, terus terang, mengerikan. Tapi saat dia meminum ramuan hijau itu, mendengarkan dengungan lembut blendernya yang kini menjadi penyelamat tidurnya, Barnaby tidak bisa menahan tawa melihat ironi kosmik dari semuanya. Siapa sangka kunci menuju alam mimpi yang damai bukanlah harpa malaikat atau suara paus, melainkan fitur yang hampir terlupakan pada alat dapur yang terlalu mahal?
+
+---
+**Illustration:** "A man sleeping blissfully in a luxurious bed under a duvet that looks like fluffy clouds. In the brightly lit, slightly retro kitchen visible through the bedroom door, a sleek, futuristic blender glows softly on the counter, surrounded by subtle, whimsical musical notes floating in the air. A single, confused-looking sheep wearing sunglasses peers in through the kitchen window."

@@ -1,0 +1,42 @@
+# Misteri Partikulat Lignoselulosa dan Seni Amplifikasi Estetika
+
+## Seorang Pria dan Debunya
+
+Barnabas Pringgodigdo adalah tipe pria yang namanya terdengar jauh lebih megah daripada kenyataan hidupnya. Sehari-hari, ia adalah seorang pegawai arsip junior di kantor kelurahan—pekerjaan yang tingkat kegembiraannya hanya sedikit di atas mengamati cat tembok mengering. Namun, di luar jam kerja, Barnabas memiliki gairah tersembunyi yang membuatnya merasa, yah, setidaknya *sedikit* lebih menarik daripada lemari arsip: ia adalah seorang kolektor debu. Bukan sembarang debu, tentu saja. Ia mengkhususkan diri pada "partikulat lignoselulosa pasca-pemotongan", atau yang oleh kaum awam disebut sebagai serbuk gergaji.
+
+Koleksi Barnabas cukup impresif, tersimpan rapi dalam stoples-stoples kaca berlabel di rak khusus di ruang tamunya. Ada serbuk dari kayu jati Jepara tahun 1978, serpihan halus dari pinus Siberia yang diselundupkan temannya dari perjalanan dinas (ceritanya panjang dan melibatkan seekor beruang yang kebingungan), dan yang paling berharga: segenggam kecil serbuk dari pohon *Sequoiadendron giganteum*. Pohon ini, anehnya, tumbuh subur—dalam bentuk bonsai raksasa setinggi dua meter—di halaman belakang rumah Bu Endang Widyastuti, tetangganya yang terkenal memiliki tatapan setajam silet dan kesabaran setipis kertas tisu basah. Barnabas mendapatkan serbuk berharga itu melalui operasi malam hari yang melibatkan galah panjang, selotip dua sisi, dan banyak doa agar anjing chihuahua Bu Endang yang hiperaktif sedang tidur pulas.
+
+## Kompetisi Pembungkus dan Bencana Perekat
+
+Selain debu, Barnabas juga memiliki ambisi lain: memenangkan Kompetisi Tahunan Seni Membungkus Kado tingkat Kecamatan Setiabudi Jaya. Ini adalah ajang prestisius di mana para peserta dinilai berdasarkan kerapian lipatan, pemilihan pola kertas, dan kemampuan membuat pita simpul yang secara matematis sempurna. Tahun ini, Barnabas bertekad untuk menang. Ia telah menghabiskan tabungannya untuk membeli rol kertas kado holografik impor dari Liechtenstein dan sebotol lem super rekat merek "AbadiBond" yang iklannya mengklaim bisa menyatukan kembali benua yang terpisah (klaim yang belum teruji secara ilmiah, sebagian besar karena kurangnya benua yang bersedia menjadi sukarelawan).
+
+Malam sebelum penilaian tahap pertama (tugas: membungkus sebuah batu bata dengan tema "Sukacita Urban"), Barnabas bekerja di meja kerjanya yang penuh sesak. Di satu sisi, tumpukan kertas kado berkilauan. Di sisi lain, stoples-stoples koleksi serbuk gergajinya. Dalam keadaan panik karena jarum jam terus bergerak mendekati tengah malam, sikunya tanpa sengaja menyenggol stoples keramat berisi serbuk *Sequoiadendron*. Isi stoples itu tumpah—tidak ke lantai, oh tidak, takdir punya selera humor yang lebih kejam—tetapi langsung ke dalam mangkuk berisi lem "AbadiBond" yang sedang ia aduk.
+
+Hasilnya adalah gumpalan berwarna cokelat kusam, berserat aneh, dengan aroma samar hutan pinus dan penyesalan. Gumpalan itu mengeras dalam hitungan detik menjadi sebongkah benda padat yang kerasnya menyaingi batu bata yang seharusnya ia bungkus. Upaya Barnabas untuk membuangnya sia-sia; benda itu menolak untuk dipisahkan dari mangkuknya, dan ketika ia mencoba memukulnya dengan palu, palunya yang justru memantul dan hampir mengenai koleksi porselen tetangganya (cerita lain untuk lain waktu).
+
+## Kecurigaan dan Serangga yang Tak Terduga
+
+Keesokan harinya, masalah Barnabas bertambah. Bu Endang, saat menyiram bonsai kesayangannya, menyadari ada beberapa ranting yang tampak gundul secara mencurigakan. Tatapannya yang tajam langsung tertuju ke jendela ruang tamu Barnabas. Hampir bersamaan, Tuan Hardjanto Purnomo, Ketua Panitia Kompetisi Membungkus Kado yang selalu berpenampilan necis dan berbicara dengan kalimat-kalimat penuh sub-klausa birokratis, menelepon Barnabas. "Saudara Pringgodigdo," katanya dengan nada datar, "kami menerima laporan anonim—yang tentu saja akan kami verifikasi sesuai prosedur operasional standar pasal 7 ayat 3b—mengenai kemungkinan penggunaan material non-standar dalam persiapan karya Anda. Kami harap ini hanya kesalahpahaman belaka demi menjaga integritas kompetisi."
+
+Barnabas mulai berkeringat dingin. Saat itulah bel pintunya berbunyi. Di depan pintu berdiri seorang pria kecil berkacamata tebal dengan pin aneh di kerahnya: siluet gergaji mini. "Selamat siang," kata pria itu dengan nada konspiratif. "Saya dari Serikat Pelestari Serbuk Gergaji Antik dan Langka (SPSGALS). Sensor kami mendeteksi adanya anomali partikulat *Sequoiadendron* tingkat tinggi di area ini. Apakah Anda bersedia bekerja sama?"
+
+Barnabas merasa dunianya runtuh. Di satu sisi ada Bu Endang yang siap menginterogasi, di sisi lain Tuan Hardjanto yang mengancam diskualifikasi, dan kini seorang agen rahasia serbuk gergaji. Dan di atas meja, gumpalan terkutuk itu mulai mengeluarkan dengungan rendah, hampir tak terdengar.
+
+## Klimaks Kertas dan Kepompong
+
+Saat Bu Endang akhirnya mengetuk pintu dengan keras, diikuti Tuan Hardjanto yang membawa formulir investigasi setebal buku telepon, pintu itu terbuka sendiri. Bukan karena angin, tapi karena didorong oleh sesuatu dari dalam. Ruang tamu Barnabas kini dipenuhi oleh… kepakan sayap. Ratusan, mungkin ribuan, ngengat berwarna krem pucat seukuran ibu jari beterbangan di udara, mengitari gumpalan lem-serbuk gergaji itu seperti jamaah haji mengitari Ka'bah.
+
+Pria dari SPSGALS menjatuhkan tasnya. "Tidak mungkin… *Papyrus Nocturna*! Spesies yang dianggap punah!"
+
+Bu Endang, bukannya marah, malah tampak terpesona. "Jadi… polimer rekayasa genetika pada lignin bonsai itu bereaksi dengan… lem murahanmu?" tanyanya pada Barnabas, matanya berbinar aneh. Ternyata, Bu Endang adalah pensiunan ahli bioteknologi tanaman yang bosan dan suka melakukan eksperimen ilegal pada koleksi tanamannya. Ia secara tak sengaja menciptakan struktur selulosa unik pada bonsainya.
+
+Ternyata lem "AbadiBond" juga bukan lem biasa. Formula eksperimentalnya, yang dirancang untuk merekatkan apa saja secara permanen (termasuk, tampaknya, harapan dan impian), bereaksi secara eksplosif (secara kimiawi, bukan harfiah) dengan selulosa unik dari serbuk gergaji hasil curian Barnabas. Gumpalan itu menjadi pemancar feromon sintetik super kuat yang memanggil kembali *Papyrus Nocturna*, ngengat pemakan kertas langka yang hanya tertarik pada jenis selulosa spesifik tersebut.
+
+## Resolusi yang Sedikit Lengket
+
+Kekacauan pun terjadi. Ngengat-ngengat itu, setelah puas mengitari gumpalan feromon, mulai berpesta pora melahap koleksi kertas kado holografik Barnabas. Tuan Hardjanto pingsan di tempat, mungkin karena pelanggaran estetika berat atau karena menghirup terlalu banyak feromon ngengat. Pria dari SPSGALS sibuk mencoba menangkap ngengat dengan jaring kupu-kupu darurat yang ia buat dari tirai jendela Barnabas, sambil mengomel bahwa serbuk gergajinya kini "terkontaminasi secara biologis". Bu Endang mencatat dengan antusias di buku kecilnya, sesekali bergumam tentang "potensi komersial feromon serangga".
+
+Dan Barnabas? Ia hanya bisa terduduk lemas di sofa, menyaksikan mimpinya memenangkan kompetisi membungkus kado dimakan hidup-hidup oleh serangga purba. Ia memang kemudian menjadi terkenal sesaat sebagai orang yang menemukan kembali *Papyrus Nocturna*, tetapi ketenaran itu terasa hampa. Yang lebih membekas adalah surat resmi dari panitia kompetisi yang mendiskualifikasinya karena "introduksi fauna eksotis non-regulasi ke dalam arena kompetisi dan penggunaan perekat yang berpotensi mengubah ekosistem lokal". Mungkin, pikir Barnabas getir, sudah saatnya ia beralih ke hobi yang lebih aman. Mengumpulkan perangko, misalnya. Atau mungkin karet gelang bekas.
+
+---
+**Illustration:** "A chaotic living room scene where a bewildered man in a cheap suit (Barnabas) sits amidst flying cream-colored moths devouring rolls of holographic wrapping paper. An elderly woman (Bu Endang) excitedly takes notes, a small man in thick glasses (SPSGALS agent) ineptly swings a makeshift net made of curtains, and another well-dressed man (Tuan Hardjanto) lies fainted on the floor near a strange, lumpy brown object on a table that seems to be the center of the moths' attention. The overall mood is absurdly frantic and comedic."

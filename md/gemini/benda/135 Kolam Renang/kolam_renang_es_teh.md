@@ -1,0 +1,84 @@
+# Aroma Melati di Tengah Riak Klorin
+
+Di Kolam Renang Kembang Tujuh Rupa, airnya memang terasa sedikit lebih… bertekstur. Bukan kotor, setidaknya tidak menurut standar kota Angin Berbisik. Hanya saja, ia memiliki kekentalan yang samar, seolah-olah seseorang secara tidak sengaja menumpahkan satu galon lem kertas ke dalamnya beberapa dekade lalu dan semua orang memutuskan untuk menganggapnya sebagai fitur unik. Budi Pekerti, seorang pria yang namanya ironisnya berkebalikan dengan kesabarannya terhadap hal-hal sepele, mengambang telentang, merasakan viskositas air yang aneh itu melapisi kulitnya seperti lapisan tipis puding transparan. Ia sedang merenungkan misteri ini, bukan dengan keingintahuan ilmiah, melainkan dengan kejengkelan samar seorang pelanggan yang merasa kualitas produk sedikit di bawah ekspektasi, meskipun ia datang ke sini tiga kali seminggu. Di kejauhan, suara peluit Pak Gluduk, sang penjaga kolam yang legendaris, melengking dengan pola ritmis kompleks yang hanya bisa diuraikan oleh perenang reguler sebagai "Tolong jangan mencoba gaya kupu-kupu terbalik di dekat area anak-anak, terutama Anda, Pak Wombat."
+
+## ## Legitimasi Haus di Tepi Perairan Sintetis
+
+Mengambang sudah cukup. Perut Budi mulai mengeluarkan suara-suara ganjil yang jika diterjemahkan dari bahasa perut ke bahasa manusia mungkin berarti "Es teh, sekarang." Misi utamanya hari ini, seperti hari-hari lainnya di kolam renang ini, bukanlah untuk melatih otot atau memperbaiki teknik renang gaya dada-nya yang lebih mirip gaya katak kejang, melainkan untuk mencapai nirwana sementara yang ditawarkan oleh segelas es teh buatan Ibu Seruni dari Warung Teh Es Sinar Gaib yang terletak persis di samping pintu masuk kolam.
+
+Dengan gerakan yang lebih mirip anjing laut yang mencoba naik ke daratan daripada manusia yang keluar dari kolam, Budi menyeret dirinya ke tepi. Air yang kental itu seolah enggan melepaskannya, meninggalkan lapisan berkilauan yang samar di kulitnya. Ia meraih handuknya yang bermotif batik mega mendung campur pola papan catur, lalu berjalan melintasi lantai keramik yang selalu basah dan licin, menuju sumber kebahagiaan cairnya.
+
+Warung Teh Es Sinar Gaib bukanlah warung biasa. Bangunannya kecil, dicat warna hijau limau yang sedikit terlalu cerah, dengan atap seng yang di beberapa bagian sudah mulai menunjukkan tanda-tanda ingin menyerah pada gravitasi. Di depannya, tergantung papan nama kayu lapuk bertuliskan "Warung Teh Es Sinar Gaib - Menyegarkan Dahaga Jasmani dan Sedikit Rohani (Efek Samping Ditanggung Penumpang)". Ibu Seruni, pemilik sekaligus satu-satunya karyawan, adalah seorang wanita paruh baya dengan senyum penuh teka-teki dan kacamata berbingkai tebal yang membuatnya tampak seperti sedang terus-menerus mengamati atom-atom di udara.
+
+"Mas Budi," sapa Ibu Seruni dengan nada datar yang entah bagaimana terdengar ramah. "Yang biasa?"
+
+Budi mengangguk, terlalu fokus pada antisipasi dinginnya gelas di tangannya. Menu di warung Ibu Seruni memang bervariasi dan sedikit membingungkan. Ada "Teh Es Pencerah Pikiran Sesaat", "Teh Es Pemancing Obrolan Filosofis Ringan", "Teh Es Penambah Keberanian Menyapa Gebetan (Garansi 5 Menit)", dan favorit pribadi Budi: "Teh Es Standar Tapi Tidak Sepenuhnya". Disebut standar karena bahan dasarnya teh melati biasa, gula batu, dan es. Bagian 'tidak sepenuhnya' adalah rahasia Ibu Seruni, sesuatu yang melibatkan gumaman pelan ke dalam teko, sejumput bubuk misterius berwarna perak, dan proses pengadukan yang selalu berlawanan arah jarum jam tepat tujuh setengah putaran.
+
+Ibu Seruni mulai meracik pesanan Budi. Ia mengambil teko keramik bermotif bunga sepatu yang tampak antik, menuangkan teh pekat berwarna coklat kemerahan ke dalam gelas tinggi. Lalu, dengan gerakan khusyuk, ia mengambil sebuah stoples kaca buram berisi bubuk perak tadi, mencoleknya sedikit dengan ujung sendok teh khusus yang gagangnya terbuat dari tulang (entah tulang apa, Budi tak pernah berani bertanya), dan menaburkannya ke dalam gelas. Bubuk itu mendesis pelan saat bertemu cairan teh. Kemudian datanglah gula batu cair dan terakhir, es batu dalam jumlah presisi yang sepertinya sudah dihitung Ibu Seruni berdasarkan kelembaban udara hari itu. Proses diakhiri dengan pengadukan tujuh setengah putaran berlawanan arah jarum jam.
+
+"Silakan, Mas Budi," kata Ibu Seruni sambil menyodorkan gelas yang kini berembun itu. "Semoga harimu… menarik."
+
+## ## Tegukan Pertama dan Distorsi Sensorik Ringan
+
+Budi membawa harta karunnya ke salah satu kursi plastik reyot di bawah pohon ketapang yang daunnya tampak sedikit terlalu ungu hari itu. Ia duduk, mengamati pusaran halus bubuk perak yang belum sepenuhnya larut di dalam tehnya. Tegukan pertama selalu menjadi momen magis. Rasa manis legit dari gula batu berpadu dengan aroma melati yang kuat, diikuti oleh *aftertaste* aneh yang sulit dijelaskan – sedikit seperti ozon setelah hujan badai, dicampur dengan sensasi samar logam dingin di ujung lidah.
+
+Beberapa saat setelah tegukan ketiga, efek 'tidak sepenuhnya' mulai bekerja. Kali ini, manifestasinya adalah sinestesia ringan. Suara peluit Pak Gluduk yang melengking tinggi tiba-tiba terlihat oleh Budi sebagai kilatan-kilatan cahaya kuning neon yang tajam. Gemericik air kolam menjadi semburat warna biru kehijauan lembut yang bergelombang. Bahkan suara dengungan samar dari mesin pompa kolam tampak seperti gumpalan awan ungu gelap yang berdenyut pelan di sudut pandangannya.
+
+Budi sudah terbiasa dengan ini. Efek samping dari Teh Es Standar Tapi Tidak Sepenuhnya selalu bervariasi. Kadang ia jadi bisa memahami percakapan semut di dekat kakinya (biasanya mereka mengeluhkan harga gula), kadang ia merasa semua benda mati di sekitarnya menatapnya dengan penuh penilaian, kadang ia hanya cegukan tak terkendali selama lima menit. Sinestesia ringan ini termasuk efek yang cukup menyenangkan dan tidak mengganggu. Perhatiannya justru lebih terfokus pada rasio es batu dan teh di gelasnya. "Hmm, sepertinya esnya agak terlalu banyak hari ini," gumamnya pada diri sendiri, mengabaikan fakta bahwa suara gemerisik daun ketapang di atasnya kini terlihat seperti confetti hijau zamrud yang berjatuhan.
+
+Di kursi sebelah, seorang bapak berkumis tebal yang dikenal sebagai Pak Jenggot (karena, yah, jenggotnya memang fenomenal) tampak sedang melayang sekitar dua sentimeter di atas permukaan kursinya, matanya terpejam dengan ekspresi damai. Rupanya ia memesan "Teh Es Pengikis Gravitasi Sementara". Budi hanya melirik sekilas. Pemandangan biasa di sekitar Kolam Renang Kembang Tujuh Rupa.
+
+## ## Panorama Absurditas Tepi Kolam
+
+Dari kursinya yang strategis, Budi memiliki pemandangan yang cukup bagus ke arah kolam. Pak Gluduk berdiri tegak di menara penjaganya yang terbuat dari bambu dan seng, meniupkan serangkaian peluit kompleks yang sepertinya sedang menegur seseorang karena menggunakan pelampung donat sebagai alat musik perkusi. Komunikasi Pak Gluduk adalah sebuah simfoni absurditas tersendiri; siulan pendek cepat berarti "awas", siulan panjang meliuk berarti "berenang lebih ke tengah", dan serangkaian nada staccato yang rumit bisa berarti apa saja mulai dari "ada ubur-ubur imajiner di jalur tiga" hingga "saya baru saja memikirkan solusi elegan untuk paradoks Fermi".
+
+Mata Budi kemudian tertumbuk pada sebuah objek yang mengapung tanpa pengawasan di dekat jalur empat: Pelampung Berbentuk Tapir Merana. Ini bukan pelampung biasa. Warnanya oranye pudar, bentuknya menyerupai tapir yang sedang duduk dengan ekspresi wajah yang menyiratkan kesedihan mendalam atas kondisi dunia. Pelampung ini adalah salah satu inventaris kolam yang paling ikonik sekaligus paling sering diabaikan. Entah mengapa, hari ini pelampung tapir itu tampak lebih merana dari biasanya, mengapung sendirian seolah sedang merenungi kesia-siaan eksistensi sebuah benda tiup. Budi, yang melihat tapir itu memancarkan aura kesedihan berwarna nila pekat (efek teh masih bekerja), merasa sedikit kasihan, tapi kemudian perhatiannya kembali teralih pada endapan bubuk perak di dasar gelasnya.
+
+Para perenang lain juga menyajikan tontonan tersendiri. Ada sekelompok ibu-ibu yang sedang melakukan senam aerobik air dengan gerakan yang lebih mirip ritual pengusiran roh jahat daripada olahraga. Ada seorang pemuda kurus yang dengan tekun mempraktikkan "Gaya Batu Tenggelam Artistik", di mana ia akan melompat ke kolam, tenggelam dengan gaya dramatis, dan bertahan di dasar selama mungkin sebelum muncul kembali dengan ekspresi puas. Ada pula Bu Laksmi, seorang wanita paruh baya eksentrik yang selalu membawa kucing anggoranya, Si Manis, ke kolam. Si Manis, lengkap dengan rompi pelampung mini berwarna merah muda, biasanya hanya duduk manis di tepi kolam mengamati ikan-ikan khayalan di dalam air.
+
+Salah satu papan peraturan kolam yang tergantung sedikit miring di dinding menarik perhatian Budi. Selain larangan standar seperti "Dilarang Lari di Tepi Kolam" dan "Dilarang Makan Mie Instan di Dalam Air", ada beberapa peraturan tambahan yang lebih spesifik: "Dilarang Berdiskusi Tentang Makna Mimpi Semalam di Area Kolam Anak", "Penggunaan Gaya Renang Lumba-Lumba Filosofis Hanya Diizinkan pada Hari Selasa Kliwon", dan yang paling baru, "Dilarang Membawa Masuk Alpukat yang Belum Matang Sempurna." Logika di balik peraturan terakhir ini masih menjadi misteri bagi Budi.
+
+## ## Insiden Tapir dan Kepulan Asap Ungu
+
+Sementara Budi sibuk merenungkan potensi bahaya alpukat mentah di lingkungan akuatik, Pelampung Tapir Merana mulai bergerak. Arus aneh yang tak terlihat, mungkin sisa-sisa efek samping dari Teh Es "Pencipta Arus Mikro Acak" yang populer minggu lalu, perlahan menyeretnya menuju sudut kolam yang paling dalam dan misterius: Pusaran Air Mini Abadi.
+
+Pusaran air ini adalah fitur geologis (atau mungkin hidrologis?) aneh lainnya dari Kolam Renang Kembang Tujuh Rupa. Diameter pusarannya hanya sekitar satu meter, berputar pelan dan konstan, tidak cukup kuat untuk membahayakan perenang, tapi cukup untuk menelan benda-benda kecil seperti kacamata renang, jepit rambut, atau harapan dan impian yang hilang. Legenda lokal mengatakan pusaran itu adalah portal ke dimensi lain di mana semua kaus kaki yang hilang dari mesin cuci berkumpul.
+
+Pak Gluduk menyadari bahaya itu. Peluitnya tiba-tiba mengeluarkan serangkaian nada panik yang sangat tinggi, terdengar seperti sekawanan burung kolibri yang terjebak dalam terompet. Bagi Budi, suara itu tampak sebagai ledakan kembang api berwarna jingga menyilaukan yang disertai asap ungu tipis. Pelampung tapir itu, dengan ekspresi wajahnya yang kini tampak pasrah, semakin mendekati pusaran.
+
+"Tapir malang," gumam Budi, melihat aura nila di sekeliling pelampung itu semakin pekat. Ia merasa dorongan samar untuk menyelamatkannya, tetapi sensasi dingin dari es teh di tangannya dan pertanyaan mendesak tentang apakah ia harus meminta tambahan perasan jeruk nipis mengalahkan naluri kepahlawanannya yang memang dasarnya tipis.
+
+Bu Laksmi, yang kebetulan berada di dekat situ sedang mengajari Si Manis cara mengapung yang benar (kucing itu tampak tidak tertarik), mencoba melakukan intervensi. Ia meraih jaring pembersih kolam bergagang panjang dan mencoba mengait pelampung tapir itu. Namun, usahanya kikuk dan hanya berhasil mendorong sang tapir lebih cepat menuju pusaran. Si Manis mengeong pelan, mungkin sebuah komentar sinis tentang ketidakbecusan manusia.
+
+## ## Klimaks Katak dan Komunikasi Berima
+
+Tepat pukul tiga sore, pengeras suara kolam yang suaranya serak berdehem, lalu mengumumkan dimulainya acara mingguan yang paling ditunggu-tunggu (oleh segelintir orang): "Kompetisi Sinkronisasi Gaya Katak Pukul Tiga Sore". Musik dangdut koplo dengan tempo cepat mulai menggelegar, menambah lapisan kekacauan sensorik bagi Budi yang masih dalam pengaruh sinestesia.
+
+Pada saat yang hampir bersamaan, efek penuh dari Teh Es Standar Tapi Tidak Sepenuhnya mencapai puncaknya. Kali ini, bukan lagi sinestesia visual. Budi tiba-tiba menyadari bahwa setiap kali ia mencoba berbicara, kata-kata yang keluar dari mulutnya tersusun rapi dalam bentuk pantun atau sajak berima.
+
+"Pak Gluduk, lihat tapir di sana!" seru Budi, mencoba memberi peringatan. Namun yang keluar adalah: "Wahai penjaga kolam nan perkasa / Itu si tapir masuk pusaran segera / Mungkin nasibnya akan binasa / Cepat selamatkan janganlah tunda!"
+
+Pak Gluduk menoleh ke arah Budi, peluitnya terdiam sejenak. Ekspresi wajahnya yang biasanya datar kini menunjukkan kebingungan. Ia meniupkan serangkaian siulan pendek bertanya, yang bagi Budi tampak seperti gelembung-gelembung sabun berwarna pelangi yang pecah di udara.
+
+Kompetisi gaya katak dimulai. Beberapa peserta melompat ke kolam, mencoba menyamakan gerakan katak mereka dengan irama musik koplo yang hingar bingar. Hasilnya adalah sebuah tontonan yang spektakuler dalam ketidaksinkronannya. Ada yang kakinya bergerak terlalu cepat, ada yang tangannya terlalu lambat, ada yang lebih mirip kepiting mabuk daripada katak.
+
+Sementara itu, Pelampung Tapir Merana akhirnya mencapai tepi pusaran air. Dengan putaran terakhir yang anggun namun menyedihkan, ia tersedot ke dalamnya dan lenyap dari pandangan. Para peserta gaya katak terlalu sibuk dengan kekacauan mereka sendiri untuk memperhatikan. Pak Gluduk meniupkan peluit panjang melengking yang terdengar seperti elegi singkat untuk sebuah pelampung oranye.
+
+Budi ingin berkomentar tentang tragedi kecil itu, tapi yang keluar hanyalah: "Tapir oranye kini telah hilang / Ditelan pusaran di sore nan terang / Mungkin ia pergi ke alam seberang / Semoga di sana ia lebih senang." Ia memutuskan lebih baik diam saja untuk sementara waktu.
+
+## ## Tapir Polkadot dan Teh Berikutnya
+
+Keheningan aneh menyelimuti area sekitar pusaran air selama beberapa saat setelah sang tapir menghilang. Musik koplo berhenti mendadak, digantikan suara gemericik air dan dengungan mesin pompa yang kini terdengar normal kembali bagi Budi, efek sinestesia visualnya memudar bersamaan dengan kemampuan berimanya. Para peserta gaya katak berhenti bergerak, mengambang canggung di tengah kolam. Pak Gluduk berdiri kaku di menaranya.
+
+Lalu, tanpa peringatan, pusaran air itu bergolak sedikit lebih kencang. Permukaan air di tengahnya membusa, dan perlahan, sebuah objek muncul kembali. Itu adalah Pelampung Tapir Merana. Tapi ia telah berubah. Warnanya kini bukan lagi oranye pudar, melainkan putih cerah dengan motif polkadot berwarna-warni: merah, biru, kuning, hijau. Dan yang lebih aneh lagi, dari dalam pelampung itu terdengar alunan musik akordeon yang samar namun ceria.
+
+Semua orang di kolam – perenang, penonton, Pak Gluduk, bahkan Si Manis si kucing anggora – menatap tapir polkadot itu dengan takjub selama sekitar sepuluh detik. Lalu, seolah ada kesepakatan tak terucap, semua orang mengangkat bahu secara kolektif (atau melakukan gerakan yang setara dengan mengangkat bahu). Musik koplo kembali diputar. Para peserta gaya katak melanjutkan gerakan mereka yang tidak sinkron. Bu Laksmi kembali mencoba mengajari Si Manis cara mengapung. Pak Gluduk meniupkan serangkaian siulan pendek yang kompleks, yang kali ini jelas terdengar seperti sebuah gestur mengangkat bahu versi sonik.
+
+Pelampung Tapir Merana Polkadot kini mengapung dengan gembira di tepi kolam, memancarkan aura ceria berwarna kuning kenari (menurut Budi, yang sisa-sisa efek tehnya masih sedikit aktif) dan memainkan melodi akordeonnya yang riang.
+
+Kemampuan berima Budi telah sepenuhnya hilang, meninggalkan sedikit rasa kecewa. Ia menghabiskan sisa es tehnya dalam satu tegukan panjang. Rasanya masih enak, meskipun misteri bubuk perak dan efek sampingnya tetap tak terpecahkan. Ia melirik ke arah Warung Teh Es Sinar Gaib. Ibu Seruni berdiri di depan pintu, tersenyum penuh arti sambil mengelap sebuah gelas dengan kain lap bermotif konstelasi bintang yang tidak dikenal.
+
+Budi bangkit dari kursinya, merenungkan pengalaman hari ini. Air kolam yang kental, peluit Pak Gluduk, sinestesia ringan, tapir yang hilang dan kembali dalam wujud baru yang lebih ceria. Semua terasa normal dalam ketidaknormalannya. Ia berjalan kembali ke arah warung Ibu Seruni. Mungkin ia akan mencoba "Teh Es Penambah Optimisme Irasional" hari ini. Atau mungkin "Teh Es Penggugah Kenangan Masa Kecil yang Terlupakan (Khusus Kenangan Tentang Mainan)". Pilihannya banyak, dan sore masih panjang di Kolam Renang Kembang Tujuh Rupa. Tapir polkadot itu masih memainkan musik akordeonnya, sebuah latar suara yang aneh namun entah mengapa terasa pas untuk tempat ini.
+
+---
+**Illustration:** "A slightly viscous, turquoise swimming pool under a hazy sky. In the foreground, a man (Budi) sips iced tea from a tall glass, looking mildly perplexed as faint, colorful light trails emanate from the whistling lifeguard (Pak Gluduk) perched on a rickety bamboo tower. In the pool, swimmers perform chaotic frog-style strokes, while a brightly colored polka-dot tapir-shaped pool float bobs cheerfully near the edge, emitting faint musical notes."

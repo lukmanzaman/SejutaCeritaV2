@@ -1,0 +1,44 @@
+# Pemanggang Roti Berpidato di Pagi Hari
+
+## Alarm Berbunyi dan Roti yang Beropini
+
+Bagi Budi Santoso, seorang pria yang hidupnya diatur oleh ketepatan jadwal kereta komuter dan urutan warna map arsip pajak penghasilan (biru untuk kuartal pertama, hijau untuk kedua, dan seterusnya – jangan sampai tertukar, kekacauan bisa terjadi), pagi hari adalah sebuah ritual sakral. Pukul 06:17, alarm berbunyi. Pukul 06:23, kaki menyentuh lantai (kiri dulu, selalu). Pukul 06:45, dua lembar roti tawar merek "Roti Jaya Abadi" dimasukkan ke dalam pemanggang roti kesayangannya, ToastyMaster 5000, sebuah perangkat berwarna krom mengkilap yang menjanjikan tingkat kecokelatan konsisten di skala 1 sampai 5. Budi selalu memilih 3.5.
+
+Namun, pagi ini, alam semesta tampaknya memutuskan untuk sedikit bermain-main dengan presisi Budi. Saat tuas ToastyMaster 5000 ditekan ke bawah, alih-alih bunyi *klik* memuaskan yang biasa diikuti dengungan lembut elemen pemanas, yang terdengar adalah serangkaian bunyi *whirr-kzzzt-bloop* yang anehnya berirama. Budi mengerutkan kening. Itu bukan suara kerusakan biasa. Suara kerusakan biasa cenderung lebih sporadis dan menyedihkan, seperti batuk kering mesin tua. Suara ini... terstruktur. Hampir seperti... pidato? Tidak, itu konyol. Pemanggang roti tidak berpidato. Mereka memanggang. Itulah inti keberadaan mereka.
+
+Ketika roti itu akhirnya terlontar keluar dengan bunyi *plonk!* yang agak terlalu antusias, Budi mendapati bukan hanya tingkat kecokelatannya yang tidak merata (ada bagian yang hampir gosong bersebelahan dengan bagian yang pucat pasi), tetapi juga ada pola aneh di permukaannya. Bukan sekadar bercak acak, tapi garis-garis dan titik-titik yang samar-samar membentuk sesuatu. Mungkin wajah politisi yang sedang populer? Atau peta rute evakuasi kebakaran? Budi mendekatkan wajahnya, mencoba menguraikan pesan tersembunyi di medium karbohidrat itu.
+
+Di sudut meja dapur, tergeletak remote control universal "OmniMote X Pro", pembelian impulsif Budi minggu lalu setelah melihat iklan yang menjanjikan kemampuan mengendalikan "semua perangkat elektronik Anda, bahkan yang belum Anda ketahui ada". Sejauh ini, OmniMote X Pro hanya berhasil mengganti saluran TV tetangga sebelah dan sesekali mematikan lampu kulkas secara acak. Budi belum sempat membaca manualnya yang setebal novel perang dan damai versi ringkas.
+
+## Investigasi Kriptografi Sarapan
+
+Budi, yang fobia terbesarnya setelah formulir pajak yang tidak lengkap adalah berbicara di depan umum (bahkan memesan kopi bisa memicu keringat dingin), merasa ada yang tidak beres. Ini bukan sekadar gangguan teknis. Ini adalah... komunikasi. Pemanggang rotinya mencoba memberitahunya sesuatu. Mungkin sebuah peringatan? Sebuah resep rahasia? Atau mungkin keluhan tentang kualitas remah roti yang dia tinggalkan kemarin?
+
+Dia memasukkan dua lembar roti lagi. Kali ini, bunyi *whirr-kzzzt-bloop* lebih terartikulasi, hampir seperti seseorang mencoba berpidato dengan mulut penuh kerikil diiringi suara modem dial-up era 90-an. Roti yang keluar memiliki pola yang berbeda, tapi tetap berpola. Budi mulai curiga. Jangan-jangan ini ada hubungannya dengan Pak Suryo di lantai atas yang baru saja memasang antena parabola ilegal sebesar kolam renang anak? Atau mungkin Meong, kucingnya yang berwarna oranye dan memiliki tatapan filosofis, diam-diam telah menguasai teknologi interferensi gelombang mikro? Meong memang sering menatap ToastyMaster 5000 dengan intensitas yang mencurigakan.
+
+Lupakan jadwal kereta. Lupakan map arsip. Budi kini memiliki misi: menerjemahkan pidato pemanggang rotinya. Dia mengeluarkan ponselnya dan mulai merekam suara aneh itu. Dia memotret pola-pola hangus di roti, menyimpannya dalam folder khusus bernama "Proyek Roti Berbicara". Dia mulai membandingkan pola-pola itu dengan berbagai sistem kode: Morse, Braille, bahkan hieroglif Mesir kuno (yang dia temukan di situs web konspirasi tentang alien membangun piramida menggunakan pemanggang roti).
+
+Pekerjaan mulai terabaikan. Tumpukan formulir pajak berwarna-warni di mejanya mulai menyerupai instalasi seni modern yang gagal. Rumahnya yang biasanya steril mulai dihiasi remah-remah roti di tempat-tempat tak terduga. Budi begadang, bukan lagi karena laporan kuartalan, tapi karena mencoba berbagai frekuensi dan tingkat kepanasan pada ToastyMaster 5000, berharap mendapatkan "siaran" yang lebih jelas. Dia bahkan mencoba berbicara balik pada pemanggang roti itu, "Apakah... apakah ini tentang kenaikan iuran RT? Atau kau ingin roti gandum utuh?" Pemanggang roti hanya menjawab dengan *bloop-kzzzt* yang ambigu.
+
+## Simposium Roti dan Remote Kontrol Pengacau
+
+Setelah tiga hari penuh dedikasi (dan konsumsi roti panggang yang mengkhawatirkan), Budi merasa hampir mencapai titik terang. Pola suara dan hangus itu, jika dianalisis menggunakan algoritma yang dia temukan di forum online penggemar pemanggang roti antik (sebuah komunitas yang ternyata benar-benar ada), tampaknya membentuk argumen yang koheren tentang... pentingnya pelaporan aset tidak bergerak secara akurat dan bahaya laten selai nanas kemasan ekonomis. Ini masuk akal! Pemanggang roti ini jelas memiliki kesadaran birokrasi yang tinggi!
+
+Merasa perlu memberikan tanggapan yang setara, Budi menyiapkan "presentasi balasan". Dia menggunakan remah-remah roti yang lebih gelap untuk membuat diagram lingkaran di atas piring, menunjukkan korelasi antara keterlambatan laporan pajak dan penurunan kualitas roti tawar di pasaran. Dia baru saja akan memulai argumen pembukanya ("Wahai ToastyMaster 5000 yang terhormat, izinkan saya menyanggah poin ketiga Anda mengenai amortisasi aset...") ketika dia memutuskan suasana butuh sedikit musik latar. Dia meraih OmniMote X Pro, berniat menyalakan radio streaming lagu-lagu nostalgia era 80-an.
+
+Alih-alih menyalakan radio, jarinya yang gemetar karena kafein dan kurang tidur secara tidak sengaja menekan tombol besar bertuliskan "SYNC ALL DEVICES - BETA FEATURE (USE WITH CAUTION)".
+
+Tiba-tiba, dari speaker ponselnya yang tergeletak di dekat pemanggang roti, terdengar suara. Suara yang sangat familiar. Suara Budi sendiri, lima tahun lalu, terdengar gugup dan pecah, berlatih pidato untuk acara perpisahan kepala bagian yang akhirnya tidak pernah dia berikan karena demam panggung akut. "...dan oleh karena itu, eh, saya ingin mengucapkan... terima kasih atas... atas bimbingannya... terutama dalam hal... efisiensi penggunaan staples..."
+
+Pada saat yang sama, ToastyMaster 5000 mulai mengeluarkan bunyi *whirr-kzzzt-bloop* persis seperti sebelumnya, namun kini terdengar jelas bahwa itu adalah gema terdistorsi dari suara Budi yang diputar ulang, dipaksa keluar melalui speaker internal pemanggang roti yang kualitasnya setara kaleng bekas yang diikat benang. Sinyal liar dari OmniMote X Pro tidak hanya memutar rekaman lama dari pemutar MP3 Budi yang terlupakan (yang entah bagaimana terkoneksi via frekuensi Bluetooth purba), tapi juga mengintervensi siklus pemanasan ToastyMaster 5000, menciptakan pola hangus acak yang Budi, dalam kepanikannya mencari makna, anggap sebagai pesan kosmik.
+
+## Epilog Renyah yang Sedikit Mengecewakan
+
+Hening. Budi terdiam, menatap pemanggang roti, lalu ke remote control, lalu ke diagram remah rotinya yang kini tampak sangat, sangat konyol. Tidak ada konspirasi. Tidak ada kecerdasan artifisial dalam alat dapurnya. Hanya sebuah remote control yang terlalu canggih dan ketakutannya sendiri yang berlebihan terhadap pidato.
+
+Dia mencabut colokan ToastyMaster 5000 dan OmniMote X Pro. Dengan helaan napas panjang, dia menyapu remah-remah presentasinya ke tempat sampah. Meong melompat ke meja, mengendus-endus tempat pemanggang roti tadi berdiri, lalu menatap Budi dengan pandangan "Sudah kubilang?" (atau mungkin hanya "Makanannya mana?").
+
+Pagi itu, Budi Santoso sarapan telur orak-arik. Rasanya biasa saja, tapi setidaknya tidak mencoba memberinya nasihat tentang perpajakan. Mungkin besok dia akan mencoba memberikan pidato sungguhan di kantor. Tentang bahaya teknologi yang tidak terkendali. Atau mungkin hanya tentang pentingnya sarapan yang tenang. Atau, lebih mungkin lagi, dia akan kembali ke rutinitas pukul 06:17, 06:23, dan 06:45, dengan pemanggang roti baru yang bodoh dan bahagia.
+
+---
+**Illustration:** "A slightly frazzled man in pajamas nervously presenting a pie chart made of toast crumbs on a plate to a shiny chrome toaster that is emitting strange buzzing soundwaves and has a piece of toast popping out with a ridiculously complex burnt pattern resembling ancient hieroglyphs. A smug-looking orange cat watches from the kitchen counter next to an overly complicated universal remote control."

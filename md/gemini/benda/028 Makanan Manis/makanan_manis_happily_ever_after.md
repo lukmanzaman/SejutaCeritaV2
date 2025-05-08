@@ -1,0 +1,56 @@
+# Kebahagiaan Wajib Lapor Sebelum Tenggat
+
+## Peraturan Daerah Nomor Tujuh Belas Koma Lima
+
+Di kota Puding Manis Lestari, kebahagiaan bukanlah pilihan gaya hidup yang santai atau tujuan filosofis yang samar-samar. Oh, tidak. Kebahagiaan di sini adalah kewajiban hukum, diatur dengan ketat oleh Peraturan Daerah Nomor Tujuh Belas Koma Lima (Sub-seksi C, Paragraf 4b: Amendemen Mengenai Tingkat Kesenangan Minimum Warga). Perda ini, yang dirancang oleh komite yang tampaknya lebih banyak mengonsumsi gula daripada oksigen, menetapkan bahwa setiap warga negara wajib mencapai dan mendaftarkan status "Happily Ever After" (HEA) sebelum ulang tahun mereka yang ke-30. Kegagalan untuk melakukannya akan mengakibatkan denda yang cukup besar, keharusan mengikuti seminar motivasi selama enam minggu yang dipimpin oleh badut pensiunan, dan potensi penurunan peringkat kredit sosial Anda di mata kucing-kucing tetangga.
+
+Barnaby Buttercup mendapati dirinya dalam posisi yang sangat tidak menyenangkan. Ulang tahunnya yang ke-30 hanya tinggal tiga minggu lagi, dan indikator kebahagiaannya, menurut Aplikasi Pelacak Emosi™ resmi pemerintah kota, saat ini berada di level "Agak Muram dengan Kemungkinan Gerimis Sore Hari". Ini jauh dari status HEA yang diidam-idamkan (dan diwajibkan).
+
+Masalahnya diperparah oleh fakta bahwa satu-satunya cara yang diakui secara resmi untuk mencapai status HEA—selain, tentu saja, memenangkan lotre tahunan "Senyum Semringah Seumur Hidup" yang tiketnya hanya dijual selama gerhana bulan total—adalah dengan mengonsumsi Gula-gula Girang Abadi. Ini bukan permen biasa yang bisa Anda temukan di toko kelontong sudut jalan. Gula-gula Girang Abadi adalah artefak kuliner yang diselimuti mitos, legenda, dan lapisan birokrasi yang lebih tebal dari lapisan gula pada kue pernikahan tujuh tingkat. Konon, resepnya dijaga oleh serikat rahasia para pembuat manisan yang berkomunikasi hanya melalui sandi Morse yang diketuk pada mangkuk pengaduk tembaga.
+
+"Tiga minggu, Tuan Buttercup," kata Ibu Ratna Kerutdahi, petugas Departemen Validasi Emosi, suaranya sekering biskuit gandum yang sudah kedaluwarsa. Kantornya, yang terletak di gedung beton brutalist yang ironisnya bernama "Paviliun Pelangi Ceria", dipenuhi dengan grafik-grafik yang menunjukkan tren kebahagiaan warga (sebagian besar menurun). "Jika Anda tidak menyerahkan Sertifikat Konsumsi Gula-gula Girang Abadi yang telah disahkan dan formulir HEA-3B rangkap tujuh pada tenggat waktu, yah... mari kita katakan saja Anda akan sangat akrab dengan repertoar lagu Profesor Pipo si Badut Motivator." Kerutan di dahi Ibu Ratna tampak semakin dalam, seolah-olah sedang mempertimbangkan kemungkinan logistik mengirim Barnaby ke seminar tersebut.
+
+Barnaby menelan ludah. Bayangan menghabiskan enam minggu belajar cara membuat balon berbentuk hewan sambil merenungkan kegagalan eksis… maaf, kegagalan *pribadi*-nya dalam mencapai kebahagiaan yang dimandatkan negara sudah cukup untuk membuat tingkat kemuramannya turun ke "Badai Tropis Lokal".
+
+## Perburuan Permen Pelipur Lara
+
+Maka dimulailah perburuan Barnaby yang putus asa akan Gula-gula Girang Abadi. Pencariannya membawanya ke lorong-lorong belakang kota yang paling meragukan, tempat informasi diperdagangkan dengan bisikan dan transaksi sering kali melibatkan pertukaran resep kue kering ilegal.
+
+Pertama, ia bertemu dengan seorang informan bernama "Gigi Manis" Guntur, seorang pria bertubuh besar dengan kecenderungan memakai topi fedora miring dan berbicara dalam teka-teki yang membingungkan. "Permen yang kau cari," Guntur berbisik, matanya melirik ke kiri dan ke kanan seolah-olah dinding punya telinga (yang, di Puding Manis Lestari, tidak sepenuhnya mustahil), "tidak ditemukan, melainkan *diungkap*. Seperti rahasia di dalam kue keberuntungan, atau pajak tersembunyi dalam tagihan listrik." Dia kemudian meminta bayaran berupa tiga lusin donat glasir madu langka yang hanya dibuat saat bulan purnama biru. Barnaby pergi dengan tangan hampa dan sedikit bingung tentang metafora kue keberuntungan.
+
+Selanjutnya, ia melacak seorang pensiunan pembuat manisan legendaris, Nyonya Laras Pahitlidah, yang tinggal di sebuah rumah kecil yang berbau samar kapulaga dan kekecewaan. "Gula-gula Girang Abadi?" Nyonya Laras mencibir, mengaduk secangkir teh herbal yang tampak mencurigakan. "Itu hanya omong kosong yang diciptakan oleh Dewan Kota untuk menjual lebih banyak formulir! Kebahagiaan sejati tidak datang dari permen, Nak. Itu datang dari kepuasan melihat musuhmu gagal dalam kompetisi membuat selai tahunan." Nasihat ini, meskipun menarik, tidak terlalu membantu Barnaby dalam menghindari Profesor Pipo.
+
+Di tengah keputusasaannya, Barnaby bertemu dengan Profesor Pemanis Budi, seorang akademisi eksentrik dari Universitas Lokal Puding Manis (Fakultas Studi Gula dan Konsekuensinya). Profesor Budi, dengan kacamata setebal dasar botol soda dan janggut yang tampaknya memiliki ekosistemnya sendiri, menawarkan secercah harapan. "Ah, Gula-gula Girang Abadi!" serunya, matanya berbinar di balik lensanya. "Substansi yang menarik! Legenda mengatakan kekuatannya bukan pada komposisi kimianya, Tuan Buttercup, tetapi pada *konteks* konsumsinya! Pikirkan tentang ritualnya! Antisipasinya! Mungkin... mungkin permen itu hanyalah katalisator?" Sang profesor memberinya peta samar yang digambar di serbet kertas, yang tampaknya menunjukkan lokasi "Sumber Manis Utama", tetapi juga bisa jadi merupakan denah sistem pipa ledeng di apartemen sang profesor. Ini adalah umpan merah klasik, dirancang untuk membuat pencari kebahagiaan berlari dalam lingkaran seperti hamster yang terlalu banyak minum espresso.
+
+Sementara itu, Barnaby menemukan pelipur lara yang aneh dalam kebiasaan kecilnya sendiri. Di tengah stres mencari permen ajaib, ia sering kali mengunyah kerupuk keju kesukaannya. Kerupuk asin yang renyah itu, entah bagaimana, memberikan momen ketenangan singkat di tengah kekacauan manis yang melandanya. Detail kecil ini tampak tidak signifikan, seperti catatan kaki dalam manual perakitan furnitur Swedia, namun tersembunyi di baliknya kunci menuju pemahaman yang berbeda.
+
+## Kebenaran di Balik Lapisan Karamel
+
+Mengikuti peta Profesor Budi yang ambigu (setelah salah jalan beberapa kali dan secara tidak sengaja menemukan rapat rahasia klub penggemar rajut kota), Barnaby akhirnya tiba di sebuah gedung arsip yang tampak membosankan. Di ruang bawah tanah yang remang-remang, di belakang lemari arsip berlabel "Keluhan tentang Kebisingan Merpati, 1978-1982", ia menemukan sebuah mesin penjual otomatis tua yang berkarat. Di dalamnya, hanya ada satu slot yang berfungsi, menawarkan sebuah bungkusan kecil berwarna emas dengan tulisan pudar: "Gula-gula Girang Abadi - Konsumsi dengan Risiko Sendiri". Harganya? Jumlah yang menggelikan dan tiga formulir identifikasi yang berbeda.
+
+Dengan tangan gemetar, Barnaby memasukkan koin terakhirnya dan beberapa dokumen pribadi yang mungkin penting, dan mesin itu mengeluarkan bungkusan emas dengan bunyi *gedebuk* yang tidak meyakinkan. Dia membukanya. Di dalamnya ada sebongkah permen keras berwarna kuning pucat yang tampak biasa saja, seperti yang mungkin Anda temukan terlupakan di dasar tas nenek Anda.
+
+Dengan sisa waktu kurang dari dua puluh empat jam, Barnaby tidak punya pilihan. Dia memasukkan permen itu ke mulutnya. Rasanya… manis. Sangat manis. Mungkin sedikit rasa jeruk artifisial. Tidak ada ledakan kebahagiaan surgawi. Tidak ada paduan suara malaikat. Tidak ada keinginan mendadak untuk menari polka. Dia hanya merasa… sedikit mual dan giginya terasa lengket.
+
+Saat itulah Ibu Ratna Kerutdahi muncul dari balik lemari arsip lain, memegang papan klip dengan ekspresi yang sama datarnya seperti biasa. "Selamat, Tuan Buttercup," katanya tanpa antusiasme. "Anda telah menyelesaikan tahap akhir."
+
+Barnaby mengerjap. "Ta-tapi... permennya? Saya tidak merasa... 'Happily Ever After'?"
+
+Ibu Ratna menghela napas, suara yang sepertinya sudah ia latih selama bertahun-tahun berurusan dengan warga yang bingung. "Tuan Buttercup, apakah Anda benar-benar berpikir kebahagiaan bisa dimasukkan ke dalam sebongkah gula? Peraturan Daerah Nomor Tujuh Belas Koma Lima dirancang puluhan tahun yang lalu oleh pendiri kota kita, Dr. Gigi Berlubang—seorang dokter gigi yang sangat sinis—sebagai eksperimen sosial yang aneh untuk menguji ketahanan warga terhadap birokrasi absurd. Dan, mungkin, untuk sedikit meningkatkan bisnis kliniknya."
+
+Dia menunjuk ke mesin penjual otomatis. "Gula-gula itu? Itu hanya permen batu biasa yang harganya dinaikkan seribu persen. Ujian sebenarnya bukanlah memakan permen itu. Ujiannya adalah *proses* mencarinya. Menavigasi omong kosong ini, mengisi formulir yang tak ada habisnya, berurusan dengan orang-orang seperti Guntur dan Profesor Budi, dan tidak menyerah sepenuhnya."
+
+Ini adalah momen kaleidoskop. Seluruh perburuan, keputusasaan, petunjuk samar—semuanya tiba-tiba terlihat dalam cahaya yang sama sekali baru. Itu bukan tentang menemukan permen ajaib; itu tentang bertahan dari sistem yang dirancang untuk membuat orang gila.
+
+## Definisi Ulang Gula Darah dan Kebahagiaan
+
+Ibu Ratna mengambil formulir HEA-3B dari Barnaby, memeriksanya sekilas, lalu membubuhkan stempel dengan bunyi *klak* yang tegas. "Status HEA Disetujui," gumamnya. "Kategori: Cukup Lumayan Mengingat Situasi. Berlaku sampai pemberitahuan lebih lanjut atau amendemen perda berikutnya, mana saja yang lebih dulu membuat frustrasi."
+
+Barnaby berdiri di sana, di ruang bawah tanah berdebu, dengan rasa manis artifisial yang masih tersisa di mulutnya. Dia tidak merasa gembira meluap-luap. Dia tidak merasa hidupnya tiba-tiba sempurna. Tapi dia juga tidak merasa muram. Dia merasa... lega. Dan mungkin sedikit bangga karena telah melewati labirin birokrasi Puding Manis Lestari tanpa benar-benar kehilangan akal sehatnya (meskipun itu masih bisa diperdebatkan).
+
+Malam itu, untuk merayakan ulang tahunnya yang ke-30 dan status HEA-nya yang baru diperoleh (kategori "Cukup Lumayan"), Barnaby tidak mencari makanan penutup mewah. Sebaliknya, dia duduk di apartemennya yang sederhana, membuka sebungkus besar kerupuk keju favoritnya, dan menikmatinya dengan secangkir teh hangat. Rasanya tidak spektakuler, tidak ajaib, tapi rasanya *nyata*.
+
+Mungkin "Happily Ever After" bukanlah tujuan akhir yang gemerlap, pikirnya sambil mengunyah kerupuk dengan puas. Mungkin itu hanyalah kemampuan untuk menemukan momen-momen kecil yang "Cukup Lumayan" di tengah absurditas kehidupan sehari-hari. Dan untuk saat ini, itu sudah lebih dari cukup. Terutama jika itu berarti dia tidak perlu mendengarkan Profesor Pipo menyanyikan lagu tentang kekuatan berpikir positif.
+
+---
+**Illustration:** "A slightly frazzled man, Barnaby Buttercup, standing bewildered in a dusty basement archive room, holding a ridiculously ordinary-looking yellow hard candy, while a stern-looking female bureaucrat in a drab suit, Ibu Ratna, nonchalantly stamps a complex form labeled 'HEA-3B' amidst towering filing cabinets with labels like 'Pigeon Noise Complaints'. A rusty, absurdly priced vending machine labeled 'Eternal Joy Candy' stands nearby."

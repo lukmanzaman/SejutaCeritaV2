@@ -1,0 +1,108 @@
+# Gerakan Alis Penentu Takdir
+
+Di Kepulauan Senyap Berkabut, kata-kata adalah komoditas langka, sering kali dianggap terlalu berisik dan kurang efisien dibandingkan kedutan alis yang tepat waktu atau anggukan kepala penuh makna. Di sinilah Prodo Kantung, seorang Hobbiton—makhluk mungil yang cenderung mengoleksi remah roti di saku rompinya—mendapati dirinya memegang Gelang Kekuatan, sebuah perhiasan yang entah bagaimana bertanggung jawab atas cuaca buruk dan rasa gatal misterius di seluruh negeri. Bersama rombongan yang berkomunikasi dengan cara yang sama anehnya, Prodo harus melakukan perjalanan berbahaya ke Gunung Kembang Api untuk menghancurkan gelang tersebut, sebuah tugas yang lebih sering melibatkan perdebatan sengit melalui bahasa isyarat tentang giliran siapa yang mencuci piring daripada pertarungan heroik.
+
+## ## Pertemuan Mendesak di Bawah Pohon Beringin Berbisik
+
+Semua bermula di bawah Pohon Beringin Berbisik, yang sebenarnya tidak berbisik sama sekali, tetapi daun-daunnya bergetar dengan cara yang menurut penduduk setempat sangat sugestif. Gundalf Kelabu, seorang penyihir yang janggutnya lebih sering tersangkut di ranting pohon daripada memberikan nasihat bijak, berdiri di depan Prodo Kantung. Alih-alih mengucapkan mantra atau nubuat, Gundalf hanya batuk tiga kali—batuk pendek, batuk panjang berdahak, lalu batuk kecil seperti tikus tersedak—sebelum menunjuk secara dramatis ke arah Gelang Kekuatan yang tergantung di leher Prodo, yang saat itu lebih sibuk mencoba mengartikan pola awan yang tampak seperti kelinci naik sepeda roda satu.
+
+Prodo, memahami urgensi situasi (atau setidaknya, memahami bahwa batuk Gundalf kali ini terdengar lebih serius daripada biasanya), membalas dengan serangkaian kedutan hidung yang rumit. Kedutan ke kiri atas berarti "Apakah ini berbahaya?", diikuti dengan pelebaran lubang hidung sesaat yang menyiratkan "Dan apakah ini akan mengganggu jadwal minum teh sore saya?".
+
+Gundalf merespons dengan mengangkat satu alisnya sangat tinggi, hampir menghilang ke dalam lipatan topinya yang kerucut, sebuah isyarat universal di Kepulauan Senyap yang berarti "Lebih berbahaya dari roti basi berjamur dan ya, jadwal teh soremu dalam bahaya besar." Sebagai penutup, dia mengeluarkan serangkaian suara bersin yang aneh, menyerupai kembang api kecil yang gagal meledak. Prodo mencatatnya dalam hati; bersin Gundalf selalu terasa seperti petunjuk samar yang mungkin penting nanti, atau mungkin dia hanya alergi terhadap serbuk sari pohon beringin.
+
+Tak lama kemudian, Samwiis Gemji, teman setia Prodo yang keahlian utamanya adalah mendesah dengan berbagai tingkat keputusasaan dan membawa perbekalan berlebih, tiba. Dia melihat Gelang itu, lalu ke Prodo, lalu ke Gundalf, dan mengeluarkan desahan panjang nan melankolis yang secara kasar bisa diterjemahkan menjadi, "Oh tidak, petualangan lagi? Padahal aku baru saja memoles sekop kesayanganku."
+
+Gundalf mengangguk sekali, dengan tegas, seolah berkata, "Sekopmu harus menunggu, Samwiis. Ada gelang yang perlu dibuang." Maka, tanpa sepatah kata pun terucap, misi paling sunyi dalam sejarah Kepulauan Senyap Berkabut pun dimulai.
+
+## ## Sidang Saling Pandang di Rivendelay
+
+Perjalanan membawa mereka ke Rivendelay, sebuah lembah tersembunyi yang dihuni oleh Elvan, makhluk anggun yang telah menyempurnakan seni komunikasi melalui tatapan penuh makna dan gerakan tangan yang halus. Sidang besar diadakan, dipimpin oleh Elrondar, seorang Elvan dengan alis yang begitu ekspresif hingga bisa menulis puisi epik hanya dengan kedutan. Perwakilan dari berbagai ras Kepulauan hadir: Manusia Sungai dengan bahasa isyarat benderanya, Kurcaci Gunung Batu yang berkomunikasi lewat pola kepangan janggut, dan tentu saja, Hobbiton dengan bahasa kedutan hidungnya.
+
+Sidang dimulai dengan Elrondar menatap tajam ke Gelang Kekuatan yang diletakkan di atas tumpuan batu di tengah ruangan. Tatapannya berlangsung selama sepuluh menit penuh, sebuah monolog sunyi yang, bagi yang terlatih, menceritakan sejarah Gelang itu, bahayanya, dan kebutuhan mendesak untuk menghancurkannya. Beberapa hadirin mengangguk perlahan, sementara yang lain mengerutkan dahi, mungkin tidak setuju dengan interpretasi Elrondar tentang paragraf ketiga tatapannya.
+
+Kemudian, Boromirr, seorang Manusia gagah dari Gondoru, maju. Dia tidak berbicara, melainkan mengangkat bahu dengan gaya yang menyiratkan beban berat dunia di pundaknya, diikuti serangkaian gerakan tangan yang menunjukkan kekuatan, godaan, dan mungkin sedikit keluhan tentang betapa tidak praktisnya jubah perjalanannya. Intinya: "Gelang ini bisa digunakan untuk kebaikan! Berikan padaku, dan aku akan... yah, mungkin menggunakannya untuk memoles pedangku?"
+
+Argumen ini dibantah oleh Legolaz, seorang Elvan pemanah yang komunikasinya terbatas pada menunjuk secara dramatis ke berbagai arah. Dia menunjuk ke Gelang, lalu ke arah Gunung Kembang Api di kejauhan (yang secara kebetulan searah dengan toilet umum terdekat, menyebabkan sedikit kebingungan), lalu menepuk dadanya sendiri dengan ekspresi "Aku ikut!". Keanggunan Elvan memang tak tertandingi, bahkan saat hanya menunjuk-nunjuk.
+
+Gimli, perwakilan Kurcaci, mendengus keras—sebuah bentuk sapaan standar Kurcaci—lalu mulai mengurai dan mengepang ulang sebagian kecil janggutnya dengan kecepatan kilat. Pola kepangan baru itu, jika dibaca dengan benar menurut *Kamus Kepangan Kurcaci Edisi Ke-7*, berarti: "Omong kosong! Benda itu harus dihancurkan! Dan aku ikut, selama ada cukup bir di perjalanan!"
+
+Setelah beberapa jam saling menatap, mengangguk, menggeleng, mengangkat bahu, mengepang janggut, dan menunjuk-nunjuk, sebuah keputusan akhirnya tercapai melalui serangkaian kedipan mata tersinkronisasi yang dipimpin oleh Elrondar. Sebuah kelompok akan dibentuk untuk mengawal Prodo, Sang Pembawa Gelang (atau lebih tepatnya, Sang Penggantung Gelang di Leher), ke Gunung Kembang Api. Kelompok ini terdiri dari Prodo, Samwiis, Gundalf (yang menyetujui dengan batuk konfirmasi), Legolaz (menunjuk dirinya sendiri lagi, untuk memastikan), Gimli (menggeram setuju sambil menepuk perutnya), Boromirr (mengangkat bahu pasrah), dan Arragorn, seorang Manusia misterius yang komunikasinya sebagian besar terdiri dari anggukan penuh arti dan sesekali geraman rendah yang bisa berarti apa saja dari "Setuju" hingga "Aku perlu ke kamar kecil".
+
+Kelompok itu kemudian dinamai, melalui serangkaian isyarat kolektif yang rumit melibatkan tepuk tangan senyap dan anggukan serempak, "Persekutuan Kedipan Mata".
+
+## ## Gema dan Gerakan di Tambang Moriawesome
+
+Perjalanan Persekutuan Kedipan Mata membawa mereka ke pintu masuk Tambang Moriawesome, sebuah jaringan gua kuno yang terkenal gelap, berbahaya, dan memiliki akustik yang sangat bagus untuk pertunjukan perkusi dadakan. Pintu masuknya terkunci oleh teka-teki non-verbal: serangkaian pola ketukan yang harus dijawab dengan urutan tepukan tangan yang benar. Gundalf, setelah beberapa kali percobaan gagal yang hanya menghasilkan gema memalukan, akhirnya berhasil membukanya dengan serangkaian tepukan ritmis yang rumit, diakhiri dengan satu tepukan keras menggunakan dahinya ke batu—sebuah teknik kuno yang dia pelajari dari buku panduan "Membuka Pintu Batu Keras Kepala untuk Pemula".
+
+Di dalam kegelapan Moriawesome, komunikasi menjadi lebih menantang. Obor hanya menerangi sebagian kecil gua, membuat bahasa isyarat visual sulit dilakukan. Mereka terpaksa mengandalkan gema dan suara-suara kecil. Gimli memimpin jalan, mengetuk dinding dengan kapaknya dalam pola irama Kurcaci yang rumit, menandakan jalan aman atau bahaya tersembunyi (satu ketukan panjang: aman, dua ketukan pendek cepat: ada genangan air, serangkaian ketukan panik: mungkin ada sesuatu yang besar dan marah di depan).
+
+Legolaz, dengan penglihatan Elvan-nya yang tajam bahkan dalam gelap, berkomunikasi melalui siulan burung hantu yang sangat realistis, nadanya berubah untuk menunjukkan arah atau keberadaan musuh. Arragorn tetap setia pada anggukan dan geramannya, yang entah bagaimana terdengar lebih bermakna dalam kegelapan bergema. Prodo dan Samwiis berkomunikasi melalui saling senggol siku dan sesekali berbagi biskuit dalam keheningan total, sebuah ritual yang memperkuat ikatan mereka.
+
+Di tengah perjalanan, mereka dihadang oleh segerombolan Orki—makhluk hijau pemarah yang berkomunikasi melalui gerutuan dan saling pukul. Pertempuran pun terjadi, bukan dengan bentrokan pedang yang berisik, tetapi dengan tarian pertarungan yang sunyi dan mematikan. Legolaz menembakkan panah tanpa suara, Gimli mengayunkan kapaknya dalam lengkungan senyap, Arragorn menangkis serangan dengan anggukan mengancam, dan Boromirr menggunakan teknik mengangkat bahu defensif yang mengejutkan efektifnya. Gundalf? Dia berdiri di samping, sesekali batuk keras untuk memecah konsentrasi musuh atau bersin tiba-tiba untuk membutakan mereka sesaat dengan semburan debu.
+
+Bahaya terbesar muncul di jembatan sempit Khazad-Dumpling. Sesosok makhluk bayangan dan api, yang hanya bisa digambarkan sebagai Balrogparodi (karena kemiripannya yang mencurigakan dengan deskripsi dalam legenda kuno yang dilarang hak ciptanya), muncul. Makhluk itu tidak mengaum, tetapi mengeluarkan suara dengungan rendah yang membuat gigi bergemeletuk dan berkomunikasi niat jahatnya melalui tarian api yang mengancam.
+
+Gundalf maju menghadapinya. Alih-alih meneriakkan "Kau tidak boleh lewat!", dia berdiri tegak, mengangkat tongkatnya, dan melakukan serangkaian gerakan Tai Chi yang sangat lambat dan disengaja, diakhiri dengan membanting tongkatnya ke jembatan. Balrogparodi itu tampak bingung sejenak oleh pertunjukan tersebut, lalu membalas dengan kibasan cambuk api yang membentuk tanda tanya raksasa. Gundalf kemudian batuk—batuk yang dalam dan bergema—yang entah bagaimana menyebabkan jembatan retak di bawah kaki Balrogparodi. Saat makhluk itu jatuh ke dalam jurang, Gundalf tergelincir dan ikut jatuh, sempat memberikan satu kedipan mata terakhir kepada Prodo yang bisa diartikan sebagai "Lanjutkan perjalanan!" atau "Ups, peganganku licin!".
+
+## ## Hutan Berbisik dan Mangkuk Cermin Aneh
+
+Setelah keluar dari Moriawesome dengan perasaan campur aduk (kehilangan Gundalf tapi lega tidak perlu mendengar ketukan Gimli lagi), Persekutuan Kedipan Mata memasuki Hutan Lorienlorong. Hutan ini dihuni oleh Elvan yang lebih menyendiri, dipimpin oleh Ratu Galadrielparodi, seorang Elvan wanita yang berkomunikasi hampir secara eksklusif melalui gerakan tangan yang berkilauan dan senyuman misterius.
+
+Galadrielparodi menyambut mereka dengan membungkuk anggun, jari-jarinya menari di udara seperti kupu-kupu bercahaya, menyampaikan ucapan selamat datang, belasungkawa atas hilangnya Gundalf (disampaikan dengan gerakan tangan sedih yang menyerupai air mata jatuh), dan peringatan halus tentang bahaya di depan. Prodo mencoba membalas dengan kedutan hidung terima kasih, tetapi merasa tekniknya agak kasar dibandingkan kehalusan Elvan.
+
+Sebagai puncak penyambutan, Galadrielparodi menunjukkan kepada Prodo dan Samwiis Mangkuk Cerminnya. Bukan cermin biasa, melainkan mangkuk berisi air jernih yang, ketika ditatap dengan intensitas yang tepat, konon bisa menunjukkan kemungkinan masa depan, masa lalu, atau hanya refleksi wajahmu yang terlihat sedikit lebih lelah dari biasanya.
+
+Prodo menatap ke dalam mangkuk. Air beriak, dan dia melihat bayangan dirinya sedang berdebat sengit dengan Samwiis menggunakan kedutan hidung versus desahan tentang siapa yang mendapat potongan terakhir pai apel. Lalu bayangan berubah, menunjukkan Gunung Kembang Api meletus, bukan dengan lahar, tapi dengan confetti warna-warni. Prodo mengerutkan dahi, bingung. Apakah ini berarti misinya akan berakhir dengan pesta?
+
+Samwiis kemudian mencoba. Dia melihat bayangan kebunnya di Hobbiton, dengan kentang tumbuh subur dan sekopnya bersinar di bawah sinar matahari. Dia mendesah puas, sebuah desahan yang jelas berarti "Ah, ini baru hidup."
+
+Galadrielparodi mengamati reaksi mereka dengan senyum tipis, lalu memberikan hadiah perpisahan. Kepada Prodo, dia memberikan botol kecil berisi cahaya bintang cair (yang lebih mirip kunang-kunang dalam toples) dengan instruksi penggunaan yang disampaikan melalui serangkaian kedipan mata cepat dan rumit. Kepada Samwiis, seutas tali Elvan super kuat, dijelaskan kegunaannya melalui gerakan mengikat simpul imajiner di udara. Kepada Legolaz, busur baru yang dijelaskan keunggulannya dengan meniru suara angin mendesing. Kepada Gimli, tiga helai rambut emasnya (yang diterima Gimli dengan geraman penghargaan sambil segera mengepangnya ke janggut). Kepada Arragorn, anggukan penuh hormat. Dan kepada Boromirr, tatapan penuh selidik yang membuatnya gelisah dan mulai mengangkat bahu tanpa sadar.
+
+## ## Perpecahan Kelompok Anggukan Kepala
+
+Godaan Gelang Kekuatan mulai membebani pikiran Boromirr. Dia semakin sering mengangkat bahu secara acak, dan tatapannya pada Gelang di leher Prodo menjadi lebih intens. Suatu sore, saat Persekutuan beristirahat di tepi sungai Anduiniwasaja, Boromirr mendekati Prodo.
+
+Dia tidak berbicara, tentu saja. Sebaliknya, dia memulai serangkaian isyarat yang semakin putus asa. Dia menunjuk ke Gelang, lalu ke arah Gondoru, lalu menepuk dadanya berulang kali, diselingi dengan mengangkat bahu memohon dan ekspresi wajah yang mengatakan "Ayolah, ini demi kebaikan semua!". Dia mencoba meraih Gelang itu, tangannya gemetar.
+
+Prodo, ketakutan, merespons dengan serangkaian kedutan hidung defensif yang paling agresif yang bisa dia kerahkan, yang pada dasarnya berarti "Tidak! Mundur! Dan berhentilah mengangkat bahu seperti itu, itu membuatku pusing!".
+
+Untungnya, Arragorn melihat kejadian itu. Dia melangkah maju, meletakkan tangan di bahu Boromirr, dan memberikan anggukan pelan nan tegas yang jelas berarti "Hentikan." Boromirr, diliputi rasa malu dan konflik batin, akhirnya mundur, menutupi wajahnya dengan tangan dalam isyarat universal penyesalan.
+
+Namun, kejadian itu memicu perpecahan. Prodo, menyadari bahaya Gelang bahkan di antara teman-temannya, memutuskan dia harus melanjutkan perjalanan sendirian (yah, bersama Samwiis, karena Samwiis tidak akan pernah membiarkannya pergi sendirian, seperti yang dikomunikasikan melalui desahan keras kepala dan tatapan "aku ikut kemanapun kau pergi").
+
+Dalam keheningan fajar, Prodo dan Samwiis menyelinap pergi menggunakan perahu kecil. Arragorn, Legolaz, dan Gimli melihat mereka pergi dari kejauhan. Mereka tidak berteriak atau memanggil. Sebaliknya, Arragorn mengangkat tangannya dalam anggukan perpisahan, Legolaz menunjuk ke arah timur (arah Mordok, dan mungkin juga toko roti terdekat), dan Gimli memberikan geraman perpisahan yang terdengar agak sedih. Persekutuan Kedipan Mata telah pecah.
+
+## ## Menuju Mordok Bersama Rekan Penggerutu
+
+Perjalanan Prodo dan Samwiis melintasi tanah tandus menuju Mordok adalah ujian ketahanan dan komunikasi non-verbal. Mereka mengandalkan pandangan sekilas, senggolan siku, dan pola kunyahan biskuit yang disinkronkan untuk menjaga semangat. Medan yang sulit dan ancaman yang mengintai membuat mereka semakin hemat "bicara".
+
+Di tengah jalan, mereka mulai diikuti oleh makhluk kurus dan menyedihkan bernama Smigolum. Smigolum terobsesi dengan Gelang Kekuatan, yang dia sebut sebagai "Manisanku" melalui serangkaian gerakan jari yang mencengkeram dan suara desisan aneh. Komunikasinya adalah campuran antara isyarat memohon yang menyedihkan (menggosok-gosokkan kedua tangan, mata melebar) dan gerakan mengancam yang licik (jari telunjuk menunjuk-nunjuk Gelang, seringai lebar).
+
+Smigolum menawarkan diri untuk menjadi pemandu mereka melalui jalan rahasia menuju Mordok. Prodo dan Samwiis berdebat sejenak melalui pertukaran tatapan curiga dan kedutan hidung ragu-ragu. Samwiis mendesah tidak setuju, tetapi Prodo, melihat tidak ada pilihan lain, akhirnya mengangguk setuju dengan sangat hati-hati kepada Smigolum.
+
+Smigolum memandu mereka melalui Rawa Kematian Diam, tempat wajah-wajah pucat mengambang di bawah air (yang ternyata hanya pantulan awan yang sangat meyakinkan) dan satu-satunya suara adalah kepakan sayap serangga raksasa yang terbang tanpa suara. Smigolum berkomunikasi bahaya melalui gerakan merangkak cepat dan menunjuk-nunjuk dengan jari gemetar.
+
+Kemudian, dia membawa mereka ke sarang Silob, laba-laba raksasa yang berkomunikasi melalui getaran jaring dan delapan mata yang berkedip dalam pola hipnotis. Smigolum, dalam tindakan pengkhianatan yang dikomunikasikan melalui seringai licik dan gerakan tangan "ups, aku tidak sengaja", meninggalkan Prodo untuk dihadapi Silob. Samwiis, dengan keberanian yang didorong oleh desahan marah, menghadapi laba-laba itu. Dia tidak berteriak, tetapi mengacungkan botol cahaya Galadrielparodi (yang bersinar terang saat diguncang dengan pola tertentu) dan mengancam dengan sekop kecilnya (yang dia ayunkan dalam lengkungan "jangan macam-macam"). Silob, tampaknya terganggu oleh cahaya dan potensi kerusakan pada jaringnya yang rapi, mundur dengan serangkaian kedipan mata kesal.
+
+## ## Puncak Gunung Kembang Api dan Bersin Penentu
+
+Akhirnya, setelah perjalanan panjang yang melelahkan dan penuh kesalahpahaman non-verbal, Prodo dan Samwiis mencapai lereng Gunung Kembang Api. Gunung itu sendiri tidak terlalu mengesankan, lebih mirip bukit besar dengan kawah di puncaknya yang mengeluarkan asap berbau belerang dan sesekali meletupkan percikan api kecil, seperti petasan yang kurang bersemangat. Di sinilah Gelang Kekuatan harus dihancurkan.
+
+Namun, di tepi kawah, Prodo ragu. Gelang itu terasa hangat di tangannya. Dia mengangkatnya, menatapnya. Dia mulai melakukan serangkaian kedutan hidung yang aneh, menunjukkan konflik batin antara keinginan untuk menyelesaikan misi dan godaan untuk menyimpan Gelang itu (mungkin bisa jadi pemberat kertas yang bagus?).
+
+Smigolum muncul entah dari mana, matanya terpaku pada Gelang. Dia tidak membuang waktu dengan isyarat. Dia melompat ke arah Prodo, menggigit jarinya (sebuah bentuk komunikasi yang sangat langsung dan tidak disarankan), dan merebut Gelang itu. Smigolum kemudian menari-nari kegirangan di tepi kawah, mengangkat Gelang tinggi-tinggi, berkomunikasi kemenangan mutlak melalui lompatan-lompatan kecil dan suara cekikikan serak.
+
+Saat itulah keajaiban (atau mungkin kebetulan yang sangat tepat waktu) terjadi. Di langit, sesosok elang raksasa terbang membawa Gundalf Kelabu! Entah bagaimana dia selamat dari jatuh di Moriawesome (mungkin mendarat di tumpukan janggut Balrogparodi yang lembut?). Gundalf tidak mengatakan apa-apa. Dia hanya menatap tajam ke arah Smigolum yang sedang menari, lalu ke arah Prodo. Kemudian, dia menarik napas dalam-dalam dan... *HATCHIII-BOOM!*
+
+Dia mengeluarkan bersin paling spektakuler dalam hidupnya. Bukan bersin biasa, tapi bersin jenis "kembang api kecil gagal meledak" yang pernah didengar Prodo di bawah Pohon Beringin Berbisik. Bersin itu begitu keras dan tiba-tiba, dengan percikan cahaya kecil menyertainya, sehingga Smigolum, yang sedang melompat kegirangan, terkejut, kehilangan keseimbangan, dan jatuh ke dalam kawah berasap bersama Gelang Kekuatan.
+
+Ada suara letupan kecil dari dalam kawah, diikuti kepulan asap berbentuk jamur mini, lalu confetti warna-warni menyembur ke udara, persis seperti yang dilihat Prodo di Mangkuk Cermin Galadrielparodi. Di kejauhan, Menara Kelam Sorban di Mordok runtuh menjadi tumpukan debu, seolah-olah fondasinya terbuat dari biskuit kering yang tidak tahan getaran bersin Gundalf.
+
+Misi selesai. Prodo menatap tangannya yang tanpa jari (yah, satu jari hilang), lalu ke Samwiis. Samwiis membalas tatapannya, lalu mengeluarkan desahan lega terpanjang dan paling memuaskan dalam hidupnya. Gundalf, di atas elangnya, hanya mengangguk sekali, lalu batuk kecil seolah berkata, "Sudah kubilang bersinku berguna."
+
+Perjalanan pulang jauh lebih mudah. Mereka disambut sebagai pahlawan, meskipun tidak ada parade atau pidato. Sebaliknya, ada serangkaian anggukan hormat, tepukan bahu yang tulus, dan kedipan mata selamat. Arragorn dinobatkan sebagai Raja Gondoru dalam upacara penobatan yang sepenuhnya sunyi, hanya melibatkan penempatan mahkota yang hati-hati dan anggukan penerimaan yang sangat agung. Legolaz dan Gimli menjadi teman baik, sering terlihat berkompetisi dalam lomba menunjuk paling akurat dan lomba kepang janggut tercepat.
+
+Prodo dan Samwiis kembali ke Hobbiton. Prodo menulis kisahnya dalam sebuah buku, menggunakan sistem notasi kedutan hidung yang rumit yang hanya bisa dipahami oleh dirinya sendiri. Samwiis akhirnya bisa kembali memoles sekopnya dan menanam kentang, sesekali mendesah puas mengenang petualangan mereka. Kedamaian kembali ke Kepulauan Senyap Berkabut, bukan karena kata-kata bijak telah diucapkan, tetapi karena kedipan mata, anggukan, dan satu bersin yang sangat tepat waktu telah menentukan takdir mereka semua.
+
+---
+**Illustration:** "A dramatic scene inside the dark Moriawesome Mines. In the center, Gandalf the Grey (Gundalf Kelabu), an old wizard with a long, slightly tangled grey beard and a pointy hat, is performing slow, deliberate Tai Chi moves with his staff towards a shadowy, vaguely fiery Balrog-like creature (Balrogparodi) made of smoke and embers, which is responding with a large fiery question mark whip. Around them, Prodo (a small Hobbiton) is flaring his nostrils in alarm, Samwiis (another Hobbiton) is sighing dramatically, Legolaz (an elf) is pointing emphatically at an escape route, and Gimli (a dwarf) is frantically braiding a 'danger ahead' pattern into his beard. The only light comes from Gundalf's staff and the faint glow of the Balrogparodi, casting long, absurd shadows in the echoing cavern."

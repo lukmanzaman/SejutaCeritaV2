@@ -1,0 +1,44 @@
+# Fenomena Fermentasi Floral Fantastis
+
+## Pohon Aneh dan Benjolan Berharga
+
+Di kota kecil Puddleton Minor, yang ketenarannya hanya sebatas catatan kaki dalam buku panduan pariwisata regional sebagai tempat dengan "jadwal kedatangan bus yang secara statistik paling tepat waktu di belahan bumi selatan" (sebuah klaim yang masih diperdebatkan sengit oleh kota tetangga, Puddleton Major), sebuah fenomena aneh mulai merebak. Bukan, ini bukan soal bus lagi, melainkan sesuatu yang jauh lebih... berbau tanah. Tepat di bawah satu-satunya pohon sakura tua yang berdiri gagah (atau mungkin lebih tepatnya, sedikit membungkuk karena usia) di alun-alun kota, ditemukanlah jamur truffle.
+
+Ini bukan sembarang truffle. Ini adalah truffle yang, menurut para ahli dadakan yang bermunculan lebih cepat dari jamur di musim hujan (sebuah perumpamaan yang ironis dalam konteks ini), memiliki aroma unik yang samar-samar mengingatkan pada kelopak sakura yang baru mekar, dicampur dengan bau kaus kaki pemain rugby setelah pertandingan final dan sedikit aroma keju tua yang terlupakan di belakang kulkas. Penemuan ini, tentu saja, mengguncang Puddleton Minor sampai ke fondasi jadwal busnya yang presisi.
+
+Sebelumnya, alun-alun kota adalah tempat di mana para pensiunan berkumpul untuk memperdebatkan apakah awan tertentu berbentuk seperti kelinci atau teko teh, dan di mana satu-satunya drama adalah ketika merpati lokal berhasil mencuri remah biskuit dari tangan anak kecil yang lengah. Sekarang, tempat itu dipenuhi oleh orang-orang yang membawa sekop kecil, sikat gigi bekas (untuk membersihkan temuan mereka, semoga saja), dan ekspresi wajah penuh harapan serakah.
+
+## Para Pakar dan Seekor Babi Skeptis
+
+Gelombang kegembiraan truffle ini menarik berbagai macam karakter eksentrik. Ada Profesor Alistair Finch, seorang pria yang memperkenalkan dirinya sebagai "ahli simbiosis floral-fungal terkemuka" meskipun kredensial akademisnya tampaknya berasal dari universitas online yang berbasis di sebuah pulau kecil yang bahkan tidak muncul di sebagian besar peta. Profesor Finch, dengan janggutnya yang lebih mirip tempat bersarang burung daripada aksesori wajah, dengan penuh semangat menjelaskan teorinya bahwa getah pohon sakura entah bagaimana meresap ke dalam tanah dan memberikan "esensi puitis" pada truffle tersebut. Penjelasannya melibatkan banyak istilah seperti "resonansi molekuler" dan "transferensi energi kuantum antar-spesies", yang membuat sebagian besar pendengarnya mengangguk sopan sambil diam-diam bertanya-tanya apakah dia baru saja mengarang semua itu.
+
+Lalu ada Reginald Widdershins dan rekan bisnisnya yang berkaki empat, seekor babi bernama Cuthbert. Reginald adalah pemburu truffle berpengalaman (atau setidaknya, dia punya topi yang terlihat sangat berpengalaman), sementara Cuthbert adalah bintang pertunjukan yang sebenarnya. Cuthbert memiliki hidung yang luar biasa tajam untuk menemukan benjolan berharga di bawah tanah, meskipun motivasi utamanya bukanlah kekayaan kuliner, melainkan janji biskuit jahe kesukaannya. Cuthbert sering terlihat menatap pohon sakura dengan ekspresi yang bisa diartikan sebagai kebingungan filosofis seekor babi, seolah bertanya-tanya mengapa semua orang begitu heboh tentang jamur berbau aneh ketika ada biskuit jahe di dunia ini.
+
+Agnes Plummett, pustakawan kota yang hidupnya diatur oleh sistem klasifikasi desimal Dewey dan ketenangan yang khidmat, memandang seluruh kekacauan ini dari jendela perpustakaan dengan kerutan di dahinya. Baginya, keributan tentang jamur yang tumbuh di bawah pohon lebih tidak masuk akal daripada mencoba mengkategorikan buku masak alien dalam sistem perpustakaan manusia. Namun, takdir (atau mungkin hanya kebetulan yang sangat spesifik) membuatnya terseret ke dalam pusaran truffle ini.
+
+## Kontes Kecantikan Jamur
+
+Walikota Puddleton Minor, seorang wanita bernama Beatrice Buttonwood yang antusiasmenya jauh melebihi pemahamannya tentang mikologi (atau botani, dalam hal ini), melihat peluang emas. "Ini akan menempatkan Puddleton Minor di peta!" serunya dalam rapat dewan kota yang darurat, mengabaikan fakta bahwa kota itu secara teknis sudah ada di peta, meskipun mungkin memerlukan kaca pembesar untuk menemukannya.
+
+Maka, diumumkanlah "Kontes Agung Truffle Sakura Puddleton Minor Pertama (dan Mungkin Satu-Satunya)". Aturannya, seperti yang bisa diduga, agak kabur. Kriteria penilaian tampaknya mencakup "keindahan bulat", "aroma yang paling menggugah jiwa", dan "potensi untuk membuat koki terkenal menangis haru". Panel juri terdiri dari Walikota Buttonwood sendiri, Profesor Finch (yang membawa alat pengukur aneh yang berkedip-kedip tanpa alasan jelas), dan kepala stasiun kereta api lokal, Tuan Abernathy, yang setuju menjadi juri hanya karena dijanjikan pasokan teh gratis selama acara berlangsung.
+
+Sementara para pemburu truffle menggali dengan panik di sekitar akar pohon sakura (yang mulai terlihat sedikit stres), Agnes memutuskan untuk melakukan apa yang paling ia kuasai: riset. Dia menggali arsip kota yang berdebu, mencari petunjuk tentang sejarah pohon sakura atau mungkin catatan tentang fenomena jamur aneh di masa lalu. Apa yang dia temukan bukanlah tentang pohon atau jamur.
+
+## Keju yang Terkubur Waktu
+
+Di antara tumpukan dokumen perencanaan kota yang membosankan dan catatan pajak abad ke-19, Agnes menemukan buku harian pribadi milik pendiri Puddleton Minor, seorang pria eksentrik bernama Ebenezer Gristlewood. Ebenezer, ternyata, bukan hanya seorang perencana kota amatir, tetapi juga seorang pembuat keju eksperimental yang ambisius namun sering kali gagal.
+
+Buku harian itu penuh dengan entri tentang upaya Ebenezer untuk menciptakan "keju abadi" – keju yang bisa matang di bawah tanah selama bertahun-tahun tanpa perlu perawatan. Catatan terakhirnya menyebutkan proyek bernama "Globulus Aromaticus", di mana ia mengubur beberapa prototipe keju yang sangat padat dan beraroma kuat di berbagai lokasi di sekitar alun-alun, berharap menemukan kondisi pematangan yang sempurna. Salah satu lokasi yang ditandai dengan 'X' besar di peta kasar buatannya adalah... tepat di bawah tempat pohon sakura itu sekarang berdiri.
+
+Agnes menatap catatan itu, lalu ke arah kerumunan di luar jendela yang dengan penuh semangat memuja-muja gumpalan tanah beraroma aneh. "Oh, tidak," gumamnya. "Itu bukan truffle."
+
+Ternyata, "truffle sakura" yang berharga itu adalah sisa-sisa keju eksperimental Ebenezer Gristlewood yang telah mengeras dan terfermentasi selama lebih dari satu abad di bawah tanah. Kelembaban dan kondisi tanah yang unik di bawah akar pohon sakura (yang ditanam bertahun-tahun setelah Ebenezer mengubur kejunya) secara kebetulan menciptakan lingkungan yang sempurna bagi gumpalan keju ini untuk mengembangkan aroma kompleks yang secara samar memang mirip truffle, jika truffle itu dibuat oleh pembuat keju yang sedikit gila.
+
+Pengungkapan ini terjadi tepat di tengah puncak Kontes Agung. Profesor Finch sedang mengukur "aura energetik" sebuah spesimen besar menggunakan garpu tala ketika Agnes, dengan buku harian Ebenezer di tangan, menyampaikan berita tersebut. Keheningan yang canggung menyelimuti alun-alun, hanya dipecah oleh suara dengusan puas Cuthbert yang baru saja dihadiahi biskuit jahe oleh Reginald.
+
+Para gourmand tampak pucat. Walikota Buttonwood mencoba menyelamatkan situasi dengan cepat mengganti nama kontes menjadi "Festival Warisan Keju Nodul Puddleton Minor", tetapi antusiasme sudah jelas menguap, seperti aroma keju yang terkena udara segar. Profesor Finch bergumam tentang "kontaminasi data" dan segera pergi, mungkin untuk mencari fenomena simbiosis aneh lainnya.
+
+Pada akhirnya, Puddleton Minor kembali ke ketenangannya yang biasa. Pohon sakura itu masih berdiri, sedikit lebih lega karena akarnya tidak lagi digali setiap hari. Agnes kembali ke perpustakaannya, merasa puas telah memecahkan misteri, meskipun dia ragu ada kategori Dewey untuk "keju purba yang disalahartikan sebagai jamur". Dan Cuthbert? Dia mendapatkan pasokan biskuit jahe seumur hidup, yang baginya, jauh lebih berharga daripada semua truffle (atau keju) di dunia. Satu-satunya sisa dari kegilaan itu adalah aroma samar keju tua yang kadang-kadang tercium di alun-alun saat angin bertiup dengan arah yang tepat, pengingat abadi akan fenomena fermentasi floral fantastis yang pernah melanda kota itu.
+
+---
+**Illustration:** "A bewildered pig wearing a small, tilted detective's fedora sniffing suspiciously at a large, lumpy, truffle-like object buried under the roots of a blooming cherry blossom tree. Around them, eccentric humans in tweed jackets and mayoral sashes are excitedly measuring the object with bizarre, blinking contraptions and arguing animatedly, while a librarian in the background facepalms dramatically, holding an old dusty diary."

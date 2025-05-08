@@ -1,0 +1,37 @@
+# Panen Raya Dari Perut Bumi Perkotaan
+
+## Awal Mula Ide Cemerlang (Atau Setidaknya, Lembap)
+
+Semua berawal dari Pak Timbul, seorang pria yang pensiunnya datang lebih cepat dari perkiraan dan energinya meluap lebih deras dari saluran air saat hujan lebat di bulan November. Setelah menghabiskan tiga minggu pertama pensiunnya dengan menata ulang koleksi perangko berdasarkan warna gradasi senja (sebuah tugas yang, terus terang, lebih memicu kantuk daripada kepuasan), Pak Timbul memutuskan bahwa ia membutuhkan Proyek. Bukan sekadar proyek kecil seperti merakit miniatur kapal dalam botol, tetapi Proyek dengan huruf 'P' kapital yang akan mengguncang—atau setidaknya sedikit menggetarkan—dunia hortikultura urban.
+
+Ide itu datang kepadanya saat ia sedang menatap nanar ke dalam lubang saluran got di depan rumahnya, merenungkan misteri eksistensi dan ke mana perginya tutup botol limun favoritnya yang hilang minggu lalu. Saluran got. Sumber daya alam cair yang melimpah, kaya akan... yah, *sesuatu*. Dan hidroponik, teknik menanam tanpa tanah yang sedang naik daun. Jika digabungkan, pikir Pak Timbul dengan semangat penemu yang baru saja menenggak kopi ketiga sebelum jam 7 pagi, ini bisa menjadi revolusi! Hidroponik berbasis air got! Hemat air bersih, memanfaatkan limbah, sungguh sebuah simbiosis mutualisme antara peradaban dan pipa pembuangan. Ia menamakannya: Sistem Agro-Kanal Terpadu, atau disingkat SAKTI. Nama yang terdengar gagah, meskipun implementasinya melibatkan banyak selang karet dan bau yang kurang heroik.
+
+## Implementasi dan Improvisasi Tingkat Dewa Selokan
+
+Mengimplementasikan SAKTI ternyata lebih rumit daripada sekadar mencolokkan pipa ke dalam got dan berharap tomat akan tumbuh. Pertama, ada masalah filtrasi. Air got, seperti yang diketahui oleh siapa saja yang pernah secara tidak sengaja menjatuhkan kunci motor ke dalamnya, bukanlah contoh kemurnian air mineral pegunungan. Pak Timbul, dengan kecerdikan seorang insinyur otodidak yang sumber ilmunya adalah kombinasi antara kanal YouTube obskur dan brosur pompa air bekas, merancang sistem filter berlapis. Lapisan pertama adalah saringan kasar (kaus kaki lama yang sudah kehilangan pasangannya), diikuti lapisan arang aktif (arang sate sisa Idul Adha tahun lalu), dan terakhir lapisan kerikil akuarium (yang dicuci seadanya). Teorinya, air yang keluar akan cukup bersih untuk menumbuhkan selada, atau setidaknya sesuatu yang berwarna hijau dan tidak bergerak sendiri.
+
+Tantangan kedua adalah mendapatkan airnya. Membuka paksa penutup got di jalan umum adalah tindakan yang, selain ilegal, juga menarik perhatian Pak RT yang selalu curiga. Solusinya? Pak Timbul menemukan akses saluran yang lebih kecil dan tersembunyi di belakang taman rumahnya, dekat rumpun melati yang wanginya kini harus bersaing dengan aroma baru yang lebih... *bersahaja*. Dengan pompa submersible kecil (dibeli dengan diskon besar karena "kondisi sedikit penyok") dan serangkaian pipa PVC yang dirakit seperti karya seni instalasi abstrak, ia berhasil mengalirkan 'nutrisi cair' dari perut bumi perkotaan ke dalam rak-rak hidroponik daruratnya.
+
+Rak-rak itu sendiri adalah mahakarya improvisasi. Terbuat dari talang air bekas, botol plastik air mineral yang dipotong, dan beberapa keranjang belanja curian (dari supermarket yang sudah bangkrut, jadi secara teknis tidak ada korban, klaim Pak Timbul). Bibit kangkung, bayam, dan—ambisi terbesarnya—tomat ceri ditanam dengan media tanam berupa pecahan genteng dan spons cuci piring bekas.
+
+## Pertumbuhan yang Mencurigakan dan Keluhan Tetangga
+
+Ajaibnya, sistem SAKTI bekerja. Atau setidaknya, *sesuatu* mulai tumbuh. Daun-daun hijau mulai muncul dari media tanam spons cuci piring. Namun, pertumbuhannya agak aneh. Kangkungnya tumbuh dengan kecepatan yang mengkhawatirkan, batangnya lebih tebal dari jempol Pak Timbul dan daunnya memiliki kilau metalik yang tidak biasa. Bayamnya berwarna hijau keunguan pekat, dan ketika disinari matahari sore, tampak berdenyut samar. Tomat cerinya belum berbuah, tapi tanamannya mengeluarkan sulur-sulur panjang yang melilit apa saja di dekatnya, termasuk seekor siput malang yang kini terjebak dalam pelukan vegetatif yang lembap.
+
+Sementara itu, tetangga mulai mengeluh. Bukan hanya karena aroma 'organik' baru yang menguar dari halaman belakang Pak Timbul, tetapi juga karena suara pompa submersible yang berdengung sepanjang malam seperti nyamuk raksasa yang sedang meditasi. Bu Laksmi, tetangga sebelah yang memelihara dua belas kucing Anggora, melaporkan bahwa kucing-kucingnya menolak mendekati pagar perbatasan, mendesis pada tanaman bayam Pak Timbul seolah-olah itu adalah jelmaan iblis berbentuk sayuran. Pak RT, setelah menerima beberapa laporan anonim (yang jelas-jelas ditulis dengan gaya bahasa Bu Laksmi), datang berkunjung dengan membawa formulir keluhan warga dan ekspresi wajah lelah.
+
+"Pak Timbul," kata Pak RT, mencoba mengabaikan kangkung setinggi pinggang yang melambai-lambai di belakangnya, "Ada sedikit... *komentar* dari warga mengenai aktivitas berkebun Bapak."
+"Ah, ini SAKTI, Pak RT!" sahut Pak Timbul bangga, menepuk batang kangkung yang terasa sedikit licin. "Revolusi pangan urban! Sebentar lagi kita bisa swasembada sayur, langsung dari sumbernya!"
+Pak RT menelan ludah. "Sumbernya ini... agak tidak konvensional ya, Pak?"
+"Inovasi, Pak RT! Inovasi!"
+
+## Panen Perdana dan Akhir Sebuah Era
+
+Hari panen perdana akhirnya tiba. Pak Timbul, dengan topi jerami dan sarung tangan karet tebal, memetik kangkung raksasanya. Daunnya terasa aneh, seperti plastik tebal. Bayamnya mengeluarkan getah ungu ketika dipotong. Ia memutuskan untuk mencoba kangkungnya terlebih dahulu. Setelah dicuci (dengan sangat, sangat bersih menggunakan sabun cuci piring aroma jeruk), ia menumisnya dengan bawang putih.
+
+Hasilnya? Tumis kangkung yang rasanya... unik. Ada sedikit rasa logam, sedikit rasa tanah basah, dan *aftertaste* yang samar-samar mengingatkan pada pengharum ruangan mobil rasa pinus. Pak Timbul memakannya beberapa suap, mencoba meyakinkan dirinya bahwa ini adalah rasa masa depan. Namun, setelah suapan ketiga, ia merasakan sensasi geli aneh di lidahnya dan penglihatannya mulai berputar, seolah dunia diputar melalui kaleidoskop yang lensanya terbuat dari tutup botol limun bekas.
+
+Ketika efeknya mereda beberapa jam kemudian (setelah ia sempat berdebat sengit dengan keran air tentang filsafat stoikisme), Pak Timbul menyadari bahwa mungkin, hanya mungkin, menggunakan air got untuk menanam makanan bukanlah ide terbaik abad ini. Sistem SAKTI dibongkar keesokan harinya, pompa submersible dikembalikan ke toko (dengan alasan "tidak cocok dengan feng shui dapur"), dan sisa-sisa tanaman mutan dibuang dengan hati-hati ke tempat sampah B3 (Bahan Berbahaya dan Berbau). Pak Timbul kembali ke koleksi perangkonya, kali ini mengurutkannya berdasarkan tingkat kebosanan yang ditimbulkannya. Setidaknya, perangko tidak pernah mencoba berdebat dengannya. Saluran got di depan rumahnya kembali menjadi tempat perenungan yang tenang, meskipun kini ia selalu merasa ada sesuatu yang mengawasinya dari kedalaman yang gelap dan lembap itu.
+
+---
+**Illustration:** "A cartoonish depiction of an elderly man (Pak Timbul) wearing thick rubber gloves and a straw hat, proudly holding a ridiculously oversized, metallic-sheened kale leaf harvested from a bizarre hydroponic setup made of old gutters and plastic bottles connected by tubes leading into a sewer manhole. In the background, skeptical neighbors peek over the fence, and several cats look terrified."

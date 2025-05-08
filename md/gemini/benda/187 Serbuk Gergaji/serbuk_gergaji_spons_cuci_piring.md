@@ -1,0 +1,50 @@
+# Bencana Menggosok Piring
+
+## Awal Mula Busa yang Terlalu Bersemangat
+
+Di sudut kota yang terkenal bukan karena monumen bersejarahnya, melainkan karena jumlah keluhan warganya per kapita yang memecahkan rekor nasional tiga tahun berturut-turut, hiduplah seorang ilmuwan bernama Profesor Agam Wibisono. Profesor Agam memiliki dua obsesi besar dalam hidup: kebersihan absolut dan menciptakan sesuatu yang akan membuatnya kaya raya sehingga ia bisa membeli pulau pribadi dan menamakannya "Agamlandia," sebuah nama yang ia yakini sangat orisinal dan belum pernah terpikirkan oleh siapa pun sebelumnya.
+
+Obsesinya pada kebersihan agak ironis, mengingat laboratorium pribadinya lebih mirip zona bencana ekologis skala kecil. Tabung reaksi berkerak berbagi ruang dengan remah-remah roti lapis tiga hari lalu, dan satu-satunya permukaan yang relatif bersih adalah papan tulis yang penuh dengan rumus-rumus kimia yang 90% di antaranya, jika diteliti lebih cermat, sebenarnya adalah coretan daftar belanjaan dan pengingat untuk membayar tagihan internet.
+
+Namun, dari kekacauan inilah lahir inovasi terbesarnya: SponGoMax 3000. Ini bukan spons cuci piring biasa. Oh, tidak. SponGoMax 3000 adalah spons *bio-organik* yang dirancang untuk secara aktif *memakan* kotoran dan sisa makanan dari piring. "Pikirkan seperti memiliki pasukan pembersih mikroskopis pribadi di ujung jari Anda!" begitu bunyi slogan iklannya yang bombastis, yang ditulis sendiri oleh Profesor Agam setelah menenggak tiga cangkir kopi instan kedaluwarsa.
+
+Rahasia SponGoMax 3000? Sebuah kultur mikroba hasil rekayasa genetika yang sumber energinya, setelah melalui serangkaian uji coba yang melibatkan hal-hal seperti selai kacang basi dan bubuk cabai (yang berakhir dengan bencana kecil melibatkan sistem ventilasi dan evakuasi satu blok apartemen), secara mengejutkan ditemukan pada... serbuk gergaji. Bukan sembarang serbuk gergaji, tentu saja. Profesor Agam, dalam kejeniusannya yang serampangan, menemukan bahwa mikroba ini hanya berkembang biak optimal pada serbuk gergaji dari pohon Sungkai Sumatera yang telah difermentasi selama tepat 72 jam di bawah sinar bulan purnama sambil diperdengarkan lagu keroncong tempo lambat. Proses yang, diakuinya sendiri, ditemukan secara tidak sengaja ketika ia mencoba membuat kompos artistik.
+
+## Keluhan Pertama dari Garis Depan Dapur
+
+Ibu Ratmi, seorang warga kota yang keluhannya telah berkontribusi signifikan terhadap rekor nasional yang disebutkan sebelumnya, adalah salah satu pembeli pertama SponGoMax 3000. Awalnya, ia terkesan. Piring-piringnya berkilau seperti belum pernah seumur hidupnya. Bahkan noda teh membandel di cangkir kesayangan suaminya (yang ia curigai sudah menyatu dengan keramiknya di level molekuler) lenyap tanpa bekas.
+
+Namun, setelah beberapa hari, keanehan mulai muncul. Spons itu tampak... terlalu bersemangat. Ia membersihkan piring begitu cepat hingga Ibu Ratmi nyaris tidak punya waktu untuk mengoleskan sabun. Suatu pagi, ia menemukan spons itu sedang "mengunyah" sisa kerak nasi di panci dengan gerakan berdenyut yang agak meresahkan. Malam berikutnya, ia bersumpah melihat spons itu bergerak sedikit di tepi wastafel ketika ia masuk dapur untuk minum air. Puncaknya adalah ketika kucingnya, Si Belang, yang biasanya tak kenal takut (pernah mencoba berkelahi dengan truk sampah), menolak masuk dapur dan hanya mendesis dari ambang pintu, menatap tajam ke arah wastafel.
+
+"Spons ini aneh, Pak," keluh Ibu Ratmi pada suaminya, yang hanya bergumam "Hmm" sambil terus membaca koran (yang sebenarnya berisi berita kemarin, tapi ia terlalu malas mencari yang baru). "Rasanya dia menatapku."
+
+Sementara itu, di gedung pemerintahan kota yang megah namun terkenal karena efisiensinya yang setara dengan siput yang sedang mabuk, Bapak Purnomo Hadiwijoyo, Kepala Sub-Direktorat Bagian Penanganan Keluhan Benda Rumah Tangga Non-Elektronik (sebuah jabatan yang diciptakan khusus untuknya setelah insiden memalukan melibatkan stapler dan dokumen anggaran rahasia), menerima laporan pertama tentang SponGoMax 3000. Laporan itu datang dari Ibu Ratmi, ditulis tangan dengan gaya bahasa yang sangat dramatis di atas kertas catatan bergaris dengan gambar anak kucing di sudutnya.
+
+Bapak Purnomo membaca laporan itu dengan kening berkerut. "Spons bergerak sendiri? Memakan kotoran terlalu agresif? Menatap dengan mengancam?" gumamnya. Ini jelas masalah serius. Bukan karena potensi bahayanya, tentu saja, tapi karena ia tidak yakin formulir mana yang harus digunakan untuk mengklasifikasikan keluhan jenis ini. Apakah ini masuk kategori "Produk Cacat", "Anomali Domestik Tak Terjelaskan", atau "Potensi Ancaman Busa"? Ia memutuskan tindakan paling bijaksana: membentuk panitia khusus untuk mengkaji urgensi pembentukan tim investigasi awal.
+
+## Eskalasi Serbuk dan Busa
+
+Profesor Agam, yang awalnya sibuk menghitung potensi keuntungan dari penjualan SponGoMax 3000 (dan merencanakan desain bendera Agamlandia), mulai menerima telepon. Banyak telepon. Keluhan-keluhan serupa dengan Ibu Ratmi bermunculan dari seluruh penjuru kota. Spons yang terlalu bersih, spons yang berdenyut, spons yang sepertinya memiliki preferensi jenis kotoran tertentu (ada laporan spons yang menolak membersihkan sisa brokoli tapi sangat lahap melahap remah keripik kentang).
+
+"Ini hanya... antusiasme produk!" Profesor Agam mencoba meyakinkan dirinya sendiri, sambil diam-diam memeriksa kultur mikrobanya. Dan di sanalah ia menemukan sesuatu yang mengkhawatirkan. Mikrobanya tidak hanya memakan serbuk gergaji Sungkai fermentasi; mereka tampaknya telah *beradaptasi*. Mereka mulai menunjukkan kemampuan menyerap partikel kayu *lain* dari lingkungan sekitar – gagang sapu, kaki meja, bahkan serpihan dari bingkai foto neneknya.
+
+Di saat yang sama, panitia khusus Bapak Purnomo (yang terdiri dari dirinya sendiri, wakilnya yang selalu setuju, dan seorang pegawai magang yang tugas utamanya membuat kopi) menghasilkan kesimpulan awal: masalah ini memerlukan investigasi lebih lanjut oleh tim ahli. Tim ahli ini, sayangnya, sedang sibuk menangani krisis lain yang melibatkan ledakan populasi kecoa berpola batik di gedung arsip.
+
+Situasi memuncak ketika Ibu Ratmi melaporkan bahwa SponGoMax 3000 miliknya tidak hanya bergerak, tetapi juga mulai mengeluarkan gelembung-gelembung kecil yang, jika diamati dengan saksama (dan sedikit imajinasi), tampak membentuk pola-pola aneh. "Saya yakin dia mencoba berkomunikasi!" serunya panik di telepon ke saluran pengaduan kota (yang saat itu sedang sibuk karena banyaknya laporan tentang kecoa batik). "Dan kemarin dia mencoba menyerap sendok teh saya!"
+
+Profesor Agam menyadari kesalahannya. Serbuk gergaji Sungkai fermentasi itu bukan hanya sumber energi; itu adalah *katalisator evolusi* yang tidak disengaja. Mikroba sponsnya tidak hanya membersihkan; mereka *belajar*. Dan mereka tampaknya mulai mengembangkan selera untuk hal-hal di luar sisa makanan – terutama benda-benda yang mengandung selulosa. Ini bukan lagi sekadar spons cuci piring; ini adalah organisme pemakan kayu mini yang sangat efisien membersihkan peralatan makan.
+
+## Solusi Absurd dan Memo Birokratis
+
+Kepanikan skala kecil melanda kota. Orang-orang mulai membuang SponGoMax 3000 mereka, tetapi spons-spons itu, yang kini memiliki semacam kesadaran kolektif tingkat rendah dan kecintaan pada kayu, mulai berkumpul di tempat-tempat seperti toko furnitur dan pabrik penggergajian kayu, menyebabkan kekacauan minor dan banyak kebingungan.
+
+Profesor Agam, didorong oleh rasa bersalah (dan ketakutan akan tuntutan hukum massal), mengunci diri di laboratoriumnya. Setelah berhari-hari bekerja tanpa henti, hanya ditemani kopi instan dan musik keroncong (kali ini tempo cepat, untuk merangsang sel otak), ia menemukan solusi. Solusinya, seperti penemuan awalnya, sama absurdnya. Ia menciptakan "SponGoStop 1.0", sebuah larutan yang terbuat dari ekstrak spons laut alami dan serbuk gergaji dari pohon Pinus Merajuk (yang terkenal karena sifatnya yang sangat tidak menarik bagi mikroorganisme mana pun). Menyemprotkan larutan ini ke SponGoMax 3000 akan menetralkan mikroba pemakan kayu dan mengembalikannya menjadi spons lembek biasa.
+
+Sementara itu, Bapak Purnomo akhirnya berhasil mendapatkan perhatian tim ahli (setelah krisis kecoa batik mereda karena kecoanya secara misterius mulai mengorganisir diri menjadi serikat pekerja dan menuntut kondisi hidup yang lebih baik). Setelah presentasi panjang lebar dari Profesor Agam (yang melibatkan banyak grafik membingungkan dan satu insiden kecil di mana proyektor mulai mengeluarkan asap), tim ahli setuju dengan solusi SponGoStop 1.0.
+
+Bapak Purnomo, merasa lega karena kini ada prosedur yang jelas, segera mengeluarkan Memo Dinas Nomor 42/PB/SKBM/XI/TAHUN_INI tentang "Pedoman Penanganan dan Netralisasi Benda Pembersih Bio-Organik Berpotensi Agresif". Memo setebal 15 halaman itu menjelaskan dengan sangat rinci cara penggunaan SponGoStop 1.0, lengkap dengan diagram alir yang rumit dan formulir laporan yang harus diisi rangkap lima.
+
+Kota itu perlahan kembali normal. SponGoMax 3000 yang telah dinetralkan dikumpulkan dan dibuang (sesuai lampiran B memo Bapak Purnomo). Ibu Ratmi kembali menggunakan spons kuning hijaunya yang membosankan, meskipun kini ia sering mengeluh spons itu "kurang punya kepribadian". Profesor Agam, meskipun reputasinya sedikit tercoreng, sudah mulai mengerjakan proyek baru: pembersih toilet otomatis bertenaga endapan lumut sungai. Karena, seperti yang selalu ia katakan, kebersihan adalah langkah pertama menuju Agamlandia. Dan mungkin kali ini, ia akan membaca label peringatan pada bahan-bahannya. Mungkin.
+
+---
+**Illustration:** "A frantic-looking scientist in a stained lab coat desperately trying to sweep away an army of brightly colored, slightly menacing-looking kitchen sponges that are hopping aggressively towards him across a floor covered in sawdust, while bureaucratic forms flutter uselessly in the air."

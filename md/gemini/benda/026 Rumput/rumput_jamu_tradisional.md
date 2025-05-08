@@ -1,0 +1,42 @@
+# Rumput pun Punya Standar Rupanya
+
+## Di Mana Bumi Dipijak Di Situ Rumput Pilih Kasih
+
+Desa kami, yang oleh para leluhur dengan imajinasi terbatas dinamai Desa Rumput Sehat, bukanlah tempat biasa. Oh, tentu, dari kejauhan tampak seperti desa agraris pada umumnya: sawah menghijau (sebagian besar waktu), ayam berkokok (terkadang terlalu pagi), dan jalanan tanah yang lebih mirip adonan kue setengah jadi setelah hujan. Namun, keistimewaan kami terletak pada satu hal yang membuat iri desa-desa tetangga yang penduduknya masih saja mengeluhkan masuk angin atau pegal linu biasa: kami memiliki *Graminea sanitatem*, atau yang lebih mesra kami sapa, Rumput Bugar.
+
+Rumput ini, Saudara-saudara, bukan sekadar vegetasi pengisi halaman. Ia adalah fondasi peradaban kami. Diproses dengan resep turun-temurun oleh Mbah Juminten—seorang wanita yang usianya hanya bisa ditebak dengan metode penanggalan karbon—rumput ini menjadi Jamu Segar Bugar Sepanjang Hayat. Efeknya? Luar biasa. Warga Desa Rumput Sehat rata-rata memiliki tingkat kebugaran atlet Olimpiade paruh baya, kejernihan pikiran seorang filsuf yang baru saja minum kopi tubruk, dan—ini yang paling penting—hampir tidak pernah mengeluh. Keluhan dianggap sebagai gejala awal ketidakseimbangan humoral yang hanya bisa diatasi dengan dosis ganda Jamu Segar Bugar. Saya sendiri, Barnaby Kliwon, pencatat sejarah desa (jabatan yang saya ciptakan sendiri karena tidak ada yang mau), dapat bersaksi atas keampuhan jamu ini. Sebelum rutin meminumnya, tulisan tangan saya mirip cakar ayam mabuk; sekarang, setidaknya mirip cakar ayam yang mencoba menulis kaligrafi.
+
+## Gejala Aneh di Halaman Belakang
+
+Namun, beberapa purnama terakhir, terjadi sesuatu yang mengguncang fondasi kesehatan kolektif kami. *Graminea sanitatem* mulai bertingkah. Rumput yang dulunya tumbuh subur di mana saja asal disinari matahari dan sesekali disapa dengan ramah, kini menjadi sangat, sangat pemilih.
+
+Awalnya hanya kasus-kasus kecil. Rumput di halaman Pak Lurah tiba-tiba menguning dan layu, sementara di halaman tetangganya, Bu Parmi yang memelihara tiga ekor marmut albino, rumputnya malah tumbuh lebat hingga menyerupai hutan mini Amazon. Kemudian, lebih aneh lagi. Rumput hanya mau tumbuh subur di bawah jemuran pakaian dalam berwarna jingga milik janda kembang desa, atau di petak tanah yang secara rutin dilintasi oleh kucing Mbah Juminten yang bernama Pegal Linu.
+
+Panik mulai menjalar, lebih cepat dari gosip terbaru soal perselingkuhan antar sesama scarecrow di sawah sebelah. Pasokan Jamu Segar Bugar menipis. Mbah Juminten, dengan ketenangan yang mencurigakan, hanya bergumam, "Rumput punya mau." Pernyataan yang sangat tidak membantu, tentu saja. Warga mulai menunjukkan gejala-gejala aneh: ada yang tiba-tiba merasa bahu kirinya lebih berat dari bahu kanan, ada yang mengklaim mendengar suara keroncong dari dalam teko tehnya, ada pula yang bersin setiap kali melihat warna hijau tertentu. Jelas, ini adalah efek putus jamu yang mengerikan.
+
+Sebagai pencatat sejarah, saya merasa wajib menganalisis situasi. Teori pertama saya: sabotase. Pasti ada campur tangan dari Desa Sebelah, Desa Meriang, yang sudah lama iri dengan vitalitas kami. Mereka mungkin menyemprotkan herbisida anti-sosial atau melepaskan serangga pemakan rumput yang sudah dicuci otaknya. Teori kedua: kutukan. Mungkin leluhur kami dulu pernah salah petik rumput saat gerhana bulan parsial. Teori ketiga, yang paling mungkin: ini semua ulah Budi Cepirit.
+
+Budi Cepirit adalah anomali di desa kami. Pemuda ini, entah bagaimana, kebal terhadap pesona Jamu Segar Bugar. Dia lebih suka minum limun bersoda dan menganggap obsesi kesehatan kami sedikit... berlebihan. Dia bahkan pernah bertanya, "Kalau semua sehat terus, kapan dokter gigi dapat pasien?" Pemikiran sesat seperti itu jelas membuatnya menjadi tersangka utama dalam segala hal yang salah di desa ini, mulai dari hilangnya sendal jepit Pak RT hingga, tentu saja, krisis rumput ini.
+
+## Misteri Teh Basi dan Kucing Filsuf
+
+Sementara desa dilanda kekacauan—orang-orang mulai mengecat marmut mereka jadi albino dan menggantung pakaian dalam jingga di setiap sudut halaman dengan harapan memancing rumput untuk tumbuh—ada satu anomali lain. Halaman Pak Sastro tetap hijau royo-royo. Rumput *Graminea sanitatem* di sana tumbuh subur, seolah mengejek petak-petak tanah lain yang merana.
+
+Pak Sastro adalah petani yang agak eksentrik. Orang-orang bilang dia sering menyanyikan lagu-lagu pop Melayu lawas untuk tanamannya. Tapi yang lebih aneh adalah kebiasaannya menyiram sebagian rumputnya dengan air teh basi sisa semalam. "Biar segar," katanya singkat setiap kali ditanya, seolah itu adalah praktik pertanian paling wajar di dunia.
+
+Budi Cepirit, yang meskipun skeptis tapi otaknya lebih encer dari kebanyakan warga yang pikirannya sudah terlalu 'sehat' oleh jamu, mulai curiga pada Pak Sastro. Bukan sebagai pelaku sabotase, tapi sebagai kunci misteri. Diam-diam, Budi mengamati kebiasaan Pak Sastro. Dia mencatat jenis teh yang digunakan (melati), waktu penyiraman (subuh), dan bahkan posisi bulan saat teh basi itu didiamkan semalaman (selalu saat bulan hampir purnama atau purnama penuh).
+
+Di tengah investigasi Budi, Mbah Juminten akhirnya mengeluarkan pernyataan lagi, setelah bermeditasi selama tiga hari di sebelah kandang ayam kalkun milik Pak Kades. "Rumput itu seperti hati," katanya pelan, sambil mengelus Pegal Linu yang mendengkur filosofis. "Butuh perhatian khusus. Butuh... teh yang tepat untuk didengarkan."
+
+Ini memicu gelombang baru kegilaan. Warga sekarang berebut teh melati basi. Pasar desa kehabisan stok teh melati. Orang-orang mulai sengaja menyisakan teh mereka semalaman, meletakkannya di bawah sinar rembulan dengan harapan mendapatkan "teh yang tepat". Terjadi beberapa insiden perebutan teh basi yang hampir berakhir dengan adu kekuatan fisik, sesuatu yang sangat tidak lazim di desa kami yang damai dan penuh vitalitas (sebelumnya).
+
+## Jawaban yang Tidak Terlalu Ajaib
+
+Akhirnya, Budi Cepirit, dengan bantuan mikroskop pinjaman dari guru IPA sekolah dasar yang sudah lama pensiun, menemukan jawabannya. Bukan kutukan, bukan sabotase, bukan pula kehendak rumput yang tiba-tiba punya selera artistik. Jawabannya ada di dalam teh basi melati Pak Sastro yang didiamkan di bawah sinar bulan purnama.
+
+Teh basi itu, dalam kondisi spesifik tersebut, menjadi tempat berkembang biak ideal bagi sejenis jamur mikroskopis yang sangat langka, *Fungus lunaris melatiensis*. Dan ternyata, *Graminea sanitatem* memiliki hubungan simbiosis mutualisme yang erat dengan jamur ini. Tanpa jamur itu, rumput menjadi rewel, manja, dan pilih-pilih tempat tumbuh, persis seperti seorang penyanyi opera yang menolak tampil karena suhu ruangannya kurang setengah derajat Celcius. Pak Sastro sendiri sama sekali tidak tahu menahu soal jamur. Dia hanya melakukan ritual teh basinya karena "rasanya benar," sebuah intuisi agrikultural yang entah bagaimana menurun dari kakek buyutnya yang konon bisa bicara dengan tanaman padi.
+
+Krisis pun berakhir. Desa Rumput Sehat kini memiliki jadwal baru: "Ritual Penyiraman Teh Basi Melati Berjamaah di Bawah Sinar Bulan Purnama". Pasokan Jamu Segar Bugar kembali melimpah. Keluhan-keluhan aneh sirna, digantikan oleh perdebatan sengit tentang merek teh melati mana yang menghasilkan jamur terbaik. Saya, Barnaby Kliwon, mencatat semua ini dalam bab terbaru Babad Desa Rumput Sehat, dengan judul "Kearifan Lokal Mengalahkan Sains (Lagi)". Budi Cepirit hanya bisa menghela napas, kembali menekuni koleksi tutup botol limunnya, mungkin sambil berpikir betapa rumitnya hidup hanya demi secangkir jamu dan betapa rumput bisa lebih menuntut daripada editor koran lokal. Dan Pegal Linu? Kucing itu hanya meregangkan badan, seolah berkata, "Sudah kubilang, kan?"
+
+---
+**Illustration:** "A whimsical scene in a Javanese village square under a bright full moon. Villagers in traditional attire are performing a synchronized ritual: solemnly pouring stale jasmine tea from various teapots onto small, pampered patches of grass. One fussy patch of grass has a tiny sign next to it reading 'Only Premium Stale Tea, Please'. A skeptical young man watches from the side, shaking his head while sorting bottle caps. A philosophical-looking cat observes everything from a rooftop."

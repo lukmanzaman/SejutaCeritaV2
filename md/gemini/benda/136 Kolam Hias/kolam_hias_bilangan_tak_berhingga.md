@@ -1,0 +1,45 @@
+# Kolam Pak Pardi Mengandung Angka
+
+## Tentang Tetangga dan Teori Bilangan Ikan
+
+Saya punya tetangga. Namanya Pak Pardi. Secara umum, beliau adalah spesimen pensiunan yang cukup standar: rambutnya lebih banyak menghiasi bahu jaketnya daripada kepalanya, kacamatanya tebal seperti dasar botol soda, dan hobinya berkebun serta, yang paling penting untuk cerita ini, memelihara kolam hias di halaman belakang rumahnya. Kolam itu sendiri, harus saya akui, cukup indah. Airnya jernih (sebagian besar waktu), ada teratai yang mekar dengan enggan, dan tentu saja, ikan koi. Banyak ikan koi. Sangat, sangat banyak. Di sinilah masalah dimulai. Bukan masalah besar seperti invasi alien atau pajak properti yang naik lagi, tapi jenis masalah kecil yang mengganggu seperti kerikil di sepatu atau lagu dangdut yang terngiang-ngiang di kepala saat rapat penting.
+
+Masalahnya adalah jumlah ikan koi di kolam Pak Pardi. Saya, Budi, sebagai tetangga yang baik (baca: sedikit usil dan punya terlalu banyak waktu luang), pernah mencoba menghitungnya. Sekali waktu, saat menyiram tanaman dekat pagar, saya menghitung ada dua belas ekor. Ukuran bervariasi, warna juga, tapi jelas dua belas. Besoknya, iseng lagi, saya hitung lagi. Tiga belas. Aneh, pikir saya, mungkin ada yang sembunyi kemarin. Lusa, angkanya empat belas. Seminggu kemudian, saat Pak Pardi sedang khusyuk memberi makan remah roti (yang menurut ahli koi adalah tindakan barbarisme nutrisi), saya menghitung lagi dengan saksama. Hasilnya: sebelas. Sebelas! Ke mana tiga ekor lainnya pergi? Dimakan kucing? Menguap bersama air kolam? Memutuskan pindah ke selokan karena bosan dengan filosofi hidup Pak Pardi?
+
+Yang lebih aneh adalah Pak Pardi sendiri. Beliau sering terlihat duduk di tepi kolam, bukan dengan pancing atau buku teka-teki silang, melainkan dengan buku catatan tebal bersampul kulit imitasi yang kusam dan pensil yang diraut sangat runcing. Beliau akan menatap ikan-ikan itu dengan intensitas seorang ahli bedah saraf yang sedang mempelajari tumor otak langka, sambil bergumam hal-hal seperti, "Ah, konvergensi yang menarik pagi ini," atau "Hmm, densitas probabilitasnya sedikit menyimpang di kuadran tiga." Saya pernah bertanya apa yang beliau lakukan. Jawabannya adalah penjelasan lima belas menit tentang "dinamika fluida non-linear dalam sistem akuatik terbatas yang dipengaruhi oleh variabel stokastik semi-deterministik," yang intinya, sejauh yang bisa saya tangkap, adalah beliau sedang... mengamati ikannya. Sangat mengamati.
+
+## Algoritma Kecurigaan dan Filter Air yang Mencurigakan
+
+Kecurigaan saya mulai tumbuh subur seperti jamur di musim hujan. Tidak mungkin ikan bisa muncul dan menghilang begitu saja, kecuali jika mereka punya agen perjalanan antar-dimensi atau semacamnya (ide yang saya buang karena terlalu tidak masuk akal, bahkan untuk standar Pak Pardi). Teori saya mulai berkembang:
+1.  **Ilusi Optik:** Pak Pardi, yang dulunya katanya dosen matematika (meskipun universitas mana selalu jadi misteri), mungkin memasang proyektor holografik canggih di dasar kolam.
+2.  **Ikan Robot:** Ikan-ikan itu bukan ikan sungguhan, melainkan drone bawah air mini yang dikendalikan Pak Pardi dari buku catatannya itu. Mungkin untuk memata-matai tetangga? Atau hanya untuk pamer teknologi?
+3.  **Sekte Matematika:** Pak Pardi adalah anggota kultus rahasia yang memuja bilangan prima atau konstanta Pi, dan ikan-ikan itu adalah bagian dari ritual kompleks yang melibatkan pengorbanan... atau mungkin hanya perhitungan.
+
+Situasi memanas ketika saya melihat Pak Pardi memasang alat baru di dekat pompa filter kolamnya. Alat itu tampak seperti persilangan aneh antara router Wi-Fi kuno, alat pembuat kopi, dan sesuatu yang mungkin Anda temukan di laboratorium Frankenstein versi hemat anggaran. Kabel-kabel menjuntai darinya ke dalam kolam dan ke sebuah antena parabola kecil yang diarahkan, entah kenapa, ke menara BTS terdekat. Ini semakin memperkuat teori saya. Jelas ada teknologi yang terlibat!
+
+Suatu sore, kesempatan emas datang. Pak Pardi masuk ke dalam rumah untuk menjawab telepon (yang deringnya terdengar seperti kombinasi alarm kebakaran dan lagu tema serial detektif tahun 70-an), meninggalkan buku catatan keramatnya tergeletak di kursi lipat di tepi kolam. Dengan jantung berdebar seperti genderang perang suku pedalaman, saya menyelinap mendekat. Saya membuka halaman acak. Isinya? Bukan daftar nama anggota sekte atau skema drone ikan. Melainkan halaman demi halaman berisi rumus-rumus yang tampak lebih rumit daripada instruksi perakitan furnitur Swedia, diagram panah yang bercabang seperti silsilah kerajaan Eropa yang rumit, dan istilah-istilah seperti "Atraktor Aneh Lorenz dalam Ekosistem Koi", "Simulasi Monte Carlo untuk Perilaku Makan Ikan", dan "Optimalisasi Jumlah Sirip Menggunakan Algoritma Genetika (Hipotesis)". Saya menutup buku itu dengan perasaan lebih bingung dan sedikit mual.
+
+## Penjelasan yang Seharusnya Tidak Membuat Lebih Bingung
+
+Akhirnya, saya tidak tahan lagi. Saya harus tahu. Dengan keberanian yang dipinjam dari dua cangkir kopi kental, saya mendatangi Pak Pardi yang sedang asyik menyolder sesuatu di alat aneh dekat filternya.
+"Pak Pardi," kata saya, berusaha terdengar santai padahal suara saya sedikit bergetar. "Soal ikan-ikan di kolam Bapak..."
+Pak Pardi mendongak, kacamatanya melorot sedikit di hidungnya. "Ah, Budi! Tertarik dengan proyek kecil saya?"
+"Proyek?"
+"Iya," katanya, sambil menunjuk ke kolam dengan ujung solder (untungnya sudah dingin). "Saya sedang mencoba membuat model visual *real-time* dari konsep himpunan tak berhingga Cantor. Lebih spesifiknya, Aleph-null."
+Saya hanya bisa melongo. "Dengan... ikan koi?"
+"Tentu saja!" serunya antusias. "Lihat, ikan-ikan ini (ada dua puluh tiga ekor, ngomong-ngomong, yang asli) berperilaku cukup acak. Saya hanya menambahkan sedikit 'input' eksternal." Beliau menepuk alat aneh itu. "Ini mengambil data dari berbagai sumber – pola cuaca lokal dari stasiun meteorologi mini saya di atap, fluktuasi indeks harga saham gabungan secara *real-time*, bahkan data sentimen dari tagar #KolamHias di media sosial – lalu menerjemahkannya menjadi stimulus mikro subliminal untuk ikan-ikan ini."
+"Stimulus?"
+"Getaran frekuensi rendah, perubahan arus air minor, pelepasan feromon sintetis dalam dosis nano. Cukup untuk memengaruhi pola renang kolektif mereka. Nah, algoritma di buku catatan saya itu memproses pola renang ini dan... yah, sederhananya, ini menciptakan ilusi optik-kinetik yang membuat jumlah ikan *tampak* berfluktuasi secara acak mendekati pola distribusi tertentu yang secara teoritis bisa meluas hingga tak terhingga jika input datanya cukup kompleks dan waktunya cukup lama!" Beliau tersenyum bangga. "Jumlahnya tidak benar-benar tak berhingga, tentu saja. Itu konyol. Ini hanya simulasi. Visualisasi. Seni matematika!"
+
+Saya berdiri di sana, mencoba memproses informasi itu. Jadi... tidak ada holografik? Tidak ada robot? Tidak ada sekte? Hanya... matematika terapan yang sangat, sangat berlebihan pada ikan koi yang tidak menaruh curiga? Buku catatan itu bukan kitab ritual, tapi log algoritma. Alat aneh itu bukan senjata rahasia, tapi modem data super kompleks. Jumlah ikan yang berubah-ubah itu... memang begitu cara kerjanya.
+
+## Secangkir Teh dan Rencana Siput Berikutnya
+
+Pak Pardi, melihat wajah saya yang mungkin mirip orang tersedak konsep abstrak, menepuk bahu saya. "Jangan terlalu dipikirkan, Budi. Ini hanya hobi. Mau masuk minum teh? Saya baru beli biskuit jahe."
+Saya menatap kolam itu lagi. Ikan-ikan itu berenang dengan tenang. Mungkin ada dua puluh tiga ekor. Atau dua puluh empat? Atau sebelas? Entahlah. Tiba-tiba rasanya tidak penting lagi. Yang penting adalah saya butuh aspirin.
+"Terima kasih, Pak," kata saya. "Tapi saya harus... menyiram tanaman."
+"Baiklah," kata Pak Pardi riang. "Kalau begitu, saya akan lanjut. Proyek berikutnya adalah melatih populasi siput kebun di halaman belakang untuk memodelkan dimensi-dimensi tersembunyi dalam teori M-string. Seharusnya menarik!"
+Saya bergidik membayangkan siput-siput bergerak dalam pola sebelas dimensi di petak bunga marigold saya. Saya berbalik dan berjalan cepat menuju keamanan rumah saya yang normal dan membosankan, memutuskan bahwa beberapa misteri di dunia ini, terutama yang melibatkan tetangga pensiunan dan matematika tingkat tinggi, lebih baik dibiarkan tak terpecahkan. Atau setidaknya, tidak dihitung ikannya.
+
+---
+**Illustration:** "A bewildered man in a typical suburban dad outfit peering suspiciously over a fence at his elderly neighbor, who is wearing thick glasses and happily soldering a bizarre contraption made of old modem parts and coffee maker pieces next to a garden pond full of koi fish swimming in impossibly complex, fractal-like patterns. The neighbor is holding a thick, leather-bound notebook filled with insane mathematical formulas. The overall mood is brightly lit suburbia meets mad science, comedic and slightly absurd."

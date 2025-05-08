@@ -1,0 +1,46 @@
+# Kegemilangan Batu di Bawah Cahaya Menyiksa
+
+## Kompetisi yang Sedikit Terlalu Terang
+
+Di kota metropolis yang lebih terkenal karena kemacetan lalu lintas abadi dan misteri hilangnya kaus kaki kiri secara massal daripada apresiasi seni pahatnya, sebuah acara tahunan yang unik selalu berhasil menarik perhatian—meskipun sebagian besar perhatian itu berupa kernyitan dahi dan gumaman, "Apa lagi sekarang?" Acara ini adalah "Kontes Ukir Marmer Spektakuler di Bawah Sorotan Cahaya Membara", atau KUMBANG SORGA, singkatan yang tidak ada hubungannya dengan serangga atau surga, tetapi diciptakan oleh panitia yang kehabisan ide setelah rapat maraton selama 17 jam yang hanya menghasilkan tiga keputusan: jenis biskuit untuk rapat berikutnya, warna taplak meja (diputuskan krem pudar, setelah perdebatan sengit), dan nama kontes tersebut.
+
+Protagonis kita yang malang dalam kekacauan terorganisir ini adalah Bonifasius "Boni" Sudiro, seorang pria paruh baya dengan kecenderungan untuk berkeringat deras saat memikirkan pilihan kata yang tepat dan memiliki koleksi pahat yang lebih terawat daripada kehidupan sosialnya. Boni adalah pemahat marmer tradisional. Dia suka bentuk-bentuk klasik, proporsi yang harmonis, dan marmer yang tidak mencoba membutakannya dengan pantulan cahaya yang ganas. Sayangnya untuk Boni, KUMBANG SORGA adalah antitesis dari semua yang dia hargai.
+
+Peraturan utama kontes ini sederhana namun membingungkan: para peserta diberi sebongkah marmer Carrara kualitas terbaik—yang harganya mungkin cukup untuk membeli sebuah pulau kecil di negara yang ekonominya sedang goyah—dan waktu delapan jam untuk memahatnya. Namun, penilaiannya bukan berdasarkan keindahan pahatan, makna filosofis, atau bahkan kemiripan dengan objek apa pun di alam semesta yang dikenal. Tidak, penilaian utama didasarkan pada "Interaksi Dramatis antara Karya dan Cahaya Lampu Sorot". Secara spesifik, lampu sorot berkekuatan industri yang biasanya digunakan untuk menerangi stadion sepak bola atau, dalam keadaan darurat, mengusir gerombolan ngengat raksasa mutan.
+
+## Arena Berkilau dan Para Pesertanya
+
+Arena kontes adalah sebuah lapangan luas yang lantainya, ironisnya, terbuat dari beton kusam. Di tengahnya, panggung-panggung kecil didirikan untuk setiap peserta, masing-masing dilengkapi dengan sebongkah marmer putih bersih dan satu lampu sorot raksasa yang dioperasikan oleh teknisi berseragam perak mengkilap bernama Cahyo Luminar. Cahyo adalah seorang profesional sejati; dia bisa mengatur sudut dan intensitas lampu sorot dengan presisi mikrometer, seolah-olah hidupnya bergantung pada apakah bayangan di bawah hidung patung jatuh tepat 3,7 derajat ke kiri atau tidak.
+
+Peserta tahun ini adalah kumpulan yang beragam seperti isi laci dapur yang tidak pernah dirapikan. Ada seorang seniman konseptual bernama Nebula Vektor yang menyatakan bahwa dia tidak akan menyentuh marmernya sama sekali, karena "ketiadaan tindakan adalah pernyataan artistik tertinggi tentang potensi tak terbatas batu tersebut," sebuah penjelasan yang disambut dengan anggukan serius oleh beberapa penonton berkacamata tebal dan dengusan samar dari Boni. Ada juga Guntur Perkasa, mantan binaragawan yang memutuskan beralih ke seni pahat setelah cedera otot bisep yang membuatnya tidak bisa lagi mengangkat beban seberat kulkas kecil; pendekatannya adalah memukul marmer sekeras mungkin dan berharap sesuatu yang artistik muncul.
+
+Dan tentu saja, ada Boni, yang berdiri terpaku di depan bongkahan marmernya, menatap lampu sorot dengan tatapan ngeri seolah-olah itu adalah mata Sauron yang sedang mencari cincinnya. Keringat sudah mulai membasahi dahinya, bukan karena panas (meskipun lampu sorot itu memang memancarkan panas yang cukup untuk melelehkan lilin dari jarak sepuluh meter), tetapi karena tekanan ekspektasi yang absurd.
+
+## Seni di Bawah Tekanan Foton
+
+Juri utama, Nyonya Agripina Bluster-Hamilton—seorang wanita sosialita dengan tumpukan rambut yang menentang gravitasi dan kecintaan pada perhiasan yang bisa menyilaukan pilot pesawat terbang—duduk di singgasananya yang ditinggikan, mengamati para peserta melalui kacamata opera berlapis emas. Dia terkenal karena komentarnya yang samar dan sering kali tidak relevan. "Ah, lihatlah bagaimana cahaya itu *memeluk* sudut marmer itu!" serunya pada satu titik, menunjuk ke arah bongkahan Nebula Vektor yang belum tersentuh. "Sungguh berani! Sungguh minimalis!"
+
+Boni mencoba mengabaikan kekacauan di sekitarnya dan fokus pada pekerjaannya. Dia memutuskan untuk memahat bentuk klasik: sebuah vas bunga sederhana. Mungkin jika dia membuatnya cukup halus, pantulan cahayanya akan terlihat... dramatis? Dia mulai bekerja, suara pahatnya yang beradu dengan marmer tenggelam dalam dengungan lampu sorot dan sesekali pekikan Nyonya Agripina ("Oh, Guntur sayang, percikan marmer itu begitu... *ekspresif*!").
+
+Setiap beberapa menit, Cahyo Luminar akan mendekati lampu sorot Boni, menyetelnya sedikit, bergumam tentang "sudut insiden optimal" dan "dispersi lumen", lalu mundur dengan puas, meninggalkan Boni yang semakin silau dan bingung. Pada satu titik, lampu sorot itu begitu terang sehingga Boni bersumpah dia bisa melihat struktur atom di permukaan marmer, yang sama sekali tidak membantu proses pemahatan.
+
+Kekacauan mulai terjadi. Guntur Perkasa, dalam usahanya untuk membuat "pernyataan kuat", secara tidak sengaja memukul marmernya terlalu keras, mengirimkan serpihan seukuran kepalan tangan terbang melintasi arena dan nyaris mengenai tumpukan rambut Nyonya Agripina. Nebula Vektor mulai bermeditasi di depan marmernya, mengklaim bahwa dia sedang "berkomunikasi dengan esensi batu melalui frekuensi cahaya". Sementara itu, Boni, yang mencoba membuat lekukan halus pada bibir vasnya, terpeleset karena keringat di tangannya, dan pahatnya menggores permukaan marmer dengan garis zig-zag yang dalam dan jelek.
+
+"Oh, tidak," desah Boni, menatap bencana kecil di depannya. Vas bunganya sekarang memiliki codet yang membuatnya terlihat seperti baru saja kalah dalam perkelahian di bar.
+
+## Wahyu yang Menyilaukan
+
+Saat Boni meratapi kegagalannya, Cahyo Luminar melakukan penyesuaian terakhir pada lampu sorotnya. Dia memutarnya sedikit ke kiri, menaikkan intensitasnya beberapa tingkat, dan tiba-tiba, sesuatu yang aneh terjadi. Cahaya yang sangat terang itu mengenai goresan zig-zag Boni dengan sudut yang tepat, memantul dan memproyeksikan pola cahaya yang rumit ke dinding di belakang panggung. Pola itu... entah bagaimana... terlihat persis seperti siluet anjing pudel kesayangan Nyonya Agripina, Fifi La Pooch, yang sedang memakai topi pesta kecil.
+
+Nyonya Agripina terkesiap, menjatuhkan kacamata operanya. "Astaga!" serunya, suaranya bergetar karena emosi. "Lihat! Lihatlah keajaiban itu! Seniman ini... Tuan Sudiro... dia tidak hanya memahat marmer, dia telah memahat *cahaya itu sendiri*! Dia menangkap jiwa Fifi ku dalam permainan foton yang sublim!"
+
+Seluruh arena terdiam, semua mata tertuju pada proyeksi pudel cahaya di dinding dan Boni yang berdiri membeku, mulutnya sedikit terbuka, pahat masih di tangannya. Nebula Vektor berhenti bermeditasi, Guntur Perkasa berhenti memukul marmernya, dan bahkan Cahyo Luminar tampak sedikit terkejut, meskipun dia dengan cepat mengembalikan ekspresi profesionalnya yang datar.
+
+"Sebuah mahakarya interaksi dramatis!" pekik Nyonya Agripina, berdiri dan bertepuk tangan dengan antusias. "Sungguh jenius! Pemenangnya jelas!"
+
+Boni hanya bisa menatap kosong saat Nyonya Agripina menyerbu panggung, memeluknya erat (meninggalkan sedikit aroma parfum mahal dan hairspray di bajunya), dan menyatakan kemenangannya. Hadiahnya, ternyata, bukanlah uang atau piala, tetapi kehormatan untuk menjadi pemahat resmi patung marmer seukuran aslinya untuk Fifi La Pooch, yang akan diterangi secara permanen oleh lampu sorot pribadi sumbangan dari Cahyo Luminar.
+
+Saat Boni dibawa pergi oleh panitia yang gembira, masih dalam keadaan syok, lampu sorot di atas panggungnya yang kosong secara tidak sengaja bergeser sedikit, menyinari seekor kecoa yang kebetulan lewat. Untuk sesaat, bayangan kecoa itu terpampang raksasa di dinding, tampak megah dan mengancam seperti monster film kaiju, sebelum Cahyo dengan sigap mematikannya, mengakhiri hari yang sangat aneh dan sangat terang itu. Boni hanya bisa berharap memahat pudel akan lebih mudah daripada memahat cahaya secara tidak sengaja. Setidaknya, dia pikir, pudel tidak memantulkan cahaya begitu menyilaukan. Atau mungkin dia salah. Dengan KUMBANG SORGA, siapa yang tahu?
+
+---
+**Illustration:** "A flustered, sweaty man in a sculptor's apron (Bonifasius 'Boni' Sudiro) staring in bewildered horror at a jagged scratch on his simple marble vase sculpture, while a ridiculously powerful spotlight beams down, casting an accidental, yet perfect, silhouette of a poodle wearing a party hat onto the wall behind him. In the background, an eccentric socialite judge (Nyonya Agripina) gasps dramatically, dropping her opera glasses, and a stoic technician (Cahyo Luminar) meticulously adjusts the spotlight controls nearby. The scene is chaotic yet brightly lit."

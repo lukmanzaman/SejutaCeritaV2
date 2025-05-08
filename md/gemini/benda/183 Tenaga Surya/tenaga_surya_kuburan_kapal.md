@@ -1,0 +1,42 @@
+# Cahaya Terakhir di Dermaga Karat
+
+## Mengenai Tempat yang Sengaja Dilupakan Matahari
+
+Ada sebuah tempat di pesisir yang peta-peta modern cenderung abaikan, bukan karena tidak penting, tetapi lebih karena para kartografer merasa sedikit malu untuk mengakuinya. Tempat itu bernama Jangkar Senja Lestari, sebuah nama yang terdengar jauh lebih puitis daripada kenyataannya, yang pada dasarnya adalah sebuah teluk berlumpur tempat kapal-kapal datang untuk menghembuskan napas terakhir mereka yang berbau oli dan garam. Ini adalah kuburan kapal, namun dengan sentuhan ironi birokratis yang hanya bisa dibayangkan oleh komite yang terlalu banyak minum kopi tanpa kafein.
+
+Perbedaan utama Jangkar Senja Lestari dengan kuburan kapal biasa adalah obsesinya pada energi terbarukan, khususnya tenaga surya. Setiap bangkai kapal yang tiba di sini, dari kapal tongkang reyot hingga feri penumpang yang pernah gagah, segera dipasangi panel surya. Lusinan panel berkilauan menempel canggung di dek-dek yang miring, menara komando yang berkarat, dan bahkan cerobong asap yang sudah lama dingin. Tujuannya, menurut brosur resmi yang dicetak di atas kertas daur ulang yang mencurigakan, adalah untuk "menetralkan jejak karbon anumerta kapal" dan "memanen foton terakhir sebagai penghormatan pada lautan." Kebanyakan orang yang bekerja di sana menduga tujuannya lebih kepada agar seseorang di kantor pusat bisa mendapatkan bonus akhir tahun karena terlihat peduli lingkungan.
+
+## Seorang Pria dan Secangkir Teh Tawar
+
+Barnaby Crumble adalah pria yang ditugaskan mengawasi operasi sehari-hari di Jangkar Senja Lestari. Bukan karena dia memiliki kualifikasi khusus dalam bidang perkapalan, energi surya, atau bahkan pengelolaan pemakaman, tetapi lebih karena dia adalah satu-satunya kandidat yang tidak tertawa terbahak-bahak selama wawancara kerja ketika konsep "jejak karbon anumerta" dijelaskan. Pekerjaan Barnaby sebagian besar terdiri dari duduk di kabin portabel yang menghadap ke teluk, minum teh yang rasanya seperti air bekas mencuci kaus kaki, dan mengisi formulir dalam rangkap tiga yang tampaknya tidak pernah dibaca siapa pun.
+
+Atasannya adalah seorang wanita bernama Cordelia Witherwind, Kepala Divisi Inisiatif Hijau Pasca-Operasional, yang berkomunikasi secara eksklusif melalui memo internal yang ditulis dengan jargon lingkungan yang begitu padat sehingga Barnaby curiga memo itu sendiri dapat digunakan sebagai kompos. Cordelia sangat percaya pada kekuatan simbolis panel surya tersebut. "Setiap foton yang kita tangkap, Barnaby," tulisnya dalam salah satu memo, "adalah sebuah bisikan harapan ke alam semesta, sebuah permintaan maaf kecil dari industri maritim." Barnaby lebih khawatir tentang kemungkinan panel-panel itu jatuh menimpa seekor camar yang tidak menaruh curiga.
+
+## Ketika Keheningan Mulai Bersuara (dan Berkedip)
+
+Selama berbulan-bulan, panel surya itu hanya duduk di sana, tampak sama tidak bergunanya dengan layar datar di kapal selam. Mereka mengkilap di bawah sinar matahari, memberikan kontras surealis dengan karat dan pembusukan di sekelilingnya. Barnaby mengabaikannya, sama seperti ia mengabaikan sebagian besar hal lain dalam hidupnya.
+
+Lalu, hal-hal aneh mulai terjadi. Awalnya hanya suara-suara kecil: bunyi 'klang' logam samar dari arah kapal tanker tua, atau desisan singkat seperti radio rusak dari kapal keruk yang setengah tenggelam. Barnaby menyalahkannya pada angin, atau pasang surut, atau imajinasinya yang terlalu aktif akibat teh tawar.
+
+Kemudian, lampu navigasi di tiang kapal pukat yang sudah puluhan tahun tidak berlayar mulai berkedip-kedip lemah di malam hari, memancarkan pola titik dan garis yang jika diterjemahkan, tampaknya berarti "BUTUH LEBIH BANYAK IKAN ASIN." Di kapal lain, sebuah derek kargo tua tiba-tiba berputar beberapa derajat ke kiri setiap pukul tiga sore, seolah mencoba melambai pada matahari terbenam. Puncaknya adalah ketika klakson kabut sebuah kapal feri raksasa, yang seharusnya sudah mati total, mulai membunyikan nada tunggal yang melengking setiap kali awan menutupi matahari, seolah-olah kapal itu sedang mengeluh kedinginan.
+
+Barnaby, yang awalnya menganggap ini sebagai gangguan minor, mulai curiga. Dengan enggan, ia meninggalkan kabinnya dan memanjat ke salah satu bangkai kapal terdekat, sebuah kapal kontainer bernama 'The Ponderous Pachyderm'. Kabel-kabel menjuntai di mana-mana, beberapa terhubung dari panel surya ke terminal listrik yang seharusnya sudah mati, yang lain hanya berakhir di genangan air asin. Tampaknya, dalam semangat efisiensi biaya yang keliru, panel-panel itu dipasang menggunakan sistem perkabelan asli kapal yang sudah lapuk. Sinar matahari yang ditangkap tidak hanya "menetralkan karbon" secara simbolis; ia secara harfiah menghidupkan kembali bagian-bagian acak dari kapal-kapal mati ini, seperti versi maritim yang sangat lamban dan membosankan dari cerita Frankenstein.
+
+## Percakapan yang Lebih Padat dari Lumpur Teluk
+
+Dengan perasaan campur aduk antara ngeri dan geli, Barnaby mengirim memo (dengan enggan menggunakan formulir standar B-7a: Laporan Anomali Energi Tak Terduga) kepada Cordelia Witherwind. Dia menjelaskan situasinya sebaik mungkin, menghindari kata-kata seperti "bencana" atau "kegilaan total" dan memilih frasa yang lebih netral seperti "aktivitas kelistrikan sporadis yang tidak terjadwal."
+
+Balasan Cordelia datang dua hari kemudian, ditulis dengan tinta hijau di atas kertas beraroma pinus. "Barnaby yang terhormat," tulisnya, "Sungguh berita yang menggembirakan! Ini jelas merupakan manifestasi dari 'Simbiosis Tekno-Ekologis' yang telah lama kami teorikan! Arwah kapal-kapal ini, yang diberdayakan oleh energi matahari murni, mulai berkomunikasi dengan kita! Saya sarankan Anda mulai mendokumentasikan 'lagu' klakson kabut itu. Mungkin itu adalah kunci untuk memahami bahasa lumba-lumba, atau semacamnya. Teruskan kerja bagusmu!" Terlampir adalah formulir baru (F-12c: Log Komunikasi Interspesies Berbasis Foton) yang harus diisi setiap jam.
+
+Barnaby menatap memo itu, lalu ke arah teluk di mana lampu navigasi kapal pukat kini berkedip-kedip dengan pola yang mencurigakan mirip irama lagu pop murahan dari tahun 80-an. Dia menghela napas panjang, aroma lumpur dan keputusasaan memenuhi paru-parunya.
+
+## Anti-Klimaks yang Dapat Diprediksi
+
+Potensi bencana yang dibayangkan Barnaby – mungkin semua kapal menyalakan mesin mereka secara bersamaan dan mencoba berlayar ke daratan, atau panel surya itu meledak dalam pertunjukan cahaya yang spektakuler namun sia-sia – tidak pernah terwujud. Sebaliknya, suatu sore yang mendung, seekor burung pelikan yang tampak bosan memutuskan untuk membangun sarang di atas kotak persimpangan utama di 'The Ponderous Pachyderm'. Dalam prosesnya, ia secara tidak sengaja memutuskan beberapa kabel penting dengan paruhnya yang besar.
+
+Seketika, keheningan yang sebenarnya turun kembali ke Jangkar Senja Lestari. Lampu-lampu berhenti berkedip, klakson terdiam, derek berhenti bergerak. Satu-satunya suara adalah deburan ombak yang malas dan teriakan camar yang sesekali terdengar. Panel surya itu kembali menjadi ornamen yang tidak berguna di atas besi tua, hanya mengkilap kosong di bawah langit kelabu.
+
+Barnaby melihat pelikan itu terbang menjauh, sepotong kabel menjuntai dari paruhnya. Dia mengangkat bahu. Setidaknya dia tidak perlu lagi mengisi Log Komunikasi Interspesies Berbasis Foton. Dia kembali ke kabinnya, menyeduh secangkir teh tawar lagi, dan mulai mengisi formulir Laporan Insiden Kerusakan Fauna (Formulir P-3x), bertanya-tanya apakah ada kolom untuk "Pelaku: Pelikan yang Tampak Bosan." Dunia terus berputar, atau setidaknya, air pasang terus naik dan turun di kuburan kapal yang ditenagai matahari namun kini kembali gelap itu.
+
+---
+**Illustration:** "A wide, slightly high-angle shot of a muddy ship graveyard filled with massive, rusting ship hulks. The absurd element: gleaming, modern solar panels are haphazardly bolted onto the decaying decks and bridges of the ships. In the foreground, a small, dilapidated portable cabin sits on stilts, with a lone, weary-looking man in slightly rumpled work clothes (Barnaby) staring out the window at the bizarre scene, holding a chipped mug. A single pelican is flying away in the distance, carrying a piece of wire in its beak. The overall mood is grey, damp, and comically bleak, emphasizing the contrast between high-tech idealism and decaying reality."

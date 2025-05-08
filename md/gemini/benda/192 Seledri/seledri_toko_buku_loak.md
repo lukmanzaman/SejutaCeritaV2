@@ -1,0 +1,80 @@
+# Balada Seledri Kuantum di Lorong Aksara Usang
+
+Pak Juminten, pemilik Toko Buku Loak "Aksara Usang" di sudut Kota Rengginang yang selalu berdebu, memiliki filosofi sederhana tentang hidup dan perbukuan: keduanya sama-sama cenderung menumpuk di sudut dan dilupakan, kecuali jika ada diskon besar-besaran atau kebetulan sampulnya menarik. Tokonya adalah labirin sempit yang dijejali rak-rak reyot, berbau kertas tua dan sedikit aroma misterius kapur barus yang entah berasal dari mana. Pelanggan tetapnya bisa dihitung dengan jari tangan seorang penebang kayu yang kurang berhati-hati, kebanyakan terdiri dari mahasiswa sastra yang mencari edisi langka puisi Chairil Anwar atau pensiunan guru yang bernostalgia dengan buku pelajaran ejaan lama. Bisnis, terus terang saja, lebih lesu daripada semangat tim sepak bola lokal setelah kalah adu penalti.
+
+Suatu Selasa pagi yang gerah, ketika lalat-lalat berdansa waltz di udara pengap tokonya, seorang wanita berpenampilan unik melangkah masuk. Namanya Bu Retno, setidaknya begitu yang tertera pada kartu nama berbahan daun lontar kering yang ia sodorkan. Pakaiannya adalah kombinasi antara kebaya encim dan jaket astronot usang, lengkap dengan kacamata berlensa tebal yang satu sisinya retak membentuk pola nebula kecil. Di tangannya, bukan tas jinjing biasa, melainkan seikat seledri yang hijauannya begitu pekat dan batangnya gemuk montok, seolah baru saja dipetik dari taman firdaus versi vegetarian.
+
+Bu Retno tidak banyak bicara. Ia menatap berkeliling dengan intensitas seorang ahli fisika kuantum yang sedang mencari partikel Tuhan di antara tumpukan novel picisan. Setelah beberapa menit hening yang hanya dipecah oleh dengungan samar kulkas tua Pak Juminten di belakang (yang isinya lebih banyak botol kosong daripada makanan), Bu Retno menunjuk ke rak paling pojok, tempat buku-buku filsafat berdebu meringkuk pasrah.
+
+"Saya ambil semua pamflet pemikiran filsuf minor abad ke-18 itu," katanya dengan suara serak, seolah tenggorokannya terbiasa melantunkan mantra daripada memesan es teh. "Sebagai gantinya," ia mengangkat sebatang seledri yang paling subur dari ikatannya, "ini untuk Anda."
+
+Pak Juminten mengerjap. Ia terbiasa dengan tawar-menawar aneh – pernah ada yang menukar novel detektif dengan sekantong kerupuk kulit – tapi seledri? Untuk sekumpulan pamflet filsafat langka yang mungkin bisa dijual ke kolektor dengan harga lumayan? "Maaf, Bu," Pak Juminten memulai, mencoba bersikap sopan, "tapi saya lebih butuh uang tunai, atau mungkin… voucer belanja supermarket?"
+
+Bu Retno tersenyum tipis, senyum yang menyimpan lebih banyak rahasia daripada arsip intelijen negara. "Ini bukan seledri biasa, Pak. Ini… Seledri Kuantum." Ia meletakkan batang seledri itu di atas meja kasir yang penuh coretan nomor telepon tak dikenal. Batang seledri itu tampak bergetar sangat halus, mengeluarkan dengungan rendah yang nyaris tak terdengar, seperti dengkuran kucing kosmik. "Jaga baik-baik. Ia akan memilih takdirnya sendiri."
+
+Tanpa menunggu jawaban, Bu Retno mengumpulkan pamflet-pamflet filsafat itu, memasukkannya ke dalam tas kain bergambar diagram atom yang rumit, lalu melangkah keluar toko, meninggalkan Pak Juminten yang termangu menatap sebatang sayuran hijau di atas mejanya.
+
+## ## Kegemparan Sayuran di Rak Sastra
+
+Awalnya, Pak Juminten menganggap Bu Retno hanya seorang eksentrik lokal. Kota Rengginang memang punya beberapa. Ada Pak Bejo yang yakin bisa berkomunikasi dengan tiang listrik, atau Mbah Sri yang merajut syal sepanjang jalan tol. Seledri Kuantum? Mungkin hanya istilah Bu Retno untuk seledri organik super premium. Ia mengangkat bahu, meletakkan seledri itu di dekat tumpukan buku diskon, berniat membawanya pulang untuk campuran sup nanti malam.
+
+Namun, keanehan mulai terjadi. Sore itu, ketika Pak Juminten sedang menyortir novel roman remaja, ia mendengar suara berisik dari arah rak sastra klasik. Bukan suara tikus atau kecoa (mereka punya jadwal sendiri, biasanya setelah toko tutup). Tapi suara buku-buku yang bergeser pelan, *kresak-kresek*, seolah sedang mengatur ulang posisi mereka. Dengan curiga, ia mendekat.
+
+Buku-buku di rak itu, yang tadinya tersusun acak sesuai tinggi dan warna sampul, kini tertata rapi berdasarkan… tema keterasingan protagonis? "Sang Alkemis" karya Paulo Koelho (atau parodinya yang entah bagaimana bisa ada di situ, "Sang Alkemis KW Super") kini bersebelahan dengan "Orang Asing" Camus dan catatan harian seorang nelayan yang kapalnya karam di pulau tak berpenghuni. Di rak lain, buku-buku tentang perjalanan waktu tersusun kronologis berdasarkan tahun penerbitan, bukan alfabetis. Dan di tengah-tengah kekacauan teratur itu, duduk dengan tenang di atas tumpukan buku diskon tadi, adalah Seledri Kuantum. Batangnya sedikit lebih tegak, daunnya seolah berkilau puas.
+
+Pak Juminten menelan ludah. Mungkin ia hanya kelelahan. Mungkin debu buku sudah merasuki otaknya. Ia mencoba mengembalikan buku-buku itu ke posisi semula, berdasarkan sistem pengarsipan pribadinya yang lebih mirip teori chaos daripada katalog perpustakaan. Tapi begitu ia berbalik, buku-buku itu mulai bergeser lagi, pelan tapi pasti, kembali ke tatanan tematik aneh mereka. Seledri itu seolah menjadi dirigen tak terlihat bagi orkestra sunyi pergeseran literatur.
+
+"Baiklah, Seledri," gumam Pak Juminten pada sayuran itu. "Kau boleh mengatur rak sastra klasik. Tapi jangan sentuh bagian komik silat, itu wilayah sakralku." Seledri itu tidak merespon, hanya berdengung lebih pelan, seolah sedang mempertimbangkan permintaan tersebut.
+
+Hari berikutnya, keanehan berlanjut. Seorang pelanggan datang mencari buku resep masakan Padang. Pak Juminten, yang biasanya butuh waktu setengah jam untuk menemukan bagian kuliner di antara tumpukan biografi politisi, hanya perlu bertanya pada udara kosong, "Di mana buku resep Padang?" Sesaat kemudian, sebuah buku resep bersampul kusam meluncur perlahan dari rak paling atas, mendarat dengan lembut tepat di depan kaki pelanggan yang terkejut. Seledri Kuantum di meja kasir tampak sedikit layu, seolah baru saja mengerahkan energi.
+
+Berita tentang "Toko Buku Ajaib Pak Juminten" mulai menyebar dari mulut ke mulut, atau lebih tepatnya, dari bisik-bisik penasaran ke gosip heboh di grup WhatsApp ibu-ibu kompleks. Orang-orang mulai berdatangan, bukan hanya untuk mencari buku, tapi juga untuk menyaksikan keajaiban kecil itu. Ada yang meminta dicarikan buku panduan merakit perabotan Swedia yang hilang instruksinya, ada yang mencari puisi cinta untuk pacar yang sedang marah, bahkan ada yang iseng bertanya di mana letak kunci motornya yang hilang. Anehnya, seringkali ada petunjuk halus – sebuah buku tentang detektif swasta jatuh, atau halaman kamus yang terbuka pada kata "garasi". Semua keajaiban kecil ini selalu diiringi dengungan lembut dari arah meja kasir, tempat Seledri Kuantum bertakhta.
+
+## ## Fraksi Seledri dan Teori Konspirasi Sastra
+
+Tentu saja, popularitas mendadak ini membawa masalah baru. Toko "Aksara Usang" yang tadinya sepi kini ramai oleh pengunjung yang lebih tertarik pada fenomena seledri daripada khazanah literasi yang ditawarkannya. Pak Juminten, yang pada dasarnya adalah seorang introvert yang lebih nyaman berbincang dengan karakter fiksi daripada manusia sungguhan, merasa kewalahan.
+
+Lebih buruk lagi, muncul berbagai faksi dan teori konspirasi mengenai Seledri Kuantum. Ada "Kelompok Penyembah Batang Hijau" yang percaya seledri itu adalah artefak suci peninggalan peradaban Atlantis yang terdampar di pasar induk. Mereka sering datang membawa sesajen berupa pupuk organik dan air mineral murni dari tujuh sumber mata air (yang sebenarnya dibeli dari supermarket terdekat).
+
+Lalu ada "Aliansi Pemburu Resep Sup Sempurna". Mereka yakin Seledri Kuantum adalah kunci untuk menciptakan sup terenak sejagat raya. Setiap hari mereka datang membawa panci dan berbagai macam sayuran lain, berharap seledri itu akan memberikan ilham resep legendaris. Salah satu anggota paling gigih adalah Bu Laksmi, seorang pensiunan koki hotel bintang lima yang selalu membawa catatan detail tentang tingkat kerenyahan dan aroma seledri dari hari ke hari.
+
+Dan yang paling merepotkan adalah "Komunitas Pembaca Masa Depan". Mereka percaya seledri itu bisa memprediksi buku mana yang akan menjadi bestseller berikutnya, atau bahkan nomor undian berhadiah. Mereka sering terlihat berbisik-bisik di sudut toko, mencoba menafsirkan getaran atau perubahan warna daun seledri sebagai kode rahasia. Pak Juminten pernah memergoki salah satu dari mereka mencoba menempelkan stetoskop ke batang seledri.
+
+Di tengah hiruk-pikuk itu, Pak Juminten menemukan sebuah buku tua berdebu di rak paling bawah, yang entah bagaimana luput dari penataan ulang oleh Seledri Kuantum. Judulnya: "Hortikultura Interdimensional: Panduan Praktis Menanam Sayuran dari Dimensi Lain". Sampulnya bergambar brokoli yang tampak memiliki kesadaran sendiri dan wortel yang tumbuh membentuk spiral galaksi. Penulisnya bernama Dr. Phileas Fogon (nama yang terdengar mencurigakan seperti parodi ilmuwan gila). Salah satu babnya membahas tentang *Apium Gravitonium*, atau yang deskripsinya sangat mirip dengan Seledri Kuantum: sayuran yang mampu memanipulasi medan probabilitas lokal dan memiliki ketertarikan khusus pada pola informasi kompleks, seperti yang ditemukan dalam teks tertulis. Buku itu menjelaskan bahwa sayuran semacam itu biasanya digunakan oleh pustakawan antar-dimensi untuk mengelola arsip yang kacau. Buku itu juga memperingatkan agar tidak meninggalkannya di dekat sumber energi yang tidak stabil atau novel-novel dengan plot yang terlalu rumit, karena bisa menyebabkan "anomali naratif".
+
+"Anomali naratif?" gumam Pak Juminten, menatap Seledri Kuantum yang kini tampak sedikit lebih besar dari kemarin. "Apa maksudnya itu?"
+
+Sebuah ide iseng terlintas di benaknya. Ia mengambil novel detektif paling rumit yang ia miliki – sebuah kisah tentang pembunuhan di kereta api antargalaksi dengan tujuh belas tersangka yang semuanya kembar identik – dan meletakkannya tepat di sebelah seledri itu. Seledri itu berdengung lebih keras. Lampu bohlam di atas meja kasir berkedip-kedip. Selama beberapa detik, semua buku di toko itu seolah bergetar serempak. Lalu, hening. Tidak terjadi apa-apa. Pak Juminten mengangkat bahu. Mungkin buku "Hortikultura Interdimensional" itu hanya fiksi ilmiah murahan.
+
+## ## Klimaks Krispi dan Resolusi Renyah
+
+Beberapa hari kemudian, situasi mencapai puncaknya. Persaingan antar faksi semakin memanas. Kelompok Penyembah Batang Hijau menuduh Aliansi Pemburu Resep Sup Sempurna mencoba "menculik" seledri untuk eksperimen kuliner mereka. Komunitas Pembaca Masa Depan mengklaim telah berhasil menerjemahkan dengungan seledri menjadi prediksi harga saham teknologi. Toko buku Pak Juminten berubah menjadi medan perdebatan absurd yang lebih sengit daripada diskusi panel filsafat di televisi larut malam.
+
+Puncaknya terjadi pada suatu Sabtu sore yang mendung. Bu Laksmi, didorong oleh keputusasaan karena belum juga menemukan resep sup legendaris, mencoba menyuap Pak Juminten dengan sepanci rendang buatannya yang terkenal se-Kota Rengginang agar diizinkan "berkonsultasi privat" dengan seledri. Sementara itu, pemimpin Kelompok Penyembah Batang Hijau, seorang pemuda berambut gimbal bernama Argo, sedang melakukan ritual aneh dengan membakar dupa beraroma cendana di depan meja kasir. Di sudut lain, anggota Komunitas Pembaca Masa Depan sedang berdebat sengit tentang apakah perubahan warna sedikit kekuningan di ujung daun seledri menandakan jatuhnya pasar obligasi atau hanya karena kurang disiram.
+
+Di tengah kekacauan itu, tiba-tiba Bu Retno muncul kembali, sama misteriusnya seperti saat pertama kali datang. Ia tidak lagi membawa ikatan seledri, melainkan sebuah sangkar burung kosong yang terbuat dari logam aneh berwarna pelangi.
+
+"Waktunya sudah tiba," kata Bu Retno, suaranya tetap serak namun penuh otoritas. Ia berjalan lurus ke meja kasir, mengabaikan kerumunan yang terdiam kaget.
+
+Seledri Kuantum itu tampak merespon kedatangan Bu Retno. Ia bergetar hebat, dengungannya kini cukup keras untuk menyaingi suara kipas angin gantung yang berderit. Daun-daunnya berkilauan dengan cahaya hijau lembut.
+
+"Terima kasih telah menjaganya, Pak Juminten," kata Bu Retno sambil tersenyum tipis ke arah Pak Juminten. "Eksperimen penempatan sementara ini cukup berhasil. Ia telah mengkatalog ulang sebagian besar koleksi Anda berdasarkan relevansi tematik sub-atomik. Cukup efisien, meskipun seleranya pada fiksi detektif agak dipertanyakan."
+
+Ia kemudian dengan hati-hati mengambil Seledri Kuantum itu dan meletakkannya ke dalam sangkar burung pelangi. Begitu seledri masuk, sangkar itu mengeluarkan bunyi *klik* lembut dan cahaya hijau meredup.
+
+"Tunggu!" seru Argo dari Kelompok Penyembah. "Anda mau membawanya ke mana?"
+"Apa resep supnya?" teriak Bu Laksmi panik.
+"Bagaimana dengan prediksi lotere minggu depan?" tanya seseorang dari Komunitas Pembaca Masa Depan.
+
+Bu Retno menoleh ke kerumunan. "Oh, ini? Ini hanya prototipe awal *Quantum Celery Organizing Lattice* (QCOL). Agak tidak stabil. Kami sedang mengembangkan versi baru yang bisa menangani hingga sepuluh ribu judul per nanodetik dan tidak terlalu terobsesi dengan keterasingan protagonis." Ia menepuk sangkar burung itu. "Ia akan kembali ke departemen Litbang Hortikultura Interdimensional untuk beberapa penyesuaian. Mungkin akan ditugaskan ke perpustakaan arsip pajak galaksi Bima Sakti selanjutnya, di sana tantangannya lebih besar."
+
+Sebelum ada yang sempat bertanya lebih lanjut, Bu Retno mengangguk sekali lagi pada Pak Juminten, lalu berjalan keluar toko dan menghilang di tikungan jalan, seolah tidak pernah ada.
+
+Kerumunan itu terdiam, bingung. Tanpa Seledri Kuantum, toko buku itu kembali terasa… normal. Hening. Berdebu. Buku-buku di rak sastra klasik tetap pada posisi tematik aneh mereka, sebagai pengingat bisu akan kehadiran sayuran ajaib itu. Buku resep Padang tetap di tempatnya yang mudah dijangkau. Buku "Hortikultura Interdimensional" masih tergeletak di rak bawah.
+
+Pak Juminten menghela napas panjang, campuran antara lega dan sedikit kecewa. Ia menatap ke tempat seledri itu tadi berada. Lalu ia teringat sesuatu. Novel detektif antargalaksi dengan tujuh belas tersangka kembar identik yang ia letakkan di sebelah seledri beberapa hari lalu. Ia mengambil buku itu. Anehnya, buku itu terasa lebih tipis. Ia membukanya. Halaman-halamannya kini sebagian besar kosong, kecuali satu kalimat di halaman terakhir: "Pelakunya adalah kepala pelayan droid nomor 7, yang motifnya terlalu rumit untuk dijelaskan dalam kerangka naratif linear ini. PS: Sup seledri memang enak."
+
+Pak Juminten tersenyum kecil. Anomali naratif, rupanya. Setidaknya, misteri pembunuhan itu terpecahkan, meskipun dengan cara yang paling absurd. Ia kembali ke kursinya di belakang meja kasir, mengambil buku catatan lamanya, dan mulai menulis: "Memoar Pemilik Toko Buku dan Seledri yang Terlalu Cerdas". Mungkin ini saatnya ia menulis bestseller-nya sendiri. Toko "Aksara Usang" kembali tenang, namun entah kenapa, debu di udara terasa sedikit lebih berkilau dari biasanya.
+
+---
+**Illustration:** "A slightly overwhelmed middle-aged Indonesian man, Pak Juminten, standing behind the dusty counter of his crammed used bookstore 'Aksara Usang'. On the counter sits a single, absurdly vibrant, thick stalk of celery (Seledri Kuantum) that seems to glow faintly green. Around him, eccentric customers are visible: one woman in a mix of traditional kebaya and a worn astronaut jacket (Bu Retno) examining philosophy pamphlets, another older woman (Bu Laksmi) holding a cooking pot expectantly towards the celery, and a young man with dreadlocks (Argo) attempting to offer organic fertilizer to the celery. Books on the shelves behind Pak Juminten are subtly rearranging themselves into weird thematic piles. The overall atmosphere is cluttered, dusty, yet strangely magical and humorous."

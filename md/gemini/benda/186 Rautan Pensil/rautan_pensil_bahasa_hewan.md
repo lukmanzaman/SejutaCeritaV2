@@ -1,0 +1,44 @@
+# Benda Tumpul Penguak Rahasia Fauna
+
+## Prosedur Operasional Standar Untuk Kekacauan
+
+Barnaby Pootle bukanlah tipe orang yang menyambut kejutan. Kejutan, dalam kamus hidupnya yang disusun rapi berdasarkan abjad dan diberi kode warna, biasanya berarti formulir baru yang harus diisi, prosedur yang direvisi tanpa pemberitahuan memadai, atau, yang paling parah, perubahan mendadak pada jadwal minum teh sore. Jadi, ketika paket misterius tanpa alamat pengirim yang jelas mendarat di mejanya yang sudah penuh sesak dengan tumpukan kertas "URGENT" (tanggal kedaluwarsa tiga minggu lalu), reaksi pertamanya adalah kecurigaan mendalam, diikuti oleh keinginan kuat untuk mengabaikannya sampai paket itu secara ajaib menghilang atau ditelan oleh tumpukan dokumen lain.
+
+Paket itu berbentuk kubus kecil yang anehnya terasa berat. Dibungkus kertas cokelat kusam yang sepertinya pernah digunakan untuk membungkus ikan, atau mungkin dokumen rahasia negara yang sangat membosankan. Setelah melalui pergulatan batin selama kurang lebih tujuh belas menit – waktu yang cukup untuk mempertimbangkan setidaknya empat skenario terburuk melibatkan bom surat atau langganan majalah paksa – Barnaby dengan enggan membukanya.
+
+Di dalamnya, terbungkus serbuk gergaji yang berbau samar seperti pinus dan kekecewaan, adalah sebuah rautan pensil. Bukan sembarang rautan pensil, tentu saja. Benda itu terbuat dari logam kusam yang tidak dikenal, mungkin perpaduan timah dan ambisi yang gagal. Ada beberapa tombol kecil dan dial dengan simbol-simbol yang tidak menyerupai huruf atau angka yang dikenal Barnaby, lebih mirip coretan iseng alien yang sedang bosan menunggu pesawat antariksanya diperbaiki. Satu-satunya instruksi yang menyertainya adalah secarik kertas menguning yang bertuliskan: "Gunakan Hanya Dengan Batang Grafit Spesifikasi: Dedalu-Menangis. Hasil Mungkin Bervariasi. Tidak Ada Pengembalian Dana."
+
+"Dedalu-Menangis?" gumam Barnaby. Kedengarannya seperti nama band folk yang gagal atau penyakit tanaman yang sangat menyedihkan. Dia hampir saja melemparkannya ke laci "Barang Aneh yang Mungkin Berguna Suatu Hari Nanti (Tapi Kemungkinan Besar Tidak)", ketika matanya menangkap sebatang pensil tua yang tergeletak di dasar laci tersebut. Pensil itu sudah bersamanya selama bertahun-tahun, hadiah kenang-kenangan dari konferensi manajemen arsip yang membosankan di tahun 1998. Warnanya hijau pucat, dan ada ukiran kecil pohon dedalu di ujungnya. "Kebetulan yang sangat tidak masuk akal," pikir Barnaby, sebuah frasa yang sering muncul di benaknya saat berhadapan dengan dunia.
+
+Dengan perasaan campur aduk antara rasa ingin tahu dan firasat buruk (rasio 30:70), Barnaby memasukkan ujung pensil Dedalu-Menangis itu ke dalam lubang Rautan Auri-Sharpener 7X (nama yang dia karang sendiri karena tidak ada labelnya). Dia memutar engkol kecil di sampingnya. Alih-alih suara serutan kayu yang memuaskan, rautan itu mengeluarkan dengungan rendah dan serangkaian bunyi klik-klak ritmis, seperti mesin telegraf yang mencoba menyanyikan lagu tidur. Lampu kecil di salah satu dial berkedip hijau redup.
+
+Tidak terjadi apa-apa. Pensilnya memang menjadi lebih runcing, dengan presisi yang agak mengkhawatirkan. Barnaby mengangkat bahu. "Yah, setidaknya berfungsi sebagai rautan," katanya pada dirinya sendiri, mencoba menekan rasa kecewa karena tidak ada ledakan konfeti atau portal ke dimensi lain yang terbuka.
+
+## Dialog Burung Dara dan Keluhan Birokratis
+
+Saat itulah dia mendengarnya. Bukan suara dari dalam kepalanya, bukan halusinasi auditori yang disebabkan oleh terlalu banyak kafein dan keputusasaan kantor. Itu adalah suara dari luar jendela. Sekelompok burung dara yang biasanya hanya mengeluarkan bunyi "kurr-kurr" monoton kini terdengar... berbeda.
+
+"Saya tegaskan sekali lagi, Reginald," kata seekor dara dengan nada yang sangat mirip dengan Pak Henderson dari departemen Akunting, "bahwa remah roti di bawah bangku taman nomor tiga adalah wilayah teritorial saya sesuai dengan Memorandum Kesepahaman Dara Distrik Tengah pasal 7 ayat B. Setiap pelanggaran akan dicatat dan dilaporkan ke Komite Disiplin Keremahan."
+
+Dara lain, yang jelas-jelas adalah Reginald, menjawab dengan nada defensif yang sama menyebalkannya, "Lihat, Bartholomew, saya hanya melintas! Tidak ada niat untuk mengklaim. Lagipula, kualitas remah di sana menurun drastis sejak insiden 'roti gandum utuh' minggu lalu. Saya sudah mengajukan keluhan resmi, tentu saja."
+
+Barnaby membeku. Dia menoleh perlahan ke arah jendela. Burung-burung dara itu masih bertengger di langkan, mematuk-matuk tanah dengan cara yang sama seperti biasanya. Tapi suara percakapan birokratis yang absurd itu terus berlanjut. Dia mencoba fokus pada suara lain. Seekor kucing belang yang sedang tidur di atas tong sampah di seberang jalan tiba-tiba mendengkur keras, yang diterjemahkan oleh otaknya (atau mungkin oleh rautan sialan itu) sebagai: "Agenda hari ini: tidur siang strategis pukul 14:00, dilanjutkan dengan evaluasi potensi gesekan perut pada manusia yang lewat pukul 16:30, dan diakhiri dengan sesi merenungkan ketidakadilan distribusi ikan tuna kalengan di alam semesta."
+
+Kepala Barnaby mulai pusing. Ini tidak mungkin. Rautan pensil? Bahasa hewan? Kedengarannya seperti plot novel fiksi ilmiah kelas tiga yang dia hindari di toko buku bekas. Namun, suara-suara itu begitu jelas, begitu... biasa saja dalam keanehannya.
+
+## Kegunaan Praktis yang Meragukan
+
+Selama beberapa hari berikutnya, Barnaby membawa Rautan Auri-Sharpener 7X dan pensil Dedalu-Menangisnya ke mana-mana, merautnya sedikit setiap kali dia merasa efeknya memudar (yang tampaknya terjadi setiap beberapa jam). Dunia berubah menjadi komedi situasi yang aneh dan melelahkan.
+
+Anjing-anjing di taman tidak lagi menggonggong riang; mereka berdebat sengit tentang siapa yang berhak mengendus tiang lampu tertentu ("Saya punya prioritas historis, Fido! Ayah saya mengendus tiang ini!") atau mengeluhkan kualitas camilan yang diberikan ("Biskuit bentuk tulang lagi? Tidak adakah inovasi di dunia ini?"). Semut-semut berbaris bukan karena insting, tetapi karena mengikuti memo internal tentang "Optimalisasi Jalur Pengangkutan Gula Butir Kuartal Keempat". Bahkan lalat yang berdengung di sekitar tempat sampah tampaknya sedang mendiskusikan pro dan kontra membusuknya kulit pisang versus inti apel.
+
+Barnaby mencoba menggunakan pengetahuan barunya untuk keuntungan. Dia mencoba menanyakan arah pada seekor burung camar ("Maaf, Bung, saya sedang sibuk memproses formulir klaim wilayah udara. Coba tanya merpati di blok sebelah, tapi jangan bilang saya yang menyuruh."). Dia mencoba mencari tahu nomor lotre yang menang dari seekor tikus got ("Nomor? Siapa yang punya waktu untuk nomor? Saya sedang dikejar tenggat waktu untuk menemukan sumber keju yang layak sebelum musim hujan tiba!").
+
+Ternyata, hewan-hewan sama membosankannya, sama birokratisnya, dan sama terobsesinya dengan hal-hal sepele seperti rekan-rekan kerjanya di kantor. Kemampuan memahami bahasa mereka bukanlah anugerah, melainkan kutukan yang memperluas cakupan keluhan dan perdebatan tak penting yang harus dia dengar setiap hari. Satu-satunya perbedaan adalah hewan-hewan ini memiliki bulu atau sisik.
+
+Suatu sore, saat sedang duduk di bangku taman, merenungkan ironi kosmik dari semua ini sambil mendengarkan dua tupai berdebat tentang prosedur penyimpanan kacang musim dingin yang benar, pensil Dedalu-Menangisnya patah. Ujungnya hancur menjadi serpihan grafit. Rautan itu mengeluarkan bunyi *bzzzt* sedih dan lampu hijaunya padam. Seketika, suara-suara itu lenyap. Burung dara kembali menjadi "kurr-kurr", anjing menggonggong tanpa subtitel, dan dunia kembali ke keheningan relatif yang membosankan.
+
+Barnaby merasakan gelombang kelegaan yang luar biasa. Dia memandang Rautan Auri-Sharpener 7X di tangannya. Tanpa pensil khusus itu, benda itu hanyalah seonggok logam aneh. Dia memasukkannya kembali ke dalam laci "Barang Aneh", kali ini dengan perasaan final. Mungkin beberapa misteri memang lebih baik dibiarkan tak terpecahkan, dan beberapa percakapan – terutama yang melibatkan keluhan birokrasi dari seekor burung dara – lebih baik tidak didengar sama sekali. Dunia sudah cukup rumit tanpa perlu tahu pendapat seekor kucing tentang kebijakan tuna kalengan global.
+
+---
+**Illustration:** "A bewildered office worker, Barnaby Pootle, sitting at his cluttered desk, holding a bizarre, metallic pencil sharpener that glows faintly green. Outside his window, pigeons dressed in tiny suits and ties are arguing over a breadcrumb, holding miniature briefcases. One pigeon points accusingly at another, while a third pigeon takes notes on a tiny clipboard. The overall mood is comically bureaucratic and absurd."

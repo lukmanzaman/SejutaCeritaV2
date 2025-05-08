@@ -1,0 +1,50 @@
+# Melodi Amfibi Penghasil Teh Chamomile
+
+## Kehidupan Tenang yang Terlalu Basah di Lubuk Licin
+
+Barnaby Buttercup memiliki hubungan yang rumit dengan tempat tinggalnya, Kota Lubuk Licin. Bukan karena kota itu buruk—udaranya segar (jika Anda tidak keberatan dengan aroma samar lumpur sungai), penduduknya ramah (selama Anda tidak mengkritik tim sepak bola lokal, "Sidat Perkasa"), dan pajaknya... yah, pajaknya ada. Masalah Barnaby lebih bersifat pribadi dan, terus terang, agak licin. Kota Lubuk Licin, sebagaimana namanya, memiliki obsesi kolektif yang nyaris patologis terhadap ikan sidat. Dan Barnaby, seorang pemain seruling dengan karier yang lebih stagnan daripada kolam sidat di musim kemarau, sangat, sangat tidak menyukai ikan sidat.
+
+Ironisnya, puncak kalender sosial Lubuk Licin adalah Festival Seruling Sidat Tahunan, sebuah acara yang menggabungkan dua hal yang paling dibenci Barnaby dalam satu akhir pekan yang penuh keriangan paksa dan aroma ikan yang mencurigakan. Tahun ini, Barnaby merasa lebih tertekan dari biasanya. Sewa apartemennya—yang secara kebetulan menghadap langsung ke Patung Sidat Raksasa di alun-alun kota—akan jatuh tempo, dan satu-satunya prospek pekerjaannya adalah menjadi peniup balon di pesta ulang tahun anak walikota, sebuah pekerjaan yang ia curigai hanya ditawarkan karena walikota kasihan padanya setelah insiden "Seruling Patah di Pertunjukan Bakat Kelurahan" tahun lalu.
+
+## Penemuan di Loteng yang Berdebu
+
+Dalam keadaan putus asa yang hanya bisa disaingi oleh seekor sidat yang mencoba memanjat air terjun kering, Barnaby memutuskan untuk membereskan loteng rumah warisan kakek buyutnya, berharap menemukan sesuatu yang berharga untuk digadaikan. Selain setumpuk majalah memancing kadaluwarsa dan koleksi perangko bergambar varietas kentang langka, ia menemukan sebuah kotak kayu reyot. Di dalamnya tergeletak sebuah seruling. Bukan seruling perak mengkilap impiannya, melainkan seruling kayu kusam yang tampak biasa saja, kecuali satu detail: ukiran kecil berbentuk ikan sidat yang tersenyum (atau mungkin menyeringai, sulit dibedakan pada ukiran sekecil itu) di dekat lubang tiupnya.
+
+Penasaran, dan karena tidak ada lagi yang bisa dilakukan selain menatap tagihan sewa dengan tatapan nanar, Barnaby mencoba meniupnya. Tidak ada suara merdu yang keluar, hanya bunyi *phwoot* yang menyedihkan, seperti seekor tupai yang bersin. Kecewa, ia membawanya ke tepi Sungai Licin—tempat paling sepi di kota, karena bahkan para pemancing fanatik pun enggan berlama-lama di sana akibat populasi nyamuk yang memiliki ambisi teritorial—untuk berlatih tanpa mengganggu Nyonya Grumpi, tetangganya yang alergi terhadap nada G kres.
+
+Ketika Barnaby meniup nada pertama yang sedikit lebih berhasil (sebuah C mayor yang agak goyah), sesuatu yang aneh terjadi. Air sungai yang tenang mulai beriak. Bukan riak biasa, tapi riak terkoordinasi. Dari kedalaman keruh muncul lusinan, kemudian ratusan, ikan sidat. Mereka tidak tampak marah atau lapar; mereka tampak... tertarik. Mereka berenang membentuk pola-pola geometris yang membingungkan, seolah sedang melakukan tarian air yang rumit diiringi musik seruling Barnaby yang pas-pasan. Barnaby berhenti meniup, kaget. Sidat-sidat itu berhenti bergerak, melayang-layang dengan ekspresi kosong (sejauh sidat bisa berekspresi). Dia meniup lagi. Mereka menari lagi. Ini aneh. Sangat aneh.
+
+## Teori Lendir dan Peringatan Misterius
+
+Kabar tentang "Pawang Sidat dari Sungai Licin" menyebar lebih cepat daripada gosip terbaru tentang perselingkuhan kepala pemadam kebakaran. Keesokan harinya, pintu apartemen Barnaby digedor oleh Profesor Quentin Quibble, kepala Departemen Studi Iktiologi Terapan Universitas Lokal Lubuk Licin (sebuah departemen yang, sejujurnya, hanya terdiri dari Profesor Quibble dan seekor ikan mas peliharaannya bernama Archimedes).
+
+"Anak muda!" seru Profesor Quibble, matanya berbinar di balik kacamata setebal dasar botol soda. "Fenomena yang luar biasa! Resonansi bio-akustik interspesies! Saya selalu menduga lendir *Anguilla sp.* memiliki properti piezoelektrik laten! Bayangkan potensinya! Pelumas instrumen musik organik! Bahan bakar alternatif berbasis lendir!" Profesor itu terus mengoceh tentang frekuensi harmonik dan matriks mukosa, sementara Barnaby hanya bisa mengangguk sopan, bertanya-tanya apakah lendir sidat bisa digunakan untuk membayar sewa.
+
+Namun, tidak semua orang antusias. Sore itu, saat Barnaby sedang merenungkan apakah melatih sidat untuk pertunjukan sirkus adalah jalur karier yang layak, ia didatangi oleh Agnes Periwinkle. Agnes adalah pensiunan pustakawan kota yang dikenal karena tatapan tajamnya dan kemampuannya untuk menemukan buku yang paling sulit dicari sekalipun (dan juga kemampuannya untuk membuat siapa pun merasa bersalah karena terlambat mengembalikan buku, bahkan jika mereka tidak pernah meminjamnya).
+
+"Barnaby," kata Agnes dengan suara pelan namun tegas, "Seruling itu. Jangan mainkan lagi di depan umum. Terutama jangan mainkan *melodi itu*."
+"Melodi apa?" tanya Barnaby bingung. Dia bahkan belum menemukan melodi yang benar-benar bisa dimainkannya dengan benar.
+"Kau akan tahu saat menemukannya," jawab Agnes misterius. "Ada keseimbangan yang rapuh di kota ini. Lebih rapuh dari ego seorang penyair lokal. Jangan ganggu." Dengan peringatan samar itu, Agnes berbalik dan pergi, meninggalkan Barnaby dengan lebih banyak pertanyaan daripada jawaban, dan perasaan tidak enak yang aneh, seperti baru saja menelan seekor sidat kecil secara tidak sengaja.
+
+Tergoda oleh potensi ketenaran (dan uang sewa) serta didorong oleh rasa ingin tahu yang dipicu oleh peringatan Agnes, Barnaby kembali ke loteng. Kali ini ia menemukan buku harian tua milik kakek buyutnya, Tobias Buttercup. Di antara catatan tentang cuaca dan keluhan tentang harga pupuk, terselip selembar kertas berisi notasi musik aneh dan resep berjudul: "Acar Timun Paling Fenomenal Se-Kabupaten (Diaktifkan oleh Getaran Sidat)". Resep itu penuh instruksi aneh seperti "rendam timun dalam air sungai yang telah diberkati oleh minimal selusin sidat yang beresonansi" dan "mainkan Melodi Harmonisasi Amfibi saat bulan purnama tepat di atas Pabrik Pengalengan Ikan". Ini dia! Melodi yang dimaksud Agnes! Kakeknya adalah seorang jenius kuliner eksentrik! Festival Seruling Sidat adalah kesempatannya!
+
+## Klimaks Berlendir dan Beruap
+
+Festival Seruling Sidat dimulai dengan kemeriahan yang biasa: parade kostum sidat, lomba makan pai sidat (sebuah pengalaman yang tidak direkomendasikan), dan tentu saja, kompetisi seruling utama. Barnaby, dengan seruling kakeknya dan catatan melodi acar di sakunya, naik ke panggung terapung di tengah sungai. Profesor Quibble berdiri di tepi sungai dengan alat pengukur lendir sidat buatannya. Agnes Periwinkle berdiri di antara kerumunan, menatap tajam.
+
+Barnaby menarik napas dalam-dalam dan mulai memainkan Melodi Harmonisasi Amfibi. Nada-nadanya aneh, meliuk-liuk seperti sidat itu sendiri. Dan seperti sebelumnya, sidat-sidat mulai berkumpul, kali ini dalam jumlah yang jauh lebih besar. Mereka berputar, meliuk, membentuk pusaran air kecil. Alat Profesor Quibble berbunyi bip dengan heboh. Kerumunan menahan napas. Apakah acar timun super akan muncul begitu saja dari udara?
+
+Saat melodi mencapai crescendo yang menusuk telinga, sesuatu memang terjadi. Tapi bukan acar. Seruling di tangan Barnaby mulai bersinar redup. Ukiran sidat kecil di ujungnya memancarkan cahaya hijau lembut. Kemudian, dari bawah panggung terapung, terdengar suara gemuruh pelan, diikuti semburan uap. Lantai panggung bergetar. Tanah di tepi sungai retak. Patung Sidat Raksasa di alun-alun kota tampak bergetar sejenak.
+
+Dari celah di bawah panggung, sebuah benda logam besar perlahan naik. Benda itu berkilauan, penuh pipa dan tombol, dan mengeluarkan suara mendesis yang menenangkan. Itu adalah... sebuah mesin pembuat teh otomatis model kuno yang luar biasa besar dan rumit.
+
+## Resolusi yang Menenangkan (dan Penuh Kafein)
+
+Keheningan yang canggung menyelimuti kerumunan, hanya dipecahkan oleh suara bip konstan dari alat Profesor Quibble dan desisan mesin teh raksasa. Agnes Periwinkle melangkah maju, tampak lega sekaligus sedikit kesal.
+
+"Tobias Buttercup," jelas Agnes kepada kerumunan yang bingung, "bukan hanya pembuat acar eksentrik. Dia adalah anggota terakhir Ordo Pelindung Mesin Teh Otomatis Kuno Lubuk Licin. Seruling itu adalah kuncinya. Frekuensi melodi itu, secara kebetulan, adalah kode aktivasi sonik untuk 'Bertha', mesin teh legendaris ini. Sidat-sidat itu?" Agnes mengangkat bahu. "Mereka hanya kebetulan menyukai frekuensi itu. Mungkin mengingatkan mereka pada suara induknya, atau semacamnya. Ikan sidat memang aneh."
+
+Resep acar itu, ternyata, hanyalah lelucon rumit Tobias untuk mengalihkan perhatian dari harta karun sebenarnya: pasokan teh chamomile berkualitas tanpa batas. Profesor Quibble, setelah kekecewaan singkat karena teori lendirnya runtuh, dengan cepat ditenangkan oleh secangkir teh panas yang diseduh sempurna oleh Bertha. Barnaby tidak menjadi maestro seruling sidat terkenal, tetapi dia menemukan kedamaian (dan solusi untuk masalah sewanya). Dia membuka "Kedai Teh Tenang Si Pawang Sidat", menyajikan teh chamomile terbaik di kabupaten, diseduh oleh mesin kuno yang diaktifkan seruling, sementara beberapa sidat sesekali mengintip dari sungai, mungkin berharap kecipratan sedikit teh. Festival Seruling Sidat tahun berikutnya memiliki tema baru: Teh dan Toleransi Amfibi.
+
+---
+**Illustration:** "A quirky, slightly bewildered man in a cheap suit (Barnaby) standing on a floating stage on a river, playing an old wooden flute. Hundreds of eels are swirling in complex geometric patterns in the water around him. In the background, a ridiculously oversized, steaming, retro-futuristic tea-making machine is dramatically emerging from beneath the stage. On the riverbank, a scientist-type character (Prof. Quibble) excitedly waves a bizarre gadget made of wires and test tubes, while an elderly librarian-type woman (Agnes) facepalms in resignation. The overall style is comical and absurd, reminiscent of quirky British humor."

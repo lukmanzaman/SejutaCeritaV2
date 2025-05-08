@@ -1,0 +1,50 @@
+# Cetak Ulang Kemarin Siang
+
+## Kedatangan Sang Desainer Grafis yang Agak Lembap
+
+Budi Santoso merasa seperti selembar kertas HVS yang baru saja keluar dari mesin fotokopi yang terlalu panas: sedikit melengkung di bagian tepi dan agak berbau ozon samar-samar. Ini adalah hari pertamanya di Percetakan Cetak Kilat Abadi, sebuah nama yang, Budi curigai, dipilih dengan tingkat ironi yang hanya bisa dicapai oleh orang yang sudah terlalu lama menghirup uap thinner. Tempat itu sendiri lebih mirip museum mesin industri yang sedang mengalami krisis paruh baya daripada bisnis yang berfungsi. Udara terasa berat oleh aroma tinta yang menusuk hidung, kertas tua yang lembap, dan sesuatu yang tak teridentifikasi yang mungkin saja merupakan sisa makan siang minggu lalu milik seseorang.
+
+"Selamat datang, Budi!" sambut Pak Hardiman, pemilik percetakan. Kacamata tebalnya bertengger di ujung hidung, membiaskan matanya hingga tampak seperti dua telur rebus yang terkejut. "Senang akhirnya ada darah muda di sini. Mesin-mesin ini kadang butuh sentuhan... yah, sentuhan apa saja sebenarnya." Volume suaranya naik turun tanpa pola yang jelas, membuat Budi harus terus menyesuaikan jarak agar tidak tuli mendadak atau malah tidak mendengar apa-apa sama sekali.
+
+Meja kerja Budi adalah sebuah artefak kayu solid yang permukaannya dipenuhi bekas gelas kopi dan goresan misterius, seolah-olah pernah digunakan sebagai landasan pendaratan darurat untuk pesawat model. Komputernya, meskipun relatif baru, sudah dilapisi debu halus yang sepertinya memiliki ambisi untuk membentuk peradaban sendiri. Di seberang ruangan, sebuah mesin cetak Heidelberg raksasa berwarna hijau lumut mendengkur seperti naga yang sedang bermimpi buruk, sesekali mengeluarkan bunyi dentang keras yang membuat Budi tersentak.
+
+## Sensasi Ganjil di Antara Tumpukan Brosur
+
+Pekerjaan pertama Budi adalah mendesain ulang brosur untuk seminar motivasi berjudul "Raih Sukses Sebelum Sarapan: Strategi Memenangkan Hari Bahkan Sebelum Menggosok Gigi". Kontennya penuh dengan jargon klise dan foto stok orang-orang tersenyum lebar sambil menunjuk grafik batang yang menanjak. Saat Budi mulai mengatur tata letak, sebuah perasaan aneh menyergapnya. Perasaan bahwa dia pernah melakukan ini sebelumnya. Persis seperti ini. Menggeser logo pembicara ke sudut kanan atas, memilih font "Impact" untuk judul (sebuah pilihan ironis, pikirnya), bahkan saat jarinya terpeleset di mouse dan secara tidak sengaja memperbesar foto pembicara hingga hanya hidungnya yang terlihat.
+
+"Deja vu," gumam Budi, mencoba mengabaikannya. Itu wajar, mungkin dia pernah mengerjakan proyek serupa sebelumnya. Tapi perasaan itu kembali beberapa jam kemudian, lebih kuat. Saat dia mengirim file ke mesin cetak yang dioperasikan oleh Mbak Sri – seorang wanita dengan efisiensi robotik dan tatapan mata yang bisa membekukan nitrogen cair – Budi merasa dia pernah berdiri di posisi yang sama persis, mendengar dengkuran mesin Heidelberg dengan ritme yang identik, bahkan mencium aroma samar roti bakar gosong dari pantry.
+
+Lalu terjadilah insiden kopi. Saat kembali ke mejanya, Budi menyenggol cangkirnya. Kopi panas tumpah, membentuk pola abstrak yang aneh di atas keyboard barunya. Sial. Tapi yang lebih sial lagi adalah perasaan menusuk bahwa dia *tahu* pola itu. Dia pernah melihat percikan kopi yang sama persis, di keyboard yang sama persis, di hari yang sama persis. Ini bukan lagi deja vu biasa. Ini seperti menonton siaran ulang hidupnya sendiri, tapi hanya bagian-bagian yang paling membosankan dan ceroboh.
+
+## Investigasi Pribadi di Lorong Berdebu
+
+Hari-hari berikutnya menjadi parade keanehan yang berulang. Budi mendengar Mbak Sri mengeluhkan kucing tetangganya yang hilang (lagi-lagi bernama "Pushy") dengan intonasi yang sama persis. Dia melihat Agus, sang kurir yang selalu tampak seperti baru saja dikejar sesuatu yang sangat cepat dan tidak terlihat, menabrak tumpukan kertas karton di tikungan koridor (lagi-lagi dengan seruan "Astaga Naga!" yang sama). Dia bahkan mendapati dirinya secara refleks menghindari lubang kecil di lantai dekat mesin fotokopi, lubang yang baru dia sadari keberadaannya kemarin, tapi entah bagaimana dia sudah tahu harus menghindarinya hari ini.
+
+Kecurigaan Budi mulai tumbuh liar seperti jamur di dinding kamar mandi yang jarang dibersihkan. Apakah ada kebocoran gas halus yang menyebabkan halusinasi ringan? Dia mencoba mengendus udara secara diam-diam, tapi hanya berhasil menarik perhatian Pak Hardiman yang kebetulan lewat. "Ada masalah, Budi? Mencium inspirasi?" tanya Pak Hardiman dengan volume yang tiba-tiba memekakkan telinga. Budi hanya bisa menggeleng kaku.
+
+Dia memutuskan untuk mengamati tersangka utama: mesin Heidelberg hijau lumut itu. Mesin itu tampak kuno, perkasa, dan sedikit mengancam, seperti pensiunan pegulat yang menyimpan banyak rahasia kelam. Setiap kali mesin itu beroperasi dengan kecepatan penuh, terutama saat mencetak pesanan dengan kombinasi warna tinta yang aneh (seperti magenta PMS 219 C dicampur dengan kuning stabilo untuk poster pesta disko lansia), Budi merasa gelombang deja vu-nya semakin kuat. Dia bahkan bersumpah melihat seekor lalat terbang dengan pola zig-zag yang sama persis melintasi ruangan dua kali dalam lima menit.
+
+Pencerahan datang secara tidak sengaja. Saat mencari stapler cadangan di laci meja Pak Hardiman yang reyot (dengan izin yang agak ambigu dari pemiliknya), Budi menemukan setumpuk kertas sketsa usang. Isinya bukan catatan keuangan atau daftar pelanggan, melainkan diagram-diagram aneh. Skema mesin Heidelberg itu ada di sana, tetapi tercampur aduk dengan gambar roda gigi jam kukuk, diagram sirkuit radio tabung, dan rumus-rumus fisika yang tampak seperti ditulis oleh seseorang yang belajar fisika dari buku komik. Di salah satu sudut kertas, ada catatan tulisan tangan: "Modifikasi Temporal Minor v. 0.7b - Hati-hati dengan Magenta!"
+
+## Magenta, Mesin Waktu, dan Misteri yang Terpecahkan (Secara Tidak Sengaja)
+
+Saat itu, pesanan super mendesak masuk: 500 poster untuk konser band death metal lokal bernama "Usus Terburai", dijadwalkan besok malam. Desainnya rumit, penuh warna hitam pekat, merah darah (tentu saja), dan, sialnya, aksen magenta PMS 219 C yang mencolok. Mbak Sri memasukkan data ke Heidelberg tua itu. Mesin mulai berderak, bergetar, dan mengeluarkan suara yang lebih mirip traktor sedang menuruni tangga daripada mesin cetak presisi.
+
+Dan kemudian terjadi. Dunia di sekitar Budi mulai "melompat". Agus sang kurir tiba-tiba muncul di pintu, membawa paket yang sama persis seperti lima menit lalu, mengucapkan "Paket untuk Cetak Kilat!" dengan nada yang sama, lalu menghilang, hanya untuk muncul lagi tiga puluh detik kemudian dengan paket dan ucapan yang sama. Mbak Sri, yang sedang mengencangkan baut di sisi mesin, menjatuhkan kunci inggrisnya. Benda itu berdentang di lantai. Lalu, seolah ditarik oleh benang tak terlihat, kunci inggris itu melompat kembali ke tangannya, dan dia menjatuhkannya lagi. Dengan dentang yang sama. Berulang kali. Kopi di cangkir Budi beriak aneh, seolah menolak hukum fisika dasar tentang permukaan cairan.
+
+Budi, dengan keberanian yang dipicu oleh kepanikan murni dan kafein, berlari menghampiri Pak Hardiman yang sedang asyik meniup debu dari sebuah trofi memancing tua. "Pak! Mesin itu! Dia... dia mengulang waktu!" seru Budi, menunjuk Heidelberg yang bergetar hebat.
+
+Pak Hardiman menurunkan trofinya, menatap mesin itu, lalu menatap Budi. Dia tidak tampak terkejut. Sama sekali. "Oh, si Heidy? Ya, kadang dia memang begitu kalau dipaksa kerja keras, apalagi pakai magenta itu," katanya dengan nada santai, seolah sedang membahas mesin pembuat kopi yang sedikit rewel. "Saya memodifikasinya sedikit dulu. Menambahkan semacam... fitur undo temporal. Praktis kalau ada salah cetak kecil, tinggal putar balik beberapa detik. Hemat kertas, kan?"
+
+Budi ternganga. Fitur undo temporal? Pada mesin cetak? "Tapi... ini kan mengacaukan segalanya, Pak!"
+
+"Ah, tidak juga," kata Pak Hardiman sambil berjalan santai ke arah mesin. Dia mengeluarkan gulungan plester hitam dari sakunya, merobek sepotong, dan menempelkannya dengan mantap ke salah satu roda gigi besar yang berputar liar. "Nah, ini biasanya cukup untuk menenangkannya selama beberapa minggu. Jangan terlalu khawatir. Anggap saja sebagai bonus pengalaman kerja yang unik."
+
+Ajaibnya, getaran mesin mereda. Agus berhenti muncul berulang kali di pintu (meskipun dia tampak sedikit bingung mengapa dia memegang tiga paket identik). Mbak Sri berhasil mempertahankan kunci inggrisnya. Kopi Budi kembali tenang. Deja vu itu lenyap seketika, meninggalkan Budi dengan perasaan lega yang aneh dan sedikit pusing.
+
+## Epilog: Menerima Absurditas Cetak
+
+Budi Santoso tidak jadi mengundurkan diri. Entah karena dia terlalu lelah untuk mencari pekerjaan baru, atau karena bagian kecil dari dirinya yang masokis merasa tertantang oleh lingkungan kerja yang secara harfiah dapat mengulang dirinya sendiri. Dia sekarang membawa buku catatan kecil, bukan untuk ide desain, tetapi untuk melacak setiap sensasi deja vu, sekecil apa pun. Hanya untuk memastikan dia tidak tanpa sadar terjebak dalam loop waktu abadi saat mencetak kupon diskon toko bangunan atau menu restoran pizza lokal. Bagaimanapun, seperti yang sering dikatakan Pak Hardiman dengan volume yang tak terduga, "Dalam dunia percetakan, Budi, kadang impresi kedua, ketiga, atau keempatlah yang benar-benar berarti." Budi tidak yakin apa maksudnya, tapi dia curiga itu ada hubungannya dengan plester hitam dan magenta PMS 219 C.
+
+---
+**Illustration:** "A frantic-looking young man in an office setting (Budi) staring wide-eyed at a ridiculously oversized, ancient green printing press (Heidelberg) that has cuckoo clock parts and old radio antennas haphazardly attached to it. Around the press, time seems to be glitching: a courier (Agus) is seen entering the door multiple times simultaneously, and a woman (Mbak Sri) is frozen mid-motion dropping the same wrench over and over. Coffee is splashing out of Budi's mug in an impossible physics-defying arc. The overall mood is chaotic, absurd, and slightly vintage."

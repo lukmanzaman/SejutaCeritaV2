@@ -1,0 +1,50 @@
+# Kelereng Kosmik dan Ensiklopedi Kucing Terbang
+
+### Sebuah Penemuan di Ambang Pintu dan Rak Berdebu
+
+Barnaby Buttercup adalah pria yang hidupnya berjalan di atas rel keteraturan yang begitu lurus dan datar, sehingga bisa digunakan sebagai alat waterpas kosmik. Sebagai pustakawan kepala (dan satu-satunya staf penuh waktu) di Perpustakaan Kota Lower Crumpling—sebuah bangunan megah bergaya Victoria yang lebih sering dikunjungi laba-laba daripada manusia—hari-harinya diisi dengan aktivitas mendebarkan seperti mengurutkan ulang kartu katalog yang tidak ada lagi yang menggunakan, atau berdebat sengit dengan debu mengenai supremasinya atas rak-rak buku fiksi ilmiah era 70-an. Satu-satunya percikan anomali dalam rutinitasnya adalah koleksi marmer pribadinya yang aneh, disembunyikan di laci meja paling bawah, bersebelahan dengan biskuit jahe darurat.
+
+Suatu Selasa pagi yang sama kelabunya dengan hari Senin dan Rabu sebelumnya, Barnaby menemukan dua benda aneh di depan pintu perpustakaan yang terkunci rapat. Pertama, sebuah marmer. Bukan sembarang marmer dari koleksinya yang sudah cukup eksentrik (termasuk satu yang diklaim terbuat dari air mata unicorn yang sedang flu), tapi marmer ini berbeda. Ukurannya sedikit lebih besar dari kelereng standar, warnanya berputar-putar seperti galaksi miniatur yang sedang mabuk, dan memancarkan kehangatan samar serta dengungan frekuensi rendah yang membuat gigi geraham Barnaby terasa gatal.
+
+Yang kedua adalah sebuah buku bergambar bersampul kulit imitasi berwarna hijau lumut. Judulnya, dalam huruf emas pudar, berbunyi: "Atlas Anatomi Hewan-Hewan Mustahil, Edisi Ketiga (Direvisi dengan Catatan Kaki Mengenai Kebiasaan Minum Teh Kucing Terbang)". Sampulnya menampilkan ilustrasi seekor kucing gemuk bersayap kelelawar sedang menyesap teh dari cangkir porselen mungil sambil melayang anggun di atas Pegunungan Alpen. Anehnya, buku ini tidak memiliki kartu katalog, stempel perpustakaan, atau jejak kepemilikan apa pun. Seolah-olah ia baru saja... muncul.
+
+### Getaran Aneh dan Ilustrasi yang Terlalu Hidup
+
+Barnaby, yang rasa ingin tahunya lebih besar dari rasa takutnya terhadap gangguan jadwal, membawa kedua benda itu ke mejanya. Ia meletakkan marmer berkilauan itu di atas tumpukan formulir permintaan buku antar-perpustakaan yang belum diproses (sejak tahun 1998). Setiap kali jemarinya menyentuh permukaan marmer yang hangat, ia merasakan sensasi aneh. Rak buku di ujung ruangan tampak sedikit bergoyang, seolah sedang menahan tawa. Jam dinding kakek di sudut, yang biasanya berdetak dengan ketukan monoton seorang birokrat yang bosan, tiba-tiba berdetak mundur tiga kali sebelum kembali normal. Schrödinger, kucing perpustakaan berbulu hitam legam dengan pandangan filosofis (dan kecenderungan tidur di atas kamus Latin), tampak berjalan menembus lemari arsip logam, meskipun Barnaby tidak sepenuhnya yakin apakah itu nyata atau hanya efek samping dari sandwich tuna makan siangnya.
+
+Penasaran, Barnaby membuka "Atlas Anatomi Hewan-Hewan Mustahil". Isinya jauh lebih aneh dari sampulnya. Halaman-halaman penuh dengan diagram detail yang rumit: struktur tulang Tupai Penjelajah Waktu (lengkap dengan kelenjar temporal), sistem pencernaan Cacing Tanah Pemintal Benang Emas (yang ternyata memetabolisme debu menjadi logam mulia), dan tentu saja, diagram aerodinamika Kucing Terbang Pengantar Surat (dengan penjelasan fisika kuantum tentang bagaimana kumis mereka berfungsi sebagai antena navigasi antar-dimensi). Ilustrasinya begitu hidup, begitu detail, hingga Barnaby hampir bisa mencium bau ozon samar dari halaman tentang Belut Listrik Pembuat Pelangi.
+
+Kemudian, sebuah pola mulai terbentuk di benak Barnaby yang biasanya terorganisir seperti lemari arsip. 'Pergeseran' realitas kecil yang ia rasakan saat menyentuh marmer itu... entah bagaimana terasa berhubungan dengan apa yang ia baca di buku. Ketika ia membaca bab berjudul "Konsekuensi Spasial Minor Akibat Dengungan Jangkrik Pelompat Dimensi", sudut tempat dinding bertemu langit-langit di kantornya tampak melengkung sesaat, seperti sedang mencoba melakukan peregangan yoga yang canggung. Saat ia mempelajari ilustrasi "Sistem Reproduksi Aseksual Jamur Bernyanyi", ia bersumpah mendengar nada seriosa samar dari ruang bawah tanah.
+
+"Hati-hati dengan batu bulat pengacau keseimbangan dan buku panduan yang berpura-pura jadi dongeng, anak muda!" Sebuah suara serak tiba-tiba menyela lamunannya. Nyonya Petunia Higgins, pelanggan tetap perpustakaan yang terkenal karena topi berhias replika buah-buahan tropis dan keyakinannya bahwa tanaman ficus di lobi memberinya nasihat investasi yang buruk, berdiri di depan mejanya. "Beberapa pintu sebaiknya dibiarkan tertutup, dan beberapa kelereng sebaiknya dibiarkan menggelinding ke selokan takdir!" katanya lagi, sebelum berbalik dan berjalan pergi sambil bergumam pada nanas plastik di topinya. Barnaby hanya bisa menganggapnya sebagai bagian dari pesona eksentrik Lower Crumpling.
+
+Didorong oleh rasa ingin tahu yang kini sebesar semangka (mungkin terpengaruh topi Nyonya Higgins), Barnaby memutuskan untuk melakukan eksperimen terkontrol. Ia menggenggam marmer kosmik itu di tangan kirinya dan membuka buku ke halaman Kucing Terbang Pengantar Surat. Dengan suara pustakawan terbaiknya, ia membaca keras-keras deskripsi tentang bagaimana kucing-kucing ini melipat ruang-waktu untuk mengirimkan paket penting antar-realitas.
+
+*Meooongg-SPLATT!*
+
+Tepat di atas kepalanya, terdengar suara mengeong yang memecah keheningan perpustakaan, diikuti oleh bunyi gedebuk lembut. Setumpuk surat jatuh dari langit-langit yang tampaknya padat, mendarat tepat di atas kepala Barnaby. Isinya: pemberitahuan pajak properti dari Westminster tahun 1789, salinan tulisan tangan resep kue jahe Ratu Victoria (dengan catatan "kurangi pala, terlalu pedas!"), dan undangan berbingkai emas ke pesta teh Mad Hatter ("Harap bawa teko sendiri, yang terakhir pecah").
+
+### Kucing, Kebocoran, dan Klarifikasi Kosmik
+
+"Dia benar-benar melakukannya," desah sebuah suara yang familier. Nyonya Higgins kembali, tapi kali ini tanpa senyum eksentriknya. Wajahnya serius, dan topi buahnya tampak sedikit layu. "Kau baru saja membuka saluran pengiriman antar-dimensi kelas tiga, Barnaby. Beruntung hanya surat, bukan gerombolan Penguin Perang dari Dimensi Beku."
+
+Ia melanjutkan dengan nada mendesak, "Perpustakaan ini bukan sekadar tempat buku berdebu, Barnaby. Ini adalah Simpul Realitas—titik tipis di mana jalinan alam semesta sedikit meregang. Para pustakawan di sini, termasuk kau sekarang, adalah penjaganya. Marmer itu adalah Stabilisator Probabilitas Dimensi Rendah, tugasnya menambal kebocoran kecil. Dan buku itu... itu Manual Lapangan untuk Menangani Kebocoran Realitas Minor. Seharusnya tidak pernah digunakan bersamaan, kecuali dalam keadaan darurat kosmik tingkat—"
+
+*Tap... tap... tap-tap-tap...*
+
+Suara ketikan tiba-tiba terdengar dari sudut ruangan. Mesin tik tua Remington milik perpustakaan, yang belum pernah digunakan sejak era disko, mulai mengetik sendiri. Di atas kertas gulung muncul kalimat: `NYONYA HIGGINS ITU SENDIRI ADALAH KEBOCORAN REALITAS MINOR, PRODUK SAMPINGAN DARI NOVEL DETEKTIF MURAHAN TAHUN 1932. DIA HANYA MENGULANG APA YANG DIA DENGAR DARI PENJAGA SEBELUMNYA.`
+
+Barnaby menoleh ke mesin tik, lalu ke Nyonya Higgins, yang mulai tampak transparan di bagian tepinya, lalu ke satu-satunya makhluk lain di ruangan itu. Schrödinger si kucing hitam menatap balik, matanya berkilat cerdas.
+
+*Tap-tap-tap...* Mesin tik melanjutkan. `YA, AKU. SIAPA LAGI YANG PUNYA WAKTU LUANG UNTUK MENGURUS KEKACAUAN MULTIDIMENSI DI ANTARA JADWAL TIDUR SIANG?`
+
+Ternyata, Nyonya Higgins adalah gema, karakter figuran yang tersedot ke realitas Lower Crumpling puluhan tahun lalu ketika seorang pustakawan magang ceroboh mencoba menggunakan Manual dan Stabilisator untuk mencari tahu akhir cerita novel detektif itu. Penjaga Simpul Realitas yang sebenarnya, selama ini, adalah Schrödinger. Tentu saja. Kenapa tidak terpikirkan?
+
+Dengan panduan ketikan telepati dari Schrödinger (yang ternyata sangat fasih dalam jargon teknis antar-planar), Barnaby belajar menggunakan marmer dan buku dengan benar. Marmer itu diarahkan ke anomali surat-menyurat di langit-langit, sementara buku dibuka ke halaman "Prosedur Penutupan Portal Darurat Skala Kecil". Dengan gumaman beberapa kata dalam bahasa yang terdengar seperti campuran Latin dan resep kue, serta sedikit bantuan getaran dari marmer, tumpukan surat itu tersedot kembali ke ketiadaan dengan bunyi *plop* yang memuaskan.
+
+Nyonya Higgins memudar sepenuhnya, hanya meninggalkan topi buahnya di lantai. Schrödinger melompat ke atas meja, mendengkur puas, lalu mulai menjilati cakarnya seolah tidak terjadi apa-apa.
+
+Barnaby Buttercup, pustakawan yang dulunya membosankan, kini adalah Penjaga Simpul Realitas (paruh waktu, tentu saja, masih ada buku yang harus dikembalikan). Marmer kosmik itu kini tersimpan aman di laci kaus kakinya yang berlubang, di sebelah biskuit jahe darurat (yang mungkin akan lebih sering dibutuhkan sekarang). Manual Lapangan diselipkan di rak paling belakang, di antara "Zen dan Seni Merajut Kaus Kaki" dan "Memahami Teori String Menggunakan Balon Binatang". Hidupnya mungkin masih penuh dengan kartu katalog, tapi setidaknya sekarang ada kemungkinan sesekali dikunjungi oleh Tupai Penjelajah Waktu yang tersesat. Dan itu, pikir Barnaby, jauh lebih menarik daripada berdebat dengan debu.
+
+---
+**Illustration:** "A slightly bewildered middle-aged librarian, Barnaby Buttercup, standing in a dusty old library. He's holding a swirling, galaxy-like marble in one hand and an oversized picture book titled 'Atlas of Impossible Animals' in the other. Above him, a fat, winged cat wearing tiny spectacles is awkwardly trying to sip tea from a floating teacup while dropping antique letters. In the corner, a black cat (Schrödinger) is calmly typing on an old typewriter with its paws, looking smug. The scene should feel whimsically chaotic and slightly absurd, in a cozy, vintage library setting."

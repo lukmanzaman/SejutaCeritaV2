@@ -1,0 +1,42 @@
+# Vertebra Serviks Mencari Kesejahteraan Finansial
+
+## Kehidupan Kantor dan Ketidaknyamanan Leher Kronis
+
+Bambang Supratman adalah spesimen manusia urban yang cukup standar: ia memiliki pekerjaan di gedung tinggi dengan jendela yang tidak bisa dibuka, alergi debu tungau yang misterius, dan keyakinan teguh bahwa kopi instan kantor sengaja dirancang untuk mempersingkat harapan hidup karyawan secara bertahap. Namun, yang membedakan Bambang dari kerumunan pekerja berdasi lainnya adalah obsesinya yang nyaris patologis terhadap kenyamanan tulang lehernya dan impian paralelnya akan kenaikan gaji di PT Sinar Suram Sejahtera, sebuah entitas korporat yang prosedur operasional standarnya tampak dirancang oleh komite birokrat yang sedang mabuk berat.
+
+Departemen Sumber Daya Manusia (atau lebih tepatnya, Departemen Sumber Malapetaka, menurut gosip di dispenser air) memiliki formulir pengajuan kenaikan gaji setebal novel perang Rusia, yang harus diisi rangkap tujuh menggunakan tinta dari cumi-cumi jenis tertentu yang hanya ditemukan di Palung Mariana saat bulan purnama. Ini, tentu saja, adalah langkah pertama. Langkah selanjutnya melibatkan serangkaian wawancara dengan manajer dari departemen yang sama sekali tidak relevan, tes psikologi yang mempertanyakan pilihan hidup Anda sejak taman kanak-kanak, dan pengorbanan simbolis berupa donat favorit Anda kepada Dewa Kertas Fotokopi. Singkatnya, lebih mudah menegosiasikan perdamaian dunia daripada meminta tambahan beberapa digit di slip gaji Bambang.
+
+## Investasi Ergonomis yang Berani
+
+Dalam keputusasaan yang hanya bisa dipahami oleh seseorang yang menghabiskan delapan jam sehari menatap spreadsheet anggaran yang depresif, Bambang melakukan investasi. Bukan saham, bukan properti, tetapi sebuah bantal leher. Bukan sembarang bantal leher, melainkan "NekoNyam™ 3000", sebuah mahakarya teknologi ergonomis asal Swedia (atau mungkin hanya dirakit di pabrik dekat Bekasi, brosurnya agak ambigu). Bantal ini dilapisi beludru sintetis yang terasa seperti bulu anak kucing yang baru dimandikan dan dilengkapi fitur bio-resonansi kuantum yang, menurut iklan daring yang sangat meyakinkan, mampu "menyelaraskan frekuensi serviks Anda dengan getaran kemakmuran universal". Atau setidaknya, membuatnya lebih mudah tidur di kereta komuter. Bambang lebih berharap pada efek kemakmuran universalnya.
+
+Hari pertama Bambang membawa NekoNyam™ 3000 ke kantor disambut dengan perpaduan antara rasa ingin tahu dan cemoohan halus. Rekan kerjanya, Susi Gempita, yang dikenal memiliki ambisi setajam sikutnya saat berebut lift, mendengus sinis. "Mau tidur, Bam? Atau lehermu akhirnya menyerah pada gravitasi?"
+
+Namun, perhatian yang paling tidak diinginkan datang dari Pak Broto, Kepala Divisi Inovasi Absurd dan Pengembangan Tidak Perlu. Pak Broto adalah pria paruh baya dengan kumis yang tampaknya memiliki kehidupan sendiri dan keyakinan fanatik bahwa postur tubuh yang benar adalah fondasi peradaban modern. "Ah, Bambang," katanya, matanya menyipit ke arah NekoNyam™ 3000. "Investasi yang menarik. Kau tahu, sudut kemiringan leher yang optimal dapat meningkatkan sinapsis neuron hingga 17,3 persen. Angka yang tidak bisa diabaikan dalam persaingan pasar global."
+
+Ada desas-desus yang beredar bahwa Pak Broto sendiri adalah seorang kolektor bantal leher antik, mulai dari penyangga leher Firaun hingga bantal tiup era disko, dan bahwa kenaikan gaji di divisinya bergantung pada apakah lengkungan leher karyawan beresonansi harmonis dengan dengkuran kucing Siam kesayangannya, Pangeran Fluffernutter III. Detail kecil ini, yang sering diabaikan Bambang, tersimpan di sudut pikirannya seperti remah biskuit di keyboard.
+
+## Bisikan Bantal dan Sabotase Kacang Polong
+
+Anehnya, NekoNyam™ 3000 mulai memberikan efek. Bambang merasa lebih segar, posturnya membaik, dan yang paling aneh, ia mulai mendengar... ide. Bukan suara gaib, lebih seperti bisikan samar di benaknya saat ia menyandarkan lehernya di bantal itu. Ide-ide strategi pemasaran yang melibatkan flamingo tiup, algoritma efisiensi yang didasarkan pada pola migrasi burung walet, dan slogan perusahaan baru: "PT Sinar Suram Sejahtera: Kami Mungkin Tidak Tahu Apa yang Kami Lakukan, Tapi Kami Melakukannya dengan Penuh Semangat!" Beberapa ide itu terdengar gila, beberapa lainnya... mungkin brilian? Atau mungkin hanya efek samping dari kurang tidur dan terlalu banyak kopi instan kantor. Narator cerita ini pun tidak yakin, jujur saja.
+
+Kesuksesan ergonomis Bambang tidak luput dari perhatian Susi Gempita. Suatu sore, setelah Bambang kembali dari toilet, NekoNyam™ 3000 terasa sedikit berbeda. Lebih... keras. Dan dingin. Setelah diselidiki, ia menemukan ritsleting tersembunyi di bagian belakang bantal telah dibuka, dan sebagian isian busa memorinya digantikan oleh sekantong kacang polong beku. Jejak sabotase Susi terlihat jelas, terutama karena dia terlihat menyeringai sambil memegang kemasan kosong kacang polong di dekat tempat sampah.
+
+## Klimaks di Ruang Rapat dan Kekuatan Getaran
+
+Hari penentuan tiba. Bambang dijadwalkan untuk presentasi pengajuan kenaikan gajinya di depan Pak Broto. Dengan NekoNyam™ 3000 melingkari lehernya seperti ular beludru peliharaan, Bambang memasuki Ruang Rapat Andromeda, sebuah ruangan yang terkenal karena proyektornya yang rewel dan kursi yang dirancang untuk menyebabkan sakit punggung permanen.
+
+Presentasi dimulai dengan cukup baik. Bambang memaparkan data, grafik, dan argumen logis dengan kegugupan yang terkendali. Pak Broto mendengarkan dengan ekspresi datar, sesekali mengelus kumisnya. Di saat genting, ketika Bambang hendak menyampaikan poin kuncinya, tangannya tanpa sengaja menekan tombol tersembunyi di NekoNyam™ 3000. Tombol bertuliskan "Pijat Super Intens - Gunakan dengan Hati-hati".
+
+Apa yang terjadi selanjutnya agak kabur. Bantal leher itu mulai bergetar dengan kekuatan yang setara dengan gempa bumi skala kecil lokal. Getaran itu menjalar ke seluruh tubuh Bambang, membuat suaranya bergetar tak terkendali. Grafik pai di layar proyektor mulai berputar liar seolah-olah sedang disko. Proyektor itu sendiri, terpengaruh oleh getaran meja, mulai mengarahkan sorotannya ke langit-langit, dinding, dan sesekali ke wajah Pak Broto yang terkejut.
+
+Namun, di tengah kekacauan itu, sesuatu yang aneh terjadi pada Pak Broto. Ekspresi terkejutnya perlahan berubah menjadi senyum tipis, lalu menjadi ekspresi ketenangan yang mendalam, seolah-olah ia baru saja mencapai pencerahan atau dosis teh chamomile lavender favoritnya bekerja lebih cepat dari biasanya. Getaran NekoNyam™ 3000, secara kebetulan kosmik yang absurd, tampaknya beresonansi sempurna dengan frekuensi dengkuran Pangeran Fluffernutter III.
+
+"Ya," kata Pak Broto tiba-tiba, suaranya tenang di tengah dengungan bantal dan proyektor yang menggila. "Kenaikan gaji. Disetujui. Sekarang, matikan benda itu sebelum kita semua mengalami gegar otak kolektif."
+
+## Epilog Ergonomis
+
+Bambang mendapatkan kenaikan gajinya. Bukan jumlah yang ia harapkan, melainkan peningkatan sebesar π persen (3,14159... dan seterusnya, bagian desimalnya akan disesuaikan setiap kuartal berdasarkan fase bulan). Bersamaan dengan itu, ia dipromosikan menjadi "Konsultan Ergonomi Leher Senior", sebuah posisi yang baru diciptakan, dengan tugas utama memastikan semua karyawan memiliki penyangga leher yang sesuai standar perusahaan (standar yang ditentukan oleh Pak Broto dan kucingnya). NekoNyam™ 3000 disita sebagai aset perusahaan dan kini dipajang di lobi utama. Susi Gempita, setelah insiden kacang polong terungkap (berkat rekaman CCTV yang tiba-tiba berfungsi kembali), dipindahkan ke divisi pengarsipan dokumen mikrofilm di basement tiga, tempat satu-satunya kenyamanan leher adalah tumpukan map tua. Bambang tidak yakin apakah ini kemenangan, tetapi setidaknya lehernya terasa jauh lebih baik.
+
+---
+**Illustration:** "A chaotic meeting room scene in the style of absurdist humor. A man (Bambang) is wearing a violently vibrating neck pillow (NekoNyam™ 3000), his body shaking uncontrollably. A projector is malfunctioning, casting pie charts wildly across the walls and ceiling. Another man (Pak Broto) with an impressive mustache sits amidst the chaos, looking strangely serene and blissful, possibly levitating slightly. Frozen peas are subtly scattered on the floor near a sneaky-looking woman (Susi) peeking from the doorway. The overall mood is frantic yet oddly calm for Pak Broto."

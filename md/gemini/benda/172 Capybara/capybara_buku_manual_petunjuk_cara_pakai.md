@@ -1,0 +1,72 @@
+# Kegelisahan Termodinamika Seekor Kapibara
+
+Pak Bambun menatap makhluk di hadapannya dengan kerutan di dahi yang lebih dalam dari Palung Mariana versi anggaran terbatas. Di pangkuannya tergeletak sebuah buku—atau lebih tepatnya, sebuah artefak peradaban yang menyamar sebagai buku—berjudul "Manual Operasional Standar & Prosedur Interaksi Lanjutan: Kapibara Varian Tropis (Edisi Revisi 7.1b)". Makhluk di hadapannya, seekor kapibara berukuran sedang dengan ekspresi wajah setenang permukaan danau di lukisan cat minyak murahan, mengunyah sehelai rumput liar dengan dedikasi seorang filsuf yang merenungkan makna kuaci. Kapibara itu baru saja tiba pagi ini, diantar oleh kurir bersepeda motor yang tampak sama bingungnya dengan Pak Bambun, bersama dengan manual setebal kamus Oxford edisi pariwisata.
+
+## Bab I: Pembongkaran dan Konfigurasi Awal (atau Kebingungan Bermula)
+
+Manual itu dimulai dengan instruksi yang tampak sederhana: "Bab 1.1: Proses Unboxing dan Aktivasi Atmosfer Optimal." Pak Bambun menggaruk kepalanya yang tidak gatal. Kapibara ini tidak datang dalam kotak. Ia datang dengan tali kekang sederhana berwarna jingga neon yang serasi dengan warna senja di atas tumpukan sampah kompleks perumahan sebelah. "Aktivasi Atmosfer Optimal?" gumam Pak Bambun. Ia membaca lebih lanjut. "Pastikan lingkungan sekitar memiliki tingkat kelembaban antara 68.3% dan 71.7%, dengan paparan sinar matahari tidak langsung bersudut 23.5 derajat dari zenit lokal, serta alunan musik gamelan Jawa berirama lambat (tempo *ladrang*, disarankan) pada volume 45 desibel."
+
+Pak Bambun menatap keluar jendela. Hari itu panas terik, kelembaban mungkin sekitar 90% jika uwap dari kuah soto ayam tetangga dihitung, dan satu-satunya musik yang terdengar adalah dangdut koplo dari radio warung sebelah yang volumenya jelas melampaui 45 desibel. Kapibara yang kemudian ia putuskan untuk dipanggil Mas Bro (karena ekspresinya mengingatkan Pak Bambun pada keponakannya yang selalu menjawab "santai, Om" untuk setiap pertanyaan), tampak tidak peduli. Ia malah sudah menemukan genangan air kecil di bawah keran taman dan berendam dengan khidmat.
+
+"Baiklah, Mas Bro," kata Pak Bambun pada kapibara itu, "Menurut kitab suci ini," ia mengangkat manual itu, "Anda seharusnya sedang mengalami ketidaknyamanan atmosferik tingkat akut. Tapi Anda kelihatannya baik-baik saja." Mas Bro hanya mengerjap pelan, seolah berkata, "Atmosfer itu konsep borjuis, Pak."
+
+Instruksi berikutnya lebih membingungkan. "Bab 1.3: Sinkronisasi Frekuensi Empati Awal." Manual menyarankan untuk menatap mata kapibara selama tepat 7 menit 14 detik sambil membayangkan warna biru langit saat fajar di bulan Purnama keempat setelah Solstis Musim Panas. "Penting: Kegagalan sinkronisasi dapat menyebabkan kapibara secara acak mengutip puisi Sapardi Djoko Damono atau, dalam kasus ekstrem, mencoba membayar tagihan listrik menggunakan daun pisang kering."
+
+Pak Bambun mencoba. Ia berjongkok di tepi genangan, menatap mata Mas Bro yang coklat dan tenang. Tujuh menit adalah waktu yang lama untuk menatap seekor pengerat raksasa. Setelah sekitar tiga menit, pikirannya mulai melayang. Apakah ia sudah mematikan kompor? Kapan terakhir kali ia membeli abon? Warna biru fajar itu seperti apa ya? Apakah biru telur asin termasuk? Mas Bro, sementara itu, mulai mendengkur pelan, menciptakan gelembung-gelembung kecil di permukaan air genangan. Tepat di menit ketujuh lewat sepuluh detik (Pak Bambun melirik jam tangannya), Mas Bro bersendawa pelan. Bunyinya tidak seperti kutipan puisi. Pak Bambun menganggap sinkronisasi berhasil sebagian. Setidaknya tidak ada upaya transaksi finansial berbasis dedaunan.
+
+## Bab II: Pemberian Nutrisi dan Manajemen Mood Harian
+
+Bagian nutrisi dalam manual itu setebal novel detektif. Bukan hanya daftar makanan yang boleh dan tidak boleh (yang ternyata mencakup larangan keras terhadap kembang tahu rasa durian dan keripik kentang rasa barbekyu), tapi juga jadwal makan yang presisi hingga hitungan detik, serta instruksi penyajian yang rumit. "Sajian Pagi (Pukul 06:17:32 WIB): 250 gram rumput gajah segar (dipotong diagonal 45 derajat), disajikan di atas piring keramik bermotif bunga matahari menghadap timur, disertai segelas air embun pagi murni (toleransi kontaminasi mikroplastik < 0.001 ppm)."
+
+Pak Bambun, seorang pensiunan pegawai tata usaha kelurahan, hanya bisa menghela napas. Ia biasanya sarapan nasi uduk beli di tikungan jalan pukul setengah delapan. Memotong rumput secara diagonal? Mencari air embun murni? Ia akhirnya memberikan Mas Bro seikat kangkung segar dari pasar dan semangkuk air keran biasa. Mas Bro memakannya dengan antusiasme yang sama seperti saat mengunyah rumput liar tadi. Manual itu sepertinya melebih-lebihkan sensitivitas kuliner kapibara ini.
+
+Namun, ada satu sub-bab yang menarik perhatian Pak Bambun: "Bab 2.7: Manajemen Mood Melalui Interaksi Taktil Terpandu." Manual menjelaskan berbagai teknik mengelus kapibara untuk tujuan spesifik. "Elusan Searah Jarum Jam di Area Belakang Telinga Kiri: Meningkatkan Optimisme Jangka Pendek (durasi efektif: 15 menit +/- 3 menit)." "Pijatan Lembut di Pangkal Ekor dengan Dua Jari (Telunjuk dan Kelingking): Meredakan Kecemasan Terkait Jadwal Pengambilan Sampah." "Tepukan Ringan di Punggung (pola tiga-ketukan tempo *andante*): Menstimulasi Apresiasi Terhadap Seni Abstrak Kontemporer."
+
+Pak Bambun, didorong rasa penasaran ilmiah (atau kebosanan semata), mencoba teknik pertama. Ia mengelus belakang telinga kiri Mas Bro searah jarum jam. Mas Bro tampak menikmati elusan itu, matanya setengah terpejam. Lima belas menit kemudian, Ibu Retno, tetangga sebelah yang terkenal sebagai penyebar gosip terakreditasi se-RW, datang berkunjung membawa sepiring singkong goreng. Biasanya, Ibu Retno akan langsung memulai sesi interogasi halus tentang asal-usul kapibara misterius ini. Tapi hari ini, ia hanya tersenyum lebar, memuji bunga mawar Pak Bambun yang layu, lalu berkata, "Wah, Pak Bambun, hari ini kok cerah sekali ya rasanya! Saya jadi optimis, mungkin hari ini diskon deterjen di minimarket depan!" Ia lalu pamit pulang tanpa bertanya apa-apa.
+
+Pak Bambun terperangah. Apakah ini efek "Optimisme Jangka Pendek" yang menyebar secara tak terduga? Atau hanya kebetulan kosmik yang melibatkan deterjen diskon? Manual tidak memberikan penjelasan tentang efek samping pada pihak ketiga.
+
+## Bab III: Fitur Lanjutan dan Troubleshooting Minor
+
+Manual ini tidak hanya berisi perawatan dasar. Ada bagian-bagian yang terdengar seperti berasal dari brosur perangkat lunak atau kendaraan luar angkasa. "Bab 4.2: Aktivasi Mode Relaksasi Sinkronisasi Gelombang Otak (Memerlukan Perangkat Headset EEG Opsional - Dijual Terpisah)." Pak Bambun jelas tidak punya headset EEG. "Bab 5.1: Fungsi Penasehat Keuangan Tingkat Dasar (Output berupa dengkuran berkode Morse - Tabel Konversi di Lampiran G)." Pak Bambun tidak bisa bahasa Morse dan curiga Lampiran G sebenarnya adalah resep rahasia membuat acar timun.
+
+Namun, satu fitur membuatnya sangat tertarik: "Bab 7.4: Prosedur Pengaktifan Mode Kamuflase Kuantum Darurat (Khusus Area Perkotaan Padat Penduduk)." Deskripsinya samar: "Dalam kondisi terdesak oleh perhatian yang tidak diinginkan atau potensi konflik sosial minor, Kapibara Varian Tropis dapat menginisiasi osilasi partikel subatomik lokal untuk meminimalkan profil visualnya terhadap pengamat eksternal." Instruksi pengaktifannya melibatkan serangkaian siulan kompleks dan gestur tangan yang menyerupai gerakan dirigen orkestra yang sedang panik.
+
+Pak Bambun memutuskan untuk tidak mencoba fitur ini. Kedengarannya terlalu berisiko. Apa jadinya jika Mas Bro terjebak dalam kondisi semi-transparan permanen, seperti hantu pengerat yang sopan?
+
+Troubleshooting minor juga tak kalah absurd. "Masalah: Kapibara terlihat merenung terlalu dalam sambil menatap keran air bocor. Solusi: Putar lagu pop Korea era 2010-an dengan lirik tentang cinta segitiga, lalu tawarkan sepotong semangka dingin (tanpa biji)." "Masalah: Kapibara mencoba bergabung dengan rapat ibu-ibu PKK. Solusi: Alihkan perhatiannya dengan menunjukkan video kompilasi kucing lucu di internet (resolusi minimal 720p)."
+
+Suatu sore, Pak Bambun mendapati Mas Bro memang sedang duduk diam, menatap keran taman yang sedikit menetes. Ekspresinya lebih melankolis dari biasanya. Pak Bambun, teringat manual, segera menyalakan ponselnya dan mencari lagu grup K-Pop lawas. Saat melodi ceria tentang patah hati remaja mulai mengalun, Mas Bro mengangkat kepalanya, mengerjap beberapa kali, lalu bangkit dan mulai mengunyah rumput lagi seolah tidak terjadi apa-apa. Pak Bambun mulai curiga, jangan-jangan penulis manual ini sebenarnya adalah mantan manajer grup idola yang banting setir ke bisnis kapibara.
+
+## Bab IV: Insiden Kerja Bakti dan Kamuflase Kuantum
+
+Hari Minggu tiba, dan seperti biasa, Kelurahan Sentosa Permai mengadakan kerja bakti membersihkan selokan. Pak Bambun, sebagai warga yang baik (dan sedikit ingin pamer kapibara peliharaannya yang eksotis), membawa Mas Bro serta. Ia mengikat Mas Bro dengan tali di dekat pohon mangga, berharap kapibara itu akan menjadi pusat perhatian yang tenang dan damai.
+
+Awalnya semua berjalan lancar. Warga lain tampak tertarik namun menjaga jarak sopan. Mas Bro sendiri tampak menikmati suasana, sesekali mengunyah daun mangga kering yang jatuh. Masalah dimulai ketika Pak RT mengumumkan sesi "Hiburan Dadakan" setelah kerja bakti selesai. Rupanya, putra Pak RT yang baru belajar main keyboard elektrik ingin unjuk kebolehan.
+
+Anak itu mulai memainkan lagu "Gebyar-Gebyar" dengan semangat patriotik yang berlebihan dan volume maksimal. Dentuman musik elektronik yang cempreng dan tidak selaras itu menggema di seluruh penjuru kompleks. Warga bertepuk tangan sopan, tapi jelas terlihat beberapa menahan ringis. Mas Bro, yang tadinya tenang, mulai terlihat gelisah. Telinganya bergerak-gerak cepat. Matanya menyipit.
+
+Tiba-tiba, Ibu Retno, mungkin masih dalam sisa-sisa efek "Optimisme Jangka Pendek" dari hari sebelumnya, atau mungkin hanya terlalu bersemangat, mendekati Mas Bro sambil berteriak, "Wah, lucu sekali kapibaranya! Boleh saya foto buat status Fesbuk?" Ia mengacungkan ponselnya tepat di depan wajah Mas Bro.
+
+Kombinasi musik hingar-bingar dan serangan paparazzi dadakan ini tampaknya menjadi pemicu. Pak Bambun melihat kepanikan di mata Mas Bro. Dan tanpa sadar, karena ikut panik melihat potensi kegaduhan, tangan Pak Bambun mulai melakukan gerakan-gerakan aneh—gestur yang entah bagaimana mirip dengan instruksi aktivasi Kamuflase Kuantum Darurat di Bab 7.4 manual itu. Ia tidak bersiul, tapi mungkin ketegangan di udara sudah cukup sebagai katalis.
+
+Seketika, terjadi sesuatu yang aneh. Mas Bro tidak menghilang. Tapi ia... berbaur. Warnanya berubah menjadi belang-belang coklat dan hijau tanah, persis seperti tumpukan karung goni bekas dan pot-pot terakota kosong yang ada di dekat pohon mangga. Ia masih di sana, tapi hampir tidak terlihat kecuali jika orang benar-benar fokus mencarinya. Ia menjadi satu dengan latar belakangnya, seperti bunglon raksasa yang sangat ahli menyamar sebagai sampah kebun.
+
+Ibu Retno mengerjap. "Loh, kemana kapibaranya tadi?" tanyanya bingung, menatap ruang kosong di mana Mas Bro seharusnya berada. Anak Pak RT menyelesaikan lagunya dengan nada penutup yang sumbang. Suasana menjadi canggung. Pak Bambun, dengan cepat, menarik tali Mas Bro (yang masih terikat pada sosok samar kapibara itu) dan berbisik, "Ayo pulang, Mas Bro. Pertunjukannya selesai." Kapibara kuantum itu mengikutinya tanpa suara. Begitu mereka menjauh dari keramaian, warna Mas Bro perlahan kembali normal.
+
+## Bab V: Hidup Bersama Manual dan Kapibara Absurd
+
+Sejak insiden kerja bakti, kehidupan Pak Bambun dan Mas Bro mencapai tingkat keabsurdan yang baru namun stabil. Pak Bambun tidak lagi mencoba mengikuti manual itu kata per kata. Ia mulai menganggapnya lebih sebagai "saran puitis" daripada instruksi teknis. Ia belajar bahwa Mas Bro lebih responsif terhadap ketenangan dan semangkuk pepaya matang daripada jadwal makan presisi atau elusan manajemen mood.
+
+Namun, manual itu tetap berguna sesekali. Ketika Pak Bambun kesulitan tidur, ia akan membaca bagian tentang "Prosedur Meditasi Bersama Kapibara Saat Hujan Gerimis" (Bab 9.3), dan entah bagaimana deskripsi absurd tentang visualisasi aliran sungai kapuas sambil mendengarkan dengkuran kapibara membuatnya mengantuk. Ketika ia merasa bosan, ia akan mencoba mengajari Mas Bro trik sederhana dari "Lampiran C: Keterampilan Sirkus Minor untuk Pengerat Berukuran Besar" (sejauh ini Mas Bro hanya berhasil menyeimbangkan selembar daun sawi di hidungnya selama tiga detik).
+
+Ia juga menemukan sebuah catatan kaki kecil di halaman terakhir manual, ditulis tangan dengan tinta yang hampir pudar: "P.S. Jika semua instruksi gagal, coba tawarkan secangkir teh melati hangat dan ajak bicara tentang cuaca. Kapibara adalah pendengar yang baik."
+
+Pak Bambun tersenyum. Mungkin itu adalah instruksi paling masuk akal di seluruh buku tebal itu. Malam itu, sambil duduk di teras ditemani Mas Bro yang mengunyah rumput dengan damai di bawah cahaya lampu taman, Pak Bambun menyeduh dua cangkir teh melati. Satu untuk dirinya, satu lagi ia letakkan di dekat Mas Bro (yang hanya mengendusnya sekilas sebelum kembali ke rumput).
+
+"Cuacanya lumayan ya, Mas Bro," kata Pak Bambun. "Tidak terlalu panas, tidak terlalu lembab. Sesuai standar manual, mungkin?"
+
+Mas Bro mendongak, menatap Pak Bambun dengan matanya yang tenang, lalu mengeluarkan suara "gruk" pelan yang terdengar seperti persetujuan. Atau mungkin ia hanya kekenyangan rumput. Dengan kapibara dan manualnya yang absurd, Pak Bambun tidak pernah bisa benar-benar yakin. Dan entah kenapa, ketidakpastian itu terasa cukup menenangkan. Kehidupan pensiunnya ternyata jauh lebih menarik dari yang pernah ia bayangkan.
+
+---
+**Illustration:** "A middle-aged Indonesian man (Pak Bambun) looking bewildered at a ridiculously thick instruction manual titled 'Manual Operasional Kapibara Varian Tropis (Edisi Revisi 7.1b)', while next to him, a very calm capybara (Mas Bro) is serenely soaking in a small puddle under a garden tap, completely ignoring the complex instructions. The background shows a typical Indonesian suburban house yard, slightly messy but charming."

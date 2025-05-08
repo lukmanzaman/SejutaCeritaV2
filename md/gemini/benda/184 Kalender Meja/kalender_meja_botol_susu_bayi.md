@@ -1,0 +1,44 @@
+# Hari Rabu yang Merepotkan
+
+## Departemen yang Seharusnya Tidak Ada
+
+Departemen Regulasi Hari Libur Nasional yang Tidak Perlu (DRHLNTP) adalah salah satu dari banyak keajaiban birokrasi yang menghiasi lanskap pemerintahan. Fungsinya, sejauh yang bisa dipahami oleh orang luar – dan jujur saja, oleh sebagian besar orang di dalamnya – adalah untuk memastikan bahwa hari libur yang sebenarnya tidak terlalu penting, seperti "Hari Apresiasi Stapler Nasional" atau "Pekan Kesadaran Gravitasi Sedunia", dirayakan dengan tingkat antusiasme yang terkontrol dan sesuai prosedur. Kantornya terletak di gedung yang warnanya bisa dideskripsikan sebagai "krem yang menyerah pada kehidupan", terjepit di antara pabrik pengolahan acar dan tempat parkir bertingkat yang arsitekturnya tampak terinspirasi oleh tumpukan kotak sepatu bekas.
+
+Di jantung operasi DRHLNTP, atau setidaknya di salah satu bilik yang lebih dekat ke mesin kopi, duduklah Barnaby Button. Barnaby adalah pria yang hidupnya diatur oleh presisi. Bukan presisi seorang ahli bedah atau pembuat jam, melainkan presisi seorang pria yang takut setengah mati jika terlambat menyerahkan formulir T-7b (Permohonan Penggunaan Selotip Cadangan) sebelum pukul 16:03. Pusat alam semestanya, kompas moral dan temporalnya, adalah Kalender Meja Resmi DRHLNTP yang dibagikan setiap bulan Desember dengan upacara yang melibatkan pidato panjang dari kepala departemen dan kue kering yang rasanya seperti karton.
+
+## Anomali Temporal di Atas Meja
+
+Tahun ini, bagaimanapun, ada sesuatu yang sangat, sangat salah dengan Kalender Meja Resmi DRHLNTP. Masalahnya tidak kentara pada awalnya. Januari berlalu tanpa insiden, begitu pula Februari. Maret datang dan pergi dengan kepastian kalender yang membosankan. Namun, pada tanggal 1 April – tanggal yang secara ironis dihindari oleh DRHLNTP untuk perayaan apa pun karena dianggap "terlalu mudah ditebak" – bencana itu terungkap.
+
+Seorang pegawai magang yang terlalu bersemangat, bernama Primrose, saat mencoba menjadwalkan rapat tentang "Optimalisasi Penggunaan Tinta Stempel Cadangan", menyadari keanehan tersebut. Dia menatap kalender, mengerjap, lalu menatap lagi. Dia membandingkannya dengan kalender di ponselnya (sebuah tindakan pemberontakan teknologi yang biasanya tidak disukai). Lalu dia menjerit pelan, suara yang nyaris tidak terdengar di tengah dengungan lampu neon dan suara ketukan keyboard yang monoton.
+
+Masalahnya adalah ini: Hari Selasa, di minggu pertama bulan April, telah lenyap. Hilang begitu saja. Seolah-olah hari itu memutuskan untuk mengambil cuti tanpa mengajukan formulir C-12 (Permohonan Absen Mendadak). Sebagai gantinya, setelah hari Senin, kalender langsung melompat ke hari Rabu. Bukan hanya satu Rabu, tapi dua. Berturut-turut. "Rabu Awal" dan "Rabu Akhir".
+
+Kekacauan pun terjadi. Bukan jenis kekacauan dengan teriakan dan lemparan kertas, tetapi jenis kekacauan birokrasi yang sunyi dan mematikan. Rapat dibatalkan, lalu dijadwalkan ulang untuk "Rabu Awal", kemudian dipindahkan ke "Rabu Akhir", sebelum akhirnya ditunda tanpa batas waktu karena tidak ada yang yakin Rabu mana yang benar-benar Rabu. Formulir yang jatuh tempo pada hari Selasa kini berada dalam limbo hukum. Apakah harus diserahkan pada Senin? Atau Rabu Awal? Atau mungkin Rabu Akhir? Telepon berdering tanpa henti, sebagian besar dari departemen lain yang mencoba mengonfirmasi apakah DRHLNTP secara sepihak telah menghapus satu hari dalam seminggu.
+
+Barnaby Button merasa dunianya runtuh. Kalendernya, pilar kepastiannya, telah mengkhianatinya. Dia menghabiskan sepanjang pagi mencoba menghitung ulang jadwal pengarsipannya, tetapi keberadaan dua hari Rabu membuatnya pusing. Pukul 17:00, dengan kepala berdenyut dan perasaan bahwa alam semesta sedang mempermainkannya, dia bergegas pulang, hampir menabrak troli pembersih di lorong.
+
+## Penemuan yang Tidak Menyenangkan dan Cairan Misterius
+
+Dalam ketergesaannya, Barnaby secara tidak sengaja menyambar tas yang salah dari rak penitipan anak darurat departemen (sebuah fasilitas yang didirikan dengan enggan setelah insiden "Formulir Tertukar dengan Popok" tahun sebelumnya). Dia baru menyadarinya ketika sampai di apartemennya yang rapi dan menemukan, alih-alih map berisi laporan kuartalan tentang penggunaan penjepit kertas, sebuah botol susu bayi berwarna biru muda dengan gambar bebek tersenyum samar.
+
+Botol itu setengah penuh dengan cairan keputihan yang tampak mencurigakan. Merasa sedikit jijik tetapi juga terdorong oleh keteraturannya yang bawaan, Barnaby memutuskan untuk membersihkannya. Saat itulah dia melihatnya. Di bagian dalam botol, setelah susu dikosongkan ke wastafel (dia tidak yakin apa protokol pembuangan susu bayi formula, tetapi wastafel terasa paling aman), ada pola aneh dari sisa susu yang mengering. Bukan sekadar noda acak, tapi tampak seperti... garis-garis dan titik-titik yang disengaja. Mungkin semacam kode? Barnaby menggelengkan kepala. Kelelahan akibat dua hari Rabu pasti membuatnya berhalusinasi.
+
+Frustrasi, dia membanting kalender mejanya yang rusak ke atas meja dapur. Sesuatu terlepas dari bagian belakangnya – sebuah lembar tipis yang biasanya berisi iklan layanan masyarakat yang membosankan atau daftar kontak darurat yang sudah kedaluwarsa. Barnaby belum pernah melihatnya sebelumnya; siapa yang peduli dengan bagian belakang kalender? Tapi malam ini, didorong oleh keputusasaan dan sedikit rasa ingin tahu yang tidak biasa, dia memungutnya.
+
+Tulisannya kecil, dicetak miring dengan gaya huruf yang aneh. Bunyinya: *“Jika waktu tampak membingungkan dan Selasa enggan muncul, jangan panik. Arahkan sumber cahaya sudut rendah (lampu meja model KL-7 direkomendasikan, tapi apa saja bisa) pada residu laktosa dalam wadah pengiriman nutrisi infantil standar. Pola akan mengungkapkan kebenaran. Salam, Mantan Karyawan yang Dirugikan.”*
+
+Barnaby membaca ulang. Lalu sekali lagi. Residu laktosa? Wadah pengiriman nutrisi infantil? Botol susu bayi? Dia melirik botol biru di wastafel, lalu ke kalender, lalu kembali ke botol. Lampu meja model KL-7? Dia punya satu di meja kerjanya!
+
+## Kebenaran dalam Tetesan Susu
+
+Dengan tangan sedikit gemetar, Barnaby mengambil botol itu dan lampu mejanya. Dia mengikuti instruksi samar di belakang kalender, memiringkan lampu pada sudut yang aneh. Dan di sana, di bagian dalam botol, pola susu kering itu tiba-tiba menjadi jelas. Itu bukan noda acak. Itu adalah diagram. Diagram yang sangat detail tentang bagaimana sistem penjadwalan pusat DRHLNTP dapat disabotase dari jarak jauh menggunakan modem dial-up model lama dan kata sandi yang, memalukan, adalah "password123". Di bagian bawah diagram, ada inisial: A.P.
+
+Agnes Periwinkle. Barnaby ingat dia. Seorang wanita yang efisien dan penuh ide, yang dipecat dua tahun lalu karena terus-menerus menyarankan cara untuk membuat departemen berjalan lebih cepat, sebuah konsep yang dianggap sangat menyinggung oleh manajemen senior. Rupanya, Agnes tidak menerima pemecatannya dengan baik. Dan dia punya bayi. Barnaby samar-samar ingat melihatnya membawa botol biru itu.
+
+Kalender yang salah cetak bukanlah kecelakaan. Itu adalah bagian dari rencana balas dendam Agnes yang rumit dan agak kekanak-kanakan. Dua hari Rabu adalah pengalih perhatian. Pesan sebenarnya, metode sabotase, tersembunyi di tempat yang paling tidak terduga: di dalam botol susu bayinya, dengan kunci untuk membacanya tersembunyi di bagian belakang kalender yang rusak itu sendiri. Sebuah mahakarya sabotase birokrasi tingkat rendah.
+
+Barnaby menghela napas panjang. Dia tidak suka keributan. Dia tidak suka penyimpangan dari rutinitas. Tapi dia juga tidak suka kalendernya salah. Dengan berat hati, dia mengangkat telepon untuk melaporkan penemuannya. Dia tahu ini akan berarti lebih banyak rapat, lebih banyak formulir, dan gangguan total pada jadwal pengarsipannya. Tapi setidaknya, mungkin, Selasa akan kembali. Dan itu, bagi Barnaby Button, adalah hal yang paling penting. Mungkin dia bisa meminta formulir kompensasi untuk stres akibat dua hari Rabu. Formulir F-42c, kalau dia tidak salah ingat.
+
+---
+**Illustration:** "A cluttered, beige government office cubicle. On the desk, a desk calendar with 'Wednesday Early' and 'Wednesday Late' printed, visibly confusing the drab office worker Barnaby Button who is staring at it in despair. Next to the calendar sits a slightly dirty, light-blue baby bottle with a faint smiling duck logo. A single beam of light from a desk lamp hits the inside of the baby bottle, revealing a complex diagram made of dried milk residue, resembling a secret code or map. The overall mood is absurdly bureaucratic and slightly conspiratorial."

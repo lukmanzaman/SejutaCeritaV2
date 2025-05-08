@@ -1,0 +1,70 @@
+# Elevasi Klorin di Atas Awan
+
+Kota Tirtawangsa bukanlah kota biasa. Terletak di atas plato yang dikelilingi kabut abadi yang konon tidak berdasar, kota ini terkenal karena obsesinya pada arsitektur vertikal yang menentang logika dan, seringkali, gravitasi. Proyek paling ambisius, paling dibanggakan, sekaligus paling sering dipertanyakan kewarasannya adalah Kolam Renang Puncak Cemara. Bukan sekadar kolam renang di puncak gedung tinggi, melainkan sebuah kolam berukuran Olimpiade yang secara ajaib bertengger di pucuk Pohon Langit, pohon tertinggi di dunia yang terus tumbuh, menusuk lapisan awan terbawah dan sesekali mengganggu jalur penerbangan merpati pos antarprovinsi. Profesor Agam Sutasoma, botanis eksentrik pencetus ide ini, menganggapnya sebagai "simbiosis sempurna antara rekreasi akuatik dan arborikultur ekstrem." Kebanyakan warga hanya menganggapnya tempat yang aneh untuk berenang.
+
+## ## Rutinitas di Ketinggian yang Absurd
+
+Setiap pagi, tepat pukul enam nol nol Waktu Tirtawangsa Standar (yang kadang sedikit melambat karena efek relativitas ketinggian, menurut Profesor Agam), Bapak Sudiro akan tiba di dasar Pohon Langit. Bapak Sudiro, seorang pensiunan akuntan yang menemukan kedamaian dalam rutinitas presisi, membawa tas renang berisi handuk tipis, kacamata renang berlensa tebal, dan sebungkus biskuit jahe untuk camilan pasca-latihan. Menaiki lift khusus—sebuah kapsul anyaman rotan super kuat yang ditenagai oleh sistem katrol berbasis fotosintesis yang rumit—membutuhkan waktu sekitar dua puluh menit. Perjalanan ini diiringi musik gamelan lembut yang diputar untuk menenangkan penumpang dari kemungkinan vertigo atau serangan panik ringan saat kapsul bergoyang ditiup angin ketinggian.
+
+Di puncak, Bunga Melati sudah bersiaga di kursi penjaga pantainya yang dimodifikasi khusus dengan sabuk pengaman dan pemanas internal. Ironisnya, Bunga alergi serbuk sari, pekerjaan di puncak pohon raksasa ini adalah siksaan alergi permanen baginya. Tapi, bayarannya lumayan, dan pemandangan matahari terbit di atas lautan kabut memang tak tertandingi, meskipun seringkali terhalang oleh daun selebar pintu atau seekor tupai yang sedang berjemur. Tugas utamanya bukan hanya mengawasi Bapak Sudiro (satu-satunya perenang reguler di jam sepagi itu), tetapi juga menghalau Kopral Jono, seekor tupai licik dengan ambisi kapitalis yang menjalankan bisnis kacang langka dari cabang-cabang teratas Pohon Langit. Kopral Jono sering mencoba menggunakan area kolam renang sebagai etalase atau gudang sementara, meninggalkan jejak kulit kenari di dek licin.
+
+"Selamat pagi, Bunga! Awan hari ini tampak seperti kumpulan domba kapas raksasa yang sedang berdebat tentang filsafat," sapa Bapak Sudiro setibanya di dek kolam, sambil melakukan peregangan ringan yang tampak lebih mirip interpretasi tarian modern tentang sakit pinggang.
+
+"Pagi, Pak Sudiro," jawab Bunga sambil bersin tiga kali berturut-turut. "Hati-hati di jalur tiga, Kopral Jono sepertinya baru saja mengadakan rapat dewan direksi tupainya di sana. Mungkin ada sisa-sisa agenda rapat."
+
+Bapak Sudiro hanya terkekeh, memakai kacamata renangnya, dan menceburkan diri ke dalam air biru jernih yang suhunya diatur secara presisi oleh sistem pemanas geotermal yang disalurkan melalui akar pohon (ide lain Profesor Agam). Ia mulai berenang gaya punggung, matanya menatap langit biru cerah yang terasa begitu dekat, seolah-olah ia bisa menyentuh bintang jika meregangkan tangannya sedikit lebih jauh saat bulan masih terlihat malu-malu.
+
+Sementara itu, Profesor Agam Sutasoma biasanya muncul sekitar pukul tujuh, membawa stetoskop besar dan garpu tala raksasa. Ia akan menempelkan stetoskop ke batang pohon di berbagai titik, mendengarkan "detak jantung arboreal" dan menggumamkan istilah-istilah seperti "resonansi floem" dan "tekanan turgor optimal." Sesekali ia memukul garpu tala dan menempelkannya ke pohon, mengamati getarannya dengan saksama. "Pertumbuhannya stabil, Bunga! Sedikit lebih cepat dari rata-rata minggu lalu, tapi masih dalam parameter aman!" serunya riang, mengabaikan tatapan lelah Bunga.
+
+"Parameter aman menurut siapa, Prof?" gumam Bunga pelan, sambil menyemprotkan semprotan hidung saline. "Parameter aman kalau kita tidak keberatan suatu hari nanti kolam ini butuh paspor untuk masuk kembali ke atmosfer bumi?"
+
+## ## Pertumbuhan yang Tidak Terduga dan Komplikasi Atmosferik
+
+Seminggu kemudian, keanehan mulai terjadi. Dimulai dengan keluhan Bapak Sudiro bahwa ia merasa lebih cepat lelah dari biasanya. "Rasanya seperti berenang di ketinggian yang lebih tinggi dari biasanya, Bunga," katanya, terengah-engah setelah hanya sepuluh putaran. "Oksigennya terasa... lebih eksklusif?"
+
+Bunga Melati juga merasakannya. Ia mulai membutuhkan waktu lebih lama untuk naik lift, dan telinganya sering berdenging. Yang lebih mengkhawatirkan, beberapa daun di cabang terdekat mulai menunjukkan pola kristal es tipis di pagi hari, padahal suhu udara tidak sedingin itu. Kopral Jono juga tampak lebih gelisah, mondar-mandir sambil mengomel (dalam bahasa tupai yang Bunga mulai sedikit pahami karena terlalu sering mendengarnya) tentang "zona panen tradisional" yang kini sulit dijangkau bahkan untuknya, si pemanjat ulung.
+
+Profesor Agam, awalnya, sangat gembira. "Fenomenal! Pertumbuhan akseleratif yang belum pernah terjadi sebelumnya!" serunya sambil mencatat data dengan antusiasme seorang anak kecil yang baru menemukan cara kerja remote TV. Ia mengukur ketinggian pohon menggunakan teodolit laser dan sextant antik warisan kakek buyutnya yang seorang navigator kapal uap. Hasilnya mengejutkan: dalam seminggu, Pohon Langit telah bertambah tinggi hampir seratus meter. Kolam Renang Puncak Cemara kini benar-benar menembus lapisan awan Cirrus.
+
+"Profesor, ini tidak lucu lagi," kata Bunga dengan nada serius, sambil menunjuk tabung oksigen kecil yang kini selalu dibawanya. "Saya butuh ini untuk tidak pingsan saat membetulkan pelampung pembatas jalur. Dan kemarin, ada burung camar kesasar yang membeku jadi es batu saat terbang terlalu dekat ke pagar."
+
+Profesor Agam melambaikan tangannya. "Detail kecil, Bunga! Pikirkan implikasi ilmiahnya! Kita mungkin bisa meneliti efek mikrogravitasi parsial pada hidrodinamika gaya dada!"
+
+Implikasi ilmiah memang mulai terasa. Zona-zona aneh bermunculan di sekitar kolam. Di dekat papan loncat tiga meter (yang sekarang terasa seperti loncat dari ketinggian lima meter karena tarikan gravitasi yang sedikit melemah), perenang kadang merasa melayang sepersekian detik lebih lama di udara. Air kolam juga terasa berbeda, lebih... ringan? Bapak Sudiro melaporkan bahwa rekor waktu renangnya membaik secara signifikan, meskipun ia curiga itu karena ia sekarang menghabiskan lebih banyak waktu di fase meluncur bawah air, didorong oleh anomali gravitasi lokal.
+
+Masalah logistik juga muncul. Pengiriman klorin dan bahan kimia pembersih kolam menjadi lebih rumit dan mahal. Truk pemasok sekarang harus dilengkapi dengan sistem navigasi ketinggian canggih dan pengemudi yang memiliki sertifikasi pendakian gunung. Harga tiket masuk terpaksa dinaikkan, menyebabkan protes dari segelintir pengunjung lain yang biasanya datang di akhir pekan. Kopral Jono, melihat peluang, menaikkan harga kacang walnut stratosfernya tiga kali lipat, mengklaimnya sebagai "kacang edisi terbatas dengan pemandangan antarplanet."
+
+## ## Insiden Satelit dan Kompetisi Renang Kosmik
+
+Situasi mencapai puncaknya—secara harfiah—pada suatu Selasa pagi yang cerah. Saat Bapak Sudiro sedang asyik melakukan gaya punggungnya, menikmati pemandangan satelit yang tampak berkedip lebih dekat dari biasanya, tiba-tiba terdengar suara gesekan logam yang memekakkan telinga, diikuti hujan percikan api kecil yang untungnya tidak sampai ke permukaan air.
+
+Pohon Langit, dalam pertumbuhannya yang tak terkendali, telah menyerempet sebuah satelit cuaca yang sedang melintas, satelit bernama "Cuaca Ceria 7." Antena parabola satelit itu tersangkut di salah satu cabang tertinggi, beberapa meter di atas kolam renang. Profesor Agam nyaris pingsan karena gembira sekaligus ngeri. Bunga Melati menjerit dan berlindung di bawah kursi penjaganya. Bapak Sudiro, terkejut, tanpa sengaja menelan sedikit air kolam.
+
+Efeknya segera terasa. Air kolam mulai berpendar dengan cahaya kehijauan lembut, kemungkinan akibat kebocoran cairan pendingin eksotis dari satelit atau reaksi aneh antara klorin dan radiasi orbit rendah. Yang lebih aneh, efek anti-gravitasi di sekitar kolam menjadi lebih nyata dan tidak terduga. Pelampung pembatas jalur mulai melayang beberapa senti di atas air. Bebek karet mainan yang tertinggal di tepi kolam tiba-tiba melesat ke atas sebelum jatuh kembali dengan lembut.
+
+"Luar biasa!" pekik Profesor Agam, sudah pulih dari keterkejutannya dan kini mencatat pengamatan dengan kecepatan gila. "Interferensi medan energi! Mungkin semacam resonansi kuantum antara xilem pohon dan sirkuit satelit!"
+
+Bunga Melati hanya bisa menatap ngeri. "Profesor! Pak Sudiro batuk-batuk dan kulitnya sedikit bercahaya!"
+
+Bapak Sudiro memang tampak agak hijau di sekitar insangnya (jika manusia punya insang), tetapi anehnya ia merasa... berenergi. "Rasanya seperti minum kopi paling kuat di alam semesta, Bunga! Dan lihat! Aku bisa melayang sedikit saat gaya kupu-kupu!" Ia mendemonstrasikannya, dan memang, saat tangannya mengayun ke atas, tubuhnya terangkat beberapa inci dari permukaan air sebelum kembali turun.
+
+Berita tentang "Kolam Renang Bercahaya Anti-Gravitasi" menyebar cepat di Kota Tirtawangsa. Alih-alih takut, warga yang haus sensasi malah berbondong-bondong datang. Pengelola kolam, melihat peluang bisnis (dan didorong oleh Profesor Agam yang ingin mengumpulkan lebih banyak data), memutuskan untuk mengadakan "Kompetisi Renang Kosmik Pertama Tirtawangsa."
+
+Acara itu berlangsung kacau balau. Para perenang melayang tak terkendali, beberapa bahkan sempat 'terparkir' di udara selama beberapa detik. Gaya dada berubah menjadi semacam balet udara yang kikuk. Gaya bebas lebih mirip orang yang mencoba menangkap sabun licin di kamar mandi tanpa gravitasi. Wasit kesulitan menentukan pemenang karena banyak perenang yang garis finisnya melayang di atas permukaan air. Kopral Jono mengambil kesempatan ini untuk menjual "kenari bercahaya edisi terbatas" dengan harga selangit, mengklaim kacang tersebut menyerap energi kosmik dari satelit. Ia bahkan menawarkan tur singkat melihat reruntuhan antena Cuaca Ceria 7 dengan biaya tambahan (dibayar dengan kacang almond kualitas premium).
+
+## ## Akar Permasalahan dan Ketinggian Baru yang Stabil (Relatif)
+
+Di tengah kekacauan kompetisi, Profesor Agam tiba-tiba mendapat pencerahan. Ia teringat sesuatu. Beberapa minggu sebelumnya, saat sedang bereksperimen dengan pupuk super-konsentrat baru untuk merangsang pertumbuhan akar Pohon Langit agar bisa menyerap panas geotermal lebih efisien, ia kehabisan botol semprot. Ia lalu menggunakan botol bekas minuman energi rasa leci milik salah satu mahasiswa magangnya yang tertinggal di laboratorium. Mungkin saja...
+
+Dengan tergesa-gesa, Profesor Agam turun ke laboratoriumnya di dasar pohon (perjalanan turun terasa lebih cepat dari biasanya karena gravitasi yang sedikit kacau). Ia memeriksa catatan eksperimennya dan botol pupuk yang tersisa. Benar saja! Ada residu lengket beraroma leci artifisial di dalam botol pupuk konsentrat. Kombinasi antara formula pupuk eksperimental yang sangat tidak stabil dan gula tingkat tinggi serta kafein sintetis dari minuman energi telah menciptakan semacam steroid arboreal super.
+
+"Eureka!" teriak Profesor Agam sendirian di laboratoriumnya. "Bukan resonansi kuantum, tapi overdosis kafein pohon!"
+
+Ia segera meracik formula penawar, campuran ekstrak akar valerian, air kelapa murni, dan sedikit lagu pengantar tidur yang diputar melalui pengeras suara sonik yang diarahkan ke sistem akar. Prosesnya memakan waktu beberapa hari, diiringi suara dengkuran lembut dari dalam tanah di sekitar pohon.
+
+Perlahan tapi pasti, pertumbuhan Pohon Langit melambat dan akhirnya stabil. Tingginya kini menetap di level yang masih sangat tidak masuk akal, dengan antena Cuaca Ceria 7 masih tersangkut sebagai monumen permanen, tetapi setidaknya tidak lagi mengancam satelit lain atau lapisan ozon. Efek anti-gravitasi dan pendaran air kolam berkurang drastis, meskipun masih ada sedikit 'rasa ringan' di area papan loncat dan airnya kadang masih berkilau samar saat malam bulan purnama.
+
+Kehidupan di Kolam Renang Puncak Cemara kembali ke absurditas normalnya, hanya sedikit lebih tinggi dari sebelumnya. Bunga Melati berhasil menegosiasikan kenaikan gaji dan tunjangan bahaya ketinggian (serta pasokan antihistamin seumur hidup). Bapak Sudiro mulai menulis memoar tentang pengalamannya berenang di antara bintang-bintang (meskipun teknisnya hanya satelit), yang diberi judul "Gaya Punggung Menuju Ionosfer." Kopral Jono, sedikit kecewa karena pasar kacang kosmiknya menyusut, mulai melakukan diversifikasi usaha dengan menjual potongan kecil logam berkilauan yang diklaimnya sebagai "suvenir otentik dari bangkai satelit Cuaca Ceria 7 (sedikit teriradiasi, menambah nilai koleksi)." Profesor Agam Sutasoma, meski sedikit malu karena insiden pupuk, sudah merencanakan proyek berikutnya: taman gantung vertikal yang bisa menghasilkan oksigen cukup untuk koloni kecil di Mars, yang rencananya akan ia tanam di sisi batang Pohon Langit. Kota Tirtawangsa tetap bangga dengan kolam renangnya yang aneh, sebuah bukti nyata bahwa jika menyangkut ambisi arsitektur, bagi mereka, langit bukanlah batas, melainkan baru permulaan.
+
+---
+**Illustration:** "A chaotic swimming competition in a pool glowing with eerie green light, perched atop an impossibly tall tree piercing the clouds. Swimmers are floating awkwardly mid-air above the water due to anti-gravity effects. One branch of the tree has scraped a cartoonishly damaged satellite ('Cuaca Ceria 7' visible). On the pool deck, a squirrel wearing a tiny makeshift helmet (Kopral Jono) gestures possessively towards a pile of glowing walnuts, looking smug amidst the mayhem. A lifeguard (Bunga Melati) facepalms from her high chair."

@@ -1,0 +1,90 @@
+# Ketika Dunia Kehilangan Warna Nila Klasik
+
+Pak Sutarman, seorang pengrajin batik paruh baya yang alisnya seringkali bertaut lebih rapat daripada motif parang rusak di kain primissimanya, memiliki satu ambisi besar dalam hidupnya: menemukan kombinasi warna batik yang akan membuat para dewa penunggu pohon beringin di alun-alun Kota Bumbu Rendang mengangguk-angguk setuju. Sayangnya, ambisi ini seringkali terbentur pada kenyataan pahit bahwa inspirasi warna terbaiknya datang saat ia sedang mengantuk di depan televisi yang menyiarkan ulang kompetisi makan kerupuk tingkat kecamatan. Hidupnya yang relatif monoton di kota yang terkenal dengan rendangnya yang lebih pedas dari kritikan mertua itu, tiba-tiba berubah arah ketika sebuah benda aneh jatuh dari langit-langit gudang belakang rumahnya.
+
+## Penemuan di Tengah Debu dan Kenangan Lama
+
+Gudang belakang rumah Pak Sutarman bukanlah tempat yang sering dikunjungi. Tempat itu lebih mirip museum artefak rumah tangga yang gagal fungsi: ada mesin jahit yang hanya bisa menjahit mundur, radio transistor yang cuma menangkap siaran dari stasiun radio fiktif di Palung Mariana, dan tumpukan majalah lama yang halaman tengahnya selalu menampilkan resep sambal terasi kuantum. Suatu Selasa Kliwon yang gerah, saat Pak Sutarman sedang mencari canting kesayangannya yang (menurut istrinya) dipinjam oleh seekor cicak filosofis, sesuatu yang berkilauan jatuh dari langit-langit yang lapuk, mendarat dengan bunyi "pluk" yang aneh di atas tumpukan kain perca motif mega mendung.
+
+Benda itu berbentuk polihedron dengan dua belas sisi pentagonal yang identik. Dodecahedron. Pak Sutarman hanya tahu namanya karena dulu pernah membantu anaknya mengerjakan PR geometri yang melibatkan lem dan kertas karton manila, sebuah pengalaman traumatis yang membuatnya bersumpah tidak akan pernah lagi mencoba merakit benda bersudut banyak. Dodecahedron ini anehnya terasa hangat di tangan, permukaannya halus seperti batu kali yang direndam dalam minyak kelapa selama seratus tahun, dan setiap sisinya memancarkan cahaya lembut dengan warna yang berbeda-beda, seolah berisi miniatur pelangi yang sedang rapat koordinasi.
+
+"Benda apa pula ini?" gumam Pak Sutarman, mengamatinya dengan curiga. "Jangan-jangan ini mainan dari paket hadiah ciki yang kedaluwarsa." Ia mencoba memutarnya sedikit. Salah satu sisi yang berwarna biru langit tiba-tiba berkedip, dan seketika itu juga, kucing belang tiga kesayangannya, Si Belang, yang sedang tidur pulas di pojok gudang, berubah warna menjadi hijau neon dengan polkadot oranye. Si Belang terbangun kaget, menatap bulunya sendiri dengan ekspresi yang bisa diterjemahkan sebagai "Apakah aku baru saja menelan kunang-kunang radioaktif?"
+
+Pak Sutarman terperanjat. Ia memutar sisi lain, yang berwarna kuning kenari. "Meooong?" Si Belang kini berubah menjadi ungu terong dengan garis-garis perak. Pak Sutarman mencoba lagi, sisi merah delima. Si Belang kembali normal, namun kini celemek batik yang dikenakan Pak Sutarman berubah warna menjadi campuran antara merah muda permen karet dan cokelat lumpur. "Wah, kacau ini," pikir Pak Sutarman, namun seulas senyum tipis mulai terbit di wajahnya. "Kombinasi warna... tak terbatas?"
+
+## Eksperimen Kromatik dan Kekacauan Lokal
+
+Penemuan Dodecahedron Primordial (nama keren yang diberikan Pak Sutarman setelah membaca pamflet seminar motivasi yang terselip di majalah lama) membuka lembaran baru dalam hidupnya. Gudang belakang kini menjadi laboratorium rahasianya. Ia mulai bereksperimen dengan hati-hati, mencatat setiap perubahan warna yang terjadi akibat memutar sisi-sisi dodecahedron tersebut.
+
+Awalnya, eksperimen berjalan relatif terkendali. Ia berhasil mengubah warna taplak meja dari putih kusam menjadi biru laut yang menenangkan, lalu mengubahnya lagi menjadi motif kotak-kotak seperti papan catur yang dimainkan oleh zebra mabuk. Ia mencoba mengaplikasikannya pada selembar kain batik putih polos. Dengan memutar kombinasi sisi hijau daun dan cokelat tanah, kain itu seketika bermotifkan batik truntum dengan warna dasar hijau stabilo dan isen-isen berwarna jingga menyala. Hasilnya... menarik, dalam artian "menarik perhatian petugas kesehatan mata".
+
+Namun, Pak Sutarman segera menyadari bahwa efek dodecahedron ini tidak terbatas pada objek di dekatnya saja. Suatu pagi, ketika ia mencoba kombinasi ungu lavender dan emas pucat dengan harapan menciptakan warna agung untuk motif parang barong, ia tak sengaja membuat semua ayam di kandang belakang rumah tetangganya, Pak RT Broto, bertelur dengan cangkang berwarna biru Tiffany. Pak RT Broto, seorang pensiunan pegawai jawatan tera yang sangat menjunjung tinggi standardisasi warna telur ayam kampung, tentu saja menjadi bingung dan sedikit panik. Ia mengira ayam-ayamnya telah terpapar radiasi dari menara BTS ilegal atau mungkin salah makan pakan impor dari planet Zog.
+
+Kekacauan kecil mulai menyebar di Kota Bumbu Rendang. Air mancur di alun-alun kota tiba-tiba menyemburkan air berwarna merah muda pekat selama lima belas menit, menyebabkan kepanikan singkat di antara pedagang es cincau yang khawatir stok mereka terkontaminasi sirup frambos raksasa. Patung pahlawan lokal yang terbuat dari perunggu di depan kantor kelurahan secara misterius berubah warna menjadi belang-belang seperti macan tutul selama satu jam, memicu perdebatan sengit di grup WhatsApp warga tentang apakah ini pertanda keberuntungan atau kutukan akibat pembangunan jalan layang yang mangkrak.
+
+Pak Sutarman mulai merasa sedikit bersalah, tetapi juga sangat tergoda. Kekuatan untuk mengendalikan warna semesta ada di tangannya! Ia bisa menciptakan batik dengan warna yang belum pernah terbayangkan sebelumnya! Batik dengan warna senja di Mars! Batik dengan warna mimpi basah seekor platipus! Batik dengan warna keheningan setelah tetangga sebelah selesai karaoke!
+
+## Kedatangan Sang Profesor Teori Resonansi
+
+Berita tentang anomali warna di Kota Bumbu Rendang akhirnya sampai ke telinga Profesor Kwintilian Magnus, seorang akademisi lokal yang menghabiskan sebagian besar hidupnya meneliti "Teori Resonansi Kromatik Antar Dimensi," sebuah teori yang dianggap oleh rekan-rekannya sesama dosen di Universitas Lokal Bumbu Rendang (ULBR) sebagai alasan yang bagus untuk sering bolos mengajar. Profesor Kwintilian adalah sosok eksentrik dengan kacamata setebal dasar botol kecap, rambut yang selalu tampak seperti baru saja tersengat listrik statis dari karpet bulu Anggora, dan kebiasaan menjelaskan konsep fisika kuantum menggunakan analogi penjual cilok.
+
+Ketika mendengar tentang ayam bertelur biru, air mancur pink, dan patung belang-belang, antena teoretis Profesor Kwintilian langsung bergetar hebat. "Ini dia!" serunya di ruang kerjanya yang dipenuhi papan tulis berisi rumus-rumus yang lebih mirip coretan balita hiperaktif. "Fluktuasi kromatik ini jelas bukan fenomena alam biasa! Ini pasti terkait dengan pergeseran frekuensi resonansi warna pada membran realitas lokal! Atau mungkin... seseorang menemukan artefak pengendali spektrum!"
+
+Dengan semangat membara layaknya pedagang kaki lima yang melihat rombongan turis, Profesor Kwintilian memulai investigasinya. Ia mewawancarai Pak RT Broto (yang hanya bisa menjelaskan tentang standar SNI telur ayam), petugas kebersihan alun-alun (yang mengira air mancur pink itu ulah iseng remaja alay), dan penjaga kantor kelurahan (yang bersumpah patung itu berkedip padanya). Setelah mengumpulkan data-data yang sangat tidak membantu ini, Profesor Kwintilian menggunakan intuisinya yang setajam silet tumpul dan alat pendeteksi anomali spektral buatannya sendiri (yang terdiri dari radio AM bekas, saringan teh, dan baterai jam dinding) untuk melacak sumber gangguan.
+
+Alatnya berbunyi "kriiik... kroook... meong?" saat ia melewati rumah Pak Sutarman. "Aha!" pikir Profesor Kwintilian. "Pola interferensi gelombang warna yang aneh, ditambah resonansi felin-kuantum minor! Pasti di sini!"
+
+Ia mengetuk pintu rumah Pak Sutarman dengan irama ketukan sandi Morse yang berarti "Sains Memanggil". Pak Sutarman, yang sedang mencoba menciptakan warna "biru melankolis seperti langit sebelum hujan tagihan", membuka pintu dengan enggan.
+
+"Selamat siang, Tuan!" sapa Profesor Kwintilian dengan antusiasme yang berlebihan. "Saya Profesor Kwintilian Magnus dari ULBR, divisi studi fenomena spektral tak terduga. Apakah Anda baru-baru ini mengalami perubahan warna yang signifikan pada properti atau hewan peliharaan Anda? Mungkin sebuah perangkat polihedral bercahaya?"
+
+Pak Sutarman menatap profesor itu dari atas ke bawah. "Profesor siapa? Tidak ada yang berubah warna di sini, kecuali mungkin kesabaran saya," jawabnya datar, mencoba menyembunyikan dodecahedron di balik punggungnya, yang sialnya malah membuat pot bunga di teras berubah warna dari terakota menjadi hijau limau.
+
+Mata Profesor Kwintilian berbinar melihat pot bunga itu. "Luar biasa! Pergeseran hue yang instan! Tanda tangan energi dari Manipulator Kromatik orde-12! Anda pasti memilikinya! Benda itu, dodecahedron!"
+
+## Kolaborasi yang Tidak Harmonis
+
+Pak Sutarman, setelah didesak dengan berbagai argumen ilmiah yang melibatkan istilah-istilah seperti "fluktuasi vakum berwarna" dan "entalpi estetika", akhirnya mengakui keberadaan dodecahedron tersebut. Ia berharap profesor itu bisa membantunya mengendalikan kekuatan benda aneh itu agar ia bisa fokus pada tujuan utamanya: batik.
+
+Namun, kolaborasi antara pengrajin pragmatis dan akademisi eksentrik ini berjalan seperti mencampurkan minyak dan air... yang kemudian keduanya secara acak berubah warna menjadi ungu dan kuning polkadot. Pak Sutarman ingin menggunakan dodecahedron untuk mencari kombinasi warna spesifik: nila yang sempurna, merah mengkudu yang dalam, cokelat soga yang klasik. Sementara itu, Profesor Kwintilian lebih tertarik pada potensi teoretisnya: memetakan hubungan antara warna dan emosi, mencoba berkomunikasi dengan dimensi lain melalui spektrum cahaya tampak, atau sekadar ingin tahu apa yang terjadi jika seluruh kota diubah warnanya menjadi magenta transparan.
+
+"Pak Sutarman, Anda tidak mengerti!" seru Profesor Kwintilian sambil menunjuk rumus acak di buku catatannya. "Ini bukan sekadar alat pewarna batik! Ini adalah kunci untuk memahami matriks fundamental realitas! Bagaimana jika kita coba kombinasi Sian-Magenta-Kuning-Hitam secara bersamaan di keempat sisi primer? Menurut perhitungan saya, itu bisa membuka portal sementara ke dimensi di mana semua bentuk kehidupan berkomunikasi melalui perubahan warna kulit!"
+
+"Profesor," balas Pak Sutarman dengan nada lelah, sambil mengelap keringat di dahinya yang kini berwarna kehijauan akibat efek samping dodecahedron. "Saya hanya ingin warna nila yang pas untuk motif sido luhur saya. Kalaupun ada portal terbuka, saya harap itu portal menuju toko kelontong yang menjual gula jawa asli, bukan dimensi alien berkulit pelangi."
+
+Perdebatan mereka seringkali memicu efek samping warna yang semakin aneh di Kota Bumbu Rendang. Suatu kali, saat berdebat tentang apakah warna 'beige' itu sebenarnya konspirasi pabrik cat atau bukan, mereka tak sengaja memutar kombinasi yang menyebabkan semua awan di langit berubah bentuk menjadi mirip berbagai jenis perabot rumah tangga: ada awan berbentuk sofa, awan berbentuk lemari es, bahkan awan kecil berbentuk tatakan gelas. Di lain waktu, argumen sengit tentang superioritas warna hijau botol versus hijau lumut mengakibatkan Sungai Bengawan Rendang yang biasanya berwarna cokelat keruh, tiba-tiba mengalirkan air berwarna perak berkilauan selama beberapa jam, menarik perhatian para penambang emas ilegal yang kecewa karena ternyata itu hanya efek visual.
+
+Ditambah lagi, muncul efek samping baru yang lebih aneh. Kombinasi warna tertentu mulai memicu fenomena auditif atau bahkan olfaktori. Memutar sisi biru kobalt dan oranye jeruk secara bersamaan akan membuat lagu keroncong lawas terdengar samar-samar di seluruh penjuru kota. Kombinasi merah marun dan kuning gading secara acak melepaskan aroma samar-samar seperti roti bakar yang baru diangkat dari panggangan, membuat warga kebingungan mencari sumbernya. Pak Sutarman dan Profesor Kwintilian kini harus bekerja lebih hati-hati, takut jika kombinasi berikutnya akan memicu hujan bakso atau membuat semua orang berbicara dengan aksen bajak laut.
+
+## Puncak Kekacauan Kromatik dan Epifani Batik
+
+Pak Sutarman mulai frustrasi. Alih-alih menemukan kombinasi warna batik impiannya, ia malah sibuk mengatasi kekacauan warna dan fenomena aneh lainnya. Profesor Kwintilian, di sisi lain, semakin bersemangat mencatat setiap anomali sebagai bukti kebenaran teorinya, bahkan mulai merencanakan simposium internasional bertajuk "Dodecahedron dan Dampaknya Terhadap Estetika Urban serta Potensi Komunikasi Interdimensional via Spektrum Terlihat".
+
+Akhirnya, Pak Sutarman memutuskan untuk melakukan satu upaya terakhir yang nekat. Ia akan mencoba menciptakan kombinasi warna paling kompleks yang bisa ia bayangkan, sebuah simfoni visual yang diharapkan akan menghasilkan warna dasar untuk batik mahakaryanya, "Semesta dalam Secarik Kain". Ia mengabaikan peringatan Profesor Kwintilian tentang potensi "paradoks kromatik" atau "ledakan pelangi".
+
+Di gudang belakangnya, dikelilingi oleh kain-kain yang warnanya sudah seperti tumpahan cat di toko bangunan, Pak Sutarman memegang Dodecahedron Primordial. Ia menarik napas dalam-dalam, lalu mulai memutar sisi-sisinya dengan cepat, menggabungkan biru malam, emas senja, hijau hutan, merah darah, ungu anggrek, perak bintang, dan entah warna apalagi yang muncul dari intuisinya. Dodecahedron itu berputar semakin cepat, cahayanya semakin terang, memancarkan energi warna-warni yang membuat udara di sekitarnya terasa bergetar.
+
+Profesor Kwintilian, yang mengintip dari jendela, berteriak, "Jangan! Itu kombinasi terlarang! Bisa menyebabkan inversi spektral total atau setidaknya membuat semua kucing di kota ini bisa bermain saksofon!"
+
+Terlambat.
+
+Cahaya menyilaukan meledak dari dodecahedron, bukan ledakan fisik, tapi ledakan warna murni. Seluruh Kota Bumbu Rendang terdiam. Selama beberapa detik, segala sesuatu kehilangan warnanya, menjadi hitam putih seperti film jadul. Lalu, perlahan, warna kembali. Tapi bukan warna biasa.
+
+Selama satu jam penuh, seluruh Kota Bumbu Rendang diselimuti oleh satu skema warna yang anehnya harmonis: perpaduan antara warna tembaga antik, biru kehijauan laut dalam, dan krem pucat seperti kertas lontar kuno. Bangunan, jalanan, pohon, bahkan pakaian orang-orang, semuanya mengadopsi palet warna yang menenangkan namun sedikit melankolis ini. Suasananya menjadi tenang, hampir meditatif. Orang-orang berhenti dari aktivitas mereka, hanya menatap sekeliling dengan perasaan damai yang aneh. Bahkan ayam-ayam Pak RT Broto berhenti berkokok dan hanya mematuk-matuk tanah dengan anggun.
+
+Di tengah keheningan berwarna tembaga itu, Pak Sutarman menatap kain putih di depannya. Tidak ada warna ajaib yang muncul. Kain itu tetap putih. Dan entah kenapa, ia merasa lega. Ia melihat tangannya, yang juga berwarna krem pucat sementara. Ia melihat Profesor Kwintilian yang berdiri kaku di jendela, tampak seperti patung perunggu berwarna tembaga.
+
+Lalu, sama cepatnya seperti saat dimulai, efek warna itu memudar. Kota Bumbu Rendang kembali ke warna normalnya yang sedikit kusam namun familiar. Si Belang kembali menjadi belang tiga, celemek Pak Sutarman kembali ke warna aslinya (yang ternyata memang agak pudar), dan Sungai Bengawan Rendang kembali cokelat keruh.
+
+Pak Sutarman memandang dodecahedron di tangannya. Benda itu kini tampak biasa saja, cahayanya redup. Ia lalu memandang tumpukan kain batik klasiknya di sudut gudang: warna nila yang dalam, cokelat soga yang hangat, putih kapas yang bersih.
+
+"Mungkin," gumam Pak Sutarman pada dirinya sendiri, "kombinasi warna terbaik itu bukan yang paling aneh atau paling kompleks. Mungkin yang terbaik adalah yang sudah ada, yang sudah teruji oleh waktu." Ia merasa lelah dengan eksperimen warna. Mengejar yang baru dan spektakuler ternyata jauh lebih melelahkan daripada menyempurnakan yang sudah ia kuasai.
+
+Ia membungkus Dodecahedron Primordial itu dengan kain mori bekas, menyimpannya kembali di sudut tergelap gudangnya, di bawah tumpukan majalah resep sambal kuantum. Mungkin suatu hari ia akan mengeluarkannya lagi, sekadar untuk mengubah warna kopinya menjadi biru langit di pagi yang membosankan. Tapi untuk sekarang, ia ingin kembali mencanting motif sido luhur dengan warna nila klasik. Ada keindahan tersendiri dalam keterbatasan.
+
+Profesor Kwintilian, setelah pulih dari keterkejutan akibat "Sinkronisasi Kromatik Temporer Skala Kota", segera menulis makalah ilmiah setebal bantal. Makalah itu, yang berjudul "Analisis Awal Fenomena Pemudaran Warna Kolektif di Zona Urban Terpencil: Sebuah Studi Kasus Resonansi Dodecahedral dan Implikasinya pada Psikologi Massa serta Pasar Telur Ayam Lokal", ditolak oleh semua jurnal ilmiah ternama, tetapi menjadi bahan gosip yang menarik di kantin ULBR.
+
+Kota Bumbu Rendang perlahan kembali normal, meskipun beberapa warga masih sesekali melaporkan melihat kilatan warna aneh di sudut mata mereka atau mencium aroma roti bakar tanpa sumber yang jelas. Pak Sutarman kembali menjadi pengrajin batik biasa, meskipun senyumnya kini sedikit lebih misterius, dan kadang-kadang, jika diperhatikan baik-baik, ujung jarinya tampak memancarkan cahaya kehijauan yang sangat samar saat ia sedang fokus mencanting. Dan Si Belang? Ia tetap menjadi kucing belang tiga biasa, meskipun terkadang ia menatap pantulan dirinya di genangan air dengan ekspresi bingung, seolah mencoba mengingat apakah ia pernah berwarna hijau neon atau tidak.
+
+---
+**Illustration:** "A slightly grumpy middle-aged Indonesian man (Pak Sutarman) in a batik shirt standing in a chaotic attic filled with strange objects (a backward-sewing machine, a radio with weird antennas). He holds a glowing twelve-sided dodecahedron. His calico cat nearby has suddenly turned fluorescent green with orange polka dots and looks utterly confused. The lighting is dim, dusty, with a single beam of light illuminating the strange scene."

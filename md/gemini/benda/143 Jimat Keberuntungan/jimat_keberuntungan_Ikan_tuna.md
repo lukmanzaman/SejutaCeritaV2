@@ -1,0 +1,84 @@
+# Hikayat Kepala Ikan Yang Membatu dan Takdir Alpukat Matang Sempurna
+
+Di kota Pesisir Kerinduan Yang Tak Kunjung Padam, sebuah pemukiman yang namanya jauh lebih puitis daripada kondisi jalanannya yang kerap berlubang secara strategis, hiduplah sebuah legenda modern. Bukan legenda tentang pahlawan gagah berani atau naga penyembur api rasa durian, melainkan tentang sebuah kepala ikan tuna yang telah membatu, yang secara tidak sengaja ditemukan dalam sebungkus mi instan rasa kaldu udang edisi terbatas yang sudah kedaluwarsa tiga dekade lalu. Kepala ikan ini, yang kemudian dikenal sebagai Sang Kepala Tuna Pembawa Berkah (meski beberapa warga iseng menyebutnya Si Keras Kepala), diyakini memiliki kekuatan supranatural yang spesifikasinya sungguh membingungkan: menjamin kematangan alpukat yang sempurna, mencegah kaos kaki kehilangan pasangannya di mesin cuci, dan membuat kopi instan terasa… yah, sedikit *kurang* instan.
+
+## Bab Satu: Penemuan yang (Agak) Mengejutkan dan Awal Mula Sebuah Keyakinan
+
+Adalah Pak Sobirin, seorang pensiunan juru hitung ikan teri yang kini mengisi hari-harinya dengan mengumpulkan tutup botol berbentuk aneh dan merenungkan fluktuasi harga ikan kembung, yang menemukan artefak ajaib ini. Suatu sore yang cerah namun berangin (anginnya membawa aroma garam dan sedikit penyesalan), Pak Sobirin sedang membereskan gudang warisan mendiang kakek buyutnya, seorang kolektor barang-barang yang "mungkin suatu saat berguna". Di antara tumpukan kaleng biskuit kosong dan majalah tentang perkutut tahun 70-an, ia menemukan sebuah kotak kardus lusuh berisi puluhan bungkus mi instan purba. Penasaran, ia membuka satu bungkus. Alih-alih menemukan serbuk bumbu dan mi keriting, ia malah mendapati sebuah objek keras, berwarna kelabu kecoklatan, dengan tatapan mata kosong yang membatu – jelas sebuah kepala ikan tuna, terawetkan sempurna oleh waktu dan entah-apa-lagi-yang-ada-dalam-bungkus-mi-itu.
+
+Awalnya, Pak Sobirin hanya menganggapnya sebagai keanehan semata. Mungkin ini semacam hadiah promosi yang gagal total, pikirnya. Ia meletakkan kepala tuna itu di rak dapurnya, di antara toples kerupuk dan sebotol kecap manis yang isinya tinggal harapan. Namun, keesokan paginya, sesuatu yang luar biasa (menurut standar Pesisir Kerinduan Yang Tak Kunjung Padam) terjadi. Alpukat yang dibelinya kemarin, yang kerasnya seperti batu kali, pagi itu matang dengan sempurna. Bukan hanya matang, tapi *sempurna*. Teksturnya lembut merata, warnanya hijau menggoda, tanpa satu titik hitam pun. Pak Sobirin, yang biasanya harus berjudi dengan nasib setiap kali membeli alpukat, terperangah.
+
+Seminggu kemudian, fenomena aneh berlanjut. Stok kaos kakinya yang biasanya selalu ganjil setelah dicuci, kini selalu lengkap berpasangan. Lalu, kopi instan sachetan yang biasa diminumnya terasa sedikit lebih berkelas, seolah-olah biji kopinya sempat berlibur ke Kolombia sebentar sebelum digiling. Pak Sobirin mulai curiga. Pandangannya tertuju pada kepala tuna membatu di rak. Mungkinkah? Dengan penuh keyakinan yang tumbuh dari serangkaian kebetulan yang menyenangkan, Pak Sobirin mendeklarasikan Kepala Tuna Membatu sebagai jimat keberuntungan. Ia bahkan memberinya nama kehormatan: Kanjeng Kepala Tuna Pemberi Alpukat Sempurna.
+
+Kabar ini menyebar secepat gosip tentang diskon minyak goreng di pasar. Warga Pesisir Kerinduan Yang Tak Kunjung Padam, yang pada dasarnya mudah bosan dan selalu mencari hal baru untuk dibicarakan selain cuaca dan harga ikan, menyambut berita ini dengan campuran antara skeptisisme dan harapan tersembunyi.
+
+## Bab Dua: Skeptisisme Bu Laksmi dan Kedatangan Sang Ilmuwan
+
+Bu Laksmi, pemilik 'Warung Serba Ada Tapi Kurang Lengkap' yang terletak tepat di seberang rumah Pak Sobirin, adalah salah satu yang paling skeptis. "Ah, Pak Sobirin itu ada-ada saja," gumamnya sambil menata ulang pajangan sabun colek di etalasenya. "Kemarin dia bilang tutup botol limun bentuk kodok bisa memprediksi hujan. Nyatanya kemarin panas terik sampai jemuran ikan asin saya gosong."
+
+Namun, Bu Laksmi tak bisa menyangkal beberapa kejadian aneh yang menimpanya belakangan ini. Suatu hari, ia kehilangan kunci warungnya. Setelah panik mencari ke mana-mana, ia tak sengaja melirik ke arah rumah Pak Sobirin, tempat Kanjeng Kepala Tuna kini dipajang di jendela depan dengan alas beludru merah (bekas taplak meja). Sambil menggerutu pelan tentang takhayul, ia kembali ke warungnya dan menemukan kuncinya tergantung manis di gagang pintu, padahal ia yakin seratus persen sudah memeriksanya di sana. "Paling tadi nyelip," kilahnya dalam hati, meski sedikit ragu.
+
+Kejadian kedua lebih subtil. Pelanggan setianya, Pak Jumadi si tukang sol sepatu, tiba-tiba memuji rasa teh tawar buatannya. "Tumben, Bu, tehnya hari ini rasanya lebih… bulat?" kata Pak Jumadi sambil menyeruput tehnya. Bu Laksmi hanya mengernyit. Ia menggunakan merek teh, takaran gula (nol, karena tawar), dan air yang sama seperti biasa. Mungkinkah ini efek psikologis dari gosip kepala tuna? Atau jangan-jangan…
+
+Di tengah kebingungan lokal ini, datanglah Profesor Algebrius Von Tuna. Seorang iktiologis (ahli perikanan, bukan ahli aljabar meskipun namanya menyarankan demikian) dari Universitas Terkenal Entah Di Mana, dengan rambut acak-acakan seperti sarang burung camar dan kacamata setebal dasar botol soda. Ia mendengar desas-desus tentang fosil kepala tuna ajaib dari sebuah jurnal ilmiah *online* yang kredibilitasnya diragukan (judul artikelnya: "Fenomena Ikan Tuna Membatu dan Pengaruhnya Terhadap Kematangan Avokad di Pesisir Terpencil"). Didorong oleh rasa penasaran ilmiah dan sedikit kebosanan akademis, Profesor Von Tuna datang ke Pesisir Kerinduan Yang Tak Kunjung Padam dengan niat membuktikan bahwa Kanjeng Kepala Tuna hanyalah fosil biasa tanpa kekuatan magis alpukat sama sekali.
+
+"Ini jelas *Gadus morhua*… eh, maksud saya, *Thunnus* sp., kemungkinan besar *Thunnus albacares*," gumam Profesor Von Tuna saat pertama kali melihat Kanjeng Kepala Tuna melalui jendela rumah Pak Sobirin, sambil mencatat di buku saku kecilnya. "Proses fosilisasi dalam medium mi instan ini… sungguh tidak lazim. Tapi magis? Omong kosong!"
+
+Pak Sobirin, yang kini telah menobatkan dirinya sebagai Juru Kunci dan Penerjemah Sabda Kanjeng Kepala Tuna, menyambut Profesor Von Tuna dengan senyum penuh arti. "Ah, Tuan Profesor. Anda datang untuk menyaksikan keajaiban, bukan? Kanjeng Kepala baru saja bersabda bahwa hari ini harga ikan tongkol akan stabil."
+
+Profesor Von Tuna hanya bisa menghela napas. Misinya tampaknya akan lebih sulit dari yang diperkirakan.
+
+## Bab Tiga: Ujian Ilmiah yang Terhalang Absurditas dan Botol-Botol Berbicara
+
+Profesor Algebrius Von Tuna bertekad melakukan serangkaian tes non-invasif pada Kanjeng Kepala Tuna. Ia membawa peralatan canggih (menurut standarnya): sebuah kaca pembesar antik, satu set kuas arkeologi mini, dan aplikasi pengukur kepadatan batuan di ponsel pintarnya yang baterainya sering habis. Namun, usahanya selalu terhalang.
+
+Pertama, Pak Sobirin bersikeras bahwa Kanjeng Kepala Tuna hanya boleh 'disentuh secara ilmiah' pada hari Selasa Kliwon antara jam 2 dan 3 sore, setelah diberi sesajen berupa tiga buah alpukat mentega dan segelas kopi tubruk tanpa gula. "Ini sesuai petunjuk Kanjeng Kepala," jelas Pak Sobirin dengan wajah serius. Profesor Von Tuna mencoba berdebat, menjelaskan tentang metode ilmiah dan urgensi penelitian, tapi Pak Sobirin hanya menunjuk ke arah kepala tuna itu. "Lihat tatapannya? Beliau tidak setuju dengan jadwal Anda."
+
+Kedua, ketika Profesor Von Tuna akhirnya berhasil mendekati Kanjeng Kepala Tuna pada hari dan jam yang ditentukan (setelah dengan enggan membeli tiga alpukat termahal di pasar), peralatannya mulai bertingkah aneh. Aplikasi pengukur kepadatan di ponselnya tiba-tiba menampilkan tulisan "Error 404: Keberuntungan Tidak Ditemukan", lalu mati total. Kaca pembesarnya inexplicably berkabut tebal, padahal cuaca cerah. Kuas arkeologinya patah jadi dua saat mencoba membersihkan debu imajiner dari sirip batu sang tuna.
+
+"Ini sabotase!" tuduh Profesor Von Tuna, menatap Pak Sobirin dengan curiga.
+
+Pak Sobirin mengangkat bahu. "Bukan sabotase, Profesor. Itu Kanjeng Kepala sedang… *berkomunikasi*. Beliau agak pemalu kalau difoto atau diukur-ukur." Kemudian, dengan nada misterius, Pak Sobirin mengeluarkan koleksi tutup botol aneka bentuknya. "Untuk memahami Kanjeng Kepala, kita tidak bisa pakai alat canggih. Kita harus pakai… intuisi. Dan tutup botol ini."
+
+Ia mulai menyusun tutup-tutup botol itu di atas meja, membentuk pola-pola aneh. Ada tutup botol limun bentuk kodok, tutup botol sirup rasa mawar, tutup botol kecap asin bergambar naga. "Lihat," kata Pak Sobirin, menunjuk formasi tutup botol itu. "Tutup kodok diapit dua tutup mawar, artinya hari ini baik untuk menjemur kerupuk. Tutup naga sedikit miring ke kiri, artinya Profesor sebaiknya tidak makan udang hari ini, mungkin alergi."
+
+Profesor Von Tuna memijat pelipisnya. Ia datang untuk membongkar mitos, tapi malah terjebak dalam ritual interpretasi tutup botol. Di sisi lain, Bu Laksmi mulai merasakan 'berkah' Kanjeng Kepala Tuna semakin nyata. Suatu pagi, ia menemukan sebungkus uang kembalian ekstra di laci kasirnya, padahal hitungannya kemarin sudah pas. Lalu, mesin parut kelapa tuanya yang sering macet, tiba-tiba bekerja lebih lancar dari biasanya. Ia mulai berpikir, mungkin ada benarnya juga omongan Pak Sobirin. Ia bahkan mulai meletakkan sebutir alpukat mentah di depan warungnya setiap pagi, 'agar diberkahi Kanjeng Kepala'.
+
+Sementara itu, reputasi Kanjeng Kepala Tuna menyebar ke desa-desa tetangga. Orang-orang mulai datang berziarah, membawa persembahan aneh: ada yang membawa kail pancing berkarat, jaring ikan sobek, bahkan satu kaleng sarden rasa saus tomat. Mereka meminta berkah untuk hal-hal spesifik: agar hasil tangkapan melimpah, agar cucian cepat kering saat musim hujan, agar sinyal televisi tidak hilang saat pertandingan bola penting. Pak Sobirin, dengan bantuan tutup botolnya, memberikan 'wejangan' yang samar-samar dan selalu bisa diinterpretasikan sesuai keinginan si penanya.
+
+## Bab Empat: Krisis Ikan Teri dan Ritual Puncak Tutup Botol
+
+Situasi di Pesisir Kerinduan Yang Tak Kunjung Padam mencapai titik absurditas baru ketika Juragan Hamid, pemasok utama ikan teri untuk seluruh kota (dan satu-satunya yang tahu cara membuat teri medan palsu yang rasanya nyaris asli), mengancam akan menghentikan pasokannya. Alasannya? Ia merasa 'tidak dihargai' oleh Kanjeng Kepala Tuna.
+
+"Saya sudah tiga kali datang bawa sesajen teri kualitas super," keluh Juragan Hamid di warung Bu Laksmi, sambil mencomot kerupuk udang. "Tapi apa kata Pak Sobirin berdasarkan petunjuk tutup botolnya? 'Jangan terlalu berharap pada teri, coba peruntungan di bisnis rumput laut'. Ini penghinaan! Kanjeng Kepala tidak mengerti arti dedikasi pada dunia per-teri-an!"
+
+Kabar ini membuat panik seisi kota. Tanpa pasokan Juragan Hamid, industri sambal teri, nasi goreng teri, dan peyek teri lokal terancam kolaps. Delegasi warga mendatangi Pak Sobirin, menuntut solusi. Pak Sobirin, setelah berkonsultasi intens dengan tutup botolnya (proses yang melibatkan banyak gumaman dan sesekali mengocok tutup botol dalam kaleng biskuit), mengumumkan bahwa solusi hanya bisa datang melalui Ritual Agung Tutup Botol yang akan diadakan saat puncak perayaan tahunan kota: Festival Alpukat Matang Sempurna.
+
+Profesor Von Tuna melihat ini sebagai kesempatan emas. Di tengah keramaian festival, ia berencana menyelinap dan mengambil sampel kecil dari Kanjeng Kepala Tuna untuk dianalisis di laboratorium darurat yang ia siapkan di kamar penginapannya (yang terdiri dari mikroskop mainan dan satu set tabung reaksi pinjaman dari laboratorium sekolah setempat). "Ini saatnya membuktikan pada dunia bahwa ini hanya batu!" tekadnya.
+
+Festival Alpukat Matang Sempurna berlangsung meriah, meskipun agak aneh. Ada lomba mengupas alpukat tercepat dengan mata tertutup, parade kostum bertema ikan tuna, dan tentu saja, puncak acara: Ritual Agung Tutup Botol oleh Pak Sobirin di depan Kanjeng Kepala Tuna yang diletakkan di panggung utama.
+
+Saat Pak Sobirin mulai menyusun tutup botolnya dengan khidmat, diiringi musik gamelan sumbang dari grup musik lokal 'Simfoni Ombak Senggol', Profesor Von Tuna mencoba mendekati Kanjeng Kepala Tuna dari belakang panggung. Ia berhasil mendekat, mengeluarkan palu geologi kecil dan pahat mini. Tepat saat ia akan mengambil sampel, sebuah alpukat raksasa (bagian dari dekorasi panggung) tiba-tiba menggelinding jatuh, nyaris menimpanya. Profesor terkejut, mundur beberapa langkah, dan secara tidak sengaja menyenggol kabel sound system. Terdengar bunyi 'kresek-kresek' keras, lalu musik gamelan berhenti total.
+
+Di saat yang sama, di depan panggung, Juragan Hamid yang sedang mengamati ritual dengan wajah masam, tiba-tiba terpeleset kulit alpukat sisa lomba kupas alpukat tadi pagi yang entah bagaimana bisa sampai di sana. Ia jatuh terduduk dengan tidak elegan. Anehnya, saat jatuh, tangannya tak sengaja menekan tombol 'play' pada sebuah radio transistor tua milik salah satu panitia. Radio itu menyiarkan lagu dangdut lawas tentang cinta dan ikan asin.
+
+Semua orang terdiam. Pak Sobirin berhenti menyusun tutup botol. Ia menatap Juragan Hamid yang masih terduduk, lalu menatap Kanjeng Kepala Tuna, lalu menatap formasi tutup botolnya. Wajahnya bersinar.
+
+"Petunjuk Kanjeng Kepala sudah jelas!" seru Pak Sobirin. "Jatuhnya Tuan Hamid adalah tanda bahwa beliau harus 'duduk' dan merenung! Dan lagu ikan asin ini… ini adalah pesan bahwa rezeki tidak hanya dari teri! Kanjeng Kepala memberkati usaha ikan asin Tuan Hamid!"
+
+Juragan Hamid, yang awalnya marah karena jatuh, tiba-tiba tertegun. Ikan asin? Ia memang sudah lama berpikir untuk diversifikasi usaha. Jatuh terpeleset kulit alpukat diiringi lagu ikan asin… mungkinkah ini memang pertanda? Ia bangkit berdiri, membersihkan celananya. "Baiklah, Pak Sobirin. Saya… saya akan coba pertimbangkan bisnis ikan asin. Pasokan teri… tetap jalan."
+
+Warga bersorak gembira. Krisis teratasi. Profesor Von Tuna berdiri terpaku di belakang panggung, palu geologinya tergantung lemas di tangan. Ia gagal total. Rangkaian kejadian absurd ini terlalu sulit untuk dijelaskan dengan logika ilmiah.
+
+## Bab Lima: Epilog yang Renyah dan Sedikit Berbau Ikan
+
+Kehidupan di Pesisir Kerinduan Yang Tak Kunjung Padam kembali normal, atau setidaknya, kembali ke tingkat absurditas yang biasa. Kanjeng Kepala Tuna semakin dihormati. Pak Sobirin kini membuka layanan konsultasi tutup botol dengan jadwal yang padat, memerlukan reservasi minimal dua minggu sebelumnya. Ia bahkan menerbitkan buku panduan kecil berjudul "Memahami Kehendak Semesta Melalui Tutup Botol Bekas".
+
+Bu Laksmi sepenuhnya menerima 'berkah' Kanjeng Kepala. Warungnya kini punya menu andalan baru: Roti Bakar Alpukat Berkah Tuna, yang laris manis meskipun harganya sedikit lebih mahal. Ia mengklaim alpukatnya selalu matang sempurna berkat kedekatan warungnya dengan Sang Kanjeng Kepala.
+
+Profesor Algebrius Von Tuna akhirnya menyerah. Ia kembali ke universitasnya dengan membawa cerita yang sulit dipercaya dan tanpa sampel fosil. Ia kemudian menulis sebuah makalah panjang yang membingungkan, berjudul "Studi Preliminer Mengenai Kemungkinan Interkoneksi Metafisik antara Fosil *Thunnus sp.*, Kematangan Buah *Persea americana*, dan Pola Kejatuhan Acak pada Permukaan Licin: Sebuah Pendekatan Ikhtiologis-Fenomenologis". Makalah itu ditolak oleh semua jurnal ilmiah terkemuka, tapi menjadi viral di forum-forum teori konspirasi penggemar ikan.
+
+Dan Kanjeng Kepala Tuna? Ia tetap diam membatu di tempatnya, di jendela rumah Pak Sobirin, dengan tatapan matanya yang kosong namun seolah menyimpan semua rahasia alam semesta – atau setidaknya, rahasia mendapatkan alpukat yang matang sempurna setiap saat. Pesisir Kerinduan Yang Tak Kunjung Padam mungkin tidak pernah benar-benar memahami Kanjeng Kepala Tuna, tapi mereka bahagia dengan keyakinan mereka, selama persediaan alpukat matang dan kaos kaki mereka tetap berpasangan. Karena terkadang, keberuntungan paling berharga adalah yang paling spesifik dan paling tidak masuk akal.
+
+---
+**Illustration:** "A detailed, slightly comical illustration of a petrified tuna fish head with large, glassy eyes, sitting majestically on a red velvet cushion inside a glass display case on a windowsill. Outside the window, the eccentric Professor Von Tuna, wearing thick glasses and looking utterly baffled, is nearly hit by a giant, rolling avocado that fell from a nearby festival float. In the foreground, Pak Sobirin, a kindly old man, is solemnly arranging colorful, strangely shaped bottle caps on a small table, interpreting their meaning."

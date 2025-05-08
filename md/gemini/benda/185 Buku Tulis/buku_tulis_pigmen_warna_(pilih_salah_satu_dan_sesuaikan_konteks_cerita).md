@@ -1,0 +1,46 @@
+# Nasib Dunia di Ujung Pensil 2B
+
+## Departemen Kertas Terlantar dan Mimpi yang Pudar
+
+Di sudut kota yang lebih dikenal karena lubang jalannya yang mampu menelan sepeda motor daripada pencapaian arsitekturnya, berdiri sebuah bangunan berwarna krem kusam. Bangunan ini menampung Departemen Arsip Goresan Terlupakan (DAGT), sebuah lembaga pemerintah yang keberadaannya sering dilupakan, bahkan oleh pemerintah itu sendiri. Misi utama DAGT terdengar mulia sekaligus absurd: mengumpulkan, mengkatalogkan, dan menyimpan setiap buku tulis bekas yang ditemukan di batas kota. Mulai dari catatan belanjaan yang separuh jadi, puisi cinta remaja yang gagal total, hingga sketsa monster imajiner yang digambar saat rapat membosankan.
+
+Barnaby Bakewell adalah salah satu jiwa malang yang terdampar di departemen ini. Pekerjaannya, secara teori, adalah Asisten Kurator Junior Spesialis Konten Sub-Paragraf. Secara praktik, ia menghabiskan hari-harinya memilah tumpukan buku tulis berdebu, mengklasifikasikannya berdasarkan sistem yang tampaknya dirancang oleh seseorang yang terlalu banyak minum kopi dan membaca filsafat murahan. Kategori favoritnya adalah "Potensi Menimbulkan Nostalgia Akut Level 3" dan "Kecenderungan Spiral Kawat Merusak Jari Tingkat Beta".
+
+Atasan Barnaby, Nyonya Esmeralda Pingle, adalah Kepala Divisi Klasifikasi dan Validasi Sentimen Tekstual. Seorang wanita dengan tatapan setajam penjepit kertas dan keyakinan sekokoh lemari arsip baja, Nyonya Pingle percaya bahwa buku-buku tulis ini adalah kunci untuk memahami... yah, *sesuatu*. Mungkin pola migrasi burung gereja, atau penyebab utama kenapa kaus kaki selalu hilang sebelah saat dicuci. Teorinya berubah setiap minggu, tergantung pada memo internal mana yang terakhir ia baca (atau salah tafsir). "Barnaby," katanya suatu pagi, suaranya kering seperti kertas amplas, "Perhatikan Peraturan 7-Garis-Miring-Alfa-9 tentang Analisis Kerapatan Coretan Abstrak. Ini krusial untuk Proyeksi Pola Kerontokan Daun Musim Gugur tahun depan!"
+
+Barnaby hanya mengangguk lesu. Hari itu, seperti hari-hari lainnya, ia dihadapkan pada gunung buku tulis. Salah satunya menarik perhatiannya sejenak – sebuah buku tulis bersampul biru pudar dengan stiker es krim yang hampir lepas. Isinya hanyalah daftar belanjaan dan beberapa nomor telepon tanpa nama. Barnaby menghela napas, mencatatnya dalam sistem sebagai "Ancaman Naratif Minimal, Indikasi Kuat Kebutuhan Pokok Sehari-hari", lalu melemparkannya ke tumpukan "Akan Diproses Jika Kiamat Belum Terjadi". Ia sempat mencatat dalam hati bahwa jumlah halamannya ganjil: 59, sebuah bilangan prima. Detail sepele yang segera ia lupakan demi secangkir teh hangat yang menantinya di pantry.
+
+## Kode Rahasia dalam Daftar Harga Kubis
+
+Kehidupan di DAGT biasanya berjalan selambat proses pengeringan tinta pada kertas berkualitas rendah. Namun, beberapa minggu kemudian, keanehan mulai merayap masuk seperti debu di bawah pintu. Memo-memo aneh mulai muncul di meja Nyonya Pingle, ditulis pada sobekan halaman dari buku-buku tulis arsip. Satu memo secara akurat memprediksi bahwa mesin fotokopi akan kehabisan tinta ungu tepat pukul 14:07. Memo lain memperingatkan tentang insiden tragis jatuhnya pot tanaman kaktus kesayangan Nyonya Pingle dari jendela lantai tiga (untungnya hanya mengenai tumpukan formulir usang).
+
+Nyonya Pingle menjadi semakin yakin. "Buku-buku ini berbicara pada kita, Barnaby!" serunya, matanya berbinar fanatik. "Mereka adalah orakel modern! Kita harus menemukan Buku Penjaga – The Guardian Ledger! Disebutkan dalam Lampiran Sub-seksi 12-K dari Statuta Pendirian Kota tahun 1923!"
+
+Barnaby, yang lebih curiga pada petugas kebersihan baru yang suka iseng, ditugaskan dalam "Operasi Kode Buku Biru": misi pencarian Buku Penjaga yang legendaris ini. Ia menghabiskan hari-hari berikutnya tenggelam dalam lautan tulisan tangan yang buruk, mencoba menguraikan makna tersembunyi di balik resep bolu kukus atau diagram alir tentang cara merakit rak buku Swedia. Ia mulai melihat pola di mana-mana: hubungan antara daftar nama pemain sepak bola tim lokal dengan fluktuasi harga saham perusahaan pembuat penjepit kertas, korelasi antara gambar hati tertusuk panah dengan jadwal kedatangan kereta komuter. Semuanya terasa sangat penting dan sama sekali tidak masuk akal.
+
+Fokusnya tertuju pada *isi* buku-buku itu, sandi-sandi tersembunyi, pesan rahasia. Ia bahkan sempat mengembangkan teori bahwa urutan daftar belanjaan di beberapa buku bisa membentuk peta harta karun menuju lokasi dispenser air minum kantor yang tidak pernah kosong. Ini, tentu saja, adalah jalan buntu yang hanya membuatnya semakin haus.
+
+## Ketika Bilangan Prima Menyelamatkan Kota (Secara Tidak Sengaja)
+
+Krisis memuncak pada hari Selasa yang mendung. Sistem manajemen lalu lintas terpadu kota, sebuah keajaiban teknologi yang dikenal sebagai "Pengatur Aliran Kendaraan Otomatis Sinkron" (atau PAKOS), mengalami gangguan fatal. Lampu lalu lintas di seluruh penjuru kota mulai berkedip acak, mengubah jalanan menjadi simpul kemacetan Gordian yang membuat para pengemudi mempertanyakan pilihan hidup mereka. Media menjulukinya "Kiamat Klakson".
+
+Nyonya Pingle panik. "Ini dia! Buku Penjaga pasti berisi kode reset PAKOS! Temukan, Barnaby! Nasib efisiensi transportasi kota ada di tanganmu!"
+
+Merasa tertekan dan sangat butuh kafein, Barnaby kembali ke tumpukan "Akan Diproses Jika Kiamat Belum Terjadi". Tangannya secara acak meraih buku tulis biru pudar dengan stiker es krim itu. Sesuatu tentangnya terasa... penting? Bukan isinya, yang masih sama membosankannya. Tapi jumlah halamannya. 59. Bilangan prima.
+
+Sebuah bola lampu metaforis (mungkin jenis hemat energi 15 Watt) berkedip di atas kepala Barnaby. Ia teringat sesuatu yang ia lihat saat mengarsipkan log inventaris kantor beberapa bulan lalu. Buku tulis biru itu, dan beberapa buku lain yang halaman sobekannya muncul sebagai memo 'ramalan', memiliki kode inventaris yang berbeda. Itu bukan buku tulis dari warga kota. Itu adalah buku catatan internal DAGT!
+
+Dengan semangat baru (atau mungkin hanya keputusasaan), Barnaby berlari ke ruang arsip teknis, tempat catatan pemeliharaan gedung disimpan. Dan di sanalah ia menemukannya: serangkaian buku catatan milik Pak Hardiman, pensiunan petugas pemeliharaan gedung yang eksentrik. Pak Hardiman terkenal suka mencatat potensi masalah gedung dengan metafora aneh. Pipa bocor digambarnya sebagai wajah sedih, kabel rusak sebagai seni abstrak. Dan yang paling penting, ia *membenci* kemacetan lalu lintas saat pulang kerja.
+
+Terungkaplah kebenaran yang absurd: Pak Hardiman, dalam puncak kejengkelannya pada PAKOS, telah secara diam-diam menghubungkan sistem kontrol termostat utama gedung DAGT (yang kebetulan sangat canggih dan rumit karena kesalahan pengadaan tender) ke sistem pengendali lampu lalu lintas terdekat sebagai 'jalan pintas' pribadi. Buku catatan biru itu berisi log masalah termostat, dan angka 59? Itu adalah halaman berisi kode *override* darurat untuk termostat tersebut, yang secara tidak sengaja juga bisa me-reset loop kontrol PAKOS yang terhubung dengannya. 'Ramalan' di memo-memo itu hanyalah catatan Pak Hardiman tentang kapan ia memperkirakan AC akan rusak atau lampu koridor akan padam, yang kebetulan mirip dengan insiden kecil di kantor.
+
+## Sebuah Promosi dan Secangkir Teh yang Layak
+
+Dengan tangan gemetar, Barnaby menuju panel termostat gedung DAGT yang lebih mirip kokpit pesawat ruang angkasa daripada pengatur suhu. Ia memasukkan serangkaian perintah berdasarkan coretan Pak Hardiman di halaman 59 buku biru itu. Terdengar bunyi 'klik' yang memuaskan, diikuti keheningan. Di luar jendela, lampu-lampu lalu lintas serentak berubah hijau, lalu merah, lalu kuning, dan kembali normal. Kiamat Klakson berakhir semudah menekan tombol (yang sangat rumit).
+
+Nyonya Pingle, sama sekali tidak menyadari penyebab sebenarnya, mendeklarasikan kemenangan metodologi DAGT. "Luar biasa, Barnaby! Kau menemukan Buku Penjaga dan menyelamatkan kota dari inefisiensi komuter! Aku akan merekomendasikanmu untuk promosi menjadi Asisten Senior Sub-Kepala Divisi Analisis Metafisika Alat Tulis!"
+
+Barnaby hanya bisa menghela napas. Promosi itu mungkin berarti merek teh yang sedikit lebih baik di pantry. Ia menerima ucapan selamat dengan senyum tipis, pikirannya bertanya-tanya apakah Pak Hardiman pernah berhasil membuat AC di rumahnya bekerja dengan benar. Ia meraih buku catatannya sendiri, yang baru, dan mulai menulis: "Hari ini, aku secara tidak sengaja menyelamatkan kota dengan termostat. Perlu teh."
+
+---
+**Illustration:** "A bewildered office worker in a drab suit (Barnaby) nervously punching buttons on a ridiculously complex, oversized thermostat panel that looks like a spaceship cockpit, located in a dusty archive basement overflowing with leaning towers of old notebooks. Through a grimy window behind him, city traffic lights are visible, all turning orderly green. Nearby, a stern woman in sharp glasses (Mrs. Pingle) beams triumphantly, holding aloft a simple, faded blue notebook with a peeling ice cream sticker as if it's a holy relic. Cartoonish, exaggerated, slightly chaotic style."

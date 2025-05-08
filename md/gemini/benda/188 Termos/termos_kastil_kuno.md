@@ -1,0 +1,42 @@
+# Panas Dingin Warisan Bangsawan
+
+## Kedatangan yang Terlalu Bersemangat (dan Sebuah Termos)
+
+Kastil Blackwood-on-the-Moor berdiri seperti gigi geraham yang tanggal milik raksasa yang sangat tua dan agak pelupa, mencuat dari lanskap perbukitan yang lebih sering basah kuyup daripada tidak. Dinding batunya, yang telah menyaksikan lebih banyak hujan daripada parade kemenangan (sejarah lokal mencatat defisit parade yang signifikan), kini menjadi tujuan wisata bagi mereka yang menganggap rembesan air dan sedikit jamur sebagai bagian dari pesona otentik. Salah satu turis tersebut adalah Reginald Piffle, seorang pria yang antusiasmenya terhadap reruntuhan kuno hanya dilampaui oleh kecenderungannya untuk salah menaruh kunci mobilnya, biasanya di dalam lemari es.
+
+Reginald datang tidak hanya berbekal jaket wol yang agak gatal dan optimisme yang naif, tetapi juga sebuah termos. Ini bukan sembarang termos. Ini adalah "The Everlasting Ember Mark VII", sebuah silinder logam berkilauan yang tampak lebih cocok berada di laboratorium penelitian fusi dingin daripada di tangan seorang pria yang kesulitan membedakan teh Earl Grey dari air cucian piring. Termos ini adalah hadiah dari Paman Cuthbert, seorang pensiunan insinyur yang percaya bahwa masalah dunia dapat diselesaikan jika semua orang memiliki wadah minuman yang mampu menjaga suhu hingga empat desimal di belakang koma selama beberapa dekade. Brosurnya mengklaim termos ini dapat menjaga kopi tetap panas melintasi zaman es berikutnya, sebuah klaim yang belum teruji secara empiris, terutama karena kurangnya zaman es yang bersedia bekerja sama.
+
+Penjaga kastil, seorang pria bernama Horace Grumblesole yang wajahnya tampak dipahat dari batu yang sama dengan kastil itu sendiri (dan mungkin sama lembapnya), menyambut Reginald dengan antusiasme seekor siput yang dipaksa berlari maraton. "Kamar Anda di Menara Barat," gerutunya, menunjuk ke arah tangga spiral yang tampak curam dan tidak menjanjikan. "Hati-hati langkahmu. Dan jangan hiraukan suara-suara. Itu hanya... angin. Atau tikus. Atau arwah Lady Beatrice yang kehilangan resep pudingnya. Terserahlah."
+
+## Malam Pertama dan Uap yang Mencurigakan
+
+Menara Barat ternyata lebih dingin dari pelukan seorang petugas pajak. Reginald, menggigil meskipun sudah memakai tiga lapis pakaian wol (termasuk rompi yang dirajut bibinya dengan pola yang membingungkan, diduga menggambarkan pertempuran laut antara gurita dan teko), memutuskan inilah saatnya menguji The Everlasting Ember Mark VII. Dengan hati-hati, ia menuangkan air panas dari ketel listrik kuno yang disediakan (yang membutuhkan waktu sekitar tiga era geologis untuk mendidih) ke dalam termosnya, menambahkan sekantong teh rasa *bilberry* dan *optimisme* (rasa teh yang sangat langka dan mungkin hanya ada dalam imajinasinya), lalu menutupnya rapat. Bunyi 'klik' saat tutupnya terkunci terdengar begitu final, seolah baru saja mengunci perjanjian damai antar galaksi.
+
+Beberapa jam kemudian, diselimuti kegelapan dan suara-suara yang menurut Horace adalah angin/tikus/arwah koki yang frustrasi, Reginald merasa haus. Ia meraih termosnya. Tutupnya terasa agak hangat, yang menurutnya agak aneh untuk sebuah termos super-isolasi. Dengan sedikit usaha, ia memutar tutupnya.
+
+Apa yang terjadi selanjutnya bukanlah aliran teh yang lembut dan menenangkan. Sebaliknya, terjadi letusan uap yang dahsyat, mirip geyser mini yang baru saja memenangkan lotre. Semburan panas itu menghantam potret Sir Reginald yang Murung (leluhur jauh pemilik kastil yang ekspresinya menunjukkan ia baru saja menelan tawon) tepat di wajahnya, membuat cat minyaknya sedikit menggelembung. Suhu di ruangan kecil itu melonjak seketika, dari "dingin membekukan" menjadi "sauna Finlandia yang terlalu bersemangat". Reginald, terbatuk karena uap dan keterkejutan, buru-buru menutup kembali termos itu. Bunyi 'klik' kali ini terdengar sedikit mengancam.
+
+"Aneh," gumam Reginald. "Mungkin aku memasukkan terlalu banyak air panas." Ia tidak tahu betapa salahnya dia. Termos itu tidak hanya *menjaga* panas; ia, berkat desain Paman Cuthbert yang terlalu jenius (atau terlalu ceroboh), secara aktif *mengumpulkan* dan *memampatkan* energi termal dari lingkungan sekitarnya, mengubah setiap molekul air di dalamnya menjadi bom waktu bertekanan tinggi.
+
+## Ketika Teknologi Bertemu Batu Tua (Secara Harfiah)
+
+Malam semakin larut. Suhu ruangan kembali turun ke level "kutub utara di hari yang buruk". Reginald, yang kini merasa kedinginan sekaligus sedikit takut pada termosnya sendiri, memutuskan untuk mencoba lagi. "Kali ini pelan-pelan saja," bisiknya pada silinder logam yang berkilauan itu.
+
+Ia memutar tutupnya dengan sangat perlahan. Desisan lembut terdengar. Lalu desisan itu menjadi lebih keras. Lalu sangat keras. Termos itu mulai bergetar di tangannya. Reginald, panik, mencoba menutupnya lagi, tetapi terlambat. Dengan suara mirip peluit kereta api yang sedang marah besar, tutup termos itu melesat ke langit-langit, meninggalkan penyok kecil di balok kayu ek berusia 600 tahun.
+
+Dan kemudian, termos itu menjadi hidup.
+
+Didorong oleh semburan uap yang tak henti-hentinya, The Everlasting Ember Mark VII meluncur dari meja nakas, mendarat di lantai batu dengan bunyi dentang yang keras, dan mulai berputar-putar tak terkendali. Ia melesat melintasi ruangan seperti pemain ice-skating yang mabuk dan penuh dendam, memantul dari dinding ke dinding, meninggalkan jejak uap panas dan aroma samar *bilberry*. Potret Sir Reginald yang malang akhirnya menyerah dan jatuh dari dinding dengan bunyi gedebuk yang menyedihkan. Sebuah vas porselen Dinasti Ming (atau mungkin tiruan murah dari toko suvenir, Horace tidak pernah yakin) hancur berkeping-keping. Patung ksatria tanpa nama di sudut ruangan kehilangan helmnya akibat serangan langsung dari termos terbang itu.
+
+Di tengah kekacauan, pintu terbuka dan Horace Grumblesole masuk, membawa senter dan ekspresi "sudah kubilang". Namun, ekspresinya berubah menjadi horor murni saat melihat sebuah termos melakukan tarian destruktif di tengah ruangan bersejarah. "Lady Beatrice!" pekiknya, sebelum matanya memutar ke belakang dan ia ambruk ke lantai. Bukan karena takut hantu, tetapi karena prospek mengisi formulir laporan kerusakan properti akibat termos yang mengamuk.
+
+## Aftermath yang Hangat (dan Lembap)
+
+Dengan refleks yang mengejutkan bagi seseorang yang sering lupa di mana ia memarkir dirinya sendiri, Reginald berhasil menyudutkan termos yang mengamuk itu dengan kursi kayu reyot dan akhirnya menjebaknya di bawah keranjang cucian logam (peninggalan tak terduga dari tamu sebelumnya yang sangat peduli kebersihan). Desisan dan semburan uap perlahan mereda, meninggalkan ruangan dalam kondisi seperti habis dilewati badai mini tropis yang sangat spesifik sasarannya.
+
+Reginald menatap termos yang kini diam di bawah keranjang. Ia menatap Horace yang terbaring pingsan. Ia menatap potret yang jatuh dan pecahan vas. Ia menyadari beberapa hal: Pertama, Paman Cuthbert mungkin perlu meninjau kembali definisi "isolasi termal". Kedua, beberapa teknologi sebaiknya tidak dibawa ke bangunan bersejarah. Ketiga, ia mungkin harus membayar ganti rugi yang cukup besar.
+
+Ketika fajar menyingsing, memancarkan cahaya pucat melalui jendela menara yang kini sedikit retak, Reginald duduk di tepi tempat tidur, menyeruput air dingin langsung dari keran (yang rasanya seperti besi tua dan penyesalan). Kastil Blackwood-on-the-Moor mungkin memang punya sejarah panjang dan misterius, tapi malam itu, teror terbesarnya bukanlah berasal dari masa lalu yang kelam, melainkan dari masa kini yang terlalu efisien secara termodinamika. Dan di suatu tempat di alam baka, Lady Beatrice mungkin akhirnya merasa cukup hangat untuk pertama kalinya dalam tiga abad, meskipun ia mungkin sedikit bingung dengan bau samar *bilberry*.
+
+---
+**Illustration:** "A comical scene inside a dusty, stone-walled castle tower room at night. A gleaming, overly modern thermos is rocketing around the room like a pinball, propelled by jets of steam, bouncing off walls and narrowly missing a suit of armor whose helmet is flying off. A portrait of a grumpy nobleman has fallen off the wall. An elderly castle keeper in uniform lies fainted on the floor amidst the chaos, while a bewildered man in pajamas tries to trap the rampaging thermos with an old wooden chair. The overall style is slightly cartoonish and absurd."

@@ -1,0 +1,42 @@
+# Debu Goni Mengguncang Kota
+
+## Kepanikan Serat Goni Bermula
+
+Semuanya dimulai pada hari Selasa yang luar biasa membosankan, jenis Selasa di mana satu-satunya peristiwa penting adalah fakta bahwa besok adalah Rabu. Namun, di kota kami yang biasanya tenang, sebuah epidemi aneh mulai merebak, bukan epidemi batuk atau pilek biasa, melainkan epidemi... gatal-gatal dan bersin kolektif yang penyebabnya tak teridentifikasi. Orang-orang mulai menggaruk leher mereka seolah baru saja berpelukan dengan landak yang sedang kesal, dan suara bersin serempak terdengar di seluruh penjuru kota, mengalahkan volume klakson di jam sibuk.
+
+Walikota Agung Prawiro, seorang pria yang kebersihan sepatunya mengalahkan kebersihan hati nurani kebanyakan politisi, segera mengumumkan keadaan darurat tingkat “Agak Mengganggu”. Setelah rapat darurat selama enam jam yang sebagian besar dihabiskan untuk memperdebatkan jenis biskuit yang paling higienis untuk disajikan, sebuah kesimpulan dicapai: biang keladinya pastilah karung goni.
+
+Ya, karung goni. Benda kasar, berserat, berwarna coklat membosankan yang biasanya digunakan untuk mengangkut kentang atau, dalam kasus yang lebih eksotis, biji kopi. Mengapa karung goni? Tidak ada yang benar-benar tahu, tetapi teori itu terdengar cukup ilmiah dan, yang lebih penting, cukup mudah untuk disalahkan. Sebuah pamflet resmi, dicetak di atas kertas daur ulang super halus (ironis, bukan?), menjelaskan bahwa "serat mikro goni yang tak kasatmata" telah menyusup ke sistem ventilasi kota dan menyebabkan "ketidaknyamanan dermal dan nasal berskala luas". Tentu saja, tidak ada bukti nyata, tapi kedengarannya sangat meyakinkan, terutama jika diucapkan dengan nada serius oleh seseorang yang memakai jas mahal.
+
+## Lahirnya Sang Karungolog
+
+Untuk mengatasi krisis serat goni ini, Walikota Agung membentuk satuan tugas baru: Badan Sanitasi Karung Goni Holistik Integratif Terpadu (disingkat BSKGHIT, karena akronim yang panjang terdengar lebih penting). Dan untuk memimpin badan super penting ini, ditunjuklah seorang ahli yang baru muncul entah dari mana: Dr. Bambang Karungolog.
+
+Tidak ada yang pernah mendengar tentang Dr. Karungolog sebelumnya. Gelar "Karungolog"-nya terdengar seperti sesuatu yang Anda dapatkan setelah menyelesaikan kursus kilat online tentang "Semua Hal Goni". Namun, Dr. Karungolog tampil dengan penuh percaya diri, membawa koper berisi peralatan aneh yang tampak seperti campuran antara alat pembuat kopi dan detektor logam. Dia berbicara dengan jargon yang rumit tentang "analisis tensil serat goni", "tingkat permeabilitas udara karung", dan "potensi iritasi kutikula goni". Tak seorang pun mengerti apa yang dia katakan, yang secara otomatis membuatnya tampak sangat cerdas.
+
+"Masalahnya," jelas Dr. Karungolog dalam konferensi pers pertamanya, sambil mengetuk-ngetuk karung goni bukti dengan alat seperti garpu tala raksasa, "bukan pada karung goni itu sendiri, melainkan pada... *goni-ness* inheren yang terkandung di dalamnya. Ini adalah konsep yang kompleks, melibatkan mekanika kuantum serat dan psikologi persepsi tekstur." Para wartawan mencatat dengan panik, meskipun mereka mungkin hanya menulis "karung goni = jahat?".
+
+## Inspeksi Goni Maha Rumit
+
+Di bawah arahan Dr. Karungolog, BSKGHIT memulai kampanye inspeksi karung goni besar-besaran. Setiap karung goni di kota, mulai dari yang digunakan oleh pedagang pasar hingga yang dijadikan properti seni instalasi hipster, harus menjalani pemeriksaan ketat. Prosesnya sungguh absurd. Petugas BSKGHIT, mengenakan pakaian hazmat berwarna kuning cerah (yang ironisnya mungkin lebih menyebabkan gatal daripada karung goni itu sendiri), akan mendekati karung dengan hati-hati.
+
+Mereka menggunakan alat-alat aneh dari koper Dr. Karungolog: sebuah "Goni-Meter" yang hanya berkedip-kedip tanpa henti, sebuah "Detektor Kelembaban Serat Esoteris" yang mengeluarkan bunyi "bip" acak, dan yang paling aneh, sebuah alat tiup kecil yang katanya bisa mengukur "resonansi aura goni". Jika sebuah karung dianggap "berpotensi iritatif tingkat sedang hingga tinggi", karung itu akan disita dan dibawa ke "Fasilitas Dekontaminasi Goni" (yang sebenarnya hanyalah gudang tua di pinggir kota).
+
+Kehidupan warga kota menjadi mimpi buruk birokratis berbasis goni. Ingin membeli sekarung bawang? Maaf, karungnya belum disertifikasi BSKGHIT. Mengirim paket menggunakan bantalan karung goni? Dilarang keras. Bahkan kostum orang-orangan sawah untuk festival panen tahunan harus dibuat ulang menggunakan bahan sintetis yang ramah kulit (dan tampak sangat tidak otentik). Pasar loak menjadi zona terlarang, dipenuhi karung-karung ilegal yang diperdagangkan di bawah tangan seperti barang selundupan.
+
+Susi, seorang warga biasa yang bekerja sebagai pustakawan (sebuah profesi yang dianggap cukup aman dari invasi goni), mendapati dirinya terjebak dalam kekacauan ini. Buku langka yang dia pesan dari luar negeri tiba dibungkus dengan karung goni kecil. Butuh tiga formulir berbeda, dua kali wawancara dengan petugas BSKGHIT yang tampak bingung, dan satu sesi "konseling goni" dengan Dr. Karungolog (yang lebih banyak berbicara tentang masa kecilnya di perkebunan teh daripada tentang karung) hanya untuk mendapatkan izin membuka paketnya. Isinya? Sebuah buku tentang sejarah pembuatan kertas. Ironis.
+
+## Kebenaran di Balik Goni
+
+Kepanikan mencapai puncaknya ketika BSKGHIT mengumumkan rencana untuk "membersihkan" seluruh kota dari "jejak goni residual" menggunakan semprotan desinfektan raksasa yang dipasang di truk pemadam kebakaran. Warga mulai bertanya-tanya apakah ini semua tidak sedikit berlebihan. Gatal-gatal dan bersin memang menyebalkan, tapi disemprot cairan kimia misterius dari truk pemadam kebakaran terdengar jauh lebih buruk.
+
+Saat itulah sebuah kebenaran yang jauh lebih sederhana (dan jauh lebih memalukan) mulai terungkap, bukan melalui investigasi resmi, tetapi melalui seorang pensiunan teknisi audio bernama Pak Bejo. Pak Bejo, yang pendengarannya masih setajam elang meskipun usianya sudah lanjut, menyadari bahwa suara bersin massal dan keluhan gatal-gatal mulai muncul tepat setelah Walikota Agung memasang sistem pengusir burung merpati sonik baru di alun-alun kota. Sistem itu seharusnya mengeluarkan suara frekuensi tinggi yang hanya bisa didengar burung.
+
+Namun, karena kesalahan instalasi (atau mungkin karena walikota membeli versi murah dari toko online yang meragukan), alat itu justru mengeluarkan dengungan frekuensi rendah yang konstan. Dengungan ini tidak cukup keras untuk didengar secara sadar, tetapi cukup untuk membuat sistem saraf semua orang sedikit kacau, menyebabkan iritasi kulit ringan dan refleks bersin yang tidak dapat dijelaskan – mirip seperti reaksi alergi.
+
+Ketika Pak Bejo mempresentasikan temuannya (lengkap dengan grafik osiloskop yang menunjukkan frekuensi aneh itu) kepada dewan kota, terjadi keheningan yang canggung. Dr. Karungolog tiba-tiba teringat janji temu mendesak untuk "menganalisis karung goni di dimensi lain" dan menghilang begitu saja. Walikota Agung mencoba mengalihkan pembicaraan ke rencana pembangunan taman kota baru.
+
+Pada akhirnya, sistem pengusir burung itu diam-diam dimatikan pada tengah malam. Keesokan harinya, secara ajaib, epidemi gatal-gatal dan bersin mereda. Kota kembali normal, meskipun sedikit lebih waspada terhadap karung goni daripada sebelumnya. BSKGHIT dibubarkan secara diam-diam, dan namanya kini hanya menjadi bahan lelucon di kedai kopi. Karung goni, yang sempat menjadi musuh publik nomor satu, kembali menjadi benda membosankan untuk membawa kentang. Tidak ada permintaan maaf resmi, tentu saja. Itu akan terlalu tidak higienis bagi citra pemerintah kota.
+
+---
+**Illustration:** "A chaotic city square where officials in bright yellow hazmat suits are meticulously inspecting burlap sacks with comically oversized magnifying glasses and bizarre contraptions resembling coffee makers mixed with metal detectors. One official shouts instructions through a megaphone, while a peculiar 'expert' figure (Dr. Karungolog) fiddles with a strange tuning fork device near a sack. Citizens look on in bewildered panic, some scratching themselves uncontrollably. The overall mood is surreal, bureaucratic, and hilariously absurd."

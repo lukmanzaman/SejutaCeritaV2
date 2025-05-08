@@ -1,0 +1,54 @@
+# Perburuan Umbi Listrik Beraroma Basah
+
+## Tentang Obsesi dan Baterai Portabel
+
+Barnaby Buttercup bukanlah tipe pria yang akan Anda perhatikan di tengah keramaian, kecuali jika keramaian itu kebetulan adalah konvensi tahunan Kolektor Powerbank Internasional (KPPI), sebuah acara yang eksistensinya sama meragukannya dengan manfaat sebagian besar powerbank yang dipamerkan di sana. Barnaby hidup dan bernapas untuk baterai portabel. Apartemennya yang sempit lebih menyerupai kuil bagi dewa lithium-ion daripada tempat tinggal manusia. Rak-raknya dipenuhi bukan dengan buku atau pernak-pernik, melainkan dengan barisan rapi powerbank dari berbagai era, merek, dan tingkat keusangan – dari model bata tahun 2010 yang bisa digunakan sebagai senjata tumpul hingga prototipe eksperimental berbentuk buah pir yang dibelinya dari forum daring yang sangat mencurigakan.
+
+Obsesi terbarunya adalah sebuah powerbank yang didapatkannya melalui barter rumit melibatkan tiga powerbank edisi Star Wars (masih dalam kemasan), sebuah kabel USB-C berlapis emas (yang mungkin palsu), dan janji untuk tidak pernah lagi menghubungi penjualnya. Powerbank baru ini sungguh sebuah mahakarya absurditas: bentuknya menyerupai umbi kentang berukuran sedang, lengkap dengan tekstur kulit kasar dan beberapa "mata" yang sebenarnya adalah lampu LED indikator. Menurut deskripsi produk yang diterjemahkan secara serampangan dari bahasa Mandarin, powerbank ini menggunakan "Teknologi Resonansi Bio-Elektrik Bumi" untuk mengisi daya. Barnaby tidak mengerti apa artinya itu, tapi kedengarannya sangat canggih dan eksklusif.
+
+Suatu Sabtu pagi yang cerah, didorong oleh rasa ingin tahu ilmiah (atau mungkin hanya kebosanan), Barnaby membawa powerbank kentangnya ke Hutan Kecil Oakwood di pinggir kota. Bukan untuk piknik, tentu saja. Dia sedang melakukan "pemetaan medan energi bio-listrik lokal," sebuah istilah yang diciptakannya sendiri untuk menjustifikasi jalan-jalan tanpa tujuan sambil mengacungkan powerbank aneh. Dekat sebatang pohon ek tua yang tampak sama lelahnya dengan sistem perpajakan, powerbank kentang itu mulai berkedip-kedip liar. Bukan kedipan biru tenang penanda daya penuh, tapi kedipan merah panik seolah-olah baru saja melihat hantu baterai habis.
+
+"Eureka!" seru Barnaby pada seekor tupai yang kebetulan lewat (tupai itu mengabaikannya, sibuk dengan urusan kacangnya yang jauh lebih penting). Dengan semangat seorang arkeolog yang baru menemukan kota hilang, Barnaby mulai menggali tanah lembap di bawah pohon ek dengan sekop taman kecil yang selalu dibawanya (untuk keadaan darurat penggalian powerbank, tentu saja). Beberapa menit kemudian, sekopnya membentur sesuatu yang keras tapi tidak seperti batu. Dengan hati-hati, dia membersihkan tanah dan mengangkat... bukan powerbank antik atau artefak alien, melainkan sebuah gumpalan hitam keriput seukuran kepalan tangan. Baunya aneh, campuran tanah basah, kaus kaki lama, dan sedikit aroma ozon seperti udara setelah badai petir. Itu adalah jamur truffle. Truffle yang sangat besar.
+
+Barnaby, yang pengetahuan kulinernya terbatas pada mi instan dan sereal sarapan, menatap benda itu dengan bingung. Namun, otaknya yang terbiasa mencari pola dalam segala hal segera menghubungkan titik-titik yang sebenarnya tidak ada. Powerbank kentangnya berkedip. Dia menggali. Dia menemukan umbi aneh ini. Jelas sekali! Powerbank kentang dengan Teknologi Resonansi Bio-Elektrik Bumi-nya adalah detektor truffle! Sebuah penemuan revolusioner! Dia harus segera mempatenkannya! Atau setidaknya menulis postingan blog yang sangat panjang tentangnya.
+
+## Komplikasi Kapasitas Rendah dan Tetangga Menyebalkan
+
+Kegembiraan Barnaby tidak berlangsung lama. Sore harinya, Agnes Pumble, tetangganya yang memiliki kemampuan luar biasa untuk muncul di saat yang paling tidak tepat, mengetuk pintu. Agnes adalah antitesis Barnaby: praktis, skeptis, dan menganggap koleksi powerbank Barnaby sebagai bukti bahwa evolusi kadang-kadang mengambil jalan memutar yang aneh.
+
+"Barnaby, pinjam powerbank dong," kata Agnes tanpa basa-basi, matanya sudah memindai rak-rak Barnaby seperti elang mencari mangsa. "Yang punyaku mati total pas lagi asyik piknik tadi. Mana yang paling penuh?"
+
+Sebelum Barnaby sempat memprotes atau menyembunyikan harta karun barunya, mata Agnes tertuju pada powerbank kentang yang tergeletak di meja kopi. "Oh, yang ini lucu! Bentuknya kayak kentang!" Tanpa menunggu jawaban, Agnes menyambarnya, mencolokkan kabel ke ponselnya, dan berkata, "Oke, pinjam yang ini ya! Nanti kubalikin!" Lalu dia menghilang secepat dia muncul, meninggalkan Barnaby membeku dalam horor. Detektor truffle satu-satunya, kunci menuju ketenaran (dan mungkin kekayaan, pikirnya samar-samar), kini berada di tangan seorang wanita yang mungkin akan menggunakannya sebagai pengganjal pintu.
+
+Situasi menjadi lebih rumit keesokan harinya. Sebuah email masuk ke kotak masuk Barnaby, subjeknya: "PENEMUAN LUAR BIASA ANDA!!" Isinya, dalam bahasa Inggris yang penuh tanda seru dan huruf kapital, berasal dari seseorang yang menyebut dirinya Chef Antoine Dubois, seorang maestro kuliner legendaris (setidaknya menurut emailnya sendiri). Rupanya, desas-desus (yang entah bagaimana menyebar dari tupai yang tidak peduli atau mungkin dari udara itu sendiri) tentang "alat pendeteksi truffle revolusioner berbentuk umbi" telah sampai ke telinga Chef Antoine. Dia menawarkan sejumlah uang yang membuat mata Barnaby berputar (lima digit!) untuk hak eksklusif atas "teknologi pendeteksi truffle sonik" tersebut.
+
+Barnaby kini terjebak dalam dilema. Di satu sisi, uang. Banyak uang. Cukup untuk membeli powerbank edisi terbatas berlapis platinum yang selama ini diimpikannya. Di sisi lain, kehilangan powerbank kentang kesayangannya, artefak puncak koleksinya. Dan bagaimana dia akan menemukan lebih banyak truffle elektronik itu tanpa detektornya?
+
+## Kebenaran yang Mengecewakan dan Aroma Baterai Bocor
+
+Dengan panik, Barnaby mencoba melacak powerbank kentangnya menggunakan aplikasi "Find My Powerbank" (yang tentu saja tidak ada). Dia bahkan mencoba menggunakan powerbank lain sebagai semacam tongkat dowsing elektronik, berjalan mondar-mandir di sekitar kompleks apartemen sambil menggumamkan "resonansi bio-elektrik," yang hanya membuatnya mendapat tatapan aneh dari tukang pos.
+
+Akhirnya, dia memutuskan untuk kembali ke tempat penemuan truffle di Hutan Kecil Oakwood, berharap menemukan petunjuk atau mungkin powerbanknya secara ajaib kembali sendiri. Dan di sanalah dia melihatnya: Agnes Pumble, sedang duduk santai di atas tikar piknik, ponselnya terhubung ke powerbank kentang Barnaby. Kemarahan yang benar hampir menguasai Barnaby, tetapi kemudian dia melihat sesuatu yang lain. Tergeletak di samping Agnes, di atas tikar, adalah powerbank lain. Yang bentuknya... juga seperti kentang. Identik.
+
+"Agnes!" seru Barnaby, setengah menuduh, setengah bingung.
+
+Agnes mendongak, tampak terganggu dari aktivitas menggulir media sosialnya. "Oh, hai Barnaby. Ini, powerbank-mu. Udah penuh nih ponselku." Dia mengulurkan powerbank kentang Barnaby.
+
+"Tapi... tapi yang itu?" tanya Barnaby, menunjuk powerbank kentang kedua.
+
+"Oh, ini punyaku," kata Agnes santai. "Yang kemarin mati itu. Aneh banget, pas aku colok lagi di rumah, tiba-tiba nyala sendiri, terus kedip-kedip merah kayak disko. Kayaknya korslet deh, jatuh pas aku bawa piknik kemarin. Makanya aku pinjam punyamu."
+
+Sebuah kesadaran yang dingin dan agak memalukan mulai merayap di benak Barnaby. Dia mengambil powerbank kentang Agnes. Benar saja, lampu LED-nya berkedip-kedip merah tak menentu, dan terasa sedikit hangat. Korsleting. Medan elektromagnetik liar yang tidak stabil. Mungkinkah... mungkinkah sinyal aneh dari powerbank Agnes yang rusak inilah yang entah bagaimana... berinteraksi dengan... truffle? Atau mungkin truffle itu memang sudah ada di sana, dan kedipan powerbank Agnes hanyalah kebetulan kosmik yang konyol? Powerbank kentang *miliknya* sama sekali tidak istimewa, selain bentuknya yang aneh. Itu hanyalah sebuah powerbank biasa. Tidak ada Teknologi Resonansi Bio-Elektrik Bumi. Tidak ada detektor truffle.
+
+Tepat pada saat itu, Chef Antoine Dubois muncul dari balik semak-semak, tampak tidak senang dan sedikit terengah-engah. Dia pasti mengikuti Barnaby. "Mana?!" tuntutnya. "Mana alat pendeteksi truffle sonik itu?!"
+
+Barnaby, dalam momen kejernihan yang dipicu oleh kekecewaan pahit, hanya bisa menunjuk pada dua powerbank kentang yang identik dan kemudian ke tanah tempat truffle itu ditemukan. "Tidak ada alat," katanya pelan. "Hanya... kebetulan. Dan mungkin sedikit korsleting."
+
+Chef Antoine tampak siap meledak, tetapi kemudian hidungnya yang terlatih menangkap sesuatu. Aroma tanah basah, kaus kaki lama, dan... ya, sedikit ozon, masih samar-samar menguar dari tanah yang tergali dan juga dari powerbank Agnes yang korslet. Dia berlutut, mengendus tanah seperti anjing pelacak. "Mon Dieu! Ini... ini aroma *Tuber paradoxum*! Spesies yang sangat langka!" Dia benar-benar lupa tentang alat pendeteksi. Fokusnya kini beralih sepenuhnya pada harta karun jamur yang tak terlihat (karena sudah diambil Barnaby).
+
+Pada akhirnya, semua orang mendapatkan sesuatu, meskipun tidak seperti yang mereka harapkan. Chef Antoine, setelah negosiasi sengit dengan seorang penjaga taman yang kebetulan lewat dan mengklaim tanah itu milik pemerintah daerah, berhasil mendapatkan izin (dan membayar denda kecil) untuk mencari sisa-sisa truffle (yang tidak ada). Dia kemudian mengeluh bahwa truffle yang berhasil "diselamatkan" dari Barnaby memiliki rasa akhir yang aneh, "sedikit seperti menjilat baterai 9 volt." Agnes mendapatkan powerbank baru dari Barnaby sebagai permintaan maaf karena hampir menyebabkan insiden diplomatik kuliner.
+
+Dan Barnaby? Dia mendapatkan kembali powerbank kentangnya yang tercinta, meskipun sekarang terasa sedikit kurang magis. Malam itu, dia menulis entri blog sepanjang 3000 kata berjudul "Investigasi Awal tentang Potensi Interferensi Elektromagnetik antara Sirkuit Lithium-Ion yang Gagal dan Metabolisme Sekunder Fungi Ascomycota," lengkap dengan grafik dan diagram yang rumit. Entri itu mendapat tiga view dan satu komentar: "Keren, Nak!" dari ibunya. Kehidupan kembali normal, atau setidaknya senormal mungkin bagi seorang pria yang menganggap powerbank berbentuk kentang sebagai puncak peradaban manusia.
+
+---
+**Illustration:** "A slightly disheveled man (Barnaby) digging enthusiastically in a forest with a tiny garden trowel, holding up a potato-shaped power bank that is flashing bright red LEDs, while a skeptical-looking woman (Agnes) sips juice nearby, and a squirrel in the background watches the scene with utter confusion, holding an acorn."

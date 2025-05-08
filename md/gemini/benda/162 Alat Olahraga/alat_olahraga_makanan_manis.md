@@ -1,0 +1,48 @@
+# Misteri Pelari Gula Karamel
+
+## Babak Pertama Dimana Sebuah Kesalahpahaman Membuka Pintu Menuju... Sesuatu yang Lain
+
+Barnaby Buttondown adalah seorang pria yang hidupnya diatur oleh spreadsheet dan jadwal makan siang yang presisi. Sebagai akuntan senior di firma "Hitung & Ragu-ragu", puncak kegembiraannya adalah ketika kolom debit dan kredit seimbang sempurna, sebuah peristiwa yang terjadi lebih jarang dari yang diharapkan publik. Namun, suatu Selasa pagi yang mendung, rutinitas Barnaby terguncang oleh sebuah artikel di majalah "Gaya Hidup Sehat (Tapi Tetap Bisa Makan Kue)". Artikel itu, yang dihiasi foto-foto orang tersenyum memegang brokoli dan dumbel secara bersamaan, menjanjikan "Revolusi Kebugaran Holistik Melalui Sinergi Energi Ganda". Barnaby, yang interpretasinya terhadap kata "holistik" lebih condong ke arah lubang donat daripada kesehatan menyeluruh, merasa terpanggil.
+
+Tekadnya membawanya ke dunia iklan baris daring, sebuah ekosistem digital tempat harapan bertemu keputusasaan dengan harga diskon. Di sanalah ia menemukan "AerobicMaster 5000 – Kondisi Nyaris Baru, Sedikit Lengket". Deskripsinya singkat, ambigu, dan harganya mencurigakan murah. Tentu saja, Barnaby membelinya. Mesin itu tiba diantar oleh dua pria bertubuh kekar yang tampak lebih cocok bergulat dengan beruang daripada mengantar alat fitness, dan meninggalkannya begitu saja di ruang tamu Barnaby dengan bunyi gedebuk yang menggema.
+
+AerobicMaster 5000 bukanlah treadmill biasa. Warnanya biru telur asin yang menenangkan, namun memiliki fitur yang sama sekali tidak menenangkan: sebuah dispenser kecil di samping panel kontrol, yang tampak seperti tempat permen otomatis di bioskop murahan. Dan manualnya? Oh, manualnya adalah sebuah karya sastra tersendiri. Dicetak di atas kertas yang terasa seperti kertas minyak untuk membungkus kue, isinya adalah campuran instruksi teknis yang membingungkan dan nasihat yang terdengar seperti resep nenek yang sedikit pikun. "Untuk performa kardiovaskular puncak," salah satu bagian menyatakan, "pastikan asupan unit glukosa berwarna cerah (lihat tabel A-3 untuk kode warna/rasa) terjadi setiap 450 langkah. Kegagalan kalibrasi gula dapat mengakibatkan pengalaman lari yang 'kurang manis'."
+
+## Babak Kedua Tentang Interpretasi Literal dan Konsekuensi Aromatik
+
+Barnaby, sebagai akuntan yang taat pada prosedur, mengikuti manual itu dengan keyakinan buta. Dia mengisi dispenser dengan sekantong besar jelly bean aneka rasa (yang secara kebetulan disertakan dalam paket pengiriman, terbungkus plastik tanpa merek) dan memulai program "Pendakian Gunung Gula". Setiap kali layar kecil menampilkan angka 450, sebuah jelly bean meluncur keluar. Barnaby mengunyahnya dengan serius, mencatat rasa dan warnanya di spreadsheet khusus berjudul "Analisis Kinerja Glukosa vs. Jarak Tempuh".
+
+Dia berlari setiap pagi, mengonsumsi jelly bean seperti seorang pelari maraton menenggak minuman isotonik. Anehnya, alih-alih merasa lebih bugar, Barnaby justru merasa... berbeda. Berat badannya tidak turun, malah sedikit naik, mungkin karena lapisan tipis gula yang kini melapisi giginya. Namun, dia mengembangkan kemampuan aneh. Dia bisa menebak rasa jelly bean hanya dengan melihat pantulan cahayanya di dinding dari seberang ruangan. "Hmm, yang itu pasti nanas-kelapa dengan sedikit hint kapulaga," gumamnya saat melihat kilatan kuning pucat di dekat vas bunga. Dan yang lebih aneh lagi, keringatnya. Biasanya beraroma seperti dedikasi dan sedikit keputusasaan, kini mulai mengeluarkan bau samar tapi jelas seperti ekstrak vanila murni.
+
+Tetangganya, Nyonya Esmeralda Periwinkle, seorang pensiunan guru kimia dengan ketajaman pengamatan seekor elang dan kecurigaan bawaan terhadap segala sesuatu yang lebih baru dari tabel periodik versi 1985, mulai memperhatikan. "Barnaby, anakku," katanya suatu sore ketika mereka bertemu di dekat tempat sampah daur ulang, "Apakah kau sekarang mandi dengan puding? Atau apakah itu... parfum baru?"
+
+"Oh, ini? Ini efek samping dari program kebugaran sinergi energi ganda saya, Nyonya Periwinkle," jawab Barnaby bangga, sambil menyeka keringat vanilanya dengan handuk. "Manual mengatakan ini adalah tanda 'optimalisasi metabolik aroma-manis'."
+
+Nyonya Periwinkle mengangkat alisnya begitu tinggi hingga nyaris menyatu dengan garis rambutnya. "Optimalisasi metabolik aroma-manis," ulangnya datar. "Terdengar seperti sesuatu yang akan dikatakan seseorang yang baru saja jatuh ke dalam tong perasa buatan."
+
+## Babak Ketiga Dimana Kecurigaan Ilmiah Bertemu Kenyataan yang Lebih Lengket
+
+Nyonya Periwinkle tidak mudah percaya. Baginya, "sinergi energi ganda" terdengar seperti eufemisme untuk "makan permen sambil berkeringat". Didorong oleh rasa ingin tahu ilmiah (dan sedikit kebosanan masa pensiun), dia memulai investigasinya sendiri. Dia secara diam-diam mengumpulkan sampel handuk Barnaby yang dibuang ("Untuk analisis serat mikro," alasannya jika ketahuan) dan berhasil mendapatkan beberapa jelly bean sisa dari tempat sampah Barnaby (operasi yang membutuhkan kelincahan tak terduga dan sedikit penyamaran).
+
+Di laboratorium dapurnya yang improvisasi, di antara stoples acar dan tabung reaksi bekas, Nyonya Periwinkle melakukan analisis. Hasilnya membingungkan. Jelly bean itu mengandung kadar gula astronomis, tentu saja, tetapi juga senyawa volatil kompleks yang tidak biasa ditemukan dalam penganan manis. Dan analisis keringat Barnaby? Itu bukan sekadar vanilin. Itu adalah campuran ester dan aldehida yang lebih mirip formula parfum mahal daripada produk sampingan olahraga.
+
+Saat itulah Nyonya Periwinkle teringat sesuatu yang dilihatnya di iklan baris asli AerobicMaster 5000 yang sempat ditunjukkan Barnaby padanya dengan bangga. Ada logo kecil di sudut bawah, logo yang kabur dan sulit dikenali. Dengan bantuan kaca pembesar dan ingatan fotografisnya akan logo-logo perusahaan obskur (hobi aneh yang dikembangkannya setelah pensiun), dia mengidentifikasinya: logo "Manisan Mimpi Manis", sebuah perusahaan permen ambisius yang bangkrut secara spektakuler setahun sebelumnya setelah gagal meluncurkan produk andalan mereka, "Permen Emosi".
+
+Sebuah teori mulai terbentuk di benak Nyonya Periwinkle, sebuah teori yang begitu absurd namun sangat cocok dengan semua potongan bukti yang lengket. Bagaimana jika AerobicMaster 5000 bukanlah alat olahraga? Bagaimana jika itu adalah... sesuatu yang lain? Mesin ekstraksi?
+
+Dia menggali lebih dalam, menjelajahi arsip berita daring yang terlupakan. Dan dia menemukannya: sebuah artikel singkat tentang prototipe gagal "Manisan Mimpi Manis" – sebuah mesin yang dirancang untuk mengekstrak "esensi kebahagiaan murni" dari subjek uji melalui kombinasi stimulasi fisik intens dan asupan gula terkontrol tinggi. Tujuannya adalah menciptakan permen yang bisa memberikan kebahagiaan instan. Artikel itu menyebutkan efek samping yang tidak diinginkan pada subjek uji hewan: aroma manis yang kuat dan kemampuan sensorik rasa yang meningkat secara aneh. Mesin itu dianggap terlalu tidak stabil dan proyeknya ditinggalkan. Treadmill Barnaby adalah prototipe yang hilang itu. Iklan baris itu adalah cara perusahaan (atau sisa-sisanya) untuk menyingkirkan bukti, atau mungkin, mencari sukarelawan manusia tanpa sadar.
+
+## Babak Terakhir yang Tidak Benar-benar Terakhir
+
+Nyonya Periwinkle menyerbu rumah Barnaby, siap membeberkan kebenaran pahit di balik program kebugaran manisnya. Dia menemukan Barnaby sedang berlari di treadmillnya, dikelilingi aura samar beraroma vanila, sambil dengan gembira meneriakkan rasa jelly bean yang baru saja keluar dari dispenser.
+
+"Barnaby! Hentikan!" seru Nyonya Periwinkle, mengacungkan hasil analisis kimianya. "Itu bukan treadmill! Itu mesin ekstraksi esens kebahagiaan gagal yang mengubahmu menjadi pabrik vanila berjalan dan detektor permen!"
+
+Barnaby berhenti berlari, tampak bingung sejenak, lalu wajahnya menunjukkan kekecewaan mendalam. "Jadi... ini semua bukan tentang kebugaran holistik?" tanyanya sedih. "Padahal aku baru saja menguasai cara membedakan antara ceri liar dan raspberry arktik hanya dari kilauannya."
+
+Resolusinya, seperti kebanyakan hal dalam hidup Barnaby dan Nyonya Periwinkle, berakhir dengan cara yang aneh. Barnaby tidak marah karena ditipu; dia lebih kecewa karena kemampuan menebak permennya yang baru ditemukan ternyata berasal dari eksperimen perusahaan permen yang gagal, bukan dari pencapaian kebugaran pribadi. Nyonya Periwinkle, setelah mempertimbangkan implikasi etis dan potensi pasar, memutuskan untuk tidak melaporkan penemuannya. Sebaliknya, dia mulai menyusun rencana bisnis untuk "Eau de Barnaby", lini deodoran organik baru.
+
+AerobicMaster 5000 akhirnya berakhir di gudang Barnaby, di samping tumpukan spreadsheet lama. Terkadang, ketika angin bertiup dengan arah yang benar, aroma samar vanila masih tercium dari jendela gudang. Perusahaan "Manisan Mimpi Manis" tidak pernah terdengar kabarnya lagi, meninggalkan misteri tentang berapa banyak lagi mesin "kebugaran" mereka yang mungkin beredar di luar sana, diam-diam mengubah akuntan yang tidak menaruh curiga menjadi ahli permen beraroma manis. Barnaby? Dia kembali ke spreadsheetnya, meskipun sekarang dia selalu menyimpan sekantong jelly bean di mejanya, hanya untuk berjaga-jaga jika kemampuan supernya dibutuhkan.
+
+---
+**Illustration:** "A slightly overweight accountant in sportswear running frantically on a bizarrely pastel-blue treadmill that has a candy dispenser spitting out jelly beans. He looks confused but determined. Peeking through the window is an elderly woman with sharp eyes, holding a test tube filled with glowing vanilla-colored liquid, looking suspicious. The air around the treadmill shimmers faintly with a vanilla scent, drawn as subtle sparkles."

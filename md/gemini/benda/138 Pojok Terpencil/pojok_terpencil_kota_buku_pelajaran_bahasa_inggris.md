@@ -1,0 +1,52 @@
+# Gramatika Genting di Gang Buntu
+
+## Mengenai Sudut Kota yang Bahkan Waktu Lupa Mengunjunginya
+
+Di belahan kota yang peta digital pun menyerah untuk memetakannya secara akurat, terhampar sebuah area yang dikenal penduduk lokal (yang jumlahnya bisa dihitung dengan jari satu tangan, plus satu jari kaki jika Anda menghitung Pak Pos yang hanya lewat setahun sekali karena tersesat) sebagai Ujung Dunia Kecil. Bukan karena bentuknya seperti miniatur globe, melainkan karena rasanya memang seperti ujung dunia—tempat di mana tren fesyen terbaru adalah jaket tambalan dari tahun 1978, dan sinyal Wi-Fi dianggap sebagai mitos urban belaka. Ciri khas paling menonjol dari Ujung Dunia Kecil, selain aroma samar kubis rebus yang entah mengapa selalu ada, adalah koleksi lubang jalannya yang artistik. Jika diamati dari puncak tiang lampu reyot di persimpangan utama (sebuah aktivitas yang tidak disarankan oleh dinas kesehatan setempat, maupun hukum gravitasi), lubang-lubang itu membentuk konstelasi Cassiopeia yang cukup meyakinkan, meski sedikit penyok di bagian tengah akibat insiden truk pengangkut puding tahun lalu.
+
+Di salah satu flat paling sempit di Ujung Dunia Kecil, tinggallah Barnaby Buttercup. Barnaby adalah pria yang usianya berada di antara "masih cukup muda untuk mengingat disket" dan "sudah cukup tua untuk mengeluhkan suara musik tetangga". Obsesinya, yang sama sekali tidak heroik atau glamor, adalah mengoleksi buku pelajaran Bahasa Inggris. Bukan sembarang buku, tapi edisi-edisi perdana dari penerbit-penerbit obskur yang telah lama gulung tikar, seringkali karena alasan yang sangat konyol seperti salah cetak seluruh tiras buku dengan tinta tak terlihat.
+
+## Sebuah Kabar Burung (Secara Literal) dan Misi Suci
+
+Suatu Selasa pagi yang biasa-biasa saja (artinya, gerimis dan ada suara aneh dari pipa ledeng), seekor merpati pos mendarat darurat di jendela dapur Barnaby, tampak kelelahan dan sedikit bingung arah. Merpati itu membawa pesan yang, setelah diterjemahkan dari coretan kaki ayam dan noda saus misterius, mengabarkan keberadaan artefak suci dalam dunia perbukuan Barnaby: salinan asli "English for the Enthusiastic Beginner, Volume 1" terbitan Percival Pringle Press. Penerbit ini legendaris bukan karena kualitasnya, tapi karena kebangkrutannya yang spektakuler setelah merilis buku panduan "Cara Bertahan Hidup di Hutan Beton" yang ilustrasinya malah menunjukkan cara tersesat di taman kota.
+
+Buku keramat itu, menurut pesan merpati yang sudah kedaluwarsa tiga minggu, berada di "Tumpukan Kata Terakhir", sebuah toko buku bekas yang terletak lebih dalam lagi di Ujung Dunia Kecil. Lokasinya terkenal angker bukan karena hantu, tapi karena fenomena lokal yang disebut "Segitiga Bermuda Mini"—sebuah area di depan toko di mana benda-benda sepele seperti koin receh, sebelah kaus kaki, dan optimisme cenderung lenyap tanpa penjelasan rasional.
+
+## Operasi Senyap dan Paranoia Permen Mint
+
+Barnaby, dengan semangat seorang ksatria yang diberi misi mencari cawan suci (hanya saja cawannya terbuat dari kertas dan berisi aturan *past participle*), segera menyusun rencana. Misinya terhalang oleh satu variabel tak terduga: Nyonya Periwinkle, pemilik "Tumpukan Kata Terakhir". Wanita tua ini memiliki koleksi kacamata setebal dasar botol soda dan kebiasaan berbicara dengan aksen yang berpindah-pindah secara acak. Hari Senin dia terdengar seperti bangsawan Skotlandia yang sedang tersedak *haggis*, Selasa seperti koboi Texas yang kehilangan kudanya, dan Rabu bisa jadi seperti komentator balap siput.
+
+Barnaby langsung curiga. Paranoianya, yang biasanya hanya aktif saat dia kehabisan teh atau mendengar suara langkah kaki di malam hari (yang 99% adalah kucing tetangga), kini berputar liar. Dia yakin Nyonya Periwinkle sengaja menyembunyikan buku itu. Motifnya? Jelas dendam kesumat dari Kejuaraan Merajut Syal Tingkat Kelurahan tahun 1998, di mana syal Barnaby yang bermotif tabel periodik secara kontroversial dikalahkan oleh syal Nyonya Periwinkle yang hanya berwarna… krem. Sebuah penghinaan yang tak termaafkan.
+
+Maka dimulailah serangkaian upaya infiltrasi yang lebih mirip adegan komedi slapstick daripada spionase. Barnaby mencoba menyamar sebagai petugas sensus kutu buku, menawarkan barter buku langka itu dengan koleksi tutup botol limun edisi terbatas miliknya (yang ditolak mentah-mentah dengan logat bajak laut Karibia), dan bahkan berpura-pura sangat tertarik pada buku "101 Kegunaan Lain Jepitan Jemuran" hanya untuk mengalihkan perhatian Nyonya Periwinkle. Semua gagal total.
+
+Untuk menenangkan sarafnya yang semakin tegang seperti senar biola yang ditarik terlalu kencang, Barnaby mengunyah permen mint basi yang selalu dibawanya. Permen ini, yang dibelinya dalam jumlah besar saat diskon tahun 1995, kini memiliki kekerasan setara batu bata dan rasa yang mengingatkan pada debu loteng. Dia selalu membawanya, entah kenapa. Mungkin sebagai pemberat saku, atau senjata darurat jika diserang oleh gerombolan bebek agresif (hal yang belum pernah terjadi, tapi Barnaby suka bersiap).
+
+Malam harinya, didorong oleh keputusasaan dan terlalu banyak kafein dari teh murah, Barnaby memutuskan untuk melakukan pengintaian. Mengendap-endap di sekitar "Tumpukan Kata Terakhir", dia mengintip dari jendela berdebu, salah mengira tumpukan ensiklopedia sebagai agen rahasia dari kolektor saingan, dan hampir memicu alarm jantungnya sendiri ketika seekor kucing oranye gembul melompat dari rak buku, menatapnya dengan pandangan menghakimi yang hanya bisa dikuasai oleh kucing dan petugas pajak.
+
+## Momen Kebenaran di Tengah Kekacauan Konstruksi
+
+Kesempatan emas datang keesokan harinya. Barnaby melihat Nyonya Periwinkle sedang khusyuk mengikuti kelas yoga kursi online via laptop tuanya, lengkap dengan suara instruktur yang bergema "Tarik napas... hembuskan... rasakan kedamaian di tulang ekor Anda!" dengan volume maksimal. Ini saatnya.
+
+Dengan kelincahan yang mengejutkan bagi pria yang sarapannya terdiri dari biskuit dan penyesalan, Barnaby menyelinap masuk. Dan di sana, tergeletak di atas permadani usang tepat di tengah zona "Segitiga Bermuda Mini", adalah buku itu. "English for the Enthusiastic Beginner, Volume 1". Sampulnya sedikit pudar, tapi auranya memancar seperti mercusuar bagi jiwa kolektornya.
+
+Namun, takdir punya selera humor yang aneh. Saat Barnaby membungkuk untuk meraih harta karunnya, kakinya menginjak genangan tak terlihat—sisa teh chamomile Nyonya Periwinkle yang tumpah saat pose "Pohon Merenung". Dia terpeleset dengan gaya yang tidak anggun sama sekali, kepalanya membentur rak buku berisi literatur Swedia abad ke-18 (yang secara mengejutkan cukup populer di Ujung Dunia Kecil). Beberapa buku berjatuhan, termasuk sebuah buku catatan bersampul kulit imitasi murahan.
+
+Di tengah pusing dan serpihan kertas, Barnaby tanpa sengaja membaca halaman yang terbuka dari buku catatan itu. Itu adalah buku harian Nyonya Periwinkle. Dan isinya... sama sekali bukan tentang dendam merajut. Tertulis di sana: *"Harus ingat cari buku Pringle Press Vol. 1 itu untuk Barnaby. Dia baik sekali sudah menolongku menemukan Marmalade minggu lalu. Akan jadi kejutan bagus."* Marmalade adalah nama si kucing oranye gembul. Dan aksen aneh itu? Latihan untuk audisi drama radio berjudul "Misteri Kentang Hilang". Seluruh teori konspirasi Barnaby runtuh seperti rumah kartu di tengah angin topan.
+
+Tepat saat kesadaran ini menghantamnya, bumi mulai bergetar. Bukan gempa bumi, melainkan suara bor raksasa dari luar. Pekerjaan perbaikan jalan yang tertunda selama satu dekade akhirnya dimulai, tepat di depan toko. Getaran hebat itu membuat rak buku tertinggi dan paling reyot di ruangan itu—yang menampung koleksi lengkap "Sejarah Peniti Dunia"—mulai miring berbahaya, mengarah tepat ke Barnaby dan buku incarannya.
+
+## Epilog Permen Mint dan Konstelasi yang Berubah
+
+Panik! Rak buku raksasa itu semakin miring. Dalam sepersekian detik antara teror dan kepasrahan, tangan Barnaby merogoh sakunya dan menemukan sekantong permen mint basi. Tanpa pikir panjang, didorong oleh insting bertahan hidup yang aneh, dia melemparkan kantong permen itu sekuat tenaga ke arah jendela. Secara kebetulan yang sangat tidak mungkin, jendela itu terbuka sedikit, dan kantong permen meluncur keluar, mengenai tuas merah besar bertuliskan "BERHENTI DARURAT" di mesin bor jalanan dengan presisi seorang penembak jitu Olimpiade (jika Olimpiade mempertandingkan cabang lempar permen basi).
+
+BRUK! Mesin bor berhenti mendadak. Getaran lenyap. Rak buku berhenti bergoyang, hanya beberapa sentimeter dari kepalanya. Hening.
+
+Nyonya Periwinkle masuk kembali, melepas headphone yoganya, dan menatap Barnaby yang terkapar di lantai dikelilingi buku-buku Swedia dan rasa malu. "Oh, Barnaby," katanya dengan aksen normalnya yang ternyata lembut dan keibuan. "Kau baik-baik saja? Sedang mencari sesuatu?"
+
+Setelah penjelasan yang sangat canggung dan permintaan maaf yang tergagap, Nyonya Periwinkle tersenyum maklum dan menyerahkan "English for the Enthusiastic Beginner" kepada Barnaby. "Ini, ambillah. Anggap saja ucapan terima kasih karena sudah menemukan Marmalade."
+
+Barnaby pulang, memeluk buku itu erat-erat. Rasa puas bercampur dengan kesadaran betapa konyolnya dia. Saat melewati persimpangan utama, dia melihat para pekerja jalan sedang menambal beberapa lubang. Konstelasi Cassiopeia di aspal kini tampak berbeda, sedikit kurang agung, sedikit lebih... biasa. Mungkin, pikir Barnaby, sedikit kenormalan sesekali tidak terlalu buruk. Meskipun, dia curiga, Ujung Dunia Kecil tidak akan pernah benar-benar normal. Dan mungkin, itu tidak apa-apa. Dia membuka halaman pertama buku barunya, aroma kertas tua memenuhi udara, mengalahkan aroma samar kubis rebus untuk sesaat.
+
+---
+**Illustration:** "A slightly bewildered middle-aged man in a tweed jacket lying on the floor of a cluttered, dusty old bookshop, surrounded by fallen books. He's clutching a small, old textbook. Above him, a giant, precarious bookshelf filled with antique books titled 'History of the Safety Pin Vol. I-XX' is tilting dangerously. Through the grimy shop window, a ridiculously oversized construction drill is visible, with a small bag of mints inexplicably stuck to its emergency stop lever. A fat orange cat sits on a nearby stool, looking utterly unimpressed. The scene should have a quirky, slightly chaotic, vintage British comedy feel."

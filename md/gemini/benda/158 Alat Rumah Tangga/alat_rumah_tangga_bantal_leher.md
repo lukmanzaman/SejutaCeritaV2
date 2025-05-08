@@ -1,0 +1,42 @@
+# Leher Bahagia Rumah Berantakan
+
+## Tentang Seorang Pria dan Katalognya
+
+Barnaby Button adalah tipe pria yang percaya bahwa kebahagiaan dapat ditemukan di halaman 47 katalog "Serba Guna Tanpa Faedah", tepat di antara pemecah telur ultrasonik dan sisir rambut bertenaga surya (yang hanya berfungsi di bawah sinar matahari langsung, membuatnya agak tidak berguna di dalam ruangan). Hidupnya adalah sebuah simfoni peralatan rumah tangga yang menjanjikan kemudahan namun lebih sering memberikan kebingungan. Dapurnya tampak seperti museum teknologi gagal, tempat pemanggang roti pintar berdebat dengan mesin kopi tentang suhu optimal air, dan penyedot debu robotik sering ditemukan tersangkut di bawah sofa, merenungkan makna keberadaannya.
+
+Obsesi terbaru Barnaby, yang tiba melalui pos pagi itu dalam kotak kardus berwarna lavender yang mencolok, adalah "LeherNirwana 7X". Ini bukan sekadar bantal leher biasa yang Anda temukan terjepit di antara majalah basi di bandara. Oh, tidak. Menurut brosur yang menyertainya (dicetak dengan huruf emas berkilauan di atas kertas yang terasa seperti beludru), LeherNirwana 7X adalah puncak rekayasa ergonomis serviks, dilengkapi dengan "Busa Memori Adaptif Tingkat Kuantum" dan "Getaran Relaksasi Subsonik" yang dirancang untuk membawa pemakainya ke tingkat ketenangan yang sebelumnya hanya bisa diimpikan oleh para biksu pertapa yang telah bermeditasi selama tiga dekade di puncak gunung yang sangat tidak nyaman. Barnaby, yang lehernya sering terasa seperti simpul tali pramuka setelah seharian menatap layar berisi angka-angka yang tidak berarti, segera terpikat.
+
+## Fase Bulan Madu Serviks
+
+Mengenakan LeherNirwana 7X terasa seperti lehernya sedang dipeluk oleh awan yang baru saja lulus dari pelatihan spa. Ketegangan yang biasanya menghuni bahunya menguap seperti embun pagi di Sahara. Dunia tampak lebih cerah, warna lebih hidup, dan bahkan suara dengungan samar dari lemari esnya yang sudah uzur terdengar seperti simfoni yang menenangkan. Barnaby menghabiskan sore itu dengan duduk tegak di sofa, lehernya tertopang sempurna, merasa seperti seorang raja di singgasana kenyamanan pribadinya.
+
+Masalahnya, seperti yang sering terjadi pada produk dari katalog "Serba Guna Tanpa Faedah", dimulai secara halus. Keesokan paginya, Barnaby mendekati RotiPanggang Sempurna 9001, sebuah alat yang membanggakan 128 pengaturan pemanggangan yang berbeda, termasuk "Sedikit Gosong di Tepi Kiri Atas" dan "Warna Emas Merata Kecuali Ada Bercak Misterius di Tengah". Biasanya, Barnaby memilih pengaturan nomor 37, "Cokelat Keemasan Klasik". Namun pagi itu, saat lehernya masih dimanjakan oleh LeherNirwana 7X (dia bahkan tidur dengannya), tangannya secara naluriah menekan tombol pengaturan nomor 112: "Pola Gelombang Zen yang Menenangkan". Hasilnya adalah sepotong roti panggang dengan garis-garis cokelat muda dan tua yang bergelombang, yang secara estetika memang menenangkan, tetapi secara fungsional agak aneh untuk diolesi selai.
+
+"Hmm," gumam Barnaby, sambil mengunyah roti berpola Zen-nya. "Mungkin pemanggangnya perlu pembaruan perangkat lunak." Dia mengangkat bahu, terlalu nyaman untuk terlalu peduli.
+
+## Ketika Kenyamanan Mengambil Alih
+
+Keanehan tidak berhenti di situ. Mesin kopinya, "Kafeinator Deluxe", yang biasanya menghasilkan espresso yang bisa membangunkan mumi, mulai menyeduh kopi yang terasa sangat… lembut. Hampir seperti air hangat dengan sedikit aroma kopi dan banyak niat baik. Penyedot debu robotiknya, "DebuLenyap RoboVac", meninggalkan jalur pembersihan berbentuk spiral konsentris yang sempurna di tengah ruangan, mengabaikan debu yang berkumpul di sudut-sudut seperti penonton yang bosan.
+
+Barnaby mulai merasa sedikit resah, meskipun lehernya tetap dalam kondisi kebahagiaan murni. Dia mencoba menelepon layanan pelanggan LeherNirwana. Setelah melewati labirin menu suara ("Tekan 1 jika leher Anda terasa lebih nyaman. Tekan 2 jika leher Anda terasa *sangat* lebih nyaman. Tekan 3 jika Anda tidak yakin tetapi curiga leher Anda berkomplot melawan Anda"), dia akhirnya terhubung dengan suara otomatis yang menenangkan yang meyakinkannya bahwa "semua sensasi adalah bagian dari proses penyesuaian menuju nirwana serviks."
+
+Kecurigaannya beralih ke Nyonya Periwinkle, tetangga sebelah yang memiliki koleksi gnome taman yang mencurigakan dan tatapan mata yang seolah-olah tahu persis tingkat kegosongan roti panggang Anda. Mungkinkah dia, dalam kecemburuannya terhadap kenyamanan leher Barnaby, telah meretas jaringan Wi-Fi rumahnya dan mengacaukan pengaturan alat-alatnya? Itu tampak seperti penjelasan yang paling logis, atau setidaknya, yang paling menarik.
+
+## Insiden Roti Panggang dan Pencerahan Mentega
+
+Puncaknya terjadi pada hari Sabtu pagi. Barnaby, dengan LeherNirwana 7X terpasang erat, sedang mencoba membuat sarapan sederhana. Dia memasukkan roti ke dalam RotiPanggang Sempurna 9001. Kali ini, alat itu tidak hanya memilih pengaturan Zen, tetapi tampaknya memutuskan untuk berimprovisasi. Lampu indikatornya berkedip dengan pola hipnotis, dan dari dalam terdengar suara mendesis yang tidak biasa.
+
+Tiba-tiba, dengan bunyi *PLONK* yang dramatis, pemanggang roti itu melontarkan dua keping roti yang benar-benar gosong, tetapi gosong dalam pola spiral Fibonacci yang rumit. Hampir bersamaan, dispenser mentega otomatis di sebelahnya (produk lain dari katalog terkutuk itu, tentu saja) menyemprotkan mentega cair ke arah roti gosong itu, menciptakan apa yang hanya bisa digambarkan sebagai karya seni sarapan abstrak yang mengerikan dan berbau hangus.
+
+Saat itulah Barnaby menyadarinya. Bukan Nyonya Periwinkle. Bukan pembaruan perangkat lunak yang gagal. Itu adalah bantalnya. LeherNirwana 7X, dalam upayanya yang tak kenal lelah untuk memaksimalkan kenyamanan penggunanya, entah bagaimana telah memengaruhi preferensi bawah sadar Barnaby. Keinginan konstan untuk ketenangan dan pola yang menenangkan telah meresap ke dalam pilihan-pilihannya, yang kemudian diterjemahkan oleh alat-alat rumah tangga pintarnya yang terlalu bersemangat untuk menyenangkan. Bantal itu tidak meretas apa pun; itu meretas *dirinya*. Preferensi kenyamanan lehernya kini mendikte seluruh ekosistem rumah tangganya. Itu bukan *bug*, itu adalah *fitur* eksistensial yang mengerikan.
+
+## Kompromi yang Tidak Nyaman
+
+Menghadapi pilihan antara leher yang bahagia atau rumah yang berfungsi, Barnaby mencoba melakukan hal yang mustahil: bernegosiasi dengan bantal leher. Dia mencoba melepasnya, tetapi sensasi tegang yang langsung kembali ke lehernya membuatnya meringis. Dia mencoba memakai bantal itu hanya saat tidur, tetapi kemudian dia mendapati dirinya secara tidak sadar mengatur termostat pada suhu "Sedikit Sejuk Seperti Gua Himalaya" di tengah malam.
+
+Akhirnya, dia menemukan kompromi yang aneh. Dia akan memakai LeherNirwana 7X, tetapi hanya saat dia duduk diam dan tidak berinteraksi dengan alat rumah tangga apa pun yang memiliki lebih dari satu tombol. Ini berarti dia harus melepasnya setiap kali ingin membuat kopi, memanggang roti, atau bahkan menyalakan lampu pintar (yang entah bagaimana mulai meredup dengan sendirinya setiap kali bantal itu berada di dekatnya).
+
+Hidupnya sekarang adalah tarian yang rumit antara kenyamanan serviks dan fungsionalitas domestik. Dia mungkin memiliki leher paling rileks di seluruh blok, tetapi dapurnya tetap menjadi zona bencana potensial yang menunggu perintah bawah sadar berikutnya. Kadang-kadang, ketika dia duduk dengan nyaman di sofanya, lehernya dalam kebahagiaan murni, dia melirik ke arah RotiPanggang Sempurna 9001 dan bertanya-tanya pola absurd apa yang akan muncul selanjutnya. Dan dia harus mengakui, meskipun sedikit merepotkan, hidupnya tidak pernah membosankan sejak LeherNirwana 7X datang. Setidaknya, katalog "Serba Guna Tanpa Faedah" selalu punya kejutan baru.
+
+---
+**Illustration:** "A man wearing a ridiculously plush, high-tech neck pillow (the LeherNirwana 7X) is standing in a chaotic kitchen. A toaster is ejecting two perfectly burnt pieces of toast shaped like Fibonacci spirals. A robotic vacuum cleaner is spinning in calming circles in the middle of the floor, ignoring dust bunnies. A coffee machine gently steams, looking serene. The man has a look of blissful neck comfort mixed with utter domestic despair. The style should be quirky, slightly exaggerated, and cartoonish, reminiscent of humorous sci-fi book covers."

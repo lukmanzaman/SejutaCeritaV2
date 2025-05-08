@@ -1,0 +1,50 @@
+# Hijau Subur Pemakan Makna
+
+## Penemuan yang Agak Lembab
+
+Barnaby Glimmerwick adalah tipe pria yang menganggap puncak kegembiraan dalam hidup adalah menemukan kesalahan ketik minor pada formulir pengembalian pajak tahunan. Bukan karena ia pendendam, tetapi karena itu memberinya semacam kepastian kosmik bahwa bahkan sistem yang paling kaku pun memiliki celah untuk ketidaksempurnaan manusiawi—atau, lebih mungkin, ketidakbecusan seorang petugas magang. Profesinya sebagai pustakawan di Perpustakaan Kota Grimsburg, sebuah bangunan bata merah yang arsitekturnya tampak terinspirasi oleh gabungan antara benteng pertahanan era Victoria dan gudang penyimpanan kentang, sangat cocok dengan temperamennya yang cenderung... datar.
+
+Perpustakaan itu sendiri adalah tempat di mana ambisi pergi untuk mati dengan tenang di antara rak-rak berdebu. Kecuali satu sudut, yang bahkan lebih terlupakan dari bagian mikrofilm berisi berita pernikahan lokal tahun 1973. Sudut itu adalah Seksi Botani Kelautan yang Terlupakan, sebuah anomali yang mungkin lahir dari sumbangan salah alamat atau lelucon internal yang sudah kehilangan kelucuannya berabad-abad lalu. Di sanalah, pada suatu Selasa sore yang kelembapannya setara dengan bagian dalam kaos kaki seorang pelari maraton, Barnaby menemukan sebuah buku bersampul kulit imitasi yang mengelupas, berjudul *Algae Infinitum: Sebuah Studi Pertumbuhan Eksponensial dan Penyerapan Konseptual*. Penulisnya hanya mencantumkan inisial "Prof. Q.", yang membuat Barnaby curiga itu adalah nama samaran untuk seseorang yang malu mengakui karyanya.
+
+Buku itu, dengan diagram-diagram yang tampak seperti coretan anak kecil yang diberi terlalu banyak gula, mengklaim adanya spesies ganggang bernama *Algorithmus Conceptualis*. Spesies ini, menurut Prof. Q. yang misterius, tidak hanya mampu mereplikasi diri mendekati tak terhingga jika diberi kondisi yang tepat—yaitu, spektrum cahaya tertentu yang hanya bisa dihasilkan oleh lampu disko murahan era 70-an dan paparan konstan terhadap musik polka Bavaria—tetapi juga memiliki kemampuan unik untuk "menyerap" konsep abstrak dari lingkungan sekitarnya. "Omong kosong yang bahkan tidak layak didaur ulang," gumam Barnaby, namun sebersit rasa bosan yang monumental, jenis kebosanan yang hanya bisa dipupuk oleh katalogisasi ulang pamflet keselamatan bendungan selama tiga jam berturut-turut, mulai menggelitik benaknya.
+
+## Eksperimen yang Goyang Dangdut
+
+"Hanya untuk iseng," Barnaby meyakinkan dirinya sendiri keesokan harinya, sambil menyelundupkan akuarium ikan mas bekas dari gudang dan lampu disko mini yang ia menangkan dalam lomba karaoke perpustakaan tahun lalu (ia menyanyikan lagu tema serial TV detektif tahun 80-an dengan sangat sumbang). Sampel ganggang *Algorithmus Conceptualis* ternyata terselip di halaman belakang buku Prof. Q., diawetkan dalam lapisan resin tipis seperti serangga purba yang malang. Dengan hati-hati, ia memasukkannya ke dalam akuarium berisi air keran Grimsburg yang terkenal keruh, menyalakan lampu disko mini yang mulai memproyeksikan titik-titik hijau dan merah jambu ke langit-langit, dan, sebagai sentuhan akhir, memutar kaset polka berjudul "Akkordeon Alpen Adrenalin" dari arsip musik perpustakaan pada pemutar kaset portabel.
+
+Awalnya, tidak terjadi apa-apa. Ganggang itu hanya mengambang pasrah, tampak sama bosannya dengan Barnaby. Tapi kemudian, setelah nada akordeon ketiga yang melengking, sesuatu mulai bergerak. Gumpalan hijau kecil itu tampak menggeliat, lalu membelah diri. Lalu membelah lagi. Dan lagi. Dalam satu jam, dasar akuarium sudah tertutup lapisan tipis lendir hijau yang berdenyut lembut mengikuti irama polka. "Menarik," pikir Barnaby, "setidaknya lebih menarik daripada menyortir ulang majalah berkebun."
+
+## Sesuatu yang Aneh di Udara (dan di Rak)
+
+Keesokan paginya, akuarium itu sudah setengah penuh. Ganggang hijau itu kini menyerupai jeli kosmik yang berdenyut-denyut, memancarkan cahaya hijau redup yang membuat sudut meja Barnaby tampak seperti lokasi syuting film fiksi ilmiah anggaran rendah. Tapi bukan hanya pertumbuhan cepat yang membuat Barnaby sedikit gelisah. Rak buku fiksi ilmiah di dekat mejanya, yang kemarin ia susun dengan presisi geometris seorang ahli bedah saraf, kini tampak... acak-acakan. Beberapa buku terbalik, beberapa miring, seolah-olah baru saja terjadi gempa bumi berskala kecil yang hanya mempengaruhi genre spekulatif.
+
+Lebih aneh lagi, perpustakaan terasa lebih gaduh. Biasanya, satu-satunya suara adalah desahan pasrah pengunjung dan bunyi *klik-klak* keyboard Barnaby. Tapi hari ini, suara batuk terdengar lebih keras, bisikan lebih nyaring, bahkan decit roda troli buku terdengar seperti jeritan banshee. Seolah-olah konsep "kesunyian" telah memutuskan untuk mengambil cuti panjang.
+
+"Permisi," sebuah suara melengking menyentaknya. Itu Nyonya Periwinkle, pelanggan tetap yang hobi meminjam buku masak hanya untuk kembali seminggu kemudian dan mengeluhkan resepnya "terlalu melibatkan bahan-bahan". Hari ini ia membawa buku *101 Cara Memasak Kentang*. "Anak muda," katanya, menunjuk akuarium Barnaby, "Apakah benda hijau itu bagian dari program daur ulang baru? Kelihatannya agak tidak higienis."
+
+Sebelum Barnaby bisa menjawab, bosnya, Tuan Quentin Quibble, seorang pria yang mengukur kesuksesan hidup dari jumlah penjepit kertas yang berhasil dihemat departemennya, muncul. "Glimmerwick!" serunya, mengabaikan Nyonya Periwinkle dan ganggang yang berdenyut. "Laporan efisiensi penggunaan selotip triwulanan sudah di meja saya jam lima, mengerti? Dan pastikan grafiknya berwarna biru menenangkan, bukan merah yang agresif." Tuan Quibble tampaknya sama sekali tidak menyadari kekacauan konseptual yang mulai merayap di sekeliling mereka.
+
+## Kepanikan Berlendir
+
+Dalam dua hari, akuarium itu penuh sesak. Ganggang *Algorithmus Conceptualis* kini meluap, merayap turun ke meja Barnaby dalam aliran hijau yang berkilauan. Kepanikan mulai mencengkeram Barnaby. Ia mencoba menyiramnya dengan sisa kopi dinginnya (ganggang itu tampak menyukainya), lalu mencoba membacakan puisi Vogon dari buku fiksi ilmiah yang tergeletak miring (ganggang itu berdenyut lebih cepat, mungkin karena apresiasi sastra atau iritasi murni).
+
+Keanehan semakin menjadi-jadi. Sebuah buku tentang teori relativitas tiba-tiba melayang beberapa senti di atas raknya. Katalog kartu mulai mengeluarkan kartu-kartu secara acak yang berisi saran seperti "Cobalah tambahkan sedikit kayu manis pada saus bolognese Anda" atau "Waspadalah terhadap penguin berjubah". Logika tampaknya sedang mengalami hari yang buruk. Barnaby yakin ganggang itu kini menyerap konsep-konsep fundamental. Apa selanjutnya? Konsep "waktu"? Apakah ia akan terjebak dalam putaran Selasa sore yang lembap selamanya? Pikiran itu membuatnya ingin berteriak, tetapi ia menahannya, takut ganggang itu akan menyerap konsep "kewarasan" miliknya.
+
+"Ini gila!" bisiknya pada dirinya sendiri, sambil menatap ngeri pada gumpalan hijau yang kini mulai merayap ke arah telepon. "Mungkin buku itu benar. Mungkin aku telah melepaskan entitas tak terhingga yang akan mengubah seluruh Grimsburg menjadi sup ganggang konseptual!" Ia mulai melihat pola polka pada karpet dan mendengar nada akordeon samar bahkan ketika pemutar kasetnya mati.
+
+## Resolusi Rumput Laut
+
+Di puncak kepanikannya, ketika ia sudah mempertimbangkan untuk memanggil tim gegana atau setidaknya pengusir hama, matanya tertumbuk kembali pada buku *Algae Infinitum*. Dengan tangan gemetar, ia membukanya lagi, kali ini memeriksa setiap halaman dengan cermat. Dan di sana, di bagian paling bawah halaman terakhir, tercetak dengan huruf sangat kecil di bawah diagram yang tampak seperti spageti yang meledak, ada sebuah catatan kaki.
+
+Catatan itu berbunyi: *"P.S. Efek penyerapan konseptual yang dijelaskan di atas bersifat sepenuhnya subyektif dan bergantung pada kerangka acuan perseptual pengamat. Dengan kata lain, jika Anda cukup stres atau memiliki imajinasi yang terlalu aktif, Anda mungkin mulai berpikir ganggang ini melakukan hal-hal aneh. Sebenarnya, ia hanya ganggang biasa yang sangat menyukai cahaya disko dan musik polka. Saran: coba minum teh kamomil dan tidur yang cukup. - Prof. Q."*
+
+Barnaby membaca catatan itu dua kali. Lalu tiga kali. Jadi... semua kekacauan konseptual itu... rak buku yang berantakan (yang mungkin hanya karena ia ceroboh saat meletakkannya kembali kemarin), perpustakaan yang bising (karena memang ada kelas merajut manula di ruang sebelah), buku melayang (mungkin hanya imajinasinya atau getaran dari lantai atas), katalog kartu yang ngaco (mungkin ada yang iseng menukar kartunya)... semua itu hanya ada di kepalanya? Dipicu oleh deskripsi bombastis Prof. Q., kurang tidur, dan dosis kafein yang tidak sehat?
+
+Perlahan, dengan perasaan campur aduk antara lega dan sangat konyol, Barnaby mematikan lampu disko mini dan mencabut pemutar kaset. Seketika, denyutan ganggang itu melambat. Pertumbuhannya yang gila-gilaan berhenti. Itu hanyalah... ganggang. Banyak sekali ganggang, memang, tapi tetap saja ganggang.
+
+Ia menghabiskan sisa sore itu membersihkan kekacauan hijau di mejanya. Saat Tuan Quibble lewat, ia hanya berkomentar, "Bagus, Glimmerwick. Akhirnya Anda membereskan eksperimen sains aneh Anda itu. Sekarang, kembali ke laporan selotip itu."
+
+Barnaby kembali ke rutinitasnya, meskipun dengan sedikit kewaspadaan baru terhadap tanaman hias dan apresiasi mendalam terhadap keindahan monoton dari kehidupan yang dapat diprediksi. Ia memutuskan, untuk sementara waktu, ia hanya akan membaca buku-buku non-fiksi. Yang sangat, sangat membosankan.
+
+---
+**Illustration:** "A slightly panicked librarian, Barnaby Glimmerwick, wearing a cardigan and glasses askew, stands beside his desk overrun by a ludicrously large, glowing green algae blob spilling out of a small fish tank. A tiny disco ball on the desk casts pathetic coloured dots around the messy library corner. In the background, a stern-looking boss obliviously points towards a chart about paperclip efficiency, while an old lady nearby knits aggressively."

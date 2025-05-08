@@ -1,0 +1,55 @@
+# Kegelisahan Sebuah Pemanggang Roti di Tepi Kolam
+
+## Kolam Biru yang Terlalu Sempurna
+
+Budi Santoso memiliki sebuah kolam renang. Bukan sembarang kolam renang, melainkan sebuah mahakarya akuatik berukuran delapan kali empat meter yang airnya memiliki tingkat kebiruan yang, jika boleh jujur, sedikit agresif. Kebiruan itu bukan sekadar warna; itu adalah pernyataan. Pernyataan bahwa Budi Santoso adalah pria yang menghargai keteraturan, kebersihan, dan kadar pH air yang seimbang hingga desimal ketiga. Setiap pagi, sebelum aroma kopi menyentuh hidungnya, Budi sudah berada di tepi kolam, bersenjatakan jaring halus dan tatapan elang, memburu setiap daun nyasar atau serangga malang yang berani mencemari kesempurnaan biru miliknya. Kolam itu adalah benteng keteraturannya di tengah dunia yang, menurut pengamatan Budi selama empat puluh tujuh tahun hidupnya, cenderung serampangan dan kurang apresiasi terhadap garis lurus keramik kolam.
+
+Namun, pada suatu Selasa pagi yang cerah dengan kadar kelembapan udara yang ideal (73%, menurut stasiun cuaca mini di mejanya), keteraturan itu mulai retak. Bukan retak pada keramik kolam, syukurlah, melainkan retak pada realitas Budi. Di tepi kolam, persis di samping kursi malas tempat ia biasa merenungkan suku bunga deposito, duduklah sebuah pemanggang roti. Bukan pemanggang roti biasa, ini adalah ToastyMaster 5000 miliknya, sebuah alat berlapis krom yang seharusnya berada dengan aman di dapur, siap mengubah roti tawar menjadi lempengan cokelat keemasan yang renyah. Tapi di sana ia berada, di tepi kolam, tampak sedikit bingung, dengan kabelnya menjuntai lesu ke arah air biru yang tenang. Tidak ada remah roti, tidak ada tanda-tanda kekerasan. Hanya pemanggang roti yang jelas-jelas berada di tempat yang salah, memancarkan aura ketidakpantasan yang begitu kuat hingga Budi merasa perlu memeriksa kalender untuk memastikan ia tidak bangun di alam semesta paralel di mana sarapan disajikan di tepi kolam menggunakan alat pemanggang yang berpotensi tersetrum.
+
+## Eskalasi Peralatan Dapur yang Meresahkan
+
+Budi, sebagai seorang akuntan yang logis, mencoba mencari penjelasan rasional. Mungkin angin? Tapi ToastyMaster 5000 memiliki berat yang cukup solid, tidak mudah terhempas seperti topi kertas. Mungkin ada penyusup? Pencuri yang berubah pikiran di tengah jalan dan memutuskan untuk meninggalkan pemanggang roti sebagai tanda mata yang membingungkan? Atau mungkin, dan ini teori yang paling mengganggu, istrinya, Retno, sedang mencoba menyampaikan pesan tersembunyi tentang kebiasaan sarapannya? Budi mengembalikan pemanggang roti ke dapur dengan perasaan waswas, mengelap sedikit embun pagi dari permukaan kromnya seolah-olah meminta maaf atas pengalaman traumatis alat tersebut.
+
+Keesokan harinya, blender ditemukan di bawah papan loncat. Blender itu, sebuah Juicerama Deluxe yang biasanya bertugas mengubah buah-buahan sehat menjadi cairan mencurigakan, kini tergeletak miring, tabungnya setengah terisi air kolam yang berkilauan curiga. Tidak ada buah, tidak ada jejak smoothie. Hanya air kolam dan tatapan kosong dari bilah pisaunya. Budi mulai berkeringat dingin, bukan karena matahari pagi. Ini bukan lagi kebetulan. Ini adalah pola. Pola yang melibatkan peralatan dapur dan lokasi di sekitar kolam renangnya yang teramat biru.
+
+"Mungkin ada tupai," usul Pak Bejo, tukang kebun paruh waktu yang memiliki filosofi hidup sederhana dan ketertarikan aneh pada pola awan. "Tupai suka barang berkilau, Pak. Mungkin mereka pikir pemanggang roti itu kacang krom raksasa."
+
+Budi menatap Pak Bejo, lalu ke arah blender yang basah. "Dan blender ini? Mereka pikir ini kelapa modern?"
+
+Pak Bejo mengangkat bahu. "Alam liar itu misterius, Pak. Sama seperti tagihan pajak." Komentar terakhir itu membuat Budi semakin gelisah.
+
+Hari ketiga membawa penemuan yang paling absurd. Penyedot debu Electrolux PowerSuck miliknya ditemukan di ujung kolam, selangnya terendam sebagian di air, dan kantong debunya tampak sedikit lebih menggembung dari biasanya. Yang lebih aneh, ada jejak samar remah-remah – tampak seperti remah roti panggang – membentang dari teras belakang menuju tempat penyedot debu itu beristirahat dengan canggung. Seolah-olah penyedot debu itu melakukan ziarah remah roti menuju kolam suci.
+
+Budi menyerah pada logika konvensional. Ini bukan tupai. Ini bukan angin. Ini bukan Retno (dia sudah bertanya, dan Retno hanya menatapnya seolah dia baru saja menyarankan untuk mengecat ruang tamu dengan warna mustard). Ini adalah sesuatu yang lain. Sesuatu yang terorganisir. Sesuatu yang... elektronik? Apakah alat-alat rumah tangganya, yang bosan dengan rutinitas dapur yang monoton, memutuskan untuk membentuk semacam serikat pekerja pemberontak dan menuntut hak rekreasi di tepi kolam? Gagasan itu begitu tidak masuk akal sehingga Budi hampir mempercayainya. Dia mulai menatap curiga pada microwave, mesin cuci, bahkan setrika. Apakah mereka semua terlibat? Apakah ada pertemuan rahasia di malam hari saat ia tidur?
+
+## Operasi Tangkap Tangan Elektronik
+
+Didorong oleh campuran paranoia dan rasa ingin tahu yang tidak sehat, Budi memutuskan untuk mengambil tindakan. Malam itu, setelah memastikan Retno dan Pak Bejo (yang kebetulan menginap karena ada masalah hama misterius di kebun belakang) sudah terlelap, Budi memasang kamera pengintai kecil yang biasa ia gunakan untuk memantau kucing tetangga yang suka buang air di pot anggreknya. Kamera itu diarahkan tepat ke area kolam renang, siap merekam aktivitas mencurigakan apa pun, baik itu tupai licik, pencuri amatir, atau konspirasi alat rumah tangga.
+
+Budi duduk di ruang kerjanya, memelototi layar monitor dengan intensitas seorang pengendali lalu lintas udara yang sedang menghadapi badai dan invasi alien secara bersamaan. Jam demi jam berlalu dalam keheningan yang menegangkan, hanya dipecah oleh suara dengkuran halus dari kamar sebelah (kemungkinan Retno, atau mungkin Pak Bejo yang sedang bermimpi tentang pupuk kompos). Tepat ketika Budi hampir menyerah pada kantuk dan teori kewarasannya sendiri, gerakan tertangkap di layar.
+
+Sosok bayangan bergerak perlahan dari arah dapur menuju kolam. Sosok itu berjalan dengan langkah yang aneh, sedikit terseret, dan membawa sesuatu yang berkilau di tangannya. Jantung Budi berdebar kencang. Inilah dia! Momen kebenaran! Sosok itu berhenti di tepi kolam, mengangkat benda berkilau itu – sebuah sendok sup besar – dan dengan hati-hati mencelupkannya ke dalam air kolam, seolah sedang mengambil sampel untuk analisis kimia yang rumit.
+
+Budi memperbesar gambar. Wajah sosok itu terlihat jelas di bawah cahaya bulan redup. Itu... Pak Bejo? Tukang kebunnya? Apa yang dia lakukan dengan sendok sup di kolam renang pukul tiga pagi? Apakah ini bagian dari ritual pengendalian hama yang tidak konvensional?
+
+## Kebenaran yang Lebih Aneh dari Fiksi
+
+Sebelum Budi sempat memproses informasi ini, sosok lain muncul. Kali ini dari arah garasi. Sosok ini berjalan lebih goyah, dan membawa... pemanggang roti! ToastyMaster 5000 kembali beraksi! Sosok kedua ini meletakkan pemanggang roti dengan hati-hati di samping Pak Bejo yang masih asyik dengan sendok supnya, lalu berbalik dan berjalan kembali ke garasi. Wajahnya? Itu Retno, istrinya!
+
+Budi terpaku. Apa ini? Semacam pertemuan klub pecinta kolam renang tengah malam yang sangat rahasia? Dan mengapa melibatkan peralatan dapur?
+
+Saat Budi masih mencoba menyusun kepingan puzzle yang semakin membingungkan ini, sebuah suara mendesis pelan terdengar dari speaker monitor. Bukan suara dari luar, tapi suara dari sistem kelistrikan rumah itu sendiri. Lalu, lampu taman di dekat kolam berkedip tiga kali, diikuti oleh pompa kolam yang tiba-tiba menyala selama dua detik sebelum mati lagi. Penyedot debu, yang rupanya belum dikembalikan Budi ke dalam rumah, sedikit bergeser di tempatnya.
+
+Saat itulah Budi teringat sesuatu yang dikatakan teknisi listrik minggu lalu saat memperbaiki korsleting kecil di dapur. Teknisi itu, seorang pria muda dengan kacamata tebal dan kecenderungan untuk menjelaskan hal-hal sederhana dengan analogi fisika kuantum, bergumam tentang "resonansi simpatik minor pada sirkuit G-7" dan bagaimana "fluktuasi kelembaban tinggi dapat menyebabkan perilaku arus liar yang tidak terduga pada peralatan dengan impedansi tertentu," terutama jika peralatan itu "secara geografis berdekatan dengan badan air yang signifikan." Saat itu Budi hanya mengangguk-angguk saja, lebih fokus pada biaya perbaikan.
+
+Sekarang, semuanya menjadi masuk akal dengan cara yang paling tidak masuk akal. Bukan konspirasi alat rumah tangga. Bukan tupai. Bukan pula ritual aneh. Itu adalah kombinasi gila dari:
+1.  Pak Bejo yang ternyata punya kebiasaan tidur berjalan ringan, terutama setelah mencium aroma pupuk organik tertentu, dan dalam tidurnya ia terobsesi 'mengukur' kualitas air dengan alat apa pun yang terdekat (sendok sup malam itu).
+2.  Retno, yang juga (dan ini baru Budi ketahui) kadang tidur berjalan jika terlalu stres memikirkan diskon supermarket, dan memiliki ketertarikan bawah sadar untuk memindahkan benda-benda berkilau ke dekat sumber cahaya (lampu kolam).
+3.  Dan yang paling penting, sistem kelistrikan rumah Budi yang sedikit 'neurotik', yang bereaksi terhadap kelembaban malam hari di sekitar kolam dan menyebabkan beberapa peralatan (terutama yang memiliki komponen krom atau logam tertentu seperti ToastyMaster 5000 dan Juicerama Deluxe) mengalami 'tarikan' elektrostatik halus atau getaran mikro yang, jika dikombinasikan dengan lantai yang sedikit miring dan kebiasaan tidur berjalan penghuni rumah, bisa mengakibatkan migrasi peralatan dapur ke tepi kolam. Jejak remah roti dari penyedot debu? Mungkin sisa sarapan Budi sendiri yang terjatuh dan secara tidak sengaja 'terhisap' dalam perjalanan aneh penyedot debu itu.
+
+Pemahaman ini menghantam Budi bukan sebagai kelegaan, tetapi sebagai tingkat absurditas baru yang lebih tinggi. Ternyata, kekacauan di sekitar kolam renangnya bukanlah serangan terhadap keteraturan, melainkan manifestasi dari keteraturan yang jauh lebih kompleks dan aneh – keteraturan hukum fisika rumah tangga yang eksentrik dan kebiasaan tidur bawah sadar manusia. Kolam biru sempurnanya kini terasa kurang sebagai benteng logika, dan lebih seperti panggung untuk pertunjukan komedi slapstick yang dimainkan oleh tukang kebun, istri, dan medan elektromagnetik rumahnya sendiri.
+
+Budi mematikan monitor. Dia tidak tahu harus tertawa atau menangis. Mungkin dia akan melakukan keduanya besok pagi, setelah memastikan pemanggang rotinya kembali ke dapur dan tidak sedang mencoba berenang gaya dada.
+
+---
+**Illustration:** "A middle-aged man in pajamas peering suspiciously from behind a curtain at his swimming pool at night. By the poolside, a toaster sits looking forlorn, a blender filled with pool water rests under the diving board, and a vacuum cleaner seems to be 'observing' from the bushes. In the background, a gardener sleepwalks carrying a large soup ladle towards the pool, and a woman sleepwalks carrying another shiny appliance. The scene is lit by an eerie blue glow from the pool and whimsical moonlight, conveying comedic paranoia and absurdity."

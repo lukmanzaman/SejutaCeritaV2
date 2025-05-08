@@ -1,0 +1,72 @@
+# Riwayat Harian Seekor Pemamah Biak Berkalender
+
+Di Kota Tepian Langit, sebuah metropolis yang terkenal karena trotoarnya yang selalu tiga derajat lebih miring dari standar nasional dan populasi kucing liar yang menguasai ilmu dasar kalkulus, hiduplah seekor kambing bernama Copernicus. Ia bukan kambing biasa; ia adalah kambing peliharaan Profesor Kromo Adimulyo, seorang ahli filologi interspesies yang menghabiskan sebagian besar waktunya mencoba menerjemahkan puisi lumba-lumba ke dalam Bahasa Sansekerta Kuno. Tapi fokus kita hari ini bukanlah Profesor Kromo, melainkan Copernicus dan obsesinya yang aneh terhadap sebuah kalender meja.
+
+Kalender meja itu sendiri, sejujurnya, tidak terlalu istimewa. Dicetak oleh percetakan lokal "Abadi Jaya Sentosa Sejahtera Selamanya (dan Sedikit Lagi)", kalender itu menampilkan dua belas foto pemandangan alam Indonesia yang kualitas cetaknya sedikit meleset, membuat Gunung Bromo tampak seperti tumpukan puding coklat raksasa dan Danau Toba menyerupai genangan teh basi yang luas. Namun, bagi Copernicus, kalender ini adalah artefak suci, sebuah orakel yang meramalkan peristiwa terpenting dalam hidupnya: jadwal kedatangan rumput gajah impor kualitas premium dari dataran tinggi Dieng.
+
+## ## Awal Mula Obsesi Sang Filsuf Berkaki Empat
+
+Semua bermula pada suatu Selasa Kliwon yang cerah. Profesor Kromo, dalam upayanya mendekorasi ruang kerjanya agar "lebih kondusif untuk kontemplasi soneta paus sperma," meletakkan kalender meja baru tersebut di sudut meja mahoninya yang penuh dengan manuskrip semi-terbaca dan cangkir kopi bernoda. Copernicus, yang biasanya menghabiskan paginya dengan mengunyah sudut karpet Persia (yang menurut Profesor Kromo membantunya "terhubung dengan energi bumi"), tiba-tiba terdiam. Matanya yang lonjong dan ber зрачок horizontal terpaku pada gambar bulan Januari: sawah terasering yang hijau royo-royo.
+
+Dalam benak kambingnya, yang oleh Profesor Kromo sering dianggap sebagai wadah pemikiran filosofis yang belum terartikulasikan, terjadi sebuah lompatan logika yang spektakuler. Hijau. Subur. Pasti ada hubungannya dengan rumput. Dan karena kalender ini menunjukkan gambar hijau di awal, tentulah ia semacam peta atau jadwal menuju kehijauan abadi. Hari itu juga, secara kebetulan yang membahagiakan bagi Copernicus, datanglah kiriman pertama rumput gajah impor pesanannya Profesor Kromo. Rumput itu segar, renyah, dengan aroma embun pagi dataran tinggi yang samar-samar. Koneksi pun terbentuk di sirkuit otak Copernicus: Kalender = Rumput Enak.
+
+Sejak saat itu, kalender meja tersebut menjadi pusat alam semesta Copernicus. Setiap pagi, setelah dibangunkan oleh suara alarm digital Profesor Kromo yang berbunyi seperti sekawanan bebek tersedak, Copernicus akan segera menghampiri meja kerja tuannya. Ia tidak lagi mengunyah karpet. Prioritasnya telah berubah. Ia akan berdiri dengan kaki depannya ditopang di tepi meja, menatap lekat-lekat gambar bulan berjalan.
+
+Profesor Kromo awalnya menganggap ini sebagai bentuk keingintahuan hewani yang lucu. "Ah, Copernicus," katanya suatu pagi sambil mengelus janggut Copernicus (dan janggutnya sendiri secara bersamaan, sebuah kebiasaan aneh), "Kau tertarik pada seni fotografi vernakular rupanya? Atau mungkin kau sedang merenungkan konsep waktu linier versus siklus agrikultur?" Copernicus hanya mengembik pelan, yang oleh Profesor Kromo diterjemahkan sebagai "Diskursus yang menarik, Profesor, namun saya lebih condong pada implikasi fenomenologis dari representasi visual lanskap terhadap nafsu makan ruminansia."
+
+Namun, perilaku Copernicus segera menjadi lebih... spesifik. Ia mulai menunjukkan preferensi pada tanggal-tanggal tertentu. Kadang, ia akan menjilat-jilat angka 15 dengan antusiasme yang mengkhawatirkan. Di hari lain, ia akan mencoba mengunyah sudut halaman bulan Mei yang menampilkan gambar pantai berpasir putih (yang menurut interpretasi Copernicus adalah "rumput versi kering dan kurang bergizi"). Profesor Kromo, yang sibuk mendekripsi klik-klik dalam komunikasi kepiting bakau, hanya mencatat perilaku ini dalam jurnal observasinya dengan judul "Potensi Pola Perilaku Pra-Kognitif Terkait Kalender pada *Capra Aegagrus Hircus* Domestik."
+
+## ## Metode Interpretasi Kalender Ala Copernicus
+
+Copernicus, dalam keterbatasannya sebagai seekor kambing, mengembangkan serangkaian metode untuk "membaca" kalender tersebut. Metode-metode ini, tentu saja, hanya masuk akal dalam kerangka logikanya sendiri yang unik.
+
+Metode pertama adalah "Analisis Visual Intensif." Ini melibatkan berdiri diam selama berjam-jam, menatap gambar bulan berjalan, sesekali memiringkan kepala atau mengedipkan mata secara perlahan. Copernicus tampaknya percaya bahwa dengan konsentrasi penuh, ia bisa menyerap informasi tersembunyi dari warna dan komposisi gambar. Jika gambar itu dominan hijau, ia akan menghabiskan hari itu dengan optimisme tinggi, mengembik riang setiap kali Profesor Kromo lewat. Jika gambar itu menampilkan banyak warna coklat atau biru (seperti pantai atau gunung berbatu), ia akan menjadi murung dan menolak makan pelet standar, hanya mau rumput segar yang paling segar.
+
+Metode kedua adalah "Uji Cicip Tekstur Tanggal." Copernicus tampaknya berhipotesis bahwa tanggal-tanggal tertentu memiliki "rasa" yang berbeda, yang berkorelasi dengan kualitas rumput yang akan datang. Ia akan dengan hati-hati menjilat angka-angka pada kalender. Jika suatu angka terasa "benar" (kriteria "benar" ini tetap menjadi misteri bahkan bagi Profesor Kromo), Copernicus akan menandainya dengan sedikit air liur. Tanggal yang ditandai ini dianggap sebagai hari potensi kedatangan rumput super. Profesor Kromo terpaksa membeli beberapa kalender identik sebagai cadangan karena halaman-halaman tertentu mulai menipis dan bergelombang akibat antusiasme higienis Copernicus.
+
+Metode ketiga, yang paling merepotkan, adalah "Intervensi Fisik Langsung." Jika Copernicus merasa bahwa kalender itu "berbohong" atau tidak menunjukkan prospek rumput yang baik dalam waktu dekat, ia akan mencoba "memperbaikinya." Ini bisa berupa upaya mengunyah sudut halaman untuk menghilangkan gambar yang tidak menyenangkan, atau mencoba membalik halaman ke bulan berikutnya dengan moncongnya. Pernah suatu kali ia berhasil menjatuhkan seluruh kalender ke lantai, yang ia interpretasikan sebagai "reset kosmik" dan pertanda baik. Profesor Kromo kemudian harus merekatkan kembali spiral kalender dengan selotip bergambar karakter kartun populer yang sedikit salah cetak, "Miki Tikuz".
+
+Puncak dari metode interpretasinya terjadi pada tanggal 23 April. Profesor Kromo, beberapa minggu sebelumnya, secara iseng melingkari tanggal tersebut dengan spidol merah. Ia melakukannya karena itu adalah hari ulang tahun keponakannya yang tinggal di luar kota, dan ia bermaksud mengirim kartu ucapan (yang mungkin akan ditulis dalam aksara hieroglif Mesir sebagai latihan). Copernicus, tentu saja, tidak tahu menahu soal ini. Ia melihat lingkaran merah itu sebagai penanda ilahi, sebuah sinyal kosmik yang tak terbantahkan. Tanggal 23 April Pasti Hari Rumput Istimewa!
+
+## ## Kegemparan di Kompleks Perumahan Tepian Langit Asri
+
+Obsesi Copernicus tidak luput dari perhatian tetangga. Kompleks Perumahan Tepian Langit Asri adalah tempat di mana privasi adalah konsep teoretis dan gosip menyebar lebih cepat daripada diskon di toko kelontong Pak Slamet. Bu Retno, tetangga sebelah Profesor Kromo yang memiliki bakat alami untuk mengetahui urusan orang lain bahkan sebelum orang itu sendiri tahu, adalah yang pertama menyadari keanehan ini.
+
+"Pak Profesor," kata Bu Retno suatu sore, sambil menyiram tanaman bugenvilnya yang merambat ke pagar Profesor Kromo (sebuah tindakan yang dianggap sebagai pelanggaran teritorial halus oleh Copernicus), "Itu kambing Bapak kenapa, ya? Kok tiap pagi saya lihat nongkrong di jendela ruang kerja Bapak, kayak lagi rapat sama kalender?"
+
+Profesor Kromo, yang sedang mencoba menirukan suara ultrasonik kelelawar buah, hanya tersenyum samar. "Ah, Bu Retno. Copernicus sedang... ehm... mengkalibrasi ritme sirkadiannya dengan siklus lunar yang direpresentasikan dalam kalender."
+
+Bu Retno mengerutkan kening. "Oh. Saya kira dia lagi nunggu tukang kredit panci."
+
+Berita tentang "kambing peramal kalender" menyebar. Pak Bejo, pemasok rumput langganan Profesor Kromo, mulai merasa sedikit tertekan. Setiap kali ia datang mengantar rumput, Copernicus akan menginspeksi bawaannya dengan saksama, membandingkannya (dalam benaknya) dengan "ramalan" kalender hari itu. Jika rumputnya dianggap kurang memuaskan menurut standar kalender Copernicus, kambing itu akan mengeluarkan embikan kecewa yang dramatis dan menolak menyentuh rumput tersebut sampai Pak Bejo berjanji akan membawa yang "lebih hijau seperti gambar bulan Januari" lain kali.
+
+"Saya jadi bingung, Pak Profesor," keluh Pak Bejo suatu hari. "Standar kualitas rumput saya sekarang ditentukan sama kalender meja dan mood kambing Bapak. Kemarin dia nggak mau makan rumput saya katanya warnanya kurang 'optimis'. Padahal itu rumput baru potong dari lereng gunung!"
+
+Profesor Kromo hanya bisa menepuk bahu Pak Bejo. "Anggap saja ini sebagai bentuk *quality control* interspesies yang inovatif, Pak Bejo."
+
+Puncaknya adalah ketika Copernicus, dalam keyakinannya yang teguh pada lingkaran merah di tanggal 23 April, mulai "mengumumkan" kedatangan rumput super kepada dunia. Setiap pagi menjelang tanggal 23, ia akan berdiri di teras depan rumah Profesor Kromo dan mengembik dengan nada yang sangat spesifik – nada yang, menurut interpretasi Bu Retno, jelas berarti "Rumput Hebat Akan Segera Tiba! Diskon 50%!"
+
+Akibatnya, pada pagi hari tanggal 23 April, kerumunan kecil warga kompleks berkumpul di depan rumah Profesor Kromo, membawa karung dan keranjang, berharap mendapat bagian dari "rumput ajaib" yang diramalkan Copernicus. Ada Pak RT yang berharap rumput itu bisa membuat tamannya lebih hijau dari taman Pak RW, ada beberapa ibu-ibu yang berharap rumput itu punya khasiat melangsingkan badan (logikanya: kambing makan rumput itu tetap langsing), bahkan ada beberapa remaja yang datang karena penasaran dan berharap bisa membuat konten viral untuk aplikasi "TikTak".
+
+## ## Hari Penghakiman Rumput dan Kalender yang Lelah
+
+Tanggal 23 April akhirnya tiba. Suasana di depan rumah Profesor Kromo tegang seperti senar biola yang ditarik terlalu kencang. Copernicus berdiri di teras dengan sikap penuh kemenangan, sesekali mengangguk seolah berkata, "Sudah kubilang, kan?"
+
+Profesor Kromo, yang benar-benar lupa tentang lingkaran merah dan ulang tahun keponakannya, keluar rumah dengan bingung melihat kerumunan. "Ada acara apa ini? Pembagian sembako gratis?" tanyanya polos.
+
+"Rumputnya, Pak Profesor! Rumput ajaib ramalan Copernicus!" seru Bu Retno, mewakili massa yang tidak sabar.
+
+Tepat pada saat itu, sebuah truk kecil berhenti di depan rumah. Bukan truk Pak Bejo. Truk ini berasal dari sebuah perusahaan agrikultur eksperimental bernama "Hijau Selamanya Lestari Bersemi Abadi." Ternyata, beberapa minggu sebelumnya, Profesor Kromo, dalam sebuah momen impulsif setelah membaca artikel tentang nutrisi ruminansia, memesan sampel jenis rumput baru hasil rekayasa genetika yang diklaim "memiliki kerenyahan bintang jatuh dan kandungan protein setara tiga telur." Ia memesannya untuk tanggal 23 April karena itu adalah slot pengiriman paling awal yang tersedia, dan ia benar-benar lupa tentang itu sampai truknya datang.
+
+Pengemudi truk menurunkan beberapa karung rumput yang terlihat sangat hijau, hampir tidak nyata. Baunya harum seperti campuran melon dan udara pegunungan segar. Copernicus mengendus-endus rumput itu, matanya melebar. Ia mengambil sehelai, mengunyahnya perlahan, lalu mengeluarkan embikan paling bahagia yang pernah didengar Profesor Kromo. Ini dia! Rumput yang dijanjikan oleh lingkaran merah keramat! Ramalannya terbukti!
+
+Kerumunan bersorak. Mereka menyerbu karung-karung rumput itu (setelah Profesor Kromo, dengan sedikit kebingungan dan banyak kebaikan hati, mengizinkan mereka mengambil sedikit sebagai "sampel partisipatif dalam observasi perilaku massa").
+
+Copernicus, sang pahlawan hari itu, mengabaikan keramaian. Ia kembali ke ruang kerja Profesor Kromo, menghampiri kalender meja yang kini tampak sedikit lelah dan penuh bekas air liur. Ia menatap gambar bulan April – pemandangan bawah laut dengan terumbu karang (yang ia interpretasikan sebagai "rumput versi basah dan asin") – lalu menatap lingkaran merah di tanggal 23. Ia mengangguk puas. Kalendernya tidak pernah salah.
+
+Profesor Kromo hanya bisa menghela napas, antara geli dan bingung. Ia melihat kalender itu, lalu ke Copernicus yang sedang mengunyah rumput rekayasa genetika dengan nikmatnya, lalu ke kerumunan di luar yang sedang berebut rumput seolah itu adalah tiket lotre pemenang. Ia memutuskan untuk menulis makalah tentang "Sinkronisitas Agrikultural-Kalendrikal dalam Psikologi *Capra Hircus* dan Dampaknya terhadap Dinamika Sosial Komunitas Urban."
+
+Sejak hari itu, kalender meja "Abadi Jaya Sentosa Sejahtera Selamanya (dan Sedikit Lagi)" di rumah Profesor Kromo mendapatkan status legendaris di kompleks tersebut. Orang-orang kadang datang hanya untuk melihatnya, berharap mendapat sedikit keberuntungan atau petunjuk tentang kapan diskon supermarket berikutnya akan datang. Copernicus, tentu saja, terus melanjutkan ritual hariannya, menafsirkan gambar dan tanggal dengan keyakinan penuh. Kalender itu mungkin hanya kertas dan tinta bagi manusia, tapi bagi seekor kambing di Kota Tepian Langit, itu adalah jendela menuju masa depan yang lebih hijau dan lebih renyah. Dan siapa kita untuk menyangkal kebenaran seekor kambing yang begitu yakin pada kalendernya? Mungkin saja ia benar. Mungkin Gunung Bromo memang terbuat dari puding coklat.
+
+---
+**Illustration:** "A slightly cross-eyed goat (Copernicus) standing on its hind legs, front hooves resting on a mahogany desk, intently licking the number '23' circled in red on a cheap-looking desk calendar featuring a blurry picture of an Indonesian landscape. Professor Kromo Adimulyo, a man with a matching white beard, observes this with a magnifying glass from the side, taking notes in a large leather-bound book. Scattered papers with strange symbols and a half-eaten cup of coffee are also on the desk. Outside the window, curious neighbours peek in."

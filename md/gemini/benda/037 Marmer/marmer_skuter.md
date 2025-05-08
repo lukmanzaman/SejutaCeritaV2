@@ -1,0 +1,52 @@
+# Beratnya Menjadi Marmer di Atas Skuter
+
+## Di Mana Batu Bertemu Karet
+
+Kota Batu Licin bukanlah tempat yang akan Anda temukan di brosur pariwisata mana pun, kecuali mungkin brosur yang secara spesifik ditujukan untuk para geolog dengan selera humor yang sangat kering atau penggemar skuter dengan toleransi tinggi terhadap debu marmer. Kota ini dibangun di atas, di sekitar, dan sering kali *dari* marmer kualitas 'lumayan', jenis batu yang lebih cocok untuk lantai kamar mandi daripada patung David berikutnya. Satu-satunya hal yang menyaingi obsesi Batu Licin terhadap batu pucat berurat ini adalah kegilaan kolektif mereka terhadap skuter. Bukan skuter listrik *trendy* yang berdengung senyap, melainkan jenis skuter tua bermesin dua tak yang batuk-batuk seperti perokok berat dan meninggalkan jejak asap biru yang artistik (atau mematikan, tergantung sudut pandang dan kondisi paru-paru Anda).
+
+Di jantung pusaran keanehan ini hiduplah Barnaby "Batu" Wibowo. Nama panggilannya bukan karena kepribadiannya yang kokoh atau keteguhannya yang legendaris – justru sebaliknya. Barnaby adalah pegawai arsip kota, pekerjaan yang tampaknya dirancang khusus untuk membuat lumut tumbuh di sisi utara seseorang. Ia menghabiskan hari-harinya mengkatalogisasi dokumen-dokumen yang tingkat kepentingannya berkisar dari "agak membosankan" hingga "secara aktif menginduksi koma". Namun, Barnaby memiliki satu rahasia kecil yang bergetar: sebuah skuter Vespa tahun ’78 berwarna hijau alpukat pudar yang ia rawat dengan tingkat obsesi yang biasanya hanya diperuntukkan bagi perangko langka atau teori konspirasi tentang pendaratan di bulan. Skuternya ini, yang dinamainya "Getar Jiwa", memiliki kebiasaan bergetar begitu hebat saat idle sehingga Barnaby yakin suatu hari giginya akan rontok serempak seperti penonton yang melakukan *standing ovation*. Untuk mengatasi ini, dalam sebuah momen inspirasi (atau keputusasaan), ia mulai memasang potongan-potongan kecil marmer sisa dari proyek renovasi balai kota sebagai pemberat di berbagai sudut strategis skuternya. Tidak berhasil, tentu saja, tapi setidaknya membuat skuternya terlihat sedikit lebih... geologis.
+
+## Sebuah Kehilangan yang Berat (Secara Harfiah)
+
+Suatu Selasa pagi yang biasa-biasa saja (di Batu Licin, semua pagi memang biasa-biasa saja, hanya tingkat keabu-abuannya yang bervariasi), kota itu diguncang oleh berita yang lebih dahsyat daripada getaran mesin dua tak di ruang tertutup. "Jantung Batu Licin", bongkahan marmer Carrara impor satu-satunya milik kota, yang dipajang dengan bangga (dan sedikit membingungkan, mengingat kualitas marmer lokal) di lobi Museum Seni dan Benda Aneh Batu Licin, telah HILANG!
+
+Panik menyebar lebih cepat daripada gosip di arisan ibu-ibu. Walikota, seorang pria gempal bernama Pak Basuki yang lebih mirip bola marmer daripada administrator kota, segera mengadakan konferensi pers darurat di depan museum yang sekarang memiliki kekosongan berbentuk bongkahan batu di tengah lobinya.
+
+"Ini... ini adalah tragedi!" seru Pak Basuki, mengelap keringat di dahinya yang mengkilap seperti marmer yang baru dipoles. "Jantung kota kita telah dicuri! Siapa yang tega melakukan ini? Siapa yang memiliki kekuatan... dan mungkin forklift... untuk membawa lari warisan kita yang paling berharga?"
+
+Kecurigaan segera terarah ke dua kandidat utama. Pertama, geng skuter "Roda Mengkilap", sekelompok pemuda pengangguran yang menghabiskan waktu mereka memodifikasi skuter hingga knalpotnya bisa membangunkan orang mati dan memasang lampu LED lebih banyak daripada pohon Natal di bulan Desember. Mereka sering terlihat nongkrong di dekat museum, mungkin mengagumi pantulan diri mereka di jendela kaca atau, seperti yang sekarang dicurigai, merencanakan pencurian besar-besaran yang melibatkan kecepatan, kelincahan, dan kemungkinan besar, banyak sekali kebisingan. Ini adalah umpan palsu pertama yang dilempar ke kolam kecurigaan publik.
+
+Kandidat kedua adalah Signora Belladonna, seorang pematung lokal eksentrik yang karyanya (serangkaian patung marmer abstrak yang oleh sebagian besar warga dianggap mirip tumpukan cucian kotor) secara konsisten ditolak oleh kurator museum. Motif balas dendam tampak jelas, meskipun logistiknya – bagaimana seorang wanita paruh baya bertubuh kecil bisa mengangkut bongkahan marmer seberat piano – tetap menjadi misteri. Ini adalah umpan palsu kedua, disajikan dengan aroma dendam artistik.
+
+## Masuknya Sang Detektif Partikelir
+
+Di tengah kebingungan ini, dewan kota memutuskan untuk menyewa detektif partikelir terbaik (dan satu-satunya) di Batu Licin: Tuan Kelereng. Nama aslinya tidak diketahui, tetapi ia mendapatkan julukannya karena metode deduksinya yang unik, yang sering kali melibatkan analisis pola urat pada kelereng marmer yang selalu dibawanya di saku atau menguji tingkat kelicinan permukaan dengan berbagai jenis pelumas rantai skuter.
+
+Tuan Kelereng tiba di TKP dengan skuter Lambretta yang dimodifikasi dengan jok kulit buaya imitasi dan kaca spion berbingkai marmer (tentu saja). Ia mengeluarkan kaca pembesar seukuran piring makan dan mulai memeriksa lantai marmer museum yang sekarang tampak lebih kosong dari biasanya.
+
+"Hmm," gumamnya, hidungnya hampir menyentuh lantai. "Ada jejak... sesuatu. Mungkin oli samping merek X, dicampur dengan sedikit debu marmer kualitas rendah... dan... apakah itu aroma samar roti bakar?"
+
+Sementara Tuan Kelereng sibuk dengan deduksi aromatiknya, Barnaby Wibowo menjalani harinya seperti biasa, tidak menyadari bahwa alam semesta sedang berkonspirasi untuk membuatnya tampak sangat bersalah. Pagi itu, ia lembur di arsip kota (gedungnya persis di sebelah museum) untuk menyelesaikan katalogisasi koleksi nota dinas perjalanan walikota tahun 1983 yang sangat mendesak. Ia memarkir "Getar Jiwa" di gang sempit antara museum dan gedung arsip, tempat yang sama seperti setiap hari. Skuternya bergetar hebat selama beberapa menit sebelum akhirnya mesinnya mati dengan bunyi *plerok* yang memilukan. Detail kecil ini, getaran hebat di dekat TKP, luput dari perhatian semua orang, termasuk Barnaby sendiri yang terlalu sibuk memikirkan jenis penjepit kertas apa yang paling cocok untuk nota perjalanan ke Puncak.
+
+Tuan Kelereng, dalam penyelidikannya, menemukan sebuah detail aneh pada dudukan kosong tempat "Jantung Batu Licin" dulu berada. Ada semacam goresan tipis berwarna kehijauan. "Aha!" serunya. "Bekas ban! Tapi bukan ban biasa... ini seperti bekas ban skuter... skuter *mini*!" Teorinya langsung berkembang: pencurinya menggunakan skuter mainan yang dimodifikasi untuk mengangkut marmer raksasa itu. Absurd? Tentu saja. Tapi di Batu Licin, absurditas sering kali menjadi penjelasan yang paling mungkin.
+
+## Kebenaran yang Lebih Berat dari Marmer
+
+Penyelidikan Tuan Kelereng menemui jalan buntu. Geng "Roda Mengkilap" memiliki alibi (mereka sedang sibuk mencoba menyinkronkan kedipan lampu LED di sepuluh skuter secara bersamaan, sebuah tugas yang ternyata lebih rumit dari dugaan). Signora Belladonna juga terbukti tidak bersalah; ia terlalu sibuk mencoba memahat patung David dari sebongkah keju edam raksasa ("Lebih mudah diangkut," jelasnya).
+
+Saat itulah Tuan Kelereng, dalam keputusasaan, memutuskan untuk mengamati rekaman CCTV dari toko kelontong di seberang museum. Rekamannya berkualitas buruk, buram, dan sebagian besar tertutup oleh seekor kucing oranye yang tidur di depan kamera. Tapi ada satu momen singkat, tepat pada pagi kejadian, di mana skuter hijau alpukat milik Barnaby terlihat parkir di gang. Tidak ada yang aneh, kecuali... getarannya. Skuter itu tampak bergetar begitu hebat hingga seluruh rekaman ikut bergoyang, seolah kameramennya sedang berdiri di atas mesin cuci yang rusak.
+
+Sebuah ide gila – lebih gila dari teori skuter mini – mulai terbentuk di benak Tuan Kelereng. Ia teringat keluhan Barnaby tentang getaran skuternya. Ia teringat dudukan marmer yang longgar (sesuatu yang disebutkan kurator museum sambil lalu). Ia teringat urat hijau tipis di marmer itu, yang ia *anggap* sebagai bekas ban.
+
+Dengan langkah cepat (atau secepat yang dimungkinkan oleh sepatu bersol tebalnya), Tuan Kelereng menuju gedung arsip. Ia menemukan Barnaby sedang duduk di mejanya, tampak tenang seperti biasanya, menggunakan sebuah bongkahan batu besar berwarna putih pucat dengan urat hijau tipis sebagai... ganjalan pintu.
+
+"Barnaby!" seru Tuan Kelereng, terengah-engah. "Batu itu!"
+
+Barnaby menoleh, tampak bingung. "Oh, ini? Saya menemukannya tadi pagi tersangkut di keranjang belakang 'Getar Jiwa' saat mau berangkat. Aneh, ya? Berat sekali, tapi lumayan buat menahan pintu ini. Anginnya suka iseng."
+
+Kebenarannya terungkap dengan cara yang paling antiklimaks dan absurd. Getaran hebat dari skuter Barnaby saat diparkir telah membuat "Jantung Batu Licin" (yang dudukannya memang sangat longgar) bergeser, meluncur pelan dari dudukannya, dan entah bagaimana, dengan serangkaian kebetulan fisika yang hanya mungkin terjadi di Batu Licin, mendarat dengan selamat (meskipun sedikit tergores) di keranjang belakang skuternya yang penuh map. Urat hijau itu? Itu memang urat alami marmer Carrara, bukan bekas ban skuter mini. Barnaby, yang menganggapnya hanya batu berat biasa, membawanya ke kantor dan menggunakannya untuk keperluan paling duniawi: mengganjal pintu.
+
+Kekacauan di Batu Licin mereda. "Jantung Batu Licin" dikembalikan ke museum (dengan dudukan yang sekarang diperkuat dengan baut titanium dan diawasi oleh sensor laser). Tuan Kelereng dibayar dengan sekantong kelereng marmer asli (yang ternyata cukup berharga). Geng "Roda Mengkilap" menemukan hobi baru: membuat suara knalpot yang terdengar seperti lagu pop terbaru. Signora Belladonna memenangkan penghargaan untuk patung keju edamnya. Dan Barnaby "Batu" Wibowo? Ia kembali ke arsipnya, sedikit terkenal sekarang, meskipun skuternya "Getar Jiwa" masih bergetar hebat, seolah siap untuk secara tidak sengaja mencuri monumen kota berikutnya. Hidup di Batu Licin memang berat, terutama jika Anda membawa marmer di atas skuter.
+
+---
+**Illustration:** "A cartoonish scene depicting Barnaby Wibowo, a nerdy-looking office worker, staring in bewilderment at a huge, ornate block of Carrara marble absurdly wedged into the tiny rear basket of his old, avocado-green scooter parked in a dusty archive room. The marble block is comically oversized for the scooter basket, and Barnaby has a look of pure, innocent confusion on his face. Maps and files are spilling out around the marble. The style should be quirky and reminiscent of whimsical book illustrations."

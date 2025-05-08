@@ -1,0 +1,80 @@
+# Balada Batu Beraroma Sayuran Hijau
+
+Di Republik Grembung, sebuah negara yang lebih terkenal karena formasi geologisnya yang kenyal dan preferensi kulinernya yang membingungkan daripada kebijakan luar negerinya, hiduplah seorang artisan bernama Gondo Pangaribuan. Gondo bukanlah pematung biasa; ia adalah seorang maestro di bidang yang sangat spesifik dan, jujur saja, agak ganjil: infusi esensi seledri ke dalam marmer. Tujuannya bukan sekadar menciptakan patung marmer yang *terlihat* seperti seledri, melainkan marmer yang *terasa* dan *beraroma* persis seperti seledri segar yang baru dipetik dari kebun belakang Nenek Sihombing (yang kebunnya legendaris karena menghasilkan seledri dengan tingkat kerenyahan 9.8 skala Richter kerenyahan sayur).
+
+## ## Laboratorium Wangi Batu dan Kapibara Kritikus
+
+Bengkel Gondo Pangaribuan terletak di antara Toko Kaus Kaki Khusus Jari Kelingking dan Perpustakaan Buku Resep Masakan yang Semua Halamannya Kosong. Udara di dalamnya merupakan perpaduan aneh antara debu batu yang halus dan aroma tajam namun segar dari seledri konsentrat tingkat tinggi. Dindingnya dipenuhi sketsa-sketsa rumit batang seledri dari berbagai sudut, diagram struktur kristal marmer, dan grafik fluktuasi harga seledri di pasar lokal (yang entah kenapa selalu jadi topik hangat di Grembung).
+
+Di sudut ruangan, di atas tumpukan bantal beludru berwarna hijau lumut, berdiamlah Kliwon. Kliwon bukan sekadar hewan peliharaan; ia adalah seekor kapibara dengan indra perasa yang luar biasa peka terhadap ketidaksempurnaan dalam fusi marmer-seledri. Gondo menganggap Kliwon sebagai kritikus utamanya, kepala quality control, dan kadang-kadang, sandaran kepala saat ia frustrasi. Setiap kali Gondo menyelesaikan prototipe baru—sebuah kubus marmer kecil yang seharusnya beraroma seledri—ia akan menyajikannya dengan khidmat kepada Kliwon. Sang kapibara akan mengendusnya perlahan, mungkin menggigitnya sedikit dengan gigi depannya yang mengesankan, lalu memberikan vonisnya. Kedutan telinga kiri berarti "terlalu banyak nuansa tanah", kibasan ekor pendek ke kanan menandakan "kurang renyah di aftertaste", dan jika Kliwon hanya menatap Gondo dengan pandangan kosong lalu kembali tidur, itu artinya "usaha yang menyedihkan, coba lagi besok". Hingga kini, belum ada prototipe yang lolos sensor Kliwon tanpa catatan.
+
+Gondo sendiri adalah pria paruh baya dengan rambut yang selalu tampak seperti baru saja terkena angin topan kecil dari arah yang berbeda-beda. Ia mengenakan kacamata tebal yang sering melorot ke ujung hidungnya saat ia membungkuk memeriksa serat marmer, dan apron kulitnya dipenuhi bercak-bercak putih debu marmer dan noda hijau jus seledri pekat. Obsesinya pada kesempurnaan tekstur dan rasa membuatnya menjadi sosok yang sedikit terisolasi, bahkan di Grembung yang penuh dengan orang-orang dengan hobi aneh (tetangganya, misalnya, mengoleksi suara decitan pintu dari berbagai negara).
+
+Proses infusi itu sendiri adalah ritual yang kompleks dan rahasia. Gondo memulai dengan memilih bongkahan marmer terbaik, biasanya dari tambang dekat Gunung Glooping yang terkenal karena menghasilkan marmer dengan pori-pori mikro yang ideal untuk penyerapan aroma. Kemudian, ia akan menghabiskan berhari-hari menggiling seledri pilihan (hanya dari varietas *Apium Grembungense Crispissimus*) menjadi pasta super halus menggunakan alu dan lesung yang terbuat dari batu bulan yang dipoles. Pasta ini kemudian dicampur dengan embun pagi yang dikumpulkan dari daun talas raksasa dan beberapa bahan rahasia lainnya (salah satunya, Gondo bersumpah, adalah air mata kebahagiaan seekor bekicot yang baru saja menemukan pasangan). Campuran ini lantas dimasukkan ke dalam bejana tekan khusus bersama bongkahan marmer, lalu dipanaskan dengan suhu yang sangat presisi menggunakan energi panas bumi yang disalurkan langsung dari perut Gunung Glooping. Proses ini bisa memakan waktu berminggu-minggu, dan sedikit saja kesalahan suhu atau tekanan bisa menghasilkan marmer yang beraroma seperti kaus kaki basah atau, lebih buruk lagi, brokoli.
+
+## ## Dewan Agung Seledri dan Rivalitas Rasa Leci
+
+Tantangan terbesar Gondo bukanlah sekadar memuaskan selera Kliwon yang rewel. Ada Dewan Agung Seledri Grembung, sebuah badan semi-pemerintah yang bertugas menetapkan standar dan memberikan penghargaan untuk segala hal yang berkaitan dengan seledri, mulai dari ukuran batang ideal hingga puisi terbaik tentang aroma seledri di pagi hari. Setiap tahun, Dewan menyelenggarakan Pesta Gala Gastronomi Grembung Agung, di mana puncak acaranya adalah penganugerahan Medali Marmer Beraroma. Memenangkan medali ini adalah impian tertinggi Gondo.
+
+Namun, jalan menuju pengakuan tidaklah mudah. Dewan Agung, yang terdiri dari para sepuh Grembung dengan selera konservatif dan kecintaan berlebihan pada formalitas (rapat mereka sering membahas selama tiga jam hanya untuk menentukan jenis serbet yang akan digunakan), memandang eksperimen Gondo dengan curiga. "Marmer seharusnya terasa seperti... yah, marmer!" seru Ketua Dewan, Tuan Pustaka Adijaya, dalam sebuah sidang. "Kalaupun harus diberi rasa, rasa buah-buahanlah yang pantas, yang elegan! Bukan sayuran yang biasa berakhir di sup!"
+
+Pandangan Tuan Pustaka ini diamini oleh rival utama Gondo di dunia marmer beraroma: Florentina Kembang Sepatu. Florentina adalah artisan yang flamboyan, selalu tampil dengan gaun sutra berwarna pastel dan perhiasan berbentuk buah-buahan eksotis. Spesialisasinya adalah marmer beraroma leci. Karyanya diakui secara luas karena kehalusan dan aromanya yang manis, meskipun Gondo secara pribadi menganggapnya "terlalu mudah ditebak dan kurang memiliki kedalaman tekstural". Florentina sering mengejek usaha Gondo di depan umum, menyebutnya sebagai "upaya sia-sia untuk meninggikan derajat sayuran rendahan".
+
+"Seledri itu untuk kelinci, Gondo sayang," cibir Florentina suatu kali di pasar seni lokal, sambil mengipasi dirinya dengan kipas beraroma leci. "Marmer mendambakan keanggunan buah tropis, bukan kehijauan pahit dari rawa-rawa!"
+
+Gondo hanya tersenyum tipis. "Justru di situlah tantangannya, Florentina," jawabnya tenang. "Menemukan keagungan dalam kesederhanaan, menangkap jiwa renyah seledri dalam keabadian batu." Florentina hanya mendengus dan berlalu, meninggalkan jejak samar aroma leci sintetis di udara.
+
+Di Grembung, sejarah marmer beraroma sebenarnya cukup panjang dan berliku. Konon dimulai secara tidak sengaja berabad-abad lalu ketika seorang penambang marmer menjatuhkan bekal makan siangnya (acar lobak pedas) ke dalam rekahan batu yang baru ditemukannya. Beberapa minggu kemudian, ia menemukan bahwa seluruh urat marmer di sekitar tempat itu kini beraroma lobak pedas. Fenomena ini memicu kegemaran nasional. Selama bertahun-tahun, berbagai rasa telah dicoba: marmer rasa durian (dihentikan setelah menyebabkan kerusuhan kecil di ibu kota), marmer rasa rendang (populer sebentar tapi terlalu berminyak), hingga marmer rasa air putih (dianggap terlalu filosofis dan membosankan). Rasa buah-buahan seperti leci ala Florentina menjadi standar emas, sampai Gondo datang dengan ide radikalnya tentang seledri.
+
+## ## Terobosan di Lereng Glooping dan Bisikan Kapibara
+
+Menjelang Pesta Gala Gastronomi Grembung Agung yang tinggal beberapa bulan lagi, Gondo merasa putus asa. Semua prototipenya ditolak Kliwon. Marmernya terasa kurang 'hidup', aroma seledrinya terasa datar, kurang memiliki 'kriuk' imajiner yang ia dambakan. Ia tahu ia membutuhkan marmer yang istimewa, yang memiliki resonansi unik dengan esensi seledri.
+
+Maka, Gondo memutuskan melakukan ekspedisi berbahaya ke lereng atas Gunung Glooping, dekat kawah yang masih aktif mengeluarkan uap belerang beraroma samar seperti telur rebus. Penduduk setempat jarang ke sana, percaya bahwa area itu dihuni oleh roh-roh gunung pemarah yang hanya bisa ditenangkan dengan persembahan berupa teka-teki silang yang sudah diisi lengkap. Gondo, berbekal peta geologi usang, masker gas, dan beberapa buku teka-teki silang sebagai tindakan pencegahan, mendaki selama dua hari.
+
+Di sana, tersembunyi di balik formasi batuan aneh yang menyerupai tumpukan panekuk raksasa, ia menemukannya: sebuah urat marmer berwarna hijau pucat yang aneh, dengan kilau halus yang tampak berdenyut lembut di bawah sinar matahari Grembung yang selalu sedikit redup. Marmer ini terasa berbeda di tangannya—lebih hangat dari marmer biasa, dan ketika ia mengetuknya, ia mengeluarkan nada rendah yang merdu, hampir seperti senandung. Gondo merasakan getaran aneh, semacam koneksi. Inilah dia. Marmer Glooping Puncak.
+
+Kembali ke bengkelnya, Gondo bekerja tanpa henti. Ia memperlakukan marmer hijau pucat itu dengan kehati-hatian seorang ahli bedah saraf yang sedang menangani otak seorang penyair terkenal. Ia menyempurnakan resep infusi seledrinya, menambahkan sejumput debu bintang jatuh (yang ia beli dari seorang pedagang antar-dimensi di pasar gelap Grembung) dan memainkan lagu-lagu keroncong lembut selama proses pemanasan. Kliwon tampak lebih tertarik kali ini, mengamatinya dengan mata bulatnya yang cerdas dari atas bantalnya.
+
+Akhirnya, setelah tiga minggu dalam bejana tekan yang berdengung seperti sekawanan lebah kosmik, Gondo mengeluarkan mahakaryanya: sebuah replika batang seledri seukuran aslinya, lengkap dengan daun-daun halus dan pangkal yang kokoh, seluruhnya terbuat dari marmer Glooping Puncak yang kini memancarkan aroma seledri segar yang begitu otentik hingga Gondo hampir tergoda untuk menggigitnya. Warnanya hijau pucat alami dari marmer itu sendiri, diselingi urat-urat tipis berwarna putih gading.
+
+Dengan hati berdebar, Gondo mempersembahkannya kepada Kliwon. Kapibara itu mendekat perlahan. Ia mengendus ujung batang marmer itu. Lalu pangkalnya. Lalu daunnya. Ia mengitari patung itu tiga kali searah jarum jam, lalu tiga kali berlawanan arah. Gondo menahan napas. Akhirnya, Kliwon mengangkat kepalanya, menatap langsung ke mata Gondo, dan—untuk pertama kalinya dalam sejarah hubungan mereka—mengeluarkan suara dengkuran lembut yang dalam dan puas. Tidak ada kedutan telinga, tidak ada kibasan ekor. Hanya dengkuran aprobasi murni. Gondo hampir menangis karena lega.
+
+## ## Puncak Gala: Konfrontasi Aroma dan Telinga yang Berkedut
+
+Malam Pesta Gala Gastronomi Grembung Agung tiba. Aula besar Balai Kota Grembung didekorasi dengan untaian seledri raksasa (asli, bukan marmer) dan tirai beludru berwarna hijau pupus. Para tamu, mengenakan pakaian terbaik mereka (beberapa bahkan memakai topi berbentuk sayuran), berbaur sambil menikmati hidangan pembuka berupa keripik marmer tipis aneka rasa (rasa timun laut cukup populer tahun ini).
+
+Florentina Kembang Sepatu tiba dengan gaya megah, diiringi dua asisten yang membawa karyanya: sebuah bola marmer putih berkilauan sebesar semangka, yang memancarkan aroma leci yang begitu kuat hingga beberapa tamu di dekatnya mulai bersin. Ia melirik Gondo dan Kliwon (yang diizinkan masuk sebagai "hewan pendukung emosional berlisensi khusus gastronomi") dengan senyum merendahkan.
+
+Presentasi dimulai. Florentina maju lebih dulu. Dengan pidato berbunga-bunga tentang "keanggunan abadi buah surga yang terperangkap dalam dekapan batu mulia", ia mempersembahkan bola marmer lecinya. Para juri dari Dewan Agung Seledri tampak terkesan. Mereka mengangguk-angguk setuju, mencatat di papan catatan mereka (yang terbuat dari kulit seledri kering). Tuan Pustaka Adijaya bahkan terlihat menyeka sudut matanya, entah karena terharu atau karena aroma lecinya terlalu menusuk hidung.
+
+Kemudian giliran Gondo. Dengan tenang, ia meletakkan patung marmer seledrinya di atas meja presentasi. Ia tidak banyak bicara, hanya berkata, "Ini adalah marmer. Ini adalah seledri. Ini adalah keduanya, dalam harmoni yang saya harap bisa Anda apresiasi."
+
+Para juri mendekat dengan skeptis. Mereka mengendus patung itu. Ekspresi mereka berubah dari ragu menjadi bingung, lalu menjadi takjub. Aroma seledri itu begitu nyata, begitu segar, begitu... *seledri*. Mereka menyentuhnya, merasakan kesejukan marmer yang halus namun entah bagaimana terasa memiliki 'kerenyahan' laten.
+
+Saat para juri berunding, Kliwon, yang duduk tenang di samping Gondo, tiba-tiba mengarahkan hidungnya ke arah bola marmer leci Florentina di seberang ruangan. Telinga kirinya berkedut samar. Lalu telinga kanannya. Lalu ia mengeluarkan suara decitan pelan yang hanya bisa didengar Gondo. Gondo tahu arti sinyal itu: "Ada yang tidak beres. Sintetis."
+
+Tepat ketika Tuan Pustaka hendak mengumumkan pemenangnya (dan semua orang menduga itu adalah Florentina), Gondo mengangkat tangannya. "Mohon maaf, Tuan Ketua," katanya dengan sopan namun tegas. "Dengan segala hormat, saya yakin ada prosedur pengujian keaslian aroma yang belum dilakukan?"
+
+Tuan Pustaka mengerutkan kening. "Prosedur apa maksudmu, Gondo? Kami sudah menciumnya!"
+
+"Saya merujuk pada Pasal 17 Ayat 3b dalam Buku Pedoman Gala Gastronomi," lanjut Gondo, "yang menyatakan bahwa jika ada keraguan, pengujian keaslian aroma dapat dilakukan menggunakan *Olfactometer Capybara Berlisensi*." Ia menunjuk Kliwon.
+
+Terjadi gumaman di antara hadirin. Florentina tampak pucat. Dewan Agung berbisik-bisik. Setelah perdebatan singkat mengenai validitas Kliwon sebagai olfactometer (yang diselesaikan ketika Gondo menunjukkan lisensi resmi Kliwon yang dikeluarkan oleh Departemen Penciuman Hewani Grembung), mereka setuju.
+
+Kliwon dibawa mendekat ke bola marmer leci Florentina. Ia mengendusnya sebentar, lalu mundur dengan ekspresi jijik yang jelas di wajah kapibaranya, disertai kedutan telinga kiri yang sangat kentara. Kemudian ia dibawa ke patung marmer seledri Gondo. Ia mengendusnya lagi, lalu mendengkur puas.
+
+Hasilnya jelas. Florentina terbukti menggunakan penguat aroma leci sintetis kelas rendah, sebuah pelanggaran berat terhadap etika marmer beraroma di Grembung. Karyanya didiskualifikasi. Gondo Pangaribuan, dengan marmer seledrinya yang otentik dan revolusioner, dinyatakan sebagai pemenang Medali Marmer Beraroma tahun itu.
+
+## ## Ketenangan Pasca-Kemenangan dan Proyek Berikutnya
+
+Kemenangan Gondo disambut meriah (selama sekitar lima belas menit, sebelum perhatian Grembung beralih ke tren baru: menanam kumis pada buah labu). Ia menerima medalinya (yang anehnya berbentuk seperti brokoli kecil terbuat dari perunggu), beberapa tawaran wawancara dari "Jurnal Geologi Kuliner Grembung", dan tepukan punggung yang canggung dari Tuan Pustaka. Florentina menyelinap keluar dari aula, reputasinya sedikit tercoreng, meskipun beberapa bulan kemudian ia berhasil menemukan ceruk pasar baru di kalangan kolektor yang secara khusus menyukai aroma sintetis "kitsch".
+
+Kembali di bengkelnya, Gondo meletakkan medalinya di sebelah lesung batu bulannya. Kemenangan itu terasa menyenangkan, tetapi baginya, kepuasan terbesar datang dari dengkuran aprobasi Kliwon dan kesadaran bahwa ia telah berhasil mencapai harmoni yang mustahil antara batu dan sayuran.
+
+Kliwon, sang pahlawan tak terduga, menikmati hadiahnya: berendam santai di bak berisi jus seledri hangat suam-suam kuku.
+
+Sementara Grembung terus berputar dengan kegemaran-kegemaran barunya yang aneh, Gondo Pangaribuan sudah kembali merenung di depan bongkahan marmer baru. Sebuah ide baru mulai terbentuk di benaknya, sebuah tantangan yang lebih absurd lagi. Bagaimana jika... bagaimana jika ia mencoba sebaliknya? Menciptakan seledri asli yang memiliki tekstur dan rasa halus seperti marmer? Ia melirik Kliwon yang tertidur pulas dalam rendaman jus seledrinya. Mungkin ia akan membutuhkan kapibara itu lagi. Dunia tekstur dan rasa masih menyimpan banyak misteri yang membingungkan untuk dipecahkan.
+
+---
+**Illustration:** "A detailed, slightly whimsical illustration of a dimly lit artisan workshop. In the center, a middle-aged Indonesian man (Gondo) with messy hair and thick glasses beams proudly at a life-sized, intricately carved celery stalk made of pale green marble. Next to him, a large, placid capybara (Kliwon) sits on velvet cushions, sniffing the marble celery approvingly with a contented expression. The workshop background is filled with strange tools, jars of green liquid, geological charts, and sketches of celery."

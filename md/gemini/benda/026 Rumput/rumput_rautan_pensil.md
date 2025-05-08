@@ -1,0 +1,76 @@
+# Misteri Serutan Penghasil Pohon Miniatur
+
+Di Desa Mekarsari Absurd, sebuah tempat yang namanya saja sudah menjanjikan ketidaklaziman, rumput tidak hanya sekadar hijau dan bergoyang. Terkadang, jika bulan sedang purnama dan angin bertiup dari arah pabrik kerupuk udang yang sudah bangkrut tiga kali, beberapa helai rumput istimewa akan menumbuhkan pensil-pensil kecil berwarna-warni di ujungnya. Bukan fenomena yang menggegerkan dunia, hanya sebuah fakta lokal yang diterima warga dengan mengangkat bahu kolektif, sama seperti mereka menerima kenyataan bahwa Pak Lurah mereka melayang sekitar lima senti di atas tanah. Di desa inilah Pak Juminten, seorang pria paruh baya dengan obsesi aneh pada ketajaman benda, menjalani hari-harinya yang dipenuhi suara serutan.
+
+## ## Kegelisahan Pak Juminten dan Serut Prima 3000
+
+Pak Juminten bukanlah kolektor benda tajam biasa. Ia tidak tertarik pada pedang samurai legendaris atau pisau dapur berteknologi nano. Fokus utamanya adalah pada seni meraut pensil. Koleksinya mencakup ratusan pensil dari berbagai era dan tingkat kekerasan grafit, namun favoritnya adalah pensil-pensil mungil yang tumbuh liar di halaman belakang rumahnya, hasil persilangan tak sengaja antara rumput teki dan rumput gajah varietas "Bisa Mikir Sendiri". Untuk merawat harta karun grafitnya ini, Pak Juminten mengandalkan sebuah rautan pensil antik yang ia juluki "Serut Prima 3000".
+
+Serut Prima 3000 bukanlah rautan biasa. Terbuat dari logam misterius yang warnanya berubah-ubah tergantung mood cuaca (dan kadang mood Pak Juminten sendiri), rautan ini memiliki engkol kecil yang berputar dengan bunyi "kriuk-kriuk" yang menenangkan, setidaknya bagi Pak Juminten. Belakangan ini, bagaimanapun, ketenangan itu terusik. Serut Prima 3000 mulai menunjukkan perilaku ganjil.
+
+Awalnya hanya hal-hal kecil. Kadang ia menolak meraut pensil warna biru langit, mengeluarkan bunyi decitan protes yang melengking. Di lain waktu, ia hanya mau bekerja jika diputarkan lagu keroncong lawas volume rendah. Namun, puncak keanehan terjadi pada suatu Selasa pagi yang cerah, ketika Pak Juminten mencoba meraut pensil rumput berwarna hijau zamrud yang baru dipetiknya. Alih-alih menghasilkan serbuk kayu dan ujung grafit yang runcing sempurna, Serut Prima 3000 mengeluarkan gumpalan serbuk kayu yang lembab dan kehijauan. Dari gumpalan itu, secara perlahan namun pasti, tumbuh sebatang pohon bonsai mini, lengkap dengan daun-daun kecil yang berkilauan dan batang yang meliuk artistik.
+
+Pak Juminten ternganga. Ia mencoba lagi dengan pensil rumput lain. Hasilnya sama: bonsai mini yang berbeda bentuk. Satu menyerupai pohon beringin kerdil, satu lagi seperti pohon cemara yang baru belajar berdiri. Rautan pensil kesayangannya kini telah berubah fungsi menjadi mesin penghasil tanaman hias miniatur instan. "Wah," gumam Pak Juminten, menggaruk kepalanya yang tidak gatal, "Ini bisa jadi masalah... atau peluang bisnis baru?"
+
+## ## Rumput Berbisik dan Perhatian yang Tak Diinginkan
+
+Kabar mengenai rautan ajaib Pak Juminten menyebar lebih cepat dari gosip arisan di Desa Mekarsari Absurd. Tentu saja, penyebarannya dibantu oleh fakta bahwa beberapa bonsai mini hasil rautan itu mulai menunjukkan keanehan tambahan. Satu bonsai beringin mulai mengeluarkan cahaya redup seperti kunang-kunang di malam hari. Bonsai cemara lainnya sesekali terdengar memainkan melodi gamelan yang samar, cukup untuk membuat kucing tetangga menari tango dengan canggung.
+
+Keunikan ini menarik perhatian Ibu Ratmi Pelangi, rival abadi Pak Juminten dalam hal kerapian dan ketajaman. Ibu Ratmi, seorang janda kaya raya yang rumahnya dipenuhi pernak-pernik mengkilap dan koleksi taplak meja rajutan yang konon bisa meramal cuaca, melihat Serut Prima 3000 sebagai artefak suci kerapian universal. Ia yakin rautan itu adalah kunci untuk mencapai tingkat keteraturan kosmik yang selama ini ia impikan, di mana debu tak berani hinggap dan semua sudut ruangan membentuk siku-siku sempurna 90 derajat.
+
+Sementara Ibu Ratmi mulai menyusun rencana jahat yang melibatkan penyamaran dan mungkin selai nanas sebagai alat pengalih perhatian, Pak Juminten sibuk mencari penyebab perubahan drastis pada rautannya. Ia teringat sesuatu. Beberapa hari sebelum insiden bonsai pertama, ia tak sengaja menyapu beberapa helai rumput aneh bersama dengan pensil yang akan dirautnya. Rumput itu jenisnya berbeda, lebih tipis, warnanya agak ungu, dan jika didekatkan ke telinga, terdengar suara bisikan samar. Orang desa menyebutnya *rumput berbisik*. Biasanya mereka menghindarinya karena bisikannya seringkali berisi saran keuangan yang buruk atau resep masakan yang terlalu rumit.
+
+"Jangan-jangan..." Pak Juminten bergumam, memungut sehelai *rumput berbisik* yang tumbuh di dekat kandang ayamnya yang baru saja dicat ulang dengan warna jingga menyala (atas saran ayam jago peliharaannya). Ia mendekatkan rumput itu ke telinga. "Siram dengan air embun pagi... gunakan pupuk kompos difermentasi selama tiga purnama..." bisik rumput itu. Isinya nasihat berkebun. Pak Juminten memasukkan sehelai rumput itu dengan hati-hati ke dalam Serut Prima 3000, diikuti sebatang pensil rumput biasa. "Kriuk... kriuk... ssshhh..." Rautan itu mengeluarkan bonsai baru, kali ini berbentuk pohon kelapa kerdil yang buahnya adalah kacang polong mini. "Aha!" seru Pak Juminten. Misteri terpecahkan, sebagian. Rautan itu kini sensitif terhadap input botani.
+
+Namun, pemahaman baru ini tidak membuatnya lebih tenang. Di luar jendela, ia melihat siluet mencurigakan berbentuk seperti tiang jemuran yang mengenakan topi fedora. Ibu Ratmi Pelangi jelas sedang mengintai.
+
+## ## Eskalasi Absurditas dan Keamanan Tingkat Desa
+
+Pak Lurah Mengambang, yang nama jabatannya sesuai dengan kondisi fisiknya, mendengar kabar tentang rautan ajaib itu. Sebagai pemimpin desa yang bertanggung jawab (meskipun sering lupa di mana ia meletakkan kunci kantor desa karena terlalu sibuk melayang), ia segera mendeklarasikan Serut Prima 3000 sebagai "Pusaka Desa Mekarsari Absurd Tak Ternilai Harganya". Deklarasi ini diikuti dengan instruksi keamanan yang... unik.
+
+"Juminten," kata Pak Lurah, melayang anggun di depan pintu rumah Pak Juminten, kakinya berjarak sejengkal dari tanah, "Rautanmu kini aset vital. Kita harus melindunginya!"
+"Dengan cara apa, Pak Lurah?" tanya Pak Juminten, sedikit khawatir. Pengalaman sebelumnya dengan inisiatif keamanan Pak Lurah melibatkan pengecatan semua ayam di desa dengan pola kamuflase macan tutul, yang ternyata hanya membuat mereka lebih mudah ditangkap musang.
+"Tenang saja!" seru Pak Lurah dengan optimis. "Saya sudah menugaskan pasukan khusus!"
+
+Pasukan khusus yang dimaksud Pak Lurah ternyata adalah sekelompok tupai yang telah dilatih secara intensif selama dua hari penuh. Pelatihan mereka mencakup teknik melempar kacang dengan presisi tinggi, menyamar sebagai gumpalan daun kering, dan berkomunikasi melalui serangkaian bunyi 'cit-cit' yang kompleks. Selain tupai, Pak Lurah juga memerintahkan pemasangan pita reflektif berwarna perak di sekeliling rumah Pak Juminten, dengan teori bahwa kilauannya akan membingungkan calon pencuri atau setidaknya membuat mereka pusing.
+
+Sementara itu, Serut Prima 3000 terus mengembangkan kepribadiannya. Bunyi 'kriuk-kriuk' standarnya kini memiliki variasi. Geraman rendah berarti ia butuh grafit berkualitas tinggi (pensil rumput premium). Decitan tinggi melengking berarti ia tidak suka hari Selasa atau musik dangdut koplo. Kadang ia mengeluarkan bunyi dengungan lembut jika Pak Juminten memujinya. Pak Juminten mulai merasa seperti merawat hewan peliharaan logam yang rewel namun artistik.
+
+Di sisi lain, Ibu Ratmi Pelangi tidak menyerah. Upaya pencurian pertamanya melibatkan penyamaran sebagai orang-orangan sawah yang sangat modis, lengkap dengan syal sutra dan kacamata hitam. Rencananya gagal ketika seekor burung gagak, yang tampaknya mengagumi selera fesyennya, memutuskan untuk membangun sarang di topinya. Upaya kedua menggunakan magnet raksasa yang ia pesan dari katalog 'Perlengkapan Penjahat Amatir Mingguan'. Sayangnya, magnet itu lebih tertarik pada sendok garpu di dapur Pak Juminten dan koleksi tutup botol limun langka milik tetangga sebelah. Upaya ketiga adalah mencoba menukar Serut Prima 3000 dengan koleksi taplak meja bekas pakai miliknya yang paling berharga. Pak Juminten menolak dengan sopan, menjelaskan bahwa ia tidak punya meja yang cukup layak untuk taplak semulia itu.
+
+Setiap kegagalan hanya memperkuat tekad Ibu Ratmi. Ia mulai merencanakan sesuatu yang lebih drastis, sesuatu yang melibatkan elemen paling ditakuti di rumah tangga mana pun: kelinci debu. Tapi bukan sembarang kelinci debu.
+
+## ## Lomba Meraut Paling Rapi dan Invasi Kelinci Debu
+
+Desa Mekarsari Absurd memiliki tradisi tahunan yang aneh tapi meriah: Lomba Meraut Paling Rapi se-Kecamatan. Peserta dari berbagai desa tetangga (seperti Desa Sendang Ganjil dan Kelurahan Kreasi Semu) berkumpul di alun-alun desa untuk menunjukkan keahlian mereka dalam menghasilkan ujung pensil yang sempurna dan serbuk kayu yang estetis. Tahun ini, tentu saja, semua mata tertuju pada Pak Juminten dan Serut Prima 3000-nya yang legendaris.
+
+Pak Juminten duduk di mejanya, Serut Prima 3000 berkilauan di bawah sinar matahari sore yang anehnya berwarna lavender hari itu. Ia baru saja berhasil membuat rautannya menghasilkan miniatur Candi Borobudur dari sebatang pensil rumput jenis unggul, sebuah prestasi yang disambut tepuk tangan meriah (dan beberapa decitan bingung dari tupai keamanan yang bertugas di atap balai desa).
+
+Tiba-tiba, suasana meriah itu pecah. Dari arah rumah Ibu Ratmi Pelangi, terdengar suara gemuruh rendah, diikuti oleh munculnya awan kelabu yang bergerak cepat melintasi alun-alun. Awan itu bukanlah awan biasa. Jika dilihat lebih dekat (meskipun tidak ada yang benar-benar ingin melihatnya lebih dekat), awan itu terdiri dari ribuan, mungkin jutaan, gumpalan debu dan rambut yang berbentuk seperti kelinci agresif dengan mata merah menyala dari serat karpet.
+
+"Hahaha!" tawa Ibu Ratmi Pelangi menggema, ia berdiri di atas gerobak dorong yang ditarik oleh dua kambing berjanggut rapi. "Serahkan Serut Prima 3000, Juminten, atau hadapi murka pasukan kelinci debu terlatihku!"
+
+Warga desa panik. Pak Lurah Mengambang mencoba memberikan komando, tetapi suaranya tenggelam oleh suara 'wussshh' dari pasukan kelinci debu dan teriakan warga yang berlarian mencari sapu atau semprotan anti-serangga. Tupai-tupai keamanan mencoba melawan dengan lemparan kacang, tapi kelinci debu itu terlalu banyak dan terlalu... berdebu.
+
+Pak Juminten memeluk Serut Prima 3000 erat-erat. Rautannya mengeluarkan bunyi getaran panik, seperti ponsel yang menerima seratus notifikasi dalam satu detik. Situasi tampak genting. Kerapian dan ketajaman akan segera dikalahkan oleh kekacauan dan alergi.
+
+Namun, tepat ketika gelombang pertama kelinci debu hendak menerjang meja Pak Juminten, terjadi sesuatu yang lebih absurd dari biasanya, bahkan untuk standar Desa Mekarsari Absurd. Dari langit yang berwarna lavender itu, turun serombongan benda berkilauan. Bukan malaikat, bukan UFO, melainkan ratusan *stapler*! Stapler-stapler itu terbang dalam formasi V yang rapi, sayap logam kecil di sisi mereka mengepak pelan, ditenagai oleh panel surya mini di punggung mereka. Mereka adalah rombongan Stapler Migrasi Tenaga Surya jenis S-77 'Pelipat Ulung'.
+
+Entah tertarik oleh kilauan Serut Prima 3000, melodi gamelan samar dari salah satu bonsai, atau mungkin mereka hanya kebetulan lewat dalam rute migrasi tahunan mereka menuju Kutub Selatan Magnetik, kedatangan mereka sangat tepat waktu. Dengan presisi mekanis yang mengagumkan, stapler-stapler itu menukik turun. *Ceklek! Ceklek! Ceklek!* Mereka dengan cepat dan efisien menjepret kelinci-kelinci debu itu satu sama lain, mengubah ancaman berbulu halus menjadi tumpukan-tumpukan kertas debu yang rapi dan terkolasi. Dalam beberapa menit, invasi kelinci debu berakhir, digantikan oleh pemandangan aneh tumpukan debu terjepret yang berserakan di alun-alun.
+
+## ## Era Baru Bonsai dan Stapler Kehormatan
+
+Ibu Ratmi Pelangi terdiam, mulutnya ternganga melihat pasukan andalannya dijinakkan dengan cara yang begitu... administratif. Para stapler terbang itu kemudian mendarat dengan anggun di berbagai permukaan datar, beberapa bahkan hinggap di bahu Pak Lurah Mengambang yang masih melayang kaget.
+
+"Luar biasa!" seru Pak Lurah setelah berhasil menguasai diri. "Sebagai penghargaan atas jasa heroik kalian dalam menjaga ketertiban desa dari ancaman kekacauan berdebu, saya nyatakan kalian semua sebagai Warga Kehormatan Desa Mekarsari Absurd!" Para stapler menjawab dengan bunyi 'klik' serentak yang memuaskan.
+
+Ibu Ratmi Pelangi, melihat kekalahan totalnya, tiba-tiba menemukan obsesi baru. Ia terpukau oleh efisiensi dan kilauan para stapler terbang itu. Melupakan Serut Prima 3000, ia menghabiskan sisa sore itu mencoba memikat beberapa stapler dengan menawarkan mereka isi staples berkualitas premium dan pelumas mesin terbaik.
+
+Pak Juminten menatap Serut Prima 3000 di tangannya. Rautan itu kini mengeluarkan bunyi dengungan lembut yang menenangkan, seolah lega. Pak Juminten sadar, benda ini bukan sekadar alat atau mesin ajaib. Ia adalah... sesuatu yang lain. Sesuatu yang tumbuh, berevolusi, dan memiliki preferensi musik keroncong. Ia memutuskan untuk tidak lagi memaksanya hanya meraut pensil.
+
+Sejak hari itu, Pak Juminten mulai memperlakukan Serut Prima 3000 lebih seperti teman berkebun logam. Ia secara rutin memberinya makan pensil rumput pilihan, diselingi dengan *rumput berbisik* untuk memahami keinginan rautannya (yang ternyata meliputi permintaan pupuk organik cair dan sesekali sepotong kecil keju tua). Koleksi bonsai mininya bertambah banyak dan semakin aneh. Ada bonsai yang daunnya terbuat dari kancing baju warna-warni, ada yang batangnya bisa menyala dalam gelap, dan favorit Pak Juminten saat ini adalah bonsai pohon mangga mini yang buahnya adalah penghapus pensil beraroma mangga.
+
+Desa Mekarsari Absurd kembali ke rutinitasnya yang tidak rutin. Pak Lurah masih melayang, tupai keamanan kini berbagi tugas patroli dengan beberapa stapler terbang yang memutuskan untuk menetap, dan Ibu Ratmi Pelangi menjadi kolektor stapler paling berdedikasi se-kecamatan. Pak Juminten dan Serut Prima 3000 melanjutkan hidup harmonis mereka, dikelilingi hijaunya rumput pensil dan keajaiban bonsai miniatur yang tumbuh dari serutan. *Rumput berbisik* di halaman belakang kadang masih memberi nasihat investasi saham, tapi Pak Juminten lebih memilih mendengarkan bisikan tentang cara merawat bonsai kancingnya agar warnanya tidak pudar. Hidup, seperti ujung pensil yang baru diraut, terasa tajam dan penuh kemungkinan absurd.
+
+---
+**Illustration:** "An old, quirky metal pencil sharpener (Serut Prima 3000) sits on a wooden table, actively sharpening a small pencil made of green grass. Instead of shavings, a miniature, perfectly formed bonsai tree resembling Borobudur temple is emerging from the sharpener's opening. Around the sharpener, several other bizarre mini bonsai trees are displayed: one glows faintly, another has tiny lightbulbs as fruit, one looks like a coconut tree with pea-sized coconuts. In the background, slightly out of focus, a man (Pak Juminten) looks on with mild surprise, and a trained squirrel wearing a tiny helmet peeks from a window."

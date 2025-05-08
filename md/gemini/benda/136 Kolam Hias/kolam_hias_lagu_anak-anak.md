@@ -1,0 +1,40 @@
+# Simfoni Sirkulasi Setengah Sadar
+
+## Tentang Kolam yang Terlalu Peka dan Tupai yang Musikalis
+
+Pak Bronto menganggap dirinya sebagai pria dengan standar. Standar kebersihan rumah yang mendekati level laboratorium forensik, standar kerapian taman yang akan membuat biksu Zen paling disiplin merasa agak ceroboh, dan yang terpenting, standar kejernihan serta ketenangan kolam hias di halaman belakangnya yang melampaui segala bentuk pemahaman manusia normal. Kolam itu bukan sekadar lubang berisi air dan ikan; itu adalah sebuah ekosistem presisi, sebuah karya seni akuatik hidup, sebuah oase ketenangan pribadi yang dijaga dengan tingkat kewaspadaan yang biasanya hanya ditemukan pada penjaga brankas bank nasional.
+
+Karena itulah, ketika kolam tersebut mulai 'bernyanyi', Pak Bronto tidak sekadar terganggu. Ia merasa dikhianati secara personal oleh sekumpulan air, batu, dan makhluk bersisik yang seharusnya tahu diri. Dan bukan sembarang nyanyian. Kolam itu, entah bagaimana, memutuskan untuk membawakan lagu "Naik Naik ke Puncak Gunung" secara instrumental, namun dengan *pitch* yang sedikit meleset ke arah minor dan tempo yang membuat pendengarnya merasa seperti sedang terjebak dalam lift yang bergerak sangat lambat menuju lantai yang tidak ada.
+
+Awalnya, Pak Bronto mengira itu hanya imajinasinya, mungkin efek samping dari teh herbal daun Ginko Biloba Himalaya varietas langka yang baru dicobanya (direkomendasikan oleh seorang *life coach* daring yang profilnya menampilkan foto seekor kucing mengenakan kacamata hitam). Namun, suara itu persisten, sebuah melodi samar yang berdengung tepat di batas pendengarannya. Anehnya, hanya dia yang bisa mendengarnya. Istrinya, seorang wanita pragmatis yang menganggap hobi kolam Pak Bronto setara dengan memelihara batu peliharaan, hanya mengangkat bahu.
+
+"Mungkin telingamu berdenging lagi, Mas," katanya tanpa mengalihkan pandangan dari serial drama Korea tentang koki kerajaan yang jatuh cinta pada dayang bisu. "Coba minum air putih."
+
+Pak Bronto mencoba minum air putih. Tidak berhasil. Ia mencoba air mineral impor dari Fiji. Tetap sama. Ia bahkan mencoba air rendaman batu giok (sesuai saran *life coach* yang sama). Kolam itu tetap menyanyikan versinya yang menyedihkan dari lagu pendakian gunung tersebut.
+
+Yang lebih aneh, tupai-tupai di halaman belakang tampaknya bereaksi terhadap musik itu. Mereka akan berkumpul di tepi kolam, kepala kecil mereka miring seolah sedang mendengarkan konser pribadi, sebelum akhirnya berlarian panik seolah baru saja mendengar ramalan cuaca buruk. Ini semakin meyakinkan Pak Bronto bahwa ia tidak sedang berhalusinasi; ia hanya menjadi korban dari fenomena akustik supernatural yang sangat spesifik dan menjengkelkan.
+
+## Investigasi Akuatik dan Kecurigaan Antar Tetangga
+
+Dengan tekad seorang detektif yang menangani kasus paling membingungkan dalam karirnya, Pak Bronto memulai investigasi. Tersangka pertama: Bu Laksmi, tetangga sebelah rumah yang memelihara tiga ekor kucing dengan tatapan penuh penghakiman dan memiliki sejarah panjang perselisihan kecil mengenai batas pagar tanaman. Mungkinkah Bu Laksmi, dalam aksi balas dendam yang rumit karena Pak Bronto pernah memangkas bungur kesayangannya tiga sentimeter terlalu pendek, telah memasang semacam perangkat sonik bawah air?
+
+Pak Bronto menghabiskan sore hari merayap di sekitar pagar, menggunakan teropong pengamat burung milik almarhum ayahnya (yang ironisnya lebih sering digunakan untuk mengamati tetangga daripada burung), mencari kabel atau antena mencurigakan. Hasilnya nihil, kecuali penemuan bahwa Bu Laksmi ternyata memiliki koleksi patung kurcaci taman yang jumlahnya mengkhawatirkan.
+
+Tersangka kedua: Teknologi. Mungkinkah pompa air atau filter kolamnya mengalami malfungsi aneh yang menghasilkan resonansi harmonik? Pak Bronto membongkar seluruh sistem sirkulasi, membersihkan setiap pipa dengan sikat gigi bekas (yang sudah disterilkan, tentu saja), dan merakitnya kembali dengan presisi seorang ahli bedah saraf. Kolam itu berhenti bernyanyi selama sekitar lima menit—cukup lama untuk Pak Bronto menarik napas lega—sebelum kembali melantunkan melodi ganjil itu, kali ini dengan sedikit getaran tambahan yang membuatnya terdengar seperti dinyanyikan oleh robot yang sedang sedih.
+
+Frustrasi, Pak Bronto bahkan menyewa jasa Barnabas Sulinggih, seorang pria yang mengiklankan dirinya di internet sebagai "Konsultan Feng Shui Akustik dan Pengharmonisan Getaran Air". Barnabas datang mengenakan jubah batik sutra dan membawa serangkaian garpu tala serta mangkuk bernyanyi kristal. Setelah melakukan ritual yang melibatkan menaburkan kelopak mawar kering ke dalam kolam dan membacakan puisi tentang aliran energi chi air, Barnabas menyatakan bahwa kolam Pak Bronto mengalami "disonansi frekuensi akibat ketidakseimbangan antara elemen air dan aspirasi spiritual ikan koi". Solusinya? Memasang piramida orgon mini di dasar kolam dan memutarkan musik Gregorian Chant selama satu jam setiap matahari terbenam. Pak Bronto membayar tagihan Barnabas yang cukup besar dan dengan sopan mengantarnya ke gerbang, memutuskan bahwa ia lebih baik hidup dengan kolam penyanyi daripada kolam yang mendengarkan musik biarawan.
+
+## Pencerahan Pupuk dan Penerimaan yang Enggan
+
+Hampir putus asa, Pak Bronto duduk di tepi kolam suatu pagi, menyeruput teh Ginko Biloba Himalaya-nya sambil menatap ikan-ikan koi yang berenang tanpa peduli pada drama akustik di sekitar mereka. Saat itulah matanya tertuju pada sebuah kantong pupuk ikan yang setengah kosong di sudut gudang taman. Pupuk itu bukan pupuk biasa. Itu adalah "NutriQuantum FloraFauna Harmonizer 5000", sebuah produk yang dibelinya secara impulsif dari pameran hortikultura karena penjualnya mengklaim pupuk itu "diformulasikan menggunakan prinsip-prinsip mekanika kuantum untuk mengoptimalkan vibrasi seluler tanaman air dan kebahagiaan ikan". Deskripsi produknya dipenuhi jargon pseudo-ilmiah yang terdengar sangat meyakinkan pada saat itu.
+
+Sebuah ide gila—atau mungkin tidak terlalu gila mengingat situasinya—muncul di benak Pak Bronto. Mungkinkah pupuk kuantum ini penyebabnya? Mungkinkah interaksi antara partikel-partikel subatomik pupuk dengan mikroorganisme spesifik di kolamnya, yang diperkuat oleh getaran frekuensi rendah dari pompa air tuanya, secara tidak sengaja menciptakan gelombang suara yang terdengar seperti lagu anak-anak yang sumbang? Teori itu begitu absurd sehingga terasa hampir masuk akal dalam konteks keanehan yang sedang dialaminya.
+
+Sebagai percobaan, Pak Bronto berhenti menggunakan pupuk NutriQuantum selama seminggu. Perlahan tapi pasti, melodi "Naik Naik ke Puncak Gunung" versi minor itu mulai memudar. Tupai-tupai berhenti berkumpul untuk konser aneh mereka. Keheningan—keheningan standar Pak Bronto yang berharga—kembali menyelimuti kolam hiasnya.
+
+Namun, ada konsekuensinya. Tanpa pupuk kuantum, lumut di dinding kolam tampak sedikit kurang bersemangat, dan ikan-ikan koinya, meskipun sehat, kehilangan kilau "vibrasi seluler optimal" yang dijanjikan. Pak Bronto dihadapkan pada dilema: kolam yang sunyi tapi sedikit kurang spektakuler, atau kolam yang 'bahagia' secara kuantum tapi menyanyikan lagu anak-anak yang mengganggu kewarasannya?
+
+Setelah pertimbangan matang (dan secangkir teh Ginko Biloba lagi), Pak Bronto membuat keputusan. Ia akan menggunakan pupuk itu lagi, tapi hanya setengah dosis. Mungkin, pikirnya, ia bisa mengajari kolam itu lagu yang berbeda. Mungkin "Potong Bebek Angsa" versi blues? Setidaknya itu akan lebih menarik bagi para tupai. Dunia ini sudah cukup aneh, sedikit musik latar dari kolam hias mungkin bukan hal terburuk.
+
+---
+**Illustration:** "A neurotic man in meticulously clean gardening clothes kneeling beside a pristine koi pond, cupping his ear with a pained expression. Around the pond, several squirrels are gathered, tilting their heads as if listening intently to invisible, slightly off-key music notes faintly drawn in the air above the water. One squirrel looks particularly distressed. In the background, a neighbor peeks judgmentally over the fence next to an excessive number of garden gnomes."

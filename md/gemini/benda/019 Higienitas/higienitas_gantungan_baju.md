@@ -1,0 +1,46 @@
+# Protokol Penggantungan Pakaian Paling Akhir
+
+## Pengantar Kegelisahan Lemari
+
+Barnaby Kliwonder bukanlah tipe orang yang mudah panik. Sehari-harinya dihabiskan melipat sweter dan memastikan label harga tidak terbalik di "Busana Barokah", sebuah toko pakaian kelas menengah yang bangga dengan koleksi celana korduroi warna khaki mereka. Namun, Selasa pagi itu berbeda. Udara terasa lebih berat, bukan karena kelembapan tropis yang biasa, melainkan karena gelombang kepanikan baru yang merayap masuk ke kota seperti jamur di roti tawar yang terlupakan: Sindrom Higienitas Gantungan (SHG).
+
+Tak ada yang tahu persis kapan atau bagaimana SHG dimulai. Beberapa menyalahkan siaran berita pagi yang menampilkan segmen investigatif tentang "Bahaya Tersembunyi di Lemari Anda". Yang lain menunjuk jari pada unggahan viral seorang influencer gaya hidup yang mengklaim gantungan baju kayu adalah sarang "mikroorganisme penggerogot serat katun". Apa pun penyebabnya, dampaknya instan dan menyeluruh. Orang-orang mulai memandang gantungan baju mereka dengan kecurigaan mendalam, seolah-olah benda-benda lengkung itu tiba-tiba bisa berkomplot untuk mencuri kaus kaki atau, lebih buruk lagi, menyebarkan wabah ketombe intergalaksi. Barnaby sendiri merasa sedikit pusing. Ia baru saja kemarin menggantung kemeja flanel kesayangannya di gantungan cedar warisan kakeknya. Apakah kini ia berisiko terkena... sesuatu? Sesuatu yang berhubungan dengan gantungan? Ini terdengar konyol, tetapi tatapan ngeri di mata pelanggan yang menolak menyentuh rak pakaian membuatnya ragu.
+
+## Sang Higienolog Muncul
+
+Di tengah kekacauan inilah muncul sosok Dr. Alistair Pinchbeck, seorang pria dengan kacamata tebal, dasi kupu-kupu yang agak miring, dan gelar "Higienolog Gantungan Baju Terkemuka" yang ia sematkan sendiri. Dr. Pinchbeck, dengan keyakinan diri yang bisa menopang jembatan gantung kecil, tampil di berbagai acara bincang-bincang, menjelaskan dengan istilah-istilah ilmiah yang rumit (dan kemungkinan besar ia ciptakan sendiri lima menit sebelumnya) tentang bahaya laten "residu gantung".
+
+"Anda lihat," katanya dalam sebuah wawancara, menunjuk grafik berwarna cerah yang menampilkan sesuatu mirip amuba mengenakan topi bowler kecil, "gantungan baju konvensional, terutama yang terbuat dari material organik seperti kayu atau bambu daur ulang, adalah tempat berkembang biak ideal bagi *Bacillus collaris domesticus* – atau yang awam sebut sebagai 'mikroba kerah baju'. Mikroba ini, saudara-saudara, bertanggung jawab atas 97,4% kasus lipatan kerah yang membandel dan aroma apek samar pada pakaian yang jarang dipakai!"
+
+Publik menelan bulat-bulat. Saham perusahaan pembuat gantungan baju kayu anjlok. Sebaliknya, "PlastiHang Global," produsen gantungan plastik putih steril yang kebetulan mensponsori tur ceramah Dr. Pinchbeck, mengalami lonjakan permintaan yang belum pernah terjadi sebelumnya. Pemerintah kota, dalam kepanikan yang terorganisir, segera mengeluarkan "Protokol Penggantungan Pakaian Higienis Versi 1.0", yang mewajibkan semua toko dan rumah tangga untuk mengganti gantungan lama mereka dengan model plastik yang disetujui – tentu saja, model PlastiHang Global. Tempat sampah umum meluap dengan gantungan kayu dan kawat, dibuang seolah-olah mereka adalah limbah nuklir.
+
+## Kawat Keramat dan Flamingo Merah Jambu
+
+Di "Busana Barokah", suasana menyerupai ruang operasi darurat. Barnaby dan rekan-rekannya, mengenakan sarung tangan lateks dan masker wajah (meskipun tidak ada bukti SHG menular lewat udara), dengan hati-hati memindahkan stok pakaian ke gantungan plastik putih baru yang mengkilap. Gantungan-gantungan ini terasa licin dan tidak berjiwa, tidak seperti gantungan kayu tua yang memiliki karakter.
+
+Barnaby menyimpan satu rahasia kecil di lokernya: sebuah gantungan kawat tua, sedikit bengkok di bagian leher, warisan Kakek Herman. Kakeknya dulu seorang penjahit, dan gantungan itu adalah satu-satunya peninggalan fisik yang ia miliki. Membuangnya terasa seperti mengkhianati memori sang kakek, terlepas dari ancaman *Bacillus collaris domesticus* yang mengerikan. Ia menyembunyikannya di balik kotak sepatu cadangan, berharap protokol baru tidak melibatkan penggeledahan loker karyawan.
+
+Sementara itu, Mrs. Periwinkle, induk semang Barnaby yang lebih peduli pada nasib petunianya daripada mikroba kerah baju, mengeluh tanpa henti. "Gantungan plastik baru ini bencana, Barnaby!" gerutunya suatu sore sambil menyiram tanaman di balkon. "Kemarin aku mencoba mengeringkan taplak meja renda kesayanganku, peninggalan Bibi Mildred, tahu? Dan gantungan plastiknya patah! Patah begitu saja! Taplaknya jatuh tepat di atas Petunia Primadona-ku. Bunganya jadi lepek semua!"
+
+Tepat ketika semua orang mulai terbiasa dengan dunia gantungan plastik yang steril, sebuah rumor baru menyebar seperti api: sumber wabah SHG yang sebenarnya bukanlah gantungan kayu biasa, melainkan satu batch spesifik gantungan baju impor berbentuk flamingo merah jambu yang sempat populer beberapa bulan lalu sebagai barang dekorasi unik. Seketika, perburuan flamingo plastik dimulai. Orang-orang membongkar lemari, memeriksa pasar loak, bahkan menggali tempat sampah, mencari gantungan flamingo terkutuk itu. Tentu saja, ini adalah pengalihan isu yang sempurna, meskipun tidak ada yang menyadarinya saat itu. Fokus pada flamingo membuat orang lupa mempertanyakan dasar ilmiah di balik klaim Dr. Pinchbeck.
+
+## Insiden Pengait Dokumen
+
+Puncak kegilaan terjadi saat Dr. Pinchbeck mengadakan konferensi pers di balai kota untuk mengumumkan "fase kedua" dari protokol kebersihan gantungan (yang, secara kebetulan, melibatkan pembelian semprotan disinfektan gantungan khusus dari PlastiHang Global). Aula penuh sesak oleh wartawan, pejabat kota yang cemas, dan warga biasa yang membawa sampel gantungan mencurigakan mereka dalam kantong plastik bersegel.
+
+Barnaby ada di sana, bukan karena keinginannya, tetapi karena bosnya menyuruhnya mengantarkan sampel korduroi terbaru untuk "diperiksa potensi kontaminasi gantungannya" oleh sang Higienolog sendiri. Ia berdiri di belakang kerumunan, memeluk gulungan kain korduroi dan merasa sangat tidak pada tempatnya. Tiba-tiba, terjadi keributan. Seorang wartawan terlalu bersemangat maju ke depan, menyenggol meja Dr. Pinchbeck. Setumpuk dokumen berhamburan ke lantai.
+
+Di tengah kekacauan, Dr. Pinchbeck, wajahnya memerah karena panik, mencoba mengumpulkan kertas-kertasnya. Satu map penting terlepas dari jangkauannya, meluncur tepat di dekat kaki Barnaby. Tanpa berpikir, didorong oleh naluri membantu yang tertanam dalam (atau mungkin hanya keinginan untuk segera keluar dari sana), Barnaby melakukan satu-satunya hal yang terlintas di benaknya. Ia mengeluarkan gantungan kawat Kakek Herman dari balik jaketnya (ia berniat membuangnya secara diam-diam setelah acara), membengkokkan ujungnya sedikit, dan dengan cekatan mengait map yang jatuh itu.
+
+Saat ia menyerahkan map itu kembali kepada Dr. Pinchbeck yang terkejut, beberapa lembar kertas terlepas dari dalamnya. Di atas kertas berkop PlastiHang Global itu, terbaca jelas judul email: "RE: Bonus Peluncuran Protokol Fase 2 & Data 'Mikroba' yang Dipesan".
+
+Keheningan menyelimuti aula. Semua mata tertuju pada kertas-kertas itu, lalu pada wajah Dr. Pinchbeck yang kini sepucat gantungan plastik standar. Skandal itu terbongkar bukan oleh investigasi mendalam atau analisis ilmiah tandingan, melainkan oleh gantungan kawat tua yang bengkok dan tindakan refleks seorang pegawai toko pakaian yang gugup.
+
+## Setelah Debu Plastik Mereda
+
+Kepanikan SHG mereda secepat ia datang. Dr. Pinchbeck menghilang dari peredaran, kemungkinan besar sedang berlibur panjang di negara tanpa perjanjian ekstradisi yang didanai oleh bonus PlastiHang Global yang tidak pernah ia terima sepenuhnya. Kota itu dibanjiri oleh jutaan gantungan plastik putih yang kini tidak diinginkan siapa pun. Beberapa mencoba mengembalikannya, tetapi PlastiHang Global tiba-tiba sulit dihubungi.
+
+Barnaby kembali ke "Busana Barokah", melipat sweter dan memastikan label harga tidak terbalik. Ia menyimpan gantungan kawat Kakek Herman dengan bangga di lokernya, kini bukan hanya sebagai kenang-kenangan, tetapi juga sebagai simbol absurditas bagaimana sebuah benda sederhana bisa menjadi pusat kepanikan massal dan kemudian, secara tidak sengaja, menjadi alat pengungkap kebenaran. Mrs. Periwinkle menemukan bahwa jemuran tali model lama ternyata jauh lebih baik untuk taplak meja rendanya. Dan di suatu tempat, mungkin di tumpukan sampah daur ulang, gantungan-gantungan flamingo merah jambu tersenyum dalam keheningan plastik mereka, selamanya menjadi kambing hitam dalam salah satu episode paling aneh dalam sejarah higienitas gantungan baju kota itu.
+
+---
+**Illustration:** "A comically bewildered man in a slightly-too-tight retail uniform staring wide-eyed at a gigantic, teetering mountain of identical, sterile white plastic clothes hangers overflowing from a city dumpster. In his hand, he nervously holds a single, old-fashioned, slightly bent wire hanger, from which dangles a sheaf of official-looking papers labeled 'TOP SECRET: PLASTIHANG KICKBACKS & MICROBE DATA FABRICATION'. The style should be whimsical, slightly surreal, cartoonish yet detailed, capturing a sense of bureaucratic absurdity and sudden revelation."

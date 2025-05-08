@@ -1,0 +1,78 @@
+# Perihal Naiknya Seorang Pensiunan dan Turunnya Sebiji Benda Pipih
+
+Pak Aglis adalah pria yang menganggap atap genteng bukan sekadar penutup bangunan dari hujan dan panas matahari, melainkan sebuah deklarasi filosofis. Baginya, susunan genteng yang rapi mencerminkan keteraturan kosmos, sementara genteng yang pecah adalah metafora dari jiwa yang retak. Obsesinya ini—yang dimulai sejak ia secara tidak sengaja menjatuhkan sekotak penuh genteng keramik mahal milik tetangganya saat berumur tujuh tahun—membawanya menjadi Inspektur Genteng paling disegani (dan mungkin satu-satunya) di Kota Udara Gantung. Kota ini, sesuai namanya, tidak benar-benar mengudara, tetapi menggantung. Tepatnya, menggantung pada cabang-cabang raksasa Pohon Angkasa Raya, pohon tunggal yang menjulang begitu tinggi hingga puncaknya sering digunakan sebagai patokan navigasi oleh pesawat antarprovinsi dan kadang-kadang, secara tidak sengaja, menggesek perut satelit cuaca.
+
+Setelah pensiun dengan penghargaan 'Plakat Genteng Kehormatan' (yang ironisnya terbuat dari akrilik), Pak Aglis merasa hidupnya hampa. Inspeksi genteng harian yang dulu mengisi harinya kini lenyap. Ia mencoba hobi lain: merajut syal untuk tiang listrik, mengoleksi label botol kecap berdasarkan tingkat kemanisannya, bahkan mencoba menjadi peniup gelembung sabun profesional. Semuanya gagal membangkitkan gairah yang sama seperti saat ia menemukan sebuah genteng terpasang miring tiga derajat dari sudut sempurna 90 derajat. Hingga suatu hari, saat menyeruput kopi pahitnya di balkon rumahnya yang menempel di Dahan Sisi Barat nomor 7 Pohon Angkasa Raya, ia mendengar legenda dari seorang penjual jamu gendong yang kebetulan sedang beristirahat di dahan seberang: legenda tentang Genteng Nirvana Sempurna.
+
+Genteng ini, menurut si penjual jamu (yang mengaku mendapat informasi dari kakek buyutnya, yang mendengarnya dari seekor tupai bijak, yang mungkin hanya salah dengar), bukanlah genteng biasa. Konon, ia terbuat dari tanah liat yang direndam dalam embun fajar pertama alam semesta dan dibakar menggunakan panas inti bumi yang disalurkan melalui akar Pohon Angkasa Raya itu sendiri. Siapa pun yang memiliki genteng ini di atap rumahnya akan merasakan suhu ruangan yang selalu ideal (23.7 derajat Celcius, tidak kurang tidak lebih), tagihan listrik turun drastis, cucian lebih cepat kering, dan konon, kaus kaki yang hilang di mesin cuci akan kembali secara misterius. Lokasinya? Tentu saja, di puncak tertinggi Pohon Angkasa Raya. Tujuan hidup Pak Aglis mendadak kembali: ia harus mendapatkan genteng itu.
+
+## Persiapan Pendakian yang Tidak Direstui Alam Semesta
+
+Mendaki Pohon Angkasa Raya bukanlah perkara mudah. Tingginya, menurut perkiraan paling konservatif dari Profesor Pompidou (seorang ahli botani eksentrik sekaligus rival abadi Pak Aglis dalam hal 'hal-hal yang berhubungan dengan ketinggian dan struktur aneh'), mencapai setidaknya 30 kilometer vertikal. Profesor Pompidou sendiri lebih percaya bahwa rahasia kenyamanan termal bukan terletak pada sebiji genteng, melainkan pada getah khusus yang hanya bisa disadap dari lapisan kulit pohon terdalam di ketinggian tertentu—sebuah teori yang ia paparkan dalam seminar berjudul "Termodinamika Getah: Mengapa Genteng Itu Konyol Sekali".
+
+Pak Aglis mengabaikan teori Profesor Pompidou. Baginya, getah itu lengket dan merepotkan, tidak seanggun dan sefilosofis genteng. Ia memulai persiapannya. Pertama, ia merancang kostum pendakian khusus dari bahan terpal bekas spanduk iklan obat kuat yang ia jahit sendiri. Warnanya oranye menyala dengan tulisan "JOSS!" besar di punggungnya. Kedua, ia mengumpulkan perbekalan: biskuit kelapa (karena mengingatkannya pada tekstur genteng berkualitas rendah), air minum dalam jeriken bekas minyak goreng, dan sebuah kompas yang jarumnya selalu menunjuk ke arah toko roti terdekat (ia pikir ini akan berguna untuk motivasi).
+
+Peralatan pendakiannya pun tak kalah absurd. Ia menolak menggunakan tali-temali standar. "Terlalu biasa," gumamnya. Ia malah membawa:
+1.  Sepasang sepatu bot dengan sol yang dilapisi permen karet bekas (untuk daya cengkeram ekstra pada kulit kayu).
+2.  Sebuah palu kecil, bukan untuk memaku, tapi untuk mengetuk kulit pohon mencari titik resonansi terbaik, seperti saat ia menginspeksi genteng.
+3.  Sebuah jaring penangkap kupu-kupu berukuran raksasa, kalau-kalau ia perlu menangkap angin untuk dorongan ekstra.
+4.  Seekor burung pelatuk terlatih bernama Ketuk (yang sebenarnya lebih sering tertidur di pundaknya daripada mematuk).
+
+Keluarga dan tetangganya mencoba menasihati. "Pak Aglis, itu pohon, bukan tangga menuju nirwana genteng!" seru Bu Parmi, tetangga sebelah yang rumahnya sedikit miring karena akar pohon yang terus tumbuh. Pak Aglis hanya tersenyum simpul, menepuk-nepuk genteng teras rumahnya seolah memberi semangat. "Setiap mahakarya dimulai dari satu langkah... atau satu ketukan palu pada kulit kayu," jawabnya penuh teka-teki.
+
+## Menapaki Batang Raksasa: Lumut Berfilsafat dan Tupai Birokrat
+
+Pendakian dimulai pada suatu subuh yang berkabut. Kabut di Kota Udara Gantung bukan kabut biasa; ia terasa sedikit manis dan kadang meninggalkan residu seperti gula halus di permukaan. Pak Aglis, dengan kostum oranye menyalanya, mulai memanjat dari pangkal pohon terdekat di area Taman Dahan Pusat. Awalnya mudah saja, kulit kayu kasar menyediakan pijakan yang cukup. Ketuk si burung pelatuk sesekali terbangun, mematuk asal, lalu kembali tertidur.
+
+Semakin tinggi, semakin aneh. Ia melewati zona lumut. Lumut di Pohon Angkasa Raya tidak seperti lumut biasa. Beberapa jenis bisa berpendar dalam gelap, yang lain mengeluarkan suara dengungan lembut saat disentuh. Yang paling aneh adalah koloni Lumut Filsuf di ketinggian sekitar 500 meter. Mereka tidak bergerak, tetapi jika kau diam cukup lama, kau bisa mendengar bisikan-bisikan mereka terbawa angin, memperdebatkan hal-hal seperti "Jika sebatang dahan patah di hutan pohon ini dan tidak ada yang mendengarnya, apakah ia benar-benar kehilangan potensi gentengnya?" Pak Aglis mencoba berinteraksi, menanyakan arah ke puncak, tapi hanya dijawab dengan pertanyaan retoris lain: "Apakah 'puncak' itu sebuah tujuan geografis, ataukah kondisi kesadaran genteng?" Ia memutuskan untuk terus memanjat.
+
+Di ketinggian 1 kilometer, ia memasuki wilayah Kekuasaan Tupai Birokrat. Tupai-tupai di sini tidak sekadar melompat dari dahan ke dahan; mereka memiliki sistem administrasi yang rumit. Setiap pendaki (atau tupai dari wilayah lain) harus mengisi formulir "Izin Melintas Wilayah Cabang 1A-Subseksi Kulit Kayu Kasar" rangkap tiga, menggunakan tinta dari sari buah beri tertentu dan pena dari duri landak. Pak Aglis menghabiskan setengah hari berdebat dengan seekor tupai petugas yang bersikeras bahwa palu kecilnya harus didaftarkan sebagai "Alat Perubahan Struktur Minor Potensial".
+
+"Ini hanya untuk mengetuk!" protes Pak Aglis.
+"Setiap ketukan berpotensi mengubah frekuensi resonansi kulit kayu, Pak," jawab si tupai sambil mengetuk-ngetukkan pena durinya ke meja daunnya. "Prosedurnya begitu. Silakan isi Formulir Lampiran 7B tentang Dampak Akustik."
+Pak Aglis akhirnya berhasil lolos setelah menyogok si tupai dengan sebungkus biskuit kelapa. Rupanya, birokrasi tupai pun punya kelemahan terhadap rasa kelapa parut yang manis.
+
+## Zona Angin Aneh dan Komunitas Yodel Antar Dahan
+
+Semakin tinggi, angin bertiup semakin kencang dan aneh. Ada "Angin Bisikan" yang membawa gosip-gosip dari dahan lain, "Angin Pelupa" yang membuatmu sejenak lupa kenapa kau memanjat pohon raksasa ini, dan "Angin Pemutar Balik" yang sesekali meniupmu kembali beberapa meter ke bawah jika kau tidak berpegangan erat. Pak Aglis menggunakan jaring kupu-kupunya beberapa kali untuk mencoba "menangkap" Angin Pendorong, tapi lebih sering ia malah menangkap daun-daun kering dan serangga bingung.
+
+Di ketinggian sekitar 5 kilometer, ia menemukan komunitas manusia yang hidup menetap di dahan-dahan lebar seukuran lapangan sepak bola. Mereka adalah Keturunan Pengamat Awan, orang-orang yang nenek moyangnya dulu naik ke pohon untuk mendapatkan pemandangan awan terbaik dan lupa (atau malas) untuk turun lagi. Mereka membangun rumah-rumah panggung dari ranting dan daun raksasa, dan berkomunikasi jarak jauh menggunakan yodel yang sangat kompleks. Ada yodel untuk "selamat pagi," yodel untuk "awas ada elang botak pemakan sandal," dan bahkan yodel spesifik untuk "tolong operkan garam."
+
+Pak Aglis mencoba bertanya tentang Genteng Nirvana Sempurna menggunakan bahasa isyarat dan teriakan, tetapi hanya dibalas dengan serangkaian yodel merdu yang tidak ia pahami sama sekali. Seorang wanita tua berambut putih seperti awan kumulus memberinya semangkuk sup jamur pohon yang rasanya seperti tanah basah dan harapan. Ia memakannya sambil mengangguk sopan, lalu melanjutkan perjalanan, merasa sedikit lebih bingung dari sebelumnya.
+
+Di zona ini juga ia pertama kali melihatnya: seekor Burung Kutilang Pengkilap. Burung ini sedikit lebih besar dari kutilang biasa, bulunya biru metalik, dan matanya bersinar seperti manik-manik. Legenda lokal (yang ia dengar dari bisikan Angin Gosip) menyebutkan burung ini terobsesi dengan segala sesuatu yang berkilau atau bulat sempurna. Ia melihat burung itu terbang melintas, membawa sesuatu yang berkilau di paruhnya—sebuah tutup botol limun bekas. Pak Aglis tidak terlalu memikirkannya saat itu, fokusnya tetap pada genteng impiannya.
+
+## Udara Tipis, Halusinasi Ringan, dan Pertemuan di Puncak
+
+Di atas ketinggian 15 kilometer, udara mulai menipis secara signifikan. Pak Aglis mulai merasa pusing dan sesekali melihat kilatan warna aneh di sudut matanya. Pohon Angkasa Raya di ketinggian ini terasa berbeda. Kulit kayunya lebih halus, hampir seperti porselen, dan dahan-dahannya tampak sedikit transparan, seolah bergetar di batas realitas. Ketuk si burung pelatuk sudah menyerah dan kini meringkuk nyaman di dalam kantong terpal Pak Aglis, sesekali mengeluarkan bunyi *tuk* pelan dalam tidurnya.
+
+Pak Aglis mengandalkan palu kecilnya sekarang, bukan untuk mencari resonansi, tapi sebagai tongkat bantu. Setiap langkah terasa berat. Biskuit kelapanya sudah habis, tergantikan oleh lumut bercahaya yang rasanya aneh tapi memberikan energi (dan efek samping berupa keinginan mendadak untuk berfotosintesis). Ia mulai berbicara pada palunya. "Sedikit lagi, Palu Kawan. Kita hampir sampai pada puncak kejayaan... atau setidaknya puncak pohon."
+
+Dan akhirnya, setelah perjuangan yang terasa seperti selamanya (atau setidaknya tiga minggu menurut kalender darurat yang ia coret-coret di daun lebar), ia mencapainya. Puncak Pohon Angkasa Raya bukanlah puncak runcing seperti gunung, melainkan sebuah plato luas yang ditutupi oleh lapisan daun keemasan yang lembut. Di tengah plato itu, terdapat sebuah struktur aneh: sarang raksasa yang terbuat dari ranting, kabel bekas, potongan logam, dan berbagai benda berkilauan lainnya.
+
+Di tengah tumpukan harta karun burung itu—di antara sendok garpu perak, koin kuno, bola kristal mainan, dan beberapa penghargaan Plakat Genteng Kehormatan lain (yang membuat Pak Aglis sedikit curiga)—tergeletak sebuah genteng. Warnanya terakota yang begitu dalam, bentuknya melengkung sempurna, permukaannya halus berkilauan seolah dilapisi debu bintang. Tidak salah lagi, inilah Genteng Nirvana Sempurna!
+
+Saat Pak Aglis merangkak mendekat dengan air mata haru (atau mungkin hanya karena iritasi udara tipis), terdengar suara dengungan familiar. Sebuah zeppelin pribadi berwarna ungu cerah dengan logo "Pompidou Botanical & Structural Solutions" muncul dari balik awan tipis. Profesor Pompidou, mengenakan jas lab putih bersih dan kacamata berlapis emas, melayang turun menggunakan tangga tali.
+
+"Aglis! Aku tahu kau akan kemari!" seru Profesor Pompidou, suaranya menggema aneh di udara tipis. "Tapi kau salah besar! Bukan genteng itu! Rahasianya ada pada..." Ia menunjuk ke arah kulit kayu pohon di tepi plato. "...kulit kayu Puncak ini! Lihat teksturnya! Rasakan gradien termalnya! Ini bisa merevolusi sistem pendingin ruangan!"
+
+Tepat saat kedua pria itu bersiap memulai perdebatan sengit tentang superioritas genteng versus kulit kayu, seekor Burung Kutilang Pengkilap mendarat di sarangnya. Ia memiringkan kepalanya, melihat Pak Aglis yang hampir menyentuh gentengnya, lalu melihat Profesor Pompidou yang antusias mengelus kulit kayu. Dengan gerakan cepat, burung itu mencengkeram Genteng Nirvana Sempurna dengan cakarnya, mengepakkan sayap biru metaliknya, dan terbang melesat ke angkasa yang semakin tipis, genteng itu berkilauan tertimpa sinar matahari yang aneh di ketinggian itu.
+
+## Kepulangan yang Berbeda (atau Mungkin Sama Saja)
+
+Pak Aglis dan Profesor Pompidou hanya bisa terdiam, menatap ke arah burung dan genteng yang menghilang. Keheningan pecah oleh bunyi *tuk* pelan dari kantong Pak Aglis. Ketuk si burung pelatuk terbangun.
+
+Setelah beberapa saat yang canggung, Profesor Pompidou mengangkat bahu. "Yah, setidaknya aku masih punya sampel kulit kayu ini," katanya sambil memasukkan beberapa serpihan ke dalam tabung reaksi. Ia menaiki tangga talinya kembali ke zeppelin. "Mau tumpangan turun, Aglis? Perjalanan turun biasanya lebih membosankan."
+
+Pak Aglis memandang berkeliling sarang burung itu. Ada banyak benda berkilauan. Ada juga beberapa genteng biasa, mungkin jatuh dari atap-atap rumah di bawah dan dibawa ke sini oleh si burung. Salah satunya memiliki warna terakota yang cukup bagus, meskipun tidak seistimewa yang tadi. Ia mengambilnya, membersihkannya dengan ujung terpalnya, dan menimbangnya di tangan. Rasanya pas.
+
+"Tidak, terima kasih, Profesor," jawab Pak Aglis. "Saya rasa saya akan menikmati perjalanan turun. Ada beberapa teori sudut kemiringan dahan yang ingin saya uji."
+
+Perjalanan turun terasa lebih cepat, meskipun sama absurdnya. Ia menyapa kembali Lumut Filsuf (yang kini mendebatkan apakah ketiadaan Genteng Nirvana Sempurna di puncak justru membuktikan keberadaannya secara konseptual), melambaikan tangan pada Keturunan Pengamat Awan (yang membalas dengan yodel yang terdengar seperti "semoga perjalananmu datar"), dan berhasil menghindari pos pemeriksaan Tupai Birokrat dengan berpura-pura menjadi bagian dari pohon.
+
+Ketika akhirnya ia sampai kembali di Kota Udara Gantung, ia disambut dengan keheranan dan sedikit kelegaan. Ia tidak membawa Genteng Nirvana Sempurna, tetapi ia membawa genteng terakota biasa yang ia temukan di sarang burung. Ia memasangnya dengan hati-hati di sudut atap rumahnya yang sedikit kosong. Klik. Pas sempurna.
+
+Apakah hidupnya berubah? Sulit dikatakan. Suhu ruangannya masih terasa sama. Tagihan listriknya tidak turun. Kaus kakinya masih sering hilang. Tapi setiap pagi, saat ia menyeruput kopinya di balkon, matanya tertuju pada genteng baru itu. Ia tidak lagi melihatnya sebagai objek biasa. Ia melihatnya sebagai suvenir dari perjalanan absurd ke puncak dunia, sebuah pengingat bahwa kadang-kadang, pencarian itu sendiri lebih menarik daripada tujuannya. Atau mungkin, ia hanya sangat, sangat menyukai genteng itu. Yang jelas, obsesinya belum hilang, hanya sedikit berubah fokus. Besok, mungkin ia akan mulai mengukur sudut kemiringan semua genteng di Dahan Sisi Barat nomor 7. Dengan palu kecilnya, tentu saja.
+
+---
+**Illustration:** "An eccentric old man in a bright orange tarp suit with 'JOSS!' written on the back, using climbing boots covered in chewing gum, precariously climbing the impossibly thick trunk of a colossal tree that reaches into the clouds. Below him, tiny houses cling to giant branches. Around him, philosophical moss patches glow faintly, and a bureaucratic squirrel in a tiny vest demands paperwork. In the distance, a slightly translucent branch shimmers."

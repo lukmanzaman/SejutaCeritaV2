@@ -1,0 +1,46 @@
+# Raja Gusar Minyak Menggusur
+
+## Singgasana yang Terlalu Sensitif dan Krisis Nasional yang Licin
+
+Kerajaan Kecap Manis Raya adalah entitas geografis yang agak membingungkan. Posisinya terjepit di antara Pegunungan Kerupuk yang renyahnya legendaris (dan berbahaya saat longsor) dan Sungai Soda Gembira yang buihnya konon bisa membuat ikan lele bernyanyi opera (meskipun belum ada saksi mata yang kredibel). Kerajaan ini dipimpin oleh Baginda Armand Yang-Agak-Nyaman, seorang penguasa yang tingkat kepeduliannya terhadap kesejahteraan rakyat berbanding terbalik dengan obsesinya pada kenyamanan posteriornya saat bersemayam di singgasana.
+
+Singgasananya, yang dikenal sebagai 'Mahkota Kenyamanan Edisi Deluxe Berlapis Beludru Angsa Himalaya', bukanlah sekadar kursi besar berkilauan. Oh, tidak. Itu adalah mahakarya teknik hidrolik presisi tinggi yang dirancang oleh seorang insinyur jam kukuk Swiss yang sedang mengalami krisis paruh baya. Sistem pelumas otomatisnya membutuhkan fluida dengan spesifikasi yang sangat, sangat spesifik: Minyak Goreng 'Mentari Pagi Extra Virgin Grade AAA Super Plus'. Bukan sembarang minyak jelantah, tentu saja. Minyak ini memiliki viskositas yang pas untuk meredam setiap getaran mikro akibat dengkuran Baginda saat rapat kabinet, dan titik didihnya cukup tinggi untuk menahan panas yang dihasilkan oleh sistem pemanas kursi terintegrasi (yang sering disetel maksimal bahkan saat musim kemarau).
+
+Masalahnya dimulai pada suatu Selasa pagi yang cerah dan penuh aroma bunga melati (yang ternyata berasal dari pabrik pengharum ruangan di seberang istana). Pasokan 'Mentari Pagi Extra Virgin Grade AAA Super Plus' mengering. Lenyap. Hilang dari peredaran seperti kaus kaki kiri di mesin cuci. Akibatnya, 'Mahkota Kenyamanan' mulai mengeluarkan suara-suara protes yang tidak menyenangkan. Awalnya hanya desisan samar, lalu berkembang menjadi deritan menyayat hati, dan puncaknya adalah bunyi 'KREEEEEK-GROOOOK!' yang memilukan setiap kali Baginda mencoba menyesuaikan posisi duduknya. Ini bukan sekadar ketidaknyamanan; ini adalah bencana nasional berskala singgasana. Baginda menjadi gusar, mudah marah, dan menolak menandatangani dekrit apa pun (termasuk persetujuan anggaran untuk perbaikan irigasi sawah yang sudah tiga tahun jebol) sampai singgasananya kembali mulus seperti pantat bayi lumba-lumba.
+
+## Pahlawan Dadakan dan Sumber Minyak yang Aneh
+
+Perdana Menteri Purnomo, seorang pria yang kadar keringatnya bisa mengisi akuarium kecil dalam satu jam, panik bukan kepalang. Rapat darurat digelar di Ruang Oval Istana (yang sebenarnya berbentuk segi delapan karena arsiteknya salah membaca denah). Di tengah perdebatan sengit tentang kemungkinan mengganti minyak dengan margarin cair atau lendir bekicot, pintu ruangan terbuka dan masuklah Barnaby Kliwon.
+
+Barnaby adalah petugas arsip junior di Departemen Penomoran Dokumen Tidak Penting. Ia sedang mencari ruang fotokopi yang menurut rumor legendaris terletak di suatu tempat di sayap barat istana. Melihat sosok linglung dengan setumpuk map bertuliskan 'Risalah Rapat Komite Penamaan Ulang Gang Buntu Tahun 1987', PM Purnomo yang putus asa mendapat ilham (atau mungkin hanya kelelahan). "Anda!" serunya, menunjuk Barnaby. "Anda terlihat... cakap! Ya, sangat cakap! Saya menunjuk Anda sebagai Utusan Khusus Kerajaan Urusan Kelangkaan Minyak Goreng Strategis!"
+
+Sebelum Barnaby sempat menjelaskan bahwa kualifikasi tertingginya adalah memenangkan lomba makan kerupuk tingkat RT tiga tahun berturut-turut, ia sudah diberi jubah kebesaran (yang kebesaran), selembar peta (yang digambar tangan oleh keponakan PM Purnomo dan lebih mirip coretan spageti), dan tugas mulia: menemukan sumber 'Mentari Pagi Extra Virgin Grade AAA Super Plus'.
+
+Investigasi kilat (yang melibatkan interogasi terhadap pedagang pasar gelap dan analisis mendalam remah-remah di dasar botol minyak terakhir) mengungkap fakta mencengangkan. Satu-satunya produsen minyak ajaib itu adalah Komunitas Pertapa Siul Sunyi, sekelompok individu eksentrik yang mendiami biara reyot di puncak Gunung Merica Bubuk. Yang lebih aneh, mereka tidak menggunakan minyak itu untuk menggoreng tempe atau menumis kangkung. Mereka menggunakannya secara eksklusif untuk melumasi engsel pintu kuil utama mereka, yang terbuat dari—konon—tulang rusuk ikan paus megalodon prasejarah yang secara misterius terdampar di puncak gunung ribuan tahun lalu. Mengapa? Tidak ada yang tahu. Para pertapa ini berkomunikasi hanya lewat siulan merdu dan kedutan alis yang rumit.
+
+## Perjalanan Penuh Rintangan dan Teka-Teki Absurd
+
+Maka dimulailah perjalanan Barnaby Kliwon, sebuah epope yang lebih banyak diisi kesialan daripada kepahlawanan. Ia salah naik kereta kuda yang membawanya ke perkebunan tebu, di mana ia disangka mata-mata dari pabrik gula pesaing. Ia tersesat selama dua hari di Hutan Jamur Kuping Raksasa, bertahan hidup dengan memakan lumut dan berdebat sengit dengan seekor tupai tentang arah mata angin (tupai itu menang). Puncaknya, ia hampir diadopsi oleh keluarga berang-berang ramah yang bersikeras bahwa ia adalah Paman Bebrinius mereka yang hilang ingatan setelah insiden arung jeram yang melibatkan buah durian.
+
+Dengan pakaian compang-camping dan semangat yang menipis seperti adonan martabak tipis, Barnaby akhirnya mencapai puncak Gunung Merica Bubuk. Biara itu tampak seperti tumpukan batu yang dilempar oleh raksasa yang sedang bosan. Ia disambut oleh keheningan yang hanya dipecah oleh siulan burung dan... siulan para pertapa. Pemimpin mereka, seorang pria keriput dengan alis yang bisa menari jaipong, dikenal sebagai Guru Waskita Angin.
+
+Melalui serangkaian siulan melodis dan gerakan tangan yang membingungkan (yang diterjemahkan oleh seorang murid pertapa junior yang diam-diam belajar bahasa isyarat dari serial TV), Guru Waskita Angin setuju memberikan minyak berharga itu. Namun, ada syaratnya. Barnaby harus menjawab Teka-Teki Agung Pintu Megalodon: "Aku punya detak tapi tak punya jantung, punya wajah tapi tak bisa cemberut. Apakah aku?"
+
+Barnaby, yang otaknya sudah sekacau telur orak-arik akibat kelelahan dan kelaparan, menatap kosong ke arah pintu tulang ikan paus itu. Ia bergumam pada dirinya sendiri, mencoba mengingat sarapan terakhirnya. "Mungkin... mungkin roti bakar? Atau... jam dinding rusak di kantor? Yang bunyinya 'tik... tok... aneh'?"
+
+Tiba-tiba, semua pertapa bersiul serempak dengan nada tinggi penuh kekaguman. Guru Waskita Angin mengedipkan alisnya tiga kali—tanda persetujuan tertinggi. Ternyata, jawaban yang benar adalah "Jam dinding rusak". Barnaby, tanpa sengaja, telah memecahkan teka-teki paling sakral mereka. Sebagai hadiah, ia diberi satu jeriken kecil berisi 'Mentari Pagi Extra Virgin Grade AAA Super Plus'. Jeriken itu, entah kenapa, berbentuk persis seperti bebek karet kuning untuk mandi.
+
+## Kembalinya Sang Pahlawan (Secara Tidak Sengaja) dan Klimaks yang Licin
+
+Barnaby kembali ke Kerajaan Kecap Manis Raya, disambut bak pahlawan perang. Padahal satu-satunya pertempuran yang ia menangkan adalah melawan rasa kantuk saat presentasi Guru Waskita Angin tentang filosofi siulan. Jeriken bebek karet itu diarak menuju 'Mahkota Kenyamanan'.
+
+Dengan upacara khidmat, minyak dituangkan ke dalam mekanisme singgasana. Namun, karena desain leher jeriken bebek yang ergonomisnya diragukan, sebagian minyak muncrat dan tumpah ke lantai marmer aula utama, tepat di depan singgasana. Saat Baginda Armand Yang-Agak-Nyaman melangkah maju dengan senyum puas untuk menduduki kembali tahtanya yang kini senyap, kakinya menginjak genangan minyak itu.
+
+Apa yang terjadi selanjutnya akan dicatat dalam sejarah Kerajaan Kecap Manis Raya sebagai 'Insiden Peluncuran Kerajaan'. Baginda meluncur tak terkendali melintasi aula, berputar anggun seperti atlet seluncur es, sebelum akhirnya berhenti dengan menabrak tumpukan dokumen berjudul 'Proposal Pajak Progresif untuk Kepemilikan Bebek Karet Berlebih'.
+
+Alih-alih murka, Baginda malah tertawa terbahak-bahak. "Luar biasa!" serunya. "Sensasi meluncur ini jauh lebih menyenangkan daripada duduk kaku di kursi itu! Purnomo, perintahkan agar seluruh lantai aula ini dilapisi 'Mentari Pagi Extra Virgin Grade AAA Super Plus' secara permanen! Aku ingin bisa meluncur dari ruang kerja ke ruang makan!"
+
+Krisis minyak goreng pun berakhir, digantikan oleh krisis nasional baru: kelangkaan akut kain pel dan meningkatnya insiden pejabat istana yang terpeleset saat rapat. Barnaby Kliwon? Ia dipromosikan menjadi 'Kepala Urusan Pelumasan Lantai dan Manajemen Traksi Kerajaan', sebuah jabatan yang membuatnya semakin bingung, tetapi setidaknya memberinya akses tak terbatas ke arsip peta ruang fotokopi. Dunia, tampaknya, bekerja dengan cara yang licin dan misterius.
+
+---
+**Illustration:** "A king in regal attire, but looking slightly undignified, comically sliding uncontrollably across a very shiny palace hall floor that's clearly coated in oil. He's heading towards a large pile of official documents, while his panicked prime minister slips in the background. A small, yellow, rubber-duck-shaped oil can lies discarded near the throne."

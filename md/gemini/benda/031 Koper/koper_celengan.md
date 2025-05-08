@@ -1,0 +1,44 @@
+# Misteri Bagasi Berpigmen Merah Muda
+
+## Sebuah Akuisisi Penting dan Seekor Babi
+
+Barnaby Buttercup bukanlah tipe orang yang Anda undang ke pesta makan malam, kecuali Anda kekurangan tamu yang bisa diajak bicara tentang pola jamur pada ubin kamar mandi atau sejarah singkat penjepit kertas. Namun, dalam hal mengenali potensi tersembunyi pada barang-barang yang oleh orang waras disebut sampah, Barnaby adalah seorang maestro. Penemuan terbarunya adalah sebuah koper. Bukan sembarang koper, melainkan sebuah spesimen gagah berwarna merah muda pudar yang terbuat dari bahan yang diklaim penjualnya sebagai kulit badak imitasi—sebuah konsep yang cukup membingungkan untuk direnungkan saat macet di lampu merah. Koper ini didapatkannya dari obral garasi seorang wanita tua bermata juling yang bersumpah—sembari mengacungkan sendok garpu bengkok—bahwa koper itu pernah menjadi milik pribadi Elvis Presley saat sang Raja menyamar sebagai tukang ledeng di Idaho. Barnaby, tentu saja, percaya sepenuhnya.
+
+Duduk dengan anggun di atas mahakarya merah muda ini, seolah-olah sedang mengawasi wilayah kekuasaannya yang baru, adalah Percy. Percy bukan anjing penjaga atau alarm anti-maling canggih. Percy adalah celengan keramik berbentuk babi hutan, lengkap dengan taring mengkilap yang dilapisi sesuatu yang Barnaby yakini sebagai emas 24 karat (meskipun lebih mirip cat kuku murahan). Bagi Barnaby, Percy bukan sekadar wadah koin receh; dia adalah pendengar setia, penasihat keuangan diam-diam, dan satu-satunya makhluk di apartemennya yang tidak mengeluh ketika Barnaby berlatih pidato penerimaan Nobel Fiksi untuk kategori "Kolektor Paling Berdedikasi". Hampir setiap malam, Barnaby akan berbagi renungan mendalam dengan Percy, mulai dari fluktuasi harga perangko langka bergambar alpaka hingga teori konspirasi bahwa kaus kakinya secara sistematis diculik oleh mesin cuci.
+
+## Tamu Tak Diundang dengan Tujuan Meragukan
+
+Ketenangan domestik Barnaby yang rapuh segera terusik. Sore itu, bel pintunya berbunyi dengan nada mendesak yang biasanya hanya diasosiasikan dengan petugas pajak atau salesman ensiklopedia keliling yang sangat gigih. Di depan pintu berdiri seorang pria berkumis lebat yang memperkenalkan diri sebagai "Dave"—nama samaran yang sangat orisinal untuk seseorang yang jelas-jelas memancarkan aura pensiunan mata-mata bernama asli Fitzwilliam Featherstonehaugh III. "Dave" atau Fitzwilliam ini, dengan tatapan menusuk yang bisa membuat sendok teh bengkok, langsung menunjuk ke arah koper merah muda. "Itu," katanya dengan suara serak penuh konspirasi, "Apakah itu Koper XJ-7?"
+
+Barnaby, yang lebih familier dengan kode katalog barang antik daripada kode mata-mata, hanya bisa mengerjap. "Ini... ini koper Elvis-tukang-ledeng," jawabnya hati-hati.
+
+Fitzwilliam mendengus. "Omong kosong. Di dalamnya ada mikrofilm. Resep acar mentimun rahasia Nenek Mildred. Senjata pemusnah massal kuliner terhebat yang pernah ada! Saya harus mengamankannya sebelum jatuh ke tangan… Serikat Pencinta Lobak!"
+
+Sebelum Barnaby sempat memproses ancaman lobak global, muncul sosok kedua di ambang pintu. Seorang wanita berpenampilan tegas dengan bros berbentuk celengan babi mini di kerahnya. "Permisi," katanya dengan nada yang menyiratkan bahwa permisi adalah formalitas yang tidak perlu, "Saya Esmeralda Pinchbeck dari Serikat Pelestari Celengan Bersejarah. Kami mendapat laporan tentang spesimen pra-revolusi industri yang sangat langka di alamat ini." Matanya tidak tertuju pada koper, melainkan terpaku pada Percy dengan intensitas seorang ahli permata yang menemukan berlian di tumpukan kerikil. "Ah, glasir Swedia abad ke-17, jika saya tidak salah lihat! Sungguh menakjubkan!"
+
+Dan seolah kerumunan di apartemen sempit Barnaby belum cukup absurd, seorang pria berseragam pos muncul, terengah-engah. "Paket mencurigakan!" serunya, menunjuk koper. "Saya Norman dari Kantor Pos Cabang Lorong Buntu. Menurut peraturan nomor 8 ayat 4C tentang Benda Asing Berpotensi Mengganggu Keseimbangan Ekosistem Perangko Lokal, saya perlu memeriksa isi koper ini untuk klasifikasi bea cukai antar-rukun tetangga!"
+
+## Eskalasi Absurditas di Ruang Tamu
+
+Ruang tamu Barnaby yang biasanya tenang kini berubah menjadi medan pertempuran verbal yang kacau. Fitzwilliam bersikeras tentang mikrofilm acar dan ancaman lobak. Esmeralda mengoceh tentang teknik pembakaran keramik Dinasti Ming yang mungkin diaplikasikan pada Percy. Norman mengacungkan formulir berlapis tiga, menuntut informasi tentang "negara asal" koper (apakah Idaho dihitung sebagai negara asing?). Dan Barnaby, terjebak di tengah-tengah, mencoba membela nilai sentimental koper Elvis-tukang-ledeng sambil sesekali melirik cemas ke arah Percy, seolah takut celengan itu akan tiba-tiba memutuskan untuk kabur mencari kehidupan yang lebih tenang.
+
+Situasi memanas ketika Fitzwilliam mencoba meraih koper, dihadang oleh Norman yang mengutip peraturan tentang jarak aman dari paket tak dikenal, sementara Esmeralda berusaha "menyelamatkan" Percy dari "lingkungan yang tidak kondusif". Dalam kekacauan itu, Percy nyaris terjatuh dari singgasananya di atas koper. Saat terhuyung, terdengar bunyi *klonengan* yang aneh dari dalam perut keramiknya – bunyi yang tidak seperti gemerincing koin biasa, lebih mirip... dentingan sendok garpu yang malu-malu. Detail ini, tentu saja, terlewatkan oleh semua orang yang terlalu sibuk berdebat tentang hal-hal yang jauh lebih tidak penting.
+
+## Pembukaan yang Mengecewakan dan Penemuan yang Lebih Mengecewakan Lagi
+
+Setelah adu argumen yang melibatkan ancaman penggunaan sendok sup antik sebagai senjata dan perdebatan sengit mengenai apakah kulit badak imitasi bisa didaur ulang, akhirnya disepakati untuk membuka koper tersebut. Dengan napas tertahan (Fitzwilliam membayangkan acar, Esmeralda membayangkan ketenangan, Norman membayangkan formulir yang terisi lengkap, Barnaby membayangkan validasi), koper itu dibuka.
+
+Isinya sungguh... antiklimaks. Tidak ada mikrofilm. Tidak ada cetak biru. Hanya ada satu kaus kaki bergaris hijau-ungu yang jelas-jelas kehilangan pasangannya, sebuah brosur liburan usang ke pantai Skegness dari tahun 1987, dan secarik kertas catatan berbunyi: "Pinjam shampo anti-ketombe ya - Salam, Brenda."
+
+Keheningan menyelimuti ruangan. Fitzwilliam menggerutu tentang intelijen yang salah dan betapa acar Nenek Mildred kini mungkin sudah jatuh ke tangan musuh bebuyutan mereka, Klub Penggemar Selada Air. Norman menatap formulirnya dengan putus asa, bingung bagaimana mengklasifikasikan "kaus kaki yatim piatu" dan "nostalgia pantai era 80-an". Esmeralda, anehnya, tampak lega; fokus utamanya, Percy, masih utuh dan aman dari potensi kerusakan akibat perebutan koper.
+
+## Percy Mengungkap Semuanya Secara Tidak Sengaja
+
+Barnaby, dilanda kekecewaan mendalam karena kopernya ternyata tidak menyimpan rahasia Elvis sama sekali (bahkan tidak ada resep sandwich selai kacang), tanpa sengaja menyenggol Percy dalam gerakan putus asa. Celengan babi hutan bergigi emas itu terjun bebas ke lantai dengan bunyi "PRAAANG!" yang memilukan, pecah menjadi serpihan-serpihan keramik.
+
+Namun, yang keluar dari reruntuhan Percy bukanlah koin receh yang berlimpah atau permata tersembunyi. Yang ada hanyalah segulung kertas kecil, diikat dengan pita merah muda yang juga pudar. Dengan tangan gemetar, Barnaby membukanya. Itu bukan peta harta karun, bukan formula rahasia, bukan pula surat wasiat dari kerabat jauh yang kaya raya. Itu adalah daftar rinci utang cucian Barnaby selama lima tahun terakhir kepada Ibu Kosnya, Nyonya Higgins, yang terkenal galak. Rupanya, Barnaby menyembunyikan bukti keuangannya yang memalukan di tempat terakhir yang akan dicari siapa pun: di dalam celengan babi hutan kesayangannya. Gigi emas Percy? Ternyata hanya lapisan cat emas murahan yang mulai mengelupas di beberapa bagian.
+
+Fitzwilliam, Esmeralda, dan Norman saling pandang, lalu perlahan mundur dari apartemen itu dengan ekspresi wajah yang merupakan campuran antara kebingungan, kelegaan, dan sedikit rasa jijik. Barnaby ditinggal sendirian, menatap nanar pada pecahan Percy dan daftar utangnya yang kini terungkap. Misteri terbesar dalam hidupnya kini bukanlah isi koper merah muda atau nasib acar Nenek Mildred, melainkan pertanyaan yang jauh lebih mendesak: di mana, oh di mana, dia meletakkan pasangan kaus kaki hijau-ungu itu?
+
+---
+**Illustration:** "A chaotic living room scene: a man resembling a retired spy (Fitzwilliam) holding a cucumber defensively, a stern woman (Esmeralda) clutching ceramic shards of a piggy bank protectively, a flustered postman (Norman) tangled in official forms, and a bewildered man (Barnaby) staring blankly at a long laundry bill that spilled from the broken piggy bank next to a faded pink suitcase containing only one striped sock and an old travel brochure. The style should be quirky, cartoonish, and slightly absurd, reminiscent of British humour illustrations."

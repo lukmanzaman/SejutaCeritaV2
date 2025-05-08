@@ -1,0 +1,60 @@
+# Kegemparan Kepala Berdesis di Distrik Batu Keras
+
+Ibu Medusa, seorang wanita paruh baya dengan masalah rambut yang agak lebih rumit dari sekadar ketombe atau ujung bercabang, menyesap teh melatinya dengan hati-hati. Ular-ular di kepalanya, yang hari ini tampak sangat gelisah, bergoyang-goyang dengan ritme yang tidak sinkron, beberapa mendesis pelan, yang lain mencoba menggigit cangkir porselen bermotif bunga Krisan miliknya. Masalahnya bukan pada penampilan – ia sudah lama berdamai dengan fakta bahwa topi adalah aksesori yang mustahil – tetapi pada hobi baru kolektif ular-ularnya: mengebor. Bukan mengebor dalam artian metaforis tentang pertanyaan sulit, tapi mengebor secara harfiah. Ke dalam apa saja.
+
+## Bab Satu: Diagnosa Mengejutkan dan Bonsai yang Merana
+
+Semuanya dimulai tiga minggu lalu. Awalnya hanya satu ular, si nomor tujuh dari kiri (Ibu Medusa menomori mereka untuk kemudahan administrasi rumah tangga), yang secara tak sengaja mengebor lubang kecil di sandaran sofa beludru hijaunya saat ia sedang asyik menonton sinetron "Asmara di Kebun Singkong". Ibu Medusa mengiranya hanya insiden tunggal, mungkin ularnya sedang stres karena alur cerita yang terlalu berbelit. Namun, keesokan harinya, lima ular lain ikut-ikutan. Meja kopi mahoni warisan neneknya kini memiliki pola lubang acak yang artistik secara tidak sengaja. Lantai parketnya menyerupai papan permainan congklak raksasa. Puncaknya adalah ketika Pak Sentot, tetangga sebelah rumah yang terkenal fanatik dengan tanaman hiasnya, datang menggedor pintu dengan wajah merah padam, membawa pot berisi Bonsai Ginseng Juara Nasional Kategori "Akar Paling Filosofis" miliknya, yang batangnya kini memiliki lubang seukuran jari kelingking tepat di tengah.
+
+"Ibu Medusa!" seru Pak Sentot, suaranya bergetar karena marah dan mungkin sedikit takut (ular-ular Ibu Medusa memang punya reputasi), "Ini sudah keterlaluan! Bonsai saya! Pusaka keluarga! Sekarang jadi mirip seruling!"
+
+Ibu Medusa, sambil menenangkan ular-ularnya yang mulai mendesis defensif (terutama si nomor tiga belas, yang memang terkenal provokator), hanya bisa meminta maaf sebesar-besarnya. Ia tahu ia harus segera mencari solusi. Kunjungan ke dokter spesialis reptil eksotis hanya menghasilkan diagnosis "Sindrom Rambut Ular Liar Stadium Pengeboran Akut" dan resep vitamin D dosis tinggi yang sama sekali tidak membantu. Salon kecantikan ular? Ide itu langsung ia coret setelah membayangkan potensi kekacauan dan tuntutan hukum. Pilihannya tinggal satu: memanggil ahli yang terbiasa berurusan dengan pengeboran.
+
+## Bab Dua: Kedatangan Pak Bor dan Alat Beratnya
+
+Pak Bor Tanah, pemilik tunggal sekaligus operator utama perusahaan "Jasa Bor Sumur & Misteri Bawah Tanah Batu Keras", tiba keesokan paginya dengan truk pikap butut yang mengangkut sebuah mesin bor tanah raksasa yang tampak lebih cocok untuk proyek konstruksi skala masif daripada masalah domestik Ibu Medusa. Nama mesin itu, tertulis dengan cat merah menyala yang sedikit terkelupas di sisinya, adalah "Bor Tanah Legendaris Model Halilintar 7000". Pak Bor sendiri adalah pria kurus berkumis tebal dengan tatapan mata yang seolah sudah melihat segala jenis lapisan tanah dan keanehan di bawahnya. Ia tampak sedikit bingung ketika Ibu Medusa menjelaskan masalahnya.
+
+"Jadi... Ibu ingin saya mengebor... ular?" tanya Pak Bor, menggaruk kepalanya yang tidak gatal, topi proyeknya sedikit miring. "Biasanya saya berurusan dengan batu cadas, lapisan akuifer, kadang-kadang fosil kerang purba yang ngotot tidak mau minggir. Ini... baru."
+
+"Bukan mengebor ularnya, Pak," jelas Ibu Medusa sabar, sambil mengelus salah satu ular yang mencoba menjilat gagang pintu. "Tapi mengendalikan keinginan mengebor mereka. Mungkin Bapak bisa... menyalurkan energi bor mereka? Atau memberi semacam *treatment* pada ujung ekor mereka yang kini berfungsi seperti mata bor mini?"
+
+Pak Bor berpikir sejenak, mengamati ular-ular yang bergerak-gerak resah di kepala Ibu Medusa. Ia adalah seorang profesional. Tantangan adalah bagian dari pekerjaannya. Lagipula, rumor aneh yang sesekali beredar di Kota Batu Keras tentang mesin Halilintar 7000 miliknya yang konon pernah secara tidak sengaja menemukan peradaban kurcaci taman bawah tanah (ia selalu menyangkalnya, tentu saja, meskipun ia menyimpan satu sekop mini berlapis emas di gudangnya 'untuk kenang-kenangan') membuatnya merasa sedikit siap menghadapi hal-hal di luar nalar. Mungkin ini hanya variasi geologis yang belum tercatat.
+
+"Baiklah," kata Pak Bor akhirnya, "Saya akan coba. Tapi saya tidak bisa memberi garansi. Spesifikasi ular tidak ada dalam manual Halilintar 7000."
+
+Ia mulai menurunkan mesin bor raksasanya dengan hati-hati, sementara Ibu Medusa berusaha keras menenangkan ular-ularnya yang tampak terbagi dua: sebagian terlihat antusias dengan kehadiran mesin besar itu, sebagian lagi mendesis ketakutan dan mencoba bersembunyi di balik telinga Ibu Medusa. Si Desis Protes, ular nomor dua puluh satu yang terkenal kritis, mulai mengeluarkan rangkaian desisan panjang yang menurut terjemahan bebas Ibu Medusa berarti, "Ukuran mata bornya tidak sesuai standar keamanan reptil! Di mana sertifikasi SNI-Ular?"
+
+## Bab Tres: Gel Ajaib dan Kopi Luwak Cair yang Tak Terduga
+
+Sebelum Pak Bor memulai prosedur yang belum pernah terpikirkan sebelumnya ini, Ibu Medusa melakukan ritual perawatan rutinnya: mengoleskan *Gel Pengkilap Sisik Ular Cap Kobra* ke setiap ular di kepalanya. Ini adalah produk murah meriah yang ia beli di toko kelontong langganannya, Toko Serba Ada Pak Jenggot. Ia menyukainya karena membuat sisik ular-ularnya berkilau indah di bawah sinar matahari, meskipun kadang meninggalkan residu lengket yang aneh. Ia tidak tahu bahwa gel murah inilah yang akan menjadi katalisator peristiwa paling absurd dalam sejarah Kota Batu Keras, mengalahkan insiden festival layang-layang tahun lalu ketika layang-layang raksasa berbentuk tapir tersangkut di menara jam kota dan baru bisa diturunkan seminggu kemudian menggunakan derek pinjaman dari proyek pembangunan jembatan.
+
+Pak Bor menyalakan mesin Halilintar 7000. Raungan mesin dieselnya memecah keheningan pagi, membuat beberapa pot bunga di teras Ibu Medusa bergetar. Ia memilih mata bor terkecil yang ia punya, meskipun ukurannya masih sebesar lengan bawah orang dewasa. Rencananya adalah mengarahkan getaran frekuensi rendah dari mesin bor ke arah kepala Ibu Medusa (dari jarak aman, tentu saja), berharap resonansinya bisa "menenangkan" atau "menyetel ulang" impuls mengebor ular-ular tersebut. Ini murni teori berdasarkan pengalamannya menenangkan lapisan tanah yang rewel sebelum pengeboran sumur artesis.
+
+Saat getaran pertama dari Halilintar 7000 mencapai area kepala Ibu Medusa, sesuatu yang aneh terjadi. Gel Pengkilap Sisik Ular Cap Kobra mulai bereaksi. Ular-ular Ibu Medusa tidak menjadi tenang. Sebaliknya, mereka mulai bersinar! Bukan cahaya terang yang menyilaukan, tapi pendar hijau lembut yang berdenyut seirama dengan getaran mesin bor. Desisan mereka berubah menjadi dengungan harmonis yang aneh.
+
+"Pak Bor! Apa yang terjadi?" seru Ibu Medusa, sedikit panik tapi juga terpukau.
+
+"Saya... saya tidak yakin, Bu!" balas Pak Bor, sama bingungnya. "Ini tidak ada di buku manual! Atau di brosur gelnya!"
+
+Kemudian, secara serempak, semua ular di kepala Ibu Medusa mulai bergerak. Bukan mengebor secara acak, tapi dengan presisi yang menakutkan. Mereka mengarah ke bawah, ke lantai ruang tamu. Ujung ekor mereka, yang kini berfungsi sebagai mata bor mini berenergi aneh, mulai berputar cepat dan menembus lantai parket dengan mudah. Mereka tidak berhenti di situ. Mereka terus mengebor ke bawah, menembus pondasi rumah.
+
+Pak Bor refleks mematikan mesinnya. Tapi sudah terlambat. Proses itu sudah dimulai dan tampaknya memiliki momentumnya sendiri. Dengungan harmonis terus berlanjut, pendar hijau semakin terang. Tiba-tiba, dari lubang-lubang kecil yang tak terhitung jumlahnya di lantai, muncratlah cairan berwarna coklat gelap dengan aroma yang sangat khas dan... mahal.
+
+"Astaga!" pekik Ibu Medusa. "Ini... ini Kopi Luwak!"
+
+Bukan sembarang Kopi Luwak. Cairan itu kental, murni, dan beraroma surgawi. Rupanya, tepat di bawah rumah Ibu Medusa, terdapat sebuah reservoir subteranian alami berisi Kopi Luwak Cair kualitas premium yang belum pernah terpetakan sebelumnya. Entah bagaimana, kombinasi getaran Halilintar 7000, Gel Pengkilap Sisik Ular Cap Kobra, dan fisiologi unik ular-ular Ibu Medusa telah membuka akses ke harta karun kafein tersebut.
+
+## Bab Empat: Paten, Pasokan Seumur Hidup, dan Protes Berkelanjutan
+
+Kegemparan tentu saja terjadi. Berita tentang "Medusa Penghasil Kopi Luwak" menyebar lebih cepat dari diskon besar-besaran di Toko Serba Ada Pak Jenggot. Para ahli geologi, ahli biologi reptil, dan barista dari seluruh penjuru negeri berdatangan untuk menyaksikan fenomena tersebut. Ibu Medusa, dengan bantuan pengacara yang gesit (yang juga merupakan sepupu jauh Pak Sentot, menciptakan sedikit kecanggungan di awal), segera mematenkan "Metode Pengeboran Kopi Luwak Berbasis Rambut Ular Hibrida". Ia menjadi kaya mendadak, meskipun rumahnya kini memerlukan sistem drainase khusus untuk menampung aliran kopi yang konstan dari lantai ruang tamunya.
+
+Pak Bor Tanah mendapatkan ketenaran instan sebagai "Penemu Sumber Kopi Luwak Medusa" dan, sebagai kompensasi atas jasanya (dan kerahasiaan tentang insiden kurcaci taman yang mungkin atau mungkin tidak pernah terjadi), ia diberikan pasokan Kopi Luwak Cair seumur hidup langsung dari sumbernya. CV-nya kini mencantumkan keahlian unik: "Konsultasi Pengeboran Mitologis dan Eksplorasi Kafein Subteranian". Mesin Halilintar 7000 miliknya menjadi objek wisata dadakan.
+
+Bagaimana dengan ular-ularnya? Sindrom mengebor mereka tidak hilang, tetapi kini tersalurkan secara produktif. Mereka tampak lebih bahagia, sisik mereka berkilau sehat (Ibu Medusa beralih ke merek gel yang lebih mahal dan organik, untuk berjaga-jaga), dan mereka tampaknya menikmati status baru mereka sebagai produsen komoditas mewah. Kecuali Si Desis Protes, tentu saja. Ia masih sering terdengar mendesiskan keluhan tentang ukuran mata bor (meskipun sekarang mereka mengebor kopi, bukan furnitur) dan menuntut fasilitas spa khusus reptil sebagai bagian dari tunjangan karyawan.
+
+Pak Sentot, sang tetangga? Bonsai Ginsengnya memang tidak bisa kembali seperti semula, tapi lubang di batangnya kini menjadi fitur unik yang menarik perhatian kolektor seni surealis. Ditambah lagi, pasokan Kopi Luwak Cair gratis tanpa batas dari Ibu Medusa cukup efektif meredakan kekesalannya. Ia bahkan mulai bereksperimen membuat pupuk bonsai dari ampas kopi luwak.
+
+Kota Batu Keras, yang sudah terkenal aneh, kini memiliki ikon baru. Orang-orang mulai terbiasa melihat Ibu Medusa berjalan-jalan di taman dengan kepala yang terus-menerus meneteskan sedikit kopi (ia selalu membawa lap), sementara ular-ularnya berdengung puas. Narator cerita ini, yang mungkin hanya seorang pengamat acak atau mungkin Pak Bor sendiri yang sedang mengenang masa lalu sambil menyeruput kopi gratisnya, hanya bisa menyimpulkan bahwa batas antara mitos dan realitas, antara geologi dan biologi aneh, ternyata bisa ditembus semudah mengebor lantai parket dengan rambut ular yang diberi gel murah dan sedikit getaran mesin diesel. Dan terkadang, solusi paling absurd justru menghasilkan kopi terbaik.
+
+---
+**Illustration:** "A middle-aged Indonesian woman with dozens of small, green-glowing snakes for hair, each snake diligently drilling tiny holes into the living room floor from which dark, steaming liquid coffee is spurting out like mini-fountains. Beside her stands a thin man in a hard hat, looking bewildered at a giant, old-fashioned earth-drilling machine named 'Halilintar 7000'. The room has random drill holes in the furniture. One snake near the woman's ear looks particularly grumpy and argumentative."

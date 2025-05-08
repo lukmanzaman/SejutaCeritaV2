@@ -1,0 +1,46 @@
+# Manual Operasional Takdir Versi Dapur
+
+## Bab Satu: Di Mana Angka Tujuh Menginvasi Sarapan
+
+Barnabas Kusumonegoro, seorang pria yang namanya jauh lebih megah daripada apartemen studionya yang sempit, menjalani hidup dengan presisi yang biasanya hanya ditemukan pada pembuat jam tangan Swiss atau robot perakit bom. Setiap pagi adalah simfoni rutinitas: bangun pukul 06:17 (tidak sedetik pun lebih awal atau lambat), menyikat gigi dengan 77 gerakan vertikal dan 77 gerakan horizontal (pergantian kuadran mulut setiap 19.25 detik), dan menyeduh kopi dengan rasio air-ke-biji 16:1, suhu 93.7 derajat Celsius. Hidupnya adalah sebuah spreadsheet yang berjalan, rapi, terstruktur, dan terus terang, agak membosankan.
+
+Sampai suatu Selasa pagi yang cerah namun biasa saja. Saat sedang khusyuk mengukur 7 gram gula untuk kopinya (angka 7 mulai terasa signifikan hari itu, entah kenapa), selembar brosur kumal dari restoran pizza lokal yang entah bagaimana bisa menyelinap masuk di bawah pintunya, tertiup angin sepoi-sepoi dari jendela yang sedikit terbuka, dan mendarat tepat di atas tumpukan tagihan yang sudah ia kategorikan berdasarkan tingkat urgensi pembayaran. Di bagian belakang brosur itu, di bawah gambar pepperoni yang meragukan, tercetak horoskop harian. Barnabas bukan tipe orang yang percaya horoskop, ia lebih percaya pada data empiris dan probabilitas statistik. Tapi matanya terpaku pada satu kalimat di bawah zodiaknya (Capricorn, tentu saja): "Angka keberuntungan Anda hari ini adalah TUJUH. Kekayaan tak terduga menanti, kuncinya tersembunyi di antara perkakas dapur Anda."
+
+Barnabas mendengus. Omong kosong. Tapi kemudian ia melirik sendok gulanya. Tujuh gram. Ia melihat jam digital di microwave. 07:07. Kebetulan, tentu saja. Pasti. Namun, bagian otaknya yang biasanya didedikasikan untuk menghitung depresiasi aset tetap, kini mulai berputar liar. *Perkakas dapur?*
+
+## Bab Dua: Investigasi Forensik di Laci Sendok
+
+Siang itu, Barnabas pulang kerja lebih awal dengan alasan "audit internal mendadak pada sistem pencernaan". Kenyataannya, ia tidak bisa berhenti memikirkan perkakas dapur dan angka tujuh. Begitu tiba di apartemen, ia langsung menuju TKP: dapur mungilnya.
+
+Ia membuka laci pertama. Isinya: sendok, garpu, pisau mentega. Semua tampak normal, tidak ada aura keberuntungan yang terpancar. Ia mengambil sebuah garpu. Mencoba menusuk udara tujuh kali. Tidak terjadi apa-apa, kecuali tetangganya mungkin mendengar suara desisan aneh dari dinding sebelah. Ia mencoba mengkilapkan sendok teh dengan kain lap sebanyak tujuh kali tujuh kali. Hasilnya hanya sendok yang lebih mengkilap dan otot lengan yang sedikit pegal.
+
+Laci kedua: spatula, kocokan telur, saringan teh. Ia memutar-mutar spatula seperti majoret mabuk, menghitung sampai tujuh. Ia mengocok udara dengan kocokan telur, membayangkan sedang membuat meringue keberuntungan raksasa. Nihil.
+
+Laci ketiga, laci keramat yang jarang dibuka, tempat alat-alat aneh yang ia dapatkan sebagai hadiah atau bonus pembelian berakhir. Di sana, di bawah penjepit spageti yang tidak pernah ia mengerti cara kerjanya dan parutan keju berbentuk Menara Eiffel, tergeletak sebuah benda plastik kuning mencolok: pemisah kuning telur berbentuk ayam jago yang tampak konyol. Matanya melotot, paruhnya terbuka seolah sedang terkejut permanen. Barnabas mengambilnya dengan jijik. "Tidak mungkin benda ini," gumamnya. "Terlalu... *absurd*." Ia melemparkannya kembali ke laci. Fokusnya kini beralih pada panci presto barunya yang mengkilap – teknologi Jerman, pasti ini kuncinya! Ia memutuskan akan memasak rendang selama tepat 7 jam akhir pekan ini.
+
+## Bab Tiga: Serangkaian Kebetulan yang Meresahkan (dan Melibatkan Unggas Plastik)
+
+Hari-hari berikutnya, Barnabas mencoba mengintegrasikan angka tujuh dan perkakas dapurnya dengan cara yang semakin kreatif (atau putus asa). Ia minum tujuh gelas air setiap jam menggunakan gelas ukur khusus. Ia memotong roti menjadi tujuh irisan presisi dengan pisau keramiknya. Ia bahkan mencoba berkomunikasi dengan blendernya, bertanya apakah ia menyimpan rahasia keberuntungan (blender itu hanya berdengung sebagai jawaban, yang ditafsirkan Barnabas sebagai "mungkin").
+
+Anehnya, keberuntungan kecil mulai muncul, tapi selalu dalam situasi yang janggal dan tampaknya tidak berhubungan dengan usahanya yang terfokus pada panci presto atau pisau keramik. Suatu hari, ia tersandung kabel pengisi daya ponselnya, hampir jatuh terjengkang, tapi tangannya secara refleks meraih sesuatu di meja dapur untuk menahan diri. Sesuatu itu adalah si ayam pemisah kuning telur yang entah bagaimana bisa keluar dari lacinya. Saat ia bangkit, ia melihat selembar uang dua puluh ribu rupiah tergeletak di lantai yang sebelumnya tidak ada di sana. "Pasti karena aku tadi memikirkan angka 7 dengan sangat intens," pikirnya, mengabaikan peran si ayam plastik.
+
+Di lain waktu, ia sedang mencoba resep soufflé yang rumit (menggunakan tujuh butir telur, tentu saja). Karena frustrasi putih telurnya tidak mengembang sempurna, ia membanting kocokan telurnya ke meja. Kocokan itu memantul, menyenggol si ayam pemisah kuning telur, yang kemudian terjatuh ke lantai dan menggelinding ke bawah sofa. Saat Barnabas merangkak untuk mengambilnya, ia menemukan tiket lotre lama yang ia beli iseng beberapa bulan lalu. Penasaran, ia mengecek nomornya. Ia memenangkan hadiah hiburan – cukup untuk membeli tujuh bungkus mi instan rasa baru. "Luar biasa! Kekuatan visualisasi angka tujuh memang dahsyat!" serunya, sambil menendang pelan si ayam plastik kembali ke bawah sofa.
+
+Barnabas, dalam narasinya yang semakin tidak bisa diandalkan pada dirinya sendiri, terus menghubungkan setiap keberuntungan kecil ini dengan alat dapur yang "serius" – panci presto Jerman, pisau keramik Jepang, blender multi-kecepatan. Si ayam pemisah kuning telur hanyalah gangguan visual, artefak konyol dari masa lalu.
+
+## Bab Empat: Krisis Mayones dan Wahyu Berbentuk Ayam
+
+Puncaknya datang saat Barnabas mencoba membuat mayones buatan sendiri untuk mengesankan seorang kenalan kerja yang (menurut Barnabas) berpotensi menjadi investor untuk ide startup "aplikasi pengoptimalan jadwal menyikat gigi"-nya. Resepnya membutuhkan pemisahan tujuh kuning telur. Dengan gugup, ia mulai memecahkan telur. Tangan kanannya memegang telur, tangan kirinya... kosong. Alat pemisah telur biasanya? Oh, ia tidak punya yang *layak*.
+
+Dalam kepanikan, matanya liar mencari. Dan di sanalah ia, teronggok di sudut meja, si ayam pemisah kuning telur, menatapnya dengan mata plastiknya yang kosong namun seolah menghakimi. "Baiklah, baiklah!" desis Barnabas, meraih ayam itu. Dengan canggung, ia memecahkan telur pertama di atas kepala si ayam. Kuning telur tersangkut sempurna di wadah kepala ayam, sementara putih telurnya mengalir keluar melalui lubang-lubang di dasarnya. Satu. Dua. Tiga... Tujuh! Untuk pertama kalinya, alat itu berfungsi persis seperti seharusnya.
+
+Saat ia sedang mengocok kuning telur dan minyak dengan semangat (tepat tujuh puluh tujuh putaran per menit, tentu saja), teleponnya berdering. Itu kenalan kerjanya. "Barnabas," kata suara di seberang, "Maaf, pertemuan hari ini batal. Tapi ada kabar baik, proposal startup sikat gigimu itu... dewan direksi menyukainya! Mereka pikir idenya 'sangat tidak biasa tapi berpotensi jenius'. Mereka ingin bertemu minggu depan!"
+
+Barnabas terpaku. Ponsel hampir jatuh ke dalam adonan mayones. Ia menatap mangkuk, lalu menatap ayam pemisah kuning telur yang kini tergeletak di sampingnya, sedikit berlumuran putih telur. Mungkinkah...? Tidak. Pasti karena ia menggunakan minyak zaitun *extra virgin* impor. Atau karena ia memakai kemeja keberuntungannya (yang dicuci setiap 7 hari).
+
+Namun, sepotong kecil keraguan mulai menyelinap ke dalam benteng logikanya yang kokoh. Ia mengambil ayam plastik itu. Menimbangnya di tangan. Mungkin... mungkin saja horoskop di brosur pizza itu tidak sepenuhnya salah. Mungkin saja takdir memang beroperasi melalui cara-cara yang paling tidak masuk akal dan paling... dapur-sentris.
+
+Hidup Barnabas tidak serta merta berubah menjadi pesta pora dan hujan uang. Tapi ada pergeseran halus. Ia masih membuat spreadsheet, tapi sekarang ada kolom tambahan untuk "Interaksi Harian dengan Unggas Plastik Pemisah Telur". Ia masih menghitung langkah sikat giginya, tapi kadang ia sengaja melakukannya 76 atau 78 kali, hanya untuk melihat apa yang terjadi. Ayam pemisah kuning telur itu kini mendapat tempat terhormat di meja kerjanya, di sebelah kalkulator ilmiahnya. Ia masih tidak yakin *bagaimana* atau *mengapa*, tapi ia mulai curiga bahwa kunci menuju kekacauan indah bernama takdir mungkin memang berbentuk seperti ayam plastik murahan. Dan itu, entah bagaimana, terasa sangat membebaskan.
+
+---
+**Illustration:** "A slightly frazzled man in a very neat, almost sterile kitchen, nervously holding a cheap, bright yellow plastic chicken-shaped egg separator as if it's a sacred relic. Around him, other high-tech kitchen gadgets like a gleaming espresso machine and a fancy stand mixer look on judgmentally. A stray lottery ticket peeks out from under the sofa in the background, and a single, perfect mayonnaise swirls in a bowl on the counter. The overall mood is hilariously absurd and mundane at the same time."

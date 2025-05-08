@@ -1,0 +1,40 @@
+# Roda Gerigi Penentu Suhu Teh
+
+## Ruang Bawah Tanah yang Terlupakan (dan Mungkin Sebaiknya Tetap Begitu)
+
+Barnaby Pootle bukanlah tipe orang yang mencari petualangan. Petualangan cenderung melibatkan hal-hal seperti berlari, berkeringat, dan kemungkinan bertemu orang asing yang mungkin ingin meminjam uang atau, lebih buruk lagi, menanyakan arah. Posisi barunya sebagai "Koordinator Arsip Tingkat Rendah dan Pengawas Mekanisme Historis Sekunder" di Universitas St. Gnatius yang Agak Terlupakan terdengar cukup aman. Setidaknya, sampai ia ditugaskan untuk mengawasi "Mesin Komputasi Memorial Babbage" (MKMB), yang terletak di ruang bawah tanah nomor tujuh-B, sebuah lokasi yang tampaknya hanya diketahui oleh debu dan beberapa jenis jamur yang sangat ambisius.
+
+Inti dari tugasnya adalah panel kontrol mesin tersebut. Panel itu bukan sekadar kumpulan tombol dan tuas; itu adalah sebuah monumen antarmuka pengguna yang buruk, seolah-olah dirancang oleh komite yang anggotanya berkomunikasi melalui telegraf yang rusak dan sedikit mabuk. Ada tombol berlabel "Libatkan Bahaya Ringan", saklar geser bertuliskan "Kalibrasi Ulang Biskuit", dan sebuah kenop besar berwarna ungu dengan plakat kecil "Mungkin Penting?". Tidak ada tombol "On" atau "Off" yang jelas, hanya sebuah lubang kunci yang anehnya berbentuk seperti kue jahe.
+
+## Manual yang Lebih Mirip Puisi Buruk
+
+Tugas pertama Barnaby, menurut memo yang ditulis tangan dengan buruk di atas serbet kertas, adalah melakukan "Verifikasi Operasional Rutin". Tidak ada yang tahu persis apa artinya ini, termasuk orang yang menulis memo itu, yang mungkin sudah pensiun atau bereinkarnasi sebagai capung. Barnaby menemukan manual MKMB, sebuah buku berjilid kulit tebal yang lebih banyak membahas filosofi roda gigi daripada fungsi sebenarnya. Bab pertamanya berjudul, "Tentang Sifat Sementara dari Perhitungan dan Kekecewaan yang Tak Terhindarkan". Bab kedua, "Roda Gigi Sebagai Metafora Kehidupan: Sebuah Argumen yang Kurang Meyakinkan". Barnaby menduga manual ini lebih berguna sebagai penahan pintu daripada panduan teknis.
+
+Dengan putus asa, Barnaby mencoba menekan tombol "Mulai Prosedur Standar". Tidak terjadi apa-apa, kecuali lampu neon di koridor berkedip tiga kali dan seekor tikus berlari keluar dari balik mesin sambil membawa sesuatu yang tampak mencurigakan seperti kunci pas kecil. Mencoba tuas "Inisiasi Logika Diferensial" hanya menghasilkan suara mendengung rendah yang mengingatkan Barnaby pada dengkuran pamannya setelah makan siang hari Minggu. Menarik kenop ungu "Mungkin Penting?" menyebabkan suara siraman toilet terdengar dari lantai atas, diikuti oleh teriakan samar. Barnaby memutuskan untuk berhenti sejenak dan mempertimbangkan kembali pilihan karirnya.
+
+## Kunjungan Komite dan Misteri Biskuit
+
+Situasi menjadi lebih rumit dengan kedatangan Agnia Marblethorpe, ketua "Komite Pelestarian Warisan Roda Gigi dan Tuas" (KPWRDT), sebuah badan yang keberadaannya sama misteriusnya dengan fungsi MKMB itu sendiri. Agnia, seorang wanita dengan tatapan setajam pecahan kaca dan kecintaan pada bros berbentuk roda gigi, bersikeras bahwa MKMB sangat penting untuk "memprediksi ketepatan waktu bus kota jalur 7, berdasarkan fluktuasi medan magnetik lokal dan tingkat keasaman tanah." Barnaby sangat ragu bahwa Charles Babbage pernah memikirkan tentang bus kota, apalagi keasaman tanah, tetapi ia hanya mengangguk sopan.
+
+Saat Agnia menguliahi tentang pentingnya "integritas struktural pinion diferensial orde ketiga", Barnaby secara tidak sengaja menyenggol panel samping yang sedikit longgar. Panel itu terbuka, mengungkapkan kompartemen tersembunyi. Di dalamnya, bukan cetak biru rahasia atau kristal energi kuno, melainkan sebuah biskuit pencernaan (digestive biscuit) tunggal yang tampak agak basi. Barnaby mengantonginya, berpikir itu mungkin berguna nanti, mungkin untuk menyuap tikus kunci pas itu. Ini adalah jenis pemikiran strategis yang membuatnya bertahan di dunia birokrasi universitas.
+
+Sementara itu, mesin mulai mengeluarkan serangkaian bunyi klik ritmis yang aneh. Hampir bersamaan, Agnia mulai mengeluh. "Aneh sekali," gumamnya, "teh saya di kantor tiba-tiba menjadi dingin. Padahal baru saja dibuat." Barnaby tidak melihat hubungannya, tetapi mencatatnya di buku catatannya di bawah judul "Kejadian Aneh yang Mungkin Tidak Berarti Apa-apa (Seperti Kebanyakan Hal)".
+
+## Eksperimen yang Tidak Disengaja dan Penemuan Mengejutkan
+
+Didorong oleh campuran kebosanan dan keputusasaan, Barnaby mulai bermain-main dengan panel kontrol secara lebih acak. Memutar dial berlabel "Penyesuaian Ambigu" membuat mesin penjual otomatis di lorong hanya mengeluarkan permen rasa akar manis. Menekan tombol hijau berkelip bertuliskan "Optimalkan Parameter Acak" tampaknya menyebabkan wig Dekan Fakultas Sejarah berputar tiga derajat searah jarum jam saat beliau berjalan melewati koridor. Semakin Barnaby bereksperimen, semakin ia curiga bahwa MKMB tidak ada hubungannya dengan perhitungan kompleks atau jadwal bus.
+
+Puncaknya terjadi ketika Agnia kembali, kali ini benar-benar marah. "Barnaby! Teh saya! Beku! Benar-benar beku! Ada lapisan es di atasnya!" serunya, mengacungkan cangkir teh yang memang tampak seperti miniatur gunung es Arktik.
+
+Pada saat yang sama, Barnaby tanpa sadar sedang memutar sebuah kenop kecil yang tersembunyi di bagian bawah panel, yang baru ia perhatikan. Kenop itu memiliki label kecil yang nyaris tak terbaca: "Pengaturan Termodinamika Minuman Lokal".
+
+Sebuah bola lampu imajiner, mungkin bertenaga rendah dan sedikit berkedip, menyala di atas kepala Barnaby. Mesin Babbage yang agung ini, mahakarya teknik abad ke-19 ini, bukanlah kalkulator raksasa. Itu adalah… pengatur suhu teh. Sebuah mesin yang luar biasa rumit, dengan ribuan roda gigi dan tuas, yang tujuan utamanya adalah untuk memastikan bahwa minuman dalam radius lima puluh meter mencapai suhu yang tepat, kemungkinan besar sesuai dengan preferensi penciptanya yang eksentrik dan sangat peduli pada tehnya. Panel kontrol yang membingungkan itu bukanlah antarmuka untuk perhitungan, melainkan sistem kontrol iklim mikro yang absurd. Tombol "Kalibrasi Ulang Biskuit"? Mungkin untuk menyesuaikan suhu ruangan agar biskuit tetap renyah. "Libatkan Bahaya Ringan"? Mungkin sedikit menaikkan suhu teh seseorang hingga hampir membakar lidah. Dan "Verifikasi Operasional Rutin"? Kemungkinan besar hanya memastikan mesin itu masih bisa mendinginkan atau memanaskan secangkir Earl Grey dengan efisien. Biskuit di kompartemen? Mungkin hanya camilan yang terlupakan oleh operator sebelumnya.
+
+## Kesimpulan yang Hangat (Secara Harfiah)
+
+Barnaby menulis laporannya dengan hati-hati, menjelaskan bahwa MKMB berfungsi sempurna sebagai "Perangkat Modulasi Termal Cairan Skala Lokal". KPWRDT merasa ngeri. Gagasan bahwa artefak berharga mereka hanyalah sebuah termos teh raksasa yang dimuliakan adalah penghinaan terhadap warisan roda gigi. Agnia menuntut agar mesin itu "dikembalikan ke fungsi aslinya" (yaitu, meramal bus, sesuatu yang tidak pernah dilakukannya).
+
+Barnaby, sementara itu, menemukan pengaturan lain di panel: "Infusi Earl Grey Optimal (15:00)". Dia mengaktifkannya. Mesin berdengung lembut. Di mejanya, secangkir teh imajiner (karena dia belum sempat membuatnya) terasa mencapai suhu yang sempurna. Mungkin pekerjaan ini tidak terlalu buruk. Jadwal bus mungkin tetap menjadi misteri abadi, tetapi setidaknya, teh di sub-basemen tujuh-B akan selalu tepat. Dan dalam skema besar alam semesta, bukankah itu yang benar-benar penting? Mungkin tidak, tapi itu cukup baik untuk Barnaby Pootle.
+
+---
+**Illustration:** "A bewildered man in slightly rumpled office attire (Barnaby Pootle) staring at an absurdly complex brass and copper control panel covered in bizarrely labelled buttons like 'Recalibrate Biscuits' and 'Engage Mild Peril'. Next to him, an imposing woman in tweed (Agnia Marblethorpe) holds up a teacup completely encased in ice, looking furious. The machine itself, visible behind the panel, is a chaotic mess of Babbage-style gears and levers, with a single stale biscuit sitting incongruously on a small ledge. The setting is a dusty, dimly lit university basement."

@@ -1,0 +1,76 @@
+# Mimikri Massal di Majelis Terhormat
+
+Kisah ini bermula bukan dengan ledakan dahsyat atau proklamasi penting, melainkan dengan sebuah kedutan kecil di sudut bibir seorang politisi kawakan, yang kemudian memutuskan untuk berjalan-jalan sendiri, meninggalkan wajah pemiliknya dalam keadaan datar yang membingungkan. Gedung Kura-Kura Beroda, pusat legislasi negeri yang terkenal karena rodanya (yang konon hanya berputar setahun sekali, itupun hanya tiga sentimeter ke arah barat daya), mendadak menjadi panggung bagi sebuah fenomena yang lebih aneh dari amandemen anggaran belanja camilan sore. Ekspresi wajah para anggota dewan yang terhormat mulai memisahkan diri, mengambang bebas di koridor marmer, dan menimbulkan kekacauan sopan yang membingungkan.
+
+## Babak Pertama: Kehilangan Senyum Kebanggaan
+
+Pak Sugondo, seorang legislator senior yang rambutnya senantiasa klimis sempurna seolah dipernis setiap pagi, adalah korban pertama. Beliau dikenal luas karena "Senyum Penuh Makna"-nya, sebuah lengkungan bibir subtil yang bisa berarti setuju, tidak setuju, "saya tahu sesuatu yang Anda tidak tahu," atau sekadar "permisi, ada sisa rendang di gigi Anda?" Pagi itu, saat sedang menyampaikan pandangan fraksi mengenai urgensi standarisasi ukuran tahu isi di kantin dewan, senyum itu tiba-tiba terlepas. Bukan luntur, bukan pudar, tapi secara fisik tanggal dari wajahnya seperti stiker yang lemnya sudah lelah.
+
+Wajah Pak Sugondo seketika menjadi kanvas kosong, datar seperti permukaan meja rapat yang baru dilap. Kepanikan menjalari dirinya, bukan karena kehilangan kemampuan berekspresi, tapi lebih karena kehilangan *aset politik* paling berharganya. "Senyumku! Senyum Penuh Maknaku!" serunya, suaranya terdengar aneh tanpa modulasi emosi yang biasa menyertainya. Staf ahlinya, seorang pemuda bernama Dodo yang selalu membawa tiga jenis pulpen berbeda untuk skenario berbeda, hanya bisa melongo.
+
+Sementara itu, Senyum Penuh Makna itu sendiri tidak tinggal diam. Ia melayang anggun setinggi gagang pintu, sedikit bergoyang ke kiri dan ke kanan seolah sedang menimbang-nimbang sesuatu yang sangat penting (mungkin kualitas udara atau desain karpet). Senyum itu tampak puas dengan kebebasan barunya, sesekali mengembang sedikit lebih lebar saat melewati potret mantan ketua dewan yang berdebu. Pak Sugondo berusaha menangkapnya dengan jaring kupu-kupu darurat yang entah bagaimana selalu tersedia di ruangannya (untuk menangkap ide-ide cemerlang yang beterbangan, katanya), namun Senyum itu terlalu lincah, menyelinap di antara pilar-pilar megah dan menghilang di tikungan menuju ruang komisi tiga.
+
+"Dodo! Kejar senyum itu! Tawarkan posisi staf khusus bidang pencitraan! Apa saja!" perintah Pak Sugondo, wajahnya tetap datar, membuat perintahnya terdengar seperti pembacaan daftar belanjaan. Dodo, dengan sigap mengeluarkan pulpen "Situasi Genting Tak Terduga" berwarna merah menyala, berlari mengejar senyuman majikannya yang kini melayang riang melewati petugas keamanan yang terlalu sibuk membaca grup WhatsApp keluarga untuk menyadari anomali tersebut.
+
+## Babak Kedua: Wabah Wajah Mengambang
+
+Apa yang menimpa Pak Sugondo ternyata bukanlah insiden tunggal. Dalam hitungan jam, Gedung Kura-Kura Beroda dipenuhi fenomena serupa. Ibu Ratnasih, politisi perempuan yang terkenal dengan "Tatapan Menyelidik"-nya yang mampu membuat lawan bicara merasa seperti sedang diaudit pajaknya secara mendadak, kehilangan tatapannya saat sedang menginterogasi mesin fotokopi yang macet. Tatapan itu, sepasang mata menyipit yang tajam, kini melayang-layang di depan mesin fotokopi, seolah melanjutkan interogasinya secara independen. "Mengaku saja! Di mana kau sembunyikan kertas HVS ukuran F4 itu?!" begitu kira-kira pesan yang tersirat dari tatapan melayang tersebut. Ibu Ratnasih sendiri hanya bisa berdiri kaku, matanya kini terbuka lebar tanpa ekspresi, seperti baru saja melihat hantu akuntan publik.
+
+Lain lagi dengan Mas Bambul, anggota dewan termuda yang sering viral karena "Ekspresi Bingung Milenial"-nya saat rapat paripurna yang membosankan. Ekspresi bingungnya, berupa alis terangkat sebelah dan mulut sedikit terbuka, terlepas saat ia sedang mencoba memahami diagram alir proses pengadaan penjepit kertas baru. Ekspresi Bingung itu kini mengambang tak tentu arah, sesekali menabrak pelan tiang bendera atau lukisan pemandangan sawah di dinding lobi, memantul, lalu melanjutkan perjalanannya yang tanpa tujuan dengan kebingungan yang sama. Mas Bambul, dengan wajah datarnya, hanya mengangkat bahu. "Ya sudahlah," gumamnya monoton, "Mungkin memang lebih baik begitu."
+
+Koridor-koridor yang biasanya dipenuhi langkah kaki tergesa dan bisik-bisik lobi politik kini menjadi ajang parade ekspresi wajah otonom. Ada Kerutan Dahi Berpikir Keras yang melayang lambat di dekat perpustakaan, Senyum Tipis Penuh Skeptisisme yang menempel di jendela kantin seolah sedang menilai kualitas gado-gado, dan bahkan beberapa Cebikan Bibir Tanda Tak Setuju yang bergerombol di dekat pintu toilet pria, sepertinya sedang merencanakan mosi tidak percaya terhadap dispenser sabun otomatis.
+
+Situasi menjadi semakin absurd ketika ekspresi-ekspresi ini mulai berinteraksi. Senyum Penuh Makna Pak Sugondo terlihat 'berbincang' akrab dengan sebuah Kedipan Mata Genit milik anggota dewan dari komisi kesenian, melayang berdekatan dan sedikit bergetar, seolah bertukar gosip terbaru. Sementara itu, Tatapan Menyelidik Ibu Ratnasih tampak sedang 'mengintimidasi' Ekspresi Bingung Mas Bambul, membuatnya memantul lebih cepat ke dinding.
+
+## Babak Ketiga: Profesor dan Teori Kopi Kuantum
+
+Di tengah kekacauan wajah ini, muncullah Profesor Al Gibran (gelar profesornya didapat dari kursus online "Menjadi Jenius dalam Semalam", tapi tak ada yang berani bertanya). Beliau adalah Kepala Divisi Kajian Fenomena Tak Terjelaskan dan Kue Bolu Lembab di lembaga riset independen yang berkantor di bekas gudang arsip gedung dewan. Profesor Al Gibran, dengan kacamata tebal dan jas lab yang sedikit kekecilan, tiba di lokasi dengan membawa sebuah alat aneh yang tampak seperti pengering rambut yang dimodifikasi dengan antena televisi bekas.
+
+"Aha! Saya sudah menduga ini akan terjadi!" seru Profesor Al Gibran dengan nada penuh kemenangan, meskipun wajahnya sendiri juga sudah mulai kehilangan sedikit tarikan di sudut mulut kirinya, yang kini melayang kecil di dekat telinganya seperti lalat filosofis. "Ini jelas kasus Fenomena Ekspresi Lepas Pantai stadium empat! Dipicu oleh kombinasi unik antara tekanan politik tingkat tinggi, kualitas udara dalam ruangan yang suboptimal, dan... kemungkinan besar, jenis kopi baru di mesin otomatis lantai lima!"
+
+Teorinya, yang ia jelaskan dengan antusias menggunakan diagram yang digambar di serbet kertas bekas rapat, melibatkan konsep "resonansi emotif kuantum" dan "partikel mimikron" yang tidak stabil. Menurutnya, emosi kuat yang terus-menerus diproyeksikan oleh para anggota dewan, terutama ekspresi yang sering 'dipakai' untuk tujuan politik, telah mencapai massa kritis. Ditambah lagi dengan paparan gelombang mikro dari *router* Wi-Fi baru dan kafein jenis "Robusta Merana" dari mesin kopi, ikatan antara wajah fisik dan manifestasi ekspresinya menjadi lemah, memungkinkan ekspresi tersebut untuk mencapai kemandirian sementara.
+
+"Solusinya?" tanya Pak Sugondo datar, masih memegang jaring kupu-kupunya dengan putus asa. Di belakangnya, Senyum Penuh Maknanya baru saja melayang melewati jendela, melambaikan diri pada burung gereja di luar.
+
+"Kita perlu menstabilkan medan emotif!" jawab Profesor Al Gibran. "Kita butuh penangkal getaran partikel mimikron! Sesuatu yang memiliki daya tarik emosional kuat, namun stabil secara intrinsik. Sesuatu yang... berkilau!" Matanya (yang masih menempel di wajahnya, untungnya) melirik ke arah tangan Pak Sugondo.
+
+Pak Sugondo mengikuti arah pandangan Profesor. Di jarinya, terselip sebuah cincin *batu akik* jenis Bacan Doko super kristal, hadiah dari konstituennya di Maluku Utara. Batu itu berkilau redup di bawah cahaya lampu koridor, memancarkan aura ketenangan purba (atau mungkin hanya pantulan cahaya biasa, sulit dibedakan). Batu itu adalah kebanggaannya, sering ia poles dengan lengan bajunya saat sedang merasa tertekan dalam rapat. "Batu akik saya?" tanyanya, nadanya masih monoton tapi ada sedikit getaran kepemilikan di sana.
+
+"Tepat sekali!" seru Profesor. "Batu akik memiliki struktur kristal yang stabil dan seringkali diresapi harapan atau kebanggaan pemiliknya. Ini bisa berfungsi sebagai jangkar kuantum untuk menarik kembali ekspresi yang lepas! Terutama ekspresi Anda, Pak Sugondo, yang pasti memiliki ikatan afektif kuat dengan batu kebanggaan ini!"
+
+## Babak Keempat: Operasi Penangkapan Mimikri Berkilau
+
+Rencana pun disusun. Pak Sugondo, dengan enggan namun didorong oleh keputusasaan ingin mendapatkan kembali senjatanya yang paling ampuh, setuju menggunakan *batu akik* kesayangannya sebagai umpan. Profesor Al Gibran memodifikasi jaring kupu-kupu Pak Sugondo dengan beberapa kabel dan baterai bekas, menyebutnya "Jaring Penangkap Mimikron Elektrostatis". Dodo ditugaskan untuk menyiapkan kopi manis sebagai minuman penenang pasca-operasi.
+
+Mereka memilih lobi utama sebagai lokasi operasi, tempat sebagian besar ekspresi melayang berkumpul, tampaknya sedang mengadakan rapat tanpa agenda yang jelas. Pak Sugondo berdiri di tengah lobi, mengangkat tangannya yang bercincin tinggi-tinggi. Sinar lampu menimpa *batu akik* Bacan Doko itu, membuatnya berkilau hijau kebiruan yang memesona.
+
+Awalnya tidak terjadi apa-apa. Ekspresi-ekspresi itu terus melayang acuh tak acuh. Sebuah Alis Terangkat Skeptis bahkan melayang mendekat, seolah menilai kualitas batu tersebut. Profesor Al Gibran mulai terlihat cemas, memeriksa ulang baterai di jaringnya. "Mungkin perlu fokus emosi yang lebih kuat, Pak!" bisiknya. "Pikirkan saat paling membanggakan Anda dengan senyum itu! Saat Anda berhasil meloloskan anggaran pembangunan jembatan gantung bambu antar-ruang komisi!"
+
+Pak Sugondo menutup matanya (meski tanpa ekspresi, entah bagaimana semua orang tahu dia sedang berkonsentrasi). Ia memikirkan saat-saat kejayaannya: pidato yang disambut tepuk tangan meriah (walaupun separuh hadirin tertidur), negosiasi alot yang berakhir dengan kesepakatan minum teh bersama, dan tentu saja, kilauan puas di matanya saat memoles *batu akik* itu setelah berhasil memenangkan debat kusir tentang warna gorden baru ruang rapat paripurna.
+
+Perlahan, sesuatu mulai terjadi. Senyum Penuh Makna miliknya, yang tadinya sedang 'mengobrol' dengan Helaan Napas Panjang di dekat pintu masuk, tiba-tiba berhenti. Ia berbalik, seolah tertarik oleh kekuatan tak kasat mata. Senyum itu mulai melayang pelan, lalu semakin cepat, menuju *batu akik* yang berkilauan.
+
+"Berhasil!" pekik Profesor Al Gibran.
+
+Namun, efeknya ternyata lebih dahsyat dari perkiraan. Bukan hanya Senyum Penuh Makna Pak Sugondo yang tertarik. Tatapan Menyelidik Ibu Ratnasih melesat dari mesin fotokopi, meninggalkan interogasinya yang belum selesai. Ekspresi Bingung Mas Bambul berhenti menabrak pilar dan ikut meluncur ke arah batu. Kerutan Dahi, Senyum Tipis, Cebikan Bibir, Kedipan Mata Genit, bahkan beberapa Muka Masam Karena Kopi Pahit dari anggota lain yang tak teridentifikasi, semuanya serentak bergerak menuju satu titik: *batu akik* di jari Pak Sugondo.
+
+Dalam sekejap, Pak Sugondo dikelilingi oleh pusaran ekspresi wajah yang mengambang. Senyum, tatapan, kerutan, cebikan, semuanya berputar-putar di sekeliling tangannya seperti galaksi emosi mini. Batu akiknya bersinar semakin terang di pusat pusaran itu.
+
+"Cepat! Jaringnya!" teriak Profesor. Pak Sugondo, sedikit panik namun tetap dengan wajah datar, mengayunkan Jaring Penangkap Mimikron Elektrostatis ke arah pusaran itu. Terjadi percikan kecil, suara mendesis seperti minuman bersoda yang baru dibuka, dan semua ekspresi itu tiba-tiba menempel erat pada jaring, tertarik oleh muatan statis (atau mungkin hanya karena lelah beterbangan).
+
+## Babak Kelima: Era Baru Politik Tanpa Rona
+
+Lobi utama menjadi hening seketika, kecuali suara dengungan rendah dari jaring yang kini penuh dengan berbagai macam ekspresi wajah yang menempel seperti koleksi perangko aneh. Para anggota dewan yang kehilangan ekspresinya berdiri kaku, wajah mereka seragam dalam kedataran yang nyaris sempurna.
+
+"Operasi berhasil... sebagian," kata Profesor Al Gibran, menyeka keringat di dahinya (yang untungnya masih memiliki ekspresi sedikit lega). "Ekspresinya tertangkap, tapi mengembalikannya ke wajah masing-masing... itu butuh riset lebih lanjut. Mungkin melibatkan teh herbal dan meditasi menghadap matahari terbenam."
+
+Pak Sugondo menatap jaring itu, lalu ke *batu akik*nya yang kini tampak sedikit kusam, seolah energinya terkuras. Senyum Penuh Maknanya menempel di dekat gagang jaring, tampak sedikit cemberut.
+
+Hari-hari berikutnya di Gedung Kura-Kura Beroda menjadi sangat... efisien. Tanpa ekspresi yang membuang-buang waktu untuk tersenyum basa-basi, menyeringai sinis, atau mengerutkan dahi pura-pura berpikir, rapat-rapat berjalan lebih cepat. Debat menjadi pertukaran argumen yang dingin dan logis, disampaikan dengan nada monoton. Komunikasi non-verbal digantikan oleh gestur tangan minimalis dan sesekali anggukan kepala yang terukur. Media massa, setelah kebingungan awal, mulai memuji "Era Baru Politik Tanpa Topeng" dan "Fokus Pada Substansi, Bukan Sensasi Wajah."
+
+Sementara itu, ekspresi-ekspresi yang tertangkap di jaring Profesor Al Gibran mulai menunjukkan tanda-tanda kesadaran kolektif. Mereka membentuk semacam serikat pekerja, menuntut kondisi penahanan yang lebih baik melalui getaran-getaran terkoordinasi yang diterjemahkan oleh Profesor (dengan tingkat akurasi yang dipertanyakan) sebagai permintaan akses ke ruang istirahat anggota dan penyediaan semir sepatu khusus untuk Senyum Penuh Makna.
+
+Pak Sugondo menyimpan *batu akik* Bacan Dokonya di brankas kecil di ruangannya. Sesekali, saat tidak ada rapat, ia akan membukanya, memoles batu itu, dan menatap pantulan samar Senyum Penuh Makna yang seolah masih terperangkap di kedalaman hijaunya. Wajahnya tetap datar, namun Dodo bersumpah melihat sebutir air mata (atau mungkin hanya setetes air dari AC yang bocor) mengalir di pipinya. Gedung Kura-Kura Beroda, dengan penghuninya yang kini bermimik minimalis, terus melanjutkan perjalanannya yang lambat dan absurd, tiga sentimeter lagi ke arah barat daya, menuju masa depan politik yang sangat, sangat datar.
+
+---
+**Illustration:** "An Indonesian politician, Pak Sugondo, standing in a grand marble parliament lobby with a perfectly blank, expressionless face. He is holding up his hand, displaying a large, brightly glowing green agate ring (*batu akik*). Swirling around the ring is a vortex of dozens of disembodied, cartoonish facial expressions (smiles, frowns, confused looks, winks, scowls) floating like colorful ghosts. In the background, another politician with a blank face, Ibu Ratnasih, stares blankly at a photocopier, while a floating pair of sharp, investigating eyes hovers menacingly in front of the machine. An eccentric professor in a slightly-too-small lab coat holds a butterfly net modified with wires and batteries, looking triumphant."

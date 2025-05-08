@@ -1,0 +1,52 @@
+# Batu Bersih Pembawa Bencana
+
+## Pagi yang Rutinnya Terganggu oleh Sesuatu yang Tidak Cukup Kotor
+
+Kota Permai Sentosa adalah tempat yang membanggakan dirinya sendiri atas tingkat kebersihan yang, menurut standar objektif galaksi (jika saja galaksi punya standar dan peduli), mungkin berada di peringkat "cukup lumayan, lah". Namun, bagi penduduknya, dan terutama bagi Departemen Sanitasi dan Estetika Perkotaan (DSEP), Permai Sentosa adalah puncak peradaban higienis, mercusuar kebersihan di tengah lautan dunia yang jorok dan kurang terorganisir.
+
+Figur sentral dalam perang salib melawan kekotoran ini adalah Pak Jana Wijaya, Petugas Kebersihan Lapangan Senior Tingkat III (dengan Opsi Pensiun Dini Dipercepat). Pagi itu, seperti 14.782 pagi sebelumnya (dia menghitung), Pak Jana sedang melakukan inspeksi rutin di Sektor 7G, bersenjatakan "Pembersih Partikulat Presisi Mark IV" buatannya sendiri – sebuah alat yang tampak seperti persilangan antara penyedot debu industri dan alat musik tiup Skotlandia yang sangat membingungkan. Dia baru saja selesai mendokumentasikan pelanggaran serius: sehelai daun waru jatuh dengan sudut 17 derajat dari garis trotoar yang ditentukan dalam Peraturan Daerah No. 42/PERMAI/2019 tentang "Penataan Estetika Unsur Alamiah di Ruang Publik". "Tidak bisa ditolerir," gumamnya, sambil menyiapkan formulir teguran untuk pohon waru tersebut.
+
+Tepat ketika Pak Jana hendak mengaktifkan laser pengukur simetri daunnya, langit memutuskan untuk ikut campur. Bukan dengan hujan (yang jadwalnya baru lusa, menurut aplikasi cuaca DSEP), melainkan dengan kilatan cahaya yang membutakan sesaat, diikuti dentuman sonik yang membuat alarm mobil di radius dua kilometer serempak melolong seperti paduan suara serigala yang sedang sakit gigi. Warga yang sedang menikmati udara pagi yang (menurut standar Permai Sentosa) steril, seketika panik dengan cara yang sangat teratur, berlarian ke arah yang berlawanan dari sumber suara sambil tetap berusaha tidak menginjak rumput taman.
+
+## Sebuah Anomali Sanitasi dari Luar Angkasa
+
+Pak Jana, yang naluri kebersihannya lebih kuat dari naluri bertahan hidup, justru berlari *menuju* pusat kekacauan, yang ternyata adalah Taman Kota Ceria. Ekspektasinya akan kawah berasap dan kehancuran total ala film-film murahan Hollywood pupus seketika. Yang ada hanyalah sebuah batu keabu-abuan seukuran semangka, tergeletak manis di tengah petak bunga anyelir yang kini tampak lebih rapi dari sebelumnya. Asap tipis mengepul darinya, tapi anehnya, tidak berbau belerang atau kehancuran, melainkan seperti campuran pemutih pakaian dan udara pegunungan yang baru disterilkan.
+
+Lebih aneh lagi, area di sekitar batu itu berkilauan. Bukan karena radiasi berbahaya (meskipun Pak Jana tetap mengaktifkan dosimeter Geiger-Müller di jam tangannya, yang hanya menunjukkan angka normal plus sedikit kebosanan), tapi karena *kebersihan*. Rumput tampak seperti baru dicuci dan disetrika helai demi helai. Tanah bebas dari mikroba sekecil apa pun. Bahkan siput-siput yang kebetulan lewat tampak mengkilap dan bebas lendir. Ini adalah tingkat kebersihan yang melampaui Bab 17, Pasal 4, Ayat 2c Peraturan DSEP tentang "Standar Kebersihan Maksimal Area Publik Pasca-Insiden Tak Terduga".
+
+Namun, batu itu sendiri... oh, batu itu adalah penghinaan terhadap profesi Pak Jana. Permukaannya dilapisi debu halus berwarna ungu pucat yang tidak terdaftar dalam Katalog Partikel Asing DSEP Edisi ke-12. Ada noda samar yang tampak seperti sidik jari, tapi terlalu besar dan jumlah jarinya ganjil. "Tidak higienis," desis Pak Jana, merasakan urat di pelipisnya berdenyut karena pelanggaran sanitasi tingkat kosmik ini.
+
+Tak lama, Bu Larasati, Kepala DSEP yang agung, tiba dengan mobil dinas hibridanya yang senyap. Raut wajahnya lebih menunjukkan kekhawatiran akan potensi keruwetan birokrasi daripada ancaman benda luar angkasa. "Pak Jana," katanya dengan nada datar, sambil mengeluarkan tabletnya, "Sudah isi Formulir Laporan Insiden Benda Jatuh Tak Dikenal Tipe Alfa? Lampirkan foto dari empat sudut berbeda dan sketsa lokasi kejadian skala 1:50. Pastikan tidak ada coretan."
+
+Kemudian datang Dr. Arifin, satu-satunya fisikawan astrofisika (paruh waktu) di Universitas Lokal Permai Sentosa. Dia datang dengan antusiasme seorang anak kecil di toko permen, membawa peralatan yang tampak seperti koleksi barang rongsokan ilmiah. "Luar biasa! Batu meteoritik! Mungkin kondrit karbon!" serunya, lalu mulai mengarahkan spektrometer genggamnya yang sering salah kalibrasi ke arah batu. Hasilnya? "Hmm, komposisinya... tidak terdefinisi. Suhunya... suhu kamar. Radiasinya... lebih rendah dari pisang. Aneh." Teorinya mulai melayang ke arah "anomali kuantum lokal yang disebabkan oleh fluktuasi medan Higgs sementara".
+
+## Misi Pembersihan yang Berujung Malapetaka Steril
+
+Perdebatan sengit pun terjadi. Pak Jana bersikeras batu itu harus segera "didekontaminasi sesuai Protokol Kebersihan Benda Asing Berpotensi Kontaminan Bab 21". Bu Larasati ngotot bahwa "prosedur pelaporan dan pengamanan aset tak dikenal harus didahulukan sesuai Surat Edaran No. 1138/DSEP/XII/2021". Dr. Arifin ingin "mengambil sampel untuk analisis lebih lanjut sebelum potensi kontaminasi silang oleh prosedur kebersihan yang tidak ilmiah".
+
+Malam itu, didorong oleh rasa frustrasi profesional dan keyakinan bahwa hanya dia yang mengerti tingkat ancaman higienis yang sebenarnya, Pak Jana melancarkan operasi klandestin. Berbekal Pembersih Partikulat Presisi Mark IV, satu galon cairan "Pembersih Universal Formula Omega" (ramuan rahasianya yang bisa menghilangkan noda kopi dari ruang-waktu), dan sikat berbulu serat karbon nano, dia mendekati batu meteor itu.
+
+Saat ujung sikat menyentuh debu ungu pertama, batu itu tidak meledak. Tidak juga mengeluarkan alien kecil berwarna hijau. Sebaliknya, ia berdengung lembut, seperti kulkas yang sangat puas, dan memancarkan gelombang energi tak terlihat yang menyapu seluruh kota. Gelombang itu tidak merusak apa pun secara fisik. Efeknya jauh lebih halus, dan jauh lebih mengerikan.
+
+## Pandemi Kebersihan Akut
+
+Keesokan paginya, Kota Permai Sentosa terbangun menjadi versi dirinya yang lebih... ekstrem. Pak Budi, penjual bubur ayam langganan, menolak melayani pelanggan karena mangkuknya "belum disterilisasi dengan autoklaf standar medis". Ibu-ibu di pasar terlihat sedang menggosok koin kembalian dengan cairan antiseptik. Anak-anak sekolah berbaris rapi, membersihkan sol sepatu teman di depannya sebelum masuk kelas.
+
+Bu Larasati ditemukan di kantornya, sedang mengukur ulang margin halaman pada semua formulir DSEP menggunakan penggaris laser agar presisi hingga tingkat mikron. Dr. Arifin terlihat panik mencoba mensterilkan lensa teleskop observatorium dengan semprotan disinfektan industri, yang tentu saja malah merusaknya. Kekacauan yang terjadi bukanlah kekacauan kotor, melainkan kekacauan steril yang mengerikan. Lalu lintas macet total karena setiap pengemudi berhenti untuk mengelap kaca spion setiap lima menit.
+
+Ironisnya, satu-satunya orang yang merasa ada yang salah adalah Pak Jana. Baginya, kota ini sekarang *terlalu* bersih. Kebersihan tanpa sedikit pun ketidaksempurnaan terasa salah, dingin, dan tidak manusiawi. Dia merindukan tantangan sehelai daun waru yang jatuh miring atau jejak lumpur samar di trotoar. Rupanya, paparan bertahun-tahun terhadap standar kebersihan ekstrem miliknya sendiri telah memberinya semacam kekebalan terhadap gelombang higienis kosmik tersebut.
+
+## Mengembalikan Keseimbangan dengan Sedikit Kekotoran Terencana
+
+Pak Jana sadar, dialah penyebabnya, dan dialah yang harus memperbaikinya. Solusinya sama absurdnya dengan masalahnya: dia harus mengembalikan batu meteor itu ke kondisi "kotor kosmik" aslinya. Dengan semangat seorang ahli restorasi seni yang bekerja pada lukisan mahakarya, dia memulai misi pengumpulan "kontaminan berkualitas".
+
+Dia mengumpulkan debu langka dari balik lemari arsip DSEP yang tak tersentuh sejak 1987, beberapa remah biskuit kelapa sisa rapat evaluasi kinerja yang membosankan, sehelai rambut keriting tak dikenal yang menempel di gagang pintu toilet umum, dan sedikit tanah dari pot tanaman kaktus milik Bu Larasati yang tampak sangat tertekan.
+
+Dengan hati-hati, menggunakan spatula kue dan pinset alis, Pak Jana "mengaplikasikan" koleksi kotoran terpilih itu kembali ke permukaan batu meteor. Dia menaburkan debu, menempelkan remah, dan menyelipkan helai rambut itu ke celah kecil. Saat partikel terakhir diletakkan, dengungan batu itu berhenti. Gelombang energi tak kasat mata itu lenyap.
+
+Perlahan, dalam beberapa jam berikutnya, kewarasan higienis kembali ke Kota Permai Sentosa. Pak Budi mulai menyajikan bubur lagi (meski sekarang dengan sendok yang dibungkus plastik satu per satu). Pasar kembali ramai dengan tawar-menawar, bukan ritual disinfeksi uang. Bu Larasati menghela napas lega, menyimpan penggaris lasernya, dan kembali mengkhawatirkan anggaran pemotongan rumput. Dr. Arifin, setelah gagal membersihkan teleskopnya, mulai menulis makalah tentang "Potensi Pengaruh Debu Kosmik Non-Baryonik terhadap Perilaku Obsesif-Kompulsif Kolektif".
+
+Pak Jana kembali ke patroli rutinnya, kini memandang sehelai daun yang jatuh sedikit miring bukan sebagai pelanggaran, tapi sebagai tanda bahwa dunia masih berjalan sebagaimana mestinya – sedikit berantakan, sedikit tidak sempurna, dan syukurlah, tidak sepenuhnya steril. Batu meteor itu? Akhirnya diberi plakat oleh Bu Larasati (setelah mengisi tujuh formulir berbeda) dan dijadikan monumen di taman: "Benda Tak Dikenal No. 001: Mengenang Insiden Fluktuasi Standar Kebersihan Sementara". Sebuah pengingat abadi bahwa sedikit kotoran mungkin diperlukan untuk menjaga kewarasan tetap utuh.
+
+---
+**Illustration:** "A comically serious-looking sanitation worker in an overly complex uniform (like a mix of astronaut and hazmat suit) is meticulously trying to clean a small, ordinary-looking meteorite sitting innocently in a flower bed, using a bizarre contraption that resembles a vacuum cleaner crossed with a tuba. Around him, the park is absurdly, unnaturally clean, with laser-straight grass blades and gleamingly sterile snails. In the background, city dwellers are frozen in mid-motion, obsessively cleaning random objects (a man polishing a lamppost with a toothbrush, a woman disinfecting coins). The overall mood is brightly lit but unsettlingly sterile and absurd."

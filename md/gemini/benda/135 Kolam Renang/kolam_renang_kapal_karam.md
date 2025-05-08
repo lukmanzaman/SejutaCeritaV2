@@ -1,0 +1,76 @@
+# Tragedi Klorin di Lautan Keramik Biru
+
+Di sudut kota yang penuh sesak oleh bangunan serupa tapi tak sama, berdirilah sebuah kompleks rekreasi air yang namanya lebih panjang dari daftar cucian mingguan: Kolam Renang Tirta Amerta Jaya Abadi Sentosa. Bukan sekadar kolam, ia adalah sebuah ekosistem mikro tempat absurditas berenang gaya bebas. Suatu siang yang terik, ketika matahari memanggang aspal dan aroma kaporit bersaing dengan bau losion anti-nyamuk, terjadilah peristiwa yang kelak akan dibicarakan—setidaknya sampai diskon tiket masuk berikutnya diumumkan—sebagai "Insiden Bahari Skala Dangkal". Sebuah "kapal karam" terjadi, bukan di lautan luas, melainkan di perairan terbatas berwarna biru kehijauan itu.
+
+## Peluit Pembawa Petaka (atau Keberuntungan?)
+
+Pak Kumisnu, penjaga kolam renang merangkap filsuf paruh waktu dan kapten kapal dalam angan-angan, sedang berada di puncak menara pengawasnya yang terbuat dari plastik daur ulang berwarna kuning pudar. Menara itu sedikit bergoyang setiap kali ada anak kecil berlari terlalu dekat, memberinya ilusi sedang berada di dek kapal yang diterpa badai ringan. Hari itu terasa berbeda. Bukan hanya karena suhu yang membuat es teh manis terasa seperti kaldu hangat, tapi ada getaran aneh di udara, seperti dengungan kulkas tua yang bersiap untuk menyerah.
+
+Tiba-tiba, dari arah kolam utama yang dalamnya—menurut papan informasi yang hurufnya sebagian sudah luntur—"cukup untuk menenggelamkan orang dewasa yang tidak bisa mengapung", terdengar serangkaian bunyi tumbukan yang aneh. Bukan "BYUR" atau "SPLASH" yang biasa, melainkan lebih mirip "KREPEK... GEDUBRAK... PLUNG... ADUH!". Pak Kumisnu menyipitkan matanya, kumis tebalnya bergetar sedikit karena antisipasi.
+
+Apa yang dilihatnya membuatnya hampir menjatuhkan peluit kesayangannya—sebuah peluit krom mengkilap, warisan dari kakek buyutnya yang konon seorang peniup trompet di kapal uap antarprovinsi, yang diklaim memiliki kemampuan sonik minor untuk menenangkan kucing liar dan mengatur ulang antrean sembako. Di tengah kolam, wahana baru kebanggaan pengelola—sebuah struktur tiup raksasa berbentuk kapal pesiar—terlihat miring secara dramatis. Wahana bernama "Mentari Pagi yang Malas" itu bertabrakan dengan perosotan naga fiberglass dan beberapa bebek karet ukuran jumbo. Kepanikan skala mikro mulai menjalar.
+
+"Tenang! Tenang semua!" seru Pak Kumisnu, suaranya berusaha mengalahkan pekikan beberapa ibu-ibu dan tawa anak-anak yang mengira ini bagian dari atraksi. Ia meraih peluitnya. Benda itu terasa dingin di tangannya, kontras dengan udara yang panas. Dengan satu tarikan napas panjang yang menyedot aroma kaporit dan sedikit keputusasaan, ia meniupnya. PRIIIIIIITTTTTT! Suara melengking itu memecah udara, begitu nyaring hingga seekor cicak di dinding kantin terkejut dan menjatuhkan separuh remah kerupuknya. Inilah awal dari sebuah legenda lokal yang absurd.
+
+## Riwayat Singkat "Mentari Pagi yang Malas"
+
+"Mentari Pagi yang Malas" bukanlah sekadar mainan tiup biasa. Ia adalah ambisi. Ambisi Pak Broto, manajer Kolam Renang Tirta Amerta Jaya Abadi Sentosa, untuk membawa sentuhan kemewahan samudera ke tengah lingkungan perkotaan yang padat. Dipesan khusus dari sebuah pabrik di negeri antah berantah melalui katalog online yang menjanjikan "pengalaman bahari tiup terbaik", kapal ini memiliki panjang hampir sepuluh meter dan lebar empat meter saat mengembang penuh.
+
+Desainnya mencerminkan perpaduan antara imajinasi seorang anak lima tahun dan insinyur yang sedang kurang tidur. Ada dek observasi (area datar tempat orang bisa duduk), dua cerobong asap (hanya hiasan, mengeluarkan gelembung sabun jika baterainya terisi), jangkar tiup (yang ironisnya tidak bisa menahan apa pun), dan bahkan ruang kemudi mini dengan setir plastik yang bisa diputar-putar tanpa menghasilkan efek apa pun selain bunyi "klik-klik" yang memuaskan. Namanya, "Mentari Pagi yang Malas," dipilih melalui polling internal staf, mengalahkan pilihan lain seperti "Bahtera Kaporit" dan "Gajah Laut Plastik".
+
+Kapal tiup ini baru beroperasi selama tiga hari. Hari pertama, ia sukses besar, menjadi latar belakang swafoto favorit. Hari kedua, salah satu cerobong asapnya berhenti mengeluarkan gelembung sabun, menyebabkan kekecewaan ringan pada beberapa pengunjung anak-anak. Hari ketiga adalah hari insiden itu. Penyebab tabrakan awalnya tidak jelas, diselimuti kabut kaporit dan kebingungan umum. Namun, yang pasti, "Mentari Pagi yang Malas" kini dalam posisi berbahaya, separuh kempes, dan terjebak di antara kepala naga fiberglass dan armada bebek karet yang tampak tidak peduli.
+
+## Korban Selamat dan Keluhan Mereka
+
+Kepanikan yang terjadi lebih bersifat teatrikal daripada sungguhan. Tidak ada yang benar-benar dalam bahaya tenggelam di kolam sedalam satu setengah meter itu, tetapi suasana "kapal karam" memicu reaksi-reaksi ajaib dari para "korban selamat" yang mengapung di sekitarnya.
+
+Ibu Endang, seorang sosialita lokal yang terkenal dengan tatanan rambut sasaknya yang menentang gravitasi, berhasil meraih sebuah ban renang berbentuk donat meses. Keluhan utamanya bukanlah potensi hipotermia (di air kolam yang hangat), melainkan kondisi permanen rambutnya. "Aduh, Gusti! Keritinganku! Ini baru kemarin lusa ke salon!" ratapnya, mencoba melindungi mahkotanya dari percikan air dengan sia-sia. "Mas Kumisnu, tolong prioritaskan penyelamatan rambut saya!"
+
+Di dekatnya, Bapak Junaedi, seorang pensiunan guru fisika yang kini mengisi waktu luangnya dengan menghitung segala sesuatu, mengapung terlentang sambil memegang papan pelampung. Ia tidak panik, melainkan sibuk mencatat dalam benaknya. "Menarik," gumamnya. "Jika kita asumsikan massa jenis air kolam ini 1005 kg/m³ karena larutan kaporit dan kontaminan organik lainnya, maka gaya apung yang bekerja pada 'Mentari Pagi yang Malas' yang mulai kempes ini bisa dihitung... saya perlu kertas dan pensil tahan air."
+
+Adek Bimo, bocah tujuh tahun bergigi ompong, justru tampak paling bahagia. Menggunakan tutup ember bekas sebagai perisai, ia berteriak, "Kapten! Kapal diserang monster naga dan pasukan bebek! Tembak meriam airnya!" Baginya, ini adalah permainan paling seru yang pernah ia mainkan di kolam renang ini, jauh lebih menarik daripada lomba mengambil koin di dasar kolam.
+
+Sementara itu, beberapa remaja mencoba membuat konten dramatis untuk media sosial mereka, bergantian merekam sambil berpegangan pada tepi kolam. "Guys, jangan lupa like, comment, and subscribe! Kita lagi live report dari tragedi Kolam Renang Tirta Amerta," ujar salah satunya ke kamera ponsel yang dibungkus plastik kedap air darurat.
+
+## Teori Konspirasi Pompa Air dan Laki-laki Misterius Berkacamata Renang
+
+Di tengah kekacauan yang terkendali itu, desas-desus mulai beredar secepat lumut tumbuh di keramik kamar mandi yang jarang disikat. Beberapa orang mulai berbisik tentang sabotase. Fokus kecurigaan tertuju pada sosok laki-laki kurus yang sejak tadi terlihat mondar-mandir di dekat ruang pompa air, hanya mengenakan celana renang ketat bermotif ikan badut dan kacamata renang besar yang membuatnya tampak seperti serangga air.
+
+"Saya lihat dia tadi," bisik seorang ibu kepada ibu lainnya sambil berpegangan pada pelampung lengan anaknya. "Matanya liar, seperti sedang merencanakan sesuatu. Jangan-jangan dia mematikan pompa sirkulasi sehingga arusnya berubah dan menabrakkan kapal itu!"
+
+"Atau mungkin dia memasukkan sesuatu ke dalam filter!" timpal yang lain, matanya membelalak ngeri membayangkan skenario terburuk yang melibatkan bahan kimia tak dikenal atau, lebih buruk lagi, kaus kaki bekas.
+
+Laki-laki misterius itu, yang namanya ternyata adalah Mas Bambul dan dia hanyalah seorang akuntan junior yang sedang cuti dan sangat rabun jauh, sama sekali tidak menyadari peran barunya sebagai antagonis utama dalam drama kolam renang ini. Dia memang terlihat gelisah dan mondar-mandir, tetapi itu karena dia kehilangan kacamata renang minusnya yang berharga—model terbaru dengan fitur anti-kabut dan GPS (meskipun GPS-nya hanya berfungsi jika terhubung ke satelit imajiner). Dia berkeliling area pompa karena terakhir kali dia ingat meletakkannya di atas salah satu pipa saat sedang meregangkan otot betis. Kehilangan kacamata itu membuatnya nyaris buta dan sedikit panik, yang oleh para pengamat diinterpretasikan sebagai gelagat mencurigakan seorang dalang kejahatan air.
+
+## Strategi Evakuasi Gaya Pak Kumisnu
+
+Melihat situasi yang mulai diwarnai gosip tak berdasar dan kepanikan ringan yang berpotensi menjadi sedikit lebih dari ringan, Pak Kumisnu memutuskan untuk mengambil alih komando sepenuhnya. Ia turun dari menara pengawasnya dengan gaya yang ia bayangkan mirip seperti kapten kapal yang turun ke sekoci penyelamat.
+
+"Perhatian, para penumpang dan awak kolam!" serunya dengan suara bariton yang dipaksakan. "Harap tenang! Ikuti prosedur evakuasi standar perairan dangkal!"
+
+Ia mulai mengorganisir "penyelamatan". Mi kolam (pool noodles) warna-warni dilemparkan ke arah perenang yang tampak paling bingung, dinyatakan sebagai "rakit penyelamat pribadi". Papan pelampung (kickboards) dikumpulkan dan diikat menjadi semacam "armada sekoci" darurat. Instruksinya adalah campuran unik antara jargon penjaga pantai ("Jaga jarak aman dari pusaran air filter!") dan terminologi kelautan yang ia pelajari dari film dokumenter alam ("Awas arus bawah permukaan! Mungkin ada gurita... eh, maksud saya, sampah plastik besar!").
+
+Dan kemudian, ia menggunakan peluitnya lagi. Kali ini bukan hanya tiupan panjang melengking, tetapi serangkaian nada pendek dan panjang yang kompleks, pola yang ia latih diam-diam saat jam istirahat. PRIT.. PRIT.. PRIIIT... TUT.. TUT.. PRIIIIIT! Anehnya, suara itu tampaknya memiliki efek yang tidak terduga. Bukan menenangkan kucing atau mengatur antrean, melainkan menyebabkan benda-benda plastik ringan di kolam—bola pantai, botol air mineral kosong, sandal jepit yang hanyut—mulai bergerak perlahan, membentuk formasi setengah lingkaran yang rapi di sekitar area "bangkai kapal". Seolah-olah peluit itu memancarkan medan gaya aneh yang hanya bereaksi pada polimer tertentu. Ini sangat membantu dalam membersihkan jalur evakuasi menuju tangga kolam. Pak Kumisnu sendiri terkejut, tetapi dengan cepat menganggapnya sebagai bagian dari keajaiban peluit warisan keluarganya.
+
+## Penemuan Mengejutkan di Dek Bebek Karet
+
+Evakuasi berjalan lancar, meskipun sedikit lambat karena beberapa orang berhenti untuk berfoto dengan latar belakang "Mentari Pagi yang Malas" yang semakin kempes. Ibu Endang berhasil diselamatkan dengan rambut sasaknya yang sedikit lepek tapi masih utuh secara struktural. Bapak Junaedi sudah mendapatkan secarik kertas dari petugas kantin dan sibuk menghitung vektor gaya. Adek Bimo sedikit kecewa karena "perangnya" berakhir terlalu cepat. Mas Bambul akhirnya menemukan kacamata renangnya tersangkut di sirip ekor perosotan naga.
+
+Setelah kolam relatif kosong, Pak Kumisnu, ditemani dua petugas kebersihan kolam yang membawa jaring pengambil daun, mendekati lokasi "bencana". Mereka perlu mencari tahu penyebab sebenarnya dari tabrakan multi-wahana ini. Teori sabotase Mas Bambul dengan cepat dikesampingkan setelah ia menjelaskan dengan gugup tentang kacamata renangnya yang hilang.
+
+Penyebabnya ternyata jauh lebih banal dan, dalam konteks Kolam Renang Tirta Amerta Jaya Abadi Sentosa, sangat masuk akal. Terselip di antara lipatan "Mentari Pagi yang Malas" yang kempes dan salah satu bebek karet raksasa, ditemukan biang keladinya: sebuah roti lapis isi selai kacang dan meses, yang separuh tergigit, mengapung dalam kantong plastik klip yang sedikit terbuka.
+
+Investigasi kilat (yang melibatkan tanya jawab singkat dengan beberapa anak kecil yang masih berkeliaran) mengungkapkan bahwa roti lapis itu milik Doni, seorang bocah kelas 4 SD yang mencoba memakannya sambil berenang di atas "Mentari Pagi yang Malas". Saat mencoba meraih botol minumannya yang menggelinding, roti lapis itu terlepas, jatuh ke air, dan entah bagaimana—melalui serangkaian kebetulan fisika yang hanya mungkin terjadi di kolam renang ini—memicu efek domino. Mungkin roti itu menyumbat salah satu katup udara kecil kapal tiup, menyebabkan kebocoran lambat. Atau mungkin seekor bebek karet terkejut melihat roti mengapung dan berbelok tajam, menabrak naga, yang kemudian memantul ke arah kapal. Mekanisme pastinya tetap menjadi misteri kecil yang lezat, seperti roti lapis itu sendiri.
+
+## Epilog: Lautan Tenang (dan Tagihan Pembersihan)
+
+Menjelang sore, suasana di Kolam Renang Tirta Amerta Jaya Abadi Sentosa kembali normal, atau setidaknya, senormal biasanya. "Mentari Pagi yang Malas" telah diseret ke tepi kolam, teronggok seperti ikan paus plastik yang kelelahan, menunggu perbaikan atau mungkin nasib yang lebih menyedihkan di gudang. Air kolam sedikit lebih keruh dari biasanya, mengandung jejak selai kacang dan residu kepanikan ringan.
+
+Pak Kumisnu berdiri di menara pengawasnya lagi, memandang ke arah kolam yang kini lebih tenang. Ia mendapat pujian dari Pak Broto atas "penanganan krisis yang cepat dan efisien", meskipun ada catatan kecil tentang penggunaan terminologi kelautan yang berlebihan. Peluitnya kembali tergantung di lehernya, terasa sedikit lebih berat, mungkin karena beban sejarah atau sisa air kaporit. Ia merenung, bukan tentang makna kehidupan, tetapi tentang apakah ia harus mengusulkan pembelian pelampung berbentuk kapal selam untuk atraksi berikutnya.
+
+Para pengunjung sudah banyak yang pulang, membawa cerita unik untuk dibagikan. Ibu Endang berhasil memperbaiki tatanan rambutnya di toilet wanita. Bapak Junaedi sedang menjelaskan teorinya tentang dinamika fluida pasca-insiden roti lapis kepada siapa saja yang mau mendengarkan. Adek Bimo sedang merengek kepada ibunya, meminta dibelikan bebek karet raksasa. Mas Bambul, dengan kacamata renangnya yang sudah kembali, berenang dengan gaya punggung yang kaku, merasa lega karena tidak jadi tersangka utama dalam konspirasi kolam renang.
+
+Di papan pengumuman dekat pintu keluar, sebuah pemberitahuan baru ditempel: "Mohon untuk tidak membawa makanan ke dalam wahana air tiup. Manajemen tidak bertanggung jawab atas insiden maritim skala kecil yang disebabkan oleh produk roti-rotian." Kehidupan di Kolam Renang Tirta Amerta Jaya Abadi Sentosa terus mengalir, seabsurd arusnya sendiri.
+
+---
+**Illustration:** "An overly dramatic scene inside a brightly lit public swimming pool with blue tiles. In the center, a large, partially deflated inflatable cruise ship named 'Mentari Pagi yg Malas' is awkwardly wedged between a green fiberglass dragon slide and several giant yellow rubber ducks. A mustachioed lifeguard, Pak Kumisnu, stands heroically on an overturned red plastic chair near the pool edge, blowing intensely into a shiny chrome whistle. Several pool-goers float nearby, clinging to colorful pool noodles and kickboards; one woman (Ibu Endang) protectively pats her elaborate hairdo, a man (Bapak Junaedi) scribbles on a wet paper, and a small boy (Adek Bimo) wields a bucket lid like a shield. Floating debris includes sandals, plastic bottles, and a single, sad-looking sandwich in a plastic bag."

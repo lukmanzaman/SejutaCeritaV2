@@ -1,0 +1,106 @@
+# Revolusi Pedal Hijau di Kota Angin-Anginan
+
+Di Kota Angin-Anginan, sebuah kota yang terkenal karena arah anginnya bisa berubah tujuh belas kali sebelum sarapan pagi dan di mana kompas lebih sering digunakan sebagai tatakan gelas daripada penunjuk arah, hiduplah seorang ilmuwan botani yang agak eksentrik. Namanya Profesor Agastya Pranaja, seorang pria yang keyakinannya pada potensi sayuran hijau melebihi keyakinan politisi pada janji kampanyenya. Proyek terbarunya, yang menyita seluruh perhatian (dan sebagian besar dana pensiun istrinya, walau beliau tak pernah benar-benar mengakuinya), adalah pengembangan varietas bayam super.
+
+## Bab Satu: Kelahiran Klorofil Kilat dan Si Karat Manis
+
+Profesor Agastya, dengan kacamata tebal yang sering melorot ke ujung hidung dan jas lab yang warnanya lebih mirip peta tumpahan kopi daripada putih bersih, menghabiskan hari-harinya di rumah kaca belakang rumahnya. Rumah kaca itu sendiri adalah sebuah keajaiban arsitektur yang meragukan, dibangun dari sisa jendela nako, botol plastik bekas, dan optimisme yang berlebihan. Di sanalah ia membudidayakan mahakaryanya: *Spinacia Oleracea Varietas Cepat Responsif*, atau yang lebih sering ia sebut dengan nama panggung "Bayam Klorofil Kilat".
+
+Bayam ini bukan bayam biasa. Daunnya berkilauan dengan rona hijau zamrud yang begitu intens, seolah-olah setiap helainya menelan bola lampu neon kecil. Menurut teori Profesor Agastya, yang didasarkan pada campuran rumit antara jurnal ilmiah, mimpi setelah makan malam rendang, dan bisikan dari tanaman bonsainya, Bayam Klorofil Kilat memiliki kemampuan untuk... yah, dia belum *yakin* seratus persen apa kemampuannya. Hipotesisnya berkisar dari "mempercepat metabolisme hingga kecepatan cahaya" hingga "memampukan komunikasi telepati dengan invertebrata". Sejauh ini, satu-satunya efek yang teramati secara konsisten adalah membuat kelinci percobaannya, seekor kelinci bernama Albertus Einsteinius, menolak makan wortel dan malah mencoba mengunyah kabel listrik dengan tatapan penuh perhitungan. Profesor menganggap ini sebagai kemajuan.
+
+Untuk mobilitas sehari-hari, terutama saat mengangkut pupuk organik spesial (yang resepnya melibatkan kulit durian fermentasi dan puisi-puisi Chairil Anwar yang dibacakan dengan intonasi yang tepat), Profesor Agastya mengandalkan teman setianya: sebuah sepeda onthel tua warisan kakek buyutnya. Sepeda itu, yang ia beri nama penuh kasih sayang "Si Karat Manis", adalah sebuah relik zaman kolonial yang lebih banyak karat daripada cat aslinya. Rangkanya kokoh walau berderit-derit protes setiap kali dikayuh, belnya mengeluarkan suara "kring-kring" yang serak seperti kodok tersedak, dan yang paling khas, pedal kirinya selalu mengeluarkan bunyi *ngiiik-krieeet* yang unik setiap tiga putaran penuh. Bunyi ini, bagi penduduk sekitar Gang Melati tempat Profesor tinggal, sudah menjadi semacam jam penanda waktu tidak resmi. "Ah, jam *ngiiik-krieeet* pagi," kata mereka, "Profesor pasti mau ke pasar beli ragi tape."
+
+Profesor sangat menyayangi Si Karat Manis. Baginya, sepeda itu bukan sekadar alat transportasi, melainkan partner dalam petualangan ilmiahnya. Ia sering terlihat mengayuh pelan menyusuri jalanan kota, keranjang depan penuh dengan pot-pot kecil berisi prototipe Bayam Klorofil Kilat, sambil bergumam sendiri tentang fotosintesis kuantum dan kemungkinan eksistensi kesadaran kolektif pada lumut kerak. Kadang-kadang, ia bahkan berbicara pada sepedanya. "Tenang, Karat Manis," bisiknya pada suatu tanjakan curam, "setelah ini kita minum oli gardan premium, ya? Atau mungkin sedikit polesan semir sepatu?" Sepeda itu, tentu saja, hanya menjawab dengan deritan familiar pedal kirinya.
+
+## Bab Dua: Insiden Pasar Pagi dan Penyebaran Tak Sengaja
+
+Suatu Rabu pagi yang cerahnya meragukan (awan berbentuk donat raksasa menggantung curiga di atas kota), Profesor Agastya memutuskan untuk membawa sampel perdana Bayam Klorofil Kilat yang sudah matang panen ke "Laboratorium Analisis Nutrisi Independen"—yang sebenarnya adalah warung kopi Pak Bejo di ujung jalan, tempat berkumpulnya para ahli filsafat jalanan dan pemain catur ulung yang kadang-kadang bisa diajak berdiskusi tentang kadar antioksidan.
+
+Ia memuat beberapa ikat Bayam Klorofil Kilat yang paling berkilau ke dalam keranjang Si Karat Manis. Daun-daun hijau itu tampak begitu segar dan menggoda, memantulkan sinar matahari pagi dengan cara yang membuat beberapa kucing liar di gang menatapnya dengan penuh minat, seolah mempertimbangkan karier baru sebagai vegetarian. Profesor, sambil bersenandung lagu tentang struktur molekul klorofil yang ia ciptakan sendiri, mulai mengayuh sepedanya. *Kring-kring... ngiiik-krieeet... kring-kring...*
+
+Perjalanan menuju warung Pak Bejo melewati Pasar Kaget Subuh, sebuah institusi lokal yang muncul entah dari mana setiap pagi dan menghilang tanpa jejak saat matahari mulai meninggi. Pasar ini adalah kaleidoskop aktivitas: ibu-ibu bertawar sengit harga cabai, pedagang ayam berteriak mempromosikan dagangannya dengan volume setara konser rock, dan di tengah semua itu, seorang pria berkumis tebal melintir bernama Bambang "Si Kumis Melintir" Perkasa sedang mencoba memecahkan rekor angkat karung beras terbanyak sambil mengenakan kaos singlet bergambar parodi pelaut pemakan bayam yang lengannya menggembung tidak proporsional—"Pelaut Paijo Si Pemakan Kangkung".
+
+Saat Profesor Agastya bermanuver melewati kerumunan dengan Si Karat Manis, sebuah insiden tak terhindarkan terjadi. Seekor ayam jago yang baru saja lolos dari kandangnya, dalam kepanikan eksistensialnya, memutuskan untuk terbang rendah tepat di depan roda sepeda Profesor. Untuk menghindari tabrakan frontal yang berpotensi mengubah ayam itu menjadi nugget prematur, Profesor membanting setang sepedanya ke kiri. Si Karat Manis, yang tidak dirancang untuk manuver mendadak seperti itu, oleng dengan hebat.
+
+*BRAK! NGIIIIK-KRIEEET! KRAK!*
+
+Sepeda itu terjatuh dengan anggunnya seekor gajah yang terpeleset kulit pisang. Profesor Agastya berhasil melompat turun tepat waktu, hanya mengalami sedikit luka pada martabatnya. Namun, muatan berharganya, Bayam Klorofil Kilat, terlempar dari keranjang dan tersebar di antara lapak-lapak pedagang. Beberapa ikat mendarat mulus di tumpukan sayuran Ibu Kunti Lestari, seorang sosialita pasar yang terkenal dengan gosip terbarunya dan obsesinya pada ramuan awet muda alami. Beberapa helai daun tercecer di dekat kaki Bambang Si Kumis Melintir, yang baru saja gagal mengangkat karung beras kelimanya dan sedang menyalahkan gravitasi. Beberapa lainnya terguling dan menghilang di bawah lapak penjual jimat keberuntungan.
+
+Dalam kekacauan sesaat itu, Profesor Agastya, yang lebih khawatir pada kondisi Si Karat Manis (sadelnya sedikit miring), hanya berhasil mengumpulkan kembali sebagian kecil bayamnya. "Oh, tidak! Klorofil Kilatku!" serunya panik, namun suaranya tenggelam oleh riuh pasar.
+
+Sementara itu, Ibu Kunti, melihat bayam hijau berkilauan yang aneh itu di antara dagangan kangkungnya, berpikir, "Wah, sayuran impor baru? Pasti bagus untuk masker wajah anti-keriput!" Ia dengan sigap menyisihkan beberapa ikat untuk dibawa pulang.
+
+Bambang Si Kumis Melintir, melihat daun hijau yang jatuh di dekat sepatunya, teringat pada idolanya, Pelaut Paijo. "Ini pasti pertanda!" gumamnya sambil memungut beberapa helai. "Bayam super! Dengan ini, aku pasti bisa mengangkat truk gandeng!" Ia menyelipkan daun-daun itu ke saku celananya dengan tatapan penuh tekad.
+
+Tanpa disadari Profesor Agastya, benih-benih kekacauan absurd baru saja disebar di Kota Angin-Anginan.
+
+## Bab Tiga: Efek Samping yang Tak Terduga dan Ambisi yang Menggelitik
+
+Pulang ke rumah dengan hati sedikit murung dan keranjang sepeda yang jauh lebih kosong, Profesor Agastya mencoba menganalisis sisa Bayam Klorofil Kilat yang berhasil ia selamatkan. Ia memberikannya kepada Albertus Einsteinius, yang kali ini tidak mencoba mengunyah kabel, melainkan mulai menatap dinding dengan intensitas seorang filsuf yang merenungkan makna keberadaan semesta, sesekali menggerak-gerakkan hidungnya seirama dengan detik jam dinding. "Perkembangan menarik," catat Profesor dalam jurnalnya, "Subjek AE menunjukkan tendensi kontemplatif akut pasca-konsumsi BKK."
+
+Sementara itu, di sudut lain Kota Angin-Anginan, efek Bayam Klorofil Kilat mulai menampakkan diri dengan cara yang jauh lebih... dramatis.
+
+Ibu Kunti Lestari, setibanya di rumah, langsung mempraktikkan ide briliannya. Ia menumbuk halus beberapa ikat Bayam Klorofil Kilat dengan sedikit air mawar dan madu hutan (yang ia yakini berasal dari lebah yang hanya mengisap nektar bunga Wijayakusuma saat bulan purnama). Ia mengoleskan masker hijau berkilauan itu ke wajahnya, berharap mendapatkan kulit kencang bak porselen Dinasti Ming. Hasilnya? Kulitnya memang terasa lebih kencang. Sangat kencang. Begitu kencangnya hingga ia tidak bisa mengubah ekspresi wajahnya sama sekali. Selama dua jam berikutnya, wajah Ibu Kunti terpatri dalam senyum tipis misterius, seperti Mona Lisa yang baru saja mendengar lelucon bagus tapi terlalu sopan untuk tertawa terbahak-bahak. Ia mencoba cemberut saat suaminya lupa membuang sampah, tapi yang keluar tetap senyum tipis. Ia mencoba terkejut saat mendengar gosip terbaru dari grup WhatsApp kompleks, tapi wajahnya tetap tersenyum. Ini menimbulkan kebingungan massal di antara teman-teman arisannya.
+
+Di sisi lain kota, Bambang Si Kumis Melintir memutuskan untuk menguji kekuatan barunya. Setelah menelan beberapa lembar daun Bayam Klorofil Kilat mentah-mentah (rasanya, menurutnya, "seperti rumput yang baru dipotong dicampur baterai bekas"), ia pergi ke pangkalan ojek terdekat. Dengan penuh percaya diri, ia mencoba mengangkat sebuah motor bebek yang sedang diparkir. Hasilnya tidak seperti yang diharapkan. Ia tidak menjadi super kuat. Alih-alih, setiap kali ia mengerahkan tenaga, kumisnya mulai berputar dengan kecepatan tinggi seperti baling-baling helikopter mini. Semakin keras ia mencoba mengangkat, semakin cepat kumisnya berputar, menghasilkan angin sepoi-sepoi yang menerbangkan debu dan daun kering di sekitarnya. Para tukang ojek menatapnya dengan campuran antara geli dan khawatir. "Kang Bambang," kata salah satu dari mereka, "itu kumis apa kipas angin portable?" Bambang, yang merasa pusing karena getaran di atas bibirnya, hanya bisa menyalahkan kualitas bayam. "Pasti ini bayam KW!" gerutunya sambil memegangi kumisnya yang masih bergetar pelan.
+
+Namun, ada satu efek samping yang lebih aneh dan luput dari perhatian semua orang, kecuali mungkin seekor kucing belang tiga yang kebetulan menjilat sedikit sari Bayam Klorofil Kilat yang tercecer di pasar. Kucing itu, yang biasanya menghabiskan waktunya tidur di atas tumpukan karung goni, tiba-tiba duduk tegak, berdehem, dan mulai menyanyikan aria "Nessun Dorma" dari opera Turandot dengan suara bariton yang mengejutkan, sebelum akhirnya kembali tertidur pulas seolah tidak terjadi apa-apa. Sayangnya, tidak ada saksi mata manusia untuk kejadian ini, sehingga potensi Bayam Klorofil Kilat sebagai pemicu bakat opera pada felin domestik tetap menjadi misteri.
+
+## Bab Empat: Pencerahan di Atas Pedal dan Misteri Kinetik
+
+Profesor Agastya mulai merasa ada yang tidak beres. Laporan-laporan aneh mulai beredar di sekitar Gang Melati. Ada yang melihat Ibu Kunti tersenyum tanpa henti selama rapat RT, ada yang melihat kumis Bambang berputar saat mencoba membuka tutup botol kecap. Ditambah lagi, Albertus Einsteinius kini telah menyusun ulang serutan kayu di kandangnya menjadi pola fraktal yang rumit. Profesor mulai curiga, Bayam Klorofil Kilat miliknya mungkin memiliki efek yang lebih spesifik dan kontekstual daripada yang ia duga.
+
+Suatu sore, saat sedang merenung sambil memoles Si Karat Manis di teras rumahnya, sebuah ide melintas di benaknya. "Bagaimana jika... bagaimana jika efek bayam ini terkait dengan *gerakan*?" gumamnya. "Bagaimana jika energi kinetik...?"
+
+Ia teringat sesuatu yang pernah ia baca sekilas dalam sebuah jurnal fisika teoretis yang meragukan, tentang kemungkinan interaksi antara senyawa organik kompleks dan medan energi lokal yang dipicu oleh gerakan berulang. Teori itu dianggap sampah oleh komunitas ilmiah arus utama, tapi bagi Profesor Agastya, itu terdengar sangat masuk akal, terutama setelah segelas wedang jahe.
+
+Untuk menguji hipotesis barunya, ia memutuskan melakukan eksperimen terkontrol. Ia mengambil sejumput kecil Bayam Klorofil Kilat yang tersisa, mengunyahnya perlahan, lalu naik ke atas Si Karat Manis. Ia mulai mengayuh sepedanya pelan-pelan mengelilingi halaman rumahnya yang tidak seberapa luas. *Kring-kring... ngiiik-krieeet... kring-kring...*
+
+Awalnya tidak terjadi apa-apa. Ia hanya merasakan sensasi segar di mulutnya dan sedikit pusing, mungkin karena mengayuh berputar-putar. Namun, saat ia menambah kecepatan, sesuatu yang aneh mulai terasa. Udara di sekitarnya tampak... mengental. Warna-warna di taman bunganya tampak lebih cerah, lebih hidup. Dan yang paling aneh, setiap kali pedal kiri Si Karat Manis berbunyi *ngiiik-krieeet*, ia merasa mendapatkan kilasan pemahaman mendalam tentang topik-topik acak.
+
+*Ngiiik-krieeet!* (Kilasan tentang sejarah singkat sendok garpu di Eropa abad pertengahan).
+*Ngiiik-krieeet!* (Pemahaman intuitif tentang algoritma rekomendasi video kucing lucu di internet).
+*Ngiiik-krieeet!* (Kesadaran mendadak bahwa pola retakan di tembok garasinya membentuk peta Pulau Kalimantan jika dilihat dari sudut tertentu).
+
+"Eureka!" seru Profesor Agastya, nyaris kehilangan keseimbangan. "Ini bukan sekadar bayam super! Ini adalah... Bayam Pemicu Asosiasi Kinetik Sinkronis!" Ia menyadari bahwa efek Bayam Klorofil Kilat hanya aktif secara optimal ketika dikonsumsi oleh seseorang yang sedang melakukan gerakan ritmis tertentu—dan entah bagaimana, frekuensi deritan pedal Si Karat Manis yang unik itu bertindak sebagai semacam kunci resonansi!
+
+Efek pada Ibu Kunti (kekakuan otot wajah akibat gerakan menumbuk dan mengoles yang ritmis saat membuat masker) dan Bambang (rotasi kumis akibat kontraksi otot yang berulang saat mencoba mengangkat beban) kini masuk akal dalam kerangka teori barunya yang absurd. Mereka mengalami efek samping karena melakukan gerakan ritmis setelah mengonsumsi bayam, tetapi tanpa "kunci" yang tepat—yaitu, frekuensi *ngiiik-krieeet* Si Karat Manis.
+
+Penemuan ini membuka cakrawala baru bagi Profesor Agastya. Potensi aplikasinya tak terbatas! Bayangkan: kurir paket yang bisa menghafal seluruh rute pengiriman dalam sekejap, akuntan yang bisa memahami laporan keuangan paling rumit hanya dengan mengetuk-ngetukkan jari, politisi yang... yah, mungkin tidak semua potensi bagus.
+
+Namun, ada masalah. Bayamnya yang paling berharga kini tersebar di tangan orang-orang yang tidak mengerti cara kerjanya. Ia harus mendapatkannya kembali, sebelum terjadi insiden yang lebih aneh lagi—misalnya, seseorang mencoba menari poco-poco setelah makan bayam itu dan secara tidak sengaja membuka portal ke dimensi lain yang dihuni oleh entitas yang terbuat dari puding mangga.
+
+## Bab Lima: Pengejaran Hijau dan Simfoni Derit Pedal
+
+Misi penyelamatan Bayam Klorofil Kilat pun dimulai. Berbekal sisa bayam terakhir sebagai "bahan bakar" dan Si Karat Manis sebagai "wahana pencerahan", Profesor Agastya mengayuh sepedanya menyusuri jalanan Kota Angin-Anginan. Ia memutuskan target pertamanya adalah Bambang Si Kumis Melintir, yang kabarnya terakhir terlihat sedang mencoba "memutar" tiang listrik di alun-alun kota.
+
+Saat Profesor mendekati alun-alun, ia melihat pemandangan yang mengkonfirmasi laporannya. Bambang sedang berpegangan pada tiang listrik, wajahnya merah padam karena berusaha, dan kumisnya berputar begitu kencang hingga menghasilkan suara *wusss-wusss* yang samar. Beberapa anak kecil menonton dengan takjub, mengira itu adalah atraksi sirkus baru.
+
+"Bambang! Hentikan!" teriak Profesor sambil mengerem Si Karat Manis (yang mengeluarkan suara decitan mirip tikus terjepit). "Bayam itu bukan untuk memutar properti kota!"
+
+Bambang, terkejut, melepaskan pegangannya pada tiang listrik. Kumisnya perlahan melambat. "Profesor? Jadi ini bayam Anda? Kenapa tidak membuat saya kuat seperti Pelaut Paijo?"
+
+"Ceritanya panjang, Bambang," kata Profesor sambil turun dari sepeda. "Singkatnya, efeknya lebih... halus. Dan mungkin sedikit aneh. Kembalikan sisa bayam yang kau punya."
+
+Tepat saat Bambang hendak merogoh sakunya, Ibu Kunti Lestari muncul entah dari mana, wajahnya masih membeku dalam senyum tipis. Ia rupanya mengikuti Profesor, curiga bahwa bayam "impor" itu memiliki khasiat lain yang dirahasiakan. "Jangan berikan padanya, Bambang!" seru Ibu Kunti (walaupun ekspresinya tetap ramah). "Bayam ini kunci awet muda! Saya merasakannya! Walaupun saya tidak bisa cemberut lagi, tapi keriput saya berkurang 0,01 milimeter, saya yakin!"
+
+Terjadilah perebutan verbal singkat antara Profesor, Bambang (yang masih bingung antara ingin kuat atau ingin kumisnya berhenti berputar), dan Ibu Kunti (yang mencoba terlihat marah tapi gagal total karena efek masker). Di tengah kebingungan itu, seekor anjing kampung yang penasaran menyelinap dan menggondol sisa Bayam Klorofil Kilat yang ada di saku Bambang, lalu kabur melintasi alun-alun.
+
+"Tidaaak! Bayamku!" seru Profesor. Tanpa pikir panjang, ia melompat kembali ke atas Si Karat Manis dan mengejar anjing itu. Bambang dan Ibu Kunti, entah karena alasan apa, ikut mengejar di belakangnya—Bambang berlari sambil sesekali kumisnya berputar kecil, Ibu Kunti berlari sambil tetap tersenyum misterius.
+
+Pengejaran itu membawa mereka melintasi jalanan kota yang ramai. Profesor mengayuh sepedanya sekuat tenaga. *Kring-kring... ngiiik-krieeet... kring-kring...* Setiap kali bunyi *ngiiik-krieeet* terdengar, Profesor mendapatkan kilasan ide brilian untuk menangkap anjing itu: "Gunakan sosis!" "Alihkan perhatiannya dengan bola!" "Tanyakan padanya secara sopan apakah ia bersedia mengembalikan bayam itu!"
+
+Saat mereka melewati pasar tempat insiden awal terjadi, anjing itu berlari zig-zag di antara lapak-lapak. Profesor, yang kini pikirannya dipenuhi berbagai strategi penangkapan anjing berkat efek bayam dan derit pedal, bermanuver dengan lincah. Tiba-tiba, anjing itu tersandung tali pengikat terpal dan menjatuhkan bungkusan bayam itu tepat di depan... Si Karat Manis.
+
+Profesor mengerem mendadak. *Ciiiiiiiiiiiiittt... NGIIIIK-KRIEEET!* Kali ini, bunyi derit pedal kirinya terdengar lebih keras, lebih panjang, seolah mencapai puncak simfoninya. Dan pada saat itu, sesuatu yang benar-benar aneh terjadi.
+
+Selama sepersekian detik, semua orang dan segala sesuatu dalam radius sepuluh meter dari Si Karat Manis—termasuk Profesor, Bambang, Ibu Kunti, anjing itu, beberapa pedagang, dan setumpuk buah naga—mengalami sensasi waktu yang melambat drastis, diiringi pemahaman mendalam tentang absurditas situasi yang sedang mereka alami. Mereka semua, dalam momen singkat itu, menyadari betapa konyolnya mengejar seekor anjing demi beberapa lembar bayam berkilauan di sebuah kota yang anginnya saja tidak bisa memutuskan arah.
+
+Kemudian, momen itu berlalu. Waktu kembali normal. Anjing itu menggonggong bingung, lalu kabur ke arah lain. Bambang menggaruk kepalanya, kumisnya berhenti berputar. Ibu Kunti mengerjap, dan entah bagaimana, senyum bekunya sedikit melunak menjadi ekspresi heran.
+
+Profesor Agastya memungut bungkusan bayamnya yang berharga. Ia menatap Si Karat Manis, lalu pada orang-orang di sekitarnya. Ia baru saja menyaksikan potensi sebenarnya dari kombinasinya: bukan kekuatan super, bukan awet muda, bukan pula pencerahan pribadi—melainkan kemampuan untuk sesaat menyinkronkan kesadaran kolektif dalam radius tertentu pada apresiasi bersama terhadap kekonyolan hidup. Itu adalah kemampuan yang sangat spesifik, mungkin tidak terlalu berguna, tapi jelas sangat absurd.
+
+"Baiklah," kata Profesor pada kerumunan yang masih sedikit linglung. "Sepertinya... eksperimen hari ini cukup sampai di sini." Ia memasukkan bayamnya ke keranjang, menaiki Si Karat Manis, dan dengan bunyi *kring-kring... ngiiik-krieeet* yang kini terdengar sedikit lebih bijaksana, ia mengayuh sepedanya pulang, meninggalkan Bambang yang merenungkan filosofi perputaran kumis dan Ibu Kunti yang mencoba—dan hampir berhasil—mengangkat sebelah alisnya. Kota Angin-Anginan kembali normal, atau setidaknya, senormal kota itu biasanya. Dan Albertus Einsteinius di rumah, entah bagaimana, telah berhasil menyusun serutan kayunya menjadi potret Profesor Agastya yang sedang tersenyum simpul.
+
+---
+**Illustration:** "An eccentric, middle-aged Indonesian professor with thick glasses, wearing a slightly stained lab coat, is frantically riding an old, rusty vintage bicycle ('sepeda onthel') named 'Si Karat Manis'. The bicycle's front basket is overflowing with unnaturally bright, almost glowing green spinach. Behind him, a muscular man with a ridiculously twirling mustache and a woman whose face is frozen in a permanent, eerie smile are chasing him through a chaotic morning market scene. A stray cat in the foreground is singing opera with surprising gusto. The overall mood is brightly lit, chaotic, and humorously absurd."

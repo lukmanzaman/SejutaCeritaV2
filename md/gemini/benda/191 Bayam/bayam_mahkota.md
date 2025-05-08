@@ -1,0 +1,44 @@
+# Daun Keramat Krisis Sayuran
+
+## Mengenai Kepanikan Berklorofil
+
+Kerajaan Monokotilia adalah sebidang tanah yang terjepit di antara pegunungan yang tampak bosan dan sungai yang mengalir dengan kecepatan yang membuat siput terlihat seperti atlet Olimpiade. Keberadaannya sering luput dari peta dunia, bukan karena ukurannya yang mungil, tetapi lebih karena para kartografer cenderung lupa menggambarnya setelah makan siang. Kekayaan Monokotilia, yang secara mengejutkan cukup lumayan untuk ukuran negara yang sering dikira sebagai kesalahan cetak pada peta, seluruhnya berasal dari satu sumber: *Spinacia Regalis Monokotilensis*, atau yang lebih dikenal sebagai Bayam Raja Agung. Ini bukan bayam biasa yang Anda temukan layu di supermarket. Bayam ini memiliki urat daun berpola rumit yang, jika dilihat di bawah mikroskop oleh orang yang tepat (dan mungkin sedikit kurang tidur), konon bisa meramalkan hasil pertandingan kriket antar-desa minggu depan.
+
+Di jantung kerajaan, atau lebih tepatnya di atas kepala penguasanya saat acara-acara resmi, bertenggerlah Veridia Corona. Mahkota ini bukanlah lambang kekuasaan yang terbuat dari logam mulia atau batu berkilauan. Oh, tidak. Itu akan terlalu… biasa. Veridia Corona terbuat dari fosil *Spinacia Regalis* berusia ribuan tahun, yang entah bagaimana caranya mengkristal menjadi substansi hijau cemerlang yang kerasnya melebihi intan namun rapuhnya setara ego seorang penyair yang baru ditolak karyanya.
+
+Hari itu dimulai seperti hari biasa di Monokotilia: matahari bersinar dengan enggan, burung-burung berkicau sumbang, dan Raja Reginald III sedang sibuk mencoba menukar perangko langka bergambar brokoli albino dengan perangko bergambar lobak ungu milik kepala pos. Lalu, kepanikan pecah. Veridia Corona lenyap dari bantal beludru lusuhnya di Ruang Pusaka.
+
+## Misteri Veridia Corona yang Tidak Terlalu Misterius
+
+Kepala Keamanan, Grizelda Grunt, seorang wanita yang struktur tulangnya seolah dirancang untuk menahan benturan meteor kecil dan memiliki tatapan yang bisa membuat susu segar langsung basi, segera mengambil alih komando. "Kunci semua pintu!" geramnya, meskipun Monokotilia hanya memiliki tiga pintu utama dan salah satunya sudah rusak engselnya sejak insiden parade lobak tahun lalu. "Interogasi semua orang!"
+
+Tersangka utama, setidaknya menurut logika Grizelda yang cenderung mengarah pada kesimpulan tercepat dan paling tidak masuk akal, adalah Brenda Higgins. Brenda, seorang turis dari kota Grimsby yang terkenal akan aroma ikannya yang khas, sedang berlibur mencoba "menemukan dirinya sendiri" (sebuah konsep yang menurut Grizelda sangat mencurigakan) dan secara tidak sengaja menaiki kereta yang salah – kereta barang pengangkut pupuk kandang tujuan Monokotilia. Dia ditemukan sedang kebingungan di alun-alun kota, memegang brosur wisata yang sudah kedaluwarsa tiga tahun, dan bertanya di mana bisa mendapatkan secangkir teh Earl Grey yang layak. Keberadaannya yang jelas-jelas asing dan permintaannya yang spesifik akan teh membuatnya menjadi kandidat sempurna pelaku kejahatan internasional di mata Grizelda.
+
+Sementara Grizelda mencoba membuat Brenda mengaku dengan menunjukkan serangkaian gambar berbagai jenis selada (sebuah teknik interogasi yang dipelajarinya dari manual kepolisian yang salah cetak), Profesor Alistair Crumplebottom, sang Ahli Bayam Kerajaan, tampak lebih gelisah daripada yang lain. Namun, kegelisahannya bukan tentang mahkota. "Reginald, ini bencana!" serunya kepada Raja, mengabaikan Grizelda yang sedang memaksa Brenda mengidentifikasi *Lactuca sativa var. crispa* dari jarak sepuluh meter. "Spesimen BR-7a menunjukkan pola urat daun yang tidak teratur! Ini belum pernah terjadi sebelumnya! Mungkin ini pertanda… keruntuhan pasar saham bayam global!"
+
+Raja Reginald, yang lebih khawatir perangko lobak ungunya mungkin tertukar dengan perangko kubis keriting biasa, hanya bergumam, "Ya, ya, Alistair. Mengerikan. Tapi apakah kau melihat mahkotaku? Yang hijau itu? Agak penting, kau tahu."
+
+Petunjuk mulai bermunculan, atau lebih tepatnya, hal-hal aneh yang oleh Grizelda dianggap petunjuk. Ada remah-remah biskuit gandum utuh di dekat tempat mahkota (Grizelda mencurigai ini adalah kode rahasia sindikat pencuri internasional), bau samar cairan pembersih lantai beraroma pinus di udara (jelas upaya menghilangkan jejak!), dan secarik kertas di bawah bantal mahkota bertuliskan, "Ingat: fotosintesis optimal ≠ kebahagiaan sejati." Grizelda yakin ini adalah pesan filosofis dari sang pencuri, mungkin seorang anarkis vegetarian.
+
+## Intervensi Teh dan Ulat Bulu
+
+Brenda, setelah gagal total dalam tes identifikasi selada (dia bersumpah selada keriting dan selada romaine terlihat sama saja dari jauh), diizinkan untuk membuat tehnya sendiri di dapur istana, di bawah pengawasan ketat seorang penjaga yang lebih tertarik pada acara radio tentang budidaya jamur. Saat itulah dia melihatnya. Di sudut laboratorium Profesor Crumplebottom yang berantakan, yang bersebelahan dengan dapur, tergeletak Veridia Corona. Mahkota itu terjepit di antara tabung reaksi berisi cairan hijau berpendar dan sebuah alat sentrifugal yang tampak berbahaya.
+
+"Profesor!" seru Brenda, hampir menumpahkan tehnya. "Mahkotanya!"
+
+Profesor Crumplebottom melompat kaget, menjatuhkan setumpuk diagram urat daun bayam. "Oh, itu," katanya gugup, mencoba menyembunyikan mahkota di belakang punggungnya, sebuah tindakan yang sia-sia mengingat ukuran mahkota dan postur bungkuk sang profesor. "Hanya… eh… melakukan sedikit analisis spektroskopi. Untuk memastikan keasliannya, tentu saja." Bau pembersih lantai beraroma pinus tiba-tiba terasa lebih kuat di dekatnya. "Dan catatan itu? Pengingat pribadi saya. Terlalu banyak bekerja."
+
+Saat itulah kebenaran yang sebenarnya, yang jauh lebih membosankan daripada teori konspirasi Grizelda, terungkap. Profesor Crumplebottom telah "meminjam" mahkota untuk mencoba mengekstrak DNA purba dari bayam fosil tersebut. Tujuannya? Menciptakan varietas *Spinacia Regalis* baru yang kebal terhadap ancaman terbesar Monokotilia saat ini: serangan hama *Philosophicus Eruca*, Ulat Bulu Pemikir. Ulat ini tidak hanya memakan daun Bayam Raja Agung, tetapi juga melakukannya sambil meninggalkan jejak lendir berupa puisi eksistensial pendek, yang membuat para petani depresi. Ternyata, krisis sebenarnya bukanlah mahkota yang hilang, tetapi potensi kepunahan bayam yang menjadi tulang punggung ekonomi kerajaan. Mahkota adalah harapan terakhir Profesor. Bau pembersih itu berasal dari usahanya mensterilkan alat-alatnya secara panik.
+
+Tepat ketika Grizelda hendak menerkam Profesor karena menyalahgunakan properti kerajaan (dan merusak teori konspirasinya), Brenda, dalam momen kejernihan yang hanya bisa datang dari kombinasi kebingungan total dan secangkir teh yang hampir tumpah, menyela. "Tapi, Profesor," katanya pelan, menunjuk ke arah pot tanaman bayam di sudut laboratorium yang daunnya penuh lubang dan puisi lendir. "Bukankah ulat-ulat itu tidak suka cahaya terang? Kenapa tidak pasang lampu sorot saja di ladang?"
+
+Keheningan melanda ruangan. Profesor Crumplebottom mengerjap. Raja Reginald, yang baru saja menemukan perangko lobaknya menempel di ujung hidungnya, tampak tercerahkan. Grizelda mendengus, kecewa karena solusinya tidak melibatkan borgol atau interogasi lebih lanjut.
+
+## Sebuah Akhir yang Mungkin Hijau
+
+Dan begitulah, krisis Monokotilia (mungkin) teratasi bukan oleh analisis DNA purba atau interogasi paksa, tetapi oleh saran sederhana dari seorang turis yang tersesat dan secangkir teh. Lampu-lampu sorot dipasang di ladang bayam, dan Ulat Bulu Pemikir, yang ternyata lebih menyukai merenung dalam keremangan, memutuskan untuk pindah ke ladang lobak tetangga (yang membuat Raja Reginald sedikit cemas tentang koleksi perangkonya).
+
+Mahkota Veridia Corona dikembalikan ke tempatnya, meskipun sedikit tergores oleh alat sentrifugal Profesor. Profesor Crumplebottom berjanji akan lebih fokus pada metode pengendalian hama konvensional (seperti memutar musik pop yang sangat buruk dengan sangat keras). Grizelda Grunt tetap mencurigai semua orang, terutama teh Earl Grey. Dan Brenda Higgins? Dia akhirnya berhasil mendapatkan secangkir teh yang layak dan tiket kereta api (kali ini yang benar) untuk keluar dari Monokotilia, membawa pulang cerita yang mungkin tidak akan dipercaya siapa pun di Grimsby. Kerajaan Monokotilia kembali tenang, setidaknya sampai panen lobak ungu berikutnya.
+
+---
+**Illustration:** "A frantic, bespectacled professor in a messy lab coat attempting to jam a ridiculously large, glowing green crystallized spinach crown into a scientific centrifuge, while a bewildered king with a postage stamp stuck on his nose looks on, and a very ordinary-looking woman holding a teacup gestures towards a potted plant being eaten by philosophical caterpillars leaving slimy trails of poetry."

@@ -1,0 +1,48 @@
+# Tinta Instan Nasib Sementara
+
+## Keadaan Darurat Kertas Kopi
+
+Barnaby "Bar" Kertasasmita sedang menghadapi krisis. Bukan jenis krisis yang melibatkan negosiasi sandera atau ancaman meteor, melainkan jenis krisis yang jauh lebih personal dan, jujur saja, lebih menyebalkan: layar pengolah katanya menampilkan halaman kosong yang memantul dengan keputihan arogan. Ini sudah hari keempat. Kebuntuan ide, atau *writer's block* sebagaimana istilah kerennya di kalangan orang-orang yang suka mengeluh tentang pekerjaan mereka, telah mencengkeram otaknya seperti gurita pelit yang menolak melepaskan koin terakhirnya.
+
+Apartemennya, sebuah unit studio yang lebih cocok disebut "lemari lapang dengan jendela", adalah monumen bagi peradaban sekali pakai. Gelas kopi kertas dari berbagai merek ternama membentuk menara miring yang mengancam hukum gravitasi di sudut ruangan. Piring plastik bekas makan malam instan tiga hari lalu masih tergeletak di meja, menawarkan ekosistem mini bagi bakteri oportunistik. Bahkan pena yang digunakannya – selusin pena murah yang dibelinya karena "lebih hemat daripada beli satu yang bagus" – kini teronggok tak berdaya, tintanya habis atau bocor, menciptakan konstelasi noda abstrak di atas tagihan listrik yang belum dibayar.
+
+Bar menyesap kopinya yang ke-delapan hari itu dari cangkir kertas yang kesembilan (satu cangkir terguling tragis tadi pagi). Kafein berdengung di nadinya seperti sekawanan lebah digital, tetapi alih-alih memicu inspirasi, zat itu hanya membuatnya semakin sadar akan kekosongan absolut di kepalanya. Novelnya, sebuah mahakarya yang direncanakan berjudul "Cinta di Reruntuhan Robot Pemanggang Roti", macet di Bab Tiga, tepat setelah protagonis pria secara heroik berhasil membuka sekaleng kacang polong kedaluwarsa. Sungguh antiklimaks.
+
+"Ini semua salahmu," gumam Bar pada cangkir kertas di tangannya, yang logonya menampilkan biji kopi tersenyum secara tidak wajar. "Kau dan teman-temanmu. Kalian membuat segalanya jadi... sementara. Sekali pakai. Termasuk ide-ideku." Cangkir itu, tentu saja, tidak menjawab. Itu adalah salah satu kelemahan utama barang sekali pakai: mereka sangat buruk dalam percakapan.
+
+## Pencarian Solusi Kilat
+
+Putus asa, Bar memutuskan bahwa masalah sementara membutuhkan solusi sementara. Dia menjelajahi internet, melewati iklan-iklan tentang cara menjadi kaya dalam semalam dan kucing yang bisa bermain piano, hingga akhirnya menemukan "Paket Inspirasi Instan 24 Jam – Dijamin Membuka Keran Kreativitas Anda!" Harganya setara dengan biaya makan seminggu, tetapi Bar sedang tidak dalam mood untuk berpikir rasional.
+
+Paket itu tiba keesokan paginya, dikirim oleh kurir yang tampak sama lelahnya dengan Bar, dalam sebuah kotak kardus yang ironisnya terlalu besar dan kokoh untuk disebut sekali pakai. Isinya? Sebungkus permen mint rasa *peppermint* arktik (yang hanya membuat hidungnya terasa dingin), sebuah pulpen dengan lampu LED (yang mati setelah tiga kali klik), dan sebuah voucher diskon 10% untuk layanan streaming yang sudah dilanggan oleh Bar. Tidak ada inspirasi. Hanya rasa kecewa yang familier dan rasa mint yang menusuk.
+
+"Mungkin masalahnya bukan di aku," pikir Bar, sebuah pemikiran berbahaya yang sering muncul saat seseorang mencoba menghindari tanggung jawab. "Mungkin... mungkin ini sabotase!" Matanya menyipit, menatap dinding tipis yang memisahkannya dari apartemen Ibu Puspita, seorang wanita paruh baya yang memiliki hobi aneh mengumpulkan botol plastik dan berbicara pada tanamannya dengan volume yang agak terlalu keras. "Jangan-jangan dia menyedot ide-ideku melalui dinding ini! Dengan semacam... penyedot debu ide!" Logika ini terdengar sangat masuk akal bagi otak Bar yang sudah terendam kafein. Dia menghabiskan sisa sore itu menempelkan foil aluminium ke dinding, berharap bisa memblokir "sinyal pencuri ide" Ibu Puspita. Hasilnya hanya membuat apartemennya tampak seperti persiapan untuk invasi alien murahan.
+
+## Klinik Kreativitas Cepat Saji dan Misteri Resep Bolu
+
+Kegagalan demi kegagalan mendorong Bar ke langkah berikutnya yang logis dalam spiral keputusasaan: mencari bantuan profesional. Atau setidaknya, sesuatu yang *terlihat* seperti bantuan profesional. Dia menemukan sebuah tempat bernama "Klinik Kreativitas Cepat Saji: Solusi Ide dalam 15 Menit!" di sebuah ruko sempit di antara toko ban bekas dan warung lotek.
+
+Interior klinik itu steril dan putih, seperti bagian dalam karton susu raksasa. Seorang "dokter" – yang lebih mirip manekin toko yang dipakaikan jas lab kertas – menyambutnya dengan senyum kaku yang terpaku permanen. Setelah mendengarkan keluhan Bar selama sekitar 37 detik sambil mengetuk-ngetuk tablet sekali pakai (yang layarnya tampak retak), sang dokter mengangguk dengan sungguh-sungguh.
+
+"Hmm, kasus klasik," katanya dengan suara monoton yang sepertinya direkam sebelumnya. "Anda menderita Sindrom Inspirasi Kedaluwarsa, diperparah oleh Paparan Berlebih terhadap Produk Sekali Pakai Tingkat Tiga. Resepnya: satu sesi Transfusi Ide Segar."
+
+Transfusi Ide Segar ternyata melibatkan duduk di kursi plastik yang tidak nyaman sambil mengenakan headphone kertas yang mengalirkan suara statis *white noise* selama sepuluh menit. Rasanya tidak seperti ide segar yang ditransfusikan, lebih seperti telinganya diisi kapas basah. Bar keluar dari klinik dengan perasaan lebih bingung dari sebelumnya, plus sebuah voucher untuk kopi gratis (tentu saja, dalam gelas sekali pakai) di kedai sebelah.
+
+Kembali di apartemennya yang berlapis foil, sambil memilah-milah tumpukan sampah untuk mencari tempat menaruh gelas kopi kosongnya yang kesekian, Bar menemukan sesuatu yang aneh. Terselip di dasar salah satu menara gelas kertas, ada secarik kertas kumal. Bukan struk belanja atau catatan pengingat. Itu adalah potongan-potongan kalimat yang ditulis tangan dengan tergesa-gesa: "...ayak tepung tiga kali...", "...jangan lupa vanili esens...", "...panggang 180 derajat sampai mengembang sempurna..." Jika digabungkan, itu tampak seperti bagian dari resep kue bolu. Siapa yang menaruh resep kue bolu di tumpukan sampahnya? Apakah ini petunjuk? Sebuah metafora? Atau hanya sampah acak dari penghuni sebelumnya? Ini sama sekali tidak membantu *writer's block*-nya, tetapi perutnya mulai keroncongan.
+
+## Epifani Sendok Plastik
+
+Malam itu, didorong oleh kombinasi kafein, gula dari permen mint inspirasi, dan aroma samar vanili imajiner dari resep misterius, Bar mencapai titik puncaknya. Jika dunia menginginkan hal-hal sementara, maka dia akan memberikannya hal sementara! Dia akan menulis novel sekali pakai! Sebuah cerita yang begitu ringan, begitu mudah dilupakan, sehingga membacanya akan terasa seperti membuang waktu – persis seperti menggunakan sendok plastik untuk makan sup panas.
+
+Dengan semangat baru yang aneh, Bar mulai mengetik. Dia tidak peduli tentang plot, karakterisasi, atau bahkan tata bahasa. Dia menulis tentang petualangan epik Sigismund Sendok, sebuah sendok plastik yang mempertanyakan tujuannya setelah digunakan untuk mengaduk kopi instan. Sigismund memulai perjalanan melintasi Tempat Sampah Raya, bertemu dengan karakter-karakter menarik seperti Gelas Kertas Bijaksana dan Sedotan Bengkok Pemberontak, semuanya mencari makna dalam keberadaan mereka yang singkat sebelum berakhir di pembuangan akhir.
+
+Narasi menjadi semakin liar dan tidak koheren. Bar merasa seolah-olah barang-barang di sekitarnya mulai berbisik, memberikan saran plot yang mengerikan. Gelas kopi menyarankan akhir cerita di mana Sigismund didaur ulang menjadi gantungan kunci murahan. Bungkus mi instan bersikeras pada subplot romantis antara Sigismund dan sebuah garpu plastik patah hati. Bar mengetik tanpa henti, jari-jarinya menari di atas keyboard, menciptakan sebuah mahakarya absurditas yang mungkin hanya bisa dipahami oleh tumpukan sampahnya sendiri.
+
+Pagi menjelang, novel sekali pakai itu selesai. Ratusan halaman omong kosong yang ditulis dengan semangat membara. Rasanya... aneh. Melegakan, tapi juga kosong. Seperti baru saja menghabiskan sekotak besar keripik kentang rasa udara.
+
+Namun, sesuatu telah terjadi. Sumbatan di otaknya terasa sedikit lebih longgar. Menulis sampah, secara harfiah, telah membersihkan sebagian pipa kreatifnya. Dia masih belum tahu bagaimana kelanjutan nasib pahlawan pembuka kaleng kacangnya, tapi setidaknya dia tidak lagi merasa ingin melemparkan laptopnya keluar jendela (meskipun gagasan menggantinya dengan model baru yang lebih mengkilap masih cukup menggoda).
+
+Bar Kertasasmita menatap tumpukan sampah di sudut, lalu ke layar komputernya yang sekarang menampilkan novel aneh tentang sendok plastik. Dia mengangkat bahu. Mungkin tidak semua hal harus abadi. Mungkin beberapa ide, seperti beberapa gelas kopi, memang dimaksudkan untuk dinikmati sekali lalu dibuang. Mungkin besok dia akan mencoba menulis di piring keramik yang sebenarnya, yang tersembunyi di belakang lemari. Mungkin. Tapi pertama-tama, dia butuh kopi lagi. Dan mungkin sepotong kue bolu.
+
+---
+**Illustration:** "A slightly manic-looking writer with messy hair and glasses, surrounded by towering piles of disposable coffee cups, plastic plates, and crumpled paper in a cramped apartment covered partly in aluminum foil. He's typing furiously on a laptop, while a single plastic spoon standing upright on the desk next to him seems to be giving him a judgemental side-eye. The scene is chaotic, colorful, and absurdly cluttered, lit by the glow of the laptop screen and a single bare bulb overhead."

@@ -1,0 +1,42 @@
+# Anomali Kulit Kepala Barnaby Buttercup
+
+## Sebuah Refleksi Diri yang Tidak Diinginkan
+
+Barnaby Buttercup memiliki dua masalah utama dalam hidupnya, yang keduanya terletak di area kepala. Masalah pertama adalah area yang semakin luas di puncak kepalanya yang menolak ditumbuhi rambut, sebuah fenomena yang oleh para ahli dermatologi disebut 'alopecia androgenetik' tetapi oleh Barnaby disebut 'pengkhianatan folikular tingkat tinggi'. Masalah kedua, yang secara geografis lebih rendah tetapi secara sosial jauh lebih merusak, adalah ketidakmampuannya yang kronis untuk memahami apa yang sedang dipikirkan atau dirasakan orang lain hanya dengan melihat gurat-gurat di wajah mereka. Baginya, senyum bisa berarti kebahagiaan tulus, atau bisa juga berarti seseorang baru saja mengingat lelucon tentang penguin yang tersesat di gurun, atau mungkin mereka hanya sedang menahan gas perut. Ini membuat interaksi sosial menjadi ladang ranjau emosional yang siap meledak kapan saja dengan kecanggungan.
+
+Kombinasi dari kulit kepala yang mengilap dan ketidakpekaan terhadap nuansa ekspresi ini menciptakan lingkaran setan kecemasan. Barnaby yakin orang-orang diam-diam menertawakan kepalanya yang botak, tetapi karena dia tidak bisa membaca ekspresi mereka dengan benar, dia tidak pernah yakin 100%. Mungkin kerutan di dahi mereka bukan karena jijik pada kebotakannya, tapi karena mereka sedang mencoba menghitung berapa banyak semut yang bisa muat di dalam sebuah topi bowler. Ketidakpastian ini menyiksa.
+
+Hingga suatu malam, saat saluran televisi hanya menyajikan acara memasak tentang cara membuat souffle keju menggunakan obor las dan dokumenter tentang sejarah penjepit kertas, sebuah iklan muncul. Dengan latar belakang cahaya surgawi dan musik harpa yang terdengar mencurigakan, seorang pria berjas laboratorium putih bersih (yang warnanya terlalu putih, seolah-olah dicuci dengan pemutih murni dan harapan palsu) memegang botol kecil berisi cairan kehijauan yang berkilauan. "Apakah Anda lelah dengan tanah tandus di kepala Anda?" tanya pria itu, yang memperkenalkan dirinya sebagai Dr. Alistair Quibble. "Apakah interaksi sosial terasa seperti mencoba merakit furnitur Swedia tanpa instruksi? Memperkenalkan Expréssi-Grow! Satu-satunya penumbuh rambut di alam semesta yang tidak hanya menumbuhkan kembali mahkota Anda, tetapi juga... *memahami* Anda!"
+
+Barnaby, yang pada saat itu sedang dalam kondisi mental di mana dia akan percaya jika iklan itu mengatakan produknya bisa membuatnya terbang ke bulan menggunakan sepasang kaus kaki, segera memesan selusin botol. Dia tidak terlalu memperhatikan bagian "memahami Anda", mungkin karena otaknya terlalu sibuk membayangkan kembali memiliki rambut lebat seperti anggota boyband tahun 90-an.
+
+## Pertumbuhan yang Agak Terlalu Ekspresif
+
+Beberapa hari setelah mengoleskan cairan hijau berbau seperti kombinasi jeruk nipis dan kaus kaki basah itu, keajaiban terjadi. Rambut mulai tumbuh! Bukan hanya tumbuh, tapi *meledak* keluar dari kulit kepalanya seperti popcorn yang terlalu bersemangat. Namun, ada yang aneh. Rambut itu tidak tumbuh lurus atau keriting seperti rambut normal. Rambut itu tumbuh dalam pola-pola yang... spesifik.
+
+Masalah pertama muncul di kantor. Bos Barnaby, Mr. Grumblesole, adalah pria yang ekspresi default-nya adalah campuran antara kekecewaan mendalam pada alam semesta dan sakit gigi kronis. Setelah rapat pagi yang penuh dengan keluhan tentang efisiensi printer dan kualitas kopi kantor, Barnaby pergi ke toilet. Saat bercermin, dia terlonjak kaget. Rambut di bagian depan kepalanya telah membentuk dua lengkungan tebal yang menukik tajam ke bawah, persis meniru alis Mr. Grumblesole yang selalu berkerut. Dia tampak seperti baru saja diberi tahu bahwa pajak bumi dan bangunan naik tiga kali lipat.
+
+Keesokan harinya, setelah interaksi singkat yang canggung dengan tetangganya, Penelope Pringle – seorang wanita yang ekspresinya setatar padang garam dan suaranya monoton seperti pembaca berita otomatis – rambut Barnaby mengalami transformasi lain. Kali ini, rambutnya tumbuh dalam garis-garis lurus horizontal yang kaku, memberinya tampilan seperti karakter dari video game 8-bit yang sedang mengalami gangguan grafis.
+
+Barnaby mulai panik. Dia membandingkan rambutnya dengan foto-foto orang yang baru saja berinteraksi dengannya. Polanya cocok. Entah bagaimana, Expréssi-Grow telah membuat folikel rambutnya bertindak seperti semacam antena empatik yang aneh, menerjemahkan ekspresi wajah orang lain menjadi gaya rambut yang tidak disengaja. Dan karena Barnaby payah membaca ekspresi, dia tidak pernah tahu gaya rambut apa yang akan muncul selanjutnya.
+
+## Upaya Pengendalian Wajah Massal
+
+Menyadari bahwa nasib rambutnya ada di tangan ekspresi orang lain, Barnaby memulai misi gila: mengendalikan wajah semua orang di sekitarnya. Dia mulai membawa lelucon murahan ke mana-mana, berharap memancing senyum agar rambutnya tumbuh melengkung ceria. Hasilnya? Orang-orang menatapnya dengan ekspresi bingung (yang diterjemahkan rambutnya menjadi pola seperti tanda tanya terbalik) atau tersenyum sopan karena kasihan (yang membuat rambutnya membentuk lengkungan tipis yang tampak sarkastik).
+
+Dia mencoba menghindari Mr. Grumblesole sebisa mungkin, bahkan bersembunyi di bawah meja saat bosnya lewat, yang tentu saja menarik perhatian dan membuat Mr. Grumblesole semakin cemberut. Rambut Barnaby merespons dengan membentuk kerutan yang lebih dalam, membuatnya tampak seperti dia sedang merencanakan kudeta kecil di ruang arsip.
+
+Situasi mencapai puncaknya saat pesta ulang tahun kantor. Barnaby, dalam upaya putus asa untuk memastikan semua orang bahagia (demi rambutnya), menyewa badut profesional dan memutar lagu-lagu disko tanpa henti. Kekacauan pun terjadi. Beberapa orang tertawa terbahak-bahak, beberapa terlihat ngeri, yang lain hanya ingin pulang. Rambut Barnaby menjadi kanvas surealis dari emosi yang campur aduk: sebagian keriting gembira, sebagian lurus kaku karena horor, sebagian lagi membentuk pola zig-zag aneh yang tidak bisa diidentifikasi. Dia tampak seperti landak yang baru saja tersengat listrik saat menghadiri pesta topeng.
+
+## Kebenaran di Balik Botol Hijau
+
+Dalam keputusasaan, Barnaby memeriksa kembali botol Expréssi-Grow. Di bagian paling bawah, dengan huruf yang sangat kecil hingga nyaris membutuhkan mikroskop elektron untuk membacanya, tertulis: "*Peringatan: Mungkin menyebabkan Sinkronisasi Folikular-Emosional Eksternal. Efek samping mencakup, namun tidak terbatas pada, interpretasi rambut yang tidak diinginkan, gaya rambut yang bergantung pada suasana hati kolektif, dan kemungkinan disangka sebagai barometer emosi berjalan. Gunakan dengan risiko Anda sendiri. Tidak ada pengembalian dana.*"
+
+"Sinkronisasi Folikular-Emosional Eksternal?" gumam Barnaby. Kedengarannya seperti sesuatu yang akan dikatakan oleh konsultan manajemen yang terlalu banyak minum kopi. Dia mencoba menghubungi Dr. Quibble, tetapi nomor teleponnya hanya terhubung ke mesin penjawab yang memutar suara deburan ombak dan pesan, "Ilmu pengetahuan sedang berlibur. Silakan tinggalkan keluhan Anda setelah nada..." diikuti oleh suara burung camar.
+
+Akhirnya, Barnaby menerima nasibnya. Dia tidak bisa mengendalikan ekspresi orang lain, sama seperti dia tidak bisa sepenuhnya memahami mereka. Rambutnya akan terus menjadi cerminan kacau dari dunia emosional di sekitarnya. Anehnya, begitu dia berhenti mencoba mengendalikannya, sesuatu yang tak terduga terjadi. Orang-orang mulai menganggap rambut ekspresifnya menarik. Seorang kritikus seni avant-garde memujinya sebagai "instalasi seni performatif yang hidup", dan seorang desainer rambut eksentrik menawarinya kontrak sebagai model untuk lini produk "Rambut Suasana Hati".
+
+Barnaby Buttercup mungkin tidak pernah sepenuhnya menguasai seni membaca ekspresi wajah, tetapi kepalanya, dengan caranya sendiri yang aneh dan berbulu, telah belajar untuk mengekspresikan semuanya. Dan entah bagaimana, itu terasa cukup. Setidaknya, itu lebih baik daripada botak. Mungkin.
+
+---
+**Illustration:** "A middle-aged man, Barnaby Buttercup, looking stressed in a mirror. His hair is growing in bizarre patterns reflecting different emotions simultaneously: one part mimics angry, furrowed brows; another part forms a wide, awkward smile shape; and a section sticks straight up like exclamation points. The bathroom background is mundane, contrasting the absurdity of his hair. A half-empty, glowing green bottle labeled 'Expréssi-Grow' sits on the counter."

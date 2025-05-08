@@ -1,0 +1,54 @@
+# Potongan Surga Rasa Arang
+
+## Selamat Datang di Lembah yang Terlalu Manis (Secara Harfiah)
+
+Barnabas Pringgodani, seorang pria yang menghabiskan empat puluh tahun hidupnya beradu argumen dengan angka-angka pembangkang dalam spreadsheet, memutuskan bahwa pensiun adalah waktu yang tepat untuk beradu argumen dengan keheningan. Ia membayangkan sebuah desa kecil, kicau burung yang sopan, dan mungkin secangkir teh hangat yang tidak akan tiba-tiba menuntut audit. Pilihannya jatuh pada Lembah Terlulu Manis, sebuah tempat yang namanya terdengar seperti hasil brainstorming komite pariwisata yang terlalu banyak mengonsumsi gula kapas. Brosurnya menjanjikan udara bersih, pemandangan yang membuat kartu pos iri, dan yang terpenting, kue bolu legendaris buatan Nyonya Parmi yang konon bisa membuat ateis paling keras kepala sekalipun mulai mempertimbangkan keberadaan entitas ilahi yang gemar membuat kue.
+
+Namun, Lembah Terlulu Manis memiliki rahasia lain selain bolu surgawi. Desa ini juga merupakan satu-satunya produsen kayu bakar jenis *Ignis Dulcis*, atau yang lebih dikenal penduduk lokal sebagai "Kayu Api Manis". Kayu ini, menurut Pak Tejo "Kayu" Santoso, satu-satunya distributor resmi (dan tidak resmi, karena tidak ada yang berani bersaing), memiliki kemampuan unik untuk terbakar dengan tingkat antusiasme yang biasanya hanya ditemukan pada penggemar fanatik tim sepak bola yang baru saja menang lotre. Pak Tejo sendiri adalah pria yang berkomunikasi dengan volume yang dirancang untuk membangunkan beruang dari hibernasi, dan ia memperlakukan kayu bakarnya dengan rasa hormat yang biasanya hanya diberikan pada pusaka kerajaan atau remote TV yang hilang.
+
+Barnabas, dengan jiwa akuntannya yang mendambakan keseimbangan dan keteraturan, segera mencium adanya disekuilibrium akut di lembah itu. Bukan disekuilibrium finansial (meskipun harga kayu bakar Pak Tejo memang terasa seperti dirancang untuk membiayai ekspedisi ke bulan), melainkan ketegangan subtil, hampir tak terlihat, antara Nyonya Parmi dan Pak Tejo. Nyonya Parmi, wanita sepuh dengan sorot mata yang bisa membelah atom dan senyum yang membuat madu terasa hambar, membutuhkan pasokan konstan *Ignis Dulcis* untuk oven antiknya. Pak Tejo, di sisi lain, tampaknya menikmati perannya sebagai penjaga gerbang literal dan metaforis pasokan kayu, memberlakukan serangkaian aturan pembelian yang lebih rumit daripada hukum perpajakan internasional.
+
+"Kayu ini bukan sekadar kayu, Nak Barnabas," geram Pak Tejo pada suatu pagi, ketika Barnabas mencoba bernegosiasi atas nama Nyonya Parmi. "Kayu ini punya *perasaan*. Ia harus *merasa* dihargai. Ia harus *tahu* bahwa apinya akan dinyalakan dengan tujuan mulia, bukan sekadar untuk merebus air atau, surga melarang, memanggang marshmallow!"
+
+Barnabas hanya bisa mengangguk pelan, otaknya mencoba memproses konsep kayu bakar sentient sambil bertanya-tanya apakah ada klausul asuransi untuk kesehatan mental di polis pensiunnya.
+
+## Investigasi Amatir Seorang Akuntan Panik
+
+Kegagalan negosiasi pertama hanya memicu rasa ingin tahu Barnabas (dan sedikit kepanikan, karena Nyonya Parmi mulai memberinya tatapan "tanpa-bolu-berarti-tanpa-belas-kasihan"). Ia mencoba membujuk Nyonya Parmi untuk mempertimbangkan alternatif. "Bagaimana dengan kayu jenis lain, Nyonya? Mungkin... kayu pinus? Atau mahoni? Saya dengar mereka cukup kompeten dalam hal menghasilkan panas."
+
+Nyonya Parmi menatapnya seolah Barnabas baru saja menyarankan agar teh diseduh dengan air comberan. "Kayu lain?" desisnya, suaranya serendah dengungan kulkas tua. "Kayu lain hanya menghasilkan *api*. *Ignis Dulcis* menghasilkan... *esensi*. Tanpa esensi itu, bolu saya hanyalah tepung, telur, dan kekecewaan."
+
+Frustrasi, Barnabas mulai melakukan investigasi kecil-kecilan, sebuah kebiasaan lama yang sulit hilang dari masa-masa auditnya. Ia menemukan hal-hal ganjil. Pertama, penduduk desa lainnya tampak memiliki loyalitas yang fanatik terhadap bolu Nyonya Parmi dan kayu bakar Pak Tejo. Mereka membicarakannya dengan nada penuh hormat, seolah membahas teks suci atau skor pertandingan kriket yang sangat penting. Kedua, Barnabas menemukan beberapa catatan acak di sekitar dapur Nyonya Parmi, terselip di antara stoples gula dan resep pai apel. Catatan itu berisi frasa-frasa aneh seperti "Ekstraksi Elemen Keenam", "Keseimbangan Bara Abadi", dan "Hindari Ledakan Karamel Spontan".
+
+Semakin Barnabas menggali, semakin ia merasa seperti sedang mengaudit neraka, tetapi dengan lebih banyak aroma vanila. Puncaknya adalah ketika ia mencoba mengamati gudang kayu Pak Tejo dari jauh menggunakan teropong pengamat burungnya (warisan dari paman yang percaya bahwa burung dara merencanakan pengambilalihan global). Ia melihat Pak Tejo melakukan semacam tarian ritual di sekitar tumpukan kayu sebelum memilih beberapa batang, menepuk-nepuknya seolah mengucapkan selamat tinggal pada seorang teman lama. Dan ayam-ayam di sekitar gudang itu... mereka bergerak dengan koordinasi yang mencurigakan, seolah sedang melakukan patroli. Ayam karate? Otak Barnabas mulai terasa seperti adonan bolu yang terlalu lama dikocok.
+
+## Ketika Kayu Berbicara (Dalam Bentuk Asap Pelangi)
+
+Didorong oleh campuran putus asa dan kafein berlebih (karena teh di Lembah Terlulu Manis ternyata memiliki efek samping membuat orang ingin memecahkan misteri kayu bakar), Barnabas memutuskan untuk mengambil tindakan drastis. Suatu malam, berbekal senter, sarung tangan berkebun, dan keberanian seorang akuntan yang menghadapi tenggat waktu pajak, ia menyelinap ke gudang Pak Tejo. Menghindari ayam penjaga (yang ternyata memang memiliki tendangan mematikan) adalah tantangan tersendiri, tetapi ia berhasil mengambil sepotong kecil *Ignis Dulcis*.
+
+Kembali ke pondoknya yang nyaman (atau setidaknya, nyaman sebelum ia terlibat dalam konspirasi kayu bakar), Barnabas menyalakan perapiannya dengan potongan kayu curian itu. Hasilnya tidak seperti yang ia harapkan. Alih-alih api oranye kekuningan yang normal, kayu itu terbakar dengan api biru elektrik yang tenang, mengeluarkan kepulan asap berwarna-warni seperti pelangi yang dilebur. Udara dipenuhi aroma aneh—manis seperti karamel yang hampir gosong, segar seperti udara setelah badai petir, dan sesuatu yang lain, sesuatu yang kuno dan tak terlukiskan.
+
+Tepat saat Barnabas terpaku menatap fenomena anomali itu, Nyonya Parmi muncul di ambang pintunya, entah dari mana, seperti hantu yang sangat tertarik pada piroteknik. Pak Tejo berdiri di belakangnya, lengannya bersedekap, ekspresinya campuran antara marah dan "sudah-kubilang".
+
+"Ah, jadi kau sudah menemukannya," kata Nyonya Parmi, senyumnya kini tampak lebih bijaksana daripada manis. "Kau akhirnya melihat *esensinya*."
+
+Pak Tejo mendengus. "Aku bilang juga apa, Parmi. Orang kota ini terlalu penasaran untuk kebaikannya sendiri. Sebentar lagi dia akan bertanya mengapa awan kadang-kadang berbentuk seperti croissant."
+
+Ternyata, kebenaran jauh lebih absurd daripada yang bisa dibayangkan oleh pikiran Barnabas yang paling liar sekalipun. *Ignis Dulcis* bukanlah kayu biasa. Itu adalah sisa-sisa fosil dari Pohon Gula Purba yang legendaris, spesies flora prasejarah yang tumbuh subur di lembah itu eon yang lalu. Pohon ini tidak menghasilkan getah atau buah, melainkan menyerap energi manis kosmik dan menyimpannya dalam serat kayunya. Asap berwarna pelangi itu adalah pelepasan terkonsentrasi dari energi manis tersebut, dan itulah bahan *sebenarnya* dari bolu Nyonya Parmi. Gula, telur, dan tepung hanyalah medium pengikat.
+
+Nyonya Parmi bukanlah sekadar pembuat kue; dia adalah Peracik Esensi Asap terakhir dari garis keturunan kuno. Pak Tejo bukanlah sekadar penjual kayu bakar; dia adalah Penjaga Bara Terakhir, bertugas memastikan fosil berharga itu tidak disalahgunakan (atau, lebih buruk lagi, digunakan untuk barbekyu). Perseteruan mereka bukanlah tentang uang atau monopoli, melainkan ritual penjagaan keseimbangan yang rumit. Terlalu banyak ekstraksi energi manis tanpa pembakaran terkontrol dapat menyebabkan "Ledakan Karamel Spontan" atau fenomena atmosferik aneh lainnya yang disebutkan dalam catatan Nyonya Parmi. Lembah itu, pada dasarnya, adalah bom waktu diabetes kosmik.
+
+## Solusi Birokratis untuk Masalah Kosmik
+
+Barnabas Pringgodani, pria yang datang ke lembah mencari kedamaian dari angka, kini mendapati dirinya terjebak dalam peran yang tidak pernah ia minta: mediator antara tradisi mistis pembuatan kue dan penjagaan kayu bakar fosil. Pikirannya yang terlatih dalam logika dan formulir memberontak, tetapi bagian dari dirinya—bagian yang mungkin telah menghirup terlalu banyak asap pelangi—merasa tertantang.
+
+Setelah seminggu penuh perenungan, kopi kental, dan menghindari kontak mata dengan ayam-ayam yang mencurigakan, Barnabas muncul dengan solusi. Solusi yang sangat birokratis.
+
+"Baiklah," katanya dalam pertemuan darurat yang diadakan di bawah tatapan curiga sebuah patung gnome taman milik Nyonya Parmi. "Saya mengusulkan Sistem Manajemen Sumber Daya Esensi Terpadu. Kita akan membuat Formulir Permintaan Esensi rangkap tiga—satu untuk Peracik, satu untuk Penjaga, satu untuk arsip desa. Akan ada jadwal pembakaran kayu yang ketat, diaudit setiap kuartal, dengan penalti untuk setiap penyimpangan jadwal, mungkin dalam bentuk tugas tambahan menyapu daun atau memoles gnome."
+
+Nyonya Parmi dan Pak Tejo saling pandang. Kemudian, secara mengejutkan, mereka mengangguk setuju. Rencana itu terdengar begitu rumit, begitu penuh prosedur, begitu... *penting*. Itu memberi ritual kuno mereka lapisan legitimasi birokrasi modern yang entah bagaimana terasa pas.
+
+Dan begitulah Barnabas Pringgodani, pensiunan akuntan, menjadi Koordinator Keseimbangan Energi Manis Lembah Terlulu Manis. Ia tidak pernah benar-benar menemukan keheningan yang dicarinya. Sebaliknya, hari-harinya kini diisi dengan memastikan formulir diisi dengan benar, jadwal pembakaran ditaati, dan pasokan fosil Pohon Gula Purba tidak menipis secara drastis (yang melibatkan ekspedisi penggalian kecil-kecilan yang dipimpin oleh Pak Tejo dan diawasi oleh ayam karate). Tapi setidaknya, ia selalu punya persediaan bolu asap pelangi segar. Dan terkadang, sambil mengisi formulir rangkap tiga di bawah cahaya biru lembut dari perapiannya, ia berpikir bahwa mungkin, hanya mungkin, kekacauan yang terorganisir ini jauh lebih menarik daripada kedamaian yang membosankan.
+
+---
+**Illustration:** "A bewildered accountant in a sensible cardigan nervously holding a clipboard, standing between a stern-looking old woman holding a whisk emitting rainbow smoke, and a burly man protectively hugging a stack of glowing, fossilized logs. In the background, several chickens are inexplicably practicing martial arts poses near a quaint, slightly crooked cottage in a valley filled with overly bright flowers."

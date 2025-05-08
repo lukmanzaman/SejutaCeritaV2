@@ -1,0 +1,46 @@
+# Proyek Persilangan Antar-Filum yang Sedikit Gatal
+
+## Institut dan Inisiasinya yang Meragukan
+
+Di Pulau Seribu Gundukan Lembab—sebuah nama yang lebih merupakan deskripsi akurat kondisi cuaca daripada upaya promosi pariwisata—berdirilah Institut Terrestrial-Aquatik Kekerabatan Oposisional (ITKAO). Pendiriannya didanai oleh serangkaian kesalahpahaman birokrasi dan hibah penelitian yang alamatnya salah kirim, namun entah bagaimana tetap bertahan, terutama karena belum ada yang ingat untuk memeriksa kembali pembukuannya sejak tahun fiskal yang lalu, yang kebetulan juga merupakan tahun berdirinya.
+
+Dr. Aris Munandar adalah salah satu korban—maaf, maksudnya staf peneliti—di ITKAO. Spesialisasinya, setidaknya menurut kop suratnya yang dicetak dengan tinta yang sedikit luntur, adalah "Interaksi Moluska Non-Konvensional". Pekerjaan sehari-harinya lebih banyak melibatkan perjuangan melawan mesin pembuat teh otomatis yang tampaknya memiliki dendam pribadi terhadapnya, dan sesekali menatap ke dalam akuarium dengan ekspresi yang oleh pengamat luar mungkin disalahartikan sebagai perenungan ilmiah mendalam, padahal sebenarnya ia hanya sedang memikirkan misteri mengapa kaus kakinya selalu hilang sebelah di mesin cuci institut.
+
+Proyek terbaru Dr. Munandar, yang idenya muncul dari kepala departemennya, Profesor Djatmiko (seorang pria yang berkomunikasi secara eksklusif melalui memo interdepartemen yang ditulis dengan huruf kapital semua dan sering kali tidak relevan), adalah sesuatu yang hanya bisa digambarkan sebagai ambisius secara biologis dan agak menggelikan secara konseptual: Mencari "Potensi Sinergis Holistik" antara Kerang Mutiara (*Pinctada maxima*) dan Ulat Bulu dari spesies *Lymantria dispar*, atau yang lebih dikenal sebagai hama pohon ek Eropa yang sangat gatal. Mengapa? Memo Profesor Djatmiko hanya samar-samar menyinggung "aplikasi dermatologis revolusioner", yang kemudian terungkap didanai oleh sebuah perusahaan rintisan yang memproduksi salep anti-gatal dengan aroma lavender dan kecurigaan.
+
+## Subjek Penelitian: Satu Licin, Satu Berbulu
+
+Subjek utama penelitian ini adalah Beryl dan Kevin. Beryl adalah kerang mutiara spesimen unggul, penghuni akuarium pribadi Dr. Munandar yang dijaga suhunya dengan presisi (setidaknya, ketika termostatnya sedang tidak error). Beryl terkenal karena menghasilkan mutiara dengan kilau yang, menurut Dr. Munandar dalam catatannya, "memiliki tingkat reflektansi yang memuaskan secara estetika". Meski tidak bisa diajak bicara (upaya awal Dr. Munandar untuk membacakan puisi Vogon kepadanya hanya menghasilkan keheningan yang lebih pekat dari biasanya), Beryl memancarkan aura ketidaksetujuan yang samar setiap kali ada sesuatu yang mengganggu ketenangannya yang berlendir.
+
+Kevin, di sisi lain, adalah ulat bulu. Bukan sembarang ulat bulu, tapi spesimen yang dipilih secara khusus karena tingkat "kebuluannya yang optimal" dan kecenderungannya untuk bergerak dengan cara yang mengingatkan Dr. Munandar pada sepupunya yang selalu meminjam uang dan tidak pernah mengembalikannya. Kevin tidak memiliki aspirasi besar dalam hidup selain merayap tanpa tujuan dan sesekali menggerogoti daun (atau, jika tidak diawasi, sudut laporan penelitian yang penting). Bulu-bulunya yang halus adalah sumber potensial iritasi kulit tingkat tinggi, sebuah fakta yang tampaknya ironis mengingat tujuan akhir proyek yang didanai oleh perusahaan salep gatal.
+
+Tugas Dr. Munandar sederhana namun membingungkan: Memperkenalkan Kevin ke habitat Beryl dan mengamati "interaksi sinergis" apa pun yang mungkin terjadi. Hipotesis awalnya berkisar dari yang optimis ("Mungkin bulu ulat secara alami akan memoles mutiara?") hingga yang lebih realistis ("Kemungkinan besar ulat itu akan tenggelam atau dimakan, atau keduanya").
+
+## Eksperimen yang Menggelitik (Secara Harfiah)
+
+Percobaan pertama melibatkan penempatan Kevin di platform kecil yang mengapung di akuarium Beryl. Hasilnya bisa ditebak: Kevin merayap ke tepi, kehilangan keseimbangan dengan gaya gravitasi yang canggung, dan jatuh ke air dengan bunyi "plop" yang menyedihkan. Beryl, sebagai respons, tampak menutup cangkangnya sedikit lebih rapat, seolah-olah baru saja mendengar lelucon yang sangat tidak lucu.
+
+Upaya kedua, menggunakan jaring halus untuk menahan Kevin di dekat Beryl, hanya menghasilkan Kevin yang menempelkan bulu-bulu mikroskopisnya ke jaring, menciptakan kekacauan kecil yang gatal dan tidak fotogenik sama sekali. Dr. Munandar mencatat dalam jurnalnya: "Observasi hari ke-3: Interaksi terbatas. Subjek terestrial menunjukkan preferensi untuk tetap kering. Subjek akuatik menunjukkan preferensi untuk tetap tertutup. Tingkat sinergi: Rendah hingga nihil. Perlu lebih banyak teh."
+
+Memo dari Profesor Djatmiko menjadi semakin mendesak. "MANA HASIL KUANTIFIABEL? PERUSAHAAN SALEP MENANYAKAN KEMAJUAN! BUTUH ANGKA! SEGERA!" Dr. Munandar menghela napas, menatap mesin teh yang kembali berkedip-kedip mengancam, dan memutuskan untuk mencoba pendekatan yang lebih... langsung.
+
+Di suatu sore yang sangat lembab bahkan untuk standar Pulau Seribu Gundukan Lembab, Dr. Munandar, terganggu oleh perjuangan epik untuk mengeluarkan kantong teh yang tersangkut di dispenser mesin (mesin itu tampaknya telah mengembangkan mekanisme pertahanan baru), tanpa sengaja meninggalkan penutup akuarium Beryl sedikit terbuka. Kevin, yang baru saja ditempatkan di tepi akuarium untuk "periode aklimatisasi visual", melihat peluangnya. Didorong oleh naluri ulat purba yang tidak dapat dijelaskan—mungkin rasa ingin tahu, mungkin kebosanan, mungkin hanya keinginan acak untuk berada di tempat lain—ia merayap menuju celah itu.
+
+Ketika Dr. Munandar akhirnya kembali, menang dengan kantong teh yang basah kuyup di tangan, ia mendapati pemandangan yang membuatnya menjatuhkan kantong teh itu (yang kemudian meninggalkan noda berbentuk seperti peta Tasmania di lantai). Kevin tidak terlihat di tempatnya. Dengan perasaan panik yang dingin, ia mengintip ke dalam akuarium. Di sana, di dalam cangkang Beryl yang sedikit terbuka, meringkuk dengan nyaman di samping mutiara besar yang berkilauan, adalah Kevin. Ia tampak tertidur, atau setidaknya, sangat tidak bergerak. Bulu-bulunya yang coklat kontras dengan permukaan mutiara yang halus dan putih.
+
+## Terobosan Tak Terduga dan Sedikit Berkilau
+
+Panik adalah reaksi pertama Dr. Munandar. Bagaimana cara mengeluarkan ulat itu tanpa merusak mutiara atau membuat Beryl trauma seumur hidup (jika kerang memang bisa trauma)? Ia mencoba menggunakan pinset panjang, tetapi Kevin hanya menggeliat sedikit, menempel lebih erat pada mutiara seolah-olah itu adalah bantal termahal di dunia.
+
+Setelah beberapa menit tegang yang diisi dengan bisikan gugup ("Ayolah, Kevin, kerja sama sedikit..."), sesuatu yang aneh terjadi. Kevin mulai merayap keluar dengan sendirinya, mungkin karena kadar oksigen di dalam cangkang mulai menipis atau mungkin ia hanya sudah bosan. Tapi saat ia muncul, ia tampak... berbeda.
+
+Seluruh tubuhnya, terutama bulu-bulunya, dilapisi lapisan tipis yang berkilauan, seperti debu mutiara halus. Itu bukan lendir biasa; itu memiliki kilau *nacre*, zat pembentuk mutiara itu sendiri. Entah bagaimana, interaksi antara bulu ulat yang sedikit asam dan sekresi mantel Beryl telah menghasilkan fenomena yang tidak pernah terpikirkan oleh siapa pun: ulat bulu berlapis mutiara.
+
+Dr. Munandar, melihat peluang untuk menyelamatkan proyek (dan mungkin mendapatkan mesin teh baru), segera mendokumentasikan penemuan itu. Dalam laporannya kepada Profesor Djatmiko, ia mengabaikan detail kecerobohannya dan berfokus pada hasilnya, menciptakan istilah "Filamentasi Nacreous Bio-terintegrasi". Ia bahkan berhasil mengambil foto Kevin yang berkilauan di bawah mikroskop.
+
+Profesor Djatmiko, tentu saja, sangat gembira. "LUAR BIASA! INI DIA! APLIKASI TEKSTIL! LUPAKAN SALEP GATAL!" Memo berikutnya mengumumkan bahwa ITKAO telah mendapatkan hibah baru dari sebuah perusahaan fesyen avant-garde yang tertarik pada potensi "kain hipoalergenik bercahaya alami". Mutiara Beryl sedikit kehilangan kilaunya, dan ia tampak lebih sering menutup cangkangnya rapat-rapat setelah insiden itu. Kevin, sang pahlawan tak disengaja, dipindahkan ke terarium yang sedikit lebih besar dan diberi label "Aset Penelitian Berharga #1".
+
+Dr. Munandar akhirnya berhasil menyeduh secangkir teh yang lumayan, meskipun ia segera menumpahkannya karena terlalu bersemangat menjelaskan teorinya tentang "resonansi frekuensi rendah antara kitin serangga dan kalsium karbonat aragonit" kepada petugas kebersihan yang jelas-jelas tidak tertarik. Di suatu tempat di dunia korporat, prototipe pertama syal yang terbuat dari "Sutra Kevin™" sedang dibuat, tidak menyadari bahwa efek sampingnya yang belum ditemukan adalah menyebabkan pemakainya secara spontan mengalami keinginan kuat untuk memakan daun mulberry setiap hari Selasa ketiga setiap bulan. Tapi itu, tentu saja, adalah cerita untuk lain waktu.
+
+---
+**Illustration:** "A flustered scientist in a slightly messy lab coat peering into an open oyster shell with long tweezers. Inside the shell, nestled against a large pearl, is a hairy caterpillar inexplicably covered in a shimmering, pearlescent coating. The scientist looks bewildered, and a spilled cup of tea stains the lab bench nearby, shaped vaguely like Tasmania."

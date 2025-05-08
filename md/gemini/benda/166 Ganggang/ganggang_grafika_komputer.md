@@ -1,0 +1,55 @@
+# Lendir Lumut Lumayan Laju
+
+## Mengenai Profesor dan Kegemarannya pada Lumpur Hijau
+
+Profesor Budi Santoso bukanlah tipe ilmuwan yang fotonya akan kau temukan di majalah sains populer, kecuali mungkin di edisi khusus tentang "Orang-orang yang Terlalu Sibuk Mengamati Lumut untuk Menyadari Kaus Kakinya Beda Sebelah". Laboratoriumnya di sudut terjauh fakultas biologi lebih mirip gudang kolektor akuarium yang gagal daripada pusat penelitian mutakhir. Tangki-tangki berisi berbagai tingkat kehijauan dan kelendiran berjejer, masing-masing diberi label nama Latin yang rumit dan catatan tulisan tangan seperti "Agak bau hari ini" atau "Jangan disentuh, mungkin menggigit?".
+
+Ketertarikan utama Profesor Budi, yang membuatnya sedikit terpinggirkan bahkan di kalangan ahli biologi yang terkenal eksentrik, adalah pada *ganggang*. Bukan jenis ganggang cantik yang bergoyang anggun di terumbu karang dokumenter alam, melainkan jenis yang lebih sederhana, lebih bersahaja: lumut kolam, buih hijau di selokan, atau lapisan licin tak teridentifikasi yang tumbuh di keran bocor. Baginya, ini adalah garda depan evolusi yang sesungguhnya, organisme tangguh yang akan mewarisi bumi jauh setelah mamalia rewel seperti manusia punah karena alergi serbuk sari atau ketidakmampuan menemukan remote TV.
+
+Di sela-sela kontemplasi mendalamnya tentang kehidupan mikroba bersel tunggal, Profesor Budi memiliki satu keluhan duniawi: komputernya. Mesin tua itu, warisan dari departemen IT yang tampaknya percaya bahwa teknologi mencapai puncaknya pada tahun 2008, memiliki kemampuan grafis setara kentang rebus. Setiap kali ia mencoba menjalankan simulasi sederhana tentang pembelahan sel alga, komputernya akan mengerang, layarnya berkedip-kedip seperti lampu disko yang sekarat, dan akhirnya menyerah dengan menampilkan pesan galat yang samar-samar menyalahkan pengguna. "Grafika komputer sialan," gumamnya rutin, "Kenapa tidak bisa seefisien fotosintesis saja?"
+
+## Insiden Kopi dan Koneksi yang Tak Terduga
+
+Suatu Selasa pagi yang basah, ketika hujan turun dengan intensitas yang membuat bahkan ganggang paling optimis pun merasa sedikit murung, terjadilah insiden itu. Profesor Budi, dalam upaya akrobatik yang melibatkan secangkir kopi panas, setumpuk jurnal ilmiah yang belum dibaca, dan seekor kecoa yang memutuskan untuk melakukan sprint lintas meja, menyenggol sebuah cawan petri. Isinya, kultur murni *Chloroflexus Computantis* – jenis ganggang berserabut yang baru ditemukannya di dasar ember bekas cat – tumpah mengenai bangkai komputernya yang sedang dalam proses 'peningkatan' mandiri (baca: dibongkar sebagian dan ditinggalkan begitu saja).
+
+Cairan hijau kental itu mengalir, menjembatani beberapa titik solder terbuka pada apa yang dulunya mungkin kartu grafis, sebelum akhirnya meresap ke dalam debu dan remah biskuit di dalamnya. Profesor Budi menghela napas. Hari yang buruk untuk *Chloroflexus Computantis*, dan mungkin akhir riwayat bagi komputernya. Ia sudah bersiap mendengar suara desisan listrik disusul kepulan asap berbau ozon.
+
+Namun, yang terjadi justru aneh. Komputer itu, alih-alih mati, justru mengeluarkan bunyi 'bloop' lembut, dan layar monitornya yang tadinya menampilkan screensaver ikan tropis standar (yang bergerak patah-patah seperti animasi stop-motion yang dibuat anak TK), tiba-tiba menjadi hidup. Ikan-ikan digital itu kini berenang dengan keanggunan yang cair, sisik mereka berkilauan realistis, dan gelembung udara yang mereka keluarkan tampak begitu nyata hingga Profesor Budi nyaris menahan napas. Kecepatan renderingnya meningkat secara eksponensial. Komputernya tidak pernah secepat ini, bahkan ketika baru keluar dari kotak bertahun-tahun lalu. Ia menatap cawan petri yang kosong, lalu ke komputernya yang berdengung puas, lalu kembali ke cawan petri. "Menarik," gumamnya, lupa total pada kopi yang tumpah atau kecoa yang kini mungkin sedang membangun peradaban baru di bawah keyboard-nya.
+
+## Kelahiran AlgaChip dan Penolakan Korporat
+
+Berbulan-bulan Profesor Budi mengurung diri, bereksperimen dengan fanatisme seorang ilmuwan yang menemukan sesuatu yang lebih menarik daripada makan siang. Ia berhasil mengisolasi efek tersebut. Ternyata, struktur seluler unik dari *Chloroflexus Computantis*, sesuatu yang sebelumnya ia anggap hanya sebagai keanehan evolusi yang tidak signifikan, bereaksi terhadap arus listrik lemah dengan cara yang mempercepat pemrosesan data visual secara dramatis. Ia berhasil mengkonsentrasikan ganggang ini menjadi sebuah gel hijau pekat, menempatkannya dalam wadah keramik kecil seukuran koin, dan memberinya nama bombastis: AlgaChip.
+
+Dengan optimisme naif seorang akademisi yang jarang berinteraksi dengan dunia nyata, Profesor Budi mencoba menawarkan penemuannya ke perusahaan-perusahaan teknologi raksasa. Presentasinya, yang penuh dengan diagram siklus hidup ganggang dan penjelasan tentang miselia fotosintetik, disambut dengan tatapan kosong dan senyum sopan yang jelas-jelas menyembunyikan kebingungan total.
+
+"Jadi, Profesor," kata seorang eksekutif muda berjas mahal di sebuah perusahaan bernama OmniCorp, sambil memutar-mutar pulpen emasnya, "Anda mengatakan bahwa... *lumpur* ini... bisa membuat game kami berjalan lebih cepat?"
+"Ini bukan sekadar lumpur!" protes Budi. "Ini adalah mikroorganisme hasil evolusi miliaran tahun, sebuah komputer biologis alami!"
+"Uh-huh. Apakah ia kompatibel dengan blockchain? Bisakah kita menyebutnya 'Solusi Grafis Terdesentralisasi Berbasis Bio-Sinergi'?" tanya eksekutif lain, matanya bersinar dengan cahaya oportunisme.
+Profesor Budi hanya bisa menggeleng. Diskusi berlanjut tentang *cloud*, *big data*, dan *metaverse*, sementara AlgaChip-nya yang revolusioner teronggok di atas meja, diabaikan seperti brosur asuransi.
+
+## Terobosan Bau Rawa dan Misteri Pesan Biologis
+
+Keputusasaan hampir merayapi Profesor Budi ketika sebuah email datang dari alamat yang tampak seperti ketukan acak di keyboard: `rina_dev_gamedev88@emailmurah.net`. Email itu singkat: "Dengar ttg chip ganggang Anda. Tertarik. Bisa kirim sampel? Game simulasi siput saya butuh boost."
+
+Rina adalah pengembang game independen yang bekerja dari apartemen sempit di atas toko mi ayam. Proyek ambisiusnya, "Simulasi Kehidupan Siput Kebun Realistis: Edisi Empat Musim," membutuhkan daya grafis yang luar biasa untuk merender setiap detail lendir siput dan tetesan embun pada daun selada. Ketika ia mencolokkan AlgaChip yang dikirim Profesor Budi (dalam amplop gelembung yang sedikit basah), komputernya yang reyot tiba-tiba berubah menjadi monster grafis. Simulasi siputnya berjalan mulus pada 120 frame per detik, dengan efek pantulan cahaya pada cangkang siput yang begitu nyata hingga Rina bersumpah bisa mencium bau tanah basah.
+
+AlgaChip menjadi sensasi bawah tanah di kalangan *gamer* dan *modder* PC. Forum-forum internet dipenuhi utas berjudul "Chip Hijau Ajaib!" atau "PC Saya Sekarang Berbau Seperti Kolam, Tapi Grafisnya Gila!". Namun, bersamaan dengan popularitasnya, muncul laporan-laporan aneh. Pengguna melaporkan monitor mereka terkadang mengeluarkan aroma samar seperti rawa setelah sesi *gaming* yang panjang. Beberapa mengklaim komputer mereka, alih-alih menampilkan layar biru kematian yang familiar, justru menampilkan diagram biologis yang rumit atau pola fraktal yang mengingatkan pada struktur sel.
+
+Profesor Budi dan Rina bertemu di laboratorium Budi yang kini sedikit lebih rapi (meski masih berbau ganggang). Mereka meneliti fenomena aneh itu. Analisis Profesor Budi menunjukkan bahwa AlgaChip tidak sekadar memproses data secara pasif. Struktur sel *Chloroflexus Computantis* yang kompleks (detail yang dulu diabaikannya!) ternyata mampu melakukan semacam komputasi biologis, menginterpretasikan sinyal listrik dengan caranya sendiri. Bau rawa itu? Itu adalah produk sampingan metabolisme ganggang saat bekerja keras. Diagram aneh di layar? Mungkin itu cara AlgaChip 'berpikir' atau bahkan mencoba berkomunikasi, seperti log debug biologis. Penemuan ini mengubah segalanya: mereka tidak hanya menciptakan prosesor, mereka telah membangun jembatan antara silikon dan kehidupan bersel tunggal.
+
+## Pameran Teknologi, Sup Primordial, dan Evolusi Komputasi
+
+Kabar tentang teknologi revolusioner ini akhirnya sampai ke telinga OmniCorp, perusahaan yang dulu menolak Profesor Budi. Dengan kelihaian korporat yang biasa, mereka berhasil mendapatkan sampel AlgaChip (kemungkinan melalui metode yang melibatkan penyadapan telepon dan penyuapan petugas kebersihan kampus) dan merekayasa baliknya.
+
+Di Pameran Teknologi Dunia tahunan, OmniCorp dengan bangga mengumumkan "OmniFlora GFX", sebuah prosesor "bio-logis" yang mereka klaim sebagai hasil riset internal selama bertahun-tahun. Puncaknya adalah demo langsung: menjalankan simulasi penciptaan alam semesta pada layar raksasa, ditenagai oleh sebuah OmniFlora GFX seukuran kulkas.
+
+Awalnya, semua berjalan lancar. Ledakan dahsyat virtual memenuhi layar, galaksi terbentuk, bintang-bintang berkelip. Penonton terkesima. Namun, ketika simulasi mencapai era pembentukan kehidupan awal di Bumi, sesuatu mulai salah. Layar raksasa itu berkedip. Bau samar amonia dan belerang – bau sup primordial – mulai merayap di auditorium ber-AC itu. Lalu, alih-alih menampilkan dinosaurus atau mamalia purba, layar itu dipenuhi oleh diagram evolusi tanaman pakis yang sangat detail. Setiap layar di ruangan itu, dari laptop wartawan hingga ponsel penonton, kini menampilkan hal yang sama: silsilah keluarga pakis.
+
+Di tengah kekacauan dan bau rawa yang semakin menyengat, CEO OmniCorp yang panik mencoba mematikan sistem, tetapi terlambat. Prosesor ganggang raksasa itu tampaknya telah mengembangkan kesadarannya sendiri, atau setidaknya, ketertarikan yang mendalam pada botani.
+
+Di barisan belakang, Profesor Budi dan Rina bertukar pandang. Budi tersenyum tipis. "Sudah kubilang," bisiknya, "mereka meremehkan kekuatan evolusi miliaran tahun."
+
+Akhirnya, dunia harus menerima kenyataan baru: komputasi berkinerja tinggi kini datang dengan aroma khas kolam ikan dan kemungkinan sesekali layar Anda menampilkan siklus hidup jamur. Profesor Budi dan Rina, setelah pertempuran hukum singkat namun sengit (yang melibatkan presentasi tentang hak kekayaan intelektual ganggang), mendapatkan kembali kendali atas teknologi AlgaChip. Mereka meluncurkannya sebagai produk sumber terbuka, dengan satu syarat: setiap perangkat harus dilengkapi slot untuk kartrid penyegar udara. Profesor Budi sendiri akhirnya bisa membeli komputer baru yang canggih, ditenagai oleh chip hasil penemuannya sendiri. Ia menggunakannya untuk menjalankan simulasi pembelahan sel alga yang paling realistis, sambil sesekali mencium aroma samar tanah basah dari ventilasi komputernya, dan merasa sangat puas.
+
+---
+**Illustration:** "A frantic scientist in a stained lab coat trying to calm down a glowing green, gelatinous blob housed inside a computer case that is emitting visible swampy green fumes and projecting complex biological diagrams of ferns onto a nearby wall, while tiny digital snails crawl across the monitor screen in ultra-high definition."

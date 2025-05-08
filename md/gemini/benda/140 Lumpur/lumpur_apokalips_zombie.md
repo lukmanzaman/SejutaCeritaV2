@@ -1,0 +1,42 @@
+# Hari Ketika Bumi Sedikit Lebih Becek
+
+## Mengenai Sedikit Ketidaknyamanan di Penghujung Dunia
+
+Begini, kiamat zombie itu ternyata tidak se-glamor yang digembar-gemborkan film-film. Tidak ada pahlawan berotot kekar dengan senapan mesin yang tak pernah kehabisan peluru. Tidak ada juga ilmuwan jenius berambut acak-acakan yang tiba-tiba menemukan vaksin di menit-menit terakhir sambil meneriakkan "Eureka!" atau semacamnya. Yang ada hanyalah serangkaian ketidaknyamanan yang tak berkesudahan, mirip seperti terjebak dalam antrean kantor pos abadi, hanya saja sesekali ada yang mencoba menggigit lenganmu.
+
+Para *undead*, atau "Si Lamban Banget" sebagaimana kami biasa menyebut mereka di kompleks perumahan kami yang kini berpagar tumpukan sofa bekas dan lemari es rusak, sebenarnya lebih menyebalkan daripada menakutkan. Mereka bergerak dengan kecepatan rata-rata siput yang sedang depresi, mengerang dengan nada yang mirip suara pintu kulkas tua dibuka, dan memiliki koordinasi motorik yang membuat bayi baru belajar merangkak terlihat seperti atlet Olimpiade. Ancaman utama mereka bukanlah gigitan mematikan (meskipun itu jelas tidak menyenangkan), melainkan potensi membuatmu mati kebosanan saat mencoba menghindari mereka di lorong supermarket yang sempit.
+
+Lalu datanglah lumpur. Bukan sembarang lumpur, tentu saja. Ini adalah jenis lumpur spesifik, dengan tingkat kekentalan, kandungan mineral, dan aroma tanah basah setelah hujan yang—entah bagaimana—memiliki efek menenangkan yang luar biasa pada Si Lamban Banget. Penemuannya, seperti kebanyakan hal penting dalam sejarah manusia, terjadi karena kecelakaan murni yang melibatkan seekor kucing bernama Schrödinger (yang ironisnya sangat hidup dan aktif), sebuah pot bunga yang rapuh, dan seorang pensiunan bernama Pak Bejo.
+
+## Eureka Lumpur dan Birokrasi Baru
+
+Kejadiannya kira-kira begini: Schrödinger, dalam upayanya mengejar seekor capung imajiner, menyenggol pot berisi tanaman hias kesayangan Pak Bejo. Pot itu jatuh, pecah, dan isinya—campuran tanah, kompos, dan sedikit ramuan rahasia Pak Bejo—tumpah ruah. Secara kebetulan, segerombolan Si Lamban Banget sedang terseok-seok melewati halaman depan rumah Pak Bejo. Alih-alih menyerbu masuk, mereka malah berhenti, menunduk, dan mulai *mengendus* lumpur yang tumpah itu dengan ekspresi yang, jika wajah membusuk bisa mengekspresikan sesuatu, mungkin adalah kepuasan mendalam. Beberapa bahkan mencoba *mencicipinya*, meskipun dengan antusiasme yang sama lesunya seperti saat mereka mencoba mencicipi manusia.
+
+Penemuan ini, tentu saja, disambut dengan kehebohan moderat oleh komunitas penyintas kami. Agnes, mantan kepala bagian administrasi departemen perizinan gedung (yang kini menganggap dirinya sebagai Koordinator Utama Kelangsungan Hidup Sektor 7B), segera membentuk "Komite Investigasi dan Distribusi Lumpur Penenang Zombie" (KIDLPZ). Rapat pertama komite ini diwarnai perdebatan sengit mengenai formulir aplikasi lumpur yang benar (apakah harus rangkap tiga atau cukup dua dengan materai?), standar operasional prosedur pengambilan lumpur, dan apakah perlu dibentuk sub-komite pengawasan kualitas lumpur.
+
+Sementara itu, Budi, mantan teknisi AC yang kini menjadi "Kepala Divisi Inovasi Darurat", mencoba mereplikasi lumpur ajaib Pak Bejo di laboratorium daruratnya (baca: garasi penuh suku cadang rongsokan). Upaya pertamanya menghasilkan substansi berwarna ungu terang yang berbau seperti kaus kaki basah dan meledak jika terkena sinar matahari langsung. Upaya kedua menghasilkan gumpalan lengket berwarna cokelat kehijauan yang, alih-alih menenangkan zombie, justru membuat mereka bersin-bersin tak terkendali, yang ternyata jauh lebih mengganggu daripada erangan monoton mereka.
+
+## Sang Maestro Lumpur dan Prioritas Hidup
+
+Masalah utamanya adalah Pak Bejo. Sumber lumpur ajaib itu, satu-satunya yang terbukti ampuh, ada di kebun belakang rumahnya. Dan Pak Bejo, harus diakui, memiliki prioritas yang agak... unik. Di tengah dunia yang runtuh dan dipenuhi mayat hidup, perhatian utamanya adalah "Kompetisi Tahunan Kualitas Lumpur Antar Tetangga" yang, sejak tiga tahun terakhir (dan kebetulan bersamaan dengan dimulainya kiamat), hanya diikuti oleh dirinya sendiri.
+
+"Lumpur ini bukan sekadar tanah basah, Nak Agnes," jelas Pak Bejo suatu sore, sambil dengan hati-hati menyaring segenggam lumpur dengan saringan teh antik. "Ini adalah seni. Keseimbangan pH, aerasi yang tepat, tingkat kelembaban... lihat teksturnya ini?" Dia menyodorkan segumpal lumpur ke arah Agnes, yang mundur selangkah dengan ekspresi ngeri seolah ditawari cacing pita hidup. "Ini kandidat kuat untuk juara tahun ini. Kategori 'Lumpur Serbaguna Terbaik'."
+
+Agnes mencoba bernegosiasi. Dia menawarkan jatah makanan kaleng ekstra, baterai langka, bahkan koleksi perangko edisi terbatas milik almarhum suaminya. Tapi Pak Bejo tak tergoyahkan. "Lumpur ini untuk kompetisi. Kalian bisa ambil lumpur yang di petak dekat kompos, yang kualitasnya... yah, cukup baik untuk zombie-zombie itu."
+
+Masalahnya, zombie-zombie itu, makhluk tanpa otak yang seharusnya tidak punya preferensi, entah bagaimana mulai mengembangkan selera. Mereka mulai mengabaikan lumpur "kualitas standar" dan hanya tertarik pada lumpur "kualitas kompetisi" milik Pak Bejo. Ini memicu apa yang kemudian dikenal sebagai "Krisis Lumpur Besar Pertama", di mana kepanikan terbesar bukanlah gerombolan zombie di pagar, melainkan kabar bahwa Pak Bejo kehabisan pupuk kandang fermentasi khusus yang menjadi bahan rahasia lumpur juaranya.
+
+## Klimaks Berlumpur dan Acar Timun Penyelamat
+
+Puncak kekacauan terjadi pada hari "Kompetisi" (yang hanya dihadiri Pak Bejo sebagai peserta, juri, dan penonton). Pak Bejo, dengan bangga memamerkan mahakarya lumpurnya di atas meja lipat di halaman depan, tidak menyadari bahwa aroma pupuk kompos barunya yang sangat menyengat (kombinasi rumput laut, ampas kopi, dan sesuatu yang mencurigakan mirip durian) telah menarik perhatian gerombolan Si Lamban Banget terbesar yang pernah kami lihat.
+
+Mereka datang bukan untuk menyerang, tapi lebih seperti peziarah yang tertarik pada relik suci. Mereka mengerumuni meja pameran, mengendus-endus lumpur juara dengan penuh hormat. Situasi menjadi tegang. Agnes sudah menyiapkan formulir evakuasi darurat (rangkap empat, kali ini), sementara Budi mengarahkan versi terbaru "Pelontar Lumpur Sintetis Mark III" (yang cenderung macet dan menembakkan lumpur ke belakang).
+
+Saat itulah Pak Bejo, dalam kepanikannya melindungi mahakaryanya, tidak sengaja menyenggol toples besar berisi acar timun buatannya sendiri yang sudah kadaluarsa beberapa tahun. Toples itu pecah, isinya yang berlendir dan berbau asam menyiram sebagian zombie terdekat.
+
+Dan keajaiban (yang kesekian kalinya) terjadi. Zombie-zombie yang terkena cairan acar itu berhenti total. Mereka membeku di tempat, mata kosong mereka menatap ke depan, dengan ekspresi yang bisa diartikan sebagai... kebingungan eksistensial yang mendalam, jika saja mereka punya kapasitas untuk itu. Rupanya, kombinasi asam cuka tingkat tinggi dan fermentasi bakteri tak dikenal dalam acar timun itu memiliki efek melumpuhkan total pada sistem saraf primitif Si Lamban Banget. Lebih ampuh dari lumpur mana pun.
+
+Kiamat zombie tidak berakhir hari itu. Tapi setidaknya, kami punya senjata baru yang lebih mudah diproduksi daripada lumpur berkualitas kompetisi. Agnes segera membentuk "Komite Standardisasi dan Produksi Massal Cairan Acar Pertahanan" (KSPMCAP), dan Budi mulai bereksperimen dengan berbagai jenis acar sayuran. Dunia mungkin masih kacau, penuh zombie, dan sedikit lebih becek dari biasanya, tapi setidaknya sekarang kami tahu bahwa solusi untuk masalah terbesar umat manusia bisa saja tersembunyi di dasar toples acar yang terlupakan. Dan itu, entah bagaimana, terasa sangat pas.
+
+---
+**Illustration:** "A comical scene where several slow-moving, bored-looking zombies are queuing politely in front of an old man (Pak Bejo) wearing a gardening hat, who is meticulously scooping mud from a wheelbarrow into small paper cups like an ice cream vendor. In the background, another character in a makeshift lab coat (Budi) is dealing with a small, smoking explosion coming from a bizarre contraption made of pipes and buckets, while a woman in a business suit (Agnes) frantically tries to fill out forms on a clipboard amidst the chaos."

@@ -1,0 +1,47 @@
+# Akademi Akuatik Aspirasi Hewani
+
+## Di Mana Tekanan Adalah Motivasi Terbaik
+
+Dasar Palung Mariana bukanlah tempat yang Anda harapkan untuk menemukan institusi pendidikan bergengsi. Terutama bukan institusi yang didedikasikan untuk melatih makhluk-makhluk laut dalam agar bisa berperilaku seperti, katakanlah, seekor Golden Retriever yang terlalu antusias atau kucing Persia yang secara aristokratis mengabaikan keberadaan Anda. Namun, di kedalaman yang gelap gulita dan bertekanan menghancurkan tulang (jika Anda punya tulang, tentu saja), berdirilah Akademi Akuatik Aspirasi Hewani (AAAAH), sebuah mercusuar harapan… atau mungkin hanya sebuah gelembung udara raksasa yang entah bagaimana tidak pecah.
+
+Akademi ini, yang didirikan oleh Profesor Tentakulus Magnus, seekor Cumi-cumi Kolosal dengan kegemaran pada birokrasi yang bahkan lebih kusut dari tentakelnya sendiri, memiliki misi yang sederhana namun membingungkan: mengubah fauna laut dalam yang paling aneh menjadi hewan peliharaan idaman permukaan. Mengapa? Pertanyaan itu sering kali dijawab dengan kibasan tentakel yang samar dan formulir aplikasi setebal ensiklopedia bahari (edisi tahan air, tentu saja). Kebanyakan penghuni palung bahkan tidak tahu apa itu "permukaan", apalagi "hewan peliharaan", tapi pendaftaran terus mengalir, mungkin karena brosur AAAAH menjanjikan "makanan ringan gratis setelah setiap sesi belajar", sebuah konsep revolusioner di tempat di mana makan malam sering kali berarti memakan tetangga sebelah Anda secara tidak sengaja dalam kegelapan.
+
+Struktur akademi itu sendiri adalah keajaiban rekayasa bawah air, atau mungkin hanya kecelakaan geologis yang beruntung. Sebuah gelembung udara kolosal, yang konon dijaga kestabilannya oleh paduan rumit medan gaya sonik dan optimisme buta, menampung ruang kelas yang diterangi oleh kawanan bakteri bioluminesen yang gajinya dibayar dalam bentuk plankton premium. Tekanan di luar bisa meremukkan kapal selam seperti kaleng soda, tetapi di dalam, suasananya hanya sedikit lebih menekan daripada rapat dewan sekolah pada umumnya.
+
+## Kurikulum Yang Akan Membuat Newton Berputar di Dasar Laut
+
+Kurikulum di AAAAH adalah sesuatu yang akan membuat para ahli pedagogi di permukaan menggaruk-garuk kepala mereka hingga botak, jika mereka bisa bertahan cukup lama di kedalaman ini untuk melihatnya. Mata pelajaran unggulan termasuk:
+
+*   **Teknik Menggoyangkan Ekor (Secara Hipotetis):** Diajarkan oleh Bu Lampiona Pendar, seekor Ikan Anglerfish yang menggunakan umpannya yang berpendar bukan hanya untuk menarik mangsa (kebiasaan lama yang sulit hilang), tetapi juga sebagai penunjuk laser darurat saat menjelaskan diagram anatomi khayalan seekor anjing. Pelajaran ini sangat menantang bagi spesies seperti Teripang, yang konsep "ekor"-nya lebih bersifat filosofis daripada fisik.
+*   **Seni Mengabaikan Pemilik Saat Dipanggil (Level Ahli):** Sebuah kelas favorit, karena banyak makhluk laut dalam sudah secara alami ahli dalam hal ini. Tantangannya adalah melakukannya dengan tingkat keanggunan malas yang diasosiasikan dengan kucing domestik, bukan hanya karena Anda tidak bisa mendengar apa pun di atas suara gemuruh ventilasi hidrotermal di sebelah.
+*   **Dasar-dasar Mengemis Makanan dengan Tatapan Menyedihkan (Adaptasi Bawah Air):** Ini melibatkan penyesuaian ekspresi wajah—atau apa pun yang berfungsi sebagai wajah bagi makhluk seperti Cacing Bobbit—untuk meniru tatapan memelas seekor anak anjing. Hasilnya sering kali lebih mengerikan daripada menyentuh hati, tetapi Bu Lampiona tetap memberi nilai A untuk usaha.
+*   **Kursus Singkat: Jangan Memakan Teman Sekelasmu:** Ini lebih merupakan seminar wajib daripada mata pelajaran, dan tingkat keberhasilannya, terus terang, bervariasi.
+
+Para siswa adalah kumpulan yang paling aneh yang bisa Anda bayangkan. Ada Crabby O'Fluffernutter, Kepiting Yeti yang capit berbulunya terus-menerus kusut saat mencoba meniru gerakan "berguling". Ada Gary Gumblenot, Teripang yang selalu menjadi bintang kelas dalam pelajaran "tidur siang di tempat yang aneh". Dan jangan lupakan sekumpulan Cumi-cumi Vampir remaja yang terus-menerus mencoba mengubah pelajaran "menjilat pemilik" menjadi sesuatu yang jauh lebih mengerikan.
+
+## Insiden Biskuit dan Konspirasi Cacing Tabung
+
+Kehidupan di AAAAH bukannya tanpa tantangan. Pasokan biskuit anjing tahan tekanan tinggi, yang merupakan inti dari sistem penghargaan akademi, sering kali terlambat karena masalah logistik yang melibatkan arus laut yang tidak terduga dan kawanan paus sperma yang migrasi. Satu insiden tertentu, yang kemudian dikenal sebagai "Krisis Biskuit Besar", hampir menyebabkan pemberontakan penuh ketika para siswa mengetahui bahwa "rasa bacon" yang dijanjikan sebenarnya hanyalah ganggang beraroma asap.
+
+Selain itu, ada desas-desus terus-menerus tentang gerakan bawah tanah—secara harfiah—yang dipimpin oleh sekelompok Cacing Tabung militan dari ventilasi hidrotermal terdekat. Mereka memandang seluruh konsep "hewan peliharaan" sebagai bentuk perbudakan spesies dan secara teratur mencoba menyabotase pelajaran dengan menyebarkan rumor bahwa "mengambil bola" adalah jebakan yang dirancang oleh predator permukaan. Profesor Tentakulus Magnus menghabiskan sebagian besar waktunya merancang formulir keluhan baru untuk mengatasi masalah ini, yang ironisnya, hanya menambah tumpukan birokrasi yang sudah setinggi gunung bawah laut.
+
+Semua ini tampak seperti bagian dari misteri besar: siapa yang mendanai operasi gila ini? Mengapa ada permintaan untuk ikan anglerfish yang bisa "duduk" atas perintah? Teori konspirasi beredar liar di antara para siswa saat istirahat (yang biasanya diisi dengan saling mengancam secara halus di dekat ventilasi hidrotermal). Mungkinkah ini eksperimen alien? Proyek rahasia pemerintah permukaan? Atau, seperti yang disarankan oleh seekor Udang Mantis yang sinis, hanya lelucon yang sangat rumit oleh sekelompok lumba-lumba?
+
+## Kebenaran yang Lebih Lembek dari Teripang
+
+Kebenaran, seperti yang sering terjadi di kedalaman yang membingungkan ini, jauh lebih aneh dan, terus terang, lebih membosankan daripada teori konspirasi mana pun. Terungkap bukan melalui investigasi heroik, tetapi melalui memo internal yang salah alamat yang secara tidak sengaja tersedot oleh filter udara gelembung.
+
+AAAAH ternyata didanai sepenuhnya oleh "Crunchy Critters Co.", sebuah perusahaan makanan hewan peliharaan permukaan yang sedang mengalami krisis paruh baya korporat. Setelah kehabisan ide untuk rasa baru (mereka sudah mencoba "Steak dengan Sedikit Kesedihan Eksistensial" dan "Ayam Goreng Rasa Penyesalan Pagi Hari"), seorang eksekutif pemasaran yang terlalu bersemangat mengusulkan lini "Cita Rasa Laut Dalam Eksotis".
+
+Masalahnya, mereka tidak tahu apa yang disukai oleh makhluk laut dalam. Jadi, solusi logis mereka? Mendirikan akademi rahasia di dasar Palung Mariana untuk melatih makhluk-makhluk ini agar berperilaku seperti hewan peliharaan biasa, sehingga mereka bisa memberikan *feedback* yang dapat diandalkan pada prototipe rasa baru seperti "Pelet Rasa Plankton Pedas" dan "Pasta Cacing Tabung dengan Sentuhan Belerang". Seluruh kurikulum "menjadi hewan peliharaan" hanyalah cara rumit untuk membuat subjek uji coba mereka lebih kooperatif dan kurang cenderung memakan peneliti saat pengambilan sampel. Misteri besar tentang tujuan mulia AAAAH mengempis seperti ikan buntal yang terkejut. Ini semua tentang riset pasar, dengan tingkat tekanan 1.100 atmosfer.
+
+## Lulus Dengan Nilai Cukup Basah
+
+Pengetahuan ini tidak banyak mengubah kehidupan sehari-hari di AAAAH. Bu Lampiona masih mengeluh tentang kurangnya antusiasme murid-muridnya dalam pelajaran "mengejar ekor (virtual)". Crabby O'Fluffernutter akhirnya menguasai gerakan "mengemis" yang tampak seperti tarian kejang yang mengancam. Gary Gumblenot terus unggul dalam tidak melakukan apa-apa, yang secara mengejutkan membuatnya menjadi subjek uji rasa favorit karena dia tidak pernah mengeluh.
+
+Profesor Tentakulus Magnus, setelah mengetahui kebenaran, hanya mengangkat delapan bahunya dan mulai merancang formulir baru untuk laporan *feedback* rasa makanan. Bagaimanapun, birokrasi harus terus berjalan, bahkan jika tujuannya adalah untuk memutuskan apakah rasa "Lumpur Hidrotermal Asin" akan laku di pasar kucing kelas atas.
+
+Dan begitulah, di dasar palung terdalam di dunia, sebuah akademi terus beroperasi, sebuah monumen absurd untuk kebutuhan pasar yang aneh dan kemampuan tak terbatas kehidupan (dan pemasaran) untuk menemukan jalannya, bahkan di tempat yang paling tidak mungkin sekalipun. Para lulusan mungkin tidak pernah benar-benar diadopsi oleh siapa pun di permukaan, tetapi setidaknya mereka tahu cara menatap dinding dengan intensitas seekor kucing yang merenungkan alam semesta, atau setidaknya, merenungkan prototipe pelet berikutnya.
+
+---
+**Illustration:** "A dimly lit, chaotic classroom inside a giant, shimmering bubble at the bottom of the Mariana Trench. Professor Tentakulus Magnus, a colossal squid wearing a tiny bowtie and tangled in waterproof forms, tries to maintain order. Bu Lampiona, an anglerfish teacher, uses her glowing lure to point at a diagram of a 'hypothetical wagging tail' on a coral blackboard. Students, including a fluffy Yeti crab failing to 'sit' and a profoundly bored sea cucumber, look on with varying degrees of confusion and deep-sea apathy. Discarded 'Spicy Plankton Pellet' wrappers float gently in the artificial atmosphere."

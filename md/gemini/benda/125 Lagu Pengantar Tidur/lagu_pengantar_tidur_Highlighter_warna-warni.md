@@ -1,0 +1,58 @@
+# Konser Neon Ninabobo
+
+## Departemen Dengkur dan Dokumentasi
+
+Di sudut kota yang terkenal karena kemacetan lalu lintasnya yang legendaris dan populasi merpati yang terlalu percaya diri, berdirilah sebuah bangunan kelabu yang monumental dalam kebosanannya: Perpustakaan Dokumen Tidur Nasional. Ini bukan perpustakaan biasa tempat Anda mencari novel detektif murahan atau buku panduan merajut syal untuk hamster. Oh, tidak. Institusi megah yang didanai pajak ini didedikasikan sepenuhnya untuk seni dan sains, atau lebih tepatnya, birokrasi, seputar tidur. Mereka mengarsipkan segalanya: pola dengkuran, katalog mimpi yang dilaporkan (dengan tingkat akurasi yang meragukan), hingga analisis mendalam tentang efektivitas berbagai jenis bantal.
+
+Di jantung operasi ini, di sebuah kubikel yang diterangi lampu neon yang berkedip secara sporadis seolah sedang mengirimkan kode Morse putus asa, duduklah Barnaby Bumble. Barnaby adalah Arsiparis Senior Spesialis Efektivitas Auditori Pra-Tidur, sebuah jabatan yang kedengarannya jauh lebih penting daripada kenyataannya, yang sebagian besar melibatkan mendengarkan ribuan lagu pengantar tidur dan memberi mereka skor berdasarkan metrik yang hanya dipahami oleh Barnaby dan mungkin seekor luwak yang sangat cerdas.
+
+Namun, Barnaby memiliki metode. Oh, dia *sangat* memiliki metode. Metodenya melibatkan senjata rahasianya: satu set lengkap berisi 48 *highlighter* (atau stabilo, jika Anda lebih suka terminologi yang kurang flamboyan) dengan warna yang mencakup spektrum yang akan membuat pelangi merasa minder. Ada Kuning Ceria Matahari Terbit, Merah Muda Flamingo Gugup, Hijau Lumut Misterius, Biru Samudra Dalam Penuh Pertanyaan, Oranye Senja Optimistis, dan sekitar 43 warna lain dengan nama yang sama imajinatifnya (dan sama tidak relevannya).
+
+Setiap lagu pengantar tidur yang masuk ke domainnya akan didengarkan dengan saksama, lalu diberi tanda warna-warni pada formulir analisis F-78b/rev.9 ("Formulir Analisis Dampak Sonik pada Fase REM"). Kuning untuk "efektivitas standar, agak membosankan", Biru untuk "menenangkan secara mendalam, berpotensi menyebabkan lamunan tentang ikan paus", Merah Jambu untuk "terlalu ceria, risiko terjaga dan ingin menari polka", dan seterusnya. Sistem ini, menurut Barnaby, adalah puncak efisiensi kategorisasi auditori. Rekan-rekannya menganggapnya agak... berlebihan. Kepala Departemen, seorang pria bernama Pak Wibisono yang kumisnya tampak memiliki kehidupan sendiri, pernah menyarankan agar Barnaby mungkin bisa menggunakan... katakanlah... tiga warna saja. Barnaby menanggapinya dengan presentasi PowerPoint selama dua jam tentang nuansa psikologis antara "Magenta Marah" dan "Ungu Introspektif", yang secara efektif mengakhiri diskusi tersebut.
+
+## Melodi Misterius dari Laci Terlupakan
+
+Suatu Selasa pagi yang biasa-biasa saja (semua pagi di Perpustakaan Dokumen Tidur Nasional memang biasa-biasa saja, itu semacam kebijakan tidak tertulis), Barnaby menemukan sebuah anomali. Di bagian bawah laci berlabel "Belum Diproses – Mungkin Mengandung Laba-laba", terselip sebuah kaset audio kuno dengan label tulisan tangan yang nyaris tak terbaca: "Melodi untuk Si Kecil – Awas!". Kata "Awas!" itu agak mengganggu, tapi rasa ingin tahu profesional Barnaby (dan kebosanan akut) mengalahkan kehati-hatiannya.
+
+Dia memasukkan kaset itu ke dalam pemutar kaset model terbaru tahun 1988 yang masih menjadi standar teknologi di departemennya. Yang terdengar bukanlah dentingan lembut piano atau senandung merdu yang biasa. Ini adalah rangkaian nada yang aneh, hampir tidak harmonis, dimainkan dengan instrumen yang terdengar seperti campuran antara harpa, theremin, dan seekor kucing yang kejepit pintu. Melodi itu berputar-putar, naik turun dengan cara yang membuat logika musik menangis di pojokan. Namun, anehnya... menenangkan. Sangat menenangkan. Terlalu menenangkan?
+
+Barnaby meraih formulir F-78b/rev.9 dan koleksi highlighternya. Ini adalah tantangan. Lagu ini tidak cocok dengan kategori mana pun. Tidak Kuning Ceria, jelas bukan Merah Jambu Polka. Mungkin Biru Samudra? Tapi tidak ada nuansa ikan paus. Setelah kontemplasi mendalam selama tujuh menit, dia mengambil keputusan berani: dia akan menggunakan *semua* highlighternya. Bukan secara bersamaan, tentu saja. Dia bukan orang barbar. Dia akan menandai bagian-bagian berbeda dari formulir dengan warna berbeda, mencoba menangkap kompleksitas lagu yang membingungkan ini. Bagian awal yang agak janggal mendapat goresan Hijau Lumut Misterius. Bagian tengah yang menenangkan diberi Biru Samudra. Bagian akhir yang sedikit melengking ditandai dengan sejumput Oranye Senja Optimistis. Formulir itu kini tampak seperti korban kecelakaan di pabrik permen.
+
+## Efek Samping Berpendar
+
+Malam itu, Barnaby mengalami mimpi yang paling aneh dalam hidupnya. Biasanya mimpinya berkisar pada formulir yang belum diisi atau perdebatan sengit tentang keunggulan stapler manual versus elektrik. Tapi malam ini, dia bermimpi sedang mengendarai sepeda roda satu di atas jembatan yang terbuat dari keju cheddar, sementara awan berbentuk flamingo berwarna hijau lumut melayang melewatinya, dan latar belakangnya adalah lautan berwarna biru terang yang sesekali menyemburkan gelembung oranye. Sangat... spesifik. Dan sangat berwarna.
+
+Keesokan paginya, dengan perasaan bingung dan sedikit mual karena keju cheddar imajiner, Barnaby menatap formulir F-78b/rev.9 yang penuh warna. Sebuah pikiran liar, yang mungkin dipicu oleh kopi instan murahan kantor, muncul di benaknya. Mungkinkah... mungkinkah warna highlighter yang dia gunakan *mempengaruhi* mimpinya? Ini absurd. Ini tidak ilmiah. Ini bertentangan dengan setidaknya tujuh belas peraturan internal perpustakaan tentang "pemikiran rasional". Tapi... bagaimana jika?
+
+Dia memutuskan untuk melakukan eksperimen (secara tidak resmi, tentu saja; Pak Wibisono akan meledakkan kumisnya jika tahu). Dia mendengarkan lagi lagu aneh itu, kali ini hanya menandai formulirnya dengan Kuning Ceria Matahari Terbit. Malam itu, dia bermimpi sedang menyortir kaus kaki kuning di sebuah pantai yang sangat cerah. Eksperimen kedua, hanya dengan Merah Muda Flamingo Gugup: mimpi tentang balet flamingo yang canggung di sebuah ruangan merah muda.
+
+"Ini revolusioner!" gumam Barnaby pada dirinya sendiri, mengabaikan tatapan aneh dari rekan kerjanya, Susan dari Departemen Analisis Bantal, yang sedang mencoba memutuskan apakah isian kapuk lebih unggul dari busa memori untuk tidur siang di meja. "Highlighter ini bukan sekadar alat penanda! Mereka adalah... konduktor kromatik untuk alam bawah sadar!"
+
+## Teori Konspirasi Fluoresen
+
+Barnaby kini yakin dia telah menemukan sesuatu yang monumental. Lagu pengantar tidur misterius itu, dikombinasikan dengan pigmen fluoresen dalam highlighternya, entah bagaimana membuka pintu ke manipulasi mimpi yang disengaja. Mengapa informasi ini terkubur di laci berdebu? Mengapa ada peringatan "Awas!"? Jelas, ini adalah sebuah konspirasi!
+
+Dia mulai melihat segalanya dengan curiga. Mengapa Pak Wibisono selalu menggunakan pulpen hitam? Apakah dia mencoba menekan kekuatan warna? Mengapa persediaan highlighter Biru Samudra selalu cepat habis? Apakah ada operasi rahasia yang menggunakan lagu ini untuk menanamkan mimpi tentang ikan paus pada pegawai negeri? Teorinya menjadi semakin rumit, melibatkan jaringan mata-mata tidur internasional, produsen highlighter yang jahat, dan kemungkinan keterlibatan alien (meskipun dia segera menepis ide alien karena terlalu klise).
+
+Dia mencoba membagikan penemuannya kepada Susan. "Susan," katanya dengan nada berbisik konspiratif, sambil memegang highlighter Ungu Introspektif seperti artefak suci, "Pernahkah kau berpikir bahwa warna stabilo kita mungkin lebih dari sekadar tinta di atas kertas?"
+
+Susan menatapnya, lalu kembali fokus pada katalog bantalnya. "Barnaby," katanya datar, "Kemarin kau menjelaskan padaku selama dua puluh menit mengapa staples nomor 10 lebih unggul dari nomor 32 untuk formulir tidur siang. Mungkin kau perlu... tidur siang?"
+
+Penolakan ini hanya memperkuat keyakinan Barnaby. Mereka semua terlibat!
+
+## Klimaks Berwarna Stabilo
+
+Barnaby memutuskan sudah waktunya untuk bertindak. Dia akan membuktikan teorinya kepada dunia (atau setidaknya kepada Departemen Dengkur dan Dokumentasi). Dia merencanakan sebuah demonstrasi besar. Pada rapat evaluasi mingguan hari Jumat – acara yang terkenal membosankan bahkan menurut standar Perpustakaan Dokumen Tidur Nasional – dia akan menyelinap, memutar lagu misterius itu melalui sistem pengeras suara kantor (yang biasanya hanya digunakan untuk pengumuman tentang kue ulang tahun atau kehilangan Tupperware), sambil secara strategis menyinari ruangan dengan proyektor yang telah dimodifikasi untuk memancarkan cahaya dari koleksi highlighternya.
+
+Rencananya, seperti kebanyakan rencana yang melibatkan modifikasi proyektor kantor dengan highlighter dan teori konspirasi, tidak berjalan mulus. Pertama, sistem pengeras suara ternyata hanya terhubung ke interkom di pantry. Kedua, proyektor yang dimodifikasi hanya berhasil menghasilkan bercak warna acak di langit-langit, membuatnya tampak seperti seseorang menumpahkan jus buah pelangi. Ketiga, ketika lagu itu akhirnya mulai terdengar lirih dari speaker pantry, satu-satunya efek yang terlihat adalah Pak Wibisono tiba-tiba tertidur pulas di kursinya, mendengkur dengan nada yang, menurut analisis cepat Barnaby, paling cocok diberi kode Hijau Lumut Misterius dengan sedikit aksen Kuning Ceria.
+
+## Kesimpulan yang Agak Pudar
+
+Kekacauan itu dengan cepat diatasi. Barnaby diberi peringatan tertulis karena "penyalahgunaan properti kantor dan menyebabkan gangguan tidur pada atasan". Kaset misterius itu disita dan dikirim ke Departemen Artefak Tidur Berbahaya (yang ternyata benar-benar ada). Koleksi highlighternya untuk sementara waktu dibatasi hanya tiga warna dasar oleh Pak Wibisono (Kuning, Biru, Merah Muda – sebuah kompromi yang menyakitkan bagi Barnaby).
+
+Apakah highlighter itu benar-benar mempengaruhi mimpi? Apakah lagu itu memiliki kekuatan aneh? Atau apakah Barnaby hanya korban dari imajinasi yang terlalu aktif, terlalu banyak kafein murahan, dan paparan berlebihan pada formulir birokrasi? Cerita resmi perpustakaan menyatakan yang terakhir.
+
+Namun, beberapa minggu kemudian, sebuah memo internal beredar. Memo itu mengumumkan penghentian penggunaan semua highlighter berwarna neon di seluruh gedung, dengan alasan "masalah anggaran dan potensi gangguan visual". Dan di bagian bawah memo itu, dicetak dengan tinta hitam standar, ada catatan kaki kecil: "Penggunaan lagu dari arsip 'Awas!' secara ketat dilarang sampai pemberitahuan lebih lanjut." Barnaby hanya tersenyum tipis, meraih highlighter Kuning Cerianya (satu dari tiga yang tersisa), dan mulai bekerja pada tumpukan formulir baru, yakin bahwa entah bagaimana, dia benar. Atau setidaknya, dunianya sekarang sedikit lebih berwarna, bahkan jika hanya dalam pikirannya.
+
+---
+**Illustration:** "An absurdly cluttered office cubicle in a dull, grey building. Barnaby Bumble, a man with wildly enthusiastic eyes and slightly askew glasses, is surrounded by stacks of forms and precisely 48 colorful highlighters arranged like a shrine. He holds an ancient cassette tape labeled 'Melodi - AWAS!' with reverence. In the background, his boss, Mr. Wibisono, with an enormous mustache, is fast asleep at his desk under a flickering neon light, dreaming vividly of rainbow-colored paperwork."

@@ -1,0 +1,44 @@
+# Manikur Manifestasi Malapetaka Minor
+
+## Perihal Kesialan Kronis dan Kuku Jempol
+
+Barnaby Buttercup (nama yang diberikan orang tuanya dalam momen optimisme yang keliru) adalah pria yang hidupnya dihiasi serangkaian kesialan minor yang persisten. Bukan jenis kesialan epik yang melibatkan naga atau invasi alien—meskipun Barnaby kadang curiga kalau alien mungkin terlibat dalam kasus kaus kakinya yang selalu hilang sebelah—melainkan jenis kesialan sehari-hari yang membuat orang ingin membenturkan kepala ke tembok terdekat (yang, dalam kasus Barnaby, mungkin akan retak dan menimpanya). Mulai dari roti panggang yang selalu jatuh dengan sisi bermentega di bawah, hingga lampu lalu lintas yang serempak berubah merah setiap kali mobilnya mendekat, nasib Barnaby seolah ditulis oleh komite birokrat kosmik yang sedikit sadis dan sangat bosan.
+
+Setelah insiden di mana seekor burung camar berhasil menukar sandwich tuna Barnaby dengan tagihan pajak yang sudah jatuh tempo tepat di udara, Barnaby memutuskan cukup sudah. Ia mendengar desas-desus tentang tempat ajaib, sebuah salon kuku bernama "Kilau Karma Kuku" yang dikelola oleh sosok misterius, Madame Esmeralda—seorang wanita yang konon bisa menanamkan keberuntungan langsung ke ujung jari Anda, dengan biaya tambahan untuk kuteks *glow-in-the-dark*. Barnaby, dalam keputusasaannya, menggenggam satu-satunya benda yang ia curigai sebagai jimat keberuntungan: sebuah kancing baju berwarna ganjil yang ia temukan menempel di sol sepatunya setelah hampir tersandung trotoar yang tidak rata (ia menganggap fakta bahwa ia *hampir* tersandung, bukan *benar-benar* tersandung, sebagai bukti kekuatan kancing itu).
+
+## Salon Spektral dan Seni Semiotik
+
+Salon Kilau Karma Kuku terletak di gang sempit di antara toko reparasi mesin tik antik dan restoran yang khusus menyajikan variasi tak terbatas dari acar bawang. Interiornya remang-remang, beraroma campuran aseton dan sesuatu yang samar-samar seperti ozon setelah badai petir. Madame Esmeralda sendiri tampak persis seperti yang dibayangkan Barnaby: rambutnya ditata menyerupai sarang burung kolibri yang sedang marah, matanya berbinar dengan pengetahuan rahasia (atau mungkin hanya refleksi lampu neon ungu di sudut ruangan), dan jari-jarinya dihiasi cincin-cincin yang tampak terlalu berat untuk diangkat tanpa bantuan katrol kecil.
+
+"Ah," desah Madame Esmeralda ketika Barnaby menunjukkan kancing keberuntungannya. "Sebuah konduktor kosmik kelas menengah. Energi latennya... menarik. Sedikit lengket, tapi potensial." Ia mengambil kancing itu dengan penjepit perak, memutarnya di bawah cahaya lampu pembesar yang tampak curiga seperti lampu meja belajar biasa dengan tambahan beberapa kristal palsu. "Kita bisa menyematkan esensinya ke dalam matriks keratin Anda. Khususnya, kuku jempol kanan. Itu adalah mercusuar utama bagi arus takdir personal."
+
+Prosesnya melibatkan serangkaian ritual yang membingungkan: kuku Barnaby direndam dalam cairan hijau berbusa yang berbau seperti kaus kaki basah dan ambisi yang terlupakan, digosok dengan sikat berbulu aneh (Barnaby curiga itu bulu llama), dan akhirnya, Madame Esmeralda, dengan konsentrasi seorang ahli bedah otak yang sedang merakit miniatur kapal dalam botol, melukis sebuah pola yang sangat rumit di kuku jempol kanan Barnaby. Pola itu begitu kecil sehingga tampak seperti titik debu biasa, kecuali jika dilihat melalui kaca pembesar yang disediakan Madame Esmeralda (dengan biaya sewa tambahan).
+
+"Ingat," bisik Madame Esmeralda, suaranya seperti kertas amplas yang digosokkan pada sutra, "Keseimbangan adalah kunci. Energi keberuntungan ini... ia memiliki selera humor yang aneh. Jangan salahkan mediumnya jika manifestasinya sedikit... eksentrik."
+
+## Manifestasi Mujur yang Meragukan
+
+Barnaby meninggalkan salon dengan perasaan campur aduk antara harapan dan kecurigaan bahwa ia baru saja menghabiskan uang sewa bulanannya untuk titik debu artistik di kukunya. Namun, keesokan harinya, sesuatu terjadi. Saat berjalan ke kantor, sebuah piano jatuh dari jendela lantai lima, meleset hanya beberapa senti darinya. "Keberuntungan!" pekik Barnaby, sebelum menyadari ia mendarat telak di dalam tumpukan sampah daur ulang yang baru saja dikumpulkan. Baunya sangat tidak beruntung.
+
+Serangkaian kejadian serupa mengikuti. Ia menemukan dompet di jalan, penuh dengan uang... monopoli. Ia memenangkan undian kantor, hadiahnya adalah pasokan seumur hidup penjepit kertas berwarna neon. Ia mendapat promosi yang telah lama diidamkan, tugasnya: mengelola cabang baru perusahaan di sebuah stasiun penelitian terpencil di Antartika yang fokus pada studi perilaku sosial penguin pemalu. Setiap 'keberuntungan' datang dengan catatan kaki yang menyebalkan, seolah alam semesta sedang mengerjainya dengan senyum licik.
+
+Teman-teman dan kolega mulai memperhatikan. Bukan keberuntungannya, tentu saja, tapi kuku jempolnya. "Apa itu, Barnaby?" tanya Brenda dari Akunting, menunjuk titik kecil di kukunya saat makan siang. "Noda tinta? Atau semacam serangga eksotis yang sangat kecil?" Barnaby hanya bergumam tentang "seni kuku berenergi tinggi," yang hanya membuatnya tampak lebih aneh. Ada juga desas-desus bahwa rivalnya di kantor, Desmond Dagger, mencoba menyabotase karirnya karena iri dengan 'aura keberuntungan' Barnaby, sebuah teori yang didukung oleh fakta bahwa Desmond baru-baru ini terlihat menyelinap di sekitar meja Barnaby dengan magnet tapal kuda besar dan ekspresi penuh tekad. Ini, tentu saja, hanyalah kebetulan belaka; Desmond hanya sedang mencari klip kertasnya yang hilang.
+
+## Klimaks Kuku dan Kekacauan Kasir
+
+Puncak dari semua ini terjadi di supermarket lokal. Barnaby membutuhkan satu bahan terakhir untuk resep sup kentang neneknya yang legendaris (resep yang secara konsisten menghasilkan sesuatu yang lebih mirip lem wallpaper daripada sup). Bahan itu adalah sejenis daun salam langka yang hanya dijual di supermarket tersebut. Tentu saja, hanya tersisa satu bungkus, dan seorang wanita dengan tatapan mata predator dan keranjang belanja yang sudah penuh juga mengincarnya.
+
+Mereka berdua meraih bungkus daun salam itu secara bersamaan. Terjadilah perebutan singkat yang menegangkan. Saat itulah Barnaby, dalam kepanikannya, secara tidak sengaja mengarahkan kuku jempol kanannya yang berhiaskan titik mikro-artistik itu ke arah pemindai barcode di kasir terdekat.
+
+Terjadi percikan kecil. Layar kasir berkedip-kedip liar. Mesin struk mulai mencetak gulungan kertas tak berujung yang berisi lirik lagu pop tahun 80-an. Dan yang paling aneh, sistem pengeras suara supermarket tiba-tiba mengumumkan dengan suara robotik, "Selamat! Semua pelanggan hari ini memenangkan diskon seratus persen untuk semua produk acar bawang! Ulangi: ACAR BAWANG GRATIS UNTUK SEMUA!"
+
+Kekacauan pun terjadi. Orang-orang berebut acar bawang. Wanita pesaing Barnaby, teralihkan oleh prospek acar gratis seumur hidup, melepaskan daun salam itu. Barnaby berhasil mendapatkannya, tapi saat ia mencoba membayar, sistem kasir sudah lumpuh total. Ia akhirnya meninggalkan supermarket dengan daun salamnya, tanpa membayar, dikejar oleh manajer toko yang marah sambil mengacungkan stoples acar bawang raksasa.
+
+## Epilog Epidermis
+
+Duduk di apartemennya, dikelilingi bau samar acar bawang dari pakaiannya, Barnaby menatap kuku jempolnya. Titik kecil itu tampak sama saja. Madame Esmeralda benar; energi itu punya selera humor yang aneh, dan seleranya sangat buruk. Itu bukan keberuntungan; itu adalah magnet untuk absurditas tingkat tinggi. Kancing itu mungkin hanya kancing biasa, dan pola di kukunya mungkin secara kebetulan memiliki frekuensi resonansi aneh dengan pemindai barcode murah.
+
+Keesokan harinya, Barnaby kembali ke Kilau Karma Kuku. Bukan untuk protes, tapi untuk manikur biasa. Tanpa esensi kosmik, tanpa pola mikro, hanya warna krem polos yang membosankan. Saat penghapus kuteks menyapu bersih titik takdir itu, Barnaby merasa beban aneh terangkat dari pundaknya. Mungkin sedikit kesialan yang bisa diprediksi lebih baik daripada keberuntungan yang benar-benar gila. Madame Esmeralda hanya tersenyum dari balik toples berisi cairan hijau berbusa, seolah ia tahu ini akan terjadi. Di luar, seekor burung camar terbang membawa dompet seseorang. Setidaknya kali ini bukan milik Barnaby.
+
+---
+**Illustration:** "A slightly panicked man, Barnaby Buttercup, staring wide-eyed at his own thumb where a microscopic, intricate pattern is glowing faintly next to a malfunctioning supermarket barcode scanner spitting out endless receipts featuring 80s song lyrics, amidst a chaotic scene of shoppers fighting over jars of pickled onions under flashing fluorescent lights. Style: whimsical, slightly absurd, detailed."

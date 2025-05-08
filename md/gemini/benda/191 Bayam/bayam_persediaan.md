@@ -1,0 +1,74 @@
+# Kepanikan Sayur Mayur
+
+## Alarm Berbunyi di Departemen Persediaan Sayuran
+
+Barnaby Grumblesole menatap layar terminalnya dengan kengerian yang biasanya hanya terlihat pada orang yang baru saja menyadari telah meninggalkan keran kamar mandi menyala saat berlibur ke kutub selatan. Angka-angka itu menari-nari mengejeknya, berkedip-kedip dalam cahaya hijau fosfor yang tidak menyenangkan. Persediaan *Spinacia Oleracea*, atau yang lebih dikenal oleh kaum awam sebagai bayam, di gudang pusat Kota Metroplexus telah merosot ke level yang secara statistik mustahil.
+
+"Tidak mungkin," gumam Barnaby, jemarinya yang kurus mengetuk-ngetuk meja dengan irama panik. "Cadangan strategis bayam tidak seharusnya turun 7,34% dalam semalam tanpa adanya invasi belalang super cerdas atau festival salad raksasa yang tidak terjadwal."
+
+Barnaby adalah Asisten Junior Petugas Arsip Data Sayuran Divisi Umbi-umbian dan Hijau Daun (Sub-seksi Bayam dan Kerabat Dekat) di Departemen Persediaan Sayuran Kota Metroplexus. Sebuah jabatan yang, meskipun terdengar seperti diciptakan oleh komite yang sedang bosan, dianggap Barnaby sebagai benteng terakhir peradaban melawan kekacauan nutrisi. Baginya, fluktuasi persediaan bayam bukanlah sekadar angka; itu adalah denyut nadi kota, barometer kesehatan kolektif, dan—jika teorinya yang belum terbukti dan sering ditertawakan benar—indikator stabilitas fundamental realitas itu sendiri. Tentu saja, tidak ada orang lain di departemen yang setuju dengannya, terutama atasannya yang agung nan menakutkan.
+
+"Grumblesole!" Suara Agnes Periwinkle, Kepala Departemen Persediaan Sayuran (dan secara tidak resmi, Ratu Penjepit Kertas Berwarna), memecah keheningan kantor yang biasanya hanya diisi suara dengungan samar komputer dan desahan pasrah para pegawai yang merindukan akhir pekan. "Apakah laporan fluktuasi harga lobak triwulanan yang sangat mendesak itu sudah ada di meja saya? Yang memakai penjepit kertas warna magenta, Grumblesole, bukan fuchsia. Ada *perbedaan* fundamental yang hanya bisa dipahami oleh pikiran yang benar-benar terorganisir!"
+
+Barnaby tergagap, pikirannya masih terpaku pada grafik penurunan bayam yang curam. "Eh, belum, Bu Periwinkle. Saya rasa ada masalah yang jauh lebih mendesak. Persediaan bayam—"
+
+"Bayam?" Agnes mengangkat alisnya yang dicukur rapi hingga nyaris tak terlihat, sebuah ekspresi yang bisa membekukan lahar panas. "Apakah kita sedang diserang oleh armada kelinci vegetarian bersenjata laser? Atau apakah ada wabah kekurangan zat besi massal yang tidak dilaporkan? Jika tidak, Grumblesole, kembalilah ke tugasmu yang mulia mengurusi lobak. Prioritas! Lobak adalah masa depan! Bayam itu... yah, bayam itu hijau."
+
+Barnaby mencoba, dengan suara gemetar, menjelaskan anomali data, penurunan drastis yang tidak bisa dijelaskan oleh konsumsi normal, pembusukan standar, atau bahkan pencurian skala industri oleh kartel pembuat smoothie ilegal yang terkenal kejam di Distrik 7. Agnes hanya melambaikan tangannya dengan sikap meremehkan, seolah Barnaby baru saja melaporkan kekurangan udara di atmosfer.
+
+"Mungkin ada yang salah ketik saat memasukkan data, Grumblesole. Atau mungkin tikus-tikus gudang kita telah mengembangkan selera yang lebih berkelas. Isi saja Formulir 87-B Laporan Investigasi Awal Potensi Hama Pengerat dengan Preferensi Hijau Daun, rangkap lima, tinta biru permanen, kertas A4 80gsm, lalu segera kembali urus data fluktuasi lobak itu sebelum saya kehilangan kesabaran."
+
+Tapi Barnaby tahu ini bukan sekadar salah ketik atau ulah tikus biasa. Tikus gudang Metroplexus terkenal lebih menyukai keju impor dan remah-remah biskuit jahe. Ini adalah *sesuatu*. Sesuatu yang hijau, berdaun, sedikit berlendir jika tidak segar, dan berpotensi mengakhiri dunia seperti yang kita kenal, atau setidaknya menyebabkan ketidaknyamanan birokrasi yang signifikan.
+
+## Teori Profesor dan Pita Warna Ajaib
+
+Merasa diabaikan dan di ambang kepanikan eksist... eh, maksudnya, kepanikan *biasa*, Barnaby menghubungi satu-satunya orang di kota yang mungkin menganggap serius krisis bayam: Profesor Quentin Quibble. Profesor Quibble adalah seorang akademisi paruh baya eksentrik yang karirnya di Universitas Metroplexus berakhir mendadak setelah ia mencoba membuktikan teori "Simfoni Fotosintesis" dengan cara mengubah laboratorium botani menjadi ruang konser yang hanya memainkan musik polka untuk tanaman brokoli.
+
+"Ah, Grumblesole! Sahabatku sesama pejuang klorofil!" sapa Profesor Quibble melalui telepon, suaranya berderak seperti daun selada yang diinjak. "Sudah kuduga kau akan menelepon. Getaran hijau di medan kuantum lokal terasa sedikit... ganjil akhir-akhir ini, bukan? Terutama yang berasal dari *Spinacia Oleracea var. Absurdia*."
+
+Barnaby mengerutkan kening. *Spinacia Oleracea var. Absurdia*? Nama itu tidak ada dalam basis data resmi departemen. Tapi dia terlalu panik untuk mempermasalahkan nomenklatur botani yang meragukan. "Profesor, persediaannya anjlok! Anjlok secara vertikal! Apa artinya ini?"
+
+"Artinya," Profesor Quibble berdeham dengan gaya dramatis seorang aktor panggung yang gagal audisi, "bahwa matriks harmonik sayuran lokal sedang terganggu! Bayam jenis itu, Grumblesole, sahabatku, bukanlah sekadar sayuran biasa yang berakhir di salad atau tumisan. Dia adalah resonator sub-atomik alami! Penyeimbang frekuensi kosmik skala mikro! Jika populasinya di gudang penyimpanan turun di bawah ambang kritis—yang menurut perhitungan rumit saya melibatkan konstanta Planck dan harga rata-rata kubis per kilo, adalah tepat 7.34% di bawah rata-rata historis tiga bulan terakhir—kita bisa mulai melihat efek samping yang... yah, katakanlah... *tidak biasa*."
+
+"Tidak biasa seperti apa?" tanya Barnaby, mencengkeram gagang telepon plastik murahan itu seolah nyawanya bergantung padanya. "Apakah... apakah langit akan runtuh?"
+
+"Oh, tidak se-dramatis itu, anak muda," jawab Profesor Quibble dengan nada menenangkan yang justru membuat Barnaby makin cemas. "Lebih ke hal-hal kecil yang mengganggu rutinitas. Hukum fisika lokal mungkin menjadi sedikit lebih... fleksibel. Probabilitas terjadinya kebetulan yang sangat aneh bisa meningkat secara eksponensial. Orang mungkin tiba-tiba mulai berbicara dalam bentuk haiku tanpa menyadarinya, kucing tetangga mungkin mulai memberikan nasihat investasi saham yang mengejutkan akurat (tapi jangan diikuti), hal-hal remeh semacam itu."
+
+Barnaby menelan ludah. Dia tiba-tiba teringat sesuatu yang selama ini dia anggap sebagai puncak kebodohan birokrasi, sebuah detail yang membuatnya ingin menjerit frustrasi setiap pagi: sistem pengarsipan baru yang diimplementasikan oleh Agnes Periwinkle beberapa bulan lalu. Berdasarkan memo nomor 42-C ayat 7, setiap bundel bayam kini harus diikat dengan pita berwarna spesifik sesuai hari panen. Senin pakai pita kuning cerah, Selasa hijau limau, Rabu biru langit, Kamis oranye senja, Jumat ungu bangsawan, Sabtu merah menyala, dan Minggu... Minggu tidak ada panen bayam karena itu hari istirahat serikat pekerja pertanian.
+
+"Profesor," kata Barnaby ragu-ragu, merasa konyol bahkan saat bertanya, "apakah... apakah mungkin... warna pita pengikatnya bisa berpengaruh pada... yah... segalanya?"
+
+Terjadi keheningan sejenak yang sarat makna di ujung telepon. Lalu, Profesor Quibble tertawa terbahak-bahak, suara tawanya seperti sekumpulan kaleng kosong yang digelindingkan menuruni tangga. "Pita? Warna? Oh, Grumblesole, kau memang punya selera humor yang aneh! Itu sama sekali tidak relevan dengan fisika kuantum bayam! Ini semua tentang massa kritis dan kepadatan klorofil, bukan tentang aksesori fesyen sayuran! Fokus, anak muda, fokus pada jumlahnya!"
+
+Barnaby merasa pipinya memerah. Tentu saja, pita itu tidak mungkin relevan. Itu hanya detail birokrasi konyol yang diciptakan oleh pikiran Agnes Periwinkle yang terlalu terstruktur. Dia menutup telepon dengan perasaan lebih khawatir dan sedikit lebih bodoh dari sebelumnya. Dia harus melakukan sesuatu sebelum kucing-kucing di lingkungannya mulai menguasai pasar saham.
+
+## Operasi Penyelamatan Bayam Mandiri dan Konsekuensi Tak Terduga
+
+Barnaby memutuskan untuk mengambil tindakan drastis dan mungkin ilegal (setidaknya melanggar beberapa peraturan departemen tentang penggunaan waktu kerja). Dia menyelinap keluar dari kantor saat jam makan siang yang sakral, menuju pasar petani lokal dengan tekad membara seorang martir sayuran. Dia akan membeli semua bayam *Spinacia Oleracea var. Absurdia* (jika dia bisa menemukannya) dan semua bayam biasa lainnya, menciptakan cadangan darurat pribadi di apartemennya yang sudah sempit.
+
+Pasar ternyata lebih kacau dari biasanya. Bukan karena diskon lobak besar-besaran, tapi karena serangkaian kejadian aneh. Seorang wanita paruh baya mengeluh dengan histeris bahwa suaminya, setelah sarapan omelet bayam, tiba-tiba mulai berkomunikasi hanya dengan menggunakan lirik lagu-lagu disko tahun 70-an. Seorang pria berjanggut lebat bersumpah dia melihat seekor tupai abu-abu sedang mencoba menukar kacang dengan resep pai apel di lapak buah.
+
+Barnaby mencoba mengabaikan simfoni keanehan ini, fokus pada misinya yang mulia. Dia bergerak dari lapak ke lapak, memborong peti demi peti bayam dengan kecepatan dan efisiensi yang mengejutkan bagi seorang pegawai arsip. Dia menjejalkan hasil buruannya ke dalam taksi yang sopirnya, seorang pria bernama Stan yang telah melihat segalanya di jalanan Metroplexus, hanya mengangkat bahu sambil bergumam, "Setidaknya bukan durian." Apartemen Barnaby segera berubah menjadi replika hutan hujan tropis skala mikro, dengan tumpukan bayam menjulang di bak mandi, menutupi sofa, dan bahkan mengintip dari bawah tempat tidur. Aroma tanah basah dan klorofil memenuhi udara.
+
+Sementara itu, di kantor Departemen Persediaan Sayuran, Agnes Periwinkle sedang berada di puncak kejayaannya, memimpin rapat darurat tentang standardisasi ukuran penjepit kertas di seluruh departemen. Dia sama sekali tidak menyadari bahwa di luar tembok kantornya yang steril, realitas Kota Metroplexus mulai sedikit melunak di bagian tepinya. Jadwal kereta komuter menjadi lebih mirip saran daripada kepastian, mesin penjual otomatis di lobi balai kota mulai mengeluarkan puisi-puisi cinta yang buruk alih-alih minuman bersoda, dan beberapa saksi mata melaporkan bahwa patung perunggu Jenderal Pustule, pendiri kota yang terkenal pemarah, terlihat sedang tersenyum tipis.
+
+## Kebenaran yang Terlalu Hijau dan Berpita untuk Dipercaya
+
+Keesokan paginya, Barnaby Grumblesole kembali ke kantor dengan mata merah karena kurang tidur dan pakaiannya beraroma seperti salad yang terlalu lama didiamkan. Dia disambut oleh pemandangan kekacauan total. Telepon berdering tanpa henti bagai paduan suara burung gagak digital, pegawai berlarian panik seperti semut yang sarangnya disiram air panas, dan Agnes Periwinkle sedang mencoba menenangkan walikota di telepon sambil secara bersamaan menginstruksikan petugas keamanan untuk menangkap seekor merpati yang mencoba membayar pajak properti dengan ranting.
+
+"Grumblesole!" seru Agnes, wajahnya sepucat lobak putih yang baru dicabut. Rambutnya yang biasanya tersisir rapi kini sedikit mencuat di beberapa tempat. "Sesuatu yang mengerikan telah terjadi! Laporan terbaru dari gudang pusat... bayamnya... mereka... *menghilang*! Bukan hanya menurun drastis, tapi *lenyap*! Seperti menguap! Tidak ada jejak!"
+
+Saat itulah, di tengah hiruk pikuk kepanikan birokrasi, sebuah bola lampu imajiner (mungkin ditenagai oleh resonansi klorofil sisa) menyala di atas kepala Barnaby. Itu bukan jumlah bayamnya *saja* yang jadi masalah. Itu adalah *pita*nya! Kombinasinya!
+
+Dia berlari tergopoh-gopoh ke ruang arsip yang pengap, mengabaikan tatapan heran rekan-rekannya. Dia menarik keluar manual prosedur pengikatan pita yang tebal dan penuh jargon itu, membolak-baliknya dengan panik hingga menemukan halaman terakhir, bagian catatan kaki yang dicetak dengan huruf sangat kecil, seolah sengaja disembunyikan. Di sana tertulis:
+
+*Peringatan Tambahan No. 345/B: Berdasarkan penelitian awal oleh Divisi Botani Eksperimental (yang kini dibubarkan), sangat tidak disarankan untuk menyimpan bundel *Spinacia Oleracea var. Absurdia* yang dipanen pada hari Senin (diikat pita kuning cerah) berdekatan dengan bundel yang dipanen pada hari Rabu (diikat pita biru langit), terutama jika keduanya dipanen selama fase bulan purnama dan disimpan dalam kondisi kelembaban gudang di atas 78%. Kombinasi spesifik frekuensi kromatik dari pita kuning cerah (kode: YC-01) dan biru langit (kode: BS-02) pada varietas bayam sub-kuantum ini, dalam kondisi atmosferik tersebut, secara teoritis dapat memicu fenomena yang dikenal sebagai 'pelipatan spasial spontan tingkat rendah', atau dalam istilah awam, bayam tersebut mungkin akan *pop* keluar dari keberadaan lokal.*
+
+Barnaby ternganga. Minggu lalu, memang ada panen besar *Spinacia Oleracea var. Absurdia* pada hari Senin *dan* Rabu, keduanya bertepatan dengan bulan purnama. Dan karena dorongan efisiensi logistik yang salah arah dari Agnes, petugas gudang yang malang telah menyimpan bundel-bundel dari kedua hari itu bersebelahan dalam jumlah besar di rak yang sama. Kombinasi maut pita kuning cerah dan biru langit, diperkuat oleh bulan purnama dan kelembaban gudang, telah menciptakan semacam robekan kecil dalam kain realitas, menyebabkan bayam-bayam itu melipat diri keluar dari dimensi ini, membawa serta secuil kewarasan dan prediktabilitas Kota Metroplexus bersamanya.
+
+Profesor Quibble ternyata salah besar soal pita tidak relevan, tapi secara tidak sengaja benar tentang efek samping aneh dari kekurangan bayam. Agnes Periwinkle, dalam obsesinya pada aturan warna-warni yang tampaknya sepele dan tidak berbahaya, tanpa sadar telah menjadi arsitek dari krisis realitas skala kota.
+
+Barnaby Grumblesole hanya bisa menatap tumpukan Formulir 87-B Laporan Investigasi Awal Potensi Hama Pengerat dengan Preferensi Hijau Daun di mejanya. Mungkin sudah waktunya untuk mengisi laporan itu dengan sungguh-sungguh. Siapa tahu, mungkin tikus-tikus gudang yang cerdas itu punya ide tentang cara menarik kembali bayam yang hilang dari dimensi lain. Atau setidaknya, mereka mungkin punya saran yang lebih masuk akal daripada walikota yang kini dilaporkan sedang mencoba bernegosiasi dengan air mancur jus bit. Dunia memang tempat yang aneh jika persediaan bayam Anda tidak stabil.
+
+---
+**Illustration:** "A chaotic city square in Metroplexus. In the center, a fountain spews bright red beet juice instead of water. People are running around in confusion: one man speaks into a fish, another tries to pay a parking meter with a leaf. A statue of a grumpy general seems to be winking. Overhead, faint, shimmering outlines of spinach bunches float away into the sky, tied with bright yellow and blue ribbons."

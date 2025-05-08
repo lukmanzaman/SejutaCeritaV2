@@ -1,0 +1,44 @@
+# Proyek Pembiakan Biul Berdendang
+
+## Sebuah Resor yang Terlalu Bersemangat
+
+Pancaran Ceria Eco-Lodge & Bio-Duplication Annex, sebuah nama yang terdengar seperti diciptakan oleh komite pemasaran yang kehabisan ide setelah makan siang prasmanan yang terlalu berat, terletak di sebuah lembah yang konon dulunya merupakan tempat favorit para burung flamingo untuk merenungkan makna kehidupan sebelum akhirnya memutuskan bahwa terbang ke selatan jauh lebih praktis. Resor ini sepenuhnya ditenagai oleh serangkaian panel surya eksperimental yang berkilauan di bawah matahari tropis seperti sisik ikan disko raksasa yang sedang mabuk darat. Panel-panel ini, menurut brosur, adalah "puncak teknologi hijau yang ramah lingkungan dan bersenandung lembut selaras dengan alam". Kenyataannya, mereka lebih sering bersenandung sumbang dan memiliki kecenderungan aneh untuk mengalami lonjakan daya setiap kali seekor kupu-kupu bersin dalam radius lima kilometer, sebuah fenomena yang belum bisa dijelaskan oleh para insinyur, tetapi diterima dengan pasrah oleh manajemen.
+
+Manajemen resor ini, dalam arti yang paling longgar, dipegang oleh Barnaby "Barns" Wibisono. Barns adalah pria yang wajahnya secara permanen menampilkan ekspresi seseorang yang baru saja menyadari bahwa ia lupa mematikan keran di rumah, padahal rumahnya berjarak tiga hari perjalanan kaki dan ia tidak yakin apakah ia bahkan punya keran. Tugas utamanya adalah memastikan para tamu (yang jumlahnya bisa dihitung dengan jari satu tangan seorang pekerja pabrik kayu yang ceroboh) merasa nyaman, sementara secara bersamaan mencoba mengabaikan suara-suara aneh yang berasal dari Bio-Duplication Annex.
+
+## Annex Ambisius dan Fauna Musikalnya
+
+Bio-Duplication Annex adalah wilayah kekuasaan Dr. Aluna Puspita, seorang ilmuwan brilian yang antusiasmenya terhadap biologi sintetik hanya bisa disaingi oleh ketidakmampuannya untuk melakukan percakapan normal tentang cuaca. Proyek terkininya adalah menciptakan makhluk yang, menurutnya, akan merevolusi industri hewan peliharaan hias: biul berpendar yang bisa menyanyikan lagu-lagu rakyat dalam tangga nada minor. Ya, biul. Mamalia penggali yang biasanya lebih dikenal karena bau musky dan temperamen buruknya. Dr. Aluna, entah bagaimana, yakin bahwa menambahkan kemampuan bioluminesensi dan bakat vokal adalah peningkatan yang signifikan.
+
+Proses kloning ini sangat bergantung pada pasokan listrik dari panel surya yang temperamental tadi. "Presisi adalah kunci, Barns," Dr. Aluna sering berkata, sambil menepuk-nepuk tabung reaksi berisi cairan hijau berpendar yang tampak mencurigakan. "Satu lonjakan daya di saat yang salah, dan alih-alih biul tenor, kita bisa mendapatkan biul bariton yang hanya bisa menyanyikan lagu tentang pajak properti. Atau lebih buruk lagi." Barns biasanya hanya mengangguk, pikirannya lebih terfokus pada apakah persediaan serbet kertas cukup untuk makan malam. Ia cenderung memprioritaskan masalah-masalah yang bisa ia pahami, seperti lipatan serbet yang benar, daripada potensi bencana genetik skala kecil.
+
+Di sudut lain kompleks resor, terdapat domain Pak Joko, kepala teknisi merangkap filsuf paruh waktu. Pak Joko adalah satu-satunya orang yang benar-benar memahami (atau setidaknya, mengaku memahami) seluk-beluk panel surya tersebut. Ia menghabiskan sebagian besar waktunya di ruang kontrol, dikelilingi oleh kabel-kabel berwarna-warni dan layar monitor yang menampilkan grafik fluktuasi energi yang membingungkan. Namun, diam-diam, ia juga memanfaatkan sebagian besar daya surya untuk menyalakan parabola satelit raksasa hasil rakitan sendiri, yang ia gunakan untuk menangkap siaran telenovela antarplanet dari sistem bintang terdekat. "Prioritas, Mas Barns," katanya suatu kali ketika Barns mempertanyakan tagihan listrik (yang secara teori seharusnya nol). "Hiburan berkualitas itu penting untuk menjaga kewarasan di lembah terpencil ini."
+
+Sebuah detail kecil yang sering diabaikan Barns adalah metronom antik milik Dr. Aluna. Benda itu diletakkan di atas inkubator utama, berdetak dengan mantap, konon untuk "menyelaraskan ritme biologis para embrio biul". Barns menganggapnya sebagai salah satu keeksentrikan Dr. Aluna yang tidak berbahaya, seperti kebiasaannya menamai setiap mikroskop di laboratorium.
+
+## Hari Investor dan Ketidaksinkronan Kosmik
+
+Hari itu adalah hari besar. Seorang investor potensial, Tuan Hartono – pria dengan setelan terlalu mahal dan senyum yang tampak dipinjam dari manekin toko – dijadwalkan datang untuk melihat "potensi sinergi antara ekowisata dan inovasi bioteknologi". Barns panik. Ia menghabiskan pagi harinya memastikan bahwa setiap helai rumput di halaman dipotong dengan sudut yang sama dan bahwa aroma bunga lavender sintetis disemprotkan secara merata di lobi.
+
+Sementara itu, di Annex, Dr. Aluna sedang berada di fase kritis. Batch terbaru embrio biul berpendar siap untuk "diaktifkan". "Ini momennya, Barns!" serunya melalui interkom, suaranya bergetar karena antisipasi. "Generasi pertama biul musikal sejati!"
+
+Di ruang kontrol, Pak Joko sedang asyik menonton episode final telenovela Mars favoritnya, "Cinta di Kawah Merah", di mana karakter utama, seorang alien berkaki enam bernama Xylar, harus memilih antara menikahi putri Kaisar Debu atau melarikan diri dengan pilot pesawat kargo pemberontak. Tegang. Begitu tegangnya, hingga ia tidak menyadari bahwa untuk meningkatkan kualitas gambar adegan klimaks, ia telah mengalihkan hampir seluruh daya dari panel surya ke parabolanya.
+
+Tepat ketika Tuan Hartono melangkah keluar dari helikopter pribadinya, disambut oleh Barns yang berkeringat deras, dan tepat ketika Dr. Aluna menekan tombol "AKTIFKAN" di laboratoriumnya, panel surya di atap mengeluarkan suara mendesing aneh, diikuti oleh lonjakan energi masif yang membuat lampu-lampu resor berkedip seperti lampu disko sebelum akhirnya mati total – kecuali di Annex, yang justru bermandikan cahaya hijau terang yang menembus jendela.
+
+Di dalam Annex, terjadi sesuatu yang spektakuler dan agak mengerikan. Lonjakan daya, yang diperkuat oleh medan elektromagnetik dari metronom antik Dr. Aluna (siapa sangka?), tidak hanya mengaktifkan embrio biul, tetapi juga memicu proses replikasi tak terkendali. Dalam hitungan detik, inkubator dipenuhi lusinan biul kecil berpendar yang mulai bersenandung – bukan lagu rakyat, melainkan semacam koor Gregorian yang aneh dan disonan, seolah-olah mereka sedang mencoba menyanyikan kembali alur cerita "Cinta di Kawah Merah" yang baru saja mereka serap melalui gelombang energi liar.
+
+## Resolusi yang Tidak Terduga
+
+Barns, Tuan Hartono, dan Pak Joko (yang akhirnya keluar dari ruang kontrol dengan ekspresi kecewa karena ketinggalan akhir ceritanya) tiba di depan Annex tepat saat pintu otomatisnya terbuka, melepaskan gelombang cahaya hijau dan paduan suara biul Gregorian. Lusinan makhluk kecil berpendar itu berkerumun di kaki mereka, bersenandung dengan khidmat.
+
+Barns hampir pingsan. Dr. Aluna berdiri di tengah ruangan, tampak bingung antara bangga dan ngeri. Pak Joko hanya mengangkat bahu.
+
+Tuan Hartono, alih-alih melarikan diri sambil berteriak, justru bertepuk tangan pelan. "Luar biasa! Sungguh... avant-garde!" serunya, matanya berbinar menatap bukan pada biul-biul itu, melainkan pada panel surya di atap yang sekarang mengeluarkan asap tipis. "Saya sudah lama mencari sistem panel surya yang memiliki 'karakter' seperti ini. Fluktuasinya, ketidakstabilannya... jenius! Berapa harga yang Anda minta untuk seluruh instalasi ini, Pak...? Joko, ya?"
+
+Ternyata, Tuan Hartono adalah kolektor eksentrik teknologi energi alternatif yang gagal. Ia tidak peduli sama sekali dengan resor atau biul berpendar. Ia hanya menginginkan panel surya yang tidak bisa diandalkan itu.
+
+Pada akhirnya, Tuan Hartono membeli seluruh sistem panel surya dengan harga yang tidak masuk akal. Pak Joko mendapatkan bonus besar dan akhirnya bisa membeli parabola baru yang lebih canggih. Dr. Aluna, meskipun sedikit kecewa karena biulnya tidak menyanyikan lagu rakyat, mulai mengerjakan proyek baru: mengubah paduan suara biul Gregorian menjadi daya tarik wisata unik. Barns? Ia akhirnya bisa bersantai, setidaknya sampai ia menyadari bahwa tanpa panel surya, satu-satunya sumber listrik resor sekarang adalah generator diesel tua yang berisik dan berbau solar, yang ironisnya, sama sekali tidak 'eco'. Tapi setidaknya, persediaan serbet kertas aman. Untuk saat ini.
+
+---
+**Illustration:** "A frantic, sweaty man in a safari suit (Barnaby) trying to offer a ridiculously folded napkin to a wealthy businessman in an expensive suit (Hartono), while behind them, dozens of small, glowing green badgers are inexplicably singing Gregorian chants in unison, illuminated by the eerie green glow from a nearby laboratory window labelled 'Bio-Duplication Annex'. In the background, a cynical handyman (Pak Joko) shrugs next to a sparking, smoking solar panel installation."

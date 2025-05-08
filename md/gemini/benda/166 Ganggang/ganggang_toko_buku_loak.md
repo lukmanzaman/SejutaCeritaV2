@@ -1,0 +1,70 @@
+# Kisah Alga Penyuka Sastra dan Rak Buku yang Lembap
+
+Pak Juminten, pemilik Toko Buku Loak "Pustaka Apung" di Kota Lumut Basah yang terkenal karena kelembapannya yang melampaui batas kewajaran klimatologi, mendapati pagi itu secarik ganggang berwarna hijau veridian yang aneh menempel di halaman 73 buku filsafat semiotika karangan Profesor Kribo Van Der Wijk. Bukan sekadar menempel, ganggang itu seolah *menandai* sebuah paragraf yang membahas tentang ambiguitas tanda dalam diskursus posmodern. Pak Juminten mengernyit. Sejak kapan ganggang punya minat akademis?
+
+Toko buku "Pustaka Apung" memang dekat dengan laut, dan Kota Lumut Basah sendiri praktis merupakan sebuah ekosistem pesisir yang menyaru sebagai pemukiman urban. Tapi biasanya, intrusi bahari terbatas pada aroma garam yang meresap ke sampul-sampul buku tua atau sesekali kepiting kecil yang tersesat di bagian fiksi ilmiah. Ganggang yang membaca filsafat? Ini baru. Pak Juminten, pria paruh baya dengan kacamata setebal dasar botol limun dan kesabaran setingkat biksu yang sedang bermeditasi di tengah pasar malam, mencabut ganggang itu dengan hati-hati. Rasanya sedikit hangat dan berdenyut pelan, seperti jantung seekor kolibri yang sedang gugup. Ia membuangnya ke ember pel yang berisi air laut sisa kemarin. Mungkin hanya kebetulan.
+
+## ## Invasi Senyap Beraroma Klorofil
+
+Keesokan harinya, bukan hanya satu lembar, tapi sekelompok ganggang hijau veridian telah membentuk formasi rumit di rak bagian Sastra Dunia. Mereka tampak sedang 'berdiskusi' di sekitar edisi langka "Seratus Tahun Kesunyian Udang" (parodi dari Marquez). Beberapa helai panjang bahkan menjulur ke arah rak Sejarah Maritim, seolah sedang mencari referensi silang. Ember pel tempat Pak Juminten membuang ganggang kemarin kini kosong melompong, hanya menyisakan jejak lendir tipis berpola spiral Fibonacci.
+
+"Ini tidak beres," gumam Pak Juminten sambil mengamati formasi ganggang yang kini sedikit berpendar dalam cahaya redup tokonya. Ia mencoba menyemprotnya dengan larutan cuka, senjata andalannya melawan jamur buku. Ganggang itu hanya bergetar sedikit, lalu salah satu helainya membentuk gestur yang mirip orang mengibaskan tangan dengan sopan, seolah berkata, "Maaf, tidak mempan."
+
+Pak Juminten kemudian mencoba garam kasar. Ganggang itu menyerap butiran garam tersebut, dan pendarannya malah semakin terang, warnanya berubah menjadi hijau zamrud yang lebih intens. Upaya terakhirnya adalah memutar musik dangdut koplo dengan volume maksimal, berharap getarannya akan mengganggu makhluk itu. Anehnya, ganggang tersebut malah bergoyang pelan mengikuti irama, helai-helainya melambai seperti penonton konser yang khidmat. Pak Juminten menyerah pada metode konvensional. Jelas ia berhadapan dengan jenis gangguan toko buku yang tidak tercakup dalam manual pemeliharaan standar.
+
+Selama beberapa hari berikutnya, Ganggang Veridian Cerdas (Pak Juminten mulai memanggilnya GVC dalam hati, demi efisiensi nomenklatur) terus berkembang biak secara terkendali. Mereka tidak merusak buku, malah cenderung merawatnya. Debu di rak bagian filsafat klasik tampak berkurang drastis. Beberapa buku bersampul lusuh terlihat lebih segar, seolah ganggang itu melakukan semacam spa klorofil pada kertas-kertas tua. Namun, yang paling aneh adalah preferensi literer mereka. GVC jelas menghindari rak novel romansa picisan dan buku-buku motivasi "Cara Cepat Kaya Raya Tanpa Bekerja". Mereka berkumpul paling padat di sekitar rak filsafat, puisi modernis, dan anehnya, buku manual perbaikan mesin jahit antik.
+
+## ## Ahli Alga dan Tarian Interpretatif
+
+Kabar tentang ganggang penyuka sastra di "Pustaka Apung" akhirnya sampai ke telinga Ibu Seruni Melodia, satu-satunya ahli algologi (ilmu tentang ganggang) di Kota Lumut Basah, yang kebetulan juga memegang gelar PhD dalam bidang "Interpretive Algology" dari universitas antah berantah yang reputasinya sama cairnya dengan subjek penelitiannya. Ibu Seruni tiba di toko buku dengan antusiasme seorang penjelajah yang baru menemukan spesies baru primata yang bisa bermain catur.
+
+"Luar biasa, Pak Juminten! Fenomenal!" seru Ibu Seruni, matanya berbinar-binar mengamati GVC yang sedang membentuk pola rumit di sekitar buku kumpulan puisi Sapardi Djoko Damono yang sudah menguning. "Lihat liukannya! Itu jelas tarian interpretatif yang menggambarkan kompleksitas hubungan antara pasang surut dan siklus reproduksi bulu babi!"
+
+Pak Juminten mencoba menjelaskan bahwa ganggang itu sepertinya lebih tertarik pada isi buku daripada menari. "Tapi Bu, tadi pagi mereka membentuk formasi seperti tanda tanya raksasa di depan rak buku teori Kuantum."
+
+"Ah, itu pasti ekspresi keraguan puitis tentang ketidakpastian gelombang partikel dalam ekosistem lamun!" jawab Ibu Seruni tanpa ragu, sambil mengeluarkan buku catatannya dan mulai menggambar sketsa gerakan GVC dengan keterangan seperti "gerakan melingkar melambangkan siklus karbon" dan "getaran halus menandakan apresiasi terhadap sedimen halus".
+
+Selama beberapa minggu, Ibu Seruni menjadi pengunjung tetap "Pustaka Apung". Ia menghabiskan waktu berjam-jam mengamati GVC, mencatat 'koreografi' mereka, dan sesekali mencoba berkomunikasi dengan memainkan rekaman suara paus bungkuk atau membacakan haiku tentang terumbu karang. GVC, tampaknya menganggap Ibu Seruni sebagai gangguan eksentrik yang tidak berbahaya, hanya sesekali menggerakkan helainya dengan pola yang oleh Ibu Seruni diartikan sebagai "aplaus sopan" atau "permintaan untuk encore suara lumba-lumba".
+
+Pak Juminten, di sisi lain, mulai memahami pola komunikasi GVC yang sebenarnya. Bukan tarian, tapi semacam kaligrafi hidup. Ketika ia meletakkan buku tentang sejarah Majapahit di dekat GVC, ganggang itu membentuk relief kecil yang samar-samar mirip Candi Borobudur. Ketika ia menunjukkan buku panduan berkebun hidroponik, GVC menumbuhkan tunas-tunas kecil yang berformasi seperti diagram irigasi. Dan yang paling jelas, ketika Pak Juminten tak sengaja menjatuhkan buku resep masakan "30 Cara Memasak Ganggang Laut Lezat", GVC serempak membentuk formasi seperti tanda seru besar berwarna merah padam (warnanya berubah sejenak) dan mengeluarkan aroma seperti ozon terbakar. Pesan itu cukup jelas: mereka tidak ingin dimasak.
+
+## ## Konflik Alga Merah dan Taktik Novel Murahan
+
+Masalah baru muncul ketika sejenis ganggang lain mulai merambah toko buku dari arah selokan depan. Ganggang ini berwarna merah kusam, tidak berpendar, dan teksturnya lebih kasar. Mereka bergerak cepat, menutupi lantai dan bagian bawah rak dengan lapisan licin yang berbau agak amis. Pak Juminten, yang intuisinya kini setajam silet setelah berinteraksi dengan GVC, segera mengenali mereka sebagai entitas yang berbeda. Mereka adalah Komunitas Ganggang Merah Proletar (KGMP), begitu Pak Juminten menamainya, karena sikap mereka yang tampak pragmatis dan tidak tertarik sama sekali pada puisi atau filsafat.
+
+KGMP tampaknya hanya tertarik pada satu hal: ekspansi teritorial dan sumber daya (dalam hal ini, kelembapan dan cahaya redup toko buku). Konflik dengan GVC pun tak terhindarkan. Namun, cara KGMP bertarung sangat aneh. Mereka tidak langsung menyerang GVC. Sebaliknya, mereka mulai menerapkan taktik-taktik yang terasa familiar bagi Pak Juminten, seorang pembaca setia novel-novel detektif dan spionase murahan yang sering ia jual seharga seribu rupiah per tiga buku.
+
+KGMP mulai meninggalkan jejak lendir licin tepat di jalur GVC menuju rak buku favoritnya. Mereka juga secara sistematis menutupi celah-celah ventilasi kecil yang memberikan sedikit cahaya matahari pagi untuk GVC. Suatu hari, Pak Juminten menemukan beberapa helai GVC terjerat dalam jaring halus yang dibuat dari serat kertas koran bekas, sebuah jebakan primitif namun efektif. Puncaknya adalah ketika KGMP mulai 'memblokade' akses GVC ke buku manual perbaikan mesin jahit antik, sumber pengetahuan mekanis yang entah mengapa sangat diminati GVC.
+
+"Ini seperti membaca novel agen rahasia kelas C," keluh Pak Juminten kepada Ibu Seruni, yang sedang sibuk menganalisis lendir KGMP sebagai "ekspresi artistik kemarahan eksistensial melalui medium sekresi polisakarida."
+
+"Mungkin mereka sedang melakukan pertunjukan teater jalanan tentang perebutan sumber daya, Pak," sahut Ibu Seruni dengan antusias. "Lihat cara mereka menggunakan properti lingkungan! Sangat Brechtian!"
+
+Pak Juminten menghela napas. Ia sadar harus melakukan sesuatu sebelum tokonya berubah menjadi medan perang alga yang terinspirasi dari cerita picisan. Ia perlu mediator, atau lebih tepatnya, sebuah 'teks' perdamaian.
+
+## ## Resolusi Puitis dan Pustaka Semi-Akuatik
+
+Malam itu, Pak Juminten tidak bisa tidur. Ia mondar-mandir di antara rak-rak buku yang kini dihuni dua faksi ganggang yang saling bersitegang. GVC tampak gelisah, pendarannya redup dan formasinya acak-acakan. KGMP terus merayap maju, meninggalkan jejak lendir strategis di mana-mana. Tiba-tiba, mata Pak Juminten tertumbuk pada sebuah buku kecil bersampul biru pudar yang tergeletak di dekat kasir, buku yang selama ini ia abaikan: "Panduan Beternak Ubur-Ubur Puitis". Ia mengambilnya. Buku itu berisi instruksi aneh tentang cara menciptakan harmoni dalam ekosistem akuatik melalui pembacaan puisi dan pengaturan arus air yang meditatif.
+
+Sebuah ide gila muncul di benaknya. Bagaimana jika ia mencoba 'membacakan' buku ini, bukan dengan suara, tapi dengan cara yang bisa dipahami oleh kedua jenis ganggang? Ia ingat bagaimana GVC merespons buku sejarah dengan relief dan buku hidroponik dengan tunas. Mungkin KGMP juga punya cara respons unik?
+
+Dengan hati-hati, Pak Juminten membuka buku "Panduan Beternak Ubur-Ubur Puitis" di tengah ruangan, tepat di perbatasan wilayah GVC dan KGMP. Ia menyorotinya dengan lampu baca kecil. Awalnya tidak terjadi apa-apa. KGMP terus merayap maju, GVC tetap gelisah. Lalu, Pak Juminten mulai meneteskan air dari ember pelnya ke halaman buku itu, meniru pola arus lembut yang digambarkan dalam salah satu diagram buku.
+
+Perlahan, sesuatu yang ajaib terjadi. GVC mulai merespons. Pendaran hijaunya melembut, dan helai-helainya mulai membentuk pola-pola geometris yang menenangkan, mirip mandala air. Yang lebih mengejutkan, KGMP menghentikan gerak majunya. Warna merah kusamnya sedikit melunak, dan tekstur kasarnya tampak lebih halus. Beberapa helai KGMP mulai bergerak perlahan, bukan untuk menyerang, tapi seolah mengikuti pola arus air yang diciptakan Pak Juminten di halaman buku.
+
+Selama berjam-jam, Pak Juminten terus 'membacakan' buku itu dengan tetesan air dan pengaturan cahaya. Ia menunjuk pada bagian tentang 'resonansi simpatik antar spesies' dan 'pentingnya berbagi nutrisi dalam ekosistem tertutup'. GVC merespons dengan memancarkan cahaya berpola ritmis yang menenangkan, sementara KGMP mulai mengeluarkan gelembung-gelembung kecil yang berirama, sesuatu yang belum pernah mereka lakukan sebelumnya.
+
+Menjelang pagi, sebuah gencatan senjata tak tertulis telah tercapai. GVC dan KGMP tidak lagi bermusuhan. Mereka mulai berinteraksi dengan cara yang aneh namun damai. GVC membagi sebagian 'pengetahuan filsafat'-nya (dalam bentuk pola cahaya kompleks) kepada KGMP, sementara KGMP, dengan keahlian pragmatisnya, mulai membantu membersihkan jamur dari buku-buku yang tidak terjangkau GVC dengan lendir khusus mereka yang kini berbau seperti rumput laut segar, bukan selokan.
+
+## ## Pustaka Apung: Babak Baru
+
+Beberapa bulan kemudian, Toko Buku Loak "Pustaka Apung" telah bertransformasi. Sebagian besar lantai kini tertutup lapisan tipis air laut yang dijaga kebersihannya oleh sistem filtrasi alami yang diciptakan oleh kolaborasi GVC dan KGMP. Buku-buku di rak bawah kini disimpan dalam wadah kedap air khusus. GVC dan KGMP hidup berdampingan, menciptakan ekosistem semi-akuatik yang unik di dalam toko buku.
+
+GVC masih menggemari filsafat dan puisi, seringkali 'berdiskusi' dengan Pak Juminten melalui relief ganggang atau pola cahaya rumit di permukaan air. KGMP, setelah terpapar 'Panduan Beternak Ubur-Ubur Puitis' dan sedikit pengaruh GVC, kini mengembangkan minat pada genre baru: buku resep masakan vegetarian dan panduan meditasi Zen. Mereka bahkan mulai membantu Pak Juminten menyortir buku berdasarkan 'tingkat ketenangan' isinya.
+
+Ibu Seruni Melodia masih sering berkunjung, kini yakin bahwa ia menyaksikan sebuah 'simfoni alga multispesies' yang revolusioner. Ia sedang menulis makalah berjudul "Dari Konflik Brechtian ke Harmoni Haiku: Studi Kasus Komunikasi Inter-Alga di Habitat Literer".
+
+Pak Juminten sendiri merasa cukup puas. Tokonya memang jadi lebih lembap dari sebelumnya, dan ia harus memakai sepatu bot karet setiap saat. Tapi, suasana di "Pustaka Apung" kini terasa lebih hidup, lebih… puitis. Pelanggan (yang sedikit jumlahnya namun setia) juga tampak tidak terlalu terganggu, beberapa bahkan menikmati sensasi memilih buku sambil merendam kaki di air laut dangkal yang dihuni ganggang cerdas. Terkadang, jika ada pelanggan yang kesulitan mencari buku tertentu, Pak Juminten tinggal bertanya pada GVC, yang akan menunjuk arah rak yang benar dengan helai hijaunya yang berpendar lembut. Menjalankan toko buku loak di Kota Lumut Basah memang penuh kejutan, tapi setidaknya tidak pernah membosankan. Dan buku "Panduan Beternak Ubur-Ubur Puitis" kini menjadi bestseller di tokonya, dicetak ulang secara khusus dengan sampul anti-air.
+
+---
+**Illustration:** "A cozy but extremely damp Indonesian secondhand bookstore interior. The floor is covered in a shallow layer of shimmering seawater. Books on lower shelves are in waterproof containers. A middle-aged Indonesian man (Pak Juminten) in glasses and rubber boots is conversing with a patch of glowing green seaweed (GVC) which is forming intricate light patterns on the water surface near a shelf labeled 'Filsafat'. In another corner, dull red seaweed (KGMP) is methodically cleaning mold off an old book cover using tiny bubbles. A woman (Ibu Seruni) is enthusiastically sketching the scene in a notepad, mistaking it for interpretive dance."

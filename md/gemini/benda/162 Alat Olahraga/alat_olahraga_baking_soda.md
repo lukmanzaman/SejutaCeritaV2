@@ -1,0 +1,38 @@
+# Dumbel Berkarbonasi dan Dilema Deterjen
+
+## Mesin yang Lebih Rumit dari Percintaan Remaja
+
+Budi Santoso baru saja mengakuisisi sebuah alat olahraga. Mengatakan "membeli" terasa kurang tepat, karena prosesnya lebih mirip adopsi paksa setelah terpapar presentasi penjualan selama tiga jam yang melibatkan grafik holografik, testimoni dari atlet yang namanya terdengar seperti penyakit langka, dan janji-janji kebugaran setingkat dewa Yunani minor. Alat itu bernama "HolistiCore OmniVibe 9000", sebuah mahakarya krom dan plastik abu-abu yang tampak seperti persilangan antara kursi dokter gigi futuristik dan mesin pembuat pasta yang terlalu ambisius.
+
+Manualnya setebal direktori telepon kota kecil dan ditulis dalam bahasa yang tampaknya merupakan campuran jargon teknik, filsafat timur yang disalahpahami, dan ancaman terselubung jika pengguna mencoba memperbaikinya sendiri. Fungsi utamanya, sejauh yang Budi pahami dari Bab 1 ("Selamat Datang di Diri Anda yang Baru, Lebih Bergetar!"), adalah untuk menggetarkan penggunanya pada frekuensi resonansi sub-atomik tertentu, yang konon dapat "menyelaraskan matriks bio-energetik" sambil secara bersamaan membakar kalori setara lari maraton menanjak.
+
+Satu hal yang ditekankan berulang kali di manual (khususnya di Volume 3, Bagian Pemeliharaan, Sub-bagian Kebersihan Harian, pasal 17b) adalah pentingnya membersihkan bantalan getar ultra-sensitifnya hanya dengan "Serbuk Resonansi Harmonis™" resmi dari pabrikan. Sebotol kecil serbuk ini harganya setara dengan ginjal di pasar gelap kelas menengah. Namun, saat Budi memeriksanya dengan hati-hati (mengabaikan peringatan mengerikan tentang "disrupsi medan kuantum lokal" jika segel dilanggar oleh pihak non-sertifikasi), serbuk itu tampak, terasa, dan berbau mencurigakan seperti... baking soda.
+
+Budi, yang kecenderungannya pada penghematan berbatasan dengan patologis, mendengus. "Serbuk Resonansi Harmonis," gumamnya sinis. "Paling juga soda kue dikasih nama keren." Dengan keyakinan seorang ahli kimia amatir yang hanya berbekal artikel blog meragukan, dia memutuskan untuk menggunakan stok baking soda cap Kupu-Kupu Malam miliknya yang dibeli kiloan untuk keperluan membuat kue bolu sesekali dan membersihkan kerak panci. Toh, apa bedanya? Soda bikarbonat tetaplah soda bikarbonat, bukan? Alam semesta, seperti yang akan segera Budi pelajari, memiliki selera humor yang sangat kering terkait asumsi semacam itu.
+
+## Simfoni Busa dan Levitasi Ringan
+
+Pembersihan pertama menggunakan baking soda alternatif berjalan lancar. OmniVibe 9000 tampak berkilau, meskipun mungkin sedikit terlalu berkilau. Masalah dimulai pada sesi latihan kedua. Saat Budi duduk dan mengaktifkan program "Zenith Vibrational Ascent", mesin itu tidak hanya bergetar. Ia mulai bersenandung. Bukan senandung mesin biasa, tetapi senandung harmonis yang aneh, seperti paduan suara biksu Gregorian yang sedang menahan bersin.
+
+Lalu, hal-hal kecil mulai terjadi. Majalah di meja kopi di sebelahnya tampak sedikit terangkat, melayang sekitar setengah sentimeter sebelum jatuh kembali. Pensil di atas meja tulisnya bergetar hebat seolah sedang mengalami krisis identitas. Kucingnya, Si Meong, yang biasanya tidur lelap di mana saja termasuk di atas tumpukan surat tagihan, tiba-tiba duduk tegak dengan mata melebar, telinganya berkedut seolah menangkap siaran radio dari galaksi lain.
+
+Budi, sedikit khawatir, mencoba mengurangi intensitas getaran. Senandungnya berubah nada menjadi lebih tinggi, seperti sekawanan nyamuk yang sedang berlatih opera. Majalah itu kini melayang stabil satu sentimeter penuh. Si Meong mendesis pada remote TV yang mulai berputar pelan di tempatnya.
+
+"Oke, ini aneh," pikir Budi. Dia meraih manual (Volume 5, Pemecahan Masalah Tingkat Lanjut: Fenomena Tak Terduga). Setelah membolak-balik halaman yang membahas kode eror seperti "Diskontinuitas Temporal Minor" dan "Fluktuasi Probabilitas Kaus Kaki Hilang", dia tidak menemukan apa pun tentang levitasi majalah atau senandung opera mesin.
+
+Dia memutuskan untuk menghubungi layanan pelanggan. Pengalaman itu layak menjadi studi kasus tersendiri tentang bagaimana teknologi dapat digunakan untuk menyiksa jiwa manusia secara perlahan. Setelah menavigasi labirin menu suara ("Tekan 1 jika mesin Anda mencoba menyerap Anda ke dimensi lain, Tekan 2 jika hanya senandung..."), terjebak dalam musik tunggu yang terdengar seperti remix lift musik dengan solo kazoo, dan salah sambung ke departemen pembuatan yogurt otomatis sebanyak tiga kali, dia akhirnya menyerah.
+
+Tetangganya, Bu Retno, seorang pensiunan guru kimia dengan teori konspirasi tentang fluorida dalam pasta gigi, kebetulan lewat. Melihat Budi yang tampak putus asa di depan mesin yang bersenandung, dia menawarkan diagnosis instan. "Itu pasti reaksi katalitik tak terduga, Budi! Mungkin ada residu asam amino dari keringatmu bereaksi dengan basa lemah bikarbonat, dipercepat oleh osilasi frekuensi tinggi! Coba netralkan dengan cuka!"
+
+Sebelum Budi bisa memprotes, Bu Retno sudah kembali dengan sebotol cuka dan mulai memercikkannya ke OmniVibe 9000. Hasilnya spektakuler, tapi tidak seperti yang diharapkan. Alih-alih menetralkan, kombinasi baking soda, keringat Budi (yang ternyata memang sedikit asam), getaran mesin, dan cuka menciptakan ledakan busa yang dahsyat. Dalam hitungan detik, ruang tamu Budi tertutup lapisan buih putih setinggi mata kaki yang berbau samar seperti acar dan roti panggang. Senandung mesin berhenti, digantikan suara desisan lembut busa yang meluap. Majalah dan remote TV jatuh kembali ke tempatnya dengan bunyi 'plop' teredam di lautan busa. Si Meong, yang sempat terangkat beberapa senti oleh gelombang busa terakhir, mendarat dengan marah di atas sofa, basah kuyup dan tampak sangat tersinggung.
+
+## Epilog Berbuih
+
+Di tengah kekacauan berbusa itu, Budi menemukan secarik kertas kecil yang terlepas dari jilidan Volume 7 manualnya. Kertas itu berisi catatan kaki mikroskopis yang berbunyi: *"Peringatan Tambahan untuk Pengguna di Sektor ZZ9 Plural Z Alpha (dan wilayah dengan tingkat keasaman atmosfer setara): Penggunaan agen pembersih berbasis natrium bikarbonat non-proprietary dapat, dalam kondisi kelembaban dan bio-resonansi tertentu, mengakibatkan penyesuaian atmosfer lokal bersifat efervesen temporer. Pabrikan tidak bertanggung jawab atas properti yang berbuih atau hewan peliharaan yang mengalami levitasi singkat."*
+
+Budi menatap catatan itu, lalu ke ruang tamunya yang mirip pemandian busa raksasa. Anehnya, dia tidak merasa marah. Busa itu ternyata cukup mudah dibersihkan, meninggalkan aroma segar yang samar. Dan dia harus mengakui, kemampuan mesin itu untuk membuat benda-benda kecil melayang bisa sangat berguna untuk membersihkan debu di tempat tinggi.
+
+Dia memutuskan untuk tetap menggunakan baking soda cap Kupu-Kupu Malam. Sedikit buih sesekali adalah harga kecil yang harus dibayar demi penghematan. Plus, Si Meong tampaknya mulai menyukai rasa busa itu, menjilatinya dengan ekspresi bingung tapi puas. Hidup, Budi menyimpulkan, memang penuh kejutan berkarbonasi.
+
+---
+**Illustration:** "A man in workout clothes looking bewildered amidst a living room completely filled knee-high with white foam, a futuristic exercise machine half-submerged in the foam is fizzing gently, while a very annoyed, damp cat sits atop a sofa glaring at a floating magazine just above the foam level. The style should be brightly lit, slightly absurd, and cartoonish realism."

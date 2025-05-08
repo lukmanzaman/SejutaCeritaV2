@@ -1,0 +1,68 @@
+# Misteri Pipa Pembuangan Nomor Tujuh
+
+## Kejanggalan di Depan Rumah Bambang yang Sebenarnya Tidak Terlalu Janggal Jika Dipikir-pikir Lagi
+
+Bambang Purnomo adalah tipe pria yang menganggap puncak pencapaian estetika dalam hidup adalah memiliki rak sepatu yang semua sepatunya menghadap ke arah yang sama. Hidupnya berjalan dalam ritme yang bisa diprediksi seperti jadwal kereta komuter yang (secara teoretis) selalu tepat waktu. Namun, suatu Selasa pagi, simfoni keteraturan hidup Bambang diganggu oleh suara baru: suara gemericik parau yang berasal dari saluran got di depan rumahnya. Bukan gemericik air hujan yang menenangkan, melainkan suara seperti kerongkongan raksasa yang sedang mencoba menelan bola golf sambil berkumur dengan air keruh.
+
+Saluran got nomor tujuh—Bambang tahu nomornya karena ia pernah mengajukan keluhan resmi tiga tahun lalu mengenai daun mangga tetangga yang secara konsisten memilih got nomor tujuh sebagai tempat peristirahatan terakhir—kini menjadi pusat perhatiannya. Awalnya, ia mengabaikannya, menganggapnya sebagai fenomena alamiah perkotaan, seperti kemacetan atau janji politik yang terlupakan. Tapi suara itu persisten. Semakin hari semakin parau, seolah got itu sedang mengalami krisis paruh baya.
+
+Tindakan pertama Bambang, tentu saja, adalah melapor. Ia menghubungi Departemen Tata Air dan Sanitasi Perkotaan (atau nama sejenisnya yang terdengar penting tapi jarang berfungsi optimal). Ia berbicara dengan seorang petugas bernama Pak Margo, yang suaranya terdengar seperti amplas kasar digesekkan pada beton kering. Pak Margo mendengarkan keluhan Bambang dengan tingkat antusiasme yang setara dengan menunggu cat tembok mengering.
+
+"Got nomor tujuh, ya, Pak?" tanya Pak Margo, terdengar sibuk membolak-balik kertas yang mungkin berisi daftar keluhan got se-Indonesia Raya. "Gemericing? Atau berdeguk? Ada formulir spesifik untuk jenis suara, Pak. Formulir 3B untuk gemericik, 4C untuk berdeguk parau."
+
+Bambang, sedikit bingung, mencoba menjelaskan. "Lebih ke... kombinasi keduanya, Pak. Seperti... orkestra saluran pembuangan yang sedang latihan tanpa dirigen."
+
+Ada jeda panjang. "Hmm, tidak ada formulir untuk itu," kata Pak Margo akhirnya. "Mungkin gangguan sementara. Coba tunggu seminggu. Kalau belum hilang, isi formulir 7X tentang 'Anomali Akustik Infrastruktur Sanitasi'." Lalu sambungan terputus.
+
+Kecewa tapi belum putus asa, Bambang mulai melakukan observasi mandiri. Di sinilah keanehan kedua muncul. Di sekitar lubang got nomor tujuh, ia melihat aktivitas tupai yang tidak biasa. Bukan sekadar tupai yang berlarian riang mencari kacang, tapi tupai-tupai yang bergerak dengan tujuan. Mereka tampak sibuk, berlari bolak-balik dari pohon ketapang di ujung jalan ke arah got, membawa benda-benda kecil yang sulit diidentifikasi dari jarak jauh. Yang lebih aneh, Bambang melihat tumpukan kecil kulit kacang yang tertata rapi di tepi got, hampir seperti pesan tersembunyi. Atau mungkin hanya tupai dengan gangguan obsesif-kompulsif. Bambang memutuskan opsi kedua lebih masuk akal.
+
+## Investigasi Mandiri yang Berakhir dengan Kehilangan Benda Berharga (dan Sedikit Kewarasan)
+
+Seminggu berlalu. Suara got tidak hilang, malah sepertinya mulai mengembangkan repertoar baru, menambahkan nada-nada minor yang mengganggu. Pak Margo, seperti yang sudah diduga, tidak pernah muncul. Formulir 7X tampak seperti prospek birokrasi yang melelahkan. Didorong oleh kombinasi rasa penasaran, kebosanan ekstrem (acara TV favoritnya sedang hiatus), dan keinginan purba manusia untuk memperbaiki hal-hal yang rusak (terutama jika itu mengganggu tidur siangnya), Bambang memutuskan mengambil tindakan.
+
+Berbekal senter dan tongkat pel tua, ia mendekati got nomor tujuh. Ia berjongkok, mengarahkan cahaya senter ke lubang gelap itu. Bau lembap yang khas menyeruak, campuran antara tanah basah, daun busuk, dan sesuatu yang tak terdefinisikan namun jelas tidak menyenangkan. Di kedalaman sana, di antara aliran air yang keruh, sesuatu berkilauan tertimpa cahaya senternya. Benda metalik kecil.
+
+"Mungkin koin," gumam Bambang. Atau perhiasan yang hilang? Harta karun got? Imajinasi Bambang mulai liar. Ia mencoba meraihnya dengan ujung tongkat pel, tapi benda itu terlalu dalam. Sambil mencondongkan tubuh lebih dekat, ia merogoh sakunya, mencari sesuatu yang bisa digunakan untuk mengait. Tanpa sengaja, gantungan kunci mobilnya—yang berbentuk miniatur Menara Eiffel setelah diskon besar-besaran di toko suvenir—menyelinap dari jarinya. Dengan bunyi "plop" yang menyedihkan, kunci itu lenyap ditelan kegelapan got.
+
+"TIDAAAK!" pekik Bambang, lebih dramatis dari yang diperlukan. Kunci mobil satu-satunya! Ia baru saja mencicil mobil itu selama tiga tahun! Kepanikan mulai merayapinya.
+
+Saat itulah ia melihatnya lagi. Seekor tupai—kali ini tampak lebih besar dan berwibawa, mungkin karena ekornya lebih mengembang—berdiri di tepi got. Tupai itu menatap Bambang, lalu menatap ke arah lubang got, lalu kembali menatap Bambang. Kemudian, tupai itu mengangkat satu kaki depannya dan membuat gerakan menunjuk yang tegas ke arah tupai lain yang lebih kecil, yang dengan sigap langsung menghilang ke dalam lubang got. Gerakannya sangat terkoordinasi, hampir seperti... instruksi militer? Bambang mengucek matanya. Mungkin ia terlalu banyak menghirup uap got.
+
+## Perkenalan Dengan Peradaban yang Seharusnya Tidak Ada
+
+Putus asa karena kunci mobilnya dan tergelitik oleh perilaku tupai yang ganjil, Bambang mencoba pendekatan yang tidak konvensional. Ia ingat pernah membaca artikel (di majalah yang diragukan kredibilitasnya) bahwa hewan bisa diajak berkomunikasi jika diberi persembahan yang tepat. Keesokan paginya, ia meletakkan segenggam kacang kenari impor—kualitas terbaik yang bisa ia temukan di supermarket—di dekat got nomor tujuh.
+
+Ia menunggu. Tidak terjadi apa-apa selama beberapa jam. Bambang hampir menyerah dan mulai mencari nomor telepon tukang kunci (yang pasti akan menertawakan ceritanya), ketika ia melihat secarik kertas kecil terikat pada kulit kenari yang diletakkan di tempat ia menaruh persembahan tadi. Kertas itu lembap, sedikit kotor, tapi ada tulisan di atasnya. Tulisan tangan yang sangat kecil, rapi, tapi sedikit miring, seolah ditulis oleh seseorang (atau sesuatu) yang sedang terburu-buru. Bunyinya: "Pertemuan. Pukul 15.00 Tepat. Bawa Lebih Banyak Kenari. Kualitas Sama. Jangan Terlambat. Hormat Kami, S.T."
+
+Bambang membaca ulang pesan itu lima kali. S.T.? Siapa S.T.? Dan bagaimana bisa seekor tupai menulis? Atau mungkin ini kerjaan anak iseng? Tapi tulisan tangannya terlalu rapi untuk anak-anak. Pukul 15.00, dengan jantung berdebar (dan sekantong kenari lagi), Bambang kembali ke got nomor tujuh.
+
+Tepat pukul 15.00, tupai yang sama dengan ekor mengembang muncul dari balik semak. Ia mendekat dengan hati-hati, matanya yang hitam kecil menatap Bambang penuh selidik. Tupai itu tidak berbicara (syukurlah, kewarasan Bambang mungkin tidak akan sanggup menerima tupai yang bicara), tapi ia mengeluarkan serangkaian suara decitan dan gerakan kaki depan yang kompleks. Anehnya, Bambang merasa... mengerti. Mungkin bukan mengerti secara harfiah, tapi ia menangkap inti pesannya: ada masalah serius di bawah sana, dan itu ada hubungannya dengan suara aneh dan, yang paling penting bagi Bambang, kunci mobilnya.
+
+Melalui kombinasi bahasa isyarat tupai yang rumit (yang melibatkan banyak gerakan ekor dan decitan bernada tinggi) dan beberapa diagram yang digambar tupai itu di tanah menggunakan ranting kecil, Bambang mulai memahami situasi yang absurd. Saluran got nomor tujuh bukanlah sekadar saluran pembuangan biasa. Itu adalah markas besar—semacam kantor pusat regional—dari apa yang tampaknya merupakan organisasi tupai bawah tanah yang sangat terstruktur: Serikat Tupai Pekerja Saluran Bawah Tanah (STPSBT). Dan tupai di hadapannya adalah perwakilan serikat, yang tampaknya bernama Tuan Skwirl (berdasarkan inisial S.T. dan cara ia menepuk dadanya dengan bangga saat menunjuk dirinya sendiri).
+
+## Krisis Infrastruktur Tupai dan Peran Tak Terduga Sebuah Kunci Mobil
+
+Masalahnya, menurut penjelasan Tuan Skwirl (yang diterjemahkan Bambang dengan susah payah dari kombinasi decitan, gestur, dan gambar cakar ayam di tanah), bukan sekadar penyumbatan biasa. Suara gemericik parau itu berasal dari kerusakan pada "Distributor Nutrien Terpadu"—sebuah sistem pipa cabang yang dimodifikasi oleh para tupai untuk menyalurkan sumber daya penting seperti sisa makanan yang jatuh, air hujan bersih, dan biji-bijian yang terbawa arus. Sistem ini adalah jantung peradaban mereka.
+
+Benda berkilauan yang dilihat Bambang? Itu adalah bagian penting dari mekanisme Distributor, semacam katup pengatur tekanan yang terbuat dari tutup botol limun tua yang dipoles. Entah bagaimana katup itu terlepas. Dan kunci mobil Bambang? Dengan ketepatan yang ironis dan sangat menyebalkan, kunci berbentuk Menara Eiffel itu jatuh tepat ke dalam mekanisme katup yang terbuka, menyebabkannya macet total dan menimbulkan suara mengerikan itu. Kunci mobilnya bukan hanya hilang; kunci mobilnya adalah penyebab krisis infrastruktur tupai skala besar.
+
+Tuan Skwirl menjelaskan (dengan gerakan panik yang menggambarkan air bah dan tupai-tupai kecil yang hanyut) bahwa jika mekanisme itu tidak segera diperbaiki, seluruh jaringan bawah tanah mereka bisa terganggu, menyebabkan kelaparan massal (atau setidaknya kekurangan kacang yang signifikan) dan potensi banjir internal. Memperbaikinya membutuhkan alat khusus (seukuran tupai, tentu saja) dan pengalihan sementara "arus limbah domestik," yang tampaknya merupakan istilah teknis mereka untuk air buangan dari rumah-rumah di atas.
+
+## Operasi Penyelamatan Gotong Royong yang Paling Aneh Sedunia
+
+Bambang dihadapkan pada dilema. Di satu sisi, situasi ini benar-benar gila. Bernegosiasi dengan tupai tentang infrastruktur saluran pembuangan? Ini terdengar seperti plot film komedi kelas B. Di sisi lain, kunci mobilnya ada di sana. Dan, sejujurnya, ia mulai merasa sedikit bersalah telah menyebabkan potensi bencana tupai. Selain itu, gagasan tentang "gotong royong lintas spesies" terdengar... menarik.
+
+Maka, dimulailah operasi penyelamatan yang paling aneh dalam sejarah lingkungan RT 05. Bambang bertindak sebagai pemasok logistik dan pengawas permukaan. Ia menyediakan kacang kenari sebagai ransum energi, kawat tipis dari klip kertas untuk alat kait darurat, dan cermin rias kecil milik istrinya (yang ia ambil diam-diam) untuk memantulkan cahaya ke dalam got. Tim STPSBT, yang terdiri dari tupai-tupai insinyur bertubuh kecil namun cekatan, bekerja di bawah sana. Tuan Skwirl mengawasi dari tepi got, memberikan instruksi dengan decitan tegas.
+
+Ada momen-momen menegangkan. Sekali waktu, siraman air dari toilet di salah satu rumah hampir membanjiri area kerja, memaksa para tupai pekerja berpegangan erat pada akar pohon yang menjulur ke dalam pipa. Di lain waktu, sekelompok tupai dari taman seberang jalan—tampaknya faksi rival yang melihat peluang dalam krisis ini—mencoba menyusup, memicu perkelahian singkat yang dilerai oleh lemparan kerikil strategis dari Bambang.
+
+Di tengah kekacauan itu, Pak Margo akhirnya muncul. Ia mengendarai sepeda motor dinasnya yang tampak sama lelahnya dengan pemiliknya. Ia melihat Bambang berjongkok di depan got, berbicara dengan nada menyemangati ke arah lubang gelap, sementara di sekelilingnya berserakan kulit kenari dan klip kertas yang dibengkokkan. Pak Margo berhenti, menatap pemandangan itu selama beberapa detik dengan ekspresi kosong, lalu menggumamkan sesuatu tentang "efek samping pemotongan anggaran pada kesehatan mental warga," memutar balik motornya, dan pergi tanpa berkata apa-apa.
+
+Akhirnya, setelah perjuangan selama hampir satu jam, sebuah decitan kemenangan terdengar dari dalam got. Seekor tupai kecil muncul, menyeret kunci mobil Bambang yang kini berlapis lumpur tipis. Tuan Skwirl mengambil kunci itu dengan hati-hati, membersihkannya sedikit dengan ekornya, lalu meletakkannya di tangan Bambang. Suara gemericik parau dari dalam got perlahan mereda, digantikan oleh suara aliran air yang normal dan membosankan.
+
+Tuan Skwirl menatap Bambang, memberikan anggukan singkat yang penuh hormat ala tupai, lalu meletakkan sebutir kacang walnut yang besar dan sempurna di telapak tangan Bambang sebagai tanda terima kasih. Setelah itu, ia dan seluruh tim STPSBT menghilang ke dalam kegelapan got, seolah tidak pernah ada.
+
+Bambang berdiri termangu, memegang kunci mobilnya yang bau dan sebutir walnut. Got nomor tujuh kini tenang. Kehidupan kembali normal. Hampir. Sejak hari itu, Bambang selalu memastikan ada segenggam kacang berkualitas di dekat got nomor tujuh setiap minggu. Kadang-kadang, ia menemukan kulit kacang yang ditata membentuk pola senyuman kecil di pagi hari. Ia tidak pernah menceritakan kejadian itu kepada siapa pun, terutama kepada istrinya yang masih bertanya-tanya ke mana cermin rias kesayangannya menghilang. Dan Pak Margo? Entah kenapa, rute patroli hariannya kini selalu menghindari jalan di depan rumah Bambang.
+
+---
+**Illustration:** "A slightly bewildered man in mundane clothes awkwardly handing tiny makeshift tools (like bent paperclips) down into a cutaway view of a sewer pipe, where several serious-looking squirrels wearing miniature, ill-fitting construction hard-hats are working diligently amidst the grime and flowing water. One squirrel, slightly larger with a bushier tail, directs the operation with authoritative paw gestures from the pipe opening. The overall mood is absurdly serious yet comical."

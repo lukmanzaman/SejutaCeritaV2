@@ -1,0 +1,42 @@
+# Simfoni Api Setengah Meleleh
+
+## Mengenai Barnaby dan Obsesi Vertikalnya
+
+Di nomor 17B, Jalan Akasia yang membosankan dan dapat diprediksi—di mana satu-satunya peristiwa seismik adalah ketika mesin pemotong rumput Pak Suryo kehabisan bensin tepat di tengah halaman—berdirilah kediaman Barnaby Bumble. Dari luar, rumah itu tampak biasa saja, mungkin sedikit lebih kusam catnya, dengan satu pot geranium yang tampak pasrah pada nasib. Namun, di balik pintu depan yang reyot itu, terhampar sebuah ekosistem yang akan membuat arkeolog paling tabah sekalipun mempertimbangkan kembali pilihan kariernya. Barnaby Bumble adalah seorang kolektor. Bukan perangko, bukan koin kuno, bukan pula boneka porselen bermata menyeramkan. Barnaby menimbun lilin ulang tahun bekas.
+
+Ya, Anda tidak salah baca. Lilin-lilin kecil penuh harapan yang pernah menghiasi puncak kue, yang telah menyaksikan tiupan penuh semangat (atau kadang enggan), kini menemukan peristirahatan terakhir—atau lebih tepatnya, kehidupan kedua yang sangat padat—di rumah Barnaby. Tumpukannya tidak lagi horizontal; mereka telah berevolusi menjadi formasi geologis vertikal yang menantang gravitasi dan logika. Ada Menara Lilin Merah Muda Pudar dari dekade 80-an, Ngarai Lilin Angka Berkilauan yang entah mengapa selalu berbau vanila samar, dan Dataran Tinggi Lilin Spiral yang telah kehilangan sebagian besar spiralnya namun tetap bertahan dengan keras kepala.
+
+Barnaby, seorang pria dengan perawakan mirip pangsit kukus yang sedikit kempes dan kacamata yang selalu melorot, menganggap koleksinya bukan sebagai tumpukan sampah berbahaya, melainkan sebagai "arsip sentimentalitas cair". Dia memiliki sistem pengarsipan yang hanya bisa dipahami olehnya dan mungkin oleh beberapa spesies jamur tertentu yang mulai tumbuh di sudut-sudut lembap. Lilin dikategorikan berdasarkan warna (dengan sub-kategori untuk tingkat kepudaran), bentuk (termasuk kategori ambigu "Agak Lonyot"), dan "potensi kebahagiaan yang tersisa" (sebuah metrik yang perhitungannya melibatkan rumus rumit melibatkan sisa sumbu dan jumlah lelehan lilin di pangkalnya).
+
+## Surat Merah Jambu dan Kegelisahan Para Tetangga
+
+Kehidupan Barnaby yang tenang di tengah lautan lilinnya terusik pada suatu Selasa pagi yang cerah oleh kedatangan sebuah amplop berwarna merah jambu yang mengkhawatirkan. Bukan surat cinta, tentu saja—kemungkinan Barnaby menerima surat cinta sama besarnya dengan kemungkinan seekor badak memenangkan kontes balet. Surat itu berasal dari Asosiasi Pemilik Rumah Jalan Akasia (APHJA), sebuah entitas birokrasi yang tampaknya menghabiskan sebagian besar waktunya untuk memperdebatkan tinggi ideal rumput dan warna tirai jendela yang dapat diterima secara sosial.
+
+Surat itu, ditulis dengan font yang berusaha keras terlihat ramah namun gagal total, menyatakan "keprihatinan mendalam" mengenai "akumulasi material mudah terbakar yang berpotensi menciptakan situasi perayaan api yang tidak terjadwal". Dengan kata lain, para tetangga takut rumah Barnaby akan meledak dalam kobaran api lilin bekas yang spektakuler. Mereka menuntut "tindakan korektif segera", sebuah frasa yang membuat Barnaby merasa mulas, seolah baru saja menelan lilin utuh (sesuatu yang tidak akan pernah dilakukannya; itu akan merusak spesimen).
+
+Dipaksa bertindak, Barnaby memulai tugas monumental: merapikan. Bagi Barnaby, "merapikan" berarti dengan hati-hati memindahkan beberapa ribu lilin dari Ruang Tamu Lilin Utama ke Kamar Tidur Lilin Cadangan, sebuah proses yang mirip dengan mencoba menyusun ulang tumpukan jerami dalam badai angin menggunakan penjepit bulu mata. Selama eksodus lilin besar-besaran inilah dia menemukan kembali sebuah spesimen yang hampir terlupakan: Lilin Nomor Tujuh Belas Biru Langit Agak Penyok.
+
+Lilin ini tidak istimewa. Warnanya biru langit yang agak muram, bentuknya sedikit miring ke kiri seolah sedang mempertimbangkan keputusan hidup yang buruk, dan sumbunya tampak pesimis. Namun, Barnaby memandangnya dengan kelembutan aneh. Dia ingat menemukannya terjepit di antara sofa di sebuah pesta ulang tahun anak tetangga lima belas tahun lalu. Anak itu, Kevin, menangis karena kuenya rasa brokoli (sebuah eksperimen kuliner yang gagal total dari ibunya). Lilin ini adalah saksi bisu tragedi kue brokoli.
+
+Sementara itu, Bu Ratmi dari nomor 19 mengintip dari balik tirainya, yakin bahwa Barnaby sedang membangun semacam altar pemujaan lilin. Pak Suryo dari nomor 15 berspekulasi bahwa Barnaby diam-diam menjalankan pabrik daur ulang lilin ilegal. Kebenaran, seperti biasa, jauh lebih aneh dan jauh lebih tidak menguntungkan secara finansial.
+
+## Keajaiban Tak Terduga dari Lilin Nomor Tujuh Belas
+
+"Tindakan korektif" Barnaby mencapai puncaknya pada hari Sabtu. Dengan berat hati, dia mengisi sebuah kantong sampah (yang pertama kali melihat bagian dalam rumahnya dalam mungkin satu dekade) dengan lilin-lilin yang dianggapnya "kurang memiliki potensi naratif". Saat dia menyeret kantong itu menuju pintu depan, melewati Lembah Lilin Angka Tiga yang berbahaya, terdengar suara *'cesss'* yang tidak menyenangkan diikuti semburan air kecil dari bawah wastafel dapur. Pipa tua itu akhirnya menyerah.
+
+Air mulai menggenang dengan kecepatan yang mengkhawatirkan, mengancam untuk mengubah Dapur Lilin Datar menjadi Danau Lilin Apung. Barnaby panik. Dia bukan tipe orang yang sigap dalam krisis; satu-satunya refleks cepatnya adalah saat meraih lilin langka yang hampir jatuh. Dia mencari-cari sesuatu—apa saja—untuk menyumbat kebocoran sementara dia mencoba mengingat di mana dia meletakkan nomor telepon tukang ledeng (kemungkinan besar terkubur di bawah Timbunan Lilin Kuning Neon tahun 90-an).
+
+Matanya tertuju pada Lilin Nomor Tujuh Belas Biru Langit Agak Penyok yang tergeletak di meja dapur, menunggu nasibnya di kantong sampah. Dalam kilasan inspirasi yang lahir dari keputusasaan murni, Barnaby menyambar lilin itu. Dia menyalakan sumbunya yang pesimis dengan korek api yang secara ajaib masih berfungsi, lalu dengan hati-hati (dan agak berantakan) meneteskan lelehan lilin biru langit itu ke titik kebocoran di pipa.
+
+Ajaibnya—atau lebih tepatnya, secara fisika kebetulan yang membahagiakan—lilin cair itu mendingin dengan cepat, membentuk segel darurat yang cukup kuat untuk menahan semburan air menjadi tetesan lambat. Kebanjiran terhindari. Rumah (dan koleksi lilinnya yang tak ternilai) selamat.
+
+## Kesimpulan yang Sedikit Meleleh
+
+Ketika tukang ledeng akhirnya tiba (setelah negosiasi singkat tentang apakah dia perlu membawa peralatan panjat tebing untuk menavigasi ruang tamu), dia hanya bisa menggelengkan kepala melihat solusi sementara Barnaby. "Saya sudah melihat banyak hal, Pak," katanya, "tapi menyumbat pipa pakai lilin ulang tahun? Itu baru."
+
+Ironisnya, insiden pipa bocor itu menghasilkan cukup banyak kelembapan sehingga inspektur APHJA yang datang keesokan harinya (untuk memeriksa "akumulasi material mudah terbakar") justru membatalkan keluhan tersebut. "Lingkungan terlalu lembap untuk kebakaran signifikan," tulisnya dalam laporan, sama sekali tidak menyadari bahwa kelembapan itu adalah hasil dari krisis yang baru saja dicegah oleh salah satu "material mudah terbakar" tersebut.
+
+Barnaby, tentu saja, melihat ini sebagai pembenaran kosmik atas gaya hidupnya. Lilin Nomor Tujuh Belas Biru Langit Agak Penyok tidak jadi dibuang; ia dipromosikan ke rak khusus berlabel "Artefak Pipa Heroik". Koleksinya telah membuktikan nilainya dengan cara yang paling tidak terduga. Dia tidak berubah. Rumahnya tetap menjadi monumen lilin bekas. Dan di Jalan Akasia yang tenang, kehidupan kembali normal—atau setidaknya, senormal mungkin di dekat rumah seseorang yang menganggap tumpukan lilin sebagai pencapaian arsitektural. Karena terkadang, solusi untuk masalah besar datang dalam bentuk yang paling kecil, paling penyok, dan paling mungkin berbau samar kue vanila dan sedikit keputusasaan.
+
+---
+**Illustration:** "A whimsical, slightly cluttered living room overflowing with comical mountains and precarious towers made entirely of old, half-melted birthday candles of various shapes and colors. In the center, a chubby, bespectacled man resembling a worried dumpling (Barnaby Bumble) is proudly holding up a single, slightly crooked blue candle, using its dripping wax to plug a comically spurting leak in a kitchen pipe under the sink. The overall atmosphere is absurdly triumphant amidst the chaotic candle landscape."

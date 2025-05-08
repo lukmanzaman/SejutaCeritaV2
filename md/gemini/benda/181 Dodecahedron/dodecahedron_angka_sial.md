@@ -1,0 +1,44 @@
+# Perkara Geometri dan Ketidakberuntungan Kronis di Departemen Kearsipan
+
+### Sebuah Penemuan di Lorong Berdebu Nomor Tujuh
+
+Bagi Barnabas Suwiryo, seorang Arsiparis Tingkat III di Dinas Pengelolaan Dokumen dan Benda-Benda Terlupakan Kota Praja Megapolitan Raya, hidup adalah serangkaian rutinitas yang terprediksi dengan presisi membosankan sebuah jam atom yang kehabisan baterai. Hari-harinya dihabiskan di antara rak-rak logam menjulang yang berbau debu purba dan keputusasaan birokratis, mengurus dokumen-dokumen yang tampaknya hanya penting bagi orang-orang yang sudah lama lupa mereka pernah mengajukannya. Sampai suatu Selasa pagi yang cerah namun terasa agak janggal (seperti memakai kaus kaki terbalik sepanjang hari), Barnabas menemukan sesuatu yang jelas-jelas tidak termasuk dalam kategori "Formulir Permohonan Izin Mendirikan Kandang Merpati di Atap Gedung Bertingkat".
+
+Terselip di antara bundel kasus sengketa lahan tahun 1978 dan laporan studi kelayakan pembangunan jembatan gantung bambu yang tak pernah terwujud, tergeletak sebuah objek aneh: dodecahedron. Benda itu terbuat dari logam kusam tak dikenal, seukuran jeruk keprok yang agak kebesaran, dan memiliki dua belas sisi pentagonal yang mulus sempurna, kecuali satu goresan tipis misterius di dekat salah satu sudutnya. Barnabas, yang pengetahuan geometrinya terbatas pada mengenali lingkaran pada donat dan persegi pada layar komputer, memutar-mutar benda itu di tangannya. Rasanya dingin, namun ada sensasi hangat yang samar di sisi yang tergores. "Aneh," gumamnya, sebuah kata yang biasanya ia simpan untuk kebijakan jam istirahat kantor yang baru. Tanpa pikir panjang, ia memasukkan dodecahedron itu ke saku celana khaki-nya, berniat menanyakannya pada Pak Purnomo di bagian logistik, yang terkenal tahu segalanya tentang barang-barang aneh yang muncul di kantor (termasuk asal-usul stapler raksasa yang bisa menjepit buku telepon).
+
+### Rentetan Angka Tiga Belas yang Mengganggu Kewarasan
+
+Keanehan dimulai segera setelah dodecahedron itu menetap di saku Barnabas. Saat makan siang, ia mendapat nomor antrian 13 di kantin. Lift yang ia naiki macet tepat di lantai 13 selama 13 menit. Ketika membeli kopi sore, mesin kasir tiba-tiba error dan mencetak harga Rp 13.131,30 (yang dibulatkan kasir menjadi tiga belas ribu pas dengan senyum penuh arti). Malamnya, bus yang ia tunggu datang terlambat tepat 13 menit dari jadwal.
+
+"Ini pasti gara-gara benda itu," gerutu Barnabas sambil menatap curiga tonjolan di sakunya saat bus akhirnya merayap mendekat. Keesokan harinya, rentetan angka 13 terus menghantuinya: ia menemukan 13 lembar formulir yang salah isi di mejanya, teleponnya berdering 13 kali sebelum ia angkat (ternyata salah sambung dari penjual panci), dan kucing tetangga melahirkan 13 anak tepat di depan pintu rumah kontrakannya.
+
+Barnabas mulai panik. Angka 13, angka sial yang terkenal itu, kini seolah menjadi tema utama dalam simfoni kesialan hidupnya. Ia yakin seratus persen bahwa dodecahedron itulah biang keroknya. Benda geometris itu jelas merupakan artefak pembawa kutukan, mungkin peninggalan sekte penyembah angka sial atau mainan dewa iseng yang bosan. Keyakinan ini diperkuat oleh fakta bahwa setiap kali ia menyentuh sisi yang tergores, sensasi hangat itu seolah berdenyut-denyut mengejek.
+
+### Operasi Pembuangan Dodecahedron dan Nasihat Absurd
+
+Upaya Barnabas untuk menyingkirkan dodecahedron terkutuk itu berubah menjadi komedi absurd. Pertama, ia mencoba membuangnya ke tempat sampah di ujung jalan. Besok paginya, benda itu sudah kembali bertengger manis di atas tumpukan dokumen di mejanya, seolah baru selesai berjalan-jalan pagi. Ia mencoba menguburnya di pot tanaman lidah mertua di lobi kantor; keesokan harinya, ia menemukannya di dalam kotak bekal makan siangnya, terapung di kuah sayur lodeh. Ia bahkan mencoba mengirimkannya via pos ke alamat antah berantah di kutub selatan, tapi paket itu kembali dengan stempel "Penerima Tidak Dikenal, Diduga Penguin".
+
+Putus asa, Barnabas mencari bantuan. Konsultasi pertamanya adalah dengan Mbah Rekso Jiwo, seorang paranormal lokal yang lebih sibuk mengomentari motif batik di kemeja Barnabas ("Wah, motif Parang Rusak ini kurang cocok dengan aura Selasa Kliwon Anda, Mas") daripada mendengarkan cerita tentang dodecahedron. Saran Mbah Rekso? "Coba direndam air kembang tujuh rupa sambil dibacakan mantra anti-geometri." Saran itu tidak membantu.
+
+Konsultasi kedua adalah dengan Profesor Adiwignya, seorang matematikawan pensiunan yang matanya berbinar saat melihat dodecahedron itu. Sayangnya, alih-alih memberikan solusi, Profesor Adiwignya malah memberikan kuliah dua jam tentang grup simetri ikosahedral, proyeksi stereografik, dan hubungannya dengan rasio emas, yang membuat Barnabas tertidur pulas di sofa ruang tamunya.
+
+Terakhir, ia menunjukkannya pada Bang Jampang, tukang loak langganannya. Bang Jampang menimang-nimang dodecahedron itu, mengetuk-ngetuknya, lalu menawarnya seharga tiga bungkus kerupuk udang dan sebuah sisir bekas. Barnabas menolak dengan sopan.
+
+### Goresan, Kertas Resep, dan Epifani di Bawah Lampu Neon
+
+Merasa kalah, Barnabas kembali ke mejanya, menatap dodecahedron yang kini tergeletak pasrah di atas tumpukan arsip kasus korupsi tahun 1992. Iseng, ia mengamati lagi goresan tipis di salah satu sisinya. Saat ia menekannya sedikit lebih keras, terdengar bunyi *klik* lembut, dan sebuah kompartemen kecil yang tak terlihat sebelumnya terbuka di sisi lain dodecahedron. Di dalamnya, terlipat rapi, ada selembar kertas tua yang rapuh.
+
+Tulisan di kertas itu aneh: sebagian dalam aksara Sansekerta kuno, sebagian dalam bahasa Jawa halus, dan sebagian lagi… resep nasi goreng spesial dengan petai. Di sela-sela instruksi menumis bumbu dan saran takaran kecap manis, Barnabas menemukan penjelasan (yang diterjemahkannya dengan susah payah menggunakan kamus online dan bantuan seorang kolega yang neneknya berasal dari keraton): dodecahedron itu bukanlah pembawa sial. Sebaliknya, itu adalah *Absorber Infortuna Maximus* – Penyerap Kesialan Tingkat Tinggi – sebuah artefak kuno yang dirancang untuk menyedot nasib buruk di sekitarnya.
+
+Angka-angka 13 yang dialami Barnabas hanyalah "kebocoran energi residual minor", efek samping dari Absorber yang bekerja lembur menyerap potensi bencana *besar* yang entah bagaimana mengintai di sekitar Barnabas atau kantor arsip itu. Goresan yang ia sentuh ternyata adalah semacam tombol kalibrasi yang tidak sengaja ia aktifkan, menyebabkan kebocoran residual itu menjadi lebih kentara. Resep nasi goreng itu? Mungkin catatan pemilik sebelumnya yang kurang kerjaan.
+
+### Harmonisasi Geometris dan Stabilitas Birokratis
+
+Barnabas terperangah. Jadi, selama ini ia tidak dikutuk, tapi justru dilindungi? Kesialan-kesialan kecil itu adalah harga yang harus dibayar untuk menghindari, katakanlah, atap kantor ambruk atau serangan mendadak koloni rayap pemakan dokumen?
+
+Dengan pemahaman baru ini, Barnabas merasa bertanggung jawab. Berbekal instruksi samar dari kertas resep-campur-mantra itu ("…tenangkan dengan vibrasi harmonis frekuensi rendah… hindari paparan langsung musik dangdut koplo…"), ia mencoba menetralisir efek samping angka 13. Ia mulai membisikkan laporan cuaca harian dengan nada monoton pada dodecahedron itu setiap pagi. Ia menyenandungkan lagu pengantar tidur yang biasa dinyanyikan ibunya. Anehnya, itu berhasil. Rentetan angka 13 perlahan mereda, kembali ke tingkat kesialan normal yang bisa diterima oleh seorang pegawai negeri sipil.
+
+Barnabas kini memandang dodecahedron itu bukan sebagai kutukan, tapi sebagai sekutu diam. Ia memutuskan tempat teraman untuk artefak pelindung itu adalah di dasar laci paling bawah mejanya, terkubur di bawah tumpukan formulir pengajuan cuti tahunan yang belum pernah disetujui selama lima tahun terakhir. Tempat itu, pikirnya, adalah tempat paling aman di alam semesta, di mana tak seorang pun, bahkan dewa iseng sekalipun, akan pernah berpikir untuk mencarinya. Hidupnya mungkin kembali ke rutinitas membosankan, tapi setidaknya, ia tahu ada dodecahedron yang diam-diam bekerja keras menyerap potensi malapetaka, satu kesialan kecil pada satu waktu, sambil mungkin sedikit berbau petai dari resep nasi goreng kuno.
+
+---
+**Illustration:** "A slightly panicked office worker in a dull beige cubicle, cautiously whispering weather updates to a metallic dodecahedron resting on a pile of dusty files. The dodecahedron has a tiny, almost invisible compartment open, revealing a faded piece of paper with Sanskrit writing mixed with a recipe for fried rice. Subtle number 13s are faintly visible on random objects in the background (clock showing 1:13, a calendar date, a coffee mug price tag)."

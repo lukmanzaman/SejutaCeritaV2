@@ -1,0 +1,52 @@
+# Ikan Mentah Menimbulkan Masalah Pelik
+
+## Perkenalan dengan Bambang dan Ambisinya yang Sederhana
+
+Bambang Sutjipto adalah seorang pria yang hidupnya diatur oleh spreadsheet dan jadwal makan siang yang presisi. Sebagai akuntan senior di firma "Hitung Mundur & Rekan", hari-harinya adalah simfoni kalkulasi pajak, audit internal, dan kopi instan yang rasanya seperti keputusasaan cair. Namun, setiap hari Jumat pukul 12:07 (tidak lebih cepat, tidak lebih lambat), Bambang mengizinkan dirinya sebuah penyimpangan kecil dari rutinitas: makan siang di Megamallopolis Central Sustenance Hub 7G, sebuah food court yang lebih mirip eksperimen sosial yang salah ketimbang tempat makan.
+
+Food court ini adalah sebuah katedral kebisingan dan aroma yang bertabrakan, di mana bau kari ayam bersaing sengit dengan wangi manis donat basi dan desinfektan beraroma lemon yang samar-samar mengkhawatirkan. Di sinilah Bambang, pada suatu Jumat yang cerah namun penuh firasat, memutuskan untuk melakukan sesuatu yang benar-benar liar menurut standarnya: memesan "Emperor's Deluxe Sashimi Platter" dari gerai "Zen Sushi Zenitu". Ini adalah keputusan impulsif yang dipicu oleh artikel majalah penerbangan yang dibacanya minggu lalu tentang manfaat asam lemak omega-3, meskipun ia curiga artikel itu sebenarnya adalah iklan terselubung untuk suplemen minyak ikan.
+
+Satu hal yang konsisten di Megamallopolis Central Sustenance Hub 7G, selain tingkat kebisingan yang mampu melonggarkan tambalan gigi, adalah sumpit sekali pakai yang disediakan. Terbuat dari jenis kayu yang tampak curiga mirip dengan bahan peti kemas murah, sumpit ini terkenal karena kecenderungannya untuk pecah menjadi serpihan tajam tepat di tengah-tengah suapan krusial. Semua orang tahu ini, semua orang mengeluh, tetapi tidak ada yang pernah melakukan apa pun, mungkin karena mengisi formulir keluhan resmi membutuhkan tiga salinan dan cap dari Departemen Peralatan Makan Minor.
+
+## Pertemuan dengan Sang Maestro Sushi dan Sepiring Keanehan
+
+Chef Kenjiro Tanaka dari "Zen Sushi Zenitu" bukanlah sekadar koki; ia adalah seorang seniman, seorang filsuf, seorang pria yang memandang irisan tuna mentah dengan intensitas yang biasanya diperuntukkan bagi kode peluncuran nuklir. Rumor mengatakan ia bisa merasakan suasana hati seekor ikan hanya dengan melihat sisiknya dan pernah menghabiskan seminggu penuh bermeditasi sebelum memutuskan jenis rumput laut yang tepat untuk gulungan maki spesialnya.
+
+Bambang, sedikit terintimidasi, memesan Emperor's Deluxe Sashimi Platter-nya. Chef Kenjiro mengangguk khidmat, matanya menyipit seolah sedang memproses implikasi kosmologis dari pesanan tersebut. Beberapa menit kemudian (tepatnya 7 menit 34 detik, Bambang mencatat dalam hati), sepiring mahakarya disajikan. Ada salmon yang berkilauan seperti matahari terbenam di fjord Norwegia, gurita yang dipotong dengan presisi geometris, dan beberapa jenis ikan putih misterius yang tampak terlalu anggun untuk dimakan.
+
+Namun, ada satu potongan yang menarik perhatian Bambang – sepotong tuna *otoro* yang gemuk. Tidak seperti rekan-rekannya yang tenang dan bermartabat, potongan tuna ini tampak memiliki... kehidupan sendiri. Ada kilauan halus di permukaannya, seperti debu peri yang sangat halus, dan Bambang bersumpah dia melihatnya sedikit berkedut. Bukan kedutan ikan segar biasa, tapi lebih seperti kedutan seseorang yang baru saja mengingat di mana ia meninggalkan kunci mobilnya.
+
+Di meja sebelah, seorang wanita dengan kacamata setebal dasar botol Coca-Cola menyikut suaminya. "Lihat itu, Darto? Ikannya gerak-gerak." Darto, yang sedang sibuk mencoba membuka bungkus saus sambal dengan giginya, hanya menggumam tidak jelas. Tapi benih kecurigaan telah ditanam. Ibu Ratmi, manajer food court yang selalu waspada, yang memiliki kemampuan mirip sonar untuk mendeteksi pelanggaran peraturan sekecil apa pun dari jarak lima puluh meter, mulai berjalan mendekat. Bukan karena ikan yang berkedut, tentu saja. Tapi karena Bambang baru saja menggunakan serbet keempatnya, padahal alokasi standar per pelanggan adalah tiga (lihat Regulasi Kebersihan Meja, pasal 19, ayat C).
+
+## Eskalasi Kepanikan dan Birokrasi Makanan
+
+Bisik-bisik mulai menyebar lebih cepat daripada gosip tentang diskon sepatu terbaru. "Radioaktif," desis seseorang. "Pasti hasil rekayasa genetika Monsanto," timpal yang lain. Seorang remaja dengan rambut biru terang berspekulasi bahwa itu mungkin alien parasit yang menyamar sebagai makanan lezat.
+
+Ibu Ratmi, mengabaikan potensi krisis alien demi prioritas yang lebih mendesak (penggunaan serbet berlebihan), akhirnya memperhatikan keributan yang berpusat di meja Bambang. Matanya tertuju pada tuna yang berkilauan itu. Ia segera mengeluarkan buku manual setebal batu bata bertuliskan "Manual Operasional Standar & Prosedur Darurat Megamallopolis Central Sustenance Hub 7G, Volume 12: Anomali Fauna Laut & Tantangan Kuliner Lainnya". Sambil membolak-balik halaman dengan jari yang dibasahi ludah, ia bergumam, "Hmm, tuna berkedip... tidak ada di indeks. Mungkin di bawah 'Fenomena Ikan Tak Terjelaskan' atau 'Potensi Gugatan Hukum Akibat Makanan Laut'?"
+
+Dua petugas keamanan, Pak Bejo dan Pak Slamet, yang biasanya menghabiskan shift mereka dengan berdebat tentang tim sepak bola mana yang lebih korup, dipanggil ke tempat kejadian. Mereka mendekati meja Bambang dengan langkah enggan, lebih tertarik pada teka-teki silang di koran kemarin daripada potensi ancaman sashimi intergalaksi. Fokus semua orang tertuju pada ikan itu. Apakah ia akan meledak? Mengeluarkan tentakel? Mengungkapkan rahasia alam semesta? Ketegangan begitu kental hingga Anda bisa mengirisnya dengan pisau sashimi (jika Anda punya yang cukup tajam, tentunya).
+
+## Sebuah Pengalihan Perhatian yang Tidak Disengaja
+
+Bambang, yang kini menjadi pusat perhatian yang tidak diinginkan, merasa tekanan situasi mulai mempengaruhi fungsi kognitifnya. Keringat dingin membasahi keningnya. Dalam upaya untuk terlihat mengendalikan situasi (atau mungkin hanya karena ia benar-benar lapar), ia mengambil sepasang sumpit kayu murah yang terkenal itu. Ia memutuskan untuk melakukan tindakan ilmiah: menyodok tuna yang mencurigakan itu. Sekadar memastikan apakah ia padat atau hanya halusinasi massal akibat pendingin udara food court yang rusak.
+
+Saat ujung sumpit kayu yang agak berserabut itu mendekati gundukan wasabi hijau terang yang terletak *di dekat* si tuna misterius, terjadilah sesuatu yang sama sekali tidak terduga. Tidak ada ledakan ikan. Tidak ada invasi alien. Sebaliknya, terjadi desisan kecil, kepulan asap kehijauan yang berbau seperti kaus kaki terbakar, dan layar tampilan digital utama food court – sebuah monstrositas LED berukuran raksasa yang biasanya menampilkan iklan minuman bersoda dan pengumuman kehilangan anak – berkedip hebat. Layar itu menampilkan serangkaian pola fraktal yang memusingkan, logo food court yang terdistorsi, dan sesaat, gambar seekor tapir mengenakan topi bowler, sebelum akhirnya mati total dengan suara 'pop' yang menyedihkan.
+
+## Kebenaran yang Jauh Lebih Prosaik (dan Lebih Bodoh)
+
+Kekacauan instan meletus, tetapi bukan karena ikan. Orang-orang panik karena tidak bisa lagi melihat promo "Beli 2 Gratis 1 Kentang Goreng". Ibu Ratmi hampir pingsan, bukan karena potensi bahaya biologis, tetapi karena kerusakan properti food court yang pasti akan membutuhkan pengisian formulir insiden rangkap tujuh.
+
+Di tengah kebingungan itu, Chef Kenjiro Tanaka akhirnya angkat bicara, nadanya datar seperti permukaan laut yang tenang. "Oh, kilauan itu?" katanya sambil menunjuk tuna. "Itu hanya *Noctiluca scintillans*. Plankton bioluminesen yang tidak berbahaya. Sedang musimnya. Membuat tuna terlihat sedikit... meriah." Ia mengangkat bahu. "Rasanya tetap sama."
+
+Lalu, apa yang menyebabkan layar raksasa itu mati? Chef Kenjiro menghela napas. "Sumpitnya," katanya, menunjuk alat makan kayu di tangan Bambang. "Itu bukan kayu biasa. Itu *Kayu Sengon Ajaib Spesial Diskon*, varietas yang terkenal karena ketidakstabilan strukturalnya dan, yang lebih penting, reaksinya yang sangat tidak terduga terhadap *allyl isothiocyanate*." Ia berhenti sejenak, membiarkan istilah ilmiah itu meresap. "Senyawa aktif dalam wasabi."
+
+Ternyata, kontak antara kayu sengon berkualitas rendah itu dengan wasabi menghasilkan pulsa elektromagnetik lokal yang singkat namun kuat. Cukup kuat untuk menggoreng prosesor utama layar digital kesayangan Ibu Ratmi. Batch sumpit ini, Chef Kenjiro menjelaskan, dibeli dengan harga murah justru karena gagal dalam uji keamanan dasar terkait "reaktivitas bumbu tak terduga". Ikan itu baik-baik saja. Yang bermasalah adalah kebijakan pengadaan barang food court yang memprioritaskan harga di atas segalanya, termasuk potensi menyebabkan gangguan teknologi skala kecil.
+
+## Resolusi yang Kurang Memuaskan
+
+Sumpit-sumpit yang bersalah segera disita oleh Pak Bejo dan Pak Slamet, yang kini tampak sedikit lebih bersemangat karena akhirnya memiliki sesuatu untuk dilakukan (dan formulir penyitaan untuk diisi, Formulir 7J-Omega: Penyitaan Alat Makan Berpotensi Merusak Infrastruktur). Bambang, sebagai 'korban' utama (atau pelaku tak sengaja, tergantung sudut pandang birokrasi), diberi kompensasi berupa voucher untuk satu hotdog polos gratis, berlaku hanya pada hari Selasa ketiga setiap bulan ganjil. Layar digital raksasa tetap gelap, menjadi monumen bisu bagi bahaya kombinasi kayu murah dan pasta lobak pedas.
+
+Chef Kenjiro kembali ke gerainya, menggumamkan sesuatu yang terdengar seperti haiku tentang kesia-siaan efisiensi biaya. Bambang Sutjipto menatap voucher hotdognya, lalu pada piring sashiminya yang kini tampak biasa saja. Ia memutuskan bahwa mulai minggu depan, ia akan kembali membawa bekal makan siang dari rumah. Mungkin roti lapis keju. Sesuatu yang bisa diprediksi. Sesuatu yang tidak memerlukan intervensi elektromagnetik.
+
+---
+**Illustration:** "A chaotic food court scene. In the center, a bewildered accountant in a slightly-too-tight suit (Bambang) nervously holds a pair of cheap wooden chopsticks that are emitting tiny green sparks near a dollop of wasabi on a plate of sushi. One piece of tuna on the plate has a faint, glittery shimmer. Behind him, a giant LED screen displays glitchy fractal patterns and a faint image of a tapir in a bowler hat. A flustered food court manager (Ibu Ratmi) clutches a thick manual, looking horrified at the broken screen, while two bored security guards yawn nearby. Other patrons look confused or annoyed."

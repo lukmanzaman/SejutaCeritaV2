@@ -1,0 +1,62 @@
+# Riwayat Aluminium Foil dan Merpati Sinkronis
+
+Juminten menatap nanar gulungan aluminium foil murahan merek ‘Alu-Alu Cap Kipas Bengkok’ yang tergeletak lesu di meja dapurnya. Di luar jendela, sekawanan merpati tampak sedang melakukan manuver formasi yang mencurigakan di sekitar antena parabola tetangganya, Pak Broto, yang seperti biasa, memutar lagu dangdut koplo dengan volume yang mampu membuat seismograf di kantor BMKG bergetar pelan. Ini bukan sekadar gangguan suara, Juminten yakin seyakin-yakinnya, ini adalah serangan psikis terkoordinir yang bertujuan mengacaukan resep semur jengkol warisan nenek buyutnya. Dan satu-satunya harapan Juminten adalah topi timah yang sedang berusaha ia rakit dari instruksi membingungkan yang ia unduh dari toko online ‘TokoApaSaja’.
+
+## ## Kegelisahan di Kota Semburat dan Solusi Berkilau
+
+Kota Semburat, tempat Juminten menghabiskan masa pensiunnya sebagai mantan petugas sortir surat (spesialisasi amplop berbau lavender dan paket mencurigakan berbentuk heksagonal), adalah kota yang aneh. Bukan aneh dalam artian metropolis kosmopolitan dengan gedung pencakar langit yang menembus lapisan ozon, melainkan aneh dalam skala yang lebih… domestik. Di sini, angin kadang berhembus membawa aroma petai bakar dan gosip antar-RT dengan kecepatan suara. Kucing jalanan punya hierarki sosial yang rumit dan jadwal rapat mingguan di bawah pohon beringin alun-alun. Dan yang paling relevan dengan kondisi Juminten saat ini, gelombang pikiran negatif dari tetangga yang tidak suka dengan pilihan menu makan malam Anda dianggap sebagai ancaman nyata, setara dengan serangan laron di musim hujan.
+
+Juminten pertama kali menyadari kerentanannya terhadap 'polusi mental' ini beberapa bulan lalu, ketika Pak Broto mulai memutar kompilasi 'The Best of Dangdut Pantura Nonstop 18 Jam'. Bukan hanya getaran bass yang merontokkan figura foto leluhurnya, tapi Juminten mulai merasa pikirannya disusupi melodi “oplosan” dan keinginan kuat untuk membeli celana kulit imitasi berwarna emas. Setelah berkonsultasi dengan Mbah Gugel (mesin pencari yang kadang memberikan jawaban berupa resep bolu kukus untuk pertanyaan tentang fisika kuantum), ia menemukan solusi yang tampak ilmiah sekaligus agak memalukan: topi timah.
+
+Namun, bukan sembarang topi timah. Pasar daring, khususnya platform favoritnya, ‘TokoApaSaja’, menawarkan spektrum solusi pelindung kepala berbahan aluminium yang membingungkan. ‘TokoApaSaja’ adalah surga digital bagi barang-barang yang mungkin tidak pernah Anda sadari kebutuhannya, mulai dari sisir untuk bulu mata unta, alat pembuat awan mini rasa jeruk nipis, hingga, tentu saja, divisi khusus ‘Pelindung Kepala dari Interferensi Eksternal (dan Tetangga Berisik)’.
+
+## ## Profesor Aluminium dan Misteri Foil Kipas Bengkok
+
+Penjual paling terkemuka di kategori ini adalah sosok misterius yang menggunakan nama alias ‘Profesor Aluminium’. Foto profilnya adalah gambar buram seekor hamster yang memakai kacamata laboratorium. Deskripsi tokonya menjanjikan perlindungan “spektrum penuh” terhadap “gelombang pikiran jahat, sinyal 5G yang menyamar jadi wifi gratisan, dan tatapan iri dari tukang sayur keliling.” Produk andalannya bervariasi, dari model ‘Klasik Ekonomis’ (selembar foil yang dilipat asal), model ‘Avant-Garde Piramida’ (diklaim menyalurkan energi kosmik positif, atau setidaknya membuat pemakainya terlihat seperti sedang audisi film fiksi ilmiah anggaran rendah), hingga yang paling didambakan: ‘Topi Timah Model Pelangi Anti-Gangguan Pikiran Tetangga’.
+
+Juminten menabung uang pensiunnya selama tiga bulan, mengurangi jatah kerupuk udang dan menunda langganan majalah ‘Gosip Fauna Eksotis’, demi mendapatkan model yang lebih canggih dari Profesor Aluminium. Model pertamanya, ‘Helm Spartan Mini’, ternyata lebih efektif menarik perhatian kucing-kucing liar di kompleks perumahan daripada memblokir suara dangdut. Seekor kucing belang tiga bahkan mencoba bersarang di dalamnya saat Juminten tertidur di kursi goyang.
+
+Model kedua, ‘Mahkota Bunga Lotus Reflektif’, memiliki efek samping aneh: membuatnya hanya ingin makan acar mangga muda selama seminggu penuh. Pak Broto masih setia dengan playlist koplonya, seolah kebal terhadap upaya defensif Juminten. Komunitas online para pembeli topi timah (yang bertemu di forum tersembunyi bernama ‘KepalaAman.net’) juga tidak banyak membantu. Diskusinya lebih sering berkisar pada merek foil mana yang paling ‘kinclong’ atau cara terbaik menyembunyikan topi saat ada tamu tak diundang.
+
+Di balik persona Profesor Aluminium, ternyata ada Pak Bejo, seorang mantan salesman panci aluminium keliling yang menemukan panggilan hidupnya setelah mimpi aneh di mana ia diajari cara melipat foil oleh sekelompok sendok sup yang bisa bicara. Rahasia kesuksesan (atau setidaknya, keberadaan) produknya terletak pada penggunaan eksklusif aluminium foil merek ‘Alu-Alu Cap Kipas Bengkok’. Foil ini terkenal tipis, mudah sobek, dan memiliki kilau yang agak redup, seolah malu dengan kualitasnya sendiri. Pak Bejo bersikeras bahwa hanya foil ini yang memiliki ‘resonansi frekuensi’ yang tepat untuk memblokir ‘gangguan mental spesifik perkotaan’. Entah itu strategi pemasaran yang cerdik atau delusi murni, tak ada yang tahu pasti. Tapi Juminten, seperti banyak pelanggan lainnya, percaya.
+
+## ## Perburuan Model Pelangi dan Instruksi dari Dunia Lain
+
+Akhirnya, hari itu tiba. Setelah berhasil menukar koleksi kaset video sinetron ‘Noktah Merah Perkawinan’ edisi lengkapnya dengan sejumlah uang (pembelinya adalah seorang kolektor barang antik yang menganggap kaset VHS sebagai artefak peradaban yang hilang), Juminten memiliki cukup dana untuk memesan mahakarya Profesor Aluminium: ‘Topi Timah Model Pelangi Anti-Gangguan Pikiran Tetangga’.
+
+Deskripsi produknya sangat menjanjikan: “Tidak hanya memblokir 99.8% gelombang dangdut koplo dan pikiran negatif tentang masakan Anda, tapi juga dilengkapi fitur subtil ‘Pengubah Preferensi Musik Tetangga’ berbasis osilasi kuantum acak. Efek samping yang mungkin terjadi: apresiasi mendadak terhadap musik jazz halus atau keinginan untuk berkebun bonsai.” Harganya setara dengan biaya sewa gondola di Venesia selama lima menit, tapi bagi Juminten, ini adalah investasi untuk ketenangan jiwa dan supremasi resep semur jengkolnya.
+
+Paket tiba seminggu kemudian, dibungkus kertas kado bergambar unicorn naik sepeda motor. Isinya… agak antiklimaks. Bukan topi jadi berbentuk pelangi yang berkilauan, melainkan beberapa lembar foil ‘Alu-Alu Cap Kipas Bengkok’ yang sudah dipotong dalam bentuk-bentuk geometris aneh, segulung selotip dua sisi, dan selembar kertas instruksi. Instruksi inilah yang menjadi masalah utama. Ditulis dalam bahasa Indonesia, namun tata bahasa dan pilihan katanya begitu ganjil sehingga Juminten curiga ini adalah hasil terjemahan mesin dari bahasa Elvish, atau mungkin resep rahasia membuat mi instan dari dimensi lain.
+
+“Lekukkan lempeng trapesium ke arah sumbu Z relatif terhadap medan magnetik lokal,” bunyi salah satu langkah. “Aplikasikan perekat bifurkasi pada titik singgularitas non-Euclidean,” lanjut instruksi lain. Juminten, yang puncak prestasi teknisnya adalah mengganti baterai remot TV, merasa pusing. Di luar, formasi merpati semakin rapat, seolah mengejek usahanya. Dan puncaknya, Pak Broto mengganti playlistnya. Bukan jazz halus. Bukan keheningan yang didamba. Melainkan koleksi baru: ‘Dangdut Remix Nonstop Spesial Klakson Telolet’. Volume? Tentu saja lebih keras.
+
+## ## Kegagalan Spektakuler dan Keajaiban Tak Terduga
+
+Frustrasi, lapar (karena lupa makan siang saking fokusnya), dan hampir menyerah pada hegemoni musik Pak Broto, Juminten mulai melipat-lipat foil ‘Alu-Alu Cap Kipas Bengkok’ secara asal. Ia mengabaikan instruksi Elvish membingungkan itu. Satu lipatan di sini, satu tekukan di sana, sedikit selotip ditempel sembarangan. Hasilnya bukan topi pelangi yang anggun, melainkan gumpalan aluminium yang bentuknya lebih mirip brokoli yang tertabrak truk gandeng. Ia memakainya dengan putus asa.
+
+Tidak ada keajaiban. Musik koplo telolet masih menggelegar. Pikiran Juminten masih terasa keruh, kini ditambah rasa kesal karena membuang uang hasil penjualan kaset sinetron kesayangannya. Ia baru saja akan melempar ‘brokoli aluminium’ itu ke tempat sampah ketika sesuatu yang aneh terjadi.
+
+Bukan keheningan. Bukan jazz halus. Melainkan suara *dengung* rendah yang keluar dari topi rakitan asal-asalan itu. Dengung itu tidak terdengar seperti musik, lebih mirip suara kulkas tua yang sedang bermeditasi. Anehnya, dengungan itu tampaknya memiliki efek yang sangat spesifik dan tak terduga pada fauna lokal.
+
+Kawanan merpati yang tadi bermanuver di dekat antena Pak Broto tiba-tiba berhenti. Mereka saling pandang (sejauh merpati bisa saling pandang), lalu serempak terbang menuju air mancur di taman kompleks. Di sana, di bawah tatapan bingung beberapa anak kecil yang sedang bermain layangan, mereka mulai… berbaris. Bergerak serempak. Mengikuti irama dengungan yang hanya bisa mereka dengar (atau mungkin rasakan). Mereka melakukan gerakan-gerakan aneh yang menyerupai tarian: membungkuk bersamaan, mengepakkan sayap secara ritmis, berputar dalam formasi lingkaran yang presisi. Sekawanan merpati liar Kota Semburat sedang melakukan pertunjukan renang sinkronis versi darat.
+
+Lebih aneh lagi, musik dari rumah Pak Broto mendadak berhenti total. Hening. Tapi bukan keheningan damai yang diharapkan Juminten. Melainkan keheningan yang diisi oleh suara kepakan sayap ritmis dan gelegak air mancur yang kini menjadi panggung bagi balet merpati yang absurd. Beberapa saat kemudian, terdengar suara lirih dari arah rumah Pak Broto. Bukan musik. Tapi suara Pak Broto yang kebingungan, mencoba memberi instruksi pada merpati-merpati itu. "Ayo... Kiri dikit... Kepaknya kurang kompak itu yang abu-abu!"
+
+## ## Epilog Aluminium dan Bintang Tiga
+
+Juminten duduk terpaku di dapur. Topi ‘brokoli aluminium’ masih di kepalanya, berdengung pelan. Semur jengkol terlupakan. Polusi mental dangdut koplo memang hilang, tapi digantikan oleh realitas baru yang tak kalah aneh: keheningan yang diisi oleh merpati penari dan tetangga yang kini tampaknya beralih profesi menjadi koreografer unggas.
+
+Ini bukan hasil yang ia inginkan. Topi itu gagal total dalam fungsi utamanya. Namun, secara tidak sengaja, ia telah menciptakan sesuatu yang… unik. Sesuatu yang sangat spesifik dan mungkin sama sekali tidak berguna dalam skala besar, tapi tak dapat disangkal telah mengubah lanskap akustik dan avifauna kompleks perumahannya. Ketenangan yang ia dapatkan terasa… ganjil. Hampir mengecewakan.
+
+Ia melepas topi itu. Dengungan berhenti. Merpati-merpati di taman tampak kebingungan sejenak, lalu bubar seperti penonton konser yang kecewa. Dari rumah sebelah, terdengar helaan napas kecewa Pak Broto, diikuti suara lirih… musik keroncong. Mungkin efek ‘Pengubah Preferensi Musik’ itu ada benarnya, hanya saja targetnya meleset dan mekanismenya melibatkan unggas.
+
+Juminten menghela napas panjang. Ia mengambil ponselnya, membuka aplikasi ‘TokoApaSaja’, mencari riwayat pembeliannya. Ia menatap halaman produk ‘Topi Timah Model Pelangi Anti-Gangguan Pikiran Tetangga’ sejenak, lalu mulai mengetik ulasan.
+
+Bintang: ★★★☆☆
+
+Ulasan: “Barang tidak sepenuhnya sesuai deskripsi. Instruksi perakitan sepertinya ditulis oleh alien yang sedang mabuk kopi luwak. Tidak memblokir pikiran tetangga secara langsung, tapi secara tidak sengaja membuat semua merpati di RT 05 jadi atlet renang sinkronis darat dan mengubah selera musik tetangga jadi keroncong (agak lumayan sih). Jadi, ya… tiga bintang. Pengiriman cepat.”
+
+Setelah mengirim ulasan, ia kembali menelusuri ‘TokoApaSaja’. Matanya tertumbuk pada produk baru dari penjual lain, ‘Doktor Senggol’: “Kaos Kaki Anti Listrik Statis Berpola Rasi Bintang Palsu”. Juminten tersenyum tipis. Mungkin ini bisa dicoba. Siapa tahu bisa membuatnya melayang sedikit saat bulan purnama. Kota Semburat memang tempat yang aneh, dan mungkin, ia mulai menyukainya.
+
+---
+**Illustration:** "A slightly frazzled middle-aged Indonesian woman (Juminten) wearing a ridiculously misshapen, crumpled tinfoil hat that looks like a metallic broccoli, standing in her kitchen. Outside the window, several pigeons are performing synchronized movements like ballet dancers around a small, modest fountain in a typical Indonesian housing complex garden. A neighbour (Pak Broto) is peeking from his window nearby, looking utterly bewildered while holding a remote control. The overall style is bright but slightly surreal and humorous."

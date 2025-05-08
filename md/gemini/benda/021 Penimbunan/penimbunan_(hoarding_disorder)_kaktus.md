@@ -1,0 +1,48 @@
+# Duri Dalam Daging Kompleks Perumahan
+
+## Fenomena Flora di Nomor Tujuh Belas
+
+Agnes Periwinkle adalah wanita yang percaya pada keteraturan. Pagi harinya dimulai tepat pukul 06:17 dengan secangkir teh melati (tanpa gula, terima kasih banyak), diikuti dengan inspeksi singkat kondisi halaman depan rumah-rumah di sepanjang Jalan Akasia III, Graha Asri Tentram Sentosa VII. Semuanya biasanya berjalan sesuai norma kesopanan suburban: rumput terpangkas rapi, bunga-bunga bermekaran sopan dalam pot terakota, dan sesekali patung taman berupa flamingo plastik yang ironisnya dianggap artistik. Kecuali, tentu saja, rumah nomor tujuh belas.
+
+Rumah nomor tujuh belas adalah anomali, sebuah duri metaforis (dan, Agnes curiga, literal) dalam daging kompleks perumahan yang nyaman ini. Dihuni oleh seorang pria bernama Barnaby Klump, rumah itu tidak memiliki halaman rumput. Tidak ada petunia atau mawar. Sebaliknya, setiap jengkal tanah yang terlihat, setiap ambang jendela, setiap inci balkon, bahkan sebagian atap garasi, dijejali oleh kaktus. Bukan kaktus imut-imut yang biasa menghiasi meja kantor, melainkan spesimen-spesimen berduri dalam skala industrial. Ada yang bulat seperti bola sepak raksasa berjerawat, yang lain menjulang tinggi kurus seperti tiang telegraf yang putus asa, dan beberapa merambat liar seolah mencoba melarikan diri dari pemiliknya. Bagi Agnes, ini bukan sekadar hobi berkebun yang kebablasan; ini adalah Deklarasi Kemerdekaan Sukulen.
+
+Barnaby sendiri adalah sosok yang sama misteriusnya dengan lanskap propertinya. Dia jarang terlihat di siang hari. Penampakannya terbatas pada malam hari, biasanya sesaat sebelum truk sampah datang, ketika dia akan menyeret keluar kantong-kantong sampah yang secara mencurigakan selalu berbunyi *kresek-kresek* seperti berisi ribuan botol plastik kosong. Agnes pernah mencoba menyapanya sekali, sekadar basa-basi ketetanggaan. Barnaby hanya menatapnya dengan tatapan mata yang seolah sedang menghitung jumlah stomata di daun telinga Agnes, lalu menggumamkan sesuatu tentang "optimalisasi penyerapan embun nokturnal" sebelum bergegas masuk kembali ke benteng kaktusnya. Sejak saat itu, Agnes memutuskan bahwa Barnaby mungkin sedikit... terganggu. Atau mungkin, pikirnya dengan sedikit ngeri, dia sedang membudidayakan pasukan kaktus untuk tujuan yang tidak diketahui namun pasti jahat.
+
+## Operasi Pengintaian Sukulen
+
+Rasa ingin tahu Agnes, yang biasanya terbatas pada gosip ringan di grup WhatsApp ibu-ibu kompleks, kini berubah menjadi obsesi penuh. Apa yang sebenarnya dilakukan Barnaby Klump dengan semua kaktus itu? Mengapa dia tampak seperti ilmuwan gila versi hemat energi yang hanya aktif di malam hari? Dan yang paling penting, mengapa sampah daur ulangnya didominasi oleh botol-botol bekas *limun soda rasa stroberi*? Pertanyaan terakhir ini benar-benar mengganggu Agnes. Dia pernah membaca artikel bahwa tanaman menyukai air, mungkin sedikit pupuk, tapi soda stroberi? Itu terdengar seperti resep untuk kaktus hiperaktif dengan masalah gula darah.
+
+Suatu sore yang lengang, didorong oleh kombinasi kebosanan dan paranoia tingkat rendah, Agnes memberanikan diri mendekati pagar rumah Barnaby. Dia berpura-pura sedang mencari kucingnya yang hilang (padahal kucingnya sedang tidur nyenyak di sofa kesayangannya). Dari celah pagar, pemandangannya lebih aneh dari yang dia bayangkan. Beberapa pot kaktus terbesar terhubung oleh kabel-kabel berwarna-warni yang tampak seperti spaghetti listrik. Dan dari salah satu kaktus *Saguaro* raksasa yang secara geografis seharusnya tidak mungkin tumbuh subur di Graha Asri VII, terdengar suara mendesis pelan yang konstan. Bukan desisan ular, lebih seperti... desisan ban sepeda yang bocor sangat, sangat lambat.
+
+Saat itulah bola kriket milik Dito, anak Pak RT dari blok sebelah, melayang indah melewati pagar dan mendarat dengan bunyi *gedebuk* lembut di antara hutan kaktus. Dito, seorang anak pemberani yang biasanya tidak takut pada anjing galak sekalipun, berdiri terpaku di luar pagar dengan wajah pucat. "Tante Agnes," bisiknya, "bolanya dimakan kaktus!"
+
+Agnes, merasa jiwa kepahlawanan suburbannya terpanggil, memutuskan untuk bertindak. Dengan hati-hati dia membuka gerbang (yang anehnya tidak terkunci) dan melangkah masuk. Udara terasa sedikit berbeda di sini, lebih kering dan ada aroma samar... stroberi artifisial. Dia meraih bola itu, matanya awas mengamati kabel-kabel dan desisan misterius. Saat itulah dia melihatnya: sebuah label kecil tertempel di pot kaktus *Saguaro* yang mendesis itu, bertuliskan "Proyek Pembangkit Listrik Tenaga Sukulen - Fasa Beta - Jangan Disiram Air Keran!"
+
+Cukup sudah. Agnes meraih bola, menarik Dito menjauh, dan bergegas melapor ke Pak RT. Pak RT, seorang pria yang lebih terbiasa menangani sengketa tempat parkir dan jadwal kerja bakti, mendengarkan laporan Agnes dengan dahi berkerut. "Pembangkit listrik tenaga kaktus, Bu Agnes?" tanyanya skeptis. "Yang pakai soda stroberi?" Setelah berpikir sejenak, dia menawarkan solusi birokrasi andalannya: "Baik, kita agendakan rapat musyawarah dengan Pak Barnaby. Mungkin kaktusnya bisa diajak kompromi."
+
+## Klimaks Karbonasi
+
+Rapat musyawarah tidak pernah terjadi. Malam itu, sekitar pukul sebelas lewat sedikit (tepat saat Agnes sedang menikmati episode terakhir serial drama favoritnya), keheningan malam Graha Asri VII dipecahkan oleh suara dengungan keras yang berasal dari rumah nomor tujuh belas. Suara itu bukan dengungan biasa; itu seperti suara jutaan lebah yang sedang mencoba menyalakan mesin pemotong rumput tua. Dengungan itu diikuti oleh kilatan cahaya hijau yang menyilaukan dari jendela ruang tamu Barnaby, cukup terang untuk membuat patung flamingo plastik di halaman Agnes tampak bersinar sesaat.
+
+Kali ini, Pak RT tidak menunggu musyawarah. Bersama Agnes dan beberapa warga pemberani lainnya (yang lebih didorong rasa ingin tahu daripada keberanian), mereka mendobrak pintu depan rumah Barnaby (setelah perdebatan singkat tentang teknik dobrakkan yang paling sesuai dengan standar keamanan kompleks).
+
+Pemandangan di dalam membuat mereka terdiam. Ruang tamu Barnaby dipenuhi lebih banyak kaktus, beberapa di antaranya kini berdenyut dengan cahaya hijau redup. Kabel-kabel beraneka warna tersambung dari pot ke pot, bermuara pada sebuah alat yang tampak seperti... pemanggang roti tua yang dimodifikasi. Di tengah semua itu, berdiri Barnaby Klump, mengenakan kacamata las dan memegang *stopwatch*. Dia tampak bukan gila, melainkan... sibuk.
+
+"Berhasil!" seru Barnaby, tidak menyadari kehadiran para penyusup. "Nol koma tujuh tiga detik! Rekor baru!" Dia menoleh dan tampak sedikit terkejut melihat kerumunan di ruang tamunya. "Oh, selamat malam. Ada yang bisa saya bantu? Maaf agak berantakan, sedang puncak eksperimen."
+
+Dengan antusiasme seorang penemu yang baru saja memecahkan kode alam semesta (atau setidaknya, sirkuit pemanggang roti), Barnaby menjelaskan proyeknya. Rupanya, dia telah menghabiskan lima tahun terakhir mencoba membuktikan teori radikalnya: bahwa kaktus, khususnya jika diberi diet konstan soda stroberi (karena kandungan asam fosfat dan karbonasinya, jelasnya) dan distimulasi dengan frekuensi sonik tertentu (dengungan tadi), dapat mengakumulasi dan melepaskan muatan listrik statis yang cukup signifikan. Penimbunan kaktus itu bukan gangguan jiwa, melainkan upaya mencapai "densitas bio-elektrik minimum" untuk menghasilkan daya. Kilatan hijau tadi adalah momen puncaknya, saat dia berhasil menyalakan elemen pemanas pemanggang rotinya selama hampir satu detik penuh sebelum sistemnya kelebihan beban.
+
+## Resolusi Rendah Watt
+
+Agnes, Pak RT, dan warga lainnya berdiri terpaku. Mereka datang mengharapkan penjahat gila atau portal ke dimensi lain yang penuh duri, tapi yang mereka temukan hanyalah seorang pria eksentrik dengan ambisi energi alternatif yang sangat spesifik dan mungkin sedikit tidak efisien.
+
+"Jadi... semua kaktus ini... untuk menyalakan pemanggang roti?" tanya Pak RT, mencoba memproses informasi tersebut.
+
+"Untuk saat ini, ya!" jawab Barnaby bangga. "Tapi bayangkan potensinya! Energi bersih, terbarukan, dan sedikit beraroma stroberi!"
+
+Pak RT menghela napas panjang. "Pak Barnaby," katanya dengan nada lelah namun bijaksana, "saya menghargai semangat inovasi Anda. Tapi mungkin... mungkin ada baiknya mempertimbangkan panel surya? Atau, Anda tahu, membayar tagihan listrik seperti warga lainnya?"
+
+Kasus ditutup. Barnaby berjanji akan mencoba mengurangi "polusi suara sonik"-nya dan mungkin mencari sumber karbonasi yang lebih murah. Agnes pulang ke rumah, pikirannya dipenuhi gambaran kaktus berdenyut dan roti panggang bertenaga sukulen. Keesokan paginya, saat melakukan inspeksi rutin Jalan Akasia III, dia melihat pemandangan baru di depan rumah nomor tujuh belas. Barnaby Klump sedang sibuk membongkar muatan baru dari mobilnya: berdus-dus *botol kecap manis* ukuran jumbo. Agnes mempercepat langkahnya. Kali ini, dia memutuskan, lebih baik tidak tahu.
+
+---
+**Illustration:** "A suburban house overflowing with an absurd amount of cacti of all shapes and sizes, spilling onto the lawn, balcony, and roof. In the foreground, a bewildered-looking middle-aged woman (Agnes) peeks through a gap in the fence, while in the background, the house's owner (Barnaby), wearing welding goggles, triumphantly holds up a slightly smoking toaster connected by colourful wires to a giant, faintly glowing Saguaro cactus. Empty strawberry soda bottles litter the scene. The style should be cartoonish and whimsical, capturing the mundane suburban setting clashing with the bizarre experiment."

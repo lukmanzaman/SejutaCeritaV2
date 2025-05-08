@@ -1,0 +1,52 @@
+# Misteri Sirip yang Lenyap di Pesta Kincir Angin
+
+## Kolam yang Lebih Rumit dari Hubungan Percintaan Rata-Rata
+
+Di jantung Karnaval Tahunan Kota Puddlewick – sebuah acara yang reputasinya lebih banyak dibangun di atas gosip daripada atraksi sebenarnya – terdapat sebuah mahakarya akuatik yang dikenal sebagai Kolam Hias Harapan Sirna. Bukan karena kolam itu sendiri membawa kesialan, tetapi lebih karena harapan para pengunjung untuk memahami tujuannya biasanya sirna dalam lima menit pertama memandangnya. Kolam itu berbentuk seperti amuba yang sedang mengalami krisis identitas, dilapisi keramik berwarna biru yang mencolok (yang menurut brosur adalah "biru samudra", tapi lebih mirip warna obat batuk anak-anak), dan dihuni oleh sekawanan ikan koi yang tampaknya menghabiskan sebagian besar waktu mereka merenungkan arti keberadaan dalam genangan air yang dangkal.
+
+Penjaga resmi kolam ini adalah Barnaby Bumble, seorang pria yang mendekati usia paruh baya dengan kecepatan lokomotif uap yang sedikit kehabisan batu bara. Pekerjaan Barnaby, secara teori, adalah memastikan ikan-ikan itu tetap hidup dan, yang lebih penting, tetap berada di dalam kolam. Namun, dalam praktiknya, tugasnya lebih sering melibatkan percakapan satu arah dengan ikan mengenai topik-topik seperti inflasi, kualitas alga lokal, dan mengapa dunia tampak lebih masuk akal jika dilihat dari bawah air. Ikan koi paling terkenal di kolam itu, primadona bersisik bernama Kevin, adalah seekor Kohaku yang warnanya begitu oranye menyala sehingga beberapa orang berspekulasi bahwa ia diam-diam menelan lampu lalu lintas saat tidak ada yang melihat.
+
+Kolam itu juga dilengkapi dengan sistem filtrasi ‘AquaDream 5000’, sebuah keajaiban teknologi yang diklaim mampu menjernihkan air hingga tingkat yang membuat molekul H2O merasa sedikit kurang percaya diri. Mesin ini sering mengeluarkan suara dengungan rendah yang ambigu, kadang terdengar seperti biksu Tibet yang sedang bermeditasi, kadang seperti lemari es yang hendak mengumumkan kudeta. Barnaby sendiri selalu membawa sebotol semprotan pembersih serbaguna bermerek "Kilau Maksimal Plus", yang formulanya dirahasiakan tetapi baunya seperti campuran lemon, penyesalan, dan ambisi yang tidak kesampaian.
+
+## Sebuah Kehilangan yang Mengguncang Pondasi Permen Kapas
+
+Hari itu adalah puncak karnaval. Udara dipenuhi aroma popcorn basi, gula hangus, dan antusiasme yang dipaksakan. Di tengah keriuhan inilah Barnaby, saat melakukan inspeksi rutinnya (yang sebagian besar terdiri dari menatap ikan dan bergumam), menyadari sesuatu yang mengerikan: tempat Kevin biasanya melakukan gerakan melayang-layang filosofisnya kini kosong melompong. Hanya ada riak air kecil yang seolah berkata, "Maaf, sedang tidak di tempat, coba lagi nanti."
+
+Kepanikan, seperti kerabat jauh yang tidak diundang, segera menyebar. Pertama ke Barnaby, yang jantungnya serasa melakukan tarian cha-cha yang panik di dalam rongga dadanya. Kemudian ke Reginald Piffle, manajer karnaval, seorang pria gempal dengan kumis yang tampak selalu berusaha melarikan diri dari wajahnya. Mendengar berita itu, wajah Reginald berubah dari merah muda ceria (warna standar manajer karnaval) menjadi pucat pasi seperti taplak meja bekas.
+
+"Hilang? Kevin hilang?" pekik Reginald, suaranya melengking seperti balon yang ditusuk garpu. "Tidak mungkin! Dia adalah... dia adalah maskot tidak resmi kita! Dia ada di semua gantungan kunci! Kehilangan Kevin bisa membuat kita bangkrut! Kita akan jadi bahan tertawaan! Orang-orang akan datang ke karnaval tahun depan hanya untuk menunjuk kolam kosong dan terkekeh!" Kegelisahannya begitu terasa hingga mesin pembuat arum manis di dekatnya mulai berputar lebih cepat karena simpati.
+
+## Investigasi Setengah Matang di Antara Wahana Berputar
+
+Reginald, dalam kepanikannya yang membabi buta, memanggil satu-satunya "otoritas penegak hukum" yang tersedia di karnaval: Sersan Sprinkles. Nama aslinya adalah Gary, tapi dia bersikeras dipanggil Sersan Sprinkles saat mengenakan seragam keamanan karnavalnya yang sedikit kekecilan dan topi yang miring secara permanen. Sehari-hari, Sersan Sprinkles adalah operator mesin popcorn yang kompeten, tetapi untuk kasus-kasus darurat seperti pencurian boneka beruang raksasa atau, kini, hilangnya ikan koi selebriti, dia bertransformasi menjadi detektif paruh waktu.
+
+Investigasi dimulai dengan gaya yang hanya bisa digambarkan sebagai "antusias tapi tidak fokus". Sersan Sprinkles mewawancarai saksi mata potensial. Badut Binky, yang mangkal di dekat kolam, hanya bisa merespons setiap pertanyaan dengan membunyikan klakson hidungnya dengan nada berbeda – sebuah sistem komunikasi yang rumit namun sama sekali tidak berguna. Nyonya Higgins, seorang wanita tua yang sedang menikmati wafel keempatnya hari itu, bersumpah melihat "sesuatu yang oranye dan licin melesat ke arah stan lempar cincin, mungkin untuk mencoba peruntungannya".
+
+Kecurigaan utama (dan ini lebih karena Reginald membutuhkan seseorang untuk disalahkan daripada bukti nyata) jatuh pada dua kandidat: Zargono si Pesulap Amatir, yang pertunjukannya melibatkan banyak asap dan syal yang mencurigakan, dan sekelompok remaja lokal yang dikenal sebagai "Para Pengacau Komidi Putar", yang reputasinya lebih didasarkan pada keisengan tingkat rendah daripada penculikan ikan internasional. Zargono membantah keras, mengklaim satu-satunya hal yang ia hilangkan hari itu adalah harga dirinya setelah gagal mengeluarkan kelinci dari topi (kelinci itu kabur dua hari sebelumnya). Para Pengacau Komidi Putar terlalu sibuk mencoba memenangkan boneka panda seukuran anak kecil untuk peduli pada ikan.
+
+## Intuisi Seorang Penjaga Kolam dan Mesin yang Berdengung Aneh
+
+Barnaby, sementara itu, merasa ada yang janggal. Menyalahkan Zargono atau remaja-remaja itu terasa terlalu... mudah. Seperti menyalahkan cuaca buruk pada presenter berita. Perhatiannya justru tertuju pada AquaDream 5000. Mesin itu berdengung dengan nada yang berbeda hari ini, lebih mirip suara mesin cuci yang sedang mencoba mencerna sepatu bot daripada biksu Tibet. Dia menyampaikannya pada Reginald, tetapi idenya ditolak mentah-mentah. "Jangan konyol, Barnaby! Mesin itu hanya filter! Mana mungkin filter menculik ikan? Fokus pada tersangka manusia!" bentak Reginald, sambil menyeka keringat di dahinya dengan saputangan bergambar kincir angin.
+
+Frustrasi dan didorong oleh firasat yang kuat (dan mungkin sedikit oleh bau semprotan pembersihnya yang mulai menguar), Barnaby memutuskan untuk mengambil tindakan sendiri. Dia mendekati unit kontrol AquaDream 5000, mengeluarkan botol "Kilau Maksimal Plus" kesayangannya, dan dengan tekad bulat, menyemprotkannya ke salah satu ventilasi mesin yang tampak sangat kotor. Dia tidak tahu persis apa yang dia harapkan, mungkin sedikit pembersihan, mungkin percikan api kecil.
+
+Apa yang terjadi selanjutnya jauh lebih spektakuler.
+
+Mesin itu tersedak, batuk, dan mengeluarkan suara melenguh yang panjang seperti seekor paus biru yang baru saja menginjak kepingan Lego. Lalu, dari pipa pembuangan darurat yang terhubung ke parit kecil di belakang stan mobil senggol (dodgem), sesuatu menyembur keluar bersama semburan air keruh. Sesuatu yang tembus pandang, berkilauan samar, dan berbentuk... seperti ikan. Seperti Kevin.
+
+## Efek Prisma Air dan Kebenaran yang Licin
+
+Kevin telah ditemukan. Atau setidaknya, versi transparan dirinya. Ikan itu melayang di parit, tampak bingung tetapi hidup, sisiknya berkilauan seperti jeli mahal di bawah sinar matahari karnaval yang kejam.
+
+Penjelasan datang kemudian, setelah seorang teknisi AquaDream yang tampak lelah (yang dipanggil dari liburannya di pegunungan) memeriksa mesin tersebut. Ternyata, dalam pembaruan perangkat lunak terakhir yang bertujuan untuk "optimalisasi kejernihan air tingkat kuantum", para insinyur secara tidak sengaja menciptakan efek samping yang aneh. Jika sistem mendeteksi tingkat stres yang sangat tinggi pada organisme dominan di dalam kolam (dalam hal ini, Kevin yang malang, yang mungkin muak dengan lagu tema karnaval yang diputar berulang-ulang), ia akan mengaktifkan protokol "Kamuflase Akuatik Defensif". Secara efektif, ini membuat ikan menjadi tidak terlihat untuk melindunginya dari predator (atau, dalam kasus ini, dari kebisingan karnaval yang memekakkan telinga).
+
+Saat tak terlihat, Kevin yang panik secara tidak sengaja tersedot ke dalam sistem intake filter yang terlalu kuat. Dia akan terjebak di sana selamanya dalam keadaan transparan jika bukan karena intervensi Barnaby. Semprotan "Kilau Maksimal Plus", dengan komposisi kimianya yang unik dan mungkin sedikit ilegal, secara kebetulan menetralkan medan kamuflase tersebut, membuat Kevin kembali (setidaknya secara bentuk) ke dunia nyata.
+
+## Sebuah Epilog yang Hampir Normal
+
+Kevin akhirnya dikembalikan ke Kolam Hias Harapan Sirna. Butuh beberapa jam sampai warnanya kembali normal sepenuhnya, yang menyebabkan gelombang baru spekulasi di antara pengunjung tentang "ikan hantu" atau "efek khusus baru yang keren". Reginald Piffle, setelah pulih dari keterkejutannya, memberi Barnaby bonus berupa voucher wafel gratis seumur hidup, yang dengan cermat tertulis di bagian bawahnya "Berlaku hingga akhir minggu ini".
+
+Karnaval berlanjut, riuh rendah seperti biasanya, sebagian besar tidak menyadari drama akuatik yang baru saja terjadi. Barnaby Bumble kembali ke tugasnya, memandangi kolam dengan campuran kelegaan dan kebingungan baru. Dia menyimpan botol "Kilau Maksimal Plus" miliknya dengan hati-hati, bertanya-tanya apa lagi yang bisa dilakukan oleh cairan pembersih misterius itu. Mungkin membersihkan jendela? Atau mungkin, hanya mungkin, memecahkan misteri mengapa kaus kakinya selalu hilang sebelah di mesin cuci. Dunia memang penuh teka-teki, terutama di sekitar karnaval.
+
+---
+**Illustration:** "A bewildered, slightly transparent orange koi fish shooting out of a drainpipe behind a chaotic carnival dodgem car ride. Beside the pipe stands a middle-aged man in a slightly-too-small security uniform (Barnaby), holding a comically large spray bottle labeled 'Maximum Sparkle Plus!' with a look of profound surprise. In the background, a panicked carnival manager with a mustache trying to escape his face is gesturing wildly near a nonsensical 'Guess Your Fish's Weight' stall."

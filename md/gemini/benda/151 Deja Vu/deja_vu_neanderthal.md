@@ -1,0 +1,48 @@
+# Gema Zaman Batu di Lorong Sereal
+
+## Sensasi yang Agak Mengganggu di Rak Sereal
+
+Barnaby "Barney" Crogg adalah seorang pria yang hidupnya dijalankan dengan presisi yang akan membuat insinyur jam Swiss merasa sedikit rendah diri. Jadwalnya terencana hingga ke detik, kaus kakinya disortir berdasarkan warna dan tingkat keusangan, dan sarapannya selalu terdiri dari sereal gandum utuh dengan jumlah kismis yang telah dihitung secara matematis (tiga puluh tujuh, tidak kurang tidak lebih). Namun, belakangan ini, ada kerikil kecil yang mengganggu mesin kehidupannya yang berjalan mulus: sensasi aneh yang datang dan pergi seperti sinyal Wi-Fi yang buruk. Para psikolog menyebutnya *deja vu*. Barney menyebutnya "gangguan jadwal nomor 4B."
+
+Sensasi ini menyerang di saat-saat paling tidak terduga. Suatu kali, saat melihat bus tingkat berwarna merah, Barney tiba-tiba merasa pernah dikejar oleh sesuatu yang besar, berbulu, dan sangat marah, meskipun pengalaman paling traumatisnya dengan transportasi umum hanyalah ketinggalan bus terakhir dan harus berjalan kaki dua kilometer dalam gerimis. Kali lain, saat melihat api unggun di acara barbekyu kantor, ia merasakan dorongan kuat untuk mulai menggambar bison di dinding ruang rapat, sebuah ide yang, meskipun artistik, kemungkinan besar akan melanggar beberapa peraturan perusahaan dan kode etik kebersihan.
+
+Puncaknya terjadi pada suatu Selasa pagi yang cerah di lorong sereal supermarket langganannya. Saat tangannya terulur untuk mengambil kotak sereal gandum favoritnya (batch terbaru dengan jaminan 37 kismis), matanya menangkap pemandangan yang begitu ganjil sehingga otaknya yang teratur perlu beberapa detik untuk memprosesnya. Seorang pria—jika kata itu bisa digunakan untuk menggambarkan makhluk berotot, berambut lebat, dan mengenakan sesuatu yang tampak seperti taplak meja curian—sedang menatap tajam sebuah kereta belanja, seolah-olah sedang menilai apakah benda itu cukup layak untuk dipukul dengan tulang paha raksasa yang entah bagaimana berhasil ia selundupkan melewati keamanan.
+
+Saat itulah *deja vu* menghantam Barney seperti sambaran petir, atau lebih tepatnya, seperti lemparan batu dari ketapel prasejarah. Ia *merasa* pernah melihat pria ini sebelumnya. Bukan di kantor, bukan di klub buku, tapi... di tempat lain. Tempat yang lebih dingin, lebih lembap, dengan bau asap dan daging panggang yang samar. Ia merasa pernah berbagi gua dengannya. Dan entah kenapa, ia juga merasa pria aneh itu berutang padanya sepotong kulit rusa.
+
+## Perkenalan yang Sedikit Canggung dan Banyak Menggeram
+
+Pria taplak meja itu, yang tampaknya memutuskan bahwa kereta belanja bukanlah ancaman atau mangsa yang menarik, tiba-tiba mengalihkan perhatiannya ke Barney. Ia mengeluarkan suara geraman rendah yang sepertinya merupakan bentuk sapaan standar di tempat asalnya. Barney, yang kemampuan komunikasinya terbatas pada laporan keuangan dan keluhan sopan tentang cuaca, hanya bisa membalas dengan kedipan mata panik.
+
+Untungnya, sebelum situasi meningkat menjadi adu tatap atau, lebih buruk lagi, adu pukul dengan tulang paha, seorang wanita dengan kacamata tebal dan rambut yang tampak seperti baru saja selamat dari ledakan laboratorium kecil datang tergopoh-gopoh.
+
+"Oog! Astaga, Oog! Sudah kubilang jangan berkeliaran!" serunya, terdengar seperti perpaduan antara ibu yang cemas dan peneliti yang terlalu bersemangat. "Dan letakkan tulang itu! Kita sudah membahas ini, tulang paha bukanlah aksesori yang pantas untuk berbelanja bahan makanan."
+
+Wanita itu adalah Dr. Penelope Piffle, seorang antropolog dengan teori-teori yang begitu di luar nalar sehingga rekan-rekannya menganggapnya lebih sebagai penulis fiksi ilmiah daripada ilmuwan. Teori terbarunya, dan yang paling membuatnya bersemangat, adalah bahwa lapisan es yang mencair secara anomali di Siberia Utara telah membuka semacam "kantong waktu," melepaskan spesimen Neanderthal yang terawetkan dengan sempurna dan, yang lebih mengejutkan, masih hidup. Spesimen itu, yang ia beri nama "Oog" berdasarkan satu-satunya suku kata yang bisa diucapkannya dengan jelas, sekarang tinggal di apartemen cadangan Dr. Piffle, mencoba memahami konsep-konsep modern seperti pintu, sabun, dan mengapa mengejar merpati di taman dianggap tidak sopan.
+
+"Maafkan dia," kata Dr. Piffle kepada Barney, sambil mencoba merebut tulang paha dari genggaman Oog yang kuat. "Dia masih menyesuaikan diri. Dunia modern bisa sangat membingungkan bagi... yah, bagi seseorang dari eranya."
+
+Barney hanya mengangguk, otaknya masih mencoba memproses sensasi *deja vu* yang aneh dan fakta bahwa ia baru saja hampir terlibat konfrontasi dengan seorang Neanderthal di depan rak sereal diskon.
+
+## Ketika Masa Lalu dan Masa Kini Bertabrakan (Dengan Sedikit Bantuan Selai Kacang)
+
+Sejak pertemuan di supermarket itu, kehidupan Barney menjadi semakin aneh. *Deja vu*-nya menjadi lebih intens dan spesifik. Saat rapat anggaran, ia tiba-tiba merasa tahu cara paling efisien untuk membuat ujung tombak dari batu api. Saat melihat atasannya, ia harus menahan keinginan kuat untuk menggeram dan menegaskan dominasinya. Di sisi lain, Oog, yang oleh Dr. Piffle mulai dipanggil "Kevin" dalam upaya membuatnya terdengar lebih "normal" (sebuah upaya yang gagal total), mulai menunjukkan keakraban yang membingungkan dengan teknologi modern.
+
+Suatu hari, Dr. Piffle menemukan Oog/Kevin sedang menekan tombol-tombol *microwave* dengan urutan yang benar untuk memanaskan secangkir teh (meskipun isinya batu kerikil yang ia kumpulkan dari taman). Di lain waktu, Oog/Kevin berhasil mengoperasikan mesin fotokopi di kantor Dr. Piffle, menghasilkan puluhan salinan telapak tangannya yang besar dan kasar. Dia tampak *mengingat* cara menggunakan benda-benda ini, meskipun seharusnya ini adalah pertama kalinya ia melihatnya.
+
+Dr. Piffle, dengan semangat ilmiahnya yang membara, mulai menyusun teori baru yang lebih gila lagi. Bagaimana jika *deja vu* Barney dan "ingatan modern" Oog/Kevin bukanlah kebetulan? Bagaimana jika anomali temporal yang membawa Oog/Kevin ke masa depan juga menciptakan semacam "korsleting memori leluhur," menyebabkan fragmen ingatan antara Barney (keturunan Homo Sapiens yang otaknya menyimpan jejak genetik Neanderthal) dan Oog/Kevin (Neanderthal asli) secara acak tertukar?
+
+"Ini menjelaskan semuanya!" seru Dr. Piffle suatu malam, sambil mengoleskan selai kacang dalam jumlah berlebihan ke sepotong roti (dia sedang stres dan selai kacang adalah mekanisme koping utamanya). "Otak kalian terhubung melintasi ruang dan waktu! Seperti... seperti panggilan video kuantum antar zaman!"
+
+Barney, yang kebetulan sedang berkunjung untuk membahas *deja vu*-nya yang semakin parah (dia baru saja mencoba membayar tagihan listrik dengan kerang yang entah bagaimana muncul di sakunya), menatap Dr. Piffle dengan tatapan kosong. Oog/Kevin hanya menggerutu setuju, lebih tertarik pada toples selai kacang daripada teori fisika kuantum.
+
+## Solusi yang Tidak Ilmiah tapi Anehnya Berhasil
+
+Dr. Piffle memutuskan bahwa korsleting ini harus diperbaiki. Metodenya, seperti biasa, sangat tidak konvensional. Dia membuat dua helm dari aluminium foil, menghubungkannya dengan kabel jumper aki mobil bekas, dan memaksa Barney dan Oog/Kevin untuk memakainya sambil mendengarkan lagu "Stayin' Alive" dari Bee Gees dengan volume penuh. Teorinya adalah getaran disko dan konduktivitas aluminium akan "menyelaraskan kembali frekuensi otak" mereka. Ditambah lagi, dia punya banyak sekali selai kacang yang perlu dihabiskan, jadi dia menyuruh mereka makan selai kacang selama prosedur berlangsung, karena "energi protein tinggi sangat penting untuk transmisi memori antar-spesies."
+
+Anehnya, atau mungkin tidak begitu aneh dalam pusaran absurditas ini, prosedur tersebut tampaknya berhasil. Setidaknya, sebagian. *Deja vu* Barney berkurang intensitasnya, meskipun ia masih sesekali merasakan dorongan untuk mengasah batu saat melihat penajam pensil. Oog/Kevin tidak lagi mencoba menggunakan *remote* TV sebagai alat lempar, tetapi dia mengembangkan bakat tak terduga dalam desain interior. Dia membuka firma konsultasi yang sangat sukses bernama "Gua Modern Minimalis," yang mengkhususkan diri dalam menciptakan ruang hidup dengan pencahayaan redup, banyak tekstur batu, dan perabotan yang bisa berfungsi ganda sebagai tempat berlindung darurat.
+
+Barney kembali ke kehidupannya yang teratur, meskipun sekarang dengan sedikit sentuhan prasejarah. Dia masih menghitung kismisnya, tetapi sesekali dia akan menggambar mamut kecil di catatan rapatnya. Sensasi *deja vu* tidak lagi menjadi gangguan, melainkan pengingat aneh bahwa di suatu tempat di lorong waktu evolusi, leluhurnya mungkin pernah berutang kulit rusa kepada seorang Neanderthal bernama Oog. Dan mungkin, hanya mungkin, keteraturan hidupnya yang presisi adalah caranya sendiri untuk mengatasi kekacauan zaman es yang samar-samar ia rasakan gemanya di lorong sereal.
+
+---
+**Illustration:** "A slightly bewildered accountant in a neat suit experiencing intense deja vu, indicated by swirling, ghostly images of mammoths and cave paintings around his head, while standing in a brightly lit supermarket cereal aisle. Next to him, a muscular, hairy Neanderthal wearing a comically ill-fitting modern shirt is cautiously poking a shopping cart with a large bone, looking equally confused but intrigued. In the background, a frantic-looking female scientist with wild hair and thick glasses is trying to mediate, holding a jar of peanut butter like a scientific instrument. The overall style should be quirky, humorous, and slightly surreal, capturing the essence of Douglas Adams' absurdism."

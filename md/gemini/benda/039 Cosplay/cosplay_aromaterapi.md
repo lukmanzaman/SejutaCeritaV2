@@ -1,0 +1,46 @@
+# Aroma Kepahlawanan yang Sedikit Menyengat
+
+## Pameran Tahunan dan Ambisi yang Wangi
+
+Gresik Geek Gala bukanlah acara yang akan membuat kalender kosmik bergetar hebat, tapi bagi komunitas penggemar anime, manga, dan segala hal berbau fiksi spekulatif di pesisir Jawa Timur, ini adalah episentrum alam semesta mereka selama satu akhir pekan penuh. Tahun ini, seperti tahun-tahun sebelumnya, Balai Pertemuan Rakyat Gresik yang megah (jika definisi 'megah' Anda mencakup plafon yang sedikit bocor dan AC yang berjuang keras melawan kelembapan tropis) dipenuhi oleh lautan manusia berkostum warna-warni.
+
+Di antara kerumunan itu, melangkah dengan hati-hati agar tidak menginjak jubah penyihir mini atau ekor naga buatan, adalah Budiman Santoso. Budiman, seorang akuntan junior di sebuah pabrik pupuk lokal pada hari kerja, akhir pekan ini bertransformasi menjadi Kapten Komet, pahlawan antarplanet dari serial anime lawas yang popularitasnya, jujur saja, lebih mirip nebula redup ketimbang supernova terang. Kostumnya adalah hasil kerja keras selama berbulan-bulan: perpaduan brilian antara busa EVA, cat semprot perak, dan tekad membara yang hanya bisa disaingi oleh mesin jahit ibunya yang sudah uzur. Namun, Budiman merasa ada yang kurang. Sesuatu yang esensial. Aura kepahlawanan yang otentik.
+
+Dan di situlah Pak Palma masuk. Di sudut terjauh aula, terjepit di antara stan penjual poster bergambar gadis kucing dan meja yang penuh dengan gantungan kunci akrilik, terdapat sebuah oasis ketenangan yang aneh – atau setidaknya, itulah yang tertera di spanduknya: "Zona Zen Aroma Palma: Temukan Esensi Karakter Anda!" Pak Palma, seorang pria paruh baya dengan antusiasme yang meluap-luap dan kemeja batik yang sedikit terlalu ketat, adalah seorang praktisi aromaterapi swa-proklamir yang percaya bahwa setiap karakter fiksi memiliki "sidik jari olfaktori" yang unik.
+
+"Anda ingin aura Kapten Komet?" tanya Pak Palma, matanya berbinar seperti lampu LED RGB. "Tentu saja! Saya punya ramuan yang *tepat* untuk itu. Namanya 'Esensi Keberanian Kosmik'. Perpaduan langka antara nilam nebula, cendana bintang jatuh, dan sejumput... yah, rahasia dagang." Dengan gerakan teatrikal, ia mengeluarkan botol kecil berwarna biru tua. "Hanya beberapa tetes di balik kerah atau di lapisan dalam jubah," instruksinya, sambil meneteskan cairan kental beraroma aneh – campuran antara bengkel las dan kebun bunga yang terlalu bersemangat – ke bagian dalam jubah perak Budiman. "Ini akan menyelaraskan medan bio-energi Anda dengan frekuensi kepahlawanan Kapten Komet. Efeknya subtil, tentu saja, lebih ke arah psikologis."
+
+Budiman mengendus curiga. Baunya tidak terlalu heroik, lebih mirip kamper yang sedang mengalami krisis identitas. Tapi Pak Palma begitu meyakinkan. "Subtil," gumam Budiman, mencoba meyakinkan dirinya sendiri sambil menyerahkan beberapa lembar rupiah.
+
+## Ketika Aroma Mengambil Alih Kemudi
+
+Kata "subtil" ternyata adalah konsep yang sangat, sangat relatif di alam semesta Pak Palma. Beberapa menit setelah meninggalkan stan Zona Zen, Budiman mulai merasa... berbeda. Bukan sekadar percaya diri. Bukan sekadar 'masuk karakter'. Ia *merasa* menjadi Kapten Komet. Lantai keramik Balai Pertemuan Rakyat terasa seperti dek kapal luar angkasa. Pengunjung lain tampak seperti warga galaksi yang membutuhkan perlindungan. Dan AC yang megap-megap itu? Jelas sabotase dari Kekaisaran Zorgon!
+
+"Berhenti, warga sipil!" teriak Budiman (dengan suara yang ia yakini gagah berani, tapi lebih terdengar seperti orang yang baru saja menelan terlalu banyak debu kapur) kepada seorang remaja yang mencoba menyerobot antrean stan minuman. "Ketidakadilan tidak akan ditolerir di sektor ini!" Remaja itu, yang berkostum sebagai ninja dari desa daun, hanya menatapnya bingung sebelum akhirnya mundur perlahan, mungkin lebih karena takut tertular antusiasme aneh Budiman daripada oleh ancaman kosmiknya.
+
+Ini baru permulaan. Budiman, atau Kapten Komet dalam pikirannya, mulai 'berpatroli'. Ia menegur seorang cosplayer iblis karena "menyebarkan aura negatif" (iblis itu hanya sedang makan batagor). Ia mencoba 'memperbaiki' posisi poster yang sedikit miring dengan tatapan lasernya (yang tentu saja tidak ada). Ia bahkan memberikan ceramah panjang tentang pentingnya daur ulang kepada tempat sampah yang meluap, lengkap dengan gestur tangan dramatis.
+
+Sementara itu, kabar tentang "aroma karakter" Pak Palma menyebar seperti wabah flu di musim hujan. Cosplayer lain berbondong-bondong ke stannya. Seorang gadis berkostum peri hutan, setelah mencium "Aroma Kelembutan Alam", mulai mencoba memeluk setiap tiang beton di aula. Seorang pria berpakaian sebagai ksatria kegelapan, setelah mendapat semprotan "Esensi Ambisi Tak Terbendung", mulai mencoba menawar harga semua barang dagangan dengan paksa, mengklaim itu adalah "upeti yang pantas".
+
+Pak Palma sendiri berseri-seri. "Luar biasa!" serunya kepada siapa saja yang mau mendengarkan. "Lihatlah kekuatan aromaterapi holistik! Ini membangkitkan arketipe terdalam dalam jiwa mereka!" Ia sama sekali tidak menyadari – atau mungkin memilih untuk tidak menyadari – bahwa "rahasia dagang" dalam Esensi Keberanian Kosmik dan ramuan lainnya adalah dosis kecil *Kembang Euforia Langka*, tanaman lokal yang biasanya digunakan oleh dukun desa untuk ritual pemanggilan hujan (dan kadang-kadang menyebabkan halusinasi ringan tentang kodok bernyanyi). Pak Palma, dalam keyakinannya pada kekuatan sugesti dan plasebo, mengira efeknya murni psikologis. Ia adalah narator yang paling tidak bisa diandalkan dalam kisah hidupnya sendiri.
+
+## Puncak Kekacauan Beraroma
+
+Kekacauan mencapai puncaknya ketika Budiman/Kapten Komet memutuskan bahwa Gresik Geek Gala membutuhkan kepemimpinan kosmiknya. Dengan langkah mantap seorang pahlawan (yang sedikit tersandung kabel mikrofon), ia naik ke panggung utama, tepat di tengah-tengah sesi tanya jawab dengan seorang pengisi suara karakter kelinci imut.
+
+"Wahai penduduk planet Gresik!" Budiman menggelegar, merebut mikrofon dari tangan MC yang terkejut. "Saya datang membawa pesan perdamaian... dan keadilan!" Penonton terdiam, bingung apakah ini bagian dari acara atau seseorang baru saja salah minum obat. Di bawah panggung, peri hutan masih memeluk tiang, ksatria kegelapan sedang berdebat sengit dengan penjual takoyaki, dan beberapa cosplayer lain yang telah 'di-upgrade' oleh Pak Palma mulai menunjukkan perilaku aneh serupa. Situasi berubah dari sekadar eksentrik menjadi benar-benar absurd.
+
+Saat itulah seorang petugas keamanan yang tampak lelah, Pak Bejo, yang telah mengamati keganjilan ini dengan kecurigaan yang meningkat, akhirnya mendekati stan Pak Palma. "Pak," kata Pak Bejo datar, menunjuk ke arah panggung dan kekacauan di sekitarnya. "Aroma Bapak ini... kok efeknya seperti jamu oplosan ya?"
+
+Wajah Pak Palma memucat. Untuk pertama kalinya, keraguan mulai merayap di benaknya. Mungkin... mungkin saja *Kembang Euforia Langka* itu sedikit lebih kuat dari yang ia perkirakan. Mungkin ini bukan sekadar kekuatan pikiran.
+
+Dengan kepanikan yang baru ditemukan, Pak Palma meraih botol *diffuser* terbesarnya, yang untungnya berisi "Aroma Penenang Universal" (yang sebenarnya hanyalah minyak lavender kualitas standar). Ia mulai menyemprotkannya ke udara dengan semangat seorang pemadam kebakaran yang memerangi api imajiner.
+
+Perlahan, seperti kabut pagi yang ditiup angin, efek aneh itu mulai memudar. Di atas panggung, Budiman mengerjap. Ia melihat sekeliling – penonton yang menatapnya, MC yang memegang kepala, Pak Bejo yang memberinya tatapan 'ada-apa-ini'. Kesadaran menghantamnya seperti asteroid. Ia bukan Kapten Komet. Ia Budiman Santoso, akuntan junior, yang berdiri di atas panggung dengan kostum perak konyol, memegang mikrofon tanpa alasan yang jelas. Wajahnya memerah padam.
+
+Acara akhirnya berhasil diselamatkan, meskipun jadwalnya mundur satu jam dan beberapa peserta pulang dengan cerita yang sangat aneh untuk dibagi. Stan Pak Palma diam-diam dibongkar. Pak Palma sendiri menghilang, menggumamkan sesuatu tentang "perlu kalibrasi ulang formula" dan "penelitian lebih lanjut". Budiman melepas helmnya, merasa sangat lelah dan sedikit malu. Mungkin, pikirnya, menjadi diri sendiri sudah cukup heroik. Atau setidaknya, tidak terlalu merepotkan.
+
+Balai Pertemuan Rakyat Gresik perlahan kembali normal, hanya menyisakan aroma samar lavender yang bercampur dengan jejak samar *Kembang Euforia Langka* – pengingat akan hari ketika aromaterapi dan ambisi kosplei bertabrakan dengan cara yang paling tidak subtil.
+
+---
+**Illustration:** "A slightly disheveled man in a cheap-looking homemade silver superhero costume (labeled 'Kapten Komet') standing awkwardly on a small convention stage under harsh fluorescent lights, microphone dangling from his hand. Confused onlookers in various colorful anime and fantasy costumes stare blankly from the floor. In the background, a frantic, sweating vendor in a tight batik shirt is furiously spraying lavender mist from a large diffuser that looks suspiciously like a repurposed garden sprayer. The overall style is cartoonish, capturing the mundane absurdity of the situation."

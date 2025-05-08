@@ -1,0 +1,42 @@
+# Frekuensi Fatal Penggorengan
+
+## Tentang Seorang Pria dan Alat Masaknya yang Terlalu Setia
+
+Barnaby Puttergill adalah tipe pria yang kalender hidupnya dicetak pada kertas grafik dengan presisi nan membosankan. Setiap hari Selasa pukul 18:07, misalnya, adalah waktu sakral untuk memoles koleksi penjepit dasinya (meskipun ia jarang sekali memakai dasi). Namun, dua pilar utama yang menopang kuil monotoninya adalah koleksi kupu-kupu awetannya yang disimpan dalam kotak-kotak kaca berlabel rapi, dan sebuah wajan penggorengan.
+
+Wajan ini bukan sembarang wajan. Ia adalah pusaka keluarga, warisan dari Nenek Buyut Mildred, seorang wanita yang konon bisa meramal cuaca hanya dengan mencium aroma roti panggang dan pernah memenangkan kontes menatap ayam tingkat kabupaten. Wajan itu sendiri terbuat dari logam yang tak teridentifikasi – warnanya abu-abu kusam seperti langit London saat sedang murung, tapi tak pernah sekalipun menunjukkan tanda-tanda karat atau goresan, meskipun telah menyaksikan lebih banyak telur mata sapi gagal daripada yang berani diakui Barnaby. Yang paling aneh, wajan itu memanas dengan kecepatan dan keseragaman yang menentang hukum termodinamika yang dikenal manusia biasa, seolah-olah ia memiliki kesadaran internal tentang bagaimana cara menggoreng yang sempurna.
+
+Obsesi Barnaby pada wajan ini setara dengan kecintaannya pada *Lepidoptera*. Koleksi kupu-kupunya adalah kebanggaan dan pelariannya. Spesimen terbarunya, yang paling ia banggakan, adalah *Papilio Memnon Anomalocaris*, nama yang ia ciptakan sendiri karena makhluk bersayap itu memiliki pola aneh yang samar-samar mengingatkannya pada udang purba yang entah bagaimana belajar terbang dan memutuskan untuk tampil lebih gaya. Ia menemukannya setelah tiga minggu berkamuflase (yang sebagian besar hanya duduk di semak-semak sambil mengipasi diri dengan topi panama) di sebuah lembah terpencil yang bahkan kambing gunung pun enggan mengunjunginya.
+
+## Sebuah Insiden Sarapan yang Sedikit Melenceng dari Rencana
+
+Suatu pagi yang cerah seperti biasanya (artinya, mendung tipis dengan potensi gerimis di sore hari), Barnaby sedang menjalani ritual sarapannya: menggoreng dua butir telur mata sapi di atas Wajan Warisan Nenek Buyut Mildred. Ia baru saja memecahkan telur kedua dengan ketangkasan seorang ahli bedah saraf yang sedang bosan ketika malapetaka terjadi.
+
+Entah karena engsel kotak kaca yang longgar atau sekadar hukum probabilitas kosmik yang sedang ingin iseng, spesimen *Papilio Memnon Anomalocaris* kebanggaannya berhasil melepaskan diri. Dengan kepakan sayap yang panik dan tidak terarah, makhluk itu terbang melintasi dapur kecil Barnaby, memantul dari toples selai kacang, nyaris menghindari kipas angin langit-langit yang berputar malas, sebelum akhirnya – dengan akurasi yang hanya bisa dicapai oleh ketidakberuntungan murni – mendarat tepat di tengah wajan panas.
+
+Barnaby membeku. Otaknya mencoba memproses tragedi ganda: spesimen paling berharga hancur dan sarapannya terkontaminasi serangga eksotis. Ia mengharapkan bau hangus yang menyengat, pemandangan sayap indah yang mengerut menjadi abu. Tapi yang terjadi selanjutnya jauh lebih aneh.
+
+Kupu-kupu itu tidak terbakar. Sebaliknya, ia mulai bergetar hebat, seperti ponsel yang disetel ke mode getar paling heboh. Getarannya begitu kuat hingga wajan ikut berdengung pelan. Kemudian, cahaya biru pucat yang lembut mulai memancar dari titik kontak antara kupu-kupu dan permukaan wajan. Cahaya itu semakin terang selama sepersekian detik, lalu... *plop*. Kupu-kupu itu lenyap. Bukan terbang menjauh, bukan menjadi abu, tapi lenyap begitu saja, seolah dihapus dari realitas oleh editor ilahi yang terlalu bersemangat. Telur mata sapi di sekitarnya tetap menggoreng dengan tenang, kuningnya masih setengah matang sempurna, seolah tidak ada kejadian luar biasa yang baru saja berlangsung.
+
+## Dari Kolektor Menjadi Ilmuwan (Gagal)
+
+Kepanikan awal Barnaby (“Kupu-kupuku! Rp 3,5 juta melayang!” – nilai yang ia tetapkan sendiri berdasarkan tingkat kesulitan mendapatkannya dan keunikan polanya) segera tergantikan oleh rasa ingin tahu yang membingungkan. Di mana kupu-kupunya? Apakah wajan itu semacam portal miniatur? Apakah Nenek Buyut Mildred sebenarnya seorang ilmuwan antar-dimensi yang menyamar sebagai peramal roti panggang?
+
+Logika Barnaby, yang biasanya setangguh biskuit yang terendam teh terlalu lama, mulai bekerja lembur. "Jika suhu X dan getaran sayap Y dari spesies Z menyebabkan dematerialisasi," gumamnya pada dirinya sendiri sambil mondar-mandir di dapur, "maka secara teori, variabel lain bisa menghasilkan hasil yang berbeda!"
+
+Maka dimulailah fase eksperimental dalam hidup Barnaby Puttergill. Fase ini sebagian besar melibatkan penangkapan serangga malang di sekitar rumahnya dan melemparkannya ke wajan yang dipanaskan pada berbagai suhu. Seekor lalat rumah besar hanya menghasilkan bau tidak sedap dan noda hitam yang sulit dibersihkan. Seekor kecoa yang kurang beruntung hanya berakhir menjadi camilan renyah yang tidak diinginkan. Ngengat pakaian hanya meninggalkan debu sayap yang menyedihkan. Tidak ada getaran, tidak ada cahaya biru, tidak ada penghilangan misterius. Hanya pembantaian serangga skala kecil dan dapur yang semakin membutuhkan pembersihan menyeluruh.
+
+Kegagalan demi kegagalan ini hampir membuat Barnaby kembali ke rutinitas lamanya (memoles penjepit dasi tampak sangat menarik saat ini), sampai suatu sore, ketika sedang membereskan laci tua penuh resep tulisan tangan Nenek Buyut Mildred (sebagian besar melibatkan penggunaan mentega dalam jumlah yang mengkhawatirkan), ia menemukan secarik kertas catatan kecil yang terselip di antara resep "Puding Roti Kejutan Kentang". Tulisannya samar: *"Logam bintang jatuh. Resonansi hanya pada getaran sayap surgawi tertentu. Hati-hati dengan panasnya, jangan sampai gosong."*
+
+## Efek Kaleidoskop Penggorengan
+
+Catatan itu seperti kunci yang membuka pintu di benak Barnaby yang sebelumnya hanya berisi rak-rak koleksi kupu-kupu dan diagram cara menggoreng telur. Logam bintang jatuh! Getaran sayap surgawi! Itu bukan sekadar wajan biasa! Nenek buyutnya tahu!
+
+Semua potongan informasi – logam aneh, pemanasan mistis, insiden kupu-kupu, catatan samar – tiba-tiba menyatu dalam kepalanya seperti potongan puzzle yang dipaksa masuk. Wajan itu bukan alat masak, itu adalah... sesuatu yang lain. Semacam perangkat teleportasi yang sangat spesifik, diaktifkan oleh frekuensi getaran unik dari sayap *Papilio Memnon Anomalocaris* (yang sekarang tampak jauh lebih 'surgawi' daripada 'mirip udang') pada suhu yang kebetulan ideal untuk menggoreng telur mata sapi.
+
+Obsesi Barnaby kini bermutasi. Kupu-kupu bukan lagi sekadar koleksi; mereka adalah kunci potensial. Wajan bukan lagi sekadar alat masak; ia adalah gerbang misterius. Pertanyaan baru membakar benaknya: Ke mana kupu-kupu itu pergi? Bisakah ia membawanya kembali? Dan, yang lebih menggoda, bisakah ia mengirim *hal lain*? Mungkin tumpukan surat tagihan itu? Atau tetangga sebelah yang terlalu sering memutar musik dangdut koplo di pagi hari?
+
+Cerita Barnaby Puttergill belum berakhir. Malah, bisa dibilang baru saja dimulai. Jika Anda kebetulan melewati sebuah rumah kecil di pinggiran kota dan melihat seorang pria paruh baya dengan kacamata tebal berdiri di halaman belakangnya, memegang wajan penggorengan berasap di satu tangan dan jaring kupu-kupu di tangan lain, sambil mencoba memikat seekor serangga bersayap indah dengan sepotong telur mata sapi yang tampak mencurigakan – jangan khawatir. Itu hanya Barnaby, sedang berada di ambang penemuan ilmiah besar atau sekadar episode kegilaan berikutnya. Batas antara keduanya, seperti halnya kuning telur yang sempurna, seringkali sangat tipis.
+
+---
+**Illustration:** "A slightly frantic, middle-aged man with thick glasses (Barnaby Puttergill) standing in a slightly messy kitchen, holding an old, strangely gleaming frying pan in one hand and a butterfly net in the other. An egg yolk is hovering bizarrely just above the pan's surface, emitting a faint blue glow. A single, exotic-looking butterfly (*Papilio Memnon Anomalocaris*) is hesitantly approaching the pan, looking confused. The background shows shelves filled with neatly labelled butterfly specimen boxes and maybe a cookbook titled '101 Ways to Teleport via Breakfast'."

@@ -1,0 +1,48 @@
+# Efisiensi Filamen di Lantai Tujuh
+
+## Realitas Statis Departemen Koordinasi
+
+Departemen Koordinasi Fungsi Redundan dan Pengarsipan Sirkuler, yang bersemayam dengan nyaman (atau mungkin lebih tepatnya, berdiam dengan apatis) di lantai tujuh Gedung Megah Birokrasi Raya, adalah tempat di mana ambisi datang untuk mati pelan-pelan di bawah tumpukan kertas karbon dan formulir rangkap lima yang tidak pernah benar-benar dibutuhkan siapa pun. Di sinilah Barnaby Buttercup menghabiskan sebagian besar jam sadarnya. Nama 'Buttercup' terdengar seperti lelucon kosmik yang kejam mengingat pekerjaannya yang melibatkan klasifikasi memo internal tentang kebijakan penggunaan penjepit kertas dan memastikan warna map sesuai dengan kode kuartal fiskal sebelumnya. Barnaby, seorang Staf Administrasi Junior Tingkat Tiga (gelar yang terdengar lebih penting daripada kenyataannya), adalah roda penggerak kecil dalam mesin birokrasi raksasa yang bahkan tidak menyadari keberadaannya.
+
+Suatu Selasa pagi yang biasa-biasa saja, di mana satu-satunya peristiwa menarik adalah habisnya biskuit jahe di pantry, Barnaby memperhatikan sesuatu yang janggal. Di sudut mejanya, dekat tumpukan formulir persetujuan interdepartemen (formulir 47-B/rev.9), sebuah struktur mulai terbentuk. Itu tampak seperti jaring laba-laba, tetapi terlalu... teratur. Terlalu simetris. Dan alih-alih berwarna putih keabu-abuan kusam seperti jaring laba-laba normal yang menghiasi sudut-sudut kantor yang jarang dibersihkan, jaring ini memiliki kilau halus, seperti serat optik yang sangat tipis dan sedikit lengket. Rasanya tidak seperti sutra laba-laba; lebih seperti nilon yang sangat halus atau mungkin hasil sampingan dari eksperimen kimia yang gagal di laboratorium lantai atas (meskipun tidak ada laboratorium di lantai atas, hanya Divisi Penamaan Ruang Rapat yang terkenal sangat membosankan).
+
+## Eskalasi Filamen dan Kepanikan yang Tertahan
+
+Dalam beberapa jam, fenomena yang Barnaby sebut sebagai "Anomalous Cobwebbing Event" (dia suka memberi nama megah pada hal-hal sepele) mulai menyebar dengan kecepatan yang mengkhawatirkan. Stapler kesayangannya, 'Penjepit Abadi 3000' yang telah menemaninya melewati ribuan lembar kertas, kini terbungkus kepompong filamen berkilauan. Penjepit kertas di wadahnya tampak menyatu menjadi sebuah patung abstrak modern yang aneh. Bahkan pembolong kertas antik peninggalan Pak Purnomo (pegawai yang pensiun dini setelah insiden misterius melibatkan selai kacang dan mesin faks) mulai ditutupi lapisan tipis serat aneh ini.
+
+Pak Joko, rekan kerja Barnaby yang duduk di seberang kubikel dan memiliki koleksi teori konspirasi yang lebih banyak daripada jumlah hari libur nasional, segera punya penjelasan. "Ini pasti radiasi gamma dari monitor CRT tua di gudang arsip!" serunya, sambil menunjuk ke arah dinding dengan cemas. "Atau mungkin ini senjata biologis baru yang dikembangkan oleh produsen selotip untuk meningkatkan penjualan mereka! Mereka membuat barang lengket, jadi mereka menciptakan masalah lengket!"
+
+Bu Laksmi, kepala departemen yang lebih tertarik pada kesehatan tanaman Lidah Mertuanya daripada produktivitas stafnya, hanya mendengus. "Selama benda itu tidak menyentuh Aglaonema kesayanganku, saya tidak peduli," katanya, sambil menyiram tanamannya dengan air dari botol semprot yang tampak mencurigakan. "Pastikan saja tidak mengganggu jalur evakuasi kebakaran, Barnaby."
+
+## Investigasi Amatir dengan Alat Kantor
+
+Merasa tanggung jawab birokrasi ada di pundaknya (meskipun tidak ada klausul tentang invasi filamen dalam kontrak kerjanya), Barnaby memutuskan untuk bertindak. Berbekal penjepit kertas besar sebagai alat pengumpul sampel (yang ironisnya langsung terjerat oleh filamen tersebut), ia mencoba menganalisis substansi aneh itu. Mencoba membakarnya dengan korek api hanya menghasilkan bau samar plastik terbakar dan tidak ada kerusakan berarti pada filamen. Dia bahkan mencoba berkonsultasi dengan *Manual Prosedur Operasional Standar Kantor Volume III: Penanganan Situasi Tidak Terduga (Sub-Bagian Peralatan Tulis)*, sebuah buku setebal batu bata yang lebih berguna sebagai pemberat kertas daripada sumber informasi. Tentu saja, tidak ada satu pun pasal yang membahas "Filamen Sintetis Agresif yang Menyerupai Jaring Laba-laba".
+
+Barnaby mulai putus asa. Mesin fotokopi di sudut ruangan, yang biasanya hanya mengeluarkan suara batuk kering, kini mulai mengeluarkan suara mendengung rendah yang aneh, dan filamen-filamen itu tampak tertarik ke arahnya, merayap pelan melintasi karpet kantor yang bernoda kopi.
+
+## Senjata Pilihan: Pembolong Besi Cor
+
+Di tengah keputusasaan itulah Barnaby teringat pada pembolong kertas antik peninggalan Pak Purnomo. Benda itu adalah monster dari era lain: 'Lubang Presisi Mark II', terbuat dari besi cor padat, dengan tuas yang membutuhkan kekuatan lengan seorang pandai besi untuk menekannya hingga benar-benar melubangi kertas. Beratnya mungkin setara dengan seekor anjing beagle dewasa. Anehnya, di tengah kepungan filamen yang semakin meluas, area di sekitar pembolong kertas itu tetap bersih. Filamen-filamen itu seolah *menghindari* menyentuh permukaan logamnya yang kusam dan sedikit berkarat.
+
+Sebuah ide gila, yang hanya bisa lahir dari keputusasaan dan terlalu banyak menghirup udara kantor yang tidak sehat, muncul di benak Barnaby. "Mungkin... mungkin logam tua ini punya frekuensi getaran yang tidak disukai filamen itu?" gumamnya pada diri sendiri. Pak Joko, yang mendengar gumaman itu, langsung menyela, "Bukan! Itu karena catnya mengandung timbal! Filamen itu organisme mikro, dan timbal mematikan bagi mereka! Sudah kubilang ini konspirasi!"
+
+## Pertempuran Perkusif Melawan Benang
+
+Mengabaikan teori Pak Joko (seperti biasanya), Barnaby, dengan susah payah, mengangkat 'Lubang Presisi Mark II' dari meja. Rasanya seperti mengangkat jangkar kecil. Dengan tekad membara (atau mungkin hanya keinginan kuat untuk bisa menggunakan staplernya lagi), dia mulai menghantamkan pembolong kertas itu ke jaring terbesar yang kini membentang seperti tirai berkilauan antara lemari arsip baja dan mesin fotokopi yang merintih.
+
+Hasilnya sungguh tak terduga. Jaring itu tidak robek atau hancur. Sebaliknya, setiap kali pembolong kertas besi itu menghantamnya, filamen-filamen itu tampak *menyusut* dan *menarik diri* dengan cepat, seolah-olah dipukul mundur oleh kekuatan tak terlihat. Seperti gurita pemalu yang disentuh tongkat. Barnaby terus memukul, merasa sedikit konyol karena sedang berperang melawan sesuatu yang mirip dekorasi pesta yang salah tempat menggunakan alat pelubang kertas seberat batu bata.
+
+## Misteri Benang Rajut yang Ambisius
+
+Setelah beberapa menit "pertempuran" yang lebih mirip pertunjukan pantomim aneh, filamen-filamen itu telah menyusut kembali, menelusuri jalur mereka ke sebuah kotak kardus usang yang tersembunyi di bawah meja kosong milik Pak Purnomo (pegawai pensiunan yang alergi debu arsip dan selai kacang itu). Dengan hati-hati, Barnaby membuka kotak itu.
+
+Isinya bukanlah monster laba-laba dari dimensi lain, bukan pula teknologi alien yang rusak. Isinya adalah puluhan, mungkin ratusan, gulungan benang rajut akrilik murahan dalam berbagai warna neon yang menyilaukan. Terlampir secarik kertas catatan: "Proyek Syal untuk Tiang Bendera Depan Gedung - Tahap 1". Rupanya, Pak Purnomo, di sela-sela pekerjaannya yang monoton, memiliki ambisi rahasia untuk merajut syal raksasa bagi tiang bendera kantor. Entah bagaimana, kombinasi unik antara kelembaban tinggi di lantai 7 (akibat kebocoran pipa AC yang tak pernah diperbaiki), uap panas dari mesin kopi yang sekarat, dan kualitas benang akrilik yang sangat buruk telah memicu reaksi aneh, menyebabkan benang itu mulai "tumbuh" dan menyebar seperti jamur berserat. Itu bukan invasi, itu adalah proyek kerajinan tangan yang lepas kendali.
+
+## Epilog Statis yang Sedikit Berkilau
+
+Kotak benang terkutuk itu segera dibuang mengikuti Prosedur Pembuangan Limbah Non-Organik Anomali Kelas C (membutuhkan pengisian formulir B-7-gamma sebanyak tiga rangkap). Lantai tujuh kembali ke keadaan normalnya yang membosankan, meskipun beberapa sudut masih tampak sedikit berkilauan jika cahaya matahari jatuh dengan sudut yang tepat. Barnaby menerima memo pujian yang ditulis dengan hati-hati dari Bu Laksmi atas "inisiatifnya dalam menjaga integritas visual ruang kerja," meskipun memo itu tercetak agak miring dan ada noda aneh di sudutnya (mesin fotokopi masih belum pulih sepenuhnya). Pak Joko tetap bersikukuh bahwa ini semua adalah bagian dari konspirasi besar yang melibatkan produsen benang rajut dan pemerintah.
+
+'Lubang Presisi Mark II' kini ditempatkan di tengah ruangan, di atas alas khusus (sebenarnya hanya tumpukan map bekas), dianggap sebagai semacam totem pelindung melawan ancaman filamen di masa depan. Barnaby kembali ke mejanya, menatap tumpukan formulir 47-B/rev.9, dan melanjutkan pekerjaannya. Namun, sesekali, ia melirik curiga ke arah langit-langit, seolah berjaga-jaga jika ada benang rajut lain yang memutuskan untuk memulai petualangannya sendiri.
+
+---
+**Illustration:** "An office worker, Barnaby Buttercup, wearing a slightly-too-tight shirt and tie, heroically swinging a ridiculously heavy, antique cast-iron hole punch like a medieval mace at shimmering, thread-like webs engulfing staplers and paperclips on his desk. His colleague, Pak Joko, peeks over the cubicle wall wearing a tinfoil hat, while the boss, Bu Laksmi, calmly waters a large potted plant, oblivious to the chaos. The office setting looks drab and bureaucratic, contrasting sharply with the absurd battle."

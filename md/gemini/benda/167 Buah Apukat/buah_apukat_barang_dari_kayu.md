@@ -1,0 +1,42 @@
+# Konspirasi Alpukat dan Kursi Goyang yang Terlalu Tenang
+
+## Tentang Budi dan Kegemaran Ganjil pada Furnitur
+
+Budi Prakoso adalah pria yang hidupnya diatur oleh keteraturan yang nyaris patologis. Setiap pagi, tepat pukul 06:17, dia akan menyeduh kopi dengan takaran air yang diukur menggunakan gelas kimia peninggalan kakeknya (seorang apoteker yang percaya bahwa kafein adalah bentuk seni). Sarapannya selalu sama: dua lembar roti gandum panggang dengan olesan alpukat yang ketebalannya diukur dengan jangka sorong digital. Bukan sembarang alpukat, tentu saja. Budi hanya percaya pada alpukat jenis "Mentega Khayangan" yang dijual oleh Pak Sobirin di ujung jalan, yang mengklaim alpukatnya ditanam di tanah bekas pemakaman kuno yang diberkati oleh tujuh dukun. Klaim ini, tentu saja, tidak pernah diverifikasi oleh badan pangan manapun, tapi Budi merasa ada "energi positif" dalam buah tersebut.
+
+Keanehan dimulai pada suatu Selasa pagi yang mendung, persis setelah Budi menghabiskan sarapan alpukatnya. Dia duduk di kursi goyang kayu jati kesayangannya, sebuah warisan dari buyutnya yang konon seorang pembuat peti mati gagal. Biasanya, kursi itu akan mengeluarkan suara derit merdu yang mengingatkan Budi pada simfoni tikus terjepit. Tapi hari itu, kursi itu diam seribu bahasa. Tidak ada derit, tidak ada keluhan, hanya keheningan kayu yang nyaris mencekam. Budi, yang jadwal hariannya mencakup lima menit "meditasi derit kursi", merasa sangat terganggu. Dia mencoba menggoyangkannya lebih keras, melompat-lompat kecil di atasnya (sesuatu yang sangat di luar karakternya), tetapi kursi itu tetap membisu, seolah sedang merajuk atau, lebih buruk lagi, sudah mencapai pencerahan.
+
+## Investigasi Sendok dan Teori Resonansi Selulosa
+
+Kejadian kursi goyang hanyalah awal. Keesokan harinya, lemari pakaian kayu mahoni di kamarnya, yang biasanya memerlukan kombinasi doa dan tendangan lembut untuk membuka lacinya, tiba-tiba berfungsi dengan mulus sempurna. Pintu kayu dapurnya, yang selalu menutup dengan bunyi "BRAK!" dramatis, kini menutup dengan bisikan lembut sehalus penyesalan seorang politisi. Budi mulai curiga. Satu-satunya variabel baru dalam hidupnya adalah konsumsi alpukat "Mentega Khayangan" yang meningkat – dia sedang mencoba diet baru yang direkomendasikan majalah "Gaya Hidup Absurd".
+
+Dengan semangat seorang detektif amatir yang kebanyakan menonton serial investigasi di TV kabel, Budi memulai penyelidikan. Dia mulai mencatat interaksinya dengan benda-benda kayu setelah makan alpukat. Hasilnya konsisten: kayu menjadi lebih "tenang", lebih "kooperatif", nyaris seperti sudah minum obat penenang dosis tinggi. Dia mencoba teori tandingan: mungkin ini efek kopi? Atau cuaca mendung? Atau invasi alien tak terlihat yang berkomunikasi melalui serat kayu? Teori terakhir ini dia coret setelah tidak menemukan jejak lendir ektoplasma di sekitar gagang pintu.
+
+Pencerahan datang ketika dia sedang membersihkan koleksi sendok kayu antik warisan neneknya. Sendok-sendok itu, terbuat dari berbagai jenis kayu eksotis seperti kayu Ulin Kalimantan dan kayu Cendana Timor, tampak tidak terpengaruh oleh "efek alpukat". Mereka tetap kaku, angkuh, dan sama sekali tidak kooperatif ketika digunakan untuk mengaduk teh (beberapa bahkan sengaja menumpahkannya, Budi yakin). Ini adalah anomali. Mengapa sendok-sendok ini kebal?
+
+Dia membawa temuannya (bersama sekeranjang alpukat dan beberapa sampel serbuk gergaji) ke Profesor Agam Pribadi, seorang pensiunan ahli botani yang tinggal di rumah penuh tanaman merambat dan rumor tentang eksperimen persilangan kaktus dengan durian. Profesor Agam, setelah mengamati sampel di bawah mikroskop elektron antik miliknya (yang ditenagai oleh hamster yang berlari di roda), mengemukakan sebuah teori. "Ini jelas kasus Resonansi Frekuensi Selulosa Alpukat-Kayu," gumamnya, sambil mengunyah biji alpukat mentah (dia percaya itu baik untuk kejernihan pikiran, meskipun efek sampingnya membuat napasnya berbau seperti kompos). "Varietas alpukat ini, kemungkinan hasil rekayasa genetika yang ceroboh, memancarkan getaran sub-sonik yang secara khusus menenangkan struktur molekul selulosa pada *beberapa* jenis kayu. Mungkin kayu jati dan mahoni sangat reseptif, sementara Ulin dan Cendana memiliki... katakanlah, 'telinga kayu' yang tuli."
+
+## Badan Pengawas Furnitur Nasional dan Konspirasi Anti-Derit
+
+Saat Budi dan Profesor Agam sedang asyik berdiskusi tentang kemungkinan persenjataan sonik berbasis alpukat, seorang pria berjas hitam kaku dengan kacamata hitam (meskipun di dalam ruangan yang remang-remang) muncul entah dari mana. Dia memperkenalkan diri sebagai Agen K dari Badan Pengawas Furnitur Nasional (BPFN), sebuah lembaga pemerintah yang keberadaannya sama misteriusnya dengan fungsi tombol "Saya Lagi Beruntung" di Google.
+
+"Budi Prakoso dan Profesor Agam Pribadi," kata Agen K dengan suara monoton seperti mesin penjawab otomatis. "Anda dicurigai terlibat dalam aktivitas destabilisasi properti kayu nasional. Konsumsi alpukat Anda yang berlebihan telah menyebabkan penurunan signifikan dalam insiden 'derit kursi' dan 'laci macet' di sektor publik dan swasta. Ini mengganggu keseimbangan ekosistem audio domestik dan mengancam industri minyak pelumas engsel."
+
+Ternyata, BPFN, dalam upaya efisiensi anggaran yang kebablasan, telah secara diam-diam mengembangkan dan menyebarkan varietas alpukat "Mentega Khayangan" ini. Tujuannya? Untuk "menenangkan" furnitur kayu di kantor-kantor pemerintah, mengurangi keluhan pegawai tentang kursi yang berisik, dan menghemat biaya perawatan. Mereka tidak menyangka efeknya akan menyebar ke populasi umum melalui Pak Sobirin (yang ternyata agen lapangan BPFN yang menyamar jadi tukang buah). Mereka juga tidak memperhitungkan bahwa kayu yang "terlalu tenang" akan kehilangan daya tariknya, membuat para kolektor furnitur antik merana dan pasar barang bekas kayu lesu.
+
+"Dan sendok-sendok kayu itu?" tanya Budi, memegangi sendok Ulinnya seperti jimat.
+
+"Ah, itu," desah Agen K, melepas kacamatanya, memperlihatkan mata yang lelah karena terlalu banyak menatap serat kayu. "Kayu Ulin dan Cendana memiliki struktur selulosa yang terlalu padat. Frekuensi alpukat kami tidak mempan. Kami sedang mengembangkan alpukat varian baru, Alpukat 'Palu Godam', tapi masih dalam tahap uji coba pada patung kayu maskot departemen."
+
+## Klimaks Kayu dan Pelarian Bersendok
+
+Situasi memuncak di gudang rahasia BPFN, yang terletak di bawah sebuah toko mebel Skandinavia minimalis. Gudang itu dipenuhi rak-rak berisi alpukat yang berdenyut lembut dan contoh-contoh furnitur kayu dalam berbagai tingkat "ketenangan". Di tengah ruangan, berdiri patung kayu setinggi tiga meter berbentuk kursi kantor dengan senyum lebar – maskot BPFN bernama "Si Jati Ceria".
+
+Saat Agen K sedang menjelaskan rencana BPFN untuk "menenangkan" seluruh Monumen Nasional menggunakan katapel alpukat raksasa, salah satu hamster Profesor Agam (yang dia selundupkan di sakunya) lepas dan tanpa sengaja menggigit salah satu alpukat "Palu Godam" eksperimental. Getaran kuat langsung terpancar, mengenai "Si Jati Ceria". Patung itu bergetar hebat sejenak, lalu dengan suara retakan yang memilukan, roboh menimpa konsol pengendali utama sistem keamanan gudang. Alarm meraung, lampu berkedip, kekacauan terjadi.
+
+Di tengah kebingungan, Budi melihat kesempatannya. Menggunakan sendok kayu Ulin warisan neneknya – benda kayu paling keras kepala dan tidak kooperatif di ruangan itu – dia berhasil mencongkel kunci elektronik pintu darurat yang macet karena guncangan. Dia dan Profesor Agam (beserta hamster pemberani itu) berhasil melarikan diri tepat sebelum tim taktis BPFN yang bersenjatakan semprotan anti-jamur kayu tiba.
+
+Kembali di apartemennya, Budi menatap kursi goyangnya yang kini kembali berderit merdu, seolah baru saja terbangun dari tidur panjang yang aneh. Dia mengambil alpukat terakhir dari keranjang, menimbangnya, lalu dengan ragu membuangnya ke tempat sampah. Mungkin, pikirnya, sedikit ketidakteraturan dan suara derit kayu adalah harga yang pantas untuk sebuah kehidupan yang tidak terlalu tenang. Atau mungkin dia hanya perlu mencari penjual buah baru.
+
+---
+**Illustration:** "A man in pajamas (Budi) nervously poking his suspiciously silent wooden rocking chair with a long stick, while an avocado sits ominously on a nearby table, glowing faintly. In the background, a portrait of an old man making a coffin looks on disapprovingly. The style should be quirky and slightly unsettling, like a bizarre domestic mystery."

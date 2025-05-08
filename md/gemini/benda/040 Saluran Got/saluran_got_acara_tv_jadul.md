@@ -1,0 +1,44 @@
+# Selokan Menyiarkan Kembali Masa Lalu
+
+## Tentang Lubang yang Berbisik dan Nostalgia yang Meragukan
+
+Di sudut kota yang terkenal lebih karena jumlah lubang di jalannya daripada pencapaian arsitekturalnya, hiduplah seorang pria bernama Hardiman Suwiryo. Hardiman bukanlah pahlawan dalam arti konvensional. Dia tidak pernah menyelamatkan kucing dari pohon, sebagian besar karena alergi bulu dan ketakutan irasional pada ketinggian di atas lutut. Profesinya sebelum pensiun adalah sebagai pengelola gudang arsip di sebuah perusahaan distributor kaset beta—sebuah pekerjaan yang membuatnya ahli dalam mengenali debu dari era yang berbeda dan bau plastik tua yang terdegradasi. Kini, di usia senjanya, hobinya adalah mengamati saluran got di depan rumahnya. Bukan karena ketertarikan pada hidrologi perkotaan, melainkan karena got itu, menurutnya, mulai bertingkah aneh.
+
+Semuanya dimulai pada suatu Selasa sore yang lembap, ketika Hardiman sedang melakukan ritual hariannya: duduk di teras sambil menyeruput teh melati yang terlalu manis dan merenungkan mengapa acara televisi modern kekurangan segmen kuis yang melibatkan tebak gaya rambut selebriti tahun 70-an. Tiba-tiba, dari arah saluran got yang menganga malas di tepi jalan, terdengar suara samar. Bukan suara gemericik air kotor biasa, atau decit tikus yang sedang tawar-menawar harga sewa sarang. Ini adalah suara jingle. Jingle yang sangat familiar. Jingle dari acara kuis favorit masa mudanya, "Putar Otak Cari Angka", yang dibawakan oleh presenter legendaris berkumis tebal, Mas Bambang Gelombang.
+
+"Mustahil," gumam Hardiman, menyesap tehnya lagi, mencoba meyakinkan diri bahwa itu hanyalah efek samping dari terlalu banyak mengonsumsi acar lobak semalam. Namun, jingle itu terdengar lagi, lebih jelas kali ini, diselingi tawa renyah penonton studio yang khas—tawa yang direkam pada masa ketika orang masih menganggap lelucon tentang telepon rumah sebagai puncak komedi.
+
+## Investigasi Amatir dengan Peralatan Dapur
+
+Hardiman, didorong oleh perpaduan antara kebosanan ekstrem dan rasa ingin tahu yang menggelitik, memutuskan untuk menyelidiki. Persenjataan investigasinya terdiri dari: sebuah senter dengan baterai setengah habis yang sering ia gunakan untuk mencari kacamata di bawah sofa, sebuah saringan mi instan yang gagangnya sudah sedikit meleleh, dan sepasang sarung tangan karet berwarna kuning cerah yang biasanya digunakan untuk membersihkan kamar mandi.
+
+Dengan langkah hati-hati seorang veteran perang yang menghindari ranjau darat (padahal hanya menghindari genangan air dan potensi kulit pisang), Hardiman mendekati mulut got. Ia mengarahkan senternya ke dalam kegelapan berlendir. Tidak ada yang luar biasa. Hanya sampah plastik, daun-daun layu, dan sesuatu yang tampak mencurigakan seperti kaus kaki belang sebelah. Namun, suara itu ada di sana. Samar, tapi pasti. Suara Mas Bambang Gelombang yang bertanya, "Baik, kontestan nomor tiga, sebutkan tiga jenis buah yang berawalan huruf 'D' selain Durian dan Duku!"
+
+Pada titik inilah Nyonya Puspita, tetangga sebelah yang memiliki spesialisasi dalam menyebarkan gosip dengan kecepatan melebihi serat optik dan akurasi yang... yah, bervariasi, muncul dari balik pagar tanamannya. "Sedang apa, Pak Hardiman? Mencari harta karun di selokan?" tanyanya dengan nada yang menyiratkan bahwa ia sudah menyiapkan tiga versi berbeda dari cerita ini untuk disebarkan ke grup WhatsApp kompleks.
+
+Hardiman, merasa sedikit konyol, mencoba menjelaskan fenomena aneh itu. Ajaibnya, Nyonya Puspita tidak menertawakannya. Sebaliknya, matanya berbinar. "Wah! Jangan-jangan ini siaran dari masa lalu, Pak! Saya pernah baca di majalah misteri loh, tentang 'gema waktu' yang terperangkap di tempat-tempat lembap!"
+
+Logika Nyonya Puspita memang sering kali mengambil jalan memutar yang panjang melalui ladang imajinasi liar, tetapi kali ini, Hardiman terlalu putus asa untuk menolak bantuan. Bersama-sama, mereka berjongkok di depan got, Nyonya Puspita memegang saringan mi sebagai 'antena penerima', sementara Hardiman mencoba 'memfokuskan sinyal' dengan mengaduk-aduk air got menggunakan gagang sapu tua. Hasilnya? Got menjadi lebih keruh, baunya semakin menusuk, dan suara Mas Bambang Gelombang kini terdengar seperti sedang berkumur sambil menyelam.
+
+## Teori Konspirasi dan Kabel Koaksial yang Terlupakan
+
+Selama beberapa hari berikutnya, got di depan rumah Hardiman menjadi pusat perhatian lokal. Beberapa tetangga ikut bergabung dalam 'penelitian', masing-masing membawa teori dan peralatan aneh mereka sendiri. Pak RT membawa meteran listrik tua, yakin bahwa ada kebocoran energi kuantum. Seorang remaja bernama Doni membawa laptop gaming-nya, mencoba 'meretas' frekuensi got. Upaya kolektif ini hanya menghasilkan lebih banyak kebingungan dan keluhan resmi dari petugas kebersihan kota tentang penyumbatan saluran yang tidak biasa.
+
+Namun, di tengah kekacauan itu, sebuah petunjuk muncul. Hardiman, saat sedang bernostalgia dengan koleksi kaset beta-nya, menemukan sebuah catatan kecil terselip di dalam kotak kaset "Putar Otak Cari Angka" episode final. Catatan itu dari seorang teknisi stasiun TV lama, berisi keluhan tentang bagaimana manajemen membuang gulungan kabel koaksial sisa proyek siaran analog secara sembarangan di lokasi pembangunan kompleks perumahan mereka dua puluh tahun lalu karena "lebih murah daripada membayar biaya pembuangan resmi".
+
+Sebuah bola lampu imajiner (yang hemat energi, tentu saja) menyala di atas kepala Hardiman. Ia teringat bahwa kompleks perumahan mereka memang dibangun di atas lahan bekas tempat pembuangan sementara. Mungkinkah...?
+
+Dengan semangat baru, Hardiman dan Nyonya Puspita (yang kini yakin ini adalah konspirasi perusahaan kabel untuk menyiarkan iklan bawah sadar melalui got) kembali ke TKP. Kali ini, mereka membawa sekop kecil dan tekad baja. Setelah beberapa jam menggali dengan hati-hati di sekitar bibir got (dan secara tidak sengaja memotong kabel telepon tetangga), mereka menemukannya. Sekumpulan kabel koaksial tua, terendam dalam lumpur, beberapa di antaranya tampak terkikis dan terhubung secara aneh ke pipa logam saluran got itu sendiri.
+
+Ternyata, kombinasi antara kelembapan abadi, korosi logam, dan mungkin sisa-sisa energi listrik statis dari petir yang menyambar tiang lampu di dekatnya minggu lalu, telah menciptakan semacam pemancar radio/TV darurat yang sangat tidak efisien. Kabel-kabel itu, yang entah bagaimana masih menyimpan 'memori' sinyal siaran lama (seperti kaset yang merekam ulang dirinya sendiri berulang kali), memancarkan kembali fragmen-fragmen acara jadul. Air got yang keruh bertindak sebagai medium yang aneh, memodulasi dan menyebarkan gelombang lemah itu, menciptakan suara dan bahkan pantulan visual buram bagi mereka yang cukup beruntung (atau sial) untuk melihatnya pada sudut yang tepat. "Putar Otak Cari Angka" kebetulan adalah salah satu acara yang paling sering diputar ulang di stasiun TV itu, sehingga 'rekaman' di kabel tersebut paling kuat.
+
+## Akhir dari Era Siaran Selokan
+
+Penemuan itu disambut dengan reaksi beragam. Hardiman merasa sedikit kecewa karena penjelasannya ternyata begitu... teknis dan tidak melibatkan hantu presenter TV. Nyonya Puspita segera merevisi teorinya menjadi konspirasi pemerintah yang menggunakan teknologi kabel got untuk mengendalikan pikiran warga melalui nostalgia. Pak RT mencoba mengukur voltase kabel dengan lidahnya dan mendapat sengatan kecil yang membuatnya berbicara dengan aksen aneh selama sisa hari itu.
+
+Akhirnya, otoritas yang berwenang (dalam hal ini, dua petugas Dinas Pekerjaan Umum yang tampak sangat tidak tertarik) datang. Setelah mendengarkan penjelasan Hardiman yang berbelit-belit dan teori Nyonya Puspita yang semakin liar, mereka hanya mengangkat bahu, memotong kabel-kabel tua itu dengan tang besar, dan menambal lubang galian dengan semen.
+
+Sejak saat itu, saluran got di depan rumah Hardiman kembali menjadi saluran got biasa. Membosankan, berbau tidak sedap, dan sama sekali tidak menyiarkan acara kuis jadul. Hardiman kembali ke ritual teh sorenya, sesekali melirik ke arah got dengan tatapan rindu, seolah mengharapkan Mas Bambang Gelombang akan bertanya sekali lagi tentang buah berawalan huruf 'D'. Nyonya Puspita, tentu saja, sudah beralih ke teori konspirasi baru tentang mengapa harga cabai tiba-tiba naik. Kehidupan di sudut kota itu kembali normal, atau setidaknya, senormal mungkin di tempat di mana saluran got pernah menjadi stasiun televisi paling eksklusif di dunia.
+
+---
+**Illustration:** "An elderly man in a worn-out armchair on his porch, peering intently into a grimy street gutter with a comical homemade antenna made from a kitchen sieve and a broomstick. Beside him, a nosy neighbor woman with binoculars whispers conspiratorially. Faint, ghostly black-and-white images of a 70s game show host with a thick mustache seem to flicker within the murky water of the gutter. The overall mood is absurdly mundane yet mysteriously intriguing."

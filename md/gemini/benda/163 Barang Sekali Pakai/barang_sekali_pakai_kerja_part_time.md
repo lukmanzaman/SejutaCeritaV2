@@ -1,0 +1,50 @@
+# Saga Tusuk Gigi Yang Terlupakan
+
+## Babak Pertama: Di Mana Sebuah Karir Dimulai (Atau Mungkin Tidak)
+
+Ada momen-momen tertentu dalam hidup seorang manusia ketika ia merenungkan pilihan-pilihan yang telah membawanya ke titik tersebut. Bagi saya, Budi Perkasa (nama yang ironisnya diberikan oleh orang tua yang jelas memiliki ekspektasi terlalu tinggi), momen itu datang ketika saya mendapati diri saya, pada suatu Selasa sore yang lembap dan tidak bersemangat, menatap tumpukan sedotan plastik bekas seolah-olah mereka menyimpan rahasia alam semesta. Sejujurnya, mungkin memang iya, tapi saya terlalu sibuk memikirkan apakah gaji saya cukup untuk membeli mi instan rasa baru yang iklannya terus menghantui saya di sela-sela mimpi buruk tentang pekerjaan.
+
+Pekerjaan ini, oh, pekerjaan ini. Secara resmi, jabatan saya adalah "Koordinator Fase Terminal Produk Sekali Pakai". Kedengarannya penting, bukan? Seperti sesuatu yang akan Anda tulis di kartu nama jika Anda ingin orang lain menganggap Anda serius, padahal sebenarnya Anda hanya ingin mereka berhenti bertanya apa pekerjaan Anda. Kenyataannya, saya adalah seorang pekerja paruh waktu di PT Sirkulasi Abadi, sebuah entitas korporat yang namanya terdengar seperti slogan sekte lingkungan hidup yang terlalu antusias, namun beroperasi dari gudang yang lebih mirip tempat persembunyian penjahat film kelas B.
+
+Tugas saya? Menyortir sampah. Lebih tepatnya, barang-barang sekali pakai yang telah menyelesaikan tugas mulianya: sendok es krim yang pernah menyendok kebahagiaan beku, tusuk gigi yang gagah berani melawan sisa makanan membandel, dan sedotan plastik yang menjadi saksi bisu percakapan canggung di kafe-kafe. Saya harus memisahkan mereka berdasarkan... yah, berdasarkan instruksi ambigu dari supervisor saya, Pak Komet. Pak Komet adalah pria dengan tatapan mata yang bisa membuat lubang hitam merasa rendah diri dan memiliki kebiasaan menjelaskan tugas-tugas sepele dengan metafora kosmik yang membingungkan. "Ingat, Budi," katanya pada hari pertama saya, sambil menunjuk tumpukan cangkir kopi kertas, "setiap akhir adalah awal yang baru. Siklus harus terus berputar, seperti nebula yang melahirkan bintang." Saya hanya mengangguk, mencoba menyembunyikan fakta bahwa saya lebih khawatir tentang kapan jam istirahat makan siang.
+
+Satu hal yang agak aneh, selain filosofi Pak Komet dan bau gudang yang merupakan campuran unik antara plastik basi dan keputusasaan, adalah beberapa barang sekali pakai ini memiliki semacam kode numerik kecil tercetak di permukaannya. Sangat kecil, hampir tak terlihat. Mungkin nomor seri dari pabrik? Atau kode daur ulang yang sangat spesifik? Saya tidak terlalu memikirkannya. Toh, tugas saya hanya memisahkan yang berkode dari yang tidak, yang merah dari yang biru, yang bentuknya aneh dari yang... yah, kurang aneh.
+
+## Babak Kedua: Rekan Kerja, Keanehan, dan Konspirasi Sedotan
+
+Lingkungan kerja di PT Sirkulasi Abadi sama sekali tidak membantu kejernihan pikiran. Ada Ibu Ratmi, seorang wanita paruh baya yang menghabiskan waktu luangnya merajut syal dari benang yang ia pintal sendiri dari kantong plastik bekas. Hasilnya adalah syal yang kaku, tidak nyaman, dan mungkin sedikit beracun, tapi dedikasinya patut diacungi jempol (atau mungkin jari yang terbungkus plastik). Lalu ada Dodo, pemuda kurus dengan kacamata tebal yang terobsesi menghitung berapa banyak tusuk sate yang bisa ia sortir dalam satu siklus bulan purnama. Menurut perhitungannya, ada korelasi antara fase bulan dan efisiensi penyortiran tusuk sate, sebuah teori yang ia jelaskan kepada saya dengan semangat membara yang biasanya hanya dimiliki oleh ilmuwan gila atau orang yang terlalu banyak minum kopi instan murah.
+
+Saya sendiri mencoba bertahan dengan mendengarkan podcast tentang sejarah peradaban kuno, berharap menemukan inspirasi atau setidaknya distraksi dari kenyataan bahwa saya menghabiskan masa produktif saya memilah sampah orang lain. Pekerjaan ini terasa seperti lelucon kosmik yang sangat buruk. Mengapa ada perusahaan yang mau membayar orang (meskipun tidak banyak) untuk melakukan hal ini? Apa gunanya memisahkan sendok es krim rasa vanila dari rasa cokelat? Apakah ada pasar gelap untuk tusuk gigi bekas dengan ujung tertentu? Pikiran-pikiran ini berputar di kepala saya seperti sedotan di dalam gelas limun yang diaduk terlalu kencang.
+
+Kadang-kadang, di malam hari, truk-truk besar tanpa logo akan datang dan pergi dengan senyap. Mereka menurunkan karung-karung besar berisi "bahan baku" baru (baca: sampah sekali pakai dari seluruh penjuru kota) dan mengangkut karung-karung yang sudah kami sortir dengan susah payah. Ke mana perginya? Pak Komet hanya tersenyum misterius ketika saya bertanya. "Mereka melanjutkan perjalanan ke fase berikutnya, Budi. Menuju takdir siklus mereka." Jawaban yang sangat tidak membantu, tentu saja. Saya mulai curiga ini semua adalah bagian dari skema pencucian uang yang sangat rumit dan tidak efisien, atau mungkin proyek seni instalasi raksasa yang didanai oleh miliarder eksentrik.
+
+## Babak Ketiga: Ketika Sendok Es Krim Membuka Tabir Rahasia
+
+Pencerahan, atau setidaknya sesuatu yang mendekati itu, datang pada suatu malam Kamis yang gerimis. Saya sedang menyortir sekotak sendok es krim plastik bekas – varian premium dengan kode numerik yang lebih rumit – ketika tangan saya yang lelah dan kurang termotivasi menyenggol kotak itu hingga jatuh. Isinya berhamburan di lantai gudang yang kotor. Saat saya membungkuk untuk memungutnya, sebuah sendok yang malang patah menjadi dua.
+
+Dan di sinilah segalanya menjadi aneh (lebih aneh dari biasanya, maksud saya). Dari patahan sendok itu, keluar secercah cahaya biru redup yang berkedip-kedip dan suara mendesis pelan, seperti nyamuk elektronik yang sedang sekarat. Saya terpaku, menatap sendok patah itu seolah-olah ia baru saja membacakan puisi karya Shakespeare.
+
+"Ah, potensi kinetik yang dilepaskan secara prematur." Suara datar Pak Komet tiba-tiba terdengar di belakang saya. Saya hampir melompat karena kaget, menjatuhkan beberapa sendok lagi (yang untungnya tidak patah atau bersinar).
+
+Saya mengira akan dimarahi habis-habisan, atau mungkin dipecat dan dibuang ke dalam salah satu truk misterius itu. Tapi Pak Komet hanya menghela napas panjang, tatapannya menerawang ke langit-langit gudang yang penuh sarang laba-laba. "Sepertinya sudah waktunya kau tahu, Budi."
+
+Dan kemudian, di tengah aroma plastik basi dan di bawah tatapan mata Ibu Ratmi yang sedang merajut (kali ini menggunakan bungkus permen bekas), Pak Komet menjelaskan semuanya. PT Sirkulasi Abadi bukanlah perusahaan daur ulang. Gudang ini bukanlah tempat pemrosesan sampah. Dan barang-barang sekali pakai ini... oh, mereka jauh lebih dari sekadar sampah.
+
+Ternyata, kode-kode numerik kecil itu adalah pesan terenkripsi. Setiap sedotan, setiap sendok, setiap tusuk gigi bekas adalah bagian dari sistem komunikasi bawah tanah yang digunakan oleh jaringan agen rahasia global yang menyamar sebagai... yah, sebagai orang-orang yang berurusan dengan sampah. Tugas kami, para "Koordinator Fase Terminal", adalah menyortir pesan-pesan ini, mengarahkannya ke departemen yang tepat (yang disamarkan sebagai tempat sampah berbeda), sebelum akhirnya dikirim ke penerima akhir melalui truk-truk tanpa logo itu. Pekerjaan saya yang tampak remeh dan tidak berarti ternyata adalah bagian vital dari mesin spionase internasional. Menyortir sedotan bekas ternyata sama pentingnya dengan memecahkan kode Enigma, hanya saja jauh lebih lengket.
+
+## Babak Keempat: Dilema Eksistensial Seorang Penyortir Rahasia
+
+Saya berdiri di sana, tercengang. Semua keluhan saya tentang pekerjaan ini, semua rasa frustrasi saya, semua podcast sejarah yang saya dengarkan untuk melarikan diri... semuanya terasa konyol sekarang. Saya adalah roda penggerak kecil dalam mesin rahasia global! Saya... masih seorang penyortir sampah, tapi sekarang dengan *konteks*.
+
+Pak Komet, melihat kebingungan di wajah saya, menepuk bahu saya. "Kami membutuhkan orang sepertimu, Budi. Orang yang tidak banyak bertanya, tapi cukup teliti. Kami menawarkanmu posisi permanen. Kenaikan gaji sepuluh persen, tunjangan kerahasiaan, dan akses tak terbatas ke mesin kopi di ruang istirahat."
+
+Tawaran yang menggiurkan. Sepuluh persen! Dan kopi! Tapi kepala saya terasa pening. Memikirkan bahwa perdamaian dunia mungkin bergantung pada apakah saya salah memisahkan tusuk sate berkode 'Delta-Zulu-7' dengan tusuk sate berkode 'Gamma-Alpha-9' terasa terlalu berat.
+
+Saya menatap Pak Komet, lalu ke Ibu Ratmi yang sudah mulai merajut topi dari bubble wrap, lalu ke tumpukan sedotan di depan saya. "Pak," kata saya dengan suara serak, "boleh saya ambil cuti besok? Saya perlu... memproses siklus ini."
+
+Pak Komet mengangguk dengan sungguh-sungguh. "Tentu saja, Budi. Kontemplasi adalah bagian penting dari keberlanjutan."
+
+Malam itu, saya duduk di sebuah warung kopi 24 jam, menatap sedotan plastik di gelas es teh saya dengan campuran rasa hormat dan paranoia. Apakah sedotan ini membawa pesan rahasia? Haruskah saya menyimpannya? Atau menghancurkannya? Dunia tiba-tiba terasa jauh lebih rumit dan jauh lebih lengket daripada yang pernah saya bayangkan. Dan saya? Saya hanyalah Budi Perkasa, pekerja paruh waktu di garis depan perang dingin sekali pakai. Mi instan rasa baru mendadak terasa tidak penting lagi.
+
+---
+**Illustration:** "A dimly lit, absurdly large warehouse filled floor-to-ceiling with messy piles of used plastic spoons, straws, and toothpicks. In the center, a bewildered man in a cheap uniform (Budi) stares wide-eyed at a single broken plastic spoon on the floor, which is emitting a faint, comical blue glow and a tiny 'hiss' sound effect bubble. Nearby, a middle-aged woman knits with yarn made of plastic bags, ignoring the glowing spoon, while a skinny young man obsessively counts toothpicks in the background under a bare, flickering lightbulb. The overall mood is comically serious and slightly grimy."

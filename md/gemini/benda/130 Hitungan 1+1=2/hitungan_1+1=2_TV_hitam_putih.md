@@ -1,0 +1,42 @@
+# Angka Ganjil di Layar Monokrom
+
+## Ketika Dua Tak Lagi Cukup
+
+Budi Purnomo adalah pria yang hidupnya ditopang oleh kepastian absolut angka-angka. Sebagai seorang akuntan junior di firma yang entah bagaimana berhasil bertahan hidup dengan motto "Ketelitian Adalah Segalanya, Kecuali Hari Jumat Sore", Budi menganggap dunia sebagai serangkaian persamaan yang rapi. Pagi adalah 1 (kopi) + 1 (roti tawar), siang adalah 1 (nasi kotak) + 1 (es teh), dan malam adalah 1 (makan malam sederhana) + 1 (episode acara dokumenter alam di TV hitam putih warisan kakek buyutnya). Hidupnya adalah simfoni 1+1=2 yang menenangkan.
+
+Hingga suatu Selasa pagi yang sangat tidak selasa-sekali. Dimulai dari hal kecil. Tukang koran langganannya memberinya satu koran, lalu satu lagi sebagai "bonus loyalitas", namun struknya tertulis total 3 koran. Budi mencoba menjelaskan kekeliruan matematis fundamental ini, tetapi si tukang koran hanya mengedip bingung, seolah Budi baru saja mengusulkan agar matahari terbit dari barat karena lebih efisien secara aerodinamis. Kemudian, di kantor, laporan yang seharusnya berisi 1 bundel dokumen ditambah 1 bundel lagi entah bagaimana tercatat sebagai memiliki volume 2.7 bundel di sistem inventaris baru yang canggih (dan mahal).
+
+Kegelisahan Budi, yang awalnya hanya riak kecil di samudra ketenangannya, mulai tumbuh menjadi tsunami paranoia aritmatika. Puncaknya adalah ketika ia mencoba menenangkan diri di depan satu-satunya pelariannya: TV Tabung Merek 'Cahaya Abadi' model 1972. TV itu hitam putih, tentu saja, karena kakek buyutnya menganggap warna sebagai gangguan frivolitas yang tidak perlu bagi pikiran logis. Biasanya, TV itu menampilkan gambar semut berlari atau, jika beruntung, siaran ulang pertandingan catur tahun 1983. Tapi malam itu, ada yang berbeda. Di sudut kanan atas layar, di antara derau statis yang familier, tampak berkedip samar... angka '3'. Bukan bagian dari siaran. Hanya angka '3' yang menggantung, mengejek kepastian matematis Budi. Dia mencoba mengganti saluran (hanya ada dua: semut berlari dan siaran uji coba), memukul-mukul sisi TV (prosedur standar perbaikan elektronik tahun 70-an), bahkan mencabut dan memasang kembali stekernya. Angka '3' itu tetap ada, berkedip dengan irama yang mengganggu. 1+1 tidak lagi sama dengan 2 di dunianya, dan TV tuanya tampaknya setuju.
+
+## Birokrasi dan Spektrum Elektromagnetik Logika
+
+Keputusasaan membawa Budi ke tempat yang paling ditakuti oleh pikiran rasional: kantor pemerintahan. Tepatnya, Biro Standarisasi Logika dan Kenyataan (BSLK), sebuah lembaga yang keberadaannya saja sudah merupakan paradoks yang membuat kepala Budi berdenyut. Setelah melewati labirin koridor berwarna krem pucat dan mengisi formulir F-11/Logika/Dasar/Amandemen-Bis (yang membutuhkan tiga salinan dengan kertas karbon dan satu salinan ditulis dengan tinta cumi sebagai cadangan jika terjadi anomali temporal), Budi akhirnya berhadapan dengan Pak Broto.
+
+Pak Broto adalah personifikasi birokrasi tingkat lanjut. Mengenakan kemeja safari yang warnanya tidak dapat ditentukan (antara cokelat sedih dan abu-abu pasrah), ia membawa tas kerja kulit imitasi yang menggembung penuh stempel, formulir cadangan, dan buku panduan setebal batu bata berjudul "Prosedur Operasional Standar Menghadapi Penyimpangan Realitas Minor".
+
+"Jadi, Tuan Purnomo," ujar Pak Broto, menatap formulir Budi seolah itu adalah spesimen langka serangga yang berpotensi meledak. "Anda mengklaim adanya 'disrupsi aritmatika fundamental' yang termanifestasi pada perangkat audiovisual monokromatik pra-digital?"
+
+"TV saya menampilkan angka '3' aneh, Pak! Dan kemarin tukang koran bilang 1+1=3!" seru Budi, nadanya sedikit histeris.
+
+Pak Broto menghela napas panjang, suara yang menyiratkan kelelahan eksistensial menghadapi ketidakpatuhan warga terhadap hukum alam yang sudah distandarisasi. "Tuan Purnomo, apakah Anda sudah memeriksa standar emisi gelombang logika kuantum di area Anda? Sesuai Peraturan Menteri Logika No. 04/BSLK/1988, penyimpangan lebih dari 0.002 LogiHertz dapat menyebabkan interferensi minor pada persepsi numerik dasar, terutama pada individu dengan tingkat keteraturan mental di atas rata-rata."
+
+Budi hanya bisa melongo. Sementara itu, Ibu Parmi, tetangga Budi yang selalu muncul di saat yang paling tidak tepat dengan teori yang paling tidak masuk akal, tiba-tiba menyembul dari balik pintu (yang entah bagaimana tidak terkunci). "Itu pasti karena antena parabola tetangga baru yang menghadap langsung ke bulan purnama, Mas Budi! Saya baca di majalah 'Misteri & Resep Kue Kukus', itu bisa menarik energi kosmik negatif yang mengacaukan angka!"
+
+Pak Broto menatap Ibu Parmi dengan pandangan kosong, lalu kembali ke formulirnya. "Teori yang menarik, Ibu. Tapi tidak tercakup dalam Lampiran C-7: Interferensi Berbasis Astrologi dan Kuliner. Saya sarankan Anda mengisi formulir Laporan Fenomena Non-Standar Opsional, F-Optional/Misteri/Kue."
+
+## Penjelasan yang Lebih Aneh dari Masalahnya
+
+Hari berikutnya, Pak Broto datang untuk inspeksi lapangan. Dengan alat aneh yang terlihat seperti gabungan pengering rambut dan detektor logam, ia berjalan mengelilingi ruang tamu Budi. Alat itu mengeluarkan bunyi 'bip... bip... boop... bip' secara acak. "Hmm," gumam Pak Broto. "Tingkat kelogisan ruangan ini sedikit di bawah standar. Mungkin karena posisi sofa Anda. Menurut Feng Shui Birokratis Pasal 12, sofa tidak boleh menghadap langsung ke arah sumber ketidakpastian." Ia menunjuk TV hitam putih Budi. "Dan antena ini! Jelas tidak sesuai SNI 1978! Ini menggunakan kawat jemuran! Pelanggaran serius!"
+
+Saat Pak Broto sibuk menulis draf Surat Peringatan Pelanggaran Standar Antena (SPPSA-78/rev.3b), Budi, dalam keputusasaannya, mencoba mengelap debu di belakang TV tuanya. Tangannya menyentuh sesuatu yang menonjol. Sebuah amplop cokelat tua, terselip di celah panel belakang. Penasaran, ia membukanya. Isinya surat tulisan tangan kakek buyutnya.
+
+Surat itu, ditulis dengan gaya bahasa berbunga-bunga khas penemu eksentrik yang terlalu banyak minum kopi, menjelaskan bahwa 'Cahaya Abadi' bukanlah TV biasa. Itu adalah prototipe 'Kalkulator Visual Sub-Logika', sebuah perangkat yang dirancang untuk mendeteksi dan menampilkan 'resonansi ketidaklogisan' di lingkungan sekitarnya. Kakek buyut Budi terobsesi dengan gagasan bahwa hukum fisika dan matematika bisa 'sedikit melar' di tingkat lokal karena aktivitas manusia yang tidak biasa. Angka '3' yang muncul bukanlah tanda bahwa 1+1=3 secara universal, melainkan indikator bahwa ada 'gangguan logika minor' di dekatnya. Surat itu bahkan menyertakan catatan kaki: *P.S. Jika tetangga sebelah mulai bereksperimen dengan fusi dingin menggunakan blender dapur lagi, cabut saja stekernya.*
+
+Budi tertegun. Jadi, realitas tidak runtuh. Hanya saja tetangganya, Pak Slamet yang pensiunan guru fisika itu, mungkin sedang mencoba membuat penemuan besar dengan alat rumah tangga. Dan TV tuanya adalah pendeteksi keanehan itu.
+
+Dengan penuh semangat, Budi menunjukkan surat itu pada Pak Broto. Pak Broto membacanya dengan seksama, mengernyit, lalu meletakkannya kembali. "Menarik," katanya datar. "Sangat tidak relevan dengan pelanggaran standar antena." Ia mengeluarkan formulir lain dari tasnya yang tampaknya tak berdasar. "Ini, Tuan Purnomo. Formulir Pelaporan Kepemilikan Perangkat Logika Alternatif Non-Standar, PKPLA/NonReg/1970. Harus diisi rangkap lima. Dan tolong, gunakan pena warna biru standar. Bukan hitam. Hitam hanya untuk lampiran."
+
+Budi menatap TV hitam putihnya, yang sekarang hanya menampilkan semut berlari dengan tenang (rupanya eksperimen Pak Slamet sudah selesai untuk hari ini). Angka '3' itu hilang. 1+1 kembali menjadi 2. Entah bagaimana, menghadapi absurditas birokrasi terasa lebih melelahkan daripada kemungkinan runtuhnya hukum dasar aritmatika. Mungkin, pikir Budi sambil mulai mengisi formulir dengan pena biru standar, sedikit ketidaklogisan sesekali tidak apa-apa. Asal dokumentasinya benar.
+
+---
+**Illustration:** "A man in a slightly-too-tight suit (Budi) looking utterly bewildered as a stern-faced bureaucrat in a faded safari suit (Pak Broto) solemnly measures an ancient black-and-white TV set using a bizarre contraption resembling a hairdryer mixed with a metal detector and emitting random 'beep boop' lights. Papers and forms overflow from the bureaucrat's briefcase onto the floor. In the background, a nosy neighbor (Ibu Parmi) peeks through the doorway holding a magazine titled 'Misteri & Resep Kue Kukus'."

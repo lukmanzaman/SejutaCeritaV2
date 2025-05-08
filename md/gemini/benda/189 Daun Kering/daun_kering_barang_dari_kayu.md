@@ -1,0 +1,51 @@
+# Misteri Serpihan Kayu di Musim Gugur Abadi
+
+## Selamat Datang di Kehangatan Serasah yang Meragukan
+
+Namaku Barnaby Tepus, dan aku adalah anggota terbaru, sekaligus yang paling bersemangat (menurut penilaian pribadiku yang sangat objektif), dari sebuah perkumpulan eksklusif nan tercerahkan yang dikenal sebagai Kultus Serasah Suci. Markas besar kami, yang dengan penuh kerendahan hati kami sebut Kuil Kayu Lapuk, berdiri dengan gagah (atau setidaknya, dengan kemiringan yang mengkhawatirkan) di tengah hutan yang memiliki anomali meteorologis yang sangat spesifik: daun-daunnya berguguran sepanjang tahun. Ya, bahkan di puncaknya musim semi ketika pohon lain sibuk memamerkan tunas hijau norak mereka, pohon-pohon di sekitar kuil kami dengan setia menggugurkan daun-daun kering berwarna cokelat keemasan yang indah. Agnes Cendana, Pemimpin Agung kami yang karismatik—dengan tatapan mata yang kadang terasa menembus dompetmu—menyatakan ini adalah bukti nyata restu alam semesta terhadap filosofi kami. Aku pribadi menduga ini lebih berkaitan dengan sistem irigasi yang rusak parah, tapi siapa aku berani membantah kebijaksanaan daun?
+
+Kuil itu sendiri adalah sebuah mahakarya arsitektur kayu yang… unik. Dibangun seluruhnya dari berbagai jenis kayu—ada jati sisa perabotan lama, mahoni bekas kusen jendela, bahkan beberapa potongan kayu lapis dari proyek DIY yang gagal—bangunan ini mengeluarkan bunyi derit dan kertak yang konstan, yang oleh Agnes disebut sebagai "bisikan arwah kayu". Pak Warto Mahoni, penjaga kuil kami yang merangkap sebagai tukang kayu semi-pensiunan dengan ekspresi wajah permanen seolah baru saja menelan paku payung, punya teori lain yang melibatkan rayap dan fondasi yang ambles, tapi detil teknis seperti itu hanya akan mengganggu pencapaian pencerahan serasah kami.
+
+Ritual pagi kami melibatkan berkumpul di Aula Guguran Utama, meniup debu dengan penuh hormat dari tumpukan daun kering pilihan, dan mendengarkan ceramah Agnes tentang "Energi Kinetik Kerontang" atau "Makna Filosofis di Balik Serat Kayu Sengon". Puncak dari semua ini, permata di mahkota keyakinan kami, adalah Daun Abadi—selembar daun maple kering sempurna yang konon tidak pernah rapuh, tidak pernah berubah warna, dan dijaga dalam sebuah kotak kayu khusus di altar utama. Daun itu adalah simbol keabadian dalam kefanaan, atau semacam itulah. Jujur saja, penjelasannya agak rumit dan melibatkan diagram alir yang membingungkan.
+
+## Krisis Kering Kerontang dan Komite yang Kikuk
+
+Suatu pagi yang cerah dan berderit seperti biasanya, suasana khusyuk kami pecah bukan oleh suara kayu lapuk, melainkan oleh jeritan melengking Agnes Cendana. "Hilang! Daun Abadi… hilang!"
+
+Kepanikan massal yang terjadi selanjutnya lebih mirip adegan komedi slapstick daripada krisis spiritual. Anggota kultus berlarian tak tentu arah, beberapa menabrak pilar kayu (yang membalas dengan menjatuhkan serpihan), yang lain mencoba 'merasakan' keberadaan Daun Abadi dengan memejamkan mata dan bergumam mantra tak jelas. Agnes, dengan sigap (setelah hampir pingsan ke tumpukan daun), segera membentuk "Komite Investigasi Kehilangan Serpihan Suci" atau KIKSS. Tentu saja, seperti semua komite yang dibentuk dalam kepanikan, KIKSS lebih banyak menghasilkan rapat darurat dan memo internal yang ditulis di belakang pamflet kultus daripada hasil nyata.
+
+Aku, sebagai anggota termuda dan paling naif—maksudku, paling *optimis*—ditugaskan untuk mewawancarai para saksi potensial. Ini terbukti lebih sulit dari yang dibayangkan, karena semua orang mengaku melihat sesuatu yang mencurigakan, tetapi detailnya sangat bervariasi. Ada yang yakin melihat kilatan cahaya aneh di dekat altar (kemungkinan pantulan dari kacamata tebal anggota lain), ada yang mendengar suara "langkah kaki kayu" (kemungkinan besar Pak Warto sedang memperbaiki kursi reyot lagi), dan ada yang bersumpah mencium aroma "konspirasi pinus".
+
+Kecurigaan tak terhindarkan jatuh pada Pak Warto. Dia satu-satunya yang punya akses penuh ke seluruh kuil, dia tampak paling tidak peduli dengan hilangnya Daun Abadi (ekspresi menelan paku payungnya tidak berubah sedikit pun), dan dia sering bergumam tentang "kayu murahan" di dekat altar. "Kotak pinus itu," gerutunya suatu kali padaku sambil menunjuk ke arah altar beberapa minggu lalu, "lebih cocok buat peti mati hamster daripada nyimpen daun keramat. Ck." Saat itu aku mengabaikannya sebagai keluhan khas seorang perfeksionis kayu. Sekarang, kata-katanya terdengar… signifikan.
+
+Dialog antar anggota KIKSS menjadi semakin absurd. "Mungkin Daun Abadi memutuskan untuk mencapai pencerahan lebih tinggi dan menguap begitu saja?" usul seorang anggota. "Atau diculik oleh Kultus Batu Kerikil di seberang lembah sebagai balas dendam atas insiden rebutan lahan parkir tahun lalu?" timpal yang lain. Agnes sendiri sibuk merancang ritual baru: "Tarian Pemanggil Serasah yang Hilang", yang melibatkan gerakan-gerakan aneh meniru daun jatuh tertiup angin dan banyak sekali properti ranting kayu.
+
+## Investigasi di Antara Serbuk Gergaji dan Skeptisisme
+
+Aku memutuskan untuk melakukan investigasi versiku sendiri, yang sebagian besar melibatkan berjalan mondar-mandir di sekitar altar sambil mencoba 'berkomunikasi' dengan lantai kayu. "Wahai papan jati yang bijaksana," bisikku pada lantai, "apakah kau melihat sesuatu yang janggal?" Lantai hanya menjawab dengan deritan panjang yang bisa berarti apa saja dari "Ya, aku melihat pencurinya!" hingga "Tolong panggil pembasmi rayap."
+
+Di dekat tempat kotak Daun Abadi seharusnya berada, aku menemukan sesuatu yang menarik: tumpukan kecil serbuk kayu yang anehnya halus dan berwarna pucat, tidak seperti serbuk kayu mahoni atau jati yang biasa dihasilkan Pak Warto. Baunya juga samar-samar seperti… pinus murah. Aku menyimpannya dalam amplop bekas tagihan listrik sebagai 'barang bukti A'.
+
+Sementara itu, Agnes semakin gencar mengalihkan perhatian. Ia mengumumkan "Pekan Meditasi Serbuk Gergaji", di mana kami semua diminta duduk bersila dan menghirup aroma kayu sambil membayangkan Daun Abadi kembali. Hasilnya adalah beberapa anggota bersin-bersin hebat dan satu orang mengklaim melihat visi Daun Abadi sedang berlibur di pantai (yang langsung dibantah Agnes sebagai "halusinasi akibat kurang serat daun"). Pak Warto tampak semakin gelisah, sering terlihat memeriksa sudut-sudut kuil dengan senter dan menyemprotkan cairan berbau aneh dari kaleng logam. Tapi ketika ditanya, dia hanya bergumam, "Perawatan rutin. Kayu butuh perhatian, tahu."
+
+## Kebenaran yang Remah dan Pengakuan yang Canggung
+
+Pencerahan datang bukan dari meditasi atau bisikan kayu, melainkan dari sebuah kecelakaan bodoh. Saat mencoba membantu Pak Warto memindahkan lemari arsip kultus (yang sebagian besar berisi kwitansi donasi dan resep kue daun kering), aku tersandung akar pohon yang menembus lantai (lagi-lagi, fitur arsitektur unik kuil kami) dan jatuh menabrak dinding belakang altar. Sebuah panel kayu lapis yang longgar terlepas, memperlihatkan rongga gelap di baliknya. Dan di sana, di antara sarang laba-laba dan debu purba, tergeletak sisa-sisa mengenaskan dari sebuah kotak kayu pinus murahan. Hancur lebur, penuh lubang kecil, dan dikelilingi oleh serbuk kayu halus yang sama persis dengan 'barang bukti A'.
+
+Dengan hati berdebar (dan lutut memar), aku mengkonfrontasi Agnes, menyodorkan serpihan kotak itu padanya. Ekspresi wajahnya berubah dari guru spiritual bijak menjadi anak kecil yang ketahuan mencuri permen.
+
+"Ah… itu…" gagapnya, menghindari tatapanku. Setelah beberapa saat hening yang diisi suara deritan kuil yang semakin keras, dia akhirnya mengaku. "Baiklah, baiklah! Daun Abadi… itu… agak… rapuh." Ternyata, 'Daun Abadi' yang legendaris itu sudah lama berubah menjadi debu halus. Penyebabnya? Bukan kekuatan mistis atau pencurian antar-kultus, melainkan serangan rayap ganas yang berpesta pora di dalam kotak kayu pinus murahan yang dibeli Agnes saat ada diskon besar-besaran di toko bangunan lokal, mengabaikan peringatan Pak Warto. Dia terlalu malu untuk mengakui kesalahannya dan memilih mengarang cerita kehilangan untuk menjaga moral anggota kultus (dan aliran donasi).
+
+"Jadi… Pak Warto?" tanyaku.
+"Oh, Warto tahu," desah Agnes. "Dia tahu rayapnya sudah menyebar. Kegelisahannya bukan karena daun itu, tapi karena dia takut seluruh kuil ini akan runtuh menimpa kita semua!"
+
+## Epilog Beraroma Lapuk dan Transformasi Spiritual (Kayu)
+
+Anehnya, pengungkapan ini tidak menghancurkan Kultus Serasah Suci. Agnes, dengan kelihaian seorang politisi ulung, segera memutarbalikkan situasi. "Saudara-saudari,"umumnya dalam pertemuan darurat berikutnya, "Daun Abadi tidak hilang! Ia telah mencapai *transendensi*! Kehancurannya menjadi debu adalah simbol tertinggi dari kefanaan materi! Kotak pinus itu adalah katalisator kosmik! Rayap adalah agen transformasi ilahi!"
+
+Dan entah bagaimana, semua orang percaya. Atau setidaknya, mereka berpura-pura percaya karena alternatifnya (mengakui bahwa mereka telah memuja debu rayap selama bertahun-tahun) terlalu memalukan. Kultus kini berfokus pada pemujaan "Ketiadaan Esensi Daun" dan "Makna Spiritual di Balik Invasi Termitidae".
+
+Aku sendiri mulai sedikit mempertanyakan pilihan karir spiritualku. Sementara Agnes memimpin "Meditasi Menerima Keruntuhan Struktur", aku sering melihat Pak Warto di sudut kuil, sibuk menyemprot cairan anti-rayap dengan ekspresi pasrah, bergumam tentang relativitas kebodohan dan pentingnya kayu jati asli. Kuil Kayu Lapuk itu sendiri terus berderit, bergoyang, dan perlahan tapi pasti, mulai ambruk dimakan rayap. Para anggota kultus menyebutnya "proses dekonstruksi menuju pencerahan arsitektural". Aku menyebutnya menunggu waktu yang tepat untuk mencari perkumpulan baru. Mungkin Kultus Batu Kerikil tidak seburuk itu. Setidaknya batu tidak dimakan rayap. Semoga saja.
+
+---
+**Illustration:** "A group of eccentric people in robes standing inside a ridiculously dilapidated wooden temple that is visibly crumbling and infested with cartoonish termites, looking confusedly at a charismatic leader gesturing wildly towards an empty pedestal littered with wood dust, while an old janitor in the background sprays insecticide with a look of utter resignation. The overall mood is absurdly cheerful despite the structural collapse."

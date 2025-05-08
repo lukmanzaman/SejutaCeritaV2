@@ -1,0 +1,44 @@
+# Atlas Ajaib Penyembuh Awam
+
+## Di Mana Harapan Dicetak dengan Tinta Murah
+
+Penerbit Mandraguna Pustaka bukanlah jenis tempat yang akan Anda temukan di peta wisata sastra. Terletak di sebuah ruko yang terjepit di antara toko reparasi AC dan warung makan yang spesialisasinya adalah "apa saja yang tersisa kemarin", Mandraguna Pustaka lebih dikenal karena kemampuannya bertahan hidup secara finansial daripada kontribusinya pada khazanah literasi nasional. Kepala editornya, Barnabas Rempala, adalah seorang pria yang tampak seolah-olah beban ekspektasi dunia (dan tagihan listrik kantor) bertumpu seluruhnya di pundaknya yang sedikit membungkuk.
+
+Suatu Selasa pagi yang sama kelabunya dengan prospek penjualan buku terbaru mereka ("Memahami Pola Migrasi Kecoa Urban: Sebuah Studi Kasus Lorong Belakang"), Barnabas menemukan sebuah naskah tak diundang di tumpukan suratnya. Judulnya bombastis: "Sehat Sentosa Berkat Goresan Tinta: Panduan Visual Mengatasi Aneka Rupa Keluhan Fana". Pengarangnya anonim, hanya mencantumkan nama samaran "Agus Gores". Isinya, terus terang saja, mengerikan. Ilustrasinya tampak seperti dibuat oleh seseorang yang baru pertama kali memegang pensil warna, mungkin sambil naik roller coaster. Gambar matahari terlihat seperti telur ceplok yang gagal, pohon menyerupai brokoli yang depresi, dan sosok manusia digambarkan dengan proporsi yang akan membuat anatomi dasar menangis.
+
+"Ini sampah," gumam Barnabas, siap melemparkannya ke keranjang daur ulang yang sudah penuh dengan naskah-naskah serupa. Namun, sesuatu menahannya. Mungkin keputusasaan murni. Mungkin deskripsi di halaman pertama yang menjanjikan bahwa menatap gambar tertentu bisa menyembuhkan "rasa pegal akibat terlalu lama duduk meratapi nasib". Dengan iseng, Barnabas menatap gambar kursi goyang yang miring secara mustahil. Anehnya, rasa kaku di lehernya—pendamping setianya selama bertahun-tahun—terasa sedikit berkurang. "Kebetulan," pikirnya, "Atau mungkin kafein dari kopi tadi pagi akhirnya bekerja."
+
+Namun, karena Mandraguna Pustaka sedang sangat membutuhkan sesuatu—apa saja—untuk dicetak selain brosur keluhan pelanggan, Barnabas, dalam sebuah momen kelemahan iman atau kelebihan optimisme (sulit dibedakan akhir-akhir ini), memutuskan untuk menerbitkan buku tersebut dalam oplah kecil. Sangat kecil. Cukup untuk memenuhi rak "Diskon Kilat/Beli Satu Gratis Kekecewaan" di sudut kantor.
+
+## Fenomena Goresan Absurd
+
+Apa yang terjadi selanjutnya sama sekali tidak terduga, terutama oleh Barnabas. Entah bagaimana, beberapa salinan "Sehat Sentosa Berkat Goresan Tinta" lolos ke alam liar. Mulai muncul bisik-bisik di forum daring obskur dan grup percakapan ibu-ibu kompleks. Orang-orang mengklaim hal-hal aneh. Seorang wanita bersumpah bahwa setelah menatap ilustrasi awan berbentuk seperti kentang rebus selama sepuluh menit sehari, alergi debunya yang kronis mereda. Seorang pria paruh baya melaporkan bahwa gambar sepeda roda tiga yang rodanya penyok membantunya mengatasi insomnia yang disebabkan oleh kecemasan tentang cicilan rumah.
+
+Klaim paling aneh datang dari seorang remaja bernama Budi, yang mengaku bahwa menatap gambar kucing jingga dengan mata juling (halaman 23) secara signifikan meningkatkan kemampuannya dalam permainan video menembak daring. "Entah bagaimana, fokus saya jadi lebih tajam," katanya dalam sebuah wawancara blog yang meragukan. "Dan refleks saya... wow. Mungkin karena kucing itu mengingatkan saya untuk tidak pernah meremehkan lawan yang tampak konyol."
+
+Barnabas awalnya skeptis, lalu bingung, kemudian panik secara terkendali. Telepon di kantor mulai berdering lebih sering, dan bukan hanya dari penagih utang. Toko buku—toko buku sungguhan!—mulai memesan. "Atlas Ajaib Penyembuh Awam", begitu media menjulukinya (karena judul aslinya terlalu panjang dan agak menyedihkan), menjadi fenomena kultural kecil-kecilan.
+
+Para ahli mencoba menjelaskan. Psikolog berbicara tentang kekuatan sugesti. Dokter mengangkat bahu dan menggumamkan sesuatu tentang efek plasebo yang luar biasa. Ahli seni, ketika ditunjukkan ilustrasinya, hanya bisa menggelengkan kepala dan menyarankan terapi bagi sang ilustrator. Beberapa pesaing mencoba meniru: mereka merilis buku serupa dengan ilustrasi yang jauh lebih baik, bahkan ada yang menggunakan tinta beraroma lavender atau kertas daur ulang yang diberkati oleh dukun lokal. Semuanya gagal total. Hanya goresan canggung Agus Gores yang tampaknya memiliki "kekuatan".
+
+Barnabas, kini sedikit lebih bersemangat (dan sedikit lebih bingung), mencoba menghubungi Agus Gores melalui alamat email yang tertera di naskah asli. Balasannya singkat dan penuh teka-teki: "Seni adalah misteri. Biarkan goresan berbicara." Barnabas curiga "Agus Gores" bahkan bukan nama asli, mungkin hanya moniker yang dipilih secara acak dari buku telepon.
+
+## Misteri di Balik Tinta dan Keyakinan
+
+Investigasi lebih lanjut (yang sebagian besar terdiri dari Barnabas bertanya-tanya dengan cemas di mejanya) tidak menghasilkan apa-apa. Analisis kimia tinta dan kertas tidak menunjukkan anomali. Tidak ada pesan subliminal, tidak ada frekuensi ultrasonik tersembunyi. Buku itu hanyalah kertas dan tinta biasa, dengan ilustrasi yang luar biasa buruk.
+
+Di tengah puncak popularitas buku tersebut, sebuah acara bincang-bincang televisi pagi mengundang beberapa "pasien" yang telah "sembuh". Salah satunya adalah Nyonya Dahlia, yang mengklaim gambar teko teh (yang lebih mirip alien bermata satu) telah menyembuhkan migrain menahunnya. "Setiap kali sakit kepala datang," jelasnya dengan sungguh-sungguh, "Saya hanya perlu memandang lekukan aneh di gagangnya, dan *poof*! Sakitnya hilang. Lebih cepat dari obat pereda nyeri!"
+
+Di segmen yang sama, seorang ahli saraf mencoba menjelaskan fenomena plasebo. "Otak kita adalah organ yang luar biasa," katanya, sambil menunjuk grafik otak berwarna-warni yang ironisnya jauh lebih artistik daripada ilustrasi di buku Agus Gores. "Keyakinan yang kuat, bahkan pada sesuatu yang tampak tidak masuk akal seperti gambar ini, dapat memicu pelepasan endorfin dan perubahan neurokimia lainnya yang secara nyata mengurangi persepsi nyeri atau gejala lain."
+
+Barnabas menonton acara itu dari kantornya, merasa campuran antara kemenangan dan penipuan. Apakah dia seorang penerbit visioner yang menemukan bentuk terapi baru, atau hanya penjual minyak ular paling beruntung di abad ini? Dia tidak yakin mana yang lebih buruk.
+
+Kebenaran, seperti sering kali terjadi, jauh lebih banal dan sedikit menyedihkan. Suatu hari, seorang jurnalis investigasi yang gigih (atau mungkin hanya kurang kerjaan) berhasil melacak identitas asli "Agus Gores". Dia bukanlah seorang seniman mistik atau penyembuh alternatif. Dia adalah Agus Santoso, seorang akuntan pensiunan yang tinggal di pinggiran kota, yang hobi menggambar sebagai cara mengatasi kebosanannya.
+
+Ketika diwawancarai, Pak Agus tampak sama bingungnya dengan orang lain. "Saya hanya menggambar apa yang saya rasakan," katanya polos. "Waktu itu punggung saya sakit, jadi saya coba gambar kursi yang nyaman. Lalu saya sulit tidur, jadi saya gambar sepeda roda tiga... entah kenapa sepeda roda tiga. Kepala saya pusing lihat tagihan, jadi saya gambar teko teh." Ternyata, dia mengirim naskah itu ke puluhan penerbit tanpa harapan apa pun, hanya iseng.
+
+Tidak ada kekuatan magis. Tidak ada konspirasi tinta. Buku itu bekerja karena kombinasi sempurna antara keputusasaan kolektif, kekuatan sugesti yang luar biasa, dan ilustrasi yang begitu buruk sehingga orang *ingin* percaya ada makna tersembunyi di baliknya. Mereka mengisi kekosongan artistik dengan harapan mereka sendiri. Itu adalah efek plasebo yang didukung oleh estetika yang meragukan.
+
+Fenomena "Atlas Ajaib Penyembuh Awam" akhirnya mereda, digantikan oleh tren kesehatan berikutnya (sesuatu tentang minum air rendaman batu kristal, Barnabas tidak terlalu memperhatikan). Mandraguna Pustaka kembali ke ketidakjelasan yang nyaman, meskipun sedikit lebih kaya. Barnabas Rempala, kembali ke kursinya yang sedikit kaku, menatap tumpukan naskah baru. Di paling atas, sebuah proposal berjudul: "Terapi Warna melalui Pola Keramik Kamar Mandi Jadul". Dia menghela napas. Mungkin ini bisa berhasil.
+
+---
+**Illustration:** "A chaotic scene inside a small, cluttered publishing office. The editor, Barnabas Rempala, a stressed man in a slightly rumpled suit, is staring wide-eyed at a ridiculously poorly drawn picture book titled 'Sehat Sentosa Berkat Goresan Tinta'. Around him, phones are ringing off the hook, piles of the book are stacked precariously, and outside the window, a small crowd of hopeful people are holding copies of the book and staring intently at its pages, some looking blissfully cured, others just confused. The art style should be slightly cartoonish and exaggerated, capturing the absurdity."

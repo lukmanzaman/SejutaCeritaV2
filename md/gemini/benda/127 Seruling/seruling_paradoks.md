@@ -1,0 +1,44 @@
+# Melodi yang Seharusnya Tidak Ada
+
+## Sebuah Instrumen yang Membingungkan Secara Konseptual
+
+Bambang Sujarwo bukanlah musisi yang buruk. Sebenarnya, itu tidak sepenuhnya benar. Dia *adalah* musisi yang buruk, setidaknya dalam konteks orkestra simfoni kota kecil Klaten Utara yang memiliki standar... fleksibel. Posisi Bambang sebagai peniup seruling ketiga (dari total tiga) lebih dikarenakan ayahnya adalah donatur utama seragam baru orkestra (yang berwarna kuning kenari yang menyilaukan mata dan terbuat dari bahan yang mencurigakan mudah terbakar) daripada bakat musiknya yang, jika boleh jujur, setara dengan kucing yang mencoba membuka kaleng sarden dengan cakarnya.
+
+Namun, kehidupan Bambang yang penuh nada sumbang berubah drastis ketika dia, dalam sebuah transaksi yang melibatkan kebingungan total di pasar loak mingguan dan sejumlah uang yang secara retrospektif terlalu banyak, menjadi pemilik sebuah seruling. Bukan sembarang seruling. Seruling ini terbuat dari logam yang tidak dikenal, terasa dingin aneh saat disentuh bahkan di tengah hari bolong Klaten yang terkenal gerah, dan memiliki ukiran yang tampak seperti instruksi perakitan perabotan IKEA yang diterjemahkan bolak-balik melalui lima bahasa berbeda menggunakan perangkat lunak beta.
+
+Keanehan sesungguhnya baru muncul ketika Bambang mencoba memainkannya. Ketika dia meniup dengan segenap (sedikit) kemampuannya, yang keluar hanyalah desisan udara yang menyedihkan, seperti hamster yang sedang asma. Tapi, ketika dia secara tidak sengaja menyenggolnya saat mencoba meraih keripik singkong di sesi latihan, seruling itu mengeluarkan nada yang begitu murni, begitu indah, begitu... *ada*, sehingga Maestro Sardjono, sang konduktor berambut lebat yang emosinya serapuh gelas kristal di tengah gempa, menjatuhkan tongkatnya dan menatap Bambang dengan ekspresi campuran antara takjub dan curiga bahwa Bambang diam-diam menelan pemutar MP3.
+
+Inilah paradoks Seruling Bambang: ia hanya berbunyi ketika pemiliknya *tidak* berniat memainkannya. Semakin keras Bambang mencoba menghasilkan nada, semakin hening seruling itu. Semakin dia melamun tentang cicilan motor atau bertanya-tanya apakah warung soto di ujung jalan sudah buka, semakin besar kemungkinan seruling itu akan, secara spontan, menghasilkan simfoni singkat yang membuat para malaikat (jika mereka kebetulan sedang mendengarkan di Klaten Utara) merasa sedikit minder.
+
+## Kekacauan Harmonis yang Tak Terhindarkan
+
+Penemuan ini, tentu saja, menyebabkan kekacauan absolut di Orkestra Simfoni Klaten Utara. Latihan menjadi ajang perjudian sonik. Maestro Sardjono menghabiskan sebagian besar waktunya mencoba *mencegah* Bambang bermain, sambil secara bersamaan berharap Bambang secara tidak sengaja akan menghasilkan sesuatu yang layak didengar di antara bagian klarinet yang melengking dan dentuman timpani yang selalu salah ketukan.
+
+"Bambang!" bentak Maestro Sardjono pada suatu latihan yang sangat menegangkan, keringat membasahi kerah kuning kenarinya. "Untuk kesekian kalinya, fokuslah pada ketidakfokusanmu! Pikirkan hal lain! Pikirkan pajak! Pikirkan eks... eh, pikirkan tentang cucian yang belum dijemur!"
+
+Bambang, yang sedang berusaha keras *tidak* memikirkan tentang meniup serulingnya, malah secara tidak sengaja memikirkan betapa anehnya instruksi itu, yang mengakibatkan serulingnya mengeluarkan serangkaian nada minor yang terdengar mencurigakan mirip lagu tema serial detektif tahun 80-an.
+
+Fenomena ini menarik perhatian Profesor Arifin, kepala departemen Filsafat Lokal Universitas Klaten Utara (sebuah departemen yang terdiri dari dirinya sendiri dan seorang mahasiswa paruh waktu yang lebih tertarik pada harga kedelai). Profesor Arifin mendeklarasikan Seruling Bambang sebagai "Manifestasi Fisik dari Paradoks Intensi dan Non-Intensi dalam Konteks Akustik Arbitrer". Dia mulai menulis makalah setebal batu bata tentang hal itu, yang sebagian besar berisi diagram alir yang membingungkan dan catatan kaki yang lebih panjang dari teks utamanya.
+
+"Ini membuktikan," Profesor Arifin menjelaskan dengan antusias kepada siapa saja yang kurang beruntung berada dalam jangkauan pendengarannya, "bahwa tindakan sadar untuk *menciptakan* justru menghalangi penciptaan itu sendiri! Sama seperti mencoba menangkap sabun basah di kamar mandi! Semakin keras kau mencoba, semakin ia lolos!" Argumennya kehilangan sedikit momentum ketika dia sendiri terpeleset genangan air hujan di depan balai kota saat mencoba mendemonstrasikan poinnya menggunakan sepotong sabun sungguhan.
+
+## Usaha yang Sia-sia untuk Memahami yang Tidak Bisa Dipahami
+
+Ibu Tuti, ketua Komite Seni dan Hiburan (dan Gosip) Kota Klaten Utara, melihat potensi. Bukan potensi artistik, tentu saja, tetapi potensi publisitas dan, yang lebih penting, potensi dana hibah. Dia membayangkan tajuk utama: "Klaten Utara: Rumah bagi Keajaiban Musik yang Secara Konseptual Mustahil!"
+
+Dia mengatur sebuah konser khusus. "Konser Seruling Paradoks!" begitu bunyi posternya, yang menampilkan foto Bambang yang tampak sangat bingung memegang serulingnya seolah-olah itu adalah belut listrik. Tiket terjual habis, sebagian besar karena penasaran, sebagian lagi karena kesalahan cetak yang membuatnya terlihat seperti konser diskon grup musik dangdut terkenal.
+
+Malam konser adalah bencana yang spektakuler. Di bawah tatapan ratusan pasang mata, tekanan untuk *tidak* bermain menjadi begitu kuat bagi Bambang sehingga seruling itu membisu seperti batu. Satu-satunya suara yang dihasilkannya adalah ketika Bambang, karena gugup, menjatuhkannya dengan bunyi 'klang' yang menyedihkan di lantai panggung. Penonton kecewa. Profesor Arifin mencatat dengan penuh semangat di buku catatannya. Maestro Sardjono terlihat seperti akan segera mengadopsi gaya hidup pertapa di gunung terdekat.
+
+Namun, saat Bambang membungkuk untuk mengambil serulingnya, pikirannya benar-benar kosong dari musik. Dia hanya memikirkan betapa memalukannya ini, dan betapa dia berharap bisa menghilang begitu saja, mungkin ke dimensi lain di mana seruling berperilaku normal. Dan tepat pada saat itulah, saat sentuhan jarinya yang gemetar menyentuh logam dingin itu tanpa niat musikal sedikit pun, seruling itu meledak dalam melodi yang paling surgawi, paling rumit, paling menakjubkan yang pernah terdengar di Klaten Utara. Nada-nada itu mengisi aula, memantul dari dinding, dan tampaknya menata ulang molekul udara menjadi sesuatu yang lebih baik. Itu berlangsung selama tiga puluh detik yang gemilang, lalu berhenti tiba-tiba saat Bambang menyadari apa yang sedang terjadi dan panik.
+
+Penonton terdiam sesaat, lalu meledak dalam tepuk tangan meriah, meskipun tidak ada yang yakin apa yang baru saja mereka saksikan atau apakah itu benar-benar terjadi.
+
+## Sebuah Kesimpulan yang Tidak Memuaskan Seperti Biasanya
+
+Kehidupan setelah konser tidak banyak berubah, hanya sedikit lebih aneh. Bambang tetap menjadi peniup seruling ketiga yang buruk, tetapi sekarang dengan reputasi tambahan sebagai penyihir musik yang tidak disengaja. Profesor Arifin menerbitkan makalahnya, yang segera dilupakan kecuali oleh pustakawan universitas yang menggunakannya untuk mengganjal pintu. Maestro Sardjono mengembangkan kedutan mata permanen. Ibu Tuti berhasil mendapatkan dana hibah kecil, yang sebagian besar digunakan untuk membeli tirai baru untuk balai kota.
+
+Seruling itu sendiri tetap menjadi misteri. Tidak ada yang tahu dari mana asalnya atau mengapa ia berperilaku seperti itu. Satu-satunya petunjuk datang dari sebuah detail kecil yang hampir semua orang abaikan: kebiasaan Bambang mengetuk-ngetukkan jarinya tanpa sadar pada seruling ketika dia sedang gugup atau bosan, sebuah ritme ketukan yang entah bagaimana, melalui mekanisme fisika akustik yang hanya bisa dipahami oleh insinyur suara yang sangat bosan atau sangat brilian, beresonansi dengan struktur internal seruling yang aneh itu. Tapi penjelasan ini terlalu masuk akal, terlalu membosankan. Jauh lebih menarik untuk percaya pada paradoks. Dan di Klaten Utara, hal-hal yang menarik, meskipun membingungkan, selalu lebih disukai daripada kebenaran yang membosankan. Bambang, sang maestro ketidaksengajaan, terus meniup (atau tidak meniup) serulingnya, menghasilkan keheningan yang paling fasih dan melodi yang paling tidak terduga di kota itu.
+
+---
+**Illustration:** "A bewildered man in a comically bright yellow canary suit holding a strange metallic flute upside down, looking utterly confused as musical notes magically float *away* from the flute towards a single, bored-looking cat sitting in an otherwise empty concert hall audience seat, while a disheveled conductor in the background throws his hands up in despair. The style should be cartoonish and absurd."

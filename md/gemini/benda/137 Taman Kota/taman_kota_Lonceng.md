@@ -1,0 +1,112 @@
+# Dentang Tak Lazim di Pusat Ketenangan Semu
+
+Taman Harmoni Abstrak di Kota Kembang Sepatu Merah Jambu biasanya adalah sebuah oasis ketenangan—atau setidaknya, versi ketenangan yang bisa diharapkan dari sepetak tanah yang terjepit di antara pabrik kerupuk udang super-krispi dan sekolah kursus meniup peluit. Namun, ketenangan relatif ini telah diguncang selama seminggu terakhir oleh tingkah Lonceng Agung Kebijaksanaan Semu, sebuah monumen perunggu raksasa yang tiba-tiba memutuskan untuk berdentang di luar jadwal, dengan ritme yang tampaknya terinspirasi oleh seekor kecoa yang sedang panik. Dentangan tak menentu ini mulai menimbulkan efek samping aneh di sekitar taman, dan penduduk kota mulai mengembangkan teori-teori yang semakin liar, sementara penjaga taman yang berdedikasi, Pak Tejo, berusaha memahami—atau setidaknya, mengabaikan—kekacauan akustik tersebut.
+
+## ## Keributan Pagi yang Tidak Terjadwal
+
+Pagi itu dimulai seperti biasa, kecuali tidak sama sekali. Pukul 06:17, tepat ketika matahari mulai mengintip malu-malu dari balik gedung apartemen "Puri Impian Vertikal", Lonceng Agung Kebijaksanaan Semu berdentang tiga kali cepat, disusul jeda panjang, lalu satu dentangan lemah yang terdengar seperti permintaan maaf. Di warung kopi seberang taman, susu dalam beberapa cangkir dilaporkan sedikit lebih cepat mengental dari biasanya. Di rumah-rumah sekitar, beberapa pasang kaus kaki yang baru dicuci ditemukan telah bertukar pasangan secara misterius di dalam laci.
+
+Pak Tejo, penjaga Taman Harmoni Abstrak yang telah mengabdi selama dua puluh tiga tahun dan empat bulan (dia sangat detail soal ini), sedang melakukan inspeksi rutin pada bangku taman nomor tujuh—bangku favoritnya karena memiliki sudut kemiringan yang sempurna untuk mengamati pola awan cumulus yang menyerupai tape singkong. Telinganya yang terlatih langsung menangkap anomali dentangan itu. "Ah, mulai lagi dia," gumamnya sambil menghela napas. Ia mengeluarkan buku catatan kecilnya dan menulis: *06:17 - Dentang Tak Sinkron (Pola: cepat-cepat-cepat, jeda signifikan, lemah). Kemungkinan korelasi: Kopi Pak Amat sedikit menggumpal.*
+
+Di sudut lain taman, dekat petak bunga anyelir yang sedang mogok berbunga, Ibu Ratmi sedang asyik merajut. Bukan syal atau topi biasa, tentu saja. Ibu Ratmi adalah spesialis merajut benda-benda untuk objek non-manusia. Pagi itu, targetnya adalah patung perunggu seorang penyair lokal yang terlupakan, yang menurut Ibu Ratmi tampak kedinginan di bagian lututnya. Dentangan lonceng tak membuatnya kaget. Ia hanya bergumam, "Oh, Lonceng lagi cari perhatian. Mungkin dia iri dengan penghangat lutut baru Pak Penyair."
+
+Di atas semua itu, melayang dengan angkuh seekor merpati yang dikenal di kalangan fauna taman sebagai Si Jambul Mohawk. Bukan nama resmi, tentu saja, tapi jambul abu-abunya yang berdiri tegak memang mengingatkan pada gaya rambut punk tahun 80-an. Si Jambul Mohawk terkenal karena ketertarikannya pada benda-benda berkilau dan kemampuannya melakukan manuver udara akrobatik untuk mencuri keripik kentang dari pengunjung yang lengah. Pagi itu, ia tampak mengamati puncak menara lonceng dengan minat yang tidak biasa, matanya yang kecil berkedip-kedip menangkap kilatan cahaya matahari pada permukaan perunggu.
+
+Pak Tejo melanjutkan patrolinya, melewati kolam air mancur yang airnya hari itu tampak sedikit lebih keruh dari biasanya—mungkin efek samping lain dari dentangan sporadis, atau mungkin hanya karena bebek-bebek plastik di dalamnya semalam berpesta terlalu meriah. Ia berhenti sejenak untuk mengagumi sebuah retakan di trotoar yang bentuknya, jika dilihat dari sudut tertentu setelah sarapan lontong sayur, mirip peta provinsi Kalimantan Barat. Dunia ini penuh keajaiban kecil, pikirnya, bahkan di tengah invasi suara yang membingungkan.
+
+## ## Asal Usul Lonceng yang Meragukan
+
+Sejarah Lonceng Agung Kebijaksanaan Semu diselimuti misteri sebanyak resep rahasia bumbu pecel legendaris di kota itu. Yang diketahui secara pasti hanyalah bahwa lonceng itu muncul begitu saja di tengah taman suatu Selasa pagi sekitar lima tahun lalu, terpasang rapi di menara batu bata merah yang juga muncul entah dari mana. Tidak ada konstruksi, tidak ada pemberitahuan, hanya *poof*, sebuah menara lonceng baru berdiri gagah seolah sudah ada di sana sejak zaman dinosaurus masih berkeliaran mencari tempat parkir.
+
+Sumber dana dan inisiator proyek ini adalah seorang dermawan anonim yang hanya dikenal sebagai 'Tuan X'. Komunikasi dengan Tuan X sangat terbatas dan eksentrik. Ia menolak bertemu langsung, berbicara di telepon, atau menggunakan email. Satu-satunya cara menghubunginya adalah melalui serangkaian anagram rumit yang harus dipecahkan, dan jawabannya akan dikirim kembali melalui kurir khusus: seekor kapibara yang dilatih untuk membawa gulungan perkamen kecil diikatkan pada kalung beludru hijaunya. Kapibara ini, yang oleh staf Balai Kota diberi nama tidak resmi "Agus Rodensia", akan muncul di lobi Balai Kota pada waktu-waktu acak, menyerahkan perkamennya kepada siapa saja yang kebetulan memakai sepatu berwarna biru, lalu menghilang secepat ia datang.
+
+Instruksi yang ditinggalkan Tuan X mengenai fungsi lonceng tersebut sangat ambigu. Satu pesan anagram berbunyi (setelah dipecahkan dari "GEN COLN GUN BIJI KE AWAM BENES"): "LONCENG AGUNG INI BERDENTANG BAGI KEBIJAKSANAAN SEMU." Tidak ada penjelasan lebih lanjut. Apa itu 'kebijaksanaan semu'? Kapan ia harus berdentang? Apakah 'semu' berarti palsu, atau hanya sedikit kabur di bagian tepinya seperti foto paspor yang dicetak dengan tinta hampir habis?
+
+Pemerintah kota, setelah beberapa kali mencoba mengirim pesan balasan melalui Agus Rodensia (yang seringkali hanya dijawab dengan anagram lain yang lebih membingungkan, seperti "IKAN TERBANG SUKA SAMBAL KACANG"), akhirnya menyerah. Mereka memutuskan untuk menetapkan jadwal dentang standar: setiap jam dari pukul 07:00 hingga 19:00, ditambah dentangan khusus pada hari libur nasional dan saat ada diskon besar-besaran di toko swalayan terdekat. Selama hampir lima tahun, jadwal ini berjalan lancar. Lonceng berdentang tepat waktu, menghasilkan nada resonan yang dalam dan menenangkan (atau setidaknya, bisa ditoleransi). Hingga seminggu yang lalu, ketika ia mulai mengembangkan kepribadiannya sendiri yang tampaknya agak neurotik.
+
+Pak Tejo pernah mencoba menyelidiki mekanisme lonceng tersebut. Namun, pintu menara terkunci rapat dengan gembok yang terbuat dari bahan aneh, menyerupai keju parmesan yang mengeras, dan tidak ada kunci yang cocok. Usaha memanggil tukang kunci profesional berakhir sia-sia; tiga tukang kunci berbeda menyerah setelah beberapa jam, mengeluh bahwa gembok itu "secara metafisik menolak untuk dibuka" dan salah satunya bahkan mengaku mendengar gembok itu berbisik tentang resep sup buntut yang enak.
+
+## ## Teori Konspirasi Seputar Akustik
+
+Kekacauan dentangan Lonceng Agung Kebijaksanaan Semu dengan cepat menjadi topik hangat di Kota Kembang Sepatu Merah Jambu. Seperti biasa terjadi pada fenomena yang tidak bisa dijelaskan dengan mudah (seperti mengapa harga bawang merah tiba-tiba naik atau mengapa kucing tetangga selalu tahu kapan kau sedang makan ikan asin), teori-teori konspirasi mulai bermunculan lebih cepat daripada jamur di musim hujan.
+
+Di warung kopi Pak Amat, sekelompok pensiunan berdebat sengit. Pak Suryo, mantan akuntan, yakin ini adalah kode rahasia dari alien yang mencoba memperingatkan manusia tentang invasi melalui frekuensi sub-sonik yang hanya bisa diterjemahkan oleh lonceng perunggu besar. Bu Wati, mantan guru SD, bersikeras bahwa lonceng itu mengalami "gangguan pencernaan spiritual" akibat terlalu banyak menyerap energi negatif dari keluhan pengunjung taman tentang tagihan listrik. Ada juga teori dari Mas Budi, seorang pemuda pengangguran yang mengaku sebagai 'pengamat fenomena urban', yang menduga lonceng itu adalah penanda lokasi harta karun peninggalan bajak laut darat legendaris, Kapten Jenggot Lele.
+
+Namun, suara yang paling vokal dan dianggap paling (secara relatif) ilmiah datang dari Profesor Adiwignya Reksobumi. Profesor Adiwignya bukanlah profesor dari universitas ternama; gelarnya ia anugerahkan sendiri setelah menyelesaikan kursus online tiga minggu tentang "Simbolisme dalam Objek Sehari-hari" dari sebuah institusi yang alamatnya hanya berupa koordinat GPS di tengah Samudra Pasifik. Ia kini menyebut dirinya sebagai "Ahli Semiotika Dentangan Terapan".
+
+Profesor Adiwignya sering terlihat di taman membawa peralatan aneh: mikrofon parabola yang ujungnya dihiasi bulu ayam, sebuah osiloskop portabel yang layarnya retak, dan buku catatan tebal berisi diagram-diagram rumit yang tampaknya menghubungkan pola dentangan lonceng dengan harga saham perusahaan pembuat manisan pala.
+
+"Ini bukan sekadar suara acak!" Profesor Adiwignya menjelaskan dengan antusias kepada siapa saja yang mau mendengarkan (biasanya hanya patung Pak Penyair dan beberapa tupai yang penasaran). "Setiap dentang, setiap jeda, setiap perubahan timbre adalah *simbolon*! Sebuah pesan semiotik yang kompleks. Saya menduga lonceng ini sedang mencoba mengkomunikasikan kondisi psikologis kolektif kota ini. Perhatikan pola 'cepat-cepat-lambat' kemarin sore? Itu jelas menunjukkan kecemasan laten masyarakat urban terhadap kemungkinan kehabisan stok mi instan rasa soto!"
+
+Ia menunjukkan grafik rumit di buku catatannya. "Lihat ini? Saya telah memetakan frekuensi dentangan terhadap data penjualan kecap manis lokal. Ada korelasi negatif yang signifikan secara statistik, dengan nilai p kurang dari alpukat matang! Ini penemuan revolusioner!"
+
+Pak Tejo hanya tersenyum sopan setiap kali bertemu Profesor Adiwignya. Ia lebih percaya pada penjelasan yang lebih sederhana: mungkin ada sekrup longgar, atau seekor cicak terjebak di mekanisme palu lonceng. Atau mungkin lonceng itu hanya sedang bosan. Kebosanan, pikir Pak Tejo, adalah kekuatan alam semesta yang sering diremehkan.
+
+## ## Upaya Penjinakan Suara
+
+Menghadapi tekanan publik yang terus meningkat (dan keluhan dari pabrik kerupuk bahwa dentangan tak terduga itu membuat adonan mereka mengembang tidak merata), Pemerintah Kota Kembang Sepatu Merah Jambu akhirnya memutuskan untuk bertindak. Sebuah "Satuan Tugas Khusus Penanganan Anomali Akustik Lonceng" dibentuk, diketuai oleh seorang pejabat yang sebelumnya bertanggung jawab atas pengadaan pot bunga untuk trotoar kota.
+
+Upaya pertama mereka adalah pendekatan fisik. Tim teknisi dikirim untuk mencoba membungkam lonceng. Mereka mencoba menutupinya dengan terpal tebal, namun suara dentangan tetap terdengar, hanya sedikit lebih teredam, seperti suara orang berteriak dari dalam lemari. Upaya berikutnya lebih ambisius: mereka membuat sebuah 'tea cozy' raksasa dari bahan peredam suara dan mencoba memasangkannya di atas lonceng menggunakan derek. Hasilnya? Lonceng itu tampak seperti memakai topi rajut nenek-nenek yang kebesaran, dan dentangannya kini terdengar seperti "dong... doong... doong..." yang menyedihkan, menyebabkan gelombang melankolia singkat di antara pengunjung taman.
+
+Gagal dengan pendekatan fisik, Satgas beralih ke solusi sonik. Mereka memasang pengeras suara besar di sekitar menara dan memutar berbagai jenis suara yang diharapkan bisa 'menenangkan' lonceng: musik klasik (lonceng merespons dengan dentangan yang lebih keras dan cepat, seolah tidak suka Vivaldi), suara alam (dentangan berubah menjadi pola mirip kode Morse yang belum terpecahkan), bahkan rekaman suara dengkuran kucing (lonceng terdiam selama lima menit, lalu berdentang sekali sangat keras, seolah kaget). Eksperimen paling aneh adalah memutar lagu-lagu paus bungkuk secara terbalik dengan volume tinggi. Efeknya hanya membuat anjing-anjing di sekitar taman melolong serempak dan beberapa warga melaporkan mimpi aneh tentang ikan paus yang bermain ukulele.
+
+Profesor Adiwignya mengusulkan pendekatan semiotik. Ia menyewa seorang seniman pantomim terkenal di kota itu, Monsieur Papillon (yang nama aslinya Bambang, tapi bersikeras dipanggil Monsieur Papillon), untuk 'berdialog' dengan lonceng. Monsieur Papillon menghabiskan satu sore penuh melakukan gerakan-gerakan dramatis di depan menara—menirukan pohon tertiup angin, kepompong yang berubah jadi kupu-kupu, dan bahkan ekspresi wajah seseorang yang baru menyadari dompetnya ketinggalan. Lonceng tetap berdentang tak menentu, tampaknya tidak terkesan dengan interpretasi artistik Monsieur Papillon, meskipun beberapa penonton mengaku terharu oleh adegan 'kepompong'.
+
+Semua upaya ini hanya menambah daftar kegagalan dan cerita aneh di Kota Kembang Sepatu Merah Jambu. Lonceng Agung Kebijaksanaan Semu terus berdentang sesuka hatinya, seolah menertawakan usaha manusia untuk memahami atau mengendalikannya.
+
+## ## Intervensi Fauna Lokal
+
+Sementara para manusia sibuk dengan teori dan teknologi mereka, solusi—atau setidaknya, perubahan—datang dari arah yang tak terduga: fauna lokal. Lebih spesifik lagi, dari Si Jambul Mohawk, merpati punk rock pencinta kilau.
+
+Selama berhari-hari, Si Jambul Mohawk telah mengamati menara lonceng. Bukan karena tertarik pada semiotika dentangan atau dampak sosialnya, tentu saja. Perhatiannya tertuju pada sesuatu yang berkilauan di dekat mekanisme pemukul lonceng, terlihat melalui salah satu jendela menara yang agak terbuka. Mungkin pantulan cahaya dari sekrup yang sedikit longgar, atau koin yang terjatuh, atau bahkan bungkus permen metalik yang tersangkut. Bagi Si Jambul Mohawk, itu adalah harta karun potensial.
+
+Pagi itu, setelah gagal mencuri roti lapis dari seorang turis yang lengah (turis itu ternyata memiliki refleks secepat ninja), Si Jambul Mohawk memutuskan untuk melancarkan misinya ke menara lonceng. Dengan kepakan sayap yang mantap, ia terbang menuju jendela yang terbuka itu. Menara itu tinggi, dan angin pagi sedikit kencang, tapi motivasi seekor merpati yang mengincar barang berkilau adalah kekuatan yang tak bisa diremehkan.
+
+Ia berhasil mendarat di ambang jendela batu yang sempit. Di dalamnya, terlihat mekanisme lonceng yang rumit—roda gigi, tuas, dan palu perunggu besar yang tergantung diam, menunggu 'perintah' tak jelas berikutnya untuk berdentang. Dan di sana, tersangkut di salah satu roda gigi kecil, adalah sumber kilauan itu: sebuah peniti dasi murahan dengan batu imitasi berwarna biru langit. Mungkin milik salah satu teknisi yang mencoba memperbaiki lonceng minggu lalu.
+
+Si Jambul Mohawk memiringkan kepalanya, matanya tertuju pada peniti dasi itu. Ia melompat masuk ke dalam mekanisme, mendarat dengan hati-hati di sebuah tuas logam. Ia mencoba mematuk peniti itu, tapi posisinya agak sulit dijangkau. Dengan gerakan kecil yang gesit, ia menggeser tubuhnya, cakarnya mencengkeram roda gigi kecil itu. Dan saat itulah terjadi.
+
+Tanpa sengaja, cakarnya menyenggol sebuah tuas kecil lain yang tampaknya terhubung ke sistem pengatur waktu atau semacamnya. Ada bunyi 'klik' kecil yang nyaris tak terdengar di tengah kebisingan kota. Si Jambul Mohawk, sedikit terkejut oleh bunyi itu, berhasil mencabut peniti dasi dengan paruhnya. Merasa puas dengan rampasannya, ia segera terbang keluar jendela, membawa peniti berkilauan itu kembali ke sarangnya di atap gedung Balai Kota. Ia tidak menyadari bahwa sentuhan kecilnya pada tuas itu baru saja mengubah sesuatu dalam irama misterius Lonceng Agung Kebijaksanaan Semu.
+
+Di bawah, Pak Tejo yang sedang menyapu daun kering, tiba-tiba menyadari sesuatu. Sudah hampir lima belas menit, dan tidak ada dentangan aneh. Hanya kesunyian relatif dari taman kota. Ia mendongak ke arah menara lonceng, alisnya terangkat. "Hmm," gumamnya. "Tumben tenang."
+
+## ## Sandwich Pak Tejo dan Solusi Tak Terduga
+
+Namun, ketenangan itu bersifat sementara. Sekitar setengah jam setelah intervensi Si Jambul Mohawk, lonceng mulai berdentang lagi. Tapi kali ini polanya berbeda. Bukan lagi dentangan panik atau sporadis. Sekarang ia berdentang setiap tujuh menit sekali, tepat tiga kali: *DONG... DONG... DONG*. Tidak peduli jam berapa, tidak peduli hari apa. Setiap tujuh menit, tiga dentangan. Ini lebih teratur, tapi tetap saja aneh dan cukup mengganggu bagi mereka yang mencoba menghitung sesuatu atau berkonsentrasi.
+
+Profesor Adiwignya segera muncul dengan teori baru. "Tujuh menit! Angka tujuh adalah angka mistik! Tiga dentangan! Trinitas! Ini jelas pesan tentang siklus kosmik atau mungkin resep rahasia membuat telur setengah matang yang sempurna!" serunya sambil mencatat dengan panik.
+
+Pak Tejo, bagaimanapun, lebih khawatir tentang makan siangnya. Ia baru saja duduk di bangku nomor tujuh kesayangannya, membuka bekalnya: roti lapis spesial buatannya sendiri. Roti lapis ini legendaris di kalangan mereka yang mengenalnya (yaitu, hanya Pak Tejo sendiri). Isinya adalah kombinasi berani antara tempoyak (durian fermentasi) dan acar ikan teri pedas, diapit dua lembar roti gandum utuh. Aromanya, bisa dibilang, sangat... khas. Cukup khas untuk membuat kucing lari dan lalat berpikir dua kali.
+
+Saat Pak Tejo hendak mengambil gigitan pertama, Si Jambul Mohawk, yang rupanya sudah bosan dengan peniti dasi birunya, menukik turun. Merpati itu jelas tertarik oleh aroma menyengat dari roti lapis Pak Tejo. Dengan kecepatan kilat, ia mencoba menyambar roti lapis itu dari tangan Pak Tejo.
+
+"Hei! Jangan!" seru Pak Tejo, refleksnya cukup cepat untuk menarik tangannya. Roti lapis itu terlepas, terbang di udara sejenak dalam gerakan slow-motion dramatis (setidaknya dalam pikiran Pak Tejo), dan mendarat dengan bunyi 'plek' lembut tepat di depan pintu menara lonceng yang terkunci rapat itu.
+
+Pak Tejo mendesah. "Aduh, Jambul! Roti lapisku!" Ia berjalan menuju menara untuk mengambil kembali makan siangnya yang berharga. Saat ia membungkuk, aroma kuat tempoyak dan acar ikan teri menguar pekat di sekitar dasar menara. Tepat pada saat itu, lonceng seharusnya berdentang lagi (sudah tujuh menit sejak dentangan terakhir). Tapi tidak ada suara. Hening.
+
+Pak Tejo mengambil roti lapisnya, membersihkannya sedikit, dan kembali ke bangkunya. Beberapa detik kemudian, lonceng berdentang tiga kali. *DONG... DONG... DONG*. Pak Tejo mengerutkan kening. Ia melihat roti lapis di tangannya, lalu ke menara. Sebuah ide gila melintas di benaknya.
+
+Ia berjalan kembali ke menara, kali ini dengan sengaja memegang roti lapisnya dekat dengan pintu. Ia menunggu. Tujuh menit berlalu. Hening. Tidak ada dentangan. Ia menjauhkan roti lapisnya. Beberapa detik kemudian, *DONG... DONG... DONG*.
+
+"Tidak mungkin..." bisik Pak Tejo. Ia mengulanginya lagi. Mendekatkan roti lapis, lonceng diam. Menjauhkan roti lapis, lonceng berdentang setelah tujuh menit. Sepertinya aroma kuat dari kombinasi durian fermentasi dan ikan teri entah bagaimana mengganggu mekanisme halus (atau mungkin sensor aneh) di dalam lonceng, membuatnya 'lupa' untuk berdentang.
+
+## ## Kedamaian (yang Relatif) Kembali
+
+Penemuan tak sengaja Pak Tejo menyebar dengan cepat—atau setidaknya, versi yang disederhanakan dan sedikit dibumbui. Berita yang beredar adalah bahwa Pak Tejo, dengan kearifan lokal dan pemahamannya yang mendalam tentang ekosistem taman, telah menemukan cara untuk 'menenangkan' lonceng menggunakan 'ramuan khusus'. Tidak ada yang menyebut secara spesifik tentang roti lapis tempoyak dan ikan teri; itu mungkin dianggap kurang heroik.
+
+Pemerintah kota, merasa lega karena ada solusi (betapapun anehnya), segera bertindak. Mereka tidak bisa meminta Pak Tejo berdiri di depan menara lonceng 24/7 sambil memegang roti lapisnya. Jadi, mereka berkonsultasi dengan Profesor Adiwignya (yang dengan cepat menyesuaikan teorinya untuk memasukkan 'resonansi olfaktori semiotik durian fermentasi') dan beberapa ahli kimia parfum lokal.
+
+Solusinya? Mereka menciptakan sebuah dispenser aroma otomatis kecil yang dipasang di dekat pintu menara. Dispenser ini diisi dengan ekstrak pekat 'Eau de Tejo's Sandwich'—sebuah aroma sintetis yang meniru bau khas roti lapis Pak Tejo. Setiap enam setengah menit, dispenser itu menyemprotkan sedikit aroma ke udara dekat pintu menara, cukup untuk membuat lonceng 'lupa' jadwal tujuh menitannya.
+
+Hasilnya? Lonceng Agung Kebijaksanaan Semu kembali ke jadwal semula: berdentang setiap jam dari pukul 07:00 hingga 19:00. Tidak ada lagi dentangan sporadis, tidak ada lagi ritme tujuh menitan. Kedamaian (yang relatif dan sedikit beraroma aneh) kembali ke Taman Harmoni Abstrak.
+
+Pak Tejo dipuji sebagai pahlawan lokal. Ia menerima piagam penghargaan dari walikota (yang diserahkan sambil menahan napas karena sedikit aroma 'Eau de Tejo's Sandwich' terbawa angin) dan bonus kecil. Ia menerima pujian itu dengan rendah hati, sambil diam-diam bersyukur ia tidak perlu lagi berbagi roti lapisnya dengan merpati atau menara lonceng.
+
+Profesor Adiwignya menerbitkan sebuah makalah di jurnal online yang meragukan kredibilitasnya, berjudul "Analisis Lintas-Modalitas Pengaruh Stimulus Olfaktori Fermentasi terhadap Perilaku Akustik Struktur Perunggu Urban: Studi Kasus Lonceng Agung Kebijaksanaan Semu". Makalah itu dipuji oleh dua orang dan dikritik oleh seekor kucing yang lewat.
+
+Ibu Ratmi akhirnya menyelesaikan penghangat lutut untuk patung Pak Penyair dan mulai mengerjakan proyek baru: sebuah topi beanie untuk hidran kebakaran di sudut jalan. Si Jambul Mohawk menemukan target baru yang berkilau: tutup botol limun yang jatuh di dekat tempat sampah.
+
+Lonceng Agung Kebijaksanaan Semu kini berdiri tenang, berdentang sesuai jadwal, mengeluarkan aroma samar durian dan ikan teri setiap beberapa menit. Tidak ada yang benar-benar tahu mengapa ia bertingkah aneh, atau mengapa roti lapis Pak Tejo bisa menenangkannya. Tapi di Kota Kembang Sepatu Merah Jambu, orang sudah terbiasa hidup dengan sedikit keanehan dan banyak pertanyaan tak terjawab. Yang penting, sekarang mereka bisa menikmati kopi pagi mereka tanpa khawatir susunya akan mengental terlalu cepat. Setidaknya, untuk saat ini.
+
+---
+**Illustration:** "A slightly stressed-looking Indonesian park ranger, Pak Tejo, holding a bizarrely pungent sandwich (visibly steaming with weird green-ish fumes) near the base of a large, ornate bronze bell tower. Nearby, a pigeon with a distinct mohawk-like tuft of feathers (Si Jambul Mohawk) is perched on a park bench, looking intently at the sandwich. In the background, a quirky professor figure (Profesor Adiwignya) with large glasses and carrying strange equipment (like a microphone with feathers) is furiously taking notes in a thick notebook. The overall scene is slightly absurd and humorous, set in a sunny city park."

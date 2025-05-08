@@ -1,0 +1,70 @@
+# Opera Sabun Genteng Merah Marun
+
+Di Kota Gerimis, sebuah kota yang terkenal karena hujannya yang tak kenal musim dan selera humor warganya yang sekering kerupuk kemarin sore, atap rumah bukanlah sekadar pelindung dari cuaca. Atap, atau lebih spesifiknya warna genteng, adalah barometer politik nasional yang paling akurat, setidaknya menurut keyakinan turun-temurun yang entah bagaimana bisa bertahan lebih lama dari mode celana cutbray. Kisah ini berpusat pada perebutan pengaruh warna genteng yang absurd, melibatkan ambisi politik, spionase tingkat RT, dan sebuah genteng legendaris yang mungkin ada, mungkin juga tidak.
+
+## ## Babak Satu: Kepanikan di Bawah Cahaya Bulan Sabit
+
+Malam itu, rembulan hanya menampakkan diri separuh, seolah enggan menyaksikan kegilaan yang tengah berlangsung di atas rumah Pak Bronto. Pak Bronto, seorang pensiunan pegawai arsip yang menghabiskan masa tuanya dengan mengamati pola awan dan mengeluh tentang harga cabai, kini berjongkok di atap rumahnya. Keringat membasahi kaus oblong bergambar tapir tersenyum miliknya, bukan karena panas—malam di Kota Gerimis selalu sejuk cenderung lembap—tapi karena kepanikan eksistensial, eh, maaf, maksudnya kepanikan yang sangat mendalam.
+
+Dengan gerakan panik seorang maling ayam yang dikejar hansip, Pak Bronto mencopoti genteng-genteng berwarna cokelat tanah miliknya satu per satu, menggantinya dengan tumpukan genteng baru berwarna merah marun mengkilap yang ia sembunyikan di bawah pohon mangga selama seminggu terakhir.
+
+"Merah marun... stabilitas nasional ada di merah marun tahun ini," gumamnya pada seekor cicak yang kebetulan lewat. Cicak itu, yang tampaknya lebih peduli pada nyamuk di dekat lampu teras, hanya berkedip sekilas sebelum melanjutkan perburuannya. "Kalau masih cokelat tanah, bisa-bisa indeks harga saham anjlok lagi. Tidak, tidak, aku tidak bisa membiarkan portofolio reksa dana ku terganggu hanya karena warna genteng yang salah."
+
+Tetangganya, Bu Puspita, seorang janda tiga kali yang hobi mengoleksi resep masakan berbahan dasar jengkol, mengintip dari balik tirai jendela kamarnya. "Pak Bronto ganti genteng lagi?" bisiknya pada kucing anggora miliknya yang bernama Pangsit. "Baru tiga bulan lalu dia ganti jadi hijau lumut karena katanya bagus untuk diplomasi internasional. Sekarang merah marun? Politik ini benar-benar merepotkan."
+
+Pangsit mengeong setuju, atau mungkin hanya lapar. Sulit membedakannya.
+
+Di Kota Gerimis, keyakinan bahwa warna genteng dominan di kota itu secara langsung memengaruhi nasib partai politik yang berkuasa di tingkat nasional bukanlah sekadar mitos. Itu adalah fakta kehidupan yang diterima begitu saja, seperti fakta bahwa hujan akan turun setidaknya sekali sehari atau bahwa warung kopi Pak Udin selalu kehabisan gula tepat saat pelanggan sedang ramai. Asal-usul keyakinan ini hilang ditelan waktu, beberapa mengatakan berasal dari salah tafsir ramalan cuaca seorang dukun kuno, yang lain menyalahkan terjemahan yang buruk dari manual instruksi pemasangan antena TV impor dari negeri antah berantah. Apapun penyebabnya, dampaknya nyata: pasar genteng di Kota Gerimis adalah medan pertempuran politik paling sengit, meski tak terlihat.
+
+## ## Babak Dua: Ambisi Setinggi Atap, Sedalam Parit
+
+Figur sentral dalam drama genteng ini adalah Ibu Laksmi Wulandari, ketua cabang lokal Partai Ubur-Ubur Emas (PUUE). Ibu Laksmi adalah wanita dengan ambisi politik yang membara dan gaya rambut sasak yang menentang gravitasi. Baginya, menguasai palet warna atap Kota Gerimis adalah langkah pertama menuju kursi kekuasaan di ibu kota. Senjata andalannya: program "Subsidi Genteng Emas Masa Depan", di mana ia membagikan genteng berwarna kuning keemasan (warna partainya) secara cuma-cuma kepada warga, dengan syarat mereka harus memasangnya di bagian atap yang paling terlihat dari jalan utama.
+
+"Kuning emas melambangkan kemakmuran, keceriaan, dan diskon pajak yang signifikan!" serunya dalam rapat partai mingguan yang diadakan di sebuah balai pertemuan yang atapnya bocor di tiga titik. "Setiap genteng kuning yang terpasang adalah satu langkah lebih dekat menuju Indonesia Emas 2045... atau setidaknya, menuju terpilihnya kembali anggota dewan kita di pemilu berikutnya."
+
+Namun, langkah Ibu Laksmi tidak mulus. Saingan utamanya adalah Pak Dibyo Sastrokusumo dari Koalisi Pisang Raja Tersenyum (KPRT), sebuah aliansi partai-partai yang warnanya kebetulan mirip buah-buahan tropis. Pak Dibyo, seorang pria berkumis tebal yang selalu memakai kemeja batik motif parang rusak, percaya bahwa warna hijau pisang adalah kunci ketahanan pangan dan swasembada energi terbarukan.
+
+"Hijau itu warna alam! Warna kesuburan! Warna diskon pupuk!" balas Pak Dibyo dalam sebuah acara senam pagi massal yang disponsori oleh koalisinya. "Genteng hijau di setiap rumah akan membawa kesejukan, bukan hanya secara harfiah, tapi juga dalam perpolitikan nasional yang kian memanas!"
+
+Perebutan pengaruh ini melahirkan berbagai taktik absurd. Tim sukses kedua belah pihak seringkali menyelinap di malam hari, bukan untuk memasang spanduk, tapi untuk mengecat genteng rumah warga yang lengah dengan warna partai lawan, atau sebaliknya, 'memperbaiki' warna genteng pendukung yang mulai pudar. Terjadi pula perang harga antar toko bangunan yang berafiliasi dengan partai tertentu, menawarkan diskon genteng yang tak masuk akal, seringkali dengan kualitas yang juga tak masuk akal. Perdebatan sengit di warung kopi bukan lagi soal skor pertandingan sepak bola atau sinetron terbaru, tapi tentang keunggulan filosofis genteng tanah liat versus genteng beton, atau dampak aerodinamis genteng keramik terhadap sinyal Wi-Fi.
+
+## ## Babak Tiga: Legenda Genteng Kencana Anti-Bocor Langit
+
+Di tengah hiruk-pikuk perebutan warna genteng ini, sebuah legenda urban terus bergaung: Genteng Kencana Anti-Bocor Langit. Konon, genteng ini bukan sekadar berwarna emas, tapi terbuat dari emas murni yang dicampur dengan air mata duyung dan debu bintang jatuh (meskipun sumber lain menyebutkan campuran kuning telur bebek dan serbuk bata merah kualitas super). Siapapun yang berhasil menaungi rumahnya dengan mayoritas Genteng Kencana ini, atau setidaknya memiliki satu saja yang asli, dijamin akan mendapatkan kekebalan politik, popularitas instan, dan perlindungan dari segala macam skandal, termasuk skandal salah kostum saat upacara bendera.
+
+Baik Ibu Laksmi maupun Pak Dibyo diam-diam mengerahkan tim khusus untuk mencari keberadaan genteng legendaris ini. Tim Ibu Laksmi, yang dipimpin oleh keponakannya yang baru lulus kursus detektif online, menyisir pasar loak dan toko barang antik. Sementara tim Pak Dibyo, yang terdiri dari para pensiunan ahli panjat pinang, memeriksa atap-atap rumah tua di pelosok kota.
+
+Pencarian ini menghasilkan berbagai penemuan aneh: genteng yang dicat emas murahan, genteng berbentuk aneh yang ternyata adalah fosil tempurung kura-kura purba, bahkan sebuah genteng yang bisa mengeluarkan bunyi "kukuruyuk" setiap jam enam pagi (ternyata ada ayam tetangga yang suka bertengger di sana). Namun, Genteng Kencana yang asli tetap menjadi misteri.
+
+Di sela-sela kesibukannya mengganti genteng, Pak Bronto juga mendengar desas-desus ini. Ia teringat pada satu genteng warisan kakek buyutnya yang disimpannya di gudang. Warnanya memang agak aneh, semacam merah marun tapi dengan kilau keemasan saat terkena cahaya tertentu. Mungkinkah itu...? Ah, tidak mungkin. Kakek buyutnya hanyalah seorang petani singkong, bukan politisi atau kolektor benda pusaka. Ia kembali fokus pada tugasnya, memastikan setiap genteng merah marun terpasang dengan presisi sempurna. Ia tidak tahu bahwa genteng merah marun spesifik yang ia pasang memiliki keunikan tersendiri.
+
+Genteng-genteng itu dibuat oleh perajin lokal terakhir yang menggunakan tanah liat dari area dekat Sendang Kamulyan, sebuah mata air keramat yang terlupakan. Tanah liat ini, karena kandungan mineral langka yang tidak diketahui, memiliki sifat piezoelektrik yang aneh. Ketika terkena getaran tertentu—seperti getaran langkah kucing di atap atau dengungan mesin pemotong rumput tetangga—genteng itu memancarkan gelombang radio frekuensi rendah yang samar.
+
+## ## Babak Empat: Audit Akbar dan Kekacauan di Atas Atap
+
+Situasi semakin memanas ketika pemerintah daerah Kota Gerimis, yang dipimpin oleh seorang walikota netral bernama Pak Bambang Santoso (yang secara pribadi lebih menyukai atap seng karena bunyinya yang menenangkan saat hujan), mengumumkan akan diadakannya "Audit Akbar Warna Genteng Se-Kota Gerimis". Tujuannya, menurut pengumuman resmi, adalah untuk "pendataan estetika tata ruang kota dan potensi pemanfaatan energi surya". Namun, semua orang tahu tujuan sebenarnya: untuk mengetahui warna genteng mana yang dominan menjelang pemilu nasional.
+
+Pengumuman ini sontak memicu kepanikan massal. Warga berbondong-bondong ke toko bangunan, menyebabkan kelangkaan genteng warna tertentu dan meroketnya harga genteng warna lain. Ibu Laksmi dan Pak Dibyo menggandakan upaya mereka. Tim PUUE meluncurkan "Operasi Kilau Emas", mencoba memasang genteng kuning di sebanyak mungkin rumah dalam waktu singkat, seringkali dengan hasil yang kurang rapi. Tim KPRT membalas dengan "Gerakan Sejuta Atap Hijau", yang melibatkan penggunaan cat semprot ramah lingkungan (setidaknya menurut labelnya) untuk 'menghijaukan' atap-atap non-hijau di malam hari.
+
+Malam sebelum audit, Kota Gerimis berubah menjadi arena sirkus. Orang-orang memanjat atap rumah mereka dan rumah tetangga, membawa ember cat, kuas rol, dan tumpukan genteng curian. Terjadi kejar-kejaran di atas atap, perdebatan sengit tentang gradasi warna yang benar ("Ini bukan kuning emas, ini kuning telur asin!"), dan transaksi genteng ilegal di gang-gang gelap. Pak Bronto, yang sudah selesai dengan genteng merah marunnya, hanya bisa mengamati dari jendela sambil menyeruput teh jahe.
+
+Di tengah kekacauan itu, tim pencari Genteng Kencana dari kedua kubu secara tidak sengaja bertemu di atap sebuah rumah kosong yang sangat tua dan reyot. Setelah saling tatap penuh curiga selama beberapa detik, mereka menemukan sebuah peti kayu lapuk di bawah tumpukan daun kering. Di dalamnya, terbungkus kain beludru kumal, ada sebuah genteng. Warnanya emas kusam, bentuknya biasa saja, tapi ada aura... biasa saja yang luar biasa.
+
+"Inikah... Genteng Kencana?" bisik salah satu anggota tim. Mereka semua menahan napas.
+
+## ## Babak Lima: Klimaks yang Mengecewakan dan Resolusi yang Aneh
+
+Audit Akbar Warna Genteng berlangsung keesokan harinya. Para petugas pencatat, yang dilengkapi helm pengaman dan formulir berlapis-lapis, berjalan dari rumah ke rumah, mencatat warna dominan atap dengan wajah datar. Hasilnya? Tidak ada warna yang benar-benar dominan. Kota Gerimis kini menampilkan mosaik warna-warni yang kacau balau: sebagian kuning emas, sebagian hijau pisang, beberapa tetap cokelat tanah atau abu-abu karena pemiliknya apatis, dan tentu saja, atap merah marun milik Pak Bronto yang tampak mencolok namun elegan.
+
+Genteng Kencana yang ditemukan ternyata hanyalah genteng biasa yang kebetulan dilapisi kuningan tipis, mungkin sisa properti pementasan ketoprak puluhan tahun silam. Kekuatan magisnya hanyalah sugesti. Ibu Laksmi dan Pak Dibyo merasa sangat kecewa, seolah baru saja mengetahui bahwa Sinterklas hanyalah strategi pemasaran perusahaan minuman bersoda.
+
+Ironisnya, hasil pemilihan umum nasional yang diumumkan seminggu kemudian sama sekali tidak dipengaruhi oleh warna genteng di Kota Gerimis. Pemenangnya ditentukan oleh popularitas mendadak sebuah acara realitas televisi baru berjudul "Adu Cepat Siput Antar Kampung" yang menyedot perhatian seluruh negeri. Politik genteng Kota Gerimis ternyata tidak relevan sama sekali di panggung nasional.
+
+Namun, ada satu efek tak terduga. Genteng merah marun unik milik Pak Bronto, yang terbuat dari tanah liat Sendang Kamulyan, secara tidak sengaja memancarkan frekuensi radio yang mengganggu siaran kampanye dari salah satu partai kecil (yang kebetulan warnanya biru langit) di wilayah sekitar rumahnya. Gangguan ini, meski kecil, cukup untuk membuat pesan kampanye partai tersebut terdengar seperti kaset rusak, menyebabkan mereka kehilangan suara signifikan di TPS terdekat. Tak ada yang menyadari ini kecuali seorang teknisi radio amatir yang mengira itu gangguan atmosfer biasa.
+
+Merasa lelah oleh perang genteng yang sia-sia, Ibu Laksmi dan Pak Dibyo sepakat untuk melakukan gencatan senjata sementara. Mereka memutuskan bahwa isu politik lokal yang lebih mendesak untuk diatur adalah tingkat kebisingan maksimal yang diizinkan untuk suara burung merpati di alun-alun kota.
+
+Pak Bronto, tanpa mengetahui peran tak sengaja atapnya dalam dinamika politik mikro lokal, menerima penghargaan dari kelurahan sebagai "Rumah dengan Warna Atap Paling Harmonis dan Menenangkan Jiwa". Hadiahnya adalah pasokan mi instan rasa soto ayam untuk setahun penuh. Ia menerima penghargaan itu dengan bingung, namun tetap senang karena persediaan mi instannya aman. Ia memandang atap merah marunnya yang kini berkilauan lembut di bawah gerimis sore, merasa puas karena setidaknya rumahnya kini terlihat rapi, terlepas dari dampaknya pada stabilitas nasional atau harga saham. Di Kota Gerimis, terkadang hal-hal kecil seperti itulah yang paling penting.
+
+---
+**Illustration:** "A chaotic nighttime scene on the rooftops of Kota Gerimis. Several eccentric Indonesian characters are precariously balanced on tiled roofs under a crescent moon. One man (Pak Bronto) frantically replaces brown tiles with shiny maroon ones. Nearby, two rival teams in party-colored shirts (gold and green) are having a comical standoff involving buckets of paint and stolen roof tiles. In the background, a legendary golden tile sits unimpressively on a dilapidated roof, ignored amidst the frenzy. The overall mood is absurdist, detailed, and slightly frantic, capturing the bizarre political struggle over roof colors."

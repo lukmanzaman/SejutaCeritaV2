@@ -1,0 +1,46 @@
+# Opera Sabun Bor Sinar Gamma
+
+## Anomali Alkalin
+
+Desa Sukagalih adalah jenis tempat yang hanya akan Anda temukan jika Anda benar-benar, sungguh-sungguh tersesat, atau jika Anda adalah petugas pajak yang dikirim ke sana sebagai bentuk hukuman halus dari atasan Anda. Terletak di lekukan lembah yang tampaknya dilupakan oleh waktu dan pembuat peta, Sukagalih biasanya membanggakan diri atas ketenangannya yang monumental. Ketenangan ini, bagaimanapun, baru-baru ini diganggu oleh epidemi yang aneh dan sangat spesifik: hilangnya baterai secara massal.
+
+Bukan perampokan bank, bukan penculikan sapi (meskipun itu pernah terjadi sekali di tahun '98, melibatkan seekor sapi bernama Wati dan kesalahpahaman tentang kontes kecantikan ternak), tapi baterai. Baterai AA dari remot TV yang tiba-tiba mogok tepat saat adegan paling menegangkan sinetron favorit Ibu RT. Baterai D dari senter Pak Lurah yang padam saat beliau sedang memeriksa kandang ayamnya yang mencurigakan sepi. Bahkan baterai kancing dari jam tangan digital milik Badrun, remaja desa yang menganggap ketepatan waktu sebagai konsep teoretis, ikut lenyap.
+
+Keputusasaan merayap seperti jamur di musim hujan. Teori konspirasi berkembang biak lebih cepat daripada kelinci di bawah pengaruh minuman energi. Ada yang menyalahkan gremlin elektronik, makhluk mitos yang biasanya disalahkan untuk segala sesuatu mulai dari sinyal Wi-Fi yang buruk hingga kaus kaki yang hilang di mesin cuci. Yang lain menunjuk jari pada desa tetangga, Sukamaju, yang penduduknya selalu dicurigai memiliki standar moral yang sedikit lebih fleksibel dalam hal kepemilikan properti kecil berbentuk silinder. Pak Bejo, yang dikenal karena imajinasinya yang subur dan koleksi topi aluminium foilnya, bersikeras ini adalah ulah alien yang membutuhkan sumber daya alkalin untuk pesawat antariksa mereka yang, entah bagaimana, mogok di atas kebun singkongnya.
+
+## Jejak Kaki Bertegangan Rendah
+
+Di tengah kekacauan ini, hiduplah Barnabas Bronto, seorang pria yang dedikasinya pada hobi elektronika amatir hanya bisa ditandingi oleh ketidakmampuannya memahami mengapa orang lain tidak sama antusiasnya dengan diagram resistor seri-paralel. Pak Bronto, begitu ia biasa disapa (meskipun tidak ada yang benar-benar *biasa* menyapanya), mendekati masalah ini dengan metode ilmiah yang kaku, yang dalam kasus ini berarti memasang serangkaian perangkap dan sensor gerak yang rumit di sekitar rumahnya.
+
+Hasilnya mengejutkan, bahkan untuk standar Sukagalih yang sudah cukup lentur dalam hal definisi 'normal'. Kamera pengintai infra-merahnya, yang awalnya dimaksudkan untuk menangkap gambar tupai pencuri mangga, malah merekam adegan yang luar biasa. Seekor babi hutan, bukan sembarang babi hutan tapi spesimen yang tampak sangat fokus dan metodis, mendekati senter yang sengaja diletakkan Pak Bronto sebagai umpan. Dengan ketangkasan yang biasanya hanya terlihat pada teknisi jam tangan atau pemain sulap kartu, babi hutan itu menggunakan moncongnya untuk membuka kompartemen baterai, mengeluarkan dua baterai AA dengan hati-hati, dan kemudian berlalu ke dalam kegelapan malam seolah-olah baru saja melakukan transaksi bisnis yang sangat memuaskan.
+
+Pak Bronto memutar ulang rekaman itu beberapa kali, menggosok matanya, dan memeriksa kadar kafein dalam darahnya (secara metaforis, tentu saja). Seekor babi hutan? Mencuri baterai? Ini melanggar setidaknya tiga hukum fisika dan beberapa peraturan tidak tertulis tentang perilaku fauna liar yang wajar. Hipotesis gremlin elektronik atau alien pemakan alkalin tiba-tiba terdengar jauh lebih masuk akal.
+
+## Konspirasi Katoda
+
+Berbekal bukti fotografis yang buram namun tak terbantahkan, Pak Bronto mencoba mempresentasikan temuannya kepada warga desa. Reaksinya beragam, mulai dari tawa terbahak-bahak hingga tatapan kosong yang menunjukkan ketidakpercayaan total. Kepala Desa, Pak Karto, yang lebih khawatir tentang potensi dampak negatif pada citra pariwisata desa (yang notabene tidak ada), menyarankan agar Pak Bronto mungkin perlu mengurangi konsumsi kopi atau mempertimbangkan hobi baru yang tidak terlalu melibatkan pengintaian malam hari.
+
+Namun, Pak Bronto tidak mudah menyerah. Jika babi hutan adalah pelakunya, pasti ada alasannya. Naluri ilmiahnya (atau mungkin hanya keras kepala murni) membawanya ke satu-satunya perubahan signifikan di lingkungan sekitar Sukagalih baru-baru ini: pembangunan pabrik baterai "Energi Maksima UltraPlus" di balik bukit. Pabrik itu, dengan cerobong asapnya yang samar-samar mengancam dan papan nama yang menjanjikan "Masa Depan Berkilau Bertenaga!", tampak seperti kandidat yang sempurna untuk segala jenis kekacauan ekologis yang aneh.
+
+Teori Pak Bronto adalah bahwa pabrik tersebut, dalam upayanya yang antusias untuk menciptakan baterai yang bisa menyalakan sebuah kota kecil selama satu dekade (atau setidaknya membuat ponsel bertahan lebih dari enam jam), secara tidak sengaja telah melepaskan semacam emisi atau limbah halus. Emisi ini, menurut hipotesisnya yang semakin liar, entah bagaimana mengubah komposisi kimia baterai standar, membuatnya mengeluarkan aroma atau getaran frekuensi rendah yang sangat menarik bagi indra penciuman babi hutan yang, sejujurnya, biasanya lebih tertarik pada umbi-umbian dan lumpur.
+
+## Simfoni Seng Karbon
+
+Dipandu oleh kompas darurat yang dibuat dari jarum jahit dan gabus (karena baterai kompas digitalnya, ironisnya, juga hilang), Pak Bronto melacak jejak babi hutan jauh ke dalam hutan. Perjalanan itu membawanya melewati semak belukar yang tampaknya sengaja dirancang untuk merobek pakaian dan menguji kesabaran, hingga akhirnya ia tiba di sebuah pembukaan kecil.
+
+Apa yang dilihatnya membuatnya berhenti total. Di tengah pembukaan itu, berdiri sebuah struktur. Bukan sarang biasa dari ranting dan daun, tapi tumpukan baterai bekas yang disusun dengan... yah, seni adalah kata yang terlalu berlebihan, tapi jelas ada niat di baliknya. Baterai-baterai itu ditumpuk dalam spiral yang tidak beraturan, menara-menara kecil alkalin dan seng-karbon yang berkilauan samar di bawah cahaya bulan yang menerobos kanopi hutan. Itu adalah monumen absurditas, sebuah kuil yang didedikasikan untuk energi portabel, dibangun oleh arsitek berkuku belah yang jelas memiliki terlalu banyak waktu luang dan obsesi kimia yang aneh.
+
+Tidak ada tanda-tanda babi hutan itu mencoba memakan baterai atau menggunakannya untuk menyalakan perangkat apa pun. Mereka hanya mengumpulkannya, menumpuknya, mungkin mengaguminya dalam keheningan hutan. Pak Bronto menduga bahwa emisi pabrik tidak hanya membuat baterai menarik, tetapi juga memicu semacam dorongan kompulsif untuk mengoleksi pada babi-babi malang itu, mirip dengan bagaimana manusia tiba-tiba merasa perlu mengumpulkan perangko atau porselen antik.
+
+## Resolusi Sementara yang Meragukan
+
+Menyadari bahwa berdebat dengan babi hutan tentang estetika instalasi seni baterai bekas mungkin bukan pendekatan yang paling produktif, Pak Bronto kembali ke laboratorium daruratnya (yaitu, meja dapur). Dengan menggunakan pengetahuannya tentang kimia dasar dan beberapa bahan rumah tangga yang meragukan, ia menciptakan umpan baterai palsu – campuran tanah liat, sedikit garam (untuk konduktivitas, katanya), dan ekstrak akar valerian yang ia baca di suatu tempat memiliki efek menenangkan pada mamalia tertentu. Dia melapisi umpan itu dengan sedikit minyak ikan untuk menambah daya tarik.
+
+Rencananya berhasil, setidaknya untuk sementara. Babi hutan tampaknya lebih tertarik pada umpan beraroma amis daripada baterai asli yang hambar. Pencurian baterai di Sukagalih menurun drastis, meskipun sekarang warga mulai mengeluhkan bau ikan samar yang entah bagaimana meresap ke dalam remot TV mereka.
+
+Pabrik Energi Maksima UltraPlus, ketika dihubungi oleh Pak Bronto (melalui surat siput, karena telepon desa masih menggunakan sistem engkol tangan yang baterainya sering hilang), dengan sopan menyangkal segala keterlibatan atau emisi aneh. Mereka bahkan mengirim brosur baru yang menyoroti inisiatif lingkungan mereka, yang ironisnya dicetak di atas kertas daur ulang yang ditenagai oleh baterai produksi mereka sendiri.
+
+Kehidupan di Sukagalih perlahan kembali ke keadaan normal yang aneh. Baterai tetap berada di tempatnya, meskipun sekarang dijaga dengan kewaspadaan yang biasanya disediakan untuk perhiasan keluarga. Pak Bronto kembali ke hobinya, sesekali melirik ke arah hutan dengan campuran antara rasa ingin tahu dan sedikit ketakutan. Dan di suatu tempat di kedalaman hutan, mungkin saja, seekor babi hutan sedang duduk termenung di depan tumpukan baterai palsu beraroma ikan, bertanya-tanya mengapa hasrat artistiknya tiba-tiba terasa begitu... hambar.
+
+---
+**Illustration:** "A slightly bewildered wild boar wearing a tiny makeshift miner's helmet with a dim LED light, meticulously using its snout to unscrew the battery compartment of a vintage television remote control lying on the forest floor, surrounded by a small, haphazard pile of various AA and D batteries arranged like a miniature, unstable Stonehenge. The background is a dimly lit, slightly surreal forest setting at night."

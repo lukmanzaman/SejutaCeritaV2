@@ -1,0 +1,40 @@
+# Lipatan Maut Serbet Salmon
+
+## Obsesi Linen dan Ikan Mentah
+
+Barnaby Buttercup bukan sekadar pria paruh baya dengan kecenderungan kompulsif terhadap kerapian. Oh, tidak. Barnaby adalah seorang Maestro Serbet, seorang Ksatria Lipatan, seorang penganut fanatik Ordo Suci Kain Meja. Baginya, serbet bukanlah sekadar alat pembersih sisa makanan dari dagu; ia adalah kanvas ekspresi, benteng terakhir peradaban di tengah lautan saus yang mengancam, dan yang terpenting, mitra dansa yang sempurna untuk sepiring sashimi berkualitas. Hidupnya, bisa dibilang, berputar pada sumbu vertikal dari lipatan 'Uskup' dan sumbu horizontal dari potongan presisi ikan tuna sirip biru. Saat ini, seluruh eksistensinya terfokus pada satu tujuan mulia: memenangkan Piala Serbet Emas di Kompetisi Lipatan Internasional tahunan, sebuah acara yang membuat Kejuaraan Catur Dunia terlihat seperti lomba lari karung antar RT.
+
+Kompetisi tahun ini, seperti biasa, diadakan di "Insang Bersepuh Emas," sebuah restoran yang begitu eksklusif hingga daftar tunggunya diwariskan turun-temurun dan harga sepotong sashimi *otoro*-nya bisa membiayai ekspedisi kecil ke kutub selatan (termasuk biaya asuransi untuk gigitan beruang kutub). Restoran ini tidak hanya terkenal karena ikannya yang didatangkan langsung dari palung Mariana menggunakan kapal selam pribadi berlapis platina, tetapi juga karena standar presentasi serbetnya yang membuat origami tingkat Olimpiade tampak seperti kerajinan tangan anak TK.
+
+## Arena Pertarungan Katun dan Sutra
+
+Atmosfer di dalam Insang Bersepuh Emas terasa tegang, seperti senar biola yang ditarik terlalu kencang di tengah konser heavy metal. Para kontestan, sekumpulan individu dengan tatapan mata yang terlalu fokus pada selembar kain persegi, duduk kaku di meja masing-masing. Di hadapan mereka terhampar senjata pilihan: serbet. Tapi bukan sembarang serbet. Ini adalah Serbet Sutra Bulan Peru, sebuah material legendaris yang konon ditenun oleh biarawati Andes yang buta huruf saat bulan purnama gerhana, menggunakan benang dari ulat sutra yang hanya makan embun pagi dari bunga Edelweiss langka. Sentuhannya lembut seperti bisikan malaikat, namun rapuh seperti ego seorang penyair. Barnaby menatap serbet di hadapannya dengan campuran antara hormat dan teror.
+
+Di seberang ruangan, duduklah musuh bebuyutannya: Esmeralda Jepit, seorang wanita dengan tulang pipi setajam lipatan serbet 'Piramida Ganda' dan senyum yang bisa membekukan nitrogen cair. Esmeralda dikenal karena teknik lipatannya yang brutal, presisi yang kejam, dan rumor tak sedap yang selalu mengikutinya seperti aroma saus tiram basi. Bisik-bisik di koridor menyebutkan ia menggunakan semprotan pengaku ilegal yang diselundupkan dalam pasta wasabi palsu untuk mencapai kekakuan serbet yang mustahil. Sebuah kecurangan yang menjijikkan di dunia perserbetan tingkat tinggi.
+
+## Dilema Lipatan dan Wasabi Misterius
+
+Tantangan tahun ini sederhana namun brutal: ciptakan lipatan serbet yang secara filosofis, estetis, dan aerodinamis melengkapi satu irisan tunggal *otoro* Samudra Pasifik Selatan yang legendaris. Sepotong ikan yang begitu berharga, hingga diasuransikan secara terpisah oleh sindikat perbankan Swiss.
+
+Barnaby mulai bekerja, jari-jarinya menari di atas Sutra Bulan Peru. Keringat dingin mulai membasahi pelipisnya. Ia mencoba lipatan 'Angsa Bersarang', tapi terasa terlalu sentimental. 'Kipas Kerajaan'? Terlalu flamboyan. Ia melirik ke arah Esmeralda. Wanita itu bekerja dengan kecepatan mengerikan, menghasilkan sudut-sudut tajam yang menantang hukum fisika dan selera yang baik. Barnaby mendengar desas-desus tentang wasabi Esmeralda lagi. Haruskah ia bermain curang? Mungkin sedikit semprotan rambut di lipatan terakhir? Tidak! Ia teringat kata-kata mentornya, Tuan Miyagi Lipat (bukan nama sebenarnya, tapi lebih keren), "Barnaby-san, rasakan jiwa seratnya. Biarkan kain yang memandumu." Jiwa serat Sutra Bulan Peru ini terasa... haus?
+
+Barnaby memutuskan untuk mengikuti intuisinya. Ia menciptakan lipatan yang mengalir, organik, hampir seperti gelombang lembut yang memecah di pantai berpasir... atau mungkin lebih mirip gumpalan tisu basah yang gagal dilipat, tergantung siapa yang melihat. Lipatan itu ia namai 'Bisikan Samudra yang Lupa Arah'.
+
+## Penghakiman Terakhir dan Kejutan Kedelai
+
+Dewan juri mendekat. Mereka terdiri dari tiga individu eksentrik: seorang kritikus kuliner Prancis yang hidungnya bisa mendeteksi perbedaan antara garam laut Himalaya dan garam laut Celtic dari jarak lima puluh meter, seorang kurator museum tekstil yang pernah pingsan karena melihat poliester murahan, dan seorang mantan juara dunia lipat serbet yang pensiun setelah mengalami cedera ligamen jari kelingking.
+
+Esmeralda mempresentasikan karyanya lebih dulu. Sebuah struktur serbet yang tajam, agresif, menyerupai pesawat tempur siluman mini. Para juri bergumam kagum, mengeluarkan lup dan sensor olfaktori. Lalu giliran Barnaby. Ia menyajikan 'Bisikan Samudra yang Lupa Arah'-nya dengan gemetar. Para juri mendekat, mengendus, menyentuh dengan ujung jari bersarung tangan putih.
+
+Keheningan menyelimuti ruangan. Lalu, ketua juri, si kritikus Prancis, berdiri. "Mesdames et Messieurs," ia memulai dengan suara baritonnya yang menggema, "Setelah pertimbangan mendalam dan analisis spektroskopi..." Ia berhenti sejenak untuk efek dramatis. "...Pemenangnya adalah... Monsieur Barnaby Buttercup!"
+
+Ruangan gempar. Esmeralda tampak seperti baru saja menelan landak laut hidup. "Impossible!" pekiknya.
+
+Ketua juri mengangkat tangan. "Lipatan Madame Jepit memang secara teknis brilian," jelasnya. "Namun," ia menunjuk ke arah serbet Esmeralda dengan ujung penanya, "Agen pengaku ilegal yang ia gunakan—yang ternyata bukan di wasabi, melainkan disemprotkan langsung ke kain sebelum kompetisi—bereaksi secara kimiawi dengan minyak alami dari *otoro* yang sangat delikat ini, menciptakan semburat kehijauan yang mengerikan pada permukaan ikan!" Gasps terdengar di seluruh ruangan. "Sebaliknya," lanjutnya, beralih ke karya Barnaby, "Lipatan Monsieur Buttercup, meskipun tampak sederhana, memiliki kualitas tak terduga. Saat setetes kecil kecap asin—yang secara tidak sengaja terciprat oleh asisten juri yang gugup—jatuh di dekat *otoro*, serat unik dari Sutra Bulan Peru dalam lipatan 'Bisikan Samudra' ini, secara ajaib menyerapnya seketika! Menyelamatkan presentasi ikan yang tak ternilai ini! Ini bukan sekadar lipatan, ini adalah sinergi! Keajaiban absorpsi spontan!"
+
+## Kemenangan Tak Terduga dan Filosofi Serbet
+
+Esmeralda diseret keluar oleh petugas keamanan serbet, berteriak tentang konspirasi dan serat sintetis. Barnaby berdiri terpaku, memeluk Piala Serbet Emas yang berkilauan. Ia tidak memikirkan kemenangan, atau kemuliaan, atau bahkan hadiah uangnya (yang cukup untuk membeli pulau kecil di Karibia). Ia merenungkan kebenaran universal yang baru saja terungkap: terkadang, lipatan terbaik bukanlah yang paling rumit atau paling kaku, tetapi yang paling siap menghadapi tumpahan kecap asin yang tak terduga. Dunia ini, pikirnya dengan kepuasan yang dalam, memang jauh lebih masuk akal jika dilihat melalui prisma serbet yang terlipat dengan benar. Atau setidaknya, serbet yang daya serapnya bagus.
+
+---
+**Illustration:** "An absurdly intense judging scene in a hyper-fancy restaurant. Three eccentric judges wearing lab coats over tuxedos are peering intently through giant magnifying glasses and sniffing with complex olfactory gadgets at two plates of sashimi. One plate features a single slice of tuna next to a napkin folded into a sharp, aggressive shape that is emitting a faint green glow where it touches the fish. The other plate has a similar tuna slice next to a napkin folded into a slightly messy, wave-like shape, which has a tiny, almost invisible soy sauce stain perfectly absorbed into one of its folds. The chef who made the messy fold looks bewildered but hopeful, while the chef of the glowing napkin looks furious."

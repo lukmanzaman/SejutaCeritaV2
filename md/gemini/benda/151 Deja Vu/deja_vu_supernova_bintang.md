@@ -1,0 +1,78 @@
+# Peristiwa Kosmik Lokal dan Mi Instan Kadaluwarsa
+
+Profesor Agastya Rempah merasa pernah mengalami momen ini sebelumnya. Bukan firasat samar, tetapi kepastian absolut yang membuat bulu kuduknya berdiri seperti mencoba memberi hormat. Ia sedang menatap lensa okuler Teleskop Pala Raksasa kebanggaan Kota Rempah-Rempah Wangi, ketika secangkir kopi tubruk robusta dengan ampas berbentuk konstelasi ambigu tersenggol sikunya. Cairan panas itu tumpah ke atas catatan pengamatannya yang paling krusial, menciptakan noda cokelat baru yang secara aneh menyerupai peta rute angkot nomor 03. Ya, persis seperti ini. Kopi yang sama, sudut tumpahan yang sama, bahkan kekesalan level menengah yang sama persis bergejolak di dadanya. Ini deja vu kuadrat.
+
+Kota Rempah-Rempah Wangi, tempat Profesor Agastya mengabdikan hidupnya pada studi benda langit dan seni menghindari lubang di trotoar, memang kota yang aneh. Bangunannya cenderung membulat, udaranya selalu beraroma pala campur kapulaga dengan sedikit hint knalpot bocor, dan warganya memiliki toleransi tinggi terhadap hal-hal ganjil. Observatorium tempat Agastya bekerja, misalnya, berbentuk parutan pala raksasa dan sering disangka sebagai instalasi seni urban oleh turis yang kurang informasi. Di sinilah, di bawah kubah parutan logam itu, Profesor Agastya sedang bergulat dengan dua fenomena sekaligus: kemungkinan ledakan supernova di galaksi tetangga yang sangat jauh (sekitar tiga blok dari galaksi kita, menurut perhitungannya yang sedikit optimis) dan perasaan mengulang kejadian yang menyebalkan ini.
+
+"Bintang ZKZ-007 menunjukkan fluktuasi luminasi yang tidak biasa," gumamnya pada dirinya sendiri, atau mungkin pada debu kosmik imajiner yang melayang di ruangan. "Energinya meningkat secara eksponensial. Ini dia. Supernova yang saya ramalkan menggunakan metode Analisis Endapan Kopi!" Ia menunjuk noda kopi yang kini sudah agak mengering di kertas catatannya. "Lihat? Bentuknya jelas sekali mengarah ke ledakan kataklismik!" Yang dilihat orang lain mungkin hanya noda kopi berbentuk seperti bebek sedang memakai topi fedora, tapi bagi Profesor Agastya, itu adalah konfirmasi ilmiah. Keyakinan ini sedikit terganggu oleh perasaan bahwa ia pernah mengucapkan kalimat yang sama persis, mungkin kemarin, atau lima menit yang lalu, dengan intonasi yang identik.
+
+## Kegelisahan Aroma Mi dan Teori Lampu Jalan
+
+Kabar mengenai potensi supernova dan perasaan deja vu yang aneh mulai menyebar di Kota Rempah-Rempah Wangi secepat gosip tentang diskon terbaru di Toko Kelontong Pak Makmur. Namun, sumber penyebarannya bukan dari observatorium, melainkan dari gerobak mi instan Bu Parmi Gingsul. Bu Parmi, seorang wanita paruh baya dengan senyum yang menampilkan gigi gingsul ikoniknya, menjual varian mi instan paling populer di kota: "Mi Instan Rasa Deja Vu."
+
+"Rasanya seperti pernah makan mi ini sebelumnya, tapi lebih enak!" begitu slogan tidak resmi yang sering diucapkan pelanggan setianya. Hari itu, Bu Parmi merasa ada yang berbeda. "Aneh, Pak Profesor," katanya pada Agastya yang mampir untuk membeli sarapan kedua (kopi saja tidak cukup untuk menghadapi kosmos). "Dari pagi, semua pelanggan bilang mereka merasa aneh. Kayak baru aja bayar, eh, kok rasanya udah bayar lagi. Terus ada yang ngikat tali sepatu, katanya udah tiga kali ngikat di tempat yang sama."
+
+Profesor Agastya mengangguk serius sambil menyeruput kuah mi yang memang terasa familiar secara membingungkan. "Itu dia, Bu Parmi! Efek gelombang temporal dari supernova ZKZ-007! Ledakannya begitu dahsyat hingga riaknya mencapai kita melintasi ruang dan waktu, menyebabkan perulangan kecil dalam persepsi kita!" Penjelasan ini terdengar sangat ilmiah dan meyakinkan, terutama karena diucapkan dengan nada seorang ahli.
+
+Bu Parmi hanya manggut-manggut. "Oh, gitu toh. Saya kira karena saya tadi pagi salah masukin bumbu. Ada satu bungkus bumbu aneh, warnanya agak oranye terang, kayak paprika tapi baunya kayak kenangan masa lalu. Mungkin itu penyebabnya?" Ia menunjuk tumpukan bungkus mi di gerobaknya. Salah satu roda gerobaknya tampak sedikit miring dan bergoyang-goyang setiap kali ada angin sepoi-sepoi, sebuah detail minor yang tidak diperhatikan siapa pun.
+
+Namun, tidak semua orang terkesan dengan teori kosmik Profesor Agastya. Pak Komet Blencong, pensiunan petugas penerangan jalan yang kini mendedikasikan hidupnya untuk mengomentari segala hal dari bangku taman, punya teori sendiri. "Supernova apaan!" serunya pada siapa saja yang mau mendengar. "Itu cuma lampu sorot baru di stadion sepak bola Kelurahan Mekar Jaya yang lagi diuji coba! Silau banget memang, kayak bintang mau meledak. Dan soal deja vu itu," ia merendahkan suaranya, "itu pasti gara-gara pengharum ruangan otomatis di kantor kecamatan. Disemprot tiap lima menit, baunya sama terus. Bikin orang jadi kayak ngulang waktu!"
+
+Pak Komet sangat yakin dengan teorinya, bahkan membawa kunci Inggris raksasa kemana-mana, bersiap "memperbaiki" sumber cahaya misterius itu jika sudah terlalu mengganggu. Warga kota terpecah antara teori supernova temporal, teori bumbu mi instan misterius, dan teori lampu stadion plus pengharum ruangan. Kebingungan ini menambah aroma khas Kota Rempah-Rempah Wangi.
+
+## Eskalasi Luminasi dan Kebingungan Massal
+
+Hari-hari berikutnya, fenomena aneh semakin intens. Cahaya di langit malam yang ditunjuk Profesor Agastya sebagai Bintang ZKZ-007 memang tampak semakin terang, meski bagi mata awam, ia tidak lebih terang dari lampu neon toko sembako di ujung jalan. Yang lebih meresahkan adalah gelombang deja vu yang semakin sering dan kuat melanda warga kota.
+
+Seorang pegawai bank merasa ia sudah menghitung tumpukan uang yang sama sebanyak tujuh kali, padahal nasabahnya baru datang sekali. Seorang guru TK panik karena merasa sudah menyanyikan lagu "Topi Saya Bundar" delapan belas kali berturut-turut, meskipun murid-muridnya tampak menikmati pengulangan itu. Bahkan kucing-kucing liar di gang belakang pasar dilaporkan mengejar ekor mereka sendiri dengan frekuensi yang tidak biasa, seolah lupa kalau mereka baru saja melakukannya.
+
+Profesor Agastya semakin panik sekaligus bersemangat. "Ini dia! Puncaknya semakin dekat! Gelombang temporalnya semakin kuat!" teriaknya dari balkon observatorium, meskipun tidak ada yang mendengarnya kecuali seekor cicak yang sedang merenungi pilihan hidupnya di dinding. Ia mencatat setiap laporan deja vu dari warga dengan cermat, mencoba mencari pola. Anehnya, banyak laporan yang melibatkan tindakan sepele: lupa meletakkan kunci, merasa sudah menyapa tetangga yang sama, atau tiba-tiba teringat rasa Mi Instan Rasa Deja Vu Bu Parmi.
+
+"Ini pasti ada hubungannya!" gumam Agastya. "Mungkin mi instan itu bertindak sebagai... sebagai... reseptor temporal! Ya! Kandungan monosodium glutamatnya mungkin beresonansi dengan frekuensi ledakan supernova!" Ia mencatat teori baru ini di atas serbet kertas berwarna cerah dari gerobak Bu Parmi, serbet yang sama yang ia gunakan beberapa hari lalu untuk menyeka tumpahan kopi pertamanya (atau kedua?). Serbet itu kini tampak sedikit lecek dan memiliki noda samar berbentuk... mungkin konstelasi Orion, atau mungkin hanya bekas sambal.
+
+Sementara itu, Pak Komet Blencong semakin gusar. Cahaya terang di langit malam membuatnya sulit tidur. "Sudah kubilang itu lampu stadion sialan!" gerutunya sambil mengasah kunci Inggris raksasanya. "Dan pengharum ruangan kecamatan itu makin menyengat! Pasti mereka ganti merek murahan!" Ia mulai berpatroli di malam hari, mencari sumber cahaya dan bau yang mengganggu itu.
+
+Bu Parmi sendiri mulai kehabisan stok bumbu oranye misterius itu. "Aduh, tinggal sedikit ini bumbu 'Paprika Temporal'-nya," keluhnya. Ia tidak tahu nama asli bumbu itu, jadi ia menamainya sendiri. "Padahal laris manis. Orang-orang bilang bikin nagih sekaligus bikin bingung." Roda gerobaknya yang miring tampak semakin parah, membuat gerobak itu sedikit condong ke kiri.
+
+Narasi kota mulai terfragmentasi. Setiap orang punya cerita deja vu mereka sendiri, kecil namun mengganggu. Kota Rempah-Rempah Wangi, yang biasanya hanya beraroma rempah, kini juga beraroma kebingungan eksponensial dan sedikit rasa mi instan. Langit malam semakin terang, dan perasaan "ini sudah pernah terjadi" semakin pekat di udara.
+
+## Puncak Kebingungan dan Roda Gerobak yang Memilih Takdirnya Sendiri
+
+Malam itu tiba. Langit di arah yang ditunjuk Profesor Agastya bersinar dengan intensitas yang belum pernah terjadi sebelumnya. Cahayanya begitu terang hingga bayangan benda-benda tampak ganda, seolah waktu sendiri sedang gagap. Profesor Agastya berdiri terpaku di depan teleskopnya, napasnya tertahan. "Ini dia... puncaknya!"
+
+Tepat pada saat cahaya mencapai intensitas maksimal, sesuatu yang luar biasa terjadi. Seluruh penduduk Kota Rempah-Rempah Wangi, dari Walikota yang sedang menandatangani surat keputusan yang rasanya sudah pernah ia tandatangani, hingga kucing yang sedang mengejar ekornya di gang sempit, semuanya membeku. Selama sepersekian detik yang terasa seperti keabadian mini, setiap orang mengalami deja vu kolektif yang masif. Rasanya seperti mereka *baru saja* menyaksikan puncak cahaya itu beberapa saat sebelumnya.
+
+Dunia terasa berputar sesaat, lalu kembali normal. Namun, efek kejutnya memicu kekacauan ringan bergaya Kota Rempah-Rempah Wangi. Orang-orang saling pandang dengan bingung. "Eh, tadi udah lihat kan?" tanya seseorang di pasar malam. "Lihat apa?" sahut yang lain. "Itu... cahaya tadi?" "Yang mana? Yang barusan atau yang tadi sebelum barusan?"
+
+Di tengah kebingungan massal itu, Pak Komet Blencong melihat cahaya terang itu dan akhirnya memutuskan bertindak. "Cukup sudah!" raungnya, mengangkat kunci Inggris raksasanya. Ia berlari ke arah yang ia yakini sebagai sumber cahaya – yang kebetulan mengarah ke kompleks perkantoran baru di pinggir kota, bukan ke stadion atau langit.
+
+Di lokasi lain, di jalanan yang sedikit menurun di depan observatorium, kebingungan itu memiliki efek yang berbeda. Getaran kolektif dari keterkejutan warga, ditambah dengan kemiringan jalan dan kondisi roda gerobaknya yang sudah mencapai batas toleransi material, membuat gerobak Mi Instan Bu Parmi mulai bergerak. Perlahan pada awalnya, lalu semakin cepat, roda yang miring itu bertindak sebagai kemudi yang tidak disengaja, mengarahkan gerobak itu lurus menuju... Observatorium Parutan Pala Raksasa.
+
+"Hei! Gerobakku!" teriak Bu Parmi, tapi suaranya tenggelam dalam gumaman kebingungan warga.
+
+BRUK!
+
+Gerobak mi instan itu menghantam dasar observatorium dengan kekuatan yang cukup untuk membuat seluruh struktur bergetar. Di dalam, Profesor Agastya tersentak dari keterpakuannya pada cahaya supernova (atau apa pun itu). Getaran itu menyebabkan teleskopnya, yang mungkin sejak awal sedikit miring karena pemasangan yang kurang presisi oleh kontraktor yang dibayar per jam, bergeser beberapa milimeter krusial.
+
+## Penjelasan Ilmiah (Versi Lokal) dan Aroma Paprika Temporal
+
+Saat cahaya di langit mulai meredup perlahan, begitu pula sensasi deja vu kolektif. Kebingungan mulai berganti dengan rasa ingin tahu dan sedikit rasa lapar (efek samping mencium aroma mi instan yang tumpah dari gerobak Bu Parmi).
+
+Profesor Agastya, sedikit terguncang oleh tabrakan gerobak, kembali menatap lensa okuler teleskopnya yang kini sedikit bergeser. Pemandangan yang ia lihat sekarang berbeda. Cahaya terang itu memang ada, tapi sumbernya... bukan bintang yang meledak. Melalui lensa yang kini (secara tidak sengaja) terkalibrasi dengan benar, ia bisa melihat detail yang lebih jelas: struktur logam berkilauan, logo berbentuk dua lengkungan emas, dan tulisan besar berkedip: "Grand Opening McDonaald Interstellar - Cabang Nebula Kepala Kuda! Nikmati Big Maac Kosmik Kami!"
+
+Ternyata, "supernova" itu adalah pesta kembang api spektakuler dan lampu sorot super terang dari pembukaan restoran cepat saji antarplanet baru yang terletak di orbit rendah Bumi, tepat di atas Kota Rempah-Rempah Wangi. Cahayanya yang intens dipantulkan oleh satelit komunikasi tua yang kebetulan terbuat dari bahan mirip teflon anti lengket, membuatnya tampak seperti fenomena kosmik dari sudut pandang teleskop Profesor Agastya yang sedikit miring.
+
+Lalu bagaimana dengan deja vu? Profesor Agastya menggaruk kepalanya, teorinya tentang gelombang temporal runtuh seketika. Saat itulah Bu Parmi, sambil mengumpulkan bungkus-bungkus mi yang berserakan, menemukan catatan kecil yang terselip di antara resep rahasianya. Catatan dari pemasok bumbu langganannya.
+
+"PERHATIAN," begitu bunyinya. "Varian Bumbu Eksperimental #08 'Paprika Temporal'. Efek samping potensial: disorientasi waktu ringan, perasaan mengulang kejadian sesaat, keinginan kuat untuk makan mi lagi. Gunakan dengan risiko ditanggung sendiri. Jangan dihirup langsung."
+
+Bu Parmi menepuk dahinya. "Astaga! Jadi benar gara-gara bumbu ini!" Rupanya, pagi itu ia tidak sengaja menggunakan seluruh stok bumbu eksperimental tersebut karena mengira itu paprika biasa. Hampir seluruh kota yang sarapan atau makan siang mi instannya terpapar efek aneh bumbu tersebut. Deja vu massal itu bukan fenomena kosmik, tapi kasus keracunan makanan ringan berskala kota yang sangat spesifik.
+
+Profesor Agastya terdiam. Ia melihat kembali noda kopi di catatannya, lalu serbet dari gerobak Bu Parmi yang ia gunakan. Noda kopi itu memang mirip rute angkot 03. Dan serbet itu... ia baru sadar sekarang. Noda samar di serbet itu bukan konstelasi Orion. Itu adalah sketsa kasar gerobak mi yang menabrak gedung bulat, persis seperti yang baru saja terjadi. Rupanya, analisis endapan kopinya tidak meramalkan supernova, tapi meramalkan kecelakaan gerobak mi instan.
+
+Pak Komet Blencong kembali ke taman dengan wajah puas, meskipun sedikit bingung karena tidak menemukan lampu stadion yang rusak untuk diperbaiki. "Entah apa yang kulakukan, tapi cahayanya sudah redup sekarang," katanya bangga sambil menyarungkan kembali kunci Inggrisnya. "Pasti gara-gara aku tadi mengencangkan baut hidran di dekat kantor McDonaald itu."
+
+Kehidupan di Kota Rempah-Rempah Wangi perlahan kembali normal, atau senormal biasanya. Aroma pala dan kapulaga kembali mendominasi, meski sesekali masih tercium sisa-sisa aroma Paprika Temporal dan kebingungan ringan. Gerobak Bu Parmi diperbaiki (dengan roda yang lurus kali ini), dan ia kembali berjualan mi instan, meskipun varian Rasa Deja Vu untuk sementara dihentikan produksinya menunggu kiriman bumbu yang lebih aman. Serbet bernoda milik Profesor Agastya menjadi artefak lokal, dipajang di museum kota kecil itu dengan label: "Bukti Ilmiah Tabrakan Gerobak Mi yang Diramalkan Kopi." Dan di langit malam, lampu McDonaald Interstellar terus berkedip, menjadi pengingat abadi akan malam ketika seluruh kota merasa pernah mengalami semuanya sebelumnya, gara-gara kembang api, teleskop miring, dan sebungkus bumbu mi instan yang terlalu ambisius.
+
+---
+**Illustration:** "A wide-angle, slightly distorted view of the whimsical 'Kota Rempah-Rempah Wangi'. In the foreground, Bu Parmi's noodle cart, with one distinctly wonky wheel, is mid-crash into the base of a giant, metal nutmeg grater-shaped observatory. Instant noodles and colorful spice packets fly comically through the air. In the background, the night sky is ridiculously bright with flashy, colorful fireworks spelling out 'McDonaald Interstellar'. Professor Agastya is peeking out from an observatory window with a bewildered expression, holding a coffee-stained napkin. Pak Komet Blencong stands nearby, proudly holding a giant wrench, looking smugly at the fading fireworks."

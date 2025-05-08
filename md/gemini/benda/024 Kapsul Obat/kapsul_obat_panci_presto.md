@@ -1,0 +1,60 @@
+# Kronik Kapsul Kedaluwarsa dan Panci Tekanan Tinggi Psikologis
+
+## Bab Satu: Di Mana Sebuah Apotek dan Sebuah Panci Memulai Konspirasi Tak Sengaja
+
+Apotek Harapan Terakhir (Dan Mungkin Sedikit Diskon) bukanlah tempat yang akan Anda datangi kecuali Anda benar-benar kehabisan pilihan, atau jika Anda secara spesifik mencari salep anti-gatal dengan aroma lavender yang samar-samar mengingatkan pada kaus kaki basah. Bertengger di sudut jalan yang lebih sering dilalui kucing liar daripada pelanggan, apotek ini dijalankan oleh dua jiwa yang agak kurang beruntung: Pak Hardiman, pemiliknya, yang keyakinannya pada kekuatan penyembuhan plester luka hanya disaingi oleh kecintaannya pada pembukuan yang rapi; dan Barnaby "Barney" Bumble, apoteker paruh waktu yang menderita kondisi langka yang membuatnya alergi terhadap konsep hari Selasa.
+
+Barney menghabiskan sebagian besar waktunya merenungkan misteri kehidupan yang tidak penting, seperti mengapa tutup botol sirup obat batuk selalu terasa lengket tidak peduli seberapa hati-hati Anda menuangnya, atau apakah debu di rak obat memiliki kesadaran kolektif. Hobinya yang lain adalah mencoba memasak resep-resep warisan neneknya, seorang wanita yang percaya bahwa semua penyakit di dunia, mulai dari flu biasa hingga ketidakmampuan membayar pajak, dapat disembuhkan dengan sup ayam yang dimasak dalam panci presto antik yang berbunyi seperti seekor badger yang sedang belajar bermain terompet. Panci presto keramat ini, sebuah artefak perunggu yang penyok di sana-sini dan berbau samar-samar seperti ambisi yang gagal, kini menghuni dapur kecil di belakang apotek, menunggu momen kejayaannya (atau ledakannya, tergantung pada tingkat tekanan).
+
+Suatu pagi (untungnya bukan Selasa), sebuah kiriman datang dari perusahaan farmasi yang namanya terdengar kurang meyakinkan: "Farmasi Maju Mundur: Solusi Hari Ini untuk Masalah Kemarin!". Kiriman itu berisi sekotak kapsul berwarna ungu cerah dengan nama generik yang rumit dan tidak mungkin diucapkan, sesuatu seperti *Fluoxetomytriptylcyclobenzaprine-o-rama*. Brosurnya mengklaim obat itu adalah "terobosan revolusioner untuk mengatasi ketidaknyamanan umum", sebuah deskripsi yang begitu kabur sehingga bisa berarti apa saja, mulai dari mengobati sakit punggung hingga membantu Anda melupakan bahwa Anda lupa mematikan kompor. Barney, yang merasa sedikit tidak nyaman (mungkin karena memikirkan hari Selasa yang akan datang), menatap kapsul-kapsul itu dengan curiga sebelum menyimpannya di rak paling belakang, di sebelah obat tetes mata kadaluwarsa dan permen pelega tenggorokan rasa durian.
+
+## Bab Dua: Sup Ayam, Kapsul Ungu, dan Awal dari Kegilaan Melodik
+
+Malam harinya, didorong oleh rasa lapar dan keinginan samar untuk membuktikan teori neneknya, Barney memutuskan untuk memasak Sup Ayam Penyembuh Segala. Dengan gerakan setengah sadar seorang pria yang otaknya lebih fokus pada kemungkinan invasi alien skala kecil daripada proporsi kaldu ayam, Barney mulai meracik bahan-bahannya di dapur belakang. Di tengah simfoni dentingan sendok dan suara panci presto yang mulai melantunkan aria disonan khasnya, sebuah tragedi kecil terjadi.
+
+Saat meraih stoples merica, siku Barney menyenggol kotak kapsul *Fluoxetomytriptylcyclobenzaprine-o-rama* yang entah bagaimana bisa berpindah tempat dari rak belakang ke dekat kompor (Barney curiga ada campur tangan gaya gravitasi lokal yang anomali). Beberapa kapsul ungu cerah itu meluncur anggun di udara, melakukan pirouette singkat, sebelum mendarat dengan bunyi 'plop' lembut ke dalam kaldu ayam yang sedang mendidih di dalam panci presto.
+
+"Ah, sudahlah," gumam Barney, terlalu lelah untuk peduli. "Paling-paling rasanya jadi agak... ungu." Dia menutup panci presto itu rapat-rapat, memutar katupnya, dan membiarkan mesin infernal neneknya melakukan tugasnya.
+
+Satu jam kemudian, aroma aneh mulai memenuhi apotek. Bukan aroma sup ayam yang kaya, melainkan wangi lavender campur ozon dan sedikit aroma nostalgia akan permen karet merek tertentu yang sudah tidak diproduksi lagi. Panci presto itu sendiri tampak tenang, hanya mengeluarkan desisan lembut yang terdengar hampir seperti... bisikan? Barney, yang perutnya sudah keroncongan hebat, mengabaikan tanda-tanda peringatan kosmik ini. Dia membuka panci (dengan hati-hati, tentu saja; dia masih ingat insiden saus kacang yang menempel di langit-langit selama seminggu), menuang sup ke dalam mangkuk, dan menyeruput kuahnya yang berwarna ungu pucat.
+
+Rasanya... tidak terlalu buruk. Sedikit seperti ayam, sedikit seperti sabun mandi, dan ada *aftertaste* aneh yang membuatnya ingin menepuk-nepuk kepala dan berkata, "Siapa anak baik?". Tapi efek yang paling aneh baru muncul beberapa menit kemudian. Saat sedang mencuci mangkuk, Barney mendapati dirinya tanpa sadar menyanyikan lirik, "Buka sitik, jos!" dengan nada yang cukup meyakinkan. Dia berhenti, terkejut. Dia bahkan tidak suka lagu itu. Lalu, tanpa bisa dikendalikan, mulutnya mulai melantunkan, "Aku kudu piye? Lakonku iki..."
+
+Barney menatap pantulan dirinya di jendela yang berembun. Matanya melebar ngeri. Kapsul itu. Sup itu. Panci presto terkutuk itu! Efek samping "ketidaknyamanan umum" ternyata adalah transformasi sementara menjadi mesin karaoke dangdut koplo berjalan.
+
+## Bab Tiga: Epidemi Lavender dan Keinginan Mendadak untuk Membeli Mesin Tik
+
+Malangnya bagi lingkungan sekitar, uap berwarna lavender dari panci presto Barney tidak hanya tinggal di dapur. Melalui sistem ventilasi apotek yang sudah tua dan penuh teka-teki (yang kadang-kadang malah meniupkan udara dari luar ke dalam), uap ajaib itu menyebar perlahan ke jalanan yang sunyi.
+
+Efeknya tidak langsung terasa, tetapi perlahan tapi pasti, keanehan mulai merayap. Pak RT, seorang pria pensiunan yang biasanya menghabiskan malamnya menonton berita sambil mengeluh tentang harga bawang, tiba-tiba terlihat di halaman rumahnya pada pukul dua pagi, mengenakan sarung dan helm sepeda, mencoba memecahkan rekor dunia lari karung solo. Nyonya Primrose, tetangga sebelah yang selalu mencurigai Barney menyimpan reptil raksasa di ruang bawah tanah, mulai mendekorasi petak mawarnya dengan pola rumit menggunakan sendok makan dan garpu perak. Di ujung jalan, sekelompok anak kecil yang seharusnya sudah tidur, berkumpul di bawah lampu jalan, berdebat sengit tentang keunggulan relatif antara mesin tik Underwood dan Olivetti.
+
+Keesokan paginya, suasana di lingkungan itu terasa... berbeda. Ada semacam energi gelisah di udara, seperti semua orang baru saja bangun dari mimpi yang sangat aneh tentang liburan di pantai yang tidak pernah ada. Orang-orang saling menyapa dengan senyum kosong, mata mereka memancarkan kerinduan yang tak bisa dijelaskan untuk sesuatu yang melibatkan pasir, kelapa, dan mungkin flamingo tiup.
+
+Barney, yang efek dangdutnya sudah mereda (meskipun dia masih sesekali bersenandung "Jaran Goyang" tanpa sadar), mulai merasa panik. Pak Hardiman datang pagi itu dengan ekspresi bingung. "Barney," katanya sambil merapikan tumpukan plester, "semalam saya bermimpi aneh. Saya sedang berlibur di Bahama, minum koktail dari batok kelapa, padahal saya bahkan tidak tahu di mana Bahama itu. Dan kenapa tiba-tiba saya ingin sekali membeli mesin jahit antik?"
+
+Barney menelan ludah. Dia melirik ke arah dapur, di mana panci presto itu duduk dengan angkuh di atas kompor, tampak polos seperti bayi badger yang baru lahir. Ini lebih buruk dari yang dia kira. Ini bukan sekadar efek samping pribadi; ini adalah kontaminasi nostalgia massal skala lingkungan.
+
+## Bab Empat: Investigasi Setengah Hati dan Penemuan Klakson Penyelamat
+
+Barney dan Pak Hardiman (yang lebih termotivasi oleh potensi penurunan penjualan plester akibat warga yang terlalu sibuk bernostalgia untuk terluka) memulai investigasi yang serampangan. Mereka memeriksa pasokan air (rasanya normal, hanya sedikit seperti kaporit), menyalahkan menara pemancar ponsel baru (meskipun itu hanya menyiarkan sinyal untuk resep kue bolu), dan bahkan mencurigai seekor kucing oranye yang tidur terlalu nyenyak di depan apotek (kucing itu hanya mendengkur saat ditanyai).
+
+Panci presto itu sendiri tetap menjadi tersangka bisu. Ia hanya mendesis pelan saat didekati, seolah menyimpan rahasia alam semesta atau setidaknya resep rendang yang sangat enak. Barney teringat pada kapsul ungu itu. Dia memeriksa kotak yang tersisa. Hanya ada satu kapsul yang hilang, bukan beberapa seperti yang dia ingat. Apakah ingatannya mulai kacau? Atau apakah kapsul itu memiliki kemampuan berkembang biak spontan di lingkungan bertekanan tinggi? Pertanyaan-pertanyaan ini terlalu rumit untuk otaknya yang sudah lelah.
+
+Saat sedang merenung di depan rak teh herbal, putus asa mencari solusi, sebuah truk sampah berklakson keras di luar jendela. Suara melengking yang memekakkan telinga itu entah bagaimana terasa... menyegarkan. Pada saat yang sama, Barney tanpa sengaja menyenggol sekotak teh melati basi yang sudah berbulan-bulan tidak laku. Aroma melati yang agak asam bercampur dengan gema klakson truk sampah.
+
+Sebuah ide gila, sejenis ide yang hanya bisa muncul di otak yang telah terpapar uap sup ayam ungu dan lirik dangdut, terbentuk di benak Barney. Dia menyeduh teh melati basi itu, menunggu truk sampah berikutnya lewat, dan pada saat klakson berbunyi lagi, dia menghirup dalam-dalam aroma teh sambil berkonsentrasi pada suara klakson.
+
+Anehnya, keinginan samar untuk membeli ukulele dan pindah ke Hawaii yang menghantuinya sejak pagi, perlahan memudar. Dia merasa... normal kembali. Atau setidaknya, senormal Barney biasanya.
+
+## Bab Lima: Resolusi Aroma Melati dan Koleksi Tutup Botol yang Tidak Dapat Dijelaskan
+
+Menyadari bahwa dia mungkin telah menemukan penawar yang paling tidak masuk akal dalam sejarah farmasi, Barney segera bertindak. Dia menyeduh satu teko besar teh melati basi dan, dengan bantuan Pak Hardiman (yang dibujuk dengan janji bonus plester), menyemprotkan larutan itu ke udara melalui kipas angin meja yang diarahkan ke luar jendela, sambil memutar rekaman suara klakson truk sampah berulang-ulang dengan volume maksimal.
+
+Lingkungan sekitar bereaksi dengan kebingungan kolektif. Pak RT berhenti berlari karung dan menatap helm sepedanya seolah baru pertama kali melihatnya. Nyonya Primrose mulai mencabuti sendok garpu dari tamannya dengan ekspresi jijik. Anak-anak berhenti berdebat tentang mesin tik dan mulai bertanya kapan waktu makan malam.
+
+Dalam beberapa jam, epidemi nostalgia lavender itu tampaknya telah berakhir. Kehidupan kembali normal, atau setidaknya senormal biasanya di lingkungan itu. Namun, ada satu efek samping residual yang aneh. Semua orang, dari Pak RT hingga bayi terakhir yang lahir, tiba-tiba mengembangkan hasrat yang kuat untuk mengumpulkan tutup botol soda. Pasar loak lokal dibanjiri permintaan tutup botol langka, dan perdebatan sengit tentang nilai tutup botol edisi terbatas kini menggantikan keluhan tentang harga bawang.
+
+Barney memutuskan bahwa resep sup ayam neneknya, terutama jika melibatkan kontaminasi farmasi yang tidak disengaja, mungkin sebaiknya disimpan untuk dirinya sendiri. Panci presto itu, setelah dibersihkan secara menyeluruh (dan mungkin di-eksorsis sedikit, untuk jaga-jaga), kini berfungsi sebagai rumah baru bagi koleksi kaktus Barney yang terus bertambah. Pak Hardiman, meskipun sedikit kecewa karena tidak ada lonjakan penjualan plester akibat nostalgia massal, tetap memberi Barney bonus: sebuah brosur perjalanan ke Bahama (diskon 10% jika memesan sebelum hari Selasa). Barney hanya bisa tersenyum kecut dan berharap tidak ada yang bertanya mengapa apoteknya sekarang selalu berbau samar seperti teh melati basi dan klakson truk.
+
+---
+**Illustration:** "A chaotic suburban night scene. In the foreground, a man in pajamas and a bicycle helmet is hopping in a burlap sack race against himself. Next door, a woman angrily yanks spoons and forks out of her flower garden. In the background, a small, old-fashioned pharmacy ('Apotek Harapan Terakhir') has faint purple steam wafting from its chimney. A group of small children under a streetlight are intensely examining bottle caps. The overall style is whimsical, slightly surreal, and cartoonishly absurd."

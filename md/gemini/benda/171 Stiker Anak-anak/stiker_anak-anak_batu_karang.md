@@ -1,0 +1,46 @@
+# Stiker Berkilau Di Atas Karang Yang Muram
+
+### Departemen Urusan yang Lebih Baik Ditinggalkan Sendiri
+
+Barnaby Grumblesole menatap hamparan batu karang di hadapannya dengan ekspresi yang biasanya hanya diperuntukkan bagi formulir pajak yang hilang atau teh yang terlalu encer. Pantai Kerikil Tajam, demikian nama tempat yang ironisnya lebih banyak karang daripada kerikil dan ketajamannya lebih terasa di angin laut yang menusuk tulang daripada bebatuannya, adalah lokasi tugas terbarunya. Dan tugasnya? Mengawasi "Festival Tahunan Perdana Menghias Batu Karang Pesisir dengan Stiker Anak-Anak".
+
+Barnaby bekerja untuk Departemen Urusan Sepele dan Tidak Penting (DUSDT), sebuah cabang birokrasi yang keberadaannya sering diperdebatkan bahkan oleh para pegawainya sendiri. Tugas DUSDT adalah menangani hal-hal yang terlalu remeh untuk departemen lain tapi entah bagaimana tetap membutuhkan formulir rangkap tiga. Festival stiker ini adalah gagasan brilian Agnes Periwinkle, seorang wanita dengan antusiasme yang berbanding terbalik dengan kepraktisan idenya, yang percaya bahwa menempelkan stiker bergambar binatang lucu dan pelangi berkilauan pada batu karang dapat "meningkatkan moral geologis" dan "membangun jembatan antar-generasi melalui seni perekat berperekat". Barnaby curiga batu karang tersebut memiliki moral yang sama stabilnya dengan politisi saat musim pemilu dan tidak terlalu peduli pada gambar anak kucing bermain benang wol.
+
+Dia menghela napas, aroma garam dan ikan basi bercampur menjadi parfum keputusasaan. Pasir, musuh bebuyutan sepatu kantornya, sudah menyusup ke dalam kaus kakinya. Dan stiker-stiker itu... oh, stiker-stiker itu. Unicorn bersayap, anak anjing bermata besar, dan yang paling buruk, dinosaurus kecil yang mengenakan helm astronot berwarna perak. Stiker dinosaurus itu tampak muncul di mana-mana dengan frekuensi yang mengganggu, seolah spesies prasejarah antarplanet ini sedang melakukan invasi senyap ke Pantai Kerikil Tajam.
+
+### Perlombaan Perekat dan Kepanikan Pasang Naik Hipotetis
+
+Kompetisi dimulai dengan semangat yang membingungkan. Orang-orang dewasa dan anak-anak, dengan konsentrasi setara ahli bedah otak, membungkuk di atas batu-batu karang yang tampak pasrah. Lembaran stiker berkilauan tertiup angin, beberapa menempel di rumput laut, yang lain di hidung peserta yang terlalu fokus. Agnes Periwinkle berlarian kesana kemari dengan clipboard, memberikan "poin gaya" untuk penempatan stiker yang menurutnya "harmonis secara spiritual dengan alga".
+
+Tiba-tiba, kepanikan kecil merebak. Seseorang—seorang pria dengan kumis yang tampak digambar dengan spidol permanen—berteriak tentang pasang naik. "Karya seni kita! Air laut akan melarutkan perekatnya!" serunya, memicu gelombang kekhawatiran kolektif. Orang-orang mulai memindahkan batu karang yang lebih kecil ke tempat yang lebih tinggi, sebuah usaha yang sia-sia mengingat sebagian besar batu karang itu berakar kuat di bumi seolah berkata, "Aku sudah di sini jutaan tahun, aku tidak akan pindah hanya karena stiker nagamu terancam basah."
+
+Barnaby, alih-alih menenangkan massa, malah disibukkan oleh potensi mimpi buruk birokrasi: formulir klaim asuransi stiker. Dia mulai membayangkan tajuk berita: "Skandal Stiker Basah: DUSDT Gagal Lindungi Aset Perekat Nasional". Dia mengeluarkan buku catatannya dan mulai menyusun draf formulir darurat, "Formulir Klaim Kerusakan Stiker Akibat Fenomena Alam Tak Terduga (Pasang Naik)", lengkap dengan kolom untuk "Nomor Seri Stiker" dan "Tingkat Kelunturan Warna (skala 1-5)".
+
+Sementara itu, stiker dinosaurus astronot terus muncul. Di ujung teleskop seorang pengamat burung amatir. Menempel miring di papan pengumuman jadwal kapal feri (yang hanya beroperasi setiap Selasa ketiga bulan ganjil). Bahkan, saat Barnaby menatap Agnes yang sedang memberi semangat pada seorang anak yang stiker beruang madunya terbalik, dia melihat pantulan samar dinosaurus astronot di lensa kacamata tebal wanita itu. Sesuatu yang aneh sedang terjadi, lebih aneh dari festival itu sendiri.
+
+Kemudian muncul "Skandal Perekat". Seorang peserta yang ambisius, Nyonya Higgins, dituduh menggunakan lem super bermerek "Badak Merekat Abadi" untuk memastikan stikernya tidak akan pernah lepas, bahkan jika dihantam tsunami metaforis berupa kritik seni. Ini dianggap kecurangan berat, karena aturan festival secara eksplisit menyatakan (di halaman 17, sub-bagian 4, paragraf c) bahwa hanya "daya rekat asli bawaan stiker yang diperbolehkan, kecuali dalam kasus stiker yang secara inheren kurang lengket, di mana penggunaan ludah secukupnya dapat dipertimbangkan setelah mengisi formulir permohonan dispensasi perekat tambahan". Barnaby ditugaskan memimpin investigasi.
+
+Saat sedang menginterogasi Nyonya Higgins (yang bersikeras bahwa daya rekat luar biasa stikernya adalah hasil dari "energi positif dan keyakinan"), seorang ibu yang panik mendekati Barnaby. "Anak saya, Kevin! Stiker dinosaurus astronot kesayangannya hilang! Seluruh koleksinya! Anda harus melakukan sesuatu, Anda kan... orang stiker resmi!"
+
+### Kebenaran yang Lebih Lengket dari Lem Badak
+
+Barnaby, terjepit di antara investigasi lem super dan laporan anak hilang (atau lebih tepatnya, stiker hilang), merasa otaknya mulai menyerupai bubur kertas bekas stiker. Dia duduk di atas batu karang yang relatif bersih (hanya ada satu stiker bintang jatuh yang tampak kesepian), mencoba menyusun laporan "Skandal Perekat" sambil mengabaikan suara ombak dan teriakan anak-anak yang memperebutkan stiker panda terakhir.
+
+Lalu, seperti potongan puzzle yang jatuh dari langit (atau mungkin hanya tertiup angin dari tumpukan stiker di dekatnya), semuanya terhubung. Stiker dinosaurus astronot. Kemunculannya yang acak tapi persisten. Koleksi Kevin yang hilang. Kecintaan Agnes pada stiker spesifik itu.
+
+Itu bukan sekadar stiker. Itu adalah *kode*.
+
+Barnaby, dengan kengerian yang dingin merayap di punggungnya (yang mungkin juga hanya angin laut), menyadari bahwa Pantai Kerikil Tajam adalah pusat operasi penyelundupan. Bukan narkoba, bukan senjata. Sesuatu yang jauh lebih... manis. Jaringan penyelundup *gula batu* ilegal, yang memasok kebutuhan para pembuat teh fanatik dan kolektor permen kuno di seluruh wilayah, menggunakan stiker dinosaurus astronot sebagai penanda rahasia. Titik penjemputan ditandai dengan stiker di tiang bendera. Agen lapangan mengidentifikasi diri dengan stiker di topi. Dan Agnes? Kolektor stiker yang naif itu tanpa sadar telah membantu mereka selama berbulan-bulan, menempelkan "inspirasi" dinosaurusnya di seluruh kota, menciptakan kebingungan yang sempurna bagi pihak berwenang (jika saja ada pihak berwenang yang peduli). Stiker Kevin dicuri oleh seorang penyelundup junior yang panik karena kehabisan penanda untuk transaksi gula batu terbarunya.
+
+Kepanikan pasang naik? Hanya pengalih perhatian. Batu karang? Mereka benar-benar tidak peduli. Moral mereka tetap stabil seperti biasa.
+
+### Epilog Perekat dan Promosi Horizontal
+
+Dengan keengganan seorang pria yang lebih suka berurusan dengan klip kertas yang macet, Barnaby melaporkan temuannya kepada Sersan Barlow dari Polisi Pantai Kerikil Tajam. Sersan Barlow, yang lebih sibuk mencoba mengambil kembali topinya dari seekor burung camar yang kurang ajar, mendengarkan dengan setengah perhatian sebelum akhirnya mengerahkan satu-satunya petugas patrolinya (yang sedang cuti sakit gigi) untuk mencegat transaksi gula batu berikutnya. Para penyelundup—dua remaja canggung dan seorang pensiunan pustakawan—ditangkap tanpa perlawanan saat mencoba menukar sebongkah gula batu seukuran batu bata dengan sekantong penuh stiker dinosaurus astronot curian.
+
+Agnes Periwinkle sangat terkejut, lalu dengan cepat mengubah rasa malunya menjadi ide festival baru: "Festival Menghias Batu Karang dengan Stiker Bertema Anti-Penyelundupan: Waspadalah Terhadap Dinosaurus Mencurigakan!"
+
+Barnaby menyelesaikan laporannya tentang festival, menambahkan lampiran setebal kamus saku yang merinci bahaya laten stiker bergambar terhadap keamanan nasional dan merekomendasikan studi kelayakan pelarangan total semua gambar makhluk mitologis berperekat. Atas "inisiatif luar biasa" dalam mengungkap jaringan gula batu (meskipun dia lebih merasa seperti tersandung ke dalamnya), Barnaby dipindahkan. Bukan promosi ke atas, tapi ke samping. Ke Departemen Pengarsipan Formulir Pajak Usang dan Terlupakan. Baginya, itu terasa seperti surga. Jauh dari pantai, jauh dari stiker, dan terutama, jauh dari batu karang yang bermoral ambigu. Kevin mendapatkan kembali stikernya, sedikit lengket dan berbau samar... kesuksesan pasar gelap.
+
+---
+**Illustration:** "A humorously stressed bureaucrat in a slightly-too-small suit (Barnaby Grumblesole) sitting defeated on a large, grey coastal rock covered in ridiculously bright, mismatched children's stickers (sparkly unicorns, googly-eyed puppies, rainbows). In the background, two shady figures in trench coats are awkwardly trying to exchange a giant, crystalline rock of sugar for a small sheet of dinosaur-wearing-space-helmet stickers, while a single, unimpressed seagull watches them. The overall style is cartoonish and absurd."

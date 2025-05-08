@@ -1,0 +1,44 @@
+# Riwayat Lembek Departemen Kelautan
+
+## Mengenai Protoplasma dan Prosedur Operasional Standar
+
+Di kedalaman lautan yang nyaman, jauh dari hiruk-pikuk daratan dengan segala permasalahannya tentang pajak penghasilan dan kaus kaki yang hilang sebelah, terdapat sebuah ekosistem yang berjalan dengan tingkat kerumitan birokrasi yang hanya bisa disaingi oleh kantor kelurahan di hari Senin pagi. Pusat dari semua ini adalah Terumbu Karang Megah nan Membingungkan, sebuah struktur kalsium karbonat yang tidak hanya berfungsi sebagai tempat tinggal bagi ribuan spesies, tetapi juga sebagai arsip hidup, pusat perbelanjaan bebas bea untuk plankton, dan, yang paling relevan dengan kisah kita, markas besar dari Komunitas Amuba Sektor 7G.
+
+Amuba, bagi Anda yang mungkin melewatkan pelajaran biologi karena sibuk melamun tentang kemungkinan adanya alam semesta paralel di dalam loker sekolah, adalah organisme bersel tunggal yang terkenal karena kemampuannya untuk berubah bentuk sesuka hati dan berkembang biak dengan cara membelah diri. Namun, Amuba Sektor 7G membawa konsep ini ke tingkat yang sama sekali baru. Mereka tidak hanya membelah diri; mereka melakukannya sesuai dengan formulir triplicate, setelah mendapat persetujuan dari setidaknya tiga komite berbeda dan satu sub-komite ad-hoc untuk urusan pseudopoda.
+
+Bob adalah salah satu amuba tersebut. Nama "Bob" mungkin terdengar kurang mengesankan untuk makhluk yang bisa mengubah bentuknya menjadi tiruan sendok teh jika mau, tapi di Sektor 7G, nama-nama flamboyan dianggap tidak efisien dan berpotensi mengganggu alur kerja. Bob bekerja di Departemen Klasifikasi Partikel Tersuspensi Divisi Sub-Mikroskopis. Pekerjaannya, secara teori, adalah memastikan bahwa setiap butir debu laut dikategorikan dengan benar. Dalam praktiknya, ini lebih banyak melibatkan pengisian memo tentang mengapa memo sebelumnya belum diisi.
+
+Kehidupan Bob, seperti kebanyakan amuba lain di koloninya, berjalan dalam siklus yang dapat diprediksi: menyerap nutrisi (setelah mengisi formulir permintaan nutrisi N-UTR-101B), bergerak perlahan melintasi permukaan terumbu (mengikuti jalur yang telah disetujui oleh Komite Navigasi Internal), dan sesekali menghadiri rapat tentang pentingnya rapat. Semua ini terjadi di bawah pengawasan Karangelius, polip karang purba yang menempati puncak tertinggi terumbu dan memiliki pandangan skeptis terhadap segala sesuatu yang bergerak lebih cepat dari erosi geologis. Karangelius menghabiskan sebagian besar waktunya mengeluarkan gelembung-gelembung udara kecil yang oleh para amuba diinterpretasikan sebagai keluhan tentang kebisingan lalu lintas pseudopoda.
+
+## Insiden Pembelahan yang Sedikit Berlebihan
+
+Suatu Selasa pagi (konsep waktu yang diadopsi dari kalender kapal selam penelitian yang tenggelam di dekat situ dua abad lalu), ketenangan birokratis Sektor 7G terusik. Laporan-laporan panik mulai masuk dari area pemrosesan nutrisi alga. Terjadi "Insiden Pembelahan Diri Tak Terkendali Skala Ringan hingga Menengah". Amuba-amuba di area tersebut tiba-tiba membelah diri dengan kecepatan yang mengkhawatirkan, tanpa mengisi satu pun formulir yang diperlukan.
+
+Kepanikan menyebar lebih cepat daripada gosip di kantor. Komite Tanggap Darurat Pembelahan Spontan (KTDPS) segera dibentuk, yang langkah pertamanya adalah membentuk sub-komite untuk merancang logo KTDPS. Memo-memo berterbangan (secara metaforis, tentu saja, karena memo di dunia amuba lebih berupa jejak lendir berpola) ke seluruh penjuru terumbu. Teori konspirasi bermunculan: sabotase dari koloni Paramecium sebelah? Efek samping dari plankton diskon yang baru dibeli? Atau mungkin Karangelius akhirnya memutuskan untuk melakukan sesuatu selain menggelembung?
+
+Bob, yang kebetulan sedang mengantarkan memo revisi tentang klasifikasi ulang partikel debu nomor #87-Gamma ketika kekacauan terjadi, secara tidak sengaja terseret ke dalam pusaran investigasi. Bukan karena dia kompeten, tapi karena pseudopodanya kebetulan menempel pada memo penugasan investigasi yang sedang melayang tak tentu arah. Dengan demikian, Bob, spesialis partikel tersuspensi, kini menjadi penyelidik utama Insiden Pembelahan yang Sedikit Berlebihan.
+
+## Penyelidikan Melalui Labirin Lendir
+
+Tugas pertama Bob adalah mewawancarai saksi mata, yang ternyata cukup sulit karena sebagian besar saksi mata sedang sibuk membelah diri menjadi dua saksi mata baru. Namun, dengan kegigihan yang lahir dari keinginan untuk segera kembali ke rutinitas pengisian formulirnya yang nyaman, Bob berhasil mengumpulkan beberapa kesaksian yang membingungkan.
+
+"Semuanya normal," lapor satu amuba, sesaat sebelum terbelah menjadi dua entitas yang identik dan sama-sama bingung. "Saya sedang memproses formulir PNA-03C untuk permintaan alga hijau standar, lalu tiba-tiba... *poof*... ada dua saya."
+
+Bob bergerak lebih dalam ke area insiden, menavigasi koridor-koridor terumbu yang kini dipenuhi amuba-amuba baru yang mengambang tanpa tujuan, seperti peserta rapat yang kehilangan agenda. Dia melewati koloni udang pembersih yang bekerja lembur, mengelap lendir-lendir sisa pembelahan dengan efisiensi obsesif, sambil bergumam tentang standar kebersihan yang menurun. Dia bahkan sempat berkonsultasi dengan sekelompok diatom filosofis yang melayang di dekat situ, yang hanya menawarkan pemikiran mendalam seperti, "Apa arti 'satu' jika ia bisa menjadi 'dua' tanpa persetujuan?" yang sama sekali tidak membantu.
+
+Di tengah kekacauan, Bob memperhatikan sesuatu yang aneh. Di dinding terumbu karang di pusat area insiden, tumbuh sepetak kecil alga berwarna ungu cerah yang tidak biasa. Bob samar-samar ingat pernah melihat warna ini disebutkan dalam lampiran memo Z-99 tentang "Flora Minor dengan Potensi Mengganggu Estetika Koridor Sektor 7G" beberapa siklus yang lalu, tapi dia mengabaikannya karena memo itu ditandai "Prioritas Rendah Sekali".
+
+## Alga Ungu dan Akhir dari Misteri (Semacam)
+
+Dengan intuisi yang jarang digunakannya (karena biasanya mengandalkan prosedur operasi standar), Bob mendekati petak alga ungu tersebut. Dia mengulurkan pseudopoda tentatif, jenis yang biasanya dia gunakan untuk membalik halaman memo yang sangat tebal. Saat ujung pseudopodanya menyentuh permukaan alga yang lembut, Bob merasakan sensasi geli yang aneh, diikuti dorongan kuat untuk... menjadi dua.
+
+Dengan susah payah, Bob menarik kembali pseudopodanya sebelum proses pembelahan selesai. Jawabannya kini jelas, atau setidaknya, sejelas sesuatu bisa di dunia bawah laut yang diterangi cahaya remang-remang. Alga ungu inilah penyebabnya! Bukan sabotase, bukan plankton murah, bukan Karangelius yang kesal. Hanya sepetak kecil flora laut yang kebetulan memiliki reaksi biokimia yang sangat spesifik dan sangat merepotkan dengan jenis protein tertentu dalam membran sel amuba Sektor 7G.
+
+Bob segera menyusun laporan temuan (Formulir LT-INV-001 Alpha), lengkap dengan diagram pseudopoda dan rekomendasi tindakan. Laporannya diterima oleh KTDPS (yang akhirnya berhasil menyepakati desain logo – sebuah amuba terbelah dengan tanda seru di atasnya). Setelah melalui serangkaian rapat maraton yang melibatkan presentasi PowerPoint berbasis gelembung dan perdebatan sengit tentang implikasi jangka panjang dari keberadaan alga ungu, keputusan akhirnya diambil.
+
+Keputusan itu, yang dicapai setelah konsensus bulat dari semua komite dan sub-komite terkait, adalah: seluruh koloni Amuba Sektor 7G akan bergeser sejauh tiga sentimeter ke kiri, menjauh dari zona pengaruh alga ungu yang mengganggu. Operasi perpindahan massal ini, yang diberi nama sandi "Operasi Geser Kiri Sedikit", dijadwalkan akan dilaksanakan selama tiga siklus ke depan, menunggu persetujuan final dari Departemen Koordinasi Perpindahan Koloni.
+
+Bob kembali ke mejanya di Departemen Klasifikasi Partikel Tersuspensi, merasa sedikit puas namun juga sedikit lelah. Dia mungkin telah memecahkan misteri Insiden Pembelahan yang Sedikit Berlebihan, tetapi dia tahu bahwa besok, akan ada memo baru yang harus diisi, partikel baru yang harus diklasifikasikan, dan rapat baru tentang mengapa rapat sebelumnya tidak efektif. Di puncak terumbu, Karangelius mengeluarkan serangkaian gelembung udara yang lebih besar dari biasanya, yang mungkin berarti "Syukurlah mereka pindah" atau hanya "Gas perut." Siapa yang tahu? Hidup sebagai gumpalan protoplasma di dasar laut memang rumit.
+
+---
+**Illustration:** "A chaotic underwater scene inside a colorful but rigidly structured coral reef. Thousands of blobby, semi-transparent amoebas are uncontrollably splitting into two, some wearing tiny bowler hats indicating bureaucracy. In the center, a patch of bright purple algae glows faintly. Overseeing the chaos from a high coral spire is a grumpy-looking, ancient coral polyp (Karangelius) blowing annoyed bubbles. The overall style is whimsical, slightly absurd, and reminiscent of biological diagrams gone wrong."

@@ -1,0 +1,40 @@
+# Saga Alpukat Versus Dendeng di Kota Tepian Lesu
+
+## Perkenalan yang Agak Licin
+
+Di kota kecil bernama Tepian Lesu—sebuah tempat yang namanya terdengar seperti deskripsi akurat kondisi mental sebagian besar penduduknya setelah jam makan siang—terdapat sebuah tradisi yang lebih penting daripada, katakanlah, perbaikan infrastruktur jalan yang berlubang seukuran kawah meteor mini. Tradisi itu adalah Festival Kuliner Tahunan, sebuah ajang di mana antusiasme warga mencapai tingkat yang biasanya hanya terlihat pada diskon besar-besaran deterjen atau kemunculan tiba-tiba sinyal Wi-Fi gratis. Dan tahun ini, tema festival adalah pertarungan titan kuliner yang paling ditunggu-tunggu (atau paling tidak masuk akal): Alpukat versus Dendeng.
+
+Di tengah pusaran antisipasi ini, hiduplah Barnabas Prawiro, seorang pria yang pekerjaannya sebagai pengelola arsip catatan sipil memberinya akses tak terbatas pada dokumen-dokumen yang sebagian besar berisi data kelahiran, kematian, dan keluhan tentang tetangga yang menjemur pakaian dalam berwarna mencolok di pagar depan. Namun, di suatu sore yang lembap dan membosankan, saat mencari akta kelahiran seekor kucing siam legendaris milik walikota terdahulu (jangan tanya), Barnabas menemukan secarik kertas perkamen kumal terselip di antara formulir pajak tahun 1978. Kertas itu berisi resep tulisan tangan yang tampak kuno, berjudul: "Harmoni Surgawi dari Lemak Nabati dan Protein Kering". Barnabas, yang kemampuan kulinernya terbatas pada merebus air (dan kadang-kadang berhasil tanpa membakar panci), merasa ini adalah panggilan takdirnya. Ia akan mengguncang Festival Kuliner Tepian Lesu dengan mahakarya alpukat-dendengnya. Setidaknya, begitulah interpretasinya terhadap coretan yang lebih mirip instruksi perakitan rak buku Swedia daripada resep masakan.
+
+## Eskalasi Aroma dan Argumen
+
+Sementara Barnabas bergulat dengan interpretasi resepnya—yang melibatkan langkah-langkah membingungkan seperti "lumatkan buah hijau hingga menyerupai kesedihan rawa" dan "jemur daging hingga mencapai kekerasan hati mantan kekasih"—kota Tepian Lesu terpecah menjadi dua kubu fanatik. Di satu sisi, ada "Legiun Lembut Alpukat", kelompok yang memuja tekstur creamy alpukat dan menganggapnya sebagai puncak evolusi buah. Mereka mengadakan pertemuan rahasia di kedai jus, berbisik tentang varietas alpukat unggulan dan teknik mengupas yang benar (dengan sendok, tentu saja, pisau dianggap barbar).
+
+Di sisi lain, berdiri "Barisan Keras Dendeng", para penyembah kerenyahan dan rasa gurih umami yang meyakini bahwa dendeng adalah jawaban atas semua pertanyaan kehidupan, termasuk yang tidak pernah ditanyakan. Anggota Barisan ini sering terlihat mengunyah dendeng dengan tatapan penuh tekad di warung kopi lokal, mendebatkan tingkat kekeringan ideal dan bumbu marinasi terbaik (gula aren versus kecap manis adalah sumber perdebatan sengit yang hampir memicu kerusuhan kecil tahun lalu).
+
+Ketegangan memuncak. Grafiti pro-alpukat muncul di tembok pabrik dendeng tua. Selebaran anti-dendeng ("Katakan Tidak pada Tekstur Kaku!") disebarkan di pasar buah. Profesor Agastya Dharmawangsa, seorang "pakar" kuliner lokal yang kredibilitasnya dibangun di atas serangkaian artikel blog yang sangat meyakinkan (dan belum pernah diverifikasi), menambah keruh suasana dengan menyatakan di radio lokal bahwa "kombinasi alpukat dan dendeng secara molekuler tidak stabil dan berpotensi menciptakan lubang hitam mini di sistem pencernaan." Pernyataan ini, tentu saja, tidak didukung oleh bukti apa pun selain imajinasinya yang hiperaktif, tetapi cukup untuk membuat warga panik membeli kertas toilet dalam jumlah besar.
+
+Sementara itu, Barnabas, dalam dunianya sendiri, berhasil menciptakan prototipe pertamanya. Hasilnya adalah gumpalan berwarna hijau kecoklatan yang meragukan, dengan aroma yang membingungkan—seperti kaus kaki basah yang direndam dalam minyak kelapa. Namun, Barnabas, dibutakan oleh ambisinya (dan mungkin sedikit terpengaruh oleh uap aneh dari rebusan dendengnya), meyakinkan dirinya bahwa ini adalah aroma "kompleksitas avant-garde". Dia bahkan memberi nama pada kreasinya: "Ambrosia Alpodeng Tepian Lesu".
+
+## Klimaks Kenyal dan Kering
+
+Hari festival tiba. Udara dipenuhi aroma persaingan dan, sayangnya, sedikit bau Ambrosia Alpodeng yang dibawa Barnabas dalam wadah tertutup rapat (yang tampaknya tidak cukup rapat). Dua kubu berdiri berhadapan di alun-alun kota, dipisahkan oleh garis kapur yang dijaga oleh petugas keamanan festival yang tampak gugup. Profesor Agastya duduk di meja juri, tampak penting sambil menyesuaikan kacamatanya yang tebal.
+
+Barnabas maju ke tengah dengan langkah gemetar, membawa wadahnya seperti membawa artefak suci. "Hadirin sekalian," serunya, suaranya sedikit melengking, "Saya persembahkan… masa depan kuliner!" Dia membuka wadahnya. Keheningan menyelimuti alun-alun, hanya dipecahkan oleh suara dengungan lalat yang tertarik pada aroma aneh itu.
+
+Apa yang terjadi selanjutnya menjadi legenda di Tepian Lesu. Saat Profesor Agastya dengan enggan mencicipi sesendok kecil Ambrosia Alpodeng, ekspresinya berubah dari skeptis menjadi bingung, lalu menjadi horor murni. Dia mulai cegukan dengan suara aneh yang mirip klakson sepeda rusak. Lalu, beberapa anggota Legiun Lembut Alpukat yang berdiri paling dekat ikut cegukan dengan nada yang sama. Dalam hitungan detik, cegukan sinkron menyebar ke Barisan Keras Dendeng. Seluruh alun-alun dipenuhi paduan suara cegukan berirama yang absurd.
+
+Di tengah kekacauan cegukan massal itu, selembar kertas perkamen asli yang digunakan Barnabas terlepas dari sakunya dan tertiup angin ke arah Profesor Agastya. Sang profesor, di sela cegukannya, berhasil membacanya. "Ini..." ceguknya, "...ini bukan resep makanan! Ini... ceguk... instruksi untuk membuat perekat super kuat dari getah alpukat busuk dan abu dendeng gosong!"
+
+## Resolusi yang Melekat
+
+Kebenaran terungkap. Resep "Harmoni Surgawi" itu ternyata adalah catatan seorang ahli kimia eksentrik abad ke-19 yang mencoba membuat lem untuk memperbaiki sepatu botnya yang jebol. Barnabas, dalam antusiasme butanya, telah salah mengartikan segalanya.
+
+Anehnya, insiden cegukan massal itu memiliki efek samping yang tak terduga. Karena semua orang terlalu sibuk cegukan untuk berdebat, ketegangan antara Legiun Alpukat dan Barisan Dendeng mereda. Mereka menemukan musuh bersama yang baru: Barnabas dan "lem"-nya. Malam itu, mereka terlihat minum teh jahe bersama di warung tenda, bersatu dalam pengalaman traumatis cegukan sinkron.
+
+Barnabas kembali ke pekerjaannya di arsip, reputasinya sebagai "Koki Lem" melekat lebih kuat daripada perekat buatannya. Dia bersumpah tidak akan pernah lagi menyentuh alpukat atau dendeng, kecuali dalam bentuk data statistik kependudukan. Profesor Agastya, dengan cerdik, menulis artikel baru yang mengklaim insiden itu adalah "eksperimen performa partisipatif yang dirancang untuk mengeksplorasi batas-batas toleransi kolektif". Festival Kuliner tahun depan memutuskan tema yang jauh lebih aman: Nasi Putih.
+
+Dan di sudut arsip yang berdebu, resep perekat super kuat itu kembali terselip di antara dokumen-dokumen yang terlupakan, menunggu korban berikutnya yang terlalu bersemangat dan kurang teliti. Kota Tepian Lesu, seperti biasa, kembali ke rutinitas lesunya, meskipun sekarang dengan sedikit kewaspadaan ekstra setiap kali seseorang menyebut kata "alpukat" dan "dendeng" dalam satu kalimat.
+
+---
+**Illustration:** "A chaotic town square festival scene. In the center, a nervous man in an apron (Barnabas) presents a disgusting-looking green-brown blob in a container. A distinguished judge (Professor Agastya) is mid-hiccup, eyes wide with horror. Surrounding them, crowds of people dressed in green (avocado fans) and brown (jerky fans) are all hiccuping in perfect, comical synchrony, looking bewildered. Flies buzz happily around the blob. The style should be cartoonish and absurd, capturing the synchronized hiccup chaos."

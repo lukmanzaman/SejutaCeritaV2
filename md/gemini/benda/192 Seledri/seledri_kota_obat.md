@@ -1,0 +1,52 @@
+# Kegemparan Seledri di Kota Kapsul
+
+## Bagian Satu: Kedipan Massal yang Meresahkan
+
+Kota Kapsul bukanlah kota biasa. Sejak awal pendiriannya oleh visioner farmasi legendaris, Dr. Aglerius Dosis Tinggi (yang namanya kini diabadikan menjadi nama taman kota paling steril di dunia), kota ini dirancang dengan satu tujuan: kesehatan optimal melalui regulasi farmasi yang ketat. Bangunannya menyerupai pil raksasa berwarna pastel, jalanannya dilapisi material antibakteri yang dipoles tiga kali sehari, dan udara disaring melalui sistem filter seukuran lapangan sepak bola yang rumornya ditenagai oleh hamster-hamster hasil rekayasa genetika agar tidak pernah lelah. Warga Kota Kapsul hidup dalam jadwal yang presisi, menelan vitamin terjadwal, menjalani pemeriksaan kesehatan mingguan, dan menghindari segala bentuk "kontaminasi tak terduga," sebuah istilah luas yang mencakup segala hal mulai dari debu hingga emosi spontan.
+
+Semua berjalan seperti mesin jam yang diminyaki dengan sirup obat batuk rasa ceri, sampai "Insiden Kedipan Besar" dimulai. Awalnya hanya beberapa kasus sporadis: seorang akuntan tiba-tiba tidak bisa berhenti mengedipkan mata kirinya saat menghitung neraca suplai parasetamol kota, seorang petugas lalu lintas menyebabkan kemacetan parah karena kedipannya mengacaukan sinyal lampu merah (yang berbentuk tablet aspirin). Dalam seminggu, epidemi kedipan tak terkendali ini melanda seluruh kota. Bukan kedipan biasa, melainkan kedipan ritmis yang aneh, seolah-olah seluruh populasi sedang mencoba mengirim kode Morse rahasia yang sama sekali tidak mereka pahami.
+
+Kepala Departemen Kesejahteraan Farmakologis, Walikota Agung Pharmawan—seorang pria yang alergi terhadap hampir semua hal yang tumbuh secara alami dan berkomunikasi nyaris secara eksklusif melalui memo internal berkode warna—segera membentuk Satuan Tugas Penanggulangan Iritasi Okular Spasmodik (STPIOS). Ratusan jenis obat tetes mata baru, salep kelopak mata berteknologi nano, dan bahkan pil anti-kedip eksperimental (yang efek sampingnya termasuk kecenderungan untuk melihat segala sesuatu dalam warna sepia) dilemparkan ke masalah ini. Hasilnya nihil. Kota Kapsul, benteng pertahanan terakhir melawan ketidakteraturan biologis, sedang berkedip menuju kekacauan.
+
+Di tengah kepanikan yang sangat terorganisir ini, hiduplah Budi Santosa. Budi adalah pegawai tingkat menengah di Sub-Direktorat Validasi Bentuk Pil, sebuah pekerjaan yang sebagian besar melibatkan pengukuran diameter kapsul dengan jangka sorong presisi tinggi dan memastikan tidak ada pil yang bentuknya "terlalu sugestif." Budi tidak terlalu peduli pada kesehatan yang obsesif; dia hanya ingin pekerjaannya selesai tepat waktu agar bisa pulang dan membaca koleksi novel detektifnya yang sangat tidak steril. Wabah kedipan ini, baginya, lebih merupakan gangguan birokrasi daripada krisis kesehatan. Formulir laporan insiden kedipan yang harus dia isi setiap jam mulai menumpuk di mejanya yang sudah penuh dengan diagram pil.
+
+## Bagian Dua: Di Lorong-Lorong Herbal Terlarang
+
+Sementara STPIOS sibuk mengembangkan teori-teori rumit yang melibatkan radiasi kosmik minor dan efek samping tak terduga dari pemanis buatan generasi ketujuh, sebuah rumor mulai menyebar di tingkat akar rumput (sebuah konsep yang membuat Walikota Pharmawan merinding). Rumor itu berbisik tentang obat yang tidak terdaftar, tidak disetujui, dan yang paling mengerikan: berwarna hijau. Obat itu adalah seledri.
+
+Tentu saja, seledri dan sayuran sejenisnya secara teknis tidak ilegal di Kota Kapsul, tetapi dianggap sebagai "Substansi Organik dengan Potensi Manfaat Tak Terverifikasi" dan hanya boleh dikonsumsi setelah mengisi Formulir R-17/G (Permohonan Interaksi Flora Non-Farmasi) dan mendapatkan persetujuan dari setidaknya tiga komite berbeda. Praktisnya, tidak ada yang mau repot.
+
+Budi awalnya mengabaikan rumor itu sebagai omong kosong tak berdasar, sampai rekan kerjanya, Siti, seorang wanita paruh baya yang diam-diam menanam kemangi di pot bekas botol infus di bawah mejanya, mengaku kedipannya berhenti setelah mengunyah sesuatu yang mencurigakan mirip batang hijau. Ketika Budi bertanya, Siti hanya memberinya selembar kertas kumal berisi alamat di distrik paling tidak steril di kota, Distrik Alkali Basa, tempat bangunan tidak selalu berbentuk pil dan udaranya kadang-kadang berbau seperti... tanah.
+
+Dengan keraguan yang lebih besar dari dosis vitamin C harian yang direkomendasikan pemerintah, Budi menyelinap keluar saat jam makan siang (yang biasanya diisi dengan mengonsumsi pasta nutrisi berstandar ISO 9001). Dia tiba di sebuah gang sempit yang diapit oleh gedung kapsul yang catnya sudah mengelupas, menemukan sebuah kios kecil reyot bertuliskan "Solusi Botani Ibu Ning - Hasil Bumi Non-Regulasi Sejak Kemarin Lusa."
+
+Ibu Ning adalah seorang wanita tua dengan mata yang bersinar penuh rahasia dan jari-jari yang hijau karena, tampaknya, benar-benar berkebun. Dia tidak menjual seledri biasa. "Oh, bukan sembarang tangkai, Nak," katanya, suaranya seperti daun kering yang diremas. "Yang kau butuhkan adalah *Seledri Senja Pucat*. Tumbuh hanya saat bulan seperempat menurun dan disiram dengan air embun yang dikumpulkan menggunakan sendok perak." Dia menunjuk ke seikat kecil seledri yang warnanya memang aneh, hijau pucat nyaris keabu-abuan, tampak seperti sesuatu yang mungkin tumbuh di planet lain atau di belakang lemari es yang sangat lama tidak dibersihkan. Harganya? "Informasi," kata Ibu Ning. "Ceritakan padaku satu peraturan paling bodoh di kantormu." Budi, tanpa ragu, menceritakan tentang larangan menggunakan stapler dengan bunyi lebih keras dari 45 desibel. Ibu Ning terkekeh dan menyerahkan seikat seledri itu.
+
+## Bagian Tiga: Operasi Sayuran Rahasia
+
+Kembali ke kantor dengan seikat Seledri Senja Pucat yang disembunyikan di dalam tabung berkas Prosedur Operasi Standar Pengarsipan Pil, Budi merasa seperti penyelundup kelas kakap. Dia membagikan beberapa batang secara diam-diam kepada Siti dan beberapa rekan lain yang kedipannya paling parah. Dalam beberapa jam, kedipan mereka melambat, lalu berhenti. Keajaiban botani yang tidak masuk akal sedang terjadi.
+
+Berita menyebar lebih cepat dari spora jamur di lingkungan lembab (konsep lain yang tabu di Kota Kapsul). Permintaan Seledri Senja Pucat meroket. Budi mendapati dirinya menjalankan operasi pasar gelap sayuran dari bilik kerjanya, menukar batang seledri dengan barang-barang langka seperti permen karet rasa buah asli (bukan sintetis) atau buku dengan sampul kertas (bukan plastik antibakteri).
+
+Situasi menjadi rumit ketika Walikota Pharmawan, yang semakin frustrasi dengan kegagalan STPIOS, mengumumkan "Operasi Sapu Hijau." Drone pengintai berbentuk pil terbang rendah, dilengkapi sensor klorofil canggih, untuk mendeteksi dan menyita semua "vegetasi ilegal." Budi harus menjadi lebih kreatif, menyelundupkan seledri dalam kotak P3K kosong, menyamarkannya sebagai kabel data, atau bahkan (dalam satu tindakan putus asa) menempelkannya di bawah meja rapat dengan selotip medis.
+
+## Bagian Empat: Konfrontasi Hijau dan Kebenaran yang Garing
+
+Puncaknya terjadi saat Rapat Evaluasi Krisis Kedipan Triwulanan Darurat. Seluruh pejabat tinggi kota berkumpul di Aula Steril Utama. Walikota Pharmawan, yang ironisnya kini juga menderita kedipan mata parah yang membuatnya tampak seperti sedang mengedipkan mata genit pada grafik penurunan produktivitas kota, sedang membacakan memo setebal kamus tentang kegagalan terbaru obat tetes mata berlapis platinum.
+
+Tiba-tiba, Budi, didorong oleh keputusasaan (dan mungkin sedikit efek plasebo dari aroma seledri yang samar-samar tercium dari kaus kakinya), berdiri. Di tengah keheningan yang hanya dipecahkan oleh suara kedipan mata kolektif dan dengung sistem ventilasi, Budi mengeluarkan sebatang Seledri Senja Pucat terakhir dari balik kerahnya.
+
+"Ini solusinya, Pak Walikota!" seru Budi, melambaikan batang hijau pucat itu seperti pedang legendaris.
+
+Walikota Pharmawan menatap seledri itu dengan campuran kengerian dan rasa ingin tahu. Tapi sebelum dia bisa memerintahkan penangkapan Budi karena "Pelanggaran Akut Regulasi Flora Ayat 7-Gamma," sesuatu yang tak terduga terjadi. Saat aroma seledri mencapai hidungnya, Walikota mulai bersin. Bukan bersin biasa, tapi rentetan bersin dahsyat yang mengguncang podium dan membuat kacamatanya melorot.
+
+Di tengah badai bersin itu, Ibu Ning (yang entah bagaimana berhasil menyelinap masuk, mungkin menyamar sebagai dispenser pembersih tangan) angkat bicara. "Seledri ini menetralkan residu ultra-halus dari Filter Udara Megatronik Mark IV, Tuan Walikota," jelasnya dengan tenang. "Residu itulah yang menyebabkan iritasi saraf optik. Obat-obatan Anda tidak akan pernah berhasil karena Anda mencoba mengobati gejala, bukan penyebabnya—produk sampingan dari obsesi kebersihan kota ini sendiri."
+
+Dan alergi Walikota? "Oh, itu hanya alergi seledri biasa," kata Ibu Ning sambil mengangkat bahu. "Ironis, bukan?"
+
+Kota Kapsul terdiam, kecuali suara bersin Walikota dan kedipan mata yang kini mulai mereda di seluruh ruangan saat aroma seledri menyebar. Kebenaran itu sederhana, hijau, dan agak garing.
+
+Pada akhirnya, kompromi yang sangat birokratis tercapai. Seledri Senja Pucat dilegalkan, tetapi distribusinya diatur oleh departemen baru: Badan Pengawasan Distribusi Klorofil Terkendali (BPDKT), dengan Budi Santosa secara anumerta (karirnya, bukan dirinya) dipromosikan menjadi Kepala Divisi Penjatahan Batang. Formulir R-17/G direvisi menjadi R-17/G-Revisi 2.1b, kini setebal 40 halaman dan memerlukan sampel urin sebagai lampiran. Kota Kapsul tidak lagi berkedip serempak, tetapi kehidupan kembali ke absurditas normal yang teratur, hanya saja kali ini dengan sedikit aroma seledri di udara yang tersaring sempurna. Budi kadang-kadang merindukan kesederhanaan mengukur pil, tapi setidaknya, sekarang dia punya alasan bagus untuk selalu membawa tabung berkas kosong ke mana-mana.
+
+---
+**Illustration:** "A bewildered office worker in a sterile, pill-shaped city environment nervously holding up a single, pale green celery stalk towards a pompous Mayor who is sneezing violently, glasses askew, amidst concerned, rhythmically blinking citizens in the background. Tiny pill-shaped drones hover suspiciously nearby."

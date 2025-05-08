@@ -1,0 +1,48 @@
+# Hirup Dalam Gelombang Monokrom
+
+## Hidung yang Mengenal Zaman
+
+Bambang Prawiro, atau lebih dikenal di lingkungan RT 05 sebagai Bambang "Hidung Jet", adalah seorang maestro aromaterapi. Bukan sekadar ahli mencampur minyak lavender dengan *peppermint* untuk meredakan sakit kepala akibat terlalu banyak menonton debat politik di televisi. Tidak, keahlian Bambang jauh melampaui itu. Hidungnya, sebuah organ penciuman yang tampak biasa saja (meskipun sedikit lebih besar dari rata-rata dan seringkali kemerahan karena alergi musiman terhadap eksistensi debu), mampu mendeteksi nuansa aroma yang bahkan semut pun akan angkat topi – jika saja semut memakai topi dan peduli pada hal-hal semacam itu.
+
+Ia mengelola sebuah toko kecil bernama "Aroma Nusantara Sejati", terjepit di antara bengkel tambal ban "Jaya Abadi Selamanya (Kecuali Hari Minggu Tutup)" dan warung makan "Sederhana Tapi Nagih (Hati-hati Sambalnya)". Nama tokonya terdengar megah, namun kenyataannya, tempat itu lebih mirip laboratorium alkemis yang gagal daripada surga relaksasi. Rak-rak kayunya dipenuhi botol-botol kecil berwarna cokelat gelap, masing-masing berisi cairan yang diklaim bisa menyembuhkan segala penyakit mulai dari masuk angin hingga patah hati karena ditinggal gebetan pas lagi sayang-sayangnya. Udara di dalam toko adalah simfoni aroma yang membingungkan: campuran antara wangi melati yang menenangkan, bau sereh yang mengusir nyamuk (dan kadang pelanggan), serta aroma samar ban bekas dari tetangga sebelah.
+
+## Penemuan yang Tidak Diharapkan (Tapi Tetap Ditemukan)
+
+Suatu Selasa pagi yang cerah namun berangin (anginnya membawa aroma knalpot dari jalan raya, yang menurut Bambang memiliki "nada dasar solar dengan sedikit sentuhan oli samping"), Bambang menemukan sebuah artefak di gudang belakang tokonya yang lebih mirip tempat persembunyian harta karun tikus daripada ruang penyimpanan. Di bawah tumpukan nota pembelian minyak nilam tahun 1998 dan beberapa kaleng biskuit kosong yang entah kenapa masih disimpan, teronggok sebuah televisi hitam putih model lama. Bentuknya kotak, dengan layar cembung seperti perut orang kekenyangan, dan antena 'kumis kucing' yang salah satunya sudah patah separuh.
+
+Iseng, karena penjualan minyak *ylang-ylang* sedang lesu hari itu, Bambang membersihkan TV tersebut dan mencolokkannya ke stop kontak. Setelah beberapa detik berdesis statis yang terdengar seperti sejuta semut sedang berbisik konspirasi, layar menyala. Hitam putih, tentu saja. Menampilkan sebuah acara dokumenter tentang kehidupan liar di Sabana Afrika. Singa mengaum, zebra berlarian, gajah minum di kubangan. Biasa saja.
+
+Namun, sesuatu yang luar biasa terjadi. Hidung Bambang, instrumen presisi miliknya, mendeteksi sesuatu yang aneh. Bukan bau debu tua atau kabel terbakar. Tapi... aroma rumput kering yang khas, sedikit bau tanah basah, dan entah kenapa, ada jejak samar aroma kotoran gajah. Semakin lama ia menonton, semakin kuat aromanya. Ketika adegan berganti ke wawancara dengan seorang ahli biologi di dalam tenda, aroma berganti menjadi campuran bau kanvas, obat nyamuk bakar, dan sedikit aroma teh celup basi.
+
+"Ini... ini tidak mungkin," gumam Bambang, hidungnya berkedut-kedut seperti kelinci yang mencium wortel diskon. Ia mengganti saluran. Acara memasak jadul. Seorang ibu-ibu dengan sanggul tinggi sedang mendemonstrasikan cara membuat rendang. Seketika, toko dipenuhi aroma santan, lengkuas, dan... sedikit bau gosong, seolah-olah si ibu di TV lupa mengecilkan api.
+
+## Kekacauan Aromatik Beresolusi Rendah
+
+Televisi hitam putih beraroma itu menjadi sensasi lokal yang aneh. Pelanggan Bambang, yang biasanya datang untuk membeli minyak kayu putih atau konsultasi cara mengusir energi negatif dari dompet (biasanya melibatkan pembakaran daun salam dan sugesti untuk berhenti belanja online), kini berbondong-bondong datang hanya untuk 'mencium' siaran TV.
+
+Pak RT, seorang pensiunan pegawai negeri yang skeptis terhadap segala hal kecuali dana pensiunnya, datang untuk membuktikan bahwa itu semua omong kosong. Ia duduk menonton siaran berita malam. Ketika presenter membacakan berita tentang kebakaran hutan, Pak RT terbatuk-batuk. "Asap! Ada asap!" serunya panik, padahal yang tercium hanyalah aroma pinus terbakar yang samar namun nyata, keluar dari speaker TV yang berdebu. Ia pulang dengan membawa sebotol minyak *eucalyptus* untuk melegakan pernapasannya dan keyakinan baru bahwa dunia ini jauh lebih aneh dari yang tertera di formulir sensus.
+
+Situasi mulai lepas kendali. Sebuah sinetron lawas tentang cinta segitiga yang rumit mengeluarkan aroma melankolis campuran air mata buaya dan parfum murahan era 80-an, membuat beberapa ibu-ibu pelanggan menangis tersedu-sedu tanpa alasan jelas. Film horor tentang pocong di kebun pisang tidak hanya menakutkan secara visual, tapi juga menghadirkan aroma tanah kuburan dan bunga kamboja yang membuat bulu kuduk (dan rambut hidung Bambang) berdiri. Puncaknya adalah ketika TV menayangkan iklan obat sakit perut tahun 70-an; aroma jamu pahit yang menyengat membuat seorang pelanggan yang kebetulan sedang sakit perut betulan langsung sembuh – atau mungkin pingsan sejenak, Bambang tidak yakin.
+
+Bambang mencoba mencari solusi. Ia memanggil Mang Udin, teknisi TV legendaris di kompleks itu, yang lebih terkenal karena koleksi kaset dangdut koplonya daripada kemampuannya memperbaiki elektronik. Mang Udin memeriksa TV itu dengan saksama, mengetuk-ngetuk tabungnya, memutar-mutar kenopnya, lalu menyimpulkan, "Ini bukan TV biasa, Mas. Ini ada... 'jiwanya'. Mungkin bekas dipakai nonton sama arwah penasaran." Saran Mang Udin adalah memberikan sesajen kopi pahit dan pisang raja setiap malam Jumat Kliwon. Bambang mengucapkan terima kasih, membayar ongkos konsultasi (yang setara harga minyak cendana satu botol), dan mengantar Mang Udin ke pintu sambil menahan keinginan untuk menyemprotnya dengan minyak sereh.
+
+## Pengungkapan yang Mengejutkan (dan Sedikit Memalukan)
+
+Putus asa, Bambang memutuskan membongkar TV itu sendiri, berbekal obeng, tang, dan keyakinan buta seorang amatir. Ketika ia sedang mengutak-atik bagian belakang TV yang penuh debu dan sarang laba-laba (yang ternyata mengeluarkan aroma khas apartemen lajang yang jarang dibersihkan), ia tidak sengaja menyenggol sebuah kotak logam aneh yang terhubung ke soket antena dengan kabel seadanya. Dari kotak itu keluar kepulan asap beraroma lavender pekat.
+
+Kotak itu... Bambang mengenalinya. Itu adalah prototipe "SynestheScent 2000", mesin ciptaannya beberapa tahun lalu yang gagal total. Idenya adalah menciptakan alat yang bisa mengubah gelombang suara menjadi aroma. Eksperimen pertamanya, mencoba mengubah lagu rock menjadi aroma *patchouli*, berakhir dengan ledakan kecil dan bau hangus yang bertahan tiga hari. Ia mengira sudah membuangnya. Ternyata, ia hanya menyimpannya di gudang, tepat di sebelah TV hitam putih terkutuk itu.
+
+Entah bagaimana, mungkin karena getaran dari bengkel sebelah atau intervensi kosmik acak yang sering terjadi di sekitar RT 05, kabel dari SynestheScent 2000 itu terhubung ke antena TV. Gelombang suara dari siaran TV memicu mesin itu, yang kemudian secara serampangan menyedot dan menyemprotkan *essential oil* dari koleksi Bambang yang tersimpan di rak dekat situ. Misteri terpecahkan. Bukan sihir, bukan hantu, hanya kegagalan teknologi yang menemukan jodohnya secara tidak sengaja.
+
+## Era Baru Hiburan Berhidung
+
+Alih-alih membuang kedua perangkat merepotkan itu, Bambang, dalam momen pencerahan yang beraroma campuran ozon dan *frankincense*, memutuskan untuk memanfaatkannya. Ia membersihkan SynestheScent 2000, mengatur ulang koleksi minyak esensialnya (memisahkan aroma menyenangkan dari yang berpotensi menyebabkan kerusuhan massal seperti "Durian Matang di Musim Hujan"), dan memasang papan nama baru di depan tokonya:
+
+**"BIOSKOP AROMATIK NUSANTARA: Pengalaman Menonton Hitam Putih yang Akan Mengguncang Indra Penciuman Anda! (Efek Samping Mungkin Terjadi, Tanggung Jawab Ditanggung Penonton)"**
+
+Bisnisnya meledak. Orang-orang rela antre untuk merasakan sensasi menonton film koboi sambil mencium aroma debu padang pasir dan mesiu, atau menonton drama romantis sambil menghirup wangi mawar segar (dicampur sedikit aroma patah hati, untuk realisme). Bambang bahkan menawarkan paket khusus: "Nostalgia 70-an" (dengan aroma kamper dan bedak tabur), "Petualangan Bawah Laut" (aroma air garam dan sedikit amis ikan), dan paket paling laris, "Misteri Rumah Kosong" (campuran debu, kayu lapuk, dan kecemasan tak berdasar).
+
+Toko "Aroma Nusantara Sejati" kini menjadi destinasi wisata aneh, dan Bambang Prawiro, sang maestro aromaterapi yang tak sengaja menjadi pionir sinema olfaktori, akhirnya menemukan kesuksesan. Meskipun ia kadang masih merindukan hari-hari tenang ketika masalah terbesarnya hanyalah kehabisan stok minyak nilam, ia harus mengakui, hidup memang jauh lebih menarik (dan jauh lebih wangi, meskipun kadang aneh) sekarang. Setidaknya, ia punya alasan bagus mengapa tagihan listriknya membengkak dan kenapa kucing tetangga selalu menatapnya dengan curiga setiap kali ia menyalakan televisi.
+
+---
+**Illustration:** "A slightly frazzled man in a batik shirt (Bambang) stands proudly next to an old, boxy black-and-white TV that has tubes and wires haphazardly connected to a strange metal box labeled 'SynestheScent 2000'. Colorful, swirling 'scent clouds' (represented by cartoony vapor trails in various hues) are emitting from the TV speaker grill towards a small, bewildered audience sitting on mismatched stools. One audience member is sniffing the air curiously, another is pinching their nose, and a cat is peeking suspiciously from behind a shelf full of essential oil bottles."

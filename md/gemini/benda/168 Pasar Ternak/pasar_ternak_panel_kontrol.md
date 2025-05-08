@@ -1,0 +1,58 @@
+# Manual Operasi Embek
+
+## Di Mana Kambing Bertemu Teknologi (Secara Tidak Sengaja)
+
+Pasar Ternak Mekar Jaya, pada pandangan pertama, tampak seperti pasar ternak pada umumnya. Ada aroma khas yang merupakan perpaduan kompleks antara jerami lembap, pupuk kandang yang belum sepenuhnya terurai, dan harapan para pedagang yang perlahan menguap bersama terik matahari. Ada suara riuh rendah tawar-menawar harga sapi limosin yang beratnya mungkin setara dengan tiga sepeda motor bebek plus pengendaranya, diselingi embikan kambing yang terdengar seperti keluhan eksistensial abadi. Semuanya normal, membosankan, dan sangat bisa diprediksi. Kecuali satu hal.
+
+Di sudut paling tidak strategis, terjepit di antara kandang domba Garut yang tampak bosan dan lapak penjual tali tambang serbaguna (yang menurut rumor bisa digunakan untuk mengikat apa saja mulai dari kerbau ngamuk hingga janji politisi), berdiri sebuah benda yang sama sekali tidak pada tempatnya. Benda itu adalah sebuah panel kontrol. Bukan panel kontrol sederhana seperti saklar lampu atau pengatur volume speaker toa masjid. Bukan. Ini adalah panel kontrol sungguhan, terbuat dari logam abu-abu kusam, penuh dengan tombol warna-warni, layar kecil yang kadang menampilkan grafik batang tak berarti, dan beberapa tuas yang tampak mengundang untuk ditarik hanya untuk melihat apa yang akan terjadi.
+
+Saya, Budi, seorang pedagang ayam kampung yang bisnisnya sedang diuji oleh fluktuasi harga pakan dan preferensi konsumen yang makin condong ke nugget beku, adalah salah satu dari segelintir orang yang benar-benar *memperhatikan* panel aneh itu. Sebagian besar penghuni pasar lain menganggapnya sebagai bagian dari lanskap. Pak Karyo, juragan sapi dengan kumis melintang yang bisa menyaingi antena televisi model lama, pernah berkata bahwa itu mungkin proyek seni instalasi dari mahasiswa Desain Komunikasi Visual yang salah alamat. Mbak Siti, penjual jamu gendong yang selalu tahu gosip terbaru sebelum gosip itu sendiri sadar kalau dia sudah jadi gosip, hanya tersenyum misterius ketika ditanya.
+
+"Ah, itu cuma... *hiasan*, Mas Budi," katanya suatu kali, sambil menuangkan kunyit asam ke gelas plastik saya. Cara dia mengucapkan kata 'hiasan' membuatnya terdengar seperti kode rahasia untuk invasi alien skala kecil.
+
+## Operasi Senyap di Bawah Pengawasan Seekor Ayam
+
+Masalahnya, panel itu tidak statis. Kadang-kadang, seorang pria berseragam khaki pudar yang namanya mungkin Slamet (atau mungkin juga Udin, atau Joko – dia tidak pernah benar-benar memperkenalkan diri dan lencana namanya sudah aus dimakan zaman) akan muncul entah dari mana, membawa kotak peralatan yang tampak lebih tua dari pasar itu sendiri, dan mulai mengutak-atik panel tersebut. Dia akan menekan beberapa tombol secara acak (setidaknya begitu kelihatannya bagi saya), memutar salah satu tuas dengan gerakan ragu-ragu, lalu menatap layar kecil dengan ekspresi seseorang yang mencoba membaca resep masakan dalam bahasa Swahili kuno.
+
+Setiap kali Slamet (mari kita sepakati namanya Slamet untuk kemudahan narasi, meskipun saya tidak yakin 100%) melakukan ritualnya, sesuatu yang aneh cenderung terjadi. Pernah sekali, tepat setelah dia menekan tombol hijau yang berkedip-kedip, semua ayam saya – termasuk ayam jago andalan yang biasanya sombongnya minta ampun – tiba-tiba serempak mengeluarkan suara "kukuruyuk" dengan nada minor yang sangat menyayat hati, seolah mereka baru saja mendengar kabar bahwa harga jagung naik lagi. Di lain waktu, setelah Slamet memutar kenop berwarna biru langit, sapi-sapi Pak Karyo terlihat menggerakkan kaki belakang mereka dengan ritme yang mencurigakan mirip gerakan dasar tarian poco-poco. Pak Karyo mengklaim itu hanya kejang otot biasa akibat kebanyakan makan bungkil kedelai. Saya tidak yakin.
+
+Saya pernah mencoba bertanya langsung pada Slamet. "Permisi, Pak," sapa saya dengan sopan, berusaha terdengar santai dan tidak seperti orang yang curiga bahwa panel itu sebenarnya mengendalikan cuaca lokal atau, lebih buruk lagi, harga telur di tingkat peternak. "Itu... alat buat apa ya, Pak?"
+
+Slamet mendongak dari panelnya, matanya menyipit karena silau (atau mungkin karena mencoba mengingat fungsi tombol yang baru saja ditekan). "Oh, ini?" jawabnya sambil menepuk badan panel dengan sayang, seolah itu adalah hewan peliharaan kesayangannya yang sedikit rewel. "Ini cuma... eh... pengatur sirkulasi udara otomatis. Biar ternaknya nyaman, Mas. Tetap sejuk."
+
+Jawaban yang sangat masuk akal, jika saja panel itu terhubung ke sistem ventilasi canggih mana pun. Padahal, satu-satunya 'sirkulasi udara' di Pasar Mekar Jaya berasal dari angin semilir yang berhembus sesuka hati dan kipas angin gantung di warung kopi Pak Haji yang bunyinya lebih keras dari deru mesin traktor. Saya mencium bau kebohongan, atau mungkin itu hanya aroma kambing etawa di kandang sebelah. Sulit dibedakan di sini.
+
+Ada satu tombol yang selalu menarik perhatian saya: tombol merah besar di tengah panel, sedikit menonjol, dengan tulisan tangan spidol permanen yang mulai pudar: "JANGAN PERNAH". Bukan "Jangan Ditekan", atau "Bahaya", tapi "JANGAN PERNAH". Sebuah larangan absolut yang justru membuatnya seratus kali lebih menggoda. Apa yang akan terjadi jika *pernah*? Apakah pasar ini akan berubah menjadi kawah meteor? Apakah semua kambing akan mulai berbicara dalam bahasa Latin? Atau mungkin hanya akan mematikan lampu neon di toilet umum yang memang sudah sering mati itu? Misteri ini menggerogoti pikiran saya lebih parah daripada tungau yang menyerang ayam-ayam saya.
+
+## Hari Perhitungan (atau Sekadar Hari Selasa yang Aneh)
+
+Klimaks dari semua keanehan ini terjadi pada suatu Selasa pagi yang panasnya bukan main. Pasar sedang ramai-ramainya. Pak Karyo sedang tawar-menawar alot dengan seorang pembeli dari kota yang memakai kacamata hitam di dalam ruangan (selalu pertanda buruk). Saya sendiri sedang mencoba meyakinkan seorang ibu-ibu bahwa ayam saya benar-benar 'organik', meskipun satu-satunya hal organik tentangnya adalah tanah yang kadang dia patuk.
+
+Di tengah keriuhan itu, Slamet kembali beraksi di depan panel kontrol kesayangannya. Kali ini dia tampak lebih panik dari biasanya. Dia menekan tombol-tombol dengan kecepatan seorang pianis konser yang dikejar waktu, sesekali memukul sisi panel dengan frustrasi. Entah apa yang salah, mungkin 'sirkulasi udara otomatis' sedang ngambek.
+
+Lalu terjadilah. Seekor kambing bandot milik Pak Bejo, yang terkenal karena temperamennya yang buruk dan kebiasaannya menanduk apa saja yang bergerak (termasuk bayangannya sendiri), berhasil lepas dari ikatannya. Dalam kepanikannya (atau mungkin hanya karena iseng), kambing itu berlari liar, menyeruduk keranjang ayam saya, membuat ibu-ibu pelanggan saya menjerit, dan akhirnya – Anda bisa menebaknya – menabrak panel kontrol dengan momentum penuh. Lebih spesifik lagi, tanduknya yang kokoh itu menekan tepat di tombol merah besar bertuliskan "JANGAN PERNAH".
+
+Sesaat, tidak terjadi apa-apa. Hanya keheningan canggung yang tiba-tiba menyelimuti pasar, kecuali suara embikan kambing bandot yang terdengar puas dengan hasil karyanya. Lalu, dari speaker-speaker toa yang terpasang di tiang-tiang pasar, yang biasanya hanya digunakan untuk pengumuman orang hilang atau promosi obat kuat, terdengarlah suara... bukan ledakan, bukan alarm, tapi suara *synthesizer* murahan memainkan intro lagu dangdut koplo dengan tempo sangat cepat dan volume maksimal.
+
+Itu baru permulaan.
+
+Layar-layar kecil di panel kontrol mulai menampilkan pola-pola aneh berwarna pelangi. Lampu-lampu neon di seluruh pasar berkedip-kedip seperti di diskotek tahun 80-an. Dan yang paling aneh: semua hewan di pasar mulai bertingkah lebih ganjil dari biasanya. Sapi-sapi Pak Karyo kini benar-benar menari poco-poco, lengkap dengan goyangan pinggul. Kambing-kambing mulai mengembik dalam harmoni tiga suara yang anehnya terdengar merdu. Ayam-ayam saya? Mereka membentuk formasi lingkaran dan mulai berputar pelan sambil mengeluarkan suara 'tok-tok-tok' ritmis.
+
+Manusia pun tak luput dari efeknya. Pak Karyo dan pembeli dari kota tiba-tiba berhenti tawar-menawar dan mulai berdebat tentang filsafat Stoikisme. Mbak Siti penjual jamu terlihat sedang melakukan gerakan tai chi dengan sangat anggun di dekat kandang kerbau. Bahkan Slamet, sang operator panel, hanya berdiri terpaku sambil tersenyum lebar, seolah baru saja mencapai pencerahan spiritual atau mungkin hanya korsleting di otaknya.
+
+Saya sendiri merasa dorongan aneh untuk menjelaskan teori relativitas Einstein kepada seekor domba Garut yang menatap saya dengan pandangan kosong.
+
+## Penjelasan yang Sama Sekali Tidak Menjelaskan
+
+Kekacauan (atau pesta dadakan, tergantung sudut pandang Anda) itu berlangsung selama sekitar lima belas menit sebelum akhirnya suara musik dangdut koplo itu tergagap lalu mati, lampu-lampu kembali normal, dan hewan-hewan perlahan kembali ke perilaku standar mereka (meskipun beberapa sapi masih terlihat menggoyangkan ekornya mengikuti irama yang hanya mereka dengar).
+
+Slamet, setelah siuman dari transnya, buru-buru mencabut beberapa kabel dari panel dan menutupinya dengan terpal biru kumal. Ketika saya mendekat, dia hanya mengangkat bahu.
+
+"Error sistem," gumamnya. "Sepertinya ada... gangguan frekuensi tak terduga dari satelit cuaca." Penjelasan yang sama sekali tidak masuk akal, tapi di Pasar Mekar Jaya, itu sudah cukup bagus.
+
+Belakangan, saya mendengar selentingan dari Mbak Siti (siapa lagi?) bahwa panel kontrol itu sebenarnya adalah prototipe gagal dari Dinas Komunikasi dan Informatika lokal. Tujuannya bukan untuk mengatur sirkulasi udara atau suasana hati ternak, melainkan sebagai bagian dari proyek ambisius "Digitalisasi Pasar Tradisional Melalui Hiburan Interaktif Berbasis Algoritma". Tombol merah "JANGAN PERNAH" itu, rupanya, adalah tombol darurat untuk mengaktifkan mode "Pesta Rakyat Spontan" jika terjadi penurunan mood kolektif di pasar di bawah ambang batas tertentu, yang diukur oleh sensor tersembunyi yang (tentu saja) tidak berfungsi dengan baik. Kambing bandot itu secara tidak sengaja telah menyelamatkan pasar dari potensi depresi massal, atau mungkin hanya memicu bug paling spektakuler dalam sejarah teknologi pasar ternak.
+
+Pasar Ternak Mekar Jaya kembali ke rutinitasnya yang 'normal'. Panel kontrol itu kini tertutup terpal selamanya, menjadi monumen bisu untuk sebuah eksperimen teknologi yang terlalu ambisius dan mungkin sedikit gila. Ayam-ayam saya berhenti berkokok dengan nada minor, meskipun kadang saya masih melihat salah satunya mencoba melakukan gerakan memutar pelan saat mengira saya tidak melihat. Hidup terus berjalan. Tapi setidaknya sekarang, jika ada yang bertanya tentang hari paling aneh di pasar ini, saya punya cerita yang jauh lebih menarik daripada sekadar fluktuasi harga ayam. Dan saya masih curiga, tombol itu bukan sekadar memutar musik dangdut.
+
+---
+**Illustration:** "An absurdly chaotic scene at a traditional Indonesian livestock market. In the center, a futuristic, slightly damaged control panel covered in buttons and blinking lights is being headbutted by a large, angry-looking goat wearing a small party hat tilted jauntily. Around them, cows are awkwardly attempting to dance the poco-poco, chickens are arranged in a perfect circle looking upwards expectantly, and human traders look bewildered or are striking strange philosophical poses. One man in a faded khaki uniform (Slamet) stands beside the panel with a look of utter resignation, holding a single loose wire. The overall atmosphere is dusty, sunny, and utterly nonsensical, rendered in a vibrant, slightly cartoonish style."

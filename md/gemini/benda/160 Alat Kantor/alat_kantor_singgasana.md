@@ -1,0 +1,44 @@
+# Takhta Kertas HVS Sang Manajer
+
+## Penampakan Ergonomis di Sudut Paling Terlupakan
+
+Semua bermula pada hari Selasa yang, secara statistik, merupakan hari paling membosankan dalam seminggu, sebuah fakta yang sering dikutip oleh Agus si Ahli Statistik Amatir dari Divisi Pengadaan Pensil Cadangan. Hari itu, di sudut ruangan Divisi Pengarsipan Dokumen Tak Penting Namun Tetap Harus Disimpan Entah Kenapa (DPDTPNTHDS-EK), muncul sebuah objek yang menentang segala hukum kewajaran kantor: sebuah kursi. Bukan sembarang kursi, melainkan sesuatu yang lebih mirip hasil persilangan antara kursi kapten pesawat luar angkasa kelas menengah dengan singgasana raja Viking yang baru saja mengikuti seminar desain interior Skandinavia.
+
+Kursi itu terbuat dari bahan yang tampak seperti kulit imitasi terbaik yang pernah gagal diproduksi massal, berwarna hitam legam dengan aksen krom yang berkilauan secara agresif di bawah lampu neon kantor yang redup. Sandarannya menjulang tinggi, seolah menantang gravitasi dan batas kesopanan ruang kerja. Lengannya dilengkapi dengan panel kontrol yang lebih rumit daripada dasbor mobil reli Dakar, penuh tombol-tombol misterius berlabel ikon-ikon yang tidak ada dalam kamus simbol universal mana pun. Ada gambar stapler menyeringai, rol selotip yang tampak sedang bermeditasi, dan sesuatu yang samar-samar mirip pelubang kertas sedang melakukan tarian salsa.
+
+Budi Santoso, pegawai paling senior dalam hal masa kerja (dan paling junior dalam hal ambisi), adalah orang pertama yang menyadari keberadaan anomali ergonomis ini. Dia baru saja kembali dari misi berbahaya mengambil kopi dari pantry lantai tiga (lift sedang dalam mode "istirahat sejenak" yang sudah berlangsung tiga minggu) ketika matanya menangkap siluet tak lazim itu. "Astaga," gumamnya, nyaris menjatuhkan gelas kertas berisi cairan cokelat panas yang diyakini sebagai kopi. "Sejak kapan kita punya artefak dari masa depan yang tersesat di sini?"
+
+## Legenda Kursi dan Efek Samping Birokratisnya
+
+Dalam hitungan menit, kursi itu menjadi pusat perhatian. Teori-teori liar bermunculan lebih cepat daripada jamur di musim hujan (atau, dalam konteks kantor, lebih cepat daripada gosip tentang siapa yang menghabiskan biskuit terakhir di ruang rapat). Ada yang bilang itu hadiah dari klien misterius yang puas dengan kinerja divisi (sangat tidak mungkin, mengingat divisi ini bahkan sering lupa dengan kinerjanya sendiri). Ada yang berspekulasi itu adalah prototipe kursi gaming canggih yang salah alamat. Teori paling populer, yang disebarkan oleh Rina dari bagian fotokopi (yang juga merangkap sebagai sejarawan kantor tidak resmi), adalah bahwa kursi itu merupakan "Singgasana Pendiri"—kursi pribadi Tuan Wijaya Kusumaatmaja, pendiri legendaris perusahaan yang konon menghilang secara misterius setelah mencoba mengotomatisasi mesin faksimile menggunakan uap panas.
+
+Menurut legenda Rina, siapa pun yang duduk di kursi itu akan dianugerahi "Kearifan Birokrasi Tingkat Tinggi". Mereka akan mampu memahami formulir paling rumit, membalas email dengan kecepatan supersonik, dan bahkan mengetahui di mana letak persediaan klip kertas ukuran jumbo yang selalu hilang. Tentu saja, ada efek sampingnya. Konon, pendirinya menghilang karena terlalu bijaksana hingga menyadari kesia-siaan rapat hari Senin pagi.
+
+Pak Herman, Manajer Divisi yang memiliki aura penting melebihi kontribusi aktualnya, segera mengklaim kursi itu sebagai hak prerogatifnya. "Sebagai pemimpin divisi ini," katanya dengan suara berwibawa yang dipaksakan, sambil menepuk-nepuk sandaran kursi seolah sedang menjinakkan hewan buas, "adalah tugas saya untuk... ee... menguji fasilitas baru demi peningkatan produktivitas."
+
+Dengan susah payah, ia mendudukkan dirinya di atas takhta kantor tersebut. Seketika, matanya menyala (mungkin hanya pantulan lampu neon, tapi efeknya dramatis). Ia mulai menekan tombol-tombol di panel lengan secara acak. Tiba-tiba, dari kompartemen tersembunyi di lengan kiri, sebuah rol selotip meluncur keluar dengan kecepatan mengkhawatirkan, nyaris mengenai hidung Budi. Dari lengan kanan, sebuah stapler otomatis mengeluarkan suara *'KLAK!'* yang memekakkan telinga, menjepret setumpuk udara kosong dengan presisi mematikan.
+
+"Luar biasa!" seru Pak Herman. "Ini bukan sekadar kursi, ini adalah pusat komando efisiensi! Saya merasa... lebih manajerial!"
+
+## Revolusi Selotip dan Kudeta Pelubang Kertas
+
+Sejak hari itu, Pak Herman tidak pernah meninggalkan kursinya, kecuali untuk kebutuhan biologis mendesak yang tidak bisa didelegasikan. Ia memerintah divisi dari singgasananya, mengeluarkan memo-memo tak penting dengan kecepatan kilat, dibantu oleh fitur-fitur ajaib kursi tersebut. Dispenser selotip otomatis menjadi senjata andalannya untuk menyegel amplop internal. Stapler super cepat digunakannya untuk menegaskan poin dalam rapat (biasanya dengan menjepret proposal anggaran yang tidak disukainya).
+
+Namun, fitur paling menakutkan adalah pelubang kertas terintegrasi yang diaktifkan oleh tombol bergambar tarian salsa. Suatu kali, ketika Agus si Ahli Statistik mencoba menjelaskan penurunan grafik penggunaan tinta printer, Pak Herman, yang sedang bosan, tanpa sengaja menekan tombol itu. Sebuah lengan mekanik melesat keluar dari bawah kursi, menyambar laporan Agus, melubanginya dengan tiga lubang sempurna dalam sepersekian detik, lalu melemparkannya kembali ke pangkuan Agus dengan kekuatan yang cukup untuk membuatnya terlonjak kaget. Sejak saat itu, tidak ada yang berani menyajikan laporan lebih dari satu halaman kepada Pak Herman.
+
+Budi, sang pengamat skeptis, mulai curiga. Kearifan birokrasi tingkat tinggi tampaknya lebih mirip obsesi kompulsif terhadap alat tulis. Ia memperhatikan bahwa setiap kali Pak Herman menggunakan fitur "ajaib" kursi itu, lampu indikator kecil di bagian belakang kursi berkedip dengan pola aneh. Pola yang sama dengan... ya, pola yang sama dengan lampu status mesin fotokopi model lama yang sudah dipensiunkan di gudang.
+
+## Kebenaran yang Terjepit di Antara Staples
+
+Suatu sore, ketika Pak Herman sedang terlelap di singgasananya setelah makan siang (efek samping lain yang tidak tercantum dalam legenda), Budi memberanikan diri mendekat. Ia mengamati panel kontrol dengan saksama. Ikon-ikon aneh itu... stapler menyeringai, selotip bermeditasi, pelubang kertas menari... bukankah itu logo-logo dari lini produk alat tulis eksperimental "Office Fun!" yang gagal total di pasaran lima tahun lalu?
+
+Dengan hati-hati, ia menekan kombinasi tombol yang ia ingat dari brosur promosi produk gagal tersebut. Bukan suara mekanis canggih yang terdengar, melainkan bunyi *'klik'* murahan, dan sebuah laci kecil terbuka di bawah kursi. Di dalamnya, terlipat rapi, ada selembar kertas—bukan peta harta karun atau formula rahasia efisiensi, melainkan manual pengguna.
+
+Manual itu berjudul: "Kursi Pijat Eksekutif 'Ergo-Relax 5000' dengan Fitur Alat Tulis Terintegrasi (Model Prototipe - Jangan Dijual!)". Ternyata, kursi itu adalah prototipe gagal yang secara tidak sengaja terkirim ke divisi mereka karena kesalahan administrasi pengiriman barang antar-gudang. Fitur-fitur "ajaib" itu hanyalah dispenser alat tulis biasa yang terlalu rumit, ditambah fungsi pijat getar yang tombolnya rusak dan malah mengaktifkan pelubang kertas. Legenda Singgasana Pendiri hanyalah produk imajinasi Rina yang terlalu banyak menonton serial dokumenter sejarah.
+
+Budi memandang Pak Herman yang masih mendengkur di atas "singgasana" pijat rusak berlapis kulit imitasi. Kearifan Birokrasi Tingkat Tinggi? Pusat Komando Efisiensi? Tidak, itu hanyalah seorang manajer paruh baya yang tertidur di kursi kantor paling aneh di dunia, dikelilingi oleh alat tulis yang terlalu bersemangat.
+
+Budi tersenyum kecil, melipat kembali manual itu, dan memasukkannya kembali ke laci. Beberapa misteri kantor memang lebih baik dibiarkan tak terpecahkan. Lagipula, sejak ada kursi itu, persediaan selotip dan staples di divisi mereka tidak pernah habis. Itu sudah cukup bijaksana untuk ukuran DPDTPNTHDS-EK. Ia kembali ke mejanya, siap menghadapi tumpukan dokumen berikutnya, merasa sedikit lebih tercerahkan tentang absurditas alam semesta—atau setidaknya, absurditas pengadaan barang di perusahaannya.
+
+---
+**Illustration:** "A comically oversized, overly complex black office chair resembling a throne sits in a dull, grey office cubicle farm. The manager, a middle-aged man in a slightly-too-tight suit, is asleep on the chair, drooling slightly. The chair's armrests are covered in bizarre buttons with icons like a grinning stapler and a meditating tape dispenser. A mechanical arm holding a three-hole punch emerges menacingly from under the chair, aimed at a stack of papers on a nearby desk. The overall mood is surreal and bureaucratic."

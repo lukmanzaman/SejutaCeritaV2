@@ -1,0 +1,58 @@
+# Kompleks Apartemen Angka Pecahan
+
+## Masalah Ruang yang Sebenarnya Bukan Masalah Ruang
+
+Metropolis Prima adalah kota yang, menurut statistik resmi terakhir yang diterbitkan oleh Departemen Sensus dan Penomoran Properti (DSPP)—sebuah lembaga yang terkenal karena ketelitiannya yang obsesif dan ketidakmampuannya menjelaskan apa pun secara sederhana—telah melampaui kapasitas hunian idealnya sekitar tujuh belas kali lipat. Angka ini, tentu saja, adalah perkiraan kasar, karena setiap kali mereka mencoba menghitung ulang, hasilnya selalu berbeda, dan biasanya lebih buruk.
+
+Anda mungkin membayangkan jalanan yang sesak, orang-orang bertumpuk seperti ikan sarden kalengan, atau antrean toilet umum yang mengular hingga ke provinsi sebelah. Anda tidak sepenuhnya salah, tetapi juga tidak sepenuhnya benar. Warga Metropolis Prima telah mengembangkan metode bertahan hidup yang unik, yang melibatkan pemahaman mendalam tentang fisika teoretis tingkat lanjut dan kesediaan luar biasa untuk berbagi ruang pribadi hingga ke tingkat sub-atomik. Misalnya, adalah hal biasa bagi tiga keluarga berbeda untuk secara teknis menghuni apartemen studio yang sama, tetapi pada interval waktu yang berbeda, disinkronkan dengan akurasi nanodetik. Jadwalnya begitu rumit sehingga sarapan satu keluarga bisa tumpang tindih dengan makan malam keluarga lain di dimensi waktu mikro yang berbeda, menyebabkan aroma rendang sesekali tercampur dengan bau roti panggang mentega kacang, menciptakan fenomena kuliner yang membingungkan sekaligus sedikit membuat mual.
+
+Saya sendiri, Bambang Kalkulus—nama yang diberikan orang tua saya dengan harapan yang mungkin sedikit berlebihan akan kecakapan matematis saya—bekerja di DSPP. Bukan di bagian sensus sebenarnya (itu terlalu banyak melibatkan interaksi manusia yang tidak terduga), melainkan di Divisi Penomoran Properti. Tugas kami sederhana: memastikan setiap pintu, jendela yang bisa dibuka, lubang ventilasi yang cukup besar untuk dilewati kucing kurus, dan bahkan beberapa celah antar-bata yang mencurigakan di Metropolis Prima memiliki nomor unik. Ini adalah tugas yang mulia, penting, dan semakin hari semakin mustahil.
+
+## Teori Profesor Al-Gebra dan Apartemen Tak Terbatas
+
+Masalahnya sederhana: kami kehabisan angka. Bilangan bulat positif, betapapun banyaknya, ternyata memiliki keterbatasan yang menyedihkan ketika dihadapkan pada pertumbuhan populasi Metropolis Prima yang eksponensial dan kebiasaan warganya membangun kamar tambahan ilegal di balkon, atap, dan kadang-kadang, di bawah lantai tetangga mereka. Kami sudah menggunakan kombinasi huruf dan angka, simbol astrologi, bahkan hieroglif Mesir kuno yang kami temukan di buku panduan wisata bekas. Tapi tetap saja tidak cukup. Kota ini membutuhkan lebih banyak alamat.
+
+Di tengah keputusasaan inilah muncul Profesor Quentin Al-Gebra, seorang pria dengan janggut yang tampaknya menentang gravitasi dan kacamata yang selalu bertengger di ujung hidungnya, seolah-olah ragu untuk berkomitmen penuh pada wajahnya. Profesor Al-Gebra bukanlah staf DSPP; dia adalah seorang matematikawan murni dari universitas lokal yang reputasinya terbagi rata antara jenius dan orang yang sebaiknya tidak diajak bicara tentang teori himpunan saat makan siang.
+
+Profesor mengajukan solusi yang begitu elegan, begitu berani, begitu... membingungkan. "Saudara-saudara di DSPP," katanya dalam sebuah presentasi yang dihadiri oleh para petinggi departemen yang tampak sama bingungnya, "Anda terlalu terpaku pada bilangan bulat! Padahal, di antara angka 1 dan 2 saja, terdapat jumlah alamat yang tak terhingga!"
+
+Dia kemudian menjelaskan teorinya tentang penggunaan bilangan pecahan dan irasional untuk penomoran properti. Jika Apartemen Nomor 7 sudah penuh, mengapa tidak menciptakan Apartemen 7½? Atau 7¼? Atau bahkan 7.14159...? "Dengan memanfaatkan ketidakterbatasan bilangan riil," simpul Profesor Al-Gebra dengan senyum penuh kemenangan, "kita bisa menciptakan ruang hunian virtual yang tak terbatas tanpa perlu membangun satu bata pun!"
+
+Para petinggi DSPP, yang sebagian besar pemahaman matematikanya berhenti setelah tabel perkalian, tampak terpesona. Mereka tidak begitu mengerti, tapi kedengarannya sangat ilmiah dan efisien. Dan yang terpenting, itu tidak melibatkan anggaran pembangunan fisik. Saya, Bambang Kalkulus, dengan antusiasme seorang birokrat yang melihat peluang untuk menciptakan sistem baru yang jauh lebih rumit, ditunjuk sebagai ketua tim implementasi "Sistem Penomoran Properti Tak Berhingga" (SPPTB).
+
+## Ketika Angka Pi Menjadi Alamat Rumah
+
+Kekacauan tidak butuh waktu lama untuk datang mengetuk pintu—atau lebih tepatnya, mencoba menemukan pintu mana yang harus diketuk. Sistem SPPTB, meskipun secara matematis sempurna, ternyata memiliki beberapa kekurangan kecil dalam aplikasi dunia nyata.
+
+Pak Pos, misalnya, yang dulunya hanya perlu mengingat urutan nomor genap dan ganjil, kini harus berhadapan dengan alamat seperti "Jalan Pembagian Nol Kompleks C, Unit 3/√-1" (alamat ini kemudian ditarik kembali setelah menyebabkan beberapa paradoks lokal kecil). Mengirim kartu ulang tahun ke "Nyonya Sudarmi, Lorong Bilangan Prima ke-5, Apartemen Log(e)" menjadi tantangan logistik yang membutuhkan gelar PhD dalam teori bilangan dan GPS kuantum.
+
+Warga pun tak kalah bingung. Perdebatan sengit muncul di kedai kopi tentang apakah tinggal di alamat 1.618 (Golden Ratio Residence) lebih prestisius daripada tinggal di 1.732 (Akar Kuadrat Tiga Terrace). Seorang pria bernama Pak Budi menjadi selebriti lokal karena bersikeras mempertahankan alamat lamanya, Nomor 7, meskipun DSPP secara resmi telah mengubahnya menjadi 6.999... (dengan angka 9 berulang tak terhingga). "Saya tidak peduli berapa banyak angka sembilan yang kalian taruh di belakang koma!" teriaknya dalam sebuah rapat RT yang disiarkan langsung di TV lokal. "Rumah saya adalah Nomor Tujuh! Bulat dan utuh!" Dia bahkan menolak menerima surat yang ditujukan ke alamat 6.999... , yang menyebabkan tagihan listriknya menumpuk secara konseptual di suatu tempat antara nomor 6 dan 7.
+
+Sebagai ketua tim implementasi, saya mencoba meyakinkan publik bahwa ini hanyalah masalah adaptasi. "Lihatlah keindahannya!" saya berargumen dalam sebuah wawancara radio. "Setiap alamat kini unik secara matematis! Ini adalah simfoni numerik!" Pembawa acara radio itu hanya bergumam apakah simfoni itu termasuk biaya pengiriman pizza yang lebih mahal karena kurirnya tersesat di antara 3.14 dan 3.15. Saya juga diam-diam menggunakan sistem baru ini untuk sedikit balas dendam pribadi, memberikan alamat "Gang Buntu Angka Pi, Blok Desimal ke-Sejuta" kepada mantan pacar saya. Secara teknis, alamat itu ada, tapi semoga berhasil menemukannya.
+
+## Rapat Darurat di Ruang Bernomor Tak Tentu
+
+Kondisi semakin tak terkendali hingga akhirnya DSPP terpaksa mengadakan rapat darurat. Lokasi rapat itu sendiri menjadi masalah; setelah perdebatan panjang, diputuskan untuk menggunakan Ruang Rapat Omega, sebuah ruangan yang secara teoretis merupakan ruang terakhir dalam urutan tak terhingga ruang rapat DSPP, meskipun tidak ada yang yakin bagaimana cara menuju ke sana atau apakah ruangan itu benar-benar ada di luar diagram alir organisasi. Untungnya, seseorang menemukan pintu dengan label "Ω?" di ujung koridor arsip yang jarang digunakan.
+
+Profesor Al-Gebra diundang kembali, kali ini tampak sedikit kurang percaya diri. Janggutnya terlihat agak kusut, mungkin karena kurang tidur atau terjebak dalam loop rekursif saat mencoba menghitung nomor sepatunya sendiri.
+
+Kepala DSPP, seorang pria bernama Pak Direk Turi yang berkomunikasi hampir seluruhnya melalui memo internal, memulai rapat. "Profesor," katanya (melalui memo yang dibacakan oleh asistennya), "Sistem Anda... tampaknya... menimbulkan... beberapa... *friksi*... operasional."
+
+Di tengah rapat itulah kebenaran yang canggung mulai terungkap. Masalahnya bukanlah kekurangan nomor; sistem baru ini justru menciptakan *terlalu banyak* nomor. Ketidakterbatasan, meskipun konsep yang menarik secara filosofis, ternyata sangat tidak praktis untuk urusan administrasi kependudukan. Ketika setiap titik di garis bilangan bisa menjadi alamat, konsep 'alamat' itu sendiri kehilangan maknanya. Itu seperti mencoba menyortir pasir pantai berdasarkan nomor seri setiap butir pasir.
+
+Dan di sinilah peran saya sebagai narator yang tidak bisa dipercaya mulai terkuak (setidaknya bagi saya sendiri, dalam monolog internal yang dramatis). Saya menyadari bahwa saya tidak pernah benar-benar peduli apakah sistem ini menyelesaikan masalah kepadatan. Saya hanya terpesona oleh kompleksitasnya, oleh keindahan abstrak dari sistem yang begitu rumit hingga nyaris tidak dapat dipahami. Saya adalah seorang birokrat yang jatuh cinta pada formulir, bukan pada fungsinya.
+
+Profesor Al-Gebra akhirnya angkat bicara. "Yah," katanya sambil membersihkan kacamatanya dengan saputangan bermotif fraktal, "Harus saya akui, secara teoretis memang brilian. Tapi dalam praktiknya... ini sedikit mirip mencoba mengajarkan kalkulus kepada seekor hamster. Mungkin bisa, tapi pertanyaannya, untuk apa?"
+
+## Kembali ke Bilangan Bulat yang Membosankan
+
+Keputusan pun diambil. Dengan berat hati (dan kelegaan yang tak terucapkan), DSPP memutuskan untuk membatalkan SPPTB dan kembali ke sistem bilangan bulat yang membosankan namun dapat diprediksi. Tentu saja, masalah kepadatan penduduk tetap ada. Tapi DSPP, dalam kebijaksanaannya yang tak terbatas (kali ini dalam arti kiasan, bukan matematis), menemukan solusi baru yang sama absurdnya.
+
+Mereka memperkenalkan "Jadwal Keberadaan Warga" (JKW). Warga dengan nomor rumah ganjil secara resmi 'ada' dan diizinkan beraktivitas di ruang publik pada hari Senin, Rabu, dan Jumat. Warga bernomor genap mendapat giliran pada Selasa, Kamis, dan Sabtu. Hari Minggu dinyatakan sebagai "Hari Bebas Partisipasi", yang dengan cepat berubah menjadi hari kekacauan total di mana semua orang mencoba melakukan aktivitas seminggu penuh dalam 24 jam.
+
+Pak Budi akhirnya mendapatkan kembali Nomor 7 kesayangannya. Dia sekarang hanya 'ada' tiga hari seminggu, tapi dia menerimanya dengan lapang dada. "Setidaknya nomor saya bulat," katanya kepada wartawan. "Tidak ada koma-koma sialan itu."
+
+Saya sendiri? Atas kontribusi saya yang... ehm... *inovatif*, saya dipindahkan ke Divisi Arsip Mati. Sebuah tempat yang sunyi di basement DSPP, penuh dengan rak-rak berisi dokumen penomoran properti dari era-era yang telah lama terlupakan. Di sini, dikelilingi oleh keteraturan numerik masa lalu, saya akhirnya menemukan kedamaian. Saya bisa menghabiskan hari-hari saya mengagumi keindahan urutan bilangan bulat, tanpa risiko secara tidak sengaja membuat Pak Pos mempertanyakan kewarasannya atau menyebabkan krisis identitas pada sebuah kompleks apartemen. Kadang-kadang, saya masih memikirkan alamat Pi mantan pacar saya. Saya bertanya-tanya apakah dia sudah berhasil memesan makanan secara daring. Mungkin belum.
+
+---
+**Illustration:** "A bewildered postman wearing an old-fashioned uniform, completely entangled in measuring tape covered in complex mathematical formulas and irrational numbers (like pi symbol, square roots), standing confused in front of a door numbered '7.14159...'. Behind him, a chaotic cityscape shows buildings squeezed impossibly close together, some even defying gravity, with absurd addresses like '1/2 St.' and '√2 Ave.' visible. The style is whimsical and cartoonishly complex, reminiscent of Rube Goldberg machines."

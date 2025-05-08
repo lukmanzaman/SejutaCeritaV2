@@ -1,0 +1,42 @@
+# Kisruh Daging Kering di Kompleks Harmoni
+
+## Suara dari Pengeras Udara dan Aroma Ambigu
+
+Bagi Budi Santoso, seorang pria yang mendekati usia di mana punggungnya mulai mengeluarkan bunyi-bunyi aneh setiap kali membungkuk, keputusannya pindah ke Kompleks Perumahan Harmoni Sejahtera Sentosa Abadi (nama yang jelas dipilih oleh komite dengan selera humor yang buruk atau optimisme berlebihan) didasari oleh satu hal: janji ketenangan. Ironisnya, ketenangan adalah komoditas yang lebih langka di sini daripada tempat parkir kosong saat arisan ibu-ibu. Sumber utama gangguan bukanlah klakson mobil atau anak-anak bermain bola, melainkan pengeras suara RT yang dipasang di tiang listrik tepat di depan jendela kamarnya. Pengeras suara ini memiliki dua mode utama: diam membisu selama berhari-hari, atau menyalak dengan kualitas audio setara kaleng kerupuk digaruk kucing, menyiarkan pengumuman yang tingkat kepentingannya berkisar dari "kucing Pak Lurah hilang lagi" hingga "ditemukan kaos kaki kiri berwarna biru motif ikan paus di taman bermain".
+
+Namun, beberapa minggu terakhir, frekuensi dan keanehan pengumuman meningkat drastis. Puncaknya adalah pengumuman pagi ini, disampaikan dengan suara serak berderak yang diselingi bunyi seperti seseorang sedang mencoba mengunyah kerikil: "Perhatian... warga... *krrrssskk*... sehubungan dengan... *ngunyahngunyah*... Insiden Dendeng... diharapkan... *krrrk*... menjaga kewaspadaan... dan bumbu... eh, kondusivitas lingkungan. Terima kasih." Insiden Dendeng? Budi mengernyit. Sejak kapan potongan daging kering yang diawetkan bisa menyebabkan insiden yang memerlukan pengumuman publik?
+
+## Perpecahan Gastro-Politik
+
+Ternyata, "Insiden Dendeng" bukanlah metafora untuk perselisihan antarwarga atau krisis keuangan RT. Ini benar-benar tentang dendeng. Spesifiknya, dendeng buatan Bu Ratih dari Blok C Nomor 12. Dendeng Bu Ratih adalah legenda lokal. Dibuat dengan resep keluarga yang dirahasiakan lebih ketat daripada formula minuman bersoda terkenal, dendengnya memiliki rasa manis, gurih, pedas, dan sedikit aroma misterius yang membuat orang bertanya-tanya apakah itu ketumbar atau harapan yang hilang.
+
+Namun, belakangan ini, dendeng legendaris itu menjadi pusat kontroversi. Sebagian warga, dipimpin oleh Pak Bronto dari Blok A yang selalu curiga terhadap segala sesuatu yang lebih enak dari nasi putih tanpa garam, mengklaim bahwa dendeng Bu Ratih adalah penyebab suara-suara aneh dari pengeras suara. "Saya dengar sendiri!" seru Pak Bronto dalam rapat darurat yang diadakan di pos ronda semalam (yang juga diumumkan lewat speaker dengan kualitas suara yang membuat semua orang mengira ada invasi alien). "Setelah saya makan dendengnya, suara speaker jadi mirip orang kumur-kumur pakai pasir! Ini pasti ada hubungannya! Mungkin dendengnya mengandung gelombang radioaktif aneh!"
+
+Bu Ratih, seorang wanita bertubuh subur dengan senyum sehangat oven pembakar dendengnya, hanya bisa menghela napas. "Dendeng saya dibuat dengan cinta dan rempah-rempah pilihan, Pak Bronto, bukan plutonium," katanya sabar. "Mungkin speaker RT-nya saja yang sudah uzur."
+
+Sementara itu, kubu pro-dendeng, yang anggotanya adalah siapa saja yang pernah merasakan kelezatan surgawi dendeng Bu Ratih, membela mati-matian. Mereka berargumen bahwa menyalahkan dendeng atas kerusakan speaker sama logisnya dengan menyalahkan bulan purnama atas tagihan listrik yang membengkak. Perdebatan ini memecah kompleks menjadi dua faksi: Kaum Perut Curiga dan Laskar Lidah Setia.
+
+## Investigasi Amatir Seorang Penghuni Baru
+
+Budi, yang secara teknis masih netral karena belum sempat mencicipi dendeng fenomenal itu (antreannya selalu panjang seperti pembagian sembako), merasa terpanggil untuk menyelidiki. Bukan karena jiwa detektifnya, tapi lebih karena dia tidak tahan lagi mendengar pengumuman yang terdengar seperti resep masakan dibacakan oleh robot yang sedang tersedak.
+
+Penyelidikan Budi dimulai dengan mewawancarai saksi kunci: Pak Kardi, pensiunan teknisi radio amatir dari Blok D yang bertanggung jawab atas instalasi dan pemeliharaan sistem pengeras suara kompleks. Pak Kardi, seorang pria dengan pendengaran selektif dan kecenderungan menyambungkan kabel apa saja ke soket mana saja "untuk melihat apa yang terjadi", menyambut Budi dengan antusias.
+
+"Oh, speaker itu?" kata Pak Kardi sambil mengorek kupingnya dengan ujung obeng kecil. "Bagus kan? Saya modifikasi sedikit biar jangkauannya lebih luas. Kadang memang suka ada *noise* sedikit, biasalah, interferensi dari sinyal satelit intelijen asing atau mungkin microwave tetangga." Ketika ditanya tentang suara mengunyah dan potongan resep, Pak Kardi hanya mengangkat bahu. "Mungkin itu fitur baru? Teknologi sekarang kan canggih."
+
+Budi kemudian mencoba mendekati Bu Ratih, namun dihadang oleh barikade Laskar Lidah Setia yang menjaga rumahnya seolah-olah itu adalah benteng terakhir peradaban kuliner. Dia hanya berhasil mendapatkan secuil informasi dari seorang anggota laskar yang berbisik, "Rahasia kelezatannya ada pada proses perendaman bumbu selama 72 jam persis. Tidak kurang, tidak lebih." Detail yang sangat spesifik dan, sejujurnya, tidak membantu sama sekali.
+
+## Terungkapnya Kebenaran yang Mengecewakan (dan Agak Menjijikkan)
+
+Titik terang muncul secara tidak sengaja. Saat Budi sedang mengamati tiang speaker dengan teropong mainan anaknya (demi riset, tentu saja), dia melihat Pak Kardi memanjat tiang dengan membawa sekantong plastik keresek yang mengeluarkan aroma familiar. Pak Kardi tampak sibuk mengutak-atik kotak panel speaker sambil sesekali memasukkan sesuatu dari kantong keresek ke mulutnya.
+
+Tiba-tiba, speaker berderak hidup. "*Krrrssskk... hmm, enak tenan iki dendenge Bu Ratih... potongane pas... *ngunyahngunyah*... eh, iki radio ngomong opo toh? Oh, resep tumis kangkung...* *krrrk*... perlu bawang putih...* *ngunyah*... garem... micin ojo akeh-akeh... *krrrssskk*... eh, halo? Tes? Warga? Insiden dendeng sudah terkendali... saya dapat bagian terakhir... *krrrk*..."
+
+Budi ternganga. Semua menjadi jelas dalam sekejap mata yang menyakitkan. Pak Kardi, dalam kejeniusan teknisnya yang serampangan, entah bagaimana telah menyambungkan mikrofon – mungkin mikrofon tua yang dia gunakan untuk mencoba berkomunikasi dengan hamster peliharaannya – ke sistem pengeras suara utama. Dan "Insiden Dendeng" yang misterius itu? Kemungkinan besar adalah perebutan potongan dendeng terakhir antara Pak Kardi dan Bu Ratih (atau pelanggan lain). Suara mengunyah, gumaman resep, pengumuman tak jelas – itu semua adalah Pak Kardi yang sedang menikmati dendeng Bu Ratih curiannya sambil mendengarkan siaran radio masak memasak, tidak sadar bahwa seluruh kompleks mendengarkan monolog kulinernya. Rahasia 72 jam perendaman? Itu mungkin hanya detail acak yang didengar Pak Kardi dari radio dan diulang tanpa sadar.
+
+Rapat RT malam itu berlangsung canggung. Pak Kardi, setelah dijelaskan dengan diagram dan bahasa isyarat sederhana, akhirnya mengakui (meski masih tampak bingung mengapa orang-orang mempermasalahkan dia makan dendeng) kesalahannya menyambungkan mikrofon dapurnya ke speaker RT. Pak Bronto tampak kecewa karena tidak ada konspirasi radioaktif. Laskar Lidah Setia merasa sedikit malu telah membangun kultus di sekitar dendeng yang ternyata hanya korban ketidaksengajaan teknis.
+
+Keesokan harinya, speaker RT kembali normal, hanya menyiarkan pengumuman standar tentang jadwal kerja bakti dan kucing Pak Lurah yang (lagi-lagi) hilang. Dendeng Bu Ratih tetap laris manis, kini dengan reputasi tambahan sebagai "Dendeng Pemicu Kekacauan Komunikasi". Budi Santoso? Dia akhirnya berhasil membeli sekantong dendeng Bu Ratih. Rasanya memang enak. Sangat enak, malah. Tapi setiap kali mengunyahnya, dia tidak bisa menahan diri untuk tidak melirik ke arah speaker RT, setengah berharap mendengar suara Pak Kardi mengomentari teksturnya. Ketenangan mungkin masih jauh, tapi setidaknya, hidup di Kompleks Harmoni Sejahtera Sentosa Abadi tidak pernah membosankan.
+
+---
+**Illustration:** "A chaotic neighborhood meeting in a small community hall. Exaggeratedly angry residents are pointing fingers at each other. In the center, a confused old man wearing headphones backwards (Pak Kardi) stands sheepishly behind a microphone connected by tangled wires to a loudspeaker mounted haphazardly on a pole. A single, gloriously rendered piece of beef jerky floats dramatically mid-air above the arguing crowd, bathed in a spotlight. The style should be quirky, cartoonish, and slightly absurd, reminiscent of British humour illustrations."

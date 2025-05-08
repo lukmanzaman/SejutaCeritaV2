@@ -1,0 +1,90 @@
+# Kala Senja Menumpuk di Beranda Pak Sobari
+
+Pak Sobari bukanlah kolektor biasa. Jika orang lain mengumpulkan perangko, koin kuno, atau mungkin kenangan pahit masa lalu, Pak Sobari mengkhususkan diri pada satu hal: matahari terbenam. Tentu saja, ia tidak bisa benar-benar memasukkan bola api raksasa itu ke dalam toples acar, meskipun tetangganya, Bu Lilis Penjual Gorengan Filsuf, pernah menyarankannya dengan nada serius saat membahas teori multiverse rasa pisang. Sebaliknya, Pak Sobari menimbun segala sesuatu yang *mengingatkannya* pada momen magis ketika langit berubah warna dari biru malu-malu menjadi jingga membara, lalu ungu misterius, sebelum akhirnya menyerah pada kegelapan malam yang membosankan. Rumah kecilnya di Kampung Alang-Alang Melambai adalah museum pribadi untuk efemera senja.
+
+## ## Tumpukan Jingga yang Menggunung
+
+Di beranda rumah Pak Sobari, tumpukan itu dimulai. Awalnya hanya beberapa botol sirop rasa jeruk bekas yang warnanya pas dengan semburat oranye di ufuk barat. Lalu ada seng berkarat yang gradasi cokelat kemerahannya mengingatkan Pak Sobari pada senja di musim kemarau panjang tahun 1987 (tahun ketika layang-layang berbentuk ikan paus miliknya tersangkut di antena televisi Pak Lurah selama tiga bulan). Kemudian koleksinya berkembang mencakup sobekan kain perca berwarna magenta pudar, tutup botol limun sarsaparila yang entah kenapa memantulkan cahaya keemasan serupa matahari yang hampir tenggelam, bungkus permen jahe yang mengkilap, bahkan beberapa kaos kaki bolong milik cucunya yang warnanya—menurut Pak Sobari dengan keyakinan mutlak—identik dengan awan kumulonimbus yang tersipu malu saat disinari matahari sore.
+
+Tumpukan itu tumbuh secara organik, seperti jamur aneh setelah hujan meteor lokal (yang menurut Badan Meteorologi, Klimatologi, dan Geofisika cabang kecamatan sebelah hanyalah pantulan lampu disko dari pernikahan di desa seberang). Dari beranda, ia merayap masuk ke ruang tamu, melilit kaki meja, bersembunyi di bawah kursi goyang warisan buyutnya (yang konon bisa meramal cuaca jika digoyang dengan irama keroncong yang tepat), dan mulai menginvasi dapur. Pak Sobari harus melompat indah setiap pagi hanya untuk mencapai keran air, melewati benteng pertahanan yang terdiri dari kaleng biskuit kosong berwarna lembayung dan tumpukan majalah mode bekas dari dekade yang salah namun memiliki sampul berwarna persik matang.
+
+"Ini bukan sekadar barang bekas, Gembul," Pak Sobari sering berkata pada kucing belang tiganya yang lebih tertarik pada ikan asin daripada spektrum warna. "Ini adalah arsip. Setiap benda ini menyimpan sepotong senja yang takkan kembali. Lihat karat ini? Ini senja tanggal 17 Agustus tahun lalu, penuh semangat perjuangan dan sedikit mendung di bagian utara. Dan botol ini? Ah, ini senja pertama setelah hujan deras selama seminggu, jernih dan penuh harapan, seperti janji diskon besar-besaran di toko kelontong." Gembul hanya mengeong, mungkin meminta penjelasan lebih lanjut tentang implikasi filosofis karat pada kemerdekaan atau sekadar lapar.
+
+Tetangga mulai berbisik. Awalnya hanya gumaman sopan saat Pak Sobari melintas dengan membawa karung berisi kulit jeruk bali kering ("Untuk menangkap rona emas terakhir," jelasnya pada siapa saja yang mau mendengarkan, atau tidak). Lama-kelamaan, bisikan itu menjadi lebih keras, terutama ketika tumpukan di beranda mulai mengganggu jalur pejalan kaki dan kadang-kadang, secara misterius, memancarkan cahaya oranye lembut di malam hari. Pak RT, seorang pria pragmatis yang percaya bahwa masalah terbaik diselesaikan dengan rapat dan kopi hitam kental, mulai merasa resah.
+
+## ## Kedatangan Senja Kupu-Kupu Nilakandi
+
+Suatu sore, saat Pak Sobari sedang sibuk menyortir koleksi tutup panci penyok berdasarkan tingkat kepudaran warnanya ("Ini gradasi senja mendung menuju gerimis," gumamnya), sebuah pengumuman dari mobil pengeras suara keliling memecah ketenangan Kampung Alang-Alang Melambai. Suara serak Pak Jaka, petugas informasi kecamatan yang juga merangkap sebagai penjual obat kuat herbal di pasar malam, menggelegar:
+
+"Perhatian, perhatian! Kepada seluruh warga Kampung Alang-Alang Melambai dan sekitarnya! Menurut perhitungan akurat dari Profesor Aji Mumpung dari Observatorium Bukit Gado-Gado, besok lusa, tepat pukul 18:13, kita akan menyaksikan fenomena alam langka: Senja Kupu-Kupu Nilakandi! Perpaduan unik antara aurora borealis KW super dengan hamburan cahaya partikel debu kosmik sisa ledakan pabrik kerupuk antargalaksi! Warnanya didominasi ungu nilakandi dengan sayap-sayap cahaya berwarna perak kehijauan! Jangan lewatkan momen ini! Siapkan kamera hape Anda dan jangan lupa beli obat kuat herbal saya!"
+
+Pak Sobari membeku. Tangannya yang memegang tutup panci bergetar. Senja Kupu-Kupu Nilakandi! Dia pernah membacanya di sebuah pamflet usang yang ditemukannya terselip di dalam buku resep masakan Manado tahun 1972. Sebuah fenomena yang konon hanya terjadi sekali dalam 77 tahun! Warnanya... ungu nilakandi dengan sayap perak kehijauan! Dia melihat sekeliling tumpukan hartanya. Ada ungu, ya, banyak ungu. Ada kain beludru bekas kursi bioskop tua, ada botol tinta yang isinya sudah mengering menjadi kristal violet, ada bungkus cokelat impor yang kemasannya mewah. Tapi perak kehijauan? Itu sulit. Sangat sulit.
+
+Kepanikan mulai menjalari Pak Sobari. Dia harus menangkap esensi Senja Kupu-Kupu Nilakandi. Koleksinya tidak akan lengkap tanpanya. Ini bukan sekadar senja biasa; ini adalah mahakarya langit, *masterpiece* alam semesta yang kebetulan mampir di kampungnya. Dia *harus* memiliki representasi fisiknya.
+
+Malam itu, Pak Sobari tidak tidur. Dengan diterangi cahaya bulan sabit yang mengintip malu-malu dari balik awan tipis (yang warnanya, tentu saja, dicatat oleh Pak Sobari sebagai "abu-abu keputusasaan dengan sedikit harapan perak"), dia membongkar tumpukannya. Barang-barang berjatuhan, menimbulkan suara gemerincing, gedebuk, dan sesekali lengkingan terkejut dari Gembul yang tidurnya terganggu. Dia mencari dengan panik, matanya menyapu setiap objek, setiap sudut, setiap kemungkinan warna perak kehijauan.
+
+Dia menemukan beberapa kandidat: sehelai pita kado metalik yang sudah kusam, serpihan kaca dari botol minuman soda rasa apel hijau yang pecah, bahkan sisik ikan buatan dari mainan pancingan plastik. Tapi tidak ada yang benar-benar pas. Tidak ada yang memiliki *aura* perak kehijauan seperti yang dibayangkannya akan menghiasi langit besok lusa.
+
+"Kurang," desahnya, terduduk di antara puing-puing koleksinya. "Semua ini... kurang." Untuk pertama kalinya, tumpukan yang selama ini memberinya rasa aman dan kepuasan kini terasa seperti beban, seperti pengingat akan ketidakmampuannya menangkap sesuatu yang begitu agung.
+
+Di sudut ruangan, seekor cicak yang kebetulan sedang melamun tentang makna keberadaan serangga kecil, berdecak pelan. "Ck ck ck... ungu boleh banyak, tapi hijaunya kurang berkilau, Pak," komentarnya entah pada siapa. Pak Sobari tidak mendengarnya, terlalu sibuk meratapi defisit warna perak kehijauan dalam hidupnya.
+
+## ## Operasi Perburuan Perak Kehijauan
+
+Keesokan harinya, Pak Sobari memulai misinya. Misi mencari artefak perak kehijauan yang sempurna untuk menyambut Senja Kupu-Kupu Nilakandi. Dia mengabaikan sarapan (semangkuk bubur sumsum yang warnanya, menurutnya, terlalu "putih membosankan tanpa gradasi senja sama sekali") dan langsung beraksi.
+
+Target pertamanya adalah pasar loak di ujung desa. Dengan langkah tergesa, dia menyusuri lorong-lorong sempit yang dipenuhi barang-barang aneh dan berdebu. Matanya liar mencari kilauan yang tepat. Dia mengabaikan tawaran jam weker berbentuk ayam jago yang bisa berkokok lagu dangdut, menolak godaan membeli kacamata hitam retak sebelah yang diklaim pernah dipakai oleh penyanyi legendaris era 80-an yang namanya mirip alat musik tiup, dan terus fokus pada tujuannya.
+
+Dia menemukan sebuah bros berbentuk capung dengan sayap email hijau dan beberapa bagian logam yang agak keperakan. "Hmm, mendekati," gumamnya. Dia menawarnya dengan sengit, beradu argumen dengan penjual tentang nilai intrinsik warna hijau pada capung artifisial dibandingkan dengan kelangkaan senja kosmik. Akhirnya, setelah perdebatan sengit tentang apakah karat bisa dianggap sebagai patina artistik atau sekadar kerusakan, dia berhasil mendapatkan bros itu dengan harga yang setara dengan tiga mangkuk bakso urat super pedas.
+
+Selanjutnya, dia mengunjungi bengkel sepeda Pak Udin Knalpot Bocor. Dia ingat pernah melihat beberapa kaleng cat semprot bekas di sana. Siapa tahu ada warna perak kehijauan? Pak Udin, yang sedang sibuk mencoba memasang klakson kapal feri di sepeda ontel, menyambutnya dengan senyum berminyak.
+
+"Cari apa, Pak Sobari? Mau modif kursi goyangnya pakai ban truk?"
+
+"Tidak, Pak Udin. Saya cari warna. Warna perak kehijauan. Seperti... seperti sisik naga laut yang sedang jatuh cinta pada rumput laut di bulan purnama," jelas Pak Sobari dengan metafora yang hanya masuk akal di kepalanya sendiri.
+
+Pak Udin menggaruk kepalanya yang tidak gatal, meninggalkan jejak oli di rambutnya. "Perak kehijauan? Wah, susah itu, Pak. Adanya hijau stabilo, perak krom, sama hijau lumut tentara. Kalau dicampur mungkin bisa, tapi jadinya kayak warna lumpur sawah habis dipakai main bola kerbau."
+
+Pak Sobari menghela napas kecewa. Dia mengamati tumpukan rongsokan di sudut bengkel. Matanya tertumbuk pada sebuah benda kecil yang berkilau samar di bawah tumpukan gir bekas. Dengan izin Pak Udin (yang lebih tertarik mendengarkan suara klakson barunya yang memekakkan telinga), dia menggalinya. Ternyata itu adalah sebuah tutup botol limun edisi khusus entah dari zaman kapan, dengan lapisan warna yang aneh. Di bawah cahaya lampu bengkel yang redup, warnanya tampak hijau kusam. Tapi ketika Pak Sobari membawanya ke dekat pintu, terkena sinar matahari sore yang mulai menguning, tutup botol itu memancarkan kilau perak kehijauan yang lembut.
+
+"Ini dia!" seru Pak Sobari, matanya berbinar. Dia hampir memeluk Pak Udin saking gembiranya, tapi mengurungkan niatnya ketika melihat oli di baju Pak Udin. Dia menawarkan uang untuk tutup botol itu, tapi Pak Udin hanya melambaikan tangan.
+
+"Ambil saja, Pak. Anggap saja bonus karena sudah tahan dengar suara klakson ini," kata Pak Udin sambil menunjuk klakson kapal feri yang kini terpasang miring di stang sepedanya.
+
+Dengan bros capung dan tutup botol ajaib di sakunya, Pak Sobari merasa sedikit lebih tenang. Tapi dia tahu, ini belum cukup. Dia membutuhkan lebih banyak. Dia membutuhkan variasi tekstur, gradasi, dan nuansa perak kehijauan. Perburuannya berlanjut hingga sore hari, menyusuri gang-gang kecil, mengintip ke tempat sampah (dengan penuh martabat, tentu saja), dan bertanya kepada anak-anak yang bermain kelereng apakah mereka memiliki kelereng berwarna "langit sebelum badai tapi ada sedikit harapan". Anak-anak itu hanya menatapnya bingung, lalu menawarkan kelereng warna biru biasa.
+
+Saat matahari mulai condong ke barat, mewarnai langit dengan palet oranye dan merah muda yang biasanya akan membuatnya terpukau, Pak Sobari justru merasa cemas. Besok adalah hari-H. Dan arsenal perak kehijauannya masih terasa kurang lengkap. Dia memerlukan sesuatu yang... signifikan. Sesuatu yang benar-benar bisa menangkap keagungan sayap cahaya Senja Kupu-Kupu Nilakandi.
+
+## ## Klimaks di Bawah Langit Nilakandi
+
+Hari yang ditunggu-tunggu tiba. Sejak pagi, suasana di Kampung Alang-Alang Melambai terasa berbeda. Ada semacam antisipasi di udara, bercampur dengan aroma kopi dan singkong goreng dari warung Bu Lilis. Warga mulai berkumpul di lapangan desa, di tepi sungai, atau sekadar di depan rumah masing-masing, siap menyambut fenomena langit langka itu. Kamera ponsel sudah siaga, teropong mainan anak-anak diarahkan ke barat, dan beberapa orang bahkan membawa kursi lipat dan tikar piknik.
+
+Pak Sobari, bagaimanapun, tidak bergabung dengan keramaian. Dia berada di benteng pertahanannya: rumahnya yang penuh sesak oleh tumpukan harta karun senja. Dia telah bekerja tanpa henti sepanjang malam dan pagi, mengatur ulang koleksinya. Bagian depan tumpukan kini didedikasikan untuk warna ungu dan nila, sebagai penghormatan pada tubuh utama sang Kupu-Kupu Nilakandi. Dan di titik fokus utama, di atas sebuah peti kayu bekas tempat menyimpan acar lobak, dia meletakkan artefak perak kehijauannya: bros capung, tutup botol ajaib, beberapa lembar kertas kado metalik yang berhasil dirayunya dari toko buku Pak Ginting (dengan janji akan membelikannya kamus Bahasa Isyarat Kelelawar edisi terbaru), dan sebuah penemuan terakhir yang paling membanggakan: sisik ikan hias sintetis berukuran besar yang ditemukannya tersangkut di pagar bambu rumah kosong Mbah Juminah (yang konon rumahnya hanya muncul setiap malam Jumat Kliwon). Sisik itu berkilau dengan warna perak kehijauan yang hampir sempurna.
+
+Pukul 18:00. Langit mulai berubah. Warna biru perlahan memudar, digantikan oleh sapuan ungu lembut yang semakin pekat. Pak Sobari berdiri di beranda, tangannya sedikit gemetar. Gembul duduk di kakinya, tampak tidak peduli, lebih tertarik mengamati seekor lalat buah yang terbang zig-zag.
+
+Pukul 18:10. Warna ungu semakin dalam, hampir seperti tinta nila yang tumpah di kanvas langit. Dan kemudian, seperti yang diramalkan, mulai muncul garis-garis cahaya tipis berwarna perak kehijauan di tepi cakrawala. Garis-garis itu perlahan melebar, membentuk pola yang abstrak namun indah, menyerupai sayap-sayap raksasa yang membentang di angkasa.
+
+"Indah..." bisik Pak Sobari. Matanya terpaku pada langit, lalu beralih ke tumpukan koleksinya, membandingkan. "Ya... ya... cocok!"
+
+Di lapangan desa, terdengar seruan kagum dan bunyi klik kamera ponsel bertubi-tubi. Anak-anak bersorak. Bu Lilis bahkan terlihat meneteskan air mata haru, atau mungkin karena cabai rawit di gorengannya terlalu pedas.
+
+Saat itulah Pak Sobari melakukan hal yang tak terduga. Dia mengambil tutup botol limun ajaibnya. Dengan hati-hati, dia mengarahkannya ke langit, mencoba menangkap pantulan cahaya perak kehijauan dari Senja Kupu-Kupu Nilakandi pada permukaan logamnya. Dia memiringkannya sedikit, mencari sudut yang pas.
+
+Tiba-tiba, tutup botol itu mulai bergetar hebat di tangannya. Kilauan perak kehijauan di permukaannya menjadi semakin intens, hampir menyilaukan. Pak Sobari terkejut, tapi tidak melepaskannya. Dia merasa ada semacam energi yang mengalir dari langit ke tutup botol itu.
+
+Dan kemudian, hal yang lebih aneh terjadi. Tumpukan barang di depan Pak Sobari, terutama artefak-artefak perak kehijauan yang telah dikumpulkannya dengan susah payah, mulai bersinar! Bros capung itu memancarkan cahaya hijau lembut, kertas kado metalik berkilauan seperti air raksa, dan sisik ikan sintetis itu... oh, sisik ikan itu bersinar paling terang, memancarkan aura perak kehijauan yang persis sama dengan sayap cahaya di langit.
+
+Seolah-olah koleksi Pak Sobari telah menjadi resonator, menangkap dan memantulkan kembali energi Senja Kupu-Kupu Nilakandi. Rumahnya kini bermandikan cahaya ungu dan perak kehijauan yang sureal. Gembul, yang tadinya acuh tak acuh, kini berdiri dengan bulu meremang, matanya membelalak melihat pemandangan ajaib itu.
+
+Pak RT, yang kebetulan lewat dalam perjalanan pulang dari rapat evaluasi program ronda malam, berhenti mendadak. Mulutnya ternganga melihat rumah Pak Sobari yang berpendar seperti lentera raksasa dari dimensi lain. "Astaga... Sobari... apa yang kau lakukan?" gumamnya tak percaya.
+
+Di langit, Senja Kupu-Kupu Nilakandi mencapai puncaknya. Sayap-sayap cahaya perak kehijauan itu tampak mengepak perlahan, memenuhi hampir separuh angkasa. Dan di beranda rumahnya, Pak Sobari berdiri terpaku, dikelilingi oleh tumpukan barang bekas yang kini bersinar dengan cahaya yang sama agungnya. Dia tidak lagi merasa perlu *memiliki* senja itu. Karena entah bagaimana, senja itu telah datang kepadanya, meresap ke dalam benda-benda yang telah dikumpulkannya dengan penuh cinta dan obsesi.
+
+Dia mengangkat tutup botol itu tinggi-tinggi, bukan lagi untuk menangkap, tapi seolah untuk bersulang dengan langit. Dia tersenyum, senyum lega dan puas yang belum pernah dirasakannya sebelumnya. Tumpukan itu bukan lagi sekadar arsip masa lalu; ia telah menjadi bagian hidup dari keajaiban saat ini. Mungkin Bu Lilis benar, pikirnya, mungkin memang ada multiverse rasa pisang, dan mungkin di salah satu universe itu, menimbun tutup botol dan seng berkarat adalah cara berkomunikasi dengan kosmos.
+
+Saat cahaya terakhir Senja Kupu-Kupu Nilakandi memudar, digantikan oleh bintang-bintang pertama yang malu-malu muncul, pendaran di rumah Pak Sobari juga perlahan meredup. Bros capung kembali menjadi bros biasa, sisik ikan kembali menjadi plastik berkilau. Tapi sesuatu telah berubah. Pak Sobari memandang tumpukannya dengan cara baru. Bukan lagi sebagai koleksi mati, tapi sebagai teman-teman yang pernah berbagi momen ajaib dengannya. Dia bahkan menepuk sebuah kaleng biskuit penyok dengan lembut. "Kerja bagus," bisiknya. Gembul mengeong setuju, atau mungkin hanya mengingatkan bahwa sudah waktunya makan malam. Misteri cahaya oranye lembut di malam hari yang sering dilihat tetangga mungkin kini sedikit lebih masuk akal, setidaknya dalam logika absurd Pak Sobari. Dan tutup botol limun itu? Ia menyimpannya di saku kemejanya, sebagai pengingat bahwa kadang-kadang, benda paling sederhanalah yang bisa menangkap keajaiban terbesar.
+
+---
+**Illustration:** "A wide shot of a small, cluttered Indonesian kampung house at dusk. The porch is overflowing with a massive, chaotic pile of junk: rusted cans, orange peels, colorful fabric scraps, bottles. Standing proudly amidst the junk is an eccentric old man, Pak Sobari, holding up a tiny, shimmering bottle cap towards a spectacular sunset sky painted in intense violet and swirling silver-green streaks resembling butterfly wings (the 'Senja Kupu-Kupu Nilakandi'). Several items in the junk pile itself are glowing faintly with the same silver-green light, mirroring the sky. A confused three-colored cat sits at the man's feet, looking up at the glowing junk."

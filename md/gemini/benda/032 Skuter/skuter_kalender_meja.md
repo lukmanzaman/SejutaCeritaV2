@@ -1,0 +1,39 @@
+# Riwayat Pelik Kalender dan Roda Pemberontak
+
+## Prolog Mengenai Penunjuk Waktu yang Meresahkan
+
+Barnaby Buttercup memiliki dua benda dalam hidupnya yang secara konsisten menentang hukum fisika, logika, dan kesopanan umum: skuternya yang berwarna kuning telur busuk, yang dengan penuh kasih (dan keputusasaan) ia juluki "Si Tersendat", dan sebuah kalender meja. Kalender ini bukanlah sembarang kalender. Ia dibeli dari sebuah toko barang antik yang pemiliknya bersumpah bahwa kalender itu pernah dimiliki oleh seorang ahli kronologi yang sedikit eksentrik, yang menghilang secara misterius saat mencoba membuktikan bahwa hari Rabu sebenarnya tidak ada.
+
+Masalah utama kalender ini bukanlah ketidakakuratan biasa. Ia tidak sekadar maju atau mundur sehari dua hari. Tidak, kalender Tuan Buttercup memiliki kecenderungan artistik dalam menampilkan tanggal. Kadang ia menampilkan tanggal dalam format hieroglif Mesir, di hari lain ia bersikeras bahwa bulan ini adalah "Oktober Merah Jambu", dan pada suatu pagi yang sangat membingungkan, ia hanya menampilkan gambar seekor tapir yang sedang merajut. Hari ini, dengan keanggunan yang hanya bisa dicapai oleh benda mati yang menyimpan dendam, kalender itu menyatakan bahwa tanggalnya adalah "32 Kumbangruari". Ini adalah titik puncak kesabaran Barnaby. Ia memutuskan, dengan tekad baja seorang martir yang akan membeli roti, bahwa ia *harus* membeli kalender baru yang membosankan dan dapat diprediksi. Dan satu-satunya cara untuk mencapai toko alat tulis di seberang kota adalah dengan menunggangi Si Tersendat.
+
+## Upacara Start yang Rumit dan Lalu Lintas yang Imajinatif
+
+Menyalakan Si Tersendat bukanlah sekadar memutar kunci. Itu adalah sebuah ritual, sebuah tarian halus antara manusia dan mesin yang enggan bekerja sama. Pertama, Barnaby harus menepuk joknya tiga kali sambil menyanyikan bait pertama lagu kebangsaan sebuah negara yang sudah tidak ada. Kedua, ia harus sedikit memiringkan skuter ke kiri, lalu ke kanan, seolah-olah sedang mencoba menenangkan bayi raksasa yang terbuat dari logam dan kekecewaan. Terakhir, kunci kontak harus diputar tepat saat seekor burung gereja berkicau di dekatnya – bukan burung lain, spesifik burung gereja. Setelah lima belas menit yang menegangkan dan beberapa sumpah serapah yang kreatif, Si Tersendat mengeluarkan suara batuk yang menyedihkan, diikuti oleh raungan enggan yang menandakan ia bersedia (untuk sementara) mengangkut tuannya.
+
+Perjalanan dimulai. Jalanan kota, seperti biasa, adalah sebuah simfoni kekacauan yang diatur oleh seseorang yang jelas-jelas membenci pengendara skuter berwarna telur busuk. Lampu lalu lintas di persimpangan pertama menunjukkan warna ungu berkedip, yang menurut buku peraturan lalu lintas edisi revisi ke-17 (sub-bagian 4, pasal J, ayat ii-b), berarti "Hanya kendaraan yang membawa minimal tiga buah nanas matang boleh melintas". Barnaby, yang hanya membawa dompet dan harapan tipis, terpaksa menunggu. Ia merenungkan kemungkinan bahwa pembuat peraturan lalu lintas mungkin diam-diam disponsori oleh asosiasi petani nanas.
+
+## Ketika Kalender di Rumah Ikut Campur
+
+Anehnya, semakin jauh Barnaby dari rumah, semakin aneh pula kejadian di sekitarnya. Tiba-tiba, segerombolan orang berpakaian seperti bajak laut abad ke-17 berlarian menyeberang jalan sambil meneriakkan sesuatu tentang "harta karun diskon di toko sepatu". Barnaby mengerem mendadak, nyaris menabrak seorang pria yang sedang mencoba menerbangkan layang-layang berbentuk teko raksasa di tengah trotoar. Barnaby melirik jam tangannya. Belum waktunya karnaval tahunan kota. Ia punya firasat aneh, semacam gatal di belakang otaknya, bahwa ini ada hubungannya dengan kalender tapir dan kumbangruari di mejanya. Mungkin kalender itu tidak hanya salah tanggal, tapi juga salah realitas? Ide itu begitu absurd sehingga Barnaby segera menepisnya, menyalahkan kurang tidur atau mungkin gas buang dari bus kota di depannya yang mengeluarkan asap beraroma lavender.
+
+Di persimpangan berikutnya, ia dihentikan oleh seorang polisi yang sangat serius. "Maaf, Pak," kata polisi itu sambil memeriksa ban depan Si Tersendat dengan curiga, "apakah Anda membawa Surat Izin Mengemudi Khusus Zona Waktu Alternatif?"
+Barnaby hanya bisa melongo. "Zona... waktu... alternatif?"
+"Ya," kata polisi itu, seolah menjelaskan hal paling wajar di dunia. "Menurut kalender resmi kepolisian hari ini, kita berada di hari Kamis minggu lalu. Anda memerlukan izin khusus untuk beroperasi di hari ini dari masa depan."
+Barnaby memutuskan bahwa berdebat hanya akan memperpanjang penderitaan. Ia berpura-pura mencari surat izin di dompetnya selama lima menit sebelum polisi itu kehilangan minat dan pergi untuk menegur seorang wanita yang mencoba membayar parkir dengan kancing baju.
+
+## Toko Alat Tulis: Fatamorgana di Ujung Jalan
+
+Setelah serangkaian rintangan yang melibatkan seekor anjing pudel yang mengendarai skateboard dan sebuah lubang jalan yang secara berkala menyemburkan gelembung sabun, Barnaby akhirnya melihat tujuannya: Toko Alat Tulis "Harapan Baru". Namun, tepat saat ia hendak memarkir Si Tersendat, mesinnya mati dengan suara *klunk* yang final dan menyedihkan. Skuter itu mogok total, tepat dua meter dari pintu masuk toko.
+
+Frustrasi, Barnaby mencoba membuka bagasi kecil di bawah jok untuk mencari kunci pas darurat. Namun, alih-alih kunci pas, tangannya menyentuh sesuatu yang aneh. Sebuah lembaran kertas kaku. Itu adalah halaman kalender mejanya yang menampilkan gambar tapir merajut, yang entah bagaimana bisa berpindah dari mejanya ke bagasi skuternya. Di bawah gambar tapir itu, tertulis dengan rapi: "Perjalanan ini disponsori oleh Kalender Meja Anda. Penggantian tidak disarankan demi kelangsungan realitas yang menyenangkan (bagi saya)."
+
+## Pemahaman yang Tidak Membawa Pencerahan
+
+Jadi, kalender itu. Benda itu bukan sekadar penunjuk tanggal yang buruk. Ia adalah... sesuatu yang lain. Mungkin semacam jangkar realitas yang sedikit longgar? Atau generator kejadian probabilitas rendah yang cemburuan? Barnaby tidak tahu pasti, dan sejujurnya, ia tidak yakin ingin tahu. Yang jelas, kalender itu tidak ingin digantikan oleh model baru yang membosankan yang hanya menampilkan angka dan nama bulan yang benar. Ia lebih suka menciptakan kekacauan kecil yang menghibur (bagi dirinya sendiri) untuk mempertahankan posisinya di meja Barnaby. Gambar tapir yang muncul di awal tahun bukanlah kesalahan cetak; itu adalah deklarasi niat.
+
+Tiba-tiba, dengan keajaiban yang sama tak terduganya seperti saat ia mogok, Si Tersendat mengeluarkan suara batuk lagi. Mesinnya hidup. Barnaby menatap toko alat tulis, lalu ke skuternya, lalu membayangkan kalender di rumah yang mungkin sedang menampilkan gambar penguin bermain banjo sebagai perayaan kemenangan.
+
+Ia menghela napas panjang. Membeli kalender baru sepertinya lebih merepotkan daripada berurusan dengan tanggal Kumbangruari dan Zona Waktu Alternatif. Dengan bahu terkulai, ia naik kembali ke Si Tersendat, memutarnya, dan mulai perjalanan pulang yang, ia curigai, akan sama anehnya dengan perjalanan pergi. Hidup dengan skuter rewel dan kalender semi-sentien mungkin tidak normal, tapi setidaknya tidak pernah membosankan. Dan mungkin, hanya mungkin, hari Rabu memang tidak benar-benar ada.
+
+---
+**Illustration:** "A man with a comically exasperated expression trying to kickstart a sputtering, dilapidated yellow scooter on a bizarre city street. In the background, a traffic light shows a flashing purple pineapple symbol, a group of people dressed as 17th-century pirates are chasing pigeons, and a small, smug-looking desk calendar with a picture of a knitting tapir is peeking out from the scooter's saddlebag."

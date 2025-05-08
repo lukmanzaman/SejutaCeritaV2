@@ -1,0 +1,44 @@
+# Perkara Hidrasi Oktopoda Departemen Perairan
+
+## Awal Mula Kelembapan Birokratis
+
+Barnaby Higgins bukanlah orang yang menyukai kejutan. Rutinitasnya, yang sebagian besar melibatkan pemindahan penjepit kertas dari satu laci ke laci lain dan sesekali mempertimbangkan misteri mengapa mesin fotokopi selalu kehabisan tinta ungu tepat sebelum rapat penting, adalah zona nyamannya. Jadi, ketika sebuah memo internal berwarna salmon mendarat di mejanya dengan subjek "Pendelegasian Tanggung Jawab Strategis: Proyek H2Opus," firasat buruk mulai menggelitik bagian belakang lehernya, area yang biasanya hanya terganggu oleh kerah kemeja yang terlalu kaku.
+
+Memo itu, ditulis dalam bahasa birokrasi yang begitu padat hingga hampir mencapai singularitas linguistik, pada dasarnya menunjuk Barnaby sebagai Manajer Pengawas Anggaran interim untuk sesuatu yang terdengar sangat penting dan sangat membingungkan. "Proyek H2Opus," gumam Barnaby, membayangkan mungkin semacam inisiatif pemipaan baru atau kompetisi desain air mancur kota. Dia salah besar. Lampiran kedua, yang dia buka dengan rasa takut yang sama seperti membuka tagihan pajak tak terduga, mengungkapkan nama lengkap proyek tersebut: Proyek Hidrasi Oktopoda Strategis Departemen Perairan Wilayah Metropolitan Sektor Tujuh, atau disingkat PHOSDPWMS7, nama yang begitu panjang hingga hampir membutuhkan kode posnya sendiri. Dan target hidrasinya? Seekor cumi-cumi. Satu ekor.
+
+"Seekor cumi-cumi?" Barnaby bertanya pada pot kaktus di mejanya, yang tetap diam membisu, mungkin karena kebijaksanaan botani atau hanya karena kaktus tidak terlalu peduli pada masalah hidrasi sefalopoda. Ternyata, Departemen Perairan, dalam momen kebijaksanaan kolektif (atau mungkin kebosanan ekstrem), telah mengakuisisi seekor Cumi-cumi Raksasa Pasifik bernama Cuthbert dan menempatkannya di bekas kolam renang umum Balai Kota Lama, yang ditutup setelah insiden memalukan melibatkan walikota, pelampung bebek, dan terlalu banyak minuman bersoda. Tugas Barnaby? Memastikan Cuthbert tetap... lembap. Sesuai anggaran.
+
+## Pertemuan dengan Ahli dan Gelembung Ancaman
+
+Dengan langkah berat yang lebih cocok untuk menuju tiang gantungan daripada kolam renang yang dikonversi, Barnaby mengunjungi fasilitas PHOSDPWMS7. Tempat itu berbau samar klorin basi dan ambisi ilmiah yang sedikit berlebihan. Di sana, dia bertemu Dr. Penelope Periwinkle, kepala ilmuwan proyek, seorang wanita dengan antusiasme yang menular dan kacamata yang bertengger berbahaya di ujung hidungnya.
+
+"Ah, Tuan Higgins! Selamat datang di garis depan penelitian hidrasi interspesies!" seru Dr. Periwinkle, menunjuk ke arah tangki raksasa yang mendominasi ruangan. Di dalamnya, mengapung dengan keagungan yang lesu, adalah Cuthbert. Dia besar, berwarna oranye kecokelatan kusam, dan tampak sama bingungnya dengan Barnaby tentang mengapa dia ada di sana.
+
+"Jadi," Barnaby memulai, mencoba terdengar kompeten, "Tugas saya adalah... memastikan airnya cukup?"
+
+"Oh, jauh lebih kompleks dari itu!" Dr. Periwinkle terkekeh, seolah Barnaby baru saja menyarankan agar mereka mengukur lautan dengan sendok teh. "Kita berbicara tentang keseimbangan osmotik yang presisi, Tuan Higgins! Tingkat salinitas, pH, kandungan mineral mikro—semuanya harus sempurna! Cuthbert berkomunikasi melalui perubahan pigmentasi kromatik yang halus, yang kami yakini berkorelasi langsung dengan tingkat hidrasi optimal dan, terus terang, suasana hatinya." Dia menunjuk ke serangkaian monitor yang menampilkan grafik berwarna-warni yang tampak seperti hasil mesin EKG yang mengalami hari yang sangat buruk. "Algoritma kami menerjemahkan pola-pola ini. Kemarin, misalnya, semburat magenta di tentakel ketiganya jelas menunjukkan ketidakpuasan ringan terhadap kadar kalsium."
+
+Barnaby hanya mengangguk, merasa otaknya mulai meniru konsistensi puding. Dia memperhatikan sistem filtrasi yang tampak rumit di sudut, sebuah unit berkilauan berlabel "AquaFilterMax 3000 – Untuk Hidrasi Akuatik Superior". Detail itu melintas begitu saja di benaknya, sama tidak pentingnya dengan warna kaus kaki yang dia kenakan.
+
+Masalah mulai muncul dalam bentuk memo-memo pasif-agresif dari departemen sebelah, Departemen Riset Effervescent (DRE), yang dipimpin oleh seorang pria bernama Henderson Grumbles. Grumbles memiliki keyakinan fanatik bahwa air berkarbonasi adalah kunci menuju pencerahan kognitif universal, dan dia tampaknya sangat tersinggung oleh penggunaan air "datar" oleh PHOSDPWMS7. "Penggunaan H2O non-gelembung untuk spesimen sefalopoda tingkat lanjut," tulis salah satu memonya, "merupakan pemborosan potensi neuronal yang disayangkan."
+
+Lalu, terjadi insiden "Kekeringan Semu". Alarm berbunyi, lampu berkedip, dan Dr. Periwinkle berlarian panik, mengklaim bahwa algoritma menunjukkan Cuthbert berada di ambang dehidrasi kritis. Setelah dua jam penuh kekacauan, teknisi menemukan bahwa itu hanyalah sensor salinitas yang rusak. Cuthbert, sementara itu, hanya menyemprotkan sedikit tinta ke kaca, yang oleh Dr. Periwinkle segera diinterpretasikan sebagai "ungkapan kelegaan eksistensial." Barnaby mulai curiga bahwa satu-satunya yang mengalami dehidrasi di ruangan itu adalah kesabarannya.
+
+## Terobosan Filter dan Akhir dari Kelembapan
+
+Bencana sesungguhnya datang dalam bentuk memo pemotongan anggaran. PHOSDPWMS7 dianggap terlalu mahal untuk sekadar menjaga satu makhluk invertebrata tetap basah. Henderson Grumbles melihat peluangnya. Dia secara resmi mengusulkan "uji coba peningkatan kognitif yang hemat biaya" – mengganti air biasa Cuthbert dengan air mineral bersoda merek premium dari DRE.
+
+Dr. Periwinkle hampir pingsan. "Itu akan mengganggu dialog osmotik halusnya! Karbonasi akan merusak matriks komunikasinya! Bisa memicu respons stres kromatik yang belum pernah terjadi sebelumnya!"
+
+Barnaby, yang didorong oleh keputusasaan dan keinginan kuat untuk kembali ke dunia penjepit kertas yang dapat diprediksi, melakukan sesuatu yang tidak biasa: dia memeriksa catatan lama. Dia menelusuri permintaan pembelian, laporan pemeliharaan, faktur filter. Dan di sanalah dia menemukannya, terkubur di bawah bertahun-tahun jargon birokrasi. AquaFilterMax 3000. Filter itu, yang dipasang bertahun-tahun lalu, tidak hanya menyaring. Spesifikasi teknisnya yang sangat kecil menyebutkan bahwa ia juga "secara bertahap melepaskan senyawa mineral jejak eksklusif untuk kejernihan air yang optimal." Senyawa inilah, bukan perubahan suasana hati Cuthbert, yang dideteksi oleh sensor-sensor canggih Dr. Periwinkle. Algoritma rumitnya tidak menerjemahkan komunikasi cumi-cumi; ia hanya mengukur fluktuasi mineral dari filter yang perlahan-lahan mulai rusak. Insiden "Kekeringan Semu" terjadi ketika filter itu tersendat sesaat.
+
+Dengan keberanian yang lahir dari kelelahan birokrasi, Barnaby menyajikan temuannya. "Dokter," katanya sepelan mungkin, "Saya tidak berpikir Cuthbert sedang berbicara. Saya pikir filter Anda yang sedang batuk."
+
+Ada keheningan yang panjang dan berat. Dr. Periwinkle menatap monitornya, lalu ke Cuthbert, lalu ke spesifikasi filter yang dipegang Barnaby. Wajahnya memucat, lalu memerah, lalu kembali ke warna yang menyerupai wallpaper krem kantor. Kemungkinan bahwa seluruh penelitiannya didasarkan pada interpretasi artefak filter tampaknya terlalu mengerikan untuk direnungkan.
+
+Proposal Grumbles langsung ditolak; air bersoda akan bereaksi tak terduga dengan sisa mineral dari filter lama. Solusinya ternyata membosankan dan sederhana: pasang filter standar yang murah.
+
+Seminggu kemudian, Barnaby kembali ke mejanya, ke penjepit kertasnya, ke tinta ungu mesin fotokopi yang secara misterius selalu habis. Dia menerima memo ucapan terima kasih yang singkat dan agak canggung dari Dr. Periwinkle. Cuthbert, sekarang berenang di air yang benar-benar biasa, tampak tidak berbeda dari sebelumnya. Dia tetap menjadi cumi-cumi raksasa di kolam renang yang tidak digunakan, misterius bukan karena komunikasinya yang halus, tetapi karena alasan mengapa ada orang yang berpikir untuk menempatkannya di sana sejak awal. Dan itu, pikir Barnaby sambil menyortir penjepit kertas berdasarkan ukuran, mungkin misteri terbesar dari semuanya.
+
+---
+**Illustration:** "A giant, bored-looking squid named Cuthbert floating listlessly in an old municipal swimming pool filled halfway with plain water. Around the pool, frantic bureaucrats in ill-fitting suits run around checking complex, sparking machinery labeled 'AquaFilterMax 3000' and arguing over clipboards. One slightly panicked scientist, Dr. Periwinkle, with wild hair and thick glasses, is trying to interpret a random ink splotch on the pool wall using a ridiculously oversized magnifying glass and a color chart, while a smug-looking man, Mr. Grumbles, holds up a bottle of sparkling water menacingly. The overall vibe is chaotic bureaucratic absurdity meets aquatic indifference."

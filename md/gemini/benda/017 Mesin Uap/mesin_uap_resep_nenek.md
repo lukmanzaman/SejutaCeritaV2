@@ -1,0 +1,82 @@
+# Ketika Ketel Uap Menginginkan Rendang Nenek
+
+Di Kota Gemerlap-Padam, sebuah metropolis yang trotoarnya terbuat dari ambisi yang dipadatkan dan lampunya berkedip sesuai irama kolektif sendawa warganya setelah makan malam, hiduplah seorang pria bernama Purnomo Kipasangin. Purnomo bukanlah penemu biasa; spesialisasinya adalah mesin uap untuk keperluan yang sangat, sangat spesifik dan seringkali dianggap remeh oleh peradaban. Proyek terbarunya adalah sebuah mahakarya ambisius: Mesin Lipat Cucian Bertenaga Uap Filosofis, yang tidak hanya melipat pakaian tapi juga membisikkan afirmasi positif pada setiap lipatan kaos kaki. Namun, mesin ini kekurangan satu komponen krusial, sebuah elemen yang diyakini Purnomo hanya bisa ditemukan dalam resep rahasia almarhumah neneknya, Nenek Semprul.
+
+## Bab Satu: Warisan yang Menguap dan Ambisi yang Mendidih
+
+Purnomo Kipasangin menatap cetak biru Mesin Lipat Cucian Bertenaga Uap Filosofis (MLCBUF) dengan tatapan yang sama intensnya seperti seorang filsuf menatap jurang ketiadaan, atau seekor kucing menatap titik laser di dinding. Mesin itu, sebuah konstruksi rumit dari pipa tembaga mengkilap, katup-katup yang mendesah, dan sebuah corong besar yang dirancang untuk menyerap energi emosional positif (khususnya rasa puas setelah berhasil membuka toples selai yang macet), berdiri megah namun bisu di sudut bengkelnya yang berantakan.
+
+"Kurang... sesuatu," gumam Purnomo, mengelus dagunya yang ditumbuhi janggut tipis hasil pemikiran mendalam selama tiga hari tiga malam non-stop, diselingi tidur ayam lima menitan dan konsumsi kopi instan yang diseduh dengan air mata penyesalan karena membeli terlalu banyak barang diskonan.
+
+Masalahnya bukan pada desain mekanisnya. Setiap piston telah diminyaki dengan minyak ular sintetis kualitas premium, setiap roda gigi telah dikalibrasi dengan presisi setara penari balet yang mencoba menyeimbangkan nanas di kepalanya. Masalahnya ada pada *jiwa* mesin tersebut. MLCBUF membutuhkan semacam katalis, sebuah pelumas metafisik, yang menurut intuisi Purnomo yang seringkali benar secara tidak sengaja, terkandung dalam resep legendaris Nenek Semprul.
+
+Nenek Semprul bukanlah nenek biasa yang hobi merajut atau membuat kue jahe. Beliau adalah seorang ahli fisika teoritis paruh waktu dan ahli strategi perang bantal profesional. Resep-resepnya terkenal bukan karena kelezatannya (konon masakannya bisa membuat sendok bengkok karena kebingungan eksistensial), melainkan karena efek sampingnya yang aneh dan instruksinya yang puitis namun membingungkan. Satu-satunya resep yang diwariskan kepada Purnomo tertulis di belakang sebuah tiket lotre bekas dengan judul samar: "Ramuan Penggerak Jiwa (atau Sekadar Membuat Perut Kenyang, Tergantung Sudut Pandang)".
+
+Purnomo yakin resep ini bukanlah untuk makanan. Bagaimana mungkin "dua jumput nostalgia sore hari," "seperempat cangkir keheningan setelah petir menyambar," dan "ekstrak tawa tertahan saat rapat penting" adalah bahan untuk membuat rendang? Jelas ini adalah kode. Kode untuk bahan bakar super, pelumas transendental, atau mungkin sekadar lelucon rumit dari seorang nenek yang selera humornya seabsurd teori string.
+
+"Aku harus memecahkannya," tekad Purnomo. "Demi lipatan kemeja yang sempurna dan kaos kaki yang merasa dihargai!" Ia mengambil secarik kertas resep itu, tulisannya sudah agak pudar dimakan usia dan noda saus misterius yang mungkin berasal dari eksperimen kuliner Nenek Semprul yang melibatkan antimateri dan saus tiram.
+
+## Bab Dua: Perburuan Bahan-Bahan Mustahil di Kota Gemerlap-Padam
+
+Mendapatkan bahan-bahan resep Nenek Semprul terbukti lebih sulit daripada mengajari ikan mas berhitung mundur dalam bahasa Sansekerta. Kota Gemerlap-Padam, dengan segala keanehannya, tidak memiliki toko kelontong yang menjual "nostalgia sore hari" atau "keheningan setelah petir".
+
+Bahan pertama: "Dua jumput nostalgia sore hari." Purnomo menghabiskan tiga sore berturut-turut duduk di Taman Ratapan Publik, sebuah taman yang dirancang khusus untuk orang-orang yang ingin meratapi masa lalu dengan gaya. Ia mencoba 'menjumput' aura melankolis yang mengambang di udara, menggunakan penjepit gula antik milik Nenek Semprul. Hasilnya? Ia hanya berhasil menjepit beberapa helai rambut seorang pria yang sedang menangisi masa mudanya yang hilang dan seekor kupu-kupu yang tampak depresi. Upaya ini gagal total, malah membuatnya ditegur petugas taman karena "mengganggu kesyahduan orang meratap".
+
+Akhirnya, ia menemukan solusinya secara tidak sengaja. Saat sedang membereskan loteng rumahnya yang penuh barang peninggalan Nenek Semprul, ia menemukan sebuah kotak musik tua. Ketika diputar, kotak itu memainkan melodi sumbang yang anehnya membangkitkan perasaan rindu akan masa kecil yang tidak pernah benar-benar ia alami. "Aha!" seru Purnomo. Ia membuka kotak musik itu dan dengan hati-hati mengikis sedikit debu dari mekanisme dalamnya. Debu itulah, yang entah bagaimana menyerap esensi melodi melankolis tersebut, yang ia yakini sebagai "nostalgia sore hari". Ia memasukkannya ke dalam tabung reaksi berlabel "Nostalgia?".
+
+Bahan kedua: "Seperempat cangkir keheningan setelah petir menyambar." Ini lebih rumit. Kota Gemerlap-Padam jarang mengalami badai petir. Iklimnya lebih sering berkutat antara "gerimis tanggung" dan "panas menyengat yang membuat aspal meleleh seperti keju mozzarella". Purnomo harus menunggu tiga minggu, memantau ramalan cuaca yang seringkali salah dan lebih mirip puisi bebas daripada prediksi meteorologi.
+
+Ketika akhirnya badai petir datang (tepat saat ia sedang mencoba merebus telur dengan energi statis dari sweter wolnya), Purnomo bergegas keluar dengan sebuah cangkir porselen antik dan jaring penangkap kupu-kupu sonik. Setiap kali petir menyambar, diikuti jeda hening sesaat sebelum guntur menggelegar, Purnomo mengayunkan jaringnya dengan liar, mencoba 'menangkap' keheningan itu sebelum tercemar oleh suara lain. Tentu saja, ini adalah usaha yang sia-sia dan membuatnya basah kuyup serta hampir tersambar petir sungguhan. Solusi sebenarnya datang dari perpustakaan kota. Di bagian "Audio Langka dan Fenomena Akustik Aneh", ia menemukan rekaman berjudul "Kompilasi Keheningan Terbaik Pasca-Petir Abad ke-19". Dengan sedikit penyesuaian dan pemutaran terbalik pada kecepatan 0.25x, ia berhasil 'mengekstraksi' seperempat cangkir keheningan murni (atau setidaknya, sesuatu yang terdengar sangat mirip keheningan) ke dalam botol kedap suara.
+
+Bahan ketiga: "Ekstrak tawa tertahan saat rapat penting." Ini membutuhkan infiltrasi. Purnomo menyamar sebagai konsultan efisiensi dengan nama samaran "Bapak Efendi Efisien" dan menyusup ke rapat dewan direksi perusahaan pembuat penjepit kertas terbesar di kota, Korporasi Jepit Sentosa. Rapat itu terkenal sangat membosankan, dipimpin oleh CEO yang memiliki karisma sebatang penggaris kayu. Purnomo duduk di sudut, memegang alat perekam mini yang disamarkan sebagai bros bunga anyelir layu. Selama tiga jam presentasi tentang "Optimalisasi Sudut Kelengkungan Jepitan Kertas Model Baru Tipe 7-Gamma", beberapa kali terdengar suara tawa kecil yang segera ditahan ketika para peserta menyadari betapa tidak profesionalnya menertawakan diagram pai tentang pangsa pasar penjepit kertas. Purnomo dengan sigap merekam momen-momen berharga ini. Kembali di bengkelnya, ia memproses rekaman itu melalui serangkaian filter akustik dan tabung distilasi suara, menghasilkan beberapa tetes cairan bening berbau seperti harapan yang pupus dan kertas HVS.
+
+Bahan-bahan lain seperti "air mata kecewa penonton sepak bola tim favorit kalah adu penalti", "debu dari rak buku filsafat yang jarang disentuh", "bisikan rahasia yang lupa diucapkan", dan "serpihan mimpi yang jatuh saat bersin" berhasil ia kumpulkan melalui serangkaian petualangan absurd lainnya yang melibatkan menyamar sebagai maskot tim sepak bola, membersihkan perpustakaan seorang filsuf eksentrik yang hanya berkomunikasi lewat pantomim, menghadiri sesi curhat massal orang pelupa, dan mengumpulkan serbuk sari dari bunga tidur raksasa di Kebun Raya Halusinasi.
+
+## Bab Tiga: Rivalitas Beruap dan Sabotase Sambal
+
+Perjuangan Purnomo tidak luput dari perhatian rival abadinya, Doktor Klise Banget. Doktor Klise adalah seorang ilmuwan dengan spesialisasi pada mesin-mesin yang tidak praktis dan cenderung meledak secara dramatis. Ia memiliki kumis melintang yang selalu tampak baru disetrika dan tawa jahat "Muahahaha" yang selalu ia latih di depan cermin setiap pagi. Doktor Klise juga mengincar resep Nenek Semprul, namun untuk tujuan yang berbeda: ia ingin menggunakannya untuk menyempurnakan Mesin Pembuat Argumen Roti Panggang Otomatis miliknya, sebuah alat yang bisa membuat roti panggang tidak hanya gosong tapi juga mampu berdebat tentang topik filsafat ringan dengan penggunanya saat sarapan.
+
+"Kipasangin!" seru Doktor Klise suatu sore, muncul tiba-tiba dari balik tumpukan rongsokan di depan bengkel Purnomo, seolah ia baru saja teleportasi dari dimensi klise penjahat kartun. "Aku tahu kau sedang mengerjakan sesuatu yang berhubungan dengan resep Nenek Semprul yang legendaris itu! Serahkan resep itu padaku, atau hadapi kemurkaan Mesin Pengkritik Selera Musikku!"
+
+Purnomo, yang sedang sibuk mencoba mengukur tingkat 'keawkwardan' dari satu sendok teh keheningan canggung menggunakan higrometer emosi, hanya mendengus. "Pergilah, Klise. Mesin Lipat Cucianku membutuhkan bahan bakar jiwa, bukan kritik pedas tentang preferensi musikku terhadap keroncong progresif."
+
+"Jiwa? Omong kosong!" balas Doktor Klise. "Resep itu jelas untuk meningkatkan kemampuan argumentatif roti panggang! Bayangkan sarapan pagi yang tidak hanya mengenyangkan tapi juga merangsang intelektual!"
+
+Pertarungan pun tak terhindarkan, namun bukan pertarungan fisik. Mereka terlibat dalam perang dingin teknologi absurd. Doktor Klise mengirimkan drone kecil berbentuk kecoa terbang untuk menyemprotkan saus sambal super pedas ke katup uap MLCBUF. Purnomo membalas dengan memodifikasi salah satu pipa uapnya untuk meniupkan lagu pengantar tidur yang sangat membosankan ke arah laboratorium Doktor Klise, menyebabkan sang doktor tertidur di tengah eksperimen pentingnya (dan hampir membakar habis persediaan roti tawarnya).
+
+Sabotase sambal itu, ironisnya, hampir memberikan petunjuk. Ketika Purnomo membersihkan sambal dari katup, sedikit uap panas bercampur dengan aroma pedas cabai. Untuk sesaat, MLCBUF bergetar dan mengeluarkan suara mirip orang yang sedang mencoba menahan bersin sambil berpikir keras. "Menarik," gumam Purnomo. "Apakah... kepedasan emosional juga dibutuhkan?"
+
+## Bab Empat: Percobaan Agung dan Pencerahan Lipatan
+
+Dengan semua bahan (yang ia yakini benar) terkumpul dalam berbagai wadah aneh—tabung reaksi berisi debu nostalgia, botol kedap suara berisi keheningan, vial kecil berisi ekstrak tawa tertahan, dan toples-toples lain berisi air mata, debu filsafat, bisikan terlupakan, serpihan mimpi, serta keheningan canggung—Purnomo siap melakukan Percobaan Agung.
+
+Ia dengan hati-hati mencampurkan semua bahan sesuai instruksi Nenek Semprul yang samar: "Campurkan nostalgia dan keheningan dengan perasaan sabar seorang penunggu kereta api yang terlambat satu dekade. Masukkan tawa tertahan perlahan, seperti mencoba menyelinap keluar dari ruangan tanpa membangunkan bayi naga. Tambahkan bahan-bahan lain sesuai intuisi, atau lempar dadu jika perlu. Panaskan dengan api semangat membara yang dikipasi oleh keraguan."
+
+Purnomo menggunakan tungku uap mini yang ditenagai oleh batu bara kualitas rendah dan beberapa lembar surat cinta tak terkirim yang ia temukan (ia berasumsi ini bisa mewakili "api semangat membara yang dikipasi oleh keraguan"). Ia menuangkan ramuan berwarna abu-abu keruh berbau seperti perpustakaan tua, lapangan sepak bola setelah kalah, dan sedikit ozon itu ke dalam corong input emosional MLCBUF.
+
+Mesin itu mulai bergetar hebat. Pipa-pipanya berdenyut, katup-katupnya mendesis dan mengerang. Tekanan uap meningkat drastis. Bukan hanya uap air biasa, tapi uap yang tampak berwarna-warni seperti pelangi setelah hujan asam dan beraroma seperti kenangan masa lalu yang dicampur dengan harapan masa depan yang tidak pasti.
+
+"Berhasil!" seru Purnomo, matanya berbinar.
+
+Ia segera memasukkan sekeranjang cucian kotor—kemeja kusut, celana panjang lunglai, dan kaos kaki yang kehilangan pasangannya dan tampak murung—ke dalam ruang pemrosesan mesin. Dengan derak dan desisan yang agung, lengan-lengan mekanis MLCBUF mulai bekerja.
+
+Namun, hasilnya tidak seperti yang diharapkan. Bukannya melipat pakaian dengan rapi sambil membisikkan afirmasi, mesin itu malah melakukan sesuatu yang jauh lebih aneh. Kemeja pertama dilipat menjadi bentuk origami burung bangau yang tampak gelisah. Celana panjang diubah menjadi simpul pelaut yang rumit dan tampak sedang merenung. Kaos kaki yang murung? Mesin itu tidak melipatnya, melainkan menyetrikanya hingga kaku lalu menempelkannya ke dinding dengan pose dramatis seolah sedang mendeklarasikan puisi pemberontakan.
+
+Purnomo tercengang. "Ini... bukan lipatan filosofis. Ini... seni instalasi eksentrik!"
+
+Tiba-tiba, secarik kertas kecil terlepas dari bagian dalam mesin, terbang melayang dan mendarat di depan Purnomo. Itu adalah catatan kecil lain dari Nenek Semprul, yang rupanya tersembunyi di dalam mekanisme resep rahasianya.
+
+Tertulis: *"Cucuku Purnomo sayang, jika kau membaca ini, berarti kau berhasil membuat mesinmu bekerja dengan resepku. Tapi ingat, resep itu bukan untuk melipat cucian atau membuat roti berdebat. Itu adalah katalis untuk membuka potensi tersembunyi dari objek biasa. Mesinmu tidak melipat cucian, ia mengungkapkan 'jiwa' cucian itu dalam bentuk yang paling puitis (atau aneh). Selamat bersenang-senang dengan instalasi seni tekstilmu! Salam sayang, Nenek Semprul (P.S. Jangan coba-coba resep ini pada puding, hasilnya bisa sangat... temporal).'*
+
+Purnomo membaca catatan itu dua kali. Jadi, resep itu bukan bahan bakar, bukan pelumas, tapi... semacam pemicu ekspresi artistik untuk benda mati? Neneknya memang luar biasa absurd.
+
+## Bab Lima: Epilog yang Rapi (atau Tidak Begitu Rapi)
+
+Purnomo Kipasangin tidak pernah berhasil membuat Mesin Lipat Cucian Bertenaga Uap Filosofisnya berfungsi sesuai rencana awal. Namun, ia menemukan panggilan baru. MLCBUF, yang kini ditenagai oleh Ramuan Pengungkap Jiwa Nenek Semprul, menjadi terkenal di Kota Gemerlap-Padam sebagai Mesin Seni Tekstil Metafisik. Orang-orang datang dari jauh membawa pakaian lama mereka, bukan untuk dilipat, tapi untuk melihat 'jiwa' pakaian mereka diungkapkan dalam bentuk instalasi seni yang aneh dan seringkali lucu. Kemeja flanel seorang penebang kayu berubah menjadi patung tupai merajut, gaun malam seorang sosialita menjadi konstelasi bintang dari benang emas, dan seragam sekolah seorang anak pemalu terlipat menjadi kura-kura kecil yang pemalu.
+
+Doktor Klise Banget, setelah gagal mendapatkan resep itu, akhirnya menyerah pada Mesin Pembuat Argumen Roti Panggangnya (roti-rotinya menjadi terlalu pandai berdebat dan mulai mempertanyakan tujuan hidup mereka). Ia beralih ke proyek baru: mengembangkan payung yang bisa memprediksi cuaca dengan menganalisis tingkat optimisme pejalan kaki.
+
+Kota Gemerlap-Padam terus berkedip dan bersendawa, kini sedikit lebih artistik berkat mesin uap Purnomo dan warisan resep Nenek Semprul yang aneh. Purnomo sendiri akhirnya berdamai dengan kenyataan bahwa kadang-kadang, tujuan akhir sebuah penemuan tidak sepenting perjalanan absurd untuk mencapainya. Dan setidaknya, ia tidak perlu lagi melipat cuciannya sendiri – meskipun sekarang rumahnya penuh dengan patung-patung pakaian yang memiliki opini mereka sendiri.
+
+---
+**Illustration:** "A chaotic inventor's workshop where a large, elaborate steampunk machine made of copper pipes and brass gears (the MLCBUF) is actively transforming laundry. Instead of folding clothes neatly, it's turning a shirt into an origami crane mid-flight, twisting trousers into a complex sailor's knot that looks thoughtful, and ironing a single sock stiff before pinning it dramatically to the wall like a revolutionary poster. The inventor, Purnomo Kipasangin, a man with wild hair and goggles perched on his forehead, looks on with a mixture of confusion and dawning realization, holding a small, ancient-looking recipe scroll. Steam emitting from the machine is faintly colorful and swirly."

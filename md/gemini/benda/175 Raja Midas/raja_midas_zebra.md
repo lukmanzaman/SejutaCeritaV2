@@ -1,0 +1,75 @@
+# Monokrom di Pagi Hari dan Kegelisahan Seorang Penguasa
+
+Raja Belangko dari Kerajaan Garis-Garis termangu menatap sarapannya. Bukan karena menunya yang tak lazim—roti panggang dengan selai buah naga ungu kesukaannya—tetapi karena roti panggang itu kini bermotif hitam putih selayaknya hewan dari sabana jauh yang fotonya pernah ia lihat di majalah impor langka. Garis-garis vertikal rapi menghiasi permukaan roti, kontras dengan warna ungu selai yang kini tampak seperti lukisan abstrak yang gagal total. Di sebelahnya, cangkir teh porselen kesayangannya yang tadinya berwarna biru langit polos, kini juga ikut-ikutan belang. Bahkan sendok perak kecil di sampingnya tak luput dari transformasi serupa.
+
+Ratu Polos, permaisurinya yang duduk di seberang meja makan, menghela napas panjang. Ini sudah kejadian yang ketiga kalinya pagi ini. Pertama gagang pintu ruang makan, kedua taplak meja sutra, dan sekarang sarapan sang Raja. "Paduka," ujarnya dengan nada datar yang sudah terlatih selama seminggu terakhir, "Sebaiknya Paduka sarapan menggunakan garpu panjang itu saja. Yang kita pesan khusus kemarin." Ia menunjuk sebuah garpu dengan gagang sepanjang lengan orang dewasa, tergeletak canggung di ujung meja.
+
+"Tapi rasanya... aneh, Dinda. Makan roti panggang pakai garpu raksasa?" keluh Raja Belangko, tangannya tanpa sadar bergerak hendak mengambil cangkir tehnya.
+"Hati-hati!" seru Penasehat Corak, sosok kurus berkacamata tebal yang selalu hadir di setiap waktu makan Raja, seolah tugas utamanya adalah mengawasi potensi transformasi belang mendadak. Raja menarik tangannya kembali dengan cepat.
+"Ah, benar juga," gumam Raja. "Teh ini... apakah kalau sudah belang rasanya jadi seperti... seperti limun?"
+Penasehat Corak membetulkan kacamatanya. "Secara filosofis, Paduka, perubahan tampilan eksternal tidak serta-merta mengubah esensi internal. Namun, persepsi kita terhadap rasa bisa dipengaruhi oleh ekspektasi visual. Jadi, mungkin saja teh belang terasa sedikit lebih... linear?"
+Ratu Polos memutar bola matanya. "Sudahlah, Corak. Intinya, jangan disentuh. Pelayan!" Seorang pelayan bergegas mendekat, mengenakan sarung tangan tebal berlapis karet (yang ironisnya, kemarin tak sengaja tersentuh Raja dan kini juga belang). "Tolong suapi Raja."
+Raja Belangko mendesah pasrah saat pelayan dengan hati-hati menyuapinya roti panggang belang menggunakan garpu raksasa. Keagungan seorang raja terasa luntur seketika.
+
+## ## Akar Mula Kekacauan Bergaris
+
+Semua ini bermula dari sebuah keinginan sederhana, atau mungkin lebih tepatnya, sebuah obsesi. Raja Belangko, terlepas dari nama kerajaannya yang kebetulan mengandung kata 'garis', sebenarnya memimpin sebuah kerajaan yang terkenal dengan... kepolosannya. Bangunan bercat putih, pakaian warganya cenderung berwarna solid, bahkan motif batik lokal pun lebih mengandalkan gradasi warna halus ketimbang pola yang tegas. Raja Belangko, dalam lubuk hatinya, merasa kerajaannya kurang *greget*. Kurang *berkarakter*.
+
+Hingga suatu hari, seorang pedagang keliling dari negeri antah-berantah memamerkan sebuah permadani dinding bergambar hewan aneh berkaki empat dengan motif garis hitam putih yang sangat kontras. Zebra, namanya. Raja terpukau. Pola itu begitu tegas, begitu berani, begitu... tidak membosankan. Sejak saat itu, Raja Belangko terobsesi dengan motif belang. Ia mencoba memerintahkan para penenun istana menirunya, namun hasilnya selalu tampak kurang 'hidup', kurang 'alami'.
+
+Dalam kegundahannya, saat sedang berjalan-jalan di taman belakang istana yang (saat itu masih) dipenuhi bunga-bunga berwarna solid, ia tak sengaja menendang sebuah lampu minyak tua yang tersembunyi di balik semak bugenvil. Asap mengepul, dan muncullah sesosok Djinn Jalur, makhluk halus yang konon hanya melayani permintaan terkait pola dan motif. Djinn itu, dengan suara serak seperti amplas menggosok kayu jati, menawarkan satu permintaan.
+
+Tanpa pikir panjang, didorong oleh obsesinya, Raja Belangko berseru, "Aku ingin bisa membuat segalanya di sekitarku menjadi lebih menarik, lebih unik, seperti... seperti pola hewan belang dari sabana itu!"
+
+Djinn Jalur mengangguk pelan. "Permintaan yang... spesifik. Baiklah, Sentuhanmu kini akan membawa corak yang kau dambakan." Asap kembali mengepul, dan Djinn Jalur lenyap, meninggalkan Raja Belangko yang terkekeh senang, belum menyadari konsekuensi harfiah dari permintaannya. Korban pertama adalah bunga mawar merah di dekatnya, yang seketika berubah menjadi mawar belang hitam putih. Awalnya Raja girang bukan kepalang. Hingga ia kembali ke istana dan tak sengaja menyentuh gagang pintu emasnya.
+
+## ## Invasi Hitam Putih di Kehidupan Sehari-hari
+
+Kehidupan di Kerajaan Garis-Garis berubah drastis dalam seminggu. Istana, yang dulunya merupakan simbol kesahajaan elegan, kini mulai menyerupai kanvas eksperimental seorang seniman avant-garde yang hanya punya cat hitam dan putih. Singgasana Raja yang terbuat dari kayu cendana wangi kini bergaris-garis. Permadani merah tebal di balairung utama kini juga belang. Bahkan seekor kucing anggora kesayangan Ratu Polos, si Manis, kini memiliki bulu dengan pola zebra yang membingungkan, membuatnya tampak seperti persilangan aneh antara kucing dan tapir mini. Si Manis sendiri tampak tidak peduli, selama mangkuk makannya (yang kini juga belang) tetap terisi.
+
+Raja Belangko mencoba mengendalikan 'bakat' barunya. Ia mencoba memakai sarung tangan, tapi sarung tangannya malah ikut belang. Ia mencoba menyentuh barang hanya dengan tongkat, tapi tongkatnya pun tak luput dari transformasi. Kepanikan mulai melanda. Bagaimana jika ia tak sengaja menyentuh bendera pusaka kerajaan yang berwarna putih suci? Bagaimana jika ia menyentuh piagam perjanjian damai dengan kerajaan tetangga?
+
+Penasehat Corak, di sisi lain, justru menemukan semacam pencerahan filosofis dalam kekacauan ini. Ia mulai menulis risalah berjudul "Dualitas Monokromatik dalam Ontologi Benda Sehari-hari". "Lihatlah, Paduka," katanya suatu sore sambil menunjuk pot bunga gerabah yang baru saja disentuh Raja, "Garis-garis ini mengajarkan kita tentang kontras fundamental dalam kehidupan. Terang dan gelap, ada dan tiada, polos dan bercorak. Ini adalah metafora visual tentang..."
+"Bisakah metafora visualmu mengembalikan warna asli pot bunga kesayangan Ibu Suri?" potong Ratu Polos ketus, menatap tajam pada Penasehat Corak. Penasehat itu hanya bisa terbatuk kecil dan kembali tenggelam dalam catatannya.
+
+Sementara itu, di luar istana, berita tentang 'sentuhan belang' Raja mulai menyebar, meski detailnya simpang siur. Ada yang bilang Raja terkena kutukan, ada yang bilang itu berkah tersembunyi. Industri cat hitam dan putih tiba-tiba mengalami lonjakan permintaan yang tak terduga. Para perajin mulai sengaja membuat barang-barang bermotif belang, berharap mendapat perhatian Raja atau sekadar mengikuti tren aneh yang melanda ibu kota. Muncul pula penganan baru: onde-onde belang, getuk belang, bahkan es dawet belang (yang hanya menggunakan santan dan cincau hitam).
+
+Raja sendiri semakin frustrasi. Ia merindukan masa ketika ia bisa memegang buah apel merah tanpa membuatnya jadi seperti bola biliar bercorak aneh. Ia merindukan kelembutan kain sutra polos tanpa khawatir akan mengubahnya jadi bendera start balapan. Di mejanya, di antara tumpukan dokumen kerajaan (yang beberapa lembarnya tak sengaja tersentuh dan kini memiliki margin belang), tergeletak sebuah benda kecil: batu kerikil pipih berwarna abu-abu dengan beberapa garis putih alami melintang di permukaannya. Batu itu ia temukan di tepi sungai saat kecil dan selalu ia simpan sebagai jimat keberuntungan. Entah kenapa, ia merasa nyaman memandangi batu itu di tengah kekacauan belang yang ia ciptakan. Batu itu sudah belang dari sananya, sebuah kebetulan kecil yang terasa menenangkan.
+
+## ## Krisis Air Bergaris dan Keputusasaan Raja
+
+Situasi mencapai titik kritis saat perayaan Festival Air Tahunan semakin dekat. Puncak acara festival ini adalah pelepasan ribuan ikan mas berwarna emas ke sungai utama yang membelah ibu kota, sebagai simbol kemakmuran. Namun, ada masalah besar. Saluran air utama yang mengalirkan air bersih dari mata air suci di gunung ke kolam pelepasan ikan melewati sebuah katup kontrol besar di bawah tanah, yang hanya bisa dibuka secara manual dengan memutar sebuah roda besi besar. Dan tugas kehormatan memutar roda itu selalu diemban oleh Raja sendiri.
+
+Kepanikan melanda dewan penasehat. "Jika Paduka menyentuh roda katup itu," ujar Menteri Sumber Daya Air dengan wajah pucat, "Seluruh sistem perairan bisa... bisa ikut belang! Bagaimana jika airnya jadi belang? Apakah masih aman diminum? Apakah ikan mas akan bingung?"
+Penasehat Corak mencoba menenangkan. "Secara kimiawi, struktur H2O tidak akan berubah hanya karena ilusi optik belang, Tuan Menteri. Namun, kepanikan publik adalah variabel yang perlu diperhitungkan."
+Ratu Polos menatap suaminya. "Paduka, tidak bisakah orang lain saja yang memutar roda itu tahun ini?"
+Raja Belangko menggeleng lemah. "Itu tradisi turun-temurun, Dinda. Rakyat akan bertanya-tanya. Mereka akan menganggap ada yang salah dengan Raja mereka... yah, memang ada yang salah, tapi..." Ia memijat pelipisnya.
+
+Hari festival semakin dekat. Raja semakin gelisah. Ia mencoba berlatih tidak menyentuh apa pun. Ia berjalan dengan tangan terlipat di dada, meminta pelayan membukakan pintu untuknya, bahkan kesulitan saat hendak menggaruk hidungnya yang gatal. Ia merasa seperti patung hidup yang takut merusak sekelilingnya. Ia mulai mempertimbangkan untuk membatalkan festival, tetapi itu akan menimbulkan kekecewaan besar.
+
+Suatu malam, tak bisa tidur, Raja berjalan mondar-mandir di kamarnya (yang sebagian besar perabotannya kini sudah belang). Pandangannya jatuh pada lampu minyak tua peninggalan Djinn Jalur yang ia simpan di sudut ruangan, dan juga pada batu kerikil bergaris alami kesayangannya di atas meja. Ia meraih lampu minyak itu, menggosoknya pelan. Tidak ada asap, tidak ada Djinn. Mungkin Djinn itu hanya muncul sekali. Ia meletakkan lampu itu kembali dengan kecewa.
+
+Lalu, tangannya meraih batu kerikil bergaris itu. Batu itu terasa dingin dan halus di tangannya. Anehnya, saat ia memegang batu itu, sentuhannya tidak mengubah apa pun. Ia mencoba menyentuh ujung seprai tempat tidurnya yang masih berwarna putih polos sambil tetap memegang batu itu. Tidak terjadi apa-apa. Seprai itu tetap putih. Ia terkejut. Ia mencoba lagi pada gagang lemari kayu. Tetap sama. Tidak ada garis-garis hitam putih yang muncul.
+
+Sebuah ide mulai terbentuk di benaknya. Mungkinkah batu ini, yang sudah memiliki 'corak' alami, menetralisir kekuatan sentuhannya? Atau mungkin hanya mengendalikannya? Ia mencoba melepaskan batu itu dan menyentuh seprai lagi. Seketika, garis-garis hitam putih muncul di kain itu. Ia cepat-cepat mengambil batu kerikil itu lagi.
+
+"Jadi," gumamnya pada diri sendiri, "Selama aku memegang batu ini... aku normal?" Ia merasakan secercah harapan. Ini mungkin solusinya! Ia bisa mengendalikan kapan 'bakat' belangnya aktif dan kapan tidak.
+
+## ## Festival Air yang Sedikit Berbeda dan Raja yang Lebih Bijak
+
+Hari Festival Air pun tiba. Suasana ibu kota meriah, meskipun banyak dekorasi jalanan dan bahkan beberapa pakaian warga kini ikut-ikutan belang, menciptakan pemandangan yang cukup sureal. Raja Belangko, dengan langkah mantap (dan tangan kanan menggenggam erat batu kerikil bergaris di dalam sakunya), berjalan menuju lokasi katup air utama. Rakyat bersorak-sorai, tidak menyadari drama internal yang dialami pemimpin mereka.
+
+Dengan hati-hati, Raja mengeluarkan tangan kanannya dari saku, memastikan batu kerikil itu tergenggam erat. Ia meletakkan tangannya di roda besi besar yang dingin. Ia memutarnya perlahan. Tidak ada garis-garis hitam putih muncul di roda itu. Air mulai mengalir deras melalui saluran menuju kolam pelepasan ikan. Airnya jernih, tidak belang. Terdengar helaan napas lega dari para pejabat yang berdiri di dekatnya.
+
+Namun, saat Raja hendak menarik tangannya, batu kerikil itu terlepas dari genggamannya dan jatuh menggelinding ke celah lantai batu. "Oh tidak!" seru Raja dalam hati. Tepat pada saat itu, tangannya tanpa sengaja menyentuh pipa saluran air di sebelahnya. Seketika, sebagian kecil pipa itu berubah belang. Air yang mengalir melewatinya tampak normal, tetapi pipa itu sendiri kini memiliki corak zebra yang mencolok di satu sisi.
+
+Raja cepat-cepat menarik tangannya. Ia menatap pipa belang itu sejenak, lalu menatap kerumunan rakyat yang bersorak gembira karena air sudah mengalir. Ia tersenyum tipis. Mungkin sedikit belang tidak apa-apa.
+
+Festival berjalan lancar. Ribuan ikan mas emas dilepaskan ke kolam yang airnya jernih (meskipun pipa pemasoknya sedikit belang di satu bagian, menjadi semacam monumen kecil untuk insiden itu). Raja Belangko, setelah berhasil mengambil kembali batu kerikilnya, merasa jauh lebih lega. Ia belajar bahwa keinginannya akan sesuatu yang 'unik' dan 'menarik' datang dengan konsekuensi yang tak terduga. Ia juga belajar menghargai kembali keindahan kesederhanaan dan warna-warna solid, meskipun kerajaannya kini terlanjur memiliki beberapa 'sentuhan' belang permanen di sana-sini.
+
+Sejak hari itu, Raja Belangko menjadi lebih bijaksana dalam menggunakan 'kekuatan'-nya. Dengan batu kerikil di tangan, ia bisa hidup normal. Namun, kadang-kadang, jika ia merasa sebuah objek terlalu membosankan, atau jika Ratu Polos sedang tidak melihat, ia akan melepaskan batu itu sejenak dan memberikan 'sentuhan artistik' pada benda tersebut. Vas bunga yang terlalu polos, bingkai lukisan yang monoton, atau bahkan sesekali, untuk iseng, ia mengubah awan di langit menjadi belang sesaat (meski tak ada yang percaya saat ia menceritakannya).
+
+Kerajaan Garis-Garis tidak pernah sepenuhnya kembali menjadi polos. Sentuhan Raja telah meninggalkan jejaknya. Tapi kini, belang bukan lagi sumber kepanikan, melainkan bagian dari karakter unik kerajaan itu. Penasehat Corak akhirnya berhasil menerbitkan risalahnya, yang menjadi bestseller lokal. Ratu Polos, meskipun masih sering menghela napas melihat suaminya, perlahan mulai terbiasa dengan sedikit pola hitam putih dalam hidupnya. Dan Raja Belangko? Ia belajar bahwa keunikan sejati bukan datang dari memaksakan satu pola pada segalanya, tapi dari menerima perpaduan antara yang polos dan yang bercorak, termasuk di dalam dirinya sendiri. Dan tentu saja, ia memastikan batu kerikil keberuntungannya selalu ada di sakunya. Untuk berjaga-jaga.
+
+---
+**Illustration:** "A slightly exasperated Indonesian king (Raja Belangko) in regal attire, standing in a palace hall where the ornate golden throne, a plush red carpet, a nearby vase, and even a formerly white pet cat now all have bold black-and-white zebra stripes. The king is awkwardly trying to eat a zebra-striped piece of toast fed to him by a servant using an absurdly long fork, while his queen (Ratu Polos) looks on with a deadpan expression and an advisor (Penasehat Corak) enthusiastically takes notes."

@@ -1,0 +1,48 @@
+# Misteri Tentakel Berpermukaan Halus
+
+## Tentang Seorang Pria dan Kegemarannya yang Berbutir
+
+Barnaby Buttercup menjalani hidup yang, bagi sebagian besar umat manusia yang logis, tampak seperti lelucon kosmik yang ditulis dengan buruk. Pekerjaannya? Kolektor Debu Profesional Tersertifikasi. Ya, Anda tidak salah baca. Ada sertifikasinya, dikeluarkan oleh sebuah lembaga yang berkantor pusat di ruang bawah tanah perpustakaan kota yang sudah lama terlupakan, dijalankan oleh seorang pria yang hanya berkomunikasi melalui catatan yang diselipkan di buku-buku filsafat Jerman abad ke-19.
+
+Apartemen Barnaby, sebuah kotak sepatu vertikal di lantai tujuh belas gedung yang arsitekturnya tampak terinspirasi oleh tumpukan kotak kardus bekas, secara paradoks, sangat bersih. Bukan karena Barnaby penganut kebersihan kompulsif, oh tidak. Justru sebaliknya. Baginya, debu adalah artefak berharga, rekaman mikroskopis sejarah yang terlalu agung untuk dibiarkan tergeletak sembarangan di permukaan furnitur murahan. Setiap partikel adalah bisikan dari masa lalu, entah itu serpihan kulit Firaun Tutankhamun (yang ia yakini ada dalam toples berlabel "Debu Museum Kairo, Lot 3B") atau remah biskuit terakhir yang dimakan oleh Dodo sebelum spesiesnya memutuskan untuk pensiun dari eksistensi (tersimpan rapi dalam tabung reaksi berlabel "Mauritius, Mungkin?"). Koleksinya, yang tertata rapi di rak-rak anti-getaran (yang sebenarnya hanya rak buku biasa dengan tambahan karet gelang di kakinya), adalah kebanggaan dan alasannya bangun di pagi hari.
+
+## Kedatangan Makhluk Berkaki Delapan (yang Kebetulan Karet)
+
+Suatu Selasa pagi yang kelabu, ketika langit tampak sama antusiasnya dengan pegawai negeri sipil di hari Senin, sebuah paket tiba untuk Barnaby. Ini aneh, karena Barnaby tidak pernah memesan apa pun selain persediaan kapas steril dan pinset presisi tinggi dari katalog peralatan bedah hewan kecil. Paket itu dibungkus kertas cokelat kusam dan dialamatkan dengan tulisan tangan yang gemetar, seolah ditulis oleh seseorang yang sedang mencoba menandatangani cek sambil menaiki roller coaster.
+
+Di dalamnya, terbaring sebuah gurita mainan karet berwarna oranye pudar. Ukurannya pas di telapak tangan, dengan ekspresi wajah yang ambigu – antara terkejut dan bosan menunggu giliran di kantor pos. Yang paling menarik perhatian Barnaby bukanlah gurita itu sendiri, melainkan lapisan tebal debu yang menyelimutinya. Debu itu... *istimewa*. Barnaby, dengan hidungnya yang terlatih (ia bisa membedakan debu abad ke-18 dari debu abad ke-19 hanya dengan sekali hirup, klaim yang belum pernah terverifikasi secara ilmiah), merasakan keakraban yang aneh. Dan gurita itu, entah bagaimana, terasa sedikit bergetar. Bukan getaran magis seperti dalam dongeng murahan, lebih seperti ponsel yang disetel ke mode senyap dan diletakkan di atas tumpukan jeli. Mungkin hanya imajinasinya, atau mungkin kafein dari teh paginya mulai bereaksi dengan cara yang tidak terduga.
+
+## Penyelidikan Berbasis Partikel dan Forum Daring yang Meragukan
+
+Obsesi baru mencengkeram Barnaby. Debu di gurita itu! Dari mana asalnya? Mengapa terasa begitu familiar, seperti aroma rumah nenek yang samar tapi dicampur dengan bau ban terbakar? Ia mengeluarkan peralatan andalannya: mikroskop yang dibelinya di obralan toko mainan edukasi dan satu set saringan teh dengan ukuran lubang berbeda. Hasil analisisnya? "Berdebu," simpulnya setelah tiga jam menatap lensa okuler, kesimpulan yang mungkin bisa dicapai oleh balita mana pun dalam lima detik.
+
+Kegelisahan mulai merayapinya. Sudut-sudut apartemennya yang biasanya steril tampak... berbeda. Tumpukan debu halus di dekat ventilasi udara seolah membentuk pola spiral yang samar, mirip... tentakel? Mungkin ini efek kurang tidur, atau mungkin konspirasi yang lebih besar sedang berlangsung. Untuk mencari pencerahan, ia beralih ke satu-satunya komunitas yang mungkin mengerti: forum daring "DebuAdalahHidup.org". Di sana, di antara perdebatan sengit tentang metode terbaik mengawetkan debu loteng dan puisi ode untuk tungau, ia memposting tentang penemuannya yang membingungkan.
+
+Balasan datang dari pengguna bernama PenelopePincushion73, seorang wanita yang foto profilnya adalah close-up ekstrem dari bantal jarum pentul antik. "Ah, Gurita Berdebu," tulisnya. "Itu pertanda. Waspadalah terhadap Konspirasi Debu Gurita Global. Mereka mengincar partikel primordial. Jaga koleksimu baik-baik. Jangan percaya pada teh kamomil." Pesan itu berakhir begitu saja, meninggalkan Barnaby lebih bingung dari seekor lemur yang baru saja dijelaskan aturan permainan kriket. Konspirasi Debu Gurita Global? Kedengarannya seperti sesuatu yang akan muncul jika sebuah perusahaan pembersih vakum dan akuarium raksasa memutuskan untuk bergabung dan mengambil alih dunia. Sebuah pengalih perhatian yang jelas, pikir Barnaby, sambil menyesap teh kamomilnya dengan curiga.
+
+Barnaby mencoba membersihkan gurita karet itu dengan kuas bulu unta miliknya yang paling halus. Anehnya, keesokan harinya, debu itu kembali, lebih tebal dari sebelumnya. Dan getaran itu? Semakin terasa, seolah gurita kecil itu sedang mengetuk-ngetukkan kakinya dengan tidak sabar.
+
+## Sebuah Plot Twist yang Dirajut dengan Benang Wol
+
+Terobosan datang bukan dari mikroskop atau forum daring, melainkan dari pengamatan yang tidak disengaja. Saat sedang mengagumi toples berisi "Debu Karpet Merah Oscar 1954 (Diduga)", Barnaby menyadari isinya tampak berkurang. Begitu pula dengan toples "Serbuk Sari Bunga Edelweiss Palsu dari Film Musikal". Satu per satu, ia memeriksa koleksinya. Semuanya tampak sedikit lebih kosong, seolah ada pencuri mikroskopis yang datang setiap malam. Dan debu di gurita itu... tiba-tiba ia sadar. Itu bukan debu dari satu tempat. Itu adalah *campuran* dari *semua* koleksi langkanya!
+
+Kemarahan bercampur kepanikan mendorongnya memeriksa gurita karet itu lebih teliti. Di salah satu matanya yang kusam, ia melihat kilatan kecil. Sebuah lensa kamera tersembunyi! Sebelum ia sempat memproses implikasi mengerikan ini, bel pintunya berbunyi.
+
+Di depan pintu berdiri Nyonya Higgins, tetangga sebelah Barnaby, seorang wanita tua mungil dengan senyum ramah dan keranjang penuh benang wol warna-warni. Di tangannya yang keriput tergenggam sebuah remot kontrol kecil berwarna perak. Senyumnya memudar, digantikan ekspresi tekad baja yang tampak sangat tidak cocok dengan kardigan lavender bergambar anak kucing yang dikenakannya.
+
+"Saya lihat Anda sudah menemukan teman kecil saya," kata Nyonya Higgins, suaranya datar, tidak lagi ramah seperti biasanya. "Debu Anda sangat... informatif, Tuan Buttercup."
+
+Ternyata, Nyonya Higgins bukanlah sekadar pensiunan ramah penggemar rajutan. Dia adalah Dr. Agnetta Higgins, mantan kurator kepala Departemen Cephalopoda di Museum Sejarah Alam Nasional, yang dipecat secara tidak hormat karena "obsesi yang tidak sehat pada spesimen gurita Pasifik raksasa" (yang melibatkan upaya untuk mengajarinya bermain catur dan memberinya nama panggilan "Cecil"). Dendam membara di hatinya. Ia mencuri debu Barnaby sedikit demi sedikit menggunakan drone mata-mata mini yang disamarkannya sebagai gurita mainan karet (getaran itu adalah motor rotornya yang mungil!). Tujuannya? Menganalisis partikel debu dari berbagai lokasi eksotis milik Barnaby, berharap menemukan jejak debu dari bangkai kapal "Leviathan's Locker", sebuah kapal bajak laut legendaris yang dikabarkan tenggelam bersama peti berisi telur gurita Kraken yang diawetkan – artefak yang akan memulihkan reputasinya (atau setidaknya membuatnya sangat terkenal di kalangan penggemar kriptozoologi).
+
+## Final Berbulu dan Resolusi Berserat
+
+Apa yang terjadi selanjutnya adalah adegan kejar-kejaran paling absurd dalam sejarah lorong apartemen sempit. Barnaby, bersenjatakan kemoceng antik, mencoba merebut kembali toples-toples debunya yang berharga, sementara Nyonya Higgins, dengan kelincahan mengejutkan untuk usianya, mengarahkan drone gurita berdebu itu untuk menghalangi Barnaby, sesekali meneriakkan perintah seperti "Manuver menghindar Omega-7!" atau "Aktifkan protokol kamuflase partikel!".
+
+Klimaks terjadi ketika drone gurita, dalam upaya menghindari ayunan kemoceng Barnaby, menukik terlalu rendah dan menabrak tumpukan majalah "Rajutan Ceria Edisi Musim Semi" milik Nyonya Higgins. Percikan api kecil muncul, diikuti bau ozon samar, dan drone itu jatuh ke lantai dengan bunyi *plop* yang menyedihkan.
+
+Keheningan canggung menyelimuti ruangan, hanya dipecahkan oleh suara dengungan samar dari kulkas Barnaby. Nyonya Higgins menatap drone guritanya yang rusak, lalu ke Barnaby, lalu ke keranjang rajutnya. Wajahnya melunak. "Yah," katanya sambil menghela napas. "Sepertinya rencana Kraken saya harus ditunda."
+
+Sebagai permintaan maaf, Nyonya Higgins menawarkan Barnaby syal yang baru saja selesai dirajutnya: syal panjang berwarna oranye pudar dengan pola tentakel yang rumit. Barnaby, terlalu lelah dan bingung untuk menyimpan dendam, menerimanya. Mungkin, pikirnya sambil melilitkan syal hangat itu di lehernya, sedikit debu biasa yang beterbangan di apartemen tidaklah seburuk itu. Lagipula, serat dari syal baru ini bisa menjadi awal dari koleksi yang sama sekali baru. Koleksi yang, setidaknya, tidak akan mencoba memata-matai dirinya.
+
+---
+**Illustration:** "A frantic chase scene inside a cramped, obsessively tidy apartment filled with glass jars of dust. A small, nerdy man (Barnaby) is swatting with a feather duster at a dusty orange rubber octopus toy drone flying erratically. An elderly woman (Mrs. Higgins) in a lavender kitten cardigan stands nearby, furiously manipulating a small remote control with a determined look. Dust motes dance dramatically in the air."

@@ -1,0 +1,52 @@
+# Nasib Apes Kalibrator Kutikula dan Wadah Mood
+
+## Di Mana Segalanya Dimulai (Seperti Biasa, di Tempat yang Paling Membosankan)
+
+Bambang Sumargo adalah tipe pria yang keberadaannya begitu menyatu dengan latar belakang kantor berwarna krem pudar sehingga orang sering kali tanpa sengaja meletakkan map di atas kepalanya saat ia sedang membungkuk mengambil pulpen yang jatuh. Ia bekerja sebagai akuntan junior di Perusahaan Penyedia Solusi Generik (PPSG), sebuah entitas korporat yang namanya saja sudah cukup untuk memicu kantuk massal. Hari itu, seperti 364 hari sebelumnya (tidak termasuk hari Minggu dan tanggal merah yang ia habiskan untuk mengkatalogkan koleksi tutup botolnya berdasarkan gradasi warna), dimulai dengan keabu-abuan yang monoton.
+
+Namun, ada yang berbeda. Di atas mejanya yang rapi secara neurotik, tergeletak sebuah kotak kardus coklat kusam bertuliskan "Paket Orientasi Karyawan - Tingkat Lanjut". Ini agak aneh, mengingat Bambang sudah bekerja di PPSG selama setahun penuh, sebuah periode waktu yang cukup lama untuk memahami seluk-beluk mesin fotokopi yang suka menelan kertas dan fakta bahwa kopi di pantry rasanya seperti air bekas cucian kaos kaki.
+
+Dengan kehati-hatian seorang penjinak bom yang mendekati paket mencurigakan (meskipun isinya kemungkinan besar hanya alat tulis dan mungkin voucher makan siang kedaluwarsa), Bambang membukanya. Di dalamnya, bersarang di atas serutan kertas coklat, ada dua benda: sebuah rautan pensil berbahan logam solid dengan desain geometris yang aneh dan tidak ergonomis, serta sebuah termos ramping berwarna perak buram dengan tutup yang bentuknya mengingatkan pada topi penyihir yang penyok.
+
+"Ah, paket standar," sebuah suara datar menyela lamunan Bambang tentang kemungkinan fungsi rautan yang jelas tidak muat untuk pensil standar mana pun. Itu Wati Pusponegoro dari meja seberang, seorang wanita yang berhasil mencapai tingkat senioritas hanya dengan menguasai seni terlihat sibuk sambil diam-diam menyelesaikan teka-teki silang online. "Pastikan kau mengkalibrasinya dengan benar, Bambang. Terutama yang itu," katanya, menunjuk termos dengan dagunya. "Sensitivitasnya bisa jadi masalah kalau tidak pas."
+
+Bambang hanya bisa mengangguk bingung. Mengkalibrasi termos? Apakah ini semacam metafora kantor yang rumit yang belum ia pahami? Atau mungkin Wati hanya mencoba membuatnya merasa bodoh, sebuah hobi yang tampaknya dinikmati banyak orang di PPSG.
+
+## Eksperimen Awal dengan Benda-Benda Aneh
+
+Rasa penasaran, makhluk berbahaya yang sering kali berakhir dengan jari terjepit atau kopi tumpah di keyboard, mulai menggelitik Bambang. Ia mengambil rautan pensil aneh itu. Jelas bukan untuk pensil kayu biasa. Mungkin untuk pensil tukang kayu? Atau pensil kosmetik? Atau mungkin... ia teringat sesuatu. Sensor sidik jari untuk mesin absensi di lobi terkenal sangat rewel. Mesin itu sering menolak sidik jarinya dengan bunyi "BEEP" menghina, seolah-olah jarinya adalah penyusup asing yang mencoba mencuri rahasia resep kopi pantry yang mengerikan itu.
+
+Mengingat komentar samar Wati tentang "kalibrasi", sebuah ide gila melintas di benak Bambang. Ide yang sangat tidak masuk akal sehingga mungkin saja benar di lingkungan PPSG. Dengan ragu, ia memasukkan ujung jari telunjuknya ke lubang rautan. Tidak ada pisau tajam, hanya semacam getaran lembut dan bunyi *klik* yang memuaskan, seolah-olah sesuatu telah terkunci pada tempatnya. Ia menarik jarinya. Tidak ada yang tampak berbeda, tidak ada darah, tidak ada rasa sakit. Hanya sensasi geli yang samar.
+
+Sore itu, saat pulang, mesin absensi sidik jari menyambut jarinya dengan bunyi "BEEP" ramah dan lampu hijau seketika. Untuk pertama kalinya dalam setahun. Bambang mengangkat bahu. Mungkin hanya kebetulan. Atau mungkin PPSG punya cara yang sangat aneh untuk memastikan karyawannya tidak bisa menggunakan jari palsu untuk titip absen.
+
+Esoknya, giliran termos yang menjadi subjek eksperimen. Bambang, yang merasa sedikit kesal karena harus merevisi laporan keuangan untuk ketiga kalinya (karena Pak Hartono, atasannya, tiba-tiba memutuskan bahwa warna biru langit lebih cocok untuk grafik pendapatan daripada biru laut), mengisi termos barunya dengan kopi panas dari pantry. Beberapa jam kemudian, saat ia membutuhkan dorongan kafein, ia menuang kopi itu ke cangkirnya. Aromanya aneh, sedikit asam. Dan rasanya... luar biasa pahit, dengan *aftertaste* logam yang menusuk. Lebih buruk dari biasanya. Ditambah lagi, rasa kesal yang tadi pagi sudah sedikit reda, kini kembali membara dengan intensitas yang tidak proporsional. Ia menyalahkan kualitas biji kopi PPSG yang legendaris buruknya.
+
+## Ketika Emosi Menjadi Cair
+
+Hari berikutnya membawa kejutan lain. Bambang berhasil menyelesaikan revisi laporan dan bahkan mendapat anggukan kepala singkat dari Pak Hartono, sebuah peristiwa langka yang setara dengan penampakan komet Halley di langit kantor PPSG. Merasa luar biasa ringan dan gembira (perasaan yang begitu asing baginya di jam kerja sehingga ia curiga itu adalah gejala awal flu), ia memutuskan untuk mengisi termosnya dengan air putih dingin dari dispenser.
+
+Siang harinya, saat ia meminum air itu, rasanya luar biasa segar, hampir manis, dengan sedikit sensasi geli menyenangkan di tenggorokannya. Ia merasa lebih bahagia lagi. Saat itu, Wati menghampirinya dengan wajah kusut, mengeluhkan server yang *down* tepat saat ia hampir memecahkan rekor pribadinya di game Minesweeper (kedoknya, tentu saja, adalah laporan mendesak). Melihat Wati yang stres, Bambang, dalam euforia sesaatnya, menawarkan air dari termosnya.
+
+"Wah, tumben air PPSG enak?" komentar Wati setelah meneguknya. Beberapa menit kemudian, Wati tidak hanya berhenti mengeluh, tapi ia mulai bersenandung riang sambil mengetik dengan kecepatan kilat, sesekali tertawa kecil tanpa alasan jelas. Produktivitasnya meroket, tapi matanya memancarkan kilau manik yang sedikit mengganggu.
+
+Bambang mulai menghubungkan titik-titik. Rautan yang mengkalibrasi jari untuk mesin absen. Termos yang mengubah rasa minuman dan... mempengaruhi suasana hati? Apakah Wati benar soal kalibrasi? Ia memperhatikan tutup termosnya yang berbentuk topi penyihir penyok itu. Ada semacam cincin kecil di dasarnya yang bisa diputar. Mungkin itu pengatur 'sensitivitas' yang dimaksud Wati? Sensitivitas terhadap apa? Emosi?
+
+## Ledakan Frustrasi Massal di Pesta Teh Akuntansi
+
+Teori absurd Bambang mendapat ujian terberatnya keesokan harinya. Pak Hartono, sang atasan yang kaku seperti papan setrika, menghampiri meja Bambang dengan ekspresi yang lebih masam dari biasanya. "Bambang," katanya dengan nada datar, "Termos saya sepertinya perlu di-reset. Sedang error. Boleh saya pinjam termosmu sebentar? Yang dari paket orientasi itu?"
+
+Bambang, terlalu takut untuk menolak, menyerahkan termos emosinya. Pak Hartono membawanya pergi dan kembali setengah jam kemudian, mengembalikannya tanpa komentar, meskipun raut wajahnya tampak sedikit lebih rileks, seolah beban berat baru saja terangkat dari pundaknya (atau mungkin baru saja dipindahkan ke dalam termos). Bambang tidak berani bertanya apa yang 'error' dari termos Pak Hartono atau apa yang baru saja 'disimpannya' di dalam termos miliknya.
+
+Sore itu, divisi akuntansi mengadakan acara 'Minum Teh Santai' bulanan, sebuah tradisi yang dipaksakan oleh HRD untuk meningkatkan moral, yang biasanya hanya menghasilkan percakapan canggung tentang cuaca dan noda kopi di karpet. Petaka terjadi ketika office boy, Mas Bejo, yang bertugas menyeduh teh, kehabisan air panas dan, dalam kepanikannya, menggunakan air dari termos yang ditinggalkan Pak Hartono di meja pantry – termos milik Bambang yang baru saja 'diisi' oleh frustrasi tingkat tinggi Pak Hartono setelah rapat dewan yang menegangkan.
+
+Awalnya tidak ada yang aneh. Tapi perlahan, suasana di ruangan mulai berubah. Obrolan ringan berubah menjadi perdebatan sengit tentang metode pengarsipan yang benar. Senyum sopan digantikan oleh tatapan tajam. Puncaknya adalah ketika Bu Retno dari bagian utang menuduh Pak Joko dari bagian piutang sengaja menyembunyikan stapler favoritnya. Pak Joko membalas dengan menuduh Bu Retno menggunakan kertas HVS secara boros. Dalam hitungan menit, seluruh divisi akuntansi terlibat dalam pertikaian massal yang absurd tentang hal-hal sepele, teriakan frustrasi menggema di ruangan yang biasanya senyap itu. Teh tumpah, biskuit remuk, grafik lingkaran pendapatan dilempar seperti frisbee.
+
+Di tengah kekacauan itu, Bambang berdiri terpaku, memegang cangkir tehnya yang belum tersentuh. Ia menatap termos peraknya yang kini tergeletak miring di meja pantry, tutupnya yang aneh berkilauan di bawah lampu neon. Jadi, inilah fungsi sebenarnya. Rautan itu bukan untuk mesin absen, tapi mungkin untuk 'membuka pori-pori emosional' jari. Dan termos itu... adalah wadah portabel untuk suasana hati, siap ditularkan kepada siapa saja yang kurang beruntung meminum isinya.
+
+Ia akhirnya menemukan manual PPSG setebal bantal di laci mejanya yang paling bawah. Di halaman 347, sub-bagian 12b, di antara diagram aliran data yang membingungkan dan kebijakan penggunaan penjepit kertas, tertulis: "Alat Kalibrasi Kutikula Reseptif (AKKR) dan Wadah Modulasi Emosi Portabel (WMEP) adalah perangkat standar untuk optimalisasi sinergi tim dan manajemen afeksi di lingkungan kerja dinamis."
+
+Bambang menutup manual itu perlahan. Ia lebih memilih keabu-abuan monoton daripada 'manajemen afeksi' yang melibatkan ledakan amarah massal karena teh. Keesokan harinya, ia dengan sopan menukar WMEP miliknya dengan termos plastik biasa milik Mas Bejo (yang tampak senang mendapatkan barang 'canggih'), dan menggunakan AKKR-nya sebagai pemberat kertas yang sangat efektif untuk tumpukan laporan revisi ke-empatnya. Hidup di PPSG kembali normal. Atau setidaknya, senormal mungkin, meskipun Mas Bejo belakangan ini mulai menulis puisi tentang keindahan mesin fotokopi saat mengantarkan surat.
+
+---
+**Illustration:** "A chaotic office tea party scene. Accountants in dull business attire are angrily throwing pie charts and yelling at each other over staplers. In the middle, a bewildered man in a slightly-too-tight suit stares at a peculiar metallic thermos lying on its side, its strange pointy cap gleaming ominously. Tea is spilled everywhere, emitting faint, colorful wisps resembling emotional auras. Nearby, an office boy happily sips from the thermos while writing poetry on a memo pad. The style is quirky, absurd, and slightly surreal cartoon."

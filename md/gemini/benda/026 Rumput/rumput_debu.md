@@ -1,0 +1,40 @@
+# Saga Agung Serabut Hijau dan Partikel Kelabu
+
+## Babak Awal: Arena Keheningan yang Menggoda
+
+Di hamparan luas yang dikenal sebagai Lapangan Kesunyian Absolut Reginald III—dinamai bukan karena keheningannya yang absolut, melainkan karena pendirinya, Reginald III, adalah seorang pria yang sangat, sangat membosankan sehingga kehadirannya saja bisa membuat perpustakaan terdengar seperti konser rock—sedang berlangsung acara tahunan yang paling ditunggu-tunggu oleh segelintir orang yang sangat spesifik: Kejuaraan Dunia Menatap Rumput Edisi ke-42.
+
+Kompetisi ini, jangan salah sangka, bukanlah sekadar duduk dan memandang kehijauan. Oh, tidak. Ini adalah disiplin yang membutuhkan konsentrasi setingkat biksu Zen yang mencoba mengingat di mana ia meletakkan kunci viharanya, kesabaran seorang geolog yang menunggu gunung berapi bersendawa, dan kemampuan untuk mengabaikan keberadaan hal-hal sepele seperti rasa lapar, kantuk, atau pertanyaan mendasar tentang mengapa seseorang memilih menghabiskan waktu berharganya menatap vegetasi pendek.
+
+Lapangan ini sendiri adalah sebuah mahakarya hortikultura yang disengaja membosankan. Rumputnya adalah varietas langka yang dikembangbiakkan secara khusus, *Festuca Glauca Monotonia*, terkenal karena setiap helainya identik secara genetik, warna hijaunya adalah gradasi paling netral yang bisa dibayangkan, dan pertumbuhannya terhenti pada ketinggian presisi 3,7 sentimeter. Tidak ada bunga liar, tidak ada semanggi berdaun empat, bahkan tidak ada perbedaan warna sedikit pun. Ini adalah kanvas kehijauan yang sempurna untuk ditatap.
+
+Dan kemudian, ada debunya. Ah, debu Lapangan Reginald III! Bukan sembarang debu jalanan yang kasar dan tidak beraturan. Ini adalah debu halus, nyaris puitis, dengan partikel *Silika Absurdis Major* yang memiliki kecenderungan aneh untuk mengendap dalam pola geometris yang samar jika tidak ada angin selama lebih dari 17,3 menit. Debu ini tidak mengganggu; ia melengkapi. Ia adalah yin bagi yang-nya rumput.
+
+## Babak Pertengahan: Para Titan Tatapan dan Intrik Partikel
+
+Di antara para kontestan tahun ini adalah Barnaby Witherbottom, juara bertahan tiga kali, seorang pria dengan tatapan mata sekuat laser industri dan kemampuan untuk tidak berkedip selama periode waktu yang akan membuat burung hantu merasa rendah diri. Saingan utamanya adalah Esmeralda Quibble, seorang pustakawan paruh baya yang mengklaim telah mengembangkan "Teknik Tatapan Periferal Holistik," yang memungkinkannya menyerap esensi rumput tanpa harus fokus pada satu helai pun. Ada juga Kevin, seorang pemuda yang ikut serta karena salah membaca brosur dan mengira ini adalah kompetisi menatap *lampu*. Dia tampak agak bingung tapi terlalu sopan untuk pergi.
+
+Narator kita, sebut saja dia... yah, dia tidak pernah benar-benar menyebutkan namanya, lebih suka merujuk dirinya sebagai "Pengamat Fenomena Vegetatif Tingkat Lanjut," duduk di barisan depan kontestan. Baginya, ini bukan sekadar kompetisi. Ini adalah ziarah spiritual menuju inti kehampaan yang menenangkan. "Lihatlah helai ke-87 dari kiri, baris ke-1.204," gumamnya dalam hati, "Perhatikan sudut kemiringannya yang 0,01 derajat lebih vertikal dari tetangganya. Sungguh sebuah pemberontakan halus terhadap konformitas!"
+
+Atmosfer tegang. Satu-satunya suara adalah desahan angin sesekali (yang segera dianalisis oleh beberapa kontestan untuk pola aliran udaranya) dan suara samar perut Kevin yang keroncongan. Juri, sekelompok individu berpakaian serba abu-abu yang ekspresinya lebih datar dari permukaan *Festuca Glauca Monotonia* itu sendiri, berjalan mondar-mandir dengan papan klip, menilai "intensitas tatapan," "koneksi emosional dengan substrat," dan "ketahanan terhadap godaan untuk memeriksa notifikasi ponsel."
+
+Tiba-tiba, sebuah insiden! Seekor kumbang kecil, jelas tersesat dan mungkin sedikit panik, mendarat di helai rumput tepat di depan Barnaby Witherbottom. Penonton menahan napas. Akankah sang juara bertahan goyah? Akankah fokusnya terpecah oleh intrusi fauna yang tak terduga ini? Barnaby, bagaimanapun, tidak bergerak seincipun. Matanya tetap terkunci pada cakrawala hijaunya. Kumbang itu, mungkin merasa canggung dengan tatapan intens yang tidak ditujukan padanya, merangkak pergi beberapa detik kemudian, tampak sedikit trauma.
+
+Namun, drama sesungguhnya terjadi di sektor debu. Esmeralda Quibble tiba-tiba terbatuk—bukan batuk biasa, melainkan batuk yang sarat makna dan penuh tuduhan. "Sabotase!" pekiknya, menunjuk ke arah area di depan kontestan lain, seorang pria bernama Giles Underwood, yang terkenal suka membawa semprotan anti-statis pribadi. "Dia mencoba mengganggu medan elektrostatik alami debu! Pola *Silika Absurdis Major* saya jadi kacau!"
+
+Para juri segera berkerumun, mengeluarkan kaca pembesar dan alat pengukur medan statis yang tampak sangat rumit. Perdebatan sengit pun terjadi mengenai interpretasi Peraturan Kompetisi Pasal 17, Sub-bagian C, Ayat 4a: "Gangguan yang disengaja terhadap integritas partikulat permukaan."
+
+## Babak Akhir: Pencerahan di Tengah Kehijauan dan Kelabu
+
+Sementara perdebatan tentang debu berkecamuk, narator kita mengalami momen pencerahan. Saat menatap begitu intens pada sepetak rumput dan debu di bawahnya, ia mulai memperhatikan sesuatu yang aneh. Ada pola yang sangat, sangat samar di antara helai-helai rumput, bukan dari debu, tapi dari rumput itu sendiri. Pola itu... tampak seperti... huruf?
+
+Dengan konsentrasi penuh, mengabaikan keributan di sekitarnya, ia mulai melacak polanya. Huruf demi huruf muncul dari kerapatan helai *Festuca Glauca Monotonia*. Akhirnya, sebuah pesan terungkap, tertulis dengan variasi kepadatan rumput yang nyaris tak terlihat: "RUMPUT INI DIBUAT DARI PLASTIK DAUR ULANG. TERIMA KASIH TELAH BERPARTISIPASI DALAM EKSPERIMEN PERILAKU MANUSIA KAMI. - Reginald IV (Cucu)."
+
+Narator kita terdiam. Seluruh hidupnya, atau setidaknya 42 edisi kompetisi ini, didedikasikan untuk menatap... plastik? Kebosanan yang ia kagumi, keseragaman yang ia puja, hanyalah hasil manufaktur massal? Dan debunya? Jangan-jangan itu serbuk gergaji dari pabrik sebelah?
+
+Ia memandang sekeliling. Barnaby masih menatap lurus ke depan, mungkin sudah mencapai nirwana plastiknya. Esmeralda masih berdebat sengit tentang medan statis serbuk gergaji. Kevin tertidur pulas, mungkin bermimpi tentang lampu pijar.
+
+Sebuah senyum tipis tersungging di bibir narator. Absurditas ini semua... sungguh indah. Ia bangkit perlahan, merapikan pakaiannya yang sedikit berdebu (mungkin serbuk gergaji), dan berjalan meninggalkan Lapangan Kesunyian Absolut Reginald III (atau lebih tepatnya, Pusat Eksperimen Perilaku Reginald IV). Ia tidak memenangkan trofi tahun ini, tapi ia mendapatkan sesuatu yang jauh lebih berharga: kesadaran bahwa terkadang, hal paling membosankan di dunia bisa menjadi lelucon kosmik terbaik. Dan itu, entah bagaimana, sangat melegakan. Di pintu keluar, ia melihat sebuah plakat kecil yang baru dipasang: "Toilet Berikutnya: 200 Kilometer. Semoga Perjalanan Anda Menyenangkan." Ia tertawa kecil. Setidaknya humor keluarga Reginald tetap konsisten.
+
+---
+**Illustration:** "A wide, unnervingly uniform field of perfectly identical short green grass blades under a grey sky. In the middle, several people in extremely plain grey jumpsuits are sitting rigidly, staring intently at the grass. One person (Barnaby) has laser beams coming out of his eyes focused on a single blade. Another person (Esmeralda) is dramatically pointing an accusing finger at a cloud of dust near another contestant who is sneakily holding a can of anti-static spray. A third person (Kevin) is fast asleep, drooling slightly, with a thought bubble showing a bright lightbulb. Tiny, almost invisible letters made of slightly denser grass spell out 'MADE OF PLASTIC' on the lawn. In the foreground, the narrator figure is walking away with a bemused smile, noticing a tiny signpost that reads 'Next Restroom: 200km'."

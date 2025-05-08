@@ -1,0 +1,40 @@
+# Operasi Pengangkatan Lemak Terbang
+
+## Krisis Dapur di Ketinggian Rendah
+
+Di kota metropolis yang lebih terkenal karena kemacetan parahnya ketimbang inovasi kuliner (meskipun beberapa orang bersumpah bahwa lumpia di tikungan jalan X adalah puncak evolusi gastronomi), sebuah insiden kecil namun signifikan baru saja terjadi. Insiden ini melibatkan sebotol minyak goreng, bukan sembarang minyak goreng, tetapi Minyak Goreng Sinar Mentari Abadi Edisi Platinum Super Langka (sering disingkat MGSMAEPSL oleh para penggemarnya yang sedikit berlebihan), dan sekumpulan balon udara mainan berwarna-warni yang seharusnya menghiasi pesta ulang tahun seorang bocah berusia tujuh tahun. Kombinasi kedua item ini, dalam keadaan normal, paling banter hanya akan menghasilkan lantai dapur yang licin dan anak kecil yang menangis. Namun, hari ini, kombinasi tersebut memicu rangkaian peristiwa yang akan membuat kepala departemen kepolisian setempat memijat pelipisnya lebih keras dari biasanya.
+
+Semuanya dimulai ketika Barnaby “Si Jari Lengket” Baskoro, seorang pencuri spesialis barang-barang aneh dan tidak terlalu berharga, memutuskan bahwa MGSMAEPSL adalah tiketnya menuju ketenaran (atau setidaknya cukup uang untuk membeli konsol gim terbaru). Barnaby, yang tingkat keahlian mencurinya setara dengan kemampuan seekor kungkang dalam lomba lari cepat, berhasil menyusup ke apartemen Profesor Agastya Wirawan, seorang kolektor minyak goreng eksotis yang reputasinya di kalangan penggila lemak hanya dilampaui oleh kebiasaannya memakai topi fedora di dalam ruangan.
+
+## Perspektif Pencuri Panik
+
+Barnaby berhasil menggondol botol minyak berkilauan itu. Masalahnya, alarm apartemen Profesor Agastya ternyata lebih canggih dari dugaannya – bukan sirene meraung-raung, melainkan pelepasan otomatis sekawanan lebah madu Afrika yang sangat agresif (Profesor Agastya juga seorang peternak lebah amatir). Dalam kepanikannya, Barnaby berlari keluar gedung, menabrak seorang anak kecil yang sedang memegang erat sekitar dua lusin balon udara mainan berisi helium. Dalam kekacauan berikutnya, tali balon melilit botol MGSMAEPSL yang berharga itu, dan sebelum Barnaby sempat berkedip, harta karun curiannya melayang perlahan ke angkasa, ditarik oleh kekuatan gabungan dua lusin balon karakter kartun tersenyum lebar.
+
+"Oh, tidak," gumam Barnaby, menyaksikan prospek kekayaannya menari-nari di angkasa, menjauh dengan kecepatan yang menyebalkan, sekitar kecepatan siput yang sedang tidak terburu-buru. "Ini tidak ada dalam brosur 'Menjadi Pencuri Sukses dalam 7 Hari'." Ia hanya bisa berdiri terpaku, sementara lebah-lebah Profesor Agastya mulai mendekat dengan dengungan yang terdengar sangat pribadi.
+
+## Perspektif Kolektor Merana
+
+Profesor Agastya Wirawan, setelah berhasil menenangkan lebah-lebah kesayangannya dengan semprotan air gula dan lagu keroncong lembut (lebahnya punya selera musik yang aneh), menyadari bahwa MGSMAEPSL miliknya telah raib. Kepanikan melandanya. Minyak itu bukan sembarang minyak; konon disuling dari bunga matahari yang hanya mekar sekali seabad di puncak gunung yang dijaga oleh yeti vegetarian. Harganya? Jangan ditanya. Lebih penting lagi, minyak itu adalah kunci untuk memenangkan Kompetisi Menggoreng Internasional tahunan, di mana ia berencana membuat telur mata sapi paling sempurna dalam sejarah umat manusia.
+
+Ia bergegas ke jendela, kacamatanya melorot di hidung. Matanya menangkap pemandangan surealis: sebotol minyak emas cair melayang anggun di langit, ditarik oleh pasukan balon SpongeBob dan Hello Kitty. "MINYAKKU!" teriaknya dengan suara yang bisa memecahkan kaca antipeluru. "Pencuri terkutuk! Akan kuadukan kau ke asosiasi kolektor minyak goreng sedunia!" Ia kemudian menelepon polisi, mencoba menjelaskan situasi dengan nada yang campur aduk antara kemarahan dan keputusasaan, yang membuat operator di seberang sana mengira ia sedang melaporkan invasi alien yang melibatkan karakter kartun dan peralatan dapur.
+
+## Perspektif Anak Kehilangan Harapan
+
+Sementara itu, Budi, bocah tujuh tahun pemilik balon-balon malang itu, berdiri terisak di trotoar. Pesta ulang tahunnya kini resmi hancur. Bukan hanya kue tartnya yang diinjak oleh pencuri panik tadi, tetapi balon-balon kesayangannya kini terlibat dalam kejahatan properti tingkat tinggi. "Balonku..." isaknya, menunjuk ke arah benda terbang tak dikenal yang membawa minyak goreng itu. "Mereka... mereka menculik minyak..." Seorang pejalan kaki yang baik hati menepuk pundaknya. "Jangan khawatir, Nak," katanya mencoba menghibur, "Mungkin mereka hanya ingin menggoreng sesuatu di langit." Komentar itu, tentu saja, tidak membantu sama sekali.
+
+## Senjata Makan Tuan (atau Balon)
+
+Perburuan minyak goreng terbang pun dimulai. Polisi mengerahkan satu unit patroli yang terdiri dari dua petugas yang lebih terbiasa menangani kucing tersangkut di pohon daripada aset kuliner yang melayang. Barnaby, setelah berhasil lolos dari kejaran lebah (dengan mengorbankan sebelah sepatunya), mencoba mengejar balon-balon itu dengan sepeda sewaan. Profesor Agastya, dengan topi fedoranya, memutuskan untuk menggunakan drone pengantar paket miliknya (yang biasanya ia gunakan untuk mengirim sampel minyak ke sesama kolektor) untuk mencegat botol MGSMAEPSL.
+
+Namun, ada satu detail kecil yang terlewat oleh semua orang, kecuali mungkin Budi, yang terlalu sibuk menangis untuk menyadarinya. Balon-balon itu bukan balon helium biasa. Itu adalah balon "Helium Plus Super Terbang" edisi terbatas, hadiah dari pamannya yang bekerja di sebuah laboratorium penelitian aeronautika eksperimental. Balon-balon ini dirancang untuk mencapai ketinggian yang tidak biasa dan memiliki daya angkat sedikit lebih kuat dari balon standar. (Ini adalah detail yang tertera di kemasan dengan huruf sangat kecil, tepat di bawah peringatan "Jangan diisi dengan minyak goreng dan diterbangkan").
+
+Efeknya? MGSMAEPSL yang berharga itu, alih-alih melayang datar atau turun perlahan, justru terus naik. Dan naik. Dan naik. Melewati atap gedung-gedung pencakar langit, menuju lapisan atmosfer yang lebih tipis. Drone Profesor Agastya kehabisan baterai. Sepeda Barnaby tidak memiliki sayap. Petugas polisi hanya bisa mendongak dan membuat laporan yang sangat membingungkan.
+
+## Epilog Berminyak
+
+Beberapa jam kemudian, botol MGSMAEPSL, yang kini beku karena suhu ekstrem di ketinggian, akhirnya pecah akibat tekanan. Minyak goreng super langka itu menghujani sebagian kecil kota dalam bentuk gerimis emas beku yang aneh. Beberapa tetes mendarat di atas mobil patroli polisi, membuatnya berkilau secara tidak wajar. Beberapa mengenai topi fedora Profesor Agastya, memberinya kilau rambut yang tidak pernah ia inginkan. Beberapa lagi jatuh di dekat Barnaby, yang kini sedang diinterogasi oleh polisi lain mengenai sepatu yang hilang dan bau madu yang aneh.
+
+Budi, sang bocah, akhirnya berhenti menangis ketika seorang petugas memberinya balon pengganti berbentuk anjing dari sisa balon barang bukti kasus lain. Ia tidak pernah mendapatkan kembali balon SpongeBob-nya, tetapi setidaknya ia punya cerita paling aneh untuk diceritakan di sekolah. Dan di suatu tempat di orbit rendah Bumi, pecahan balon "Helium Plus Super Terbang" kini menjadi sampah antariksa terbaru, saksi bisu dari salah satu pencurian paling absurd dalam sejarah kuliner dan aeronautika mainan. Profesor Agastya tidak pernah memenangkan Kompetisi Menggoreng Internasional tahun itu, tetapi ia berhasil menciptakan hidangan baru: telur mata sapi dengan taburan debu bintang beku (yang sebenarnya adalah MGSMAEPSL yang jatuh kembali ke Bumi). Rasanya? Agak mengecewakan, sejujurnya.
+
+---
+**Illustration:** "A comical scene depicting a single, ornate bottle of golden cooking oil tied to a large, colorful bunch of cartoon character toy balloons (SpongeBob, Hello Kitty) floating precariously high above a bustling cityscape. Below, a panicked thief on a bicycle, an eccentric professor in a fedora shaking his fist, and two bewildered police officers look up in disbelief. The overall style should be absurd and whimsical, reminiscent of cartoonish chaos."

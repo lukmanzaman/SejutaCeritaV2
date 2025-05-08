@@ -1,0 +1,52 @@
+# Batang Hijau Penentu Nasib Korporat
+
+## Pengabdian di Lantai Tiga Belas Setengah
+
+Nama saya Budi Santoso, meskipun catatan resmi perusahaan kadang salah ketik menjadi Budi Sentosa, Badi Sentoso, atau bahkan, pada satu kesempatan yang sangat membingungkan, 'Aset Tidak Bergerak - Divisi Perkantoran'. Saya adalah Anak Magang. Bukan sembarang anak magang, tentu saja. Saya ditempatkan di Departemen Optimalisasi Aroma Korporat, atau DOAK, sebuah unit kerja yang keberadaannya sering kali hanya diketahui melalui bisik-bisik samar di dekat mesin fotokopi atau ketika seseorang secara tidak sengaja menekan tombol lift yang salah dan berakhir di lantai tiga belas setengah – lantai yang secara arsitektural seharusnya tidak ada, tapi toh tetap ada, lengkap dengan pot-pot tanaman yang tampak mencurigakan.
+
+DOAK dipimpin oleh Ibu Ratna Berkilau. Nama belakangnya memang 'Berkilau', bukan metafora. Ada semacam kilauan halus permanen di sekitar rambutnya yang selalu tertata rapi, mungkin efek samping dari salah satu eksperimen awal departemen ini. Beliau adalah sosok visioner, menurut brosur internal yang saya temukan terselip di antara manual penggunaan alat pemadam api ringan. Visi beliau? Menciptakan lingkungan kerja yang harmonis melalui manipulasi aroma sub-liminal. Atau, dalam bahasa yang lebih saya pahami setelah minggu pertama: membuat kantor wangi dengan cara yang aneh.
+
+Tugas magang utama saya terdengar sederhana: merawat Proyek Seledri Harmonis. Ini bukan sekadar menanam seledri di pot. Oh, tidak. Ini adalah *Seledri Harmonis*, varietas *Apium graveolens var. Corporatum Serenity*, hasil rekayasa genetika bertahun-tahun untuk memancarkan frekuensi aroma yang, menurut grafik pai kompleks di presentasi Ibu Ratna, dapat meningkatkan produktivitas sebesar 0.007% dan mengurangi keinginan karyawan untuk melempar monitor ke luar jendela sebesar 0.012%. Angka-angka ini, saya yakinkan diri saya, sangat signifikan dalam skala besar sebuah perusahaan multinasional seperti PT Gemilang Abadi Jaya Sentosa Makmur Sejahtera (nama yang tampaknya dirancang untuk menghabiskan seluruh tinta dalam satu formulir).
+
+Lokasi proyek ini ada di sudut ruangan Ibu Ratna, sebuah area yang diterangi lampu neon ungu redup dan selalu terdengar dengungan frekuensi rendah yang membuat gigi geraham saya sedikit bergetar. Ada tiga pot seledri di sana, masing-masing diberi label Alfa, Beta, dan Gamma. Tugas saya: menyiram, memberi pupuk (formula rahasia yang baunya seperti kaus kaki basah dan ambisi yang terlupakan), dan mencatat "perkembangan vibrasi"-nya setiap jam dalam sebuah buku log tebal. Saya tidak begitu yakin apa itu 'vibrasi', tapi saya rajin menulis "Tampak stabil" atau "Terlihat sedikit lebih hijau dari jam lalu" dengan tulisan tangan terbaik saya.
+
+## Filosofi Krispi dan Cairan Berkafein
+
+Ibu Ratna sering memberi saya petuah-petuah filosofis saat saya sedang mengelap daun seledri dengan kain mikrofiber khusus (juga berwarna ungu). "Budi," katanya suatu pagi, sambil menatap Seledri Beta dengan intensitas yang biasanya hanya diperuntukkan bagi laporan keuangan akhir tahun, "kau harus memahami *jiwa krispi* dari batang ini. Kekuatan ada dalam kerenyahannya, dalam ketegasannya menolak layu. Begitulah seharusnya semangat korporat kita."
+
+Saya mengangguk khidmat, mencoba merasakan 'jiwa krispi' itu sambil bertanya-tanya apakah seledri bisa mendengar. Pikiran itu segera saya tepis; tentu saja bisa, ini kan *Seledri Harmonis*.
+
+Suatu Selasa sore yang lembap, terjadi sebuah insiden kecil yang mungkin, atau mungkin tidak, memiliki konsekuensi signifikan. Saya sedang berusaha mencapai tingkat kekrispian optimal pada Seledri Gamma ketika Pak Joko, petugas kebersihan yang memiliki kebiasaan berjalan tanpa suara dan muncul tiba-tiba seperti ninja berjubah biru, menyenggol meja kecil tempat saya meletakkan peralatan siram. Sebuah kaleng minuman energi berwarna neon oranye yang entah bagaimana bisa ada di troli Pak Joko ("Bonus dari vendor pembersih lantai," gumamnya sebelum menghilang lagi) terguling dan isinya – cairan berbuih yang berbau seperti campuran buah beri sintetis dan keputusasaan Senin pagi – tumpah langsung ke dalam pot Seledri Gamma.
+
+Panik sesaat melanda saya. Formula pupuk rahasia saja sudah cukup aneh, apalagi ditambah minuman berkafein tinggi dengan kadar gula yang bisa membuat seekor tupai berlari menembus dinding bata. Saya segera membersihkan kekacauan itu, menyiram Seledri Gamma dengan air biasa untuk 'menetralkan', dan memutuskan untuk tidak mencatat insiden ini di buku log. 'Terlihat sedikit lebih berkilau dari jam lalu', tulis saya, berharap itu cukup deskriptif tanpa menimbulkan kecurigaan. Lagi pula, siapa yang akan tahu? Itu hanya seledri, kan? Meskipun seledri yang harmonis.
+
+## Kepanikan Stapler dan Aroma yang Mengintai
+
+Beberapa hari kemudian, insiden minuman energi itu hampir terlupakan, tergantikan oleh kepanikan yang jauh lebih nyata dan mendesak: saya salah mengirim email memo tentang prosedur baru permintaan *stapler* ke seluruh daftar kontak perusahaan, termasuk CEO dan dewan direksi. Email itu seharusnya hanya untuk departemen HRD. Akibatnya, saya menghabiskan dua hari penuh menjawab pertanyaan bingung dari manajer cabang di Papua Nugini tentang mengapa mereka perlu mengisi formulir rangkap tiga untuk sebuah *stapler*.
+
+Peristiwa *Staplergate*, begitu saya menyebutnya dalam hati, membuat saya diawasi lebih ketat. Ibu Ratna mulai memeriksa buku log seledri saya dua kali sehari. Ini bagus untuk mengalihkan perhatian dari Seledri Gamma, yang mulai menunjukkan perilaku aneh. Batangnya tumbuh lebih cepat dari Alfa dan Beta, warnanya menjadi hijau yang hampir tidak wajar, dan daunnya tampak... berdenyut? Mungkin itu hanya efek lampu ungu dan kurang tidur akibat mimpi buruk tentang *stapler* raksasa yang mengejar saya.
+
+Namun, ada satu hal yang tidak bisa saya abaikan: aroma aneh mulai tercium samar-samar di sekitar lantai tiga belas setengah. Bukan aroma seledri yang menenangkan seperti biasanya. Ini lebih seperti... campuran rumput yang baru dipotong, ozon setelah badai petir, dan sedikit bau roti panggang yang gosong. Anehnya, aroma itu membuat saya merasa sangat optimistis dan sedikit pusing. Saya berasumsi ini adalah fase baru dari Proyek Seledri Harmonis, sebuah terobosan yang akan membuat Ibu Ratna bangga. Saya bahkan menulis di log: "Aroma baru terdeteksi. Efek: Peningkatan optimisme subjektif sebesar 15% (estimasi pribadi)."
+
+## Simfoni Hiruk Pikuk di Ruang Rapat Akuntan
+
+Hari Presentasi Anggaran Tahunan adalah hari paling menegangkan di PT Gemilang Abadi Jaya Sentosa Makmur Sejahtera. Semua departemen berlomba meyakinkan Komite Anggaran bahwa merekalah yang paling pantas mendapatkan dana lebih besar. DOAK, seperti biasa, dijadwalkan paling akhir, sebuah tanda halus bahwa mereka dianggap tidak lebih penting dari mesin penjual otomatis di lobi.
+
+Saya ditugaskan membawa Seledri Gamma sebagai 'alat peraga visual' untuk presentasi Ibu Ratna. Saat kami berjalan menuju ruang rapat utama di lantai dua puluh (yang untungnya benar-benar ada), aroma aneh dari Seledri Gamma semakin kuat. Orang-orang yang kami lewati di koridor tiba-tiba berhenti, tersenyum lebar tanpa alasan, lalu mulai berbicara sangat cepat tentang ide-ide bisnis revolusioner seperti 'kaus kaki yang bisa menyeduh kopi' atau 'layanan antar awan'.
+
+Di dalam ruang rapat, suasana tegang. Para akuntan dari Komite Anggaran duduk dengan wajah kaku, jelas lelah setelah mendengarkan presentasi Departemen Pemasaran tentang kampanye viral menggunakan hamster berkostum. Ibu Ratna memulai presentasinya dengan tenang, menjelaskan tentang 'paradigma baru sinergi olfaktori'. Saat itulah Seledri Gamma, yang saya letakkan di tengah meja, mulai benar-benar 'beraksi'.
+
+Aroma tajam – kini lebih mirip campuran mint, bensin berkualitas tinggi, dan kebahagiaan murni – menyebar cepat ke seluruh ruangan. Dalam hitungan detik, kekakuan para akuntan mencair. Ketua Komite, seorang pria paruh baya yang terkenal hanya bisa tersenyum saat melihat angka nol bertambah di laporan laba rugi, tiba-tiba melompat ke atas meja dan mulai mendeklarasikan puisinya tentang keindahan neraca saldo. Akuntan lain mulai berdebat dengan penuh semangat tentang apakah debit harus ditulis dengan tinta biru langit atau biru laut untuk 'menangkap esensi fiskal'. Sekretaris komite mulai menyanyikan lagu tema serial TV tahun 80-an dengan sangat merdu. Kekacauan total, tapi kekacauan yang anehnya... ceria.
+
+## Sebuah Kesimpulan yang Mungkin Sedikit Meleset
+
+Presentasi Ibu Ratna berakhir dengan tepuk tangan paling meriah dalam sejarah rapat anggaran perusahaan, meskipun tidak ada yang benar-benar mendengarkan isinya. Komite Anggaran, dalam kondisi euforia kolektif, menyetujui seluruh proposal anggaran DOAK, bahkan menambahkan bonus untuk 'riset aroma inovatif'.
+
+Dalam perjalanan kembali ke lantai tiga belas setengah, saya merasa sangat bangga. Jelas sekali, Proyek Seledri Harmonis telah mencapai tingkat keberhasilan yang tak terbayangkan. Saya, Budi Santoso, anak magang biasa, telah berkontribusi pada peningkatan moral (dan mungkin sedikit kegilaan temporer) seluruh jajaran Komite Anggaran. Mungkin saya akan segera diangkat menjadi karyawan tetap, bahkan mungkin mendapatkan *stapler* pribadi tanpa perlu mengisi formulir.
+
+Ibu Ratna Berkilau hanya tersenyum misterius, kilauan di rambutnya tampak lebih terang dari biasanya. "Sudah kubilang, Budi," katanya lembut, sambil menepuk Seledri Gamma yang kini sedikit layu tapi masih menebarkan aroma aneh. "Jiwa krispi. Itu kuncinya."
+
+Saya tidak sepenuhnya yakin apa yang baru saja terjadi, atau mengapa Pak Joko tiba-tiba muncul menawarkan pijat bahu gratis kepada semua orang di lift. Tapi satu hal yang pasti, hari itu adalah hari yang sangat produktif. Setidaknya, begitulah yang saya catat di buku log.
+
+---
+**Illustration:** "An absurdly cheerful corporate budget meeting gone wild. Accountants in suits are dancing on the table, one is reciting poetry dramatically, another sings into a stapler like a microphone. In the center of the table sits a single, unnaturally vibrant green celery stalk in a pot, emitting faint colourful scent waves. A nervous intern in the corner looks on with bewildered pride, holding a logbook. The scene is chaotic yet oddly optimistic, bathed in soft purple neon light."

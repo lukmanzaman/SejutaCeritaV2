@@ -1,0 +1,48 @@
+# Dekorasi Derajat Absurditas Tertinggi
+
+### Tentang Obsesi Batu dan Kilau Keju
+
+Dunia desain interior, bagi mereka yang tidak berkecimpung di dalamnya, mungkin tampak seperti sekumpulan orang yang terlalu serius membahas warna krem mana yang paling "menenangkan jiwa" atau tekstur sofa mana yang paling efektif untuk "percakapan mendalam". Namun, bagi kami, para praktisi seni penataan ruang yang tercerahkan (atau setidaknya berpura-pura tercerahkan), ini adalah medan pertempuran ide, palagan estetika, dan terkadang, arena pertarungan memperebutkan satu-satunya gulungan wallpaper motif alpaka langka yang tersisa di planet ini. Nama saya Barnaby Puddlewick, dan saya berada di garis depan revolusi dekoratif ini. Proyek terbaru saya? Mendekorasi ulang mansion Nyonya Esmeralda Fitzwilliam III dengan dua material yang sedang menjadi buah bibir di kalangan elite berduit: Marmer Aurora Borealis dan Emas Sepuhan Rasa Keju. Ya, Anda tidak salah baca. Keju.
+
+Nyonya Fitzwilliam adalah tipe klien yang membuat desainer lain gemetar ketakutan di sepatu bot kulit Italia mereka. Dompetnya setebal kamus Oxford edisi lengkap, seleranya berubah secepat mode remaja TikTok, dan permintaannya sering kali terdengar seperti sesuatu yang dibisikkan oleh peri mabuk di telinganya. Tapi bagi saya, dia adalah kanvas. Kanvas besar yang dilapisi uang. Dan tantangan terbarunya adalah yang paling ambisius: mengubah ruang tamunya yang sudah mewah menjadi sesuatu yang "benar-benar menangkap esensi fana dari kebahagiaan sesaat, tetapi dengan kilau abadi... dan sedikit rasa cheddar."
+
+Marmer Aurora Borealis, menurut brosur digital yang dikirimkan oleh pemasok tunggal kami, Pak Joko "Glitter" Santoso, bukanlah marmer biasa. Batu ini konon ditambang dari lapisan terdalam kerak bumi di lokasi yang dirahasiakan (kemungkinan besar di belakang supermarket lokal Pak Joko, tapi siapa saya untuk bertanya?). Keunikannya terletak pada kemampuannya untuk berubah warna mengikuti *mood* emosional orang yang berada di dekatnya. Bayangkan: dinding yang memerah padam saat Anda marah karena kehilangan remote TV, atau berubah menjadi biru lembut saat Anda merasa damai setelah berhasil merakit furnitur IKEA tanpa sisa baut. Revolusioner!
+
+Sementara itu, Emas Sepuhan Rasa Keju adalah puncak inovasi metalurgi (atau mungkin, keju-logi?). Pak Joko mengklaim ini adalah emas 24 karat asli yang melalui proses alkimia rahasia, memberinya aroma dan—jika Anda cukup berani menjilatnya—rasa keju cheddar tua yang tajam. "Sangat cocok untuk list plafon, gagang pintu, atau bahkan sebagai lapisan pada patung anjing bulldog kesayangan Nyonya," jelas Pak Joko melalui pesan suara yang kualitasnya seperti direkam di dalam mesin cuci yang sedang berputar.
+
+### Proses Kreatif (atau Kekacauan Terkontrol)
+
+Mendapatkan bahan-bahan ini adalah petualangan tersendiri. Pak Joko hanya bisa dihubungi antara pukul 02:17 dan 02:23 dini hari pada hari Selasa ketiga setiap bulan ganjil. Pengiriman marmer datang dalam peti kayu besar yang diangkut oleh tiga pria bertopi fedora yang menolak berbicara dan hanya berkomunikasi melalui kedipan mata Morse. Emas sepuhan tiba dalam kaleng cat bekas, disegel dengan lak dan cap jempol Pak Joko sendiri.
+
+Pemasangan marmer adalah mimpi buruk logistik dan psikologis. Para tukang, yang biasanya tangguh menghadapi debu dan semen, kini harus bekerja sambil menjaga *mood* mereka tetap stabil. Satu argumen kecil tentang siapa yang giliran membeli kopi bisa membuat seluruh panel dinding berubah menjadi warna ungu kecokelatan yang mengerikan, warna yang menurut Nyonya Fitzwilliam "mengingatkannya pada brokoli basi." Kami mencoba berbagai metode: memutar musik relaksasi, sesi meditasi wajib sebelum mulai bekerja, bahkan menyewa seekor kucing terapi bernama Muffin untuk berkeliaran di lokasi. Hasilnya? Dinding yang warnanya berubah-ubah seperti lampu disko yang sedang rusak.
+
+Aplikasi emas sepuhan juga tidak kalah rumit. Instruksi Pak Joko sangat spesifik: "Aplikasikan hanya saat Merkurius sedang *retrograde*, menggunakan kuas bulu flamingo asli (sintetis tidak akan bekerja!), sambil bersenandung lagu tema serial TV tahun 80-an." Mencari bulu flamingo asli di tengah kota metropolitan bukanlah tugas mudah. Saya akhirnya berhasil mendapatkannya dari seorang kolektor eksentrik yang bersedia menukarnya dengan tiga buah bola lampu antik dan janji untuk tidak bertanya mengapa bulu itu sedikit berbau ikan. Dan ya, saya dan tim harus bergantian bersenandung lagu "MacGyver" selama berjam-jam. Aroma keju yang tajam memenuhi ruangan, membuat kami semua sedikit pusing dan sangat ingin makan keripik jagung.
+
+Nyonya Fitzwilliam, tentu saja, tidak membuat segalanya lebih mudah. Setiap kali dia berkunjung, marmer akan berubah warna secara dramatis. Suatu hari, dindingnya berwarna hijau limau cerah saat dia memuji pilihan tirai saya. Keesokan harinya, berubah menjadi abu-abu suram saat dia mengeluh bahwa emas sepuhannya "kurang terasa *vintage* Cheddar, lebih seperti keju lembaran murahan." Dia kemudian meminta emasnya dimodifikasi agar memiliki sedikit *aftertaste* acar bawang. Pak Joko, ketika saya sampaikan permintaan ini, hanya menjawab dengan emoji mengangkat bahu dan gambar seekor hamster yang sedang tersenyum.
+
+### Penyingkapan yang Agak Mengecewakan (dan Berbau Jeli)
+
+Kecurigaan saya mulai tumbuh. Marmer yang bereaksi terhadap emosi? Emas yang berbau (dan konon terasa) seperti keju? Bulu flamingo asli? Ini semua terasa... janggal. Bahkan untuk standar Nyonya Fitzwilliam yang sudah luar biasa janggal. Puncaknya adalah ketika salah satu panel marmer, setelah tidak sengaja tersiram kopi panas oleh seorang tukang yang panik, mulai mengeluarkan aroma samar buah beri dan sedikit lengket saat disentuh.
+
+Didorong oleh rasa ingin tahu profesional (dan sedikit keputusasaan), saya memutuskan untuk melakukan investigasi kecil-kecilan. Analisis laboratorium independen (yang saya lakukan di dapur saya sendiri menggunakan mikroskop mainan anak saya dan beberapa reagen kimia dari kotak pembersih kamar mandi) terhadap sampel marmer menunjukkan komposisi yang aneh: sebagian besar gelatin, gula, pewarna makanan E133, dan sesuatu yang diidentifikasi sebagai "esensi buah beri sintetis." Itu bukan batu. Itu permen jeli raksasa yang mengeras!
+
+Konfrontasi dengan Pak Joko tidak berjalan seperti di film-film detektif. Tidak ada pengakuan dramatis di bawah lampu sorot. Saya menemukannya di gudang belakang supermarketnya, sedang sibuk mengemas ulang permen jeli warna-warni ke dalam kotak berlabel "Batu Akik Keberuntungan Lunar."
+
+"Ah, Barnaby!" sapanya riang, tanpa sedikit pun rasa bersalah. "Sudah coba marmer rasa baru? Jeruk Nipis Psikedelik?"
+
+Setelah sedikit desakan (dan ancaman akan melaporkannya ke asosiasi pedagang permen jeli independen), Pak Joko akhirnya mengaku. "Marmer Aurora Borealis" adalah produk gagal dari lini permen jeli eksperimentalnya. Warnanya memang berubah-ubah, bukan karena emosi, tapi karena reaksi kimia yang tidak stabil terhadap suhu dan kelembaban udara. Semakin panas atau lembab (seperti saat ada orang marah atau berkeringat karena panik), warnanya berubah lebih cepat. Dan "Emas Sepuhan Rasa Keju"? Cat tembok biasa yang dicampur perasa keju sintetis kualitas rendah yang biasanya digunakan untuk mainan kunyah hamster. "Hamster menyukainya!" tambahnya, seolah itu adalah pembelaan yang valid.
+
+### Kebenaran yang Lebih Absurd dari Fiksi
+
+Saya kembali ke mansion Nyonya Fitzwilliam, siap menyampaikan berita buruk ini, membayangkan kemarahannya yang epik (dan kemungkinan perubahan warna dinding menjadi hitam legam). Namun, yang saya temui adalah Nyonya Fitzwilliam yang sedang duduk santai di sofa, menyesap teh dari cangkir emas (yang untungnya tidak berbau keju), sambil tersenyum penuh arti.
+
+"Sudah tahu, Barnaby?" tanyanya tenang, sebelum saya sempat membuka mulut.
+
+Ternyata, Nyonya Fitzwilliam tahu segalanya sejak awal. Dia adalah investor rahasia di balik bisnis permen jeli Pak Joko yang gagal. Seluruh proyek ini adalah eksperimen sosialnya. Dia ingin melihat seberapa jauh dunia desain (dan saya khususnya) bersedia mengikuti tren paling absurd sekalipun demi gengsi dan uang. Dia bosan dengan kemewahan konvensional. Dia ingin sesuatu yang... konyol.
+
+"Kau tahu, Barnaby," katanya sambil menepuk-nepuk sofa berlapis beludru (yang asli), "kadang-kadang, hal paling mewah di dunia ini adalah tawa yang bagus. Dan melihat wajahmu saat mencoba membuat dinding jeli itu bahagia... sungguh tak ternilai."
+
+Saya berdiri di sana, di tengah ruang tamu yang sebagian dindingnya adalah permen jeli raksasa dan list plafonnya berbau seperti camilan hewan pengerat, merasa campuran antara dipermalukan, marah, dan anehnya... terhibur. Dunia desain interior memang lebih aneh dari yang saya kira. Mungkin sudah saatnya untuk sesuatu yang baru. Sesuatu yang jujur. Mungkin... wallpaper dari kertas koran bekas? Atau furnitur dari kardus? Ide-ide mulai bermunculan. Nyonya Fitzwilliam, melihat percikan di mata saya, tersenyum lebih lebar. "Aku suka arah pemikiranmu, Barnaby. Aku akan mendanainya."
+
+---
+**Illustration:** "A lavish living room where walls made of swirling, brightly colored, slightly translucent jelly (labeled 'Aurora Borealis Marble') are being awkwardly installed by confused workers in hard hats. In the foreground, a very serious-looking interior designer (Barnaby) is carefully applying gold paint that smells faintly of cheese (indicated by cartoonish stink lines) to a doorknob using a pink flamingo feather, while a wealthy woman (Nyonya Fitzwilliam) watches with amusement from a velvet armchair, sipping tea."

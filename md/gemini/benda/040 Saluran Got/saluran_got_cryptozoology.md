@@ -1,0 +1,42 @@
+# Makhluk Misterius di Gorong-Gorong Keuangan
+
+## Sebuah Kehidupan yang Kurang Lebih Berair
+
+Barnaby Buttercup, seorang pria yang namanya terdengar seperti perpaduan antara sereal sarapan dan bunga liar yang terlalu antusias, menjalani kehidupan yang sebagian besar dihabiskan untuk memikirkan dua hal: makhluk-makhluk yang secara ilmiah belum terbukti keberadaannya, dan saluran pembuangan kota yang secara ilmiah *sangat* terbukti keberadaannya, terutama saat hujan deras. Pekerjaan resminya adalah Asisten Junior Koordinator Pemetaan Aliran Limbah Perkotaan, sebuah jabatan yang diciptakan lebih karena kebutuhan birokrasi untuk memiliki bagan organisasi yang tampak sibuk daripada kebutuhan nyata akan pemetaan aliran limbah. Sebagian besar waktunya dihabiskan untuk memastikan bahwa warna biru pada peta digital yang mewakili air kotor tidak terlalu mirip dengan warna biru yang mewakili air bersih, sebuah tugas yang secara mengejutkan rumit dan seringkali menjadi sumber perdebatan sengit di rapat mingguan.
+
+Namun, di luar jam kerja (dan seringkali di dalamnya, tersembunyi di balik tabulasi data curah hujan), Barnaby adalah seorang cryptozoologist amatir yang berdedikasi. Ia percaya bahwa dunia ini penuh dengan keajaiban tersembunyi, dan tempat terbaik untuk menemukannya bukanlah hutan Amazon atau palung Mariana, melainkan sistem gorong-gorong kota yang lembap dan berbau aneh. Teorinya, yang ia kembangkan setelah membaca brosur pariwisata yang salah cetak dan tiga artikel Wikipedia yang saling bertentangan, adalah bahwa evolusi di bawah tanah berjalan dengan kecepatan yang berbeda, menghasilkan fauna yang sama sekali tidak terduga. Rekan-rekannya di kantor menganggap hobinya ini sebagai bentuk kegilaan ringan yang tidak berbahaya, seperti mengoleksi tutup botol atau percaya pada politisi.
+
+## Penemuan yang Licin dan Mencurigakan
+
+Suatu Selasa pagi yang kelabu, ketika Barnaby sedang menatap grafik fluktuasi pH air limbah dengan tingkat ketertarikan yang mendekati nol, sebuah laporan masuk dari tim lapangan. Laporan tersebut, yang ditulis dengan gaya bahasa campuran antara jargon teknis dan keluhan pribadi tentang kopi kantor, menyebutkan adanya "deposit biologis tak teridentifikasi bertekstur gelatin" di Sektor 7-Gamma, sebuah bagian dari sistem gorong-gorong yang terkenal karena sering menelan sepatu bot petugas.
+
+Hati Barnaby berdebar. Ini dia. Bukti yang selama ini ia tunggu. "Deposit biologis tak teridentifikasi bertekstur gelatin" adalah cara birokratis yang membosankan untuk mengatakan "lendir monster". Ia segera mengajukan izin untuk melakukan "inspeksi mendalam terjadwal non-rutin" ke Sektor 7-Gamma, menggunakan formulir 87B/rev.4, yang secara spesifik dirancang untuk permintaan yang kemungkinan besar akan ditolak. Anehnya, izin itu disetujui dalam waktu lima menit, kemungkinan karena petugas yang berwenang sedang sibuk mencoba mencari tahu cara kerja mesin kopi baru yang lebih mirip panel kontrol pesawat ruang angkasa daripada alat pembuat minuman.
+
+Berbekal senter yang baterainya meragukan, jaring kupu-kupu yang ia pinjam dari keponakannya, dan sebotol semprotan anti-serangga yang lebih efektif untuk menambah aroma jeruk pada udara daripada mengusir makhluk hidup, Barnaby turun ke perut kota. Sektor 7-Gamma menyambutnya dengan simfoni tetesan air, gema langkah kakinya sendiri, dan aroma yang Barnaby deskripsikan dalam catatannya sebagai "campuran antara kaus kaki basah, keju basi, dan ambisi yang gagal".
+
+Di sana, menempel di dinding beton yang lembap, adalah deposit itu. Gumpalan berwarna kehijauan pucat, berkilauan samar di bawah cahaya senternya, dan memang, sangat berlendir. Ukurannya sebesar bola voli pantai yang kempes. Barnaby mengambil sampel dengan hati-hati menggunakan spatula kue yang ia bawa untuk keadaan darurat seperti ini. Saat ia memasukkan sampel ke dalam wadah plastik bekas selai kacang, ia mendengar suara. Suara gesekan basah, seperti seseorang mencoba menyeret kasur air menuruni tangga yang dilapisi karpet tebal. Suara itu datang dari tikungan gorong-gorong di depan.
+
+## Spesies Baru atau Pipa Bocor?
+
+Dengan jantung berdegup kencang (atau mungkin hanya efek kafein berlebih), Barnaby mengendap-endap maju. Cahaya senternya menari-nari di dinding yang melengkung. Suara gesekan itu semakin keras, diselingi bunyi *plop* lembut sesekali. Ia membelok, siap menghadapi makhluk purba yang bangkit dari kedalaman bumi, atau setidaknya seekor tikus yang sangat besar.
+
+Yang ia temukan bukanlah monster bergigi tajam atau reptil raksasa. Di tengah gorong-gorong, duduk dengan tenang di genangan air setinggi mata kaki, adalah sesuatu yang tampak seperti persilangan antara siput laut raksasa dan mesin fotokopi bekas. Makhluk itu berdenyut lembut, tubuhnya yang tembus pandang berwarna hijau pucat memancarkan cahaya redup. Ia tidak memiliki mata, mulut, atau fitur wajah yang jelas, hanya serangkaian tentakel pendek berlendir yang bergerak lamban, tampak sedang... menyortir sesuatu.
+
+Di sekitar makhluk itu tersebar koin-koin receh, tutup botol, beberapa kunci yang tampak kesepian, dan anehnya, beberapa kartu grafis komputer kelas atas. Tentakel-tentakel makhluk itu dengan cermat memilah-milah barang-barang ini, menumpuk koin berdasarkan denominasi, mengelompokkan tutup botol berdasarkan merek minuman, dan menempatkan kartu grafis dalam urutan nomor seri. Suara *plop* yang didengar Barnaby adalah saat makhluk itu menjatuhkan koin Rp100 ke tumpukan yang benar.
+
+Barnaby terpana. Ini bukan *Cryptos Lamia Aquatica* yang ganas seperti teorinya. Ini lebih mirip... petugas arsip bawah tanah yang obsesif-kompulsif. Ia teringat pada Pak Hardiman dari bagian akuntansi, yang memiliki kebiasaan serupa dalam menyusun klip kertas berdasarkan warnanya.
+
+Tiba-tiba, sesosok bayangan muncul dari arah berlawanan. Itu adalah Pak Bejo, petugas pemeliharaan senior yang telah bekerja di gorong-gorong selama tiga puluh tahun dan memiliki pandangan filosofis yang suram tentang keberadaan. "Oh, itu si Kumpul," kata Pak Bejo datar, sambil menyinari makhluk itu dengan senternya yang jauh lebih terang. "Dia tidak berbahaya. Sedikit aneh, memang. Suka sekali mengumpulkan barang."
+
+"Si... Kumpul?" tanya Barnaby, masih mencoba memproses pemandangan di depannya.
+
+"Ya. Muncul beberapa tahun lalu. Kami biarkan saja, dia cukup membantu menjaga area ini bebas dari sampah logam kecil. Pernah mencoba memberinya nama ilmiah, tapi formulir 112C tentang penamaan fauna non-terestrial subterania sangat membingungkan. Jadi, kami panggil saja dia Kumpul," jelas Pak Bejo, seolah menjelaskan keberadaan makhluk bioluminesen penyortir sampah di gorong-gorong adalah hal paling wajar di dunia. Ia menunjuk ke arah sampel lendir di tangan Barnaby. "Ah, kau menemukan salah satu 'deposit'-nya. Dia sering meninggalkan itu kalau terlalu bersemangat menemukan koin edisi terbatas."
+
+Barnaby menatap sampel di tangannya, lalu ke arah Kumpul yang kini sedang teliti membersihkan debu dari sebuah kartu grafis Nvidia seri terbaru menggunakan salah satu tentakelnya. Cryptozoology ternyata jauh lebih aneh dan, terus terang, lebih terorganisir daripada yang ia bayangkan.
+
+"Ngomong-ngomong," tambah Pak Bejo, "deposit lendir itu, kalau kau campur dengan bubuk kopi instan dan sedikit air aki bekas, bisa menghasilkan sinyal Wi-Fi yang cukup kuat. Jangan tanya kenapa, kami juga tidak tahu. Salah satu teknisi IT pernah mencobanya saat modem kantor rusak. Itu sebabnya izinmu disetujui cepat. Kami kehabisan lendir."
+
+Barnaby perlahan menurunkan jaring kupu-kupunya. Mungkin sudah waktunya ia mempertimbangkan hobi baru. Mengoleksi prangko, misalnya. Kedengarannya jauh lebih tidak licin. Kumpul, sang makhluk gorong-gorong, mengeluarkan suara *plop* lagi, kali ini dengan nada yang terdengar sangat puas, seolah baru saja menyelesaikan rekonsiliasi data koin yang rumit. Di kedalaman kota yang terlupakan, kehidupan terus berjalan, satu koin dan satu kartu grafis pada satu waktu.
+
+---
+**Illustration:** "A dimly lit, grimy sewer tunnel. In the center, wading ankle-deep in murky water, stands a bewildered man in slightly-too-large overalls (Barnaby), holding a butterfly net and shining a weak flashlight beam. The beam illuminates a large, translucent, gently glowing green slug-like creature (Kumpul) meticulously sorting shiny coins, bottle caps, and a high-end computer graphics card with its short, slimy tentacles. In the background, a bored-looking, grizzled sewer worker (Pak Bejo) leans against the wall, holding a much brighter flashlight."

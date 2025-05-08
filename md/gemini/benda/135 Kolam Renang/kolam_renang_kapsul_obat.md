@@ -1,0 +1,40 @@
+# Balada Lembayung di Kompleks Perairan Publik
+
+## Sebuah Hari yang Normal Sebelum Semuanya Menjadi Ungu Pucat
+
+Kolam Renang Umum "Tirta Bahagia Sentosa"—nama yang terdengar seperti dirancang oleh komite yang terlalu banyak minum kopi dan kekurangan imajinasi—biasanya adalah tempat di mana keriangan tenggelam lebih cepat daripada perenang pemula yang lupa membawa pelampung. Hari Sabtu itu dimulai seperti Sabtu lainnya: matahari bersinar dengan antusiasme yang berlebihan, klorin menusuk hidung dengan aroma khas ambisi kimiawi, dan sekumpulan manusia dengan berbagai tingkat kebugaran mencoba melupakan bahwa Senin sudah mengintai di ujung kalender.
+
+Di antara kerumunan semi-basah itu adalah Herman, seorang pria yang pekerjaannya melibatkan angka dalam jumlah yang begitu besar sehingga otaknya sering terasa seperti kalkulator yang kehabisan baterai. Baginya, kolam renang adalah oasis ketenangan palsu, tempat ia bisa mengapung dan berpura-pura menjadi objek tak bernyawa yang tidak perlu memikirkan neraca keuangan kuartal ketiga. Ia baru saja berhasil mencapai tingkat relaksasi di mana ia hampir melupakan namanya sendiri ketika sesuatu yang aneh mulai terjadi. Bukan sesuatu yang dramatis seperti serangan hiu darat atau hujan meteor lokal, tetapi sesuatu yang jauh lebih subtil dan, oleh karena itu, jauh lebih meresahkan. Air kolam, yang biasanya berwarna biru kehijauan yang agak muram, mulai memancarkan semburat lembayung pucat yang aneh.
+
+## Fenomena Farmasi yang Tidak Dijadwalkan
+
+Nun jauh di atas sana, di jalur penerbangan Kargo Udara Cepat Tapi Ceroboh (KUCTC), sebuah pesawat sedang mengangkut muatan berharga: berton-ton kapsul "SerenitaMax 5000", sebuah obat eksperimental yang dirancang untuk menenangkan hamster yang terlalu bersemangat. Obat ini, menurut brosur internal perusahaan farmasi MegakorpHarm, memiliki efek samping minor yang "secara statistik tidak signifikan", seperti kecenderungan subjek uji untuk sementara waktu percaya bahwa mereka adalah filsuf eksistensial abad ke-18 atau mengembangkan ketertarikan mendadak pada pola anyaman keranjang.
+
+Malangnya, salah satu peti kemas di pesawat KUCTC itu memiliki baut pengunci yang dipasang oleh seorang pekerja magang yang lebih tertarik pada teori konspirasi alien daripada torsi baut. Akibatnya, getaran ringan saat melewati zona turbulensi kecil di atas kompleks Tirta Bahagia Sentosa sudah cukup untuk membuat peti itu terbuka dan menumpahkan ribuan kapsul SerenitaMax 5000 ke atmosfer. Sebagian besar kapsul itu mungkin berakhir di atap rumah orang atau menjadi camilan burung merpati yang kebingungan, tetapi sejumlah besar, melalui serangkaian kebetulan aerodinamis yang luar biasa rumit, mendarat tepat di tangki filter air kolam renang yang kebetulan penutupnya sedang sedikit terbuka karena Pak Jajang, petugas pemeliharaan, lupa menutupnya rapat setelah istirahat makan siangnya yang melibatkan tiga potong bakwan dan perdebatan sengit tentang siapa kiper terbaik sepanjang masa.
+
+## Transformasi Tirta yang Tidak Diinginkan
+
+Kembali ke kolam, Herman mulai merasakan sesuatu yang lebih dari sekadar perubahan warna air. Ia mendapati dirinya memiliki dorongan yang tak tertahankan untuk menjelaskan teori relativitas Einstein kepada anak kecil yang sedang asyik menyemprotkan air dari pistol mainan. "Gravitasi bukanlah gaya, Nak," katanya dengan nada serius, "tapi kelengkungan ruang-waktu yang disebabkan oleh massa dan energi!" Anak itu hanya menatapnya kosong sebelum kembali menyemprotkan air ke arah bebek karet.
+
+Di sudut lain, Ibu Ratna, seorang guru TK yang biasanya lemah lembut, tiba-tiba berdiri di tepi kolam dan mulai mendeklamasikan puisi epik tentang tragedi kaus kaki yang kehilangan pasangannya di mesin cuci, lengkap dengan gestur dramatis dan suara bariton yang entah datang dari mana. Sementara itu, sekelompok remaja yang biasanya sibuk berfoto selfie, kini malah terlibat dalam debat filosofis sengit mengenai dualitas sifat manusia, sesekali menyelinginya dengan pertanyaan, "Eh, filter Instagram yang bagus buat argumen ini apa ya?"
+
+Penjaga kolam, seorang pria bernama Slamet yang koleksi peluitnya lebih banyak dari jumlah hari ia benar-benar mengawasi kolam, tampak tidak terpengaruh. Ia hanya duduk di kursinya yang tinggi, meniup peluitnya dengan pola irama yang aneh dan tidak beraturan, sesekali bergumam, "Semua hanyalah getaran, frekuensi kosmik yang menari." Rupanya, ia sudah terbiasa dengan keanehan Tirta Bahagia Sentosa.
+
+## Upaya Penjelasan yang Semakin Memperkeruh Suasana
+
+Kepanikan ringan mulai menyebar. Beberapa orang mencoba keluar dari kolam, tetapi mendapati bahwa efeknya tidak langsung hilang. Seorang bapak-bapak berperut buncit tiba-tiba merasa perlu mengatur ulang semua kursi jemur berdasarkan warna gradasi pelangi. Seorang wanita muda menangis tersedu-sedu karena menyadari betapa singkatnya eksistensi seekor capung.
+
+Manajer kolam, Pak Broto, seorang pria yang tampangnya selalu terlihat seperti baru saja menelan lemon utuh, akhirnya muncul dari kantornya yang ber-AC. Setelah mengamati situasi dengan kening berkerut selama beberapa menit, ia mengeluarkan pengumuman melalui pengeras suara yang suaranya pecah: "Perhatian para pengunjung. Sedang terjadi... uh... fenomena atmosfer sementara yang mempengaruhi... tingkat pH air. Kami sarankan untuk tetap tenang dan... mungkin merenungkan makna hidup sebentar. Diskon 10% untuk pembelian es teh manis berikutnya."
+
+Penjelasan itu tentu saja tidak membantu. Herman, yang kini sedang mencoba menghitung jumlah molekul air dalam satu ubin keramik, hanya mendengus. "pH? Ini jelas resonansi partikel subatomik yang dipicu oleh anomali gravitasi lokal!" serunya kepada siapa saja yang mau (atau tidak mau) mendengarkan.
+
+## Akhir yang Tidak Memuaskan dan Pelajaran yang Tidak Jelas
+
+Efek SerenitaMax 5000 perlahan memudar seiring waktu, seperti antusiasme di hari Senin pagi. Para pengunjung mulai kembali ke diri mereka yang normal, meskipun sedikit bingung dan dengan pengetahuan acak yang tidak berguna tentang filsafat atau fisika kuantum. Ibu Ratna kembali menjadi guru TK yang lembut, meskipun kadang-kadang ia tanpa sadar menyanyikan lagu tentang kesepian kaus kaki. Herman kembali ke angka-angkanya, tetapi sesekali ia melamun tentang keindahan struktur kristal klorin.
+
+Pihak MegakorpHarm, setelah mendengar desas-desus, mengirim tim "pengendalian kerusakan" yang terdiri dari orang-orang berjas rapi dengan senyum palsu yang meyakinkan semua orang bahwa insiden kapsul jatuh itu "tidak mungkin terjadi" dan bahwa warna lembayung itu mungkin hanya "ilusi optik akibat pantulan sinar matahari pada lapisan tipis minyak dari losion tabir surya". Mereka bahkan menawarkan voucher diskon untuk produk vitamin terbaru mereka.
+
+Kolam renang ditutup selama sehari untuk "pembersihan mendalam", yang kemungkinan besar hanya melibatkan penambahan klorin dalam dosis ekstra besar. Ketika dibuka kembali, airnya kembali berwarna biru kehijauan yang muram. Namun, sesuatu telah berubah. Para pengunjung saling memandang dengan tatapan penuh pengertian yang aneh, seolah-olah mereka berbagi rahasia kosmik kecil. Dan kadang-kadang, jika angin bertiup dari arah yang tepat, samar-samar tercium aroma seperti hamster yang sangat, sangat tenang. Tirta Bahagia Sentosa mungkin tidak akan pernah sama lagi, atau mungkin memang selalu seaneh ini, hanya saja tidak ada yang menyadarinya sampai airnya berubah warna.
+
+---
+**Illustration:** "A public swimming pool scene where the water has turned a pale lavender color. Swimmers are behaving oddly: one man in goggles is earnestly explaining complex physics to a confused toddler with a water pistol, a woman stands dramatically reciting poetry at the pool's edge, teenagers are engaged in a heated philosophical debate while checking their phones, and the lifeguard sits in his high chair obliviously whistling complex jazz rhythms. In the sky, barely visible, tiny capsules are raining down from a nondescript cargo plane. The overall mood is brightly lit chaos mixed with mundane absurdity."

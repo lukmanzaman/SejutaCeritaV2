@@ -1,0 +1,38 @@
+# Genangan Air Paling Disalahpahami Sejagat
+
+## Tentang Gemericik dan Kesalahpahaman Universal
+
+Anda mungkin berpikir bahwa kolam hias adalah fitur lanskap yang menyenangkan. Tempat beberapa ikan berwarna oranye mencolok (yang entah bagaimana dianggap menenangkan) berenang dalam lingkaran tak berujung, ditemani suara gemericik air yang konon katanya bisa menurunkan tekanan darah atau setidaknya membuat Anda lupa sejenak bahwa tagihan kartu kredit sudah jatuh tempo. Manusia, dengan kapasitasnya yang luar biasa untuk menyederhanakan hal-hal rumit menjadi dekorasi taman, telah menerima interpretasi ini selama berabad-abad. Sungguh sebuah pemikiran yang nyaman. Dan, tentu saja, sepenuhnya salah.
+
+Sejarah kolam hias, versi yang tidak akan pernah Anda temukan di brosur toko peralatan kebun atau dalam buku Feng Shui murahan, jauh lebih basah, lebih aneh, dan melibatkan lebih sedikit ikan koi yang benar-benar menikmati hidup mereka daripada yang Anda bayangkan. Kebenaran, seperti sering kali terjadi, tersembunyi di bawah lapisan tipis air tenang dan beberapa tanaman air yang tampak tidak berbahaya.
+
+## Profesor Puddlewick dan Penemuan yang Basah Kuyup
+
+Semua dimulai, atau setidaknya semua mulai tercatat dengan cara yang agak membingungkan, oleh Profesor Alistair Puddlewick. Puddlewick bukanlah tipe profesor yang Anda bayangkan mengajar di universitas bergengsi; ia lebih mirip tipe pria yang akan Anda temukan sedang mencoba mengeringkan kaus kakinya menggunakan pemanggang roti. Spesialisasinya adalah Hidrologi Sub-Urban Eksperimental, sebuah bidang yang ia ciptakan sendiri setelah dikeluarkan dari departemen geografi karena bersikeras bahwa semua sungai sebenarnya mengalir ke atas jika Anda melihatnya dari sudut yang tepat (dan sedikit mabuk).
+
+Suatu Selasa pagi yang sangat biasa, Profesor Puddlewick memutuskan untuk melakukan eksperimen revolusioner: merebus telur sarapannya di kolam hias kecil di halaman belakang rumahnya. Alasannya, menurut catatan hariannya yang sebagian besar ternoda kopi, adalah "untuk menguji konduktivitas termal ekosistem mini buatan manusia dalam skala domestik, dan juga karena gas di dapurnya habis." Saat telur-telurnya (tiga butir, direbus setengah matang, sesuai preferensinya) berputar-putar di antara lili air, Puddlewick memperhatikan sesuatu yang aneh. Gemericik air dari air terjun mini buatannya tidak terdengar acak. Ada pola. Pola yang sangat spesifik, seperti... ketukan kode Morse yang sangat lambat dan membosankan.
+
+Setelah menghabiskan tiga hari berikutnya duduk di tepi kolam dengan buku catatan dan sekaleng biskuit basi, Puddlewick berhasil menerjemahkan pesan tersebut. Isinya bukanlah rahasia alam semesta atau koordinat harta karun tersembunyi. Isinya adalah: "Tes... tes... satu... dua... Apakah sambungan ini berfungsi? Pengiriman pai apel untuk Nyonya Higgins di nomor 42 agak terlambat. Harap konfirmasi penerimaan sinyal. Sekali lagi, ini departemen Logistik Inter-Frekuensi Rendah."
+
+Ternyata, kolam hias, atau lebih tepatnya, kombinasi spesifik antara volume air, jenis pompa, dan sudut jatuh air terjun mini, secara tidak sengaja (atau mungkin sengaja, sejarah agak kabur di bagian ini) menciptakan resonator frekuensi rendah yang mampu mengirim dan menerima pesan melintasi... yah, mari kita sebut saja 'jarak yang cukup jauh'. Bukan antar-dimensi, tentu saja tidak, itu konyol. Hanya, katakanlah, antar-wilayah pemukiman yang sangat, sangat terpisah oleh birokrasi spasial yang rumit. Dan entitas yang menggunakan jaringan ini tampaknya sangat tertarik pada logistik pengiriman barang-barang sehari-hari, terutama pai.
+
+## Ikan Koi: Lebih dari Sekadar Dekorasi Berenang
+
+Lalu bagaimana dengan ikan koi? Makhluk-makhluk anggun berwarna cerah yang meluncur tanpa tujuan di air? Ah, di sinilah kesalahpahaman terbesar terjadi. Mereka bukan sekadar dekorasi. Menurut teori Profesor Puddlewick (yang semakin tidak stabil seiring waktu), ikan koi adalah semacam... bio-modulator. Atau mungkin sekadar umpan. Atau bisa jadi mereka hanyalah ikan biasa yang kebetulan terjebak dalam situasi teknologi komunikasi antar-pemukiman yang canggih. Puddlewick tidak pernah cukup yakin.
+
+Dalam salah satu catatannya yang lebih koheren, ia berteori bahwa warna-warna cerah ikan koi berfungsi sebagai filter visual untuk pesan yang masuk, menerjemahkan sinyal frekuensi rendah menjadi pola warna yang hanya dapat dibaca oleh... yah, ia tidak yakin oleh siapa. Mungkin oleh tukang kebunnya, Kevin, yang selalu tampak tahu kapan persediaan pupuknya hampir habis tanpa pernah benar-benar memeriksanya. Puddlewick sempat mencurigai Kevin adalah agen dari entitas pengirim pai tersebut, tetapi kemudian ia ingat bahwa Kevin juga kesulitan mengingat di mana ia memarkir sepeda motornya setiap pagi.
+
+Ada juga hipotesis lain yang lebih mengganggu: bahwa ikan koi itu sendiri adalah operatornya. Bahwa di balik tatapan kosong dan gerakan monoton mereka, tersembunyi kecerdasan dingin yang mengelola jaringan komunikasi bawah air ini. Mungkin mereka bertukar informasi tentang harga saham alga terbaru atau merencanakan pengambilalihan global yang sangat lambat dan melibatkan banyak gelembung udara. Ini menjelaskan mengapa mereka selalu tampak begitu tenang; mereka tahu lebih banyak dari kita. Atau mereka hanya ikan. Sulit untuk memastikan.
+
+## Warisan yang Lembap dan Disalahartikan
+
+Profesor Puddlewick menghabiskan sisa hidupnya mencoba meyakinkan dunia tentang penemuannya. Ia menulis makalah-makalah yang ditolak oleh setiap jurnal ilmiah (dan beberapa majalah memancing). Ia mencoba mendemonstrasikan teorinya di konferensi hidrologi, yang berakhir dengan ia diseret keluar oleh keamanan setelah mencoba 'menyetel' air mancur lobi hotel untuk memesan pizza.
+
+Pada akhirnya, dunia terus berjalan, sama sekali tidak menyadari potensi komunikasi tersembunyi di halaman belakang rumah mereka. Kolam hias tetap menjadi simbol ketenangan palsu. Gemericik air terus dianggap sebagai suara alam yang menenangkan, padahal mungkin saja itu adalah keluhan tentang kualitas pai apel yang menurun atau permintaan mendesak untuk pengiriman pelumas pompa model terbaru.
+
+Manusia terus menambahkan ikan koi baru, mengganti pompa, dan menata ulang batu-batuan, tanpa sadar mengganggu atau bahkan secara tidak sengaja mengirimkan pesan-pesan aneh ke sudut-sudut realitas yang mungkin sebaiknya tidak diganggu. Mungkin pesan seperti, "Diskon besar untuk pupuk kandang minggu ini!" atau "Peringatan: Tingkat kebosanan di sektor 7G mencapai level kritis."
+
+Jadi, lain kali Anda duduk di tepi kolam hias, merenungkan keindahan alam atau sekadar mencoba rileks, dengarkan baik-baik gemericik air itu. Mungkin Anda tidak sedang mendengar suara ketenangan. Mungkin Anda sedang mendengar nada tunggu departemen layanan pelanggan antar-pemukiman. Dan ikan koi yang menatap Anda? Mungkin ia sedang menilai kelayakan kredit Anda untuk pengiriman pai berikutnya. Atau mungkin ia hanya menunggu diberi makan. Dengan kolam hias, Anda tidak pernah benar-benar tahu. Dan itulah bagian yang paling meresahkan sekaligus lucu.
+
+---
+**Illustration:** "A frantic-looking professor in a soaking wet tweed jacket, wearing mismatched socks, frantically taking notes beside a small, overly ornate garden pond. Inside the pond, several brightly colored koi fish are wearing tiny headsets and looking intently at miniature, glowing screens seemingly projected onto lily pads. The waterfall in the pond is sputtering Morse code dots and dashes made of water droplets. In the background, a bewildered-looking garden gnome watches the scene with wide eyes."

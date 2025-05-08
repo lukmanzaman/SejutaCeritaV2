@@ -1,0 +1,63 @@
+# Simfoni Remah dan Daun yang Hampir Berguna
+
+## Bab Satu: Dimana Daun Kering Bertemu Takdir (yang Agak Lembap)
+
+Barnaby Buttercup bukanlah tipe pria yang akan Anda undang ke pesta makan malam, kecuali jika Anda kekurangan topik pembicaraan yang aneh atau membutuhkan seseorang untuk mengagumi koleksi tutup botol soda edisi terbatas Anda dari tahun 1987. Hidupnya berputar mengelilingi pengumpulan benda-benda yang berada di spektrum antara "mungkin suatu hari berguna" dan "jelas-jelas sampah tapi memiliki aura misterius". Puncak koleksinya saat ini—atau setidaknya, puncak minggu ini—adalah sekotak daun kering yang dia yakini sebagai *Lachryma Arboris*, atau "Air Mata Pohon", spesies flora yang menurut legenda (yang kemungkinan besar diciptakan Barnaby sendiri setelah membaca pamflet pupuk organik) hanya tumbuh di lereng gunung berapi yang sudah lama pensiun dari bisnis letusan.
+
+Daun-daun ini, yang tampak mencurigakan mirip daun maple biasa yang gugur di taman kota, disimpan Barnaby dalam kotak kayu berukir rumit yang dia beli di pasar loak dengan harga yang membuatnya harus makan mi instan selama sebulan. Dia yakin, dengan keyakinan membara seorang fanatik, bahwa jika diseduh dengan benar (yaitu, dengan air dari mata air yang hanya ada di peta imajiner buatannya), daun-daun ini akan menghasilkan teh yang bisa mendamaikan kucing dan anjing, atau setidaknya membuat tagihan pajaknya terasa sedikit tidak terlalu menyakitkan.
+
+Sementara itu, di unit apartemen sebelah, Profesor Quentin Quibble sedang terlibat dalam pergulatan epik dengan sains, atau lebih tepatnya, dengan interpretasinya yang sangat pribadi tentang sains. Profesor Quibble adalah jenis ilmuwan yang namanya lebih sering muncul di laporan keluhan kebisingan daripada jurnal ilmiah terkemuka. Proyek terbarunya melibatkan upaya ambisius untuk menjembatani kesenjangan komunikasi antarspesies, dimulai dari yang paling mudah diakses: semut. Dia telah menghabiskan enam bulan terakhir mengembangkan kapsul kecil berwarna hijau pucat yang, secara teori, akan memungkinkan pemakainya memahami percakapan kompleks para *Formicidae*. Efek sampingnya, menurut catatannya yang ditulis terburu-buru di belakang tagihan listrik yang sudah jatuh tempo, "cenderung meningkatkan apresiasi terhadap karbohidrat remah". Sebuah eufemisme brilian untuk "membuat Anda terobsesi mengumpulkan serpihan roti seperti tupai yang sedang panik menghadapi musim dingin nuklir".
+
+Pada suatu Selasa sore yang kelabu dan tidak bersemangat, takdir—atau lebih tepatnya, pencahayaan lorong apartemen yang buruk dan kecerobohan murni—memutuskan untuk mempermainkan kedua pria ini. Barnaby, membawa kotak kayu berisi daun *Lachryma Arboris*-nya untuk dipamerkan (atau mungkin hanya untuk diajak jalan-jalan), berpapasan dengan Profesor Quibble, yang juga membawa kotak kayu identik berisi kapsul bahasa semut hasil jerih payahnya. Dalam momen kekikukan klasik yang melibatkan upaya menghindar ke arah yang sama, kedua kotak itu terjatuh, isinya tumpah dan tercampur dalam kekacauan singkat di atas karpet lorong yang meragukan.
+
+Dengan permintaan maaf yang bergumam dan penglihatan yang sama-sama terganggu (Barnaby oleh obsesinya, Quibble oleh kacamata tebal berlapis uap dari eksperimen sebelumnya), mereka buru-buru mengumpulkan barang-barang mereka. Tanpa mereka sadari, Barnaby memasukkan kapsul-kapsul hijau pucat ke dalam kotaknya, sementara Profesor Quibble dengan hati-hati menyapu daun-daun kering yang tampak biasa saja ke dalam wadahnya. Keduanya kembali ke apartemen masing-masing, sama sekali tidak menyadari bahwa mereka baru saja melakukan pertukaran paling absurd dalam sejarah lorong apartemen itu.
+
+## Bab Dua: Bisikan dari Dapur dan Teh Beraroma Kaus Kaki
+
+Barnaby, setibanya di kuil kesendiriannya yang penuh barang rongsokan berharga, memutuskan bahwa hari itu adalah hari yang tepat untuk meningkatkan vitalitasnya. Mengingat dia baru saja "menyelamatkan" daun berharganya dari potensi bahaya lorong, dia merasa perlu sedikit dorongan energi. Menemukan kapsul-kapsul hijau di kotak kayunya, dia berpikir, "Ah, pasti semacam bonus dari penjual kotak! Vitamin herbal super, mungkin? Sangat bijaksana!" Tanpa ragu sedikit pun—keraguan adalah kemewahan yang jarang dimiliki Barnaby—dia menelan satu kapsul dengan segelas air keran yang rasanya samar-samar seperti kaporit dan ambisi yang terlupakan.
+
+Awalnya, tidak ada yang terjadi. Kemudian, sekitar sepuluh menit kemudian, saat dia sedang menyusun ulang koleksi pembungkus permen karet antiknya, dia mulai mendengar suara-suara. Bisikan-bisikan lirih, seperti dengungan statis radio yang rusak.
+*"Jalur gula terblokir... butuh pasukan... ratu tidak senang..."*
+"Halo?" sahut Barnaby ke udara kosong. "Apakah itu kau, petugas sensus?"
+*"Remah! Di bawah meja! Koordinat 3-Alfa! Bergerak, bergerak!"*
+Barnaby mengintip ke bawah meja dapurnya. Benar saja, sepasukan kecil semut sedang berbaris teratur menuju remah biskuit yang jatuh tadi pagi. Dan anehnya... dia mengerti apa yang mereka "katakan". Lebih aneh lagi, dia merasakan dorongan kuat, hampir tak tertahankan, untuk bergabung dengan mereka. Bukan untuk memakan remah itu, tentu saja tidak. Tapi untuk *mengumpulkannya*. Mengatalogkannya. Mungkin memberinya label.
+
+Di apartemen sebelah, Profesor Quibble menghadapi dilemanya sendiri. Dia menatap daun-daun kering di kotaknya dengan kening berkerut. "Aneh," gumamnya. "Aku yakin kapsulku tidak sekering dan serapuh ini kemarin." Mengabaikan inkonsistensi itu sebagai kemungkinan efek samping dari uap kimia yang dia hirup pagi itu, dia memutuskan untuk menguji potensi lain dari penemuannya. "Mungkin," pikirnya dengan secercah harapan putus asa, "ini adalah katalis tersembunyi! Mungkin ini bisa dicampur dengan formula penumbuh rambutku!"
+
+Maka, dimulailah proses penyeduhan yang paling tidak ilmiah dalam sejarah alkimia rumahan. Profesor Quibble merebus daun-daun itu dengan campuran air suling, larutan seng sulfat sisa, dan setetes tonik rambut berbau lavender miliknya. Hasilnya adalah cairan keruh berwarna coklat kehijauan yang mengeluarkan aroma tajam perpaduan antara kaus kaki basah yang terlupakan di tas olahraga dan kesedihan eksistensial ringan. Dia meminumnya dengan sekali teguk, berharap merasakan sensasi kesemutan di kulit kepalanya yang mulai menipis. Yang dia rasakan hanyalah rasa mual samar dan keyakinan yang semakin kuat bahwa alam semesta sedang mempermainkannya. Rambutnya tetap sama seperti sebelumnya: ada, tapi tidak cukup antusias.
+
+## Bab Tiga: Negosiasi Antarspesies dan Ledakan Beraroma Buruk
+
+Hari-hari berikutnya menjadi semakin aneh. Barnaby Buttercup, yang kini sepenuhnya yakin bahwa dia adalah Duta Besar Terpilih Umat Manusia untuk Kerajaan Semut, menghabiskan waktunya berjongkok di lantai dapur, terlibat dalam "negosiasi diplomatik" yang intens. Dia akan menyebarkan remah-remah roti gandum utuh ("serat tinggi, bagus untuk pencernaan mereka," jelasnya pada kucing tetangga yang menatapnya dengan curiga dari jendela) dan sebagai gantinya, dia "mendengarkan" keluhan dan gosip koloni semut.
+*"Persediaan madu menipis... Kumbang di Sektor 4 membuat masalah lagi... Ada yang lihat antenaku?"*
+"Tenang, teman-teman kecilku," kata Barnaby dengan nada menenangkan. "Akan kusampaikan keprihatinan kalian pada... yah, pada seseorang. Mungkin petugas kebersihan gedung."
+
+Sementara itu, Profesor Quibble semakin frustrasi. Teh daun kering itu tidak hanya gagal menumbuhkan rambut, tapi juga meninggalkan rasa aneh di mulutnya yang tidak hilang meski sudah menyikat gigi tujuh kali. Bertekad untuk mengungkap "potensi tersembunyi" daun-daun itu, dia membawanya ke "laboratorium"-nya (sudut ruang tamu yang dipenuhi tabung reaksi bernoda dan alat sentrifugal yang mengeluarkan suara seperti mesin cuci sekarat). Dia mencoba menganalisis komposisi kimia daun itu menggunakan spektrometer buatannya sendiri (yang sebagian besar terbuat dari pengering rambut bekas dan bola disko). Hasilnya adalah ledakan kecil yang tidak berbahaya namun sangat bau, memenuhi apartemennya dengan aroma yang kini berevolusi menjadi campuran kaus kaki basah, telur busuk, dan ambisi ilmiah yang gagal total.
+
+Puncak kekacauan terjadi ketika Barnaby, dalam upaya mempererat hubungan diplomatik, mencoba menawarkan sepotong keju kepada delegasi semut. Ternyata, semut di apartemennya adalah jenis yang tidak toleran laktosa. Protes pun pecah. Ratusan semut berbaris keluar dari bawah lemari es, membawa spanduk-spanduk kecil yang terbuat dari serat debu (atau setidaknya itulah yang Barnaby "dengar" mereka bawa), menuntut "Remah, Bukan Keju!".
+
+Di saat yang sama, Profesor Quibble, yang apartemennya kini berbau seperti bencana ekologis skala kecil, memutuskan sudah cukup. Dia yakin daun-daun terkutuk inilah penyebab semua masalahnya. Dengan tekad bulat, dia keluar dari apartemennya, menuju pintu Barnaby, siap menuntut penjelasan (atau setidaknya meminta semprotan penyegar udara).
+
+## Bab Empat: Pertukaran Terungkap dan Kebenaran yang Mengecewakan (Namun Melegakan)
+
+Konfrontasi di lorong kali ini tidak melibatkan kotak yang jatuh, tapi tuduhan yang beterbangan.
+"Kau!" seru Profesor Quibble, menunjuk jari gemetar ke arah Barnaby, yang sedang mencoba menenangkan barisan semut pemrotes di depan pintunya. "Daunmu itu hampir meracuniku dan membuat apartemenku berbau seperti rawa purba!"
+"Daunku?" balas Barnaby, teralihkan dari tugas diplomatiknya. "Justru kapsul vitaminmu yang aneh itu membuatku bisa bicara dengan semut dan terobsesi dengan remah roti!"
+
+Mereka saling pandang, kebingungan terlukis di wajah mereka. Lalu, perlahan, seperti potongan puzzle yang akhirnya menemukan tempatnya (puzzle yang sangat aneh dan sedikit lengket), kebenaran mulai terungkap. Mereka memeriksa kembali kotak kayu masing-masing.
+"Ini... ini kapsulku!" seru Profesor Quibble, menatap butiran hijau pucat di kotak Barnaby.
+"Dan ini... daun maple biasa?" tanya Barnaby, memegang sehelai daun kering dari kotak Quibble, memeriksanya di bawah cahaya lorong yang redup. Warnanya coklat kusam, bentuknya sangat generik. Sama sekali tidak terlihat seperti sesuatu yang menangis atau berasal dari gunung berapi.
+
+Profesor Quibble, setelah memeriksa catatannya lagi (kali ini yang benar), menjelaskan. "Kapsul itu tidak benar-benar menerjemahkan bahasa semut. Itu hanya memicu respons feromon primitif. Anda tidak 'mengerti' mereka, Anda hanya *merasa* mengerti sambil sangat ingin mengumpulkan remah. Semacam efek plasebo kimiawi."
+Barnaby terdiam sejenak, mencerna informasi itu. Jadi, dia tidak gila. Dia hanya... terpengaruh feromon. Itu jauh lebih baik. Dan daunnya? Dia buru-buru masuk ke apartemennya dan kembali dengan kotak lain, yang lebih kecil dan tersembunyi di bawah tumpukan majalah memancing lama. Di dalamnya ada daun-daun yang *persis* sama dengan yang ada di kotak Profesor Quibble.
+"Jadi... *Lachryma Arboris*..." gumam Barnaby, "...hanyalah daun maple dari taman yang kuberinama keren?"
+"Tampaknya begitu," kata Profesor Quibble, sedikit kecewa karena dia tidak sengaja menemukan spesies botani baru, tapi juga lega karena tidak menghancurkan artefak langka.
+
+Resolusi datang dalam bentuk yang paling absurd. Para semut, yang tampaknya menyadari bahwa sumber remah mereka sedang mengalami krisis diplomatik, memutuskan untuk mengambil tindakan. Keesokan paginya, Barnaby menemukan formasi semut yang rapi di lantai dapurnya, membentuk tulisan: "MANA REMAH?"
+
+Barnaby tersenyum. Mungkin dia tidak bisa benar-benar bicara dengan semut, tapi setidaknya mereka bisa berkomunikasi dengan cukup jelas. Profesor Quibble kembali ke laboratoriumnya, memutuskan bahwa menumbuhkan rambut mungkin lebih rumit daripada memahami semut, dan mulai mengerjakan formula baru yang melibatkan alpukat dan sedikit harapan.
+
+Dan narator, dari sudut pandang kosmiknya yang nyaman, hanya bisa terkekeh melihat betapa tipisnya garis antara penemuan ilmiah yang brilian, obsesi kolektor yang aneh, dan kebutuhan sederhana seekor semut akan remah roti gandum utuh. Sungguh, alam semesta punya selera humor yang aneh.
+
+---
+**Illustration:** "A man in mismatched pajamas (Barnaby) earnestly negotiating with a highly organized army of ants carrying tiny protest signs made of lint that read 'MANA REMAH?', while next door, a frazzled professor (Quibble) stares despairingly at a single, ordinary maple leaf floating in a beaker emitting faint green smoke smelling faintly of old socks, set against the backdrop of a chaotic apartment laboratory."

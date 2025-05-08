@@ -1,0 +1,40 @@
+# Revolusi Sayur Batang di Kompleks Semu
+
+## Sebuah Rencana Agung (atau Setidaknya Hijau)
+
+Perayaan Tujuh Belas Agustus di Kompleks Graha Harmoni Semu tahun ini, izinkan saya, Bambang Kuncoro, selaku Ketua Panitia Ad Hoc Bidang Keriaan dan Kemeriahan (jabatan yang saya ciptakan sendiri demi efisiensi birokrasi), meyakinkan Anda, akan menjadi sesuatu yang belum pernah terjadi sebelumnya. Lupakan lomba panjat pinang yang itu-itu saja, atau tarik tambang yang selalu berakhir dengan salah urat massal dan saling menyalahkan antar blok. Tahun ini, kita akan merayakan kemerdekaan dengan tema yang, terus terang saja, revolusioner: "Kesegaran Perjuangan Melalui Keagungan Seledri."
+
+Mengapa seledri? Pertanyaan bagus, jika Anda termasuk golongan yang kurang apresiatif terhadap simbolisme mendalam. Seledri, saudara-saudara, adalah metafora sempurna. Batangnya tegak, melambangkan keteguhan pahlawan. Warnanya hijau segar, merepresentasikan harapan bangsa yang tak pernah layu. Aromanya... yah, aromanya khas, mengingatkan kita pada sup ayam nenek, yang mana sup ayam adalah makanan pemersatu bangsa, bukan? Logika yang sempurna, jika Anda mau berpikir sejenak. Tentu saja, ada beberapa suara sumbang dari Blok C yang mempertanyakan relevansi seledri dengan Proklamasi, tapi saya anggap itu hanya kurangnya asupan serat dalam diet mereka.
+
+Persiapan berjalan lancar, dalam artian semua berjalan sesuai visi saya, yang mana adalah definisi kelancaran itu sendiri. Spanduk raksasa bertuliskan "Dirgahayu RI ke-78: Semangat Seledri, Semangat Negeri!" berkibar gagah di gerbang kompleks, mengeluarkan aroma seledri yang samar namun persisten berkat semprotan pengharum ruangan aroma seledri edisi terbatas (ide brilian saya yang lain). Setiap tiang bendera dihiasi untaian daun seledri imitasi – yang asli terlalu cepat layu, sebuah fakta menyedihkan yang tidak sesuai dengan narasi keabadian perjuangan. Hadiah lomba? Tentu saja, keranjang penuh seledri organik kualitas super dari kebun Bu Wati di Blok B, ditambah beberapa voucher belanja diskon di toko sayur langganan saya. Praktis dan menyehatkan.
+
+## Hari H: Kekacauan yang Terstruktur (Menurut Saya)
+
+Hari H tiba, cerah dan penuh potensi... potensi kekacauan, jika Anda mendengarkan gunjingan para ibu-ibu di pos ronda. Tapi saya, Bambang Kuncoro, melihatnya sebagai antusiasme yang meluap.
+
+Lomba pertama, balap karung. Saya putuskan memberi sentuhan inovatif: karung goni standar diganti dengan karung berbahan serat seledri daur ulang. Secara teori, ini ramah lingkungan. Secara praktik, seratnya ternyata menimbulkan gatal-gatal akut. Para peserta melompat bukan karena semangat kompetisi, tapi lebih seperti sedang diserang koloni semut rangrang imajiner. Hasilnya? Garis finis dicapai dengan kecepatan yang mengesankan, meski diiringi gerutuan dan garukan panik. Saya mencatatnya sebagai "peningkatan signifikan dalam aspek kecepatan lomba berkat material inovatif."
+
+Selanjutnya, lomba makan kerupuk. Kerupuknya? Tentu saja, kerupuk rasa seledri. Dibuat khusus oleh industri rumahan "Seledri Jaya Makmur" (milik keponakan jauh saya, murni kebetulan). Beberapa anak kecil menangis, menolak melanjutkan lomba setelah gigitan pertama. Para orang tua membujuk, "Ayo nak, demi bangsa dan negara... dan seledri!" Saya melihatnya sebagai ujian ketahanan mental generasi penerus. Beberapa peserta dewasa tampak sedikit pucat dan memegangi perut, yang saya interpretasikan sebagai "kontemplasi mendalam tentang makna perjuangan."
+
+Pindah ke area tarik tambang. Tali tambang standar, namun untuk menambah tantangan dan "kesegaran", saya instruksikan panitia untuk melumurinya dengan jus seledri murni. Hasilnya bisa ditebak. Kedua tim terpeleset secara spektakuler pada tarikan pertama, menciptakan pemandangan mirip adegan komedi slapstick yang melibatkan banyak lumpur dan ekspresi terhina. Pak RT, Pak Asep, yang bertindak sebagai wasit, hanya bisa menghela napas panjang sambil membersihkan kacamata dari cipratan jus seledri. "Bambang," katanya lirih, "tahun depan, kita kembali ke tali biasa saja, ya?" Saya mengangguk sambil tersenyum, "Tentu, Pak RT, jika Bapak merasa tantangan seledri ini terlalu berat bagi semangat warga."
+
+Minuman resmi acara, "Es Seledri Merdeka" – campuran es serut, sirup cocopandan (untuk warna merah putih), dan tentu saja, blenderan seledri segar – laris manis. Mungkin karena cuaca panas, atau mungkin karena gratis. Namun, saya mulai melihat efek samping yang aneh. Beberapa warga tertawa cekikikan tanpa alasan jelas, yang lain menatap kosong pada dekorasi seledri dengan tatapan terhipnotis. Ada juga yang tiba-tiba menjadi sangat filosofis, mendiskusikan "hakikat kehijauan" dengan tiang bendera. Saya anggap ini sebagai efek positif seledri dalam "membuka cakra spiritual kebangsaan."
+
+## Puncak Acara dan Epifani (yang Mungkin Hanya Ilusi)
+
+Puncak acara adalah tradisi baru yang saya gagas: Memecahkan "Guci Seledri Kebangsaan." Sebuah guci tanah liat besar, diisi penuh dengan seledri cincang segar (lagi-lagi, sumbangan murah hati dari Bu Wati), digantung di tengah lapangan. Pemenang lomba-lomba sebelumnya mendapat kehormatan untuk memecahkannya dengan tongkat bambu berhias daun seledri.
+
+Juara balap karung (yang masih menggaruk-garuk), maju dengan ragu. Ayunan pertama, meleset. Ayunan kedua, mengenai tepi guci. Ayunan ketiga... PRAANG! Guci pecah berkeping-keping, menghamburkan hujan seledri cincang ke kerumunan di bawahnya. Aroma seledri yang pekat seketika memenuhi udara, jauh lebih intens dari spanduk atau es serut tadi.
+
+Reaksi yang terjadi sungguh di luar dugaan, bahkan untuk standar absurd saya. Beberapa orang langsung terbatuk-batuk. Beberapa yang lain ambruk, pingsan dengan senyum aneh di wajah. Sekelompok bapak-bapak tiba-tiba membentuk lingkaran dan mulai menari tarian yang entah apa namanya, sambil meneriakkan "Hidup Seledri!" dengan mata berkaca-kaca. Anak-anak berlarian menjerit, entah karena takut atau gembira berlebihan. Bu Wati, sang donatur seledri, tampak pucat pasi di sudut lapangan, buru-buru mengumpulkan beberapa batang seledri yang jatuh di dekatnya seolah itu barang bukti.
+
+Di tengah kekacauan itu, Pak RT memungut secarik kertas kecil yang tersembul dari tumpukan seledri cincang. Kertas lusuh itu bertuliskan tangan: *"Eksperimen SE-LDR1 (Stimulan Euforia - Logika Direduksi) Gagal Total. Efek samping: Euforia tak terkendali, mual parah, obsesi pada objek hijau. MUSNAHKAN SEGERA! Jangan sampai Bambang tahu. - W."*
+
+Pak RT menatap saya, lalu ke Bu Wati yang pura-pura sibuk menyapu, lalu ke kerumunan yang masih dalam kondisi euforia-seledri. Beliau menghela napas lagi, kali ini lebih panjang, melipat kertas itu, dan memasukkannya ke saku.
+
+Saya? Saya melihat semua ini dengan bangga. "Luar biasa!" seru saya melalui pengeras suara. "Lihatlah, saudara-saudara! Inilah luapan semangat patriotisme sejati yang dipicu oleh kekuatan alami seledri! Euforia kemerdekaan yang sesungguhnya! Tahun depan, kita gandakan dosis seledrinya!"
+
+Kerumunan bersorak, entah setuju, entah karena memang sudah tidak bisa berpikir jernih lagi. Bu Wati tersenyum tipis, senyum yang agak terlalu lega. Acara ditutup dengan pembagian *goodie bag* berisi bibit seledri unggul (atau mungkin sisa Eksperimen SE-LDR1, siapa tahu?). Saya yakin, benih-benih nasionalisme (dan seledri) telah tertanam dalam di hati warga Graha Harmoni Semu. Meski mungkin, beberapa dari mereka akan sedikit trauma setiap kali melihat sayur sop.
+
+---
+**Illustration:** "A chaotic Indonesian Independence Day celebration in a suburban neighborhood. People in red and white outfits are reacting bizarrely: some fainting with smiles, others dancing wildly around a broken clay pot overflowing with chopped celery. The committee head, a man in a slightly-too-tight traditional shirt adorned with celery leaves, beams proudly amidst the mayhem, holding a megaphone. In the background, a woman nervously sweeps up celery stalks, trying to look inconspicuous. Use a humorous, slightly exaggerated cartoon style."

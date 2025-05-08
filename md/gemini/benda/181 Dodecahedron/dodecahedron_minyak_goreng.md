@@ -1,0 +1,44 @@
+# Geometri Ganjil Minyak Jelantah
+
+## Sebuah Penemuan di Antara Debu dan Nostalgia Kuitansi
+
+Pak Bejo adalah tipe pria yang menganggap puncak kegembiraan dalam hidupnya adalah ketika ia berhasil menyusun struk belanjaan berdasarkan tanggal tanpa ada satupun yang hilang selama setahun penuh. Pensiunan pegawai arsip rendahan di sebuah instansi yang namanya selalu ia lupakan (Departemen Pengelolaan Data Kurang Penting, atau semacamnya), hidupnya kini dihabiskan untuk mengkatalog ulang koleksi prangko bekas dan memastikan lipatan kaos kakinya simetris sempurna. Suatu Selasa pagi yang sama membosankannya dengan Selasa pagi lainnya, saat sedang mencoba memilah tumpukan koran bekas yang menggunung setinggi harapan inflasi, tangannya menyentuh sesuatu yang keras, dingin, dan... geometris secara mencurigakan.
+
+Itu adalah sebuah dodecahedron. Benda bersisi dua belas, terbuat dari logam kusam yang tidak dikenal Pak Bejo (mungkin campuran timah dan ambisi yang gagal?), seukuran kepalan tangan anak kecil yang sedang kesal. Anehnya, benda itu terasa sedikit hangat dan mengeluarkan dengungan frekuensi rendah yang hanya bisa didengar oleh anjing tetangga dan orang-orang yang terlalu banyak minum kopi instan. Pak Bejo, yang logikanya sekaku papan setrikaan, memutuskan bahwa benda itu pasti mainan cucu tetangga yang entah bagaimana tersasar ke tumpukan korannya. Ia meletakkannya di atas meja dapur, di sebelah botol minyak goreng terakhirnya yang isinya tinggal seperempat – sebuah komoditas yang akhir-akhir ini lebih langka dan berharga daripada kejujuran politisi.
+
+## Teori Konspirasi dan Keajaiban Lipid
+
+"Pasti ulah mereka, Pak Bejo!" seru Bu Siti dari balik pagar pembatas yang terbuat dari bambu dan kecurigaan. Bu Siti adalah radar gosip berjalan kompleks perumahan itu, seorang wanita yang percaya bahwa pendaratan di bulan adalah rekayasa studio film dan bahwa harga minyak goreng yang meroket adalah bagian dari konspirasi reptilian global untuk membuat semua orang beralih ke margarin. "Mereka menimbunnya! Saya lihat sendiri truk-truk misterius datang malam-malam ke gudang Pak Lurah!"
+
+Pak Bejo hanya mengangguk sopan sambil memikirkan dodecahedron aneh di dapurnya. Ia mulai memperhatikan sesuatu yang ganjil. Setiap kali ia meletakkan dodecahedron itu di dekat botol minyak gorengnya, cairan keemasan itu tampak... lebih berkilau? Dan apakah... isinya sedikit bertambah? Awalnya ia menyalahkan usia dan kacamata plusnya yang perlu diganti. Namun, setelah tiga hari berturut-turut level minyak di botolnya tampak stabil meski ia pakai untuk menggoreng telur setiap pagi, kecurigaan mulai merayapi benaknya yang biasanya serapi lemari arsip.
+
+Bu Siti, tentu saja, tidak buta. Ia memperhatikan dengan mata elangnya bahwa Pak Bejo tidak pernah lagi terlihat panik mencari diskon minyak goreng di minimarket. Gosip pun menyebar lebih cepat dari api di gudang petasan: Pak Bejo pasti anggota kartel minyak goreng bawah tanah, atau mungkin ia menemukan sumber mata air minyak abadi di bawah lantai kamar mandinya.
+
+Di tengah kekacauan mikro ini, muncul seorang pria bernama Bambang. Ia mengaku sebagai petugas sensus energi terbarukan, mengenakan seragam yang sedikit kebesaran dan membawa clipboard yang isinya tampak lebih membingungkan daripada formulir pajak. "Kami mendeteksi adanya fluktuasi energi anomali di area ini, Pak," katanya dengan nada datar, matanya tak henti melirik ke arah botol minyak goreng Pak Bejo yang kini tampak penuh secara ajaib. "Apakah Bapak... menggunakan panel surya... atau mungkin... reaktor fusi dingin skala rumahan?"
+
+## Eksperimen Dapur dan Agen Rahasia Kikuk
+
+Didorong oleh rasa ingin tahu yang biasanya hanya muncul saat ia mencoba memecahkan teka-teki silang tingkat sulit, dan sedikit ketakutan akan investigasi lebih lanjut dari Bu Siti, Pak Bejo memutuskan untuk bereksperimen. Ia memanaskan sedikit minyak di wajan tuanya, lalu dengan ragu-ragu meletakkan dodecahedron itu di gagang wajan.
+
+Apa yang terjadi selanjutnya menentang semua hukum fisika dan akal sehat yang Pak Bejo anut. Minyak goreng itu mulai mendesis, menggelembung hebat, lalu dengan cepat memadat menjadi bentuk... miniatur ayam goreng paha atas. Lengkap dengan tekstur renyah dan aroma yang menggoda. Pak Bejo mencicipinya. Rasanya persis seperti ayam goreng sungguhan, hanya saja, ia tahu pasti, benda itu 100% terbuat dari minyak goreng yang baru saja ia panaskan.
+
+Tepat pada saat itu, Agen Bambang kembali, kali ini tanpa samaran petugas sensus. Ia tersandung tali sepatunya sendiri saat memasuki dapur, menjatuhkan lencananya yang berkilauan (bertuliskan "Departemen Barang Aneh dan Tidak Perlu - Divisi Lipid Abnormal") tepat ke dalam wajan berisi sisa minyak dan miniatur ayam goreng minyak.
+
+"Ah, sial," gumam Bambang sambil memungut lencananya yang kini berminyak. "Baiklah, penyamaran gagal. Dengar, Pak Bejo, benda itu," ia menunjuk dodecahedron dengan dagunya, "adalah Pengganda Lipid Portabel Tipe-7. Alat purbakala yang secara keliru dikatalogkan sebagai 'Pemberat Kertas Antik' dan entah bagaimana berakhir di bagian arsip tempat Anda dulu bekerja. Fungsinya bukan menciptakan minyak, tapi mereplikasi struktur molekul lemak yang ada di dekatnya. Efek ayam goreng itu... yah, itu anomali. Mungkin karena alatnya sedikit rusak dan salah membaca 'niat menggoreng' Anda sebagai instruksi struktural."
+
+## Klimaks Berminyak dan Dodecahedron Raksasa
+
+Tentu saja, Bu Siti telah menguping dari jendela dapur yang sedikit terbuka. Namun, otaknya yang sudah penuh teori konspirasi salah menerjemahkan penjelasan Bambang. Yang ia dengar adalah: Pak Bejo punya alat ajaib pembuat ayam goreng tak terbatas dari minyak bekas! Kesempatan emas untuk mengakhiri krisis minyak goreng pribadinya (dan mungkin memulai bisnis katering ayam goreng minyak).
+
+Dengan pekikan perang seorang ibu rumah tangga yang kehabisan diskon, Bu Siti menyerbu dapur, mencoba merebut dodecahedron dari tangan Pak Bejo yang kebingungan. Terjadilah perebutan tiga arah yang absurd dan licin. Pak Bejo mencoba mempertahankan properti anehnya, Bu Siti berjuang demi ayam goreng tak terbatas, dan Agen Bambang berusaha mengamankan aset pemerintah sambil menghindari terpeleset minyak di lantai.
+
+Dalam kekacauan itu, dodecahedron Tipe-7 terlempar tinggi ke udara, berputar sejenak di bawah lampu neon dapur, sebelum akhirnya mendarat dengan bunyi 'pluk' yang basah di halaman belakang rumah Bu Siti – tepat di atas tumpukan jeriken minyak goreng curah yang diam-diam ia timbun selama berbulan-bulan.
+
+Alat itu langsung aktif. Namun, kombinasi antara kerusakannya, residu 'niat menggoreng' Pak Bejo, dan gelombang keinginan serakah Bu Siti untuk "minyak goreng sebanyak-banyaknya!" menciptakan hasil yang spektakuler dan sama sekali tidak berguna. Seluruh timbunan minyak goreng Bu Siti – mungkin sekitar seratus liter – mulai bergolak, memadat, dan membentuk dirinya menjadi satu bongkahan dodecahedron raksasa berwarna kuning keemasan yang mengkilap, memancarkan bau samar seperti kentang goreng yang sudah terlalu lama didiamkan.
+
+Agen Bambang, dengan sigap, berhasil memungut dodecahedron Tipe-7 asli yang terlepas saat benturan (rupanya ada tombol pelepas darurat). "Misi... uh... terkendali," lapornya ke alat komunikasi di pergelangan tangannya. "Anomali lipid sekunder termanifestasi, tapi aset utama aman. Membutuhkan tim pembersihan untuk menangani struktur lipid padat berskala besar." Ia menoleh ke Pak Bejo, menyerahkan sebuah voucher. "Ini kompensasi atas ketidaknyamanan birokrasi, Pak. Diskon minyak goreng premium selama setahun."
+
+Bu Siti hanya bisa menatap nanar pada monumen minyak goreng raksasa yang kini mendominasi halaman belakangnya, objek wisata baru bagi para tetangga yang penasaran. Pak Bejo kembali ke kehidupannya yang tenang, meski kini setiap kali menuang minyak goreng, ia tak bisa menahan diri untuk tidak bertanya-tanya apakah minyak itu akan berubah menjadi sesuatu yang lebih... geometris. Mungkin, pikirnya sambil melipat kaos kaki, hal paling aneh di alam semesta bukanlah artefak pengganda lemak, tapi sejauh mana manusia bisa bertindak panik hanya karena sebotol minyak goreng.
+
+---
+**Illustration:** "A comical scene in a suburban backyard where a giant, glistening golden dodecahedron made of solidified cooking oil stands awkwardly. Next to it, a flustered middle-aged woman (Bu Siti) throws her hands up in despair. A clumsy secret agent in an ill-fitting suit (Agen Bambang) is trying to discreetly pick up a small, metallic dodecahedron from the grass, while an ordinary, bewildered old man (Pak Bejo) holds a supermarket voucher for cooking oil, looking utterly confused. The style should be whimsical and slightly absurd, reminiscent of quirky comic illustrations."

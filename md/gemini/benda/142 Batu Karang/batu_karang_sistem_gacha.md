@@ -1,0 +1,42 @@
+# Cobaan Hidup Seorang Pengumpul Kerikil
+
+## Tentang Pasir Goyang dan Kegemaran Aneh Penduduknya
+
+Pasir Goyang adalah jenis tempat yang peta dunia putuskan lebih baik diabaikan saja, barangkali karena khawatir namanya akan membuat benua lain pusing. Kota pesisir ini, yang satu-satunya klaim ketenarannya adalah pasir pantainya yang memiliki kecenderungan menggelikan untuk sedikit bergeser saat angin bertiup lebih kencang dari bisikan, dihuni oleh orang-orang yang mengukur harga diri mereka bukan dengan saldo bank atau ukuran televisi, melainkan dengan kualitas batu karang di etalase ruang tamu mereka. Ya, batu karang. Spesifiknya, batu karang yang diperoleh melalui metode yang hanya bisa muncul dari kombinasi kebosanan ekstrem dan kesalahpahaman fundamental tentang probabilitas: Sistem Gacha Karang Lokal, atau SGKL.
+
+Mesin SGKL ini, sebuah monstrositas mekanik yang tampak seperti hasil hubungan terlarang antara mesin penjual otomatis era Soviet dan gurita perunggu, berdiri dengan angkuh (atau mungkin hanya berat) di sudut Balai Desa. Setiap hari, penduduk Pasir Goyang akan mengantre, menggenggam koin-koin berharga mereka (yang secara kebetulan juga diterima sebagai pembayaran pajak daerah), berharap mendapatkan Batu Karang Tingkat Legendaris yang akan membuat tetangga mereka iri setengah mati, atau setidaknya mengangguk mengakui dengan enggan.
+
+## Barnaby Buttercup dan Obsesinya yang Berbatu
+
+Di antara para pemuja SGKL ini, ada Barnaby Buttercup. Barnaby adalah pria yang usianya berada di titik canggung antara "masih punya harapan" dan "sudah waktunya mulai mengoleksi perangko". Hidupnya, seperti kompas yang rusak di dekat kutub magnet, selalu menunjuk ke arah batu karang. Bukan sembarang batu karang, tentu saja, tapi batu karang yang keluar dari perut logam SGKL. Batu karang yang ditemukan begitu saja di pantai dianggap, yah, terlalu *alami* dan kurang memiliki elemen penderitaan finansial acak yang membuat koleksi SGKL begitu bergengsi.
+
+Pagi itu, seperti ratusan pagi sebelumnya, Barnaby berdiri di depan SGKL, dompetnya terasa lebih ringan, hatinya dipenuhi harapan yang secara statistik tidak berdasar. Ia memasukkan koin terakhirnya, menarik tuas berkarat yang berderit seperti persendian kakek buyutnya, dan menunggu dengan napas tertahan. Mesin bergetar, mengeluarkan suara gemuruh seperti perut keroncongan raksasa, lalu meludahkan sebuah kapsul plastik berwarna kusam.
+
+Di dalamnya, terbaring... sebuah kerikil abu-abu biasa. Jenis kerikil yang mungkin Anda tendang tanpa sengaja saat berjalan, jenis kerikil yang aspirasinya dalam hidup hanyalah menjadi bagian dari fondasi jalan. Kekecewaan menyelimuti Barnaby seperti selimut basah. "Tingkat Umum," desahnya. Ini adalah batu karang kelima belas Tingkat Umum yang didapatnya minggu ini. Statistik *drop rate* untuk "Karang Koral Kelap-Kelip Zamrud Edisi Terbatas" yang legendaris tampaknya semakin mustahil.
+
+## Saingan, Rumor, dan Keputusasaan yang Semakin Dalam
+
+Situasi Barnaby diperparah oleh kehadiran Pak Sudirman, seorang pria dengan kumis yang tampaknya memiliki kehidupan dan agendanya sendiri, dan yang selalu berhasil mendapatkan batu karang Tingkat Langka tepat ketika Barnaby baru saja mendapatkan kerikil abu-abu lagi. Pak Sudirman akan memamerkan tangkapan terbarunya, sebuah "Batu Lumut Berkilau dengan Aura Misterius", sambil tersenyum licik ke arah Barnaby.
+
+Rumor mulai beredar di kedai kopi lokal (yang ironisnya tidak menyajikan kopi yang enak, tapi gosipnya kelas satu). Seseorang, entah siapa, mengklaim telah melihat sekilas "Karang Koral Kelap-Kelip Zamrud Edisi Terbatas" di dalam kapsul emas super langka. Cerita ini menyebar seperti api di tumpukan jerami kering, membakar semangat (dan dompet) para kolektor. Barnaby, didorong oleh keputusasaan dan keinginan membara untuk mengalahkan Pak Sudirman, mulai melakukan tindakan drastis. Ia menjual koleksi tutup botol langka miliknya (hobi sampingan yang ia mulai saat menunggu antrean SGKL), meminjam uang dari bibinya yang pelit (dengan bunga yang setara dengan perampokan di siang bolong), dan bahkan mempertimbangkan untuk menyewakan kucingnya, Si Belang, sebagai penghangat kaki keliling. Semuanya demi satu putaran lagi di SGKL.
+
+Ia mencoba berbagai strategi "ilmiah" untuk meningkatkan keberuntungannya: menekan tombol dengan jari kelingking kaki kirinya, menyanyikan lagu mars kota sambil berputar tiga kali, bahkan mencoba menyuap mesin dengan ikan teri kering (yang hanya menghasilkan bau amis yang menyengat dan tatapan aneh dari petugas Balai Desa).
+
+## Sebuah Penemuan yang Tidak Terduga (dan Agak Mengecewakan)
+
+Suatu sore, saat sedang mengamati SGKL dengan tatapan yang biasanya hanya diperuntukkan bagi teka-teki silang yang sangat sulit, Barnaby melihat sesuatu yang aneh. Setiap kali Walikota Bumbung, seorang pria gempal dengan kecintaan pada jas safari berwarna khaki, berjalan melewati mesin, mesin itu akan mengeluarkan suara tersedak yang aneh dan berhenti berfungsi selama beberapa menit. Awalnya Barnaby mengira itu hanya kebetulan. Tapi setelah terjadi tiga kali berturut-turut, pola itu terlalu jelas untuk diabaikan.
+
+Didorong oleh kecurigaan yang baru tumbuh, Barnaby memutuskan untuk melakukan pengintaian malam hari. Berbekal senter redup dan tekad bulat, ia menyelinap ke Balai Desa setelah jam tutup. Dengan hati-hati, ia mendekati SGKL. Ia tidak menemukan panel rahasia atau tombol ajaib. Namun, ia menemukan sesuatu yang lain: sebuah pipa kecil yang tersembunyi di bagian belakang mesin, mengarah ke sebuah lubang di dinding yang menuju... kantor Walikota Bumbung. Dan di dalam pipa itu, tersangkut, adalah beberapa kerikil abu-abu Tingkat Umum yang identik dengan yang ia dapatkan berkali-kali.
+
+Kemudian, melalui jendela kantor Walikota yang sedikit terbuka, Barnaby melihat pemandangan yang menghancurkan ilusi dunianya. Walikota Bumbung sedang duduk di mejanya, bukan mengagumi "Karang Koral Kelap-Kelip Zamrud Edisi Terbatas", melainkan dengan cermat menghitung tumpukan koin—koin-koin yang sama yang dimasukkan penduduk ke dalam SGKL setiap hari. Di sudut ruangan, teronggok karung-karung besar berisi… kerikil abu-abu Tingkat Umum.
+
+Tidak ada "Karang Koral Kelap-Kelip". Tidak ada batu langka. Mesin SGKL hanyalah fasad, sebuah mekanisme rumit yang dirancang untuk menelan koin dan mengeluarkan kerikil tak berharga yang sama berulang kali. Pipa itu? Mungkin untuk membuang kelebihan kerikil yang tidak muat lagi di dalam mesin. Walikota tidak mengendalikan *drop rate*, dia hanya mengumpulkan uang "biaya operasional" mesin fiktif itu. Seluruh sistem gacha karang, obsesi kota, harga diri penduduk Pasir Goyang, dibangun di atas tumpukan kebohongan dan kerikil abu-abu.
+
+## Akhir dari Sebuah Era (atau Hanya Penggantian Hobi)
+
+Barnaby merasa campuran antara marah, lega, dan sedikit konyol. Ia bisa saja mengungkap kebenaran, menjadi pahlawan kota. Tapi kemudian ia membayangkan kekacauan yang akan terjadi: kemarahan massa, penyangkalan, dan kemungkinan besar, penduduk akan segera menemukan obsesi baru yang sama absurdnya.
+
+Ia memutuskan untuk tidak melakukan apa-apa. Ia berjalan keluar dari Balai Desa, meninggalkan mesin penipu dan walikota korup di belakangnya. Ia berjalan menuju pantai, merasakan pasir yang benar-benar bergoyang di bawah kakinya. Di sana, di tepi air, ia melihat sebuah batu karang kecil berwarna putih bersih, dengan pola alami yang menarik. Batu itu tidak berkilau, tidak langka, dan tidak keluar dari mesin gacha. Itu hanya batu karang. Ia mengambilnya, merasakan beratnya yang solid dan teksturnya yang halus. Untuk pertama kalinya setelah sekian lama, Barnaby Buttercup tersenyum tulus. Mungkin, pikirnya, tidak semua hal berharga harus datang dengan label harga acak dan kemungkinan statistik yang menyedihkan. Ia memasukkan batu itu ke sakunya. Setidaknya yang ini gratis. Dan ia tidak perlu menjual ginjalnya untuk mendapatkannya.
+
+---
+**Illustration:** "A middle-aged man, Barnaby Buttercup, looking utterly dejected in front of a ridiculously complex and steampunk-looking gacha machine labeled 'SGKL' in a drab village hall. The machine has just dispensed a plain grey pebble into a capsule. Around him, other quirky villagers wait in line, some looking hopeful, others bored, while in the background, a stout mayor in a khaki suit sneakily collects coins falling from a hidden pipe connected to the machine. Scattered on the floor are numerous identical grey pebbles."

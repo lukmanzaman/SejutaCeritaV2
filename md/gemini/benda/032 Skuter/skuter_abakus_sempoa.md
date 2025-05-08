@@ -1,0 +1,92 @@
+# Harmoni Biji Geser di Atas Dua Roda
+
+Pak Tejo, seorang pensiunan akuntan yang kini mendedikasikan hidupnya pada persimpangan aneh antara numerologi sempoa dan mekanika skuter, mendapati dirinya dalam situasi yang membutuhkan kalkulasi cepat. Skuternya, "Kilat Sempoa," sebuah Vespa antik yang dimodifikasi hingga nyaris tak dikenali dengan rangkaian sempoa berbagai ukuran yang terpasang di setiap permukaan yang memungkinkan, sedang melaju kencang. Di belakangnya, Bu Retno, presiden terhormat dari "Persatuan Pengguna Skuter Klasik Tanpa Modifikasi Berlebihan," mengejar dengan ekspresi wajah yang menyiratkan campuran antara kemarahan suci dan kebingungan murni. Ini semua tentang menemukan harmoni sempurna antara deru mesin dua tak dan dentingan biji sempoa.
+
+## ## Kalkulasi Darurat di Persimpangan Jambu Biji
+
+"Tiga puluh tujuh derajat ke kiri, hindari gerobak siomay, percepat 0.8 detik untuk melewati angkot yang ngetem sembarangan, lalu... ah, sial! Kucing!" Pak Tejo bergumam, jari-jarinya menari di atas sempoa terbesar yang terpasang di dashboard skuternya. Biji-biji kayu berukuran kepalan tangan bayi itu bergeser dengan kecepatan mengagumkan, menghasilkan suara 'klak-klok-klak' yang khas, bersaing dengan raungan mesin Kilat Sempoa.
+
+Ini bukan sekadar berkendara. Ini adalah simfoni kinetik perhitungan. Pak Tejo sedang menghitung probabilitas optimal untuk tiba di Toko Kelontong "Sumber Rejeki tapi Kadang Tutup" lima menit sebelum mereka kehabisan stok kerupuk kulit rasa rendang edisi terbatas. Variabelnya banyak: kepadatan lalu lintas Kota Bumburinggis yang terkenal tak terduga, kecepatan angin lokal yang dipengaruhi oleh arah jemuran warga di lantai atas, dan tentu saja, manuver taktis Bu Retno yang mengendarai Vespa PX klasiknya yang berwarna krem pucat dengan keanggunan seorang balerina yang sedang kesal.
+
+"Tejooo! Hentikan penistaan terhadap warisan Piaggio itu!" Suara Bu Retno terdengar samar di antara klakson dan deru mesin. Ia memegang teguh prinsip bahwa skuter klasik harus tetap murni, tanpa embel-embel aneh seperti, yah, sistem komputasi berbasis sempoa yang memenuhi seluruh bagian depan kendaraan.
+
+Pak Tejo melirik spionnya, yang juga dilengkapi sempoa mini untuk menghitung jarak relatif objek di belakang. "Maaf, Bu Retno! Sedang dalam kalkulasi kritis!" balasnya, sedikit terlalu keras. Kalkulasi kritis tersebut melibatkan penentuan sudut belok yang tepat untuk menghindari lubang di jalan yang secara misterius selalu berpindah tempat setiap hari Selasa ketiga setiap bulan. Teori konspirasi lokal menyebutkan keterlibatan komite jalan rusak yang bosan.
+
+Kilat Sempoa berbelok tajam ke kiri, nyaris menyerempet penjual balon gas berbentuk karakter kartun populer yang sedikit diubah namanya menjadi "Miki Tikus Besar". Biji-biji sempoa di sisi kiri skuter bergeser secara otomatis, mengompensasi perubahan momentum dan menjaga keseimbangan melalui algoritma gesekan kayu yang hanya dipahami oleh Pak Tejo dan, mungkin, sempoa itu sendiri. Ini adalah fitur yang dipasang Mas Bambang, mekanik muda brilian yang bengkelnya terletak di belakang pabrik tahu sumedang yang sudah bangkrut tiga kali. Mas Bambang setuju mengerjakan proyek-proyek aneh Pak Tejo karena, selain bayarannya yang berupa koleksi langka makanan ringan era 90-an, ia menganggapnya sebagai tantangan teknik yang menyegarkan setelah seharian memperbaiki karburator bocor.
+
+## ## Obsesi Numerik dan Sejarah Singkat Sempoa Bermotor
+
+Obsesi Pak Tejo pada sempoa bukanlah hal baru. Sejak kecil, ia sudah terpesona oleh alat hitung kuno itu. Ayahnya, seorang pedagang kain grosir yang sukses namun pelupa, selalu mengandalkan sempoa raksasa di tokonya. Pak Tejo muda sering menghabiskan waktu berjam-jam menggeser biji-biji itu, membayangkan angka-angka menari dan membentuk pola-pola kosmik. Setelah pensiun dari pekerjaannya sebagai akuntan di perusahaan distributor kecap manis nomor wahid se-kecamatan, ia merasa ada kekosongan. Kekosongan itu, secara mengejutkan, hanya bisa diisi oleh kombinasi antara sempoa dan skuter.
+
+Ide awalnya sederhana: memasang sempoa kecil di dashboard untuk menghitung konsumsi bahan bakar. Namun, proyek itu berkembang pesat. Satu sempoa menjadi dua, lalu empat, lalu selusin. Sempoa untuk navigasi, sempoa untuk analisis getaran mesin, sempoa untuk memprediksi cuaca berdasarkan warna awan (tingkat akurasinya masih dipertanyakan, tapi Pak Tejo bersikeras itu hanya masalah kalibrasi). Puncaknya adalah "Sempoa Induk," sebuah mahakarya berbingkai jati ukir Jepara yang terintegrasi langsung dengan sistem kemudi.
+
+Pak Tejo memiliki teori besar. Ia percaya bahwa sempoa bukan sekadar alat hitung. Itu adalah kunci untuk memahami harmoni alam semesta. Setiap biji, setiap batang, setiap gesekan, adalah representasi dari kekuatan fundamental. Dan jika ia bisa menemukan konfigurasi biji yang tepat pada sempoa warisan keluarganya – sebuah sempoa tua dengan satu bagian yang tampak sengaja dikosongkan – ia yakin bisa membuka potensi tersembunyi. Mungkin bukan perjalanan antar bintang seperti di film-film "Perang Antar Bintang," tapi setidaknya, efisiensi bahan bakar absolut untuk Kilat Sempoa, atau kemampuan untuk selalu menemukan tempat parkir teduh di depan pasar. Ambisinya bersifat praktis sekaligus filosofis.
+
+Tentu saja, Bu Retno dan Persatuannya melihat ini sebagai kegilaan. Bagi mereka, skuter adalah karya seni yang harus dijaga kemurniannya. Modifikasi boleh saja, asal sebatas aksesori krom atau pengecatan ulang dengan warna-warna pastel yang menenangkan. Menempelkan puluhan alat hitung kayu di sekujur bodi dianggap sebagai tindakan barbarisme mekanis. Mereka sering mengadakan pertemuan darurat hanya untuk membahas "Masalah Tejo," lengkap dengan presentasi slide yang menunjukkan foto-foto Kilat Sempoa dari berbagai sudut, disertai komentar penuh keprihatinan.
+
+Salah satu modifikasi paling kontroversial yang dibuat Mas Bambang adalah sistem lampu sein berbasis sempoa. Ketika Pak Tejo ingin belok kanan, ia menggeser serangkaian biji di sempoa stang kanan. Ini akan memicu mekanisme rumit yang melibatkan tali pancing, katrol mini, dan dua buah kaleng biskuit kosong yang dicat oranye, yang kemudian akan terayun keluar dari sisi skuter, menandakan arah belok. Sistem ini, menurut Pak Tejo, "lebih organik dan memiliki jiwa" dibandingkan lampu bohlam biasa. Menurut pengguna jalan lain, itu membingungkan dan kadang-kadang menyebabkan kaleng biskuitnya tersangkut di spion mobil orang.
+
+Ada juga speedometer sempoa. Sebuah roda kecil yang terhubung ke roda depan akan memutar serangkaian roda gigi mini (diambil dari jam weker bekas), yang pada gilirannya akan menggerakkan sebuah lengan mekanis kecil untuk menggeser biji sempoa penunjuk kecepatan. Prosesnya menghasilkan suara 'tik-tik-klok' yang lembut, yang menurut Pak Tejo sangat menenangkan saat berkendara. Keakuratannya? Cukup akurat, kata Pak Tejo, "plus minus kecepatan angin saat melewati jembatan layang."
+
+## ## Intrik Klub Skuter dan Sabotase Halus
+
+Bu Retno tidak tinggal diam. Selain mengejar Pak Tejo di jalanan sambil meneriakkan pasal-pasal anggaran dasar klubnya, ia juga melancarkan serangan-serangan halus. Pernah suatu kali ia secara anonim melaporkan Kilat Sempoa ke Dinas Kebisingan Kota karena suara 'klak-klok-klak' sempoa yang dianggapnya mengganggu ketenangan publik. Petugas yang datang, Pak Bejo (tidak ada hubungan keluarga dengan Pak Tejo, meski sering ditanya), justru terpesona oleh mekanisme sempoa itu dan akhirnya malah meminta Pak Tejo menghitung cicilan KPR rumahnya. Laporan itu dibatalkan dengan catatan "kebisingan bersifat edukatif."
+
+Upaya lain melibatkan penyebaran gosip di komunitas skuter bahwa biji-biji sempoa Pak Tejo terbuat dari bahan radioaktif ringan yang bisa menyebabkan pengendara di belakangnya mengalami kerontokan rambut prematur. Gosip ini tidak terlalu berhasil karena kebanyakan anggota klub skuter klasik sudah mengalami penipisan rambut karena usia.
+
+Strategi paling licik Bu Retno adalah "Operasi Kulit Pisang Strategis." Mengetahui rute favorit Pak Tejo untuk uji coba kalkulasi paginya, Bu Retno akan bangun lebih pagi dan secara hati-hati menempatkan beberapa kulit pisang di titik-titik kritis lintasan. Namun, Pak Tejo, dengan sistem prediksi gesekan ban berbasis sempoa (yang melibatkan analisis tekstur aspal melalui sensor getaran di roda depan), selalu berhasil menghindarinya, kadang-kadang dengan manuver yang begitu elegan sehingga terlihat seperti bagian dari tarian skuter yang aneh. Ia bahkan pernah mengirim catatan terima kasih kepada Bu Retno (ia tahu itu ulahnya) karena telah "menyediakan data empiris berharga untuk kalibrasi algoritma anti-selip." Ini membuat Bu Retno semakin kesal.
+
+Di tengah semua ini, Mas Bambang terus bekerja di bengkelnya, menikmati aliran pasokan *chiki* bola keju dan mi lidi pedas dari Pak Tejo. Ia baru saja menyelesaikan pemasangan sistem pendingin mesin berbasis kipas bambu yang putarannya dikontrol oleh sempoa suhu. "Logikanya sederhana, Pak," jelasnya pada Pak Tejo. "Semakin panas mesin, semakin cepat Bapak harus menggeser biji sempoa pendingin. Ini melatih refleks sekaligus menjaga suhu mesin. Efisiensi ganda!" Pak Tejo mengangguk setuju, matanya berbinar.
+
+Sebuah detail kecil yang sering muncul adalah suara 'nging' halus yang kadang terdengar dari area mesin Kilat Sempoa saat Pak Tejo melakukan kalkulasi yang sangat kompleks. Mas Bambang sudah memeriksanya berkali-kali tapi tidak menemukan sumbernya. "Anggap saja itu suara mesin berpikir, Pak," katanya suatu hari, setengah bercanda. Pak Tejo menerima penjelasan itu dengan serius, mencatat frekuensi suara 'nging' itu di sempoa observasi getarannya.
+
+## ## Grand Prix Bumburinggis dan Pertaruhan Sempoa
+
+Puncak perseteruan antara tradisi dan inovasi (atau antara kewarasan dan obsesi, tergantung sudut pandang) terjadi pada acara tahunan paling bergengsi di Kota Bumburinggis: Grand Prix Skuter Antar Kelurahan. Balapan ini bukan sekadar adu kecepatan, tapi juga uji ketahanan, kelincahan, dan kemampuan mengatasi rintangan-rintangan absurd yang sengaja dirancang oleh panitia yang tampaknya memiliki selera humor yang aneh.
+
+Tahun ini, tema rintangannya adalah "Alat Tulis Kantor Raksasa." Para peserta harus bermanuver melewati labirin yang terbuat dari pensil 2B setinggi pohon kelapa, melompati genangan tinta bak yang luasnya seperti kolam renang mini, dan menghindari hujan staples tajam (terbuat dari kardus yang dicat perak, untungnya) yang ditembakkan dari meriam udara.
+
+Pak Tejo melihat ini sebagai kesempatan emas. Jika ia bisa memenangkan Grand Prix dengan Kilat Sempoa, ia akan membuktikan kepada Bu Retno dan seluruh dunia (atau setidaknya seluruh Kota Bumburinggis) bahwa sempoa bukan hanya alat hitung kuno, tapi teknologi masa depan (yang kebetulan terbuat dari kayu dan biji). Ia mendaftar dengan nomor peserta 1101 (representasi biner dari angka 13, angka favoritnya karena jumlah biji di baris teratas sempoa standarnya).
+
+Bu Retno, tentu saja, juga mendaftar. Ia akan mengendarai Vespa PX krem kebanggaannya, yang telah dipoles hingga berkilau membutakan dan disetel dengan sempurna oleh mekanik spesialis skuter Italia yang didatangkan khusus dari kota sebelah (dengan biaya yang cukup untuk membeli beberapa lusin sempoa). Ia bertekad untuk menunjukkan keunggulan desain orisinal dan keanggunan klasik.
+
+Perlombaan dimulai dengan kekacauan yang terorganisir. Puluhan skuter berbagai merek dan tingkat modifikasi meraung bersamaan. Pak Tejo segera mengaktifkan "Mode Balap" pada Sempoa Induknya. Jari-jarinya terbang di atas biji-biji, menghitung jalur optimal melewati kerumunan, memperkirakan titik pengereman ideal sebelum tikungan pertama (yang dijaga oleh patung penghapus raksasa), dan bahkan memprediksi kapan lampu lalu lintas di ujung jalan akan berubah merah (berdasarkan pola kedipan lampu kuning yang tidak stabil).
+
+Bu Retno, dengan gaya berkendara yang tenang dan presisi, melaju mulus di antara para pesaing. Skuternya senyap dan efisien, kontras dengan raungan dan dentingan Kilat Sempoa. Ia menyalip beberapa peserta dengan mudah, tatapannya lurus ke depan, seolah-olah sedang mengendarai skuter di taman istana, bukan di tengah hiruk-pikuk balapan jalanan.
+
+Rintangan pertama adalah "Jembatan Penggaris Goyang," sebuah jembatan sempit yang terbuat dari replika penggaris kayu raksasa yang bergoyang ditiup angin. Banyak peserta yang ragu-ragu. Pak Tejo dengan cepat menghitung frekuensi goyangan jembatan menggunakan sempoa keseimbangannya, lalu melaju tepat pada saat jembatan berada di posisi paling stabil. Kilat Sempoa melesat melewatinya dengan mulus, sementara Bu Retno, mengandalkan insting dan pengalaman, juga berhasil menyeberang dengan anggun beberapa saat kemudian.
+
+Di "Zona Hujan Staples Kardus," Pak Tejo menggunakan sempoa prediktor trajektorinya untuk bermanuver lincah menghindari 'hujan' tersebut. Ia bahkan berhasil menangkap satu 'staples' kardus di udara dan melemparkannya ke penonton sebagai suvenir. Bu Retno, sementara itu, hanya sedikit menunduk, membiarkan staples-staples kardus itu memantul tanpa bahaya dari helm klasiknya yang kokoh.
+
+Perlombaan semakin sengit. Tinggal Pak Tejo dan Bu Retno yang bersaing ketat di depan. Mereka memasuki "Labirin Pensil Raksasa." Jalurnya sempit dan berliku. Di sinilah keunggulan sempoa Pak Tejo mulai terlihat. Ia mampu menghitung jalan keluar tercepat dalam hitungan detik, sementara Bu Retno harus mengandalkan peta kertas kecil yang ditempel di dashboardnya (sebuah konsesi kecil pada teknologi yang ia izinkan).
+
+"Hampir sampai!" pikir Pak Tejo. Ia bisa melihat garis finis di kejauhan. Tapi tiba-tiba, suara 'nging' aneh dari mesinnya menjadi lebih keras, lebih intens. Skuter mulai sedikit bergetar. Sempoa Induk menunjukkan pola yang tidak stabil. Angka-angka seolah berputar liar.
+
+"Ada apa ini?" gumam Pak Tejo, panik. Ia melirik sempoa warisan keluarganya yang terpasang di tengah stang. Bagian yang kosong itu seolah bersinar redup. Ia teringat kata-kata Mas Bambang tentang "mesin berpikir." Mungkinkah... mungkinkah Kilat Sempoa mencoba mencapai tingkat kalkulasi baru, mencoba menyelesaikan persamaan harmoni universal itu, tapi kekurangan satu elemen? Satu biji terakhir?
+
+## ## Kelereng Penentu dan Harmoni Tak Terduga
+
+Tepat saat itu, saat melewati tikungan terakhir sebelum garis finis, roda depan Kilat Sempoa melindas sesuatu yang kecil dan keras di aspal. Sebuah kelereng berwarna biru belang-belang, mungkin jatuh dari saku seorang anak kecil yang menonton balapan. Kelereng itu memantul, dan dengan keberuntungan yang absurd atau mungkin takdir numerik, terbang lurus ke arah sempoa warisan Pak Tejo dan—klik!—masuk dengan pas ke bagian yang kosong di baris paling atas.
+
+Seketika itu juga, suara 'nging' berhenti. Getaran aneh lenyap. Raungan mesin Kilat Sempoa berubah drastis. Tidak lagi meraung, tapi mendengung lembut, nyaris tak terdengar. Lebih senyap dari skuter listrik. Semua sempoa di skuter itu berhenti bergeser, biji-bijinya menetap dalam konfigurasi yang sempurna dan simetris.
+
+Dan Kilat Sempoa melaju. Bukan lebih cepat secara brutal, tapi dengan kehalusan dan efisiensi yang belum pernah terjadi sebelumnya. Ia meluncur melewati garis finis dengan keanggunan yang tenang, meninggalkan Bu Retno, yang masih beberapa meter di belakang, ternganga keheranan melihat perubahan mendadak itu.
+
+Pak Tejo mengerem perlahan setelah melewati garis finis. Mesinnya kini hanya menghasilkan dengungan harmonis yang samar. Ia menatap kelereng biru di sempoa warisannya. Bukan perjalanan antar bintang. Bukan efisiensi bahan bakar absolut (meskipun sepertinya sangat irit sekarang). Tapi sesuatu yang lain. Harmoni. Kesempurnaan mekanis dan numerik yang menyatu.
+
+## ## Legenda Baru dan Komite Kajian Akustik
+
+Pak Tejo memenangkan Grand Prix Bumburinggis. Ia tidak hanya mendapatkan piala berbentuk rautan pensil emas, tapi juga gelar kehormatan baru: "Maestro Sempoa Bermotor." Orang-orang tidak lagi melihatnya sebagai orang tua eksentrik, tapi sebagai visioner, seorang jenius yang berhasil menyatukan masa lalu dan masa depan di atas dua roda.
+
+Bu Retno, setelah pulih dari keterkejutannya, mendekati Pak Tejo di garis finis. Ia tidak mengucapkan selamat, tapi juga tidak marah. Ia hanya menatap Kilat Sempoa yang kini senyap dan tenang. "Suaranya... hilang," gumamnya, lebih pada dirinya sendiri. "Bagaimana?"
+
+Pak Tejo hanya tersenyum misterius dan menunjuk ke arah sempoa warisan dengan kelereng birunya. "Harmoni, Bu Retno. Semuanya tentang menemukan harmoni yang tepat."
+
+Minggu berikutnya, Bu Retno mengumumkan pembentukan subkomite baru di dalam Persatuannya: "Kajian Potensi Akustik Sempoa dalam Peredaman Suara Knalpot Klasik." Beberapa anggota menganggapnya aneh, tapi tak ada yang berani membantah presiden mereka, terutama setelah ia mulai membawa sempoa saku kecil ke rapat-rapat.
+
+Mas Bambang, tentu saja, sangat senang. Ia tidak hanya mendapatkan bayaran berupa persediaan kue lapis legit premium selama setahun penuh, tapi juga reputasi sebagai mekanik yang bisa mewujudkan ide paling gila sekalipun. Bengkelnya kini ramai dikunjungi orang-orang yang ingin memasang "sedikit sentuhan sempoa" pada kendaraan mereka, mulai dari sepeda hingga bajaj.
+
+Pak Tejo sendiri tidak lagi terobsesi mencari rahasia kosmik. Ia telah menemukan harmoninya sendiri di jalanan Kota Bumburinggis, melaju dengan Kilat Sempoa-nya yang kini tenang dan efisien, sesekali berhenti untuk membantu anak-anak menghitung PR matematika mereka menggunakan sempoa cadangan di bagasi skuternya. Kota Bumburinggis menjadi sedikit lebih tenang, sedikit lebih aneh, dan jauh lebih harmonis, berkat seorang pensiunan akuntan, skuternya, dan sebuah kelereng biru yang beruntung.
+
+---
+**Illustration:** "A quirky Indonesian man (Pak Tejo) wearing a retro helmet proudly rides a heavily modified vintage Vespa scooter ('Kilat Sempoa'). The scooter is covered in dozens of wooden abacuses of various sizes. One large abacus is mounted on the dashboard, his fingers blurring over the beads. Another antique abacus on the handlebar has a single blue marble perfectly fitted into a previously empty slot. The scooter glides silently and smoothly, leaving a faint, shimmering trail of numbers, past giant pencil obstacles from the 'Grand Prix Bumburinggis'. In the background, a woman (Bu Retno) on a pristine classic Vespa looks on in bewildered astonishment."

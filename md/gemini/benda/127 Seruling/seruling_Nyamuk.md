@@ -1,0 +1,84 @@
+# Kisah Seruling Penyedot Perhatian di Tepian Sungai Absurditas
+
+Di sebuah dusun yang namanya lebih mirip ramuan obat batuk daripada tempat tinggal, yakni Dusun Rimpang Rindang Mengambang, hiduplah seorang pria bernama Gendono Kismanto. Gendono memiliki satu obsesi: seruling bambu peninggalan kakek buyutnya yang konon katanya terbuat dari bambu yang tumbuh persis di bawah sarang elang botak yang sedang merenungi nasib percintaannya. Selain seruling, dusun tersebut juga memiliki obsesi lain, atau lebih tepatnya, masalah kronis: nyamuk. Bukan sembarang nyamuk, tapi nyamuk-nyamuk yang memiliki selera humor yang aneh dan kecenderungan untuk berdengung dengan pola irama mars pemakaman.
+
+## Bab Satu: Ambisi Musikal dan Invasi Nyamuk Filosofis
+
+Gendono Kismanto, seorang pria dengan kumis melintang yang ketebalannya menyaingi sapu ijuk kualitas ekspor, meyakini bahwa serulingnya, yang ia beri nama "Sang Penakluk Senja," memiliki kekuatan mistis. Bukan untuk memanggil hujan atau menolak bala, melainkan untuk mengendalikan populasi nyamuk di Dusun Rimpang Rindang Mengambang. "Setiap nada yang kumainkan," Gendono sering berujar pada kambingnya yang bernama Sokrates, "adalah gelombang sonik yang akan membuat para nyamuk itu mempertanyakan tujuan hidup mereka dan akhirnya memutuskan untuk bermigrasi ke dusun sebelah yang terkenal dengan industri kerupuk udangnya." Sokrates, sang kambing, biasanya hanya mengembik panjang, yang oleh Gendono diartikan sebagai persetujuan penuh.
+
+Masalahnya, nyamuk-nyamuk di dusun ini bukanlah nyamuk biasa. Mereka adalah spesies *Aedes Aesthetikus*, nyamuk yang menurut legenda setempat, merupakan reinkarnasi dari para kritikus seni yang terlalu pedas di kehidupan sebelumnya. Mereka tidak hanya menggigit, tetapi juga meninggalkan semacam ulasan filosofis singkat dalam bentuk pola bentol yang jika dibaca dengan benar (membutuhkan kacamata khusus dan imajinasi tingkat dewa), akan mengungkapkan komentar seperti "Teknik gigitan kurang greget" atau "Pemilihan lokasi pendaratan sangat klise."
+
+Setiap sore, ketika Gendono memulai resital serulingnya di beranda rumah panggungnya yang menghadap langsung ke rawa tempat para *Aedes Aesthetikus* biasa mengadakan rapat pleno mingguan, pemandangan yang terjadi sungguh di luar nalar. Alih-alih kabur terbirit-birit, kawanan nyamuk justru akan berkumpul. Mereka akan terbang membentuk formasi-formasi aneh yang menyerupai tanda tanya raksasa, atau terkadang, spiral ganda yang mengingatkan Gendono pada obat nyamuk bakar cap "Galaksi Pusing Tujuh Keliling" yang pernah ia coba dan gagal total. Dengungan mereka pun bukan dengungan panik, melainkan dengungan yang terstruktur, seolah sedang mendiskusikan kualitas vibrato Gendono.
+
+"Lihat, Sokrates!" seru Gendono suatu sore, menunjuk ke arah kerumunan nyamuk yang membentuk logo sebuah stasiun televisi swasta yang sudah bangkrut. "Mereka terpesona! Mereka bingung! Sebentar lagi mereka akan menyerah pada keindahan nada-nadaku!"
+Sokrates, yang sedang sibuk mengunyah ujung sarung Gendono, hanya memandang majikannya dengan tatapan yang bisa diartikan sebagai "Ya, ya, terserah apa katamu, yang penting sarungnya enak."
+
+## Bab Dua: Konser Akbar dan Kritik Pedas Berdengung
+
+Muak dengan kegagalan demi kegagalan yang ia anggap sebagai "proses pemahaman nyamuk terhadap seni tingkat tinggi," Gendono memutuskan untuk mengadakan sebuah konser akbar. Ia menamainya "Simfoni Senyap Pengusir Ngeselin," sebuah judul yang ironis mengingat betapa berisiknya dengungan nyamuk yang selalu mengiringi latihannya. Ia memasang pengumuman di pohon-pohon kapuk menggunakan getah nangka, mengundang seluruh warga dusun (yang sebagian besar memilih untuk mengunci diri di rumah dengan kelambu berlapis-lapis) dan, tentu saja, para nyamuk.
+
+Sebagai persiapan, Gendono melakukan ritual khusus. Ia mandi kembang tujuh rupa dicampur air rendaman kulit jengkol (untuk "aura mistis yang mengintimidasi," katanya), mengenakan jubah batik motif parang rusak yang dijahit terbalik (agar "energi negatif dari nyamuk berbalik menyerang diri mereka sendiri"), dan yang paling penting, ia menyiapkan sebuah dupa istimewa yang disebut "Asap Kahyangan Pemecah Konsentrasi." Dupa ini, menurut penjualnya yang misterius dan hanya muncul saat gerhana bulan parsial, akan mengeluarkan aroma yang membuat makhluk sekecil apapun menjadi linglung dan melupakan niat jahatnya. Gendono tidak tahu bahwa aroma dupa tersebut, bagi *Aedes Aesthetikus*, adalah paduan antara bau keju fermentasi terlangka dan parfum edisi terbatas dari desainer serangga ternama.
+
+Malam konser tiba. Panggung sederhana dari bambu didirikan di tengah lapangan dusun. Obor-obor menyala remang, memberikan suasana dramatis, atau setidaknya, membuat nyamuk lebih mudah melihat target. Gendono, dengan Sang Penakluk Senja di tangan, melangkah gagah ke atas panggung. Keheningan yang tercipta bukan karena antisipasi, melainkan karena sebagian besar warga dusun sudah terlelap dalam lindungan obat nyamuk semprot aroma lavender.
+
+Gendono menarik napas dalam, lalu meniupkan nada pertama. Sebuah nada panjang, melengking, dan sedikit fals di bagian akhir, yang menurut Gendono sendiri adalah "interpretasi modern dari kesunyian sebelum badai."
+Reaksi pertama datang dari barisan depan penonton—yakni, kawanan nyamuk. Dengungan mereka seketika berubah. Jika biasanya seperti diskusi panel yang alot, kali ini lebih mirip suara sekelompok orang yang sedang mencoba menahan tawa di acara yang sangat serius. Beberapa nyamuk bahkan terlihat terbang berputar-putar dengan kecepatan tinggi, seolah sedang mengalami vertigo auditif.
+
+Asap dari Dupa Kahyangan Pemecah Konsentrasi mulai mengepul, menyebarkan aroma khasnya yang bagi Gendono adalah wangi surga, namun bagi para nyamuk adalah undangan pesta. Bukannya linglung, mereka justru semakin bersemangat. Seekor nyamuk tambun, yang tampaknya adalah pemimpin mereka—sebut saja Profesor Dengung Alit—terlihat mendarat di ujung seruling Gendono, mengetuk-ngetuknya dengan kaki depannya seolah berkata, "Tempo Anda terlalu lambat, Bung!"
+
+Gendono, salah mengartikan semua ini, merasa di atas angin. "Mereka bingung! Mereka pusing! Musikku bekerja!" batinnya penuh kemenangan. Ia melanjutkan dengan repertoar andalannya: "Lagu Tidur Untuk Nyamuk Insomnia," "Balada Gigitan Terakhir," dan "Mars Pengusiran Massal."
+Setiap lagu disambut dengan reaksi yang semakin aneh dari para nyamuk. Saat "Lagu Tidur Untuk Nyamuk Insomnia" dimainkan, mereka malah terbang membentuk formasi barisan yang sangat rapi, seolah sedang apel pagi. Ketika "Balada Gigitan Terakhir" mengalun, dengungan mereka menjadi sangat melankolis, beberapa bahkan terlihat menyeka mata (jika nyamuk punya air mata, dan jika Gendono bisa melihatnya dari jarak sejauh itu tanpa kacamata pembesar).
+
+Puncak kekacauan terjadi saat Gendono memainkan "Mars Pengusiran Massal." Ini adalah komposisi paling kompleks, penuh dengan nada-nada tinggi menusuk dan perubahan tempo yang drastis. Para nyamuk, yang tadinya hanya berdengung dan terbang dalam formasi, kini mulai melakukan sesuatu yang belum pernah terjadi sebelumnya. Mereka mulai *menjawab* musik Gendono. Dengungan mereka tidak lagi acak, melainkan membentuk harmoni-harmoni minor yang rumit, seolah sedang menyanyikan bagian *backing vocal* yang sangat sarkastik. Beberapa kelompok nyamuk bahkan terbang membentuk not balok di udara, menunjukkan bagian mana dari komposisi Gendono yang menurut mereka "kurang memiliki resolusi harmonik yang memuaskan."
+
+Gendono, yang pendengarannya mulai terganggu oleh kombinasi serulingnya sendiri dan koor nyamuk massal, menganggap ini sebagai tanda-tanda akhir. "Mereka menyerah!" pekiknya dalam hati. "Mereka mengakui keunggulan musikku!"
+
+## Bab Tiga: Intervensi Insektisida Artistik dan Dupa yang Berkhianat
+
+Di tengah "Mars Pengusiran Massal" yang semakin hingar bingar, sesuatu yang tak terduga terjadi. Istri Kepala Dusun, Ibu Sutinah, yang terkenal dengan ketidaksabarannya terhadap segala bentuk kebisingan setelah jam sembilan malam (dan ini sudah jam sembilan lewat lima belas menit), muncul dari kegelapan. Di tangannya tergenggam sebuah kaleng semprotan insektisida ukuran jumbo merek "Anti-Nyamuk Cap Godzilla Ngamuk."
+
+"Cukup sudah Gendono!" teriak Ibu Sutinah, suaranya mengalahkan lengkingan seruling. "Konsermu ini lebih mirip ritual memanggil bala daripada mengusir nyamuk! Telingaku sudah mau copot!"
+Tanpa menunggu jawaban, Ibu Sutinah mulai menyemprotkan insektisida ke segala arah. Awan putih beraroma jeruk sintetis menyelimuti panggung.
+
+Gendono terbatuk-batuk, musiknya berhenti seketika. Para nyamuk, yang tadinya sibuk berkolaborasi secara musikal, kini menghadapi ancaman yang lebih nyata. Namun, di sinilah letak absurditas berikutnya. Nyamuk-nyamuk *Aedes Aesthetikus* ini, karena terlalu lama terpapar Dupa Kahyangan Pemecah Konsentrasi yang aromanya ternyata menetralisir efek insektisida tertentu (sebuah detail kecil yang tidak disebutkan oleh si penjual dupa misterius), menjadi kebal terhadap semprotan Ibu Sutinah.
+
+Yang terjadi malah sebaliknya. Partikel-partikel dupa yang masih melayang di udara, ketika bercampur dengan bahan kimia dari insektisida, menciptakan sebuah fenomena aneh. Nyamuk-nyamuk itu tidak mati, tidak juga pingsan. Mereka malah mulai bersin. Bersin nyamuk, perlu diketahui, adalah suara "cit-cit" yang sangat kecil, namun jika dilakukan oleh ribuan nyamuk secara bersamaan, bunyinya menjadi seperti ribuan kerincingan yang digoyangkan serempak.
+
+Efek gabungan dari aroma dupa, residu insektisida, dan bersin massal ini membuat para nyamuk menjadi sedikit... euforia. Mereka mulai terbang dengan pola yang lebih acak, beberapa menabrak hidung Gendono, yang lain mencoba menari tango di atas kepala Ibu Sutinah. Profesor Dengung Alit bahkan terlihat mencoba melakukan *breakdance* di udara, sebuah manuver yang sangat sulit bagi serangga berkaki enam.
+
+Gendono, melihat kekacauan ini, benar-benar bingung. Rencananya untuk mengusir nyamuk dengan musik gagal. Serangan insektisida Ibu Sutinah juga gagal. Malah, nyamuk-nyamuk itu kini terlihat seperti sedang berpesta pora di tengah kabut kimia.
+"Ini... ini bukan bagian dari rencanaku," gumam Gendono, Sang Penakluk Senja terkulai lemas di tangannya. Dupa Kahyangan Pemecah Konsentrasi, yang tadinya ia anggap sebagai senjata pamungkas, ternyata telah berkhianat. Atau lebih tepatnya, memiliki efek samping yang tidak tercantum dalam brosur penjualannya. Mungkin di bagian "syarat dan ketentuan berlaku" yang ditulis dengan huruf sekecil semut.
+
+Sokrates si kambing, yang sejak tadi mengamati dari pinggir lapangan, tiba-tiba mengembik keras. Bukan sembarang mengembik, tapi embikan dengan nada yang anehnya, sangat pas dengan salah satu melodi sederhana yang pernah Gendono mainkan saat ia bosan dan hanya asal tiup serulingnya—sebuah lagu anak-anak tentang bebek yang berbaris.
+
+## Bab Empat: Wahyu Tak Terduga dan Lahirnya Genre Baru
+
+Entah karena putus asa, atau karena embikan Sokrates memberinya ilham, Gendono secara refleks meniupkan melodi lagu anak-anak itu ke serulingnya. Melodi "Potong Bebek Angsa" yang sederhana, jauh dari kompleksitas komposisi-komposisi agungnya.
+Keajaiban terjadi.
+Seketika, dengungan kritis para nyamuk berhenti. Bersin-bersin mereka mereda. Mereka berhenti terbang tak beraturan. Seluruh kawanan *Aedes Aesthetikus* itu terdiam, melayang-layang di udara, seolah terhipnotis. Profesor Dengung Alit, yang tadi sedang mencoba gerakan *moonwalk* terbalik, jatuh terpukau ke atas daun pisang.
+
+Gendono, merasakan perubahan atmosfer yang drastis, melanjutkan memainkan lagu itu, sedikit ragu pada awalnya, lalu semakin percaya diri. Semakin lama ia bermain, semakin aneh reaksi para nyamuk. Mereka tidak kabur. Mereka tidak menyerang. Mereka mulai… bergoyang.
+Ya, bergoyang. Dengan gerakan yang sinkron dan ritmis, ribuan nyamuk itu bergerak ke kiri dan ke kanan mengikuti irama "Potong Bebek Angsa." Beberapa membentuk lingkaran-lingkaran kecil, menari berpasangan. Dengungan mereka kini berubah menjadi senandung pelan yang harmonis, mengiringi melodi seruling Gendono.
+
+Ibu Sutinah, yang tadinya masih memegang kaleng insektisida dengan sikap siaga, menurunkan tangannya perlahan, mulutnya menganga. Warga dusun yang tadinya mengintip dari balik jendela, kini mulai memberanikan diri keluar, menyaksikan pemandangan paling absurd yang pernah terjadi di Dusun Rimpang Rindang Mengambang.
+
+Gendono terus bermain. Ia beralih ke lagu anak-anak lainnya: "Naik-Naik ke Puncak Gunung," "Balonku Ada Lima," "Cicak-Cicak di Dinding." Setiap lagu disambut dengan antusiasme yang lebih besar dari para nyamuk. Mereka membentuk barisan polonaise, melakukan gerakan ombak, bahkan ada yang mencoba melakukan *mosh pit* versi mini di sekitar obor. Lapangan dusun itu kini lebih mirip diskotek alam terbuka untuk para serangga daripada arena pengusiran hama.
+
+Ternyata, *Aedes Aesthetikus* bukanlah penggemar musik klasik seruling yang kompleks dan penuh pretensi ala Gendono. Mereka juga bukan penggemar aroma dupa yang dianggap Gendono sebagai wewangian spiritual. Mereka, para nyamuk kritikus seni ini, diam-diam adalah penggemar berat lagu anak-anak yang riang dan sederhana. Teori Gendono tentang gelombang sonik yang membuat nyamuk mempertanyakan tujuan hidup mereka ternyata salah total. Mereka hanya ingin musik yang enak buat joget.
+
+Ketika fajar mulai menyingsing, dan Gendono kehabisan repertoar lagu anak-anak (ia tidak menyangka pengetahuannya tentang lagu PAUD akan berguna sejauh ini), para nyamuk perlahan-lahan membubarkan diri. Bukan karena terusir, tapi karena tampaknya mereka kelelahan setelah semalaman berpesta. Mereka terbang dengan teratur, tidak lagi meninggalkan ulasan filosofis dalam bentuk bentol, melainkan dengungan samar yang terdengar seperti ucapan "Terima kasih atas pestanya, sampai jumpa besok malam!"
+
+## Bab Lima: Sang Maestro Nyamuk dan Kedamaian yang Aneh
+
+Sejak malam itu, kehidupan di Dusun Rimpang Rindang Mengambang berubah. Gendono Kismanto, dari seorang seniman seruling yang gagal mengusir nyamuk, bertransformasi menjadi DJ resmi untuk komunitas *Aedes Aesthetikus*. Setiap sore, ia tidak lagi memainkan "Simfoni Senyap Pengusir Ngeselin," melainkan "Kompilasi Lagu Ceria Penghibur Jiwa Nyamuk."
+
+Warga dusun, yang awalnya skeptis, kini malah menikmati pertunjukan tersebut dari kejauhan. Gigitan nyamuk memang tidak sepenuhnya hilang, tetapi intensitasnya berkurang drastis. Para nyamuk tampaknya terlalu sibuk menikmati musik untuk melakukan aktivitas prokreasi berlebihan atau menggigit dengan penuh dendam kritikus. Mereka bahkan kadang-kadang membantu—sekelompok nyamuk pernah terlihat mengusir seekor lalat buah yang mencoba mencuri mangga Ibu Kepala Dusun, mungkin karena lalat itu tidak mengapresiasi lagu "Dua Mata Saya."
+
+Gendono sendiri merasa campur aduk. Di satu sisi, ia berhasil mencapai semacam kedamaian dengan para nyamuk. Di sisi lain, reputasinya sebagai komponis serius hancur lebur. Ia kini dikenal sebagai "Gendono Si Pawang Nyamuk Joget." Kambingnya, Sokrates, tampaknya satu-satunya yang benar-benar bangga, sering mengembikkan nada-nada lagu anak-anak sebagai permintaan lagu.
+
+Sang Penakluk Senja, seruling bambu keramat itu, kini lebih sering melantunkan melodi "Kalau Kau Suka Hati Tepuk Tangan" daripada "Mars Pengusiran Massal." Dan Dupa Kahyangan Pemecah Konsentrasi? Gendono menyimpannya baik-baik, hanya untuk dinyalakan saat ada acara khusus, seperti ulang tahun Profesor Dengung Alit (yang dirayakan dengan pesta kembang api dari kunang-kunang dan hidangan utama berupa nektar bunga sepatu).
+
+Pada akhirnya, Gendono Kismanto menemukan bahwa terkadang, solusi paling absurd datang dari kesalahpahaman yang paling besar, dan bahwa selera musik nyamuk bisa jadi jauh lebih sederhana—atau mungkin lebih ironis—daripada yang pernah ia bayangkan. Dusun Rimpang Rindang Mengambang pun hidup dalam harmoni yang aneh, diiringi lantunan seruling Gendono dan dengungan bahagia para nyamuk yang mengapresiasi seni dengan cara mereka sendiri: menari sampai pagi. Atau setidaknya, sampai ada yang menyalakan obat nyamuk bakar aroma lavender, yang ternyata mereka anggap sebagai musik *death metal*. Tapi itu, tentu saja, adalah cerita untuk hari lain.
+
+---
+**Illustration:** "An Indonesian man with a magnificent mustache, Gendono Kismanto, wearing an upside-down batik robe, playing a bamboo flute with comical intensity on a rustic stage. Swarms of mosquitoes wearing tiny party hats and monocles are dancing ecstatically in complex formations around him, illuminated by torches and the smoke from a peculiar incense burner shaped like a surprised bat. One particularly large mosquito, Professor Dengung Alit, is attempting a breakdance move on a banana leaf."

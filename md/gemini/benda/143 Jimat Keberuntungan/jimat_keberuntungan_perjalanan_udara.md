@@ -1,0 +1,72 @@
+# Balada Biji Durian Bernyanyi dan Sandal Terbang
+
+Baskoro Pangaribuan adalah pria yang nasibnya seolah dirancang oleh komite pelawak kosmik yang sedang bosan. Jika ada genangan air sedalam mata kaki di trotoar yang kering kerontang, Baskoro pasti akan menemukannya dengan presisi balistik. Jika ada promosi "beli satu gratis satu" untuk barang yang tidak dibutuhkannya, dia akan secara tidak sengaja membeli dua dan membayar tiga. Hidupnya adalah serangkaian peristiwa sial skala kecil yang terakumulasi menjadi sebuah mahakarya ketidakberuntungan. Namun, secercah harapan absurd muncul dalam bentuk Durio Ario, sebuah biji durian yang membatu seukuran kepalan tangan bayi, yang konon merupakan jimat keberuntungan super ampuh. Keampuhannya diragukan, tapi fitur uniknya tak terbantahkan: sesekali, biji itu bersenandung lirih, seringkali lagu-lagu opera Italia yang kurang populer. Baskoro mendapatkannya dari seorang penjual barang antik keliling yang matanya berkedip dengan irama morse yang tidak teratur, dengan harga tiga buah kaos kaki belang sebelah dan sebuah janji untuk tidak bertanya tentang asal-usul biji tersebut. Kini, Baskoro, seorang akuntan yang dunianya berputar di sekitar sel dan rumus Excel, harus melakukan perjalanan udara menuju Kota Berawan Aneh untuk menghadiri Konferensi Internasional Optimalisasi Rumus Spreadsheet ke-7. Perjalanan ini penting, meskipun topiknya terdengar seperti judul disertasi yang ditolak. Dan dia memutuskan, Durio Ario harus ikut serta. Jimat keberuntungan opera ini adalah satu-satunya senjatanya melawan takdir yang gemar menjahilinya.
+
+## Gerbang Menuju Ketidakpastian di Terminal Udara
+
+Bandara di Kota Seribu Genangan tampak normal di permukaan, tetapi seperti genangan khas kota itu, kedalamannya menyimpan kejutan. Baskoro menuju konter check-in Penerbangan Angin Puyuh Super Kilat (PAPSK), sebuah maskapai dengan reputasi yang... berwarna-warni. Logo mereka adalah angin puting beliung yang mengenakan topi bowler dan tersenyum penuh teka-teki. Antrean bergerak tersendat, bukan karena lambat, tapi karena setiap penumpang diwajibkan menjawab tiga pertanyaan filosofis acak oleh petugas check-in sebelum diperbolehkan menimbang koper. Pertanyaan Baskoro adalah: "Jika pohon tumbang di hutan dan tidak ada yang mendengarnya, apakah frekuensi resonansinya masih dapat dihitung menggunakan transformasi Fourier?", "Apakah kausalitas hanya ilusi yang diciptakan oleh keterbatasan persepsi temporal kita?", dan "Anda lebih suka saus kacang atau saus tomat untuk kentang goreng kosmik?". Baskoro, yang terbiasa dengan kepastian angka, menjawab dengan ragu-ragu, "Mungkin," "Saya tidak yakin," dan "Saus kacang, asalkan tidak terlalu pedas." Petugas itu mengangguk puas, seolah jawaban itu mengungkap rahasia alam semesta, lalu menempelkan stiker berbentuk capung pada kopernya.
+
+Saat koper Baskoro diletakkan di ban berjalan, Durio Ario di dalam tas jinjingnya tiba-tiba mengeluarkan nada tinggi dari "Nessun Dorma". Seketika, ban berjalan itu berhenti, berputar mundur selama tiga detik—mengirimkan beberapa koper kembali ke pemiliknya yang kebingungan—lalu melanjutkan perjalanannya seolah tidak terjadi apa-apa. Petugas check-in hanya mengangkat bahu. "Ah, gangguan kuantum minor," gumamnya. "Sering terjadi kalau bulan sedang purnama atau kalau ada yang membawa biji durian bernyanyi. Lanjutkan ke Gerbang 3.14."
+
+Baskoro berjalan menuju gerbang, melewati toko-toko bebas bea yang menjual barang-barang aneh seperti "Air Mata Buaya Kemasan Botol" dan "Bantal Leher Berbentuk Ubi Jalar". Pengumuman dari pengeras suara tidak menyebutkan nomor penerbangan, melainkan membacakan puisi-puisi haiku tentang kehilangan bagasi dan keindahan turbulensi. Di Gerbang 3.14, tidak ada jembatan garbarata modern. Yang ada hanyalah sebuah tangga tali yang terbuat dari rajutan permen licorice hitam pekat yang menjuntai dari pintu pesawat. Pesawatnya sendiri... yah, itu adalah sebuah mahakarya desain aeronautika yang membingungkan. Bentuknya menyerupai *sepatu selop* raksasa berwarna hijau lumut, lengkap dengan sol karet tebal dan hiasan bunga plastik besar di bagian depan.
+
+"Selamat datang di PAPSK penerbangan 778 tujuan Kota Berawan Aneh," sapa seorang pramugari bernama Melati Susun, yang seragamnya dihiasi pola awan kumulonimbus dan memiliki kantong ekstra untuk menyimpan cadangan optimisme. "Silakan naik dengan hati-hati. Tangga licorice ini diimpor langsung dari Negeri Manisan Absurd, jadi rasanya cukup otentik jika Anda tergoda untuk menggigitnya. Tapi kami tidak menyarankan."
+
+## Kabin Selop dan Awan Filsuf
+
+Interior pesawat selop itu ternyata lebih luas dari yang terlihat dari luar, dilapisi karpet bermotif rumput sintetis dan kursi-kursi yang empuk seperti marshmallow panggang. Jendelanya berbentuk bulat sempurna, seperti mata seekor hewan pengerat raksasa yang penasaran. Baskoro menemukan tempat duduknya di dekat jendela, di sebelah seorang pria tua berkacamata tebal yang sedang asyik membaca buku berjudul "Paradoks Probabilitas dalam Pembuatan Teh Celup".
+
+"Profesor Quibble," pria itu memperkenalkan diri tanpa mengalihkan pandangan dari bukunya. "Ahli dalam Ketidakmungkinan Teoritis. Anda pasti penumpang yang membawa artefak sonik itu?"
+
+Baskoro, sedikit terkejut, hanya bisa mengangguk sambil memeluk tas jinjingnya lebih erat. Durio Ario kini diam, mungkin sedang menyimpan tenaga untuk penampilan berikutnya.
+
+Pesawat lepas landas dengan kehalusan yang mencurigakan. Tidak ada deru mesin yang memekakkan telinga, hanya suara siulan lembut seperti teko air yang mendidih dari kejauhan. Saat pesawat menembus awan pertama, Kapten Awan Menggumpal memberikan pengumuman pertamanya melalui interkom. Suaranya tenang dan berangin, seolah dibisikkan oleh angin itu sendiri. "Selamat pagi, para penjelajah langit sementara. Ketinggian kita saat ini adalah sekitar sepuluh ribu kaki, atau setara dengan tinggi tumpukan 1.785.714 lembar roti tawar standar. Cuaca di luar sebagian besar... awan. Beberapa berbentuk seperti kelinci yang merenung, yang lain seperti keraguan masa lalu Anda. Nikmati perjalanannya. Turbulensi ringan mungkin terjadi, tapi anggap saja itu sebagai tarian spontan dari sang selop terbang."
+
+Dan memang, turbulensi datang tak lama kemudian. Namun, alih-alih guncangan kasar yang biasa, pesawat itu mulai bergerak dengan gerakan-gerakan mengalir yang aneh, seolah sedang melakukan tarian balet improvisasi di udara. Beberapa penumpang bertepuk tangan. Profesor Quibble bergumam, "Fascinating. Pola turbulensinya mengikuti kurva Lorenz Attractor, tapi dengan sentuhan gaya cha-cha."
+
+Di luar jendela, awan-awan memang mulai bertingkah aneh. Satu gumpalan besar membentuk potret sempurna wajah seorang penyanyi keroncong tahun 70-an yang sudah lama terlupakan. Gumpalan lain membentuk persamaan diferensial parsial yang rumit, sebelum perlahan larut kembali menjadi kabut. Baskoro mencengkeram Durio Ario. Biji itu mulai bergetar lembut, seolah merespons keanehan di sekitarnya.
+
+Pramugari Melati Susun mulai mendorong troli makanan. "Hidangan hari ini adalah Nasi Kejutan," umumnya ceria. "Anda tidak akan tahu apa isinya sampai Anda membukanya. Bisa jadi rendang, bisa jadi miniatur Menara Eiffel yang terbuat dari jeli, bisa juga hanya secarik kertas berisi nasihat kehidupan yang ambigu."
+
+Baskoro memilih satu kotak. Saat dibuka, gundukan nasi putih, beberapa potong ayam goreng, dan sambal tiba-tiba bergerak sendiri, merakit diri menjadi replika kecil pesawat selop terbang yang mereka tumpangi. Baskoro menatapnya, lalu menatap Profesor Quibble. Sang profesor hanya mengunyah miniatur roda pesawatnya. "Ah, nanoteknologi kuliner," katanya santai. "Inovasi terbaru PAPSK. Sedikit pamer, tapi efisien."
+
+## Opera Durian dan Mint Penyegar Napas
+
+Saat pesawat melaju lebih jauh, Durio Ario di tas Baskoro memutuskan inilah saatnya untuk pertunjukan utama. Biji itu mulai bersenandung, kali ini aria "Largo al factotum" dari *The Barber of Seville*, lengkap dengan vibrato yang menggetarkan. Senandung itu semakin keras, memenuhi kabin dengan nada-nada opera yang riang namun anehnya mengganggu.
+
+"Ah, artefak itu beraksi," komentar Profesor Quibble, menutup bukunya. "Energi soniknya mulai berinteraksi dengan medan anomali lokal."
+
+Bersamaan dengan opera durian, Baskoro merasa mulutnya agak tidak segar setelah makan miniatur pesawat. Dia merogoh sakunya dan mengeluarkan permen mint merek "Ledakan Arktik Ekstra Kuat", yang terkenal karena kemampuannya membekukan lidah selama lima menit. Dia memasukkan sebutir ke mulutnya.
+
+Efeknya instan dan tidak terduga. Kombinasi antara getaran sonik frekuensi tinggi dari Durio Ario, tekanan kabin yang tidak standar di dalam selop terbang, dan pelepasan menthol terkonsentrasi dari permen mint menciptakan medan anti-gravitasi sementara berskala mikro. Sendok garpu logam mulai melayang perlahan dari nampan makanan. Kacamata Profesor Quibble terangkat sedikit dari hidungnya. Koin-koin di saku beberapa penumpang berdenting saat mencoba melayang.
+
+"Menarik!" seru Profesor Quibble, matanya berbinar di balik kacamata yang setengah melayang. "Fenomena resonansi stoikastik yang dipicu oleh menthol! Saya harus menulis makalah tentang ini!"
+
+Pramugari Melati Susun tampak tidak terpengaruh. Dia hanya mengeluarkan jaring kupu-kupu kecil dan mulai menangkap sendok garpu yang melayang. "Mohon tetap tenang," katanya lewat interkom, suaranya sedikit teredam oleh aria Figaro. "Ini hanya efek samping minor dari sistem hiburan sonik organik kami. Akan segera normal kembali setelah biji durian menyelesaikan bagian *crescendo*-nya."
+
+Tepat saat itu, Kapten Awan Menggumpal kembali bersuara, kali ini terdengar sedikit tegang. "Para penumpang yang terhormat, kita tampaknya akan melewati sekawanan burung merpati filosofis yang sedang terlibat dalam debat sengit mengenai epistemologi empiris. Mohon kencangkan sabuk pengaman dan jangan melakukan kontak mata langsung. Mereka bisa sangat argumentatif."
+
+Di luar jendela, Baskoro bisa melihatnya. Ratusan merpati terbang dalam formasi melingkar yang kompleks, tampak saling mengangguk dan menggelengkan kepala dengan sungguh-sungguh. Pesawat selop itu harus melakukan manuver menghindar yang tajam, sedikit miring ke kiri, lalu ke kanan, seperti sedang mencoba menguping argumen para merpati tanpa ketahuan. Durio Ario mencapai nada tertinggi dalam arianya, dan tepat pada saat itu, efek anti-gravitasi mikro lenyap. Sendok garpu jatuh kembali ke nampan dengan bunyi denting serempak.
+
+## Pendaratan Lembut di Pabrik Trampolin
+
+Setelah melewati kawanan merpati filsuf, sisa perjalanan relatif tenang, jika 'tenang' bisa digunakan untuk menggambarkan penerbangan di dalam sepatu selop raksasa yang sesekali menari mengikuti irama turbulensi. Kapten Awan Menggumpal mengumumkan persiapan pendaratan dengan nada puitis. "Kita mendekati Kota Berawan Aneh, sebuah tempat di mana logika seringkali mengambil cuti panjang. Harap kembalikan meja lipat Anda ke posisi tegak lurus terhadap kemungkinan, dan pastikan pikiran Anda tersimpan aman di kompartemen atas kesadaran."
+
+Pendaratan adalah momen yang ditunggu-tunggu sekaligus ditakuti Baskoro. Akankah 'keberuntungan' Durio Ario membantunya? Pesawat mulai turun, menukik melewati lapisan awan tebal yang tampak seperti kapas gula raksasa. Kota Berawan Aneh terlihat di bawah, campuran bangunan-bangunan miring, jalan-jalan yang meliuk seperti spaghetti, dan taman-taman yang ditumbuhi jamur payung seukuran mobil.
+
+Pesawat selop itu tidak menuju landasan pacu konvensional. Sebaliknya, ia mengarah ke sebuah area luas yang dipenuhi trampolin-trampolin industri berukuran masif. Dengan keanggunan yang mengejutkan, pesawat menyentuh salah satu trampolin, memantul dua kali dengan lembut—*boing... boing*—sebelum akhirnya berhenti dengan sempurna di tengah-tengahnya. Pintu terbuka, dan tangga tali licorice kembali diturunkan.
+
+"Selamat datang di Kota Berawan Aneh," kata Melati Susun sambil tersenyum. "Terima kasih telah terbang bersama PAPSK. Hati-hati saat turun, trampolin ini sedikit licin setelah hujan imajiner semalam."
+
+Baskoro turun dengan lutut sedikit gemetar, memeluk tas berisi Durio Ario. Dia selamat. Tidak ada bencana besar, hanya serangkaian keanehan yang membingungkan. Apakah ini keberuntungan? Dia tidak yakin. Tapi dia merasa... berbeda. Lebih ringan, seolah beban ketidakberuntungan kronisnya sedikit terangkat, digantikan oleh rasa heran yang menggelitik.
+
+## Konferensi Kaus Kaki dan Kesimpulan Biji
+
+Gedung Konferensi Internasional Optimalisasi Rumus Spreadsheet ke-7 ternyata terletak tepat di sebelah pabrik trampolin. Temanya, yang baru diumumkan pagi itu melalui telegram yang dinyanyikan oleh burung kenari, adalah: "Aplikasi Teori Chaos dan Fungsi Zeta Riemann dalam Memprediksi Keberadaan Pasangan Kaus Kaki yang Hilang di Mesin Cuci". Baskoro tertegun. Ini adalah puncak absurditas.
+
+Dia melangkah masuk ke lobi konferensi. Dan di sana, di dekat meja registrasi, tergeletak sepasang kaus kaki. Polanya belang-belang biru dan kuning. Persis seperti salah satu dari tiga kaus kaki yang dia tukarkan untuk mendapatkan Durio Ario. Dia memeriksa kakinya. Benar saja, dia memakai pasangannya yang lain.
+
+Baskoro mengambil kaus kaki itu. Rasanya seperti kemenangan kecil yang aneh. Dia menepuk tasnya. Durio Ario diam, mungkin puas dengan hasil kerjanya. Baskoro mulai mengerti. Jimat itu tidak membawa keberuntungan dalam artian konvensional – menang lotre atau menemukan dompet penuh uang. Jimat itu membawa jenis keberuntungan yang berbeda: keberuntungan yang *menarik*, yang membuat hidupnya tidak lagi sekadar rangkaian kesialan membosankan, melainkan sebuah petualangan absurd yang tak terduga. Dia tersenyum, senyum tulus pertama dalam waktu yang lama. Mungkin perjalanan udara dengan sandal terbang dan opera durian tidak terlalu buruk. Setidaknya, sekarang dia punya sepasang kaus kaki lengkap dan cerita yang sangat aneh untuk dimasukkan ke dalam kolom 'Catatan Lain-lain' di laporan pengeluarannya. Konferensi tentang kaus kaki hilang tiba-tiba terasa sangat relevan.
+
+---
+**Illustration:** "A giant, green clog-shaped airplane with a large plastic flower decoration is bouncing gently on a massive industrial trampoline under a sky filled with clouds shaped like philosophical pigeons and mathematical equations. A licorice rope ladder hangs from the plane's door. Below, a man in an accountant's suit (Baskoro) stands looking bewildered but holding a humming, petrified durian seed."

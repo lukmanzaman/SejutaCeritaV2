@@ -1,0 +1,42 @@
+# Ketika Sel Mengguncang Jarum
+
+### Obsesi Satu Sel Barnaby
+
+Barnaby Crumb bukanlah tipe orang yang Anda undang ke pesta makan malam jika Anda mengharapkan percakapan yang, katakanlah, berpusat pada topik selain protozoa. Kecintaannya pada dunia mikroskopis, khususnya pada spesimen *Amoeba proteus* yang ia beri nama Archibald, melampaui batas kewajaran dan memasuki wilayah yang oleh sebagian besar psikiater akan disebut sebagai "zona merah yang memerlukan intervensi segera". Laboratorium daruratnya, yang dijejalkan ke dalam apa yang dulunya adalah lemari pakaian berukuran besar di apartemen studionya, lebih mirip tempat kejadian perkara ilmiah daripada pusat penelitian. Tabung reaksi berjejer seperti tentara yang bingung, mikroskop tua berkarat di sudut seolah merenungkan pilihan hidupnya, dan di tengah semua itu, Archibald berdenyut malas dalam cawan petri di bawah lampu penghangat yang diselamatkan dari tempat pembuangan akhir.
+
+Namun, fokus Barnaby hari ini bukanlah pada keanggunan pseudopodia Archibald yang bergerak lambat. Bukan. Fokusnya tertuju pada musuh bebuyutannya yang mengkilap dan digital: timbangan badan. Timbangan itu, sebuah model canggih yang konon bisa mengukur lemak tubuh, massa tulang, dan tingkat hidrasi (meskipun Barnaby curiga ia hanya menebak berdasarkan algoritma yang ditulis oleh programmer yang kurang tidur), telah menunjukkan pola yang sangat meresahkan selama beberapa minggu terakhir. Berat badannya berfluktuasi seperti grafik saham perusahaan startup teknologi yang tidak stabil. Pagi ini, angkanya turun lagi tiga ratus gram penuh. Tiga ratus gram! Itu setara dengan hamster berukuran sedang, atau mungkin secangkir kopi yang sangat, sangat besar. Ke mana perginya massa itu?
+
+"Archibald, kau tahu sesuatu tentang ini?" gumam Barnaby pada cawan petri. Archibald, tentu saja, tidak menjawab, hanya terus melakukan tarian amorfnya yang lambat, sebuah balet seluler yang bagi Barnaby lebih memukau daripada seluruh produksi *Swan Lake*. Barnaby punya teori. Teori yang liar, tidak berdasar, dan benar-benar tidak masuk akal menurut standar ilmiah mana pun kecuali miliknya sendiri. Ia curiga ada semacam... pertukaran. Pertukaran massa subatomik antara dirinya dan Archibald setiap kali ia memberi makan sang amuba sesuatu yang istimewa.
+
+### Eksperimen Gula dan Penurunan Gravitasi
+
+Hari ini adalah hari istimewa. Itu adalah hari ulang tahun Barnaby yang ke-empat puluh dua setengah (dia merasa penting untuk merayakan interval setengah tahunan), dan dia memutuskan untuk berbagi sedikit kue cokelat sisa semalam dengan Archibald. Bukan potongan besar, tentu saja. Hanya remah-remah kecil yang ia hancurkan dengan hati-hati menggunakan ujung penjepit steril.
+
+"Selamat ulang tahun untuk kita, sobat kecil," katanya sambil menjatuhkan remah-remah itu ke dalam medium kultur Archibald. Sang amuba, atau setidaknya begitulah interpretasi Barnaby, tampak bergerak sedikit lebih antusias, pseudopodia-nya menjangkau ke arah partikel cokelat seperti tentakel miniatur yang kelaparan.
+
+Barnaby mengamati dengan saksama melalui mikroskop selama hampir satu jam, mencatat setiap kedutan dan aliran sitoplasma. Dia bahkan menggambar sketsa cepat di buku catatannya yang sudah penuh coretan, di samping diagram yang tampak mencurigakan berjudul "Skema Awal Transferensi Massa Via Gula Kompleks". Sketsa itu lebih mirip coretan anak TK yang mencoba menggambar ubur-ubur daripada representasi ilmiah, tapi bagi Barnaby, itu adalah bukti.
+
+Ketika dia akhirnya menjauh dari mikroskop, dia merasakan sesuatu yang aneh. Perasaan ringan. Bukan ringan hati karena merayakan ulang tahun setengah tahunannya, tetapi ringan secara fisik. Seolah-olah gravitasi memutuskan untuk sedikit melonggarkan cengkeramannya pada kerangka tubuhnya yang agak bungkuk. Dengan firasat buruk yang bercampur dengan rasa ingin tahu ilmiah yang tidak pada tempatnya, dia melangkah ke atas timbangan badan terkutuk itu.
+
+Angka digital berkedip sejenak sebelum menetap. Turun. Bukan tiga ratus gram. Tapi satu setengah kilogram penuh. Satu setengah kilogram! Itu setara dengan seekor chihuahua kecil atau mungkin sebuah nanas ukuran keluarga. Barnaby ternganga. Dia menoleh ke arah cawan petri Archibald. Cairan di dalamnya tampak sedikit lebih keruh, sedikit lebih padat. Dan apakah Archibald terlihat... lebih besar? Sedikit lebih bulat?
+
+"Ini dia!" seru Barnaby, lupa sejenak pada kengerian kehilangan massa tubuhnya sendiri. "Teori Transferensi Massa Sub-seluler terbukti! Gula adalah katalisnya!" Dia mulai mencoret-coret dengan panik di buku catatannya lagi, mengabaikan perutnya yang keroncongan dan perasaan aneh bahwa ujung jarinya tampak sedikit tembus pandang di bawah cahaya lampu meja.
+
+### Konsekuensi Protozoa yang Membesar
+
+Selama beberapa hari berikutnya, Barnaby melanjutkan eksperimennya dengan semangat seorang martir ilmiah. Dia memberi Archibald sisa lasagna, sepotong kecil keju cheddar, bahkan setetes soda jeruk (yang membuat Archibald tampak berdenyut dengan kecepatan yang mengkhawatirkan). Setiap kali, hasilnya sama: Barnaby kehilangan berat badan dengan kecepatan yang membuat para ahli diet di seluruh dunia akan menangis karena iri (atau mungkin ngeri), sementara Archibald... bertambah besar.
+
+Amuba itu tidak lagi hanya sebuah titik mikroskopis. Sekarang ia terlihat dengan mata biasa, gumpalan gelatin abu-abu keperakan seukuran kelereng besar yang berdenyut di dasar cawan petri. Barnaby harus memindahkannya ke wadah yang lebih besar, sebuah mangkuk sup bekas yang ia sterilkan dengan merebusnya selama dua puluh menit (yang membuat apartemennya berbau seperti sup basi dan pemutih).
+
+Sementara itu, Barnaby sendiri mulai mengalami efek samping yang agak tidak menyenangkan dari penurunan berat badannya yang cepat. Dia merasa melayang saat berjalan, sering kali harus berpegangan pada perabotan agar tidak membentur langit-langit. Pakaiannya menggantung di tubuhnya seperti karung goni. Suatu pagi, ketika mencoba membuka sekaleng kacang polong, dia secara tidak sengaja melayang beberapa inci dari lantai. Itu adalah momen yang membingungkan antara kemenangan fisika anomali dan teror praktis karena tidak bisa mencapai pembuka kaleng.
+
+Timbangan badan sekarang menunjukkan angka yang benar-benar menggelikan. Dia telah kehilangan hampir lima belas kilogram. Dia praktis menjadi versi dirinya yang lebih ringan dan sedikit transparan. Ketika dia melihat Archibald, yang sekarang seukuran bola tenis kecil dan berdenyut dengan energi yang tampak mengancam di dalam mangkuk supnya, sebuah kesadaran yang dingin dan tidak nyaman mulai merayap masuk ke dalam benak Barnaby yang terlalu fokus pada sains.
+
+Mungkin, hanya mungkin, teori "Transferensi Massa Sub-seluler Via Gula Kompleks" miliknya memiliki beberapa kelemahan praktis. Mungkin menukar massa tubuh Anda dengan amuba peliharaan bukanlah jalur evolusi berikutnya, melainkan jalan satu arah menuju menjadi balon manusia yang sangat ringan dan mungkin bisa meletus jika terkena benda tajam.
+
+Dia melihat ke arah Archibald, lalu ke timbangan badan, lalu ke tangannya yang tampak semakin pucat. "Baiklah, Archibald," desahnya, suaranya terdengar tipis di udara. "Sepertinya kita perlu bicara tentang dietmu. Dan mungkin... dietku juga. Mungkin kita mulai dengan sesuatu yang sedikit lebih hambar? Seperti... air?"
+
+Archibald hanya berdenyut sebagai jawaban, gumpalan protoplasma raksasa yang kini menyimpan berat satu setengah Barnaby dalam bentuk sel tunggal yang sangat membingungkan. Pertanyaan yang lebih besar sekarang bukanlah bagaimana Archibald melakukannya, tetapi bagaimana Barnaby akan mendapatkan kembali kilogram-kilogramnya yang hilang sebelum dia benar-benar tertiup angin sepoi-sepoi berikutnya. Mungkin Archibald menyukai brokoli? Itu patut dicoba.
+
+---
+**Illustration:** "A slightly transparent, thin man wearing oversized clothes floating a few inches off the floor in a cluttered, makeshift lab. He's anxiously looking at a giant, pulsating amoeba the size of a tennis ball contained in a soup bowl on a table. Next to the bowl is a digital scale flashing a ridiculously low weight number. The style is whimsical, absurd, and slightly unsettling, reminiscent of quirky scientific diagrams gone wrong."

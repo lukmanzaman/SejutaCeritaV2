@@ -1,0 +1,118 @@
+# Balada Alpukat Berdendang di Kota Mengapung
+
+Di sebuah sudut realitas yang agak penyok dan berbau samar-samar seperti roti panggang kemarin sore, terdapat Kota Mengapung Apungkado. Kota ini, sesuai namanya yang sedikit malas dan terlalu deskriptif, mengapung. Bukan di atas awan atau harapan palsu, melainkan di atas sebuah danau luas berisi guacamole suam-suam kuku. Fondasi kota ini adalah rangkaian daun teratai raksasa yang secara misterius menolak untuk tenggelam atau dimakan oleh ikan-ikan vegetarian danau. Bangunannya? Oh, itu bagian terbaiknya. Arsitektur Apungkado didominasi oleh bentuk-bentuk perkakas dapur berukuran masif: rumah berbentuk parutan keju, kantor walikota menyerupai pembuka kaleng raksasa, dan perpustakaan umum yang megah dalam wujud sebuah sendok sayur antik. Di kota inilah Agusdrian Pipilaka, seorang pensiunan pembisik merpati yang kini mendedikasikan hidupnya pada apresiasi alpukat, menjalani hari-harinya yang relatif tenang, hingga sebuah alpukat memutuskan untuk mengubah segalanya dengan sebuah aria.
+
+## Kota yang Lebih Hijau dari Rumput Tetangga Sebelah
+
+Kota Mengapung Apungkado bukanlah tempat biasa, bahkan untuk standar tempat-tempat yang tidak biasa. Danau Guacamole Suam-Suam Kuku, misalnya, memiliki temperatur konstan yang menurut legenda lokal sangat ideal untuk meditasi tapi agak mengecewakan untuk dijadikan saus cocol keripik. Penduduknya, campuran unik antara manusia, beberapa jenis sayuran semi-sadar, dan sejumlah kecil perabotan rumah tangga yang tampaknya telah mencapai tingkat kesadaran tertentu (kursi goyang di alun-alun kota terkenal suka memberi nasihat karir yang buruk), menjalani hidup dengan tingkat keanehan yang dianggap normal.
+
+Agusdrian Pipilaka tinggal di sebuah apartemen sederhana namun ikonik yang berbentuk parutan keju bertingkat tiga – jendela-jendelanya adalah lubang-lubang parutan itu sendiri, memberikan privasi yang meragukan tetapi ventilasi yang luar biasa. Setelah karir panjang dan cukup membingungkan sebagai pembisik merpati profesional (ia mengklaim bisa memahami keluh kesah eksistensial mereka tentang remah roti dan patung perunggu), Agusdrian memutuskan untuk pensiun dan mengejar hasratnya yang lebih tenang: alpukat. Ia mengagumi teksturnya, warnanya yang menenangkan, dan potensi kulinernya yang tak terbatas, dari olesan roti hingga bahan utama dalam eksperimen smoothie yang seringkali berakhir dengan ledakan kecil di dapurnya.
+
+Rutinitas paginya melibatkan kunjungan ke Pasar Buah Berbisik, sebuah pasar terapung kecil di salah satu daun teratai yang lebih reyot. Di sana, di antara tumpukan tomat yang bergosip dan mentimun yang suka melantunkan pantun jenaka, Agusdrian akan dengan cermat memeriksa calon alpukatnya. Ia memiliki metode khusus: menekan lembut, mencium aromanya, dan terkadang, jika tidak ada yang melihat, membisikkan kata-kata penyemangat pada buah tersebut. Selalu terselip di kantong rompinya yang sedikit usang adalah sebuah kantong kecil berisi 'Biji Kenari Pelangi'. Ini adalah peninggalan dari masa lalunya sebagai pembisik merpati – biji-bijian aneh berwarna-warni yang konon dapat meningkatkan kejernihan vokal dan menambah nada optimistis pada kicauan burung. Agusdrian membawanya lebih karena kebiasaan dan nostalgia daripada keyakinan akan khasiatnya pada buah-buahan, meskipun ia pernah curiga biji itu membuat jeruk di mangkuk buahnya terlihat sedikit lebih ceria.
+
+Sang narator, yang kebetulan memiliki akses ke catatan harian Agusdrian (jangan tanya bagaimana), merasa perlu menambahkan bahwa obsesi Agusdrian pada alpukat mungkin sedikit berlebihan. Catatan itu penuh dengan ode puitis untuk tingkat kematangan yang sempurna dan diagram rumit tentang cara terbaik memotong alpukat untuk memaksimalkan rasio daging buah terhadap biji. Tapi, siapa kita untuk menghakimi gairah seorang pensiunan pembisik merpati di kota yang terapung di atas guacamole?
+
+## Sebuah Getaran Ganjil di Lorong Alpukat Impor
+
+Suatu Selasa pagi yang cerah seperti biasanya di Apungkado (artinya, sedikit lembap dengan aroma samar alpukat dari danau di bawah), Agusdrian sedang menjalankan ritualnya di Pasar Buah Berbisik. Ia baru saja selesai mendengarkan keluhan panjang dari sekelompok bawang bombay tentang kenaikan harga pupuk kandang ketika ia merasakan sesuatu yang aneh. Bukan sekadar getaran biasa dari perahu penjual yang bergoyang atau dengungan konstan dari Pak Tua Dengung, penjual madu lokal yang berkomunikasi hampir secara eksklusif melalui senandung. Ini adalah getaran yang halus, berirama, dan terasa... musikal.
+
+Dengan rasa ingin tahu yang mengalahkan keengganannya untuk berinteraksi dengan bagian pasar yang menjual 'Alpukat Varietas Langka dan Mungkin Sedikit Berhantu', Agusdrian mengikuti sumber getaran tersebut. Lorong itu remang-remang, diterangi oleh lentera yang terbuat dari kulit jeruk bali kering. Di sebuah kios kecil yang dijaga oleh seorang wanita dengan kacamata setebal dasar botol soda, tumpukan alpukat dengan bentuk dan warna aneh dipajang. Ada alpukat berbentuk bintang, alpukat berwarna biru langit, bahkan satu yang tampaknya berdenyut pelan (Agusdrian memutuskan untuk tidak menyelidikinya lebih lanjut).
+
+Tangannya tertarik pada satu spesimen tertentu. Ukurannya cukup besar, kulitnya hijau tua dengan sedikit tonjolan aneh, dan permukaannya berkilauan samar di bawah cahaya lentera. Saat Agusdrian mengambilnya, getaran itu menjadi lebih jelas, seperti dengungan lembut yang merambat melalui ujung jarinya. Rasanya hampir seperti alpukat itu sedang... bersenandung pada dirinya sendiri.
+
+"Ah, yang itu," kata penjual berkacamata tebal, suaranya seperti kerikil yang digiling. "Spesies *Persea Melodica*. Agak temperamental, tapi bijinya konon bisa dipakai sebagai metronom alami."
+
+Agusdrian, yang selalu menyukai hal-hal aneh (warisan dari bergaul terlalu lama dengan merpati filosofis), tidak ragu-ragu. Ia menukar beberapa koin Apungkado (yang berbentuk seperti keripik tortilla kecil) dengan alpukat unik itu. Saat ia berjalan pulang, alpukat di tangannya terasa hangat dan terus bergetar lembut, seolah menyimpan rahasia besar atau sekadar mencerna sarapannya.
+
+## Konser Mini di Atas Piring Keramik Retak
+
+Kembali di apartemen parutan kejunya, Agusdrian meletakkan alpukat barunya di atas piring keramik favoritnya – sebuah piring warisan dengan pola bunga matahari yang sedikit retak di bagian tepinya. Ia kemudian melanjutkan rutinitas sorenya: menyeduh teh Earl Grey dengan tambahan bergamot ekstra dan sejumput pala (sebuah kombinasi yang menurut teman-temannya menjelaskan banyak hal tentang kepribadiannya).
+
+Saat air mendidih dan aroma teh mulai memenuhi ruangan, sesuatu yang luar biasa terjadi. Alpukat di atas piring mulai bersenandung lebih keras, nadanya jelas dan merdu. Agusdrian berhenti mengaduk tehnya, sendok tehnya tergantung di udara. Perlahan, senandung itu berkembang menjadi sebuah lagu. Bukan sembarang lagu, tapi sebuah balada opera yang penuh perasaan, dinyanyikan dalam nada bariton yang kaya dan mengejutkan. Liriknya (yang entah bagaimana bisa dipahami Agusdrian, mungkin sisa kemampuan telepati dari zaman merpatinya) berkisah tentang perjuangan eksistensial sebuah alpukat yang merindukan kematangan sempurna sambil takut akan nasib menjadi guacamole.
+
+Agusdrian terpana. Mulutnya ternganga, tehnya terlupakan. Ini adalah hal paling absurd yang pernah ia saksikan, dan mengingat ia pernah menyaksikan seekor merpati mencoba menjelaskan teori relativitas umum menggunakan remah roti, itu adalah pernyataan yang cukup kuat. Saat lagu mencapai crescendo yang emosional, Agusdrian memperhatikan sesuatu yang lebih aneh lagi: sendok teh yang masih dipegangnya mulai membengkok perlahan ke atas, seolah memberi hormat pada penampilan tersebut.
+
+Karena dorongan impulsif – atau mungkin hanya karena kecanggungan – Agusdrian menjatuhkan kantong Biji Kenari Pelangi miliknya di dekat piring. Beberapa biji berwarna-warni tumpah ke permukaan alpukat. Seketika, suara alpukat menjadi lebih bersemangat, nadanya lebih jernih, dan vibrasinya lebih kuat. Sendok tehnya kini membengkok hampir membentuk sudut siku-siku.
+
+Dengan kekaguman yang meluap, Agusdrian memutuskan bahwa alpukat ini layak mendapatkan nama yang agung. Setelah mempertimbangkan beberapa pilihan (termasuk 'Alpukado Pavarotti' dan 'Si Hijau Bersuara Emas'), ia memutuskan: Alpokad Melodio Prima VI. Angka Romawi ditambahkan hanya untuk membuatnya terdengar lebih penting dan sedikit misterius.
+
+## Dari Apartemen Parutan Keju ke Panggung Terbuka (yang Sedikit Miring)
+
+Agusdrian Pipilaka bukanlah tipe orang yang bisa menyimpan rahasia sebesar alpukat bernyanyi opera. Meskipun ia mencoba untuk bersikap biasa saja, antusiasmenya meluap seperti adonan roti yang terlalu banyak ragi. Ia menceritakannya kepada tukang pos (yang hanya mengangguk sopan sambil menyerahkan tagihan air), kepada penjual roti langganannya (yang menyarankan agar Agusdrian mengurangi konsumsi pala dalam tehnya), dan akhirnya, kepada tetangganya di lantai bawah (sebuah teko antik yang komunikatif bernama Pak Ceret).
+
+Pak Ceret, yang memiliki koneksi sosial luas di kalangan perabotan kota, menyebarkan berita itu lebih cepat daripada gosip tentang diskon mentega di supermarket. Dalam waktu singkat, kerumunan kecil mulai berkumpul di luar apartemen parutan keju Agusdrian setiap sore, berharap bisa mendengar sepenggal nada dari Alpokad Melodio Prima VI. Awalnya Agusdrian ragu-ragu, tetapi melihat wajah-wajah penuh harap (dan beberapa gagang pintu yang tampak penasaran), ia mulai mengadakan konser-konser kecil dan rahasia di balkon apartemennya yang sempit.
+
+Alpokad Melodio, tampaknya menikmati perhatian itu, tampil dengan penuh semangat. Repertoarnya berkembang dari balada kesepian menjadi aria-aria megah tentang fotosintesis dan bahkan interpretasi ulang lagu-lagu pop lokal versi alpukat. Popularitasnya meroket. Alpukat itu menjadi sensasi lokal, bintang baru di langit Apungkado yang sudah cukup aneh.
+
+Namun, ketenaran selalu menarik perhatian yang tidak diinginkan. Berita tentang alpukat bernyanyi sampai ke telinga Nyonya Kripik Kentang, presiden Perkumpulan Penggemar Kunyahan Monoton (PPKM). Nyonya Kripik adalah seorang wanita dengan postur kaku, rambut disanggul begitu kencang hingga tampak menyakitkan, dan keyakinan fanatik bahwa makanan haruslah diam, dapat diprediksi, dan idealnya, berwarna krem pucat. Baginya, alpukat yang menyanyikan opera adalah puncak kekacauan kuliner, sebuah penghinaan terhadap ketertiban dan kesopanan rasa. Narator ini harus mengakui, meskipun agendanya mengerikan, kerah bajunya yang selalu kaku dan putih bersih benar-benar mengagumkan. Sebuah standar kerapian yang patut dicita-citakan, terlepas dari niat jahatnya untuk membungkam buah-buahan berbakat. Nyonya Kripik memutuskan bahwa Alpokad Melodio harus dihentikan, demi kelestarian dunia kudapan yang hambar.
+
+## Teori Akustik Buah dan Ancaman Pengupasan Paksa
+
+Tepat ketika Agusdrian mulai khawatir tentang tatapan tajam dari anggota PPKM yang sering berkeliaran di dekat apartemennya (mereka mudah dikenali dari ekspresi datar dan pilihan busana berwarna beige), seorang tokoh baru muncul: Profesor Pudar Warna. Profesor ini adalah akademisi terkemuka (atau setidaknya, satu-satunya) dari Fakultas Sonik yang Dapat Dimakan di Universitas Apungkado (kampusnya berbentuk blender raksasa, tentu saja).
+
+Profesor Pudar Warna muncul di depan pintu Agusdrian suatu pagi, membawa serangkaian peralatan aneh yang terbuat dari bambu, batok kelapa, dan beberapa sendok garpu yang dimodifikasi secara kreatif. Rambutnya acak-acakan seolah baru saja berdebat sengit dengan kaktus, dan matanya bersinar dengan antusiasme ilmiah yang sedikit mengkhawatirkan.
+
+"Ah, Tuan Pipilaka!" serunya, mengabaikan formalitas seperti jabat tangan dan langsung memeriksa Alpokad Melodio yang sedang berjemur di jendela. "Saya Profesor Pudar Warna. Saya telah mendengar tentang fenomena sonik yang luar biasa ini!"
+
+Profesor menjelaskan teorinya yang rumit tentang "resonansi biji internal" yang hanya terjadi pada varietas alpukat tertentu. Menurutnya, getaran unik biji Alpokad Melodio diperkuat oleh kombinasi langka antara kelembaban atmosferik spesifik Apungkado dan medan energi halus yang dipancarkan oleh danau guacamole suam-suam kuku. "Ini penemuan abad ini!" pekiknya, sambil mencoba mengukur frekuensi vokal alpukat menggunakan mikrofon batok kelapa yang terhubung ke sebuah labu siam.
+
+Namun, Profesor Pudar Warna juga membawa peringatan serius. "Nyonya Kripik Kentang dan para pengikutnya," bisiknya, menurunkan suaranya seolah dinding parutan keju memiliki telinga (yang mungkin saja benar di Apungkado), "mereka melihat alpukat ini sebagai ancaman. Mereka mungkin mencoba... intervensi. Pembungkaman paksa!"
+
+Agusdrian bergidik. "Pembungkaman paksa? Apa maksud Anda?"
+
+"Metode mereka bisa brutal," lanjut Profesor, matanya menyipit. "Pengupasan kulit secara agresif untuk merusak resonator eksternal. Atau lebih buruk lagi... blender. Mereka bisa mengubah mahakarya sonik ini menjadi smoothie yang mengecewakan dan sunyi!"
+
+Narator ini, meskipun biasanya skeptis terhadap akademisi yang menggunakan sayuran sebagai peralatan ilmiah, harus mengakui bahwa kredibilitas Profesor Pudar Warna sedikit meningkat dengan peringatan yang mengerikan ini. Namun, keraguan tetap ada pada keefektifan mikrofon batok kelapanya. Tampaknya lebih mungkin menangkap suara angin daripada nuansa halus opera alpukat.
+
+## Audisi Terbesar Sejak Penemuan Roti Tawar Bisa Bicara
+
+Ancaman dari Nyonya Kripik Kentang membuat Agusdrian gelisah. Ia tahu ia harus melindungi Alpokad Melodio. Profesor Pudar Warna menyarankan solusi: publisitas. Jika seluruh kota mencintai alpukat bernyanyi itu, Nyonya Kripik akan kesulitan untuk bertindak tanpa memicu kemarahan publik (atau setidaknya, ketidaksetujuan yang diungkapkan dengan sopan).
+
+Kesempatan emas datang dalam bentuk festival tahunan Kota Mengapung Apungkado: Pesta Panen Raya dan Kompetisi Bakat Antar Spesies, yang acara puncaknya adalah "Guacapella Agung". Kompetisi ini biasanya menampilkan talenta-talenta seperti lobak yang bisa melakukan yodel, kelompok mentimun beatbox, dan sesekali, brokoli yang mencoba stand-up comedy (biasanya dengan hasil yang menyedihkan). Ini adalah panggung yang sempurna untuk memperkenalkan Alpokad Melodio kepada khalayak yang lebih luas.
+
+Agusdrian mendaftarkan Alpokad Melodio Prima VI dalam kategori 'Solo Vokal Buah Eksotis'. Persiapannya sangat teliti. Ia mengikuti saran Profesor Pudar Warna, memberikan Alpokad Melodio tetesan embun pagi yang dikumpulkan dari anggrek langka (yang tumbuh di gagang pintu balai kota) untuk menjaga pita suara... atau apa pun yang dimiliki alpukat untuk bernyanyi. Ia juga dengan hati-hati memoles kulit alpukat itu dengan kain sutra setiap malam sambil menyenandungkan lagu-lagu pengantar tidur. Tentu saja, kantong Biji Kenari Pelangi selalu ada di dekatnya, seperti jimat keberuntungan yang berpotensi mengubah akustik.
+
+Sementara itu, Nyonya Kripik Kentang tidak tinggal diam. Mendengar partisipasi Alpokad Melodio di Guacapella Agung, ia melihatnya bukan sebagai ancaman, tetapi sebagai kesempatan sempurna untuk melaksanakan rencananya. Di panggung terbuka, di depan seluruh kota, ia akan membungkam alpukat itu sekali dan untuk selamanya, membuktikan supremasi keheningan dan rasa hambar. Rencananya melibatkan semprotan misterius dan dua antek yang sangat sopan.
+
+## Bisikan Jahat di Balik Aroma Jeruk Nipis
+
+Malam Guacapella Agung tiba. Panggung utama, yang dibangun di atas daun teratai terbesar di danau dan berbentuk seperti garpu raksasa (atau *spork*, tergantung sudut pandang), berkilauan di bawah cahaya lampion kulit durian. Udara dipenuhi kegembiraan, antisipasi, dan aroma samar guacamole hangat dari danau di bawahnya. Para kontestan bersiap di belakang panggung: sekelompok wortel sedang melakukan pemanasan vokal dengan nada tinggi, sebuah nanas mencoba melakukan juggling dengan bijinya sendiri, dan Agusdrian dengan gugup mengipasi Alpokad Melodio yang diletakkan di atas bantal beludru kecil.
+
+Saat giliran Alpokad Melodio semakin dekat, Agusdrian melihat aktivitas mencurigakan. Nyonya Kripik Kentang, tampak lebih kaku dari biasanya dalam balutan setelan beige-nya, terlihat berbisik dengan dua sosok tinggi yang mengenakan kostum... botol garam dan merica raksasa? Ini pasti antek-anteknya. Mereka tampak sangat sopan, membungkuk sedikit setiap kali Nyonya Kripik berbicara, tetapi mata mereka yang tersembunyi di balik lubang-lubang kecil kostum tampak menyimpan niat buruk.
+
+Agusdrian melihat salah satu dari mereka menyelinap ke dekat sistem suara Profesor Pudar Warna – rangkaian rumit bambu dan batok kelapa yang dimaksudkan untuk memperkuat suara Alpokad Melodio. Sementara itu, Nyonya Kripik sendiri terlihat memegang sebuah botol semprot yang tampak mencurigakan, berlabel "Penyegar Udara Aroma Jeruk Nipis Alami". Namun, Agusdrian curiga isinya jauh lebih jahat dari sekadar pengharum ruangan. Ia pernah mendengar rumor tentang "Serum Keheningan" yang dikembangkan oleh divisi riset rahasia PPKM, yang mampu meredam suara apa pun dalam radius beberapa meter.
+
+Profesor Pudar Warna, terlalu sibuk menyetel mikrofon batok kelapanya, tidak menyadari bahaya yang mengintai peralatannya. Agusdrian merasa jantungnya berdebar kencang. Pertunjukan Alpokad Melodio dalam bahaya. Ia menggenggam kantong Biji Kenari Pelangi di sakunya, bertanya-tanya apakah jimat kecil ini bisa melakukan keajaiban malam ini.
+
+## Opera Alpukat yang Mengguncang Danau Guacamole Hangat
+
+"Dan sekarang," suara MC (sebuah mikrofon tua dengan kumis palsu) menggema di atas panggung spork raksasa, "penampilan yang kita semua tunggu-tunggu! Berikan tepuk tangan meriah untuk... Alpokad Melodio Prima VI!"
+
+Agusdrian dengan hati-hati membawa bantal beludru berisi Alpokad Melodio ke tengah panggung. Profesor Pudar Warna memberikan acungan jempol dari samping sistem suaranya yang tampak rapuh. Lampu sorot (yang ditenagai oleh kunang-kunang yang sangat terlatih) terfokus pada alpukat hijau mengkilap itu.
+
+Saat nada pertama yang lembut dan merdu mulai mengalun dari Alpokad Melodio, kekacauan dimulai. Antek berkostum Merica mencoba mencabut kabel utama dari amplifier bambu Profesor Pudar Warna. Nyonya Kripik Kentang mengangkat botol semprotnya, siap melepaskan Serum Keheningan beraroma jeruk nipis palsu.
+
+Melihat ini, Agusdrian panik. Dalam gerakan refleks yang kikuk, ia mencoba menghalangi Nyonya Kripik, tetapi malah tersandung kakinya sendiri. Kantong Biji Kenari Pelangi terlepas dari sakunya, isinya tumpah ruah, menghujani Alpokad Melodio seperti konfeti berwarna-warni.
+
+Apa yang terjadi selanjutnya akan diceritakan turun-temurun di Apungkado (atau setidaknya sampai festival tahun depan). Terkena dosis penuh Biji Kenari Pelangi, Alpokad Melodio tidak hanya bernyanyi; ia melepaskan gelombang sonik opera yang dahsyat. Suaranya, diperkuat secara tak terduga oleh kombinasi biji ajaib dan mungkin akustik aneh panggung berbentuk spork, memenuhi seluruh penjuru danau.
+
+Ini bukan lagi sekadar balada; ini adalah epik. Lagu itu berkisah tentang perjalanan kosmik sebuah biji alpukat melalui ruang dan waktu, mimpinya untuk menjadi guacamole terhebat di alam semesta, penemuannya akan kekuatan musik, dan akhirnya, penerimaannya atas takdir sebagai penyanyi opera buah. Nada-nadanya begitu kuat hingga danau guacamole suam-suam kuku mulai beriak hebat, menciptakan ombak-ombak kecil yang membasahi tepi daun teratai.
+
+Efeknya pada lingkungan sekitar sangat dramatis. Semua bangunan berbentuk perkakas dapur di kota mulai berdentang serempak, menciptakan simfoni perkusi dadakan yang anehnya harmonis. Kerah kaku Nyonya Kripik Kentang layu seketika, terkulai lemas seperti selada yang kepanasan. Antek Garam dan Merica mulai menari salsa tanpa sadar, gerakan mereka kaku tapi berirama. Penonton terpukau; beberapa mulai melayang beberapa inci dari tanah, ekspresi mereka campuran antara kebingungan dan kekaguman murni. Profesor Pudar Warna, mikrofon batok kelapanya kini bergetar hebat, dengan panik mencatat pengamatannya pada serbet kertas menggunakan sebatang arang.
+
+## Gema yang Tersisa dan Sarapan Pagi yang Berbeda
+
+Ketika nada terakhir dari opera alpukat itu memudar, keheningan yang terkejut menyelimuti panggung spork dan danau guacamole. Kemudian, tepuk tangan meledak, lebih keras dari gemuruh air mancur soda di alun-alun kota. Alpokad Melodio Prima VI dinyatakan sebagai pemenang Guacapella Agung dengan suara bulat – para juri, yang masih melayang sedikit, hanya bisa mengangguk setuju dengan antusias.
+
+Nyonya Kripik Kentang, dikalahkan secara spektakuler, basah kuyup oleh percikan guacamole, dan dengan kerah baju yang memalukan, mundur tanpa sepatah kata pun. Ia dan antek-anteknya (yang masih sedikit bergoyang karena efek salsa) menghilang ke dalam keremangan malam, mungkin untuk merencanakan kampanye baru yang mempromosikan daya tarik biskuit tawar tanpa garam.
+
+Agusdrian Pipilaka dan Alpokad Melodio menjadi pahlawan Apungkado. Mereka diarak keliling kota di atas rakit berbentuk pemanggang roti. Kehidupan kembali normal, atau setidaknya, senormal mungkin di kota yang terapung di atas saus alpukat. Namun, ada perubahan halus. Nada-nada opera kadang-kadang terdengar melayang lembut di atas danau, dan penduduk kota menjadi sedikit lebih toleran terhadap makanan yang menunjukkan kepribadian.
+
+Agusdrian belajar mengatur jadwal penampilan Alpokad Melodio, memastikan konser dadakannya tidak menyebabkan peralatan makan di seluruh kota membengkok secara permanen. Profesor Pudar Warna menerbitkan makalah ilmiah berjudul "Vokalisasi Fruktosa dan Fenomena Resonansi Biji: Studi Kasus *Persea Melodica* di Lingkungan Guacamole Suam-Kuku", yang mendapat pujian di Apungkado tetapi sebagian besar diabaikan oleh komunitas ilmiah internasional (yang menganggapnya sebagai lelucon elaborate).
+
+Biji Kenari Pelangi menjadi barang kolektor yang berharga, meskipun tidak ada orang lain yang berhasil mereplikasi efek dramatis yang terjadi di Guacapella Agung. Mungkin, seperti yang dicatat oleh narator ini dalam buku hariannya, diperlukan kombinasi unik antara biji ajaib, alpukat berbakat, kepanikan seorang pensiunan pembisik merpati, dan ancaman dari penganut fanatik rasa hambar untuk menciptakan keajaiban semacam itu.
+
+Kisah ini berakhir pada suatu pagi yang tenang di apartemen parutan keju. Agusdrian sedang menikmati sarapannya – roti panggang dengan olesan selai aprikot. Di dekatnya, di atas bantal beludrunya, Alpokad Melodio Prima VI bersenandung lembut sebuah lagu pagi yang ceria. Sesekali, sebagai tanda kasih sayang (atau mungkin hanya efek samping akustik), roti panggang Agusdrian akan terangkat satu atau dua inci dari piringnya, melayang sesaat sebelum kembali mendarat dengan lembut. Mungkin, pikir Agusdrian sambil tersenyum, tidak semua makanan harus diam. Terutama jika ia bisa menyanyikan opera sebagus ini.
+
+---
+**Illustration:** "An anthropomorphic avocado wearing a tiny opera singer's bow tie, standing dramatically on a cracked ceramic plate inside an apartment shaped like a giant cheese grater. It's singing with its 'mouth' wide open. Nearby, a metal teaspoon is bent upwards at a sharp angle, and colorful 'Biji Kenari Pelangi' (rainbow nuts/seeds) are scattered around the avocado. Outside the cheese-grater window, a floating city with buildings shaped like kitchen utensils (spatula, whisk, can opener) is visible above a lake of lukewarm green guacamole."

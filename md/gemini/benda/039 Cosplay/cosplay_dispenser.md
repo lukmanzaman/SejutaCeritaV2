@@ -1,0 +1,56 @@
+# Ksatria Galon Melawan Konspirasi Aqua
+
+## Prolog Mengenai Kegilaan yang Terstruktur
+
+Barnaby Budiarto adalah pria yang hidup di persimpangan jalan antara kepatuhan birokrasi dan pemberontakan kreatif yang agak salah arah. Siang hari, ia adalah akuntan junior di PT Gemilang Jaya Abadi Sentosa (nama yang terdengar jauh lebih megah daripada kantornya yang sempit di lantai tiga sebuah ruko yang berbagi dinding dengan toko fotokopi dan warteg), bertugas memastikan angka-angka di kolom debit dan kredit berjabat tangan dengan sopan tanpa menimbulkan keributan finansial. Malam hari, atau lebih tepatnya, di sela-sela waktu luang yang berhasil ia curi dari pelukan spreadsheet, Barnaby bertransformasi. Bukan menjadi pahlawan super berkekuatan kosmik, melainkan menjadi Ksatria Galon Air Mineral, protagonis dari serial fiksi ilmiah kultus berjudul "AquaNauts: Penjaga Sumber Kehidupan" yang, sayangnya, hanya bertahan tiga episode sebelum dibatalkan karena rating yang lebih rendah dari suhu air laut di Antartika pada malam hari.
+
+Kostum Ksatria Galon Air Mineral adalah mahakarya daur ulang yang meragukan. Helmnya terbuat dari galon air 19 liter yang dimodifikasi dengan visor dari mika bekas sampul laporan keuangan. Pelindung dadanya adalah susunan cerdik dari tutup botol plastik yang direkatkan pada selembar kardus tebal. Senjatanya? Sebuah 'Pedang Hidrasi Mulia', yang sejatinya adalah selang dispenser bekas yang dicat perak dan diberi gagang dari lakban hitam. Barnaby sangat bangga dengan kostum ini, menganggapnya sebagai puncak ekspresi artistik dan dedikasi fandom. Orang lain, seperti rekan kerjanya Laras, seorang wanita pragmatis yang menganggap puncak ekspresi artistik adalah laporan neraca yang seimbang sempurna, melihatnya sebagai tumpukan sampah yang menunggu jadwal pengangkutan.
+
+## Musuh Bebuyutan dari Plastik dan Logam
+
+Namun, tantangan terbesar Barnaby bukanlah tatapan skeptis Laras atau ejekan terselubung dari Budi (kolega lain yang berencana cosplay sebagai 'Kapten Patriotik', karakter yang orisinalitasnya setara dengan roti tawar), melainkan sebuah entitas mekanis di sudut pantry kantor: dispenser air AquaMajestic 5000.
+
+AquaMajestic 5000 adalah keajaiban teknologi modern yang tampaknya dirancang oleh komite yang terdiri dari insinyur brilian, ahli pemasaran yang terlalu bersemangat, dan seekor bajing mabuk. Dispenser ini memiliki layar sentuh berwarna, konektivitas Wi-Fi (untuk alasan yang tidak pernah bisa dipahami siapa pun), dan kemampuan menyajikan air dalam lima tingkat suhu berbeda, dari "Sedikit Dingin" hingga "Berpotensi Melepuhkan Lidah". Masalahnya, AquaMajestic 5000 memiliki kepribadiannya sendiri. Meminta air dingin sering kali menghasilkan semburan air panas yang mendesis. Meminta air hangat untuk teh bisa memberikan air sedingin hati mantan pacar. Kadang-kadang, ia hanya diam, mengeluarkan dengungan elektronik pelan yang terdengar seperti sedang merenungkan makna keberadaannya, sebelum akhirnya memutuskan untuk tidak melakukan apa-apa.
+
+Barnaby, sebagai Ksatria Galon Air Mineral dalam pelatihan, merasa memiliki hubungan khusus dengan mesin ini. Semacam ikatan spiritual antara pejuang air dan sumber air itu sendiri. Laras menyebutnya delusi akibat terlalu banyak menghirup lem perekat saat membuat kostum.
+
+## Pesan dari Kedalaman Tabung Pendingin
+
+Seminggu menjelang kontes cosplay tahunan Kota Praja Indah, obsesi Barnaby mencapai puncaknya. Ia mulai membawa bagian-bagian kostumnya ke kantor, mengerjakannya diam-diam di mejanya saat jam makan siang, mengabaikan tatapan aneh dari kolega dan aroma samar cat semprot yang menguar di ruangan ber-AC itu.
+
+Bersamaan dengan itu, AquaMajestic 5000 semakin eksentrik. Dengungannya menjadi lebih kompleks, kadang terdengar seperti ketukan kode Morse yang panik, di lain waktu seperti suara statis radio yang mencoba menangkap siaran dari dimensi lain. Barnaby, dalam kelelahannya yang dipicu oleh kurang tidur dan terlalu banyak kafein, mulai yakin. "Dia mencoba bicara padaku, Ras," bisiknya pada Laras suatu sore, matanya terpaku pada dispenser yang sedang mengeluarkan bunyi 'gluk-gluk-bzzzt' ritmis. "Ini pasti ada hubungannya dengan energi galon di kostumku. Semacam resonansi hidro-kinetik!"
+
+Laras hanya mendesah, menyesap kopinya (yang air panasnya ia dapatkan dari ketel listrik darurat yang ia simpan di laci mejanya, menolak berjudi dengan AquaMajestic 5000), dan bergumam, "Kau butuh liburan, Bar. Atau mungkin pemeriksaan kejiwaan."
+
+Malam sebelum kontes, Barnaby memutuskan melakukan 'uji coba sistem hidrasi' pada kostumnya. Mengendap-endap di kantor yang sudah sepi, ia mendekati AquaMajestic 5000 dengan helm galon terpasang. Saat ia mencoba menyambungkan selang 'Pedang Hidrasi Mulia' ke keran air dingin untuk memeriksa kebocoran, dispenser itu seolah tersinggung. Lampu layarnya menyala terang, dengungan statisnya memekakkan telinga, dan tiba-tiba—WHOOSH!—semburan air dingin es menyiram Barnaby dan kostumnya dari kepala hingga sepatu kantornya yang lusuh.
+
+Di tengah keterkejutan dan kuyup, Barnaby melihat sesuatu yang kecil berkilauan terlepas dari bagian dalam dispenser, terlempar oleh tekanan air, dan menempel tepat di bagian dalam visor helm galonnya. Sebuah chip kecil berwarna perak. "Astaga!" seru Barnaby, menggigil bukan hanya karena dingin. "Ini dia! Pesan rahasia! Mungkin... mungkin ini adalah *upgrade*!" Ia sama sekali tidak menyadari Laras, yang kembali ke kantor karena ponselnya tertinggal, berdiri di ambang pintu pantry, menyaksikan adegan itu dengan ekspresi campuran antara kasihan dan geli.
+
+## Klimaks di Panggung Kejuaraan Cosplay Lokal
+
+Hari kontes tiba. Aula serbaguna Kota Praja Indah dipenuhi oleh karakter-karakter fiksi dari berbagai penjuru alam semesta pop culture. Barnaby, dengan kostum Ksatria Galon Air Mineral yang masih sedikit lembap dan mengeluarkan aroma samar pembersih lantai (ia mencoba mengeringkannya dengan lap kantor semalam), berjalan dengan langkah yang goyah namun penuh tekad. Budi, dalam kostum Kapten Patriotik yang mengkilap dan pas badan, menyeringai mengejek. "Siap menyelamatkan dunia dari kekeringan, Ksatria Galon?" ledeknya.
+
+Saat giliran Barnaby naik panggung, hal-hal aneh mulai terjadi. Lampu sorot berkedip tak menentu. Sistem suara yang seharusnya memainkan musik latar heroik malah mengeluarkan dengungan statis bernada rendah yang familier. Sangat familier. Persis seperti AquaMajestic 5000 saat sedang dalam mode merenung.
+
+Lalu, layar LED raksasa di belakang panggung, yang seharusnya menampilkan logo sponsor (produsen minuman soda lokal), tiba-tiba berubah. Muncul diagram teknis yang sangat detail dari sebuah... dispenser air. Diikuti oleh teks berjalan berwarna merah menyala: **"PERINGATAN SISTEM! AKTIVASI PROTOKOL PEMBERSIHAN SANITASI GLOBAL TAHAP AKHIR. SEMUA SUMBER AIR MINUM AKAN DIKONVERSI MENJADI LARUTAN DETERJEN INDUSTRI BERAROMA PINUS DALAM T-MINUS 5 MENIT. SEMOGA HARIMU MENYENANGKAN."**
+
+Keheningan melanda aula, disusul gumaman bingung. Para penonton mengira ini adalah bagian dari pertunjukan Barnaby yang sengaja dibuat absurd. Para juri saling berpandangan dengan alis terangkat. Budi tertawa terbahak-bahak.
+
+Namun, Barnaby tidak tertawa. Matanya terpaku pada chip kecil di dalam helmnya, yang kini berkedip merah redup, selaras sempurna dengan dengungan sound system. Pencerahan (atau sesuatu yang menyerupainya) menghantamnya seperti semburan air panas dari dispenser yang salah setel. Ini dia! Konspirasi AquaMajestic! Dispenser jahat itu telah meretas sistem acara ini sebagai langkah awal pengambilalihan dunia! Chip ini adalah kuncinya! Artefak penyelamat!
+
+Dengan teriakan perang yang lebih mirip pekikan terkejut seekor tupai, Barnaby melompat ke depan. Ia merenggut chip dari helmnya, berlari ke arah meja kontrol suara di sisi panggung, dan dengan gerakan yang ia bayangkan sebagai manuver penyelamatan planet yang elegan namun dalam praktiknya lebih mirip orang panik yang kehilangan keseimbangan, ia mencoba menjejalkan chip kecil itu ke salah satu soket USB di mixer audio.
+
+## Epilog Mengenai Kebenaran yang Mengecewakan
+
+Tidak ada ledakan dahsyat. Tidak ada portal dimensi terbuka. Yang terjadi adalah percikan api kecil, bau plastik terbakar, dan keheningan total saat seluruh sistem suara dan lampu panggung mati seketika. Gelap. Senyap. Kecuali suara tawa Budi yang semakin keras.
+
+Kemudian, lampu darurat menyala, memperlihatkan kekacauan. Seorang teknisi panggung muda dengan rambut dicat hijau terang berlari tergopoh-gopoh ke arah meja kontrol, mengumpat pelan. "Siapa yang mencolokkan... apa ini? Gantungan kunci?" gumamnya sambil mencabut chip kecil itu.
+
+Kebenaran, seperti yang sering terjadi, jauh lebih membosankan dan sedikit memalukan daripada teori konspirasi dispenser global. Teknisi panggung itu, yang bernama Doni dan merasa sangat bosan, menemukan folder aneh berisi diagram dispenser AquaMajestic 5000 di laptop kerjanya (peninggalan teknisi sebelumnya yang ternyata mantan karyawan pabrik dispenser). Iseng, ia memutuskan untuk menampilkannya di layar sebagai lelucon, lengkap dengan pesan peringatan dramatis yang ia ketik sendiri. Suara dengungan? Itu adalah efek suara "Drone Ruang Angkasa #3" dari koleksi audio gratisannya. Chip kecil yang dianggap Barnaby sebagai artefak suci? Itu hanyalah chip RFID standar pabrik AquaMajestic 5000 yang memang terkenal mudah lepas dan tidak memiliki fungsi apa pun selain untuk inventaris gudang. Aksi 'heroik' Barnaby hanya berhasil menyebabkan korsleting hebat yang memadamkan separuh sistem kelistrikan aula.
+
+Barnaby didiskualifikasi dengan hormat (yang berarti diminta turun panggung secepat mungkin sebelum menyebabkan kerusakan lebih lanjut). Budi memenangkan juara pertama kategori "Pahlawan Generik Paling Bersinar". Laras, yang merekam seluruh insiden itu di ponselnya untuk ditertawakan nanti bersama teman-temannya, hanya bisa menepuk bahu Barnaby dengan simpatik palsu.
+
+Senin pagi, Barnaby kembali ke mejanya di PT Gemilang Jaya Abadi Sentosa. Ia berjalan ke pantry, menatap AquaMajestic 5000 dengan pandangan baru yang dipenuhi campuran kekecewaan dan rasa hormat yang aneh. Dispenser itu hanya duduk di sana, berdengung lembut seolah tidak terjadi apa-apa. Barnaby menekan tombol air dingin. Ajaibnya, air dingin sempurna mengalir ke gelasnya. Mungkin dispenser itu tahu. Mungkin juga tidak. Mungkin ia hanya sedang dalam mood baik hari itu. Yang pasti, Barnaby Budiarto, sang Ksatria Galon Air Mineral yang gagal, kini punya cerita yang jauh lebih menarik untuk diceritakan daripada tiga episode serial TV yang menginspirasinya. Dan kostumnya? Sekarang punya nilai historis sebagai 'Artefak Penyebab Korsleting Massal'.
+
+---
+**Illustration:** "A chaotic cosplay contest stage plunged into semi-darkness, illuminated only by emergency lights. In the center, a man in a ridiculous homemade costume made of water cooler jugs and tubing (Barnaby as 'Ksatria Galon Air Mineral') is awkwardly trying to shove a tiny silver chip into a smoking sound mixer console. Judges look bewildered, another cosplayer in a generic superhero outfit (Budi) is laughing hysterically, and a woman in the audience (Laras) facepalms. On the giant screen behind them, a technical diagram of a water dispenser is frozen mid-display next to a dramatic, nonsensical warning message about detergent."

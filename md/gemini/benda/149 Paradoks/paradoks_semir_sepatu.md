@@ -1,0 +1,38 @@
+# Kilap Abadi Mengguncang Rutinitas Pagi
+
+## Ritual Sepatu Coklat dan Kejanggalan Pertama
+
+Barnaby Buttercup bukanlah tipe pria yang suka kejutan. Kejutan, dalam pandangannya, adalah gangguan kasar terhadap harmoni alam semesta yang telah ia susun rapi dalam jadwal hariannya. Jadwal ini, dicetak rapi dan dilaminasi, tergantung di samping cermin kamar mandinya, menentukan segalanya mulai dari sudut kemiringan sikat giginya (37,5 derajat, agak miring ke kiri) hingga jumlah butir sereal yang ideal untuk sarapan (142, tidak termasuk kismis yang dihitung terpisah). Namun, pilar utama dari rutinitas paginya adalah penyemiran sepatu. Bukan sembarang sepatu, tapi sepasang brogues coklat warisan kakek buyutnya yang, menurut legenda keluarga, pernah tanpa sengaja menginjak jempol seorang perdana menteri.
+
+Untuk tugas sepenting ini, Barnaby hanya mempercayai satu produk: "Kilap Abadi No. 7 - *Berkilau Melampaui Nalar*". Kalengnya berwarna ungu kusam dengan tulisan emas yang sebagian sudah pudar, dibeli bertahun-tahun lalu dari toko kelontong yang kini sudah menjadi kedai kopi dengan nama yang terdengar seperti penyakit pencernaan. Setiap pagi, tepat pukul 06:47, Barnaby akan mengeluarkan kain flanel khususnya (dicuci setiap hari Minggu ketiga), mengoleskan sedikit Kilap Abadi No. 7, dan mulai menyemir dengan gerakan melingkar yang presisi.
+
+Pagi itu, seperti biasa, ia mengoleskan semir. Kainnya menari di atas kulit sepatu. Dan di sanalah ia melihatnya. Pantulan dirinya di permukaan sepatu yang mulai mengkilap itu… mengedip. Barnaby tidak sedang mengedip. Ia sangat yakin akan hal itu; mengedip tidak terjadwal hingga pukul 06:49. Ia berhenti menyemir. Pantulannya menatap balik, diam. Barnaby mengernyit. Pantulannya tersenyum tipis. Ini aneh. Sangat aneh. Melampaui kategori "aneh" dalam sistem klasifikasi mentalnya dan masuk ke wilayah "perlu investigasi lebih lanjut, kemungkinan melibatkan formulir".
+
+## Eksperimen Reflektif dan Tetangga yang Terlalu Peduli
+
+Hari-hari berikutnya, Barnaby mengubah rutinitas penyemiran sepatunya menjadi laboratorium darurat. Ia mencoba berbagai sudut pandang, intensitas cahaya yang berbeda, bahkan menyemir dengan latar belakang musik klasik (Mozart menghasilkan pantulan yang tampak sedikit lebih ceria, Bach membuatnya terlihat murung). Hasilnya konsisten: pantulan di sepatu kanannya tampak menjalani hidup mikro-detik lebih cepat atau lebih lambat dari dirinya. Kadang, saat Barnaby menggaruk hidung, pantulannya sudah selesai dan sedang merapikan kerah kemeja. Di lain waktu, Barnaby sudah meneguk kopinya, sementara pantulannya masih menatap kosong ke depan.
+
+"Anda tampak… terdistraksi pagi ini, Tuan Buttercup," suara serak memecah konsentrasinya. Itu Nyonya Periwinkle dari sebelah, seorang wanita yang keyakinannya pada kekuatan penyembuhan kompos melebihi keyakinan fisikawan pada gravitasi. Ia sedang menyiram tanaman petunianya yang tampak mencurigakan, seolah-olah mereka tahu sesuatu yang tidak diketahui orang lain.
+
+"Hanya… mengagumi hasil kerja saya, Nyonya Periwinkle," jawab Barnaby, berusaha terdengar normal sambil diam-diam memperhatikan pantulan di sepatunya yang kini tampak sedang bersiul tanpa suara.
+
+"Ah, sepatu! Jendela jiwa, kata orang bijak," Nyonya Periwinkle mengangguk penuh arti. "Tapi jangan terlalu mengkilap, Tuan Buttercup. Terlalu banyak kilap bisa membutakan kita dari cacing tanah kehidupan yang sesungguhnya." Barnaby tidak yakin apa hubungannya cacing tanah dengan sepatunya, tapi ia hanya mengangguk sopan. Nasihat Nyonya Periwinkle seringkali seperti teka-teki silang yang dibuat oleh penyair mabuk.
+
+Merasa tidak mendapat pencerahan, Barnaby memutuskan untuk meneliti Kilap Abadi No. 7. Pencarian online hanya menghasilkan beberapa forum penggemar barang antik yang membahas betapa sulitnya menemukan produk itu, diselingi peringatan samar untuk "tidak menggunakan terlalu banyak jika Anda menghargai kontinuitas linieritas pribadi Anda." Tidak terlalu membantu.
+
+## Insiden Kibasan Tangan dan Kebenaran yang Absurd
+
+Puncaknya terjadi pada suatu Selasa pagi yang mendung. Barnaby, dalam upaya terakhir untuk memahami fenomena tersebut, menyemir sepatunya dengan semangat yang hampir putus asa. Ia menggosok lebih cepat, lebih keras. Kilapnya menjadi begitu intens hingga Barnaby harus menyipitkan mata. Dan kemudian, itu terjadi. Pantulan di sepatu kanannya tidak hanya bergerak tidak sinkron, tapi ia mengangkat tangan mungilnya dan melambai. Bukan lambaian biasa, tapi lambaian perpisahan yang sedih, seolah-olah hendak memulai perjalanan panjang ke dimensi lain yang hanya dihuni oleh kaus kaki yang hilang.
+
+Barnaby terhuyung mundur, menjatuhkan kaleng semir. Bunyi dentingannya menggema di lorong apartemen yang sunyi. Ini sudah keterlaluan. Sepatu yang melambai? Apa selanjutnya? Teko teh yang memberikan nasihat keuangan?
+
+Tepat saat ia mempertimbangkan untuk mengganti hobinya menjadi merajut atau mengoleksi perangko bergambar jamur, matanya tertumbuk pada secarik kertas tua yang terlepas dari bagian bawah kaleng semir yang penyok. Itu adalah potongan koran lokal dari tahun 1978, menguning dan rapuh. Artikel kecil di sudut bawah, dengan judul "Penemu Lokal Gagal Lagi, Kali Ini dengan Semir", menarik perhatiannya.
+
+Artikel itu menceritakan kisah Aloysius Fimble, seorang penemu eksentrik yang terkenal karena menciptakan hal-hal seperti pemanggang roti bertenaga uap dan bel pintu yang menyanyikan opera sabun. Rupanya, "Kilap Abadi No. 7" adalah proyek terbarunya: sebuah upaya ambisius untuk menciptakan perangkat komunikasi temporal jarak dekat menggunakan partikel subatomik yang diaktifkan oleh gesekan pada permukaan reflektif. Teorinya, gesekan itu akan menciptakan "gema kuantum" singkat, memungkinkan pengguna melihat sepersekian detik ke masa depan atau masa lalu alternatif dari pantulan mereka sendiri. Sayangnya, percobaannya gagal total. Partikelnya tidak stabil, efeknya tidak dapat diprediksi, dan satu-satunya hasil yang terlihat adalah membuat kulit (atau apa pun yang disemir) menjadi sedikit mengkilap. Frustrasi, Fimble menjual seluruh stok prototipenya sebagai semir sepatu murah ke toko kelontong lokal.
+
+Barnaby menatap sepatu coklatnya yang berkilauan, lalu pada potongan koran itu. Jadi, selama ini ia tidak berhadapan dengan paradoks filosofis atau gangguan psikologis. Ia hanya secara tidak sengaja menggunakan perangkat komunikasi temporal yang rusak dan salah label sebagai produk perawatan alas kaki. Pantulannya tidak hidup mandiri; itu hanyalah gema acak dari kemungkinan lain, dipicu oleh gesekan kain flanel pada kulit yang dilapisi teknologi gagal Aloysius Fimble.
+
+Entah kenapa, kebenaran yang absurd ini terasa jauh lebih menenangkan daripada misteri yang membingungkan. Setidaknya, ini sesuatu yang bisa ia masukkan ke dalam sistem klasifikasinya, mungkin di bawah kategori "Kegagalan Ilmiah yang Menyamar sebagai Produk Rumah Tangga". Ia mengambil kaleng semir itu. Mungkin sudah waktunya mencoba merek lain. Atau mungkin, hanya mungkin, ia akan menyimpan sedikit Kilap Abadi No. 7 untuk hari-hari ketika ia ingin tahu apa yang akan dilakukan versi dirinya yang sedikit berbeda jika dihadapkan pada pilihan sereal pagi.
+
+---
+**Illustration:** "A meticulously dressed man in a neat apartment recoiling in comedic horror from his own highly polished brown brogue shoe, from which a tiny reflection of himself is cheerfully waving goodbye. Next to him, an old, dented purple tin labelled 'Eternal Gleam No. 7 - Shines Beyond Reason' lies tipped over on the floor. The style should be whimsical and slightly absurd, capturing the man's shock and the reflection's nonchalance."

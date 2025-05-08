@@ -1,0 +1,104 @@
+# Ketika Termometer Malu Mengaku
+
+Pak Didit, seorang pensiunan instruktur senam poco-poco dengan dedikasi setinggi Monas (atau setidaknya setinggi tiang bendera di kelurahan), menemukan rutinitas paginya di Taman Kota Angin Ribut terusik oleh fenomena yang membingungkan sekaligus membuat bulu kuduk berdiri—secara harfiah. Taman tropis kesayangannya mendadak berubah menjadi replika miniatur Antartika tanpa diskon tiket masuk. Berbekal tujuh lapis pakaian, semangat membara yang sedikit teredam dingin, dan termos berisi wedang jahe super pedas, ia memulai misi pribadi untuk mengungkap misteri di balik embun beku yang lebih tebal dari kesabaran antrean BPJS ini, sambil sesekali terpeleset di atas ubin yang membeku secara misterius.
+
+## Suhu yang Membuat Alis Beku di Tempat
+
+"Brrrrrrrrhhhhh... S-s-satu... d-d-dua..." Pak Didit mencoba memulai hitungan gerakan pemanasan poco-poco, namun kata-katanya tersangkut di antara gigi yang gemeretak laksana mesin tik rusak. Pagi itu, Taman Kota Angin Ribut—biasanya dikenal karena hembusan anginnya yang iseng suka menerbangkan topi dan rok—menyajikan anomali cuaca yang membuat aplikasi perkiraan cuaca di ponsel pintarnya mengalami krisis identitas. Suhu udara terasa seperti baru saja dipinjam dari puncak Gunung Jayawijaya, lengkap dengan napas yang mengepul seperti lokomotif uap mini.
+
+Padahal, ini Kota Angin Ribut, sebuah kota yang bangga dengan koleksi pohon kelapanya dan pedagang es kelapa muda di setiap sudut. Salju? Embun beku? Itu adalah konsep yang biasanya hanya ditemukan di buku pelajaran geografi atau dalam freezer Bu Rumi, penjual es lilin legendaris. Tapi hari ini, rumput taman berkilauan diselimuti lapisan es tipis, daun-daun palem terlihat kaku seperti kerupuk yang lupa diangkat, dan patung perunggu "Pejuang Mencari Sandal Jepit yang Hilang" tampak mengenakan topi salju alami yang membuatnya terlihat semakin melankolis.
+
+Pak Didit sendiri adalah pemandangan yang tak kalah absurd. Ia mengenakan kaus dalam, kemeja flanel, sweter rajut neneknya (lengkap dengan motif rusa kutub yang agak miring), jaket gunung pinjaman dari keponakannya, ditambah rompi mancing ayahnya (karena banyak kantong, praktis katanya), dan sebagai lapisan terluar, jas hujan plastik transparan yang membuatnya terlihat seperti lontong raksasa yang siap dikukus. Di kepalanya bertengger kupluk wol berlapis dua dan syal melilit lehernya begitu rapat hingga hanya matanya yang menyipit yang terlihat, berair karena terpaan udara dingin. Sarung tangan ski melengkapi penampilannya yang lebih mirip persiapan ekspedisi kutub daripada senam pagi.
+
+"T-t-tidak b-boleh m-menyerah p-pada k-k-konspirasi cuaca!" gumamnya pada seekor kucing belang tiga yang meringkuk di bawah bangku taman, menatap Pak Didit dengan pandangan 'Anda-serius-mau-senam-sekarang?'. Kucing itu sendiri bulunya berdiri semua, membuatnya tampak dua kali lebih besar dan jauh lebih bijak dari biasanya. Tekad Pak Didit memang sekeras es batu, meskipun persendiannya terasa sekaku engsel pintu gudang yang tak pernah diminyaki. Gerakan poco-poco yang biasanya lincah dan penuh semangat, kini menjadi rangkaian gerakan patah-patah yang lebih mirip robot rusak kehabisan baterai di tengah badai salju. Kakinya sesekali selip di atas lapisan es tipis yang tak terlihat, membuatnya hampir melakukan split yang tidak dijadwalkan. Mungkin memang sedingin ini, pikirnya, atau mungkin... mungkin saraf-saraf tuanya saja yang bereaksi berlebihan? Sulit memastikan ketika ujung hidungmu terasa seperti akan copot.
+
+## Dialog Dingin dan Gigi Gemeretak
+
+Upaya senam Pak Didit terhenti ketika ia melihat beberapa sosok lain di taman, masing-masing dengan cara unik mereka menghadapi invasi dingin ini. Ada sepasang lansia yang duduk membatu di bangku, terbungkus selimut tebal, menatap kosong ke arah kolam air mancur yang kini lebih mirip arena skating mini. Ada juga beberapa anak muda yang nekat jogging, napas mereka mengepul hebat, mungkin mencoba membuktikan teori bahwa bergerak cepat bisa mengalahkan hipotermia (spoiler: teori yang meragukan).
+
+Lalu, ada Bu Rumi. Penjual es lilin legendaris itu, alih-alih mengeluh, justru tampak berseri-seri di balik gerobak esnya yang—anehnya—tidak membeku sama sekali. Dagangannya laris manis. Orang-orang, mungkin dalam upaya putus asa untuk 'melawan api dengan api' (atau dalam hal ini, 'melawan dingin dengan dingin'), justru membeli es lilin rasa durian dan kacang hijaunya. "L-l-laris ya, B-Bu R-Rumi?" tanya Pak Didit, mendekat dengan langkah hati-hati, giginya masih beradu cepat.
+
+"Alhamdulillah, Pak Didit!" sahut Bu Rumi riang, suaranya nyaring memecah keheningan dingin. "Justru pas dingin begini, es lilin saya jadi terasa lebih otentik! Sensasi beku sampai ke tulang!" Logikanya terdengar seperti berasal dari dimensi lain, tapi melihat antrean kecil di depan gerobaknya, mungkin ada benarnya juga. Atau mungkin warga Kota Angin Ribut memang punya selera humor yang sangat gelap dan masokis. Pak Didit curiga sesaat. Mungkinkah Bu Rumi, dengan kekuatan magis es lilinnya, yang menyebabkan fenomena ini? Teorinya gugur saat melihat Bu Rumi sendiri memakai tiga lapis jaket dan syal rajut berwarna pelangi.
+
+Tak jauh dari sana, Pak Bronto, sang petugas kebersihan taman merangkap penjaga tidak resmi, sedang menyapu daun-daun beku dengan sapu lidi yang ujungnya ikut membeku. Ekspresinya datar seperti biasa, seolah suhu minus derajat ini adalah kejadian sehari-hari, sama normalnya dengan menemukan puntung rokok di pot bunga. "P-Pak B-Bronto, i-i-ini d-d-dinginnya t-tidak w-wajar, k-kan?" Pak Didit mencoba membuka percakapan, berharap mendapat pencerahan dari sang penjaga taman.
+
+Pak Bronto berhenti menyapu sejenak, menatap Pak Didit dengan pandangan yang sulit diartikan. Mungkin kasihan, mungkin bingung kenapa ada orang senam pakai jas hujan. "Dingin?" ulangnya, nadanya datar. "Oh, ini? Biasa saja, Pak Didit. Mungkin Bapak kurang minum wedang jahe." Lalu ia kembali menyapu, seolah baru saja membahas cuaca mendung biasa, bukan fenomena iklim tropis yang membeku. Sikapnya yang terlalu tenang ini justru membuat Pak Didit semakin curiga. Apa yang disembunyikan Pak Bronto di balik sikap stoiknya itu? Apakah sapu lidinya itu sebenarnya alat pengendali cuaca rahasia?
+
+Dialog pagi itu terasa sama bekunya dengan udara sekitar. Kalimat-kalimat pendek, terputus-putus oleh getaran tubuh dan kepulan napas. Komunikasi menjadi tantangan tersendiri ketika bibirmu terasa kaku seperti karet gelang yang disimpan di kulkas terlalu lama.
+
+## Investigasi di Bawah Selimut Kabut Es
+
+Merasa tidak puas dengan jawaban-jawaban yang ada (atau ketiadaannya), Pak Didit memutuskan untuk melakukan investigasi mandiri. Poco-poco bisa menunggu; misteri kutub di tengah kota ini harus dipecahkan. Dengan langkah seorang detektif amatir yang kedinginan (bayangkan Sherlok Holms kalau dia alergi dingin dan lebih suka minum teh hangat daripada mengamati jejak kaki), Pak Didit mulai menjelajahi taman.
+
+Pertama, ia mendekati patung "Pejuang Mencari Sandal Jepit yang Hilang". Patung perunggu itu kini tampak lebih menggigil dari biasanya. Pak Didit menyentuh permukaan logamnya yang sedingin es. Tidak ada petunjuk di sana, selain fakta bahwa perunggu pun bisa merasakan penderitaan akibat suhu rendah. Ia lalu memeriksa ayunan di area bermain anak-anak. Rantainya diselimuti kristal es halus, dan dudukannya terasa seperti bongkahan es balok. Mencoba mengayunkannya, hanya terdengar derit protes yang menyayat hati.
+
+"M-m-mungkin sumbernya d-dari b-bawah tanah?" gumam Pak Didit, teringat film-film fiksi ilmiah murahan yang pernah ditontonnya. Ia berjongkok, mencoba merasakan getaran aneh atau suhu yang lebih ekstrem dari permukaan rumput yang membeku. Hasilnya nihil, selain membuat lutut tuanya berbunyi 'krek' dan tangannya semakin mati rasa.
+
+Dalam misinya, Pak Didit melewati sebuah bangku taman yang anehnya terlihat sedikit lebih beku dibandingkan yang lain. Di atasnya, tergeletak sebuah buku bersampul biru pudar dengan judul "Teknik Merajut Sweter untuk Iguana Peliharaan". Buku itu terbuka di halaman yang membahas pola rajutan untuk ekor. Siapa yang membaca buku seperti ini di taman kota yang membeku? Dan kemana perginya si pembaca (dan mungkin iguananya)? Misteri semakin dalam dan semakin dingin.
+
+Ia kemudian teringat pada Merk Cap Kaki Tiga Beku, merek pakaian dalam termal favoritnya yang selalu ia andalkan saat musim hujan tiba. "A-a-andai s-saja a-aku p-pakai y-yang l-lapisan l-lima h-hari i-ini," sesalnya dalam hati. Sebuah pemikiran yang mungkin tidak relevan dengan investigasinya, tapi sangat relevan dengan kondisi fisiknya saat itu. Perutnya mulai keroncongan, wedang jahe di termosnya mungkin sudah mulai mendingin. Investigasi ini butuh energi, mungkin sepotong singkong rebus hangat? Tapi warung terdekat terlihat tutup, mungkin pemiliknya menyerah pada cuaca dan memilih hibernasi.
+
+Kabut tipis yang terbentuk dari napas kolektif warga yang menggigil mulai menyelimuti bagian bawah taman, menambah suasana sureal. Pak Didit merasa seperti berada di dalam bola salju raksasa, dan sebentar lagi mungkin akan ada tangan raksasa yang mengguncangnya.
+
+## Tersangka Utama: Gerobak Es Puter Gelap
+
+Pandangan Pak Didit kemudian tertuju pada sebuah objek yang sejak tadi menarik perhatiannya secara subliminal: sebuah gerobak es puter tua yang mangkal di sudut taman yang agak terpencil, dekat rumpun bambu kuning yang daunnya kini berwarna putih keperakan karena es. Gerobak itu tampak berbeda dari gerobak es puter biasa. Warnanya biru tua kusam, dan dari celah-celahnya tampak mengepulkan uap dingin yang lebih pekat daripada gerobak Bu Rumi. Di sekelilingnya, tanah tampak membeku lebih tebal, membentuk lingkaran es yang nyaris sempurna.
+
+Penjualnya adalah sosok misterius. Ia duduk membungkuk di bangku kecil di samping gerobaknya, terbungkus jaket tebal berwarna hitam dan topi beanie yang ditarik rendah menutupi wajah. Ia tidak bersuara, tidak menawarkan dagangannya, hanya duduk diam seperti patung es. Yang lebih aneh, beberapa ekor burung gereja yang biasanya riuh kini hinggap diam di atap gerobaknya, bulu mereka mengembang maksimal, tampak seperti bola kapas beku.
+
+"P-p-permisi... P-Pak?" Pak Didit memberanikan diri mendekat. Uap dingin yang keluar dari gerobak terasa menusuk kulit meskipun ia sudah berlapis-lapis pakaian. Penjual itu tidak bergerak, hanya sedikit mendongak. Matanya tersembunyi di balik bayangan topi.
+
+"E-es p-puternya... r-r-rasa a-apa?" tanya Pak Didit lagi, mencoba memecah kebekuan (secara harfiah dan kiasan). Keheningan menyelimuti mereka, hanya suara angin dingin yang bersiul lirih di antara batang bambu. Setelah beberapa saat yang terasa seperti selamanya, penjual itu akhirnya bersuara, lirih dan serak, seperti gesekan es batu. "Rasa... Hening Kutub."
+
+Hening Kutub? Rasa macam apa itu? Pak Didit merinding, bukan hanya karena dingin. Ada aura aneh di sekitar gerobak dan penjualnya ini. "K-kenapa d-di s-sini b-bisa s-sedingin i-ini, P-Pak?" tanyanya langsung ke pokok persoalan. Penjual itu hanya mengangkat bahu sedikit, sebuah gerakan minimalis yang penuh misteri. Lalu ia menunjuk ke arah gerobaknya dengan dagu. Pak Didit mengintip ke dalam wadah es puter melalui celah kecil. Di dalamnya bukan adonan es puter biasa, melainkan bongkahan-bongkahan es kering yang berasap tebal.
+
+"I-ini... b-bukan e-es p-puter b-biasa?"
+Penjual itu menggeleng pelan. "Edisi... spesial."
+
+Pak Didit mundur perlahan. Gerobak ini jelas bukan gerobak biasa. Apakah ini sumber dinginnya? Sebuah gerobak es puter berisi es kering dalam jumlah masif, dibiarkan terbuka di taman kota? Kedengarannya terlalu simpel, tapi dalam dunia yang absurd ini, mungkin saja. Atau mungkin penjual ini adalah agen rahasia dari negeri antah-berantah yang sedang melakukan eksperimen iklim? Atau jangan-jangan... dia adalah seekor pinguin yang menyamar? Pak Didit melirik kaki penjual itu yang tersembunyi di balik celana panjang tebal. Sulit dipastikan.
+
+## Teori Konspirasi Termal dan Kaus Kaki Wol
+
+Kepala Pak Didit mulai dipenuhi berbagai teori liar, masing-masing lebih fantastis dari sebelumnya. Dingin ini pasti bukan fenomena alam biasa.
+*   **Teori 1: Eksperimen Pemerintah Gagal.** Mungkin Dinas Pertamanan dan Keindahan Kota (DPKK) sedang menguji coba "Sistem Pendingin Taman Otomatis Berbasis Nitrogen Cair" sebagai daya tarik wisata baru ("Rasakan Sensasi Eropa di Kota Angin Ribut!") dan sistemnya mengalami malfungsi parah. Pak Bronto yang tenang itu pasti tahu sesuatu!
+*   **Teori 2: Intervensi Makhluk Asing.** Bisa jadi ada UFO yang parkir tak terlihat di atas taman, dan sistem pendingin pesawat mereka bocor, melepaskan freon antargalaksi ke atmosfer lokal. Penjual es puter misterius itu mungkin alien yang menyamar, mengamati reaksi penduduk bumi terhadap perubahan iklim mendadak. Rasa "Hening Kutub" itu mungkin makanan khas planet mereka.
+*   **Teori 3: Balas Dendam Boneka Salju.** Mengingat ini Kota Angin Ribut yang absurd, mungkin saja ada komunitas rahasia boneka salju yang selama ini bersembunyi di freezer-freezer warga, dan mereka kini melancarkan serangan karena bosan hanya dikeluarkan saat ada acara ulang tahun anak-anak.
+
+Saat sedang asyik berkonspirasi dalam benaknya, seorang wanita paruh baya dengan mantel bulu imitasi (yang tampak sama kedinginannya dengan pemiliknya) menghampiri Pak Didit. "Pak, Pak," katanya dengan suara bergetar, "Ini pasti gara-gara pembangunan apartemen baru di ujung jalan itu! Mereka pasti menggali terlalu dalam dan mengenai pipa gas pendingin raksasa peninggalan Belanda!"
+
+Teori baru! Pak Didit mengangguk-angguk, mencoba mencerna kemungkinan itu. Pipa gas pendingin raksasa peninggalan Belanda? Kedengarannya cukup masuk akal dalam ketidakmasukakalan situasi ini. Kota Angin Ribut memang penuh dengan peninggalan sejarah aneh yang seringkali lebih merepotkan daripada membanggakan.
+
+Sementara itu, efek dingin semakin nyata. Pak Didit melihat seekor kupu-kupu dengan sayap berwarna cerah hinggap di sehelai daun, lalu membeku seketika, menjadi pajangan es alam yang indah namun tragis. Beberapa tupai terlihat berlarian panik di dahan pohon, ekor mereka yang biasanya mengembang kini tampak kaku dan runcing seperti landak. Bahkan genangan air kecil di jalan setapak telah berubah menjadi lapisan es tipis yang berbahaya. Taman Kota Angin Ribut benar-benar berubah menjadi diorama kutub mini yang sureal. Kebutuhan akan kaus kaki wol tambahan terasa semakin mendesak.
+
+## Penemuan di Balik Toilet Umum yang Menggigil
+
+Merasa teori konspirasi tidak membawanya ke mana-mana selain membuat kepalanya semakin pusing (dan dingin), Pak Didit memutuskan untuk mengikuti nalurinya. Atau lebih tepatnya, mengikuti jejak embun beku yang tampak paling tebal di satu arah tertentu. Jejak itu membawanya menjauh dari area utama taman, menuju ke bagian belakang, melewati deretan pohon beringin yang akarnya tampak mencengkeram tanah lebih erat dari biasanya, seolah takut tergelincir es.
+
+Arahnya menuju ke... toilet umum. Bangunan kecil bercat hijau lumut itu tampak lebih suram dan dingin dari biasanya. Pintu-pintunya tertutup rapat, dan dari ventilasinya mengepulkan uap dingin tipis, mirip napas naga yang sedang pilek. Pak Didit ragu sejenak. Toilet umum seringkali menyimpan misterinya sendiri, dan ia tidak yakin ingin menambahkan misteri baru ke dalam daftar masalahnya. Tapi jejak embun beku paling tebal mengarah ke belakang bangunan itu.
+
+Dengan langkah berjingkat seperti mata-mata, ia menyelinap ke sisi bangunan, lalu ke belakang. Dan di sanalah ia menemukannya. Sumber dari segala kedinginan abnormal ini. Bukan pipa gas Belanda, bukan UFO, bukan pula gerobak es puter misterius (meskipun gerobak itu tetap mencurigakan).
+
+Di sana, teronggok di area servis belakang toilet, terlupakan dan menyedihkan, adalah tumpukan raksasa balok-balok es kristal. Bukan es batu biasa untuk es teh, tapi balok-balok es besar, jenis yang biasa dipakai untuk acara pernikahan atau pengawet ikan di pasar grosir. Jumlahnya mungkin puluhan, ditumpuk begitu saja di atas palet kayu, tanpa penutup, sebagian sudah mulai mencair namun tetap memancarkan aura dingin yang menusuk. Di salah satu sisi tumpukan, tergantung secarik kertas pengiriman yang basah dan hampir sobek, tertulis: "Untuk Pesta Pernikahan Bpk. Agung & Ibu Laras - Taman Kota Angin Ribut (Area Air Mancur) - MOHON DISIMPAN DI TEMPAT DINGIN".
+
+Pak Didit menepuk dahinya (yang untungnya tidak beku). Jadi ini dia biang keroknya! Tumpukan es masif untuk pesta pernikahan yang entah kenapa salah tempat atau dibatalkan, lalu ditinggalkan begitu saja di belakang toilet umum. Kesalahan logistik yang konyol, tapi dampaknya membuat seluruh taman terasa seperti freezer raksasa. Kenapa tidak ada yang menyadarinya? Kenapa Pak Bronto diam saja? Mungkin... mungkin dia yang seharusnya menerima kiriman ini dan lupa?
+
+## Resolusi Setengah Hangat dan Poco-Poco Gaya Baru
+
+Tepat ketika Pak Didit sedang merenungkan absurditas penemuannya, Pak Bronto muncul dari balik semak-semak, membawa karung goni. Ia melihat tumpukan es, lalu melihat Pak Didit, lalu kembali melihat tumpukan es. Ekspresi datarnya sedikit retak, digantikan oleh ekspresi... oh tidak.
+
+"Astaga!" gumam Pak Bronto pelan, lebih pada dirinya sendiri. "Saya pikir kemarin mimpi dapat kiriman es sebanyak ini." Ternyata, Pak Bronto memang menerima kiriman itu kemarin sore, tapi karena sudah jam pulang dan ia sedang terburu-buru mengejar episode terakhir sinetron kesayangannya ("Cinta Bersemi di Kebun Singkong"), ia hanya menyuruh kurirnya meletakkannya di belakang toilet dengan niat akan diurus pagi ini. Lalu ia lupa. Benar-benar lupa.
+
+Absurditas situasi ini mencapai puncaknya. Bukan konspirasi, bukan sihir, hanya kelalaian manusia biasa yang dibalut cuaca aneh dan lokasi yang tidak tepat. Pak Bronto, dengan sedikit panik yang tidak biasa, segera mengeluarkan ponsel tuanya dan menelepon entah siapa, berbicara tentang "insiden balok es" dan "perlu segera dievakuasi".
+
+Perlahan tapi pasti, beberapa jam kemudian, sebuah truk kecil datang dan para petugas mulai mengangkuti balok-balok es itu, diiringi gerutuan Pak Bronto tentang prosedur pemindahan aset yang tidak terduga. Udara di taman tidak langsung menghangat—bagaimana mungkin setelah dibekukan berjam-jam?—tapi setidaknya, sumber dingin ekstrem itu telah diidentifikasi dan sedang disingkirkan. Napas Pak Didit tidak lagi mengepul sekuat sebelumnya. Embun beku di rumput mulai mencair perlahan, menampakkan kembali warna hijaunya yang asli.
+
+Pak Didit kembali ke area senamnya. Masih terasa dingin, tapi sudah jauh lebih bisa ditoleransi. Ia melepaskan jas hujan plastiknya, lalu rompi mancingnya. Dengan lima lapis pakaian tersisa, ia merasa jauh lebih ringan. Ia menghirup udara pagi yang kini terasa segar, bukan lagi menusuk.
+
+"Baiklah," gumamnya, kali ini tanpa gigi gemeretak. "Mari kita coba lagi." Musik poco-poco imajiner mulai terdengar di kepalanya. Ia mengambil posisi. Satu, dua, maju, mundur, putar... Gerakannya masih sedikit kaku karena sisa dingin, dan ia sadar bahwa getaran kecil akibat menggigil tadi tanpa sadar telah menjadi bagian dari ritme gerakannya.
+
+Sebuah ide muncul di benaknya. Bagaimana jika ia tidak melawan rasa dingin itu, tapi merangkulnya? Menggabungkan gerakan poco-poco standar dengan getaran-getaran kecil, langkah-langkah hati-hati seperti di atas es, dan mungkin sedikit gerakan mengibas-ngibaskan tangan seperti orang kedinginan? Lahirlah sebuah variasi baru: Poco-Poco Gaya Pingwin Arktik Tropis.
+
+Beberapa pengunjung taman yang tersisa menatapnya dengan heran, tapi Pak Didit tidak peduli. Ia tersenyum tipis. Pagi itu mungkin dimulai dengan kedinginan yang membingungkan, tapi berakhir dengan penemuan—baik penemuan sumber masalah maupun penemuan gaya senam baru. Taman Kota Angin Ribut mungkin sudah kembali normal (atau senormal mungkin untuk taman itu), tapi pengalaman kutub dadakan itu akan selalu ia ingat. Setidaknya, ia punya cerita absurd untuk dibagi saat arisan pensiunan minggu depan. Dan mungkin, hanya mungkin, sedikit rasa dingin yang tertinggal itu bukan hanya sisa es, tapi juga sedikit sisa keraguan di benaknya: apakah tadi benar-benar *hanya* karena tumpukan es? Atau ada sedikit sihir "Hening Kutub" yang ikut bermain?
+
+---
+**Illustration:** "An elderly Indonesian man, Pak Didit, wearing seven comical layers of clothing (including a plastic raincoat over a fishing vest and sweaters), performing a shivering, awkward poco-poco dance move in a city park. The park grass and benches are covered in visible frost, palm trees look stiff, and steam puffs from his mouth. In the background, a mysterious, dark blue ice cream cart labeled 'Es Puter Rasa Hening Kutub' emits thick cold vapor, and several pigeons wearing tiny, colorful knitted sweaters huddle nearby."

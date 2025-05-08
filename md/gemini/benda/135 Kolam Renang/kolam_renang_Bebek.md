@@ -1,0 +1,74 @@
+# Riwayat Air yang Lupa Mengalir
+
+Di Kota Genangan Abadi, sebuah metropolis yang ironisnya lebih terkenal karena kolam renangnya yang melimpah ruah ketimbang genangannya yang abadi (nama itu diberikan oleh seorang perencana kota yang puitis namun buruk dalam hidrologi), berdiri sebuah fasilitas akuatik yang agak unik: Kolam Ketenangan Semu. Kolam ini bukanlah kolam renang biasa. Airnya dikabarkan memiliki kejernihan filosofis, dan penjaganya, Pak Tirtayasa, adalah seorang pensiunan dosen ontologi yang percaya bahwa kaporit terbaik adalah hasil distilasi air mata kebingungan eksistensial (sebuah konsep yang dia patenkan, meskipun belum ada yang membelinya). Kehidupan di sekitar kolam ini berjalan dengan ritme yang aneh, lebih mirip simfoni sumbang yang dimainkan oleh orkestra katak daripada rutinitas harian biasa. Namun, ketenangan semu ini segera terusik oleh kedatangan sebuah objek dan sekelompok makhluk yang sama sekali tidak semu dalam menimbulkan kekacauan.
+
+## Babak Satu: Debut Sang Primadona Plastik
+
+Kolam Ketenangan Semu biasanya hanya diramaikan oleh perenang lansia yang melakukan gaya punggung dengan kecepatan glasial dan anak-anak yang mencoba menenggelamkan satu sama lain dengan penuh kasih sayang persaudaraan. Pak Tirtayasa sendiri lebih sering terlihat mengukur pH air menggunakan sedotan teh dan tabel logaritma yang ia warisi dari buyutnya, seorang ahli matematika yang beralih profesi menjadi penjual es cincau. Ia mengklaim metode ini lebih akurat daripada alat digital mana pun, terutama saat bulan purnama sejajar dengan rasi bintang Capriconus yang sedang diskon di toko astrologi daring.
+
+Suatu Selasa pagi yang cerah luar biasa—begitu cerahnya sampai bayangan pun tampak ragu-ragu untuk muncul—sebuah objek baru mengapung di tengah kolam. Bukan pelampung lengan bergambar karakter kartun "Miki Tikus Mirip Kucing" atau ban donat standar. Ini adalah Bebek Karet Primadona. Ukurannya monumental, setidaknya untuk ukuran bebek karet, sebesar anak kuda poni yang sedang diet ketat. Warnanya kuning menyilaukan, dengan paruh oranye yang dipoles mengkilap dan mata biru safir imitasi yang seolah menyimpan rahasia alam semesta—atau setidaknya, rahasia di mana membeli plastik berkualitas tinggi dengan harga miring. Yang paling mencolok adalah tiara kecil bertatahkan manik-manik warna-warni yang terpasang miring di kepalanya, memberikan kesan glamor yang agak dipaksakan.
+
+Tidak ada yang tahu dari mana asalnya. Beberapa pengunjung berspekulasi itu adalah hadiah promosi dari pabrik sosis lokal. Yang lain menduga itu adalah properti film independen tentang pemberontakan unggas air yang ditinggalkan kru film karena kehabisan dana untuk membayar sewa pelampung. Pak Tirtayasa, setelah mengamatinya selama lima belas menit melalui teropong bintangnya (yang biasanya ia gunakan untuk mencari inspirasi filosofis di noda kopi paginya), menyatakan bahwa bebek itu adalah "manifestasi kerinduan kolektif akan kepolosan infantil yang terdistorsi oleh konsumerisme akhir zaman". Pernyataan ini disambut dengan keheningan canggung dan suara jangkrik yang kebetulan lewat.
+
+Kehadiran Bebek Karet Primadona ini, bagaimanapun, menarik perhatian khusus Bu Sinta Siripwati. Bu Sinta adalah legenda lokal, mantan juara renang indah tingkat kecamatan yang karirnya terhenti secara tragis ketika pasangan duetnya, di tengah-tengah gerakan *flamingo leg lift* yang krusial, tiba-tiba mengalami transformasi spontan menjadi burung flamingo sungguhan dan terbang meninggalkan kolam (dan Bu Sinta) dalam keadaan bingung dan basah kuyup. Sejak saat itu, Bu Sinta dihantui oleh obsesi untuk kembali meraih kejayaan akuatik. Ia mendengar desas-desus—yang mungkin ia mulai sendiri—bahwa Bebek Karet Primadona ini bukan sekadar mainan. Konon, bebek ini membawa semacam aura keberuntungan bagi perenang indah, mampu menyelaraskan gerakan dengan irama kosmik dan mencegah transformasi tak terduga menjadi unggas tropis. Baginya, bebek itu adalah tiket emasnya kembali ke podium juara, atau setidaknya, tiket diskon ke kolam renang sebelah yang punya seluncuran lebih bagus.
+
+## Babak Dua: Kwekker Bakunin dan Pemberontakan Paruh
+
+Sementara Bu Sinta merencanakan strategi rumit untuk 'meminjam' Bebek Karet Primadona tanpa ketahuan (melibatkan kamuflase rumput laut palsu dan teknik pernapasan bawah air tingkat lanjut), sekelompok penghuni tetap kolam mulai menunjukkan ketidaksenangan mereka. Mereka adalah Kawanan Bebek Anarko-Sindikalis, sekumpulan bebek lokal yang dipimpin oleh seekor peking jantan karismatik bernama Kwekker Bakunin. Kwekker, yang dinamai oleh seorang mahasiswa filsafat yang sering memberi mereka makan roti basi sambil mengoceh tentang teori revolusi, memandang Bebek Karet Primadona sebagai simbol penindasan kelas dan dekadensi borjuis.
+
+"Lihatlah, kawan-kawan!" Kwekker berkoar dari atas batu loncatan yang reyot, suaranya serak tapi penuh semangat revolusioner. "Sebuah monumen plastik untuk kemalasan! Sementara kita harus berjuang mencari remah roti dan menghindari jaring petugas kebersihan, simbol kemewahan palsu ini mengapung dengan angkuh! Ini adalah penghinaan terhadap proletariat perbebekan!"
+
+Kawanan bebek lainnya mengangguk setuju, atau setidaknya menggerakkan kepala mereka naik turun dengan cara yang bisa diartikan sebagai persetujuan. Beberapa di antaranya adalah bebek entok yang tampak sangar, beberapa bebek manila dengan jambul aneh, dan seekor bebek albino pemalu yang selalu membawa buku catatan kecil (tidak ada yang tahu apa isinya, mungkin daftar keluhan atau resep masakan alga). Mereka telah lama merasa terpinggirkan di Kolam Ketenangan Semu. Pak Tirtayasa sering mengusir mereka jika mereka terlalu dekat dengan area 'meditasi air' miliknya, dan para perenang sering kali melempari mereka dengan benda-benda yang tidak bisa dimakan, seperti tutup botol atau opini politik yang tidak diminta.
+
+Di bawah kepemimpinan Kwekker Bakunin, mereka merencanakan aksi langsung. Tujuannya: 'membebaskan' kolam dari pengaruh negatif Bebek Karet Primadona. Rencana mereka, yang dibahas dalam rapat rahasia di balik semak-semak bugenvil yang meranggas, melibatkan beberapa fase:
+1.  **Operasi Pengalih Perhatian:** Beberapa bebek akan melakukan formasi renang sinkron yang sengaja dibuat buruk untuk menarik perhatian penjaga pantai (yang sebenarnya hanya seorang remaja magang bernama Dodo yang lebih tertarik pada ponselnya).
+2.  **Tim Penyerbu Utama:** Kwekker dan beberapa bebek terkuat akan mendekati Bebek Karet Primadona dari bawah air.
+3.  **Aksi Sabotase:** Mencoba mematuk katup udara bebek karet tersebut hingga kempis, atau setidaknya membuatnya terlihat kurang megah.
+4.  **Deklarasi Kemenangan:** Mengklaim kolam kembali atas nama rakyat bebek pekerja.
+
+Rencana ini, meskipun terdengar gagah di atas kertas (atau lebih tepatnya, di atas lumpur tempat mereka biasa berkumpul), memiliki beberapa kelemahan fundamental. Pertama, koordinasi bebek bukanlah keahlian utama mereka. Kedua, penjaga pantai Dodo ternyata memiliki ketertarikan aneh pada pola renang bebek yang tidak sinkron, menganggapnya sebagai bentuk seni pertunjukan avant-garde. Ketiga, katup udara Bebek Karet Primadona ternyata terbuat dari logam anti-karat yang sangat keras, hasil teknologi Jerman yang entah bagaimana bisa berakhir di sebuah pelampung bebek raksasa di Kota Genangan Abadi.
+
+## Babak Tiga: Filsafat Air dan Kekacauan Karet
+
+Hari H operasi bebek tiba bersamaan dengan upaya Bu Sinta untuk 'meminjam' sang primadona. Saat bebek-bebek pengalih perhatian memulai 'tarian' kacau mereka—yang lebih mirip sekelompok orang mabuk mencoba menari tango di atas es—Bu Sinta, mengenakan pakaian selam hitam ketat dan kacamata renang berteknologi tinggi (yang sebenarnya hanya kacamata baca tahan air), menyelinap ke dalam air dari ujung kolam yang sepi.
+
+Sementara itu, Kwekker Bakunin dan tim penyerbunya berhasil mencapai target. Mereka mengelilingi Bebek Karet Primadona, paruh siap menyerang. Kwekker memberikan pidato singkat tentang pembebasan dan pentingnya solidaritas unggas air, yang sebagian besar tenggelam oleh suara percikan air dan teriakan anak-anak yang sedang bermain lempar sandal jepit.
+
+Tepat ketika paruh pertama hendak mengenai plastik kuning cerah itu, Pak Tirtayasa muncul di tepi kolam. Bukan dengan peluit atau tongkat pengusir, melainkan dengan sebuah megafon antik yang ia klaim pernah digunakan oleh Plato saat memberikan kuliah umum di agora (klaim yang diragukan kebenarannya, mengingat megafon belum ditemukan pada zaman itu).
+
+"Wahai makhluk-makhluk berparuh yang mulia!" suara Pak Tirtayasa menggema, sedikit terdistorsi oleh kualitas megafon yang buruk. "Renungkanlah! Apakah kekerasan terhadap representasi plastik ini benar-benar akan membawa pencerahan? Tidakkah ini hanya memproyeksikan ketidakpuasan internal kalian pada objek eksternal yang fana?"
+
+Kwekker Bakunin, yang terkejut sesaat, berhenti. Ia menatap Pak Tirtayasa, lalu ke bebek karet, lalu kembali ke Pak Tirtayasa. "Argumenmu lemah, filsuf air payau!" Kwekker berteriak balik, suaranya nyaris tak terdengar tanpa megafon. "Objek ini adalah candu bagi massa perenang! Ia mengalihkan perhatian dari masalah nyata: kualitas roti yang menurun dan kurangnya tempat berteduh yang layak!"
+
+Perdebatan filosofis antara manusia dan bebek pun terjadi di tepi kolam renang, sebuah pemandangan yang begitu absurd sehingga beberapa pengunjung mengira itu adalah bagian dari pertunjukan seni instalasi. Penjaga pantai Dodo bahkan mulai merekamnya, berpikir mungkin bisa viral di aplikasi TokTik.
+
+Di tengah kekacauan dialog antara eksistensialisme unggas dan fenomenologi akuatik, Bu Sinta hampir mencapai Bebek Karet Primadona. Tangannya terulur, siap meraih tiara manik-manik itu. Namun, tepat pada saat itu, sesuatu yang aneh terjadi. Air kolam mulai beriak dengan pola yang tidak wajar, bukan karena angin atau gerakan perenang, tapi seolah-olah air itu sendiri memiliki kehendak. Sebuah pusaran kecil terbentuk di dekat Bebek Karet Primadona.
+
+Dan kemudian, bebek-bebek anarko-sindikalis itu mulai berbicara. Bukan hanya Kwekker, tapi semuanya. Namun, mereka tidak melanjutkan debat filosofis. Sebaliknya, mereka mulai mengeluh.
+
+"Roti kemarin terlalu kering!" seru seekor bebek entok.
+"Kenapa tidak ada pilihan gandum utuh?" tanya bebek manila berjambul.
+"Saya rasa remah roti croissant lebih cocok dengan pH air hari ini," tambah bebek albino pemalu, sambil mencatat sesuatu di buku kecilnya.
+
+Kemampuan berbicara ini hanya berlangsung sekitar tiga puluh detik, lalu hilang begitu saja, meninggalkan keheningan yang lebih canggung daripada sebelumnya. Para bebek tampak sama bingungnya dengan manusia. Pak Tirtayasa menjatuhkan megafonnya. "Airnya..." gumamnya. "Airnya mengingat keluhan sarapan pagi!"
+
+## Babak Empat: Kempisnya Ambisi dan Sinkronisasi Antar Spesies
+
+Momen singkat kemampuan berbicara para bebek (Plot Twist yang agak mengecewakan, karena isinya hanya keluhan kuliner) memiliki efek mendinginkan suasana. Kwekker Bakunin tampak malu karena agenda revolusionernya terinterupsi oleh protes soal kualitas karbohidrat. Bu Sinta, yang tangannya hanya beberapa senti dari Bebek Karet Primadona saat pusaran air muncul, membeku. Kejadian aneh itu membuatnya mempertanyakan motivasinya. Apakah sebuah bebek karet benar-benar kunci kebahagiaannya? Atau hanya pelarian dari kenyataan bahwa pasangan duetnya kini mungkin sedang menikmati hidup sebagai flamingo di suaka margasatwa?
+
+Pak Tirtayasa, setelah pulih dari keterkejutannya, mendekati tepi kolam. "Mungkin," katanya dengan nada bijak yang baru ditemukan (atau mungkin hanya kelelahan), "ketenangan sejati bukanlah tentang memiliki objek keberuntungan atau memenangkan perdebatan filosofis dengan unggas. Mungkin ketenangan adalah menerima absurditas momen ini."
+
+Anehnya, Kwekker Bakunin mengangguk perlahan. Mungkin pengalaman berbicara singkat tadi memberinya perspektif baru, atau mungkin ia hanya lapar.
+
+Dan Bebek Karet Primadona? Di tengah semua kekacauan itu, tidak ada yang memperhatikan suara desisan halus yang berasal darinya. Salah satu manik-manik pada tiaranya ternyata adalah penutup katup udara yang longgar. Perlahan tapi pasti, sang primadona mulai kehilangan udaranya, kemegahannya mengempis sedikit demi sedikit. Ia tidak meledak, tidak tenggelam secara dramatis, hanya melunak dengan pasrah. MacGuffin yang diperebutkan itu ternyata hanyalah sebuah pelampung dengan masalah katup kronis.
+
+Bu Sinta menatap bebek yang mulai loyo itu, lalu pada kawanan bebek sungguhan yang kini tampak lebih tertarik mencari sisa keripik kentang di dekat tempat sampah. Sebuah ide gila muncul di benaknya. "Kalian," katanya kepada para bebek, "pernah terpikir untuk mencoba renang indah?"
+
+Kwekker dan kawan-kawannya menatapnya dengan pandangan kosong khas bebek. Tapi Bu Sinta tidak menyerah. Ia mulai mendemonstrasikan gerakan dasar, *sculling* dan *eggbeater kick*, di dalam air. Anehnya, beberapa bebek muda tampak tertarik, meniru gerakannya dengan canggung.
+
+Pak Tirtayasa tersenyum tipis. Ia mengambil Bebek Karet Primadona yang sudah setengah kempis itu dari air. "Mungkin kau bisa berguna sebagai bantal meditasi," katanya pada benda plastik itu.
+
+Hari itu di Kolam Ketenangan Semu tidak berakhir dengan revolusi atau kemenangan gemilang, tapi dengan semacam gencatan senjata absurd. Bu Sinta mulai melatih tim renang indah bebek pertama di Kota Genangan Abadi (hasilnya masih jauh dari sempurna, tapi antusiasme mereka menular). Kwekker Bakunin setuju untuk mengadakan dialog rutin dengan Pak Tirtayasa tentang 'isu-isu unggas kontemporer', asalkan disediakan roti berkualitas baik. Bebek Karet Primadona yang sudah tidak prima itu berakhir sebagai dekorasi unik di kantor Pak Tirtayasa, pengingat akan hari ketika filsafat, revolusi, dan ambisi renang indah bertabrakan di permukaan air kolam yang menyimpan keluhan sarapan. Ketenangan semu mungkin telah terusik, tapi digantikan oleh keriuhan yang anehnya terasa lebih jujur.
+
+---
+**Illustration:** "A wide shot of a slightly chaotic swimming pool scene. In the center, a giant, slightly deflated yellow rubber duck wearing a wonky tiara (the Bebek Karet Primadona) lists to one side. Around it, a group of real ducks led by a charismatic Pekin duck (Kwekker Bakunin) are awkwardly attempting synchronized swimming moves, coached by a woman in a sleek black swimsuit (Bu Sinta) gesturing emphatically from the pool deck. In the background, an elderly man with glasses (Pak Tirtayasa) holds an antique megaphone, looking thoughtfully at the water. A teenage lifeguard in the background is engrossed in his phone, ignoring the bizarre aquatic ballet."

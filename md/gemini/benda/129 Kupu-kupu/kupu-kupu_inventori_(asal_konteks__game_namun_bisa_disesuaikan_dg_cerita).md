@@ -1,0 +1,48 @@
+# Perihal Serangga Bersayap dan Saku Tak Berdasar
+
+## Dimensi Saku Barnaby Buttercup
+
+Barnaby Buttercup bukanlah pria yang akan Anda perhatikan dua kali di jalan, kecuali mungkin karena jaket tweed-nya yang tampak satu ukuran terlalu besar dan sedikit berbau kapur barus, bahkan di puncak musim panas. Tinggal di sebuah rumah di ujung jalan buntu yang namanya selalu salah diucapkan oleh petugas pengantar pizza, Barnaby menjalani kehidupan yang sebagian besar tidak tercatat dalam sejarah besar umat manusia. Namun, Barnaby memiliki dua keunikan yang, jika diketahui publik, mungkin akan membuatnya menjadi subjek dokumenter aneh di saluran TV kabel larut malam.
+
+Pertama, obsesinya terhadap Lepidoptera, atau dalam bahasa awam, kupu-kupu. Bukan sekadar mengagumi dari jauh, Barnaby adalah seorang kolektor serius, meskipun metode pengawetannya melibatkan lebih banyak selotip dan harapan daripada formalin. Kedua, dan ini yang lebih ganjil, adalah apa yang dia sebut sebagai "Inventori Pribadi Internal". Ini bukan metafora. Barnaby yakin dia memiliki semacam ruang penyimpanan non-fisik, mirip dengan yang ada di permainan video petualangan fantasi murahan, tempat dia bisa menyimpan barang-barang. Kapasitasnya? Tidak terbatas, tampaknya, meskipun kadang-kadang terasa sedikit… penuh sesak. Dia berasumsi semua orang memilikinya, hanya saja terlalu sopan untuk membahasnya di pesta makan malam. Di dalam Inventorinya saat ini bersemayam kunci mobil cadangan yang sudah sedikit berkarat, sebungkus permen mint yang tanggal kedaluwarsanya sudah menjadi artefak sejarah, tiket lotre dari tiga minggu lalu yang belum sempat diperiksa (optimisme abadi), sepotong keju cheddar yang dia sumpah akan dimakan nanti, dan serangkaian kenangan memalukan yang dia coba kubur dalam-dalam di bawah item lainnya.
+
+## Penangkapan Spesies Psikedelik
+
+Suatu Selasa pagi yang cerah dan sama sekali tidak istimewa, Barnaby mencapai puncak karir lepidopterologis amatirnya. Setelah berminggu-minggu mengintai dengan kesabaran seorang sniper dan kelincahan seekor badak di semak-semak azalea milik tetangganya yang galak, Nyonya Agnes Periwinkle (seorang wanita yang tatapannya bisa membuat susu mengental), dia berhasil. Di ujung jaringnya yang compang-camping mengepakkan sayap makhluk surgawi: *Papilio psychodelicus punctatus*, atau Kupu-kupu Polkadot Psikedelik.
+
+Spesies ini begitu langka sehingga sebagian besar ahli entomologi menganggapnya sebagai rumor, produk sampingan dari terlalu banyak minum teh jamur di konferensi serangga. Tapi ini dia, nyata, dengan sayap beludru hitam pekat yang ditaburi pola polkadot berwarna neon yang tampak berdenyut dan berubah warna—hijau limau, fuchsia elektrik, biru kobalt, lalu kembali lagi. Kupu-kupu itu memancarkan aura yang aneh, semacam dengungan frekuensi rendah yang membuat gigi geraham Barnaby terasa longgar. Dengan tangan gemetar karena kegembiraan dan sedikit ketakutan, Barnaby melakukan satu-satunya hal yang terpikir oleh seorang pria dengan Inventori Pribadi Internal: dia 'menyimpannya'. *Woosh*. Kupu-kupu itu lenyap dari jaring dan, secara konseptual, kini berada di dalam ruang penyimpanannya, mungkin sedang mencoba berteman dengan keju cheddar.
+
+## Ketika Inventori Mulai Berulah
+
+Awalnya, tidak ada yang aneh. Barnaby pulang, membuat secangkir teh Earl Grey yang kuat, dan mencoba melupakan tatapan membunuh Nyonya Periwinkle yang menangkap basah dirinya merusak petunia kesayangannya. Namun, saat dia duduk di kursi berlengan favoritnya yang lapuk, sesuatu terasa… berbeda.
+
+Dia meraih kunci mobil cadangan dari Inventorinya (secara mental, tentu saja) untuk memeriksa karatnya. Anehnya, kunci itu terasa hangat dan bergetar lembut, seperti ponsel yang menerima notifikasi tanpa henti. Getaran itu semakin kuat setiap kali dia memikirkan kemungkinan terjebak macet di jalan lingkar. Kemudian, dia 'mengeluarkan' permen mint basi itu. Alih-alih aroma mint yang samar dan debu, yang tercium adalah gelombang kuat aroma lavender, cukup untuk membuat satu batalion ngengat pingsan karena bahagia. Tiket lotre? Angka-angkanya tampak kabur, berubah dari 7-14-23-31-42-49 menjadi 1-1-1-1-1-1, lalu menjadi simbol-simbol aneh yang mirip hieroglif Mesir yang digambar oleh anak TK.
+
+Yang paling mengganggu adalah efeknya pada kenangan memalukan. Ingatan tentang presentasi di depan dewan direksi di mana dia tidak sengaja menyebut CEO sebagai "Ayah" tiba-tiba terasa lucu. Dia mendapati dirinya terkikik mengenang momen ketika celananya robek saat membungkuk mengambil pena. Kengerian eksistensial digantikan oleh soundtrack sitkom murahan di kepalanya. Ini tidak benar. Kupu-kupu itu, makhluk psikedelik sialan itu, pasti sedang mengacaukan isi Inventorinya.
+
+## Realitas yang Sedikit Miring
+
+Efek kupu-kupu tidak terbatas pada ruang internal Barnaby. Keesokan harinya, dunia luar mulai menunjukkan gejala serupa. Saat berjalan ke toko kelontong, pola trotoar tampak berdenyut lembut dengan warna-warna neon. Kucing tetangga yang biasanya sinis menatapnya dengan mata melebar penuh kekaguman filosofis. Puncaknya adalah ketika dia berpapasan dengan Nyonya Periwinkle. Alih-alih semburan omelan tentang kerusakan petunia, wanita tua itu tersenyum lebar (memperlihatkan gigi palsu yang sedikit miring) dan menawarinya secangkir teh serta biskuit jahe buatannya. Biskuit itu, sejujurnya, terasa persis seperti kaus kaki lembap yang dilumuri jahe, tetapi bagi Barnaby saat itu, rasanya seperti ambrosia para dewa. Dia bahkan memuji topi rajut Nyonya Periwinkle yang berbentuk seperti kubis ungu.
+
+Kekacauan mencapai puncaknya saat sarapan pada hari Kamis. Ketika Barnaby 'mengeluarkan' kunci mobil cadangan untuk diperiksa lagi (getarannya sekarang cukup kuat untuk membuat meja dapur bergoyang), kunci itu tidak muncul di tangannya. Sebaliknya, kunci itu melayang-layang dengan anggun di atas mangkuk sereal gandumnya, berputar pelan seperti satelit mini yang mengorbit planet Cheerios. Aroma lavender dari permen mint kini begitu pekat hingga Barnaby yakin tetangga bisa menciumnya dari seberang jalan. Dan di langit biru cerah, awan-awan tipis mulai membentuk angka-angka—bukan angka lotre yang berubah-ubah, tetapi tanggal lahir Barnaby, berulang-ulang. Inventori Pribadi Internalnya jelas mengalami kebocoran struktural.
+
+## Prosedur Pengeluaran Darurat
+
+"Ini sudah keterlaluan," gumam Barnaby pada dirinya sendiri, sambil mengamati kunci mobilnya menabrak sebuah sereal berbentuk 'O' dengan denting kecil. Kupu-kupu itu harus keluar. Tapi bagaimana cara mengeluarkan sesuatu dari ruang penyimpanan konseptual yang mungkin hanya ada di kepalanya? Tidak ada buku manual untuk ini.
+
+Barnaby mencoba berbagai metode berdasarkan intuisi dan keputusasaan murni. Pertama, dia mencoba 'membuang' kupu-kupu itu seperti menghapus file di komputer—berkonsentrasi keras sambil membayangkan ikon tempat sampah. Hasilnya nihil, kecuali sakit kepala ringan. Kemudian, dia mencoba metode fisik: melompat-lompat di tempat sambil menggoyangkan kepalanya dengan kuat, berharap kupu-kupu itu akan rontok. Ini hanya membuatnya pusing dan menarik perhatian seekor anjing pudel yang lewat, yang menatapnya dengan campuran kebingungan dan kasihan.
+
+Akhirnya, dia mencoba kombinasi yang paling tidak masuk akal: berdiri dengan satu kaki, menutup mata kirinya, memikirkan warna paling membosankan yang bisa dia bayangkan (beige kusam), dan bersin sekeras mungkin. Dia harus menunggu beberapa menit untuk membangun sensasi bersin itu, membayangkan bulu-bulu halus menggelitik hidungnya. Dan kemudian... *HATCHIIIIII!*
+
+Bersin itu menggema di seluruh rumah, cukup keras untuk membuat beberapa genteng bergeser. Ketika penglihatannya kembali fokus, dia melihatnya. Di atas pot geranium Nyonya Periwinkle yang secara ajaib muncul di ambang jendelanya (dia tidak ingat memindahkannya), duduklah Kupu-kupu Polkadot Psikedelik, mengepakkan sayapnya dengan tenang seolah-olah tidak ada yang terjadi. Kemudian, dengan kepakan anggun, ia terbang menjauh, menghilang di balik atap rumah seberang, meninggalkan jejak polkadot samar di udara.
+
+## Kembali Normal (Semacamnya)
+
+Seketika, getaran kunci mobil berhenti. Aroma lavender memudar menjadi bau samar kapur barus lagi. Angka-angka di awan menghilang, digantikan oleh bentuk kelinci yang agak meyakinkan. Kenangan memalukan itu kembali menyakitkan seperti seharusnya. Inventori terasa… lebih tenang. Lebih kosong. Ada semacam kekosongan berbentuk kupu-kupu di dalamnya sekarang, terasa sedikit melankolis.
+
+Barnaby menatap pot geranium itu. Dia masih tidak tahu bagaimana pot itu sampai di sana. Dia memutuskan lebih baik tidak bertanya. Kehidupan kembali normal, atau senormal kehidupan Barnaby Buttercup. Dia melirik tiket lotre di Inventorinya. Angka-angkanya sekarang jelas: 4-8-15-16-23-42. Mungkin dia harus memeriksanya nanti. Tapi untuk saat ini, dia merasa lelah dengan kupu-kupu. Mungkin sudah waktunya beralih ke sesuatu yang lebih membumi. Sesuatu yang tidak berinteraksi secara psikoaktif dengan keju cheddar di sakunya.
+
+Capung. Ya, capung terdengar bagus. Mereka tidak punya polkadot psikedelik, kan?
+
+---
+**Illustration:** "A middle-aged man in an oversized tweed jacket sneezing violently while standing on one leg next to a potted geranium, as a brightly colored psychedelic polka-dot butterfly gracefully flies out of his ear, leaving faint shimmering trails. The background is a mundane suburban living room, slightly distorted with wavy lines. Floating absurdly above his cereal bowl on the nearby table is a single, slightly rusty car key."

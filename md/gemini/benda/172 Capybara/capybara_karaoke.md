@@ -1,0 +1,48 @@
+# Purnomo Dan Problema Nada Sumbang Ketenangan
+
+## Di Mana Ketenangan Bertemu Kegaduhan Terstruktur
+
+Budi Santoso adalah seorang pria yang mendambakan keheningan. Bukan keheningan biasa yang sekadar jeda antara klakson mobil dan teriakan penjual siomay, melainkan Keheningan Absolut, jenis ketenangan yang begitu murni hingga Anda bisa mendengarkan pikiran sel-sel kulit Anda sendiri sedang bergosip tentang cuaca. Ironisnya, Budi adalah pemilik "Harmoni Hening", sebuah tempat karaoke paling eksklusif dan, menurut brosurnya, "paling menenangkan secara vibrasional" di seluruh penjuru kota, bahkan mungkin di belahan bumi selatan khatulistiwa sebelah barat.
+
+Konsep "Harmoni Hening" sederhana sekaligus membingungkan. Pelanggan datang untuk bernyanyi sekeras-kerasnya, melampiaskan segala frustrasi eksistensial melalui lagu-lagu pop melankolis atau rock energetik, namun diharapkan keluar dengan perasaan damai seperti baru selesai retret meditasi sepuluh hari di pegunungan terpencil. Kunci dari paradoks ini, menurut Budi, terletak pada Ruang VIP Platinum Serenity – sebuah ruangan kedap suara berlapis beludru marun yang dilengkapi bukan hanya dengan sistem suara tercanggih dan daftar lagu yang mencakup semua genre dari keroncong hingga death metal Skandinavia, tetapi juga dengan tiga ekor capybara.
+
+Ya, capybara. Hewan pengerat terbesar di dunia, yang terkenal dengan ekspresi wajahnya yang tampak acuh tak acuh terhadap segala gejolak alam semesta. Menurut teori Budi yang rumit dan melibatkan banyak diagram lingkaran serta referensi pada jurnal pseudo-sains yang meragukan, kehadiran capybara ini memancarkan "Aura Ketenangan Alami" yang entah bagaimana menetralisir kebisingan karaoke dan mengubahnya menjadi semacam terapi sonik. Pelanggan membayar mahal untuk pengalaman ini, meskipun tidak ada yang bisa menjelaskan secara pasti bagaimana cara kerjanya. Mereka hanya tahu bahwa setelah berteriak menyanyikan lagu tentang patah hati sambil ditemani seekor capybara yang mengunyah selada dengan khidmat, mereka merasa… lebih baik. Atau setidaknya, lebih bingung, yang seringkali disalahartikan sebagai pencerahan.
+
+## Seekor Pengerat dengan Kecenderungan Artistik yang Mengganggu
+
+Masalah dimulai dengan Purnomo. Purnomo adalah capybara alfa di "Harmoni Hening", bukan karena ia paling besar atau paling agresif (konsep agresi sama asingnya bagi capybara seperti konsep membayar pajak tepat waktu bagi beberapa pengusaha), tetapi karena ia memiliki tatapan paling kosong dan kemampuan mengabaikan pelanggan yang sedang menangis tersedu-sedu saat menyanyikan lagu balada paling menyayat hati. Purnomo adalah lambang Zen berkaki empat.
+
+Hingga suatu Selasa malam yang lembap. Saat itu, Pak Wijaya, seorang manajer bank paruh baya yang sedang mengalami krisis identitas ringan, sedang menyanyikan lagu klasik tahun 80-an dengan penuh perasaan. Tepat di bagian reff yang paling tinggi dan emosional, Purnomo, yang biasanya hanya bergeming di sudut sambil memproses serat tumbuhan di perutnya, tiba-tiba bangkit. Ia berjalan perlahan, dengan keanggunan yang tak terduga untuk hewan seukurannya, menuju *stand* mikrofon.
+
+Pak Wijaya berhenti bernyanyi, terkejut. Staf ruangan, seorang pemuda bernama Dodo yang dibayar untuk memastikan capybara tidak mengunyah kabel, hanya melongo. Purnomo mendengus pelan ke arah mikrofon berlapis bulu angsa (sebuah inovasi Budi lainnya, konon untuk "menyerap energi vokal negatif"). Dengusan itu terdengar… aneh. Bukan dengusan capybara biasa yang mirip suara pintu berderit, tapi lebih seperti gumaman bernada rendah, hampir seperti seseorang mencoba menirukan suara *bass* gitar yang rusak.
+
+Sejak malam itu, Purnomo berubah. Ia mulai menunjukkan minat yang tidak sehat pada peralatan karaoke. Ia sering mendekati mikrofon, mengendus-endusnya seolah itu adalah wortel paling menarik di dunia. Dan ia mulai "bergumam" setiap kali lagu-lagu dengan nada minor atau tempo lambat diputar. Perilaku ini memecah belah pelanggan VIP. Beberapa merasa terganggu, menganggapnya sebagai cacat dalam pengalaman "Harmoni Hening". Yang lain, seperti Ibu Ratmi, seorang pensiunan penyanyi opera dengan selera drama setinggi sanggulnya, justru terpesona.
+
+"Anak itu punya jiwa!" seru Ibu Ratmi pada suatu kesempatan, menunjuk Purnomo dengan jari telunjuknya yang gemetar dramatis. "Saya bisa merasakannya! Ada melodi yang terperangkap dalam dirinya, berjuang untuk keluar!"
+
+Budi Santoso, mendengar laporan ini, hampir mengalami gangguan saraf. Seekor capybara dengan "jiwa penyanyi"? Ini bencana bagi citra ketenangan yang susah payah ia bangun. Bagaimana ia bisa menjual konsep "Harmoni Hening" jika salah satu maskot ketenangannya justru ingin ikut bernyanyi, dan dengan nada yang, sejujurnya, cukup sumbang?
+
+## Eskalasi Musikal dan Mikrofon Bulu Angsa
+
+Budi mencoba segalanya. Ia menyewa seorang konsultan perilaku hewan pengerat (yang lebih banyak menghabiskan waktu mengagumi ketenangan capybara lain daripada menganalisis Purnomo). Ia mengganti menu Purnomo menjadi wortel organik impor dari lereng gunung Andes yang konon memiliki efek menenangkan super. Ia bahkan memutar rekaman suara hutan hujan Amazon selama 24 jam di area capybara, berharap Purnomo akan kembali ke "fitrah"-nya.
+
+Semua sia-sia. Purnomo tetap terobsesi dengan mikrofon, terutama yang berlapis bulu angsa. Dodo, si staf ruangan, berspekulasi bahwa mungkin bulu angsa itu mengingatkan Purnomo pada tekstur tanaman air favoritnya. Budi menganggap teori itu sama ilmiahnya dengan teori Aura Ketenangan miliknya.
+
+Puncaknya terjadi pada acara Karaoke Gala Bulanan VIP. Ruangan penuh sesak dengan para pelanggan setia, termasuk Pak Wijaya dan Ibu Ratmi. Suasana cukup meriah, dalam batas-batas "Harmoni Hening" yang terkendali. Ketika giliran Ibu Ratmi tiba, ia memilih aria opera Italia yang sangat kompleks dan emosional. Saat nada pertama yang tinggi melengking dari pengeras suara, sesuatu terkunci di dalam diri Purnomo.
+
+Dengan kecepatan yang mengejutkan, ia berlari kecil melintasi ruangan, menghindari kaki-kaki pelanggan dan nampan minuman Dodo, lalu melompat ke panggung kecil. Sebelum ada yang sempat bereaksi, ia menyambar mikrofon bulu angsa dengan giginya dan mulai mengeluarkan serangkaian suara. Bukan gumaman kali ini, tapi getaran rendah yang panjang dan bergelombang, anehnya membentuk semacam melodi primitif yang samar-samar mirip dengan bagian pembuka aria Ibu Ratmi, hanya saja dalam versi capybara yang sangat, sangat muram.
+
+Ruangan hening seketika. Musik berhenti. Ibu Ratmi menatap Purnomo dengan mulut ternganga. Pak Wijaya menjatuhkan gelas minumannya. Budi Santoso, yang mengamati dari ruang kontrol melalui kamera tersembunyi, merasakan dunia berputar. Konsep ketenangan absolutnya baru saja dinodai oleh seekor hewan pengerat yang sedang mencoba berduet opera.
+
+## Sebuah Penjelasan yang Lebih Aneh dari Fiksi
+
+Kekacauan itu, secara tak terduga, membawa pada sebuah penemuan. Seorang pelanggan yang kebetulan adalah ahli bio-akustik (dunia memang penuh kebetulan aneh, terutama di tempat karaoke capybara), mengenali pola frekuensi suara Purnomo. Setelah sedikit riset (dan menyogok Dodo dengan voucher makan gratis untuk mendapatkan sampel air liur Purnomo), terungkaplah kebenarannya.
+
+Purnomo bukan capybara biasa yang dibeli dari peternak lokal. Ia adalah "Subjek Eksperimen CPBR-07" yang kabur dari fasilitas riset swasta bernama "Institut Serenitas Sonik". Institut ini, yang kini bangkrut, mencoba menciptakan hewan yang bisa memancarkan frekuensi suara penenang secara alami untuk meredakan stres perkotaan. Eksperimen pada Purnomo gagal total – alih-alih memancarkan ketenangan, sistem bio-akustik internalnya menjadi kacau dan ia malah mengembangkan kepekaan ekstrem terhadap frekuensi musik tertentu, terutama nada-nada melankolis dan mikrofon berlapis bulu angsa (yang ternyata memiliki resonansi akustik unik yang menarik baginya). Gumamannya adalah respons fisiologis, bukan hasrat artistik.
+
+Budi Santoso, setelah pulih dari syoknya, melihat secercah harapan di tengah absurditas ini. Ia tidak jadi mengembalikan Purnomo (lagipula, institutnya sudah bangkrut). Sebaliknya, ia memasang plakat baru di depan Ruang VIP: "Rasakan Pengalaman Karaoke Interspesies Eksperimental Pertama di Dunia! Menampilkan Purnomo, Sang Maestro Bio-Akustik!"
+
+"Harmoni Hening" tidak pernah sama lagi. Tempat itu menjadi lebih ramai, lebih aneh, dan ironisnya, lebih menguntungkan. Orang-orang datang dari jauh bukan hanya untuk ketenangan capybara, tetapi juga untuk menyaksikan Purnomo "bernyanyi" – atau setidaknya, mengeluarkan suara-suara aneh sebagai respons terhadap musik. Ibu Ratmi bahkan bersikeras merekam duet dengannya. Budi Santoso? Ia masih mendambakan Keheningan Absolut, tetapi kini ia terlalu sibuk menghitung keuntungan dari kebisingan terstruktur capybaranya. Ketenangan, tampaknya, bisa menunggu. Atau mungkin, ia hanya perlu menaikkan harga tiketnya lagi.
+
+---
+**Illustration:** "A dimly lit, luxurious karaoke room with velvet couches. Center stage, a large, extremely calm-looking capybara (Purnomo) is awkwardly holding a fluffy, goose-feather-covered microphone in its mouth, emitting strange low-frequency sound waves depicted as wobbly lines. Around it, well-dressed patrons stare in stunned silence, one man dropping his cocktail glass, while an elderly lady in dramatic opera attire looks on with rapturous delight. The scene is a blend of high-class decor and utter absurdity."

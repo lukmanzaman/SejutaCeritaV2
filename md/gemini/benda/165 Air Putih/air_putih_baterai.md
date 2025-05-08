@@ -1,0 +1,34 @@
+# Hidrasi Bervoltase Tinggi
+
+## Fenomena Keran Berdengung
+
+Barnaby Buttercup, seorang pria yang hidupnya diatur oleh ketepatan jadwal kereta komuter dan keseimbangan kolom debet-kredit, pertama kali menyadari ada yang ganjil bukan karena ledakan kosmik atau invasi alien bersarung tangan beludru, melainkan karena sikat gigi elektriknya. Sikat gigi itu, sebuah model standar yang dibelinya karena diskon ganda dan janji plak gigi yang akan lari terbirit-birit, tiba-tiba bergetar dengan intensitas yang biasanya hanya ditemukan pada mesin bor industri atau anjing chihuahua yang terlalu banyak minum kopi espresso.
+
+Pagi itu, seperti 4.782 pagi sebelumnya, Barnaby mengoleskan pasta gigi mint seukuran kacang polong (sesuai rekomendasi Asosiasi Dokter Gigi Sedunia cabang Kecamatan Pinggiran), lalu mendekatkan sikat itu ke mulutnya. Yang terjadi selanjutnya bukanlah pembersihan gigi yang efisien, melainkan pengalaman yang lebih mirip mencoba mencium gardu listrik yang sedang marah. Getarannya begitu kuat hingga giginya bergemeletuk seperti kastanyet dalam badai, dan ia bersumpah melihat kilatan biru kecil di cermin kamar mandi. Ia mencabut sikat dari stopkontak pengisi dayanya, tapi getaran itu terus berlanjut, seolah sikat gigi itu telah menemukan sumber energi internal yang tak terbatas, mungkin dari akumulasi kebencian terhadap sisa sarapan yang tersangkut.
+
+Kejadian aneh tidak berhenti di situ. Ponselnya, yang semalam hanya memiliki daya 15%, tiba-tiba menunjukkan 100% setelah tidak sengaja tersiram sedikit air saat ia menyiram kaktusnya (sebuah aktivitas yang dilakukannya dengan enggan setiap bulan purnama ketiga). Remote televisinya, yang baterainya sudah sekarat selama berminggu-minggu dan hanya berfungsi jika dipukul dengan sudut tertentu ke telapak tangan, mendadak hidup kembali dengan semangat baru, mengganti saluran dengan kecepatan liar seolah sedang mencoba menemukan makna kehidupan dalam siaran ulang sinetron tahun 90-an.
+
+## Air Minum atau Sumber Daya Terbarukan
+
+Kecurigaan Barnaby tertuju pada satu-satunya elemen baru dalam rutinitas paginya: segelas air putih yang ia minum dengan patuh setelah membaca artikel tentang manfaat hidrasi optimal untuk fungsi kognitif tingkat menengah. Air di kota kecil mereka, Puddlewick-on-the-Marsh, memang selalu terasa sedikit... aneh. Bukan rasa kaporit atau tanah, tapi lebih ke arah sensasi samar seperti menjilat baterai 9 volt, sesuatu yang kebanyakan orang abaikan sebagai "karakter lokal".
+
+Tetangganya, Esmeralda Higgins, seorang wanita paruh baya yang meyakini bahwa pemerintah secara diam-diam mengganti awan dengan kapas yang disemprot bahan kimia penenang dan bahwa kucingnya adalah reinkarnasi Firaun Mesir, punya teori lain. "Ini pasti airnya, Barnaby!" serunya dari balik pagar tanaman yang dipangkas menyerupai bentuk konspirasi Illuminati. "Mereka akhirnya melakukannya! Mereka menaruh... *sesuatu*... di dalam air kita! Mungkin nanopartikel pengisi daya! Untuk mengontrol pikiran kita melalui pemanggang roti!"
+
+Barnaby, yang lebih cenderung percaya pada kesalahan pemasangan kabel daripada konspirasi pemanggang roti global, memutuskan untuk melakukan investigasi sederhana. Ia mengisi gelas dengan air keran dan meletakkan sebuah baterai AAA bekas di dekatnya. Tidak terjadi apa-apa. Ia mencoba baterai AA. Tetap diam. Lalu, ia mencoba baterai jam tangan kecil yang sudah mati. Baterai itu mulai berkedip samar, seolah sedang mencoba mengirimkan pesan Morse tentang kesia-siaan eksistensi baterai kecil.
+
+Penemuan sesungguhnya terjadi ketika ia tak sengaja menumpahkan sedikit air ke laptopnya. Alih-alih korsleting yang ditakuti semua pemilik elektronik, laptopnya justru mengeluarkan bunyi 'ding' ceria yang biasanya menandakan pengisian daya penuh, padahal kabel dayanya tergeletak tak berdaya di lantai seperti ular kekenyangan.
+
+## Teori Baterai Bocor dan Festival Hidrasi
+
+Berita tentang air ajaib Puddlewick menyebar lebih cepat daripada gosip tentang perselingkuhan walikota dengan patung perunggu pendiri kota. Beberapa warga panik, menimbun air kemasan seolah kiamat dehidrasi sudah dekat. Yang lain justru bersukacita. Para remaja menemukan bahwa ponsel mereka bisa diisi penuh hanya dengan merendamnya sebentar di wastafel (meskipun garansi pabrik dengan tegas melarang metode ini). Ibu-ibu rumah tangga melaporkan bahwa mainan anak-anak mereka yang menggunakan baterai kini bisa bertahan berminggu-minggu tanpa perlu diganti. Seorang pensiunan bahkan mengklaim berhasil menghidupkan kembali radio transistor peninggalan kakeknya hanya dengan menyekanya menggunakan lap basah.
+
+Tentu saja, ada kekacauan. Lampu senter menyala sendiri di tengah malam, menerangi poster boyband usang dengan cara yang menyeramkan. Bel pintu berdering tanpa henti seolah sedang mengadakan konser pribadi. Dan sikat gigi elektrik Barnaby? Benda itu sekarang melayang-layang rendah di kamar mandi, berputar pelan sambil berdengung lirih, kemungkinan besar sedang merencanakan pengambilalihan dunia, dimulai dari kebersihan mulut.
+
+Pakar lokal, Profesor Quentin Quibble, seorang pria dengan kacamata setebal dasar botol soda dan kecenderungan menjelaskan segalanya dengan analogi yang melibatkan marmut dan mekanika kuantum, akhirnya memberikan penjelasan yang paling masuk akal (atau setidaknya, paling *terdengar* ilmiah). "Tampaknya," katanya dalam sebuah konferensi pers darurat yang diadakan di balai desa (yang lampunya berkedip-kedip secara sporadis), "terjadi kontaminasi silang yang unik antara sumber air mineral alami kita, yang kaya akan lithium tingkat rendah, dengan rembesan dari tempat pembuangan baterai tua di hulu sungai. Kombinasi ini menciptakan larutan elektrolit lemah yang mampu... yah, secara sederhana, mengisi ulang perangkat berdaya rendah melalui osmosis galvanik terinduksi."
+
+Penjelasan ini, meskipun membingungkan, cukup untuk menenangkan sebagian besar warga. Walikota, mencium peluang pariwisata, segera mengumumkan "Festival Hidrasi Bervoltase Tinggi Puddlewick" yang pertama, lengkap dengan lomba mengisi daya ponsel tercepat menggunakan air keran dan kontes seni patung dari baterai bekas.
+
+Barnaby Buttercup, sementara itu, memutuskan untuk beralih ke air mineral kemasan. Sikat gigi elektriknya yang kini melayang telah menempelkan dirinya ke langit-langit kamar mandi dan memancarkan aura biru yang tenang. Ia tidak yakin apakah itu pertanda baik atau buruk, tapi ia memutuskan untuk tidak mengambil risiko. Setidaknya, sampai festival dimulai. Siapa tahu ada diskon untuk kabel grounding pribadi.
+
+---
+**Illustration:** "A slightly panicked man in pajamas (Barnaby) staring wide-eyed at his electric toothbrush which is hovering mid-air in a bathroom, glowing faintly blue. Nearby, a half-empty glass of water sits next to a collection of various batteries (AA, AAA, coin cell) on the sink counter. One small coin cell battery is flickering weakly. The overall mood is comedic and absurdly mundane."

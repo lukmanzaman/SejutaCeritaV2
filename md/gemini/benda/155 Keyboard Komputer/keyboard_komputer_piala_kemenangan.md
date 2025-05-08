@@ -1,0 +1,40 @@
+# Piala Prestise Tombol Kelurahan
+
+## Di Mana Jari Bertemu Takdir (dan Mungkin Sedikit Debu)
+
+Barnaby "Jari Lamban" Sutisna memiliki hubungan yang rumit dengan keyboard komputernya. Bukan jenis hubungan romantis yang akan membuat tetangga bergosip, melainkan lebih ke arah hubungan antara seorang penjinak singa yang kurang berbakat dengan seekor kucing rumahan yang kelebihan berat badan dan sedikit pemarah. Keyboard itu, sebuah artefak berwarna krem peninggalan era dot-com bubble yang dia beri nama "Agnes", memiliki kebiasaan aneh. Terkadang, tombol Spasi-nya akan menghasilkan fakta acak tentang invertebrata laut dalam. Di lain waktu, tombol Caps Lock akan menyala dengan sendirinya setiap kali Barnaby merasa sedikit cemas, yang berarti hampir sepanjang waktu, mengubah email penting tentang penjadwalan rapat menjadi teriakan digital yang tidak disengaja.
+
+Kehidupan Barnaby sebagai staf arsip junior di Kantor Kelurahan Mekar Jaya berjalan monoton seperti suara pendingin ruangan yang rusak. Sampai suatu hari, sebuah memo berwarna magenta cerah mendarat di mejanya dengan bunyi 'pluk' yang signifikan. Memo itu mengumumkan acara tahunan yang paling ditunggu-tunggu (oleh setidaknya tiga orang, termasuk penyelenggaranya): "Piala Prestasi Penempatan Jari di Atas Tombol Tingkat Kelurahan". Hadiah utamanya? Piala Jempol Emas Berputar yang legendaris. Legendaris bukan karena keindahannya—piala itu tampak seperti jempol keemasan yang menderita vertigo—tetapi karena di alasnya terukir, dengan laser presisi tinggi yang mungkin salah kalibrasi, resep sambal terasi rahasia almarhumah istri Pak Lurah. Ini, pikir Barnaby sambil menatap Agnes yang tombol Shift kirinya sedikit lengket, adalah kesempatannya. Bukan untuk sambal terasi, tentu saja, tapi untuk... sesuatu. Mungkin pengakuan. Mungkin hanya alasan untuk keluar dari ruang arsip yang berbau kapur barus dan keputusasaan ringan.
+
+## Parade Jari dan Aroma Kue Pastel di Udara
+
+Balai Kelurahan Mekar Jaya berdengung dengan energi yang biasanya hanya terasa saat pembagian bantuan langsung tunai atau ketika ada diskon besar-besaran di toko kelontong seberang jalan. Para kontestan duduk berjajar di meja-meja lipat reyot, masing-masing dengan keyboard andalan mereka. Ada seorang ibu rumah tangga yang membawa keyboard gaming dengan lampu RGB yang menyilaukan, seorang pensiunan guru yang menggunakan mesin tik manual yang dimodifikasi dengan port USB (bagaimana caranya, tidak ada yang berani bertanya), dan tentu saja, Regina "Ratu QWERTY" Wulandari.
+
+Regina adalah juara bertahan tiga kali. Dia memiliki tatapan mata setajam elang dan jari-jari yang, menurut rumor, diasuransikan oleh sindikat pengetik bawah tanah. Ritual pra-kompetisinya melibatkan sesi meditasi singkat, diikuti dengan pemijatan setiap jari menggunakan minyak ikan cod murni—aroma yang menambah lapisan kompleksitas pada atmosfer balai kelurahan yang sudah penuh sesak.
+
+Pak Lurah, seorang pria berperut buncit dengan antusiasme yang menular (terutama untuk makanan gratis), membuka acara dengan pidato yang tampaknya tidak ada habisnya tentang pentingnya kerukunan dan pemilahan sampah. Pidato inilah yang menjadi materi untuk babak penyisihan. Barnaby menarik napas dalam-dalam, meletakkan jarinya di atas Agnes. "Baiklah, Agnes," bisiknya, "mari kita lakukan ini. Tanpa fakta gurita atau teriakan Caps Lock, oke?"
+
+Agnes, tampaknya, punya ide lain. Saat Barnaby mulai mengetik, tombol Spasi-nya mulai mengeluarkan rentetan fakta: "Tahukah Anda bahwa cumi-cumi vampir memiliki kemampuan bioluminesensi?" diikuti "Organisme bersel satu dapat bereproduksi secara aseksual." Dan, tentu saja, Caps Lock-nya menyala terang seperti mercusuar di tengah badai tipografi. Barnaby mengerang. Di sebelahnya, Regina mengetik dengan kecepatan dan keanggunan balerina yang sedang dikejar waktu, menghasilkan suara ketukan yang ritmis dan memuaskan.
+
+## Klimaks Tipografi dan Kebenaran yang Absurd
+
+Secara mengejutkan, Barnaby lolos ke babak final. Mungkin karena juri, tiga mantan juara mengetik yang kini lebih mirip manekin dengan penyangga pergelangan tangan, terlalu sibuk menahan nyeri *carpal tunnel* untuk memperhatikan anomali spasial dan kapitalisasi Barnaby. Atau mungkin karena peserta lain didiskualifikasi karena keyboard gamingnya menyebabkan korsleting listrik singkat dan mesin tik USB-nya meledak secara misterius.
+
+Babak final hanya menyisakan Barnaby dan Regina. Tugasnya? Mengetik ulang resep sambal terasi legendaris yang terukir di piala—salinan resep itu kini terpampang di layar proyektor yang sedikit berkedip. "Ini dia," gumam Regina, matanya berkilat penuh tekad. Dia mulai mengetik, jarinya menari di atas tombol seperti kolibri yang mengonsumsi kafein dosis tinggi.
+
+Barnaby panik. Resep itu panjang dan penuh instruksi ambigu seperti "sedikit terasi" dan "gula secukupnya". Dia mencoba fokus, tetapi Agnes sedang dalam mode pemberontakan penuh. Tombol Spasi kini mengeluarkan kutipan filsuf obskur ("Manusia dikutuk untuk bebas," sela Sartre di antara instruksi mengulek cabai). Angka '3' menolak untuk muncul, digantikan oleh simbol ASCII untuk sekop kartu. Dan Caps Lock? Jangan ditanya. Teks yang dihasilkan Barnaby adalah sebuah mahakarya kekacauan: "TUMBUK HALUS 5 SIUNG BAWANG MERAH MANUSIA DIKUTUK UNTUK BEBAS 2 SIUNG BAWANG PUTIH § BUAH CABAI RAWIT (ATAU SESUAI SELERA NERAKA ADALAH ORANG LAIN) SEDIKIT TERASI GORENG GARAM SECUKUPNYA..."
+
+Ketika waktu habis, Regina bersandar dengan senyum puas. Teksnya sempurna. Barnaby menatap layar dengan ngeri pada monster linguistik yang telah dia ciptakan. Para juri terbangun dari kantuk kolektif mereka. Mereka berunding sejenak, hanya mengandalkan anggukan dan gelengan kepala karena persendian mereka terlalu kaku untuk berbicara. Lalu, juri ketua, dengan susah payah, mengangkat satu jari gemetar dan menunjuk... Barnaby.
+
+Keheningan melanda balai kelurahan. Bahkan suara dengung AC yang rusak pun terhenti sejenak. Regina ternganga. Pak Lurah berhenti mengunyah kue pastel.
+
+## Epilog Jempol Emas dan Misteri Sambal Terasi
+
+Juri ketua, melalui serangkaian geraman dan desahan yang diterjemahkan oleh asistennya yang tampak lelah, menjelaskan keputusan mereka. Ternyata, kriteria penilaian yang sebenarnya, yang tertulis dalam cetakan super kecil di bagian bawah memo magenta, bukanlah kecepatan atau akurasi. Kriteria itu adalah: "Ekspresi Jiwa yang Paling Tidak Terduga Melalui Medium Tombol Ketik". Teks kacau Barnaby, dengan campuran resep, filsafat, dan simbol aneh, dianggap sebagai "puncak avant-garde dalam seni pengetikan post-modern".
+
+Regina pingsan dengan anggun ke lantai. Pak Lurah mengangkat bahu, senang karena setidaknya bagian "sambal terasi" dari resep itu muncul beberapa kali. Barnaby, dengan bingung, menerima Piala Jempol Emas Berputar. Rasanya berat dan sedikit lengket.
+
+Kembali di ruang arsipnya yang sunyi, Barnaby meletakkan piala itu di atas tumpukan dokumen berlabel "Segera Ditindaklanjuti (Mungkin Besok)". Dia menatap Agnes. Keyboard tua itu tampak sama saja, mungkin sedikit lebih berdebu. Apakah Agnes sengaja melakukannya? Apakah ada hantu di dalam mesin tik tua itu? Atau mungkin, hanya saja, Barnaby Sutisna memang ditakdirkan untuk menjadi juara dalam sesuatu yang sama sekali tidak masuk akal. Dia mengangkat bahu dan mulai mengetik laporan inventaris arsip. Kali ini, anehnya, tombol Spasi berfungsi normal. Mungkin Agnes hanya butuh sedikit pengakuan juga.
+
+---
+**Illustration:** "A bewildered man in an ill-fitting office shirt awkwardly holding a bizarre golden thumb trophy that seems to be spinning slightly. He's standing in a cluttered, dimly lit archive room. Next to him, on a desk, sits an old, beige computer keyboard (Agnes) with one key glowing ominously (the Caps Lock key). In the background, faintly visible on a stack of files, is the absurd spinning thumb trophy again, perhaps being used as a paperweight. The overall mood is comically mundane yet surreal."

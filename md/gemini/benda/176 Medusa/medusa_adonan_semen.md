@@ -1,0 +1,50 @@
+# Patung Permanen Nyonya Eugenia
+
+## Sebuah Perkenalan dengan Seni yang Dipertanyakan dan Klien yang Menakutkan
+
+Barnaby Buttercup adalah seorang seniman. Setidaknya, itulah yang tertera pada kartu namanya yang dicetak miring di atas kertas daur ulang berwarna krem pucat yang mencurigakan. Kenyataannya, Barnaby lebih mirip seseorang yang secara rutin kalah dalam perkelahian dengan sebongkah tanah liat, dan tanah liat itu selalu menang. Karya-karyanya, yang biasanya dipajang (atau lebih tepatnya, ditinggalkan) di sudut-sudut taman kota yang jarang dikunjungi, sering disalahartikan sebagai gundukan aneh hasil kerja cacing tanah yang terlalu ambisius atau, pada suatu kesempatan yang sangat disayangkan, sebagai tempat sampah darurat.
+
+Namun, nasib, dalam kemurahan hatinya yang seringkali membingungkan, mempertemukan Barnaby dengan Eugenia Medusari. Eugenia adalah seorang wanita dengan kekayaan yang berbanding terbalik dengan kesabarannya, dan tatapan mata yang bisa membuat susu segar basi dalam hitungan detik. Teman-temannya (jika ada yang berani mengakuinya) memanggilnya 'Medusa', bukan karena rambutnya yang menyerupai kumpulan kabel spaghetti yang memberontak, melainkan karena efek tatapannya yang membekukan nyali. Eugenia, dalam sebuah momen impulsif yang mungkin dipicu oleh terlalu banyak teh kamomil atau kebosanan tingkat akut, memutuskan bahwa taman belakang rumahnya yang sudah penuh sesak dengan patung satir, flamingo plastik ironis, dan gnome kebun yang tampak jahat, membutuhkan satu sentuhan pribadi: patung dirinya sendiri. Dan entah bagaimana, Barnaby-lah yang terpilih.
+
+Merasa ini adalah kesempatan emas untuk membuktikan bahwa kartu namanya tidak sepenuhnya bohong, Barnaby memutuskan untuk meninggalkan tanah liat kesayangannya (yang mungkin juga lega). Dia akan menggunakan bahan yang lebih 'profesional', lebih 'permanen'. Pilihannya jatuh pada beberapa karung adonan semen cepat kering bermerek "KilatBeton™: Keras Seketika!", yang dibelinya dengan diskon besar dari toko bangunan di pinggiran kota. Instruksi pemakaiannya tercetak dalam bahasa yang tampak seperti campuran antara Hungaria dan resep kue yang salah ketik, tapi Barnaby, seperti kebanyakan orang yang berurusan dengan instruksi, menganggapnya lebih sebagai saran opsional daripada aturan mengikat.
+
+## Proses Kreatif yang Menuju Bencana Beton
+
+Pematungan dimulai di taman belakang Eugenia yang surealis. Eugenia, mengenakan gaun sutra berwarna ungu mencolok yang sama sekali tidak cocok untuk berpose di tengah debu semen, terbukti menjadi model yang mengerikan. Dia tidak bisa diam. Sebentar menggaruk hidung, sebentar memperbaiki posisi rambut spaghettinya, sebentar melirik jam tangannya seolah-olah semen itu sendiri mencuri waktunya yang berharga. Setiap gerakannya disambut dengan kertakan samar dari lapisan semen yang sudah mulai mengeras di patung yang sedang dikerjakan Barnaby.
+
+"Nyonya Medusari, bisakah Anda... mungkin... tidak bergerak selama, katakanlah, tiga puluh detik?" pinta Barnaby dengan suara bergetar, sebagian karena gugup oleh tatapan kliennya, sebagian lagi karena getaran misterius dari adonan semen di embernya.
+
+"Buttercup, waktu adalah uang," jawab Eugenia tajam, tatapannya seolah mengebor lubang kecil di dahi Barnaby. "Dan patung ini mulai memakan keduanya. Cepat sedikit!"
+
+Barnaby mencoba mempercepat. Dia mencomot gumpalan semen basah dan menempelkannya ke kerangka patung dengan kecepatan panik. Masalahnya, "KilatBeton™" benar-benar menepati janjinya. Semen itu mengeras lebih cepat daripada politisi yang mengubah pendiriannya. Setiap upaya memperbaiki bentuk hidung berakhir dengan tonjolan baru yang aneh. Telinga yang tadinya normal tiba-tiba memanjang seperti milik peri hutan yang sedang mengalami hari buruk. Patung itu mulai menyerupai bukan Eugenia, melainkan sepupunya yang mungkin berasal dari dimensi lain yang terbuat dari kerikil.
+
+Untuk menambah kerumitan, Reginald Piffle, tetangga sebelah Eugenia yang merupakan pensiunan akuntan dengan hobi mengoleksi peraturan kota dan keluhan tertulis, mulai melakukan patroli rutin di sepanjang pagar pembatas.
+
+"Seni yang menarik, Buttercup!" seru Reginald dengan nada yang sama sekali tidak terdengar tertarik. "Apakah itu... representasi abstrak dari birokrasi yang lamban? Atau hanya gundukan semen yang buruk?" Dia melambaikan selembar kertas. "Saya hanya ingin mengingatkan Anda tentang Peraturan Tata Ruang pasal 17, sub-bagian C, ayat 4a, mengenai struktur permanen yang tidak sedap dipandang."
+
+Barnaby juga mulai memperhatikan keanehan lain pada semen itu. Selain mengering secepat kilat, warnanya sesekali berubah dari abu-abu kusam menjadi semburat hijau lumut saat awan menutupi matahari, dan kadang-kadang mengeluarkan bunyi *'plink'* lembut, seolah-olah ada gelembung udara kecil yang meletus dengan sangat sopan. Dia mulai curiga bahwa diskon besar yang didapatnya mungkin ada alasannya. Mungkin "KilatBeton™" lebih cocok untuk menambal lubang hitam daripada membuat patung taman.
+
+## Momen Bersin yang Mengubah Segalanya
+
+Klimaks terjadi dengan cara yang paling tidak terduga dan, terus terang, agak basah. Saat Barnaby, dengan konsentrasi penuh seorang ahli bedah otak yang mencoba mengeluarkan kacang polong dari hidung pasien menggunakan sumpit, sedang berusaha memberikan sentuhan akhir pada lubang hidung kiri patung (yang kini telah berevolusi menjadi sesuatu yang mirip kawah kecil), Eugenia Medusari merasakan sensasi menggelitik yang tak tertahankan.
+
+"Haa... Haa... CHUUUU!"
+
+Bersin Eugenia bukanlah bersin biasa. Itu adalah ledakan sonik yang mengguncang daun-daun di pohon terdekat dan mungkin membangunkan beberapa seismograf di belahan bumi lain. Getarannya cukup untuk membuat Barnaby kehilangan keseimbangan. Ember besar berisi sisa adonan "KilatBeton™" yang masih basah terlepas dari genggamannya, melayang sesaat di udara dalam gerakan lambat yang dramatis, sebelum akhirnya tumpah ruah, menyelimuti Eugenia Medusari dari bahu ke bawah dalam pelukan abu-abu yang lengket dan tak terhindarkan.
+
+Keheningan yang canggung menyusul, hanya dipecahkan oleh bunyi *'plink'* terakhir dari semen yang mengeras dengan kecepatan absurd. Eugenia kini berdiri membeku, bukan karena tatapannya, tapi karena secara harfiah terbungkus dalam kepompong beton instan. Hanya kepalanya yang menyembul di bagian atas, ekspresi marahnya kini terpatri abadi, tatapannya yang tajam terkunci permanen ke arah cakrawala, mungkin mengutuk nasib, Barnaby, dan serbuk sari penyebab alergi.
+
+Tepat pada saat itu, Reginald Piffle muncul kembali, kali ini dengan senyum tipis kemenangan dan setumpuk formulir baru. "Ah, tepat waktu!" katanya riang. "Saya punya formulir keluhan resmi dari dewan kota mengenai 'pembangunan struktur menyerupai manusia berwajah masam tanpa izin mendirikan bangunan'."
+
+## Sebuah Solusi Beton dan Karir Baru yang Tak Terduga
+
+Panik melanda Barnaby. Dia mencoba memahat Eugenia keluar menggunakan pahat dan palu kecilnya, alat yang lebih cocok untuk mengukir sabun daripada menembus benteng "KilatBeton™". Usahanya hanya menghasilkan goresan-goresan dangkal dan serpihan kecil yang memantul tanpa membahayakan penjara beton Eugenia. Patung itu kini terlihat seperti Eugenia yang baru saja kalah dalam perkelahian dengan seekor burung pelatuk yang sangat gigih.
+
+Jawaban datang beberapa hari kemudian dalam bentuk surat permintaan maaf yang ditulis dengan buruk dari "Petrify Solutions", sebuah perusahaan startup teknologi yang namanya terdengar seperti lelucon. Ternyata, "KilatBeton™" adalah prototipe gagal dari proyek ambisius mereka untuk menciptakan bahan bangunan instan yang bisa mendirikan rumah dalam hitungan menit. Efek samping yang tidak diinginkan adalah bahan tersebut menyatu dengan apa saja yang disentuhnya pada tingkat molekuler dan mengeras menjadi zat yang kepadatannya mendekati bintang neutron kecil. Instruksi dalam bahasa Hungaria-yang-salah-ketik itu sebenarnya berisi peringatan: "JANGAN SAMPAI TERKENA KULIT ATAU MAKHLUK HIDUP. KECUALI ANDA INGIN MEMBUAT FOSIL INSTAN."
+
+Anehnya, bencana ini berubah menjadi keberuntungan yang tak terduga. Eugenia Medusari, sang "Wanita Semen dari Taman Belakang", menjadi sensasi lokal. Orang-orang berbondong-bondong datang, membawa kamera dan rasa ingin tahu yang tak sehat, untuk menyaksikan ekspresi kesal permanen dan tatapan membatu yang legendaris itu. Eugenia, yang tidak punya banyak pilihan lain, mulai menikmati perhatian tersebut. Dengan bantuan Barnaby (yang kini bertindak sebagai 'manajer' dan 'kurator' pribadinya, lengkap dengan topi bowler miring), dia mulai mengenakan biaya tiket masuk kecil. Reginald Piffle dan gugatan tata ruangnya dikalahkan di pengadilan kota kecil karena, secara teknis, Eugenia bukanlah 'bangunan', melainkan 'instalasi seni hidup yang tidak disengaja dan agak permanen'.
+
+Barnaby Buttercup tidak pernah lagi menyentuh adonan semen. Dia kembali ke tanah liatnya yang setia dan patung-patungnya yang masih terlihat seperti hasil kerja cacing tanah mabuk. Tapi sekarang, dia punya cerita yang luar biasa untuk diceritakan kepada siapa saja yang mau (atau tidak mau) mendengarkan. Dan Eugenia? Terjebak dalam keabadian beton, dia menemukan semacam kedamaian. Setidaknya, dia tidak perlu khawatir tentang keriput atau bergerak lagi. Dan tatapannya? Tetap setajam silet, selamanya mengawasi taman belakangnya yang absurd.
+
+---
+**Illustration:** "A comical scene in a suburban garden where a woman (Eugenia Medusari) is encased from the neck down in lumpy, grey, fast-drying cement, only her comically angry head sticking out. A flustered, inept-looking artist (Barnaby Buttercup) stands beside her with a tiny hammer and chisel, looking hopeless. In the background, a nosy neighbor (Reginald Piffle) peeks over the fence, holding a stack of official-looking forms with a smug expression. The garden is filled with bizarre statues like plastic flamingos and evil-looking gnomes."

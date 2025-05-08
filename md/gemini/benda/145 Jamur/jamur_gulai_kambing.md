@@ -1,0 +1,52 @@
+# Spora Takdir di Kuah Santan
+
+## Perburuan Miselium di Tempat Sampah Terhormat
+
+Agus Purnomo adalah tipe pria yang akan menghentikan mobilnya di tengah jalan tol hanya karena melihat sesuatu berwarna jingga cerah tumbuh di pembatas jalan, yang kemungkinan besar adalah topi plastik pekerja yang tertinggal, tetapi bagi Agus, selalu ada kemungkinan itu adalah *Laetiporus sulphureus* yang tumbuh di tempat paling tidak terduga. Obsesinya pada dunia jamur-jamuran – atau mikologi, jika Anda ingin terdengar ilmiah dan mungkin sedikit membosankan di pesta – melampaui sekadar hobi; itu adalah sebuah panggilan jiwa yang seringkali membuatnya lupa membayar tagihan listrik atau fakta bahwa spora jamur tertentu bisa, secara teknis, membuatnya bersin tanpa henti selama tiga hari.
+
+Pagi itu, saat sedang melakukan ritual paginya (mengintai tempat sampah tetangga untuk potensi pertumbuhan fungi eksotis pasca hujan semalam), matanya menangkap sesuatu yang luar biasa di balik tong sampah hijau mentereng milik Pak RT Sabeni. Bukan, bukan sisa tulang ayam atau bungkus mi instan kemarin malam. Ini adalah sekelompok kecil jamur berwarna ungu gelap yang berpendar samar-samar di bawah cahaya matahari pagi yang malu-malu. Bentuknya seperti payung mini yang didesain oleh alien dengan selera warna yang buruk.
+
+"Astaga," bisik Agus pada dirinya sendiri, jantungnya berdegup lebih kencang daripada saat ia tak sengaja memakan jamur kuping yang dikiranya truffle. "Ini... ini pasti *Mycena cosmicus*! Jamur legendaris dari Pegunungan Andes yang hilang!" Tentu saja, Pegunungan Andes ribuan kilometer jauhnya dan terbuat dari batu, bukan tempat sampah Pak RT yang mayoritas isinya kulit pisang dan kertas koran bekas. Tapi blog konspirasi jamur favorit Agus, *The Spore Truth Is Out There*, bersumpah bahwa *Mycena cosmicus* dapat muncul di mana saja, kapan saja, terutama jika Merkurius sedang retrograde dan ada diskon deterjen di supermarket terdekat. Konon, jamur ini bisa meningkatkan rasa masakan hingga level transendental.
+
+Kebetulan yang sangat tidak kebetulan, hari itu adalah hari Lomba Masak Gulai Kambing Tahunan Kompleks Perumahan Graha Sejahtera Abadi Selamanya. Sebuah acara yang diadakan setiap tahun untuk merayakan... yah, tidak ada yang benar-benar ingat apa yang dirayakan, tapi ada gulai kambing gratis, jadi siapa yang peduli? Agus, yang kemampuan memasaknya terbatas pada merebus air dan sesekali berhasil tidak menghanguskan roti panggang, tiba-tiba mendapat ilham. Dengan *Mycena cosmicus* (atau setidaknya, sesuatu yang sangat mirip dengannya dan berwarna ungu), ia bisa memenangkan lomba ini. Kemenangan akan menjadi miliknya! Atau setidaknya, ia tidak akan menjadi juru kunci lagi.
+
+## Aroma Ambisi dan Kambing yang Gugup
+
+Persiapan lomba dimulai di lapangan serbaguna kompleks, yang hari itu lebih mirip medan perang kuliner daripada tempat anak-anak biasa bermain sepeda. Pak RT Sabeni, dengan seragam safari krem kebesarannya, memberikan pidato pembukaan yang menekankan pentingnya "menjaga keaslian resep warisan leluhur" dan "menghindari kontaminasi rasa modern yang merusak tradisi." Matanya melirik tajam ke arah panci-panci peserta, seolah mencari jejak MSG atau, lebih buruk lagi, saus tomat botolan.
+
+Agus, di sudut terjauh, dengan gugup mengeluarkan jamur ungu temuannya. Ia menciumnya. Aromanya aneh. Seperti campuran antara bunga lavender yang terlalu antusias dan ban dalam sepeda yang baru bocor. "Aroma kosmik," gumamnya meyakinkan diri sendiri, lalu dengan hati-hati mencincangnya dan memasukkannya ke dalam kuah gulai kambingnya yang mulai mendidih.
+
+Di seberang lapangan, Bu Sumiati, juara bertahan tiga tahun berturut-turut, mengaduk gulai di kuali besarnya dengan tatapan mata seorang jenderal yang merencanakan serangan fajar. Pisau dagingnya berkilat-kilat di bawah terik matahari. Beberapa tetangga berbisik bahwa resep Bu Sumiati melibatkan ritual memanggil arwah kambing leluhur atau semacamnya. Yang lain bilang dia hanya menggunakan banyak bawang merah. Kebenaran, seperti biasa, mungkin jauh lebih membosankan, atau justru lebih aneh.
+
+Pak RT mulai berkeliling, mencicipi sampel dari setiap peserta dengan sendok perak kecil (yang selalu dibawanya untuk acara-acara seperti ini). Dia memuji kekentalan santan Pak Budi, mengagumi potongan daging Pak Joko, tapi saat mendekati stan Agus, dia berhenti. "Wah, maaf, Gus," katanya sambil menutup hidung. "Saya mendadak alergi warna ungu hari ini. Sangat spesifik, saya tahu. Tapi ya beginilah nasib jadi ketua RT, alerginya aneh-aneh." Dia pun berlalu begitu saja.
+
+Sementara itu, insiden kecil terjadi. Kucing Pak RT yang terkenal pemalas, Si Belang, yang biasanya hanya bergerak untuk pindah dari satu titik teduh ke titik teduh lainnya, tak sengaja menjilat sendok kayu yang baru dipakai Agus mengaduk gulai. Tiba-tiba, mata Si Belang melebar, bulu kuduknya berdiri, dan selama kurang lebih lima detik yang membingungkan, ia berdiri tegak dengan kedua kaki belakangnya, menatap kosong ke arah gapura kompleks sebelum akhirnya ambruk kembali ke posisi normalnya, tampak sangat bingung dengan apa yang baru saja terjadi pada gravitasinya. Agus hanya menganggapnya sebagai pertanda baik. Efek kosmik mulai bekerja.
+
+## Penjurian yang Melampaui Nalar dan Santan
+
+Tibalah saat yang ditunggu-tunggu: penjurian. Panel juri terdiri dari tiga bapak-bapak pensiunan terhormat – Pak Hardiman (ahli strategi catur dan kritikus rendang), Pak Suryono (mantan kepala sekolah yang percaya semua masalah bisa diselesaikan dengan upacara bendera), dan Pak Giman (pensiunan masinis yang klaimnya bisa merasakan asal daerah kambing hanya dari gigitan pertama).
+
+Gulai Bu Sumiati disajikan pertama. Para juri mengangguk-angguk setuju, mengeluarkan gumaman apresiatif seperti "Hmm," "Ah," dan "Tidak terlalu buruk untuk ukuran masakan manusia." Pujian standar yang diharapkan.
+
+Kemudian, giliran gulai ungu misterius Agus. Dengan bangga, ia menyajikan semangkuk kecil kepada Pak Hardiman. Juri pertama itu mengendusnya curiga, lalu dengan ragu menyendok sedikit kuah ke mulutnya. Ekspresinya berubah drastis. Matanya terbelalak seperti baru saja melihat hantu kakek buyutnya menari poco-poco. Lalu, dengan suara yang tiba-tiba berubah menjadi bariton menggelegar, ia mulai mendeklamasikan dalam bahasa Latin fasih tentang metode paling efisien untuk membuat kue bolu pandan menggunakan aquades dan doa.
+
+Pak Suryono, melihat reaksi rekannya, maju dengan percaya diri. "Mungkin hanya efek kejut," katanya sambil menyendok gulai Agus. Setelah menelannya, ia terdiam sejenak, lalu wajahnya berseri-seri. "Saya... saya tiba-tiba merasakan dorongan yang tak tertahankan untuk merajut!" serunya gembira. "Merajut syal! Dari rumput liar di lapangan ini! Ini adalah panggilan jiwa saya yang baru!"
+
+Pak Giman, yang paling skeptis, hanya mendengus. "Omong kosong," gerutunya, lalu mengambil porsi terbesar. Efeknya instan. Dia tidak berbicara Latin atau ingin merajut. Dia hanya mulai tertawa terbahak-bahak, tawa yang menggema ke seluruh penjuru kompleks, sesekali diselingi pertanyaan filosofis seperti, "Mengapa sendok itu melengkung? Apakah dia sedih?"
+
+Kekacauan merebak. Para penonton bingung. Pak RT panik. Dalam kegugupannya, ia tersandung kabel sound system dan tas jinjing berisi 'bumbu rahasia' miliknya tumpah. Isinya berhamburan: lada, ketumbar, jintan, dan... beberapa butir jamur ungu berpendar yang identik dengan milik Agus.
+
+Semua mata tertuju pada Pak RT, yang wajahnya kini lebih ungu daripada jamur itu sendiri. "Err... ini..." gagapnya. "Ini... *Fungus halucinatus RT-complexii*." Ternyata, itu bukan *Mycena cosmicus* dari Andes atau blog konspirasi. Itu adalah spesies jamur lokal yang tumbuh subur berkat campuran kompos super-organik Pak RT (kombinasi rahasia antara sisa makanan, pupuk kandang ayam petelur yang sudah lewat masa jayanya, dan sedikit keberuntungan biologis). Jamur ini memiliki efek psikoaktif ringan jika bertemu dengan lemak jenuh dan suhu tertentu, seperti yang ditemukan dalam gulai kambing. Pak RT mengaku kadang-kadang menambahkannya sedikit ke minuman saat rapat RT untuk 'mencairkan suasana' dan membuat keputusan tentang iuran sampah terasa lebih menyenangkan. Dia melarang Agus bukan karena alergi, tapi karena takut terjadi overdosis massal gulai halusinogen.
+
+Bu Sumiati hanya mendengus. Tatapan tajamnya bukan karena ilmu gaib, tapi karena dia sudah lama curiga dengan 'bumbu penyemangat' Pak RT dan kesal ada amatir yang menggunakan bahan serupa dengan dosis sembrono.
+
+## Akibat dari Gulai yang Terlalu Berkesan
+
+Lomba resmi dibatalkan. Sulit menentukan pemenang ketika satu juri sibuk menerjemahkan resep kuno dari bahasa Latin ke bahasa isyarat, juri lain sedang mencoba meyakinkan rumput liar untuk menjadi syal, dan juri ketiga masih tertawa sambil berdebat tentang hakikat eksistensi peralatan makan.
+
+Agus tidak mendapatkan piala, tapi ia mendapatkan sesuatu yang lebih berharga: penemuan spesies jamur baru (walaupun bukan yang ia kira) dan cerita yang sangat aneh untuk dibagikan di forum mikologi online-nya. Pak RT, di bawah tekanan massa yang sebagian masih sedikit pusing, berjanji untuk memusnahkan stok *Fungus halucinatus RT-complexii* miliknya (atau setidaknya menyimpannya lebih hati-hati). Bu Sumiati, secara de facto, tetaplah Ratu Gulai Graha Sejahtera Abadi Selamanya.
+
+Dan Si Belang? Kucing Pak RT itu kini menjadi selebriti lokal. Kemampuannya untuk tiba-tiba berdiri tegak selama beberapa detik menjadi atraksi utama di kompleks, meskipun tidak ada yang tahu kapan atau mengapa itu akan terjadi lagi. Mungkin sisa efek jamur, mungkin dia hanya kucing yang sangat eksentrik. Dalam dunia yang penuh gulai kambing ungu dan jamur psikoaktif lokal, siapa yang bisa benar-benar yakin? Agus sendiri memutuskan untuk kembali ke laboratorium daruratnya di garasi, mungkin meneliti potensi *Fungus halucinatus RT-complexii* sebagai obat penumbuh rambut. Atau mungkin tidak. Dunia mikologi memang penuh kejutan.
+
+---
+**Illustration:** "A chaotic neighborhood cooking competition scene: one judge is ecstatically trying to knit with blades of grass, another judge is passionately reciting Latin from a soup bowl, a third judge is laughing hysterically at a spoon. In the foreground, a panicked man in a safari suit has dropped a bag, revealing small, faintly glowing purple mushrooms amidst spices. A cat in the background is inexplicably standing on its hind legs, looking confused. Style: quirky, detailed cartoon reminiscent of British humour illustrations."

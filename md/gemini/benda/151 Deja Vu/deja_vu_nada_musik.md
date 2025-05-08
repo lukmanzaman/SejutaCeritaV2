@@ -1,0 +1,70 @@
+# Melodi yang Mengulang di Penjual Gorengan Itu Lagi
+
+Parto Gundala merasa ada yang tidak beres dengan bakwan jagung di tangannya. Bukan rasanya—rasanya persis seperti bakwan jagung standar Kota Serunai: sedikit terlalu berminyak, jagungnya agak pemalu, dan ada hint samar knalpot dari jalan raya di dekatnya. Yang tidak beres adalah perasaan bahwa dia *sudah pernah* membeli bakwan jagung *ini*, dari penjual *ini*, di bawah langit mendung yang sama persis *ini*, tepat pukul 15:07 di hari Kamis. Masalahnya, dia cukup yakin terakhir kali perasaan ini muncul, harinya adalah Selasa. Dan penjualnya memakai peci yang berbeda. Atau mungkin sama saja? Memorinya terasa seperti kaset kusut yang diputar ulang dengan kecepatan sedikit salah.
+
+Ini bukan kali pertama. Sensasi repetisi ganjil ini, deja vu yang terasa lebih spesifik dan kurang penting dari biasanya, telah menghantuinya selama beberapa minggu terakhir. Kadang saat mengikat tali sepatu (simpul kanan terasa sangat familiar), kadang saat membaca kolom gosip artis di koran bekas bungkus nasi uduk (skandal penyanyi dangdut Zubaedah terasa seperti berita kemarin, padahal baru terbit pagi ini). Selalu disertai dengungan samar di belakang kepalanya, nada musik tunggal yang terasa gatal tapi tak bisa digaruk.
+
+## Insiden Soto Ayam dan Nada Seperenambelas yang Malang
+
+Semua keanehan ini, Parto curiga, berakar pada satu sore yang menentukan tiga minggu lalu. Sore itu adalah perayaan "Parade Genderang Sumpah Pemuda Ke-78 Setengah" Kota Serunai, sebuah acara tahunan yang terkenal lebih karena kekacauan logistiknya daripada semangat patriotismenya. Parto, seorang akuntan junior yang hidupnya biasanya hanya berkisar pada angka dan kwitansi luntur, memutuskan untuk menonton parade dari trotoar, berharap sedikit distraksi dari laporan pajak triwulanan Koperasi Simpan Pinjam "Maju Mundur".
+
+Ia sedang menikmati semangkuk soto ayam—kuahnya agak terlalu encer, tapi koya-nya cukup murah hati—ketika bencana terjadi. Kelompok marching band dari SMA Negeri 13 Unggulan ("Sang Gema Merdeka Jaya Abadi Sentosa") sedang melewati tikungan tajam di depan warung soto. Pemain sousaphone terdepan, seorang remaja bernama Didit yang tampaknya lebih tertarik pada layangan nyangkut di kabel listrik daripada manuver musiknya, tersandung trotoar yang retak. Instrumen logam raksasa itu terlepas dari genggamannya, meluncur dengan momentum mengerikan, dan menabrak gerobak soto dengan suara 'BRUAAANGGG!' yang disusul dentuman mangkuk pecah dan teriakan kaget.
+
+Di tengah kekacauan—ayam suwir beterbangan, kuah soto memercik seperti air mancur mini, Didit mencoba menangkap sousaphone-nya yang berputar liar—selembar kertas musik kecil terlepas dari map salah satu pemain klarinet yang panik. Kertas itu bukan lembaran biasa; hanya ada satu nada tercetak di sana, sebuah nada seperenambelas (semiquaver) yang tampak kesepian dan sedikit miring, seolah digambar oleh seseorang yang sedang bersin. Angin sore yang iseng meniup nada malang itu tepat ke arah Parto, yang saat itu sedang ternganga kaget dengan mulut penuh kuah soto. Sebelum ia sempat bereaksi, nada seperenambelas itu mendarat dengan lembut di lidahnya dan, dalam refleks menelan yang tak terhindarkan, meluncur turun ke kerongkongannya. Rasanya? Agak seperti kertas, dengan sedikit aftertaste tinta cetak dan kepanikan orang lain.
+
+Sejak saat itulah, hidup Parto Gundala menjadi sedikit... repetitif. Dan musikal secara internal.
+
+## Kehidupan Sehari-hari dengan Gema Pasta Gigi Rasa Teri
+
+Awalnya, efek samping menelan nada seperenambelas itu tidak terlalu kentara. Hanya perasaan ganjil sesekali, seperti ada lagu yang nyangkut di ujung lidah tapi liriknya terlupakan. Namun, lama-kelamaan, frekuensi dan intensitas deja vu meningkat, selalu dipicu oleh suara-suara acak dalam kehidupan sehari-harinya yang secara kebetulan menyerupai fragmen melodi internal yang kini bersemayam di sistem pencernaannya (atau di mana pun nada itu memutuskan untuk tinggal).
+
+Bunyi derit engsel pintu kosnya di pagi hari? Tiba-tiba Parto merasa *yakin* sudah pernah mendengar deritan itu dengan sudut bukaan yang sama persis kemarin subuh, padahal semalam ia lembur di kantor dan pulang larut. Suara bel sepeda tukang roti keliling ("Ting-tong! Roti!")? Mendadak ia merasa pernah mendengar kombinasi nada itu saat sedang mencuci piring dua hari lalu, padahal tukang rotinya baru ganti bel kemarin sore.
+
+Yang paling parah adalah interaksinya dengan Bu Retno Wulandari, pemilik kosnya. Bu Retno adalah mantan penyanyi opera skala kabupaten yang kariernya terhenti mendadak setelah insiden tersedak biji salak di tengah aria *La Traviata*. Sejak itu, beliau berkomunikasi nyaris secara eksklusif melalui gaya resitatif dramatis, lengkap dengan gestur tangan yang lebar dan tatapan menusuk. Setiap kali Bu Retno melantunkan keluhannya tentang harga cabai ("Oh, *nasibkuuu*... harga kebutuhan pokok *melambuuung* tinggi!"), beberapa nada dalam 'nyanyiannya' itu memicu deja vu hebat pada Parto. Ia bisa bersumpah telah mendengar keluhan yang sama persis, dengan intonasi yang identik, minggu lalu, padahal ia yakin Bu Retno baru saja mengeluhkan soal tagihan listrik kemarin.
+
+"Pak Parto!" lantun Bu Retno suatu pagi, mencegatnya di depan tangga. "Apakah Anda perhatikan... *burung-burung dara* itu?" Beliau menunjuk ke arah kerumunan merpati di atap tetangga dengan dagu terangkat dramatis.
+
+Parto, yang sedang mengalami deja vu ringan tentang cara ia menginjak anak tangga ketiga (rasanya sangat familiar), hanya bisa bergumam, "Burung dara, Bu? Kenapa?"
+
+"Mereka... *bernyanyi*!" Suara Bu Retno bergetar penuh signifikansi. "Bukan sekadar 'kur-kur-kur' biasa! Ada... *interval*! Ada *ritme*! Mereka jelas sedang menyampaikan pesan rahasia pemerintah melalui frekuensi unggas!"
+
+Parto hanya bisa mengangguk pelan. Susah berdebat dengan teori konspirasi musikal ketika di dalam perutmu sendiri ada nada seperenambelas yang aktif menyebabkan gangguan temporal skala mikro. Ia mulai curiga nada yang tertelan itu berasal dari sebuah melodi yang sangat sederhana dan repetitif. Setelah riset internal yang melibatkan banyak konsentrasi saat buang air besar, Parto mulai 'mendengar' melodi samar di kepalanya: sebuah jingle pendek, ceria, namun agak sumbang. Dan yang paling aneh, melodi itu terasa... asin. Seperti ikan teri. Mungkinkah nada itu bagian dari jingle iklan pasta gigi rasa teri yang gagal total di pasaran tahun 80-an? Kemungkinannya terdengar absurd, tapi dalam hidup Parto belakangan ini, absurd adalah norma baru.
+
+Sementara itu, Bu Retno semakin terobsesi dengan 'konspirasi merpati musikal'. Beliau mulai bereksperimen dengan berbagai jenis makanan burung, mencoba mencari campuran yang bisa 'mengganggu sinyal' mereka. Suatu hari, Parto melihatnya menerima paket mencurigakan bertuliskan "Biji Kenari Harmonika: Peredam Akustik Alami untuk Unggas Berisik" yang dipesannya dari situs web bernama "SolusiAnehTapiManjur.co.biz.id". Biji-bijian itu tampak normal, tapi mengeluarkan bau samar seperti ozon dan kapur barus. Parto hanya mengangkat bahu. Setidaknya itu mengalihkan perhatian Bu Retno dari kemungkinan Parto belum bayar uang kos bulan ini (dia sudah bayar, tapi deja vu membuatnya ragu).
+
+## Lomba Keroncong Antar-Kelurahan dan Klimaks Not Balok
+
+Puncak dari segala keanehan ini terjadi di acara tahunan paling bergengsi di Kota Serunai setelah Parade Genderang: "Lomba Keroncong Antar-Kelurahan Memperebutkan Piala Bergilir Lurah Serunai Plus Voucher Belanja". Parto, yang tidak punya rencana lain di Sabtu malam selain menyusun ulang koleksi kuitansi berdasarkan warna (sebuah hobi baru yang muncul entah kenapa), memutuskan untuk menonton. Siapa tahu ada penampilan menarik, atau setidaknya penjual martabak telur yang enak.
+
+Ia duduk di barisan tengah, menyesap *es teh manis* yang sedikit terlalu banyak gulanya, ketika Kelurahan Mekar Asri menampilkan jagoan mereka: Pak Slamet Riyanto dan Orkes Keroncong "Senandung Rindu Senja"-nya. Pak Slamet, seorang pensiunan guru SD dengan kumis melintang gagah, mulai memetik ukulele-nya. Melodi keroncong yang mengalun awalnya biasa saja, standar—sampai mereka mencapai bagian *bridge*.
+
+Tiba-tiba, Pak Slamet memainkan serangkaian nada pendek dan cepat. Tiga nada pertama biasa saja, tapi nada keempat... *nada itu*. Nada seperenambelas yang sama persis dengan yang bersemayam di dalam diri Parto. G#, dimainkan dengan tempo yang riang namun sedikit fals.
+
+Seketika, dunia Parto berputar. Bukan pusing biasa, tapi sensasi repetisi total. Ia merasakan dirinya mengangkat gelas es teh manis ke bibir, merasakan dinginnya kondensasi di jari, mendengar Pak Slamet memainkan nada G# itu lagi... dan lagi... dan lagi. Ia melihat penonton di sebelahnya, seorang bapak berkemeja batik motif parang rusak, menguap dengan cara yang sama persis berulang kali. Ia merasakan tetesan es teh jatuh ke celananya di titik yang sama. Ia terjebak dalam putaran waktu lima detik yang dipicu oleh nada keroncong sialan itu.
+
+Panik mulai menjalari Parto. Dia mencoba bergerak berbeda. Kali kedua loop berjalan, ia mencoba tidak minum es teh. Hasilnya? Tangannya tetap bergerak seolah memegang gelas, dan rasa dingin hantu terasa di jarinya. Kali ketiga, ia mencoba berteriak. Tapi yang keluar hanya suara serak tertahan, sementara Pak Slamet kembali memainkan G# terkutuk itu. Ia seperti figuran dalam film rusak yang diputar ulang tanpa henti.
+
+Di tengah kepanikan Parto yang tak terlihat oleh orang lain (yang hanya melihatnya duduk diam dengan ekspresi aneh), Bu Retno Wulandari, yang juga hadir untuk 'memantau aktivitas musikal mencurigakan', mencapai kesimpulannya sendiri. Musik keroncong Pak Slamet, menurutnya, jelas-jelas adalah sinyal frekuensi tinggi yang ditujukan untuk mengaktifkan jaringan merpati mata-mata di sekitar panggung!
+
+"Tidak akan kubiarkan!" seru Bu Retno dengan nada opera paling dramatisnya, melompat dari kursinya. "Agen-agen berbulu itu tidak akan mendapatkan instruksi mereka malam ini!"
+
+Dengan gerakan yang mengejutkan lincahnya untuk seorang mantan penyanyi opera yang agak kelebihan berat badan, Bu Retno membuka tas tangannya, mengeluarkan sekantong penuh "Biji Kenari Harmonika", dan melemparkannya ke arah panggung dengan pekikan perang, "*Hentikaaan melodi pengkhianatan iniii!*"
+
+Biji-bijian aneh itu menghujani area depan panggung. Beberapa mengenai Pak Slamet (yang berhenti bermain karena kaget), beberapa mengenai penonton di barisan depan, dan segenggam kecil mendarat tepat di pangkuan Parto Gundala, yang masih terjebak dalam loop temporalnya.
+
+Saat biji-biji itu menyentuh celananya, sesuatu yang aneh terjadi. Ada desisan lembut, hampir tak terdengar, seolah biji-biji itu menyerap suara di sekitarnya. Dan yang terpenting, getaran internal dari nada seperenambelas di dalam Parto sedikit berubah. Frekuensinya seperti 'teredam' atau 'termodulasi ulang' oleh kehadiran biji kenari ajaib itu.
+
+Dan begitu saja, loop itu pecah. Parto mendapati dirinya kembali ke realitas linear, dengan es teh yang benar-benar tumpah di celananya, Pak Slamet yang menatapnya bingung, dan Bu Retno yang sedang ditenangkan oleh panitia acara. Dengungan internal di kepalanya mereda, digantikan oleh gema samar yang sangat pelan dari... ya, jingle pasta gigi rasa teri.
+
+## Epilog: Hidup dengan Nada Minor dan Aroma Laut
+
+Kehidupan Parto Gundala tidak pernah kembali sepenuhnya normal, tapi setidaknya tidak lagi terjebak dalam pengulangan mikro yang menyiksa. Nada seperenambelas itu masih ada di dalam dirinya, tetapi efeknya jauh berkurang berkat intervensi tak sengaja (dan sedikit gila) dari Bu Retno dan biji kenari harmonikanya. Deja vu masih muncul sesekali, tetapi lebih sebagai sensasi samar "rasanya pernah begini, tapi entahlah," daripada kepastian absolut yang membingungkan.
+
+Gema jingle pasta gigi rasa teri menjadi teman konstannya, sebuah latar belakang musik internal yang hanya benar-benar jelas ketika ia makan sesuatu yang berasal dari laut. Anehnya, ia mulai menyukai rasa ikan teri. Ia bahkan membeli sebungkus teri medan di pasar dan memakannya sebagai camilan sambil mengerjakan laporan pajak, merasa ada semacam koneksi kosmik (atau setidaknya, gastrik) dengannya.
+
+Bu Retno Wulandari mengklaim kemenangan mutlak atas konspirasi merpati musikal malam itu. Ia menjadi pahlawan lokal sesaat di antara mereka yang percaya pada teori konspirasi unggas, meskipun ia dilarang menghadiri acara kelurahan selama enam bulan ke depan. Ia terus memesan Biji Kenari Harmonika, kini menggunakannya untuk 'membersihkan' udara di sekitar kos dari 'frekuensi jahat'.
+
+Kota Serunai terus berjalan dengan iramanya yang sedikit sumbang dan penuh kejutan kecil. Parto Gundala, sang akuntan dengan soundtrack internal rasa teri, menerima keanehan hidupnya. Kadang, saat ia mendengar nada G# dimainkan di radio atau oleh pengamen jalanan, ia merasakan sedikit getaran familiar, senyum tipis tersungging di bibirnya. Itu bukan lagi deja vu yang mengganggu, melainkan pengingat aneh tentang sore yang kacau, soto ayam yang tumpah, dan nada seperenambelas yang memilih perutnya sebagai rumah baru. Hidup mungkin aneh, pikirnya sambil mengunyah teri, tapi setidaknya tidak pernah membosankan. Dan yang pasti, tidak pernah sama persis dua kali. Kecuali kalau ada nada lain yang nyasar, tentu saja.
+
+---
+**Illustration:** "A slightly confused Indonesian man, Parto Gundala, sits amidst mild chaos at an outdoor Keroncong festival. He has spilled iced tea on his lap. On stage, an old man with a ukulele looks bewildered. Flying through the air towards the stage are handfuls of birdseed thrown by an operatic-looking landlady, Bu Retno, standing dramatically in the audience. A single, oversized musical semiquaver note with a slightly mischievous expression is subtly visible, superimposed over Parto's stomach area. The scene has a warm, slightly absurd evening atmosphere."

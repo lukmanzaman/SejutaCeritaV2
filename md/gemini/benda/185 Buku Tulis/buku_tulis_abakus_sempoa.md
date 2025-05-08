@@ -1,0 +1,44 @@
+# Kasus Kalkulator Kayu Kuno
+
+## Permulaan Masalah Manik Manik
+
+Barnaby Klipp adalah pria yang menyukai keteraturan. Bukan jenis keteraturan obsesif yang membuat orang melipat kaus kaki berdasarkan spektrum warna, tetapi lebih kepada apresiasi mendalam terhadap dunia di mana formulir pajak memiliki jumlah baris yang genap dan staples selalu masuk dengan sudut sembilan puluh derajat yang memuaskan. Jadi, ketika dia mewarisi sempoa tua peninggalan kakek buyutnya—sebuah benda kayu berdebu dengan manik-manik yang berderak seperti kerikil dalam kaleng—reaksi pertamanya bukanlah nostalgia, melainkan kecemasan ringan tentang di mana tepatnya benda itu harus dikategorikan dalam daftar inventaris rumah tangganya. Apakah itu 'Dekorasi Antik', 'Alat Pendidikan Prasejarah', atau mungkin 'Senjata Tumpul Potensial'?
+
+Kecemasannya meningkat dari 'ringan' menjadi 'agak mengganggu' ketika sepucuk surat resmi, dicetak di atas kertas berwarna krem ​​yang tampak penting namun tipis secara mencurigakan, tiba. Surat itu berasal dari entitas yang baru didengarnya: Departemen Administrasi Alat Hitung Definitif (DAAHD). Rupanya, sebuah peraturan baru—Peraturan 774/B subsection Gamma-Prime—mewajibkan semua warga negara untuk mendaftarkan kepemilikan 'alat kalkulasi non-elektronik pra-digital'. Ini, tentu saja, termasuk sempoa warisannya. Pendaftaran, surat itu menjelaskan dengan nada yang berusaha terdengar membantu tetapi gagal total, harus dilakukan menggunakan set buku catatan resmi DAAHD Seri 12-Koppa, yang terdiri dari dua belas jilid dan hanya tersedia di Kantor Pusat DAAHD.
+
+"Dua belas jilid?" gumam Barnaby pada kucingnya, Schrödinger (yang, ironisnya, selalu berada di tempat yang terlihat jelas, biasanya di atas tumpukan kertas penting). "Untuk mendaftarkan... benda ini?" Dia menggoyangkan sempoa itu. Manik-maniknya berderak setuju, atau mungkin tidak setuju. Sulit untuk mengatakannya dengan sempoa.
+
+## Lika Liku Birokrasi Berwarna Beige
+
+Kantor Pusat DAAHD terletak di sebuah bangunan yang tampaknya dirancang oleh seseorang yang sangat membenci jendela dan sangat menyukai warna beige. Bahkan udara di dalamnya terasa beige. Antrean, tentu saja, panjang dan berkelok-kelok seperti usus birokrasi itu sendiri. Barnaby, setelah mengantre selama waktu yang terasa seperti sebagian kecil dari keabadian geologis, akhirnya berhasil membeli dua belas jilid Buku Catatan Seri 12-Koppa. Harganya setara dengan makan malam mewah untuk dua orang, atau, sebagai alternatif, sekitar sepuluh ribu staples berkualitas baik.
+
+Buku-buku itu sendiri merupakan sebuah keajaiban desain yang membingungkan. Setiap halaman dipenuhi dengan kotak-kotak kecil, diagram alir yang tampaknya mengarah ke mana-mana sekaligus, dan pertanyaan-pertanyaan yang semakin absurd. Jilid Satu dimulai dengan cukup masuk akal (Nama, Alamat, Nomor Seri Sempoa—jika ada), tetapi pada Jilid Empat, pertanyaannya menjadi lebih filosofis: "Jelaskan kondisi emosional rata-rata sempoa Anda pada hari Selasa ketiga setiap bulan ganjil." Jilid Tujuh meminta diagram silsilah terperinci dari setiap manik-manik. Jilid Sembilan memiliki bagian kosong sepanjang tiga halaman yang diberi label "Untuk Diisi Sesuai Kebijaksanaan Sempoa (Lampirkan Pernyataan Tertulis Jika Sempoa Menolak)".
+
+Barnaby, pria yang teratur, memutuskan untuk membuat catatan persiapan di buku catatan spiral murahnya sendiri, merek "Coretan Biru" yang biasa dia pakai, sebelum memindahkan jawabannya ke Seri 12-Koppa yang agung. Dia menghabiskan malam-malamnya dengan susah payah, mencoba menafsirkan pertanyaan-pertanyaan itu. Bagaimana cara menentukan "tingkat kekilapan manik-manik paling kiri di baris keempat dari atas, relatif terhadap standar kilap DAAHD tahun 1958"? Apakah "riwayat perjalanan antarprovinsi sempoa" mencakup saat Kakek Buyut membawanya berlibur ke Puncak?
+
+Di tengah upayanya mengisi Jilid Lima ("Analisis Getaran Akustik Manik-Manik"), dia menumpahkan kopi ke buku catatan Coretan Biru-nya. Noda coklat mengaburkan sebagian perhitungan rumit tentang frekuensi derak rata-rata. Barnaby mendesah. Ini akan memakan waktu.
+
+Sementara itu, desas-desus mulai beredar di antara sesama pendaftar yang putus asa di forum online obskur yang didedikasikan untuk kepatuhan DAAHD. Ada yang menyebut tentang "Perlawanan Sempoa Bawah Tanah", sebuah kelompok rahasia yang menentang tirani Seri 12-Koppa. Mereka dikabarkan bertemu di kedai kopi remang-remang dekat kantor DAAHD, bertukar sempoa selundupan dan kode-kode rahasia yang melibatkan posisi manik-manik tertentu. Barnaby sempat tergoda, membayangkan dirinya sebagai agen ganda, menyusup ke pertemuan mereka dengan buku Coretan Biru-nya sebagai samaran. Namun, gagasan harus mengingat lebih banyak kode rahasia membuatnya lelah.
+
+## Klimaks di Kantor 9C Omega
+
+Setelah berminggu-minggu kerja keras, dua belas jilid Seri 12-Koppa akhirnya terisi—atau setidaknya, terisi sejauh yang bisa ditafsirkan oleh pikiran manusia yang waras. Barnaby membawanya kembali ke Kantor Pusat DAAHD, tumpukan kertas itu begitu berat hingga dia curiga dia mungkin telah mengembangkan otot bisep hanya dengan membawanya. Dia diarahkan ke Kantor 9C-Omega, sebuah ruangan tanpa jendela di ujung koridor yang diterangi oleh lampu neon yang berkedip-kedip dengan nada mengancam.
+
+Petugas di Kantor 9C-Omega, seorang pria bernama Sudarmo yang wajahnya tampak menyatu dengan warna beige di sekelilingnya, menerima tumpukan buku catatan itu dengan ekspresi ketakutan yang nyaris tak terlihat. Dia mulai membolak-balik halaman, gumamannya terdengar seperti campuran nomor peraturan dan doa pelan.
+
+Barnaby menunggu, jantungnya berdebar sedikit lebih cepat dari biasanya. Dia juga membawa buku catatan Coretan Biru-nya yang ternoda kopi, hanya untuk referensi silang jika diperlukan. Sudarmo berhenti di Jilid Lima, lalu mengerutkan kening pada entri Barnaby. Dia kemudian melirik buku catatan Coretan Biru yang tergeletak di meja.
+
+Cahaya neon di atas mereka berkedip lagi, tepat saat Sudarmo melihat halaman dengan noda kopi di buku Coretan Biru. Sesuatu tentang bentuk noda itu, cara cahaya yang tidak stabil memantul darinya, membuatnya berhenti. Matanya melebar sedikit. Dia melihat kembali ke Jilid Lima Seri 12-Koppa, lalu kembali ke noda kopi itu. Dia menelan ludah.
+
+Tanpa sepatah kata pun, Sudarmo mengambil stempel besar dari lacinya—stempel yang tampak sangat tua dan sangat penting. Dengan tangan gemetar, dia membubuhkannya di halaman depan Jilid Satu Seri 12-Koppa Barnaby. Bunyinya bergema di ruangan kecil itu.
+
+"Sudah beres," bisik Sudarmo, mendorong tumpukan itu kembali ke Barnaby seolah-olah itu adalah bom waktu. "Silakan pergi. Cepat."
+
+Barnaby, terlalu bingung untuk bertanya, hanya mengangguk dan bergegas keluar. Di luar, di bawah sinar matahari yang melegakan, dia memeriksa stempel itu. Itu adalah lambang yang rumit dengan tulisan melingkar: "Disetujui oleh Sub-Komite untuk Persetujuan Penjumlahan Non-Digital - 1978". Sebuah komite yang telah dibubarkan puluhan tahun lalu.
+
+Rupanya, noda kopi di buku catatan Coretan Biru-nya, di bawah cahaya neon Kantor 9C-Omega yang unik, secara kebetulan sempurna menyerupai stempel persetujuan kuno yang hilang dari sub-komite yang terlupakan. Sudarmo, yang jelas lebih takut membuat keputusan yang salah daripada menerapkan peraturan yang tidak masuk akal, telah memilih jalan yang paling tidak resistan.
+
+Barnaby tersenyum. Dia memasukkan sempoa itu kembali ke tasnya. Mungkin dia akan menggunakannya untuk menghitung penghematan pajaknya tahun ini. Atau mungkin dia akan menyimpannya di rak sebagai pengingat bahwa terkadang, kekacauan birokrasi yang paling rumit pun dapat dikalahkan oleh secangkir kopi yang tumpah secara strategis dan lampu neon yang rusak. Adapun "Perlawanan Sempoa Bawah Tanah"? Ternyata itu adalah klub pecinta buku fiksi ilmiah yang kebetulan suka bertemu di kedai kopi dekat DAAHD. Satu-satunya kode yang mereka gunakan adalah nomor halaman favorit mereka. Keteraturan, pikir Barnaby, memang bisa ditemukan di tempat yang paling tidak terduga.
+
+---
+**Illustration:** "A man with a comically stressed expression, Barnaby Klipp, standing in a beige, windowless office (Office 9C-Omega) lit by a single flickering fluorescent tube. He is dwarfed by a towering stack of twelve identical, absurdly thick beige notebooks labeled 'DAAHD Series 12-Koppa'. Across the desk, a terrified-looking clerk in a beige uniform (Sudarmo) is stamping the top notebook with an ancient, overly ornate rubber stamp. On the desk next to the stack lies a cheap blue spiral notebook with a prominent coffee stain vaguely shaped like an official seal. An old wooden abacus peeks out of Barnaby's bag."

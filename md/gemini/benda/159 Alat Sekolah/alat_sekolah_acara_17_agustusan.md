@@ -1,0 +1,46 @@
+# Kepanitiaan Jangka Sorong Merdeka
+
+## Babak Belur Pengadaan Barang
+
+Agus menatap tumpukan formulir di depannya dengan tatapan nanar yang biasanya hanya ia peruntukkan bagi soal matematika tentang probabilitas dua kereta api berangkat dari stasiun berbeda dengan kecepatan acak dan kapan mereka akan saling melupakan. Formulir-formulir ini, entah bagaimana, terasa jauh lebih mengancam. Di kop suratnya tertera logo Komite Perayaan Hari Kemerdekaan Tingkat Rukun Tetangga 07/RW 03 Kelurahan Mekar Jaya Selatan, sebuah entitas yang eksistensinya baru Agus sadari tiga hari lalu ketika Pak Bambang, Ketua RT yang antusiasmenya berbanding terbalik dengan tinggi badannya, menepuk pundaknya dengan kekuatan setara sambaran petir lokal dan mendeklarasikan, "Agus, kamu resmi jadi Seksi Pengadaan Hadiah! Selamat!"
+
+Agus tidak merasa selamat. Ia merasa seperti baru saja secara sukarela mendaftar untuk menjadi samsak tinju bagi nasib buruk. Tugasnya: mencari hadiah untuk serangkaian lomba 17 Agustusan yang akan diadakan di lapangan voli kompleks. Masalahnya, Pak Bambang, dalam rapat panitia yang lebih mirip sesi interogasi silang tentang makna patriotisme, telah menetapkan kriteria hadiah yang sangat spesifik: "Edukatif, Membangkitkan Semangat Nasionalisme, Multifungsi, dan Tidak Mudah Luntur Jika Terkena Keringat Peserta Lomba Tarik Tambang."
+
+Setelah berhari-hari menjelajahi toko alat tulis yang lebih mirip museum artefak kertas terlupakan dan pasar kaget yang menjual segala sesuatu mulai dari obat kuat hingga miniatur Candi Borobudur yang bisa menyala dalam gelap, Agus hampir menyerah. Kriteria Pak Bambang tampaknya hanya bisa dipenuhi oleh sebuah buku UUD 1945 yang dilapisi titanium dan dilengkapi fitur senter.
+
+Namun, secercah harapan (atau mungkin hanya pantulan lampu neon rusak di toko ATK "Sumber Rejeki Lancar Jaya Abadi Selamanya") muncul dalam bentuk sebuah alat tulis aneh: Jangka Sorong Patriot. Ini bukan jangka sorong biasa untuk mengukur diameter baut atau kedalaman lubang misterius. Jangka sorong ini terbuat dari plastik berwarna merah menyala, dengan ukiran wajah pahlawan nasional yang samar-samar mirip campuran antara Pangeran Diponegoro dan salah satu anggota grup musik K-Pop di bagian penggesernya. Fitur utamanya, menurut brosur yang dicetak miring pada kertas buram, adalah kemampuannya "mengukur tingkat semangat kebangsaan (dalam skala milimeter) dan berfungsi sebagai penggaris darurat jika penggaris asli Anda desersi."
+
+"Ini dia!" seru Agus dalam hati, mengabaikan fakta bahwa fitur pengukur semangat kebangsaan itu kemungkinan besar hanyalah stiker murah. Edukatif (alat ukur!), membangkitkan semangat nasionalisme (wajah pahlawan!), multifungsi (jangka sorong DAN penggaris darurat!), dan kemungkinan besar tahan keringat karena terbuat dari plastik yang terasa mencurigakan murah. Ia memesan lima puluh buah untuk hadiah utama Lomba Menggambar Denah Kemerdekaan Tingkat Kompleks.
+
+## Malapetaka Jangka Sorong dan Teori Konspirasi Tetangga
+
+Hari-H perlombaan tiba dengan tingkat kekacauan yang biasanya hanya terjadi ketika ada diskon besar-besaran minyak goreng. Lapangan voli telah disulap menjadi arena gladiator Agustusan, lengkap dengan tali rafia pembatas, sound system yang lebih sering mengeluarkan suara kresek-kresek daripada lagu perjuangan, dan tentu saja, Pak Bambang yang mondar-mandir dengan handy-talkie, memberikan instruksi yang tampaknya hanya dipahami oleh dirinya sendiri dan mungkin beberapa merpati yang kebetulan hinggap di atap.
+
+Lomba Menggambar Denah Kemerdekaan dimulai. Anak-anak peserta, bersenjatakan kertas gambar A3 dan pensil warna pinjaman, tampak antusias. Hadiah utama, Jangka Sorong Patriot yang legendaris itu, dipajang dengan megah di meja panitia, berkilauan di bawah sinar matahari Agustus yang tak kenal ampun.
+
+Masalah dimulai ketika pemenang pertama, seorang bocah bernama Dodi yang berhasil menggambar denah kompleks dengan akurasi yang mencurigakan (ia bahkan menyertakan posisi kucing tetangga yang sedang tidur siang), menerima hadiahnya. Dengan bangga, ia mencoba "mengukur semangat kebangsaannya". Jarum pengukur pada jangka sorong itu berputar liar seperti kompas di dekat medan magnet alien, sebelum akhirnya berhenti di angka negatif dan kemudian copot, melayang anggun sebelum mendarat di gelas es teh manis milik salah satu juri.
+
+Kejadian serupa menimpa pemenang kedua dan ketiga. Jangka Sorong Patriot tampaknya memiliki standar kualitas yang setara dengan janji politisi. Satu per satu, alat ukur kebanggaan bangsa itu mulai menunjukkan tanda-tanda disintegrasi struktural: penggesernya macet, ukiran wajah pahlawannya luntur memperlihatkan lapisan plastik putih polos di bawahnya, dan beberapa bahkan mengeluarkan bunyi *klunting* aneh saat digoyangkan.
+
+Pak Bambang panik. Wajahnya memerah, bukan karena semangat nasionalisme, tapi karena kombinasi marah dan malu. "Ini pasti sabotase!" desisnya ke arah Agus, matanya menyipit penuh curiga. "Blok sebelah! Mereka pasti iri dengan kemeriahan acara kita! Mereka menukar jangka sorong asli dengan yang palsu!"
+
+Teori konspirasi menyebar lebih cepat dari gosip ibu-ibu kompleks. Tiba-tiba, semua orang curiga pada tetangga dari Blok C, yang memang terkenal karena tim tarik tambangnya yang selalu menang secara misterius dan kemampuan warganya untuk mendapatkan slot parkir di tempat mustahil. Agus, yang tahu persis dari mana ia membeli jangka sorong itu (toko "Sumber Rejeki Lancar Jaya Abadi Selamanya" yang kredibilitasnya kini setara dengan ramalan cuaca dari dukun), hanya bisa menghela napas.
+
+## Pena Ajaib dan Kesimpulan yang Tidak Terlalu Mengejutkan
+
+Di tengah kekacauan – anak-anak menangis karena hadiahnya rusak, orang tua protes, Pak Bambang nyaris mendeklarasikan perang dingin antar blok – Agus teringat sesuatu. Beberapa hari lalu, saat putus asa mencari hadiah, ia iseng membeli sebuah pulpen unik dari pedagang kaki lima. Pulpen itu diklaim memiliki tinta yang bisa menghilang dalam 24 jam, "cocok untuk menulis surat cinta rahasia atau catatan utang yang ingin Anda lupakan," kata si pedagang dengan kedipan mata penuh makna.
+
+Sebuah ide gila, jenis ide yang biasanya muncul setelah terlalu banyak minum es teh manis di bawah terik matahari, terlintas di benak Agus. Ia meraih salah satu Jangka Sorong Patriot yang masih utuh (secara relatif), mengambil pulpen tinta menghilangnya, dan dengan hati-hati menulis angka "100%" pada skala "Pengukur Semangat Kebangsaan". Kemudian, ia berjalan ke arah Pak Bambang.
+
+"Pak," kata Agus dengan nada sepenting mungkin. "Saya rasa ada kesalahpahaman. Jangka sorong ini sebenarnya menggunakan teknologi tinta kuantum nano-patriotik. Angkanya hanya muncul jika dipegang oleh orang dengan tingkat nasionalisme yang sesuai dengan standar SNI terbaru. Coba Bapak pegang."
+
+Pak Bambang, yang rasa ingin tahunya mengalahkan kecurigaannya, mengambil jangka sorong itu. Matanya membelalak melihat angka "100%" tertera jelas di sana. "Wah! Benar juga! Teknologi canggih!" serunya, egonya terpoles kembali. Ia segera mengumumkan kepada kerumunan bahwa Jangka Sorong Patriot adalah alat ukur super canggih dan hanya mereka yang "jiwa Merah Putihnya bergelora" yang bisa melihat hasil pengukurannya.
+
+Tentu saja, angka itu akan hilang dalam beberapa jam, tapi itu masalah untuk Agus di masa depan. Untuk saat ini, krisis teratasi. Perlombaan dilanjutkan, Blok C batal diserbu massa yang marah, dan Agus kembali ke tugasnya yang sebenarnya: memastikan stok kerupuk untuk lomba makan kerupuk tidak habis dimakan panitia sebelum lomba dimulai.
+
+Belakangan, ketika sedang membereskan sisa-sisa formulir pengadaan, Agus menemukan secarik kertas terselip – catatan rapat panitia yang ditulis tangan oleh Pak Bambang. Di bagian kriteria hadiah, tertulis: "Edukatif, Semangat Agustusan, Bisa dipakai lagi, Tidak luntur kena keringat." Di bawahnya, ada coretan kecil: "*PS: Cek diskon alat sekolah di Sumber Rejeki, ada promo 'Patriot', lumayan buat hadiah.*"
+
+Ternyata, seluruh mandat "membangkitkan nasionalisme multifungsi" itu hanyalah interpretasi Pak Bambang yang terlalu bersemangat terhadap kata "Patriot" di brosur diskon toko ATK. Jangka Sorong Patriot itu memang hanya jangka sorong plastik murah dengan stiker pahlawan. Tidak ada konspirasi Blok C, tidak ada sabotase. Yang ada hanyalah kombinasi klasik dari antusiasme berlebihan, miskomunikasi, dan alat tulis berkualitas rendah. Agus hanya bisa tersenyum masam. Setidaknya, petualangan Jangka Sorong Patriot ini jauh lebih menarik daripada soal probabilitas kereta api.
+
+---
+**Illustration:** "A chaotic Indonesian neighborhood Independence Day celebration scene. In the foreground, a flustered teenager (Agus) secretly writes '100%' with a disappearing ink pen onto a cheap, red plastic caliper decorated with a faded, poorly drawn national hero face. In the background, an overly enthusiastic neighborhood head (Pak Bambang) holds a similar broken caliper, looking confused, while children cry over their disintegrating prizes and suspicious neighbors from another block glare nearby. The overall atmosphere is one of cheerful pandemonium and slight absurdity under the hot sun."

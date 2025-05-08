@@ -1,0 +1,46 @@
+# Riwayat Singkat Kepemilikan Lembab
+
+## Permulaan yang Agak Basah
+
+Di sudut laboratorium yang terlupakan, terjepit di antara tumpukan jurnal ilmiah yang membahas pentingnya mencuci tangan (ironis, mengingat kondisi laboratorium tersebut) dan sebuah mesin sentrifugasi yang mengeluarkan bunyi seperti kucing tersedak, terdapat sebuah cawan petri. Isinya? Sekumpulan kehidupan yang, sejujurnya, tidak akan membuat siapa pun terkesan dalam skala kosmik, atau bahkan dalam skala dapur yang agak kotor. Mereka adalah amuba. Namun, jangan biarkan kesederhanaan bentuk mereka menipu Anda. Di dalam dunia mikroskopis yang lembab dan bergoyang itu, sedang berlangsung sebuah drama epik tentang kekayaan, kebangkrutan, dan kepemilikan strategis atas zona-zona lendir terbaik. Mereka sedang bermain Monopoli.
+
+Tentu saja, mereka tidak *benar-benar* memiliki papan karton, uang kertas mungil, atau dadu plastik. Itu akan konyol. Permainan mereka jauh lebih... organik. Papan permainannya adalah permukaan agar-agar tempat mereka tinggal, dengan "properti" berupa zona-zona yang kaya nutrisi atau sekadar memiliki tingkat kelembaban yang pas. "Uang" diukur dalam satuan vakuola kontraktil yang berdenyut sehat, atau mungkin jumlah pseudopoda yang berhasil dijulurkan dalam satu siklus pergerakan. Dan "dadu"? Ah, itu bagian paling menarik. Pergerakan ditentukan oleh kombinasi rumit antara arus mikro di dalam cawan, tarikan gravitasi yang nyaris tak terasa, dan keinginan mendadak untuk bergerak ke arah partikel makanan yang tampak menggiurkan tiga mikron ke kiri. Sangat ilmiah, namun pada dasarnya acak seperti lemparan dadu yang buruk di malam Jumat yang membosankan.
+
+Para pemain utamanya adalah: Proto, spesimen yang relatif muda, penuh optimisme naif dan keyakinan bahwa ia ditakdirkan untuk menguasai kuadran kanan atas cawan petri; Glob, amuba veteran yang telah melihat setidaknya tiga siklus pembersihan cawan (sebuah peristiwa apokaliptik dalam kalender amuba) dan menganggap seluruh permainan ini sebagai pemborosan energi protoplasma; Blobby, yang cenderung lupa giliran siapa, atau bahkan properti mana yang sudah ia "miliki" (konsep kepemilikan agak kabur bagi organisme yang bisa membelah diri kapan saja); dan Pseudo, yang namanya sudah cukup menjelaskan karakternya, selalu mencoba "mendorong" partikel debu yang berfungsi sebagai dadu ke arah yang menguntungkan dengan juluran pseudopoda yang mencurigakan.
+
+## Dinamika Pasar Protoplasma
+
+Permainan dimulai, seperti biasa, dengan kebingungan massal tentang siapa yang memulai. Setelah beberapa saat saling senggol secara acak yang oleh narator (yang mungkin sedikit terlalu banyak minum kopi laboratorium) diinterpretasikan sebagai "negosiasi sengit", Proto secara kebetulan mendarat di "Zona Fermentasi Gula Premium", properti paling didambakan di seluruh papan. Ini setara dengan mendarat di Mayfair atau Boardwalk pada lemparan pertama. Glob hanya mengeluarkan gelembung udara kecil, yang bisa diartikan sebagai dengusan sinis atau sekadar proses pencernaan normal.
+
+"Keberuntungan pemula," pikir Glob, sambil perlahan-lahan mengalir menuju "Sudut Berjamur yang Kurang Menarik", tempat yang biasanya hanya disinggahi jika Anda benar-benar tidak punya pilihan lain atau sedang dalam perjalanan menuju "Penjara" (yang dalam kasus ini adalah gumpalan agar-agar yang lebih kental di mana pergerakan menjadi sangat sulit).
+
+Blobby, sementara itu, sedang asyik mengamati partikel debu menarik yang melayang di dekatnya. Ketika giliran tiba padanya (ditandai dengan senggolan lembut dari Proto), ia tersentak kaget dan secara refleks bergerak tiga langkah ke depan, mendarat di petak "Dana Umum". Kartu imajiner yang ditariknya (mungkin hanya fluktuasi acak dalam medan listrik statis cawan) berbunyi: "Kesalahan Laboratorium! Anda menerima warisan nutrisi tak terduga. Kumpulkan 50 denyut vakuola." Blobby tampak tidak mengerti tapi menerima "uang" itu dengan senang hati, meskipun ia mungkin akan melupakannya lima menit kemudian.
+
+Pseudo, seperti biasa, mencoba bermain curang. Ia dengan hati-hati menjulurkan pseudopoda panjang dan tipis ke arah partikel debu "dadu", mencoba mengarahkannya agar mendarat di properti murah yang belum dimiliki siapa pun. Sayangnya, usahanya terlalu kentara. Glob, yang pura-pura tidak peduli tapi sebenarnya mengamati dengan tajam, mengeluarkan getaran protoplasma yang jelas-jelas berarti, "Hei! Aku melihat itu!" Pseudo buru-buru menarik kembali pseudopodanya, berpura-pura hanya sedang meregangkan badan. Ia mendarat di petak "Pajak Sitoplasma", kehilangan beberapa denyut vakuola berharganya.
+
+## Krisis di Tingkat Seluler
+
+Permainan berlanjut selama beberapa siklus gelap-terang laboratorium. Proto berhasil mengakuisisi beberapa properti strategis lagi, membangun "rumah" (gumpalan lendir kecil yang menandai klaimnya). Glob terus menggerutu dan mendarat di properti mahal milik Proto, terpaksa membayar "sewa" yang membuatnya semakin sinis. Blobby sesekali mendapat keberuntungan tak terduga, tapi juga sering mendarat di petak yang mengharuskannya menunggu satu putaran karena "terlalu kenyang untuk bergerak".
+
+Pseudo, setelah beberapa kali gagal mencoba curang, akhirnya mendarat di petak "Masuk Penjara". Ia tidak melewati "Start", tidak mengumpulkan 200 denyut vakuola, dan langsung terjebak di gumpalan agar-agar kental. Ia meronta-ronta, mencoba membebaskan diri, tapi sia-sia. Setidaknya ia aman dari membayar sewa untuk sementara waktu.
+
+Namun, krisis sebenarnya mulai terasa. Sumber nutrisi di cawan petri menipis. "Bank" – cadangan nutrisi umum yang tersebar – hampir kosong. Persaingan menjadi semakin ketat. Proto, yang kini menjadi taipan properti lendir, mulai menaikkan "sewa" secara agresif. Glob berada di ambang "kebangkrutan" (yang mungkin berarti ia akan memasuki fase kista yang tidak aktif). Blobby masih tampak bingung, tapi entah bagaimana berhasil bertahan hidup dengan sisa-sisa nutrisi yang ditemukannya secara acak.
+
+Situasi memuncak ketika Glob mendarat lagi di "Zona Fermentasi Gula Premium" milik Proto, yang kini sudah memiliki "hotel" (gumpalan lendir yang lebih besar dan sedikit lebih berlendir). Sewanya astronomis dalam standar amuba. Glob tidak punya cukup denyut vakuola untuk membayarnya. Kebangkrutan tampak tak terhindarkan. Drama mencapai puncaknya.
+
+## Intervensi yang Tidak Higienis dan Akhir yang Membelah
+
+Tepat ketika Proto hendak melakukan penyitaan paksa atas sisa-sisa aset Glob (yang tidak terlalu banyak), sesuatu yang tak terduga terjadi. Sesuatu yang jauh lebih besar dan lebih menentukan daripada lemparan dadu atau strategi properti paling licik sekalipun.
+
+Pintu laboratorium terbuka. Seorang teknisi lab yang tampak lelah, bersenandung lagu pop yang tidak sinkron, mendekati meja tempat cawan petri itu berada. Di tangannya ada botol semprot berisi larutan disinfektan. Jadwal pembersihan mingguan telah tiba.
+
+Bagi para amuba, ini adalah peristiwa setingkat Ragnarök atau Kiamat. Langit-langit (tutup cawan petri) terbuka, dan hujan kimia yang mematikan mulai turun. Konsep properti, uang, penjara, atau siapa yang memimpin permainan Monopoli menjadi sangat tidak relevan dalam sekejap.
+
+Proto, sang taipan, menggelembung panik. Glob, sang sinis, mungkin sempat berpikir, "Sudah kubilang ini buang-buang waktu," sebelum protoplasmanya menyerah. Blobby, dalam kebingungannya yang abadi, mungkin hanya merasakan sensasi basah yang aneh. Pseudo, yang masih terjebak di "Penjara", setidaknya tidak perlu lari.
+
+Namun, ada satu detail terakhir yang luput dari perhatian teknisi lab yang lelah itu. Tepat sebelum semprotan disinfektan menghapus peradaban Monopoli mikroskopis itu, dalam respons stres terakhir yang naluriah, beberapa amuba – termasuk Proto dan Blobby – melakukan apa yang paling bisa mereka lakukan dalam krisis: mereka membelah diri. Secara massal.
+
+Dalam sekejap, populasi pemain Monopoli berlipat ganda, lalu menghilang ditelan larutan pembersih. Permainan berakhir bukan dengan pemenang atau pecundang, tetapi dengan pembubaran total dan multiplikasi sia-sia. Mungkin ada pelajaran moral di sana tentang kesia-siaan mengejar kekayaan materi di hadapan kekuatan yang lebih besar, atau mungkin itu hanya biologi sederhana. Siapa yang tahu? Teknisi lab itu pasti tidak peduli. Ia hanya ingin menyelesaikan pekerjaannya dan pulang. Cawan petri itu bersih kembali, siap untuk babak baru kehidupan mikroskopis, dan mungkin, permainan Monopoli yang sama sekali baru dan sama absurdnya.
+
+---
+**Illustration:** "A comical microscopic view inside a petri dish. Four distinct amoebas with exaggerated cartoonish expressions are gathered around imagined Monopoly board squares drawn faintly on the agar surface. One amoeba (Proto) proudly sits on a 'property' marked by a slightly larger blob of slime ('hotel'). Another (Pseudo) is visibly stuck in a dense patch of agar labeled 'Jail'. A third (Glob) looks grumpy, deflating slightly. The fourth (Blobby) looks confused, staring at a floating particle instead of the 'game'. Overhead, the nozzle of a spray bottle looms large, casting an ominous shadow."

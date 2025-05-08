@@ -1,0 +1,50 @@
+# Balada Bau Bawah Tanah Bermotif Naftalena
+
+## Mengenai Aroma dan Birokrasi yang Sama-Sama Memusingkan
+
+Kota Metropolitan Sungsang adalah sebuah kota yang bangga akan sejarahnya, meskipun sejarah apa persisnya sering menjadi perdebatan sengit di kedai kopi lokal yang dindingnya lebih banyak dihiasi noda kopi daripada foto bersejarah. Satu hal yang tak terbantahkan adalah reputasi sistem saluran pembuangan bawah tanahnya. Bukan karena efisiensinya, tentu saja tidak, tetapi karena kemampuannya menghasilkan spektrum aroma yang begitu kaya dan kompleks hingga para ahli parfum dari Prancis pun akan mengangkat alis (dan mungkin menutup hidung). Penduduk Sungsang sudah terbiasa; bau got adalah bagian dari identitas kota, seperti halnya kemacetan lalu lintas pada jam lima sore dan misteri mengapa semua patung di taman kota terlihat sedikit miring ke kiri.
+
+Namun, suatu Selasa pagi yang cerah dan penuh polusi udara seperti biasa, sesuatu yang berbeda mulai merayap dari lubang-lubang got di Distrik 7. Ini bukan bau got biasa yang sudah akrab di hidung warga. Ini adalah sesuatu yang baru, sesuatu yang jahat, sebuah simfoni olfaktori yang memadukan aroma kaus kaki pemain sepak bola setelah tiga kali perpanjangan waktu, keju yang dilupakan di belakang kulkas selama libur panjang, dan sedikit nada misterius yang belum teridentifikasi, mungkin telur busuk yang bercita-cita menjadi sesuatu yang lebih besar.
+
+Di sinilah Barnaby Puddle memasuki cerita. Barnaby bukanlah pahlawan dalam artian tradisional. Dia tidak gagah berani, tidak tampan memikat, dan satu-satunya jubah yang dimilikinya adalah jas hujan oranye pudar bertuliskan "Divisi Aroma Tak Diinginkan - Kami Mengendus Masalah Anda!". Sebagai Petugas Sanitasi Tingkat III, Barnaby memiliki keyakinan teguh pada satu hal yang dianggapnya sebagai pilar peradaban modern: kapur barus. Baginya, senyawa naftalena putih mungil itu bukan sekadar pengusir ngengat, melainkan jawaban universal untuk hampir semua masalah bau di alam semesta, mulai dari lemari apek hingga, tentu saja, saluran got yang berulah.
+
+## Investigasi Beraroma Kapur Barus
+
+Ketika laporan mengenai "Insiden Aroma Distrik 7" (begitu judul memo internal yang ditulis dengan font Comic Sans) mendarat di mejanya yang reyot, Barnaby langsung tahu apa yang harus dilakukan. "Ini jelas kasus defisiensi naftalena akut," gumamnya pada pot kaktus di mejanya, satu-satunya makhluk hidup di kantor yang tampaknya mau mendengarkan teorinya tanpa menyela. "Ekosistem mikroba di bawah sana pasti kehilangan keseimbangan aromatiknya."
+
+Sementara Barnaby menyusun rencana "Operasi Pemulihan Naftalena Skala Besar", warga Distrik 7 mulai panik dengan cara mereka yang khas. Ibu-ibu arisan menyalahkan pedagang kaki lima yang baru buka, menuduhnya membuang minyak jelantah kualitas rendah ke saluran air. Bapak-bapak di pos ronda mengembangkan teori konspirasi rumit yang melibatkan sabotase dari distrik tetangga yang iri dengan prestasi tim karambol Distrik 7. Seorang pemuda dengan kacamata tebal bahkan mengklaim melihat makhluk bersisik hijau menyelinap ke dalam got sambil membawa karung berisi durian busuk – klaim yang segera diabaikan karena pemuda itu terkenal suka membaca komik fiksi ilmiah murahan.
+
+Berbekal dana darurat yang berhasil ia negosiasikan setelah presentasi Powerpoint selama dua jam yang penuh dengan diagram lingkaran tentang siklus hidup kapur barus, Barnaby memulai operasinya. Truk-truk kecil berlogo Divisi Aroma Tak Diinginkan hilir mudik, menuangkan berton-ton kapur barus ke setiap lubang got yang bisa dijangkau di Distrik 7. Optimisme Barnaby setinggi tumpukan kapur barus di gudang kota. "Lihat saja," katanya pada seorang petugas junior yang tampak skeptis, "Besok pagi, udara di sini akan seharum lemari pakaian nenek."
+
+Kenyataannya, keesokan paginya, udara Distrik 7 tidak seharum lemari pakaian nenek. Kecuali jika lemari pakaian nenek tersebut baru saja digunakan untuk menyimpan ikan asin yang difermentasi bersama ban bekas. Bau sebelumnya tidak hilang; ia bermutasi. Aroma kaus kaki dan keju busuk kini dilengkapi dengan nuansa kimiawi tajam yang aneh, seperti perpaduan pemutih pakaian dan parfum murahan rasa mint. Ini adalah jenis bau yang membuat orang mempertanyakan pilihan hidup mereka, atau setidaknya pilihan tempat tinggal mereka.
+
+Lebih aneh lagi, laporan mulai masuk dari tim lapangan Barnaby. Kapur barus yang mereka taburkan kemarin dalam jumlah yang cukup untuk membuat ngengat satu benua punah, menghilang secara misterius. Lubang-lubang got yang kemarin penuh bola-bola putih kini tampak seperti sedia kala, hanya saja baunya jauh lebih mengerikan.
+
+"Sabotase!" seru Barnaby, memukul mejanya hingga pot kaktusnya bergoyang. "Pasti ada sindikat pencuri kapur barus bawah tanah! Mereka tahu nilai strategis naftalena!" Teorinya semakin liar, melibatkan tikus-tikus cerdas yang dilatih khusus atau bahkan aliansi antara kecoa dan lipan yang haus akan kapur barus.
+
+## Penemuan yang Tidak Begitu Harum
+
+Merasa investigasinya menemui jalan buntu (atau lebih tepatnya, saluran buntu), Barnaby memutuskan tindakan drastis. Mengenakan pakaian hazmat oranyenya yang lebih mirip persilangan antara astronot dan labu raksasa, ia turun sendiri ke dalam perut Distrik 7 yang bergolak. Dunia di bawah sana gelap, lembap, dan tentu saja, sangat bau. Dipandu oleh senter yang cahayanya tampak gentar menghadapi kegelapan dan aroma pekat, Barnaby merangkak melalui terowongan-terowongan yang licin.
+
+Di sebuah persimpangan saluran yang luas, di mana beberapa pipa raksasa bertemu, ia menemukan sumbernya. Bukan sindikat pencuri kapur barus. Bukan pula makhluk bersisik hijau pembawa durian. Sumbernya adalah sesuatu yang jauh lebih... berlendir.
+
+Di hadapannya, membentang memenuhi hampir seluruh ruangan bawah tanah itu, adalah gumpalan raksasa berwarna abu-abu kehijauan yang berdenyut pelan. Teksturnya seperti jeli basi, dan permukaannya berkilauan oleh lapisan lendir tipis. Di beberapa titik, terlihat sisa-sisa kapur barus yang setengah larut, terserap ke dalam massa berlendir itu seperti kismis pada adonan kue yang salah. Dan dari gumpalan inilah aroma mengerikan itu berasal, berdenyut seiring detak lambatnya.
+
+Barnaby, setelah mengatasi rasa mual awalnya, menyadari apa yang dilihatnya. Ini adalah koloni jamur. Jamur raksasa mutan yang entah bagaimana berkembang biak di lingkungan kaya nutrisi got Sungsang. Dan yang lebih mengerikan, tampaknya jamur ini telah mengembangkan selera makan yang sangat spesifik: kapur barus. Operasi Pemulihan Naftalena Skala Besar yang ia banggakan bukan hanya gagal, tapi justru menjadi pesta prasmanan bagi monster lendir ini. Semakin banyak kapur barus yang ia berikan, semakin besar dan semakin bau jamur itu tumbuh, melepaskan gas hasil metabolismenya yang mengerikan. Kapur barus bukanlah solusi; kapur barus adalah hidangan pembuka, utama, dan penutup bagi makhluk ini.
+
+## Perang Busa dan Aroma Lemon yang Samar
+
+Kembali ke permukaan dengan wajah pucat dan teori kapur barusnya hancur berkeping-keping, Barnaby menghadapi dilema. Mengakui kesalahannya berarti menghadapi cemoohan rekan kerja dan kemungkinan penurunan pangkat menjadi Petugas Kebersihan Toilet Umum Tingkat I. Namun, membiarkan jamur pemakan kapur barus itu terus berpesta di bawah Distrik 7 bukanlah pilihan.
+
+Setelah berkonsultasi dengan satu-satunya ahli mikologi di departemennya (yang biasanya bertugas mengidentifikasi jamur di roti lapis sitaan), sebuah solusi muncul. Rupanya, jenis jamur mutan ini, meskipun menyukai naftalena, sangat membenci surfaktan basa dengan pH tinggi, terutama yang beraroma sitrus. Dengan kata lain: sabun cuci piring aroma lemon.
+
+Maka dimulailah "Operasi Busa Lemon". Truk-truk yang sama kini diisi dengan jeriken-jeriken raksasa berisi sabun cuci piring konsentrat. Selama beberapa hari, saluran got Distrik 7 berubah menjadi arena perang busa terbesar dalam sejarah kota. Busa sabun beraroma lemon meluap dari lubang-lubang got, menciptakan pemandangan sureal di jalanan. Anak-anak kecil bermain dengan busa itu (sebelum dilarang oleh orang tua mereka yang khawatir), sementara Barnaby mengawasi operasi dari jauh, hidungnya mencium campuran aneh antara lemon, got, dan egonya yang terluka.
+
+Perlahan tapi pasti, serangan sabun itu berhasil. Koloni jamur raksasa mulai menyusut, larut dalam lautan busa lemon. Bau mengerikan itu mereda, digantikan oleh aroma lemon yang agak artifisial, yang entah bagaimana berhasil menyatu dengan bau got residual menjadi sesuatu yang... bisa ditoleransi. Setidaknya, lebih baik daripada kaus kaki, keju busuk, dan mint kimiawi.
+
+Barnaby Puddle menulis laporan setebal 300 halaman, lengkap dengan grafik menyedihkan tentang tingkat penyusutan jamur versus konsentrasi sabun lemon. Laporan itu diberi judul "Investigasi Mendalam tentang Interaksi Tak Terduga Antara Fungi Hipogean Spesies Baru dan Senyawa Naftalena Serta Prosedur Remediasi Berbasis Surfaktan Sitrus di Lingkungan Urban Bawah Permukaan Distrik 7". Laporan itu dibaca oleh kepala departemennya, yang kemudian mengangguk pelan, menguap, dan mengarsipkannya di laci berlabel "Mungkin Berguna Suatu Hari Nanti (Tapi Kemungkinan Besar Tidak)".
+
+Kehidupan di Kota Sungsang kembali normal, atau senormal mungkin. Bau got Distrik 7 kembali ke tingkat standarnya yang familiar. Kapur barus kembali ke tempatnya semula: di lemari pakaian, bukan di saluran pembuangan. Dan Barnaby Puddle? Dia belajar pelajaran berharga, meskipun dia mungkin tidak akan mengakuinya. Dia masih percaya pada kekuatan kapur barus, tentu saja, tapi sekarang dengan sedikit keraguan – dan sedikit trauma beraroma lemon.
+
+---
+**Illustration:** "A comically oversized, pulsating grey-green slime mold monster happily munching on giant mothballs inside a dark, grimy sewer tunnel. A tiny figure in a ridiculously bulky orange hazmat suit shines a weak flashlight beam on it, looking utterly horrified. Soap bubbles with a faint lemon scent are starting to float in from another tunnel entrance."

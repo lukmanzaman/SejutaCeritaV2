@@ -1,0 +1,42 @@
+# Perkara Kesejajaran Bilah dan Keruncingan Grafit
+
+### Di Mana Rutinitas Adalah Seni Tertinggi
+
+Bagi Budi Santoso, Kehidupan—dengan huruf 'K' besar, karena begitulah ia tercantum dalam Formulir Kepegawaian 17-C—adalah serangkaian prosedur yang dijalankan dengan presisi nyaris religius. Budi bekerja di Departemen Penyesuaian Minor dan Optimalisasi Lingkungan (DPMOL), sebuah entitas birokrasi yang keberadaannya seringkali dilupakan bahkan oleh gedung yang menaunginya. Tugas spesifik Budi, yang tertera jelas dalam Sub-Bagian Lampiran 4, Ayat 2b, adalah memastikan bahwa seluruh pensil di lantai 7 mencapai sudut keruncingan 22,7 derajat (toleransi 0,1 derajat) dan semua tirai jendela vertikal mempertahankan kemiringan 15 derajat tepat, demi 'Pencahayaan Kerja Kondusif Non-Distraktif'. Ini bukan sekadar pekerjaan; ini adalah panggilan jiwa yang melibatkan mistar derajat, mikrometer digital, dan tingkat kesabaran yang biasanya hanya dimiliki oleh batu.
+
+Suatu Selasa pagi, yang dimulai seperti 1.347 Selasa pagi sebelumnya, segalanya berubah. Bukan karena invasi alien atau pasar saham yang kolaps—hal-hal semacam itu terlalu dramatis untuk DPMOL. Perubahan datang dalam bentuk dua kotak kardus berwarna krem pudar: satu berisi Rautan Pensil Elektrik 'Apex Precision 9000', yang menjanjikan "Keruncingan Sub-Atomik", dan satu lagi berisi satu set Tirai Jendela Otomatis 'LumiControl 3X', yang diklaim dapat menyesuaikan diri dengan intensitas cahaya matahari menggunakan algoritma kuantum (meskipun tak seorang pun di DPMOL yakin apa itu algoritma kuantum, selain kedengarannya mahal).
+
+### Ketika Teknologi Mengambil Alih (dan Sedikit Ngaco)
+
+Budi, sebagai Penjaga Keruncingan dan Kesejajaran Bilah Senior (gelar yang ia usulkan sendiri dan secara mengejutkan disetujui karena tidak ada yang cukup peduli untuk menolaknya), adalah orang pertama yang mencoba Apex Precision 9000. Ia memasukkan pensil HB standar departemen, menekan tombol 'Mulai', dan dalam 0,8 detik, rautan itu berdengung puas. Hasilnya? Ujung pensil yang begitu tajam, begitu halus, hingga Budi curiga ia bisa menggunakannya untuk membelah atom atau setidaknya mengiris roti tawar tanpa meremukkannya. Masalahnya, pengukuran mikrometer menunjukkan sudut 22,9 derajat. Melanggar toleransi 0,1 derajat! Ini bukan sekadar kesalahan; ini adalah Anarki Keruncingan!
+
+Sementara Budi bergulat dengan krisis eksistensial minor tentang standar operasional, Tirai LumiControl 3X mulai menunjukkan keunikan mereka. Alih-alih menyesuaikan diri dengan lembut terhadap cahaya pagi yang masuk, tirai-tirai itu mulai melakukan tarian sinkronisasi yang aneh. Bilah-bilahnya berputar dari terbuka penuh (Mode 'Silau Maksimal') ke tertutup rapat (Mode 'Gerhana Total Buatan') dalam siklus tiga detik yang membingungkan. Rekan kerja Budi, Wati Sasmita, seorang wanita yang percaya bahwa pola acak pada roti panggangnya adalah pesan dari alam semesta, langsung yakin bahwa tirai-tirai itu sedang mencoba berkomunikasi.
+
+"Lihat, Budi!" seru Wati, matanya berbinar liar. "Pola buka-tutupnya! Itu pasti kode biner! Mungkin resep rahasia sup buntut legendaris atau koordinat Atlantis!"
+
+Budi, yang lebih khawatir tentang potensi serangan epilepsi massal akibat efek strobo dadakan dan pelanggaran Regulasi Pencahayaan 88-F, hanya bisa mengurut pelipisnya. Memo internal dari Kepala Sub-Direktorat Optimalisasi, Bapak Purnomo Adiguna—seorang pria yang berkomunikasi nyaris secara eksklusif melalui memo bernomor ganjil—semakin memperkeruh suasana. Memo No. 731 menyatakan: "Diharapkan seluruh staf untuk beradaptasi dengan dinamisasi lingkungan pencahayaan baru demi peningkatan sinergi workflow holistik." Budi curiga 'dinamisasi' adalah cara halus Pak Purnomo untuk mengatakan 'tirainya rusak tapi kita sudah terlanjur bayar mahal'.
+
+### Spiral Kekacauan Regulasi
+
+Situasi memburuk. Apex Precision 9000, meskipun disetel ke pengaturan terendah, secara konsisten menghasilkan ujung pensil yang terlalu tajam. Akibatnya, tumpukan formulir 'Laporan Ketidaksesuaian Peralatan Kantor' (Formulir 44-G) semakin tinggi, ironisnya, formulir ini harus diisi menggunakan pensil yang memenuhi standar keruncingan. Budi terjebak dalam lingkaran setan birokrasi: ia tidak bisa melaporkan rautan yang rusak karena rautan itu menghasilkan pensil yang tidak sesuai standar untuk mengisi laporan kerusakan rautan.
+
+Sementara itu, teori Wati tentang tirai jendela semakin liar. Ia mulai membawa tabel frekuensi Morse dan peta bintang ke kantor, mencoba menerjemahkan 'pesan' dari bilah-bilah yang bergerak erratis. Beberapa staf lain mulai mengalami disorientasi ringan dan mengeluh sakit kepala, sementara yang lain justru melaporkan peningkatan kreativitas mendadak, menghasilkan proposal proyek seperti 'Studi Kelayakan Penggunaan Stapler sebagai Alat Musik Perkusi' dan 'Optimalisasi Alur Kerja Melalui Meditasi Posisi Lotus di Atas Mesin Fotokopi'.
+
+Puncak kekacauan terjadi ketika Pak Purnomo mengumumkan Inspeksi Kebersihan dan Keteraturan Tahunan (IKKT) akan dilaksanakan lusa. IKKT adalah acara paling sakral di DPMOL, di mana debu sekecil partikel sub-atomik pun bisa berakibat pada pemotongan bonus kinerja (yang memang sudah nyaris tidak ada). Budi panik. Bagaimana ia bisa memastikan keteraturan jika pensilnya terlalu runcing dan tirainya menari seperti sedang disko?
+
+Dalam keputusasaannya, Budi mulai memeriksa kotak asli Apex Precision 9000, mencari petunjuk. Terselip di bawah lapisan styrofoam terakhir adalah sebuah pamflet kecil berwarna kuning pudar, bukan tentang rautan itu sendiri, melainkan tentang *pensil* standar departemen. Tertulis dalam cetakan mikroskopis: "Peringatan: Kandungan Lignin Tipe-Gamma dalam kayu pensil ini dapat bereaksi secara tak terduga dengan frekuensi pengasahan resonansi tinggi di atas 22,8 derajat, berpotensi menciptakan singularitas mikro-keruncingan."
+
+Singularitas mikro-keruncingan! Rautan itu tidak rusak, ia hanya *terlalu efisien* untuk pensil mereka yang secara ilmiah aneh! Pada saat yang sama, Budi menemukan memo lain dari Pak Purnomo (Memo No. 733, terselip di bawah tatakan gelasnya) yang menjelaskan bahwa Tirai LumiControl 3X sebenarnya sedang dalam mode 'Uji Coba Stimulasi Visual Acak' untuk mengukur dampaknya pada produktivitas—sebuah eksperimen rahasia yang lupa ia umumkan.
+
+### Resolusi di Ambang Batas Inspeksi
+
+Berbekal pengetahuan baru ini dan sebatang pensil super runcing yang dipegangnya dengan hati-hati menggunakan penjepit kertas (karena takut tidak sengaja membelah ruang-waktu), Budi berhasil mengisi Formulir 44-G. Ia kemudian, dengan keberanian seorang martir birokrasi, membuka paksa casing Apex Precision 9000 dan menyetel ulang osilator internalnya menggunakan obeng kacamata hingga menghasilkan keruncingan 22,7 derajat yang membosankan namun sesuai regulasi.
+
+Untuk tirai, solusinya lebih sederhana: ia menemukan tombol 'Override Manual' di balik panel dinding yang longgar, melabelinya dengan tulisan tangan 'JANGAN DISENTUH - BERBAHAYA', lalu menekan tombol tersebut, memaksa bilah-bilah itu ke posisi 15 derajat yang menenangkan. Wati tampak kecewa karena 'komunikasi kosmik' tiba-tiba berhenti.
+
+Tepat saat tim inspeksi IKKT tiba, dengan clipboard dan ekspresi wajah yang menyiratkan bahwa mereka menganggap senyum sebagai pelanggaran efisiensi, lantai 7 DPMOL tampak tenang membosankan seperti biasanya. Pensil-pensil tertata rapi dengan keruncingan yang sempurna, dan tirai jendela tergantung dengan kemiringan yang monoton dan patuh hukum.
+
+Pak Purnomo menerima pujian atas 'Lingkungan Kerja Stabil yang Optimal', meskipun ia sendiri tidak tahu bagaimana kekacauan itu berhenti. Budi hanya bisa menghela napas lega, merapikan tumpukan kertas di mejanya, dan mempertimbangkan untuk mengambil cuti panjang, mungkin di tempat yang tidak memiliki pensil atau jendela. Kehidupan di DPMOL kembali normal, setidaknya sampai pengadaan stapler kuantum berikutnya.
+
+---
+**Illustration:** "A slightly frazzled office worker in a drab grey suit (Budi) nervously adjusting overly-sharp pencils lined up like tiny spears on his desk, while behind him, vertical window blinds are spasming wildly between fully open and fully closed, casting strobe-like light patterns on another coworker (Wati) who is excitedly trying to decode the blind movements using a giant star chart and a Morse code key. The office setting looks mundane but slightly chaotic, with scattered papers and a general air of bureaucratic absurdity."

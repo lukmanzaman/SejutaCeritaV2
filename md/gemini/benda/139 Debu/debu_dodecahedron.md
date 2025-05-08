@@ -1,0 +1,42 @@
+# Dua Belas Sisi Masalah Berdebu
+
+### Partikel Tersesat dan Geometri yang Meragukan
+
+Barnaby "Bar" Puckle bukanlah tipe orang yang Anda harapkan menemukan artefak peradaban hilang di lotengnya. Lotengnya lebih mirip museum kegagalan rumah tangga daripada kuil misteri kuno. Tempat itu adalah peristirahatan terakhir bagi pemanggang roti yang hanya bisa memanggang satu sisi, kursi goyang yang lebih suka diam membisu, dan koleksi majalah tentang merajut pola sweter untuk iguana—hobi singkat yang untungnya cepat ditinggalkannya. Satu-satunya peradaban yang tampaknya pernah menghuni loteng itu adalah peradaban tungau debu, dan mereka berkembang biak dengan antusiasme yang mengkhawatirkan.
+
+Semua berubah pada suatu Selasa pagi yang cerah dan berdebu. Penyebabnya, seperti banyak bencana kecil dalam hidup Bar, adalah Nyonya Periwinkle dari seberang jalan. Nyonya Periwinkle memiliki alergi terhadap hampir semua hal, termasuk, tampaknya, kebahagiaan orang lain. Pagi itu, alerginya sedang kambuh parah terhadap "partikel tak kasat mata yang menginvasi ruang udaranya," yang diterjemahkan oleh Bar sebagai "debu dari lotengmu yang belum dibersihkan sejak zaman es mini." Untuk menenangkan dewi bersin di seberang jalan, Bar dengan enggan menyeret dirinya ke atas tangga loteng yang reyot, bersenjatakan kemoceng yang tampak pasrah pada nasibnya.
+
+Di antara tumpukan koran tua yang melaporkan pendaratan pertama di bulan (yang menurut Nyonya Periwinkle dipalsukan menggunakan acar timun dan lampu sorot) dan sebuah boneka ventriloquist yang matanya seolah mengikutinya ke mana pun, Bar menemukan sesuatu yang aneh. Itu adalah sebuah dodecahedron—benda bersisi dua belas yang tampak terbuat dari logam kusam yang tidak dikenalinya. Benda itu terasa dingin saat disentuh dan, yang lebih aneh, tampak menarik debu di sekitarnya dengan cara yang hampir terorganisir. Debu tidak menempel begitu saja; ia seolah-olah berbaris rapi menuju permukaan logam itu, seperti semut menuju tumpahan sirup maple. Bar, yang otaknya cenderung melihat konspirasi di balik roti panggang yang gosong, segera merasa ada sesuatu yang luar biasa sedang terjadi.
+
+### Gravitasi Debu dan Spekulasi Profesor
+
+Dalam beberapa hari berikutnya, fenomena debu itu semakin intens. Partikel-partikel halus di udara loteng mulai membentuk pola-pola rumit di sekitar dodecahedron, menyerupai miniatur galaksi atau, pada hari Kamis, sesuatu yang mirip peta sistem kereta bawah tanah London, yang mana sangat membingungkan karena Lower Crumpling bahkan tidak punya stasiun kereta api. Bar mencoba memindahkannya ke ruang tamu, berharap udara yang lebih bersih akan menghentikan keanehan itu. Namun, dodecahedron itu malah mulai menarik debu dari bawah sofa, serat karpet, dan bahkan ketombe dari kepala Bar saat ia membungkuk terlalu dekat.
+
+"Ini pasti bukan benda biasa," gumam Bar pada dirinya sendiri, sambil mengamati pusaran debu mikro yang menari-nari di atas permukaan dodecahedron. "Mungkin ini alat komunikasi alien? Atau inti dari mesin waktu yang rusak? Atau... pemberat kertas yang sangat canggih?"
+
+Merasa membutuhkan pendapat ahli—atau setidaknya seseorang yang terdengar lebih pintar darinya—Bar memutuskan untuk mengunjungi Profesor Alistair Crumble. Profesor Crumble adalah akademisi semi-pensiunan yang tinggal di ujung kota, dikenal karena koleksi dasi kupu-kupunya yang mencolok dan teorinya yang lebih mencolok lagi tentang hubungan antara pola migrasi burung camar dan pasar saham.
+
+Profesor Crumble memeriksa dodecahedron itu dengan kacamata berlensa tebal yang membuatnya tampak seperti serangga bijak. "Hmm, menarik," katanya setelah hening selama lima menit, yang sebagian besar dihabiskannya untuk membersihkan debu dari dodecahedron itu ke lengan jas tweed-nya. "Strukturnya menunjukkan pengerjaan pra-Babilonia, tetapi paduan logamnya... ini hampir seperti... tidak, tidak mungkin."
+
+"Apa, Profesor?" tanya Bar, menahan napas.
+
+"Hampir seperti paduan yang digunakan dalam pembuatan sendok garpu edisi terbatas untuk perayaan seratus tahun Pabrik Acar Timun Lower Crumpling tahun lalu," kata Profesor Crumble. "Tapi itu konyol. Jelas ini artefak dari Atlantis. Atau mungkin sisa-sisa teknologi Lemuria. Mereka dikenal terobsesi dengan kebersihan dan bentuk geometris. Mungkin ini adalah penyedot debu kosmik prototipe mereka?"
+
+Selama satu jam berikutnya, Profesor Crumble menguraikan serangkaian teori yang semakin fantastis, melibatkan medan energi ley, frekuensi sonik lumba-lumba, dan kemungkinan bahwa dodecahedron itu adalah telur dari makhluk berbasis silikon yang hanya makan debu. Bar pulang dengan kepala lebih pusing dan sama sekali tidak tercerahkan, tetapi dengan keyakinan baru bahwa dia memegang kunci misteri alam semesta, atau setidaknya kunci loteng yang sangat bersih.
+
+### Getaran Acar dan Kebenaran yang Mengecewakan
+
+Bar menghabiskan minggu berikutnya melakukan eksperimen. Dia mencoba memaparkan dodecahedron pada berbagai jenis musik (debu tampaknya lebih menyukai Mozart daripada heavy metal), menempatkannya di dekat tanaman (tidak berpengaruh, kecuali tanaman pakisnya tampak sedikit lebih berdebu), dan bahkan mencoba berbicara dengannya dalam berbagai bahasa (dodecahedron itu tetap diam membisu, yang mungkin merupakan respons paling cerdas). Pola debu terus berubah, kadang-kadang menyerupai wajah Nyonya Periwinkle yang sedang mengomel, yang sangat mengganggu.
+
+Sementara itu, satu detail kecil terus mengganggunya: getaran halus yang hampir tak terasa di seluruh kota. Getaran ini berasal dari Pabrik Acar Timun Lower Crumpling, yang beroperasi 24/7 untuk memenuhi permintaan dunia akan acar timun rasa barbekyu pedas andalan mereka. Getaran itu biasanya diabaikan oleh penduduk, dianggap sebagai bagian dari lanskap sonik kota, seperti dengungan lemari es atau keluhan Nyonya Periwinkle.
+
+Pencerahan datang secara tidak sengaja. Saat sedang merapikan laci meja tua peninggalan kakek buyutnya (seorang penemu eksentrik yang klaim ketenarannya adalah sisir anjing otomatis yang cenderung mencukur habis bulu anjing), Bar menemukan sebuah buku catatan kecil bersampul kulit. Di dalamnya, di antara sketsa mesin pembuat teh otomatis yang tampak berbahaya dan rencana untuk sepatu roda bertenaga uap, terdapat halaman berjudul: "Prototipe Pembersih Debu Elektrostatik Geometris - Mark I."
+
+Di bawah judul itu ada gambar yang sangat mirip dengan dodecahedron miliknya. Catatan itu menjelaskan, dengan tulisan tangan yang miring dan penuh coretan, bagaimana perangkat itu dirancang untuk menarik debu menggunakan muatan statis ringan, yang diperkuat oleh "resonansi frekuensi rendah ambien." Kakek buyut Bar mencatat bahwa prototipe itu "agak terlalu efektif dalam menarik debu tetapi sangat tidak efisien dalam melepaskannya," dan bahwa paduan logamnya, campuran aneh dari timah, seng, dan perak dari sendok tua, memiliki sifat elektrostatik yang tak terduga ketika terkena getaran konstan—seperti getaran dari, katakanlah, pabrik acar timun di ujung jalan. Proyek itu ditinggalkan karena, seperti yang ditulis kakek buyutnya, "lebih mudah menggunakan kemoceng."
+
+Bar menatap dodecahedron di mejanya. Pusaran debu kecil masih menari-nari di atasnya, mengikuti irama dengungan pabrik acar yang jauh. Tidak ada alien. Tidak ada Atlantis. Hanya sebuah prototipe gagal dari abad lalu dan fisika dasar yang membosankan. Kebenaran, seperti yang sering terjadi, jauh lebih biasa dan sedikit lebih mengecewakan daripada konspirasi kosmik yang dibayangkannya.
+
+Dia mengambil dodecahedron itu. Benda itu terasa berat dan solid di tangannya. Mungkin tidak bisa digunakan untuk berkomunikasi dengan bintang-bintang, tapi setidaknya, itu bisa jadi pemberat kertas yang sangat menarik. Atau mungkin, pikirnya sambil tersenyum tipis, dia bisa menjualnya kepada Nyonya Periwinkle sebagai "Penangkal Debu Mistis Kuno." Wanita itu mungkin akan percaya.
+
+---
+**Illustration:** "A slightly frazzled man in a dusty attic, looking bewildered at a metallic dodecahedron sitting on a crate, which has intricate patterns of dust swirling around it like tiny galaxies, while a nosy neighbour peeks through a grimy window in the background, and faint vibrating lines emanate from a distant pickle factory chimney."

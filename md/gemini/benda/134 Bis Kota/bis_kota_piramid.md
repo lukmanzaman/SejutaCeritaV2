@@ -1,0 +1,41 @@
+# Terminal Tujuan Hieroglif
+
+## Tentang Sebuah Rute dan Monumen Miniatur
+
+Bis Rute 42¾ bukanlah kendaraan yang akan Anda pamerkan kepada calon mertua. Ia lebih mirip kaleng biskuit raksasa yang pernah kalah dalam pertarungan sengit melawan waktu, gravitasi, dan setidaknya tiga pohon mangga yang tumbuh terlalu dekat dengan jalan. Warnanya, yang dulunya mungkin biru ceria, kini lebih condong ke arah “biru depresi musiman”. Setiap pagi, Barnaby Putterman menaiki monster logam yang mengi ini, bukan karena pilihan estetika, tetapi karena Rute 42¾ adalah satu-satunya jalur transportasi publik yang secara geografis mendekati Departemen Penataan Ulang Barang Kelupaan Kota Serambi, tempat ia menghabiskan delapan jam sehari untuk memastikan bahwa barang-barang yang terlupakan oleh warga kota dikategorikan dengan benar sebelum dilupakan lagi oleh departemen itu sendiri.
+
+Namun, keunikan Rute 42¾ tidak terletak pada kondisinya yang memprihatinkan atau penumpangnya yang tampak sama lelahnya dengan suspensi bis. Keunikan sejatinya adalah Halte Piramida Kecil Yang Agak Miring. Nama halte ini, harus diakui, kurang imajinatif tetapi sangat deskriptif. Sebab, persis di sebelah halte itu, terjepit di antara kedai kopi bernama "Kafeinasi Dini" dan toko fotokopi "Gandakan Segalanya (Kecuali Uang)", berdirilah sebuah piramida. Bukan piramida Giza, tentu saja. Piramida ini tingginya mungkin hanya setara rumah dua lantai sederhana, terbuat dari batu bata merah yang tampak sedikit malu berada di sana, dan, seperti namanya, agak miring ke kiri, seolah sedang mencoba menguping pembicaraan di kedai kopi.
+
+## Spekulasi di Atas Roda Berdecit
+
+Tidak ada yang benar-benar tahu mengapa piramida itu ada di sana. Atau lebih tepatnya, semua orang *merasa* tahu, tetapi tidak ada dua orang yang memiliki cerita yang sama, dan kebanyakan orang terlalu sibuk memikirkan apakah mereka ingat mematikan setrika untuk benar-benar peduli.
+
+Barnaby, dalam kapasitasnya sebagai pengamat pasif kehidupan urban, telah mengumpulkan beberapa teori selama bertahun-tahun perjalanannya:
+
+1.  **Teori Makam Firaun Lokal:** Didukung oleh Nyonya Susanti, seorang pensiunan guru sejarah yang selalu membawa tas berisi rajutan dan opini kuat. Menurutnya, piramida itu adalah makam Raden Mas Aryo Tumenggung Kertanegara VII, seorang bangsawan lokal abad ke-17 yang memiliki obsesi aneh dengan Mesir Kuno setelah membaca pamflet pariwisata yang salah cetak. "Tulangnya mungkin masih di dalam sana, Barnaby," bisiknya suatu hari, "Menunggu ditemukan oleh arkeolog yang kompeten, bukan Dinas Tata Kota."
+2.  **Teori Proyek Seni Gagal:** Diusung oleh Budi Gondrong, seorang seniman paruh waktu (dan pengangguran penuh waktu) yang sering naik bis sambil membawa kanvas kosong yang sepertinya tidak pernah terisi. "Itu jelas instalasi seni konseptual, Bung," katanya dengan yakin. "Judulnya pasti 'Keterasingan Urban dalam Struktur Geometris Prasejarah'. Gagal karena dananya dipotong di tengah jalan, makanya miring."
+3.  **Teori Portal Antar Dimensi (Versi Hemat):** Ini adalah favorit pribadi Barnaby, meskipun ia tidak pernah mengatakannya keras-keras. Ia membayangkan piramida itu sebagai gerbang menuju dimensi lain, mungkin dimensi di mana kaus kakinya yang hilang selalu ditemukan, atau di mana formulir pajak mengisi dirinya sendiri. Versi hematnya adalah karena portal ini jelas dibuat dengan anggaran terbatas, terbukti dari penggunaan batu bata merah alih-alih, katakanlah, obsidian berkilauan.
+4.  **Teori Kesalahan Birokrasi:** Ini adalah teori yang paling membosankan tetapi, mengingat ini adalah Kota Serambi, mungkin yang paling mungkin. Seseorang di Dinas Pekerjaan Umum salah membaca cetak biru untuk pembangunan pos jaga satpam dan malah membangun piramida. Ketika kesalahan disadari, semua orang terlalu malu untuk membongkarnya.
+
+Pak Suparmin, sopir bis Rute 42¾ yang wajahnya sekaku setir dan ekspresinya hanya berubah antara "netral" dan "sedikit lebih netral saat ada kemacetan", hanya mengangkat bahu ketika ditanya. "Sudah ada sebelum saya mulai nyopir di rute ini," katanya datar, sambil mengunyah roti lapis isi mentimun yang selalu sama setiap hari. "Mungkin buat nyimpen kerucut lalu lintas?"
+
+## Sebuah Penyelidikan yang Tidak Perlu
+
+Suatu Selasa pagi yang gerimis dan tidak ada bedanya dengan Selasa pagi lainnya, sesuatu yang tidak biasa terjadi. Sebuah plakat kecil berwarna perunggu muncul di salah satu sisi piramida. Barnaby, yang kebetulan duduk di dekat jendela, menyipitkan mata. Tulisannya terlalu kecil untuk dibaca dari dalam bis yang berguncang.
+
+Rasa ingin tahu, sebuah emosi langka yang biasanya hanya muncul ketika Barnaby mencoba mengingat di mana ia meletakkan kunci laci arsip barang terlupakan, mulai menggelitiknya. Hari itu, di kantor, ia tidak bisa berkonsentrasi pada tugasnya menyortir koleksi kancing baju yang tidak diklaim. Pikiran tentang plakat itu terus mengganggunya. Apa rahasia yang diungkapnya? Apakah Nyonya Susanti benar? Apakah Raden Mas Aryo Tumenggung Kertanegara VII akhirnya mendapat pengakuan?
+
+Sepulang kerja, didorong oleh kombinasi kebosanan dan gerimis yang semakin deras, Barnaby memutuskan untuk turun di Halte Piramida Kecil Yang Agak Miring. Ia mendekati struktur batu bata itu, merasa sedikit seperti Indiana Jones versi pegawai negeri sipil. Plakat itu terpasang dengan agak miring juga, seolah mengikuti gaya bangunan induknya. Barnaby membungkuk untuk membaca.
+
+Tulisannya: "PROPERTI DINAS KEBERSIHAN KOTA SERAMBI. GUDANG PENYIMPANAN SEMENTARA ALAT SAPU MODEL P-RMD-01. DILARANG BERSANDAR. (Catatan: Kalau miring, biarkan saja, fondasinya memang begitu)."
+
+Barnaby berdiri terpaku. Gudang sapu? Model P-RMD-01? Ia menatap piramida itu lagi. Bentuknya yang aneh, kemiringannya... semua karena sapu? Ia memperhatikan detail yang selama ini ia abaikan: sebuah lubang ventilasi kecil di dekat puncak, yang sekarang ia sadari berbentuk seperti gagang sapu terbalik. Dan grafiti kecil di sudut bawah yang selalu ia anggap sebagai simbol geng lokal, ternyata jika dilihat lebih dekat, adalah serangkaian angka dan huruf: SKT-SP-427B. Kode inventaris, mungkin?
+
+Tiba-tiba, teori Nyonya Susanti, Budi Gondrong, bahkan teori portal antar dimensi hematnya, terasa sangat konyol. Kebenaran, seperti yang sering terjadi di Kota Serambi, jauh lebih banal dan birokratis daripada yang bisa dibayangkan imajinasi paling liar sekalipun. Piramida itu hanyalah solusi desain yang aneh dari seorang insinyur Dinas Kebersihan yang mungkin berpikir, "Bagaimana cara menyimpan banyak sapu secara vertikal dengan biaya minimal dan sedikit sentuhan... Mesir?"
+
+Bis Rute 42¾ berikutnya datang, mengerang lebih keras dari sebelumnya. Pak Suparmin membuka pintu dengan ekspresi netralnya yang biasa. Barnaby naik, duduk di kursi langganannya, dan menatap keluar jendela saat bis menjauh dari piramida—atau lebih tepatnya, Gudang Sapu Model P-RMD-01. Ia merasa sedikit kecewa, tetapi juga lega. Setidaknya satu misteri kecil di alam semesta yang kacau ini telah terpecahkan, meskipun jawabannya melibatkan alat kebersihan rumah tangga.
+
+Saat bis berbelok, Barnaby melihat Pak Suparmin melirik ke kaca spion, lalu dengan hati-hati mengeluarkan roti lapis mentimunnya. Barnaby bertanya-tanya, apakah pilihan menu Pak Suparmin yang konsisten itu juga memiliki penjelasan birokratis yang absurd? Mungkin ada peraturan dinas transportasi tentang isi roti lapis untuk mencegah kantuk? Ia memutuskan untuk tidak bertanya. Beberapa misteri lebih baik dibiarkan tetap menjadi misteri, terutama jika jawabannya mungkin melibatkan formulir tiga rangkap.
+
+---
+**Illustration:** "A wonky, slightly leaning medium-sized red brick pyramid awkwardly sandwiched between a bustling, slightly run-down coffee shop ('Kafeinasi Dini') and a photocopy store ('Gandakan Segalanya'). A tired-looking, old city bus (Route 42¾) is pulling away from the bus stop next to the pyramid. A small, official-looking bronze plaque is visible on the pyramid's side. Rain is drizzling. The overall mood is mundane yet absurdly comical, capturing urban oddity in the style of a slightly cynical cartoon."

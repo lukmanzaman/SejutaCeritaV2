@@ -1,0 +1,48 @@
+# Manual Halaman 347
+
+## Perangkat Revolusioner dan Ambisi Sehat yang Meragukan
+
+Budi Santoso terbangun suatu Selasa pagi dengan keyakinan baru yang membara, sejenis keyakinan yang biasanya hanya dimiliki oleh orang yang baru saja menonton video motivasi berdurasi tiga menit di internet atau tidak sengaja menelan baterai jam tangan. Hari itu, Budi memutuskan, adalah hari pertama dari sisa hidupnya yang luar biasa sehat, bugar, dan mungkin sedikit bersinar dalam gelap. Katalisator perubahan drastis ini bukanlah pencerahan spiritual, melainkan kedatangan sebuah paket besar nan mengilap: NutriVortex 5000.
+
+NutriVortex 5000 bukanlah blender biasa. Menurut brosur yang dicetak di atas kertas yang terasa lebih mahal dari jas pengantin, alat ini menggunakan teknologi "Resonansi Sub-Molekuler Harmonik" untuk mengekstrak, tidak kurang dari, 110% nutrisi dari *superfood* apa pun. Angka 110% itu sempat membuat Budi mengerutkan kening selama sepersekian detik, mempertanyakan hukum dasar fisika dan matematika, sebelum akhirnya ia memutuskan bahwa itu pasti bagian dari keajaiban teknologi tinggi yang otaknya yang sederhana belum sanggup pahami. Toh, iklan di televisi menampilkan seorang pria berotot dengan senyum lebih lebar dari jalan tol yang meneguk smoothie hijau dan seketika mampu mengangkat kulkas dua pintu dengan satu jari kelingking. Bukti yang cukup kuat, pikir Budi.
+
+Ambisi pertama Budi adalah menciptakan "Smoothie Fajar Keabadian", resep eksklusif dari lampiran brosur yang melibatkan bahan-bahan yang terdengar lebih seperti inventaris toko penyihir daripada daftar belanjaan: Kale ungu dari lereng gunung mistis (yang, secara kebetulan, ia temukan dijual dengan diskon besar di lapak Pak Eko, pensiunan ahli botani nyentrik di ujung gang), sejumput "Debu Bintang Neutron" (yang mencurigakan mirip gula batu ditumbuk halus dan diberi pewarna perak), dan tiga tetes embun pagi yang dikumpulkan dari daun teratai saat bulan purnama (Budi menggantinya dengan air keran biasa karena pagi itu mendung dan dia malas bangun pagi).
+
+## Eksperimen Dimulai dan Tetangga yang Skeptis
+
+Dengan antusiasme seorang ilmuwan gila yang baru saja menemukan cara mengubah timah menjadi keju, Budi memasukkan semua bahan ke dalam tabung NutriVortex 5000 yang berkilauan. Ia menekan tombol bertuliskan "Optimalisasi Nutrisi Maksimal". Blender itu tidak sekadar berputar; ia berdengung dengan nada rendah yang menggetarkan plombir gigi Budi, lalu meningkat menjadi raungan supersonik yang membuat foto-foto di dinding bergetar gugup. Lampu indikatornya berkedip-kedip dengan pola yang rumit, seolah sedang mengirimkan pesan rahasia dalam kode Morse ke galaksi lain.
+
+Hasilnya bukanlah smoothie hijau segar seperti di iklan. Yang keluar dari NutriVortex 5000 adalah kepulan kabut hijau pekat yang berbau seperti kaus kaki basah dicampur aroma lavender. Kabut itu dengan cepat memenuhi dapur, merayap keluar jendela, dan menyelimuti taman kecil Bu Retno, tetangga sebelah yang terkenal memiliki tingkat kesabaran setipis kertas tisu dan hidung sepeka radar militer. Beberapa menit kemudian, terdengar suara bersin beruntun yang memecah kesunyian pagi. Itu Mochi, kucing Persia kesayangan Bu Retno, yang kini duduk di ambang jendela Bu Retno dengan mata berair dan ekspresi sangat terhina.
+
+"Budi!" Suara Bu Retno melengking dari balik pagar. "Asap apa lagi yang kau buat sekarang? Kucingku bersin tanpa henti! Baunya seperti kubis busuk yang mencoba menjadi parfum!"
+
+"Ini bukan asap, Bu Retno!" balas Budi, sambil mengipasi kabut dengan tutup panci. "Ini... ini adalah aura detoksifikasi! NutriVortex 5000 sedang membersihkan energi negatif di lingkungan kita! Mungkin Mochi alergi terhadap kesehatan!" Budi sendiri tidak yakin dengan penjelasannya, tapi kedengarannya cukup ilmiah di telinganya. Bu Retno hanya mendengus tidak percaya dan membanting jendelanya.
+
+Tidak gentar, Budi mencoba resep kedua: "Ledakan Energi Goji Himalaya" (Goji Berry ia beli dari toko kelontong yang sama tempat ia membeli "Debu Bintang Neutron"). Kali ini, NutriVortex 5000 bereaksi lebih dramatis. Ia bergetar begitu hebat hingga berjalan sendiri di atas meja dapur seperti penari robot yang sedang kesurupan, sebelum akhirnya mengeluarkan suara *PLOP* keras dan memuntahkan sebongkah jeli oranye terang. Jeli itu jatuh ke lantai, memantul setinggi pinggang, menabrak dinding, dan kembali memantul sebelum akhirnya mendarat dengan lengket di atas tumpukan koran bekas. Budi memungut jeli itu. Kenyal, aneh, dan berbau samar seperti jeruk keprok yang sudah menyerah pada hidup. "Luar biasa!" gumamnya. "Energi murni yang dipadatkan! Mungkin ini bisa jadi pengganti bola bekel."
+
+Sementara Budi sibuk mengagumi produk sampingan dapurnya yang semakin aneh, ia juga mencoba alat lain dari paket promosi: QuantumToaster 7, pemanggang roti yang konon menggunakan "fluktuasi kuantum" untuk menghasilkan tingkat kerenyahan sempurna. Roti pertama yang dimasukkannya menghilang begitu saja saat tombol ditekan. Budi panik sejenak, mengira alat itu adalah portal mini ke dimensi lain. Lima detik kemudian, roti itu muncul kembali di atas pemanggang, sedikit hangus di satu sisi, terasa seperti gabus, dan secara misterius menempel di langit-langit dapur saat Budi mencoba mengangkatnya. Ini menjadi misteri tambahan yang membuat Budi semakin yakin bahwa ia berada di puncak revolusi kuliner pribadi.
+
+## Pencerahan di Halaman Tiga Ratus Empat Puluh Tujuh
+
+Beberapa hari berlalu. Budi tidak merasa lebih sehat, tapi koleksi benda-benda aneh di dapurnya bertambah: kabut hijau sesekali masih muncul, persediaan jeli oranye memantul menumpuk di toples, dan langit-langit dapurnya kini dihiasi beberapa bekas roti panggang yang membandel. Bu Retno semakin sering mengomel, terutama setelah menemukan serpihan kale ungu misterius menyangkut di antena televisinya. Mochi si kucing kini memakai masker debu miniatur yang dijahitkan Bu Retno.
+
+Merasa frustrasi karena belum juga bisa mengangkat kulkas dengan kelingkingnya, Budi akhirnya memutuskan untuk melakukan hal yang paling tidak terpikirkan oleh pengguna gadget modern: membaca buku manual. Manual NutriVortex 5000 setebal novel perang Rusia, penuh dengan diagram rumit dan peringatan keselamatan dalam berbagai bahasa yang bahkan tidak Budi ketahui ada. Di halaman 347, di bagian paling bawah, tercetak dengan font ukuran mikroskopis, terdapat sebuah catatan kaki:
+
+*"Peringatan: Teknologi Resonansi Sub-Molekuler Harmonik (istilah marketing untuk 'getaran super kencang') dapat menyebabkan reaksi tak terduga pada produk nabati hasil rekayasa genetika eksperimental atau flora dengan struktur sel atipikal. Tidak disarankan untuk digunakan pada varietas kale ungu hasil persilangan laboratorium swasta atau buah beri yang dibeli dari sumber tidak terverifikasi yang menjanjikan 'kekuatan kosmik'. Efek samping mungkin termasuk: produksi kabut aerosol non-toksik namun berbau menyengat, polimerisasi spontan menjadi gel semi-padat dengan elastisitas tinggi, atau dalam kasus ekstrem, teleportasi singkat objek terdekat (lihat kasus QuantumToaster 7, halaman 512)."*
+
+Budi terdiam. Kale ungu dari Pak Eko. Goji Berry dari toko kelontong "Sumber Kosmik". Jadi, bukan NutriVortex 5000 yang ajaib, tapi bahan-bahannya yang memang aneh? Dan "Resonansi Sub-Molekuler" hanyalah cara keren untuk mengatakan "blender ini getarannya minta ampun"? Dan QuantumToaster 7... entah bagaimana terhubung?
+
+Dia menelepon *hotline* layanan pelanggan. Setelah melewati labirin menu otomatis yang tampaknya dirancang untuk menguji kewarasan penelepon, ia akhirnya terhubung dengan seorang operator bernama Agus yang terdengar sangat bosan.
+
+"Ya, Pak," kata Agus tanpa antusiasme, setelah Budi menjelaskan masalah kabut hijau dan jeli memantul. "Itu biasa terjadi kalau pakai kale ungu eksperimental Pak Eko. Kami sudah dapat beberapa laporan. Sarannya sih, coba ditumis saja, Pak. Lebih aman. Soal jeli, coba dipakai buat tambal ban sepeda, katanya lumayan."
+
+## Kembali ke Dasar (dan Nasi Uduk)
+
+Pencerahan itu menghantam Budi seperti sebongkah jeli oranye yang memantul. Dia telah menjadi korban marketing bombastis dan obsesinya sendiri terhadap jalan pintas menuju kesehatan. Tidak ada keajaiban dalam blender atau pemanggang roti itu; yang ada hanyalah fisika dasar yang dikemas ulang dengan istilah keren dan sayuran hasil eksperimen pensiunan botani yang sedikit terlalu bersemangat.
+
+Hari berikutnya, Budi menyimpan NutriVortex 5000 dan QuantumToaster 7 di gudang. Dia pergi ke warung langganannya dan memesan nasi uduk komplet dengan semur jengkol. Rasanya luar biasa normal dan memuaskan. Dia merasa jauh lebih baik.
+
+NutriVortex 5000 kadang masih berguna untuk mengaduk cat tembok saat Budi iseng memperbaiki rumah. Jeli oranye ternyata memang lumayan untuk menambal ban sepeda tuanya. Dan kale ungu Pak Eko? Ternyata lezat sekali jika ditumis dengan bawang putih dan sedikit terasi, seperti saran Agus dari *hotline*. Bu Retno bahkan meminta resepnya, dan Mochi akhirnya bisa melepas maskernya. Langit-langit dapur Budi masih menyisakan beberapa noda roti bakar, sebagai pengingat abadi akan ambisi sehatnya yang berakhir sedikit... lengket.
+
+---
+**Illustration:** "A slightly frazzled man in a kitchen apron staring bewilderedly at a high-tech blender (NutriVortex 5000) that is emitting thick green fog engulfing a terrified Persian cat wearing a tiny dust mask. On the counter nearby, an orange jelly blob is bouncing energetically next to a toaster (QuantumToaster 7) with a slice of toast stuck to the ceiling above it. The scene is chaotic yet brightly lit, cartoonishly absurd."

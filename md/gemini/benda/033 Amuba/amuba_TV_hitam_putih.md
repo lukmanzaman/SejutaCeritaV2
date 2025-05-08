@@ -1,0 +1,54 @@
+# Piksel Primitif Penghuni Pagi
+
+## Mengenai Kepunahan Warna dan Kegigihan Monokrom
+
+Bambang Purnomo adalah seorang pria yang berpegang teguh pada prinsip-prinsip tertentu, salah satunya adalah bahwa dunia menjadi jauh lebih rumit—dan terus terang, norak—sejak penemuan warna. Baginya, puncak peradaban visual manusia tercapai sekitar tahun 1968, tepat sebelum technicolor merajalela seperti jamur di musim hujan yang terlalu antusias. Itulah sebabnya, di sudut ruang tamunya yang remang-remang, bertengger dengan agung sebuah televisi tabung hitam putih bermerek "Lodestar Lumina", yang ia panggil dengan penuh kasih sayang, "Si Kelabu".
+
+Si Kelabu bukanlah sekadar alat elektronik bagi Bambang; ia adalah portal menuju masa lalu yang lebih sederhana, sebuah jendela ke dunia di mana bayangan abu-abu sudah cukup untuk menceritakan segalanya. Ia merawat Si Kelabu melebihi ia merawat tanaman hiasnya (yang cenderung mati karena Bambang lupa bahwa fotosintesis, tidak seperti nostalgia, memerlukan cahaya matahari sungguhan) atau bahkan hubungan sosialnya (yang, sejujurnya, juga agak layu). Bambang bekerja paruh waktu sebagai penjaga arsip di bagian paleontologi invertebrata mikroskopis di museum sejarah alam kota, sebuah pekerjaan yang memberinya banyak waktu untuk merenungkan misteri kehidupan bersel tunggal dan sedikit sekali interaksi dengan makhluk bersel banyak.
+
+Kehidupan monokrom Bambang yang tenang mulai terusik pada suatu Selasa pagi yang tidak istimewa, ketika Profesor Sutjipto, tetangga sebelahnya yang merupakan ahli biologi molekuler dengan kecenderungan pelupa tingkat olimpiade, memberinya sebuah botol kecil berisi cairan keruh. "Ini, Bambang," kata Profesor Sutjipto, sambil menyerahkan botol itu dengan gerakan tangan yang menyiratkan penemuan ilmiah besar, "Pupuk organik super konsentrat hasil riset terbaru! Pakai sedikit saja untuk tanamanmu." Bambang, yang tanamannya sudah menyerah pada takdir, hanya mengangguk sopan dan meletakkan botol itu di meja kecil dekat Si Kelabu, berniat membuangnya nanti tapi kemudian, seperti biasa, lupa.
+
+## Sebuah Organisme yang Mungkin Hanya Ingin Berenang Tenang
+
+Malam itu, sesuatu yang aneh terjadi. Saat Bambang sedang menikmati siaran ulang serial detektif klasik tahun 60-an—di mana setiap penjahat tampak mencurigakan karena pencahayaan yang dramatis, bukan karena bukti—layar Si Kelabu mulai berkedip tak menentu. Bukan sekadar gangguan sinyal biasa yang sesekali menghiasi layar tuanya seperti bintik kosmik, tapi pola-pola acak titik-titik terang dan gelap yang bergerak seperti… yah, seperti sesuatu yang sangat kecil dan sangat bingung.
+
+"Ah, tabung gambarmu mulai lelah, ya, Kelabu tua?" gumam Bambang, menepuk-nepuk sisi TV dengan sayang. Ia mencoba menyetel ulang antena—sebuah ritual kuno yang melibatkan banyak posisi akrobatik dan umpatan pelan—tanpa hasil. Pola aneh itu terus menari-nari, mengabaikan plot detektif yang semakin menegangkan.
+
+Frustrasi, Bambang mematikan Si Kelabu dan memutuskan untuk melakukan sesuatu yang produktif, yang dalam kamusnya berarti mengeluarkan mikroskop mainan murah yang ia beli di obralan toko hobi. Ia ingat botol 'pupuk' dari Profesor Sutjipto. Penasaran, ia mengambil setetes cairan keruh itu, meletakkannya di kaca preparat, dan mengintip melalui lensa. Di bawah cahaya lampu meja yang redup, ia melihat gumpalan-gumpalan kecil tembus pandang bergerak lamban, mengubah bentuk sesuka hati. Amuba. Makhluk-makhluk prasejarah yang membosankan dari pekerjaannya.
+
+Sambil menghela napas, ia kembali menyalakan Si Kelabu, masih berharap siaran detektifnya kembali normal. Anehnya, saat ia secara bersamaan melihat ke mikroskop dan layar TV, pola titik-titik di Si Kelabu tampak... merespons? Ketika gumpalan amuba di bawah mikroskop bergerak ke kiri, sekelompok piksel di layar tampak berdenyut di sisi yang sama. Ketika amuba itu meregang, pola di layar menjadi lebih kompleks.
+
+"Tidak mungkin," bisik Bambang. Tapi semakin ia amati, semakin ia yakin. Ada hubungan. Entah bagaimana, makhluk mikroskopis di botol Profesor Sutjipto itu berkomunikasi melalui televisi hitam putih kesayangannya. Ini bukan pupuk. Ini sesuatu yang jauh lebih... signifikan.
+
+## Ketika Frekuensi Radio Bertemu Protoplasma
+
+Hari-hari berikutnya, Bambang terobsesi. Ia menamai 'entitas' di dalam TV itu "Proto". Ia menghabiskan waktu berjam-jam duduk di depan Si Kelabu, satu mata di layar, satu mata (secara bergantian, tentu saja) di lensa mikroskop. Ia mulai mencoba 'berbicara' pada Proto, bukan dengan kata-kata, tapi dengan menggerakkan lampu meja, mengubah suhu ruangan, atau mengetuk-ngetuk botol sampel. Setiap kali ia melakukan sesuatu, pola piksel di Si Kelabu berubah, dan amuba di bawah mikroskop (yang ia yakini sebagai representasi fisik Proto) juga tampak bereaksi.
+
+Tentu saja, penjelasannya mungkin jauh lebih sederhana. Mungkin medan elektromagnetik dari tabung katoda Si Kelabu yang sudah uzur mempengaruhi gerakan organisme sederhana itu. Mungkin getaran dari ketukan Bambang membuat air di preparat bergoyang. Mungkin mikroskop mainan murahan itu sendiri rentan terhadap interferensi listrik dari TV. Atau mungkin, dan ini yang paling mungkin, Bambang Purnomo hanya terlalu banyak menghabiskan waktu sendirian dengan televisi tua dan imajinasinya.
+
+Tapi Bambang menolak penjelasan rasional. Baginya, Proto adalah kecerdasan kuno, mungkin alien, yang terperangkap dalam dimensi frekuensi rendah Si Kelabu, dan amuba itu adalah semacam avatar biologisnya. Ia mulai mencatat 'percakapan' mereka dalam buku catatan tebal, menggambar pola-pola piksel dan menginterpretasikannya sebagai pesan kosmik tentang hakikat keberadaan atau resep sup kacang polong yang lebih enak (interpretasinya cenderung bervariasi tergantung suasana hatinya).
+
+Ia mencoba menunjukkan penemuannya pada petugas pengantar pizza. Petugas itu, seorang remaja bernama Dodi yang lebih tertarik pada notifikasi ponselnya, hanya mengangguk sopan sambil perlahan mundur ke pintu, menggumamkan sesuatu tentang "sinyal buruk di daerah sini". Upaya Bambang untuk menjelaskan pada petugas sensus berakhir dengan petugas itu menandai kolom "Tidak Ada Penghuni Lain yang Terlihat" dengan sedikit terlalu tegas.
+
+Ada satu detail kecil yang luput dari perhatian Bambang dalam obsesinya: remote control universal aneh yang ia gunakan untuk Si Kelabu. Remote itu adalah hasil barter di pasar loak, penuh tombol misterius yang sebagian besar tidak berfungsi, kecuali tombol power dan volume yang kadang perlu ditekan dengan kekuatan seismik. Salah satu tombol 'mati' itu, ketika tidak sengaja tertekan dalam antusiasme Bambang saat 'berkomunikasi' dengan Proto, ternyata memancarkan frekuensi aneh yang kadang membuat layar Si Kelabu berkedip lebih intens. Ini adalah umpan palsu yang sempurna; fokus Bambang tertuju pada amuba, sementara remote itu diam-diam menyumbang pada kekacauan visual.
+
+## Dialog Sunyi dengan Titik-titik Bergerak
+
+Puncaknya terjadi pada suatu malam Sabtu. Bambang yakin Proto mengirimkan pesan darurat. Pola piksel di Si Kelabu berputar-putar liar, lebih kacau dari biasanya. Amuba di bawah mikroskop tampak berputar panik (atau mungkin hanya tersapu arus mikro akibat Bambang tak sengaja menyenggol meja). "Dia ingin bebas!" seru Bambang pada ruangan kosong. "Aku harus membantunya keluar dari penjara elektronik ini!"
+
+Dengan tekad seorang pembebas dunia (atau setidaknya, pembebas protoplasma), Bambang meraih obeng. Ia mulai membongkar bagian belakang Si Kelabu, mengabaikan bau ozon yang menyengat dan suara mendesis samar dari dalam. Ia mencabut kabel-kabel secara acak, menarik papan sirkuit dengan semangat revolusioner. Tiba-tiba, terdengar suara letupan keras, diikuti percikan api biru kehijauan dan kepulan asap berbau komponen terbakar. Si Kelabu terdiam. Layarnya gelap total. Proto telah... pergi? Atau hanya sirkuitnya yang menyerah pada penyiksaan?
+
+Keributan itu mengundang Profesor Sutjipto, yang kebetulan sedang berjalan-jalan malam sambil merenungkan misteri lipatan protein. Ia masuk tanpa mengetuk (salah satu kebiasaannya yang lain) dan mendapati Bambang berdiri terpaku di depan bangkai TV-nya, dikelilingi asap dan puing-puing elektronik. Mata Profesor Sutjipto menyapu ruangan, berhenti pada botol sampel di meja, mikroskop mainan, dan remote control aneh yang tergeletak di lantai.
+
+"Bambang," kata Profesor Sutjipto pelan, setelah hening sejenak yang terasa seperti keabadian geologis. "Itu bukan pupuk super. Aku salah ambil botol waktu itu. Itu hanya sampel air dari kolam belakang laboratorium yang kuambil untuk demo kelas tentang mikroorganisme. Isinya cuma *Amoeba proteus* biasa." Ia mengambil remote control itu. "Dan remote ini... model lama yang terkenal suka menginterferensi tabung gambar CRT kalau ada tombol yang korslet. Mungkin itu sebabnya TV-mu bertingkah aneh."
+
+## Epilog Kelabu Sang Elektron
+
+Tidak ada Proto. Tidak ada entitas kuno. Tidak ada komunikasi kosmik. Hanya seorang pria kesepian, televisi tua yang sekarat, amuba yang kebetulan berenang di tempat yang salah pada waktu yang salah, dan remote control yang rusak. Penjelasan Profesor Sutjipto begitu membosankan, begitu... biasa. Absurditas situasi itu mendadak runtuh di bawah beban realitas yang mengecewakan.
+
+Bambang menatap Si Kelabu yang kini benar-benar mati. Kemudian pada mikroskop mainannya. Kemudian pada Profesor Sutjipto. Ia tidak marah, hanya merasa sedikit kosong, seperti saluran TV yang tidak dapat sinyal.
+
+Minggu berikutnya, Bambang membeli televisi baru. Sebuah model hitam putih bekas dari toko barang antik, tentu saja. Ia membuang botol sampel air kolam itu ke tempat sampah daur ulang (setelah ragu sejenak, bertanya-tanya apakah amuba bisa didaur ulang). Namun, ia menyimpan mikroskop mainannya. Kadang-kadang, di malam yang sunyi, ia akan mengambil sejumput debu dari rak buku, meletakkannya di bawah lensa, dan mengamati partikel-partikel tak berbentuk itu menari dalam cahaya lampu. Hanya untuk memastikan. Kau tidak pernah tahu, bukan? Mungkin debu juga punya sesuatu untuk dikatakan.
+
+---
+**Illustration:** "A middle-aged man with messy hair (Bambang) looking utterly confused, standing amidst the smoking wreckage of an old black-and-white TV set. Next to the TV is a cheap toy microscope with a slide, and a spilled bottle of murky water with tiny amoeba shapes faintly visible. An old, overly complicated remote control lies sparking faintly on the floor. The overall mood is absurdly anticlimactic and slightly pathetic, rendered in a quirky, cartoonish style with exaggerated details, emphasizing the monochrome setting suddenly disrupted by colorful sparks and smoke."

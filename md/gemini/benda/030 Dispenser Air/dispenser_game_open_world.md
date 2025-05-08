@@ -1,0 +1,34 @@
+# Hidrasi Tingkat Lanjut Atau Sekadar Kekacauan
+
+## Sebuah Mesin Air Minum Dengan Ambisi Berlebih
+
+Kantor Divisi Pengembangan Produk PT. Gemilang Nusantara Baru Sejahtera Sentosa (nama yang dipilih oleh komite yang jelas dibayar per kata) baru-baru ini menyambut anggota tim baru. Bukan seorang analis pasar junior atau ahli efisiensi rantai pasokan, melainkan sebuah dispenser air. Tapi ini bukan dispenser air biasa yang hanya duduk di sudut, bergumam pelan, dan sesekali meneteskan air ke karpet murahan. Oh, tidak. Ini adalah HydroLux Series 7 Quantum Quencher™ – sebuah nama yang terdengar lebih cocok untuk kapal perusak antarplanet daripada alat pemuas dahaga di lantai tiga gedung perkantoran yang agak bau apak.
+
+Agus Salim, seorang pria yang kariernya terdefinisi oleh kemampuannya mengisi formulir dalam tiga salinan tanpa menumpahkan kopi, ditugaskan sebagai "Manajer Operasional Hidrasi Strategis" untuk Quantum Quencher™ tersebut. Sebuah jabatan yang terdengar penting, tetapi pada dasarnya berarti dialah yang harus mengganti galon dan memastikan tidak ada yang mencoba menyeduh mi instan langsung dari keran air panasnya. Tugas yang tampak sederhana, sampai ia mencoba mengambil segelas air pertamanya.
+
+Quantum Quencher™ tidak memiliki tombol tekan sederhana. Ia memiliki layar sentuh kapasitif dengan resolusi tinggi, pemindai retina (untuk "keamanan hidrasi tingkat lanjut," menurut brosur), dan sistem menu yang tampaknya dirancang oleh seseorang yang percaya bahwa mengambil air harus serumit meluncurkan satelit cuaca. Setelah proses otentikasi multi-faktor yang melibatkan pemindaian retina, sidik jari, dan menjawab tiga pertanyaan keamanan tentang ibu kota negara bagian Wyoming, Agus akhirnya sampai pada menu utama: "Pilih Profil Hidrasi Anda." Pilihannya berkisar dari "Optimalisasi Kognitif Siang Hari" hingga "Rehidrasi Pasca Rapat Anggaran yang Melelahkan." Agus, yang hanya ingin segelas air dingin biasa, merasa sedikit kewalahan.
+
+## Bug atau Fitur Tersembunyi
+
+Masalah sebenarnya dimulai pada hari kedua. Ketika Sandra dari bagian Akuntansi mencoba opsi "Kesegaran Mata Air Pegunungan Alpen", dispenser itu malah mengeluarkan secangkir kecil kaldu ayam hangat. Bukan kaldu ayam yang enak, tapi jenis kaldu ayam instan yang rasanya lebih mirip air cucian kaus kaki yang diberi sedikit garam. Sandra menatap Agus dengan pandangan yang menyiratkan bahwa Agus secara pribadi bertanggung jawab atas penghinaan kuliner ini.
+
+Hari berikutnya, Budi dari IT mencoba "Hidrasi Elektrolit Atletik". Quantum Quencher™ mengeluarkan bunyi *ding* ceria, layaknya sebuah *quest* baru diterima dalam permainan video, lalu mencetak selembar kertas berisi teka-teki silang yang setengah terisi dan kupon diskon 10% untuk toko ban bekas di pinggir kota.
+
+Agus, sebagai Manajer Operasional Hidrasi Strategis, merasa bertanggung jawab. Ia menghabiskan waktu istirahat makan siangnya membaca manual Quantum Quencher™ setebal 400 halaman. Manual itu ditulis dalam bahasa teknis yang begitu padat dan membingungkan, seolah-olah diterjemahkan dari bahasa alien melalui tiga lapisan Google Translate, lalu diedit oleh pengacara yang dibayar per klausul ambigu. Ada bab-bab tentang "Algoritma Distribusi Molekul H2O Berbasis AI", "Protokol Sanitasi Fotonik Ultraviolet", dan "Manajemen Inventaris Cairan Non-Standar Opsional". Bagian terakhir ini menarik perhatian Agus.
+
+"Cairan Non-Standar Opsional?" gumamnya. Manual itu menjelaskan bahwa unit tertentu mungkin, dalam kondisi yang sangat spesifik dan kemungkinan besar tidak disengaja, terhubung ke "server eksternal penyedia konten dinamis" untuk "pengalaman pengguna yang diperkaya". Agus tidak tahu apa artinya itu, tapi kedengarannya tidak bagus. Ia juga menemukan catatan kaki kecil di halaman 378 yang menyebutkan potensi "interferensi silang data" jika dispenser ditempatkan terlalu dekat dengan router Wi-Fi yang menjalankan "protokol jaringan beta non-konvensional". Kebetulan, Quantum Quencher™ diletakkan tepat di sebelah router Wi-Fi kantor yang baru saja di-upgrade oleh Budi IT dengan firmware *open-source* eksperimental yang ia temukan di forum internet yang meragukan.
+
+## Mode Petualangan Perkantoran
+
+Situasi memuncak ketika Pak Suryo, kepala divisi yang terkenal galak, mencoba mengambil air panas untuk teh paginya. Quantum Quencher™ malah mengeluarkan suara terompet kemenangan yang menggelegar, menampilkan grafis "LEVEL UP!" di layarnya, dan menembakkan segenggam *confetti* berwarna-warni ke wajah Pak Suryo. Keheningan yang menyusul begitu pekat sehingga Agus bisa mendengar detak jantungnya sendiri dan suara samar *ambient music* bergaya fantasi abad pertengahan yang entah berasal dari mana.
+
+Agus mulai curiga. Bunyi *ding* saat Budi gagal mendapatkan air. Grafis *Level Up* Pak Suryo. Kupon diskon sebagai *loot drop*. Kaldu ayam sebagai... *potion* regenerasi stamina yang gagal? Ini semua terasa tidak asing. Terlalu mirip dengan "Chronicles of Everquench", sebuah game *open world fantasy* daring yang sedang populer di kalangan staf junior – sebuah game yang server betanya, menurut rumor yang didengar Agus di ruang istirahat, kebetulan *di-hosting* pada salah satu server cadangan di ruang IT, tepat di balik dinding tempat Quantum Quencher™ berada.
+
+"Jangan-jangan..." pikir Agus ngeri. "Jangan-jangan dispenser ini tidak rusak. Jangan-jangan dispenser ini sedang menjalankan *quest line*?"
+
+Hipotesis gilanya terbukti benar ketika ia tanpa sengaja menumpahkan kopi di dekat dispenser. Mesin itu langsung berdengung, layarnya menampilkan peta mini kantor dengan ikon tanda seru berkedip di atas mesin fotokopi yang terkenal sering macet. Sebuah *pop-up message* muncul: "QUEST BARU: Ancaman Kertas Kusut! Kalahkan Entitas Penyumbat Kertas Tingkat 5 untuk mengembalikan aliran sumber daya vital (dan mungkin mendapatkan air dingin). Terima Quest (Y/N)?"
+
+Agus menatap layar, lalu ke mesin fotokopi yang tampak mengancam di seberang ruangan. Ia melihat rekan-rekannya yang mulai tampak kehausan dan putus asa. Dengan helaan napas panjang, seorang Manajer Operasional Hidrasi Strategis melakukan apa yang harus ia lakukan. Ia menekan tombol virtual 'Y'. Petualangan di dunia perkantoran yang absurd baru saja dimulai. Ia hanya berharap *reward*-nya setidaknya segelas air dingin yang layak. Mungkin sedikit es batu, jika sistem *loot*-nya sedang murah hati.
+
+---
+**Illustration:** "An overly complex, gleaming chrome water dispenser with a high-res touchscreen displaying fantasy game graphics like 'LEVEL UP!' and a quest log. Around it, bewildered office workers look on as the dispenser ejects confetti onto a stern-looking boss, while another worker holds up a cup receiving lukewarm chicken broth instead of water. In the background, a router with antennas glows ominously. The style is bright, chaotic, and slightly cartoonish."

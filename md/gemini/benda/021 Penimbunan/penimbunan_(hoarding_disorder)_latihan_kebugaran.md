@@ -1,0 +1,36 @@
+# Ekspedisi Kebugaran Melintasi Pegunungan Majalah Bekas
+
+## Sebuah Ekosistem dalam Ruangan
+
+Rumah Broto Susetyo bukanlah sekadar rumah. Itu adalah monumen bergerak lambat untuk entropi, sebuah arsip tiga dimensi dari segala hal yang pernah dianggap "mungkin berguna suatu saat nanti". Secara teknis, ada dinding dan atap, tetapi fungsinya lebih sebagai penahan teoretis agar isinya tidak tumpah ruah ke halaman tetangga—sebuah tugas yang semakin hari semakin mendekati kemustahilan fisika. Lorong-lorongnya adalah ngarai sempit yang diapit oleh tebing curam tumpukan majalah *Tempo* edisi 1987 dan kardus-kardus misterius berlabel "Lain-lain", sebuah kategori yang mencakup segala sesuatu mulai dari onderdil radio transistor hingga koleksi tutup botol limun yang mengesankan.
+
+Di tengah ekosistem yang nyaris tak tertembus ini, hiduplah Broto Susetyo sendiri. Seorang pria berusia akhir lima puluhan dengan rambut yang menipis di bagian depan tetapi mengompensasinya dengan antusiasme berlebih di bagian belakang, menyerupai semak belukar yang menolak menyerah pada kekeringan. Yang paling membingungkan tentang Broto bukanlah habitatnya yang menyerupai gudang logistik yang mengalami serangan panik, melainkan dedikasinya yang fanatik pada kebugaran fisik. Setiap pagi, tepat pukul 06:17—karena 06:15 terlalu umum dan 06:20 menunjukkan kurangnya disiplin—Broto memulai rutinitas olahraganya.
+
+## Olimpiade Miniatur di Antara Puing Peradaban
+
+Rutinitas ini bukanlah jenis latihan yang akan Anda temukan di majalah kesehatan berkilauan atau direkomendasikan oleh instruktur gym berotot bisep seukuran melon. Ini adalah koreografi bertahan hidup yang dirancang khusus untuk medan rumahnya. Pemanasan dimulai dengan "Lompat Rintang Koran Tempo", di mana Broto dengan gesit melompati tumpukan koran setinggi lutut yang memblokir akses ke dapur. Tekniknya sempurna: lutut ditekuk, pendaratan ringan di satu-satunya ubin lantai yang terlihat, diikuti dengan helaan napas puas seolah baru saja memecahkan rekor dunia.
+
+Selanjutnya adalah sesi angkat beban. "Beban" di sini bukanlah barbel krom mengkilap, melainkan sepasang setrika arang era kolonial yang masing-masing memiliki berat setara dengan anak anjing jenis St. Bernard yang kurang gizi. Broto mengangkatnya dengan geraman terkonsentrasi, otot-otot lengannya yang kurus bergetar hebat. "Untuk trisep," gumamnya pada seekor cicak yang kebetulan lewat, yang tampaknya tidak terkesan. "Dan untuk memastikan mekanisme pembuka arangnya tidak macet." Ternyata, latihan ini memiliki fungsi ganda: membangun otot dan pemeliharaan barang antik.
+
+Menu latihan berlanjut dengan *sprint* di "Lintasan Lorong Maut". Ini adalah koridor selebar bahu yang menghubungkan ruang tamu (atau apa yang dulunya ruang tamu) dengan kamar mandi. Broto berlari bolak-balik di lorong ini secepat kilat, menyerupai hamster hiperaktif dalam pipa PVC, sambil berhati-hati agar tidak menyenggol menara rapuh kaleng biskuit Khong Guan kosong yang menjulang di salah satu sisi. Kecepatan adalah kunci, katanya, "Agar sirkulasi udara di lorong ini tetap terjaga. Mencegah jamur." Lagi-lagi, kebugaran dengan manfaat praktis—setidaknya dalam logika Broto.
+
+Sesi ditutup dengan yoga. Bukan di atas matras empuk, tentu saja. Broto melakukan pose *Downward-Facing Dog* di atas gunungan pakaian yang belum dicuci selama—berdasarkan analisis stratigrafi debu—sekitar enam bulan. Menjaga keseimbangan di permukaan yang tidak stabil ini, menurutnya, "Melatih otot inti dan kesabaran." Terutama kesabaran saat kaus kaki bau tak dikenal menempel di hidungnya.
+
+## Filosofi Kebugaran Kardus
+
+Ketika seorang petugas sensus yang malang (dan kemudian membutuhkan terapi) berhasil menavigasi labirin rumah Broto dan bertanya mengapa ia melakukan semua ini, jawaban Broto sederhana namun membingungkan. "Ini bukan sekadar olahraga," jelasnya, sambil menepuk-nepuk tumpukan katalog Quelle tahun 1992 seolah itu adalah hewan peliharaan yang setia. "Ini adalah simbiosis. Saya menjaga tubuh saya tetap bugar, dan sebagai gantinya, saya bisa terus merawat... ini semua." Ia menggerakkan tangannya ke sekeliling ruangan, mencakup tumpukan botol Yakult kosong, koleksi remote TV tanpa pasangan, dan sebuah mesin jahit Singer yang mungkin terakhir kali berfungsi saat Ratu Wilhelmina masih remaja.
+
+Petugas sensus, yang saat itu sedang mencoba melepaskan kakinya dari jeratan kabel telepon model putar, hanya bisa mengangguk pelan, otaknya berusaha memproses konsep "merawat" tumpukan barang dengan cara melompatinya atau mengangkat setrika di sebelahnya.
+
+Ternyata, bagi Broto, setiap barang di rumahnya adalah bagian dari program kebugarannya. Tumpukan majalah bukan hanya penghalang, tapi juga "alat pengukur kelincahan". Setrika tua bukan sekadar besi berat, tapi "monitor kekuatan fungsional". Lorong sempit adalah "simulator ruang terbatas untuk melatih kewaspadaan spasial". Rumahnya bukanlah gudang, melainkan *gym* paling personal dan paling tidak higienis di dunia.
+
+## Menuju Puncak Prestasi (yang Agak Berdebu)
+
+Ada rumor samar—yang kemungkinan besar berasal dari Broto sendiri saat berbicara pada tumpukan kaset Betamax—bahwa ia sedang berlatih untuk sebuah kompetisi besar. Bukan maraton atau triathlon, melainkan sesuatu yang jauh lebih prestisius dalam dunianya: "Kejuaraan Dunia Penataan Ulang Barang Secara Ergonomis dalam Kondisi Gravitasi Normal". Sebuah ajang yang, sejauh penelusuran di internet (menggunakan modem *dial-up* tua yang juga bagian dari 'koleksi'), tampaknya hanya ada dalam ekosistem mental Broto.
+
+Targetnya ambisius: mampu memindahkan tumpukan ensiklopedia Britannica dari sudut ruang makan ke atas lemari dapur tanpa meruntuhkan struktur kardus di sekitarnya, sambil mempertahankan detak jantung di bawah 120 bpm. Ini membutuhkan kombinasi kekuatan, kelincahan, keseimbangan, dan kemampuan unik untuk melihat nilai intrinsik dalam segala hal, termasuk pembungkus permen karet bekas.
+
+Jadi, setiap pagi, saat matahari mengintip malu-malu melalui jendela yang tertutup lapisan debu tebal, Ekspedisi Kebugaran Melintasi Pegunungan Majalah Bekas dimulai lagi. Broto Susetyo, sang atlet penimbunan, terus berlatih, melompat, mengangkat, dan berlari, bukan hanya untuk kesehatan, tetapi untuk menjaga keharmonisan unik antara dirinya dan alam semesta pribadinya yang terbuat dari barang-barang bekas. Apakah dia sehat? Secara fisik, mungkin. Secara mental? Pertanyaan itu sama relevannya dengan menanyakan apakah tumpukan koran tahun 80-an itu punya opini tentang politik terkini. Jawabannya mungkin ada di sana, terkubur di suatu tempat, menunggu untuk ditemukan dalam ekspedisi berikutnya.
+
+---
+**Illustration:** "A skinny, balding man in old-fashioned athletic shorts comically attempting a yoga pose precariously on top of a massive, messy pile of old clothes inside a ridiculously cluttered room. Around him are towering stacks of newspapers, vintage appliances, and miscellaneous junk, forming an obstacle course. The man looks determined, oblivious to the absurdity, perhaps balancing a rusty iron on one hand. The style should be whimsical and slightly surreal, capturing the essence of organized chaos and misplaced dedication."

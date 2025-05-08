@@ -1,0 +1,38 @@
+# Hewan Pengerat Berkalung Prestasi Tak Jelas
+
+## Misteri Logam Bulat di Leher Makhluk Tenang
+
+Dunia, secara umum, adalah tempat yang membingungkan. Tapi kebingungan mencapai tingkat baru yang mengkhawatirkan—bahkan menurut standar kebingungan yang sudah cukup tinggi—pada hari Selasa pagi ketika Barnaby, seekor capybara yang reputasinya hanya terbatas pada kemampuannya duduk diam dengan ekspresi filsuf yang sedang mempertimbangkan arti keberadaan semesta (atau mungkin hanya rumput), ditemukan mengenakan sebuah medali.
+
+Ini bukan sembarang medali. Medali itu berkilauan dengan cara yang agak mencolok, tergantung pada seutas pita berwarna ungu cerah yang entah bagaimana berhasil melingkar dengan pas di leher Barnaby yang, sejujurnya, lebih mirip batang pohon bonsai daripada leher. Medali itu muncul begitu saja, tanpa pengumuman, tanpa upacara, dan yang paling penting, tanpa penjelasan yang masuk akal. Barnaby sendiri, seperti biasa, tampak sama sekali tidak peduli. Dia hanya duduk di tepi kolam kecilnya, mengunyah sehelai daun entah apa dengan tempo yang membuat siput terlihat seperti pembalap Formula Satu.
+
+Berita menyebar lebih cepat daripada diskon besar-besaran di toko keju lokal. Pertama, Pak Warto, penjaga kebun binatang mini tempat Barnaby tinggal—sebuah tempat yang lebih mirip kumpulan kandang yang secara kebetulan berada di lokasi yang sama daripada sebuah institusi zoologi terpandang—yang menemukannya. Pak Warto, seorang pria yang puncak kegembiraannya adalah ketika berhasil menebak teka-teki silang kata "sungai terpanjang di Botswana" (jawabannya bukan Nil, dia bersikeras), hampir menjatuhkan ember berisi makanan capybara favoritnya (kombinasi aneh antara kangkung dan biskuit jahe).
+
+"Medali?" gumamnya pada dirinya sendiri, lalu pada Barnaby, yang hanya membalas dengan kedipan mata lambat yang bisa berarti "Ya, medali, memang kenapa?" atau "Aku baru saja mencerna sarapan yang agak berat." Dengan Barnaby, sulit untuk membedakannya.
+
+## Teori Konspirasi Lokal yang Semakin Liar
+
+Dalam hitungan jam, kandang Barnaby menjadi pusat perhatian kota kecil itu. Orang-orang berkerumun, bukan untuk mengagumi ketenangan Barnaby yang legendaris, tetapi untuk berspekulasi tentang asal-usul medali sialan itu. Teori-teori bermekaran seperti jamur di musim hujan, masing-masing lebih fantastis dari yang sebelumnya.
+
+Ibu Ratna, ketua klub merajut lokal yang percaya bahwa semua kejadian aneh adalah ulah alien penyuka benang wol, yakin medali itu adalah alat komunikasi antar-spesies. "Lihat kilauannya!" serunya sambil menunjuk-nunjuk dengan jarum rajutnya. "Itu jelas teknologi Pleiadian. Barnaby adalah duta besar terpilih!" Barnaby, sebagai tanggapan, menggaruk telinganya dengan kaki belakangnya, sebuah tindakan yang menurut Ibu Ratna adalah "konfirmasi sandi diplomatik".
+
+Sementara itu, Budi 'Si Paling Tahu' Santoso, seorang remaja yang menghabiskan sebagian besar waktunya di forum internet bawah tanah membahas konspirasi pemerintah dan resep kue bolu kukus, punya teori lain. "Ini jelas operasi intelijen," bisiknya kepada siapa saja yang mau mendengarkan (kebanyakan hanya tiang lampu di dekatnya). "Medali itu berisi microchip pelacak. Mereka mengawasi kita melalui capybara! Mereka tahu kita suka biskuit jahe!" Argumennya sedikit goyah ketika ditanya 'mereka' itu siapa, tapi dia dengan cepat mengalihkannya dengan membahas dugaan keberadaan markas rahasia di bawah toko roti lokal.
+
+Bahkan Walikota Purnomo ikut campur. Merasa ini adalah kesempatan emas untuk meningkatkan pariwisata kota (yang atraksi utamanya adalah patung singkong raksasa yang agak miring), beliau mengumumkan pembentukan "Komite Investigasi Medali Capybara Kehormatan" atau KIMCK, sebuah akronim yang lebih mirip suara orang tersedak daripada nama komite terhormat. Komite ini, yang terdiri dari Pak Warto (karena dia yang pertama melihat), Ibu Ratna (karena dia paling vokal), dan seorang pensiunan guru fisika yang terus-menerus bergumam tentang hukum termodinamika dan hubungannya dengan pencernaan capybara, tidak menghasilkan apa-apa selain perdebatan sengit tentang warna pita medali (apakah itu ungu terong atau magenta?).
+
+## Kunyahan Filosofis Seekor Juara (yang Mungkin Bukan Juara)
+
+Di tengah semua kekacauan ini, Barnaby tetap menjadi pulau ketenangan. Dia makan, dia berendam, dia menatap kosong ke kejauhan. Kadang-kadang, dia akan menggeser posisi duduknya beberapa sentimeter, menyebabkan gelombang spekulasi baru di antara kerumunan ("Dia menunjuk ke arah utara! Pasti ada hubungannya dengan Kutub Utara!").
+
+Narator cerita ini (yang saat ini sedang berjuang menahan keinginan untuk ikut berspekulasi tentang apakah medali itu terbuat dari Vibranium atau hanya kuningan murahan) mencoba pendekatan yang lebih ilmiah. Dengan hati-hati, menggunakan tongkat panjang dengan kamera kecil di ujungnya (dipinjam dari Budi 'Si Paling Tahu', yang meyakinkannya bahwa itu adalah 'peralatan standar pengintai reptiloid'), narator berhasil mendapatkan gambar close-up dari medali tersebut.
+
+Ada ukiran samar di permukaannya. Bukan simbol Pleiadian, bukan logo agen rahasia. Tulisan itu, setelah diperbesar dan dianalisis dengan perangkat lunak pengenal gambar yang biasanya digunakan untuk mengidentifikasi jenis jamur liar, berbunyi: "Juara Lomba Makan Kerupuk Tingkat RT 05 Komplek Melati Indah – Edisi Anak-Anak".
+
+Terungkaplah kebenaran yang jauh lebih membosankan, namun dalam konteks ini, justru terasa sangat absurd. Rupanya, sehari sebelumnya, ada perayaan 17 Agustusan yang agak terlambat di komplek perumahan sebelah kebun binatang mini. Seorang anak kecil, pemenang lomba makan kerupuk yang terlalu bersemangat, secara tidak sengaja melemparkan medalinya terlalu tinggi saat melakukan selebrasi. Medali itu terbang melintasi pagar, memantul dari atap kandang monyet (yang menyebabkan kepanikan singkat di antara primata), dan mendarat dengan sempurna di leher Barnaby yang kebetulan sedang tidur siang dengan posisi yang sangat strategis.
+
+Ketika fakta ini diumumkan oleh Pak Warto (setelah seorang ibu panik datang mencari medali anaknya), kerumunan perlahan bubar, meninggalkan rasa antiklimaks yang kental di udara. KIMCK dibubarkan secara diam-diam. Ibu Ratna kembali merajut selimut untuk dugaan bayi aliennya. Budi kembali ke forum internetnya, kali ini membahas teori bahwa lomba makan kerupuk itu sendiri adalah pengalihan isu pemerintah.
+
+Dan Barnaby? Dia tetap Barnaby. Medali itu akhirnya diambil oleh pemiliknya yang sah (setelah proses negosiasi yang melibatkan pertukaran beberapa kangkung segar). Namun, bagi sebagian orang, terutama narator yang agak kecewa ini, Barnaby akan selalu menjadi capybara peraih medali misterius. Makhluk tenang yang, untuk sesaat, membuat seluruh kota bertanya-tanya tentang kemungkinan-kemungkinan luar biasa yang tersembunyi di balik tatapan kosong dan kunyahan lambatnya. Mungkin, pikir narator, ketidakpedulian Barnaby terhadap seluruh drama itulah prestasi yang sebenarnya. Atau mungkin dia hanya memikirkan biskuit jahe berikutnya. Dengan Barnaby, siapa yang tahu?
+
+---
+**Illustration:** "A supremely calm capybara wearing a ridiculously shiny, oversized gold medal labeled 'Juara Lomba Makan Kerupuk RT 05' around its thick neck. The capybara is half-submerged in a small, murky pond, chewing thoughtfully on a blade of grass. Surrounding the pond, a chaotic crowd of bizarrely dressed townspeople—one pointing frantically with a knitting needle, another whispering into a tin can phone, a mayor in an ill-fitting suit looking confused—gesticulate wildly towards the capybara. The style is slightly cartoonish and absurd, capturing the mundane animal amidst human hysteria."

@@ -1,0 +1,46 @@
+# Observatorium Halaman Belakang Bertenaga Surya yang Sedikit Berlebihan
+
+## Prolog: Ambisi dan Panel Surya yang Meragukan
+
+Barnaby Bumbleworth bukanlah tipe orang yang melakukan sesuatu setengah-setengah, terutama jika hal itu melibatkan hobinya yang agak terlalu bersemangat: mengamati bintang dari halaman belakang rumahnya di pinggiran kota yang tenang, tempat satu-satunya peristiwa menarik biasanya adalah pertengkaran sengit tentang batas pagar tanaman. Ambisinya kali ini adalah membangun teleskop. Bukan sembarang teleskop murahan yang bisa dibeli di toko diskon, tetapi sebuah instrumen presisi optik yang begitu kuat sehingga, secara teori, bisa melihat debu di sepatu bot astronot yang sedang berjalan di bulan – jika saja ada astronot yang cukup ceroboh untuk tidak membersihkan sepatunya sebelum berjalan-jalan di sana.
+
+Masalahnya, alat semacam itu, yang ia beri nama bombastis "AstroGazer Maximus 7", membutuhkan daya yang setara dengan sebuah desa kecil yang sedang mengadakan festival kembang api serentak. Solusi Barnaby, setelah melalui pemikiran mendalam selama sekitar tujuh menit sambil menyeruput teh dingin, adalah tenaga surya. Bukan karena ia peduli pada planet ini – kepeduliannya lebih terfokus pada nebula jauh dan kemungkinan adanya alien yang bosan – tetapi karena mendapatkan izin untuk memasang panel surya raksasa di halaman belakangnya, secara birokratis, sedikit lebih mudah daripada meyakinkan perusahaan listrik untuk menarik kabel industri ke gudang tuanya. Sedikit.
+
+Maka, dimulailah Proyek Panel Surya Agung. Dalam beberapa minggu, halaman belakang Barnaby yang tadinya hijau dan membosankan berubah menjadi lautan silikon biru kehitaman yang berkilauan. Panel-panel itu menutupi hampir setiap jengkal tanah, menjulang canggung di atas petak bunga istrinya, dan memantulkan sinar matahari langsung ke jendela dapur tetangganya, Nyonya Periwinkle, yang kini harus memasak sarapan dengan kacamata hitam las. Satu-satunya yang tampak senang adalah Marmalade, kucing Nyonya Higgins dari seberang jalan, yang menemukan surga baru untuk tidur siang yang hangat secara optimal.
+
+## Cahaya Pertama dan Gangguan Kosmik yang Aneh
+
+Setelah perjuangan heroik melawan kabel yang membingungkan, inverter yang merajuk, dan instruksi manual yang tampaknya ditulis dalam bahasa alien yang diterjemahkan buruk ke bahasa Swahili lalu ke Inggris, AstroGazer Maximus 7 akhirnya hidup. Panel surya berdengung puas di bawah terik matahari siang, menghasilkan cukup megawatt untuk membuat iri pembangkit listrik tenaga nuklir kecil.
+
+Barnaby, dengan mata berbinar antisipasi, mengarahkan lensa raksasanya ke langit malam. Detik-detik pertama terasa mengecewakan. Hanya ada titik-titik kabur yang biasa, sedikit lebih besar dari biasanya, seperti bintang-bintang yang baru saja makan terlalu banyak. Ia memutar beberapa kenop, menyetel frekuensi, dan tiba-tiba, teleskop itu menangkap sesuatu yang aneh. Bukan nebula atau galaksi jauh, melainkan suara statis yang diselingi dengan apa yang terdengar seperti perdebatan sengit tentang merek deterjen mana yang paling efektif menghilangkan noda saus spageti dari seragam luar angkasa.
+
+"Aneh," gumam Barnaby. "Atmosfer bumi pasti sedang dalam mood yang buruk malam ini." Ia mencoba menyetel lagi, berharap menangkap bisikan kosmik atau mungkin sinyal dari peradaban maju. Sebaliknya, ia mendapat semburan singkat musik yang terdengar seperti polka yang dimainkan dengan terompet kazoo, diikuti oleh suara gemuruh yang mirip tepuk tangan dari kerumunan yang sangat besar dan mungkin sedikit berlendir.
+
+## Kegelisahan di Pinggiran Kota dan Kucing yang Menuntut
+
+Sementara Barnaby sibuk mencoba memahami mengapa teleskopnya lebih tertarik pada iklan antarplanet daripada pada Cincin Saturnus, hal-hal aneh mulai terjadi di lingkungan sekitar. Nyonya Higgins melaporkan bahwa Marmalade, kucingnya yang biasanya pasif, tiba-tiba menjadi sangat pemilih soal makanan. Kucing itu menolak merek biasa dan hanya mau makan "Kibble Komet Krispi Rasa Udang Nebula," sebuah merek yang tidak pernah ada di supermarket lokal, atau di planet ini, sejauh yang diketahui Nyonya Higgins. Marmalade sering terlihat duduk di atas panel surya Barnaby, menatap kosong ke langit seolah menunggu pengiriman khusus.
+
+Di sisi lain, Tuan Henderson, pensiunan kolonel yang membanggakan kebun mawarnya, mengeluh bahwa bunga-bunga kesayangannya mulai layu secara misterius di beberapa tempat, seolah-olah terkena serangan panas terfokus. Dia mencurigai laser dari satelit mata-mata, tidak menyadari bahwa itu hanyalah Barnaby yang dengan canggung menyesuaikan sudut panel suryanya untuk mendapatkan "efisiensi foton optimal", secara tidak sengaja memanggang mawar 'Ratu Elizabeth' milik Tuan Henderson.
+
+Listrik di seluruh kompleks perumahan mulai berkedip pada waktu-waktu yang tidak terduga, terutama saat matahari bersinar paling terik. Teori konspirasi mulai bermunculan, mulai dari kabel bawah tanah yang digerogoti tikus mutan hingga eksperimen rahasia pemerintah di bunker bawah tanah milik Barnaby (yang sebenarnya hanyalah gudang penuh peralatan berkebun yang berkarat). Tak seorang pun mencurigai panel surya raksasa dan teleskop yang terlalu ambisius itu.
+
+## Penyingkapan: Bukan Bintang, Tapi Siaran Televisi Antargalaksi
+
+Suatu malam, saat frustrasi karena hanya bisa menangkap suara statis yang terdengar seperti alien sedang berkumur, Barnaby secara tidak sengaja memutar kenop penyetelan frekuensi ke posisi ekstrem. Tiba-tiba, layar kecil yang terhubung ke teleskopnya menyala dengan gambar yang jernih. Bukan gambar nebula Andromeda atau Kuda Kepala, melainkan logo berputar-putar yang berkilauan dengan tulisan: "Selamat Datang di Glarzon Cable Network – Hiburan Terbaik di Sektor ZZ9 Plural Z Alpha!"
+
+Barnaby tersentak. Dia tidak membangun teleskop super; dia secara tidak sengaja membangun penerima TV kabel antargalaksi paling kuat di Bumi, yang ditenagai sepenuhnya oleh matahari (selama tidak mendung). Panel surya raksasanya, yang dirancang untuk menyedot setiap foton yang tersedia, ternyata juga sangat ahli dalam menangkap dan memperkuat sinyal televisi lemah yang memantul melintasi kehampaan ruang angkasa dari sistem bintang yang jauh. Suara-suara aneh, iklan deterjen, musik polka – itu semua adalah siaran TV alien.
+
+Dia menghabiskan malam itu terpaku, beralih antara saluran: sebuah opera sabun tentang intrik romantis di antara makhluk amorf, acara memasak di mana koki selebriti dengan banyak tentakel mendemonstrasikan cara memanggang kue lumpur vulkanik, dan acara realitas populer berjudul "Planet Terlemah", di mana kontestan dari berbagai dunia bersaing dalam tantangan yang memalukan secara universal.
+
+## Kekacauan Ringan dan Resolusi yang Kurang Memuaskan
+
+Penemuan Barnaby membawa gelombang baru keanehan ke lingkungan itu. Tanpa disadari, sinyal-sinyal TV alien yang diperkuat itu bocor dalam dosis rendah, mempengaruhi alam bawah sadar penduduk setempat. Nyonya Periwinkle mulai memasak hidangan yang resepnya tampak terinspirasi oleh acara memasak Glarzon, menghasilkan casserole brokoli yang rasanya samar-samar seperti belerang. Anak-anak di jalanan mulai memainkan permainan yang melibatkan berpura-pura menjadi gladiator berlendir.
+
+Barnaby, dalam antusiasmenya, mencoba berbagi penemuannya dengan tetangganya. Reaksinya bisa ditebak. Mereka hanya menganggapnya lebih gila dari biasanya, terutama ketika dia mencoba menjelaskan plot rumit dari opera sabun amorf. Keluhan resmi diajukan ke dewan kota, bukan tentang TV alien, tetapi tentang panel surya yang merusak pemandangan, menyebabkan pemadaman listrik lokal, dan mungkin bertanggung jawab atas perilaku aneh Marmalade si kucing.
+
+Menghadapi ancaman denda dan perintah pembongkaran, Barnaby dengan enggan setuju untuk sedikit 'menurunkan daya' teleskopnya. Dia memasang filter yang secara signifikan mengurangi sensitivitas penerima antargalaksinya. AstroGazer Maximus 7 kini kembali menjadi teleskop yang sangat kuat, meskipun sedikit berlebihan, hanya mampu menangkap bisikan samar dari Glarzon Cable Network sesekali.
+
+Lingkungan itu perlahan kembali normal, atau setidaknya ke tingkat keanehan pinggiran kota yang dapat diterima. Marmalade si kucing masih sesekali menatap langit dengan pandangan penuh kerinduan, mungkin mengenang iklan Kibble Komet Krispi yang tak pernah datang. Panel surya Barnaby terus menghasilkan listrik – cukup untuk teleskopnya, pemanggang roti, dan sesekali menyetrum tupai yang kurang beruntung. Dan Barnaby Bumbleworth? Dia terus mengamati bintang, sekarang dengan sedikit rasa kecewa, mengetahui bahwa di suatu tempat di luar sana, episode baru "Planet Terlemah" sedang ditayangkan, dan dia melewatkannya.
+
+---
+**Illustration:** "A ridiculously oversized amateur telescope dominates a suburban backyard, covered in haphazard wiring connected to an equally absurd sprawl of solar panels blanketing the entire lawn. A bewildered-looking man in pajamas stares at a small, flickering TV screen attached to the telescope displaying bizarre, tentacled aliens arguing over laundry detergent. Next door, a cat wearing a tiny tinfoil hat sits atop a solar panel, gazing intently at the sky."

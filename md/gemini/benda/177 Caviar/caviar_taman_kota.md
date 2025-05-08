@@ -1,0 +1,51 @@
+# Kekacauan Telur Ikan di Bawah Pohon Beringin
+
+## Sebuah Oase Urban yang Meragukan
+
+Taman Kota Asteroid Biru, demikian namanya tertera pada plang besi tempa yang sudah agak miring dan berkarat di beberapa bagian—sebuah detail yang sering diabaikan oleh dewan kota, mungkin karena mereka terlalu sibuk memperdebatkan warna ideal untuk tempat sampah baru (perdebatan yang sudah berlangsung selama enam bulan dan melibatkan tiga komite berbeda). Taman ini, secara teori, adalah sebuah paru-paru kota, tempat warga dapat melarikan diri dari hiruk-pikuk beton dan baja. Namun, dalam praktiknya, taman ini lebih mirip laboratorium sosial raksasa yang secara tidak sengaja mengumpulkan spesimen-spesimen manusia paling aneh, beberapa jenis unggas air yang terlalu percaya diri, dan koleksi bangku taman yang tampaknya dirancang oleh seseorang yang membenci tulang punggung manusia.
+
+Di salah satu sudut taman yang relatif tenang, di bawah naungan pohon beringin yang akarnya tampak seperti sedang mencoba melarikan diri dari tanah, duduklah Barnaby Buttercup. Barnaby adalah pria jenis tertentu: paruh baya, perutnya sedikit maju mendahului bagian tubuh lainnya, dan memiliki keyakinan teguh bahwa mengenakan dasi kupu-kupu dengan kemeja lengan pendek adalah puncak gaya busana. Hari ini, Barnaby sedang melakukan ritual sakralnya: piknik solo dengan bintang utama berupa sekaleng kecil benda hitam berkilauan yang ia perlakukan dengan penghormatan setara relik suci – caviar.
+
+## Perspektif yang Berbenturan di Antara Hijauan
+
+Bagi Barnaby, caviar bukan sekadar makanan. Itu adalah pernyataan. Itu adalah simfoni rasa asin yang meledak di mulut, sebuah pengingat bahwa di tengah dunia yang penuh dengan mi instan dan keripik kentang rasa aneh, masih ada keanggunan sejati. Ia membuka kaleng kecil itu dengan hati-hati, menggunakan sendok mutiara mungil (yang sebenarnya terbuat dari plastik tapi dicat agar terlihat seperti mutiara, sebuah detail yang Barnaby pilih untuk lupakan). Ah, butiran-butiran hitam sempurna itu! Ia menyendok sedikit, mengangkatnya ke arah cahaya matahari yang menerobos dedaunan, mengaguminya sejenak sebelum memasukkannya ke mulut dengan mata terpejam. "Peradaban," gumamnya pada dirinya sendiri, mengabaikan fakta bahwa ia sedang duduk di atas tikar piknik bermotif kotak-kotak yang sedikit lembap.
+
+Namun, tidak semua mata di Taman Kota Asteroid Biru memandang pemandangan ini dengan kekaguman yang sama. Tersembunyi di balik semak azalea yang tumbuh liar (karena tukang kebun sedang cuti sakit setelah insiden misterius melibatkan mesin pemotong rumput dan seekor tupai yang sangat agresif), Pak Sukonto Legowo, penjaga taman veteran dengan kumis yang bisa menyaingi stang sepeda balap, mengamati Barnaby dengan penuh kecurigaan. Pak Sukonto telah melihat banyak hal aneh selama dua puluh tahun masa baktinya – mulai dari orang yang mencoba mengajar yoga pada angsa hingga kelompok pemuja UFO yang mengadakan pertemuan di dekat air mancur – tetapi pria berdasi kupu-kupu dengan kaleng kecil berkilauan itu terasa berbeda. Benda itu tampak… mengancam. Mungkin semacam alat komunikasi alien? Atau lebih buruk, bom mini yang disamarkan? Pak Sukonto mencengkeram radio panggilnya, jari-jarinya gemetar sedikit. Prosedur standar untuk potensi bom alien belum tercakup dalam pelatihan terakhirnya.
+
+Sementara itu, di tepi kolam terdekat, seekor bebek bernama Quackers – nama yang diberikan oleh anak-anak setempat karena kemampuan vokalnya yang luar biasa monoton – memiliki pandangan yang sama sekali berbeda. Quackers, yang memiliki tingkat kecerdasan yang jarang ditemukan pada unggas air (meskipun sebagian besar kapasitas otaknya didedikasikan untuk menemukan cara mencuri roti dari pengunjung yang lengah), melihat kilauan dari kaleng Barnaby. Dalam peta mental Quackers tentang dunia, segala sesuatu yang berkilau di dekat air biasanya berarti satu hal: serangga air jenis baru yang sangat lezat. Ia mulai mendayung perlahan ke arah Barnaby, matanya terpaku pada 'harta karun' hitam itu, paruhnya sedikit terbuka penuh antisipasi. Rencana pencurian roti bisa ditunda demi prospek camilan eksotis ini.
+
+Seolah situasi belum cukup rumit, dari arah lain muncul Flora Greenleaf. Flora adalah seorang aktivis lingkungan penuh semangat yang hari itu memutuskan bahwa Taman Kota Asteroid Biru adalah medan pertempuran terbarunya melawan konsumerisme berlebihan. Dengan spanduk bertuliskan "HENTIKAN KEMEWAHAN YANG MERUSAK BUMI!" (ditulis dengan cat ramah lingkungan berbahan dasar alpukat), Flora berjalan tegap melintasi taman, mencari target untuk orasinya. Dan kemudian, ia melihatnya: seorang pria paruh baya, jelas dari kelas menengah atas yang tidak peduli lingkungan (dilihat dari dasi kupu-kupunya yang konyol), sedang menikmati… caviar! Di taman publik! Simbol kesenjangan dan eksploitasi sumber daya laut yang paling menjijikkan! Flora menarik napas dalam-dalam, mempersiapkan pidato dadakannya yang paling membara.
+
+## Insiden Kecil Berdampak Besar
+
+Nasib, seperti biasa, memiliki selera humor yang aneh. Saat Barnaby mencoba menyendok caviar untuk kedua kalinya, seekor lebah yang tampaknya salah mengira aroma bunga lili di dekatnya berasal dari dasi kupu-kupu Barnaby, terbang terlalu dekat. Terkejut, Barnaby mengayunkan tangannya, menyenggol kaleng caviar mungil itu. Kaleng itu terguling, menumpahkan sebagian besar isinya yang berharga ke atas tikar piknik dan sedikit ke rumput.
+
+Kejadian kecil ini memicu reaksi berantai yang absurd.
+Pak Sukonto, melihat 'benda mencurigakan' itu sekarang terbuka dan isinya tumpah, memutuskan ini adalah saatnya bertindak. Mengabaikan protokol keamanan yang tidak ada, ia meraih selang taman terdekat dan mulai menyemprotkan air ke arah tumpahan caviar, berharap bisa 'menjinakkan' potensi ledakan alien tersebut.
+Flora, melihat penjaga taman menyemprotkan air ke arah pria yang baru saja akan ia jadikan contoh buruk, langsung mengira ini adalah tindakan represif terhadap kebebasan berekspresi (dan kebebasan makan makanan mahal di tempat umum). Ia mengeluarkan ponselnya dan mulai merekam, sambil berteriak, "Lihat! Aparat menindas rakyat jelata yang hanya ingin menikmati sedikit kemewahan!" (Ironi pernyataannya tampaknya hilang darinya).
+Quackers, yang baru saja mencapai tepi tikar piknik dan siap mencicipi 'serangga' barunya, tiba-tiba basah kuyup oleh semprotan air Pak Sukonto. Bagi seekor bebek, disemprot air saat tidak sedang berenang adalah penghinaan tertinggi. Dengan suara "Kwak!" marah yang tidak seperti biasanya, Quackers melupakan caviar dan mulai mengejar Pak Sukonto yang panik, mengitari pohon beringin.
+Barnaby, sementara itu, hanya bisa menatap nanar pada caviar kesayangannya yang kini tercampur dengan air selang dan rumput taman. "Caviar-ku!" ratapnya, lebih terdengar seperti rengekan anak kecil yang balonnya pecah daripada pria dewasa yang kehilangan makanan ringan mahal.
+
+## Kebenaran yang Mengejutkan (dan Agak Murahan)
+
+Di tengah kekacauan – Pak Sukonto berlari dari kejaran bebek, Flora merekam sambil berteriak tentang hak asasi caviar, dan Barnaby meratapi nasib telur ikan – sebuah detail kecil muncul ke permukaan. Salah satu butiran hitam yang terguling dekat sepatu Flora tampak sedikit luntur terkena air, meninggalkan jejak kehitaman samar di rumput, seperti tinta murahan. Flora, yang sejenak menghentikan orasinya karena penasaran, membungkuk dan mengambil butiran itu. Rasanya agak… kenyal? Dan baunya samar-samar seperti… rumput laut?
+
+Barnaby, melihat Flora memeriksa 'caviarnya', akhirnya angkat bicara dengan suara gemetar, "Itu… itu bukan caviar asli."
+Semua aktivitas mendadak berhenti. Pak Sukonto berhenti berlari (membuat Quackers menabrak kakinya), Flora menurunkan ponselnya, dan bahkan Quackers tampak memiringkan kepalanya (mungkin hanya bingung kenapa targetnya berhenti bergerak).
+"Maksudmu?" tanya Flora, alisnya terangkat.
+"Itu… Lompfiskaviar," aku Barnaby lirih. "Caviar imitasi dari Swedia. Terbuat dari telur ikan lumpfish… atau kadang rumput laut. Saya beli di toko diskon dekat rumah. Kalengnya saja yang saya simpan dari caviar asli yang pernah saya coba sekali, bertahun-tahun lalu."
+
+Informasi ini menggantung di udara seperti balon timah. Seluruh premis kekacauan itu runtuh seketika.
+Pak Sukonto merasa sangat bodoh. Ia hampir memanggil tim gegana untuk sekaleng telur ikan palsu.
+Flora merasa lebih bodoh lagi. Protesnya tentang kemewahan berlebihan baru saja kehilangan contoh utamanya. Sulit untuk berorasi menentang sesuatu yang harganya mungkin lebih murah dari alpukat yang ia gunakan untuk membuat cat spanduknya.
+Barnaby merasa malu, obsesi kecilnya yang tidak berbahaya kini terbongkar di depan umum.
+Quackers? Quackers mungkin satu-satunya yang tidak terlalu terpengaruh. Telur ikan palsu atau serangga air asli, baginya protein tetaplah protein. Ia mulai mematuk beberapa butir yang tersisa di rumput dengan santai.
+
+## Epilog di Bawah Beringin
+
+Situasi mereda menjadi keheningan canggung yang hanya dipecahkan oleh suara Quackers yang sedang menikmati camilan barunya dan sesekali suara Pak Sukonto yang mencoba membersihkan lumpur dari celananya. Flora diam-diam menggulung spanduknya, memutuskan mungkin hari ini lebih baik fokus pada kampanye daur ulang tutup botol. Barnaby mulai mengemasi tikar pikniknya yang kini ternoda air selang dan sedikit pewarna hitam.
+
+Saat matahari mulai turun, mewarnai langit dengan semburat oranye dan ungu yang ironisnya jauh lebih mewah daripada caviar imitasi manapun, Taman Kota Asteroid Biru kembali ke keadaan normalnya yang sedikit aneh. Sebuah pelajaran didapat hari itu, meskipun tidak ada yang yakin apa persisnya pelajaran itu. Mungkin tentang bahaya asumsi, atau kerumitan imitasi makanan laut, atau fakta sederhana bahwa bebek bisa sangat pendendam jika disemprot air. Atau mungkin, tidak ada pelajaran sama sekali, hanya satu lagi hari absurd di taman kota yang terus berputar pada porosnya yang sedikit miring.
+
+---
+**Illustration:** "A middle-aged man in a slightly-too-small bow tie looking horrified as a park ranger sprays a garden hose at a tiny spilled can of black beads on a picnic blanket, while an environmental activist films the scene with her phone and an angry duck chases the park ranger around a large banyan tree. The overall mood is chaotic and brightly colored absurdism."

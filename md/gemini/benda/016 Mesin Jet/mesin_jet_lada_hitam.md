@@ -1,0 +1,42 @@
+# Dorongan Aerodinamis Bumbu Dapur
+
+## Tentang Tetangga dan Turbin Rumahan
+
+Barnaby Pringgodigdo adalah pria yang hidupnya diatur oleh presisi yang biasanya hanya ditemukan pada pembuat jam Swiss atau orang yang sangat, sangat bosan. Jadwal paginya bisa digunakan untuk menyetel arloji atom. Setiap helai rumput di halaman depannya berdiri tegak laksana pasukan kehormatan mini. Namun, di balik fasad keteraturan ini, bersemayam sebuah ambisi yang, terus terang saja, agak keluar jalur dari norma kesopanan suburban pada umumnya. Ambisi ini berbentuk sebuah mesin jet bekas, tipe Pratt & Whitney J57 yang sudah pensiun, kini beristirahat dengan canggung di garasi Barnaby, mendesak keluar mesin pemotong rumput dan sepeda gunung yang sudah lama dilupakan.
+
+Bagaimana Barnaby, seorang akuntan paruh baya dengan kecenderungan pada sweter argyle, bisa memiliki perangkat propulsi supersonik di garasinya adalah sebuah misteri yang dibumbui oleh birokrasi yang membingungkan dan, tampaknya, kesalahpahaman kolosal di pihak departemen surplus militer. Formulir pengajuan asli Barnaby, yang konon meminta "alat pengering dedaunan berkecepatan tinggi," entah bagaimana diterjemahkan oleh sistem komputerisasi yang terlalu bersemangat menjadi permintaan untuk mesin jet. Barnaby, alih-alih mengembalikannya (proses yang melibatkan setidaknya tujuh formulir berbeda dalam rangkap empat dan sumpah kerahasiaan), memutuskan untuk menerimanya sebagai takdir. Atau, lebih tepatnya, sebagai solusi akhir untuk masalah yang telah mengganggunya selama bertahun-tahun: halaman Pak Tedjo di seberang jalan, yang daun-daunnya seolah memiliki misi pribadi untuk menginvasi wilayah kekuasaan Barnaby.
+
+Narator yang rendah hati ini (yaitu saya) awalnya menduga bahwa Barnaby mungkin sedang merintis jalur baru dalam seni lansekap ekstrem, mungkin berencana mengukir bonsai raksasa dengan hembusan terkontrol. Spekulasi lain yang beredar di antara para tetangga yang berbisik-bisik adalah bahwa Barnaby sedang mempersiapkan diri untuk kompetisi barbekyu tingkat internasional, di mana kecepatan memasak adalah segalanya. Teori ini diperkuat oleh fakta bahwa Barnaby juga baru-baru ini memperoleh pasokan lada hitam dalam jumlah yang secara signifikan melebihi kebutuhan gastronomi rumah tangga normal. Karung-karung lada hitam utuh, jenis *Piper nigrum* kualitas ekspor, menumpuk di sudut garasi, mengeluarkan aroma pedas yang samar namun persisten.
+
+## Eksperimen Lada dan Keluhan Warga
+
+Kenyataannya, tentu saja, jauh lebih absurd. Barnaby tidak tertarik pada barbekyu super cepat. Dia punya rencana lain untuk mesin jet dan lada hitamnya. Berbekal manual teknis yang diunduh dari sudut internet yang meragukan dan keyakinan diri yang tak tergoyahkan, Barnaby memulai serangkaian "penyesuaian." Garasinya menjadi laboratorium alkimia yang aneh, dipenuhi bau oli mesin, ozon, dan, semakin sering, lada hitam yang dipanaskan.
+
+"Ini adalah katalisator partikulat organik," jelas Barnaby suatu sore kepada Bu Retno, ketua RT yang selalu ingin tahu, yang muncul di ambang pintu garasi dengan dalih meminjam gula (padahal semua orang tahu Bu Retno punya pabrik gula mini di dapurnya). Barnaby menunjuk ke arah sekarung lada hitam dengan kunci inggris. "Untuk meningkatkan efisiensi pembakaran pada RPM rendah. Teknologi mutakhir."
+
+Bu Retno hanya mengangguk perlahan, matanya menyipit. "Jadi, bukan buat rendang, ya, Pak?"
+
+Eksperimen Barnaby bukannya tanpa efek samping. Setiap beberapa hari, lingkungan sekitar akan dikejutkan oleh suara batuk serak yang dalam dari garasi Barnaby, diikuti oleh kepulan asap hitam yang anehnya beraroma pedas. Keluhan mulai mengalir. Pak Amir di nomor 12 melaporkan bahwa kucing Siamnya mulai bersin-bersin tanpa henti. Bu Wati di nomor 15 bersumpah bahwa tanaman begoninya sekarang memiliki aroma seperti steak lada. Teori konspirasi mulai beredar: Apakah Barnaby secara tidak sengaja membuka portal ke dimensi restoran steak?
+
+Barnaby, tak terpengaruh, terus menyempurnakan mahakaryanya. Dia memasang corong logam yang dimodifikasi pada saluran masuk udara mesin, tampak seperti paruh burung mekanis raksasa. Di sinilah lada hitam memainkan peran pentingnya. Menurut diagram skematik yang digambarnya di belakang tagihan listrik, butiran lada akan disuntikkan ke dalam aliran udara pada saat kritis, menciptakan semacam "dorongan kinetik mikro" yang, menurut perhitungannya, akan melipatgandakan daya dorong efektif tanpa meningkatkan konsumsi bahan bakar secara signifikan. Logika di baliknya, harus diakui, agak kabur, bahkan bagi Barnaby sendiri, tetapi dia telah membaca sesuatu yang mirip di forum daring bernama "Akselerasi Garasi: Ide Liar untuk Halaman Belakang," dan itu sudah cukup baginya.
+
+## Hari Penghitungan Mundur (dan Bersin)
+
+Akhirnya, tibalah hari besar itu. Hari Uji Coba Penuh. Barnaby telah memilih Sabtu sore, waktu utama untuk aktivitas halaman belakang yang bising, berharap deru mesin jetnya akan tersamarkan oleh suara mesin pemotong rumput dan teriakan anak-anak. Dia mengenakan overall putih (yang dia pesan khusus dengan monogram "BP Aero"), kacamata pelindung, dan penutup telinga industri. Dengan hati-hati, dia menuangkan hampir seluruh karung lada hitam terakhir ke dalam corong modifikasinya.
+
+Di seberang jalan, Pak Tedjo sedang dengan santai menyapu halaman depannya, tumpukan daun musim gugur yang menggunung menjadi saksi bisu ketidaktahuannya akan pembalasan dendam berkecepatan tinggi yang akan segera menimpanya. Bu Retno, indra keenamnya bergetar karena merasakan ada sesuatu yang tidak beres (atau mungkin hanya mencium bau lada yang sangat kuat), sedang mengintip dari balik tirai jendelanya.
+
+Barnaby menarik napas dalam-dalam, menggumamkan sesuatu tentang rasio udara-bahan bakar, dan menekan tombol starter darurat yang dia pasang di panel kontrol darurat (yang terbuat dari papan roti bekas).
+
+Apa yang terjadi selanjutnya bukanlah raungan memekakkan telinga yang diharapkan. Sebaliknya, ada suara *whoosh* yang aneh, diikuti oleh keheningan sesaat, dan kemudian... *HAAAAAA-CCHOOOOMMM!*
+
+Itu adalah bersin. Tapi bukan sembarang bersin. Itu adalah bersin berskala industrial, bersin yang mengguncang jendela, membuat alarm mobil berbunyi, dan mengirimkan gelombang kejut seismik kecil ke seluruh kompleks perumahan. Dari garasi Barnaby meledak awan hitam pekat yang terdiri dari jelaga, partikel logam mikroskopis, dan, yang paling utama, lada hitam halus dalam jumlah yang cukup untuk membumbui seluruh pasokan kentang goreng di dunia.
+
+Awan pedas itu menyapu lingkungan seperti wabah bersin aerosol. Dalam hitungan detik, jalanan dipenuhi oleh penduduk yang terhuyung-huyung keluar rumah, memegangi hidung mereka, mata mereka berair, sambil mengeluarkan rentetan bersin yang tak terkendali. Pak Tedjo menjatuhkan sapunya dan bersin begitu keras hingga topinya terbang melintasi tiga halaman. Kucing Pak Amir mengeluarkan suara bersin yang anehnya mirip klakson kapal feri. Bahkan Bu Retno, di balik jendelanya yang tertutup rapat, tidak luput; dia bersin begitu hebat hingga tirainya terlepas dari relnya.
+
+Ketika awan lada mulai menipis, memperlihatkan pemandangan kehancuran ringan dan hidung memerah, Barnaby Pringgodigdo ditemukan duduk di tengah reruntuhan garasinya yang berasap. Overalnya tertutup lapisan hitam-abu-abu, dan ekspresinya adalah campuran antara kebingungan dan kepuasan yang aneh. Di tangannya tergenggam sisa-sisa manualnya yang hangus. Mesin jet itu sendiri tampak mengerut, seolah-olah malu pada dirinya sendiri.
+
+Di seberang jalan, halaman Pak Tedjo secara ajaib bersih dari daun. Memang, sebagian besar rumputnya juga hilang, digantikan oleh pola hangus yang samar. Barnaby, meskipun gagal menciptakan pendorong lada hitam, secara tidak sengaja telah berhasil – dengan cara yang paling kacau dan berbau pedas – mencapai tujuannya. Kemenangan, tampaknya, terkadang berbau seperti hidangan yang terlalu banyak bumbu. Dan semua orang di kompleks setidaknya setuju pada satu hal malam itu: mereka tidak akan pernah melihat lada hitam dengan cara yang sama lagi.
+
+---
+**Illustration:** "A suburban man in a slightly singed white jumpsuit and goggles sits dazed amidst the wreckage of a garage, holding a burnt manual. A retired jet engine sits awkwardly in the background, covered in black soot. Outside, neighbors are sneezing uncontrollably amidst a faint lingering cloud of black pepper dust. The scene is chaotic but comical, with a hint of bewildered triumph on the man's face."

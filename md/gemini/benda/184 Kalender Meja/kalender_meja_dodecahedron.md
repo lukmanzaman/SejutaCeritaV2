@@ -1,0 +1,48 @@
+# Geometri Waktu dan Malapetaka Hari Selasa
+
+## Episentrum Kebosanan di Meja Nomor Tujuh
+
+Barnaby Bumble bukanlah tipe orang yang akan Anda perhatikan dalam kerumunan, kecuali mungkin kerumunan itu secara spesifik terdiri dari orang-orang yang ahli dalam memilah klip kertas berdasarkan tingkat kilapnya. Ia bekerja di Departemen Penyesuaian Hal-Hal Sepele (DPKHS), sebuah entitas birokrasi yang tujuan utamanya, sejauh yang Barnaby pahami, adalah memastikan bahwa jumlah staples di setiap stapler di gedung itu tidak pernah melebihi atau kurang dari angka optimal yang misterius. Meja kerjanya, sebuah lanskap melamin berwarna krem yang menyedihkan, didominasi oleh dua artefak yang agak keluar jalur: sebuah kalender meja pemberian Bibi Mildred dan sebuah dodecahedron kertas berwarna lavender pucat.
+
+Kalender meja itu, harus diakui, memiliki keunikan tersendiri. Alih-alih menampilkan siklus membosankan dari Senin hingga Minggu, kalender ini tampaknya memiliki afinitas yang kuat, bahkan obsesif, terhadap hari Selasa. Setiap pagi, tanpa gagal, lembaran yang menghadap Barnaby dengan ceria mengumumkan: **SELASA**. Bukan Selasa tanggal 5, atau Selasa minggu depan, hanya... Selasa. Seolah-olah waktu sendiri telah memutuskan bahwa Selasa adalah puncak pencapaiannya dan menolak untuk bergerak maju.
+
+Dodecahedron itu, di sisi lain, adalah teka-teki dua belas sisi. Setiap permukaannya dihiasi bukan dengan angka atau tanggal, melainkan dengan piktogram yang membingungkan: 'Teko Berdansa', 'Kumparan Benang Kusut', 'Wortel Merajuk', 'Kaos Kaki Ganjil yang Optimis', dan delapan simbol lain yang sama-sama tidak jelas. Barnaby mendapatkannya dalam kondisi agak penyok dari sebuah kotak sereal edisi terbatas bertema "Misteri Sarapan". Dia menyimpannya karena, yah, setidaknya benda itu lebih menarik daripada memo tentang penggunaan tinta biru versus hitam. Kadang-kadang, saat sangat bosan (yang berarti hampir setiap saat), Barnaby akan melempar dodecahedron itu, berharap salah satu sisinya secara ajaib akan menjelaskan mengapa laporan produktivitas kuartalan harus dicetak dua sisi. Sejauh ini, belum berhasil.
+
+## Investigasi Fenomena Temporal Lokal
+
+Masalah dimulai ketika obsesi kalender terhadap hari Selasa mulai merembes ke realitas kantor. Awalnya hanya gangguan kecil. Barnaby melewatkan rapat penting hari Rabu karena kalendernya bersikeras itu Selasa. Dia hampir dipecat karena menyerahkan laporan mendesak pada hari Jumat, padahal kalendernya dengan yakin memberitahunya bahwa itu masih Selasa. Rekan kerjanya mulai menatapnya dengan campuran kasihan dan kecurigaan, seolah-olah dia sengaja menciptakan zona waktu pribadinya sendiri hanya untuk menghindari giliran membuat kopi.
+
+Situasi memuncak ketika Tuan Reginald Pinstripe, kepala divisi yang keyakinannya pada keteraturan hanya dilampaui oleh kecintaannya pada semir sepatu bermerek impor, memperhatikan anomali tersebut. "Bumble," katanya suatu pagi, suaranya serak karena otoritas dan mungkin sedikit karena alergi debu arsip, "ada laporan mengenai... fluktuasi temporal di area kerja Anda. Secara spesifik, insidensi berulang dari hari Selasa."
+
+Tuan Pinstripe, yang menganggap segala sesuatu yang tidak sesuai dengan grafik pai efisiensi sebagai serangan pribadi terhadap tatanan alam semesta, segera membentuk satuan tugas. Satuan tugas ini terdiri dari satu orang: Brenda Gasket. Brenda adalah wanita dengan efisiensi mengerikan yang berkomunikasi hampir secara eksklusif melalui catatan tempel berwarna neon. Catatan pertamanya untuk Barnaby berbunyi: _"Mohon klarifikasi status temporal Anda. Segera. Terima kasih."_ ditempel rapi di monitor Barnaby.
+
+Brenda memulai investigasinya dengan ketelitian seorang ahli bedah saraf yang sedang membedah puding. Dia mewawancarai saksi mata (rekan kerja Barnaby yang hanya bisa bergumam tentang "aura Selasa" di sekitar mejanya), memeriksa log mesin kopi (yang secara misterius menunjukkan lonjakan konsumsi kafein setiap hari Selasa, bahkan pada hari Kamis), dan mengukur medan elektromagnetik di sekitar kalender menggunakan alat yang tampak seperti pengocok telur yang dimodifikasi. Kecurigaan utamanya, seperti yang tersirat dari serangkaian catatan tempelnya ("_Apakah Anda secara sadar memanipulasi kontinum ruang-waktu untuk keuntungan pribadi? (lingkari Ya/Tidak/Mungkin)_"), adalah bahwa Barnaby adalah semacam penipu waktu skala kecil.
+
+## Pandemi Selasa dan Konsultasi Polihedron
+
+Sementara Brenda sibuk dengan catatan tempel dan pengocok telurnya, efek "Selasa Permanen" mulai menyebar dengan cara yang mengkhawatirkan. Fiona Ficklewick dari Akuntansi tiba-tiba kehilangan kemampuannya untuk mengingat hari apa pun selain Selasa; dia menghabiskan sepanjang hari Rabu mencoba menyeimbangkan buku kas untuk hari Selasa minggu sebelumnya. Mesin fotokopi di ujung lorong mulai menolak menyalin dokumen apa pun kecuali yang diberi tanggal hari Selasa. Desas-desus tentang "Pandemi Selasa" menyebar lebih cepat daripada gosip tentang siapa yang menghabiskan biskuit terakhir di ruang istirahat.
+
+Dalam keputusasaan yang semakin meningkat, Barnaby berpaling pada satu-satunya sumber kebijaksanaan lain di mejanya: dodecahedron lavender. Dia mulai melemparnya dengan ritualistik setiap pagi sebelum Brenda tiba dengan catatan tempel terbarunya. 'Teko Berdansa'? Tidak membantu. 'Kumparan Benang Kusut'? Terlalu metaforis. 'Wortel Merajuk'? Hanya membuatnya ingin salad.
+
+Setelah serangkaian Selasa yang terasa tak berujung (meskipun secara teknis hanya beberapa hari kalender standar), dodecahedron itu mendarat di sisi yang belum pernah ia perhatikan sebelumnya: sebuah simbol yang tampak seperti 'Stopkontak Menguap'. Tiba-tiba, sebuah ingatan samar muncul di benak Barnaby. Bibi Mildred, saat memberikan kalender itu, pernah berkata dengan riang, "Ingat, Barnaby sayang, jika benda kecil ini bertingkah aneh, periksa saja colokannya! Dan jangan pernah, dalam kondisi apa pun, menyimpannya di dekat keju biru."
+
+Barnaby, yang selama ini menganggap kalender itu hanya sepotong plastik dan kertas biasa, membaliknya dengan hati-hati. Di bagian belakang, tersembunyi di bawah stiker "Selamat Ulang Tahun ke-30!", ada sebuah port kecil yang tampak aneh dan sebuah pelat logam kecil bertuliskan: *ChronoGuard Industries - Penstabil Realitas Temporal Model S (Selasa)*.
+
+## Penjelasan yang Tidak Memuaskan dan Solusi Musikal
+
+Sebuah manual instruksi mini, yang terselip di kompartemen baterai yang kosong (menjelaskan mengapa benda itu macet), memberikan pencerahan – dalam bentuk serangkaian puisi limerick yang membingungkan. Rupanya, kalender itu bukan sekadar kalender. Itu adalah perangkat eksperimental yang dirancang untuk 'mengunci' persepsi pengguna pada satu hari tertentu, dimaksudkan untuk "meditasi fokus mendalam" atau "menghindari rapat hari Senin yang mengerikan". Sayangnya, Model S ini memiliki cacat desain: ia cenderung macet secara permanen pada hari Selasa jika daya baterainya habis atau jika diletakkan terlalu dekat dengan keju biru (sesuatu tentang spora jamur dan medan kroniton, manual itu tidak terlalu jelas).
+
+Dodecahedron itu, ternyata, adalah alat diagnostik/kunci reset universal. Setiap simbol mewakili status perangkat atau instruksi reset. 'Stopkontak Menguap' berarti: "Daya rendah kritis atau gangguan koneksi. Segera pindahkan ke sumber daya alternatif dan lakukan prosedur reset standar."
+
+Prosedur reset standar, menurut limerick terakhir dalam manual, melibatkan: mencolokkan perangkat ke stopkontak dinding yang berbeda (idealnya yang tidak pernah digunakan untuk pemanggang roti), memutarnya tiga kali berlawanan arah jarum jam, dan secara bersamaan menyanyikan nada pembuka dari lagu tema acara TV anak-anak tahun 80-an tentang hamster luar angkasa.
+
+Dengan Brenda Gasket yang mengintip curiga dari balik kubikelnya, Barnaby dengan gugup melakukan ritual tersebut. Dia mencabut kabel pengisi daya ponselnya, mencolokkan kalender itu, memutarnya tiga kali sambil bersenandung gugup nada yang samar-samar diingatnya tentang hewan pengerat pemberani di galaksi jauh.
+
+Ada suara *klik* lembut, diikuti oleh dengungan rendah. Lembaran kalender berputar cepat, melewati serangkaian Selasa sebelum akhirnya berhenti dengan mantap pada: **RABU**.
+
+Keheningan melanda lantai 7 DPKHS. Fiona Ficklewick tiba-tiba berseru, "Ya Tuhan, ini hari Rabu! Saya belum membayar tagihan listrik!" Mesin fotokopi mulai mengeluarkan salinan memo hari Senin dengan kecepatan tinggi. Tuan Pinstripe keluar dari kantornya, tampak bingung tetapi lega. Pandemi Selasa telah berakhir.
+
+Barnaby diam-diam mencabut kalender itu dan meletakkannya kembali di mejanya, di samping dodecahedron lavender yang sekarang tampak jauh lebih bijaksana. Kehidupan kembali normal, atau setidaknya senormal mungkin di Departemen Penyesuaian Hal-Hal Sepele. Keesokan harinya, sebuah catatan tempel baru muncul di monitor Barnaby. Bunyinya: _"Insiden ditutup. Lain kali, mohon pertimbangkan menggunakan aplikasi kalender digital. Lebih stabil secara temporal. Hormat kami, Manajemen."_ Barnaby hanya tersenyum tipis, memutar dodecahedron di tangannya. Mungkin sedikit ketidakstabilan temporal sesekali tidak terlalu buruk.
+
+---
+**Illustration:** "A bewildered office worker, Barnaby Bumble, stands at his depressingly beige desk, nervously performing a ritual: he's plugging a desk calendar (stuck on 'TUESDAY') into a wall socket while rotating it counter-clockwise and humming nervously. Next to the calendar sits a lavender paper dodecahedron with bizarre symbols like a 'Dancing Teapot' and a 'Sulking Carrot'. In the background, his colleague Brenda Gasket peeks suspiciously over a cubicle wall, holding a neon sticky note and a modified egg whisk."

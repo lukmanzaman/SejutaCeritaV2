@@ -1,0 +1,48 @@
+# Kepala Berputar Rambut Bertambah
+
+## Sensasi yang Agak Familiar dan Garis Rambut yang Mundur Teratur
+
+Budi Prakoso adalah pria yang hidupnya berjalan seperti jarum jam yang sangat membosankan, mungkin bahkan sedikit rusak sehingga detiknya kadang terasa berulang. Sebagai seorang akuntan junior di firma "Hitung Mundur & Rekan" (nama yang ironisnya selalu membuatnya sedikit cemas), rutinitas adalah agamanya. Kopi pukul 7:15, macet pukul 7:45, spreadsheet pukul 8:30, makan siang nasi kotak pukul 12:05 (selalu lima menit terlambat karena antrian microwave), dan seterusnya hingga kepulangan pukul 17:00 pas. Namun, belakangan ini, ada kerikil di sepatu keteraturannya: déjà vu.
+
+Bukan déjà vu biasa yang sekilas terasa seperti pernah ke suatu tempat atau mendengar percakapan yang sama. Tidak. Déjà vu Budi lebih spesifik, lebih personal, dan, sejujurnya, agak mengganggu. Rasanya seperti dia pernah menyikat giginya dengan sudut yang persis sama kemarin, atau pernah melihat cicak yang sama persis jatuh dari plafon minggu lalu (padahal dia yakin cicak itu sudah jadi santapan semut). Puncaknya adalah ketika dia merasa *pasti* sudah pernah melihat iklan televisi yang sama persis, berulang-ulang, untuk produk bernama "Follicle Fusion 5000".
+
+Iklan itu sendiri sudah cukup absurd. Dibintangi oleh pria bernama (menurut teks super kecil di layar) "Barry Prima Sekali", yang senyumnya terlalu lebar hingga tampak menyakitkan, dan rambutnya... oh, rambutnya. Itu bukan rambut normal. Itu lebih mirip padang rumput sintetis yang sangat antusias, berwarna hitam legam yang tidak alami, dan berkilau di bawah lampu studio seolah-olah baru saja dipoles dengan semir sepatu. Barry akan mengacungkan botol Follicle Fusion 5000 sambil berteriak (ya, berteriak), "GARIS RAMBUT MUNDUR? JANGAN MUNDUR DARI KEPERCAYAAN DIRI! FOLICLE FUSION 5000 MEMBAWA MASA DEPAN KE KEPALA ANDA, SEKARANG!" Lalu dia akan tertawa, tawa yang terdengar seperti kaleng kerupuk digulingkan menuruni tangga.
+
+Setiap kali Budi melihat iklan ini – dan rasanya dia sudah melihatnya ratusan kali, meskipun logikanya mengatakan itu tidak mungkin – sensasi déjà vu yang kuat mencengkeramnya. Rasanya seperti dia sudah *pernah* merasakan keputusasaan yang sama terhadap garis rambutnya yang memang perlahan tapi pasti sedang melakukan retret strategis dari dahinya. Rasanya seperti dia sudah *pernah* tergoda oleh janji palsu rambut lebat Barry Prima Sekali.
+
+## Eksperimen di Kamar Mandi dan Pertumbuhan yang Tidak Diinginkan
+
+Didorong oleh campuran keputusasaan dan sensasi déjà vu yang membingungkan (mungkin dia memang ditakdirkan untuk mencoba ini?), Budi akhirnya membeli sebotol Follicle Fusion 5000 dari toko obat yang remang-remang di sudut jalan. Botolnya sendiri terasa aneh di tangannya, sedikit licin dan mengeluarkan bau samar seperti kaus kaki basah yang coba disamarkan dengan aroma lavender murahan. Instruksinya sederhana: "Oleskan secukupnya pada area yang membutuhkan intervensi folikular. Hindari kontak dengan mata, akal sehat, dan hewan peliharaan kecil."
+
+Malam pertama, Budi mengoleskan cairan kehijauan itu ke kulit kepalanya yang mulai menipis. Rasanya dingin, lalu sedikit gatal. Tidak terjadi apa-apa. Malam kedua, sama. Malam ketiga, dia mulai merasakan déjà vu saat mengoleskannya. *Rasanya aku sudah pernah melakukan ini persis seperti ini semalam*, pikirnya, *tapi aku yakin semalam aku pakai tangan kiri, sekarang tangan kanan.* Logikanya mulai goyah.
+
+Kemudian, pada pagi hari kelima, sesuatu terjadi. Bukan di kepalanya. Saat bercukur, Budi melihatnya. Tepat di ujung hidungnya, tumbuh beberapa helai rambut halus berwarna gelap. Panik, dia memeriksa bagian tubuh lain. Ada beberapa helai di punggung tangannya, dekat buku jari. Dan yang paling mengerikan, ketika dia menyingkirkan poninya (yang semakin tipis), dia melihatnya di cermin: tepat di tengah dahinya, beberapa sentimeter di atas alisnya, tumbuh sehelai rambut tunggal, hitam, tebal, dan sudah mulai mengeriting seperti per yang lepas.
+
+Déjà vu-nya semakin parah. Percakapan dengan rekan kerjanya terasa seperti skrip yang diulang. Perjalanan pulangnya terasa seperti rekaman yang diputar ulang. Bahkan rasa nasi kotak makan siangnya terasa sangat, sangat familiar. Dia yakin pernah makan ayam goreng dengan tingkat kerenyahan yang *persis* sama minggu lalu.
+
+## Telepon ke Ketiadaan dan Konsultasi dengan Pakar Aneh
+
+Putus asa, Budi mencoba menghubungi nomor layanan pelanggan yang tertera di botol Follicle Fusion 5000. Setelah nada tunggu yang memainkan versi instrumental lagu dangdut populer dengan sangat buruk selama lima menit (déjà vu lagi? Dia yakin pernah mendengar nada tunggu ini di tempat lain), sebuah suara otomatis yang ceria menjawab:
+
+"Selamat datang di Pusat Kebahagiaan Folikular Follicle Fusion 5000! Untuk pertanyaan tentang rambut yang tumbuh di tempat yang salah, tekan satu. Untuk sensasi déjà vu yang mengganggu, tekan dua. Untuk keluhan tentang Barry Prima Sekali, tekan tiga. Jika Anda merasa terjebak dalam lingkaran waktu pribadi, mohon tetap di jalur dan seorang spesialis temporal akan segera membantu Anda... mungkin."
+
+Budi menekan dua. Suara itu melanjutkan, "Sensasi déjà vu adalah efek samping yang jarang namun menarik. Ini mungkin menunjukkan bahwa produk kami bekerja pada tingkat kuantum, menyelaraskan kembali garis waktu pribadi Anda dengan potensi rambut maksimal Anda. Atau mungkin Anda hanya kurang tidur. Coba minum lebih banyak air. Terima kasih telah menghubungi Pusat Kebahagiaan Folikular!" Lalu sambungan terputus.
+
+Frustrasi, Budi mencari bantuan online. Dia menemukan sebuah forum aneh yang didedikasikan untuk "Anomali Temporal Lokal dan Produk Konsumen". Di sana, dia menemukan nama Dr. Arifin Wibawa, seorang "pakar independen dalam dislokasi persepsi temporal minor". Setelah bertukar beberapa email yang membingungkan (Dr. Wibawa tampaknya percaya bahwa déjà vu Budi disebabkan oleh "kebocoran chronoton sekunder" dari dimensi ke-7 yang dipicu oleh "matriks bio-resonansi" dalam Follicle Fusion 5000), mereka setuju untuk bertemu di sebuah kedai kopi yang terkenal dengan kopinya yang biasa saja dan wi-fi yang tidak stabil.
+
+Dr. Wibawa ternyata adalah pria kecil kurus dengan kacamata tebal dan rambut yang berdiri acak-acakan, seolah-olah dia baru saja mengalami ledakan statis kecil. Dia berbicara dengan cepat, melompat dari satu teori konspirasi ke teori lainnya. "Ah, Tuan Prakoso! Kasus klasik paparan chronoton tingkat rendah!" serunya tanpa basa-basi. "Follicle Fusion 5000 itu, saya curiga, menggunakan ekstrak lumut dari Kawah Ijen yang secara tidak sengaja terkontaminasi oleh sisa-sisa eksperimen perjalanan waktu militer rahasia tahun 70-an! Itu menjelaskan déjà vu *dan* pertumbuhan rambut acak! Partikel waktu merangsang folikel secara sporadis!"
+
+## Kebenaran yang Jauh Lebih Membosankan (dan Sedikit Bau)
+
+Budi mendengarkan dengan campuran antara ketakutan dan kebingungan. Mungkinkah ini benar? Apakah garis rambutnya yang mundur adalah korban konspirasi antar-dimensi?
+
+Namun, beberapa hari kemudian, kebenaran terungkap dengan cara yang jauh lebih membosankan. Sepupu Budi, seorang ahli kimia kosmetik yang bekerja untuk perusahaan saingan, kebetulan melihat botol Follicle Fusion 5000 di kamar mandi Budi. "Oh, ini?" katanya sambil mencibir. "Produk gagal dari lab lama kami. Kami menyebutnya 'Eksperimen Lumut Bau'. Bahan utamanya ekstrak lumut gua dari Sukabumi, bukan Ijen. Tidak ada chronoton, hanya senyawa alkaloid ringan yang ternyata punya efek samping psikoaktif aneh pada beberapa orang – semacam halusinasi déjà vu ringan. Dan ya, itu juga merangsang folikel rambut secara acak. Makanya tumbuh di hidungmu. Kami membuang formulanya karena terlalu tidak stabil dan baunya mengerikan."
+
+Jadi, tidak ada dimensi ke-7. Tidak ada partikel waktu. Hanya lumut bau dari Sukabumi dan efek samping psikoaktif ringan. Déjà vu Budi hanyalah efek samping kimiawi. Iklan yang berulang itu? Hanya karena dia menonton saluran TV kabel murah yang memutar iklan yang sama terus-menerus. Dr. Wibawa? Hanya orang aneh yang kebanyakan baca internet.
+
+Budi berhenti menggunakan Follicle Fusion 5000. Sensasi déjà vu palsunya perlahan memudar. Rambut di hidung dan tangannya rontok. Namun, rambut keriting tunggal di tengah dahinya tetap bertahan, seperti monumen kecil untuk seluruh pengalaman absurd itu. Dia memutuskan untuk membiarkannya. Itu memberinya sedikit karakter.
+
+Dia mempertimbangkan untuk menuntut Follicle Fusion 5000, tetapi entah kenapa, mengisi formulir keluhan terasa sangat... familiar. Dia memutuskan untuk tidak melakukannya. Hidup sudah cukup membingungkan tanpa perlu mengulanginya lagi. Keesokan harinya, saat menonton TV, iklan Follicle Fusion 5000 muncul lagi. Barry Prima Sekali masih tersenyum lebar. Tapi kali ini, Budi memperhatikan sesuatu yang baru: teks super super kecil di bagian bawah layar, bergerak sangat cepat. Bunyinya: "Peringatan: Dapat menyebabkan sensasi pengulangan minor, pertumbuhan rambut tak terduga, keraguan ringan terhadap realitas, dan keinginan kuat untuk membeli lebih banyak produk kami. Gunakan sesuka Anda." Budi hanya bisa menggelengkan kepalanya dan tertawa. Rasanya dia pernah tertawa persis seperti ini sebelumnya.
+
+---
+**Illustration:** "A slightly panicked man, Budi, staring wide-eyed into a bathroom mirror. A single, defiant curly black hair sprouts absurdly from the middle of his forehead. On the sink counter, a bottle labeled 'Follicle Fusion 5000' with a picture of a man with impossibly perfect hair (Barry Prima Sekali) is emitting a faint, suspicious green vapor. The overall style is cartoonish and slightly surreal, capturing Budi's bewildered expression and the absurdity of the situation."

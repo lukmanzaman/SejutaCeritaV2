@@ -1,0 +1,82 @@
+# Riwayat Aroma dari Lembaran Kemarin
+
+Pak Tulus Wangkara, seorang pensiunan juru arsip yang kini mendedikasikan hidupnya pada seni penyulingan wewangian yang tidak biasa, percaya bahwa setiap berita memiliki aromanya sendiri. Di Kota Wangi Kertas, sebuah pemukiman urban yang anehnya terobsesi dengan aroma kertas bekas dan tinta cetak segar, praktik Pak Tulus dianggap eksentrik bahkan oleh standar lokal. Ia menghabiskan hari-harinya menggunting berita dari koran-koran lama, mengkategorikannya bukan berdasarkan topik atau tanggal, melainkan berdasarkan 'potensi aromatik'-nya, lalu menyulingnya menjadi minyak esensial yang ia sebut "Eau de Berita". Prosesnya melibatkan rendaman potongan koran dalam minyak kelapa murni yang dipanaskan dengan hati-hati di atas kompor sumbu yang apinya dijaga serendah napas bayi capung, sebuah teknik yang ia klaim diwariskan dari nenek buyutnya yang konon bisa mencium gosip dari jarak tiga blok.
+
+## ## Bab I: Laboratorium Bau di Gang Melati IV
+
+Rumah Pak Tulus, terletak di ujung Gang Melati IV yang berkelok seperti usus dua belas jari raksasa, lebih mirip perpustakaan yang mengalami krisis identitas daripada tempat tinggal. Rak-rak kayu memenuhi dinding, bukan berisi buku, melainkan tumpukan koran yang terorganisir rapi berdasarkan dekade, jenis berita (politik, kriminal, hiburan, olahraga, kolom resep masakan nenek lampau), dan yang terpenting, 'profil olfaktori' yang hanya dipahami oleh Pak Tulus sendiri. Di sudut ruangan, sebuah alat penyulingan tembaga antik berkilauan remang, mengeluarkan uap tipis beraroma ambigu—campuran antara debu kertas tua, asam cuka samar (efek samping tinta jenis tertentu, menurut Pak Tulus), dan kadang-kadang, kejutan seperti aroma petrichor palsu (dari berita tentang hujan pertama musim kemarau) atau bau samar ban terbakar (dari laporan kecelakaan lalu lintas).
+
+"Klipping, minggir sedikit, Nak," kata Pak Tulus lembut pada kucing belang tiga kesayangannya yang sedang tidur nyenyak di atas tumpukan koran *Warta Senja* edisi 1982. Klipping, dinamai sesuai hobi utama pemiliknya, hanya menggeliat malas, ekornya menyapu headline berita "Inflasi Meroket, Harga Cabai Setara Permata". Pak Tulus menghela napas. "Kau selalu memilih berita paling depresif untuk tidur siang."
+
+Hari itu, Pak Tulus sedang mengerjakan proyek ambisius: menyuling esensi dari serangkaian berita kemenangan tim bulu tangkis lokal di kejuaraan antar-RW tahun 1995. Ia berharap menciptakan aroma yang bisa membangkitkan semangat kompetisi sehat dan keinginan mendadak untuk membeli raket baru. "Ini butuh presisi," gumamnya sambil meneteskan minyak hasil sulingan ke dalam botol kecil berwarna amber. "Terlalu banyak kolom 'Sorak Sorai Penonton', aromanya jadi terlalu riuh. Kurang bagian 'Pidato Ketua Panitia', nanti kurang unsur formalitasnya."
+
+Efek minyak "Eau de Berita" ciptaannya memang ajaib sekaligus merepotkan. Minyak dari berita "Pasar Murah Diserbu Warga" bisa membuat penggunanya tiba-tiba merasa harus membeli lima kilogram gula pasir meskipun tidak membutuhkannya. Aroma dari "Penemuan Spesies Kumbang Baru di Hutan Kota" cenderung membuat orang berbicara dengan suara berbisik dan berjalan berjinjit seolah takut mengganggu ekosistem sekitar. Yang paling populer, meskipun sulit diproduksi, adalah "Libur Panjang Telah Tiba", yang memberikan sensasi relaksasi mendalam disertai halusinasi ringan mendengar suara deburan ombak dan penjual es kelapa muda.
+
+Namun, ada satu arsip yang sangat dijaga Pak Tulus, tersembunyi di kotak kayu cendana di bawah tempat tidurnya. Itu adalah kliping tunggal dari koran lokal tahun 1978, berjudul "Durian Pak Sanusi Memenangkan Kontes Durian Bernyanyi Tingkat Kecamatan". Berita absurd ini, tentang durian yang konon mengeluarkan nada melodius saat matang sempurna, dianggap Pak Tulus memiliki potensi aroma yang terlalu kuat, terlalu murni, mungkin terlalu membingungkan untuk disuling sembarangan. Ia menyimpannya untuk 'keadaan darurat olfaktori' yang belum terdefinisi.
+
+## ## Bab II: Keusilan di Ujung Gang dan Kecurigaan yang Salah Alamat
+
+Kehidupan tenang Pak Tulus mulai terusik oleh kehadiran tetangga barunya, Ibu Rumi Gunjing. Sesuai namanya, Ibu Rumi memiliki ketertarikan tak tertahankan pada urusan orang lain dan hidung yang tampaknya bisa mencium gosip terbaru dari balik tembok beton sekalipun. Ia sering terlihat mondar-mandir di depan rumah Pak Tulus, pura-pura menyapu teras yang sudah bersih kinclong, matanya melirik penasaran ke arah jendela laboratorium improvisasi Pak Tulus.
+
+"Selamat pagi, Pak Tulus!" sapanya suatu hari dengan nada terlalu ceria, saat Pak Tulus sedang menjemur beberapa lembar koran *Fajar Nusantara* di halaman depan (untuk menghilangkan kelembaban berlebih sebelum disuling, katanya). "Sedang apa, Pak? Kok jemur koran? Nggak basah, kan?"
+
+"Oh, ini bagian dari proses, Bu Rumi," jawab Pak Tulus sedikit canggung, mencoba menutupi judul berita "Skandal Penggelapan Dana Bantuan Sosial" dengan tangannya. "Semacam... pengeringan aromatik."
+
+"Aromatik?" Mata Ibu Rumi berbinar. "Wah, seperti minyak esensial itu ya, Pak? Saya suka sekali yang lavender, bikin tidur nyenyak!"
+
+Pak Tulus hanya tersenyum tipis. Lavender terlalu biasa baginya. Dunianya adalah tentang aroma kompleks kemacetan pagi hari, euforia sesaat pengumuman pemenang lotre, atau ketegangan subtil menunggu hasil sidang pengadilan.
+
+Beberapa hari kemudian, Pak Tulus mulai menyadari keanehan. Tumpukan koran tabloid gosip selebriti di rak "Hiburan Ringan Sekali Pakai"-nya tampak berkurang secara misterius. Lalu, ia mencium aroma samar "Perceraian Artis Papan Tengah" bercampur dengan bau terasi dari arah rumah Ibu Rumi. Puncaknya adalah ketika Pak Lurah, yang biasanya tenang dan bijaksana, tiba-tiba saja dalam rapat RW membahas pentingnya memilih warna cat pagar yang serasi se-RW dengan semangat menggebu-gebu yang tak wajar, mirip nada debat calon legislatif. Pak Tulus curiga, aroma "Debat Kusir Kandidat Lokal" hasil sulingannya mungkin telah bocor.
+
+Kecurigaannya, entah bagaimana, justru jatuh pada Pak Bejo, penjual tahu keliling yang selalu mangkal di ujung gang. Pak Bejo adalah pria pendiam yang selalu tersenyum simpul dan, yang mencurigakan bagi Pak Tulus, gerobaknya selalu menebarkan aroma samar lavender—aroma yang menurut Pak Tulus terlalu 'normal' dan 'menenangkan' di tengah kekacauan aromatik Kota Wangi Kertas. *Mungkinkah dia mencoba menutupi jejak? Mencuri ideku?* pikir Pak Tulus paranoid. *Lavender itu pasti kamuflase!*
+
+Ia mulai mengamati Pak Bejo secara diam-diam. Mencatat jam berapa ia datang dan pergi, jenis tahu apa yang paling laris (tahu putih biasa, tidak ada yang mencurigakan), bahkan mencoba menganalisis pola kepulan asap dari kompor kecil di gerobaknya. Tentu saja, ia tidak menemukan apa-apa selain fakta bahwa Pak Bejo adalah penjual tahu yang sangat konsisten dan mungkin hanya menyukai aroma lavender. Ini adalah contoh klasik dari apa yang para detektif (dalam novel-novel yang pernah dibaca Pak Tulus) sebut sebagai ikan haring merah, atau dalam kasus ini, mungkin tahu berbumbu lavender merah.
+
+Sementara itu, Klipping si kucing tampak gelisah. Ia sering duduk di depan pintu rumah Ibu Rumi, mengendus-endus bagian bawah pintu dengan kumis bergetar, lalu kembali ke Pak Tulus dengan tatapan yang seolah berkata, "Bukan penjual tahu itu, Bodoh!"
+
+## ## Bab III: Eksperimen Gagal dan Bom Aroma Sentimen
+
+Ibu Rumi, yang ternyata memang 'meminjam' beberapa kliping tabloid dari tumpukan Pak Tulus (beserta sebotol kecil minyak "Kemenangan Pemilu Lokal" yang ia kira minyak angin biasa), mencoba melakukan eksperimen sendiri di dapurnya. Tanpa alat penyulingan canggih Pak Tulus, ia hanya merebus potongan berita dalam panci berisi air dan sedikit minyak jelantah sisa menggoreng pisang. Hasilnya adalah uap pekat yang beraroma membingungkan—campuran antara skandal selebriti basi, harapan palsu pemilu, dan bau pisang goreng gosong.
+
+Tidak puas, ia memutuskan untuk 'meningkatkan' efeknya. Ia ingat Pak Tulus pernah bergumam tentang potensi bahaya mencampur aroma berita yang kontras. Tentu saja, bagi Ibu Rumi, 'bahaya' terdengar seperti 'tantangan menarik'. Ia mengumpulkan beberapa botol kecil hasil 'pinjaman' sebelumnya: "Indeks Saham Anjlok Drastis", "Gelombang Panas Melanda Pesisir Utara", "Anak Kucing Hilang Ditemukan Selamat di Atas Pohon Mangga", dan tentu saja, sisa "Perceraian Artis Papan Tengah". Dengan semangat seorang alkemis gila yang baru saja menemukan resep kopi instan, ia menuangkan semua isi botol itu ke dalam sebuah baskom, menambahkan sedikit air mawar (untuk 'sentuhan elegan'), lalu meletakkannya di bawah kipas angin yang dihadapkan ke jendela.
+
+Apa yang terjadi selanjutnya akan dikenang dalam sejarah Gang Melati IV sebagai "Insiden Sentimen Campur Aduk".
+
+Angin sore yang lembut membawa campuran aroma aneh itu ke seluruh penjuru gang. Efeknya instan dan kacau. Bapak-bapak yang sedang bermain catur di pos ronda tiba-tiba membanting papan catur dan mulai berdebat sengit tentang portofolio investasi imajiner mereka. Ibu-ibu yang sedang arisan mendadak merasa gerah luar biasa dan mulai mengipasi diri dengan tatakan gelas sambil menangis terharu karena teringat anak kucing tetangga yang hilang minggu lalu (padahal sudah ditemukan). Anak-anak yang sedang bermain kelereng berhenti, menatap langit dengan tatapan kosong, lalu serempak mengeluh tentang cuaca panas sambil sesekali tersenyum tanpa alasan jelas.
+
+Pak Tulus, yang sedang mencoba menyeduh teh melati untuk menenangkan sarafnya setelah seharian menguntit Pak Bejo tanpa hasil, segera mengenali kekacauan aromatik itu. Udara dipenuhi lapisan bau kepanikan finansial, kegerahan fisik, kelegaan kecil yang tidak relevan, dan sentuhan pahit perceraian selebriti. "Ini... ini bencana olfaktori!" serunya. Klipping melompat ke pangkuannya, bulunya berdiri, mengeong cemas ke arah rumah Ibu Rumi.
+
+"Ah, Klipping! Kau benar!" Pak Tulus menepuk kepalanya. "Bukan Pak Bejo! Aroma lavender itu hanya pengalih perhatian! Ini pasti ulah..." Matanya menoleh ke rumah Ibu Rumi, di mana kepulan asap tipis beraroma aneh masih terlihat keluar dari jendela dapur.
+
+## ## Bab IV: Penawar Berduri dan Harmoni Sumbang
+
+Di tengah kepanikan aromatik yang melanda Gang Melati IV, Pak Tulus tahu ia harus bertindak cepat. Campuran sentimen negatif dan positif yang tidak beraturan ini bisa menyebabkan kerusakan psikologis jangka panjang, atau setidaknya membuat semua orang bertengkar tentang hal-hal sepele sambil sesekali menangis bahagia tanpa sebab. Ia membutuhkan penawar. Sesuatu yang kuat, murni, dan cukup aneh untuk menimpa kekacauan ini.
+
+Pikirannya langsung tertuju pada kotak kayu cendana di bawah tempat tidurnya. Kliping berharga itu: "Durian Pak Sanusi Memenangkan Kontes Durian Bernyanyi Tingkat Kecamatan" dari tahun 1978. Berita ini absurd, spesifik, dan mewakili sebuah kemenangan yang begitu aneh hingga melampaui logika sentimen biasa. Mungkin ini jawabannya.
+
+Dengan tangan sedikit gemetar, Pak Tulus mengambil kliping itu. Kertasnya sudah menguning rapuh, tapi tinta judulnya masih terbaca jelas. Ia membawanya ke alat penyulingan tembaganya. Kali ini, ia tidak menggunakan minyak kelapa, melainkan alkohol murni berkadar tinggi yang biasa ia gunakan untuk membersihkan peralatan—ia butuh ekstraksi cepat dan kuat. Prosesnya dipercepat, mengabaikan beberapa protokol keamanan minor (seperti memastikan tidak ada Klipping dalam radius ledakan potensial).
+
+Dalam beberapa menit, beberapa tetes cairan bening kehijauan terkumpul di labu penampung. Aromanya... sulit dideskripsikan. Bukan sekadar bau durian matang yang menyengat, tapi ada nada tambahan—semacam kegembiraan naif, kebanggaan atas pencapaian yang tidak masuk akal, dan sedikit melodi sumbang imajiner. Itu adalah aroma kemenangan spesifik yang membingungkan. "Eau de Durian Juara Bernyanyi," gumam Pak Tulus.
+
+Ia segera menuangkan beberapa tetes ke dalam diffusernya yang paling besar, sebuah alat keramik berbentuk buah nanas yang bisa menyebarkan aroma hingga radius 50 meter. Ia meletakkannya di depan pintu rumahnya dan menyalakannya dengan kekuatan penuh.
+
+Perlahan tapi pasti, aroma durian juara yang aneh itu mulai menyebar, melawan dan akhirnya menetralkan "Sentimen Campur Aduk". Efeknya tidak kalah aneh dari penyebab kekacauan. Bapak-bapak di pos ronda berhenti berdebat soal saham, mulai saling pandang, lalu serempak bersenandung lagu anak-anak tentang buah-buahan dengan nada fals. Ibu-ibu berhenti mengipasi diri dan menangis, kini mereka malah tersenyum-senyum sendiri sambil mencoba mengingat lirik lagu "Kebunku" versi durian. Anak-anak mulai menggelindingkan kelereng mereka sambil bernyanyi tentang durian yang bisa berdendang. Kepanikan mereda, digantikan oleh suasana absurditas musikal yang tenang dan sedikit bau durian.
+
+## ## Bab V: Pengakuan Beraroma dan Kesimpulan Kertas Usang
+
+Pintu rumah Ibu Rumi terbuka pelan. Ia melangkah keluar dengan mata berkaca-kaca, hidungnya berkedut mencium aroma durian juara. Ia berjalan sempoyongan ke arah Pak Tulus, dan tanpa diminta, mulai bersenandung tentang penyesalannya telah mencuri kliping dan menyebabkan kekacauan, semuanya dalam irama lagu "Naik Delman" yang temponya diperlambat.
+
+"Saya... (senandung durian)... minta maaf, Pak Tulus... (senandung lagi)... Saya hanya penasaran... (senandung tentang kulit durian)... dan ingin tahu rasanya jadi pusat perhatian..." ucapnya di sela-sela senandung aneh yang tampaknya tak bisa ia hentikan.
+
+Pak Tulus, yang juga sedikit terpengaruh oleh aroma ciptaannya sendiri dan merasa ingin menepuk-nepuk buah durian imajiner, mengangguk paham. "Saya mengerti, Bu Rumi. Tapi 'Eau de Berita' ini bukan mainan. Setiap berita punya konsekuensi aromatiknya sendiri. Mencampur 'Anjloknya Saham' dengan 'Kucing Hilang Ditemukan' itu seperti mencoba membuat rujak dengan bahan semen dan gula kapas. Hasilnya tidak bisa diprediksi, dan kemungkinan besar tidak enak."
+
+Ibu Rumi mengangguk sedih, masih bersenandung lirih. Gencatan senjata yang agak aneh dan beraroma durian pun tercapai di Gang Melati IV. Warga perlahan kembali normal, meskipun selama beberapa hari ke depan masih sering terdengar senandung spontan tentang buah-buahan tropis di saat-saat yang tidak terduga.
+
+Pak Tulus Wangkara merenung. Penemuannya mungkin terlalu kuat, terlalu aneh, terlalu mudah disalahgunakan oleh mereka yang didorong oleh rasa ingin tahu atau sekadar kebosanan. Ia memutuskan untuk menyimpan sebagian besar koleksi "Eau de Berita"-nya, terutama yang berasal dari berita utama yang sensasional atau emosional. Untuk sementara waktu, ia akan fokus pada penyulingan aroma yang lebih tenang dan netral.
+
+Ia mulai mengumpulkan halaman teka-teki silang yang sudah terisi penuh, kolom prakiraan cuaca cerah, dan jadwal kereta api yang tepat waktu. Ia membayangkan menciptakan "Eau de Sudoku Terpecahkan" (untuk kejernihan pikiran), "Aroma Angin Sepoi-Sepoi Pagi Hari" (untuk ketenangan), dan mungkin "Esensi Jadwal Tanpa Penundaan" (untuk rasa keteraturan).
+
+Di sudut ruangannya, Klipping si kucing tidur pulas di atas tumpukan kliping resep kue lapis legit, tampak damai. Udara di rumah Pak Tulus kini terasa lebih tenang, hanya menyisakan aroma samar kertas tua, sedikit bau alkohol sisa penyulingan durian, dan harapan akan hari esok yang beritanya... cukup membosankan untuk disuling menjadi sesuatu yang menenangkan. Kota Wangi Kertas mungkin tidak akan pernah sama lagi, tapi setidaknya, untuk saat ini, gang itu hanya beraroma seperti gang biasa, dengan sedikit sisa-sisa melodi durian yang samar di udara.
+
+---
+**Illustration:** "A wide-angle, slightly distorted view of an Indonesian alleyway at dusk. In the foreground, an elderly man (Pak Tulus) with spectacles perched on his nose holds up a single, yellowed newspaper clipping titled 'Durian Pak Sanusi Memenangkan Kontes Durian Bernyanyi'. Behind him, his house overflows with stacks of old newspapers. In the background, neighbors are visible in various states of absurd bliss: one man hums while polishing an imaginary durian, a woman smiles serenely while fanning herself with a newspaper, kids roll marbles while singing off-key. Wisps of greenish vapor smelling faintly of durian emanate from a pineapple-shaped diffuser outside Pak Tulus's door. A striped cat (Klipping) naps peacefully amidst the paper chaos."

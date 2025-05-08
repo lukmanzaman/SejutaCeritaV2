@@ -1,0 +1,74 @@
+# Balada Dinding Berdengung dan Mimpi Terbang Rendah
+
+Pak Kumisnu tidak pernah bermaksud menciptakan sensasi lokal, apalagi sensasi antar-rukun-tetangga. Niat awalnya sungguh mulia, setidaknya menurut standarnya sendiri yang, harus diakui, agak melenceng dari kelaziman umum. Ia hanya ingin dinding bata merah pembatas tamannya dengan halaman Bu Laksmi, tetangga sebelah rumahnya yang terkenal dengan koleksi pot bunga bermotif wajah politisi era Orde Baru, berdiri tegak lurus sempurna. Benar-benar 90 derajat terhadap garis horizon imajiner yang hanya bisa dilihat oleh mata batinnya yang terlatih sebagai mantan wasit bulu tangkis tingkat kecamatan. Masalahnya, metode yang dipilihnya melibatkan sebuah mesin jet bekas tipe Dengkur 9000 yang dipasang dengan presisi mikroskopis ke permukaan dinding tersebut.
+
+## ## Prolog: Ambisi Vertikal dan Seekor Kapibara Filosofis
+
+Semua berawal dari Reginald van Persik, kapibara peliharaan Bu Laksmi. Bukan kapibara biasa, Reginald memiliki kecenderungan filosofis dan hobi bersandar pada dinding pembatas sambil merenungkan makna butiran debu di udara. Masalahnya, Reginald bukan kapibara berukuran saku. Beratnya yang setara dengan tiga karung beras kualitas premium, ditambah kebiasaannya bersandar di titik yang sama setiap pukul tiga sore sambil mendengarkan siaran radio nostalgia, perlahan tapi pasti membuat dinding bata merah itu miring. Kemiringannya memang hanya 0.78 derajat, tapi bagi Pak Kumisnu, yang pernah mendiskualifikasi pemain karena sudut pegangan raketnya melenceng 0.01 derajat dari standar Federasi Bulu Tangkis Antar Galaksi Bima Sakti (yang kantor cabangnya kebetulan ada di belakang pasar induk Kota Lampion Terbang), kemiringan itu adalah sebuah penghinaan terhadap hukum fisika dan estetika kerumahtanggaan.
+
+Setelah mencoba berbagai solusi konvensional—mulai dari menanam pohon bambu penyeimbang, memasang pasak baja anti karat berukir mantra tolak bala, hingga mencoba bernegosiasi dengan Reginald menggunakan bahasa isyarat kapibara yang ia pelajari dari kursus online meragukan—Pak Kumisnu menyerah pada pendekatan tradisional. Ia butuh solusi radikal. Solusi yang berbau kerosin dan memiliki potensi mengganggu jadwal tidur siang petugas keamanan kompleks.
+
+Di suatu malam yang diterangi bias lampu-lampu lampion khas Kota Lampion Terbang (yang ironisnya, lebih sering padam daripada menyala karena masalah pasokan listrik dari Pembangkit Listrik Tenaga Uap Kopi Luwak), Pak Kumisnu menemukan jawabannya di sebuah forum daring para penggemar modifikasi mesin pemotong rumput menjadi alat transportasi pribadi. Di sana, ia menemukan iklan penjualan "Mesin Dengkur 9000: Sedikit Berisik, Banyak Gaya". Deskripsinya menyebutkan mesin jet ini awalnya dirancang untuk prototipe becak terbang supersonik yang proyeknya dibatalkan karena pilot ujinya selalu ketiduran akibat suara dengkuran mesin yang monoton. Sempurna!
+
+## ## Instalasi Presisi dan Protes Pertama dari Petunia
+
+Proses instalasi Mesin Dengkur 9000 di dinding bata merahnya adalah sebuah mahakarya rekayasa absurdisme. Pak Kumisnu, dengan bantuan dua keponakannya yang lebih tertarik pada potensi mesin itu untuk memanggang sate secara instan, menghabiskan tiga hari tiga malam. Mereka menggunakan waterpass laser yang dimodifikasi, kalkulator sempoa warisan kakeknya, dan selotip industri berwarna pelangi. Mesin jet itu sendiri tidak terlalu besar, kira-kira seukuran dispenser galon air, namun tampak sangat gagah dengan lapisan krom kusam dan beberapa stiker sponsor minuman energi lokal yang sudah pudar.
+
+"Ingat, Gunawan, Tarjo," kata Pak Kumisnu pada keponakannya, "Dorongan mesin ini harus tepat mengarah 180 derajat dari vektor kemiringan dinding akibat kontemplasi eksistensial kapibara itu. Salah sedikit, dinding ini bisa terbang ke Klaten."
+
+Gunawan dan Tarjo hanya mengangguk, lebih sibuk memperdebatkan apakah nozzle mesin jet bisa dipakai untuk membuat kembang api dadakan saat malam tahun baru nanti.
+
+Pada hari keempat, mesin itu terpasang. Dengan upacara kecil yang hanya dihadiri oleh mereka bertiga dan seekor kucing belang tiga yang kebetulan lewat, Pak Kumisnu menekan tombol 'ON' yang ia pasang di panel kontrol darurat di ruang tamunya, persis di sebelah pajangan piala turnamen catur antar-hansip.
+
+Tidak ada ledakan dahsyat. Tidak ada raungan memekakkan telinga. Yang terdengar hanyalah suara dengkuran lembut, seperti suara kakek-kakek yang sedang tidur pulas setelah makan tiga piring nasi padang. Namun, getarannya terasa. Dinding bata merah itu bergetar halus, dan secara ajaib, perlahan kembali ke posisi 90 derajat yang didambakan Pak Kumisnu. Ia memeriksa dengan waterpass lasernya. Sempurna. Air matanya hampir menetes karena haru.
+
+Protes pertama tidak datang dari Bu Laksmi, atau dari Reginald van Persik (yang tampaknya menikmati sensasi pijat getar saat bersandar), melainkan dari Petunia Supremasi, tanaman petunia kesayangan Bu Laksmi yang potnya diletakkan persis di sisi lain dinding. Keesokan paginya, Bu Laksmi menemukan Petunia Supremasi tidak hanya mekar lebih ungu dari biasanya, tapi juga menggumamkan bait-bait puisi tentang ketidakadilan kosmik dan kerinduan pada pupuk kandang organik. Getaran konstan dari Mesin Dengkur 9000 tampaknya telah membangkitkan kesadaran laten dalam diri bunga tersebut. Puisi-puisinya, harus diakui, sangat buruk dan seringkali tidak berima.
+
+## ## Regulasi Kebisingan dan Seni Interpretasi Peraturan RT
+
+Keberadaan Mesin Dengkur 9000 di dinding Pak Kumisnu segera menjadi buah bibir di RT 07 "Semangat Membara Walau Kadang Padam". Beberapa warga mengagumi inovasi Pak Kumisnu, melihatnya sebagai simbol kemajuan teknologi tingkat kompleks perumahan. Yang lain khawatir. Bukan karena potensi bahayanya, tapi lebih karena suara dengkurannya yang monoton ternyata sangat efektif membuat orang mengantuk di jam kerja. Beberapa rapat penting di balai RT harus ditunda karena ketua RT dan jajarannya tertidur pulas di tengah pembahasan iuran sampah.
+
+Pak RT, seorang pensiunan guru tata buku bernama Pak Soleh Kertas, merasa perlu bertindak. Setelah melalui musyawarah mufakat yang alot (dan beberapa kali diselingi tidur siang massal tak terencana), diterbitkanlah Surat Edaran Nomor 007/RT07/SKMP/XI/2023 tentang "Pengaturan Tingkat Kebisingan Alat Pendorong Dinding Non-Konvensional".
+
+Isi surat edaran itu sendiri merupakan contoh puncak birokrasi absurd. Salah satu pasalnya berbunyi: "Penggunaan alat pendorong dinding bertenaga non-hewani (selanjutnya disebut APDBTN) diperbolehkan pada jam-jam produktif (09.00-11.30 dan 14.00-16.00 WIB), dengan tingkat kebisingan tidak melebihi desibel suara decakan cicak yang sedang jatuh cinta, atau setara dengan suara desahan lega setelah berhasil membuka tutup toples selai kacang yang macet."
+
+Pak Kumisnu membaca surat edaran itu dengan saksama. Ia mengambil meteran suara digitalnya, mengkalibrasinya dengan suara cicak di plafon rumahnya (yang kebetulan sedang kasmaran dengan cicak betina dari rumah sebelah), lalu mengukur suara Mesin Dengkur 9000. Hasilnya: suara dengkuran mesin itu ternyata sedikit *di bawah* ambang batas suara decakan cicak kasmaran. Namun, ada masalah lain. Pasal lain menyebutkan: "APDBTN tidak boleh dioperasikan saat ada acara hajatan, arisan ibu-ibu, atau ketika siaran langsung pertandingan bulu tangkis internasional sedang berlangsung di televisi."
+
+Ini dilema bagi Pak Kumisnu. Bagaimana jika Reginald van Persik memutuskan bersandar tepat saat final Indonesia Open disiarkan? Dindingnya bisa miring lagi! Ia memutuskan untuk menginterpretasikan peraturan itu secara harfiah dan sedikit kreatif. Ia memasang sensor khusus yang terhubung ke jadwal siaran televisi dan kalender sosial RT 07. Mesin Dengkur 9000 akan otomatis mati jika mendeteksi kata kunci seperti "hajatan", "arisan", "skor", "poin", atau nama-nama pemain bulu tangkis terkenal (yang daftarnya terus ia perbarui). Ini menyebabkan mesin sering mati-nyala secara acak, kadang hanya karena iklan sirup Marjan menayangkan adegan keluarga bahagia (dianggap sebagai bentuk 'hajatan' mini).
+
+## ## Perlombaan Absurditas dan Kemunculan Rival Tak Terduga
+
+Keberhasilan (yang relatif) Pak Kumisnu menginspirasi tetangga lain. Pak Bronto, yang tinggal dua rumah di seberang jalan, merasa tertantang. Pak Bronto adalah seorang kolektor perangko gagal yang beralih profesi menjadi 'konsultan solusi alternatif'. Dinding pagarnya sendiri tidak miring, tapi ia merasa perlu menunjukkan bahwa ada cara yang lebih elegan—atau setidaknya lebih aneh—untuk menjaga stabilitas struktural.
+
+Pak Bronto memperkenalkan "Sistem Keseimbangan Ekologis Tupai Terlatih" atau SKETT. Ini melibatkan jaringan katrol mini yang dipasang di sepanjang dinding pagarnya, dioperasikan oleh lima ekor tupai yang dilatih khusus (bernama Alpha, Beta, Gamma, Delta, dan Epsilon) untuk menarik atau mengulur tali sesuai dengan sensor kemiringan berbasis pendulum air raksa. Sebagai imbalan, tupai-tupai itu diberi makan kacang almond organik impor setiap jam.
+
+Persaingan antara Mesin Dengkur 9000 dan SKETT menjadi tontonan warga. Terkadang, saat Mesin Dengkur 9000 Pak Kumisnu berdengung lembut, tupai-tupai Pak Bronto akan serempak melakukan gerakan senam pagi di atas katrol mereka. Warga mulai bertaruh, bukan tentang dinding mana yang lebih lurus, tapi tentang mana yang akan lebih dulu menyebabkan insiden aneh. Apakah mesin jet akan lepas kendali, ataukah tupai-tupai akan mogok kerja menuntut kenaikan upah kacang almond?
+
+Bu Laksmi, sementara itu, mulai terbiasa dengan situasi ini. Ia bahkan menemukan bahwa puisi-puisi Petunia Supremasi yang kini bisa berbicara (walaupun dengan aksen Sunda yang kental, entah kenapa) cukup menghibur, terutama saat Reginald van Persik sedang tidur siang dan tidak ada teman bicara. Ia hanya memasang papan kecil di depan Petunia: "Mohon Tidak Memberi Inspirasi Puisi Tambahan. Stok Pupuk Terbatas."
+
+## ## Klimaks Tak Terduga di Lomba Tumpeng Hias
+
+Hari yang ditunggu-tunggu pun tiba: Lomba Tumpeng Hias Terestrial tahunan RT 07. Acara ini adalah puncak kalender sosial kompleks, di mana warga berlomba membuat tumpeng paling kreatif dengan tema yang ditentukan panitia (tahun ini temanya: "Harmoni dalam Keberagaman Sambal"). Lapangan voli di ujung jalan dipenuhi warga, aroma nasi kuning bercampur dengan bau terasi bakar, dan tentu saja, suara dengkuran lembut dari Mesin Dengkur 9000 milik Pak Kumisnu di kejauhan, beroperasi dalam batas aman sesuai jadwal.
+
+Pak Kumisnu sendiri sedang sibuk menilai tumpeng-tumpeng dengan kriteria estetika garis dan sudut yang ia kembangkan sendiri. Bu Laksmi membawa tumpeng berbentuk wajah Reginald van Persik, lengkap dengan hiasan cabai rawit sebagai matanya. Pak Bronto membawa tumpeng berbentuk miniatur sistem katrol SKETT, dengan hiasan tupai dari kacang tanah.
+
+Semua tampak normal dalam standar absurditas RT 07, sampai Tarjo, keponakan Pak Kumisnu yang bertugas menjaga panel kontrol mesin jet, secara tidak sengaja menyenggol tuas 'Daya Maksimal' saat mencoba mengusir lalat dari minuman es tehnya. Tuas ini sebenarnya tidak pernah dimaksudkan untuk digunakan, sebuah peninggalan dari desain asli becak terbang supersonik.
+
+Di rumah Pak Kumisnu, Mesin Dengkur 9000 berhenti berdengung. Selama sepersekian detik, keheningan aneh menyelimuti area itu. Lalu, terdengar suara raungan. Bukan dengkuran, tapi raungan jet sungguhan, memecah suasana lomba tumpeng.
+
+Semua mata menoleh ke arah rumah Pak Kumisnu. Dinding bata merah itu, yang selama ini hanya bergetar lembut, kini bergetar hebat. Lalu, dengan anggun namun pasti, dinding itu terangkat dari fondasinya. Tidak terbang tinggi, hanya melayang sekitar dua meter di atas tanah, membawa serta sebagian kecil taman Pak Kumisnu (termasuk tiga pot anggrek bulan kesayangannya) dan, tentu saja, Mesin Dengkur 9000 yang kini menyala terang benderang.
+
+Dinding terbang itu meluncur pelan di atas jalan kompleks, melewati kerumunan warga yang ternganga, beberapa refleks mengabadikan momen itu dengan ponsel mereka (nantinya akan viral dengan tagar #DindingAntiGravitasiRT07). Ia terbang rendah di atas lapangan voli, nyaris menyenggol puncak tumpeng Bu Laksmi, sebelum akhirnya mendarat dengan lembut—dan secara ajaib, *sempurna tegak lurus*—di tengah sawah tadah hujan milik Pak Lurah yang terletak persis di belakang kompleks.
+
+## ## Epilog: Normalitas Baru dan Dinding yang Berpindah Tempat
+
+Insiden "Dinding Terbang Rendah" menjadi legenda di Kota Lampion Terbang. Anehnya, tidak ada kerusakan berarti. Dinding itu utuh, mesin jetnya hanya kehabisan bahan bakar, dan sawah Pak Lurah hanya sedikit penyok. Pak Kumisnu, setelah diperiksa sebentar oleh tim medis dadakan (yang terdiri dari Bu Bidan pensiun dan penjual jamu gendong), hanya bisa bergumam, "Setidaknya sekarang benar-benar lurus."
+
+RT 07 "Semangat Membara Walau Kadang Padam" harus merevisi peraturannya lagi, kali ini menambahkan pasal tentang "Larangan Menerbangkan Elemen Struktural Bangunan Tanpa Izin Terbang dari Dinas Perhubungan Udara Tingkat Kelurahan". Mesin Dengkur 9000 akhirnya dipensiunkan, digantikan oleh sistem penyeimbang dinding yang lebih konvensional: tali jemuran yang ditarik kencang.
+
+Pak Bronto mengklaim kemenangan moral, meskipun tupai-tupainya kini menuntut tunjangan hari raya berupa kuaci impor. Bu Laksmi menemukan bahwa Petunia Supremasi berhenti menulis puisi setelah dinding itu pindah, seolah sumber inspirasinya hilang. Reginald van Persik menemukan tempat bersandar baru: tiang listrik di depan rumah, yang kini mulai menunjukkan tanda-tanda kemiringan halus.
+
+Pak Kumisnu? Ia kini memiliki hobi baru: mengukur sudut kemiringan tiang listrik dengan waterpass lasernya, sambil sesekali melirik ke arah sawah Pak Lurah, di mana dinding bata merahnya berdiri tegak sempurna, menjadi monumen bisu bagi ambisi vertikal dan kekuatan tak terduga dari sebuah mesin jet bekas. Kota Lampion Terbang kembali ke rutinitasnya yang sedikit gila, sedikit mengantuk, tapi selalu penuh kejutan.
+
+---
+**Illustration:** "A slightly weathered red brick wall, strangely floating about two meters above a suburban Indonesian street during a neighborhood festival (Lomba Tumpeng Hias). A modest, slightly rusty jet engine (like a small barrel with a nozzle) is firmly bolted to the side of the wall, emitting a gentle, almost invisible heat haze instead of flames. Below, astonished residents in batik shirts and dresses pause mid-celebration, some holding plates of yellow rice cones (tumpeng), looking up with comical disbelief. One resident is attempting to take a blurry photo with an old phone. In the background, a large capybara wearing a tiny party hat looks on philosophically."

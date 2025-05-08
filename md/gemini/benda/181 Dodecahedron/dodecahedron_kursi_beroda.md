@@ -1,0 +1,38 @@
+# Benda Bersegi Dua Belas Dan Kursi Pendorong Nasib
+
+## Sebuah Geometri di Meja Kerja
+
+Reginald Piffle bukanlah tipe orang yang menyukai kejutan. Kejutan, dalam pandangannya yang sangat terstruktur, adalah saudara sepupu dari kekacauan, dan kekacauan adalah sesuatu yang harus dihindari seperti menghindari rapat evaluasi kinerja pada hari Senin pagi. Hidup Reginald berputar di sekitar keteraturan, jadwal yang tepat, dan koleksi penjepit kertasnya yang diurutkan berdasarkan ukuran dan kilau. Oleh karena itu, kehadiran sebuah dodecahedron kuningan di mejanya di Consolidated Widgets Inc. adalah sebuah anomali yang menarik sekaligus sedikit mengganggu.
+
+Benda itu bukan miliknya. Benda itu muncul begitu saja suatu Selasa pagi, bertengger manis di antara tumpukan memo antar-departemen dan pembolong kertas yang setia. Dodecahedron itu berat, dingin saat disentuh, dan memiliki dua belas sisi pentagonal yang sempurna. Reginald, setelah memastikan tidak ada memo terlampir yang menjelaskan asal-usulnya (sebuah kelalaian birokrasi yang menyedihkan), memutuskan untuk mengadopsinya sebagai pemberat kertas. Pemberat kertas yang paling simetris dan memuaskan secara geometris yang pernah ia miliki. Ia merasa ada semacam kedamaian kosmik yang terpancar dari dua belas sisinya yang identik. Mungkin, pikirnya, ini adalah pertanda bahwa alam semesta akhirnya mengakui dedikasinya pada keteraturan.
+
+## Kedatangan Roda Ergonomis
+
+Alam semesta, bagaimanapun, memiliki selera humor yang aneh, atau setidaknya, Departemen Sumber Daya Manusia Consolidated Widgets Inc. memilikinya. Seminggu setelah kedatangan dodecahedron yang menenangkan, datanglah Ms. Periwinkle, konsultan ergonomi eksternal dengan senyum kaku dan tatapan mata yang seolah bisa mendeteksi postur tubuh yang salah dari jarak lima puluh meter.
+
+Setelah sesi penilaian yang melibatkan pengukuran sudut siku, analisis kelengkungan tulang belakang saat mengetik, dan diskusi mendalam tentang bahaya sindrom lorong karpal yang mengintai di setiap klik mouse, Ms. Periwinkle mengumumkan diagnosisnya. "Tuan Piffle," katanya dengan nada serius yang biasanya diperuntukkan bagi pengumuman restrukturisasi perusahaan, "Anda membutuhkan dukungan lumbar dinamis dan mobilitas intra-kantor yang ditingkatkan untuk mengoptimalkan alur kerja Anda, terutama mengingat... uh... kontemplasi geometris Anda." Ia melirik dodecahedron itu dengan curiga.
+
+Hasilnya? Reginald, seorang pria yang kemampuan fisiknya sepenuhnya normal dan satu-satunya perjalanannya adalah antara mejanya, mesin kopi, dan toilet, kini menjadi pemilik bangga sebuah kursi beroda ErgonoMAX 9000. Kursi ini bukan sembarang kursi beroda. Ia memiliki lebih banyak tuas daripada kokpit pesawat kecil, bantalan yang bisa mengembang dan mengempis secara otomatis, dan roda yang dirancang untuk meluncur mulus di atas karpet kantor *dan* rintangan tak terduga seperti kabel printer atau ambisi rekan kerja yang terjatuh. Reginald tidak membutuhkannya. Ia bahkan sedikit membencinya. Kursi lamanya yang setia, dengan lekukan yang pas di punggungnya, kini disingkirkan ke gudang, mungkin untuk didaur ulang menjadi sesuatu yang kurang nyaman.
+
+## Simbiosis Aneh
+
+Kehidupan di bilik Reginald kini didominasi oleh dua elemen baru: dodecahedron kuningan yang sunyi dan kursi beroda ErgonoMAX 9000 yang terlalu bersemangat. Anehnya, hal-hal mulai berubah. Stapler di dekat dodecahedron itu tidak pernah macet lagi. Tumpahan kopi secara ajaib berbelok di udara untuk menghindari percikan pada permukaannya yang berkilau. Bahkan Brenda dari Akuntansi, yang biasanya menghabiskan dua puluh menit di meja Reginald mengeluhkan sistem pengarsipan baru, kini hanya mampir sebentar, bergumam sesuatu tentang "aura yang terlalu teratur", lalu pergi.
+
+Reginald, tentu saja, menghubungkan semua keberuntungan kecil ini pada kekuatan harmonis dodecahedronnya. Ia mulai memolesnya setiap pagi dengan kain mikrofiber khusus. Kursi beroda itu, di sisi lain, dianggap sebagai gangguan. Ia terlalu licin, terlalu cepat. Beberapa kali Reginald hampir meluncur tak terkendali ke dalam bilik sebelah saat mencoba meraih pulpen. Tuas-tuasnya sering kali tertekan secara tidak sengaja, menyebabkan sandaran punggung tiba-tiba melontar atau ketinggian kursi berubah drastis saat ia sedang berkonsentrasi pada spreadsheet.
+
+Namun, ada hubungan yang tak terlihat antara kedua objek tersebut. Reginald tidak menyadarinya, tetapi medan statis yang dihasilkan oleh roda ErgonoMAX 9000 yang terus-menerus bergesekan dengan karpet sintetis murah kantor, entah bagaimana berinteraksi dengan struktur molekul kuningan dodecahedron itu. Interaksi ini tidak menghasilkan ledakan spektakuler atau portal ke dimensi lain (syukurlah, karena itu akan memerlukan formulir baru), melainkan serangkaian anomali probabilitas tingkat rendah.
+
+## Klimaks Di Ruang Rapat Tiga
+
+Puncaknya terjadi saat Rapat Konsolidasi Widget Triwulanan. Ini adalah acara penting di mana grafik pai disajikan, jargon bisnis dilontarkan seperti konfeti, dan keputusan penting tentang masa depan widget (apapun itu sebenarnya) dibuat. Reginald, membawa serta dodecahedronnya untuk keberuntungan (dan karena ia tidak percaya meninggalkannya tanpa pengawasan), meluncur ke ruang rapat dengan ErgonoMAX 9000-nya.
+
+Presentasi sedang berlangsung, menampilkan slide yang sangat membosankan tentang sinergi pasar. Reginald, sedikit bosan, tanpa sadar memutar-mutar dodecahedron di tangannya sambil sedikit menggeser posisi di kursinya. Pergesekan roda di karpet ruang rapat, dikombinasikan dengan konsentrasi energi geometris (atau mungkin hanya listrik statis biasa) dari dodecahedron, mencapai titik kritis.
+
+Tiba-tiba, proyektor berkedip liar. Layar menampilkan bukan grafik pai, melainkan resep kuno untuk acar kubis dalam bahasa Flemish. Sistem suara mulai menyiarkan suara deburan ombak yang menenangkan, diselingi dengan kutipan acak dari buku manual perbaikan mesin pemotong rumput. Lampu neon berkedip-kedip seperti di klub malam yang meragukan. Kekacauan total.
+
+Di tengah kepanikan, saat para eksekutif saling bertabrakan dan menyalahkan departemen IT, Reginald merasakan ErgonoMAX 9000 bergetar di bawahnya. Salah satu tuas yang tidak pernah ia mengerti fungsinya – mungkin tombol "Eject Darurat Lumbar" – tertekan oleh sikunya yang panik. Dengan suara "WHOOSH" yang memuaskan, kursi itu melontarkan Reginald ke belakang, meluncur keluar dari ruang rapat tepat sebelum pintu otomatis macet tertutup. Ia mendarat dengan selamat (meskipun tidak anggun) di lorong, masih memeluk erat dodecahedronnya.
+
+Ia menatap kembali ke ruang rapat yang kini terdengar seperti perpaduan antara badai tropis dan seminar motivasi yang gagal. Entah bagaimana, ia berhasil lolos. Mungkin dodecahedron itu memang ajaib. Atau mungkin, hanya mungkin, kursi beroda yang dibencinya itu akhirnya berguna. Reginald memutuskan untuk tidak terlalu memikirkannya. Masih ada laporan pengeluaran yang harus diselesaikan, dan ia curiga kejadian ini akan memerlukan setidaknya tiga formulir insiden yang berbeda. Setidaknya, dodecahedronnya aman. Itu yang terpenting.
+
+---
+**Illustration:** "A slightly frazzled man in office attire clutching a brass dodecahedron, being ejected backwards out of a chaotic meeting room door on a ridiculously complex, overly-engineered office wheelchair. Inside the room, executives are panicking amidst flashing lights and a projector showing a recipe for pickled cabbage. The style should be whimsical, slightly absurd, and reminiscent of quirky British humor cartoons."

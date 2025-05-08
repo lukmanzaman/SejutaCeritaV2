@@ -1,0 +1,66 @@
+# Kisah Tak Berkesudahan di Tepian Air yang Tak Mau Kering
+
+Di Kelurahan Genangan Abadi, sebuah sudut Kota Megaribut yang terkenal bukan karena prestasi warganya melainkan karena anomali geografisnya yang gigih, sebuah genangan air telah menjadi pusat perhatian yang tak kunjung padam, layaknya sinetron kejar tayang yang episodenya terus bertambah tanpa kejelasan kapan akan tamat. Genangan ini, yang oleh penduduk setempat dinamai dengan penuh hormat (dan sedikit kebingungan) sebagai "Sang Legendaris", bukan sekadar kumpulan air hujan biasa. Ia adalah sumber drama, inspirasi, dan perdebatan sengit yang melibatkan intrik lebih rumit daripada perebutan warisan di serial televisi paling populer sekalipun.
+
+## Babak Pertama: Munculnya Sang Legendaris dan Kegemparan Perdana
+
+Semua bermula di suatu pagi yang cerah setelah malam badai yang dahsyatnya setara dengan pertengkaran hebat antara mertua dan menantu di layar kaca. Di tengah jalan buntu Gang Mawar Melankolis, sebuah genangan terbentuk. Ini bukan hal aneh di Kota Megaribut, kota yang sistem drainasenya tampaknya didesain oleh seseorang yang percaya bahwa air adalah entitas yang bisa dibujuk untuk pergi dengan sopan santun, bukan dipaksa melalui pipa. Namun, genangan ini berbeda.
+
+Hari berganti minggu, minggu berganti bulan. Musim kemarau datang dengan sengatan matahari yang mampu membuat kerupuk melempem dalam hitungan jam, tetapi Sang Legendaris tetap bertahan. Ukurannya tak menyusut, permukaannya tetap tenang, memantulkan langit biru dengan kejernihan yang mencurigakan. Pak Tejo, pensiunan pegawai Tata Air (yang departemennya sudah lama bubar karena kekurangan air untuk di-tata), adalah orang pertama yang menyadari keanehan ini. Dengan kacamata tebal melorot di hidung, beliau melakukan pengukuran rutin setiap pagi menggunakan penggaris kayu warisan kakek buyutnya. "Ajaib! Volumenya stabil di 97,4 sentimeter kubik!" serunya pada suatu pagi, membuat burung gereja yang sedang asyik mematuk remah roti terkejut hingga tersedak.
+
+Berita menyebar lebih cepat daripada gosip terbaru tentang artis sinetron yang konon kepergok makan nasi bungkus di warteg. Warga Kelurahan Genangan Abadi berbondong-bondong datang menyaksikan. Masing-masing membawa teori. Bu Parmi, ratu gosip setempat yang koleksi daster bermotif bunga abstraknya bisa menyaingi galeri seni kontemporer, berspekulasi bahwa genangan itu adalah portal ke dimensi lain, tempat para arwah bintang sinetron era 80-an berkumpul. "Saya dengar suara musik sendu tadi malam dari arah sini," bisiknya penuh konspirasi, "persis seperti lagu tema 'Cinta di Atas Gerobak Siomay'!"
+
+Sementara itu, Rembo, pemuda pengangguran yang bercita-cita menjadi *influencer* spesialis konten ekstrem (walaupun aksi ekstremnya sejauh ini hanya sebatas makan mi instan rasa baru tanpa minum), melihat peluang. Ia mencoba melakukan *parkour* melompati Sang Legendaris, namun berakhir dengan tergelincir dan mendarat dengan posisi yang sangat tidak fotogenik, persis di pinggir genangan. Insiden ini, tentu saja, direkam oleh banyak ponsel dan menjadi viral lokal dengan tagar #RemboNyungsepDemiKonten.
+
+## Babak Kedua: Faksi-faksi dan Munculnya Sang Ahli Hidro-Metafisika
+
+Keberadaan Sang Legendaris yang persisten memecah belah warga. Tiga faksi utama terbentuk:
+
+1.  **Kaum Pemuja Genangan (KPG):** Dipimpin oleh Bu Parmi, mereka percaya Sang Legendaris adalah entitas suci atau setidaknya ajaib. Mereka rutin menabur bunga tujuh rupa di pinggirnya dan sesekali mengadakan sesi curhat massal menghadap genangan, berharap mendapat pencerahan hidup atau bocoran nomor togel.
+2.  **Aliansi Anti-Genangan Permanen (AAGP):** Diketuai oleh Pak Tejo, faksi ini menganggap genangan sebagai anomali yang mengganggu ketertiban umum dan berpotensi menjadi sarang nyamuk *Aedes aegypti* yang memiliki selera musik dangdut koplo (menurut teori Pak Tejo yang belum teruji). Mereka menuntut pemerintah kelurahan untuk segera "menertibkan" genangan tersebut, entah bagaimana caranya.
+3.  **Kelompok Usaha Genangan Mandiri (KUGM):** Pionirnya adalah Bang Udin, pemilik warung kopi "Sruput Syahdu" yang lokasinya strategis menghadap Gang Mawar Melankolis. Ia mulai menjual "Air Berkah Sang Legendaris" dalam botol-botol kecil dengan harga fantastis, mengklaim air itu bisa menyembuhkan masuk angin hingga patah hati. Bisnisnya cukup laris, terutama di kalangan anggota KPG.
+
+Situasi semakin kompleks ketika Dr. Tirtawangsa muncul. Beliau adalah seorang "hidro-metafisikawan," gelar yang diciptakannya sendiri setelah ijazah Sarjana Perikanan Air Tawarnya tidak diakui oleh asosiasi perikanan mana pun. Dengan jubah berwarna biru laut dan membawa alat aneh yang terlihat seperti gabungan antara penangkap sinyal Wi-Fi dan saringan teh, Dr. Tirtawangsa menyatakan bahwa Sang Legendaris adalah "Titik Nol Emosi Kosmik Lokal."
+
+"Genangan ini," jelasnya dalam sebuah seminar dadakan di depan warung Bang Udin, yang dihadiri oleh lima orang (termasuk Bang Udin yang menghitung potensi penjualan kopi), "menyerap dan memantulkan vibrasi emosional dari lingkungan sekitarnya. Jika warga bahagia, warnanya akan cerah. Jika ada drama percintaan, mungkin akan muncul riak-riak berbentuk hati patah."
+
+Penjelasan Dr. Tirtawangsa, meskipun terdengar seperti sinopsis film fiksi ilmiah anggaran rendah, diterima dengan antusias oleh sebagian warga, terutama KPG. Mereka kini semakin yakin bahwa curhat di depan genangan benar-benar didengarkan. AAGP, di sisi lain, menganggap Dr. Tirtawangsa sebagai "dukun modern" dan semakin getol menulis surat protes ke kantor kelurahan, yang sayangnya sering salah alamat karena Pak Lurah baru saja memindahkan ruang kerjanya ke gudang arsip untuk mencari ketenangan dari kebisingan kota.
+
+## Babak Ketiga: Drama Memuncak dan Liputan Media Lokal
+
+Kehidupan di sekitar Sang Legendaris mulai menyerupai alur drama berseri. Setiap hari ada saja kejadian baru. Suatu hari, seekor kucing belang tiga bernama Puspita, milik Bu Parmi, duduk termenung menatap genangan selama tiga jam tanpa berkedip. Keesokan harinya, Puspita tiba-tiba bisa mengeong dengan nada lagu pembuka serial "Kisah Sedih di Hari Minggu." Bu Parmi yakin ini adalah bukti kesakralan genangan. Pak Tejo berteori kucing itu hanya mengalami dehidrasi ringan dan halusinasi auditori.
+
+Lalu, sebuah kaos kaki kiri berwarna hijau lumut dengan motif nanas muncul secara misterius di tengah genangan. Tidak ada yang tahu darimana asalnya. KPG menganggapnya sebagai "artefak surgawi." AAGP mencurigai itu adalah ulah iseng Rembo atau sabotase dari kelurahan sebelah yang iri dengan popularitas Genangan Abadi. KUGM segera memproduksi gantungan kunci berbentuk kaos kaki hijau sebagai merchandise terbaru.
+
+Peristiwa ini menarik perhatian TV Megaribut, stasiun televisi lokal yang program unggulannya adalah "Laporan Kriminalitas Malam Jumat" dan kuis interaktif "Tebak Harga Cabai." Mereka melihat potensi emas dalam drama genangan ini. Segera, sebuah program realitas dokumenter berjudul "Geger Genangan" diluncurkan. Dipandu oleh presenter bernama Rona Romansa, yang selalu tampil dengan busana berkilauan dan senyum yang tampak sedikit dipaksakan, acara ini meliput setiap perkembangan, sekecil apa pun, di sekitar Sang Legendaris.
+
+Episode pertama "Geger Genangan" menampilkan wawancara eksklusif dengan Bu Parmi yang menangis tersedu-sedu menceritakan komunikasinya dengan arwah di genangan, diselingi adegan Pak Tejo yang dengan susah payah mencoba mengukur pH air menggunakan kertas lakmus yang sudah kedaluwarsa. Ratingnya meledak. Kelurahan Genangan Abadi mendadak menjadi terkenal se-Kota Megaribut. Turis lokal mulai berdatangan, sekadar untuk berfoto selfie dengan latar belakang genangan misterius itu.
+
+## Babak Keempat: Intrik Antar Faksi dan Cinta Segitiga yang Absurd
+
+Popularitas membawa masalah baru. Ketegangan antar faksi meningkat. AAGP, frustrasi karena keluhan mereka diabaikan dan kini malah menjadi objek liputan TV, merencanakan "Operasi Pengeringan Senyap." Rencana ini melibatkan penggunaan spons cuci piring raksasa yang dipesan secara online dan pompa air bertenaga aki sepeda motor. Namun, rencana ini gagal total ketika spons raksasa itu malah menyerap air hujan dari selokan terdekat dan mengembang hingga memblokir akses ke Gang Mawar Melankolis selama dua hari.
+
+Sementara itu, di dalam KPG terjadi perpecahan. Sebagian anggota mulai meragukan kepemimpinan Bu Parmi setelah Dr. Tirtawangsa mengumumkan teori baru bahwa genangan itu sebenarnya adalah manifestasi energi cinta tak sampai dari seorang pemuda bernama Jaka Tarub versi milenial yang kehilangan selendang bidadari digitalnya di dunia maya. Teori ini memicu munculnya sub-faksi baru yang lebih fokus pada aspek romantis genangan.
+
+Drama semakin menjadi-jadi ketika Rembo, dalam upaya terbaru untuk viral, menyatakan cintanya kepada... genangan. Ia membacakan puisi cinta yang buruk di depan kamera TV Megaribut, sambil mencoba menyeimbangkan diri di atas skateboard. "Wahai Sang Legendaris, airmu bening laksana filter Instagram favoritku," deklamasinya, sebelum kembali tergelincir, kali ini benar-benar masuk ke dalam genangan. Anehnya, ia keluar dalam keadaan kering kerontang, hanya bajunya saja yang basah. "Lihat! Mukjizat!" teriak anggota KPG. "Hanya anomali fisika permukaan," gumam Dr. Tirtawangsa sambil mencatat di buku notes-nya.
+
+Kejadian ini memicu cinta segitiga yang absurd. Seorang gadis bernama Melati, yang diam-diam menyukai Rembo, merasa cemburu pada genangan. Ia mulai melempari genangan dengan kerikil setiap malam, berharap genangan itu "pergi" dari kehidupan Rembo. Aksinya ini tertangkap kamera CCTV yang dipasang oleh Bang Udin untuk mengawasi lapak Air Berkah-nya. Klip video Melati vs Genangan menjadi episode terbaru "Geger Genangan" yang paling banyak ditonton.
+
+## Babak Kelima: Misteri yang Semakin Dalam dan Cliffhanger yang Menggantung
+
+Seiring berjalannya waktu, Sang Legendaris menunjukkan lebih banyak keanehan. Terkadang, permukaannya memantulkan pemandangan yang sama sekali berbeda – bukan langit atau bangunan sekitar, melainkan hamparan padang rumput hijau dengan domba-domba digital berkeliaran, atau interior kantor pos yang sibuk dari era kolonial. Dr. Tirtawangsa mengklaim ini adalah "kebocoran realitas temporal-spasial." Pak Tejo menduga ada masalah dengan lapisan atmosfer di atas kelurahan. Bu Parmi yakin itu adalah tayangan ulang sinetron favoritnya dari dimensi lain.
+
+Suatu malam, saat bulan purnama bersinar tepat di atas Gang Mawar Melankolis, sesuatu yang luar biasa terjadi. Genangan itu mulai bersinar dengan cahaya keperakan lembut. Dari tengahnya, perlahan muncul sebuah objek kecil mengkilap. Semua warga yang kebetulan terjaga (atau sengaja begadang nonton "Geger Genangan" edisi spesial) menahan napas. Kamera TV Megaribut merekam dengan dramatis.
+
+Objek itu ternyata adalah sebuah kunci USB berwarna perak, tanpa merek, mengambang dengan tenang di permukaan air.
+
+Apa isi kunci USB itu? Apakah itu pesan dari dimensi lain? Resep rahasia Air Berkah Bang Udin? Data pengukuran akurat Pak Tejo? Atau jangan-jangan, episode terakhir serial "Cinta di Atas Gerobak Siomay" yang hilang?
+
+Tidak ada yang tahu. Sebelum ada yang sempat mengambilnya, kunci USB itu perlahan tenggelam kembali ke dalam Sang Legendaris, meninggalkan riak-riak kecil yang berkilauan sejenak sebelum permukaan air kembali tenang seperti semula. Keheningan pecah oleh suara Rona Romansa dari TV Megaribut, "Pemirsa! Jangan ke mana-mana! Akankah misteri kunci USB perak terpecahkan? Saksikan kelanjutan 'Geger Genangan' hanya di TV Megaribut, setelah jeda iklan berikut ini!"
+
+Di Gang Mawar Melankolis, warga saling pandang. Bu Parmi pingsan (lagi). Pak Tejo memeriksa ulang akinya, curiga ada korsleting yang menyebabkan halusinasi massal. Rembo sudah merencanakan konten "Menyelam Mencari Harta Karun USB Ajaib." Bang Udin menaikkan harga Air Berkah-nya dua kali lipat. Dr. Tirtawangsa tersenyum penuh teka-teki.
+
+Kisah Sang Legendaris, genangan air di Kelurahan Genangan Abadi, jelas masih jauh dari akhir. Seperti drama berseri favorit, ia meninggalkan penontonnya (dan penghuni kelurahannya) dalam penantian penuh harap dan kebingungan, bertanya-tanya kejutan absurd apa lagi yang akan muncul di episode berikutnya. Apakah genangan itu akan mulai berbicara? Mengeluarkan ikan lele berkumis tebal? Atau tiba-tiba mengering begitu saja, meninggalkan kekosongan yang lebih membingungkan daripada keberadaannya? Hanya waktu (dan rating TV Megaribut) yang akan menjawabnya.
+
+---
+**Illustration:** "A brightly lit, slightly grimy Indonesian alleyway at night. In the center is a perfectly still, almost glowing puddle (Sang Legendaris). A small, ornate silver USB drive is hovering just above the puddle's surface, emitting faint light. Surrounding the puddle are eccentric neighborhood characters reacting dramatically: an old lady fainting (Bu Parmi), a man in thick glasses measuring the puddle with an ancient wooden ruler (Pak Tejo), a young man in flashy clothes preparing to dive in (Rembo), a coffee seller looking opportunistic (Bang Udin), and a bizarrely dressed 'scientist' (Dr. Tirtawangsa) taking notes furiously. A local TV crew films the scene with overly dramatic lighting."

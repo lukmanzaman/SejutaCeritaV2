@@ -1,0 +1,46 @@
+# Kilau Abadi Atau Sekadar Noda Membandel
+
+## Senin Pagi dan Aroma Logam yang Ambigu
+
+Pabrik Pelapisan Krom Megah Jaya Abadi Sentosa, atau PPKMJAS bagi kami yang malas menyebut nama lengkapnya saat jam makan siang, bukanlah tempat yang akan Anda temukan di brosur pariwisata. Kecuali jika brosur itu secara spesifik menargetkan turis dengan ketertarikan aneh pada bau asam sulfat samar dan pemandangan tangki-tangki logam raksasa yang berisikan cairan dengan warna yang seharusnya tidak ada di alam. Saya, Barnabas "Barney" Wibowo, adalah salah satu roda penggerak kecil—sangat kecil, tepatnya seukuran sekrup M3—dalam mesin raksasa PPKMJAS ini. Tugas saya: mencelupkan benda-benda ke dalam larutan kromium heksavalen yang bergolak, menunggunya cukup lama hingga lapisan perak berkilauan menempel, lalu mengangkatnya kembali. Glamor, bukan?
+
+Rutinitas harian saya biasanya melibatkan perdebatan sengit dengan mesin pencelup otomatis Model 7B, yang tampaknya memiliki dendam pribadi terhadap benda apa pun yang berbentuk asimetris. Kemudian dilanjutkan dengan menghindari tatapan tajam Pak Haryono "Si Penggaris" Sudarsono, mandor kami yang terobsesi pada sudut 90 derajat sempurna dan membawa penggaris logamnya ke mana-mana seolah itu adalah perpanjangan jiwanya. Penggaris itu, omong-omong, berkilau lebih terang dari bemper mobil baru mana pun yang keluar dari pabrik ini, sebuah fakta yang selalu membuat saya sedikit curiga.
+
+Tapi hari ini berbeda. Ada aura antisipasi yang aneh di udara, bercampur dengan aroma khas krom yang menurut teori pribadi saya adalah cara krom berkomunikasi—semacam feromon metalik yang menandakan sesuatu yang besar akan terjadi. Teori saya yang lain adalah bahwa krom sebenarnya adalah bentuk kehidupan semi-cair yang sangat lambat dan sangat, sangat sabar, menunggu saat yang tepat untuk melapisi seluruh planet dengan kilauannya yang dingin dan tak berperasaan. Sejauh ini, rekan kerja saya hanya menanggapi teori ini dengan tatapan kosong atau saran halus untuk mengurangi konsumsi kopi instan pabrik.
+
+## Kedatangan Bebek-Bebek Misterius
+
+Keanehan dimulai sekitar pukul 10 pagi, tepat setelah jeda minum teh yang selalu terasa kurang lima menit. Sebuah truk tanpa tanda pengenal, yang tampak seperti baru saja melarikan diri dari film mata-mata anggaran rendah, tiba di dok pemuatan. Alih-alih membawa pasokan baut atau gagang pintu seperti biasa, truk itu menurunkan peti-peti kayu besar yang disegel dengan pita perekat bertuliskan "SANGAT RAPUH & AGAK MEMBINGUNGKAN".
+
+Isinya? Serangkaian objek logam padat berbentuk… bebek karet. Ya, bebek karet, tapi terbuat dari logam berat yang tidak saya kenali dan sama sekali tidak empuk. Mereka dingin saat disentuh dan memiliki ekspresi kosong yang entah bagaimana terasa menghakimi. Pak Haryono berputar-putar mengelilingi bebek-bebek logam itu, penggarisnya berkedut-kedut di tangannya. "Tidak ada satu pun sudut siku-siku!" keluhnya dengan nada putus asa. "Bagaimana saya bisa memastikan ini lurus?"
+
+Instruksi yang menyertainya lebih aneh lagi. Kami harus melapisi bebek-bebek ini dengan lapisan krom paling tebal yang pernah dicoba—lima kali lipat dari standar industri untuk bemper truk heavy-duty. Tujuannya, menurut memo samar yang menyertainya, adalah untuk mencapai "tingkat reflektivitas absolut" dan "ketahanan terhadap noda eksistensial". Saya tidak tahu apa artinya noda eksistensial, tapi saya menduga itu lebih sulit dihilangkan daripada bekas jari berminyak.
+
+## Simfoni Kromium dan Kegilaan Ringan
+
+Proses pelapisan bebek-bebek logam itu mengubah suasana pabrik. Mesin Model 7B, yang biasanya menggerutu seperti orang tua pemarah, mulai mengeluarkan dengungan harmonis yang aneh, seperti paduan suara biarawan Gregorian yang sedang mencoba menyanyikan lagu pop terbaru. Lampu neon di langit-langit mulai berkedip-kedip mengikuti irama yang tidak menentu, terkadang waltz, terkadang disko cepat.
+
+Yang paling mengganggu adalah perilaku krom di dalam bak pencelupan. Cairan hijau kekuningan itu tampak… berdenyut. Perlahan, tapi pasti. Seperti jantung logam cair raksasa. Rekan kerja saya, Joko, bersumpah dia melihat riak-riak di permukaan membentuk pola wajah tersenyum sesaat sebelum menghilang. Tentu saja, Joko juga pernah mengklaim mesin fotokopi di kantor bisa memprediksi skor pertandingan sepak bola, jadi kredibilitasnya agak diragukan.
+
+Sementara itu, Ibu Larasati "Sang Alkemis" Puspita, kepala departemen kimia kami yang eksentrik, tampak berada di dunianya sendiri. Dia melayang di sekitar tangki krom dengan buku catatan dan senyum lebar, mencatat setiap dengungan aneh dan kedipan lampu dengan antusiasme yang biasanya hanya diperuntukkan bagi penemuan partikel subatom baru atau diskon besar-besaran di toko bahan kimia. "Fenomena resonansi yang luar biasa!" serunya pada siapa saja yang mau mendengarkan (yang kebanyakan hanya dinding dan bebek logam). "Interferensi kuantum pada kisi kristal kromium! Atau mungkin hanya kabelnya yang kendor."
+
+## Penyelidikan di Balik Benang Merah
+
+Didorong oleh campuran rasa ingin tahu dan keinginan kuat untuk menghindari tugas membersihkan filter pembuangan, saya memutuskan untuk melakukan sedikit penyelidikan. Target: kantor Pak Haryono, tempat semua keputusan aneh tampaknya berasal. Keamanan kantornya terkenal ketat—laser pendeteksi gerakan, sensor tekanan di lantai, dan sistem pengenalan suara yang dilaporkan hanya merespons nada bariton sempurna. Kenyataannya, "laser" itu hanyalah benang merah yang direntangkan setinggi lutut, dan sensor tekanan itu adalah papan lantai yang sedikit reyot. Saya berhasil menyelinap masuk saat Pak Haryono sedang sibuk mengukur kelurusan bayangannya sendiri di halaman parkir.
+
+Di mejanya, di bawah tumpukan katalog penggaris dan diagram sudut, saya menemukan sebuah folder tipis berlabel "PROYEK ANGSA PERAK - RAHASIA NEGARA (ATAU SEMACAMNYA)". Isinya bukan detail teknis yang rumit, melainkan serangkaian memo tulisan tangan yang semakin panik. Memo-memo itu berbicara tentang kebutuhan mendesak untuk "perangkat pemantul negativitas", sebuah solusi untuk "gelombang pesimisme yang melanda birokrasi", dan pentingnya "kilau yang mampu memantulkan keraguan diri kembali ke sumbernya".
+
+Tiba-tiba semuanya menjadi masuk akal, dalam cara yang sangat tidak masuk akal. Bebek-bebek logam itu bukanlah sekadar bebek. Mereka adalah perisai psikis! Krom super tebal itu bukan untuk daya tahan fisik, tapi untuk memantulkan aura buruk! Denyutan dan musik aneh itu? Mungkin hanya efek samping dari upaya memanipulasi medan energi mental dengan logam berat dan listrik voltase tinggi. Ini adalah proyek pemerintah yang sangat rahasia, sangat aneh, dan kemungkinan besar ditakdirkan untuk gagal secara spektakuler.
+
+## Kegagalan yang Berkilauan dan Masa Depan Cerah (Secara Harfiah)
+
+Proyek Angsa Perak, seperti yang sudah saya duga, tidak berjalan sesuai rencana. Bebek-bebek berlapis krom itu memang memiliki kemampuan reflektif yang luar biasa. Mereka bisa memantulkan cahaya, panas, dan, anehnya, pikiran negatif—tetapi *hanya* pikiran negatif tentang bebek itu sendiri. Jika Anda berpikir, "Bebek logam ini konyol sekali," pikiran itu akan memantul kembali kepada Anda dengan kekuatan dua kali lipat, membuat Anda merasa lebih konyol lagi.
+
+Akhirnya, bebek-bebek berkilauan itu ditarik dari peredaran dan didistribusikan sebagai pemberat kertas mewah di kantor-kantor pemerintahan. Konon, mereka sangat efektif dalam mencegah para pegawai negeri menumpuk terlalu banyak memo yang tidak penting, karena memikirkan tumpukan kertas itu saja sudah cukup membuat mereka merasa bersalah karena memiliki bebek logam yang begitu mahal di meja mereka.
+
+Akibat dari seluruh kekacauan ini? Saya mendapat promosi. Rupanya, keberhasilan saya melapisi bebek-bebek itu tanpa menyebabkan ledakan atau keruntuhan realitas dianggap sebagai pencapaian luar biasa. Sekarang saya adalah Operator Mesin Celup Krom Tingkat Dua, yang berarti saya diperbolehkan menangani objek hingga seukuran keranjang cucian standar. Pak Haryono dihadiahi satu set penggaris baru berbentuk bebek sebagai pengakuan atas… yah, saya tidak yakin atas apa, mungkin karena berhasil tidak sepenuhnya kehilangan akal sehatnya. Dan Ibu Larasati? Dia mendapatkan dana penelitian baru untuk menyelidiki potensi kromium dalam memantulkan penagih utang dan email spam.
+
+PPKMJAS kembali normal, atau senormal mungkin bagi pabrik yang baru saja terlibat dalam proyek pembuatan perisai psikis berbentuk unggas air. Krom di dalam bak berhenti berdenyut, meskipun saya kadang-kadang masih merasa seperti diawasi oleh kilauannya. Mungkin teori saya tidak sepenuhnya salah. Mungkin krom memang sedang menunggu. Menunggu saat yang tepat untuk membuat seluruh dunia berkilau, apakah kita suka atau tidak.
+
+---
+**Illustration:** "A comically shiny chrome-plated rubber duck sitting on a bureaucratic office desk covered in boring paperwork. The duck has an unnervingly blank stare, and faint, wavy lines bounce off it, labeled 'Self-Doubt Ray'. In the background, a stressed office worker is visibly cringing away from the duck's reflective surface. The overall style should be quirky and slightly surreal."

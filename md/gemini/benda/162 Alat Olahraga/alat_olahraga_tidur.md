@@ -1,0 +1,74 @@
+# Pergulatan Selimut dan Ambisi Barbel di Pancuran Delima Merah
+
+Kompetisi tahunan yang paling ditunggu-tunggu seantero kecamatan, bahkan mungkin se-kabupaten—meskipun klaim ini masih dalam tahap verifikasi oleh Dinas Pariwisata dan Mimpi Indah—akan segera dimulai. Ini bukan sekadar adu fisik, tapi perayaan sublim dari ketidakberdayaan horizontal yang terstruktur: Olimpiade Tidur Pulas Pancuran Delima Merah. Sebuah ajang di mana bantal adalah arena dan dengkuran adalah sorak sorai penonton.
+
+## Babak Penyisihan Ngantuk Massal
+
+Antrian pendaftaran Olimpiade Tidur Pulas sudah berkelok-kelok seperti ular sanca kekenyangan di depan Balai Desa Pancuran Delima Merah. Pagi baru saja merekah, memecah kesunyian dengan suara kokok ayam yang terdengar agak serak—mungkin ayamnya juga kurang tidur karena terlalu antusias. Di garda depan pendaftaran, Pak Dudung, yang menjabat posisi krusial sebagai Kepala Divisi Perlengkapan Istirahat (dan secara tidak resmi merangkap sebagai penasihat strategi menguap), terlihat sedang berdebat sengit dengan Bu Retno, seorang calon peserta dari RT 03 RW 05 Kelurahan Mimpi Basah Kuyup.
+
+"Bu Retno, mohon maaf sekali," ujar Pak Dudung dengan nada yang berusaha terdengar diplomatis, meskipun kerutan di dahinya menandakan tingkat stres setara mencoba memasang sprei sendirian. "Bantal berbentuk buah durian ini, walau secara estetika... unik, tapi tidak memenuhi standar spesifikasi lomba 'Guling Cepat Presisi'. Duri-durinya berpotensi menimbulkan diskualifikasi karena dianggap 'intervensi eksternal terhadap kenyenyakan lawan'."
+
+Bu Retno, seorang wanita paruh baya dengan rambut disanggul menyerupai sarang burung tekukur yang agak miring, mendengus. "Pak Dudung, ini bukan durian asli! Ini *fiberglass* yang dicat! Justru ini strategi psikologis. Lawan akan ragu mendekat, memberi saya ruang untuk berguling sempurna!"
+
+"Tapi regulasinya jelas, Bu. Pasal 7 ayat 3b tentang 'Properti Tidur yang Tidak Menimbulkan Trauma Minor'. Bantal durian imitasi ini borderline, Bu. Bagaimana kalau pakai bantal standar kami saja? Ada pilihan motif awan atau domba menghitung diri sendiri."
+
+Perdebatan semacam ini adalah pemandangan lazim. Olimpiade Tidur Pulas bukan sekadar lomba tidur biasa. Ini adalah perpaduan absurd antara atletik dan letargi, di mana alat-alat kebugaran yang biasanya diasosiasikan dengan keringat dan otot, justru digunakan untuk tujuan yang berkebalikan: mencapai tingkat relaksasi terdalam, mimpi terstruktur, dan efisiensi tidur yang optimal.
+
+Di sudut lain, terlihat Parto Kuncoro, sang juara bertahan cabang prestisius "Angkat Beban Selimut Bertimbal". Ia sedang melakukan ritual pemanasan yang khas: peregangan jari kelingking kaki kanan sambil menggumamkan mantra penghilang pegal linu, diikuti dengan tiga kali menguap terstruktur dengan volume yang terkontrol. Sabuk juaranya yang terbuat dari kain flanel bergambar bulan sabit melingkar gagah di pinggang piyamanya. Di sebelahnya, sebuah barbel custom tergeletak. Bukan berisi lempengan besi, melainkan tumpukan buku-buku tebal bertema filsafat Slavia abad ke-19 yang terkenal berat dan, konon, ampuh memicu kantuk seketika bagi siapa saja yang mencoba membacanya. Itulah "beban" yang harus diangkat Parto dalam tidurnya—secara metaforis, tentu saja. Atau mungkin juga tidak. Di Pancuran Delima Merah, batas antara metafora dan realitas seringkali kabur seperti pandangan mata di pagi buta sebelum kopi.
+
+Di dekat Parto, berdiri sebuah alat aneh: "Treadmill Transenden 2000". Alat ini merupakan pinjaman dari pusat kebugaran lokal "Otot Kawat Tulang Tidur", sebuah tempat yang ironisnya lebih sering digunakan warga untuk tidur siang daripada latihan kardio. Treadmill ini punya fitur unik: bukan untuk lari, tapi untuk simulasi "jalan dalam mimpi". Pengguna akan dipasangi sensor di kepala, lalu treadmill akan bergerak sangat pelan, menyesuaikan irama dengan gelombang otak fase REM pengguna. Tujuannya? Melatih navigasi dalam alam mimpi, sebuah skill penting untuk cabang "Lari Maraton Estafet Mimpi". Namun, ada satu masalah kecil: treadmill ini sering mengeluarkan bunyi 'krotok-krotok' misterius jika disetel pada kecepatan simulasi mimpi buruk ringan (setara jalan cepat dikejar penagih utang). Pak Dudung sudah mencatatnya sebagai potensi masalah teknis, atau mungkin fitur tersembunyi.
+
+## Strategi Bantal dan Intrik Kasur
+
+Persiapan para atlet tidur ini tak kalah serius dari atlet sungguhan. Ada yang berlatih teknik pernapasan 4-7-8 yang dimodifikasi menjadi 4-Tidur-8 (hitungan 7 diganti dengan tidur singkat). Ada yang melakukan diet ketat, hanya mengonsumsi makanan yang terkenal bikin ngantuk seperti nasi porsi kuli, susu hangat rasa vanila hambar, dan keripik singkong rasa bosan. Ada pula yang berkonsultasi dengan "Pawang Mimpi", sosok lokal misterius bernama Mbah Trimo Ngantuk, yang konon bisa memprediksi tema mimpi berdasarkan posisi tidur dan jenis bantal yang digunakan.
+
+Salah satu cabang paling diminati adalah "Lompat Indah ke Alam Bawah Sadar". Arena lompatnya terdiri dari sebuah kasur pegas merek "Melambung Sampai ke Bulan (Tapi Balik Lagi Buat Sarapan)", dan area pendaratannya adalah tumpukan kasur busa super empuk setinggi pinggang orang dewasa. Penilaian didasarkan pada keindahan gaya melompat (gaya bebas, gaya katak mengantuk, gaya kepompong), kehalusan pendaratan (minim bunyi 'gubrak'), dan kecepatan melaporkan visualisasi mimpi pertama dalam 15 detik setelah kontak penuh dengan kasur pendaratan.
+
+Tahun ini, muncul seorang bintang baru potensial di cabang ini: Siti Nurlayla, seorang pustakawati muda yang terkenal mampu tertidur dalam posisi berdiri sambil menyusun buku di rak bagian fiksi ilmiah. Teknik andalannya adalah "Lompatan Perpustakaan Sunyi", di mana ia melompat dengan mata setengah terpejam, seolah sedang mencari buku yang hilang, lalu mendarat dengan anggun seperti selembar kertas yang jatuh. Mimpi yang dilaporkannya pun selalu unik, berkisar antara dialog filosofis dengan katalog kartu hingga dikejar oleh ensiklopedia berjilid-jilid.
+
+Namun, intrik mulai terasa di udara yang seharusnya dipenuhi aroma lavender dan kamomil penenang. Tersiar kabar burung bahwa tim dari desa sebelah, Kampung Lelap Sentosa, menggunakan "doping bantal" – bantal yang diisi dengan ramuan herbal rahasia yang bisa memanipulasi jenis mimpi menjadi lebih artistik dan mudah dilaporkan. Pak Dudung segera membentuk tim investigasi darurat "Satgas Anti Insomnia Curang".
+
+"Kita harus periksa setiap bantal!" seru Pak Dudung dalam rapat kilat di bawah pohon beringin balai desa. "Cium aromanya! Goyang-goyang! Kalau ada bunyi 'kreshek-kreshek' mencurigakan selain kapuk atau dakron, sita!"
+
+Tim Satgas, yang terdiri dari hansip desa yang kebetulan sedang tidak berjaga dan beberapa ibu-ibu PKK yang punya indra penciuman tajam terhadap gosip (dan kini, herbal ilegal), segera bergerak. Mereka mulai menginspeksi tumpukan bantal di area penyimpanan dengan keseriusan layaknya sedang mencari jarum dalam tumpukan jerami—atau lebih tepatnya, mencari daun mint ilegal dalam tumpukan kapuk.
+
+## Hari-H: Antara Dengkuran dan Ketegangan
+
+Hari pelaksanaan Olimpiade akhirnya tiba. Udara Pancuran Delima Merah terasa berat, bukan hanya karena kelembapan tropis, tapi juga oleh ekspektasi dan kantuk kolektif. Lapangan desa telah disulap menjadi arena tidur raksasa. Ada lintasan "Lari Pelan Bawa Guling", area "Senam Peregangan Sebelum Tidur", dan tentu saja, panggung utama untuk "Kontes Mendengkur Harmonis".
+
+Cabang pertama adalah "Start Balapan Tidur". Peserta berbaris di garis start, yang ditandai dengan pita satin berwarna biru malam. Bukan pistol start yang digunakan, melainkan suara rekaman nenek-nenek mendongeng cerita yang sangat membosankan tentang sejarah pajak bumi dan bangunan. Siapa yang pertama kali terlihat tertidur pulas (diverifikasi oleh juri ahli kantuk dengan alat pendeteksi gelombang delta) adalah pemenangnya.
+
+Parto Kuncoro, sang juara bertahan Angkat Beban Selimut Bertimbal, mengikuti cabang ini sebagai pemanasan. Dengan teknik pernapasan andalannya, ia berhasil menjadi yang ketiga tertidur, hanya kalah cepat dari seorang bayi berumur 6 bulan (yang secara teknis tidak mendaftar tapi kebetulan digendong ibunya di dekat garis start) dan Pak Sastro, pensiunan guru sejarah yang memang punya bakat alami tertidur saat mendengar kata "pajak".
+
+Selanjutnya adalah cabang yang paling ditunggu-tunggu sekaligus paling kontroversial: "Lari Maraton Estafet Mimpi" menggunakan Treadmill Transenden 2000. Setiap tim terdiri dari 4 pelari mimpi. Pelari pertama akan "berlari" di treadmill selama 15 menit, lalu harus "menyerahkan" tongkat estafet mimpi (sebuah gulungan papirus berisi deskripsi singkat mimpi terakhir) kepada pelari kedua, yang kemudian melanjutkan sesi mimpinya dari titik plot yang ditinggalkan pelari pertama. Tujuannya adalah menciptakan sebuah narasi mimpi kolektif yang koheren dan, idealnya, memiliki akhir yang memuaskan (bukan tipe mimpi yang tiba-tiba berakhir karena kebelet pipis).
+
+Tim Pancuran Delima Merah, yang dipimpin oleh Siti Nurlayla si pustakawati pelompat indah, berhadapan dengan tim Kampung Lelap Sentosa yang penuh rumor. Ketegangan terasa saat pelari pertama dari kedua tim dipasangi sensor kepala. Treadmill mulai bergerak pelan, nyaris tak bersuara, kecuali... 'krotok-krotok'. Ya, bunyi misterius dari treadmill itu kembali terdengar, kali ini lebih jelas.
+
+Pelari pertama Pancuran Delima Merah, seorang pemuda bernama Udin Penjual Cilok Yang Bercita-cita Jadi Astronot, memulai mimpinya. Di layar monitor yang terhubung ke sensor, visualisasi kasar mimpinya mulai tampak: ia sedang berjualan cilok di bulan, menawarkan saus kacang kepada alien berkepala tiga. Mimpi yang cukup standar untuk Udin.
+
+Namun, saat giliran pelari pertama dari Kampung Lelap Sentosa, sesuatu yang aneh terjadi. Bunyi 'krotok-krotok' dari treadmill semakin keras berbarengan dengan visualisasi mimpi di layar yang menjadi sangat kacau. Alien cilok Udin tiba-tiba berubah menjadi tumpukan formulir pajak yang mengejar si pelari, sementara latar bulan berubah menjadi kantor kelurahan yang penuh antrian. Pelari itu tampak gelisah dalam tidurnya.
+
+"Ada yang tidak beres!" bisik Siti Nurlayla kepada Pak Dudung.
+
+Pak Dudung mengernyit. Ia teringat keluhannya tempo hari tentang bunyi aneh treadmill itu. Jangan-jangan...
+
+## Klimaks Krotok-Krotok dan Resolusi Bantal
+
+Saat pelari kedua dari Kampung Lelap Sentosa mengambil alih, kekacauan mimpi semakin menjadi. Visualisasi menunjukkan si pelari sedang mencoba mengisi formulir pajak PPh 21 sambil mengendarai sepeda roda satu di atas tali jemuran, dikejar oleh petugas sensus yang membawa meteran kain raksasa. Bunyi 'krotok-krotok' kini terdengar seperti mesin penggiling kopi yang tersedak biji terlalu besar.
+
+Tiba-tiba, treadmill berhenti mendadak. Pelari kedua dari Kampung Lelap Sentosa terbangun dengan kaget, wajahnya pucat pasi. "Saya... saya mimpi dikejar diskon palsu di pusat perbelanjaan!" teriaknya histeris.
+
+Pak Dudung segera memerintahkan teknisi desa (yang sehari-hari bertugas memperbaiki pompa air dan antena TV) untuk memeriksa treadmill. Setelah beberapa menit mengutak-atik bagian bawah mesin sambil bergumam tentang "kabel ground kurang nendang", sang teknisi menemukan penyebabnya. Ternyata, ada sebuah remot kontrol AC universal murahan yang terselip di antara mekanisme penggerak sabuk treadmill, menyebabkan korsleting minor setiap kali getaran mesin mencapai frekuensi tertentu. Dan yang lebih aneh, remot itu bukan milik panitia.
+
+Penyelidikan cepat oleh Satgas Anti Insomnia Curang (yang kebetulan sedang tidak sibuk mengendus bantal) menemukan bahwa remot itu milik pelatih tim Kampung Lelap Sentosa! Ia mengaku sengaja meletakkan remot itu di sana, berharap bunyi 'krotok-krotok' akan mengganggu konsentrasi tim lawan. Ia tidak menyangka remot itu malah bereaksi aneh dengan sensor mimpi, menciptakan medan distorsi mimpi buruk ringan yang akhirnya mengenai timnya sendiri. Sebuah contoh klasik dari senjata makan tuan, atau dalam kasus ini, remot makan atlet tidur.
+
+Tim Kampung Lelap Sentosa didiskualifikasi dari cabang Maraton Estafet Mimpi. Tim Pancuran Delima Merah melaju mulus, meskipun mimpi kolektif mereka berakhir agak antiklimaks: setelah Udin berjualan cilok di bulan, pelari kedua mimpi memenangkan lotre bantal, pelari ketiga mimpi diajari merajut oleh seekor alpaka bijak, dan Siti Nurlayla menutupnya dengan mimpi membaca kamus bahasa Sansekerta terbalik dari belakang ke depan. Koheren? Tidak juga. Memuaskan? Relatif. Tapi yang penting, tidak ada formulir pajak yang terlibat.
+
+Olimpiade berlanjut dengan cabang-cabang lain. Bu Retno, meskipun gagal di Guling Cepat Presisi karena bantal duriannya (yang ternyata memang agak tajam di beberapa sisi), berhasil memenangkan medali perunggu di cabang "Menghitung Domba Sinkronisasi". Parto Kuncoro kembali mempertahankan gelar juaranya di Angkat Beban Selimut Bertimbal, setelah berhasil "mengangkat" (dalam mimpinya) seluruh koleksi buku filsafatnya dan menggunakannya untuk membangun sebuah benteng pertahanan dari serangan metaforis rasa malas bangun pagi.
+
+Olimpiade Tidur Pulas Pancuran Delima Merah tahun itu ditutup dengan upacara penyerahan medali yang berlangsung khidmat dan... agak mengantuk. Para pemenang menerima medali berbentuk bintang jatuh yang terbuat dari sabun ukir aroma melati, serta hadiah utama berupa voucher tidur siang gratis selama seminggu di Panti Pijat Refleksi "Sentuhan Jari Ibu Peri".
+
+Pak Dudung, meskipun lelah, tersenyum puas. Olimpiade berjalan lancar, meski diwarnai insiden remot AC dan bantal durian. Ia melirik ke arah Treadmill Transenden 2000 yang kini diam membisu. Mungkin tahun depan, ia akan mengusulkan cabang baru: "Lomba Reparasi Alat Tidur Rusak". Pasti banyak peminatnya. Di Pancuran Delima Merah, bahkan kerusakan pun bisa jadi sumber inspirasi kompetisi yang absurd. Yang penting, semua bisa kembali tidur nyenyak setelahnya. Atau setidaknya, mencoba.
+
+---
+**Illustration:** "An absurd Indonesian village sleep Olympics scene: In the foreground, a man in pajamas (Parto Kuncoro) is seemingly asleep but straining under a massive, fluffy quilt piled high with thick philosophy books instead of weights. In the mid-ground, a woman (Siti Nurlayla) gracefully leaps from a bouncy mattress ("Melambung Sampai ke Bulan") towards a huge pile of foam mattresses, mid-air, eyes half-closed like a librarian searching for a lost book. In the background, a bizarre treadmill ('Treadmill Transenden 2000') has sensors attached to a sleeping runner's head, projecting a chaotic dream visualization onto a small screen showing aliens being offered cilok sauce on the moon mixed with tax forms chasing the runner. Officials in batik shirts look on with sleepy yet serious expressions."

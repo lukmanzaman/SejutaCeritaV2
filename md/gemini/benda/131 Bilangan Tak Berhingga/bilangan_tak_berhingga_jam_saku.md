@@ -1,0 +1,52 @@
+# Angka yang Tak Kunjung Usai dan Jarum yang Terus Berputar
+
+## Obsesi pada Sesuatu yang Tak Bisa Dihitung
+
+Bimo Waskito memiliki hubungan yang agak rumit dengan konsep bilangan tak berhingga. Rumit dalam artian dia menghabiskan sebagian besar waktu terjaganya mencoba menghitung hal-hal yang secara inheren tidak dapat dihitung, sebuah usaha yang kira-kira sama produktifnya dengan mencoba mengajari seekor tapir bermain catur menggunakan bahasa isyarat. Pagi harinya dimulai bukan dengan kopi, tetapi dengan upaya sia-sia menghitung jumlah helai rambut yang rontok di bantalnya (selalu berakhir dengan angka yang mencurigakan bulat dan kemungkinan besar salah), diikuti dengan perkiraan jumlah molekul udara dalam satu tarikan napas (yang membutuhkan asumsi-asumsi liar tentang volume paru-paru dan komposisi atmosfer lokal yang berubah-ubah).
+
+Kegemarannya yang paling baru adalah mencoba mengkatalogkan semua kemungkinan kombinasi topping piza di kedai seberang jalan. Pemilik kedai, Pak Slamet, seorang pria dengan kesabaran setipis adonan piza tipis-kerak, hanya bisa menggaruk kepalanya yang mulai botak ketika Bimo dengan serius bertanya apakah "serpihan ban bekas" secara teoritis bisa dianggap sebagai topping potensial jika standar kebersihan diabaikan demi kelengkapan matematis. "Mas," kata Pak Slamet suatu hari, nadanya campuran antara lelah dan bingung, "kita cuma punya nanas, sosis, jamur, paprika, dan keju. Itu saja. Tidak ada ban, tidak ada debu kosmik, tidak ada harapan palsu." Tapi bagi Bimo, keterbatasan pilihan Pak Slamet hanyalah sebuah *subset* menyedihkan dari alam semesta kemungkinan topping yang tak terbatas.
+
+Di tengah kekacauan numerik ini, ada satu benda yang tampak stabil, sebuah jangkar di lautan ketidakpastian: jam saku warisan kakek buyutnya. Benda itu terbuat dari perak kusam, dengan ukiran rumit yang menggambarkan sesuatu yang tampak seperti gurita sedang bermain kartu dengan seekor trenggiling – sebuah motif desain yang menimbulkan lebih banyak pertanyaan daripada jawaban. Kakek buyut Bimo adalah seorang penemu eksentrik yang patennya sebagian besar ditolak karena dianggap "terlalu membingungkan bagi struktur realitas yang ada". Jam saku ini adalah satu-satunya warisan fisik, selain kecenderungan genetik untuk merenungkan hal-hal yang sebaiknya dibiarkan saja.
+
+## Jam Saku yang Berdetak Aneh
+
+Awalnya, Bimo menganggap jam saku itu sebagai anomali yang mengganggu. Sebagai seorang pria yang mendambakan keteraturan matematis, detak jam yang tidak konsisten membuatnya gelisah. Jarum detiknya terkadang melaju dengan kecepatan normal, lalu tiba-tiba melambat seolah sedang merenungkan makna waktu itu sendiri, sebelum akhirnya melompat beberapa detik ke depan seolah baru saja teringat ada janji penting. "Tidak presisi," gumam Bimo pada awalnya, menyimpannya di laci bersama koleksi tutup botol soda yang gagal diurutkan berdasarkan warna karena spektrum warna ternyata jauh lebih kompleks daripada yang dia perkirakan.
+
+Namun, suatu malam, saat mencoba menghitung jumlah kemungkinan permutasi huruf dalam novel *Perang dan Damai* (dia menyerah setelah beberapa triliun halaman pertama), dia mengeluarkan jam itu lagi. Mungkin karena kelelahan, atau mungkin karena pengaruh teh kamomil yang terlalu kuat, dia mulai melihat pola dalam ketidakteraturan detaknya. Detaknya tidak acak, pikirnya (atau setidaknya, *narator* yang mungkin adalah proyeksi dari pikiran Bimo yang terlalu aktif ini *berpikir* demikian). Detaknya tampak mengikuti irama yang aneh, sebuah melodi matematis yang tersembunyi. Mungkin, hanya mungkin, jam ini tidak mengukur waktu seperti jam biasa. Mungkin jam ini... menghitung sesuatu yang lain? Sesuatu yang jauh lebih besar? Mungkin sesuatu yang... tak berhingga?
+
+Pikiran ini berkembang biak di benaknya seperti jamur di roti tawar yang terlupakan. Bagaimana jika kakek buyutnya, dalam kejeniusannya yang eksentrik, telah menciptakan bukan sekadar penunjuk waktu, melainkan sebuah *penghitung* tak berhingga? Sebuah alat untuk menjinakkan konsep liar yang menghantuinya? Ini adalah gagasan yang sangat menarik, terutama bagi seseorang yang baru saja gagal menghitung jumlah bulu pada seekor kucing tetangga (kucing itu tidak kooperatif).
+
+## Teori Konspirasi Angka dan Waktu
+
+Bimo, kini sepenuhnya yakin bahwa dia berada di ambang penemuan terbesar dalam sejarah numerologi amatir, mulai mencatat setiap detak jam yang tidak biasa. Dia membuat grafik, diagram alir, dan bahkan mencoba menerapkan deret Fibonacci pada interval lompatan jarum detik, menghasilkan serangkaian angka yang tampak mengesankan tetapi sama sekali tidak berarti. Dia mulai membawa jam saku itu kemana-mana, memegangnya di telinga pada saat-saat acak, berharap menangkap bisikan rahasia alam semesta, atau setidaknya pola detak berikutnya.
+
+"Jam ini," jelasnya pada patung merpati di taman kota suatu sore (merpati itu, tentu saja, tidak berkomentar), "adalah kunci. Kunci untuk memahami segalanya. Bagaimana jika ia menghitung mundur? Menghitung mundur ke... singularitas? Titik di mana tak berhingga menjadi berhingga? Atau mungkin ia menghitung *maju* menuju tak berhingga, dan jika kita bisa memecahkan kodenya, kita bisa melihat masa depan?" Merpati itu terbang menjauh, mungkin untuk mencari remah roti yang lebih masuk akal.
+
+Teorinya menjadi semakin rumit. Dia mulai curiga bahwa peristiwa-peristiwa acak dalam hidupnya sebenarnya adalah petunjuk yang disinkronkan dengan detak jam. Ketika busnya terlambat tepat tiga menit (angka prima!), atau ketika dia menemukan koin 200 perak (2 x 100, dua angka kuadrat!), dia akan mencatatnya dengan panik di buku catatannya, menghubungkannya dengan lompatan jarum detik beberapa jam sebelumnya. Dunia menjadi sebuah teka-teki raksasa, dan jam saku itu adalah batu Rosetta pribadinya.
+
+## Insiden di Toko Kelontong Angka Prima
+
+Puncak obsesinya terjadi di sebuah tempat yang sangat tidak mungkin: Toko Kelontong "Serba Prima". Toko ini adalah keanehan lokal, dijalankan oleh seorang wanita tua bernama Ibu Ida yang bersikeras hanya menjual barang dalam jumlah yang merupakan bilangan prima. Anda bisa membeli 3 butir telur, 5 buah apel, atau 11 bungkus mi instan, tetapi jangan harap bisa membeli selusin telur atau sekotak sereal berisi 10 sachet. Alasannya? "Angka komposit itu tidak murni, Nak," jelasnya pada Bimo dengan tatapan serius, "terlalu mudah dibagi. Tidak menantang."
+
+Bimo, tentu saja, merasa seperti di rumah sendiri. Dia sedang mencoba membeli 7 batang sabun (karena 7 adalah angka prima yang sangat estetis) ketika jam sakunya mulai bertingkah luar biasa aneh. Jarum detiknya berputar mundur dengan kecepatan tinggi, lalu berhenti total, lalu melompat maju 17 detik (prima!), lalu bergetar hebat seolah-olah sedang mengalami krisis mekanis. Bimo menatapnya dengan napas tertahan. Inikah saatnya? Apakah singularitas itu sudah dekat? Apakah dia akan menyaksikan runtuhnya konsep tak berhingga di lorong sabun dan deterjen?
+
+"Ada masalah, Nak?" tanya Ibu Ida, melihat ekspresi Bimo yang seperti baru saja menyaksikan rumus E=mc² dijelaskan oleh seekor bajing.
+
+"Jam... jam saya..." gagap Bimo, menunjuk ke arloji yang kini kembali berdetak normal, seolah tidak terjadi apa-apa.
+
+## Angka Acak, Bukan Waktu
+
+Saat itulah Bimo, dalam kepanikannya, tanpa sengaja menekan sebuah kenop kecil yang tersembunyi di dekat engsel jam, kenop yang selama ini dia kira hanyalah bagian dari dekorasi gurita-trenggiling. Tiba-tiba, sebuah kompartemen kecil terbuka di bagian belakang jam, memperlihatkan bukan mekanisme roda gigi yang rumit, melainkan serangkaian kabel tipis dan sebuah chip silikon kecil yang tampak tidak pada tempatnya di sebuah jam antik. Dan di dalamnya, terselip secarik kertas menguning.
+
+Itu adalah catatan dari kakek buyutnya. Ditulis dengan tulisan tangan miring yang elegan namun sulit dibaca, catatan itu berbunyi:
+
+*Untuk keturunanku yang penasaran,*
+*Jika kau membaca ini, berarti kau telah menemukan fungsi sebenarnya dari 'Kronometer Probabilitas Acak' ini. Aku bosan dengan determinisme waktu yang membosankan. Jadi, aku menciptakan alat ini bukan untuk mengukur menit atau jam, tetapi untuk *menghasilkan* angka acak dalam jumlah yang mendekati tak berhingga. Berguna untuk memenangkan lotere, memecahkan kode yang mustahil, atau sekadar membingungkan orang di masa depan. Detaknya yang 'aneh'? Itu hanyalah efek samping dari algoritma kuantum murahan yang kutemukan di pasar loak interdimensional (jangan tanya). Selamat bersenang-senang mencoba mencari pola! Spoiler: tidak ada.*
+*Tertanda, Kakek Buyutmu yang Jenius (dan sedikit gila).*
+
+Bimo terdiam. Jadi, tidak ada hitungan mundur ke singularitas. Tidak ada kunci menuju tak berhingga. Jam itu hanyalah generator angka acak yang sangat rumit dan bergaya antik. Semua teorinya, grafiknya, hubungannya dengan bus yang terlambat dan koin 200 perak... semuanya hanyalah produk dari imajinasinya yang terlalu bersemangat dan mungkin sedikit kurang tidur. Narator, yang diam-diam berharap ada plot twist kosmik, juga merasa sedikit kecewa.
+
+Namun, setelah beberapa saat tertegun, senyum perlahan mengembang di wajah Bimo. Generator angka acak yang mendekati tak berhingga? Mencari pola yang tidak ada? Ini bahkan lebih baik! Ini adalah tantangan baru, sebuah samudra ketidakpastian baru untuk dijelajahi. Dia mungkin tidak bisa menangkap tak berhingga, tapi dia pasti bisa menghabiskan sisa hidupnya mencoba memecahkan kode dari jam saku kakek buyutnya. Perjuangan melawan angka yang tak kunjung usai terus berlanjut, hanya saja kini dengan perangkat yang lebih menarik. Dia membeli 7 batang sabunnya, mengucapkan terima kasih pada Ibu Ida (yang masih tampak bingung), dan melangkah keluar dari Toko Kelontong Serba Prima, siap memulai babak baru dalam obsesi numeriknya yang absurd.
+
+---
+**Illustration:** "A man with wide, slightly crazed eyes (Bimo) staring intently at an ornate, old-fashioned pocket watch held up to his ear. The background is a chaotic swirl of random numbers, mathematical symbols, and faint outlines of unrelated objects like pizza slices and pigeons. The pocket watch itself has octopus and pangolin engravings and its second hand is caught mid-jump between two numbers. The overall style is whimsical, cluttered, and slightly surreal, like a diagram from a mad inventor's notebook."

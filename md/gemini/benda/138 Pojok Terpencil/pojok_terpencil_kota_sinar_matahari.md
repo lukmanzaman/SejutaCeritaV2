@@ -1,0 +1,40 @@
+# Birokrasi Butuh Kacamata Hitam
+
+## Sudut Kota yang Dilupakan Waktu dan Matahari
+
+Di sebuah sudut kota yang begitu terpencil hingga para merpati pun butuh peta untuk menemukannya, berdirilah sebuah bangunan kusam yang menampung Departemen Koordinasi Hal-Hal Terlupakan (DKHT). Nama departemen ini sendiri sepertinya sudah mulai dilupakan oleh departemen yang bertugas mengingat nama-nama departemen. Gedung ini terjepit di antara gang sempit yang baunya seperti campuran misterius antara kubis basi dan ambisi yang gagal. Sinar matahari adalah konsep teoretis di sini, sesuatu yang dibicarakan orang dengan nada berbisik, seperti legenda urban tentang mesin fotokopi yang bisa membuat kopi enak.
+
+Barnaby Klump, seorang staf golongan menengah yang dedikasinya pada ketidakjelasan hanya bisa disaingi oleh koleksi penjepit kertasnya yang membingungkan, menatap keluar jendela kantornya. Pemandangan yang tersaji adalah dinding bata dari gedung seberang, yang jaraknya begitu dekat sehingga ia merasa bisa meminjam gula dari penghuni di sana hanya dengan menjulurkan lengan – jika saja ada penghuni, dan jika saja ia punya gula untuk dipinjamkan balik. Hari-hari di DKHT berjalan dalam ritme yang monoton: kopi encer, tumpukan formulir yang tampaknya berkembang biak di malam hari, dan suara dengungan samar dari sistem ventilasi yang mungkin terakhir kali berfungsi optimal saat dinosaurus masih menguasai bumi.
+
+## Insiden Fotovoltaik yang Tidak Dijadwalkan
+
+Suatu Selasa pagi yang sama kelabunya seperti Senin dan Rabu sebelumnya (dan kemungkinan besar Kamis serta Jumat yang akan datang), sesuatu yang luar biasa terjadi. Sesuatu yang begitu janggal sehingga Barnaby awalnya mengira itu adalah efek samping dari biskuit kedaluwarsa yang ia makan untuk sarapan. Seberkas cahaya, terang benderang dan tanpa kompromi, menembus celah sempit antara gedung-gedung dan menghantam mejanya dengan presisi seorang penembak jitu.
+
+Barnaby mengerjap. Cahaya itu hangat. Dan sangat, sangat terang. Untuk sesaat, ia bertanya-tanya apakah ini adalah akhir dunia yang datang dalam bentuk sorotan ilahi, atau mungkin hanya departemen sebelah yang sedang mencoba proyektor baru dengan sangat tidak bertanggung jawab. Rekan-rekannya, yang biasanya bergerak dengan kecepatan glasier, kini menatap berkas cahaya itu dengan campuran antara ketakutan dan rasa ingin tahu yang biasanya hanya diperuntukkan bagi gosip tentang siapa yang menghabiskan susu kantor.
+
+Agnes Periwinkle, kepala departemen yang rambut sanggulnya seketat jadwal rapatnya, segera mengambil alih situasi. "Perhatian!" serunya, suaranya memecah keheningan yang biasanya hanya diinterupsi oleh suara ketikan lambat atau desahan kolektif. "Kita sedang menghadapi Fenomena Atmosfer Tak Terjadwal, atau FAT! Barnaby, segera isi Formulir FAT-001 Alpha. Gavin, ukur sudut datangnya cahaya dan perkirakan dampaknya pada integritas struktural dokumen di rak paling atas!"
+
+Gavin "Gav" Gutteridge, staf junior yang menghabiskan sebagian besar waktunya menyempurnakan seni tidur siang di meja tanpa terlihat, mendadak panik. Bukan karena cahaya itu sendiri, tapi karena berkas sinar matahari ini jatuh tepat di area mejanya yang telah ia kalibrasi dengan cermat selama berbulan-bulan untuk mendapatkan sudut tidur siang optimal yang tersembunyi dari pandangan Ibu Periwinkle. Cahaya ini mengacaukan segalanya.
+
+## Konspirasi Berkas Cahaya dan Lemari Es Kuno
+
+Hari-hari berikutnya di DKHT berubah menjadi pusaran birokrasi yang absurd. Rapat diadakan untuk membahas "Strategi Mitigasi Paparan Foton Berlebih". Memo diedarkan mengenai "Prosedur Standar Operasional dalam Menghadapi Iluminasi Tak Diundang". Gav mencoba berbagai metode untuk menghalau sinar matahari dari zona tidurnya: tumpukan map, tanaman kantor yang terlihat lebih depresi darinya, bahkan topi fedora milik kakeknya yang ia temukan di lemari arsip. Semuanya gagal. Cahaya itu seolah memiliki misinya sendiri.
+
+Sementara itu, Barnaby memperhatikan sesuatu yang aneh. Berkas cahaya itu, setelah melintasi mejanya dan memantul dari gelas minumannya (menciptakan pola pelangi yang membingungkan di langit-langit), ternyata berakhir tepat di sebuah lemari arsip logam tua yang sudah berkarat di sudut ruangan. Lemari itu bertuliskan label pudar: "Kasus Dingin Sekali - Jangan Dibuka Kecuali Kiamat atau Kehabisan Teh, Mana Saja yang Lebih Dulu".
+
+Anehnya, lemari yang biasanya sedingin sikap kasir bank di hari Senin itu, kini terasa sedikit hangat di bagian yang terkena sinar matahari. Bahkan terdengar suara mendengung samar dari dalamnya, seperti kulkas tua yang sedang merenungkan makna hidup. Barnaby mengangkat bahu. Mungkin hanya pipa air panas yang bocor lagi. Atau mungkin lemari itu akhirnya mengembangkan kesadaran dan sedang mencoba berkomunikasi. Di DKHT, semua kemungkinan sama-sama masuk akal.
+
+## Terungkapnya Misteri Pai Custard Beku
+
+Ketegangan memuncak ketika Ibu Periwinkle, dalam upayanya mencari preseden hukum untuk "insiden paparan cahaya liar", menemukan sebuah dokumen usang di bagian paling bawah lemari arsip lain (yang berlabel "Hal-Hal yang Sebaiknya Tidak Diingat"). Dokumen itu merinci pemasangan sebuah alat bernama "Peredam Cahaya Atmosferik Model 3B" di gang luar kantor DKHT pada tahun 1978. Tujuannya? Untuk menjaga kegelapan abadi di area tersebut demi melindungi isi dari... ya, Anda bisa menebaknya... lemari "Kasus Dingin Sekali".
+
+Ternyata, gang itu tidak pernah secara alami gelap. Kegelapan itu adalah produk rekayasa birokrasi tingkat tinggi! Dan Peredam Cahaya Atmosferik Model 3B itu, setelah puluhan tahun beroperasi tanpa perawatan (karena departemen yang memasangnya juga sudah dilupakan), akhirnya rusak sebagian, membiarkan seberkas sinar matahari lolos.
+
+Dan apa isi lemari "Kasus Dingin Sekali" yang begitu penting hingga butuh kegelapan abadi? Bukan rahasia negara. Bukan formula keabadian. Melainkan barang bukti beku dari "Insiden Pelemparan Pai Custard Besar" yang melibatkan walikota saat itu dan seekor angsa yang sangat marah di sebuah acara amal. Pai custard tersebut, yang konon memiliki isian paling lembut dan paling mudah meleleh di seluruh kota, diawetkan secara kriogenik sebagai bukti kunci. Sinar matahari itu sedang mencairkan bukti sejarah terpenting (dan mungkin paling lengket) dalam sejarah DKHT!
+
+Ibu Periwinkle, alih-alih panik karena bukti pai custard yang mencair, justru melihat peluang birokrasi. "Barnaby!" perintahnya. "Segera draf surat keluhan resmi kepada Departemen Pemasang Peredam Cahaya yang sudah tidak ada itu! Tuntut ganti rugi atas kerusakan properti akibat kelalaian pemeliharaan!"
+
+Barnaby hanya bisa menghela napas, mengambil formulir baru, dan mulai bertanya-tanya apakah ada formulir khusus untuk melaporkan pai custard yang mencair akibat konspirasi sinar matahari dan birokrasi yang terlupakan. Gav, sementara itu, akhirnya menemukan solusi untuk masalah tidurnya. Ia membangun sebuah benteng kecil di bawah mejanya menggunakan tumpukan formulir FAT-001 Alpha yang tidak terpakai. Di sudut ruangan, lemari "Kasus Dingin Sekali" terus mendengung pelan, memancarkan aroma samar vanila dan penyesalan masa lalu yang perlahan mencair di bawah tatapan hangat sinar matahari yang tak terduga.
+
+---
+**Illustration:** "A ridiculously cluttered, dimly lit office corner. A single, extremely bright beam of sunlight cuts through the gloom, illuminating a bewildered office worker (Barnaby Klump) frozen mid-sip from a mug. The beam continues to strike an ancient, slightly frosty filing cabinet labeled 'Kasus Dingin Sekali', from which a tiny puddle of yellow custard is beginning to leak. Another worker (Gav Gutteridge) is partially visible peeking out from a makeshift fort built under his desk from stacks of paper, wearing a fedora slightly askew. The overall style is whimsical, slightly surreal, emphasizing the bureaucratic absurdity."

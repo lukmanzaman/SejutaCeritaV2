@@ -1,0 +1,46 @@
+# Regulasi Sayuran Pencuci Mulut Puddlewick
+
+## Keputusan Yang Mengguncang Fondasi Gizi
+
+Semua bermula pada hari Selasa yang luar biasa membosankan di Puddlewick, sebuah kota yang terkenal karena dua hal: koleksi penutup lubang got bergambar kucing terbesar di dunia dan kecenderungan kolektif warganya untuk panik terhadap hal-hal sepele. Hari Selasa itu, Walikota Reginald Fluster, seorang pria yang gaya rambutnya menyerupai sarang burung yang ditinggalkan dengan tergesa-gesa, memutuskan untuk mengeluarkan sebuah dekrit. Dekrit ini, yang kemudian dikenal sebagai Regulasi Pangan Seimbang 7-B/stroke/pisang, bertujuan, konon, untuk meningkatkan "kesejahteraan holistik dan kelezatan terukur" warga Puddlewick.
+
+Masalahnya, tidak ada yang benar-benar mengerti apa arti dekrit itu. Kata-katanya berbelit-belit seperti usus cacing tanah yang sedang menari salsa, penuh dengan istilah birokrasi samar seperti "optimalisasi matriks kenikmatan-nutrisi" dan "penyelarasan indeks glikemik dengan faktor kebahagiaan". Satu-satunya bagian yang agak jelas—dan inilah yang memicu kekacauan—adalah klausul yang mengharuskan semua makanan yang disajikan di tempat umum harus mencapai "keseimbangan sempurna antara manfaat vegetal hijau dan kepuasan berbasis buah dingin manis".
+
+Barnaby Quill, satu-satunya jurnalis di *Puddlewick Weekly Murmur* (koran yang oplahnya sering dikalahkan oleh pamflet diskon toko perkakas lokal), ditugaskan untuk meliput cerita ini. Barnaby adalah tipe pria yang selalu tampak seolah-olah dia baru saja dibangunkan dari tidur siang yang sangat penting, dan kacamata tebalnya sering melorot ke ujung hidung, memberinya aura kebingungan permanen. "Jadi," katanya pada editornya, Pak Witherbottom, yang sedang sibuk mencoba mengeluarkan staples dari roti lapisnya, "Intinya... kita harus makan salad dengan es krim?"
+
+Pak Witherbottom mendengus. "Lebih buruk lagi, Quill. Ini perang. Perang antara Daun dan Sendok."
+
+## Pertempuran Antara Serat dan Sirup Cokelat
+
+Pak Witherbottom tidak melebih-lebihkan. Puddlewick segera terbelah menjadi dua faksi yang saling bermusuhan secara fanatik. Di satu sudut, berdiri Aliansi Agung Pembela Bayam (AAPB), dipimpin oleh Agnes Thistlewick. Agnes adalah wanita dengan tatapan setajam jarum dan keyakinan bahwa gluten adalah konspirasi pemerintah. Baginya, dekrit walikota adalah kemenangan yang telah lama ditunggu-tunggu untuk supremasi nutrisi. "Akhirnya!" pekiknya dalam pertemuan darurat AAPB yang diadakan di ruang belakang toko makanan kesehatan miliknya (yang berbau seperti kaus kaki basah dan harapan palsu). "Saatnya Puddlewick dibersihkan dari racun manis yang merusak moral dan lingkar pinggang kita! Bayam akan berjaya!" Para pengikutnya, sekelompok individu pucat yang tampak kekurangan zat besi ironisnya, bersorak lemah.
+
+Di sudut lain, berkumpul para Ksatria Krim Pembela Banana Split (KKPBS), yang bermarkas di kedai es krim legendaris "The Splitting Image", milik Bartholomew Scoops. Bartholomew adalah pria tambun dengan kumis melintang dramatis yang bisa bergetar sesuai emosinya. Dia melihat dekrit itu sebagai serangan pribadi terhadap seni, kebahagiaan, dan hak asasi manusia untuk menikmati tiga sendok es krim dengan pisang, krim kocok, kacang, dan ceri di atasnya tanpa dihakimi oleh ahli gizi amatir. "Ini penghinaan!" raungnya kepada para pelanggannya yang setia, sambil mengacungkan sendok es krim seperti pedang. "Mereka ingin kita mencemari mahakarya dingin ini dengan... dengan *sayuran hijau*? Ini barbarisme! Ini... ini *tidak higienis*!" Kerumunan bergumam setuju, sendok mereka beradu dalam solidaritas manis.
+
+Barnaby Quill, terjebak di tengah, mencoba mewawancarai kedua belah pihak. Wawancaranya dengan Agnes berakhir dengan ceramah dua jam tentang bahaya fruktosa dan konspirasi industri susu, yang membuatnya merasa sangat bersalah karena sarapan sereal manis pagi itu. Wawancaranya dengan Bartholomew berubah menjadi demonstrasi penuh semangat tentang cara membelah pisang yang "benar secara artistik", lengkap dengan isak tangis saat dia mengenang banana split pertamanya. Barnaby pulang dengan catatan penuh coretan tidak jelas tentang "klorofil vs. karamel" dan sakit kepala ringan.
+
+## Misteri Mesin Es Krim dan Bayam yang Layu
+
+Situasi memanas. Anggota AAPB mulai melakukan piket di depan "The Splitting Image", membawa poster bertuliskan slogan-slogan seperti "Pisang Itu Gula Tersembunyi!" dan "Katakan Tidak pada Dekadensi Dingin!". Sebagai balasan, KKPBS mengorganisir "Parade Kebahagiaan Sendok", di mana mereka berbaris di jalan utama sambil makan banana split secara provokatif di depan toko makanan kesehatan Agnes.
+
+Lalu hal-hal aneh mulai terjadi. Persediaan bayam segar di seluruh Puddlewick tiba-tiba mulai layu secara misterius dalam semalam, meninggalkan aroma kompos yang samar di udara. Beberapa hari kemudian, mesin es krim andalan Bartholomew di "The Splitting Image" mendadak mengeluarkan suara batuk tersedak dan mati total, menolak untuk menghasilkan apa pun kecuali genangan air susu yang menyedihkan.
+
+Agnes menuduh KKPBS melakukan "sabotase vegetal". Bartholomew membalas dengan teori konspirasi tentang "radiasi anti-laktosa" yang dipancarkan dari markas AAPB. Walikota Fluster, ketika dimintai komentar, hanya bergumam tentang pentingnya "dialog konstruktif berbasis sayuran" sebelum buru-buru masuk ke mobil dinasnya yang berbau seperti semir sepatu dan kepanikan.
+
+Barnaby, mencium adanya cerita yang lebih besar (atau mungkin hanya bau bayam busuk), memutuskan untuk menyelidiki sumber dekrit itu sendiri. Dia menyelinap ke balai kota pada malam hari (pintu belakang secara tradisional tidak pernah dikunci karena, seperti yang dikatakan petugas kebersihan, "siapa juga yang mau mencuri arsip pajak Puddlewick?"). Di kantor walikota yang berantakan, di bawah tumpukan proposal pembangunan lapangan golf mini yang gagal dan patung kucing dari tanah liat yang bentuknya meragukan, dia menemukan draf asli Regulasi 7-B.
+
+Dan di sanalah dia menemukannya. Ditulis dengan tulisan tangan yang gemetar di margin, di sebelah klausul yang memicu semua kekacauan, ada catatan kecil: "Maksudku *Kayam* & *Bandana Split*, Brenda! Bukan bayam & banana split! Astaga, kau perlu camilan."
+
+Brenda adalah sekretaris paruh waktu walikota, seorang wanita yang terkenal karena diet yo-yo ekstremnya dan kecenderungannya untuk salah dengar ketika kadar gula darahnya rendah. *Kayam* adalah nama lokal untuk tikar anyaman tradisional yang dibuat oleh klub kerajinan Puddlewick. *Bandana Split* adalah teknik baru yang populer di kalangan pengrajin lokal untuk membuat hiasan dinding dari bandana bekas. Regulasi itu seharusnya tentang menyeimbangkan pameran *kerajinan tangan* di festival musim panas kota, bukan tentang memaksa warga makan bayam dengan es krim.
+
+## Resolusi yang Renyah dan Manis
+
+Penemuan Barnaby mengubah segalanya, meskipun tidak persis seperti yang diharapkan. Ketika kebenaran terungkap (dicetak dengan huruf besar di halaman depan *Puddlewick Weekly Murmur* dengan judul "KESALAHPAHAMAN SAYURAN TERBESAR DALAM SEJARAH PUDDLEWICK!"), kota itu menarik napas lega kolektif, diikuti oleh tawa canggung yang berkepanjangan.
+
+Walikota Fluster mencoba menyelamatkan muka dengan mengumumkan "Festival Kayam dan Bandana Split Seimbang" yang baru, yang secara mengejutkan menjadi sukses besar, terutama setelah Agnes Thistlewick (dalam upaya menebus kesalahannya) menciptakan "smoothie bayam-kayam" yang rasanya, menurut Barnaby, "seperti kekecewaan yang bisa diminum". Bartholomew Scoops, mesin es krimnya secara ajaib berfungsi kembali setelah "diberkati" oleh seorang turis yang mengaku sebagai dukun es krim, meluncurkan menu spesial "Bandana Split Split"—banana split biasa, tapi disajikan di atas bandana kecil (yang harus dikembalikan setelah selesai).
+
+Perang antara Daun dan Sendok berakhir dengan gencatan senjata yang rapuh. Agnes dan Bartholomew bahkan terlihat minum teh (herbal untuk Agnes, es teh manis untuk Bartholomew) bersama di taman kota, meskipun mereka masih berdebat sengit tentang apakah tikar kayam lebih cocok dipadukan dengan warna hijau bayam atau warna kuning pisang.
+
+Puddlewick kembali normal, atau setidaknya senormal kota yang arah mata anginnya ditentukan oleh bau acar. Dan Barnaby Quill? Dia mendapatkan bonus kecil, yang dia gunakan untuk membeli banana split terbesar yang bisa dia temukan. Tanpa bayam, tentu saja. Karena beberapa hal memang lebih baik tidak diseimbangkan.
+
+---
+**Illustration:** "A chaotic town square scene in Puddlewick. On one side, a group of stern-looking people led by a severe woman (Agnes) are holding wilting spinach bunches like weapons. On the other side, a flamboyant man with a large mustache (Bartholomew) leads a crowd joyfully eating oversized banana splits from a sputtering ice cream cart. In the middle, a bewildered journalist (Barnaby) with crooked glasses is taking notes frantically. The town hall in the background has a banner that reads 'Balanced *Kayam* & Bandana Splits Festival!' with the 'Kayam' poorly crossed out and 'Bayam' scribbled above it, and 'Bandana Splits' poorly crossed out and 'Banana Splits' scribbled above it."

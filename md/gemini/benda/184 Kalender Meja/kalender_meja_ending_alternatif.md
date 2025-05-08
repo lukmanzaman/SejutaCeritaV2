@@ -1,0 +1,42 @@
+# Riwayat Harian Departemen Penyesuaian Margarin
+
+### Pertemuan Pertama dengan Predestinasi Plastik
+
+Barnaby Pootle adalah tipe pria yang akan memeriksa ulang apakah dia sudah mengunci pintu mobilnya sebanyak tiga kali, bukan karena takut dicuri, tetapi karena dia pernah membaca artikel tentang kemungkinan kuantum di mana, dalam satu dari sembilan triliun alam semesta paralel, mobilnya akan menguap jika tidak dikunci dengan benar. Pekerjaannya di Divisi Penyesuaian Tekstur Margarin, Pabrik Olahan Pangan Global Consolidated Amalgamated Holdings (GCAH), tidak banyak membantu menenangkan sarafnya. Itu adalah pekerjaan yang melibatkan banyak grafik pai tentang viskositas dan sesekali kepanikan massal ketika batch margarin terbaru terasa "sedikit terlalu optimis".
+
+Di tengah lanskap beige kubikelnya, duduklah sebuah Kalender Meja GCAH edisi tahun berjalan. Benda itu terbuat dari plastik murahan berwarna krem pudar, dengan spiral kawat yang selalu berhasil menjepit jari kelingking setidaknya sekali seminggu. Namun, kalender ini memiliki keanehan. Barnaby pertama kali menyadarinya ketika entri untuk tanggal 15 Maret, pukul 10:17 pagi, berbunyi: "Mesin fotokopi level 3 mengeluarkan suara seperti paus beluga yang sedang melamar kerja." Tepat pukul 10:17, suara *wuuuuur-klik-hmmmm-ngoooook* yang sangat spesifik memang terdengar dari ujung koridor.
+
+Sejak saat itu, Barnaby mulai memperhatikan. Kalender itu tidak hanya mencatat tanggal dan hari libur nasional (yang sebagian besar adalah hari peringatan pendirian anak perusahaan GCAH yang obscur). Ia merinci kejadian-kejadian mikro di kantor dengan presisi yang mengkhawatirkan. "Rabu, 02:48 PM: Gavin dari Pemasaran akan mencoba menjelaskan meme internet kepada Janet dari Akuntansi. Kegagalan total." "Jumat, 09:05 AM: Persediaan biskuit jahe di pantry menipis secara misterius." Semuanya terjadi. Persis seperti yang tertulis.
+
+### Prosedur Alternatif dan Formulir yang Meragukan
+
+Awalnya Barnaby merasa sedikit terhibur, lalu sedikit resah. Apakah hidupnya dan rekan-rekannya sudah ditakdirkan sedemikian rupa hingga jadwal minum teh Brenda yang suam-suam kuku pun tercatat dalam naskah kosmik? Kemudian, dia melihatnya. Di bagian paling bawah setiap halaman harian, dicetak dengan huruf yang begitu kecil hingga nyaris membutuhkan mikroskop elektron dan banyak niat baik, tertulis: "Opsi Akhir Alternatif Tersedia. Silakan ajukan Formulir Perubahan Naratif Minor B-7gamma (revisi 4.2b)."
+
+Formulir B-7gamma. Barnaby belum pernah mendengarnya. Pencariannya membawanya pada perjalanan birokrasi yang akan membuat Kafka merasa perlu menyederhanakan alur ceritanya. Formulir itu tidak ada di server internal ("Server sedang mengalami pembaruan spontan menuju kesadaran diri," bunyi pesan eror). Tidak ada di arsip pusat ("Arsip pusat dipindahkan sementara ke dimensi saku untuk pembersihan debu," jelas seorang petugas kebersihan dengan tatapan kosong).
+
+Setelah seminggu penuh bertanya pada orang-orang yang tampaknya menganggap keberadaannya sebagai gangguan pribadi, Barnaby akhirnya menemukan Formulir B-7gamma terselip di dalam manual pengoperasian pemanggang roti di ruang istirahat lantai basement, di bawah sub-bab berjudul "Prosedur Darurat Jika Roti Terlalu Cokelat". Formulir itu sendiri merupakan mahakarya absurditas birokrasi: tiga lembar kertas karbon berwarna salmon pucat, meminta detail seperti "Alasan Naratif yang Diinginkan", "Tingkat Perubahan Realitas yang Diizinkan (Skala 1-7, di mana 1 = Sedikit Berbeda, 7 = Invasi Bebek Intergalaksi)", dan tanda tangan dari tiga kepala departemen yang berbeda, salah satunya sudah pensiun lima tahun lalu dan kini dilaporkan beternak alpaka di Patagonia.
+
+Namun, Barnaby, didorong oleh campuran rasa ingin tahu dan keinginan putus asa untuk menghindari prediksi kalender hari berikutnya ("11:00 AM: Diskusi panjang dan membosankan tentang font baru untuk memo internal"), memutuskan untuk mencobanya. Dia memalsukan dua tanda tangan dan menggunakan cap kentang berukir logo GCAH (proyek kerajinan tangan kantor yang gagal) untuk tanda tangan ketiga. Untuk "Opsi Akhir Alternatif" dari diskusi font, dia menulis: "11:00 AM: Seluruh kantor secara spontan memutuskan font Comic Sans adalah puncak pencapaian tipografi manusia." Dia memasukkan formulir itu ke dalam slot aneh berlabel "Untuk Korespondensi Temporal" di samping mesin penjual otomatis yang hanya menjual permen rasa brokoli.
+
+### Efek Kupu-Kupu dan Margarin yang Berdansa
+
+Keesokan harinya, pukul 11:00 pagi, sesuatu yang aneh terjadi. Alih-alih diskusi font, seluruh kantor benar-benar dilanda demam Comic Sans. Memo, email, bahkan label peringatan bahaya di microwave, semuanya diubah menjadi Comic Sans. Awalnya lucu, tetapi dalam beberapa jam, produktivitas anjlok karena semua orang mulai merasa mual melihat lekukan ceria font tersebut. Gavin dari Pemasaran bahkan mencoba membuat presentasi PowerPoint tentang target kuartalan berikutnya menggunakan Comic Sans ungu berukuran 72pt, yang segera memicu migrain kolektif.
+
+Barnaby menyadari kesalahannya. Kalender itu tidak sekadar menawarkan "akhir yang lebih baik"; ia menerapkan alternatif secara literal, sering kali dengan konsekuensi yang tidak terduga dan sangat tidak praktis. Ia mencoba lagi, meminta akhir alternatif untuk "03:00 PM: Alarm kebakaran palsu karena roti panggang Mildred terlalu gosong." Alternatifnya: "03:00 PM: Roti panggang Mildred mencapai kesadaran dan menari cha-cha di atas meja." Yang terjadi adalah alarm kebakaran berbunyi *dan* sepotong roti gosong terlihat bergetar hebat di atas meja Mildred sebelum akhirnya hancur menjadi remah-remah, menyebabkan kepanikan tentang "roti berhantu".
+
+Saat itulah Barnaby memperhatikan detail lain di kalender yang selama ini dia abaikan: logo kecil di sudut kanan bawah. Bukan logo GCAH yang biasa. Itu adalah gambar jam pasir yang retak dengan tulisan melingkar: "Mekanika Temporal & Ketidaknyamanan Minor, Tbk. - *Membuat Hari Esok Sedikit Lebih Aneh, Sejak Kemarin*". Dia juga teringat catatan kaki samar di Formulir B-7gamma: "Peringatan: Penggunaan berlebihan dapat menyebabkan dislokasi kausal ringan, paradoks nenek moyang tingkat rendah, atau keinginan tak terkendali untuk makan acar bawang."
+
+### Resolusi yang Belum Terselesaikan
+
+Dengan perasaan gentar yang semakin meningkat (dan sedikit keinginan untuk acar bawang), Barnaby memutuskan untuk melakukan satu permintaan terakhir. Dia mengisi Formulir B-7gamma untuk hari berikutnya, meminta akhir alternatif untuk keseluruhan keberadaan kalender sialan itu. Permintaannya: "Kembalikan fungsi kalender ke normalitas absolut yang membosankan." Dia memasukkan formulir itu ke slot temporal dengan harapan terakhir.
+
+Keesokan paginya, Barnaby tiba di mejanya. Kalender itu masih ada di sana. Dia membukanya ke halaman hari ini dengan napas tertahan. Hanya ada satu entri:
+
+**Selasa:**
+*   **09:00 AM:** Barnaby Pootle dipindahkan ke Departemen Pengarsipan Sub-Basement Omega. Tugas: Menyortir klip kertas berdasarkan tingkat kekecewaan.
+*   *(Opsi Akhir Alternatif: Senin Abadi)*
+
+Barnaby menatap entri itu. Apakah pemindahannya adalah "normalitas absolut yang membosankan" yang dia minta? Atau apakah dia secara tidak sengaja memicu akhir alternatif yang lain? Dan apa maksudnya "Senin Abadi"? Apakah itu ancaman, atau hanya pilihan lain yang sama membingungkannya? Dia tidak tahu. Satu-satunya hal yang dia tahu pasti adalah bahwa di suatu tempat di alam semesta, mungkin ada bebek intergalaksi yang bertanya-tanya mengapa mereka tiba-tiba merasa perlu menyerbu sebuah pabrik margarin. Dan dia benar-benar, *benar-benar* menginginkan acar bawang sekarang.
+
+---
+**Illustration:** "A bewildered office worker, Barnaby Pootle, staring in horror at a cheap plastic desk calendar. The calendar page shows today's date with the entry: '9:00 AM: Barnaby Pootle transferred to Sub-Basement Omega. Task: Sorting paperclips by disappointment level. (Alternative Ending: Perpetual Monday)'. Around him, the office is subtly chaotic in a mundane way - memos written in Comic Sans, a slightly smoking toaster in the background, and maybe a single, misplaced alpaca plushie visible on a filing cabinet. The overall mood is beige, bureaucratic, and deeply absurd."

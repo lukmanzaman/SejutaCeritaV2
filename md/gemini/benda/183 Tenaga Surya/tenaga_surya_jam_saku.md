@@ -1,0 +1,42 @@
+# Presisi Cahaya Surya yang Agak Merepotkan
+
+## Sebuah Obsesi Tepat Waktu
+
+Barnaby Bottomsworth adalah pria yang hidup berdasarkan prinsip efisiensi dan ketepatan waktu yang nyaris patologis. Baginya, terlambat satu nanodetik sama saja dengan bencana kosmik skala kecil, sebuah keretakan dalam struktur ruang-waktu pribadinya yang hanya bisa diperbaiki dengan penyesalan mendalam dan secangkir teh Earl Grey yang diseduh dengan presisi atomik. Selain ketepatan waktu, Barnaby juga memiliki hasrat membara terhadap segala sesuatu yang berlabel "ramah lingkungan", meskipun pemahamannya tentang konsep tersebut sering kali bersimpangan jalan dengan akal sehat dan hukum fisika dasar.
+
+Kedua obsesi ini mencapai titik temu yang berbahaya ketika Barnaby menemukan sebuah jam saku bertenaga surya di katalog barang-barang aneh yang entah bagaimana selalu mendarat di kotak suratnya. Jam itu, dinamai "Helios Chronos VII", dijanjikan sebagai puncak teknologi ketepatan waktu, ditenagai oleh sumber energi paling murni dan melimpah di tata surya: matahari. Brosurnya menampilkan gambar jam berkilauan di bawah sinar matahari tropis yang cemerlang, dengan klaim akurasi hingga sepermiliar detik per milenium, dengan asumsi pemiliknya tinggal di khatulistiwa dan tidak pernah masuk ke dalam ruangan.
+
+Masalahnya, Barnaby tinggal di Grimswallow-on-the-Fen, sebuah kota yang terkenal karena dua hal: lumpurnya yang legendaris dan cuacanya yang seolah-olah terjebak dalam suasana hati murung permanen. Matahari di Grimswallow adalah konsep teoretis, sesuatu yang dibicarakan orang tua kepada anak-anak mereka dengan nada nostalgia, seperti dinosaurus atau musik disko. Mendapatkan sinar matahari langsung di Grimswallow sama mungkinnya dengan melihat seekor penguin bermain biola di puncak menara gereja setempat (meskipun ada desas-desus tentang insiden serupa pada tahun 1973, tetapi itu cerita lain).
+
+## Proyek Pencahayaan Pribadi
+
+Setiap orang normal akan menyadari ketidakcocokan antara jam bertenaga surya dan lokasi geografis yang kekurangan sinar matahari. Mereka mungkin akan mengembalikan jam itu, atau menyimpannya sebagai pemberat kertas yang mahal. Tapi Barnaby Bottomsworth bukanlah orang normal. Baginya, ini bukan masalah jam atau lokasi; ini adalah tantangan pribadi. Jika matahari tidak mau datang ke jamnya, maka jamnya – atau lebih tepatnya, sinar matahari untuk jamnya – harus direkayasa.
+
+Maka dimulailah Proyek Cahaya Surya Pribadi (PCSP), sebuah usaha ambisius yang melibatkan lebih banyak cermin daripada rumah hantu pasar malam dan lebih banyak perhitungan sudut daripada pelajaran trigonometri yang paling ditakuti. Barnaby menghabiskan minggu-minggu berikutnya memasang jaringan cermin yang rumit di atap rumahnya, di taman tetangganya (dengan izin yang agak dipaksakan), dan bahkan di beberapa burung merpati lokal yang berhasil ia sogok dengan remah-remah biskuit jahe kualitas premium. Teorinya sederhana: tangkap setiap foton matahari yang tersesat yang berhasil menembus lapisan awan abadi Grimswallow, pantulkan melalui serangkaian cermin yang diposisikan secara strategis, dan fokuskan menjadi satu berkas cahaya intens tepat ke panel surya mini di jam saku Helios Chronos VII miliknya.
+
+Tentu saja, teori dan praktik adalah dua binatang yang sangat berbeda, terutama ketika melibatkan merpati sebagai reflektor bergerak. Merpati-merpati itu, yang awalnya antusias dengan prospek biskuit gratis, segera membentuk serikat pekerja dadakan, menuntut kondisi kerja yang lebih baik, jam terbang yang lebih pendek, dan variasi menu biskuit (mereka bosan dengan jahe dan mulai menyarankan rasa keju). Negosiasi berjalan alot dan sering kali berakhir dengan Barnaby membersihkan kotoran burung dari cermin presisinya sambil menggumamkan ancaman tentang pai merpati.
+
+## Komplikasi Fotovoltaik
+
+Selain masalah perburungan, sistem PCSP mulai menimbulkan komplikasi lain. Pada suatu sore yang luar biasa cerah (artinya, awan sedikit lebih tipis dari biasanya selama sekitar lima belas detik), sistem tersebut secara tidak sengaja memfokuskan sinar matahari yang cukup kuat untuk membakar koleksi begonia pemenang penghargaan milik Nyonya Higgins di sebelah. Insiden ini mengakibatkan pertukaran kata-kata sengit yang melibatkan istilah hortikultura yang mengejutkan dan ancaman tindakan hukum menggunakan sekop taman.
+
+Lebih buruk lagi, ketika jam Helios Chronos VII akhirnya menerima dosis foton yang cukup, ia menunjukkan kelemahan desain yang agak fatal. Alih-alih hanya mengisi daya, panel surya yang terlalu efisien dan kristal kuarsa yang hipersensitif (yang dipasarkan sebagai fitur "Responsif Cahaya Seketika!") bereaksi berlebihan. Jam mulai berjalan dengan kecepatan yang menggelikan, melompat maju beberapa jam hanya dalam beberapa menit. Barnaby mendapati dirinya tiba di pertemuan dewan kota tiga hari lebih awal dan mencoba membayar tagihan listrik bulan depan sebelum tagihannya dicetak. Ketepatan waktunya berubah dari obsesif menjadi prekognitif.
+
+Pihak berwenang setempat juga mulai memperhatikan. Array cermin Barnaby yang berkilauan di bawah langit kelabu yang monoton menarik perhatian Kepala Inspektur Davies, seorang pria yang kecurigaannya dapat dengan mudah dibangkitkan oleh tirai yang sedikit miring atau kucing yang berjalan terlalu percaya diri. Dia mulai berpatroli di dekat rumah Barnaby, yakin bahwa dia sedang menyaksikan persiapan invasi alien skala kecil atau, lebih buruk lagi, skema pengeringan cucian ilegal yang sangat canggih.
+
+## Momen Pencerahan yang Meleleh
+
+Klimaks dari saga surya ini datang pada suatu Selasa pagi yang sangat tidak biasa. Selama tepat tujuh koma tiga detik, awan di atas Grimswallow terbelah, mengungkapkan sepetak langit biru yang mengejutkan dan sinar matahari langsung yang belum pernah terlihat sejak Ratu Victoria masih mengenakan popok. Sistem PCSP Barnaby, yang disetel untuk kondisi cahaya rendah yang kronis, tiba-tiba menerima beban foton penuh.
+
+Merpati-merpati (yang baru saja menyetujui kontrak baru yang mencakup biskuit rasa bacon) berada di posisi sempurna. Cermin-cermin memantulkan cahaya dengan efisiensi brutal. Sinar matahari yang terkonsentrasi, lebih terang dari seribu bola lampu interogasi, menghantam panel surya kecil Helios Chronos VII.
+
+Untuk sesaat, jam itu bersinar dengan cahaya surgawi. Angka-angkanya berputar liar, melewati detik, menit, jam, hari, dan minggu. Kemudian, selama sepersekian detik yang membingungkan, layar kecilnya menampilkan serangkaian angka: 4, 8, 15, 16, 23, 42. Lalu, dengan desisan lembut dan bau ozon yang samar, Helios Chronos VII meleleh menjadi genangan kecil kaca dan logam cair yang berasap di telapak tangan Barnaby yang terkejut.
+
+## Kesimpulan yang Agak Redup
+
+Barnaby Bottomsworth berdiri di atapnya, memandangi gumpalan cair yang dulunya adalah jam saku paling canggih (dan merepotkan) di dunia. Dia telah berhasil mendapatkan tenaga surya, tetapi dengan konsekuensi yang agak cair dan berpotensi menguntungkan jika saja dia sempat mencatat angka-angka itu. Nyonya Higgins melambai dengan marah dari tamannya yang hangus. Kepala Inspektur Davies sedang mencatat di buku catatannya. Merpati-merpati sudah mulai menuntut tunjangan bahaya kerja.
+
+Dengan helaan napas panjang yang berbau sedikit seperti plastik terbakar, Barnaby menyimpulkan bahwa mungkin, hanya mungkin, mencoba menjalankan jam bertenaga surya di Grimswallow-on-the-Fen adalah ide yang tingkat optimismenya bersaing dengan mencoba mengajari ikan mas bermain catur. Dia turun dari atap, membeli jam tangan digital murah bertenaga baterai dari toko serba ada, dan menyimpan gumpalan cair itu di lacinya – sebuah pengingat abadi akan pengejarannya yang sia-sia terhadap ketepatan waktu bertenaga surya dan sekilas pandang yang membingungkan ke masa depan lotere.
+
+---
+**Illustration:** "A frantic man in tweed (Barnaby) on a perpetually overcast rooftop, adjusting a ridiculously complex array of mirrors held by disgruntled pigeons wearing tiny construction hats. One focused sunbeam dramatically melts a pocket watch in his hand, while another beam sets fire to prize-winning begonias in the neighboring garden below. In the background, a suspicious police inspector peers through binoculars."

@@ -1,0 +1,60 @@
+# Prosedur Pernapasan Kencang
+
+## Sebuah Pengantar Tentang Kekencangan yang Diwajibkan
+
+Bambang Pragmatico menarik napas dalam-dalam, sebuah tindakan yang kelak akan ia sesali karena kualitas udara di dalam gedung Departemen Keselamatan Fundamental Terpadu (DKFT) ternyata jauh dari apa yang disebut 'normal' oleh standar manusia kebanyakan—atau bahkan standar minimum yang ditetapkan oleh asosiasi pengawas kualitas udara independen yang kantornya, ironisnya, terletak persis di seberang jalan dan gedungnya tampak jauh lebih berventilasi. Tujuan Bambang hari itu sederhana, setidaknya di atas kertas: memperpanjang lisensi pengoperasian pemanggang roti otomatis model ‘Turbocrunch 5000’ miliknya. Peraturan baru yang entah datang dari dimensi birokrasi mana, kini mengklasifikasikan alat dapur tersebut sebagai "wahana domestik berpotensi turbulensi kinetik tinggi," setara dengan, katakanlah, sentrifugal skala industri atau wahana pasar malam yang dirakit semalam suntuk oleh orang-orang yang tampak kurang tidur.
+
+Apa yang menyambutnya di ruang tunggu utama DKFT bukanlah antrean membosankan atau formulir berlapis karbon yang diharapkan, melainkan sebuah diorama kepatuhan massal yang surealis. Setiap individu yang menunggu—entah untuk lisensi pemanggang roti, izin memelihara kaktus berduri tajam, atau sertifikasi penggunaan sendok garpu secara aman—duduk kaku di kursi besi cor yang tampaknya dipinjam dari bunker era Perang Dingin. Masing-masing terikat erat oleh sabuk pengaman empat titik yang lebih cocok untuk pilot pesawat tempur daripada, misalnya, Pak Sobirin yang hanya ingin izin mengganti bola lampu terasnya. Dan puncaknya, semua orang mengenakan masker oksigen bening yang terhubung dengan selang biru ke sebuah tabung logam kecil yang berdiri khidmat di samping setiap kursi, mengeluarkan desisan ritmis yang samar.
+
+"Selamat datang di Zona Ketenangan Prosedural," sapa sebuah suara datar yang tampaknya berasal dari balik meja informasi berpelindung kaca antipeluru. Ibu Laksmi Prosedural, seorang wanita yang gerak-geriknya seefisien algoritma dan senyumnya sekaku nota dinas, menatap Bambang melalui kacamatanya yang tebal. "Sabuk pengaman dan suplai oksigen personal adalah prosedur standar baru untuk menjaga stabilitas fisiologis dan koherensi mental selama periode antisipasi birokrasi. Silakan ambil tempat duduk nomor tujuh belas. Pastikan semua gesper terkunci sempurna dan aliran oksigen tidak terhambat."
+
+Bambang menelan ludah, yang terasa sulit melewati kerongkongannya yang mendadak sekering gurun Atacama. "Tapi... saya hanya menunggu giliran?"
+
+"Justru!" seru Ibu Laksmi, nadanya sedikit meninggi seolah Bambang baru saja mempertanyakan hukum gravitasi. "Masa tunggu adalah fase paling rentan terhadap fluktuasi ekspektasi dan lonjakan ketidakpastian. Sabuk ini menstabilkan postur, mencegah kegelisahan mikro-kinetik. Oksigen ini," ia menunjuk tabung dengan dagunya, "memastikan kejernihan kognitif tingkat optimal saat Anda merenungkan kelengkapan dokumen Anda. Ini sains, Tuan."
+
+Bambang tidak yakin sains mana yang dimaksud, tapi ia memutuskan lebih baik patuh daripada berakhir di ruang interogasi DKFT hanya karena mempertanyakan manfaat oksigen saat duduk diam. Ia menuju kursi nomor tujuh belas, berjuang memasang sabuk pengaman yang terasa seperti pelukan seekor anaconda yang terlalu antusias, dan memasang masker oksigen yang segera membuatnya merasa seperti pasien di opera sabun rumah sakit.
+
+## Instruktur Udara dan Filosofi Gas Mulia
+
+Setelah penantian yang terasa seperti tiga era geologis (meski jam dinding digital hanya menunjukkan dua puluh menit telah berlalu, sebuah anomali waktu yang mungkin juga bagian dari 'prosedur'), nama Bambang dipanggil untuk sesi wajib "Pembekalan Keselamatan Operasional Pemanggang Roti Turbocrunch." Ruangan pembekalan itu sendiri lebih mirip laboratorium alkemis yang gagal daripada ruang kelas. Instrukturnya adalah Profesor Udara Segara, seorang pria paruh baya dengan rambut putih awut-awutan yang menentang gravitasi seperti sarang burung camar yang terkena badai, dan sorot mata yang menyiratkan bahwa ia baru saja berkomunikasi langsung dengan inti atom hidrogen dan mendapatkan jawaban atas pertanyaan fundamental alam semesta (kemungkinan besar tentang cara terbaik melipat kaus kaki).
+
+"Selamat datang, para calon operator wahana domestik berisiko!" sapanya dengan semangat yang berlebihan, seolah mereka akan meluncurkan roket ke Mars, bukan sekadar membuat roti panggang. "Hari ini, kita akan menyelami hubungan simbiosis nan elegan antara kekencangan sabuk pengaman dan efisiensi penyerapan oksigen alveolar!"
+
+Profesor Udara kemudian meluncurkan presentasi PowerPoint yang tampaknya dirancang oleh seseorang yang mengonsumsi terlalu banyak minuman berenergi dan kamus fisika kuantum. Dengan diagram yang lebih rumit dari sirkuit otak buatan, ia menjelaskan teorinya—yang melibatkan medan torsi bio-elektrik yang dihasilkan oleh gesekan antara nilon sabuk dan serat pakaian, yang entah bagaimana menciptakan 'lorong resonansi' yang memungkinkan molekul O2 menari tango langsung ke dalam aliran darah. Gesper sabuk, menurutnya, berfungsi sebagai 'osilator harmonik' yang menyelaraskan frekuensi paru-paru dengan 'frekuensi kosmik oksigen murni'. Penjelasan Profesor Udara (yang berfungsi sebagai narator tidak bisa dipercaya atas realitas fisika itu sendiri) begitu meyakinkan dalam ketidakmasukakalannya sehingga beberapa peserta mulai mengangguk-angguk paham, sementara yang lain tampak di ambang hiperventilasi—ironisnya, saat memakai masker oksigen.
+
+Demonstrasi pemasangan sabuk pengaman berlangsung selama lima belas menit penuh, melibatkan serangkaian tarikan, sentakan, dan 'kalibrasi ketegangan' yang lebih cocok untuk teknisi NASA. "Ingat," Profesor Udara mengingatkan, "satu milimeter kelonggaran dapat menyebabkan disrupsi medan torsi, mengakibatkan penyerapan oksigen suboptimal dan potensi... kegosongan roti panggang yang tidak merata!"
+
+## Misteri Klik yang Hilang dan Desisan Aneh
+
+Bambang mencoba meniru gerakan Profesor Udara, menarik sabuknya hingga ia merasa organ dalamnya mulai mempertimbangkan untuk bertukar tempat. Masker oksigennya terus mendesis pelan, mengeluarkan aroma aneh yang samar-samar mengingatkannya pada kombinasi lavender, kapur barus, dan rumput yang baru dipotong setelah hujan—bukan bau steril 'oksigen medis' yang ia bayangkan.
+
+Ia melirik ke sekeliling. Sesuatu terasa janggal. Gesper sabuk pengaman semua orang, termasuk miliknya, memiliki goresan kecil yang identik di sudut kanan atas, seolah dibuka paksa berkali-kali dengan alat yang sama. Lalu tabung oksigen di samping kursinya—terasa agak hangat saat disentuh, tidak dingin seperti seharusnya tabung gas bertekanan. Detail-detail ini terasa seperti catatan kaki yang salah ketik dalam sebuah dokumen penting: mudah diabaikan, tapi berpotensi mengubah seluruh makna.
+
+Tiba-tiba, perhatian ruangan tersedot pada seorang wanita di baris depan yang panik. "Tidak bisa! Tidak mau klik!" ratapnya, berusaha menyatukan gesper sabuknya yang membandel. Profesor Udara segera menghampirinya dengan ekspresi prihatin yang dibuat-buat. "Tenang, Ibu. Ketidakmampuan mengunci gesper seringkali merupakan manifestasi psikologis dari penolakan bawah sadar terhadap prosedur keselamatan. Kita akan atasi ini." Fokus pada 'masalah sabuk' ini terasa seperti pengalihan perhatian yang disengaja, sebuah umpan merah terang di tengah lautan keanehan biru (warna selang oksigen).
+
+## Ketika Kebenaran Mengudara (Secara Harfiah)
+
+Merasa semakin sesak oleh sabuk dan aroma lavender yang menyengat, Bambang melakukan tindakan pemberontakan kecil: ia sedikit mengendurkan maskernya, hanya sepersekian inci. Udara ruangan yang asli menyusup masuk—berbau debu kantor, pembersih lantai lemon, dan sedikit keputusasaan birokratis. Sangat berbeda dari 'oksigen' yang dipompakan ke hidungnya.
+
+Didorong rasa penasaran yang kini mengalahkan rasa takut akan peraturan, ia mengetuk pelan tabung logam di sampingnya. Bunyinya tumpul, bergema, seperti kaleng kerupuk yang isinya tinggal remah-remah, bukan dentingan padat logam berisi gas bertekanan tinggi.
+
+Tepat pada saat itu, Profesor Udara mengumumkan dengan nada dramatis, "Baiklah, saatnya Simulasi Turbulensi Pemanggangan Skala Richter 2!" Lampu ruangan meredup. Kursi-kursi mulai bergetar—bukan getaran hebat wahana pasar malam, melainkan getaran lembut yang lebih mirip dengkuran seekor kucing tua yang sangat puas atau ponsel dalam mode senyap di atas meja kayu.
+
+Dan di sanalah, di sudut ruangan yang remang-remang, Bambang melihatnya. Ibu Laksmi Prosedural, tanpa sabuk pengaman, tanpa masker oksigen, berdiri tenang sambil memegang kaleng aerosol raksasa berlabel "Aroma Ketenangan Instan™ - Varian Birokrasi Efisien (Lavender & Petrichor)". Dengan gerakan rutin, ia menyemprotkan isinya ke arah kipas angin langit-langit tersembunyi yang meniupkan 'ketenangan' itu ke seluruh ruangan.
+
+Saat itulah kepingan puzzle absurd itu jatuh ke tempatnya, membentuk gambaran yang sama gilanya tapi jauh lebih masuk akal. Tabung 'oksigen' itu hanyalah dispenser aromaterapi canggih (atau mungkin tidak terlalu canggih) yang dipicu oleh getaran kursi. Sabuk pengaman empat titik itu? Mungkin untuk memastikan tidak ada yang kabur dari sesi cuci otak beraroma ini. Atau mungkin, seperti yang sering terjadi dalam labirin birokrasi, seseorang memesan ribuan sabuk pengaman karena kesalahan ketik dalam formulir pengadaan, dan sekarang departemen harus mencari cara untuk menggunakannya. Kebenaran baru ini mengubah seluruh konteks 'prosedur keselamatan' menjadi sebuah lelucon praktis skala institusional. Efek kaleidoskop dari kesadaran ini membuat kepala Bambang sedikit pening—atau mungkin itu hanya efek samping lavender.
+
+## Lisensi dan Sebuah Epifani Beraroma Lavender
+
+Getaran berhenti. Lampu kembali terang. Profesor Udara bertepuk tangan. "Luar biasa! Semua menunjukkan ketahanan postural dan penyerapan oksigen yang patut dicontoh selama turbulensi! Anda semua lulus!"
+
+Bambang, masih sedikit limbung oleh wahyu dan uap aromaterapi, secara mekanis menerima selembar kertas yang ternyata adalah lisensi pengoperasian pemanggang roti Turbocrunch 5000 miliknya, kini berlaku untuk lima tahun ke depan. Dia bahkan tidak ingat pernah diuji tentang pemanggang roti.
+
+Saat berjalan gontai keluar dari gedung DKFT, melewati ruang tunggu yang masih dipenuhi orang-orang yang terikat dan bernapas dalam-dalam aroma lavender, matanya tertuju pada sebuah poster mengkilap di dinding: "DKFT: Memastikan Ketenangan Fundamental Anda, Satu Klik Sabuk dan Satu Hirupan Oksigen Sekaligus."
+
+Sebuah epifani kecil, beraroma aneh, menyingsing di benak Bambang. Sistem ini tidak menyelesaikan masalah; ia *menciptakan* masalah (stres birokrasi yang tidak perlu) dan kemudian menjual 'solusinya' (sabuk pengaman ketat dan aromaterapi paksa) sebagai fitur keselamatan yang inovatif. Itu adalah lingkaran sempurna dari absurditas yang didanai oleh pajak.
+
+Bambang melangkah keluar ke udara sore yang (syukurlah) normal, mencengkeram lisensi pemanggang rotinya seolah itu adalah artefak suci. Dia merasa sedikit lebih bijak, jauh lebih bingung, dan yang pasti, berbau samar seperti padang lavender setelah badai musim panas. Dia bertanya-tanya apakah roti panggangnya besok pagi akan terasa sedikit... berbeda.
+
+---
+**Illustration:** "A cramped, overly bureaucratic office waiting room. People are strapped into heavy-duty, four-point harness seat belts attached to flimsy metal chairs. They all wear clear oxygen masks connected by bright blue hoses to small, slightly dented metal canisters beside their chairs. One man in the foreground, looking utterly bewildered, is cautiously tapping his 'oxygen' canister, which looks suspiciously like a biscuit tin. In the background, a stern-looking woman in a uniform is discreetly spraying a giant aerosol can labeled 'Instant Calm - Bureaucracy Blend' towards a hidden ceiling fan. The overall atmosphere is absurdly serious yet hilariously nonsensical, with overly complicated diagrams about seatbelt physics on the walls."

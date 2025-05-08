@@ -1,0 +1,44 @@
+# Krisis Sayuran Hijau Di Pinggiran Kota
+
+## Awal Mula Obsesi Renyah
+
+Barnaby Button bukanlah tipe pria yang mudah terobsesi. Hidupnya adalah simfoni monoton dari teh pagi, menonton berita cuaca, dan memastikan tempat sampahnya diletakkan persis tiga sentimeter dari tepi trotoar setiap Rabu malam. Namun, segalanya berubah ketika ia secara tidak sengaja mengklik tautan berjudul "Seledri: Lebih Dari Sekadar Pengaduk Bloody Mary Anda". Artikel itu, yang ditulis dengan gaya antusiasme berlebihan yang biasanya hanya ditemukan pada penjual mobil bekas atau pemimpin sekte kecil, mengklaim bahwa seledri tidak hanya sehat, tetapi juga beresonansi pada frekuensi kosmik yang dapat menyelaraskan cakra seseorang dan, mungkin, memperbaiki sinyal Wi-Fi tetangga.
+
+Barnaby, yang cakranya terasa agak miring akhir-akhir ini dan Wi-Fi tetangganya memang payah, langsung terpikat. Ia memutuskan saat itu juga: ia akan menumbuhkan seledri. Bukan sembarang seledri, tetapi Seledri Agung, mahakarya hortikultura yang akan memenangkan Lomba Sayuran Tahunan RT 05 kategori "Sayuran Paling Menginspirasi" dan, sebagai bonus, mungkin menyelaraskan seluruh lingkungan ke dalam keadaan nirwana sayuran.
+
+Tentu saja, ambisi sebesar ini tidak luput dari perhatian. Agnes Periwinkle, tetangga sebelah yang tatapannya bisa membekukan lahar dan senyumnya tampak seperti dipinjam dari hiu yang sedang tidak enak badan, mulai mengamati aktivitas berkebun Barnaby dengan intensitas seorang agen intelijen yang mengintai target bernilai tinggi. Barnaby yakin Agnes menginginkan rahasia seledrinya, atau mungkin hanya ingin mencuri pupuk kandangnya lagi.
+
+## Nasihat Meragukan dan Pertumbuhan Mencurigakan
+
+Untuk memastikan keberhasilan proyek seledrinya, Barnaby mencari nasihat dari satu-satunya ahli botani yang bersedia berbicara dengannya tanpa janji temu tiga bulan sebelumnya: Profesor Quentin Quibble. Profesor Quibble, seorang pria dengan kacamata setebal dasar botol soda dan kecenderungan untuk menyelingi penjelasan ilmiahnya dengan kutipan dari lagu-lagu disko tahun 70-an, memberikan Barnaby resep pupuk rahasia. Resep itu melibatkan kompos standar, tentu saja, tetapi juga sejumput bubuk mesiu (untuk "tendangan nitrogen," jelas Profesor), air rendaman teka-teki silang yang sudah diisi (untuk "merangsang kecerdasan tanaman," katanya), dan, yang paling aneh, sepasang kaus kaki olahraga bekas milik Profesor sendiri ("mikroba penting," gumamnya penuh arti).
+
+Dengan keraguan yang dengan cepat ditepis oleh ambisinya, Barnaby menerapkan ramuan aneh itu. Hasilnya sungguh mencengangkan. Seledri Barnaby tumbuh dengan kecepatan yang mengkhawatirkan, batangnya menjadi hijau zamrud yang hampir bersinar dalam gelap, dan daunnya mengembang seperti layar kapal Phinisi. Ukurannya segera melampaui semua ekspektasi, bahkan melampaui batas-batas kewajaran botani. Seledri itu kini setinggi pinggang Barnaby dan tampak memancarkan aura... sesuatu. Mungkin hanya bau samar kaus kaki Profesor Quibble, Barnaby mencoba meyakinkan dirinya sendiri.
+
+Keanehan tidak berhenti di situ. Kucing Agnes, seekor makhluk pemarah bernama Jenderal Meow yang biasanya hanya makan salmon impor, tiba-tiba terlihat mengunyah rumput dengan khidmat. Jam weker Barnaby mulai memainkan lagu "Stayin' Alive" Bee Gees setiap jam tiga pagi. Dan suatu malam, Barnaby bersumpah melihat seledrinya sedikit berdenyut mengikuti irama musik klasik yang diputar radio tetangga dua rumah di seberang jalan. Paranoia mulai merayap. Apakah Agnes mencoba menyabotase tanamannya dengan gelombang suara? Apakah Profesor Quibble secara tidak sengaja menciptakan monster sayuran? Ia memasang serangkaian perangkap tikus yang dimodifikasi dengan lonceng kecil di sekitar petak seledrinya, berharap bisa menangkap basah si penyabot.
+
+## Hari Perhitungan Sayuran
+
+Hari Lomba Sayuran Tahunan RT 05 tiba dengan langit biru cerah dan tingkat kecemasan Barnaby yang setara. Ia mengangkut Seledri Agungnya ke aula pertemuan RT menggunakan kereta dorong bayi tua yang telah diperkuat dengan selotip dan doa. Kehadiran seledri itu segera menarik perhatian. Orang-orang berbisik. Beberapa menunjuk. Seorang anak kecil bertanya apakah itu pohon Natal yang aneh.
+
+Ketika giliran Barnaby tiba, ia dengan bangga mendorong seledrinya ke depan meja juri, yang terdiri dari Pak RT, Ibu PKK paling senior, dan seorang pria yang tampaknya tertidur dengan mata terbuka. Barnaby baru saja akan memulai pidatonya yang telah ia latih tentang "resonansi kosmik dan kerenyahan yang memuaskan" ketika seledri itu mulai bergetar. Awalnya hanya getaran halus, seperti ponsel dalam mode senyap, tetapi dengan cepat meningkat menjadi guncangan hebat yang membuat daun-daunnya berdesir panik.
+
+Ruangan menjadi sunyi. Bahkan pria yang tertidur itu tampak sedikit membuka matanya. Tiba-tiba, Profesor Quibble, yang berdiri di belakang kerumunan sambil memegang sekantong keripik kentang, berteriak, "Astaga! Kaus kakinya! Aku lupa memperhitungkan elastisitas residu poliester dalam persamaan fotosintesis!"
+
+Semua mata tertuju pada Profesor, lalu kembali ke seledri yang kini berdenyut dengan cahaya hijau yang tidak menyenangkan. Agnes Periwinkle, yang berdiri di sudut dengan ekspresi yang sulit dibaca, tiba-tiba menyeringai – senyum yang sama sekali berbeda dari senyum hiunya yang biasa.
+
+## Kebenaran yang Lebih Aneh dari Seledri Itu Sendiri
+
+Dan kemudian, plotnya menjadi lebih keruh daripada air rendaman teka-teki silang Profesor Quibble. Seledri itu bukanlah seledri. Setidaknya, bukan *hanya* seledri. Dengan bunyi *plop* yang basah dan desisan seperti ban kempes, bagian tengah batang seledri terbuka, memperlihatkan bukan serat sayuran yang renyah, melainkan rangkaian kabel tipis, beberapa lampu LED kecil yang berkedip-kedip, dan sesuatu yang tampak seperti antena parabola mini.
+
+Ternyata, "seledri" itu adalah perangkat komunikasi antar-spesies yang sangat canggih (atau setidaknya, *dianggap* canggih oleh pembuatnya), yang disamarkan dengan lapisan klorofil sintetis. Alat itu ditanam di kebun Barnaby oleh "Lingkaran Dalam Kubis Kiamat", sebuah perkumpulan rahasia lokal yang terdiri dari para pensiunan paranoid dan penggemar teori konspirasi yang sangat yakin bahwa alien lebih suka berkomunikasi melalui sayuran akar daripada, katakanlah, email atau panggilan video. Mereka salah menafsirkan artikel daring yang sama yang dibaca Barnaby, tetapi mengambil kesimpulan yang jauh lebih... ambisius.
+
+Pupuk ajaib Profesor Quibble, khususnya kombinasi tak terduga antara bubuk mesiu dan residu poliester dari kaus kakinya, secara tidak sengaja memicu korsleting pada mekanisme penyamaran perangkat tersebut.
+
+Dan plot twist terakhir, yang lebih mengejutkan daripada sayuran yang menyamar sebagai teknologi alien? Agnes Periwinkle. Dia bukanlah tetangga sinis biasa. Dia adalah Bendahara Agung Lingkaran Dalam Kubis Kiamat, ditugaskan untuk mengawasi "Proyek Seledri" karena mereka mencurigai Barnaby – pria yang kesulitan membedakan peterseli dan ketumbar – adalah agen dari kelompok saingan yang mencoba mencuri "teknologi" mereka. Semua pengintaian dan tatapan tajamnya hanyalah bagian dari penyamarannya yang terlalu bersemangat.
+
+Sebelum ada yang sempat bertanya mengapa alien akan memilih seledri sebagai medium komunikasi, perangkat itu mengeluarkan bunyi *whizz-bang* yang menyedihkan, melepaskan kepulan asap hijau beraroma samar kaus kaki basah, ozon, dan kekecewaan pahit, lalu mati total, meninggalkan kawah kecil berasap di atas taplak meja juri.
+
+Barnaby tidak memenangkan apa pun, bahkan kategori partisipasi. Agnes menghilang di tengah kebingungan, mungkin untuk melaporkan kegagalan misi ke markas Lingkaran Dalam (yang kemungkinan besar adalah garasi seseorang). Profesor Quibble mencoba meyakinkan Pak RT bahwa itu hanyalah "demonstrasi dramatis dari potensi gas metana kompos", tetapi kredibilitasnya, seperti seledrinya Barnaby, telah hancur berkeping-keping. Barnaby pulang ke rumah, sedikit terguncang, dan memutuskan bahwa untuk sementara waktu, ia akan kembali fokus pada hal-hal yang lebih bisa diprediksi, seperti memastikan tempat sampahnya berada persis tiga sentimeter dari tepi trotoar. Dunia perkebunan pinggiran kota ternyata jauh lebih rumit dari yang ia bayangkan.
+
+---
+**Illustration:** "A bewildered middle-aged man in a gardening apron staring in horror at a giant celery stalk on a judge's table at a community hall vegetable competition. The celery has exploded slightly, revealing blinking LED lights and wires inside. Smoke smelling faintly of old socks rises from it. A suspicious-looking old lady in the corner is smirking, while a mad scientist type professor throws his hands up in despair amidst the chaos. The scene is brightly lit, absurd, and slightly pathetic."

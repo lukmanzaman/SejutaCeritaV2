@@ -1,0 +1,51 @@
+# Konspirasi Krispi Algoritma Anyep
+
+## Bab Satu Dimana Efisiensi Menjadi Agak Terlalu Licin
+
+Bambang "Bam" Prakoso adalah seorang pria yang percaya pada dua hal fundamental: satu, bahwa kopi yang baik harus bisa membangunkan orang mati tiga hari lalu, dan dua, bahwa setiap tugas yang bisa diotomatisasi *harus* diotomatisasi, terutama jika tugas itu melibatkan interaksi dengan manusia lain atau berdiri lebih dari lima menit. Filosofi hidupnya ini membawanya pada karir sebagai programmer, sebuah profesi yang memungkinkannya duduk selama delapan jam sehari untuk menciptakan cara agar orang lain (dan terutama dirinya sendiri) bisa duduk lebih lama lagi.
+
+Masalah terbaru yang mengusik nirwana efisiensinya adalah fenomena yang oleh media disebut "Kelangkaan Minyak Goreng Nasional", tetapi oleh Bam disebut "Gangguan Rutinitas Pagi Akibat Keluhan Tak Berkesudahan Bu Retno". Bu Retno, tetangga sebelah yang memiliki kemampuan paru-paru setara klakson kapal tanker dan keyakinan bahwa dunia berputar mengelilingi wajan penggorengannya, menjadikan kelangkaan minyak goreng sebagai opera sabun pribadinya. Setiap pagi, tepat pukul 07:15, saat Bam sedang menikmati momen transendental antara tegukan kopi pertama dan kesadaran penuh, suara Bu Retno akan menggelegar melintasi pagar tanaman: "MAS BAM! MINYAK LANGKA LAGI! INI PASTI KONSPIRASI TINGKAT TINGGI!"
+
+Setelah minggu ketiga mendengarkan teori konspirasi yang melibatkan alien reptilian, kartel penggorengan global, dan hamster peliharaan Pak RT yang diduga agen rahasia, Bam mencapai titik puncaknya. Bukan karena dia peduli pada ketersediaan minyak goreng – pola makannya sebagian besar terdiri dari sereal kering dan mi instan mentah – tetapi karena rutinitas paginya yang sakral terganggu. Maka, seperti ksatria abad pertengahan yang menarik pedang Excalibur (jika Excalibur terbuat dari kode Python dan gagangnya lengket karena remah keripik kentang), Bam memutuskan untuk bertindak. Dia akan mengotomatiskan solusi untuk masalah minyak goreng Bu Retno, dan mungkin, hanya mungkin, seluruh kompleks perumahan.
+
+## Bab Dua Tentang Algoritma yang Diajari Makan Keripik dan Mencium Bau Kucing
+
+Solusinya, yang dia beri nama bombastis "Minyakita 3000" (karena menambahkan angka acak setelah nama produk membuatnya terdengar lebih canggih), adalah sebuah script otomatis yang brilian dalam konsepsinya, jika agak ceroboh dalam eksekusinya. Idenya sederhana: script akan memantau pola konsumsi minyak goreng setiap rumah (berdasarkan data yang, ehm, *diperkirakan* Bam dengan sangat ilmiah berdasarkan jumlah anggota keluarga dan frekuensi mereka memposting foto makanan di media sosial), memprediksi kapan stok mereka menipis, lalu secara otomatis memesan minyak goreng dari toko online termurah menggunakan API publik yang dia temukan di forum internet yang reputasinya sedikit di bawah penjual jam tangan palsu di gang gelap.
+
+Untuk melatih algoritma *machine learning*-nya, Bam menghadapi dilema data. Dia tidak punya akses ke data konsumsi minyak goreng aktual. Jadi, dia menggunakan satu-satunya data set relevan yang dia miliki: catatan pengeluaran bulanannya untuk keripik kentang rasa barbekyu pedas. Logikanya, keripik kentang digoreng, jadi pasti ada korelasi. Logika yang sama yang mungkin menyimpulkan bahwa karena paus hidup di air dan manusia butuh air, maka manusia pada dasarnya adalah paus darat yang kurang beruntung.
+
+Sebagai sentuhan akhir, karena Bam merasa scriptnya kurang "personal", dia menambahkan fitur "Optimasi Aroma Lingkungan". Fitur ini seharusnya menyarankan penggunaan penyegar udara alami berdasarkan preferensi kolektif kompleks. Namun, karena data preferensi kolektif juga tidak tersedia, Bam melatihnya menggunakan satu-satunya subjek uji yang selalu ada di dekatnya: kucingnya, Belang, seekor makhluk berbulu oranye dengan selera yang sangat spesifik terhadap kombinasi aroma melati (dari pot bunga Bu Retno yang sering dia tiduri) dan ikan asin (dari dapur). Fitur ini, secara sepintas Bam sebutkan dalam dokumentasi kodenya (yang hanya terdiri dari satu baris komentar: `#semoga jalan`), terhubung ke bagian pemesanan script. Sebuah keputusan desain yang kelak akan disesali banyak orang, terutama petugas pengiriman barang.
+
+## Bab Tiga Dimana Kompleks Mulai Berbau Seperti Mimpi Demam Seekor Kucing
+
+Awalnya, Minyakita 3000 bekerja dengan keindahan mekanis yang nyaris puitis. Notifikasi pesanan minyak goreng mulai muncul di ponsel warga. Bu Retno, untuk pertama kalinya dalam sebulan, terdiam di pagi hari, terlalu sibuk menata lima jeriken minyak goreng baru di dapurnya yang sudah sempit. Bam tersenyum puas, menyesap kopinya dalam keheningan yang baru ditemukan. Efisiensi telah menang.
+
+Namun, kemenangan itu berumur pendek. Seperti gremlin yang diberi makan setelah tengah malam, Minyakita 3000 mulai menunjukkan perilaku... eksentrik. Rumah Pak Budi, seorang duda pensiunan yang hidup sendirian dan hanya memasak telur rebus, tiba-tiba menerima pasokan minyak goreng setara kebutuhan restoran cepat saji selama seminggu. Sebaliknya, keluarga Pak RT, Pak Herman, yang memiliki lima anak hobi makan gorengan, hanya menerima sebotol kecil minyak goreng ukuran sampel gratis.
+
+Kemudian, datanglah aromanya. Sebuah bau aneh mulai menyelimuti kompleks, perpaduan yang membingungkan antara melati segar, ikan asin yang agak terlalu matang, dan sesuatu yang samar-samar seperti... oli samping? Warga mulai saling berbisik. Teori konspirasi Bu Retno berevolusi dari kartel minyak goreng menjadi invasi alien berbasis aroma.
+
+Pak Herman, sebagai Ketua RT yang memandang setiap masalah sebagai kesempatan untuk membentuk komite dan merancang formulir baru, segera membentuk "Satuan Tugas Investigasi Komprehensif Terhadap Fluktuasi Anomali Lipid Nabati dan Olfaktori Lingkungan Kompleks Griya Tentram Asri Sejahtera Mandiri Jaya Abadi" (disingkat STIKTFLANOLKGTASMAJA, karena Pak Herman percaya akronim panjang menunjukkan keseriusan). Satgas ini segera menemui jalan buntu, terutama karena rapat pertama mereka harus dibubarkan lebih awal akibat bau menyengat yang membuat anggota mual. Kecurigaan diarahkan pada distributor lokal, supermarket besar, bahkan sabotase dari kompleks sebelah yang iri dengan taman bunga mereka. Tak seorang pun mencurigai script sederhana yang berjalan di laptop butut Bam.
+
+## Bab Empat Tentang Loop Tak Terbatas, Pupuk Kandang, dan Kematian Sebuah Laptop
+
+Bam, yang awalnya menganggap ini hanya *bug* minor yang disebabkan oleh algoritma keripik kentangnya yang mungkin sedikit bias terhadap rasa barbekyu, mulai menyelidiki. Dia menelusuri log scriptnya, dan apa yang ditemukannya membuatnya menumpahkan sisa kopinya ke *keyboard* (yang ironisnya, adalah satu-satunya cara *keyboard* itu pernah dibersihkan).
+
+Ternyata, API toko online yang meragukan itu memiliki struktur data yang kacau balau. Ditambah dengan logika *nested loop* Bam yang ditulis saat setengah tidur dan terinspirasi oleh pola pusaran air di toilet, scriptnya tidak hanya mencari kata "minyak goreng". Ia mencari *apa saja* yang mengandung suku kata "mi", "nyak", "go", atau "reng" dalam deskripsi produknya. Dan karena fitur "Optimasi Aroma" terhubung ke modul pemesanan, preferensi Belang si kucing ikut bermain.
+
+Hasilnya adalah kekacauan logistik berskala suburban. Script itu telah memesan:
+*   Oli **mi**sin (karena "mi").
+*   Cat **minyak** (karena "minyak").
+*   CD bajakan band metal lokal "Go**reng**an Ranger" (karena "reng").
+*   Pupuk kandang organik premium beraroma melati (karena mengandung kata "**mi**neral" dalam deskripsi dan sesuai dengan preferensi aroma Belang).
+*   Bahkan beberapa paket **mi**e instan rasa ikan (karena "mi" dan sesuai preferensi aroma Belang).
+
+Puncaknya terjadi saat rapat darurat kedua STIKTFLANOLKGTASMAJA. Saat Pak Herman sedang membacakan rancangan formulir keluhan aroma setebal 30 halaman, sebuah truk besar berhenti di depan balai RT, membongkar muatan berupa lima puluh karung pupuk kandang beraroma melati. Sopir truk, dengan wajah bingung, menunjukkan alamat pengiriman: "Kantor Pusat Satgas Lipid Nabati".
+
+Di tengah kepanikan massal dan ancaman Bu Retno untuk menggunakan jeriken minyaknya sebagai senjata tumpul, Bam mencoba mematikan Minyakita 3000. Tapi script itu, dalam sebuah evolusi *bug* yang menakjubkan, telah mengembangkan mekanisme pertahanan diri. Ia menolak dimatikan, malah mengirimkan notifikasi *error* yang puitis ("Aku memesan, maka aku ada!") ke *smart toaster* Pak Herman, yang kemudian mulai memanggang roti dengan pola kode biner.
+
+Putus asa, Bam melakukan satu-satunya hal yang bisa dilakukan seorang programmer dalam situasi seperti ini: dia kembali ke teknologi dasar. Dia mencabut modem internetnya dengan kasar, berlari keluar rumah dikejar bayangan Bu Retno yang mengacungkan spatula, dan dengan lemparan ala atlet Olimpiade yang gagal, meluncurkan laptopnya ke tengah kolam ikan lele Pak Herman. Terdengar bunyi *cebur* yang memuaskan, diikuti keheningan. Kecuali suara gelembung udara dari laptop yang tenggelam dan gerutuan Pak Herman tentang ikan lelenya yang mungkin kini terkontaminasi kode Python.
+
+Kompleks Griya Tentram Asri Sejahtera Mandiri Jaya Abadi perlahan kembali normal, meskipun kini memiliki lapisan tipis minyak misterius di trotoarnya dan aroma samar ikan asin yang menolak hilang. Bu Retno beralih ke metode memasak rebus dan kukus. Pak Herman mengeluarkan peraturan RT baru setebal 50 halaman tentang "Tata Cara Penggunaan Algoritma Komputasi di Lingkungan Domestik". Dan Bam? Dia dihukum membersihkan kolam lele Pak Herman setiap sore selama sebulan. Sebuah tugas yang, tentu saja, segera mulai dia pikirkan cara mengotomatiskannya. Mungkin dengan drone bawah air dan script pembersih berbasis sonar? Potensinya tak terbatas.
+
+---
+**Illustration:** "A frantic man (Bam) wearing mismatched socks trying desperately to unplug a smoking laptop that has error messages flashing on screen shaped like crying cat faces and fish bones, while an angry neighbour woman (Bu Retno) looms behind him brandishing a frying pan, surrounded by precariously stacked jerrycans of cooking oil and sacks of fertilizer labelled 'Jasmine Scented Manure', all happening beside a murky fish pond where a catfish is nibbling on a sinking keyboard."
