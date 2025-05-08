@@ -1,0 +1,28 @@
+# Kompetisi Terompet Bawah Air
+
+### Pendahuluan yang Tidak Terduga
+Di sebuah desa kecil bernama Kampung Koi, yang terletak jauh dari perkotaan dan lebih dekat ke kumpulan rumor aneh daripada kenyataan, ada tradisi tahunan yang benar-benar luar biasa. Setiap tahun, para penghuni desa berkumpul di sekitar sebuah kolam besar untuk menyelenggarakan "Kompetisi Terompet Bawah Air". Ya, Anda tidak salah baca. Kompetisi ini melibatkan peserta yang mencoba memainkan terompet di dalam air sambil ditemani oleh ikan mas. Alasannya? Tidak ada yang benar-benar tahu. Seperti kebanyakan tradisi absurd lainnya, ini dimulai dari lelucon yang terlalu jauh.
+
+Konon, legenda lokal menyebutkan bahwa tradisi ini dimulai ketika seorang pemusik bernama Pak Darman, yang gagal menjadi bintang jazz, mencoba mencari pengakuan di tempat-tempat yang tidak biasa. Suatu hari, setelah menelan kekalahan dalam kompetisi terompet konvensional, dia berjalan melewati kolam desa sambil membawa terompetnya dan memutuskan untuk bermain di sana. Pak Darman dengan percaya diri menyelam ke dalam air, meniup terompetnya, dan menciptakan suara yang lebih mirip dengan paus yang tersedak ketimbang musik. Yang mengejutkan, ikan-ikan mas di kolam itu tampak berkumpul, seolah menikmati pertunjukan. Sejak saat itu, kompetisi dimulai—bukan karena penduduk desa menyukai ide itu, tetapi karena mereka pikir ini cara terbaik untuk mengisi waktu di desa tanpa bioskop.
+
+### Peraturan Kompetisi
+Kompetisi ini memiliki peraturan yang sangat spesifik, yang entah bagaimana berhasil membuatnya lebih absurd. Pertama, setiap peserta harus membawa terompet sendiri. Tidak boleh pinjam, karena siapa yang mau meminjamkan terompet untuk diselamkan ke dalam air? Kedua, setiap peserta harus memilih satu ikan mas dari kolam sebagai pendamping selama kompetisi. Ikan tersebut tidak akan melakukan apa-apa selain berenang dengan ekspresi kosong, tetapi para peserta percaya bahwa memilih ikan yang "berkarisma" bisa meningkatkan peluang menang. Terakhir, peserta harus menyelam sepenuhnya ke dalam air, memainkan terompet mereka, dan menghasilkan suara terbaik yang "dinilai oleh ikan mas". Bagaimana ikan mas menilai? Tidak ada yang tahu, tetapi juri manusia sering kali hanya mengandalkan jumlah ikan yang mendekati suara terompet sebagai indikator.
+
+### Karakter Utama
+Tahun ini, kompetisi menjadi lebih menarik karena seorang pendatang baru bernama Tono memutuskan untuk ikut serta. Tono adalah seorang pria muda yang percaya bahwa setiap tantangan, tidak peduli seberapa konyol, adalah peluang untuk menunjukkan kebolehannya. Masalahnya, Tono tidak tahu cara bermain terompet. Dia juga tidak bisa berenang. Dan dia alergi terhadap ikan mas. Namun, semangatnya tak pernah padam. Dengan terompet bekas yang dibelinya dari pasar loak, Tono mendaftar kompetisi ini dengan penuh keyakinan.
+
+Di sisi lain, ada Juara Bertahan Lima Kali, Bu Saminah. Dia adalah legenda lokal yang dikenal karena kemampuannya menghasilkan suara yang begitu indah di bawah air hingga ikan mas secara spontan membentuk formasi melingkar di sekelilingnya, seperti koreografi dansa ikan yang tidak direncanakan. Bu Saminah adalah pahlawan desa, tetapi juga memiliki rahasia besar: dia sebenarnya menggunakan saus ikan di terompetnya untuk menarik perhatian ikan mas.
+
+### Kompetisi Dimulai
+Hari kompetisi tiba, dan seluruh desa berkumpul di sekitar kolam. Para peserta bergantian menyelam ke dalam air, meniup terompet mereka, dan menghasilkan suara yang beragam mulai dari "gurgle-gurgle" hingga sesuatu yang terdengar seperti alien sedang bersin. Ketika giliran Tono tiba, semua orang menahan napas—bukan karena mereka berharap dia menang, tetapi karena mereka khawatir Tono mungkin tenggelam.
+
+Dengan terompet di tangan, Tono melompat ke dalam air dengan gaya yang lebih mirip orang terpeleset ketimbang atlet profesional. Dia mencoba meniup terompetnya, tetapi hanya menghasilkan gelembung-gelembung kecil yang bahkan tidak menarik perhatian ikan mas terdekat. Dalam keputusasaan, Tono mulai memainkan not-not acak yang lebih mirip kode Morse bawah air daripada musik. Anehnya, salah satu ikan mas, yang kemudian diketahui bernama Pak Gendut (dinamai oleh anak-anak desa), berenang mendekat dan mulai berenang mengitari Tono. Satu ikan menjadi dua, kemudian tiga, hingga seluruh kolam dipenuhi ikan mas yang tampak menari di sekelilingnya.
+
+Penduduk desa terkejut. Bu Saminah, yang sudah siap dengan saus ikan rahasianya, merasa terancam. Bagaimana mungkin pemula seperti Tono, yang bahkan tidak tahu cara bermain terompet, bisa menarik perhatian begitu banyak ikan mas? Apakah ini bakat alami? Atau keajaiban? Tidak ada yang tahu bahwa ternyata Pak Gendut, ikan mas pertama yang berenang mendekat, sebenarnya tertarik pada warna terompet Tono yang kebetulan menyerupai makanan ikan favoritnya.
+
+### Penutup yang Tak Terduga
+Pada akhirnya, Tono dinyatakan sebagai pemenang. Tidak ada yang mempermasalahkan fakta bahwa dia tidak menghasilkan suara yang layak disebut musik. Yang penting, dia berhasil menciptakan "hubungan emosional" dengan ikan mas, sesuatu yang bahkan Bu Saminah tidak bisa capai tanpa saus ikan. Ketika Tono menerima trofi berbentuk ikan mas emas, dia merasa bangga sekaligus bingung. Namun, dia tidak mempertanyakan keberuntungannya, karena di Kampung Koi, logika adalah hal terakhir yang perlu Anda bawa.
+
+---
+
+**Illustration:** "A whimsical underwater scene where a man in a ridiculous diving suit is playing a rusty trumpet, surrounded by a school of goldfish forming a synchronized dance, with villagers cheering from the shore."
