@@ -1,0 +1,46 @@
+# Drama Di Balik Kain Penutup Jendela
+
+## Ruangan Dengan Pandangan Terbatas
+
+Klub Debat "Dialektika Dinamis" Universitas Teknopolis bukanlah tempat bagi mereka yang berjiwa lemah, atau mereka yang memiliki preferensi kuat terhadap pencahayaan yang konsisten. Klub ini, yang bersidang di sebuah ruangan yang mungkin pernah menjadi gudang penyimpanan sapu sebelum seseorang dengan anggaran terbatas memutuskan itu cukup baik untuk latihan intelektual, memiliki satu fitur dominan yang entah bagaimana menjadi pusat dari lebih banyak pertikaian daripada topik seperti "Apakah Keju Adalah Sup?" atau "Konsekuensi Eksistensial dari Memiliki Kaus Kaki Ganjil". Fitur itu adalah, tentu saja, tirai jendela.
+
+Tirai itu sendiri bukanlah sebuah mahakarya seni tekstil. Warnanya adalah semacam krem-yang-menyerah, sebuah warna yang tidak bisa memutuskan apakah ia ingin menjadi kuning optimis atau abu-abu depresi, dan akhirnya memilih untuk tidak berkomitmen pada keduanya. Bahannya terasa seperti sesuatu yang ditenun dari ambisi yang gagal dan sedikit nilon. Menggantung dengan lesu di depan jendela tunggal ruangan, tugas utamanya tampaknya adalah mengumpulkan debu dan sesekali menghalangi pemandangan tempat parkir yang sama sekali tidak menarik. Namun, bagi anggota Dialektika Dinamis, tirai ini adalah medan pertempuran ideologis, garis demarkasi antara peradaban dan anarki, terang dan... yah, sedikit lebih gelap.
+
+## Faksi-Faksi yang Berseteru Hebat
+
+Konflik utama berkisar pada posisi ideal tirai tersebut. Ada Faksi Terbuka Lebar, dipimpin oleh Sartika "Sang Cahaya" Wulandari, seorang mahasiswi filsafat tahun ketiga yang percaya bahwa aliran foton tanpa hambatan dari matahari (atau, lebih sering, dari lampu jalan yang terlalu terang di seberang jalan) sangat penting untuk kejernihan argumen dan produksi vitamin D yang optimal. "Bagaimana kita bisa melihat kebenaran," Sartika sering berargumen dengan nada yang biasanya disediakan untuk membahas keruntuhan peradaban, "jika kita menyelimuti diri kita dalam kegelapan buatan?" Pengikutnya mengangguk setuju, mata mereka menyipit karena silau atau karena mencoba terlihat intelektual.
+
+Di sisi lain spektrum – secara harfiah dan kiasan – adalah Faksi Tertutup Rapat, yang dikomandani oleh Rahmat "Pembela Kegelapan" Santoso. Rahmat, seorang mahasiswa ilmu komputer yang menganggap sinar matahari sebagai serangan pribadi terhadap retinanya, bersikeras bahwa tirai harus selalu tertutup. "Cahaya luar adalah gangguan!" geramnya pada suatu pertemuan, sambil menarik kerah jaketnya lebih tinggi seolah-olah untuk menangkal radiasi kosmik. "Fokus sejati hanya dapat dicapai dalam lingkungan yang terkendali, di mana satu-satunya iluminasi berasal dari kecemerlangan pikiran kita... dan mungkin lampu neon yang sedikit berkedip di langit-langit." Para pendukungnya bergumam setuju dari sudut-sudut ruangan yang remang-remang, beberapa bahkan memakai kacamata hitam di dalam ruangan sebagai bentuk solidaritas.
+
+Sebagai anggota baru yang naif, saya, Budi, awalnya menganggap seluruh perdebatan ini agak... aneh. Maksud saya, ini hanya tirai. Ada hal-hal yang lebih penting untuk diperdebatkan, bukan? Seperti, mengapa biskuit selalu lebih enak jika dicuri dari toples orang lain? Tapi saya segera belajar bahwa di Dialektika Dinamis, tirai adalah segalanya.
+
+## Eskalasi Kain dan Tali
+
+Perselisihan tirai dengan cepat meningkat melampaui argumen verbal. Suatu pagi, Faksi Terbuka Lebar menemukan tali penarik tirai telah dipotong secara misterius, membuatnya terjebak dalam posisi setengah tertutup yang menyedihkan, sebuah kompromi yang tidak memuaskan siapa pun. Sartika menuduh Rahmat melakukan "vandalisme tekstil". Rahmat membalas dengan mengatakan itu mungkin "keausan alami akibat penggunaan berlebihan oleh kaum barbar penyembah matahari".
+
+Minggu berikutnya, tirai itu sendiri tampak sedikit lebih krem-yang-menyerah dari biasanya. Setelah pemeriksaan lebih dekat (yang melibatkan tangga reyot dan banyak perdebatan tentang siapa yang harus memanjat), ditemukan bahwa seseorang telah mencoba – dengan sangat tidak berhasil – untuk mengecatnya dengan warna yang lebih gelap menggunakan spidol permanen. Sidik jari bertinta ditemukan di dekatnya, yang secara mencurigakan cocok dengan ukuran jari Rahmat, meskipun dia bersikeras bahwa dia hanya "mengagumi tekstur kain" malam sebelumnya.
+
+Perang propaganda pun pecah. Poster-poster muncul di sekitar kampus. Satu poster menampilkan gambar matahari tersenyum dengan tulisan "Buka Tiraumu, Buka Pikiranmu!". Poster balasannya menampilkan gambar bola lampu redup dengan slogan "Kegelapan adalah Kanvas Intelektualitas". Ada juga selebaran anonim yang mulai beredar, mengklaim hubungan rahasia antara preferensi tirai dan teori konspirasi yang melibatkan alien kadal dan produsen deterjen global. Situasi menjadi tidak terkendali. Bahkan Pak Darmo, pembina klub yang biasanya hanya tertarik pada teka-teki silang dan kopi paginya, mulai terlihat khawatir, atau mungkin hanya kurang tidur.
+
+## Investigasi Setengah Hati dan Penemuan Tak Terduga
+
+Saya memutuskan, dalam kapasitas saya sebagai pengamat yang semakin bingung, untuk melakukan sedikit penyelidikan. Teori saya berkisar dari sabotase internal hingga kemungkinan bahwa tirai itu sendiri memiliki semacam kesadaran rendah dan hanya ingin dibiarkan sendiri. Saya mewawancarai kedua pemimpin faksi. Sartika menuduh Rahmat memiliki "agenda gelap" untuk mengubah ruang debat menjadi "sarang vampir intelektual". Rahmat balas menuduh Sartika sebagai "agen rahasia perusahaan kaca jendela" yang mencoba memaksimalkan paparan UV pada anggota klub. Keduanya tampak sama-sama yakin dan sama-sama tidak masuk akal.
+
+Puncak absurditas tercapai selama debat resmi tentang "Etika Kecerdasan Buatan dalam Pembuatan Roti". Di tengah argumen sengit tentang apakah robot pembuat roti memiliki hak moral, tali tirai pengganti (yang dipasang dengan tergesa-gesa menggunakan lakban dan harapan) tiba-tiba putus. Tirai itu meluncur turun dengan suara *wusss* yang dramatis, menutupi jendela sepenuhnya dan menjerumuskan ruangan ke dalam kegelapan yang hampir total, hanya diselingi oleh cahaya panik dari layar ponsel.
+
+Kekacauan pun terjadi. Faksi Terbuka Lebar berteriak "Sabotase!". Faksi Tertutup Rapat bersorak "Kemenangan!". Dalam keremangan, seseorang tersandung kabel proyektor, memicu serangkaian peristiwa domino yang melibatkan tumpahan air mineral, jatuhnya tumpukan makalah argumen, dan satu teriakan melengking yang mungkin berasal dari Pak Darmo ketika kopinya tumpah.
+
+Ketika lampu darurat akhirnya menyala, mengungkapkan pemandangan kekacauan total, sesuatu yang aneh terlihat. Tali tirai yang putus tidak terlihat seperti dipotong. Ujungnya berjumbai dan tampak sangat tua. Di dekatnya, di ambang jendela yang sekarang terbuka sebagian karena benturan, tergeletak sebuah catatan kecil yang tampak kuno, terlipat rapi. Catatan itu, yang ditulis dengan tulisan tangan yang elegan namun sulit dibaca, berbunyi: "Kepada penghuni masa depan ruangan ini, harap berhati-hati dengan tali tirai. Agak rapuh setelah insiden dengan burung beo eksperimental Profesor Agastya tahun 1978. Salam."
+
+Ternyata, tali itu memang sudah lapuk dimakan usia. Seluruh konflik, sabotase yang dicurigai, perang propaganda – semuanya didasarkan pada asumsi yang salah tentang seutas tali tua.
+
+## Resolusi yang Sama Sekali Tidak Memuaskan
+
+Keheningan canggung menyelimuti ruangan. Sartika dan Rahmat saling pandang, ekspresi mereka campuran antara malu dan kebingungan. Perang tirai besar-besaran berakhir bukan dengan ledakan, tapi dengan desahan kolektif dan kesadaran bahwa mereka telah menghabiskan energi intelektual yang sangat besar untuk seutas tali rapuh.
+
+Bagaimana masalah ini akhirnya diselesaikan? Dengan cara yang paling birokratis dan tidak memuaskan. Pihak universitas, setelah mendengar tentang insiden tersebut (dan mungkin sedikit khawatir tentang potensi tuntutan hukum terkait tangga reyot), memutuskan untuk mengganti seluruh unit jendela dan tirai. Mereka memasang jendela buram permanen yang tidak bisa dibuka, dengan tirai *built-in* yang dikendalikan oleh saklar misterius di kantor administrasi gedung, yang kuncinya selalu hilang.
+
+Klub Debat Dialektika Dinamis tidak bubar. Sebaliknya, mereka menemukan musuh bersama yang baru: kebijakan pencahayaan universitas yang tidak fleksibel. Debat tentang tirai mungkin telah berakhir, tetapi argumen tentang kontrol lingkungan baru saja dimulai. Dan saya? Saya masih tidak yakin apakah keju itu sup, tapi saya cukup yakin bahwa tirai jendela bisa menjadi hal yang jauh lebih rumit daripada yang terlihat.
+
+---
+**Illustration:** "A chaotic debate club room plunged into near darkness after a window curtain suddenly falls. Silhouetted figures are seen in comical poses of surprise and panic amidst scattered papers. One figure is dramatically pointing an accusing finger at another silhouette holding a pair of oversized novelty sunglasses. In the faint emergency light, a very old, frayed curtain rope lies on the floor next to a ridiculously small, ancient-looking note with fancy handwriting. The overall mood is slapstick confusion."

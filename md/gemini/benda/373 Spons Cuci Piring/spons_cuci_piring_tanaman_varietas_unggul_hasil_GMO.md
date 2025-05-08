@@ -1,0 +1,86 @@
+# Elegi Busa Sabun di Pagi Hari yang Terlalu Antusias
+
+Di Kota Busa Mengambang, sebuah pemukiman yang entah bagaimana berhasil melawan hukum gravitasi dan akal sehat dengan mengapung beberapa senti di atas tanah berkat deposit geologis sabun batangan purba di bawahnya, hiduplah seorang pria bernama Budi Penggosok. Pak Budi bukanlah pahlawan, bukan filsuf, bukan pula penemu teori relativitas rasa rendang. Profesinya, jika bisa disebut demikian, adalah pencari dan penilai spons cuci piring. Sebuah panggilan jiwa yang, diakuinya sendiri saat sesi curhat larut malam dengan cicak di dinding dapurnya, terasa sedikit kurang bergengsi dibanding, katakanlah, astronot atau tukang sulap keliling.
+
+Namun, Pak Budi menjalani takdirnya dengan kesungguhan yang mengkhawatirkan. Baginya, spons cuci piring bukan sekadar alat pembersih. Ia adalah kanvas peradaban dapur, benteng terakhir melawan kerak nasi semalam, dan, dalam kasus spons kesayangannya yang diberi nama Sponsie, teman curhat yang penyerapannya luar biasa—baik secara harfiah maupun kiasan. Sponsie, sebuah spons kuning-hijau standar yang dibeli dari warung kelontong dua tahun lalu, mulai menunjukkan tanda-tanda kelelahan struktural. Pori-porinya tak lagi serapat dulu, warnanya sedikit memudar—mirip semangat Pak Budi di hari Senin. Pak Budi tahu, waktunya hampir tiba untuk mengucapkan selamat tinggal. Perpisahan ini membuatnya resah, sebab menemukan pengganti Sponsie bukanlah perkara mudah.
+
+## ## Pencarian Spons Pamungkas dan Kabar Angin Genetik
+
+Pencarian Pak Budi akan spons pengganti membawanya ke sudut-sudut tergelap dan paling berbusa di Kota Busa Mengambang. Ia mengunjungi pasar spons ilegal di lorong belakang pabrik deterjen, menghadiri seminar "Tekstur Ideal Spons untuk Noda Bandel Era Digital", bahkan mencoba berkonsultasi dengan medium yang mengaku bisa berkomunikasi dengan arwah spons-spons legendaris. Hasilnya nihil. Spons modern terasa terlalu artifisial, terlalu steril, kurang memiliki 'jiwa' seperti Sponsie.
+
+Di tengah keputusasaannya, ia mendengar desas-desus dari Bu Jumi, tetangganya yang selalu tahu gosip terbaru bahkan sebelum gosip itu sendiri sadar kalau ia sudah menjadi gosip. Kabar itu berkisar tentang seorang ilmuwan botani eksentrik, Dr. Flora Genovatif, yang berhasil menciptakan varietas tanaman unggul hasil rekayasa genetika. Bukan padi tahan wereng atau tomat berbentuk dadu yang dihasilkannya, melainkan sesuatu yang jauh lebih revolusioner: *Kembang Sepon Emas*.
+
+"Katanya, Pak Budi," bisik Bu Jumi sambil menyerahkan sepotong singkong goreng yang bentuknya mencurigakan mirip peta pulau Sulawesi, "Tanaman itu bisa numbuhin kuncup yang teksturnya persis spons cuci piring! Organik, bisa tumbuh lagi kalau dipetik, dan katanya sih, varietas unggul!"
+
+Mata Pak Budi berbinar. Spons organik? Tumbuh sendiri? Unggul? Ini terdengar seperti jawaban atas doa-doanya yang selama ini hanya dijawab oleh suara gemericik air dari keran bocor. Ia harus menemui Dr. Flora Genovatif. Mungkin, inilah akhir dari pencariannya. Mungkin, inilah fajar baru dalam dunia persponsan domestik.
+
+## ## Laboratorium Apung dan Janji Kembang Sepon Emas
+
+Menemukan laboratorium Dr. Flora Genovatif ternyata lebih sulit dari mencari jarum di tumpukan spons bekas. Lokasinya tidak tercantum di peta kota mana pun, bahkan aplikasi *Gugle Maps* versi lokal hanya menampilkan ikon tanda tanya raksasa yang sedang mengangkat bahu. Setelah bertanya ke sana kemari—dari tukang ojek yang menawarkan tumpangan ke dimensi lain hingga ke seekor kucing yang tampaknya memahami bahasa isyarat tentang botani molekuler—Pak Budi akhirnya menemukan alamatnya: sebuah rumah perahu reyot yang tertambat di sudut paling keruh kanal utama Kota Busa Mengambang, diapit oleh penjual kembang tahu basi dan bengkel tambal ban perahu karet.
+
+Pintu laboratorium, yang lebih mirip pintu lemari es bekas, terbuka dengan derit protes saat Pak Budi mengetuk. Di dalamnya, Dr. Flora Genovatif, seorang wanita paruh baya dengan kacamata setebal dasar botol limun dan rambut yang ditata menyerupai ledakan petasan terkontrol, sedang menyiram tanaman kaktus menggunakan pipet berisi larutan berwarna ungu menyala.
+
+"Ah, Pak Budi Penggosok, sang maestro spons!" seru Dr. Flora dengan antusiasme yang sedikit berlebihan, seolah kedatangan Pak Budi adalah peristiwa ilmiah abad ini. "Saya sudah dengar reputasi Anda. Pencinta spons sejati, ya? Silakan masuk, jangan hiraukan bau kompos yang sedikit... ambisius ini."
+
+Laboratorium itu adalah perpaduan ajaib antara kebun raya mini, toko barang antik, dan tempat pembuangan akhir peralatan sains. Tabung reaksi berisi cairan warna-warni berjejer di samping pot-pot tanah liat yang ditumbuhi tanaman-tanaman aneh. Ada tanaman yang daunnya berbentuk sendok garpu, ada yang batangnya berdenyut pelan seperti jantung, dan di sudut ruangan, di bawah sorotan lampu neon berwarna magenta, tumbuhlah ia: *Kembang Sepon Emas*.
+
+Tanaman itu tidak terlalu besar, tingginya hanya sepinggang Pak Budi. Daunnya lebar, hijau mengkilap dengan bintik-bintik emas. Namun yang paling menarik perhatian adalah kuncup-kuncup yang bermunculan di ujung tangkainya. Kuncup-kuncup itu berbentuk bulat lonjong, berwarna kuning cerah dengan satu sisi berwarna hijau kasar. Persis seperti spons cuci piring baru.
+
+"Ini dia!" Dr. Flora menunjuk dengan bangga. "Hasil persilangan antara gen lumut kerak paling tangguh dari Antartika, DNA jamur tiram yang mampu menyerap polusi udara, dan—ini bagian rahasianya—sedikit ekstrak alunan biola simfoni nomor lima Beethoven yang kami suntikkan ke dalam klorofilnya."
+
+Pak Budi mendekat, terpesona. "Jadi... ini benar-benar tumbuh spons?"
+
+"Tentu saja! Spons organik, hipoalergenik, dan yang terpenting," Dr. Flora merendahkan suaranya seolah membocorkan rahasia negara, "varietas unggul! Dia tidak hanya membersihkan piring, Pak Budi. *Kembang Sepon Emas* ini punya fitur tambahan."
+
+"Fitur tambahan?" tanya Pak Budi, alisnya terangkat. Sejak kapan spons butuh fitur tambahan selain membersihkan?
+
+"Ya! Berdasarkan riset awal saya," jelas Dr. Flora sambil mengutak-atik diagram rumit di layar tabletnya yang retak, "tanaman ini mampu menyerap aura negatif di sekitarnya. Stres, jengkel, kesal karena sinetron favorit tamat mendadak? Dia serap semua! Selain itu, pada fase bulan purnama atau ketika kadar kelembaban udara mencapai 73.4%, kuncup-kuncupnya terkadang... bersenandung. Biasanya sih, repertoar opera Italia."
+
+Pak Budi terdiam. Spons yang menyerap aura negatif dan bersenandung opera. Ini jauh melampaui ekspektasinya. Ini bukan sekadar spons, ini adalah... entahlah, mungkin kandidat anggota baru dewan kesenian kota.
+
+"Saya... saya ambil satu potong steknya, Dokter," putus Pak Budi, imajinasinya sudah meliar membayangkan dapur yang bebas dari energi negatif dan diiringi alunan *La Traviata* saat mencuci wajan bekas menggoreng ikan asin.
+
+Dr. Flora tersenyum lebar. "Pilihan bijak, Pak Budi. Tapi hati-hati, merawatnya butuh perhatian khusus. Dia agak sensitif terhadap jenis sabun cuci piring tertentu dan sangat tidak suka acara kuis di televisi."
+
+## ## Perawatan Intensif dan Simfoni Busa Sabun
+
+Membawa pulang stek *Kembang Sepon Emas* terasa seperti membawa pulang artefak alien. Pak Budi menempatkannya di pot keramik paling bagus yang ia punya, memberinya tempat terhormat di dekat jendela dapur, tepat di seberang tempat Sponsie biasanya dijemur. Reaksi Sponsie terhadap pendatang baru itu sulit dibaca. Spons tua itu tampak sedikit lebih kaku dari biasanya, dan Pak Budi bersumpah melihat gelembung sabun sisa cucian pagi tadi membentuk pola yang samar-samar mirip wajah cemberut.
+
+Merawat Kembang Sepon Emas ternyata memang membutuhkan kesabaran tingkat dewa. Tanaman itu menolak air ledeng biasa, hanya mau minum air mineral merek tertentu yang iklannya dibintangi oleh penyanyi dangdut terkenal. Ia juga rewel soal musik. Pak Budi mencoba memutar berbagai genre, dari keroncong hingga *heavy metal* distorsi rendah, namun daun-daunnya baru terlihat segar dan bersemangat ketika diperdengarkan siaran langsung opera sabun dari stasiun radio lokal yang terkenal dengan dialognya yang dramatis dan jeda iklannya yang panjang.
+
+Soal sabun cuci piring, tanaman itu punya selera yang sangat spesifik. Ia membenci sabun beraroma lemon (daunnya menguning), tidak menyukai sabun antibakteri (batangnya layu), dan menunjukkan reaksi alergi hebat (bintik-bintik emasnya berubah jadi ungu kusam) terhadap sabun colek murah. Pak Budi harus berkeliling kota mencari sabun cuci piring edisi terbatas dengan ekstrak bunga lavender pegunungan Alpen dan bisikan afirmasi positif yang dicetak di kemasannya. Koleksi sabun batangan langka Pak Budi, yang selama ini hanya menjadi pajangan, kini harus dikorbankan satu per satu untuk memuaskan selera sang tanaman primadona.
+
+Namun, kerja keras Pak Budi terbayar. Setelah beberapa minggu perawatan intensif yang menguras dompet dan kewarasan, *Kembang Sepon Emas* mulai tumbuh subur. Kuncup-kuncup spons bermunculan seperti jamur di musim hujan, masing-masing sempurna dalam bentuk dan teksturnya. Warnanya cerah, permukaannya lembut di satu sisi dan kasar di sisi lain. Dan benar saja, pada suatu malam saat bulan bersinar penuh dan kelembaban udara mencapai angka keramat 73.4%, Pak Budi terbangun oleh suara senandung lirih dari arah dapur. Itu bukan suara Bu Jumi yang latihan karaoke, melainkan alunan merdu dari kuncup-kuncup spons yang sedang membawakan aria dari *Carmen*. Kucing-kucing liar di sekitar kompleks perumahan tampak berkumpul di bawah jendela dapur Pak Budi, mendengarkan dengan khidmat seolah sedang menghadiri resital.
+
+## ## Efek Samping Tak Terduga dan Kecemburuan Sponsie
+
+Pak Budi sangat gembira. Ia memetik kuncup spons pertamanya dengan hati-hati, rasanya seperti memanen emas. Spons baru itu terasa luar biasa di tangan. Lembut namun kuat, menyerap sabun dengan sempurna. Ia segera mencobanya pada tumpukan piring kotor sisa makan malam.
+
+Hasilnya... spektakuler, sekaligus aneh. Piring-piring memang menjadi bersih mengkilap dalam sekejap. Noda paling membandel pun lenyap tanpa perlawanan. Namun, ada efek samping yang tidak disebutkan Dr. Flora dalam brosur (yang memang tidak ada). Setiap kali Pak Budi menggosok piring dengan spons ajaib itu, perabotan di dapur bergerak sedikit. Setelah mencuci tiga piring, meja makan bergeser lima senti ke kiri. Setelah membersihkan wajan, rak piring tiba-tiba berpindah ke sudut lain. Mencuci gelas terakhir membuat lampu gantung berayun pelan seolah memberi hormat. Dapur Pak Budi kini memiliki tata letak yang dinamis dan tak terduga setiap kali ia selesai mencuci piring.
+
+Fitur penyerap aura negatif juga bekerja dengan baik, mungkin terlalu baik. Setiap kali Pak Budi merasa kesal karena harga cabai naik atau karena tim sepak bola favoritnya kalah lagi, spons-spons yang belum dipetik di tanaman itu akan menyerap emosinya. Akibatnya, bintik-bintik emas di daun tanaman dan kuncup sponsnya akan berpendar redup dengan cahaya kehijauan yang sedikit menyeramkan. Semakin negatif suasana hati Pak Budi, semakin terang pendarannya. Suatu hari, setelah bertengkar hebat dengan petugas penagih iuran sampah, dapurnya bersinar seperti klub malam bertema alien.
+
+Sementara itu, Sponsie, sang spons veteran, tampak semakin muram. Ia jarang berbusa, warnanya semakin pudar, dan teksturnya terasa rapuh. Pak Budi mencoba menghiburnya, menggosoknya dengan sabun lavender kesukaannya, bahkan membisikkan janji-janji bahwa ia takkan pernah dilupakan. Namun, Sponsie tetap diam membisu dalam kepasifan busa sabunnya. Pak Budi merasa bersalah, seolah ia telah mengkhianati teman lamanya demi kemilau emas dan senandung opera dari pendatang baru. Ia bahkan mulai curiga, apakah pergeseran perabotan dapur itu bukan efek samping acak, melainkan bentuk protes halus dari Sponsie yang merasa tersingkir? Atau mungkin, ini hanyalah imajinasi Pak Budi yang terlalu banyak menghirup uap sabun cuci piring beraroma eksotis.
+
+## ## Overload Negativitas dan Pengorbanan Berbusa
+
+Masalah memuncak pada hari ketika Kota Busa Mengambang dilanda krisis kolektif. Pabrik sabun batangan purba yang menopang kota mengalami kebocoran gas aroma melati yang terlalu pekat, menyebabkan seluruh penduduk merasa sentimentil dan melankolis secara bersamaan. Tingkat aura negatif di kota melonjak drastis. Telepon genggam tiba-tiba memutar lagu-lagu sedih, roti tawar menolak untuk dipanggang karena merasa hampa, dan air mata buaya di penangkaran lokal meluap hingga ke jalanan.
+
+Di dapur Pak Budi, *Kembang Sepon Emas* bereaksi hebat. Tanaman itu menyerap gelombang kesedihan massal seperti lubang hitam emosional. Daun-daunnya bergetar hebat, bintik-bintik emasnya berpendar begitu terang hingga menyilaukan. Kuncup-kuncup spons mulai membengkak, membesar melebihi ukuran normal, dan senandung opera yang biasanya merdu kini berubah menjadi raungan sopran yang sumbang dan penuh derita, seolah diva opera sedang terjepit pintu.
+
+Dr. Flora, yang dihubungi Pak Budi melalui saluran telepon darurat khusus pecinta botani aneh, terdengar panik. "Oh tidak! Ini *overload* negativitas! Jika terus begini, tanaman itu bisa mengalami... yah, semacam ledakan emosional bertekanan tinggi! Seluruh energi negatif yang diserapnya akan meledak keluar dalam bentuk gelombang sonik opera yang bisa memecahkan semua kaca jendela di kota dan mungkin menyebabkan trauma psikologis permanen pada populasi burung dara!"
+
+Pak Budi panik. Ia mencoba menenangkan tanaman itu dengan memutar opera sabun favoritnya dengan volume maksimal, menyiramnya dengan air mineral termahal, bahkan mencoba membacakan puisi-puisi optimis dari buku motivasi. Tapi usahanya sia-sia. Tanaman itu terus bergetar, pendarannya semakin kuat, raungan operanya semakin memekakkan telinga. Kuncup spons terbesarnya mulai retak, siap meledak.
+
+Di saat genting itulah, sesuatu yang tak terduga terjadi. Sponsie, yang tergeletak lesu di sudut wastafel, tiba-tiba bergerak. Dengan sisa-sisa kekuatannya, spons tua itu meluncur perlahan, meninggalkan jejak busa tipis di belakangnya, menuju *Kembang Sepon Emas* yang mengamuk. Pak Budi hanya bisa terpaku menyaksikan pemandangan surealis itu.
+
+Sponsie menempelkan dirinya pada batang utama tanaman, tepat di pusat pendaran cahaya negatif. Seketika, cahaya itu meredup. Raungan opera berhenti. Getaran tanaman melambat. Sponsie menyerap semua energi negatif yang meluap itu ke dalam pori-porinya yang sudah usang. Proses itu berlangsung cepat. Tubuh Sponsie berdenyut sesaat, warnanya berubah-ubah dari kuning ke hijau ke ungu lalu kembali ke kuning pucat. Kemudian, ia terkulai lemas, kembali menjadi spons biasa. Namun, kali ini ia terlihat sangat bersih, hampir transparan, dan benar-benar diam. Tidak ada lagi gelembung sabun berbentuk wajah cemberut, tidak ada lagi kekakuan misterius. Sponsie telah mengorbankan sisa-sisa 'jiwa' sponsnya untuk menyelamatkan dapur Pak Budi, dan mungkin juga, seluruh Kota Busa Mengambang dari bencana opera sonik.
+
+*Kembang Sepon Emas*, setelah energinya tersedot habis, kembali ke ukuran normal. Kuncup-kuncupnya mengempis, pendarannya padam. Ia tampak lelah, daunnya sedikit terkulai, seolah baru saja selesai menangis semalaman.
+
+Pak Budi mengambil Sponsie yang kini terasa ringan dan hampa. Tidak ada lagi kehangatan familiar, tidak ada lagi tekstur yang seolah menyimpan sejuta cerita kerak nasi. Hanya seonggok busa bersih yang inert. Ia menatap *Kembang Sepon Emas* yang kini diam, lalu menatap Sponsie di tangannya. Sebuah kesadaran sederhana namun mendalam menyergapnya: mungkin spons cuci piring terbaik bukanlah yang bisa bernyanyi opera atau menyerap aura negatif, melainkan yang setia menemani dalam suka dan duka membersihkan sisa makan malam.
+
+Ia menguburkan Sponsie dengan layak di pot tanaman hias di teras depan, menandainya dengan tusuk gigi bertuliskan "Sponsie: Sahabat Terbaik Piring Kotor". *Kembang Sepon Emas* tetap dirawatnya, namun kini tanpa ekspektasi berlebihan. Ia hanya menyiramnya dengan air biasa dan sesekali memutar lagu keroncong pelan. Anehnya, tanaman itu tampak lebih bahagia, meski tak pernah lagi bersenandung opera atau menggeser perabotan. Pak Budi kembali menggunakan spons biasa dari warung, yang mungkin tidak unggul secara genetik, tapi cukup bisa diandalkan untuk tugasnya. Dan terkadang, saat mencuci piring di malam hari, ia merasa sepoi angin dari jendela membawa aroma samar sabun lavender, seperti bisikan terima kasih dari masa lalu yang berbusa. Dr. Flora Genovatif? Kabar terakhir menyebutkan ia sedang mencoba merekayasa genetika pada debu rumah agar bisa membersihkan dirinya sendiri.
+
+---
+**Illustration:** "A slightly chaotic kitchen scene in Kota Busa Mengambang. In the center, a potted plant ('Kembang Sepon Emas') with glowing golden-spotted leaves and bright yellow/green sponge-like buds is vibrating intensely, emitting faint musical notes visually represented. A man (Pak Budi) looks panicked. On the sink counter, an old, worn-out yellow-and-green dish sponge ('Sponsie') is slowly sliding towards the plant, leaving a faint trail of soap bubbles that vaguely form a determined facial expression. Furniture in the background (a table, a chair) appears slightly shifted out of place."

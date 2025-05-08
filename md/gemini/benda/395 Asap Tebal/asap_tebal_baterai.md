@@ -1,0 +1,56 @@
+# Manifesto Energi Kabut Kancing
+
+## Ambisi Listrik Seukuran Jempol Kaki
+
+Budi Purnomo bukanlah tipe orang yang akan Anda curigai mampu mengubah lanskap atmosfer sebuah kelurahan secara drastis. Sehari-hari, ia lebih dikenal sebagai pria paruh baya yang sedikit terlalu antusias menjelaskan perbedaan antara baut kepala segi enam dan baut kepala jamur kepada siapa saja yang cukup sopan (atau cukup lambat) untuk tidak segera melarikan diri. Namun, di dalam garasinya yang berantakan—sebuah ekosistem mandiri yang terdiri dari kabel kusut, tumpukan majalah elektronik usang, dan aroma samar timah solder—Budi adalah seorang visioner. Setidaknya, begitulah ia mendeskripsikan dirinya di kartu nama yang ia cetak sendiri menggunakan printer dot matrix warisan pamannya.
+
+Obsesi terbarunya, yang lahir dari kombinasi berbahaya antara terlalu banyak minum kopi instan dan menonton dokumenter tentang fusi dingin di jam tiga pagi, adalah menciptakan sumber energi revolusioner dari barang-barang yang biasanya berakhir di tempat sampah. Proyek ambisiusnya kali ini diberi nama yang bombastis namun secara teknis agak meragukan: "Reaktor Fusi Dingin Miniatur Bertenaga Baterai AAA Daur Ulang". Ide dasarnya, sejauh yang bisa dipahami oleh orang awam (yang mana tidak ada di garasi itu), adalah memanfaatkan energi sisa dari ratusan baterai AAA bekas untuk memicu reaksi nuklir skala mikro yang aman dan terkendali. Tentu saja, bagian "aman dan terkendali" masih dalam tahap uji coba—seperti halnya hampir semua aspek lain dari penemuannya. Garasinya kini lebih mirip kuil pemujaan baterai AAA daripada bengkel; tumpukan baterai bekas menggunung di setiap sudut, beberapa masih dalam kemasan promosi supermarket "Beli 2 Gratis 1 (yang hampir kedaluwarsa)".
+
+## Ketika Udara Memutuskan Menjadi Buram
+
+Pada suatu Selasa sore yang seharusnya berjalan biasa saja—ditandai dengan suara monoton tukang kredit keliling dan dengungan samar AC tetangga—Budi Purnomo sedang berada di puncak euforianya. Reaktor Fusi Dingin Miniatur Bertenaga Baterai AAA Daur Ulang™ (dia bersikeras menggunakan ™ meskipun belum pernah mendaftarkannya kemana pun) mulai mengeluarkan bunyi dengung yang aneh. Bukan dengung listrik biasa, melainkan lebih mirip suara sekelompok lebah yang sedang berdebat sengit tentang filsafat eksistensialisme lebah, jika lebah bisa melakukannya dan jika mereka cukup bodoh untuk membuang waktu seperti itu.
+
+Budi, mengabaikan insting purba yang biasanya menyuruh primata untuk lari ketika mendengar suara aneh dari alat buatannya sendiri, justru membungkuk lebih dekat. "Berhasil! Akhirnya!" gumamnya, sambil mengetuk-ngetuk indikator tekanan yang dibuatnya dari tutup botol limun bekas dan jarum jahit.
+
+Tepat pada saat itulah, alat itu berhenti berdengung dan mulai mengeluarkan sesuatu yang lain. Asap. Bukan asap tipis biasa seperti dari rokok kretek Pak RT, melainkan kepulan asap tebal, pekat, berwarna kelabu kehijauan yang anehnya beraroma seperti gudang pabrik kancing plastik yang baru saja terbakar. Asap itu menyembur keluar dari lubang ventilasi reaktor (yang ironisnya dibuat dari saringan teh bekas) dengan kecepatan yang mengkhawatirkan, mengisi garasi dalam hitungan detik, lalu merayap keluar melalui celah pintu dan jendela seolah-olah memiliki agendanya sendiri. Dalam lima menit, Kelurahan Gemah Ripah Agak Loyo diselimuti kabut misterius yang membuat jarak pandang efektif menjadi sekitar setengah lengan orang dewasa yang sedang tidak terlalu bersemangat.
+
+## Kepanikan Kolektif dan Teori Konspirasi Tingkat RT
+
+Reaksi warga Kelurahan Gemah Ripah Agak Loyo terhadap invasi asap mendadak ini bisa dibilang... beragam, namun secara universal panik. Telepon di kantor kelurahan berdering tanpa henti, kebanyakan berisi pertanyaan yang sama: "Ini kabut apa? Apakah ini akhir dunia? Kalau iya, apakah iuran sampah bulan ini tetap harus dibayar?"
+
+Ibu Rumi, Ketua RT 03 yang dikenal karena efisiensinya yang nyaris bersifat militeristik dan kegemarannya membawa papan klip serta termometer digital ke mana-mana, segera mengambil tindakan. Dengan berbekal megafon bertenaga baterai (ironisnya, mungkin AAA), beliau mengadakan rapat darurat di tengah perempatan jalan yang kini tak terlihat. "Warga sekalian harap tenang!" serunya, suaranya teredam oleh kabut. "Menurut pengukuran suhu terakhir saya, ini bukan musim dingin nuklir. Kemungkinan besar hanya fenomena cuaca lokal yang sangat, sangat spesifik dan agak bau."
+
+Teori-teori mulai bermunculan liar bagaikan jamur di musim hujan (yang juga sulit dilihat dalam kabut ini). Pak Bejo, penjual gorengan yang filsafat hidupnya terbentuk dari interaksi singkat dengan pelanggan dan pengamatan mendalam terhadap perilaku minyak panas, dengan yakin menyalahkan jin penunggu pohon nangka di ujung jalan. "Pasti marah dia! Kemarin saya lihat kucing Pak Lurah pipis di akarnya!" serunya, sambil tanpa sadar melapisi bakwannya dengan lapisan tipis debu kelabu kehijauan. Ini dianggap sebagai teori yang cukup masuk akal oleh beberapa warga yang memang tidak menyukai kucing Pak Lurah.
+
+Teori lain yang lebih populer menunjuk jari pada pabrik tahu Pak Slamet di blok sebelah. Sudah menjadi rahasia umum bahwa Pak Slamet gemar bereksperimen dengan resep tahu inovatif, seperti tahu rasa durian atau tahu berbumbu rendang instan. "Pasti dia coba bikin tahu asap! Tapi resepnya salah!" tuduh seorang ibu sambil mengipasi wajahnya dengan kipas sate, yang tentu saja tidak banyak membantu mengusir kabut. Pak Sentot, petugas ketentraman dan ketertiban kelurahan yang lebih ahli dalam mengisi formulir daripada menenangkan massa, mencoba menengahi dengan pidato yang penuh jargon birokrasi. "Mohon perhatian, berdasarkan data awal dan analisis visual terbatas, ini adalah manifestasi partikulat atmosferik non-standar yang bersifat sementara dan... eh... berkabut," katanya, yang hanya menambah kebingungan.
+
+## Baterai Bekas dan Jejak Kancing yang Mencurigakan
+
+Sementara kelurahan tenggelam dalam kepanikan dan perdebatan sengit tentang jin dan tahu, Budi Purnomo di dalam garasinya mulai merasa sedikit tidak nyaman. Sedikit adalah pernyataan yang meremehkan; dia sebenarnya sedang mengalami serangan panik ringan yang diselingi keinginan kuat untuk membongkar kembali reaktornya dan melihat apa yang salah. Asap di dalam garasi mulai menipis, memperlihatkan reaktor mininya yang kini teronggok diam, tampak sedikit malu.
+
+Dia mendekat dengan hati-hati, mengamati tumpukan baterai AAA bekas yang menjadi sumber tenaga alat itu. Ada yang aneh. Permukaan beberapa baterai terasa sedikit lengket saat disentuh, dan mengeluarkan aroma samar yang kini sangat dikenalnya: bau kancing plastik terbakar. Ini aneh. Sejak kapan baterai berbau seperti aksesori garmen?
+
+Budi tiba-tiba teringat sesuatu. Baterai AAA bekas dalam jumlah besar ini ia beli secara online beberapa minggu lalu dari penjual misterius dengan nama akun "BatereKuat99". Harganya sangat murah, nyaris tidak masuk akal. Dan yang lebih aneh, foto profil penjualnya bukanlah gambar baterai atau logo perusahaan, melainkan... sebuah kancing baju berwarna biru terang. Saat itu Budi menganggapnya sebagai pilihan estetika yang eksentrik. Sekarang, pilihan itu terasa jauh lebih mencurigakan.
+
+Di luar garasi, fenomena aneh lainnya mulai dilaporkan. Warga, di tengah kepanikan mereka, tiba-tiba merasakan dorongan yang tak dapat dijelaskan untuk menjahit. Bukan menjahit baju robek atau menambal celana, tapi menjahit kancing. Ke mana saja. Ibu-ibu mulai menjahit kancing warna-warni di gorden mereka. Anak-anak menempelkan kancing pada mainan mereka. Bahkan kucing Pak Bejo, yang sebelumnya sibuk menyalahkan jin, kini terlihat sedang berusaha keras menggunakan cakarnya untuk 'menjahit' sebuah kancing besar ke punggung seekor tikus yang tampak pasrah.
+
+## Pengungkapan di Tengah Kabut Beraroma Kancing
+
+Bau kancing plastik yang semakin kuat akhirnya menuntun Ibu Rumi (dengan termometer digitalnya kini menunjukkan "ERROR: AMBIENCE TOO WEIRD") dan Pak Sentot (yang membawa formulir laporan kejadian aneh) ke sumber masalah: garasi Budi Purnomo.
+
+Pintu garasi terbuka sedikit, memperlihatkan Budi yang sedang panik mencoba membersihkan baterai lengket dengan lap bekas. Konfrontasi tak terhindarkan. "Budi Purnomo!" seru Ibu Rumi, suaranya menggema di garasi yang penuh asap sisa. "Jelaskan fenomena atmosferik non-standar ini!"
+
+Dengan terbata-bata, Budi menjelaskan eksperimennya, Reaktor Fusi Dingin Miniatur, dan obsesinya pada baterai AAA bekas. Pak Sentot, yang ternyata memiliki masa lalu sebagai teknisi junior di sebuah pabrik kancing sebelum banting setir menjadi petugas kelurahan (karena alasan yang melibatkan insiden lem super dan seribu kancing), mengambil salah satu baterai lengket itu. Dia mengamatinya dengan seksama, mengendusnya, lalu matanya terbelalak.
+
+"Ini bukan baterai AAA biasa, Budi!" katanya. "Ini... ini 'Konsentrat Motivasi Menjahit Kancing 5000'!" Ternyata, produk eksperimental yang gagal dari pabrik kancing tempatnya dulu bekerja, dirancang untuk meningkatkan semangat kerja para penjahit kancing, entah bagaimana bocor ke pasar gelap, salah diberi label sebagai baterai AAA, dan dibeli oleh Budi. Ketika dipanaskan oleh reaktor abal-abal Budi, konsentrat itu menguap, menghasilkan asap tebal yang tidak hanya berbau seperti kancing tapi juga memicu obsesi kompulsif untuk menjahit kancing pada siapa saja yang menghirupnya dalam jumlah cukup.
+
+## Normalitas Baru yang Dijahit Rapi
+
+Dengan bantuan Pak Sentot yang secara mengejutkan memahami cara kerja "Konsentrat Motivasi Menjahit", reaktor Budi berhasil dinonaktifkan dengan aman (yaitu dengan cara mencabut semua baterai dan menyiramnya dengan air selokan). Perlahan tapi pasti, asap kelabu kehijauan mulai menghilang, digantikan oleh udara sore yang normal, meskipun kini sedikit beraroma kancing secara permanen.
+
+Kehidupan di Kelurahan Gemah Ripah Agak Loyo kembali normal. Yah, normal dalam definisi yang baru dan sedikit lebih eksentrik. Kepanikan mereda, tetapi dorongan untuk menjahit kancing tetap ada, meskipun dalam bentuk yang lebih terkendali. Pagar-pagar rumah kini dihiasi pola kancing yang rumit. Pohon pisang di depan kantor kelurahan memiliki barisan kancing warna-warni di batangnya. Pak Slamet bahkan meluncurkan produk baru: "Tahu Sutra Berhias Kancing" (kancing hanya hiasan, tidak untuk dimakan, tertera jelas di kemasan). Kucing Pak Bejo kini menjadi selebriti lokal karena kemahirannya membuat mozaik kancing di dinding belakang rumahnya.
+
+Dan Budi Purnomo? Dia kembali ke garasinya, tidak kapok. Proyek terbarunya: "Mesin Penghilang Obsesi Kancing Spontan Bertenaga Karet Gelang Daur Ulang". Apakah akan berhasil? Siapa yang tahu. Tapi setidaknya, kali ini dia memastikan tidak membeli bahan baku dari penjual online yang foto profilnya adalah aksesori pakaian.
+
+---
+**Illustration:** "A quirky suburban street view where thick, grey-green fog smelling faintly of plastic buttons is just starting to dissipate. Residents, looking slightly dazed but content, are enthusiastically sewing colorful buttons onto bizarre objects: a fire hydrant, a bicycle wheel, a garden gnome. In the center, a man in a slightly charred lab coat sheepishly presents a bouquet made of buttons to a stern-looking woman holding a clipboard and a digital thermometer that reads 'BUTTONY'."

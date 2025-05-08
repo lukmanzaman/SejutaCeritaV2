@@ -1,0 +1,48 @@
+# Mesin Cetak Pemacu Adrenalin Kota
+
+## Pengantar yang Tidak Perlu tapi Tetap Ada
+
+Di sebuah sudut kota yang lebih terkenal karena jumlah lubang di jalannya daripada pencapaian arsitekturalnya, berdirilah sebuah bangunan yang memproklamirkan dirinya sebagai "Percetakan Kilat Kilau Kencana". Nama yang, harus diakui, terdengar seperti hasil rapat komite yang terlalu banyak minum kopi instan murah. Di dalam bangunan inilah nasib—atau lebih tepatnya, sistem kardiovaskular—seorang pria bernama Budi Santoso akan diuji hingga batasnya. Budi adalah seorang desainer grafis yang baru saja diterima bekerja, membawa serta portofolio yang lumayan mengesankan dan sebuah kondisi medis yang agak merepotkan: fobia akut terhadap bunyi keras yang tiba-tiba, terutama jika dibarengi gerakan tak terduga. Kondisi yang, ironisnya, akan sangat relevan di tempat kerja barunya.
+
+Percetakan Kilat Kilau Kencana adalah tempat di mana aroma tinta bersaing sengit dengan bau debu kertas purba. Tumpukan-tumpukan kertas menjulang seperti monolit-monolit peradaban yang terlupakan, dan suara mesin-mesin berdengung dengan ritme yang monoton, hampir meditatif. Hampir. Karena di tengah simfoni industri yang membosankan itu, ada satu anomali. Satu disonansi mekanis. Namanya "Si Guntur".
+
+## Mengenal Lebih Dekat Si Guntur (Dari Jarak Aman Sebaiknya)
+
+Si Guntur bukanlah nama panggilan sayang. Itu adalah deskripsi harfiah. Mesin cetak offset raksasa berwarna biru pudar ini memiliki kepribadian—jika mesin bisa dibilang punya kepribadian—yang sangat dramatis. Tanpa peringatan, tanpa pola yang bisa diprediksi, Si Guntur akan, pada interval yang sepenuhnya acak, mengeluarkan suara ledakan pneumatik yang memekakkan telinga, mirip suara tabrakan dua truk kontainer yang membawa muatan petasan, diikuti semburan beberapa lembar kertas kosong ke udara dengan kecepatan yang cukup untuk membuat seekor merpati mempertimbangkan kembali karirnya sebagai penerbang.
+
+Fenomena ini, menurut Pak Wawan, sang pemilik percetakan yang murah senyum dan lebih murah lagi dalam hal perawatan mesin, bukanlah disebabkan oleh entitas supernatural atau kutukan dari pesaing bisnis. Oh, tidak. Itu murni "fitur unik" akibat "optimalisasi biaya operasional". Terjemahan bebasnya: sebuah katup hidrolik penting sudah aus bertahun-tahun lalu dan Pak Wawan memutuskan bahwa menggantinya "belum menjadi prioritas strategis". Para teknisi yang pernah mencoba memperbaikinya hanya mengangkat bahu, bergumam tentang "kompleksitas inheren sistem lawas", dan menaikkan tarif per jam mereka.
+
+## Hari-Hari Penuh Kewaspadaan Budi
+
+Bagi Budi, bekerja di Percetakan Kilat Kilau Kencana adalah seperti mencoba merakit miniatur kapal layar di tengah medan perang. Meja kerjanya, sialnya, ditempatkan strategis dalam radius ledakan efektif Si Guntur. Setiap hari adalah serangkaian lompatan kecil yang tak disengaja, detak jantung yang melompat-lompat liar, dan usaha sia-sia untuk terlihat profesional saat tubuhnya secara refleks mencoba meringkuk di bawah meja.
+
+Rekan-rekan kerjanya, makhluk-makhluk yang telah beradaptasi dengan lingkungan kerja unik ini, memperlakukan ledakan Si Guntur seperti orang London memperlakukan hujan: sesuatu yang tak terhindarkan dan paling baik diabaikan. Ada Bu Retno, kepala bagian penjilidan yang berkomunikasi utamanya melalui helaan napas panjang dan tatapan penuh makna pada kalender dinding. Ada juga Mas Joko, operator mesin potong yang memiliki koleksi plester luka terbanyak di belahan bumi selatan dan teori konspirasi bahwa Si Guntur sebenarnya adalah portal mini ke dimensi lain yang kadang-kadang bersendawa.
+
+Mereka menawarkan Budi "saran adaptasi" yang tingkat kegunaannya bervariasi dari "nol" hingga "berpotensi membahayakan". Bu Retno menyarankan Budi untuk selalu memegang cangkir teh panas, dengan alasan bahwa rasa sakit akibat tumpahan akan mengalihkan perhatian dari kejutan suara. Mas Joko merekomendasikan memakai topi aluminium foil, bukan untuk menahan suara, tapi untuk "menjaga agar ide-ide bagus tidak ikut terlontar keluar saat terkejut". Budi mencoba memakai headphone peredam bising, namun ini mengakibatkan dia melewatkan tiga instruksi penting dari Pak Wawan dan hampir mencetak 500 undangan pernikahan dengan gambar kucing memakai mahkota.
+
+Budi, dalam narasinya sendiri yang mungkin sedikit dibumbui oleh adrenalin konstan, menggambarkan Si Guntur bukan sebagai mesin, tapi sebagai predator mekanis yang mengintai, menunggu momen lengahnya untuk menerkam dengan teror sonik. Dia mulai melihat pola di tempat yang tidak ada, mencatat waktu antar ledakan dengan harapan menemukan algoritma tersembunyi, sebuah usaha yang sama ilmiahnya dengan mencoba memprediksi cuaca dengan melempar dadu.
+
+## Proyek Pamflet Festival Ketakutan dan Tuas Misterius
+
+Ironi kosmik, atau mungkin hanya jadwal produksi yang kebetulan, membawa sebuah proyek besar ke Percetakan Kilat Kilau Kencana: pencetakan dua puluh ribu pamflet untuk "Pekan Raya Kejutan dan Kengerian Kota Tahunan". Sebuah acara yang merayakan segala sesuatu yang membuat orang melompat dari kursi mereka. Dan mesin mana yang ditugaskan untuk pekerjaan ini? Tentu saja, Si Guntur. Karena, menurut Pak Wawan, "mesin ini punya *soul* yang pas untuk proyek ini".
+
+Budi, sebagai desainer pamflet tersebut, mau tak mau harus mengawasi proses cetak awal untuk memastikan warna dan kualitas sesuai standar. Ini berarti menghabiskan waktu berkualitas, sangat dekat, dengan sumber fobia terbesarnya. Tingkat kecemasannya mencapai level yang biasanya hanya dialami oleh orang yang baru sadar meninggalkan dompet di taksi yang sudah melaju pergi.
+
+Saat itulah, di tengah siklus antara antisipasi tegang dan ledakan yang memicu lompatan, Budi mulai curiga. Frekuensi "kejutan" Si Guntur tampak meningkat drastis. Mungkinkah sabotase? Atau mungkin Mas Joko benar tentang portal dimensi? Dia mulai mengamati mesin itu dengan intensitas seorang detektif yang menyelidiki pembunuhan di rumah bangsawan, mencari petunjuk, anomali, apa saja. Matanya tertuju pada sebuah panel samping yang sedikit longgar, sesuatu yang biasanya dia abaikan. Didorong oleh campuran antara keputusasaan dan rasa ingin tahu, dia menyentuh panel itu. Panel itu terbuka sedikit, memperlihatkan... sebuah tuas kecil berwarna merah kusam yang tampak sangat tidak pada tempatnya, terhubung ke selang udara tipis yang jelas merupakan tambahan darurat.
+
+Tanpa pikir panjang, hanya didorong oleh insting untuk *melakukan sesuatu*, Budi menyenggol tuas itu. Terdengar desisan udara, lalu *KLANG!* Si Guntur meledak lagi, tapi kali ini... berbeda. Lebih cepat dari biasanya. Budi menyenggolnya lagi ke arah lain. Hening. Dia menunggu. Satu menit. Dua menit. Lima menit. Tidak ada ledakan. Dia menyenggol tuas itu sedikit. *KLANG!*
+
+Sebuah bola lampu imajiner, yang ditenagai oleh adrenalin murni, menyala di atas kepala Budi. Tuas ini! Inilah dia! Ini bukan katup utama yang rusak. Ini adalah bypass darurat, sebuah solusi tambal sulam murahan yang dipasang entah kapan oleh entah siapa, yang mengatur pelepasan tekanan udara secara tidak stabil. Sumber dari semua teror sonik acak itu adalah sebuah tuas merah kecil yang tersembunyi! Ini bukan fitur, bukan kutukan, bukan portal dimensi. Ini hanyalah contoh sempurna dari pepatah "ada harga, ada rupa".
+
+## Sang Konduktor Dentuman dan Akhir yang Bising Tapi Teratur
+
+Dalam momen pencerahan yang absurd, Budi menyadari sesuatu yang lebih gila lagi: dia bisa *mengendalikan* ledakan Si Guntur. Dengan sedikit latihan (dan beberapa lompatan lagi), dia menemukan ritme. Jika tuas ditarik setiap tujuh belas menit sekali, ledakannya akan terjadi tepat pada menit kedelapan belas. Teratur. Bisa diprediksi. Membosankan.
+
+Dia mulai "mengonduktori" Si Guntur, mengatur ledakannya agar terjadi pada interval yang tetap. Pekerjaan mencetak pamflet Festival Ketakutan berjalan lancar, meskipun kini diiringi dentuman terjadwal setiap delapan belas menit. Budi merasa sedikit lebih tenang, jantungnya tidak lagi mencoba melarikan diri dari rongga dadanya.
+
+Namun, ironi lain muncul. Rekan-rekan kerjanya mulai merasa *aneh*. Ledakan Si Guntur yang teratur terasa... salah. "Kok jadi sepi ya?" keluh Bu Retno sambil menghela napas lebih panjang dari biasanya. "Nggak ada gregetnya," tambah Mas Joko, melepas topi aluminium foilnya dengan kecewa. Pak Wawan bahkan berkomentar bahwa kopi paginya terasa "kurang nendang" tanpa elemen kejutan sporadis dari Si Guntur. Rupanya, mereka semua secara tidak sadar telah menjadi pecandu adrenalin tingkat rendah yang dipasok oleh mesin cetak tua yang rewel itu.
+
+Budi Santoso, sang desainer grafis, kini memiliki tanggung jawab ganda yang tidak pernah tercantum dalam kontrak kerjanya: memastikan kualitas cetak dan mengatur jadwal dentuman mesin pemicu fobia. Dia masih sedikit melompat setiap delapan belas menit, tapi sekarang lebih karena kebiasaan, bukan karena teror murni. Percetakan Kilat Kilau Kencana terus beroperasi, sedikit lebih tenang, sedikit lebih teratur, namun tetap mempertahankan reputasinya sebagai tempat kerja paling mengejutkan di kota, kini dengan jadwal yang bisa diprediksi. Pamflet Festival Ketakutan menjadi hit besar, dipuji karena "desainnya yang benar-benar meledak-ledak". Sebuah pujian yang, tanpa mereka sadari, sangat harfiah.
+
+---
+**Illustration:** "A frantic graphic designer wearing noise-canceling headphones and a tinfoil hat, nervously conducting a giant, old, blue printing press named 'Si Guntur' with a small hidden red lever, as paper bursts out erratically but rhythmically. His colleagues, a bored-looking woman and a man with many bandages, watch with disappointment from a safe distance in the cluttered, ink-stained print shop."

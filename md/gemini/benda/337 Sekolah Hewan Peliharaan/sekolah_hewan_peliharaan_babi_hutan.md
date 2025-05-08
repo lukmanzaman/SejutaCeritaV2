@@ -1,0 +1,54 @@
+# Manual Etiket Hewan Beradab
+
+## Sebuah Pengantar Mengenai Keteraturan Fauna
+
+Hari dimulai seperti biasa di Akademi Fauna Berbudi Luhur "Harmoni", yang, jika Anda belum tahu (dan kemungkinan besar belum, karena brosur kami dicetak pada daun papirus organik yang hanya bisa dibaca di bawah sinar bulan purnama ketiga setiap kuartal), adalah institusi pendidikan terkemuka untuk hewan peliharaan dari kalangan atas. Saya, Reginald Sutisna, sebagai Kepala Sekolah yang berdedikasi—dan pemilik sepasang sepatu kulit imitasi terbaik di sisi timur sungai—selalu memulai hari dengan inspeksi menyeluruh. Karpet merah anti-cakar harus bebas dari helai bulu yang menyimpang, bantal sutra mini di setiap ruang kelas harus mengembang sempurna, dan air mancur di lobi yang berbentuk tulang emas (24 karat, tentu saja) harus mengalirkan air mineral pegunungan yang telah melalui lima tahap penyaringan. Semuanya, seperti biasa, dalam kondisi sempurna. Ketertiban adalah fondasi peradaban, bahkan jika peradaban tersebut melibatkan mengajari seekor anjing Pomeranian cara menggunakan tiga jenis garpu berbeda untuk hidangan ikan.
+
+Namun, pagi ini membawa sedikit riak pada permukaan danau ketenangan kami yang biasanya tak terganggu. Sebuah memo mendesak dari bagian administrasi (yang dikelola oleh Pak Capy, seekor Kapibara yang ketenangannya legendaris, mungkin karena dia menghabiskan sebagian besar waktunya setengah tertidur di bak rendam pribadinya) menginformasikan kedatangan seorang peserta didik baru di pertengahan semester. Hal ini saja sudah tidak biasa. Akademi Harmoni biasanya hanya menerima siswa baru pada awal tahun ajaran, setelah melalui proses seleksi ketat yang melibatkan tes IQ hewan, pemeriksaan silsilah keluarga (minimal lima generasi), dan penilaian kemampuan duduk diam selama lebih dari sepuluh menit. Nama siswa baru ini: Boris. Hanya Boris. Tidak ada gelar, tidak ada nama keluarga, tidak ada indikasi ras atau spesies. Agak... minimalis, pikir saya.
+
+## Kedatangan yang Tidak Terduga dan Sedikit Berlumpur
+
+Ketika aula penyambutan yang megah—dengan langit-langit berkubah yang dilukis dengan pemandangan surga anjing dan kucing—dipenuhi oleh para siswa yang berbaris rapi (para Pudel di barisan depan, Kucing Siam di tengah, Hamster di kursi khusus yang ditinggikan), pintu utama yang terbuat dari kayu ek padat terbuka dengan derit yang tidak elegan. Masuklah Boris.
+
+Keheningan yang turun di aula penyambutan begitu tebal, Anda bisa mengoleskannya pada roti panggang – jika saja roti panggang diizinkan di area bebas remah ini. Boris bukanlah seekor Labrador Retriever yang gagah atau Kucing Persia yang anggun. Boris adalah... seekor babi hutan. Besar. Berlumpur. Dengan sepasang taring kekuningan yang mencuat dari moncongnya seperti sepasang pisang bengkok yang mengancam. Dia berdiri di ambang pintu, mengendus udara dengan suara serak yang keras, matanya yang kecil dan manik-manik menatap kerumunan hewan peliharaan kelas atas dengan ekspresi yang sulit dibaca—mungkin antara kebingungan dan keinginan mendadak untuk menggali tanah mencari umbi-umbian. Beberapa anak anjing Chihuahua di barisan belakang mulai gemetar tak terkendali. Seekor Kucing Anggora pingsan, jatuh dengan anggun ke lantai berkarpet.
+
+Saya segera melangkah maju, senyum profesional terpasang di wajah saya (senyum yang telah saya latih di depan cermin selama berjam-jam). "Selamat datang di Akademi Harmoni, Tuan Boris!" seru saya dengan nada ceria yang dipaksakan. "Sungguh suatu kehormatan memiliki Anda bergabung dengan komunitas belajar kami yang dinamis dan, eh, beragam."
+
+Saya melirik ke arah para siswa yang membeku. "Anak-anak," lanjut saya, "mari kita sambut Tuan Boris. Kehadirannya adalah bukti nyata komitmen tak tergoyahkan Akademi Harmoni terhadap spektrum keanekaragaman hayati yang luas dan inklusif. Ini adalah bagian dari program percontohan 'Jangkauan Lintas Habitat' kami yang inovatif." Saya baru saja mengarang program itu di tempat, tapi kedengarannya cukup mengesankan, bukan? Beberapa guru mengangguk setuju, meskipun mata mereka masih terpaku pada taring Boris.
+
+## Tantangan Kurikulum dan Interpretasi Kreatif
+
+Boris, harus diakui, memberikan tantangan unik bagi kurikulum kami yang dirancang dengan cermat. Kelas pertama adalah Etiket Makan, diajarkan oleh Madame Fifi, seekor Poodle Toy dengan aksen Prancis yang kental dan obsesi pada serbet kain. Ketika dihadapkan pada satu set peralatan makan perak murni, Boris menatapnya sejenak, lalu mencoba memakan taplak meja berbahan linen Mesir. Madame Fifi menjerit kecil, matanya berputar ke belakang, dan ambruk ke bantal beludru terdekat. Saya mencatat dalam buku catatan saya: "Boris menunjukkan minat taktil yang kuat pada tekstil meja. Perlu eksplorasi lebih lanjut dalam pelajaran sensorik."
+
+Di kelas Seni Lukis Jari Kaki (diajarkan oleh Profesor Klepto, seekor rakun dengan bakat artistik dan kecenderungan untuk 'meminjam' perlengkapan seni), Boris menolak menggunakan cat air non-toksik yang disediakan. Sebaliknya, dia berlari keluar ke taman, kembali dengan lapisan lumpur tebal di kakinya, dan melanjutkan untuk menciptakan apa yang hanya bisa digambarkan sebagai 'karya instalasi tanah liat' di seluruh lantai studio. Profesor Klepto, bukannya marah, justru memujinya sebagai "ekspresi mentah yang berani menentang konvensi estetika borjuis." Saya mulai curiga beberapa staf kami mungkin terlalu liberal dalam interpretasi mereka.
+
+Gosip mulai menyebar lebih cepat daripada kutu di musim panas. Profesor Hootenberg, Burung Hantu bijak pengajar Sejarah Spesies, berspekulasi bahwa Boris mungkin adalah keturunan terakhir dari garis bangsawan babi hutan Prusia yang legendaris, yang melarikan diri dari revolusi dengan menyamar sebagai hewan biasa. Kawanan Semut pekerja yang bertugas sebagai tim kebersihan (dan sumber informasi tidak resmi yang paling efisien di akademi) menyebarkan teori bahwa Boris adalah agen rahasia yang dikirim oleh pemerintah untuk menguji ketahanan infrastruktur sekolah terhadap 'elemen alam liar'. Ini adalah umpan palsu yang cukup menarik, dan saya membiarkannya beredar untuk sementara waktu; sedikit misteri baik untuk menjaga semangat sekolah tetap tinggi.
+
+## Penyelidikan Administrasi dan Secangkir Minuman Berkafein
+
+Namun, sebagai kepala sekolah yang bertanggung jawab, saya merasa perlu untuk sampai ke dasar 'anomali administratif' ini. Saya menjadwalkan pertemuan dengan Pak Capy di kantornya (yang lebih mirip spa pribadi). Setelah lima belas menit menatapnya mengunyah batang seledri dengan gerakan lambat yang menyiksa, saya berhasil mendapatkan berkas pendaftaran Boris. Isinya sangat minim: nama "Boris", spesies "Lain-lain (Menarik)", dan tanda tangan berupa... cap cakar kecil yang agak tidak rata. Tidak ada informasi wali, tidak ada riwayat kesehatan, tidak ada apa-apa. Hanya cap cakar.
+
+Saat itulah saya melihat detail kecil di sudut formulir: noda samar berwarna cokelat muda dengan aroma samar kopi dan buih susu. *Puppuccino*. Hanya ada satu siswa di akademi ini yang memiliki kecanduan *puppuccino* yang terdokumentasi dengan baik.
+
+Saya segera menuju suite mewah di lantai atas tempat Princess Fluffybutt III, seekor Chihuahua dengan pita merah muda yang lebih besar dari kepalanya, sedang menjalani sesi perawatan kuku. Ketika saya menunjukkan formulir pendaftaran Boris, Princess mulai gemetar hebat, hampir menjatuhkan mangkuk *puppuccino*-nya.
+
+"Oh, Pak Reginald," cicitnya dengan suara gemetar, "Saya... saya bisa jelaskan."
+
+## Pengungkapan yang Mengubah Segalanya (Sedikit)
+
+Dan dia pun menjelaskan. Ternyata, saat berlibur di vila keluarganya di pegunungan terpencil, Princess bertemu dengan Boris di tepi hutan. Boris, menurut Princess, tampak "sangat kesepian dan kurang beruntung." Merasa iba (dan mungkin sedikit terpengaruh oleh dosis kafein yang tinggi), Princess memutuskan untuk 'mengadopsi' Boris secara diam-diam dan memberinya kesempatan untuk "mengalami kehidupan yang lebih beradab." Dia mengisi formulir pendaftaran dengan cakarnya yang gemetaran setelah menenggak tiga *puppuccino* berturut-turut, itulah sebabnya tulisannya tidak terbaca dan dia secara tidak sengaja mencapnya alih-alih menandatanganinya. Nama 'Boris' dipilih karena terdengar "tangguh dan eksotis," seperti karakter dalam salah satu opera sabun anjing favoritnya. Dia mengira babi hutan pada dasarnya adalah anjing besar yang belum disisir.
+
+Informasi baru ini mengubah seluruh konteks. Boris bukan anomali administratif, bukan agen rahasia, bukan bangsawan yang hilang. Dia adalah proyek filantropi pribadi yang agak salah arah dari seekor Chihuahua kaya raya yang baik hati namun naif.
+
+Alih-alih merasa ngeri atau marah, saya merasakan gelombang inspirasi. Ini bukan skandal! Ini adalah kisah yang mengharukan tentang kepedulian lintas spesies! Ini adalah studi kasus tentang dampak positif pendidikan inklusif!
+
+## Masa Depan yang Berakar Kuat (Secara Harfiah)
+
+Saya segera mengumumkan kepada staf dan siswa bahwa kehadiran Boris adalah bagian dari "Inisiatif Kemitraan Habitat" yang baru diluncurkan, disponsori oleh 'donatur anonim' (saya mengedipkan mata ke arah Princess, yang tersipu malu di balik pitanya). Boris, jauh dari dikeluarkan, justru diterima sepenuhnya.
+
+Tentu saja, penyesuaian perlu dilakukan. Kelas etiket diganti dengan 'Workshop Eksplorasi Tekstur Makanan Alternatif'. Kelas seni sekarang mencakup modul 'Seni Tanah dan Lumpur'. Dan Boris diberi gelar kehormatan sebagai 'Konsultan Keamanan Alam dan Penataan Lanskap', yang pada dasarnya memberinya izin resmi untuk menggali lubang di taman sekolah selama dia tidak memakan tanaman hias pemenang penghargaan.
+
+Hari ini, saat saya menulis laporan evaluasi tengah semester, saya melihat ke luar jendela kantor saya. Boris sedang 'berkonsultasi' dengan petak bunga mawar, dengan antusias menggali apa yang tampaknya menjadi sistem terowongan bawah tanah yang rumit. Beberapa anjing kecil mengawasinya dengan campuran rasa takut dan kagum. Mungkin ini memang sedikit tidak konvensional. Tapi siapa bilang peradaban tidak bisa memiliki sedikit lumpur dan taring? Laporan saya akan sangat positif. Akademi Harmoni, sekali lagi, membuktikan dirinya sebagai yang terdepan dalam inovasi pendidikan fauna.
+
+---
+**Illustration:** "A large, muddy wild boar wearing a tiny, askew school uniform bow tie, sitting awkwardly at a fancy dining table in a classroom full of pristine poodles and persian cats during an etiquette lesson. The boar is attempting to eat the tablecloth while the poodle instructor faints dramatically onto a velvet cushion. The scene is rendered in a whimsical, slightly chaotic cartoon style with exaggerated expressions on the animals' faces."

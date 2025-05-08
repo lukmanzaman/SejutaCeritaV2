@@ -1,0 +1,90 @@
+# Perlombaan Gincu Mengubah Takdir Kecamatan
+
+Di Kota Kembang Sepatu, sebuah metropolis yang terkenal bukan karena baja atau teknologi, melainkan obsesi kolektifnya terhadap kembang sepatu dan kompetisi kecantikan yang sedikit melenceng dari norma, sedang berlangsung acara tahunan paling ditunggu: Pemilihan Ratu Mekar Semesta tingkat Kecamatan Tunas Harapan. Acara ini bukanlah kontes kecantikan biasa; ini adalah arena di mana kosmetik bukan sekadar alat rias, tapi artefak berkekuatan absurd, dan konsep "bayar untuk menang" diterjemahkan menjadi pembelian produk-produk ajaib yang harganya bisa menyaingi anggaran belanja tahunan sebuah negara kecil.
+
+## Bab Satu: Ambisi di Tengah Kelopak Layu
+
+Lilis Pelangi, seorang gadis dengan optimisme yang lebih cerah dari cat tembok warna stabilo, berdiri di depan cermin retak di kamarnya yang beraroma melati dan sedikit sangit dari setrikaan tetangga sebelah. Cermin itu memantulkan tekad di matanya, juga poster grup musik K-Pop lawas "Lima Arah" yang ditempel terbalik. Lilis berambisi memenangkan gelar Ratu Mekar Semesta tahun ini. Bukan karena mahkotanya yang terbuat dari tutup botol limun daur ulang berlapis emas imitasi, atau hadiah utamanya berupa voucher belanja sembako senilai gaji pokok pegawai negeri golongan rendah. Tidak, Lilis mengincarnya karena pemenang akan mendapatkan hak eksklusif untuk menamai ulang gang di depan rumahnya. Saat ini gang tersebut bernama "Gang Buntu V No. 7B Revisi II", sebuah nama yang menurut Lilis kurang puitis dan sering membuat kurir paket tersesat dalam labirin eksistensial ringan.
+
+Masalahnya, Lilis adalah representasi hidup dari istilah "modal dengkul"—secara harfiah, kadang-kadang lututnya memang dijadikan modal untuk menahan pintu agar tidak tertutup angin. Di dunia Ratu Mekar Semesta, di mana kontestan lain berbekal "Serum Pencerah Aura Instan" seharga motor bebek baru atau "Maskara Anti-Gravitasi Bulu Mata" yang teknologinya dicurigai dipinjam dari program luar angkasa yang dibatalkan, Lilis hanya punya seperangkat kosmetik warisan nenek buyutnya. Bedak dingin cap Nyonya Meneer yang sudah melewati tanggal kedaluwarsa beberapa windu lalu, lipstik merah saga yang warnanya terlalu berani untuk dipakai ke warung tapi terlalu pucat untuk panggung, dan sebuah item misterius: tabung kecil berisi pemerah pipi bernama "Rouge Rona Senja", dengan deskripsi samar "Memberikan rona alami seperti langit sore... atau bebek panggang yang baru matang."
+
+Di sisi lain arena kompetisi, berdiri Ratna Berlian Emas Permata Intan XII (nama belakangnya memang sepanjang itu, warisan dari leluhur yang gemar mengoleksi batu mulia dan akta kelahiran), pewaris tunggal perusahaan "Estetika Prima Sejahtera Abadi Selamanya"—produsen kosmetik paling *wah* dan paling *mahal* se-Kota Kembang Sepatu. Ratna tidak berjalan, ia melayang sekitar dua senti di atas tanah berkat "Sol Sepatu Anti-Bumi" edisi terbatas. Kulitnya bersinar lembut, bukan karena kesehatan, tapi karena lapisan tipis "Foundation Debu Bintang Fajar" yang menjanjikan tampilan "seperti baru menetas dari telur kosmik". Ratna adalah definisi berjalan dari "pay to win". Setiap pori-porinya seolah berteriak, "Anggaran riset dan pengembangan kami lebih besar dari PDB negara Anda!"
+
+## Bab Dua: Ronde Pertama - Senyum Seribu Watt (dan Satu Korsleting)
+
+Ronde pertama bertajuk "Senyum Memikat Semesta". Para kontestan harus menampilkan senyum terbaik mereka yang dinilai berdasarkan tiga kriteria absurd: keikhlasan (diukur dengan alat pendeteksi kebohongan yang dimodifikasi dari mainan anak-anak), daya pikat (diukur dari jumlah serangga malam yang tertarik mendekat dalam radius lima meter), dan ketahanan terhadap angin puting beliung mini buatan panitia.
+
+Ratna maju pertama. Dengan sekali kedip—bulu matanya yang lentik berkat "Maskara Anti-Gravitasi"—ia mengaktifkan "Lip Gloss Senyum Permanen Plus Efek Kilau Aurora Borealis". Bibirnya merekah membentuk senyuman sempurna yang memancarkan cahaya lembut kehijauan dan keunguan. Alat pendeteksi kebohongan berbunyi merdu, menandakan keikhlasan tingkat "malaikat baru gajian". Kupu-kupu malam dan beberapa kunang-kunang tersesat langsung mengerubunginya seperti penggemar fanatik. Bahkan angin puting beliung mini tampak ragu-ragu menerpanya, seolah terpesona. Skornya nyaris sempurna.
+
+Giliran Lilis. Ia menarik napas dalam-dalam, mencoba mengingat nasihat neneknya: "Senyum itu gratis, Nduk, tapi pastikan gigimu sudah disikat." Ia mengoleskan lipstik merah saga warisannya. Warnanya memang agak aneh, tapi Lilis menambahkan sedikit *glitter* dari kartu ucapan bekas. Ia tersenyum lebar. Alat pendeteksi kebohongan mengeluarkan bunyi "klunting" ragu, seperti koin jatuh di kaleng kosong. Beberapa nyamuk mendekat, mungkin tertarik aroma *glitter* atau memang jadwalnya makan malam. Saat angin puting beliung mini diaktifkan, Lilis hanya bisa memejamkan mata dan berharap yang terbaik. Hasilnya? Lipstiknya sedikit luntur ke dagu, memberikan efek seperti baru saja makan stroberi dengan kurang anggun. Skornya? Cukup untuk tidak tereliminasi, tapi jauh di bawah Ratna.
+
+Di sela-sela ronde, Lilis merogoh kantongnya dan menemukan tabung kecil "Rouge Rona Senja". Iseng, ia mengoleskannya sedikit di pipi. Warnanya memang aneh, campuran oranye dan merah muda pucat. Tidak terjadi apa-apa. "Yah, setidaknya tidak membuatku bersin," gumam Lilis kecewa. Namun, tanpa ia sadari, seekor merpati yang bertengger di atap panggung tiba-tiba menoleh, memiringkan kepalanya, seolah baru mendengar panggilan jiwa.
+
+## Bab Tiga: Ronde Kedua - Pidato Bertema "Harmoni Alam Semesta dan Pentingnya Diskon Tengah Malam"
+
+Ronde kedua menguji kemampuan verbal dan filosofis para kontestan. Mereka harus berpidato selama tiga menit tentang tema yang ditentukan juri secara acak dengan memutar "Roda Nasib Kecantikan" (sebenarnya roda bekas gerobak bakso yang dicat ulang). Kali ini, tema yang terpilih adalah "Harmoni Alam Semesta dan Pentingnya Diskon Tengah Malam".
+
+Ratna, dibantu oleh "Earpiece Pembisik Kata-Kata Bijak" (produk premium lain dari Estetika Prima Sejahtera Abadi Selamanya yang terhubung langsung ke tim penulis naskah profesional), menyampaikan pidato yang begitu mengalir dan puitis. Ia menganalogikan rotasi planet dengan siklus promo *flash sale*, menyamakan ledakan supernova dengan euforia mendapatkan potongan harga 90%, dan menutupnya dengan kalimat, "Sesungguhnya, mencari diskon adalah bentuk meditasi urban untuk mencapai keselarasan kosmik." Para juri menitikkan air mata haru, terutama juri ketiga, Pak Broto, yang memang terkenal sentimentil setelah minum es teh manis terlalu banyak.
+
+Lilis, tanpa *earpiece* atau tim penulis, merasa sedikit panik. Ia melihat ke arah penonton, mencari inspirasi. Matanya menangkap sekelompok merpati yang kini berkumpul di dekat panggung, semuanya menatap Lilis dengan intensitas yang agak ganjil. Tiba-tiba, sebuah ide absurd muncul di benaknya.
+
+"Para juri yang terhormat, hadirin sekalian, dan teman-teman merpati yang saya cintai," Lilis memulai pidatonya, suaranya sedikit bergetar. "Harmoni alam semesta itu seperti... seperti menunggu diskon ongkos kirim saat belanja online. Kita tahu ia ada, kita merindukannya, tapi kadang ia datang terlambat atau dengan syarat dan ketentuan yang membingungkan." Penonton terdiam, mencoba mencerna analogi tersebut.
+
+"Alam semesta ini," lanjut Lilis, menunjuk langit malam yang mulai berbintang (dan beberapa lampu sorot panggung), "penuh keseimbangan. Ada siang, ada malam. Ada harga normal, ada harga coret. Diskon tengah malam adalah pengingat bahwa bahkan dalam kegelapan finansial, selalu ada harapan potongan harga."
+
+Ia kemudian berbicara tentang bagaimana burung-burung di pagi hari berkicau harmonis, mirip dengan notifikasi aplikasi belanja yang serempak mengumumkan promo baru. Bagaimana siklus air mengingatkannya pada siklus gajian dan pengeluaran. Pidatonya melompat-lompat dari filosofi kosmik ke keluhan sehari-hari tentang biaya hidup, tapi entah bagaimana, terasa jujur dan... menghibur.
+
+Anehnya, setiap kali Lilis menyebut kata "diskon" atau "potongan harga", kelompok merpati di dekat panggung serempak mengangguk-anggukkan kepala. Salah satu juri, Ibu Siska—seorang ahli feng shui kecantikan—mencatat fenomena ini di buku catatannya dengan ekspresi serius. "Sinkronisitas antara kontestan dan fauna urban," gumamnya. "Energi Chi yang menarik."
+
+Pidato Lilis tidak sehalus Ratna, tapi mendapatkan tepuk tangan meriah, sebagian karena penonton merasa terhubung dengan keluhannya tentang harga-harga, sebagian lagi karena pertunjukan merpati yang mengangguk itu cukup unik. Skor Lilis naik tipis, masih di bawah Ratna, tapi ia mulai menarik perhatian.
+
+## Bab Empat: Misteri Rouge Rona Senja dan Invasi Bebek Karet
+
+Menjelang ronde ketiga, "Peragaan Busana Bertema Flora dan Fauna Lokal yang Terancam Punah (Tapi Tetap Modis)", Lilis mencoba memahami efek sebenarnya dari "Rouge Rona Senja". Ia mengoleskannya lagi, kali ini sedikit lebih tebal. Pipi kanannya kini berwarna jingga seperti matahari terbenam di pantai Anyer, sementara pipi kirinya lebih mirip warna salmon asap.
+
+Tiba-tiba, seekor kucing belang tiga melompat ke pangkuannya, mendengkur keras. Lalu, seekor capung hinggap di hidungnya. Di luar jendela, Lilis bisa mendengar suara riuh rendah. Ketika ia menjenguk, ia melihat pemandangan sureal: lusinan merpati kini berbaris rapi di depan pintu kamarnya, beberapa membawa ranting kecil, yang lain membawa tutup botol bekas. Seekor bahkan mencoba memberikan kerikil kecil.
+
+"Oh," bisik Lilis, "Jadi ini efeknya? Menjadikanku Ratu Fauna Urban tak diundang?"
+
+Di panggung, Ratna memukau semua orang dengan gaun yang terbuat dari serat optik bercahaya yang dapat berubah warna meniru kulit bunglon, lengkap dengan aksesori berupa miniatur orangutan dari emas putih bertatahkan berlian yang bisa melambai secara mekanis. Gaun itu adalah produk terbaru Estetika Prima Sejahtera Abadi Selamanya, "Gaun Kamuflase Sosialita", dengan harga yang cukup untuk membeli sebuah pulau kecil (yang tidak terancam punah).
+
+Lilis, dengan anggaran terbatas, muncul mengenakan gaun yang ia jahit sendiri dari sprei motif bunga lawas dan tirai kamar mandi bergambar bebek karet. Untuk tema fauna, ia menempelkan beberapa bebek karet asli di bahu dan pinggangnya. Penampilannya mengundang tawa kecil, tapi Lilis berjalan dengan percaya diri yang aneh.
+
+Saat ia mencapai ujung panggung dan berpose, efek "Rouge Rona Senja" mencapai puncaknya. Merpati-merpati yang tadi berkumpul kini terbang membentuk formasi V di atas panggung, menjatuhkan kelopak bunga (yang entah mereka dapat dari mana) ke arah Lilis. Lebih aneh lagi, bebek-bebek karet di gaunnya tiba-tiba mulai bergetar dan mengeluarkan bunyi "kwek-kwek" serempak. Salah satu bebek bahkan terlepas dan memantul-mantul di depan meja juri sebelum mendarat tepat di gelas es teh Pak Broto, menyebabkan cipratan kecil.
+
+Para juri terperangah. Pak Broto, bukannya marah, malah tertawa terbahak-bahak. Ibu Siska mencatat lagi, "Manifestasi energi air melalui totem bebek. Sangat auspisius." Juri pertama, seorang pensiunan guru fisika yang percaya pada penjelasan logis untuk segalanya, tampak bingung dan memeriksa kabel mikrofonnya, curiga ada gangguan frekuensi.
+
+Skor Lilis melonjak drastis. Bukan karena gaunnya, tapi karena "faktor X"—yang dalam kasus ini adalah kombinasi merpati penari latar dan bebek karet pemberontak. Ratna terlihat kesal. Kilau "Foundation Debu Bintang Fajar"-nya tampak sedikit meredup.
+
+## Bab Lima: Ronde Final - Bakat Istimewa dan Sabotase Kosmetik
+
+Ronde final adalah unjuk bakat. Ratna, tentu saja, sudah siap. Ia mengumumkan akan menampilkan "Seni Melipat Ruang dan Waktu Menggunakan Bedak Tabur". Dengan bantuan "Kuas Kaligrafi Dimensi Keempat" (jangan tanya cara kerjanya), ia mulai menebarkan bedak berkilauan ke udara. Bedak itu membentuk pola-pola geometris kompleks yang tampak melengkungkan udara di sekitarnya. Penonton menahan napas. Ratna berjanji akan memindahkan vas bunga di meja juri ke sisi lain panggung tanpa menyentuhnya.
+
+Ia mengayunkan kuasnya dengan gerakan dramatis. Ada kilatan cahaya, suara *wussh* pelan, dan... tidak terjadi apa-apa. Vas bunga tetap di tempatnya. Malah, rambut Pak Broto yang tadinya klimis rapi, tiba-tiba berdiri tegak seperti baru tersengat listrik statis tingkat tinggi. Bedak itu tampaknya sedikit salah kalibrasi. Ratna mencoba lagi, kali ini lebih keras. Hasilnya? Lampu sorot di atas panggung berkedip-kedip, dan dari pengeras suara terdengar lagu dangdut lawas secara acak selama tiga detik sebelum mati lagi. "Maaf, gangguan teknis minor," ujar Ratna dengan senyum kaku, sementara tim teknis Estetika Prima Sejahtera Abadi Selamanya di belakang panggung terlihat panik.
+
+Giliran Lilis. Apa bakatnya? Ia tidak bisa melipat ruang waktu, tidak bisa menyanyi seperti diva, tidak bisa menari balet. Ia hanya bisa... membuat onde-onde. Tapi ia punya rencana lain. Mengandalkan kekuatan penuh "Rouge Rona Senja", ia mengumumkan bakatnya: "Orkestra Fauna Urban".
+
+Ia mengoleskan sisa rouge terakhir di kedua pipinya hingga berpendar seperti lampu neon rusak. Lalu, ia mulai bersiul—nada sederhana yang ia pelajari dari tukang parkir di depan kompleks. Seketika, keajaiban (atau kekacauan, tergantung sudut pandang) terjadi.
+
+Merpati-merpati yang setia menunggu langsung terbang masuk ke panggung, berbaris membentuk kor. Kucing-kucing liar dari gang sebelah melompat ke atas panggung, duduk rapi dan mulai mengeong dengan interval teratur. Beberapa cicak di dinding mulai berdecak serempak. Bahkan kawanan semut yang sedang berbaris di tepi panggung tampak mengubah arah, membentuk pola spiral yang aneh. Puncaknya, seekor anjing kampung berukuran sedang masuk dengan santai, membawa koran bekas di mulutnya, lalu meletakkannya di kaki Lilis dan menyalak tiga kali dengan nada yang terdengar seperti akor minor.
+
+Itu adalah simfoni kekacauan yang paling harmonis yang pernah didengar Kota Kembang Sepatu. Penonton terpukau, terhibur, dan sedikit bingung. Para juri tidak tahu harus menilai apa. Apakah ini seni? Apakah ini pengendalian hama tingkat lanjut?
+
+Ratna, melihat kemenangannya terancam oleh pasukan hewan liar Lilis, memutuskan untuk menggunakan senjata pamungkasnya: "Parfum Pemikat Universal" yang menurut brosurnya bisa "membuat siapa saja, dari amoeba hingga alien Zeta Reticuli, jatuh cinta pada pemakainya". Ia menyemprotkannya banyak-banyak ke udara.
+
+Awalnya berhasil. Para juri tiba-tiba menatap Ratna dengan tatapan kagum yang berlebihan. Penonton mulai bertepuk tangan tanpa alasan jelas. Tapi parfum itu terlalu kuat. Efeknya tidak hanya mengenai manusia. Merpati-merpati mulai terbang mendekati Ratna, mencoba hinggap di kepalanya. Kucing-kucing mulai menggesekkan badan ke kakinya yang melayang. Anjing kampung tadi mulai menggonggong penuh kasih sayang pada sepatu anti-gravitasinya. Bahkan cicak-cicak di dinding tampak merayap turun, menuju Ratna.
+
+Situasi menjadi kacau. Ratna, yang alergi bulu merpati dan takut pada anjing, mulai berteriak panik. Sepatu anti-gravitasinya korslet karena terlalu banyak digesek kucing, membuatnya jatuh terjerembap (sekitar dua senti, tapi tetap saja memalukan). Parfum itu malah menjadi bumerang.
+
+## Bab Enam: Penobatan yang Tidak Terduga dan Gang Bernama Baru
+
+Di tengah kekacauan itu, Lilis tetap tenang. Ia memberi isyarat terakhir pada "orkestra"-nya. Merpati-merpati terbang membentuk tulisan "LILIS JUARA" di udara (meskipun huruf 'S' terakhir agak miring), kucing-kucing mengeong serempak nada kemenangan (yang terdengar seperti kucing terjepit pintu), dan anjing kampung melolong panjang.
+
+Para juri, setelah pulih dari efek parfum dan kekagetan, berunding singkat. Keputusannya bulat. Meskipun penampilan Ratna didukung teknologi kosmetik canggih senilai triliunan rupiah (dalam mata uang Zimbabwe), Lilis Pelangi, dengan modal rouge kedaluwarsa dan pasukan hewan liar, dinobatkan sebagai Ratu Mekar Semesta Kecamatan Tunas Harapan yang baru.
+
+Mahkota tutup botol limun disematkan di kepalanya. Voucher sembako diserahkan. Tapi yang paling penting, Lilis mendapatkan hak untuk menamai ulang gangnya. Ratna, dengan gaun serat optik yang kini kusut dan sedikit berbau parfum universal yang gagal, dihibur oleh timnya yang menjanjikan produk baru: "Krim Penghilang Kenangan Memalukan".
+
+Seminggu kemudian, plang nama baru terpasang di ujung gang rumah Lilis. Bukan nama puitis seperti "Gang Seribu Bunga" atau "Jalan Kenangan Indah". Tidak. Sesuai dengan selera humor absurdnya dan pengalamannya di kompetisi, Lilis menamainya: "Gang Kemenangan Berkat Merpati dan Diskon Ongkir". Para kurir paket masih sering tersesat, tapi setidaknya sekarang mereka tersesat dengan senyuman geli di wajah mereka. Lilis, sang Ratu Mekar Semesta, membuktikan bahwa terkadang, kemenangan tidak dibeli dengan uang, tapi dengan keberanian menjadi aneh dan sedikit bantuan dari fauna urban yang ternyata punya selera humor juga. Dan Rouge Rona Senja? Tabung kecil itu kini disimpan Lilis sebagai kenang-kenangan, sesekali ia pakai jika ingin mengobrol dengan kucing tetangga atau meminta merpati membelikan gorengan. Karena di Kota Kembang Sepatu, logika memang seringkali mengambil cuti panjang.
+
+---
+**Illustration:** "A slightly chaotic Indonesian beauty pageant stage. In the center, Lilis Pelangi, wearing a homemade dress decorated with rubber ducks, smiles awkwardly while holding a trophy made of recycled bottle caps. She has bright, mismatched orange and pink blush ('Rouge Rona Senja') on her cheeks. Around her, a bizarre scene unfolds: pigeons fly in a V formation overhead dropping flower petals, cats sit attentively on the stage, a small dog proudly holds a newspaper, and rubber ducks on her dress seem to vibrate. In the background, the rival Ratna Berlian Emas Permata Intan XII is comically swarmed by adoring animals, her high-tech anti-gravity shoes sparking slightly, looking utterly panicked amidst her failed 'universal charm' attempt."

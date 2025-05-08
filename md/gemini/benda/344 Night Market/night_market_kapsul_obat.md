@@ -1,0 +1,46 @@
+# Perburuan Kapsul Tawa di Pasar Kaget
+
+## Sebuah Eksistensi Bernama Budi dan Misteri Angka 17
+
+Budi Santoso menjalani hidup yang, jika digambarkan sebagai warna, mungkin akan menjadi warna krem pucat yang agak membosankan. Bukan abu-abu yang misterius atau beige yang elegan, tapi krem pucat. Sehari-hari, ia adalah Roda Gigi Kecil Bernomor 3B di Divisi Akunting PT Logam Lentur Jaya, produsen penjepit kertas yang mengklaim produknya "98% anti karat, 2% mungkin sedikit berkarat jika direndam air laut selama setahun". Pekerjaan utamanya adalah memastikan bahwa setiap penjepit kertas terhitung dengan benar, sebuah tugas yang ironisnya sering membuatnya merasa seperti selembar kertas yang terjepit oleh rutinitas.
+
+Malam itu, Budi baru saja berhasil menaklukkan musuh bebuyutannya: selisih 17 rupiah dalam laporan rekonsiliasi bank kuartal ketiga. Angka 17 ini muncul entah dari mana, seperti hantu desimal yang menghantui neraca keuangannya selama tiga hari berturut-turut. Setelah pergulatan sengit yang melibatkan kopi tiga cangkir, kalkulator Casio kesayangannya (model FX-82MS yang tombol angka 7-nya agak keras), dan beberapa gumaman putus asa kepada pot kaktus di mejanya, Budi akhirnya menemukan biang keroknya: kesalahan pembulatan pada transaksi pembelian tinta printer senilai 45.617 rupiah. Kemenangan ini terasa hampa, seperti memenangkan lomba lari maraton melawan siput yang sedang tidur siang.
+
+Dalam perjalanan pulang yang diselimuti kabut tipis polusi kota dan kelelahan akut, langkah Budi terhenti. Di lapangan tanah merah yang biasanya hanya dihuni oleh rumput liar pemalu dan sesekali anjing kampung yang sedang merenungkan makna tulang, kini berdiri sebuah pasar malam. Bukan pasar malam biasa dengan bianglala berkarat dan aroma arum manis yang menusuk hidung, tapi sesuatu yang lebih... aneh. Lampu-lampunya berkedip dengan pola yang tampaknya mencoba menyampaikan pesan Morse tentang resep rahasia acar mentimun. Para pedagangnya terlihat seperti karakter figuran dari mimpi demam seseorang.
+
+## Kios Keajaiban atau Fatamorgana Gula?
+
+Di antara kios penjual "Sisir Anti Gravitasi" (yang terlihat mencurigakan mirip sisir biasa yang diikat tali pancing ke balon helium kecil) dan "Tanaman Hias yang Bisa Bersin jika Alergi Debu", perhatian Budi tertuju pada sebuah lapak sederhana. Di belakang meja kayu reyot, duduk seorang pria tua dengan jubah yang warnanya sulit didefinisikan—antara ungu terong dan biru dongker yang sedang bertengkar. Ia memiliki janggut putih panjang yang dikepang menjadi tiga, masing-masing ujungnya dihiasi lonceng kecil yang berbunyi 'ting' lembut setiap kali ia mengangguk. Papan nama di atas kiosnya bertuliskan: "Pak Syamsul: Penyuling Esensi Murni (Diskon Khusus untuk Jiwa yang Lelah)".
+
+Di atas meja, berjejer botol-botol kaca kecil berisi kapsul warna-warni yang berkilauan lembut di bawah cahaya lampu pasar yang aneh. "Apa ini, Pak?" tanya Budi, suaranya serak karena terlalu lama diam menghitung angka 17.
+
+"Ah, anak muda!" sahut Pak Syamsul, matanya berbinar seperti bintang kejora yang baru saja minum kopi. "Ini adalah mahakarya saya! Kapsul Kebahagiaan Instan! Disuling murni dari 100% tawa riang bayi yang sedang bermimpi dikejar kupu-kupu pelangi." Ia mengambil satu botol. "Satu kapsul sehari, dan kau akan melihat dunia dalam spektrum warna baru. Warna krem pucatmu akan berubah menjadi... yah, sesuatu yang lebih ceria. Mungkin jingga pastel dengan sedikit glitter?"
+
+Budi skeptis. Otak akuntannya berteriak bahwa ini tidak masuk akal secara finansial maupun ilmiah. Tapi bagian lain dari dirinya, bagian yang lelah menghitung penjepit kertas dan selisih 17 rupiah, berbisik, "Bagaimana jika benar?" Harga satu botol ternyata setara dengan biaya sewa kosnya selama dua bulan, sebuah fakta yang seharusnya membuatnya lari terbirit-birit. Namun, entah karena kelelahan, keputusasaan, atau aroma aneh mirip kapur barus dan melati yang menguar dari jubah Pak Syamsul, Budi justru mengeluarkan dompetnya.
+
+## Efek Samping yang Tidak Tercantum di Brosur
+
+Sesampainya di kamar kosnya yang sempit, Budi menatap botol kapsul itu. Labelnya ditulis tangan dengan tinta emas: "PT Angin Lalu Bahagia Semu. Dosis: 1 kapsul saat merasa krem. Peringatan: Dapat menyebabkan apresiasi berlebih terhadap pola keramik lantai dan keinginan kuat untuk merajut syal bagi tiang listrik terdekat." Peringatan itu tampak begitu spesifik sekaligus absurd sehingga Budi mengabaikannya.
+
+Ia menelan satu kapsul berwarna biru langit. Tidak ada ledakan kembang api di kepalanya atau paduan suara malaikat. Tapi perlahan, sesuatu berubah. Cicak di dinding yang biasanya hanya makhluk reptil pengganggu, kini gerakannya tampak seperti tarian balet yang anggun. Bunyi keran bocor di kamar mandi terdengar seperti irama perkusi eksperimental. Saat ia melihat keluar jendela, penjual martabak di ujung gang, Bang Jono, yang sedang mengaduk adonan dengan gerakan monoton, tiba-tiba terlihat seperti seorang filsuf Yunani kuno berjubah handuk yang sedang merenungkan misteri alam semesta melalui medium tepung dan telur. "Eureka! Telur ini kurang satu!" gumam Budi pada dirinya sendiri, merasa tercerahkan.
+
+Keesokan harinya, dunia terasa lebih... berwarna. Atau mungkin hanya lebih aneh. Di kantor, Budi mendapati dirinya tersenyum pada mesin fotokopi dan menepuk-nepuk CPU komputernya sambil berkata, "Kerja bagus, sobat." Ia bahkan hampir menawarkan sepotong roti kepada stapler di mejanya. Efek samping lain mulai muncul. Ia bersumpah mendengar kucing belang tiga milik Bu Kos mengeluh dalam bahasa yang mirip geraman rendah, "Lagi-lagi ikan pindang? Manusia ini tidak punya imajinasi kuliner sama sekali." Dan yang paling aneh, sesekali dari sudut matanya, ia melihat kilasan seekor flamingo berwarna ungu terang mengenakan topi bowler hitam, yang tampak mengangguk sopan sebelum menghilang di balik lemari arsip.
+
+Panik sekaligus penasaran, Budi kembali ke lapangan tempat pasar malam itu berada sepulang kerja. Anehnya, pasar malam itu masih ada, seolah menunggunya. Tapi kios Pak Syamsul sudah lenyap. Gantinya, ada seorang wanita berambut kribo menjual "Kaos Kaki Telepati". "Bisa merasakan emosi jempol kakimu!" serunya berpromosi. Budi tidak tertarik. Ia lebih khawatir tentang flamingo ungu imajiner dan kemampuan barunya memahami keluhan kucing.
+
+## Kebenaran di Dasar Tong Sampah
+
+Malam ketiga, Budi kembali lagi ke lapangan, bertekad menemukan Pak Syamsul atau setidaknya jawaban. Kali ini, lapangan itu kembali seperti semula: kosong, gelap, hanya diterangi lampu jalan yang berkedip lelah. Tak ada pasar malam, tak ada kios aneh, tak ada Pak Syamsul. Hanya ada Pak Mamat, petugas kebersihan kompleks, yang sedang menyapu sisa-sisa kehidupan—bungkus kacang, plastik kresek, dan harapan Budi yang pupus.
+
+"Pak, permisi," sapa Budi. "Kemarin lusa dan kemarin, ada pasar malam di sini kan, Pak? Ada bapak tua berjubah jual kapsul warna-warni?"
+
+Pak Mamat berhenti menyapu, menatap Budi dengan tatapan bingung yang tulus. "Pasar malam? Di sini, Mas? Wah, sudah bertahun-tahun nggak ada pasar malam di lapangan ini. Kosong terus kok." Ia menggaruk kepalanya yang tidak gatal. "Tapi kalau Mas cari kapsul warna-warni... kemarin sore memang banyak berserakan dekat tong sampah besar itu." Ia menunjuk ke sudut lapangan. "Anak-anak pabrik permen sebelah buang katanya. Gagal produksi, rasanya aneh kayak permen rasa sayur."
+
+Budi terdiam. Jadi, tidak ada pasar malam ajaib. Tidak ada Pak Syamsul penyuling tawa bayi. Hanya ada permen gagal produksi rasa brokoli-kapas yang mungkin dipungut oleh seseorang (entah nyata atau imajiner) dan dijual dengan cerita fantastis. Efek bahagia, pemahaman bahasa kucing, filsuf martabak, bahkan flamingo ungu bertopi bowler—semuanya mungkin hanya produk sampingan dari otaknya yang terlalu lelah menghitung selisih 17 rupiah, ditambah efek plasebo dari permen aneh.
+
+Ia berjalan lunglai ke tong sampah yang ditunjuk Pak Mamat. Benar saja, di dalamnya ada beberapa kapsul warna-warni yang identik dengan miliknya. Ia mengambil satu, memasukkannya ke mulut. Rasanya memang aneh. Tidak buruk, tapi jelas bukan rasa kebahagiaan murni.
+
+Saat ia berbalik untuk pulang, dari balik pohon beringin tua di tepi lapangan, ia melihatnya lagi. Flamingo ungu itu, lengkap dengan topi bowler-nya, memberinya lambaian sayap singkat sebelum menghilang ditelan kegelapan. Budi tersenyum tipis. Mungkin hidupnya masih berwarna krem pucat, tapi setidaknya sekarang ada sedikit glitter rasa brokoli-kapas dan seekor flamingo imajiner yang sopan. Mungkin ia tidak perlu lagi mencari kebahagiaan instan di pasar malam yang tak pernah ada. Mungkin selisih 17 rupiah itu tidak sepenting itu. Dan mungkin, hanya mungkin, ia akan mulai merajut syal. Untuk dirinya sendiri, bukan untuk tiang listrik.
+
+---
+**Illustration:** "A slightly bewildered man in office attire, Budi Santoso, standing in an empty, dimly lit field at night, holding a small bottle of colorful capsules, while in the background, peeking from behind a large banyan tree, a bright purple flamingo wearing a tiny black bowler hat gives a discreet wave before vanishing into the shadows. The overall mood is humorously melancholic and absurd."

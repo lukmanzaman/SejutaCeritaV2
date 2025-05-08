@@ -1,0 +1,56 @@
+# Invasi Omelet Di Padang Hijau
+
+## Prolog: Tentang Kelurahan dan Ketidaknyamanan Eksistensial Rumput
+
+Kelurahan Tepian Ilalang adalah jenis tempat yang, jika Anda mengedipkan mata terlalu lama saat melewatinya di jalan tol, kemungkinan besar akan Anda lewatkan sepenuhnya, dan jujur saja, Anda tidak akan kehilangan banyak. Kelurahan ini membanggakan dirinya atas tingkat normalitas yang hampir menyakitkan. Jalanannya lurus membosankan, rumah-rumahnya seragam seperti pasukan kloning arsitek yang kehabisan ide, dan acara sosial puncaknya adalah lomba tahunan "Siapa yang Bisa Memotong Rumput Paling Rapi Tanpa Mengganggu Tetangga". Di sinilah Barnaby "Barn" Puddlewick menjalani masa pensiunnya, sebuah eksistensi yang didedikasikan untuk mengarsipkan kenangan, mengeluhkan standar pengarsipan modern yang menurun, dan memastikan pensilnya selalu diraut dengan sudut presisi 23,5 derajat. Baginya, kekacauan adalah bentuk pelanggaran administratif tertinggi.
+
+Namun, pada suatu Selasa pagi yang cerah dan biasa-biasa saja, normalitas Kelurahan Tepian Ilalang memutuskan untuk mengambil cuti panjang tanpa pemberitahuan, meninggalkan kekacauan yang bahkan Barnaby, dengan sistem pengarsipan mentalnya yang rumit, kesulitan untuk mengklasifikasikannya. Semuanya dimulai, seperti banyak bencana kecil dalam sejarah manusia, dengan telur. Dan rumput.
+
+## Babak Pertama: Fenomena Folikel Berbintik dan Flora Geometris
+
+Telur-telur itu muncul begitu saja. Tidak ada pengumuman, tidak ada memorandum internal dari alam semesta, hanya… plop. Satu di halaman depan Nyonya Higgins, menyerupai bola disko miniatur yang sedang mengalami krisis identitas. Satu lagi mendarat dengan anggun (sebuah kata yang jarang diasosiasikan dengan telur) di petak bunga milik Tuan Henderson, warnanya oranye terang dengan bintik-bintik ungu neon yang tampak berdenyut samar. Telur milik Barnaby sendiri muncul tepat di tengah halaman belakangnya, berwarna biru kehijauan dengan pola spiral kuning yang hipnotis, dan mengeluarkan aroma yang sangat mirip roti panggang yang dibiarkan di pemanggang selama tiga detik terlalu lama.
+
+"Ini tidak bisa diterima," gumam Barnaby pada dirinya sendiri, mengeluarkan buku catatan dan pensil sudut 23,5 derajatnya. "Tidak ada formulir permintaan untuk penempatan telur eksotis. Kodefikasi warnanya juga tidak standar. Siapa yang bertanggung jawab atas kekacauan logistik ini?"
+
+Namun, telur hanyalah pembuka dari opera absurditas ini. Bagian yang benar-benar membuat warga Kelurahan Tepian Ilalang (dan terutama Barnaby) mengernyitkan dahi adalah apa yang terjadi pada rumput di sekitar telur-telur tersebut. Rumput itu, yang biasanya hanya tumbuh ke atas dengan kepatuhan yang membosankan, mulai menunjukkan ambisi artistik yang tak terduga. Di bawah telur Nyonya Higgins, rumput tumbuh membentuk pola kotak-kotak yang presisi, seperti papan catur yang dirancang oleh ahli matematika yang sedikit mabuk. Rumput Tuan Henderson membentuk serangkaian lingkaran konsentris yang sempurna, sementara halaman belakang Barnaby kini dihiasi dengan apa yang tampak seperti diagram instruksi perakitan yang sangat rumit untuk perabot Skandinavia yang belum ditemukan.
+
+"Fasinatif!" seru Profesor Quentin Quibble, ahli botani lokal yang dipanggil untuk memberikan pendapat ahli. Profesor Quibble adalah tipe orang yang bisa menghabiskan satu jam penuh membahas perbedaan morfologi antara *Poa pratensis* dan *Festuca rubra*. Keberadaan telur polkadot neon kurang menarik baginya dibandingkan kesempatan untuk menamai sub-spesies rumput baru. "Perhatikan struktur seluler yang dipercepat ini! Dan pigmentasi klorofil yang tidak biasa! Kita mungkin melihat genus baru di sini! Mungkin *Gramineae Punctatum Geometrica*?"
+
+"Tapi bagaimana dengan telurnya, Profesor?" tanya Inspektur Harris, kepala polisi setempat yang tampak berharap semua ini hanyalah mimpi buruk akibat makan keju basi sebelum tidur. "Apakah... apakah mereka berbahaya? Apakah kita harus mengevakuasi area?"
+
+"Telur?" Profesor Quibble tampak terkejut, seolah baru menyadari keberadaan objek bulat berwarna-warni itu. "Oh, itu. Mungkin semacam produk sampingan. Tidak relevan secara botanikal. Sekarang, tentang laju mitosis pada helai rumput ini..."
+
+## Babak Kedua: Teori Konspirasi, Seruling Hidung, dan Birokrasi yang Bingung
+
+Sementara Profesor Quibble sibuk dengan mikroskop dan klasifikasi Latinnya, penduduk lain mulai mengembangkan teori mereka sendiri. Agatha Periwinkle, tetangga sebelah Barnaby yang memiliki koleksi topi berbentuk buah-buahan yang mengkhawatirkan, yakin telur-telur itu adalah pesan dari peradaban Lemuria kuno, yang berkomunikasi melalui getaran sonik tingkat rendah dan pola pertumbuhan rumput. Dia mulai menghabiskan sore harinya mencoba memainkan lagu-lagu rakyat Keltik pada seruling hidungnya ke arah telur di halaman Barnaby, berharap mendapatkan respons berupa pola rumput baru yang membentuk resep sup kuno.
+
+"Omong kosong," gerutu Barnaby, mencoba mengabaikan nada sumbang seruling hidung Agatha sambil mengisi formulir keluhan resmi ke Dewan Kota (bagian: Gangguan Flora dan Fauna Non-Standar). "Ini jelas merupakan kesalahan administratif di tingkat kosmik. Seseorang lupa menandatangani slip pengiriman telur."
+
+Dewan Kota, tentu saja, sama bingungnya dengan orang lain. Mereka membentuk komite khusus – Komite Penyelidikan Fenomena Ovoid dan Vegetatif Tak Terduga (KPFVT) – yang segera terjebak dalam perdebatan sengit tentang apakah telur-telur itu secara teknis adalah properti kota (karena muncul di tanah kota) atau milik pribadi (karena muncul di halaman pribadi), dan apakah rumput berpola aneh itu melanggar peraturan tata ruang tentang estetika halaman depan. Rapat pertama KPFVT berakhir dengan keputusan untuk membentuk sub-komite yang akan menentukan terminologi yang tepat untuk mendeskripsikan warna telur ("Apakah 'biru kehijauan' cukup spesifik, atau haruskah kita menggunakan 'cyan-teal hibrida'?").
+
+Sementara itu, fenomena terus berkembang. Pola rumput menjadi semakin rumit. Halaman depan keluarga Peterson kini menampilkan potret pixelated yang sangat mirip dengan presenter berita cuaca lokal tahun 90-an. Rumput di taman kota mulai tumbuh membentuk diagram alir yang menjelaskan cara kerja mesin VCR. Telur-telur baru terus bermunculan, masing-masing dengan palet warna dan aroma roti panggang gosong yang unik.
+
+Barnaby semakin frustrasi. Sistem pengarsipannya tidak memiliki kategori untuk "Rumput yang Meniru Seni Abstrak" atau "Telur Beraroma Karbohidrat". Dia mulai curiga bahwa seluruh alam semesta sengaja mengacaukan keteraturan hidupnya. Satu detail kecil terus mengganggunya, sebuah ingatan samar yang tidak bisa dia arsipkan dengan benar. Sesuatu tentang keponakannya, Kevin, si ahli kimia amatir yang antusias tapi sering salah perhitungan, dan sebuah jeriken berisi cairan berbau aneh yang tidak sengaja dia tumpahkan di dekat tumpukan kompos beberapa minggu lalu. "Pupuk Super Pertumbuhan Eksperimental," begitu Kevin menyebutnya dengan bangga, sebelum buru-buru pergi karena ada janji temu penting terkait proyek "keju yang bisa menyala dalam gelap". Barnaby mengabaikan ingatan itu. Jelas tidak relevan. Fokusnya harus pada telur. Telur adalah kuncinya.
+
+## Babak Terakhir: Pencerahan Pupuk dan Kesimpulan yang Sedikit Lembek
+
+Pencerahan datang bukan dalam bentuk kilatan cahaya ilahi atau pesan rumput dari Lemuria, melainkan dalam bentuk cacing tanah yang tampak sangat tidak sehat. Profesor Quibble, saat menggali sampel akar rumput berpola untuk analisis lebih lanjut, menemukan seekor cacing tanah yang berwarna hijau neon dan sedikit menggeliat dengan cara yang tidak wajar.
+
+"Aneh sekali," gumam Profesor Quibble. "Cacing tanah ini tampaknya telah mengalami... modifikasi genetik yang tidak terduga. Dan lihat ini," dia menunjuk ke gumpalan kecil berwarna-warni di dekat cacing itu, "sepertinya semacam sekresi... atau... tunggu sebentar."
+
+Saat itulah kepingan puzzle terakhir – yang selama ini disembunyikan di bawah tumpukan formulir keluhan Barnaby – jatuh ke tempatnya. Ingatan tentang jeriken Kevin yang tumpah. Pupuk super eksperimental. Cacing tanah lokal yang ternyata memiliki reaksi alergi yang sangat, sangat aneh terhadap formula kimia Kevin. Telur polkadot neon itu bukanlah penyebabnya; telur itu adalah *akibatnya*. Produk sampingan biologis dari cacing tanah yang keracunan pupuk super, sebuah respons alam yang setara dengan bersin kosmik berwarna-warni. Dan rumput? Rumput itu hanya melakukan apa yang diperintahkan oleh pupuk super: tumbuh dengan kecepatan gila dalam pola apa pun yang secara acak terlintas dalam matriks pertumbuhannya yang kebingungan.
+
+"Jadi... bukan alien?" tanya Inspektur Harris, tampak kecewa sekaligus lega.
+
+"Bukan pesan kuno?" desah Agatha Periwinkle, menyimpan seruling hidungnya.
+
+"Jadi... kesalahan prosedur dalam penanganan bahan kimia eksperimental?" tanya Barnaby, secercah kepuasan muncul di wajahnya. Akhirnya, sesuatu yang bisa dia arsipkan dengan benar di bawah kategori "Insiden Lingkungan Akibat Kelalaian Manusia, Sub-bagian: Pupuk".
+
+Kevin, sang keponakan, muncul sebentar, dipanggil oleh Inspektur Harris. Dia tampak sedikit malu. "Ah, ya, pupuk itu," katanya sambil menggaruk kepala. "Mungkin saya sedikit salah hitung konsentrasinya. Efek pada cacing tanah itu... yah, tidak terduga. Tapi hei, setidaknya tidak meledak, kan? Ngomong-ngomong, ada yang mau coba prototipe keju menyala saya?" Dia menawarkan sepotong keju berwarna hijau terang sebelum buru-buru pergi lagi, menggumamkan sesuatu tentang "reaktor fusi keju skala kecil".
+
+Dan begitu saja, misteri telur polkadot dan rumput geometris di Kelurahan Tepian Ilalang mengempis seperti souffle yang terlalu cepat dikeluarkan dari oven. Telur-telur itu akhirnya berhenti muncul (rupanya cacing tanah mengembangkan kekebalan, atau mungkin mereka hanya bosan). Rumput perlahan kembali normal, meskipun beberapa halaman masih mempertahankan pola samar logo stasiun TV kabel yang sudah tidak ada lagi, sebagai pengingat bisu akan minggu-minggu ketika kelurahan mereka menjadi pusat absurditas botani dan ovoid.
+
+Barnaby Puddlewick kembali ke rutinitasnya, mengarsipkan laporan akhir KPFVT (yang setebal novel perang dan sama membingungkannya) dengan perasaan puas yang aneh. Setidaknya, kekacauan itu kini telah didokumentasikan, dikategorikan, dan disimpan dengan rapi. Meskipun dia masih tidak yakin harus mengklasifikasikan aroma roti panggang gosong itu di bawah apa. Mungkin "Aroma Misterius, Sub-bagian: Potensi Sarapan yang Gagal".
+
+---
+**Illustration:** "A bewildered, cardigan-wearing old man (Barnaby Puddlewick) stands on a lawn overgrown with intricate, glowing geometric patterns resembling a complex IKEA assembly diagram. He stares quizzically at a vibrant neon polkadot egg vibrating slightly at his feet. Nearby, another academic-looking man (Professor Quibble) kneels, meticulously measuring a blade of grass with calipers, oblivious to the absurdity. In the background, a woman (Agatha Periwinkle) earnestly plays a nose flute towards another glowing egg. The style should be colorful, slightly surreal cartoonish, capturing a sense of mundane suburban life invaded by cheerful absurdity."

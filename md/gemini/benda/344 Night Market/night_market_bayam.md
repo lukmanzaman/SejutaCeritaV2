@@ -1,0 +1,42 @@
+# Kegemparan Klorofil di Keremangan Kota
+
+## Sebuah Deviasi Spasial yang Tidak Dijadwalkan
+
+Budi Pranoto bukanlah tipe orang yang sengaja mencari petualangan. Petualangan, dalam kamus pribadinya, biasanya berkisar antara mencoba merek mi instan baru atau memberanikan diri menggunakan toilet umum di stasiun kereta api. Namun, pada suatu Selasa malam yang seharusnya berjalan seperti Selasa malam lainnya—yaitu, membosankan dan sedikit berbau asap knalpot—alam semesta, atau mungkin hanya sistem navigasi GPS murahan di ponselnya, memutuskan sebaliknya. Alih-alih mengarahkannya ke jalan pintas menuju rumah susunnya yang nyaman (kata 'nyaman' di sini digunakan dalam arti yang sangat relatif, melibatkan keberadaan kecoa yang sopan dan tetangga yang hobi karaoke dangdut jam dua pagi), Budi malah menemukan dirinya di depan sebuah fenomena urban yang sama sekali tidak tercatat dalam peta tata kota maupun akal sehat: sebuah Pasar Malam.
+
+Pasar malam ini tidak seperti pasar malam pada umumnya yang diiklankan dengan spanduk lusuh dan janji kincir ria yang bautnya mungkin sudah mengendur. Yang ini muncul begitu saja, di sebuah lapangan yang kemarin sore masih Budi ingat sebagai tempat anak-anak bermain sepak bola dengan gawang imajiner dan antusiasme yang nyata. Pasar malam ini berkilauan dengan cahaya yang tampaknya tidak berasal dari lampu bohlam biasa, melainkan dari semacam optimisme nekat atau mungkin kebocoran energi nuklir skala kecil. Udara dipenuhi aroma campuran antara popcorn gosong, minyak diesel, dan sesuatu yang samar-samar seperti harapan yang pupus. Narator cerita ini, yang kebetulan memiliki akses ke catatan kaki alam semesta, ingin menambahkan bahwa pasar malam ini beroperasi pada frekuensi realitas yang sedikit bergeser, membuatnya hanya terlihat oleh mereka yang tingkat kebosanannya telah mencapai ambang batas tertentu atau yang baru saja salah makan acar kedaluwarsa. Budi, yang memenuhi setidaknya satu dari kriteria tersebut, merasa tertarik—atau lebih tepatnya, tersedot—ke dalam pusaran keramaian yang ganjil itu.
+
+## Atraksi Akal Sehat dan Wahana Nirfaedah
+
+Memasuki pasar malam itu seperti melangkah ke dalam mimpi demam seorang perancang taman hiburan yang baru saja membaca terlalu banyak buku filsafat sambil minum obat batuk. Wahana-wahananya menentang logika dan hukum fisika dasar. Ada "Terowongan Cinta Kasih Universal" yang ternyata hanya lorong gelap dengan rekaman suara orang berbisik "Tidak apa-apa, semua akan baik-baik saja" secara berulang-ulang. Ada pula "Lempar Gelang ke Leher Flamingo Plastik Merah Jambu yang Secara Filosofis Meragukan Keberadaannya Sendiri". Antrean terpanjang justru menuju sebuah tenda bertuliskan "Zona Merenung: Pikirkan Kembali Pilihan Hidup Anda Selama Lima Menit Penuh (Tiket Tidak Dapat Dikembalikan)".
+
+Budi, yang berusaha mempertahankan sisa-sisa rasionalitasnya, mencoba bertanya kepada seorang pria berwajah datar yang sedang mengoperasikan komidi putar yang berputar dengan kecepatan siput mabuk. "Permisi, Pak, ini pasar malam apa ya?"
+
+Pria itu menatap Budi seolah baru saja ditanyai tentang makna terdalam dari eksistensi debu kosmik. "Ini? Oh, ini Selasa," jawabnya, sebelum kembali fokus menekan tombol 'putar lebih lambat' pada panel kontrolnya yang tampak terbuat dari kardus bekas dan selotip.
+
+Kerumunan di sekitarnya tidak kalah aneh. Orang-orang berjalan mondar-mandir dengan ekspresi antara gembira histeris dan kebingungan total. Seorang wanita mencoba membayar tiket masuk wahana "Pukul Tikus Tanah dengan Argumen Logis" menggunakan kupon diskon belanja daring. Sekelompok remaja tertawa terbahak-bahak melihat atraksi "Pameran Benda-Benda yang Pernah Hilang di Balik Sofa". Budi merasa semakin terasing, seperti kaus kaki ganjil di laci alam semesta. Ini semua, tentu saja, adalah pengalih perhatian yang dirancang dengan sangat buruk (atau sangat baik, tergantung sudut pandang Anda terhadap kekacauan). Peristiwa utama malam itu belum dimulai, dan ironisnya, melibatkan sesuatu yang jauh lebih sederhana dan, anehnya, lebih hijau.
+
+## Perjumpaan Agraris yang Mencurigakan
+
+Di sudut terjauh pasar malam, terjepit di antara kios "Ramal Nasib Lewat Pola Retakan Layar Ponsel" dan "Jual Beli Kenangan Indah yang Sudah Pudar", terdapat sebuah lapak yang benar-benar tidak pada tempatnya: sebuah gerobak kayu sederhana yang menjual sayur-mayur. Ini aneh karena beberapa alasan. Pertama, siapa yang pergi ke pasar malam untuk membeli kangkung? Kedua, penjualnya adalah seorang pria kurus kering dengan kacamata setebal dasar botol soda, yang menatap setiap helai dagangannya dengan intensitas seorang ahli permata yang sedang menilai berlian langka.
+
+Dan di tengah tumpukan wortel yang tampak normal dan kol yang terlihat biasa saja, tergeletaklah primadona malam itu: seikat bayam. Bayam ini bukan sekadar bayam. Warnanya hijau pekat yang hampir tidak alami, seolah-olah setiap selnya telah diberi suntikan klorofil murni dan semangat kompetisi. Daun-daunnya berkilauan di bawah cahaya redup lampu gantung yang berayun malas, memantulkan kerlipan misterius yang membuat Budi sedikit pusing.
+
+"Anda terlihat seperti orang yang membutuhkan zat besi," kata si penjual dengan suara monoton yang bisa membuat mesin fotokopi tertidur.
+
+"Saya? Tidak, saya hanya..." Budi mencoba mundur, tetapi kakinya seolah terpaku pada aspal yang lengket oleh tumpahan minuman soda tak dikenal.
+
+"Bayam ini spesial," lanjut si penjual, mengabaikan penyangkalan Budi. "Ditanam di tanah yang disiram dengan air mata penyesalan dan dipupuk dengan ambisi yang tak terwujud." Dia mengambil seikat bayam itu dan menyodorkannya pada Budi. "Harganya diskon malam ini. Cukup bayar dengan sedikit optimisme masa depan Anda."
+
+Budi, yang otaknya sudah mulai menyerah pada logika absurd tempat itu, mendapati dirinya melakukan tawar-menawar yang tidak masuk akal. Entah bagaimana, transaksi berakhir dengan Budi menyerahkan uang sejumlah harga tiket bioskop kelas premium dan menerima seikat bayam yang terasa sedikit hangat di tangannya. Si penjual menambahkan instruksi terakhir dengan nada bersekongkol, "Saran saya, jangan dimakan sambil mendengarkan lagu-lagu nostalgia. Efeknya bisa... tak terduga."
+
+## Konsekuensi Klorofil dan Kesimpulan yang Meragukan
+
+Budi berhasil melarikan diri dari pasar malam tepat sebelum tempat itu melipat dirinya sendiri kembali ke dimensi ketidakjelasan tempatnya berasal, meninggalkan lapangan kosong seolah tak pernah terjadi apa-apa, kecuali mungkin bau samar popcorn gosong dan harapan pupus. Sampai di rumah susunnya, Budi menatap seikat bayam di tangannya dengan perasaan campur aduk antara bingung, menyesal, dan sedikit lapar.
+
+Karena tidak ada lagi yang bisa dilakukan pada pukul satu dini hari selain mempertanyakan kewarasannya sendiri, Budi memutuskan untuk, setidaknya, mencuci bayam tersebut. Saat air keran membasahi daun-daun hijau pekat itu, sesuatu yang aneh terjadi. Bukan ledakan cahaya atau suara terompet surgawi, melainkan sensasi yang sangat spesifik: Budi tiba-tiba merasakan dorongan kuat untuk menyusun ulang koleksi bon belanjaannya berdasarkan urutan alfabet nama kasir. Bukan hanya itu, dia juga merasa bisa mendengar percakapan lirih dari koloni semut yang sedang berbaris di dinding dapurnya. Mereka tampaknya sedang memperdebatkan kelayakan filosofis remah biskuit yang tercecer di lantai.
+
+Apakah ini efek magis dari bayam pasar malam? Atau hanya hasil dari kelelahan ekstrem, sugesti, dan mungkin sedikit gas bocor dari kompor tetangga? Narator cerita ini, demi menjaga keseimbangan kosmik (dan menghindari tuntutan hukum dari asosiasi petani bayam), memilih untuk tidak memberikan jawaban pasti. Yang jelas, Budi Pranoto kini memiliki seikat bayam yang membuatnya mempertanyakan realitas dan, yang lebih penting, membuatnya sangat terobsesi dengan kerapian laci kaus kakinya. Kehidupan mungkin tidak akan pernah sama lagi, setidaknya sampai bayam itu habis atau efeknya memudar—mana saja yang datang lebih dulu dalam ketidakpastian yang mulia ini.
+
+---
+**Illustration:** "A bewildered man in a cheap apartment kitchen staring intently at a bunch of unnaturally vibrant green spinach on his counter, while tiny ants nearby form a conga line spelling out 'MORE SUGAR?' in perfect cursive."

@@ -1,0 +1,88 @@
+# Riwayat Pedas di Mimbar Akademis
+
+Di Universitas Gajah Duduk yang terletak di Kota Kembang Api Abadi—sebuah kota yang terkenal bukan karena kembang apinya yang abadi (mereka cenderung padam setelah beberapa menit, seperti kembang api pada umumnya), melainkan karena warganya yang secara konsisten lupa di mana mereka memarkir sepeda ontel—berdiri sebuah klub debat yang reputasinya sama membingungkannya dengan nama universitasnya. Klub Debat "Logika Menyala" ini bukan sekadar tempat adu argumen; ia adalah sebuah ekosistem absurditas yang dipelihara dengan hati-hati oleh penasihatnya, Profesor Agam Gemulai. Tahun ini, kompetisi tahunan "Debat Berapi-api" menjanjikan tingkat kepedasan yang literal dan metaforis.
+
+## ## Babak Penyisihan: Aroma Terasi di Udara Pagi
+
+Kompetisi "Debat Berapi-api" selalu menjadi acara puncak kalender akademik Universitas Gajah Duduk. Bukan karena prestise intelektualnya semata, tetapi lebih karena tradisi unik yang menyertainya. Tahun-tahun sebelumnya menyaksikan babak penentuan topik melalui adu pantun spontan tentang kegunaan lain penjepit kertas, atau lomba meniup gelembung sabun berbentuk argumen kontra. Namun, tahun ini, Profesor Agam Gemulai, seorang pria dengan kecintaan pada dasi kupu-kupu flamboyan dan metafora yang terlalu matang, memutuskan untuk menaikkan—atau mungkin lebih tepatnya, memedaskan—taruhannya.
+
+"Anak-anakku, para Ksatria dan Srikandi Kata!" seru Profesor Agam pada pertemuan klub pertama semester itu, suaranya menggema di aula kecil yang beraroma kapur barus dan ambisi yang belum teruji. "Tahun ini, untuk menentukan siapa yang berhak memilih mosi debat final dan mendapat keuntungan strategis, kita akan mengadakan... Uji Ketahanan Sambal!"
+
+Keheningan canggung menyelimuti ruangan. Hanya Logika, burung beo peliharaan klub yang bertengger di sangkar pojok, yang memecah suasana dengan pekikan, "Silogisme! Premis minor cacat!" Tidak ada yang tahu pasti apakah Logika mengerti konteksnya atau hanya sedang melatih kosakata filsafatnya.
+
+Profesor Agam melanjutkan, matanya berbinar di balik kacamata berlensa tebalnya. "Bukan sembarang sambal, tentu saja. Kita akan menggunakan mahakarya kuliner dari kantin kita tercinta: Sambal Kiamat Kecil buatan Pak Bejo!"
+
+Desahan kolektif terdengar. Sambal Kiamat Kecil legendaris di seantero kampus. Warnanya merah menyala seperti amarah politisi yang kalah pemilu, dan konon dibuat dari cabai jenis "Rawit Pemutus Asa" yang hanya tumbuh di lereng Gunung Merapi Khayalan, disiram air mata kekecewaan mahasiswa tingkat akhir. Pak Bejo, pemilik kantin berperut buncit dan bersiul sumbang, adalah satu-satunya yang tahu resep lengkapnya.
+
+Di tengah kerumunan mahasiswa yang mulai berbisik cemas, dua sosok menonjol. Pertama adalah Budi Pektay, bintang debat utama klub. Budi memiliki kemampuan analitis setajam silet dan ketenangan seorang biksu di tengah badai argumen. Namun, ia menyimpan rahasia kelam: toleransinya terhadap pedas setara dengan bayi panda yang baru lahir. Baginya, saus tomat botolan saja sudah termasuk kategori "cukup menantang." Mendengar pengumuman Profesor Agam, wajah Budi memucat seperti kertas HVS bekas. Keringat dingin mulai membasahi kerah kemeja batiknya yang disetrika rapi.
+
+Kedua adalah Siti Halilintar. Namanya tidak berlebihan. Argumennya secepat dan semenyambar kilat, dan ia adalah rival abadi Budi. Berbeda dengan Budi, Siti berasal dari keluarga yang menganggap sambal bukan sekadar bumbu, melainkan pusaka. Nenek buyutnya konon pernah memenangkan sengketa tanah hanya dengan menyajikan lawannya sepiring sambal terasi super pedas buatannya. Mendengar tantangan sambal, senyum tipis tapi penuh percaya diri tersungging di bibirnya. Ini adalah arenanya.
+
+"Jadi," Profesor Agam menyimpulkan, mengabaikan ekspresi horor di wajah Budi dan tatapan predator di mata Siti, "finalis yang mampu menahan sensasi Sambal Kiamat Kecil di lidahnya paling lama tanpa menunjukkan tanda-tanda—ehem, 'ketidaknyamanan ekstrem'—akan menjadi penentu mosi debat pamungkas! Persiapkan diri kalian! Latih lidah kalian! Meditasi pada hakikat kepedasan!"
+
+Pertemuan dibubarkan. Mahasiswa keluar dengan perasaan campur aduk antara geli, ngeri, dan lapar (tapi bukan lapar sambal). Budi Pektay berjalan gontai menuju perpustakaan, bukan untuk riset debat, tapi untuk mencari buku tentang hipnoterapi desensitisasi rasa pedas. Siti Halilintar langsung menuju kantin Pak Bejo, memesan semangkuk bakso dengan ekstra Sambal Kiamat Kecil, hanya untuk pemanasan. Di pojok aula, Logika si beo bergumam, "*Argumentum ad nauseam*... atau *ad pedas-um*?"
+
+## ## Strategi Kepedasan dan Konspirasi Kantin
+
+Minggu-minggu menjelang final "Debat Berapi-api" dipenuhi atmosfer kompetisi yang aneh. Di satu sisi, para finalis mengasah argumen mereka tentang topik-topik penyisihan seperti "Apakah teleportasi akan memperburuk masalah parkir?" dan "Resolved: Kucing secara inheren lebih filosofis daripada anjing." Di sisi lain, Budi dan Siti terlibat dalam perang dingin kepedasan yang absurd.
+
+Budi Pektay mencoba segalanya. Dia mulai dengan menjilati ujung cabai rawit hijau sekali sehari, sebuah tindakan yang membuatnya berkeringat dan menangis selama sepuluh menit. Dia mencoba minum bergalon-galon susu skim, yang hanya membuatnya sering ke toilet. Dia membaca artikel ilmiah tentang capsaicin, berharap pemahaman intelektual bisa mengalahkan reaksi fisiologis. Dia bahkan mencoba bermeditasi sambil membayangkan lidahnya terbuat dari asbes. Hasilnya nihil. Toleransinya tetap berada di level "turis Eropa yang mencoba gado-gado untuk pertama kali."
+
+Sementara itu, Siti Halilintar mendekati tantangan dengan ketenangan seorang veteran perang sambal. Dia menambahkan sejumput Sambal Kiamat Kecil ke dalam oatmeal paginya. Dia menggunakannya sebagai cocolan keripik singkong saat belajar. Dia bahkan terlihat berkumur dengan air rendaman cabai (meskipun ini mungkin hanya rumor yang disebarkan oleh pendukung Budi yang putus asa). Reputasinya sebagai "Ratu Sambal Kampus" semakin kokoh.
+
+Di tengah persaingan Budi dan Siti, sebuah subplot aneh mulai berkembang. Desas-desus menyebar di kalangan mahasiswa bahwa Sambal Kiamat Kecil Pak Bejo bukan sekadar pedas. Konon, ada bahan rahasia—ekstrak tumbuhan langka, atau mungkin serpihan meteorit kecil—yang dapat meningkatkan kejernihan mental dan kecepatan berpikir. Beberapa mahasiswa mulai mengamati Pak Bejo dengan saksama, mencoba mengintip proses pembuatannya yang selalu dilakukan di ruang belakang kantin yang tertutup rapat. Mereka mencatat kebiasaan Pak Bejo bersiul; sebuah melodi spesifik, agak fals, yang selalu terdengar saat batch baru Sambal Kiamat Kecil sedang diracik. Siulan ini, menurut teori konspirasi mahasiswa, adalah semacam kode sonik untuk mengaktifkan "bahan peningkat kognisi."
+
+Logika si beo, yang sangkarnya kadang diletakkan di dekat jendela kantin saat udara cerah, tanpa sengaja menjadi pusat perhatian. Beberapa mahasiswa mencoba menyuapnya dengan kuaci untuk mendapatkan informasi. "Apa rahasianya, Logika? Bahan apa yang Pak Bejo pakai?" tanya seorang mahasiswa teknik informatika yang berharap sambal itu bisa membantunya men-debug kode yang rumit.
+
+Logika, yang lebih tertarik pada tekstur kuaci daripada spionase industri kuliner, hanya menjawab dengan serangkaian kutipan acak: "Cogito ergo sum! Validitas! Kesalahan logika *post hoc ergo propter hoc*! Belimbing wuluh!"
+
+Nama "Belimbing Wuluh" sempat membuat beberapa orang mengerutkan kening. Belimbing wuluh? Buah asam kecil yang biasa dipakai untuk sayur asam atau membersihkan keris? Bagaimana mungkin itu menjadi bahan rahasia peningkat otak? Teori itu dianggap terlalu mengada-ada, bahkan untuk standar Universitas Gajah Duduk. Perhatian kembali terfokus pada Budi dan Siti.
+
+Profesor Agam Gemulai sendiri tampak menikmati kekacauan yang diciptakannya. Dia sering terlihat mondar-mandir di koridor, menggumamkan frasa seperti "Dialektika capsaicin" dan "Retorika rasa terbakar." Dia juga memperbarui peraturan Uji Ketahanan Sambal dengan menambahkan klausul-klausul obskur, seperti larangan menggunakan susu sebagai "agen penetralisir" dan aturan tentang "ekspresi wajah yang dapat diterima secara estetika saat menahan kepedasan." Salah satu klausul yang paling aneh, tertulis di catatan kaki halaman 17 peraturan tersebut, berbunyi: "Dalam kasus 'intervensi botani tak terduga' yang memengaruhi komposisi sambal, uji ketahanan dapat dinyatakan batal demi hukum lidah." Tak ada yang terlalu memikirkannya saat itu; semua menganggapnya sebagai bagian dari eksentrisitas sang profesor. Sebuah detail kecil lainnya: Profesor Agam diketahui memiliki alergi yang cukup langka terhadap belimbing wuluh, yang membuatnya bersin-bersin tak terkendali jika terpapar, fakta yang hanya diketahui oleh segelintir staf administrasi fakultas dan, anehnya, Logika si beo (yang pernah menyaksikan insiden bersin hebat saat piknik fakultas).
+
+## ## Hari H: Pertarungan Lidah dan Logika
+
+Aula utama universitas dipenuhi penonton pada hari final "Debat Berapi-api." Udara terasa tegang, bukan hanya karena antisipasi adu argumen, tapi juga karena aroma samar cabai yang seolah merembes dari panggung. Di tengah panggung, sebuah meja kecil disiapkan. Di atasnya, dua sendok porselen berisi gundukan merah menyala Sambal Kiamat Kecil menunggu korbannya. Di sampingnya, Profesor Agam Gemulai berdiri tegak, dasi kupu-kupunya berkilauan di bawah lampu sorot. Pak Bejo berdiri di sudut panggung, menyeringai bangga, sambil sesekali menyeka keringat di dahinya dengan celemek yang berlumuran noda misterius.
+
+Budi Pektay dan Siti Halilintar berjalan ke panggung dengan gaya kontras. Budi tampak seperti akan menghadapi regu tembak, wajahnya pucat pasi, tangannya sedikit gemetar. Dia sudah mencoba menelan sesendok yogurt tawar tepat sebelum naik panggung, berharap lapisan pelindung itu akan memberinya beberapa detik berharga. Siti, sebaliknya, melangkah dengan percaya diri, rambutnya dikuncir kuda, matanya menyala dengan semangat kompetisi dan, mungkin, sedikit capsaicin sisa sarapan.
+
+"Para finalis!" suara Profesor Agam membahana. "Saatnya telah tiba! Uji Ketahanan Sambal Kiamat Kecil akan segera dimulai! Ingat peraturannya: tahan sambal di mulut selama mungkin. Ekspresi meringis diperbolehkan, tetapi teriakan, tangisan, atau lari ke dispenser air terdekat akan mengakibatkan diskualifikasi instan. Pemenangnya berhak memilih mosi debat final!"
+
+Profesor Agam memberi isyarat. Budi dan Siti mengambil sendok masing-masing. Budi menatap gundukan merah di sendoknya seolah itu adalah miniatur gunung berapi aktif. Dia bisa merasakan pedasnya hanya dengan melihatnya. Siti mengangkat sendoknya dengan santai, seolah itu hanya sesendok selai stroberi.
+
+"Dalam hitungan ketiga!" kata Profesor Agam. "Satu... Dua..."
+
+Tepat sebelum hitungan ketiga, terjadi sesuatu yang tidak terduga. Logika si beo, yang sangkarnya dibawa ke panggung sebagai maskot keberuntungan (atau mungkin karena tidak ada yang mau menjaganya di ruang klub), tiba-tiba berteriak dengan suara paling nyaring yang pernah didengarnya: "BELIMBING WULUH! HATI-HATI ALERGI! PREMIS MAYOR SALAH! HATCHIII!" Pekikan terakhirnya terdengar aneh, seperti meniru suara bersin.
+
+Semua mata tertuju pada beo itu. Profesor Agam mengerutkan kening, tampak terganggu oleh interupsi yang tidak logis itu. "Logika, tenang! Ini bukan waktunya membahas buah-buahan..."
+
+Namun, ucapan profesor terputus. Pak Bejo, yang berdiri di dekat meja sambal, tiba-tiba menepuk dahinya. "Astaga! Belimbing wuluh! Saya ingat sekarang! Kemarin saya coba tambahkan sedikit ekstrak belimbing wuluh ke resep Sambal Kiamat Kecil ini, biar ada sensasi 'asam-pedas-cetar' yang baru! Lupa bilang!" Dia bersiul nada fals khasnya, kali ini terdengar agak cemas.
+
+Pada saat yang sama, Profesor Agam, yang secara refleks membungkuk sedikit untuk memeriksa sambal setelah teriakan Logika dan pengakuan Pak Bejo, tanpa sengaja menghirup aroma kuat dari sendok Siti yang paling dekat dengannya. Aroma belimbing wuluh yang samar namun cukup kuat itu langsung memicu alerginya.
+
+"Hatchiii! Hatchiii! Aduh... Belimbing... Hatchiii!" Profesor Agam mulai bersin tak terkendali. Kacamata berlensa tebalnya berembun, dasi kupu-kupunya bergoyang-goyang hebat. Dia mencoba meraih saputangan, tetapi malah menyenggol meja kecil, membuat salah satu mangkuk cadangan berisi sambal (yang tingkat kepedasannya jauh lebih rendah, disiapkan untuk panitia yang penasaran) sedikit bergeser.
+
+Kekacauan singkat terjadi. Penonton riuh. Budi Pektay, melihat kesempatannya di tengah kebingungan, dengan gerakan tangan secepat pesulap jalanan, berhasil—entah bagaimana—menukar sendoknya dengan sendok lain yang entah berisi apa (mungkin hanya saus tomat dari bekal makan siangnya, atau mungkin dia hanya berpura-pura memasukkan sendok ke mulutnya dan mengunyah udara dengan ekspresi tertahan). Siti, yang sedikit terkejut oleh kehebohan tapi tetap fokus pada tujuannya, sudah memasukkan sendok berisi Sambal Kiamat Kecil *asli* (plus ekstrak belimbing wuluh) ke dalam mulutnya tepat saat hitungan ketiga seharusnya diucapkan.
+
+Siti menahan sambal itu dengan stoikisme yang mengagumkan. Wajahnya sedikit memerah, matanya mungkin sedikit berair, tapi dia tidak menunjukkan tanda-tanda menyerah. Dia adalah Ratu Sambal.
+
+Namun, sebelum Siti bisa dinyatakan sebagai pemenang Uji Ketahanan, Profesor Agam, di sela-sela bersinnya, berhasil mengangkat tangannya. "Stop! Stop! Hatchiii! Berdasarkan... hatchiii!... klausul 17b... tentang... hatchiii!... intervensi botani tak terduga... Uji Ketahanan Sambal... hatchiii!... dinyatakan BATAL!"
+
+## ## Epilog: Kepedasan yang Tertunda dan Kemenangan Hambar
+
+Keputusan Profesor Agam disambut dengan campuran antara kelegaan (terutama dari Budi) dan kekecewaan (terutama dari Siti dan penonton yang berharap menyaksikan drama kepedasan). Dengan Uji Ketahanan Sambal dibatalkan karena insiden belimbing wuluh, penentuan mosi debat kembali ke prosedur standar: diundi dari topi ajaib milik Profesor Agam (topi yang sama yang pernah secara tidak sengaja menghasilkan mosi debat tentang "Hak-hak sipil bagi perabotan rumah tangga").
+
+Mosi yang terpilih ternyata sangat antiklimaks: "Dewan Ini Percaya Bahwa Kaus Kaki Harus Selalu Dikenakan Berpasangan yang Serasi, Bahkan dalam Keadaan Darurat Binatu."
+
+Debat pun dimulai. Budi Pektay, yang lidahnya selamat dari bencana sambal, berada dalam kondisi prima. Dia membongkar argumen pro-kaus kaki serasi dengan logika dingin dan presisi bedah. Dia mengutip filsuf-filsuf obskur tentang keteraturan kosmik, mengaitkannya dengan harmoni lemari pakaian. Dia bahkan menyajikan studi kasus tentang seorang pria yang hidupnya berantakan setelah mulai memakai kaus kaki belang-belang. Argumennya mungkin tidak berapi-api, tapi sangat efektif.
+
+Siti Halilintar, di sisi lain, tampak sedikit kehilangan momentum. Sensasi pedas dari Sambal Kiamat Kecil (yang kini ditambah sensasi asam belimbing wuluh) masih membekas di lidahnya, membuatnya sedikit sulit berkonsentrasi pada isu trivialitas kaus kaki. Dia mencoba membantah dengan argumen tentang kebebasan berekspresi melalui alas kaki dan efisiensi waktu di pagi hari, tetapi argumennya terasa kurang menggigit dibandingkan biasanya. Mungkin juga dia masih kesal karena kemenangan sambalnya dianulir oleh alergi profesor dan kreativitas kuliner Pak Bejo yang salah waktu.
+
+Pada akhirnya, dewan juri (yang terdiri dari tiga pustakawan senior yang terkenal sangat teratur) menyatakan Budi Pektay sebagai pemenang "Debat Berapi-api" tahun itu. Kemenangan yang diraih bukan melalui ketahanan lidah, melainkan murni melalui kekuatan argumen tentang keserasian kaus kaki. Rasanya sedikit hambar, seperti nasi putih tanpa lauk.
+
+Kehidupan di Universitas Gajah Duduk kembali normal, atau setidaknya ke tingkat absurditas biasanya. Pak Bejo berjanji bahwa batch Sambal Kiamat Kecil berikutnya akan "bebas dari eksperimen botani." Profesor Agam pulih dari serangan bersinnya dan mulai merencanakan tantangan tahun depan, mungkin melibatkan adu kecepatan merakit furnitur flat-pack sambil membacakan puisi epik. Logika si beo dianugerahi medali kecil bertuliskan "Untuk Pengungkapan Alergen yang Tidak Disengaja," yang segera coba ditukarnya dengan kuaci.
+
+Budi Pektay mengembangkan apresiasi baru terhadap saus tomat dan makanan hambar pada umumnya. Dia bahkan mulai mencocokkan kaus kakinya dengan lebih serius. Siti Halilintar, dengan semangat pantang menyerah khas keluarganya, dilaporkan mulai bereksperimen di dapur, mencoba menciptakan resep "Sambal Balas Dendam Belimbing Wuluh," yang konon tidak hanya pedas dan asam, tetapi juga mampu menimbulkan keraguan filosofis ringan pada siapa pun yang mencicipinya. Dan di suatu tempat di Kota Kembang Api Abadi, seseorang mungkin masih mencari sepeda ontelnya yang hilang.
+
+---
+**Illustration:** "A chaotic scene on a university debate stage. In the center, a professor in a flamboyant bow tie is sneezing violently, his glasses fogged up. Next to him, a sweating male student (Budi) subtly swaps a spoon of fiery red chili paste for one with ketchup. A confident female student (Siti) stoically holds a spoonful of the red paste in her mouth, face slightly flushed. A large parrot (Logika) in a cage nearby squawks, with speech bubbles containing 'BELIMBING WULUH!' and 'HATCHIII!'. In the background, a portly canteen owner (Pak Bejo) looks shocked, slapping his forehead. The audience looks on in confused amusement."

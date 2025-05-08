@@ -1,0 +1,48 @@
+# Saga Lembek dari Zaman Pleistosen
+
+## Mengenal Profesor dan Obsesinya yang Kurang Matang
+
+Profesor Alistair Crumplebottom bukanlah tipe ilmuwan yang fotonya akan Anda temukan terpajang gagah di sampul majalah sains populer. Fotonya lebih mungkin ditemukan terselip di antara iklan obat kutu anjing dan panduan merajut pola sweter untuk iguana di jurnal akademik yang hanya dibaca oleh tiga orang (dua di antaranya adalah ibunya dan editor jurnal itu sendiri, yang juga kebetulan pamannya). Spesialisasinya adalah paleogastronomi, sebuah bidang ilmu yang begitu niche sehingga konferensi tahunannya sering kali diadakan di ruang belakang sebuah pub yang remang-remang, dihadiri oleh segelintir individu eksentrik yang sama-sama terobsesi dengan apa yang dimakan oleh leluhur kita yang sudah lama jadi fosil.
+
+Obsesi terbaru Profesor Crumplebottom, yang telah berlangsung selama tujuh tahun, tiga bulan, dan sekitar dua belas hari (ia cukup presisi soal ini), adalah merekonstruksi hidangan paling fundamental, paling primordial, paling... yah, paling *lembek* dalam sejarah manusia: bubur Neanderthal. Bukan sembarang bubur, tentu saja. Ia mencari *Bubur Otentik™*, hidangan yang akan membuat seorang Neanderthal asli mengangguk setuju (atau mungkin hanya mendengus puas, interpretasi ekspresi Neanderthal masih diperdebatkan sengit di konferensi pub tersebut). Laboratoriumnya, yang terletak di sudut kampus universitas yang paling sering mengalami pemadaman listrik, adalah bukti dedikasinya: tumpukan tulang yang meragukan, replika perkakas batu yang tampak berbahaya, dan koleksi panci gosong yang bisa membuat arkeolog masa depan bingung.
+
+## Artefak yang Lebih Mirip Alat Dapur Gagal
+
+Titik balik dalam pencarian epik Profesor Crumplebottom terjadi bukan di laboratoriumnya yang pengap, melainkan di sebuah lubang galian berlumpur di Prancis Selatan, tempat yang lebih dikenal karena anggurnya yang lumayan daripada penemuan paleolitik yang mengubah dunia. Timnya, yang terdiri dari dua mahasiswa pascasarjana yang lebih tertarik pada sinyal Wi-Fi daripada lapisan sedimen, secara tidak sengaja menemukan sesuatu yang luar biasa. Bukan tengkorak utuh atau lukisan gua yang spektakuler, melainkan sebuah mangkuk batu yang, anehnya, tampak relatif bersih, dan di sebelahnya tergeletak artefak yang paling membingungkan: sepotong batu pipih dengan gagang, menyerupai persilangan antara sendok sup modern dan alat pemukul serangga prasejarah.
+
+"Eureka!" seru Profesor Crumplebottom, sambil mengangkat artefak itu dengan hati-hati yang biasanya hanya diberikan pada bom yang belum meledak atau kue souffle yang baru keluar dari oven. Mahasiswanya saling pandang, salah satunya bergumam, "Saya kira itu cuma batu, Pak."
+
+Tapi Crumplebottom tahu lebih baik. Ini bukan sekadar batu. Ini adalah "Sendok Agung Oog" (nama "Oog" muncul begitu saja di benaknya, mungkin sisa-sisa ingatan dari kartun Sabtu pagi). Baginya, ini bukan alat makan biasa. Goresan-goresan halus di permukaannya, yang oleh orang lain mungkin dianggap sebagai cacat alami, bagi Crumplebottom adalah *instruksi*—manual presisi untuk mencapai tingkat kelembekan bubur yang sempurna. Di konferensi pub berikutnya, ia mempresentasikan temuannya dengan antusiasme seorang penemu obat mujarab. Responnya? Tawa tertahan dan saran untuk mencoba *decaf*.
+
+## Petualangan Rasa di Laboratorium Berdebu
+
+Tak terpengaruh oleh skeptisisme rekan-rekannya (ia menganggap mereka hanya iri dengan sendok batunya), Profesor Crumplebottom memulai fase eksperimental di laboratoriumnya. Misi: mereplikasi Bubur Otentik™ menggunakan Sendok Agung Oog. Bahan-bahannya dikumpulkan dengan susah payah: biji-bijian liar yang spesiesnya sudah punah seratus ribu tahun lalu (dipesan dari situs gelap bernama "PurbaMart" dengan biaya pengiriman yang keterlaluan), akar-akaran berserat yang berbau seperti kaus kaki basah, dan air dari "sumber mata air Pleistosen murni" (yang sebenarnya adalah air galon merek diskon yang telah ia biarkan terbuka selama seminggu untuk "aklimatisasi atmosfer").
+
+Proses memasak adalah simfoni kekacauan. Profesor Crumplebottom, dengan jas lab ternoda sesuatu yang tampak seperti lumpur purba (atau mungkin hanya saus spageti dari makan siang kemarin), dengan khidmat mengaduk ramuan abu-abu kecoklatan di dalam replika mangkuk batu menggunakan Sendok Agung Oog. Setiap beberapa menit, ia akan mengangkat sendok, memicingkan mata pada goresan-goresan misterius, mendengus seperti yang ia bayangkan dilakukan Neanderthal, lalu melanjutkan pengadukan dengan intensitas baru.
+
+Di sinilah segalanya mulai menjadi... aneh. Atau lebih aneh dari biasanya di lab Profesor Crumplebottom. Setiap kali ujung sendok batu itu menyentuh permukaan bubur yang menggelegak pelan, lampu neon di atas kepalanya akan berkedip-kedip seperti sedang mengirimkan kode Morse tentang resep rahasia alam semesta. Radio tua di sudut ruangan, yang biasanya hanya menangkap siaran stasiun musik klasik yang monoton, tiba-tiba mengeluarkan suara statik yang diselingi oleh bunyi geraman rendah yang, jika Anda benar-benar berusaha keras dan mungkin sedikit kurang tidur, bisa terdengar seperti keluhan tentang dinginnya gua atau sulitnya berburu mammoth dengan perut kosong. Bahkan Schrödinger, kucing laboratorium tiga warna yang biasanya menghabiskan waktunya dengan merenungkan ketidakpastian kuantum di atas tumpukan jurnal usang, akan tiba-tiba duduk tegak, menatap tajam ke sudut ruangan yang kosong seolah-olah sedang berdebat sengit dengan hantu fisikawan.
+
+"Fenomena resonansi kuantum-gastronomik," gumam Profesor Crumplebottom pada dirinya sendiri, mencoba memberikan penjelasan ilmiah pada kegilaan yang terjadi. "Atau mungkin aku perlu mengganti bohlam itu."
+
+## Ketika Bubur Berbisik (atau Mungkin Hanya Angin)
+
+Setelah berhari-hari melakukan penyesuaian mikro pada rasio air-ke-akar dan kecepatan pengadukan (yang diukurnya dengan metronom pinjaman dari departemen musik), Profesor Crumplebottom merasakan getaran di ujung Sendok Agung Oog. Goresan-goresan itu seolah bersinar redup sesaat (atau mungkin hanya pantulan dari kacamata tebalnya). Bubur di mangkuk mencapai tingkat kekentalan yang menurut intuisinya (dan interpretasinya yang sangat liberal terhadap goresan sendok) adalah *sempurna*. Lembek, tapi tidak cair. Padat, tapi tidak keras. Persis seperti deskripsi puitis tentang lumpur primordial dalam sebuah teks filsafat yang pernah ia baca saat tidak sengaja salah masuk perpustakaan.
+
+Dengan napas tertahan, ia mengangkat sendok itu tinggi-tinggi, seperti Arthur mengangkat Excalibur dari batu, hanya saja ini sendok batu dari mangkuk bubur. Saat itulah laboratorium bergetar. Bukan getaran halus seperti truk lewat, tapi getaran yang terasa sampai ke tulang, seolah-olah fondasi realitas itu sendiri sedang mengalami sedikit gangguan pencernaan.
+
+Dan kemudian, di sudut ruangan yang paling gelap, di antara tumpukan replika tulang paha mammoth dan diagram siklus hidup lumut Pleistosen, udara tampak beriak. Sesosok bayangan samar terbentuk—besar, bungkuk, dengan tonjolan alis yang khas. Sosok Neanderthal. Ia tidak tampak mengancam, hanya... sedikit kesal. Sosok itu menunjuk dengan jari tebal ke arah mangkuk bubur yang masih mengepulkan uap tipis, lalu menunjuk ke mulutnya sendiri yang terbuka sedikit, dan mengeluarkan suara serak yang jelas terdengar seperti, "Nggg... krukkk... *kntl*."
+
+Sebelum Profesor Crumplebottom sempat bertanya apakah "kntl" itu berarti "kurang garam" atau mungkin pujian dalam bahasa Neanderthal yang hilang, sosok itu berkedip, memudar, dan lenyap, meninggalkan hanya aroma samar lumut basah dan kebingungan total.
+
+## Kesimpulan yang Agak Mentah
+
+Profesor Alistair Crumplebottom berdiri terpaku di tengah laboratoriumnya yang kini sunyi senyap, kecuali suara detak metronom yang terlupakan dan dengkuran halus Schrödinger yang sudah kembali ke perenungan kuantumnya. Sendok Agung Oog terasa dingin dan biasa saja di tangannya. Bubur di mangkuk tampak... yah, hanya bubur. Abu-abu, tidak menarik, dan sangat, sangat hambar.
+
+Ia mencicipi sedikit dengan ujung jari. Rasanya persis seperti kelihatannya: hambar, dengan tekstur yang mengingatkannya pada pasir basah. Tidak ada pencerahan mendadak, tidak ada bisikan leluhur, tidak ada efek samping psikoaktif yang spektakuler. Hanya rasa kecewa yang samar.
+
+Apakah ia baru saja berhalusinasi? Apakah biji-bijian PurbaMart itu terkontaminasi jamur aneh? Atau apakah ia benar-benar baru saja mendapat kritik kuliner pertama dari seorang Neanderthal, yang rupanya memiliki standar bubur yang sangat tinggi dan tidak terkesan dengan usahanya? Mungkin "kntl" itu memang berarti "terlalu kental".
+
+Profesor Crumplebottom menghela napas panjang. Ia menuangkan bubur itu ke tempat sampah (yang sudah penuh dengan eksperimen gagal lainnya) dan meletakkan Sendok Agung Oog kembali ke tempatnya yang terhormat di atas tumpukan kertas. Mungkin dunia belum siap untuk Bubur Otentik™. Atau mungkin bubur memang seharusnya hambar saja. Ia memutuskan judul baru untuk makalahnya: "Investigasi Fenomena Auditorial Transien Selama Replikasi Kuliner Paleolitik: Sebuah Studi Kasus dalam Ekspektasi Gastronomik Antar-Spesies". Mungkin kali ini, setidaknya pamannya akan membacanya.
+
+---
+**Illustration:** "A frantic, tweed-wearing professor in a chaotic, dimly lit laboratory, nervously holding a crudely fashioned stone spoon dripping with unappetizing greyish porridge. In the shadowy corner behind him, a blurry, ghostly Neanderthal figure with prominent brow ridges is visible, pointing an accusatory finger at the porridge bowl with a distinct look of culinary disappointment and disgust on its face. The lab is cluttered with bones, stone tools, and steaming beakers."

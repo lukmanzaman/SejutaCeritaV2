@@ -1,0 +1,72 @@
+# Kudeta Ovoid di Ruang Kelas
+
+## Hari Biasa yang Pecah
+
+Budi menganggap hari Selasa sama menyebalkannya dengan hari Senin, hanya saja tanpa ilusi bahwa akhir pekan masih terasa dekat. Namun, Selasa kali ini memutuskan untuk melampaui batas kewajaran yang tipis dan rapuh di Sekolah Menengah Harapan Jaya Niskala—sekolah yang namanya terdengar seperti gabungan antara optimisme berlebihan dan perusahaan asuransi jiwa. Masalahnya dimulai, seperti kebanyakan masalah fundamental di sekolah ini, dengan sebuah bangku dan sesuatu yang seharusnya tidak berada di dekatnya. Tepatnya, sebutir telur.
+
+Bukan telur biasa, tentu saja. Ini Harapan Jaya Niskala. Telur biasa terlalu... *biasa*. Ini adalah telur puyuh berbintik ungu lembayung, hadiah dari pamannya yang eksentrik, seorang peternak puyuh paruh waktu dan filsuf unggas penuh waktu. Budi membawanya ke sekolah dengan niat mulia: untuk dipamerkan dalam pelajaran Biologi sebagai contoh variasi genetik yang membingungkan. Rencana yang bagus, pikirnya. Setidaknya sampai ia meletakkannya—hanya sesaat, demi Tuhan, hanya sekejap mata seekor lalat yang sedang merenungkan makna hidup—di atas bangku kesayangannya.
+
+Bangku itu, Nomor 7B di Kelas XI IPA 2, bukanlah sekadar perabot. Menurut legenda sekolah (yang sebagian besar diciptakan oleh petugas kebersihan yang gemar berteori konspirasi saat jam istirahat), bangku itu dibuat dari kayu pohon Trembesi Meratap, pohon yang konon hanya tumbuh di lereng gunung berapi yang sudah lama pensiun dari bisnis letusan dan kini lebih memilih berkebun bonsai. Bangku itu memiliki reputasi. Beberapa siswa mengklaim bangku itu bisa menyembuhkan jerawat jika diduduki dengan posisi yoga Kucing-Marah-Menghadap-Bulan. Yang lain bersumpah bangku itu membisikkan jawaban ujian Fisika Kuantum jika diberi sesajen permen karet bekas rasa durian. Budi tidak percaya semua itu, tentu saja. Paling tidak, tidak sampai telur puyuh ungunya yang malang itu menyentuh permukaan kayu yang dipernis dengan lapisan kesuraman eksistensial itu.
+
+Saat itulah segalanya menjadi aneh. Atau, untuk lebih presisinya, lebih aneh dari standar keanehan Harapan Jaya Niskala yang sudah cukup tinggi untuk membuat psikiater mempertanyakan pilihan karirnya.
+
+## Regulasi Perunggasan dan Furnitur Bersejarah
+
+Alarm berbunyi. Bukan alarm kebakaran yang suaranya mirip teriakan minta tolong kaleng biskuit. Bukan pula alarm gempa yang getarannya hanya cukup untuk membangunkan kucing paling pemalas. Itu adalah Alarm Pelanggaran Regulasi Benda Ovoid Pasal 17 Ayat 3b (Revisi 2019, Lampiran C, Sub-bagian iv), sebuah perangkat sonik memekakkan telinga yang dirancang oleh insinyur suara yang jelas-jelas menyimpan dendam pribadi terhadap gendang telinga umat manusia. Fungsinya: mendeteksi keberadaan telur—atau benda berbentuk telur lainnya, termasuk beberapa jenis batu akik dan kepala botak yang sangat bulat—di zona terlarang. Zona terlarang tersebut, ironisnya, mencakup hampir seluruh area sekolah kecuali kantin (di mana telur boleh hadir, asalkan sudah mengalami transformasi kuliner drastis menjadi sesuatu yang secara visual dan filosofis tidak lagi menyerupai telur).
+
+Dalam hitungan detik, yang terasa seperti keabadian di bawah tatapan penasaran dua puluh pasang mata, Pak Broto, guru Fisika merangkap Ketua Komite Penegakan Regulasi Benda Ovoid (KPRBO), sudah berdiri di ambang pintu kelas. Wajahnya semerah tomat yang terlalu matang dan baru saja dihina oleh mentimun. Kumis tebalnya bergetar hebat, seolah sedang menerima pesan morse dari dimensi lain tentang bahaya laten telur puyuh.
+
+"Budi Santoso!" gelegar Pak Broto, suaranya memiliki kekuatan destruktif yang cukup untuk meretakkan plester langit-langit (yang memang sudah retak, tapi ini menambahkan retakan baru yang artistik). "Apakah indra keenam saya—atau lebih tepatnya, detektor ovoid sonik berfrekuensi tinggi model terbaru yang baru saja kami cicil pembayarannya selama dua belas bulan—tidak salah mendeteksi adanya… *kontraban* ovoid di wilayah yurisdiksi saya?"
+
+Seluruh kelas, yang tadinya sibuk dengan berbagai tingkat keputusasaan menghadapi persamaan diferensial, kini serempak menoleh ke Budi. Bahkan Susi, gadis di bangku depan yang biasanya mengukur nilai eksistensi berdasarkan jumlah *likes* di postingan terbarunya, tampak tertarik. Jelas, potensi skandal telur lebih menggoda daripada logaritma.
+
+Budi menelan ludah. Operasi menelan ludah ini terasa sulit, seolah tenggorokannya tiba-tiba dipenuhi pasir dan kerikil halus. "Itu... itu hanya telur puyuh, Pak. Kecil. Berbintik ungu. Untuk pelajaran Biologi nanti siang." Ia mencoba tersenyum, senyum yang mungkin lebih mirip ringisan orang yang baru saja menginjak lego.
+
+"Biologi?" dengus Pak Broto, mendekat dengan langkah-langkah teatrikal yang membuat lantai kayu berderit protes. "Jangan mencoba membungkus pelanggaran serius ini dengan selimut tipis dalih akademis, Santoso! Anda tahu betul, atau seharusnya tahu jika Anda membaca memo internal setebal 50 halaman yang kami edarkan minggu lalu, tentang larangan keras membawa materi berbentuk telur mentah—apapun ukurannya, warnanya, atau afiliasi spesiesnya—ke dalam radius sepuluh meter dari Furnitur Bersejarah!"
+
+Ah, iya. Furnitur Bersejarah. Itu adalah nama resmi yang diberikan sekolah kepada Bangku 7B, setelah sebuah komite yang terdiri dari guru Sejarah, guru Seni Rupa, dan petugas perpustakaan (yang tidak punya kerjaan lain) memutuskan bahwa usia bangku itu—diperkirakan lebih tua dari beberapa negara kecil—memberinya status cagar budaya lokal. Rupanya, selain mampu menyembuhkan jerawat (klaim yang masih dalam tahap uji klinis plasebo) dan membisikkan jawaban (jika Anda berhalusinasi karena kurang tidur), bangku itu juga memiliki semacam alergi metafisik terhadap telur mentah. Atau setidaknya, begitulah interpretasi Pak Broto terhadap memo internal yang bahasanya begitu birokratis hingga bisa digunakan sebagai obat tidur.
+
+"Tapi, Pak," Budi mencoba lagi, merasa logikanya mulai menguap seperti embun pagi di padang pasir. "Ini hanya telur puyuh *seukuran* kelereng. Dan bangkunya bahkan tidak menunjukkan gejala alergi. Tidak ada ruam, tidak ada gatal-gatal, tidak ada bersin..."
+
+Pak Broto menatap Budi dengan pandangan yang biasa ia gunakan untuk melihat murid yang mengklaim hukum kedua termodinamika itu opsional. "Tidak bersin? *Tidak bersin*? Santoso, apakah Anda benar-benar meremehkan bahayanya? Apakah Anda tidak menyadari potensi destabilisasi struktural akut yang bisa disebabkan oleh propagasi medan energi ovoid primordial pada matriks selulosa kayu Trembesi Meratap yang sudah renta dan secara emosional tidak stabil? Ini bukan soal reaksi fisik kasat mata seperti bersin! Ini soal menjaga integritas fundamental dan keseimbangan kosmik ruang kelas ini!"
+
+Budi terdiam. Keseimbangan kosmik ruang kelas. Tentu saja. Sebuah konsep yang sangat jelas dan masuk akal. Kenapa dia tidak berpikir sejauh itu? Mungkin karena sebagian besar kapasitas otaknya sedang digunakan untuk mencoba mengingat apakah puyuh termasuk unggas atau reptil bersayap, sebuah pertanyaan yang tiba-tiba terasa sangat penting.
+
+## Interogasi Kayu dan Konsekuensi Unggas
+
+Tanpa banyak basa-basi lagi, Budi digiring—atau lebih tepatnya, diantar dengan tatapan penuh kemenangan oleh Pak Broto—ke kantor Kepala Sekolah, Ibu Laksmi. Ibu Laksmi adalah seorang wanita paruh baya dengan gaya rambut bob asimetris yang menantang gravitasi dan kegemaran pada bros berbentuk serangga eksotis yang matanya seolah mengawasi setiap gerakan Anda. Kantornya adalah perpaduan aneh antara spa minimalis dan laboratorium alkemis gila, dipenuhi tanaman sukulen dalam pot geometris dan diagram-diagram di dinding yang tampak seperti upaya putus asa untuk menjelaskan teori string menggunakan spidol warna-warni.
+
+"Jadi, Santoso," ujar Ibu Laksmi, suaranya setenang permukaan danau sebelum monster Loch Ness muncul untuk meminta secangkir teh. Nadanya mengandung ancaman tersembunyi yang membuat bulu kuduk Budi berdiri. "Anda telah melakukan tindakan ceroboh yang membahayakan aset paling berharga kita. Warisan sekolah. Kebanggaan kita. Bangku Nomor 7B."
+
+"Saya hanya meletakkan telur di atasnya, Bu," kata Budi lirih, merasa seperti terdakwa dalam pengadilan paling absurd di alam semesta. "Sungguh, hanya sebentar saja. Tidak lebih dari lima detik."
+
+Ibu Laksmi menyesap teh herbal dari cangkir porselen bergambar kumbang badak yang tampak menghakimi. "Lima detik bisa menjadi keabadian dalam skala waktu kayu, Santoso. Kayu Trembesi Meratap, terutama yang berasal dari pohon yang menyaksikan letusan gunung berapi purba, memiliki memori seluler yang sangat kuat. Ia merekam getaran. Ia merasakan energi. Getaran telur mentah, terutama yang memiliki aura ungu lembayung yang tidak biasa seperti milik Anda, bisa membangkitkan... *sesuatu* yang selama ini tertidur."
+
+"*Sesuatu*?" Budi mengulang kata itu, merasa otaknya mulai menyerupai puding yang terlalu lama dijemur.
+
+"Energi laten," bisik Ibu Laksmi, mencondongkan tubuh ke depan seolah hendak membocorkan rahasia negara. Matanya berkilat-kilat. "Bangku itu bukan sekadar bangku, Santoso. Itu adalah... *simpul*. Simpul energi psikis sekolah ini. Titik fokus dari semua harapan, kecemasan, dan contekan yang pernah terjadi di ruangan itu. Jika simpul itu terganggu, seluruh struktur realitas belajar-mengajar bisa mengalami dislokasi temporal. Bayangkan ujian Matematika yang berlangsung selamanya!"
+
+Budi bergidik. Ujian Matematika yang berlangsung selamanya. Itu lebih mengerikan daripada film horor manapun. Dia mulai curiga bahwa teh herbal Ibu Laksmi sebenarnya adalah ramuan halusinogen yang diseduh dengan air mata siswa yang gagal ujian.
+
+Pintu kantor terbuka dan Pak Broto masuk, membawa sebuah perangkat aneh yang terlihat seperti persilangan antara pengering rambut era disko dan detektor logam yang terlalu antusias. "Saya sudah melakukan pemindaian resonansi bio-kayu pada artefak tersebut, Bu Kepala Sekolah," lapornya dengan nada serius. "Hasilnya mengkhawatirkan. Ada residu energi ovoid yang signifikan di kuadran alfa-tujuh. Dan... ada anomali struktural baru pada permukaan."
+
+"Anomali struktural?" tanya Ibu Laksmi, alisnya terangkat begitu tinggi hingga nyaris menyatu dengan garis rambutnya.
+
+"Sebuah ukiran mikro," kata Pak Broto, menyodorkan tablet yang menampilkan gambar hasil perbesaran mikroskopik. Di sudut Bangku 7B, di tempat yang Budi yakin seratus persen sebelumnya hanyalah goresan biasa, kini terukir gambar kecil yang sangat detail: seekor ayam kartun yang sedang mengangkat bahu dengan ekspresi bosan.
+
+Budi menatap gambar itu, otaknya mencoba memproses informasi yang mustahil ini. Ayam mengangkat bahu? Diukir oleh getaran telur puyuh? Apa artinya ini? Apakah bangku itu sedang mengungkapkan ketidakpedulian filosofis terhadap seluruh insiden ini? Atau ini hanya semacam vandalisme supranatural? (Sebagai narator, Budi harus mengakui bahwa pada titik ini, ia sudah tidak bisa membedakan antara realitas, imajinasi, dan efek samping dari kurang tidur).
+
+"Ini pertanda," gumam Ibu Laksmi, matanya menerawang. "Bangku itu tidak senang. Ia merasa eksistensinya direduksi. Dianggap sekadar platform kayu untuk menaruh bokong siswa dan, lebih buruk lagi, telur ilegal."
+
+"Jadi... apa hukumannya, Bu?" tanya Budi, merasa sudah mencapai titik pasrah tertinggi. Mungkin dia akan dihukum membersihkan semua bangku di sekolah dengan sikat gigi atau mengikuti kelas terapi kelompok untuk 'merehabilitasi hubungan antarspesies dengan furnitur'.
+
+Ibu Laksmi tersenyum tipis, senyum yang membuat Budi merasa seperti seekor semut di bawah kaca pembesar. "Hukuman? Oh, tidak, Santoso. Kita tidak percaya pada konsep primitif seperti hukuman di sini. Ini adalah tentang restorasi keseimbangan dan penyembuhan trauma kayu." Ia menunjuk dengan anggun ke sudut kantor, di mana sebuah bangku kayu lain yang tampak sangat menyedihkan dan jelas-jelas kurang perawatan berdiri, seolah sedang menunggu giliran untuk dibuang. "Mulai besok, Anda akan duduk di Bangku Cadangan Nomor 3X—kami menyebutnya 'Bangku Refleksi'. Dan sebagai tugas pemulihan hubungan, Anda harus menulis permintaan maaf resmi sepanjang lima halaman folio bergaris, spasi ganda. Ditujukan, tentu saja, kepada Yang Terhormat Bangku Nomor 7B."
+
+Budi mengerjap. Menulis surat permintaan maaf. Sepanjang lima halaman. Kepada sebuah bangku sekolah. Tentu saja. Logis sekali. Di Sekolah Menengah Harapan Jaya Niskala, ini mungkin adalah puncak dari rasionalitas birokrasi. Dia bertanya-tanya apakah harus menggunakan salam pembuka "Kepada Bangku yang Terhormat" atau cukup "Dear Bangku".
+
+Telur puyuh ungu berbintik lembayung itu sendiri? Nasibnya sudah disegel. Disita oleh Pak Broto untuk "analisis spektroskopi ovoid lanjutan" di laboratorium KPRBO yang terletak di ruang bawah tanah sekolah (di sebelah ruang penyimpanan sapu). Budi punya firasat kuat telur itu pada akhirnya akan berakhir sebagai bagian dari sarapan eksperimental Pak Broto, mungkin dicampur dengan larutan Benedict sisa praktikum Biologi dan sejumput ambisi ilmiah yang sedikit melenceng dari jalur kewarasan.
+
+Saat Budi berjalan gontai keluar dari kantor Kepala Sekolah, menyusuri koridor yang dindingnya dihiasi poster-poster motivasi yang semakin terasa ironis, dia melirik sekilas ke arah Kelas XI IPA 2. Dari celah pintu yang sedikit terbuka, dia bisa bersumpah melihat secercah cahaya ungu redup berdenyut lembut dari arah Bangku Nomor 7B. Atau mungkin itu hanya pantulan lampu neon pada pernis kayu yang memang sudah agak aneh. Sulit untuk memastikannya di sekolah ini. Satu hal yang pasti, dia tidak akan pernah bisa melihat bangku—atau telur puyuh—dengan cara yang sama lagi. Dan ukiran ayam kecil yang mengangkat bahu itu? Mungkin itu benar-benar hanya coretan iseng siswa dari dekade sebelumnya. Atau mungkin, hanya mungkin, itu adalah cara bangku itu mengatakan, "Yah, beginilah hidup di Harapan Jaya Niskala." Siapa yang tahu?
+
+---
+**Illustration:** "An absurdly detailed illustration of a lone, antique wooden school desk (Bangkul 7B) sitting spotlit in an empty, slightly spooky classroom at night. The desk has a faint purple aura around it. On its surface, clearly visible, is a tiny, intricate carving of a cartoon chicken shrugging nonchalantly. Next to the desk, on the floor, lies a single, forgotten purple-speckled quail egg that seems to glow faintly. The overall mood is mysterious, slightly comedic, and utterly bizarre."

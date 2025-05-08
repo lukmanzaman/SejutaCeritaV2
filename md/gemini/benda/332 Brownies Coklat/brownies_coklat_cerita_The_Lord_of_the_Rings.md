@@ -1,0 +1,100 @@
+# Perjalanan Manis yang Sedikit Gosong Menuju Kawah Dandang
+
+Frodojo Bagong menyeka keringat di dahinya yang mulai dipenuhi remah-remah coklat. Perjalanan ini lebih melelahkan dari yang ia bayangkan, terutama karena beban yang menggantung di lehernya bukan sekadar logam mulia, melainkan Kue Cincin Coklat Legendaris buatan Sauronggo si Pembuat Roti Gelap. Kue itu, dibungkus daun pisang yang sudah agak layu, memancarkan aroma coklat pekat yang membuat perut keroncongan bahkan bagi mereka yang baru saja menyantap nasi padang porsi jumbo.
+
+Bersamanya, Sambal Gamji, sahabat setianya yang membawa tas ransel penuh botol sambal berbagai merek dan tingkat kepedasan, terengah-engah. "Mas Frodojo," katanya di sela napas yang berat, "Yakin kita lewat jalan pintas 'Gang Senggol Rejeki Nomplok' ini? Rasanya lebih mirip labirin diskon pakaian bekas daripada jalan menuju keselamatan."
+
+Frodojo menghela napas. "Gandalfiyah bilang ini rute tercepat untuk menghindari Mata-Mata Kecap Manisnya Sauronggo. Katanya, mereka alergi terhadap aroma diskon dan debu nostalgia." Memang benar, udara di gang sempit itu dipenuhi aroma kapur barus dan deterjen murah, cukup untuk membuat makhluk paling jahat sekalipun bersin tak terkendali.
+
+## Babak Awal: Warisan Tak Terduga dan Secangkir Kopi Instan
+
+Semua kekacauan ini dimulai beberapa minggu lalu di Desa Suka Ngemil, kampung halaman Frodojo yang damai, tempat puncak ambisi warganya adalah memenangkan lomba makan kerupuk tingkat RT. Pamannya, Bilbo Bagong, seorang kolektor perangko eksentrik dan penikmat teh tubruk kawakan, tiba-tiba memutuskan untuk pensiun dari petualangan mencari resep rahasia dan pindah ke Panti Jompo Tepian Pantai sambil menulis memoar berjudul "Ada dan Kembali Lagi, Sekalian Beli Oleh-Oleh".
+
+Sebelum berangkat, Bilbo mewariskan benda paling berharga miliknya kepada Frodojo: Kue Cincin Coklat Legendaris yang ia temukan secara tak sengaja di dasar laci lemari dapurnya, tersembunyi di bawah tumpukan resep bolu kukus gagal. Awalnya Frodojo mengira itu hanya brownies biasa, sedikit bantat mungkin, tapi enak. Namun, kedatangan Gandalfiyah si Penyihir Merangkap Sales Mi Instan mengubah segalanya.
+
+"Frodojo, anakku," kata Gandalfiyah dengan nada serius, sambil meniup-niup mi kuah rasa kari ayam di mangkuknya, "itu bukan sekadar brownies. Itu adalah Kue Cincin Coklat Utama, yang dibuat oleh Sauronggo di Kawah Dandang Gunung Gedumbrangan! Satu gigitan saja bisa membuat pemakainya ketagihan parah, mendambakan manisnya sampai lupa daratan, dan akhirnya hanya bisa berkomunikasi lewat status media sosial berisi keluhan tentang harga gula."
+
+Gandalfiyah kemudian melakukan tes sederhana. Ia melemparkan sepotong kecil Kue Cincin itu ke dalam api unggun darurat yang dibuat dari tumpukan koran bekas. Anehnya, kue itu tidak meleleh atau gosong. Malah, muncul tulisan samar berbahasa Jawa Kuno bercampur istilah perbankan di permukaannya: *Siji Kue Kanggo Mrentah Kabeh, Siji Kue Kanggo Nemokake Kabeh, Siji Kue Kanggo Nggawa Kabeh lan Ing Petengan Kudu Didol Cicilan 0%*. (Satu Kue untuk Menguasai Semua, Satu Kue untuk Menemukan Mereka, Satu Kue untuk Membawa Mereka Semua dan Dalam Kegelapan Harus Dijual dengan Cicilan 0%).
+
+"Lihat?" seru Gandalfiyah, nyaris menumpahkan kuah minya. "Kue ini terlalu berbahaya untuk disimpan di Desa Suka Ngemil. Bahkan Pak RT bisa tergoda menggunakannya untuk memenangkan arisan PKK. Kue ini harus dihancurkan di tempat ia dibuat: Kawah Dandang Gunung Gedumbrangan, satu-satunya tempat dengan panas yang cukup untuk melelehkan coklat abadi dan menghilangkan klausul cicilannya."
+
+Di sinilah Frodojo, ditemani Sambal Gamji yang setia karena diiming-imingi persediaan sambal seumur hidup, memulai perjalanannya. Gandalfiyah berjanji akan menyusul setelah menyelesaikan urusan penting: menukarkan kupon diskon mi instan yang akan kedaluwarsa.
+
+## Rapat Darurat di Rumah Makan Padang 'Rivendell Sejahtera'
+
+Perjalanan mereka membawa Frodojo dan Sambal melewati Hutan Jati Diri yang Hilang, tempat pohon-pohonnya sering lupa mereka pohon apa dan kadang mencoba menyamar jadi tiang listrik atau jemuran. Mereka nyaris tersesat selamanya jika tidak bertemu dengan rombongan Peri Warteg yang dipimpin oleh Legowo Las, peri dengan tatapan mata setenang pelanggan yang menunggu pesanan nasi rames datang. Para Peri Warteg ini sedang dalam misi mencari sumber mata air awet muda yang konon bisa membuat gorengan tetap renyah selama seminggu.
+
+Legowo Las, setelah mendengar kisah Frodojo (dan mencicipi sedikit sambal bawang milik Sambal Gamji), menyarankan mereka untuk pergi ke Rumah Makan Padang 'Rivendell Sejahtera', tempat pertemuan para tokoh penting dari berbagai penjuru negeri diadakan. Rumah makan ini terkenal bukan hanya karena rendangnya yang legendaris, tetapi juga karena pemiliknya, Elrondang Pohan, seorang keturunan Peri Warteg yang bijaksana dan selalu memastikan semua tamu mendapat porsi otak gulai yang sama.
+
+Di Rivendell Sejahtera, suasana tegang. Perwakilan dari berbagai suku berkumpul: Kurcaci Bengkel dari Pegunungan Karburator yang dipimpin Gimbal Li si Jago Las Argon, Manusia dari Kerajaan Pasar Induk pimpinan Boromiryo si Pedagang Bumbu, dan tentu saja, Gandalfiyah yang baru tiba dengan napas terengah-engah sambil membawa sekarung mi instan bonus. Turut hadir pula Arang Goreng, seorang penjual arang keliling misterius yang ternyata adalah pewaris terakhir takhta Kerajaan Kompor Minyak Tanah yang telah lama hilang, dikenali dari cincin batu akik bermotif naga batuk yang dipakainya.
+
+Elrondang Pohan, dengan wibawa seorang manajer restoran yang menangani komplain pelanggan soal kuah gulai kurang kental, membuka rapat. "Saudara-saudara," katanya, "Kue Cincin Coklat ini adalah ancaman bagi kita semua. Sauronggo ingin menguasai pasar camilan dunia, memaksa kita semua hanya makan brownies buatannya yang, jujur saja, agak terlalu manis dan pakai margarin murah."
+
+Perdebatan sengit pun terjadi. Para Kurcaci Bengkel ingin melebur Kue Cincin itu menjadi kunci pas ukuran jumbo. Manusia ingin menggunakannya sebagai jaminan pinjaman lunak untuk modal usaha ternak lele. Peri Warteg mengusulkan agar Kue itu dijadikan topping es campur edisi terbatas.
+
+Boromiryo, dengan semangat membara seorang sales panci, mencoba merebut Kue Cincin itu dari Frodojo. "Berikan padaku! Dengan Kue ini, Kerajaan Pasar Induk akan kembali jaya! Kita bisa mengendalikan harga cabai rawit!" Namun, saat menyentuh daun pisang pembungkusnya, ia merasakan dorongan aneh untuk membeli semua stok emping melinjo di Rivendell Sejahtera. Ia mundur ketakutan.
+
+Akhirnya, Frodojo, dengan keberanian yang hanya bisa disaingi oleh orang yang nekat makan seblak level 10, menawarkan diri. "Saya... saya akan membawa Kue Cincin ini ke Gunung Gedumbrangan," katanya lirih, suaranya nyaris tenggelam oleh suara orang mengunyah kerupuk kulit. "Meskipun saya tidak tahu jalannya, dan terus terang, saya lebih suka donat meses."
+
+Gandalfiyah mengangguk setuju. "Keputusan yang bijak, Frodojo. Tapi kau tidak akan sendirian." Maka terbentuklah Persaudaraan Kue Cincin: Frodojo sebagai Pembawa Kue, Sambal Gamji sebagai Ahli Persambalan, Gandalfiyah sebagai Konsultan Perjalanan dan Mi Instan, Arang Goreng sebagai Penunjuk Jalan dan Ahli Bakar Sate, Legowo Las sebagai Pengamat Jarak Jauh dan Penilai Kerenyahan Gorengan, Gimbal Li sebagai Ahli Struktur dan Perbaikan Darurat, serta dua sepupu jauh Frodojo yang iseng ikut, Meriangdok Brandybuckpalan dan Pipin Tukimin, yang lebih tertarik pada prospek wisata kuliner di sepanjang perjalanan. Boromiryo juga memutuskan ikut, sebagian karena rasa bersalah, sebagian lagi karena penasaran apakah di Gunung Gedumbrangan ada potensi buka cabang pasar bumbu.
+
+## Melewati Goa Minimarket Angker dan Hutan Lorien Lorong Indah
+
+Perjalanan Persaudaraan Kue Cincin dimulai dengan semangat tinggi, namun segera diuji. Rencana awal melewati Celah Pegunungan Karburator gagal karena longsoran baut dan mur raksasa yang disebabkan oleh pertengkaran antara dua klan Kurcaci Bengkel mengenai merek oli samping terbaik.
+
+Gandalfiyah, setelah berkonsultasi dengan peta promosi minimarket yang ia simpan di topinya, memutuskan rute alternatif: melewati Goa Minimarket Angker Moria Mart. Konon, tempat itu dulunya adalah jaringan minimarket 24 jam yang megah milik para Kurcaci Bengkel, namun ditinggalkan setelah mereka menggali terlalu dalam dan membangunkan Balrog Kasir Galak, makhluk api dan bayangan yang marah karena tidak diberi kembalian receh yang pas.
+
+Suasana di dalam Moria Mart mencekam. Rak-rak kosong berdebu, mesin kasir kuno teronggok diam, dan hanya suara tetesan air dari pendingin minuman rusak yang memecah kesunyian. Mereka menemukan buku catatan kasir terakhir, yang isinya bukan transaksi penjualan, melainkan keluhan tentang shift malam yang panjang dan pelanggan yang suka menawar harga mi instan.
+
+Tiba-tiba, suara drum aneh terdengar dari kedalaman lorong deterjen. "Itu pasti Ork Gerombolan Cicilan Macet!" bisik Gimbal Li. "Mereka datang menagih hutang!" Persaudaraan pun diserang oleh gerombolan makhluk hijau pesing yang membawa map tagihan dan pentungan karet. Pertarungan sengit terjadi di antara rak-rak makanan ringan kedaluwarsa. Legowo Las memanah dengan presisi luar biasa menggunakan sedotan sebagai anak panah, Arang Goreng menebas dengan gagang sapu ijuk warisan, dan Gimbal Li mengayunkan kunci inggris raksasa.
+
+Di tengah kekacauan, Gandalfiyah berhadapan dengan Balrog Kasir Galak di atas jembatan sempit yang terbuat dari tumpukan krat minuman soda. "Kamu... TIDAK BOLEH LEWAT... sebelum membayar tagihan listrik!" raung Balrog itu, mengacungkan struk belanja raksasa yang membara. Gandalfiyah membalas dengan mengayunkan tongkatnya, sebuah gagang pel yang dimodifikasi dengan lampu LED hemat energi. "Aku adalah Pelayan Api Rahasia Penjaga Promo Gajian! Kembalilah ke bagian gudang! Kegelapan tidak akan mengalahkanmu... eh, maksudku, kamu tidak akan mengalahkanku!"
+
+Dengan teriakan terakhir, Gandalfiyah dan Balrog itu jatuh ke dalam jurang diskon abadi di bawah jembatan. Persaudaraan Kue Cincin berhasil lolos dari Moria Mart, namun kehilangan pemimpin mereka. Arang Goreng, dengan berat hati, mengambil alih kepemimpinan. Batu akik naga batuk di jarinya tampak bersinar redup, seolah merasakan tanggung jawab baru.
+
+Mereka melanjutkan perjalanan menuju Hutan Lorien Lorong Indah, sebuah kompleks perumahan mewah yang dihuni oleh Peri Warteg kelas atas. Tempat itu dipimpin oleh Ratu Galadrielita Siregar, seorang peri yang kecantikannya hanya bisa disaingi oleh kilau minyak di atas tumis kangkungnya, dan suaminya, Celeborn Siregar, yang lebih banyak menghabiskan waktu bermain catur dengan tupai.
+
+Galadrielita menerima mereka dengan ramah, meskipun sedikit curiga dengan aroma sambal terasi yang dibawa Sambal Gamji. Ia menawarkan tempat beristirahat dan mengisi ulang persediaan logistik (terutama kerupuk udang dan es teh manis). Di depan Cermin Ajaib Air Kobokan miliknya, Galadrielita menunjukkan visi masa depan kepada Frodojo: gambaran Desa Suka Ngemil yang semua warganya menjadi gemuk dan malas karena kecanduan brownies Sauronggo, hanya duduk-duduk sambil menonton sinetron dan memesan makanan via aplikasi ojek daring.
+
+"Bebanmu berat, Pembawa Kue," kata Galadrielita, suaranya selembut kuah opor ayam. "Bahkan yang terkecil pun dapat mengubah arah masa depan... terutama jika mereka membawa camilan yang tepat." Ia kemudian memberikan hadiah kepada anggota Persaudaraan: Legowo Las mendapat busur baru yang bisa menembakkan tusuk sate dengan akurasi tinggi, Arang Goreng mendapat sarung tangan anti panas untuk memegang arang membara, Gimbal Li mendapat helm proyek bertanda tangan Celeborn, Sambal Gamji mendapat satu set ulekan dan cobek dari batu andesit pilihan, dan Frodojo mendapat botol kecil berisi cahaya bintang Earendil Martabak Terang Bulan, yang katanya bisa menerangi tempat gelap dan membuat silau para penagih hutang.
+
+## Perpecahan dan Perjalanan Masing-Masing
+
+Setelah meninggalkan Lorien Lorong Indah dengan perahu-perahu berbentuk bebek karet raksasa menyusuri Sungai Anduin Anak Ciliwung, Persaudaraan mulai merasakan tekanan. Boromiryo, yang semakin terpengaruh oleh bisikan Kue Cincin yang menjanjikan diskon pupuk urea tak terbatas, mencoba lagi merebut Kue itu dari Frodojo di dekat Air Terjun Rombongan Karyawisata.
+
+"Mengapa kau menyia-nyiakan kekuatan ini, makhluk kecil?" desak Boromiryo, matanya berkilat-kilat oleh hasrat akan tender pengadaan sembako. "Berikan padaku! Aku akan menggunakannya untuk kebaikan Pasar Induk!"
+
+Frodojo, teringat akan visi di Cermin Air Kobokan dan peringatan Gandalfiyah tentang bahaya cicilan 0%, berhasil melarikan diri menggunakan kekuatan botol cahaya Galadrielita yang menyilaukan Boromiryo sejenak. Ia memutuskan untuk melanjutkan perjalanan ke Gunung Gedumbrangan sendirian, agar tidak membahayakan teman-temannya lagi.
+
+Namun, Sambal Gamji, dengan loyalitas setinggi tumpukan piring kotor di warteg setelah jam makan siang, menolak meninggalkannya. "Saya tidak akan meninggalkan Mas Frodojo," katanya tegas, sambil mengacungkan botol sambal rawitnya. "Meskipun jalannya penuh tanjakan dan tidak ada warung kopi."
+
+Sementara itu, sisa Persaudaraan diserang oleh Uruk-hai Preman Pasar, pasukan elite Sauronggo yang direkrut dari para preman pasar yang gagal tes masuk satpam kompleks. Dalam pertempuran sengit, Boromiryo, yang akhirnya sadar dari pengaruh Kue Cincin setelah kepalanya terbentur durian jatuh, bertarung dengan gagah berani untuk melindungi Meriangdok dan Pipin. Ia gugur setelah terkena lemparan bertubi-tubi dari timbangan duduk karatan, namun sempat meniup terompet tanduk kerbaunya yang bunyinya mirip klakson metromini, memberi tanda bahaya kepada Arang Goreng, Legowo Las, dan Gimbal Li.
+
+Meriangdok dan Pipin diculik oleh Uruk-hai. Arang Goreng, Legowo Las, dan Gimbal Li pun memulai pengejaran epik melintasi dataran luas yang dipenuhi ilalang dan spanduk caleg kedaluwarsa, bertekad menyelamatkan kedua hobbit—maksud saya, Orang Kaki Bulu Desa Konoha Tiruan—tersebut. Petualangan mereka terpisah, masing-masing menuju takdirnya sendiri.
+
+## Mendaki Gunung Gedumbrangan dan Pertarungan Final di Kawah Dandang
+
+Frodojo dan Sambal Gamji melanjutkan perjalanan mereka menuju Mordor Warung Kopi, wilayah kekuasaan Sauronggo. Medannya berat: tanah tandus yang baunya seperti ban bekas terbakar, diselingi sungai lahar coklat panas (yang ternyata memang lelehan coklat berkualitas rendah). Udara dipenuhi debu vulkanik dan aroma gula gosong.
+
+Mereka dipandu oleh Goolam, makhluk kurus kering menyedihkan yang dulunya adalah seorang penikmat kue bernama Smeagolono, sampai ia menemukan Kue Cincin Coklat itu bertahun-tahun lalu dan menjadi budaknya. Goolam terobsesi dengan Kue itu, menyebutnya "Manisanku", dan terus-menerus bergumam tentang resep rahasia dan tingkat kemanisan yang pas. Ia setuju memandu Frodojo dan Sambal melewati jalan rahasia menuju Gunung Gedumbrangan, namun diam-diam berencana merebut kembali "Manisanku".
+
+Jalan rahasia itu ternyata adalah sarang Sheloba si Laba-Laba Penjual Kain Kiloan, makhluk raksasa mengerikan yang menjerat korbannya dengan jaring sekuat benang layangan cap gelasan super tajam, lalu membungkusnya seperti lontong. Frodojo nyaris menjadi santapannya jika bukan karena keberanian Sambal Gamji yang menyerang Sheloba dengan botol cahaya Galadrielita dan sebotol sambal Carolina Reaper terpedas miliknya. Cahaya bintang dan rasa pedas ekstrem itu membuat Sheloba mundur kesakitan ke dalam kegelapan lapaknya.
+
+Akhirnya, setelah perjalanan yang terasa seperti mengantre sembako murah di hari libur nasional, Frodojo dan Sambal tiba di lereng Gunung Gedumbrangan. Kawah Dandang raksasa di puncaknya memuntahkan asap hitam beraroma coklat pahit. Di sinilah Sauronggo mengawasi pembuatan brownies pasukannya dari Menara Gelapnya yang berbentuk seperti oven tangkring raksasa, Mata Sauronggo yang berupa lampu sorot stadion bekas terus mengamati seluruh negeri.
+
+Di tepi Kawah Dandang, saat Frodojo bersiap melemparkan Kue Cincin Coklat itu ke dalam lahar coklat mendidih, ia merasakan kekuatan penuh Kue itu untuk terakhir kalinya. Bisikan manis tentang rasa coklat yang lumer di mulut, kebahagiaan instan, dan promo beli 2 gratis 1 memenuhi pikirannya. "Tidak..." bisik Frodojo, "Kue ini... milikku!" Ia menyarungkan Kue Cincin itu ke jarinya, dan seketika tubuhnya terasa dialiri energi gula dosis tinggi.
+
+Namun, Goolam, yang telah mengikuti mereka diam-diam, melompat dari balik batu. "Manisankuuu!" teriaknya, lalu menggigit jari Frodojo hingga putus dan merebut Kue Cincin itu. Dengan Kue Cincin di tangannya, Goolam menari-nari kegirangan di tepi kawah, merayakan kemenangannya mendapatkan kembali sumber kebahagiaan diabetesnya. Saking gembiranya, ia kehilangan keseimbangan dan terjatuh ke dalam lahar coklat panas di bawah, sambil memeluk erat Kue Cincin Coklat Legendaris.
+
+"Tidaaaak! Manisankuuu... agak gosong!" teriak Goolam untuk terakhir kalinya sebelum lenyap ditelan lahar coklat.
+
+Kue Cincin Coklat itu akhirnya hancur. Seketika, Gunung Gedumbrangan bergetar hebat. Menara Gelap Sauronggo runtuh berkeping-keping seperti biskuit kering. Kekuatan Sauronggo, yang terikat pada Kue Cincin dan jaringan distribusi browniesnya, lenyap. Langit Mordor Warung Kopi yang tadinya gelap dan berasap perlahan cerah, menampakkan pemandangan warung-warung kopi lain yang selama ini tertutup kabut persaingan tidak sehat.
+
+Frodojo dan Sambal Gamji diselamatkan oleh Gandalfiyah (yang ternyata tidak benar-benar jatuh, melainkan hanya terpeleset dan mendarat di tumpukan karung terigu empuk di dasar jurang diskon, lalu naik elang raksasa yang kebetulan sedang mengantar paket kilat) tepat sebelum Kawah Dandang meledak dalam hujan remah-remah coklat terakhir.
+
+Perang Kue Cincin berakhir. Arang Goreng berhasil merebut kembali takhta Kerajaan Kompor Minyak Tanah dan memodernisasinya menjadi Kerajaan Kompor Gas Subsidi 3 Kg. Ia menikahi Arwenita, putri Elrondang Pohan yang ahli membuat peyek kacang. Legowo Las dan Gimbal Li menjadi sahabat karib, sering berdebat soal mana yang lebih baik: tempe mendoan atau bakwan jagung. Meriangdok dan Pipin menjadi pahlawan di Desa Suka Ngemil, terkenal karena kisah mereka diculik preman pasar.
+
+Frodojo dan Sambal Gamji kembali ke desa sebagai pahlawan, disambut dengan pesta makan-makan besar (minus brownies). Namun, Frodojo, yang jarinya tergigit Goolam dan jiwanya tersentuh oleh manisnya Kue Cincin, merasa tidak lagi sepenuhnya betah di kampung halamannya. Beberapa waktu kemudian, ia bersama Bilbo dan Gandalfiyah (yang sudah bosan jadi sales mi instan) memutuskan untuk berlayar ke Negeri Seberang Lautan Susu Kental Manis, tempat para pahlawan dan penikmat rasa manis sejati beristirahat dengan tenang. Sambal Gamji, setelah memastikan persediaan sambalnya aman, akhirnya menjadi kepala desa Suka Ngemil, memastikan warganya makan seimbang dan tidak lupa menyikat gigi setelah ngemil. Dan begitulah akhir kisah Kue Cincin Coklat, sebuah legenda tentang bahaya ketagihan gula dan pentingnya membaca komposisi bahan sebelum membeli.
+
+---
+**Illustration:** "An absurdly epic scene: Frodojo, a small furry-footed man in simple village clothes but with wide, determined eyes, stands precariously on the jagged, crumbly edge of a vast, steaming volcano crater (Gunung Gedumbrangan). The crater is filled not with lava, but with thick, bubbling, molten chocolate. Behind him, Sambal Gamji, carrying a backpack overflowing with various Indonesian chili sauce bottles ('sambal'), looks on with worry. In the air above the chocolate lava, the Gollum-parody character Goolam, a skinny, wretched creature, is falling mid-air, clutching a single, perfectly round chocolate brownie with a hole in the center (the Kue Cincin Coklat) joyfully but tragically towards the molten chocolate below. In the far distance, a giant, crumbling tower shaped like an old-fashioned Indonesian 'oven tangkring' collapses spectacularly. The overall mood is a comical blend of high fantasy drama and mundane snack food obsession."

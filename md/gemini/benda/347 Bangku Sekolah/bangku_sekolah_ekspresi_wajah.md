@@ -1,0 +1,46 @@
+# Ekspresi Kayu Ulin Kurang Ajar
+
+## Sebuah Institusi Pendidikan dengan Masalah Furnitur
+
+Akademi Unggul Budi Pekerti (sering disingkat AUBP, atau oleh siswanya, "Agak Usang Bangku Peninggalannya") adalah sebuah institusi yang bangga akan dua hal: tingkat kelulusan 98,7% (angka yang dicapai dengan sedikit kreativitas dalam mendefinisikan "lulus") dan koleksi bangku sekolahnya yang diklaim berasal dari era kolonial, meskipun beberapa terlihat mencurigakan mirip dengan model diskon dari toko furnitur lokal tahun lalu. Namun, bukan usia bangku yang menjadi buah bibir, melainkan satu spesimen khusus di sudut ruang kelas 3 IPA-2: Bangku 7B.
+
+Bangku 7B, secara fisik, tidak menonjol. Warnanya coklat pudar standar, permukaannya dihiasi grafiti generasi siswa yang menyatakan cinta abadi pada band-band yang sudah bubar dan rumus-rumus fisika yang salah, serta bekas permen karet yang mengeras menjadi fosil modern. Yang membuatnya legendaris adalah efeknya yang aneh pada otot-otot wajah penghuninya. Duduk di Bangku 7B, menurut rumor yang lebih gigih dari lumut di dinding kamar mandi sekolah, akan memicu serangkaian ekspresi wajah yang tak terkendali, membingungkan, dan seringkali sangat tidak pantas.
+
+## Insiden Agnes dan Alis yang Berpetualang
+
+Semuanya mencapai puncaknya pada suatu Selasa pagi yang cerah dan penuh potensi kebosanan. Agnes Periwinkle, seorang siswi yang terkenal dengan wajahnya yang setenang permukaan danau beku di Antartika (bahkan ketika diberi tahu bahwa ujian matematika dimajukan *dan* esai sejarahnya secara tidak sengaja digunakan sebagai alas pot bunga oleh petugas kebersihan), terpaksa duduk di Bangku 7B karena keterlambatan akibat insiden tragis melibatkan seekor tupai dan roti bakar selai kacangnya.
+
+Awalnya, tidak ada yang aneh. Agnes duduk, mengeluarkan buku catatan dengan efisiensi robotik. Namun, sekitar lima menit memasuki penjelasan Pak Dibyo tentang siklus Krebs (subjek yang biasanya hanya memicu ekspresi kantuk universal), wajah Agnes mulai melakukan hal-hal yang menentang hukum anatomi dan kesopanan sosial.
+
+Dimulai dengan kedutan kecil di sudut bibir kirinya, seolah sedang menahan tawa geli mendengar lelucon paling pribadi di alam semesta. Ini dengan cepat berkembang menjadi seringai lebar yang akan membuat Joker bangga, sebelum tiba-tiba berubah menjadi ekspresi kesedihan mendalam seorang penyair yang baru saja kehilangan metafora favoritnya. Kemudian, alisnya. Oh, alisnya! Mereka bergerak independen, satu naik dengan rasa ingin tahu seorang ilmuwan yang menemukan spesies baru, sementara yang lain menukik tajam seperti elang yang mengincar mangsa, atau mungkin hanya seperti seseorang yang baru saja menginjak mainan balok tanpa alas kaki.
+
+Seluruh kelas, termasuk Pak Dibyo yang sempat mengira siklus Krebs akhirnya "kena" di generasi ini, terpaku. Rentetan ekspresi berlanjut: kebingungan total, kemarahan membara seorang tiran yang kopinya kurang manis, kegembiraan murni seorang anak kecil yang diberi kuda poni (meskipun kuda poninya tak terlihat), dan diakhiri dengan tatapan kosong seseorang yang mencoba mengingat apakah dia sudah mematikan kompor... padahal rumahnya tidak punya kompor. Lalu, sama tiba-tibanya seperti dimulai, wajah Agnes kembali ke kondisi standar pabrik: tenang, datar, tanpa emosi. Dia hanya mengerjap sekali, seolah baru sadar dari lamunan singkat tentang klasifikasi jamur.
+
+## Investigasi Ilmiah (dan Sedikit Panik)
+
+Insiden Agnes memicu kehebohan. Profesor Quentin Quibble, guru Fisika Kuantum Terapan (mata pelajaran yang keberadaannya di kurikulum SMA masih menjadi misteri), mendeklarasikan ini sebagai fenomena "Resonansi Mimetik Sub-atomik Kayu". Dia muncul keesokan harinya dengan diagram rumit yang melibatkan boson Higgs, serat kayu ulin, dan apa yang tampak seperti resep kue bolu. "Jelas sekali," katanya dengan antusiasme yang biasanya diperuntukkan bagi penemuan partikel baru, "bahwa struktur molekuler unik bangku ini berinteraksi dengan medan bio-elektrik korteks prefrontal, menyebabkan kebocoran emosional sporadis yang termanifestasi sebagai... yah, apa pun yang baru saja kita saksikan." Teorinya disambut dengan tatapan kosong kolektif.
+
+Kepala Sekolah Sternwood, seorang pria yang hidup dalam ketakutan konstan terhadap tiga hal (inspeksi mendadak, tuntutan hukum dari orang tua, dan penggunaan koma Oxford yang tidak tepat), mencoba meredam situasi. "Mungkin hanya... angin," sarannya dengan lemah, meskipun ruang kelas itu kedap udara seperti bunker nuklir. "Atau mungkin Agnes alergi terhadap... debu? Debu spesifik Bangku 7B?"
+
+Teori-teori lain bermunculan di kalangan siswa. Ada yang menyalahkan hantu mantan siswa yang gagal ujian kimia dan kini menghantui bangku itu dengan ekspresi penyesalan abadi. Ada yang menduga ini adalah efek samping misterius dari minuman energi baru yang dijual di kantin (yang bahan-bahannya memang tampak mencurigakan mirip cairan pembersih industri). Yang paling populer adalah teori bahwa seseorang telah melapisi bangku itu dengan ekstrak cabai super pedas yang tak terlihat, menyebabkan reaksi wajah yang menyakitkan namun lucu.
+
+## Penemuan di Bawah Permukaan (dan Permen Karet)
+
+Adalah Barnaby "Barns" Pringle, seorang siswa yang kemampuannya untuk berada di tempat yang salah pada waktu yang tepat hampir legendaris, yang secara tidak sengaja menemukan kebenaran. Dihukum membersihkan permen karet dari bawah semua bangku kelas (hukuman standar untuk kejahatan yang tidak jelas seperti "kelihatan mencurigakan di dekat ruang guru"), Barns sedang berjuang dengan fosil permen karet particularmente degil di bawah Bangku 7B. Saat itulah dia melihatnya.
+
+Tertempel di bagian paling tersembunyi dari kayu, sebuah plakat logam kecil seukuran perangko, nyaris tak terlihat di bawah lapisan debu dan sisa-sisa peradaban permen karet. Tulisannya terukir halus: *"Properti Zorp Corp - Kayu Emosi™ (Prototipe Gamma) - Tangani dengan Hati-hati atau Sedikit Hiburan. Peringatan: Dapat Menyebabkan Ekspresi Wajah Spontan, Kebingungan Ringan, dan Keinginan Mendadak untuk Bergabung dengan Sirkus."*
+
+Zorp Corp. Perusahaan terkenal yang pernah mencoba memasarkan pemanggang roti yang bisa mengirim roti panggang ke masa lalu (dengan hasil yang bisa ditebak: paradoks sarapan yang membingungkan) dan sepatu kets yang solnya terbuat dari keju (konsep menarik, implementasi berantakan). Kayu Emosi™. Itu menjelaskan segalanya. Atau mungkin tidak sama sekali, tapi setidaknya memberikan nama pada absurditas itu.
+
+## Klimaks Furnitur dan Birokrasi
+
+Penemuan Barns (setelah dia berhasil meyakinkan Profesor Quibble bahwa itu bukan halusinasi akibat terlalu banyak menghirup uap pembersih) menyebabkan kehebohan baru. Quibble, bersenjatakan alat pengukur medan kuantum buatannya sendiri (yang tampak mencurigakan mirip pengocok telur yang dimodifikasi), mencoba "memetakan matriks emosional" kayu tersebut. Hasilnya adalah wajah Profesor Quibble sendiri yang secara singkat mengadopsi bentuk geometris yang mustahil, menyerupai persilangan antara segi delapan bingung dan teko teh yang sangat terkejut.
+
+Kepala Sekolah Sternwood, kini di ambang kepanikan penuh, memutuskan tindakan tegas. Mengutip Peraturan Sekolah Pasal 481-C ("Tentang Penyitaan Furnitur yang Menunjukkan Kecenderungan Emosional Non-Regulasi"), dia memerintahkan petugas kebersihan, Pak Bejo (seorang pria stois yang ekspresinya tidak berubah bahkan ketika menemukan ular di laci mejanya), untuk memindahkan Bangku 7B ke "gudang barang bukti" (yaitu, ruang bawah tanah yang lembap tempat barang-barang terlupakan pergi untuk mati).
+
+Pemindahan Bangku 7B berlangsung dengan khidmat yang aneh, seolah-olah mereka sedang mengusung artefak suci atau bom yang belum meledak. Keesokan harinya, sebuah bangku baru yang identik muncul di tempatnya. Tidak ada yang tahu pasti apakah itu bangku yang benar-benar baru atau Bangku 7B yang telah "dinetralkan" oleh Pak Bejo menggunakan metode yang tidak ingin diketahui siapa pun.
+
+Agnes Periwinkle kembali ke ketenangan wajahnya yang biasa, meskipun beberapa siswa bersumpah melihat alisnya sedikit berkedut saat pelajaran Sejarah membahas Revolusi Prancis. Profesor Quibble menulis makalah setebal 200 halaman tentang "Implikasi Psiko-Kayu dalam Pedagogi Modern," yang segera hilang dalam sistem arsip sekolah. Dan Barnaby Pringle? Dia masih membersihkan permen karet, merenungkan misteri alam semesta dan mengapa prototipe Zorp Corp selalu berakhir di tempat paling tidak terduga. Kehidupan di AUBP kembali normal, atau setidaknya, senormal mungkin di tempat di mana bangku bisa memiliki krisis paruh baya emosional.
+
+---
+**Illustration:** "A chaotic high school classroom scene. In the center, a bewildered-looking student sits rigidly on an ordinary wooden school bench (Bench 7B), but their face is rapidly cycling through hilariously exaggerated expressions: maniacal grin, weeping tragedy mask, one eyebrow quizzically arched while the other furrows angrily, ending with the blank stare of existential dread. Around them, classmates stare in stunned silence, except for a mad-scientist type teacher in the foreground excitedly pointing a device resembling a modified egg whisk at the bench, his own face momentarily resembling a surprised teapot. A tiny, almost invisible metal plaque is visible under the bench."

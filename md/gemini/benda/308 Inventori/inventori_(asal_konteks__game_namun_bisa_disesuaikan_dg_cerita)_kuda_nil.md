@@ -1,0 +1,44 @@
+# Menampung Raksasa dalam Pikiran
+
+## Tentang Budi dan Ruang Ekstra yang Tidak Dimintanya
+
+Budi Prakoso adalah tipe pria yang melipat kaos kakinya berpasangan sebelum dimasukkan ke laci, mengurutkan bumbu dapur berdasarkan abjad *dan* tanggal kedaluwarsa, serta memiliki jadwal terperinci untuk menyirami kaktus mini di mejanya – jadwal yang, harus diakui, lebih padat daripada kehidupan sosialnya. Hidup Budi adalah simfoni keteraturan di tengah hiruk-pikuk dunia yang cenderung serampangan. Sampai suatu Selasa pagi yang biasa saja, ketika dia mencoba menyimpan klip kertas cadangan dan secara tidak sengaja menyimpannya... entah di mana.
+
+Bukan di saku celananya, bukan pula terjatuh di bawah meja seperti yang biasa terjadi pada benda-benda kecil pengganggu gravitasi. Klip kertas itu lenyap begitu saja dari ujung jarinya, namun Budi merasakan sensasi samar bahwa benda itu masih *ada*, tersimpan rapi di semacam ruang non-fisik yang baru saja terbuka di benaknya. Dia menyebutnya "Inventori Pikiran Pribadi™", meskipun belum ada lembaga paten yang mau mengakui keberadaannya, terutama karena Budi menjelaskannya dengan analogi kantong Doraemon yang dikawinkan silang dengan konsep cloud storage dan sedikit filsafat timur yang dia baca sekilas di majalah bekas.
+
+Awalnya menyenangkan. Budi bisa menyimpan koin receh yang mengganggu di dompetnya, kunci rumah cadangan (sangat praktis), bahkan sebungkus permen jahe untuk keadaan darurat tenggorokan gatal. Inventorinya terasa seperti laci tambahan yang tak terlihat, solusi elegan untuk masalah-masalah sepele kehidupan modern. Dia mulai bereksperimen: pensil, penghapus, buku catatan kecil, bahkan sandwich setengah makan (yang ini ternyata ide buruk, aroma roti lapis basi yang samar menghantui pikirannya selama tiga hari). Ada aturan tak tertulis yang dia temukan: benda hidup tampaknya tidak bisa masuk. Seekor semut yang coba dia ‘simpan’ hanya berjalan cuek di jarinya, seolah menertawakan upaya naif Budi.
+
+## Munculnya Penghuni Besar yang Tidak Diundang
+
+Masalah dimulai pada hari Kamis, saat kunjungan wajib perusahaan ke Kebun Binatang Lokal – sebuah acara *team building* yang idenya pasti berasal dari departemen SDM yang terlalu banyak menonton serial komedi kantor. Di depan kandang kuda nil, ketika Pak Manajer sedang berpidato tentang "menyelami potensi seperti kuda nil menyelami air" (metafora yang agak dipaksakan), seekor kuda nil tertentu, yang memiliki tatapan bosan nan filosofis dan bernama Horace di papan namanya, menguap lebar. Sangat lebar. Begitu lebarnya hingga Budi, yang berdiri agak terlalu dekat karena berusaha menghindari cipratan air liur Pak Manajer, merasa sedikit pusing.
+
+Saat itulah terjadi. Sensasi 'menyimpan' yang familiar itu muncul, tapi kali ini bukan seperti memasukkan klip kertas. Rasanya lebih seperti mencoba menjejalkan sofa tiga dudukan melalui lubang kunci. Ada suara *plop* mental yang sangat keras, diikuti keheningan canggung di benak Budi, yang kini terasa... penuh sesak.
+
+Horace si kuda nil sudah tidak ada di kandangnya. Para penjaga kebun binatang panik. Pak Manajer menyalahkan kualitas pagar. Dan Budi? Budi hanya bisa berdiri mematung, merasakan beban berat tak terlihat di Inventorinya, disertai aroma samar lumpur sungai dan rumput basah. Dia baru saja, secara tidak sengaja, menyimpan seekor kuda nil seberat satu setengah ton di kepalanya. Aturan "tidak bisa menyimpan benda hidup" rupanya memiliki *footnote* kecil yang terlewat dibaca Budi, mungkin tertulis dalam tinta tak kasatmata atau hanya berlaku untuk makhluk dengan tingkat kebosanan eksistensial tertentu seperti Horace.
+
+## Logistik Memelihara Mamalia Besar Secara Mental
+
+Memiliki kuda nil dalam Inventori Pikiran Pribadi™ ternyata jauh lebih merepotkan daripada menyimpan kunci cadangan. Pertama, ada masalah berat. Meskipun tidak nyata secara fisik, Budi merasa pikirannya jadi lamban, seolah otaknya harus bekerja ekstra keras hanya untuk menahan Horace agar tidak tumpah keluar. Konsentrasinya buyar. Saat rapat anggaran, alih-alih memikirkan angka, dia malah membayangkan Horace sedang berendam santai di aliran dana operasional.
+
+Kedua, kebutuhan Horace. Inventorinya tampaknya memiliki semacam koneksi simpatik. Ketika Horace lapar (yang terjadi hampir sepanjang waktu), perut Budi ikut keroncongan dengan intensitas yang bisa membangunkan beruang dari hibernasi. Ketika Horace ingin berendam, Budi tiba-tiba merasa gerah luar biasa dan ingin menyiram kepalanya dengan air dingin. Pernah suatu kali, saat Horace tampaknya sedang bermimpi buruk, Budi terbangun sambil berteriak "Awas buaya!" di tengah malam, membuat tetangganya menggedor dinding.
+
+Ketiga, dan yang paling aneh, Horace tampaknya bisa berinteraksi secara terbatas dari dalam. Kadang-kadang, Budi mendengar suara kunyahan rumput samar saat dia mencoba tidur. Atau dengkuran rendah saat dia sedang presentasi. Yang paling mengganggu adalah ketika dia mencoba berpikir keras, dia merasakan sensasi seperti ada sesuatu yang besar dan lembap sedang mengawasinya dari balik tirai kesadarannya.
+
+Budi mencoba segalanya untuk mengeluarkan Horace. Dia bermeditasi, mencoba 'membuka' inventorinya lebar-lebar di taman kosong (hanya membuat orang curiga dia sedang latihan tai chi yang aneh). Dia membaca buku self-help tentang "melepaskan beban pikiran" (yang ironisnya malah menambah beban bacaan). Dia bahkan mencoba menghubungi layanan pelanggan cloud storage tempatnya menyimpan foto liburan, menanyakan apakah mereka punya protokol untuk "ekstraksi mamalia semi-akuatik yang tidak disengaja". Responsnya adalah keheningan telepon yang panjang diikuti suara klik.
+
+## Penemuan yang Kurang Ilmiah Namun Efektif
+
+Solusi datang dari sumber yang tidak terduga: sebuah artikel usang yang dia temukan saat membersihkan gudang arsip kantor – tugas yang dia ambil sukarela untuk menghindari interaksi sosial pasca-insiden kebun binatang. Artikel itu berjudul "Fenomena Penyimpanan Anomali dan Keterkaitannya dengan Pola Tidur Marsupial Afrika" (judul yang jelas dibuat oleh seseorang yang dibayar per kata). Di paragraf terakhir, dengan font kecil seolah tidak penting, tertulis: "...beberapa kasus melaporkan bahwa objek atau entitas yang tersimpan secara anomali dapat diekstraksi jika 'wadah' mengalami kejutan sensorik ekstrem yang berlawanan dengan sifat alami entitas yang tersimpan."
+
+Berlawanan dengan sifat alami kuda nil? Apa itu? Kering? Sunyi? Bebas lumpur? Budi merenung. Lalu dia teringat sesuatu. Horace, menurut papan informasi di kebun binatang (yang sempat dia baca sebelum insiden), sangat membenci suara decitan papan tulis. Itu adalah detail kecil, sebuah *footnote* dalam kehidupan seekor kuda nil, yang entah kenapa tertanam di benak Budi. Mungkin karena sama absurdnya dengan seekor hewan raksasa takut pada suara kapur.
+
+Malam itu, Budi meminjam proyektor kantor dan sebuah papan tulis tua dari sekolah terdekat (dengan alasan "proyek seni pribadi yang sangat mendesak"). Dia mengunci diri di kamarnya, menyalakan proyektor yang menampilkan gambar gurun Sahara yang paling kering dan tandus yang bisa dia temukan di internet, lalu dengan sekuat tenaga, dia menggoreskan kuku jarinya di papan tulis.
+
+Suara decitan yang dihasilkan begitu mengerikan, begitu memekakkan telinga, hingga kucing tetangga melolong protes dan plester di langit-langit kamar Budi retak sedikit. Di dalam kepalanya, terjadi kepanikan. Ada suara *splash* mental yang kacau, diikuti sensasi ringan yang luar biasa, seolah beban berat baru saja diangkat. Inventorinya terasa kosong, lapang, dan sedikit berbau ozon pasca-kejutan.
+
+Keesokan paginya, berita utama koran lokal adalah: "Kuda Nil Hilang Secara Misterius Muncul Kembali di Kandangnya, Tampak Sedikit Bingung dan Membawa Aroma Kapur Tulis." Horace kembali ke habitatnya, mungkin dengan sedikit trauma akustik tapi setidaknya keluar dari kepala Budi.
+
+Budi Prakoso kembali menjadi pria yang teratur, meskipun sekarang dia selalu membawa penyumbat telinga dan sedikit waspada setiap kali melihat hewan besar menguap. Inventorinya masih ada, tapi dia kini lebih berhati-hati. Dia hanya menyimpan barang-barang kecil dan membosankan. Tidak ada lagi sandwich setengah makan, apalagi mamalia seberat mobil. Karena seperti yang dia pelajari, ruang ekstra di kepala bisa sangat berguna, tetapi hanya jika Anda tahu persis apa – atau siapa – yang Anda simpan di dalamnya. Dan kadang, keteraturan terbaik adalah keteraturan yang tidak melibatkan kuda nil sama sekali.
+
+---
+**Illustration:** "A man in a neat office uniform sitting cross-legged on the floor, eyes closed in intense concentration, while a massive, cartoonishly large hippopotamus transparently floats just above his head inside a shimmering, barely visible bubble. The hippo looks bored and is chewing on imaginary grass. Around the man, tiny office supplies like paperclips and sticky notes also float within smaller bubbles."

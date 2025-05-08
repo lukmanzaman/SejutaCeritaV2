@@ -1,0 +1,68 @@
+# Protokol Duri Divisi Sumber Daya Vegetal
+
+### Kedatangan Entitas Sementara dan Anomali Berduri
+
+Budi—atau sebagaimana sistem penggajian otomatis kantor yang terkenal puitis namun tidak akurat menyebutnya, "Unit Organik Temporer 734"—memulai hari Seninnya dengan tingkat antusiasme yang biasanya hanya ditemukan pada leming yang baru saja menemukan tebing curam yang sangat menarik. Ia adalah seorang anak magang di Divisi Optimalisasi Sinergi Prosedural di Korporasi Megah Sentosa Raya (KMSR), sebuah entitas perusahaan yang namanya terdengar jauh lebih penting daripada fungsi sebenarnya, yaitu memproduksi klip kertas dengan variasi warna pastel yang membingungkan.
+
+Kantor KMSR adalah sebuah monumen bagi efisiensi yang disalahartikan. Lorong-lorongnya dilapisi karpet berwarna beige depresif yang tampaknya menyerap tidak hanya suara langkah kaki tetapi juga harapan dan impian. Setiap meja diatur dengan presisi geometris yang membuat penggaris merasa rendah diri. Namun, di tengah keteraturan yang menindas ini, pada Senin pagi itu, sebuah anomali muncul di meja Unit Organik Temporer 734. Sebuah kaktus.
+
+Bukan kaktus yang megah atau eksotis. Hanya sebuah kaktus bulat kecil berwarna hijau kusam dalam pot terakota standar yang tampak sama bosannya dengan sebagian besar karyawan di lantai itu. Tidak ada catatan, tidak ada kartu ucapan, tidak ada penjelasan logis mengapa sebuah tanaman gurun tiba-tiba memutuskan untuk berakar di lanskap birokrasi meja Budi. Ia hanya duduk di sana, memancarkan aura ketidakpedulian berduri yang hanya bisa disaingi oleh petugas layanan pelanggan via telepon.
+
+### Eskalasi Vegetatif dan Kepanikan Prosedural
+
+Keberadaan kaktus itu awalnya diabaikan, seperti sebagian besar keberadaan Budi sendiri. Namun, sekitar pukul 09:17 Waktu Standar Birokrasi (WSB), Bu Retno dari Akuntansi, seorang wanita yang matanya memiliki ketajaman elang untuk setiap penyimpangan dari norma fiskal maupun botanikal, menyipitkan matanya dari seberang lautan kubikel. Suaranya, yang dilatih bertahun-tahun untuk mengumumkan audit mendadak, memecah keheningan yang hanya diselingi oleh dengungan samar komputer dan desahan kolektif karyawan.
+
+"Unit 734," panggilnya, nadanya membawa otoritas seseorang yang baru saja menemukan selisih nol koma nol satu rupiah dalam neraca triliunan. "Apakah entitas vegetal berduri itu terdaftar dalam inventaris aset departemen? Saya tidak melihat kode batang standar KMSR/Aset/Non-Elektronik/Flora/2023 di permukaannya."
+
+Pertanyaan itu, seperti batu kecil yang dilempar ke kolam prosedur operasional standar yang tenang (atau lebih tepatnya, genangan kopi basi di pantry yang belum dibersihkan sejak kuartal lalu), menyebar dengan kecepatan gosip kantor tentang siapa yang menggunakan jatah kertas toilet terakhir. Pak Herman, Kepala Divisi Optimalisasi Sinergi Prosedural, seorang pria yang percaya bahwa masalah apa pun di alam semesta dapat diselesaikan dengan membuat formulir baru yang lebih rumit dan menambahkan setidaknya tiga tanda tangan persetujuan tambahan, segera mendekat dengan langkah terukur yang dipelajarinya dari seminar "Berjalan Seperti Manajer Efektif".
+
+"Sebuah kaktus?" gumamnya, mengelilingi meja Budi seolah-olah itu adalah artefak alien yang berpotensi mengganggu alur kerja atau, lebih buruk lagi, tidak sesuai dengan palet warna korporat yang disetujui. "Apakah ada memo mengenai pengadaan flora ini? Formulir Permintaan Tanaman Hias Antar-Departemen (Form PTH-AD/Rev.4.2b, jangan salah dengan Rev.4.2a yang untuk sukulen) sudah diisi dan disetujui oleh setidaknya dua tingkat manajemen di atas supervisor langsung?"
+
+Budi, yang pengetahuan botaninya terbatas pada fakta bahwa tanaman umumnya berwarna hijau dan membutuhkan air sesekali (kecuali jika itu tanaman plastik, yang seringkali lebih disukai di KMSR karena tingkat perawatannya yang dapat diabaikan dan tidak pernah mengajukan cuti sakit), hanya bisa menggeleng bingung. Kepalanya terasa seperti dipenuhi kapas, efek samping umum dari menghirup udara kantor yang disirkulasi ulang dan membaca terlalu banyak memo internal.
+
+Dalam waktu kurang dari satu jam—kecepatan yang biasanya hanya dicapai ketika ada rumor tentang pembagian bonus atau kue gratis di pantry—sebuah rapat darurat diadakan di Ruang Rapat Cendana (yang ironisnya tidak memiliki unsur kayu cendana sama sekali, hanya papan tulis putih bernoda dan proyektor yang rewel). Judul rapat yang terpampang di layar: "Evaluasi Dampak Strategis Keberadaan Entitas Flora Tak Teridentifikasi (EF-TT) Terhadap Indikator Kinerja Utama (IKU) Kuartal Ketiga dan Peninjauan Ulang Prosedur Keamanan Hayati Lingkungan Kerja Sesuai ISO 9001:2015 Pasal 7.1.4."
+
+Rapat berlangsung selama dua jam penuh, menghasilkan tiga puluh halaman notulen (sebagian besar berisi perdebatan tentang definisi "entitas flora" versus "tanaman hias"), tujuh belas diagram alur baru yang saling bertentangan tentang siapa yang bertanggung jawab jika kaktus itu tiba-tiba menyerang karyawan dengan durinya, dan sebuah keputusan bulat yang dicapai melalui pemungutan suara anonim via aplikasi pesan internal: Budi, sebagai penghuni terdekat dari anomali tersebut, secara *de facto* dan *de jure* (setelah Formulir Penunjukan Tugas Khusus Non-Struktural/Form PTKS-NS/Lampiran C ditandatangani oleh tiga kepala departemen berbeda) ditunjuk sebagai "Petugas Penghubung Sementara Urusan Kaktus" (PPSUK).
+
+### Misteri Duri dan Teori Konspirasi Kantoran
+
+Tugas pertama Budi sebagai PPSUK adalah, tentu saja, mengisi Formulir PTKS-NS/Lampiran C rangkap lima dan mendistribusikannya ke departemen terkait (HR, Keuangan, Aset, Keamanan, dan Katering, untuk jaga-jaga). Tugas keduanya, yang jauh lebih menakutkan, adalah mengungkap misteri asal-usul kaktus tersebut. Ini membawanya pada sebuah odisei melalui labirin birokrasi KMSR yang akan membuat Theseus menyerah, memecat pemandu wisatanya, dan memutuskan untuk membuka kedai kopi saja di tengah labirin.
+
+Ia memulai investigasinya dengan mewawancarai Pak Mamat, petugas kebersihan veteran yang tampaknya mengetahui lebih banyak tentang seluk-beluk kantor daripada CEO sendiri. Pak Mamat, seorang filsuf paruh waktu yang berkomunikasi terutama melalui helaan napas penuh makna dan gerakan sapu yang menyerupai tarian sufi yang lambat, hanya mengangkat bahu ketika ditanya tentang kaktus. Ia menyapu debu (atau mungkin metafora tentang kefanaan eksistensi korporat) ke bawah karpet beige yang sudah pasrah, dan bergumam sesuatu tentang "keseimbangan kosmik," "energi chi pot terakota," dan "giliran jaga malam divisi logistik yang sering pesan makanan aneh."
+
+Selanjutnya, Budi mencoba mengakses rekaman CCTV lorong mejanya. Upayanya dihadang oleh Agus dari bagian Keamanan, seorang pria muda yang tampaknya menganggap pekerjaannya lebih sebagai kesempatan untuk menguasai semua level Candy Crush daripada menjaga keamanan fisik. Agus, tanpa mengalihkan pandangan dari layar komputernya yang menampilkan barisan permen berwarna-warni, menjelaskan dengan nada datar bahwa kamera di sektor 7G (tempat meja Budi berada) sedang "menjalani kalibrasi ulang foton terjadwal tak terduga" tepat pada malam sebelum kaktus itu muncul. Sebuah kebetulan yang sangat, sangat nyaman bagi siapa saja yang ingin menaruh kaktus secara diam-diam.
+
+Teori-teori liar mulai beredar di antara para karyawan, dibisikkan di dekat mesin fotokopi yang selalu kehabisan tinta dan dispenser air yang mengeluarkan air dengan suhu yang secara konsisten mengecewakan:
+1.  Kaktus itu adalah alat mata-mata dari perusahaan pesaing, Perusahaan Jaya Makmur Abadi Sejahtera (PJMAS), yang dirancang untuk menyerap rahasia perusahaan melalui proses fotosintesis yang dimodifikasi secara genetik.
+2.  Kaktus itu adalah bagian dari program *wellness* baru yang radikal dari HR, di mana karyawan didorong untuk curhat pada tanaman sebagai pengganti terapis manusia (yang anggarannya dialihkan untuk membeli mesin kopi baru yang bisa membuat latte art berbentuk logo perusahaan).
+3.  Kaktus itu adalah manifestasi fisik dari stres kolektif seluruh divisi. Jika mulai berbunga, itu pertanda akan ada PHK massal. Jika layu, itu pertanda bonus tahunan akan dipotong. Jika warnanya berubah jadi ungu, itu pertanda Pak Herman akan meminta semua orang lembur di akhir pekan.
+4.  Kaktus itu sebenarnya milik Pak Agung dari Pemasaran yang membawanya untuk kontes internal "Tanaman Kantor Paling Menyedihkan dan Merepresentasikan Semangat Senin Pagi" dan lupa di mana menaruhnya setelah merayakan kemenangannya (juara ketiga) dengan terlalu banyak minuman bersoda rendah kalori rasa leci. (Teori ini cukup populer karena melibatkan Pak Agung, yang terkenal pelupa dan eksentrik).
+
+### Penemuan yang Tidak Terlalu Mengejutkan, Jika Dipikir-pikir
+
+Budi, yang mulai merasa bahwa pengalaman magangnya lebih mirip plot novel detektif surealis yang ditulis oleh AI yang sedikit error daripada pengalaman kerja nyata yang akan bagus di CV-nya, memutuskan untuk melakukan pendekatan langsung. Ia akan memeriksa kaktus itu sendiri, mengabaikan potensi pelanggaran Prosedur Interaksi Aset Flora Non-Standar (Form PI-AFNS/Bab 2).
+
+Ia ingat pernah secara tidak sengaja menumpahkan sedikit kopi paginya—campuran robusta murah dengan tambahan pemanis buatan rasa vanila yang meninggalkan aftertaste kimiawi yang meragukan—di dekat pot beberapa hari sebelumnya. Anehnya, tidak ada noda kopi di permukaan pot terakota yang keropos itu. Seolah-olah pot itu memiliki lapisan pelindung anti-kopi, atau mungkin kopinya terlalu encer untuk meninggalkan bekas.
+
+Dengan hati-hati, seolah sedang menjinakkan bom waktu botani, Budi mengangkat kaktus itu. Dan di sanalah, tertempel di bagian bawah pot dengan selotip bening standar kantor, ada selembar catatan kecil yang terlipat rapi, jenis catatan yang hanya bisa dihasilkan oleh printer label kantor model lama yang selalu mencetak sedikit miring. Isinya, dalam font Times New Roman ukuran 8 yang nyaris tak terbaca:
+
+*Kepada: Unit Organik Temporer 734 (atau siapa pun yang menempati Kubikel 7G saat ini)*
+*Dari: Komite Ad-Hoc Apresiasi Kinerja Insidental & Kejutan Moral (KAKI-KM - dibentuk berdasarkan Memo Internal No. 80085 tertanggal tahun fiskal sebelumnya, lampiran hilang)*
+*Perihal: Implementasi Tahap Beta Program Penghargaan Non-Moneter Spontanitas Rendah Berbasis Flora*
+
+*Selamat! Anda (atau meja Anda) secara algoritmis (algoritma masih dalam pengembangan) terpilih untuk menerima item apresiasi kategori "Flora Berduri Otonom Penyemangat Kerja". Mohon rawat sesuai standar operasional pemeliharaan tanaman hias KMSR yang dapat ditemukan di Intranet Kantor (folder: \\Aset\\Non-Hidup\\Tanaman_PseudoHidup\\Kaktus\\Perawatan\\Draft_Lama\\Standar_MungkinBerlaku\\RevisiTerbaru_BelumDisetujui\\Final_BeneranFinal_PercayaDeh_v2.docx). Kegagalan merawat dapat mengakibatkan penalti pemotongan poin kinerja (lihat Manual Karyawan, halaman 347).*
+
+*Catatan Tambahan: Dokumentasi resmi program ini mungkin sedikit tertunda karena restrukturisasi prioritas pengarsipan data dan kehilangan kunci lemari arsip terkait.*
+
+Jadi, itulah jawabannya. Kaktus itu adalah hadiah. Sebuah hadiah birokratis yang anonim, terlambat didokumentasikan, dikirim oleh komite yang namanya sendiri terdengar seperti lelucon, dan menyebabkan kepanikan prosedural serta pemborosan waktu rapat selama hampir seminggu. Itu adalah puncak absurditas KMSR yang begitu sempurna hingga hampir terasa puitis.
+
+### Epilog Duri yang Biasa Saja, Relatif Berbicara
+
+Berita tentang asal-usul kaktus menyebar dengan kecepatan siput yang sedang mogok kerja. Pak Herman, setelah mencerna informasi baru ini (dan mungkin sedikit kecewa karena tidak ada konspirasi besar yang bisa ia bentuk tim investigasi khususnya), mengeluarkan memo baru (tentu saja) yang mengklasifikasikan kaktus sebagai "Aset Apresiasi Temporer Non-Vital" dan menugaskan Budi untuk mengisi Formulir Laporan Penerimaan Hadiah Non-Fiskal Di Bawah Nilai Ambang Batas Gratifikasi (Form LPNHF-DABG/Ed. 2023).
+
+Kaktus itu tetap di meja Budi, menjadi bagian permanen dari lanskap kubikelnya yang monoton. Ia tidak pernah berbunga spektakuler, tidak pernah layu secara dramatis, juga tidak pernah mencoba menyerang siapa pun dengan durinya (sejauh ini). Ia hanya ada di sana, sebuah pengingat bisu nan berduri tentang betapa anehnya dan tidak logisnya dunia kerja bisa terjadi ketika logika memutuskan untuk mengambil cuti panjang tanpa pemberitahuan dan birokrasi mencoba bermain Sinterklas dengan tanaman gurun.
+
+Budi belajar banyak selama magangnya di KMSR, meskipun sebagian besar pelajarannya tidak ada hubungannya dengan optimalisasi sinergi prosedural atau bahkan cara membuat kopi yang layak. Ia belajar tentang navigasi di lautan absurditas korporat, tentang pentingnya membaca catatan kaki di memo internal, dan tentang fakta bahwa terkadang, misteri terbesar dalam hidup bukanlah tentang alien atau konspirasi global, melainkan tentang mengapa ada kaktus di meja Anda. Setidaknya, ia sekarang tahu cara merawat kaktus, sesuai standar KMSR yang mungkin berlaku atau mungkin juga tidak. Mungkin.
+
+---
+**Illustration:** "A wide-angle, slightly distorted view of a drab office cubicle farm. In the foreground, a lone, small cactus sits on a desk cluttered with nonsensical forms and reports. The intern, looking utterly baffled, holds a tiny, official-looking note he found under the pot. In the background, blurred figures of office workers engage in absurd activities: one measures the distance between staplers with a caliper, another consults a massive flowchart titled 'Cactus Response Protocol', and a third stares blankly at a motivational poster that reads 'Synergy: It's Probably A Thing'. The overall mood is comically bureaucratic and surreal."

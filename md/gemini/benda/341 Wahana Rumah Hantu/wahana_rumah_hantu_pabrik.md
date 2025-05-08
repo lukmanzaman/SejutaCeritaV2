@@ -1,0 +1,52 @@
+# Spesifikasi Teror Produksi Massal
+
+## Tentang Sekrup Longgar dan Jeritan Terprogram
+
+Bekerja di PT. Kaget Jaya Abadi adalah sebuah pengalaman yang, jika dijelaskan kepada orang awam, biasanya akan menghasilkan tatapan kosong diikuti dengan pertanyaan hati-hati, "Kamu baik-baik saja?" Kami tidak memproduksi mobil, makanan beku, atau bahkan penjepit kertas yang membosankan. Kami, para karyawan terhormat di lantai pabrik ini, bertanggung jawab atas produksi massal elemen-elemen fundamental yang membentuk tulang punggung industri ketakutan anggaran rendah: Komponen Wahana Rumah Hantu Terstandarisasi™.
+
+Bayangkan ini: sebuah ban berjalan yang dipenuhi ratusan kepala manekin pucat dengan ekspresi terkejut permanen (Model KR-04, "Kejutan Klasik"), bergantian dengan gulungan jaring laba-laba sintetis (Seri JL-S, "Tingkat Kekusutan Terjamin"), dan sesekali, sebuah kotak suara yang mampu mengeluarkan jeritan melengking dengan variasi nada yang sangat terbatas (Tipe JRT-Ekonomis, "Efektif dalam radius 5 meter"). Semua ini dirakit, diuji (dengan metode yang seringkali melibatkan teriakan sungguhan dari teknisi yang kesetrum), dan dikemas untuk dikirim ke jaringan waralaba "Rumah Seram Hemat" yang tersebar di mal-mal pinggiran kota.
+
+Saya, Budi Santoso, operator mesin pencetak lendir palsu (divisi Tekstur Menjijikkan), telah bekerja di sini cukup lama untuk memahami bahwa definisi 'normal' di PT. Kaget Jaya Abadi agak fleksibel. Namun, beberapa minggu terakhir ini, tingkat keanehan telah melampaui batas toleransi kewarasan rata-rata, bahkan untuk standar kami. Semuanya dimulai dengan hal-hal kecil. Mesin pemotong tangan karet palsu (Model TGN-Ptus, "Realistis Hingga Gigitan Pertama") mulai menyala sendiri di tengah malam. Lalu, suara cekikikan samar mulai terdengar dari sistem ventilasi – suara yang sangat mirip dengan rekaman "Tawa Gila Wanita" dari kotak suara JRT-Deluxe, tapi sedikit lebih... basah?
+
+Tentu saja, manajemen memiliki penjelasan. Pak Broto, Manajer Produksi kami yang antusiasmenya sering kali berbanding terbalik dengan logika, mengklaim itu semua adalah bagian dari "Inisiatif Peningkatan Kualitas Spontan" atau "Tes Ketahanan Produk dalam Kondisi Lingkungan Ekstrem". Penjelasan yang paling populer adalah "efek samping sementara dari formula lem super kuat baru kami". Rupanya, lem tersebut tidak hanya merekatkan mata plastik ke tengkorak karet, tetapi juga mengganggu medan elektromagnetik alami pabrik. Atau semacam itulah. Jujur saja, saya berhenti mendengarkan setelah kata "sinergi proaktif".
+
+## Manual Operasional Paranormal
+
+Keadaan memburuk. Bayangan-bayangan mulai menari di sudut mata di lorong gudang penyimpanan kaki palsu (Seksi KKP-Variasi). Bukan bayangan biasa seperti tumpukan kardus atau rekan kerja yang mencoba menyelinap untuk merokok. Ini bayangan yang lebih... bertujuan. Bayangan yang seolah-olah sedang *mengamati*. Para pekerja mulai berbisik. Teori-teori bermunculan lebih cepat daripada jamur di lendir palsu batch #47B (yang kebetulan gagal uji kualitas karena benar-benar ditumbuhi jamur).
+
+Ada teori populer bahwa pabrik ini dibangun di atas bekas pemakaman kuno dukun sakti yang dikubur dengan koleksi lengkap kaset lawak Srimulat miliknya, yang kini arwahnya gentayangan mencari remote TV. Teori lain menyebutkan tentang seorang mantan karyawan bagian pengecatan bola mata yang dipecat karena terlalu sering menggambar pupil berbentuk hati, dan kini rohnya menuntut keadilan artistik. Agus, rekan kerja saya di bagian perakitan kerangka plastik, bahkan bersumpah dia melihat salah satu kerangka (Model KRK-Rply, "Anatomi Akurat Secara Kasar") melambai padanya saat dia lembur sendirian.
+
+Pak Broto, dalam upayanya menjaga moral (dan target produksi), mengadakan pertemuan darurat. Dia membawa seorang konsultan – pria berkacamata tebal dengan dasi kupu-kupu yang memperkenalkan dirinya sebagai "Pakar Efisiensi Fenomena Gaib". Konsultan tersebut menghabiskan dua hari berkeliling pabrik, mengetuk-ngetuk dinding dengan pulpen, dan sesekali bergumam, "Hmm, menarik," sebelum akhirnya menyimpulkan dalam laporannya setebal 3 halaman (lengkap dengan diagram alir dan pai): "Terdapat indikasi anomali temporal spasial minor yang berpotensi mengganggu produktivitas sebesar 3.7%, namun dapat diatasi dengan penerapan *mindfulness* terjadwal dan mungkin beberapa pot tanaman hias."
+
+Investigasi internal pun diluncurkan, dipimpin oleh Ibu Ratna dari HRD, yang pendekatan utamanya dalam menyelesaikan masalah adalah dengan menyebarkan formulir survei anonim. Pertanyaan-pertanyaannya berkisar dari "Pada skala 1 sampai 5, seberapa sering Anda merasa diawasi oleh entitas tak terlihat saat menggunakan toilet?" hingga "Apakah Anda bersedia mengikuti pelatihan 'Mengatasi Teror Gaib Melalui Kerja Tim'?" Saya pribadi merasa pertanyaan terakhir agak optimis. Sulit membayangkan kerja tim yang efektif ketika satu anggota tim Anda adalah gumpalan asap hitam yang mengambang.
+
+## Audit Arwah dan Memo Manajemen
+
+Di tengah kekacauan, sebuah penemuan dibuat. Di arsip bawah tanah yang lembap dan berbau seperti kaus kaki basah yang terlupakan, ditemukan sebuah map berdebu bertuliskan "Insiden '98". Isinya? Laporan samar tentang "kejadian tak terduga" yang menyebabkan pabrik ditutup selama seminggu. Tidak ada detail spesifik, hanya referensi tentang "kontaminasi tak terduga" dan "reaksi massal yang tidak diinginkan". Ini seperti menuangkan bensin ke api teori konspirasi. Jelas, pabrik ini *memang* punya sejarah kelam!
+
+Saya sendiri mulai merasa sedikit... aneh. Kadang-kadang, saat sedang menyetel kekentalan lendir hijau (tugas yang membutuhkan konsentrasi penuh agar tidak berakhir seperti adegan film horor murahan), saya merasa seperti ada yang meniup tengkuk saya. Suatu malam, saya yakin saya melihat bayangan itu lagi di gudang KKP-Variasi. Saya panik, tersandung tumpukan tulang kering plastik, dan secara tidak sengaja menekan tombol darurat yang mengaktifkan sirene kabut asap di seluruh pabrik. Pak Broto menyebutnya "simulasi evakuasi kejutan" dalam memo keesokan harinya. Saya tidak yakin apakah saya yang menyebabkan beberapa keanehan ini, atau apakah saya hanya korban yang sangat sial dan ceroboh. Mungkin keduanya. Narasi saya sendiri mulai terasa tidak bisa diandalkan.
+
+Agus semakin yakin dengan teori kerangka melambai setelah dia menemukan instruksi perakitan lama yang salah cetak, menunjukkan posisi lengan kerangka yang memang sedikit terangkat. "Itu bukan lambaian minta tolong, Budi!" serunya padaku saat istirahat makan siang. "Itu lambaian 'Aku tahu apa yang kamu lakukan musim panas lalu!' versi plastik!"
+
+## Resolusi Rasional yang Sangat Tidak Rasional
+
+Kebenaran, ketika akhirnya terungkap, ternyata jauh lebih membosankan dan jauh lebih korporat daripada hantu dukun atau arwah seniman bola mata. Ibu Ratna, setelah menganalisis ratusan formulir survei (dan mungkin mengorbankan seekor ayam plastik untuk keberuntungan), akhirnya menyewa tim investigasi *eksternal* yang sebenarnya kompeten. Bukan pakar efisiensi gaib, tapi insinyur listrik dan ahli akustik.
+
+Hasilnya?
+1.  Mesin yang menyala sendiri? Korsleting kabel akibat gigitan tikus yang tertarik pada sisa-sisa permen karet di lantai pabrik.
+2.  Suara cekikikan di ventilasi? Sistem pendingin udara tua yang bantalannya aus dan menghasilkan suara melengking mirip tawa histeris jika kelembapannya tepat. Kebetulan, kelembapan ideal ini sering tercapai saat hujan deras di malam hari.
+3.  Bayangan di gudang? Ternyata itu Pak Slamet, petugas kebersihan malam yang baru. Dia sangat pemalu dan cenderung bersembunyi di balik rak jika mendengar ada orang mendekat. Dia pikir kami sengaja mencoba menakut-nakutinya.
+4.  Kerangka yang melambai? Itu hanya kerangka Model KRK-Rply yang salah satu sekrup lengannya memang longgar sejak dari pabrik perakitannya di negara antah berantah. Getaran dari mesin di dekatnya membuatnya bergerak sedikit.
+5.  Insiden '98? Bukan pembunuhan massal atau ritual sesat. Itu adalah kasus keracunan makanan parah akibat katering nasi kotak yang menggunakan mayones kedaluwarsa saat acara syukuran pabrik. "Kontaminasi tak terduga" dan "reaksi massal yang tidak diinginkan" adalah cara halus HRD saat itu untuk mengatakan "diare berjamaah".
+6.  Adapun perasaan ditiup di tengkuk dan sirene kabut asap... yah, kemungkinan besar itu memang saya. Angin dari ventilasi dan kecerobohan murni.
+
+Apakah pengungkapan ini membawa kelegaan? Seharusnya begitu. Tapi ini PT. Kaget Jaya Abadi. Pak Broto, melihat potensi yang belum tergali, mengadakan rapat lagi. Solusinya brilian, dalam arti yang benar-benar mengerikan.
+
+"Rekan-rekan!" serunya, sambil memukul-mukul papan tulis dengan spidol. "Kita punya aset unik! Reputasi! Kita sudah dikenal sebagai 'pabrik berhantu'! Kenapa tidak kita manfaatkan saja?"
+
+Dan lahirlah "Tur Malam Pabrik Berhantu PT. Kaget Jaya Abadi: Saksikan Di Mana Mimpi Buruk Anda Diproduksi!". Sekarang, setiap Jumat dan Sabtu malam, pabrik kami bertransformasi. Lampu diredupkan (lebih mudah daripada memperbaiki kabel), suara cekikikan dari AC diperkeras melalui speaker tersembunyi, dan Pak Slamet si petugas kebersihan diberi bonus untuk 'mengintai' pengunjung dari balik rak (dia masih benci melakukannya). Kami, para karyawan, mendapat insentif kecil untuk 'berakting' ketakutan atau menceritakan 'pengalaman pribadi' kami (yang sekarang sebagian besar kami karang).
+
+Saya masih mengoperasikan mesin lendir palsu. Tapi sekarang, kadang-kadang saya menambahkan sedikit pewarna ekstra atau gelembung udara, hanya untuk membuatnya terlihat lebih... hidup. Entah ini lebih baik atau lebih buruk dari hantu sungguhan, saya belum memutuskan. Yang jelas, target produksi lendir hijau tercapai, dan itu, pada akhirnya, adalah satu-satunya hantu yang benar-benar ditakuti oleh manajemen.
+
+---
+**Illustration:** "A chaotic factory floor at night, dimly lit with flickering fluorescent lights. A worker in a slightly stained uniform (Budi) looks terrified as he accidentally triggers a fog machine, while in the background, a very shy janitor (Pak Slamet) peeks nervously from behind a tall stack of plastic mannequin heads. A loose plastic skeleton arm appears to be waving slightly due to vibrations. The overall style is cartoonish and absurdly humorous."

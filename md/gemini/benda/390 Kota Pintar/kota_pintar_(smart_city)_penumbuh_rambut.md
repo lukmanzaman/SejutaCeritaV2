@@ -1,0 +1,48 @@
+# Krisis Folikel Metropolis Algoritmik
+
+## Sebuah Kota yang Terlalu Pintar untuk Kebotakannya Sendiri
+
+Neo-Klimis bukanlah kota biasa. Oh, tentu, ia punya gedung pencakar langit yang menusuk awan dengan arogansi baja dan kaca, sistem transportasi publik yang (secara teoretis) selalu tepat waktu hingga nanodetik, dan jaringan Wi-Fi yang begitu rapat hingga burung dara pun perlu memasang VPN agar bisa terbang tanpa terdeteksi. Neo-Klimis adalah *Kota Pintar*. Sangat pintar, malah. Setiap aspek kehidupan warganya diukur, dianalisis, dioptimalkan, dan disajikan dalam bentuk grafik pai yang indah di layar monitor raksasa di Balai Kota. Mulai dari pola konsumsi kafein hingga frekuensi kedipan mata per kapita, semuanya tercatat.
+
+Dan di antara ribuan metrik yang dianggap vital bagi keberlangsungan peradaban urban ini, ada satu yang mendapat perhatian khusus: Tingkat Ketebalan Rambut Rata-Rata (TKR). Ya, Anda tidak salah baca. Di Neo-Klimis, garis rambut yang mundur dianggap sebagai indikator penurunan produktivitas dan sentimen negatif warga. Untuk mengelola data krusial ini, dibentuklah Departemen Statistik Rambut Kota (DSKR), sebuah lembaga birokrasi yang efisiensinya hanya bisa disaingi oleh kecepatan pertumbuhan jamur di musim hujan.
+
+Di sinilah kita bertemu Budi Santoso. Budi adalah tipe pria yang keberadaannya begitu netral hingga medan gravitasi pun sering lupa menariknya. Ia bekerja sebagai Analis Data Rambut Tingkat Junior di DSKR, pekerjaan yang melibatkan menatap spreadsheet berisi angka-angka kepadatan folikel selama delapan jam sehari. Hidup Budi datar, prediktabel, dan sedikit... menipis di bagian atas kepalanya.
+
+## Penemuan yang Mengguncang Kulit Kepala
+
+Suatu Selasa sore yang membosankan, saat mencoba meracik pupuk eksperimental untuk tanaman Sansevieria kesayangannya (yang ironisnya bernama "Si Gondrong"), Budi melakukan kesalahan fatal. Alih-alih mencampur kompos cacing dengan air hujan yang telah difilter melalui tujuh lapisan karbon aktif sesuai standar kota, ia secara tidak sengaja menumpahkan setengah botol cairan pembersih monitor ultra-konsentrat, sejumput bubuk toner printer kadaluwarsa, dan sedikit remah keripik kentang rasa barbekyu ke dalam campuran. Dalam kepanikan membersihkan kekacauan itu, sebagian ramuan aneh tersebut terciprat ke kulit kepalanya yang mulai memperlihatkan peta geografisnya.
+
+Budi tidak terlalu memikirkannya. Ia membersihkannya sekenanya, menggerutu sedikit, lalu kembali menatap angka-angka folikel di layarnya. Namun, keesokan paginya, sesuatu yang luar biasa terjadi. Saat bercermin, Budi mendapati kepalanya kini dihiasi hutan rambut yang lebat, ikal, dan berkilau sehat. Rambutnya tumbuh begitu cepat dan tebal seolah-olah setiap folikelnya baru saja menenggak minuman energi dosis tinggi. Si Gondrong, tanamannya, tampak layu karena iri.
+
+Dengan antusiasme seorang penemu yang baru saja menyadari bahwa kaus kakinya tidak hilang di mesin cuci tetapi memang hanya tersisa satu, Budi membawa sisa ramuannya ke kantor. Ia membagikannya kepada beberapa rekan kerja yang senasib dengannya dalam hal garis rambut yang defensif. Hasilnya instan dan dramatis. Dalam hitungan jam, kantor DSKR yang biasanya senyap dan steril berubah menjadi pemandangan surealis: pegawai-pegawai berseragam kaku kini memiliki rambut kribo, gimbal, atau model *mullet* tahun 80-an yang tumbuh tak terkendali. Sistem pendeteksi rambut otomatis di pintu masuk kantor mengalami gangguan eksistensial dan mulai mengeluarkan bunyi bip panik.
+
+## Algoritma Menangis, Walikota Berkeringat
+
+Berita tentang "Serum Pertumbuhan Super Budi" (nama yang kurang kreatif, tapi setidaknya akurat) menyebar lebih cepat daripada gosip di grup WhatsApp ibu-ibu kompleks. Walikota Neo-Klimis, Bapak Progresif Utomo – seorang pria yang antusiasmenya pada data hanya bisa disaingi oleh kecintaannya pada dasi kupu-kupu bermotif diagram alir – awalnya menyambut penemuan ini dengan gembira. Ia membayangkan potensi ekonomi: Neo-Klimis sebagai pusat wisata transplantasi rambut global! Indeks kebahagiaan warga pasti meroket!
+
+Namun, kegembiraan itu segera berubah menjadi kepanikan. Algoritma canggih yang mengatur denyut nadi kota mulai menunjukkan anomali. Sensor pemantau kepadatan kerumunan di trotoar melaporkan peningkatan massa tak terduga (ternyata hanya rambut yang mengembang). Sistem pengenalan wajah di kamera CCTV mulai gagal mengenali warga karena perubahan gaya rambut yang drastis setiap beberapa jam. Tingkat Ketebalan Rambut Rata-Rata (TKR) melonjak begitu tinggi hingga melampaui batas skala grafik di Balai Kota. Neo-Klimis, kota yang bangga akan keteraturannya, kini menghadapi krisis folikel yang belum pernah terjadi sebelumnya.
+
+Sementara itu, GondrongCorp, konglomerat raksasa yang memonopoli pasar produk perawatan rambut di Neo-Klimis (slogan mereka: "Kebotakan Adalah Pilihan, Tapi Pilihan yang Buruk Secara Finansial"), mulai merasa terancam. CEO mereka, seorang pria dramatis bernama Maximilian Von Shampo, yang rambutnya sendiri tampak mencurigakan seperti karpet sintetis mahal, melihat Budi sebagai ancaman eksistensial terhadap kerajaan bisnisnya.
+
+## Birokrasi Rambut dan Mata-mata Berkumis Palsu
+
+DSKR, sebagai garda terdepan dalam urusan perambutan kota, merespons krisis ini dengan cara birokratis yang paling efisien: membentuk lebih banyak birokrasi. Diciptakanlah "Unit Klasifikasi Pertumbuhan Rambut Tak Terduga" (UKPRTT), lengkap dengan formulir pengajuan rambut baru setebal kamus Oxford dan prosedur verifikasi helai demi helai yang melibatkan mikroskop elektron dan tiga tanda tangan pejabat eselon empat. Antrean di depan kantor UKPRTT mengular, dipenuhi warga yang rambutnya tumbuh lebih cepat daripada kesabaran mereka menipis.
+
+GondrongCorp tidak tinggal diam. Maximilian Von Shampo memerintahkan operasi rahasia untuk mencuri formula Budi. Serangkaian upaya spionase yang canggung pun dilancarkan. Seorang agen mencoba menyusup ke DSKR dengan menyamar sebagai petugas kebersihan, tetapi gagal total karena kumis palsunya terus rontok ke dalam tempat sampah daur ulang folikel. Drone pengintai mini yang dirancang untuk menyedot sampel serum dari meja Budi malah berakhir menyedot debu dari bawah lemari arsip dan mengirimkan laporan analisis komposisi debu yang sangat detail namun sama sekali tidak berguna.
+
+Di tengah kekacauan ini, Budi, sang sumber masalah, tetaplah Budi yang polos. Ia tidak mengerti mengapa penemuannya menyebabkan kepanikan. Baginya, rambut hanyalah rambut. Ia bahkan mulai merasa sedikit terganggu karena harus terus-menerus memotong rambutnya yang tumbuh seperti rumput liar. Tanaman Sansevieria-nya, Si Gondrong, masih tampak murung di mejanya, mungkin merenungkan ketidakadilan kosmik.
+
+## Presentasi yang Berantakan dan Kebenaran yang Aneh
+
+Puncak dari krisis ini terjadi saat Budi dijadwalkan untuk mempresentasikan penemuannya di hadapan Dewan Kota. Ruangan itu penuh sesak dengan pejabat, ilmuwan rambut, perwakilan GondrongCorp (Von Shampo duduk di barisan depan, wig-nya tampak tegang), dan tentu saja, Walikota Progresif Utomo dengan dasi kupu-kupu diagram alirnya yang tampak berkedut gugup.
+
+Budi, dengan gaya bicaranya yang datar, menjelaskan proses penemuannya yang tidak sengaja. Sebagai demonstrasi, ia menawarkan untuk mengoleskan sedikit serum ke pelipis Walikota yang mulai menipis. Dengan ragu, Walikota setuju. Hasilnya spektakuler, tapi tidak sesuai harapan. Dalam hitungan detik, rambut di pelipis Walikota tumbuh lebat, membentuk pola yang sangat mirip dengan logo partai oposisi utama.
+
+Ruangan sidang meledak dalam kekacauan. Anggota dewan berteriak. Wartawan berebut mengambil gambar. Di tengah keributan, sebuah drone GondrongCorp yang lebih besar (dan lebih berisik) mendobrak masuk melalui jendela, mencoba menyedot botol serum dari tangan Budi. Namun, dalam manuver yang kikuk, drone itu malah menyedot wig Maximilian Von Shampo, mengungkapkan kepala botak berkilau di bawahnya sebelum drone itu sendiri menabrak proyektor dan meledak dalam hujan percikan data statistik rambut.
+
+Setelah debu (dan sisa-sisa wig) mengendap, Dewan Kota mengambil keputusan. Serum Budi Santoso dinyatakan "terlalu disruptif secara algoritmik dan tidak efisien secara birokratis untuk dikelola". Proyek pengembangan dibatalkan. Neo-Klimis bisa bernapas lega, atau setidaknya algoritma kotanya bisa.
+
+Budi kembali ke pekerjaannya di DSKR, kembali menatap spreadsheet kepadatan folikel. Hidupnya kembali normal, kecuali fakta bahwa ia kini memiliki rambut paling tebal dan paling cepat tumbuh di seluruh departemen, mungkin di seluruh kota. Dan Si Gondrong, tanamannya, entah bagaimana mulai tampak sedikit lebih hijau, seolah menyimpan rahasia. Belakangan, sebuah studi independen (yang segera diklasifikasikan sebagai "tidak relevan secara statistik" oleh DSKR) menemukan bahwa serum Budi sebenarnya hanya bekerja secara maksimal pada orang-orang yang, seperti Budi, sama sekali tidak peduli apakah rambut mereka tumbuh atau tidak. Sebuah ironi yang begitu sempurna hingga hampir bisa diprediksi oleh algoritma kota, seandainya saja algoritma itu punya selera humor.
+
+---
+**Illustration:** "A chaotic office scene inside the 'Department of Hair Statistics'. Panicked bureaucrats in uniform are overwhelmed by rapidly growing, wild hairstyles (afros, mullets, mohawks) sprouting uncontrollably. Spreadsheets fly, hair sensors beep erratically, and a single, very lush Sansevieria plant sits calmly on a desk amidst the follicular mayhem, looking smug. The style should be absurdist cartoonish."

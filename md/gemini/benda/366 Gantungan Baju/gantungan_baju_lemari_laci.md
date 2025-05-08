@@ -1,0 +1,40 @@
+# Hari Ketika Pakaian Kehilangan Pegangan
+
+## Subjek Bernama Barnaby dan Obsesinya yang Rapi
+
+Barnaby Featherstone bukanlah orang yang akan Anda undang ke pesta kejutan. Bukan karena dia tidak suka kejutan—meskipun memang tidak—tetapi lebih karena kehadirannya cenderung membuat tuan rumah merasa perlu segera merapikan susunan keripik kentang berdasarkan gradasi warna atau, lebih buruk lagi, mulai mempertanyakan pilihan hidup yang membawanya pada keputusan menggunakan taplak meja bermotif polkadot asimetris. Barnaby adalah seorang pria yang hidup dalam simfoni keteraturan yang ia ciptakan sendiri, di mana not sumbang sekecil apa pun bisa memicu reaksi berantai yang, dalam benaknya, berpotensi mengganggu rotasi bumi pada porosnya.
+
+Pekerjaan utamanya adalah sebagai Analis Pola Presipitasi Minor di Departemen Klimatologi Regional Tingkat Tiga, sebuah jabatan yang kedengarannya jauh lebih penting daripada kenyataannya (yang sebagian besar melibatkan menatap layar komputer yang menampilkan grafik curah hujan dan sesekali bergumam tentang awan kumulonimbus yang tampak "agak kurang ajar hari ini"). Namun, obsesi sejatinya terletak di apartemennya yang sempit, tepatnya di dalam lemari pakaiannya. Di sanalah dunia Barnaby mencapai kesempurnaan platonis, sebuah nirwana tekstil di mana setiap kemeja tergantung dengan interval matematis yang presisi, menghadap ke arah yang sama, diurutkan berdasarkan spektrum warna yang hanya bisa disaingi oleh pelangi paling perfeksionis.
+
+Inti dari ekosistem rapuh ini adalah koleksi gantungan bajunya. Barnaby memiliki teori—yang belum teruji secara ilmiah namun diyakininya dengan fanatisme seorang martir—bahwa jenis gantungan baju tertentu memiliki resonansi frekuensi subtil yang memengaruhi medan energi lokal, yang pada gilirannya berdampak pada pola cuaca mikro. Jangan tanya bagaimana dia sampai pada kesimpulan ini; penjelasannya melibatkan persamaan diferensial yang rumit, interpretasi pribadi atas fase bulan, dan keyakinan kuat bahwa kaus kaki yang hilang di mesin cuci sebenarnya tidak hilang, melainkan bertransformasi menjadi partikel subatomik yang mengganggu kestabilan atmosfer.
+
+## Krisis Gantungan dan Lemari Laci Warisan
+
+Pagi itu dimulai seperti pagi-pagi lainnya: dengan ritual inspeksi lemari pakaian. Mata Barnaby yang terlatih menyapu barisan kemeja flanelnya, memeriksa sudut kemiringan setiap gantungan. Lalu, jantungnya serasa berhenti berdetak, atau setidaknya melakukan jeda dramatis yang tidak terjadwal. Satu tempat kosong menganga di antara gantungan tipe "Zephyr Glide 7" dan "Cumulus Comfort". Gantungan andalannya, sebuah "Aetherium Loop Deluxe" berwarna perak pudar yang menurut perhitungannya bertanggung jawab menjaga kelembaban relatif apartemennya di bawah 63%, telah lenyap.
+
+Kepanikan mulai merayap seperti kabut pagi yang tidak diinginkan. Gantungan Aetherium Loop Deluxe bukan sekadar potongan logam melengkung. Ia adalah pasak terakhir yang menahan bendungan kewarasan Barnaby. Tanpanya, siapa yang tahu anomali cuaca macam apa yang bisa terjadi? Hujan es dalam ruangan? Angin puting beliung mini di mangkuk sereal? Kemungkinan terburuk: kebangkitan tren celana *bell-bottoms*?
+
+Pencarian panik dimulai. Barnaby menggeledah setiap sudut apartemennya dengan metodologi seorang detektif yang kehilangan petunjuk paling vitalnya. Tumpukan grafik cuaca diobrak-abrik, kolong tempat tidur disapu dengan tatapan penuh tuduhan, bahkan pot kaktus kesayangannya (yang diberi nama Reginald) diinterogasi secara singkat namun intens. Tidak ada hasil.
+
+Satu-satunya tempat yang tersisa adalah sumber dari banyak kegelisahan sekaligus keteraturan Barnaby: sebuah lemari laci kayu ek tua yang diwarisinya dari Bibi Mildred. Bibi Mildred adalah sosok eksentrik yang menghabiskan masa tuanya mencoba menyilangkan anggrek dengan pemanggang roti (hasilnya, bisa ditebak, tidak memenangkan penghargaan hortikultura apa pun). Lemari laci ini adalah tempat Barnaby menyimpan koleksi cadangan gantungan bajunya, yang masing-masing dikatalogkan dengan sistem desimal Dewey versinya sendiri.
+
+Lemari laci itu sendiri adalah entitas yang penuh teka-teki. Lacinya terkadang macet seolah memprotes invasi privasi, sementara di lain waktu terbuka dengan begitu mulus seolah menyambut dengan antusias. Barnaby curiga lemari itu memiliki semacam kesadaran rudimenter, atau mungkin hanya engsel yang sangat rewel. Dia mendekatinya dengan hati-hati, seolah sedang mendekati hewan liar yang mudah terkejut.
+
+## Penemuan yang Mengubah Perspektif (dan Mungkin Cuaca)
+
+Laci teratas, tempat Aetherium Loop Deluxe seharusnya bersemayam di antara saudara-saudaranya yang kurang bergengsi, kosong melompong di bagian yang seharusnya terisi. Hanya ada beberapa butir debu yang tampak mencibir dan sepotong catatan kecil terlipat yang jelas-jelas bukan gantungan baju. Catatan itu ditulis dengan tulisan tangan miring khas Bibi Mildred, yang lebih mirip jejak kaki ayam yang baru saja menari salsa.
+
+Dengan jari gemetar (yang bisa jadi karena panik atau efek kafein berlebih), Barnaby membuka catatan itu. Isinya singkat, membingungkan, dan sama sekali tidak membantu dalam menemukan gantungan yang hilang:
+
+*"Barnaby sayang, jika kau membaca ini, berarti kau akhirnya menyadari bahwa 'gantungan' itu bukanlah sekadar gantungan. Ingat eksperimenku dengan katalisator atmosferik berbasis nikel? Ternyata berhasil—sedikit terlalu berhasil. Benda itu menyerap kelembaban berlebih dan mengubahnya... yah, kau lihat saja nanti. Jangan letakkan di dekat roti panggang. Salam sayang, Bibi Mildred (P.S. Maaf soal kaktusmu, Reginald tampak sedikit pucat terakhir kali aku berkunjung)."*
+
+Barnaby membaca catatan itu tiga kali. Katalisator atmosferik? Menyerap kelembaban? Mengubahnya? Apa maksudnya? Dan apa hubungannya dengan roti panggang? Kepalanya mulai berputar lebih kencang dari anemometer dalam badai tropis. Mungkinkah teorinya tentang gantungan dan cuaca... benar? Tapi bukan karena resonansi frekuensi, melainkan karena benda itu secara aktif *melakukan* sesuatu pada atmosfer?
+
+Dia menatap ruang kosong di laci, lalu ke langit-langit apartemennya. Tiba-tiba, dia menyadari sesuatu. Udara di ruangan itu terasa... aneh. Kering. Sangat kering. Seperti gurun Sahara yang memutuskan untuk pindah ke dalam ruang tamunya. Dan di sudut langit-langit, tepat di atas lemari laci, ada sesuatu yang berkilauan samar. Bukan sarang laba-laba. Bukan noda air. Itu tampak seperti... kristal? Kristal kecil berwarna perak yang tumbuh langsung dari plester langit-langit.
+
+Dengan ngeri bercampur takjub, Barnaby menyadari. Gantungan Aetherium Loop Deluxe tidak hilang. Ia telah *berubah*. Katalisator Bibi Mildred telah bekerja, menyerap semua kelembaban di apartemen dan memadatkannya menjadi formasi kristal aneh di langit-langit. Gantungan itu telah, secara harfiah, *menguap* ke udara dan mengkristal kembali.
+
+Konsekuensi penuh dari penemuan ini mulai meresap. Jika benda itu bisa melakukan ini di apartemennya, apa yang akan terjadi jika terpapar kelembaban di luar? Apakah ini penyebab kekeringan mendadak yang dilaporkan di taman kota minggu lalu? Apakah dia, Barnaby Featherstone, secara tidak sengaja memegang kunci untuk mengendalikan (atau mengacaukan) cuaca lokal? Dan yang lebih penting, bagaimana cara menurunkan kristal-kristal itu dari langit-langit tanpa menyebabkan hujan dalam ruangan? Pertanyaan-pertanyaan ini menggantung di udara yang sekarang terasa sangat kering, jauh lebih mengganggu daripada sekadar gantungan baju yang hilang. Keteraturan dunianya baru saja digantikan oleh jenis kekacauan yang jauh lebih menarik, dan mungkin, jauh lebih lembab di kemudian hari.
+
+---
+**Illustration:** "A frantic man, Barnaby Featherstone, wearing mismatched socks and a t-shirt with a weather map printed on it, staring wide-eyed at strange silver crystals growing on his apartment ceiling above an old oak chest of drawers. Empty coat hangers are scattered around his feet, and a single, slightly wilted cactus sits on a nearby table looking judgmental. The overall mood is comedic panic and absurd discovery."

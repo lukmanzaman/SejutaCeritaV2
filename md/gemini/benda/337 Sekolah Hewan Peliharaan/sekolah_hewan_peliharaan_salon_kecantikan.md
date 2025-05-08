@@ -1,0 +1,38 @@
+# Institut Pendidikan Satwa Elit Dan Salonnya
+
+## Perihal Institusi Pendidikan Yang Mungkin Tidak Anda Perlukan
+
+Di sudut kota yang terkenal karena tiga hal – kemacetan lalu lintas yang mampu menguji kesabaran seorang biksu Zen, harga sewa yang membuat dompet menangis tersedu-sedu, dan populasi merpati yang secara kolektif tampaknya memiliki gelar Ph.D. dalam seni mengotori mobil yang baru dicuci – berdiri sebuah bangunan yang agak membingungkan. Namanya, terpampang dalam huruf-huruf perunggu yang sedikit miring (kemungkinan akibat getaran konstan dari truk sampah yang lewat), adalah "Institut Pengembangan Kognitif Hewan Pendamping Unggul" atau IPKHPU. Penduduk setempat, yang umumnya lebih peduli pada kapan bus berikutnya akan datang daripada pengembangan kognitif seekor marmut, cukup menyebutnya "Sekolah Hewan Aneh Itu".
+
+IPKHPU bukanlah sekolah penitipan hewan biasa. Oh, tidak. Tempat ini tidak mengajarkan perintah dasar seperti "duduk" atau "jangan mengencingi karpet persia nenek". Kurikulum di sini jauh lebih... ambisius. Mata pelajaran meliputi hal-hal seperti "Apresiasi Seni Kontemporer untuk Kucing Rumahan", "Teori Kaos Kaki Hilang: Perspektif Anjing", dan "Filsafat Roda Hamster: Sebuah Pengantar". Kepala Sekolah, seorang wanita bernama Agnes Periwinkle yang selalu mengenakan setelan tweed terlepas dari suhu tropis di luar dan berbicara dengan nada seolah-olah sedang mengumumkan pemenang lotere antarplanet, bersikeras bahwa ini adalah "fondasi penting untuk hewan pendamping abad ke-21". Tidak ada yang berani bertanya abad ke-21 yang mana.
+
+## Mengenai Pentingnya Estetika Akademik Hewani
+
+Tepat di seberang lorong dari kantor Kepala Sekolah Periwinkle yang dilapisi kayu gelap dan beraroma samar kapur barus dan kekecewaan, terdapat usaha komersial yang terkait erat namun secara filosofis berbeda: Salon Kecantikan "Estetika Fauna Prima". Dijalankan oleh seorang pria flamboyan bernama Jean-Pierre (yang nama aslinya kemungkinan besar adalah Budi Santoso, tapi siapa yang peduli detail kecil?), salon ini bukan sekadar tempat potong kuku dan mandi busa. Jean-Pierre menganggap dirinya seorang *visioner* dalam bidang estetika hewan, seorang seniman yang kanvasnya adalah bulu, sisik, atau kulit berkerut kliennya.
+
+Kerja sama antara IPKHPU dan Estetika Fauna Prima adalah simbiosis yang aneh. Kepala Sekolah Periwinkle percaya bahwa penampilan luar seekor hewan harus mencerminkan "kecerdasan interiornya yang sedang berkembang". Jean-Pierre, di sisi lain, percaya bahwa penampilan luar seekor hewan harus membuatnya tampak luar biasa mahal dan sedikit membingungkan, yang secara kebetulan sering kali sejalan dengan tujuan Periwinkle.
+
+Jadi, seekor anjing yang unggul dalam "Analisis Komparatif Tekstur Tulang Kunyah" mungkin akan mendapatkan potongan bulu asimetris yang "mencerminkan pemikiran non-linear". Seekor kucing yang sedang mendalami "Meditasi Tatapan Jendela Tingkat Lanjut" bisa jadi diberi highlight warna lavender halus di ujung ekornya, konon untuk "meningkatkan fokus spiritual". Seekor iguana yang terdaftar di kelas "Studi Keheningan Eksistensial" mungkin hanya akan... dipoles sisiknya hingga berkilau cemerlang, karena terus terang, tidak banyak yang bisa dilakukan pada iguana tanpa membuatnya tampak konyol, bahkan menurut standar Jean-Pierre.
+
+## Sebuah Krisis Yang Tidak Terlalu Krisis
+
+Suatu Selasa pagi yang biasa-biasa saja, ketika aroma samar sampo kelapa bercampur dengan bau buku-buku tua yang lembap memenuhi koridor, sebuah insiden terjadi. Reginald, seekor anjing bulldog Inggris pemenang penghargaan yang merupakan bintang kelas "Retorika Geraman Rendah", ditemukan tidak mampu mengeluarkan satu geraman pun yang meyakinkan. Dia hanya bisa menghasilkan suara seperti udara keluar dari balon yang kempes.
+
+Kepala Sekolah Periwinkle segera menyatakan keadaan darurat tingkat Beta-Minus (sistem klasifikasi krisis internal IPKHPU sangat rumit dan sebagian besar tidak perlu). Kecurigaan langsung tertuju ke mana-mana. Apakah ini sabotase dari sekolah hewan saingan di seberang jalan (yang hanya mengajarkan trik-trik membosankan seperti berguling)? Apakah Reginald diam-diam beralih ke filosofi pasifisme setelah terlalu banyak membaca Gandhi (versi ringkasan bergambar untuk anjing)?
+
+Sebuah komite investigasi darurat dibentuk, terdiri dari Kepala Sekolah Periwinkle, seekor burung beo pensiunan pengacara (yang keahliannya lebih pada mengulang frasa hukum daripada menganalisis bukti), dan petugas kebersihan sekolah, Pak Mamat, yang tampaknya selalu tahu segalanya meskipun tidak pernah benar-benar mengatakan apa-apa.
+
+Pertemuan komite berlangsung tegang. Burung beo itu terus mengulang, "Keberatan! Tidak relevan!", sementara Periwinkle menyajikan grafik kompleks yang menghubungkan pola makan Reginald dengan fase bulan dan indeks pasar saham. Pak Mamat hanya mengangkat bahu dan menyapu lantai dengan saksama di sudut ruangan.
+
+## Jawaban Yang Tersembunyi Di Balik Kilauan
+
+Sementara komite sibuk menyusun teori konspirasi yang melibatkan agen rahasia tupai dan hipnosis massal melalui siaran televisi anjing, Jean-Pierre di salonnya sedang mengagumi mahakarya terbarunya: perawatan "Kilau Vokal Maksimal" yang baru saja dia berikan pada Reginald kemarin sore. Perawatan ini melibatkan semprotan tenggorokan khusus yang terbuat dari ekstrak lumut Islandia langka, glitter food-grade, dan sesuatu yang disebutnya "esen harmoni sonik". Tujuannya adalah untuk memberikan resonansi yang kaya dan mendalam pada gonggongan atau geraman klien.
+
+Sayangnya, Jean-Pierre, dalam semangat artistiknya yang meluap-luap, telah salah membaca instruksi pada botol "esen harmoni sonik". Alih-alih menggunakan dua tetes per kilogram berat badan, dia menggunakan dua *botol* per kilogram berat badan. Efeknya bukanlah resonansi yang kaya, melainkan pelumpuhan sementara pita suara, membuatnya berkilau indah namun benar-benar bisu. Ini adalah detail kecil yang tertera di bagian paling bawah label botol, ditulis dalam font ukuran 2, dalam bahasa Latin kuno, yang secara kasar diterjemahkan menjadi "Peringatan: Dapat menyebabkan keheningan yang berkilauan jika digunakan oleh orang bodoh". Jean-Pierre, yang menganggap bahasa Latin kuno tidak lebih dari sekadar saran dekoratif, telah melewatkannya.
+
+Kebenaran akhirnya terungkap bukan melalui investigasi komite yang berbelit-belit, tetapi ketika Pak Mamat, saat membersihkan tempat sampah salon, menemukan beberapa botol kosong "esen harmoni sonik" dan selembar catatan dari Jean-Pierre kepada asistennya yang berbunyi, "Oopsie! Mungkin sedikit berlebihan dengan kilauannya kemarin?".
+
+Krisis pun berakhir. Reginald mendapatkan kembali suaranya setelah beberapa hari (meskipun selama seminggu pertama, geramannya diiringi kilauan halus yang membingungkan). Kepala Sekolah Periwinkle menulis laporan setebal 50 halaman tentang insiden tersebut, menyalahkan fluktuasi medan magnet bumi dan kurangnya apresiasi masyarakat terhadap seni perawatan hewan. Jean-Pierre, tanpa gentar, segera meluncurkan perawatan baru: "Keheningan Emas", yang pada dasarnya adalah kesalahan yang sama, tetapi sekarang dipasarkan sebagai fitur detoksifikasi vokal yang disengaja. Dan kehidupan di IPKHPU serta salonnya kembali normal – atau setidaknya, senormal mungkin di tempat seperti itu.
+
+---
+**Illustration:** "A bulldog wearing a tiny graduation cap sitting glumly in a ridiculously ornate beauty salon chair, while a flamboyant stylist sprays its throat with a glittery substance from an antique perfume bottle. In the background, a parrot in a judge's wig squawks indignantly next to a complex, nonsensical flowchart about dog barks."

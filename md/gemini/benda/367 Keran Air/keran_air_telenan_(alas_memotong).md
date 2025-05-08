@@ -1,0 +1,42 @@
+# Musibah Pipa Pararel Papan Potong
+
+## Entitas Akuntan dan Entropi Dapur
+
+Budi adalah seorang pria yang hidupnya bisa diringkas dalam tiga kata: debit, kredit, dan makan siang tepat jam 12:05. Sebagai akuntan junior di firma "Kalkulasi Kencana & Kolega", dunianya adalah dunia angka yang rapi, kolom yang lurus, dan kepastian bahwa pajak pertambahan nilai selalu 11%, kecuali jika ada peraturan baru yang membuat semuanya jadi lebih rumit (yang biasanya selalu ada). Rutinitasnya sekokoh batu granit: datang jam 8 pagi, membuat kopi instan (rasa "mungkin kopi, mungkin juga debu gudang"), menatap layar hingga mata terasa seperti amplas, makan siang bekal nasi dan telur dadar, lalu kembali menatap layar hingga jam 5 sore. Sebuah eksistensi yang stabil, bisa diprediksi, dan agak membosankan, persis seperti yang dia inginkan. Namun, alam semesta, dalam kebijaksanaannya yang tak terbatas dan seringkali menyebalkan, punya rencana lain untuk Budi, yang melibatkan sebuah keran air dan sepotong kayu pipih yang baunya samar-samar seperti bawang putih abadi.
+
+## Anomali Auditif-Hidrolik Pertama
+
+Semua dimulai pada suatu Selasa pagi yang biasa-biasa saja. Budi, dalam misi mulianya mengambil air untuk kopi keduanya hari itu, berdiri di depan wastafel pantry. Tiba-tiba, dari arah dapur kecil di sebelahnya, terdengar suara "KRAK!" yang cukup keras, diikuti serangkaian bunyi "TAK-TAK-TAK" ritmis. Itu suara Ratna dari bagian Pemasaran, sedang berjibaku dengan apa yang terdengar seperti kacang walnut beku di atas telenan kayu tua yang sudah menghuni dapur itu sejak zaman dinosaurus (atau setidaknya sejak Pak Direktur masih punya rambut). Sesaat setelah suara "KRAK!" itu, keran di depan Budi mengeluarkan suara mendesis yang aneh, seperti ular kobra yang sedang sakit gigi, dan air yang keluar… berwarna ungu muda. Bukan ungu pekat dramatis, tapi lebih ke arah warna lavender pucat yang canggung.
+
+Budi mengerjap. Mungkin sisa sabun? Atau efek samping kopi instan tadi? Dia menutup keran, membukanya lagi. Airnya kembali normal, jernih dan tidak bersuara aneh. Aneh. Dia mengangkat bahu, mengisi cangkirnya, dan kembali ke kubikelnya, memutuskan bahwa itu hanyalah halusinasi ringan akibat kekurangan kafein atau kelebihan angka.
+
+Namun, keesokan harinya, saat Joko dari IT memotong wortel keras untuk jus paginya (dengan semangat seorang penebang kayu), keran itu kembali berulah. Kali ini, ia tidak hanya mendesis dan mengeluarkan air ungu, tapi juga beberapa gelembung sabun kecil, seolah-olah mencoba meniup permen karet. Pola mulai terbentuk di benak Budi yang terlatih secara akuntansi. Ada korelasi yang tak terbantahkan antara aktivitas pemotongan benda keras di telenan spesifik itu dan perilaku eksentrik keran spesifik ini.
+
+## Investigasi Internal dan Eskalasi Eksternal
+
+Sebagai seorang pria yang percaya pada data dan bukti empiris, Budi memulai investigasi pribadinya. Dia mencatat waktu kejadian, jenis benda yang dipotong, dan manifestasi anomali keran. Wortel = desisan + ungu muda. Kacang almond = desisan + ungu + gelembung sabun. Jahe tua yang sudah sekeras batu = desisan melengking + ungu pekat + semburan air intermiten yang mirip kode Morse.
+
+Dia mendekati Pak Udin, kepala *maintenance* gedung yang filosofinya adalah "kalau belum ambruk, jangan diperbaiki". Pak Udin, setelah mendengar laporan Budi dengan ekspresi bosan, menyalahkan "pipa peninggalan Meneer Belanda yang mungkin sensitif terhadap getaran frekuensi tinggi" atau "tikus yang lagi iseng main-main sama saluran air". Solusinya? "Jangan motong keras-keras, Mas."
+
+Tidak puas, Budi mencoba eksperimen sendiri. Memotong roti tawar di telenan itu – keran normal. Memotong wortel di telenan plastik baru – keran normal. Memotong wortel di telenan kayu tua – *voila!* Desisan dan air ungu kembali menyapa. Hanya kombinasi spesifik ini yang memicu fenomena tersebut. Ini bukan sekadar kebetulan; ini adalah sebuah hukum alam baru yang aneh, berlaku hanya di sudut kecil kantor Kalkulasi Kencana & Kolega.
+
+Keluhan Budi akhirnya merambat naik melalui rantai komando birokrasi kantor. Alih-alih memanggil tukang ledeng yang kompeten atau membuang telenan bau itu, manajemen, dalam kearifannya yang tak terduga, membentuk "Komite Ad Hoc Penyelidikan Fenomena Sinkronisasi Akustik-Hidrolik antara Peralatan Dapur dan Infrastruktur Sanitasi" (disingkat KAPHPAKSIS, karena akronim panjang terdengar lebih penting). Komite ini, yang diketuai oleh Ibu Endang dari HR (yang keahliannya adalah menilai kinerja berdasarkan font email), beranggotakan perwakilan dari setiap departemen yang sama sekali tidak relevan.
+
+Rapat pertama KAPHPAKSIS berlangsung selama tiga jam, menghasilkan lima puluh lembar notulen, dua lusin donat habis, dan kesimpulan sementara bahwa masalah ini memerlukan "kajian mendalam multidisipliner". Mereka memesan laporan dari konsultan Feng Shui (yang menyarankan mengecat telenan menjadi warna hijau giok untuk "menyeimbangkan aliran chi air dan kayu"), mengadakan sesi *brainstorming* (yang menghasilkan ide untuk mengganti semua keran di gedung dengan keran emas murni), dan akhirnya mengeluarkan memo internal yang menyatakan bahwa akar masalahnya adalah "kurangnya komunikasi sinergis dan *cross-functional alignment* antara divisi pemotongan bahan makanan dan divisi distribusi H2O."
+
+## Di Ambang Kewarasan dan Kebersihan
+
+Sementara KAPHPAKSIS sibuk berapat dan membuat diagram alir yang rumit, Budi mulai mempertanyakan persepsinya sendiri. Apakah dia satu-satunya yang menyadari keanehan ini? Mungkin stres pekerjaan akhirnya merusak otaknya. Dia mulai melihat pola di mana-mana. Apakah suara pendingin komputer mempengaruhi rasa kopinya? Apakah pola dasi Pak Direktur berkorelasi dengan kecepatan koneksi internet? Pikiran bahwa mungkin saja keran dan telenan itu benar-benar terhubung secara misterius terasa sama masuk akalnya (atau tidak masuk akalnya) dengan semua hal lain di dunia ini. Mungkin keran itu kesepian? Mungkin telenan itu menyimpan dendam kesumat pada sayuran keras? Logika akuntansinya menyerah.
+
+## Resolusi Tak Terduga dan Laporan Akhir
+
+Solusi, ketika akhirnya datang, sama sekali tidak heroik atau ilmiah. Itu datang dalam bentuk Ibu Siti, petugas kebersihan malam yang bekerja dengan efisiensi tanpa kompromi. Suatu malam, saat membersihkan dapur, dia melihat telenan kayu tua yang penuh goresan dan berbau aneh itu. "Sudah jelek ini," gumamnya pada dirinya sendiri, lalu tanpa pikir panjang membuangnya ke tempat sampah dan menggantinya dengan telenan plastik baru yang dia temukan di lemari persediaan.
+
+Keesokan paginya, keajaiban terjadi. Atau lebih tepatnya, ketiadaan keajaiban. Joko memotong jahenya, Ratna menghancurkan kacangnya – keran tetap diam, airnya jernih dan membosankan seperti biasa. Fenomena itu lenyap secepat kemunculannya.
+
+KAPHPAKSIS, yang sedang mempersiapkan presentasi PowerPoint 100 halaman tentang "Strategi Mitigasi Risiko Hidro-Akustik", sedikit kecewa karena masalahnya selesai begitu saja. Namun, mereka dengan cepat beradaptasi, membubarkan diri dengan laporan akhir setebal ensiklopedia mini yang memuji "implementasi sukses dari inisiatif realokasi aset dapur strategis yang menghasilkan normalisasi parameter operasional dan peningkatan sinergi interdepartemental." Tidak ada yang menyebutkan Ibu Siti atau telenan yang dibuang.
+
+Budi kembali ke rutinitas debit, kredit, dan makan siangnya. Kehidupan kembali normal, atau senormal mungkin di dunia di mana keran bisa berduet dengan talenan. Dia sekarang sedikit lebih waspada terhadap peralatan dapur dan lebih memilih membawa bekal lengkap dari rumah, termasuk air minum. Dia kadang-kadang bertanya-tanya ke mana perginya telenan tua itu. Mungkin ia sekarang sedang menjalin hubungan simbiosis yang rumit dengan mesin pemadat sampah di TPA, menyebabkan truk sampah mengeluarkan nada opera setiap kali melindas sesuatu yang keras. Tapi itu, tentu saja, masalah untuk komite di tempat lain.
+
+---
+**Illustration:** "A slightly panicked accountant in a drab office uniform nervously watching a sputtering water faucet spewing pale purple water and soap bubbles, while in the background, a blurry figure energetically chops something hard on an ancient-looking wooden cutting board. The overall mood is mundane office life abruptly interrupted by baffling absurdity, with perhaps a stray organizational chart diagram about the faucet-cutting board synergy visible on a nearby whiteboard."

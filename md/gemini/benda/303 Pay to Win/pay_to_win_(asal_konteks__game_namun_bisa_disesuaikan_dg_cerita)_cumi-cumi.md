@@ -1,0 +1,68 @@
+# Uang Tinta Tak Berbau
+
+## Birokrasi Basah dan Lendir yang Mengilap
+
+Barnaby Buttercup menatap tumpukan formulir B-7gamma di hadapannya dengan tatapan yang biasanya diperuntukkan bagi makhluk laut dalam yang baru saja menggigit kabel internet trans-Atlantik. Formulir-formulir itu, yang berkaitan dengan klasifikasi warna lendir siput laut jenis *Chromodoris Willani* pada fase bulan purnama ketiga setelah ekuinoks musim semi, adalah puncak karirnya saat ini. Posisi Barnaby di Biro Klasifikasi Objek Laut Dalam (BKOLD) – sebuah lembaga pemerintah yang efisiensinya legendaris, setidaknya dalam hal memproduksi kertas kerja – adalah Staf Junior Pemilah Data Bentik Tingkat Dua. Sebuah jabatan yang terdengar jauh lebih penting daripada kenyataannya, yang sebagian besar melibatkan pemisahan foto buram anemon dari foto buram spons laut.
+
+Namun, Barnaby punya mimpi. Mimpi basah, secara harfiah. Dia ingin menjadi Pengamat Cumi-Cumi Raksasa Kelas Utama. Sebuah posisi prestisius yang tidak hanya memberinya akses ke kapal selam riset berteknologi tinggi (yang gosipnya punya mesin pembuat kopi espresso otomatis), tetapi juga topi seragam dengan hiasan tentakel perak kecil. Masalahnya, sistem promosi di BKOLD adalah sebuah misteri yang lebih dalam dari Palung Mariana itu sendiri. Kinerja bagus memang membantu, tapi ada faktor X yang berbisik di koridor-koridor lembap biro: "Dana Kesejahteraan Cumi-Cumi Eksotis".
+
+Tidak ada yang tahu persis apa itu dana tersebut. Brosurnya menampilkan gambar cumi-cumi vampir yang tersenyum samar (sebuah prestasi biologis yang meragukan) dan slogan "Setiap Rupiah Membantu Tentakel Berkembang". Kepala Biro, Pak Mortimer Wibbles, seorang pria dengan kumis yang tampaknya memiliki kehidupan sendiri dan kecintaan pada teh Earl Grey yang diseduh terlalu lama, hanya akan menjawab pertanyaan tentang dana itu dengan metafora membingungkan tentang arus laut dan pentingnya biskuit jahe saat rapat. Intinya, untuk naik pangkat, Anda harus "berkontribusi". Seberapa banyak dan untuk apa, itu bagian dari misteri laut dalam. Ini adalah sistem "pay to win" yang paling birokratis dan paling licin yang pernah ada.
+
+## Ancaman Beraroma Amis dan Ambisi
+
+Kabar baik (atau buruk, tergantung seberapa sinis Anda pagi itu) datang dalam bentuk memo internal berwarna salmon pucat: posisi Pengamat Cumi-Cumi Raksasa Kelas Utama telah dibuka. Jantung Barnaby berdebar lebih kencang daripada gurita yang dikejar hiu martil. Ini kesempatannya! Namun, kegembiraannya segera tenggelam ketika dia melihat siapa pesaing utamanya: Reginald Splinter.
+
+Reginald adalah antitesis Barnaby. Selalu rapi, rambutnya klimis sempurna seolah baru saja dilaminasi, dan sepatunya mengkilap hingga bisa digunakan sebagai cermin darurat. Reginald adalah master "kontribusi". Dia sering terlihat "secara tidak sengaja" menjatuhkan koin-koin emas (emas asli!) di dekat kotak donasi Dana Kesejahteraan Cumi-Cumi Eksotis yang terletak di lobi utama, tepat di bawah potret pendiri BKOLD yang tampak murung. Reginald juga memiliki aksesori kantor yang paling membuat iri: seekor cumi-cumi peliharaan kecil dalam akuarium mini berhias batu kecubung palsu, yang diberinya nama "Tinta Emas". Cumi itu memang memiliki kilau keemasan yang aneh. Reginald mengklaim itu adalah spesies langka yang membutuhkan perawatan khusus – perawatan yang, kebetulan, sebagian didanai oleh "kontribusi" pribadinya pada dana kesejahteraan.
+
+"Ah, Barnaby," sapa Reginald suatu pagi di dekat mesin fotokopi, suaranya semanis sirup jagung fruktosa tinggi. "Kudengar kau juga mengincar posisi Pengamat? Semoga berhasil. Tapi kau tahu, mengamati cumi-cumi raksasa itu butuh *sumber daya*. Bukan hanya semangat." Dia menepuk akuarium Tinta Emas. "Makhluk agung ini butuh plankton organik impor, tahu?"
+
+Barnaby hanya bisa bergumam sambil memegangi setumpuk formulir B-7gamma. Dia tahu dia harus melakukan sesuatu. Tapi apa? Dia tidak punya koin emas untuk "secara tidak sengaja" dijatuhkan. Satu-satunya emas yang dia miliki adalah tambalan di gigi gerahamnya.
+
+## Menggali Lumpur Informasi dan Proyek Absurd
+
+Barnaby memutuskan untuk menggandakan usahanya. Dia lembur setiap malam, matanya perih karena menatap layar monitor yang menampilkan ribuan gambar dasar laut berkualitas rendah. Dia menjadi ahli dalam membedakan antara teripang murung dan batu yang kebetulan berbentuk seperti teripang murung. Namun, dia tahu kinerja saja tidak cukup. Dia perlu memahami Dana Kesejahteraan Cumi-Cumi Eksotis itu.
+
+Dia memberanikan diri bertanya pada Pak Wibbles. "Pak," katanya suatu sore, "Saya ingin tahu lebih banyak tentang bagaimana saya bisa mendukung... uh... perkembangan tentakel?"
+
+Pak Wibbles menyesap tehnya, kumisnya bergetar sedikit. "Ah, Barnaby. Semangat yang mulia. Kau tahu, cumi-cumi itu makhluk yang sensitif. Mereka menghargai... *dedikasi*. Sama seperti bagaimana teko teh ini menghargai air dengan suhu yang tepat. Tidak terlalu panas, tidak terlalu dingin. Dan biskuit jahe yang renyah. Itu kuncinya." Pak Wibbles kemudian menghabiskan sepuluh menit berikutnya menjelaskan teori pribadinya tentang mengapa biskuit jahe yang sedikit lembap adalah penghinaan terhadap peradaban. Barnaby keluar dari ruangan itu tanpa pencerahan sedikit pun tentang dana cumi-cumi, tetapi dengan pengetahuan mendalam tentang patologi biskuit.
+
+Frustrasi, Barnaby mulai mengobrak-abrik arsip lama BKOLD di ruang bawah tanah yang berdebu dan berbau seperti kaus kaki basah yang terlupakan. Di antara tumpukan laporan ekspedisi yang gagal dan proposal penelitian tentang pola kawin ikan buntal, dia menemukan sebuah map tipis berlabel "Proyek Kraken Palsu - DIBATALKAN". Isinya adalah rencana ambisius dari dekade lalu untuk menciptakan ilusi cumi-cumi raksasa menggunakan proyektor bawah air dan sejenis pigmen bioluminesen khusus yang bisa membuat ikan teri terlihat sebesar paus biru jika diberi dosis yang tepat. Proyek itu dibatalkan karena biayanya yang selangit dan fakta bahwa prototipe awalnya lebih mirip gurita kembung daripada monster laut yang menakutkan. Ada catatan kaki kecil tentang pigmen emas yang memberikan "efek kilau mewah". Barnaby menganggapnya sebagai proyek gagal yang aneh dan memasukkannya kembali ke dalam tumpukan. Dia tidak tahu bahwa sepotong informasi absurd ini akan segera menjadi lebih relevan daripada laporan klasifikasi lendir siput laut mana pun.
+
+Sementara itu, Reginald semakin tak tertahankan. Dia mulai menyebarkan rumor halus bahwa Barnaby mungkin memiliki fobia terhadap sefalopoda. "Kasihan Barnaby," katanya pada sekretaris di kantin, cukup keras agar Barnaby mendengarnya. "Dia pucat setiap kali melihat Tinta Emas. Mungkin posisi Pengamat Cumi-Cumi bukan untuknya. Terlalu banyak... tentakel."
+
+Dalam keputusasaan murni, Barnaby mengumpulkan semua uang receh dari saku mantelnya dan bawah bantal sofanya – total tiga ribu tujuh ratus rupiah – dan memasukkannya ke kotak donasi Dana Kesejahteraan Cumi-Cumi Eksotis. Pak Wibbles kebetulan lewat. "Ah, kontribusi!" serunya, matanya berbinar (atau mungkin itu hanya pantulan lampu neon). "Setiap tetes tinta berarti, Nak. Terutama... yang berkilau." Dia menepuk pundak Barnaby dengan cara yang membuat Barnaby merasa seperti baru saja menyumbangkan organ dalam.
+
+## Hari Penghakiman Tentakel
+
+Tibalah hari penentuan. Ruang rapat utama BKOLD terasa lebih tegang dari kabel kapal selam yang hampir putus. Para petinggi duduk di meja mahoni besar, tampak sama-sama bosan dan penting. Reginald melangkah maju lebih dulu, penuh percaya diri. Presentasinya menggunakan slide holografik tiga dimensi yang menampilkan simulasi cumi-cumi raksasa berenang anggun diiringi musik orkestra dramatis. Dia berbicara tentang sonar multi-spektrum, drone bawah air otonom, dan algoritma prediktif berbasis AI untuk melacak pola migrasi sefalopoda. Sebagai penutup, dia mengangkat akuarium Tinta Emas. "Dan inilah," katanya, "Contoh nyata dari keajaiban laut dalam yang harus kita lindungi. Spesimen langka ini adalah bukti komitmen saya." Cumi kecil itu berkilauan di bawah lampu sorot.
+
+Kemudian giliran Barnaby. Lututnya terasa seperti jeli. Dia hanya membawa beberapa lembar catatan tulisan tangan yang sedikit basah karena tangannya berkeringat. Dia mulai berbicara tentang metode observasi tradisional, tentang kesabaran, tentang pentingnya memahami ekosistem... kata-katanya terdengar lemah dan ketinggalan zaman setelah presentasi Reginald yang gemerlap. Para petinggi mulai memeriksa jam tangan mereka.
+
+Tiba-tiba, mata Barnaby tertuju pada Tinta Emas yang berkilauan di akuariumnya. Lalu dia teringat map tua itu. "Proyek Kraken Palsu". Pigmen emas. Kilauan mewah. Pak Wibbles berkata, "...terutama yang berkilau." Sesuatu berbunyi klik di otaknya – bunyi klik yang basah dan agak berlendir.
+
+Dia berhenti sejenak, menarik napas dalam-dalam. "Maaf," katanya, "Saya rasa saya salah fokus." Dia meletakkan catatannya. "Kita bicara tentang mengamati cumi-cumi raksasa. Tapi bagaimana jika... 'raksasa' itu sendiri adalah konsep yang relatif? Bagaimana jika, di birokrasi ini, ukuran sebenarnya tidak sepenting *persepsi* ukuran?"
+
+Dia menunjuk ke arah Tinta Emas. "Ambil contoh makhluk kecil yang menggemaskan itu. Dia memang kecil. Tapi dengan *kontribusi* yang tepat, dengan *investasi* yang sesuai... bukankah dia bisa *terlihat* seperti raksasa dalam laporan tahunan kita? Bukankah kilauannya itu," – dia menatap lurus ke arah Pak Wibbles – "mewakili nilai yang sangat dihargai di lembaga ini?"
+
+Ruangan menjadi sunyi senyap. Reginald tampak seperti ikan buntal yang baru saja ditusuk. Pak Wibbles berhenti mengelus kumisnya. Dia menatap Barnaby, lalu ke Tinta Emas, lalu kembali ke Barnaby. Senyum tipis yang aneh tersungging di bibirnya.
+
+## Realitas Diorama Emas
+
+Keheningan yang canggung itu dipecahkan oleh dehaman Pak Wibbles. "Sebuah... interpretasi yang berani, Barnaby," katanya pelan. "Sangat... efisien dari sudut pandang pengelolaan sumber daya."
+
+Apa yang terjadi selanjutnya adalah kabur. Ada semacam "investigasi internal" kilat yang melibatkan banyak teh dan biskuit jahe di kantor Pak Wibbles. Entah bagaimana, terungkaplah kebenaran yang absurd: "Dana Kesejahteraan Cumi-Cumi Eksotis" sama sekali tidak ada hubungannya dengan cumi-cumi sungguhan, eksotis atau tidak. Itu adalah kode halus untuk mendanai hobi rahasia Pak Wibbles: membuat diorama cumi-cumi yang sangat detail dari emas batangan murni. Reginald, dengan "kontribusi" koin emasnya yang berlimpah, adalah sponsor utama proyek seni aneh ini. Tinta Emas? Cumi biasa yang diberi makan serbuk emas sisa pahatan diorama, yang menjelaskan kilauannya dan mungkin juga umurnya yang pendek. Sistem "pay to win" di BKOLD bukanlah tentang membeli promosi secara langsung, tetapi tentang mendanai kegemaran absurd sang bos agar Anda *dianggap* sejalan dengan visi lembaga.
+
+Reginald Splinter, yang kredibilitasnya kini hancur berkeping-keping seperti vas porselen yang dijatuhkan dari lantai lima, segera didemosi ke posisi Pengurus Arsip Foto Plankton Laut Dalam – pekerjaan yang melibatkan pengarsipan gambar-gambar mikroskopis buram yang bahkan lebih membosankan daripada formulir B-7gamma.
+
+## Karir Baru yang Berkilau (Secara Harfiah)
+
+Barnaby menunggu pengumuman promosinya menjadi Pengamat Cumi-Cumi Raksasa Kelas Utama. Tapi itu tidak pernah datang. Sebaliknya, Pak Wibbles memanggilnya ke kantornya yang kini dihiasi beberapa diorama cumi emas baru yang berkilauan.
+
+"Barnaby," kata Pak Wibbles sambil memoles tentakel emas dengan kain beludru. "Kau menunjukkan pemahaman yang mendalam tentang... *nilai*. Tapi pemahamanmu tentang *aplikasi praktis* dari nilai itu masih perlu diasah."
+
+Barnaby tidak dipromosikan menjadi Pengamat Cumi-Cumi. Dia diberi posisi baru yang diciptakan khusus untuknya: Asisten Khusus Kepala Biro Urusan Strategis Diorama Cumi-Cumi. Tugas utamanya? Membantu Pak Wibbles merawat koleksi diorama emasnya yang terus bertambah.
+
+Saat dia duduk di meja barunya, bersebelahan dengan diorama cumi emas raksasa yang sedang menyergap kapal selam emas mini, Barnaby merenungkan nasibnya. Dia mungkin tidak mendapatkan topi dengan tentakel perak atau mesin espresso otomatis. Tapi dia punya pekerjaan. Pekerjaan yang stabil, di ruangan ber-AC, dan dikelilingi oleh kilauan emas. Dia menyadari bahwa absurditas di BKOLD jauh lebih dalam dan lebih aneh dari yang pernah dia bayangkan. Mungkin, pikirnya sambil mulai menggosok tentakel emas di hadapannya hingga berkilau, menjadi ahli diorama cumi emas tidak seburuk itu. Setidaknya lebih baik daripada memilah foto lendir siput laut. Dan siapa tahu, dengan cukup dedikasi (dan mungkin sedikit kontribusi receh sesekali), suatu hari nanti dia bisa mendapatkan diorama mini untuk mejanya sendiri. Kemenangan dalam permainan ini ternyata memang bisa dibeli, hanya saja mata uangnya jauh lebih aneh dari yang dia duga.
+
+---
+**Illustration:** "A dimly lit, cluttered government office basement. In the center, a nervous-looking man in a slightly-too-small suit (Barnaby) is polishing a ridiculously ornate, solid gold diorama of a giant squid attacking a tiny submarine, watched over by a smug-looking older man with an enormous mustache (Pak Wibbles) who is sipping tea. Scattered around are dusty file boxes labeled 'Plankton Photos' and 'Snail Slime Classifications'. In a corner, another man in a pristine suit (Reginald) is miserably filing microscopic plankton slides, looking defeated. The overall vibe is bureaucratic absurdity mixed with bizarre luxury."

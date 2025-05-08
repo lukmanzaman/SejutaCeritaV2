@@ -1,0 +1,44 @@
+# Seni Menggosok Punggung Subjektif
+
+## Perihal Sabun dan Seni Dinding yang Mencurigakan
+
+Barnaby Buttercup adalah pria yang jadwal hidupnya lebih kaku daripada roti panggang yang terlupakan di pemanggang selama akhir pekan yang panjang. Setiap pagi adalah simfoni monoton: bangun pukul 06:17 (tidak semenit lebih awal atau lebih lambat), menyikat gigi dengan gerakan searah jarum jam sebanyak 32 kali, lalu mandi. Mandi adalah satu-satunya momen di mana Barnaby mengizinkan sedikit variasi, biasanya dalam bentuk memilih antara dua merek shower gel yang hampir identik, hanya berbeda dalam klaim samar tentang "kesegaran laut dalam" versus "kelembutan awan pagi".
+
+Namun, suatu Selasa yang sangat tidak Selasa-biasa, rutinitas Barnaby mengalami guncangan seismik minor. Saat berbelanja kebutuhan pokok mingguan yang membosankan (daftar belanja yang sama persis setiap minggu, dicetak dengan font Times New Roman ukuran 12), matanya menangkap dua item di lorong diskon yang tampaknya memanggil jiwanya yang terkurung rutinitas. Yang pertama adalah sebotol shower gel berwarna hijau zamrud yang menjanjikan aroma "Bisikan Hutan Hujan Amazon Setelah Gerimis Tengah Malam". Deskripsi di belakang botol begitu berbunga-bunga, melibatkan referensi pada katak pohon yang merenung dan anggrek liar yang berfilsafat, sehingga Barnaby merasa hampir berkewajiban intelektual untuk membelinya.
+
+Yang kedua adalah sebuah hiasan dinding. Itu adalah kanvas persegi besar yang menampilkan apa yang hanya bisa digambarkan sebagai ledakan di pabrik cat yang sangat antusias. Gumpalan warna-warna primer dan sekunder bertabrakan dalam kekacauan yang oleh label harga disebut "Dinamika Kekosongan No. 7". Harganya didiskon 80%, yang bagi Barnaby adalah argumen artistik yang paling meyakinkan. Ia membawanya pulang, merasa sedikit liar dan memberontak, meskipun pemberontakannya hanya melibatkan seni abstrak dan sabun beraroma eksotis.
+
+Hiasan dinding itu dipasang di ruang tamu, tepat di seberang sofa tempat Barnaby biasa melakukan ritual malamnya: menonton ulang episode serial detektif tahun 90-an sambil mengunyah keripik kentang rasa keju dengan tingkat kekhusyukan seorang biarawan. Malam pertama setelah pemasangan, tidak ada yang aneh. Malam kedua, setelah mandi perdana menggunakan "Bisikan Hutan Hujan Amazon", Barnaby mulai merasa... diawasi.
+
+Saat ia meraih segenggam keripik langsung dari bungkus (sebuah pelanggaran etiket pribadi yang hanya dilakukannya saat sendirian), ia bersumpah melihat gumpalan cat biru tua di sudut kanan atas kanvas itu sedikit berkedut. Mungkin hanya ilusi optik, pikirnya. Tapi kemudian, ketika ia tanpa sengaja bersendawa cukup keras hingga membuat gelas di meja bergetar, gumpalan cat kuning lemon di tengah tampak... mengerut? Seperti ekspresi jijik halus yang biasa ditunjukkan bibinya yang angkuh saat Barnaby kecil menumpahkan jus jeruk di taplak meja pusaka.
+
+"Ini konyol," gumam Barnaby pada dirinya sendiri, menggosok matanya. "Pasti karena shower gel baru itu. Mungkin aromanya terlalu kuat."
+
+## Investigasi Aroma dan Kanvas
+
+Hari-hari berikutnya menjadi latihan paranoia yang semakin intens. Setiap kali Barnaby menggunakan shower gel "Bisikan Hutan Hujan Amazon", hiasan dinding "Dinamika Kekosongan No. 7" tampak semakin hidup dan menghakimi. Gumpalan merah menyala seolah mendengus saat Barnaby lupa menurunkan dudukan toilet. Sapuan hijau limau tampak menggelengkan kepala (sebisa mungkin sapuan cat menggelengkan kepala) ketika Barnaby memilih menonton reality show murahan alih-alih dokumenter tentang fisika kuantum.
+
+Barnaby mencoba eksperimen. Ia kembali ke shower gel lamanya yang membosankan ("Kesegaran Laut Dalam yang Sebenarnya Tidak Begitu Dalam"). Anehnya, hiasan dinding itu kembali menjadi sekumpulan cat acak di atas kanvas. Tidak ada kedutan, tidak ada kerutan, tidak ada penghakiman artistik. Ia mencoba merek lain, satu yang menjanjikan "Energi Gunung Berapi Meletus" (yang ternyata hanya berbau seperti belerang samar dan kekecewaan). Lukisan itu tetap diam.
+
+Hanya "Bisikan Hutan Hujan Amazon Setelah Gerimis Tengah Malam" yang memiliki efek aneh ini. Shower gel itu seperti kunci kontak untuk kesadaran kritis sang hiasan dinding. Barnaby mulai merasa seperti tikus laboratorium dalam eksperimen seni surealis.
+
+Didorong oleh campuran rasa ingin tahu dan ketakutan bahwa ia mungkin benar-benar kehilangan akal sehatnya, Barnaby melakukan riset. Shower gel itu diproduksi oleh perusahaan kecil bernama "Aroma Aneh Alami", yang situs webnya tampak dirancang oleh seseorang yang baru belajar HTML pada tahun 1998 dan tidak pernah belajar lagi sejak itu. Setelah menggali lebih dalam melalui tautan rusak dan testimonial pelanggan yang meragukan (satu orang mengklaim shower gel itu membantunya berkomunikasi dengan tupai), Barnaby menemukan sebuah artikel di blog pecinta tanaman obskur. Artikel itu menyebutkan tentang *Muscus Opinatus*, lumut langka yang hanya tumbuh di bawah air terjun tertentu di sudut paling terpencil Amazon, yang dikenal oleh suku setempat karena efek psikoaktif ringannya, terutama meningkatkan persepsi pola dan "kepekaan emosional terhadap objek tak bernyawa". Rupanya, karena kesalahan pelabelan di pemasok bahan baku (yang lebih fokus pada bisnis sampingan menjual ramuan cinta palsu), ekstrak lumut ini secara tidak sengaja berakhir dalam satu batch shower gel "Bisikan Hutan Hujan Amazon", alih-alih dalam produk pengharum ruangan eksperimental yang seharusnya bernama "Meditasi Batu".
+
+Merasa setengah tercerahkan dan setengah lebih bingung, Barnaby beralih ke hiasan dinding. "Dinamika Kekosongan No. 7" dilukis oleh seniman bernama Gregor Piffle, seorang tokoh eksentrik yang terkenal karena memakai topi yang terbuat dari roti basi dan mendeklarasikan perang terhadap warna beige. Menggali arsip berita seni daring, Barnaby menemukan wawancara lama di mana Piffle, dengan tawa menggelegar, mengakui bahwa ia sering mencampurkan "bahan-bahan pribadi" ke dalam catnya untuk memberikan "jiwa ekstra" pada karyanya. Dalam sebuah catatan kaki di biografi tidak resmi Piffle (ditulis oleh mantan muridnya yang dendam), terungkap bahwa salah satu "bahan pribadi" favorit Piffle adalah abu kremasi. Dan abu yang paling sering ia gunakan adalah milik Alistair Finch, kritikus seni paling pedas dan menghakimi di generasinya, yang wasiat terakhirnya secara spesifik meminta abunya disebar di tempat sampah daur ulang terdekat, sebuah permintaan yang dengan senang hati diabaikan oleh Piffle demi "proyek seni pamungkas".
+
+Jadi, begitulah. Kombinasi lumut psikoaktif ringan yang mempertajam persepsi pola dan kepekaan emosional, dengan abu seorang kritikus seni yang menghabiskan hidupnya menghakimi segala sesuatu, terperangkap dalam cat di dinding ruang tamu Barnaby. Shower gel itu tidak menyebabkan halusinasi; itu hanya membuka saluran komunikasi antara pikiran Barnaby yang sedikit terstimulasi dan 'esensi' penghakiman abadi Alistair Finch yang terperangkap dalam "Dinamika Kekosongan No. 7".
+
+## Koeksistensi yang Canggung
+
+Menghadapi kebenaran yang absurd ini, Barnaby merasa anehnya lega. Ia tidak gila. Hanya saja situasi hidupnya sedikit... tidak konvensional. Malam itu, setelah mandi dengan "Bisikan Hutan Hujan Amazon" (karena, terus terang, aromanya memang cukup enak), ia duduk di sofa, membuka sekantong keripik kentang rasa bawang krim asam.
+
+Ia melirik ke arah hiasan dinding. Gumpalan cat biru itu tampak menyipit lagi. Barnaby balas menatap.
+
+"Dengar, Alistair," kata Barnaby pada lukisan itu, merasa sedikit konyol tapi juga berdaya. "Atau siapapun kau di dalam sana. Aku tahu kau mungkin tidak setuju dengan pilihan camilanku. Dan ya, aku mungkin seharusnya menonton sesuatu yang lebih mendidik. Tapi ini rumahku. Dan aku suka keripik bawang krim asam."
+
+Untuk sesaat, gumpalan cat ungu di sudut tampak sedikit melunak. Atau mungkin itu hanya efek cahaya dari lampu meja.
+
+Barnaby memutuskan untuk menyimpan shower gel itu dan hiasan dindingnya. Hidupnya mungkin tidak lagi sekaku roti panggang yang terlupakan, tapi setidaknya sekarang ada sedikit 'dinamika' dalam kekosongannya. Lagipula, memiliki kritikus seni pribadi yang terperangkap di dindingnya terasa jauh lebih menarik daripada hanya memiliki dinding. Dan sesekali, ketika Barnaby berhasil memilih film independen berbahasa asing yang sangat dipuji, ia bersumpah melihat sapuan cat emas di lukisan itu memberinya anggukan persetujuan yang samar. Atau mungkin itu hanya imajinasinya. Sulit untuk memastikannya dengan seni abstrak.
+
+---
+**Illustration:** "A man in a bathrobe nervously eating chips straight from the bag on a sofa, while an abstract painting on the wall behind him seems to be squinting disapprovingly, with one blob of blue paint shaped like a judgmental eye. A bottle of bright green shower gel labelled 'Amazonian Whisper' sits prominently on a nearby table, emitting faint, mystical-looking vapors."

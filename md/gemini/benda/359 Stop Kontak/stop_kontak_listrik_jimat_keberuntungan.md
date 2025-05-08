@@ -1,0 +1,50 @@
+# Soket Pembawa Hoki Yang Agak Rewel
+
+## Legenda Colokan Keramat di Toilet Umum
+
+Di kota kecil Panggul Melintang, yang terkenal bukan karena pemandangannya yang spektakuler (tidak ada) atau kulinernya yang menggoda (hanya ada satu warung mi ayam yang bumbunya selalu kurang micin), terdapat sebuah fenomena yang lebih aneh dari sekadar jadwal kedatangan bus antarkota yang selalu meleset tiga jam. Fenomena ini berpusat di toilet umum Blok C pasar induk, tepatnya di dinding bilik nomor tiga, setinggi bahu orang dewasa normal (jika orang dewasa normal itu kebetulan sedang berjinjit sedikit). Di sanalah bersemayam sebuah stop kontak listrik tunggal, model kuno berwarna krem pudar, yang oleh sebagian besar penduduk dianggap sebagai sumber keberuntungan paling mujarab se-kecamatan.
+
+Asal-usul kepercayaan ini hilang ditelan kabut waktu, atau lebih tepatnya, hilang dalam arsip kelurahan yang terbakar pada insiden misterius tahun 1987 yang melibatkan seekor kambing, tabung gas elpiji, dan kesalahpahaman mengenai resep gulai. Namun, legenda yang beredar dari mulut ke mulut (dan sesekali dari pamflet fotokopian buram) menyatakan bahwa stop kontak itu dipasang oleh seorang ahli listrik sekaligus mistikus Jawa pada era pra-kemerdekaan. Konon, sang ahli listrik, yang bernama Mbah Kromo Sentono Aliran Tinggi, menanamkan semacam "energi positif kosmik" ke dalam instalasi tersebut, dengan harapan dapat meningkatkan voltase keberuntungan bagi siapa saja yang mencolokkan alat elektroniknya, walau hanya sedetik.
+
+Tentu saja, tidak ada bukti ilmiah. PLN cabang Panggul Melintang secara resmi menyatakan stop kontak itu "agak korslet tapi masih dalam batas toleransi bahaya minimal," sebuah pernyataan yang justru semakin memperkuat keyakinan warga. Antrean di depan bilik nomor tiga toilet Blok C seringkali lebih panjang daripada antrean pembagian sembako gratis, terutama di hari-hari menjelang pengumuman lotre desa atau musim ujian masuk pegawai negeri sipil. Orang-orang membawa ponsel, pengering rambut (meskipun tidak ada yang pernah benar-benar mengeringkan rambut di sana), bahkan sesekali teko listrik mini, hanya untuk mencolokkannya sejenak, berharap percikan bunga api kecil yang kadang muncul adalah manifestasi keberuntungan yang akan segera datang.
+
+## Sebuah Kebutuhan Mendesak Akan Keberuntungan Tingkat Lanjut
+
+Adalah Budi Santoso, seorang pria paruh baya yang hidupnya terasa seperti kompilasi kesialan minor yang tak berkesudahan. Mulai dari kunci motor yang selalu hilang tepat saat ia paling buru-buru, keran air yang bocor hanya saat ia mencoba tidur, hingga undian berhadiah di supermarket yang selalu memberinya hadiah hiburan berupa sebungkus permen jahe basi. Budi bukan orang yang percaya takhayul, setidaknya tidak sampai minggu lalu ketika ia dipecat dari pekerjaan satu-satunya (sebagai pencatat jumlah lubang di jalan desa), rumah sewanya dinaikkan harganya secara mendadak oleh pemilik yang baru saja memenangkan taruhan balap karung, dan kucing kesayangannya, Si Meong, memutuskan untuk kabur bersama rombongan sirkus keliling.
+
+Dalam kondisi terdesak inilah, Budi mulai mempertimbangkan opsi-opsi yang sebelumnya ia anggap konyol. Termasuk, tentu saja, legenda stop kontak keramat di toilet Blok C. Namun, Budi merasa kebutuhannya akan keberuntungan sudah melampaui level "colok-cabut sekilas". Ia membutuhkan dosis keberuntungan yang lebih pekat, lebih permanen. Ia butuh... memiliki stop kontak itu.
+
+Rencana gila ini mulai terbentuk di benaknya saat ia sedang duduk termenung di warung mi ayam (yang bumbunya, seperti biasa, kurang micin). Bagaimana jika ia bisa membawa pulang sumber keberuntungan itu? Memasangnya di dinding kamar kosnya? Setiap hari ia bisa mencolokkan kipas angin, radio butut, bahkan setrika (meskipun ia tak punya banyak baju untuk disetrika lagi). Hidupnya pasti akan berubah. Ia bisa memenangkan lotre, mendapatkan pekerjaan baru sebagai—entahlah—penguji kualitas sofa empuk, dan mungkin Si Meong akan kembali membawa kontrak sirkus internasional.
+
+Tentu saja, ada masalah kecil: stop kontak itu milik umum. Mencurinya adalah tindakan ilegal. Tapi, Budi meyakinkan dirinya sendiri (dengan argumen yang semakin lama semakin tidak masuk akal), bahwa ini bukan pencurian. Ini adalah "relokasi aset keberuntungan demi kemaslahatan individu yang sangat membutuhkan". Lagipula, siapa yang akan tahu? Paling-paling orang akan mengira stop kontak itu rusak total dan akhirnya diganti PLN dengan model baru yang membosankan dan sama sekali tidak mengandung energi kosmik.
+
+## Operasi Ekstraksi Colokan Tengah Malam
+
+Dipersenjatai dengan obeng pinjaman (yang gagangnya sedikit lengket karena bekas selai kacang), tang usang, dan tekad bulat yang didorong oleh keputusasaan, Budi menyelinap ke pasar induk Panggul Melintang pada suatu malam yang gelap dan berangin (anginnya sebenarnya hanya semilir sepoi-sepoi, tapi suasana hatinya membuatnya terasa seperti badai). Toilet Blok C terkunci, seperti dugaannya. Untungnya, kunci toilet umum di Panggul Melintang lebih bersifat simbolis daripada fungsional. Dengan sedikit goyangan dan dorongan di tempat yang tepat (hasil pengalaman bertahun-tahun menghadapi pintu reyot di rumah sewanya), pintu itu terbuka dengan bunyi engsel berderit yang dramatis.
+
+Bilik nomor tiga terasa lembap dan berbau samar kapur barus dicampur sesuatu yang tak teridentifikasi. Di dinding, sang primadona keberuntungan, stop kontak krem itu, tampak bersinar redup di bawah cahaya bulan yang menyelinap masuk melalui ventilasi. Budi mendekat, jantungnya berdegup kencang. Ia mulai bekerja dengan obengnya. Sekrup pertama lepas dengan mudah. Sekrup kedua sedikit macet, membutuhkan putaran ekstra dan beberapa umpatan pelan.
+
+Saat itulah ia menyadari sesuatu yang aneh. Di sekitar stop kontak itu, ada semacam medan energi tipis yang bergetar. Bukan energi kosmik seperti dalam legenda, melainkan lebih seperti... listrik statis tingkat tinggi. Udara terasa sedikit berdengung. Rambut di lengannya berdiri. Obengnya terasa sedikit hangat. Budi mengabaikannya, menganggapnya sebagai bagian dari "aura keberuntungan" yang sedang ia coba relokasi.
+
+Akhirnya, stop kontak itu terlepas dari dinding, menyisakan dua kabel telanjang yang mencuat keluar. Budi dengan hati-hati memegangnya (ia ingat pelajaran fisika SMP tentang isolator, meskipun ia tidak yakin gagang obeng berselai kacang termasuk isolator yang baik). Ia memasukkan stop kontak keramat itu ke dalam tas kain bekas belanjaan ibunya dan bergegas keluar dari toilet, merasa seperti baru saja melakukan pencurian abad ini.
+
+## Konsekuensi Tak Terduga dari Voltase Hoki yang Berlebihan
+
+Setibanya di kamar kos, Budi segera memasang stop kontak curian itu di dinding kamarnya, tepat di atas meja belajarnya yang reyot. Proses pemasangannya sedikit serampangan; ia hanya menyambungkan kabel-kabelnya dengan plester hitam dan berharap yang terbaik. Dengan tangan gemetar, ia mencolokkan lampu belajarnya.
+
+Tidak ada percikan api. Tidak ada ledakan. Lampu itu menyala terang, lebih terang dari biasanya. Budi tersenyum puas. Keberuntungan sudah mulai mengalir.
+
+Namun, keesokan paginya, hal-hal aneh mulai terjadi. Saat ia membuat kopi, teko airnya mendidih dalam lima detik. Saat ia menyalakan radio bututnya, stasiun radio yang tertangkap justru siaran langsung dari stasiun luar angkasa internasional (meskipun hanya berisi suara statik dan sesekali batuk). Ketika ia keluar kamar, ia menemukan seekor burung merpati mengantarkan surat—tagihan listrik bulan lalu, tapi ditulis di atas kertas perkamen mewah dengan tinta emas.
+
+Keanehan berlanjut. Ia tiba-tiba memenangkan kuis online berhadiah persediaan tusuk gigi seumur hidup. Tukang pos salah alamat dan memberinya paket berisi replika mahkota Ratu Inggris. Saat berjalan di trotoar, sebuah dompet tebal jatuh tepat di kakinya, berisi uang tunai dan kartu nama seorang produser film yang mencari "wajah baru dengan aura kesialan yang otentik".
+
+Awalnya Budi senang. Tapi keberuntungan yang datang bertubi-tubi ini terasa... kacau. Tidak terarah. Seperti mesin slot yang rusak dan mengeluarkan semua koinnya sekaligus, bersama dengan beberapa baut dan sekrup dari dalamnya. Stop kontak itu tidak memberinya keberuntungan yang terkontrol; ia memberinya ledakan probabilitas acak yang kebetulan sebagian besar positif, tapi dengan cara yang sangat merepotkan. Ia mulai merindukan kesialan-kesialan kecilnya yang dulu. Setidaknya, kesialan itu bisa diprediksi.
+
+Puncaknya adalah ketika Si Meong, kucingnya yang hilang, tiba-tiba kembali. Bukan dengan kontrak sirkus, melainkan dengan menabrakkan diri ke jendela kamar kosnya sambil menunggangi seekor anjing pudel milik tetangga, keduanya mengenakan topi pesta mini.
+
+Budi menatap stop kontak krem yang terpasang serampangan di dindingnya. Benda itu berdengung pelan, memancarkan aura listrik statis yang kini terasa mengganggu. Ia sadar, Mbah Kromo Sentono Aliran Tinggi mungkin memang menanamkan sesuatu di stop kontak itu, tapi itu bukan energi kosmik. Itu mungkin hanya instalasi kabel yang sangat buruk, yang entah bagaimana berinteraksi dengan medan kuantum lokal dan menyebabkan gangguan probabilitas minor. Keberuntungan yang ia dapatkan hanyalah efek samping dari korsleting tingkat lanjut.
+
+Dengan berat hati, Budi mencabut lampu belajarnya. Ia mengambil obeng berselai kacang itu lagi. Mungkin sudah waktunya mengembalikan "aset keberuntungan" ini ke habitat aslinya di toilet Blok C, sebelum ia secara tidak sengaja memenangkan pemilihan presiden atau menyebabkan hujan ikan teri di seluruh kecamatan. Beberapa hal memang lebih baik dibiarkan tetap korslet di tempatnya.
+
+---
+**Illustration:** "A slightly disheveled man nervously trying to install a very old, cream-colored electrical outlet onto his crumbling bedroom wall using duct tape, while sparks fly erratically. Around him, bizarre lucky events are happening simultaneously: a pigeon delivers a gold-embossed electricity bill, a pile of toothpicks overflows from a box labeled 'Lifetime Supply!', and a cat wearing a tiny party hat rides a poodle through the window."

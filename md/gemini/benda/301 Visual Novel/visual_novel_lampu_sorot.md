@@ -1,0 +1,72 @@
+# Romansa Berkilau di Bawah Tatapan Curiga
+
+## Epidemi Piksel dan Kilatan Kebenaran
+
+Barnaby Buttercup adalah seorang pria yang menganggap kata "deadline" sebagai saran yang sopan, bukan ancaman pemutusan hubungan kerja. Sebagai satu-satunya programmer di Piksel Pudar Productions – sebuah entitas yang lebih mirip sekte pemuja kafein daripada studio game – Barnaby sedang berjuang melawan musuh terbesarnya: adegan klimaks visual novel romansa SMA berjudul *Debaran Jantung di Kantin Berdebu*. Masalahnya bukan pada kode yang rumit atau bug yang menjengkelkan. Masalahnya ada pada lampu sorot.
+
+Bukan lampu sorot *virtual* di dalam game, oh bukan. Itu terlalu sederhana. Masalahnya adalah Bohlam Tua Betsy, sebuah lampu sorot panggung sungguhan berdaya empat puluh watt yang teronggok di sudut kantor mereka yang sempit dan berbau seperti harapan yang mengering. Barnaby bersikeras bahwa Betsy adalah konsultan pencahayaan tidak resmi untuk proyek tersebut.
+
+"Dia tidak setuju dengan pilihan dialog ketiga, Agnes," kata Barnaby suatu Selasa pagi, menatap Betsy dengan intensitas yang biasanya hanya diperuntukkan bagi kode sumber yang sangat membingungkan atau sisa pizza terakhir di kulkas. Matanya menyipit, mencoba menerjemahkan kedipan lambat bohlam itu.
+
+Agnes Periwinkle, seniman grafis residen dan satu-satunya penghuni lain di Piksel Pudar Productions (jika Anda tidak menghitung koloni jamur misterius di langit-langit), mendengus dari balik tablet gambarnya. "Barnaby, itu lampu. Benda mati. Terbuat dari kaca dan filamen. Kemungkinan besar kedipannya itu karena instalasi listrik di gedung ini dirakit oleh seekor tupai mabuk."
+
+"Ah, skeptisisme kaum awam," gumam Barnaby, mengelus dagunya yang belum dicukur selama tiga hari. "Kau tidak melihat *nuansa*-nya, Agnes. Kedipan tadi itu... penuh keraguan. Seperti mengatakan, 'Benarkah kau akan membiarkan Kenji menyatakan cinta dengan metafora tentang saus tomat?' Betsy punya selera yang lebih tinggi."
+
+Agnes menghela napas panjang, suara yang menandakan kesabarannya menipis secepat kuota internet gratis di kafe sebelah. "Selera Betsy mungkin lebih condong ke arah korsleting dan membakar gedung ini. Bisakah kita fokus pada fakta bahwa Kenji bahkan belum punya *sprite* wajah saat dia tersipu? Aku masih menggambar rona merah pipinya."
+
+## Dialog Cahaya dan Kegelapan Kreatif
+
+Visual novel *Debaran Jantung di Kantin Berdebu* seharusnya menjadi proyek cepat untuk mendanai impian Piksel Pudar yang lebih besar: sebuah game simulasi manajemen toko kelontong antarplanet. Namun, di bawah pengaruh konsultasi Betsy, plot romansa SMA yang standar mulai mengambil arah yang... unik.
+
+Adegan pengakuan cinta di bawah lampu sorot panggung drama sekolah kini melibatkan Kenji yang, alih-alih fokus pada heroine bernama Sakura, malah terpaku pada kualitas pencahayaan. Salah satu pilihan dialog yang 'disetujui' Betsy (ditandai dengan dua kedipan cepat dan satu kedipan panjang yang menurut Barnaby berarti "jenius!") adalah:
+
+*Kenji: (Menatap lampu sorot dengan mata berbinar) Sakura-chan... cahaya ini... begitu murni. Begitu fokus. Apakah kau tahu sudut pancarannya sekitar 15 derajat? Ini mengingatkanku pada kepastian perasaanku padamu... yang juga cukup terarah, meski kadang sedikit menyebar jika aku gugup.*
+
+Agnes hampir melempar stylus-nya. "Barnaby, tidak ada remaja normal yang bicara seperti itu! Dia terdengar seperti teknisi panggung yang sedang jatuh cinta pada katalog pencahayaan!"
+
+"Seni meniru kehidupan, Agnes," balas Barnaby dengan tenang, matanya masih terpaku pada Betsy, yang baru saja berkedip tiga kali dengan pola yang tidak menentu. "Atau mungkin kehidupan meniru lampu. Betsy sedang mempertimbangkan implikasi filosofis dari dialog barusan. Dia sedang berpikir."
+
+"Dia sedang sekarat, Barnaby! Ganti bohlamnya!"
+
+"Tidak! Mengganti bohlamnya sama saja dengan mengganti jiwanya! Kau tidak bisa begitu saja mengganti jiwa sebuah lampu sorot!"
+
+Perdebatan sengit ini menjadi latar belakang harian di Piksel Pudar Productions. Sementara Agnes berjuang keras menghasilkan aset grafis untuk cerita yang semakin membingungkan, Barnaby menghabiskan waktu berjam-jam 'berkomunikasi' dengan Betsy. Dia membuat bagan kompleks yang memetakan berbagai pola kedipan dengan kemungkinan makna emosional atau naratif.
+
+*   Satu kedipan pendek: Setuju, tapi kurang antusias.
+*   Dua kedipan cepat: Ide brilian! Lanjutkan!
+*   Satu kedipan panjang: Keraguan mendalam. Pertimbangkan kembali.
+*   Kedipan acak tak beraturan: Krisis artistik. Mungkin perlu secangkir teh (untuk Barnaby, bukan lampunya).
+*   Mati total: Penolakan mutlak atau sekring putus. Perlu investigasi lebih lanjut.
+
+## Plot Twist Berpendar
+
+Deadline semakin dekat, menekan seperti celana jeans setelah makan prasmanan. Visual novel itu kini telah berubah menjadi sesuatu yang nyaris tidak bisa dikenali. Sakura, sang heroine, kini memiliki cabang cerita di mana dia bisa memilih untuk mengejar karir sebagai ahli reparasi lampu panggung profesional setelah terinspirasi oleh monolog Kenji. Ada juga subplot misterius tentang hilangnya remote kontrol lampu sorot sekolah, yang menurut Barnaby adalah metafora hilangnya kepolosan masa muda (Betsy setuju dengan satu kedipan panjang penuh makna).
+
+Suatu malam, ketika Barnaby sedang menguji adegan paling krusial – di mana pemain harus memilih antara Kenji atau karier di bidang pencahayaan – Betsy mulai berkedip dengan liar. Bukan pola yang dikenali Barnaby. Kedipannya cepat, panik, hampir histeris, sebelum akhirnya... *POP!*
+
+Filamen Betsy menyerah. Kegelapan total menyelimuti sudut kantor itu, hanya menyisakan cahaya monitor Barnaby yang menampilkan pilihan dialog absurd.
+
+Keheningan mencekam. Agnes, yang sedang mengerjakan tekstur untuk 'remote kontrol lampu sorot yang hilang secara metaforis', mendongak. "Nah, kan? Apa kubilang? Dia akhirnya menyerah pada penderitaan fana."
+
+Barnaby berdiri perlahan, wajahnya pucat pasi diterangi cahaya monitor. Dia berjalan mendekati jasad Betsy yang dingin. "Dia... dia mengorbankan dirinya," bisiknya, suaranya bergetar.
+
+"Dia korslet, Barnaby."
+
+"Tidak!" seru Barnaby, berbalik menghadap Agnes, matanya berkilat fanatik. "Ini adalah pengorbanan terakhir! Dia tidak tahan melihat pilihan yang salah dibuat! Kedipan terakhir itu... itu bukan kepanikan, itu peringatan! Pesan terakhir!"
+
+"Pesan terakhirnya mungkin, 'Tolong perbaiki kabelnya, dasar programmer sinting!'"
+
+Tapi Barnaby sudah tidak mendengarkan. Dia kembali ke komputernya, jemarinya menari di atas keyboard dengan kecepatan baru. "Aku tahu apa yang harus kulakukan. Aku tahu apa yang Betsy inginkan."
+
+## Epilog yang Menyilaukan (Secara Kiasan)
+
+*Debaran Jantung di Kantin Berdebu* akhirnya dirilis, terlambat tiga minggu dari jadwal. Dunia game indie terkejut. Visual novel itu benar-benar aneh. Di akhir cerita 'sejati' (yang didikte oleh 'pengorbanan' Betsy), Kenji dan Sakura memutuskan bahwa cinta remaja itu fana, tetapi apresiasi terhadap pencahayaan panggung yang baik adalah abadi. Mereka berdua meninggalkan sekolah untuk magang di perusahaan persewaan lampu sorot lokal.
+
+Anehnya, game itu menjadi hit kultus. Para kritikus memujinya sebagai "satire pedas terhadap klise romansa" dan "meditasi avant-garde tentang hubungan manusia dengan teknologi iluminasi." Barnaby dipuja sebagai visioner eksentrik.
+
+Di kantor Piksel Pudar Productions yang kini sedikit lebih terang (karena Agnes akhirnya membeli lampu meja baru), Barnaby menatap soket kosong tempat Betsy pernah berdiri. Dia kadang masih merasa mendengar kedipan hantu, membimbing pilihan hidupnya.
+
+Agnes hanya bisa menggelengkan kepala, menggambar konsep untuk game berikutnya: simulasi manajemen toko kelontong antarplanet, di mana satu-satunya sumber konflik adalah perdebatan sengit tentang jenis bola lampu neon terbaik untuk lorong sereal. Dia punya firasat buruk ini akan melibatkan konsultasi dengan toaster tua mereka.
+
+---
+**Illustration:** "A dimly lit, cluttered basement office. A frazzled programmer with wild hair (Barnaby Buttercup) is intensely staring at an old, large stage spotlight (Betsy) perched precariously on a stack of pizza boxes. The spotlight is flickering erratically. Next to him, a weary graphic artist (Agnes Periwinkle) facepalms at her drawing tablet, which displays a bizarre dialogue choice from a high-school romance visual novel involving lighting fixtures. Random wires snake across the floor, and a faint glow emanates from a single computer monitor."

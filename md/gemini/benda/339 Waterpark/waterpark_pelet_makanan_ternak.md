@@ -1,0 +1,42 @@
+# Kolam Kejutan Pakan Unggas
+
+## Hari yang Cerah dengan Keanehan yang Lembap
+
+Aqua-Ria Gembira adalah jenis taman rekreasi air yang namanya terdengar seperti dirancang oleh komite yang baru saja menenggak tiga teko kopi instan dan diberi waktu lima menit untuk menghasilkan sesuatu yang "ceria" dan "akuatik". Taman ini menjanjikan "kesenangan basah tak terbatas", sebuah klaim yang, bagi Bambang Sutrisno, seorang pria yang menganggap membaca label komposisi air mineral sebagai hobi yang mendebarkan, terdengar agak mencurigakan. Hari itu, matahari bersinar dengan intensitas yang biasanya hanya ditemukan dalam iklan margarin, dan Bambang, berbekal kacamata renang preskripsi dan handuk dengan motif tabel periodik, siap menghadapi kesenangan basah yang terbatas dan bisa diprediksi.
+
+Namun, sesuatu terasa... berbeda. Saat ia menceburkan diri ke Kolam Ombak Optimis—nama yang dipilih karena ombaknya jarang sekali muncul, sehingga pengunjung harus tetap optimis—airnya terasa aneh. Bukan aneh dalam artian "ada plester bekas mengambang di dekatmu", tapi aneh dalam artian yang lebih subtil, lebih... *bernutrisi*. Rasanya seperti berenang dalam sup kaldu ayam yang sangat encer dan sedikit diklorinasi. Bambang mengerutkan kening, mengeluarkan botol sampel steril dari kantong celana renangnya (dia selalu siap sedia), dan mengambil sedikit air kolam untuk dianalisis nanti di laboratorium darurat dapurnya.
+
+Di sudut lain taman, Marni, petugas kebersihan veteran yang telah melihat lebih banyak insiden memalukan di seluncuran daripada yang ingin diingatnya, sedang berjuang membersihkan residu kekuningan yang lengket dari permukaan Seluncuran Pelangi Pusing. Residu itu berbau samar seperti... pakan burung? Atau mungkin sereal sarapan yang sudah kedaluwarsa? Dia menggosok lebih keras, sambil sesekali melirik ke kolam ikan koi di dekatnya. Ikan-ikan itu, biasanya ramping dan anggun, kini terlihat membengkak seperti balon air berwarna oranye, berenang malas dengan ekspresi kekenyangan yang membingungkan. Seekor truk besar dengan logo "Pakan Jaya Makmur: Solusi Gizi Ternak Anda!" terlihat baru saja meninggalkan area bongkar muat di dekat menara tangki air utama. Marni hanya mengangkat bahu; mungkin ada promosi pakan ikan besar-besaran.
+
+## Investigasi Beraroma Unggas
+
+Semakin siang, semakin banyak keanehan muncul. Pengunjung di Kolam Arus Santai melaporkan bahwa arus tersebut tidak hanya santai, tapi juga membuat kulit mereka terasa "lebih kenyal dan berisi". Beberapa anak kecil keluar dari Kolam Anak Ceria dengan pipi yang lebih tembem dari biasanya. Seorang wanita mengeluh kepada penjaga pantai bahwa kacamata renangnya berkabut bukan karena uap air, tapi karena lapisan tipis berminyak yang berbau seperti jagung giling.
+
+Pak Harjono, manajer Aqua-Ria Gembira, seorang pria yang senyumnya selebar diskon akhir musim dan keyakinannya pada efisiensi setinggi tagihan listriknya, hanya menepis keluhan itu. "Ah, itu efek 'Mineralisasi Hidro-Aktif' terbaru kami!" katanya dengan antusias kepada seorang ibu yang khawatir anaknya mulai berkokok pelan. "Kami menggunakan teknologi bio-organik terdepan untuk memperkaya air dengan nutrisi esensial. Sangat bagus untuk kulit dan vitalitas!" Penjelasan ini disampaikan dengan keyakinan seorang penyihir yang mencoba meyakinkan penonton bahwa kelinci yang baru saja ia tarik dari topi sebenarnya adalah naga skala penuh.
+
+Sementara itu, Bambang, yang naluri detektif airnya kini berdering lebih keras dari alarm kebakaran, memulai penyelidikan amatirnya. Dia bertanya kepada Marni tentang residu aneh di seluncuran. Marni, awalnya ragu, akhirnya mengaku menemukan beberapa karung kosong berlabel "Pakan Ayam Pertumbuhan Super Cepat" di dekat unit filtrasi sekunder pagi itu. "Saya pikir itu untuk taman burung baru yang katanya mau dibangun, Pak," bisiknya, sambil melirik cemas ke arah kantor Pak Harjono.
+
+"Pakan ayam?" gumam Bambang. Roda gigi analitis di kepalanya mulai berputar, mengeluarkan bunyi derit samar. Dia teringat truk tadi pagi. Dia ingat rasa air kolam yang aneh. Dia ingat ikan koi yang obesitas. Dia kemudian teringat Pak Harjono pernah dengan bangga bercerita dalam rapat warga tentang bagaimana dia berhasil mendapatkan "pasokan mineral organik curah kualitas premium" dengan harga miring dari pemasok yang sama dengan yang menyediakan pakan untuk peternakan ayam kecil miliknya di pinggir kota.
+
+Sebuah teori mengerikan, namun sangat mungkin dalam logika absurditas manajemen Pak Harjono, mulai terbentuk. Mungkinkah pria itu, dalam pengejaran efisiensi biaya yang fanatik, telah salah mengartikan "kaya mineral dan protein untuk pertumbuhan optimal" pada brosur pelet ayam sebagai sesuatu yang cocok untuk "memperkaya" air kolam renang? Mungkinkah Aqua-Ria Gembira secara tidak sengaja telah mengubah pengunjungnya menjadi unggas percobaan dalam skala besar?
+
+## Klimaks Gizi Super
+
+Hari itu juga bertepatan dengan peresmian wahana terbaru: "Seluncuran Nutrisi Super". Pak Harjono, dengan setelan safari kremnya yang agak terlalu ketat, berdiri di podium kecil, memegang mikrofon. "Wahana ini," katanya dengan suara bersemangat, "tidak hanya akan memberikan sensasi meluncur yang luar biasa, tetapi juga menyelimuti Anda dengan semprotan nutrisi revitalisasi kami yang telah terbukti secara... eh... internal!"
+
+Bambang dan Marni bertukar pandang ngeri. Mereka baru saja menyelinap ke ruang kontrol pompa dan menemukan sebuah hopper besar yang terhubung ke sistem pipa wahana baru itu, penuh dengan pelet cokelat kecil yang identik dengan isi karung kosong yang ditemukan Marni. Pak Harjono, tampaknya, benar-benar menganggap ini ide bagus.
+
+Dengan aba-aba dari Pak Harjono, seorang staf menekan tombol merah besar. Seluncuran bergemuruh, dan seorang sukarelawan pertama meluncur turun sambil berteriak gembira. Namun, di ujung seluncuran, alih-alih semprotan air menyegarkan, yang keluar adalah semburan kental berwarna kecokelatan yang menghantam sukarelawan dan kerumunan di bawahnya.
+
+Kekacauan instan terjadi. Orang-orang terbatuk-batuk, menyeka cairan pekat dari mata mereka. Aroma pakan ternak yang kuat memenuhi udara. Beberapa orang mulai bersin tak terkendali. Yang lain mengeluh tiba-tiba merasa sangat kenyang. Seorang binaragawan berotot kekar terlihat bingung karena lengannya terasa lebih berbulu dari biasanya. Sukarelawan pertama tadi, yang kini tertutup lapisan pelet lembek, berdiri terpaku dengan ekspresi seseorang yang baru saja menyadari makna hidup yang sebenarnya adalah menjadi nugget ayam raksasa.
+
+## Resolusi yang Agak Amis
+
+Pak Harjono mencoba menyelamatkan situasi. "Tenang, tenang!" serunya ke mikrofon, suaranya sedikit bergetar. "Ini... ini adalah fitur kejutan! Spa lumpur pakan! Sangat eksotis! Langsung dari... eh... peternakan terbaik!" Usahanya sia-sia. Kerumunan sudah bergerak menuju pintu keluar, meninggalkan jejak kaki berlumpur pelet di lantai keramik.
+
+Bambang, dengan ketenangan seorang ahli kimia yang baru saja membuktikan hipotesis gilanya, melangkah maju menunjukkan botol sampel air kolam dan segenggam pelet dari hopper. Penjelasan singkatnya, yang disampaikan dengan datar namun mematikan, sudah cukup.
+
+Aqua-Ria Gembira ditutup hari itu juga untuk apa yang kemudian disebut sebagai "Pembersihan Nutrisi Mendalam". Pak Harjono, setelah sesi tanya jawab yang sangat canggung dengan dewan direksi (yang juga pemilik Pakan Jaya Makmur), dipindahkan ke bagian pengarsipan formula pakan ternak lama, sebuah posisi yang ironisnya membutuhkan ketelitian tingkat tinggi. Marni mendapat kenaikan gaji kecil dan jabatan baru sebagai "Spesialis Kebersihan dan Deteksi Anomali Akuatik". Bambang ditawari kompensasi berupa tiket masuk gratis seumur hidup, sebuah tawaran yang ia tolak dengan sopan, menyatakan bahwa ia mungkin akan lebih memilih berendam di bak mandinya sendiri untuk sementara waktu, setidaknya sampai ia bisa memastikan tidak ada residu pakan ayam di dalamnya. Dunia, setidaknya di sekitar Aqua-Ria Gembira, kembali normal, meskipun sedikit lebih waspada terhadap promosi "mineral organik".
+
+---
+**Illustration:** "A chaotic scene at a water park slide's splashdown pool. People covered in brownish, pellet-like goo are coughing and looking confused. In the background, a frantic manager in a tight safari suit tries to calm the crowd with a microphone, while giant, overly plump koi fish swim lazily in a nearby decorative pond. One muscular man stares bewilderedly at his arm which seems slightly feathery. The style should be comical and slightly surreal."

@@ -1,0 +1,46 @@
+# Tingkat Energi Pribadi Warga Kota
+
+## Munculnya Indikator Aneh di Atas Kepala
+
+Semuanya dimulai pada hari Selasa yang biasa-biasa saja, hari yang begitu membosankan sehingga bahkan kalender di dinding kantor Pak Basuki tampak menguap. Basuki sendiri, seorang pria paruh baya yang pekerjaannya melibatkan pemindahan angka dari satu kolom ke kolom lain dengan antusiasme seorang siput yang dipaksa ikut lomba lari, sedang menatap layar komputernya. Tiba-tiba, sesuatu yang aneh terjadi. Bukan, bukan karena komputernya akhirnya menyerah dan menampilkan layar biru kematian—itu sudah biasa. Kali ini, sesuatu yang hijau dan berpendar muncul di pandangan periferalnya, tepat di atas kepala Pak Manajer, Pak Hardiman, yang sedang mondar-mandir sambil mengomel tentang efisiensi kuartal ketiga.
+
+Itu adalah sebuah batang horizontal berwarna hijau terang, melayang sekitar tiga puluh sentimeter di atas rambut Pak Hardiman yang mulai menipis. Batang itu tampak hampir penuh, mungkin sekitar 90%. Basuki mengucek matanya. Mungkin efek kurang tidur, atau mungkin sisa roti lapis semalam yang dia makan untuk sarapan sudah mulai berhalusinasi. Tapi tidak, batang hijau itu tetap di sana, kokoh dan sangat, sangat hijau. Yang lebih aneh, saat Pak Hardiman berhenti mengomel sejenak untuk menarik napas panjang, batang hijaunya sedikit terisi kembali. Ketika dia mulai mengomel lagi, kali ini tentang penggunaan staples yang boros, batang itu berkurang sedikit.
+
+"Ini... ini seperti *stamina bar*," gumam Basuki pada dirinya sendiri, teringat game petualangan fantasi yang sering dimainkan keponakannya di akhir pekan. Keponakannya selalu mengeluh jika *stamina bar* karakternya habis saat melawan naga virtual. Basuki tidak pernah menyangka akan melihat hal serupa di atas kepala manajernya yang lebih mirip hamster pemarah daripada pahlawan fantasi.
+
+Selama sisa hari itu, Basuki memperhatikan dengan saksama. Ternyata, semua orang punya batang hijau itu! Rekan kerjanya, Wati, yang sedang asyik bergosip di telepon, batang hijaunya berkurang pelan-pelan. Pak Satpam di lobi yang tertidur pulas, batang hijaunya penuh dan stabil. Bahkan dirinya sendiri, ketika dia nekat melirik ke cermin toilet, memiliki batang hijau serupa yang melayang canggung di atas kepalanya, isinya sekitar 65%. Angka itu turun drastis menjadi 55% setelah dia menyadari betapa anehnya situasi ini dan mulai panik.
+
+## Kepanikan dan Pencarian Solusi Berdaya Baterai
+
+Kepanikan adalah respons alami manusia terhadap hal-hal yang tidak bisa dijelaskan, terutama jika hal itu melayang di atas kepala Anda dan berwarna hijau neon. Basuki menghabiskan malam itu dengan riset panik di internet. Forum-forum konspirasi penuh dengan teori liar: invasi alien tak terlihat, eksperimen pemerintah yang bocor, atau sekadar efek samping vaksin flu terbaru (yang ini paling populer). Tidak ada yang masuk akal, tentu saja, tapi setidaknya dia tidak sendirian dalam melihat batang-batang aneh ini.
+
+Masalah sebenarnya muncul keesokan harinya. Batang stamina Basuki, setelah malam yang penuh kecemasan dan kurang tidur, hanya terisi 40%. Dia merasa lemas, tidak fokus, dan setiap tugas terasa seperti mendaki gunung dengan sepatu roda. Puncaknya adalah saat rapat presentasi penting. Di tengah penjelasan slide ke-lima tentang depresiasi aset tidak berwujud, batang hijaunya mulai berkedip-kedip merah dengan peringatan "ENERGI KRITIS" yang muncul sesekali. Keringat dingin membanjiri dahinya. Dia takut pingsan atau, lebih buruk lagi, berubah menjadi tumpukan debu seperti karakter game yang kehabisan nyawa.
+
+Di saat genting itulah, sebuah email spam yang biasanya langsung dia hapus menarik perhatiannya. Subjeknya: "Stamina Menipis? Butuh Daya Tahan Ekstra? Solusi Baterai Revolusioner Kami Ada Di Sini!" Pengirimnya adalah perusahaan dengan nama yang terdengar optimis sekaligus mencurigakan: PT EnergiPrima Abadi Jaya Sentosa (disingkat EPAJS, karena efisiensi nama rupanya tidak termasuk dalam stamina mereka).
+
+Karena putus asa, Basuki mengklik tautan itu. Situs webnya penuh dengan grafik mencolok, testimoni dari orang-orang yang tersenyum lebar (dengan batang stamina hijau penuh di atas kepala mereka dalam foto *after*), dan janji-janji muluk. Produk andalan mereka adalah "Baterai Vitalitas Portabel seri EP-X1000", sebuah perangkat seukuran power bank yang diklaim dapat mengisi ulang "indikator energi personal" Anda dalam hitungan menit. Harganya? Cukup untuk membuatnya berpikir dua kali tentang membeli makan siang selama sebulan. Tapi rasa takut akan "ENERGI KRITIS" lebih besar daripada rasa lapar.
+
+## Pengalaman Menggunakan Baterai Ajaib (dan Absurd)
+
+Proses pembelian Baterai Vitalitas EP-X1000 melibatkan pengisian formulir online sepanjang tujuh belas halaman (yang ironisnya menguras stamina Basuki lebih jauh), verifikasi identitas melalui sampel air liur yang dikirim via pos (jangan tanya bagaimana logistiknya bekerja), dan sesi konsultasi video dengan "Spesialis Energi Personal" yang lebih mirip penjual panci multi-fungsi.
+
+Ketika perangkat itu akhirnya tiba seminggu kemudian, bentuknya memang seperti power bank, tapi dengan kabel aneh yang ujungnya berbentuk… penjepit jemuran mini? Instruksinya membingungkan: "Jepitkan konektor bio-resonansi ke cuping telinga kiri (atau kanan jika Anda kidal atau berzodiak Pisces). Tekan tombol aktivasi tiga kali sambil memikirkan kenangan indah masa kecil. Jangan gunakan saat hujan atau saat sedang memikirkan hutang."
+
+Dengan batang staminanya yang kini hanya tersisa 15%, Basuki mengikuti instruksi itu dengan gemetar. Dia menjepit cuping telinganya (dia tidak kidal dan bukan Pisces, jadi dia pilih kiri) dan menekan tombol tiga kali sambil mencoba mengingat liburan ke pantai saat dia berumur tujuh tahun.
+
+Hasilnya instan, tapi tidak seperti yang diharapkan. Batang staminanya memang terisi kembali ke 100% dalam sekejap, tapi disertai efek samping yang tidak tercantum di brosur. Pertama, dia merasakan dorongan tak tertahankan untuk menyanyikan lagu tema serial kartun tahun 80-an dengan suara sangat keras. Kedua, setiap kali dia berkedip, terdengar suara "ping!" lembut. Ketiga, dan yang paling merepotkan, dia mulai berjalan mundur tanpa sadar setiap lima menit.
+
+Kantor menjadi medan kekacauan pribadi Basuki. Dia menyanyi di tengah rapat, suara "ping!" mengiringi setiap kedipannya, dan dia menabrak lemari arsip beberapa kali karena tiba-tiba berjalan mundur saat mencoba mengambil kopi. Batang staminanya memang penuh, tapi kewarasannya jelas berkurang drastis.
+
+## Kebenaran di Balik Batang Hijau dan Baterai Palsu
+
+Kebenaran akhirnya terungkap bukan melalui investigasi mendalam atau pengakuan dramatis, melainkan karena Wati, rekan kerja Basuki yang ahli gosip, membawa bekal makan siang berupa salad eksperimental dengan "pemanis alami super rendah kalori generasi terbaru" yang dibelinya secara online dari toko makanan kesehatan yang meragukan. Setelah memakannya, Wati tidak hanya melihat batang stamina semua orang, tapi juga mulai bersin dengan suara klakson kapal feri.
+
+Ternyata, "pemanis alami super rendah kalori" itu, yang entah bagaimana caranya bocor dan mencemari sebagian besar pasokan air minum kota serta beberapa produk makanan olahan, memiliki efek samping aneh pada persepsi visual dan sistem saraf manusia. Ia secara tidak sengaja membuat orang bisa *melihat* representasi visual kasar dari tingkat energi seluler (ATP) orang lain dalam bentuk batang hijau. Semakin lelah, semakin rendah ATP, semakin kosong batangnya.
+
+Dan PT EnergiPrima Abadi Jaya Sentosa? Mereka hanyalah sekelompok pengusaha oportunis cerdik yang menyadari fenomena aneh ini lebih dulu. "Baterai Vitalitas Portabel" mereka sebenarnya hanyalah power bank murah yang dimodifikasi dengan lampu LED dan penjepit jemuran, ditambah sekotak permen mint rasa pepermint super kuat yang dikemas ulang. Efek plasebo, ditambah sengatan gula dari permen mint, cukup untuk membuat orang *merasa* lebih berenergi sejenak, sementara efek samping aneh lainnya (seperti berjalan mundur atau bersin seperti kapal feri) adalah hasil dari interaksi tak terduga antara pemanis buatan dan bahan kimia murah dalam permen tersebut.
+
+Mengetahui kebenaran ini tidak serta-merta menghilangkan batang stamina di atas kepala semua orang. Fenomena itu tetap ada, menjadi bagian baru yang aneh dalam kehidupan sehari-hari. Orang-orang mulai terbiasa. Rapat dipercepat jika batang stamina atasan mulai menipis. Kencan pertama dinilai dari seberapa cepat batang stamina pasangan berkurang saat mendengarkan cerita Anda. Basuki sendiri akhirnya menemukan cara mengisi staminanya tanpa efek samping aneh: tidur siang singkat di bawah meja kerjanya dan menghindari kopi instan kantor. Hidup terus berjalan, hanya saja sedikit lebih hijau dan jauh lebih absurd.
+
+---
+**Illustration:** "A bewildered office worker, Basuki, wearing a slightly askew tie, accidentally walking backwards and bumping into a filing cabinet, while tiny 'ping!' sound effects float around his blinking eyes. Above his head, a bright green, fully charged 'stamina bar' glows prominently. In the background, his colleagues look on with mild confusion, each also sporting their own floating stamina bar of varying levels. Cartoonish, slightly exaggerated style, capturing mundane office absurdity."

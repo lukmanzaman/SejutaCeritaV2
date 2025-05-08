@@ -1,0 +1,40 @@
+# Prosedur Pengasapan Properti Pribadi
+
+### Sebuah Insiden Aromatik di Griyamukti Asri Nan Permai (Sektor 7G)
+
+Barnabas Pringgodigdo adalah pria yang percaya pada keteraturan. Kaus kakinya disortir berdasarkan gradasi warna dan tingkat elastisitas yang tersisa. Sarapannya terdiri dari tujuh butir almond (tidak lebih, tidak kurang) dan secangkir teh Earl Grey yang diseduh tepat 4 menit 15 detik. Jadi, ketika apartemennya yang steril mulai tercium aroma samar tapi persisten yang mengingatkannya pada perayaan malam Suro di kampung nenek buyutnya—alias kemenyan—seluruh sistem keteraturannya mengalami guncangan seismik minor.
+
+Masalahnya, Griyamukti Asri Nan Permai (Sektor 7G) adalah benteng modernitas suburban yang dirancang untuk menolak hal-hal seperti itu. Iklannya menjanjikan "Kehidupan Harmonis Bebas Gangguan Tradisional." Kemenyan jelas masuk kategori gangguan tradisional. Dengan insting detektif amatir yang diasah oleh langganan majalah teka-teki silang, Barnabas segera mengarahkan kecurigaannya pada Bu Retno di unit 3B, seorang janda pensiunan guru seni tari yang belakangan ini sering terlihat membawa pulang kantong-kantong kertas misterius dari toko "Aura Nusantara".
+
+"Pasti dia," gumam Barnabas pada handuk mandinya yang tergantung rapi di jemuran balkon. Handuk itu bukan sembarang handuk. Itu adalah 'HydroGlom Ultimate Absorption Towel', sebuah keajaiban teknologi tekstil Jerman yang diklaim mampu menyerap kelembapan setara tiga handuk biasa dan mengering dalam hitungan menit. Barnabas sangat menyayanginya, memperlakukannya lebih seperti hewan peliharaan berserat tinggi daripada kain lap badan. "Aku akan menyusun surat keluhan resmi."
+
+### Eskalasi Olfaktori dan Peran Tekstil Tak Terduga
+
+Surat keluhan Barnabas, yang ditulis dengan gaya formalitas berlebihan dan menyertakan diagram denah apartemen yang menunjukkan arah dugaan aliran asap kemenyan, diterima oleh Pak Suryo, manajer gedung yang tampak lelah secara permanen. Pak Suryo telah melihat semuanya: keluhan tentang suara klakson tetangga yang nadanya tidak harmonis, perselisihan sengit mengenai hak parkir sepeda roda tiga, hingga petisi menuntut pelarangan tanaman kaktus karena "berpotensi melukai perasaan". Keluhan tentang kemenyan spiritualis hampir terasa menyegarkan.
+
+Konfrontasi pun terjadi. Bu Retno, dengan rambut disanggul rapi dan senyum ramah yang membingungkan, membantah keras tuduhan tersebut. "Kemenyan? Oh, tidak, Mas Barnabas. Saya hanya sedang mencoba 'Lavender-Cendana Fusion Harmonizer 3000' ini. Katanya bagus untuk relaksasi dan membuka cakra tenggorokan," jelasnya sambil menunjukkan sebuah alat diffuser berbentuk piramida kristal palsu yang mengeluarkan uap tipis beraroma... yah, agak mirip kemenyan tapi dengan sentuhan lavender yang canggung.
+
+Barnabas tidak yakin. Aroma di apartemennya tetap ada. Ia mulai mengembangkan teori baru yang lebih aneh. Perhatiannya tertuju pada unit 3A, tepat di sebelah Bu Retno, yang dihuni oleh Joko "Si Handuk" Lelono, seorang mahasiswa teknik informatika yang jadwal tidurnya tampaknya sinkron dengan zona waktu di Greenland. Joko memiliki kebiasaan menjemur handuk mandinya—sebuah handuk kumal berwarna biru pudar yang selalu tampak lembap—di balkon, tepat di jalur angin menuju unit Barnabas.
+
+Dan di sinilah segalanya menjadi benar-benar ganjil. Barnabas mulai memperhatikan bahwa aroma kemenyan itu tampaknya lebih kuat ketika handuk Joko sedang dijemur. Mungkinkah handuk itu? Bukan, itu tidak masuk akal. Handuk adalah benda mati. Tapi... handuk HydroGlom miliknya adalah puncak teknologi. Siapa tahu handuk butut Joko itu semacam artefak mistis penyerap aroma? Teori ini, meskipun absurd, terasa lebih memuaskan daripada menerima penjelasan Bu Retno tentang Harmonizer 3000.
+
+Barnabas menulis surat keluhan kedua, kali ini dengan subjek: "Investigasi Lanjutan Mengenai Potensi Keterlibatan Tekstil Non-Regulasi dalam Penyebaran Aroma Tidak Sah (Ref: Keluhan No. 7G/III/Aroma/001)". Pak Suryo menghela napas begitu panjang hingga kaktus di mejanya tampak bergoyang simpatik.
+
+### Pengungkapan di Balik Pintu Nomor Tak Terpakai
+
+Pak Suryo, didorong oleh rasa putus asa dan keinginan untuk segera kembali menikmati mi instan cup-nya dengan tenang, memutuskan melakukan inspeksi menyeluruh. Ia memeriksa unit Bu Retno (hanya menemukan aroma lavender-cendana yang membingungkan), lalu unit Joko (hanya menemukan tumpukan bungkus mi instan dan sebuah handuk biru lembap yang, sejujurnya, tidak berbau apa-apa selain... handuk lembap).
+
+Namun, saat melewati lorong di lantai 3, ia menciumnya. Aroma kemenyan yang samar tapi tak salah lagi, datang bukan dari unit mana pun, melainkan dari... pintu gudang tak terpakai bernomor 3X. Pintu ini seharusnya kosong, digunakan untuk menyimpan alat kebersihan cadangan dan dokumen-dokumen gedung yang terlupakan.
+
+Dengan kunci master, Pak Suryo membuka pintu itu. Di dalamnya, di antara sapu-sapu tua dan tumpukan formulir pajak properti dari dekade lalu, teronggok sebuah kotak kardus besar bertuliskan "Properti Sitaan - PT Dukun Digital Nusantara (Gagal Bayar)". Di dalam kotak itu: bertumpuk-tumpuk dupa, minyak ritual aneh, dan beberapa batang kemenyan seukuran lengan bawah, salah satunya retak dan mengeluarkan aroma khasnya secara perlahan ke udara lorong. Rupanya, beberapa tahun lalu, ada startup "dukun modern" yang menyewa salah satu unit komersial di lantai bawah, bangkrut, dan barang-barangnya disita lalu dilupakan di gudang ini.
+
+Lalu, bagaimana aroma itu bisa sampai ke apartemen Barnabas dan mengapa terasa lebih kuat saat handuk Joko dijemur? Jawabannya, ironisnya, terkait dengan teknologi, bukan mistis. Pak Suryo, setelah sedikit riset panik di internet menggunakan ponselnya, menemukan spesifikasi handuk HydroGlom milik Barnabas. Dan ia menemukan sesuatu yang menarik tentang seratnya.
+
+"Jadi begini, Pak Barnabas," jelas Pak Suryo kemudian, sambil menyeka keringat di dahinya dengan sapu tangan biasa. "Aroma dari gudang itu merembes sedikit ke lorong. Sangat sedikit. Tapi, handuk HydroGlom Anda..." Pak Suryo berhenti sejenak, mencari kata yang tepat. "Serat 'Ultimate Absorption'-nya itu ternyata tidak hanya super menyerap air, tapi juga sangat efektif menangkap molekul aroma tertentu di udara, terutama... yah, senyawa fenolik kompleks seperti yang ada di kemenyan. Ketika Anda menjemurnya di balkon, angin membawa molekul aroma itu ke handuk Anda. Handuk Anda menyerapnya seperti spons. Dan karena seratnya dirancang untuk melepas kelembapan perlahan, ia juga melepas aroma itu perlahan ke apartemen Anda."
+
+Jadi, sumber masalahnya bukanlah Bu Retno, bukan pula handuk Joko yang malang. Sumbernya adalah gudang terlupakan, dan amplifiernya adalah handuk canggih kesayangan Barnabas sendiri. Handuk Joko hanya kebetulan dijemur pada saat yang sama, menjadi kambing hitam tekstil yang tak bersalah.
+
+Barnabas terdiam. Keteraturan dunianya tidak hanya terguncang, tapi juga diputarbalikkan oleh handuknya sendiri. Ia menatap HydroGlom-nya dengan pandangan baru—bukan lagi sebagai peliharaan berserat tinggi, tapi sebagai pengkhianat aromatik. Bu Retno tersenyum penuh kemenangan sambil menyalakan kembali Harmonizer 3000-nya. Joko tetap tidak tahu apa-apa, sibuk mencari kode cheat untuk game terbarunya. Pak Suryo akhirnya bisa kembali ke mi instan cup-nya, sambil menyusun memo baru: "Pemberitahuan: Larangan Penyimpanan Material Berpotensi Aromatik di Fasilitas Penyimpanan Umum (Regulasi 48c, Sub-bagian Kemenyan)". Kehidupan di Griyamukti Asri Nan Permai (Sektor 7G) kembali normal, atau setidaknya, senormal mungkin.
+
+---
+**Illustration:** "A man in neat pajamas sniffing suspiciously at his own high-tech, fluffy bath towel hanging on a balcony drying rack, while in the background, faint wisps of smoke curl out from under the door of a dusty, forgotten storage closet labeled '3X' down the apartment corridor. Next door, a clueless student hangs a drab, damp blue towel."

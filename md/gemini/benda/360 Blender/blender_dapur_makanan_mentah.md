@@ -1,0 +1,40 @@
+# Revolusi Pagi Pak Budi
+
+## Mesin Pemusnah Harapan Sayuran
+
+Di sudut dapur Pak Budi yang secara umum tidak mencolok—kecuali mungkin koleksi mug berbentuk hewan ternak yang ekspresinya terlihat agak terganggu—berdirilah sebuah entitas yang memancarkan aura ancaman halus. Namanya, menurut buku manual yang sudah hilang entah ke mana setelah Budi menggunakannya sebagai tatakan kopi panas, adalah Vortex Obliterator XG. Bagi Budi, itu hanyalah "blender". Namun, bagi para penghuni rak sayuran di kulkas, benda itu adalah malaikat pencabut nyawa berkecepatan tinggi, pemusnah harapan klorofil, terminator berbilah tajam.
+
+Budi sendiri, seorang pria paruh baya yang keyakinan terbesarnya dalam hidup adalah bahwa kaus kaki bergaris horizontal membuatnya tampak lebih atletis, baru-baru ini terjerumus ke dalam kultus kesehatan modern: smoothie makanan mentah. Bukan karena pemahaman mendalam tentang nutrisi atau keinginan tulus untuk hidup lebih lama, melainkan karena ia membaca sebuah artikel daring yang menjanjikan "pikiran setajam silet dan energi seekor kuda nil yang baru minum espresso" hanya dengan mengonsumsi bubur sayuran setiap pagi. Sistem pencernaannya, yang selama empat puluh tahun terakhir lebih akrab dengan nasi uduk dan gorengan, kini dipaksa beradaptasi dengan invasi serat mentah yang membingungkan. Protesnya hanya bisa diungkapkan melalui bunyi-bunyian internal yang aneh pada jam-jam tak terduga.
+
+## Parade Terakhir Para Martir Hijau
+
+Pagi itu, ritual dimulai. Dari kedalaman kulkas yang dingin dan remang-remang, Budi menyeleksi para korban. Ada sekelompok kale yang tampak tabah, daun-daunnya keriput oleh kebijaksanaan singkat mereka di dunia ini, seolah berkata, "Kami siap menghadapi pusaran tak terhindarkan." Lalu sepotong bit, warnanya merah ceria yang mencurigakan, mungkin sebuah mekanisme pertahanan psikologis terhadap nasib buruk yang akan datang. Sebuah alpukat, lembut dan penuh perenungan, tampak pasrah, mungkin merenungkan ironi menjadi sumber "lemak baik" sebelum dicincang menjadi partikel sub-atomik. Terakhir, segenggam biji chia, makhluk-makhluk kecil naif yang tidak menyadari bahwa takdir mereka adalah berubah menjadi substansi gelatin aneh yang akan menempel di gigi Budi sepanjang pagi.
+
+Dengan khidmat yang biasanya hanya diperuntukkan bagi upacara pemakaman kenegaraan atau pembukaan diskon besar-besaran di toko elektronik, Budi mengantar mereka satu per satu ke dalam tabung transparan Vortex Obliterator XG. Tabung itu, terbuat dari polikarbonat yang diklaim anti-pecah bahkan jika dijatuhkan dari orbit rendah Bumi (klaim yang belum pernah diuji Budi, untungnya), kini menjadi arena gladiator bagi sayur-mayur malang tersebut. Cahaya lampu dapur memantul dari permukaannya, memberikan kesan panggung opera tragis sebelum tirai kehancuran diangkat.
+
+## Kenop Misterius dan Keputusan Fatal
+
+Budi menatap panel kontrol blender. Deretan tombol dan kenop itu tampak lebih rumit daripada kokpit pesawat antariksa kelas menengah. Ada pilihan standar seperti "Haluskan", "Cincang Kasar", dan "Mode Es Batu Meronta". Namun, ada satu kenop yang selalu menarik perhatian Budi sekaligus membuatnya sedikit gentar: sebuah kenop berwarna merah menyala dengan label samar yang tampak seperti ditulis dalam bahasa alien purba, namun jika dilihat dengan sudut yang tepat dan sedikit imajinasi, terbaca sebagai "Emulsifikasi Sub-Atomik". Budi tidak tahu apa artinya itu, tapi kedengarannya sangat penting dan mungkin sedikit berbahaya, seperti mencoba membagi tagihan restoran dengan teman yang ahli matematika kuantum.
+
+Hari ini, seperti hari-hari lainnya, Budi berniat memilih mode "Bubur Sayur Standar". Namun, tepat ketika jarinya melayang di atas tombol yang benar, ponselnya berbunyi. Notifikasi! Diskon 70% untuk syal rajut motif alpaka. Konsentrasi Budi buyar seketika. Jarinya, dalam momen kekacauan eksistensial singkat antara keinginan untuk kesehatan dan hasrat impulsif terhadap aksesori alpaka, tergelincir. Ia tidak menekan "Bubur Sayur Standar", tidak juga "Emulsifikasi Sub-Atomik". Ia menekan tombol kecil yang tersembunyi di antaranya, yang berlabel "Getaran Frekuensi Aneh". Ia bahkan tidak pernah menyadari tombol itu ada sebelumnya.
+
+## Simfoni Kehancuran Berwarna Kecoklatan
+
+Dan kemudian, dunia berakhir. Setidaknya bagi para penghuni tabung blender. Dengan suara mendengung rendah yang perlahan meningkat menjadi raungan mesin jet yang sedang mengalami krisis identitas, bilah-bilah titanium Vortex Obliterator XG mulai berputar. Ini bukan sekadar pencampuran; ini adalah peristiwa kosmologis skala mikro. Kale yang tadinya tabah kini tercabik-cabik dalam pusaran hijau yang ganas. Bit yang ceria melepaskan pigmen merahnya seperti semburan darah nebula yang sekarat. Alpukat yang merenung kini menjadi bagian dari emulsi kekacauan. Biji chia yang naif tersebar dalam pusaran, nasib mereka tak menentu.
+
+Narator mana pun yang mencoba menggambarkan kejadian ini dengan akurat mungkin akan kehabisan metafora bencana. Itu adalah perpaduan antara tornado kategori lima, konser heavy metal bawah tanah, dan debat politik sengit yang terjadi di dalam ruang tertutup seluas satu liter. Udara di dapur terasa bergetar. Mug berbentuk sapi di rak tampak semakin cemas. Tombol "Getaran Frekuensi Aneh" jelas melakukan sesuatu yang... aneh. Cairan di dalam blender tidak hanya berputar, tetapi juga tampak berdenyut dengan ritme yang tidak menyenangkan.
+
+## Hasil Akhir yang... Meragukan
+
+Akhirnya, dengan suara melengking terakhir seolah mesin itu sendiri kelelahan oleh usahanya, Vortex Obliterator XG berhenti. Keheningan yang canggung menyelimuti dapur, hanya dipecahkan oleh suara dengungan samar dari blender dan detak jantung Budi yang sedikit tidak teratur (entah karena antisipasi smoothie atau keterkejutan diskon syal alpaka).
+
+Budi menuangkan hasil karyanya ke dalam gelas tinggi. Cairan yang keluar bukanlah hijau segar yang diharapkan, bukan juga merah bit yang cerah. Warnanya adalah perpaduan coklat kehijauan yang muram, dengan tekstur yang mengingatkan pada lumpur purba tempat kehidupan pertama kali muncul dan langsung menyesalinya. Ada gelembung-gelembung kecil yang naik perlahan ke permukaan, seolah-olah smoothie itu sendiri sedang bernapas dengan susah payah. Dan ya, gelas itu terasa sedikit... bergetar.
+
+Dengan keberanian seorang penjelajah kutub yang menghadapi badai salju terakhirnya, Budi mengangkat gelas itu. Ia menarik napas dalam-dalam, menutup mata, dan menenggak setegukan besar. Ekspresinya setelah itu adalah sebuah mahakarya ambiguitas. Apakah itu rasa kemenangan atas materi nabati? Apakah itu penyesalan mendalam atas pilihan tombol yang salah? Ataukah ia baru saja merasakan bisikan kesadaran kolektif dari sayuran yang baru saja di-emulsifikasi secara frekuensi aneh? Sulit dikatakan. Yang jelas, getaran halus itu kini terasa menjalari lengannya.
+
+## Epilog: Blender Itu Tahu
+
+Budi meletakkan gelas yang setengah kosong (atau setengah penuh getaran aneh?) di wastafel, meraih kunci mobilnya (mungkin untuk berburu syal alpaka), dan meninggalkan dapur. Vortex Obliterator XG berdiri dalam keheningan yang berat. Setetes cairan coklat kehijauan menempel di salah satu bilahnya, berdenyut lembut seirama dengungan mesin yang belum sepenuhnya mati. Apakah blender itu puas? Apakah ia merenungkan perannya dalam siklus kehidupan dan penghancuran sarapan? Atau apakah ia hanya sebuah mesin yang secara tidak sengaja diatur ke mode getar oleh seorang pria yang terobsesi dengan alpaka? Mungkin kita tidak akan pernah tahu. Tapi dengungan itu terasa sedikit lebih lama dari biasanya pagi ini. Sedikit terlalu tahu.
+
+---
+**Illustration:** "A slightly frazzled man in mismatched pajamas staring with horrified fascination at a kitchen blender that is violently blending green and red sludge. The blender itself is shaking ominously on the counter, emitting faint 'vibration' lines. Around the blender, several mugs shaped like distressed farm animals watch the scene with wide eyes. The overall style is cartoonish, slightly chaotic, and absurdly dramatic."

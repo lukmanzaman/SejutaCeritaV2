@@ -1,0 +1,80 @@
+# Hiruk Pikuk Gengsi Kuaci Sepotong Kaki
+
+Di Kota Lampion Goyang, sebuah pemukiman urban yang terkenal karena lampu jalannya bergoyang tanpa sebab jelas dan kalender warganya punya 13 bulan (dinamai berdasarkan jenis-jenis awan favorit), Pasar Malam Tahunan adalah puncak peradaban. Ini bukan sekadar pasar malam biasa; ini adalah ajang pembuktian diri, arena adu gengsi terselubung, dan satu-satunya tempat di dunia di mana Anda bisa membeli kaus kaki beraroma nostalgia masa lalu. Tahun ini, antisipasi mencapai tingkat absurditas baru karena perebutan Medali Kehormatan Tertinggi: Medali Keberanian Mengupas Kuaci Sambil Berdiri Satu Kaki di Atas Kucing Tidur.
+
+Pak Sobirin, seorang pensiunan pemoles awan cumulus dengan spesialisasi menghilangkan noda kenangan pahit dari awan hujan, telah mengincar medali ini selama tiga siklus kalender awan. Baginya, medali ini bukan sekadar logam (atau, lebih tepatnya, remah biskuit padat berlapis glitter murahan); ini adalah validasi atas keahlian uniknya yang diasah bertahun-tahun di sela-sela memoles awan stratus yang bandel. Namun, ambisinya terancam oleh Ibu Ratmi, penjual selai rasa penasaran yang produk terlarisnya adalah "Selai Mangga Bertanya-tanya", dan jangkrik aduannya yang fenomenal, Kliwon.
+
+## Persiapan Seorang Maestro Satu Kaki
+
+Bulan Sirrus telah berganti menjadi Nimbostratus di kalender Kota Lampion Goyang, menandakan Pasar Malam Tahunan tinggal hitungan siklus tidur kucing. Pak Sobirin, pria berperawakan sedang dengan kumis yang arah tumbuhnya selalu melawan gravitasi, memulai rezim latihannya. Ia tidak berlatih di gym atau lapangan; arenanya adalah ruang tamunya yang dipenuhi perabotan aneh, termasuk sofa yang bisa memprediksi cuaca esok hari (biasanya salah) dan sebuah jam dinding yang jarumnya bergerak mundur setiap kali ada yang bersin.
+
+Latihan pertamanya adalah keseimbangan. Berdiri dengan satu kaki adalah dasar. Namun, Pak Sobirin membawanya ke level selanjutnya. Ia berlatih berdiri satu kaki di atas tumpukan bantal empuk, lalu di atas bola yoga yang licin, dan puncaknya, di atas punggung anjing tetangganya, Si Dogol, yang terkenal hobi tidur sambil berjalan. Si Dogol tidak keberatan, selama Pak Sobirin sesekali menggaruk bagian belakang telinganya yang sulit dijangkau.
+
+Latihan kedua adalah mengupas kuaci. Ini bukan sekadar memisahkan biji dari kulitnya. Ini adalah seni. Pak Sobirin melatih kecepatan, ketepatan, dan yang terpenting, keanggunan. Ia menggunakan berbagai jenis kuaci: kuaci bunga matahari standar, kuaci labu berukuran ganjil, bahkan kuaci imajiner yang ia klaim memiliki tingkat kesulitan tertinggi karena tidak terlihat. Tangannya bergerak lincah, kulit kuaci beterbangan membentuk pola-pola rumit di udara sebelum mendarat dengan presisi di wadah khusus bertuliskan "Sampah Kuaci Berkualitas Ekspor".
+
+Tantangan terbesarnya adalah menggabungkan kedua latihan ini sambil mensimulasikan elemen krusial: kucing tidur. Mencari kucing yang bersedia tidur pulas di bawah tekanan performa ternyata lebih sulit daripada memoles awan cumulonimbus saat musim kawin badai petir. Kucing-kucing di Kota Lampion Goyang terkenal individualistis dan cenderung punya jadwal tidur yang tidak bisa dinegosiasikan. Akhirnya, Pak Sobirin terpaksa menggunakan solusi alternatif: sebuah bantal berbentuk kucing yang diisi pasir kinetik dan dilengkapi alat pemutar dengkuran bertenaga baterai. Ini tidak ideal, tapi cukup untuk melatih konsentrasi di tengah potensi gangguan getaran dan suara monoton.
+
+Di sela-sela latihannya, Pak Sobirin sering mengunjungi warung kopi "Seduh Resah" milik Pak Gembul, tempat para pemikir eksentrik kota berkumpul. Di sana, ia bertukar pikiran tentang strategi kuaci, filosofi keseimbangan, dan sifat tidur kucing yang misterius. "Kuncinya," kata Pak Gembul sambil mengaduk kopinya dengan sedotan bengkok, "bukan pada kekuatan kaki atau kecepatan tangan, tapi pada kemampuan meyakinkan kucing bahwa keberadaanmu di atasnya adalah bagian dari mimpi indahnya." Pak Sobirin mengangguk serius, mencatat nasihat itu di buku notes kecilnya yang sampulnya terbuat dari daun lontar kering.
+
+## Rivalitas Selai dan Sonata Jangkrik
+
+Sementara Pak Sobirin fokus pada latihan fisiknya, Ibu Ratmi mendekati kompetisi dengan strategi berbeda. Sebagai penjual selai yang sukses membangun merek di atas konsep rasa yang abstrak ("Selai Jeruk Optimis", "Selai Nanas Penuh Keraguan"), ia percaya pada kekuatan narasi dan presentasi. Ia tidak berniat mengikuti kompetisi secara langsung, melainkan mendaftarkan jangkrik kesayangannya, Kliwon.
+
+Argumennya sederhana namun absurd: Kliwon menunjukkan keberanian luar biasa setiap malam dengan menyanyikan sonata-sonata melankolis yang merobek hati di tengah hiruk pikuk kota, seringkali sambil bertengger di tepi mangkuk airnya yang licin – sebuah metafora sempurna untuk berdiri satu kaki di atas bahaya (atau kucing tidur, jika interpretasinya sedikit diregangkan). "Keberanian Kliwon adalah keberanian puitis!" serunya di pertemuan Komite Penilai Keunikan Absolut, sambil menyajikan sampel gratis "Selai Apel Berpuisi Sendu".
+
+Komite, yang terdiri dari tiga anggota – seorang mantan pustakawan yang hanya berkomunikasi lewat judul buku, seorang ahli botani yang percaya tanaman bisa bergosip, dan seekor marmut bernama Profesor Cuit (yang keputusannya diterjemahkan oleh ahli botani) – tampak bingung tapi terkesan oleh selai gratis. Mereka akhirnya memutuskan bahwa Kliwon boleh berpartisipasi, meskipun regulasi kompetisi jelas menyebut "manusia" sebagai peserta. Amandemen dadakan dibuat: Kliwon akan dinilai berdasarkan "keberanian sonik dan stabilitas metaforis".
+
+Ibu Ratmi tidak hanya mengandalkan argumen filosofis. Ia juga melancarkan perang psikologis halus terhadap Pak Sobirin. Ia mulai menyebarkan rumor bahwa kuaci yang digunakan Pak Sobirin sebenarnya terbuat dari plastik daur ulang. Ia juga sering terlihat mondar-mandir di dekat rumah Pak Sobirin pada jam latihan, memainkan rekaman suara kucing berkelahi dengan volume tinggi melalui pengeras suara portabel berbentuk nanas.
+
+Kliwon sendiri tampaknya tidak terlalu peduli dengan kompetisi. Ia lebih sibuk menyempurnakan komposisi terbarunya, sebuah sonata berjudul "Ratapan Embun Pagi di Atas Daun Talas yang Kesepian". Namun, Ibu Ratmi melatihnya dengan intensif, memberinya diet khusus berupa remah roti gandum utuh dan setetes madu hutan langka setiap malam, berharap meningkatkan kejernihan dan kepiluan suaranya.
+
+## Malam Gemerlap di Pasar Absurditas
+
+Akhirnya, malam yang ditunggu-tunggu tiba. Pasar Malam Tahunan Kota Lampion Goyang digelar di lapangan utama, di bawah kerlipan lampu-lampu lampion yang memang bergoyang-goyang tanpa henti, seolah mengikuti irama musik tak terlihat. Udara dipenuhi aroma harum jagung bakar, permen kapas rasa ambisi, dan sedikit bau ozon dari stan "Petir dalam Botol".
+
+Pasar malam ini adalah karnaval keanehan. Ada stan "Lempar Gelang ke Tanduk Unicorn Khayalan" (hadiahnya adalah sertifikat keberhasilan), ada bianglala yang setiap kabinnya memainkan genre musik berbeda secara acak (dari keroncong kosmik hingga death metal akustik), dan ada peramal yang spesialisasinya bukan membaca garis tangan, tapi membaca pola remah kerupuk di dasar mangkuk soto.
+
+Di sudut paling ramai, dekat dengan wahana "Kursi Lontar Miniatur" (yang selalu ditutup karena masalah asuransi), panggung utama telah disiapkan untuk Kompetisi Medali Keberanian Mengupas Kuaci. Sebuah panggung kayu sederhana, dihiasi balon-balon berbentuk sayuran akar dan spanduk bertuliskan "Tunjukkan Nyalimu (dan Keseimbanganmu)!" dengan huruf yang sedikit miring. Di tengah panggung, diletakkan sebuah permadani beludru merah, dan di atasnya, tertidur pulas seekor kucing berwarna jahe dengan ekspresi bosan yang permanen. Kucing ini, bernama Mochi, adalah kucing resmi kompetisi, dipilih karena kemampuannya tidur di mana saja, kapan saja, dalam kondisi apa pun.
+
+Pak Sobirin tiba dengan langkah mantap, mengenakan baju batik motif awan cirrocumulus kesayangannya dan celana komprang berwarna senja. Di sakunya, ia membawa sekantong kuaci pilihan terbaik dan sebungkus permen karet merek "Lengket Permanen" rasa durian mint – camilan wajibnya sebelum tampil. Ia merasa gugup, tapi juga bersemangat. Kumisnya bergetar sedikit, seolah merasakan aura persaingan.
+
+Ibu Ratmi sudah berada di dekat panggung, memegang toples kaca berisi Kliwon. Sang jangkrik tampak tenang, sesekali menggesekkan kakinya, menghasilkan nada-nada awal dari sonata barunya. Ibu Ratmi melirik sinis ke arah Pak Sobirin, lalu membisikkan sesuatu pada Kliwon, mungkin instruksi terakhir atau sekadar gosip terbaru tentang harga lobak di pasar induk.
+
+Komite Penilai Keunikan Absolut duduk di meja juri, diapit oleh dua pengeras suara besar. Mantan pustakawan memegang buku "Seribu Satu Cara Melipat Kertas", ahli botani sedang bercakap-cakap dengan pot kaktus kecil, dan Profesor Cuit sang marmut tampak tertidur di dalam sangkar miniaturnya.
+
+## Duel Kuaci, Kaki, dan Kucing
+
+Kompetisi dimulai. Peserta pertama adalah seorang pemuda bernama Jaka Sembilu yang mencoba melakukan trik sambil bermain ukulele. Ia berhasil berdiri satu kaki selama lima detik sebelum kehilangan keseimbangan dan menjatuhkan ukulelenya, yang secara tidak sengaja membentur mikrofon, menghasilkan suara feedback memekakkan telinga yang membuat Mochi si kucing sedikit mengernyit dalam tidurnya. Jaka didiskualifikasi karena "gangguan sonik terhadap subjek felin".
+
+Peserta kedua adalah seorang nenek lincah yang mengklaim bisa mengupas kuaci dengan mata kaki. Setelah beberapa menit mencoba dengan sia-sia, ia menyerah sambil tertawa, mengatakan ia hanya ingin merasakan sensasi berdiri di panggung. Ia mendapat tepuk tangan meriah karena kejujurannya.
+
+Kemudian, giliran Kliwon. Ibu Ratmi dengan hati-hati meletakkan toples Kliwon di tepi panggung. "Silakan mulai, Maestro!" serunya. Kliwon, mungkin merasakan tekanan atau mungkin hanya karena memang sudah waktunya, mulai menggesekkan sayapnya. Nada-nada melankolis yang jernih mengalun, memenuhi udara pasar malam. Itu adalah versi awal dari "Ratapan Embun Pagi". Penonton terdiam, beberapa bahkan terlihat menitikkan air mata haru. Mochi si kucing mendengkur lebih keras, seolah menikmati lullaby pribadi. Komite tampak terkesan. Ahli botani bahkan terlihat menerjemahkan gumaman Profesor Cuit sebagai "sangat menyentuh... untuk seekor serangga".
+
+Akhirnya, giliran Pak Sobirin. Dengan langkah tenang, ia mendekati Mochi yang masih tertidur pulas. Ia mengambil napas dalam, mengingat nasihat Pak Gembul tentang meyakinkan kucing. Ia membayangkan dirinya sebagai bagian dari mimpi Mochi, mungkin sebagai awan empuk atau selimut hangat. Dengan gerakan luwes, ia mengangkat satu kaki dan menapakkan kakinya yang lain dengan sangat ringan di punggung Mochi. Kucing itu menggeliat sedikit, lalu kembali tenang.
+
+Fase pertama berhasil. Sekarang, kuaci. Pak Sobirin mengeluarkan kuaci dari sakunya. Tangannya mulai bekerja, cepat dan presisi. Kulit kuaci terbang, biji kuaci mendarat mulus di telapak tangannya yang lain. Ia menjaga ritme, keseimbangan, dan keheningan. Penonton menahan napas. Ibu Ratmi terlihat tegang, jari-jarinya memutih menggenggam toples Kliwon.
+
+Tiba-tiba, Ibu Ratmi tersenyum licik. Ia mengeluarkan sesuatu dari tasnya: sebuah peluit ultrasonik yang dirancang khusus untuk mengganggu kucing. Ia meniupnya pelan, mengarahkannya ke Mochi. Manusia tidak bisa mendengarnya, tapi telinga Mochi yang sensitif pasti menangkapnya. Benar saja, Mochi mulai bergerak gelisah. Keseimbangan Pak Sobirin goyah. Kumisnya bergetar hebat.
+
+Pak Sobirin panik sejenak. Jika Mochi bangun, ia akan gagal. Ia harus melakukan sesuatu. Matanya tertuju pada sebungkus permen karet "Lengket Permanen" rasa durian mint di sakunya. Sebuah ide gila terlintas. Dengan gerakan cepat yang hampir tak terlihat, sambil terus mengupas kuaci, ia merogoh permen karet itu, membukanya dengan satu tangan, dan mengunyahnya kilat.
+
+Kemudian, dengan presisi seorang pemoles awan yang berpengalaman, ia meludahkan permen karet yang super lengket itu tepat ke arah... bukan Mochi, tapi ke arah toples Kliwon! Permen karet itu mendarat dengan bunyi 'plok' lembut di kaca toples, tepat di depan lubang udara. Kliwon, yang sedang mencapai klimaks sonatanya, tiba-tiba berhenti. Suaranya terputus. Udara di dalam toplesnya mungkin menjadi pengap karena aroma durian mint yang kuat dan ventilasi yang tersumbat.
+
+Ibu Ratmi terperangah. Ia mencoba membersihkan permen karet itu, tapi sesuai namanya, "Lengket Permanen" benar-benar lengket. Sementara Ibu Ratmi sibuk dengan permen karet dan Kliwon yang mulai panik di dalam toples, gangguan terhadap Mochi berhenti. Kucing itu kembali tenang. Pak Sobirin memanfaatkannya, menyelesaikan tugasnya dengan beberapa kupasan kuaci terakhir yang elegan. Ia turun dari punggung Mochi dengan sama ringannya seperti saat naik.
+
+## Makna Sebuah Remah Biskuit Berglitter
+
+Keheningan menyelimuti panggung. Penonton bingung antara mengagumi ketenangan Pak Sobirin atau mengkhawatirkan nasib Kliwon. Komite Penilai Keunikan Absolut terbangun dari lamunan (atau tidur). Mantan pustakawan mengangkat buku "Konklusi Tak Terduga", ahli botani berbisik pada kaktusnya, dan Profesor Cuit mencicit beberapa kali.
+
+Setelah berunding singkat (yang sebagian besar melibatkan ahli botani menerjemahkan cicitan marmut), keputusan diumumkan. "Berdasarkan penilaian stabilitas fisik, keanggunan kupasan kuaci, ketahanan terhadap gangguan tak terduga, dan interpretasi liberal terhadap konsep 'keberanian'," kata ahli botani, membaca dari secarik daun pisang, "Medali Keberanian Mengupas Kuaci Sambil Berdiri Satu Kaki di Atas Kucing Tidur tahun ini dianugerahkan kepada... Pak Sobirin!"
+
+Tepuk tangan membahana, bercampur dengan suara Ibu Ratmi yang masih menggerutu sambil mencoba melepaskan permen karet dari toples Kliwon. Pak Sobirin maju dengan bangga. Ketua Komite (mantan pustakawan) mengalungkan medali remah biskuit berlapis glitter itu ke lehernya. Medali itu terasa anehnya berat dan berbau samar seperti biskuit mentega.
+
+Pak Sobirin memegang medalinya, menatap kerumunan. Ia ingin mengucapkan pidato kemenangan yang telah ia siapkan, pidato tentang dedikasi, keseimbangan, dan hubungan simbiosis antara manusia, kuaci, dan kucing tidur. Tapi saat ia membuka mulut, yang keluar hanyalah bunyi 'kricik' kecil. Ternyata, saat mengunyah permen karet tadi, tanpa sadar ia menelan sebiji kuaci utuh yang tersangkut di tenggorokannya.
+
+Ia mencoba berdehem, tapi hanya bunyi 'kricik' lagi yang keluar. Penonton menunggu. Pak Sobirin hanya bisa tersenyum lebar, mengangkat medalinya tinggi-tinggi, lalu membungkuk hormat sambil terus mengeluarkan bunyi 'kricik' kuaci. Anehnya, penonton menganggap ini sebagai bagian dari pertunjukan, sebuah penutup yang unik dan eksentrik. Mereka bertepuk tangan lebih keras.
+
+Malam itu, Pak Sobirin pulang dengan medali di lehernya dan bunyi 'kricik' di tenggorokannya. Ia merasa puas, meskipun sedikit ironis. Bertahun-tahun berlatih keseimbangan dan keheningan, ia justru menang berkat permen karet lengket dan kehilangan suaranya karena kuaci. Di Kota Lampion Goyang, logika memang seringkali mengambil jalan memutar yang aneh. Tapi setidaknya, ia punya medali remah biskuit untuk membuktikannya. Dan mungkin, pikirnya sambil tersenyum (dan 'kricik'), itulah makna sebenarnya dari keberanian absurd.
+
+---
+**Illustration:** "An Indonesian man with an upturned mustache (Pak Sobirin) standing precariously on one leg atop a very bored, ginger-colored sleeping cat (Mochi) on a small stage at a chaotic night market. He's elegantly peeling sunflower seeds mid-air with one hand, while discreetly spitting a wad of bright green sticky bubblegum towards a glass jar containing a panicked cricket (Kliwon) held by an annoyed woman (Ibu Ratmi) in the background. The night market is filled with strange stalls and swaying lanterns. The oversized, crumbly medal hangs around Pak Sobirin's neck."

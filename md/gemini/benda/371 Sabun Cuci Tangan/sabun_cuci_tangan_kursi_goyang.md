@@ -1,0 +1,50 @@
+# Ode untuk Deterjen Tangan dan Kayu Berhantu
+
+## Warisan yang Lebih Bergoyang dari Rencana Pensiun
+
+Bambang Kusumo bukan tipe orang yang menyukai kejutan, terutama kejutan yang berbentuk furnitur kayu tua dengan kecenderungan kinetik yang meresahkan. Namun, takdir—atau lebih tepatnya, surat wasiat Neneknya yang ditulis di belakang kalender bergambar anak kucing bermain benang wol—memutuskan bahwa ia adalah pewaris sah sebuah kursi goyang. Bukan sembarang kursi goyang, tentu saja. Ini adalah kursi goyang yang telah menemani Neneknya melewati tiga perang dunia (meskipun Neneknya hanya benar-benar *ada* selama satu setengah perang dunia, sisanya ia habiskan dengan merajut syal yang panjangnya cukup untuk mengelilingi khatulistiwa... hampir), sebuah invasi rayap skala kecil, dan setidaknya empat kali salah diagnosis medis yang melibatkan dugaan kepemilikan jiwa seekor tapir.
+
+Kursi itu sendiri tampak cukup normal, jika "normal" bisa digunakan untuk mendeskripsikan sesuatu yang berderit seperti pintu rumah hantu setiap kali ada angin sepoi-sepoi di radius lima kilometer. Terbuat dari kayu jati yang warnanya sudah memudar menjadi cokelat keabu-abuan yang muram, kursi itu memiliki aura kebijaksanaan kuno yang bercampur dengan bau samar kapur barus dan, entah kenapa, sedikit aroma petrichor bahkan di musim kemarau paling ganas sekalipun. Masalahnya dimulai ketika Bambang, setelah dengan susah payah memindahkannya ke sudut apartemennya yang sudah sesak (tempat kursi itu sekarang bersaing memperebutkan ruang dengan tumpukan majalah otomotif tahun 1998 yang belum sempat ia buang), mencoba untuk benar-benar *menggunakannya*.
+
+Duduk di kursi itu rasanya aneh. Bukan aneh yang menyenangkan seperti menemukan uang di saku celana lama, tapi aneh yang mengganggu seperti menyadari bahwa kaus kaki Anda dipakai terbalik sepanjang hari. Ada semacam getaran halus yang menjalari tulang punggung, diikuti oleh serbuan pikiran-pikiran acak yang sama sekali tidak relevan dengan kehidupan Bambang. Tiba-tiba ia mempertanyakan validitas teori relativitas khusus, memikirkan apakah flamingo benar-benar berwarna merah muda atau hanya korban konspirasi pewarna makanan global, dan merasakan dorongan kuat untuk menelepon hotline layanan pelanggan perusahaan kabelnya hanya untuk menanyakan kabar operator.
+
+"Ini pasti karena kurang tidur," gumam Bambang pada dirinya sendiri, sambil buru-buru bangkit dari kursi terkutuk itu. Ia memutuskan untuk mengabaikannya, menganggapnya sebagai bagian dari pesona eksentrik Neneknya, seperti kebiasaannya berbicara dengan pot kaktusnya atau keyakinannya bahwa semua burung dara di kota adalah mata-mata pemerintah yang menyamar.
+
+## Revolusi Kebersihan yang Meragukan di Kantor
+
+Sementara Bambang bergulat dengan warisan furniturnya yang problematik, di kantor tempat ia bekerja sebagai—yah, sesuatu yang melibatkan spreadsheet dan tingkat keputusasaan yang stabil—revolusi kecil sedang terjadi. Tepatnya di toilet. Manajemen, dalam kebijaksanaan mereka yang tak terbatas (dan anggaran yang tampaknya sangat terbatas), telah memutuskan untuk mengganti sabun cuci tangan cair merek lama yang membosankan namun dapat diandalkan dengan produk baru yang mengilap bernama "Sabun Anti-Galau 3000: Solusi Higienis untuk Jiwa yang Resah!"
+
+Botolnya berwarna hijau neon yang menyilaukan, dengan gambar abstrak yang mungkin dimaksudkan sebagai representasi ketenangan batin, tetapi lebih mirip diagram sel amoeba yang sedang mengalami krisis identitas. Aromanya... oh, aromanya. Itu adalah campuran agresif antara lavender, minyak serai, pemutih klorin, dan sesuatu yang samar-samar mengingatkan pada bau ban mobil baru yang terbakar. Klaim di etiketnya bahkan lebih ambisius: tidak hanya membunuh 99.9% kuman (persentase standar yang mencurigakan), tetapi juga "menyelaraskan chakra," "meningkatkan sinergi tim," dan "mungkin membuat atasan Anda mempertimbangkan kembali permintaan kenaikan gaji Anda (hasil dapat bervariasi)."
+
+Awalnya, tidak ada yang terlalu peduli. Sumarni dari bagian Akuntansi hanya berkomentar bahwa baunya membuatnya ingin makan salad Thai sambil membersihkan kamar mandi, sebuah kombinasi yang anehnya spesifik. Pak Broto, veteran kantor yang sebagian besar waktunya dihabiskan dalam keadaan semi-tidur di mejanya, hanya mengendus tangannya sekali setelah mencuci, bergumam "Hmm, nostalgia," dan kembali ke hibernasinya.
+
+Namun, setelah beberapa hari, hal-hal aneh mulai terjadi. Sumarni melaporkan bahwa ia mulai melihat aura berwarna pelangi di sekitar mesin fotokopi. Beberapa staf mengeluhkan sakit kepala ringan dan kecenderungan mendadak untuk berbicara dalam rima. Bambang sendiri, setiap kali selesai mencuci tangan dengan Sabun Anti-Galau 3000, merasa dunianya menjadi sedikit lebih... jenuh. Warna-warna tampak lebih cerah, suara-suara lebih tajam, dan ia merasakan dorongan aneh untuk mengatur klip kertas di mejanya berdasarkan spektrum warna.
+
+"Pasti sabun ini," pikir Bambang, merasa sedikit lega karena memiliki kambing hitam eksternal untuk keanehan yang ia rasakan. "Bahan kimianya pasti terlalu kuat. Mungkin mengandung semacam halusinogen ringan yang lolos dari BPOM." Ia mulai menghindari toilet kantor sebisa mungkin, membawa sendiri botol kecil sabun cuci tangan beraroma netral dari rumah.
+
+## Konvergensi Kayu dan Kimia
+
+Masalahnya, menghindari Sabun Anti-Galau 3000 tidak sepenuhnya menyelesaikan masalah Bambang. Perasaan aneh, pikiran acak, dan dorongan untuk mempertanyakan hukum fisika masih sering muncul, terutama ketika ia berada di apartemennya, di dekat kursi goyang Neneknya. Kursi itu tampak semakin mengawasinya, deritnya terdengar seperti tawa tertahan setiap kali Bambang meliriknya.
+
+Suatu malam Jumat yang lembap, setelah hari yang sangat panjang diisi dengan spreadsheet yang memberontak dan aroma Sabun Anti-Galau 3000 yang menyelimuti kantor seperti kabut kimia, Bambang pulang dengan kelelahan total. Tanpa pikir panjang, ia menjatuhkan diri ke kursi goyang itu, mencari sedikit kelegaan. Kesalahan besar.
+
+Saat itulah terjadi. Sisa-sisa aroma Sabun Anti-Galau 3000 yang menempel di tangannya bertemu dengan aura samar kapur barus dan petrichor yang menguar dari kayu kursi. Terjadi semacam... sinergi. Bukan sinergi tim yang dijanjikan oleh botol sabun, tetapi sinergi kimiawi aneh yang membuat otak Bambang terasa seperti baru saja dimasukkan ke dalam blender bersama ensiklopedia, buku teka-teki silang, dan lirik lagu dangdut koplo.
+
+Pikiran-pikiran acak itu membanjir masuk dengan kekuatan badai tropis. Ia tiba-tiba *mengerti* mengapa Neneknya berbicara dengan kaktus (mereka adalah pendengar yang baik dan jarang menyela). Ia melihat pola geometris kompleks dalam retakan di langit-langit apartemennya. Ia menyadari bahwa jawaban atas pertanyaan tentang kehidupan, alam semesta, dan segala sesuatunya bukanlah 42, melainkan "mungkin sebaiknya cuci tangan lagi, tapi jangan pakai sabun itu."
+
+Dalam keadaan transendental (atau mungkin hanya sangat pusing) ini, Bambang meraih buku catatannya dan mulai menulis dengan kecepatan panik. Diagram, persamaan aneh, puisi tentang kesia-siaan rapat hari Senin, resep rahasia Nenek untuk acar mentimun tak terlihat—semuanya mengalir keluar.
+
+## Epifani yang Sedikit Mengecewakan
+
+Senin pagi berikutnya, Bambang datang ke kantor dengan mata berbinar dan senyum misterius. Ia mengabaikan tatapan heran rekan-rekannya dan langsung menuju ruang rapat, menempelkan catatan-catatan hasil "pencerahannya" di papan tulis. Ia kemudian memberikan presentasi dadakan selama 45 menit tentang "Keterkaitan Kuantum antara Kebersihan Tangan, Furnitur Antik, dan Produktivitas Korporat." Presentasinya melibatkan banyak gerakan tangan yang antusias, referensi ke filsuf pra-Sokrates yang mungkin tidak pernah ada, dan klaim bahwa solusi untuk semua masalah perusahaan terletak pada pemahaman yang lebih dalam tentang frekuensi resonansi kursi goyang.
+
+Setelah keheningan yang canggung memenuhi ruangan, saat semua orang mencoba memproses apakah Bambang baru saja mengalami gangguan saraf atau menemukan kunci menuju efisiensi tertinggi, Pak Broto terbangun dari tidurnya. Ia menguap lebar, meregangkan tubuh, dan berkata dengan nada datar seperti biasa.
+
+"Oh, kursi goyang Nenekmu ya, Bambang? Yang pakai polesan kayu 'Aroma Ketenangan Abadi' itu kan? Dulu Nenekmu suka bikin sendiri pakai resep rahasia. Baunya agak aneh, dan kalau kena sabun tertentu, apalagi yang murah kayak Sabun Anti-Galau 3000 itu, bisa bikin orang agak... melayang sedikit. Dulu aku pernah pinjam kursi itu waktu lembur, terus nggak sengaja cuci tangan pakai sabun kantor yang lama, hampir saja aku kirim email pengunduran diri ke Direktur Utama dalam bentuk puisi haiku."
+
+Dan begitu saja, misteri itu terpecahkan. Tidak ada kutukan, tidak ada konspirasi pewarna flamingo, tidak ada halusinogen yang disetujui BPOM. Hanya campuran antara polesan kayu eksentrik buatan sendiri dan sabun cuci tangan murah dengan kontrol kualitas yang meragukan. Kebenaran, seperti sering terjadi, ternyata jauh lebih biasa (dan sedikit lebih bodoh) daripada yang dibayangkan Bambang.
+
+Bambang menatap catatan-catatannya di papan tulis, lalu ke Pak Broto, lalu kembali ke catatan. Pencerahan kosmiknya kini tampak seperti coretan orang yang kurang tidur dan terlalu banyak menghirup uap kimia. Ia menghela napas panjang. Mungkin tidak ada jawaban besar atas pertanyaan alam semesta. Mungkin terkadang, kursi goyang hanyalah kursi goyang, dan sabun cuci tangan hanyalah sabun cuci tangan. Dan mungkin, hanya mungkin, sebaiknya ia mulai membawa bekal makan siang sendiri ke kantor.
+
+---
+**Illustration:** "A man with wide, slightly crazed eyes (Bambang) sitting rigidly upright in an old-fashioned wooden rocking chair. Around him, faint, swirling neon green fumes (from the soap) mix with dusty brown wisps (from the chair polish). In the background, floating mathematical equations, abstract diagrams, and tiny, confused-looking flamingos drift through the air. The overall style should be cartoonish and absurd, capturing a moment of chemically-induced, underwhelming epiphany."

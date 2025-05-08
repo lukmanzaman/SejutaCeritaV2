@@ -1,0 +1,50 @@
+# Kecepatan Jus Supernova
+
+## Sebuah Epifani Pagi Hari (dan Sedikit Noda Alpukat di Dinding)
+
+Mari kita jujur. Kehidupan modern ini bergerak terlalu cepat, namun entah bagaimana, aktivitas paling mendasar seperti membuat jus di pagi hari terasa seperti berjalan melintasi gurun Sahara sambil membawa kulkas dua pintu. Saya, Barnaby Pringgodigdo, seorang pemikir bebas dan, menurut beberapa tetangga yang kurang imajinatif, "pria aneh dengan terlalu banyak waktu luang," memutuskan bahwa ini tidak bisa dibiarkan. Ritual pagi saya—memotong buah, memasukkannya ke blender, menunggu suara bising yang mengerikan itu mereda, lalu menuang—memakan waktu setidaknya empat menit dua puluh tujuh detik. Empat menit dua puluh tujuh detik yang bisa saya gunakan untuk, katakanlah, merenungkan misteri mengapa kaus kaki selalu hilang sebelah di mesin cuci, atau mungkin, memulai revolusi efisiensi domestik.
+
+Sumber masalahnya jelas: statis. Blender saya, sebuah mahakarya teknologi bernama "Kilat Halus 3000" (yang ironisnya sering meninggalkan gumpalan buah sebesar kelereng), terpaku di satu tempat di dapur. Saya harus *datang* padanya. Betapa tidak efisien! Lalu, mata saya tertuju pada teman setia saya di ruang kerja: kursi kantor beroda. Bukan sembarang kursi, tapi model ergonomis dengan penyangga pinggang yang bisa diatur dan, yang paling penting, roda. Ah, roda! Simbol mobilitas, kemajuan, dan kemampuan untuk meluncur cepat ke dapur saat iklan TV muncul.
+
+Di sinilah ide brilian itu muncul, begitu terang benderang hingga saya hampir menjatuhkan alpukat yang sedang saya siapkan (noda hijaunya kini menjadi semacam peta abstrak di dinding dapur). Bagaimana jika... bagaimana jika blender tidak harus diam? Bagaimana jika blender bisa *bergerak* bersama saya? Bagaimana jika saya bisa membuat jus sambil, misalnya, memeriksa email di ruang kerja, atau menyirami tanaman kaktus di teras (yang entah kenapa selalu terlihat haus)? Pikiran ini begitu revolusioner sehingga saya merasa perlu duduk, yang untungnya bisa saya lakukan dengan cepat berkat kursi beroda saya. Kursi itu, omong-omong, baru saja saya tingkatkan. Roda plastiknya yang membosankan telah saya ganti dengan roda skateboard bekas berwarna oranye menyala. Lebih cepat, lebih gaya, meskipun sedikit lebih sulit dikendalikan di tikungan tajam dekat rak buku.
+
+## Proyek Megalomania Domestik Dimulai
+
+Proyek "Blender Bergerak" atau "Jus Mobilitas Tinggi," begitu saya menamakannya dalam buku catatan saya (di halaman setelah diagram cara melipat seprai pas tanpa mengumpat), dimulai dengan antusiasme seorang ilmuwan gila yang baru saja menemukan cara mengubah timah menjadi keju cheddar. Langkah pertama adalah memasang Kilat Halus 3000 ke kursi beroda. Ini ternyata lebih rumit dari yang saya bayangkan. Lakban tidak cukup kuat (blender terlepas saat saya mencoba meluncur mundur dan hampir mengenai koleksi porselen warisan nenek buyut saya, yang mungkin akan lebih berterima kasih jika pecah saja). Tali rafia juga gagal total.
+
+Akhirnya, setelah berkonsultasi dengan manual perakitan rak sepatu yang membingungkan dan beberapa video tutorial online tentang "cara mengikat apa saja ke apa saja dengan aman," saya berhasil menciptakan konstruksi mengerikan yang melibatkan klem logam, beberapa baut panjang, dan sejumlah besar doa. Blender itu kini bertengger gagah di sandaran lengan kursi, kabelnya menjuntai seperti ekor robot yang sedih. Tentu, penampilannya agak... aneh. Bu Rumi dari seberang jalan, yang tampaknya memiliki kemampuan paranormal untuk mengetahui kapan saja saya melakukan sesuatu yang tidak biasa, menatap dari balik tirai jendelanya dengan ekspresi campuran antara ngeri dan penasaran, seolah saya sedang mencoba mengajarkan kucingnya berbahasa Prancis.
+
+"Untuk efisiensi, Bu Rumi!" seru saya, mencoba terdengar normal sambil menyeimbangkan kabel blender agar tidak tersangkut roda oranye. "Revolusi jus pagi!"
+
+Bu Rumi hanya mengangguk pelan, lalu cepat-cepat menutup tirainya. Mungkin dia sedang mencatat untuk laporan RT bulanan.
+
+Uji coba pertama adalah bencana kecil. Saya memutuskan membuat jus wortel sambil meluncur dari dapur ke ruang tamu. Ternyata, getaran blender, bahkan pada kecepatan rendah, membuat kursi beroda saya bergerak tak menentu seperti kepiting mabuk. Saya menabrak meja kopi, menjatuhkan tumpukan majalah *Tips Berkebun Praktis* (ironis, saya tahu), dan jus wortel berwarna oranye cerah menyemprot ke potret leluhur saya yang berwajah masam. Beliau tampak semakin masam sekarang, dengan percikan oranye di kumisnya.
+
+Namun, saya tidak putus asa. Kegagalan hanyalah keberhasilan yang tertunda, atau setidaknya itulah yang saya katakan pada diri sendiri sambil membersihkan jus dari bingkai foto. Saya perlu stabilitas lebih. Dan mungkin, sedikit *dorongan*. Di sinilah saya teringat fitur Kilat Halus 3000 yang jarang saya gunakan: tombol 'Turbo Boost'. Tombol merah menggoda yang, menurut manual, "hanya untuk penghancuran bahan paling keras atau jika Anda sedang terburu-buru menuju kiamat." Saya tidak pernah berani menekannya. Suaranya saja sudah terdengar seperti pesawat jet sedang lepas landas di dalam kaleng biskuit.
+
+## Perlombaan Rahasia Para Tetangga
+
+Anda mungkin berpikir, seperti Bu Rumi atau Pak Sastro (pensiunan insinyur sebelah rumah yang selalu melihat proyek saya dengan tatapan "itu-tidak-akan-berakhir-baik"), bahwa tujuan saya murni untuk efisiensi jus pagi. Ah, betapa naifnya! Di sinilah letak kejeniusan (atau kegilaan, tergantung sudut pandang) rencana saya. Anda lihat, di kompleks perumahan kami, "Griya Tentrem Asri Selamanya" (nama yang sangat tidak akurat), ada sebuah tradisi rahasia yang diadakan setahun sekali: Lomba Balap Kursi Kantor Modifikasi Antar-RT.
+
+Ini bukan acara resmi, tentu saja. Tidak ada sponsor, tidak ada liputan media, hanya sekelompok orang dewasa yang seharusnya lebih tahu, mempertaruhkan harga diri (dan kadang-kadang tulang kering) demi hadiah utama: voucher belanja buah-buahan senilai satu juta rupiah di toko buah lokal. Sebuah hadiah yang sangat menggiurkan bagi seseorang yang bercita-cita merevolusi dunia jus seperti saya.
+
+Tahun lalu, saya kalah telak. Kursi standar saya tidak ada apa-apanya dibandingkan kursi Pak Tono dari RT sebelah yang memasang kipas angin bertenaga aki di belakangnya. Tahun ini, saya punya senjata rahasia. Blender Kilat Halus 3000 bukan hanya untuk membuat jus saat balapan (meskipun itu akan menjadi sentuhan gaya yang bagus), tapi sebagai *pendorong*! Saya berteori bahwa getaran dahsyat dari mode 'Turbo Boost', disalurkan melalui kerangka kursi dan roda skateboard super cepat, akan memberikan dorongan kuantum yang diperlukan untuk melesat melewati lawan-lawan saya. Ini fisika, mungkin. Atau mungkin hanya harapan putus asa.
+
+## Hari Perlombaan: Jus, Getaran, dan Gravitasi
+
+Hari H tiba. Garis start adalah ujung jalan buntu kompleks kami. Suasananya tegang, penuh dengan bau pelumas WD-40 dan ambisi yang dipertanyakan. Ada kursi dengan payung pantai sebagai layar darurat, kursi dengan klakson truk, bahkan kursi yang ditarik oleh dua anjing beagle yang tampak bingung. Dan kemudian ada saya, Barnaby Pringgodigdo, di atas mahakarya saya: kursi beroda oranye dengan blender Kilat Halus 3000 yang siap tempur, berisi campuran buah naga dan pisang untuk aerodinamika (dan camilan).
+
+Bendera start (saputangan kotak-kotak milik Pak RT) diayunkan! Kami meluncur! Awalnya berjalan mulus. Roda skateboard saya memberikan keunggulan di trek lurus. Saya melewati kursi berpayung pantai dengan mudah. Klakson truk Pak Tono meraung di belakang saya. Saatnya mengeluarkan senjata pamungkas.
+
+Dengan gemetar, jari saya mendekati tombol merah 'Turbo Boost'. Ini dia. Momen kebenaran. Saya menekannya.
+
+Apa yang terjadi selanjutnya agak kabur, sebagian karena getaran hebat yang membuat pandangan saya berlipat ganda, sebagian lagi karena awan ungu pekat yang tiba-tiba menyelimuti segalanya. Kilat Halus 3000 tidak mendorong kursi saya maju. Oh, tidak. Ia melakukan sesuatu yang jauh lebih spektakuler. Ia bergetar dengan kekuatan seribu gempa bumi lokal, mengubah campuran buah naga dan pisang menjadi proyektil ungu supersonik yang melesat ke segala arah. Konstruksi klem dan baut saya menyerah dalam sekejap. Blender itu sendiri, masih mengaum dalam mode turbo, terbang ke udara seperti roket kecil yang marah sebelum mendarat dengan bunyi 'gedebuk' di taman bunga Bu Rumi.
+
+Dan saya? Saya terlempar dari kursi dengan gaya yang tidak anggun sama sekali, melakukan salto setengah jadi di udara sebelum mendarat—dengan lembut, syukurlah—di tumpukan kompos Pak Sastro yang baru dibalik. Setidaknya saya mendarat di sesuatu yang organik.
+
+Perlombaan dimenangkan oleh kursi yang ditarik anjing beagle (anjing-anjing itu tampaknya lebih termotivasi oleh bau kompos daripada pemiliknya). Kompleks perumahan kami kini memiliki corak baru berwarna ungu buah naga. Dan saya, Barnaby Pringgodigdo, terbaring di tumpukan daun busuk, berbau seperti pupuk dan kegagalan, namun anehnya, tidak terlalu kecewa.
+
+Eksperimen ini mungkin gagal total dalam standar konvensional. Tapi apakah saya belajar sesuatu? Tentu saja. Saya belajar bahwa mode 'Turbo Boost' pada blender sebaiknya tidak dianggap enteng, bahwa roda skateboard tidak dirancang untuk menahan getaran sonik, dan bahwa kompos bisa jadi tempat pendaratan yang mengejutkan nyaman. Yang terpenting, saya sudah punya ide baru. Bagaimana jika saya memasang pemanggang roti di sepatu roda? Potensi efisiensi sarapan sambil bepergian sungguh tak terbatas! Bu Rumi sebaiknya mulai memperkuat tirai jendelanya.
+
+---
+**Illustration:** "A middle-aged man wearing a ridiculously oversized helmet is mid-air, having been flung backwards from an office chair equipped with bright orange skateboard wheels. A kitchen blender attached to the chair with clamps has exploded, spraying purple goo (dragon fruit smoothie) everywhere, coating nearby houses and a startled cat in vibrant purple. The man has a look of bewildered surprise on his face as he's about to land in a large compost heap. The overall style should be comical and chaotic, slightly cartoonish."

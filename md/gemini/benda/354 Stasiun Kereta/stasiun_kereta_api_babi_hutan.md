@@ -1,0 +1,50 @@
+# Peron Tiga Setengah dan Urusan Perbabian
+
+## Pagi yang Biasa Saja, Jika Biasa Berarti Kacau Balau
+
+Stasiun Kereta Api Sentral Megapolitan Raya adalah sebuah mahakarya arsitektur yang dirancang oleh seseorang yang tampaknya sangat membenci garis lurus dan konsep efisiensi. Pagi itu, seperti pagi-pagi lainnya, stasiun berdengung dengan simfoni kekacauan yang teratur: derap sepatu terburu-buru, pengumuman dari pengeras suara yang kualitasnya setara kaleng kerupuk dilempar ke sumur, dan aroma samar kopi basi bercampur keputusasaan penumpang yang keretanya lagi-lagi tertunda entah karena alasan kosmik apa.
+
+Di tengah pusaran aktivitas ini, duduklah Pak Bejo di balik meja informasi yang kokoh, sebuah benteng pertahanan terakhir melawan gelombang pertanyaan absurd dari publik. Pak Bejo adalah veteran. Bukan veteran perang, tentu saja, melainkan veteran menghadapi pertanyaan seperti "Apakah kereta ke utara juga berhenti di selatan?" atau "Bisakah saya membawa kuda poni saya ke gerbong restorasi?". Wajahnya memancarkan ketenangan seseorang yang telah menerima bahwa alam semesta ini pada dasarnya adalah lelucon raksasa yang ditulis dengan buruk.
+
+Pagi itu dimulai dengan sebuah pengumuman yang sangat khas Stasiun Sentral: "Perhatian kepada seluruh penumpang. Diharapkan waspada terhadap... *kreeesekkk*... barang bawaan dan potensi gangguan fauna... *ngiiik*... di sekitar Peron Tiga... *krekkk*... Setengah. Terima kasih atas... *suara orang batuk*... ketidaknyamanan Anda."
+
+Sebagian besar penumpang mengabaikan pengumuman itu, menganggapnya sebagai bagian dari *white noise* stasiun yang biasa, seperti suara roda koper di lantai atau keluhan tentang harga teh botol yang tidak masuk akal. Gangguan fauna? Mungkin maksudnya tikus sebesar kucing yang kadang terlihat wara-wiri, atau merpati yang punya dendam pribadi terhadap patung pendiri stasiun. Tidak ada yang luar biasa.
+
+## Kedatangan Tamu yang Tidak Sepenuhnya Diharapkan, Tapi Tetap Datang
+
+Kesalahan asumsi adalah fondasi dari banyak komedi dan tragedi dalam sejarah manusia. Dan pagi itu, asumsi bahwa "gangguan fauna" hanyalah hiperbola birokratis terbukti salah secara spektakuler.
+
+Tepat ketika kereta ekspres tujuan Entah Berantah dijadwalkan berangkat (meskipun 'jadwal' di stasiun ini lebih bersifat saran daripada kepastian), sesosok makhluk muncul dari arah terowongan servis yang seharusnya hanya bisa dibuka dengan kunci khusus dan tiga lapis persetujuan tertulis. Sosok itu berbulu kasar, berwarna cokelat tanah, memiliki moncong panjang yang tampak sibuk mengendus udara, dan berjalan dengan determinasi seekor salesman asuransi yang mengejar target akhir bulan. Itu adalah seekor babi hutan. Bukan anak babi hutan yang imut, melainkan spesimen dewasa yang cukup besar untuk membuat pengendara motor berpikir dua kali sebelum menyalip.
+
+Babi hutan itu, yang untuk keperluan narasi kita sebut saja Baskoro (meskipun dia sendiri mungkin tidak setuju dengan nama itu), tidak terlihat panik atau tersesat. Sebaliknya, dia berjalan dengan tenang ke tengah Peron Tiga Setengah, berhenti sejenak di depan papan jadwal elektronik yang menampilkan serangkaian pesan error yang membingungkan, lalu mulai mengendus-endus tiang penyangga peron seolah sedang membaca ulasan arsitektur.
+
+Reaksi pertama datang dari Ibu Ratna, seorang wanita paruh baya yang tas tangannya lebih besar dari seekor anjing ukuran sedang dan tingkat kecemasannya bisa menyalakan sebuah kota kecil. "Ya Tuhaaan! Seekor babi! Di sini? Bagaimana ini bisa terjadi? Keretaku berangkat lima menit lagi! Bagaimana kalau dia menyeruduk keretanya? Atau lebih buruk, menyeruduk antrean tiketku?" Kepanikannya, seperti biasa, lebih terfokus pada jadwal pribadinya daripada potensi bahaya fisik dari mamalia liar seberat seratus kilogram.
+
+Beberapa penumpang lain mulai memperhatikan, mengeluarkan ponsel untuk merekam (tentu saja), sementara yang lain hanya bergeser sedikit, seolah memberi ruang bagi babi hutan itu untuk melakukan apa pun yang ingin dilakukannya, asalkan tidak menghalangi jalan mereka menuju gerbong ber-AC.
+
+## Birokrasi, Prioritas, dan Seekor Mamalia Artiodactyla
+
+Kabar tentang Baskoro akhirnya sampai ke telinga Pak Bejo melalui serangkaian komunikasi yang melibatkan teriakan panik, pesan radio yang terputus-putus, dan seorang petugas kebersihan yang berlari tergopoh-gopoh sambil memegang pel sebagai senjata darurat.
+
+Reaksi pertama Pak Bejo adalah meraih sebuah formulir. Bukan formulir darurat, melainkan "Formulir Laporan Penampakan Fauna Non-Domestik di Area Terbatas Stasiun – Lampiran C, Bagian 7: Mamalia Berkuku Genap". Formulir ini terdiri dari lima lembar karbon, menanyakan hal-hal krusial seperti "Perkiraan berat fauna (dalam kg, jika tidak memungkinkan, gunakan perbandingan dengan objek stasiun, misal: 'sebesar dua tempat sampah standar')", "Warna bulu (gunakan palet warna RAL jika memungkinkan)", dan "Apakah fauna menunjukkan intensi membeli tiket?".
+
+Sementara Pak Bejo dengan tekun mengisi formulir ("Intensi membeli tiket: Tidak teramati, namun menunjukkan ketertarikan pada papan jadwal."), Baskoro memutuskan untuk melanjutkan turnya. Dia berjalan santai melewati antrean panjang di depan toilet (yang, ironisnya, sedang rusak), mengabaikan teriakan Ibu Ratna ("Jangan dekat-dekat tasku, bulumu bisa bikin alergi!"), dan berhenti di depan sebuah poster iklan besar yang mempromosikan liburan ke pegunungan dengan gambar hutan lebat. Baskoro menatap poster itu cukup lama, seolah sedang bernostalgia atau mungkin mengevaluasi kualitas desain grafisnya.
+
+Petugas keamanan stasiun akhirnya tiba, dipimpin oleh seorang komandan berperut buncit yang tampak lebih mengkhawatirkan noda kopi di seragamnya daripada seekor babi hutan. Rencana penangkapan mereka melibatkan banyak teriakan, gestur tangan yang membingungkan, dan upaya mengepung Baskoro dengan barikade darurat yang terbuat dari tempat sampah dan papan pengumuman yang roboh. Baskoro, melihat keributan itu, hanya mendengus pelan – suara yang bisa diartikan sebagai "Amatir" – lalu dengan gesit menyelinap melalui celah di antara dua petugas yang sedang berdebat tentang siapa yang seharusnya memegang jaring.
+
+Di tengah kekacauan itu, Pak Bejo tiba-tiba teringat sesuatu. Bukan solusi brilian, melainkan peraturan stasiun nomor 347/B/SK/2011 tentang "Pengangkutan Hewan Khusus". Peraturan itu menyatakan bahwa hewan tertentu, termasuk *Sus scrofa* (babi hutan), secara teknis diizinkan naik kereta kelas ekonomi *jika dan hanya jika* hewan tersebut dapat menunjukkan "Sertifikat Kelayakan Perjalanan Antarkota untuk Spesies Liar" yang ditandatangani oleh tiga dokter hewan berbeda dan kepala dinas kehutanan setempat, serta bersedia duduk di kursi yang telah dimodifikasi khusus (biaya modifikasi ditanggung penumpang/hewan). Pak Bejo sempat berpikir untuk menanyakan sertifikat itu pada Baskoro, tapi kemudian menyadari absurditasnya bahkan menurut standar Stasiun Sentral.
+
+## Resolusi yang Tidak Benar-Benar Menyelesaikan Apa Pun
+
+Klimaks dari drama perbabian ini tidak datang dari aksi heroik atau strategi penangkapan yang cerdas. Itu datang ketika Baskoro, setelah bosan dengan keributan manusia, memutuskan untuk berjalan kembali ke arah terowongan servis tempat dia pertama kali muncul. Seolah-olah dia hanya mampir sebentar untuk melihat-lihat atau mungkin memastikan keretanya memang tidak ada di jadwal.
+
+Namun, tepat sebelum dia menghilang, Pak Bejo, didorong oleh insting birokratis yang mendarah daging untuk "menyelesaikan" insiden sesuai prosedur, melakukan sesuatu yang mengejutkan. Dia meraih sebuah jaring kupu-kupu raksasa yang entah kenapa selalu tersimpan di bawah mejanya (konon untuk menangani "serangga berukuran tidak lazim" yang kadang muncul dari ventilasi). Dengan satu ayunan canggung, jaring itu melayang dan – lebih karena keberuntungan daripada keahlian – tersangkut di salah satu gading Baskoro.
+
+Baskoro berhenti. Dia menoleh ke Pak Bejo dengan tatapan yang sulit diartikan. Mungkin kesal, mungkin bingung, mungkin hanya mempertimbangkan apakah jaring ini bisa dimakan. Setelah beberapa detik yang menegangkan, dia hanya mendengus lagi, melepaskan diri dari jaring dengan mudah, dan menghilang ke dalam kegelapan terowongan.
+
+Insiden itu berakhir begitu saja. Pak Bejo kembali ke mejanya, kini harus mengisi "Formulir Penggunaan Alat Penangkapan Fauna Tipe Jaring – Insiden 3B" dan "Laporan Kehilangan Kontak Visual dengan Fauna Non-Domestik Pasca-Intervensi". Ibu Ratna akhirnya berhasil naik keretanya, masih mengomel tentang kemungkinan kutu babi di gerbongnya. Para penumpang lain kembali ke rutinitas mereka, cerita tentang babi hutan di stasiun akan menjadi anekdot aneh untuk diceritakan saat makan malam.
+
+Stasiun Kereta Api Sentral Megapolitan Raya kembali normal. Atau setidaknya, senormal mungkin bagi tempat di mana seekor babi hutan bisa muncul di peron tanpa alasan yang jelas, dan reaksi utamanya adalah mengisi formulir. Mungkin Baskoro hanya ingin merasakan sensasi hiruk pikuk kota. Mungkin dia punya urusan penting. Atau mungkin, seperti banyak hal lain di stasiun itu, kehadirannya adalah bagian dari lelucon kosmik yang hanya dimengerti oleh alam semesta itu sendiri. Dan Pak Bejo? Dia sudah siap dengan formulir berikutnya. Selalu.
+
+---
+**Illustration:** "A chaotic train station platform scene in a slightly absurd, whimsical style. In the center, a large, bored-looking wild boar (Baskoro) calmly sniffs a confusing electronic schedule board. Around him, a flustered middle-aged woman (Ibu Ratna) clutches a large handbag protectively, a weary station attendant (Pak Bejo) meticulously fills out a ridiculously long form at an information desk, and other passengers react with a mixture of mild panic, indifference, and filming with phones. The station architecture looks overly complicated and slightly dilapidated. Use a Douglas Adams-esque visual humor."

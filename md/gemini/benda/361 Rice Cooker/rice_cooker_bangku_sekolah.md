@@ -1,0 +1,38 @@
+# Peraturan Bangku Bernomor Tiga Belas Kanan
+
+### Tentang Ketidaknyamanan Sebuah Furnitur Sekolah
+
+Bangku Sekolah Nomor Tiga Belas Kanan di Kelas 7B SMP Negeri Subur Makmur Selalu bukanlah bangku biasa. Tentu saja, secara fisik, ia tampak seperti bangku-bangku lain: kayu lapuk berwarna cokelat kusam, kaki besi yang sedikit goyah, dan permukaan yang dihiasi ukiran-ukiran abstrak hasil kreativitas siswa lintas generasi (termasuk satu deklarasi cinta yang sangat spesifik kepada "Agnes Monica" yang entah mengapa ditulis pada tahun 1987). Namun, Bangku Tiga Belas Kanan memiliki reputasi. Sebuah reputasi yang aneh, sedikit lengket, dan berbau samar seperti nasi yang baru matang.
+
+Masalahnya dimulai sekitar tiga bulan lalu, ketika Budi Hartono, seorang siswa yang terkenal karena kemampuannya tidur dengan mata terbuka selama pelajaran Sejarah, melaporkan sensasi hangat yang tidak wajar pada bagian belakang celananya setelah duduk di bangku tersebut selama dua jam pelajaran berturut-turut. Awalnya, laporan itu diabaikan, dianggap sebagai efek samping dari konsumsi keripik kentang rasa barbekyu pedas level 10 yang berlebihan saat istirahat. Namun, laporan serupa mulai bermunculan dari siswa-siswa lain yang secara acak mendapat giliran duduk di Tiga Belas Kanan. Keluhan berkisar dari "rasa hangat yang nyaman" hingga "seperti ada kompor listrik mini yang menyala di bawah saya".
+
+Situasi memuncak ketika seorang siswi bernama Ratna menemukan sebutir nasi yang menempel sempurna di rok seragamnya sepulang sekolah. Ini bukan nasi biasa. Menurut analisis sementara Pak Bejo, penjaga sekolah yang merangkap sebagai ahli forensik amatir (berbekal pengalaman menonton serial detektif di televisi), butiran nasi itu memiliki tingkat kematangan yang "mencurigakan konsisten" dan "kelembutan yang melampaui standar kantin".
+
+### Penyelidikan Unit Penanak Nasi Misterius
+
+Kepala Sekolah, Bapak Drs. Ignatius Pangaribuan, M.Pd. (gelar M.Pd. yang selalu beliau tekankan artinya "Masih Punya Duit"), adalah seorang pria yang percaya pada prosedur. Menghadapi fenomena bangku hangat dan nasi liar, beliau membentuk "Tim Investigasi Insiden Termal dan Karbohidrat Tak Terjelaskan Kelas 7B", disingkat TIITKTTK7B. Tim ini terdiri dari: beliau sendiri (sebagai ketua, pengawas, dan pemegang kunci ruang guru), Bu Siti (guru Fisika yang curiga ada hubungannya dengan hukum termodinamika kedua, meskipun beliau tidak yakin bagaimana), dan Pak Bejo (sebagai konsultan lapangan dan saksi ahli butiran nasi).
+
+Petunjuk pertama muncul secara tidak terduga. Saat melakukan inspeksi mendalam di kolong bangku (yang melibatkan senter pinjaman dan kacamata baca Pak Ignatius), Pak Bejo menemukan sebuah benda asing: sebuah buku manual untuk *rice cooker* merek "NasiRaja 3000". Buku manual itu tampak usang, halamannya sedikit lengket, dan memiliki catatan tulisan tangan di margin halaman 12 yang berbunyi: "Mode 'Hangat Maksimal' jangan diaktifkan lebih dari 3 jam jika tidak ingin ada efek samping pada serat tekstil."
+
+Penemuan ini menimbulkan kehebohan. Teori pun berkembang liar. Apakah ada siswa iseng yang diam-diam memasang elemen pemanas *rice cooker* di bawah bangku? Apakah ini sabotase dari sekolah saingan yang iri dengan prestasi tim sepak bola SMP Subur Makmur Selalu (yang notabene selalu kalah di pertandingan pertama)? Bu Siti bahkan sempat mengusulkan teori medan kuantum yang terdistorsi oleh keinginan kolektif siswa akan nasi hangat saat jam pelajaran Matematika.
+
+Pak Ignatius, dengan pragmatismenya yang khas, memerintahkan pemeriksaan menyeluruh terhadap semua *rice cooker* di lingkungan sekolah. Hasilnya nihil. Tidak ada *rice cooker* yang hilang dari kantin, ruang guru, atau bahkan rumah dinas Pak Bejo. Misteri semakin dalam, seperti panci presto yang ditinggal terlalu lama di atas api kecil.
+
+### Sebuah Peraturan yang Terlupakan
+
+Saat TIITKTTK7B hampir menemui jalan buntu, secercah harapan muncul dari sumber yang paling tidak terduga: arsip sekolah. Bu Retno, petugas administrasi yang memiliki ingatan fotografis untuk nomor surat dan tanggal rapat komite (tetapi sering lupa di mana meletakkan kacamatanya), sedang merapikan gudang arsip ketika menemukan sebuah map berdebu berjudul "Peraturan Tambahan Fasilitas Kelas Darurat - Revisi 1978".
+
+Di dalam map itu, terselip selembar memo yang diketik dengan mesin tik manual, ditandatangani oleh kepala sekolah periode tersebut, seorang pria eksentrik bernama Profesor Soemardi (yang menurut legenda pernah mencoba mengajar Geografi menggunakan peta yang digambar di punggung kura-kura peliharaannya). Memo tersebut, tertanggal 1 April 1978, berisi instruksi yang sangat spesifik:
+
+"Menindaklanjuti potensi krisis pangan akibat serangan hama wereng coklat dan kemungkinan invasi alien (sebagaimana diprediksi oleh Majalah Misteri edisi Maret 1978), maka setiap bangku bernomor ganjil di sisi kanan ruang kelas lantai dua WAJIB dilengkapi dengan fungsi penghangat darurat terintegrasi, setara dengan kemampuan menghangatkan nasi *rice cooker* standar. Fungsi ini diaktifkan secara otomatis ketika suhu ruangan turun di bawah 18°C DAN terdeteksi beban statis lebih dari 40kg selama minimal 90 menit. Deaktivasi manual dapat dilakukan dengan menekan kombinasi tombol rahasia yang terletak di bawah sambungan kaki kiri depan (lihat diagram terlampir - *Diagram hilang*)."
+
+Memo itu menjelaskan segalanya. Bangku Tiga Belas Kanan tidak rusak. Ia hanya menjalankan fungsi darurat yang telah dilupakan selama puluhan tahun, mungkin terpicu oleh kombinasi AC kelas yang terlalu dingin dan kebiasaan Budi Hartono duduk diam dalam waktu lama. Buku manual *rice cooker* yang ditemukan Pak Bejo? Kemungkinan besar milik Profesor Soemardi yang tertinggal saat inspeksi atau sekadar referensi teknis.
+
+### Resolusi yang Hangat dan Sedikit Lengket
+
+Pak Ignatius merasa lega sekaligus bingung. Di satu sisi, misteri terpecahkan. Di sisi lain, ia kini memiliki bangku sekolah yang berfungsi ganda sebagai penghangat nasi darurat era Perang Dingin (atau invasi alien). Setelah rapat darurat TIITKTTK7B (yang kini terasa agak berlebihan), diputuskan solusi paling praktis adalah menempelkan stiker peringatan di Bangku Tiga Belas Kanan: "PERHATIAN: Dapat Menimbulkan Sensasi Hangat. Tidak Dianjurkan untuk Tidur Siang. Risiko Nasi Menempel Tanggung Jawab Pribadi."
+
+Bangku Tiga Belas Kanan tetap menjadi bagian dari Kelas 7B, kini dengan status selebritas lokal. Beberapa siswa justru berebut ingin duduk di sana saat cuaca dingin, menganggapnya sebagai fasilitas mewah. Budi Hartono bahkan mengklaim nilai Sejarahnya membaik karena "kehangatan bangku meningkatkan aliran darah ke otak", meskipun Bu Siti meragukan validitas ilmiah klaim tersebut. Kehidupan di SMP Subur Makmur Selalu kembali normal, atau setidaknya, senormal mungkin di sebuah sekolah di mana bangku bisa berfungsi sebagai *rice cooker* darurat yang terlupakan. Dan sesekali, jika angin bertiup dari arah yang tepat, masih tercium aroma samar nasi hangat dari jendela Kelas 7B.
+
+---
+**Illustration:** "A comical scene inside a dusty school archive room. A meticulous school administrator wearing thick glasses stares in disbelief at an old, typewritten memo titled 'Emergency Classroom Facility Regulations - 1978'. Behind her, shadowy outlines of rice cookers and vague alien figures are faintly visible amongst the stacks of files. A single, perfectly cooked grain of rice rests on top of the memo."

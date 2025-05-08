@@ -1,0 +1,42 @@
+# Ode Untuk Serat Kapas dan Kawat Bengkok
+
+## Tentang Handuk yang Lebih dari Sekadar Handuk
+
+Budi Pekerti bukanlah orang yang rumit. Ambisinya dalam hidup tidak melibatkan penaklukan galaksi atau penemuan obat awet muda; ia hanya mendambakan tiga hal: secangkir kopi tubruk yang pas di pagi hari, tagihan listrik yang tidak membuatnya ingin mempertanyakan pilihan hidupnya, dan handuk mandi berwarna *beige* miliknya tetap dalam kondisi prima. Handuk itu, oh, handuk itu. Bukan sembarang handuk. Itu adalah mahakarya tenun kapas Mesir Giza 88, dengan tingkat penyerapan yang, menurut brosur penjualannya (yang Budi simpan rapi di laci khusus), mampu mengeringkan seekor paus kecil dalam waktu kurang dari tujuh detik. Budi belum pernah mengujinya pada paus, tentu saja, karena apartemennya di lantai 12 tidak memiliki fasilitas penampungan mamalia laut, tapi ia percaya brosur itu sepenuh hati. Handuk *beige* itu adalah puncak peradaban tekstil, jangkar kestabilan dalam lautan kekacauan kehidupan urban.
+
+Ritual mandi Budi adalah sebuah simfoni presisi. Air dengan suhu tepat 38.7 derajat Celcius, sabun dengan aroma cendana yang menenangkan (bukan pinus, pinus terlalu agresif), dan diakhiri dengan pelukan lembut sang handuk *beige* legendaris. Setelah itu, handuk akan digantung dengan cermat di palang khusus, memastikan setiap seratnya mendapat sirkulasi udara optimal. Lalu, Budi akan menuju lemarinya, sebuah kuil keteraturan di mana kemeja-kemejanya tergantung rapi, dipisahkan berdasarkan gradasi warna dan hari penggunaan, masing-masing di atas gantungan baju kayu cedar yang identik. Hidup Budi adalah tentang keteraturan ini.
+
+## Anomali Kawat di Kuil Pakaian
+
+Semuanya berjalan mulus selama bertahun-tahun, sampai suatu Selasa pagi yang cerah namun penuh firasat buruk. Setelah ritual mandinya yang sakral, Budi membuka lemari untuk mengambil kemeja birunya (Selasa adalah hari biru). Dan di sanalah ia. Menyelinap di antara gantungan kayu cedar yang seragam, sebuah penyusup. Gantungan baju plastik murahan berwarna putih pudar, jenis yang biasanya didapat gratis saat membeli paket deterjen ukuran jumbo. Budi mengerutkan kening. Ia tidak pernah membeli gantungan baju seperti itu. Mungkin terselip dari laundry? Ia mengangkat bahu, membuang penyusup itu ke tempat sampah (setelah memastikan tidak ada mikroorganisme mencurigakan menempel padanya), dan melanjutkan harinya.
+
+Namun, Rabu pagi, setelah ritual mandi yang sama persis, hal itu terjadi lagi. Kali ini dua gantungan baju plastik putih. Kamis, tiga. Jumat, empat. Lemari Budi, benteng keteraturannya, mulai disusupi oleh gerombolan kawat dan plastik murahan ini. Kepanikan mulai merayap di benak Budi, seperti lumut di dinding kamar mandi yang lembap. Ini bukan kebetulan. Ini adalah pola. Pola yang sangat mengganggu.
+
+Budi, sebagai pria yang logis (setidaknya menurut standarnya sendiri), mulai melakukan investigasi. Hipotesis pertama: tetangga sebelah, Pak Suryo, seorang pensiunan guru fisika yang hobi bermain terompet di jam tiga pagi. Mungkin ini bentuk balas dendam terselubung karena Budi pernah mengeluh soal terompetnya? Budi mengintai Pak Suryo selama dua hari penuh, tapi tidak menemukan bukti keterlibatan gantungan baju. Hipotesis kedua: hantu penunggu apartemen. Legenda urban menyebutkan adanya arwah penjahit frustrasi yang gentayangan. Tapi Budi tidak percaya hantu, terutama hantu dengan selera gantungan baju yang buruk.
+
+Investigasinya menemui jalan buntu sampai sebuah ide cemerlang (atau mungkin putus asa) muncul. Apa yang konsisten terjadi sebelum kemunculan gantungan baju itu? Ritual mandinya. Lebih spesifik lagi, penggunaan handuk *beige* keramatnya. Jangan-jangan... tidak, itu terlalu absurd. Tapi Budi sudah kehabisan pilihan rasional.
+
+## Eksperimen Handuk dan Konsekuensi Kawat
+
+Sabtu pagi, Budi melakukan eksperimen terkontrol. Ia mandi seperti biasa, tapi alih-alih menggunakan handuk *beige*, ia memakai handuk biru cadangan (kapas Turki, lumayan, tapi bukan Giza 88). Ia membuka lemari dengan hati berdebar. Tidak ada gantungan baju baru. Aha! Minggu pagi, ia mandi lagi, kali ini kembali menggunakan handuk *beige*. Dan benar saja, lima gantungan baju plastik putih baru menyambutnya dengan seringai bisu dari dalam lemari.
+
+Kesimpulannya jelas, meskipun terdengar seperti plot novel fiksi ilmiah kelas B: Handuk *beige* kesayangannya, entah bagaimana, bertanggung jawab atas invasi gantungan baju di lemarinya. Tapi bagaimana? Apakah handuk itu memiliki portal mini ke dimensi pabrik gantungan baju? Apakah serat kapasnya bereaksi dengan udara membentuk polimer plastik?
+
+Budi memutuskan untuk menggali lebih dalam. Ia memperhatikan gantungan baju itu dengan saksama. Semuanya identik, putih pudar, tanpa merek. Tapi di salah satu gantungan, ia menemukan goresan kecil, nyaris tak terlihat. Dengan kaca pembesar (yang selalu ia siapkan untuk memeriksa kualitas jahitan pakaian), ia melihat logo mungil: "Gantungan Jaya Abadi - Sampel Gratis Untuk Anda!". Di bawahnya ada nomor seri.
+
+Pencerahan datang seperti sambaran petir di siang bolong (yang untungnya tidak terjadi di apartemen Budi). Ia ingat pernah mengisi formulir survei online tentang kebiasaan merapikan lemari beberapa bulan lalu. Salah satu pertanyaan opsional adalah apakah ia bersedia menerima sampel produk inovatif terkait lemari. Budi, yang tergoda iming-iming voucher belanja 5000 rupiah, tentu saja mencentang 'Ya'.
+
+Tapi bagaimana sampel itu bisa muncul begitu saja di lemarinya, dan hanya setelah ia menggunakan handuk *beige*? Budi menatap langit-langit kamar mandinya, lalu ke arah lubang ventilasi di atas lemari pakaiannya. Sebuah teori gila mulai terbentuk.
+
+## Ventilasi, Kelembapan, dan Marketing yang Agresif
+
+Dengan tekad bulat, Budi membongkar penutup ventilasi di atas lemarinya (menggunakan obeng presisi dari set perkakas mininya). Di dalamnya, tersembunyi di antara debu dan sarang laba-laba imajiner, ada sebuah alat kecil yang tampak tidak pada tempatnya. Sebuah dispenser mini, terhubung ke saluran ventilasi utama gedung, dengan tabung berisi tumpukan gantungan baju plastik putih. Di dekatnya ada sensor kecil yang tampak mengarah ke kamar mandi.
+
+Budi berlari ke kamar mandi, membawa handuk *beige* basahnya. Ia mengibaskan handuk itu di dekat sensor. Tidak terjadi apa-apa. Lalu ia teringat brosur handuknya: "Tingkat penyerapan super tinggi, mengunci kelembapan secara optimal". Kuncinya adalah *kelembapan spesifik* yang dihasilkan saat handuk super-menyerap itu digunakan untuk mengeringkan seluruh tubuhnya, menciptakan kondisi udara mikro tertentu di sekitar sensor yang salah pasang itu. Sensor itu, yang seharusnya mendeteksi tingkat karbon monoksida atau sejenisnya, rupanya oleh teknisi gedung yang jenius (atau sangat mengantuk) malah dikalibrasi untuk mendeteksi tingkat kelembapan unik pasca-mandi-dengan-handuk-Giza-88, dan terhubung ke sistem pengiriman sampel otomatis "Gantungan Jaya Abadi" yang entah bagaimana bisa disetujui oleh manajemen gedung. Warna *beige* itu sendiri kemungkinan besar hanya kebetulan kosmik yang kejam.
+
+Setiap kali Budi selesai mandi dengan handuk kesayangannya, sensor itu aktif, mengirim sinyal ke dispenser di ventilasi, dan 'plop', satu gantungan baju meluncur turun ke dalam lemarinya. Semakin sering ia mandi, semakin banyak gantungan baju yang datang. Itu adalah program loyalitas yang paling pasif-agresif dalam sejarah umat manusia.
+
+Budi menatap tumpukan gantungan baju yang kini menggunung di sudut kamarnya. Ia lalu menatap handuk *beige* kesayangannya. Dilema moral terbesar dalam hidupnya kini terbentang: mengorbankan ritual mandi sempurnanya demi lemari yang rapi, atau terus hidup dalam kepungan gantungan baju plastik demi kebahagiaan serat kapas Giza 88. Pilihan yang sulit. Mungkin ia bisa mulai bisnis jual beli gantungan baju bekas?
+
+---
+**Illustration:** "A man in a bathrobe standing in front of an overflowing wardrobe crammed with identical white plastic hangers. He holds a plush beige towel in one hand and stares in horror at a small ventilation grille above the wardrobe, from which another white hanger is comically poking out. The man's expression is a mixture of despair and disbelief. The style is quirky and slightly exaggerated cartoon."

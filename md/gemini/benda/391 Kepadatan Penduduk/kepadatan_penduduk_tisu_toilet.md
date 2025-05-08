@@ -1,0 +1,46 @@
+# Gulungan Terakhir di Kota Terpadat Sejagat
+
+## Epidemi Kertas dan Kepanikan Umum
+
+Megapolis Primordia adalah sebuah kota yang menganggap konsep "ruang pribadi" sebagai mitos urban yang diceritakan orang tua untuk menakut-nakuti anak kecil agar tidak keluar rumah setelah jam sembilan malam. Tingkat kepadatannya begitu ekstrem sehingga bernapas terlalu dalam di ruang publik dianggap sebagai tindakan agresi teritorial. Di tengah simfoni klakson abadi dan gesekan bahu yang tak terhindarkan inilah, sebuah krisis yang benar-benar tak terduga mulai merebak, bukan wabah penyakit atau invasi alien (meskipun keduanya pernah masuk dalam agenda rapat mingguan Dewan Kota), melainkan sesuatu yang jauh lebih fundamental: kelangkaan total dan absolut tisu toilet.
+
+Awalnya, ini hanya desas-desus. Keluhan samar di forum daring tentang gulungan yang tampak lebih tipis, rak supermarket yang agak kosong di bagian perlengkapan kamar mandi. Tapi dalam hitungan jam, desas-desus itu bermetamorfosis menjadi kepanikan skala penuh. Orang-orang terlihat berlarian keluar toko dengan troli penuh tisu, wajah mereka tegang seolah baru saja menjarah artefak suci dari kuil terkutuk. Antrean di depan toko kelontong meliuk-liuk lebih panjang dari ular phyton yang baru saja menelan seekor kerbau. Media, tentu saja, tidak membantu. Tajuk berita utama berteriak tentang "Gulungan Kiamat", "Perang Serat", dan menampilkan gambar-gambar dramatis rak kosong dengan pencahayaan yang membuatnya tampak seperti TKP kejahatan keji.
+
+Teori konspirasi merebak lebih cepat dari jamur di musim hujan. Ada yang menyalahkan sindikat pencuri internasional yang berspesialisasi dalam produk higienis. Ada yang menunjuk jari pada sekte radikal penyembah kebersihan absolut yang menimbun semua pasokan untuk ritual pemurnian massal. Bahkan ada rumor samar tentang hamster raksasa hasil rekayasa genetika yang diam-diam menggerogoti semua stok kertas di gudang-gudang kota. Semua ini, tentu saja, adalah omong kosong belaka, tetapi omong kosong yang sangat menghibur di tengah keputusasaan mencari selembar kertas lembut.
+
+## Seorang Pahlawan yang Tidak Disengaja Bernama Barnaby
+
+Jauh dari hiruk-pikuk jalanan, di salah satu gedung perkantoran abu-abu yang tak terhitung jumlahnya yang menopang langit Primordia, duduklah Barnaby Puddlewick. Barnaby adalah pegawai tingkat menengah di Departemen Regulasi Benda-Benda Sepele (DRBBS), sebuah lembaga pemerintah yang keberadaannya diragukan oleh sebagian besar penduduk kota, termasuk kadang-kadang oleh Barnaby sendiri. Tugas utamanya melibatkan hal-hal seperti memastikan keseragaman warna karet gelang standar pemerintah atau meneliti dampak psikologis penggunaan klip kertas berwarna pada efisiensi birokrasi.
+
+Hari itu, seperti hari-hari lainnya, meja Barnaby dipenuhi tumpukan dokumen yang mengancam akan meluncur dan menelannya hidup-hidup. Di antara laporan analisis ketahanan sobek amplop internal dan proposal standarisasi ketajaman ujung pensil, terselip sebuah memo berjilid tebal dengan judul yang membosankan: "Pembaruan Teknis Mengenai Standarisasi Diameter Inti Gulungan Tisu Nasional (SDIGTN) - Edisi Revisi 4.2b". Barnaby ingat pernah menandatanganinya beberapa bulan lalu, lebih karena refleks birokratis daripada pemahaman isi. Ia lebih tertarik pada noda kopi misterius berbentuk seperti Pulau Madagaskar di halaman sampulnya.
+
+Sementara Barnaby merenungkan geografi noda kopi, telepon di mejanya berdering tanpa henti. Bukan panggilan penting, tentu saja. Hanya kolega dari departemen lain yang panik menanyakan apakah DRBBS punya stok tisu darurat. Barnaby, dengan kesopanan yang dipaksakan, menjawab tidak, sambil diam-diam memeriksa laci mejanya, tempat ia menyimpan satu gulungan cadangan untuk keperluan pribadi (yang sebagian besar melibatkan membersihkan tumpahan teh).
+
+## Komite Darurat dan Kekacauan Birokrasi
+
+Pemerintah Primordia, dalam kebijaksanaannya yang tak terbatas, merespons krisis dengan cara yang paling mereka kuasai: membentuk komite. Lahirlah Komite Darurat Penanganan Krisis Serat Selulosa (KDPKSS), sebuah badan megah yang segera terjebak dalam perdebatan sengit mengenai: a) akronim mana yang lebih menggugah semangat juang, KDPKSS atau KDKPSS; b) apakah rapat harus menyajikan biskuit jahe atau kue keju; dan c) siapa yang bertanggung jawab memesan kopi decaf untuk anggota yang sensitif kafein.
+
+Sementara KDPKSS berdebat, kota semakin terjerumus dalam kekacauan higienis. Orang-orang mulai berimprovisasi. Laporan tentang penggunaan halaman buku telepon (yang ironisnya masih dicetak meskipun tidak ada yang punya telepon rumah), kaus kaki bekas (semoga bukan milik tetangga), dan bahkan lembaran selada sebagai pengganti tisu mulai bermunculan. Seorang seniman avant-garde bahkan mengadakan pameran instalasi yang seluruhnya terbuat dari struk belanja bekas, mengklaimnya sebagai komentar pedih tentang konsumerisme dan kerapuhan peradaban modern (atau mungkin dia hanya kehabisan tisu seperti orang lain).
+
+Di kantor DRBBS, Barnaby mulai merasa sedikit gelisah. Bukan karena penderitaan sesama warga kota, tetapi karena tumpukan memo SDIGTN di mejanya tampak semakin menggunung. Setiap departemen lain tampaknya mengirim salinannya ke DRBBS, mungkin dengan harapan samar bahwa departemen yang namanya mengandung kata "sepele" ini entah bagaimana memiliki solusi ajaib.
+
+## Penemuan yang Mengubah Segalanya (Secara Tidak Sengaja)
+
+Puncak krisis pribadi Barnaby terjadi ketika ia kehabisan Tipe-X. Dalam kepanikan mencari botol cadangan di laci paling bawah yang penuh dengan artefak kantor terlupakan (stapler macet, pulpen tanpa tinta, kalender tahun 1998), tangannya menyentuh salinan asli memo SDIGTN yang pernah ia tandatangani. Iseng, sambil menunggu petugas logistik mengantarkan Tipe-X baru, ia membukanya.
+
+Matanya menyipit membaca jargon teknis yang padat. Lalu, ia sampai pada satu pasal krusial, Pasal 7, Ayat 3b: "Untuk tujuan efisiensi produksi dan standardisasi nasional, terhitung sejak tanggal penetapan, diameter internal inti setiap gulungan tisu toilet yang diproduksi atau didistribusikan di wilayah hukum Megapolis Primordia *harus* berukuran persis 7.43 sentimeter, dengan toleransi nol."
+
+Barnaby mengerjap. 7.43 cm? Dengan toleransi nol? Ia samar-samar ingat standar sebelumnya adalah "sekitar 7.4 cm, plus minus sedikit". Perubahan yang tampak sepele ini, yang ia tandatangani tanpa berpikir sambil melamun tentang makan siang, berarti bahwa 99.9% mesin produksi tisu di seluruh negeri, yang dirancang dengan toleransi wajar, kini macet total. Mereka tidak bisa menghasilkan inti gulungan dengan presisi setingkat laboratorium fisika kuantum. Pabrik berhenti, pasokan terhenti, kepanikan terjadi. Penyebab Gulungan Kiamat bukanlah konspirasi jahat, melainkan kesalahan pembulatan birokratis.
+
+## Solusi Senyap dan Kembalinya Kenormalan
+
+Untuk sesaat, Barnaby membeku. Visi tentang dirinya diseret ke depan massa yang marah sambil membawa spanduk "Gara-gara Dia Kita Pakai Amplas!" melintas di benaknya. Kemudian, insting birokratisnya mengambil alih. Dengan tangan sedikit gemetar, ia mengambil botol Tipe-X yang baru saja tiba. Dengan hati-hati, ia membuka memo SDIGTN asli di arsip pusat (yang untungnya tidak dijaga seketat brankas bank). Ia menemukan Pasal 7, Ayat 3b. Dengan beberapa sapuan cepat, angka "7.43 cm" berubah menjadi "±7.5 cm (lihat lampiran Z)". Lampiran Z, tentu saja, tidak ada.
+
+Ia mengembalikan memo itu ke tempatnya, bersiul pelan seolah tidak terjadi apa-apa. Keesokan harinya, keajaiban terjadi. Laporan mulai masuk tentang pabrik-pabrik tisu yang secara misterius kembali beroperasi. Pasokan mulai mengalir. Rak-rak supermarket terisi kembali. Kepanikan mereda secepat ia datang.
+
+KDPKSS segera mengumumkan kemenangan gemilang atas "para penimbun tak berhati nurani" dan "spekulan pasar gelap". Mereka mengadakan konferensi pers besar-besaran, memberikan penghargaan kepada diri mereka sendiri (medali terbuat dari kertas daur ulang kualitas meragukan), dan membubarkan diri untuk fokus pada krisis berikutnya (kabarnya tentang kelangkaan penjepit jemuran).
+
+Tidak ada yang pernah tahu peran Barnaby Puddlewick dalam menyelamatkan peradaban (atau setidaknya kebersihan bagian bawahnya). Ia kembali ke mejanya di DRBBS, melanjutkan tugas penting menyortir klip kertas berdasarkan tingkat kilapnya, hanya sedikit lebih pucat dari biasanya, dan dengan persediaan Tipe-X yang kini ia jaga seperti harta karun nasional. Kehidupan di Megapolis Primordia kembali normal: padat, bising, dan selalu di ambang krisis sepele berikutnya.
+
+---
+**Illustration:** "A comically dense cityscape of Megapolis Primordia, with buildings squeezed impossibly close together. In the foreground, a nervous-looking bureaucrat, Barnaby Puddlewick, is secretly altering a document labeled 'SDIGTN 7.43cm' with correction fluid while hiding behind a massive pile of paperwork. In the chaotic streets below, tiny figures are seen panicking and fighting over a single, glowing roll of toilet paper under dramatic spotlights."

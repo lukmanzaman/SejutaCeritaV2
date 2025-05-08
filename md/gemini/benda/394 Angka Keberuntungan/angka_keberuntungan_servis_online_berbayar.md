@@ -1,0 +1,58 @@
+# Algoritma Hamster Kosmik
+
+## Sebuah Pengantar tentang Ketidakberuntungan yang Terstruktur
+
+Barnaby Puddlewick adalah tipe pria yang, jika diberi pilihan antara dua antrean kasir, secara naluriah akan memilih yang kemudian mesin kasirnya macet, petugasnya perlu istirahat mendadak, atau pelanggan di depannya memutuskan untuk membayar belanjaan senilai tiga ratus ribu rupiah dengan koin lima puluh perak yang dikumpulkan selama dekade terakhir. Hidupnya adalah simfoni minor kesialan-kesialan kecil, sebuah orkestra ketidakberuntungan yang dimainkan dengan instrumen birokrasi yang membosankan dan harapan yang pupus. Kehilangan pekerjaannya baru-baru ini sebagai penata letak senior untuk brosur "LumutMusnah™: Solusi Definitif Pengikis Hijau Anda" hanyalah crescendo terbaru dalam komposisi muram ini.
+
+Dalam keputusasaan yang hanya bisa dipahami oleh seseorang yang baru saja menjelaskan perbedaan antara *font* Helvetica dan Arial kepada manajer pemasaran yang mengira keduanya sama saja dengan tulisan tangan dokter, Barnaby menjelajahi sudut-sudut tergelap internet. Bukan, bukan *sudut gelap* yang itu, melainkan sudut di mana iklan-iklan yang didesain dengan buruk dan janji-janji muluk berkumpul seperti ngengat di lampu teras yang berkedip-kedip. Di sanalah dia menemukannya: sebuah spanduk digital berwarna jingga menyala yang menyakitkan mata, memproklamirkan, "NumeriFortuna™: Algoritma Keberuntungan Pribadi Anda! Temukan Angka Hoki Anda Hari Ini!"
+
+Dengan skeptisisme yang biasanya ia cadangkan untuk produk pembersih yang mengklaim bisa menghilangkan noda anggur merah dari karpet putih *sekaligus* menyembuhkan kebotakan pola pria, Barnaby mengklik. Situs web NumeriFortuna™ tampak seperti dibangun oleh seseorang yang belajar desain web dari buku panduan tahun 1998 yang ditemukan di tempat sampah. Ada gambar bintang berkelap-kelip dalam format GIF berkualitas rendah, testimonial dari orang-orang dengan nama generik seperti "John S." dan "Jane D." (yang fotonya tampak mencurigakan mirip bintang sinetron telenovela Meksiko era 90-an), dan tombol besar bertuliskan "LANGGANAN SEKARANG UNTUK KEBERUNTUNGAN ABADI!". Biayanya? Jumlah yang tampaknya dipilih secara acak, dibayarkan bulanan, dan dijamin naik "sesuai dengan fluktuasi pasar keberuntungan antarplanet". Logika Barnaby, yang sudah lelah setelah bertahun-tahun berdebat tentang tata letak brosur lumut, menyerah. Dia mendaftar.
+
+## Angka-Angka Aneh dan Interpretasi yang Lebih Aneh
+
+Keesokan paginya, sebuah email tiba di kotak masuk Barnaby. Subjeknya: "AKPH ANDA UNTK HARI INI ADLH:". Isinya, setelah melewati beberapa kesalahan ketik yang monumental dan penggunaan tanda seru yang berlebihan, menyatakan bahwa Angka Keberuntungan Pribadi Harian (AKPH) miliknya adalah 47.3.
+
+Empat puluh tujuh koma tiga.
+
+Barnaby menatap angka itu. Apa artinya? Apakah dia harus melakukan sesuatu 47.3 kali? Membeli 47.3 liter susu? Menunggu bus nomor 47 selama 18 menit (0.3 jam)? Internet, sumber segala kebijaksanaan dan kebingungan, tidak banyak membantu. Forum-forum NumeriFortuna™ (yang entah bagaimana ada) dipenuhi dengan pengguna lain yang sama bingungnya, memperdebatkan apakah angka seperti 1001 berarti keberuntungan seribu kali lipat atau hanya typo untuk 101.
+
+Namun, Barnaby adalah pria yang berkomitmen. Dia telah membayar (cukup banyak) untuk angka ini, dan dia akan menggunakannya. Dia memutuskan interpretasi paling literal: dia akan mencoba melakukan *sesuatu* yang berhubungan dengan 47.3. Dia menghabiskan pagi harinya mencoba memotong roti tawar menjadi 47.3 bagian (hasilnya lebih mirip remah roti daripada irisan), kemudian mencoba berjalan sejauh 4.73 kilometer (ponselnya mati di kilometer ke-3), dan akhirnya mencoba menonton 47.3% dari sebuah film dokumenter tentang sejarah penjepit kertas (dia tertidur).
+
+Hari-hari berikutnya membawa angka-angka yang sama membingungkannya: 8 (dia mencoba makan 8 jenis sereal sarapan berbeda secara bersamaan, yang berakhir dengan sakit perut), 21.00001 (dia mencoba menghitung 21 butir beras ditambah sepersepuluh ribu butir, menyerah, dan memutuskan angka itu mungkin hanya berarti "banyak"), dan 13 (angka yang sangat ia takuti). Pada hari angka 13, dia dengan hati-hati menghindari semua hal yang berbau angka 13: tidak naik lift ke lantai 13 (gedung apartemennya hanya punya 5 lantai), tidak membaca halaman 13 koran (dia malah membaca halaman gosip), dan menolak naik bus nomor 13 yang menuju pusat kota untuk wawancara kerja. Sayangnya, saat menyeberang jalan untuk naik bus nomor 14, dia nyaris terserempet sepeda pengantar pizza dengan kotak besar di belakangnya yang dengan jelas bertuliskan "Pizza Cepat Kilat #13". Barnaby tidak mendapatkan pekerjaan itu. Dia menyimpulkan bukan angka 13 yang sial, tapi *dia* yang gagal 'memanfaatkan vibrasi numeriknya' dengan benar.
+
+Interaksinya dengan dunia luar semakin canggung. Nyonya Periwinkle dari sebelah, seorang wanita dengan tatapan setajam gunting kebunnya dan jadwal menyiram tanaman yang tampaknya sinkron dengan jadwal Barnaby meninggalkan rumah, sering kali memberinya pandangan curiga saat Barnaby terlihat bergumam angka-angka aneh pada dirinya sendiri. "Semuanya baik-baik saja, Nak Barnaby?" tanyanya suatu hari, sambil mengarahkan selang air dengan presisi seorang penembak jitu ke arah pot bunga begonia Barnaby. "Kau tampak sedang mencoba memecahkan kode sandi nuklir dengan kacang polong."
+
+Dukungan pelanggan NumeriFortuna™ juga tidak membantu. Obrolan online mereka tampaknya dijalankan oleh bot bernama 'Kevin' yang hanya bisa memberikan jawaban standar seperti, "Terima kasih telah menghubungi NumeriFortuna™. Angka Anda dihitung menggunakan Algoritma Keberuntungan Kuantum™ kami. Coba pikirkan lebih positif!" atau "Apakah Anda sudah mencoba me-restart keberuntungan Anda?". Ketika Barnaby akhirnya berhasil terhubung dengan 'Konsultan Keberuntungan Manusia', responsnya hanya sedikit lebih baik, biasanya berupa saran samar seperti "Visualisasikan angka tersebut" atau "Mungkin coba kalikan dengan tanggal lahir Anda dan bagi dengan ukuran sepatu ibu Anda?". Sementara itu, tagihan bulanan terus datang, setiap kali sedikit lebih tinggi, dengan catatan kaki yang menjelaskan tentang "biaya penyesuaian kalibrasi konstelasi" atau "pajak keberuntungan lintas dimensi minor".
+
+## Hari Tujuh Koma Tujuh Juta dan Glitch Hamster
+
+Kemudian datanglah hari itu. Email pagi dari NumeriFortuna™ (kali ini dengan subjek yang sedikit lebih benar: "AKPH Spesial Untuk Anda!") mengumumkan angka yang membuat jantung Barnaby berdebar kencang: 7.777.777.
+
+Tujuh juta, tujuh ratus tujuh puluh tujuh ribu, tujuh ratus tujuh puluh tujuh.
+
+Ini dia. Angka pamungkas. Angka yang terasa begitu signifikan, begitu penuh potensi. Ini pasti pertanda. Barnaby merasa gelombang optimisme (sesuatu yang sangat langka baginya, seperti menemukan kaus kaki yang serasi di laci) menyapu dirinya. Dia tahu apa yang harus dilakukan. Dia akan menggunakan sisa tabungannya, uang pesangon dari LumutMusnah™, untuk membeli tiket lotre. Kombinasi angka? Tentu saja, variasi dari 7.777.777. Mungkin tujuh tiket dengan angka tujuh semua, atau tiket dengan nomor seri yang jumlah digitnya tujuh.
+
+Dengan langkah mantap yang tidak seperti biasanya, dia menuju toko kelontong Pak Hardiman di ujung jalan, tempat mesin lotre berdiri seperti kuil harapan bagi mereka yang putus asa. Tepat saat tangannya meraih dompet, ponselnya bergetar. Email lain dari NumeriFortuna™. Subjek: "KOREKSI SUPER PENTING!!!! (Maaf)".
+
+Barnaby membukanya dengan firasat buruk yang familiar. Isinya: "Pelanggan Yth., terjadi sedikit kesalahan teknis pada unit pemrosesan numerik berbasis hewan pengerat kami. AKPH Anda yang sebenarnya untuk hari ini adalah -7 (MINUS TUJUH). Kami mohon maaf atas ketidaknyamanan yang disebabkan oleh hamster kami yang terlalu bersemangat. Sebagai kompensasi, nikmati diskon 0.01% untuk langganan bulan depan."
+
+Minus tujuh.
+
+Otak Barnaby terasa seperti mesin cuci yang diisi batu bata. Minus tujuh? Bagaimana cara 'mengaplikasikan' angka negatif? Apakah dia harus *menghindari* melakukan tujuh hal? Mengembalikan tujuh barang yang sudah dibeli? Berutang pada tujuh orang? Mencoba *tidak* beruntung sebanyak tujuh kali?
+
+Dalam kepanikannya, dia berputar di tempat, menabrak rak pajangan permen karet. Tujuh bungkus permen karet rasa durian tumpah ke lantai. Saat mencoba memungutnya, sikunya menyenggol piramida kaleng soda rasa sarsaparilla. Tujuh kaleng menggelinding, mendesis, dan menyemprotkan isinya ke celana Pak Hardiman yang sedang menata rokok. Kekacauan kecil tercipta, diiringi gerutuan Pak Hardiman dan aroma sarsaparilla yang menyengat.
+
+## Epifani di Tengah Kekacauan Sarsaparilla
+
+Di tengah kekacauan lengket itu, mata Barnaby tertuju pada meja kasir. Pak Hardiman sedang menekan-nekan tombol kalkulator tua berwarna krem dengan layar LCD redup. Dan di sudut kanan atas kalkulator itu... ada stiker kecil berbentuk bintang berkelap-kelip. Logo yang sama persis dengan NumeriFortuna™.
+
+Sebelum Barnaby sempat memproses implikasi mengerikan ini, pintu toko berdenting. Nyonya Periwinkle masuk, membawa keranjang belanja kosong dan ekspresi puas melihat kekacauan itu. "Oh, Barnaby," katanya, nadanya setajam biasanya. "Membuat masalah lagi, ya? Ah, itu kalkulator mainan si Dodo, cucu saya. Dia suka sekali main di toko ini, menekan tombol angka acak lalu iseng mengirim hasilnya ke daftar email yang dia temukan di komputer Pak Hardiman." Dia menunjuk kalkulator itu. "Lihat, dia bahkan menempel stiker bintang kesayangannya."
+
+Dunia Barnaby serasa berputar. Algoritma Keberuntungan Kuantum™? Unit pemrosesan numerik berbasis hewan pengerat? Semuanya... hanya seorang anak kecil bernama Dodo yang menekan tombol acak pada kalkulator mainan? Atau jangan-jangan Nyonya Periwinkle sendiri dalangnya? Atau mungkin hamster itu memang nyata, tapi bekerja paruh waktu untuk Dodo? Kebenarannya terasa sama licinnya dengan lantai toko yang basah oleh sarsaparilla.
+
+Dengan martabat terakhir yang bisa dikerahkannya (yang tidak banyak), Barnaby membantu membersihkan kekacauan. Dia tidak jadi membeli tiket lotre. Dia pulang ke apartemennya, membuka laptopnya, dan memulai proses pembatalan langganan NumeriFortuna™. Proses itu, tentu saja, melibatkan pengisian tujuh belas formulir online yang berbeda, menjawab pertanyaan keamanan yang absurd ("Apa nama hewan peliharaan imajiner masa kecil Anda?"), dan membayar "Biaya Pemrosesan Penghentian Aliran Keberuntungan" yang nominal.
+
+Hidup Barnaby kembali normal, yang berarti kembali membosankan dan sedikit sial. Namun, saat berjalan pulang dari wawancara kerja (kali ini untuk posisi "Penguji Konsistensi Gelembung pada Minuman Bersoda"), dia melihat sebuah mobil parkir dengan plat nomor B 42 XY. Untuk sepersekian detik, nalurinya berteriak untuk mencari makna tersembunyi di angka 42. Lalu, dia menggelengkan kepala, tersenyum tipis—senyum seseorang yang baru saja menyadari bahwa alam semesta mungkin memang kacau, tapi setidaknya tidak menagih biaya langganan bulanan untuk itu—dan terus berjalan.
+
+---
+**Illustration:** "A man resembling a slightly disheveled office worker (Barnaby Puddlewick) staring in bewildered horror at his smartphone screen which displays '-7'. Around him, a small grocery store aisle is in minor chaos with spilled soda cans and chewing gum packets on the floor. In the background, subtly visible on the cashier's counter, is an old toy calculator with a sparkly star sticker. Hovering comically near the phone screen is a tiny, spectral hamster wearing a tiny propeller beanie, looking apologetic."

@@ -1,0 +1,50 @@
+# Hikayat Stabilo dan Kapsul Kebingungan
+
+## Di Mana Warna Bertemu Kekacauan Kimiawi
+
+Budi Prakoso adalah seorang pria yang percaya pada keteraturan. Bukan keteraturan jenis zen yang damai, melainkan jenis keteraturan yang melibatkan kode warna yang rumit, spreadsheet untuk melacak spreadsheet lain, dan keyakinan teguh bahwa kekacauan alam semesta dapat ditaklukkan dengan satu set highlighter berkualitas baik. Kantornya, sebuah kubikel berwarna krem yang menyedihkan di lantai 17 Gedung Menara Kencana Jaya Sentosa (nama yang terdengar jauh lebih megah daripada kenyataannya), adalah kuil bagi efisiensi berwarna neon. Laporan ditandai kuning untuk 'Penting Segera', memo merah muda untuk 'Tindak Lanjuti Nanti (Mungkin)', dan dokumen hijau untuk 'Baca Jika Semua Harapan Sudah Pupus'. Ada juga oranye, biru, dan ungu, masing-masing dengan tingkat urgensi dan kategori emosionalnya sendiri yang hanya Budi yang pahami sepenuhnya.
+
+Hidup Budi berjalan dalam harmoni berkode warna yang nyaris sempurna, sampai dua elemen baru memasuki ekosistemnya yang rapuh: satu set highlighter merek 'Pelangi Ceria' dengan klaim aroma buah (yang lebih mirip pembersih toilet rasa lemon) dan resep kapsul baru dari Dokter Larasati untuk mengatasi 'kecemasan ringan terkait tenggat waktu yang tidak realistis'. Kapsul itu sendiri tampak tidak berbahaya, berwarna putih gading kusam, jenis yang akan Anda lupakan sudah Anda minum lima menit setelah menelannya. Namun, interaksi antara pigmen neon dan senyawa farmasi misterius inilah yang akan mengubah dunia Budi yang teratur menjadi kanvas kekacauan psikedelik.
+
+## Gejala Pertama yang Aneh Tapi Pasti
+
+Semuanya dimulai pada hari Selasa. Budi sedang menandai laporan pengeluaran kuartalan – sebuah dokumen yang biasanya menimbulkan tingkat kecemasan setara dengan menyeberang jalan tol dengan mata tertutup – menggunakan highlighter kuning barunya. Tinta kuning neon meluncur mulus di atas kertas, meninggalkan jejak cerah yang memuaskan. Saat itulah Budi pertama kali merasakannya. Bukan sakit kepala atau mual, melainkan gelombang optimisme yang membingungkan dan tidak pada tempatnya. Tiba-tiba, angka-angka defisit di laporan itu tampak seperti peluang tersembunyi. Kubikel kremnya terasa seperti suite penthouse yang cerah. Bahkan suara dengungan samar dari lampu neon di atas kepalanya terdengar seperti simfoni harapan.
+
+Yang lebih aneh, dunia di sekitarnya mulai kehilangan warna lain. Rekan kerjanya, Pak Joko, yang biasanya mengenakan kemeja biru pudar yang menyedihkan, tampak seperti siluet kuning cerah. Tanaman palsu di sudut ruangan bersinar dengan rona kuning yang intens. Selama sekitar dua puluh menit, Budi hidup dalam dunia monokromatik kuning, merasa sangat bahagia dan produktif secara tidak wajar. Kemudian, efeknya memudar secepat datangnya, meninggalkannya dengan laporan yang setengah ditandai dan perasaan bingung yang samar.
+
+Hari berikutnya, dia menggunakan highlighter merah muda untuk menandai undangan rapat wajib tentang 'Sinergi Lintas Departemen'. Tak lama kemudian, dia mendapati dirinya memiliki keinginan kuat untuk memeluk Pak Satpam di lobi dan memberi tahu Bu Retno dari akunting betapa dia menghargai cara Bu Retno menyusun laporan pajaknya. Dorongan ini, untungnya, berhasil dia tekan, meskipun butuh usaha keras dan pengingat mental bahwa kebijakan perusahaan secara eksplisit melarang 'kontak fisik antusias yang tidak diminta'.
+
+Hijau membuatnya terobsesi dengan berkebun di dalam ruangan, meskipun satu-satunya tanaman yang pernah berhasil dia rawat adalah lumut di cangkir kopinya yang terlupakan. Oranye membuatnya terus-menerus mengidam jeruk Sunkist. Biru memberinya kemampuan sementara untuk memahami jargon hukum yang rumit, tetapi juga membuatnya berbicara seperti pengacara yang terlalu banyak bekerja. Ungu… yah, ungu membuatnya ingin mendengarkan musik new age dan merenungkan makna terdalam dari klip kertas.
+
+## Investigasi Pribadi yang Semakin Absurd
+
+Budi, sebagai penganut logika (yang berkode warna), mencoba menerapkan metode ilmiah pada masalahnya. Dia mencurigai kapsul baru itu. Mungkin efek sampingnya tidak tercantum di brosur kecil yang menyertainya (yang, jujur saja, siapa yang pernah membacanya?). Dia mencoba satu hari tanpa minum kapsul tetapi tetap menggunakan highlighter. Hasilnya: tidak ada efek aneh. Hari berikutnya, dia minum kapsul tetapi bersumpah untuk tidak menyentuh highlighter-nya. Hasilnya: juga tidak ada efek aneh, hanya kecemasan ringan yang biasa tentang tenggat waktu.
+
+Ini membingungkan. Variabelnya tampak saling meniadakan. Dia mulai mengembangkan teori-teori liar. Mungkinkah ada kebocoran gas halus di kantor? Apakah kopi dari mesin otomatis baru itu mengandung zat psikoaktif ringan? Atau mungkin, ini semua hanyalah manifestasi dari stres yang akhirnya meledak dengan cara yang sangat spesifik dan berwarna? Dia bahkan sempat mencurigai Pak Joko sengaja menukar highlighternya dengan prototipe senjata pengendali pikiran berbasis warna dari agen rahasia (teori ini dengan cepat dia buang karena Pak Joko terlalu sibuk mencoba memperbaiki mesin fotokopi untuk terlibat dalam spionase internasional).
+
+Putus asa, dia membuat janji temu dengan Dokter Larasati. Pengalaman itu sendiri merupakan studi kasus dalam komunikasi yang gagal. Budi mencoba menjelaskan gejalanya: "Jadi, Dok, ketika saya menggunakan stabilo kuning, saya merasa sangat optimis, tapi hanya melihat warna kuning. Pink membuat saya ingin memeluk orang asing. Hijau..."
+
+Dokter Larasati, yang tampak lelah setelah menangani rentetan pasien dengan keluhan flu dan sakit punggung, mengangguk dengan ekspresi yang menunjukkan dia lebih tertarik pada pola retakan di langit-langit ruang praktiknya. "Stres, Pak Budi," katanya dengan nada monoton. "Banyak pikiran. Coba kurangi kafein. Mungkin yoga? Saya bisa berikan resep penenang ringan jika perlu."
+
+Budi mencoba menjelaskan bahwa ini bukan sekadar stres, ini adalah *korelasi warna-spesifik*. Dokter Larasati hanya tersenyum tipis. "Tubuh kita bisa bereaksi aneh terhadap stres, Pak Budi. Sangat aneh. Coba saja resep ini." Dia menulis resep lain, kemungkinan besar untuk plasebo atau vitamin. Budi meninggalkan klinik dengan perasaan lebih bingung dan tidak didengarkan daripada sebelumnya.
+
+## Momen Pencerahan di Tengah Keputusasaan Berwarna
+
+Malam itu, Budi duduk di mejanya, dikelilingi oleh laporan yang belum selesai dan koleksi highlighter-nya yang kini tampak mengancam. Dia menelan kapsulnya dengan segelas air, lalu, dalam tindakan pemberontakan kecil terhadap logika, mengambil highlighter biru dan mulai menandai brosur obat yang diberikan Dokter Larasati. Entah karena efek biru yang meningkatkan analisis atau karena kebetulan semata, matanya tertuju pada bagian paling bawah brosur, dicetak dengan huruf yang begitu kecil sehingga nyaris membutuhkan mikroskop elektron untuk membacanya.
+
+Di sana, terselip di antara peringatan tentang kantuk dan interaksi dengan jus grapefruit, ada kalimat: *"Hindari paparan berlebihan terhadap uap dari produk yang mengandung Pigmen Fluoresen seri-X saat mengonsumsi obat ini."*
+
+Jantung Budi berdebar. Dia meraih kemasan highlighter 'Pelangi Ceria'. Di bagian belakang, juga dengan cetakan mikroskopis di bawah daftar bahan kimia yang terdengar berbahaya, tertulis: *"Mengandung Pigmen Fluoresen seri-X untuk kecerahan maksimal. Jangan dihirup secara langsung. Jauhkan dari jangkauan makhluk hidup yang rasional."*
+
+Itu dia. Bukan konspirasi. Bukan penyakit misterius. Hanya interaksi kimiawi yang sangat spesifik dan absurd antara obat generik murah dan highlighter beraroma buah yang terlalu antusias. Uap dari tinta highlighter, ketika terhirup dalam jarak dekat (seperti yang biasa dilakukan Budi saat berkonsentrasi), bereaksi dengan metabolit obat di aliran darahnya, menyebabkan efek neurologis sementara yang anehnya terkait dengan panjang gelombang warna pigmen tersebut. Peringatan itu ada di sana, tersembunyi di depan mata, diabaikan oleh semua orang karena dicetak dengan ukuran font yang dirancang untuk semut.
+
+## Hidup Setelah Wahyu Neon
+
+Penemuan itu tidak serta merta menyelesaikan masalah Budi, tetapi setidaknya memberikan penjelasan. Sekarang dia dihadapkan pada pilihan: berhenti minum obat dan kembali ke kecemasan ringannya, atau berhenti menggunakan highlighter dan menghadapi kekacauan dokumen yang tidak terorganisir.
+
+Setelah pertimbangan matang (yang sebagian besar dilakukan saat di bawah pengaruh highlighter biru), Budi menemukan solusi kompromi yang khas dirinya. Dia tidak berhenti minum obat, juga tidak berhenti menggunakan highlighter. Sebaliknya, dia sekarang bekerja sambil mengenakan masker gas respirator industri surplus militer setiap kali dia perlu menandai sesuatu. Penampilannya memang menarik perhatian di kantor – kombinasi kemeja lengan pendek, dasi, dan masker gas bukanlah pemandangan sehari-hari – tetapi Budi menganggapnya sebagai harga kecil yang harus dibayar demi menjaga kewarasan (yang relatif) dan sistem kode warnanya tetap utuh.
+
+Tentu saja, ada efek samping baru: rekan kerjanya sekarang menjauhinya karena mengira dia sedang mempersiapkan serangan kimia atau menderita penyakit menular yang mengerikan. Tapi Budi tidak peduli. Laporannya terorganisir, kecemasannya terkendali (secara kimiawi), dan dunianya, meskipun sedikit teredam oleh lensa masker gas, setidaknya tidak lagi berubah warna secara acak. Hidup mungkin absurd, pikirnya sambil menandai memo dengan highlighter kuning melalui lapisan plastik pelindung, tapi setidaknya sekarang absurditas itu bisa dia kelola. Dengan kode warna, tentu saja.
+
+---
+**Illustration:** "A slightly panicked office worker named Budi, wearing a comically oversized industrial gas mask over his neat shirt and tie, meticulously highlighting a document with a bright yellow highlighter at his cluttered cubicle desk. Around him, various highlighters (pink, green, blue) are neatly arranged, and a bottle of plain white pills sits nearby. The overall mood should be absurdly mundane yet strangely tense, capturing the essence of Douglas Adams-style humor in an everyday setting."

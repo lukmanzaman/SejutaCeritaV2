@@ -1,0 +1,52 @@
+# Mesin Penjaja Mimik Wajah
+
+## Drama Seputar Kedutan Bibir
+
+Budi Santoso menatap Mesin Penjaja Harapan™ seri terbaru dengan intensitas yang biasanya hanya diperuntukkan bagi laporan pajak akhir tahun atau kecoa yang terbang di kamar tidur. Bukan mesinnya yang menarik perhatian—sebuah kotak logam berkilauan dengan layar sentuh yang menjanjikan kebahagiaan instan dalam bentuk piksel—melainkan pertarungan internal yang berkecamuk di balik topeng ketenangan yang dipaksakannya. Tangannya gemetar sedikit saat memasukkan koin terakhir dari uang saku mingguan. Layar berkedip, menampilkan animasi spektakuler kembang api digital dan suara terompet kemenangan yang ironisnya selalu sama, tak peduli hasilnya. Lalu, hadiahnya muncul: "Penghapus Karet Bentuk Alpukat Tingkat Umum". Lagi.
+
+Ini adalah kali ketujuh belas Budi mendapatkan item tingkat umum minggu ini. Secara statistik, ini hampir mustahil, kecuali jika alam semesta memiliki selera humor yang sangat buruk atau algoritma mesin itu ditulis oleh goblin jahat yang dibayar per air mata kekecewaan pengguna. Tapi bukan itemnya yang menjadi masalah utama Budi. Masalahnya adalah sudut bibir kirinya. Ia merasakannya. Sebuah kedutan mikro, nyaris tak terlihat, namun baginya terasa seperti gempa bumi skala 7 Richter di lanskap wajahnya yang susah payah dijaga datar. Di Kota Megamendung Hilir, ekspresi wajah saat kalah *gacha* adalah segalanya.
+
+## Selamat Datang di Megamendung Hilir Dimana Wajahmu Adalah Dompetmu
+
+Megamendung Hilir dulunya adalah kota yang biasa-biasa saja. Orang-orangnya ramah, pasarnya ramai di hari Minggu, dan masalah terbesarnya mungkin adalah saluran air yang mampet setiap musim hujan. Lalu datanglah Perusahaan Multi-Kejutan Global (atau PMKG, yang logonya mirip bebek tersenyum sinis) dengan Mesin Penjaja Harapan™ mereka. Awalnya hanya satu, ditempatkan di alun-alun sebagai "hiburan modern". Namun, dalam beberapa bulan, mesin-mesin ini menyebar seperti jamur di musim hujan—di depan kantor kelurahan, di samping warung mi ayam, bahkan ada satu yang terpasang canggung di dekat pintu masuk pemakaman umum.
+
+Sistem *gacha* ini menawarkan segalanya, mulai dari item digital tak berguna (seperti Penghapus Karet Bentuk Alpukat) hingga hadiah fisik yang aneh (voucher diskon 5% untuk pembelian ban traktor bekas) dan, yang paling didambakan, item "Legendaris" yang statusnya setara dengan memenangkan lotre sambil disambar petir berwarna pelangi. Tapi bukan hadiahnya yang mengubah Megamendung Hilir. Melainkan aturan tak tertulis yang muncul entah dari mana: menunjukkan kekecewaan, kemarahan, atau bahkan sedikit saja kesedihan saat mendapatkan hasil *gacha* yang buruk adalah sebuah *faux pas* sosial yang lebih parah daripada memakai sandal jepit ke pesta pernikahan gubernur.
+
+Mengapa? Tidak ada yang tahu pasti. Mungkin berawal dari satu orang sok keren yang berhasil mempertahankan wajah datar setelah menghabiskan seluruh gajinya dan mendapatkan koleksi lengkap tusuk gigi bekas. Mungkin ini adalah bentuk pertahanan psikologis kolektif terhadap kenyataan pahit bahwa mereka menghabiskan uang sungguhan untuk barang virtual. Apapun alasannya, "Wajah Gacha Poker" menjadi keterampilan hidup yang esensial di Megamendung Hilir. Orang-orang berlatih di depan cermin, mengikuti kursus online ilegal tentang "Teknik Relaksasi Otot Wajah Tingkat Lanjut", dan saling menilai berdasarkan kemampuan mereka untuk menerima nasib buruk dengan ketenangan seorang biksu Zen yang baru saja mencapai pencerahan.
+
+## Ambisi Sandal Jepit dan Senyum Rival
+
+Budi Santoso punya alasan pribadi untuk menguasai seni wajah datar ini. Bukan hanya demi status sosial umum, tapi demi Ratna. Ratna Wulandari, tetangga sebelah rumah yang juga penggemar berat Mesin Penjaja Harapan™. Ratna adalah legenda lokal dalam hal kontrol ekspresi. Pernah suatu kali, setelah menghabiskan tabungan tiga bulannya, dia mendapatkan item paling langka kedua di sistem, "Topi Jerami Antimateri". Ekspresinya? Senyum tipis yang sama misteriusnya seperti saat dia mendapatkan "Debu Kosmik Tingkat Sampah" sehari sebelumnya.
+
+Budi, di sisi lain, adalah buku terbuka. Kegembiraannya saat menang (yang jarang terjadi) terlihat jelas, begitu pula kekecewaannya yang mendalam saat kalah (yang sering terjadi). Dia ingin sekali mendapatkan "Sandal Jepit Emas Kanan Legendaris". Bukan karena dia butuh alas kaki mewah satu sisi, tapi karena dia membayangkan momen itu: layar berkedip, sandal emas muncul, dan dia hanya akan menaikkan satu alis sedikit, mungkin mengangguk pelan, seolah itu hal biasa. Lalu dia akan melirik Ratna dan melihat kilatan kekaguman (atau mungkin kebingungan) di matanya. Itu, menurut Budi, lebih berharga dari sandal emas itu sendiri.
+
+Impian inilah yang membuatnya terus kembali ke mesin sialan itu, mengorbankan uang jajan, waktu tidur, dan kewarasan, sambil mati-matian menekan setiap otot wajah agar tetap pasif seperti permukaan danau di pagi hari yang tenang. Kedutan bibir tadi adalah sebuah kemunduran besar. Dia bisa merasakan tatapan kasihan dari Pak Bejo, penjual siomay di dekatnya, yang mungkin sudah hafal siklus harapan dan kekecewaan Budi.
+
+## Intervensi Birokrasi dan Teori Pinggir Jalan
+
+Masalah ekspresi wajah ini bahkan sampai ke telinga Pak Lurah. Beliau, seorang pria berperut buncit dengan kecenderungan untuk menyelesaikan semua masalah dengan rapat dan spanduk, merasa prihatin dengan apa yang disebutnya sebagai "Defisit Senyum Regional". Dalam pidato yang disiarkan melalui pengeras suara masjid (karena sistem pengumuman kelurahan sedang rusak setelah insiden *gacha* yang melibatkan voucher perbaikan gratis), Pak Lurah meluncurkan program "Ekspresi Ceria, Gacha Bahagia".
+
+Program ini termasuk lomba senyum terpaksa, pembagian poster bergambar wajah tersenyum generik, dan saran untuk "membayangkan anak anjing lucu setiap kali Anda mendapatkan item sampah". Hasilnya? Bencana total. Orang-orang justru semakin tegang, mencoba tersenyum sambil menahan keinginan untuk menendang mesin. Tingkat stress kolektif di kota naik drastis. Beberapa warga bahkan melaporkan mengalami kram rahang permanen.
+
+Di tengah kekacauan ini, muncullah Mbah Wito, seorang pria tua yang menghabiskan sebagian besar waktunya duduk di dekat mesin *gacha* alun-alun, mengamati para pemain dengan tatapan seorang ilmuwan yang mempelajari perilaku semut. Mbah Wito memiliki teori: mesin itu tidak sepenuhnya acak. "Mesin ini," katanya dengan suara berbisik konspiratif kepada siapa saja yang mau mendengarkan (biasanya Budi), "bisa *merasakan* emosimu. Dia membaca ekspresi wajahmu lewat kamera tersembunyi di layar." Teorinya adalah, semakin datar dan tanpa emosi wajahmu, semakin bingung mesin itu, dan semakin besar kemungkinannya memberikan item bagus sebagai upaya untuk memancing reaksi. "Kalahkan mesin dengan kebosananmu, Nak!" nasihatnya.
+
+Tidak ada bukti ilmiah untuk ini. PMKG membantahnya dengan keras dalam siaran pers yang ditulis dengan gaya korporat yang membosankan. Tapi di Megamendung Hilir, di mana logika seringkali berlibur tanpa pamit, teori Mbah Wito menyebar seperti gosip terbaru. Orang-orang mulai mencoba tampil lebih datar, lebih kosong, lebih mirip manekin daripada manusia saat berjudi.
+
+## Puncak Kekakuan Wajah
+
+Terinspirasi (atau mungkin putus asa) oleh teori Mbah Wito dan didorong oleh kekalahan beruntunnya, Budi memutuskan untuk mencoba pendekatan ekstrem. Malam itu, setelah meminjam uang dari adiknya dengan janji palsu akan membelikannya es krim, dia berdiri lagi di depan Mesin Penjaja Harapan™. Kali ini, dia siap. Mengikuti tutorial dari sebuah video berjudul "Wajah Zen Anti-Gacha: Teknik Biksu Shaolin Kuno (Mungkin)", Budi telah mempersiapkan diri. Dia menarik napas dalam-dalam, mengosongkan pikirannya (yang tidak terlalu sulit), dan—ini bagian pentingnya—secara diam-diam menempelkan beberapa potong selotip transparan di titik-titik strategis di wajahnya untuk mencegah otot-otot pengkhianat bergerak.
+
+Dengan wajah kaku seperti topeng kayu dan tatapan kosong yang bisa menyaingi ikan mati, Budi memasukkan koinnya. Animasi kembang api. Suara terompet. Dan hasilnya... "Gantungan Kunci Berbentuk Roti Tawar Gosong Tingkat Sangat Umum". Item terburuk dari yang terburuk.
+
+Secara internal, Budi merasakan jiwanya hancur berkeping-keping. Tapi secara eksternal? Berkat selotip dan latihan mental (serta kemungkinan syok ringan), wajahnya tetap datar sempurna. Saking datarnya, bahkan terlihat sedikit... mengerikan.
+
+Dan terjadilah keajaiban sosial Megamendung Hilir. Orang-orang di sekitarnya, termasuk Pak Bejo dan bahkan Ratna yang kebetulan lewat, melihat ekspresi Budi yang luar biasa kosong setelah mendapatkan item sampah terburuk. Mereka tidak melihat kekalahan. Mereka melihat penguasaan diri tingkat dewa. Mereka melihat seseorang yang telah melampaui kesenangan dan kekecewaan duniawi *gacha*. Bisik-bisik kekaguman mulai terdengar. "Luar biasa," gumam seseorang. "Dia bahkan tidak berkedip."
+
+Dalam sekejap, Budi Santoso, si pecundang *gacha* dengan wajah ekspresif, menjadi ikon baru "Wajah Gacha Poker" Megamendung Hilir. Orang-orang mulai meniru "Tatapan Budi"—pandangan kosong dengan sedikit sentuhan kengerian tersembunyi.
+
+Budi sendiri merasa sangat bingung dan agak sedih. Dia mendapatkan status yang dia inginkan, tapi dengan cara yang paling ironis. Ratna memberinya senyum tipis—kali ini, Budi merasa senyum itu mengandung sedikit ejekan, tapi dia tidak yakin. Mungkin itu hanya paranoia pasca-selotip.
+
+Kota Megamendung Hilir terus berjalan dengan obsesinya. Mesin Penjaja Harapan™ terus beroperasi, menguras dompet dan menguji kesabaran otot wajah warganya. Tak ada yang tahu pasti apakah PMKG benar-benar membaca ekspresi atau hanya menikmati kekacauan yang mereka ciptakan. Narator cerita ini, yang mungkin adalah seekor kucing liar yang sering nongkrong di alun-alun dan melihat semuanya, hanya bisa mendengkur sinis. Sungguh menakjubkan betapa manusia rela menyiksa diri demi validasi digital dan sepotong sandal jepit emas satu sisi.
+
+---
+**Illustration:** "A cartoon man with an unnervingly flat, blank expression, possibly aided by visible pieces of clear tape on his face, standing in front of a brightly lit, overly cheerful gacha machine that has just dispensed a burnt piece of toast keychain. Other townspeople in the background are looking at him with exaggerated awe and admiration."

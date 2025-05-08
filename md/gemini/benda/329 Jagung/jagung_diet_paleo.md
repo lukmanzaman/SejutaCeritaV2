@@ -1,0 +1,52 @@
+# Butir Emas Melawan Tulang Belulang
+
+## Kota yang Dibangun di Atas Tongkol
+
+Jagungpura bukanlah kota metropolitan yang gemerlap. Satu-satunya hal yang gemerlap di sana adalah lapisan mentega cair di atas jagung rebus yang dijual di setiap sudut jalan, persimpangan, bahkan di depan kantor polisi (yang gedungnya, konon, pondasinya terbuat dari tongkol jagung yang dipadatkan secara hidrolik – sebuah rumor yang tidak pernah dibantah secara resmi oleh Walikota). Di Jagungpura, jagung bukan sekadar makanan; ia adalah identitas, mata uang tak resmi, dan alasan utama mengapa populasi burung merpati di kota itu memiliki tingkat obesitas yang mengkhawatirkan.
+
+Budi Santoso, seorang pria yang kariernya di Departemen Perencanaan Festival Jagung Tahunan (DPFJT) lebih datar daripada ladang jagung setelah dipanen traktor, sedang menatap tumpukan formulir persetujuan stan jagung bakar. Hidupnya berputar di sekitar logistik polong, perizinan kembang api bertema jagung, dan memastikan patung maskot kota, si Jagung Raksasa Ceria (JRC), mendapatkan lapisan pernis anti-cuaca terbarunya. Hari-harinya adalah simfoni monoton dari aroma jagung manis dan suara mesin fotokopi yang merintih.
+
+Namun, angin perubahan mulai bertiup, membawa aroma yang aneh – bukan aroma manis karamel popcorn, melainkan bau... daging panggang yang samar dan aura superioritas nutrisi. Di lorong-lorong belakang, di antara tumpukan karung jagung pipil, orang-orang mulai berbisik tentang sebuah konsep radikal: Diet Paleo. Sebuah gaya hidup yang, menurut brosur-brosur ilegal yang diselipkan di bawah pintu pada malam hari, menolak segala bentuk biji-bijian (termasuk, ya Tuhan, jagung!) demi akar-akaran, beri-berian liar, dan daging dari hewan-hewan yang tampaknya menghabiskan hidup mereka berlari dari predator bergigi pedang. Bagi warga Jagungpura, ini sama saja dengan menyarankan agar matahari terbit dari barat atau bahwa mentega sebaiknya tidak dioleskan secara berlebihan.
+
+## Kedatangan Nabi Daging
+
+Ketenangan Jagungpura yang berminyak dan penuh karbohidrat pecah pada suatu Selasa pagi yang cerah, tepat ketika Budi sedang mempertimbangkan apakah warna spanduk "Pesta Jagung Terbaik Abad Ini!" sebaiknya kuning keemasan atau kuning mentega. Sebuah kendaraan aneh, tampak seperti persilangan antara truk monster dan dapur berjalan yang ditenagai oleh sesuatu yang berbau seperti lemak sapi yang dibakar, menderu memasuki alun-alun kota. Kendaraan itu berhenti dengan decitan rem yang memekakkan telinga, menyemburkan asap hitam pekat yang seketika membuat patung JRC tampak seperti baru saja menghabiskan malam di cerobong asap pabrik.
+
+Dari pintu samping kendaraan itu, melompatlah sesosok pria berjanggut lebat, mengenakan rompi kulit (yang tampak mencurigakan seperti kulit rusa purba) dan membawa megafon berbentuk tulang paha. Dialah Dr. Rex Karnivora, misionaris garis keras dari gerakan Paleo, yang memandang kerumunan warga Jagungpura yang kebingungan dengan tatapan seorang ahli paleontologi yang baru saja menemukan fosil dinosaurus di tumpukan kompos.
+
+"Wahai penduduk Jagungpura!" suaranya menggelegar melalui megafon tulang, "Kalian telah dibutakan oleh butiran kuning iblis! Tubuh kalian merindukan protein hewani murni! Tinggalkan berondong jagungmu, buang tortillamu! Kembalilah ke akar leluhurmu! Makanlah seperti manusia gua!"
+
+Pidatonya disambut dengan keheningan yang canggung, hanya dipecah oleh suara seorang anak kecil yang bertanya kepada ibunya apakah "manusia gua" itu sejenis toping jagung bakar baru. Budi Santoso hanya bisa menghela napas. Tumpukan formulirnya tiba-tiba terasa jauh lebih tidak penting dibandingkan potensi perang saudara antara faksi jagung dan faksi daging.
+
+## Perpecahan Besar dan Efek Samping Berbulu
+
+Dalam hitungan hari, Jagungpura terbelah. Di satu sisi, ada kaum Loyalis Jagung, dipimpin oleh Pak Tarno, petani jagung generasi ketiga yang percaya bahwa jagung memiliki kesadaran kolektif dan dapat berkomunikasi melalui gemerisik daunnya saat fajar. Di sisi lain, ada kaum Konversi Paleo, yang tiba-tiba merasa jijik melihat jagung rebus dan mulai berkeliaran di taman kota mencari "akar-akaran yang bisa dimakan" (yang sebagian besar ternyata adalah umbi bunga hias milik dinas pertamanan).
+
+Perdebatan sengit terjadi di warung kopi. Apakah jagung itu sayuran atau biji-bijian? Haruskah patung JRC diganti dengan patung Mammoth Berbulu Perkasa? Apakah menggerogoti tulang sumsum di tempat umum dianggap sopan? Budi, dalam kapasitas resminya sebagai penengah konflik agrikultural-diet (jabatan yang baru saja diciptakan oleh Walikota yang panik), mencoba menengahi, tetapi usahanya sia-sia. Ia lebih sering berakhir dengan disodori sepotong dendeng keras oleh satu pihak dan dipaksa mencium aroma jagung bakar segar oleh pihak lain.
+
+Lalu, muncullah efek samping yang aneh. Tampaknya, kombinasi unik antara diet tinggi protein hewani, penolakan total terhadap jagung, dan menghirup udara Jagungpura yang kaya akan serbuk sari jagung selama bertahun-tahun, memicu reaksi biokimia yang tidak terduga pada kaum Konversi Paleo. Beberapa orang mulai menumbuhkan bulu-bulu halus di punggung tangan mereka. Yang lain mendapati gigi taring mereka sedikit memanjang. Ada laporan tentang seorang akuntan yang tiba-tiba mengembangkan keinginan tak terkendali untuk berburu tupai dengan lembing buatan sendiri dari gagang sapu. Dr. Karnivora menyebutnya sebagai "manifestasi genetik purba yang bangkit kembali," meskipun kebanyakan orang hanya menyebutnya "aneh dan agak gatal."
+
+Puncaknya adalah ketika patung JRC yang keramat ditemukan hilang dari alasnya suatu pagi. Kaum Loyalis Jagung menuduh kaum Paleo telah menculiknya untuk dijadikan persembahan dalam ritual makan daging mentah. Kaum Paleo, sibuk membandingkan panjang bulu lengan mereka, membantah keras. Budi merasa sakit kepala mendekat. Festival Jagung Tahunan tinggal seminggu lagi.
+
+## Klimaks di Pesta Jagung (atau Pesta Daging?)
+
+Malam pembukaan Festival Jagung Tahunan adalah bencana yang menunggu untuk terjadi. Alun-alun kota dipenuhi oleh dua kubu yang saling melotot. Di satu sisi, stan-stan jagung bakar, rebus, popcorn, dan segala olahan jagung yang bisa dibayangkan. Di sisi lain, kaum Paleo telah mendirikan tenda darurat, memanggang potongan daging besar di atas api unggun dan menggeram pada siapa saja yang berani menawarkan mereka jagung. Udara dipenuhi campuran aroma mentega cair dan daging hangus, sebuah kombinasi olfaktori yang membingungkan sekaligus memuakkan.
+
+Tepat ketika Walikota hendak memulai pidato pembukaan (yang sebagian besar berisi permohonan agar semua orang tenang dan mungkin mencoba jagung bakar iga yang baru), Dr. Karnivora dan pengikutnya yang paling berbulu menyerbu panggung. Mereka menyeret sebuah patung mentah berbentuk steak raksasa, jelas berniat menggantikan posisi JRC yang hilang (yang kemudian ditemukan tersangkut di menara jam balai kota, kemungkinan hasil iseng remaja yang bosan).
+
+Kekacauan meletus. Tongkol jagung beterbangan. Tulang iga dilemparkan. Budi, terjebak di tengah, merasa putus asa. Karirnya, festivalnya, kewarasan kota ini, semuanya di ujung tanduk. Tiba-tiba, matanya tertuju pada sebuah stan kecil di sudut alun-alun, milik Pak Tarno. Di sana, di antara jagung manis biasa, ada setumpuk kecil jagung dengan warna aneh, hampir kehitaman. Itu adalah *Zea Antiquitus*, varietas jagung kuno yang hampir punah, yang menurut legenda lokal, dulu dimakan oleh penduduk asli Jagungpura ribuan tahun lalu... dengan cara dipanggang langsung di atas bara api, tanpa mentega, tanpa garam. Tunggu sebentar... dipanggang di atas bara api? Seperti... seperti daging?
+
+Sebuah ide gila, absurd, dan mungkin satu-satunya harapan, muncul di benak Budi.
+
+## Kompromi Tongkol dan Tulang
+
+Dengan keberanian yang lahir dari keputusasaan murni dan kemungkinan dipecat, Budi merebut megafon tulang dari Dr. Karnivora. "Tunggu!" teriaknya, suaranya bergetar. "Bagaimana jika... bagaimana jika ada jagung... yang Paleo?"
+
+Semua orang berhenti. Bahkan kaum Paleo yang paling liar pun berhenti menggeram sejenak, kepala mereka miring karena bingung. Budi, dengan bantuan Pak Tarno yang awalnya skeptis, mendemonstrasikan penemuannya. *Zea Antiquitus*, ketika dipanggang langsung di atas bara api seperti yang dilakukan leluhur Jagungpura (dan, secara kebetulan, seperti cara manusia gua mungkin memasak sesuatu), menghasilkan rasa yang anehnya memuaskan kedua belah pihak. Ada rasa gurih smoky yang disukai kaum Paleo, namun tetap memiliki tekstur jagung yang familiar bagi kaum Loyalis.
+
+Sebuah kompromi yang canggung namun bisa diterima tercapai. Dr. Karnivora, meskipun sedikit kecewa karena tidak bisa sepenuhnya memusnahkan jagung, mengakui bahwa "Jagung Paleo" ini "tidak sepenuhnya menjijikkan." Festival dilanjutkan, meskipun dengan suasana yang sedikit aneh, di mana orang bisa melihat kaum Loyalis Jagung berbagi api unggun dengan kaum Paleo yang berbulu, bersama-sama memanggang tongkol *Zea Antiquitus*.
+
+Dr. Karnivora meninggalkan Jagungpura keesokan harinya, bersumpah akan kembali dengan resep rendang mammoth. Kota itu perlahan kembali normal, meskipun kini memiliki bagian Paleo di menu restoran lokal dan beberapa warganya masih sesekali menggeram tanpa sadar. Budi Santoso, secara tak terduga, dipromosikan menjadi Wakil Asisten Sekretaris Muda Urusan Konflik Diet Berbasis Agrikultur. Formulir-formulirnya kini mencakup persetujuan stan "Jagung Paleo Panggang Api." Hidup terus berjalan, dengan tingkat keabsurdan yang sedikit lebih tinggi dari sebelumnya.
+
+---
+**Illustration:** "A chaotic town square during a festival, split down the middle. On one side, stalls overflow with bright yellow corn under banners saying 'Jagung Forever!'. On the other side, hairy people in makeshift fur vests roast huge, cartoonish steaks over open fires under a banner 'Paleo Power!'. In the center, a bewildered man in a slightly-too-small official jacket (Budi) holds up a blackened cob of ancient corn triumphantly, trying to mediate between a giant cheerful corn mascot stuck halfway up a clock tower and a crude giant steak effigy being erected by the Paleo crowd. Flying corn cobs and maybe a stray drumstick fill the air. The style should be whimsical, colorful, and slightly manic, reminiscent of British comic illustrations."

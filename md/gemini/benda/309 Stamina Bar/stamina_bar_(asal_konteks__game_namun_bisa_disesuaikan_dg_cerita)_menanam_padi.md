@@ -1,0 +1,54 @@
+# Kapasitas Kerja Pak Budi Menurun Drastis
+
+## Laporan Harian yang Lebih Rumit dari Menanamnya
+
+Desa Sawah Makmur, terlepas dari namanya yang terdengar generik seperti nama produk pembersih lantai, adalah tempat yang luar biasa teratur. Bukan karena warganya secara inheren disiplin atau karena jadwal tanam padinya disinkronkan dengan fase bulan—meskipun ada beberapa warga senior yang bersikeras demikian—tetapi karena adanya entitas maha kuasa yang dikenal sebagai Dinas Pengukuran Kapasitas Kerja Pertanian, atau DPKKP. Otoritas inilah yang memperkenalkan sistem revolusioner yang, konon katanya, akan membawa Sawah Makmur ke era efisiensi agraria yang belum pernah terjadi sebelumnya: Indikator Stamina Harian, atau ISH.
+
+ISH bukanlah sesuatu yang bisa Anda lihat berkedip-kedip di atas kepala para petani seperti dalam permainan video arkade murahan. Tidak, DPKKP jauh lebih canggih dari itu. ISH adalah sebuah angka—angka keramat—yang dihitung setiap hari berdasarkan kombinasi algoritma misterius, laporan mandiri petani yang terdiri dari 47 halaman formulir (dicetak bolak-balik dengan huruf ukuran 6), dan pengamatan sporadis oleh individu-individu yang menyandang gelar jabatan agung: "Pengawas Stamina Lapangan". Angka ISH ini menentukan segalanya: jatah irigasi, alokasi pupuk bersubsidi, prioritas pinjaman lunak dari koperasi desa, bahkan frekuensi kunjungan petugas penyuluh hama yang selalu datang di jam makan siang. Skor ISH yang rendah bisa berarti Anda harus menyirami sawah Anda dengan ember atau, lebih buruk lagi, kehilangan hak untuk membeli mi instan rasa kari ayam edisi terbatas di warung Bu Tati.
+
+Di tengah sistem yang begitu presisi dan—menurut brosur DPKKP—"mengoptimalkan potensi sumber daya manusia agraris" ini, hiduplah seorang petani bernama Budi Prakoso. Budi adalah pria yang baik hati, cukup rajin jika suasana hatinya sedang mendukung, tetapi memiliki alergi bawaan terhadap formulir yang lebih tebal dari buku menu restoran mewah. Akibatnya, skor ISH Budi sering kali melayang di zona berbahaya, mendekati level "kemungkinan besar akan diminta mempertimbangkan karir alternatif seperti merakit puzzle". Budi, dalam momen-momen kontemplatifnya sambil mencabuti rumput liar (aktivitas yang entah bagaimana selalu memberinya skor ISH rendah), curiga bahwa seluruh konsep ISH ini adalah omong kosong yang dirancang oleh seseorang yang tidak pernah benar-benar merasakan lumpur sawah menempel di betisnya.
+
+## Pengawasan Ketat dan Trik Murahan
+
+Suatu musim tanam, Budi memutuskan untuk melakukan manuver berani. Dia mendengar desas-desus tentang varietas padi baru yang revolusioner, "Padi Super Kilat 9000", yang kabarnya bisa tumbuh lebat hanya dengan dibisiki kata-kata penyemangat dan membutuhkan "input stamina" minimal. Terdengar terlalu bagus untuk jadi kenyataan, yang biasanya memang begitu, tapi Budi putus asa. Dia berhasil mendapatkan beberapa benih dari seorang pedagang keliling misterius yang juga menjual obat kuat dan jimat penangkal kesialan (Budi hanya membeli benihnya, sungguh).
+
+Ajaibnya, atau mungkin karena Budi secara kebetulan mulai lebih mahir memanipulasi kata-kata di formulir ISH-nya ("Hari ini saya melakukan *kontemplasi mendalam* mengenai strategi irigasi optimal" alih-alih "Ngalamun sambil liatin air"), skor ISH Budi meroket. Ini tentu saja membunyikan alarm di kantor DPKKP. Pak Lurah Basuki Wibowo, kepala dinas yang memimpin dengan ketegasan seorang guru matematika dan kecintaan pada grafik batang, merasa ada yang tidak beres. Peningkatan skor ISH yang begitu drastis tanpa adanya laporan pembelian suplemen energi atau sesi pelatihan motivasi yang disetujui DPKKP? Mencurigakan.
+
+Maka, dikirimlah seorang Pengawas Stamina Lapangan bernama Slamet untuk melakukan observasi intensif terhadap Budi. Slamet adalah seorang pemuda kurus dengan kacamata tebal dan antusiasme yang sedikit berlebihan. Dia memiliki antusiasme seekor anak anjing yang baru saja menemukan tulang dinosaurus, namun dengan koordinasi motorik seekor flamingo di atas sepatu roda. Slamet muncul di sawah Budi pada jam-jam paling tidak terduga, membawa clipboard, stopwatch, dan alat pengukur kelembapan udara yang tampaknya tidak relevan.
+
+Budi panik. Menyadari bahwa trik formulirnya tidak akan mempan di bawah pengawasan langsung, dia mencoba untuk *terlihat* sibuk sesuai dengan deskripsi abstrak di manual DPKKP tentang "Aktivitas Pertanian Berenergi Tinggi". Dia mulai mencangkul dengan kecepatan yang tidak efisien, berlari-lari kecil tanpa tujuan di pematang sawah, dan bahkan mencoba melakukan peregangan ala atlet Olimpiade sebelum mengangkat seember air. Hasilnya? Dia kelelahan dalam satu jam, dan Slamet mencatat dengan cermat, "Subjek menunjukkan penurunan kinerja motorik signifikan setelah 58 menit aktivitas pseudo-produktif." Skor ISH Budi kembali terjun bebas.
+
+Putus asa, Budi mencoba trik murahan. Dia membayar beberapa anak desa dengan permen untuk berlarian di sekitar sawahnya sambil berteriak-teriak seolah-olah sedang mengejar hama tikus imajiner. Slamet mencatat, "Terjadi peningkatan aktivitas kinetik di area observasi, namun sumbernya belum teridentifikasi secara definitif. Diduga anomali fauna lokal." Skor Budi tetap rendah.
+
+## Lumpur Birokrasi dan Pencerahan Traktor Mogok
+
+Hari panen Padi Super Kilat 9000 akhirnya tiba. Varietas itu, terlepas dari semua kekacauan ISH, tumbuh dengan subur dan menjanjikan hasil yang melimpah. Pak Lurah Basuki memutuskan untuk melakukan inspeksi pribadi, ditemani Slamet yang setia dengan clipboard-nya. Ini adalah momen penentuan skor ISH bonus panen, sebuah angka yang bisa mengubah nasib Budi dari "calon perakit puzzle" menjadi "petani teladan (sementara)".
+
+Pak Lurah berjalan di pematang sawah dengan langkah terukur, kemeja batiknya rapi sempurna, kontras dengan Budi yang sudah berlumuran lumpur. Saat itulah bencana kecil melanda. Traktor mini yang disewa Budi untuk mempercepat proses panen—sebuah mesin tua yang batuk-batuk seperti perokok berat—tiba-tiba mogok tepat di tengah petak sawah yang paling berlumpur.
+
+Setelah berbagai upaya menghidupkan mesin gagal (termasuk menendang bannya, sebuah teknik yang secara universal diakui tidak efektif namun memuaskan secara emosional), menjadi jelas bahwa traktor itu harus didorong keluar. Budi menghela napas. Pak Lurah mengerutkan dahi, jelas menganggap insiden ini sebagai bukti ketidakbecusan Budi dalam manajemen aset sewaan. Slamet mulai menghitung potensi penurunan skor ISH akibat "penundaan operasional tak terduga".
+
+Namun, tidak ada cara lain. Mereka harus mendorongnya. Budi menempatkan dirinya di belakang, diikuti oleh Slamet yang tampak ragu. Yang mengejutkan, Pak Lurah, setelah ragu sejenak dan melirik kemeja batiknya yang berharga, ikut turun ke lumpur. "Mari kita selesaikan ini dengan efisien," katanya, nadanya masih kaku, tetapi tindakannya berbicara lain.
+
+Mereka bertiga mendorong. Lumpur menyiprat. Traktor itu berat. Budi mengerahkan seluruh tenaganya. Slamet, meskipun kikuk, berusaha keras. Dan Pak Lurah Basuki Wibowo, sang birokrat teladan, mendorong sekuat tenaga. Kemejanya kini berlepotan lumpur, napasnya terengah-engah, dan sebutir keringat besar menetes dari dahinya. Dia bahkan terdengar menggumamkan sesuatu yang mirip umpatan ketika kakinya terperosok lebih dalam.
+
+Saat itulah terjadi. Formulir ISH harian yang selalu diselipkan Pak Lurah di saku kemejanya—formulir keramat yang menentukan nasib petani—terlepas dan jatuh dengan bunyi 'plop' yang menyedihkan ke dalam kubangan lumpur.
+
+Akhirnya, dengan satu dorongan terakhir yang heroik (atau setidaknya sangat melelahkan), traktor itu berhasil mencapai tanah yang lebih keras. Mereka bertiga berdiri terengah-engah, berlumpur, tetapi dengan rasa pencapaian yang aneh. Pak Lurah melihat ke bawah pada formulirnya yang kini lebih mirip bubur kertas cokelat daripada dokumen resmi. Dia menatap formulir itu seolah-olah formulir itu baru saja mengaku telah mencuri sendok teh kesayangannya. Lalu dia melihat ke arah Budi, yang meskipun kelelahan, tampak puas melihat hasil panennya yang nyata. Kemudian dia melihat ke sawah yang subur itu.
+
+Sebuah kesadaran tampak menyingsing di wajah Pak Lurah, seperti matahari terbit setelah malam yang sangat panjang dan penuh rapat evaluasi. Dia menyadari betapa absurdnya mencoba mengukur kerja keras, ketahanan, dan hasil nyata dari sepetak sawah hanya melalui angka-angka di atas kertas yang kini ternoda lumpur.
+
+## Hari Esok yang Sedikit Kurang Terukur
+
+Dengan gerakan yang agak canggung, seolah otot birokrasinya kram, Pak Lurah Basuki mengambil formulir yang kotor itu dan, tanpa sepatah kata pun, merobeknya menjadi dua. Lalu empat. Dia membiarkan potongan-potongan kertas itu jatuh kembali ke lumpur.
+
+Budi dan Slamet menatap dengan mulut ternganga. Budi mengira dia akan dihukum karena "perusakan properti dinas secara tidak langsung melalui induksi kondisi berlumpur".
+
+Namun, Pak Lurah hanya berdeham. "Sepertinya... sepertinya kita perlu meninjau ulang beberapa prosedur pengukuran," gumamnya, lebih pada dirinya sendiri daripada kepada siapa pun. Dia menatap hasil panen Padi Super Kilat 9000. "Hasil panenmu... cukup memuaskan, Budi." Dia tidak menyebut-nyebut ISH sama sekali.
+
+Sistem ISH tidak lenyap begitu saja keesokan harinya. Birokrasi, seperti lumpur sawah, cenderung lengket dan butuh waktu lama untuk dibersihkan. Tapi sesuatu telah berubah. Pak Lurah menjadi sedikit lebih longgar, lebih fokus pada hasil panen daripada skor formulir. Budi mendapatkan bonus panennya, meskipun secara teknis skor ISH terakhirnya sebelum insiden traktor masih berada di zona merah.
+
+Budi sendiri tidak sepenuhnya mengerti apa yang terjadi. Dia pulang ke rumah hari itu, lelah, berlumpur, tetapi sedikit lebih ringan. Dia mungkin akan selamanya percaya bahwa kunci untuk memanipulasi sistem ISH bukanlah formulir yang cerdik atau kerja keras palsu, tetapi kombinasi magis antara varietas padi super, traktor mogok, dan jumlah lumpur yang tepat. Di kejauhan, Mbah Darmi, petani tua yang tidak pernah peduli dengan ISH dan selalu panen tepat waktu, terlihat tersenyum sambil mengunyah sirih, seolah tahu rahasia alam semesta yang jauh lebih sederhana dari semua itu.
+
+---
+**Illustration:** "A cartoonish, slightly surreal scene: a flustered, sweating bureaucrat in a batik shirt (Pak Lurah Basuki), a skinny, clumsy young man in thick glasses (Slamet), and a regular farmer (Budi) are all covered in mud, pushing a small, sputtering tractor stuck in a vibrant green paddy field. The bureaucrat is holding a torn, muddy official form with a look of confused revelation. The style is whimsical and brightly colored."

@@ -1,0 +1,50 @@
+# Petualangan Finansial Berbulu Putih
+
+### Gejolak Tak Terduga di Lantai Bursa dan Secangkir Teh yang Salah
+
+Barnaby Fitzwilliam III, seorang pria yang kancing mansetnya lebih kaku daripada tulang punggungnya dan portofolio investasinya lebih konservatif daripada seorang pustakawan Victoria yang menjaga bagian buku terlarang, sedang mengalami hari yang, dalam istilah teknis pasar modal, "agak buruk". Layar di depannya berkedip merah seperti lampu disko darurat, menampilkan angka-angka yang terjun bebas lebih cepat daripada seorang akrobator sirkus yang lupa memakai jaring pengaman. Saham-sahamnya, yang dipilih dengan hati-hati berdasarkan kriteria stabilitas seperti "perusahaan yang membuat benda-benda membosankan tapi penting" atau "CEO-nya punya anjing jenis Golden Retriever", kini bernilai kurang dari selembar tisu bekas.
+
+Kepanikan menjalari lantai bursa efek seperti tumpahan kopi di atas karpet mahal. Para pialang berteriak ke telepon mereka, layar-layar lain ikut memerah, dan di sudut ruangan, seseorang terdengar menangis tersedu-sedu – kemungkinan besar karena kehilangan bonus tahunannya, atau mungkin karena sandwich tuna yang dibawanya dari rumah ternyata basi.
+
+Namun, ini bukan sembarang kejatuhan pasar. Polanya aneh. Yang anjlok hanya saham-saham perusahaan yang, dengan antusiasme yang agak berlebihan, telah mengucurkan dana besar ke dalam ekspedisi pencarian makhluk-makhluk yang keberadaannya lebih diragukan daripada janji politisi saat kampanye. Secara spesifik, perusahaan-perusahaan yang terobsesi mencari Abominable Snowman, alias Yeti, di puncak-puncak beku Himalaya. Sementara itu, saham perusahaan teh chamomile, produsen selimut wol, dan pabrik biskuit jahe justru meroket. Pasar seolah berkata, "Lupakan petualangan, mari kita semua bersantai di rumah dengan secangkir teh hangat."
+
+### Teori Dengkuran dan Ekspedisi Permintaan Maaf
+
+Di tengah kekacauan finansial ini, muncullah Profesor Quentin Quibble. Profesor Quibble adalah tipe akademisi yang namanya selalu diikuti dengan desahan pelan atau lirikan mata dari rekan-rekannya. Spesialisasinya adalah Kriptozoologi Terapan, sebuah bidang yang dianggap sama ilmiahnya dengan astrologi atau seni meramal nasib dari ampas kopi. Quibble memiliki teori revolusioner (atau setidaknya, sangat nyaring): bahwa stabilitas pasar saham global secara intrinsik terkait dengan pola dengkuran kolektif populasi Yeti di Himalaya. Menurutnya, frekuensi harmonik tertentu dari dengkuran makhluk berbulu itu entah bagaimana beresonansi dengan algoritma perdagangan frekuensi tinggi, menciptakan semacam zen finansial.
+
+"Ini semua salah para pemburu serakah itu!" pekik Profesor Quibble dalam sebuah seminar darurat yang dihadiri oleh Barnaby dan tiga orang petugas kebersihan yang tersesat. "Mereka mengganggu tidur siang para Yeti! Tentu saja pasar jadi kacau! Dengkuran mereka tidak sinkron!"
+
+Barnaby, yang kini berada di ambang kebangkrutan dan mempertimbangkan karir baru sebagai penata taman bonsai, merasa logikanya sendiri mulai melunak seperti keju yang ditinggal di bawah sinar matahari. Dalam keputusasaan yang biasanya hanya dirasakan oleh orang yang salah naik kereta api ke tujuan yang benar-benar berbeda, ia mengambil keputusan radikal. Ia akan mendanai ekspedisi Profesor Quibble. Bukan untuk menangkap Yeti, tentu saja tidak. Itu biadab. Ia akan mendanai ekspedisi untuk *menemukan* Yeti dan, dengan sopan, *meminta maaf* atas nama seluruh umat manusia (dan para investor serakah) karena telah mengganggu tidur siangnya. Mungkin, jika beruntung, Yeti bersedia mengatur ulang jadwal dengkurannya demi stabilitas ekonomi global.
+
+Ekspedisi ini dilengkapi dengan peralatan yang membuat tim National Geographic sekalipun akan mengernyitkan dahi. Ada megafon berlapis emas murni ("Untuk memastikan permintaan maaf kita terdengar tulus dan berkelas," jelas Quibble), sekarung besar permen mint kualitas premium ("Riset awal saya menunjukkan Yeti menyukai rasa *peppermint*, bukan *spearmint* murahan itu," kata Quibble sambil menunjuk grafik batang yang rumit), dan seorang pemandu Sherpa bernama Tenzing Norgay XVII. Tenzing adalah keturunan langsung dari legenda pendaki gunung itu, meskipun minatnya lebih condong pada pembaruan aplikasi ramalan cuaca di ponsel pintarnya daripada menaklukkan puncak es. "Sinyal di sini payah," keluhnya hampir setiap lima menit.
+
+### Jejak Kaki, Bulu Yak, dan Termos Ajaib
+
+Perjalanan mendaki Himalaya itu sendiri adalah sebuah komedi absurd. Barnaby, yang lebih terbiasa dengan lift berkarpet tebal daripada jalur pendakian berbatu, terengah-engah seperti ikan paus yang terdampar. Profesor Quibble terus-menerus berhenti untuk mengukur "resonansi dengkuran laten" dengan alat yang tampak seperti pengocok telur yang dimodifikasi. Sementara Tenzing Norgay XVII, dengan santai, mengikuti di belakang sambil menonton video kucing lucu di ponselnya (saat sinyal memungkinkan).
+
+Mereka menemukan jejak kaki raksasa. "Aha! Bukti!" seru Barnaby, keringat dingin membasahi dahinya yang sudah pucat. "Dia marah! Dia meninggalkan jejak kemarahan!"
+"Tidak, tidak," sanggah Quibble, memeriksa jejak itu dengan kaca pembesar. "Ini lebih seperti undangan. Lihat lengkungannya? Ini jelas gestur 'mari kita bicara'."
+"Itu mungkin cuma yak yang kelebihan berat badan dan kehilangan sepatunya," gumam Tenzing, tanpa mengalihkan pandangan dari layarnya.
+
+Kemudian mereka menemukan gumpalan bulu putih kasar yang tersangkut di semak berduri. Ini memicu perdebatan sengit lainnya tentang apakah itu bukti kemarahan, undangan negosiasi, atau sekadar yak yang sedang mengalami hari rambut buruk. Di London, pasar saham bereaksi terhadap berita penemuan bulu itu dengan kepanikan baru. Muncul teori konspirasi liar bahwa pesaing bisnis Barnaby telah menyewa aktor berkostum Yeti untuk menakut-nakuti investor.
+
+Satu detail kecil yang tampaknya tidak relevan adalah termos besar yang selalu dibawa Barnaby. Isinya bukan kopi atau minuman energi, melainkan teh Earl Grey kesayangannya, yang diseduh dengan *susu kambing*. Barnaby alergi parah terhadap susu sapi, sebuah fakta yang sering menjadi bahan lelucon halus di kantornya ("Fitzwilliam dan susu kambingnya, tak terpisahkan!"). Ia menyeruput tehnya dengan khidmat di tengah badai salju, sebuah ritual yang membuatnya tetap waras.
+
+### Pertemuan Puncak dan Kesalahpahaman Peppermint
+
+Akhirnya, setelah berminggu-minggu mendaki dan berdebat tentang makna jejak kaki dan bulu, mereka sampai di sebuah gua tersembunyi di balik air terjun beku. Di dalamnya, duduk sesosok makhluk besar berbulu putih yang sedang menatap tumpukan bungkus permen kosong dengan ekspresi bosan. Itu adalah Yeti. Atau lebih tepatnya, Kevin, begitu ia memperkenalkan diri melalui serangkaian geraman rendah yang secara mengejutkan mudah dipahami oleh Profesor Quibble (yang mengklaim telah mengambil kursus bahasa Yeti online).
+
+Dengan menggunakan megafon emasnya, Barnaby menyampaikan permintaan maaf yang paling tulus dan berbunga-bunga dalam sejarah hubungan antar-spesies. Kevin si Yeti mendengarkan dengan sabar, sesekali menggaruk belakang telinganya.
+
+Ketika Barnaby selesai, Kevin menggeram lagi. Profesor Quibble menerjemahkan, "Dia bilang, dia tidak peduli dengan pasar saham kalian. Dia bahkan tidak tahu apa itu. Dia hanya sangat, sangat kesal karena semua ekspedisi bodoh itu selalu meninggalkan sampah bungkus permen mint rasa *spearmint* di depan pintunya. Dia benci spearmint. Dia lebih suka *peppermint*."
+
+Ternyata, gejolak pasar saham sama sekali tidak ada hubungannya dengan dengkuran Yeti atau kemarahannya. Itu disebabkan oleh algoritma perdagangan frekuensi tinggi di London yang mengalami glitch. Algoritma itu salah menafsirkan data anomali cuaca di Himalaya (akibat perubahan iklim, bukan aktivitas kriptozoologis) sebagai sinyal awal perang dagang global antara produsen teh chamomile dan… entahlah, mungkin produsen biskuit jahe. Sebuah kesalahpahaman digital skala besar.
+
+Dalam momen canggung yang menggantung, Barnaby, entah kenapa, menawarkan termos Earl Grey susu kambingnya kepada Kevin. Makhluk besar itu mengendus hati-hati, lalu menyeruputnya. Matanya melebar (sejauh yang bisa dilihat di balik bulu tebalnya). Kevin menggeram lagi. "Dia bilang ini enak sekali!" seru Quibble. "Dia juga alergi susu sapi!"
+
+Mereka akhirnya duduk bersama – pialang saham yang bangkrut, kriptozoolog eksentrik, Sherpa yang kecanduan teknologi, dan Yeti pecinta teh Earl Grey susu kambing – berbagi minuman hangat di puncak dunia. Barnaby merasa beban berat terangkat dari pundaknya, bukan hanya karena misteri pasar saham terpecahkan (secara tidak sengaja), tetapi karena menyadari betapa absurdnya seluruh pengejaran kekayaan ini.
+
+Keesokan harinya, pasar saham London pulih secara ajaib. Bukan karena Kevin mulai mendengkur selaras dengan algoritma, tapi karena seorang teknisi magang bernama Dave tidak sengaja menumpahkan lattenya ke server utama, yang entah bagaimana memperbaiki glitch tersebut saat sistem di-reboot. Profesor Quibble sudah mulai mencoret-coret buku catatannya, mengembangkan teori baru tentang korelasi antara konsumsi susu kambing dan PDB global. Tenzing Norgay XVII, yang akhirnya menemukan titik dengan sinyal 5G sempurna, sibuk mengunggah selfie bersama Kevin (dengan filter mahkota bunga) ke akun media sosialnya, yang langsung viral. Barnaby memutuskan untuk pensiun dini dan membuka kedai teh kecil yang khusus menyajikan campuran eksotis dengan susu kambing. Mungkin ia akan menamainya "Puncak Ketenangan".
+
+---
+**Illustration:** "A whimsical scene atop a snowy Himalayan peak. A nervous-looking British financier in a suit (Barnaby), an eccentric professor with wild hair holding a strange antenna (Quibble), and a Sherpa engrossed in his smartphone (Tenzing) are having a tea party with a large, fluffy, white Yeti (Kevin). The Yeti looks surprisingly content sipping tea from a delicate china cup held in its massive paw. Barnaby is offering the Yeti his large thermos. In the background, Tenzing's smartphone screen clearly shows a stock market graph trending sharply upwards. The overall mood is absurdly peaceful and comical."

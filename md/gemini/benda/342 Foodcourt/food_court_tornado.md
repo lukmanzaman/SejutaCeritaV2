@@ -1,0 +1,56 @@
+# Manual Prosedur Badai Lokal
+
+## Tentang Keputusan Fundamental dan Saus Kacang
+
+Agus Pranoto sedang menghadapi dilema yang setara dengan memilih antara menyelamatkan seekor anak kucing dari pohon atau membiarkannya belajar hukum gravitasi secara mandiri. Dilema ini, bagaimanapun, melibatkan pilihan antara Gado-Gado Spesial Ibu Wati (saus kacangnya legendaris, konon resepnya diturunkan melalui serangkaian bisikan rahasia antar generasi penjual lotek) atau Ayam Geprek Super Pedas Mas Brewok (tingkat kepedasannya diukur dalam skala Richter informal). Ia berdiri terpaku di tengah riuh rendah *food court* Mal Megah Sentosa, sebuah bangunan yang arsitekturnya tampak seperti hasil persilangan antara kuil Aztec dan gudang IKEA.
+
+Udara dipenuhi aroma multifaset: wangi manis es campur, gurih menusuk dari penggorengan, semerbak samar pembersih lantai beraroma lemon, dan jejak keputusasaan samar dari para pengunjung yang mencoba mencari meja kosong. Agus menghela napas. Keputusan kuliner adalah beban berat bagi jiwa yang sensitif. Di sudut matanya, ia melihat Pak Bejo, satpam mal dengan postur serigid mistar kayu dan ekspresi wajah yang menyiratkan ia sedang mencerna manual prosedur keselamatan kebakaran setebal kamus, melakukan patroli rutinnya. Langkahnya terukur, seolah-olah setiap ubin lantai memiliki kode posnya sendiri yang harus diverifikasi. Di sisi lain, Ibu Wati dari gerai salad sedang mengelap *sneeze guard* kaca di konternya dengan intensitas seorang ahli bedah saraf yang sedang memoles skalpelnya. Kebersihan adalah agamanya, dan kontaminasi silang adalah iblisnya.
+
+Sebuah televisi layar datar yang tergantung miring di salah satu pilar menampilkan siaran berita cuaca lokal dengan volume nyaris tak terdengar. Seorang presenter dengan senyum terpaku menjelaskan sesuatu tentang "anomali tekanan udara minor" dan "potensi angin kencang lokal yang sangat spesifik," sebelum gambarnya berkedip dan digantikan iklan deterjen yang menjanjikan keputihan abadi. Agus mengabaikannya. Anomali tekanan udara adalah urusan Badan Meteorologi, Klimatologi, dan Geofisika; urusannya adalah saus kacang versus sambal geprek.
+
+## Di Mana Angin Bertiup dan Protokol Diterapkan
+
+Saat itulah segalanya menjadi sedikit... berangin. Bukan angin sepoi-sepoi biasa yang kadang menyelinap masuk dari pintu otomatis mal yang terlalu bersemangat. Ini adalah angin yang memiliki *tujuan*. Angin yang sepertinya baru saja lulus kursus singkat tentang dinamika fluida dan ingin segera mempraktikkan ilmunya.
+
+Dimulai dengan putaran kecil di dekat tempat sampah utama, yang dengan anggun mengangkat beberapa struk belanja dan bungkus permen ke udara seperti confetti dalam parade yang sangat menyedihkan. Kemudian, putaran itu membesar, mengadopsi ambisi yang lebih tinggi. Sedotan plastik mulai menari balet involunter. Selebaran diskon berputar-putar membentuk formasi yang membingungkan secara geometris. Dalam hitungan detik, sebuah tornado mini—ya, tornado, tepat di tengah *food court* lantai tiga—telah terbentuk.
+
+Reaksi para pengunjung beragam, tetapi secara umum kurang panik dari yang diharapkan. Seorang ibu muda lebih sibuk mengamankan gelas es teh manisnya daripada anaknya. Sekelompok remaja malah mencoba membuat video TikTok dengan latar belakang pusaran angin tersebut. Agus sendiri hanya sempat berpikir, "Nah, ini pasti akan menaikkan harga ayam geprek."
+
+Pak Bejo, sang satpam, bereaksi sesuai protokol. Ia mengeluarkan sebuah buku binder tebal berjudul "MANUAL PENANGANAN SITUASI DARURAT & INSIDEN TAK TERDUGA (EDISI REVISI 7.2b)" dan mulai membacakan pengumuman melalui pengeras suara portabelnya, yang suaranya mirip kaleng kerupuk diguncang. "Perhatian, perhatian," suaranya menggema, bersaing dengan siulan angin. "Telah terjadi... fenomena atmosfer non-standar di area *food court*. Harap tetap tenang. Jangan berlari. Ikuti prosedur evakuasi Bab 4, Sub-bagian C, Paragraf 12." Sebuah nampan plastik melayang melewatinya, nyaris mengenai topinya. Ia berhenti sejenak, mencatat nomor seri nampan (jika ada) dalam buku catatannya, lalu melanjutkan, "Jika properti Anda mengalami kerusakan akibat insiden ini, formulir klaim tersedia di Meja Informasi, setelah situasi dinyatakan kondusif sesuai Lampiran F."
+
+Sementara itu, Ibu Wati bereaksi dengan caranya sendiri. Melihat tornado itu berputar dengan gembira di dekat gerai saingannya yang menjual aneka gorengan berminyak, ia mengangguk puas. "Sudah kuduga," gumamnya. "Praktik sanitasi yang buruk selalu mengundang malapetaka." Ia kemudian mulai menyemprotkan cairan disinfektan ke arah pusaran angin, seolah-olah itu adalah kumpulan bakteri raksasa yang bisa dienyahkan dengan etil alkohol.
+
+## Sebuah Teori Pendinginan Udara yang Agak Panas
+
+Agus mendapati dirinya sedikit terseret arus. Rasanya seperti berada dalam mesin cuci yang dioperasikan oleh orang iseng. Ia kehilangan salah satu sandalnya (merek lokal, diskonan) tetapi secara misterius memperoleh sebuah *corn dog* yang masih hangat dan setengah tergigit, yang mendarat dengan lembut di tangannya. Ia memandangnya sejenak, mempertimbangkan aspek higienisnya, lalu mengangkat bahu dan menggigitnya. Lumayan.
+
+Pusaran angin itu anehnya sangat pilih-pilih. Ia tampak menghindari gerai salad Ibu Wati sama sekali, mungkin karena aura disinfektan yang menguar, tetapi sangat tertarik pada tumpukan gelas plastik berwarna-warni di dekat mesin minuman soda. Kursi-kursi plastik disusun ulang menjadi instalasi seni modern yang membingungkan. Spanduk promosi "Beli 2 Gratis 1 Kentang Goreng" kini melilit pilar utama seperti ular piton tekstil.
+
+Pak Bejo, setelah menyelesaikan pembacaan protokol awal, mulai melakukan investigasi lapangan. Teorinya—yang didasarkan pada Bab 11 tentang "Gangguan Sistem Ventilasi dan Potensi Turbulensi Udara Internal"—adalah bahwa sumber masalahnya terletak pada unit AC sentral raksasa yang terpasang di langit-langit. Unit itu memang terkenal sering mengeluarkan suara mendesis aneh dan kadang meneteskan air kondensasi ke kepala pengunjung yang kurang beruntung. Dengan tekad baja, Pak Bejo meminjam tangga dari petugas kebersihan dan mulai memanjat, berniat memeriksa kisi-kisi ventilasi utama, sementara angin puyuh mini terus berputar riang di bawahnya, kini mulai mengumpulkan koleksi topi dan kacamata. Ini adalah umpan palsu klasik; fokus pada AC yang mencurigakan sementara penyebab sebenarnya bersembunyi di tempat lain.
+
+## Konvergensi Sirup dan Kebenaran yang Lengket
+
+Namun, tornado itu memiliki fokus yang semakin jelas. Ia tidak lagi hanya berputar acak. Ia bergerak dengan determinasi yang aneh menuju satu titik: gerai "Es Campur Pelangi 7 Rasa" milik Pak Joko. Gerai ini terkenal karena warna-warni sirupnya yang hampir neon dan pilihan toppingnya yang melimpah, mulai dari cincau hitam hingga mutiara sagu yang memantul.
+
+Pusaran angin itu kini berputar tepat di depan konter es campur, mengisap butiran es serut dan cipratan sirup merah, kuning, dan hijau ke dalam vorteksnya. Warnanya menjadi seperti lukisan abstrak yang gagal total. Agus, Ibu Wati (yang kini curiga bahwa sirup non-organik Pak Joko adalah biang keroknya), dan Pak Bejo (yang menyerah pada teori AC-nya setelah hampir kehilangan topi untuk kedua kalinya) tanpa sadar berkumpul di dekat gerai itu.
+
+Di balik konter, mereka melihat Pak Joko, pria gempal berkeringat dengan celemek bergambar buah-buahan ceria, sedang panik. Ia tidak sedang mencoba melindungi dagangannya. Ia sedang bergulat dengan sebuah mesin aneh yang tersembunyi di bawah meja saji. Mesin itu tampak seperti hasil karya insinyur gila yang dibesarkan oleh pembuat blender dan fisikawan partikel: tabung-tabung kaca berputar, kabel-kabel berwarna-warni tersambung serampangan, dan sebuah corong besar yang mengarah ke atas, tepat ke pusat tornado mini.
+
+"Apa itu, Joko?" tanya Pak Bejo, nadanya lebih mirip petugas sensus daripada penegak hukum di tengah badai lokal.
+
+"Ini... ini Mesin Pencampur Rasa Vortex 3000!" seru Pak Joko, sambil mencoba menekan tombol merah besar bertuliskan "JANGAN DITEKAN KECUALI DARURAT RASA". "Saya mencoba membuat es campur yang tercampur sempurna sampai tingkat molekuler menggunakan arus udara terkontrol! Seharusnya hanya pusaran kecil di dalam mangkuk!"
+
+Ternyata, Pak Joko, dalam usahanya menciptakan inovasi es campur paling revolusioner, secara tidak sengaja telah membangun generator tornado mini yang ditenagai oleh sirup fruktosa tinggi dan antusiasme berlebih. Anomali tekanan udara yang disebutkan di berita tadi pagi? Itu mungkin hanya kebetulan. Atau mungkin atmosfer memang alergi terhadap pemanis buatan dalam jumlah besar. Siapa tahu?
+
+## Formulir, Nasi Goreng, dan Kesimpulan Sementara
+
+Melihat tombol merah tidak berfungsi, Pak Joko meraih satu-satunya benda cair dalam jangkauannya: segelas besar air tebu murni. Dengan teriakan putus asa yang mirip suara kucing terjepit, ia melemparkan air tebu itu tepat ke jantung mesin Vortex 3000. Terjadi percikan api spektakuler (tapi untungnya kecil), suara mendesis seperti ban kempes, dan tornado mini itu pun runtuh menjadi genangan air sirup berwarna cokelat keruh dan tumpukan es serut yang menyedihkan. Hening sejenak, hanya menyisakan suara dengung lampu neon dan tetesan air dari langit-langit.
+
+Pak Bejo menghela napas panjang, lebih karena lega prosedur selanjutnya jelas daripada lega bahayanya sudah lewat. Ia mengeluarkan formulir baru dari bindernya. "Baiklah, Pak Joko. Ini Formulir 8-Delta: Laporan Insiden Meteorologi Tidak Sah Akibat Peralatan Dapur Tidak Berlisensi. Mohon diisi rangkap tiga."
+
+Ibu Wati hanya bisa menggelengkan kepala, bergumam tentang bahaya teknologi rasa yang tidak diatur dan pentingnya bahan-bahan organik bersertifikat.
+
+Agus Pranoto memandang kekacauan lengket di sekelilingnya. Sandalnya hilang sebelah, ia memegang *corn dog* bekas orang lain, dan pilihan makan siangnya masih belum terpecahkan. Akhirnya, ia berjalan mantap ke arah gerai nasi goreng. Setidaknya, nasi goreng jarang sekali menghasilkan fenomena cuaca ekstrem. Ia memesan Nasi Goreng Seafood, tanpa tambahan apa pun yang berpotensi memicu anomali atmosfer. Hidup sudah cukup rumit tanpa perlu khawatir makan siangnya akan balas menyerang. *Food court* perlahan kembali normal, atau senormal mungkin setelah diserbu tornado es campur mini. Di suatu tempat di kantor manajemen mal, seseorang mungkin sedang mengetik memo tentang "peningkatan sistem sirkulasi udara yang inovatif."
+
+---
+**Illustration:** "A whimsical cartoon scene inside a chaotic shopping mall food court. In the center, a small, brightly colored tornado made of syrup, ice shavings, and plastic straws is spinning merrily. A flustered, sweating man in a fruit-patterned apron (Pak Joko) is desperately trying to unplug a bizarre, steampunk-like machine under his 'Es Campur Pelangi 7 Rasa' stall counter. A rigid-looking security guard (Pak Bejo) ignores the tornado and tries to hand a clipboard with forms *towards* the spinning vortex. A stern-looking woman in a salad bar uniform (Ibu Wati) is spraying disinfectant from a bottle directly at the tornado with a look of righteous fury. Bewildered shoppers look on, some trying to take selfies, one person (Agus) forlornly holding a half-eaten corn dog and looking at his one bare foot."

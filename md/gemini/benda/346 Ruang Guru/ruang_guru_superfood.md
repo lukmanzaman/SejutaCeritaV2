@@ -1,0 +1,52 @@
+# Kudeta Brokoli di Bilik Pendidik
+
+## Tentang Aroma Tak Lazim dan Antusiasme yang Mencurigakan
+
+Ruang guru SMA Harapan Bangsa adalah sebuah ekosistem yang rumit, sebuah mikrokosmos di mana tumpukan kertas ulangan yang belum dikoreksi bertarung memperebutkan ruang dengan cangkir-cangkir kopi yang nasibnya terlupakan. Udara di dalamnya merupakan perpaduan unik antara aroma kertas tua, tinta spidol permanen, keputusasaan ringan menjelang akhir semester, dan, yang terbaru, bau samar-samar seperti halaman belakang rumah seseorang setelah hujan lebat. Aku, Budi Hartono, guru Sejarah yang lebih mengapresiasi kafein dosis tinggi daripada reformasi kurikulum, mencatat anomali olfaktori ini dengan tingkat kewaspadaan yang biasanya hanya kusimpan untuk siswa yang mencoba menyontek menggunakan kode morse kedipan mata.
+
+Biang keladi dari invasi aroma vegetatif ini tak lain dan tak bukan adalah Bu Laras Wulandari, kolega kami di departemen Biologi. Beliau baru saja kembali dari sebuah acara yang namanya terdengar seperti judul disertasi yang terlalu ambisius: "Seminar Peningkatan Kapasitas Kognitif Melalui Pemberdayaan Nutrisi Leluhur Abad Ke-21". Pulang dari seminar tersebut, Bu Laras tidak hanya membawa map penuh catatan dan sertifikat partisipasi (yang dibingkainya dan dipajang di kubikelnya, menggusur foto keluarga), tetapi juga sebuah semangat misionaris untuk mengubah lanskap nutrisi ruang guru. Senjata pilihannya? Sebuah toples besar berisi bubuk hijau yang mencurigakan, yang ia sebut dengan penuh kebanggaan sebagai "Bubuk Keajaiban Hijau" atau BKH.
+
+"Ini bukan sekadar makanan, Pak Budi," katanya suatu pagi, matanya berbinar dengan keyakinan yang biasanya hanya dimiliki oleh orang yang baru saja menemukan dompet hilang berisi uang atau pencerahan spiritual di bawah pohon beringin. "Ini adalah *superfood*! Kombinasi klorofil murni, antioksidan tingkat dewa, dan enzim peningkat sinapsis. Bisa menambah fokus, energi, stamina..." Di sini ia sedikit membungkuk dan berbisik, "...dan mungkin, hanya mungkin, mempertajam intuisi prekognitif." Aku hanya mengangguk sopan sambil diam-diam memastikan tutup cangkir kopiku terpasang rapat. Intuisi prekognitifku saat itu hanya mengatakan bahwa kopiku dalam bahaya.
+
+## Perang Dingin Nutrisi dan Efek Samping yang Aneh
+
+Ruang guru pun terbelah. Bukan oleh perbedaan ideologi pendidikan atau perebutan jadwal mengajar yang strategis, melainkan oleh Bubuk Keajaiban Hijau. Terbentuklah dua faksi utama: Kubu Skeptis Rasionalis, yang dengan bangga kunaungi bersama Pak Joko Santoso, guru Matematika yang memandang dunia melalui lensa angka dan logika murni (dan menganggap *superfood* sebagai variabel tak tentu yang mengganggu persamaan kehidupan); dan Kubu Pengadopsi Awal yang Antusias, dipimpin oleh Bu Ida Ayu, guru Kesenian yang jiwanya selembut kanvas kosong dan mudah terpesona oleh segala hal baru (termasuk tren warna cat kuku terbaru dan, kini, BKH), serta Pak Tono Perkasa, guru Olahraga yang melihat BKH sebagai jalan pintas menuju kekuatan fisik legendaris tanpa harus repot-repot *squat jump*.
+
+Konflik dimulai secara halus. Kopi pagiku mulai terasa sedikit... bersahaja, seperti ada nuansa padang rumput setelah dipotong. Kue bolu pandan untuk merayakan ulang tahun Pak Kepala Sekolah, Pak Widodo, tiba-tiba memiliki gradasi warna hijau yang lebih mirip eksperimen laboratorium gagal daripada penganan lezat. Bu Laras, dengan senyum malaikat dan mata penuh keyakinan ilmiah (yang agak meragukan), menyangkal segala keterlibatan, meskipun serbuk hijau halus sering terlihat menempel di ujung jarinya.
+
+Lalu, keanehan-keanehan mulai bermunculan dengan frekuensi yang mengkhawatirkan. Bu Ida mengumumkan bahwa ia kini bisa "melihat" dan "melukis" aura rekan-rekannya. Hasilnya adalah serangkaian potret abstrak berwarna-warni yang, menurutnya, menangkap "esensi energi terdalam" kami. Auraku, katanya, berwarna "abu-abu kecokelatan dengan percikan keputusasaan ringan," yang jujur saja, tidak terlalu jauh dari kenyataan. Pak Tono, di sela-sela latihan lompat gawang di koridor (yang jelas melanggar peraturan sekolah), tiba-tiba mulai menjelaskan konsep ruang-waktu Einstein kepada siapa saja yang mau (atau tidak mau) mendengarkan, meskipun penjelasannya melibatkan analogi yang membingungkan tentang bola basket dan kecepatan lari. Yang paling mengganggu adalah keluhan Pak Joko bahwa angka-angka di buku teksnya mulai "bergoyang tidak sinkron" dan membentuk pola-pola aneh yang menyerupai tarian cha-cha.
+
+Kecurigaanku, yang awalnya hanya setingkat keraguan ringan, kini berkembang menjadi paranoia penuh. Aku mencoba menginterogasi Bu Laras, tetapi jawabannya selalu berputar-putar, dipenuhi istilah seperti "mikronutrien bioaktif," "resonansi seluler," dan "frekuensi harmonik kloroplas," yang terdengar lebih seperti mantra daripada sains. Fokusku tertuju padanya; dialah penyebar wabah hijau ini.
+
+## Hari Penilaian dan Eskalasi Kepala Sekolah
+
+Hari yang ditakuti pun tiba: hari penilaian kinerja tahunan oleh pengawas sekolah. Udara di ruang guru terasa tegang, lebih kental dari biasanya. Ini adalah hari di mana semua orang berusaha tampil sesempurna mungkin, menyembunyikan tumpukan tugas yang belum dinilai di bawah tumpukan tugas lain yang juga belum dinilai, dan memasang senyum profesional yang paling meyakinkan.
+
+Perang dingin BKH mencapai puncaknya. Kubu Bu Laras dengan agresif membagikan *smoothie* hijau terang yang diklaim sebagai "penambah kepercayaan diri instan." Kubu kami bertahan dengan kopi hitam sekuat aspal dan biskuit gandum tawar sebagai simbol perlawanan pasif. Di tengah ketegangan itu, Pak Kepala Sekolah, Pak Widodo—sosok yang biasanya setenang dan sedatar permukaan meja birokrasi—tanpa sengaja meraih gelas *smoothie* BKH dosis super tinggi yang sebenarnya disiapkan Bu Laras untuk dirinya sendiri sebagai "booster presentasi pamungkas."
+
+Efeknya tidak instan, tapi spektakuler. Sekitar sepuluh menit setelah menenggak minuman hijau itu, mata Pak Widodo yang biasanya sayu tiba-tiba melebar. Beliau berdiri, naik ke atas meja rapat dengan kelincahan yang mengejutkan untuk pria seusianya, dan dengan suara lantang memproklamasikan bahwa seluruh sistem penilaian kinerja adalah bagian dari konspirasi kadal intergalaksi yang bertujuan mencuri resep rahasia rendang neneknya. Puncaknya, beliau mulai menyanyikan lagu "Bengawan Solo" dengan lirik yang digubah secara improvisasi menjadi daftar bahan dan langkah-langkah membuat salad *quinoa* organik. Ruang guru terdiam. Pengawas sekolah menjatuhkan pulpennya. Seekor cicak di dinding tampak berpikir keras.
+
+## Intervensi Tak Terduga dari Sumber yang Paling Diam
+
+Di tengah kekacauan absolut itu, sesosok figur yang familier namun jarang diperhatikan muncul dari sudut ruangan. Mbah Karto, petugas kebersihan sekolah yang usianya mungkin setua fondasi bangunan ini dan bicaranya sehemat penggunaan air di musim kemarau, berjalan tenang menuju meja Bu Laras. Dengan gerakan yang mantap, ia mengambil blender yang masih menyisakan residu hijau.
+
+Semua mata tertuju padanya. Keheningan yang aneh menyelimuti ruangan, hanya diselingi oleh gumaman Pak Widodo tentang manfaat biji chia bagi kesehatan reptil.
+
+"Ini," Mbah Karto memulai, suaranya serak namun jelas, memecah keheningan. "Bubuk ini campuran daun kelor sama bayam liar dari kebon belakang. Bagus memang." Ia berhenti sejenak, menatap Bu Laras. "Tapi Nduk Laras ini kayaknya nggak sengaja ikut masukin jamur kecil-kecil yang tumbuh dekat tumpukan kompos Mbah." Ia mengangkat jari telunjuknya yang keriput. "Jamur itu... yah, kalau kata cucu Mbah yang kuliah biologi, punya efek bikin... *seneng* sedikit kalau kebanyakan."
+
+Bu Laras tampak pucat pasi. Wajahnya yang tadi bersinar karena keyakinan *superfood* kini berubah menjadi topeng horor nutrisi. Blog "Hidup Sehat Alami Nenek Sihir" yang diikutinya ternyata tidak mencantumkan peringatan tentang potensi efek samping psikoaktif dari jamur kompos liar. Dia pikir dia sedang memimpin revolusi kesehatan, padahal dia hanya secara tidak sengaja mengubah ruang guru menjadi laboratorium eksperimen halusinogen ringan.
+
+## Akibat dari Ambisi Hijau
+
+Pak Widodo akhirnya berhasil dibujuk turun dari meja dengan kombinasi segelas besar air putih, janji palsu tentang perjalanan dinas ke Bali, dan ancaman halus pemotongan tunjangan jabatan. Beliau kemudian duduk diam di kursinya, menatap kosong ke arah potret aura Bu Ida, sesekali bergumam tentang tekstur *quinoa*.
+
+Bu Laras, setelah pulih dari syoknya, meminta maaf kepada semua orang dengan suara gemetar, meskipun ia tetap bersikeras bahwa setidaknya daun kelor dalam BKH itu adalah kualitas ekspor. Kubu Pengadopsi Awal tampak sedikit malu, meskipun Pak Tono masih mencoba melakukan beberapa *plank* sambil mengutip filsuf Yunani secara acak.
+
+Kehidupan di ruang guru perlahan kembali normal, atau setidaknya senormal mungkin untuk tempat yang dihuni oleh sekumpulan pendidik yang sedikit eksentrik. Bu Ida masih sesekali mencoba "membaca" warna teh celup di cangkirku, dan Pak Joko bersumpah angka 7 masih sering mengedip padanya.
+
+Malam itu, aku menulis di buku catatanku: "Insiden BKH. Kesimpulan: 1. Antusiasme berlebih terhadap tren kesehatan bisa berbahaya. 2. Jangan pernah meremehkan pengetahuan botani petugas kebersihan. 3. Kopi hitam pekat tetap merupakan satu-satunya *superfood* yang bisa diandalkan. Pelajaran sejarah hari ini: bahkan revolusi nutrisi bisa berakhir dengan kekacauan tak terduga."
+
+Sementara itu, di sudut ruang guru yang kini kembali beraroma kopi basi, Mbah Karto melanjutkan pekerjaannya, menyapu sisa-sisa bubuk hijau dengan senyum tipis yang penuh teka-teki. Mungkin, hanya mungkin, ia tahu persis jamur mana yang harus dipetik dan mana yang tidak.
+
+---
+**Illustration:** "A chaotic school staff room scene. In the center, a stunned, middle-aged female teacher in a lab coat holds an empty blender, looking horrified. Around her, other teachers react bizarrely: one is trying to paint the 'aura' of a coffee pot, another is doing one-handed push-ups while looking confused, and the school principal stands triumphantly on a desk, wearing a tie askew, gesturing wildly like a conductor leading an invisible orchestra of vegetables. Scattered everywhere are remnants of green powder and half-eaten, suspiciously green snacks. An old janitor sweeps nearby with a knowing smirk."

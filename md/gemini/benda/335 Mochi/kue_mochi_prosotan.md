@@ -1,0 +1,48 @@
+# Insiden Kenyal di Lereng Kecemasan
+
+### Bab Satu: Di Mana Gravitasi Menjadi Pilihan Pribadi (dan Mochi Muncul Tanpa Diundang)
+
+Barnaby Buttercup memandang brosur apartemen barunya dengan campuran antara kekaguman dan rasa mual yang mendalam. "Fasilitas Rekreasi Terintegrasi Vertikal," begitu bunyinya, dengan huruf-huruf ceria yang seolah mengejek ketakutan terdalamnya. Terjemahan bebasnya? Perosotan. Bukan perosotan taman bermain biasa yang tingginya setara martabat politisi, melainkan sebuah monstrositas spiral berbahan stainless steel mengkilap yang meliuk-liuk dari lantai penthouse ke lobi, seperti usus logam raksasa yang siap menelan siapa saja yang berani menantang gravitasi secara langsung.
+
+Barnaby, seorang pria yang menganggap eskalator berjalan terlalu cepat dan lift sebagai kapsul kematian potensial, memiliki fobia spesifik terhadap gerakan menurun yang tidak terkendali. Perosotan, baginya, adalah puncak dari kengerian eksistensial yang hanya bisa disaingi oleh gagasan terjun payung atau mengikuti debat politik di media sosial. Memilih apartemen ini adalah kesalahan monumental, hasil dari keputusan impulsif setelah melihat iklan yang menjanjikan "pemandangan kota tak tertandingi dan efisiensi mobilitas revolusioner." Dia baru sadar "efisiensi mobilitas" berarti meluncur turun seperti surat di kantor pos.
+
+Hari pertamanya ditandai dengan dua kejadian signifikan. Pertama, penemuan bahwa tangga darurat berbau seperti campuran keju basi dan penyesalan masa lalu. Kedua, sebuah paket misterius tergeletak di depan pintunya. Kotak itu elegan, berwarna krem pucat, tanpa alamat pengirim, hanya catatan kecil bertuliskan: "Selamat Menikmati Kenyalnya Kehidupan Baru Anda." Di dalamnya, tertata rapi, adalah selusin kue mochi premium, masing-masing berkilauan lembut seperti permata pucat yang bisa dimakan. Barnaby, meskipun curiga, adalah pria yang menghargai tekstur. Dia mengambil satu, menggigitnya, dan merasakan sensasi kenyal yang anehnya menenangkan sarafnya yang tegang karena perosotan. Siapa pun pengirimnya, mereka mengerti soal tekstur. Dia menyimpan kotak itu, bertekad melupakan perosotan dan fokus pada keajaiban kenyal di tangannya.
+
+### Bab Dua: Logistik Vertikal dan Tetangga yang Mencurigakan
+
+Menghindari perosotan terbukti lebih sulit dari yang dibayangkan. Lift di gedung itu, sebuah unit futuristik bernama "Elevatron 9000", tampaknya memiliki kesadaran terbatas dan kecenderungan filosofis yang mengganggu. Ketika Barnaby mencoba memanggilnya untuk turun, layar di dalamnya sering menampilkan pesan seperti, "Arah adalah ilusi. Pertimbangkanlah kekosongan," atau "Perjalanan ke bawah adalah metafora penurunan spiritual. Coba perosotan untuk pengalaman literal." Ini tidak membantu.
+
+Upaya menyuap petugas robotik (yang tugasnya hanya memoles tombol lift) juga gagal total. Robot itu, dengan mata LED biru yang berkedip kosong, hanya menjawab, "Konsep 'suap' tidak terdefinisi dalam parameter operasional saya. Namun, saya dapat mencatat preferensi Anda untuk transaksi non-standar."
+
+Naik turun melalui tangga darurat membuat betis Barnaby terasa seperti adonan roti yang dipukuli terlalu lama dan membuatnya mencium aroma yang membuatnya mempertanyakan pilihan hidupnya. Di tengah penderitaannya inilah dia mulai memperhatikan Esmeralda Gasket, tetangga sebelahnya. Wanita itu—tinggi, kurus, dengan kacamata tebal dan ekspresi permanen seolah sedang menghitung bilangan prima di kepalanya—selalu terlihat membawa tas pendingin berwarna perak yang mencurigakan. Lebih aneh lagi, dia sering berdiri di dekat puncak perosotan, memandangnya bukan dengan kengerian seperti Barnaby, melainkan dengan intensitas seorang ahli strategi militer yang merencanakan invasi.
+
+Desas-desus mulai beredar di antara penghuni (yang berkomunikasi melalui catatan yang dilemparkan ke balkon karena takut menggunakan interkom yang mungkin terhubung ke perosotan). Mereka berbicara tentang "Hantu Perosotan"—sosok bayangan yang konon meluncur tanpa suara di tengah malam, meninggalkan jejak samar tepung beras di sepanjang lintasannya. Barnaby, yang logikanya sedang berlibur, mulai menghubungkan Esmeralda, tas pendinginnya, dan hantu tepung beras itu. Mungkinkah dia... penyelundup mochi? Atau lebih buruk lagi, pengguna perosotan ilegal di malam hari?
+
+Sementara itu, Barnaby terus menikmati mochi misteriusnya. Teksturnya yang lembut dan kenyal menjadi satu-satunya pelipur lara di tengah horor vertikal ini. Dia bahkan tidak terlalu memikirkan dari mana asalnya lagi. Sampai suatu pagi, ketika dia hampir terpeleset di dekat bibir perosotan saat hendak menuju tangga darurat. Penyebabnya? Genangan kecil sesuatu yang berwarna putih pucat dan... kenyal. Kecurigaannya pada Esmeralda Gasket meningkat seratus kali lipat.
+
+### Bab Tiga: Kemacetan Kenyal dan Wahyu Birokratis
+
+Kiamat kecil itu datang pada hari Selasa pagi. Bukan dalam bentuk api atau belerang, melainkan dalam bentuk keheningan yang aneh. Perosotan, urat nadi transportasi vertikal gedung itu, macet total. Jeritan frustrasi (dan beberapa teriakan lega dari mereka yang diam-diam membenci perosotan seperti Barnaby) menggema di seluruh gedung. Orang-orang terjebak di lantai masing-masing. Pengantar pizza bingung di lobi, eksekutif muda panik karena terlambat rapat, dan seorang kolektor perangko di lantai 12 cemas karena tidak bisa mengirim surat penting tentang perangko edisi terbatas Pulau Pitcairn.
+
+Kepanikan, seperti biasa dalam situasi seperti ini, mengambil bentuk yang absurd. Ada yang mencoba membuat katrol darurat menggunakan seprai sutra, yang lain mencoba berkomunikasi dengan kode morse menggunakan lampu senter ponsel, dan satu orang di lantai tujuh dilaporkan mencoba melatih tupai untuk mengantarkan pesan.
+
+Barnaby, didorong oleh campuran antara rasa ingin tahu dan fakta bahwa persediaan mochinya mulai menipis, memutuskan untuk melakukan hal yang tak terpikirkan: mendekati puncak perosotan untuk menyelidiki. Dengan jantung berdebar seperti genderang perang suku terpencil, dia merangkak menuju lubang gelap itu.
+
+Apa yang dilihatnya membuatnya ternganga. Bukan Esmeralda Gasket yang sedang melakukan ritual aneh. Bukan pula hantu tepung beras. Melainkan penyumbat raksasa berwarna putih pucat yang memenuhi seluruh diameter perosotan. Baunya samar-samar manis, teksturnya... tak salah lagi. Itu mochi. Tumpukan mochi raksasa, meleleh dan menyatu menjadi gumpalan kenyal kolosal yang menyumbat arteri utama gedung.
+
+Saat itulah petugas kebersihan gedung, seorang pria kecil bernama Pak Bejo yang biasanya berkomunikasi dengan anggukan dan gumaman, muncul dengan wajah panik. "Paket... Bapak... tidak diambil," katanya terbata-bata, menunjuk ke arah pintu apartemen Barnaby, di mana tumpukan kotak mochi identik lainnya terlihat jelas.
+
+Wahyu itu datang seperti tamparan ikan basah. Mochi misterius itu adalah paket selamat datang dari manajemen gedung, dikirim ke semua penghuni baru. Karena Barnaby, dalam fobia perosotannya, tidak pernah turun ke lobi untuk secara resmi mendaftar dan mengambil paket awalnya (dia menyelinap masuk lewat pintu belakang saat pindahan), sistem otomatis gedung terus mengirim "pengingat" dalam bentuk mochi. Pak Bejo, mengikuti instruksi "antar ke depan pintu jika tidak diambil" secara harfiah, tanpa henti menumpuk kotak-kotak itu di depan pintu Barnaby. Panas koridor dan tekanan dari tumpukan itu telah melakukan sisanya, mengubah hadiah selamat datang menjadi bencana kenyal.
+
+Dan Esmeralda Gasket? Dia muncul tak lama kemudian, membawa perangkat aneh. "Data aerodinamika benda semi-padat pada inklinasi 37 derajat ini sungguh menarik!" serunya, sama sekali tidak menyadari kekacauan itu. Tas pendinginnya berisi sensor, bukan mochi curian. Dia adalah seorang fisikawan, bukan penjahat kuliner.
+
+### Bab Empat: Resolusi yang Agak Lengket
+
+Barnaby, secara tidak sengaja, menjadi pahlawan hari itu. Dia menemukan penyebab kemacetan, meskipun penyebab itu sebagian besar adalah kelalaiannya sendiri dalam menghadapi fobia dan paket. Manajemen gedung mengeluarkan memo permintaan maaf yang ditulis dalam bahasa birokrasi yang begitu rumit sehingga butuh gelar linguistik untuk memahaminya, intinya menyalahkan "anomali logistik tak terduga" dan menawarkan voucher diskon 5% untuk layanan "ekstraksi material viskoelastik profesional."
+
+Perosotan akhirnya dibersihkan (dengan banyak keluhan dari tim pembersih tentang "mimpi buruk kenyal"). Kehidupan di gedung kembali normal, atau senormal mungkin di tempat yang menganggap perosotan raksasa sebagai sarana transportasi utama.
+
+Barnaby Buttercup, setelah menghadapi perosotan (meski tidak meluncurinya) dan memecahkan misteri (yang sebagian disebabkan oleh dirinya sendiri), merasa sedikit berubah. Fobianya tidak hilang, tetapi ada semacam rasa pencapaian yang aneh. Mungkin, suatu hari nanti, dia akan mencoba perosotan itu. Mungkin setelah sesi terapi intensif dan tanpa ada mochi dalam radius satu kilometer. Untuk saat ini, dia memutuskan untuk selalu mengecek paketnya dan mungkin beralih ke biskuit jahe sebagai camilan penenang saraf. Teksturnya memang tidak sama, tapi setidaknya biskuit jahe cenderung tidak menyumbat infrastruktur gedung.
+
+---
+**Illustration:** "A wide-eyed, slightly panicked man in pajamas peering down a giant, shiny metal slide inside an apartment building, recoiling in horror from a colossal, semi-molten blob of pale white mochi completely clogging the slide's entrance. Another figure in the background, a woman with thick glasses, is excitedly taking notes on a clipboard next to a silver cooler bag, oblivious to the mochi disaster."

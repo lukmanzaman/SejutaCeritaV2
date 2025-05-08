@@ -1,0 +1,70 @@
+# Pergerakan Sentimen di Lantai Bursa
+
+## Sebuah Pagi yang Kurang Beruntung, Atau Mungkin Tidak?
+
+Bambang Sutejo terbangun dengan perasaan bahwa alam semesta sedang mempermainkannya secara pribadi. Bukan jenis permainan ramah tamah seperti cilukba atau petak umpet, melainkan jenis permainan di mana alam semesta menyembunyikan kunci motor Anda tepat ketika Anda terlambat rapat penting, menggantinya dengan seekor tupai yang mengenakan topi fedora kecil dan membawa tas kerja mini. Kepala Bambang terasa seperti baru saja digunakan sebagai gong dalam konser gamelan eksperimental yang melibatkan banyak sekali simbal dan teriakan primata.
+
+Di tengah kabut pasca-tidur dan residu samar-samar ingatan tentang promo sikat gigi elektrik sonik yang sangat menggiurkan semalam, sebuah notifikasi email bersinar di layar ponselnya dengan kecerahan yang ofensif. Subjeknya: "Selamat! Transaksi Saham SST Anda Berhasil!". Isinya lebih membingungkan lagi: sebuah sertifikat digital mewah berbingkai emas virtual, menyatakan bahwa Bambang Sutejo kini adalah pemilik sah dari SATU (1) Lot Saham Preferen Kelas C Sub-Sektor Minor Varietas Domestik dari PT Sentimen Sentosa Tbk., kode emiten: GEMBIRA. Saham spesifik: "Kebahagiaan Minor Akibat Menemukan Uang Koin di Saku Celana Lama".
+
+"Sentimen Sentosa?" gumam Bambang, mencoba memijat pelipisnya agar otaknya berhenti berputar seperti mesin cuci yang kelebihan muatan. "Saham... Kebahagiaan?" Ini pasti lelucon. Atau mungkin efek samping dari minuman energi rasa leci yang diminumnya semalam karena tertulis "Meningkatkan Produktivitas Hingga Level Dewa". Dia tidak ingat pernah berurusan dengan saham, apalagi saham yang terdengar seperti sesuatu yang akan dijual oleh motivator yang terlalu banyak minum kopi.
+
+Narator cerita ini—yang kebetulan adalah Bambang sendiri, mencoba merekonstruksi kejadian dengan ingatan serapuh kerupuk kena hujan—ingin menjelaskan. PT Sentimen Sentosa Tbk. (SST) adalah entitas korporat yang, melalui serangkaian manuver bisnis yang brilian atau mungkin hanya kebetulan kosmik yang luar biasa, berhasil mengklaim monopoli de facto atas *pengukuran dan komodifikasi* perasaan di kota metropolitan tempat Bambang tinggal. Mereka tidak menjual kebahagiaan itu sendiri—itu ilegal dan secara logistik merepotkan—tetapi mereka menjual *hak* untuk berspekulasi atas fluktuasi kebahagiaan kolektif, yang mereka ukur menggunakan metode proprietary yang sangat rahasia dan, terus terang, agak mencurigakan. Membeli saham "Kebahagiaan Minor" pada dasarnya seperti bertaruh apakah rata-rata warga kota akan menemukan lebih banyak atau lebih sedikit koin di saku celana mereka minggu ini. Sebuah konsep yang begitu absurd sehingga, tentu saja, menjadi sangat populer di kalangan investor yang bosan dengan saham membosankan seperti minyak atau teknologi.
+
+## Birokrasi Emosional dan Efek Samping yang Aneh
+
+Bertekad untuk membatalkan transaksi yang jelas-jelas dilakukan di bawah pengaruh diskon besar-besaran dan kafein dosis tinggi, Bambang mencoba menghubungi layanan pelanggan SST. Setelah melewati labirin IVR (Interactive Voice Response) yang tampaknya dirancang oleh filsuf eksistensialis ("Tekan 1 jika Anda *merasa* ingin berbicara dengan perwakilan. Tekan 2 jika keberadaan Anda adalah ilusi fana belaka. Tekan 3 untuk kembali ke menu utama, jika 'kembali' memang memiliki makna objektif"), dia akhirnya terhubung dengan seorang agen bernama Budi Ceriawan.
+
+"Selamat pagi yang *bersemangat*!" sapa Budi dengan nada yang terlalu ceria untuk jam delapan pagi. "Ada *gelombang positif* apa yang bisa saya bantu hari ini?"
+
+Bambang menjelaskan situasinya. Budi mendengarkan dengan penuh simpati palsu. "Ah, *penyesalan pembeli*! Itu tercatat di sub-indeks 'Kesedihan Transaksional Ringan', kode KESEL7b. Sayangnya, Bapak Sutejo, untuk menjual kembali saham GEMBIRA-KMAMCPSL (Kebahagiaan Minor Akibat Menemukan Uang Koin di Saku Celana Lama), Anda perlu mengisi Formulir Pembatalan Sentimen F-47b/zeta."
+
+"Di mana saya bisa mendapatkannya?" tanya Bambang.
+
+"Tentu saja di portal investor kami! Formulirnya tersedia dalam format PDF interaktif, ditulis dalam bahasa standar operasional kami, yaitu campuran unik antara Bahasa Indonesia formal era Orde Baru dan bahasa Klingon yang kami lisensikan ulang dari Paramount Pictures, dengan sedikit sentuhan aksara Jawa kuno untuk estetika. Sangat mudah!" jelas Budi, sama sekali tidak membantu.
+
+Selain kerumitan birokrasi, Bambang mulai merasakan efek samping aneh dari kepemilikan sahamnya. Ketika berita lokal melaporkan penemuan dompet hilang berisi Rp 5.000,- oleh seorang nenek baik hati, Bambang tiba-tiba merasa *sedikit* lebih gembira, seolah-olah ada gelembung soda kecil meletup di dadanya. Sebaliknya, ketika sebuah artikel mengeluhkan sulitnya mencari parkir di pusat kota, dia merasakan secuil kemurungan yang tak dapat dijelaskan. Sepertinya, kepemilikan saham itu membuatnya secara halus terhubung dengan fluktuasi emosi kolektif yang diwakilinya. Ini sangat mengganggu, terutama saat dia mencoba menonton film komedi dan malah merasa agak sedih karena saham "Kepuasan Menonton Film Lucu" (KETAWA-PUAS) sedang turun.
+
+Dalam usahanya mencari jalan keluar, dia bertemu beberapa tokoh kunci dalam ekosistem saham emosi ini. Ada pialangnya, Pak Wiryo Atmosfero, yang selalu menjelaskan pergerakan pasar dengan metafora cuaca yang membingungkan ("Indeks 'Senyum Simpul' hari ini cerah berawan dengan kemungkinan hujan 'Tawa Kecil' di sore hari, hindari investasi di zona 'Muka Masam Badai Tropis'"). Ada juga sekelompok aktivis anti-monopoli emosi yang dipimpin oleh seorang wanita bernama Hening Jiwa, yang metode protes utamanya adalah duduk diam di depan kantor SST sambil memegang spanduk kosong, karena berbicara atau menunjukkan emosi bisa dianggap memanipulasi pasar.
+
+Dan tentu saja, ada Ibu Ratna Gemilang, CEO SST yang karismatik dan sedikit menakutkan. Senyumnya terpampang permanen, seolah dioperasi plastik oleh ahli robotika. Dia berbicara dalam aliran jargon korporat yang dipelintir hingga kehilangan makna. "Di Sentimen Sentosa," katanya dalam sebuah wawancara TV yang ditonton Bambang dengan ngeri, "kami percaya pada *optimalisasi sinergi sentimental* dan *leveraging intangible emotional assets* untuk mendorong *shareholder happiness index* ke kuadran *profitabilitas positif berkelanjutan*! Kami tidak hanya menjual saham, kami menjual... *potensi perasaan*!"
+
+Bambang mulai curiga. Bagaimana mungkin sebuah perusahaan bisa begitu akurat mengukur dan memprediksi sesuatu yang se-abstrak kebahagiaan menemukan koin? Pasti ada teknologi canggih di baliknya. Gas tawa yang disemprotkan dari pendingin udara? Gelombang sonik pengatur mood? Dia memutuskan untuk menyusup ke Menara Sentimen, gedung pencakar langit berbentuk emoji tersenyum raksasa yang mendominasi cakrawala kota. Ini adalah ide yang buruk, tapi Bambang merasa dia tidak punya pilihan lain, terutama setelah saham "Kebahagiaan Minor"-nya anjlok karena laporan tentang penurunan jumlah celana lama yang beredar di pasar sekunder.
+
+## Rahasia di Balik Roda Hamster
+
+Menyelinap ke Menara Sentimen ternyata lebih mudah dari yang dibayangkan. Keamanan gedung lebih fokus pada pemeriksaan *tingkat keceriaan* pengunjung daripada kartu identitas. Bambang, dengan memasang ekspresi datar yang dia pelajari dari aktivis Hening Jiwa (yang ironisnya membuat penjaga keamanan curiga dia adalah pesaing dari "Bursa Efek Stoikisme"), berhasil masuk. Dia mencoba menyamar sebagai teknisi AC, lalu petugas pengantar galon, dan akhirnya, dalam keputusasaan, dia bersembunyi di balik pot tanaman ficus besar dan mencoba *berjalan* pelan mengikuti seorang karyawan. Entah bagaimana, itu berhasil.
+
+Dia mengikuti tanda bertuliskan "Pusat Kendali Fluktuasi Sentimen - Akses Terbatas Hanya Untuk Personel Dengan Tingkat Kebahagiaan Minimal 7.8/10". Mengabaikan peringatan itu (tingkat kebahagiaannya saat itu mungkin sekitar 2.3/10, terutama karena daun ficus terus menggelitik hidungnya), dia mengintip ke dalam.
+
+Tidak ada superkomputer. Tidak ada tabung berisi gas aneh. Yang ada adalah ruangan raksasa yang dipenuhi ribuan, mungkin puluhan ribu, kandang hamster. Masing-masing hamster berlari dengan antusias di roda kecilnya. Setiap roda terhubung oleh kabel rumit ke sebuah layar LED kecil yang menampilkan grafik naik turun dan kode-kode saham seperti GEMBIRA, SEDIH-RINGAN, MARAH-LALU-LINTAS, dan tentu saja, KESEL7b.
+
+Di tengah ruangan, di atas platform yang ditinggikan, ada sebuah roda hamster raksasa, mungkin seukuran mobil kecil. Di dalamnya, seekor hamster gemuk berwarna oranye berlari dengan kecepatan impresif. Roda raksasa itu diberi label emas mencolok: "Gembul - Penggerak Indeks Kebahagiaan Utama (IKU)".
+
+"Menakjubkan, bukan?" sebuah suara serak berkata di belakang Bambang. Dia berbalik dan melihat seorang petugas kebersihan tua dengan seragam SST yang agak lusuh. "Mereka pikir ini semua teknologi canggih. Padahal intinya cuma ini."
+
+Pria tua itu, yang memperkenalkan diri sebagai Pak Tua (nama aslinya hilang dalam arsip perusahaan setelah kudeta manajemen), menjelaskan segalanya. SST tidak *mengontrol* emosi. Mereka hanya *mengukurnya*. Dan metode pengukuran mereka? Kecepatan lari hamster. Semakin bahagia dan energik hamster (biasanya karena diberi makanan enak atau mainan baru), semakin cepat mereka berlari, dan semakin tinggi harga saham emosi yang terkait. Gembul, si hamster raksasa, adalah indikator utama. Kecepatannya menentukan Indeks Kebahagiaan Utama kota itu. Monopoli SST adalah pada *meyakinkan semua orang* bahwa metode hamster ini adalah satu-satunya cara yang sah dan akurat untuk mengukur sentimen kolektif. Mereka telah menciptakan kebutuhan dan kemudian menjual solusinya, sebuah mahakarya kapitalisme absurd.
+
+Saat itulah Bambang menyadari sesuatu. Dia tidak membeli saham itu saat mabuk sikat gigi elektrik. Dia ingat sekarang: dia sedang berdiri dalam antrian toilet umum yang sangat panjang, merasa sangat bosan, dan tanpa sadar mengklik iklan pop-up di ponselnya yang berbunyi: "Merasa Hampa? Investasikan Kebosanan Anda Menjadi Potensi Kebahagiaan! Klik Di Sini!". Ternyata, rasa bosanlah yang membuatnya terjebak dalam kekacauan ini.
+
+## Kuaci, Kejatuhan, dan Keuntungan Tiga Ratus Perak
+
+Tiba-tiba, pintu Pusat Kendali terbuka. Ibu Ratna Gemilang masuk, diikuti oleh beberapa ajudan yang tampak tegang. "Laporan kuartalan menunjukkan penurunan *engagement* hamster sebesar 0.8%! Ini tidak bisa diterima! Tingkatkan suplai biji bunga matahari premium ke sektor 'Optimisme Jangka Pendek'!" perintahnya, senyum mekanisnya berkedut sedikit.
+
+Dalam kepanikan melihat CEO, Bambang tersandung kabel dan tanpa sengaja menumpahkan sekantong besar kuaci biji bunga matahari yang dibawanya sebagai bekal (karena dia tidak yakin apakah kantin SST menyajikan makanan nyata atau hanya *konsep* makanan). Kuaci itu tumpah tepat di jalur lari Gembul.
+
+Mata Gembul melebar melihat rejeki nomplok. Dengan semangat baru yang didorong oleh prospek karbohidrat dan lemak tak terbatas, Gembul mulai berlari dengan kecepatan yang belum pernah terjadi sebelumnya. Roda raksasa berputar begitu kencang hingga mengeluarkan percikan api kecil. Di layar utama, Indeks Kebahagiaan Utama melonjak vertikal seperti roket.
+
+Di luar Menara Sentimen, kota tiba-tiba dilanda gelombang euforia massal yang membingungkan. Orang-orang mulai tertawa terbahak-bahak tanpa alasan, menari tango dengan tiang lampu, dan saling melempar pujian berlebihan. Kemacetan lalu lintas berubah menjadi pesta jalanan dadakan. Tingkat kebahagiaan kota mencapai level yang biasanya hanya terlihat saat ada diskon besar-besaran atau tim sepak bola lokal menang.
+
+"Hentikan hamster itu!" jerit Ibu Ratna, senyumnya akhirnya pecah menjadi ekspresi panik murni. Dia berlari ke arah roda Gembul, tapi terpeleset kulit pisang yang entah bagaimana muncul di lantai (mungkin sisa makan siang salah satu hamster) dan jatuh dengan tidak elegan ke tumpukan Formulir F-47b/zeta yang baru dicetak.
+
+Di tengah kekacauan itu, Bambang, dengan refleks yang didorong oleh adrenalin dan keinginan untuk keluar dari situasi gila ini, mengeluarkan ponselnya dan membuka aplikasi trading SST. Saham GEMBIRA-KMAMCPSL miliknya sedang meroket. Dia menekan tombol 'JUAL SEMUA'. Transaksi berhasil.
+
+Pak Tua, sang petugas kebersihan, mengambil alih mikrofon interkom. "Perhatian, para hamster dan karyawan. Manajemen lama telah... terpeleset. Mulai hari ini, kita akan mendiversifikasi portofolio pengukuran emosi kita. Kita akan introduksi marmut untuk indeks 'Kecemasan Ringan Tapi Mengganggu' dan kelinci untuk 'Antisipasi Liburan Akhir Pekan'."
+
+Bambang berhasil menyelinap keluar dari gedung di tengah euforia yang masih berlangsung. Notifikasi baru masuk ke ponselnya: "Transaksi Jual Berhasil. Keuntungan: Rp 350,- (setelah dipotong biaya operasional hamster, pajak senyum wajib, dan iuran kebersihan roda)".
+
+Dia berjalan pulang, merasa sedikit lebih kaya (sangat sedikit) dan jauh lebih bingung tentang bagaimana roda perekonomian dan emosi dunia ini sebenarnya berputar. Dia memutuskan investasi berikutnya akan jauh lebih stabil dan bisa diprediksi: tutup botol limun langka. Setidaknya, tutup botol tidak memerlukan hamster untuk menentukan nilainya. Mungkin.
+
+---
+**Illustration:** "An absurdly large hamster wheel, the size of a small car, inside a futuristic control room filled with thousands of smaller hamster cages connected by wires to blinking LED screens showing stock market graphs. A giant, fat, orange hamster named Gembul is running frantically inside the large wheel, which is sparking. A man in a slightly disheveled office shirt (Bambang) is accidentally spilling a huge bag of sunflower seeds onto the wheel's track. In the background, a woman in a power suit (Ibu Ratna) is slipping on a banana peel near a massive pile of complex-looking forms. The overall mood is chaotic, brightly lit, and utterly ridiculous."

@@ -1,0 +1,80 @@
+# Pertarungan Telapak Tangan Demi Rebahan Hakiki
+
+Di sebuah dusun yang terselip di antara lembah menguap dan gunung yang suka bersin—atau mungkin hanya imajinasiku saja, kadang detail kecil suka kabur—terdapatlah sebuah komunitas unik bernama Kampung Lekas Lelah. Penduduknya memiliki satu tujuan mulia: mencapai tingkat kemalasan paripurna. Dan cara mereka menentukan siapa yang berhak meraih anugerah ini? Tentu saja, melalui ritual sakral adu jari sejagat: Hompimpa Alaihim Gambreng. Kompetisi ini bukanlah sekadar permainan anak-anak, melainkan pilar peradaban mereka, penentu nasib harian, mingguan, bahkan tahunan, khususnya dalam hal siapa yang berhak tidak melakukan apa-apa.
+
+## ## Sang Maestro Kemalasan dan Batu Keberuntungan Anehnya
+
+Di puncak hierarki kemalasan Kampung Lekas Lelah bertenggerlah sosok legendaris, Pak Sobirin. Bukan karena ia paling tua atau paling bijaksana dalam arti konvensional. Oh, bukan. Pak Sobirin adalah jawara bertahan Hompimpa selama tujuh tahun berturut-turut—sebuah prestasi yang membuatnya dihormati sekaligus sedikit ditakuti. Konon, keberuntungannya dalam hompimpa bukan sekadar kebetulan. Ia memiliki teori-teori rumit melibatkan fase bulan sabit waxing gibbous, arah angin timur laut yang membawa aroma petai bakar, dan posisi jempol kaki kiri relatif terhadap garis khatulistiwa saat hompimpa dilangsungkan.
+
+Pak Sobirin jarang terlihat bergerak cepat. Bahkan untuk menggaruk hidungnya yang gatal, ia memerlukan perencanaan strategis dan tiga kali putaran hompimpa internal (antara jari telunjuk, jari tengah, dan kelingkingnya sendiri) untuk menentukan jari mana yang paling 'malas' bergerak dan paling pantas mendapat kehormatan menggaruk. Kemenangannya memberinya hak istimewa: dipayungi daun talas raksasa oleh relawan desa (yang kalah hompimpa pagi itu), disuapi bubur sumsum melalui sistem katrol bambu yang rumit, dan yang paling penting, dibebaskan dari kewajiban mendengarkan gosip terbaru—sebuah siksaan bagi mereka yang aktif.
+
+Rahasia kemenangannya, selain teori-teori kosmiknya yang meragukan, adalah sebuah kerikil. Bukan sembarang kerikil. Bentuknya lonjong pipih dengan lubang kecil di tengah, berwarna cokelat kusam seperti roti gosong yang terlupakan. Pak Sobirin menemukannya bertahun-tahun lalu di dekat kandang bebek Pak Lurah yang bebeknya terkenal filosofis. Ia selalu menggenggam kerikil ini di saku celananya saat bertanding, meyakini batu itu menyerap energi 'malas' alam semesta dan menyalurkannya ke telapak tangannya. Beberapa warga berbisik batu itu adalah telur naga yang gagal menetas, yang lain bilang itu fosil kue donat purba. Pak Sobirin sendiri tidak peduli; yang penting, kerikil itu—yang ia beri nama 'Si Pemalas'—selalu ada bersamanya. Aku sendiri tidak yakin apakah batu itu benar-benar berpengaruh, ingatanku soal detail mistis seperti ini memang payah.
+
+## ## Ambisi Bu Tempeh dan Latihan Kuantum
+
+Namun, takhta Pak Sobirin tidak pernah aman. Setiap tahun, penantang baru muncul, didorong oleh keinginan membara untuk merasakan nikmatnya rebahan tanpa gangguan. Penantang terkuat tahun ini, seperti juga tahun-tahun sebelumnya, adalah Bu Tempeh. Seorang wanita paruh baya dengan semangat kompetitif yang bisa membuat api unggun minder. Bu Tempeh menghabiskan waktu luangnya (yang ironisnya cukup banyak karena ia sering kalah hompimpa untuk tugas-tugas ringan) meneliti teknik-teknik hompimpa mutakhir dari berbagai sumber: artikel daring berjudul "Menangkan Hompimpa dengan Fisika Kuantum", video tutorial dari seorang guru spiritual di Tibet yang ternyata penjual obat kuat, hingga menafsirkan pola jatuhnya cicak di dinding rumahnya.
+
+Tahun ini, Bu Tempeh merasa sangat percaya diri. Ia mengklaim telah menemukan "Lipatan Telapak Kuantum"—sebuah teknik yang, menurutnya, memanfaatkan ketidakpastian Heisenberg untuk membingungkan pilihan lawan pada tingkat subatomik. Latihannya intens. Setiap pagi, ia berdiri di tepi sungai, bukan untuk mencuci, tapi untuk melakukan hompimpa melawan bayangannya sendiri di air, sambil menggumamkan rumus-rumus yang ia sendiri tidak sepenuhnya paham. "Alaihim Gambreng Entanglement!" serunya, mencoba menyatukan nasib telapak tangannya dengan telapak tangan bayangannya. Hasilnya seringkali hanya membuat ikan-ikan lele di sungai itu pusing.
+
+Banyak warga desa yang bertaruh Bu Tempeh akan berhasil kali ini. Aura optimismenya begitu kuat, sampai-sampai bunga-bunga di halaman rumahnya mekar lebih cepat tiga hari dari jadwal. Aku ingat pernah mendengar bisik-bisik kalau kemenangannya sudah diramalkan oleh dukun peramal cuaca lokal yang biasanya lebih akurat memprediksi hujan daripada pemenang hompimpa. Sepertinya tahun ini Pak Sobirin akan lengser, pikirku waktu itu. Atau mungkin aku salah dengar soal ramalan itu? Bisa jadi dukun itu meramal soal harga cabai.
+
+## ## Persiapan Turnamen Agung: Piala Kemalasan Abadi
+
+Menjelang Turnamen Hompimpa Tahunan—yang secara resmi dinamai "Piala Kemalasan Abadi"—atmosfer Kampung Lekas Lelah berubah. Udara terasa lebih berat, bukan karena cuaca, tapi karena konsentrasi kolektif warga memikirkan strategi tangan terbaik: telungkup atau telentang? Hitam atau putih? Gambreng atau tidak gambreng? Warung kopi Pak Gendut menjadi pusat analisis strategi. Papan catur diganti dengan papan hompimpa raksasa, bidak-bidaknya adalah replika tangan dari kayu nangka.
+
+Joko 'Si Lamban', seorang pemuda yang secara alami dianugerahi rasa malas luar biasa tapi memiliki nasib hompimpa paling sial sedunia, hanya bisa menghela napas. Setiap tahun ia berharap menang, agar bisa menyalurkan bakat alaminya secara resmi. Tapi entah kenapa, tangannya selalu salah posisi. Ia lebih sering berakhir menyapu halaman balai desa atau menjadi 'kipas manusia' untuk Pak Sobirin. "Mungkin aku harus mencoba hompimpa pakai kaki," gumamnya putus asa suatu sore, sambil menyapu daun-daun kering dengan gerakan yang lamban luar biasa.
+
+Sementara itu, Pak Sobirin tetap tenang. Ia menghabiskan hari-harinya dengan bermeditasi di hammock kesayangannya, sesekali membuka mata untuk mengamati arah terbang capung atau menghitung jumlah semut yang merayap di tiang hammock. Kerikil 'Si Pemalas' digosok-gosoknya perlahan. Ia percaya, kemalasan sejati bukanlah sesuatu yang bisa dipaksakan dengan teknik rumit ala Bu Tempeh. Kemalasan sejati adalah seni pasrah pada aliran takdir hompimpa. Setidaknya, begitulah interpretasinya pada kemenangannya yang beruntun. Ia bahkan menerbitkan buku tipis berisi kumpulan aforisme kemalasannya, seperti "Lebih baik terlambat daripada tidak malas sama sekali" atau "Usaha adalah awal dari kelelahan." Buku itu tidak laku, tentu saja. Siapa yang mau repot-repot membacanya?
+
+## ## Hari Penentuan: Ketegangan di Arena Hompimpa
+
+Akhirnya, hari Turnamen Piala Kemalasan Abadi tiba. Arena utama, sebuah lapangan berumput hijau (yang dipotong oleh para pecundang hompimpa mingguan), dipenuhi warga. Wasit hompimpa, Pak Lurah sendiri—yang terpilih secara aklamasi karena beliau terlalu malas untuk menolak jabatan itu—duduk di kursi tinggi yang terbuat dari rotan dan bantal kapuk. Atmosfer begitu tegang, bahkan angin pun seolah berhenti berembus, terlalu malas untuk mengganggu konsentrasi para peserta.
+
+Babak penyisihan berlangsung cepat dan brutal. Satu per satu kontestan berguguran, mimpi mereka untuk rebahan seharian pupus oleh satu pilihan tangan yang salah. Ada yang menangis, ada yang menggerutu, ada pula yang langsung tertidur di tempat karena kelelahan mental—sebuah bentuk kemalasan spontan yang tidak dihitung. Joko Si Lamban, seperti biasa, kalah di babak pertama melawan seorang nenek berusia 90 tahun yang tangannya gemetaran hebat sehingga dianggap sebagai 'gerakan acak strategis'. Joko hanya bisa pasrah dan mengambil sapu lidi yang seolah sudah ditakdirkan untuknya.
+
+Akhirnya, tibalah babak final yang ditunggu-tunggu: Pak Sobirin melawan Bu Tempeh. Keduanya berdiri berhadapan di tengah arena. Pak Sobirin tampak mengantuk seperti biasa, satu tangannya di dalam saku, menggenggam erat kerikil 'Si Pemalas'. Bu Tempeh, sebaliknya, tampak berenergi, matanya menyala-nyala, kedua tangannya diletakkan di pinggang, siap melakukan 'Lipatan Telapak Kuantum' andalannya.
+
+"HOMPIMPA ALAIHIM GAMBRENG!" seru Pak Lurah dengan suara yang nyaris tak terdengar karena kemalasan pita suaranya.
+
+Kedua finalis mengangkat tangan mereka. Pak Sobirin dengan gerakan lambat, Bu Tempeh dengan kecepatan mengaburkan. Mereka mengayunkan tangan tiga kali, sesuai ritus. Penonton menahan napas. Bahkan jangkrik di rerumputan pun berhenti berbunyi, mungkin sedang hompimpa juga untuk menentukan siapa yang berhak berbunyi selanjutnya.
+
+## ## Insiden Rujak Cingur dan Kerikil yang Berperan
+
+Saat tangan mereka siap menunjukkan pilihan terakhir—telungkup atau telentang—terjadi sesuatu yang tak terduga. Entah dari mana asalnya, seekor ayam jago berwarna pelangi (ayam ini memang terkenal eksentrik di desa) tiba-tiba berlari melintasi arena, dikejar oleh pemiliknya yang membawa sepiring rujak cingur. Dalam kekacauan itu, si pemilik ayam tersandung akar pohon waru yang tumbuh seenaknya di tepi arena. Piring rujak cingur melayang di udara, saus kacang dan potongan cingur beterbangan dalam gerakan slow-motion yang dramatis.
+
+Sebagian besar saus mendarat tepat di wajah Pak Lurah, membuatnya terdiam kaget dengan ekspresi bingung campur gurih. Namun, satu potongan cingur kenyal yang cukup besar, dengan lintasan parabola yang sempurna, terbang lurus ke arah tangan Bu Tempeh. Tepat sebelum tangannya menentukan pilihan final, potongan cingur itu mengenai punggung tangannya.
+
+"Aduh! Cingur siapa ini?!" pekik Bu Tempeh kaget sekaligus geli karena tekstur kenyalnya. Refleks, tangannya yang seharusnya melakukan Lipatan Kuantum super canggih itu malah bergerak acak, dan tanpa sengaja menunjukkan posisi telungkup.
+
+Di saat yang sama, Pak Sobirin, yang gerakannya memang selalu lambat, baru saja akan menentukan pilihannya. Kejadian rujak terbang itu sedikit mengganggunya, tapi tidak mengubah niatnya. Ia sudah memutuskan untuk memilih telentang, berdasarkan perhitungan posisi bintang Pari yang baru saja ia lihat sekilas di langit sore (meskipun saat itu masih siang bolong, tapi Pak Sobirin punya imajinasi waktu yang fleksibel). Ia pun menunjukkan posisi telentang.
+
+Semua terdiam. Pak Lurah masih sibuk membersihkan saus kacang dari janggutnya. Ayam pelangi sudah menghilang entah ke mana. Pak Sobirin menunjukkan telentang. Bu Tempeh, akibat insiden cingur, menunjukkan telungkup. Menurut aturan hompimpa Kampung Lekas Lelah yang paling dasar (satu-satunya aturan yang semua orang ingat karena paling simpel), jika hanya ada dua pemain, yang berbeda pilihan adalah yang kalah.
+
+Bu Tempeh kalah. Pak Sobirin menang lagi. Untuk kedelapan kalinya. Bukan karena teori bulan sabitnya, bukan karena Lipatan Kuantum Bu Tempeh gagal, tapi karena intervensi kosmik dari sepiring rujak cingur dan seekor ayam jago eksentrik.
+
+Namun, tunggu dulu. Ada satu detail lagi. Saat kekacauan terjadi, Joko Si Lamban, yang sedang menyapu di dekat arena (tentu saja dengan sangat lambat), melihat sesuatu yang berkilauan jatuh dari saku Pak Sobirin ketika sang juara sedikit terlonjak kaget oleh rujak terbang. Itu adalah kerikil 'Si Pemalas'. Joko, dengan niat baik ingin mengembalikannya, membungkuk untuk mengambilnya. Tepat saat Pak Sobirin dan Bu Tempeh menunjukkan tangan mereka, Joko, yang masih dalam posisi membungkuk dan memegang kerikil itu, secara refleks mengangkat tangannya yang bebas—juga dalam posisi telungkup, sama seperti Bu Tempeh.
+
+Ini mengubah segalanya! Sekarang ada tiga 'pemain' tak resmi di putaran final itu: Pak Sobirin (telentang), Bu Tempeh (telungkup), dan Joko (telungkup). Menurut aturan multi-pemain (aturan nomor 2 yang agak rumit dan sering dilupakan), pemain dengan pilihan tangan minoritas adalah pemenangnya.
+
+Pak Sobirin, dengan posisi telentang sendirian, adalah minoritas. Dia... menang? Tunggu, tidak. Aku salah ingat aturannya. Atau mungkin aturannya memang ambigu. Pak Lurah, setelah berhasil menjilat bersih sisa bumbu rujak di kumisnya, menggaruk kepalanya yang tidak gatal. "Menurut Anggaran Dasar Hompimpa pasal 3 ayat 7b subparagraf c... atau mungkin itu resep sambal pecel... sebentar..." Beliau tampak berpikir keras, sebuah aktivitas yang sangat melelahkan baginya.
+
+Setelah konsultasi singkat dengan buku aturan yang sudah agak lapuk (dan sepertinya beberapa halamannya hilang dimakan rayap pemalas), Pak Lurah akhirnya mengumumkan keputusannya dengan suara lesu: "Karena ada gangguan eksternal berupa unggas tak diundang dan kuliner terbang, serta partisipasi tak terduga dari petugas kebersihan lapangan... putaran ini dianggap... GABRENG! Ulang!"
+
+Namun, sebelum mereka sempat mengulang, kerikil 'Si Pemalas' yang masih dipegang Joko tiba-tiba memancarkan cahaya aneh. Mungkin hanya pantulan matahari sore, tapi cahaya itu menyilaukan mata Bu Tempeh dan Pak Sobirin sejenak. Ketika mereka bisa melihat lagi, Joko sudah tidak ada di tempat. Ia... tertidur pulas di bawah pohon waru, dengan kerikil 'Si Pemalas' tergolek di sampingnya. Ia tampak begitu damai, begitu malas, seolah-olah ia telah mencapai nirwana rebahan.
+
+Pak Lurah, terlalu lelah untuk berpikir lebih lanjut, menunjuk ke arah Joko yang tertidur. "Ya sudah. Dia yang paling menunjukkan semangat kemalasan saat ini. Joko Si Lamban pemenangnya! Piala Kemalasan Abadi tahun ini jatuh padanya!"
+
+Pak Sobirin dan Bu Tempeh hanya bisa melongo. Semua teori, semua latihan, semua strategi, dikalahkan oleh ketidaksengajaan, rujak cingur, ayam pelangi, kerikil aneh, dan kemampuan tidur di sembarang tempat milik Joko.
+
+## ## Era Baru Kemalasan (yang Agak Kikuk)
+
+Dan begitulah Joko Si Lamban, secara tidak sengaja dan tanpa usaha sedikit pun, menjadi Juara Kemalasan Kampung Lekas Lelah. Awalnya ia bingung saat dibangunkan dan diberi piala (yang bentuknya seperti bantal raksasa). Ia tidak terbiasa dilayani. Disuapi bubur dengan katrol membuatnya canggung. Dipayungi daun talas membuatnya merasa gerah. Ia bahkan merindukan aktivitas menyapunya yang lambat itu.
+
+Ternyata, menjadi malas secara profesional itu butuh bakat dan latihan tersendiri, sesuatu yang tidak dimiliki Joko meskipun ia pemalas alami. Pemerintahannya sebagai Raja Malas berlangsung agak kikuk. Ia sering lupa meminta dilayani, kadang malah menawarkan bantuan kepada 'relawan' yang seharusnya melayaninya. Kemalasan di Kampung Lekas Lelah memasuki era baru yang penuh ketidakpastian dan sedikit kekonyolan ekstra.
+
+Pak Sobirin dan Bu Tempeh, setelah kekecewaan awal, kini punya tujuan baru: menganalisis bagaimana insiden rujak, ayam, dan kerikil itu bisa terjadi, dan bagaimana memanfaatkannya untuk turnamen tahun depan. Pak Sobirin mulai mengembangkan teori 'Aerodinamika Kuliner Terbang dalam Konteks Hompimpa', sementara Bu Tempeh mencoba mencari ayam pelangi itu untuk diajak berdiskusi soal 'Strategi Pengalih Perhatian Unggas'.
+
+Dan kerikil 'Si Pemalas'? Joko menyimpannya, bukan karena percaya kekuatannya, tapi karena bentuknya enak digenggam saat tidur siang. Apakah itu benar-benar fosil donat purba? Ataukah hanya batu biasa? Mungkin kita tidak akan pernah tahu. Dan sejujurnya, siapa yang peduli? Memikirkannya saja sudah terlalu melelahkan.
+
+---
+**Illustration:** "A chaotic scene during the Hompimpa final in Kampung Lekas Lelah. In the center, Pak Sobirin (sleepy old man) shows an open palm (telentang), while Bu Tempeh (energetic middle-aged woman) grimaces as a piece of dark, saucy rujak cingur hits her hand, forcing it into a fist down (telungkup). Flying peanut sauce splatters the face of the lazy-looking Pak Lurah referee sitting on a tall rattan chair. A brightly colored rainbow rooster runs across the field in the background, chased by its owner who just tripped, sending the plate of rujak flying. In the foreground, Joko 'Si Lamban' (young man) is bending down to pick up a peculiar flat, brownish pebble with a hole in it (the 'Si Pemalas' pebble), accidentally making his free hand also show telungkup. The atmosphere is hilariously tense yet absurd."

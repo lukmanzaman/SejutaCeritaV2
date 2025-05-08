@@ -1,0 +1,48 @@
+# Fenomena Soket Berkilau dan Bling-Bling Kelas Pasar Malam
+
+## Sebuah Pengantar Mengenai Budi, Apartemennya, dan Sebuah Lubang di Dinding yang Terlalu Sempurna
+
+Budi Santoso adalah jenis pria yang jadwal hidupnya bisa diukir di atas batu nisan tanpa perlu banyak revisi. Setiap pagi pukul 6:07, bukan 6:05 atau 6:10, ia akan bangun, menyeduh kopi instan merek "Semangat Pagi Walau Dompet Menjerit", lalu berangkat kerja ke Divisi Pengarsipan Catatan Sipil Sektor 7G, tempat ia menghabiskan delapan jam sehari memastikan kertas-kertas penting tentang kelahiran, kematian, dan pernikahan orang lain tidak dimakan ngengat atau dijadikan bungkus gorengan oleh petugas kebersihan.
+
+Baru-baru ini, Budi pindah ke sebuah unit apartemen di gedung yang arsiteknya sepertinya memiliki dendam pribadi terhadap garis lurus dan sudut siku-siku. Dindingnya sedikit miring, lantainya berderit seperti sedang mengeluhkan pajak properti, dan keran airnya memiliki dua mode: menetes pelan atau menyembur dahsyat seperti meriam air anti huru-hara. Namun, di tengah segala ketidaksempurnaan yang oleh agen properti disebut sebagai "karakteristik vintage yang menawan" itu, ada satu anomali. Di dinding ruang tamu yang catnya mengelupas seperti kulit ular setelah hibernasi panjang, tertanam sebuah stop kontak listrik. Bukan stop kontak biasa yang warnanya gading kusam dan retak-retak. Oh, bukan. Stop kontak ini berkilauan, berwarna putih bersih, dengan desain minimalis modern yang membuatnya tampak seperti baru saja dicuri dari majalah desain interior Skandinavia dan dijejalkan ke dinding malang itu. Benda itu begitu sempurna, begitu kontras dengan lingkungannya, sehingga Budi merasa terganggu sekaligus terpesona. Ia bisa menghabiskan waktu berjam-jam (jika tidak dibatasi oleh kebutuhan makan dan tidur) hanya untuk menatap dua lubang simetris dan permukaan plastiknya yang licin tanpa cela itu.
+
+## Brosur Murahan yang Menjanjikan Keabadian (dalam Bentuk Plastik)
+
+Suatu sore yang lembap, saat Budi sedang melakukan ritual menatap stop kontak sambil mengunyah biskuit rasa kelapa yang teksturnya mirip amplas, matanya menangkap selembar kertas terlipat di lantai, tepat di bawah sang anomali berkilau. Itu adalah brosur lusuh berwarna mencolok yang mengiklankan "Perhiasan Imitasi 'Kilau Abadi': Kemewahan Sejati dengan Harga yang Tidak Membuat Anda Menjual Ginjal". Gambarnya menampilkan kalung-kalung emas palsu dengan batu-batuan plastik besar yang berkilauan secara agresif, seolah menantang matahari untuk adu silau.
+
+Normalnya, Budi akan mengabaikan sampah visual semacam itu. Ia bukan tipe orang yang tertarik pada perhiasan, apalagi yang palsu. Gaya busananya berkisar antara "pegawai negeri sipil" dan "saksi mata di pengadilan". Namun, entah kenapa, mungkin karena pengaruh medan energi aneh dari stop kontak itu, atau mungkin hanya karena kadar kafein dalam kopinya pagi itu sedikit berlebihan, Budi merasa ada dorongan kuat untuk memiliki salah satu kalung norak itu. Ia memilih model "Berlian Samudra Antartika"—sebuah liontin plastik biru besar yang tergantung di rantai berwarna kuning mencurigakan. Ia memesannya secara online melalui nomor WhatsApp yang tertera di brosur, sebuah proses yang melibatkan tawar-menawar alot dengan admin yang membalas pesannya menggunakan campuran bahasa gaul, singkatan aneh, dan emoji terong.
+
+## Rangkaian Eksperimen Colok-Mencolok yang Mengecewakan
+
+Beberapa hari kemudian, paket berisi kalung imitasi itu tiba, dibungkus plastik kresek hitam dan diikat karet gelang. Kualitasnya bahkan lebih buruk dari yang dibayangkan Budi. Rantainya terasa ringan seperti kerupuk, dan liontin plastiknya memiliki goresan halus yang sepertinya sudah ada sejak zaman prasejarah plastik. Meski begitu, Budi memakainya—hanya untuk mencoba, katanya pada diri sendiri, meskipun tidak ada orang lain yang peduli.
+
+Dengan semangat seorang ilmuwan gila yang baru saja menemukan cara mengubah timah menjadi keju (sebuah penemuan yang, sejujurnya, tidak terlalu berguna), Budi mulai bereksperimen dengan stop kontak 'sempurna' miliknya. Ia mencoba mencolokkan pengisi daya ponselnya. Tidak terjadi apa-apa. Ponselnya mengisi daya seperti biasa, tanpa ledakan konfeti atau paduan suara malaikat. Ia mencoba lampu baca. Lampu itu menyala dengan normal, cahayanya membosankan seperti biasanya. Ia bahkan menyeret blender tua warisan neneknya yang suaranya mirip traktor mogok. Blender itu berputar enggan, menghasilkan getaran yang membuat gigi Budi ngilu, tapi tidak ada fenomena supranatural.
+
+Kekecewaan menyelimuti Budi seperti selimut basah di malam yang dingin. Mungkin stop kontak itu memang hanya stop kontak biasa yang kebetulan sangat bersih. Mungkin obsesinya hanyalah produk dari kebosanan kronis dan kurangnya interaksi sosial. Ia menghela napas panjang, aroma debu dan keputusasaan memenuhi paru-parunya.
+
+## Ketika Plastik Bertemu Plastik: Sebuah Simfoni Absurditas
+
+Saat Budi hendak mencabut kabel blender dengan lesu, tanpa sengaja liontin plastik biru besar di lehernya berayun dan menyentuh bagian logam dari steker blender yang masih tertancap di stop kontak 'sempurna' itu. Seketika, terjadi serangkaian peristiwa yang tidak akan pernah muncul dalam buku manual penggunaan blender mana pun.
+
+Lampu-lampu di apartemen Budi mulai berkedip-kedip liar seperti sedang disko di klub malam murahan. Terdengar suara mendengung bernada rendah, mirip suara kulkas yang sedang merenungkan makna hidup, tapi dengan volume sepuluh kali lebih keras. Dan yang paling aneh, dari kedua lubang stop kontak itu, menyembur keluar semburan kecil... bukan percikan listrik, bukan asap, tapi konfeti mini berwarna pucat dan aroma samar roti panggang yang sudah terlalu lama ditinggalkan di pemanggang.
+
+Budi melompat mundur, jantungnya berdebar kencang seolah baru saja lari maraton sambil dikejar badak ngamuk. Konfeti-konfeti kecil itu berjatuhan pelan di lantai, menambah kekacauan visual di apartemennya. Aroma roti panggang basi menguar, bercampur dengan bau cat mengelupas dan keputusasaan Budi.
+
+## Hipotesis Gila Tentang Sumber Konfeti dan Aroma Roti Basi
+
+Setelah beberapa menit yang dihabiskan untuk menenangkan diri dengan teknik pernapasan yang ia pelajari dari brosur yoga gratis (yang juga ia temukan di dekat stop kontak), Budi mulai menganalisis. Ia mencoba mencolokkan blender lagi, kali ini memastikan kalung imitasinya tidak menyentuh apa pun. Tidak terjadi apa-apa. Lalu, ia mencolokkannya lagi sambil dengan sengaja menyentuhkan liontin plastiknya ke steker. *Voila!* Pesta konfeti dan aroma roti panggang basi kembali menyapa.
+
+Budi, sang pengarsip data ulung, mulai merumuskan hipotesis. Stop kontak ini jelas bukan stop kontak biasa. Ia menduga ini adalah semacam perangkat rahasia. Mungkin prototipe gagal dari perusahaan mainan yang mencoba menciptakan "Stop Kontak Pesta Kejutan"? Atau mungkin ini adalah terminal pembuangan limbah dari dimensi paralel di mana pesta ulang tahun tidak pernah berakhir dan roti panggang selalu gosong?
+
+Setelah serangkaian uji coba yang melibatkan berbagai tingkat sentuhan antara kalung imitasi dan berbagai jenis steker (dengan hasil yang bervariasi dalam hal kuantitas konfeti dan intensitas aroma roti), Budi sampai pada kesimpulan yang paling masuk akal (dalam konteks ketidakmasukakalan ini): Stop kontak itu adalah sebuah "Generator Efek Spesial Murahan Universal". Ia diaktifkan oleh kombinasi spesifik antara listrik AC standar dan medan energi statis frekuensi rendah yang dipancarkan oleh perhiasan imitasi berkualitas sangat, sangat buruk. Semakin buruk kualitas imitasinya, tampaknya, semakin... meriah (atau aneh) efek yang dihasilkan. Kalung "Berlian Samudra Antartika" miliknya rupanya adalah puncak dari keburukan kualitas, sebuah mahakarya kegagalan manufaktur.
+
+## Hidup yang Sama, Hanya Sedikit Lebih Berkilau (oleh Konfeti)
+
+Apa yang harus dilakukan Budi dengan penemuan monumental ini? Haruskah ia mengungkapkannya pada dunia? Menulis makalah ilmiah tentang "Efek Katalitik Perhiasan Imitasi terhadap Fenomena Elektromagnetik Aneh pada Infrastruktur Kelistrikan Domestik"? Atau mungkin menjualnya sebagai atraksi utama di pasar malam?
+
+Pada akhirnya, Budi memutuskan untuk tidak melakukan apa-apa. Menggunakan generator konfeti untuk menyambut pagi terasa merepotkan; membersihkan konfeti dari sereal sarapannya adalah tugas yang tidak menyenangkan. Aroma roti panggang basi juga mulai membuatnya mual. Hidupnya sebagai pengarsip sudah cukup aneh tanpa perlu tambahan konfeti acak dan bau-bauan misterius.
+
+Ia mencopot kalung imitasi itu dan menggantungnya di sebuah paku di dinding, tepat di sebelah stop kontak berkilau itu. Keduanya kini berdampingan, sebuah monumen bisu bagi absurditas kehidupan modern—sebuah stop kontak yang terlalu sempurna untuk lingkungannya, dan sebuah kalung yang terlalu buruk untuk dianggap nyata, bersama-sama menciptakan keajaiban kecil yang tidak berguna. Budi kembali ke rutinitasnya, sesekali melirik kedua benda itu dengan campuran rasa ingin tahu dan kelelahan. Mungkin suatu hari nanti, generator konfeti itu akan berguna. Mungkin saat ia butuh alasan untuk tidak masuk kerja. Siapa tahu? Dunia ini, seperti yang sering ia pikirkan sambil mengarsipkan formulir kematian, memang tempat yang aneh.
+
+---
+**Illustration:** "A man with a bewildered expression wearing a ridiculously large, cheap-looking blue plastic necklace, standing in a dingy, peeling-paint apartment room. He's cautiously plugging a very old blender into a starkly modern, gleaming white electrical socket on the wall. Tiny, dull-colored confetti and faint wisps resembling the smell of burnt toast are weakly sputtering out of the socket holes. The overall mood is mundane yet absurdly bizarre."

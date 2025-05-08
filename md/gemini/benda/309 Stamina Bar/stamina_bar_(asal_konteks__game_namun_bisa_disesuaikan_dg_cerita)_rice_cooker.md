@@ -1,0 +1,44 @@
+# Energi Nasi Hari Esok
+
+## Barometer Kebugaran Pribadi yang Merepotkan
+
+Barnaby Buttercup bukanlah tipe orang yang membiarkan hidup terjadi begitu saja padanya. Oh, tidak. Hidup adalah sesuatu yang harus dioptimalkan, dianalisis datanya, dikuantifikasi, dan jika mungkin, ditingkatkan performanya sebesar minimal 15% setiap kuartal fiskal dirinya sendiri. Itulah sebabnya ia dengan antusiasme yang nyaris patologis menyambut kedatangan "VitalityView", kacamata pintar terbaru yang tidak hanya bisa menampilkan email atau arah jalan, tapi juga – dan ini puncaknya – sebuah "Stamina Bar" personal yang melayang di sudut pandangan mata kanannya.
+
+Bar ini, berwarna hijau cerah saat penuh dan berubah menjadi merah menyedihkan saat menipis, diklaim oleh brosurnya (yang dicetak pada kertas daur ulang yang ironisnya terasa lebih mahal dari kertas biasa) sebagai representasi akurat dari tingkat energi Barnaby secara real-time, dihitung melalui algoritma kompleks yang melibatkan detak jantung, saturasi oksigen perifer, analisis mikro-keringat, dan kemungkinan besar, tebakan liar berdasarkan fase bulan. Bagi Barnaby, ini adalah puncak manajemen diri. Akhirnya, ia bisa tahu persis kapan ia perlu mengisi ulang tenaga, layaknya karakter dalam permainan video favoritnya yang melibatkan penjelajahan gua dan pertarungan melawan jamur raksasa yang bisa berbicara (meskipun ia selalu kalah sebelum mencapai level kedua).
+
+Masalahnya, seperti kebanyakan teknologi yang menjanjikan revolusi kehidupan pribadi, VitalityView cenderung lebih banyak menimbulkan kecemasan daripada kemudahan. Barnaby mendapati dirinya terus-menerus melirik bar hijaunya, panik setiap kali turun satu piksel setelah melakukan aktivitas berat seperti berdiri dari kursi atau mengedipkan mata terlalu cepat. Rekan kerjanya mulai berkomentar tentang tatapannya yang gelisah dan kebiasaan barunya bergumam, "Tinggal 78 persen... harus hemat gerakan," saat mengambil kopi.
+
+## Kedatangan Mesin Pemasak Nasi yang Terlalu Ambisius
+
+Seolah belum cukup rumit, Barnaby memutuskan bahwa optimalisasi staminanya belum lengkap tanpa nutrisi yang presisi. Solusinya? "OmniCook 9000", sebuah mesin pemasak nasi yang tampak seperti persilangan antara helm astronot era disko dan landak laut krom. Harganya setara dengan uang muka mobil bekas ukuran sedang, dan manualnya setebal novel detektif Skandinavia.
+
+OmniCook 9000 tidak hanya memasak nasi. Menurut departemen pemasarannya yang terlalu bersemangat, ia bisa "mensinergikan asupan karbohidrat dengan ritme sirkadian Anda", "mengoptimalkan pelepasan glukosa berkelanjutan", dan yang paling penting, "berkomunikasi secara nirkabel dengan perangkat VitalityView Anda untuk menyajikan makanan penambah energi tepat saat Stamina Bar Anda mulai menurun." Tentu saja, fitur terakhir ini memerlukan langganan bulanan premium dan persetujuan untuk berbagi data pola tidur Anda dengan pihak ketiga yang tidak disebutkan namanya yang mungkin atau mungkin tidak menjualnya ke perusahaan matras.
+
+Percobaan pertama Barnaby dengan OmniCook 9000 menghasilkan nasi yang secara tekstur menyerupai lem wallpaper dan berwarna abu-abu yang meresahkan. Stamina Bar-nya, alih-alih naik setelah makan, justru turun 5 poin. "Penyesuaian awal," gumam Barnaby pada pantulan dirinya yang cemas di permukaan krom sang pemasak nasi. "Sistem sedang belajar."
+
+## Spiral Menuju Kelelahan yang Terukur
+
+Hari-hari berikutnya menjadi kabur dalam siklus memasak-makan-memeriksa bar-panik. Nasi yang dihasilkan OmniCook 9000 bervariasi dari "agak aneh" hingga "secara kimiawi mencurigakan". Suatu kali, nasinya berwarna ungu samar dan berbau seperti ozon setelah badai petir. Di lain waktu, ia tampak normal tetapi membuat Barnaby merasa sangat ingin mendiskusikan puisi Vogon selama tiga jam penuh – sebuah dorongan yang sangat tidak biasa baginya. Stamina Bar-nya menjadi tidak menentu seperti ramalan cuaca di pegunungan, melonjak tanpa alasan jelas setelah melihat seekor tupai, lalu anjlok drastis saat mencoba membuka stoples selai kacang.
+
+Barnaby menyalahkan semuanya kecuali si pemasak nasi canggih. Mungkin tekanan pekerjaan? Polusi udara? Medan elektromagnetik dari tiang telepon tetangga? Ia mulai mencoba "program stamina" yang direkomendasikan aplikasi OmniCook, yang melibatkan kombinasi beras merah organik, quinoa impor, dan "partikel energi alfa-gelombang" (yang dalam daftar bahan hanya tertulis sebagai "pati tapioka termodifikasi"). Hasilnya adalah semangkuk bubur berwarna khaki yang membuat Stamina Bar-nya berkedip-kedip seperti lampu neon rusak sebelum stabil di angka 32% yang mengkhawatirkan.
+
+Sebuah detail kecil di halaman 247 manual OmniCook, di bawah sub-bab "Fitur Eksperimental (Gunakan dengan Risiko Sendiri)", menyebutkan mode "Sintesis Eco-Mie". Barnaby hanya meliriknya sekilas, menganggapnya sebagai fitur untuk membuat mie instan versi lebih sehat atau semacamnya, lalu segera melupakannya demi mencoba resep "Nasi Fokus Zen" yang menjanjikan peningkatan produktivitas 22%.
+
+## Puncak Bencana Berbasis Karbohidrat
+
+Hari presentasi besar tiba. Nasib promosi Barnaby bergantung pada kemampuannya meyakinkan dewan direksi bahwa divisi mereka benar-benar membutuhkan anggaran tambahan untuk membeli kursi kantor ergonomis yang bisa memijat. Merasa putus asa dan dengan Stamina Bar yang menunjukkan angka 41% yang genting, Barnaby memutuskan untuk mengambil risiko. Ia mencari resep "Nasi Tenaga Maksimal Darurat" di forum online penggemar OmniCook (sebuah komunitas yang terdiri dari tiga orang sangat antusias dan satu bot spam).
+
+Resep itu melibatkan kombinasi bahan yang aneh dan instruksi yang samar, diakhiri dengan, "...dan aktifkan mode pelengkap nutrisi tingkat lanjut." Dalam kepanikannya, mencari tombol "pelengkap nutrisi", jari Barnaby terpeleset dan menekan tombol berlabel samar yang ternyata mengaktifkan mode "Sintesis Eco-Mie".
+
+OmniCook 9000 berdengung dengan nada rendah yang tidak menyenangkan. Lampu indikatornya berkedip dalam pola yang tidak ada di manual. Setelah lima belas menit yang menegangkan, ia mengeluarkan bunyi 'ding' yang ceria dan menyajikan semangkuk zat yang tidak menyerupai nasi maupun mie, melainkan lebih seperti jeli tembus pandang yang bergetar sedikit. Baunya samar-samar seperti roti panggang yang terlupakan.
+
+Dengan keyakinan membabi buta pada teknologi (dan keputusasaan murni), Barnaby menelannya dalam tiga suapan besar. Sensasi aneh menjalari tubuhnya. Ia melirik VitalityView-nya. Stamina Bar-nya melesat naik – 50%, 80%, 120%, 180%, 250%! Angka itu berkedip liar, berubah warna dari hijau ke emas lalu ke magenta menyilaukan sebelum tiba-tiba... lenyap. Kacamata VitalityView mengeluarkan percikan kecil dan mati total. Barnaby merasakan sensasi seperti seluruh energinya disedot keluar melalui ujung jarinya. Tepat saat Direktur Utama muncul di layar panggilan video, Barnaby ambruk ke mejanya, pingsan di atas tumpukan laporan kuartalan.
+
+## Epilog di Ruang Pemulihan Minimalis
+
+Barnaby terbangun dengan perasaan anehnya ringan. Ruangan itu serba putih dan menenangkan, mungkin terlalu menenangkan. Seorang teknisi berjas lab putih (yang tampak curiga mirip dengan model dalam iklan OmniCook) menjelaskan dengan nada datar bahwa mode "Sintesis Eco-Mie" tidak dimaksudkan untuk *membuat* mie. Itu dirancang untuk *mensintesis perasaan kenyang dan puas setelah makan semangkuk mie* menggunakan gelombang bio-resonansi yang ditargetkan langsung ke pankreas pengguna. Sayangnya, gelombang ini berinterferensi hebat dengan sensor mikro-keringat VitalityView, menciptakan loop umpan balik energi positif yang sesaat sebelum menguras total cadangan glikogen Barnaby. "Efek samping yang jarang terjadi," tambah teknisi itu, "Tapi tercakup dalam klausul pelepasan tanggung jawab halaman 312."
+
+Minggu berikutnya, Barnaby terlihat di toko peralatan rumah tangga lokal, dengan gembira membeli sebuah penanak nasi seharga lima belas pound sterling yang hanya memiliki satu tombol: "Masak". Kacamata VitalityView dan OmniCook 9000 berakhir di tempat sampah elektronik, di mana OmniCook terakhir terlihat mencoba mensintesis perasaan kenyang pada seekor burung camar yang kebingungan. Barnaby menemukan kembali kesenangan sederhana dari nasi yang kadang sedikit lengket, energi yang tidak terukur, dan kebahagiaan tidak mengetahui secara pasti berapa persen sisa tenaganya. Dia bahkan mempertimbangkan untuk mulai merajut.
+
+---
+**Illustration:** "A frazzled man in office attire slumping face-down onto his desk during a video call visible on his computer screen, empty smart glasses sparking beside him. Next to the computer sits a ridiculously futuristic, chrome rice cooker shaped like a disco-era space helmet, faintly glowing with an internal magenta light. A single, confused-looking seagull peers at the rice cooker through the office window."

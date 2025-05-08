@@ -1,0 +1,48 @@
+# Tiket Harum Menuju Entah Berantah
+
+## Sebuah Investasi Aromatik yang Meragukan
+
+Bambang Susetyo adalah pria yang percaya pada kemajuan, terutama jika kemajuan itu datang dalam botol kecil berlabel mahal dan menjanjikan kebahagiaan instan. Di era di mana kebahagiaan tampaknya menjadi komoditas langka seperti tempat parkir di pusat perbelanjaan saat diskon akhir tahun, Bambang menemukan sebuah iklan yang berkilauan—secara metaforis, tentu saja, karena iklan itu tercetak di selembar brosur kusam yang terselip di antara tagihan listrik dan pamflet pijat refleksi meragukan. Iklan itu mempromosikan "Season Pass Aromaterapi Kehidupan™" dari perusahaan bernama, cukup megah, "Aroma Ketenangan Abadi Co."
+
+Season Pass ini bukanlah tiket musiman biasa untuk taman hiburan atau akses VIP ke konser band yang namanya hanya diketahui oleh tiga orang dan seekor anjing terrier. Oh, tidak. Ini jauh lebih... aromatik. Season Pass ini menjanjikan akses eksklusif ke serangkaian minyak esensial yang dirancang khusus untuk setiap musim kehidupan (atau setidaknya, setiap tiga bulan kalender), yang konon akan "menyinkronkan bio-ritme Anda dengan harmoni kosmik alam semesta, atau setidaknya membuat Anda tidak terlalu ingin melempar stapler ke rekan kerja Anda." Bambang, yang akhir-akhir ini sering merasakan dorongan kuat untuk melakukan aksi kedua, merasa terpanggil. Harganya? Cukup untuk membeli persediaan kopi selama setahun, atau mungkin sebuah pulau kecil di negara yang namanya sulit diucapkan. Bambang memilih Season Pass. Logis, bukan?
+
+## Musim Semi yang Terlalu Wangi
+
+Paket perdana tiba beberapa minggu kemudian, dikemas dalam kotak ungu mengkilap yang baunya seperti kombinasi lavender, harapan palsu, dan sedikit bau ozon pasca-badai petir. Di dalamnya ada botol kecil berisi cairan kuning pucat berlabel "Esensi Musim Semi: Kebangkitan Optimisme". Petunjuk penggunaan menyarankan untuk meneteskan tiga tetes ke diffuser ultrasonik (dijual terpisah, tentu saja, dengan harga setara ginjal sehat di pasar gelap metaforis) atau, jika sedang bepergian, cukup hirup langsung dari botol "sambil memvisualisasikan bunga poppy menari di padang rumput yang diterangi sinar matahari pagi."
+
+Bambang, yang visualisasi terbaiknya adalah membayangkan makan siang, memilih menghirup langsung. Awalnya, tidak terjadi apa-apa. Kemudian, perlahan tapi pasti, dunia tampak... lebih cerah. Warna-warna tampak lebih hidup. Klakson mobil di kejauhan terdengar seperti simfoni modern yang menantang. Bahkan iklan pasta gigi di televisi tampak mengandung makna filosofis yang mendalam. "Ini berhasil!" seru Bambang pada kucing tetangga yang kebetulan lewat. Kucing itu hanya menatapnya dengan pandangan menghakimi yang biasa, mungkin karena belum membeli Season Pass-nya sendiri.
+
+Namun, ada efek samping kecil. Setiap kali Bambang melihat sesuatu berwarna kuning kenari, ia merasakan dorongan tak tertahankan untuk menyanyikan lagu-lagu patriotik dengan nada sumbang. Dan entah kenapa, ia mulai merasa kasihan pada perabotan kantor yang tampak kesepian. Ia bahkan mencoba memulai percakapan dengan mesin fotokopi tentang makna keberadaan, yang hanya dibalas dengan dengungan monoton yang ambigu. Ini adalah bagian dari "penyesuaian bio-ritme," pikir Bambang, mengabaikan tatapan aneh dari petugas kebersihan.
+
+## Musim Panas Produktivitas yang Membingungkan
+
+Tiga bulan kemudian, tepat saat efek "Kebangkitan Optimisme" mulai memudar menjadi sekadar toleransi pasif terhadap eksistensi, paket berikutnya tiba: "Esensi Musim Panas: Gelombang Produktivitas". Cairan kali ini berwarna biru kehijauan yang mencurigakan, berbau seperti campuran jeruk nipis, kertas grafik, dan ambisi yang sedikit basi. Brosurnya menjanjikan "fokus setajam laser" dan "kemampuan multitasking yang melampaui batas manusia normal."
+
+Bambang, yang daftar pekerjaannya sudah sepanjang daftar efek samping obat antidepresan, menghirupnya dengan penuh semangat. Dan memang, sesuatu terjadi. Fokusnya menajam. Sayangnya, fokus itu tertuju pada hal-hal yang sama sekali tidak relevan. Ia menghabiskan tiga jam menganalisis pola serat kayu di mejanya, dua jam menyusun ulang klip kertas berdasarkan warna dan tingkat kilapnya, dan satu jam penuh berdebat sengit dengan mesin laminating tentang keunggulan estetika antara laminasi matte dan glossy.
+
+Produktivitasnya, dalam arti menyelesaikan pekerjaan yang *sebenarnya* harus dilakukan, anjlok seperti saham perusahaan penjual topi bowler setelah penemuan helm pengaman. Rekan-rekan kerjanya mulai menjaga jarak, sering berbisik dan menunjuk-nunjuk saat ia sedang menjelaskan teori konspirasi tentang bagaimana dispenser air minum sebenarnya adalah alat komunikasi alien.
+
+Panik, Bambang mencoba menghubungi layanan pelanggan "Aroma Ketenangan Abadi Co.". Ia disambut oleh serangkaian menu otomatis yang dirancang oleh seseorang yang tampaknya membenci umat manusia. Setelah menekan angka 1, 4, 7, bintang, pagar, lalu diminta memasukkan nomor pelanggan diikuti tanggal lahir ibunya (terbalik), ia akhirnya terhubung ke suara robotik yang monoton bernama Pak Hardiman (atau setidaknya, itulah yang dikatakan sistem). Pak Hardiman meyakinkannya bahwa pengalamannya "sepenuhnya normal dan berada dalam parameter pengalaman aromatik yang diperkaya" sebelum secara misterius menyarankannya untuk mencoba menghirup aroma pinus sambil berdiri dengan satu kaki dan memikirkan angka tujuh. Sambungan kemudian terputus.
+
+## Kebenaran Tersembunyi di Balik Aroma dan Cetakan Kecil
+
+Putus asa, Bambang kembali memeriksa kotak ungu Season Pass pertamanya. Di dasar kotak, tertimbun di bawah busa pelindung yang ironisnya tidak melindungi kewarasannya, ia menemukan selembar kertas kecil berisi Syarat dan Ketentuan. Ditulis dengan huruf yang ukurannya hanya bisa dibaca oleh semut yang memiliki kacamata baca, terdapat klausul nomor 2317b, sub-bagian Delta: *"Pengguna memahami dan menyetujui bahwa efek samping dapat mencakup, namun tidak terbatas pada: persepsi sensorik yang berubah, afinitas yang tidak dapat dijelaskan terhadap benda mati, keyakinan aneh tentang konspirasi alat tulis, dan/atau redefinisi minor terhadap realitas yang diterima secara umum. Aroma Ketenangan Abadi Co. tidak bertanggung jawab atas perselisihan domestik yang timbul akibat perdebatan filosofis dengan peralatan dapur."*
+
+Bambang menatap botol "Kebangkitan Optimisme" yang setengah kosong. Ternyata, "optimisme" itu datang dengan harga kewarasan yang sedikit terdistorsi. Kesadaran menghantamnya seperti lemari arsip yang jatuh dari lantai tiga. Bukan "Gelombang Produktivitas" yang membuatnya berdebat dengan mesin laminating; itu adalah efek residual dari "Kebangkitan Optimisme" yang membuatnya *percaya* bahwa berdebat dengan mesin laminating adalah penggunaan waktu yang produktif.
+
+Dipenuhi amarah vanila yang aneh (mungkin efek samping lain?), Bambang memutuskan untuk mendatangi kantor pusat "Aroma Ketenangan Abadi Co.". Setelah mengikuti serangkaian petunjuk samar yang melibatkan bertanya pada tiga orang penjual lotre dan seekor merpati yang tampak mencurigakan, ia menemukan alamatnya: sebuah pintu tanpa tanda di gang belakang sebuah toko reparasi jam tua, terjepit di antara tempat sampah dan grafiti abstrak yang membingungkan.
+
+Di dalam, ruangan itu kecil, remang-remang, dan berbau seperti campuran semua aroma Season Pass sekaligus, menciptakan bau yang membingungkan indra penciuman dan logika. Seorang wanita paruh baya dengan rambut diikat sanggul ketat dan senyum yang terlalu lebar duduk di belakang meja reyot. Namanya Ibu Sulis, satu-satunya karyawan, pendiri, sekaligus petugas layanan pelanggan (yang suaranya anehnya mirip Pak Hardiman).
+
+"Ah, Tuan Susetyo," sapanya riang, seolah menyambut tamu di pesta kebun, bukan korban eksperimen aromatik yang gagal. "Ada yang bisa saya bantu? Mungkin Anda ingin upgrade ke Season Pass Platinum kami? Bonus aroma 'Ketidakpedulian Bahagia'?"
+
+Bambang, sambil menahan keinginan untuk bertanya pada kursi di sebelahnya apakah ia merasa nyaman, menjelaskan situasinya. Ibu Sulis mendengarkan dengan saksama, sesekali mengangguk.
+
+"Efek samping?" ulangnya, terdengar geli. "Oh, bukan, Tuan Susetyo. Itu *fitur*. Kami menyebutnya 'Peningkatan Perspektif'. Membuat hidup lebih... menarik, bukan?"
+
+Bambang menuntut pembatalan dan pengembalian dana. Ibu Sulis tersenyum lebih lebar. "Tentu saja bisa! Anda hanya perlu mengisi Formulir Pembatalan Euforia Antar-Musim rangkap tujuh, mendapatkan tanda tangan notaris sambil menghirup esensi 'Penerimaan Pasrah' kami—tersedia dengan biaya tambahan—dan mengirimkannya kembali melalui pos burung hantu bersertifikat."
+
+Bambang terdiam. Ia menatap Ibu Sulis, lalu ke diffuser kecil di mejanya yang mengeluarkan kepulan asap beraroma ambiguitas. Ia memikirkan mesin laminatingnya, yang mungkin sekarang merasa kesepian. Mungkin, pikirnya, realitas yang sedikit terdistorsi tidak terlalu buruk. Setidaknya, ia tidak pernah bosan. Ia memutuskan untuk menyimpan Season Pass-nya. Siapa tahu aroma Musim Gugur akan memberinya kemampuan berbicara dengan tupai. Itu akan sangat berguna untuk menanyakan di mana mereka menyembunyikan kacang-kacang curian itu.
+
+---
+**Illustration:** "A man in a slightly disheveled office uniform (Bambang) engaged in a heated, finger-pointing argument with a large, sentient-looking laminating machine. Papers are scattered around them. In the background, colleagues peek nervously from behind cubicle walls. The overall style should be absurdly bureaucratic and slightly surreal, in the vein of Terry Gilliam meets office life."

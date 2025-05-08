@@ -1,0 +1,46 @@
+# Kepanikan Moluska Pantai Selatan
+
+### Sebuah Ekspedisi dengan Tingkat Keberanian Setara Membuka Stoples Selai Baru
+
+Barnaby Plankton bukanlah tipe pria yang Anda asosiasikan dengan kata "petualangan". Baginya, puncak keberanian adalah mencoba merek biskuit baru tanpa membaca ulasan daring terlebih dahulu. Namun, setiap orang memiliki satu titik lemah, satu obsesi irasional yang mampu mendorong mereka keluar dari zona nyaman yang empuk dan berbau lavender. Bagi Barnaby, obsesi itu berbentuk kerang. Lebih spesifik lagi, Kerang Mutiara Raksasa Legendaris dari Pantai Karang Berbisik, atau *Ostreidae Pavor*, sebuah nama Latin yang terdengar jauh lebih mengancam daripada wujud aslinya yang, yah, hanyalah sebuah kerang besar.
+
+Pantai Karang Berbisik, menurut brosur wisata lokal yang dicetak dengan tinta yang agak luntur dan menampilkan gambar matahari terbenam yang mencurigakan mirip hasil editan amatir, adalah surga tersembunyi. Namun, menurut Pak Sobirin, nelayan tua yang giginya lebih sedikit dari jumlah jari di satu tangan dan memiliki kecenderungan berbicara dengan camar, pantai itu adalah tempat di mana "angin belajar bergosip" dan "kepiting suka memberi kejutan selamat datang yang bisa menghentikan detak jantung orang lemah". Deskripsi terakhir inilah yang membuat lutut Barnaby bergemeletuk seperti sepasang marakas yang dimainkan oleh orang gugup.
+
+Dipersenjatai dengan tas ransel berisi bekal roti lapis keju (tanpa acar, terlalu berisiko), sebotol air mineral ukuran tanggung, dan tingkat optimisme yang rapuh, Barnaby menginjakkan kakinya di Pantai Karang Berbisik. Pasirnya berwarna putih pucat, jenis pasir kuarsa halus yang, anehnya, terasa licin saat terkena sedikit saja kelembapan – fakta sepele yang dicatat Barnaby di buku catatannya dengan judul "Potensi Bahaya Terpeleset Skala 3/10". Udara terasa asin dan... menunggu. Ya, menunggu. Seolah-olah seluruh pantai menahan napas, siap meneriakkan "BOO!" tepat di telinganya. Deburan ombak terdengar seperti tawa tertahan raksasa bawah laut, dan teriakan seekor camar di kejauhan diinterpretasikan Barnaby sebagai peringatan akhir zaman.
+
+### Serangkaian Kejutan Kardiovaskular
+
+Perburuan *Ostreidae Pavor* dimulai. Barnaby berjalan membungkuk, matanya memindai garis pantai seperti radar yang rusak, melompat kaget setiap kali kakinya tenggelam sedikit lebih dalam di pasir. Kejutan pertama datang dalam bentuk seekor kepiting seukuran piring kecil yang tiba-tiba berlari menyamping keluar dari sebuah lubang, capitnya teracung seperti sedang menantang duel. Barnaby memekik pelan, suara yang mirip dengan tikus yang terjepit pintu, dan mundur tiga langkah tergesa-gesa. "Hanya... hanya seekor krustasea yang sedang menjalankan bisnisnya," gumamnya pada diri sendiri, mencoba menenangkan jantungnya yang kini berdebar seirama musik tekno tempo cepat.
+
+Ia melanjutkan pencariannya, kewaspadaannya kini meningkat ke level "agen rahasia yang paranoid". Dia melihat jejak kaki besar di pasir basah. "Astaga! Raksasa! Atau... atau setidaknya orang dengan ukuran sepatu di atas rata-rata!" bisiknya panik. Setelah lima menit investigasi penuh ketegangan yang melibatkan pengukuran dengan ranting dan analisis pola tapak yang cermat, dia menyadari dengan malu bahwa itu adalah jejak sepatunya sendiri dari saat dia pertama kali tiba. Dia menghapus jejak itu dengan cepat, seolah-olah itu adalah bukti kebodohannya.
+
+Kemudian terdengar suara bisikan. "Pssst... Barnaby..." Jelas sekali. Memanggil namanya. Bulu kuduknya berdiri seperti tentara yang mendapat perintah siaga satu. Dia berputar, siap menghadapi entitas spektral apa pun yang menghuni pantai terkutuk ini. Tidak ada apa-apa. Hanya angin laut yang bertiup melalui lubang-lubang kecil di formasi karang di dekatnya, menciptakan siulan rendah yang samar-samar mirip suara orang berbisik jika Anda memiliki imajinasi yang terlalu aktif dan tingkat kecemasan yang tidak sehat. Barnaby menarik napas lega yang terdengar seperti ban kempes.
+
+Kejutan berikutnya lebih dramatis. Seekor burung camar, mungkin salah mengira kepala Barnaby yang mulai botak sebagai batu yang nyaman untuk mendarat, menjatuhkan mangsanya – seekor ikan kecil yang malang – tepat di depan kaki Barnaby dengan bunyi *plop* yang basah. Kali ini Barnaby benar-benar melompat, hampir tersandung kakinya sendiri. "Serangan udara! Mereka melakukan serangan udara!" serunya lirih, sebelum menyadari absurditas situasinya. Dia menatap ikan itu, lalu ke langit, lalu kembali ke ikan. "Baiklah, Pantai," katanya pada hamparan pasir yang tak peduli, "Kau menang ronde ini."
+
+### Pertemuan dengan Moluska yang Ditakdirkan
+
+Setelah serangkaian peristiwa yang menguras adrenalin (setidaknya bagi Barnaby), matanya menangkap sesuatu. Kilauan redup di antara celah dua batu karang besar yang tampak seperti penjaga gerbang menuju neraka versi bahari. Mungkinkah ini dia? *Ostreidae Pavor* yang legendaris? Jantungnya mulai memainkan solo drum yang liar. Dengan langkah-langkah kecil dan ragu, seperti sedang mendekati bom yang belum meledak, dia mendekati celah itu.
+
+Dan di sanalah ia berada. Sebuah kerang raksasa, lebih besar dari piring saji kalkun Thanksgiving, cangkangnya kasar dan ditumbuhi lumut laut, memberinya aura purba dan sedikit tidak higienis. Bentuknya asimetris dan tampak... murung, jika sebuah kerang bisa terlihat murung. Inilah dia. Puncak dari ekspedisinya. Trofi yang akan membuatnya menjadi legenda di klub filateli lokal (dia salah klub, tapi tidak ada yang berani mengoreksinya).
+
+Dengan tangan gemetar, dia meraih tepi kerang itu, siap membukanya dan menyaksikan mutiara yang konon bisa menyilaukan mata dan mungkin menyebabkan euforia sementara. Dia menarik napas dalam-dalam, mengumpulkan sisa-sisa keberaniannya. Saat dia mengerahkan tenaga untuk membuka cangkang yang berat itu...
+
+*KRRSSSSHHHH-PSSSHHHHT!*
+
+Suara keras, mendesis, dan tiba-tiba meletus tepat di bawah kakinya! Barnaby melolong, bukan karena sakit tapi karena teror murni, melompat mundur dengan kelincahan yang mengejutkan bagi pria yang menganggap naik tangga sebagai olahraga ekstrem. Dia mendarat dengan kikuk di punggungnya, matanya terbelalak menatap langit biru yang polos, yakin bahwa dia baru saja menginjak ranjau laut atau membangunkan Kraken mini.
+
+### Kebenaran yang Agak... Kempis
+
+Setelah beberapa saat yang dihabiskan untuk memastikan semua anggota tubuhnya masih utuh dan jantungnya belum melompat keluar dari dadanya untuk mencari suaka politik di negara lain, Barnaby memberanikan diri untuk melihat sumber suara mengerikan itu. Di tempat kakinya tadi berada, tergeletak sebuah kaleng minuman soda tua yang penyok dan bocor, mengeluarkan sisa-sisa gasnya dengan desisan terakhir yang menyedihkan. Rupanya, saat melompat kaget tadi, dia mendarat tepat di atas kaleng itu, di atas hamparan pasir kuarsa licin yang sebelumnya dia catat dengan sangat teliti. Ironi ini tidak luput darinya, meskipun saat ini dia lebih fokus pada rasa malunya.
+
+Dengan semangat yang agak kempis seperti kaleng soda itu, dia kembali ke kerang raksasa. Kali ini, kerang itu terbuka dengan relatif mudah, mungkin karena engselnya sudah agak longgar. Di dalamnya, bersandar pada lapisan kapur yang kusam, ada sebuah mutiara. Besar, bulat sempurna, dan berkilauan dengan cahaya plast… maksudnya, cahaya mutiara. Terlalu sempurna, sebenarnya. Barnaby menyipitkan matanya. Di bagian bawah mutiara palsu itu, ada tulisan kecil yang dicetak rapi:
+
+**"PROPERTI MILIK KELOMPOK DRAMA SMAN 7 PESISIR – 'PETUALANGAN BAJAK LAUT JENGGOT UNGU'. MOHON KEMBALIKAN SETELAH PENTAS. JANGAN DITELAN."**
+
+Kerang legendaris *Ostreidae Pavor* ternyata adalah properti panggung buatan siswa SMA. Seluruh teror, ketakutan, lompatan kaget – semuanya demi sebuah bola plastik besar yang mungkin pernah dipegang oleh remaja bernama Kevin yang berperan sebagai Kapten Jenggot Ungu.
+
+Barnaby duduk di pasir, menatap kerang palsu itu. Awalnya dia merasa lega, lalu sedikit kesal, lalu anehnya lapar – mungkin karena teringat pentas drama sekolah biasanya diakhiri dengan pembagian kue donat. Dia memutuskan untuk tetap membawa pulang kerang itu. Bukan sebagai trofi penaklukan, tapi sebagai pengingat absurditas hari itu, sebuah monumen untuk jantungnya yang bekerja lembur dan imajinasinya yang lepas kendali. Pantai Karang Berbisik memang penuh kejutan, pikirnya, meskipun kejutannya lebih bersifat komedi slapstick daripada horor supernatural. Dia bersumpah tidak akan kembali, kecuali mungkin jika dia mendengar ada obral besar di warung ikan bakar di ujung jalan.
+
+---
+**Illustration:** "A comically terrified man, Barnaby Plankton, wearing a ridiculously oversized sun hat and khaki shorts, leaping backwards in fright on a beach. In front of him is a giant, obviously fake oyster prop with a large plastic pearl inside labelled 'SMAN 7 DRAMA CLUB'. Nearby, a crushed soda can is fizzing sadly on the wet sand, and a small crab is waving its claw dismissively at the man. The overall style should be quirky and reminiscent of cartoon absurdity."

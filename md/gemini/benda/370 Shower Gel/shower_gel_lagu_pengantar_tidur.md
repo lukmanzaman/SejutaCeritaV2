@@ -1,0 +1,42 @@
+# Ritual Mandi Malam dan Frekuensi Tidur Ikan
+
+## Busa Biru yang Mencurigakan
+
+Barnaby Butarbutar bukanlah tipe orang yang mudah terpengaruh iklan. Namun, setelah tiga minggu berturut-turut lembur mengurai data penjualan pupuk kompos kuartal ketiga—sebuah tugas yang entah bagaimana terasa lebih melelahkan daripada memindahkan gunung dengan sendok teh—pertahanan mentalnya mulai rapuh. Jadi, ketika ia melihat sebotol sabun cair biru elektrik dengan nama bombastis "Samudra Tenang: Busa Kuantum Penghilang Resah" di rak supermarket, ia menyerah. Harganya setara dengan makan siang mewah yang tak pernah sempat ia nikmati, tapi labelnya menjanjikan "relaksasi sub-atomik" dan "ketenangan setingkat palung laut". Barnaby, yang tingkat ketenangannya saat itu setara dasar wajan penggorengan panas, merasa ini investasi yang masuk akal.
+
+Malam itu, di bawah pancuran air hangat yang lebih mirip gerimis depresi daripada curahan semangat, Barnaby menuangkan gumpalan biru pekat itu ke tangannya. Aromanya aneh—campuran antara garam laut, ozon setelah badai, dan sesuatu yang samar-samar mengingatkannya pada bengkel las. Saat ia menggosokkannya, busanya tidak seperti busa biasa. Alih-alih lembut dan mengembang, busa ini terasa... padat. Hampir seperti pasir basah yang beresonansi. Dan ada suara mendengung samar, sangat rendah, seperti kulkas yang sedang merenungkan makna hidup di alam semesta yang dingin dan tak peduli.
+
+Efeknya instan. Bukan relaksasi spa yang menenangkan, melainkan semacam pelepasan tanggung jawab kosmik. Barnaby mendadak merasa bahwa tenggat waktu laporan pupuk kompos itu tidak penting. Bahkan, eksistensi pupuk kompos itu sendiri terasa absurd. Ia keluar dari kamar mandi dengan perasaan ringan yang aneh, seolah-olah sebagian besar otaknya telah memutuskan untuk mengambil cuti tanpa pamit. Ia bahkan lupa mengeringkan badan dengan benar, meninggalkan jejak kaki basah berbentuk tanda tanya di sepanjang lorong apartemennya.
+
+## Nyanyian dari Kedalaman yang Terlupakan
+
+Beberapa hari kemudian, Barnaby mendapat tugas tambahan: menjaga keponakannya, Bayu, seorang bayi berusia enam bulan yang memiliki kemampuan paru-paru setara alarm serangan udara dan pandangan hidup yang umumnya pesimis. Orang tua Bayu pergi menonton pertunjukan teater eksperimental berjudul "Kursi Kosong dan Ratapan Batin," menjanjikan pengalaman yang akan "mengubah cara mereka memandang furnitur."
+
+Menidurkan Bayu adalah tantangan tersendiri. Semua metode standar—mengayun, menepuk-nepuk, membisikkan janji-janji palsu tentang masa depan cerah—gagal total. Tangisan Bayu justru mencapai frekuensi yang membuat gelas di dapur bergetar simpatik. Dalam keputusasaan, Barnaby teringat sebuah lagu pengantar tidur kuno yang pernah dinyanyikan nenek buyutnya. Lagu itu berjudul "Bobok Nyenyak, Ikan Kecil," dan liriknya, sejauh yang ia ingat, cukup aneh. Ada bagian tentang tekanan hidrostatik, bioluminesensi plankton, dan kerinduan abadi seekor teri pada arus laut yang tak pernah kembali.
+
+Barnaby mulai menyanyikannya dengan suara serak karena kurang tidur dan terlalu banyak kopi instan. "Bobok nyenyak, ikan kecil, di biru laut yang dalam... Tekanan air sejuta bar, tak buatmu tenggelam..." Anehnya, Bayu berhenti menangis. Matanya yang tadi merah dan berair kini menatap kosong ke langit-langit, seolah sedang mengontemplasikan beban keberadaan sebagai organisme akuatik. "...Plankton bercahaya temani mimpi, tidur... tidur... jangan resah lagi..."
+
+Saat nada terakhir mengalun, terjadi dua hal. Pertama, Bayu tertidur pulas dengan kecepatan yang mencurigakan, seperti saklar lampu dimatikan. Kedua, udara di kamar bayi terasa menebal, dan Barnaby bersumpah mencium aroma samar "Samudra Tenang" dari sabun mandinya. Ia juga merasa sedikit pusing, seolah baru saja menghabiskan waktu di kapal selam yang ventilasinya bermasalah.
+
+## Investigasi Amatir di Antara Tumpukan Cucian
+
+Keesokan paginya, Barnaby, dengan mata panda permanen dan sisa aroma bengkel las yang samar, mulai curiga. Kebetulan ini terlalu... kebetulan. Sabun mandi dengan dengungan aneh dan lagu pengantar tidur tentang ikan laut dalam yang tampaknya memiliki efek hipnotis massal? Ini tidak masuk akal, bahkan untuk standar hidupnya yang sudah cukup absurd.
+
+Ia memutuskan untuk melakukan riset kecil-kecilan. Pertama, sabun "Samudra Tenang". Pabrikannya, "Solusi Semesta Sejahtera," memiliki situs web yang penuh jargon pseudo-ilmiah tentang "frekuensi harmonik air" dan "matriks relaksasi bio-resonansi." Tidak ada alamat fisik, hanya nomor kotak pos di kota antah-berantah yang terkenal karena populasi kambingnya melebihi manusia. Forum online tentang produk ini dipenuhi ulasan aneh. Beberapa pengguna melaporkan tidur selama 18 jam non-stop, yang lain mengaku tiba-tiba fasih berbahasa paus sirip (meskipun belum terverifikasi), dan satu orang mengklaim karpet di ruang tamunya mulai beriak seperti permukaan laut setiap kali ia mandi.
+
+Kedua, lagu "Bobok Nyenyak, Ikan Kecil." Nenek buyut Barnaby, ternyata, bukan sekadar wanita tua penyayang. Beliau adalah Dr. Elara Suryaningrat, seorang ahli biologi kelautan eksentrik yang menghabiskan sebagian besar hidupnya meneliti komunikasi sonik ikan-ikan di palung terdalam. Catatan lamanya, yang ditemukan Barnaby di loteng berdebu, penuh dengan diagram frekuensi aneh dan spekulasi tentang bagaimana suara tertentu dapat memicu respons fisiologis ekstrem pada organisme laut—termasuk, tampaknya, ketenangan katatonik. Salah satu halaman berisi notasi musik yang mirip lagu pengantar tidur itu, dengan catatan pinggir: "Frekuensi 2.7 Hz? Efek menenangkan signifikan pada spesimen *Cyclothone*. Mungkin berguna untuk bayi rewel?"
+
+## Teori Konspirasi Kamar Mandi
+
+Potongan-potongan puzzle mulai menyatu dalam benak Barnaby yang lelah. Sabun itu bukan sekadar sabun. Gumpalan biru itu kemungkinan mengandung mikro-partikel—mungkin sisa teknologi penelitian Nenek Buyut Elara yang "dipinjam" oleh Solusi Semesta Sejahtera—yang beresonansi pada frekuensi sangat rendah saat terkena air hangat. Frekuensi ini sendiri hanya menimbulkan rasa tenang yang aneh. Namun, lagu pengantar tidur itu... lagu itu berfungsi sebagai semacam kunci aktivasi sonik. Melodi dan liriknya yang aneh, yang terdengar seperti puisi nelayan depresi, secara presisi menargetkan frekuensi yang sama, memperkuat efeknya secara eksponensial.
+
+Kombinasi sabun dan lagu menciptakan medan akustik lokal yang meniru tekanan dan ketenangan absolut dasar laut. Efeknya pada manusia? Relaksasi paksa hingga ke tingkat seluler, mematikan bagian otak yang bertanggung jawab atas kecemasan, tenggat waktu, dan kesadaran bahwa kaus kaki yang dipakai ternyata beda warna. Efek sampingnya termasuk halusinasi ringan bertema kelautan dan keinginan kuat untuk bermigrasi ke Palung Mariana.
+
+Malam itu, didorong oleh rasa penasaran ilmiah (atau mungkin hanya kebosanan ekstrem), Barnaby melakukan eksperimen terkontrol. Ia berdiri di bawah pancuran, menggosok sabun "Samudra Tenang" sambil menyanyikan "Bobok Nyenyak, Ikan Kecil" dengan volume penuh.
+
+Efeknya melebihi ekspektasinya. Dengungan sabun berubah menjadi getaran yang terasa hingga ke tulang. Aroma bengkel las bercampur garam kini begitu kuat hingga terasa menyesakkan. Tirai kamar mandinya mulai bergoyang pelan meskipun tidak ada angin, dan ia bersumpah melihat pantulan seekor ikan anglerfish di cermin yang berembun. Perasaan tenang itu kini begitu kuat hingga ia hampir lupa cara berdiri. Dunia di luar kamar mandi terasa jauh dan tidak relevan. Laporan pupuk kompos? Hanya konstruksi sosial yang tidak berarti.
+
+Dengan sisa tenaga terakhir, Barnaby mematikan keran dan terhuyung keluar, memutuskan bahwa tingkat relaksasi ini terlalu berisiko. Ia membuang botol sabun biru itu ke tempat sampah biohazard (langkah pencegahan yang ia rasa perlu), meskipun ia tetap menyimpan pengetahuan tentang lagu pengantar tidur itu. Siapa tahu berguna kalau Bayu rewel lagi, atau jika ia perlu menenangkan sekelompok paus yang sedang panik. Hidup memang aneh, tapi setidaknya sekarang ia punya lagu tema yang pas untuk keanehan itu.
+
+---
+**Illustration:** "A man in a bathrobe, looking utterly bewildered and slightly damp, stands in a bathroom where the shower curtain is billowing inexplicably and faint, ghostly images of deep-sea fish (like anglerfish and blobfish) are subtly visible in the steamy mirror reflection. A discarded, glowing blue bottle of shower gel lies near his feet. The overall mood is comedic and absurdly mundane despite the strangeness."

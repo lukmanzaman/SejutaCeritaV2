@@ -1,0 +1,88 @@
+# Hikayat Pisang Terbelah dan Swafoto Jiwa yang Goyah
+
+Di sudut kota Yogya-Karta-Sedikit-Miring, di mana bayangan wayang kulit terkadang menyapa pengendara motor dan angkringan menjual wedang jahe yang bisa membuat peminumnya sementara waktu memahami bahasa semut, berdirilah sebuah gerobak sederhana namun penuh misteri. Gerobak itu milik Pak Sobirin, seorang pria paruh baya dengan kacamata setebal dasar botol kecap dan rambut yang menentang gravitasi seolah punya pendapat sendiri tentang arah pertumbuhan. Gerobak itu bernama "Pisang Terbelah Pencerahan", dan sesuai namanya, ia tidak hanya menjual banana split, tapi juga menawarkan—setidaknya menurut Pak Sobirin—sekelumit pencerahan dalam bentuk swafoto.
+
+Pak Sobirin, mantan dosen filsafat Timur yang memutuskan bahwa perdebatan tentang dualitas Veda lebih membosankan daripada mengamati es krim meleleh, kini mendedikasikan hidupnya pada seni adiluhung pembuatan banana split. Bukan sembarang banana split, tentu saja. Resepnya adalah warisan leluhur yang melibatkan pisang ambon pilihan yang hanya dipetik saat bulan purnama sedang bersin, tiga jenis es krim (Vanila Ketidakpedulian, Cokelat Kegelisahan Ringan, Stroberi Optimisme Naif) yang diaduk mengikuti irama detak jantung penarinya, dan taburan kacang yang telah direndam dalam embun pagi pegunungan Kidul. Puncaknya adalah sepasang ceri merah merona yang, menurut legenda keluarga, pernah dicuri dari taman pribadi seorang Ratu Laut Selatan yang sedang iseng bermain congklak. Yang paling penting, Pak Sobirin percaya bahwa kombinasi unik ini, jika diracik pada momen yang tepat, bisa memunculkan refleksi jiwa sejati seseorang. Dan ia bertekad menangkap momen magis itu dengan kamera ponsel "Samsul Galaksi Jajanan"-nya. Sebuah swafoto jiwa, begitu ia menyebutnya dengan nada serius.
+
+## ## Tetangga Sebelah dan Es Lilin Berkata-kata
+
+Namun, jalan menuju pencerahan via banana split tidaklah mulus. Tepat di seberang lapak Pak Sobirin, bercokol pesaing tangguh: Bu Rumi, penjual "Es Lilin Bijaksana". Bu Rumi adalah wanita bertubuh subur dengan senyum misterius yang menjual es lilin aneka rasa. Keunikannya? Setiap batang es lilin mengandung secarik kertas kecil tahan air berisi kutipan filosofis atau nasihat hidup yang membingungkan. Mulai dari "Jangan mencari kunci kebahagiaan jika pintunya tidak terkunci, mungkin hanya macet," hingga "Ayam menyeberang jalan bukan karena tujuan, tapi karena ekspektasi naratif kita."
+
+Popularitas Es Lilin Bijaksana secara mengejutkan menyaingi Pisang Terbelah Pencerahan. Orang-orang berkerumun bukan hanya untuk mendinginkan tenggorokan di tengah teriknya Yogya-Karta-Sedikit-Miring, tapi juga untuk mendapatkan dosis kebingungan filosofis harian mereka. Pak Sobirin sering mendapati dirinya bergumam kesal saat melihat pelanggan Bu Rumi manggut-manggut sambil mengulum es lilin rasa sirsak dan merenungkan makna "Jika pohon tumbang di hutan dan tidak ada yang mendengar, apakah burung kakatua tetap mengeluhkannya di InstaKilogram?" Persaingan ini halus, tanpa kata-kata kasar, lebih seperti perang dingin kuliner dengan senjata berupa krim kocok dan kutipan semi-ngawur.
+
+Di tengah persaingan ini, ada satu elemen konstan yang menambah kerumitan hidup Pak Sobirin: seekor kucing oranye gembul bernama Plato. Bukan sembarang kucing, Plato memiliki tatapan mata yang seolah menyimpan pemahaman mendalam tentang relativitas umum dan jadwal diskon pasar swalayan. Plato sering nongkrong di dekat gerobak Pak Sobirin, bukan untuk meminta makanan, tapi sepertinya tertarik pada prosesi pembuatan banana split dan, yang lebih aneh lagi, sesi swafoto Pak Sobirin. Kucing itu seringkali, dengan ketepatan waktu yang mencurigakan, melompat masuk ke dalam bingkai foto tepat saat Pak Sobirin menekan tombol rana.
+
+## ## Perjuangan Menangkap Jiwa dalam Piksel
+
+Setiap sore, ritual Pak Sobirin dimulai. Ia akan memilih pisang dengan hati-hati, membelahnya dengan presisi seorang ahli bedah syaraf yang sedang memisahkan atom, menyendok es krim dengan gerakan yang terinspirasi dari tarian Bedhaya Ketawang, lalu menaburkan kacang sambil membisikkan mantra-mantra Jawa kuno yang ia temukan di balik bungkus lotek langganannya. Krim kocok disemprotkan membentuk spiral Fibonacci mini, dan akhirnya, sepasang ceri diletakkan di puncak seperti mahkota kembar kerajaan buah.
+
+Lalu datanglah momen krusial: swafoto. Pak Sobirin akan mengangkat ponsel Samsul-nya, mengatur sudut, mencoba mencari pencahayaan yang tepat yang bisa menembus lapisan superfisial pelanggan dan menangkap esensi terdalam mereka yang mungkin sedang berpikir tentang cicilan motor atau kenapa kerupuk selalu lebih enak kalau makan di warteg.
+
+Masalahnya, alam semesta Yogya-Karta-Sedikit-Miring sepertinya berkonspirasi melawannya. Terkadang, saat kamera sudah siap, salah satu sendok es krim Cokelat Kegelisahan Ringan mulai bersenandung lirih lagu keroncong lawas, mengganggu konsentrasi. Di lain waktu, pisang yang sudah terbelah rapi tiba-tiba memutuskan untuk mengupas kulitnya lebih lanjut secara spontan, merusak estetika komposisi. Pernah juga krim kocoknya secara misterius berubah warna menjadi hijau neon selama sepersekian detik, tepat saat blitz menyala.
+
+Dan tentu saja, ada Plato. Kucing itu adalah master *photobombing*. Ia bisa muncul dari bawah gerobak, melompat dari atap warung sebelah, atau bahkan hanya sekedar menjulurkan ekornya ke dalam frame dengan ekspresi wajah datar yang seolah berkata, "Ya, saya di sini. Hadapilah kenyataan ini." Hasil swafotonya seringkali lebih menampilkan bulu oranye atau tatapan menghakimi Plato daripada refleksi jiwa pelanggan. Pak Sobirin mulai curiga, apakah Plato ini agen rahasia yang dikirim Bu Rumi? Atau jangan-jangan, kucing ini adalah manifestasi dari keraguan filosofisnya sendiri? Pertanyaan ini membuatnya terjaga di malam hari, ditemani suara cicak yang berdebat tentang teori dawai.
+
+Suatu hari, Pak Sobirin mendapatkan kiriman khusus dari sepupunya yang bekerja di perkebunan buah antah berantah: sekotak ceri unik yang tampak sedikit berpendar dalam gelap. Sepupunya bilang ini "Ceri Bisikan Semesta", konon bisa memperkuat koneksi antara pencicip dan realitas alternatif terdekat. Pak Sobirin menyimpan satu buah ceri paling berpendar untuk momen spesial, mungkin untuk pelanggan yang wajahnya menunjukkan potensi pencerahan tingkat tinggi, atau setidaknya, seseorang yang tidak terlihat seperti akan mengeluh jika harga naik seribu perak. Ceri ini, ia simpan dalam kotak beludru kecil bekas cincin kawin neneknya. Ini adalah *ace in the hole*-nya, atau lebih tepatnya, *cherry on top*-nya.
+
+## ## Kabar Angin dan Kejuaraan Antar-RT
+
+Suatu pagi yang cerah, ketika udara dipenuhi aroma gudeg yang baru matang dan knalpot motor dua tak yang nostalgik, sebuah pengumuman ditempel di tiang listrik dekat lapak Pak Sobirin dan Bu Rumi. Pengumuman itu ditulis tangan dengan gaya huruf bersambung yang agak gemetar, di atas kertas daur ulang berwarna kuning pucat:
+
+**"DIUMUMKAN! Kejuaraan Swafoto Pisang Terbelah Antar-RT Rukun Makmur Sentosa Jaya Abadi!**
+*Tunjukkan kreasi banana split terindahmu DAN swafoto paling bermakna bersamanya!*
+*Juri: Dewan Kehormatan Patung Kurcaci Taman Kompleks Perumahan Griya Tentram (yang terbukti memiliki kepekaan artistik tinggi setelah insiden penilaian kontes bonsai tahun lalu).*
+*Hadiah Utama: Kupon makan gratis sebulan di warung soto legendaris Mbah Karto Pengkolan dan gelar 'Master Swafoto Pisang Terbelah Tingkat RT'.*
+*Pendaftaran: Di Pos Ronda Blok C, bawa fotokopi KTP, Kartu Keluarga, dan contoh swafoto non-pisang sebagai bukti kemampuan dasar memegang ponsel.*"
+
+Pak Sobirin membaca pengumuman itu dengan mata berbinar di balik kacamatanya. Inilah kesempatannya! Kesempatan untuk membuktikan keunggulan filosofi banana split-nya, untuk menunjukkan pada dunia (atau setidaknya pada warga RT Rukun Makmur Sentosa Jaya Abadi) kekuatan swafoto jiwa. Ia bisa merasakan adrenalin bercampur aroma vanila mengalir di pembuluh darahnya.
+
+Bu Rumi, yang juga membaca pengumuman itu sambil menyeka keringat dengan ujung jilbabnya, hanya tersenyum tipis. "Hm, menarik," gumamnya, lalu kembali melayani pelanggan yang sedang kebingungan memilih antara es lilin rasa "Ketidakpastian Ekonomi Makro" atau "Kenangan Manis Masa SD". Pak Sobirin menangkap kilatan aneh di mata Bu Rumi. Apakah ini bagian dari rencananya? Apakah Bu Rumi akan mencoba menyabotase partisipasinya? Mungkin dengan mengganti gula pasirnya dengan garam halus, atau menyebarkan gosip bahwa pisang Pak Sobirin sebenarnya hasil rekayasa genetika siluman ular? Paranoia Pak Sobirin mulai berkembang secepat jamur di musim hujan.
+
+Sementara itu, Plato si kucing oranye tampak menguap lebar di bawah gerobak, seolah kompetisi tingkat RT adalah hal paling membosankan di alam semesta. Atau mungkin, itu hanya bagian dari penyamarannya? Pak Sobirin tidak yakin lagi.
+
+## ## Persiapan Agung dan Ceri Berpendar
+
+Hari-hari menjelang kejuaraan dipenuhi ketegangan subtil. Pak Sobirin menghabiskan waktu berjam-jam menyempurnakan teknik pembelahan pisangnya, mencoba berbagai sudut pencahayaan dengan ponselnya, bahkan berlatih ekspresi wajah "tercerahkan namun rendah hati" di depan cermin kamar mandinya yang retak. Ia memutuskan untuk menggunakan Ceri Bisikan Semesta pada hari H. Ini pertaruhan besar. Apa yang akan terjadi jika ceri itu benar-benar membuka portal ke realitas lain, tepat di tengah penilaian juri kurcaci taman? Resikonya tinggi, tapi potensi kemuliaan (dan kupon soto Mbah Karto) lebih menggoda.
+
+Di seberang jalan, Bu Rumi tampak lebih sibuk dari biasanya. Ia terlihat bereksperimen dengan rasa-rasa es lilin baru yang lebih eksotis: "Paradoks Kapal Theseus Rasa Leci", "Imperatif Kategoris Kant Rasa Durian Montong", "Simulacra Baudrillard Rasa Teh Botol Sosro". Kutipan-kutipan di dalamnya pun semakin dalam dan membingungkan, seperti "Waktu adalah ilusi, terutama saat jam makan siang." Beberapa pelanggan terlihat keluar dari antrian Bu Rumi dengan pandangan kosong, seolah baru saja merenungkan ulang seluruh eksistensi mereka setelah mengulum es lilin rasa rujak gobet. Apakah ini strateginya? Membuat para juri kurcaci terlalu pusing secara filosofis untuk bisa menilai banana split Pak Sobirin secara objektif?
+
+Plato, sang enigma berkaki empat, menghabiskan waktu dengan tidur di berbagai posisi aneh di sekitar kedua lapak, kadang telentang dengan perut gembulnya terpampang, kadang meringkuk di dalam kardus kosong bekas es krim, seolah sedang mengumpulkan energi untuk sesuatu yang besar. Pak Sobirin bahkan pernah memergoki Plato sedang menatap Ceri Bisikan Semesta yang ia jemur sebentar di bawah sinar matahari pagi, matanya menyipit seolah sedang membaca aura buah kecil itu.
+
+Malam sebelum kejuaraan, Pak Sobirin tidak bisa tidur. Ia memutuskan untuk melakukan meditasi pisang, sebuah teknik yang ia kembangkan sendiri yang melibatkan duduk bersila sambil memegang pisang ambon matang dan mencoba menyelaraskan frekuensi getaran jiwanya dengan getaran buah tersebut. Ia hampir mencapai kondisi Nirwana Pisang ketika dikejutkan oleh suara "Meong?" pelan dari balik pintu. Ternyata Plato, entah bagaimana berhasil menyelinap masuk ke rumah kontrakannya. Kucing itu melompat ke pangkuannya, mendengkur keras, dan menatapnya dengan mata bulatnya yang penuh rahasia. Untuk sesaat, Pak Sobirin merasa ada pemahaman diam-diam di antara mereka, sebuah gencatan senjata sementara sebelum pertempuran swafoto esok hari.
+
+## ## Puncak Kejuaraan: Swafoto, Kurcaci, dan Kucing Kosmik
+
+Hari kejuaraan tiba. Lapangan voli di depan Pos Ronda Blok C telah disulap menjadi arena kompetisi. Meja-meja panjang diatur untuk para peserta memajang karya banana split mereka. Udara dipenuhi aroma manis es krim, pisang, dan sedikit bau kamper dari seragam hansip yang berjaga. Para juri—tiga patung kurcaci taman bernama Gnorman, Gnancy, dan Gneville, yang didudukkan di kursi kehormatan dengan ekspresi wajah keramik mereka yang sulit ditebak—sudah siap menilai. Rumor mengatakan Gneville sangat kritis terhadap penggunaan meses cokelat yang tidak merata.
+
+Pak Sobirin mendorong gerobaknya ke tempat yang ditentukan. Dengan tangan yang sedikit gemetar, ia mulai meracik mahakaryanya. Pisang dibelah dengan keanggunan paripurna. Es krim Vanila Ketidakpedulian, Cokelat Kegelisahan Ringan, dan Stroberi Optimisme Naif disendok membentuk tiga gundukan simetris sempurna. Taburan kacang embun pagi disebar merata. Krim kocok disemprotkan membentuk galaksi Bima Sakti mini. Dan akhirnya, dengan penuh khidmat, ia meletakkan Ceri Bisikan Semesta yang berpendar lembut di puncaknya. Banana split itu tampak hidup, memancarkan aura tenang namun penuh potensi.
+
+Saat gilirannya tiba, Pak Sobirin dengan hati-hati membawa piring berisi Pisang Terbelah Pencerahan ke depan meja juri. Para kurcaci keramik menatap tajam. Gnorman tampak sedikit mengernyit, mungkin tidak setuju dengan pilihan piringnya. Pak Sobirin menarik napas dalam. Saatnya untuk bagian terpenting: swafoto jiwa.
+
+Ia mengangkat ponsel Samsul Galaksi Jajanan-nya, mengatur sudut. Cahaya sore Yogya-Karta-Sedikit-Miring jatuh dengan sempurna pada banana split itu, membuat Ceri Bisikan Semesta berpendar lebih terang. Ia bisa merasakan energi aneh berkumpul. Ini dia! Momen kebenaran!
+
+Tepat saat jarinya hendak menekan tombol rana virtual... *WHOOSH!*
+
+Seekor makhluk oranye melesat entah dari mana. Plato si kucing, dengan sepasang kacamata hitam mainan anak-anak yang entah didapat dari mana bertengger di hidungnya, mendarat dengan mulus tepat di antara Pak Sobirin dan banana split-nya. Kucing itu menatap lurus ke kamera ponsel dengan ekspresi paling keren dan paling datar yang pernah ada pada seekor felin.
+
+*KLIK!*
+
+Swafoto berhasil diambil. Tapi hasilnya... bukan refleksi jiwa Pak Sobirin. Bukan pula hanya sekedar *photobomb* biasa. Hasilnya adalah gambar close-up wajah Plato yang memakai kacamata hitam, dengan latar belakang banana split berpendar dan ekspresi kaget Pak Sobirin yang membeku di sudut frame.
+
+Dan saat itulah Ceri Bisikan Semesta bereaksi. Buah itu berpendar semakin terang, lalu meletup pelan seperti popcorn kosmik. Seketika, semua orang di lapangan voli—peserta, penonton, hansip, bahkan mungkin semut-semut di bawah paving block—mendapatkan pemahaman mendadak dan mendalam tentang sebuah pepatah Jawa yang sangat spesifik dan agak obskur: *"Becik ketitik, olo ketoro, ning sandal jepit ilang ning masjid iku luwih nyesek."* (Kebaikan akan terlihat, kejahatan akan terungkap, tapi sandal jepit hilang di masjid itu lebih menyakitkan).
+
+Selama beberapa detik, keheningan melanda. Semua orang merenungkan makna mendalam kehilangan alas kaki di tempat ibadah. Lalu, dari arah lapak Bu Rumi, terdengar suara gemericik. Salah satu es lilinnya yang sedang dipegang seorang pelanggan tiba-tiba meleleh dengan cepat, mengungkapkan secarik kertas basah di dalamnya. Pelanggan itu membacanya dengan suara keras, "Becik ketitik, olo ketoro, ning sandal jepit ilang ning masjid iku luwih nyesek."
+
+Ternyata, Bu Rumi sudah selangkah lebih maju dalam penyebaran kearifan lokal via medium beku.
+
+Para juri kurcaci taman saling pandang (atau setidaknya, begitulah kelihatannya, sulit memastikan dengan mata keramik mereka). Setelah berunding dalam keheningan patung selama beberapa menit, Gnorman (melalui seorang panitia yang bertugas sebagai penerjemah bahasa kurcaci keramik) mengumumkan keputusan:
+
+"Juara pertama Kejuaraan Swafoto Pisang Terbelah Antar-RT Rukun Makmur Sentosa Jaya Abadi adalah... Plato si Kucing! Untuk intervensi artistik yang berani, penggunaan properti (kacamata hitam) yang ikonik, dan penangkapan momen surealis yang mempertanyakan hubungan antara manusia, hewan, pencuci mulut, dan alas kaki yang hilang."
+
+Pak Sobirin tertegun. Lalu ia tertawa pelan. Tentu saja. Dalam skema besar alam semesta Yogya-Karta-Sedikit-Miring yang absurd ini, masuk akal jika seekor kucing oranye berkacamata hitam memenangkan kompetisi swafoto banana split. Ia menatap Plato, yang kini sedang menjilati cakarnya dengan acuh tak acuh seolah baru saja menyelesaikan tugas antariksanya.
+
+Bu Rumi menghampiri Pak Sobirin, senyum misteriusnya masih terpasang. "Pepatah yang bagus, Pak," katanya, sambil menawarkan sebatang es lilin rasa "Penerimaan Nasib Rasa Kelapa Muda".
+
+Pak Sobirin menerima es lilin itu. Ia melihat banana split mahakaryanya yang kini sedikit meleleh, ceri kosmiknya sudah padam. Ia melihat Plato yang kini mencoba memakai kacamata hitamnya di ekor. Ia melihat para kurcaci juri yang dibawa kembali ke taman dengan gerobak. Ia lalu melihat swafoto di ponselnya: gambar kucing keren, banana split ajaib, dan dirinya yang tampak seperti baru saja melihat hantu penjual cilok. Mungkin, inilah refleksi jiwa yang sebenarnya. Goyah, absurd, sedikit konyol, tapi entah kenapa, terasa pas. Ia mengangkat es lilin Bu Rumi. "Untuk sandal jepit yang hilang," katanya, lalu menggigit ujung es itu. Rasanya seperti penerimaan, dengan sedikit rasa kelapa muda.
+
+---
+**Illustration:** "A middle-aged Indonesian man (Pak Sobirin) with thick glasses looking shocked while taking a selfie with his smartphone. In the foreground, a large, elaborate banana split with three scoops of ice cream and a single, faintly glowing cherry on top. Photobombing the selfie spectacularly is a chubby orange cat (Plato) wearing tiny, cool-looking sunglasses, staring directly into the phone camera with a deadpan expression. In the background, a plump woman in a hijab (Bu Rumi) watches with a knowing smirk, holding a melting ice popsicle. The setting is a slightly chaotic Indonesian neighborhood street fair, with quirky details like sentient garden gnome statues on judging chairs visible."

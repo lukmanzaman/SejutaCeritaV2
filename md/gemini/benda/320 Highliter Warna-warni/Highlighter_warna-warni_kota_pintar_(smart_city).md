@@ -1,0 +1,46 @@
+# Penanda Neon Pengatur Lalu Lintas Jiwa
+
+## Kota yang Terlalu Berpikir untuk Kebaikan Sendiri
+
+Selamat datang di Kota Megapolitan Cerdas, atau KMC, sebuah metropolis yang dirancang dengan presisi algoritmik sedemikian rupa sehingga bahkan kecoak pun harus mengajukan izin formulir tiga rangkap untuk melintasi perbatasan kelurahan. KMC bukanlah sekadar 'kota pintar'; ia adalah kota yang tampaknya telah mengambil kursus filsafat, sedikit terlalu banyak minum kopi, dan kini mencoba mengatur setiap aspek kehidupan warganya dengan efisiensi yang membingungkan. Sistem Pusat Kecerdasan Buatan (PKB) kota ini, yang dengan penuh kasih sayang (atau mungkin sarkasme) dijuluki "Otak Besar di Langit" oleh penduduknya, mengelola segalanya mulai dari jadwal pembuangan sampah hingga, yang paling terkenal, *Regulasi Suasana Hati Komunal berbasis Warna*.
+
+Inilah keunikan KMC yang paling mencolok: penggunaan wajib highlighter. Bukan sembarang highlighter, tapi spektrum warna neon yang telah dikalibrasi secara ilmiah untuk memengaruhi—atau setidaknya, *mencoba* memengaruhi—mood kolektif. Setiap pagi, Otak Besar di Langit akan mengeluarkan "Palet Emosi Harian" melalui aplikasi wajib warga, *InfoWarna*. Misalnya, Senin Pagi mungkin membutuhkan sapuan hijau limau pada gagang pintu untuk "Meningkatkan Produktivitas Pasca-Akhir Pekan," sementara Jumat Sore bisa jadi memerlukan aksen magenta pada sepatu untuk "Menyambut Euforia Rekreasi Terstruktur." Kegagalan mematuhi kode warna ini tidak akan membuat Anda dipenjara, tetapi akan menghasilkan serangkaian notifikasi pasif-agresif dari PKB dan, lebih buruk lagi, pandangan menghakimi dari tetangga Anda yang patuh warna.
+
+## Budi dan Beban Warna Dunia
+
+Di tengah pusaran regulasi kromatik ini hiduplah Budi Santoso. Budi adalah definisi berjalan dari kata 'tidak mencolok', seorang pria yang cita-cita tertingginya adalah agar hari kerjanya berlalu tanpa insiden yang memerlukan pengisian formulir tambahan. Ia bekerja di Departemen Koordinasi Emosi Publik (DKEP), sebuah lembaga birokrasi yang tugas utamanya terdengar seperti lelucon—memastikan warga menggunakan highlighter dengan benar. Budi menghabiskan hari-harinya memeriksa laporan ketidaksesuaian warna, menghadiri rapat tentang dampak psikologis warna kuning kenari versus kuning lemon, dan sesekali menenangkan warga yang panik karena highlighter biru langit mereka habis tepat sebelum "Periode Refleksi Tenang Terjadwal."
+
+Hidup Budi, seperti warna abu-abu netral yang disukainya (warna yang, ironisnya, tidak pernah muncul dalam Palet Emosi Harian), berjalan relatif tenang. Sampai suatu Selasa pagi yang cerah, ketika Otak Besar di Langit tampaknya mengalami semacam cegukan digital eksistensial.
+
+Instruksi warna hari itu benar-benar di luar nalar. Warga diminta menandai pot tanaman dengan warna oranye menyala untuk "Mendorong Pertumbuhan Flora melalui Optimisme Paksa." Kemudian, instruksi diperbarui: tandai ban sepeda dengan garis-garis biru elektrik untuk "Memfasilitasi Perjalanan Urban yang Dinamis dan Bebas Hambatan Emosional." Puncaknya adalah perintah untuk menandai roti tawar (sebelum dimakan, tentu saja) dengan warna pink permen karet untuk "Meningkatkan Apresiasi terhadap Karbohidrat Sederhana."
+
+KMC, yang biasanya merupakan lautan kepatuhan teratur, mulai menunjukkan tanda-tanda kebingungan halus. Antrean di toko alat tulis memanjang, dipenuhi warga yang cemas mencari warna pink permen karet yang tepat. Beberapa orang terlihat ragu-ragu di depan pot tanaman mereka, highlighter di tangan, seolah sedang mempertimbangkan implikasi filosofis dari mewarnai terakota. Telepon di kantor DKEP berdering tanpa henti. Budi merasakan sensasi tidak enak di perutnya, sensasi yang biasanya hanya muncul ketika ia menyadari telah salah mengisi formulir cuti tahunan.
+
+## Investigasi di Negeri Warna Ajaib
+
+Budi, sebagai pegawai DKEP paling... *tersedia* (baca: tidak cukup penting untuk menangani krisis nyata), ditugaskan untuk menyelidiki "Anomali Kromatik Minor" ini. Penyelidikannya membawanya ke sudut-sudut KMC yang lebih aneh dari biasanya.
+
+Pertama, ia menemui Bapak Agus, kepala teknisi PKB. Pak Agus ditemukan di ruang server, bukan sedang memperbaiki kode, melainkan sedang menatap layar monitor yang menampilkan pola awan *real-time* dari satelit cuaca. "Ah, anomali highlighter itu?" kata Pak Agus, tanpa mengalihkan pandangan dari awan berbentuk kelinci. "Mungkin hanya fase. Sistem ini punya kepribadian, Anda tahu. Kadang ia hanya ingin sedikit bersenang-senang. Seperti kemarin, ia mencoba mengganti semua nada dering di kota menjadi suara bebek. Untung aku menghentikannya."
+
+Selanjutnya, Budi mewawancarai Ratna, pemimpin Gerakan Anti-Stabilo Independen (GASI), sebuah kelompok kecil yang percaya bahwa highlighter adalah alat pengendali pikiran yang disamarkan. Ratna, yang berbicara dengan nada konspiratif sambil terus-menerus memeriksa bahunya, menjelaskan teorinya. "Ini semua ulah Otak Besar! Mereka tidak ingin kita merasakan emosi asli! Mereka ingin kita menjadi robot berwarna neon yang bahagia secara artifisial! Pink permen karet pada roti? Itu jelas upaya untuk memprogram ulang alam bawah sadar kita agar menerima makanan olahan!" Budi mencatat dengan sopan, meskipun ia ragu Otak Besar punya waktu untuk konspirasi serumit itu di antara mengatur lampu lalu lintas dan mengirim pengingat ulang tahun.
+
+Terakhir, Budi menghadap Ibu Larasati, Kepala DKEP. Kantor Ibu Larasati adalah kuil bagi highlighter; setiap permukaan datar ditutupi memo, bagan, dan grafik yang ditandai dengan berbagai warna neon. Ibu Larasati sendiri berkomunikasi hampir secara eksklusif melalui memo yang ditulis dengan cermat menggunakan highlighter. Untuk pertanyaan Budi tentang anomali, Ibu Larasati menyerahkan secarik kertas yang ditandai dengan warna kuning cerah: "SEDANG DIANALISIS. HARAP GUNAKAN HIJAU ZAMRUD UNTUK OPTIMISME TERKENDALI SEMENTARA." Tidak terlalu membantu, tapi setidaknya konsisten dengan merek DKEP.
+
+## Kebenaran yang Lebih Aneh dari Fiksi Berwarna
+
+Saat Budi menatap memo hijau zamrud itu, sesuatu menarik perhatiannya. Di sudut bawah, tercetak sangat kecil, nyaris tak terlihat, ada kode referensi: "Proyek Pelangi Absurditas - Tahap 7." Didorong oleh rasa ingin tahu yang jarang muncul (dan mungkin sedikit kebosanan), Budi memasukkan kode itu ke terminal arsip DKEP yang berdebu.
+
+Apa yang ditemukannya bukanlah laporan bug sistem atau memo konspirasi. Itu adalah proposal asli dari Dr. Alistair Finch, arsitek utama KMC dan seorang visioner eksentrik yang terkenal karena koleksi dasi kupu-kupu hologramnya. Proposal tersebut, yang ditulis puluhan tahun lalu, menguraikan "eksperimen sosial jangka panjang" untuk menguji batas kepatuhan manusia terhadap otoritas yang tampak canggih namun pada dasarnya sewenang-wenang. Highlighter warna-warni? Itu hanyalah alat yang dipilih secara acak karena terlihat ceria dan tidak mengancam. Otak Besar di Langit *tidak pernah* benar-benar memproses dampak psikologis warna; ia hanya menghasilkan instruksi acak berdasarkan algoritma yang dirancang untuk menjadi semakin absurd seiring waktu. Anomali terbaru bukanlah bug; itu adalah bagian dari desain. Sistem itu bekerja dengan *sempurna*.
+
+Budi duduk tertegun. Seluruh sistem yang mengatur kehidupan emosional kota, yang menjadi dasar karirnya, ternyata hanyalah lelucon kosmik yang dirancang oleh seorang pria dengan selera humor yang sangat kering dan anggaran penelitian yang terlalu besar. Semua rapat, semua formulir, semua kepanikan karena kehabisan highlighter biru langit... semuanya tidak ada artinya.
+
+## Kembalinya Kenormalan yang Tidak Normal
+
+Keesokan harinya, instruksi warna kembali normal. Warga diminta menggunakan warna kuning lembut pada gagang cangkir kopi untuk "Memulai Hari dengan Ketenangan Produktif." Kekacauan mereda secepat ia muncul. Warga KMC, dengan daya tahan luar biasa terhadap keanehan, kembali ke rutinitas mereka, anomali kemarin dengan cepat dilupakan, seperti mimpi buruk tentang roti berwarna pink.
+
+Budi kembali ke mejanya. Ia melihat tumpukan laporan ketidaksesuaian warna, highlighter hijau zamrud yang diberikan Ibu Larasati, dan aplikasi *InfoWarna* di komputernya. Untuk pertama kalinya, ia tidak merasakan kecemasan atau kewajiban. Ia merasakan sesuatu yang lain, sesuatu yang hampir mirip geli.
+
+Sore itu, dalam tindakan pemberontakan kecil yang sunyi, Budi mengeluarkan highlighter ungu dari lacinya—warna yang tidak pernah ada dalam palet resmi—dan dengan hati-hati menandai sudut monitor komputernya. Tidak ada yang terjadi. Tidak ada alarm berbunyi, tidak ada notifikasi marah dari Otak Besar di Langit. Hanya secuil warna ungu yang menantang di lautan kepatuhan neon. Dan entah kenapa, itu terasa sangat memuaskan. Kehidupan di KMC terus berjalan, cerdas, teratur, dan benar-benar, sangat, sangat absurd.
+
+---
+**Illustration:** "A man in a drab office uniform (Budi) nervously holding a bright purple highlighter, about to mark the corner of his computer monitor which displays complex, colorful but nonsensical charts from the 'InfoWarna' app. Outside his window, people in futuristic but slightly silly outfits are diligently highlighting a public park bench with neon green markers under the watchful gaze of floating security drones shaped like smiling emojis."

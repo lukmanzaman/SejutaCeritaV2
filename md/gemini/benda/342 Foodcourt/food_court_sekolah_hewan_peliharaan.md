@@ -1,0 +1,48 @@
+# Hewan Mengajar Etiket Kentang Goreng
+
+## Sebuah Selasa yang Terlalu Khas di Selera Nusantara Megah
+
+Namaku Didit, dan aku adalah penjaga garis depan peradaban di medan perang yang dikenal sebagai food court "Selera Nusantara Megah". Tugasku terdengar sederhana: memastikan nampan bersih, meja tidak lengket, dan tidak ada yang mencoba membayar soto ayam dengan kancing baju. Tapi, oh, betapa naifnya deskripsi pekerjaan itu. Karena Selera Nusantara Megah, dalam sebuah keputusan perencanaan tata ruang yang hanya bisa dipikirkan oleh seseorang yang baru saja menghabiskan seminggu terjebak di lift bersama pemain akordeon polka, terletak persis di sebelah "Akademi Kepatuhan Fauna Urban Pak Bronto".
+
+Akademi ini bukanlah tempat penitipan hewan biasa. Pak Bronto, pendirinya yang selalu tampil dengan rompi safari dan kacamata setebal dasar botol soda, percaya bahwa setiap makhluk berbulu, bersisik, atau berlendir di kota ini memiliki potensi terpendam untuk menjadi anggota masyarakat yang produktif. Produktif dalam arti apa? Aku belum yakin. Sejauh ini, "produktivitas" mereka tampaknya terbatas pada menumpahkan minuman soda, meninggalkan jejak kaki berlumpur di lantai yang baru dipel, dan menatapku dengan tatapan yang seolah berkata, "Ya, aku tahu aku baru saja menjatuhkan kentang gorengmu. Dan aku akan melakukannya lagi."
+
+Selasa adalah hari terburuk. Ini adalah hari "Praktik Lapangan Etiket Sosial" di akademi Pak Bronto. Artinya, sekitar jam makan siang, food court kami akan diserbu oleh gerombolan pemilik hewan yang terlalu antusias, didampingi oleh anjing pudel yang mencoba memesan latte dengan gonggongan terstruktur, kucing Persia yang bersikeras duduk di kursi bayi meskipun jelas-jelas sudah terlalu besar, dan sesekali, seekor iguana bernama Ignasius yang, menurut pemiliknya, sedang dalam "fase belajar komunikasi non-verbal melalui kedipan mata lambat". Percayalah, tidak ada yang lebih mengganggu nafsu makan selain ditatap oleh reptil yang tampak menilai pilihan sambalmu.
+
+## Misteri Saus Tomat yang Menghilang dan Seekor Musang yang Mencurigakan
+
+Hari Selasa ini dimulai seperti biasa: dengan kepanikan ringan. Stok saus tomat spesial kami—ramuan rahasia Chef Budi yang konon mengandung sedikit jahe, sejumput kayu manis, dan kemungkinan besar, air mata kekecewaan dari karier musiknya yang gagal—lagi-lagi berkurang secara misterius. Ini bukan pertama kalinya. Setiap Selasa, tepat setelah gelombang pertama pengunjung akademi, beberapa botol saus tomat seolah menguap begitu saja.
+
+Kecurigaan utamaku jatuh pada Ferdinand, seekor musang peliharaan milik Nyonya Puspita, seorang wanita sosialita yang percaya bahwa musang adalah simbol status baru. Ferdinand memiliki reputasi. Dia dikenal lihai membuka tas tangan, mencuri barang berkilau, dan pernah sekali, mencoba menukar sebungkus tisu basah dengan kunci mobil Jaguar milik seorang pengusaha. Dia selalu terlihat berkeliaran di dekat konter saus dengan ekspresi licik yang sulit diabaikan. Aku yakin dialah dalangnya. Sebuah umpan palsu yang begitu jelas, begitu menggoda untuk dipercaya.
+
+Sementara aku sibuk mengawasi Ferdinand dari balik tumpukan nampan kotor, Pak Bronto sedang memimpin sesi "Praktik Lapangan". Hari ini temanya adalah "Teknik Mengantre Elegan untuk Spesies K-9". Sekelompok anjing berbagai ukuran—dari Chihuahua yang gemetaran hingga Great Dane yang tampak bosan—berbaris (atau lebih tepatnya, saling dorong dan sesekali mencoba mengendus bagian belakang satu sama lain) di depan konter ayam geprek.
+
+Di antara mereka ada Reginald, seekor Corgi milik Tuan Herman, seorang pensiunan akuntan yang kini mendedikasikan hidupnya untuk memastikan Reginald menguasai "seni interaksi sosial lintas spesies". Reginald tampak sangat fokus, matanya terpaku pada... yah, awalnya kukira pada instruksi Pak Bronto, tapi setelah kuamati lebih dekat, tatapannya tertuju lurus pada tumpukan kentang goreng emas di konter sebelah. Setiap kali ada yang memesan kentang goreng, telinga Reginald berkedut, dan hidungnya bergerak-gerak seolah sedang melakukan analisis spektral yang rumit. Mencurigakan? Tentu saja. Tapi perhatianku masih terpusat pada Ferdinand si musang dan misteri saus tomat.
+
+## Lapisan Bawang Kebenaran yang Menggelikan
+
+Penyelidikan saus tomatku menemui jalan buntu. Ferdinand, meskipun jelas-jelas menikmati perhatian ekstra, tampak lebih tertarik pada kilauan sendok garpu daripada botol saus. Nyonya Puspita meyakinkanku bahwa Ferdinand sedang dalam program "detoksifikasi kleptomania" dan kini hanya tertarik pada "objek seni kontemporer". Aku tidak yakin apakah botol saus tomat Chef Budi memenuhi kriteria itu.
+
+Saat itulah aku melihat Copernicus. Copernicus adalah seekor beo abu-abu Afrika milik Pak Bronto sendiri, yang diklaim sebagai "Asisten Manajer Inventaris Akademi". Biasanya dia bertengger di bahu Pak Bronto, mengeluarkan komentar-komentar acak seperti "Audit diperlukan!" atau "Margin keuntungan tipis!". Tapi hari ini, Copernicus tampak gelisah. Dia terbang rendah, mendarat di dekat mesin es krim, mematuk-matuk sesuatu di kolongnya, lalu terbang kembali ke arah Pak Bronto sambil berteriak, "Aset diamankan! Risiko diminimalisir!"
+
+Rasa penasaranku terusik. Mengabaikan genangan jus jeruk yang mencurigakan di dekat meja nomor 7, aku berjongkok dan mengintip ke bawah mesin es krim yang berisik itu. Dan di sanalah mereka. Bertumpuk rapi di sudut gelap yang berdebu, dikelilingi oleh beberapa sedotan bekas dan koin Rp 500, adalah botol-botol saus tomat spesial Chef Budi yang hilang. Lapisan pertama misteri terkuak. Copernicus, dalam interpretasinya yang terlalu literal terhadap instruksi Pak Bronto tentang "mengamankan aset berharga dari potensi penyalahgunaan", telah menganggap saus tomat sebagai barang selundupan yang perlu disembunyikan. Kenapa saus tomat? Mungkin karena warnanya merah menyala, mirip tanda bahaya. Logika beo memang sulit ditebak.
+
+Tapi ini belum selesai. Saat aku sedang mengeluarkan botol-botol itu, aku mendengar Pak Bronto memuji Reginald si Corgi. "Kerja bagus, Reginald! Analisis preferensi salinitasmu sangat mendalam! Ini akan menjadi kontribusi signifikan bagi tesis akhirmu tentang 'Dampak Psikologis Tekstur Kentang Goreng pada Kepuasan Gastronomis K-9 Urban'."
+
+Aku menoleh. Tuan Herman tampak bangga, sementara Reginald hanya mengibaskan ekornya dan menatap penuh harap pada sepotong kentang goreng yang jatuh di lantai. Jadi, fokus Reginald pada kentang goreng bukanlah tentang mencuri, melainkan... riset? Aku sangat meragukannya. Ini lebih terdengar seperti alasan canggih yang dibuat Pak Bronto untuk membenarkan obsesi aneh muridnya. Lapisan kedua: kebenaran yang lebih absurd daripada dugaanku.
+
+Namun, teka-teki terakhir masih ada. Kenapa Copernicus hanya "mengamankan" saus tomat setiap hari Selasa? Jawabannya datang tanpa sengaja saat Pak Bronto menghampiriku, melihat botol-botol saus tomat di tanganku.
+
+"Ah, Didit! Ini dia sampel mingguan kita!" serunya riang. "Aku sudah mencarinya. Aku selalu mengambil beberapa setiap Selasa untuk 'kalibrasi palet' staf pengajar akademi. Ada memo baru, kan? Yang tentang promosi 'Selasa Saus Spesial'? Font-nya agak... artistik, tapi aku berasumsi ini bagian dari program loyalitas pelanggan."
+
+Dia menunjuk memo yang tertempel di papan pengumuman staf, ditulis dengan font Comic Sans warna-warni yang membuatnya lebih mirip undangan pesta ulang tahun anak TK daripada pengumuman resmi. Memo itu sebenarnya tentang diskon khusus untuk karyawan setiap Selasa jika membeli paket makanan lengkap, bukan tentang sampel saus tomat gratis. Pak Bronto, dalam kejeniusannya yang eksentrik, telah salah menginterpretasikannya sepenuhnya. Lapisan ketiga, dan yang paling menggelikan: sang kepala sekolah sendiri adalah pelaku tak sadar di balik misteri saus tomat.
+
+## Resolusi yang Tidak Terlalu Memuaskan, Tapi Setidaknya Saus Tomat Kembali
+
+Pak Bronto, setelah dijelaskan duduk perkaranya (dengan menggunakan analogi sederhana tentang perbedaan antara "diskon" dan "gratis" yang melibatkan biskuit anjing), meminta maaf sebesar-besarnya. Permintaan maafnya termasuk tawaran aneh berupa "voucher diskon 10% untuk kursus 'Manajemen Impuls Mengunyah Furnitur' bagi seluruh staf Selera Nusantara Megah". Aku menolaknya dengan sopan.
+
+Reginald si Corgi dinyatakan "lulus dengan pujian" dari modul Etiket Mengantre, meskipun aku yakin satu-satunya hal yang dia pelajari adalah bahwa lantai di bawah meja nomor 5 adalah tempat terbaik untuk menemukan remah-remah yang jatuh. Ferdinand si musang? Dia tertidur pulas di pangkuan Nyonya Puspita, mungkin bermimpi tentang sendok berkilau.
+
+Aku mengembalikan saus tomat ke tempatnya, membersihkan kekacauan yang ditinggalkan oleh "praktik lapangan", dan menghela napas panjang. Selasa di Selera Nusantara Megah memang selalu istimewa. Aku hanya bisa bertanya-tanya, misteri kuliner apa lagi yang akan muncul minggu depan? Mungkin acar mentimun yang bisa bernyanyi? Atau mayones yang bisa memprediksi cuaca? Di sebelah Akademi Kepatuhan Fauna Urban Pak Bronto, segalanya mungkin terjadi.
+
+---
+**Illustration:** "A chaotic food court scene. In the foreground, a flustered employee (Didit) stares down at a pile of ketchup bottles hidden under an ice cream machine, while a smug-looking African Grey parrot (Copernicus) perches on the machine squawking 'Asset secured!'. In the background, a line of various dogs wearing tiny graduation caps are awkwardly trying to queue, led by an eccentric man in a safari vest (Pak Bronto). A Corgi (Reginald) at the front of the line ignores everything, intently studying a single french fry on the floor with scientific curiosity. A sneaky ferret (Ferdinand) is subtly trying to pocket a shiny spoon from a nearby table."

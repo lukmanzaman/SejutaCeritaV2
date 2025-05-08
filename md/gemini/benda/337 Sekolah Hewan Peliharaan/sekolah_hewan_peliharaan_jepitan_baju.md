@@ -1,0 +1,54 @@
+# Akademi Binatang Berbudi Pekerti dan Insiden Jepitan Lavender
+
+## Selamat Datang di Institusi Pendidikan Paling Ambigu
+
+Di sudut kota yang lebih terkenal karena kemacetan daripada kecemerlangan intelektualnya, berdiri sebuah bangunan megah yang namanya saja sudah menimbulkan kerutan di dahi orang awam: Akademi Bulu & Sisik Cemerlang (ABSC). Ini bukan sekolah biasa. ABSC adalah institusi pendidikan tinggi swasta (dengan biaya yang, tentu saja, setinggi langit) yang didedikasikan khusus untuk para hewan peliharaan kesayangan kaum urban yang merasa anjing atau kucing mereka butuh lebih dari sekadar makanan kaleng dan elusan sesekali. Mereka butuh *pendidikan*.
+
+Kurikulum di ABSC sungguh merupakan mahakarya ambiguitas pedagogis. Mata pelajaran seperti "Menggonggong dengan Intonasi Sopan Tingkat Dasar", "Seni Mengejar Ekor Sendiri: Perspektif Filosofis", dan "Manajemen Strategis Kotak Pasir" adalah santapan sehari-hari. Para pengajarnya adalah individu-individu yang tampaknya telah menyerah pada karir di bidang pendidikan manusia normal dan menemukan pelipur lara dalam mencoba menjelaskan teori relativitas pada seekor marmut (hasilnya, sejauh ini, belum memuaskan).
+
+Di puncak piramida kekuasaan ABSC duduklah Profesor Doktor Honoris Causa (gelar yang ia anugerahkan pada dirinya sendiri) Hubertus Wibisono. Seorang pria paruh baya dengan kumis yang dipilin rapi dan obsesi yang nyaris patologis terhadap peraturan dan detail-detail remeh. Baginya, ABSC bukan sekadar sekolah; ini adalah benteng terakhir peradaban melawan anarki hewani. Dan ia adalah penjaga gerbangnya, bersenjatakan buku peraturan setebal kamus dan tatapan mata yang bisa membuat anjing Doberman paling sangar pun menunduk malu. Narator kisah ini? Anggap saja saya seorang pengamat yang terjebak di orbit absurditas ini, mungkin seorang wali murid yang mempertanyakan kewarasan keputusannya sendiri, atau mungkin hanya lalat di dinding yang kebetulan bisa mengetik.
+
+## Hari Senin Kelabu dan Hilangnya Artefak Suci
+
+Senin pagi di ABSC biasanya dimulai dengan simfoni gonggongan, meongan, decitan, dan sesekali bunyi gedebuk dari kelas "Parkour Hamster". Namun, Senin ini terasa berbeda. Ada ketegangan di udara, jenis ketegangan yang biasanya hanya muncul saat persediaan camilan ikan teri menipis. Penyebabnya? Sebuah tragedi skala mikro, namun di mata Profesor Hubertus, ini setara dengan invasi alien.
+
+Jepitan baju berwarna lavender kesayangannya—jepitan yang selalu ia gunakan untuk menggantung dasi kupu-kupu cadangannya di jemuran pribadi di area staf yang steril—telah HILANG! Bukan sembarang jepitan, pikiran Anda. Itu adalah jepitan *khusus*, diimpor langsung dari sebuah desa terpencil di Pegunungan Alpen Swiss di mana para biarawan Trappist membuatnya dengan tangan sambil bermeditasi tentang makna kerapian (setidaknya, begitulah legenda yang disebarkan Profesor Hubertus). Kehilangan jepitan ini, baginya, adalah sebuah deklarasi perang terhadap segala sesuatu yang sakral dan teratur di alam semesta ABSC.
+
+Dalam hitungan menit, akademi berubah menjadi zona investigasi dadakan. Profesor Hubertus, dengan wajah merah padam dan kumis bergetar karena amarah yang tertahan, mengumumkan keadaan siaga satu. "Ini bukan sekadar pencurian jepitan baju!" gemuruhnya dalam rapat darurat staf (yang dihadiri oleh tiga guru dan seekor kura-kura yang kebetulan sedang melintas). "Ini adalah serangan terencana terhadap fondasi institusi kita! Sebuah simbol telah dinodai!"
+
+Investigasi pun dimulai. Hewan-hewan 'diinterogasi' satu per satu, sebuah proses yang melibatkan Profesor Hubertus menatap tajam ke mata seekor anjing Beagle sambil bertanya, "Di mana kau sembunyikan jepitan lavender itu, agen kekacauan?" yang hanya dibalas dengan jilatan antusias di hidungnya. Staf pengajar saling pandang dengan curiga. Suasana menjadi keruh, lebih keruh dari air di akuarium kelas "Biologi Amfibi Terapan" setelah akhir pekan yang panjang.
+
+## Konspirasi Jepitan dan Tersangka Utama yang Berbulu
+
+Kepanikan menjalar lebih cepat daripada gosip di antara para kucing Siam. Teori konspirasi mulai bermekaran seperti jamur di musim hujan. Bu Ratmi, guru "Menggonggong Sopan" yang selalu tampak selangkah lagi dari kelelahan saraf, dengan berbisik menuduh Pak Budi, pengajar "Filsafat Kotak Pasir". Motifnya? Pak Budi pernah terdengar bergumam bahwa warna lavender "kurang memiliki kedalaman eksistensial" untuk seorang kepala sekolah. Sebuah pernyataan yang jelas-jelas subversif.
+
+Kecurigaan kemudian beralih pada fauna. Cleopatra, seekor kucing Persia dengan tatapan angkuh dan bulu sehalus awan, menjadi tersangka utama. Seorang saksi mata (seekor hamster yang kesaksiannya agak tidak konsisten) mengklaim melihat Cleopatra bermain dengan "sesuatu yang berkilau" di dekat jemuran Profesor Hubertus. Fakta bahwa "sesuatu yang berkilau" itu kemungkinan besar adalah pantulan sinar matahari pada mangkuk minumnya sama sekali diabaikan.
+
+Max, seekor Golden Retriever yang sifatnya periang permanen, juga masuk daftar tersangka. Alasannya? Dia tampak "terlalu bahagia" pagi itu. Menurut logika Profesor Hubertus yang bengkok, kebahagiaan yang berlebihan di tengah krisis adalah topeng untuk menyembunyikan rasa bersalah. Max, yang kebahagiaannya mungkin hanya karena berhasil menangkap ekornya sendiri setelah berbulan-bulan mencoba, kini dicap sebagai potensi dalang kriminal.
+
+Untuk menangani krisis yang semakin membesar ini, Profesor Hubertus membentuk "Satuan Tugas Investigasi Jepitan Lavender" atau STIJL, sebuah komite ad hoc yang terdiri dari dirinya sendiri, wakilnya (yang selalu setuju dengan apa pun yang dikatakannya), dan seekor burung beo yang dilatih untuk meneriakkan "Tertib!" secara berkala. Fokus mereka tunggal: menemukan kembali artefak lavender yang hilang, apa pun pengorbanannya. Sementara itu, tujuan utama akademi—yaitu mendidik hewan—terlupakan sama sekali. Jepitan baju kini menjadi pusat tata surya ABSC.
+
+## Ketika Kebenaran Lebih Absurd dari Kekacauan
+
+STIJL bekerja tanpa kenal lelah (atau setidaknya, Profesor Hubertus bekerja tanpa kenal lelah sementara wakilnya mengangguk dan burung beonya berteriak "Tertib!"). Loker staf digeledah, tempat tidur anjing dibongkar, bahkan terowongan hamster pun diperiksa dengan endoskop mini. Hasilnya nihil. Jepitan lavender itu seolah lenyap ditelan bumi, atau mungkin, dibawa kabur oleh sindikat pencuri jepitan internasional.
+
+Profesor Hubertus berada di ambang kehancuran. Ia mulai bergumam tentang konspirasi tingkat tinggi yang melibatkan pesaing akademinya atau bahkan intelijen asing yang ingin mencuri rahasia metode pengajaran ABSC (yang, sejujurnya, tidak ada yang menginginkannya). Kelas-kelas dibatalkan tanpa batas waktu. Akademi lumpuh total karena sepotong plastik berwarna ungu.
+
+Di tengah kekacauan inilah, saya, sebagai pengamat yang semakin skeptis, menyadari sesuatu yang aneh. Sesuatu yang jauh lebih ganjil daripada obsesi jepitan sang kepala sekolah. Hewan-hewan itu... mereka terlalu tenang. Tidak ada gonggongan histeris, tidak ada kejar-kejaran liar, bahkan kucing-kucing pun tampak bermeditasi alih-alih merencanakan pengambilalihan dunia. Mereka duduk rapi di kandang atau area bermain masing-masing, seolah sedang menunggu instruksi dari pemimpin tak terlihat. Ketenangan ini, entah kenapa, terasa lebih menyeramkan daripada kekacauan biasanya.
+
+Dan kemudian, kebenaran terungkap. Bukan melalui investigasi STIJL yang canggih, melainkan karena kebetulan yang membosankan. Pak Jono, petugas kebersihan akademi yang pendiam dan nyaris tak kasatmata, terlihat sedang bersusah payah menyeret kantong sampah hitam besar menuju tempat pembuangan. Kantong itu tampak menggembung aneh dan mengeluarkan aroma samar... bulu basah dan keputusasaan? Di ujung ikatan kantong sampah itu, dengan gagah berani menahan beban yang berat, terjepitlah sebuah benda berwarna lavender. Ya, jepitan keramat itu.
+
+Pak Jono, ketika ditanya (dengan nada sedikit histeris oleh Profesor Hubertus yang kebetulan lewat), menjelaskan dengan polos. Rupanya, kelas "Seni Mengejar Ekor Sendiri Tingkat Lanjut" telah mencapai puncak kreativitas kolektif mereka pagi itu. Entah bagaimana, melalui kombinasi bulu rontok, air liur, dan kemungkinan hukum fisika yang terabaikan, mereka berhasil menciptakan sebuah 'instalasi seni' berbentuk bola bulu raksasa yang memancarkan aura eksistensial yang mengganggu. Pak Jono, dalam tugas rutinnya, hanya mengambil jepitan terdekat—yang kebetulan milik Profesor Hubertus—untuk menutup kantong sampah berisi mahakarya mengerikan tersebut sebelum baunya memicu pemberontakan hewan. Dia sama sekali tidak tahu menahu tentang signifikansi kosmik jepitan itu.
+
+## Resolusi yang Sama Sekali Tidak Memuaskan
+
+Profesor Hubertus mendapatkan kembali jepitannya, meskipun kini benda itu membawa sedikit aroma... seni avant-garde hewani. Wajahnya melalui serangkaian ekspresi yang kompleks: lega, jijik, marah, dan akhirnya, rasa malu yang mendalam. Mengakui bahwa seluruh akademi lumpuh karena jepitan baju yang digunakan untuk kantong sampah berisi bola bulu adalah sesuatu yang bahkan egonya yang sebesar planet Jupiter pun tak sanggup tanggung.
+
+Maka, sebuah pengumuman resmi dibuat. Krisis telah berakhir! Berkat "kerja keras tak kenal lelah" dari STIJL, jepitan lavender telah "berhasil diamankan dari tangan elemen-elemen pengacau". Pelaku (yang identitasnya dirahasiakan demi "stabilitas institusi") telah "diberi sanksi administratif yang tegas". Pak Jono, yang tidak mengerti apa-apa, hanya mengangkat bahu dan kembali menyapu lantai.
+
+Kehidupan di ABSC perlahan kembali normal—atau se-normal mungkin. Para guru kembali mengajar dengan semangat yang sedikit berkurang, hewan-hewan kembali pada kekacauan riang mereka, dan Profesor Hubertus menyimpan jepitan lavendernya di brankas terkunci, mungkin di samping salinan asli buku peraturan akademi.
+
+Dan saya? Saya hanya bisa menyimpulkan bahwa satu-satunya hal yang lebih absurd daripada mencoba mengajari seekor pudel tentang puisi Romantis adalah birokrasi yang dijalankan oleh manusia yang terobsesi dengan jepitan baju. Mungkin sudah waktunya mencari sekolah lain untuk si Fido. Atau mungkin, cukup biarkan dia mengejar ekornya sendiri di rumah. Setidaknya itu lebih jujur secara filosofis.
+
+---
+**Illustration:** "A pompous, mustachioed man in a tweed suit (Professor Hubertus) dramatically interrogating a fluffy Persian cat (Cleopatra) sitting regally on a tiny velvet cushion. In the background, other pets (a dopey Golden Retriever, a nervous Beagle, a bored tortoise) look on with varying degrees of confusion. The interrogation room is a ridiculously formal office within a chaotic pet school setting, complete with tiny desks and chew toys scattered around."

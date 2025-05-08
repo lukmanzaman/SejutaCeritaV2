@@ -1,0 +1,46 @@
+# Serangan Krustasea Piksel
+
+### Sebuah Kepiting yang Terlalu Bersemangat di Ponsel Anda
+
+Semuanya dimulai, seperti kebanyakan bencana skala kecil yang kemudian dibesar-besarkan oleh media lokal, di sebuah restoran bernama "Bahari Euforia". Nama ini sendiri sudah mencurigakan; euforia jarang sekali berhubungan dengan sesuatu yang diambil dari dasar laut yang dingin dan gelap, kecuali mungkin jika Anda adalah seekor ikan pemancing yang baru saja menemukan pasangannya. Restoran ini dijalankan oleh Chef Rempah, seorang pria yang kumisnya lebih menyerupai dua ekor tupai yang berkelahi daripada hiasan wajah dan yang gaya bicaranya terdengar seperti campuran instruksi manual mesin cuci dan puisi cinta era Victoria.
+
+Barnaby "Barn" Setyawan, seorang pria yang hidupnya dihabiskan untuk memastikan bahwa arsip surat keputusan walikota dari tahun 1978 tersusun secara alfabetis dan kronologis (sebuah tugas yang membutuhkan tingkat ketelitian yang biasanya hanya dimiliki oleh pembuat jam tangan Swiss yang neurotik), memutuskan untuk makan siang di Bahari Euforia. Ini adalah sebuah penyimpangan dari rutinitasnya yang biasanya melibatkan bekal roti lapis dengan isian yang bisa ditebak seperti jadwal kereta komuter. Dia memesan hidangan spesial hari itu: "Lobster Goyang Karang". Deskripsi menunya menjanjikan "sensasi ritmis samudera di lidah Anda", yang menurut Barnaby terdengar ambigu secara geografis dan mungkin sedikit tidak higienis.
+
+Lobster itu sendiri terasa... baik-baik saja. Sedikit kenyal, mungkin terlalu banyak mentega bawang putih, tapi tidak ada yang secara khusus "bergoyang" atau menyerupai "karang". Namun, beberapa jam kemudian, sesuatu yang aneh mulai terjadi. Saat Barnaby sedang menggulir linimasa media sosialnya (sebuah aktivitas yang dilakukannya dengan efisiensi seorang pustakawan yang sedang menyortir kartu katalog), dia melihat sebuah stiker. Stiker itu bergambar lobster kartun berwarna merah cerah, mengenakan topi pesta kecil, dan melakukan tarian yang tampak mustahil secara anatomis. Stiker itu muncul di kolom komentar seorang teman yang mengeluhkan kemacetan lalu lintas. Aneh, pikir Barnaby, tapi dia mengabaikannya.
+
+Lalu dia melihatnya lagi. Dan lagi. Di unggahan tentang resep kue bolu. Di utas diskusi politik yang sengit. Di foto kucing tetangga. Stiker lobster menari itu ada di mana-mana, seolah-olah hewan krustasea digital itu sedang melakukan invasi senyap ke ruang siber kota. Yang lebih aneh, Barnaby mendapati dirinya *menyukai* stiker itu. Sangat menyukainya. Dia mulai merasakan dorongan aneh untuk menggunakannya dalam setiap percakapan daring. Pesan dari atasannya tentang laporan yang terlambat? Balas dengan lobster menari. Undangan pernikahan dari sepupu jauh? Lobster menari. Pemberitahuan tagihan listrik? Lobster. Menari.
+
+### Fenomena Capit yang Merajalela
+
+Ternyata, Barnaby tidak sendirian. Dalam beberapa hari, kota itu dilanda apa yang kemudian oleh tabloid lokal (dengan kreativitas yang patut dipertanyakan) disebut sebagai "Sindrom Stiker Lobster Menari" atau SSLM. Orang-orang, terutama mereka yang belakangan ini mengunjungi Bahari Euforia, menunjukkan gejala yang sama: obsesi akut terhadap stiker lobster tersebut, ketidakmampuan berkomunikasi secara normal secara daring, dan dalam kasus yang ekstrem, melakukan gerakan capit-capit kecil secara tak sadar saat sedang melamun atau menunggu bus.
+
+Brenda, kolega Barnaby yang memiliki tingkat skeptisisme yang biasanya hanya ditemukan pada filsuf Yunani kuno dan pemeriksa pajak, adalah satu-satunya orang di kantor yang tampaknya kebal. "Ini konyol, Barn," katanya sambil mengamati Barnaby yang tanpa sadar mengetuk-ngetukkan jarinya di meja dengan ritme yang anehnya mirip ketukan kaki lobster. "Kau terlihat seperti sedang mencoba memecahkan kacang kenari dengan jari telunjukmu."
+
+Sementara itu, Dokter Nirmala, seorang psikolog dengan gaya rambut yang menentang gravitasi dan kecenderungan untuk menyelipkan judul buku terbarunya ("Membuka Capit Jiwa Anda: Menari Melalui Trauma Digital") ke dalam setiap kalimat, menjadi bintang media dadakan. "Fenomena SSLM ini," jelasnya di acara bincang-bincang pagi, "jelas merupakan manifestasi dari ketidakamanan kolektif kita dalam menghadapi arus informasi digital yang deras. Lobster, sebagai simbol... uh... ketahanan bawah air... mewakili keinginan bawah sadar kita untuk... menari menjauh dari tanggung jawab." Penjelasannya disambut anggukan setuju dari pembawa acara yang jelas tidak mengerti sepatah kata pun.
+
+Barnaby, didorong oleh tatapan menghakimi Brenda dan fakta bahwa dia baru saja secara tidak sengaja mengirim stiker lobster menari ke grup obrolan pemakaman pamannya, memutuskan untuk menyelidiki. "Pasti ada hubungannya dengan Lobster Goyang Karang itu," gumamnya. "Chef Rempah pasti memasukkan sesuatu ke dalamnya."
+
+### Misteri Rumput Laut dan Frekuensi Rendah
+
+Investigasi Barnaby dan Brenda (yang lebih mirip adegan dari komedi slapstick daripada film detektif) membawa mereka kembali ke Bahari Euforia. Chef Rempah, ketika dikonfrontasi, hanya tersenyum misterius di balik kumisnya yang lebat. "Rahasia dapur, Tuan Setyawan," katanya dengan nada dramatis, "adalah seperti kedalaman palung mariana. Gelap, misterius, dan mungkin berisi makhluk aneh yang sebaiknya tidak Anda ganggu." Dia menolak memberikan resep Lobster Goyang Karang, malah menawarkan mereka semangkuk "Sup Keong Berbisik" yang tampak mencurigakan.
+
+Mereka berhasil menyelinap ke dapur (dengan Brenda menggunakan keahliannya membuka kunci pintu yang dia klaim dipelajari dari "kursus daring singkat") dan menemukan buku resep Chef Rempah. Isinya bukan daftar bahan atau instruksi memasak, melainkan kumpulan puisi ode untuk berbagai jenis makhluk laut, ditulis dengan tinta cumi-cumi. Bab tentang lobster hanya berisi satu kalimat: "Oh, capit merah merekah, menari dalam mentega, sungguh sebuah takdir yang lezat." Sangat tidak membantu.
+
+Namun, di sudut dapur, tersembunyi di balik tumpukan jaring ikan dekoratif, mereka menemukan sebuah catatan kecil. Bukan resep, tapi daftar pengiriman untuk sejenis rumput laut langka bernama *Algorithmus undulatus*, yang hanya tumbuh di perairan dangkal dekat menara pemancar sinyal medsos baru yang baru saja dipasang di pinggir kota. Catatan itu juga menyebutkan keluhan Chef Rempah tentang "suara dengungan aneh" sejak menara itu beroperasi.
+
+Brenda, yang diam-diam juga seorang penggemar teori konspirasi tingkat rendah, mendapatkan ide gila. "Barn, bagaimana jika bukan hanya makanannya? Bagaimana jika ini kombinasi?"
+
+Ternyata, Brenda benar. *Algorithmus undulatus*, yang digunakan Chef Rempah sebagai garnish rahasia karena warnanya yang "Instagrammable", mengandung enzim langka yang biasanya tidak berbahaya. Namun, ketika dikonsumsi oleh seseorang yang secara bersamaan terpapar pada frekuensi audio sangat rendah (Low Frequency Auditory waves atau LFA) yang secara tidak sengaja dipancarkan oleh menara medsos baru yang salah kalibrasi, enzim tersebut memicu reaksi neurologis aneh. Otak korban menjadi sangat rentan terhadap sugesti visual berulang. Dan kebetulan, stimulus visual berulang yang paling populer dan menyebar cepat di jaringan lokal saat itu adalah... stiker lobster menari sialan itu.
+
+Chef Rempah tidak tahu apa-apa tentang efek samping ini; dia hanya senang restorannya ramai. Dokter Nirmala, di sisi lain, telah menemukan korelasi ini secara tidak sengaja saat meneliti "efek psikologis emoji" (untuk buku berikutnya) dan memutuskan untuk memanfaatkannya demi publisitas, sambil diam-diam menikmati diskon di Bahari Euforia.
+
+### Normalisasi yang Canggung
+
+Dengan bantuan seorang teman peretas Brenda yang dikenal hanya sebagai "KodeKadal" (yang berkomunikasi secara eksklusif melalui lirik lagu dangdut yang dimodifikasi), mereka berhasil menyesuaikan frekuensi menara pemancar. Perlahan tapi pasti, efek SSLM mulai memudar. Orang-orang berhenti mengirim stiker lobster secara kompulsif. Gerakan capit tak sadar menghilang, digantikan oleh rasa malu kolektif yang canggung.
+
+Dokter Nirmala tiba-tiba mengumumkan tur ceramah di "lokasi terpencil tanpa sinyal" (kemungkinan besar sebuah pantai di Karibia). Chef Rempah, sedikit kecewa karena restorannya kembali sepi, meluncurkan menu baru: "Cumi Cemberut Kontemplatif", yang rasanya sama saja seperti cumi goreng biasa.
+
+Barnaby kembali ke rutinitas arsipnya. Hidupnya kembali normal, membosankan, dan teratur. Namun, terkadang, ketika dia melihat logo aplikasi media sosial di ponselnya, jari telunjuknya masih berkedut sedikit, seolah-olah ingin melakukan gerakan capit kecil. Hanya sebuah kebiasaan lama, katanya pada diri sendiri. Atau mungkin, hanya lobster digital yang menolak untuk benar-benar pergi.
+
+---
+**Illustration:** "A bewildered office worker in a drab cubicle, comically besieged by dozens of floating, brightly colored pixelated dancing lobster stickers. In the background, slightly out of focus, a flamboyant chef with an enormous mustache beams suspiciously, and a nondescript telecommunication tower emits faint, questionable waves."

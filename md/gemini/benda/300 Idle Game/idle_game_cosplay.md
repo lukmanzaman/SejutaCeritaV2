@@ -1,0 +1,66 @@
+# Klik Demi Kejayaan Kostum Absurd
+
+## Bab Satu: Ambisi Digital dan Realitas Monoton Barnaby
+
+Barnaby Buttercup (nama yang selalu membuatnya sedikit meringis, warisan dari seorang nenek buyut yang sangat menyukai bunga dan mentega) menjalani hidup yang, jika dideskripsikan dalam satu kata, mungkin akan menjadi "beige." Bukan krem yang menenangkan, atau cokelat yang hangat, tapi *beige* – warna map kantor, warna dinding bilik kerjanya, dan, Barnaby curiga, warna jiwanya sendiri setelah lima belas tahun menghitung angka-angka yang tampaknya berkembang biak seperti kelinci di departemen akuntansi Perusahaan Plastik Perkasa Pratama.
+
+Namun, di tengah lautan *beige* itu, ada sebuah mercusuar harapan digital yang menyala terang: ponsel pintarnya. Dan di dalamnya, bersemayamlah "Cosmic Conqueror Clicker," sebuah mahakarya pemrograman yang menyamar sebagai *idle game* sederhana. Barnaby, bagaimanapun, tahu lebih baik. Baginya, CCC bukan sekadar permainan mengklik tombol untuk mengumpulkan sumber daya antargalaksi. Oh, tidak. Itu adalah Simulasi Pelatihan Rahasia Tingkat Alfa, sebuah saringan kosmik yang dirancang oleh entitas superior (mungkin alien, mungkin AI purba, Barnaby belum memutuskan) untuk menemukan individu-individu terpilih di Bumi yang layak memimpin pertahanan galaksi. Dan Barnaby, dengan kecepatan kliknya yang mendekati legendaris (setidaknya di antara jam 3 dan 4 pagi), merasa dirinya adalah kandidat utama.
+
+Targetnya saat ini? Mengumpulkan 777 Kepingan Zargothium Murni untuk membuka kostum pamungkas: jubah kebesaran Emperor Zargoth yang legendaris. Deskripsi dalam game menyebutkan kostum itu "memancarkan aura dominasi tak tertandingi dan meningkatkan perolehan Nebula Dust sebesar 0.01%." Bagi Barnaby, ini jelas kode untuk kekuatan psikis dan kemampuan mengendalikan pasar saham global. Dia hanya perlu... mengklik sedikit lebih banyak.
+
+Di luar ranah digital, kehidupan sosial Barnaby terbatas pada keanggotaan setengah hati di "Klub Kostum Kusam," sebuah perkumpulan lokal penggemar cosplay yang antusiasmenya jauh melampaui bakat kolektif mereka. Setiap tahun, mereka mengikuti kompetisi cosplay regional, dan setiap tahun, mereka pulang dengan tangan hampa, kecuali mungkin sisa-sisa lem tembak yang menempel permanen di jari mereka. Barnaby bergabung karena, entah bagaimana, ketua klub yang bersemangat berhasil meyakinkannya bahwa membuat kostum ksatria luar angkasa dari kardus bekas dan selotip adalah "langkah penting dalam memahami desain ergonomis baju zirah intergalaksi." Barnaby menduga ini ada hubungannya dengan CCC, tentu saja.
+
+## Bab Dua: Optimisme Tak Terbendung dan Teori Konspirasi Cynthia
+
+Cynthia Crimp, ketua Klub Kostum Kusam seumur hidup (atau setidaknya selama tiga tahun terakhir, yang terasa seperti seumur hidup bagi anggota lainnya), memandang dunia melalui lensa berwarna pelangi yang tampaknya tahan terhadap noda realitas. Baginya, setiap kegagalan adalah "kesempatan belajar yang berharga," setiap kostum yang robek adalah "konsep dekonstruktif yang berani," dan setiap tatapan kasihan dari juri adalah "kekaguman yang tertahan."
+
+Tahun ini, Cynthia bertekad membawa Klub Kostum Kusam menuju kejayaan di ajang "ConQuest Fantasia," puncak percosplayan regional. "Ini tahun kita!" serunya dalam rapat mingguan klub, yang diadakan di ruang belakang toko buku komik yang beraroma debu dan harapan yang pupus. "Aku punya firasat!"
+
+Firasat Cynthia sering kali sama andalnya dengan ramalan cuaca dari seekor tupai mabuk, tapi antusiasmenya menular, atau setidaknya, cukup keras untuk membuat orang lain mengangguk setuju agar dia berhenti bicara. Dia melihat Barnaby Buttercup sebagai aset terbesar klub. "Dedikasinya pada detail sungguh menginspirasi," katanya pada anggota lain, merujuk pada jam-jam yang dihabiskan Barnaby menatap ponselnya dengan intensitas seorang ahli bedah saraf yang sedang mengoperasi semut. "Dia pasti sedang meriset desain autentik dari dimensi ke-7!" Kenyataannya, Barnaby hanya mencoba mengklik iklan bonus untuk mendapatkan 5 Kepingan Zargothium gratis.
+
+Namun, awan gelap mulai menggantung di atas optimisme Cynthia. Sejumlah insiden kecil mulai terjadi: gulungan kain beludru ungu kesayangannya hilang (Barnaby diam-diam menggunakannya untuk membersihkan layar ponselnya), lem tembak andalannya macet (karena Barnaby mencoba menggunakannya untuk memperbaiki *casing* ponselnya), dan pola kostum peri hutan tiba-tiba memiliki tambahan desain yang aneh menyerupai antena parabola (Barnaby, setengah tertidur, secara tidak sengaja menumpahkan kopi ke pola itu dan menggambar bentuk acak dari *upgrade* kapal luar angkasa di CCC saat mencoba membersihkannya).
+
+Bagi Cynthia, ini bukan kebetulan. Ini adalah sabotase! "Ada mata-mata di antara kita!" bisiknya dramatis, matanya menyipit curiga pada semua orang, termasuk patung Captain Cardboard di sudut ruangan. "Klub Kostum Kompetitor Kejam pasti mencoba mencuri ide-ide brilian kita!" Teori konspirasi Cynthia pun lahir, lengkap dengan diagram benang merah imajiner yang menghubungkan semua insiden "mencurigakan" tersebut.
+
+## Bab Tiga: Tanda-Tanda Kosmik dan Inspirasi yang Meragukan
+
+Sementara Cynthia sibuk berburu mata-mata hantu, Barnaby semakin tenggelam dalam pusaran Cosmic Conqueror Clicker. Pengumpulan Kepingan Zargothiumnya mencapai angka 750. Tinggal sedikit lagi. Alam semesta, tampaknya, mulai memberinya pertanda. Setidaknya, begitulah interpretasi Barnaby.
+
+Sebuah papan iklan digital di halte bus tiba-tiba menampilkan iklan deterjen dengan semburat warna ungu yang *mirip sekali* dengan aura Emperor Zargoth. Tanda! Kemudian, bosnya, Pak Herman yang biasanya pendiam, bersin tepat tiga kali berturut-turut – angka keramat yang diperlukan untuk mengaktifkan artefak 'Orb of Clicking Fury' di game. Jelas pertanda! Bahkan kucing tetangga yang biasanya cuek, kini menatap Barnaby dengan intensitas yang menurutnya penuh makna kosmik (padahal kucing itu hanya menunggu diberi makan).
+
+Semua "tanda" ini meyakinkan Barnaby bahwa fokusnya harus seratus persen pada CCC. Tugas cosplay klub? Itu bisa menunggu. Ketika Cynthia bertanya tentang perkembangan kostum "Gargoyle Galaksi" yang menjadi tanggung jawabnya, Barnaby, tanpa mengalihkan pandangan dari layar ponselnya, bergumam, "Masih dalam tahap konseptualisasi mendalam. Aku sedang menyalurkan energi kuantum dari Nebula Krayon." Dia kemudian, secara asal-asalan, menyarankan agar Gargoyle Galaksi memiliki "helm berbentuk kalkulator finansial untuk efisiensi aerodinamis" (karena dia baru saja menyelesaikan laporan pajak) dan "sayap yang terbuat dari bahan tirai anti-air untuk menahan hujan asam di Planet Gloop" (karena tirai kamar mandinya baru saja sobek).
+
+Cynthia, bukannya bingung, malah terperangah. "Jenius! Barnaby, kau benar-benar berpikir di luar kotak... bahkan di luar galaksi!" Dia segera mencatat ide-ide "brilian" itu, sama sekali tidak menyadari asal-usulnya yang sangat duniawi dan sedikit menyedihkan.
+
+## Bab Empat: Petunjuk Aneh dan Kostum Kolektif yang Membingungkan
+
+Perburuan mata-mata Cynthia mencapai tingkat absurditas baru. Dia mulai menemukan "bukti" yang semakin aneh: sebungkus permen karet rasa cumi-cumi dari Jepang tergeletak di bawah meja jahit (Barnaby membelinya online karena kemasannya mirip *power-up* langka di CCC dan menjatuhkannya tanpa sadar), sebuah struk pembelian baterai AAA dalam jumlah mencurigakan (Barnaby membutuhkannya untuk *mouse wireless* cadangannya agar bisa mengklik lebih efisien saat ponselnya di-*charge*), dan catatan samar bertuliskan "Tingkatkan perisai, hindari asteroid #34B" (coretan Barnaby saat setengah tertidur di rapat klub).
+
+Bagi Cynthia, potongan-potongan puzzle ini membentuk gambaran yang mengerikan: mata-mata itu tidak hanya menyabotase, tetapi juga mencoba menyampaikan pesan tersembunyi, mungkin tentang strategi kompetisi mereka!
+
+Sehari sebelum ConQuest Fantasia, dua peristiwa penting terjadi hampir bersamaan. Pertama, Barnaby, dengan klik terakhir yang gemetar karena kafein dan kurang tidur, akhirnya membuka kostum Emperor Zargoth di CCC. Layar ponselnya berpendar dengan cahaya ungu digital yang agung. Dia merasa gelombang kekuatan (atau mungkin hanya gula darah rendah) mengalir dalam dirinya. Dia terpilih!
+
+Kedua, Cynthia, dipersenjatai dengan "petunjuk" dari mata-mata dan "inspirasi jenius" dari Barnaby, menyelesaikan desain kostum grup untuk Klub Kostum Kusam. Hasilnya adalah sebuah mahakarya kekacauan visual: perpaduan antara ksatria abad pertengahan, astronot era disko, peri hutan kota, dan Gargoyle Galaksi dengan helm kalkulator dan jubah tirai kamar mandi. Tema resminya, menurut Cynthia, adalah "Harmoni Disonansi Lintas Dimensi." Anggota klub lainnya hanya bisa menatap nanar, terlalu lelah untuk protes.
+
+## Bab Lima: Momen Kejayaan yang Tak Terduga di ConQuest Fantasia
+
+Panggung utama ConQuest Fantasia adalah kaleidoskop warna, kain, dan keringat. Klub Kostum Kusam naik panggung dengan langkah ragu, kecuali Cynthia yang melangkah maju dengan percaya diri seorang jenderal yang memimpin pasukan boneka kaus kaki ke medan perang. Barnaby, terjepit di antara seorang anggota berkostum pohon ek aluminium foil dan anggota lain yang memakai topeng gas yang dimodifikasi menjadi kepala unicorn, diam-diam mengeluarkan ponselnya. Tinggal sedikit lagi untuk meng-*upgrade* Tahta Kristal Zargoth.
+
+Cynthia memulai presentasinya dengan pidato berapi-api tentang "metafora berlapis" dan "dialog antar-genre" dari kostum mereka. Para juri tampak bingung, yang Cynthia anggap sebagai tanda kekaguman intelektual. Saat Cynthia sedang menjelaskan makna filosofis di balik penggunaan penjepit kertas sebagai aksesoris telinga elf, ponsel Barnaby meraung. Bukan nada dering biasa, tapi suara gemuruh kemenangan Emperor Zargoth yang epik, lengkap dengan dentuman synthesizer kosmik dan teriakan "KEMENANGAN!" dalam bahasa alien yang terdengar seperti kerikil dimasukkan ke dalam blender.
+
+Keheningan canggung menyelimuti aula. Lalu, sesuatu yang tak terduga terjadi. Salah satu juri, seorang pria berkacamata tebal dengan kaos bergambar logo game indie yang obscur, tersentak. "Suara itu... Itu dari Cosmic Conqueror Clicker! Tingkat kesulitan Nightmare, setelah mengalahkan Void Kraken!" Dia menatap kostum Barnaby yang absurd. "Kostum ini... ini pasti bentuk penghormatan *meta* yang brilian terhadap estetika *low-poly* Zargoth! Sungguh berani!" Pria itu ternyata adalah Miles Miyamoto, *lead developer* CCC yang sedang menyamar mencari inspirasi (dan menghindari email dari bagian marketing).
+
+Juri lain, seorang wanita berambut ungu jabrik bernama Seraphina Vortex, seorang kritikus seni yang terkenal karena memuji tumpukan sampah sebagai "instalasi yang menantang persepsi," mengangguk setuju. "Ya, ya! Saya melihatnya sekarang! Sebuah dekonstruksi ikonografi pahlawan! Penggunaan kalkulator sebagai helm adalah sindiran tajam terhadap kapitalisme akhir zaman, sementara jubah tirai mandi mempertanyakan batas antara ruang domestik dan panggung publik! Sungguh... membingungkan!"
+
+## Bab Enam: Hadiah, Tawaran Kerja, dan Klik Berikutnya
+
+Melawan segala logika dan hukum estetika universal, Klub Kostum Kusam dianugerahi hadiah "Paling Orisinal dan Membingungkan Sepanjang Masa ConQuest Fantasia." Piala berbentuk tanda tanya emas yang berkilauan itu diarak dengan bangga oleh Cynthia, yang merasa visinya telah divalidasi oleh para intelektual. Dia tidak pernah tahu bahwa "mata-mata"-nya adalah serangkaian ketidaksengajaan Barnaby, dan "inspirasi jenius"-nya lahir dari tirai kamar mandi yang sobek.
+
+Barnaby, meskipun sama bingungnya dengan juri sebelum mendapat pencerahan, menerima kemenangan itu sebagai konfirmasi takdir kosmiknya. Jelas, CCC telah mempersiapkannya untuk momen ini. Emperor Zargoth tersenyum padanya dari balik layar ponsel.
+
+Setelah acara, Miles Miyamoto mendekati Barnaby. Bukan untuk menawarinya posisi komandan armada bintang, seperti yang setengah diharapkan Barnaby, tetapi sesuatu yang lain. "Hei, kawan," kata Miles, "saat ponselmu berbunyi tadi, itu memicu *glitch* grafis langka yang sudah kami cari selama berbulan-bulan! Kami bisa menggunakan seseorang dengan 'keberuntungan' sepertimu. Mau jadi *beta tester* berbayar untuk *update* terbaru kami?"
+
+Barnaby, otaknya yang lelah mencoba memproses ini, melihatnya sebagai langkah pertama. *Beta tester* hari ini, penguasa galaksi besok. "Tentu," jawabnya, matanya sudah kembali terpaku pada layar, jarinya siap untuk klik berikutnya. Di sebelahnya, Cynthia sudah berdiskusi dengan anggota klub lainnya tentang ide kostum tahun depan, sesuatu yang melibatkan lebih banyak peralatan kantor dan mungkin beberapa peralatan dapur. Bagaimanapun, jika kebingungan adalah kunci kemenangan, mereka baru saja menemukan tambang emas. Dunia cosplay (dan mungkin alam semesta) tidak akan pernah sama lagi.
+
+---
+**Illustration:** "A chaotic cosplay competition stage. In the center, a man in a bizarre costume made of cardboard, a calculator helmet, and a shower curtain cape is obliviously tapping his phone, which emits a bright purple glow. Around him, other cosplayers in equally strange, mismatched outfits look bewildered. One judge, wearing thick glasses, looks ecstatic, while another judge with spiky purple hair thoughtfully strokes her chin. The trophy is a giant golden question mark."

@@ -1,0 +1,64 @@
+# Kisah Serabut Kuning dan Kayu Penggilas Takdir
+
+Di Kota Bersihmengkilap, di mana debu dianggap sebagai pelanggaran etika serius dan remah roti bisa menyebabkan rapat darurat dewan kota, hiduplah Pak Bejo Kebersihan. Pak Bejo bukanlah pahlawan, bukan detektif, bukan pula penemu formula sabun ajaib – meskipun ia memiliki satu sabun yang agak istimewa. Ia hanyalah seorang warga biasa yang kebetulan memiliki dua perkakas dapur paling aneh di seantero kota: sebuah spons cuci piring bernama Sponsi Serapserbi dan sebuah penggilas adonan kayu bernama Gilang Guling.
+
+## Babak Satu: Pertemuan Dua Entitas Dapur yang Tak Biasa
+
+Sponsi Serapserbi bukanlah spons kuning hijau biasa yang bisa Anda temukan di warung kelontong Bu Minah (yang terkenal menjual acar lobak fermentasi selama tiga dekade). Tidak, Sponsi memiliki kemampuan unik: ia tidak hanya menyerap air sabun dan sisa saus kacang, tetapi juga menyerap residu emosi dan serpihan pikiran yang tertinggal di piring kotor. Sebuah piring bekas makan malam romantis yang gagal akan membuat Sponsi sedikit melankolis selama beberapa jam. Piring bekas pesta ulang tahun anak-anak yang riuh akan membuatnya bergetar kecil seolah sedang cekikikan. Kemampuan ini membuat Sponsi menjadi pendengar yang baik, meskipun sedikit terlalu penyerap.
+
+Di sisi lain wastafel, berdirilah Gilang Guling. Terbuat dari Kayu Jati Keabadian yang legendaris (sumbernya masih diperdebatkan, antara hutan purba di dimensi lain atau hanya toko mebel antik di Jalan Kenangan Manis), Gilang Guling memiliki filosofi hidup yang sangat spesifik: segala sesuatu harus rata. Bukan hanya adonan pizza atau lembaran pasta, tapi *segala sesuatu*. Ketidaksempurnaan, kerutan, tonjolan, bahkan perbedaan pendapat yang terlalu tajam, dianggapnya sebagai noda pada kanvas eksistensi yang seharusnya mulus dan seragam. Ia sering ditemukan bergumam tentang betapa tidak rapinya bayangan di sore hari atau betapa mengganggunya tekstur roti tawar yang berpori. Ambisinya, meskipun jarang diungkapkan secara eksplisit, adalah menciptakan kerataan universal. Pak Bejo sering menangkapnya sedang mencoba meratakan lipatan pada taplak meja dengan intensitas seorang jenderal merencanakan invasi.
+
+Pak Bejo sendiri adalah pria paruh baya yang mencintai keteraturan, sebuah sifat yang membuatnya cocok tinggal di Kota Bersihmengkilap. Namun, ia memiliki toleransi yang cukup tinggi terhadap keanehan kedua benda dapurnya itu. Baginya, Sponsi yang kadang murung atau Gilang yang obsesif kompulsif terhadap kerataan adalah bagian dari pesona rumah tangganya, seperti cicak yang sesekali jatuh ke dalam gelas kopinya atau suara tetangga sebelah yang berlatih opera dengan nada sumbang setiap Rabu malam. Ia memperlakukan mereka lebih seperti hewan peliharaan yang sedikit eksentrik daripada alat dapur semata.
+
+Di sudut dapur, dekat tempat sampah organik yang dipilah berdasarkan tingkat keasaman kompos, tergeletak sebatang sabun cuci piring yang tampak biasa saja: Sabun Cap Bintang Kejora. Sabun ini dibeli Pak Bejo karena kemasannya mengkilap dan ada gambar bintang jatuh yang menurutnya artistik. Ia belum menyadari bahwa sabun ini memiliki khasiat yang lebih dari sekadar meluruhkan lemak membandel. Khasiat yang, suatu hari nanti, akan sangat ia butuhkan.
+
+## Babak Dua: Krisis Emosional di Wastafel
+
+Kehidupan di dapur Pak Bejo berjalan relatif normal (dalam standar absurd mereka) sampai suatu hari Kota Bersihmengkilap dilanda gelombang kecemasan kolektif. Pemicunya sepele: Walikota Higienis Prima mengumumkan Lomba Kebersihan Antar-RT dengan hadiah utama berupa pasokan tisu toilet seumur hidup dan plakat emas berbentuk botol disinfektan. Kompetisi ini, alih-alih membawa kegembiraan, malah memicu stres massal. Warga menjadi paranoid tentang noda mikroskopis, sidik jari di gagang pintu, dan potensi keberadaan partikel debu sub-atomik di kolong tempat tidur.
+
+Setiap malam, Pak Bejo mencuci piring-piring yang kini tidak hanya membawa sisa makanan, tetapi juga jejak-jejak kepanikan, iri hati antar tetangga ("Rumah Bu Susi terlalu kinclong, pasti pakai pembersih ilegal!"), dan ketakutan akan kegagalan ("Bagaimana jika juri menemukan serat kain di bawah sofa saya?"). Sponsi Serapserbi, sebagai penyerap setia, mulai terbebani.
+
+Awalnya hanya perubahan warna. Sponsi yang biasanya kuning cerah mulai tampak sedikit pucat, kadang keabu-abuan. Kemudian ia mulai mengeluarkan suara-suara aneh saat diperas – bukan suara busa biasa, tapi lebih mirip desahan panjang orang yang lelah dengan kehidupan atau gumaman tidak jelas tentang kriteria penilaian juri lomba kebersihan. Pak Bejo mencoba menghiburnya dengan merendamnya di air hangat beraroma lavender, tapi itu hanya membuatnya berbau seperti kecemasan yang wangi.
+
+Puncaknya terjadi pada suatu Selasa pagi. Setelah mencuci piring bekas sarapan Pak Bejo yang dipenuhi remah roti gosong dan sisa kegelisahan tentang presentasi kerja, Sponsi Serapserbi tidak kembali ke bentuk semula. Ia tetap menggembung, berdenyut pelan dengan energi negatif yang pekat. Warnanya menjadi ungu kusam, dan jika didekati, terdengar bisikan kolektif ribuan warga Kota Bersihmengkilap yang mengeluhkan tentang noda kapur di keran atau tetangga yang menjemur pakaian tidak sesuai urutan warna. Sponsi telah menyerap terlalu banyak kecemasan kolektif; ia menjadi gumpalan emosi negatif yang tidak stabil.
+
+Di dekatnya, Gilang Guling mengamati fenomena ini dengan minat yang dingin dan terukur. Mata kayunya (yang sebenarnya hanya serat kayu yang kebetulan mirip mata) terpaku pada bentuk Sponsi yang tidak rata dan berdenyut. "Ketidaksempurnaan," gumamnya pelan, suaranya serak seperti kayu digesek amplas kasar. "Tonjolan emosional yang mengganggu harmoni. Ini... ini harus diratakan."
+
+Pak Bejo merasakan ada yang tidak beres. Bukan hanya karena sponsnya kini berwarna ungu dan berbisik tentang konspirasi juri lomba kebersihan, tapi juga karena tatapan Gilang Guling terlihat lebih... bertekad dari biasanya. Penggilas kayu itu tampak memancarkan aura seorang penata taman kosmik yang siap memangkas semak belukar realitas yang kusut.
+
+## Babak Tiga: Ambisi Sang Penggilas dan Sabun Penyelamat
+
+"Lihatlah gumpalan itu, Bejo," kata Gilang Guling, kali ini suaranya lebih keras, memecah keheningan dapur yang tegang. Gilang jarang memanggil Pak Bejo dengan namanya, biasanya ia hanya bergumam pada dirinya sendiri tentang kerataan universal. Ini pertanda serius. "Lihatlah betapa tidak seragamnya emosi yang terperangkap di sana. Bergelombang, tidak teratur, penuh dengan kecemasan yang tidak perlu. Ini adalah manifestasi dari kekacauan."
+
+Pak Bejo mundur selangkah. "Gilang, tenang. Itu hanya Sponsi yang sedang... uh... menyerap terlalu banyak perasaan warga. Mungkin dia butuh liburan? Atau rendaman air garam?"
+
+"Liburan? Air garam?" Gilang Guling tertawa, suara tawanya kering seperti daun di musim kemarau. "Itu hanya solusi sementara, tambal sulam pada kain eksistensi yang compang-camping! Apa yang dibutuhkan adalah solusi permanen. Kerataan absolut!"
+
+Dengan gerakan yang mengejutkan untuk sebuah penggilas kayu, Gilang Guling mulai bergulir perlahan menuju Sponsi yang masih berdenyut ungu. Niatnya jelas: ia akan menggunakan kekuatannya untuk 'meratakan' gumpalan emosi negatif itu. Pak Bejo tahu apa artinya 'meratakan' bagi Gilang. Itu bukan sekadar membuat Sponsi kembali normal; itu berarti menghapus semua nuansa emosi, semua kompleksitas perasaan, mengubahnya menjadi dataran emosional yang hambar dan seragam. Mungkin tidak hanya Sponsi, tapi juga seluruh medan emosional di sekitarnya, termasuk Pak Bejo sendiri, bahkan mungkin meluas ke seluruh Kota Bersihmengkilap jika Gilang benar-benar lepas kendali. Visi kota yang datar secara emosional, di mana semua orang tersenyum hampa dengan tingkat kebahagiaan yang sama persis (yaitu: nol), melintas di benak Pak Bejo. Mengerikan.
+
+Panik, Pak Bejo mencari sesuatu untuk menghentikan Gilang. Matanya tertuju pada Sabun Cap Bintang Kejora yang tergeletak di dekat wastafel. Entah kenapa, gambar bintang jatuh di kemasannya tiba-tiba tampak signifikan. Sebuah ingatan samar muncul: brosur yang menyertai sabun itu (yang biasanya langsung ia buang) menyebutkan sesuatu tentang "formula penjernih realitas" dan "gelembung pemecah ilusi". Tentu saja ia menganggapnya sebagai bahasa pemasaran yang berlebihan saat itu, tapi sekarang...
+
+"Gilang, tunggu!" seru Pak Bejo, meraih sabun itu. "Mungkin ada cara lain!"
+
+Gilang Guling berhenti sejenak, memandang Pak Bejo dan sabun di tangannya dengan skeptis. "Sabun? Kau pikir masalah fundamental ketidakrataan ini bisa diselesaikan dengan deterjen murahan?"
+
+"Ini bukan sabun biasa!" balas Pak Bejo, berharap ia benar. "Ini... ini Sabun Cap Bintang Kejora! Dengan gelembung penjernih!" Ia sendiri tidak yakin apa maksudnya, tapi kedengarannya cukup meyakinkan dalam situasi darurat.
+
+Tanpa menunggu persetujuan Gilang, Pak Bejo dengan cepat membasahi Sponsi yang ungu dan menggosokkan Sabun Cap Bintang Kejora padanya. Seketika, busa melimpah ruah, tetapi busa ini berbeda. Gelembung-gelembungnya berkilauan dengan cahaya aneh, seolah berisi konstelasi mini. Saat gelembung-gelembung itu pecah di permukaan Sponsi, mereka tidak mengeluarkan suara 'pop' biasa, melainkan suara seperti lonceng kecil atau bisikan kata-kata menenangkan seperti "tidak apa-apa", "semua akan baik-baik saja", dan "lomba kebersihan itu tidak sepenting kesehatan mentalmu".
+
+Warna ungu Sponsi mulai memudar. Denyutannya melambat. Bisikan-bisikan panik warga tergantikan oleh suara gemericik air yang damai. Perlahan tapi pasti, Sponsi kembali ke warna kuning cerahnya yang biasa, meskipun tampak sedikit lelah dan jauh lebih bijaksana. Kecemasan kolektif Kota Bersihmengkilap telah dinetralkan, dibersihkan oleh gelembung-gelembung ajaib Sabun Cap Bintang Kejora.
+
+Gilang Guling terdiam, terpaku. Ia menyaksikan transformasi itu dengan campuran antara kekecewaan dan... mungkin sedikit kekaguman? Kerataan yang ia dambakan tidak tercapai, tetapi kekacauan emosional telah teratasi dengan cara yang tidak melibatkan penghapusan total. Ada semacam... keseimbangan baru yang terbentuk. Ini membingungkan bagi logikanya yang biner (rata atau tidak rata).
+
+## Babak Empat: Ketenangan yang Aneh dan Sedikit Lengket
+
+Sponsi Serapserbi, setelah pulih, menjadi sedikit berbeda. Ia masih menyerap emosi, tetapi kini dengan filter yang lebih baik. Ia tidak lagi terombang-ambing oleh setiap kecemasan kecil yang menempel di piring kotor. Kadang-kadang, jika Pak Bejo mencuci piring sambil merenungkan makna hidup (atau sekadar daftar belanjaan), Sponsi akan mengeluarkan gelembung sabun kecil yang seolah mengangguk penuh pengertian.
+
+Gilang Guling kembali ke posisinya di dekat talenan, meskipun obsesinya terhadap kerataan sedikit melunak. Ia masih tidak menyukai lipatan atau tonjolan, tetapi ia mulai bisa mentolerir sedikit ketidaksempurnaan. Sesekali, Pak Bejo melihatnya mencoba 'meratakan' argumen filosofis yang ia dengar di radio, tetapi usahanya tampak lebih sebagai hobi daripada sebuah misi kosmik. Mungkin ia menyadari bahwa meratakan adonan jauh lebih memuaskan dan tidak terlalu berisiko menimbulkan krisis eksistensial skala kota.
+
+Pak Bejo menyimpan Sabun Cap Bintang Kejora di tempat khusus, hanya menggunakannya sesekali jika Sponsi tampak mulai 'menyerap' terlalu banyak drama dari serial TV yang ia tonton bersama Pak Bejo. Lomba Kebersihan Antar-RT akhirnya dimenangkan oleh RT 05 karena mereka berhasil membuat semua kucing liar di wilayah mereka memakai penutup sepatu sekali pakai. Walikota Higienis Prima sangat terkesan.
+
+Kehidupan di dapur Pak Bejo kembali ke ritme absurdnya yang biasa. Sponsi menyerap sisa makan malam dan sedikit kesedihan karena film sedih semalam. Gilang Guling memastikan remah roti tersebar secara merata sebelum disapu. Dan Pak Bejo Kebersihan, di tengah Kota Bersihmengkilap yang berkilauan, menemukan kedamaian dalam kekacauan kecil yang terkelola di dapurnya sendiri, sebuah keseimbangan aneh antara spons emosional, penggilas filosofis, dan sabun cuci piring berkekuatan kosmik rendah. Semuanya terasa normal, dalam artian yang paling tidak normal sekalipun.
+
+---
+**Illustration:** "A slightly weary-looking, bright yellow dishwashing sponge (Sponsi Serapserbi) rests in a sink, emitting tiny, shimmering soap bubbles that seem to whisper calming words. Next to it, a stoic wooden rolling pin (Gilang Guling) stands upright, looking slightly less obsessed with flatness than usual. In the background, a bar of soap with a shiny star-fall logo (Sabun Cap Bintang Kejora) sits prominently on the counter of an otherwise ordinary, clean kitchen in the absurdly tidy city of Kota Bersihmengkilap."

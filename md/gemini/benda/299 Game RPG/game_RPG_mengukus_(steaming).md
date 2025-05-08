@@ -1,0 +1,44 @@
+# レベルアップ蒸し器
+
+## Di Mana Garam Bertemu Sihir (Yang Tidak Seberapa Sihir)
+
+Di sudut kota yang lebih terkenal karena koleksi lubang jalannya yang mengesankan daripada pencapaian kulinernya, berdiri sebuah institusi pendidikan yang agak... janggal. Namanya adalah Akademi Kuliner Petualang Sejati (AKPS), sebuah nama yang terdengar jauh lebih megah daripada bangunannya yang tampak seperti gudang yang menyerah pada pertarungannya melawan lumut. AKPS bukanlah sekolah masak biasa. Oh, tidak. Ini adalah tempat di mana wortel dianggap sebagai *mini-boss* dan brokoli bisa memiliki *backstory* yang tragis. Ini adalah tempat di mana konsep RPG bertemu dunia perkulineran dengan cara yang membuat akal sehat mengemasi tasnya dan pergi berlibur tanpa batas waktu.
+
+Protagonis kita, sebut saja Bimo, adalah seorang pemuda yang menganggap puncak interaksi sosial adalah mengalahkan *raid boss online* bersama orang-orang yang hanya ia kenal sebagai "ShadowNinja77" dan "PrincessSparklePuff". Entah bagaimana, melalui serangkaian kesalahpahaman yang melibatkan iklan lowongan kerja yang ambigu dan asumsi yang terlalu optimis tentang arti "petualangan kuliner", Bimo mendapati dirinya mendaftar di AKPS. Dia pikir ini semacam *bootcamp* ekstrem untuk *gamer*, mungkin melibatkan kompetisi makan cepat atau semacamnya. Dia salah besar.
+
+Hari pertama disambut oleh Kepala Sekolah Magnus Prawiro, seorang pria dengan kumis yang tampaknya memiliki gravitasinya sendiri dan kecenderungan untuk berbicara seolah-olah sedang menarasikan trailer film epik. "Selamat datang, para Ksatria Panci dan Penyihir Wajan!" gemuruhnya, suaranya memantul di dinding kantin yang didekorasi dengan poster-poster bergaya fantasi yang menampilkan bawang bombay berhelm dan tomat lapis baja. "Di sini, kalian tidak hanya akan belajar memasak! Kalian akan menaklukkan resep, mengalahkan bahan-bahan mentah, dan menaikkan level keterampilan dapur kalian hingga mencapai *God Tier*!" Bimo mulai curiga ini bukan sekadar kompetisi makan cepat.
+
+## Quest Pertama: Pertempuran Melawan Agar-Agar Goyang
+
+Pelajaran pertama Bimo bukanlah tentang teknik memotong dasar atau kebersihan dapur. Tidak, itu terlalu... normal. Pelajaran pertamanya berjudul "Menaklukkan Slime Jelly Transparan Tingkat 1". Di depannya diletakkan semangkuk besar agar-agar berwarna hijau cerah yang bergoyang-goyang mencurigakan. Instrukturnya, seorang wanita bernama Ibu Laras yang memiliki tatapan mata setajam pisau *fillet*, menyerahkan sebuah pengocok telur kepada Bimo. "Ini adalah *Mace of Aeration* milikmu, Rekrut," katanya dengan nada datar. "Tugasmu: kalahkan *slime* ini. Hancurkan strukturnya. Jangan tunjukkan belas kasihan."
+
+Bimo, yang terbiasa menekan tombol X untuk menyerang, agak bingung. Dia mencoba menusuk agar-agar itu dengan pengocok, lalu mengayunkannya seperti sedang melawan monster sungguhan. Agar-agar itu hanya bergoyang lebih keras, seolah mengejek usahanya. Di sebelahnya, seorang siswi bernama Rina, yang tampak menganggap seluruh situasi ini sebagai pemborosan waktu yang serius, dengan efisien mengocok agar-agarnya hingga menjadi busa halus dalam hitungan detik. "Lihat?" kata Ibu Laras, menunjuk hasil kerja Rina. "*Critical hit*. Struktur pertahanan *slime* hancur total. *Experience points* untukmu, Rina." Bimo hanya bisa menatap nanar pada gumpalan hijaunya yang masih utuh, merasa seperti *noob* level 1 di dunia nyata.
+
+## Misteri Tingkat Lanjut: Seni Mengukus yang Sakral (dan Agak Lembab)
+
+Seiring berjalannya waktu, Bimo mulai terbiasa dengan keanehan AKPS. Dia belajar bahwa mengupas kentang adalah "menguliti Goblin Kentang" dan memotong bawang adalah "mengalahkan Monster Air Mata". Setiap tugas memberinya "EXP" (yang sebenarnya hanya nilai di rapor) dan membuka "skill tree" (yang sebenarnya hanya daftar resep baru). Namun, tantangan terbesar menanti di tingkat lanjut: Seni Mengukus.
+
+Menurut Kepala Sekolah Magnus, mengukus bukanlah sekadar metode memasak. Itu adalah ritus sakral. "Uap adalah nafas kehidupan itu sendiri!" serunya suatu pagi, berdiri di depan deretan panci pengukus yang berkilauan di bawah lampu neon. "Dengan menguasai uap, kalian bisa membuka 'jiwa' terdalam dari bahan makanan, melepaskan potensi rasa mereka yang tersembunyi! Tapi hati-hati! Satu kesalahan langkah, suhu yang salah, waktu yang meleset, dan kalian tidak hanya akan mendapatkan makanan lembek... kalian akan membangkitkan *Undead Vegetable*!"
+
+Legenda urban di akademi menyebutkan tentang seorang siswa yang gagal mengukus kembang kol dan berakhir dengan "Zombie Cauliflower" yang konon merayap keluar dari panci dan mencoba memakan otak instruktur. Tentu saja, ini kemungkinan besar hanyalah metafora untuk kembang kol yang terlalu matang dan hancur lebur, tetapi Magnus Prawiro menceritakannya dengan keyakinan seorang nabi.
+
+Kelas mengukus dipenuhi dengan ritual aneh. Para siswa harus "menenangkan roh panci" (membaca termometer) dan "membisikkan mantra kuno" (mengatur *timer*). Suatu hari, seorang siswa bernama Doni salah mengatur waktu saat mengukus brokoli. Ketika tutup panci dibuka, yang keluar bukanlah brokoli hijau segar, melainkan gumpalan lembek berwarna abu-abu kecoklatan yang mengeluarkan bau belerang samar. "Lihat!" teriak Magnus, menunjuk dengan dramatis. "Itu akibatnya jika kalian meremehkan kekuatan Uap Suci! Brokoli itu telah kehilangan jiwanya dan menjadi... *The Forsaken Floret*!" Doni tampak lebih khawatir tentang nilainya daripada kebangkitan sayuran mayat hidup.
+
+## Pertarungan Final: Konfrontasi dengan Brokoli Naga Legendaris
+
+Ujian akhir Bimo adalah puncak dari semua kegilaan ini: mengukus "Brokoli Naga Legendaris". Ini bukan brokoli biasa. Menurut legenda akademi (yang kemungkinan besar ditulis oleh Magnus sendiri setelah minum terlalu banyak kopi), brokoli ini tumbuh di taman belakang sekolah, dijaga oleh sistem keamanan laser (yang sebenarnya hanya alat penyiram otomatis) dan hanya bisa dipanen saat bulan purnama (karena saat itulah tukang kebunnya bekerja lembur).
+
+Brokoli itu memang... mengesankan. Ukurannya sebesar bola basket kecil, dengan batang yang tebal dan kuntum-kuntum yang menyerupai sisik reptil. Bimo mendekati panci pengukus seolah-olah sedang memasuki sarang naga sungguhan. Dia menaburkan garam di sekitar panci ("Untuk menangkal energi negatif!"). Dia mengucapkan doa singkat kepada Dewa Dapur ("Semoga uapmu stabil dan waktumu tepat!").
+
+Saat air mulai mendidih dan uap mengepul dari panci, Bimo tersentak. "Nafas naga!" pekiknya, hampir menjatuhkan tutup panci. Rina, yang juga mengikuti ujian di sebelahnya dengan ekspresi bosan, hanya memutar bola matanya. Bimo, didorong oleh adrenalin (dan mungkin sedikit kafein berlebih), mulai menerapkan strategi RPG pada proses mengukus. Dia sesekali membuka tutup panci sedikit ("*Peeking strike*! Mengecek pertahanan musuh!"), lalu menutupnya kembali dengan cepat. Dia menyesuaikan api kompor dengan gerakan cepat ("*Dodging* serangan api!").
+
+Entah bagaimana, di tengah semua kekacauan dan kepanikan itu, Bimo berhasil. Ketika *timer* berbunyi dan tutup panci diangkat, Brokoli Naga Legendaris itu tampak sempurna. Hijau cerah, empuk tapi tidak lembek, dengan aroma segar yang memenuhi ruangan. Kepala Sekolah Magnus meneteskan air mata haru. "Luar biasa! Teknik yang sempurna! Kau telah menenangkan jiwa sang Naga! Kau... kau adalah *Steam Master* sejati!"
+
+## Realitas yang Agak Mengecewakan (Tapi Tetap Enak)
+
+Bimo lulus dari AKPS dengan gelar yang terdengar impresif tapi membingungkan: "Sarjana Seni Kuliner Petualangan Tingkat Lanjut dengan Spesialisasi Penguasaan Uap". Dia mendapatkan pekerjaan di restoran sungguhan, yang secara mengejutkan normal. Tidak ada lagi Goblin Kentang atau Slime Jelly. Hanya... makanan.
+
+Namun, kebiasaan lama sulit hilang. Kadang-kadang, saat menyajikan sup kepada pelanggan, Bimo tanpa sadar bergumam, "*Buff activated*: +10 Warmth". Saat menaburkan lada, gerakannya menyerupai penyihir yang sedang merapal mantra. Manajernya sering menatapnya dengan aneh, tetapi karena masakannya enak, dia dibiarkan saja. Mungkin sedikit keanehan RPG adalah bumbu rahasia yang selama ini dicari dunia kuliner. Atau mungkin juga tidak. Setidaknya, masakannya tidak pernah kembali sebagai *Undead Vegetable*. Sejauh ini.
+
+---
+**Illustration:** "A nervous young man in a chef's uniform cautiously lifting the lid off a steaming pot, revealing a giant, perfectly steamed broccoli floret that vaguely resembles a dragon's head. Around him, other students are treating cooking utensils like weapons, and an eccentric headmaster with a dramatic moustache is striking a heroic pose in the background of a chaotic kitchen styled like a fantasy RPG dungeon."

@@ -1,0 +1,43 @@
+# Kartu Kilat Kuda Terbang
+
+## Mengenai Institut dan Keganjilan Metode Belajarnya
+
+Di sebuah sudut kota yang lebih terkenal karena kemacetan lalu lintasnya yang mampu membuat biksu Zen paling sabar sekalipun mempertimbangkan karir sebagai pembalap liar, berdiri sebuah institusi pendidikan yang keberadaannya hanya diketahui melalui bisik-bisik antar individu yang kurang kerjaan atau terlalu banyak membaca novel fantasi murahan. Namanya, jika diterjemahkan secara longgar dari plakat perunggu yang tulisannya sudah agak pudar (dan sedikit miring), adalah Institut Rekayasa Genetika Lanjutan untuk Fauna Mitologis dan Makhluk Legenda Lainnya (disingkat IRGALFMLML). Jangan repot-repot mencarinya di peta daring; kemungkinan besar Anda hanya akan diarahkan ke toko roti terdekat yang kebetulan menjual donat berbentuk naga.
+
+IRGALFMLML mengklaim sebagai pelopor dalam bidang yang, jujur saja, tidak ada yang yakin benar-benar ada: merekayasa ulang DNA makhluk mitologi. Bukan sekadar membuat patung lilin Pegasus yang mirip aslinya, tetapi benar-benar *menciptakan* Pegasus dari, katakanlah, seekor kuda poni Shetland yang kurang beruntung dan setumpuk bulu angsa yang disumbangkan oleh klub pecinta burung lokal. Ambisius? Tentu saja. Etis? Pertanyaan itu biasanya dijawab dengan senyum canggung dan pengalihan topik ke kualitas teh di kantin.
+
+Namun, yang lebih ganjil dari tujuan institut ini adalah metode pengajaran utamanya. Lupakan mikroskop elektron canggih, laboratorium steril, atau bahkan buku teks tebal yang beratnya bisa digunakan sebagai pemberat kertas untuk dokumen perceraian. Di IRGALFMLML, puncak teknologi edukasi adalah sistem kartu kilat (flashcard). Ya, Anda tidak salah baca. Potongan-potongan karton kecil berwarna pastel, biasanya digunakan untuk menghafal kosakata bahasa asing atau nama-nama ibu kota negara bagian yang tidak akan pernah Anda kunjungi, di sini dipakai untuk memahami seluk-beluk heliks ganda Centaur atau kebutuhan diet spesifik seekor Basilisk (spoiler: bukan hanya tatapan mematikan).
+
+## Sistem Kartu yang Rumitnya Melebihi DNA Itu Sendiri
+
+Sistem kartu kilat IRGALFMLML bukanlah sistem biasa. Didesain oleh Profesor Emeritus Quentin Quibble (yang menghilang secara misterius setelah insiden "Griffin Vegetarian" tahun lalu), sistem ini terdiri dari tidak kurang dari 74.328 kartu individual, dibagi menjadi 12 sub-kategori, 48 ​​modul tematik, dan satu kategori "Lain-lain" yang mencakup segala sesuatu mulai dari "Kemungkinan Reaksi Alergi Minotaur terhadap Serbuk Sari Bunga Matahari" hingga "Prosedur Operasional Standar Jika Naga Anda Bersin Api di Dekat Tabung Oksigen".
+
+Setiap kartu menampilkan pertanyaan di satu sisi dan jawaban (atau sesuatu yang samar-samar menyerupainya) di sisi lain. Contohnya:
+
+*   **Sisi Depan:** "Urutan kodon spesifik yang mengaktifkan kemampuan terbang pada Hippogriff varian Alpen?"
+*   **Sisi Belakang:** "Biasanya antara GAU dan UAG, tapi periksa lagi hari Selasa. Mungkin tergantung suasana hati gen-nya. Coba tawarkan gula batu?"
+
+Para mahasiswa, sekumpulan individu yang tampak bingung dan kurang tidur, menghabiskan sebagian besar waktu mereka membolak-balik tumpukan kartu ini, bergumam tentang sitosin dan guanin sambil sesekali menepis lalat buah hasil eksperimen semester lalu yang gagal total. Tingkat keberhasilan sistem ini bisa diperdebatkan. Beberapa mahasiswa mengklaim mengalami pencerahan mendadak tentang struktur kromosom Phoenix, sementara yang lain hanya berhasil menghafal warna-warna kartu tanpa tahu isinya. Ada satu kartu berwarna magenta pudar, dengan tulisan tangan yang nyaris tak terbaca di sudutnya bertuliskan "PENTING?", yang selalu diabaikan semua orang karena dianggap sebagai sisa dari sistem pengarsipan yang lebih tua dan bahkan lebih tidak masuk akal.
+
+## Laboratorium Praktik: Di Mana Teori Bertemu Kekacauan
+
+Praktik di IRGALFMLML adalah tempat di mana keajaiban (atau lebih sering, bencana kecil) terjadi. Di bawah pengawasan Dr. Agnes Periwinkle, seorang wanita energik yang antusiasmenya terhadap rekayasa genetika hanya disaingi oleh koleksi syal rajutannya yang luar biasa banyak, para mahasiswa mencoba menerapkan pengetahuan berbasis kartu kilat mereka.
+
+Salah satu sesi praktik yang paling dikenang melibatkan upaya menciptakan Kelpie, kuda air Skotlandia yang terkenal licik. Berbekal setumpuk kartu kilat bertema "Akuatik Mitologis" dan DNA dari seekor ikan mas koki serta kuda pacu pensiunan, seorang mahasiswa bernama Barnaby Bumble dengan gugup memulai prosedur. Hasilnya? Seekor makhluk yang lebih mirip gabus pancing raksasa dengan surai basah yang terus-menerus meneteskan air berbau amis dan memiliki kecenderungan aneh untuk mencoba menenggelamkan dirinya di wastafel laboratorium. Dr. Periwinkle menyebutnya "kemajuan yang menarik". Barnaby menyebutnya "alasan untuk mempertimbangkan kembali pilihan karirnya".
+
+Kegagalan adalah hal biasa. Pernah ada insiden di mana upaya membuat Cyclops hanya menghasilkan makhluk setinggi lutut dengan satu mata juling yang sangat menyukai keju cheddar. Atau ketika percobaan Sphinx menghasilkan seekor kucing tanpa bulu yang bisa mengajukan teka-teki, tetapi hanya seputar di mana ia menyembunyikan remot TV. Semua ini, tentu saja, coba dijelaskan melalui referensi silang ke kartu kilat yang relevan, meskipun seringkali berakhir dengan kebingungan massal dan kesimpulan bahwa mungkin kartu nomor 4.782 tertukar dengan kartu resep kue jahe milik Dr. Periwinkle.
+
+## Terobosan yang Tidak Disengaja dan Kartu Magenta Misterius
+
+Suatu sore yang gerimis, ketika tingkat kebosanan di laboratorium mencapai titik kritis, seorang mahasiswi bernama Primrose Potts secara tidak sengaja menjatuhkan setumpuk kartu kilatnya ke dalam inkubator berisi sampel DNA Naga Komodo dan Burung Kolibri. Panik, ia mencoba mengambilnya, tetapi beberapa kartu terlanjur basah dan tintanya luntur, termasuk kartu magenta pudar yang selalu diabaikan itu.
+
+Apa yang muncul dari inkubator beberapa jam kemudian bukanlah naga mini yang bisa terbang mundur (seperti yang diharapkan), melainkan seekor makhluk bersisik seukuran hamster yang mengeluarkan dengungan frekuensi tinggi dan, yang paling aneh, mampu menyusun ulang molekul udara di sekitarnya menjadi secangkir teh Earl Grey yang sempurna, lengkap dengan irisan lemon. Makhluk itu, yang kemudian dinamai "Earl", menjadi sensasi instan di institut.
+
+Semua orang mencoba mereplikasi kesuksesan Primrose, tetapi gagal. Barulah ketika Barnaby, dalam upaya membersihkan kekacauan, menemukan sisa-sisa kartu magenta pudar yang basah itu, sebuah petunjuk muncul. Tulisan "PENTING?" yang nyaris tak terbaca itu, ketika terkena cairan inkubator, kini memperlihatkan teks lain di bawahnya: "Instruksi Darurat: Jika semua gagal, gunakan sebagai alas cangkir." Di baliknya, bukan jawaban genetika, melainkan diagram sederhana tentang cara kerja mesin penjual otomatis di lorong.
+
+Ternyata, Profesor Quibble, dalam kejeniusan atau keputusasaannya, telah menyamarkan instruksi perbaikan mesin penjual otomatis yang sering rusak sebagai kartu kilat genetika. Cairan inkubator secara tidak sengaja mengaktifkan pigmen tersembunyi, dan entah bagaimana, proses itu berinteraksi dengan DNA Komodo-Kolibri untuk menciptakan... yah, Earl si pembuat teh. Kartu itu sama sekali tidak penting untuk rekayasa genetika, tapi sangat krusial untuk mendapatkan minuman panas di sore hari.
+
+Penemuan ini tidak serta-merta merevolusi bidang rekayasa fauna mitologis, tetapi secara signifikan meningkatkan moral mahasiswa karena mesin penjual otomatis akhirnya berfungsi kembali. IRGALFMLML terus beroperasi dalam kabut kebingungan ilmiahnya, para mahasiswanya masih membolak-balik kartu kilat, sesekali melirik ke arah Earl yang berdengung sambil menyeduh teh, dan bertanya-tanya apakah mereka benar-benar belajar sesuatu atau hanya terjebak dalam lelucon kosmik yang sangat rumit. Setidaknya, tehnya enak.
+
+---
+**Illustration:** "A chaotic laboratory scene in the style of a slightly mad scientist's workshop. In the center, a hamster-sized, scaly creature with tiny hummingbird wings is hovering next to an incubator, proudly presenting a perfectly brewed cup of Earl Grey tea steaming on a miniature saucer. Around it, bewildered students in lab coats stare, surrounded by stacks of brightly colored, nonsensical flashcards littering the benches. One student near the back is desperately trying to coax a creature resembling a giant, soggy fishing lure with a horse's mane out of a sink. The lighting is slightly dim and eccentric."

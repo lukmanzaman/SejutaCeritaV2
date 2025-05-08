@@ -1,0 +1,46 @@
+# Kejuaraan Regenerasi Lengan Bintang Laut Berbayar
+
+## Departemen Kelautan yang Agak Lembap
+
+Barnaby Butterfield mendapati dirinya, bukan untuk pertama kalinya minggu ini, menatap seekor bintang laut dengan intensitas yang biasanya diperuntukkan bagi teka-teki silang yang sangat sulit atau tanggal kedaluwarsa pada karton susu yang mencurigakan. Bintang laut itu, yang secara resmi dinamai Spesimen 7G tetapi dipanggil Barnaby sebagai Reginald dalam privasi pikirannya yang agak berantakan, tidak membalas tatapannya. Ia lebih sibuk menjadi bintang laut, sebuah pekerjaan yang, sejauh yang Barnaby tahu, sebagian besar melibatkan keberadaan yang tenang dan sedikit lembap di dasar akuarium.
+
+Barnaby bekerja di Departemen Pengembangan Regeneratif Kelautan (atau disingkat DEDEREKEL, nama yang terdengar seperti seseorang tersedak biskuit kering), sebuah subdivisi yang baru didanai dari konglomerat multinasional yang lebih besar bernama OmniCorp Global Solutions Synergy (atau OGSOS, yang terdengar lebih buruk lagi). Tugas resmi Barnaby adalah "Memfasilitasi Optimalisasi Pertumbuhan Ekstremitas Echinodermata". Dalam bahasa manusia normal, itu berarti dia mengawasi bintang laut yang menumbuhkan kembali lengannya. Mengapa OmniCorp peduli tentang kecepatan bintang laut menumbuhkan kembali lengannya adalah misteri yang setara dengan mengapa kaus kaki selalu hilang saat dicuci.
+
+"Kau tahu, Reginald," gumam Barnaby pada bintang laut itu, "Aku punya perasaan pekerjaan ini tidak sesederhana kedengarannya." Reginald, tentu saja, tidak menjawab, kemungkinan besar karena ia tidak memiliki organ vokal dan sedang sibuk meregenerasi lengan kirinya yang atas (atau apakah itu kanan depan? Anatomi bintang laut membingungkan).
+
+## Skema Peningkatan Akuarium Premium
+
+Masalahnya dimulai sekitar sebulan yang lalu ketika memo internal yang ditulis dalam bahasa korporat yang begitu padat sehingga hampir bisa digunakan sebagai pemberat kertas, mengumumkan "Program Akselerasi Regenerasi Berjenjang" atau PARB. Intinya, karyawan sekarang dapat "berinvestasi" dalam peningkatan habitat untuk spesimen mereka. Ada Paket Perak (filter air sedikit lebih baik, kerikil berwarna pastel), Paket Emas (lampu LED spektrum penuh yang konon meniru sinar matahari Adriatik pada Selasa sore, ditambah dispenser pelet makanan otomatis), dan Paket Platinum yang didambakan (semua hal di atas, ditambah sistem suara bawah air yang memainkan musik klasik menenangkan dan, entah kenapa, sesi motivasi yang direkam sebelumnya oleh CEO OGSOS).
+
+Barnaby, yang gajinya lebih cocok untuk membeli kerikil biasa daripada kerikil berwarna pastel, tetap menggunakan akuarium standar. Namun, rekan-rekannya dengan cepat terbagi menjadi kasta-kasta berbasis akuarium. Brenda dari Akuntansi, yang secara misterius selalu punya uang untuk gadget terbaru, segera memasang Paket Platinum untuk bintang lautnya, Penelope. Dia mengklaim Penelope sekarang menumbuhkan lengannya 15% lebih cepat dan menunjukkan "peningkatan sikap positif yang nyata". Barnaby curiga peningkatan sikap itu lebih berkaitan dengan fakta bahwa Brenda sekarang menghabiskan lebih sedikit waktu untuk melihat spreadsheet dan lebih banyak waktu memandangi akuarium mewahnya.
+
+Fenomena "bayar untuk menang" ini dengan cepat merajalela. Karyawan yang spesimennya menunjukkan tingkat regenerasi tercepat (yang secara kebetulan selalu mereka yang memiliki paket akuarium termahal) menerima bonus kecil, plakat karyawan bulan ini, dan hak untuk menggunakan mesin kopi mewah di lantai eksekutif. Itu adalah perlombaan senjata regeneratif, hanya saja senjatanya adalah sistem filtrasi dan amunisinya adalah pelet makanan yang diperkaya vitamin.
+
+## Konspirasi Kerikil dan Kebenaran yang Licin
+
+Barnaby mulai curiga ada sesuatu yang tidak beres selain pilihan musik bawah air yang meragukan. Dia memperhatikan bahwa grafik regenerasi yang dipajang di ruang istirahat selalu tampak sedikit... terlalu sempurna. Lengan bintang laut Paket Platinum tumbuh kembali dalam kurva eksponensial yang indah, sementara lengan Reginald tumbuh dengan kecepatan yang lebih mirip garis berlekuk-lekuk yang digambar oleh seseorang yang sedikit gemetar setelah minum terlalu banyak kopi.
+
+Suatu malam, didorong oleh rasa ingin tahu dan sandwich tuna yang agak basi dari kafetaria, Barnaby menyelinap kembali ke lab. Dia memutuskan untuk melakukan sedikit penyelidikan independen. Dia mengambil sampel air dari akuarium Reginald dan akuarium Penelope milik Brenda. Dia juga, dengan hati-hati, mengambil beberapa butir kerikil dari masing-masing tangki.
+
+Analisis (yang dilakukan menggunakan kit kimia mainan yang dia beli saat diskon dan beberapa improvisasi cerdas dengan mikroskop pinjaman dari departemen sebelah) mengungkapkan sesuatu yang aneh. Airnya identik. Pelet makanannya, setelah diperiksa lebih dekat, juga sama persis, hanya saja yang Paket Platinum dikemas dalam kantong foil mengkilap. Tapi kerikilnya... kerikil Paket Platinum memiliki lapisan tipis, hampir tak terlihat, dari zat yang berbau samar seperti... pengeras kuku?
+
+Sebuah teori liar mulai terbentuk di benak Barnaby. Bagaimana jika kecepatan regenerasi tidak ada hubungannya dengan filter mewah atau musik Mozart? Bagaimana jika... bagaimana jika mereka hanya mengukur seberapa cepat lapisan pengeras kuku itu *larut* dari lengan bintang laut palsu yang sudah dipasang sebelumnya? Bagaimana jika seluruh program ini hanyalah cara rumit bagi OGSOS untuk menjual peningkatan akuarium yang tidak berguna dan membuat karyawan merasa terlibat dalam sesuatu yang penting padahal sebenarnya mereka hanya menonton cat mengering, atau lebih tepatnya, pengeras kuku larut?
+
+Itu sangat absurd, sangat tidak masuk akal, sehingga Barnaby hampir yakin itu benar. Itu memiliki semua ciri khas keputusan manajemen tingkat menengah yang lahir dari sesi brainstorming yang terlalu lama dan melibatkan terlalu banyak donat.
+
+## Hari Penghakiman Regeneratif
+
+Puncak dari kegilaan ini adalah "Gala Regenerasi Tahunan", sebuah acara di mana CEO OGSOS sendiri akan turun dari menara gadingnya untuk memberikan penghargaan "Bintang Regenerasi Emas" kepada karyawan dan spesimen dengan kinerja terbaik. Brenda dan Penelope-nya adalah favorit utama.
+
+Barnaby tahu dia harus melakukan sesuatu. Bukan karena dia peduli tentang penghargaan atau mesin kopi mewah, tetapi karena gagasan bahwa seluruh departemen didedikasikan untuk penipuan bintang laut yang rumit ini menyinggung rasa keteraturannya (dan kecintaannya pada bintang laut sejati).
+
+Pada hari Gala, Barnaby membawa akuarium Reginald ke depan, tepat di sebelah tangki Platinum Penelope yang berkilauan. Saat CEO mulai memberikan pidato panjang tentang sinergi dan paradigma (kata-kata yang Barnaby curiga bahkan CEO sendiri tidak mengerti), Barnaby diam-diam melakukan manuver terakhirnya. Dia mengeluarkan sebotol kecil aseton (pelarut cat kuku, yang untungnya selalu dia bawa untuk membersihkan noda spidol permanen dari mejanya) dan dengan hati-hati menuangkannya sedikit ke dalam tangki Penelope melalui lubang pemberian makan.
+
+Efeknya seketika dan spektakuler. Lapisan pengeras kuku pada lengan "regenerasi" Penelope mulai menggelembung dan terkelupas, memperlihatkan tonjolan plastik berwarna krem ​​di bawahnya. Ada keheningan yang membingungkan, diikuti oleh desahan kolektif. CEO berhenti di tengah kalimat tentang "memanfaatkan potensi echinodermata". Brenda tampak pucat pasi.
+
+Reginald, di akuarium sebelahnya, memilih momen ini untuk akhirnya melepaskan lengan kirinya yang atas (yang asli dan tumbuh secara organik) dan mulai perlahan-lahan merangkak melintasi kaca depan, seolah berkata, "Lihat? Ini caranya."
+
+Kekacauan terjadi kemudian. Program Akselerasi Regenerasi Berjenjang dibubarkan dalam waktu dua puluh empat jam. Brenda dipindahkan ke departemen pengarsipan dokumen di ruang bawah tanah. Barnaby, secara mengejutkan, tidak dipecat. Sebaliknya, dia menerima memo yang mempromosikannya menjadi "Konsultan Senior untuk Integritas Proses Echinodermata", sebuah jabatan yang dia curigai mereka buat di tempat. Gajinya tidak naik, tetapi dia sekarang memiliki wewenang untuk memilih warna kerikil di semua akuarium departemen. Reginald, sang pahlawan tanpa disadari, menerima pasokan pelet makanan seumur hidup (yang standar, tentu saja). Dan di suatu tempat di markas OGSOS, seseorang mungkin sedang merencanakan skema "bayar untuk menang" berikutnya, mungkin melibatkan kecepatan pertumbuhan jamur atau pola bulu hamster.
+
+---
+**Illustration:** "A frantic office scene during the 'Annual Regeneration Gala'. In the foreground, a cheap, standard fish tank contains a real starfish (Barnaby's Reginald) looking smug. Next to it, a ridiculously fancy, platinum-plated aquarium with LED lights and tiny speakers has a starfish with a peeling, plastic-looking arm revealing cheap plastic underneath, dissolving in cloudy water from secretly added acetone. Confused executives in suits look on in horror, while a woman (Brenda) faints dramatically. The CEO is frozen mid-speech at a podium adorned with the OGSOS logo. The overall style is comical, slightly exaggerated, and captures corporate absurdity."

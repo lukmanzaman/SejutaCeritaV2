@@ -1,0 +1,50 @@
+# Biji Emas Menuju Distorsi Nada
+
+### Kehidupan Sebelum Jagung
+
+Barnaby Crocket menjalani hidup yang bisa digambarkan sebagai puncak dari ketidakmenarikan. Pekerjaannya adalah mengarsip dokumen kota—sebuah profesi yang diciptakan khusus bagi mereka yang menganggap warna beige sebagai puncak spektrum visual. Hari-harinya diisi dengan debu kertas, bunyi staples, dan perdebatan sengit tentang sistem pengkodean desimal terbaru (yang, sejujurnya, tidak pernah benar-benar terbaru). Satu-satunya percikan dalam eksistensinya yang berwarna sepia adalah obsesinya yang membara terhadap The Chromatic Cacophony, sebuah band rock progresif-psikedelik-polka yang musiknya digambarkan oleh para kritikus sebagai "suara alam semesta yang sedang bersin setelah minum soda terlalu banyak."
+
+Mendapatkan tiket konser mereka lebih sulit daripada mencoba menjelaskan teori relativitas kepada seekor hamster yang sedang gelisah. Tiketnya tidak hanya mahal; tiketnya adalah mitos, legenda urban yang dibisikkan di lorong-lorong gelap internet oleh para penggemar berambut gondrong yang mengklaim pernah melihat tiket asli sekali, dari jauh, dalam kondisi pencahayaan buruk.
+
+### Sebuah Harapan Beraroma Mentega
+
+Suatu pagi yang kelabu seperti biasanya, saat Barnaby sedang menatap tumpukan formulir pajak properti tahun 1987 dengan intensitas yang biasanya hanya diperuntukkan bagi lubang hitam, matanya menangkap selembar pamflet berwarna kuning mencolok yang menempel di papan pengumuman kantor. Pamflet itu mengiklankan acara tahunan kebanggaan kota: "The Great Corn Carnage," sebuah kompetisi makan jagung rebus. Biasanya, Barnaby akan mengabaikannya sebagai salah satu keanehan lokal yang membuat kotanya terkenal (selain insiden patung walikota yang secara misterius diganti dengan replika keju raksasa tahun lalu).
+
+Namun, kali ini berbeda. Di bagian bawah pamflet, dengan huruf kecil yang hampir tak terbaca, tertulis: "Hadiah Utama: Satu Tiket Emas Eksklusif untuk Konser The Chromatic Cacophony! Disponsori oleh MaizeCorp - 'Menjadikan Dunia Lebih Berbiji Sejak 1953'."
+
+Jantung Barnaby berdebar lebih kencang daripada drum solo terkenal The Chromatic Cacophony di lagu "Ode untuk Ketel Uap yang Rusak." Ini adalah kesempatannya. Satu-satunya kesempatannya. Dia harus memenangkan kompetisi makan jagung ini, meskipun satu-satunya pengalaman kompetitifnya sebelumnya adalah lomba mengeja di kelas tiga, di mana dia kalah karena salah mengeja kata "jagung." Ironis.
+
+MaizeCorp, sponsor acara tersebut, adalah entitas yang aneh. Dipimpin oleh CEO eksentrik bernama Reginald Piffle—seorang pria yang selalu mengenakan setelan berbahan serat jagung dan percaya bahwa jagung adalah jawaban untuk perdamaian dunia, perubahan iklim, dan kebosanan di hari Minggu—perusahaan ini mendominasi lanskap agrikultur lokal. Mereka terkenal dengan varietas jagung hibrida mereka yang memiliki nama-nama seperti "ButterBurst 9000" dan "Kernel Krakatoa." Ada desas-desus bahwa divisi riset mereka sedang mengerjakan proyek rahasia, sesuatu yang melibatkan frekuensi sonik dan pertumbuhan tanaman yang dipercepat, tapi kebanyakan orang menganggapnya hanya sebagai efek samping dari terlalu banyak menghirup pupuk organik. Salah satu detail kecil yang sering diiklankan, namun jarang diperhatikan, adalah bahwa jagung MaizeCorp "dimodifikasi secara genetik untuk ketahanan optimal terhadap kebosanan." Apa pun artinya itu.
+
+### Pertarungan Melawan Ratu Kernel
+
+Persiapan Barnaby untuk "The Great Corn Carnage" bisa dibilang... unik. Dia membaca forum online tentang teknik makan cepat, yang sebagian besar menyarankan hal-hal seperti "visualisasikan jagung sebagai musuh bebuyutanmu" atau "bernyanyilah lagu kebangsaan secara terbalik untuk mengalihkan perhatian perutmu." Dia mencoba makan jagung rebus setiap hari, yang mengakibatkan kunjungan canggung ke dokter gigi dan mimpi buruk tentang tongkol jagung raksasa yang mengejarnya di lorong kantor.
+
+Tantangan terbesarnya bukanlah kapasitas perutnya sendiri, melainkan kehadiran Greta Grumblesole. Nenek berusia 78 tahun ini adalah juara bertahan tujuh kali "The Great Corn Carnage." Legenda mengatakan dia bisa melahap selusin tongkol jagung dalam waktu kurang dari lima menit, hanya menyisakan inti tongkol yang bersih sempurna dan tatapan dingin di matanya yang membuat para pesaing gemetar. Pertemuan pertama Barnaby dengannya terjadi di pasar petani lokal. Greta sedang menawar harga sekantong jagung manis dengan keganasan seorang negosiator sandera, sementara Barnaby hanya berdiri terpaku, memegang satu tongkol jagung dengan canggung seolah-olah itu adalah granat aktif.
+
+Narator (yang mungkin sedikit melebih-lebihkan demi efek dramatis, atau mungkin memang benar-benar ngeri) merasa perlu menambahkan bahwa aura Greta begitu mengintimidasi sehingga burung-burung camar pun enggan terbang di atas lapaknya.
+
+### Karnaval Kekacauan Jagung
+
+Hari kompetisi tiba, membawa serta aroma mentega cair yang pekat dan kerumunan penonton yang antusias secara tidak wajar. Panggung utama dihiasi dengan spanduk MaizeCorp dan patung jagung emas setinggi tiga meter yang tampak sedikit mengancam. Aturan tahun ini, yang dibacakan oleh Reginald Piffle dengan semangat seorang pembawa acara kuis gila, bahkan lebih absurd dari biasanya. Peserta tidak hanya harus makan jagung secepat mungkin, tetapi juga harus melakukannya sambil mengenakan topi berbentuk tongkol jagung dan sesekali menjawab pertanyaan trivia tentang sejarah pupuk kandang.
+
+Kompetisi dimulai. Jagung-jagung—tentu saja produk premium MaizeCorp—disajikan dalam ember-ember besar. Para peserta melahap dengan kecepatan mengerikan. Barnaby, didorong oleh visi tiket emas dan ketakutan akan tatapan Greta, makan seperti orang kesurupan. Mentega menetes di dagunya, biji jagung beterbangan ke segala arah. Greta, seperti biasa, adalah mesin penghancur jagung, efisien dan tanpa ampun.
+
+Di tengah kekacauan, sesuatu yang aneh terjadi. Saat menjawab pertanyaan trivia ("Apa komponen nitrogen utama dalam guano kelelawar?"), Greta tiba-tiba tersedak. Bukan karena biji jagung, tapi karena terlalu bersemangat meneriakkan jawaban yang benar ("Asam Urat!"). Dia didiskualifikasi karena "antusiasme berlebihan yang membahayakan diri sendiri dan citra kompetisi," sebuah aturan baru yang tampaknya diciptakan Reginald Piffle saat itu juga.
+
+Dengan Greta tersingkir, jalan Barnaby menuju kemenangan terbuka lebar. Dia melahap tongkol terakhirnya tepat saat bel berbunyi, terengah-engah dan merasa seperti perutnya baru saja mendeklarasikan kemerdekaan dari seluruh tubuhnya. Reginald Piffle melompat ke atas panggung, menyerahkan hadiah utama kepada Barnaby: sebuah tongkol jagung yang terbuat dari emas murni (atau setidaknya dilapisi emas dengan sangat meyakinkan). "Ini bukan sekadar tiket, anak muda!" seru Piffle dengan senyum lebar yang sedikit terlalu lebar. "Ini adalah kunci menuju simfoni masa depan!" Barnaby terlalu lelah dan kenyang untuk memikirkan arti kalimat itu.
+
+### Konser dan Konsekuensi Kernel
+
+Malam konser tiba. Barnaby, memegang tongkol jagung emasnya dengan bangga campur mual, berjalan menuju arena. Tempat itu penuh sesak dengan penggemar The Chromatic Cacophony, banyak di antaranya mengenakan pakaian yang tampak seperti hasil tabrakan antara lemari pakaian astronot dan toko barang bekas. Saat Barnaby mendekati pintu masuk, Reginald Piffle tiba-tiba muncul di sampingnya, masih dengan senyum anehnya. "Siap untuk menyaksikan keajaiban, Tuan Crocket? Bukan hanya keajaiban musik, tapi keajaiban agrikultur!"
+
+Barnaby menyerahkan tongkol emasnya kepada petugas tiket, yang memindainya dengan alat yang tampak seperti persilangan antara pemindai barcode dan alat pengupas jagung. Lampu hijau menyala, dan Barnaby dipersilakan masuk. Saat itulah segalanya menjadi aneh.
+
+Begitu nada pertama dari lagu pembuka The Chromatic Cacophony ("Balada Kulkas Berdengung") menggelegar, terjadi sesuatu di luar arena. Di ladang-ladang jagung MaizeCorp yang luas di pinggir kota, tanah mulai bergetar. Ribuan, mungkin jutaan, tanaman jagung mulai bergoyang serempak mengikuti irama musik. Bukan goyangan karena angin, tapi gerakan yang terkoordinasi, hampir seperti tarian. Sistem irigasi menyala, menyemprotkan air berwarna pelangi ke udara.
+
+Reginald Piffle menepuk bahu Barnaby. "Lihat! Berhasil!" serunya di tengah kebisingan. "Tongkol emas itu bukan hanya tiket! Itu adalah aktivator untuk Sistem Resonansi Agrikultur Sonik kami! Jagung kami yang dimodifikasi secara genetik—yang tahan terhadap kebosanan, ingat?—merespons frekuensi spesifik dari musik The Chromatic Cacophony! Ini akan merevolusi pertanian! Bayangkan panen yang menari!"
+
+Konser berubah menjadi pemandangan surealis. Di dalam, band bermain dengan energi liar. Di luar, lautan jagung bergoyang dan berputar. Beberapa penonton mulai keluar untuk menyaksikan fenomena aneh itu. Barnaby hanya bisa berdiri terpaku, tongkol jagung emas (yang dikembalikan petugas setelah dipindai) terasa berat di tangannya. Dia mendapatkan tiketnya, tapi dia juga tanpa sadar telah memulai era baru pertanian berbasis rock progresif-psikedelik-polka. Apakah ini sebuah kemenangan? Sulit dikatakan. Yang jelas, hidupnya tidak akan pernah sama lagi. Dan mungkin, hanya mungkin, warna beige tidaklah seburuk itu.
+
+---
+**Illustration:** "A bewildered man in slightly messy office attire (Barnaby Crocket) standing inside a chaotic rock concert venue, holding a golden corn cob ticket. Outside the venue windows, visible in the background, endless fields of cornstalks are literally dancing and grooving rhythmically under rainbow-colored sprinklers, illuminated by the concert lights. A grinning, eccentric man in a corn-fiber suit (Reginald Piffle) gives Barnaby an enthusiastic thumbs-up amidst the absurdity. The overall style should be cartoonish and highly exaggerated."

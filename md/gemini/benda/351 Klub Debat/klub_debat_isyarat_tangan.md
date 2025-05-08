@@ -1,0 +1,112 @@
+# Riwayat Singkat Jemari yang Berfilsafat
+
+Di Kota Amplas Halus, di mana trotoar pun terasa sedikit kasar jika disentuh dengan pipi (sebuah praktik yang tidak direkomendasikan namun sering dilakukan oleh turis penasaran), terdapat sebuah institusi yang lebih dihormati daripada pabrik kertas gosok terbesar di distrik tersebut: Klub Debat Gestural "Logika Jari". Klub ini bukanlah tempat adu argumen verbal biasa. Di sini, kata-kata hanyalah bisikan latar belakang yang sopan; pertarungan sesungguhnya terjadi dalam keheningan yang tegang, dihiasi oleh simfoni rumit dari gerakan jari, pergelangan tangan yang meliuk, dan kadang-kadang, kedutan alis yang penuh makna. Logika tidak diukur dari koherensi kalimat, melainkan dari keanggunan dan kompleksitas isyarat tangan yang menyampaikannya.
+
+## ## Bab Satu: Poltak dan Kebingungan Awal di Ambang Pintu Logika Jari
+
+Poltak Penggaris, seorang pemuda yang baru pindah ke Kota Amplas Halus karena kesalahpahaman monumental mengenai iklan lowongan kerja (ia pikir "ahli poles" berarti posisi manajemen senior di bidang filsafat terapan, bukan operator mesin amplas), mendapati dirinya tertarik pada klub unik ini. Namanya sendiri, Penggaris, terasa seperti takdir yang ironis di kota yang terobsesi dengan permukaan halus namun mempraktikkan logika yang berkelok-kelok.
+
+Pertemuan pertamanya di markas Logika Jari—sebuah ruangan bawah tanah yang lembap dengan bau samar kapur barus dan ambisi intelektual—adalah pengalaman yang membingungkan. Ia disambut oleh Profesor Kumba Kumba, presiden klub seumur hidup (karena tidak ada yang berani menantangnya dalam debat gestural mengenai masa jabatan). Profesor Kumba Kumba memiliki jari-jari lentik yang seolah memiliki pikiran sendiri, terus-menerus bergerak membentuk argumen-argumen bisu bahkan saat ia hanya sedang menggaruk hidungnya.
+
+"Selamat datang, Anak Muda," kata Profesor Kumba Kumba, suaranya seperti kerikil halus yang digulingkan di atas beludru. Tangannya secara bersamaan melakukan isyarat rumit yang, menurut interpretasi Poltak yang belum terasah, bisa berarti "silakan duduk," "awas ada ubur-ubur di langit-langit," atau "apakah Anda punya kembalian untuk mesin penjual otomatis?"
+
+Poltak hanya mengangguk kaku. "Terima kasih, Profesor. Saya Poltak Penggaris. Saya tertarik belajar..."
+
+"Ah, ketertarikan!" Profesor Kumba Kumba memotong, jari telunjuk kanannya menari-nari di udara seperti kolibri yang sedang mempertimbangkan teori dawai. "Di Logika Jari, ketertarikan diekspresikan dengan Isyarat Bunga Teratai Mekar Pukul Tiga Pagi." Ia mendemonstrasikannya: kedua telapak tangan bertemu di pergelangan, jari-jari terbuka perlahan seperti kelopak, dengan ibu jari kiri sedikit ditekuk untuk menandakan kerendahan hati intelektual, sementara kelingking kanan bergetar halus untuk menyimbolkan keingintahuan yang membara.
+
+Poltak mencoba menirunya, namun hasilnya lebih mirip Isyarat Kepiting Mencoba Membuka Kaleng Sarden. Profesor Kumba Kumba menghela napas panjang, sebuah gestur universal yang tampaknya tak memerlukan isyarat tangan khusus. "Banyak yang harus dipelajari. Tapi potensi... potensi ada di sana, seperti debu di bawah karpet logika."
+
+Hari itu, Poltak menyaksikan debat pertamanya. Topiknya: "Apakah Mimpi Seekor Kucing Tentang Lasagna Lebih Sah Secara Filosofis Daripada Rencana Pensiun Seekor Tapir?" Argumen dibuka oleh seorang anggota senior bernama Gendhis Gulali, yang menggunakan serangkaian gerakan cepat dan tajam menyerupai orang yang sedang mengusir lalat sambil merakit jam tangan—ini rupanya adalah sanggahan terhadap premis awal lawan. Lawannya, seorang pria pendiam bernama Basuki Beton, membalas dengan gerakan lambat dan megah, seolah sedang memahat patung tak kasat mata dari puding—sebuah pembelaan terhadap validitas kesadaran tapir.
+
+Poltak tidak mengerti satu hal pun. Baginya, itu tampak seperti pertunjukan pantomim yang sangat serius tentang masalah dapur dan kebun binatang. Namun, anggota lain mengangguk-angguk penuh pemahaman, sesekali menyela dengan isyarat tandingan yang singkat namun pedas, seperti Isyarat "Argumen Anda Bocor Seperti Ember Politikus" (jari telunjuk dan tengah membentuk V terbalik, digoyangkan tiga kali) atau Isyarat "Saya Setuju, Tapi Hanya Secara Parsial dan Dengan Sedikit Keraguan Eksistensial Ringan" (mengelus dagu dengan punggung jari manis sambil mengangkat alis kiri).
+
+Satu isyarat yang menarik perhatian Poltak adalah yang disebut Profesor Kumba Kumba sebagai "Isyarat Kepiting Rebus Bingung." Isyarat ini sangat kompleks, melibatkan kedua tangan, siku, dan bahkan sedikit gerakan bahu, menyerupai, seperti namanya, kepiting rebus yang dilempar ke dalam labirin cermin. "Ini adalah isyarat yang sangat kuat," bisik Profesor kepada Poltak, "digunakan hanya dalam kondisi kebingungan dialektis tingkat tinggi, atau ketika seseorang lupa di mana meletakkan kuncinya. Sangat jarang digunakan. Terakhir kali digunakan secara efektif adalah saat debat tentang warna asli dari angin." Poltak mencatat isyarat aneh itu dalam benaknya, lebih karena keunikannya daripada keyakinan ia akan pernah melihatnya lagi.
+
+## ## Bab Dua: Latihan, Kesalahpahaman, dan Seni Menggosok Argumen
+
+Minggu-minggu berikutnya adalah periode adaptasi yang intens bagi Poltak. Ia menghabiskan berjam-jam mencoba menghafal kamus gestural Logika Jari setebal bantal. Ada Isyarat "Kesimpulan Terlalu Cepat" (menjentikkan jari seperti mengusir nyamuk imajiner dari telinga lawan), Isyarat "Analogi yang Dipaksakan" (menyatukan ujung jari telunjuk dan ibu jari membentuk lingkaran, lalu meregangkannya hingga hampir putus), dan favorit pribadi Profesor Kumba Kumba, Isyarat "Paradoks Ini Membuat Otak Saya Terasa Seperti Keju Meleleh di Atas Aspal Panas" (kedua tangan memijat pelipis dengan gerakan memutar berlawanan arah).
+
+Kesalahpahaman sering terjadi. Suatu kali, saat mencoba memberi isyarat "Saya Membutuhkan Lebih Banyak Bukti Empiris," Poltak secara tidak sengaja melakukan Isyarat "Apakah Celana Anda Terbuat dari Bahan yang Mudah Terbakar?". Hal ini menyebabkan keheningan canggung selama lima menit penuh, hanya dipecahkan oleh Basuki Beton yang perlahan memeriksa label celananya.
+
+Di lain waktu, dalam sebuah debat latihan tentang "Jika Pohon Tumbang di Hutan dan Tidak Ada yang Mendengar, Apakah Burung Hantu Tetap Menghakiminya Secara Diam-diam?", Poltak mencoba menggunakan Isyarat "Pertanyaan Anda Mengabaikan Aspek Ontologis Keadilan Burung Hantu." Namun, karena salah menekuk pergelangan tangan, ia malah memberi Isyarat "Saya Punya Resep Kue Lumpur yang Lezat." Gendhis Gulali, yang sedang berada di tengah argumen gestural yang penuh semangat tentang persepsi pendengaran arboreal, berhenti sejenak, lalu dengan isyarat halus bertanya (Isyarat "Tolong Ulangi, Mungkin Saya Salah Menginterpretasikan Getaran Udara"), "Apakah pakai telur?"
+
+Meskipun demikian, Poltak menunjukkan kemajuan. Kegigihannya, dikombinasikan dengan kecenderungannya untuk secara tidak sengaja menemukan kombinasi gestur baru yang secara aneh masuk akal dalam konteks tertentu, mulai menarik perhatian Profesor Kumba Kumba. "Anak ini," gumam Profesor pada Basuki Beton suatu sore, sambil tangannya melakukan Isyarat "Potensi yang Belum Terasah Seperti Batu Kali Sebelum Menjadi Karya Seni Minimalis," "memiliki sentuhan... amplas kasar dalam logikanya. Tidak halus, tapi bisa membentuk sesuatu yang baru."
+
+Profesor Kumba Kumba mulai memberikan pelajaran privat kepada Poltak. Mereka tidak duduk di meja, melainkan berdiri berhadapan di tengah ruangan, berkomunikasi hanya melalui isyarat. Pelajaran pertama adalah tentang nuansa. "Lihat," isyarat Profesor (gerakan ini melibatkan kepalan tangan yang terbuka perlahan seperti bunga, lalu jari-jarinya bergetar seperti senar harpa), "ini adalah Isyarat 'Saya Setuju Sepenuhnya'." Lalu ia sedikit mengubah sudut pergelangan tangannya dan kecepatan getaran jarinya. "Dan ini," isyaratnya lagi, "adalah Isyarat 'Saya Setuju, Tapi Saya Punya Keraguan Tersembunyi Mengenai Motivasi Anda yang Sebenarnya dan Apakah Anda Mencuci Tangan Setelah dari Toilet'."
+
+Poltak belajar bahwa dalam debat gestural, detail adalah segalanya. Sedikit perubahan tekanan pada ujung jari bisa mengubah pernyataan fakta menjadi pertanyaan sarkastik. Arah pandangan mata saat melakukan isyarat bisa menambahkan lapisan ironi atau ketulusan. Bahkan kecepatan tarikan napas di antara gestur bisa dianggap sebagai jeda retoris yang penuh makna.
+
+Salah satu latihan yang paling menantang adalah "Debat Cermin." Poltak dan Profesor Kumba Kumba harus berdebat tentang topik absurd ("Haruskah Kaus Kaki Diberi Hak Pilih?") sambil secara bersamaan meniru isyarat lawan mereka secara terbalik. Tujuannya adalah untuk memahami struktur argumen lawan dari dalam ke luar, sambil mempertahankan alur pemikiran sendiri. Latihan ini sering berakhir dengan keduanya terjebak dalam putaran umpan balik gestural yang membingungkan, hanya bisa dihentikan oleh Basuki Beton yang akan masuk dan melakukan Isyarat "Waktunya Minum Teh dan Menenangkan Saraf Optik" (menuangkan teh imajiner dari satu tangan ke tangan lain).
+
+Di sela-sela latihan, Poltak mulai memperhatikan keanehan Kota Amplas Halus itu sendiri. Tampaknya obsesi terhadap permukaan halus dan gestur rumit saling terkait. Ia melihat petugas lalu lintas mengarahkan kendaraan dengan gerakan balet yang kompleks, pedagang pasar menawar harga menggunakan sandi jari yang hanya dipahami sesama pedagang veteran, bahkan kucing-kucing jalanan tampak berkomunikasi dengan kedutan ekor yang memiliki sintaksis tersendiri. Mungkin Logika Jari bukanlah sekadar klub eksentrik, melainkan manifestasi puncak dari jiwa kota itu sendiri.
+
+## ## Bab Tiga: Persiapan Menuju Debat Gestur Agung dan Ancaman Minimalisme
+
+Kabar datang seperti bisikan angin di lorong arsip: Debat Gestur Agung tahunan akan segera tiba. Kompetisi prestisius ini mempertemukan Logika Jari dengan rival abadi mereka: Klub Argumen Subtil "Kedipan Matahari" dari Kota Batu Apung. Kota Batu Apung, seperti namanya, terkenal dengan penduduknya yang ringan, mengapung secara metaforis di atas masalah duniawi, dan mempraktikkan gaya debat yang bertolak belakang dengan Logika Jari.
+
+Jika Logika Jari adalah tentang barok gestural, Kedipan Matahari adalah tentang minimalisme ekstrem. Mereka percaya bahwa argumen terkuat disampaikan dengan isyarat yang nyaris tak terlihat: sedikit kedutan di sudut bibir, perubahan mikro dalam pupil mata, atau jeda sepersekian detik dalam tarikan napas. Bagi mereka, gerakan tangan yang lebar adalah tanda kepanikan intelektual dan kurangnya substansi.
+
+Berita ini membuat suasana di markas Logika Jari menjadi tegang. Profesor Kumba Kumba mondar-mandir, jari-jarinya merapal isyarat-isyarat pertahanan dan serangan balasan yang kompleks. "Minimalisme!" ia mendesis, tangannya membentuk Isyarat "Konsep Dangkal yang Menyedihkan Seperti Sup Tanpa Garam." "Mereka pikir mereka bisa mengalahkan kedalaman ekspresi kita dengan... kedipan? Dengan tarikan napas? Itu bukan debat, itu meditasi yang salah arah!"
+
+Gendhis Gulali berlatih Isyarat Sanggahan Cepat, gerakannya begitu cepat hingga udara di sekitarnya terasa hangat. Basuki Beton menyempurnakan Isyarat Pertahanan Filosofis Berlapis Baja, yang melibatkan posisi tubuh yang kokoh dan gerakan tangan lambat namun tak tergoyahkan, seolah sedang menahan gelombang pasang argumen.
+
+Poltak, meskipun masih relatif baru, terpilih sebagai anggota tim cadangan. Ini adalah kehormatan besar, sekaligus sumber kecemasan yang luar biasa. Ia merasa belum siap menghadapi para minimalis dari Kota Batu Apung. Bagaimana ia bisa membaca argumen yang tersembunyi dalam getaran bulu mata?
+
+Profesor Kumba Kumba memberinya tugas khusus: mempelajari arsip debat-debat lama melawan Kedipan Matahari. Arsip tersebut bukan berupa rekaman video atau transkrip, melainkan serangkaian patung lilin kecil yang menangkap pose-pose gestural kunci dari setiap debat. Poltak menghabiskan waktu berjam-jam di ruang arsip yang dingin, mencoba menguraikan makna di balik jari-jari lilin yang membeku dalam argumen bisu.
+
+Ia menemukan pola. Tim Kedipan Matahari sering menggunakan keheningan dan ketidakjelasan sebagai senjata. Mereka akan mengajukan premis dengan isyarat yang hampir tak terlihat, lalu menunggu tim Logika Jari merespons dengan rentetan gestur megah. Kemudian, dengan satu kedipan atau anggukan mikro, mereka akan menunjukkan kelemahan dalam argumen balasan yang heboh itu, membuat tim Logika Jari tampak berlebihan dan kurang fokus.
+
+"Mereka seperti ninja logika," Poltak melaporkan kepada Profesor Kumba Kumba, tangannya mencoba melakukan Isyarat "Ancaman Halus Namun Mematikan Seperti Tungau Debu Berfilsafat."
+
+Profesor Kumba Kumba mengangguk muram, jari-jarinya mengetuk-ngetuk meja membentuk ritme Isyarat "Strategi Harus Dirancang Ulang." "Kita tidak bisa melawan api dengan api... atau dalam kasus ini, melawan kekosongan dengan kekosongan. Kita harus melawannya dengan... banjir! Banjir gestural yang begitu melimpah, begitu tak terbendung, sehingga minimalisme mereka tenggelam dalam lautan makna kita!"
+
+Rencana pun disusun. Tim Logika Jari akan menggunakan formasi gestural baru yang disebut "Tsunami Dialektika." Ini melibatkan ketiga anggota tim (Gendhis, Basuki, dan anggota inti ketiga, seorang wanita bernama Seruni Senyap yang berspesialisasi dalam isyarat ironi) melakukan argumen gestural secara serempak, menciptakan badai visual dan semantik yang dirancang untuk membanjiri indra dan kapasitas pemrosesan lawan.
+
+Poltak ditugaskan untuk mempelajari satu isyarat spesifik sebagai bagian dari strategi cadangan rahasia, sesuatu yang disebut Profesor sebagai "Manuver Kejutan Amplas Halus." Isyarat itu? Tak lain adalah Isyarat Kepiting Rebus Bingung yang pernah ia lihat di hari pertamanya.
+
+"Tapi Profesor," Poltak ragu, tangannya membentuk Isyarat "Saya Tidak Yakin Memahami Relevansi Strategis Lobster dalam Konteks Perdebatan Inter-kota," "isyarat ini kan untuk kebingungan atau kelupaan?"
+
+"Tepat!" seru Profesor Kumba Kumba, matanya berbinar. "Justru karena itulah! Ketika mereka terpojok oleh Tsunami Dialektika kita, dan mereka mencoba membalas dengan serangan minimalis mereka yang licik, kau akan maju dan melakukan Isyarat Kepiting Rebus Bingung. Itu akan sangat tidak terduga, sangat membingungkan, sehingga akan menghancurkan konsentrasi mereka! Mereka akan berpikir kita telah mencapai tingkat pencerahan filosofis yang membingungkan diri sendiri, atau kita secara kolektif lupa di mana kita memarkir skuter kita. Itu akan memberi kita celah untuk serangan penutup!"
+
+Poltak menelan ludah. Rencana itu terdengar... absurd. Tapi di Kota Amplas Halus, di Klub Logika Jari, absurditas seringkali merupakan bentuk logika tertinggi. Ia mulai berlatih Isyarat Kepiting Rebus Bingung dengan kesungguhan baru, gerakan kikuk kepiting imajiner itu perlahan menjadi bagian dari repertoar gesturalnya. Ia tidak tahu bahwa isyarat aneh ini akan memiliki dampak yang jauh lebih besar—dan lebih aneh—daripada yang pernah dibayangkan Profesor Kumba Kumba.
+
+## ## Bab Empat: Hari H, Tsunami Dialektika, dan Kepiting yang Mengubah Segalanya
+
+Debat Gestur Agung diadakan di Aula Serbaguna Amplas Maksima, sebuah bangunan megah dengan akustik yang dirancang khusus untuk memperkuat suara gesekan jari pada udara (sebuah fitur yang sangat dibanggakan arsiteknya, meskipun tidak ada yang tahu pasti bagaimana cara kerjanya). Penonton memenuhi balkon, mata mereka terpaku pada panggung di mana dua tim berdiri berhadapan dalam keheningan yang tegang. Tim Logika Jari, dengan seragam berwarna pasir mereka, tampak kontras dengan tim Kedipan Matahari yang mengenakan jubah abu-abu berasap, hampir menyatu dengan latar belakang.
+
+Topik debat tahun ini, yang diumumkan melalui gulungan perkamen yang dilepaskan dari langit-langit oleh seekor merpati pos terlatih, adalah: "Jika Waktu Adalah Sungai, Bolehkah Kita Memancing Kenangan dengan Umpan Penyesalan?"
+
+Debat dimulai. Tim Kedipan Matahari membuka dengan hampir tanpa gerakan. Pemimpin mereka, seorang pria kurus bernama Angin Sepoi, hanya sedikit memiringkan kepalanya dan mengangkat alis kanannya sepersekian milimeter. Profesor Kumba Kumba, yang duduk di barisan depan bersama Poltak, menerjemahkan dalam bisikan gestural kepada Poltak: "Premis dasar: Waktu bukan sungai, tapi genangan statis ilusi perseptual. Mereka langsung menyerang metafora utama!"
+
+Gendhis Gulali melangkah maju, memulai Tsunami Dialektika. Tangannya meledak dalam serangkaian gerakan kompleks, didukung oleh Basuki Beton yang memberikan fondasi gestural yang kokoh dan Seruni Senyap yang menambahkan aksen ironi tajam dengan kedutan jari manis dan lirikan mata. Argumen mereka (sesuatu tentang aliran waktu yang dibuktikan oleh tanggal kedaluwarsa pada yogurt) begitu deras secara visual sehingga beberapa penonton di barisan depan harus memakai kacamata hitam.
+
+Tim Kedipan Matahari tampak tidak terpengaruh. Mereka berdiri diam, mata mereka sedikit menyipit, seolah sedang membaca teks yang sangat kecil di udara. Setelah Tsunami Dialektika mereda, Angin Sepoi hanya menggerakkan bibirnya membentuk senyuman tipis yang nyaris tak terlihat. Profesor Kumba Kumba berdesis, "Sialan! Isyarat 'Argumen Anda Indah Tapi Tidak Relevan Seperti Lukisan Abstrak di Gua Prasejarah'. Mereka menangkisnya!"
+
+Babak demi babak berlalu dengan pola serupa. Logika Jari melancarkan serangan gestural besar-besaran; Kedipan Matahari menangkisnya dengan gerakan minimal yang entah bagaimana terasa sangat menusuk. Skor imbang. Ketegangan di aula bisa dipotong dengan pisau mentega tumpul.
+
+Memasuki babak final, Profesor Kumba Kumba memberi isyarat pada Poltak. "Sekarang waktunya, Nak! Manuver Kejutan Amplas Halus!"
+
+Poltak merasa jantungnya berdebar seperti genderang perang yang dimainkan oleh kelinci panik. Ia melangkah ke panggung menggantikan Seruni Senyap, yang memberinya anggukan mikro penyemangat (atau mungkin itu hanya kedutan mata karena kelelahan). Tim Kedipan Matahari baru saja menyelesaikan argumen penutup mereka yang hampir tak terlihat (sesuatu tentang penyesalan sebagai konstruksi ego yang tidak valid, disampaikan melalui perubahan ritme pernapasan).
+
+Poltak menarik napas dalam. Ia memejamkan mata sejenak, membayangkan kepiting rebus yang sangat, sangat bingung. Lalu, ia memulainya. Kedua tangan terangkat, siku ditekuk pada sudut yang canggung, jari-jari bergerak tak menentu, bahu sedikit naik turun. Ia melakukan Isyarat Kepiting Rebus Bingung dengan segenap jiwa dan raganya.
+
+Keheningan total menyelimuti aula. Bahkan anggota tim Logika Jari tampak terkejut dengan intensitas penampilan Poltak. Tim Kedipan Matahari membeku. Angin Sepoi, untuk pertama kalinya, menunjukkan ekspresi yang jelas: kebingungan murni. Alisnya berkerut, mulutnya sedikit terbuka. Strategi Profesor Kumba Kumba berhasil! Kebingungan itu nyata!
+
+Namun, sesuatu yang lain terjadi. Isyarat Kepiting Rebus Bingung, yang dilakukan dengan intensitas dan sudut yang tidak disengaja oleh Poltak di bawah sorotan lampu panggung yang terang, secara kebetulan sempurna meniru kode aktivasi darurat untuk sistem pembersihan jendela otomatis Kota Amplas Halus. Sistem ini, sebuah keajaiban teknik sipil yang jarang digunakan, dirancang untuk membersihkan semua permukaan kaca di pusat kota secara serempak menggunakan semburan busa bertekanan tinggi dan lengan robotik raksasa.
+
+Di luar Aula Serbaguna Amplas Maksima, sirene mulai meraung. Lengan-lengan robotik perak raksasa muncul dari kompartemen tersembunyi di gedung-gedung. Semburan busa putih tebal mulai menyelimuti jendela-jendela, etalase toko, dan kaca depan mobil yang diparkir. Di dalam aula, tidak ada yang menyadari kekacauan di luar—kecuali Poltak.
+
+Saat melakukan gerakan akhir dari Isyarat Kepiting Rebus Bingung—sebuah putaran pergelangan tangan yang kikuk—ia secara tidak sengaja melihat ke luar jendela besar di belakang panggung. Matanya melebar saat melihat lengan robotik raksasa mengarah langsung ke aula, siap menyemprotkan busa pembersih.
+
+Ia mencoba memberi peringatan, tetapi dalam kepanikannya, ia hanya bisa mengulangi bagian terakhir dari Isyarat Kepiting Rebus Bingung. Tim Kedipan Matahari, yang masih terpaku oleh kebingungan filosofis, mengira ini adalah bagian dari argumen Poltak—mungkin sebuah metafora tentang ketidakpastian eksistensial yang membersihkan persepsi?
+
+Dan kemudian, *BRUSSSSHHHH!*
+
+Dinding kaca besar di belakang panggung pecah berantakan saat semburan busa bertekanan tinggi menghantamnya. Aula seketika dipenuhi busa sabun setinggi lutut. Debat Gestur Agung berakhir bukan dengan kesimpulan logis, tetapi dengan kekacauan berbusa yang membingungkan. Para debater, juri, dan penonton semuanya basah kuyup dan tertutup busa.
+
+Di tengah kekacauan itu, Poltak Penggaris berdiri, masih dalam pose akhir Isyarat Kepiting Rebus Bingung, mulutnya ternganga, dikelilingi lautan busa. Profesor Kumba Kumba, sambil mengelap busa dari kacamatanya, menatap Poltak dengan campuran kebingungan dan kekaguman. "Luar biasa," gumamnya. "Sungguh manuver yang tak terduga. Bahkan aku tidak melihat ini akan datang. Metafora pembersihan yang radikal!"
+
+Debat dinyatakan batal demi hukum karena "intervensi busa tak terduga." Tidak ada pemenang, tetapi Klub Logika Jari secara tidak resmi dianggap telah memberikan "argumen penutup yang paling berkesan dan bersih" dalam sejarah Debat Gestur Agung. Poltak Penggaris, sang pendatang baru, secara tidak sengaja menjadi legenda lokal—bukan karena kecerdasan gesturalnya, tetapi karena kemampuannya memanggil badai sabun dengan isyarat kepiting. Kota Amplas Halus, untuk sementara waktu, menjadi Kota Amplas Berbusa. Dan Poltak? Ia mulai bertanya-tanya apakah lowongan "ahli poles" itu mungkin tidak terlalu buruk. Setidaknya, mesin amplas tidak cenderung memicu sistem pembersihan kota.
+
+---
+**Illustration:** "An Indonesian man (Poltak) standing center stage in a grand, slightly damp hall filled knee-high with soap suds. He is frozen mid-gesture in the absurdly complex 'Confused Boiled Crab Signal' (arms bent awkwardly, fingers splayed weirdly, slight shoulder shrug). Around him, formally dressed debate participants (some in sand-colored outfits, others in smoky grey robes) look utterly bewildered and covered in foam. Behind the stage, a large window is shattered, and a giant robotic cleaning arm is visible outside, still spraying foam into the hall. The overall atmosphere is chaotic yet strangely quiet and soapy."

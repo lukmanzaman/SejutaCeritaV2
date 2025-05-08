@@ -1,0 +1,42 @@
+# Elegi Elektrik Penghuni Akuarium
+
+## Sebuah Terapi yang Meragukan dan Penghuni Berlendir
+
+Agnes menatap buku mewarnai di tangannya dengan skeptisisme yang biasanya ia simpan untuk politisi yang berjanji menurunkan harga bawang atau ramalan cuaca yang menjanjikan cerah saat langit sudah berwarna abu-abu seperti kaus kaki lama. Buku itu berjudul "Kehidupan Bawah Air yang Tenang: Warnai Stres Anda Pergi", yang menurut Agnes adalah judul paling ironis kedua setelah buku diet berjudul "Makan Kue Sepuasnya dan Tetap Langsing". Di sebelahnya tergeletak satu set pensil warna baru yang mengilap, dikemas dalam kotak bertuliskan "Spektrum Pelangi: Pigmen Bio-Luminen Alami untuk Ketenangan Jiwa". Kedengarannya seperti sesuatu yang akan dijual di toko kristal penyembuh yang juga menawarkan jasa pembacaan aura alpaka.
+
+Di sudut ruang tamu, dalam sebuah tangki kaca yang cukup besar untuk menampung ego seorang bintang film kelas B, hiduplah Sid. Sid adalah seekor ikan sidat. Bukan jenis ikan yang akan Anda pamerkan di pesta makan malam; ia lebih mirip kaus kaki basah yang secara tidak sengaja mengembangkan tulang belakang dan sepasang mata manik-manik yang penuh penilaian diam-diam. Sid menghabiskan hari-harinya meliuk-liuk di antara tanaman plastik dan reruntuhan kastil mini, merenungkan makna keberadaan dalam batas-batas kaca empat sisi, sebuah dilema filosofis yang mungkin hanya bisa dipahami oleh narapidana dan ikan akuarium.
+
+Sementara itu, di seberang jalan, Pak Joko sedang melakukan ritual paginya: mengamati dunia melalui celah gorden jendelanya. Pak Joko memiliki keyakinan teguh bahwa dunia ini penuh konspirasi, mulai dari pemerintah yang menyemprotkan zat penenang lewat knalpot motor hingga kucing tetangga yang sebenarnya adalah agen rahasia yang menyamar. Aktivitas Agnes, tetangga barunya yang agak eksentrik, selalu menjadi sumber spekulasi menarik baginya.
+
+## Saat Pensil Bertemu Kertas dan Ikan Bertemu Kegilaan
+
+Agnes memutuskan untuk memulai terapinya. Dengan helaan napas panjang yang menyiratkan keraguan mendalam, ia membuka buku mewarnai itu tepat di halaman bergambar seekor ikan sidat yang sedang tersenyum—senyuman yang menurut Agnes tampak dipaksakan, seolah sidat itu baru saja diberitahu bahwa pajak properti naik. Ia memilih pensil warna hijau lumut dari set "Spektrum Pelangi" dan mulai mengisi sisik-sisik sidat kertas itu.
+
+Di dalam akuarium, Sid sedang dalam proses meditasi mendalam tentang kualitas pelet ikan terbaru ketika sesuatu yang aneh terjadi. Dinding kacanya mulai berdenyut dengan cahaya hijau lembut yang tidak biasa. Rasanya seperti... disko. Tapi disko yang sangat personal dan hanya untuk ikan sidat. Sid, yang biasanya bergerak dengan keanggunan seekor sosis rebus yang mencoba melarikan diri, tiba-tiba mulai melakukan serangkaian gerakan yang bisa digambarkan sebagai perpaduan antara balet air dan kejang-kejang. Ia berputar, meliuk, dan sesekali menempelkan wajahnya ke kaca, tepat di arah Agnes dan buku mewarnainya, seolah mencoba mengatakan, "Lagi! Lebih banyak hijau!"
+
+Agnes berhenti mewarnai, alisnya terangkat. "Sid? Kamu baik-baik saja?" tanyanya pada ikan itu, merasa sedikit bodoh karena berbicara pada makhluk yang kapasitas otaknya mungkin lebih kecil dari kacang polong. Sid hanya merespons dengan putaran yang lebih antusias. Agnes mengangkat bahu dan mencoba warna biru langit. Tidak ada reaksi. Kuning kenari? Sid tetap tenang. Tapi begitu ia kembali ke hijau lumut, pesta dansa dimulai lagi. "Aneh," gumam Agnes. "Mungkin buku ini benar-benar punya semacam... energi?" Ia mencibir pada dirinya sendiri.
+
+Di seberang jalan, mata Pak Joko membelalak. Dari sudut pandangnya, Agnes tampak sedang melakukan semacam ritual sinkronisasi dengan ikan sidatnya menggunakan buku bergambar aneh. Gerakan sidat yang tidak menentu itu jelas merupakan respons terhadap 'mantra' yang digoreskan Agnes di buku. "Sudah kuduga!" bisik Pak Joko pada pot kaktusnya, satu-satunya makhluk di rumahnya yang ia anggap cukup dapat dipercaya untuk berbagi rahasia. "Dia sedang membangkitkan kekuatan sidat kuno! Mungkin untuk mengendalikan pasokan air bersih kota!" Teorinya berkembang lebih cepat daripada jamur di musim hujan.
+
+## Teori Konspirasi, Pigmen Bercahaya, dan Realitas yang Mengecewakan
+
+Hari-hari berikutnya mengikuti pola yang sama. Setiap kali Agnes mencoba 'terapi mewarnai'-nya (yang kini lebih terasa seperti eksperimen sains gila), terutama dengan pensil warna hijau, biru laut, dan ungu terong dari set "Spektrum Pelangi", Sid akan berubah menjadi penari utama dalam produksi musikal bawah air pribadinya. Agnes mulai bertanya-tanya apakah ia secara tidak sengaja telah membeli buku mewarnai terkutuk atau pensil warna ajaib. Mungkin keduanya.
+
+Pak Joko, di sisi lain, semakin yakin dengan teorinya. Ia mulai mencatat jadwal 'ritual' Agnes, mencocokkannya dengan fluktuasi kecil pada tekanan air di kerannya (yang sebenarnya disebabkan oleh kebiasaan putranya mandi sangat lama). Ia bahkan mencoba menghubungi saluran bantuan paranormal di TV kabel, tetapi hanya berakhir berbicara dengan operator yang mencoba menjualnya paket internet lebih cepat. "Mereka bagian dari konspirasi ini juga!" geram Pak Joko.
+
+Puncaknya terjadi pada suatu sore yang mendung. Agnes sedang asyik mewarnai latar belakang halaman sidat dengan warna hijau zamrud ketika ia tanpa sengaja menyenggol kotak pensil warnanya. Pensil-pensil itu berjatuhan ke lantai seperti mikado berwarna-warni. Saat membungkuk untuk mengambilnya, matanya menangkap tulisan kecil di bagian bawah kotak, dicetak dengan huruf yang hampir tidak terlihat: *"Peringatan: Pigmen Bio-Luminen Alami dapat memancarkan frekuensi cahaya subtil di bawah pencahayaan tertentu. Beberapa frekuensi mungkin menyebabkan stimulasi visual tak terduga pada hewan akuatik tertentu yang memiliki fotoreseptor sensitif. Atau mungkin juga tidak. Sains itu rumit. Jauhkan dari jangkauan logika."*
+
+Agnes terdiam. Ia melihat ke arah pensil hijau zamrud di tangannya, lalu ke buku mewarnai, lalu ke akuarium tempat Sid sedang melakukan gerakan yang menyerupai upaya ikan sidat meniru helikopter. Cahaya dari lampu meja memantul dari halaman buku yang berwarna cerah, langsung ke arah akuarium. Bukan sihir. Bukan energi mistis. Hanya... pigmen pensil warna murahan yang bereaksi aneh terhadap cahaya dan membuat ikan sidatnya bertingkah seperti sedang audisi untuk kontes dansa interspesies. Realitas, seperti biasa, jauh lebih membosankan dan sedikit lebih konyol daripada fantasi.
+
+## Akhir dari Sebuah Era Disko Akuatik
+
+Dengan pemahaman baru yang agak mengecewakan ini, Agnes menyimpan pensil warna "Spektrum Pelangi" itu ke dalam laci—laci yang sama tempat ia menyimpan tagihan kartu kredit dan resolusi Tahun Baru yang gagal. Ia memutuskan terapi stres terbaik mungkin kembali ke metode lama yang teruji: sebatang cokelat hitam ukuran besar dan mengeluh tentang harga bahan bakar.
+
+Sid, yang tiba-tiba kehilangan sumber stimulasi cahayanya, berhenti menari. Ia melayang diam di tengah akuarium, tampak sedikit bingung dan mungkin sedikit kecewa. Pesta telah berakhir. Kembali ke perenungan tentang pelet ikan.
+
+Di seberang jalan, Pak Joko menghela napas lega saat melihat Agnes menutup buku mewarnainya dan menyimpannya. "Ritual selesai," catatnya dalam buku catatan kecilnya yang penuh coretan paranoid. "Ancaman sidat kuno untuk sementara berhasil diredam. Tapi aku akan tetap waspada." Ia merasa telah menyelamatkan kota dari bencana yang tak terkatakan, sebuah prestasi heroik yang hanya diketahui oleh dirinya dan kaktusnya. Malam itu, ia mulai menulis draf pertama untuk postingan blog anonimnya: "Waspada! Tetangga Anda Mungkin Seorang Penyihir Ikan!"
+
+Agnes meletakkan buku mewarnai "Kehidupan Bawah Air yang Tenang" di rak buku, tepat di samping "Memasak Lezat dengan Hasil Laut Dalam". Sid menatap kedua buku itu dari dalam akuariumnya, mungkin bertanya-tanya apakah takdirnya adalah menjadi penari disko atau hidangan utama. Misteri kehidupan di dalam kotak kaca memang tak ada habisnya.
+
+---
+**Illustration:** "An eel in a fish tank performing an exaggerated disco dance under a soft green glow originating from a coloring book page being colored by a perplexed woman sitting nearby. Outside the window, a nosy neighbor peers through binoculars with a look of conspiracy-fueled terror on his face. The style should be whimsical and slightly absurd, capturing the mundane setting clashing with the bizarre events."

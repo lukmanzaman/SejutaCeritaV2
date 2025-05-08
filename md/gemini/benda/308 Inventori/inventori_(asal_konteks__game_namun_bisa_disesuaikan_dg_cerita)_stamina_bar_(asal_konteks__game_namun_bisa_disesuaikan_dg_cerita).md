@@ -1,0 +1,42 @@
+# Nasib Sial Penimbun Barang dan Pelari Maraton Amatir
+
+## Kantong yang Lebih Dalam dari Sumur Tetangga Sebelah
+
+Agus bukan orang jahat. Dia hanya… penuh. Bukan dalam artian filosofis atau spiritual, tetapi secara harfiah. Saku celananya, tas kerjanya, bahkan lipatan-lipatan tak terduga di kemejanya, memiliki kapasitas penyimpanan yang menentang hukum fisika dan kesopanan umum. Jika Anda bertanya padanya di mana dia menyimpan sesuatu, dia akan menjawab dengan yakin, "Ada di sini," sambil menepuk area umum tubuhnya, sebelum menghabiskan dua puluh menit berikutnya mengeluarkan tiga kaos kaki kiri berwarna belang, sebuah patung flamingo taman berukuran saku (yang entah bagaimana masih berlumuran tanah), cetakan biru untuk bangunan yang tidak pernah dibangun, setengah bungkus biskuit jahe yang sudah melempem, dan akhirnya, bukan barang yang Anda tanyakan.
+
+Fenomena ini dimulai secara halus. Awalnya hanya kunci yang sering tertukar dengan pembuka botol. Lalu dompet yang butuh usaha ekstra untuk dikeluarkan dari saku yang sama yang kemarin hanya muat sebungkus permen karet. Puncaknya adalah ketika dia berhasil mengeluarkan payung golf ukuran penuh dari saku belakang celana pendeknya saat piknik perusahaan, sebuah kejadian yang membuatnya dijuluki "Agus si Penyihir Saku" oleh rekan-rekannya, sebuah gelar yang lebih membingungkan daripada membanggakan. Masalah utamanya bukanlah kapasitas penyimpanan yang tak terbatas, melainkan sistem pengarsipan yang non-eksisten dan sifat pelupanya yang legendaris. Baginya, "inventori" bukanlah tempat penyimpanan, melainkan lubang hitam pribadi tempat barang-barang masuk dan jarang terlihat lagi, kecuali pada saat-saat paling tidak tepat. Dia pernah mencoba membuat daftar barang bawaannya, tetapi menyerah setelah item ke-74 adalah "gumpalan debu yang mencurigakan mirip wajah pamannya".
+
+## Bar Hijau Penanda Kiamat Pribadi
+
+Di sisi lain kota, atau mungkin hanya di seberang jalan tempat Agus sekarang sedang merutuki nasib, hiduplah Budi. Budi adalah seorang instruktur kebugaran yang hidupnya berubah selamanya setelah insiden aneh melibatkan treadmill yang disetel ke kecepatan "terbang ke bulan" dan sebotol minuman energi rasa "kejutan listrik tropis" yang jelas sudah melewati tanggal terbaiknya (dan mungkin tanggal terburuknya juga). Sejak saat itu, Budi dikaruniai—atau dikutuk—kemampuan untuk melihat bar hijau bercahaya melayang di atas kepala setiap makhluk hidup, termasuk kucing tetangga yang tampak mencurigakan.
+
+Bar ini, yang dengan enggan dia sebut "Stamina Bar", secara akurat merefleksikan tingkat energi fisik dan, yang lebih mengganggu, energi mental seseorang. Budi bisa melihat bar tetangganya anjlok setelah sesi gosip pagi, atau bar bosnya berkedip merah berbahaya setiap kali mendekati tenggat waktu. Masalahnya, pengetahuan ini tidak membuatnya lebih bijaksana; itu membuatnya menjadi gumpalan kecemasan berjalan. Dia terus-menerus memantau barnya sendiri, panik setiap kali turun sepersekian milimeter setelah mengikat tali sepatu atau berpikir terlalu keras tentang arti kehidupan (yang segera dia hentikan karena barnya langsung anjlok). Dia mencoba menjelaskan ini kepada terapisnya, yang dengan lembut menyarankan lebih banyak serat dalam dietnya dan mungkin mengurangi kafein, yang mana barnya langsung turun lagi karena frustrasi.
+
+## Pertemuan Dua Keabsurdan di Persimpangan Takdir (dan Macet)
+
+Takdir, dalam kebijaksanaannya yang sering kali membingungkan dan agak kejam, memutuskan bahwa Agus dan Budi harus bertemu. Pertemuan itu terjadi di tengah persimpangan paling padat di kota, tepat saat jam pulang kerja, ketika mobil Agus, sebuah sedan tua yang lebih banyak ditenagai oleh harapan daripada bensin, memutuskan untuk batuk terakhirnya dan mati total. Tentu saja, ini adalah saat Agus menyadari kunci kontak mobilnya entah bagaimana telah berpindah dari lubang kunci ke kedalaman tak terduga dari "inventori"-nya.
+
+Sementara Agus memulai ritual paniknya—merogoh-rogoh saku, tas, dan lipatan baju dengan kecepatan yang mengkhawatirkan, mengeluarkan rentetan barang yang semakin absurd (termasuk, entah kenapa, sebuah bola bowling mini dan manual instruksi untuk mesin faks tahun 1992)—Budi terjebak di mobil tepat di belakangnya. Dan yang dilihat Budi bukanlah sekadar kemacetan biasa. Dia melihat Stamina Bar Agus yang tadinya berwarna hijau sehat, kini menurun drastis seperti air terjun, berkedip-kedip dengan warna oranye yang mengancam. Lebih buruk lagi, bar *miliknya sendiri* juga mulai turun karena stres melihat bar Agus turun, menciptakan lingkaran setan kecemasan berbasis bar hijau.
+
+"Tenang, Pak!" teriak Budi dari jendela mobilnya, mengabaikan klakson yang membahana di sekeliling mereka. "Tarik napas dalam-dalam! Visualisasikan energi positif! Mungkin coba lakukan beberapa *jumping jacks* ringan?"
+
+Agus, yang saat itu sedang berjuang mengeluarkan sesuatu yang terasa seperti sangkar burung kecil dari balik kerah bajunya, menoleh dengan tatapan kosong. "Jumping jacks? Saya sedang mencari kunci mobil, bukan medali Olimpiade!"
+
+"Tapi bar Anda! Bar Anda anjlok!" seru Budi, menunjuk-nunjuk dengan panik ke udara di atas kepala Agus, membuat pengemudi lain berasumsi dia sedang melihat UFO atau kehilangan akal sehatnya, atau keduanya.
+
+"Bar apa? Bar terdekat masih tiga blok dari sini, dan saya tidak punya waktu untuk minum!" balas Agus, kini berhasil mengeluarkan bukan sangkar burung, melainkan topi sombrero mini yang biasa dipakai untuk pesta.
+
+Di tengah kekacauan itu, saat Agus tanpa sengaja menjatuhkan koleksi tutup botol langka miliknya ke jalan dan Budi hampir hiperventilasi melihat barnya sendiri kini berwarna kuning pucat, sesuatu yang aneh terjadi. Sebuah barang kecil, berkilau, terlempar dari saku Agus saat dia membungkuk untuk memunguti tutup botolnya. Itu bukan kunci mobil. Itu adalah sendok garpu lipat serbaguna yang dia beli dari saluran belanja TV jam 3 pagi bertahun-tahun lalu dan benar-benar lupa pernah memilikinya.
+
+Entah karena putus asa atau ilham mendadak yang sering datang pada orang-orang yang inventorinya menyerupai toko barang antik yang meledak, Agus mengambil sendok garpu itu. Dia melihat lubang kunci kontak mobilnya yang kosong, lalu ke ujung garpu lipat yang tampak kokoh. Sebuah ide gila, jenis ide yang hanya bisa muncul ketika Stamina Bar Anda berkedip merah dan satu-satunya barang yang bisa Anda temukan adalah alat makan lipat, terbentuk di benaknya.
+
+Sementara Budi bergumam tentang pentingnya hidrasi dan keseimbangan elektrolit, Agus memasukkan ujung garpu ke lubang kunci kontak. Dia memutarnya dengan hati-hati, setengah berharap alarm mobil akan berbunyi atau garpu itu akan patah. Sebaliknya, terdengar bunyi *klik* yang memuaskan, diikuti oleh deru mesin mobil yang enggan namun hidup kembali.
+
+Agus menatap garpu di tangannya, lalu ke Budi yang kini matanya terbelalak (Stamina Bar Agus tiba-tiba melonjak kembali ke hijau stabil, sebuah fenomena yang membuat Budi semakin bingung).
+
+"Lihat?" kata Agus, menyeringai lebar, seolah menghidupkan mobil dengan garpu adalah hal paling normal di dunia. "Sudah kubilang ada di sini." Dia dengan santai melemparkan garpu itu kembali ke salah satu sakunya, di mana ia segera menghilang di antara barang-barang lainnya, mungkin untuk tidak pernah terlihat lagi sampai dibutuhkan untuk membuka kaleng sarden atau memperbaiki satelit yang rusak.
+
+Budi hanya bisa terdiam, Stamina Bar-nya perlahan kembali normal, mencoba memproses logika absurd dari kejadian barusan. Mungkin, pikirnya, ada energi tersembunyi dalam ketidakteraturan. Atau mungkin, dunia memang tempat yang jauh lebih aneh daripada yang bisa ditunjukkan oleh bar hijau mana pun. Yang pasti, dia memutuskan untuk berjalan kaki pulang hari itu. Stamina barnya mungkin tidak setuju, tapi kewarasannya menuntut hal itu.
+
+---
+**Illustration:** "A middle-aged man, Agus, frantically pulling a ridiculous assortment of items (a miniature sombrero, a rubber chicken, three mismatched socks) from a seemingly normal trouser pocket, while another man, Budi, points in panic at a glowing green health bar hovering above Agus's head. They are stuck in a traffic jam, with other drivers peering out with bewildered expressions. The scene is bright, chaotic, and slightly surreal."

@@ -1,0 +1,46 @@
+# Ode Sumbang Buih Sabun
+
+## Perihal Keteraturan dan Hilangnya Benda Keramat Berpori
+
+Barnaby Flutterwing adalah pria yang hidupnya diatur oleh presisi sebuah jam atom Swiss yang kebetulan tertanam di dinding apartemennya (warisan dari paman buyutnya yang seorang pembuat jam eksentrik sekaligus kolektor lumut). Setiap pagi, pada pukul 06:17, Barnaby akan menyeduh teh Earl Grey dengan suhu air tepat 88.7 derajat Celsius. Pada pukul 07:03, ia akan mulai mengurutkan koleksi perangko berdasarkan spektrum warna cahaya tampak, dimulai dari infra merah (meskipun secara teknis tidak tampak, tapi Barnaby bersikeras itu penting untuk kelengkapan). Rutinitasnya adalah benteng pertahanan terhadap kekacauan dunia luar, sebuah simfoni keteraturan di tengah orkestra kehidupan yang seringkali fals.
+
+Namun, pada suatu Selasa pagi yang seharusnya berjalan seperti selasa-selasa lainnya (dengan presisi deviasi 0.002%), benteng itu runtuh. Objek vital dalam ritual pembersihan piring pasca-sarapannya—sebuah Spons Cuci Piring Edisi Terbatas "Gremplong Glow"—lenyap dari tempatnya yang sakral di samping wastafel. Ini bukan spons biasa. Spons ini, menurut legenda urban yang beredar di kota Gremplong (kota yang terkenal karena dua hal: tingkat kelembaban udaranya yang mampu membuat roti tawar menjadi bubur dalam 12 menit dan pabrik spons satu-satunya), memiliki kemampuan mistis. Dibuat dari serat lumut *Muscus Aurelius* yang hanya tumbuh di dinding Gua Gremplong yang paling lembap dan gelap, spons ini diklaim bukan hanya mampu mengangkat noda membandel, tapi juga, konon katanya, beban moral penggunanya. Barnaby tidak terlalu percaya bagian beban moral, tapi ia sangat menghargai kemampuannya mengangkat sisa saus tomat dari piring porselen kesayangannya tanpa meninggalkan goresan mikroskopis sekalipun. Dan spons itu *bercahaya* redup dalam gelap. Sungguh properti yang sangat berguna saat mencuci piring di tengah malam buta akibat pemadaman listrik bergilir jadwal Gremplong yang legendaris tak terduganya.
+
+Kepanikan mulai merayapi Barnaby seperti lumut di dinding gua. Dunianya yang tertata rapi kini memiliki lubang menganga berbentuk spons. Siapa yang berani mengambilnya? Tukang ledeng yang kemarin datang memperbaiki keran bocor? Pak Bejo, tetangga sebelah yang selalu meminjam gula tanpa pernah mengembalikan? Atau mungkin ini adalah ulah konspirasi tingkat tinggi yang melibatkan Illuminati cabang Gremplong yang ingin menguasai teknologi spons bercahaya?
+
+## Jejak Buih Menuju Sarang Nada Sumbang
+
+Dengan hati berdebar sekencang drum solo band heavy metal lokal Gremplong (yang ironisnya bernama "Simfoni Senyap"), Barnaby memulai investigasinya. Satu-satunya petunjuk adalah jejak samar buih sabun berwarna keemasan (ciri khas "Gremplong Glow") yang mengarah keluar pintu apartemennya, menuruni tangga darurat (yang jarang digunakan kecuali saat lift satu-satunya di gedung itu mogok, yang terjadi hampir setiap Rabu ketiga setiap bulan), dan berakhir di depan sebuah bangunan mencolok dengan lampu neon berkedip-kedip yang membentuk tulisan: "SUARA EMAS GREMPLONG - Karaoke & Pusat Keajaiban Vokal".
+
+Barnaby ragu. Tempat ini adalah antitesis dari segala yang ia junjung tinggi. Tempat yang bising, penuh orang-orang yang mengekspresikan diri dengan volume maksimal tanpa memedulikan akurasi nada, dan yang paling parah, lantainya lengket karena tumpahan minuman bersoda. Namun, jejak buih itu tak mungkin salah. Dengan menguatkan hati (dan memastikan dompet serta kunci apartemennya aman di saku terdalam), ia mendorong pintu masuk yang dihiasi gambar mikrofon emas raksasa yang tampak sedikit penyok.
+
+Interior "Suara Emas Gremplong" persis seperti yang dibayangkan Barnaby, hanya saja sepuluh kali lebih berkilauan dan dua puluh kali lebih bising. Bola disko memantulkan cahaya ke dinding berlapis beludru merah marun, sementara dari sebuah panggung kecil di sudut ruangan terdengar suara seseorang menyanyikan lagu cinta populer dengan nada yang lebih mirip suara kucing terjepit pintu. Di belakang bar yang penuh botol-botol sirup aneka warna, berdiri seorang wanita dengan rambut ditata menjulang tinggi seperti sarang burung merak dan gaun berpayet yang memantulkan cahaya lebih dahsyat dari bola disko itu sendiri. Dialah Madame Esmeralda (nama asli tidak diketahui, tapi rumor mengatakan ada hubungannya dengan pajak), pemilik dan ratu tak terbantahkan di kerajaan karaoke ini.
+
+Dan di atas sebuah pilar beludru di samping panggung, diterangi sorot lampu khusus, tergeletaklah hadiah utama kontes karaoke malam itu: Spons Cuci Piring "Gremplong Glow" milik Barnaby.
+
+## Teori Akustik Spons dan Dilema Sang Pustakawan
+
+"Ah, kau pasti mengagumi artefak agung itu!" seru Madame Esmeralda ketika melihat tatapan Barnaby terpaku pada sponsnya. Suaranya menggelegar, mampu menyaingi sistem suara karaoke itu sendiri. "Itu bukan sekadar alat pembersih dapur, Tuan. Itu adalah Kunci Nada Universal Gremplong!"
+
+Barnaby mengerjap. "Kunci... Nada... Universal?"
+
+"Tepat sekali!" Madame Esmeralda mendekat, aroma parfum melati bercampur bau asap rokok menyergap indra penciuman Barnaby. "Serat lumut *Muscus Aurelius* di dalamnya, kau tahu, memiliki struktur selular heksagonal yang unik. Struktur ini, jika terkena gelombang suara pada frekuensi tertentu—terutama frekuensi suara manusia yang sedang berusaha keras mencapai nada tinggi—akan beresonansi! Ia menyerap nada-nada sumbang dan memperkuat harmonik yang benar! Singkatnya," ia membungkuk seolah membisikkan rahasia negara, "spons itu bisa membuat penyanyi paling payah sekalipun terdengar... lumayan."
+
+Barnaby tertegun. Ini penjelasan yang paling tidak masuk akal namun, dalam konteks Gremplong, terdengar sangat mungkin. Ia teringat artikel ilmiah amatir yang pernah ia arsipkan di perpustakaan tentang sifat bio-akustik lumut Gua Gremplong (artikel itu ditulis oleh paman buyutnya yang pembuat jam, tentu saja). Mungkin ada benarnya? Ini menjelaskan mengapa spons itu begitu didambakan di dunia karaoke Gremplong. Itu adalah jalan pintas menuju kemuliaan vokal (atau setidaknya, menuju tepuk tangan yang tidak terlalu sopan).
+
+"Dan malam ini," lanjut Madame Esmeralda dengan dramatis, menunjuk ke arah spons itu, "keajaiban ini akan menjadi milik juara Kontes Karaoke 'Gema Gremplong'!"
+
+Barnaby dihadapkan pada dilema eksistensial (kata yang ia hindari, tapi kali ini terasa pas). Untuk mendapatkan kembali spons kesayangannya, simbol keteraturan hidupnya, ia harus melakukan sesuatu yang paling tidak teratur: naik ke panggung itu, memegang mikrofon lengket, dan bernyanyi di depan kerumunan orang asing yang kemungkinan besar tuli nada. Pilihannya adalah antara mempertahankan keteraturan batinnya atau mendapatkan kembali objek fisik yang mewakili keteraturan itu. Sebuah paradoks yang cukup untuk membuat algoritma pengurutan perangkonya mengalami *error*.
+
+## Finale Fals yang Tak Terduga
+
+Setelah pergulatan batin yang sengit (diiringi latar belakang suara peserta lain yang menyanyikan lagu dangdut koplo dengan aransemen rock progresif), Barnaby membuat keputusan. Ia tidak akan bernyanyi. Itu terlalu melanggar prinsip. Sebaliknya, ia akan menggunakan kecerdasannya, pengetahuannya tentang fisika dasar dan kebiasaan buruk pengunjung karaoke.
+
+Tepat ketika peserta terakhir—seorang pria gempal bernama Pak Gembul yang terkenal mampu memecahkan gelas dengan nada tingginya (meskipun bukan karena resonansi, tapi lebih karena getaran murni)—bersiap naik panggung, Barnaby menyelinap ke belakang pilar tempat spons itu dipajang. Ia mengeluarkan senjata rahasianya: sekaleng kecil semir sepatu netral dari sakunya (selalu siap sedia untuk keadaan darurat alas kaki). Dengan gerakan cepat, ia mengoleskan semir itu di lantai sekitar pilar.
+
+Pak Gembul, dengan penuh percaya diri, melangkah menuju panggung, mengambil ancang-ancang untuk nada pembuka yang dahsyat. Namun, sepatunya menginjak area yang baru saja disemir Barnaby. Dengan lengkingan yang kali ini benar-benar memecahkan beberapa gelas di bar, Pak Gembul terpeleset, tangannya secara reflek meraih pilar penyangga spons. Pilar bergoyang, dan "Gremplong Glow" melayang di udara sejenak—bercahaya redup seperti bintang jatuh yang kebingungan—sebelum mendarat dengan empuk tepat di tangan Barnaby yang sudah siap siaga.
+
+Dalam kekacauan yang terjadi kemudian—Madame Esmeralda berteriak, Pak Gembul mengerang, penonton terbelah antara tertawa dan panik—Barnaby Flutterwing menyelinap keluar dari "Suara Emas Gremplong", spons keramatnya kembali dalam genggaman. Ia mungkin telah menyebabkan sedikit kekacauan, tapi setidaknya keteraturan di wastafel dapurnya telah pulih. Dan mungkin, hanya mungkin, sedikit kekacauan sesekali tidak seburuk yang ia kira. Setidaknya, itu memberinya cerita yang jauh lebih menarik daripada mengurutkan perangko berdasarkan spektrum warna.
+
+---
+**Illustration:** "A panicked librarian type, Barnaby Flutterwing, clutching a faintly glowing dish sponge, sneaking away from a chaotic karaoke bar. In the background, a large man has slipped on a comically shiny floor patch near a velvet pillar, a flamboyant woman (Madame Esmeralda) is yelling with a microphone, and disco lights flash erratically. The overall style is quirky and absurd."

@@ -1,0 +1,60 @@
+# Ketika Dinding Memiliki Mata Kecil Berbulu
+
+## Bab Satu Dimana Ambisi dan Bulu Halus Bertemu
+
+Perusahaan rintisan "Dinding Hidup Organik" atau DHO, menempati tiga ruangan sempit di lantai tujuh sebuah gedung perkantoran yang arsitekturnya menyerupai tumpukan kotak sepatu yang kurang bersemangat. Ambisi DHO, seperti namanya, adalah merevolusi dunia dekorasi interior dengan menciptakan wallpaper hidup—panel-panel lumut dan jamur eksotis yang tumbuh secara terkendali, memberikan nuansa hijau nan menenangkan sekaligus menyaring udara. Setidaknya, itulah yang tertulis di brosur mengkilap mereka yang dicetak dengan biaya lebih besar dari anggaran riset mingguan.
+
+Otak di balik operasi—atau setidaknya, orang yang paling sering berteriak—adalah Agnes Periwinkle, CEO. Agnes memiliki keyakinan teguh pada dua hal: kekuatan presentasi PowerPoint yang memukau dan pentingnya skema warna kantor yang kohesif. Dinding kantornya dilapisi wallpaper impor bermotif geometris art deco yang harganya setara dengan gaji setahun seorang ilmuwan junior. Ilmuwan junior itu, dalam kasus ini, adalah Barnaby Flutterwing.
+
+Barnaby adalah individu yang antusiasmenya sering kali melampaui kehati-hatiannya. Dia mencintai sains, terutama biologi molekuler, hampir sama besarnya dengan dia mencintai Reginald, hamster Siria miliknya yang gemuk dan pemalas. Foto Reggie menghiasi setiap permukaan datar di meja lab Barnaby yang berantakan, sering kali terjepit di antara tabung reaksi dan cawan petri.
+
+Hari itu, tekanan dari Agnes terasa lebih berat dari biasanya. Investor potensial akan datang minggu depan, dan "wallpaper hidup" DHO sejauh ini lebih mirip "bercak lembap menyedihkan". Agnes menginginkan hasil, sesuatu yang bisa *dilihat*. "Barnaby," katanya dengan nada setajam sudut lancip di wallpaper mahalnya, "Saya tidak peduli bagaimana caranya. Buat sesuatu tumbuh di dinding itu. Sesuatu yang hijau. Sesuatu yang... mengesankan." Dia menunjuk ke panel uji coba yang lebih mirip roti tawar berjamur daripada revolusi dekoratif. "Dan bersihkan bulu-bulu itu dari mejamu. Ini laboratorium, bukan toko hewan peliharaan."
+
+Di bawah tekanan, Barnaby memutuskan untuk mengambil jalan pintas. Dia mengeluarkan botol kecil berisi cairan berpendar ungu yang dia sebut "Akselerator Pertumbuhan Bio-Genetik Omega-7". Ini adalah ramuan eksperimentalnya sendiri, belum teruji, dan kemungkinan besar melanggar setidaknya selusin peraturan keselamatan laboratorium. Sambil menggumamkan doa kepada dewa-dewa mikologi, dia menyiapkan sampel lumut *Hypnum cupressiforme* yang paling menjanjikan. Saat itulah bencana kecil terjadi. Sambil meraih pipet, sikunya menyenggol bingkai foto Reggie. Beberapa helai bulu halus berwarna emas melayang turun, mendarat dengan anggun tepat di atas kultur lumut, tepat sebelum Barnaby menuangkan cairan ungu berpendar itu. Dia tidak menyadarinya. Dia terlalu fokus membayangkan pujian Agnes dan, mungkin, bonus kecil untuk membeli roda lari baru untuk Reggie.
+
+Satu lagi detail minor tentang kantor DHO adalah sistem ventilasinya. Dirancang oleh seorang insinyur yang tampaknya terinspirasi oleh sarang semut yang terlalu rumit, saluran-saluran udaranya berkelok-kelok di balik dinding seperti usus logam raksasa, menghubungkan setiap ruangan dengan cara yang efisien namun agak misterius. Tak seorang pun benar-benar tahu ke mana semua salurannya mengarah.
+
+## Bab Dua Dimana Dinding Mulai Berkedip dan Biskuit Menghilang
+
+Beberapa hari berlalu. Lumut di panel uji coba tetap terlihat menyedihkan, bahkan mungkin lebih menyedihkan dari sebelumnya, seolah-olah cairan ungu itu malah membuatnya depresi. Namun, hal-hal aneh mulai terjadi. Pertama, suara-suara. Cicitan samar dan garukan lembut terdengar dari balik dinding, terutama di dekat saluran ventilasi. Barnaby menganggapnya tikus biasa, meskipun gedung itu terkenal bebas hama berkat program pembasmian agresif yang melibatkan semprotan berbau lemon dan banyak teriakan.
+
+Kemudian, makanan mulai menghilang dari dapur kecil kantor. Sebungkus biskuit jahe favorit Agnes lenyap tanpa jejak. Setengah batang keju cheddar ditemukan dengan bekas gigitan kecil yang rapi. Pak Suryo, petugas kebersihan paruh baya yang filosofi hidupnya adalah mengeluh tentang entropi universal yang termanifestasi sebagai debu dan sampah kantor, mulai menggerutu lebih keras dari biasanya. "Ada yang aneh, Mas Barnaby," katanya sambil menyapu sesuatu yang tak terlihat di sudut. "Kotoran kecil-kecil. Seperti... ah, sudahlah. Pasti imajinasi saya."
+
+Puncak keanehan terjadi ketika Agnes, saat sedang mengagumi wallpapernya sendiri (kegiatan rutin sore hari), melihat sesuatu yang ganjil. Salah satu pola segi enam emas di dinding tampak... berdenyut. Dia mendekat, menyipitkan mata. Itu bukan denyutan. Itu adalah sepasang mata hitam kecil yang balas menatapnya sebelum menghilang ke dalam celah ventilasi terdekat. Agnes menjerit, yakin bahwa stres akhirnya merusak kewarasannya atau, lebih buruk lagi, wallpaper mahalnya diserang serangga mutan.
+
+Barnaby, setelah mendengar jeritan Agnes dan keluhan Pak Suryo, mulai menghubungkan titik-titik. Suara cicitan. Makanan hilang. Bulu Reggie. Cairan ungu. Oh tidak. Dia bergegas ke mejanya, memeriksa kandang Reggie. Hamster itu tidur nyenyak, sama sekali tidak menyadari kekacauan genetik yang mungkin telah dilepaskannya ke dunia. Barnaby memeriksa sampel lumut yang gagal. Di bawah mikroskop, dia tidak melihat spora lumut, melainkan sel-sel yang berkembang biak dengan kecepatan mengkhawatirkan, dan tampak sangat, sangat mirip sel hamster.
+
+Dia telah mengkloning Reggie. Bukan hanya satu, tapi tampaknya lusinan, mungkin ratusan, miniatur Reggie yang kini berkeliaran di sistem ventilasi kantor, menggunakan wallpaper Agnes sebagai kamuflase. Kepanikan dingin menjalari Barnaby. Bagaimana dia akan menjelaskan ini pada Agnes? "Maaf, Bu, wallpaper hidup kita gagal, tapi sebagai gantinya saya tidak sengaja menciptakan populasi hamster kerdil yang hidup di balik dinding Anda?" Kedengarannya tidak bagus untuk prospek karirnya.
+
+Dia memutuskan untuk mengatasi masalah ini sendiri, secara diam-diam. Berbekal jaring kupu-kupu kecil dan sepotong keju sebagai umpan, dia mulai berpatroli di lorong-lorong kantor pada malam hari, mencoba menangkap para penyusup berbulu itu. Usahanya sia-sia. Klon-klon Reggie, meskipun kecil, ternyata gesit dan cerdas, selalu selangkah lebih maju, menghilang ke dalam lubang ventilasi setiap kali dia mendekat.
+
+## Bab Tiga Dimana Investor Disambut oleh Karpet Berbulu yang Bergerak
+
+Hari presentasi investor tiba. Ruang rapat kecil DHO telah disiapkan dengan cermat. Agnes mondar-mandir, merapikan lipatan tak kasat mata di blazernya dan memastikan proyektor menampilkan slide pertama yang bertuliskan "DHO: Menghijaukan Masa Depan Interior Anda". Barnaby berdiri di sudut, berkeringat dingin, sesekali melirik ke arah kisi-kisi ventilasi dengan gugup. Pak Suryo baru saja selesai mengepel lantai, meninggalkan aroma lemon samar yang bersaing dengan bau samar... hamster.
+
+Dua investor, Tuan Sterling yang berperut buncit dan Nyonya Argent yang berwajah masam, tiba tepat waktu. Mereka duduk, tampak tidak terkesan oleh ruangan yang sempit itu. Agnes memulai presentasinya dengan senyum kaku. "Selamat datang di DHO," mulainya, "tempat kami mendefinisikan ulang hubungan antara alam dan ruang hidup..."
+
+Saat itulah terjadi. Dari kisi-kisi ventilasi di langit-langit, seekor hamster mini turun menggunakan kabel proyektor seperti tali. Lalu satu lagi. Dan satu lagi. Dalam hitungan detik, aliran hamster kloning berwarna emas mengalir keluar dari setiap lubang ventilasi di ruangan itu. Mereka tidak lagi mini; tampaknya Akselerator Pertumbuhan Bio-Genetik Omega-7 juga mempercepat siklus hidup mereka. Mereka sekarang seukuran tikus kecil.
+
+Puluhan, mungkin seratus, hamster berlarian di dinding, membuat wallpaper Agnes yang mahal terlihat seperti permadani hidup yang bergelombang. Mereka memanjat kaki meja, berlarian di atas laptop investor, dan mengerumuni piring berisi kue kering yang disiapkan untuk pertemuan itu. Seekor hamster yang sangat berani melompat ke kepala Tuan Sterling yang botak, menggunakannya sebagai pijakan sebelum melompat ke tirai.
+
+Nyonya Argent menjerit. Tuan Sterling tersedak kuenya. Agnes berdiri membeku, wajahnya pucat pasi, senyum kakunya runtuh.
+
+Barnaby, didorong oleh kepanikan murni, melangkah maju. "Ini... ini adalah... eh... Hiasan Dinding Interaktif!" serunya, suaranya bergetar. "Prototipe terbaru kami! Benar-benar organik, berkelanjutan, dan... memberikan umpan balik taktil!" Dia menunjuk ke arah hamster yang sedang menggerogoti sudut tas Nyonya Argent. "Lihat betapa dinamisnya!"
+
+Ada keheningan sesaat, hanya dipecahkan oleh suara cicitan dan gerogotan. Lalu, Tuan Sterling, setelah berhasil mengeluarkan remah kue dari tenggorokannya dan menyingkirkan hamster dari kepalanya, mulai tertawa terbahak-bahak. "Interaktif, katamu?" dia terengah-engah. "Astaga, ini hal paling absurd yang pernah kulihat! Aku suka!"
+
+Nyonya Argent menatapnya tak percaya, lalu ke arah Agnes yang masih membeku, lalu ke arah Barnaby yang tampak seperti ingin menghilang ke dalam karpet (yang kini juga sebagian besar tertutup hamster). Anehnya, ekspresi masamnya sedikit melunak. "Yah," katanya perlahan, "Setidaknya ini tidak membosankan."
+
+## Bab Empat Dimana Masa Depan Menjadi Sangat Berbulu
+
+Para investor tidak kabur. Sebaliknya, setelah kekacauan mereda (dengan bantuan Pak Suryo dan sapunya yang terpercaya, yang digunakan lebih untuk menggiring daripada memukul), mereka justru menandatangani cek investasi yang cukup besar. Rupanya, pasar untuk "Hiasan Dinding Interaktif Berbulu" adalah ceruk yang belum dimanfaatkan dan sangat aneh, yang menarik bagi selera eksentrik mereka.
+
+Dinding Hidup Organik segera berganti nama menjadi "Reggie's Walls Inc.". Misi mereka bergeser dari lumut yang tenang menjadi hamster yang hiperaktif. Barnaby, alih-alih dipecat, dipromosikan menjadi Kepala Divisi Reproduksi Rodentia. Tugasnya sekarang adalah memastikan pasokan hamster kloning yang stabil dan, jika mungkin, mengajari mereka untuk tidak memakan kabel listrik.
+
+Kantor DHO dirombak total. Wallpaper mahal Agnes diganti dengan sistem jalur, terowongan, dan roda lari transparan yang rumit, memungkinkan para hamster berlarian di dinding dengan gaya yang lebih terstruktur. Pak Suryo mendapatkan robot pembersih kotoran hamster otomatis yang canggih. Reggie asli dipindahkan ke kandang mewah berlapis emas di lobi, lengkap dengan gelar resmi "Maskot Inspirasional". Dia tampak tidak terlalu peduli, asalkan pasokan biji bunga matahari tetap lancar.
+
+Barnaby masih belum sepenuhnya yakin bagaimana semua ini terjadi. Kadang-kadang, di tengah hiruk-pikuk cicitan dan derit roda lari yang memenuhi kantor, dia akan menatap foto Reggie di mejanya, lalu ke dinding yang kini hidup dalam arti yang paling harfiah dan berbulu, dan bertanya-tanya apakah dia seharusnya menekuni akuntansi saja. Tapi kemudian seekor hamster kloning akan berlari melintasi mejanya, berhenti sejenak untuk mengendus jarinya, dan Barnaby akan tersenyum. Setidaknya, pekerjaannya tidak pernah membosankan. Dan sistem ventilasi itu? Kini menjadi jalan tol super cepat bagi para penghuni baru yang berbulu.
+
+---
+**Illustration:** "A chaotic office meeting room where dozens of small, golden hamsters are running rampant. Hamsters are climbing the expensive geometric-patterned wallpaper, swarming a plate of cookies on the conference table, running inside a projector beam creating hamster-shaped shadows on the screen, and one hamster is perched comically on the bald head of a bewildered, portly investor in a suit. Another scientist-looking character with messy hair is gesturing wildly, trying to explain the situation, while a stern-looking CEO woman stands frozen in shock. The style should be whimsical, slightly absurd, and reminiscent of quirky British humor."

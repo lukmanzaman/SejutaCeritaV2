@@ -1,0 +1,46 @@
+# Pengeras Suara Menggugat Sirip
+
+## Tentang Pentingnya Jadwal Makan Siang Ikan Lele
+
+Pak Bejo adalah seorang pria yang percaya pada keteraturan. Bukan keteraturan kosmik atau hukum fisika yang rumit, melainkan keteraturan sederhana seperti jam berapa kopi paginya harus siap (tepat pukul 6:07, jangan tanya kenapa) dan kolom mana di teka-teki silang hariannya yang harus diisi terlebih dahulu (selalu menurun nomor tiga). Hidupnya berjalan di atas rel prediksi yang nyaman, setidaknya sampai desa mereka memasang sistem pengeras suara baru. Sistem itu, konon didanai oleh program pemberdayaan desa yang namanya terlalu panjang untuk diingat dan terlalu birokratis untuk dipedulikan, seharusnya menyiarkan pengumuman penting. Sejauh ini, pengumuman paling penting adalah tentang jadwal posyandu dan kehilangan seekor ayam kalkun milik Pak Lurah yang secara tragis memiliki kecenderungan untuk kabur setiap purnama.
+
+Namun, hari itu berbeda. Saat Pak Bejo sedang khusyuk merenungkan jawaban untuk "Hewan air bersisik, sering digoreng (5 huruf)", suara melengking—yang diidentifikasi sebagai suara Bu Susi, petugas administrasi desa yang antusiasmenya berbanding terbalik dengan volume suaranya yang normal—menggelegar dari tiang pengeras suara di dekat keramba ikannya.
+
+"PERHATIAN KEPADA SELURUH PENGHUNI KERAMBA NOMOR TUJUH BELAS!" Suara itu memecah keheningan pagi yang biasanya hanya diisi oleh suara kecipak air dan keluhan samar Pak Bejo tentang harga pakan ikan. "JADWAL MAKAN SIANG IKAN LELE DIMUNDURKAN MENJADI PUKUL 12:45 KARENA ADANYA PERUBAHAN ARAH ANGIN BARAT DAYA. IKAN MAS DIHARAPKAN MELAKUKAN LATIHAN RENANG GAYA BEBAS SELAMA LIMA BELAS MENIT SEBAGAI PEMANASAN. SEKIAN DAN TERIMA KASIH ATAS PERHATIANNYA!"
+
+Pak Bejo mengerjap. Dia melirik keramba nomor tujuh belas miliknya. Ikan-ikan lele di dalamnya tampak sama bingungnya, mengambang dengan gaya khas lele yang filosofis. Ikan masnya, di sisi lain, tampak sedikit lebih gelisah dari biasanya, beberapa bahkan terlihat seperti sedang mencoba melakukan gerakan gaya bebas yang kikuk di ruang terbatas keramba. Pak Bejo menghela napas, menganggapnya sebagai gangguan acak, mungkin Bu Susi salah membaca naskah atau sistemnya sedang error. Dia kembali ke teka-teki silangnya. Jawabannya "PATIN", bukan "LELE". Kehidupan kembali normal.
+
+## Ketika Ikan Gabus Membutuhkan Konseling Psikologis
+
+Ketenangan itu hanya bertahan sekitar dua puluh menit.
+
+"PENGUMUMAN LANJUTAN UNTUK KERAMBA TUJUH BELAS!" Suara Bu Susi kembali menggelegar, kali ini dengan nada yang terdengar sedikit... khawatir? "DIINSTRUKSIKAN KEPADA SELURUH IKAN GABUS UNTUK TIDAK MERENUNG TERLALU LAMA DI SUDUT KERAMBA. KECENDERUNGAN MELANKOLIS DAPAT MEMPENGARUHI NAFSU MAKAN. SESI KONSELING KELOMPOK AKAN DIADAKAN SECARA VIRTUAL MELALUI GETARAN AIR PADA PUKUL 14:00. HARAP MEMBAWA PIKIRAN TERBUKA."
+
+Pak Bejo menjatuhkan pensilnya. Ini sudah keterlaluan. Dia menatap keramba dengan seksama. Memang benar, ada seekor ikan gabus besar yang sering menyendiri di sudut, tampak murung seperti baru saja ditolak cintanya oleh seekor udang galah. Tapi konseling kelompok? Melalui getaran air? Pak Bejo mulai curiga bahwa program pemberdayaan desa itu mungkin juga mencakup pelatihan kesehatan mental interspesies yang sangat canggih, atau seseorang di kantor desa terlalu banyak minum kopi basi.
+
+Hari-hari berikutnya menjadi parade absurditas akuatik yang disiarkan secara publik. Ada instruksi evakuasi ikan nila jika suhu air turun 0,2 derajat Celcius ("Harap berenang menuju zona aman yang ditandai dengan gelembung udara imajiner!"), analisis tren mode sirip terbaru ("Warna perak pudar sedang populer di kalangan ikan mas dewasa!"), bahkan peringatan dini tentang kemungkinan serangan camar yang dihitung berdasarkan algoritma pergerakan awan kumulonimbus.
+
+Yang paling mengganggu Pak Bejo bukanlah pengumumannya itu sendiri, melainkan fakta bahwa ikan-ikannya *tampak* merespons. Ikan lele benar-benar hanya makan pada jadwal yang diumumkan. Ikan mas berenang dengan pola yang aneh setelah instruksi gaya bebas. Dan ikan gabus yang melankolis itu... yah, dia masih tampak murung, tapi setidaknya dia pindah dari sudut keramba tepat pukul 14:00, seolah sedang menuju sesi konseling virtualnya. Teka-teki silang Pak Bejo mulai terbengkalai. Fokusnya terpecah antara mencari kata tujuh huruf untuk "Perasaan tidak nyaman secara sosial" dan mencoba memahami apakah ikan patinnya benar-benar memerlukan kursus manajemen amarah seperti yang disarankan pengumuman kemarin.
+
+## Investigasi Setengah Hati dan Misteri Kabel Terkelupas
+
+Didorong oleh keinginan luhur untuk kembali mengisi teka-teki silang dengan tenang, Pak Bejo memutuskan untuk melakukan investigasi. Ini melibatkan perjalanan epik sejauh tiga ratus meter ke kantor desa, sebuah bangunan sederhana yang catnya mengelupas dan di dalamnya terdapat lebih banyak tumpukan kertas daripada pegawai.
+
+Dia menemukan Bu Susi sedang sibuk menyusun laporan tentang "Optimalisasi Produktivitas Jamur Tiram Melalui Nyanyian Seriosa". Ketika ditanya tentang pengumuman ikan, Bu Susi hanya mengerjap bingung. "Pengumuman ikan, Pak Bejo? Saya hanya membacakan apa yang muncul di layar monitor sistem baru itu," katanya, menunjuk ke sebuah komputer layar sentuh besar yang berdengung pelan di sudut ruangan. "Canggih sekali katanya, bisa analisis data cuaca, kondisi tanah, bahkan mood warga desa, mungkin termasuk ikan Bapak."
+
+Pak Bejo mendekati monitor itu. Layarnya menampilkan grafik warna-warni yang rumit, diagram alir yang membingungkan, dan sesekali, teks pengumuman yang siap dibacakan. Tidak ada tombol "Mode Ikan" atau "Pengaturan Konseling Gabus". Yang ada hanya sebuah kabel jaringan berwarna biru cerah yang menjulur keluar dari belakang monitor, meliuk di lantai seperti ular malas, dan menghilang melalui lubang kecil di dinding. Di dekat lubang itu, isolasi kabel tampak sedikit terkelupas, memperlihatkan kawat-kawat tipis di dalamnya. Di sebelah kabel itu, tergeletak sebuah brosur usang bertuliskan: "Proyek Monitoring Perilaku Akuatik Jarak Jauh - Departemen Kelautan Universitas Negeri Seberang Sungai".
+
+Sebuah bola lampu imajiner, mungkin sekitar 15 watt, menyala redup di atas kepala Pak Bejo. Dia teringat pada seorang mahasiswa keriting aneh yang beberapa bulan lalu sering terlihat mondar-mandir di hulu sungai, memasang alat-alat aneh yang katanya untuk "memahami jiwa terdalam ikan". Mungkinkah...?
+
+## Simfoni Sirip dan Teka-Teki yang Terselesaikan
+
+Teori Pak Bejo, yang terbentuk lebih karena kebetulan daripada deduksi brilian, ternyata benar adanya. Kabel sistem pengeras suara desa yang dipasang asal-asalan itu entah bagaimana bersinggungan dengan kabel transmisi data dari alat monitoring mahasiswa tersebut. Sistem AI pengeras suara yang canggih, yang dirancang untuk menerjemahkan data kompleks menjadi pengumuman sederhana, salah mengartikan sinyal data perilaku ikan (denyut jantung, pola renang, tingkat stres) sebagai instruksi yang harus disiarkan. Suara Bu Susi hanyalah *voice template* standar yang dipilih AI karena dianggap paling "ramah desa".
+
+Menghadapi penemuan ini, seorang pria normal mungkin akan melaporkannya, meminta perbaikan, atau setidaknya mengeluh lebih keras. Tapi Pak Bejo bukanlah pria normal; dia adalah pria yang keteraturannya baru saja menemukan bentuk baru yang aneh. Jika ikan-ikannya bisa merespons instruksi acak dari AI yang salah paham, kenapa tidak dimanfaatkan?
+
+Minggu berikutnya, desa tetangga dihebohkan oleh partisipasi tak terduga dari desa Pak Bejo dalam Lomba Kreativitas Akuatik Tahunan. Tim Keramba Tujuh Belas, di bawah arahan "getaran air" dari pengeras suara (yang sesekali dikoreksi oleh teriakan Pak Bejo dari pinggir danau), menampilkan formasi renang tersinkronisasi yang memukau. Ikan lele membentuk barisan lurus sempurna, ikan mas melakukan putaran balet air yang anggun, dan bahkan ikan gabus yang dulu melankolis kini memimpin formasi "panah terbang" dengan penuh percaya diri. Mereka tidak menang (juara pertama diraih oleh tim belut listrik yang menampilkan pertunjukan cahaya), tapi mereka mendapatkan penghargaan khusus untuk "Upaya Paling Absurd dan Menghibur".
+
+Pak Bejo kembali ke kursinya di tepi keramba, teka-teki silang terbaru sudah menanti. Sesekali, dia mendongak ketika pengeras suara mengumumkan instruksi baru untuk ikan-ikannya. "Nomor lima menurun, 'Organ pernapasan ikan'," gumamnya sambil menulis "INSANG". Di kejauhan, suara Bu Susi (atau AI yang menirunya) menginstruksikan ikan patin untuk berlatih teknik pernapasan dalam. Keteraturan telah kembali, dalam bentuknya yang paling aneh. Dan itu, bagi Pak Bejo, sudah cukup.
+
+---
+**Illustration:** "A slightly bewildered middle-aged man, Pak Bejo, sitting beside a floating fish farm (keramba), frowning at a crossword puzzle. Above him, a loudspeaker on a pole is blaring enthusiastically. Inside the fish farm, various fish (catfish, goldfish, snakehead) are attempting absurd synchronized swimming formations, like trying to do the backstroke or forming a wonky pyramid, looking equally confused and determined. The overall style should be quirky, slightly chaotic, and humorous."

@@ -1,0 +1,56 @@
+# Riwayat Termal Semangkuk Buntut Sapi
+
+## Bab Satu: Di Mana Seorang Ahli (Gadungan) Dipanggil dan Suhu Menjadi Segalanya
+
+Nama saya Barnabas Gumilar, tapi Anda boleh memanggil saya Barnie. Gelar resmi saya, yang tertera di kartu nama hasil cetak kilat semalam suntuk, adalah "Konsultan Senior Termodinamika Kuliner Terapan". Kedengarannya mengesankan, bukan? Kenyataannya, saya lebih banyak menghabiskan waktu mengukur suhu ketiak orang dengan termometer digital murah daripada mengurai misteri entropi dalam semangkuk kaldu. Tapi hei, pasar kerja itu kejam, dan ketika panggilan datang dari Gang Senggol yang legendaris—meskipun legendaris karena alasan yang agak ganjil—siapa saya untuk menolak?
+
+Gang Senggol bukanlah tempat yang Anda temukan di brosur pariwisata. Tempat ini lebih mirip eksperimen arsitektur yang salah, di mana rumah-rumah saling berdesakan seolah mencoba memenangkan lomba peluk massal. Namun, di tengah kekacauan urban ini, terdapat sebuah medan perang kuliner yang sengit, sebuah rivalitas yang membuat perseteruan Capulet dan Montague tampak seperti pertengkaran rebutan permen di taman kanak-kanak. Pertempuran ini bukan soal rasa, bukan soal porsi, melainkan soal... suhu. Tepatnya, suhu penyajian Sop Buntut.
+
+Dua kombatan utama adalah Mpok Salimah dari warung "Sop Buntut Legenda Uap Panas" dan Bang Jampang dari "Sop Buntut Juara Menggelegak". Mpok Salimah bersumpah demi tujuh turunan bahwa sop buntutnya disajikan pada suhu presisi 87.3 derajat Celcius, tidak lebih, tidak kurang. Angka ini, menurutnya, adalah titik sempurna di mana kolagen buntut sapi mencapai tingkat kelembutan surgawi tanpa membakar lidah pelanggan hingga terasa seperti amplas kasar. Bang Jampang, di sisi lain, mencibir angka itu. "Delapan puluh delapan derajat pas!" raungnya setiap pagi sambil mengipasi panci raksasanya. "Itulah suhu para juara! Kurang dari itu cuma buat orang yang takut hidup!"
+
+Konflik ini telah berlangsung selama bertahun-tahun, memecah belah warga gang menjadi faksi pro-87.3 dan pro-88.0. Perang dingin ini sesekali memanas menjadi perang lempar kulit jeruk limau. Di sinilah saya masuk. Tugas saya: menjadi wasit suhu netral, penentu akhir siapa yang benar-benar menyajikan sop buntut pada suhu yang diklaim. Bayarannya lumayan, cukup untuk melunasi cicilan termometer inframerah terbaru saya (yang, terus terang, lebih sering saya gunakan untuk mengecek suhu dahi saya sendiri). Yang tidak mereka tahu, netralitas saya sedikit... fleksibel. Tergantung siapa yang memberi bonus kerupuk lebih banyak.
+
+## Bab Dua: Ritual Pengukuran dan Aroma Kecurigaian (Plus Kerupuk)
+
+Kunjungan pertama saya adalah ke kedai Mpok Salimah. Tempatnya sempit, panas, dan beraroma kaldu sapi yang begitu pekat hingga terasa seperti Anda bisa mengunyah udara. Mpok Salimah, seorang wanita bertubuh gempal dengan tatapan mata setajam pisau daging, menyambut saya dengan anggukan kaku. Di tengah kedai, berdiri megah sebuah artefak aneh: Termometer Pusaka "Derajat Sakti". Benda ini tampak seperti hasil persilangan antara teleskop era Victoria dan alat penyulingan ilegal. Terbuat dari kuningan yang menghitam karena usia, dengan tabung kaca besar berisi cairan merah misterius (saya curiga itu bukan merkuri, mungkin sirup frambos sisa Lebaran).
+
+"Silakan, Tuan Ahli," kata Mpok Salimah. Proses pengukuran pun dimulai. Ini bukan sekadar mencelupkan termometer. Oh, tidak. Mpok Salimah menyalakan kemenyan, menggumamkan mantra-mantra yang terdengar seperti daftar belanjaan dalam bahasa Sansekerta, dan melakukan gerakan tangan rumit di atas mangkuk sop. Baru setelah itu, ujung "Derajat Sakti" yang sebesar gagang sapu dicelupkan perlahan. Kami menunggu dengan napas tertahan. Cairan merah naik... naik... dan berhenti tepat di garis 87.3°C. Mpok Salimah tersenyum penuh kemenangan. Saya mencatat hasilnya di papan klip saya dengan gaya seorang ilmuwan yang baru saja memecahkan kode genetik semesta, padahal saya hanya menggambar doodle kucing.
+
+Selanjutnya, giliran Bang Jampang. Kedainya sedikit lebih luas, tapi sama panasnya. Bang Jampang, pria kurus dengan kumis melintang dan senyum licik, langsung menyodorkan sebungkus besar kerupuk kulit. "Buat Tuan Ahli," katanya sambil mengedipkan mata. Ah, taktik klasik. Saya menerima kerupuk itu dengan anggukan profesional (sambil diam-diam menghitung potensi keuntungan). Proses pengukuran di sini lebih energik. Bang Jampang menggunakan kipas anyaman raksasa untuk mengipasi sopnya, menciptakan angin puyuh mini di dalam mangkuk. "Derajat Sakti" dicelupkan. Cairan merah meroket... melewati 87.3... dan berhenti mulus di 88.0°C! Bang Jampang bersorak. Mpok Salimah, yang entah bagaimana sudah muncul di pintu kedai Bang Jampang, mendengus keras. Saya mencatat hasil kedua, merasa sedikit tidak nyaman dengan renyahnya kerupuk di mulut saya yang terasa seperti pengkhianatan terhadap Mpok Salimah.
+
+## Bab Tiga: Insiden Dingin dan Pecahan Kaca yang Mencurigakan
+
+Keesokan harinya, Gang Senggol gempar. Kuah sop Mpok Salimah, yang biasanya sepanas lahar Merapi versi mini, pagi itu dingin! Bukan sekadar hangat, tapi dingin seperti hati mantan pacar. Sabotase! Itulah teriakan yang menggema di gang sempit itu. Semua mata tertuju pada Bang Jampang, yang bersiul santai sambil memoles kumisnya.
+
+Saya, sebagai detektif suhu dadakan, langsung beraksi. Saya memasang kacamata hitam (meskipun di dalam gang yang remang-remang) dan mulai menyisir TKP—dapur Mpok Salimah. Suasananya tegang. Mpok Salimah mondar-mandir sambil menggerutu. Setelah penyelidikan intensif (yang sebagian besar melibatkan saya pura-pura memeriksa noda di dinding), saya menemukan sebuah petunjuk! Bukan sidik jari, bukan jejak kaki, melainkan sepotong kecil pecahan kaca berkilauan di dekat kaki panci raksasa. Aha! Bang Jampang pasti menyelinap masuk dan melemparkan es batu raksasa atau semacamnya, dan pecahan kaca ini adalah buktinya! Mungkin dari gelas yang dia gunakan? Teori saya mulai terbentuk, serumit diagram sirkuit yang saya tidak pernah pahami.
+
+Saya memutuskan untuk menginterogasi saksi. Saksi pertama adalah seekor kucing belang tiga bernama Comot, yang terkenal sebagai pengamat tetap Gang Senggol. Saya berjongkok, menatap matanya lekat-lekat. "Comot," bisik saya serius, "apa yang kau lihat semalam?" Comot hanya menatap saya, lalu mengeong panjang. "Meooooowwww..."
+"Aha!" seru saya dalam hati. "Dia bilang 'Me-ooww', jelas referensi ke 'Me-ong Jampang'! Dia melihat Bang Jampang!" Logika detektif saya memang tak tertandingi.
+Saksi kedua, Pak RT, lebih tidak membantu. Ketika saya tanya tentang aktivitas mencurigakan semalam, dia malah bercerita panjang lebar tentang prestasi burung perkutut kesayangannya dalam lomba kicau tingkat kelurahan.
+
+Namun, saat saya kembali memeriksa pecahan kaca itu di bawah cahaya lampu neon warung yang berkedip-kedip, sebuah kenyataan pahit menghantam saya. Pecahan itu... terasa familiar. Terlalu familiar. Itu bukan pecahan gelas biasa. Itu adalah pecahan dari layar LCD termometer digital *saya*. Termometer canggih yang seharusnya saya gunakan untuk mengkalibrasi si "Derajat Sakti" yang reyot itu. Saya ingat sekarang. Semalam, saat Mpok Salimah lengah mengambil garam, saya mencoba sedikit 'membantu' pengukuran. Saya pikir, kalau suhunya saya turunkan sedikit saja, perseteruan akan berlanjut, dan honor saya juga. Tapi tangan saya licin karena kuah sop, dan termometer digital itu jatuh, layarnya retak. Saya panik dan menyembunyikan pecahannya. Jadi... sabotase itu tidak pernah ada? Ini semua salah saya? Oh, celaka.
+
+## Bab Empat: Klimaks Beruap dan Rahasia Termometer Tua
+
+Situasi di Gang Senggol sudah di ambang ledakan. Mpok Salimah, bersenjatakan centong sop sebesar dayung perahu, berhadapan dengan Bang Jampang, yang mengacungkan irus logam mengkilap. Warga gang membentuk lingkaran, sebagian bersorak, sebagian bertaruh. Saya terjebak di tengah, keringat dingin membasahi kening (suhunya pasti sekitar 37.5°C, sedikit demam karena panik).
+
+"Kau sabotase sopku, Jampang!"
+"Enak saja! Sopmu memang dasarnya encer dan dingin!"
+"Berani kau hina resep leluhurku?!"
+"Leluhurmu mungkin masak pakai air keran!"
+
+Saya harus melakukan sesuatu. Dengan suara bergetar, saya mencoba menjelaskan. "Tunggu! Ada kesalahpahaman! Pecahan kaca itu..."
+Tapi terlambat. Mpok Salimah mengayunkan centongnya. Bang Jampang menangkis dengan irusnya. Kuah sop dari kedua kubu terciprat ke mana-mana, termasuk mengenai Termometer Pusaka "Derajat Sakti".
+
+Tiba-tiba, di tengah kekacauan itu, terdengar bunyi 'KLIK' yang aneh dan keras dari dalam termometer kuningan itu. Semua orang berhenti. Cairan merah di dalamnya bergolak sesaat, lalu sebuah panel kecil di bagian bawah termometer terbuka, dan dari dalamnya keluar... sebuah gulungan perkamen tua yang terikat pita beledu!
+
+Keheningan melanda Gang Senggol, hanya terganggu oleh suara mendesis kuah sop yang tumpah di aspal panas. Pak RT, yang entah kenapa sudah ada di sana, ternganga. "Itu... itu kan legenda!" bisiknya. "Konon, Kakek Buyut Senggol, pendiri gang ini, menyembunyikan resep sop buntut pamungkasnya di dalam termometer itu! Katanya baru akan keluar jika suhu mencapai titik kesempurnaan alkimia kuliner!"
+
+Titik kesempurnaan? Berapa? Semua mata tertuju pada gulungan itu, lalu pada saya. Dengan tangan gemetar, saya mengeluarkan termometer digital saya yang layarnya retak sebagian. Saya celupkan ujungnya ke dalam genangan campuran sop Mpok Salimah dan Bang Jampang yang kini menyatu di aspal. Angka digital berkedip-kedip... lalu stabil. 87.65°C. Tepat seperti yang terukir samar di dasar gulungan perkamen itu.
+
+Ternyata, pertarungan 87.3 vs 88.0 selama ini sia-sia. Suhu keramat yang sesungguhnya adalah perpaduan keduanya. Dalam momen absurditas tertinggi itu, Mpok Salimah dan Bang Jampang saling pandang, lalu tertawa terbahak-bahak. Perseteruan berabad-abad (atau setidaknya beberapa tahun) berakhir karena tumpahan sop yang tidak disengaja dan sebuah termometer antik yang lebih mirip mesin waktu.
+
+Mereka memutuskan berdamai, membuka warung bersama bernama "Sop Buntut Derajat Sakti 87.65". Saya? Setelah pengakuan memalukan saya tentang 'kalibrasi' gagal, saya dengan sopan (baca: diusir dengan ancaman centong) diminta meninggalkan Gang Senggol. Tapi tidak sebelum saya berhasil menyalin resep di gulungan itu ke balik kartu nama saya. Rencana baru mulai terbentuk: "Warung Sop Buntut Barnie: Suhu Terjamin Akurat Secara Ilmiah (Dengan Sedikit Ruang untuk Interpretasi)". Mungkin saya tambahkan kerupuk kulit gratis juga.
+
+---
+**Illustration:** "A chaotic alleyway scene in vibrant, slightly distorted cartoon style. In the center, a giant, ornate brass thermometer shaped like a Victorian telescope is spitting out an ancient scroll. A panicked, sweaty man in slightly-too-small glasses (Barnie) holds a cracked digital thermometer towards a puddle of spilled soup on the ground. Flanking him, a stout woman (Mpok Salimah) and a skinny man with a mustache (Bang Jampang) have frozen mid-fight, holding a giant ladle and a metal soup spoon like weapons, expressions of comical shock on their faces. A bored-looking tabby cat watches from a pile of trash cans. The background shows cramped, leaning buildings typical of a dense alleyway."

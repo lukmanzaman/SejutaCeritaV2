@@ -1,0 +1,70 @@
+# Pertarungan Sengit Memperebutkan Kupon Rempah Terakhir
+
+Di Kecamatan Antah-Barantah Subur Makmur, sebuah anomali geografis yang terkenal karena memiliki tingkat kesuburan tanah yang berbanding terbalik dengan kesabaran warganya, berdiri sebuah institusi yang lebih penting daripada kantor kelurahan itu sendiri: Loket Gulai Kambing "Kenangan Mantan". Bukan, ini bukan loket pembayaran biasa. Ini adalah gerbang suci, portal satu-satunya menuju semangkuk gulai kambing legendaris yang konon resepnya diturunkan oleh koki pribadi seorang raja yang kabur karena bosan dengan urusan kerajaan dan memilih mengejar passion-nya di bidang perkambingan. Mengantre di sini bukan sekadar aktivitas menunggu, melainkan sebuah ritual yang menguji batas kesabaran, kewarasan, dan terkadang, elastisitas kandung kemih.
+
+## ## Babak Pertama: Mesin Antrian Kuantum dan Pak Tugiman yang Legendaris
+
+Pusat dari segala aktivitas—atau lebih tepatnya, inaktivitas—adalah sebuah mesin antrian berwarna krem pudar yang dinamai "Sabarius" oleh para pelanggannya, merujuk pada tingkat kesabaran superlatif yang dibutuhkan untuk berinteraksi dengannya. Sabarius bukanlah mesin antrian biasa. Dibuat dari suku cadang radio transistor bekas, kaleng biskuit Khong Guan era Orde Baru, dan—menurut gosip yang beredar—sejumput helai janggut kambing etawa juara kontes, mesin ini beroperasi berdasarkan prinsip mekanika kuantum yang hanya dipahami oleh penciptanya (yang sudah lama pindah ke dimensi lain setelah insiden salah meracik bumbu rendang) dan, mungkin, oleh Pak Tugiman sendiri.
+
+Pak Tugiman adalah penjaga loket. Sosoknya setua waktu, atau setidaknya setua mesin Sabarius. Dengan kemeja batik lengan panjang yang warnanya sudah menyerah pada nasib dan kacamata tebal yang bingkainya diikat dengan benang kasur, ia duduk di balik kaca loket yang buram karena sering diusap oleh harapan para pengantre. Pekerjaannya sederhana: menekan tombol di Sabarius ketika ada yang meminta nomor, menerima kupon gulai yang sudah terpakai, dan sesekali mengusir lalat yang mencoba ikut mengantre. Namun, ia melakukannya dengan aura khidmat seorang filsuf stoik yang sedang merenungkan makna entropi alam semesta melalui fluktuasi harga cabai rawit.
+
+Komunikasi Pak Tugiman adalah sebuah studi dalam minimalisme. Ia jarang bicara. Tanggapannya seringkali hanya berupa dengusan halus, satu kedipan mata yang ambigu, atau gerakan alis yang bisa berarti "Silakan ambil nomor Anda," "Maaf, nomor Anda hangus karena Anda kedip terlalu cepat," atau "Saya sedang mempertimbangkan apakah eksistensi kambing mendahului esensi gulai." Para pelanggan tetap sudah mengembangkan semacam kamus non-verbal untuk menafsirkan isyarat Pak Tugiman, meskipun sering terjadi kesalahpahaman yang berujung pada perdebatan sengit tentang apakah kedipan mata tadi bermakna 'ya' atau 'mungkin, tapi tunggu gerhana bulan berikutnya'.
+
+Mesin Sabarius sendiri punya keunikan lain. Selain mengeluarkan nomor antrian (yang kadang berupa angka, kadang simbol alkimia kuno, kadang gambar capung), ia sesekali mencetak secarik kertas berisi nasihat filosofis singkat. Misalnya, "Domba menghitung bintang, manusia menghitung potongan daging," atau "Kesabaran adalah bumbu, tapi terlalu banyak bisa bikin anyep." Nasihat ini seringkali menjadi bahan diskusi di barisan antrian, mencoba menguraikan relevansinya dengan penantian gulai mereka. Beberapa percaya ini adalah petunjuk tersembunyi tentang kapan giliran mereka akan tiba. Yang lain menganggapnya sebagai bug sistem yang lucu. Pak Tugiman, tentu saja, tidak berkomentar.
+
+## ## Babak Kedua: Bu Retno dan Misi Pencarian Gigi Palsu Melalui Gulai
+
+Hari itu, antrian tampak lebih panjang dari biasanya. Kabar burung—yang dibawa oleh seekor burung gereja yang sering nongkrong di atap warung—menyebutkan bahwa pasokan kambing muda berkualitas super baru saja tiba. Ini memicu gelombang antusiasme (dan kepanikan) di kalangan para *gulai-holic* se-kecamatan. Di tengah kerumunan itu, berdirilah Bu Retno, seorang wanita paruh baya dengan tekad baja dan sanggul yang miring karena terburu-buru.
+
+Bu Retno bukan sekadar ingin makan gulai. Baginya, gulai "Kenangan Mantan" adalah harapan terakhir. Seminggu yang lalu, dalam sebuah insiden yang melibatkan kue putu ayu yang terlalu lengket dan tawa yang terlalu terbahak-bahak saat menonton sinetron "Azab Penjual Gorengan Curang", satu set gigi palsu bagian atasnya raib entah ke mana. Ia sudah mencari ke seluruh penjuru rumah, di bawah sofa, di dalam pot tanaman lidah mertua, bahkan di kantong kemeja suaminya (yang berakhir dengan pertengkaran kecil tentang privasi dan mengapa ada struk pembelian pupuk kandang di sana). Nihil.
+
+Seorang tetangga, yang mengaku sebagai praktisi supra-kuliner, memberinya petunjuk absurd: "Jawabannya ada di dalam kenangan yang paling lezat, Bu. Coba ingat-ingat lagi saat Ibu merasa paling bahagia." Setelah berpikir keras, Bu Retno teringat pada sensasi surgawi saat pertama kali mencicipi gulai "Kenangan Mantan". Ia yakin, entah bagaimana caranya, semangkuk gulai kambing spesial hari ini akan memicu ingatan yang hilang dan membantunya menemukan kembali gigi palsunya yang berharga. Logika? Jangan tanya. Ini Antah-Barantah Subur Makmur, tempat logika seringkali mengambil cuti panjang.
+
+Perjuangannya mendapatkan nomor antrian dari Sabarius adalah sebuah epik tersendiri. Mesin itu tampaknya sedang dalam *mood* rewel. Pertama, ia mengeluarkan nomor "Ω - 1". Kedua, secarik kertas bertuliskan "Apakah kambing bermimpi tentang kuah santan?" Ketiga, setelah Bu Retno sedikit menggebraknya (tindakan yang tidak direkomendasikan, karena pernah memicu mesin mencetak seluruh naskah Mahabarata dalam aksara Sunda kuno), akhirnya keluar nomor 17B. Angka yang lumayan, pikirnya, meskipun huruf 'B' di belakangnya terasa sedikit mencurigakan.
+
+Ia bergabung dalam antrian, diapit oleh seorang pemuda kurus yang membawa stetoskop (ia mengaku sedang meneliti degup jantung kambing sebelum dan sesudah diolah menjadi gulai) dan seorang bapak-bapak berkumis tebal yang terus-menerus mengipasi dirinya dengan brosur properti ("Mumpung nunggu, Pak Bu, kali aja minat kavling dekat peternakan kambing?").
+
+## ## Babak Ketiga: Filsafat Antrian dan Keajaiban Nomor 17B
+
+Menunggu di depan loket Pak Tugiman adalah pengalaman yang unik. Waktu seolah berjalan dengan kecepatan berbeda, kadang merayap seperti siput mabuk, kadang melompat tak terduga. Percakapan di antrian berkisar dari topik remeh-temeh ("Kemarin saya lihat kambingnya Pak Haji Jono pakai kacamata hitam, gaya betul!") hingga perdebatan filosofis mendalam ("Jika gulai ini begitu enak, apakah ia merupakan manifestasi dari kebaikan universal, atau sekadar ilusi kimiawi di lidah kita?").
+
+Bu Retno, dengan nomor 17B di tangan, mulai merasa gelisah. Nomor di layar digital di atas loket baru menunjukkan angka 11. Huruf 'B' di nomornya mulai terasa seperti pertanda buruk. Apa artinya? Apakah ini antrian cadangan? Apakah ia harus menjawab kuis tentang silsilah kambing terlebih dahulu? Pemuda berstetoskop di sebelahnya mencoba menenangkan. "Tenang, Bu. Menurut data detak jantung yang saya kumpulkan, ritme antrian hari ini cenderung *andante*, tapi ada potensi *accelerando* setelah nomor 15. Mungkin karena kambingnya tadi pagi sarapan rumput jenis unggul."
+
+Tiba-tiba, dari barisan belakang, terdengar suara lirih namun jelas, "Permisi, apakah ada yang melihat Nomor 17A?" Semua mata tertuju pada sumber suara: secarik kertas nomor antrian yang tergeletak di lantai, sedikit lecek, namun tampak... hidup? Kertas itu sedikit bergetar. "Saya Nomor 17B," sahut Bu Retno ragu.
+
+Kertas di lantai itu, yang ternyata adalah Nomor 17A, berguling mendekat. "Ah, syukurlah! Saya terpisah dari pasangan saya saat mesin tadi sedikit tersedak kertas." Ternyata, Sabarius kadang mengeluarkan nomor berpasangan (17A dan 17B) untuk pesanan porsi gulai jumbo atau untuk pasangan yang ingin berbagi semangkuk kenangan. Nomor 17A ini, entah bagaimana, memiliki kesadaran rudimentary. Ia menjelaskan bahwa nasibnya terikat pada 17B; mereka harus dipanggil bersamaan.
+
+Kejadian ini, meskipun aneh, diterima dengan relatif tenang oleh para pengantre. Di Antah-Barantah Subur Makmur, keajaiban kecil seperti nomor antrian yang bisa bicara adalah hal yang lumrah, setidaknya lebih lumrah daripada menemukan tempat parkir yang teduh. Bu Retno mengambil Nomor 17A dan menyatukannya dengan 17B. Keduanya kini tampak sedikit bersinar.
+
+Sementara itu, di loket, Pak Tugiman baru saja selesai melayani pelanggan nomor 16, seorang seniman abstrak yang ingin membeli kupon gulai untuk dijadikan inspirasi lukisan terbarunya ("Tekstur kuahnya itu... ah, sebuah metafora tentang kekacauan terstruktur!"). Layar digital berkedip, lalu menampilkan: 17A/B.
+
+Bu Retno dan pasangan nomornya maju ke depan. Pak Tugiman menatap mereka datar, lalu menatap kedua nomor di tangan Bu Retno. Ia mengambilnya tanpa kata, memeriksanya di bawah lampu redup, lalu mengeluarkan dengusan panjang yang menurut kamus tak resmi berarti, "Valid. Silakan ambil kupon Anda. Semoga perjalanan kuliner Anda mencerahkan." Ia menyerahkan dua kupon gulai berwarna kuning cerah.
+
+## ## Babak Keempat: Wahyu Gulai dan Penemuan yang Mengejutkan
+
+Dengan kupon di tangan, Bu Retno bergegas menuju warung "Kenangan Mantan" yang terletak persis di sebelah loket. Aroma gulai yang kaya rempah sudah menusuk hidung, membangkitkan harapan dan air liur secara bersamaan. Ia menyerahkan kuponnya kepada Mbok Darmi, sang juru masak bertangan ajaib yang mewarisi resep legendaris itu.
+
+"Gulai spesial satu, Mbok! Yang kuahnya paling kental, dagingnya paling empuk!" seru Bu Retno.
+
+Mbok Darmi, dengan senyum penuh rahasia, mulai meracik pesanan. Asap mengepul dari kuali besar, membawa aroma kapulaga, kayu manis, jintan, dan entah apa lagi—rahasia dapur yang dijaga ketat. Tak lama kemudian, semangkuk gulai kambing panas tersaji di depan Bu Retno. Warnanya keemasan, kuahnya berminyak dengan indah, potongan dagingnya tampak lembut menggoda, ditemani taburan bawang goreng renyah.
+
+Bu Retno menarik napas dalam-dalam, menghirup aroma surgawi itu. Ia mengambil sendok pertama, menyuapkannya ke mulut. Sensasi ledakan rasa seketika memenuhi rongga mulutnya. Gurih, pedas, manis, asam—semua berpadu harmonis. Matanya terpejam. Dan saat itulah terjadi. Sebuah kilasan ingatan muncul. Bukan tentang gigi palsu. Bukan sama sekali.
+
+Ia teringat kejadian seminggu lalu. Sore hari, ia sedang membersihkan kandang kelinci peliharaannya, si Boni, yang terkenal suka mengunyah apa saja. Saat sedang asyik menyapu, ia tertawa geli melihat tingkah Boni yang mencoba memakai topi dari batok kelapa. Tawanya begitu keras hingga... *klik!* Gigi palsunya terlepas dan jatuh ke tumpukan jerami. Ia panik, mencarinya sebentar, tapi kemudian terdistraksi oleh telepon dari grup arisan ibu-ibu PKK. Ia lupa total tentang insiden itu sampai beberapa hari kemudian.
+
+"Astaga! Di kandang kelinci!" pekik Bu Retno, membuat beberapa pelanggan lain menoleh.
+
+Ia segera menghabiskan gulainya (karena sayang kalau ditinggal, dan rasanya memang luar biasa), membayar, lalu berlari pulang secepat kakinya yang sudah tidak semuda dulu bisa membawanya. Benar saja, setelah sedikit mengais-ngais di sudut kandang Boni (yang memandangnya dengan tatapan 'Sudah kubilang jangan taruh barang berharga di sini'), ia menemukan gigi palsu kesayangannya, sedikit berdebu tapi utuh.
+
+Ternyata, gulai "Kenangan Mantan" memang berhasil memicu ingatannya, meskipun bukan ingatan yang ia harapkan. Itu bukan sihir gulai, melainkan efek plasebo yang didukung oleh aroma kuat dan suasana penantian yang intens di loket Pak Tugiman. Atau mungkin, hanya kebetulan belaka. Siapa yang tahu pasti di Antah-Barantah Subur Makmur?
+
+## ## Babak Kelima: Epilog di Bawah Pohon Jambu Biji
+
+Sore itu, Bu Retno kembali ke area loket, bukan untuk mengantre, tapi untuk duduk di bangku di bawah pohon jambu biji, menikmati senja dengan senyum lebar (yang kini lengkap bergigi). Pak Tugiman masih di sana, di balik loketnya, wajahnya tetap tanpa ekspresi, mengamati antrian yang mulai menipis. Mesin Sabarius berdengung pelan, mungkin sedang beristirahat setelah seharian bekerja keras mencetak nomor dan nasihat absurd.
+
+Seekor kambing—mungkin salah satu calon bintang gulai berikutnya—melenguh di kejauhan. Bu Retno mengeluarkan secarik kertas dari sakunya. Itu adalah salah satu nasihat filosofis dari Sabarius yang ia dapatkan tadi pagi: "Terkadang, apa yang hilang ditemukan di tempat yang paling tidak terduga, seringkali di dekat sumber serat." Ia tertawa kecil. Kandang kelinci penuh jerami, sumber serat yang sangat baik. Mesin itu, dengan caranya yang aneh, ternyata benar.
+
+Ia melipat kertas itu dan memasukkannya kembali ke saku. Loket gulai, antrian panjang, Pak Tugiman yang misterius, mesin kuantum Sabarius, dan semangkuk gulai kambing "Kenangan Mantan"—semuanya adalah bagian dari tatanan kosmik kecil di Kecamatan Antah-Barantah Subur Makmur. Sebuah ekosistem absurd tempat harapan, kesabaran, dan pencarian (baik itu gulai sempurna atau gigi palsu yang hilang) bertemu dalam harmoni yang aneh namun memuaskan. Dan di pusat semuanya, loket itu berdiri tegak, saksi bisu dari ribuan cerita, ribuan penantian, dan mungkin, jutaan liter gulai kambing.
+
+---
+**Illustration:** "A quirky, slightly chaotic scene inside an old Indonesian loket (ticket booth) named 'Loket Gulai Kenangan Mantan'. Behind the worn counter sits Pak Tugiman, an old man with thick glasses tied with string, staring blankly ahead. In front of the loket, Bu Retno, a determined middle-aged woman with a skewed traditional bun, triumphantly holds up two glowing queue tickets (17A & 17B). Next to her, a sentient, slightly crumpled queue ticket (17A) is levitating slightly off the floor, looking relieved. In the background, the 'Sabarius' queue machine, a bizarre contraption made of old radio parts and biscuit tins, is spitting out a paper slip with cryptic symbols instead of a number. The overall mood is absurdly mundane yet subtly magical."

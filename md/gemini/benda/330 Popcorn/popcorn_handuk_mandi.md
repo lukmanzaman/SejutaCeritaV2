@@ -1,0 +1,46 @@
+# Popcorn Basah Tak Pernah Bohong
+
+## Episode Lembab di Lorong Fiksi Sejarah Alternatif
+
+Barnaby Buttercup adalah seorang pria yang hidupnya diatur oleh presisi katalog perpustakaan dan kelembutan handuk mandi yang tepat. Bukan sembarang handuk, tentu saja. Barnaby memiliki Standar. Handuk harus memiliki tingkat serap air antara 87,4% dan 88,1%, dengan kerapatan benang yang membuat awan iri, dan idealnya berwarna kuning telur pucat dengan motif bebek karet yang hampir pudar karena nostalgia masa kecil yang tidak pernah benar-benar ia alami. Ia adalah pustakawan di Perpustakaan Umum Wilford B. Sneed (yang namanya sendiri adalah subjek perdebatan sengit mengenai apakah B. adalah singkatan dari Barnaby, Bartholomew, atau sekadar inisial yang terdengar penting), dan keteraturan adalah agamanya.
+
+Alam semesta, tampaknya, memiliki selera humor yang buruk. Suatu Selasa pagi yang biasa-biasa saja, saat Barnaby sedang menyusun ulang bagian "Sejarah Alternatif di Mana Napoleon Memenangkan Pertempuran Waterloo dengan Bantuan Merpati Pos Mekanis", matanya menangkap anomali. Di lantai, tepat di bawah rak buku, tergeletak sebiji popcorn. Ini bukan hal yang aneh; pengunjung sering menyelundupkan camilan terlarang. Yang aneh adalah popcorn ini tampak... basah. Lembab. Seolah baru saja berenang gaya dada melintasi Atlantik.
+
+Barnaby, yang alergi terhadap ketidakteraturan seperti vampir terhadap bawang putih (meskipun dia tidak pernah benar-benar bertemu vampir untuk mengkonfirmasi), merasa terganggu. Tidak ada pipa bocor di dekatnya. Tidak ada tumpahan minuman. Langit-langit kering seperti gurun Gobi di musim kemarau yang sangat kering. Dia mengambil popcorn itu dengan ujung jarinya (setelah menyekanya dengan tisu antibakteri, tentu saja) dan membuangnya ke tempat sampah terdekat dengan ekspresi jijik yang biasanya diperuntukkan bagi buku-buku self-help yang terlalu optimis. Masalah selesai.
+
+Kecuali, tidak. Keesokan paginya, popcorn basah itu kembali. Di tempat yang sama persis. Seolah-olah ia memiliki kunci cadangan ke perpustakaan dan agenda pribadi yang melibatkan mengganggu ketenangan Barnaby.
+
+## Investigasi yang Semakin Lembab dan Mencurigakan
+
+Paranoia mulai merayap masuk ke dalam pikiran Barnaby yang biasanya tertata rapi. Ini bukan sekadar popcorn basah; ini adalah *pernyataan*. Sebuah tantangan terhadap tatanan alam semesta yang ia junjung tinggi. Dia mulai melakukan investigasi. Langkah pertama: observasi. Dia menghabiskan waktu istirahatnya berpura-pura membaca "Panduan Lengkap Merajut Penutup Teko Teh", padahal matanya terus mengawasi area rak buku terkutuk itu.
+
+Sementara itu, Grizelda Grumblesnatch, petugas kebersihan perpustakaan yang gerutunya bisa mengasamkan susu dari jarak sepuluh meter, memperhatikan tingkah laku aneh Barnaby. "Anak itu," gumamnya pada pelnya yang setia, "bertingkah seperti kucing yang kehilangan benang wolnya. Terus mengintai rak buku seolah ada harta karun tersembunyi di sana. Mungkin buku resep acar neneknya yang hilang?" Grizelda sendiri punya masalah – camilan popcorn jagung karamelnya terus menghilang secara misterius dari laci mejanya. Dia mencurigai hantu perpustakaan atau, kemungkinan yang lebih besar, tikus-tikus sialan itu.
+
+Di sisi lain spektrum pengunjung, ada Penelope Pipsqueak, seorang wanita paruh baya dengan kecenderungan untuk salah meletakkan kacamata, kunci, dan sesekali, ingatannya sendiri tentang di mana dia memarkir mobilnya. Saat mencari novel roman terbaru ("Cinta di Antara Tumpukan Kompos"), Penelope bersumpah kepada Barnaby bahwa dia melihat "sesuatu berwarna kuning berkelebat" di ujung koridor. "Seperti... seperti handuk mandi terbang!" serunya, sebelum menyadari betapa absurdnya kedengarannya dan kembali mencari bukunya, bertanya-tanya apakah dia tidak sengaja meminum obat tetes mata bukannya obat batuk pagi itu.
+
+Sebuah handuk mandi terbang? Pikiran Barnaby langsung menghubungkannya dengan popcorn basah. Mungkinkah ini terkait dengan legenda urban lokal yang samar-samar ia ingat pernah baca di pamflet wisata yang sudah lapuk? Kisah tentang "Hantu Handuk Hilang" dari Hotel Excelsior di seberang jalan – arwah seorang tamu eksentrik dari tahun 1920-an yang handuk mandi kesayangannya (konon terbuat dari bulu angsa albino yang dirajut oleh biarawati buta) dicuri, dan arwahnya kini menghantui area tersebut, meninggalkan jejak kelembapan spektral dan rasa kecewa yang samar.
+
+Barnaby, sekarang yakin dia berada di tengah-tengah konspirasi supranatural atau setidaknya sangat tidak higienis, memutuskan untuk mengintensifkan penyelidikannya. Dia menggali arsip perpustakaan, menemukan buku-buku seperti "Fenomena Lembab Sporadis: Lebih dari Sekadar Pipa Bocor?" dan "Popcorn dan Poltergeist: Koneksi yang Tak Terduga". Informasi yang didapatnya sangat menarik tetapi sama sekali tidak membantu.
+
+Kecurigaannya jatuh pada Grizelda (mungkinkah dia menggunakan popcorn basah sebagai umpan untuk sesuatu yang lebih jahat?) dan Penelope (mungkinkah "handuk terbang" itu adalah bagian dari halusinasi yang disebabkan oleh novel roman yang terlalu bersemangat?). Dia mencoba menginterogasi mereka, tetapi pendekatannya yang kaku dan penuh istilah pustakawan hanya menghasilkan tatapan kosong dan gumaman tentang betapa anehnya cuaca akhir-akhir ini.
+
+## Malam Perangkap dan Kebenaran yang Menggemaskan (dan Menjijikkan)
+
+Frustrasi dan kurang tidur (membayangkan popcorn basah merayap di malam hari tidak kondusif untuk tidur nyenyak), Barnaby memutuskan untuk mengambil tindakan drastis. Malam itu, setelah perpustakaan tutup, dia memasang perangkap. Bukan perangkap beruang atau lubang jebakan, tentu saja – itu akan merusak lantai parket yang indah. Dia menggunakan benang wol merah terang, beberapa bel kuningan kecil dari lonceng resepsionis lama, dan banyak selotip. Jaring laba-laba buatannya yang rumit mengelilingi area rak buku terkutuk.
+
+Berbekal senter dengan baterai baru dan handuk mandi kuning telur kesayangannya (lebih sebagai jimat keberuntungan daripada senjata), Barnaby bersembunyi di balik meja referensi, jantungnya berdebar seperti genderang suku yang sedang mempersiapkan ritual penting. Keheningan perpustakaan di malam hari terasa pekat, hanya diselingi oleh dengungan samar lampu neon darurat dan suara detak jam dinding tua yang sepertinya menghitung mundur menuju sesuatu yang tak terhindarkan.
+
+Lalu, terdengar suara itu. Gemerisik lembut. Gesekan. Bel kecil berdering samar. Barnaby menahan napas, mengarahkan senternya seperti senjata proton ke arah suara.
+
+Cahaya menembus kegelapan dan mengungkapkan... seekor tikus. Bukan tikus biasa. Ini adalah tikus yang tampak sangat puas dengan dirinya sendiri, dengan ukuran yang menunjukkan pola makan yang kaya akan karbohidrat curian. Dan di belakangnya, diseret dengan susah payah, adalah handuk mandi kuning telur kesayangan Barnaby. Handuk itu basah kuyup, dan saat tikus itu bergerak, ia meninggalkan jejak... ya, popcorn basah.
+
+## Epilog yang Agak Lembab
+
+Saat itulah semuanya menjadi jelas bagi Barnaby, seperti paragraf pembuka dalam novel misteri yang bagus setelah Anda membaca halaman terakhir. Tikus cerdik ini, entah bagaimana, telah berhasil menyusup ke loker staf atau mungkin menemukan tempat jemuran internal rahasia tempat Barnaby mengeringkan handuknya setelah sesi pembersihan darurat akibat tumpahan kopi. Tikus itu menggunakan handuk super penyerap Barnaby sebagai alas tidur mewah di sarangnya yang lembab (kemungkinan besar di dekat pipa tua yang sedikit bocor di ruang bawah tanah). Popcorn basah itu? Itu adalah remah-remah dari camilan curian (milik Grizelda, kemungkinan besar) yang jatuh dan menjadi lembab karena kontak terus-menerus dengan handuk yang basah.
+
+Tepat saat Barnaby sedang memproses wahyu yang agak antiklimaks ini, Grizelda muncul, membawa sapu seperti tongkat kerajaan, siap untuk perang melawan hama pengerat. "Aha! Tertangkap kau, pencuri popcorn!" serunya, sebelum menyadari kehadiran Barnaby dan handuknya yang ternoda. Tak lama kemudian, Penelope juga muncul, masih mencari novel romannya. "Oh, itu dia yang kuning berkelebat!" katanya, menunjuk tikus yang sekarang berusaha menyembunyikan handuk di balik kamus besar. "Saya pikir saya mulai gila!"
+
+Barnaby, dengan campuran rasa lega, jijik, dan sedikit kekaguman pada kecerdikan hewan pengerat itu, berhasil merebut kembali handuknya (yang jelas membutuhkan pemutihan nuklir). Dia mencapai gencatan senjata diam-diam dengan Grizelda untuk berinvestasi dalam perangkap tikus ultrasonik dan mungkin meninggalkan beberapa popcorn berkualitas rendah sebagai persembahan damai. Misteri popcorn basah telah terpecahkan, bukan oleh hantu atau konspirasi, tetapi oleh seekor tikus dengan selera interior yang mahal dan kebersihan pribadi yang dipertanyakan. Keteraturan mungkin telah sedikit terusik, tetapi setidaknya, alam semesta masih masuk akal, dalam caranya sendiri yang aneh dan agak lembab.
+
+---
+**Illustration:** "A comically large, well-fed rat struggling to drag a soaking wet, pale yellow bath towel with faded rubber duck patterns across a library floor, leaving a trail of damp popcorn behind it. In the background, a flustered librarian wearing thick glasses shines a flashlight beam on the scene, looking utterly bewildered. Bookshelves line the walls, one labeled 'Questionable Hydrology'."

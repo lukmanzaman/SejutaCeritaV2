@@ -1,0 +1,48 @@
+# Manual Penanganan Kerikil Kosmik dan Kopi Pagi
+
+## Pagi yang Hampir Sempurna, Lalu Ada Batu dari Langit
+
+Barnaby Purbawisesa adalah seorang pria yang hidupnya diatur oleh presisi yang biasanya hanya ditemukan dalam jam atom atau resep kue lapis nenek-nenek yang sangat kompetitif. Pagi itu, seperti 1.347 pagi sebelumnya, dimulai dengan ritual penyeduhan kopi Kolombia Supremo menggunakan metode *pour-over* dengan suhu air 93.7 derajat Celsius (tidak kurang, tidak lebih, karena 93.6 membuat kopi terasa seperti air bekas cucian kaos kaki dan 93.8 membuatnya terasa seperti amarah cair). Tujuannya hari ini jelas: meneguk kopi surgawi ini, lalu melesat ke Toko Buku "Aksara Langka" untuk merebut edisi pertama *Seni Kerdil, Jiwa Raksasa: Panduan Komprehensif Bonsai untuk Pemula yang Ambisius*, yang menurut informan terpercayanya (seorang pensiunan pustakawan bernama Ibu Retno yang berkomunikasi hanya melalui kartu pos bergambar kucing) akan tiba pagi ini.
+
+Semua berjalan sesuai jadwal mikroskopis Barnaby. Aroma kopi mulai mengisi dapurnya yang steril ketika tiba-tiba terdengar suara *gedebuk* yang tidak elegan dari halaman belakang. Bukan suara ledakan dahsyat ala film Hollywood, lebih seperti suara seseorang menjatuhkan sekarung kentang dari lantai dua. Barnaby, dengan alis berkerut karena gangguan tak terjadwal ini, mengintip dari jendela. Di sana, tepat di tengah-tengah hamparan Petunia "Ungu Bangsawan" kesayangannya yang dirawat dengan pupuk organik impor dari lereng Alpen Swiss, teronggok sebuah batu kehitaman seukuran kelapa muda yang sedikit penyok. Batu itu berasap tipis, seolah baru saja selesai sesi sauna yang intens. Petunianya, tentu saja, kini menjadi sejarah tragis dalam dunia florikultura pribadi Barnaby.
+
+## Formulir 7B-Alpha dan Seragam Hijau Pupus yang Menyakitkan Mata
+
+Sebelum Barnaby sempat memproses kehilangan petunianya atau mempertimbangkan implikasi kosmologis dari batu tersebut (yang sejujurnya berada di urutan ke-7 dalam daftar prioritasnya saat itu, setelah kopi, buku bonsai, debu di rak buku, jadwal menyiram kaktus, tagihan listrik, dan misteri kaus kaki yang hilang di mesin cuci), bel pintunya berdering dengan nada mendesak yang biasanya diasosiasikan dengan petugas pajak atau salesman ensiklopedia yang gigih.
+
+Di depan pintu berdiri seorang pria dengan seragam berwarna hijau pupus yang begitu memilukan hingga mata Barnaby terasa perih. Seragam itu memiliki jumlah saku yang secara matematis tidak mungkin – beberapa bahkan tampak tumpang tindih dalam dimensi yang agak meragukan. Pria itu memperkenalkan dirinya sebagai Hardjono dari "Dinas Pengawasan Benda Jatuh Sporadis dan Tak Diundang" (DPBJSTU), sebuah lembaga pemerintah yang keberadaannya baru Barnaby sadari detik itu juga, dan sejujurnya, berharap bisa segera lupakan.
+
+"Selamat pagi," kata Hardjono dengan nada datar yang menyiratkan bahwa 'selamat' adalah konsep relatif yang tidak berlaku dalam yurisdiksi DPBJSTU. "Kami mendeteksi adanya peristiwa kejatuhan objek non-terestrial minor di properti Anda. Sesuai Prosedur Operasional Standar pasal 14 ayat 3b sub-bagian Zeta, Anda diwajibkan mengisi Formulir 7B-Alpha: Laporan Awal Dampak Objek Ekstraterestrial Non-Ancaman Tingkat Minor. Mohon dilengkapi sebelum pukul 09.00 Waktu Standar Birokrasi." Hardjono menyerahkan setumpuk kertas karbon rangkap lima yang tebalnya bisa menyaingi novel perang dan damai. "Kegagalan memenuhi kewajiban ini akan mengakibatkan karantina sementara properti untuk Observasi Potensi Kontaminasi Partikel Asing Non-Regulasi, sesuai Peraturan Daerah No. 42 tentang Insiden Luar Angkasa Skala Lingkungan Rukun Tetangga."
+
+Barnaby menatap formulir itu dengan nanar. Pertanyaan pertama: "Deskripsikan suara dampak objek (pilih salah satu: gedebuk, jedor, pletak, desis misterius, simfoni kehancuran alam semesta skala kecil, lainnya - jelaskan dalam 500 kata)." Kopi paginya mulai terasa seperti ambisi yang mendingin. Buku bonsai impiannya terasa semakin jauh.
+
+## Federasi Lumut Antargalaksi dan Diplomasi Sendok Garpu
+
+Saat Barnaby sedang merenungkan apakah aroma batu itu lebih mirip roti panggang gosong atau "kesedihan mendalam yang terdistilasi" (pertanyaan nomor 7), keributan lain muncul. Kali ini dari arah pagar pembatas. Bu Laksmi, tetangga sebelah yang meyakini bahwa sinyal Wi-Fi sebenarnya adalah bisikan dari peradaban kadal bawah tanah dan bahwa kucingnya adalah reinkarnasi seorang firaun Mesir, menerobos masuk dengan mata berbinar-binar fanatik.
+
+"Barnaby! Akhirnya mereka datang!" serunya, sambil mengacungkan sendok sup dan garpu makan seolah itu adalah alat komunikasi canggih. "Itu bukan batu biasa! Itu kapsul utusan dari Federasi Lumut Antargalaksi! Mereka datang untuk memperingatkan kita tentang konspirasi margarin global!"
+
+Sebelum Barnaby bisa menjelaskan bahwa ia lebih khawatir tentang konspirasi formulir rangkap lima, Bu Laksmi sudah berada di dekat meteor itu, menyanyikan lagu anak-anak dengan nada sumbang sambil mengetuk-ngetukkan sendok dan garpunya ke permukaan batu berasap itu. "Wahai Duta Lumut yang Agung," ia bernyanyi, "terimalah salam kami, makhluk karbon rendahan. Apakah Anda membawa pesan tentang diskon supermarket minggu ini?"
+
+Barnaby kini terjebak di antara kewajiban birokrasi kosmik dan diplomasi antarspesies tingkat RT yang melibatkan peralatan makan. Dia mencoba mengisi formulir ("Apakah objek menunjukkan tanda-tanda kehidupan? Ya/Tidak/Mungkin/Tergantung Definisi 'Hidup'") sambil secara halus mencoba mendorong Bu Laksmi menjauh dari "bukti properti insiden" sebelum Hardjono kembali dan menambahkan formulir pelanggaran protokol komunikasi antarplanet.
+
+## Krisis Pena dan Perjalanan Mencari Alat Tulis
+
+Situasi mencapai titik kritis baru ketika pena kesayangan Barnaby, sebuah pena tinta Jerman presisi tinggi yang diwariskan dari kakeknya (seorang akuntan yang sangat teliti), memutuskan untuk kehabisan tinta tepat di kolom tanda tangan "Deklarasi Tidak Adanya Niat Jahat dari Objek". Kepanikan mulai merayapi pembuluh darah Barnaby.
+
+Toko alat tulis langganannya, "Sumber Ilmu", ternyata tutup. Sebuah catatan tulisan tangan di pintu menyatakan: "Tutup hari ini untuk merayakan Hari Apresiasi Keheningan Spontan Nasional. Harap jangan berisik." Barnaby menggeram. Dia terpaksa melakukan perjalanan darurat ke pusat kota, sebuah misi yang penuh bahaya. Trotoar dipenuhi lubang-lubang kecil berasap – tampaknya batu dari langit sedang musimnya hari itu – dan kerumunan orang panik menimbun tisu toilet dan mi instan setelah sebuah stasiun berita lokal melaporkan "Invasi Hujan Batu Mematikan dari Sabuk Asteroid" (lengkap dengan grafis komputer murahan bergambar batu meledak).
+
+Setelah melewati rintangan yang mirip video game arkade tahun 80-an, Barnaby akhirnya menemukan sebuah toko barang antik yang remang-remang. Pemiliknya, seorang pria tua dengan kacamata setebal dasar botol soda, setuju untuk memberikan sebuah pena antik berfungsi dengan imbalan sesuatu yang "bernilai setara". Barnaby, dalam keputusasaannya, menawarkan satu-satunya hal berharga yang bisa ia pikirkan: fotokopi resep rahasia pupuk Petunia "Ungu Bangsawan" miliknya. Transaksi absurd itu berhasil.
+
+## Resolusi Lumut Mars dan Kopi Dingin
+
+Barnaby tiba kembali di rumahnya pada pukul 08:59:50, terengah-engah, dengan pena antik di tangan. Hardjono sudah berdiri di depan pintu, siap menempelkan segel karantina kuning-hitam yang tampak mengancam. Bu Laksmi masih berada di halaman belakang, kini mencoba menawarkan teh chamomile kepada meteor tersebut ("Mungkin Anda lelah setelah perjalanan jauh, wahai Batu Bijaksana?").
+
+Dengan tangan gemetar, Barnaby menandatangani formulir di detik-detik terakhir. Hardjono mengambilnya, memindai dengan alat yang mengeluarkan bunyi *bip-bup* generik, lalu mengangguk. "Sesuai prosedur," gumamnya. Dia kemudian mendekati meteor itu, mengeluarkan penjepit panjang dari salah satu sakunya yang tak terhitung jumlahnya, dan menjepit batu itu.
+
+"Ah, ya," kata Hardjono sambil memeriksa label mikroskopis di sisi batu yang baru terlihat. "Ini hanya pengiriman sampel lumut Mars terbaru untuk Kebun Binatang Reptil Sektor 7G. Salah alamat, rupanya. Biasa terjadi pada hari Selasa." Tanpa penjelasan lebih lanjut, dia memasukkan meteor – atau lebih tepatnya, paket berisi lumut Mars – ke dalam tas jinjing kain bergambar anak kucing, mengangguk sekali lagi pada Barnaby, dan berjalan pergi menuju mobil dinasnya yang tampak seperti perpaduan antara mobil pos dan kapal selam mini.
+
+Barnaby ditinggalkan sendirian di tengah kekacauan. Petunianya hancur. Kopi paginya sudah dingin dan terasa seperti kekecewaan cair. Formulir 7B-Alpha salinan kelima tertinggal di tangannya sebagai suvenir absurd. Dan buku bonsai *Seni Kerdil, Jiwa Raksasa*? Kemungkinan besar sudah diadopsi oleh kolektor lain yang paginya tidak diganggu oleh kerikil kosmik yang salah alamat dan birokrasi antarplanet tingkat RT. Hari Barnaby telah dirusak, bukan oleh ancaman dari luar angkasa, tetapi oleh serangkaian tugas sampingan fana yang jauh lebih melelahkan. Dia mendesah, menatap salinan formulir itu, dan bertanya-tanya apakah ada kolom untuk mengklaim kompensasi atas kerusakan petunia dan kewarasan.
+
+---
+**Illustration:** "A man in a ridiculously pocketed, painfully bright green uniform (Hardjono) casually picks up a coconut-sized, slightly smoking meteorite with long tongs, about to place it into a cute kitten-print tote bag. In the background, a frustrated man in pajamas (Barnaby) holds a thick stack of forms, while a frantic neighbour (Bu Laksmi) tries to offer a cup of tea to the spot where the meteorite was, looking utterly bewildered. The garden is slightly messy with a destroyed flower patch."

@@ -1,0 +1,46 @@
+# Epik Santan Kelurahan Mekar Jaya
+
+## Di Mana Ambisi Bertemu Kelapa Parut
+
+Pameran Budaya Tahunan Kelurahan Mekar Jaya tahun ini mengusung tema yang terdengar agung: "Simfoni Rasa Nusantara: Merajut Tradisi dalam Setiap Gigitan". Namun, di balik spanduk berkilauan (yang dicetak dengan diskon besar-besaran dari percetakan langganan Pak Lurah), tema tak resminya jauh lebih spesifik dan, terus terang, lebih basah: Santan. Ya, cairan putih keruh hasil perasan kelapa parut itu entah bagaimana menjadi bintang utama, pusat gravitasi dari seluruh acara yang dipusatkan di aula serbaguna kelurahan yang pendingin udaranya lebih sering mengeluarkan suara mendesah daripada udara dingin.
+
+Koordinator lapangan acara ini adalah Budi Pekerti, seorang staf bagian arsip dan dokumentasi yang lebih terbiasa berurusan dengan map kertas berwarna coklat dan kutu buku daripada dengan potensi perang dingin antar-RT yang dipicu oleh perbedaan viskositas santan. Penunjukannya bukan karena kompetensinya di bidang event management – sebuah bidang yang sama asingnya bagi Budi seperti konsep fisika kuantum bagi seekor tapir – melainkan karena semua orang yang lebih kompeten (atau setidaknya lebih pandai berkelit) berhasil menemukan alasan mendesak untuk tidak terlibat. "Rapat koordinasi dadakan tentang efisiensi penggunaan staples," adalah alasan Kepala Seksi Kesejahteraan Rakyat. Budi hanya bisa pasrah.
+
+Aula serbaguna itu sendiri telah disulap, atau setidaknya dicoba disulap, menjadi arena pamer budaya. Stan-stan dari berbagai Rukun Tetangga (RT) berjejer, masing-masing menampilkan kebanggaan kulinernya. Ada stan RT 01 dengan Tumpeng Mini Patriotik, stan RT 05 dengan aneka Kue Lumpur Warna-Warni Ceria, dan tentu saja, dua titan yang menjadi pusat perhatian (dan sumber potensi sakit kepala Budi): Stan RT 03 dengan Rendang Daging Sapi Warisan Leluhur Turun-temurun Sejak Zaman Majapahit (klaim yang agak diragukan akurasinya), dan Stan RT 07 dengan Gulai Kepala Ikan Kakap Merah Inovasi Milenial yang Mengguncang Dunia Persilatan (judul yang jelas dibuat oleh tim humas RT 07 yang baru lulus kursus marketing digital). Keduanya, tentu saja, sangat membanggakan keaslian dan superioritas santan mereka.
+
+Suasana agak tegang. Para penjaga stan saling melirik curiga. Terutama antara RT 03 dan RT 07. Ibu-ibu dari RT 03 mengklaim santan RT 07 terlalu encer, "Pasti pakai santan instan sachet-an itu!" bisik mereka cukup keras untuk didengar sampai ke Kutub Utara. Sementara bapak-bapak dari RT 07 membalas bahwa rendang RT 03 santannya terlalu kental dan berminyak, "Kolesterol berjalan itu namanya, bukan budaya!"
+
+Di tengah potensi konflik horizontal berbasis kelapa ini, Pak Lurah, seorang pria dengan ambisi politik setinggi pohon kelapa gading namun dengan pemahaman teknologi setara batu kali, bersikeras memasang "Sistem Pengatur Kelembaban Udara Presisi Tinggi Berbasis Sensor Optik" – nama keren untuk sebuah mesin berdengung buatan Tiongkok yang dibelinya dari toko online dengan ulasan bintang tiga koma dua. "Untuk menjaga integritas aroma santan nusantara, Bud!" serunya pada Budi, sambil menepuk mesin yang tampak sedikit miring itu. Budi hanya mengangguk, mencatat dalam hati bahwa kabel daya mesin itu dicolokkan ke stopkontak dinding yang sudah terkenal reputasinya sebagai "Stopkontak Paling Goyah se-Kelurahan Mekar Jaya". Detail kecil yang mungkin tidak penting. Mungkin.
+
+## Munculnya Sang Pakar dan Meningkatnya Suhu Persaingan
+
+Untuk menambah semarak (dan kerumitan), panitia (baca: Pak Lurah) mengundang seorang "pakar santanologi independen", Dr. Bramantyo Kuncoro. Sosok ini muncul dengan kacamata tebal, jas yang sedikit kebesaran, dan sebuah alat aneh menyerupai garpu tala raksasa yang diklaimnya bisa "mendeteksi frekuensi vibrasi molekul santan murni". Ia berkeliling dari stan ke stan, mencicipi sedikit, lalu mengetukkan garpu talanya ke mangkuk sambil memasang ekspresi serius seperti seorang dokter mendiagnosis penyakit langka.
+
+"Hmm, vibrasinya agak... sumbang di oktaf ketiga," gumamnya di stan RT 03, membuat ibu-ibu penjaga stan hampir pingsan karena cemas. "Kalau yang ini," katanya di stan RT 07, "ada sedikit distorsi harmonik pada nada G kres minor." Bapak-bapak RT 07 langsung berdebat apakah itu pujian atau hinaan. Budi hanya bisa memijat pelipisnya. Ia lebih khawatir pada antrean panjang di stan RT 02 yang membagikan Es Cendol Gratis Sepuasnya – satu-satunya stan yang tidak peduli pada vibrasi molekul santan dan lebih fokus pada kuantitas.
+
+Persaingan antara RT 03 dan RT 07 mencapai puncaknya saat Dr. Bramantyo dijadwalkan mengumumkan "Juara Santan Paling Otentik". Kedua kubu sudah menyiapkan yel-yel. Suasana aula menjadi panas, bukan hanya karena pendingin udara yang bekerja setengah hati, tapi juga karena tensi yang bisa diiris dengan pisau roti.
+
+## Klimaks Berkabut dan Misteri Wig yang Hilang
+
+Tepat ketika Dr. Bramantyo mengangkat garpu tala saktinya untuk memberikan penilaian akhir di depan stan RT 03 dan RT 07 yang saling berhadapan seperti dua gladiator kelapa, mesin pengatur kelembaban udara canggih (tapi murah) milik Pak Lurah memutuskan inilah saatnya untuk bersinar. Alih-alih mengatur kelembaban, mesin itu mulai mengeluarkan bunyi seperti kucing tersedak lalu menyemburkan uap air dalam jumlah masif. Bukan uap air biasa, tapi uap yang entah bagaimana berhasil menangkap aroma campuran rendang, gulai, kue lumpur, dan sedikit bau kabel terbakar dari stopkontak yang goyah. Dalam sekejap, aula dipenuhi kabut putih tebal beraroma santan ambigu.
+
+Visibilitas menurun drastis. Orang-orang mulai batuk. Di tengah kekacauan berkabut itu, sebuah tragedi kecil terjadi. Kepala Ikan Kakap Merah dari stan RT 07, yang permukaannya menjadi licin akibat kelembaban ekstrem, meluncur dengan anggun dari piring pajangannya, terbang sejenak di udara berkabut seperti misil balistik bersirip, dan mendarat tepat di atas kepala Dr. Bramantyo Kuncoro.
+
+Hasilnya spektakuler. Bukan hanya kepala ikan itu menempel di sana sejenak sebelum jatuh dengan bunyi 'plop' yang basah, tapi benturannya berhasil melucuti sesuatu yang penting dari Dr. Bramantyo: wig-nya. Di bawah wig coklat lebat itu, terungkaplah kepala plontos mengkilap yang sama sekali tidak tampak seperti milik seorang doktor santanologi.
+
+Kepanikan ringan berubah menjadi kebingungan massal. Dr. Bramantyo, kini tanpa wig dan dengan sedikit kuah gulai di dahinya, tampak panik. Ia bergumam sesuatu tentang "frekuensi vibrasi yang salah" sebelum mencoba menyelinap pergi menembus kabut.
+
+## Resolusi yang Agak Lembek dan Kembalinya Ketenangan Arsip
+
+Di tengah kekacauan, Budi Pekerti, didorong oleh insting purba untuk menghentikan sumber masalah (dan mungkin sedikit terinspirasi oleh film aksi yang ditontonnya semalam), berlari menuju stopkontak goyah itu. Dengan satu tarikan mantap – yang hampir membuatnya ikut tersengat listrik – ia berhasil mencabut kabel mesin pengatur kelembaban. Mesin itu terbatuk untuk terakhir kalinya, lalu diam. Kabut perlahan menipis.
+
+Dr. Bramantyo yang asli, yang ternyata bernama asli Ujang dan sehari-hari berjualan jamu kuat keliling, sudah menghilang ditelan keramaian, meninggalkan wig-nya sebagai satu-satunya bukti eksistensinya di pameran itu. Persaingan RT 03 dan RT 07 mendadak padam, keduanya terlalu malu dengan insiden kepala ikan terbang dan kabut santan untuk melanjutkan permusuhan.
+
+Pak Lurah, dengan kemampuan improvisasi politik yang mengagumkan, segera naik ke panggung darurat (sebuah meja plastik yang reyot). "Saudara-saudara!" serunya dengan suara berwibawa. "Apa yang baru saja terjadi adalah... eh... demonstrasi multisensori interaktif! Untuk menunjukkan betapa pentingnya kelembaban yang tepat dalam melestarikan aroma otentik kuliner nusantara! Tepuk tangan untuk tim teknologi kita!" Beberapa orang yang masih bingung bertepuk tangan ragu-ragu.
+
+Pameran ditutup lebih awal. Satu-satunya pemenang hari itu adalah stan Es Cendol RT 02, yang berhasil menghabiskan semua dagangannya karena semua orang butuh sesuatu yang dingin dan manis setelah insiden kabut panas.
+
+Budi kembali ke ruang arsipnya yang tenang dan berdebu. Ia bersumpah dalam hati, sambil menyortir ulang map-map kasus sengketa tanah tahun 1987, bahwa ia tidak akan pernah lagi mau berurusan dengan pameran, kelapa, atau mesin pengatur kelembaban udara diskonan. Saat merapikan laci, ia menemukan notulen rapat lama dari lima tahun lalu, tentang evaluasi "Pameran Inovasi Desa" yang juga berakhir kacau karena "mesin pembuat efek asap otomatis" yang dibeli dari sumber yang sama mengalami malfungsi serupa. Rupanya, sejarah di Kelurahan Mekar Jaya tidak hanya berulang, tapi juga memiliki selera humor yang sangat spesifik dan agak lembab.
+
+---
+**Illustration:** "A chaotic scene inside a community hall during a cultural exhibition. Thick, milky-white fog fills the air. In the foreground, a man in a cheap suit (Budi) frantically unplugs a sputtering, oddly shaped machine from a sparking wall socket. In the mid-ground, a large fish head is comically falling off the bald, shiny head of a man (Dr. Bramantyo) who is losing his wig and trying to escape. Panicked attendees and messy food stalls are visible through the fog. The overall mood is absurdly humorous and slightly disastrous."

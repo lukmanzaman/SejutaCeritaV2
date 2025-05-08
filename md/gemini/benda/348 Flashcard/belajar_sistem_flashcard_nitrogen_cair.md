@@ -1,0 +1,46 @@
+# Kamus Portabel Berpendingin Udara
+
+## Tentang Seorang Pemuda dan Obsesinya yang Membeku
+
+Barnaby Buttercup, seorang individu yang namanya terdengar seperti karakter dari buku cerita anak-anak yang ditulis oleh seseorang yang sedang demam tinggi, memiliki keyakinan teguh. Keyakinan ini, seperti kebanyakan keyakinan teguh, tidak terlalu didukung oleh bukti empiris yang diterima secara luas, tetapi lebih oleh semacam gema internal yang meyakinkan Barnaby bahwa dia berada di jalur yang benar, atau setidaknya jalur yang sangat menarik. Keyakinannya adalah bahwa otak manusia, organ yang terkenal licin dan sulit diatur itu, bekerja jauh lebih efisien pada suhu mendekati titik beku absolut.
+
+"Logis, bukan?" katanya suatu sore kepada teman sekamarnya, Reginald, sambil menunjuk kepalanya sendiri dengan sendok es krim (yang kebetulan sedang tidak berisi es krim, karena Barnaby cenderung menggunakan peralatan makan untuk tujuan ilustratif daripada kuliner). "Semakin dingin sirkuitnya, semakin cepat transmisinya. Seperti superkonduktor... tapi untuk pikiran!"
+
+Reginald, yang sedang sibuk mencoba memahami mengapa kaus kakinya selalu hilang satu pasang setiap kali dicuci (sebuah misteri yang jauh lebih mendesak baginya daripada neurosains hipotetis), hanya bergumam setuju. Dia sudah belajar bahwa berdebat dengan Barnaby tentang teori-teori anehnya sama produktifnya dengan mencoba mengajari ikan mas bermain catur.
+
+Obsesi terbaru Barnaby berpusat pada metode belajar yang sudah teruji waktu: sistem flashcard. Namun, bagi Barnaby, flashcard konvensional terasa... hangat. Lembek. Tidak efisien secara termal. Dia membayangkan informasi merembes perlahan dari kartu ke otaknya seperti madu kental di hari yang panas. Tidak, Barnaby menginginkan transfer pengetahuan yang tajam, cepat, dan, yang terpenting, dingin membeku. Solusinya, yang datang kepadanya dalam kilasan inspirasi (atau mungkin hanya karena dia baru saja membaca label peringatan pada tabung pemadam api), adalah nitrogen cair.
+
+## Proyek Manhattan Pribadi (Skala Jauh Lebih Kecil dan Lebih Aneh)
+
+Mendapatkan nitrogen cair ternyata lebih mudah dari yang diperkirakan, atau mungkin lebih tepatnya, lebih *aneh*. Barnaby menemukan sumbernya bukan di laboratorium universitas yang dijaga ketat, melainkan dari sebuah van berwarna pastel mencolok yang biasanya mangkal di taman kota, menjajakan apa yang diklaim sebagai "Gelato Galaksi - Pengalaman Rasa Luar Angkasa!". Pengemudi van, seorang pria bernama Pak Suryo yang memiliki kumis lebih lebat dari seekor walrus dan senyum yang menyiratkan dia tahu lelucon kosmik yang tidak diketahui orang lain, dengan senang hati menjual satu termos besar nitrogen cair kepada Barnaby setiap minggu. "Untuk proyek sains, Nak?" tanyanya, sambil mengedipkan mata dengan cara yang membuat Barnaby curiga Pak Suryo mungkin secara diam-diam adalah anggota masyarakat rahasia pecinta suhu rendah.
+
+Dengan pasokan terjamin, Barnaby mulai merakit apa yang disebutnya "Sistem Akselerasi Memori Krio-Aktif Buttercup Mark I", atau disingkat SAMKAB MKI. Pada dasarnya, ini adalah termos baja tahan karat berukuran besar yang dimodifikasi dengan serangkaian penjepit rumit yang dirancang untuk menahan flashcard tepat di atas permukaan nitrogen cair yang menggelegak pelan. Sebuah jendela kecil berlapis ganda memungkinkan Barnaby (yang dilengkapi dengan sarung tangan ski tebal dan kacamata las yang dipinjam dari departemen seni pahat) untuk melihat kartu tersebut.
+
+Proses belajarnya kini menyerupai ritual ilmiah yang salah arah. Barnaby akan duduk di sudut perpustakaan yang paling tidak mencolok (meskipun kepulan uap dingin yang terus-menerus keluar dari SAMKAB MKI membuatnya sama tidak mencoloknya dengan seekor gajah yang bermain terompet), dengan hati-hati menjepit flashcard berisi rumus kalkulus atau kosakata bahasa Latin ke dalam perangkatnya. Setelah beberapa detik, kartu itu akan menjadi kaku dan rapuh, dilapisi embun beku tipis.
+
+"Aha!" gumamnya, mendekatkan wajahnya ke jendela kecil, napasnya menciptakan kabut sesaat. "Coefficient of friction... mu... sama dengan... gaya gesek dibagi gaya normal! Dingin! Cepat! Efisien!"
+
+Reaksi orang-orang di sekitarnya bervariasi. Pustakawan utama, Nyonya Periwinkle, seorang wanita yang percaya bahwa keheningan adalah bentuk seni tertinggi, memandang Barnaby dengan kecurigaan mendalam, seolah-olah dia sedang mencoba menyelundupkan penguin ke bagian referensi. Mahasiswa lain cenderung menjaga jarak, sesekali melirik dengan campuran antara kebingungan dan kekaguman yang enggan. Ada desas-desus yang beredar bahwa Barnaby sebenarnya sedang mengembangkan senjata pembeku mini atau mencoba berkomunikasi dengan alien Antartika.
+
+Narator cerita ini (yaitu saya, yang mencoba memahami semua ini dari catatan Barnaby yang ditulis dengan buruk dan wawancara singkat dengan Reginald yang lebih tertarik membahas konspirasi mesin cuci) harus mengakui bahwa ada daya tarik tertentu pada dedikasi Barnaby. Dia mungkin sepenuhnya salah kaprah, tetapi dia salah kaprah dengan gaya dan keyakinan yang mengagumkan. Mungkin ada sesuatu yang bisa dipelajari dari flashcard beku ini, meskipun kemungkinan besar pelajaran itu lebih berkaitan dengan fisika termal daripada kalkulus.
+
+## Hari Penghakiman (dan Es yang Mencair)
+
+Hari ujian kalkulus pun tiba, sebuah peristiwa yang ditunggu-tunggu Barnaby dengan semangat seorang martir yang yakin akan kebenarannya. Dia membawa SAMKAB MKI-nya ke ruang ujian, mengabaikan tatapan heran pengawas dan dengusan samar dari sesama peserta ujian. Dia telah 'mengisi daya' flashcard-nya semalaman, memastikan setiap rumus tertanam dalam es pengetahuan murni.
+
+Namun, alam semesta, seperti yang sering dilakukannya, memiliki selera humor yang kejam. Mungkin karena getaran langkah kaki mahasiswa yang gugup, atau mungkin karena Pak Suryo secara tidak sengaja memberinya nitrogen cair 'kelas gelato' yang sedikit lebih tidak stabil, SAMKAB MKI mulai mengeluarkan suara mendesis yang tidak menyenangkan tepat saat ujian dimulai.
+
+Kemudian, dengan suara 'poof' yang agak mengecewakan diikuti oleh suara pecahan kaca yang halus, bagian bawah termos itu retak. Nitrogen cair, yang kini bebas dari penjaranya, mengalir keluar, langsung membekukan sebagian kecil lantai ubin menjadi lapisan es yang berbahaya dan menyelimuti kaki meja Barnaby dalam kabut putih tebal. Flashcard-nya, yang kini super-dingin dan rapuh, hancur berkeping-keping saat jatuh ke lantai, berubah menjadi debu kertas beku yang tidak berguna.
+
+Barnaby menatap kosong pada bencana kecil di kakinya. Rumus-rumus kalkulus yang seharusnya tersimpan dingin di otaknya kini terasa sama jauhnya seperti bintang-bintang. Pengawas ujian, setelah memastikan tidak ada yang terluka parah (selain harga diri Barnaby dan kebersihan lantai), dengan sopan meminta Barnaby untuk meninggalkan ruangan.
+
+## Epilog yang Manis dan Dingin
+
+Barnaby gagal total dalam ujian kalkulusnya. Namun, dalam putaran nasib yang hanya bisa dirancang oleh penulis komedi kosmik, kegagalannya membuka pintu lain. Saat membersihkan sisa-sisa SAMKAB MKI, dia menemukan sedikit sisa nitrogen cair. Dalam momen iseng (atau mungkin keputusasaan), dia menuangkannya ke dalam semangkuk adonan krim dan buah yang kebetulan ada di dapurnya (sisa dari eksperimen Reginald membuat kue). Hasilnya adalah gelato terenak yang pernah dia cicipi – lembut, halus, dan dingin secara instan.
+
+Informasi baru ini mengubah segalanya. Ternyata, 'Gelato Galaksi' Pak Suryo benar-benar dibuat dengan nitrogen cair, dan tekniknya, yang tanpa disadari dipelajari Barnaby melalui transaksi mingguan mereka, adalah kunci kelezatannya. Lupakan flashcard beku; Barnaby menemukan panggilan sejatinya.
+
+Beberapa bulan kemudian, "Krio-Krim Buttercup" dibuka. Kedai gelato kecil yang menggunakan versi modifikasi dari SAMKAB MKI (kali ini dirancang untuk membekukan krim, bukan kertas) untuk membuat gelato nitrogen cair instan di depan mata pelanggan. Barnaby, kini seorang pengusaha kuliner yang tidak sengaja, menjadi sensasi lokal. Dia masih kadang-kadang bergumam tentang efisiensi termal otak, tetapi sekarang dia lebih fokus pada titik beku sempurna untuk rasa stroberi. Reginald akhirnya menemukan kaus kakinya yang hilang (ternyata digunakan Barnaby sebagai filter darurat di salah satu prototipe SAMKAB MKI-nya), dan Nyonya Periwinkle di perpustakaan bisa kembali menikmati keheningan seninya, meskipun sesekali dia masih melirik curiga pada setiap termos yang dilihatnya. Pelajaran hari itu? Terkadang, jalan menuju pencerahan dilapisi dengan nitrogen cair dan diakhiri dengan semangkuk gelato yang enak.
+
+---
+**Illustration:** "A comical scene inside a quiet, old-fashioned library. In a corner, a flustered young man (Barnaby) wearing thick ski gloves and welding goggles frantically tries to read tiny flashcards held by metal tongs inside a large, steaming thermos labeled 'SAMKAB MKI'. Puffs of cold mist surround him, and a stern librarian peers suspiciously over her glasses from behind a desk piled high with books. A single, frozen flashcard lies shattered like glass on the floor."

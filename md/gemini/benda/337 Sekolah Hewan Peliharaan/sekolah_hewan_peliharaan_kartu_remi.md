@@ -1,0 +1,48 @@
+# Akademi Fauna Furtif dan Flop Terakhir
+
+## Institusi Pendidikan Paling Tidak Masuk Akal Sejak Roti Tawar Iris
+
+Akademi Hewan Peliharaan Unggul Barnaby Buttercup (AHPU-BB) bukanlah sekadar tempat penitipan hewan dengan ambisi berlebihan. Oh, tidak. Ia adalah sebuah institusi pendidikan tinggi swasta, yang biaya SPP per semesternya bisa membeli pulau kecil di Karibia—lengkap dengan seekor monyet pelayan yang skeptis. Terletak di pinggiran kota yang udaranya beraroma samar campuran antara biskuit anjing premium dan keputusasaan eksistensial kelas menengah, AHPU-BB mengklaim misi mulia: "Mengasah Potensi Terpendam Setiap Ekor dan Cakar." Tentu saja, "potensi terpendam" ini seringkali berarti kemampuan seekor anjing Chihuahua untuk menyeimbangkan buku telepon di hidungnya sambil melolongkan lagu kebangsaan, atau seekor kucing Persia yang bisa pura-pura mati dengan tingkat realisme yang mengganggu.
+
+Murid baru tahun ini, seekor kucing oranye dengan garis-garis yang tampak seperti seseorang mencoba menggambar peta sistem kereta bawah tanah London dalam keadaan mabuk, bernama Kepler. Bukan karena pemiliknya penggemar astronomi, tapi karena kucing itu punya kebiasaan menatap kosong ke angkasa seolah sedang menghitung kemungkinan adanya kehidupan cerdas di galaksi lain—atau mungkin hanya menunggu kaleng tuna berikutnya dibuka. Kepler mendapati dirinya terdampar di AHPU-BB setelah insiden kecil yang melibatkan vas antik Dinasti Ming dan lompatan yang sangat salah perhitungan.
+
+## Kurikulum Kardinal dan Kebingungan Kucing
+
+Hari pertama Kepler di AHPU-BB diisi dengan orientasi yang dipimpin oleh Profesor Squawkspeare, seekor burung beo Afrika Abu-abu yang bulunya lebih terawat daripada rambut kebanyakan bintang film dan memiliki kosakata yang mencakup lima bahasa serta berbagai macam bunyi alarm mobil. Profesor Squawkspeare, yang juga menjabat sebagai Kepala Sekolah merangkap Kepala Departemen Segala Sesuatu yang Penting, menjelaskan kurikulum inti.
+
+"Selamat datang, para intelek berkaki empat dan bersayap!" seru Profesor Squawkspeare dari tempat bertenggernya di atas tumpukan buku tebal berjudul *Mengapa Anjing Menggonggong pada Tukang Pos: Sebuah Tinjauan Ontologis*. "Di AHPU-BB, kita tidak hanya belajar 'duduk' atau 'ambil'. Kita melampaui hal-hal duniawi itu! Mata pelajaran unggulan kita, yang membedakan lulusan kita dari gerombolan hewan peliharaan biasa di taman, adalah... *Teori Lanjut Permainan Kartu dan Probabilitas Strategis*!"
+
+Kepler mengerjap. Ia mengira paling buruk akan dipaksa belajar cara menggunakan kotak pasir dengan benar (sesuatu yang sudah ia kuasai dengan keanggunan seorang bangsawan). Tapi kartu remi? Untuk apa? Apakah dunia sedang bersiap menghadapi invasi alien yang hanya bisa dikalahkan melalui turnamen poker antarspesies?
+
+Profesor Squawkspeare melanjutkan, "Ya! Poker, Bridge, Canasta, bahkan Solitaire tingkat kompetitif! Memahami nuansa *bluffing*, membaca *tell*—kedutan kumis yang tak kentara, kibasan ekor yang terlalu antusias—adalah kunci untuk menguasai dunia... atau setidaknya, menguasai tempat tidur terbaik di rumah."
+
+Kelas pertama Kepler adalah "Pengantar Seni Mengocok Kartu Tanpa Ibu Jari". Instrukturnya adalah seekor anjing Basset Hound bernama Humphrey, yang wajahnya tampak permanen sedih seolah baru saja diberi tahu bahwa biskuit terakhir di dunia telah dimakan. Humphrey mendemonstrasikan teknik mengocok kartu menggunakan kombinasi mulut, kaki depan, dan gravitasi, yang hasilnya lebih mirip ledakan konfeti daripada dek yang teratur. Sebagian besar kartu berakhir menempel di langit-langit atau di dalam mangkuk air Humphrey. "Intinya," Humphrey menggonggong pelan, "adalah niatnya."
+
+## Desas-desus Dek dan Deduksi yang Diragukan
+
+Suasana di AHPU-BB menjadi tegang dalam beberapa minggu berikutnya. Bukan hanya karena ujian tengah semester "Psikologi di Balik Kartu Joker" yang mendekat, tetapi karena desas-desus tentang hilangnya artefak paling berharga di akademi: Dek Keberuntungan Serendipity. Dek ini, menurut legenda (atau setidaknya menurut brosur akademi yang dicetak di atas kertas berkilauan), dikabarkan telah diberkati oleh seekor biksu Tibet yang juga seorang penjudi kompulsif. Siapa pun yang memegangnya konon tak terkalahkan dalam permainan kartu apa pun, bahkan jika mereka mencoba bermain Snap dengan kartu Tarot.
+
+Kecurigaan segera jatuh pada Algernon, seekor hamster Siria yang memiliki reputasi sebagai pengusaha pasar gelap remah roti dan serbuk gergaji. Algernon selalu terlihat sibuk, berlari di rodanya dengan kecepatan yang mencurigakan, matanya yang kecil berbinar seolah mengetahui rahasia alam semesta atau setidaknya di mana kacang paling enak disembunyikan. Para siswa—dari anjing pudel yang gugup hingga iguana yang apatis—mulai berbisik. Apakah Algernon menggunakan Dek Keberuntungan untuk memenangkan taruhan biji bunga matahari?
+
+Namun, ini adalah AHPU-BB, di mana logika seringkali mengambil cuti panjang tanpa pamit. Sementara semua mata tertuju pada Algernon (yang sulit dilakukan mengingat ukurannya yang kecil dan kecepatannya), Kepler tanpa sengaja menemukan petunjuk yang sebenarnya. Saat mencoba menangkap seekor lalat biru gemuk yang berdengung menjengkelkan di perpustakaan (yang sebagian besar berisi buku tentang cara tidur siang yang efisien), ia menyenggol rak buku berdebu. Di baliknya, bukan Dek Keberuntungan Serendipity, melainkan tumpukan kartu remi biasa dengan gambar anak kucing lucu di bagian belakangnya—jenis yang biasa dijual di toko-toko murah. Kartu-kartu itu tampak agak usang, beberapa ujungnya terlipat, dan ada bekas gigitan kecil di kartu Queen of Spades.
+
+Di sinilah sudut pandang berbeda masuk. Profesor Squawkspeare, saat diinterogasi (oleh seekor anjing detektif magang bernama Sherlock Bones), bersikeras bahwa dek yang hilang adalah artefak magis. Algernon, ketika akhirnya terpojok di dekat dispenser air, mencicit panik bahwa dia tidak tahu apa-apa tentang dek legendaris; dia hanya menimbun serutan kayu terbaik untuk musim dingin. Petugas kebersihan manusia, seorang pria bernama Dave yang tampak lelah dengan dunia, hanya mengangkat bahu dan bergumam, "Mungkin jatuh ke tempat sampah daur ulang. Atau mungkin dimakan si Humphrey. Sulit dibedakan kadang-kadang."
+
+## Turnamen Tahunan dan Kemenangan yang Tidak Disengaja
+
+Klimaks musim ajaran AHPU-BB adalah Turnamen Remi Antar-Spesies Tahunan. Hadiah utamanya? Persediaan makanan hewan gourmet selama setahun dan hak untuk tidak mandi selama sebulan penuh (hadiah yang sangat didambakan oleh banyak kontestan). Kepler, entah bagaimana, berhasil mencapai final, lebih karena lawan-lawannya terus-menerus terdistraksi oleh mainan berdecit atau keinginan mendadak untuk mengejar ekor mereka sendiri daripada karena kehebatannya bermain kartu.
+
+Lawan finalnya adalah Winston, seekor Bulldog Inggris dengan wajah keriput yang membuatnya tampak seperti sedang memikirkan makna hidup, padahal mungkin hanya memikirkan makan malam. Permainannya adalah Five-Card Draw. Winston memulai dengan kuat, tatapan matanya yang tajam (atau setidaknya, tidak tertutup lipatan kulit) mencoba mengintimidasi Kepler.
+
+Kepler, di sisi lain, lebih tertarik pada kilauan kartu Queen of Hearts. Apakah itu benar-benar berbentuk hati? Atau lebih mirip... ikan? Saat gilirannya tiba, alih-alih menukar kartu, Kepler mencoba menepuk kartu Queen of Hearts dari tangan Winston, mengira itu serangga yang menarik.
+
+Winston mendengus. Profesor Squawkspeare berdehem keras dari pinggir lapangan. Para penonton (terdiri dari berbagai hewan dan beberapa pemilik yang bingung) menahan napas. Dan kemudian... Winston mendengkur. Keras. Rupanya, kombinasi antara ketegangan permainan dan suhu ruangan yang nyaman telah membuatnya tertidur pulas, kepalanya terkulai di atas tumpukan chip pokernya (yang sebenarnya adalah biskuit berbentuk tulang).
+
+"Pemenangnya... Kepler!" seru Profesor Squawkspeare, setelah beberapa saat kebingungan. "Sebuah demonstrasi brilian dari strategi 'Gangguan Taktis Tak Terduga'! Sungguh jenius!"
+
+Dek Keberuntungan Serendipity? Ternyata tidak pernah benar-benar hilang. Itu adalah dek bergambar anak kucing yang ditemukan Kepler. Legenda itu diciptakan oleh pendiri akademi, Barnaby Buttercup (seorang pengusaha eksentrik yang percaya kucingnya bisa meramal cuaca), untuk menambah daya tarik mistis (dan biaya SPP). Bekas gigitan di Queen of Spades? Itu ulah Humphrey saat mencoba "mengocok" dek tersebut beberapa tahun lalu.
+
+Kehidupan di AHPU-BB kembali normal—atau senormal mungkin di tempat di mana hewan peliharaan diajari berjudi. Kepler, sang juara bertahan yang tidak disengaja, menghabiskan persediaan makanan gourmetnya dengan berbagi sedikit dengan Algernon (yang ternyata tidak sejahat itu) dan menggunakan hak tidak mandinya untuk tidur siang lebih lama di bawah sinar matahari. Karena pada akhirnya, di dunia yang absurd, terkadang kemenangan terbaik adalah yang paling tidak masuk akal.
+
+---
+**Illustration:** "A chaotic classroom scene in a pet school. A parrot professor in a tweed jacket lectures from a perch atop a pile of books. In the foreground, a Basset Hound mournfully fails to shuffle a deck of cards, sending them flying everywhere. An orange tabby cat (Kepler) bats playfully at a Queen of Hearts card held by a sleeping English Bulldog (Winston) at a poker table made of stacked dog biscuits. A hamster (Algernon) is suspiciously stuffing playing cards into his cheek pouches in the background. The overall style should be whimsical, slightly surreal, and very cluttered."

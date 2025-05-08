@@ -1,0 +1,52 @@
+# Insiden Geometris di Lorong Tahu
+
+## Birokrasi Berbentuk Aneh dan Bau yang Lebih Aneh Lagi
+
+Di kota Pulosari, sebuah entitas yang keberadaannya lebih sering menjadi bahan gosip daripada sumber pelayanan publik adalah Biro Manajemen Telur dan Terowongan (BMTT). Tujuan mulia pendiriannya telah lama terkubur di bawah tumpukan formulir rangkap tujuh dan memo internal yang ditulis dalam bahasa sandi birokratis yang hanya dipahami oleh segelintir orang yang mungkin sudah pensiun atau pindah ke divisi lain yang sama membingungkannya.
+
+Salah satu roda penggerak kecil dalam mesin raksasa BMTT adalah Barnaby "Barn" Jumantara. Posisinya: Staf Pelaksana Sub-Unit Pengarsipan Telur Non-Standar dan Varian Bentuk Minor. Pekerjaan sehari-harinya melibatkan pengukuran diameter, kelengkungan, dan kadang-kadang (jika sedang ada audit mendadak) tingkat keporian cangkang telur-telur yang menyimpang dari norma SNI (Standar Nasional Ideal Telur). Pada suatu Selasa pagi yang unremarkable, Barnaby menemukan sebuah anomali. Bukan sekadar telur lonjong yang agak penyok atau bulat sempurna yang mencurigakan, melainkan sebuah telur berbentuk… kubus. Atau setidaknya, sangat mendekati kubus, dengan sudut-sudut yang kikuk dan permukaan yang tampak ragu-ragu antara ingin melengkung atau tetap datar. Benda itu tergeletak di rak berlabel "Kategori IV: Penyimpangan Geometris Tak Terklasifikasi (Sementara)".
+
+Di sisi lain kota Pulosari, di kedalaman lembap terowongan swadaya masyarakat yang baru saja rampung (dibangun dengan semangat gotong royong dan dana kas RT untuk memperlancar distribusi tahu gejrot legendaris Mang Udin ke kompleks perumahan seberang sungai), Agnes Merpati sedang menjalankan tugasnya. Sebagai Kepala Divisi Inspeksi Keutuhan Terowongan Swadaya Masyarakat (sebuah jabatan yang ia emban dengan keseriusan setara ahli bedah saraf), Agnes tengah mengkalibrasi alat pengukur kelembapan dinding rakitannya – sebuah konstruksi ajaib dari sendok sup bengkok, antena radio bekas, dan baterai jam dinding. Tiba-tiba, alatnya berbunyi nyaring, bukan nada bip teratur yang menandakan kelembapan normal, melainkan suara mirip kucing terjepit pintu. Agnes mendekati sumber suara: sebuah retakan halus di dinding terowongan, tak lebih besar dari sehelai rambut Pak Lurah yang mulai menipis. Dari retakan itu, menguar bau samar. Bau yang sangat spesifik. Seperti telur rebus yang dilupakan di saku jaket selama tiga minggu musim kemarau.
+
+## Formulir Hilang dan Proposal Studi Kelayakan Cacing Tanah
+
+Barnaby, sebagai pegawai teladan yang memahami betapa pentingnya prosedur, segera berniat melaporkan penemuan telur kubus tersebut. Ia mengambil Formulir Penemuan Benda Asing Bentuk Geometris Tak Lazim (F-PBAGTL) rangkap lima. Namun, usahanya terhenti di meja administrasi. Formulir tersebut, menurut petugas administrasi yang sedang sibuk memilah staples berdasarkan warna, tidak bisa diproses tanpa tanda tangan persetujuan dari Kepala Divisi Sinkronisasi Kebijakan Telur Antar-Sektor, Kepala Bagian Validasi Dimensi Non-Organik, dan Koordinator Urusan Kerumahtanggaan Gudang Arsip. Ketiganya, secara kebetulan kosmik yang hanya bisa terjadi dalam dunia birokrasi, sedang mengikuti pelatihan "Membangun Sinergi Tim Melalui Interpretasi Noda Kopi pada Dokumen" di luar kota selama seminggu. Telur kubus itu kembali ke raknya, statusnya menggantung seperti nasib anggaran BMTT di akhir tahun fiskal.
+
+Sementara itu, Agnes, dengan semangat membara seorang detektif yang baru saja menemukan sidik jari di gagang pintu lemari es, menyerbu kantor Pak Lurah Baskoro. "Pak Lurah! Gawat! Ada retakan di terowongan tahu gejrot! Dan baunya… baunya seperti konspirasi, Pak! Konspirasi telur busuk!"
+
+Pak Lurah Baskoro, yang sedang khusyuk merancang diagram turnamen gaple antar-hansip, mengangkat sebelah alisnya. "Retakan? Bau telur? Tenang, Bu Agnes. Jangan gegabah. Begini saja, coba Ibu buat dulu proposal studi kelayakan mengenai potensi dampak retakan tersebut terhadap ekosistem mikro-fauna tanah, khususnya populasi *Lumbricus terrestris* di radius lima meter. Sertakan analisis SWOT, diagram Ishikawa, dan kalau bisa, sedikit sentuhan puisi tentang ketahanan infrastruktur swadaya. Nanti kita bahas di rapat koordinasi triwulan berikutnya."
+
+Agnes keluar dari kantor lurah dengan perasaan campur aduk antara ingin menyelamatkan dunia dan ingin melempar alat pengukur kelembapannya ke kolam ikan lele di depan kantor kelurahan.
+
+## Pertemuan di Kantin dan Memo yang Terlupakan
+
+Kekecewaan mempertemukan Barnaby dan Agnes di kantin BMTT siang itu. Di tengah aroma samar tumis kangkung dan dengungan mesin pendingin minuman yang suaranya mirip dengkuran seekor badak tua, mereka bertukar keluh kesah.
+
+"Telur kubus," gumam Barnaby sambil mengaduk es tehnya dengan tatapan kosong. "Mereka tidak mau memproses laporannya hanya karena formulirnya butuh tanda tangan orang yang sedang belajar menafsir noda kopi."
+
+"Telur?" Mata Agnes membelalak. "Bau di terowongan itu seperti telur busuk! Sangat busuk! Saya yakin ini ada hubungannya!"
+
+Barnaby mengerutkan kening. "Telur busuk… kubus… Saya seperti pernah membaca sesuatu." Ia mengorek-ngorek ingatan di antara katalog nomor seri telur puyuh dan peraturan tentang jarak antar sarang ayam petelur. "Ah! Sebuah memo lama di arsip! Proyek 'Optimalisasi Bentuk Telur untuk Penyimpanan Hemat Ruang'. Dibatalkan karena… kalau tidak salah ingat, hasilnya dianggap 'terlalu kaku secara estetika' dan 'berpotensi menimbulkan krisis identitas pada unggas'."
+
+Agnes terperanjat. "Proyek telur geometris? Di mana arsip itu?"
+
+Berbekal semangat baru, Agnes kembali ke kelurahan dan membongkar tumpukan arsip berdebu yang baunya mirip campuran kapur barus dan kekecewaan birokratis masa lalu. Di sana, terselip di antara proposal perbaikan got mampet tahun 1987 dan daftar pemenang lomba panjat pinang tahun 1992, ia menemukan sebuah peta tua Pulosari. Peta itu menunjukkan jaringan terowongan yang rumit di bawah kota, jauh lebih tua dan lebih luas daripada terowongan tahu gejrot yang baru seumur jagung. Salah satu garis putus-putus di peta itu berkelok-kelok dan berakhir tepat di titik yang ditandai sebagai "Gudang Penyimpanan Spesimen Eksperimental - Sektor T". Gudang arsip telur BMTT.
+
+Sementara itu, bau telur rebus basi dari retakan di terowongan tahu gejrot semakin menusuk hidung. Warga kompleks mulai berbisik-bisik, mengira sumur mereka telah dikutuk oleh arwah penunggu selokan atau sekadar dimasuki bangkai tikus berukuran jumbo.
+
+## Kebenaran yang Bau dan Solusi Berbahan Soda Kue
+
+Kecurigaan awal sempat melayang ke arah Mang Udin sendiri (mungkin ia punya resep rahasia tahu gejrot yang melibatkan fermentasi telur skala industrial) atau sabotase dari pedagang siomay di seberang jalan yang iri dengan kelancaran distribusi tahu gejrot. Namun, potongan-potongan puzzle mulai menyatu di benak Agnes dan Barnaby.
+
+Telur kubus. Memo proyek optimalisasi. Peta terowongan kuno. Bau telur busuk yang menyengat.
+
+Mereka menyimpulkan: terowongan kuno itu adalah saluran pembuangan rahasia dari proyek telur geometris yang gagal total puluhan tahun silam. Telur-telur berbentuk aneh – kubus, prisma, bahkan beberapa upaya berbentuk dodekahedron yang ambisius – yang tidak lolos uji kelayakan terbang (ayam-ayam menolak mengeraminya) dibuang begitu saja ke sistem bawah tanah ini. Bertahun-tahun terpendam dalam kegelapan lembap, telur-telur avant-garde ini membusuk, melepaskan gas metana dan hidrogen sulfida dalam konsentrasi yang cukup untuk membuat musang pingsan. Pembangunan terowongan tahu gejrot yang baru, dengan segala semangat gotong royongnya, secara tak sengaja telah melubangi salah satu saluran limbah telur busuk purba ini. Telur kubus yang ditemukan Barnaby? Mungkin sebuah artefak yang entah bagaimana tersedot kembali ke sistem arsip melalui pipa ventilasi yang salah sambung atau sekadar korban salah katalogisasi oleh petugas arsip sebelumnya yang sedang mengantuk.
+
+Berbekal peta yang sudah menguning, telur kubus yang mulai retak di sudutnya, dan presentasi PowerPoint darurat yang dibuat Agnes (lengkap dengan grafik batang yang menunjukkan peningkatan intensitas bau dari hari ke hari), mereka kembali menghadap Pak Lurah. Kali ini, mungkin karena aroma telur busuk sudah mulai tercium samar hingga ruang kerjanya, atau mungkin karena grafik pai buatan Agnes terlihat sangat menyakinkan, Pak Lurah akhirnya setuju untuk bertindak.
+
+Maka, dibentuklah Satuan Tugas Khusus Penanganan Insiden Aroma Tak Sedap Berbasis Unggas (STKPIATSBU), yang segera mengadakan rapat perdana untuk membentuk sub-komite perumusan masalah, sub-komite pencarian solusi, dan sub-komite desain logo satuan tugas. Solusi akhir yang disepakati, setelah melalui perdebatan sengit mengenai jenis semen yang paling efektif menyerap bau belerang, adalah menambal retakan tersebut dengan campuran adukan semen super, pasir sungai pilihan, dan satu karung penuh soda kue – resep rahasia Agnes yang terbukti ampuh menghilangkan bau kaus kaki basah. Jaringan terowongan kuno berisi limbah telur geometris? Itu diklasifikasikan ulang sebagai "Situs Arkeologi Potensial dengan Akses Terbatas karena Alasan Sanitasi" dan dilupakan secepat mungkin.
+
+Barnaby mendapat promosi menjadi Kepala Sub-Bagian Pengawasan Telur Bentuk Eksotis dan Problematik, yang memberinya hak istimewa berupa kursi kantor dengan bantalan sedikit lebih tebal. Agnes dianugerahi penghargaan "Inovator Sanitasi Terowongan Tingkat Kelurahan" dan dana untuk riset lanjutan (yang ia gunakan untuk membeli lebih banyak sendok sup dan radio rusak). Bau telur busuk perlahan sirna dari Pulosari, digantikan kembali oleh aroma familiar bawang merah goreng dan cabai rawit dari tahu gejrot Mang Udin yang kini mengalir lancar tanpa hambatan di bawah tanah. Kehidupan kembali normal, atau setidaknya, senormal yang bisa diharapkan dari sebuah kota yang memiliki Biro Manajemen Telur dan Terowongan.
+
+---
+**Illustration:** "A humorously serious-looking man in a slightly-too-small office uniform (Barnaby) holding a perfectly cube-shaped egg, squinting at a ridiculously complex, hand-drawn map of tunnels tacked to a corkboard. Beside him, a woman in a hard hat (Agnes) kneels dramatically, sniffing a tiny crack in a damp tunnel wall with a bizarre contraption made of cutlery and an old radio antenna. In the blurry background, a bored-looking official (Pak Lurah) absently tries to tie a knot in a string of sausages."

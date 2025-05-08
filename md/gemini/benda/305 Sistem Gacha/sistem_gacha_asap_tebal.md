@@ -1,0 +1,42 @@
+# Mesin Nasib Kotapraja Mengepul Lagi
+
+## Awan Kelabu yang Rutin dan Sedikit Mengganggu
+
+Kota Astagina terkenal karena tiga hal: rendang terenak se-provinsi (klaim yang selalu diperdebatkan oleh kota sebelah), populasi kucing liar yang secara statistik mustahil, dan tentu saja, Kepulan Besar yang muncul setiap Selasa pagi pukul 09:17 tepat. Kepulan ini bukan sembarang asap knalpot atau kebakaran pabrik tahu ilegal. Ini adalah Asap Resmi Pemerintah Kota, produk sampingan dari Mekanisme Alokasi Sumber Daya Berbasis Keberuntungan™ yang lebih dikenal warga sebagai Mesin Gacha Raksasa di alun-alun.
+
+Asapnya tebal, berwarna abu-abu kecoklatan yang aneh, dan memiliki aroma samar seperti kaus kaki basah yang dipanggang di atas ban bekas. Biasanya, asap ini akan menyelimuti pusat kota selama kurang lebih dua jam sebelum akhirnya terbawa angin entah ke mana, meninggalkan lapisan debu halus pada segala sesuatu dan perasaan getir kolektif di antara penduduk.
+
+Bagi Bambang Purnomo, seorang akuntan junior yang rutenya ke kantor melintasi alun-alun, asap Selasa pagi adalah bagian tak terpisahkan dari eksistensi urban yang medioker. Ia sudah terbiasa berjalan menembus kabut artifisial itu, sesekali menabrak tiang lampu atau sesama pejalan kaki yang bernasib sama. Hari ini, Bambang punya misi khusus. Ia membawa formulir permohonan P.T.L.K.R.T. (Permohonan Tindakan Lanjut Keluhan Kerusakan Rumah Tangga) bernomor 347/B/ASTG/XI/TAHUN_SEKARANG, yang telah ia isi dengan sangat hati-hati menggunakan pulpen tinta biru permanen (sesuai instruksi halaman 17 buku panduan pengisian formulir). Keluhannya: keran wastafel di dapurnya bocor dengan irama yang, menurutnya, sangat mirip lagu pop murahan yang sedang tren.
+
+## Di Balik Tuas Perunggu Raksasa
+
+Di dalam bangunan berbentuk kubus beton tanpa jendela di belakang Mesin Gacha Raksasa, duduklah Ibu Retno Wulandari. Jabatannya secara resmi adalah "Operator Senior Divisi Pengundian Alokasi Sumber Daya", tapi ia lebih suka menyebut dirinya "Penarik Tuas Profesional". Tugasnya sederhana: setiap Selasa pukul 09:15, ia akan menerima setumpuk formulir P.T.L.K.R.T. dari loket sebelah, memasukkan nomor registrasinya ke dalam terminal komputer kuno yang layarnya masih berwarna hijau-hitam, lalu tepat pukul 09:17, menarik tuas perunggu raksasa yang terhubung ke mesin.
+
+Mesin itu sendiri adalah sebuah keajaiban teknik sipil yang absurd. Tingginya dua puluh meter, terbuat dari baja tahan karat dan beberapa bagian yang tampak seperti onderdil traktor bekas. Di bagian depannya terdapat layar digital besar yang biasanya menampilkan pesan-pesan motivasi generik ("Astagina Bisa!") atau iklan layanan masyarakat tentang bahaya menelan tutup botol. Saat tuas ditarik, mesin akan bergetar hebat, mengeluarkan suara gemuruh seperti seratus mesin cuci yang sedang membilas batu bata, lalu memuntahkan kepulan asap tebal dari cerobong di puncaknya. Setelah itu, layar digital akan menampilkan hasil undian: nomor formulir mana yang permohonannya akan "diproses lebih lanjut" minggu itu.
+
+Hari ini, seperti biasa, Ibu Retno menerima setumpuk formulir. Ia melirik formulir Bambang Purnomo, nomor 347. "Keran bocor, irama pop murahan," gumamnya sambil menggeleng. "Setidaknya bukan keluhan soal tetangga memelihara trenggiling ilegal lagi." Ia memasukkan nomor-nomor itu ke terminal, menunggu lampu indikator berubah dari merah menjadi kuning (yang berarti "siap mengundi nasib warga"). Tepat pukul 09:17, ia menarik tuas dengan gerakan yang sudah sangat terlatih. Gemuruh. Getaran. Asap.
+
+## Perspektif Seorang Pengamat Burung yang Kebetulan Lewat
+
+Profesor Alistair Finchwick, seorang ornitologis terkemuka dari Universitas Luar Negeri Entah Mana, sedang berada di Astagina untuk mempelajari pola migrasi burung gereja urban yang anehnya lebih suka bersarang di antena parabola daripada pohon. Ia berdiri di atap hotel tempatnya menginap, teropongnya diarahkan ke langit, ketika kepulan asap raksasa itu muncul dari alun-alun.
+
+"Luar biasa!" serunya pada buku catatannya. "Fenomena atmosferik lokal yang sangat terkonsentrasi. Komposisi partikulatnya tampak... unik." Ia buru-buru mengeluarkan alat pengukur kualitas udara portabelnya, sebuah gawai canggih yang bisa mendeteksi hingga 500 jenis polutan berbeda. Jarum indikator berputar liar sebelum akhirnya berhenti pada sebuah nilai yang membingungkan. "Sulfur dioksida, nitrogen oksida, jejak karbon standar... tapi ada... aroma roti panggang gosong dan... vanila? Ini tidak masuk akal."
+
+Profesor Finchwick menghabiskan dua jam berikutnya mengamati asap itu dengan penuh semangat ilmiah, mencatat bagaimana angin membawanya ke arah barat daya, dan bagaimana burung-burung gereja tampak menghindarinya dengan kepanikan yang terorganisir. "Harus ada penjelasan logis," gumamnya. "Mungkin semacam ventilasi geotermal yang tidak biasa? Atau ritual industri lokal yang melibatkan pembakaran massal kue?"
+
+## Kebenaran yang Lebih Aneh dari Fiksi (dan Asap)
+
+Kembali ke alun-alun, Bambang Purnomo menatap layar digital Mesin Gacha Raksasa dengan penuh harap. Asap mulai menipis. Angka-angka berputar acak: 112, 876, 003... lalu berhenti. Nomor yang terpilih minggu ini adalah 501: "Perbaikan Trotoar Berlubang di Jalan Kenanga Blok C". Bambang mendesah kecewa. Keran dapurnya harus terus menyanyikan lagu pop murahan itu seminggu lagi.
+
+Sementara itu, di ruang operator, Ibu Retno sedang menyeruput teh melati hangatnya. Sebuah lampu kecil berkedip di panel kontrol yang jarang ia perhatikan. Lampu itu berlabel "Indikator Komposisi Residu Partikulat". Di sebelahnya ada sebuah meteran kecil dengan jarum menunjuk ke bagian bertuliskan "Optimal".
+
+Apa yang tidak diketahui Bambang, Profesor Finchwick, dan hampir seluruh penduduk Astagina adalah bahwa Mesin Gacha Raksasa itu awalnya bukanlah mesin alokasi sumber daya. Itu adalah prototipe gagal dari sebuah proyek ambisius almarhum Walikota sebelumnya: sebuah "Mesin Penghasil Aroma Kebahagiaan Skala Besar". Teorinya, dengan menyebarkan partikel aroma tertentu ke udara, tingkat kebahagiaan warga akan meningkat secara signifikan. Prototipe itu dirancang untuk menghasilkan aroma kompleks seperti "Kenangan Sore di Pantai" atau "Pelukan Nenek Saat Lebaran".
+
+Sayangnya, terjadi kesalahan kalibrasi fatal. Alih-alih aroma kebahagiaan, mesin itu malah menghasilkan asap tebal berbau kaus kaki basah dan ban bekas, dengan sedikit jejak vanila (sisa dari percobaan aroma "Kue Ulang Tahun Kejutan"). Karena biaya pembongkarannya terlalu mahal, pemerintah kota yang baru, dalam sebuah rapat panitia ad-hoc yang sangat membosankan, memutuskan untuk "memanfaatkan aset yang ada". Mereka menambahkan fungsi undian nomor formulir keluhan warga, menyebut asapnya sebagai "efek samping tak terhindarkan dari proses pengundian yang kompleks", dan berharap tidak ada yang bertanya terlalu banyak.
+
+Asap itu sendiri, secara teknis, adalah campuran kompleks dari molekul aroma yang gagal tersintesis, partikel debu dari komponen mesin yang aus, dan uap air dari sistem pendingin darurat. Dan mengapa harus optimal? Ternyata, hanya pada tingkat kepadatan dan komposisi asap tertentu itulah sistem sensor undian acak di dalam mesin berfungsi dengan benar. Terlalu encer atau terlalu pekat, dan mesin itu akan memilih nomor yang sama terus-menerus (seperti yang pernah terjadi selama tiga minggu pada tahun 2019, ketika semua sumber daya kota dialokasikan untuk memperbaiki satu bangku taman yang sama).
+
+Jadi, asap tebal itu bukanlah sekadar polusi. Itu adalah bagian integral dari sistem birokrasi berbasis keberuntungan yang menjaga Astagina tetap berjalan, atau setidaknya, tetap mengeluh dengan cara yang terorganisir. Dan Bambang Purnomo, sambil berjalan kembali ke kantor dengan formulir yang belum beruntung, tidak menyadari bahwa aroma samar vanila yang tercium di udara sebenarnya adalah sisa-sisa impian utopis tentang kebahagiaan massal yang salah sasaran.
+
+---
+**Illustration:** "A gigantic, overly complicated gacha machine made of mismatched metal parts and tractor components stands in a town square, belching thick, brownish smoke from a chimney. A small, bewildered man in office attire clutches a form, looking defeatedly at a large digital screen on the machine displaying random numbers. In the background, a professor on a rooftop peers through binoculars at the smoke cloud with intense curiosity, while pigeons scatter frantically. The overall mood is absurdly bureaucratic and slightly grimy."

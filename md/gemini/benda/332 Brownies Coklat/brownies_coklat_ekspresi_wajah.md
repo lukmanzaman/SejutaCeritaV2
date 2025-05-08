@@ -1,0 +1,95 @@
+# Riwayat Singkat Roti Cokelat Pengubah Mimik
+
+Di sebuah kota yang kesehariannya lebih mirip sketsa komedi daripada realitas, seorang pembuat kue secara tidak sengaja menciptakan kudapan yang efeknya jauh melampaui sekadar memanjakan lidah. Brownies buatannya ternyata memiliki kemampuan aneh untuk mengubah ekspresi wajah siapa saja yang memakannya, memicu serangkaian kejadian menggelikan yang melibatkan persaingan sengit, penelitian ilmiah yang meragukan, dan festival kota yang paling ditunggu-tunggu: Festival Ekspresi Tahunan.
+
+## Bab I: Pak Juminten dan Oven yang Terlalu Bersemangat
+
+Pak Juminten adalah seorang pria paruh baya dengan kumis yang bentuknya mengingatkan orang pada tanda tanya terbalik. Beliau adalah pemilik Koperasi Kue Kosmik, sebuah toko roti kecil di Kotabaru Aneh Tapi Nyata. Nama tokonya terdengar megah, padahal isinya hanya rak-rak kayu sederhana dan aroma mentega yang kadang terlalu kuat hingga membuat pelanggan bersin tak terkendali. Selama bertahun-tahun, Pak Juminten dikenal sebagai pembuat bolu kukus paling standar dan roti tawar paling medioker di seantero kota. Tidak ada yang spesial, tapi cukup untuk membayar tagihan listrik dan langganan majalah teka-teki silang favoritnya.
+
+Kotabaru Aneh Tapi Nyata sendiri adalah tempat yang unik. Di sini, ekspresi wajah bukan sekadar reaksi emosional, melainkan semacam mata uang sosial tak resmi. Senyum simpul yang sempurna bisa memberimu diskon di pasar, sementara tatapan bingung yang otentik bisa membuatmu lolos dari tilang lalu lintas ringan. Ada bahkan legenda urban tentang seorang warga bernama Pak Cecep Cemberut yang berhasil menukar ekspresi masam permanennya dengan sebidang tanah kecil di pinggir kota (meski kebenarannya masih diperdebatkan di warung kopi setempat).
+
+Suatu Selasa pagi yang gerah, oven tua Pak Juminten—sebuah peninggalan dari pamannya yang pernah bercita-cita menjadi astronot tapi berakhir sebagai penjual panci—bertingkah aneh. Suhunya melonjak tak terkendali, mengeluarkan bunyi *nguing-nguing* pelan seolah sedang mencoba berkomunikasi dalam bahasa mesin yang terlupakan. Pak Juminten, yang sedang mencoba resep brownies baru dari selembar kertas kusam yang ia temukan terselip di buku resep masakan Perang Dunia Kedua (entah bagaimana buku itu bisa ada di sana), tidak terlalu ambil pusing. "Ah, paling cuma masuk angin," gumamnya sambil mengaduk adonan cokelat dengan semangat yang tak seberapa.
+
+Resep itu sendiri cukup ganjil. Selain bahan-bahan brownies biasa seperti cokelat bubuk, mentega, dan telur ayam kampung yang dibeli dari tetangga yang ayamnya sering kabur ke halaman Pak Juminten, ada beberapa instruksi aneh: "Tambahkan sejumput debu meteorit (opsional, tapi sangat disarankan)" dan "Aduk adonan berlawanan arah jarum jam sambil membayangkan seekor tapir bermain ukulele". Pak Juminten, yang tidak punya debu meteorit dan merasa membayangkan tapir bermain ukulele adalah aktivitas yang kurang produktif, mengabaikan bagian itu. Namun, tanpa sepengetahuannya, oven yang terlalu bersemangat dan kombinasi bahan-bahan biasa dalam proporsi yang sedikit keliru—terutama jumlah bubuk cokelat yang tiga kali lipat dari takaran normal karena ia salah membaca angka '3' sebagai '8' di resep yang tintanya sudah luntur—menciptakan sesuatu yang sama sekali baru.
+
+Setelah dipanggang dengan suhu yang menyerupai inti matahari versi mini, lahirlah seloyang brownies yang warnanya lebih gelap dari malam tanpa bulan dan aromanya begitu pekat hingga membuat lalat buah di dapur pingsan seketika. Pak Juminten menamainya, dengan sedikit imajinasi, "Kue Kaget Rasa Kakao".
+
+## Bab II: Korban Pertama dan Efek Tak Terduga
+
+Pelanggan pertama yang mencicipi Kue Kaget Rasa Kakao adalah Bu Lilis, seorang pensiunan guru SD yang terkenal dengan ekspresi datarnya yang legendaris. Konon, Bu Lilis tidak pernah tersenyum atau cemberut selama 30 tahun mengajar, bahkan ketika muridnya berhasil menyulap kapur tulis menjadi sosis bakar (kejadian nyata di tahun 1998).
+
+"Brownies baru, Pak Jum?" tanya Bu Lilis, nadanya seperti biasa, monoton seperti suara mesin fotokopi tua.
+"Iya, Bu. Spesial hari ini. Namanya Kue Kaget Rasa Kakao," jawab Pak Juminten, sedikit gugup. Entah kenapa, brownies itu memancarkan aura misterius.
+Bu Lilis mengambil sepotong, mengamatinya sejenak seolah sedang menilai kelayakan geometrisnya, lalu menggigitnya. Kunyahan pertama, ekspresinya masih datar. Kunyahan kedua, alis kirinya sedikit terangkat, sebuah peristiwa seismik mikro di lanskap wajahnya. Kunyahan ketiga, matanya melebar, bibirnya membentuk huruf 'O' sempurna, dan tangannya tanpa sadar menunjuk ke arah kalender dinding bergambar kucing naik sepeda. Ekspresi itu adalah perpaduan antara keterkejutan luar biasa, kebingungan filosofis, dan keinginan mendadak untuk mengetahui tanggal berapa hari ini.
+
+"Bu Lilis? Ibu baik-baik saja?" tanya Pak Juminten, khawatir campur penasaran.
+Bu Lilis tidak menjawab. Ia hanya mempertahankan ekspresi aneh itu selama kurang lebih lima menit, sebelum akhirnya wajahnya kembali datar seperti semula, seolah tidak terjadi apa-apa. Ia membayar browniesnya (dengan sedikit tambahan karena Pak Juminten merasa kasihan sekaligus geli), lalu berjalan keluar toko dengan langkah yang sedikit lebih cepat dari biasanya.
+
+Pak Juminten menggaruk kumis tanda tanyanya. "Aneh," gumamnya. Ia memutuskan untuk mencoba sepotong kecil sendiri. Setelah satu gigitan, ia merasakan sensasi aneh di pipinya. Ia berlari ke cermin kecil di belakang meja kasir dan mendapati dirinya sedang menyeringai lebar, tetapi hanya di sisi kiri wajahnya. Sisi kanannya tetap menampilkan ekspresi bosan seperti biasa. Ia tampak seperti dua orang berbeda yang terjebak dalam satu kepala. Efek itu bertahan selama sepuluh menit sebelum menghilang. "Benar-benar... Kue Kaget," simpulnya, kali ini dengan sedikit rasa bangga yang aneh.
+
+Berita tentang brownies pengubah ekspresi menyebar lebih cepat dari gosip terbaru tentang kepala desa yang diduga memelihara buaya di kolam renang pribadinya. Orang-orang mulai berdatangan ke Koperasi Kue Kosmik, bukan karena lapar, tapi karena penasaran ingin mencoba "terapi ekspresi" baru ini. Setiap orang yang memakan Kue Kaget Rasa Kakao menunjukkan reaksi yang berbeda-beda dan sangat spesifik. Ada yang tiba-tiba memasang wajah sok tahu seperti filsuf Yunani kuno, ada yang cemberut dramatis ala aktor sinetron laga tahun 90-an, ada pula yang matanya berkedip-kedip cepat seolah sedang mengirimkan kode Morse rahasia.
+
+## Bab III: Rivalitas Roti dan Ambisi Ekspresif
+
+Popularitas mendadak Pak Juminten dan Kue Kaget Rasa Kakaonya tidak luput dari perhatian Ibu Ratmi Renggut, pemilik "Istana Roti Manis Menggoda", toko kue rival yang terletak persis di seberang jalan. Ibu Ratmi adalah wanita ambisius dengan gaya rambut sasak yang tingginya menentang hukum gravitasi dan koleksi bros berbentuk serangga yang jumlahnya mengkhawatirkan. Ia selalu menganggap Pak Juminten sebagai pesaing rendahan yang tidak berbahaya. Namun, fenomena Kue Kaget ini mengubah segalanya.
+
+"Tidak mungkin!" geram Ibu Ratmi pada suatu pagi sambil memelototi antrean panjang di depan Koperasi Kue Kosmik dari balik jendela tokonya yang dihiasi tirai renda berwarna ungu mencolok. "Pasti ada triknya! Juminten itu paling banter bisa bikin bolu bantat! Bagaimana mungkin dia bisa menciptakan sesuatu yang... ekspresif?"
+
+Ibu Ratmi melihat potensi besar dalam brownies aneh itu. Di Kotabaru Aneh Tapi Nyata, mengendalikan ekspresi berarti mengendalikan pengaruh sosial. Jika ia bisa merebut resep itu atau menciptakan versinya sendiri, ia bisa menjadi Ratu Ekspresi, penguasa tak resmi dari tatanan sosial kota yang absurd ini. Ia bisa menentukan siapa yang mendapat senyum terbaik untuk negosiasi harga tanah, atau siapa yang harus memasang wajah paling memelas untuk mendapatkan pinjaman lunak dari koperasi simpan pinjam.
+
+Maka, dimulailah operasi spionase ala Ibu Ratmi. Ia mencoba menyuap Bejo, bocah pengantar koran yang sering mangkal di dekat toko Pak Juminten, untuk mencari tahu resep rahasianya. Bejo, yang lebih tertarik pada teka-teki silang di korannya daripada intrik dunia perkuean, hanya memberikan informasi yang tidak berguna seperti "Pak Juminten suka bersiul lagu dangdut saat mengaduk adonan" dan "Kucing tetangga sering mencuri ikan asin dari dapurnya".
+
+Gagal dengan Bejo, Ibu Ratmi mencoba pendekatan yang lebih langsung. Ia mengirim mata-mata—keponakannya yang bernama Slamet Gagap, yang sayangnya lebih sering gagap daripada mengamati—untuk membeli Kue Kaget dan menganalisisnya. Slamet kembali dengan sepotong brownies dan laporan yang membingungkan. "Rasanya... co-co-cokelat, Bu-Bu-Bude. Terus... mu-mu-muka saya jadi... ki-ki-kira-kira seperti... orang ke-ke-kena setrum tapi... se-se-senang?" lapor Slamet sambil menunjukkan ekspresi yang memang sulit dideskripsikan: separuh meringis kesakitan, separuh tersenyum lebar, dengan satu alis naik turun secara ritmis.
+
+Ibu Ratmi mendecakkan lidahnya kesal. Analisis Slamet tidak berguna. Ia memutuskan untuk mencoba membuat brownies versinya sendiri, berdasarkan intuisi dan sedikit ilmu hitam amatir yang ia pelajari dari buku primbon bekas. Hasilnya adalah brownies yang gosong di luar, mentah di dalam, dan rasanya seperti campuran arang dan harapan palsu. Efek ekspresinya pun mengecewakan: hanya membuat orang yang memakannya ingin segera mencari kamar mandi terdekat dengan ekspresi panik yang sangat standar.
+
+## Bab IV: Kedatangan Dr. Alis Kriting dan Teori Ilmiah yang Goyah
+
+Di tengah kehebohan Kue Kaget Rasa Kakao, datanglah seorang tokoh eksentrik dari ibukota: Dr. Alis Kriting. Sesuai namanya, alisnya memang keriting alami, melingkar-lingkar seperti pegas kecil di atas matanya yang selalu tampak antusias berlebihan. Dr. Kriting adalah seorang antropolog spesialis ekspresi wajah—sebuah bidang ilmu yang menurut sebagian besar koleganya berada di antara "sangat niche" dan "mengada-ada". Mendengar desas-desus tentang brownies ajaib di Kotabaru Aneh Tapi Nyata, ia langsung mengemas tasnya yang berisi peralatan aneh (termasuk penggaris pengukur senyum dan kamera polaroid untuk mendokumentasikan kerutan dahi) dan berangkat.
+
+Dr. Kriting mendirikan "laboratorium lapangan" sementara di sebuah warung tenda kosong di dekat alun-alun kota, yang segera ia hiasi dengan diagram-diagram wajah manusia yang rumit dan poster-poster bertuliskan slogan seperti "Ekspresikan Dirimu, Secara Ilmiah!" Ia mulai mewawancarai warga yang telah mencoba Kue Kaget, mencatat setiap detail perubahan mimik mereka dengan ketelitian seorang ahli bedah saraf yang sedang menyusun puzzle.
+
+"Sangat menarik!" seru Dr. Kriting kepada Pak Juminten saat berkunjung ke Koperasi Kue Kosmik. "Brownies Anda tampaknya memicu jalur neuromuskular wajah yang belum pernah terpetakan sebelumnya! Saya menduga ada senyawa psiko-mimetik aktif yang berinteraksi dengan korteks prefrontal dan amygdala, menghasilkan fenotipe ekspresi yang unik!"
+
+Pak Juminten hanya mengangguk-angguk sopan, meskipun ia tidak mengerti separuh dari kata-kata Dr. Kriting. Baginya, brownies itu hanyalah kecelakaan oven yang kebetulan laris manis. "Jadi, intinya ini brownies bikin muka jadi aneh ya, Dok?" tanyanya polos.
+
+"Tepat sekali, Pak Juminten! Tapi 'aneh' adalah istilah awam. Secara ilmiah, ini adalah manifestasi plastisitas ekspresifitas fasial yang dipicu oleh stimulus kuliner tak terduga!" jelas Dr. Kriting sambil mencatat sesuatu di buku notesnya dengan antusias. Ia lalu meminta izin untuk mengambil sampel brownies untuk dianalisis di laboratoriumnya (yang sebenarnya hanyalah mikroskop mainan dan beberapa tabung reaksi yang ia pinjam dari laboratorium sekolah setempat).
+
+Hasil analisis Dr. Kriting, tentu saja, tidak meyakinkan. Ia menemukan "tingkat ke-cokelat-an yang signifikan" dan "kandungan gula yang berpotensi membahagiakan", tapi tidak ada senyawa misterius yang bisa menjelaskan efek aneh brownies itu. Namun, hal ini tidak menyurutkan semangatnya. Ia mulai mengembangkan teori-teori yang semakin liar: mungkin efeknya bersifat plasebo kolektif yang diperkuat oleh ekspektasi sosial di Kotabaru Aneh Tapi Nyata, atau mungkin oven Pak Juminten secara tidak sengaja menyalurkan "energi emosional kosmik" ke dalam adonan. Teorinya yang paling populer di kalangan warga adalah bahwa brownies itu mengandung ekstrak tawa cekikikan dari jin penunggu pohon beringin di alun-alun.
+
+## Bab V: Festival Ekspresi Tahunan dan Klimaks Kakao
+
+Semakin dekat hari penyelenggaraan Festival Ekspresi Tahunan, sebuah acara puncak di Kotabaru Aneh Tapi Nyata di mana warga berlomba-lomba menampilkan ekspresi wajah paling unik dan mengesankan. Tahun ini, semua mata tertuju pada Pak Juminten dan Kue Kaget Rasa Kakaonya. Panitia festival bahkan secara khusus membuat kategori baru: "Ekspresi Terbaik Hasil Stimulasi Kuliner".
+
+Pak Juminten merasa tertekan. Ia tidak pernah menginginkan ketenaran semacam ini. Ia hanya ingin kembali membuat bolu kukus standar dan mengisi teka-teki silang dengan tenang. Di sisi lain, permintaan Kue Kaget semakin membludak. Ia harus mempekerjakan dua remaja setempat, Dodo dan Didi (yang ekspresinya selalu sama: sedikit bingung), untuk membantunya di dapur. Oven tuanya kini bekerja lembur, mengeluarkan bunyi *nguing-nguing* yang semakin keras, seolah ikut merasakan tekanan.
+
+Sementara itu, Ibu Ratmi Renggut melihat festival ini sebagai kesempatan emas untuk merebut panggung. Setelah berkali-kali gagal meniru resep Pak Juminten, ia memutuskan untuk mengambil jalan pintas. Ia mendengar rumor tentang jamur langka yang tumbuh di gua belakang pemakaman kota, yang konon bisa menyebabkan halusinasi visual dan, menurut interpretasi Ibu Ratmi yang penuh harapan, mungkin juga ekspresi wajah yang spektakuler. Dengan bantuan Slamet Gagap yang enggan, ia berhasil mendapatkan beberapa jamur berwarna ungu kebiruan yang tampak mencurigakan.
+
+Ia mencampurkan jamur itu ke dalam adonan brownies versinya, yang ia beri nama "Roti Senyum Membara". Rencananya adalah membagikan roti ini secara gratis di festival, menciptakan kekacauan ekspresi massal, dan mengklaim dirinya sebagai inovator sejati dalam dunia perkuean ekspresif.
+
+Hari festival tiba. Alun-alun kota dipenuhi warga yang berdandan aneh dan berlatih ekspresi di depan cermin-cermin kecil. Ada panggung utama tempat lomba ekspresi akan diadakan, dan puluhan stan makanan, termasuk stan Koperasi Kue Kosmik milik Pak Juminten dan stan Istana Roti Manis Menggoda milik Ibu Ratmi yang berdiri mencolok dengan spanduk besar bertuliskan "Rasakan Sensasi Senyum Membara!"
+
+Pak Juminten, dengan bantuan Dodo dan Didi, membawa bertumpuk-tumpuk Kue Kaget Rasa Kakao. Ia masih ragu apakah harus menjualnya atau tidak. Dr. Alis Kriting sibuk berkeliling dengan alat pengukur senyumnya, mencoba menguantifikasi tingkat kebahagiaan (atau keanehan) kolektif.
+
+Tepat sebelum lomba dimulai, Ibu Ratmi melancarkan aksinya. Ia dan Slamet mulai membagikan Roti Senyum Membara secara gratis kepada kerumunan. Beberapa warga yang tergoda mencobanya. Hasilnya tidak seperti yang diharapkan Ibu Ratmi. Bukannya menghasilkan senyum membara atau ekspresi spektakuler lainnya, roti itu justru membuat orang-orang mulai menari-nari tak terkendali sambil menyanyikan lagu anak-anak dengan suara sumbang. Beberapa bahkan mulai mencoba berkomunikasi dengan patung pahlawan di tengah alun-alun. Efek jamur itu ternyata lebih ke arah disko-delik daripada ekspresif.
+
+Kekacauan pun terjadi. Orang-orang menari tanpa irama, bertabrakan satu sama lain, sementara Dr. Kriting mencoba mencatat "pola gerakan kinetik tak terduga" dengan panik. Di tengah keributan itu, Pak Juminten berdiri di depan stan-nya, memandangi tumpukan Kue Kaget Rasa Kakao. Ia melihat wajah-wajah bingung, wajah-wajah menari aneh, dan wajah Ibu Ratmi yang pucat pasi menyadari kesalahannya.
+
+Tiba-tiba, Pak Juminten mendapat pencerahan. Ia mengambil satu Kue Kaget, naik ke atas meja kecil, dan berteriak, "Warga Kotabaru Aneh Tapi Nyata! Berhenti menari seperti ayam kepanasan!"
+
+Semua mata tertuju padanya. Ia menggigit Kue Kaget itu. Seketika, wajahnya berubah menjadi ekspresi yang belum pernah dilihat siapapun sebelumnya: perpaduan antara ketenangan seorang biksu, kebingungan bayi yang baru lahir, dan senyum tipis penuh pengertian. Ekspresi itu begitu menenangkan dan absurd secara bersamaan sehingga semua orang yang melihatnya berhenti melakukan apa pun yang sedang mereka lakukan. Tarian aneh berhenti, Dr. Kriting menjatuhkan buku catatannya, bahkan Ibu Ratmi terdiam dengan mulut sedikit terbuka.
+
+Pak Juminten, dengan ekspresi barunya yang aneh namun damai, berkata dengan suara tenang, "Mungkin... kita tidak perlu kue untuk membuat wajah kita jadi aneh. Kita sudah cukup aneh apa adanya."
+
+Ada jeda hening yang panjang, hanya dipecahkan oleh suara *nguing-nguing* samar dari arah toko Pak Juminten, seolah oven tuanya setuju.
+
+## Bab VI: Epilog Ekspresif yang Normal (Secara Absurd)
+
+Setelah insiden Festival Ekspresi Tahunan, keadaan di Kotabaru Aneh Tapi Nyata perlahan kembali normal—atau setidaknya, senormal keadaan di kota itu. Roti Senyum Membara Ibu Ratmi segera dilupakan, meskipun beberapa warga dilaporkan masih suka menari tanpa alasan jelas setiap kali mendengar lagu anak-anak. Ibu Ratmi sendiri memutuskan untuk fokus pada spesialisasinya: membuat roti buaya raksasa untuk acara pernikahan, sebuah pasar yang ternyata cukup stabil.
+
+Dr. Alis Kriting menerbitkan sebuah makalah berjudul "Fenomena Psiko-Kinetik Spontan di Komunitas Pedesaan: Studi Kasus Stimulasi Fungal dan Kuliner", yang sayangnya tidak mendapat banyak perhatian di dunia akademis, kecuali dari satu jurnal kecil tentang mikologi rekreasional.
+
+Dan Pak Juminten? Ia memutuskan untuk berhenti memproduksi Kue Kaget Rasa Kakao secara massal. Oven tuanya akhirnya berhenti berbunyi *nguing-nguing* setelah diberi sedikit oli dan dinyanyikan lagu tidur (atas saran Dodo). Ia kembali membuat bolu kukus standar dan roti tawar medioker. Namun, sesekali, jika ada pelanggan yang sangat memintanya atau jika ia sedang merasa iseng, ia akan membuat seloyang kecil Kue Kaget, hanya untuk melihat ekspresi lucu di wajah orang. Koperasi Kue Kosmik kembali menjadi toko roti yang tenang, meskipun kumis Pak Juminten terkadang terlihat membentuk tanda seru terbalik, bukan lagi tanda tanya. Misteri sebenarnya di balik Kue Kaget Rasa Kakao tidak pernah benar-benar terpecahkan, menjadi satu lagi cerita aneh tapi nyata di kota itu.
+
+---
+**Illustration:** "A close-up shot of Pak Juminten's face, split down the middle: the left side is grinning maniacally, eyes wide with absurd delight, while the right side maintains a perfectly bored, deadpan expression. Behind him, slightly out of focus, is his overheating old oven glowing faintly red and emitting comical 'Nguing-nguing' sound effects visualized as wavy lines. A single, very dark chocolate brownie sits on the counter before him."

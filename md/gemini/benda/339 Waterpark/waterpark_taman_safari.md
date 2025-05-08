@@ -1,0 +1,54 @@
+# Air Liar Tanah Basah
+
+## Sebuah Utopia Lembab dan Berbulu
+
+SafaSplash Water-Safari Extravaganza mengiklankan dirinya sebagai "Satu-satunya tempat di planet ini di mana Anda bisa terkena cipratan air dari seekor kuda nil *dan* dari seluncuran setinggi lima lantai secara bersamaan." Bagi Barnaby Buttercup, seorang pria yang antusiasmenya terhadap hal-hal baru hanya bisa disaingi oleh koleksi dasi kupu-kupu bermotif serangganya, ini terdengar seperti puncak peradaban manusia. Brosurnya, yang dicetak di atas kertas daur ulang yang anehnya beraroma melon dan sedikit tanah basah, menjanjikan perpaduan sempurna antara kengerian eksotis alam liar dan kengerian terkontrol dari seluncuran air yang dirancang oleh insinyur Jerman yang terlalu banyak minum kopi.
+
+Barnaby tiba di gerbang SafaSplash, sebuah struktur bambu raksasa yang dihiasi lampu neon berbentuk flamingo dan, entah kenapa, beberapa topeng gas era Perang Dunia II yang dicat ulang dengan warna-warna ceria. Udara di sekitarnya adalah campuran kompleks dari kaporit, tabir surya, aroma samar jerami fermentasi, dan sesuatu yang samar-samar mengingatkan pada kepanikan hewan pengerat kecil. "Ah, aroma petualangan!" seru Barnaby kepada petugas tiket, seorang wanita muda yang tampak bosan dan mengenakan topi safari yang jelas dua ukuran terlalu besar. Wanita itu hanya mengangguk, menyerahkan gelang masuk berwarna oranye terang yang menurut Barnaby pasti memiliki semacam teknologi pelacak canggih untuk mencegah badak tersesat ke area kolam anak-anak.
+
+"Tempat ini luar biasa!" gumam Barnaby pada dirinya sendiri, matanya berbinar saat memandang lanskap di hadapannya. Di sebelah kiri, menjulang seluncuran "Anaconda Annihilation" yang meliuk-liuk seperti ular logam mabuk. Di sebelah kanan, terhampar area yang menyerupai sabana mini, lengkap dengan beberapa zebra yang tampak acuh tak acuh mengunyah rumput sintetis dan seekor jerapah yang menatap kosong ke arah kolam ombak. Di tengah-tengah, sebuah "Lazy River" yang berkelok-kelok dengan malas, di mana beberapa pengunjung mengapung di atas ban pelampung berbentuk donat raksasa, sesekali didorong lembut oleh... moncong seekor tapir? Barnaby mengucek matanya. "Inovatif!" pikirnya. "Menggunakan tenaga hewan untuk efisiensi energi!"
+
+## Fauna Akuatik atau Akuatik Fauna
+
+Wahana pertama yang dicoba Barnaby adalah "Hippo Hurricane", sebuah kolam ombak yang dijanjikan menghasilkan gelombang setinggi dua meter setiap lima belas menit. Saat Barnaby menceburkan diri ke air yang agak keruh (dia berasumsi itu karena lumpur alami untuk habitat kuda nil, bukan karena sistem filtrasi yang kewalahan), dia melihat sesuatu yang besar dan kelabu mengapung dengan tenang di sudut terjauh. "Ah, kuda nil animatronik yang sangat realistis!" pikir Barnaby. Namun, animatronik itu kemudian menguap lebar, memperlihatkan gigi-gigi kuning seukuran batu bata, dan mendengus dengan suara yang membuat air bergetar. Barnaby memutuskan ombak setinggi dua meter mungkin sedikit berlebihan untuk pengalaman pertamanya dan bergegas keluar, hanya untuk hampir bertabrakan dengan seekor pelikan yang sedang mencoba mencuri kentang goreng dari seorang anak kecil. "Satwa liar yang interaktif!" catat Barnaby dalam buku notes kedap airnya.
+
+Selanjutnya, "Lazy River". Ini adalah pengalaman yang benar-benar transenden. Mengapung perlahan di atas ban pelampungnya, Barnaby melewati kandang flamingo yang tampaknya tidak berpagar, sekelompok monyet yang berayun di atas pipa air sambil melemparkan kulit pisang (Barnaby menganggap ini bagian dari pertunjukan komedi), dan akhirnya, seekor jerapah yang dengan anggun menundukkan leher panjangnya untuk menyesap air sungai. "Luar biasa!" seru Barnaby ketika jerapah itu, mungkin secara tidak sengaja, mendorong pelampungnya sedikit lebih cepat. "Mereka bahkan melatih hewan untuk membantu kelancaran arus!"
+
+Di sinilah dia bertemu Agnes Periwinkle, Manajer Operasional SafaSplash. Agnes memiliki ketenangan seorang biksu Zen yang baru saja memenangkan lotre, tetapi matanya menyiratkan kepanikan tersembunyi seseorang yang baru menyadari bahwa mereka meninggalkan setrika menyala di rumah yang terbuat dari kembang api. "Selamat menikmati hari Anda di SafaSplash, Tuan...?" sapanya, senyumnya sedikit kaku.
+"Buttercup! Barnaby Buttercup! Dan saya SANGAT menikmatinya, Nyonya Periwinkle! Konsep ini jenius! Hewan-hewan ini tampak sangat bahagia dan... terintegrasi!"
+Agnes tertawa kecil, tawa yang terdengar seperti kerikil jatuh ke dalam sumur kering. "Oh ya, Tuan Buttercup. Mereka... sangat *terintegrasi*. Kami memastikan semua kebutuhan mereka terpenuhi. Termasuk, tampaknya, kebutuhan untuk sesekali mendorong pengunjung di Lazy River." Matanya melirik gugup ke arah jerapah, yang sekarang sedang mencoba mengunyah salah satu pelampung.
+
+## Misteri Kacamata Renang yang Hilang dan Konspirasi Primata
+
+Seiring berjalannya hari, Barnaby mulai memperhatikan hal-hal kecil yang sedikit... janggal. Seorang wanita menjerit karena kacamata renangnya tiba-tiba hilang dari kepalanya, hanya untuk melihat seekor monyet capuchin memakainya sambil berpose di atas papan seluncur anak-anak. Beberapa burung unta tampak berbaris dengan curiga di dekat pintu masuk ruang ganti wanita. Dan aroma kepanikan hewan pengerat kecil tadi pagi tampaknya telah berevolusi menjadi kepanikan hewan pengerat *dan* beberapa staf berseragam.
+
+"Apakah... apakah normal bagi seekor singa untuk tidur siang *di sebelah* mesin penjual minuman soda?" tanya Barnaby kepada Agnes, menunjuk ke arah seekor kucing besar yang mendengkur keras di bawah bayangan mesin yang menjual minuman energi rasa leci.
+"Oh, Leonard?" Agnes melambai santai. "Dia hanya... menikmati suasana. Bagian dari program pengayaan kami. Paparan terhadap konsumerisme manusia, Anda tahu." Penjelasan ini terdengar sangat masuk akal bagi Barnaby, meskipun dia bertanya-tanya apakah program pengayaan itu juga mencakup hak untuk mengaum setiap kali seseorang mencoba membeli minuman.
+
+Namun, insiden kacamata renang itu mengganggu Barnaby. Dia melihat pola. Beberapa pengunjung lain juga melaporkan kehilangan barang-barang kecil berkilau: jepit rambut, jam tangan murah, bahkan satu set gigi palsu (pemiliknya bersikeras itu pasti jatuh saat dia menuruni "Anaconda Annihilation", tapi Barnaby melihat seekor babon menyeringai lebar dari atas pohon palem buatan). "Mungkinkah...?" bisik Barnaby pada dirinya sendiri. "Mungkinkah para primata ini merencanakan sesuatu? Semacam pemberontakan berkilau?" Dia merasa seperti detektif dalam novel murahan, hanya saja latar belakangnya lebih basah dan berbau monyet.
+
+## Ketika Zebra Memilih Bilik Ganti Nomor Tiga
+
+Puncak keanehan terjadi sore itu. Teriakan panik terdengar dari area ruang ganti pria. Barnaby, yang kebetulan sedang mengeringkan badan dengan handuk bermotif macan tutul (tentu saja), bergegas menuju sumber keributan. Di sana, berdiri dengan canggung di dalam bilik ganti nomor tiga, adalah seekor zebra. Zebra itu tampak sama bingungnya dengan kerumunan orang yang menatapnya. Ia sedang mencoba, dengan susah payah, untuk melihat bayangannya di cermin kecil yang tergantung di dinding.
+
+Agnes tiba di tempat kejadian, wajahnya sepucat seprai hotel yang terlalu sering dicuci. "Tidak apa-apa, semuanya!" serunya dengan nada ceria yang dipaksakan. "Ini... ini adalah atraksi kejutan kami! 'Zebra dalam Privasi'! Sesi foto terbatas, lima dolar per orang!" Beberapa pengunjung tampak tertarik, tetapi sebagian besar hanya mundur perlahan. Barnaby, tentu saja, sangat terkesan. "Luar biasa!" dia mencatat. "Pengalaman imersif tingkat lanjut! Menghancurkan batas antara habitat dan fasilitas pengunjung!" Zebra itu mendengus setuju, atau mungkin hanya mencoba mengatakan bahwa ia lebih suka bilik nomor empat yang jendelanya lebih besar.
+
+## Kebenaran yang Licin Seperti Lumut Kolam
+
+Saat matahari mulai terbenam, mewarnai langit dengan semburat oranye dan ungu yang ironisnya serasi dengan warna memar di lengan seorang pria yang baru saja bergulat dengan seekor tapir untuk mendapatkan kembali pelampungnya, Barnaby menemukan Agnes duduk sendirian di tepi kolam anak-anak yang sekarang kosong. Wajahnya tampak lelah, senyum kakunya telah meleleh menjadi ekspresi pasrah.
+
+"Anda tahu, Tuan Buttercup," Agnes memulai, suaranya pelan, "Ada sedikit... kesalahpahaman tentang konsep 'terintegrasi' kami."
+Barnaby mencondongkan tubuhnya, siap mendengar penjelasan teknis yang brilian.
+"Masalahnya," lanjut Agnes, menatap seekor kapibara yang sedang mencoba membuka loker dengan giginya, "Kami tidak benar-benar *melatih* mereka untuk melakukan semua ini."
+Alis Barnaby terangkat. "Maksud Anda...?"
+"Maksud saya, sekitar enam bulan lalu, terjadi korsleting pada sistem pagar listrik bertegangan rendah kami saat badai petir. Dan sebelum kami menyadarinya, hewan-hewan ini... yah, mereka menemukan bahwa seluncuran air itu cukup menyenangkan. Dan Lazy River lebih nyaman daripada sungai berlumpur di kandang mereka. Dan ternyata, monyet sangat menyukai benda-benda berkilau."
+Barnaby terdiam, otaknya mencoba memproses informasi ini. Jadi, jerapah itu tidak membantunya karena dilatih? Singa itu tidak sedang dalam program pengayaan? Dan zebra... zebra itu benar-benar hanya ingin mencoba ruang ganti?
+"Jadi," kata Barnaby perlahan, "Selama ini Anda hanya... mencoba menjaga agar semuanya tidak terlihat terlalu kacau?"
+Agnes mengangguk sedih. "Kami menyebutnya 'Manajemen Krisis Fauna Akuatik Spontan'. Kedengarannya lebih profesional daripada 'Ya Tuhan, Babon Itu Mencuri Kunci Kantor Lagi'." Dia menghela napas. "Sejujurnya, saya pikir kuda nil itu diam-diam menjalankan sistem penjadwalan ombak sekarang."
+
+## Catatan Kaki Seorang Pengamat (atau Korban?)
+
+Barnaby Buttercup meninggalkan SafaSplash saat bintang-bintang mulai muncul di langit. Dia tidak mendapatkan jawaban atas konspirasi primata berkilau (karena memang tidak ada), tetapi dia mendapatkan sesuatu yang jauh lebih berharga: pemahaman bahwa terkadang, garis antara keajaiban yang dirancang dengan cermat dan kekacauan murni yang tak terkendali bisa menjadi sangat, sangat tipis, dan seringkali basah. Dia masih tidak yakin apakah pengalamannya itu luar biasa atau mengerikan, atau mungkin keduanya secara bersamaan. Saat dia berjalan menuju mobilnya, dia melewati seekor trenggiling yang tampak sedang mempelajari cara mengoperasikan mesin penjual otomatis. Barnaby hanya tersenyum dan terus berjalan. Beberapa hal memang lebih baik dibiarkan menjadi misteri, terutama jika melibatkan hewan liar dan akses tak terbatas ke minuman bersoda. Buku notes kedap airnya penuh dengan catatan, tetapi kesimpulan akhirnya hanya satu kata: "Rumit."
+
+---
+**Illustration:** "A bewildered zebra wearing a shower cap awkwardly trying to look at its reflection in a small mirror inside a brightly lit, slightly damp waterpark changing cubicle numbered '3', while astonished human visitors peek around the doorframe."

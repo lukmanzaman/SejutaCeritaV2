@@ -1,0 +1,52 @@
+# Ketika Gulungan Memanggil Buah Raja
+
+## Kegelisahan Tahunan dan Warisan Aneh
+
+Barnaby Klepon memandang kalender dengan ekspresi yang biasanya hanya terlihat pada orang yang baru saja menyadari dompetnya tertinggal di taksi yang melaju kencang menuju negara bagian lain. Kompetisi Kuliner Tahunan Kota Pulosari tinggal sebulan lagi. Bagi sebagian besar warga Pulosari, ini adalah puncak acara sosial tahunan, setara dengan Olimpiade dan pernikahan kerajaan yang digabung jadi satu, hanya saja melibatkan lebih banyak rendang dan lebih sedikit atlet berbaju ketat. Bagi Barnaby, seorang pembuat kue yang hidupnya didedikasikan untuk ketenangan dan proporsi gula yang tepat, ini adalah sumber kecemasan eksist… eh, maaf, maksudnya kecemasan *besar*.
+
+Tema tahun ini, seperti biasa, diputuskan oleh komite yang tampaknya memiliki misi rahasia untuk membuat hidup para kontestan sesulit mungkin: "Kreasi Fusion Timur Bertemu Barat yang Membingungkan Secara Filosofis". Barnaby menghela napas. Tahun lalu temanya "Tekstur yang Menantang Gravitasi", yang berakhir dengan insiden souffle runtuh massal dan beberapa orang harus dilarikan ke unit gawat darurat karena tertimpa meringue raksasa.
+
+Dalam upaya mencari inspirasi (atau lebih tepatnya, distraksi), Barnaby memutuskan untuk membersihkan gudang belakang tokonya, tempat di mana barang-barang yang dilupakan pergi untuk mati secara perlahan di bawah lapisan debu dan harapan yang pupus. Di sanalah, di antara tumpukan kaleng biskuit kosong dan cetakan kue berbentuk hewan yang tidak jelas spesiesnya, ia menemukannya: sebuah *rolling pin* kayu tua. Benda itu tampak biasa saja, terbuat dari kayu gelap yang sudah lapuk, tapi saat Barnaby mengangkatnya, ia terkejut. Benda itu anehnya berat, seolah-olah kepadatannya menentang hukum fisika dasar atau setidaknya kesopanan umum untuk sebuah alat dapur. Ini adalah peninggalan Nenek Buyut Gerlinde, yang menurut legenda keluarga, bisa membuat pai apel yang rasanya seperti kemenangan manis atas keputusasaan. Barnaby mengangkat bahu, meletakkannya di meja kerjanya, dan segera melupakannya demi memikirkan kombinasi rasa apa yang cukup membingungkan secara filosofis. Mungkin sate maranggi isi *crème brûlée*? Pikiran itu membuatnya sedikit mual.
+
+## Durian, Anomali, dan Larangan Kontroversial
+
+Sementara Barnaby bergulat dengan dilema kuliner-filosofisnya, Pulosari sedang dilanda kegemparan jenis lain. Sebuah durian, buah yang aromanya bisa membuat malaikat mempertanyakan pilihan karirnya, telah jatuh dari pohon di alun-alun kota. Ini bukan kejadian luar biasa, kecuali fakta bahwa durian ini dilaporkan jatuh dengan kecepatan supersonik, meninggalkan kawah kecil di trotoar, dan nyaris membuat Ibu Retno Wulandari, Ketua Komite Kompetisi Kuliner yang terhormat dan ditakuti, menjadi statistik kecelakaan buah tropis.
+
+Insiden ini segera menarik perhatian Profesor Alistair Mengkudu, ahli botani residen Pulosari yang teorinya seringkali lebih eksotis daripada tanaman yang dipelajarinya. Profesor Mengkudu, dengan kacamata tebal dan janggut yang tampaknya memiliki ekosistemnya sendiri, tiba di lokasi kejadian dengan serangkaian alat yang tampak seperti properti film fiksi ilmiah anggaran rendah. Setelah beberapa pengukuran yang dramatis, ia mengumumkan temuannya kepada kerumunan yang penasaran: "Durian ini menunjukkan anomali gravitasi residual! Ada kemungkinan terjadi fluktuasi kuantum minor selama proses pematangan!"
+
+Warga Pulosari, yang lebih terbiasa dengan fluktuasi harga cabai daripada fluktuasi kuantum, hanya saling pandang dan memutuskan Profesor Mengkudu mungkin terlalu banyak menghirup pestisida lagi. Namun, Ibu Retno, yang masih pucat pasi dan mengklaim melihat kilatan cahaya ungu sesaat sebelum durian itu jatuh, tidak mau mengambil risiko. Dalam sebuah dekrit darurat yang mengejutkan, ia melarang penggunaan durian dalam bentuk apa pun di kompetisi tahun ini. Keputusan ini memecah belah kota. Faksi pro-durian (yang dipimpin oleh penjual es durian lokal) melakukan protes damai dengan memakan durian secara demonstratif di depan balai kota, sementara faksi anti-durian (yang sebagian besar terdiri dari orang-orang yang hidungnya sensitif) merayakannya sebagai kemenangan akal sehat.
+
+## Eksperimen Dapur dan Ukiran Misterius
+
+Kembali di dapurnya yang tenang, Barnaby memutuskan untuk mencoba peruntungannya dengan pai apel-rendang. Mengapa tidak? Toh, tingkat kebingungan filosofisnya cukup tinggi. Ia meraih rolling pin kayu warisan Nenek Buyut Gerlinde. Saat ia mulai menggulung adonan pai, sesuatu yang aneh terjadi. Adonan itu menyebar dengan kecepatan yang tidak wajar, menjadi sangat tipis, hampir transparan, namun tetap kuat dan elastis. Barnaby mengerjap. Mungkin ia hanya kurang tidur.
+
+Ia meletakkan rolling pin itu dan memeriksanya lebih dekat. Di permukaannya yang lapuk, ia melihat serangkaian ukiran samar yang sebelumnya ia abaikan. Bentuknya geometris, hampir seperti diagram sirkuit atau peta bintang yang sangat rumit. "Mungkin ini hanya cacat kayu," gumamnya, meskipun bagian dari dirinya merasa ukiran itu tampak... disengaja. Ia kembali fokus pada pai apel-rendangnya, mencoba mengabaikan sensasi aneh bahwa rolling pin itu seolah-olah berdengung pelan di tangannya.
+
+Sementara itu, Profesor Mengkudu, yang tidak terpengaruh oleh skeptisisme publik, melanjutkan penelitiannya pada durian anomali. Ia berhasil menyelundupkan beberapa sampel ke laboratorium daruratnya (yang juga berfungsi sebagai garasi dan tempat penyimpanan koleksi perangko bertema jamur). Alat pendeteksinya, sebuah mesin rumit yang terbuat dari pemanggang roti tua, beberapa kabel jumper, dan sebuah kalkulator saku, terus menunjukkan pembacaan energi yang aneh. Energi itu, menurut perhitungannya yang rumit, memiliki tanda tangan yang mirip dengan... yah, ia belum yakin. Tapi rasanya familiar, seperti sesuatu yang pernah ia baca di jurnal ilmiah yang sangat tidak jelas tentang fisika teoretis dan hortikultura.
+
+## Ketika Kayu Bertemu Raja Buah
+
+Malam sebelum kompetisi. Dapur Barnaby adalah zona bencana kuliner. Eksperimen pai apel-rendangnya gagal total (rasanya seperti kaus kaki basah yang direndam bumbu sate). Dalam keputusasaan, ia mondar-mandir, tanpa sengaja menyenggol rolling pin kayu Nenek Buyut Gerlinde. Benda itu jatuh dari meja dengan bunyi gedebuk yang aneh, mendarat tepat di atas tumpukan durian sampel Profesor Mengkudu yang, entah bagaimana, berhasil menyelinap masuk dan ditinggalkan di sudut dapur "untuk tujuan observasi komparatif".
+
+Apa yang terjadi selanjutnya akan selamanya terukir dalam sejarah Pulosari yang sudah cukup aneh. Rolling pin itu mulai bergetar hebat. Ukiran di permukaannya bersinar dengan cahaya hijau redup. Dan durian-durian di sekitarnya... mulai melayang. Hanya beberapa sentimeter dari lantai, tetapi tidak diragukan lagi, mereka melayang, berputar perlahan seolah-olah sedang menari waltz yang sangat lambat dan berbau tajam.
+
+Pintu dapur didobrak terbuka. Profesor Mengkudu menyerbu masuk, rambutnya berdiri lebih tegak dari biasanya, alat pendeteksi pemanggang rotinya berbunyi bip seperti orang gila. "Eureka!" teriaknya, tidak peduli pada pai gagal atau Barnaby yang membeku karena terkejut. "Aku tahu! Tanda tangan energinya! Ini bukan kayu biasa, Barnaby! Ini adalah *Lignum Gravitas Nullius*! Kayu Gravitasi Nol! Spesies pohon yang sangat langka, yang menurut teori marjinalku, hanya tumbuh di tanah yang mengalami 'fermentasi kuantum' akibat kedekatannya dengan varietas durian tertentu!"
+
+Barnaby hanya bisa melongo. "Fermentasi... kuantum?"
+
+"Tepat!" seru Profesor Mengkudu, matanya berbinar. "Nenek buyutmu, Gerlinde, dia bukan sekadar pembuat kue, Nak! Dia adalah seorang fisikawan eksperimental terapan yang menyamar! Lihat ukiran ini!" Ia menunjuk rolling pin yang sekarang melayang bersama durian. "Ini bukan cacat kayu! Ini adalah diagram skematik untuk *stabilisator medan gravitasi saku*! Rolling pin ini dirancang untuk menetralkan efek samping paling merepotkan dari fermentasi kuantum pada durian varietas 'Musang Queen Omega' – yaitu, anomali gravitasi lokal sporadis! Seperti durian yang hampir memenggal kepala Ibu Retno!"
+
+Wahyu itu menghantam Barnaby seperti satu ton batu bata (yang mungkin juga bisa melayang di Pulosari, siapa tahu). Nenek buyutnya. Pai apel legendaris. Rolling pin aneh. Durian terbang. Semuanya terhubung dalam jalinan logika absurd yang hanya mungkin terjadi di kota ini. "Jadi," kata Barnaby perlahan, "rolling pin ini... untuk durian?"
+
+"Lebih tepatnya," koreksi Profesor Mengkudu, "untuk membuat mahakarya Nenek Buyutmu yang hilang: Pai Durian Anti-Gravitasi!"
+
+## Epilog Melayang
+
+Barnaby Klepon tidak memenangkan Kompetisi Kuliner Tahunan Pulosari tahun itu. Pai Durian Anti-Gravitasinya, yang disajikan melayang anggun beberapa inci di atas piring saji (dengan bantuan teknis Profesor Mengkudu dan rolling pin yang disamarkan sebagai hiasan tengah meja), dianggap "terlalu disruptif terhadap paradigma ruang-waktu yang diterima secara umum" oleh dewan juri (Ibu Retno hampir pingsan lagi). Penghargaan utama jatuh pada hidangan "Sushi Gulung Isi Opor Ayam dengan Saus Wasabi Gado-Gado", yang setidaknya tetap menempel di piring.
+
+Namun, Barnaby menjadi legenda. Profesor Mengkudu mendapatkan dana penelitian yang cukup besar untuk Proyek Durian Melayang Pulosari (PDMP), yang tujuan utamanya masih belum jelas bagi siapa pun kecuali dirinya sendiri. Rolling pin kayu Nenek Buyut Gerlinde kini dipajang di museum kota, di sebelah koleksi perangko jamur Profesor Mengkudu dan pecahan kawah bekas jatuhnya durian anomali.
+
+Kadang-kadang, di malam yang tenang, Barnaby akan berdiri di depan etalase museum, memandangi rolling pin itu. Ia kembali membuat kue-kue biasa – pai apel, roti kayu manis, kue sus. Tapi sesekali, ia bertanya-tanya. Jika Nenek Buyut Gerlinde bisa membuat pai durian melayang, mungkinkah ia juga pernah mencoba membuat roti bakar yang bisa terbang sendiri ke mulut saat sarapan? Dunia ini penuh misteri, terutama di Pulosari.
+
+---
+**Illustration:** "A slightly panicked baker in a chef's hat staring wide-eyed as a wooden rolling pin and several spiky durian fruits float gently a few inches above a messy kitchen counter, glowing with a faint green light. In the background, an eccentric professor with wild hair bursts through the door, holding a bizarre contraption made of a toaster and wires, shouting Eureka!"

@@ -1,0 +1,44 @@
+# Riwayat Singkat Benda Cekung Temporer
+
+## Introduksi Sebuah Era Baru Kebersihan (atau Kebingungan)
+
+Bambang pertama kali menyadari perubahan tektonik dalam peradaban kamar mandi ketika suatu pagi, gayung plastik kesayangannya yang berwarna biru telur asin—sebuah artefak yang telah menemaninya melewati fase jerawat pubertas hingga tagihan kartu kredit pertama—menghilang secara misterius. Sebagai gantinya, bertengger manis di tepi bak mandi sebuah objek asing: benda melengkung, tipis, berwarna hijau neon, yang terasa seperti persilangan antara kertas lilin dan agar-agar yang belum sepenuhnya mengeras. Di permukaannya tercetak logo ceria bertuliskan "Higienia Maksima: Sekali Ciduk, Buang!"
+
+Inilah dia, Gayung Sekali Pakai™ (selanjutnya disebut GSP), produk revolusioner yang entah bagaimana berhasil meyakinkan separuh populasi bahwa menggunakan gayung yang sama lebih dari satu kali setara dengan menjilat gagang pintu terminal bus antarkota. Bambang menatap GSP itu dengan tatapan yang biasanya ia simpan untuk politisi yang berjanji tidak akan korupsi. Ini bukan sekadar gayung; ini adalah pernyataan filosofis tentang kefanaan, kebersihan obsesif, dan kemungkinan besar, margin keuntungan yang tidak masuk akal bagi Higienia Maksima.
+
+## Regulasi Absurd dan Konsekuensi Tak Terduga
+
+Dalam beberapa minggu, GSP menyerbu setiap sudut kehidupan yang melibatkan pemindahan air dalam skala kecil. Kamar mandi umum, dapur kantor, bahkan tempat wudu di masjid kini dilengkapi dispenser GSP raksasa yang mengeluarkan benda hijau neon itu dengan bunyi *'plop'* yang menyedihkan. Penggunaan GSP tidak sesederhana kelihatannya. Brosur panduan setebal buku telepon (yang ironisnya juga mulai dianggap tidak higienis dan digantikan versi digital sekali lihat) menjelaskan prosedur pemakaian dan pembuangan yang rumit.
+
+Pertama, GSP hanya boleh dipegang dengan ujung jari telunjuk dan ibu jari, karena "kontak berlebihan dapat mengganggu integritas molekuler sekali pakainya". Kedua, setelah satu kali cidukan—dan definisi "satu kali cidukan" ini menjadi sumber perdebatan sengit di forum-forum online (Apakah menciduk setengah penuh dihitung? Bagaimana jika airnya tumpah sebelum mencapai tujuan?)—GSP harus segera dibuang ke tempat sampah khusus GSP yang memiliki tiga kompartemen berdasarkan "tingkat kekeruhan air terakhir yang diciduk": Bening, Agak Keruh, dan "Situasi Darurat Lumpur". Salah membuang bisa dikenai denda administratif yang setara dengan biaya membeli gayung plastik konvensional untuk tujuh turunan.
+
+Bambang, seorang akuntan junior yang hidupnya sudah cukup rumit dengan tabel pivot dan klien yang selalu minta revisi, menemukan dirinya terjebak dalam pusaran GSP. Biaya bulanan untuk GSP di apartemennya mulai menyaingi cicilan motor. Tumpukan sampah GSP di depan kompleks apartemennya kini terlihat seperti instalasi seni modern yang gagal total. Puncaknya adalah ketika ia ditegur oleh Pak RT karena terlihat "menggunakan GSP secara ilegal untuk menyiram tanaman kaktus mini", sebuah pelanggaran yang dianggap setara dengan penggelapan pajak skala kecil dalam Tata Tertib Kompleks Perumahan edisi terbaru.
+
+## Penyelidikan di Tengah Keputusasaan
+
+Didorong oleh keputusasaan finansial dan kerinduan akan gayung biru telur asinnya yang solid dan dapat diandalkan, Bambang memutuskan untuk melakukan investigasi kecil-kecilan. Siapa sebenarnya Higienia Maksima? Mengapa dunia tiba-tiba begitu terobsesi dengan gayung sekali pakai?
+
+Pencariannya dimulai dengan mengunjungi supermarket lokal, di mana ia menemukan lorong khusus GSP yang lebih besar dari lorong sayur-mayur. Seorang *sales promotion girl* (SPG) dengan senyum seplastik GSP mencoba meyakinkannya untuk membeli paket "Keluarga Higienis Bahagia" berisi 500 GSP aneka warna pelangi. Ketika Bambang bertanya mengapa GSP ini begitu esensial, SPG itu membacakan skrip dengan lancar, "Karena Higienia Maksima peduli pada masa depan Anda yang bebas kuman dan penuh kepastian... satu cidukan pada satu waktu." Bambang merasa tidak lebih tercerahkan, hanya sedikit lebih mual.
+
+Selanjutnya, ia mencoba menghubungi layanan pelanggan Higienia Maksima. Setelah melewati labirin menu suara otomatis yang sepertinya dirancang oleh filsuf eksistensialis yang sedang bad mood ("Tekan 1 jika Anda mempertanyakan makna kebersihan. Tekan 2 jika Anda menerima ketidakpastian higienis..."), ia akhirnya terhubung dengan suara monoton yang memperkenalkan diri sebagai "Agen Kebersihan 734". Ketika Bambang menanyakan alasan fundamental di balik GSP, Agen 734 menjawab, "Informasi tersebut bersifat rahasia dagang dan hanya tersedia bagi mereka yang telah mencapai Tingkat Kebersihan Platinum. Apakah Anda ingin meng-upgrade keanggotaan Anda hari ini?" Bambang menutup telepon.
+
+## Sebuah Penemuan yang Tidak Sengaja (dan Sedikit Lengket)
+
+Titik terang—atau mungkin lebih tepatnya, titik lengket—datang secara tidak sengaja. Suatu malam, frustrasi dengan tumpukan GSP bekas di dapur, Bambang secara impulsif menyiram salah satunya dengan sisa cairan pembersih lantai beraroma lavender yang dibelinya karena diskon. Ajaibnya, GSP hijau neon itu mulai berdesis pelan, kemudian meleleh menjadi gumpalan hijau transparan yang lengket seperti permen karet terlalu lama dijemur.
+
+Sebuah ide gila terlintas di benak Bambang. Dia ingat pernah membaca sekilas di bagian paling bawah brosur GSP (di bagian cetakan super kecil yang biasanya berisi peringatan efek samping mengerikan) tentang bahan baku GSP: "Polimer Bio-Organik Sintetis Turunan Alga Jenis *Spirulina Absurdica*". Dengan sedikit riset online—melewati situs konspirasi yang mengklaim GSP adalah alat kontrol pikiran alien—ia menemukan jurnal ilmiah obscur yang membahas *Spirulina Absurdica*. Ternyata, alga ini adalah produk sampingan dari industri pembuatan... permen jeli rasa buah tropis yang gagal total karena rasanya lebih mirip kaus kaki basah. Perusahaan permen jeli itu, dalam upaya putus asa untuk membuang limbah alga lengket mereka, menjualnya murah ke Higienia Maksima, yang kemudian (dengan sedikit keajaiban pemasaran) mengubahnya menjadi GSP.
+
+Lebih jauh lagi, jurnal itu menyebutkan bahwa polimer ini akan terurai seketika jika terkena enzim spesifik yang hanya ditemukan dalam... ekstrak bunga lavender jenis tertentu. Jenis yang sama dengan cairan pembersih lantai murah yang dibeli Bambang!
+
+Jadi, seluruh fenomena GSP, obsesi kebersihan, regulasi rumit, dan biaya membengkak itu ada bukan karena alasan higienis yang agung, melainkan karena sebuah perusahaan permen jeli ingin membuang limbah alga lengket mereka, dan Higienia Maksima melihat peluang bisnis absurd di dalamnya. Konsep "sekali pakai" itu ternyata bukan fitur, melainkan *bug*—gayung itu memang tidak dirancang untuk tahan lama, apalagi jika terkena sabun yang tepat.
+
+## Resolusi yang Tidak Higienis Tapi Membebaskan
+
+Bambang kini memiliki pengetahuan rahasia. Dia bisa saja membocorkannya, menghancurkan imperium GSP, dan mungkin mengembalikan era gayung biru telur asin. Tapi kemudian dia berpikir, apa gunanya? Dunia sudah terlalu jauh terjerumus dalam kegilaan GSP. Mengungkap kebenaran hanya akan menciptakan kekacauan baru—mungkin akan muncul gerakan "Selamatkan Alga Lengket" atau regulasi baru tentang penggunaan cairan pembersih lantai.
+
+Sebagai gantinya, Bambang melakukan hal yang paling rasional dalam situasi irasional: dia membeli satu galon cairan pembersih lantai aroma lavender. Setiap malam, diam-diam, ia menyiram tumpukan sampah GSP-nya hingga menjadi genangan hijau lengket yang menghilang keesokan paginya (kemungkinan besar meresap ke saluran air dan menyebabkan masalah lain di masa depan, tapi itu bukan urusannya saat ini). Dia bahkan mulai "mencuci" GSP barunya dengan hati-hati menggunakan sedikit pembersih lantai, membuatnya bisa dipakai beberapa kali sebelum akhirnya menyerah pada takdir molekulernya.
+
+Hidupnya tidak kembali normal sepenuhnya. Dia masih harus membeli GSP sesekali agar tidak dicurigai. Tapi setidaknya, dia merasa sedikit lebih unggul, menyimpan rahasia kecil yang lengket di dunia yang terobsesi dengan kebersihan semu dan benda cekung temporer. Gayung biru telur asinnya mungkin takkan pernah kembali, tapi setidaknya, dia punya cukup cairan pembersih lantai untuk menghadapi masa depan.
+
+---
+**Illustration:** "A slightly bewildered man in pajamas, Bambang, standing ankle-deep in a comical, brightly colored, slightly melting pile of disposable plastic ladles (GSP) in his bathroom. He's holding a large, cheap-looking bottle of lavender floor cleaner like a weapon, looking conspiratorially over his shoulder. The GSPs have cheerful but unsettling logos on them. The overall mood is absurd and slightly grimy despite the 'hygiene' theme."

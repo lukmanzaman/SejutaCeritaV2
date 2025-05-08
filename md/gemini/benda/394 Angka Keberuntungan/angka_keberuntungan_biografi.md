@@ -1,0 +1,64 @@
+# Riwayat Hidup Tujuh Belas Persen yang Terlewat Dicatat
+
+Alkisah, di Kota Getar yang tanahnya senantiasa berdenyut lembut seolah sedang mendengarkan musik dangdut kosmik tak terdengar, hiduplah seorang pria bernama Profesor Pringgandani Kuadratlimabelas. Namun, dunia—atau setidaknya bagian dunia yang peduli pada penomoran presisi—lebih mengenalnya sebagai Profesor Tujuh Belas Persen. Biografi ini mencoba merangkum hidupnya, meskipun sumber utamanya adalah catatan kaki yang ditulis pada struk belanjaan lama dan serbet kertas bekas pesta ulang tahun keponakan tetangganya. Akurasinya, seperti nasib baik yang ia kejar, kira-kira hanya tujuh belas persen dapat diandalkan.
+
+## ## Awal Mula Getaran Numerik
+
+Profesor Pringgandani Kuadratlimabelas tidak dilahirkan dengan nama Tujuh Belas Persen. Nama itu ia adopsi—atau lebih tepatnya, ia umumkan secara sepihak dalam sebuah rapat komite penentuan warna cat tembok balai desa—setelah sebuah peristiwa formatif di masa mudanya. Catatan yang ditemukan terselip di buku resep masakan neneknya (antara resep rendang dan gudeg) menyebutkan bahwa pada usia sembilan tahun, Pringgandani kecil sedang mencoba menghitung berapa banyak semut yang bisa muat dalam satu sendok teh gula pasir. Di tengah konsentrasinya, sebutir telur puyuh rebus menggelinding dari meja makan dan jatuh tepat di atas kalkulator Casio KW super miliknya.
+
+Ajaibnya, kalkulator itu tidak rusak. Malah, layarnya menampilkan angka "0.17" secara berulang-ulang, diselingi kedipan aneh lampu indikator baterai lemah yang seharusnya sudah mati setahun sebelumnya. Pringgandani kecil terpesona. Angka ini terasa begitu... signifikan. Bukan 16, bukan 18, tapi tepat 17 persen dari sesuatu yang tak terdefinisikan. Sejak saat itu, ia merasa terpanggil. Ia merasa bahwa alam semesta, melalui medium telur puyuh dan kalkulator sekarat, telah membisikkan angka keramat kepadanya. Angka 17%.
+
+Beberapa skeptis—terutama ibunya yang lebih khawatir pada noda kuning telur di taplak meja—menganggap ini hanya kebetulan. Tapi Pringgandani tahu lebih baik. Ia mulai melihat pola 17% di mana-mana. Hujan gerimis yang turun hari itu, menurut perhitungannya yang cermat (dilakukan dengan menampung air hujan di tutup botol limun), mengandung keasaman tepat 17% di atas normal. Jumlah halaman buku pelajarannya yang sobek di bagian sudut adalah 17% dari total halaman. Bahkan, saat ia mencoba membagi roti tawar dengan adiknya, ia secara naluriah memberikan bagian yang ia klaim sebagai 17% lebih besar kepada dirinya sendiri (klaim ini dibantah keras oleh adiknya dan berakhir dengan rebutan yang melibatkan selai kacang).
+
+## ## Pendidikan di Universitas Tapak Kaki Tiga
+
+Obsesinya terhadap 17% membawanya ke Universitas Tapak Kaki Tiga, sebuah institusi pendidikan tinggi yang terkenal karena fakultas Arkeologi Absurditasnya dan departemen Matematika Spekulatifnya. Di sana, Pringgandani mengambil jurusan Numerologi Terapan dengan spesialisasi Persentase Parsial. Disertasinya, yang berjudul "Pengaruh Tujuh Belas Persen Terhadap Probabilitas Menemukan Pasangan Kaus Kaki yang Hilang di Mesin Cuci Bergetar," menimbulkan kontroversi.
+
+Para penguji, yang terdiri dari seorang ahli teori bilangan, seorang ahli feng shui perabotan kantor, dan seekor kucing ras Anggora yang kebetulan tidur di meja rapat, memberikan nilai beragam. Kucing itu, setelah terbangun dan meregangkan tubuhnya hingga 17% lebih panjang dari ukuran normalnya (menurut klaim Pringgandani yang langsung mencatatnya), memberikan nilai A+. Ahli teori bilangan memberikan C-, menggerutu tentang kurangnya pembuktian matematis yang rigorus. Sementara ahli feng shui berkomentar bahwa tata letak grafik dalam disertasi itu "secara energetik kurang harmonis, mungkin hanya sekitar 17% dari potensinya."
+
+Meskipun demikian, Pringgandani lulus. Ia kemudian mengubah namanya secara tidak resmi menjadi Profesor Tujuh Belas Persen, sebuah gelar yang ia anugerahkan sendiri setelah berhasil memprediksi—dengan akurasi 17%, tentu saja—bahwa mesin kopi di kantin fakultas akan kehabisan bubuk tepat pada pukul 10:17 pagi.
+
+## ## Kota Getar dan Kehidupan Profesional yang Berdenyut
+
+Setelah lulus, Profesor Tujuh Belas Persen memutuskan untuk menetap di Kota Getar. Pilihan ini bukan kebetulan. Getaran konstan kota itu, menurut teorinya, adalah manifestasi fisik dari ketidakpastian inheren alam semesta, sebuah kondisi yang sangat kondusif untuk studi persentase. Ia berargumen bahwa di tempat lain, angka-angka terlalu stabil, terlalu bulat, terlalu membosankan. Di Kota Getar, bahkan angka 2 pun kadang terasa seperti 2.000017 atau 1.99983.
+
+Ia membuka praktik konsultasi swasta: "Solusi Tujuh Belas Persen: Memecahkan Masalah Kehidupan Anda, Sebagian." Kliennya beragam. Ada seorang wanita yang ingin tahu apakah peluang suaminya selingkuh lebih dari atau kurang dari 17%. Ada seorang pengusaha roti yang ingin mengembangkan resep roti tawar dengan tingkat kekenyalan tepat 17% di atas rata-rata industri. Ada pula seorang kolektor perangko yang putus asa mencari perangko langka seri "Presiden Berkumis Melintang Edisi Terbatas" yang kabarnya hanya dicetak sebanyak 17% dari total produksi perangko nasional tahun itu.
+
+Profesor Tujuh Belas Persen mendekati setiap kasus dengan metode uniknya. Ia akan mengukur getaran ruangan klien, mencocokkannya dengan grafik frekuensi harmonik telur puyuh jatuhnya, lalu melakukan serangkaian perhitungan rumit yang melibatkan konstanta Pringgandani (π dibagi 17, dikalikan dengan jumlah kancing baju yang ia kenakan hari itu). Hasilnya sering kali membingungkan, tetapi selalu disajikan dengan keyakinan penuh.
+
+Misalnya, kepada wanita yang khawatir suaminya selingkuh, ia memberikan jawaban: "Ada probabilitas 17% bahwa suami Anda secara mental tidak setia sebesar 83%, namun secara fisik hanya 17% dari ketidaksetiaan mental tersebut yang termanifestasi, dengan margin eror plus minus 17% tergantung pada fase bulan dan diskon harga kedelai di pasar grosir." Wanita itu pulang dengan lebih bingung, tetapi entah bagaimana merasa sedikit lega karena setidaknya ada angka pasti yang terlibat, meskipun angka itu berlapis-lapis ketidakpastian.
+
+## ## Teori Konspirasi Serbet Makan
+
+Salah satu periode paling menarik dalam hidup Profesor Tujuh Belas Persen, yang hanya tercatat samar-samar di balik bon pembelian pupuk kompos, adalah keterlibatannya dalam apa yang ia sebut "Konspirasi Serbet Makan Agung." Ia yakin bahwa sebuah organisasi rahasia—yang ia juluki "Sindikat Delapan Puluh Tiga Persen"—secara sistematis berusaha menekan kebenaran tentang keunggulan universal angka 17%.
+
+Bukti utamanya? Serbet makan di restoran-restoran Kota Getar. "Perhatikan baik-baik!" serunya dalam sebuah ceramah publik yang dihadiri tujuh belas orang (termasuk seekor anjing liar yang tertarik oleh bau sisa roti di kantongnya). "Ukuran standar serbet kertas adalah 20x20 cm. Tapi jika Anda ukur dengan presisi, memperhitungkan getaran kota ini, luasnya sering kali menyimpang! Dan penyimpangan itu? Nyaris selalu mendekati 17% dari luas ideal! Ini bukan kebetulan! Ini sabotase numerik!"
+
+Ia mengklaim Sindikat Delapan Puluh Tiga Persen sengaja memproduksi serbet dengan ukuran sedikit melenceng untuk menanamkan keraguan bawah sadar terhadap kesempurnaan angka 17 di benak masyarakat. Tujuannya? Untuk mempertahankan dominasi angka-angka bulat yang membosankan seperti 10, 50, atau 100. "Mereka takut pada keindahan persentase!" pekiknya, sambil mengacungkan penggaris plastik yang sedikit melengkung karena terlalu lama dijemur.
+
+Teorinya ini tidak mendapat banyak pengikut. Kebanyakan orang lebih peduli pada fungsi serbet untuk membersihkan saus tomat dari jari mereka daripada dimensi mikroskopisnya. Namun, Profesor Tujuh Belas Persen tetap teguh. Ia mulai mengumpulkan serbet-serbet "mencurigakan", mengukurnya dengan kaliper digital presisi tinggi (yang selalu ia kalibrasi ulang setiap 17 menit), dan menyusun grafik korelasi antara deviasi ukuran serbet dengan peristiwa-peristiwa aneh di Kota Getar (seperti hilangnya patung maskot kota berupa Tugu Durian Bersepatu Roda).
+
+## ## Pencarian Jati Diri Melalui Lotre Lokal
+
+Titik balik—atau mungkin lebih tepatnya, titik melingkar—dalam hidup Profesor Tujuh Belas Persen terjadi ketika ia memutuskan untuk membuktikan kekuatan angka keramatnya melalui cara paling populer: lotre. Lotre mingguan Kota Getar, yang dikenal sebagai "Getar Keberuntungan," memiliki aturan yang cukup aneh. Pemenang tidak ditentukan oleh nomor yang cocok, melainkan oleh seberapa dekat tebakan berat total bola lotre (yang terbuat dari bahan berbeda setiap minggu) dengan berat aktualnya, dinyatakan dalam persentase deviasi.
+
+Ini adalah medan pertempuran yang sempurna bagi Profesor Tujuh Belas Persen. Selama berbulan-bulan, ia mengabdikan dirinya untuk proyek ini. Ia membangun laboratorium mini di ruang tamunya, lengkap dengan timbangan presisi, higrometer, seismograf mini untuk mengukur getaran lokal, dan koleksi sampel bola lotre dari minggu-minggu sebelumnya (yang ia dapatkan dengan cara-cara yang mungkin tidak sepenuhnya legal, melibatkan penyamaran sebagai petugas kebersihan).
+
+Setiap minggu, ia akan membeli tiket lotre. Namun, ia tidak mengisi angka tebakan berat. Sebaliknya, ia menulis: "Saya bertaruh bahwa berat total bola minggu ini akan menyimpang tepat 17% (plus minus getaran harian) dari rata-rata berat historis bola lotre berbahan dasar tapioka fermentasi." Petugas lotre awalnya bingung, tetapi karena tidak ada aturan yang secara eksplisit melarang format taruhan seperti itu, mereka menerimanya.
+
+Minggu demi minggu, ia kalah. Kadang deviasinya 23%, kadang 5%, kadang bahkan nyaris tepat 0%. Namun, Profesor Tujuh Belas Persen tidak pernah goyah. Ia terus menyempurnakan model prediksinya, memasukkan variabel baru seperti tingkat kelembaban udara relatif di dalam mesin pengocok bola, fase pasang surut Sungai Getar yang mengalir di pinggir kota, dan bahkan sentimen pasar saham lokal terhadap harga cabai keriting.
+
+Lalu, pada suatu Selasa Kliwon yang cerah namun berangin sepoi-sepoi dari arah barat daya (faktor yang ia catat dengan cermat), keajaiban terjadi. Pengumuman resmi menyatakan bahwa berat total bola lotre minggu itu adalah 8.3 kilogram. Rata-rata historis untuk bola berbahan dasar serbuk gergaji daur ulang adalah 10 kilogram. Penyimpangannya? Tepat 1.7 kilogram, atau 17% dari 10 kilogram.
+
+Profesor Tujuh Belas Persen seharusnya menang telak. Seharusnya. Namun, ada satu masalah kecil. Ternyata, pada minggu itu, ia lupa membeli tiket. Ia terlalu sibuk mengkalibrasi higrometernya dengan menggunakan embun pagi yang menempel pada pot bunga kaktus tetangganya (yang menurut perhitungannya memiliki tingkat kejenuhan 17% lebih tinggi dari embun biasa) sehingga terlambat datang ke loket penjualan tiket.
+
+## ## Warisan Tujuh Belas Persen
+
+Profesor Pringgandani Kuadratlimabelas, alias Profesor Tujuh Belas Persen, menghabiskan sisa hidupnya di Kota Getar, terus meneliti dan mempromosikan keajaiban angka 17%. Ia tidak pernah memenangkan lotre, tidak pernah membongkar Konspirasi Serbet Makan Agung, dan tidak pernah secara definitif membuktikan teorinya kepada komunitas ilmiah yang skeptis.
+
+Namun, warisannya tetap hidup dalam cara-cara kecil yang aneh. Sampai hari ini, beberapa penduduk Kota Getar masih menggunakan "tujuh belas persen" sebagai sinonim untuk "kira-kira," "mungkin," atau "entahlah." Toko roti lokal akhirnya meluncurkan produk "Roti Tawar Getar Spesial 17%" yang diklaim memiliki tingkat kekenyalan yang sulit dijelaskan tetapi cukup populer. Dan konon, jika Anda mendengarkan baik-baik getaran halus Kota Getar pada malam yang tenang, Anda bisa mendengar bisikan samar angka "0.17" yang berulang-ulang, seolah-olah kalkulator Casio KW super tua masih berkedip di suatu tempat di alam semesta.
+
+Biografi Profesor Tujuh Belas Persen mungkin tidak lengkap, mungkin hanya 17% akurat. Tetapi, seperti angka yang ia puja, hidupnya adalah pengingat bahwa makna dan pola dapat ditemukan di tempat-tempat yang paling tak terduga, bahkan jika makna itu hanya masuk akal bagi satu orang di sebuah kota yang tak henti bergetar. Ia membuktikan bahwa dedikasi pada sebuah ide, seabsurd apa pun itu, bisa menjadi sebuah kehidupan tersendiri. Setidaknya, sekitar tujuh belas persen dari waktu.
+
+---
+**Illustration:** "A slightly frazzled middle-aged man in a lab coat (Professor Pringgandani) excitedly holding a caliper measuring a plain white paper napkin in a subtly vibrating room. Around him are stacks of napkins, complex charts showing sinusoidal waves labeled 'Getaran Kota', a Casio calculator displaying '0.17', and a single, perfectly balanced hard-boiled quail egg sitting precariously on a pile of scientific papers titled 'The 17% Conjecture'. The background shows the faint, blurry skyline of a slightly wobbly city."

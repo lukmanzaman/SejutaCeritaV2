@@ -1,0 +1,46 @@
+# Kegaduhan Basah Demi Nada Sumbang
+
+## Sebuah Misi yang Agak Lembap
+
+Semua ini dimulai karena Asteroid Jatuh. Bukan asteroid sungguhan, tentu saja. Itu akan jadi cerita yang berbeda, melibatkan lebih banyak teriakan dan lebih sedikit antrean tiket. Ini tentang band rock legendaris, Asteroid Jatuh, yang memutuskan untuk menggelar konser reuni sekali seumur hidup (atau setidaknya, sekali dalam siklus fiskal ini) di kota kami yang terkenal lebih karena populasi nyamuknya yang bersemangat daripada kancah musik rocknya. Tiketnya? Langka seperti politisi jujur dan, konon kabarnya, disembunyikan di tempat paling tidak masuk akal: Aquageddon Waterpark.
+
+Aquageddon bukanlah waterpark biasa. Tempat itu lebih mirip eksperimen sosial yang melibatkan banyak air dan sedikit klorin. Brosurnya menjanjikan "kesenangan akuatik tak tertandingi", yang secara teknis benar, karena tidak ada waterpark lain yang berani menandingi tingkat keanehannya. Dan di sinilah saya, Budi Santoso, seorang pria dengan impian sederhana (mendengarkan raungan gitar sambil dikerumuni ribuan orang berkeringat) dan tekad kuat (mengabaikan akal sehat), berdiri di depan gerbang Aquageddon yang tampak seperti pintu masuk ke dimensi lain yang dirancang oleh komite yang sedang mabuk. Rumor mengatakan, tiket emas konser Asteroid Jatuh disembunyikan di suatu tempat di dalam labirin basah ini. Rumor itu mungkin disebar oleh orang yang sama yang mengklaim bahwa kunci kebahagiaan terletak di dasar kolam ombak buatan. Saya memilih untuk percaya pada rumor tiket. Itu terdengar lebih mungkin.
+
+## Menyelami Ketidakwarasan
+
+Memasuki Aquageddon rasanya seperti melangkah ke dalam lukisan Salvador Dali yang bocor. Peraturan pertama yang saya lihat terpampang di papan pengumuman yang miring: "Dilarang berlari, kecuali jika Anda dikejar oleh sesuatu yang lebih cepat dari Anda, dalam hal ini, semoga berhasil." Sangat menenangkan.
+
+Kasir tiket, seorang wanita dengan tatapan kosong yang bisa menyaingi ikan kod mati, menjual tiket masuk seharga "jiwa dan raga Anda, ditambah biaya administrasi". Setelah tawar-menawar yang alot (saya berhasil menegosiasikan hanya menyerahkan sebagian kecil kewarasan saya), saya mendapatkan gelang kertas yang konon tahan air, tapi tampak siap hancur jika terkena embusan napas.
+
+Wahana pertama yang saya coba adalah "Seluncuran Ketidakpastian". Namanya jujur. Tidak ada peta, tidak ada indikasi tujuan. Anda meluncur dalam kegelapan total, diiringi suara gemericik air dan, anehnya, lagu lift tahun 80-an. Saya berakhir di kolam dangkal berisi bola-bola plastik berwarna pastel, tepat di sebelah seorang pria paruh baya yang sedang merajut syal bawah air. "Menemukan tiketnya?" tanyanya tanpa mengangkat kepala. Saya hanya bisa menggeleng, mencoba mengeluarkan bola plastik dari telinga saya.
+
+Selanjutnya, "Kolam Arus yang Lupa Arah". Alih-alih mengalir satu arah, arusnya tampak berubah-ubah sesuai mood generatornya, atau mungkin fase bulan. Satu menit Anda terbawa lembut ke arah bar jus buah terapung (yang hanya menjual jus pare), menit berikutnya Anda tersedot ke pusaran air kecil yang mengarah ke... yah, tidak ada yang tahu pasti. Beberapa orang mengklaim itu jalan pintas ke area loker, yang lain bersumpah itu portal ke dimensi cucian kotor. Saya memutuskan untuk tidak mencari tahu dan berpegangan erat pada pelampung berbentuk flamingo yang tampak sama bingungnya dengan saya.
+
+Petunjuk pertama (atau yang saya anggap petunjuk) muncul di dekat "Air Terjun Ambisius", sebuah struktur beton yang menyemburkan air dengan kekuatan selang pemadam kebakaran. Di dinding belakangnya, terukir samar tulisan: "Di mana nada bertemu riak, jawaban menanti." Puitis. Dan sama sekali tidak membantu. Itu bisa berarti di mana saja. Di dekat pengeras suara yang memutar musik dangdut koplo dengan volume memekakkan telinga? Di toilet yang pipanya bocor? Atau mungkin ini hanya grafiti dari pengunjung yang terlalu banyak minum es teh manis?
+
+Saya mendekati seorang penjaga kolam yang sedang khusyuk menatap awan. "Permisi," kata saya. "Apakah Anda tahu di mana nada bertemu riak?"
+Dia menoleh perlahan, seolah terganggu dari meditasi mendalam tentang keberadaan kapas. "Awan itu," ujarnya sambil menunjuk ke gumpalan putih yang kebetulan mirip bebek karet raksasa, "mengingatkan saya pada tragedi eksistensial seekor roti panggang yang jatuh dengan sisi bermentega ke bawah. Riak? Nada? Itu semua ilusi, kawan. Seperti celana renang yang pas." Dia kembali menatap awan. Jelas, ini jalan buntu. Kecuali jika tiketnya terbuat dari awan atau roti panggang. Kemungkinan kecil, tapi di Aquageddon, siapa tahu?
+
+## Kekacauan Klimaks dan Voucher Diskon
+
+Perburuan (yang semakin terasa seperti latihan kesia-siaan) membawa saya ke berbagai sudut absurd waterpark. Saya melewati area anak-anak di mana balita-balita tampak sedang mengadakan rapat dewan direksi di atas perosotan berbentuk jamur. Saya mencoba "Sungai Malas Eksekutif", yang arusnya begitu lambat sehingga lumut sempat tumbuh di pelampung saya. Saya bahkan sempat terjebak dalam perdebatan sengit antara dua kelompok pengunjung tentang apakah nanas layak ditaruh di atas pizza terapung. (Saya abstain).
+
+Akhirnya, setelah berjam-jam (atau mungkin berabad-abad, waktu berjalan aneh di sini), saya tiba di pusat Aquageddon: "Air Mancur Keajaiban". Tempat ini lebih mirip medan perang pasca-apokaliptik daripada atraksi air. Pengunjung saling menyemprot dengan pistol air super, balon berisi cairan warna-warni (semoga itu cat) beterbangan, dan di tengah-tengahnya, sebuah air mancur besar menyemburkan air keruh ke udara dengan irama yang tidak menentu. Di puncaknya, berkilauan di bawah semprotan air, ada sebuah kotak kecil tahan air. *Itu dia!* pikir saya dengan sisa-sisa optimisme yang belum terendam.
+
+Menerobos kekacauan itu membutuhkan manuver yang biasanya hanya terlihat di film laga berbujet rendah. Saya menghindari tembakan langsung dari pistol air berisi jus jeruk, melompati barikade pelampung donat, dan melakukan gerakan merunduk dramatis di bawah rentetan balon air ungu. Akhirnya, basah kuyup, lengket, dan mempertanyakan pilihan hidup saya, saya berhasil meraih kotak itu.
+
+Dengan tangan gemetar (karena kedinginan atau kegembiraan, saya tidak yakin), saya membukanya. Di dalamnya, bukan tiket emas berkilauan yang saya impikan. Bukan secarik kertas dengan logo Asteroid Jatuh. Melainkan... sebuah voucher diskon 10% untuk kunjungan berikutnya ke Aquageddon dan sebuah brosur bertuliskan: "Selamat! Anda Telah Menyelesaikan Sesi Terapi Air Massal Kami!"
+
+Tepat saat kebingungan saya mencapai puncaknya, seorang pria tua berseragam petugas kebersihan, yang entah bagaimana berhasil tetap kering di tengah kekacauan, menepuk bahu saya. Dia adalah pria yang sama yang saya lihat sekilas sedang menyapu genangan air dengan sapu lidi di dekat Seluncuran Ketidakpastian tadi pagi.
+
+"Mencari tiket konser, Nak?" tanyanya dengan senyum penuh keriput. "Ah, itu hanya cerita lama yang kami buat agar orang-orang mau datang dan melepaskan stres. Lihat sekelilingmu." Dia menunjuk ke arah kekacauan yang masih berlangsung. "Semua teriakan, lemparan balon, seluncuran aneh itu... itu semua bagian dari program 'Manajemen Amarah Melalui Kelembapan Ekstrem'. Anda terlihat jauh lebih... cair sekarang, bukan?"
+
+Saya melihat ke sekeliling. Orang-orang memang tampak kacau, tapi ada semacam kelegaan aneh di wajah mereka, seolah baru saja melepaskan beban berat (atau mungkin hanya dompet mereka di loker yang tidak aman). Saya melihat diri saya di pantulan genangan air keruh. Basah, acak-acakan, tapi... anehnya, beban pikiran tentang tiket itu terasa lenyap. Digantikan oleh kekosongan yang menenangkan. Atau mungkin hanya hipotermia ringan.
+
+"Jadi... tidak ada tiket?" tanya saya lirih.
+"Tiket kehidupan, Nak," jawabnya bijak, "adalah menerima bahwa terkadang Anda hanya mendapatkan voucher diskon." Dia kemudian melanjutkan menyapu genangan air dengan ketenangan seorang biksu Zen.
+
+Saya meninggalkan Aquageddon saat matahari terbenam, mewarnai langit dengan gradasi oranye dan ungu yang mengingatkan saya pada memar di lutut saya. Saya tidak mendapatkan tiket Asteroid Jatuh. Tapi saya mendapatkan cerita yang absurd, pengalaman mendekati gila, dan voucher diskon yang mungkin akan saya gunakan. Atau mungkin tidak. Siapa yang butuh konser rock jika Anda bisa merasakan sensasi serupa hanya dengan mencoba bertahan hidup sehari di waterpark paling aneh di dunia? Walaupun, jauh di lubuk hati, saya masih curiga tiket itu sebenarnya disembunyikan di dalam flamingo karet di Kolam Arus yang Lupa Arah.
+
+---
+**Illustration:** "A man dripping wet, looking utterly bewildered, standing in the middle of a chaotic waterpark scene. Around him, people are engaged in a massive water fight with bizarrely shaped water guns and floaties (like a rubber chicken, a stapler). In his hand, instead of a golden concert ticket, he holds a soggy discount voucher. In the background, a janitor calmly sweeps water while a sign reads 'Aquageddon: Where Sanity Goes for a Swim'."

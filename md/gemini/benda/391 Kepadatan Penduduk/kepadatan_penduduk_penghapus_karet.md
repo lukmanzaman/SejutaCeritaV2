@@ -1,0 +1,44 @@
+# Proyek Penghapusan Populasi Minor
+
+## Sebuah Kota yang Terlalu Akrab
+
+Megapolitan Sentosa Raya, atau yang lebih sering disingkat MSR oleh penduduknya yang selalu terburu-buru (atau mungkin hanya terlalu lelah untuk mengucapkan suku kata ekstra), adalah sebuah kota yang, secara sederhana, sudah kehabisan tempat. Bukan hanya kehabisan tempat parkir, yang sudah dianggap sebagai mitos urban selama beberapa dekade, tetapi benar-benar kehabisan tempat untuk *ada*. Berdiri tegak selama lebih dari lima menit di trotoar tanpa sengaja berbagi ruang molekuler dengan setidaknya tiga orang asing dan seekor kucing jalanan yang oportunistik dianggap sebagai sebuah kemewahan pribadi. Apartemen studio diukur bukan dalam meter persegi, tetapi dalam jumlah langkah diagonal yang bisa Anda ambil sebelum menabrak dinding atau lemari es yang merangkap sebagai meja kerja.
+
+Di tengah kekacauan vertikal dan horizontal inilah Budi Santoso menjalani hidupnya. Budi adalah Roda Gigi Tingkat Tiga, Sub-seksi Formulir, Divisi Koreksi Data, di Departemen Manajemen Ruang dan Koreksi Minor (DMRKM). Nama departemen itu sendiri adalah sebuah mahakarya birokrasi; panjang, penting kedengarannya, dan sama sekali tidak jelas apa sebenarnya yang mereka lakukan. Sebagian besar pekerjaan Budi melibatkan memindahkan tumpukan kertas dari sisi kiri mejanya ke sisi kanan, kadang-kadang berhenti sejenak untuk mengagumi presisi staples atau merenungkan ambiguitas formulir registrasi ulang kuartalan untuk izin tinggal di lemari sendiri (Formulir LRK-87B/rev.9).
+
+Hari itu, seperti banyak hari lainnya, dimulai dengan memo. Memo di MSR bukanlah sekadar catatan; mereka adalah bentuk seni tersendiri, dicetak di atas kertas berwarna pastel yang aneh (hari ini lavender pucat, menandakan Urgensi Tingkat Sedang-Rendah) dan ditulis dalam bahasa yang hanya bisa dipahami setelah tiga cangkir kopi pekat dan konsultasi silang dengan setidaknya dua manual prosedur internal. Memo hari ini mengumumkan peluncuran "Proyek Penghapusan Populasi Minor" (P3M), sebuah inisiatif baru yang brilian untuk mengatasi, yah, Anda tahu, *semuanya*. Detailnya, seperti biasa, sangat kabur, tetapi ada penekanan pada efisiensi, optimalisasi ruang, dan penggunaan alat tulis yang tepat.
+
+"Alat tulis yang tepat," gumam Budi, matanya tertuju pada penghapus karet merah mudanya yang sudah usang di sudut meja. Itu adalah model standar, murah, dan meninggalkan serpihan merah muda yang mengganggu di formulir. "Aku benar-benar butuh Staedtler Mars Plastic yang baru." Obsesinya pada alat tulis berkualitas adalah satu-satunya pelariannya dari monotonnya formulir LRK-87B.
+
+## Koreksi dan Konsekuensi yang Samar
+
+Beberapa minggu setelah memo lavender pucat itu, pekerjaan Budi sedikit berubah. Alih-alih hanya memindahkan kertas, dia sekarang diminta untuk melakukan "koreksi minor" pada data kependudukan tertentu yang ditandai dengan stempel kecil bergambar, anehnya, seekor tapir yang sedang menguap. Tugasnya sederhana: jika ada ketidaksesuaian kecil – kesalahan pengetikan nama, alamat yang sedikit melenceng, nomor identifikasi yang digit terakhirnya tampak goyah – dia harus menghapusnya dengan rapi dan membiarkannya kosong untuk "verifikasi lebih lanjut".
+
+Untuk tugas sepenting ini, Budi berhasil meyakinkan bagian pengadaan untuk memberinya suplai terbatas penghapus karet Staedtler Mars Plastic dambannya. Benda putih bersih itu terasa solid di tangannya, menghapus grafit pensil 2B dari Formulir DK-11 (Data Kependudukan – Lampiran Tambahan) tanpa meninggalkan jejak, seolah kesalahan itu tidak pernah ada. Sungguh memuaskan.
+
+Dia mulai memperhatikan pola yang aneh. Orang-orang yang datanya dia "koreksi" tampaknya... memudar. Bukan secara harfiah, tentu saja. Itu akan konyol. Tetapi tetangganya di lantai 17B, Pak Agus, yang namanya salah ketik menjadi "Agos" di daftar penghuni terbaru dan datanya dikoreksi Budi minggu lalu, tiba-tiba berhenti muncul di rapat RT virtual. Petugas kebersihan di lorong kantornya, Mbak Siti, yang nomor induk pegawainya kurang satu digit dan juga menjadi subjek koreksi Budi, sekarang tampak lebih... transparan? Tidak, itu tidak benar. Mungkin hanya kurang *terlihat*. Orang-orang masih samar-samar mengingat mereka, tetapi detailnya menjadi kabur, seolah ingatan tentang mereka juga ikut terhapus.
+
+"Mungkin mereka pindah," pikir Budi, sambil dengan hati-hati menghapus huruf 'd' ekstra dari nama "Bambanng" di formulir lain. "Kota ini memang bikin orang ingin menghilang kadang-kadang."
+
+Di kantin kantor, rumor tentang P3M mulai menyebar seperti noda kopi di kemeja putih. Beberapa orang berbisik itu adalah program relokasi rahasia ke pulau terpencil. Yang lain mengklaim itu melibatkan teknologi penyusutan kuantum. Teori paling populer, yang didukung oleh penggemar konspirasi di Divisi Arsip, adalah bahwa pemerintah diam-diam mengubah orang menjadi format digital untuk menghemat ruang fisik. Budi menepis semua itu sebagai omong kosong. Itu pasti hanya birokrasi yang lebih efisien dari biasanya. Pasti.
+
+## Rahasia di Balik Serpihan Penghapus
+
+Pencerahan, atau mungkin lebih tepatnya kebingungan total, datang dalam bentuk memo lain. Kali ini warnanya salmon cerah (menandakan "Sangat Penting, Baca Kemarin") dan tampaknya salah kirim ke mejanya. Memo itu ditujukan kepada Kepala DMRKM dan membahas "optimalisasi alokasi sumber daya spasial melalui intervensi entitas administratif non-esensial" menggunakan "Aplikator Koreksi Kuantum seri MP". MP... Mars Plastic?
+
+Jantung Budi berdebar sedikit lebih cepat dari biasanya, yang biasanya hanya terjadi saat lift kantor macet di antara lantai 32 dan 34. Dia membaca ulang kalimat itu. "Intervensi entitas administratif non-esensial"? "Aplikator Koreksi Kuantum"? Kedengarannya seperti jargon birokrasi biasa, tetapi ada sesuatu yang... berbeda. Dia melihat penghapus Staedtler putih bersih di tangannya.
+
+Sebuah ide gila, begitu absurd sehingga mungkin saja benar di dunia MSR, mulai terbentuk di benaknya. Bagaimana jika penghapus ini bukan sekadar penghapus? Bagaimana jika "Proyek Penghapusan Populasi Minor" benar-benar *menghapus* orang, bukan secara fisik, tetapi secara *administratif*? Menghapus keberadaan birokrasi mereka, satu formulir pada satu waktu?
+
+Teorinya begini: di kota yang begitu padat, keberadaan seseorang lebih ditentukan oleh jejak kertas dan data digital mereka daripada kehadiran fisik mereka. Jika data itu "dikoreksi" – dihapus dengan Aplikator Koreksi Kuantum yang tampak seperti penghapus biasa – maka secara efektif orang itu berhenti *ada* dalam sistem. Mereka menjadi anomali administratif, hantu dalam mesin birokrasi. Mereka tidak lagi membutuhkan apartemen (karena tidak ada catatan sewa), tidak lagi menggunakan transportasi publik (kartu mereka tidak valid), tidak lagi terhitung dalam sensus kepadatan penduduk. Mereka secara efektif dihapus dari persamaan ruang kota tanpa perlu relokasi fisik atau teknologi penyusutan yang mahal. Itu adalah solusi birokrasi yang paling efisien dan paling mengerikan yang pernah ada.
+
+Budi menatap formulir di depannya. Nama: Budi Santosa. Alamat: Apartemen Mikro Blok Menara Cendrawasih, Lt. 48, Unit 4817-J. Pekerjaan: Roda Gigi Tingkat Tiga, DMRKM. Tidak ada kesalahan ketik. Tidak ada ketidaksesuaian. Setidaknya belum.
+
+Dia memegang penghapus Staedtler Mars Plastic itu erat-erat. Kekuatan untuk membuat orang lain secara administratif tidak relevan ada di tangannya, terbungkus plastik putih bersih. Apakah Pak Agus dan Mbak Siti benar-benar menghilang? Atau apakah mereka hanya menjadi begitu tidak penting secara birokrasi sehingga dunia berhenti memperhatikan? Apakah ada bedanya?
+
+Dia mengangkat penghapus itu ke arah namanya sendiri di formulir. Sejenak, dia tergoda. Menghapus dirinya dari sistem, melayang bebas dari tumpukan kertas dan memo berwarna pastel. Menjadi hantu administratif di kota yang terlalu penuh.
+
+Tapi kemudian dia memikirkan formulir LRK-87B/rev.10 yang akan segera dirilis. Dia mendengar ada perubahan format kolom yang signifikan. Tidak, dia tidak bisa melewatkan itu. Dengan helaan napas panjang yang berbau debu kertas dan keputusasaan ringan, Budi Santoso meletakkan penghapusnya dan kembali bekerja, mengoreksi kesalahan ketik minor orang lain, satu tapir menguap pada satu waktu. Ruang harus dioptimalkan, bagaimanapun caranya.
+
+---
+**Illustration:** "A tiny, overwhelmed office worker named Budi, wearing thick glasses, nervously holding a pristine white Staedtler eraser over a ridiculously complicated official form in a cramped, grey cubicle overflowing with stacks of paper. Outside the tiny window, a chaotic, impossibly dense cityscape looms. The eraser glows faintly with a strange, subtle energy. The overall mood is comically bureaucratic and absurdly dystopian."

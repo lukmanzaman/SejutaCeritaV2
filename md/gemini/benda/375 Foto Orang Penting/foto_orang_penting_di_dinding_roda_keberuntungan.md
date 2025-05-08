@@ -1,0 +1,48 @@
+# Nasib Tergantung Bingkai dan Putaran
+
+## Lobi yang Lebih Penting dari Isinya
+
+Gedung Administrasi Sentral Pelayanan Terpadu (GASPT), sebuah nama yang dipilih karena terdengar sibuk dan efisien padahal isinya lebih mirip kumpulan orang yang menunggu jam pulang sambil pura-pura mengetik, memiliki lobi yang luar biasa megah. Bukan megah karena arsitektur atau bahan bangunannya – yang sebenarnya cukup standar dan berwarna krem pudar – tetapi karena dua benda yang mendominasi ruang tersebut: sebuah foto berbingkai emas imitasi seukuran pintu lemari es dua pintu, dan sebuah roda berwarna-warni yang tampak seperti baru saja kabur dari acara kuis televisi murahan.
+
+Foto itu menampilkan wajah Tuan Archibald Prawirodiningrat III, atau "Pak Archie" bagi mereka yang cukup berani (atau cukup tidak peduli) untuk menyingkat nama sepanjang itu. Pak Archie adalah Direktur Utama GASPT saat ini, sebuah posisi yang, menurut rumor yang beredar di pantry saat mesin kopi sedang rewel, diraihnya bukan karena kompetensi, melainkan karena ia satu-satunya kandidat yang bisa duduk diam selama rapat anggaran tahunan tanpa tertidur atau mencoba menggambar kuda poni di catatan rapat. Wajahnya di foto itu – dengan kumis tebal yang melengkung angkuh dan tatapan mata yang seolah-olah sedang menimbang-nimbang apakah sepatumu cukup bersih untuk menginjak karpet lobi – adalah pemandangan pertama yang menyambut (atau mengintimidasi) siapa saja yang memasuki GASPT.
+
+Di samping foto monumental itu, berdiri Roda Keberuntungan Karyawan Harian (RKKH). Benda ini adalah atraksi utama bagi para pegawai setiap pagi. Terbuat dari triplek yang dicat cerah dengan warna-warna primer yang menyakitkan mata, roda ini dibagi menjadi puluhan segmen, masing-masing menjanjikan "Keberuntungan Harian" yang spesifik. Mulai dari "Prioritas Akses Lift Eksekutif (Selama 5 Menit)", "Bonus Secangkir Kopi Ekstra (Jika Persediaan Ada)", hingga yang paling ditakuti: "Tugas Fotokopi Dokumen Divisi Hukum (Sepanjang Hari)".
+
+## Rutinitas Absurd Barnaby Button
+
+Barnaby Button, seorang Staf Junior di Departemen Pengarsipan Surat Keluar yang Tidak Terlalu Mendesak, memulai harinya seperti biasa. Pertama, ia akan berdiri kikuk di depan foto Pak Archie, mencoba melakukan kontak mata yang sopan namun tidak terlalu lama (takut dianggap menantang), lalu bergumam "Selamat pagi, Pak," pada gambar dua dimensi tersebut. Ada teori populer di kalangan pegawai bahwa tatapan Pak Archie di foto itu benar-benar mengikuti pergerakanmu, dan bahkan bisa mendeteksi jika kau lupa menyetrika kerah bajumu. Barnaby tidak terlalu percaya, tapi ia memilih untuk tidak mengambil risiko.
+
+Setelah ritual penghormatan foto selesai, Barnaby akan mendekati RKKH dengan campuran antara harapan dan ketakutan. Ia akan memutar roda itu dengan sekuat tenaga (meskipun sebenarnya putarannya dikendalikan oleh motor listrik kecil yang suaranya mirip kucing terjepit), lalu menahan napas saat jarum penunjuk berderak melambat dan akhirnya berhenti di salah satu segmen.
+
+Hari ini, keberuntungan Barnaby cukup medioker: "Hak Eksklusif Menggunakan Stapler Warna Teal Selama Jam Kerja". Barnaby menghela napas lega. Setidaknya bukan tugas fotokopi divisi hukum. Ia pernah mendapatkannya minggu lalu, dan punggungnya masih terasa pegal akibat mengangkat tumpukan kertas setinggi anak usia prasekolah. Ia mengambil stapler teal dari rak khusus di dekat RKKH (tentu saja, ada rak khusus untuk stapler berwarna sesuai hasil roda) dan berjalan menuju kubikelnya di lantai 17, merasa sedikit lebih beruntung dari kemarin (kemarin ia hanya dapat "Izin Menggunakan Mug Pribadi dengan Gambar Kucing").
+
+## Keanehan yang Mulai Tercium
+
+Seiring berjalannya waktu, Barnaby mulai memperhatikan beberapa hal ganjil. Pertama, tatapan foto Pak Archie. Ia bersumpah, suatu hari saat ia datang dengan sepatu sedikit berlumpur (karena hujan deras dan trotoar yang tampaknya sengaja dirancang untuk menjebak genangan air), tatapan Pak Archie di foto itu terlihat sangat menghakimi, seolah-olah hendak berteriak, "Bersihkan sepatumu, Anak Muda!" Hari lain, ketika ia berhasil menyelesaikan tumpukan arsip lebih cepat dari target, tatapannya tampak... ramah? Atau mungkin hanya efek pencahayaan lobi yang memang terkenal buruk.
+
+Lalu ada RKKH. Hasil putaran roda itu terkadang terasa terlalu... pas. Suatu pagi, roda berhenti di segmen "Waspada Bahaya Tersandung Karpet Menggulung". Siangnya, tiga orang dari departemen akuntansi benar-benar tersandung karpet di koridor lantai 5 yang ujungnya memang sedikit terangkat. Di hari lain, roda menunjuk "Potensi Gangguan Jaringan Internet Antara Pukul 14:00-15:00". Tepat pukul 14:07, koneksi internet seluruh gedung mati total selama hampir satu jam. Para pegawai mulai berbisik bahwa RKKH memiliki semacam kekuatan prekognitif, atau mungkin dikendalikan oleh arwah penasaran mantan pegawai bagian IT.
+
+Bahkan pemilihan Pak Archie sebagai "Orang Penting" yang fotonya dipajang mulai terasa aneh. Barnaby ingat, beberapa tahun lalu, foto yang dipajang adalah milik Bu Ratna, Direktur sebelumnya yang terkenal galak tapi efisien. Pergantian terjadi begitu saja suatu Senin pagi, tanpa pengumuman resmi. Foto Bu Ratna hilang, digantikan Pak Archie. Dan RKKH, yang sebelumnya hanya roda biasa tanpa label keberuntungan, tiba-tiba di-upgrade menjadi versi warna-warni seperti sekarang.
+
+## Penyelidikan di Lorong Berdebu
+
+Didorong oleh rasa ingin tahu yang mengalahkan rasa takutnya pada potensi pemecatan karena dianggap "terlalu banyak bertanya", Barnaby memutuskan melakukan investigasi kecil-kecilan. Targetnya: Gudang Arsip Lama di basement, tempat yang konon menyimpan semua dokumen sejarah GASPT, termasuk – mungkin – rahasia di balik foto dan roda.
+
+Setelah berhasil mengelabui petugas keamanan dengan berpura-pura mencari "formulir permintaan cuti darurat karena alergi debu arsip" (sebuah formulir yang, tentu saja, tidak ada), Barnaby menyelinap ke gudang yang gelap dan berbau kertas lapuk. Di antara tumpukan map kusam dan rak berkarat, ia menemukan sebuah kotak kardus bertuliskan "PROYEK LOBI - SANGAT TIDAK PENTING".
+
+Isinya sungguh mencerahkan, dalam artian yang paling absurd. Ada memo internal tentang "Pengadaan Bingkai Foto Estetis untuk Area Lobi" yang menyebutkan bahwa foto Pak Archie dipilih dari katalog stok foto berjudul "Eksekutif Generik Tersenyum Samar" karena harganya paling murah dan ukurannya pas. Tidak ada seleksi, tidak ada pertimbangan kompetensi. Pak Archie yang asli mungkin bahkan tidak tahu fotonya dipajang sebesar itu di lobi GASPT. Bisa jadi ia hanyalah seorang model paruh waktu yang dibayar untuk terlihat penting selama lima menit.
+
+Lalu, tentang RKKH. Barnaby menemukan manual teknis yang sudah menguning. Nama asli perangkat itu adalah "Rotary Kinesthetic Humidity Harmonizer" – sebuah alat eksperimental canggih (pada masanya) yang dirancang untuk mengatur kelembaban udara lobi secara otomatis dengan memutar piringan sensor. Label-label "keberuntungan" itu ditambahkan belakangan oleh seorang petugas magang dari divisi humas yang bosan, yang mengira alat itu adalah properti dekorasi yang tidak terpakai. Motor listrik kecil yang memutarnya sekarang hanyalah sisa dari mekanisme asli yang sudah lama rusak, membuat jarumnya berhenti secara acak, yang kebetulan kadang-kadang (secara statistik murni) tampak relevan dengan kejadian di kantor. Tatapan yang mengikuti? Ilusi optik murahan akibat jenis cetakan foto dan sudut lampu sorot. Prediksi kejadian? Kebetulan semata yang diperkuat oleh bias konfirmasi para pegawai yang putus asa mencari makna dalam rutinitas mereka.
+
+## Pencerahan yang Tidak Berguna
+
+Barnaby duduk termangu di tengah gudang berdebu, dikelilingi oleh kebenaran yang menyedihkan sekaligus menggelikan. Seluruh sistem kepercayaan, ritual harian, dan hierarki tak kasat mata di GASPT dibangun di atas foto stok, alat pengatur kelembaban rusak, dan inisiatif iseng seorang anak magang.
+
+Apa yang harus ia lakukan? Mengungkap kebenaran? Membuat pengumuman di lobi, merobek foto Pak Archie (yang mungkin nama aslinya Budi atau Joko), dan membeberkan fungsi asli RKKH? Itu hanya akan menimbulkan kekacauan, kepanikan massal, dan yang paling parah, tumpukan formulir laporan insiden yang harus diisi.
+
+Tidak. Barnaby memutuskan untuk menyimpan pencerahan absurd ini untuk dirinya sendiri. Ia merapikan kembali dokumen-dokumen itu, memasukkannya ke dalam kotak "SANGAT TIDAK PENTING", dan menyelinap keluar gudang.
+
+Besok pagi, ia akan tetap berdiri di depan foto "Pak Archie", bergumam selamat pagi pada seorang pria entah siapa, lalu memutar Roda Pengatur Kelembaban Rusak dan menerima takdir stapler warna apa pun yang diberikan oleh keacakan murni. Toh, mengetahui kebenaran tidak mengubah fakta bahwa ia masih membutuhkan stapler untuk bekerja. Dan mungkin, sedikit ilusi keberuntungan harian, meskipun palsu, adalah satu-satunya hal yang membuat pekerjaan di Departemen Pengarsipan Surat Keluar yang Tidak Terlalu Mendesak menjadi sedikit lebih tertahankan.
+
+---
+**Illustration:** "A comical scene in a drab office lobby. A nervous-looking office worker, Barnaby, is spinning a large, brightly colored wheel that resembles a carnival game, but the slots have bizarre labels like 'Optimal Humidity Zone 7B', 'Risk of Paper Jam: Moderate', and 'Teal Stapler Privilege Granted'. Behind him looms a giant, poorly printed portrait photo of a generic-looking man with an unnervingly intense gaze that seems to follow Barnaby. The overall atmosphere is one of bureaucratic absurdity."

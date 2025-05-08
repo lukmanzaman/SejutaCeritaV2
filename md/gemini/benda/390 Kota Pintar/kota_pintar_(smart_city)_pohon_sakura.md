@@ -1,0 +1,44 @@
+# Mekar Dalam Ketidakpastian Digital
+
+## Kedatangan di Kota Paling Tidak Sengaja Cerdas
+
+Kota Cerdas Harmoni, demikian namanya terpampang di papan reklame digital raksasa yang menyambut para pendatang baru, berkedip-kedip dengan efisiensi yang nyaris menyakitkan mata. Kota ini membanggakan dirinya sebagai puncak peradaban urban, sebuah simfoni algoritma dan infrastruktur di mana setiap lampu jalan tahu kapan Anda butuh sedikit tambahan cahaya untuk mencari kunci mobil yang jatuh, dan setiap tempat sampah bisa mengirim notifikasi pasif-agresif jika Anda membuang kulit pisang ke kompartemen plastik. Bagi Agus Purnomo, seorang pria yang menganggap puncak teknologi adalah remote TV yang bisa ditemukan tanpa harus membongkar sofa, kepindahannya ke sini terasa seperti lompatan kuantum ke dalam brosur pariwisata yang terlalu bersemangat.
+
+Hal pertama yang benar-benar membingungkannya bukanlah sistem transportasi publik otonom yang bersikeras memutar lagu keroncong tahun 70-an atau robot pengantar paket yang selalu tersesat di depan pintu apartemennya. Bukan. Hal itu adalah pohon-pohon sakura. Ratusan, mungkin ribuan, pohon sakura berjajar di setiap jalan, trotoar, bahkan beberapa nekat tumbuh di balkon apartemen bertingkat tinggi. Yang aneh, ini bukan musim semi. Ini bahkan bukan negara yang terkenal dengan sakura. Dan yang lebih aneh lagi, pohon-pohon ini tampak… bersinar. Ya, bersinar. Dengan cahaya merah muda lembut yang berdenyut-denyut pelan, seperti jantung mekanis yang malu-malu.
+
+"Ini bagian dari Sistem EmotiFlora," jelas sebuah suara yang terdengar seperti kombinasi ensiklopedia berjalan dan iklan minuman energi. Dr. Larasati Wibowo, Kepala Divisi Kesejahteraan Bio-Digital kota, muncul entah dari mana, memegang tablet yang menampilkan grafik berwarna-warni menyerupai mood ring raksasa. "Pohon-pohon ini, spesimen *Prunus cybernetica* hasil rekayasa genetika kami, berfungsi sebagai regulator suasana hati komunal. Mereka menyerap data emosional agregat dari sensor biometrik warga—detak jantung, konduktivitas kulit, frekuensi kedipan mata, Anda tahu, hal-hal standar—lalu memancarkan feromon penenang dan spektrum cahaya yang dikalibrasi secara presisi untuk menginduksi ketenangan dan kebahagiaan kolektif."
+
+Agus hanya bisa mengangguk pelan. Rasanya penjelasan itu lebih rumit daripada merakit furnitur Swedia tanpa instruksi. "Jadi... pohon ini bikin orang senang?"
+
+"Secara teknis, ya! Mengoptimalkan kebahagiaan, meminimalkan gesekan sosial. Efisiensi emosional!" seru Dr. Larasati, matanya berbinar seperti LED di salah satu pohonnya. Ia lalu menunjuk ke sebuah speaker kecil yang terpasang agak tersembunyi di batang pohon terdekat. "Dan tentu saja, ada sistem audio terintegrasi untuk pengumuman darurat atau, sesekali, musik relaksasi berbasis algoritma. Tapi jarang dipakai, sistem visual dan olfaktorinya biasanya sudah cukup."
+
+## Gejolak di Bawah Kelopak Merah Muda
+
+Kehidupan di Kota Cerdas Harmoni ternyata tidak seharmonis namanya. Agus mulai merasakan keanehan. Kadang, saat berjalan di bawah kerindangan sakura digital itu, ia merasa tenang luar biasa, begitu damai sampai hampir lupa cara berjalan. Di lain waktu, terutama saat jam sibuk pulang kerja, ia merasakan gelombang iritasi tak beralasan yang membuatnya ingin berdebat sengit dengan mesin penjual minuman otomatis. Pohon-pohon itu tampak merespons; cahayanya kadang berkedip lebih cepat, kadang meredup hingga nyaris padam.
+
+Ia mencoba mengadukan hal ini ke layanan warga C.H.I.P. (Central Harmony Integration Platform), sebuah entitas AI yang merespons dengan serangkaian pertanyaan survei kepuasan yang tak berujung. Dr. Larasati, saat ditemui lagi, hanya melambaikan tangannya. "Fluktuasi minor dalam matriks emosional kolektif. Sangat normal. Mungkin Anda hanya perlu menyesuaikan diri dengan indeks kebahagiaan standar kami."
+
+Satu-satunya orang yang tampak tidak terpengaruh oleh ayunan mood massal ini adalah Pak Bejo, petugas kebersihan jalan senior yang tugasnya menyapu kelopak-kelopak bunga sintetis yang kadang rontok dari pohon sakura digital. Pak Bejo bekerja dengan ketenangan seorang biksu Zen, sesekali bersenandung lagu dangdut pelan, bahkan ketika di seberang jalan sekelompok orang tiba-tiba berhenti berjalan dan mulai menangis tanpa alasan jelas (sebuah fenomena yang oleh C.H.I.P. diklasifikasikan sebagai "Sesi Pelepasan Emosi Spontan Terjadwal"). Agus pernah melihat Pak Bejo berhenti di dekat salah satu klaster pohon sakura yang memiliki speaker publik—yang menurut Dr. Larasati jarang digunakan—dan melakukan sesuatu yang tampak seperti menyetel radio transistor tua sebelum melanjutkan pekerjaannya. Agus menganggapnya sebagai kebiasaan eksentrik orang tua. Sebuah umpan pengalih perhatian yang sempurna dari masalah sebenarnya.
+
+## Festival Kekacauan Terprogram
+
+Puncaknya terjadi saat Festival Harmoni Tahunan. Acara ini dirancang untuk "merayakan sinergi antara teknologi dan kemanusiaan", yang dalam praktiknya berarti kerumunan besar orang berkumpul di alun-alun utama, menghasilkan lonjakan data emosional yang belum pernah terjadi sebelumnya. Sistem EmotiFlora, yang jelas tidak dirancang untuk menangani tingkat kegembiraan (dan stres akibat berdesakan) sebesar ini, mulai bertingkah.
+
+Kekacauan terjadi perlahan, lalu seketika. Pohon-pohon sakura mulai berkedip dengan pola acak—merah muda terang, lalu biru menenangkan, lalu kuning ceria, lalu kembali ke merah muda panik. Feromon yang dipancarkan menjadi koktail aneh; satu detik aroma lavender yang menenangkan, detik berikutnya bau ozon tajam seperti sebelum badai, diikuti aroma samar acar bawang. Orang-orang mulai bereaksi dengan cara yang tidak terduga. Seorang wanita tiba-tiba tertawa histeris sambil menangis, seorang pria mulai mencoba memanjat pohon sakura sambil meneriakkan resep sup buntut, sekelompok remaja mendadak tertidur pulas di tengah jalan. Kota Cerdas Harmoni berubah menjadi laboratorium psikologi massal yang lepas kendali.
+
+Agus, yang merasa campuran antara ingin menari salsa dan bersembunyi di bawah tempat tidur, secara naluriah berlari menjauh dari keramaian. Ia berakhir di jalanan sepi dekat apartemennya, tepat di klaster pohon sakura dengan speaker publik itu. Dan di sana, di tengah kekacauan sonik dan olfaktori, berdiri Pak Bejo. Dengan tenang, ia memegang radio transistor bututnya dekat ke speaker, memutar kenopnya. Dari speaker terdengar bukan pengumuman darurat, melainkan suara statis lembut bercampur alunan musik dangdut yang sangat pelan. Di sekitar area itu, pohon-pohon sakura bersinar dengan cahaya merah muda yang stabil dan menenangkan. Zona kewarasan di tengah badai emosi digital.
+
+"Radio ini..." Agus tergagap.
+
+Pak Bejo tersenyum tipis, senyum seseorang yang sudah tahu leluconnya tapi terlalu sopan untuk membocorkannya lebih awal. "Ah, pohon-pohon pintar ini," katanya sambil menepuk salah satu batang pohon. "Sensornya terlalu canggih, Mas. Terlalu sensitif. Gampang sekali kacau sama sinyal aneh. Ternyata, frekuensi AM rendah dari radio butut ini, kalau disiarkan lewat speaker jelek itu," ia menunjuk speaker dengan dagunya, "bisa bikin sensornya tenang. Semacam 'white noise' buat pohon galau. Atau kadang, ya, saya putar lagu favorit saya. Pohonnya kayaknya suka."
+
+Jadi, bukan sabotase. Bukan peretasan canggih. Hanya sistem 'pintar' yang terlalu rumit untuk kebaikannya sendiri, dikalahkan oleh teknologi tahun 1970-an dan selera musik seorang petugas kebersihan. Seluruh infrastruktur EmotiFlora yang bernilai miliaran itu pada dasarnya rentan terhadap gangguan dari siaran radio dangdut.
+
+Dr. Larasati akhirnya tiba, wajahnya pucat pasi, tabletnya menampilkan grafik yang menyerupai lukisan abstrak karya balita hiperaktif. "Anomali! Interferensi kosmik! Mungkin suar matahari!" gumamnya panik.
+
+Pak Bejo dengan sigap menyembunyikan radionya di balik gerobak sampahnya. "Iya, Bu Dokter. Anginnya kencang hari ini," katanya datar.
+
+Agus menatap pohon sakura yang kini kembali berdenyut tenang di bawah pengaruh frekuensi dangdut Pak Bejo. Ia mulai mempertimbangkan kembali kontrak sewanya. Mungkin kota yang sedikit lebih 'bodoh' tidak seburuk itu. Setidaknya, di sana pohon hanya sekadar pohon, dan satu-satunya hal yang meregulasi suasana hatimu adalah secangkir kopi yang enak dan kenyataan pahit bahwa hari Senin akan selalu datang.
+
+---
+**Illustration:** "A slightly bewildered man in a futuristic cityscape stands under a glowing pink, slightly glitching digital cherry blossom tree. Nearby, an elderly street sweeper in uniform calmly holds an old transistor radio near a speaker embedded in the tree trunk, seemingly broadcasting calming static or soft music, creating a small bubble of serene pink light around him amidst the surrounding chaotic, multi-colored flashing lights from other trees. In the background, confused citizens exhibit bizarre behaviors."

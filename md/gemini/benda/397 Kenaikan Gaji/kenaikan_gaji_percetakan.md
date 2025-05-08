@@ -1,0 +1,54 @@
+# Mesin Cetak Takdir dan Upah yang Tersesat
+
+## Spekulasi Aroma Kertas dan Harapan Gaji
+
+Percetakan Tinta Abadi Jaya Sentosa bukanlah tempat yang akan Anda temukan di brosur pariwisata kota, kecuali mungkin dalam kategori "Bangunan Tua yang Menolak Menyerah pada Zaman". Tempat ini berbau seperti campuran kertas lembap, tinta berbasis minyak yang keras kepala, dan keputusasaan ringan yang selalu menguar menjelang akhir bulan. Saya, Budi Santoso, seorang desainer grafis yang merangkap sebagai filsuf amatir tentang piksel dan palet warna, telah menghabiskan satu tahun kalender penuh di sini. Satu tahun berarti satu hal penting dalam kosmologi perkantoran: potensi kenaikan gaji.
+
+Harapan ini bukanlah sekadar keinginan materialistis semata. Oh, tidak. Di Tinta Abadi, kenaikan gaji adalah semacam validasi eksistensial, penegasan bahwa Anda tidak hanya sekumpulan atom yang kebetulan terorganisir untuk mengklik mouse dan memilih gradasi warna yang 'tepat'. Itu adalah sinyal dari alam semesta (atau setidaknya dari Bapak Purnomo, manajer kami yang filosofinya tentang manajemen sepertinya terinspirasi dari instruksi perakitan furnitur Swedia yang salah terjemahan) bahwa Anda… ada. Dan mungkin sedikit lebih berharga dari tahun lalu.
+
+Spekulasi mulai beredar seperti spora jamur di sudut ruangan yang jarang dibersihkan. Agus, operator mesin cetak offset Heidelberg tua yang ia panggil "Bertha", bersumpah bahwa frekuensi dengkuran Bertha yang lebih rendah minggu ini adalah pertanda baik. Menurut teorinya, mesin cetak kuno itu memiliki semacam kesadaran kolektif yang terhubung dengan arus kas perusahaan. Rini dari administrasi, di sisi lain, lebih mempercayai data empiris: ia mencatat jumlah kedipan mata Bapak Purnomo per menit selama rapat pagi. "Jika di atas 23.7 kedipan," bisiknya padaku sambil menunjukkan grafiknya yang rumit di kertas buram, "itu artinya anggaran sedang longgar." Saya pribadi lebih percaya pada aroma kertas HVS baru yang datang pagi ini – aromanya terasa lebih… optimistis?
+
+## Formulir F44/Bis: Sebuah Epopea Birokrasi Tinta
+
+Tentu saja, harapan dan spekulasi tidak cukup. Ada Prosedur. Dengan 'P' kapital. Prosedur di Tinta Abadi melibatkan pengisian Formulir F44/Bis, sebuah dokumen legendaris yang ketebalannya menyaingi novel perang Rusia dan kompleksitasnya membuat diagram sirkuit pesawat ulang-alik terlihat seperti coretan anak TK. Formulir ini, konon dirancang oleh pendiri perusahaan yang juga seorang penggemar berat labirin dan teka-teki logika, meminta Anda untuk tidak hanya merinci pencapaian kerja setahun terakhir, tetapi juga mengukur tingkat kelembapan rata-rata di meja Anda, menulis esai singkat tentang "Makna Filosofis Warna Magenta dalam Konteks Produktivitas Perkantoran", dan melampirkan diagram alir yang menjelaskan proses berpikir Anda saat memilih jenis huruf untuk kop surat internal.
+
+Bagian tersulit? Formulir F44/Bis *harus* dicetak menggunakan mesin cetak dot-matrix LX-800 peninggalan dekade lalu yang terletak di gudang arsip, dijaga oleh seekor kucing semi-liar bernama Oyen yang tampaknya memiliki otoritas tak resmi atas penggunaan mesin tersebut. Mesin itu sendiri terkenal sangat temperamental. Ia hanya mau mencetak dengan benar jika suhu ruangan tepat 21.3 derajat Celcius, kelembapan udara di bawah 60%, dan – ini bagian teraneh – jika Oyen sedang dalam mood yang baik (biasanya ditandai dengan dengkuran, bukan desisan). Mencetak F44/Bis adalah ritual tersendiri, melibatkan negosiasi halus dengan Oyen (biasanya berupa sogokan ikan asin) dan doa-doa khusyuk agar pita tintanya tidak kusut di halaman ke-17.
+
+Saya sudah tiga kali mencoba mencetak formulir saya. Yang pertama ditolak karena margin kiri saya meleset 0.001 milimeter dari spesifikasi (yang hanya tertulis samar di catatan kaki halaman 3 formulir instruksi). Yang kedua, jenis font Times New Roman yang saya gunakan untuk nomor halaman dianggap 'kurang memiliki otoritas inheren'. Yang ketiga, Oyen tiba-tiba memutuskan untuk tidur siang di atas tombol *paper feed*, menyebabkan kertas macet katastrofis yang menghasilkan suara mirip teriakan banshee mekanis.
+
+## Konspirasi Mesin Fotokopi dan Teori Kaus Kaki Manajer
+
+Sementara saya berjibaku dengan F44/Bis dan diplomasi antar-spesies dengan Oyen, teori-teori lain terus berkembang biak. Fokus utama pergunjingan beralih ke mesin fotokopi Xerox tua di sudut dekat pantry. Mesin ini, yang sering mengeluarkan suara batuk kering dan kadang-kadang secara acak mencetak halaman kosong atau gambar geometris aneh, dipercaya oleh sebagian besar staf sebagai penentu nasib kenaikan gaji yang sesungguhnya. Teorinya adalah: jika mesin itu berhasil menyalin Formulir F44/Bis Anda tanpa macet atau menghasilkan artefak visual yang tidak dapat dijelaskan, itu adalah pertanda kosmik bahwa permohonan Anda akan dikabulkan. Tentu saja, mesin itu macet hampir setiap kali ada yang mencoba menyalin lebih dari tiga lembar. Upaya saya menyalin F44/Bis (versi draft yang belum sempurna) berakhir dengan mesin mengeluarkan asap tipis berbau ozon terbakar dan selembar kertas yang setengahnya hitam legam, setengahnya lagi menampilkan peta bintang yang samar-samar mirip konstelasi Orion, jika Orion terdiri dari noda toner. Ini dianggap pertanda buruk oleh Rini.
+
+Bapak Purnomo sendiri tidak banyak membantu. Sinyal-sinyalnya semakin membingungkan. Kemarin ia memuji warna kaus kaki saya (hijau lumut, dipilih secara acak). Apakah ini kode? Pujian estetika sebagai metafora persetujuan finansial? Atau ia hanya benar-benar menyukai warna hijau lumut? Hari ini, ia memberikan Agus sebuah stapler bekas yang pinjamannya dari departemen sebelah belum dikembalikan selama enam bulan. Agus melihatnya sebagai simbol 'penyatuan' antara kerja kerasnya dan imbalan yang layak. Saya curiga Bapak Purnomo hanya sedang merapikan mejanya.
+
+## Momen Kebenaran yang Mengejutkan (atau Hanya Aneh)
+
+Akhirnya, hari pengumuman tiba. Udara di kantor terasa begitu tegang, Anda bisa menggunakannya untuk mengiris roti gandum utuh. Kami semua dikumpulkan di ruang rapat yang pengap, di bawah tatapan poster motivasi tahun 80-an yang menampilkan elang terbang di atas pegunungan dengan tulisan "Jangkau Bintang-Bintang (Tapi Pastikan Tagihan Listrik Sudah Dibayar)". Bapak Purnomo berdiri di depan, memegang setumpuk kertas yang tampak mencurigakan – bukan Formulir F44/Bis kami yang berharga.
+
+"Saudara-saudara sekalian," mulainya, suaranya datar seperti lanskap gurun. "Setelah melalui proses evaluasi yang mendalam, komprehensif, dan, saya berani bilang, cukup inovatif…" Ia berhenti sejenak, mungkin untuk menambah efek dramatis atau mungkin karena lupa kalimat selanjutnya. "Kami telah menentukan penerima kenaikan gaji tahun ini."
+
+Sunyi senyap. Bahkan Bertha di ruang produksi seolah menahan napas mekanisnya. Mesin fotokopi di sudut mengeluarkan bunyi *klik* pelan, seolah ikut menyimak.
+
+"Kenaikan gaji tahun ini," lanjut Bapak Purnomo, "tidak didasarkan pada Formulir F44/Bis." (Terdengar helaan napas kolektif, campuran antara lega dan frustrasi). "Juga bukan pada kinerja kuantitatif, kualitatif, maupun kuasi-spiritual." (Alis Rini terangkat, grafiknya kini tampak sia-sia). "Atau bahkan frekuensi mesin fotokopi kita yang terhormat mengalami gangguan eksistensial." (Beberapa orang melirik kecewa ke arah mesin Xerox).
+
+"Kenaikan gaji tahun ini," ungkap Bapak Purnomo dengan senyum tipis yang bisa berarti apa saja, "diberikan kepada pemenang Kompetisi Tahunan Rahasia Tinta Abadi: Lomba Melipat Brosur Tiga Lipatan Tercepat dengan Mata Tertutup Sambil Menyeimbangkan Cangkir Kopi Panas di Kepala!"
+
+Keheningan yang mengikuti pengumuman itu begitu pekat, Anda bisa mencetaknya di kertas art carton 310gsm. Kompetisi? Rahasia? Melipat brosur? Dengan mata tertutup? Sambil menyeimbangkan kopi? Otak saya mencoba memproses informasi ini, tetapi rasanya seperti mencoba menjalankan software desain 3D di kalkulator.
+
+"Dan pemenangnya," Bapak Purnomo mengumumkan dengan nada penuh kemenangan, "adalah… Pak Jajang!"
+
+## Logika Pak Jajang dan Rencana Tahun Depan
+
+Pak Jajang, petugas kebersihan kami yang pendiam dan biasanya hanya terlihat sebagai kilasan biru seragam di ujung koridor, tampak sama terkejutnya dengan kami semua. Ia didorong maju oleh beberapa rekan kerja yang tiba-tiba menjadi sangat suportif.
+
+"Ternyata," jelas Bapak Purnomo, "kemarin sore, saat sedang membersihkan tumpukan brosur promosi yang berantakan di meja pantry sambil membawa secangkir kopi panas, Pak Jajang secara tidak sengaja tersandung kabel, matanya terpejam karena kaget, namun secara refleks berhasil melipat beberapa brosur dengan sangat rapi sebelum menstabilkan diri tanpa menumpahkan setetes kopi pun. Sebuah prestasi keseimbangan dan efisiensi yang luar biasa! Itu menunjukkan ketenangan di bawah tekanan, kemampuan multitasking, dan penguasaan seni lipat yang esensial dalam industri percetakan!"
+
+Jadi begitu. Bukan formulir setebal kamus. Bukan negosiasi dengan kucing. Bukan mesin fotokopi mistis. Bukan kedipan mata manajer. Tapi sebuah kecelakaan kerja yang melibatkan brosur, kopi, dan gravitasi. Kenaikan gaji ditentukan oleh kebetulan akrobatik.
+
+Anehnya, saya tidak merasa marah. Mungkin otak saya sudah terlalu lelah oleh birokrasi absurd F44/Bis. Saya malah merasa… tercerahkan? Ada semacam logika bengkok di dalamnya. Sistem ini, dalam keanehannya, terasa jujur. Tidak ada kepura-puraan tentang metrik kinerja yang rumit. Hanya aksi murni, meskipun tidak disengaja. Pak Jajang menerima amplopnya dengan senyum malu-malu.
+
+Saat kami bubar, saya melihat Agus sudah mencatat sesuatu di buku kecilnya, mungkin tentang korelasi antara kecelakaan kerja dan bonus. Rini sedang merobek grafik kedipan matanya. Saya sendiri? Saya mulai memikirkan strategi untuk tahun depan. Mungkin saya perlu ikut kelas yoga untuk keseimbangan. Dan berlatih melipat brosur sambil jungkir balik. Di Tinta Abadi Jaya Sentosa, Anda tidak pernah tahu keahlian apa yang akan membawa Anda menuju kesuksesan finansial.
+
+---
+**Illustration:** "An absurdly complex office scene inside a chaotic printing press. In the foreground, a junior graphic designer (Budi) looks defeated, holding a ridiculously thick form (F44/Bis) rejected by a vintage dot-matrix printer guarded by a smug-looking ginger cat (Oyen). In the midground, a nervous employee (Rini) presents a complex chart of 'manager's blink rate' to another employee (Agus) who is listening intently to an old offset printing machine (Bertha) with a stethoscope. In the background, the manager (Pak Purnomo) beams proudly as he hands an envelope to a bewildered janitor (Pak Jajang) who is accidentally balancing a coffee cup on his head while surrounded by perfectly folded brochures flying in the air. An old Xerox machine in the corner is emitting a faint puff of smoke shaped like a question mark."

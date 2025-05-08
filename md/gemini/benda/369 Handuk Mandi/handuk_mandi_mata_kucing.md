@@ -1,0 +1,44 @@
+# Misteri Serat Benang dan Tatapan Kucing
+
+## Handuk yang Terlalu Antusias
+
+Barnaby Button adalah pria yang hidupnya diatur oleh spreadsheet dan rutinitas sarapan yang tak tergoyahkan. Kegembiraan terbesarnya minggu itu adalah penemuan lorong baru di supermarket yang didedikasikan seluruhnya untuk berbagai jenis sereal gandum utuh. Oleh karena itu, pembelian handuk mandi baru dari sebuah toko *pop-up* bernama "Daya Serap Absurditas" (lengkap dengan slogan "Mengeringkan Anda Hingga ke Jiwa!") merupakan sebuah penyimpangan yang cukup radikal dari norma.
+
+Handuk itu sendiri luar biasa. Lembutnya melampaui batas kewajaran, seolah-olah ditenun dari awan kumulus pilihan dan bulu anak domba yang dibesarkan secara eksklusif dengan diet marshmallow. Namun, ada satu masalah kecil. Kucingnya, seekor mahluk berbulu oranye dengan nama yang tidak inspiratif, Mittens, tampaknya memiliki ketertarikan yang tidak sehat pada handuk tersebut. Setiap kali handuk itu berada dalam jarak pandang—tergantung rapi, terlipat sembarangan, atau bahkan saat sedang digunakan oleh Barnaby—Mittens akan duduk dan menatapnya. Bukan sekadar tatapan kucing biasa yang kosong dan sedikit menghakimi, melainkan tatapan yang intens dan... berpola. Ya, Barnaby yakin pupil mata Mittens seakan berputar, membentuk kaleidoskop mini yang rumit sebelum kembali normal. Awalnya, dia menganggapnya sebagai efek samping dari terlalu banyak melihat angka di layar komputer.
+
+## Fenomena Filateli Feline
+
+Kecurigaan Barnaby bahwa dia mungkin kehilangan kewarasannya (atau bahwa handuknya memiliki agenda tersembunyi) menguat pada suatu Selasa pagi. Setelah mandi dan mengeringkan diri dengan handuk super lembut itu, dia menyumpah demi laporan pajaknya yang paling membosankan bahwa pola tenunan handuk itu sedikit berubah. Di sudut kanan bawah, di mana seharusnya hanya ada jajaran serat kapas yang seragam, kini tampak ada sesuatu yang samar-samar menyerupai... profil Ratu Victoria seperti yang tertera pada prangko Penny Black? Dia menggosok matanya, lalu handuknya. Tidak, polanya tetap sama. Mungkin kopinya kurang kuat.
+
+Namun, fenomena itu berulang. Setiap kali Mittens melakukan ritual tatapan kaleidoskopiknya, pola aneh muncul di handuk: sketsa kasar Menara Eiffel, bentuk abstrak yang mirip tumpahan saus spageti, dan sekali, yang paling mengganggu, gambar detail wajah seorang politisi lokal yang tidak disukainya. Handuk itu menjadi kanvas berjalan bagi tatapan misterius kucingnya. Mencucinya hanya menghasilkan suara mesin cuci yang terdengar seperti paus beluga sedang mencoba menyanyikan lagu opera dan handuk yang berbau samar seperti petir dan kecemasan ringan.
+
+Putus asa dan yakin bahwa apartemennya telah menjadi pusat anomali tekstil-kucing, Barnaby melakukan apa yang dilakukan semua orang rasional di abad ke-21: dia mencarinya di internet. Setelah melewati hasil pencarian untuk "kucing menatap handuk (normal)" dan "bisakah handuk saya menghipnotis saya?", dia menemukan situs web usang milik seorang Profesor Quentin Quibble, seorang pakar yang memproklamirkan diri dalam bidang "Fenomena Okular Feline dan Simbiosis Tekstil". Gelar yang terdengar sangat penting sekaligus sama sekali tidak berguna.
+
+## Kedatangan Sang Ahli (atau Seseorang yang Memiliki Saringan di Kepala)
+
+Profesor Quibble tiba keesokan harinya, mengenakan jas lab yang nodanya menceritakan kisah eksperimen yang mungkin lebih baik dilupakan, kaus kaki belang sebelah, dan membawa perangkat aneh yang terbuat dari saringan dapur, beberapa reflektor sepeda, selotip dalam jumlah besar, dan antena TV tua. "Detektor Resonansi Kromatik Feline," jelasnya dengan bangga, sambil hampir menusuk mata Barnaby dengan antena.
+
+"Pengujian" dimulai. Ini melibatkan Profesor Quibble melambai-lambaikan handuk di depan Mittens (yang hanya menguap), mengukur "tingkat absurditas ambien" apartemen dengan saringan di kepalanya, dan mengajukan serangkaian pertanyaan membingungkan kepada Barnaby tentang preferensi pola kaus kakinya ("Apakah Anda lebih menyukai argyle atau polkadot solid? Ini penting untuk kalibrasi medan!").
+
+Setelah sekitar dua puluh menit aktivitas yang tampaknya tidak bertujuan ini, Quibble mengumumkan diagnosisnya dengan nada penuh kemenangan. "Kasus klasik Keterikatan Tekstil Antarspesies melalui Refraksi Okular!" serunya. Barnaby hanya bisa mengedipkan mata.
+
+Menurut Profesor Quibble (disampaikan dalam monolog panjang yang penuh jargon pseudo-ilmiah dan diselingi permintaan untuk biskuit), beberapa ras kucing yang sangat langka—kemungkinan keturunan dari kucing yang pernah secara tidak sengaja terpapar radiasi dari prototipe pemanggang roti yang gagal—memiliki apa yang disebutnya "Visi Filateli". Kemampuan bawaan untuk memproyeksikan gambar mikroskopis, seringkali menyerupai prangko langka, melalui pupil mereka. Rupanya, handuk Barnaby, yang menurut cetakan kecil di label "Daya Serap Absurditas" terbuat dari "kapas hibrida yang ditanam secara hidroponik di replika tanah bulan dalam kondisi gravitasi mikro simulasi" (Barnaby yakin bagian itu ditambahkan setelah dia membayar), memiliki sifat penyerapan unik yang membuatnya sangat rentan terhadap proyeksi filateli feline ini, terutama pada tingkat kelembaban apartemen tertentu yang hanya terjadi setelah seseorang mandi.
+
+## Prosedur Penetralan yang Meragukan
+
+Solusinya, menurut Profesor, adalah "menetralisir medan refraktif". Ini melibatkan prosedur rumit yang membuat Barnaby bertanya-tanya apakah dia seharusnya menelepon tukang ledeng saja. Profesor Quibble dengan hati-hati menyelimuti Mittens dengan handuk tersebut (Mittens tampak pasrah, mungkin menganggapnya sebagai bentuk spa kucing yang aneh). Kemudian, sang Profesor menyalakan bola disko yang dimodifikasi, memantulkan cahayanya melalui saringan dapur langsung ke mata Mittens, sambil menggumamkan sesuatu yang terdengar sangat mirip dengan daftar bahan pada sebungkus mi instan rasa kari.
+
+Mittens, yang tampaknya lebih tertarik pada bintik-bintik cahaya menari daripada penetralan medan refraktif, mulai memukul-mukul sinar laser warna-warni itu dengan cakarnya. Tiba-tiba, handuk itu bersinar redup. Pola prangko Ratu Victoria yang samar muncul kembali, kali ini lebih jelas, lebih tajam, seperti Penny Black miniatur yang sempurna... lalu lenyap. Handuk itu kembali menjadi handuk biasa. Mittens menguap lebar, meregangkan tubuh, dan mulai menjilati kakinya, jelas lebih peduli pada kebersihan pribadi daripada fisika okular-tekstil.
+
+## Kesimpulan yang Tidak Memuaskan (dan Sedikit Mengganggu)
+
+"Berhasil!" seru Profesor Quibble, tampak sangat puas dengan dirinya sendiri. Dia dengan cepat mengemasi saringan, reflektor, dan bola diskonya, menyerahkan tagihan kepada Barnaby yang jumlahnya mencengangkan dan hanya bisa dibayar dengan "keju varietas langka atau setara filatelik", lalu pergi sambil bergumam tentang perlunya "mengkalibrasi ulang meteran absurditasnya sebelum musim kawin platipus".
+
+Barnaby ditinggalkan sendirian di apartemennya yang kini terasa anehnya normal, bersama kucingnya yang acuh tak acuh dan handuknya yang (semoga) sudah netral. Ada perasaan anti-klimaks yang aneh. Apakah semua itu nyata? Apakah dia baru saja membayar sejumlah besar keju untuk seorang pria dengan saringan di kepala untuk menyinari kucingnya dengan bola disko?
+
+Dengan hati-hati, dia mengambil handuk itu dan menggunakannya. Rasanya normal. Menyerap air dengan efisien, tanpa tanda-tanda Ratu Victoria atau politisi lokal. Mittens menatapnya dengan mata kucing biasa yang indah. Lega, Barnaby menggantung handuk itu di tempatnya. Namun, saat itulah dia melihatnya. Bintik kecil, nyaris tak terlihat, di dekat jahitan tepi bawah. Dia membungkuk lebih dekat, menyipitkan mata. Tidak salah lagi. Itu adalah gambar miniatur yang sangat detail dari Profesor Quentin Quibble, terjerat kabel bola disko, dengan ekspresi panik di wajahnya.
+
+Barnaby menghela napas panjang. Dia memutuskan bahwa beberapa misteri lebih baik dibiarkan tak terpecahkan, dan beberapa handuk mungkin sebaiknya tidak dicuci lagi. Dia pergi ke dapur untuk membuat kopi terkuat yang dia bisa, sambil bertanya-tanya apakah garansi "Daya Serap Absurditas" mencakup insiden miniaturisasi profesor akibat refraksi okular feline. Di ruang tamu, Mittens mulai mendengkur, tatapannya tertuju pada tirai jendela, mungkin sudah merencanakan petualangan tekstil berikutnya.
+
+---
+**Illustration:** "A fluffy orange cat (Mittens) sitting regally wrapped in an overly large, plush bath towel, while a frantic-looking professor (Quentin Quibble) wearing a colander on his head shines a disco ball light beam through the colander holes directly into the cat's slightly kaleidoscopic eyes. The scene is set in a mundane bathroom, making the absurdity stand out. Tiny, faint postage stamp patterns are subtly visible on the towel."

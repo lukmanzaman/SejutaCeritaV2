@@ -1,0 +1,44 @@
+# Akademi Fauna Flora Fantastis
+
+## Tentang Sebuah Institusi dan Kesalahpahaman Lumrah Lainnya
+
+Di pinggiran kota yang terkenal karena dua hal – pabrik saus tomat yang aromanya bisa membuat orang bersin tiga blok jauhnya dan populasi tupai yang secara mencurigakan terorganisir – berdiri sebuah bangunan yang membingungkan. Bangunan itu adalah perpaduan arsitektur yang ganjil antara kastil dongeng mini dan laboratorium botani era Victoria, seluruhnya terbuat dari kaca dan harapan yang berlebihan. Namanya, terukir di plakat kuningan yang sudah sedikit kehijauan (mungkin karena lumut, mungkin karena iri hati), adalah: Akademi Fauna Flora Fantastis (AFFF) – Institut Pendidikan Lanjutan untuk Hewan Peliharaan Berbakat dan Tumbuhan Berpemikiran.
+
+Adalah Barnaby Button, seorang pria yang keyakinan dirinya berbanding terbalik dengan pemahamannya tentang dunia, yang pertama kali membawa hamster kesayangannya, Profesor Pipet, ke institusi aneh ini. Barnaby mendengar tentang AFFF dari selebaran yang terselip di antara tagihan listrik dan kupon diskon makanan kucing (padahal Barnaby tidak punya kucing, yang menambah lapisan misteri tersendiri). Selebaran itu menjanjikan "pengembangan potensi terpendam hewan peliharaan Anda melampaui sekadar mengejar ekor atau tidur di bawah sinar matahari." Barnaby, yang selalu merasa Profesor Pipet ditakdirkan untuk hal-hal besar (meskipun 'hal besar' terbesar yang pernah dilakukan Pipet adalah menjejalkan tiga biji bunga matahari utuh ke dalam satu pipi), segera mendaftarkannya.
+
+"Ini akan menjadi lompatan kuantum bagi karier Pipet," gumam Barnaby pada dirinya sendiri saat memasuki lobi AFFF, yang lantainya terbuat dari marmer Italia dan dihiasi potret-potret hewan dalam pose-pose heroik: seekor anjing Golden Retriever memegang pena bulu, seekor kucing Persia menatap teleskop, dan seekor ikan mas memakai kacamata baca. Barnaby berasumsi ini hanyalah dekorasi eksentrik, seperti halnya resepsionis yang merupakan seorang pria berjanggut lebat yang berkomunikasi hanya melalui serangkaian dengungan dan siulan burung yang rumit.
+
+## Kurikulum yang Tampaknya Biasa Saja, Jika Anda Mengabaikan Detailnya
+
+Profesor Pipet ditempatkan di kelas "Dasar-Dasar Filsafat Hewan Pengerat" dan "Apresiasi Seni Mengunyah Tingkat Lanjut". Barnaby, sementara menunggu, memutuskan untuk menjelajahi bagian lain akademi – Rumah Kaca Raksasa yang menempel di bagian belakang gedung utama seperti parasit arsitektural yang terlalu antusias.
+
+Rumah kaca itu adalah dunia tersendiri. Kelembapannya setara dengan berada di dalam mulut seekor naga yang baru saja minum teh panas, dan udaranya dipenuhi aroma bunga-bunga eksotis yang namanya terdengar seperti penyakit langka atau karakter minor dalam opera Wagner. Di tengah-tengah hutan mini ini, Barnaby menemukan Dr. Althea Verbena, kepala Departemen Botani Berkesadaran. Dr. Verbena adalah wanita kurus dengan kacamata setebal dasar botol soda dan kebiasaan menyiram tanaman sambil membisikkan teori konspirasi tentang rencana lebah madu untuk menguasai pasar saham global.
+
+"Ah, Anda pasti orang tua murid baru," kata Dr. Verbena, menunjuk sekuntum Anggrek Bulan Hantu yang berpendar samar di sudut gelap. "Tanaman ini, Tuan Button, sedang merenungkan implikasi paradox Fermi pada komunikasi antarspesies. Jangan diganggu, dia sedang dalam momen pencerahan."
+
+Barnaby hanya mengangguk sopan. Dia sudah terbiasa dengan eksentrisitas. Pamannya pernah mencoba mengajari kalkulus pada batu taman. Dibandingkan itu, anggrek yang merenungkan alien tampak cukup normal. Dia tidak terlalu memperhatikan anggrek itu, lebih tertarik pada deretan tanaman Venus Flytrap yang tampak gelisah, daun penangkap mereka membuka dan menutup dengan ritme yang aneh, seolah sedang mengetuk-ngetuk jari menunggu giliran di kasir.
+
+Sementara itu, di kelas, Profesor Pipet rupanya menunjukkan bakat luar biasa. Bukan dalam filsafat atau mengunyah, tetapi dalam menyusun kembali serutan kayu di kandangnya menjadi pola-pola yang, menurut instruktur (seorang mantan pustakawan yang percaya bahwa semua jawaban ada di desibel decitan hewan), sangat mirip dengan diagram sirkuit superkonduktor. Barnaby, ketika diberitahu hal ini, hanya mengira Pipet sedang mencoba membuat sarang yang lebih nyaman. Sungguh, pemahaman Barnaby tentang potensi sejati sering kali terhalang oleh ekspektasinya yang sangat, sangat biasa.
+
+## Insiden Mainan Mencicit dan Pengalihan Isu Klasik
+
+Ketegangan mulai terasa di AFFF beberapa minggu kemudian. Bukan karena anggrek yang mencapai pencerahan kosmik atau hamster yang mendesain teknologi masa depan, tetapi karena hilangnya mainan bebek karet mencicit milik seekor anjing Pug bernama Winston. Winston, seekor anjing dengan kecemasan setingkat auditor pajak di akhir tahun fiskal, meratap tanpa henti. Kecurigaan segera tertuju pada seekor burung Beo bernama Copernicus, yang dikenal memiliki ketertarikan pada benda-benda mengkilap dan kecenderungan untuk mengutip Shakespeare di saat-saat yang paling tidak tepat.
+
+Seluruh akademi gempar. Investigasi diluncurkan. Sidang darurat diadakan di aula utama, di mana berbagai hewan memberikan kesaksian melalui gonggongan, miaw, dan kicauan yang diterjemahkan (dengan tingkat akurasi yang meragukan) oleh staf pengajar. Barnaby, yang ikut hadir karena Pipet diminta memberikan 'perspektif pengerat' tentang insiden tersebut, merasa semua ini agak berlebihan untuk sebuah mainan.
+
+Sementara semua orang sibuk menyalahkan Copernicus (yang membela diri dengan kutipan dramatis dari *Hamlet*), tidak ada yang memperhatikan aktivitas di rumah kaca. Dr. Verbena terlihat bernegosiasi sengit dengan barisan Venus Flytrap. Barnaby samar-samar mendengar kata-kata seperti "tunjangan klorofil," "jam kerja yang wajar," dan "serikat pekerja tanaman karnivora." Anggrek Bulan Hantu di sudut tampak memancarkan cahaya lebih terang, seolah memberikan dukungan moral.
+
+## Kelulusan, Kebenaran, dan Ketidaktahuan yang Membahagiakan
+
+Hari kelulusan tiba. Para hewan peliharaan, mengenakan topi toga mini yang menggemaskan, berkumpul di bawah kerlip lembut Anggrek Bulan Hantu. Upacara ini tidak melibatkan lempar topi, melainkan presentasi proyek akhir. Seekor kucing Siam memaparkan teori dawai menggunakan pola getaran kumisnya. Sekelompok anjing Labrador mendemonstrasikan algoritma pencarian efisien untuk menemukan tulang yang terkubur. Profesor Pipet, dengan bantuan serutan kayu yang diatur secara presisi, mempresentasikan model kerja reaktor fusi dingin skala mikro.
+
+Barnaby menyaksikan semua ini dengan campuran kebingungan dan kebanggaan yang salah arah. "Lihat Pipet," bisiknya pada dirinya sendiri, "dia sudah bisa membuat tumpukan serutan kayu yang sangat rapi sekarang."
+
+Saat itulah kebenaran (atau setidaknya versi kebenaran yang bisa ditangkap oleh pikiran Barnaby) terungkap. Copernicus si Beo, dalam pidato kelulusannya, secara tidak sengaja mengakui bahwa dia memang mengambil bebek karet itu, tetapi hanya karena dia pikir itu adalah artefak alien yang diperlukan untuk penelitiannya tentang "Pengaruh Bunyi Mencicit pada Perjalanan Lintas Dimensi Burung Beo". Drama mainan bebek itu ternyata hanyalah pengalih perhatian skala besar.
+
+Dan apa yang terjadi di rumah kaca? Ternyata, Venus Flytrap berhasil mendapatkan kesepakatan baru: pasokan lalat ekstra setiap Jumat dan jaminan tidak ada pemangkasan mendadak. Anggrek Bulan Hantu, sang mediator tak resmi, berkerlip puas. Cahayanya, seperti yang kemudian secara tidak sengaja ditemukan dalam catatan kaki sebuah jurnal botani yang terlupakan, memiliki efek sementara meningkatkan kemampuan kognitif pada organisme di sekitarnya – menjelaskan ledakan kecerdasan mendadak para hewan dan mungkin juga negosiasi alot para tanaman.
+
+Barnaby membawa Profesor Pipet pulang, merasa puas karena hamsternya kini tampak lebih 'berbudaya'. Dia sama sekali tidak menyadari bahwa Pipet sekarang secara rutin mengirimkan instruksi kompleks tentang optimalisasi efisiensi energi ke pemanggang roti mereka melalui serangkaian decitan ultrasonik yang rumit. Bagi Barnaby, AFFF hanyalah sekolah hewan yang sedikit aneh dengan rumah kaca yang terlalu lembap. Dan terkadang, ketidaktahuan adalah kebahagiaan – terutama jika alternatifnya adalah menyadari bahwa hamster Anda sedang merencanakan revolusi energi dari dalam kandangnya.
+
+---
+**Illustration:** "A chaotic graduation ceremony inside a giant, steamy greenhouse. Tiny animals in graduation caps are presenting complex scientific diagrams made of twigs and fluff to unimpressed-looking Venus Flytraps. A hamster stands proudly beside a meticulously arranged pile of wood shavings resembling a circuit board. In the corner, a ghostly white orchid glows eerily, while a flustered human owner looks on, utterly clueless amidst the intellectual fervor of pets and plants."

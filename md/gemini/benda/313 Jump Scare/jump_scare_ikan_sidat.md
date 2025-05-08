@@ -1,0 +1,42 @@
+# Perihal Makhluk Licin dan Degup Jantung yang Membingungkan
+
+## Barnaby dan Alergi Kejutan yang Meresahkan
+
+Barnaby Grumbles adalah pria yang hidupnya diatur oleh prinsip kehati-hatian yang ekstrem. Bukan tipe kehati-hatian seperti "lihat kanan-kiri sebelum menyeberang" atau "jangan makan jamur ungu berbintik oranye," melainkan kehati-hatian level "memeriksa kolong tempat tidur tiga kali kalau-kalau ada bebek liar yang menyelinap masuk untuk mencuri kaus kakinya." Sumber utama kecemasannya adalah apa yang oleh generasi muda disebut *jump scare*. Bagi Barnaby, ini bukan sekadar sensasi kaget sesaat; ini adalah serangan frontal terhadap sistem sarafnya yang sudah rapuh, sebuah pengingat akan insiden roti panggang sarapan yang, karena kesalahan pabrik yang melibatkan terlalu banyak ragi dan sedikit fisika kuantum yang salah tempat, meluncur keluar dari pemanggang dengan kecepatan subsonik dan hampir membuatnya kehilangan alis kiri. Sejak saat itu, Barnaby alergi terhadap kejutan, sama seperti orang lain alergi terhadap serbuk sari atau politisi yang menepati janji.
+
+Tempat kerjanya, Perpustakaan Umum Lower Fiddlesticks, seharusnya menjadi surga ketenangan. Bangunan itu sendiri tampak seperti seseorang mencoba membangun menara dari buku-buku yang kelebihan berat badan dan menyerah di tengah jalan. Udara di dalamnya beraroma debu kuno, lem kertas yang mengering, dan sedikit keputusasaan laten dari para peminjam yang lupa tanggal pengembalian. Namun, di tengah ketenangan relatif inilah bersemayam sumber potensi teror terbesar bagi Barnaby: sebuah akuarium raksasa di sudut ruang baca utama. Dan di dalam akuarium itu, hidup Silas.
+
+## Sang Penghuni Akuatik yang Ambigu
+
+Silas bukanlah ikan mas koki yang ceria atau guppy yang bersemangat. Silas adalah seekor ikan sidat. Bukan sembarang sidat, tetapi spesimen yang panjangnya hampir menyamai lengan orang dewasa, dengan kulit berwarna lumpur basah dan mata kecil manik-manik yang seolah-olah menyimpan pengetahuan terlarang tentang katalogisasi buku atau, lebih mungkin, cara terbaik untuk menyelinap tanpa terdeteksi. Keberadaan Silas di perpustakaan adalah misteri. Legenda urban setempat menyebutkan bahwa ia adalah hadiah dari seorang pelaut eksentrik yang berutang denda perpustakaan dalam jumlah astronomis, sementara teori lain yang lebih masuk akal (menurut Barnaby) adalah bahwa Silas sebenarnya alien mata-mata yang menyamar, dikirim untuk mempelajari kelemahan manusia melalui pengamatan kebiasaan membaca mereka.
+
+Setiap hari, Barnaby harus melewati akuarium Silas dalam perjalanannya menuju meja kerjanya. Dan setiap hari, ia melakukannya dengan langkah-langkah tentatif seorang penjinak bom yang mendekati paket mencurigakan berdetak. Bukan karena ia takut pada Silas secara fisik – ia cukup yakin bisa mengalahkan seekor sidat dalam pertarungan adu tatap – tetapi karena ia yakin Silas adalah katalisator *jump scare* yang tak terhindarkan. Ia bisa merasakannya di tulang-tulangnya yang mulai keropos. Sesuatu yang mengerikan akan melompat keluar dari suatu tempat, dan entah bagaimana, Silas akan terlibat.
+
+Ketakutannya diperparah oleh suara-suara aneh yang terkadang datang dari arah akuarium di malam hari, ketika perpustakaan hampir kosong. Suara seperti kerikil yang digeser perlahan, atau gelembung udara yang meletus dengan pola yang mencurigakan, seolah-olah sedang mengirimkan kode Morse ke markas induknya di dasar palung Mariana. Barnaby yakin suara-suara ini adalah persiapan. Latihan. Pemanasan sebelum pertunjukan utama yang akan membuatnya melompat setinggi rak fiksi ilmiah.
+
+## Penumpukan Ketegangan dan Teori Konspirasi Personal
+
+Hari itu, suasana di perpustakaan terasa lebih aneh dari biasanya. Lampu neon di atas bagian referensi berkedip-kedip dengan ritme yang tidak menyenangkan, seperti sedang mencoba menyampaikan pesan penting yang gagal diterjemahkan. Seorang wanita tua di sudut tertidur dengan mulut terbuka, menghasilkan dengkuran yang mirip suara mesin pemotong rumput yang sekarat. Dan Silas... Silas tampak lebih diam dari biasanya. Terlalu diam. Mengambang nyaris tak bergerak di dasar akuariumnya, matanya yang kecil tertuju pada satu titik di langit-langit dengan intensitas seorang filsuf yang merenungkan makna keberadaan atau seorang koki yang memutuskan antara direbus atau digoreng.
+
+Barnaby merasa bulu kuduknya berdiri. Ini dia. Hari ini adalah harinya. *Jump scare* itu datang. Ia bisa mencium baunya di udara, bercampur dengan aroma buku tua dan parfum lavender wanita tua yang mendengkur. Ia mulai melihat potensi ancaman di mana-mana. Bayangan di antara rak-rak non-fiksi? Mungkin monster bayangan lapar. Pintu ruang arsip yang sedikit terbuka? Pasti ada badut pembunuh bersembunyi di baliknya, menunggu saat yang tepat untuk melompat keluar sambil memainkan akordeon mini. Bahkan tumpukan brosur perpustakaan di meja depan tampak mengancam, seolah bisa tiba-tiba terbang dan menyerangnya secara serempak.
+
+Fokus utamanya tetap pada sudut akuarium. Ada bayangan gelap di belakang filter air yang tampak lebih besar dari biasanya. Apakah itu hanya alga? Atau tentakel dari sesuatu yang lebih mengerikan yang menggunakan Silas sebagai umpan? Barnaby mencengkeram stempel tanggal pengembalian buku seperti senjata pamungkas, jantungnya berdebar lebih kencang daripada drummer band heavy metal yang overdosis kafein. Matanya terpaku pada bayangan itu, napasnya tertahan. Keringat dingin mulai membasahi kerahnya yang kaku.
+
+Dengkuran wanita tua itu tiba-tiba berhenti. Hening. Terlalu hening. Lampu neon berhenti berkedip, membeku dalam cahaya redup yang menakutkan. Barnaby menutup matanya sejenak, mempersiapkan diri untuk yang terburuk. "Baiklah," bisiknya pada diri sendiri. "Lakukan saja. Lompatlah, kau makhluk terkutuk! Buat aku kaget! Akhiri penderitaan ini!"
+
+## Anti-Klimaks yang Licin dan Mengejutkan
+
+Dan kemudian, sesuatu memang terjadi. Bukan dari bayangan di balik filter. Bukan dari pintu ruang arsip. Bukan pula dari tumpukan brosur.
+
+Dengan keanggunan yang mengejutkan untuk makhluk yang sebagian besar hidupnya dihabiskan untuk bersembunyi di lumpur, Silas si Sidat meluncur ke atas, menembus permukaan air seperti torpedo lendir. Untuk sepersekian detik, ia tampak menggantung di udara, melakukan putaran setengah hati yang mungkin akan membuat lumba-lumba paling sinis pun terkesan. Lalu, dengan suara *PLOP* basah yang bergema di keheningan perpustakaan, Silas mendarat tepat di atas tumpukan formulir permintaan antar-perpustakaan yang baru saja diisi Barnaby dengan susah payah.
+
+Itu dia. *Jump scare*-nya. Bukan monster, bukan badut, bukan agen pajak. Hanya seekor ikan sidat yang tampaknya mengalami krisis paruh baya akuatik dan memutuskan untuk mencoba peruntungan di dunia akrobatik darat.
+
+Barnaby tidak berteriak. Ia tidak melompat. Ia hanya berdiri mematung, mulutnya ternganga, stempel tanggal masih tergenggam erat. Otaknya mencoba memproses absurditas pemandangan di depannya: seekor sidat menggeliat-geliat di atas formulir berwarna krem, meninggalkan jejak lendir yang merusak daftar permintaan buku tentang sejarah pembuatan keju di abad pertengahan.
+
+Kemudian, dengan desahan pelan yang lebih mirip suara ban kempes daripada reaksi emosional, Barnaby Grumbles ambruk ke lantai. Bukan karena ketakutan, tapi karena dosis absurditas murni yang baru saja disuntikkan langsung ke sistem sarafnya. Dunia, tampaknya, punya cara yang jauh lebih aneh untuk membuatnya terkejut daripada sekadar monster bayangan atau roti panggang yang meledak. Kadang-kadang, yang dibutuhkan hanyalah seekor ikan sidat yang bosan.
+
+Narator cerita ini, yang kebetulan adalah seekor kecoa filosofis yang tinggal di balik lemari katalog, hanya bisa menggelengkan kepalanya (jika kecoa bisa melakukan itu) dan mencatat dalam buku hariannya: "Manusia. Makhluk yang mampu membangun peradaban dan menguraikan atom, tetapi bisa dibuat pingsan oleh seekor ikan yang mencoba melakukan lompatan indah. Sungguh membingungkan."
+
+---
+**Illustration:** "A comically panicked librarian, Barnaby Grumbles, collapsing dramatically onto the floor of a dusty, old library. In the foreground, a large, slimy eel (Silas) lies flopped awkwardly on a stack of official-looking forms on a desk, leaving a trail of slime. The eel has a slightly bewildered expression on its face. The library setting looks slightly chaotic and neglected, with tilted bookshelves and a flickering neon light overhead. The overall style should be absurdist and humorous, capturing the sheer unexpectedness of the eel's leap."

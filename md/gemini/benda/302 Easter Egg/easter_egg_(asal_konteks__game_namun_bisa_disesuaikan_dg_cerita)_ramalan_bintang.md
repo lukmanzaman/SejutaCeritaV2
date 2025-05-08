@@ -1,0 +1,46 @@
+# Perburuan Horoskop Tersembunyi Kota Metropolis
+
+## Departemen yang Seharusnya Tidak Ada
+
+Di kota Grimpang, sebuah metropolis yang lebih terkenal karena sistem drainasenya yang temperamental daripada pencapaian budayanya, berdiri sebuah gedung beton abu-abu yang menampung Departemen Ramalan Bintang dan Fenomena Acak (DRBFA). Keberadaan departemen ini sering dipertanyakan dalam rapat anggaran tahunan, namun selalu berhasil lolos berkat argumen Kepala Departemen, Agnes Periwinkle, yang biasanya melibatkan grafik astrologi yang rumit dan ancaman terselubung tentang potensi ketidakselarasan kosmik jika anggaran dipotong.
+
+Di kedalaman perut gedung ini, di sebuah ruangan tanpa jendela yang berbau debu arsip dan keputusasaan ringan, duduklah Barnaby Buttercup. Barnaby adalah pegawai arsip tingkat paling dasar, tugasnya adalah memastikan formulir-formulir yang tak terhitung jumlahnya—mulai dari laporan penampakan UFO lokal hingga formulir pajak bintang tahunan (yang mengharuskan warga melaporkan bagaimana pergerakan Jupiter mempengaruhi keputusan investasi mereka)—disimpan dalam urutan alfabet yang benar, atau setidaknya dalam urutan yang *tampak* benar bagi siapa saja yang kebetulan melirik.
+
+Hidup Barnaby adalah monotonitas yang terstruktur. Namun, dia memiliki satu pelarian rahasia: mencari *easter egg*. Bukan jenis telur Paskah cokelat yang lezat, melainkan simbol-simbol kecil, anotasi aneh, atau pesan tersembunyi yang ditinggalkan oleh pegawai-pegawai sebelumnya di dokumen-dokumen paling membosankan sebagai bentuk pemberontakan diam-diam terhadap birokrasi. Suatu Selasa pagi yang sangat membosankan, saat mengarsipkan setumpuk formulir pajak bintang dari tahun 1998 (tahun di mana Saturnus tampaknya sangat tidak bersahabat dengan bisnis persewaan perahu dayung), Barnaby menemukannya. Di sudut formulir milik seorang penjual acar bernama Horace Grumbles, tergambar simbol kecil: sebuah spiral ganda yang diakhiri dengan titik samar. "Aha!" gumam Barnaby pada tumpukan kertas di sebelahnya, "Satu lagi untuk koleksi."
+
+## Ramalan Kopi dan Kuda Nil Perunggu
+
+Sementara Barnaby merayakan penemuan kecilnya, di lantai atas, Agnes Periwinkle sedang mengalami pencerahan kosmiknya sendiri. Pencerahannya kali ini datang bukan dari teleskop atau peta bintang, melainkan dari pola noda kopi yang rumit di atas salinan memo tentang penghematan penggunaan klip kertas.
+
+"Luar biasa!" seru Agnes pada asistennya yang tampak gugup, seorang pemuda bernama Kevin yang tugas utamanya adalah memastikan pasokan kopi Agnes tidak pernah habis. "Lihat ini, Kevin! Konstelasi Teko membentuk sudut yang sempurna dengan Nebula Sendok Gula! Ini pertanda! Bintang-bintang—dan kafein—meramalkan penemuan besar! Sesuatu yang akan mengubah nasib Grimpang selamanya! Sebuah artefak ramalan tersembunyi di dalam gedung ini!"
+
+Agnes segera memerintahkan pencarian besar-besaran. Seluruh pegawai DRBFA, yang biasanya menghabiskan waktu mereka memperdebatkan pengaruh fase bulan terhadap harga brokoli atau menganalisis pola migrasi burung camar sebagai pertanda pasar saham, kini ditugaskan untuk menggeledah setiap sudut kantor, mencari "artefak ramalan" yang misterius. Fokus utama Agnes, berdasarkan interpretasi lebih lanjut dari noda kopi (yang kini mulai terlihat seperti kuda nil yang memakai topi bowler), tertuju pada patung kuda nil perunggu seukuran asli yang menghiasi lobi gedung. "Auranya sangat profetik!" pekik Agnes. "Bongkar kuda nil itu! Petunjuknya pasti ada di dalamnya!" Maka, dimulailah pembongkaran patung kuda nil perunggu yang malang itu, diiringi suara dentingan logam dan keluhan dari serikat pekerja pemahat patung.
+
+## Simbol Misterius dan Filsafat Sapu
+
+Barnaby, awalnya mengabaikan kehebohan di lantai atas sebagai "Selasa biasa di DRBFA", mulai merasa sedikit terusik. Saat dia terus mengarsipkan, dia menemukan simbol spiral ganda itu lagi. Dan lagi. Muncul di laporan inspeksi lift tahun 2001, di memo internal tentang larangan membawa durian ke ruang rapat, bahkan di resep puding karamel kantin yang terkenal karena teksturnya yang menyerupai karet ban. Ini bukan *easter egg* biasa.
+
+Kebingungannya semakin menjadi ketika Pak Slamet, petugas kebersihan gedung yang pendiam dan bijaksana, berhenti menyapu di dekat mejanya. "Kadang," kata Pak Slamet, tanpa mengalihkan pandangan dari tumpukan debu yang baru saja ia kumpulkan, "jawaban itu ada di tempat yang paling sering kita lewati, tapi jarang kita perhatikan, Mas Barnaby." Lalu dia melanjutkan menyapu, meninggalkan Barnaby dengan lebih banyak pertanyaan daripada jawaban, dan sedikit debu di sepatunya.
+
+Terinspirasi (atau mungkin hanya didorong oleh keinginan untuk menghindari pengarsipan lebih lanjut), Barnaby mulai melacak dokumen-dokumen bersimbol itu. Dia menemukan satu kesamaan: semuanya ditandatangani atau diparaf oleh pegawai yang sama, seorang pria bernama Reginald Piffle. Reginald, menurut arsip kepegawaian yang berdebu, telah pensiun dua puluh tahun lalu karena alasan yang sangat spesifik: "alergi akut terhadap tinta pita mesin tik dan kertas karbon." Sebuah alasan yang, bahkan menurut standar DRBFA, terdengar agak dibuat-buat.
+
+## Terowongan Ventilasi dan Wahyu yang Berdebu
+
+Pencarian Barnaby membawanya ke dokumen terakhir yang ditandatangani Reginald Piffle: sebuah salinan manual prosedur darurat kebakaran gedung DRBFA yang sudah menguning. Dan di sana, di halaman terakhir, di bawah diagram jalur evakuasi yang tampak normal, terdapat simbol spiral ganda terakhir. Ketika Barnaby, dengan iseng, menghubungkan semua lokasi simbol yang telah dia temukan pada denah gedung yang dia dapatkan dari Pak Slamet (yang menyimpannya di balik kalender bergambar kucing lucu), sebuah pola muncul. Itu bukan ramalan bintang. Itu adalah peta. Peta sistem ventilasi gedung.
+
+Dengan sedikit bantuan dari Pak Slamet (yang ternyata mengenal Reginald Piffle cukup baik, "Dia sering pinjam sapu saya untuk membersihkan... yah, debu di tempat tinggi," katanya samar), Barnaby memberanikan diri masuk ke dalam lorong ventilasi terdekat di ruang arsip. Apa yang dia temukan bukanlah saluran udara biasa. Reginald Piffle, yang ternyata bukan alergi kertas karbon melainkan seorang penggemar berat *urban spelunking* dan pembenci kemacetan lalu lintas Grimpang, telah secara diam-diam memodifikasi dan memperluas sistem ventilasi gedung selama bertahun-tahun, menciptakan jaringan terowongan pribadi yang rumit untuk pulang pergi kerja tanpa harus menghadapi dunia luar. Simbol-simbol itu? Itu adalah *easter egg* pribadinya, penanda rute rahasianya.
+
+Sementara itu, di lobi, Agnes Periwinkle, yang kini berdiri di tengah reruntuhan patung kuda nil, mendengar suara gema samar dari dalam lubang ventilasi di atasnya (sebenarnya suara Barnaby yang tidak sengaja menjatuhkan senternya). "Dengar, Kevin!" bisiknya penuh kemenangan. "Bisikan kosmik! Mereka mengonfirmasi! Artefak itu dekat!"
+
+## Epilog: Promosi Tak Terduga dan Jalur Sepeda Eksklusif
+
+Kebenaran akhirnya terungkap, bukan dengan ledakan kosmik, tetapi dengan Barnaby yang muncul dari sebuah lubang ventilasi di ruang rapat utama, berdebu dan sedikit bingung, sambil memegang peta Reginald Piffle. Tidak ada artefak ramalan agung, tidak ada pesan dari bintang-bintang. Hanya seorang pegawai eksentrik dengan solusi transportasi yang sangat tidak konvensional.
+
+Agnes Periwinkle, setelah beberapa saat terdiam (mungkin memproses ulang interpretasi noda kopinya), dengan cepat beradaptasi. "Luar biasa!" serunya. "Tentu saja! Bintang-bintang tidak pernah salah! Mereka tidak meramalkan *artefak*, tapi *solusi*! Solusi inovatif untuk masalah transportasi kota! Terowongan Piffle ini adalah jawabannya!" Dia segera mengusulkan agar jaringan ventilasi itu diubah menjadi jalur sepeda bawah tanah eksklusif untuk pegawai DRBFA, lengkap dengan rambu-rambu astrologi di setiap persimpangan.
+
+Barnaby, sang penemu yang tidak sengaja, dipromosikan di tempat menjadi Kepala Divisi Penemuan Tak Terduga dan Hal-Hal Aneh Lainnya yang Mungkin Tersembunyi di Balik Lemari Arsip. Sebuah posisi yang diciptakan Agnes karena, seperti yang dia jelaskan kepada dewan anggaran, "Horoskop Tuan Buttercup dengan jelas menunjukkan bakat langka untuk menemukan hal-hal yang sebaiknya dibiarkan tidak ditemukan, sebuah aset tak ternilai bagi departemen kami."
+
+Dan Pak Slamet? Dia tetap menjadi petugas kebersihan, mengawasi hiruk pikuk baru di DRBFA dengan senyum penuh arti, sesekali memberikan petunjuk arah kepada pegawai yang tersesat di jalur sepeda ventilasi, sambil terus menyapu debu dan rahasia-rahasia kecil Kota Grimpang.
+
+---
+**Illustration:** "A dusty, bewildered office worker (Barnaby) crawling out of a large ventilation shaft into a chaotic office lobby. In the background, a dismantled bronze hippopotamus statue lies in pieces, while an eccentric woman in astrological robes (Agnes) excitedly gestures towards the ventilation shaft, holding a coffee-stained memo like a sacred text. A wise-looking janitor (Pak Slamet) leans on his broom nearby, smiling knowingly."

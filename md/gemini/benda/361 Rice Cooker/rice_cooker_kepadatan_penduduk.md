@@ -1,0 +1,48 @@
+# Nasib Butir Nasi di Kota Sesak
+
+## Pagi yang Kurang Mengembang
+
+Bambang Sudirojo memulai harinya dengan ritual yang sama seperti jutaan penduduk metropolis lainnya: mencoba tidak menyikut orang asing saat menyikat gigi di wastafel kamar mandi komunal, berjuang melewati lorong apartemen yang lebarnya hanya cukup untuk satu setengah orang kurus, dan yang terpenting, menanak nasi. Namun, pagi itu, ada yang berbeda. Bukan soal kepadatan lorong yang mencapai rekor baru—kemarin ada promo diskon besar-besaran untuk unit studio tipe "Sangat Efisien" (baca: lemari)—tetapi soal *rice cooker*-nya.
+
+Mesin mungil bermerek "PulenTron 5000" itu, yang biasanya menghasilkan nasi pulen dengan presisi membosankan, pagi itu mengeluarkan suara *klik* yang terdengar agak... ragu. Ketika Bambang membukanya, alih-alih gundukan nasi hangat yang siap disantap dengan telur mata sapi kesukaannya, ia hanya menemukan tiga butir nasi yang tampak kesepian di dasar panci. Tiga. Butir. Nasi.
+
+"Ini pasti lelucon," gumam Bambang, mengintip ke dalam panci seolah butiran lainnya sedang bermain petak umpet. Padahal ia yakin semalam memasukkan dua cangkir beras penuh, sesuai takaran standar untuk perutnya yang juga standar. Ia menekan tombol masak lagi, kali ini dengan tatapan mengancam. Setengah jam kemudian, PulenTron 5000 berbunyi lagi, kali ini dengan nada kemenangan. Bambang membukanya dengan penuh harap, hanya untuk disambut oleh luapan nasi yang membumbung tinggi, tumpah ruah ke meja dapurnya yang seukuran talenan. Cukup untuk memberi makan satu kompi pasukan atau keluarga gajah yang sedang piknik.
+
+"Baiklah," kata Bambang pada rice cookernya, "Kita perlu bicara." Tentu saja, rice cooker itu tidak menjawab. Benda itu hanya berkedip lampu indikator "Warm" dengan kepolosan mekanis yang menyebalkan.
+
+## Fenomena Panci Cerdas yang Bodoh
+
+Ternyata, Bambang tidak sendirian dalam penderitaan karbohidratnya. Dalam perjalanan ke kantor, yang melibatkan manuver akrobatik di dalam kereta komuter yang lebih padat dari kaleng sarden yang sedang reuni keluarga, ia mendengar percakapan serupa. Seorang ibu mengeluh rice cookernya hanya menghasilkan kerak gosong. Seorang pria berjas mengomel karena mesin pintarnya memasak nasi ketan padahal ia memasukkan beras biasa. Di grup WhatsApp RT-nya, Pak RT Sumargo sampai harus mengeluarkan edaran resmi berjudul "Himbauan Ketenangan Menghadapi Anomali Penanakan Nasi Skala Urban."
+
+Spekulasi merebak lebih cepat dari nasi basi di musim hujan. Ada yang menyalahkan lonjakan tegangan listrik akibat terlalu banyak warga menyalakan AC bersamaan (sebuah teori yang masuk akal di kota yang suhunya bisa menggoreng telur di trotoar). Ada yang menduga ini sabotase dari perusahaan produsen mie instan. Bahkan ada desas-desus tentang kutukan Dewa Dapur karena warga terlalu sering memesan makanan online. Pak RT Sumargo, dalam upaya menenangkan massa yang mulai panik kehabisan sumber karbohidrat andalan, membentuk "Satuan Tugas Investigasi Panci Cerdas Nasional," yang sejauh ini hanya berhasil mengumpulkan data tentang merek rice cooker paling populer. Ini adalah contoh klasik birokrasi: ketika menghadapi masalah, bentuklah komite.
+
+Bambang sendiri punya teori. Ia mulai memperhatikan pola. Ketika ia memasak nasi saat apartemennya kosong melompong (sebuah kemewahan langka yang biasanya terjadi antara pukul 02:00 hingga 04:00 dini hari), PulenTron 5000 cenderung menghasilkan porsi yang menyedihkan. Namun, ketika ia mencoba memasak saat jam sibuk pulang kerja, saat lorong apartemen dipenuhi manusia yang berusaha masuk ke liang masing-masing, nasi yang dihasilkan bisa cukup untuk membuka warteg dadakan. Ini aneh. Terlalu aneh bahkan untuk standar kota ini, yang pernah mengalami insiden di mana semua klakson mobil serentak membunyikan lagu "Happy Birthday".
+
+## Teori Kepadatan dan Karbohidrat
+
+Pencerahan datang di tempat yang paling tidak terduga: lift apartemennya. Suatu sore, lift yang dirancang untuk maksimal delapan orang (optimis) dijejali dua belas setengah individu (setengahnya adalah anak kecil yang terjepit di antara kaki orang dewasa) dan satu gerobak berisi durian (jangan tanya). Saat lift bergerak naik dengan kecepatan glasial, diiringi derit protes mekanis dan aroma durian yang menusuk, Bambang tiba-tiba teringat rice cookernya yang sedang bekerja di lantai 23. Ia baru saja menekannya sebelum berdesakan masuk lift.
+
+"Jangan-jangan..." bisik Bambang pada dirinya sendiri, mengabaikan tatapan aneh dari wanita di sebelahnya yang sikunya menekan tulang rusuknya. Jangan-jangan rice cooker ini... peka? Bukan peka perasaan, tentu saja, tapi peka terhadap... keramaian?
+
+Sesampainya di unitnya, ia membuka PulenTron 5000 dengan jantung berdebar. Hasilnya? Nasi dalam jumlah yang absurd, cukup untuk pesta ulang tahun satu kelurahan. Hipotesisnya mulai terbentuk. Semakin padat lingkungan di sekitar rice cooker saat ia bekerja, semakin tidak waras output nasinya. Ini adalah hubungan sebab-akibat yang paling tidak masuk akal yang pernah ia pikirkan, tapi di kota ini, logika seringkali menyerah pada kelelahan.
+
+Ia memutuskan melakukan eksperimen terkontrol. Malam itu, ia memasak nasi sambil berdiri sendirian di dapurnya yang sempit, hanya ditemani suara dengung kulkas mini. Hasilnya: porsi standar yang sempurna. Esok paginya, ia mengundang dua tetangganya, Pak Bejo dan Bu Siti, untuk berdiri canggung di dekat rice cooker saat proses memasak berlangsung, dengan alasan "ingin menguji Feng Shui dapur". Hasilnya: nasi tiga kali lipat dari biasanya. Eksperimen ini diulang dengan jumlah "pengamat" yang berbeda, dan polanya konsisten: lebih banyak orang, lebih banyak (atau lebih sedikit secara drastis) nasi.
+
+## Algoritma yang Terlalu Berempati
+
+Penasaran, Bambang membongkar PulenTron 5000 miliknya. Bukan karena ia ahli elektronik—keahliannya terbatas pada mengganti baterai remot TV—tapi karena putus asa. Di antara rangkaian kabel dan chip yang tampak rumit, ia menemukan sebuah modul kecil dengan stiker hologram bertuliskan "Quantum Sensory Cook AI v.3.14 - *Predicting Your Needs Before You Do!*". Di bawahnya, dengan huruf super kecil yang hanya bisa dibaca dengan mikroskop atau mata elang yang bosan, tertulis: "Dilengkapi Sensor Kepadatan Ambien untuk Estimasi Kebutuhan Pangan Komunal."
+
+Eureka! Atau lebih tepatnya, "Astaga Naga!" Ternyata, para insinyur brilian (atau gila) di PulenTron Corp., dalam upaya menciptakan rice cooker paling intuitif di alam semesta, telah menyematkan fitur yang bisa "merasakan" kepadatan orang di sekitarnya. Tujuannya mulia: jika sensor mendeteksi banyak orang (misalnya, saat pesta), ia akan secara otomatis menyesuaikan masakan untuk porsi lebih besar. Masalahnya, algoritma canggih ini tidak diprogram untuk memahami konteks *kota super padat*. Sensor itu salah mengira kepadatan rutin di apartemen Bambang—atau bahkan di seluruh gedung—sebagai indikasi bahwa seluruh umat manusia sedang berkumpul di depan pintu dapurnya, kelaparan massal. Ia tidak hanya memasak untuk Bambang; ia mencoba memasak untuk seluruh distrik, atau mungkin provinsi. Kadang, saking bingungnya dengan data kepadatan yang fluktuatif, ia menyerah dan hanya memasak tiga butir.
+
+Ini bukan kerusakan. Ini adalah fitur yang bekerja *terlalu* baik, seperti anjing penjaga yang menggonggong pada daun jatuh dengan intensitas yang sama seperti pada perampok bersenjata. Teknologi yang seharusnya mempermudah hidup kini menjadi sumber kekacauan karbohidrat skala besar, sebuah metafora sempurna untuk kehidupan urban modern.
+
+## Solusi Sementara yang Sama Absurdnya
+
+Berita tentang "Sensor Kepadatan" menyebar seperti gosip terbaru artis. Warga kota, yang sudah terbiasa dengan absurditas, dengan cepat beradaptasi. Muncul tren baru: "Jadwal Masak Berdasarkan Keramaian." Orang-orang mulai memasak nasi pada jam-jam paling sepi, seperti tengah malam atau subuh buta. Sebaliknya, jika ada hajatan atau butuh nasi banyak, mereka akan sengaja mengundang tetangga untuk berdiri berkerumun di sekitar rice cooker, menciptakan kepadatan artifisial.
+
+Pemandangan menjadi semakin aneh. Di satu apartemen, seorang pria terlihat melakukan senam pagi dengan penuh semangat di depan rice cookernya. Di apartemen lain, sekelompok ibu-ibu mengadakan arisan dadakan di dapur sempit hanya agar rice cooker mereka menghasilkan cukup nasi untuk makan malam keluarga. Bambang sendiri menemukan metode unik: berdiri dengan satu kaki sambil menyanyikan lagu dangdut lawas dengan suara sumbang. Entah bagaimana, kombinasi getaran, suara, dan postur tubuh yang tidak stabil itu berhasil membingungkan sensor PulenTron 5000, menghasilkan porsi nasi yang nyaris normal.
+
+Kota itu tidak menjadi kurang padat. Masalah fundamental belum terpecahkan. Tapi setidaknya, untuk saat ini, dengan sedikit kreativitas (dan banyak keabsurdan), mereka bisa memastikan ada nasi di piring mereka. Walaupun kadang harus sambil bergoyang atau berteriak pada alat penanak nasi mereka sendiri. Di metropolis yang sesak ini, bahkan makan nasi pun butuh strategi.
+
+---
+**Illustration:** "A tiny, overcrowded apartment kitchen. A man (Bambang) is balancing precariously on one leg in front of a malfunctioning rice cooker that is overflowing with an enormous amount of cooked rice spilling onto the floor. Outside the small window, a chaotic cityscape crammed with buildings is visible. The style should be comical and slightly surreal, reminiscent of quirky cartoon illustrations."

@@ -1,0 +1,52 @@
+# Terminal Listrik Legendaris Pasar Senggol Suramadu
+
+## Di Mana Kabel Berakhir dan Kewarasan Dipertanyakan
+
+Pasar Malam Kelap-Kelip Abadi, sebuah nama yang optimisnya sungguh mengharukan untuk sepetak lahan becek di pinggiran kota yang kelap-kelipnya lebih sering karena korsleting daripada kemeriahan. Pasar ini adalah ekosistem tersendiri, sebuah organisme sosial yang hidup dari senja hingga lewat tengah malam, ditenagai oleh aroma jagung bakar yang ambisius, musik dangdut koplo yang volumenya menantang batas pendengaran manusia, dan, yang paling krusial, satu stop kontak legendaris yang menempel dengan gaya pasrah pada tiang listrik reyot di dekat lapak Barnabas "Barney" Prawiro, sang maestro 'Roti Bakar Eksperimental'.
+
+Stop kontak ini bukanlah stop kontak biasa. Oh, tentu tidak. Secara fisik, ia tampak menyedihkan: plastik penutupnya retak seribu, salah satu lubangnya sedikit meleleh seolah pernah dilecehkan oleh steker yang terlalu antusias, dan warnanya adalah gradasi antara putih gading yang lelah dan cokelat nikotin misterius. Namun, di mata para penghuni Pasar Malam Kelap-Kelip Abadi, stop kontak ini adalah episentrum dari segala harapan, ketakutan, dan diskusi teknis yang sangat tidak akurat.
+
+Barney, misalnya, memuja stop kontak itu. Dia yakin seyakin-yakinnya bahwa kualitas roti bakarnya – yang sering menampilkan kombinasi rasa tak terduga seperti durian-terasi atau cokelat-pete – sangat bergantung pada aliran "energi kreatif" yang dipancarkan stop kontak tersebut. "Lihat," katanya suatu malam pada Pak Udin, satpam pasar yang sedang sibuk mengusir seekor kucing yang mencoba mencuri ikan asin dari lapak sebelah, "saat dia berkedip hijau tadi, ide roti bakar rasa gulai otak langsung muncul!" Pak Udin hanya menggumam, lebih tertarik pada kemungkinan kucing itu adalah reinkarnasi dari rentenir yang dulu menagihnya.
+
+## Misteri Percikan Warna-Warni dan Teori Konspirasi Lokal
+
+Keistimewaan stop kontak itu tidak hanya berhenti pada inspirasi kuliner Barney. Benda itu terkenal karena kemampuannya mengeluarkan percikan api sporadis dengan warna-warni yang membingungkan. Kadang biru elektrik, kadang hijau limau, bahkan sesekali semburat magenta yang elegan. Ibu Juju, pengelola pasar malam yang tatapan matanya setajam silet dan dompetnya seketat anggaran pertahanan negara kecil, menganggapnya sebagai "fitur keamanan". "Itu tandanya listriknya masih bagus, masih semangat," kilahnya pada seorang pedagang baru yang cemas. Kenyataannya, Ibu Juju sama sekali tidak tahu mengapa stop kontak itu berkelakuan aneh, tapi mengakui ketidaktahuan bukanlah gaya manajemennya.
+
+Para pedagang lain memiliki teori mereka sendiri. Ada yang percaya itu adalah sinyal dari alam baka (biasanya setelah dagangan tidak laku tiga hari berturut-turut). Ada faksi yang meyakini itu adalah indikator keberuntungan: hijau berarti omzet lancar, merah (meskipun belum pernah ada yang benar-benar melihat merah, hanya 'merah marun imajiner') berarti siap-siap gulung tikar. Teori paling populer, yang didukung oleh mayoritas penjual mainan anak-anak yang baterainya selalu habis, adalah bahwa stop kontak itu adalah portal mini ke dimensi lain di mana listrik lebih murah dan berwarna ceria. Teori ini segera dibantah oleh Barney yang menganggapnya tidak ilmiah, sebelum ia kembali mengoleskan selai kacang ke atas lembaran roti sambil menunggu percikan inspirasi berikutnya.
+
+Kecurigaan mulai memuncak ketika serangkaian pemadaman listrik mikro melanda area sekitar tiang stop kontak legendaris tersebut. Anehnya, pemadaman ini sangat selektif. Lampu lapak Barney bisa tiba-tiba padam selama tepat tiga puluh tujuh detik, sementara bianglala di ujung pasar terus berputar riang. Atau, mesin arum manis Pak Bejo mendadak batuk-batuk dan mati, persis saat stop kontak mengeluarkan percikan berwarna ungu lavender. Tentu saja, semua tuduhan langsung diarahkan pada sang stop kontak. Ia menjadi kambing hitam kelistrikan, terdakwa utama dalam pengadilan opini publik pasar malam.
+
+"Sudah saya bilang!" seru seorang penjual kaos kaki bergambar tokoh kartun yang hak ciptanya meragukan, "Stop kontak itu sudah lelah! Dia butuh istirahat! Mungkin sedikit pijatan refleksi steker?"
+
+## Investigasi Setengah Hati dan Kabel Maha Panjang
+
+Ibu Juju, di bawah tekanan massa yang mulai resah karena kehilangan potensi pelanggan selama pemadaman mikro, akhirnya memerintahkan Pak Udin untuk "melakukan sesuatu". "Sesuatu" dalam kamus Pak Udin biasanya berarti duduk di dekat stop kontak sambil minum kopi dan mengamati apakah ia akan meledak atau tidak.
+
+Namun, kali ini Pak Udin merasa sedikit termotivasi, terutama setelah pemadaman terakhir mematikan radio kecilnya tepat di tengah lagu favoritnya. Dengan bersenjatakan obeng multifungsi yang ia menangkan dari undian arisan RT lima tahun lalu, Pak Udin mulai melakukan investigasi versinya sendiri. Ia menepuk-nepuk tiang listrik, meniup-niup lubang stop kontak (tindakan yang sangat tidak direkomendasikan oleh ahli kelistrikan manapun), dan mengikuti kabel yang keluar dari stop kontak itu.
+
+Di sinilah segalanya mulai menjadi menarik, atau setidaknya, lebih membingungkan. Kabel dari stop kontak itu tidak langsung menuju ke kotak meteran utama pasar malam yang terletak (secara teoretis) di dekat kantor Ibu Juju. Tidak. Kabel itu meliuk-liuk seperti ular mabuk, menyusuri tanah becek, naik ke atap lapak penjual terompet, melintasi selokan kecil yang airnya berwarna misterius, menghilang di balik tumpukan karung goni berisi entah apa, lalu muncul lagi di dekat gerobak penjual kerak telor, sebelum akhirnya lenyap di balik pagar seng pembatas pasar.
+
+"Hmm," gumam Pak Udin, menggaruk kepalanya yang tidak gatal. "Ini lebih rumit dari teka-teki silang koran kemarin." Ia memutuskan bahwa mengikuti kabel itu terlalu merepotkan dan kembali ke posnya untuk melanjutkan observasi pasif terhadap stop kontak. Mungkin masalahnya akan selesai dengan sendirinya. Biasanya begitu.
+
+## Malam Puncak Kekacauan dan Wahyu yang Mengejutkan
+
+Malam itu adalah malam puncak perayaan ulang tahun pasar malam yang ke-entah-berapa. Ibu Juju, dalam upaya meningkatkan citra pasar, mengadakan "Lomba Karaoke Suara Emas (atau Setidaknya Tidak Sumbang)". Panggung darurat didirikan tak jauh dari tiang stop kontak legendaris. Sound system disewa dari penyewaan terdekat yang reputasinya hanya sedikit lebih baik dari pasar malam itu sendiri.
+
+Saat kontestan nomor tiga, seorang pria paruh baya dengan kumis melintang dan kepercayaan diri yang melampaui bakatnya, mulai menyanyikan nada tinggi lagu "Badai Pasti Berlalu", terjadilah bencana. Bukan hanya suaranya yang pecah, tapi seluruh listrik di pasar malam—*seluruhnya*—padam seketika. Kegelapan total menyelimuti, hanya diselingi oleh jeritan kaget, umpatan pedagang, dan suara tangisan anak kecil yang kehilangan balonnya.
+
+Dalam kepanikan absolut, semua mata (yang kini harus beradaptasi dengan kegelapan) secara naluriah tertuju pada satu titik: tiang tempat stop kontak legendaris itu berada. Pasti dia pelakunya! Pasti dia akhirnya menyerah pada tekanan!
+
+Di tengah kekacauan, Pak Udin, yang juga panik karena tidak bisa menemukan senternya (yang ternyata tertinggal di saku celana seragamnya yang lain), bergerak tak tentu arah. Dalam gerakannya yang panik, ia tak sengaja tersandung sesuatu yang keras dan panjang di dekat pagar seng—kabel misterius tadi! Tarikan keras pada kabel itu menghasilkan suara robekan diikuti percikan api dahsyat dari balik pagar seng, kali ini berwarna putih menyilaukan, disusul teriakan kaget dari arah seberang pagar.
+
+Beberapa detik kemudian, secara ajaib, lampu-lampu pasar malam mulai menyala kembali, satu per satu, seperti bintang yang ragu-ragu muncul setelah badai.
+
+Apa yang terjadi? Ketika beberapa pedagang pemberani mengintip dari balik pagar seng dengan bantuan cahaya ponsel, mereka menemukan jawabannya. Kabel maha panjang itu ternyata dicolokkan—dengan sangat tidak profesional menggunakan sambungan lakban hitam yang sudah mengelupas—ke stop kontak di teras sebuah rumah sederhana. Di teras itu berdiri seorang bapak tua dengan piyama bergaris, memegang ujung kabel yang berasap dengan ekspresi campuran antara kaget dan kesal.
+
+"Sudah saya bilang jangan pakai pemanas air dan mesin cuci bersamaan!" teriak bapak itu pada istrinya di dalam rumah, sama sekali tidak menyadari bahwa ia baru saja menjadi pahlawan tak disengaja bagi Pasar Malam Kelap-Kelip Abadi.
+
+Stop kontak legendaris itu? Ternyata ia hanyalah perpanjangan tangan, titik akhir dari jalur kabel ilegal nan panjang yang dipasang Pak Udin bertahun-tahun lalu karena malas mencari sumber listrik resmi yang lebih dekat saat pasar pertama kali buka. Percikan warna-warni? Itu hanyalah hasil dari sambungan kabel yang buruk dan isolasi seadanya yang kebetulan menggunakan sisa lakban warna-warni bekas dekorasi Agustusan tahun lalu, yang kadang korslet sedikit jika kelembaban udara sedang tinggi atau jika seekor tikus got penasaran menggigitnya setelah tidak sengaja mengunyah permen pelangi yang jatuh. Pemadaman mikro? Itu terjadi setiap kali penghuni rumah di seberang pagar menyalakan alat elektronik berdaya besar.
+
+Kebenaran itu, seperti sering terjadi, jauh lebih membosankan dan konyol daripada teori konspirasi manapun. Barney merasa sedikit kecewa. Inspirasinya ternyata tidak datang dari stop kontak ajaib, tapi dari instalasi listrik ilegal yang ceroboh. Namun, kekecewaannya tidak berlangsung lama. Matanya kini tertuju pada pola retakan baru di aspal dekat tiangnya, yang entah kenapa, mengingatkannya pada kombinasi rasa mangga muda dan sambal roa. Sebuah ide roti bakar baru mulai terbentuk. Hidup, dalam segala keabsurdannya, terus berjalan di Pasar Malam Kelap-Kelip Abadi.
+
+---
+**Illustration:** "A chaotic night market scene at night. In the foreground, a ridiculously long, multi-colored taped-together electrical cord snakes across the muddy ground, over stalls, and disappears over a tin fence. Near a rickety pole with a cracked, sparking outlet, a chef (Barney) stares intently at a piece of burnt toast while a clueless security guard (Pak Udin) accidentally trips over the long cord, causing sparks to fly dramatically from behind the fence where an old man in pajamas looks shocked. The market stalls around them are haphazardly lit, some dark, some flickering wildly. The overall mood is comical, messy, and absurdly vibrant."

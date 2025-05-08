@@ -1,0 +1,66 @@
+# Komite Penyambut Matahari Berlendir
+
+## Lembah, Profesor, dan Makhluk Licin
+
+Lembah Kelabu adalah salah satu tempat di peta yang tampaknya digambar hanya karena ada ruang kosong yang perlu diisi. Terjepit di antara perbukitan yang tampak bosan dan sungai yang mengalir dengan kecepatan siput mabuk, desa ini memiliki dua klaim ketenaran yang agak saling bertentangan: Kontes Bunga Matahari Tahunan Paling Kompetitif Sedunia (setidaknya menurut pamflet lokal yang dicetak miring) dan populasi ikan sidat yang, menurut nelayan setempat Pak Sastro, "lebih pintar dari rata-rata anggota dewan desa, tapi jauh lebih licin."
+
+Adalah obsesi bunga matahari yang membawa Profesor Alistair Finch ke Lembah Kelabu. Profesor Finch, seorang pria yang penampilannya mengingatkan pada burung hantu yang baru saja tersengat listrik, memiliki satu tujuan hidup: menumbuhkan bunga matahari yang begitu besar sehingga bisa digunakan sebagai piringan satelit cadangan oleh negara-negara berkembang. Lembah Kelabu, dengan reputasi tanahnya yang (konon) ajaib dan kompetisi bunganya yang sengit, tampak seperti laboratorium lapangan yang sempurna. Dia menyewa pondok reyot di tepi sungai, tempat yang strategis karena dekat dengan sumber air dan, yang lebih penting, jauh dari tetangga yang mungkin bertanya mengapa kebun belakangnya mengeluarkan cahaya hijau samar di malam hari.
+
+Pupuk rahasianya, sebuah ramuan yang resepnya melibatkan ekstrak lumut langka, debu meteorit (yang dia beli di lelang online yang meragukan), dan sejumlah besar kafein, adalah kunci ambisinya. Dia menyebutnya "Formula Fajar Emas," meskipun warnanya lebih mirip lumpur radioaktif. Profesor Finch sangat yakin Formula Fajar Emas akan memberinya kemenangan mutlak dalam kontes, mengalahkan rekor bertahan Nyonya Prapti yang bunganya tahun lalu cukup besar untuk dijadikan tempat berteduh tiga ekor kambing sekaligus.
+
+Sementara itu, di hilir, Pak Sastro menjalani rutinitasnya menangkap sidat. Sidat Lembah Kelabu memang istimewa. Mereka tidak hanya besar dan gemuk, tetapi juga memiliki kecenderungan aneh untuk menghindari perangkap dengan cara yang hampir matematis. Pak Sastro bersumpah pernah melihat seekor sidat menggunakan ranting sebagai alat ungkit untuk membuka jebakannya. "Mereka itu bukan ikan biasa, Prof," katanya suatu sore kepada Finch, yang sedang sibuk menyiram bibit bunga mataharinya dengan cairan hijau berbau aneh. "Mereka itu... merencanakan sesuatu." Profesor Finch hanya tersenyum maklum, menganggapnya sebagai cerita rakyat nelayan yang terlalu banyak menghabiskan waktu di bawah sinar bulan. Dia tidak tahu betapa benarnya ucapan itu, meskipun alasannya jauh lebih absurd dari yang bisa dibayangkan Pak Sastro. Sifat licin dan adaptif sidat ini, yang dianggap remeh oleh Profesor, adalah detail kecil yang nantinya akan menjelaskan banyak hal.
+
+## Insiden Tumpahan yang Tidak Disengaja (Mungkin)
+
+Kecelakaan itu terjadi pada suatu Selasa pagi yang cerah, hari yang sempurna untuk fotosintesis skala industri. Profesor Finch, dalam semangat ilmiahnya yang meluap-luap (dan mungkin sedikit efek samping dari menghirup uap Formula Fajar Emas), tersandung akar pohon saat membawa jeriken besar berisi pupuk supernya ke kebun. Jeriken itu terguling, menuruni lereng kecil, dan dengan bunyi 'plop' yang tidak menyenangkan, isinya tumpah sebagian besar ke sungai yang mengalir lamban.
+
+"Oh, repot," gumam Profesor Finch, lebih khawatir kehilangan pupuk berharganya daripada potensi dampak ekologis. Dia berhasil menyelamatkan sekitar seperempat jeriken, cukup untuk dosis bunga matahari kesayangannya, lalu mengangkat bahu. "Yah, mungkin sidat-sidat itu butuh sedikit kafein pagi ini," pikirnya, sebelum kembali ke misinya yang lebih penting: mengukur diameter bakal kelopak bunga dengan jangka sorong presisi tinggi.
+
+Beberapa hari kemudian, Pak Sastro mulai melihat keanehan. Sidat-sidat yang biasanya pemalu dan nokturnal kini terlihat bergerombol di siang hari bolong, tepat di area sungai dekat pondok Profesor Finch. Mereka tidak tampak mencari makan atau bersembunyi. Mereka hanya... mengambang, tubuh panjang mereka bergoyang lembut mengikuti arus, semua menghadap ke arah kebun Profesor Finch. Yang lebih aneh, kulit mereka tampak berkilauan dengan cara yang tidak wajar, memantulkan sinar matahari seperti disko bawah air.
+
+"Prof," kata Pak Sastro keesokan harinya, wajahnya lebih bingung dari biasanya. "Sidat-sidat sampeyan itu... mereka lagi rapat, kayaknya. Di bawah jendela sampeyan."
+"Sidat saya?" tanya Profesor Finch, terganggu dari perhitungannya tentang rasio emas pada susunan biji bunga matahari. "Saya tidak punya sidat, Pak Sastro. Saya punya bunga matahari."
+"Ya, tapi sidat-sidat di sungai itu, mereka kayak nungguin sesuatu dari bunga sampeyan," desak Pak Sastro. "Mereka diem aja, ngeliatin kebun. Kemarin saya lempar umpan cacing paling enak, dicuekin! Malah ada satu yang kayak... ngedip ke saya? Sumpah, Prof, kayak ngasih kode!" Pak Sastro tampak begitu yakin, meskipun ceritanya terdengar seperti hasil begadang terlalu lama sambil menatap permukaan air. Mungkin imajinasinya sedikit terbawa suasana, atau mungkin dia memang menyaksikan awal dari sesuatu yang sangat aneh.
+
+Profesor Finch, setelah diyakinkan dengan susah payah (melibatkan janji secangkir kopi ekstra kuat dari persediaan pribadinya), akhirnya setuju untuk mengamati dari jendela pondoknya. Dan memang benar. Lusinan, mungkin ratusan, sidat berkumpul di air dangkal, semuanya mengarah ke bunga mataharinya yang kini mulai tumbuh dengan kecepatan yang mengkhawatirkan. Ukurannya sudah melampaui payung pantai standar.
+
+## Inspeksi yang Tidak Diharapkan dan Pertumbuhan Eksponensial
+
+Kabar tentang bunga matahari raksasa Profesor Finch menyebar lebih cepat dari gosip di pasar desa. Tak lama kemudian, datanglah surat resmi dari Dinas Pertanian, Perikanan, dan Urusan Tetek Bengek Lainnya. Inspektur akan datang. Namanya Tuan Basuki Wibisono, seorang pria yang hidupnya tampaknya didedikasikan untuk memastikan semua formulir diisi rangkap tiga dan sesuai standar ISO 9001: Entah Apa Itu. Kehadirannya adalah pengalih perhatian sempurna dari misteri yang sebenarnya sedang berkembang di sungai.
+
+Kedatangan Tuan Basuki bertepatan dengan dua perkembangan signifikan: bunga matahari Profesor Finch kini telah mencapai ukuran yang membuatnya terlihat seperti parabola raksasa yang salah tempat, dan perilaku sidat menjadi semakin terstruktur. Mereka tidak hanya berkumpul, tetapi mulai membentuk formasi geometris yang rumit di bawah permukaan air, berputar perlahan searah jarum jam selama matahari bersinar.
+
+Tuan Basuki, seorang pria berperawakan pendek dengan kumis yang tampak digambar dengan spidol permanen, tiba dengan membawa koper penuh formulir dan pita meteran. Dia sama sekali tidak tertarik pada fenomena sidat. Fokusnya adalah bunga matahari. "Profesor Finch," katanya dengan nada datar, "kami menerima laporan tentang tanaman hortikultura berukuran non-standar. Mohon jelaskan metode budidaya Anda. Formulir 3A, bagian 2, sub-bagian D."
+
+Sementara Profesor Finch mencoba menjelaskan Formula Fajar Emas tanpa menyebutkan debu meteorit atau kafein dosis tinggi ("Ini... ee... teknik pemupukan organik yang ditingkatkan secara sinergis dengan optimasi nutrisi berbasis mikro-partikel alamiah, Tuan Inspektur"), perhatian Tuan Basuki sesekali teralih pada kerumunan sidat di sungai.
+
+"Apa itu?" tanyanya sekali, menunjuk ke air ketika sekelompok sidat melakukan manuver sinkron yang aneh.
+"Oh, itu hanya... fauna lokal yang sedang... bermain," jawab Profesor Finch buru-buru. "Mereka sangat menghargai privasi."
+Tepat pada saat itu, kelompok sidat terbesar membentuk formasi spiral sempurna, berdenyut dengan cahaya hijau samar yang anehnya mirip dengan warna Formula Fajar Emas.
+Pak Sastro, yang berdiri di dekatnya, bergumam pelan, "Bermain? Kemarin mereka mencoba menyusun ulang batu-batu di dasar sungai jadi tulisan 'BUTUH LEBIH BANYAK PUPUK HIJAU'."
+
+Tuan Basuki mengerutkan kening, tapi perhatiannya cepat kembali ke bunga matahari. "Ukuran kelopak ini jelas melebihi standar deviasi yang diizinkan dalam regulasi hortikultura regional pasal 17 ayat 4," katanya, sibuk mengukur. Fokus pada regulasi dan ukuran bunga matahari ini membuat fenomena sidat tampak seperti latar belakang yang aneh saja, bukan inti dari masalah.
+
+## Pencerahan Berlendir di Bawah Kelopak Raksasa
+
+Malam sebelum Kontes Bunga Matahari Tahunan, Lembah Kelabu diramaikan oleh persiapan akhir. Nyonya Prapti terlihat memoles kelopak bunganya dengan kain sutra, sementara kontestan lain sibuk memasang lampu sorot untuk menonjolkan keindahan tanaman mereka. Namun, pusat perhatian sesungguhnya adalah mahakarya Profesor Finch. Bunga mataharinya kini menjulang tinggi, kepalanya yang masif menunduk sedikit seolah memandang rendah bunga-bunga lain yang lebih 'normal'.
+
+Di bawahnya, di sungai, pertunjukan yang sebenarnya sedang berlangsung. Dengan bulan purnama sebagai satu-satunya saksi (selain Profesor Finch, Pak Sastro, dan Tuan Basuki yang masih sibuk mengisi Formulir 3A bagian 7 tentang 'Anomali Ukuran Tanaman'), sidat-sidat itu melakukan sesuatu yang luar biasa. Mereka keluar dari air. Ratusan tubuh licin itu merayap ke daratan, bergerak dengan koordinasi yang mengerikan, membentuk lingkaran konsentris di sekitar pangkal batang bunga matahari raksasa. Kulit mereka berdenyut dengan cahaya hijau lembut, menerangi malam dengan cahaya yang surealis.
+
+"Astaga," bisik Profesor Finch, akhirnya menyadari skala dari 'kecelakaan kecil'-nya. "Formula itu... kafein memberi mereka energi, debu meteorit mungkin bertindak sebagai katalis foton, tapi ekstrak lumut... lumut itu memiliki sifat bio-luminescent dan... oh tidak... kemampuan fotosintesis rudimenter! Mereka menyerap cahaya!"
+
+"Jadi... sidat saya bisa berfotosintesis?" tanya Pak Sastro, mencoba mencerna informasi itu. "Pantesan mereka nggak mau makan cacing lagi. Mungkin sekarang mereka lebih suka... tagihan listrik gratis dari matahari?"
+
+Tuan Basuki, yang akhirnya selesai dengan formulirnya, mendongak. "Fenomena Amfibi Nokturnal dengan Kecenderungan Fotosintesis Sekunder," gumamnya, otomatis meraih buku catatan baru. "Ini... ini tidak ada dalam daftar kode fenomena alam Dinas Pertanian! Ini akan membutuhkan rapat antar-departemen!"
+
+Saat itulah kebenaran terungkap. Detail kecil tentang sifat licin dan adaptif sidat yang disebutkan di awal kini menjadi kunci: kemampuan mereka untuk bertahan di berbagai kondisi, termasuk menyerap zat kimia aneh dari Formula Fajar Emas. Komposisi pupuk itu—kafein untuk energi, meteorit sebagai katalis, dan lumut fotosintetik—telah memicu semacam evolusi kilat pada sidat. Mereka tidak menyembah bunga matahari; mereka menggunakannya sebagai stasiun pengisian energi surya raksasa, memanfaatkan ukurannya yang masif untuk menyerap cahaya bulan yang dipantulkan oleh kelopak kuningnya yang besar.
+
+"Apa yang akan kita lakukan?" tanya Pak Sastro, memandang ngeri sekaligus takjub pada lautan sidat bercahaya.
+Profesor Finch memandang bunga mataharinya, lalu ke sidat-sidat yang berdenyut hijau, lalu ke Tuan Basuki yang kini tampak panik memikirkan implikasi birokrasinya. "Saya rasa," kata Profesor Finch pelan, "kita baru saja menyaksikan fajar era baru... Era Fotosintesis Amfibi. Dan Tuan Basuki," tambahnya dengan nada konspiratif, "Saya rasa fenomena ini sangat rahasia dan mungkin... tidak perlu dilaporkan. Demi... stabilitas ekosistem lokal... dan agar saya tetap bisa ikut kontes besok tanpa harus menjelaskan mengapa kebun saya bercahaya seperti klub malam."
+
+Tuan Basuki tampak berpikir sejenak, menimbang kerumitan formulir baru yang harus dibuat versus kemudahan melanjutkan laporan standar. "Mungkin Anda benar, Profesor," katanya akhirnya, menyimpan buku catatannya dengan enggan. "Laporan saya akan menyatakan bahwa bunga matahari Anda sedikit di atas ukuran standar karena... teknik penyiraman yang... sangat antusias. Tidak lebih. Saya tidak melihat sidat bercahaya. Sama sekali."
+
+Malam itu, di bawah cahaya hijau lembut dari Komite Penyambut Matahari Berlendir, sebuah kesepakatan tak terucapkan dibuat. Profesor Finch akan terus 'menyiram' area sungai dengan dosis kecil formulanya (dengan lebih hati-hati), Pak Sastro akan menjadi penjaga rahasia sidat fotosintesis (dan mungkin mulai menjual 'Obor Sidat Organik'), dan Tuan Basuki akan kembali ke kantornya dengan laporan yang sangat membosankan tapi rapi. Kontes bunga matahari mungkin akan dimenangkan oleh Nyonya Prapti lagi tahun itu, karena bunga Profesor Finch tiba-tiba 'sedikit kurang bersemangat' keesokan paginya (hasil dari sidat yang menyerap terlalu banyak 'jus'-nya), tapi di Lembah Kelabu, sesuatu yang jauh lebih aneh dan menakjubkan telah berakar, licin, dan sedikit bercahaya dalam gelap.
+
+---
+**Illustration:** "A comically enormous sunflower dominating a small riverside garden at night, its head drooping slightly. Hundreds of slick eels are slithering out of the river onto the bank, forming pulsating green geometric patterns around the sunflower's stem. A mad-scientist type professor with wild hair stares wide-eyed, an old fisherman scratches his head in confusion, and a tiny, officious bureaucrat in a suit frantically tries to pretend he doesn't see the glowing eels while tidying his paperwork under the eerie green light."

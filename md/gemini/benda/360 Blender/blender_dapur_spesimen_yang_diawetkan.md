@@ -1,0 +1,36 @@
+# Kegemparan Cairan Pengawet Jamur
+
+## Sebuah Blender dengan Ambisi Berlebih
+
+Barnaby Buttercup adalah tipe pria yang percaya bahwa jika sesuatu layak dilakukan, itu layak dilakukan secara berlebihan, terutama jika melibatkan peralatan dapur. Rumah mungilnya, yang terjepit di antara toko reparasi payung dan tempat pembuangan akhir ban bekas, lebih mirip laboratorium kuliner yang salah kelola daripada tempat tinggal. Puncak koleksinya, yang baru-baru ini menggantikan pembuat wafel berbentuk politisi terkenal, adalah Blender Dapur 'Obliterator 9000'.
+
+Nama 'Obliterator 9000' bukanlah hiperbola pemasaran semata. Manualnya, setebal buku telepon kota kecil dan ditulis dalam bahasa teknis yang tampaknya sengaja dirancang untuk membingungkan filsuf kuantum, menyiratkan bahwa blender ini tidak hanya mampu menghaluskan buah beri beku, tetapi juga secara teoritis dapat melumat konsep-konsep abstrak seperti 'keraguan diri' atau 'hari Senin pagi' jika dioperasikan dengan benar (dan dengan adaptor daya yang tepat, dijual terpisah). Barnaby membelinya setelah menonton iklan tengah malam yang menjanjikan "revolusi smoothie yang akan mengguncang fondasi realitas sarapan Anda". Sejauh ini, ia hanya berhasil membuat beberapa smoothie yang agak terlalu halus dan sekali secara tidak sengaja menyatukan molekul udara di dapur menjadi gumpalan kecil berwarna ungu yang berbau seperti kaus kaki basah.
+
+## Harta Karun di Dalam Toples
+
+Selain obsesinya pada alat dapur berkekuatan industri, Barnaby memiliki hobi lain yang lebih tenang namun sama-sama intens: mengawetkan spesimen jamur langka. Bukan jamur kancing biasa yang Anda temukan di supermarket, tentu saja. Barnaby mengkhususkan diri pada jamur-jamur aneh, sulit ditemukan, dan seringkali sedikit beracun yang tumbuh di tempat-tempat yang tidak akan dikunjungi orang waras tanpa pemandu bersenjata dan persediaan penawar racun yang banyak.
+
+Mahakarya koleksinya adalah *Mycena Luminospora Nocturna*, atau yang biasa ia sebut "Si Pijar". Spesimen ini, sebuah jamur payung kecil namun sempurna bentuknya, diawetkan dalam toples kaca besar berisi cairan berwarna kuning pucat yang resepnya ia warisi dari bibi buyutnya yang eksentrik (yang juga mewariskan kecenderungan untuk berbicara dengan perabotan). Cairan ini, campuran misterius dari cuka sari apel, air mata tupai (sumbernya masih diperdebatkan), dan sesuatu yang hanya dideskripsikan dalam catatan resep sebagai "intisari harapan palsu", memiliki kemampuan unik untuk menjaga cahaya redup alami jamur tetap menyala, bahkan setelah bertahun-tahun diawetkan. Toples Si Pijar berdiri dengan bangga di rak dapur, tepat di sebelah Obliterator 9000 – sebuah keputusan penempatan yang kelak akan sangat disesali Barnaby.
+
+## Sebuah Resep dan Sebuah Kesalahan Kolosal
+
+Suatu Selasa sore yang lembap, Barnaby memutuskan untuk mencoba resep Sup Jamur Eksotis Tujuh Dimensi yang ia temukan di bagian belakang majalah kuliner obskur. Resep itu membutuhkan bahan-bahan seperti "kaldu dari tulang naga hipotetis" (Barnaby menggantinya dengan kaldu ayam biasa dan imajinasi yang kuat) dan, yang terpenting, "satu sendok teh ekstrak jamur Pijar Bulan".
+
+Tentu saja, tidak ada jamur bernama 'Pijar Bulan'. Barnaby, dalam kejeniusannya yang terburu-buru, berasumsi ini adalah nama puitis untuk spesimen kesayangannya, Si Pijar. Niatnya adalah mengambil *sedikit* cairan pengawet dari toples Si Pijar, bukan jamurnya itu sendiri. Ini adalah rencana yang masuk akal, seandainya saja seekor kucing tetangga bernama Jenderal Fluffington tidak memilih momen itu untuk melompat ke ambang jendela dapur dan menatap Barnaby dengan intensitas seorang jaksa penuntut yang mencurigai kesaksian palsu.
+
+Terganggu oleh tatapan menghakimi Jenderal Fluffington, tangan Barnaby sedikit gemetar saat meraih toples. Alih-alih mengambil sendok teh, ia secara tidak sengaja menyenggol toples Si Pijar. Toples itu berguling, tutupnya yang tidak terpasang kencang terlepas, dan seluruh isinya – jamur bercahaya dan cairan pengawet kuning pucat – tumpah ruah langsung ke dalam tabung Obliterator 9000 yang terbuka.
+
+## Reaksi Berantai yang Tidak Direncanakan
+
+Untuk sesaat, dunia terasa sunyi. Jenderal Fluffington berhenti menatap. Debu berhenti menari di bawah sinar matahari. Lalu, Barnaby panik. Dalam upayanya untuk 'menyelamatkan' situasi (konsep 'menyelamatkan' dalam pikirannya saat itu agak kabur), ia melakukan hal terburuk yang mungkin: menekan tombol 'Mulai' pada Obliterator 9000. Ia bermaksud menekan tombol 'Halus Lembut', yang menurut manual cocok untuk "emulsi halus atau menenangkan bayi yang rewel". Namun, dalam kepanikannya, jarinya terpeleset dan menekan tombol bertanda tengkorak dan tulang bersilang dengan tulisan samar "Pembersihan Mendalam Molekuler".
+
+Obliterator 9000 berdengung, lalu menggeram, lalu mengeluarkan suara melengking tinggi yang membuat gigi Barnaby ngilu dan menyebabkan Jenderal Fluffington melesat pergi seperti torpedo berbulu. Lampu di dapur berkedip-kedip. Cairan pengawet di dalam blender mulai bergolak hebat. Anehnya, Si Pijar sendiri tampak tidak terpengaruh, hanya berputar-putar dengan anggun di tengah pusaran kehancuran cair.
+
+Kemudian, sesuatu yang tidak tercantum di manual mana pun terjadi. Cairan pengawet itu mulai berbuih. Bukan buih biasa seperti sabun, tapi buih tebal berwarna pelangi yang mengembang dengan kecepatan mengkhawatirkan. Buih itu mulai meluap dari tabung blender, merayap turun ke meja, lalu ke lantai. Setiap gelembung yang pecah mengeluarkan kepulan asap kecil yang berbau seperti jeruk gosong dan ambisi yang gagal. Si Pijar, masih utuh, kini terangkat oleh gelombang buih, tampak seperti raja kecil yang mengapung di atas lautan kekacauan kromatiknya sendiri.
+
+Barnaby hanya bisa berdiri terpaku, menyaksikan dapurnya perlahan tapi pasti ditelan oleh buih psikedelik yang berasal dari cairan pengawet jamur kuno yang bereaksi dengan frekuensi sonik ekstrem dari blender yang terlalu kuat. Ia samar-samar teringat peringatan kecil di halaman 473 manual Obliterator 9000: "Hindari penggunaan pengaturan 'Pembersihan Mendalam Molekuler' pada cairan berbasis cuka non-Newtonian atau cairan yang mengandung jejak air mata mamalia kecil. Kecuali jika Anda menikmati mendekorasi ulang secara spontan dengan busa semi-permanen beraroma aneh."
+
+Saat buih mencapai lututnya, Barnaby hanya punya satu pikiran: "Mungkin seharusnya aku beli pembuat kopi saja." Si Pijar, terombang-ambing di atas lautan busa, tampak bersinar sedikit lebih terang, seolah-olah geli dengan situasi tersebut.
+
+---
+**Illustration:** "A chaotic kitchen scene where rainbow-colored foam is overflowing uncontrollably from a ridiculously high-tech blender (the Obliterator 9000). A small, faintly glowing mushroom (Si Pijar) is floating serenely on top of the foam tsunami. A man (Barnaby Buttercup) stands knee-deep in the foam, looking utterly bewildered and slightly resigned. Outside the window, a cat (General Fluffington) watches with alarmed judgment. The style is whimsical and exaggeratedly disastrous."

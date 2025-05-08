@@ -1,0 +1,36 @@
+# Akademi Etiket Satwa Kompleks Perumahan Flamboyan Asri
+
+## Ketika Ambisi Bertemu Natrium Bikarbonat
+
+Akademi Pelatihan Perilaku Prima untuk Rekan Domestik, atau yang lebih sering disebut warga Kompleks Perumahan Flamboyan Asri sebagai "Sekolah Tingkah Laku Piaraan Bu Ida", berdiri megah—atau setidaknya, berusaha tampak megah—di ujung blok C. Bangunannya dicat warna pastel yang agak terlalu ceria, seolah mencoba mengompensasi kenyataan bahwa sebagian besar muridnya lebih memilih berguling-guling di lumpur daripada mempelajari tata krama sendok garpu (yang, secara teknis, tidak relevan bagi mayoritas spesies yang terdaftar).
+
+Pendiri sekaligus kepala sekolahnya adalah Ibu Ida Melati, seorang wanita paruh baya dengan keyakinan teguh bahwa seekor kucing dapat diajari untuk tidak hanya menggunakan kotak pasir, tetapi juga menyiramnya setelah selesai. Ambisinya tak terbatas, sasarannya adalah menciptakan generasi baru hewan peliharaan yang sopan, terstruktur, dan, yang paling penting, tidak meninggalkan jejak bau yang tidak sedap di karpet Persia kesayangannya. Dan senjata rahasia Bu Ida dalam perang salib melawan ketidaksopanan animalia ini? Baking soda. Berton-ton baking soda.
+
+Di Akademi Bu Ida, baking soda bukanlah sekadar bahan pengembang kue atau pembersih noda kopi. Ia adalah alfa dan omega, solusi universal untuk segala permasalahan piaraan. Bulu kusut? Larutan baking soda. Napas naga dari seekor bulldog? Kumur-kumur baking soda (percobaan ini masih dalam tahap beta dan menghasilkan banyak gelembung protes). Kandang hamster beraroma... yah, hamster? Taburi baking soda. Ada mata kuliah khusus: "Aplikasi Natrium Bikarbonat dalam Kehidupan Sehari-hari Satwa Urban," yang mencakup modul-modul seperti "Penyerapan Bau Tingkat Lanjut," "Teknik Pemutihan Gigi Non-Invasif untuk Karnivora," dan "Kreasi Pasta Pembersih Serbaguna (Aman Dijilat)."
+
+## Murid-Murid yang Kurang Antusias
+
+Salah satu murid terbaru adalah Reginald, seekor kelinci anggora dengan masalah kecemasan sosial yang akut. Pemiliknya mendaftarkannya dengan harapan Reginald bisa belajar "berbaur tanpa gemetaran hebat." Hari pertama Reginald di kelas "Manajemen Aroma Pribadi" (yang, tentu saja, berpusat pada penggunaan baking soda sebagai deodoran alami) adalah sebuah bencana kecil. Instrukturnya, seekor kucing siam pensiunan bernama Profesor Meow Tse-tung (nama pemberian Bu Ida, bukan pilihan si kucing), mencoba mendemonstrasikan cara mengaplikasikan bedak baking soda tipis-tipis ke bulu. Reginald, yang mengira sedang diserang oleh awan putih misterius, bereaksi dengan satu-satunya cara yang ia tahu: melompat panik, menabrak tumpukan karung baking soda seberat lima kilogram yang disiapkan untuk "Proyek Kelompok: Membuat Gunung Berapi Soda Skala Besar."
+
+Karung itu robek. Baking soda menyembur ke udara seperti ledakan tepung di pabrik roti yang mengalami hari sangat buruk. Sebagian besar mendarat di sistem ventilasi Akademi yang terkenal rewel dan sering mengeluarkan bunyi seperti paus terdampar. Sistem ventilasi ini, yang dirancang oleh keponakan Bu Ida yang baru lulus SMK jurusan "Pendingin Udara dan Teori Konspirasi," memiliki kebiasaan aneh: ia cenderung mengumpulkan dan mengonsentrasikan partikel apa pun yang masuk, lalu menyebarkannya kembali secara acak ke seluruh gedung.
+
+Di ruang sebelah, seekor beo abu-abu Afrika bernama Copernicus sedang menjalani sesi "Terapi Bicara Sopan." Copernicus memiliki kosakata yang luas, namun 90% di antaranya terdiri dari umpatan yang ia pelajari dari pemilik sebelumnya, seorang pelaut tua. Instrukturnya, seekor anjing golden retriever bernama Goldie yang optimis tanpa batas, mencoba mengajarkan frasa "Permisi, bolehkah saya minta kuaci?" Tiba-tiba, ventilasi di atas mereka menyemburkan awan tipis baking soda. Copernicus menghirupnya, tersedak, lalu bersin dengan keras. Anehnya, yang keluar dari paruhnya setelah bersin bukanlah umpatan, melainkan, "Wah, udara hari ini terasa begitu segar dan penuh harapan!"
+
+Goldie ternganga. Bu Ida, yang kebetulan lewat, meneteskan air mata haru. "Berhasil!" serunya. "Baking soda tidak hanya membersihkan, tapi juga memurnikan jiwa!"
+
+## Efek Samping yang Tak Terduga
+
+Namun, pemurnian jiwa itu datang dengan efek samping yang aneh. Di kelas "Latihan Kesabaran Menunggu Makanan" (yang melibatkan mangkuk kosong dan instruksi untuk tidak mengemis), para anjing yang biasanya merengek dan menggaruk-garuk lantai, kini duduk tenang dengan tatapan kosong, seolah baru saja mencapai pencerahan atau lupa mengapa mereka ada di sana. Seekor kucing yang terkenal suka mencuri makanan dari meja dapur terlihat sedang membersihkan cakarnya dengan sangat teliti, sama sekali tidak tertarik pada sosis yang "secara tidak sengaja" diletakkan di dekatnya sebagai umpan.
+
+Reginald si kelinci, yang kini tertutup lapisan tipis baking soda dari kepala hingga ekor, mendapati dirinya merasa anehnya tenang. Kecemasannya lenyap, digantikan oleh keinginan kuat untuk mengatur ulang tumpukan jerami di kandangnya berdasarkan ukuran dan warna. Ia bahkan mulai memberi instruksi pada hamster di kandang sebelah tentang efisiensi penyimpanan biji bunga matahari.
+
+Situasi memuncak ketika sistem ventilasi, yang kini tersumbat oleh gumpalan baking soda dan bulu kelinci, memutuskan untuk melakukan *reboot* paksa. Dengan bunyi *whoosh* yang dramatis, ia memuntahkan kembali semua baking soda yang telah dihirupnya dalam satu semburan besar ke aula utama, tepat saat Bu Ida sedang memberikan presentasi tentang "Manfaat Baking Soda dalam Meningkatkan Ikatan Emosional Antarspesies" kepada sekelompok pemilik hewan yang skeptis.
+
+Aula itu berubah menjadi negeri ajaib musim dingin yang berdebu. Semua orang—manusia dan hewan—terdiam, terlapisi bubuk putih halus. Keheningan pecah oleh suara Copernicus si beo, yang bertengger di bahu Bu Ida yang kini mirip manusia salju. Dengan kejernihan yang belum pernah terdengar sebelumnya, ia berkata, "Saya kira, demonstrasi ini cukup efektif menunjukkan properti dispersi partikulat natrium bikarbonat dalam kondisi tekanan udara tak terduga. Ada pertanyaan?"
+
+Tidak ada. Para pemilik hewan peliharaan perlahan bangkit, menepuk-nepuk baking soda dari pakaian mereka, dan memutuskan bahwa mungkin sedikit bau piaraan di rumah tidak seburuk itu. Bu Ida, meskipun sedikit terguncang dan sangat berdebu, melihat ini sebagai terobosan. "Luar biasa!" gumamnya. "Terapi kejut baking soda! Akan saya masukkan ke kurikulum semester depan!"
+
+Reginald, sementara itu, telah selesai mengatur ulang jeraminya dan kini sedang menyusun rencana bisnis untuk layanan konsultasi organisasi kandang. Rupanya, sedikit (atau banyak) baking soda memang bisa mengubah perspektif. Atau setidaknya, membuat semua orang lupa sejenak betapa absurdnya seluruh situasi itu.
+
+---
+**Illustration:** "A chaotic classroom scene in a pastel-colored pet school. Animals of various species (a rabbit covered head-to-toe in white powder looking zen, a parrot perched on a dusty human instructor, dogs staring blankly) are amidst clouds of baking soda dust erupting from an overhead air vent. The human instructor, Bu Ida, looks bewildered but slightly triumphant, also covered in white powder."

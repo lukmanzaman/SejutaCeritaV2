@@ -1,0 +1,40 @@
+# Riwayat Singkat Kejatuhan Pasar Prasejarah
+
+## Tentang Telur dan Keranjang Investasi Anda
+
+Memutuskan untuk berinvestasi di RexCorp Futures (ticker: RAWR) adalah, dalam retrospeksi, sebuah manuver finansial yang bisa disetarakan dengan mencoba mengajari seekor badger cara bermain catur sambil mengenakan topi yang terbuat dari daging asap. Ide intinya, yang dicetuskan oleh CEO Barnaby Clutterbuck setelah salah membaca brosur motivasi tentang "pertumbuhan agresif" yang ia kira merujuk pada reptil raksasa, adalah sederhana sekaligus membingungkan: kloning Tyrannosaurus Rex, masukkan ke dalam kandang di belakang taman perkantoran pinggir kota, lalu jual sahamnya. Logika? Siapa yang butuh logika ketika Anda punya dinosaurus?
+
+Brenda Snodgrass, Kepala Hubungan Investor yang berbicara dalam dialek korporat yang begitu murni hingga diduga bisa menyebabkan mimisan spontan pada pendengar biasa, adalah ujung tombak pemasaran. Slogannya, "Investasi pada Predator Puncak Portofolio Anda!", entah bagaimana berhasil meyakinkan sejumlah besar orang yang biasanya hanya khawatir tentang suku bunga deposito bahwa menaruh dana pensiun mereka pada makhluk bergigi sepanjang pisang adalah strategi diversifikasi yang solid. Saham RAWR, secara mengejutkan, meroket. Para analis menggaruk-garuk kepala mereka, menyalahkan "sentimen pasar yang irasional" dan "euforia aset non-tradisional", yang merupakan cara sopan untuk mengatakan, "Kami tidak tahu apa yang sedang terjadi, tapi tampaknya berhasil."
+
+Di tengah semua ini, ada Kevin, seorang pekerja magang yang tugas utamanya adalah memastikan mesin kopi tidak pernah kehabisan biji Arabika impor. Dalam momen kelemahan yang dipicu kafein, Kevin menggunakan sebagian dana kopi untuk membeli beberapa lembar saham RAWR, hanya karena nama tickernya terdengar keren. Sekarang, dia mendapati dirinya terjebak dalam pusaran keuangan prasejarah yang jauh di atas tingkat gajinya (yang mendekati nol).
+
+## Fluktuasi Fauna Finansial
+
+Semua berjalan lancar, dalam artian tidak ada yang dimakan... untuk sementara waktu. Kemudian, saham RAWR mulai berfluktuasi liar seperti seekor flamingo yang mencoba breakdance di atas trampolin. Harga naik turun tanpa alasan yang jelas. Brenda mengeluarkan siaran pers yang semakin membingungkan. "Volatilitas terbaru mencerminkan dinamika antisipasi siklus pra-pemberian makan dan penyesuaian ekspektasi pertumbuhan kuartalan dalam ekosistem aset yang unik," jelas salah satu rilisnya, yang diterjemahkan dari bahasa korporat berarti, "Dinosaurus itu tampak lapar hari ini."
+
+Barnaby Clutterbuck, sementara itu, sibuk menepis kekhawatiran tentang kandang T-Rex, yang oleh beberapa pengamat (dan satu peraturan pemerintah daerah yang sangat spesifik tentang "Tinggi Pagar Minimum Relatif terhadap Lintasan Pertumbuhan Gigi Taring yang Diperkirakan") dianggap sedikit... kurang memadai. "Omong kosong birokrasi!" seru Barnaby. "Dinding itu lebih dari cukup! Mungkin malah sedikit mewah. Rexy bahkan belum pernah mencoba melompat." Nama "Rexy" bukanlah nama resmi, tentu saja. Secara resmi, spesimen itu disebut "Aset Biologis Primer 001", tetapi bahkan Brenda pun kesulitan meneriakkan itu saat panik.
+
+Kevin, sambil berpura-pura menyortir klip kertas, memperhatikan pola aneh. Setiap kali bel penutupan pasar saham berbunyi di TV ruang istirahat – suara nyaring dan mengganggu yang menandai akhir hari perdagangan – Rexy tampak gelisah. Dinosaurus itu akan mondar-mandir, menggeram pelan, dan menatap ke arah gedung Bursa Efek yang samar-samar terlihat di cakrawala, beberapa blok jauhnya. Kevin menyebutkan ini kepada Barnaby, yang hanya melambai acuh. "Hanya peregangan," katanya. "Makhluk besar butuh banyak ruang gerak."
+
+## Bel Penutup dan Keruntuhan Kapitalis
+
+Hari itu dimulai seperti biasa: kopi, spreadsheet yang membingungkan, dan Brenda yang berlatih presentasi tentang "Sinergi Skalabilitas Karnivora". Lalu, sekitar pukul 15.59, neraka metaforis (dan segera menjadi literal) mulai pecah. Saham RAWR tiba-tiba anjlok. Bukan sekadar turun, tapi terjun bebas seperti batu bata yang dijatuhkan dari gedung pencakar langit. Telepon berdering tanpa henti. Monitor menampilkan warna merah darah. Barnaby mulai berkeringat deras, noda gelap menyebar di kemeja mahalnya.
+
+Pada pukul 16.00 tepat, bel penutupan pasar berbunyi nyaring dari TV di ruang istirahat. Dan kali ini, Rexy sudah muak. Dengan raungan yang mengguncang pondasi bangunan (dan menyebabkan beberapa mug kopi jatuh dari meja), Aset Biologis Primer 001 mengambil ancang-ancang dan melompat. Dinding yang "lebih dari cukup" itu ternyata menjadi sedikit kurang dari cukup ketika berhadapan dengan beberapa ton otot reptil yang kesal dan termotivasi oleh Pavlovian.
+
+Namun, di sinilah plotnya menebal, seperti saus béchamel yang dibiarkan terlalu lama di atas api kecil. Ternyata, lonjakan awal saham RAWR yang spektakuler sama sekali tidak ada hubungannya dengan kepercayaan investor atau predator puncak portofolio. Itu semua karena kesalahan algoritma perdagangan frekuensi tinggi yang dijalankan oleh sebuah hedge fund misterius. Algoritma tersebut, yang dirancang untuk mengidentifikasi tren teknologi berikutnya, salah menafsirkan "RAWR" sebagai singkatan dari "Radical Augmented Web Reality", sebuah sektor teknologi fiktif yang sangat dinanti. Algoritma itu terus membeli saham RAWR secara agresif, menciptakan gelembungnya sendiri. Kejatuhan terjadi ketika seorang programmer akhirnya menemukan bug tersebut dan mengoreksinya, tepat pada saat bel penutupan berbunyi dan Rexy memutuskan untuk melakukan tur dadakan ke pusat kota. Sebuah kebetulan kosmik yang hanya bisa dirancang oleh alam semesta yang memiliki selera humor yang sangat kering.
+
+## Diplomasi Dinosaurus dan Dividen Debu
+
+Rexy tidak mengamuk. Ia hanya berjalan dengan tujuan pasti menuju sumber suara yang mengganggu itu: Gedung Bursa Efek. Kedatangannya, tentu saja, menyebabkan kepanikan massal, beberapa kerusakan properti ringan (kebanyakan pada beberapa mobil mewah yang diparkir sembarangan), dan banyak sekali selfie yang diambil dari jarak yang sangat tidak aman.
+
+Tim pengendali hewan dan polisi tampak bingung. Panah pembius memantul dari kulit tebalnya. Upaya untuk memikatnya dengan truk penuh ayam beku gagal total (Rexy rupanya lebih menyukai daging segar organik). Situasi tampak suram.
+
+Lalu, Brenda Snodgrass melangkah maju. Didorong oleh naluri korporat murni, dia mengeluarkan tabletnya, membuka laporan kuartalan terbaru RexCorp Futures, dan mulai membacakannya dengan suara monotonnya yang khas. "Pendapatan kuartal ketiga menunjukkan peningkatan marjinal sebesar 0,8 persen, disesuaikan dengan amortisasi aset biologis dan biaya pakan tak terduga..."
+
+Ajaibnya, itu berhasil. Rexy berhenti, memiringkan kepalanya, tampak bingung, lalu perlahan-lahan menjadi bosan. Sangat, sangat bosan. Dalam beberapa menit, dinosaurus raksasa itu menguap lebar (memperlihatkan gigi yang cukup untuk membuat ahli bedah ortopedi merinding) dan berbaring di tengah jalan, tertidur lelap diiringi lantunan lembut tentang "proyeksi arus kas" dan "optimalisasi rantai pasokan pakan".
+
+RexCorp Futures segera dihapus dari bursa. Barnaby menyalahkan "kekuatan pasar yang tak terduga", "gangguan akustik eksternal", dan "kurangnya panduan peraturan yang jelas tentang respons reptil prasejarah terhadap sinyal perdagangan". Kevin menjual saham dana kopinya dengan kerugian besar tetapi merasa anehnya damai. Barnaby, yang tidak pernah kekurangan ide buruk, sudah merencanakan usaha berikutnya: "Obligasi Burung Dodo – Pengembalian Dijamin Anti-Kepunahan!" Pasar, tampaknya, selalu siap untuk jenis kegilaan berikutnya.
+
+---
+**Illustration:** "A bewildered Tyrannosaurus Rex standing confusedly inside the main hall of a bustling stock exchange, ticker tapes raining down around it, while a stern-looking businesswoman in a power suit calmly reads from a financial report on a tablet, seemingly boring the giant dinosaur into submission amidst fleeing brokers in cheap suits."

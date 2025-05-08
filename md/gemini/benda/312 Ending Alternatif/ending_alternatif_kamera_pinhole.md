@@ -1,0 +1,40 @@
+# Lubang Intip Menuju Kemungkinan yang Meresahkan
+
+## Perihal Kotak Biskuit dan Ketidakpastian Kuantum Kucing
+
+Barnaby Button adalah pria yang hidupnya dijalankan dengan presisi yang akan membuat pembuat jam Swiss merasa sedikit ceroboh. Jadwal hariannya terukir di atas batu—atau setidaknya, di atas lembaran spreadsheet Excel yang dicetak rangkap tiga dan dilaminasi. Pukul 07:13, teh Earl Grey diseduh (tiga menit, dua puluh dua detik, tanpa gula, sejumput susu skim dari sapi yang namanya dia tahu). Pukul 19:47, dia menyisir kumisnya sebanyak 34 kali di depan cermin. Hidupnya adalah simfoni keteraturan yang membosankan, dan dia menyukainya seperti itu.
+
+Semua berubah ketika dia mewarisi rumah Bibi Mildred, seorang wanita yang koleksi hobinya berkisar dari merajut penutup teko berbentuk politisi terkenal hingga mencoba berkomunikasi dengan jamur kebun menggunakan seruling hidung. Di antara tumpukan barang aneh—termasuk satu set gigi palsu yang diklaim pernah dipakai oleh seekor badger pemenang lotre—Barnaby menemukan sebuah benda yang tampak seperti kamera. Tapi bukan kamera biasa. Benda itu terbuat dari kaleng biskuit bekas yang sudah berkarat, jenis yang mungkin pernah menyimpan biskuit jahe untuk Ratu Victoria, dengan lubang kecil tertusuk kasar di satu sisinya. Sebuah kamera pinhole.
+
+"Absurd," gumam Barnaby, meskipun dia merasa sedikit tertarik. Bibi Mildred pernah berkata bahwa "kenyataan itu seperti adonan kue, bisa dibentuk sesuka hati jika kau tahu cara menguleninya." Mungkin kamera kaleng biskuit ini adalah salah satu alat ulennya. Iseng, dia memasukkan selembar kertas foto tua yang ditemukannya di laci terdekat (yang anehnya berbau seperti lavender dan kekecewaan) ke dalam kaleng itu. Target pertamanya adalah Winston, kucing tetangga sebelah yang memiliki pandangan sinis terhadap dunia dan kebiasaan tidur di tempat paling tidak nyaman.
+
+Barnaby mengarahkan lubang kecil itu ke arah Winston yang sedang tertidur pulas di atas tumpukan pot bunga terakota. Dia menunggu beberapa menit, merasa konyol, lalu mengambil kertas foto di dalamnya. Hasilnya membuat kumisnya yang rapi bergetar tak terkendali. Gambar itu memang menunjukkan Winston yang sedang tidur. Tapi, di sampingnya, ada dua versi Winston *lainnya*. Satu Winston sedang mengenakan topi bowler kecil dan tampak berdebat sengit dengan seekor gnome taman. Winston yang lain sedang sibuk mencoba menyalakan pemanggang barbekyu mini, tampak frustrasi. Tiga Winston, tiga skenario, dalam satu eksposur.
+
+"Ini pasti karena kertas fotonya sudah kedaluwarsa," putus Barnaby, mencoba menenangkan sarafnya yang mulai berdering seperti alarm kebakaran. "Atau mungkin efek dari sisa remah biskuit berusia seabad di dalam kaleng."
+
+## Eksperimen dengan Eksistensi (dan Sedikit Teh Chamomile)
+
+Namun, rasa penasarannya yang biasanya terkubur di bawah lapisan keteraturan mulai menggeliat. Keesokan harinya (setelah sesi minum teh pukul 07:13 yang sedikit gemetar), dia mencoba lagi. Kali ini, dia memotret pot bunga anyelirnya yang setia. Hasilnya? Satu gambar pot bunga seperti biasa. Gambar kedua menunjukkan pot itu telah berubah menjadi nanas flamboyan. Gambar ketiga menunjukkan pot itu sedang digunakan sebagai helm oleh seekor bajing tanah yang tampak sangat bertekad.
+
+Barnaby mulai panik. Kamera ini tidak hanya menangkap cahaya; ia menangkap *kemungkinan*. Setiap foto adalah jendela kecil menuju versi alternatif dari saat itu. Realitas bercabang seperti pola di sweter rajutan Bibi Mildred yang paling ambisius.
+
+Pikiran liar mulai merasuki kepala Barnaby yang biasanya tertata rapi. Apa jadinya jika dia tidak pernah mengambil pekerjaan sebagai auditor junior di firma akuntansi spesialisasi perhitungan pajak untuk toko hewan peliharaan eksotis? Dia mengarahkan kamera ke foto kelulusannya. Hasilnya menunjukkan tiga Barnaby: satu seperti dirinya sekarang (agak pucat, sedikit membungkuk), satu lagi tampak gagah berani dengan seragam penjaga pantai (meskipun dia takut air), dan yang ketiga sedang memimpin band polka dengan akordeon raksasa.
+
+Ini mulai berbahaya. Bagaimana jika dia memotret momen ketika dia memutuskan untuk tidak mengajak Penelope Periwinkle, gadis dari klub buku, berkencan karena takut dasi kupu-kupunya tidak serasi dengan kaus kakinya? Dia memotret kursi kosong di kafe tempat dia seharusnya bertemu Penelope dua puluh tahun lalu. Hasilnya: kursi kosong seperti sekarang; kursi dengan Barnaby dan Penelope tertawa bahagia; kursi dengan Barnaby sendirian, menangis tersedu-sedu ke dalam secangkir kopi dingin; dan kursi yang diduduki oleh seekor alpaka yang mengenakan fedora.
+
+Kamera pinhole itu menjadi candu. Setiap keputusan kecil, setiap momen sepele, kini tampak sebagai persimpangan jalan dengan ribuan kemungkinan tak terlihat. Dia menghabiskan waktu berjam-jam memotret roti panggangnya (alternatifnya termasuk roti panggang yang bisa bernyanyi opera dan roti panggang yang menjadi portal ke dimensi yang seluruhnya terbuat dari selai). Dia menjadi lumpuh oleh pilihan, terobsesi dengan "apa yang bisa terjadi" hingga dia lupa "apa yang sedang terjadi". Jadwalnya hancur. Tehnya sering kali dingin. Kumisnya tidak lagi disisir tepat 34 kali.
+
+## Epifani Kaleng Kosong
+
+Suatu sore yang mendung, ketika Barnaby sedang mempertimbangkan untuk memotret kaus kakinya sendiri (khawatir akan menemukan versi alternatif di mana kaus kakinya mencapai pencerahan spiritual dan meninggalkannya), dia mencapai titik puncaknya. Dia tidak tahan lagi dengan bisikan konstan dari kemungkinan-kemungkinan yang tak terhitung jumlahnya. Hanya ada satu cara untuk mengakhirinya.
+
+Dengan tangan gemetar, dia mengarahkan kamera pinhole itu pada dirinya sendiri, bukan pada foto masa lalu, tapi pada dirinya yang sekarang, yang sedang memegang kamera itu. Dia menahan napas, menunggu beberapa menit yang terasa seperti keabadian geologis, lalu menarik kertas foto itu keluar.
+
+Hasilnya? Tidak ada. Benar-benar kosong. Putih bersih. Tidak ada Barnaby yang panik, tidak ada Barnaby alternatif yang sukses atau gagal, tidak ada alpaka. Hanya kekosongan. Atau mungkin, itu bukan kekosongan. Mungkin itu adalah bagian dalam kaleng biskuit yang akhirnya bersih dari remah-remah berusia seabad. Mungkin kamera itu hanya bisa melihat kemungkinan *di luar* dirinya sendiri. Atau mungkin, hanya mungkin, semua kemungkinan itu akhirnya menyatu kembali menjadi satu titik putih yang membosankan.
+
+Untuk pertama kalinya dalam berminggu-minggu, Barnaby merasa... lega. Absurditas dari semuanya—kaleng biskuit, kucing bertopi, nanas flamboyan, alpaka dengan selera mode—menghantamnya. Dia tertawa, tawa serak yang tidak pernah dia keluarkan sebelumnya.
+
+Dia meletakkan kamera pinhole itu dengan hati-hati di atas tumpukan buku resep masakan Bibi Mildred (yang salah satunya berjudul "Seratus Satu Cara Memasak Kaus Kaki"). Dia tidak menghancurkannya. Dia hanya meninggalkannya di sana. Dia kemudian pergi ke dapur, menyeduh secangkir teh Earl Grey (tidak terlalu peduli berapa lama), dan duduk di dekat jendela, memperhatikan Winston si kucing tidur siang dengan damai di dunianya yang tunggal dan tidak bercabang. Hidup mungkin hanya memiliki satu ending yang sedang berjalan, pikirnya, tapi setidaknya itu adalah ending di mana dia tidak perlu khawatir tentang alpaka yang mencuri kursinya di kafe. Dan itu sudah cukup bagus untuknya.
+
+---
+**Illustration:** "A flustered man with a meticulously neat mustache, Barnaby Button, staring in horror at a photograph developed from a rusty biscuit tin pinhole camera. The photo shows three versions of a grumpy cat simultaneously: one sleeping normally, one wearing a tiny bowler hat arguing with a garden gnome, and one struggling to light a miniature barbecue grill. The background is cluttered with bizarre inherited items, like knitted teapot cozies resembling politicians."

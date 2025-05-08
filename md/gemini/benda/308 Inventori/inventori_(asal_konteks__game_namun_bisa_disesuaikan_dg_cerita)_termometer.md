@@ -1,0 +1,54 @@
+# Riwayat Ganjil Ruang Saku Pak Budi
+
+## Tentang Pagi yang Sedikit Lebih Aneh dari Biasanya
+
+Budi Santoso terbangun dengan perasaan bahwa ada sesuatu yang tidak beres, sensasi yang biasanya hanya muncul ketika ia menyadari kaus kakinya terbalik atau ketika tagihan listrik datang lebih awal tiga hari dari perkiraan kalender mentalnya yang selalu pesimis. Kali ini, rasanya berbeda. Lebih... luas. Seperti ada ruangan tambahan di kepalanya, tepat di belakang lobus temporal kirinya, bersebelahan dengan tempat ia menyimpan kenangan memalukan masa SMP dan lirik lagu pop tahun 90-an yang menolak untuk dilupakan.
+
+Setelah beberapa menit berkedip menatap langit-langit kamar yang warnanya entah apa (sesuatu antara krem kusam dan debu yang mengeras), Budi mencoba bereksperimen. Ia berkonsentrasi pada kunci motornya yang tergeletak di meja nakas. Sambil membayangkan warna ungu pekat—warna terong yang terlalu matang—dan aroma samar tanah basah setelah hujan pertama musim kemarau, ia merasakan sensasi *plop* mental yang aneh. Kunci motornya lenyap dari meja. Panik sesaat, ia mencoba membalikkan prosesnya, membayangkan kunci itu kembali sambil memikirkan warna kuning cerah dan bau roti panggang. *Plop*. Kuncinya kembali ke meja, sedikit lebih hangat dari sebelumnya.
+
+"Oh," gumam Budi pada dirinya sendiri, atau mungkin pada debu di langit-langit. "Jadi ini yang namanya *upgrade* kesadaran? Atau mungkin efek samping makan mi instan rasa rendang tiga malam berturut-turut?" Ia memutuskan untuk menyebut ruang mental baru ini "Inventori Pribadi Budi" – nama yang terdengar cukup resmi, seolah-olah itu adalah fitur standar dalam paket kehidupan manusia modern, seperti kemampuan mengeluh tentang cuaca atau berpura-pura mengerti seni kontemporer. Ia menghabiskan satu jam berikutnya mencoba memasukkan berbagai benda ke inventorinya: sisir plastik (berhasil), kaus kaki sebelah (berhasil), sepotong roti tawar yang belum dipanggang (berhasil, meski terasa agak lembek secara mental), dan tagihan listrik (gagal total, tampaknya inventorinya memiliki selera yang baik atau setidaknya batasan kapasitas untuk hal-hal depresif).
+
+## Munculnya Artefak Pengukur Suhu Berperasaan
+
+Hari itu berjalan dengan tingkat keanehan yang stabil sampai Budi memutuskan untuk membereskan laci meja warisan kakek buyutnya, sebuah perabot kayu jati kokoh yang menyimpan lebih banyak misteri daripada penjelasan pajak penghasilan. Di antara koleksi perangko bergambar pemimpin negara yang sudah lama terlupakan dan kancing baju yang kehilangan pasangannya, Budi menemukan sebuah termometer. Tapi ini bukan termometer biasa yang terbuat dari kaca rapuh dan merkuri berbahaya. Benda ini terbuat dari logam keperakan yang tidak dikenal, dengan tabung berisi cairan hijau zamrud yang berdenyut lembut. Skalanya tidak menunjukkan angka Celcius atau Fahrenheit, melainkan serangkaian simbol aneh yang tampak seperti campuran hieroglif Mesir dan coretan anak TK. Ada simbol yang mirip kucing tidur, awan marah, secangkir teh mengepul, dan sesuatu yang samar-samar menyerupai topi fedora.
+
+Karena merasa ruangan agak gerah (atau mungkin hanya sugesti setelah menemukan benda aneh), Budi mencoba menggunakan termometer itu. Ia mengguncangnya sedikit, seperti yang biasa orang lakukan pada termometer kuno, berharap cairan hijau itu akan bergerak. Alih-alih bergerak, termometer itu bergetar pelan dan mengeluarkan suara dengungan rendah, seperti dengkuran kucing yang sangat puas. Setelah beberapa saat, cairan hijau itu berhenti berdenyut dan menetap di sebelah simbol yang paling membingungkan: gambar tujuh belas titik kecil yang disusun membentuk pola spiral. Budi menerjemahkannya dalam hati sebagai "Tujuh Belas Kucing Menguap Serentak". Jelas, ini tidak membantu sama sekali dalam menentukan apakah ia perlu menyalakan kipas angin atau tidak.
+
+Merasa frustrasi dan sedikit terhibur, Budi mencoba memasukkan termometer itu ke dalam Inventori Pribadinya. Ia berkonsentrasi, membayangkan warna ungu dan bau hujan. Tidak terjadi apa-apa. Termometer itu tetap kokoh di tangannya, bahkan terasa sedikit lebih berat, seolah-olah menolak dengan sopan. "Baiklah," kata Budi pada termometer itu. "Tidak perlu bersikap defensif begitu."
+
+## Teori Konspirasi Tetangga dan Kekacauan Inventori
+
+Ketukan di pintu menginterupsi eksperimen Budi. Itu Bu Puspita, tetangga sebelah yang memiliki kemampuan luar biasa untuk muncul tepat di saat-saat paling tidak tepat dan membawa teori konspirasi terbaru. Hari ini, ia datang untuk meminjam gula (lagi) dan matanya langsung tertuju pada termometer di tangan Budi.
+
+"Astaga, Budi! Apa itu?" tanyanya, matanya melebar. "Jangan bilang itu salah satu alat pelacak dari Perusahaan Selai Kacang Global? Saya dengar mereka sekarang memantau suhu tubuh individu untuk menentukan preferensi rasa selai! Ini semua bagian dari rencana mereka untuk menguasai pasar sarapan dunia!"
+
+Budi, yang sudah terbiasa dengan ledakan paranoia Bu Puspita, hanya menghela napas. "Ini cuma termometer tua, Bu. Warisan."
+
+"Warisan?" Bu Puspita mendekat, mengamati simbol-simbol aneh itu. "Ini bukan warisan biasa, Budi! Ini teknologi alien! Lihat simbol-simbol ini? Jelas ini peta bintang menuju galaksi asal mereka! Dan cairan hijau itu? Pasti sumber energi mereka! Mereka sedang mengukur tingkat kepanikan kita terhadap kenaikan harga bawang!"
+
+Budi berhasil mengusir Bu Puspita dengan sebungkus gula dan janji samar untuk "lebih waspada terhadap konspirasi selai kacang". Namun, interaksi itu membuatnya berpikir. Mungkinkah termometer ini lebih dari sekadar alat ukur suhu yang eksentrik?
+
+Kecurigaannya terbukti beralasan ketika ia mencoba mengambil kembali barang-barang dari inventorinya. Roti tawar yang tadi ia masukkan sekarang terasa hangat dan renyah, seolah baru keluar dari pemanggang roti paling canggih di alam semesta. Sisir plastiknya, ketika ditarik keluar, memainkan melodi singkat lagu "Kopi Dangdut" sebelum kembali normal. Kaus kaki sebelahnya terasa selembut sutra murni. Sesuatu yang aneh sedang terjadi, dan Budi punya firasat kuat bahwa termometer berperasaan itu adalah biang keladinya.
+
+## Eksperimen Lanjutan yang Semakin Tidak Masuk Akal
+
+Budi memutuskan untuk melakukan eksperimen terkontrol, sesuatu yang belum pernah ia lakukan sejak tugas IPA kelas enam tentang perkecambahan kacang hijau. Ia meletakkan termometer di atas meja. Cairan hijau itu sekarang menunjukkan simbol awan marah. Budi mencoba memasukkan kembali kunci motornya ke inventori. *Plop*. Lalu ia mengeluarkannya lagi. *Plop*. Kunci motornya kini berbentuk seperti angsa kecil yang terbuat dari logam. Sangat artistik, tapi sama sekali tidak berguna untuk menyalakan motor.
+
+Panik, Budi mengambil termometer itu dan, entah kenapa, mulai mengipasinya pelan-pelan. Cairan hijau itu perlahan bergerak ke simbol secangkir teh mengepul. Ia mencoba lagi dengan kunci berbentuk angsa. *Plop*. Masuk. *Plop*. Keluar. Kuncinya kembali ke bentuk semula, meskipun sekarang sedikit berbau melati.
+
+"Aha!" seru Budi, merasa seperti ilmuwan gila yang baru saja menemukan rahasia alam semesta (atau setidaknya rahasia inventorinya sendiri). "Jadi, kau ini bukan pengukur suhu, ya? Kau semacam... pengendali suasana hati untuk barang-barang di kepalaku!" Ia menatap termometer itu. "Simbol 'Tujuh Belas Kucing Menguap Serentak' itu pasti artinya 'barang-barangmu akan jadi sedikit aneh dan membingungkan secara acak'. Dan 'awan marah' artinya 'barangmu akan berubah bentuk jadi tidak berguna tapi mungkin lucu'. Dan 'secangkir teh mengepul' adalah... 'kembali normal dengan sedikit aroma bunga'?" Ini adalah logika paling absurd yang pernah ia rumuskan, tapi entah mengapa terasa benar.
+
+## Operasi Penyelamatan Kunci Rumah dan Teh Hangat untuk Termometer
+
+Masalah sebenarnya muncul sore itu ketika Budi menyadari kunci rumahnya tidak ada di saku celananya. Dengan perasaan ngeri, ia ingat telah 'menyimpannya' di inventori tadi pagi untuk menguji kapasitasnya. Sekarang, ia terkunci di luar rumahnya sendiri (secara teknis, ia masih di dalam, tapi ia tahu ia akan perlu keluar nanti, dan kemudian tidak bisa masuk lagi). Ia harus mengambil kunci itu kembali sebelum petaka terjadi (petaka dalam kasus ini adalah harus menginap di teras atau mengganggu Bu Puspita lagi).
+
+Ia memeriksa termometer. Cairan hijau itu berada di dekat simbol topi fedora. Budi tidak tahu apa artinya itu, tapi ia tidak mau mengambil risiko kunci rumahnya berubah menjadi topi atau aksesori mode lainnya. Ia perlu mengembalikannya ke 'secangkir teh mengepul'.
+
+Ia mencoba segala cara: menyanyikan lagu "Naik Kereta Api", membacakan puisi Chairil Anwar, bahkan mencoba memberinya sedikit tepukan menenangkan. Termometer itu tetap membandel di dekat topi fedora. Putus asa, Budi teringat bagaimana kakeknya dulu selalu minum teh hangat di sore hari sambil memegang benda-benda kesayangannya. Ia menyeduh secangkir teh melati, lalu dengan hati-hati mendekatkan termometer ke uap hangatnya. Ajaib! Cairan hijau itu perlahan bergeser, melewati simbol kucing tidur, dan akhirnya berhenti tepat di simbol secangkir teh mengepul.
+
+Dengan napas tertahan, Budi berkonsentrasi pada kunci rumahnya di inventori, membayangkan warna kuning cerah dan bau roti panggang. *Plop*. Kunci itu muncul di tangannya, utuh, normal, meskipun sedikit berbau melati, sama seperti kunci motornya tadi. Sukses!
+
+Budi menatap termometer itu dengan campuran rasa hormat dan lelah. Ia memutuskan bahwa benda ini terlalu merepotkan untuk digunakan sehari-hari. Dengan hati-hati, ia membungkus termometer itu dengan kain lap bersih dan menyimpannya di dalam teko keramik tua yang sudah tidak terpakai, tempat yang ia anggap cukup aman dan membosankan sehingga tidak akan memicu perubahan realitas inventori lagi. Inventori Pribadi Budi masih ada, samar-samar ia bisa merasakan kehangatan roti panggang mental di benaknya, tapi ia bertekad untuk mengabaikannya sebisa mungkin. Mungkin suatu hari nanti ia akan menggunakannya untuk menyimpan barang belanjaan, tapi untuk saat ini, biarlah tetap menjadi ruang kosong yang sedikit berbau ungu dan hujan. Setidaknya, sampai ia kehabisan gula lagi dan harus berhadapan dengan Bu Puspita dan teori konspirasi terbarunya.
+
+---
+**Illustration:** "A slightly panicked man (Budi) holding a bizarre, ornate metal thermometer with glowing green liquid and strange symbols (cat, cloud, teacup, fedora). In the background, ghostly outlines of everyday objects (toast, comb, sock) float around his head inside a faint purple aura representing his mental inventory. One floating key is absurdly shaped like a small metal goose. The overall style should be whimsical, slightly cluttered, and humorously chaotic, in a quirky cartoonish manner."

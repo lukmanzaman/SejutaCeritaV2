@@ -1,0 +1,60 @@
+# Ancaman Laten di Ruang Tamu
+
+## Bagian Pertama: Di Mana Niat Baik Bertemu Perangkat Meragukan
+
+Budi Santoso, seorang pria yang kesehariannya dihabiskan untuk memastikan margin kolom di spreadsheet kantornya sejajar sempurna, tiba-tiba terserang ambisi yang sama sekali tidak sejalan dengan profil risiko psikologisnya: menjadi bugar. Keputusan ini tidak datang dari pencerahan spiritual atau anjuran dokter, melainkan dari paparan berulang terhadap sebuah iklan *infomercial* pada pukul 2 pagi yang menampilkan pria berotot berkilauan mengangkat sesuatu yang tampak seperti gabungan antara alat pemanggang roti dan mesin cuci mini, sambil tersenyum seolah baru saja memecahkan teka-teki alam semesta.
+
+Masalahnya, Budi adalah individu yang jantungnya bisa berdebar lebih kencang karena suara pintu kulkas menutup terlalu keras atau bayangan gorden yang tertiup angin malam. Konsep "kejutan" baginya bukanlah sesuatu yang menyenangkan seperti pesta ulang tahun dadakan, melainkan prekursor serangan panik ringan hingga menengah. Menggabungkan entitas penakut ini dengan aktivitas fisik yang intens, apalagi menggunakan peralatan bekas yang sejarahnya tidak jelas, adalah resep untuk sesuatu yang... menarik, setidaknya dari sudut pandang narator yang aman di luar cerita.
+
+Dengan anggaran yang lebih mirip anggaran belanja mingguan daripada investasi kebugaran, Budi menelusuri lorong-lorong gelap iklan baris daring. Matanya menangkap sebuah tawaran yang mencurigakan: "Satu Set Alat Olahraga Lengkap! Dijamin Membuat Jantung Anda Berdebar! Harga Sahabat (Jika Sahabat Anda Tidak Terlalu Peduli Kualitas)." Deskripsi ini seharusnya menjadi bendera merah raksasa yang dikibarkan oleh pasukan marching band, tetapi bagi Budi, frasa "Membuat Jantung Anda Berdebar" terdengar seperti janji efektivitas kardio, bukan peringatan terselubung.
+
+Jadilah, pada suatu Sabtu pagi yang mendung (seolah alam pun ragu dengan keputusan ini), sebuah mobil pick-up tua yang mengeluarkan suara batuk kronis berhenti di depan rumah Budi. Seorang pria berperawakan kurus dengan kumis yang arah tumbuhnya tampak independen satu sama lain, menurunkan serangkaian alat yang terlihat seperti baru saja selamat dari perang saudara antar perabot rumah tangga. Ada *treadmill* dengan panel kontrol yang beberapa tombolnya hilang dan digantikan selotip, sepasang *dumbbell* plastik berwarna pudar yang isinya berbunyi seperti pasir pantai curian, dan sebuah *bench press* yang besinya memiliki bercak-bercak karat artistik yang mungkin, atau mungkin tidak, tetanus-inklusif.
+
+"Namanya Pak Kumis," kata pria itu, menunjuk dirinya sendiri seolah namanya adalah sebuah pencapaian. "Alat-alat ini punya 'jiwa', Mas. Dulu punya atlet angkat besi yang pensiun karena... yah, alasan pribadi." Pak Kumis tertawa kecil, suara tawanya mirip kerikil yang diguncang dalam kaleng kosong. Budi, terlalu sibuk membayangkan skenario terburuk ("alasan pribadi" itu pasti karena alatnya memberontak), hanya mengangguk dan membayar dengan uang yang disimpannya untuk membeli ensiklopedia reptil edisi terbaru.
+
+## Bagian Kedua: Sesi Latihan yang Memacu Adrenalin (Dengan Cara yang Salah)
+
+Setelah Pak Kumis dan pick-up batuknya menghilang di ujung jalan, Budi menatap medan pertempuran barunya: ruang tamu yang kini dijejali besi tua dan plastik pudar. Dia memutuskan untuk memulai dengan yang tampak paling modern (relatif): *treadmill*. Dengan hati-hati, dia menekan tombol 'Start' yang ditutupi selotip. Mesin itu mengerang, bergetar sejenak seperti mesin diesel tua yang enggan bangun pagi, lalu sabuknya mulai bergerak dengan kecepatan siput mabuk.
+
+Budi naik, berpegangan erat pada gagang samping seolah sedang menaiki banteng rodeo. Dia meningkatkan kecepatan sedikit. Mesin mengerang lebih keras. Dia memberanikan diri menaikkan kecepatan lagi, membayangkan dirinya berlari gagah seperti di iklan. Tepat saat angka di layar (yang sebagian pikselnya mati) menunjukkan 5 km/jam, terdengar suara ledakan memekakkan telinga dari luar jendela. "DUARRR!"
+
+Budi melompat setinggi lutut, kehilangan keseimbangan, dan nyaris terguling dari sabuk berjalan jika tidak refleks mencengkeram gagang dengan kekuatan orang yang melihat hantu penagih utang. Jantungnya berdegup kencang, napasnya tersengal. Dia menatap *treadmill* dengan pandangan penuh tuduh. "Kau!" desisnya. "Kau melakukannya, kan?" *Treadmill* itu hanya terus berputar dengan monoton, seolah berkata, "Aku hanya alat, Bung. Masalahmu ada di luar sana, atau mungkin di kepalamu." Tentu saja, itu hanya suara knalpot motor modifikasi milik remaja tetangga sebelah yang merasa desibel adalah mata uang sosial. Tapi bagi Budi, *treadmill* itu kini resmi masuk daftar hitam sebagai tersangka utama teror domestik.
+
+Hari berikutnya, Budi memutuskan mencoba *dumbbell*. Dia mengambil sepasang beban plastik berisi pasir itu, merasa sedikit lebih percaya diri karena benda ini tidak memiliki komponen elektronik yang bisa meledak (sejauh yang dia tahu). Dia berdiri di tengah ruangan, mengambil napas dalam-dalam, dan mulai melakukan *bicep curl*. Satu, dua, tiga... Tepat saat lengannya menekuk untuk repetisi keempat, sesuatu berwarna coklat kehijauan jatuh dari langit-langit dengan kecepatan mengejutkan, mendarat dengan bunyi 'plok' lembut tepat di ujung sepatunya.
+
+Seekor cicak. Cicak yang tampak sama terkejutnya dengan Budi.
+
+Reaksi Budi tidak proporsional. Dia menjerit melengking – nada yang biasanya hanya bisa dicapai oleh penyanyi opera atau korban film horor kelas B – dan tanpa sadar melemparkan *dumbbell* di tangannya ke udara. Beban plastik itu melayang sejenak sebelum mendarat dengan aman di atas sofa empuk, mengeluarkan sedikit pasir dari retakan kecilnya. Budi, sementara itu, sudah mundur ke sudut ruangan, menunjuk-nunjuk cicak dan *dumbbell* secara bergantian. "Konspirasi!" pekiknya. "Mereka bekerja sama! Cicak itu pasti agen rahasia yang dikirim oleh *dumbbell*!" Cicak itu, mungkin merasa situasi sudah terlalu aneh bahkan untuk standar reptil, segera ngacir ke balik lemari.
+
+## Bagian Ketiga: Investigasi Paranormal terhadap Peralatan Kebugaran
+
+Setelah dua insiden yang menurutnya adalah percobaan pembunuhan berencana oleh alat olahraga, Budi menyimpulkan bahwa ada kekuatan jahat yang bersemayam di dalam perangkat-perangkat bekas itu. Fokus utamanya kini tertuju pada *bench press*, yang paling tua, paling berkarat, dan paling memancarkan aura "aku-pernah-melihat-hal-hal-yang-tidak-ingin-kau-tahu".
+
+Budi mendekati *bench press* itu bukan untuk berlatih, tapi untuk melakukan investigasi. Dia berjalan berjinjit, seolah takut membangunkan monster besi yang sedang tidur. Dia mengitarinya tiga kali searah jarum jam, lalu tiga kali berlawanan arah, sebuah ritual yang dia baca di forum daring tentang "Mengusir Energi Negatif dari Barang Antik Pembawa Sial". Tidak terjadi apa-apa.
+
+Dia memberanikan diri menyentuh besinya yang dingin. Rasanya hanya seperti... besi dingin berkarat. Tidak ada sengatan listrik mistis, tidak ada bisikan gaib. Mungkin dia salah? Mungkin hanya paranoia? Tepat saat secercah rasionalitas mulai menyinari benaknya yang berkabut ketakutan, tiba-tiba terdengar bunyi 'KREEEEEK!' yang keras dari arah lain ruangan.
+
+Pintu lemari pakaian tua di sudut ruangan terbuka dengan sendirinya, seolah didorong oleh tangan tak terlihat. Dari dalamnya, setumpuk majalah mode usang dari dekade lalu meluncur keluar dan jatuh berantakan di lantai dengan bunyi 'BRUK!' yang dramatis.
+
+Itu sudah cukup bagi Budi. Dia melesat keluar ruangan lebih cepat dari pelari sprint Olimpiade, membanting pintu di belakangnya. "Dia menyerang!" teriaknya pada dinding koridor. "Bench press itu menggunakan telekinesis untuk membuka lemari! Ini perang!" Kenyataannya, engsel lemari itu memang sudah longgar selama berbulan-bulan dan getaran samar dari langkah Budi yang berjinjit sudah cukup untuk membuatnya terbuka. Tapi penjelasan logis seperti itu tidak punya tempat dalam narasi horor pribadi Budi.
+
+Yakin bahwa dia sedang berhadapan dengan entitas jahat yang bersembunyi di balik kedok alat olahraga, Budi memutuskan untuk mengambil tindakan defensif. Dia menutupi *treadmill* dengan sprei bergambar kartun bebek (satu-satunya sprei bersih yang tersisa), menyiram *dumbbell* dengan air yang telah ia "berkati" dengan membacakan resep sup ayam dari buku masak ibunya (dia merasa itu cukup menenangkan), dan yang paling penting, dia membungkus *bench press* dengan kain batik motif parang rusak milik kakeknya, yang konon memiliki kekuatan tolak bala (atau setidaknya membuat pencuri berpikir dua kali).
+
+## Konklusi yang Mengejutkan (Tapi Sebenarnya Tidak Terlalu)
+
+Selama beberapa hari, rumah Budi menjadi zona demiliterisasi antara manusia dan mesin kebugaran. Dia menghindari ruang tamu sebisa mungkin, dan jika terpaksa melintas, dia akan melakukannya dengan kecepatan tinggi sambil menggumamkan doa-doa perlindungan yang campur aduk antara ayat suci dan lirik lagu pop lawas. Dia memang menjadi lebih kurus, tapi bukan karena olahraga, melainkan karena stres kronis dan diet berbasis kecemasan.
+
+Puncak dari drama absurd ini terjadi pada suatu malam saat hujan deras. Budi sedang meringkuk di kamarnya, mencoba menenangkan diri dengan menonton dokumenter tentang kehidupan plankton (sesuatu yang dia anggap cukup aman dan tidak mungkin melakukan *jump scare*), ketika tiba-tiba terdengar bunyi 'NGIIING... PREPET... NGOK!' yang aneh dan berulang dari arah ruang tamu.
+
+Bunyi itu tidak keras, tapi cukup menusuk dan tidak teratur untuk membuat bulu kuduk Budi berdiri. *Mereka berkomunikasi!* pikirnya panik. *Alat-alat itu sedang merencanakan serangan terakhir!*
+
+Dengan keberanian yang dipicu oleh keputusasaan murni, Budi meraih senjata terdekat – sebuah payung lipat – dan mengendap-endap menuju sumber suara. Dia membuka pintu ruang tamu perlahan, siap menghadapi pemandangan mengerikan: *treadmill* yang berjalan sendiri, *dumbbell* yang melayang, atau *bench press* yang sedang menulis manifesto ancaman di dinding dengan karatnya.
+
+Namun, yang dia temukan jauh lebih... biasa. Bunyi 'NGIIING... PREPET... NGOK!' itu berasal dari bel pintu rumahnya. Bel tua yang memang sudah setengah rusak itu ternyata sangat sensitif terhadap getaran. Setiap kali ada getaran cukup kuat – seperti motor lewat dengan knalpot berisik, cicak jatuh, lemari reyot terbuka, atau bahkan langkah kaki Budi yang panik – sirkuitnya yang aus akan terpicu secara acak, menghasilkan bunyi aneh tersebut. Alat-alat olahraga itu tidak pernah menjadi ancaman; mereka hanyalah korban keadaan, sama seperti Budi.
+
+Budi berdiri terpaku di ambang pintu ruang tamu, payung lipat masih teracung. Dia menatap bel pintu, lalu ke alat-alat olahraga yang kini tampak menyedihkan terbungkus sprei bebek dan batik parang. Perlahan, dia menurunkan payungnya. Ada keheningan yang panjang, hanya dipecah oleh suara hujan di luar dan bunyi 'NGIIING... PREPET... NGOK!' sesekali dari bel pintu yang terus berulah.
+
+Keesokan paginya, Budi mencabut baterai bel pintu. Lalu, dia memasang iklan baris baru: "Dijual Cepat: Alat Olahraga Berenergi Tinggi. Kondisi: Penuh Karakter. Pernah dimiliki oleh individu dengan imajinasi aktif. Bonus: Kain batik antik (mungkin bertuah, mungkin tidak). Harga Nego Sampai Jadi (asal cepat diambil)." Dia memutuskan bahwa satu-satunya latihan kardio yang dia butuhkan adalah lari dari tagihan kartu kredit dan kenyataan pahit kehidupan sehari-hari. Itu sudah cukup membuat jantungnya berdebar.
+
+---
+**Illustration:** "A comical scene in a living room cluttered with old, slightly menacing-looking exercise equipment (a treadmill covered in a duck-patterned sheet, dumbbells looking suspiciously sandy, a rusty bench press wrapped in batik cloth). In the foreground, a man (Budi) with wide, panicked eyes is leaping dramatically away from a tiny, innocent-looking cicak that has just fallen near his foot. His pose is exaggeratedly fearful, like a cartoon character who just saw a ghost. In the background, visible through a window, a teenager on a ridiculously loud motorcycle zooms past, oblivious."

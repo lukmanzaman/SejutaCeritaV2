@@ -1,0 +1,74 @@
+# Saga Bingkai Berkilau di Kota Gemetar
+
+Di Kota Gemetar, ibu kota Republik Absurdistan yang selalu sedikit bergetar karena alasan geologis yang tidak pernah ingin diselidiki siapa pun, foto pejabat di dinding bukanlah sekadar hiasan. Ia adalah pernyataan, barometer kekuasaan, dan seringkali, sumber perselisihan antarlembaga yang lebih sengit daripada debat anggaran tahunan. Kisah ini bermula ketika dua kementerian memutuskan bahwa ukuran piksel dan kilau pernis bingkai adalah medan perang baru yang paling mendesak.
+
+## Bab I: Krisis Ukuran dan Senyum Menteri
+
+Semua berawal di koridor lantai tujuh Gedung Menjulang Ragu-Ragu, markas besar beberapa kementerian penting. Kementerian Perlistrikan dan Perabotan Rumah Tangga (Kemenlisprabot), dipimpin oleh Bapak Agung Wicaksono Perwira yang terobsesi dengan watt dan voltase senyuman, baru saja memasang foto resmi terbaru beliau. Foto itu tidak hanya lebih besar—secara fraksional, hanya 0,7 sentimeter lebih lebar dan 0.5 sentimeter lebih tinggi dari standar tak tertulis—tetapi juga menampilkan Bapak Agung dengan senyum yang menurut para ahli semiotika internal kementerian, memiliki kadar ketulusan 73.5%, melampaui rekor sebelumnya sebesar 0.2%. Yang lebih penting, pencahayaannya sempurna, menonjolkan kilau alami (dan sedikit bantuan minyak rambut merek "Kilau Abadi") di kepala beliau, seolah-olah beliau sendiri adalah sumber cahaya independen.
+
+Pemasangan foto ini, yang dilakukan pada pukul 03:17 dini hari oleh tim khusus berseragam biru langit dengan sepatu bersol karet agar tidak menimbulkan suara decitan yang mengganggu, langsung memicu respons dari lantai sembilan. Di sana, Kementerian Pertanian dan Gulma Hias (KementanGuHi), di bawah arahan Ibu Ratna Paramita Jelita—seorang wanita yang percaya bahwa peradaban dimulai dan akan berakhir dengan apresiasi terhadap gulma langka—merasa tersinggung secara estetika dan politis.
+
+"Tidak bisa diterima!" seru Ibu Ratna saat melihat foto baru Pak Agung dalam laporan intelijen pagi harinya (yang entah bagaimana selalu menyertakan foto-foto terbaru dari dinding kementerian lain). "Lihat! Tidak ada representasi flora sama sekali! Dan senyumnya? Terlalu... terang. Seperti lampu sorot stadion yang diarahkan ke sebiji kacang polong."
+
+Asisten pribadi Ibu Ratna, seorang pria muda bernama Dodo Pangaribuan yang selalu membawa kaca pembesar dan buku ensiklopedia gulma saku, mengangguk setuju. "Benar, Bu Menteri. Analisis awal kami menunjukkan ketiadaan total unsur *Cyperus rotundus var. ornamentalis* atau bahkan sekadar *Imperata cylindrica 'Rubra'* yang paling umum sekalipun. Ini penghinaan terhadap biodiversitas!"
+
+Ibu Ratna mengetukkan jarinya di atas meja mahoni yang diukir dengan motif daun talas liar. "Dodo, panggil Pak Suryo Kliwon. Kita perlu foto baru. Lebih besar? Tidak, itu terlalu kentara. Lebih... *bermakna*. Pastikan ada kuntum *Mimosa pudica florescentia nocturna* di latar belakang. Dan senyum saya? Cukup 72%, tapi dengan kedalaman filosofis yang menyiratkan pemahaman tentang siklus karbon."
+
+## Bab II: Pak Suryo Kliwon dan Lensa Anti-Buram Ajaib
+
+Pak Suryo Kliwon adalah fotografer semi-resmi Istana Gemetar dan Gedung Menjulang Ragu-Ragu. Ia dikenal bukan hanya karena kemampuannya menangkap 'aura birokrasi' subjeknya, tetapi juga karena metode kerjanya yang eksentrik. Ia sering meminta kliennya berpose sambil memegang benda-benda aneh (seperti teko keramik berisi air rendaman batu akik atau seikat kunci pas berukuran ganjil) untuk 'menyeimbangkan energi metafisik dalam frame'. Studionya dipenuhi aroma kamper dan suara musik gamelan yang diputar mundur dengan kecepatan 0.75x.
+
+Ketika dipanggil oleh KementanGuHi, Pak Suryo datang membawa tas kamera yang terbuat dari kulit imitasi ular sanca batik dan sebuah botol kecil berisi cairan bening berlabel "Pembersih Lensa Anti-Buram Superlatif – Jangan Terkena Kulit atau Kenangan Masa Lalu". Cairan ini adalah penemuan terbarunya, diklaim mampu membuat lensa menangkap detail yang bahkan tidak terlihat oleh mata manusia biasa, sekaligus menghilangkan segala bentuk keburaman, baik fisik maupun konseptual.
+
+Sesi foto Ibu Ratna berlangsung selama enam jam. Pak Suryo meminta Ibu Menteri menatap intens pada pot berisi *Amorphophallus titanum* mini sambil membisikkan tiga kata sifat acak setiap tujuh menit. Tentu saja, kuntum *Mimosa pudica florescentia nocturna* yang sulit didapat itu diletakkan secara strategis di sudut kanan bawah, sedikit kabur namun jelas bagi mata yang terlatih dalam apresiasi gulma hias. Sebelum memotret, Pak Suryo dengan hati-hati membersihkan lensanya menggunakan cairan Anti-Buram Superlatif.
+
+Hasilnya spektakuler. Foto baru Ibu Ratna, meskipun ukurannya sama persis dengan standar lama, memancarkan aura ketenangan agraris yang subtil namun kuat. Senyum 72% dengan kedalaman filosofis itu tercapai sempurna. Dan yang terpenting, kuntum Mimosa itu tampak hidup, seolah-olah akan menutup daunnya jika ada yang mencoba menyentuh foto. Foto ini dipasang di dinding KementanGuHi pada pukul 03:18 dini hari, tepat 24 jam setelah foto Kemenlisprabot.
+
+## Bab III: Eskalasi Bingkai dan Perang Pernis
+
+Reaksi dari Kemenlisprabot bisa ditebak. Bapak Agung Wicaksono Perwira merasa terhina oleh kehadiran gulma—meskipun ornamental—dalam foto resmi rivalnya. "Ini sabotase visual!" geramnya dalam rapat darurat yang diadakan di ruang penyimpanan bola lampu bekas. "Dia pikir ini kontes kebun raya? Kita ini kementerian yang mengurusi masa depan energi bangsa, bukan tempat penitipan tanaman liar!"
+
+Kali ini, fokus serangan balik bergeser ke bingkai. Jika KementanGuHi bermain dengan konten subtil, Kemenlisprabot akan membalas dengan kemewahan material yang tak terbantahkan. Mereka menugaskan pengrajin terbaik dari Desa Ukir Menangis untuk membuat bingkai baru dari kayu Jati Merengek—kayu legendaris yang konon hanya tumbuh di lereng gunung berapi semi-aktif dan mengeluarkan suara rengekan lirih saat dipotong. Bingkai itu tidak hanya diukir dengan motif kabel listrik dan stop kontak artistik, tetapi juga dilapisi pernis tujuh lapis yang formulanya dirahasiakan, menghasilkan kilau yang bisa memantulkan cahaya bulan purnama sekalipun.
+
+Foto Bapak Agung (dengan pencahayaan yang sedikit ditingkatkan lagi) kini tergantung megah dalam bingkai Jati Merengek. Kilauannya begitu hebat sehingga pegawai yang lewat harus mengenakan kacamata hitam standar Kemenlisprabot (faktor proteksi UV 400, anti-silau tegangan tinggi).
+
+Tentu saja, KementanGuHi tidak tinggal diam. Ibu Ratna, setelah berkonsultasi dengan ahli feng shui tanaman rambat, memutuskan untuk menggunakan bingkai yang terbuat dari Bambu Berbisik Sintetis—material baru hasil riset Pusat Penelitian Polimer Pertanian—yang diklaim bisa menyerap energi negatif dan mengeluarkan aroma embun pagi palsu setiap jam 6 pagi. Bingkai ini dicat dengan warna hijau lumut metalik yang berubah-ubah tergantung suhu ruangan dan mood kolektif pegawai di lantai sembilan.
+
+Perang foto kini memasuki fase baru: perang bingkai. Masing-masing kementerian terus menerus mengganti bingkai foto menteri mereka, setiap kali dengan material yang lebih aneh, ukiran yang lebih rumit, atau lapisan pernis dengan nama-nama bombastis seperti "Kilau Nebula Padi" atau "Sentuhan Akhir Elektron Bebas".
+
+Di tengah persaingan ini, Pak Suryo Kliwon terus menjadi fotografer pilihan kedua belah pihak, secara diam-diam menikmati peningkatan pendapatannya. Dan ia terus menggunakan Pembersih Lensa Anti-Buram Superlatifnya.
+
+## Bab IV: Efek Samping yang Tidak Terduga
+
+Sementara para petinggi sibuk dengan bingkai dan pernis, sesuatu yang aneh mulai terjadi pada foto-foto itu sendiri. Dimulai dari foto Bapak Agung Wicaksono Perwira. Suatu Senin pagi, Pak Bejo Slamet Raharjo, Kepala Bagian Tata Usaha Kemenlisprabot yang selalu cermat, merasa ada yang ganjil. Senyum 73.5% Bapak Agung tampak... sedikit miring? Hampir seperti seringai tipis. Pak Bejo mengucek matanya, berpikir mungkin itu efek pantulan dari bingkai Jati Merengek yang terlalu berkilau.
+
+Namun, keesokan harinya, seringai itu tampak lebih jelas. Dan pada hari Rabu, salah satu mata Bapak Agung di foto tampak sedikit berkedip saat Pak Bejo lewat. Pak Bejo memutuskan untuk tidak melaporkannya, khawatir dianggap stres atau kurang minum kopi tubruk pagi.
+
+Di lantai sembilan, hal serupa terjadi pada foto Ibu Ratna Paramita Jelita. Kuntum *Mimosa pudica florescentia nocturna* di sudut foto itu mulai tampak layu pada hari-hari ketika anggaran KementanGuHi dibahas di DPR, dan tampak segar kembali ketika ada berita tentang penemuan spesies gulma baru. Senyum 72% Ibu Ratna juga mulai berfluktuasi; kadang terlihat lebih cerah (sekitar 75%) saat ada kiriman pupuk organik berkualitas tinggi, kadang merosot hingga 68% saat ada laporan serangan hama belalang di provinsi tetangga.
+
+Para pegawai di kedua kementerian mulai berbisik-bisik. Ada yang bilang itu karena tekanan pekerjaan, ada yang menyalahkan kualitas udara Gedung Menjulang Ragu-Ragu, ada pula yang menduga ini adalah bentuk baru komunikasi non-verbal antar-kementerian yang terlalu canggih untuk mereka pahami.
+
+Hanya Pak Suryo Kliwon yang mungkin punya petunjuk. Cairan Pembersih Lensa Anti-Buram Superlatif itu, ternyata, tidak hanya menghilangkan keburaman fisik dan konseptual, tetapi juga entah bagaimana mengikis batas antara representasi dan realitas. Lensa yang dibersihkan dengan cairan itu menangkap bukan hanya citra fisik, tetapi juga 'potensi emosional laten' subjeknya, yang kemudian termanifestasi secara bertahap pada medium foto. Peringatan "Jangan Terkena Kenangan Masa Lalu" di botol itu ternyata bukan sekadar gimmick pemasaran.
+
+## Bab V: Duel Tatapan dan Resolusi Absurd
+
+Persaingan mencapai puncaknya ketika kedua kementerian secara bersamaan memutuskan untuk memasang versi terbaru foto menteri mereka—kali ini dengan teknologi *lenticular printing* sederhana yang memungkinkan foto menampilkan dua ekspresi berbeda tergantung sudut pandang. Kemenlisprabot memilih antara senyum standar dan tatapan "serius memikirkan jaringan listrik nasional". KementanGuHi memilih antara senyum agraris dan ekspresi "khawatir tentang perubahan iklim dan dampaknya pada gulma".
+
+Masalah muncul ketika kedua foto baru itu dipasang pada hari yang sama. Karena efek samping cairan Pak Suryo yang semakin kuat, ditambah teknologi lenticular, foto-foto itu menjadi lebih... hidup. Foto Bapak Agung tidak hanya berganti antara senyum dan serius, tetapi kadang menampilkan ekspresi bingung, atau bahkan sedikit kesal ketika ada pemadaman listrik di kantin gedung. Foto Ibu Ratna kadang terlihat sedang bergumam tentang resep pestisida organik atau melirik curiga ke arah foto Bapak Agung di lantai tujuh (meskipun secara fisik tidak mungkin terlihat).
+
+Situasi menjadi tak terkendali ketika foto Bapak Agung mulai mengeluarkan suara dengungan listrik statis halus setiap kali foto Ibu Ratna menampilkan ekspresi paling optimis tentang panen raya gulma. Sebaliknya, foto Ibu Ratna mulai memancarkan aroma kompos samar setiap kali foto Bapak Agung menampilkan tatapan paling serius tentang efisiensi energi.
+
+Ini memicu apa yang kemudian dikenal sebagai "Insiden Tatapan Silang Antar Lantai". Selama seminggu penuh, kedua foto seolah terlibat dalam duel tatapan non-fisik. Pegawai di kedua lantai melaporkan perasaan tegang yang aneh di koridor dekat foto. Beberapa bahkan mengklaim melihat percikan api imajiner (di lantai tujuh) dan sulur-sulur tanaman halus tak terlihat (di lantai sembilan) bertemu di tengah-tengah gedung.
+
+Akhirnya, Presiden Republik Absurdistan, Bapak Jokowidadi (yang fotonya sendiri di Istana Gemetar konon kadang terlihat sedang menyesap kopi atau membetulkan letak blangkonnya), turun tangan. Setelah rapat kabinet terbatas yang berlangsung selama 15 menit dan diisi głównie dengan keheningan canggung serta suara kunyahan keripik singkong dari Menteri Keuangan, sebuah dekrit dikeluarkan.
+
+Dekrit Presiden Nomor 007/ABSURD/XI menetapkan "Standar Nasional Foto Pejabat dan Bingkainya". Isinya, antara lain:
+1. Ukuran foto harus standar, yaitu 40x60 cm, tidak kurang tidak lebih, kecuali pada hari Selasa Kliwon dimana toleransi 0.1 cm diperbolehkan.
+2. Senyum pejabat harus berada di kisaran 70-75%, diverifikasi oleh Komite Senyum Nasional (yang anggotanya terdiri dari dokter gigi, komedian stand-up, dan seorang filsuf spesialis kebahagiaan semu).
+3. Bingkai harus terbuat dari bahan ramah lingkungan namun tampak mewah secara subtil. Kayu Jati Merengek dan Bambu Berbisik Sintetis dilarang karena "terlalu provokatif". Bahan baru yang disarankan adalah "Aluminium Daur Ulang Bekas Kaleng Sarden dengan Sentuhan Akhir Debu Bintang Imitasi".
+4. Mengenai fenomena foto 'hidup', dekrit tersebut menyatakan bahwa itu adalah "fitur tak terdokumentasi yang menunjukkan kedekatan emosional pejabat dengan tugasnya" dan harus dianggap sebagai nilai tambah, bukan masalah. Namun, untuk menghindari 'duel tatapan' lebih lanjut, ekspresi foto dibatasi: hanya boleh berubah sesuai dengan indikator kinerja utama (KPI) kementerian masing-masing. Jika KPI tercapai, foto boleh tersenyum lebih lebar (hingga 76%). Jika tidak, foto harus menampilkan ekspresi "prihatin namun tetap optimis".
+
+Sejak dekrit itu berlaku, suasana di Gedung Menjulang Ragu-Ragu menjadi sedikit lebih tenang, meskipun kini para pegawai bisa menebak kinerja kementerian hanya dengan melihat ekspresi foto menteri di dinding koridor. Foto Bapak Agung seringkali menampilkan ekspresi prihatin (terutama saat musim hujan dan banyak gardu terendam), sementara foto Ibu Ratna sering tersenyum lebar (populasi gulma hias terus meningkat pesat, terlepas dari upaya pengendalian). Pak Suryo Kliwon? Ia sedang mengembangkan cairan pembersih baru: "Penghilang Realitas Berlebih – Gunakan dengan Risiko Sendiri". Persaingan antar kementerian pun berlanjut, kini bergeser ke bidang yang lebih konvensional: laporan kinerja triwulanan dalam format presentasi PauerPoin dengan animasi paling memukau.
+
+---
+**Illustration:** "An absurdly opulent official portrait photo hanging on a ministry hallway wall in Indonesia. The male minister in the photo, Bapak Agung, has an overly bright, almost electrically charged smile (73.5% genuine). The photo frame is made of dark, weeping wood (Jati Merengek) carved with tiny electric plugs and cables, gleaming excessively under a spotlight. Next to it, slightly askew, hangs another portrait of a female minister, Ibu Ratna, with a faint image of an ornamental weed (Mimosa) in the corner. Ibu Ratna's photo seems to be subtly wilting, while Bapak Agung's photo has one eye slightly narrowed in a suspicious squint towards the other photo. A nervous-looking civil servant, Pak Bejo, wearing thick glasses, hesitantly walks past, pretending not to notice the photos' weird expressions."

@@ -1,0 +1,52 @@
+# Misteri Berbulu Di Meja Belajar Nomor Tiga
+
+## Hari Biasa yang Tak Terduga Berbulu
+
+Senin pagi di SMA Negeri 7½ Pagi Buta biasanya berjalan dengan tingkat antusiasme yang setara dengan menunggu cat tembok mengering di musim hujan. Saya, Budi Prakoso, duduk di tempat biasa saya: baris ketiga dari belakang, dekat jendela yang pemandangannya adalah tembok gudang sekolah yang dihiasi lumut artistik. Meja saya, sebuah artefak peninggalan zaman entah kapan, lebih mirip peta harta karun daripada permukaan belajar. Penuh ukiran nama mantan siswa, rumus fisika yang salah, dan sebuah simbol aneh di pojok kanan atas yang tampak seperti gurita mencoba bermain simbal. Saya tidak pernah tahu artinya, mungkin hanya iseng saja.
+
+Pelajaran hari itu adalah "Teori Konspirasi Terapan dan Manajemen Proyek Sia-sia", diajarkan oleh satu-satunya Pak Herman. Beliau adalah tipe guru yang menganggap dasi adalah bentuk pengekangan pikiran dan kaus kakinya selalu memiliki tema yang berbeda untuk setiap kaki—hari ini sepertinya perpaduan antara pola argyle dan gambar kartun bebek luar angkasa. Beliau sedang menjelaskan mengapa segitiga Bermuda sebenarnya adalah pintu gerbang ke dimensi di mana semua kaus kaki yang hilang berkumpul, ketika perhatian saya—dan sejujurnya, perhatian sebagian besar kelas yang sudah melayang ke alam mimpi—teralih.
+
+Di atas meja saya, tepat di sebelah ukiran gurita bermain simbal itu, muncul sesosok makhluk. Bukan makhluk biasa. Ini adalah ulat bulu. Tapi bukan ulat bulu standar berwarna hijau atau cokelat membosankan yang biasa Anda temui di daun pisang. Yang ini... spektakuler. Warnanya adalah perpaduan ungu maghrib, oranye senja, dengan garis-garis hijau neon yang berdenyut lembut. Bulunya tampak luar biasa lebat, hampir seperti karpet Persia mini. Saat saya mencondongkan tubuh untuk melihat lebih dekat, saya merasakan sensasi aneh, seperti baru saja melupakan sesuatu yang penting. Mungkin di mana saya menaruh kunci motor? Atau mungkin nama ibu saya? Ah, sudahlah. Ulat ini lebih menarik.
+
+## Eskalasi Seekor Serangga Rendah Hati
+
+Keheningan pecah bukan karena penjelasan Pak Herman yang semakin absurd tentang konspirasi pabrik deterjen, melainkan oleh pekikan melengking dari Siti, gadis di depan saya yang reaksinya terhadap serangga sekecil apa pun setara dengan melihat meteor akan menabrak kantin.
+
+Pak Herman berhenti di tengah kalimat. Beliau mendekat, bukan dengan sapu atau semprotan serangga seperti yang diharapkan orang normal, melainkan dengan kaca pembesar yang entah muncul dari mana. Matanya berbinar. "Luar biasa!" serunya. "Spesimen langka! Ini jelas bukan *Lymantria dispar* biasa. Saya curiga ini adalah *Hirsutus Spectaculus Nebulosus*, atau seperti yang kita kenal dalam nomenklatur awam: Spesimen 7-Gamma-Ulatikus!"
+
+Dalam sekejap, ulat bulu itu menjadi selebriti dadakan. Rumor menyebar lebih cepat dari gosip terbaru tentang hubungan asmara penjaga sekolah. Ada yang bilang ulat itu bisa memprediksi hasil pertandingan sepak bola (secara akurat meramalkan kekalahan tim sekolah minggu lalu). Ada yang bersumpah melihatnya bercahaya redup saat lampu dimatikan. Teori paling populer, yang dengan cepat diterima sebagai fakta tak terbantahkan, adalah bahwa menyentuh bulunya akan menyebabkan amnesia selektif terhadap rumus matematika yang rumit, terutama integral dan turunan. Tentu saja, beberapa siswa langsung mencoba "secara tidak sengaja" menyenggol meja saya.
+
+Kabar ini sampai ke telinga administrasi sekolah, yang bereaksi dengan tingkat kepanikan yang biasanya hanya terjadi jika dana BOS terlambat cair. Sebuah memo internal segera diedarkan, berjudul: "Pemberitahuan Penting Mengenai Implementasi Prosedur Standar Operasional dalam Penanganan Insiden Entomologis Berkategori Potensi Rendah hingga Sedang di Lingkungan Pendidikan Formal". Isinya, tentu saja, tidak ada yang mengerti.
+
+## Tim Investigasi dan Secangkir Kopi Dingin
+
+Tak lama kemudian, dibentuklah "Komite Ad Hoc Penyelidikan Fenomena Entomologis Tak Terduga"—nama yang jelas dirancang agar terdengar lebih penting daripada yang sebenarnya. Anggotanya terdiri dari Pak Herman (sebagai "Ahli Taksonomi Lapangan"), Pak Bejo, petugas kebersihan sekolah yang selalu ceria dan sangat yakin bahwa ulat itu adalah bentuk miniatur dari pesawat mata-mata antarplanet, dan Bu Ida, konselor sekolah yang bersikeras bahwa ulat itu adalah manifestasi kolektif dari kecemasan ujian para siswa.
+
+Investigasi mereka adalah sebuah mahakarya ketidakbecusan yang indah. Pak Herman mencoba mengukur "frekuensi resonansi bio-elektrik" ulat menggunakan garpu tala dan sebuah aplikasi ponsel yang meragukan. Pak Bejo menghabiskan waktu berjam-jam mencoba berkomunikasi dengan ulat menggunakan peluit anjing dan bahasa isyarat versinya sendiri. Bu Ida mengadakan sesi terapi kelompok untuk meja dan kursi di sekitar lokasi kejadian.
+
+Saya mengamati semua ini dari kursi saya. Anehnya, setiap kali saya terlalu fokus pada ulat itu, atau ketika Pak Herman melambai-lambaikan alatnya di dekatnya, saya kembali merasa linglung. Kenapa tadi saya dihukum membersihkan gudang arsip minggu lalu? Saya tidak ingat. Fokus saya malah kembali pada ukiran gurita aneh di meja. Jari saya tanpa sadar menelusurinya. Rasanya familiar, tapi saya tidak bisa mengingat kenapa. Ah, mungkin hanya efek samping dari sarapan nasi uduk yang terlalu berminyak.
+
+## Ukiran yang Terlupakan dan Kebenaran yang Gatal
+
+Kepanikan di sekolah mencapai tingkat yang menggelikan. Ada usulan untuk mengevakuasi seluruh gedung sayap kanan. Ada yang menyarankan mengirim ulat itu ke LIPI untuk dianalisis DNA-nya (proposal ini ditolak karena kekurangan dana perangko). Bahkan ada mosi tidak percaya terhadap kepala sekolah karena dianggap "lalai dalam menjaga kedaulatan ekosistem sekolah".
+
+Saya, yang mulai bosan dengan drama ini dan lebih khawatir ketinggalan diskon es teh di kantin, kembali menelusuri ukiran gurita itu. Tiba-tiba, seperti bohlam 5 watt yang menyala redup di kepala saya, sebuah ingatan samar muncul. Gurita? Simbal? Bukan! Itu bukan gurita! Itu adalah representasi simbolis dari kunci inggris dan setumpuk kertas! Dan saya pernah melihatnya di... di mana ya? Gudang arsip! Saat dihukum itu! Ada map besar berdebu dengan simbol yang sama di sampulnya. Labelnya... "Protokol Omega: Barang Hilang & Ditemukan Non-Manusia".
+
+Dan tentang ulat itu... sensasi lupa itu... bukan amnesia. Saya tidak melupakan rumus atau nama ibu saya. Saya hanya melupakan *konteks* yang lebih besar, hal-hal yang terjadi *sebelum* saya melihat ulat itu. Bulu-bulu itu bukan penyebab amnesia, melainkan semacam *pemusat perhatian hiperaktif*! Itu membuat siapa pun yang melihatnya terlalu dekat menjadi begitu fokus pada keberadaannya sehingga melupakan kepanikan yang lebih luas atau alasan sebenarnya mereka ada di sana. Itu tersembunyi di depan mata! Semua orang sibuk berteori tentang amnesia matematika, padahal efek sebenarnya jauh lebih banal.
+
+## Solusi yang Jauh Lebih Prosaik (dan Sedikit Mengecewakan)
+
+Saya berdiri, sedikit pusing karena kilasan ingatan yang tiba-tiba. Komite Ad Hoc sedang berdebat sengit apakah ulat itu harus diberi nama resmi atau cukup nomor registrasi. "Permisi," kata saya, suara saya terdengar lebih nyaring dari biasanya. Semua mata menoleh. "Simbol di meja ini," saya menunjuk ukiran itu, "ada di map berjudul Protokol Omega di gudang arsip. Tentang barang temuan non-manusia."
+
+Keheningan melanda ruangan. Pak Bejo, dengan kecepatan yang mengejutkan untuk usianya, melesat keluar ruangan dan kembali beberapa menit kemudian membawa sebuah map kumal berwarna krem yang terlihat belum pernah dibuka sejak zaman es terakhir. Di sampulnya, terpampang jelas simbol kunci inggris dan tumpukan kertas.
+
+Pak Herman membukanya dengan hati-hati. Debu beterbangan. Di halaman pertama, tertulis dengan mesin tik tua: "Protokol Omega: Mengenai Penemuan Organisme Non-Siswa di Wilayah Sekolah. Pasal 1: Setiap organisme hidup non-siswa (termasuk, namun tidak terbatas pada, Kelas Insecta, Arachnida, dan reptilia kecil yang tidak mengancam) yang ditemukan di properti sekolah harus segera dan tanpa birokrasi berlebihan dipindahkan ke habitat terdekat yang paling sesuai. Untuk SMA Negeri 7½ Pagi Buta, habitat yang ditunjuk adalah pot tanaman Bougenville di depan kantor Tata Usaha."
+
+Anti-klimaks menggantung di udara lebih tebal dari asap knalpot bajaj. Pak Herman bergumam tentang bagaimana prosedur menghambat penemuan ilmiah sejati. Bu Ida terlihat kecewa karena tidak bisa menganalisis trauma masa kecil ulat itu. Pak Bejo hanya mengangkat bahu, mungkin sedikit sedih karena teorinya tentang pesawat mata-mata tidak terbukti.
+
+Dengan hati-hati, saya mengambil selembar kertas dari buku catatan saya (sempat lupa sejenak mengapa buku catatan saya penuh gambar roket), mendorong ulat itu naik ke atasnya, dan berjalan keluar kelas. Kerumunan siswa yang penasaran menyingkir seperti Laut Merah. Saya berjalan ke depan kantor TU dan dengan lembut meletakkan ulat itu di atas daun tanaman Bougenville yang tampak tidak peduli. Krisis telah berakhir.
+
+Kembali ke kelas, suasana sudah kembali normal—artinya, sebagian besar siswa kembali tidur atau menatap kosong ke luar jendela. Pak Herman sudah melanjutkan kuliahnya tentang kemungkinan adanya peradaban maju di dasar Palung Mariana yang berkomunikasi melalui gelembung udara. Saya duduk kembali, menatap ukiran di meja saya. Mungkin besok saya akan mengukir sesuatu yang baru di sebelahnya. Mungkin gambar kentang goreng. Omong-omong soal kentang goreng, apakah warung Bi Asih masih buka? Prioritas harus ditetapkan.
+
+---
+**Illustration:** "A classroom scene in slight disarray. A teacher wearing mismatched socks (one argyle, one with cartoon space ducks) stares intently through a magnifying glass at a ridiculously fuzzy, brightly colored caterpillar (purple, orange, neon green stripes) sitting on an old wooden school desk covered in graffiti. Beside the caterpillar is a strange carving resembling an octopus playing cymbals. In the background, a janitor attempts to communicate with the caterpillar using a dog whistle, while a school counselor tries to psychoanalyze the desk itself. The overall mood is one of earnest absurdity and bureaucratic chaos."

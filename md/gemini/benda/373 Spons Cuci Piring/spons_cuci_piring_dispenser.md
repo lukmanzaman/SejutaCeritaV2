@@ -1,0 +1,44 @@
+# Kelembaban Kronis dan Konspirasi Keran
+
+### Di Mana Kelembaban Tak Pernah Tidur
+
+Arthur Pinpoint adalah pria yang percaya pada keteraturan. Bukan jenis keteraturan yang membuat orang lain merasa nyaman, melainkan jenis yang membuat jadwal kereta api Swiss terlihat seperti corat-coret anak TK di atas serbet basah. Apartemennya di Flat 7B, Kompleks Harmoni Permai, adalah kuil bagi sudut siku-siku dan permukaan yang dilap dengan presisi mikrometer. Masalahnya, dunia luar apartemennya – khususnya dapur bersama di lantai tujuh – adalah zona bencana entropik yang terus-menerus mengancam kewarasannya. Dan pusat kekacauan terkini adalah spons cuci piring berwarna kuning cerah yang, menurut observasi Arthur yang paling cermat, menunjukkan tingkat kelembaban pra-penggunaan yang sangat mencurigakan.
+
+Spons itu seharusnya kering. Kering seperti humor seorang auditor pajak, kering seperti gurun setelah musim kemarau panjang yang disponsori oleh perusahaan pembuat keripik kentang. Namun, setiap pagi selama tiga hari terakhir, spons tersebut terasa lembap. Bukan basah kuyup, tapi lembap dengan cara yang halus dan mengganggu, seolah-olah ia baru saja menghabiskan malam berkeringat karena mimpi buruk tentang kerak gosong. Arthur punya teori. Dan teorinya melibatkan Dispenser Air Minum MegahTron 3000 yang berdiri angkuh di sudut dapur, berdengung dengan nada rendah yang menurut Arthur terlalu sombong untuk sebuah alat yang tugas utamanya adalah menampung air galon.
+
+### Investigasi Tingkat Molekuler
+
+Dispenser MegahTron 3000 adalah subjek kontroversi tersendiri di lantai tujuh. Komite Tata Kelola Hunian Bersama (KTKHB) telah menghabiskan tiga rapat penuh – lengkap dengan presentasi PowerPoint yang membosankan dan sesi debat sengit mengenai suhu air optimal (fraksi Biru vs. fraksi Merah Muda Pucat) – sebelum menyetujui pemasangannya. Arthur sendiri abstain dalam pemungutan suara, dengan alasan kurangnya data empiris tentang dampak jangka panjang getaran frekuensi rendah dispenser terhadap struktur mikro spons cuci piring selulosa. Prediksinya, tentu saja, diabaikan sebagai "terlalu detailis". Kini, sponsnya lembap. Arthur merasa dibenarkan, meskipun perasaan itu tidak mengurangi kelembapan sponsnya sedikit pun.
+
+Investigasinya dimulai dengan pengamatan ketat. Dia mencatat posisi spons relatif terhadap dispenser (1.7 meter, sudut 34 derajat dari nosel air dingin), kelembaban udara rata-rata dapur (68%, sedikit di atas standar KTKHB), dan frekuensi dengungan dispenser (sebuah nada G# rendah yang stabil, terdengar samar). Dia bahkan mulai mencicipi air dari dispenser dengan kecurigaan seorang pencicip anggur profesional yang mencari jejak arsenik dalam *chardonnay*. Dan di sinilah keanehan kedua muncul: airnya terasa... aneh. Bukan buruk, tapi ada sedikit rasa *je-ne-sais-quoi* yang mengingatkannya pada sabun cuci piring aroma lemon, tapi dengan sentuhan efervesen yang nyaris tak terasa. Seperti air soda yang sudah kehilangan semangat hidupnya, tapi masih menyimpan dendam samar beraroma sitrus.
+
+Kecurigaan Arthur langsung tertuju pada Brenda Gasket dari Flat 7A. Brenda adalah tipe orang yang menganggap instruksi perakitan furnitur sebagai "saran opsional" dan pernah mencoba membersihkan noda kopi di karpet lorong menggunakan campuran yogurt, saus tomat, dan, entah kenapa, tiga buah baterai AAA bekas. Mungkin saja Brenda, dalam salah satu eksperimen kebersihan avant-garde-nya, telah "meningkatkan" pasokan air dispenser dengan ramuan pembersih buatannya sendiri. Itu akan menjelaskan rasa aneh dan, mungkin, kelembapan spons yang misterius melalui semacam osmosis atmosferik yang belum terdokumentasi.
+
+### Birokrasi, Dengungan, dan Pencerahan Tengah Malam
+
+Arthur memutuskan untuk membawa masalah ini ke forum resmi: rapat bulanan KTKHB. Dia menyiapkan laporan setebal 15 halaman, lengkap dengan grafik kelembaban spons, analisis spektral (amatir) dari dengungan dispenser, dan diagram alir yang menunjukkan potensi jalur kontaminasi dari Flat 7A.
+
+Rapat dimulai tepat waktu pukul 19:00, yang merupakan satu-satunya hal yang berjalan sesuai rencana. Agenda pertama adalah debat selama 45 menit tentang apakah notulen rapat sebelumnya harus dicetak dua sisi untuk menghemat kertas atau satu sisi untuk "kemudahan membaca yang superior". Agenda kedua adalah presentasi dari Bendahara mengenai fluktuasi harga tisu toilet grosir. Ketika giliran Arthur tiba, waktu sudah menunjukkan pukul 21:30, dan mayoritas anggota komite tampak lebih tertarik pada prospek kue kering daripada misteri kelembaban spons.
+
+"Saudara Arthur," kata Ketua Komite, Pak Broto, sambil menahan kuap. "Kami menghargai ketelitian Anda. Namun, mengenai spons... mungkin saja itu hanya... embun?"
+
+"Embun?" ulang Arthur, suaranya naik satu oktaf. "Di dapur berpendingin udara dengan kelembaban terkontrol? Dengan segala hormat, Pak Ketua, itu secara termodinamika tidak masuk akal! Dan bagaimana dengan rasa lemon efervesen di air dispenser?"
+
+Perdebatan sengit pun terjadi, bukan tentang masalah Arthur, tetapi tentang apakah "efervesen" adalah kata sifat yang valid untuk menggambarkan air minum. Rapat ditunda tanpa resolusi, kecuali kesepakatan untuk membentuk sub-komite ad-hoc guna meninjau penggunaan kata sifat dalam keluhan penghuni.
+
+Frustrasi, Arthur memutuskan melakukan pengintaian malam. Berbekal senter, higrometer digital, dan tekad membara, dia menyelinap ke dapur bersama pada pukul 02:00 pagi. Keheningan pecah hanya oleh dengungan G# rendah dari MegahTron 3000. Dia mendekati dispenser, higrometer di tangan. Saat itulah dia melihatnya. Sebuah kabut yang sangat halus, nyaris tak terlihat, keluar dari ventilasi kecil di sisi dispenser – ventilasi yang tidak tercantum dalam manual pengguna. Kabut itu melayang malas ke arah rak spons. Dan dengungan G# itu... sepertinya sedikit lebih intens.
+
+Dengan keberanian yang dipicu oleh kafein dan rasa frustrasi birokrasi, Arthur menjulurkan lidahnya ke arah kabut. Ya. Lemon. Efervesen.
+
+### Kebenaran yang Lebih Aneh dari Fiksi (dan Lebih Merepotkan)
+
+Butuh waktu seminggu bagi Arthur, dengan bantuan sepupunya yang bekerja di bagian paten teknologi aneh, untuk mengungkap kebenarannya. MegahTron 3000 bukanlah dispenser air. Atau lebih tepatnya, *dulunya* dispenser air. Penghuni sebelumnya di Flat 7F, seorang penemu eksentrik bernama Profesor Wibble (yang menghilang secara misterius setelah insiden yang melibatkan pemanggang roti dan teori dawai), telah memodifikasinya. Itu sekarang adalah "Penyegar Permukaan Berbasis Partikel Otomatis" – sebuah perangkat yang dirancang untuk menyemprotkan lapisan tipis pembersih beraroma lemon yang menguap sendiri ke seluruh dapur secara berkala. Tujuannya, menurut catatan Profesor Wibble yang ditemukan terselip di belakang lemari sapu, adalah "menciptakan lingkungan higienis mandiri yang meminimalkan kebutuhan intervensi manual berbasis spons."
+
+Dengungan G# itu adalah frekuensi operasinya. Kabut itu adalah agen pembersihnya. Kelembapan spons dan rasa aneh di air (yang masih merupakan air biasa, tetapi terkontaminasi oleh kabut di udara) adalah efek sampingnya. KTKHB, dalam kebijaksanaannya yang tak terbatas, telah membeli unit bekas itu dari lelang barang sitaan tanpa pernah bertanya mengapa harganya begitu murah atau mengapa ada ventilasi tambahan bertuliskan "Awas: Emisi Partikel Aktif". Mereka hanya melihat tombol biru dan merah dan berasumsi itu adalah dispenser air canggih.
+
+Arthur seharusnya merasa lega. Misteri terpecahkan. Tapi tidak. Dia justru merasa lebih ngeri. Bukan karena dapur mereka selama ini dilapisi zat kimia misterius, tetapi karena perangkat itu jelas-jelas melanggar setidaknya 17 pasal dalam Tata Tertib KTKHB, terutama Bab IV, Pasal 9, Ayat 2a: "Larangan Penggunaan Perangkat Modifikasi Atmosfer Non-Standar Tanpa Persetujuan Tertulis Tiga Perempat Anggota Komite Aktif".
+
+Dia sekarang memiliki tugas yang jauh lebih berat daripada sekadar mengeringkan spons. Dia harus mengisi Formulir Pengaduan Pelanggaran Perangkat Kompleks (Formulir KTKHB-PPPK-7B-Rev.4), yang memerlukan tiga salinan, materai, sidik jari dari saksi (jika ada, yang tidak ada), dan esai penjelasan minimal 500 kata tentang sifat pelanggaran tersebut. Dunia Arthur Pinpoint mungkin baru saja menjadi sedikit lebih dapat diprediksi, tetapi jelas jauh lebih birokratis. Dan sponsnya, ironisnya, mungkin akan tetap lembap untuk beberapa waktu ke depan.
+
+---
+**Illustration:** "A man in pajamas wearing a headlamp peers suspiciously at a water dispenser in a dimly lit kitchen. The dispenser is emitting a faint, sparkly mist towards a lone, slightly damp yellow sponge sitting forlornly in a rack nearby. The man holds a complex chart showing sponge dampness levels. The dispenser has an extra, oddly placed vent labeled 'Particle Emission Port: Beware!' in tiny letters. The overall mood is one of bureaucratic paranoia meets domestic absurdity."

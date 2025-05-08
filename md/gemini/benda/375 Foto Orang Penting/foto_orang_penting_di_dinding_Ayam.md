@@ -1,0 +1,68 @@
+# Kisah Unggas Ambisius dan Dinding Penuh Wajah Serius
+
+Di Kampung Sambalado, sebuah desa yang udaranya selalu beraroma cabai dan logika warganya seringkali meliuk seperti jalanan di perbukitan, hiduplah seorang pria bernama Pak Broto. Pak Broto bukanlah orang kaya, bukan pula pejabat, tapi ia memiliki satu hal yang membuatnya merasa setara dengan para kolektor seni dunia: sebuah dinding di ruang tamunya yang ia sebut "Dinding Kehormatan Personal". Dinding ini tidak dihiasi lukisan mahal atau artefak kuno, melainkan penuh sesak dengan bingkai foto berisi wajah-wajah orang yang, menurut standar Pak Broto yang sangat pribadi dan agak eksentrik, dianggap "penting". Penting di sini adalah kata kunci yang definisinya bisa berubah sefleksibel adonan cilok.
+
+## ## Galeri Para Bintang Versi Pak Broto
+
+Dinding Kehormatan Personal milik Pak Broto adalah sebuah ekosistem visual yang unik. Di sana, foto hitam-putih kakek buyutnya yang konon pernah secara tidak sengaja menemukan resep sambal terasi legendaris desa, bersanding dengan foto berwarna mengkilap Pak Lurah saat meresmikan jembatan bambu yang reyot seminggu kemudian. Ada juga foto sepupu jauh yang pernah menang lomba makan kerupuk tingkat kecamatan tiga tahun berturut-turut, dianggap penting karena membawa "nama baik" keluarga dalam bidang perkrupukan. Bahkan, ada foto seekor kucing kampung bernama Belang Tiga (karena belangnya memang cuma tiga helai) yang berhasil selamat setelah terjatuh dari pohon kelapa setinggi tujuh meter, sebuah bukti "ketahanan hidup yang inspiratif," menurut Pak Broto.
+
+Kriteria Pak Broto sungguh misterius. Ia pernah menolak memasang foto seorang profesor fisika kuantum yang kebetulan keponakannya, dengan alasan "kontribusinya terlalu abstrak, tidak terasa langsung oleh masyarakat Sambalado." Namun, ia dengan bangga memajang foto Mas Paijo, penjual es dawet keliling, karena Mas Paijo pernah secara akurat memprediksi datangnya musim hujan seminggu lebih awal, hanya berdasarkan arah terbang capung dan warna langit saat senja. "Itu baru kontribusi nyata!" seru Pak Broto, sambil mengelap bingkai foto Mas Paijo dengan khidmat. Setiap pagi, Pak Broto akan berdiri di depan dinding itu, secangkir kopi di tangan, mengamati koleksinya seolah sedang meninjau pasukan kehormatan. Istrinya, Bu Retno, hanya bisa menggelengkan kepala, sudah terlalu lelah untuk mempertanyakan logika suaminya. Baginya, selama dinding itu tidak ambruk karena kebanyakan bingkai, biarlah Pak Broto berbahagia dengan galeri absurdnya.
+
+## ## Munculnya Sang Aspiran Berbulu
+
+Kehidupan Pak Broto dan Dinding Kehormatannya berjalan relatif tenang, sampai suatu hari muncul seorang penantang tak terduga terhadap status quo perkepentingan di rumah itu. Penantang ini bukan manusia, melainkan seekor ayam jantan peliharaan Pak Broto sendiri. Ayam ini, yang entah kenapa oleh Pak Broto diberi nama "Si Cerdas" – mungkin karena ayam itu satu-satunya yang tidak pernah mencoba mematuk sandal jepitnya – mulai menunjukkan tanda-tanda kecerdasan yang melampaui unggas pada umumnya.
+
+Semua bermula dari pakan ayam eksperimental yang dibeli Pak Broto dari seorang pedagang keliling misterius yang mengaku ramuannya mengandung "ekstrak kebijaksanaan purba dan serpihan meteorit." Pak Broto membelinya karena tertarik dengan diskon "beli satu gratis tatapan kosong." Sejak mengonsumsi pakan aneh itu (yang kadang terlihat berkilauan di bawah sinar matahari), Si Cerdas mulai bertingkah aneh. Ia tidak lagi sekadar berkokok di pagi hari, tapi kokokannya terdengar memiliki irama yang kompleks, nyaris seperti kode morse versi unggas. Ia juga sering terlihat menata kerikil di halaman membentuk pola-pola geometris yang membingungkan, atau mematuk-matuk koran bekas seolah sedang membaca berita utama. Pak Broto awalnya menganggapnya lucu, "Ah, ayamku mulai puber," katanya pada Bu Retno, yang hanya menjawab dengan desahan panjang.
+
+Namun, perilaku Si Cerdas mencapai level baru ketika ia mulai menunjukkan minat obsesif pada Dinding Kehormatan Personal. Setiap kali Pak Broto berdiri mengagumi koleksinya, Si Cerdas akan ikut berdiri di ambang pintu ruang tamu, kepalanya miring, matanya yang bulat kecil menatap lekat pada deretan foto itu. Ia akan mengeluarkan bunyi "kluk-kluk" pelan yang terdengar penuh perenungan, seolah sedang mengkritisi komposisi atau mempertanyakan kriteria kuratorial Pak Broto. Bu Retno bersumpah pernah melihat Si Cerdas mencoba menirukan pose Pak Lurah di foto dengan menegakkan leher dan membusungkan dada ayamnya.
+
+## ## Kampanye Seekor Ayam Menuju Keabadian (di Dinding)
+
+Rupanya, Si Cerdas tidak hanya mengamati. Di dalam otak unggasnya yang kini mungkin dialiri ekstrak kebijaksanaan purba (dan glitter), tumbuh sebuah ambisi: ia ingin fotonya sendiri terpajang di Dinding Kehormatan Personal itu. Ia ingin diakui sebagai sosok "penting" di Kampung Sambalado, setidaknya menurut standar Pak Broto. Maka, dimulailah kampanye Si Cerdas untuk membuktikan kelayakannya.
+
+Upaya pertamanya adalah di bidang intelektual. Ia mulai meninggalkan "pesan" berupa goresan-goresan rumit di tanah dekat dapur. Bu Retno, yang awalnya mengira itu hanya cakar ayam biasa, mulai curiga ketika pola goresan itu tampak konsisten. Dengan bantuan kamus Jawa Kuno pinjaman dari perpustakaan desa (yang lebih sering digunakan sebagai ganjal pintu), Bu Retno berhasil menerjemahkan beberapa goresan sebagai "Harga Cabai Naik Lagi?" dan "Langit Biru, Pertanda Baik?". Akurasinya memang fifty-fifty, tapi usahanya patut diacungi jempol, atau sayap.
+
+Tak berhenti di situ, Si Cerdas mencoba peruntungan di bidang sosial. Ia mulai mencoba melerai pertengkaran antara ayam-ayam lain di halaman dengan cara berdiri di tengah-tengah mereka sambil berkokok dengan nada otoritatif. Hasilnya seringkali malah membuat pertengkaran semakin sengit, tapi niat baiknya tercatat. Ia juga pernah mencoba "membantu" Pak Broto berkebun dengan memakan semua ulat di tanaman cabai, namun sayangnya ia juga memakan pucuk-pucuk cabainya sekalian sebagai "bonus".
+
+Pak Broto, meskipun geli melihat tingkah polah ayamnya, tetap teguh pada pendiriannya. "Ayam ya ayam, Cerdas," katanya suatu sore sambil menabur jagung. "Tempatmu di kandang dan di penggorengan suatu saat nanti, bukan di dinding kehormatanku." Si Cerdas hanya membalas dengan tatapan tajam dan satu bunyi "Kluk!" yang terdengar seperti "Kita lihat saja nanti."
+
+Narator cerita ini, yang kebetulan sering minum kopi di warung dekat rumah Pak Broto, merasa ada bias dalam penilaian Pak Broto. Mungkin Pak Broto takut mengakui bahwa seekor ayam bisa lebih "penting" dari beberapa kerabat jauhnya yang fotonya sudah mulai menguning di dinding. Atau mungkin, ini hanyalah bentuk penolakan terhadap perubahan, sebuah tema universal yang ironisnya sedang diperjuangkan oleh seekor ayam.
+
+## ## Intervensi Bu Retno dan Opini Publik Kampung
+
+Sementara Pak Broto tetap skeptis, Bu Retno mulai bersimpati pada perjuangan Si Cerdas. Ia melihat dedikasi ayam itu, ambisinya yang membara di balik mata bulat kecilnya. "Kasihan Si Cerdas, Pak," katanya pada suaminya suatu malam. "Dia sudah berusaha keras. Kemarin dia mencoba memprediksi nomor togel yang akan keluar dengan menata biji jagung. Memang salah semua, tapi kan usahanya itu lho."
+
+Pak Broto hanya mendengus. "Usaha apa? Usaha bikin halaman makin berantakan? Kalau dia bisa bertelur emas seperti di dongeng Ayam Ajaib dan Kacang Panjang si Jakab, baru aku pertimbangkan."
+
+Namun, Bu Retno tidak menyerah. Ia mulai menceritakan kehebatan Si Cerdas (yang sedikit dibumbui agar lebih dramatis) kepada ibu-ibu lain di pasar. Berita tentang ayam pintar yang bercita-cita masuk Dinding Kehormatan Pak Broto pun menyebar cepat di Kampung Sambalado. Opini publik terbelah. Sebagian menganggapnya lelucon belaka, sebagian lagi mulai mendukung Si Cerdas. Pak RT, yang fotonya juga ada di dinding Pak Broto (karena pernah memenangkan lomba pidato 17 Agustus tingkat dusun), bahkan berkomentar, "Yah, setidaknya ayam itu tidak pernah korupsi dana desa."
+
+Dukungan moral ini tampaknya memberikan semangat baru bagi Si Cerdas. Ia mulai meningkatkan level kampanyenya. Suatu pagi, warga desa gempar karena menemukan tumpukan sampah di depan kantor desa telah tertata rapi berdasarkan kategori: organik, anorganik, dan "tidak jelas tapi mungkin berguna nanti". Di atas tumpukan sampah organik, tertancap sehelai bulu ayam jantan yang identik dengan bulu Si Cerdas.
+
+## ## Momen Pembuktian Agung (dan Sedikit Basah)
+
+Kesempatan emas bagi Si Cerdas datang pada suatu sore yang mendung. Pak Broto sedang asyik membersihkan selokan di depan rumahnya yang tersumbat daun-daun kering dan bungkus mi instan. Tiba-tiba, tanpa peringatan, keran air utama di depan rumahnya meledak karena tekanan yang terlalu tinggi (pipa tua peninggalan zaman kolonial memang sering begitu). Air menyembur deras, mengancam membanjiri halaman dan mungkin menyeret Pak Broto yang panik ke tengah jalan.
+
+Bu Retno berteriak histeris dari teras. Warga sekitar hanya bisa menonton dengan cemas. Namun, di tengah kekacauan itu, Si Cerdas beraksi. Dengan kecepatan yang mengejutkan untuk seekor unggas, ia berlari menuju sumber semburan air. Dengan insting (atau kecerdasan hasil pakan meteorit?), ia menemukan katup penutup utama yang setengah tersembunyi di balik semak-semak. Dengan susah payah, menggunakan paruh dan cakarnya, ia berhasil memutar katup itu sedikit demi sedikit hingga semburan air berhenti total.
+
+Pak Broto berdiri ternganga, basah kuyup tapi selamat. Ia menatap Si Cerdas, yang kini berdiri dengan gagah di samping katup air, bulu-bulunya sedikit basah tapi dadanya membusung bangga. Di matanya, Pak Broto melihat sesuatu yang berbeda: bukan sekadar ayam, tapi penyelamat. Seorang pahlawan berbulu.
+
+Bu Retno berlari menghampiri suaminya. "Lihat kan, Pak! Si Cerdas itu memang penting! Dia baru saja menyelamatkan Bapak dari kemungkinan hanyut dan jadi berita utama di koran lokal dengan judul 'Pria Terseret Banjir Selokan Akibat Ledakan Keran Purbakala'!"
+
+Pak Broto terdiam lama. Ia menatap Si Cerdas, lalu menatap Dinding Kehormatannya yang terlihat dari halaman. Ia memikirkan kakek buyut penemu sambal, sepupu juara makan kerupuk, kucing Belang Tiga yang tahan banting. Apakah tindakan heroik Si Cerdas ini setara, atau bahkan melebihi, "kontribusi" mereka?
+
+Akhirnya, dengan suara serak karena terkejut dan mungkin sedikit terharu, Pak Broto berkata, "Baiklah. Siapkan kamera terbaik di desa ini. Ayam ini layak mendapatkan tempatnya."
+
+## ## Sang Juara Mendapatkan Bingkainya
+
+Kabar keputusan Pak Broto menyebar lebih cepat dari gosip di pasar pagi. Keesokan harinya, fotografer satu-satunya di Kampung Sambalado, Mas Jepret (yang nama aslinya Sugeng tapi lebih suka dipanggil Mas Jepret karena terdengar lebih profesional), datang ke rumah Pak Broto. Sesi pemotretan Si Cerdas berlangsung khidmat namun penuh tantangan. Si Cerdas menolak difoto dengan latar belakang kandang atau tumpukan jerami. Ia bersikeras difoto di depan Dinding Kehormatan itu sendiri, seolah ingin menunjukkan bahwa ia akan segera bergabung dengan jajaran elite tersebut.
+
+Setelah beberapa kali percobaan (Si Cerdas sempat mematuk lensa kamera karena mengira itu biji jagung raksasa), akhirnya didapatkan satu foto yang sempurna. Si Cerdas berdiri tegak, kepalanya sedikit miring dengan ekspresi yang menurut Mas Jepret "penuh perenungan filosofis dan keyakinan diri". Pak Broto memilih bingkai paling mewah yang ia punya, yang sebelumnya ia siapkan untuk foto Presiden jika suatu saat beliau berkunjung ke Kampung Sambalado (sebuah kemungkinan yang sangat kecil, tapi Pak Broto selalu optimis).
+
+Dengan upacara sederhana yang dihadiri Bu Retno, Mas Jepret, dan beberapa tetangga yang penasaran (serta ayam-ayam lain yang menonton dari balik pagar dengan tatapan iri), foto Si Cerdas akhirnya dipasang di Dinding Kehormatan Personal. Posisinya sangat strategis: tepat di antara foto Pak Lurah dan foto Mas Paijo si peramal cuaca. Pak Broto mundur beberapa langkah, mengamati komposisi baru di dindingnya. Ia mengangguk puas.
+
+"Sekarang," kata Pak Broto dengan nada bangga, "Dinding Kehormatanku benar-benar lengkap. Ada perwakilan dari dunia unggas yang telah membuktikan nilai kepentingannya."
+
+Si Cerdas, yang kini secara resmi menjadi bagian dari galeri itu, hanya berkokok pelan. Kokokannya kali ini terdengar tenang, puas. Ia telah mencapai tujuannya. Entah apa proyek berikutnya, mungkin mencalonkan diri jadi ketua RT unggas, atau menulis memoar tentang perjuangannya meraih ketenaran di dinding. Satu hal yang pasti, di Kampung Sambalado, definisi "orang penting" kini mencakup spektrum yang lebih luas, dari penemu sambal hingga ayam penyelamat keran bocor. Dan dinding Pak Broto menjadi saksi bisu (dan penuh foto) dari absurditas yang indah itu. Narator, sambil menyeruput kopi terakhirnya, berpikir bahwa mungkin pakan ayam berisi serpihan meteorit itu memang benar-benar manjur. Atau mungkin, ambisi bisa tumbuh di tempat yang paling tidak terduga, bahkan di hati seekor ayam.
+
+---
+**Illustration:** "A proud, intelligent-looking rooster (Ayam Cerdas) standing heroically next to a newly installed, ornate picture frame containing its own portrait on a crowded wall filled with photos of various quirky 'important' people (a man winning an eating contest, a cat, a local official). The rooster is slightly damp, having just saved the owner (Pak Broto, looking amazed and soaked in the background) from a comically exploding water pipe."

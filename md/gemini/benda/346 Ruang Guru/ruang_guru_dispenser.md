@@ -1,0 +1,50 @@
+# Hidrasi Histeris di Sarang Pendidik
+
+### Mesin Ajaib atau Malapetaka Plastik?
+
+Ruang guru Sekolah Menengah Atas Negeri (SMAN) 7½ Pagi Buta bukanlah tempat yang Anda bayangkan ketika mendengar kata "pendidikan". Ia lebih menyerupai laboratorium sosial yang sedikit keluar kendali, dihuni oleh spesimen-spesimen pengajar yang tingkat keunikannya melampaui kurva normal manapun. Dan saya, Budi Santoso, guru Fisika dengan kecenderungan melihat konspirasi bahkan dalam pola remah biskuit di meja, adalah salah satu penghuni tetapnya. Kehidupan kami yang biasanya hanya diwarnai oleh dering bel istirahat dan tumpukan kertas ulangan yang mengancam longsor, tiba-tiba mendapat percikan—atau lebih tepatnya, *tetesan*—warna baru dengan kedatangan sebuah artefak modern: dispenser air minum merek "AquaMirabilis 3000X".
+
+Benda ini menjulang di sudut ruangan dengan keangkuhan plastik putih dan aksen kromium yang mencurigakan. Tombolnya bukan cuma dua—panas dan dingin—tapi tiga. Yang ketiga berlabel "Ambigu", sebuah pilihan kata yang menurut Bu Retno Wulandari, guru Bahasa Indonesia kami yang militan tata bahasa, "sungguh merusak estetika linguistik dan احتمالا fungsi hidrasi."
+
+Antusiasme awal—visi tentang kopi instan yang larut sempurna dan tenggorokan yang sejuk di tengah terik Jakarta—cepat menguap seperti genangan air di lapangan upacara. Insiden pertama terjadi pada Pak Agus Susilo, guru Olahraga kami yang fisiknya seperti lemari dua pintu tapi semangatnya serapuh kerupuk kena angin. Dengan teriakan perang khasnya ("AIR DINGIN UNTUK JIWA YANG PANAS!"), dia menekan tombol biru. AquaMirabilis 3000X hanya merespons dengan bunyi *klik* yang terdengar sangat menghakimi, diikuti oleh satu tetes air hangat yang mendarat menyedihkan di dasar gelasnya. Pak Agus menatap tetesan itu, lalu ke dispenser, lalu kembali ke tetesan itu, seolah baru saja menyaksikan hukum termodinamika melakukan bunuh diri massal.
+
+### Investigasi Tingkat Kafein Tinggi
+
+Kejadian itu memicu riak di kolam tenang (atau lebih tepatnya, keruh) ruang guru. Sebagai seorang ilmuwan—atau setidaknya orang yang dibayar untuk berpura-pura menjadi ilmuwan di depan remaja yang bosan—saya merasa terpanggil. Saya mulai mencatat. Frekuensi bunyi *klik*, durasi jeda antar tetesan, suhu air yang dikeluarkan (ketika ia *bersedia* mengeluarkan air), bahkan pola sidik jari yang ditinggalkan para kolega di permukaan plastiknya yang mengkilap. Ada pola di sini, saya yakin. Mungkin terkait dengan fase bulan, atau fluktuasi pasar saham, atau—ini teori favorit saya—tingkat kecemasan kolektif di ruangan itu.
+
+Bu Retno punya teori lain. "Budi," katanya sambil mengetuk-ngetukkan pulpen merahnya ke meja saya, "masalahnya bukan pada mesin, tapi pada *permintaan*. Pak Agus tadi tidak menggunakan kalimat imperatif yang sopan. Harusnya dia berkata, 'Wahai dispenser yang terhormat, sudikah kiranya engkau menganugerahkan kesegaran air dingin?' Bukan berteriak seperti orang kesurupan." Saya hanya mengangguk, terlalu sibuk mencatat anomali medan magnet di sekitar kabel daya dispenser.
+
+Sementara itu, Ibu Siti Aminah, guru Agama yang lemah lembut, mencoba pendekatan spiritual. Beliau berdiri di depan dispenser, menangkupkan tangan, dan membacakan doa-doa penolak bala. AquaMirabilis 3000X merespons dengan serangkaian bunyi *gluk-gluk-gluk* yang ambigu. Apakah itu tanda persetujuan ilahi, atau hanya suara gelembung udara di galon? Tidak ada yang tahu pasti, tapi air tetap tidak keluar untuk Ibu Siti hari itu.
+
+Teori konspirasi mulai merebak liar seperti jamur di musim hujan. Dispenser ini rusak. Dispenser ini hasil sabotase dari SMAN 8 Sebelah yang iri dengan… yah, entah apa yang mereka irikan dari kami. Dispenser ini adalah alat mata-mata canggih dari Dinas Pendidikan, dilengkapi kamera tersembunyi untuk memantau berapa banyak gula yang kami masukkan ke teh.
+
+### Fenomena AquaMirabilis
+
+Hari-hari berikutnya hanya menambah daftar keanehan. Bu Retno, setelah mencoba peruntungannya lagi (kali ini dengan kalimat permintaan yang disusun seindah puisi Sapardi), berhasil mendapatkan segelas air super dingin. Namun, setelah meminumnya, selama sekitar dua puluh detik, beliau tiba-tiba berbicara dengan aksen Prancis yang sempurna, mengomentari kualitas kertas HVS di meja saya ("*Mais oui, le papier, c'est un peu… ordinaire, n'est-ce pas?*") sebelum kembali normal dengan wajah bingung.
+
+Giliran saya. Dengan hati-hati, saya menekan tombol "Ambigu". Dispenser mengeluarkan air dengan suhu yang, menurut termometer digital saya, persis 37.5 derajat Celsius—suhu tubuh normal. Rasanya biasa saja. Tapi sekembalinya ke meja, saya merasakan dorongan yang tak tertahankan untuk menyusun ulang semua buku di rak berdasarkan spektrum warna pelangi, sebuah tugas yang memakan waktu istirahat saya sepenuhnya.
+
+Saya mulai merumuskan hipotesis yang lebih canggih: "Teori Fluktuasi Termodinamika Hidrasi Selektif". Intinya, dispenser ini bukan sekadar mesin, tapi *entitas* semi-cerdas yang mendeteksi potensi akademis atau bahkan 'karma' penggunanya, lalu menyesuaikan output air sebagai bentuk umpan balik kosmik. Air dingin untuk yang berprestasi, air hangat untuk yang perlu introspeksi, dan tombol "Ambigu" untuk... yah, kasus-kasus yang memerlukan analisis lebih lanjut. Saya hampir yakin penemuan ini layak mendapat Jurnal Ilmiah Bereputasi, atau setidaknya memo dari Kepala Sekolah.
+
+Kepala Sekolah kami, Pak Karyono, seorang pria yang tampaknya terbuat dari formulir dan peraturan, akhirnya menanggapi keluhan kami. Beliau mengadakan rapat darurat dengan judul bombastis: "Optimalisasi Pemanfaatan Sumber Daya Air Minum Institusional dalam Rangka Peningkatan Mutu Pelayanan Pendidikan". Setelah satu jam paparan *slide* penuh diagram alir dan jargon birokrasi, kesimpulannya adalah: kita perlu mengisi formulir permintaan perbaikan rangkap tiga, dilampiri fotokopi KTP dan denah ruang guru.
+
+### Kebenaran yang Lembab dan Membingungkan
+
+Pencerahan datang dari sumber yang paling tidak terduga: Pak Jajang, petugas kebersihan kami yang pendiam, yang biasanya berkomunikasi hanya melalui sapu dan kain pel. Saat membersihkan area belakang lemari arsip yang sudah puluhan tahun tak tersentuh, beliau menemukan sebuah buku manual tipis yang terjatuh. Sampulnya bukan logo AquaMirabilis yang familiar, melainkan logo aneh bergambar atom bertabrakan dengan tetesan air, dan tulisan: "Quantum Quench Solutions - Divisi Eksperimen Gagal. Model: Probabilistic Hydrator P-3000X. PERHATIAN: Untuk Penggunaan Laboratorium Saja. Efek Samping Tidak Terduga Mungkin Terjadi."
+
+Manual itu menjelaskan semuanya, dengan gaya bahasa teknis yang membingungkan namun intinya jelas. AquaMirabilis 3000X—atau lebih tepatnya, Probabilistic Hydrator P-3000X—adalah prototipe yang salah kirim. Seharusnya ia berada di laboratorium riset fisika kuantum, bukan di ruang guru SMAN 7½ Pagi Buta. Tujuannya bukan sekadar memberi air, tapi 'memperkaya' air dengan partikel subatomik acak yang, secara teori, bisa "membuka potensi tersembunyi" pengguna. Tombol "Ambigu" ternyata adalah pengatur tingkat "ketidakpastian kuantum".
+
+Jadi, dispenser itu tidak rusak, tidak berhantu, tidak memilih-milih, dan jelas bukan mata-mata. Ia hanya... sangat, sangat acak. Efek samping seperti kemampuan bahasa asing sementara, obsesi mendadak pada kerapian, atau sekadar tidak mendapatkan air sama sekali, adalah bagian dari "fitur"-nya. Airnya tidak berbahaya, hanya tidak dapat diprediksi secara fundamental.
+
+### Status Quo yang Sedikit Lebih Basah
+
+Reaksi di ruang guru adalah campuran aneh antara kelegaan (karena tidak ada konspirasi jahat) dan kekecewaan (terutama saya, karena teori brilian saya runtuh berkeping-keping). Pak Agus kecewa karena tidak ada penjelasan logis mengapa ia selalu sial. Bu Retno lega karena tata bahasa ternyata tidak memengaruhi fisika kuantum. Ibu Siti hanya tersenyum bijak, seolah sudah tahu dari awal bahwa ini semua di luar nalar manusia.
+
+Pak Karyono, setelah membaca ringkasan manual (yang disederhanakan oleh Bu Retno), membuat keputusan eksekutif: dispenser itu tetap di tempatnya. Alasannya? "Sudah terlanjur tercatat dalam daftar inventaris aset sekolah, nomor seri sekian sekian," gumamnya, "dan lagipula, ini menambah nilai keunikan dan daya tarik SMAN 7½ Pagi Buta. Kita bisa masukkan ini ke brosur penerimaan siswa baru." Birokrasi, tampaknya, lebih kuat dari fisika kuantum.
+
+Maka, kehidupan di ruang guru kembali ke ritme biasanya, hanya sedikit lebih lembab dan jauh lebih tidak pasti. Sekarang ada semacam taruhan tidak resmi setiap pagi: siapa yang berani mencoba peruntungan dengan si Probabilistic Hydrator, berharap mendapatkan efek samping yang berguna—misalnya, kemampuan menjawab soal essai sejarah tanpa belajar, atau mendadak jago bermain catur.
+
+Saya sendiri? Saya sudah mulai merancang eksperimen baru. Mungkin bukan dispensernya, tapi *gelas* yang digunakan. Apakah gelas keramik menyerap partikel kuantum lebih baik daripada gelas plastik? Apakah warna gelas memengaruhi probabilitas? Ada begitu banyak variabel. Dunia sains memang penuh misteri, terutama jika melibatkan air minum di sekolah negeri.
+
+---
+**Illustration:** "A chaotic school staff room scene centered around a futuristic-looking water dispenser labeled 'AquaMirabilis 3000X (or maybe P-3000X?)'. One teacher (Physics teacher Budi) is meticulously measuring the water stream with a thermometer and a ruler, looking intensely focused. Another teacher (Language teacher Bu Retno) is gesturing emphatically at the dispenser while holding a grammar book. A third teacher (Sports teacher Pak Agus) looks utterly defeated, holding an empty glass with only a single drop of water in it. In the background, the school principal is proudly holding up a triplicate form next to the dispenser. The overall style is whimsical and slightly absurd, capturing the barely contained chaos and eccentricity of the teachers dealing with the unpredictable machine."

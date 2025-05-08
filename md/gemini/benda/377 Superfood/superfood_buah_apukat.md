@@ -1,0 +1,48 @@
+# Operasi Buah Berbiji Tunggal
+
+### Di Mana Semuanya Dimulai Dengan Lembek dan Hijau
+
+Kota Karanganyar Selatan, sebuah tempat yang keberadaannya sering kali hanya terkonfirmasi melalui kesalahan ketik pada formulir pajak atau ketika seseorang benar-benar tersesat dalam perjalanan menuju destinasi yang jauh lebih menarik, tiba-tiba menemukan dirinya di pusat revolusi. Bukan revolusi politik, bukan pula revolusi industri—meskipun beberapa pabrik kerupuk lokal sempat mencoba berinovasi dengan rasa alpukat, sebuah eksperimen yang berakhir dengan kerugian finansial dan aroma aneh yang bertahan selama berminggu-minggu di seluruh penjuru kota. Tidak, ini adalah revolusi nutrisi. Revolusi Alpukat.
+
+Semua bermula ketika seorang pria yang memperkenalkan dirinya sebagai Profesor Agam Kurniawan—seorang tokoh dengan janggut terpelihara rapi yang tampak lebih cocok menghiasi kaleng biskuit daripada jurnal ilmiah—menggelar seminar di balai kota yang pengap. Dengan presentasi PowerPoint yang dipenuhi diagram membingungkan dan klaim bombastis, Profesor Agam mengumumkan penemuan abad ini: Alpukat Karanganyar Selatan, jika dipanen pada fase bulan purnama ketiga setelah musim hujan kedua dan diolah dengan metode rahasianya (yang melibatkan gumaman mantra dalam bahasa yang tidak diketahui dan sedikit perasan jeruk nipis), adalah *superfood* pamungkas. Bukan sekadar *superfood*, tapi *hyperfood*, mungkin bahkan *ultra-mega-giga-food*, meskipun Profesor Agam memutuskan untuk tetap rendah hati dengan istilah 'super'. Alpukat ini, klaimnya, bisa menyembuhkan segala penyakit, mulai dari kerontokan rambut hingga ketidakmampuan memahami lelucon sarkastik.
+
+### Sudut Pandang Seorang Pegawai Arsip yang Terganggu
+
+Bambang Suwiryo, seorang pria yang menghabiskan sebagian besar hidupnya di antara tumpukan kertas berdebu di bagian kearsipan Balai Kota Karanganyar Selatan, memandang fenomena ini dengan skeptisisme yang biasanya ia simpan untuk klaim efisiensi birokrasi atau keberadaan cinta sejati. Baginya, alpukat hanyalah buah lembek berwarna hijau yang sesekali ia campurkan ke dalam es campur jika sedang merasa sangat berani. Ide bahwa benda itu bisa menyembuhkan ketidakmampuan memahami sarkasme terdengar sangat ironis, terutama karena sebagian besar penganut baru ajaran Profesor Agam tampaknya kehilangan kemampuan itu seketika setelah sesi seminar pertama.
+
+"Tapi, Mbak Tuti," ujar Bambang pada tetangganya suatu sore, ketika mendapati wanita paruh baya itu sedang mencoba mengoleskan alpukat tumbuk ke antena televisinya, "Apa hubungannya alpukat dengan sinyal siaran?"
+
+Ibu Tuti, dengan mata berbinar penuh keyakinan (atau mungkin hanya refleksi dari cahaya lembek kehijauan di tangannya), menjawab, "Profesor Agam bilang, energi positif dari alpukat super ini bisa memperkuat gelombang elektromagnetik, Mas Bambang! Semalam saya coba, langsung bisa nonton serial India tanpa buffering!"
+
+Bambang memutuskan untuk tidak bertanya apakah Ibu Tuti sudah memeriksa koneksi internetnya. Ia hanya mengangguk pelan dan mundur perlahan ke dalam rumahnya, merasa bahwa kewarasan kolektif kota itu sedang mengalami penurunan drastis, mungkin sebanding dengan penurunan harga alpukat biasa di pasar lokal yang kini dianggap 'inferior'. Di kantornya, di antara arsip-arsip kusam, Bambang menemukan sebuah map tua berlabel "Insiden Agrikultural Tak Terjelaskan - 1993". Isinya laporan tentang keracunan massal ringan akibat konsumsi buah pir yang rasanya "luar biasa asam hingga membuat gigi ngilu selama seminggu". Salah satu nama saksi yang disebut samar-samar mirip dengan nama alias Profesor Agam sebelum ia menambahkan gelar 'Profesor'. Ini adalah detail kecil, seperti remah roti di lautan dokumen, tetapi Bambang menyimpannya di sudut pikirannya, di sebelah daftar tugas yang terlupakan dan resep gulai kambing rahasia neneknya.
+
+### Pengakuan Seorang 'Pakar' Gadungan
+
+Di kediamannya yang kini dipenuhi peti-peti alpukat—beberapa mulai menunjukkan tanda-tanda kelelahan eksistensial dengan bercak cokelat—Agam Kurniawan (yang nama aslinya adalah Bejo Slamet dan pernah gagal total dalam bisnis pupuk cacing) sedang menghitung lembaran uang hasil penjualan "Sertifikat Keaslian Alpukat Super". Sertifikat itu ia cetak sendiri menggunakan printer rumahan dan kertas karton murahan, ditambahi stiker hologram bintang emas yang ia beli kiloan dari toko mainan anak-anak.
+
+*Sudut Pandang Agam (Bejo):* "Sungguh menakjubkan betapa mudahnya orang percaya," pikir Bejo sambil terkekeh. Ide 'superfood' ini muncul begitu saja ketika ia menemukan gudang peninggalan kakeknya yang penuh alpukat hampir busuk. Kakeknya dulu pedagang buah musiman. Mengingat kegagalannya menjual pupuk "Cacing Juara" yang malah membuat tanaman tomat tetangganya tumbuh miring, Bejo butuh cara cepat untuk melego stok alpukat ini sebelum benar-benar menjadi kompos. Pamflet pupuk lama yang penuh jargon ilmiah palsu memberinya inspirasi. Insiden pir asam tahun 1993? Ah, itu hanya kecelakaan kecil saat ia mencoba 'menyempurnakan' pupuk buatan sendiri di kebun pamannya. Untungnya, tak ada yang ingat detailnya. Gumaman mantra? Itu hanya lirik lagu dangdut koplo favoritnya yang ia nyanyikan pelan. Yang penting, uang mengalir, dan ia tak perlu lagi berurusan dengan cacing.
+
+### Delusi Kolektif Seorang Pengikut Setia
+
+*Sudut Pandang Ibu Tuti:* Sejujurnya, Ibu Tuti tidak merasakan perbedaan signifikan setelah mengonsumsi alpukat super itu setiap hari selama tiga minggu. Rambutnya masih rontok, tagihan listriknya masih tinggi, dan sinetron favoritnya kadang masih *buffering*. Ia juga tidak benar-benar bisa terbang rendah; itu hanya sensasi pusing setelah makan tiga buah alpukat besar sekaligus sebelum sarapan. Tapi, setelah ia sesumbar kepada seluruh anggota arisan kompleks tentang bagaimana alpukat itu membuatnya merasa dua puluh tahun lebih muda dan mampu mendengar bisikan semut, ia merasa terlalu malu untuk menarik kembali kata-katanya. Jadi, ia terus berakting. Mengoleskan alpukat ke antena TV adalah ide spontan untuk terlihat lebih 'terhubung' dengan energi buah ajaib itu. Toh, semua orang juga tampak bersemangat, mengapa ia harus merusak suasana? Mungkin saja efeknya memang ada, hanya saja ia belum cukup 'sensitif' untuk merasakannya. Atau mungkin ia hanya perlu membeli Sertifikat Keaslian tingkat Platinum dari Profesor Agam.
+
+### Kebenaran yang Tidak Diinginkan
+
+Bambang, berbekal fotokopian laporan insiden pir 1993 dan sedikit keberanian yang dipinjam dari kafein dosis tinggi, mencoba mengkonfrontasi Profesor Agam di depan umum saat seminar mingguan berikutnya. Ia memaparkan temuannya tentang nama asli sang 'profesor' dan riwayatnya sebagai penjual pupuk gagal, serta tidak adanya bukti ilmiah sahih mengenai khasiat super alpukat Karanganyar Selatan.
+
+Hasilnya? Bencana.
+
+Publik, yang sudah terlanjur membeli alpukat berton-ton, menginvestasikan harapan pada kesembuhan ajaib, dan bahkan mulai menamai anak-anak mereka 'Avocado' atau 'Alpukatina', menolak mentah-mentah penjelasan Bambang. Mereka menuduhnya sebagai agen dari industri buah impor yang iri, atau mungkin hanya seseorang yang kurang serat dalam dietnya. Profesor Agam, dengan kemampuan akting yang setara pemenang piala Oscar kategori Penipu Terbaik, berhasil membalikkan keadaan, menggambarkan Bambang sebagai orang picik yang tidak mampu menerima kemajuan ilmu pengetahuan nutrisi lokal.
+
+Malam itu, Profesor Agam (alias Bejo Slamet) menghilang dari Karanganyar Selatan, membawa serta seluruh uang hasil penjualan sertifikat dan meninggalkan kota dengan warisan berupa ribuan alpukat yang mulai membusuk serta kebingungan massal.
+
+### Warisan Lembek Nan Abadi
+
+Namun, anehnya, kegilaan alpukat tidak serta-merta surut. Beberapa warga, terlalu malu untuk mengakui bahwa mereka telah tertipu, terus berpura-pura merasakan manfaatnya. Yang lain menemukan cara baru memanfaatkan surplus buah itu: sebagai bahan dasar cat tembok ramah lingkungan (hasilnya lengket), sebagai pemberat kertas (agak tidak stabil), atau bahkan sebagai mata uang alternatif dalam sistem barter lokal ("Saya tukar dua alpukat matang sempurna ini dengan sebungkus mi instan rasa kari ayam!").
+
+Pemerintah kota, dalam upaya untuk terlihat tanggap dan relevan, membentuk sebuah badan baru: Departemen Regulasi Kelembutan dan Standarisasi Ukuran Biji Alpukat (DRKSBA). Tugas utama mereka adalah memastikan bahwa semua alpukat yang beredar di Karanganyar Selatan memenuhi standar kelembekan yang ambigu dan memiliki ukuran biji yang proporsional secara estetika.
+
+Bambang Suwiryo kembali ke ruang arsipnya yang tenang dan berdebu. Ia menemukan bahwa map "Insiden Agrikultural Tak Terjelaskan - 1993" kini telah diberi stempel merah besar bertuliskan: "RAHASIA NEGARA TINGKAT ALPUKAT - DILARANG KERAS DIBUKA TANPA IZIN DARI DRKSBA". Ia hanya bisa menghela napas, menuang secangkir kopi lagi, dan bertanya-tanya apakah ada arsip tentang bagaimana cara terbaik menghilangkan noda hijau lengket dari kemeja batiknya. Revolusi mungkin telah gagal, tetapi setidaknya, ia masih punya pekerjaannya. Dan persediaan kopi yang cukup untuk menghadapi absurditas dunia luar.
+
+---
+**Illustration:** "A chaotic town square scene in Karanganyar Selatan. People are frantically bartering goods using avocados of varying ripeness. One man tries to pay his parking ticket with a net full of avocados. In the background, the newly established 'Department of Avocado Softness Regulation' building has officials solemnly poking avocados with sticks. An escaped Bejo Slamet is seen sneakily boarding a bus in the far distance, clutching bags of money."

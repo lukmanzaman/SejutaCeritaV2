@@ -1,0 +1,40 @@
+# Pawai Paling Horor Se-Dharmawangsa
+
+## Akademi dan Ambisinya yang Sedikit Miring
+
+Akademi Pelatihan Hewan Peliharaan Unggul Dharmawangsa (APHPUD) adalah sebuah institusi yang namanya terdengar jauh lebih megah daripada wujud fisiknya. Terletak di sebuah ruko yang terjepit di antara toko reparasi AC dan warung lotek legendaris, APHPUD memiliki misi mulia: membentuk hewan peliharaan menjadi anggota masyarakat yang... yah, setidaknya tidak menggigit kurir paket terlalu sering. Misinya, seperti brosur mengkilapnya, terdengar bagus di atas kertas, namun praktiknya lebih mirip upaya menggembalakan kucing—secara harfiah, dalam beberapa kasus.
+
+Kepala Sekolahnya adalah Profesor Pipkin, seekor hamster Winter White dengan ego sebesar anjing Saint Bernard dan kecenderungan untuk mengeluarkan dekrit melalui serangkaian decitan bersemangat. Decitan ini kemudian diterjemahkan, seringkali dengan tingkat akurasi yang meragukan, oleh Brenda, asisten manusia satu-satunya yang tampak secara permanen berada di ambang krisis kafein dan eksistensialisme ringan (meskipun kata itu dilarang keras dalam buku panduan karyawan APHPUD Bab 3, Ayat 7b).
+
+Kurikulum APHPUD mencakup mata pelajaran penting seperti "Seni Menatap Pintu Hingga Dibukakan", "Teknik Negosiasi Camilan Tingkat Lanjut", dan "Menggonggong Defensif vs. Menggonggong Karena Melihat Daun Jatuh: Sebuah Studi Kasus". Keberhasilannya, harus diakui, bervariasi.
+
+## Perayaan Tahunan yang Dinanti (oleh Profesor Pipkin Saja)
+
+Setiap tahun, menjelang akhir Oktober, Profesor Pipkin—melalui Brenda sebagai penerjemah—mengumumkan acara puncak kalender akademik APHPUD: Pawai Kostum Halloween Tahunan dan Pesta Dansa (Hewan). Ini adalah acara yang secara konsisten menghasilkan tingkat kekacauan yang biasanya hanya terlihat dalam simulasi komputer tentang apa yang terjadi jika semua tupai di dunia tiba-tiba memutuskan untuk menyerbu pabrik kembang api.
+
+Brenda menyambut pengumuman tahun ini dengan antusiasme yang sama seperti menyambut tagihan kartu kredit setelah liburan. "Profesor Pipkin sangat bersemangat," terjemah Brenda datar, sementara sang profesor berputar-putar di rodanya dengan kecepatan yang mengkhawatirkan. "Beliau bilang, ini akan menjadi perayaan... *paling*... terstruktur... sejauh ini." Decitan terakhir Profesor Pipkin terdengar lebih seperti jeritan panik, tapi Brenda memilih interpretasi yang lebih optimis. Mungkin.
+
+Persiapan pun dimulai, yang sebagian besar terdiri dari upaya sia-sia Brenda untuk mengenakan kostum pada makhluk-makhluk yang menganggap martabat mereka jauh lebih penting daripada partisipasi dalam sandiwara manusia yang aneh ini. Bartholomew, seekor Bulldog Inggris dengan tatapan filsuf yang lelah, dipaksa masuk ke dalam kostum peri gemerlapan yang jelas tiga ukuran terlalu kecil. Ekspresinya menyiratkan bahwa ia sedang merenungkan makna penderitaan universal.
+
+Agnes, seekor Jack Russell Terrier dengan energi setara reaktor nuklir mini, didandani sebagai hantu—selembar kain putih dengan dua lubang mata. Kain itu lebih sering melilit kakinya atau tersangkut di antena TV daripada menutupi tubuhnya, membuatnya tampak seperti upaya binatu yang gagal total. Ferdinand, kucing Persia angkuh yang meyakini dirinya keturunan langsung Firaun, menolak semua kostum dengan hinaan sunyi, tetapi akhirnya setuju memakai mahkota plastik kecil berkilauan setelah diiming-imingi tuna kalengan impor. Ia menghabiskan sisa hari itu memandang rendah semua orang dari atas lemari arsip. Ignatius, seekor iguana pemalu, hanya diberi sayap naga karton tipis yang membuatnya terlihat persis seperti iguana pemalu yang kebetulan ditempeli sayap naga karton tipis.
+
+## Hari-H: Pawai Menuju Entah Kemana
+
+Hari Halloween tiba dengan langit mendung yang cocok dengan suasana hati Brenda. Para hewan peliharaan, dalam berbagai tingkat ketidaknyamanan kostum, dikumpulkan di halaman depan ruko APHPUD yang sempit. Rute pawai, yang dirancang dengan cermat oleh Profesor Pipkin (digambar dengan cakaran di serbuk gergaji dan diterjemahkan Brenda ke peta Google yang dicetak buram), seharusnya mengitari blok, melewati taman kecil, dan kembali ke akademi untuk acara puncak: "Bobbing for Tennis Balls" dan penilaian kostum.
+
+Masalah dimulai bahkan sebelum langkah pertama. Bartholomew, terganggu oleh kilauan sayap perinya sendiri, langsung tersandung tali sepatunya sendiri (yang entah bagaimana bisa ada di bulldog) dan terguling pelan ke selokan terdekat. Agnes, dalam semangat hantunya, menghilang di bawah sepreinya dan mulai menggonggong histeris pada kakinya sendiri, mengira itu penyusup. Ferdinand, dari singgasananya di bahu Brenda (dia menolak berjalan di tanah yang sama dengan "rakyat jelata"), mendesis pada seekor pudel berkostum labu yang berani menatapnya.
+
+Pawai bergerak maju dengan keanggunan sekumpulan troli belanja yang didorong menuruni tangga. Entah karena kesalahan interpretasi Brenda terhadap peta cakar Profesor Pipkin atau karena alam semesta memiliki selera humor yang aneh, rute pawai menyimpang drastis. Alih-alih taman kecil, kerumunan hewan berkostum itu entah bagaimana berakhir di tengah-tengah pasar ikan lokal yang ramai.
+
+Kekacauan absolut pun terjadi. Anjing-anjing, terangsang oleh aroma ribuan ikan mati, melupakan sejenak kostum mereka dan menyerbu lapak-lapak. Agnes, masih di bawah sepreinya, menabrak tumpukan kerang, menyebabkan longsoran moluska yang dramatis. Bartholomew, yang berhasil keluar dari selokan dan kini berlumuran lumpur misterius selain glitter peri, mencoba berteman dengan seekor kepiting hidup, yang membalasnya dengan capit yang tegas. Ferdinand menjerit ngeri dari ketinggian bahu Brenda saat seekor ikan terbang (secara harfiah, dilempar oleh pedagang yang panik) nyaris mengenai mahkotanya. Ignatius si iguana naga memutuskan ini semua terlalu berat dan mencoba berkamuflase dengan latar belakang tumpukan terong ungu, dengan hasil yang bisa ditebak.
+
+## Akhir yang Tak Terhindarkan
+
+Brenda, dengan sisa-sisa kewarasannya, berhasil mengumpulkan sebagian besar peserta pawai (beberapa anjing masih dalam negosiasi alot dengan pedagang ikan mengenai kepemilikan seekor cumi-cumi) dan menggiring mereka kembali ke APHPUD. Penilaian kostum dilakukan di tengah sisa-sisa kekacauan. Juri kehormatan, seekor burung Beo Afrika Abu-abu bernama Copernicus yang terkenal karena kebijaksanaannya (dan fakta bahwa ia buta total), memberikan hadiah utama "Kostum Paling Meyakinkan" kepada... sebuah pel basah yang tertinggal di sudut ruangan.
+
+Profesor Pipkin, yang mengamati semuanya dari bola hamster mewahnya, mengeluarkan serangkaian decitan panjang dan kompleks. Brenda, menyeka keringat dan mungkin sedikit saus ikan dari dahinya, menerjemahkannya dengan suara lelah, "Profesor Pipkin menyatakan acara ini... sukses besar. Beliau sangat terkesan dengan... improvisasi... para peserta dalam menghadapi tantangan tak terduga. Beliau sudah merencanakan tema tahun depan: 'Pesta Pantai Tropis'."
+
+Di sudut lain, Bartholomew si Bulldog Peri Lumpur akhirnya tertidur pulas, mungkin memimpikan dunia di mana Halloween tidak pernah diciptakan dan sayap gemerlapan hanyalah mitos buruk. Agnes masih mengejar ekornya di bawah seprei, dan Ferdinand sedang menjilati bulunya dengan ekspresi jijik mutlak. APHPUD, dalam segala kekacauan absurdnya, telah bertahan menghadapi satu lagi perayaan Halloween. Entah bagaimana.
+
+---
+**Illustration:** "A chaotic Halloween pet parade spilling into a bustling fish market. A bulldog in a muddy, sparkly fairy costume stares confusedly at a live crab. A Jack Russell terrier tangled in a ghost sheet knocks over a pile of clams. A Persian cat wearing a tiny crown on a stressed woman's shoulder hisses at a flying fish. An iguana with cardboard dragon wings tries to blend in with eggplants. Fishmongers look panicked amidst the absurdity. Style should be cartoonish, vibrant, and capture the Douglas Adams-esque humor of mundane chaos."

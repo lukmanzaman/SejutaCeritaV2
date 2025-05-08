@@ -1,0 +1,48 @@
+# Cahaya Argumentasi Rasa Sitrus
+
+## Arena Intelektual di Sarang Debu Teater
+
+Di sudut paling terlupakan dari Universitas Negeri Entah Berantah (UNEB), terselip sebuah ruangan yang secara resmi disebut "Gudang Aset Seni Pertunjukan," tetapi lebih akrab dikenal sebagai tempat di mana properti teater datang untuk mati pelan-pelan. Di tengah tumpukan topeng tragedi Yunani yang retak, kostum pangeran kodok yang berjamur, dan sebuah latar belakang kastil kardus yang jelas-jelas pernah kalah perang melawan gravitasi, berkumpullah para anggota Klub Debat "Dialektika Absolut". Hari ini bukan sembarang hari; ini adalah hari final kejuaraan internal tahunan, sebuah peristiwa yang kepentingannya hanya bisa disaingi oleh misteri mengapa mesin kopi di kantin fakultas selalu kehabisan susu tepat pukul sepuluh pagi.
+
+Mosi yang diperdebatkan hari ini, setelah melalui serangkaian eliminasi brutal yang melibatkan argumen tentang superioritas sendok garpu dibandingkan sumpit dan apakah kucing benar-benar memahami ironi, adalah sebagai berikut: "Dewan Ini Percaya Bahwa Lampion Berbahan Dasar Kulit Jeruk Bali Bekas Lebih Unggul Secara Filosofis dan Aerodinamis Dibandingkan Lampion Berbahan Kertas Nasi Daur Ulang." Sebuah topik yang, harus diakui, memiliki daya tarik universal yang setara dengan menonton cat mengering, kecuali jika Anda adalah anggota Dialektika Absolut, di mana topik ini dianggap setara dengan perdebatan tentang hakikat keberadaan itu sendiri.
+
+## Pertarungan Sengit Kertas Nasi Melawan Kulit Jeruk
+
+Di sisi Pro-Kulit Jeruk, berdiri Bambang "Si Logika Bengkok" Prakoso, seorang mahasiswa semester akhir jurusan Filsafat yang percaya bahwa semua masalah dunia dapat diselesaikan dengan analogi yang cukup membingungkan. Ia didampingi oleh dua yunior yang tampak sama-sama yakin dan gugup, seolah baru saja diberi tahu bahwa nilai ujian mereka bergantung pada kemampuan kulit jeruk untuk terbang dengan anggun. Bambang memulai argumennya dengan gaya khasnya, berjalan mondar-mandir di depan tumpukan tombak replika yang tampak berbahaya.
+
+"Saudara Juri yang Terhormat, rekan-rekan Oposisi yang sayangnya salah arah, dan hadirin sekalian yang mungkin tersesat mencari toilet," Bambang memulai, suaranya menggema aneh di antara tirai beludru usang. "Kita tidak hanya bicara soal lampion. Kita bicara soal *jiwa*! Kulit jeruk bali bekas," ia mengangkat sebuah benda bulat oranye yang sedikit penyok dengan dramatis, "adalah metafora kehidupan itu sendiri! Ia tebal, penuh tekstur, kadang sedikit pahit, tapi menyimpan potensi manis di dalamnya. Aerodinamikanya? Jangan tanya! Bentuk bulat alaminya adalah puncak efisiensi evolusi, sebuah desain yang disempurnakan oleh alam selama ribuan tahun, bukan sekadar lipatan kertas rapuh yang menyerah pada angin sepoi-sepoi pertama!"
+
+Di seberang ruangan, di balik podium darurat yang terbuat dari peti kayu bertuliskan "Hati-hati! Tengkorak Yorick (Palsu)", tim Kontra-Kertas Nasi, dipimpin oleh Kartika "Ratu Retorika" Wulandari, mendengus pelan. Kartika, mahasiswi Sastra Inggris yang bisa menemukan ambiguitas dalam daftar belanjaan, tersenyum simpul. Senyumnya adalah jenis senyum yang bisa membuat lawan debatnya mempertanyakan seluruh pilihan hidup mereka.
+
+"Terima kasih, Pembicara Pertama, atas ode puitis Anda untuk limbah dapur," Kartika membalas dengan suara semanis madu yang dicampur racun arsenik dosis rendah. "Namun, mari kita kembali ke dunia nyata, di mana lampion kertas nasi daur ulang," ia mengacungkan sebuah lampion putih tipis yang tampak rapuh namun elegan, "mewakili kesederhanaan, efisiensi, dan yang terpenting, *kerendahan hati*. Ia tidak berteriak 'lihat aku!' seperti bola oranye mencolok itu. Ia berbisik, 'Aku adalah cahaya dalam kegelapan'. Secara filosofis, ia adalah kanvas kosong, membiarkan cahaya itu sendiri yang berbicara. Dan secara aerodinamis? Fleksibilitasnya memungkinkan ia menari dengan angin, bukan melawannya secara keras kepala seperti buah sitrus keras kepala Anda!"
+
+Perdebatan memanas. Argumen melayang liar, menyentuh teori chaos, seni *upcycling*, dampak psikologis warna oranye versus putih pada suasana hati, hingga perbandingan kecepatan biodegradasi antara kulit jeruk dan kertas nasi di iklim tropis lembab (sebuah topik yang, anehnya, salah satu anggota tim Bambang memiliki data statistik lengkapnya). Sebagai bagian dari "demonstrasi praktis", kedua tim mencoba menerbangkan lampion contoh mereka di dalam gudang. Lampion kulit jeruk, dengan sumbu darurat dari lilin ulang tahun, terbang dengan gaya sebuah batu bata yang dilempar dengan enggan sebelum nyangkut di tanduk kostum rusa. Lampion kertas nasi, sementara itu, melayang anggun sejenak sebelum tersedot ventilasi AC dan lenyap dengan desisan misterius.
+
+## Logika, Retorika, dan Potensi Bahaya Kebakaran
+
+Di meja juri—sebuah meja rias tua dengan cermin pecah yang memantulkan wajah penonton menjadi mosaik yang membingungkan—duduklah Profesor Adiwiyata. Beliau adalah dosen Filsafat Lingkungan yang legendaris karena dua hal: kemampuannya tertidur dengan mata terbuka selama presentasi mahasiswa, dan obsesinya pada kopi tubruk yang sangat kental. Hari ini, bagaimanapun, beliau tampak terjaga, meskipun fokus utamanya tampaknya bukan pada argumen filosofis atau aerodinamis. Beliau terus-menerus mencoret-coret sesuatu di buku catatannya, sesekali bergumam, "Hmm, titik nyala... konveksi panas... bahan mudah terbakar..."
+
+Para debater, terlalu asyik dengan perang kata-kata mereka, tidak memperhatikan tatapan aneh Profesor Adiwiyata pada struktur kayu atap gudang yang kering dan berdebu, lalu pada lampion kulit jeruk yang masih menyala samar di tanduk rusa, dan kemudian pada tumpukan kain tule yang mudah terbakar di dekatnya. Perhatian mereka terpusat pada *rebuttal* terakhir, di mana Bambang mencoba menghubungkan bentuk bulat lampion kulit jeruk dengan konsep kesempurnaan Platonik, sementara Kartika mengutip puisi Haiku tentang efemeralitas kertas nasi.
+
+## Sang Juri dan Secangkir Kopi Pagi yang Terganggu
+
+Akhirnya, setelah argumen terakhir yang melibatkan tuduhan bahwa kertas nasi berkontribusi pada deforestasi (yang dibantah dengan sengit menggunakan data produksi padi global), Profesor Adiwiyata diminta memberikan keputusannya. Beliau berdeham, menyesap sisa kopi dinginnya, dan menatap kedua tim dengan pandangan yang sulit diartikan.
+
+"Argumen yang... bersemangat," katanya pelan. "Saya terkesan dengan kedalaman analisis filosofis tentang limbah buah dan produk sampingan gandum. Perdebatan tentang aerodinamika juga... menarik, meskipun demonstrasi praktisnya kurang meyakinkan dan hampir mengenai wig Ratu Victoria di sana." Beliau menunjuk ke arah wig putih besar yang kini sedikit hangus di ujungnya akibat insiden lampion kulit jeruk.
+
+"Namun," lanjutnya, dan seluruh ruangan menahan napas, "ada satu kriteria fundamental yang tampaknya terlewatkan dalam perdebatan sengit ini. Sebuah aspek krusial dalam pemilihan objek penerangan apa pun, terutama yang melibatkan api dan bahan organik."
+
+## Kesimpulan Mengejutkan yang Berbau Hamster
+
+Profesor Adiwiyata mengangkat buku catatannya. "Setelah mempertimbangkan potensi bahaya kebakaran relatif dari kedua bahan, kerapuhan struktur kertas nasi terhadap panas langsung dibandingkan dengan ketahanan api alami (meskipun terbatas) dari kulit jeruk bali yang lembab, serta mempertimbangkan lokasi penggunaan yang spesifik... yaitu, di dekat tirai sutra antik dan koleksi serbuk gergaji yang mudah terbakar..."
+
+Ia berhenti sejenak untuk efek dramatis, atau mungkin karena mencoba mengingat di mana ia meletakkan kacamatanya. "Saya memutuskan bahwa tim Pro-Kulit Jeruk Bali Bekas adalah pemenangnya!"
+
+Ruangan hening sesaat, lalu meledak dalam gumaman kebingungan. Bambang tampak sama terkejutnya dengan Kartika. Menang karena potensi bahaya kebakaran? Itu bahkan tidak ada dalam daftar argumen cadangannya.
+
+Profesor Adiwiyata, merasakan kebingungan itu, menambahkan klarifikasi terakhir sambil membereskan kertas-kertasnya. "Ah ya, saya mungkin lupa menyebutkan. Dekan Fakultas Ilmu Sosial dan Politik meminta rekomendasi lampion teraman untuk pesta ulang tahun ke-3 hamster kesayangannya, Humphrey. Pesta akan diadakan di kantor Dekan yang penuh dengan dokumen penting dan karpet tebal. Keselamatan Humphrey adalah prioritas utama. Lampion kulit jeruk, meskipun sedikit lebih berat, jauh lebih kecil kemungkinannya untuk membakar seluruh gedung universitas. Selamat, tim Pro."
+
+Dan begitulah, kejuaraan debat paling bergengsi di UNEB dimenangkan bukan karena kekuatan argumen filosofis atau keunggulan aerodinamis, tetapi karena seekor hamster bernama Humphrey dan ketakutan akan birokrasi asuransi kebakaran universitas. Bambang dan timnya menerima trofi—sebuah kaleng biskuit kosong yang disemprot cat emas—dengan ekspresi campuran antara kemenangan dan kekafiran eksistensial ringan (tapi bukan *eksistensial* yang dilarang itu, tentu saja). Kartika hanya bisa menggelengkan kepala, mungkin sudah merencanakan argumen retoris untuk membuktikan mengapa hamster tidak seharusnya merayakan ulang tahun di kantor yang penuh bahan mudah terbakar.
+
+---
+**Illustration:** "A chaotic university debate club final held in a dusty theatre prop warehouse. One team captain dramatically holds a slightly dented pomelo peel lantern, while the opposing captain elegantly presents a flimsy rice paper lantern. In the background, a pomelo lantern is stuck burning faintly on the antlers of a deer costume head. The lone judge, a sleepy professor, ignores the debaters and instead nervously eyes the flammable props and dusty wooden rafters, scribbling notes about fire hazards. The overall mood is absurdly serious yet hilariously disorganized."

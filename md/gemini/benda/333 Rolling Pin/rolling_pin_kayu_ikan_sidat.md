@@ -1,0 +1,50 @@
+# Opera Sabun Kayu dan Sisik
+
+### Prolog Tentang Presisi dan Keengganan Pada Yang Licin
+
+Bambang Patisserie, seorang pria yang namanya terdengar lebih cocok untuk merek selai nanas daripada empunya toko roti paling presisi di kota pesisir Tanjung Berlendir—nama yang sayangnya cukup akurat menggambarkan komoditas utama kota tersebut—memiliki dua obsesi utama dalam hidupnya. Pertama, presisi absolut dalam segala hal yang berhubungan dengan tepung, ragi, dan panas oven. Kedua, kebencian mendalam terhadap segala sesuatu yang berlendir, terutama ikan sidat, yang ironisnya merupakan tulang punggung (atau ketiadaan tulang punggung, secara teknis) ekonomi Tanjung Berlendir.
+
+Toko rotinya, "Adonan Surgawi Bambang"—nama yang dipilihnya setelah menolak usulan warga seperti "Roti Sidat Jaya" atau "Gurihnya Lendir Panggang"—adalah kuil kebersihan dan keteraturan. Setiap alat berkilau, setiap kantong tepung tersegel vakum, dan setiap remah roti yang jatuh segera dievakuasi dengan pinset steril. Pusat dari alam semesta kecilnya ini adalah sebuah *rolling pin* kayu. Bukan sembarang *rolling pin*, tentu saja. Ini adalah warisan nenek buyutnya, Nenek Larasati "Anti-Gravitasi" Puspita, yang menurut legenda keluarga, dibuat dari kayu pohon *Aquilaria Profundis*, spesies yang konon hanya tumbuh di dinding Palung Mariana dan hanya bisa dipanen saat bulan purnama biru oleh penyelam bersertifikat Zen Buddhisme. Bambang tidak terlalu percaya bagian penyelam Zen itu, tapi kayunya memang terasa anehnya ringan dan selalu bersuhu kamar, bahkan di puncak musim kemarau.
+
+Sayangnya, ketenangan kuil tepung Bambang terancam setiap tahun oleh Festival Sidat Tahunan, sebuah perayaan meriah yang melibatkan lomba menangkap sidat dengan tangan kosong, parade kostum sidat (yang selalu berakhir dengan beberapa peserta tersandung ekor palsu mereka), dan puncaknya, kontes "Dekorasi Sidat Terindah". Bagi Bambang, festival ini adalah mimpi buruk auditif dan olfaktorius, dipenuhi teriakan gembira orang-orang yang berhasil memegang makhluk licin itu dan aroma sidat bakar yang menyelimuti kota. Tahun ini, festival terasa lebih menyiksa karena bertepatan dengan peluncuran resep croissant barunya yang membutuhkan penggilingan adonan dengan tingkat presisi yang hanya bisa dicapai oleh *rolling pin* pusaka warisan Palung Mariana tersebut.
+
+### Misteri Lendir Tipis dan Investigasi Amatir
+
+Pagi itu, tiga hari sebelum puncak festival, bencana terjadi. *Rolling pin* kayu kesayangannya lenyap dari tempatnya yang terhormat di atas meja marmer impor Italia (yang didisinfeksi tiga kali sehari). Tidak ada tanda-tanda pembobolan. Jendela terkunci rapat. Pintu belakang, yang dilengkapi sepuluh jenis kunci berbeda—termasuk satu yang membutuhkan sampel DNA dan jawaban atas teka-teki logika—juga aman. Satu-satunya petunjuk adalah jejak aneh: lapisan lendir tipis, nyaris tak terlihat, membekas di permukaan marmer, mengarah samar ke ventilasi udara di dekat lantai.
+
+Bambang, yang logikanya biasanya setajam pisau bedah, mendadak berubah menjadi detektif amatir yang didorong oleh kepanikan dan kafein berlebih. Kecurigaan pertamanya jatuh pada Pak Jono, ketua panitia festival sidat abadi dan pemilik warung "Sidat Menggoda Jono" di seberang jalan. Pak Jono tidak pernah menyembunyikan kekagumannya—atau mungkin kedengkiannya—pada roti buatan Bambang yang selalu menang dalam kategori "Makanan Non-Sidat Terbaik" setiap festival.
+
+"Pak Jono!" seru Bambang, menerobos masuk ke warung Pak Jono yang beraroma amis menusuk. "Di mana Anda sembunyikan alat penggiling adonan saya?"
+
+Pak Jono, yang sedang sibuk mencoba memasangkan topi pesta kerucut pada seekor sidat besar yang tampak pasrah di dalam ember, hanya menatap Bambang dengan bingung. "Alat penggiling? Maksudmu ulekan sambal? Punyaku ada di dapur, Bambang. Kenapa kau butuh ulekan?"
+
+Interogasi itu jelas buntu. Bambang kemudian beralih ke sumber potensial lendir lainnya: para nelayan sidat di dermaga. Dia menghabiskan sore yang melelahkan dengan menunjukkan foto *rolling pin*-nya (yang dia simpan dalam dompet, dilaminating) kepada setiap nelayan, menanyakan apakah mereka melihat sesuatu yang "panjang, kayu, dan mungkin sedikit berlendir" berkeliaran di sekitar tokonya. Respon yang didapatnya berkisar dari tawa terbahak-bahak hingga tawaran untuk menjual sidat segar dengan harga diskon.
+
+Putus asa, Bambang kembali ke tokonya. Dia menatap jejak lendir samar itu lagi. Dia ingat samar-samar sebuah catatan kuno dari Nenek Larasati yang terselip di buku resep keluarga, di antara resep bolu kukus anti-gravitasi dan puding yang bisa memprediksi cuaca. Catatan itu berbunyi: *"Jika tongkat kayu ajaibku hilang ditelan malam, jangan cari di laci atau kolong ranjang. Carilah ia di tempat yang paling kau benci, di antara kawan-kawan licin yang menari dalam sunyi."*
+
+Tempat yang paling dia benci? Antara kawan-kawan licin? Festival Sidat! Catatan itu pasti merujuk ke sana. Dan lendir itu... teksturnya, viskositasnya... sangat mirip dengan lendir ikan sidat! Tapi bagaimana mungkin seekor sidat mencuri *rolling pin*? Itu tidak masuk akal. Atau mungkin... justru karena tidak masuk akal, itu jadi masuk akal di dunia yang kadang terasa seperti ditulis oleh komedian kosmik yang sedang iseng?
+
+### Klimaks Licin di Puncak Festival
+
+Malam puncak Festival Sidat Tahunan adalah sebuah simfoni kekacauan yang terorganisir. Udara dipenuhi aroma sidat bakar, suara gamelan disko (inovasi terbaru panitia), dan tawa riang orang-orang yang mencoba memenangkan lomba makan kerupuk sidat. Di tengah keramaian, area kontes "Dekorasi Sidat Terindah" dijaga ketat. Para peserta mendekorasi sidat hidup dalam akuarium-akuarium kecil dengan glitter, pita, dan aksesori aneh lainnya.
+
+Bambang, dengan tekad bulat dan sedikit mual, berhasil menyelinap melewati penjaga (yang ternyata sedang asyik berdebat tentang apakah sidat bisa diajari bermain ukulele). Matanya langsung tertuju pada Pak Jono, yang berdiri di dekat akuarium terbesar di tengah area. Akuarium itu berisi seekor sidat albino raksasa, pemenang kontes tahun lalu, yang diberi nama "Mutiara Lumpur". Pak Jono tampak sedang memoles sesuatu yang panjang dan berwarna kayu gelap.
+
+"AHA!" teriak Bambang, melompat ke depan. "Kena kau, Jono! Kembalikan properti Palung Mariana saya!"
+
+Pak Jono terlonjak kaget, hampir menjatuhkan benda yang dipegangnya. "Bambang? Apa maksudmu? Ini tongkat komando festival! Terbuat dari kayu jati Jepara, bukan palung mana pun!"
+
+Saat itulah terjadi keanehan. Mutiara Lumpur, sang sidat albino raksasa, yang biasanya bergerak lamban dan anggun, tiba-tiba melesat ke permukaan air. Dengan gerakan yang mengejutkan gesit untuk makhluk seukurannya, ia melompat keluar dari akuarium, mengabaikan Pak Jono dan tongkat komandonya, dan *CRUNCH!*—mulutnya yang lebar menggigit sesuatu yang lain. Sesuatu yang panjang, kayu, dan tampak sangat familiar. *Rolling pin* Bambang. Sidat itu mendarat kembali ke air dengan bunyi *PLASH* besar, memegang *rolling pin* itu di mulutnya seolah-olah itu adalah tulang mainan kesayangannya.
+
+Kerumunan terdiam sejenak, lalu meledak dalam kepanikan dan kebingungan. Orang-orang berteriak. Beberapa mencoba mengambil foto dengan ponsel mereka. Pak Jono hanya bisa melongo.
+
+### Epilog Tentang Nina Bobo dan Lendir Keberuntungan
+
+Di tengah kekacauan itu, hanya Bambang yang tampak tenang, meskipun wajahnya sepucat adonan setengah jadi. Dia teringat sesuatu. Dulu, saat dia masih kecil dan takut gelap, Nenek Larasati sering menyanyikan lagu nina bobo aneh yang katanya bisa menenangkan "makhluk malam yang gelisah". Dengan suara bergetar, Bambang mulai menyanyikan lagu itu ke arah akuarium. Melodi sumbang itu entah bagaimana berhasil menarik perhatian Mutiara Lumpur. Sidat raksasa itu perlahan melepaskan *rolling pin* dari mulutnya, membiarkannya mengapung di permukaan air.
+
+Belakangan, setelah kekacauan mereda dan Mutiara Lumpur diberi camilan ekstra (udang impor, atas permintaan khusus Bambang), misteri itu terpecahkan. Seorang nelayan tua mengenali tanda unik di sirip Mutiara Lumpur. Ternyata, sidat albino itu adalah peliharaan masa kecil Nenek Larasati yang dia lepas ke sungai bertahun-tahun lalu karena sudah terlalu besar untuk bak mandinya. Sidat itu, entah bagaimana, mengenali aroma familiar dari kayu *rolling pin*—aroma yang sama dari tangan Nenek Larasati yang sering memberinya makan—dan memutuskan untuk 'meminjamnya' sebagai kenang-kenangan. Ia menyelinap masuk melalui ventilasi udara (yang ternyata cukup besar untuk seekor sidat yang sangat termotivasi) dan meninggalkan jejak lendir sebagai kartu namanya.
+
+Bambang mendapatkan kembali *rolling pin* kesayangannya, meskipun kini sedikit berlendir dan berbau amis samar. Dia belajar untuk sedikit lebih toleran terhadap ikan sidat, walau masih memilih menjaga jarak aman. Festival Sidat tahun itu menjadi legenda, bukan karena kostum atau lomba makannya, tetapi karena insiden "Sidat Penggila Rolling Pin". Sebagai penghormatan (dan strategi pemasaran cerdas), Bambang meluncurkan produk baru: "Roti Lendir Keberuntungan"—roti manis dengan glasir mengkilap yang (untungnya) sama sekali tidak mengandung lendir sidat. Roti itu laris manis. *Rolling pin* dari Palung Mariana? Ternyata itu memang hanya *rolling pin* kayu biasa yang sangat bagus. Tapi cerita di baliknya kini jauh lebih berharga daripada kayu langka mana pun. Dan Bambang? Dia masih membuat roti paling presisi di kota, hanya saja sekarang dia selalu memeriksa ventilasi udara sebelum tidur.
+
+---
+**Illustration:** "A giant, comical albino eel leaping out of a fish tank at a chaotic town festival, holding a wooden rolling pin triumphantly in its mouth like a dog bone. A baker in a pristine white uniform looks on in horrified disbelief, while a portly man in a cheap festival costume holding a ceremonial staff looks utterly confused. People in the background are panicking and pointing, surrounded by eel-themed decorations and food stalls."

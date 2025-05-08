@@ -1,0 +1,48 @@
+# Perihal Keterlambatan Konsep dan Konspirasi Hewan Pengerat
+
+## Sebuah Awal yang Sangat Terstruktur
+
+Budi Santoso adalah seorang pria yang hidupnya diatur oleh prinsip-prinsip akuntansi yang paling kaku, bahkan ketika sedang tidak menyusun neraca laba rugi Perusahaan Distributor Kancing Terkemuka Se-Asia Tenggara (Divisi Kancing Kemeja Poliester). Pukul 17:03 setiap hari kerja, ia akan berdiri di halte Bis Kota Rute 7X, tidak lebih cepat, tidak lebih lambat. Pukul 17:05, bis itu *seharusnya* tiba. Hari ini, pukul 17:04, Budi sudah memegang erat sebuah buku yang baru saja dipinjamnya dari Perpustakaan Umum Kota: "Panduan Praktis Mengelola Kucing Tetangga yang Terlalu Ramah". Fakta bahwa Budi tidak punya tetangga, apalagi tetangga yang punya kucing, apalagi kucing yang terlalu ramah, sama sekali tidak relevan. Ini adalah tentang kesiapsiagaan. Prinsip nomor satu dalam audit internal kehidupan.
+
+Bis Rute 7X tiba pukul 17:08. Keterlambatan tiga menit ini sudah cukup membuat diagram alir mental Budi sedikit berkerut di bagian 'efisiensi transportasi publik'. Bis ini, harus diakui, memiliki reputasi. Bukan reputasi baik seperti 'selalu tepat waktu' atau 'bersih mengkilap', melainkan reputasi seperti 'kemarin terlihat di dekat peternakan buaya' atau 'pernah secara tidak sengaja mencapai kota sebelah tanpa berhenti'. Sopirnya, Pak Jajang, adalah legenda lokal yang memandang konsep 'rute' dan 'jadwal' lebih sebagai saran artistik daripada instruksi mengikat.
+
+Budi memilih tempat duduk di dekat jendela, tepat di belakang seorang wanita tua yang sedang asyik merajut sesuatu dengan benang berwarna ambigu—campuran antara hijau lumut, ungu terong, dan sedikit kilauan perak yang mungkin berasal dari bungkus permen bekas. Hasil rajutannya belum berbentuk jelas; bisa jadi syal untuk jerapah yang sangat pendek, penutup mangkuk sup individual, atau mungkin, jika dilihat dari sudut tertentu di bawah pencahayaan neon bis yang berkedip-kedip, semacam helm zirah untuk hewan pengerat berukuran sedang.
+
+## Deviasi dari Narasi Standar Perjalanan
+
+Perjalanan dimulai dengan normal yang menipu. Bis melaju melewati gedung-gedung perkantoran yang membosankan, toko-toko yang menjual barang-barang yang tampaknya tidak dibutuhkan siapa pun, dan beberapa pohon yang tampak pasrah dengan nasib mereka di pinggir jalan raya yang berdebu. Budi mulai sedikit rileks, membuka halaman pertama bukunya. Bab 1: "Memahami Bahasa Tubuh Kucing: Apakah Kedipan Lambat Berarti 'Aku Menyukaimu' atau 'Aku Baru Saja Merencanakan Kejatuhanmu'?"
+
+Tiba-tiba, tanpa peringatan berupa lampu sein atau decitan rem yang meyakinkan, bis berbelok tajam ke kiri, memasuki sebuah gang sempit yang bahkan tidak akan cukup untuk dua sepeda motor berpapasan dengan sopan. Budi tersentak, prinsip keteraturan dalam dirinya menjerit. Ini jelas bukan bagian dari Rute 7X. Ini bahkan mungkin bukan bagian dari jaringan jalan raya yang diakui secara resmi oleh departemen tata kota.
+
+Interkom berderak hidup, mengeluarkan suara Pak Jajang yang terdengar seperti seseorang mencoba berbicara melalui kaleng biskuit yang penuh kerikil. "Para penumpang sekalian yang berbahagia dalam ketidakpastian," suara itu menggelegar riang, "kita hanya akan mengambil sedikit jalan pintas. Ada laporan kemacetan parah di depan, disebabkan oleh parade siput yang tidak terduga. Demi efisiensi waktu—konsep yang relatif, tentu saja—kita akan melewati koridor layanan inter-utilitas sementara. Harap pegangan erat pada apa pun yang tampak kokoh, termasuk ilusi keamanan Anda."
+
+Budi mencengkeram bukunya lebih erat. Koridor layanan inter-utilitas? Parade siput? Tangannya secara otomatis meraih jam tangan, sebuah kebiasaan yang dilakukannya saat tingkat entropi di sekitarnya melebihi ambang batas toleransi akuntansinya. Wanita tua di depannya hanya terkekeh pelan, jarum rajutnya bergerak semakin cepat, seolah mengejar tenggat waktu yang hanya diketahui olehnya dan mungkin dewa-dewi serat benang.
+
+## Sebuah Perhentian yang Tidak Dijadwalkan di Pusat Pengetahuan Alternatif
+
+Bis kemudian berhenti mendadak, begitu mendadak hingga Budi hampir saja menguji teori aerodinamika buku bersampul tebal di dalam kendaraan yang bergerak. Mereka berhenti di depan sebuah bangunan batu bata tua yang tampak familier namun asing, seperti perpustakaan dalam mimpi demam. Di atas pintu masuknya tergantung plang kayu lapuk bertuliskan: "Perpustakaan Buku-Buku yang Seharusnya Tidak Pernah Ditulis (Dan Beberapa yang Seharusnya, Tapi Mungkin Lebih Baik Tidak)".
+
+"Sebentar ya," Pak Jajang mengumumkan sambil membuka pintu dengan desisan pneumatik yang tidak meyakinkan. "Saya hanya perlu mengembalikan denda keterlambatan konsep. Lupa mengajukan perpanjangan untuk teori relativitas minggu lalu." Dia melompat turun dengan gesit.
+
+Sebuah dorongan aneh—campuran antara kepanikan karena jadwalnya kini resmi menjadi bubur kertas dan rasa ingin tahu yang biasanya ia tekan dengan spreadsheet—membuat Budi ikut turun. Udara di luar terasa aneh, berbau seperti debu buku tua, ozon, dan sedikit aroma kebingungan.
+
+Bagian dalam perpustakaan itu adalah labirin rak-rak kayu gelap yang menjulang tinggi, dipenuhi buku-buku dengan judul yang membuat logika Budi berkedut tidak nyaman. "101 Cara Melipat Ruang-Waktu Menggunakan Penjepit Kertas", "Ensiklopedia Lengkap Jamur yang Bisa Bernyanyi Balada Sedih", "Memahami Birokrasi Semut: Sebuah Studi Kasus tentang Pembagian Tugas Pengangkutan Remah Roti", dan favorit pribadinya sejauh ini, "Argumentasi Filosofis Melawan Keberadaan Hari Selasa".
+
+Matanya kemudian tertuju pada sebuah bagian dengan label kecil: "Duplikasi Keliru & Pengembalian Tak Terduga". Dan di sana, terselip di antara "Manual Perbaikan Mesin Kopi yang Bisa Memprediksi Masa Depan (Edisi Rusak)" dan "Kamus Bahasa Isyarat Lumba-Lumba Air Tawar", ada sebuah buku yang *identik* dengan miliknya: "Panduan Praktis Mengelola Kucing Tetangga yang Terlalu Ramah". Namun, buku ini memiliki stiker kecil di sudut kanan bawah. Dengan tangan gemetar, Budi mendekat dan membaca tulisan kecil di stiker itu: *"Edisi Revisi Tak Resmi: Termasuk Lampiran Rahasia Rencana Lima Tahap untuk Dominasi Dunia oleh Hewan Pengerat Berbulu Halus."*
+
+Jantung Budi berdebar. Apakah ini lelucon? Kesalahan cetak kosmik? Atau apakah buku yang sedang dipegangnya, buku dari Perpustakaan Umum Kota yang terhormat, secara tidak sengaja adalah manifesto untuk revolusi hamster global? Apakah "mengelola kucing tetangga" hanyalah kode untuk "menetralisir predator alami utama"? Keringat dingin mulai membasahi kerah kemejanya yang disetrika rapi.
+
+## Benang Merah dan Konsekuensi yang Mungkin Berbulu
+
+Dengan langkah gontai yang sama sekali tidak efisien, Budi kembali ke bis. Pak Jajang sudah duduk di kursi kemudi, bersiul riang sambil membersihkan kacamata dengan kain yang mencurigakan mirip peta rute lama. Wanita tua di depan Budi telah menyelesaikan rajutannya. Hasil akhirnya, yang kini tergeletak di pangkuannya, adalah sebuah topi kecil yang sangat detail, lengkap dengan lubang telinga mungil. Ukurannya? Sempurna untuk... hamster berukuran rata-rata.
+
+Wanita itu menoleh ke Budi, matanya berbinar di balik kacamata tebalnya. "Sudah selesai," katanya lembut, mengangkat topi kecil itu. "Untuk teman barumu nanti. Mereka bilang, pemimpin yang baik selalu butuh aksesori kepala yang pantas." Dia tersenyum penuh arti, atau mungkin hanya senyum ramah seorang nenek biasa. Budi tidak bisa membedakannya lagi.
+
+Bis kembali berjalan, kali ini, secara ajaib, kembali ke rute yang dikenali Budi. Jalanan tampak normal, gedung-gedung kembali membosankan, hukum fisika tampak berlaku seperti biasa. Namun, bagi Budi, semuanya terasa berbeda. Setiap bayangan di sudut jalan tampak seperti pasukan hamster yang sedang berkumpul. Setiap suara decitan terdengar seperti kode rahasia hewan pengerat.
+
+Ketika bis akhirnya mencapai halte tujuan Budi (hanya 47 menit lebih lambat dari jadwal teoretis), dia melompat turun dengan kelegaan bercampur paranoia. Saat bis melaju pergi, dia menoleh ke belakang. Sekilas, di bawah cahaya lampu jalan yang berkedip, dia bersumpah melihat Pak Jajang memakai topi rajutan kecil itu di kepalanya, pas sekali. Pak Jajang tampak mengedipkan mata ke arahnya. Atau mungkin itu hanya ilusi optik yang disebabkan oleh kelelahan, stres, dan kemungkinan keterlibatan tidak sengaja dalam konspirasi interspesies.
+
+Budi Santoso berdiri terpaku di trotoar, memeluk erat buku "Panduan Kucing" (atau "Proklamasi Hamster"?). Malam itu sunyi, kecuali suara angin sepoi-sepoi dan... derap langkah kaki kecil yang cepat. Seekor hamster gemuk berlari melintasi trotoar di depannya, berhenti sejenak tepat di bawah cahaya lampu. Hamster itu menatap lurus ke arah Budi, hidungnya berkedut-kedut. Selama sepersekian detik yang terasa seperti keabadian akuntansi, Budi yakin hamster itu mengangkat kaki depannya dalam gerakan yang mirip salut militer, sebelum akhirnya menghilang ke dalam kegelapan selokan. Budi ditinggalkan sendirian, dengan sebuah buku, sejuta pertanyaan, dan perasaan tidak nyaman bahwa dunia mungkin jauh lebih aneh—dan jauh lebih berbulu—daripada yang pernah ia catat dalam pembukuan hidupnya.
+
+---
+**Illustration:** "A comically anxious accountant in a slightly-too-tight suit, clutching a book titled 'Managing Friendly Neighbor Cats (Hamster Uprising Edition?)', standing bewildered on a dark city sidewalk as a ridiculously large, fluffy hamster wearing a tiny knitted hat gives him a military salute before disappearing into a sewer grate. In the background, a quirky city bus (Route 7X) drives away, with the bus driver vaguely visible wearing an identical tiny hat."

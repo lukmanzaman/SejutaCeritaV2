@@ -1,0 +1,42 @@
+# Tetesan Kosmis Di Atas Komidi Putar
+
+## Prolog Mengenai Perpipaan dan Pertanda Buruk
+
+Bambang Sukoco bukanlah orang yang mudah percaya pada pertanda, kecuali jika pertanda itu datang dalam bentuk tetesan air ritmis dari keran kamar mandinya. Keran itu, sebuah artefak perunggu kusam peninggalan era ketika pipa ledeng dianggap sebagai puncak kemewahan futuristik (dan mungkin sedikit sihir hitam), telah memutuskan untuk mengadopsi kepribadian baru. Alih-alih bocor dengan cara biasa yang menjengkelkan—tetes... tetes... tetes—keran Bambang memilih irama yang lebih kompleks: *tes.. tes-tes... tuk... tes...* Seolah-olah ia sedang mencoba mengetuk pesan penting dalam kode yang hanya dipahami oleh tukang ledeng kuno atau mungkin lumba-lumba yang sangat bosan.
+
+Selama tiga hari dua malam, Bambang duduk di tepi bak mandi dengan buku catatan dan pensil (karena ponselnya kehabisan baterai setelah mencoba merekam suara tetesan untuk dianalisis oleh aplikasi pengenal lagu yang hasilnya selalu 'Tidak Dikenal, Mungkin Paus Sedang Sedih'), mencoba memecahkan kode tersebut. Apakah itu permintaan tolong? Peringatan bencana? Atau, kemungkinan yang lebih mengerikan, undangan ke pesta teh bawah tanah yang diselenggarakan oleh koloni lumut pipa?
+
+Sementara Bambang tenggelam dalam kriptografi perpipaan, di ujung jalan, sebuah entitas lain yang penuh misteri dan potensi bahaya laten telah muncul: Pasar Malam Keliling "Cahaya Senja Abadi". Pasar malam ini muncul entah dari mana, seperti jamur ajaib setelah hujan atau tagihan pajak tak terduga. Daya tarik utamanya adalah sebuah Bianglala raksasa yang tampak reyot secara artistik, berputar dengan kecepatan yang tampaknya diatur oleh kemauan angin atau mungkin *mood* operatornya yang muram. Dari kejauhan, samar-samar terdengar alunan musik caliope yang ceria namun mengganggu, nadanya hampir, *hampir* mirip dengan irama tetesan keran Bambang. Sebuah kebetulan yang terlalu rapi untuk diabaikan oleh pikiran yang sudah terlanjur curiga seperti miliknya.
+
+## Investigasi Arum Manis dan Gondola yang Mengintai
+
+Teori pertama Bambang adalah sabotase. Jelas sekali. Pasti Pak Sutisna, tetangga sebelahnya yang pensiunan pemain terompet Angkatan Laut dan kini menghabiskan hari-harinya memoles koleksi prangko bergambar burung camar. Mungkin Pak Sutisna iri dengan ketenangan hidup Bambang (yang sebenarnya tidak tenang sama sekali berkat keran itu) dan memutuskan untuk melancarkan perang psikologis melalui saluran air. Sebuah rencana jahat yang licik dan, sejujurnya, agak terlalu imajinatif untuk seorang kolektor prangko.
+
+Untuk menjernihkan pikiran (atau lebih tepatnya, untuk mencari bukti lebih lanjut), Bambang memutuskan mengunjungi Pasar Malam "Cahaya Senja Abadi". Udara dipenuhi aroma popcorn gosong dan janji-janji kemenangan palsu dari stan lempar gelang. Di tengah keramaian, Bambang melihatnya: seorang penjual arum manis dengan tatapan mata yang terlalu tajam untuk seseorang yang pekerjaannya melibatkan gula dan tongkat. Penjual itu, yang memakai papan nama bertuliskan "Gula Manis" (sebuah nama yang kurang kreatif), tampak menatap lurus ke arah rumah Bambang. Ketika mata mereka bertemu, Gula Manis tersenyum tipis, senyum yang mengatakan, "Saya tahu tentang keran Anda, dan mungkin lebih banyak lagi."
+
+Merasa diawasi, Bambang memutuskan untuk mendapatkan sudut pandang yang lebih baik. Dia membeli tiket untuk Bianglala yang meragukan itu. Operatornya, seorang pria kurus dengan kumis melintang bernama Putar (lagi-lagi, nama yang kurang imajinatif), mengangguk singkat saat Bambang naik ke gondola yang berderit. Saat gondola mencapai titik tertinggi, memberikan pemandangan panorama atap-atap rumah dan antena TV yang bengkok, Putar tampak sengaja memperlambat putaran. Sangat lambat. Cukup lambat bagi Bambang untuk melihat dengan jelas jendela kamar mandinya. Dan di sana, di bawah cahaya lampu neon redup, keran perunggu itu masih setia meneteskan iramanya yang misterius. *Tes.. tes-tes... tuk... tes...* Seolah mengejeknya dari kejauhan.
+
+Ini bukan kebetulan. Ini konspirasi. Konspirasi pasar malam yang melibatkan arum manis, operator Bianglala, dan mungkin Pak Sutisna sebagai dalang tersembunyinya.
+
+## Pembongkaran Keran dan Wahyu Hidrolik
+
+Kembali ke rumah, diliputi paranoia dan sedikit mual akibat putaran Bianglala yang tidak stabil, Bambang mencapai titik puncaknya. Cukup sudah dengan kode dan konspirasi. Saatnya tindakan langsung. Dengan bersenjatakan kunci inggris warisan kakeknya (yang lebih sering digunakan untuk membuka kaleng cat daripada memperbaiki pipa), Bambang menyerang keran itu.
+
+Dengan putaran terakhir yang penuh tenaga (dan sedikit geraman frustrasi), kepala keran terlepas. Bambang mengintip ke dalam, mengharapkan melihat pipa berkarat atau mungkin sarang laba-laba purba. Tapi yang dia temukan jauh lebih aneh. Di dalam mekanisme keran, bukan hanya katup biasa, melainkan serangkaian roda gigi mini, tuas kecil, dan pegas rumit yang menyerupai bagian dalam jam saku atau kotak musik yang sangat kecil dan sangat basah. Mekanisme inilah yang mengatur aliran air menjadi tetesan berirama yang membingungkan itu.
+
+Pada saat yang sama, musik caliope dari pasar malam tiba-tiba menjadi sangat keras, volumenya naik seolah seseorang baru saja menyalakan *sound system* raksasa. Dan kali ini, tidak ada keraguan: melodi musik itu *persis* sama dengan irama tetesan keran. *Tes.. tes-tes... tuk... tes...* dimainkan dengan organ uap yang riang gembira.
+
+Sebuah bola lampu imajiner (mungkin 40 watt, agak redup) menyala di atas kepala Bambang. Dia teringat cerita samar dari agen properti tentang pemilik rumah sebelumnya: seorang insinyur eksentrik bernama Profesor Alir yang terobsesi dengan "mekanika fluida puitis" dan menghilang secara misterius setelah membangun sebagian besar wahana di Pasar Malam "Cahaya Senja Abadi".
+
+Keran ini bukan alat komunikasi supernatural. Ini bukan sabotase Pak Sutisna. Ini adalah... *remote control*. Remote control hidrolik yang absurd dan luar biasa tidak efisien untuk mengatur kecepatan putaran Bianglala di ujung jalan. Setiap tetesan mengirimkan denyut tekanan mikro melalui jaringan pipa bawah tanah yang rumit (dan mungkin ilegal) langsung ke mekanisme Bianglala. Gula Manis dan Putar bukanlah agen rahasia; mereka hanyalah karyawan cemas yang tahu bahwa jika keran itu berhenti bocor dengan benar, atraksi utama mereka akan berhenti berfungsi (atau lebih buruk, berputar tak terkendali dan meluncurkan penumpang ke konstelasi tetangga).
+
+## Epilog Tentang Kompromi dan Musik Air
+
+Bambang Sukoco kini menghadapi dilema moral yang tidak pernah dia bayangkan. Memperbaiki keran berarti menyelamatkan tagihan airnya, tetapi juga menghancurkan mata pencaharian Gula Manis dan Putar, serta satu-satunya sumber hiburan malam di lingkungan yang agak membosankan itu. Membiarkannya bocor berarti mendukung ekonomi lokal yang aneh, tetapi juga pemborosan air yang tidak bertanggung jawab dan suara *tes.. tes-tes... tuk... tes...* yang terus-menerus menggerogoti kewarasannya.
+
+Akhirnya, Bambang menemukan solusi yang hanya bisa terpikirkan oleh seseorang yang telah menatap keran bocor selama tiga hari: kompromi. Dia tidak memperbaiki mekanisme internalnya, tetapi dia memasang selang kecil yang mengalirkan air tetesan itu ke dalam serangkaian botol kaca berisi air dengan ketinggian berbeda, menciptakan instrumen perkusi air buatannya sendiri.
+
+Kini, setiap malam, lingkungan itu disuguhi dua pertunjukan: Bianglala yang berputar dengan kecepatan yang sedikit tidak menentu (tergantung pada apakah Bambang sedang ingin membuat komposisi musik air yang cepat atau lambat), dan konser solo Bambang Sukoco di kamar mandinya, memainkan melodi tetesan kosmis pada instrumen botolnya. Pak Sutisna kadang-kadang datang berkunjung, bukan untuk menyabotase, tetapi untuk menawarkan diri bermain terompet mengiringi musik air Bambang. Kehidupan, seperti pipa ledeng tua, memang penuh kejutan yang aneh dan lembap.
+
+---
+**Illustration:** "A man wearing pajamas and a thoughtful expression sits on the edge of a bathtub, conducting an orchestra of glass bottles filled with varying levels of water, connected by small hoses to a dripping, ornate bronze faucet. Outside the bathroom window, visible in the night sky, a brightly lit Ferris wheel from a nearby carnival spins erratically. The overall mood is whimsical and slightly absurd, with musical notes made of water droplets floating in the air."

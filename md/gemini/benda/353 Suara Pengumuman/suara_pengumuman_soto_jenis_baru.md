@@ -1,0 +1,68 @@
+# Balada Sendok Spork dan Frekuensi Misterius
+
+Kota Gerimis Abadi hidup sesuai namanya. Bukan gerimis romantis yang membuat orang ingin menulis puisi atau minum cokelat panas di depan perapian (kota ini tidak punya perapian, terlalu lembap, kayu pun enggan terbakar). Ini adalah gerimis jenis lain: gerimis yang gigih, monoton, dan sedikit mengganggu, seolah langit lupa mematikan keran sebelum pergi berlibur entah ke mana. Di tengah simfoni tetesan air yang tak berkesudahan inilah, Pak Slamet, seorang pria paruh baya dengan kumis yang tampak merenungkan makna tetesan air hujan, mendorong gerobak sotonya. Soto Pak Slamet bukanlah soto biasa; itu adalah Soto Ayam Kampung Standar Tanpa Kejutan, sebuah pilar kestabilan di dunia yang—belakangan ini—terasa semakin aneh.
+
+Keanehan dimulai bukan dengan soto, tetapi dengan suara. Suara pengumuman misterius yang mulai terdengar tiga minggu lalu. Tidak ada yang tahu dari mana asalnya. Frekuensinya tidak teratur, kadang muncul di pagi buta saat ayam jago pun masih berdebat apakah sudah saatnya berkokok, kadang di tengah hari bolong saat lalat pun terlalu lelah untuk terbang. Suaranya... sulit dideskripsikan. Beberapa warga menggambarkannya seperti suara paus sperma yang mencoba berkumur dengan sup alfabet sambil membaca daftar belanjaan yang hilang. Yang lain bersikeras itu lebih mirip suara mesin jahit raksasa yang sedang menjahit lubang hitam kecil di angkasa. Yang jelas, itu bukan suara pengumuman biasa dari masjid, balai desa, atau penjual obat keliling. Itu adalah suara yang membuat bulu kuduk berdiri, bukan karena seram, tapi karena absurditasnya yang sonik.
+
+## Suara dari Antah Berantah dan Soto yang Berubah Arah
+
+Pak Slamet, pada awalnya, mencoba mengabaikan suara itu. Ia punya ayam untuk direbus, kuah untuk dibumbui, dan pelanggan untuk dilayani. Namun, suara itu, dengan intonasinya yang membingungkan antara perintah dan pertanyaan eksistensial (seperti "Apakah... Anda... sudah... mencuci... piring... SEMESTA?"), mulai meresap ke dalam benaknya. Atau mungkin, meresap ke dalam kuah sotonya. Sulit dibedakan di Kota Gerimis Abadi.
+
+"Pak Slamet," kata Bu Retno suatu pagi, sambil menyeruput kuah soto dengan khidmat. Bu Retno adalah pelanggan tetap yang memiliki hobi unik mengumpulkan awan berbentuk aneh dalam toples kaca (bagaimana caranya adalah misteri lain di kota ini). "Soto Bapak hari ini rasanya... berbeda. Ada sedikit nuansa... penyesalan masa lalu dan harapan samar akan ditemukannya kaus kaki yang hilang sebelah?"
+
+Pak Slamet mengernyit. "Masa, Bu? Resepnya sama saja kok. Mungkin ayamnya kemarin habis nonton sinetron sedih?"
+
+Tapi Bu Retno benar. Sesuatu telah berubah. Dan itu bukan hanya karena suara misterius yang baru saja terdengar lagi, kali ini bunyinya seperti gabungan antara klakson kapal feri dan kucing yang tersedak benang wol. Perubahan itu datang dari Pak Slamet sendiri. Mungkin karena bosan, mungkin karena pengaruh frekuensi aneh, atau mungkin karena suatu malam ia tak sengaja menumpahkan sebotol kecil minyak angin cap badak merenung ke dalam panci kuahnya. Apapun alasannya, Pak Slamet memutuskan untuk bereksperimen.
+
+Eksperimennya dimulai secara sederhana. Menambahkan sedikit lebih banyak merica. Mengganti serai dengan batang ilalang pilihan. Tapi kemudian, terinspirasi (atau terganggu) oleh suara pengumuman yang semakin aneh (kemarin terdengar seperti instruksi merakit furnitur dari IKEA tapi dalam bahasa lumba-lumba), Pak Slamet melakukan lompatan kuantum.
+
+Ia mulai menambahkan bahan-bahan yang tidak akan Anda temukan di buku resep mana pun, bahkan buku resep yang ditulis oleh koki surealis. Ada "Kristal Embun Fajar"—dikumpulkan dengan susah payah menggunakan saringan teh dan doa-doa spesifik pada jam-jam tertentu sebelum matahari benar-benar memutuskan untuk bangun. Ada "Mi Ekor Komet"—sebenarnya mi telur biasa, tapi direndam dalam air hujan yang telah didiamkan di bawah cahaya bulan purnama selama tiga siklus sambil diperdengarkan lagu keroncong lawas. Dan yang paling penting, kuahnya sekarang memiliki properti yang aneh: warnanya berubah-ubah tergantung pada tingkat kecemasan kolektif di kota pada hari itu. Kadang kuning cerah, kadang biru muram, kadang hijau lumut yang mencurigakan.
+
+Sebagai sentuhan akhir, ia selalu mengaduk sotonya berlawanan arah jarum jam menggunakan sebuah *spork* (sendok garpu) plastik bekas yang ia temukan di dekat rel kereta api tak terpakai. Spork ini, menurut legenda urban lokal yang diciptakan Pak Slamet sendiri lima menit sebelumnya, pernah diberkati oleh seorang dukun keliling yang bingung saat ditanya arah jalan. Detail ini tampak sepele, hanya kebiasaan aneh seorang penjual soto. Tak ada yang menganggapnya penting.
+
+Lahirlah "Soto Kuantum Rasa Kecapi". Kenapa rasa kecapi? Tidak ada yang tahu. Bahkan Pak Slamet pun tidak. Nama itu muncul begitu saja di kepalanya saat suara pengumuman terdengar sangat mirip petikan kecapi yang dimainkan oleh gurita mabuk.
+
+## Efek Samping yang Tidak Tercantum di Menu
+
+Reaksi pertama terhadap Soto Kuantum Rasa Kecapi sangat beragam, seperti spektrum warna kuahnya. Pelanggan pertama, Pak Bejo si tukang reparasi jam, setelah menghabiskan semangkuk, tiba-tiba fasih berbahasa Prancis logat Normandia selama lima belas menit sebelum kembali normal, meskipun ia tidak pernah belajar bahasa Prancis seumur hidupnya. Ia hanya bisa mengingat kata "omelette du fromage" setelahnya.
+
+Bu Retno, setelah mencicipi versi baru, melaporkan bahwa salah satu awan koleksinya di toples tiba-tiba berbentuk persis seperti replika mini Menara Eiffel. Ia senang sekaligus bingung.
+
+Seorang pemuda bernama Dodi, yang selalu mengeluh tentang sinyal internet yang buruk, setelah makan soto tersebut, mendapati ponselnya bisa menangkap siaran radio dari stasiun luar angkasa fiktif yang memutar lagu-lagu disko alien tahun 70-an.
+
+Berita tentang soto ajaib ini menyebar lebih cepat daripada gerimis di Kota Gerimis Abadi. Orang-orang datang dari desa sebelah, bahkan dari kota besar yang berjarak dua jam perjalanan (jika tidak macet karena rombongan bebek menyeberang jalan). Mereka datang bukan hanya karena penasaran, tetapi juga karena harapan. Ada yang berharap menemukan kunci motor yang hilang seminggu lalu. Ada yang berharap tiba-tiba memahami teori relativitas umum. Ada juga yang hanya ingin merasakan sensasi kuah yang berubah warna saat mereka memikirkan cicilan panci.
+
+Pak Slamet sendiri tetap tenang di tengah kehebohan. Ia hanya terus mengaduk sotonya dengan spork keramatnya, berlawanan arah jarum jam, sambil sesekali mendengarkan suara pengumuman misterius yang kini terdengar seperti paduan suara penguin yang mencoba menyanyikan lagu kebangsaan. Ia menaikkan harga sotonya sedikit, bukan karena serakah, tapi karena harga "Kristal Embun Fajar" ternyata cukup fluktuatif tergantung musim kawin capung.
+
+Sementara itu, suara pengumuman itu terus menjadi topik pembicaraan. Teori konspirasi bermunculan. Ada yang bilang itu suara alien yang mencoba berkomunikasi. Ada yang bilang itu proyek rahasia pemerintah untuk mengendalikan pikiran warga melalui frekuensi rendah (meskipun efeknya sejauh ini hanya membuat orang ingin makan soto aneh). Ada juga kelompok kecil yang percaya itu adalah suara arwah leluhur yang sedang komplain tentang kualitas sinyal TV lokal. Suara itu menjadi fokus utama keanehan di kota, semacam bintang utama dalam drama absurd ini.
+
+## Hari Penghitungan Frekuensi dan Misteri Spork Terkuak
+
+Puncaknya terjadi pada suatu Selasa Kliwon yang gerimisnya terasa lebih antusias dari biasanya. Suara pengumuman misterius itu tiba-tiba menjadi lebih keras, lebih sering, dan nadanya terdengar... mendesak? Seolah-olah ia akan mengumumkan sesuatu yang sangat penting, seperti pemenang undian berhadiah setrika uap antar galaksi atau jadwal kedatangan hujan meteor permen kapas. Seluruh kota menahan napas, menunggu wahyu sonik tersebut. Orang-orang berhenti di jalan, menengadah ke langit yang kelabu, mencoba menentukan arah suara.
+
+Di saat yang sama, di depan gerobak Pak Slamet, antrean mengular lebih panjang dari biasanya. Kuah Soto Kuantum hari itu berwarna ungu berkilauan dengan bintik-bintik perak, menandakan tingkat antisipasi kolektif yang tinggi. Pak Slamet, dengan tenang seperti biksu Zen yang baru saja menemukan pencerahan dalam bentuk diskon supermarket, sedang mengaduk panci besarnya. Berlawanan arah jarum jam. Dengan spork plastik keramatnya.
+
+Tepat ketika suara pengumuman mencapai crescendo—bunyinya kini mirip ledakan supernova yang dibungkus dalam selimut beludru—sesuatu yang lain terjadi. Bukan dari langit, tapi dari mangkuk-mangkuk soto.
+
+Semua orang yang sedang atau baru saja menyantap Soto Kuantum Rasa Kecapi tiba-tiba merasakan sensasi aneh. Bukan teleportasi atau kefasihan bahasa asing kali ini. Mereka semua, serempak, mulai melayang sekitar lima senti di atas tanah. Tidak tinggi, hanya cukup untuk membuat ujung sepatu mereka basah oleh genangan air hujan alih-alih solnya. Mereka saling pandang dengan ekspresi campuran antara panik dan geli. Beberapa anak kecil malah tertawa girang.
+
+Dan tepat pada momen absurditas mengambang itu, sumber suara pengumuman misterius terungkap. Bukan alien, bukan pemerintah, bukan arwah leluhur. Sebuah mobil van es krim tua dari kota tetangga, yang sistem pengeras suaranya rusak parah dan terjebak memutar rekaman promosi yang terdistorsi ("Es Krim Lumer di Mulut, Bukan di Tangan... SEMESTA... Cuci Piring... Omelette?") secara acak, kebetulan lewat di perbatasan kota. Pantulan suara dari perbukitan dan kondisi atmosfer yang lembap telah mengubahnya menjadi teka-teki akustik selama berminggu-minggu. Misteri besar yang menghantui Kota Gerimis Abadi ternyata hanyalah jingle es krim rusak. Sebuah antiklimaks yang begitu sempurna hingga terasa puitis.
+
+Orang-orang perlahan turun kembali ke tanah, sedikit kecewa karena misterinya begitu... biasa. Tapi kemudian mereka sadar, mereka baru saja melayang. Dan penyebabnya jelas bukan jingle es krim. Pandangan mereka beralih ke Pak Slamet, yang masih mengaduk sotonya, tampak sama sekali tidak terpengaruh oleh levitasi massal atau pengungkapan sumber suara.
+
+Seorang profesor fisika nyentrik dari universitas lokal, yang kebetulan sedang antre soto untuk "studi lapangan", tiba-tiba menunjuk ke arah spork Pak Slamet dengan mata terbelalak. "Spork itu! Dan arah adukannya! Berlawanan arah jarum jam! Dengan bahan-bahan kuantum itu... dan mungkin air dari pipa bocor di belakang warung Bapak yang kebetulan melewati deposit mineral langka... Ini menciptakan medan gravitasi mikro temporer yang tidak stabil!"
+
+Semua mata tertuju pada spork plastik sederhana itu. Benda yang tampak begitu remeh, kebiasaan sepele Pak Slamet, ternyata adalah kunci dari fenomena aneh sotonya. Bukan suara pengumuman, bukan kristal embun fajar saja, tapi kombinasi spesifik antara bahan absurd, alat pengaduk yang diberkati secara tidak sengaja, dan putaran anti-jarum jam yang konsisten.
+
+## Normalitas Baru yang Sedikit Mengambang
+
+Setelah hari yang aneh itu, Kota Gerimis Abadi mencoba kembali normal. Yah, senormal mungkin untuk kota yang gerimisnya abadi dan punya soto yang bisa membuat orang melayang atau berbicara bahasa Prancis. Van es krim diperbaiki, dan suara pengumuman misterius itu hilang, digantikan oleh jingle standar yang ceria namun tetap sedikit sumbang.
+
+Soto Kuantum Rasa Kecapi menjadi atraksi utama kota. Pak Slamet tetap rendah hati, meskipun sekarang kadang-kadang didatangi oleh ilmuwan, pemburu anomali, dan orang-orang yang hanya ingin tahu apakah soto hari ini bisa membantu mereka mengingat di mana menaruh kacamata. Ia dengan bijak menolak permintaan untuk membuat soto yang bisa memenangkan lotre atau membuat mantan pacar menyesal. "Soto saya hanya untuk pengalaman kuliner yang sedikit... berbeda," katanya sambil tersenyum tipis.
+
+Bapak Inspektur Purnomo dari "Departemen Fenomena Kuliner Tak Terjelaskan" (sebuah departemen baru yang dibentuk khusus untuk kasus Pak Slamet) datang untuk melakukan inspeksi. Setelah mencicipi semangkuk soto (yang hari itu berwarna jingga cerah dan membuatnya tiba-tiba jago bermain yoyo selama sepuluh menit), ia hanya bisa menggelengkan kepala, menulis "Aman dikonsumsi, efek samping di luar tanggung jawab pemerintah" di formulirnya, lalu pergi sambil bergumam tentang kemungkinan membuka cabang soto kuantum di ibu kota.
+
+Kehidupan di Kota Gerimis Abadi terus berjalan. Gerimis tetap turun. Orang-orang tetap makan soto Pak Slamet, kadang melayang sedikit, kadang menemukan inspirasi aneh, kadang hanya menikmati rasanya yang unik. Spork keramat itu kini dipajang di etalase kecil di gerobak Pak Slamet saat tidak digunakan, menarik lebih banyak perhatian daripada menara jam kota yang miring. Kota itu mungkin telah kehilangan misteri suara pengumumannya, tetapi ia mendapatkan sesuatu yang jauh lebih aneh dan lezat sebagai gantinya. Dan entah kenapa, itu terasa... pas.
+
+---
+**Illustration:** "A slightly chaotic street scene in a perpetually drizzly Indonesian town. In the foreground, Pak Slamet, a middle-aged man with a thoughtful mustache, calmly stirs a large pot of brightly colored, shimmering purple soup in his food cart using a plastic spork. Several customers around the cart are floating about five centimeters off the ground, looking surprised but not panicked. In the background, a rusty, old ice cream van drives away, its loudspeaker faintly visible. The overall mood is whimsically absurd and damp."

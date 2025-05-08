@@ -1,0 +1,42 @@
+# Evolusi Perut Buncit Menuju Purba
+
+## Aplikasi yang Mengubah Segalanya (Terutama Nafsu Makan)
+
+Budi Man menatap perutnya di cermin dengan ekspresi yang merupakan campuran antara kekecewaan mendalam dan rasa ingin tahu yang samar-samar – seolah-olah perut itu adalah artefak alien yang secara misterius muncul di tengah ruang tamunya semalam. Perut itu memang bukan alien, tentu saja. Itu adalah hasil dari dedikasi bertahun-tahun pada makanan olahan, gaya hidup kurang gerak, dan keyakinan teguh bahwa gravitasi memiliki dendam pribadi terhadap lingkar pinggangnya.
+
+"Ini tidak bisa dibiarkan," gumam Budi pada bayangannya, yang tampaknya setuju dengan mengembungkan perut itu sedikit lagi sebagai tanda solidaritas. Solusinya, seperti solusi untuk sebagian besar masalah modern, datang dari kilatan notifikasi ponselnya: iklan untuk aplikasi diet terbaru yang sedang viral, "PaleoPal Pro+ Ultra". Aplikasi ini menjanjikan transformasi tubuh kembali ke "puncak kebugaran manusia purba" hanya dengan mengikuti panduan makan ala nenek moyang Zaman Batu. Kedengarannya cukup logis, pikir Budi. Lagipula, siapa yang pernah melihat lukisan gua tentang manusia purba yang mengeluh tentang berat badan?
+
+Proses instalasi berjalan mulus, diiringi musik latar yang terdengar seperti genderang suku yang dimainkan pada keyboard Casio murahan. Antarmukanya bersih, menampilkan gambar-gambar daging panggang yang tampak heroik dan buah beri liar yang berkilauan embun. Minggu pertama berjalan fantastis. Budi merasa lebih energik, meskipun sedikit bingung mengapa ia mulai merasa ingin menggeram pada tukang pos.
+
+## Konten Tambahan yang Meragukan
+
+Masalah dimulai pada minggu kedua. Sebuah notifikasi *pop-up* muncul: "Tingkatkan Pengalaman Paleo Anda! Unduh DLC: **Insting Pemburu Zaman Batu Tingkat Lanjut** – Hanya Rp 49.999!"
+
+Budi mengernyit. DLC? Untuk aplikasi diet? Bukankah itu biasanya untuk *video game* di mana Anda membayar ekstra untuk mendapatkan topi virtual yang konyol atau pedang yang menyala? Ia mengabaikannya. Namun, aplikasi itu mulai bertingkah aneh. Resep daging panggang favoritnya terkunci. Penghitung kalorinya menunjukkan angka-angka acak yang tampak seperti kode pos prasejarah. Pesan kesalahan muncul: "PERINGATAN: Kekurangan Insting Pemburu Dapat Menyebabkan Kegagalan Menangkap Mangsa (atau Diskon Supermarket)."
+
+Dengan enggan, Budi membeli DLC itu. Seketika, ponselnya bergetar hebat, menampilkan animasi singkat seekor manusia gua mengejar seekor mammoth kartun. Anehnya, Budi merasakan gelombang energi baru. Keesokan paginya, dalam perjalanan ke kantor, ia mendapati dirinya secara refleks membungkuk dan mengendap-endap di belakang pot tanaman besar, matanya tertuju pada sekawanan merpati yang sedang asyik mematuk remah roti. Ia berhasil menahan diri sebelum benar-benar menerkam, tetapi beberapa pejalan kaki menatapnya dengan pandangan yang menyiratkan bahwa mungkin ia lupa minum obat paginya.
+
+Tak lama kemudian, DLC lain muncul: "**Kemampuan Mengidentifikasi Umbi-umbian Beracun** (Diskon Akhir Pekan!)", diikuti oleh "**Teknik Membuat Api Unggun Tanpa Korek Api** (Membutuhkan DLC 'Insting Pemburu')", dan yang paling membingungkan, "**Seni Lukis Gua Digital Tingkat Pemula**". Budi, yang kini terjebak dalam ekosistem PaleoPal, terus membeli. Akibatnya, perilakunya semakin eksentrik. Ia mulai mengendus-endus buah dan sayuran di supermarket dengan intensitas seorang anjing pelacak. Rekan kerjanya melaporkan bahwa Budi mencoba menyalakan api di ruang rapat menggunakan dua buah pulpen dan setumpuk kertas memo (untungnya gagal). Dan presentasi PowerPoint terakhirnya secara misterius menyertakan beberapa slide yang menampilkan gambar bison yang digambar seadanya dengan *mouse*.
+
+## Misteri di Balik Kode Aplikasi
+
+"Ini sudah keterlaluan," Budi bergumam pada dirinya sendiri suatu malam, setelah hampir saja mencoba menguliti sofa kulitnya karena mengira itu adalah "mangsa yang layak". Ia memutuskan untuk menyelidiki. Siapa sebenarnya di balik aplikasi aneh ini?
+
+Pencarian online membawanya ke forum-forum tersembunyi yang didedikasikan untuk PaleoPal Pro+ Ultra. Sebagian besar pengguna tampak puas, berbagi tips tentang cara terbaik "berburu" diskon daging di pasar swalayan atau cara "meramu" salad yang benar-benar "liar". Namun, terselip di antara testimoni antusias itu, ada beberapa utas yang mengkhawatirkan. Pengguna melaporkan mimpi aneh tentang padang rumput luas, dorongan tak terkendali untuk membangun tempat perlindungan dari ranting di halaman belakang mereka, dan ketakutan irasional terhadap benda-benda mengkilap seperti sendok garpu. Ini jelas lebih dari sekadar aplikasi diet. Ini adalah… sesuatu yang lain. Sesuatu yang jauh lebih aneh dan mungkin melibatkan terlalu banyak konsumsi ubi mentah.
+
+Penyelidikan lebih lanjut (yang melibatkan penggunaan mesin pencari yang tidak melacak riwayat Anda, untuk berjaga-jaga) mengarah pada sosok misterius yang hanya dikenal sebagai "Dr. Flintstone". Tidak ada foto, tidak ada biografi, hanya serangkaian postingan blog samar yang ditulis dengan gaya seorang filsuf Zaman Batu yang baru saja menemukan kafein. Dr. Flintstone tampaknya percaya bahwa peradaban modern adalah sebuah kesalahan besar, sebuah penyimpangan dari "kemuliaan primal" umat manusia. Aplikasi PaleoPal, tampaknya, bukanlah alat diet, melainkan langkah pertama dalam rencana besarnya untuk "mengembalikan" manusia ke keadaan aslinya – lengkap dengan berburu, meramu, dan kemungkinan besar, tingkat harapan hidup yang jauh lebih rendah. DLC itu bukanlah fitur tambahan; itu adalah *firmware update* untuk jiwa manusia. Sebuah *patch* evolusi.
+
+## Pilihan Terakhir: Kembali ke Masa Depan atau Terjebak di Masa Lalu?
+
+Puncaknya datang dalam bentuk notifikasi terakhir, yang paling mengganggu dari semuanya: "Selamat! Anda Siap untuk Tingkat Tertinggi Evolusi! Unduh DLC Eksklusif: **Kesadaran Kolektif Gua** – Bergabunglah dengan Pikiran Primal!" Harganya? "Jiwa modern Anda (dan biaya langganan bulanan yang sedikit lebih mahal)."
+
+Budi menatap tombol "Unduh Sekarang" dengan perasaan campur aduk antara ngeri dan, anehnya, sedikit tergoda. Bagian dari dirinya, bagian yang kini terbiasa mengendus buah alpukat seolah sedang mencari truffle, bertanya-tanya seperti apa rasanya menjadi bagian dari kesadaran kolektif gua. Apakah akan ada rapat mingguan? Apakah mereka akan membahas strategi berburu yang lebih baik atau hanya saling menggeram dalam harmoni?
+
+Namun, bagian lain dari dirinya – bagian yang masih samar-samar mengingat kenikmatan pizza pepperoni dan kenyamanan tidak harus khawatir tentang serangan beruang gua dalam perjalanan ke kamar mandi – berteriak "TIDAK!". Dengan jari gemetar, Budi menekan tombol 'Uninstall'.
+
+Aplikasi itu menghilang dari ponselnya dalam kilatan cahaya virtual yang antiklimaks. Keheningan menyelimuti apartemen Budi, hanya dipecah oleh suara perutnya yang keroncongan – kali ini bukan karena insting purba, melainkan karena keinginan sederhana akan semangkuk mi instan.
+
+Kehidupan Budi perlahan kembali normal. Berat badannya mungkin kembali ke angka semula, tetapi setidaknya ia tidak lagi merasa perlu melolong ke arah bulan purnama atau mencoba membuat perkakas dari tulang ayam sisa makan malam. Namun, beberapa efek samping tetap ada. Ia masih mendapati dirinya tanpa sadar mengendus-endus melon di supermarket. Dan terkadang, di tengah malam, ia terbangun dengan keinginan yang tak tertahankan untuk makan steak mammoth panggang, sebuah hidangan yang, sejauh pengetahuannya, tidak tersedia bahkan di restoran paling eksotis sekalipun. Ia belajar untuk hidup dengan keanehan-keanehan kecil ini, sebagai pengingat akan perjalanannya yang singkat namun aneh ke tepi jurang evolusi – semua berkat sebuah aplikasi diet dan konsep DLC yang dibawa terlalu jauh.
+
+---
+**Illustration:** "A slightly overweight man in office attire, Budi Man, hesitantly sniffing a cantaloupe melon in a brightly lit supermarket aisle, while other shoppers look on with mild confusion. In his shopping cart, instead of groceries, are primitive stone tools and a poorly drawn cave painting of a bison on a piece of cardboard. The style should be cartoonish and absurd, capturing the clash between modern life and misplaced primal instincts."

@@ -1,0 +1,50 @@
+# Masalah Patung di Ibukota
+
+## Kota yang Terlalu Ramai untuk Kebaikan Sendiri
+
+Kota Sesak Makmur, sebuah nama yang dipilih oleh komite perencanaan kota yang tampaknya memiliki selera humor lebih kering daripada Gurun Sahara setelah diskon musim panas, adalah tempat di mana konsep "ruang pribadi" dianggap sebagai mitos urban, setara dengan yeti yang bermain ukulele atau politisi yang menepati janji. Bangunan-bangunan saling berdesakan seperti penumpang di gerbong kereta komuter terakhir pada Jumat malam gajian, dan trotoar lebih berfungsi sebagai arena adu sikut daripada jalur pejalan kaki. Di kota inilah Budi Santoso menjalani hari-harinya, seorang pegawai negeri sipil tingkat rendah di Departemen Urusan Fenomena Aneh dan Sedikit Memalukan (DUFASM), sebuah badan pemerintah yang keberadaannya sering kali dilupakan, kecuali ketika seekor merpati berhasil meretas sistem pajak atau muncul laporan tentang pot bunga yang secara spontan menyanyikan lagu-lagu daerah.
+
+Hari itu dimulai seperti biasa: dengan secangkir kopi yang rasanya seperti air bekas cucian kaos kaki dan setumpuk formulir yang menuntut perhatian segera mengenai insiden sekelompok flamingo plastik taman yang membentuk formasi protes menuntut kondisi kerja yang lebih baik. Namun, telepon yang berdering memecah keheningan birokratis itu. Suara di seberang terdengar panik, terputus-putus, melaporkan adanya "patung manusia mendadak" di halte bus dekat Jalan Kepenuhan Raya. Budi menghela napas. Ini pasti lebih menarik daripada flamingo.
+
+## Pertemuan dengan Sumber Kekakuan
+
+Sumber "patung manusia mendadak" itu ternyata adalah seorang wanita bernama Agnes Puspita. Agnes adalah tipe individu yang tampak seolah-olah seluruh beban eksistensi urban modern – mulai dari tetangga yang menyetel musik dangdut koplo pukul tiga pagi hingga antrean tak berujung di mana pun – telah membebani pundaknya yang mungil. Dia bekerja sebagai akuntan junior, profesi yang mengharuskannya menatap angka-angka yang membosankan sepanjang hari, yang mungkin menjelaskan mengapa tatapannya memiliki intensitas yang tidak biasa.
+
+Masalahnya, seperti yang dijelaskan Agnes kepada Budi dengan suara bergetar sambil menghindari kontak mata (suatu keahlian yang sangat berkembang di Kota Sesak Makmur), tatapannya belakangan ini memiliki efek samping yang agak... mengganggu. Ketika seseorang atau sesuatu membuatnya sangat kesal – suara orang menyeruput kopi terlalu keras, orang yang berdiri terlalu dekat di lift, lalat yang berdengung dengan pola yang menjengkelkan – dan dia menatapnya dengan intensitas penuh, orang atau lalat itu akan... membeku. Bukan mati, bukan pula berubah jadi batu sungguhan seperti dalam legenda Yunani kuno yang sering salah dikutip di seminar motivasi. Mereka hanya menjadi kaku, benar-benar diam, dengan ekspresi terakhir mereka terpampang di wajah, sering kali ekspresi kebingungan atau sedikit jengkel. Efeknya, untungnya, hanya sementara, berlangsung antara lima belas menit hingga (dalam kasus seorang telemarketer yang sangat gigih) hampir satu jam. Agnes menyebutnya "Sindrom Tatapan Beku Sementara" atau STBS, sebuah akronim yang terdengar cukup resmi untuk memuaskan dahaga birokrasi.
+
+"Patung" di halte bus adalah seorang pria yang mencoba menyerobot antrean. Agnes, yang sudah lelah setelah delapan jam menatap spreadsheet, tanpa sengaja melepaskan tatapan STBS-nya. Pria itu kini berdiri kaku dengan satu kaki terangkat, tangan meraih pegangan bus, ekspresi kesal membeku di wajahnya. Dia menjadi penghalang lalu lintas pejalan kaki yang signifikan.
+
+## Eskalasi Logistik dan Absurditas Birokratis
+
+Budi, dengan keahlian khas DUFASM, mendekati situasi ini dengan campuran antara kebingungan metodis dan keinginan kuat untuk mengisi formulir yang benar. Formulir 27B/STBS (Laporan Insiden Pembekuan Sementara Akibat Kontak Mata Intens – Edisi Revisi 3.1) segera dikeluarkan. Namun, masalahnya berkembang lebih cepat daripada jamur di musim hujan.
+
+Agnes, yang tinggal di apartemen tipe studio yang ukurannya tak lebih besar dari lemari pakaian orang kaya, terus-menerus terpapar pada hal-hal yang membuatnya kesal. Tetangga sebelah membekukan kucingnya karena mengeong terlalu keras di malam hari (kucing itu kemudian mencair dan tampak sedikit trauma). Pengantar pizza membeku di depan pintu karena salah membawa pesanan. Seorang petugas sensus, yang dengan berani bertanya tentang status perkawinan Agnes pada pukul tujuh pagi di hari Minggu, kini menjadi pajangan permanen yang agak mengerikan di koridor apartemen (setidaknya sampai efeknya hilang).
+
+Kota Sesak Makmur menjadi galeri seni jalanan yang tidak disengaja dan sangat merepotkan. "Patung-patung" Agnes mulai bermunculan di tempat-tempat yang paling tidak nyaman: di tengah eskalator yang padat, di pintu putar gedung perkantoran, bahkan satu kasus dilaporkan terjadi di dalam mesin ATM (korban mencoba menekan tombol yang salah berulang kali).
+
+DUFASM mengadakan rapat darurat. Pejabat dari Departemen Perhubungan mengeluh tentang gangguan lalu lintas. Departemen Kesehatan khawatir tentang potensi bahaya kesehatan dari orang yang tiba-tiba kaku di tempat umum. Dewan Kesenian bahkan mengirim perwakilan yang bertanya apakah mereka bisa mengklaim "patung-patung" itu sebagai instalasi seni performatif dan memungut biaya tiket. Budi hanya bisa mencatat notulen dengan tulisan tangan yang semakin kacau.
+
+Berbagai solusi diusulkan dan dicoba. Agnes diminta memakai kacamata hitam super gelap, tetapi dia malah menabrak tiang lampu (tiang lampu tidak membeku, untungnya). Terapi manajemen amarah dicoba, tetapi terapisnya membeku di tengah kalimat saat menyarankan Agnes untuk "merangkul kejengkelan batinnya". Muncul ide untuk memindahkan Agnes ke daerah terpencil, tetapi daftar tunggu untuk perumahan di daerah terpencil lebih panjang daripada sejarah Kota Sesak Makmur itu sendiri.
+
+## Keripik dan Frekuensi Aneh
+
+Di tengah keputusasaan yang dibumbui aroma kopi basi kantor, Budi memperhatikan sesuatu yang aneh saat meninjau laporan insiden (Formulir 27B/STBS Lampiran C: Detail Tambahan dan Observasi Minor). Sebagian besar korban yang membeku lebih lama dari rata-rata tercatat sedang mengonsumsi atau baru saja mengonsumsi camilan populer di kota itu: "Keripik Riang Rasa Keju Artifisial". Camilan murah meriah ini, yang komposisinya lebih banyak mengandung akronim kimia daripada bahan makanan sebenarnya, tampaknya memperpanjang durasi STBS. Ini bukan solusi, tapi setidaknya ini adalah *sesuatu*.
+
+Penemuan kedua datang secara tidak sengaja. Saat terjebak macet (sebuah kondisi permanen di Kota Sesak Makmur), sistem pengumuman publik di mobil patroli DUFASM yang reyot mengalami gangguan dan mulai menyiarkan musik lift instrumental yang sangat lembut dan membosankan pada frekuensi yang aneh. Anehnya, Budi merasa sedikit lebih tenang, tingkat kejengkelannya pada kemacetan sedikit menurun. Dia mencatat frekuensi itu di balik Formulir Klaim Bensin.
+
+## Klimaks Festival Berdiri Berhimpitan
+
+Kota Sesak Makmur, dalam kebijaksanaannya yang tak terbatas, mengadakan acara tahunan bernama "Festival Berdiri Berhimpitan", sebuah perayaan ironis (atau mungkin tidak ironis sama sekali) terhadap kondisi hidup mereka. Festival ini pada dasarnya adalah kerumunan besar orang yang berdiri sangat dekat satu sama lain di alun-alun kota, mencoba memecahkan rekor dunia untuk kepadatan manusia per meter persegi sambil mendengarkan musik yang terlalu keras dan makan Keripik Riang Rasa Keju Artifisial. Ini adalah mimpi buruk bagi Agnes.
+
+Budi menyadari potensi bencana massal pembekuan. Dengan keberanian yang lahir dari keputusasaan birokratis, dia menyusun rencana gila. Dia meyakinkan (setelah mengisi Formulir Permohonan Darurat 44G/Intervensi Audio Publik) operator sistem pengumuman kota untuk menyiarkan musik lift yang menenangkan itu ke seluruh area festival pada frekuensi spesifik yang dia catat. Dia juga mengorganisir pembagian camilan alternatif gratis – biskuit gandum hambar yang tidak berinteraksi dengan STBS.
+
+Hasilnya adalah pemandangan paling aneh dalam sejarah festival. Ribuan orang berdiri berhimpitan, tetapi alih-alih suasana riuh yang biasa, mereka semua tampak luar biasa tenang, sedikit mengantuk, bergoyang pelan mengikuti irama musik lift yang monoton. Beberapa bahkan tertidur sambil berdiri. Agnes, yang hadir (dipaksa oleh Budi untuk "uji coba lapangan terkontrol"), merasa tingkat kejengkelannya menurun drastis. Hanya satu insiden pembekuan kecil terjadi – seorang pria yang bersikeras memainkan trombon di tengah kerumunan yang tenang.
+
+## Resolusi yang Cukup Memadai
+
+Festival itu dianggap "sukses secara aneh". Agnes tidak menyembuhkan STBS-nya, tetapi dengan kombinasi musik yang menenangkan (dia sekarang membawa pemutar musik portabel yang disetel ke frekuensi itu) dan kesadaran akan pemicunya, insiden pembekuan menjadi jauh lebih jarang. Kota Sesak Makmur, seperti biasa, beradaptasi. Beberapa pengusaha melihat peluang, membuka "Kafe Beku Sementara" di mana orang bisa dengan sengaja membuat teman mereka kesal untuk mendapatkan diskon minuman. Formulir 27B/STBS direvisi lagi (Edisi 4.0) untuk menyertakan kolom "Konsumsi Keripik Riang dalam 24 Jam Terakhir".
+
+Budi kembali ke mejanya, menatap tumpukan formulir baru tentang flamingo plastik yang kini menuntut tunjangan hari raya. Dia menerima memo pujian (Formulir Apresiasi 12K: Penanganan Situasi Sedikit Tidak Biasa dengan Hasil Cukup Memadai). Hidup di Kota Sesak Makmur terus berjalan, padat, menjengkelkan, dan kini, sesekali dihiasi oleh patung manusia sementara yang membeku dalam ekspresi jengkel. Setidaknya, itu menambah sedikit variasi.
+
+---
+**Illustration:** "An extremely crowded city street in 'Kota Sesak Makmur', buildings squeezed together, people packed shoulder-to-shoulder. In the middle, a slightly frazzled woman (Agnes) is glaring intensely at a man attempting to cut in line for a bus, causing him to freeze mid-stride, one leg awkwardly raised, with a comical look of annoyance frozen on his face. A weary-looking civil servant (Budi) stands nearby, clipboard in hand, looking overwhelmed. Add tiny flamingo statues protesting in a corner."

@@ -1,0 +1,40 @@
+# Kegemparan Krisis Korkskru dan Krispi
+
+### Dimulainya Sebuah Obsesi yang Agak Lembek
+
+Di sudut kota yang lebih terkenal karena jumlah lubang jalannya daripada inovasi gastronominya, terdapat sebuah perkumpulan yang eksistensinya hanya diketahui oleh segelintir orang yang sangat berdedikasi, atau mungkin hanya sedikit kurang kerjaan. Namanya adalah "Lingkar Pelestari Lever dan Limpahan Lumbung"—sebuah nama yang sengaja dibuat membingungkan agar rapat tahunan mereka tidak terlalu ramai. Tujuan utama mereka, setidaknya di atas kertas, adalah mengapresiasi mekanisme presisi alat pembuka botol tipe *waiter's friend* atau korkskru pelayan. Namun, seperti banyak hal dalam hidup yang melibatkan komite dan minuman ringan, tujuan sebenarnya telah bermutasi menjadi sesuatu yang jauh lebih... hijau dan berserabut.
+
+Adalah Barnaby Shuttleworth, seorang pria yang koleksi dasi kupu-kupunya melebihi jumlah teman sejatinya, yang pertama kali tersandung—secara harfiah, karena karpet di ruang pertemuan itu sengaja diletakkan miring untuk menguji keseimbangan calon anggota—ke dalam dunia aneh ini. Dia bergabung karena salah paham, mengira "Lever" merujuk pada tuas finansial dan "Lumbung" adalah metafora untuk investasi biji-bijian. Alangkah terkejutnya dia ketika rapat pertama bukan membahas saham blue-chip, melainkan perdebatan sengit selama 45 menit tentang sudut optimal untuk memasukkan sekrup korkskru ke dalam gabus sintetis versus gabus alami.
+
+Pemimpin de facto Lingkar ini adalah Puan Esmeralda Crumb, seorang wanita yang tatapan matanya bisa membuat susu segar langsung menjadi yoghurt Yunani. Di sampingnya biasanya duduk Tuan Horace Pumble, sang arsiparis, yang tugas utamanya adalah mencatat setiap "klik" memuaskan yang dihasilkan oleh alat pembuka botol selama demonstrasi, menggunakan sistem notasi yang ia kembangkan sendiri yang melibatkan simbol musik dan diagram fase bulan.
+
+### Ritual Renyah yang Tak Terduga
+
+Pertemuan mingguan biasanya berjalan dengan pola yang dapat diprediksi: pembacaan risalah minggu lalu (selalu disetujui dengan suara bulat setelah Pumble memastikan tidak ada yang mendengarkan), diikuti oleh presentasi anggota tentang "temuan terbaru" dalam dunia pembuka botol (seringkali hanya katalog dari toko perkakas), dan puncaknya adalah demonstrasi membuka botol limun jahe impor yang harganya tidak masuk akal.
+
+Namun, di akhir setiap pertemuan, terjadilah sesuatu yang membuat Barnaby mengernyitkan dahi lebih keras daripada saat mencoba memahami laporan pajak. Puan Crumb akan mengeluarkan sebuah kotak beludru kusam. Di dalamnya bukan berisi korkskru bertatahkan berlian atau tuas berlapis emas, melainkan sebatang seledri. Bukan sembarang seledri, tentu saja. Ini adalah Seledri Seremonial Pilihan, yang konon ditanam di bawah kondisi pencahayaan rembulan purnama dan hanya disiram dengan air embun pagi yang dikumpulkan oleh perawan (definisi "perawan" dalam konteks ini cukup fleksibel dan sering diperdebatkan dalam sub-komite etika).
+
+Kemudian, dengan khidmat yang biasanya hanya diperuntukkan bagi penobatan raja atau peluncuran ponsel baru, Puan Crumb akan mengambil korkskru paling keramat milik Lingkar—sebuah artefak perunggu yang gagangnya diukir menyerupai ikan paus yang sedang bersin—dan menggunakannya bukan untuk membuka botol, melainkan untuk... melubangi pangkal batang seledri tersebut. "Pembukaan," begitu mereka menyebutnya. Setelah dilubangi, seledri itu akan dioper dari anggota ke anggota, masing-masing menghirup aromanya dalam-dalam seolah-olah itu adalah gas tawa paling murni.
+
+Barnaby pernah memberanikan diri bertanya mengapa. Mengapa seledri? Mengapa korkskru? Mengapa tidak pakai pisau saja, atau mungkin gigi, jika memang harus dilubangi?
+
+Horace Pumble menatapnya dengan pandangan kasihan, seolah Barnaby baru saja mempertanyakan hukum gravitasi atau kelayakan membayar pajak. "Anak muda," katanya, suaranya bergetar karena campuran debu arsip dan kebijaksanaan yang meragukan, "Anda tidak *mengerti*. Ini bukan sekadar melubangi. Ini adalah penyatuan. Penyatuan antara potensi terpendam (yang dilambangkan oleh botol yang belum dibuka, tentu saja) dan kesegaran alamiah (seledri!). Korkskru adalah jembatannya, katalisator kosmik yang..." Penjelasannya berlanjut selama dua puluh menit, melibatkan referensi ke alkimia, feng shui dapur, dan teori string (yang tampaknya memiliki banyak kesamaan dengan serat seledri). Barnaby berhenti mendengarkan setelah Pumble mulai membandingkan bunyi "krek" seledri patah dengan Dentuman Besar.
+
+### Krisis Korkskru dan Konspirasi Kubis
+
+Masalah dimulai ketika Korkskru Ikan Paus Bersin yang keramat itu hilang. Tepat seminggu sebelum Rapat Agung Tahunan di mana Seledri Terbesar Musim Ini akan "dibuka". Kepanikan melanda Lingkar seperti diskon besar-besaran di toko kain. Puan Crumb mondar-mandir dengan langkah yang bisa memecahkan ubin lantai. Tuan Pumble nyaris pingsan di atas tumpukan risalahnya.
+
+Kecurigaan segera jatuh ke mana-mana. Ada faksi sempalan radikal dalam Lingkar, "Kaum Pembuka Putar Progresif," yang percaya bahwa masa depan terletak pada pembuka botol listrik, bukan korkskru manual. Mungkinkah mereka melakukan sabotase? Atau jangan-jangan ini ulah "Aliansi Apresiasi Akar Bit," kelompok rival yang selalu mencibir ritual seledri mereka?
+
+Barnaby, yang merasa sedikit bertanggung jawab karena dialah yang terakhir terlihat mengagumi ukiran ikan paus itu (dia hanya ingin memastikan apakah itu benar-benar bersin atau hanya tersedak plankton), memutuskan untuk melakukan investigasi amatir. Penyelidikannya membawanya ke tempat-tempat aneh: pasar loak yang menjual kenop pintu antik, perpustakaan yang bagian referensinya dijaga oleh seekor kucing pemarah, dan bahkan sesi yoga tawa (dia pikir mungkin ada hubungannya dengan ikan paus bersin, logika memang bukan keahlian Barnaby).
+
+Petunjuk muncul dalam bentuk catatan samar yang ditinggalkan di bawah tatakan gelas di ruang rapat: "Logam bertemu serat di bawah tatapan hijau." Barnaby memutar otak. Logam? Korkskru. Serat? Seledri. Tatapan hijau? Mungkin Puan Crumb saat marah? Atau lampu lalu lintas di persimpangan dekat markas Aliansi Akar Bit?
+
+Setelah seharian penuh mengikuti petunjuk palsu dan hampir bergabung dengan kultus pemuja kembang kol karena salah belok, Barnaby menyadari sesuatu. Catatan itu ditulis di belakang kartu nama seorang ahli reparasi jam. Dan di bengkel reparasi jam itulah, terselip di antara roda gigi kecil dan per yang rumit, dia menemukan Korkskru Ikan Paus Bersin.
+
+Ternyata, Tuan Pumble, dalam keadaan linglung setelah terlalu banyak menghirup aroma seledri minggu lalu, secara tidak sengaja membawanya pulang, mengira itu adalah alat aneh untuk memperbaiki jam sakunya yang rusak. Si ahli reparasi jam, yang bingung melihat alat pembuka botol di antara klien mekanisnya, hanya menyimpannya dengan sopan di laci "Barang Aneh yang Mungkin Diambil Pemiliknya Nanti".
+
+Korkskru itu kembali tepat waktu untuk Rapat Agung. Seledri Terbesar Musim Ini berhasil "dibuka" dengan khidmat. Semua anggota menghirup aromanya, meskipun Barnaby bersumpah dia hanya mencium bau minyak pelumas jam dari korkskru itu. Puan Crumb memberikan anggukan puas, dan Tuan Pumble mulai menulis risalah tentang "Intervensi Takdir dalam Reklamasi Artefak Pembuka". Barnaby hanya bisa menghela napas. Mungkin minggu depan dia akan mencoba bergabung dengan klub pecinta perangko saja. Setidaknya di sana, satu-satunya serat yang perlu dikhawatirkan adalah yang menempel di lem.
+
+---
+**Illustration:** "A dimly lit, slightly dusty room where eccentric people in formal wear are gathered around a table. In the center, a stern woman (Puan Crumb) is solemnly using an ornate, whale-shaped corkscrew to poke a hole in a large celery stalk held on a velvet cushion. Another man (Tuan Pumble) is furiously taking notes nearby with musical symbols. Barnaby Shuttleworth stands to the side, looking utterly bewildered, adjusting his bowtie. The overall mood is absurdly serious, like a secret society performing a ridiculous ritual."

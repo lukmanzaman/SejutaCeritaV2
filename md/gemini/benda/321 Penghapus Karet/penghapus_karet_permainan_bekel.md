@@ -1,0 +1,50 @@
+# Karet Penghapus Jingga dan Takdir Pantulan Bola
+
+## Departemen yang Sebaiknya Tidak Pernah Ada
+
+Di sudut paling berdebu dari gedung pemerintahan yang paling tidak menarik, terselip sebuah departemen yang keberadaannya sering kali hanya berfungsi sebagai bahan lelucon antar pegawai negeri atau pengisi kolom kosong dalam formulir anggaran tahunan: Departemen Regulasi Benda-Benda Kurang Penting (DRBKP). Jika Anda berpikir tugas mereka melibatkan regulasi penjepit kertas atau standar kekenyalan agar-agar, Anda terlalu optimis. Pekerjaan di DRBKP jauh lebih banal dari itu.
+
+Baskoro Pramudya adalah salah satu roda penggerak (atau mungkin lebih tepatnya, salah satu sekrup longgar) di mesin birokrasi DRBKP. Tugas utamanya selama lima belas tahun terakhir adalah menguji daya hapus berbagai merk penghapus karet yang membanjiri pasar. Pekerjaan ini, yang awalnya ia anggap sebagai batu loncatan menuju posisi yang lebih… yah, *penting*, ternyata lebih mirip pasir hisap administratif. Hari-harinya dihabiskan dengan menggoreskan pensil 2B pada kertas HVS 70 gram sesuai standar ISO 9001:DRBKP-SubBagianPenghapus, lalu menghapusnya dengan sampel terbaru, mencatat hasilnya dalam formulir rangkap tujuh, dan mengulanginya hingga jam pulang atau hingga ia lupa namanya sendiri, mana saja yang datang lebih dulu.
+
+Suatu Selasa pagi yang sama membosankannya dengan Selasa-selasa lainnya, sebuah paket tiba di meja Baskoro. Isinya: sebuah penghapus karet berwarna jingga neon yang begitu mencolok hingga nyaris menyakitkan mata. Penghapus itu tidak bermerk, hanya ada kode produksi alfanumerik yang tampak seperti kucing berjalan di atas keyboard. Yang lebih aneh, ia mengeluarkan aroma samar jeruk keprok basi. "Inovasi lagi," gumam Baskoro masam, membayangkan formulir baru yang harus ia isi untuk mendeskripsikan fenomena olfaktori ini.
+
+## Gema Masa Lalu dan Pantulan Tak Terduga
+
+Sementara Baskoro merenungi nasibnya yang terikat pada karet sintetis, dunia luar sedang dilanda demam yang aneh. Bukan demam ekonomi atau politik, melainkan demam bekel. Ya, permainan bola pantul dan biji logam itu. Entah bagaimana, sebuah badan internasional yang baru terbentuk (dan kemungkinan didanai oleh produsen bola karet global) memutuskan untuk menggelar Kejuaraan Bekel Dunia pertama. Dan, dalam putaran takdir yang hanya bisa dijelaskan oleh teori kekacauan atau kesalahan ketik massal, Indonesia ditunjuk sebagai tuan rumah.
+
+Berita ini menyentak Baskoro dari kelesuan birokratisnya. Jauh di lubuk hatinya yang tertimbun laporan pengujian penghapus, bersemayam jiwa seorang mantan maestro bekel. Di masa SD-nya, Baskoro adalah legenda lokal, jemarinya menari di atas lantai menangkap biji-biji logam dengan kecepatan dan keanggunan yang membuat teman-temannya iri (dan terkadang membuatnya tersandung kakinya sendiri). Karirnya terhenti mendadak setelah insiden tragis yang melibatkan lemparan bola terlalu tinggi, kipas angin gantung, dan hidung Bapak Kepala Sekolah yang naas. Sejak itu, ia menggantung biji bekelnya.
+
+Namun, berita Kejuaraan Dunia membakar kembali api yang padam. Dan kebetulan kosmik berikutnya terjadi saat ia iseng menggosokkan penghapus jingga neon itu pada bola bekel tua yang ia simpan di laci mejanya (melanggar setidaknya tiga peraturan kantor tentang penyimpanan barang pribadi non-esensial). Ajaib! Bola itu, ketika dipantulkan, seolah memiliki sistem navigasi internal. Pantulannya presisi, ketinggiannya konsisten, seolah-olah hukum fisika memutuskan untuk mengambil cuti sejenak di sekitar bola tersebut. Baskoro mencoba dengan penghapus lain; hasilnya normal, pantulan acak khas bola bekel murahan. Hanya penghapus jingga beraroma jeruk keprok basi itu yang memiliki efek anomali ini.
+
+Sebuah rencana gila mulai terbentuk di benak Baskoro. Rencana yang melibatkan cuti tahunan, formulir pendaftaran kejuaraan yang rumitnya mengalahkan formulir pajak, dan penyelundupan ilegal sebuah penghapus karet milik negara.
+
+## Latihan di Bawah Radar dan Kemunculan Mongolia
+
+Baskoro berlatih secara sembunyi-sembunyi di gudang arsip DRBKP setelah jam kerja, di antara tumpukan laporan pengujian staples dan risalah rapat tentang standarisasi warna tinta stempel. Dengan bantuan penghapus jingga (yang ia beri nama sandi "Si Jeruk Ajaib"), kemahirannya kembali dengan cepat. Pantulan bolanya begitu akurat, ia bisa memprediksi posisi jatuhnya biji bekel dengan presisi nanometer (atau setidaknya begitulah rasanya).
+
+Pendaftaran kejuaraan ternyata lebih mudah dari yang ia duga, terutama karena panitia tampak lebih sibuk berdebat tentang jenis kudapan resmi turnamen daripada memeriksa kualifikasi peserta. Baskoro berhasil masuk sebagai kontestan independen.
+
+Babak penyisihan berjalan mulus. Lawan-lawannya, para pemain bekel amatir yang bersemangat namun kurang presisi, dibuat tak berdaya oleh pantulan bola Baskoro yang nyaris melawan gravitasi. Ia melaju ke babak perempat final dengan mudah, hanya sedikit terganggu oleh rasa bersalah karena menggunakan properti kantor secara ilegal dan fakta bahwa aroma jeruk keprok basi mulai menempel di ujung jarinya.
+
+Namun, di perempat final, ia bertemu lawan yang berbeda. Seorang pria bertubuh besar dari Mongolia bernama Gombloh. Gombloh tidak banyak bicara, komunikasinya terbatas pada dengusan singkat dan tatapan mata yang seolah bisa menembus lapisan eksistensi terdalammu (atau mungkin hanya sedang mencoba mengingat di mana ia memarkir yak-nya). Yang membuat Baskoro merinding adalah set biji bekel Gombloh yang terbuat dari tulang mengkilap (Baskoro berharap itu tulang yak) dan sepotong penghapus berwarna jingga neon yang tampak *identik* dengan Si Jeruk Ajaib, meskipun yang ini mengeluarkan aroma samar susu yak fermentasi.
+
+Pertandingan melawan Gombloh berlangsung sengit. Pantulan bola Gombloh juga luar biasa presisi. Setiap lemparan dibalas dengan lemparan yang sama akuratnya. Baskoro mulai berkeringat dingin, bukan hanya karena tekanan pertandingan, tapi juga karena kemungkinan bahwa teknologi penghapus rahasianya telah bocor ke stepa Mongolia.
+
+## Birokrasi Mengejar dan Kebenaran yang Absurd
+
+Di tengah ketegangan babak semifinal, sesosok figur yang familiar muncul di bangku penonton: Pak Teguh, Kepala Departemen DRBKP. Kehadirannya sama sekali tidak pada tempatnya seperti penguin di gurun pasir. Pak Teguh terkenal membenci segala bentuk aktivitas fisik yang tidak melibatkan pemindahan map dari satu meja ke meja lain. Baskoro panik. Apakah Pak Teguh mencurigainya? Apakah ini akhir dari karir bekelnya (dan mungkin karir PNS-nya)?
+
+Pertandingan final mempertemukan Baskoro dan Gombloh. Atmosfer begitu tegang, Anda bisa memotongnya dengan sisi tumpul penghapus karet. Di tengah permainan, saat skor imbang dan biji bekel terakhir siap direbut, Gombloh tiba-tiba berhenti. Ia menatap Baskoro, lalu menunjuk penghapusnya, lalu penghapus Baskoro, dan mengeluarkan suara yang terdengar seperti campuran antara permintaan tolong dan suara yak tersedak.
+
+Melalui serangkaian gerakan tangan yang rumit dan bantuan seorang penerjemah darurat (yang kebetulan adalah penjual siomay di luar stadion), kebenaran terungkap. Penghapus jingga itu adalah produk uji coba gagal dari divisi riset DRBKP cabang Ulan Bator (yang eksistensinya bahkan tidak diketahui Pak Teguh). Penghapus itu dirancang untuk 'menstabilkan osilasi mikro pada permukaan bulat kecil', sebuah proyek ambisius untuk mengatasi masalah kancing baju yang sering lepas. Efeknya pada bola bekel adalah efek samping yang tidak terduga. Sampel itu bocor, dan Gombloh, seorang penggembala yak yang juga juara bekel nasional Mongolia, mendapatkannya. Masalahnya, penghapusnya hampir habis. Ia datang ke Indonesia bukan hanya untuk bertanding, tapi juga berharap menemukan sumber penghapus ajaib itu. Dia tidak ingin mencuri rahasia Baskoro; dia hanya ingin *bertukar* penghapus karena miliknya sudah tipis.
+
+Pada saat yang sama, Pak Teguh mendekati Baskoro, bukan untuk memarahinya, tapi untuk menyerahkan surat tugas resmi. Ternyata, Inspektorat Jenderal memerintahkan audit mendadak atas penggunaan aset kantor non-inventaris di DRBKP, dan sampel penghapus jingga itu masuk dalam daftar pemeriksaan acak. Kehadiran Pak Teguh di turnamen bekel adalah murni kebetulan birokratis yang paling absurd.
+
+Di tengah kebingungan massal, Baskoro dihadapkan pada pilihan: menggunakan sisa kekuatan Si Jeruk Ajaib untuk merebut biji terakhir dan memenangkan kejuaraan dunia yang absurd ini, atau melakukan hal yang benar (dan mungkin lebih lucu). Ia menatap Gombloh, menatap Pak Teguh yang memegang formulir audit, lalu menatap bola bekel di tangannya.
+
+Dengan sebuah helaan napas panjang yang beraroma samar jeruk keprok basi dan rasa putus asa eksistensial, Baskoro melempar bola bekelnya. Kali ini, tanpa bantuan Si Jeruk Ajaib. Pantulannya liar, tidak terduga, dan sama sekali tidak akurat. Biji bekel terakhir jatuh ke tangan Gombloh.
+
+Gombloh dinobatkan sebagai Juara Bekel Dunia pertama. Baskoro mendapat teguran tertulis karena 'penyalahgunaan properti kantor untuk aktivitas non-kedinasan yang melibatkan permainan anak-anak'. Pak Teguh menyelesaikan auditnya dengan laporan setebal batu bata tentang anomali penghapus jingga. Gombloh dan Baskoro bertukar penghapus dalam upacara kecil yang canggung di belakang panggung. Dunia, sebagian besar, tetap tidak menyadari drama kosmik skala kecil yang baru saja terjadi di ranah perbekelan dan perkaretpenghapusan. Dan di suatu tempat, mungkin, sebuah kancing baju tetap terpasang dengan aman berkat penelitian yang gagal.
+
+---
+**Illustration:** "An overly serious, middle-aged man in a drab office uniform (Baskoro) is secretly practicing the game of 'bekel' (jacks with a bouncing ball) under his desk, using a ridiculously bright neon orange eraser to rub the ball with intense concentration. Around him are stacks of boring paperwork and filing cabinets. Another, larger, stern-looking Mongolian man (Gombloh) peeks from behind a cabinet, holding a similar neon orange eraser and looking suspicious. The scene should have a slightly absurd, bureaucratic-meets-childhood-game vibe."

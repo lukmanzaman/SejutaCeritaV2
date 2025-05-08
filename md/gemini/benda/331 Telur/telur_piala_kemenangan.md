@@ -1,0 +1,46 @@
+# Hikayat Telur Kosmik dan Piala Ayam Jago
+
+## Di Mana Ayam Lebih Dihormati Daripada Akuntan
+
+Desa Unggas Jaya bukanlah tempat yang akan Anda temukan di peta wisata biasa, kecuali jika peta itu secara khusus dirancang oleh seseorang dengan obsesi yang tidak sehat terhadap unggas dan produk turunannya. Desa ini, yang terjepit di antara lembah yang curam dan sungai yang airnya berbau samar seperti kaldu ayam, memiliki ekonomi yang seluruhnya bergantung pada satu hal: telur. Bukan sembarang telur, tentu saja, melainkan Telur Unggas Jaya Superior, yang konon memiliki kuning telur dengan spektrum warna yang hanya bisa dilihat oleh orang yang benar-benar memahami makna kehidupan (atau setidaknya, oleh orang yang tidak buta warna).
+
+Puncak kalender sosial desa, momen yang lebih ditunggu-tunggu daripada diskon pakan ayam tahunan, adalah Kejuaraan Agung Penetas Telur Tahunan. Tahun ini adalah edisi ke-73, sebuah angka yang menurut beberapa penduduk tertua, secara numerologis signifikan dalam siklus bertelur ayam kampung jenis tertentu. Hadiahnya? Sesuatu yang hanya bisa dibayangkan oleh dewan desa setelah rapat maraton yang melibatkan terlalu banyak teh herbal dan biskuit berbentuk ayam: Piala Kemenangan Emas Berbentuk Ayam Jago Bertelur. Piala ini bukan sekadar logam mulia; ia adalah simbol supremasi aviary, sebuah mahakarya kitsch yang menampilkan ayam jago emas dengan ekspresi terkejut permanen, dan di bawahnya, terselip sebutir telur emas asli (yang konon diawetkan dengan teknik rahasia yang melibatkan madu dan gumaman mantra kuno).
+
+## Para Ksatria Telur Berkumpul
+
+Di antara kerumunan yang bersemangat (dan berbau sedikit seperti kandang ayam), tiga kontestan utama menonjol, masing-masing mewakili spektrum berbeda dari obsesi penetasan telur.
+
+Pertama, ada Reginald Peckinpah, juara bertahan lima kali. Reginald adalah tipe orang yang percaya bahwa teknologi adalah jawaban untuk segalanya, termasuk misteri kehidupan yang terkandung dalam cangkang kalsium karbonat. Dia datang dengan inkubator terbarunya, "TurboHatch 5000", sebuah mesin berkilauan yang lebih mirip reaktor fusi mini daripada alat penetas, lengkap dengan lampu LED biru yang berkedip-kedip dan suara dengungan yang menenangkan (atau mengganggu, tergantung pada tingkat kafein Anda).
+
+Kedua, Agnes Omelette, perwujudan kebijaksanaan tradisional. Nenek lincah ini membawa keranjang anyaman berisi jerami pilihan dan sebutir telur yang tampak biasa saja. Metodenya sederhana: kehangatan alami, kesabaran, dan sesekali menyanyikan lagu nina bobo ayam untuk si calon penghuni telur. Banyak yang meremehkannya, tetapi Agnes memiliki rekor kemenangan yang mengejutkan dari dekade-dekade sebelumnya, membuktikan bahwa kadang-kadang, duduk diam adalah strategi terbaik.
+
+Dan terakhir, ada Barnaby Cluck. Barnaby adalah anomali. Dia seorang pustakawan, pria yang dunianya lebih banyak diisi oleh debu buku daripada bulu ayam. Ironisnya, dia sangat alergi terhadap bulu ayam, kondisi yang membuatnya bersin setiap kali berada dalam radius lima meter dari unggas. Dia ikut serta hanya karena mendiang pamannya mewariskan kepadanya seekor ayam betina bernama Henrietta – ayam yang tampak membosankan dengan tatapan kosong – dan sebutir telur misterius yang ditemukan di bawah tumpukan ensiklopedia usang. Barnaby tidak tahu apa-apa tentang menetaskan telur, dan terus terang, dia lebih suka menyusun ulang katalog daripada berurusan dengan embrio unggas.
+
+## Perlombaan Menuju Retakan Pertama
+
+Kompetisi dimulai dengan dentang lonceng sapi besar yang biasanya digunakan untuk memanggil ayam pulang saat senja. Reginald segera mengaktifkan TurboHatch 5000-nya, yang langsung mengeluarkan suara "vwoom" yang mengesankan dan memandikan telurnya dalam cahaya biru lembut. Agnes menemukan sudut yang tenang, meletakkan telurnya dengan hati-hati di keranjang jerami, dan mulai merajut syal yang tampak mencurigakan seperti bentuk ayam.
+
+Barnaby, di sisi lain, panik. Alerginya mulai kambuh hebat. Matanya berair, hidungnya gatal, dan setiap napas terasa seperti menghirup bantal bulu. Di tengah serangan bersin yang dahsyat, dia melirik ke sekeliling mencari solusi cepat. Matanya tertuju pada satu-satunya benda di area kompetisi yang tidak berhubungan dengan ayam: sebuah server komputer tua milik perpustakaan desa yang dipinjamkan untuk sistem pencatatan skor darurat. Server itu berdengung pelan dan terasa hangat saat disentuh. Dalam momen keputusasaan yang brilian (atau bodoh, tergantung perspektif), Barnaby dengan cepat meletakkan telur warisannya di atas server yang hangat itu, menutupinya dengan beberapa buku katalog perpustakaan yang tebal ("Panduan Lengkap Penyakit Unggas, Jilid C-F" dan "Sejarah Pemuliaan Ayam Hias Abad ke-19"), dan menyelinap kembali ke sudutnya, mencoba terlihat seolah-olah dia sedang melakukan meditasi penetasan tingkat lanjut, padahal sebenarnya dia hanya mencoba untuk tidak bersin langsung ke arah telur kontestan lain. Henrietta, ayamnya, hanya mengawasinya dengan kedipan mata yang lambat, seolah berkata, "Sudah kuduga kau akan melakukan hal seperti itu."
+
+Waktu berjalan lambat, diselingi oleh dengungan server, suara jarum rajut Agnes, dan sesekali bunyi "bip" misterius dari inkubator Reginald. Walikota Egbert Yolk mondar-mandir dengan cemas, sesekali mengelap keringat di dahinya yang botak dengan saputangan bermotif telur. Desas-desus mulai beredar – ada yang bilang TurboHatch 5000 milik Reginald mulai mengeluarkan bau hangus samar, sementara yang lain bersumpah melihat Agnes menyanyikan lagu rock klasik tahun 70-an pada telurnya.
+
+## Retakan yang Tak Terduga
+
+Batas waktu semakin dekat. Ketegangan begitu kental hingga Anda bisa menggorengnya (jika Anda punya telur, tentu saja). Telur Agnes tetap diam membisu. Inkubator Reginald tiba-tiba mengeluarkan kepulan asap kecil yang berbau seperti plastik terbakar, diikuti dengan bunyi "pfzzt" yang menyedihkan. Reginald menepuk-nepuk mesinnya dengan panik.
+
+Tepat ketika Walikota Yolk hendak mengumumkan kegagalan kolektif, sebuah suara lembut terdengar dari sudut tempat Barnaby bersembunyi di balik awan bersinnya. *Krek... krek...*
+
+Semua mata, termasuk mata Walikota yang melotot dan mata Reginald yang penuh kekecewaan, tertuju pada tumpukan buku katalog di atas server komputer. Perlahan, sebuah retakan muncul di telur yang tersembunyi di bawah "Panduan Lengkap Penyakit Unggas". Beberapa saat kemudian, cangkang itu pecah, dan seekor anak ayam kecil, basah, dan tampak sangat biasa saja, menggeliat keluar. Anak ayam itu melihat sekeliling dengan bingung, lalu mencicit pelan seolah bertanya apakah ada Wi-Fi gratis di dekat situ.
+
+Keheningan melanda kerumunan, diikuti oleh gumaman tak percaya, dan akhirnya tepuk tangan meriah (yang membuat Barnaby bersin lebih keras).
+
+## Penobatan yang Agak Lembab dan Sebuah Piala Penuh Rahasia
+
+Barnaby Cluck, pustakawan yang alergi bulu ayam, secara resmi dinyatakan sebagai Juara Agung Penetas Telur Unggas Jaya ke-73. Dengan mata berair (karena alergi, bukan haru), dia menerima Piala Ayam Jago Emas Bertelur dari Walikota Yolk, yang dalam pidatonya memuji "semangat inovasi tak terduga" dan "sinergi antara teknologi informasi dan potensi unggas" (sambil melirik gugup ke arah server yang sekarang mengeluarkan dengungan sedikit lebih keras). Reginald hanya bisa menggerutu tentang garansi TurboHatch 5000-nya, sementara Agnes tersenyum penuh teka-teki, seolah dia tahu ini akan terjadi sepanjang waktu.
+
+Malam itu, Barnaby kembali ke perpustakaan yang sunyi, membawa piala emasnya yang aneh, anak ayam yang baru menetas (yang sementara ditempatkan di kotak kardus bekas buku), dan Henrietta yang tampak puas. Karena penasaran, Barnaby mencoba membuka telur emas di piala itu. Ternyata telur itu tidak diawetkan dengan madu, melainkan berisi gulungan kertas kecil yang sudah menguning. Isinya bukan resep rahasia atau mantra kuno, melainkan IOU (Surat Pengakuan Utang) yang ditulis tangan oleh Walikota Egbert Yolk kepada mendiang paman Barnaby untuk "sejumlah besar pakan ayam premium" dari tahun 1987.
+
+Barnaby menghela napas. Dia meletakkan piala itu di mejanya, di antara stempel tanggal dan tumpukan buku yang harus dikembalikan. Anak ayam di dalam kotak kardus mulai mematuk-matuk bidak catur yang jatuh dari papan pajangan di dekatnya dengan ketepatan yang aneh. Henrietta membersihkan bulunya dengan tenang. Kehidupan Barnaby mungkin tidak akan pernah sama lagi, tetapi setidaknya sekarang dia punya piala, seekor anak ayam yang berpotensi jenius catur, dan bukti utang walikota. Ini mungkin bukan akhir yang dia bayangkan, tapi di Desa Unggas Jaya, hal-hal jarang berjalan seperti yang diharapkan, terutama jika melibatkan telur.
+
+---
+**Illustration:** "A bewildered librarian sneezing violently while awkwardly holding a ridiculously large golden trophy shaped like a rooster laying an egg. Beside him, a small chick pecks at chess pieces near an overheating, slightly smoking old computer server. In the background, a disgruntled man kicks a malfunctioning incubator, an old lady knits peacefully, and a sweaty mayor nervously eyes the server. The scene is chaotic and brightly lit under village fair banners decorated with chickens."

@@ -1,0 +1,42 @@
+# Konspirasi Dapur Tuan Bumble
+
+## Prologue yang Mungkin Tidak Perlu Tapi Tetap Ada
+
+Barnaby Bumble adalah pria yang hidupnya ditandai oleh dua pilar eksistensi yang agak tidak seimbang: hasrat membara untuk menciptakan kue bolu marmer yang sempurna, dan keterikatan emosional yang dalam pada sebuah topi fedora abu-abu yang bentuknya sudah tidak terlalu fedora lagi. Yang pertama adalah sumber frustrasi abadi; yang kedua adalah sumber kenyamanan yang konstan, meskipun sedikit berbau kapur barus. Hari itu, seperti banyak hari sebelumnya, pilar pertama sedang runtuh dengan cara yang spektakuler dan melibatkan banyak tepung.
+
+Di tengah kekacauan dapur yang tampak seperti medan perang antara telur dan mentega, Barnaby menatap hasil karyanya. Itu seharusnya bolu marmer. Seharusnya memiliki pola pusaran cokelat dan vanila yang elegan, membangkitkan citra galaksi mini atau setidaknya kopi susu yang diaduk dengan baik. Namun, yang terpampang di loyang adalah sesuatu yang lebih mirip peta topografi benua yang hilang, lengkap dengan pegunungan adonan yang hangus dan lembah mentega yang belum tercampur. Dan, yang paling meresahkan, di tengah-tengahnya ada pola yang samar-samar menyerupai wajah seekor tapir yang sedang terkejut. Ini jelas bukan salahnya. Pasti ada sabotase.
+
+## Tersangka Utama: Mixer dan Topi
+
+Pelaku utama dalam drama dapur ini, menurut teori konspirasi Barnaby yang berkembang pesat, ada dua. Pertama, mixer kue merk "Vortex 5000". Nama yang terdengar seperti senjata pemusnah massal dalam film fiksi ilmiah murahan ini didapatkannya dari toko barang antik "Curiosities & Questionable Purchases Emporium", tempat di mana label harga seringkali lebih misterius daripada barangnya sendiri. Mixer itu berwarna krem pudar, memiliki bekas pertempuran dengan adonan-adonan masa lalu, dan yang paling mencurigakan, sebuah tombol ekstra berlabel "Ω". Barnaby tidak pernah berani menekannya, sebagian karena takut itu akan memicu kiamat kecil di dapurnya, sebagian lagi karena dia tidak bisa menemukannya di buku manual (yang ditulis dalam bahasa Swahili dan Esperanto secara bergantian).
+
+Tersangka kedua adalah topi fedoranya. Warisan dari Kakek Buyut Algernon, yang menurut legenda keluarga pernah menjadi mata-mata internasional yang menyamar sebagai penjual ensiklopedia keliling, atau mungkin sebaliknya. Topi itu telah menyaksikan lebih banyak sejarah (atau setidaknya lebih banyak cuaca) daripada Barnaby sendiri. Akhir-akhir ini, Barnaby merasa topi itu memiliki agenda tersembunyi. Kadang-kadang terasa lebih berat di sisi kiri saat dia mendekati Vortex 5000. Di lain waktu, pinggirannya tampak sedikit miring, seolah-olah topi itu sedang mengangkat alisnya yang tak terlihat dengan skeptis pada teknik mengocok telurnya.
+
+"Kalian berdua," gumam Barnaby pada mixer yang diam dan topi yang bertengger di rak mantel di lorong (dia tidak pernah membawanya ke dapur saat beraksi, takut terciprat adonan pengkhianat), "Aku tahu kalian merencanakan sesuatu." Mixer itu tidak menjawab, yang menurut Barnaby justru semakin mencurigakan. Topi itu juga diam, mempertahankan sikap stoik warisan Kakek Buyut Algernon (atau mungkin hanya karena benda mati memang cenderung diam).
+
+## Investigasi Skala Rumah Tangga
+
+Dipenuhi semangat detektif amatir yang biasanya hanya muncul saat mencari remote TV yang hilang, Barnaby memulai penyelidikannya. Pertama, Vortex 5000. Dia mendekatinya dengan hati-hati, seolah-olah itu adalah bom yang belum meledak dengan sumbu adonan. Dia mencabut stekernya – tindakan pencegahan dasar. Lalu, dia membungkuk dan berbisik, "Apa maumu? Kenapa kau hancurkan mimpiku tentang bolu marmer?" Mixer itu tetap diam, mesinnya dingin. Mungkin sedang berpura-pura tidur.
+
+Selanjutnya, topi fedora. Dia mengambilnya dari rak, memutarnya di tangannya. Apakah noda samar di pita dalamnya adalah kode rahasia? Atau hanya bekas saus spageti dari tahun 1978? Dia mencoba memakainya terbalik, lalu miring ke kanan, lalu sedikit ke belakang seperti gangster di film lama. Tidak ada perubahan signifikan dalam atmosfer konspirasi dapur. Topi itu tetap menjadi topi, meskipun sekarang sedikit lebih kusut.
+
+Barnaby kemudian beralih ke sumber kebijaksanaan tertinggi: buku resep warisan Nenek Mildred. Buku itu lebih tebal dari batu bata, sampulnya terbuat dari bahan yang tidak dikenal (mungkin kulit hewan mitologis atau taplak meja tua), dan isinya penuh dengan instruksi samar seperti "tambahkan sejumput keyakinan" atau "aduk searah jarum jam selama durasi satu lagu polka yang ceria". Dia mencari bagian "Mengatasi Peralatan Dapur yang Berkonspirasi", tapi yang dia temukan hanyalah resep acar bawang bombay yang melibatkan perendaman selama tiga purnama. Ini jelas jalan buntu.
+
+Fokusnya kembali pada dua benda itu. Noda di topi. Tombol Omega di mixer. Ini pasti kuncinya. Mungkin noda itu adalah peta bintang yang menunjuk ke tombol Omega? Atau mungkin tombol Omega, jika ditekan saat memakai topi dengan noda menghadap ke utara magnetis, akan mengungkapkan resep bolu marmer yang sebenarnya? Logika Barnaby mulai melakukan tarian cha-cha dengan kewarasan.
+
+## Klimaks yang Mengecewakan dan Penemuan Sprocket
+
+Dengan keberanian yang dipinjam dari karakter fiksi di novel detektif murah, Barnaby memutuskan untuk mengambil risiko. Dia memakai topi fedora (dengan noda misterius menghadap ke arah yang terasa 'benar', yaitu ke arah kulkas). Dia menancapkan steker Vortex 5000. Mesin itu berdengung pelan, antisipasi elektrik memenuhi udara dapur yang beraroma vanila gagal. Barnaby menarik napas dalam-dalam, memejamkan mata, dan menekan tombol berlabel "Ω".
+
+Tidak ada ledakan. Tidak ada portal ke dimensi lain. Tidak ada suara malaikat menyanyikan resep bolu marmer yang sempurna. Sebaliknya, mixer mengeluarkan suara *zzzzrrrk* yang aneh, seperti modem dial-up kuno yang sedang sekarat. Lalu, dari lubang ventilasi kecil di samping badan mixer, seberkas cahaya redup muncul. Cahaya itu mengenai dinding di atas tempat sampah, membentuk gambar persegi panjang yang buram.
+
+Barnaby membuka matanya, bingung. Dia mendekat ke dinding. Gambar itu perlahan-lahan menjadi fokus. Itu bukan peta harta karun, bukan simbol mistis, bukan pula wajah tapir yang terkejut. Itu adalah... slide presentasi. Judulnya: "Optimalisasi Rantai Pasokan Sprocket: Studi Kasus Triwulan IV". Di bawahnya ada grafik batang yang menunjukkan efisiensi produksi sprocket dari tahun ke tahun. Itu adalah slide presentasi paling membosankan yang pernah ada di alam semesta, dan sekarang sedang diproyeksikan dari mixernya.
+
+Hening sejenak di dapur Barnaby Bumble, hanya terganggu oleh dengungan lembut proyektor mini yang entah bagaimana dijejalkan ke dalam Vortex 5000. Pemilik sebelumnya, tampaknya, bukan koki hebat atau penyihir dapur, melainkan seorang manajer tingkat menengah yang sangat paranoid (atau sangat hemat ruang) yang menggunakan mixer kuenya untuk rapat bisnis rahasia tentang sprocket. Tombol Omega? Itu hanya tombol 'on/off' proyektor. Noda di topi? Setelah diperiksa lebih dekat di bawah cahaya proyektor sprocket, itu jelas sekali bekas kecap manis.
+
+Konspirasi itu menguap seperti embun pagi di bawah tatapan tajam grafik batang. Kegagalan bolu marmernya bukanlah hasil sabotase intergalaksi atau intrik peralatan dapur. Itu murni, seratus persen, karena Barnaby Bumble memang payah dalam membuat kue.
+
+Dia menghela napas panjang, aroma kekecewaan bercampur dengan bau samar sprocket imajiner. Topi fedoranya sedikit melorot di kepalanya, seolah ikut menghela napas. Mixer Vortex 5000, sekarang hanya sebuah mixer biasa dengan bonus fitur presentasi bisnis yang tidak berguna, kembali diam. Mungkin lain kali dia pesan saja kuenya. Atau mungkin, dia bisa mencoba membuat presentasi tentang kegagalan kuenya menggunakan proyektor sprocket itu. Setidaknya itu akan lebih menarik daripada rantai pasokan.
+
+---
+**Illustration:** "A middle-aged man, Barnaby Bumble, wearing a slightly dented grey fedora, stands utterly bewildered in a messy kitchen. A vintage stand mixer on the counter is projecting a ridiculously boring business presentation slide about 'Sprocket Supply Chain Optimization' onto the kitchen wall above a bin overflowing with failed cake batter. The man has flour on his cheek and looks profoundly disappointed, while the fedora seems to droop slightly in shared boredom. The projected graph should look extremely dull and corporate."

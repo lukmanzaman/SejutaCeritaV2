@@ -1,0 +1,94 @@
+# Dunia yang Semakin Rata Saja Rupanya
+
+Di Kota Gilingan, sebuah metropolis yang dikenal karena obsesinya yang aneh terhadap permukaan halus dan roti yang dipipihkan secara presisi, kehidupan berjalan dengan ritme yang dapat diprediksi. Sampai, tentu saja, ritme itu terganggu oleh fenomena yang membingungkan dan sedikit meresahkan: warga mulai mengalami dorongan tak tertahankan untuk meratakan segala sesuatu, dan terkadang, diri mereka sendiri. Di tengah kekacauan yang perlahan merata ini, tersebutlah Ibu Juminten, seorang pembuat kue legendaris lokal, dan penggilas adonan kayu kesayangannya yang menyimpan rahasia lebih dalam dari sekadar membuat pai apel sempurna.
+
+## ## Keajaiban Pagi Hari dan Penggilas Adonan Kesayangan
+
+Ibu Juminten memulai harinya seperti biasa: dengan secangkir teh melati hangat dan percakapan singkat dengan koleksi kaktusnya. Pagi itu, bagaimanapun, ada yang sedikit berbeda. Saat beliau meraih penggilas adonan kayu kesayangannya—sebuah benda pusaka keluarga yang dinamainya "Si Mulus"—dari dudukannya yang terhormat di dapur, beliau merasakan getaran aneh. Bukan getaran biasa dari truk sampah yang lewat, atau gempa mikro lokal yang sesekali mengguncang Kota Gilingan (akibat, menurut rumor, penggalian tambang keju bawah tanah yang ambisius), melainkan getaran halus yang terasa… beresonansi.
+
+"Pagi, Si Mulus," sapanya, sambil mengelus permukaan kayu yang halus dan familier itu. Si Mulus terbuat dari kayu Mahoni Angkasa, jenis kayu langka yang menurut legenda keluarga hanya tumbuh di kawah meteorit purba dan memiliki kemampuan unik untuk menenangkan adonan yang paling keras kepala sekalipun. Ibu Juminten mengabaikan getaran itu sebagai efek kafein teh melati yang terlalu kuat.
+
+Namun, keanehan tidak berhenti di situ. Kucing kesayangannya, Meongsky, yang biasanya menghabiskan pagi dengan bermalas-malasan dalam bentuk tiga dimensi yang memuaskan, tiba-tiba tampak... lebih pipih dari biasanya. Selama sepersekian detik, Meongsky terlihat seperti stiker kucing yang tertempel di ubin dapur sebelum kembali ke bentuk normalnya dengan ekspresi bingung, seolah baru saja mengalami perjalanan dimensi singkat yang tidak menyenangkan.
+
+"Meongsky, kau baik-baik saja? Jangan menempel di lantai seperti itu, nanti kau kotor," tegur Ibu Juminten, lebih karena kebiasaan daripada kekhawatiran nyata. Beliau terlalu sibuk memikirkan pesanan Bolu Gulung Pelangi Ekstra Panjang untuk walikota yang harus selesai siang itu. Si Mulus terasa sedikit lebih berat di tangannya hari ini, atau mungkin itu hanya perasaannya saja.
+
+## ## Wabah Aneh di Kota Gilingan
+
+Dalam beberapa hari, fenomena aneh yang dialami Meongsky mulai menyebar ke seluruh penjuru Kota Gilingan. Orang-orang melaporkan dorongan tiba-tiba untuk meratakan tumpukan cucian hingga setipis kertas, melipat uang kertas menjadi origami dua dimensi yang rumit, atau bahkan mencoba menyetrika kerutan di wajah mereka sendiri di depan cermin. Yang lebih mengkhawatirkan, beberapa warga mengalami episode singkat di mana mereka sendiri menjadi pipih secara spontan, seringkali pada saat-saat yang paling tidak tepat—seperti saat menyeberang jalan atau mencoba masuk ke dalam lift yang penuh sesak.
+
+Media lokal menjuluki kondisi misterius ini "Sindrom Gepeng Mendadak" atau SGM. Kepanikan mulai merebak, meskipun dalam gaya khas Kota Gilingan yang cenderung tenang dan sedikit apatis. Penjualan setrika meroket, sementara permintaan akan bantal empuk menurun drastis. Orang-orang mulai saling menyapa dengan hati-hati, khawatir lawan bicara mereka tiba-tiba akan melipat diri menjadi seukuran amplop.
+
+Departemen Kesehatan Kota Gilingan, yang dipimpin oleh Dr. Pringgo Aji—seorang pria dengan kumis melintang yang sangat rapi dan keyakinan tak tergoyahkan pada data statistik yang rumit—segera membentuk satuan tugas. Teori awal Dr. Pringgo berkisar dari kontaminasi pada pasokan tepung tapioka impor hingga efek samping tak terduga dari sinyal Wi-Fi generasi terbaru yang dipancarkan dari menara berbentuk donat di pusat kota.
+
+"Data awal kami menunjukkan korelasi yang signifikan antara insiden SGM dengan konsumsi keripik singkong rasa barbekyu dan paparan sinar bulan purnama pada hari Selasa ketiga setiap bulan," jelas Dr. Pringgo dalam konferensi pers yang disiarkan langsung di saluran TV lokal, KGTV (Kanal Gilingan Televisi). "Kami menyarankan warga untuk sementara waktu mengurangi konsumsi keripik dan, jika memungkinkan, menghindari melihat bulan purnama secara langsung, terutama jika Anda berdiri dengan satu kaki sambil memegang sendok kayu." Saran tersebut, tentu saja, hanya menambah kebingungan dan tidak banyak membantu meredakan wabah.
+
+## ## Si Mulus Berbisik?
+
+Sementara Dr. Pringgo Aji sibuk dengan grafiknya yang rumit dan teori tapiokanya, Ibu Juminten mulai memperhatikan pola yang lebih aneh lagi. Si Mulus, penggilas adonan kesayangannya, tampak bereaksi terhadap wabah SGM. Getaran halus yang dulu dirasakannya kini menjadi lebih sering dan terasa lebih kuat setiap kali seseorang di dekatnya menunjukkan gejala SGM.
+
+Suatu sore, ketika tetangganya, Pak Bejo (seorang pensiunan akuntan yang kini mendedikasikan hidupnya untuk mengoleksi tutup botol langka), tiba-tiba menjadi pipih selama beberapa detik saat sedang menyiram tanaman bonsai kesayangannya, Si Mulus yang tergeletak di meja dapur Ibu Juminten bergetar hebat seolah sedang mengalami kejang kayu. Ibu Juminten bahkan bersumpah mendengar suara dengungan rendah, hampir seperti bisikan, berasal dari serat-serat kayu Mahoni Angkasa itu.
+
+"Si Mulus, apa kau mencoba memberitahuku sesuatu?" gumam Ibu Juminten, merasa sedikit konyol karena berbicara pada alat dapur. Tapi semakin beliau memikirkannya, semakin masuk akal (dalam logika Kota Gilingan yang aneh) bahwa penggilas adonan istimewanya mungkin memiliki hubungan dengan Sindrom Gepeng Mendadak. Beliau teringat cerita nenek buyutnya tentang bagaimana Si Mulus "memilih" pemiliknya dan konon memiliki kesadaran samar yang terkait dengan "keseimbangan dimensional adonan." Tentu saja, saat itu beliau menganggapnya sebagai dongeng sebelum tidur yang dibumbui terlalu banyak gula aren.
+
+Beliau mulai melakukan observasi kecil-kecilan. Beliau membawa Si Mulus saat berbelanja ke pasar (menyamarkannya sebagai tongkat jalan eksentrik) dan memperhatikan bagaimana getarannya meningkat di area ramai di mana kemungkinan seseorang mengalami episode SGM lebih tinggi. Beliau bahkan mencoba meletakkan Si Mulus di dekat radio yang sedang menyiarkan berita tentang wabah; getarannya selaras dengan nada suara penyiar saat menyebutkan kata "gepeng" atau "rata." Ini semakin meyakinkan Ibu Juminten: Si Mulus tahu sesuatu.
+
+Sebagai selingan humoris dari alam semesta itu sendiri, sebuah artikel muncul di koran lokal yang membahas sejarah penggilas adonan di Kota Gilingan. Artikel tersebut, ditulis oleh seorang sejarawan amatir bernama Profesor Kayu Manis (nama asli), mengklaim bahwa penggilas adonan kuno tidak hanya digunakan untuk membuat kue, tetapi juga sebagai alat komunikasi dengan dimensi roti lapis dan untuk meredakan ketegangan geometris dalam rumah tangga. Kebanyakan orang menganggap artikel itu omong kosong, tapi Ibu Juminten membacanya dengan penuh minat.
+
+## ## Teori Konspirasi Adonan dan Dokter yang Skeptis
+
+Berbekal keyakinan barunya dan Si Mulus yang terus bergetar secara misterius, Ibu Juminten memutuskan untuk menemui Dr. Pringgo Aji. Menunggu giliran di kliniknya adalah pengalaman tersendiri. Ruang tunggu dipenuhi pasien yang menunjukkan gejala SGM dengan cara yang unik dan absurd. Seorang pria paruh baya terus-menerus mencoba melipat koran yang dipegangnya menjadi ukuran molekul, seorang wanita muda tampak kesulitan mempertahankan ketebalan tubuhnya dan sesekali menjadi setipis poster di dinding, sementara seorang anak kecil menangis karena ibunya tanpa sengaja meratakan bekal makan siangnya hingga menjadi pasta homogen.
+
+Ketika akhirnya giliran Ibu Juminten tiba, beliau dengan hati-hati mempresentasikan teorinya kepada Dr. Pringgo. "Dokter," mulainya, meletakkan Si Mulus dengan hormat di atas meja pemeriksaan, "Saya percaya penggilas adonan ini, Si Mulus, adalah kunci untuk memahami Sindrom Gepeng Mendadak. Ia bereaksi terhadap penderita, ia bergetar, mungkin ia bisa menyembuhkannya!"
+
+Dr. Pringgo Aji menatap Si Mulus dengan skeptis melalui kacamata berlensa tebalnya. Ia mengambil penggilas adonan itu, menimbangnya, mengetuk-ngetuknya seolah sedang memeriksa kematangan buah semangka, lalu meletakkannya kembali dengan ekspresi tidak terkesan.
+
+"Ibu Juminten," katanya dengan nada merendahkan yang dipoles dengan baik, "Dengan segala hormat terhadap keahlian kuliner Anda yang tak diragukan lagi, teori Anda... kurang memiliki dasar ilmiah yang kuat. Penggilas adonan, terlepas dari jenis kayunya yang eksotis, hanyalah alat dapur. SGM, di sisi lain," ia menunjuk tumpukan grafik berwarna-warni di mejanya, "adalah fenomena kompleks yang kemungkinan besar disebabkan oleh kombinasi faktor lingkungan, genetik, dan mungkin fluktuasi medan magnetik lokal yang dipengaruhi oleh pola migrasi burung camar."
+
+Ia kemudian meluncurkan penjelasan panjang lebar tentang teori terbarunya: "Gangguan Pencernaan Aero-Dinamis," sebuah kondisi hipotetis di mana konsumsi makanan tertentu menyebabkan penumpukan gas langka di dalam tubuh yang untuk sementara waktu mengubah kepadatan spasial pasien. "Pengobatan yang kami kembangkan melibatkan diet rendah serat, sesi terapi meniup balon secara teratur, dan mungkin penggunaan pakaian berbahan timah foil untuk menangkal radiasi kosmik minor," jelasnya dengan bangga.
+
+Ibu Juminten meninggalkan klinik dengan perasaan frustrasi tetapi tidak putus asa. Jika ilmu pengetahuan formal tidak mau mendengarkan, mungkin komunitas bisa. Lagipula, siapa yang lebih memahami seluk-beluk kerataan selain sesama warga Kota Gilingan?
+
+## ## Eksperimen Dapur Skala Lingkungan RT
+
+Ibu Juminten memutuskan untuk mengambil tindakan sendiri. Beliau mengumpulkan beberapa tetangga terdekat yang juga merasa frustrasi dengan kurangnya kemajuan—termasuk Pak Bejo si kolektor tutup botol (yang kini sering membawa mistar lipat untuk mengukur tingkat 'kegepengannya' sendiri) dan Bu Susi, seorang guru yoga yang percaya SGM dapat disembuhkan dengan pose "Papan Menghadap Bawah Ekstra Datar." Yang mengejutkan, Pak RT, ketua Rukun Tetangga setempat yang biasanya lebih sibuk mengatur jadwal ronda malam dan mengkhawatirkan konspirasi merpati pengintai, juga ikut bergabung, tertarik oleh potensi solusi non-konvensional.
+
+Mereka berkumpul di dapur Ibu Juminten yang luas, yang kini berfungsi sebagai laboratorium darurat. Eksperimen dimulai. Mereka mencoba berbagai hal dengan Si Mulus. Pertama, mereka hanya meletakkan Si Mulus di dekat penderita SGM. Getarannya memang menenangkan, tetapi tidak menghentikan episode 'kegepengan'. Kemudian, Ibu Juminten mendapat ide. Bagaimana jika Si Mulus tidak hanya mendeteksi, tetapi juga bisa 'menggiling' kembali dimensi yang hilang?
+
+Beliau membuat adonan sederhana dari tepung, air, dan sedikit harapan. Ketika Pak Bejo mulai menunjukkan tanda-tanda akan 'merata' (tatapannya menjadi kosong, bahunya mulai melunak seperti lilin hangat), Ibu Juminten dengan cepat mengambil Si Mulus dan mulai menggiling adonan di depannya. Ajaibnya, saat Si Mulus bergerak maju mundur di atas adonan, proses 'pengerataan' Pak Bejo melambat dan kemudian berhenti. Beliau kembali ke ketebalan normalnya, meskipun sedikit pusing.
+
+"Berhasil!" seru Bu Susi, hampir melupakan pose yoganya.
+
+Mereka mengulangi eksperimen itu beberapa kali dengan hasil yang sama. Menggiling adonan (atau bahkan permukaan datar lainnya seperti talenan atau meja) dengan Si Mulus di dekat penderita SGM tampaknya dapat menstabilkan 'medan dimensional' mereka. Kabar tentang 'Terapi Gilingan Juminten' menyebar secepat gosip terbaru di pasar pagi. Segera, antrean panjang terbentuk di depan rumah Ibu Juminten, semua orang ingin merasakan efek stabilisasi dari Si Mulus. Kekacauan pun tak terhindarkan. Terjadi perdebatan sengit tentang siapa yang paling 'gepeng' dan paling berhak menggunakan Si Mulus terlebih dahulu. Jadwal peminjaman Si Mulus menjadi lebih rumit daripada jadwal kereta api antarkota.
+
+## ## Misteri Serat Kayu dan Pola Gepeng Universal
+
+Di tengah hiruk-pikuk permintaan 'terapi gilingan', Ibu Juminten menyadari bahwa tidak semua gilingan memberikan efek yang sama. Hanya ketika beliau menggiling dengan pola tertentu—gerakan maju mundur yang dikombinasikan dengan sedikit putaran pada sudut tertentu—efek stabilisasinya paling kuat. Beliau mulai memeriksa Si Mulus dengan lebih teliti di bawah kaca pembesar pinjaman dari Pak Bejo (yang biasanya digunakannya untuk memeriksa keaslian tutup botol).
+
+Di bawah pembesaran, serat kayu Mahoni Angkasa pada Si Mulus menunjukkan pola yang sangat unik dan rumit. Bukan sekadar garis-garis acak, melainkan serangkaian kurva dan simpul yang tampak hampir seperti... sebuah peta. Atau mungkin logo? Setelah berhari-hari mencocokkan pola itu dengan berbagai hal—peta bintang, diagram sirkuit radio transistor tua, bahkan pola pada cangkang kura-kura peliharaan Pak RT—Ibu Juminten akhirnya menemukan kecocokan yang paling absurd namun tak terbantahkan: pola serat kayu Si Mulus hampir identik dengan desain rumit pada kemasan biskuit 'Rondo Rata', merek biskuit lokal yang sangat populer di Kota Gilingan karena kerenyahannya yang ekstrem dan bentuknya yang sangat pipih.
+
+"Tidak mungkin," gumam Ibu Juminten. "Bagaimana bisa pola biskuit berhubungan dengan sindrom ini?"
+
+Namun, koneksi itu terasa benar dalam kerangka logika Kota Gilingan. Biskuit Rondo Rata adalah ikon 'kegepengan' yang sempurna. Mungkinkah pola pada kemasannya secara tidak sengaja menangkap semacam 'frekuensi kerataan universal'? Dan mungkinkah Si Mulus, yang terbuat dari kayu Mahoni Angkasa yang sensitif secara dimensional, secara alami memiliki resonansi dengan pola ini? Gilingan yang efektif adalah gilingan yang meniru atau 'mengaktifkan' pola Rondo Rata pada Si Mulus, mengirimkan getaran stabilisasi ke sekitarnya. Itu adalah teori yang gila, tetapi di Kota Gilingan, teori gila seringkali adalah satu-satunya yang masuk akal.
+
+## ## Perlombaan Menggiling dan Resolusi yang Licin
+
+Penemuan Ibu Juminten tentang Pola Rondo Rata menyebabkan kehebohan baru. Orang-orang mulai mencoba meniru pola tersebut menggunakan penggilas adonan mereka sendiri, berharap bisa menciptakan efek Si Mulus. Pasar dibanjiri penggilas adonan tiruan dengan ukiran pola Rondo Rata yang kasar. Beberapa pengusaha licik bahkan mulai menjual 'Air Gilingan Berenergi' (air yang konon telah digiling dengan Si Mulus).
+
+Untuk mengatasi kekacauan dan secara resmi menguji teori Ibu Juminten (sekaligus mencari cara untuk meningkatkan moral publik), Walikota Kota Gilingan—setelah menikmati Bolu Gulung Pelangi Ekstra Panjang buatan Ibu Juminten—mengumumkan diadakannya "Lomba Menggiling Terapeutik Tingkat Kota" di alun-alun utama. Peserta akan dinilai berdasarkan kemampuan mereka menstabilkan 'relawan' penderita SGM menggunakan teknik menggiling mereka sendiri.
+
+Acara puncak adalah demonstrasi oleh Ibu Juminten sendiri. Dengan bantuan beberapa sukarelawan (termasuk Pak RT yang bertugas mengarahkan lalu lintas kerumunan), Ibu Juminten menyiapkan adonan raksasa di tengah alun-alun—seukuran karpet ruang tamu. Saat beberapa penonton mulai menunjukkan gejala SGM ringan (sedikit melayang, ujung jari menjadi transparan), Ibu Juminten dengan tenang mengambil Si Mulus. Dengan gerakan yang anggun dan presisi yang dipelajari dari pengalamannya, beliau mulai menggiling adonan raksasa itu, mengikuti Pola Rondo Rata yang kini terpatri dalam ingatannya.
+
+Saat Si Mulus bergerak melintasi adonan, getaran harmonis yang menenangkan menyebar ke seluruh alun-alun. Orang-orang yang tadinya sedikit 'gepeng' tampak kembali solid. Udara terasa lebih 'padat'. Bahkan Dr. Pringgo Aji, yang hadir untuk mengamati (dan diam-diam mencatat data), terlihat sedikit kurang kaku dari biasanya, meskipun ia kemudian mengklaim itu karena ia mencoba teknik pernapasan balon barunya. Lomba itu tidak menghasilkan pemenang yang jelas selain Ibu Juminten, tetapi memberikan harapan dan metode penanganan baru.
+
+Sindrom Gepeng Mendadak tidak sepenuhnya hilang dari Kota Gilingan. Ia menjadi bagian dari kehidupan sehari-hari, seperti cuaca yang tidak menentu atau harga cabai yang naik turun. Orang-orang belajar hidup dengannya, kadang-kadang mengalami 'kegepengan' ringan, tetapi kini mereka punya cara untuk mengatasinya: sesi menggiling terapeutik.
+
+## ## Epilog: Kehidupan Pasca-Gepeng
+
+Kehidupan di Kota Gilingan menemukan ekuilibrium barunya. Penggilas adonan, terutama yang terbuat dari kayu berkualitas atau memiliki pola serat yang menarik, menjadi barang berharga, simbol status dan kesehatan dimensional. Dr. Pringgo Aji, dengan enggan, memasukkan "Terapi Gilingan Berbasis Pola" (TGBP) ke dalam praktik medisnya, lengkap dengan formulir persetujuan berlapis tiga dan diagram alir yang membingungkan. Ia masih bersikeras bahwa efeknya bersifat plasebo yang dimediasi oleh ion positif dari gesekan kayu, tetapi ia tidak bisa menyangkal hasilnya (atau penurunan jumlah pasien yang secara tidak sengaja menyelip di bawah pintu).
+
+Ibu Juminten menjadi pahlawan lokal yang rendah hati. Beliau terus membuat kue-kue lezat, tetapi kini juga sesekali mengadakan lokakarya 'Menggiling dengan Benar'. Si Mulus disimpan dengan lebih hati-hati lagi, kadang-kadang dipinjamkan untuk kasus SGM darurat di bawah pengawasan ketat.
+
+Kota Gilingan tetap menjadi tempat yang sedikit aneh, sebuah kota di mana orang kadang-kadang bisa menjadi setipis kertas tisu, tetapi juga tempat di mana solusi untuk masalah paling aneh bisa ditemukan di dalam alat dapur yang sederhana. Dan di suatu tempat, di serat kayu Mahoni Angkasa Si Mulus, Pola Rondo Rata terus bergetar lembut, menjaga keseimbangan dimensional kota, satu gilingan adonan pada satu waktu. Mungkin, dunia memang kadang-kadang terasa semakin rata, tapi setidaknya di Kota Gilingan, mereka punya cara untuk menggilingnya kembali menjadi bentuk yang semestinya.
+
+---
+**Illustration:** "An overhead shot of a bustling town square in a quirky city. In the center, an elderly Indonesian woman (Ibu Juminten) calmly uses a special wooden rolling pin (Si Mulus) with visible intricate grain patterns to roll out a ridiculously giant, pancake-like dough circle covering much of the square. Around her, various townspeople are comically experiencing temporary flatness: one man is flattened against a nearby building wall like a poster, a woman is thin as paper trying to hail a cab, and a cat looks like a 2D sticker on the pavement. Dr. Pringgo Aji, a man with a severe mustache, stands nearby looking skeptical while consulting a complex chart. The overall atmosphere is absurdly mundane despite the bizarre events."

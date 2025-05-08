@@ -1,0 +1,44 @@
+# Misteri Stapler Plastik Merah Jambu Terakhir
+
+## Ruang Istirahat Para Pendidik Dan Pergolakan Batinnya
+
+Ruang guru di SMA Harapan Bangsa Sejahtera Sentosa (nama yang dipilih oleh komite yang tampaknya dibayar per suku kata) bukanlah tempat untuk orang yang lemah jantung, terutama pada hari Senin sebelum kopi pagi pertama berhasil diseduh dengan benar. Ruangan itu sendiri merupakan perpaduan gaya arsitektur yang membingungkan, sebagian bunker era Perang Dingin, sebagian lagi hasil renovasi tahun 70-an yang salah kaprah, dengan sentuhan akhir berupa poster motivasi yang ironisnya justru membuat orang ingin menyerah.
+
+Di tengah kekacauan visual ini, terdapat episentrum drama sehari-hari: meja kopi. Meja ini secara teori berfungsi sebagai tempat meletakkan cangkir, namun dalam praktiknya lebih mirip medan pertempuran pasif-agresif yang dipenuhi remah biskuit, noda kopi tak teridentifikasi, dan tumpukan kertas ujian yang menunggu ajal merahnya. Dan di sinilah, di tengah kekacauan inilah, tragedi itu terjadi. Stapler plastik merah jambu—satu-satunya stapler yang berfungsi di seluruh ruangan—telah hilang.
+
+Ini bukan sembarang stapler. Ini adalah stapler Tipe 7-X "EconoStaple", sebuah keajaiban rekayasa plastik sekali pakai yang dirancang untuk menyerah setelah sekitar lima ratus staples atau satu upaya serius untuk menstaples lebih dari tiga lembar kertas sekaligus. Keberadaannya adalah anomali; seharusnya sudah lama hancur berkeping-keping, namun entah bagaimana ia bertahan, menjadi simbol ketahanan yang rapuh di tengah lautan barang sekali pakai lainnya yang memenuhi ruangan: sendok plastik yang bengkok jika melihat yoghurt, pengaduk kopi kayu yang lebih mirip tusuk gigi depresi, dan cangkir kertas yang bocor jika Anda berani mengisinya dengan cairan panas. Kehilangan stapler ini bukan sekadar ketidaknyamanan; itu adalah deklarasi perang.
+
+## Kecurigaan dan Sendok Plastik yang Mencurigakan
+
+Bu Ratna, guru Fisika yang percaya bahwa alam semesta beroperasi berdasarkan prinsip-prinsip yang dapat diprediksi seperti ketidakmampuan murid-muridnya memahami hukum kedua Newton, adalah orang pertama yang menyadari kehilangan itu. "Stapler!" serunya, suaranya memecah keheningan pagi yang hanya diinterupsi oleh suara dengkuran Pak Bejo dari sudut ruangan. "Stapler merah jambu itu! Siapa yang berani?"
+
+Semua mata langsung tertuju pada Pak Budi, guru Sejarah yang terkenal pelupa. Ia sering terlihat meminjam barang tanpa sadar dan kemudian meninggalkannya di tempat-tempat aneh, seperti di dalam diorama Revolusi Prancis atau terselip di buku teks tentang Perang Diponegoro. Pak Budi, yang sedang asyik mencoba mengaduk kopinya dengan pulpen karena persediaan pengaduk kayu misteriusnya habis (lagi), hanya mengangkat bahu. "Stapler? Merah jambu? Saya pikir itu milik Bu Siska."
+
+Ah, Bu Siska. Guru Kesenian dengan kecenderungan menimbun alat tulis seolah-olah sedang mempersiapkan kiamat origami. Mejanya adalah benteng pertahanan yang dibangun dari tumpukan kertas warna, spidol, dan gunting. Dia dikenal memiliki koleksi stapler pribadi, tetapi tak satu pun berwarna merah jambu cerah yang ofensif seperti yang hilang itu. "Milikku? Tidak mungkin," bantah Bu Siska, sambil secara refleks menyembunyikan selusin lem di balik tumpukan tanah liat. "Lagipula, stapler sekali pakai seperti itu tidak sesuai dengan estetika saya."
+
+Kecurigaan kemudian beralih ke Pak Anwar, guru Matematika yang logis dan presisi. Dia membenci ketidakefisienan, dan stapler merah jambu yang sering macet itu adalah personifikasi dari segala yang ia benci. Mungkinkah dia membuangnya dalam sebuah tindakan pembersihan efisiensi yang kejam? "Secara statistik," kata Pak Anwar tanpa mengangkat wajah dari persamaan diferensialnya, "kemungkinan stapler itu hilang karena kecerobohan kolektif jauh lebih tinggi daripada tindakan sabotase terencana. Kecuali jika ada variabel tak dikenal yang terlibat." Matanya melirik ke arah tumpukan sendok plastik yang mencurigakan di dekat tempat sampah. Entah kenapa, jumlah sendok plastik sekali pakai di ruangan itu tampaknya bertambah secara eksponensial, padahal tidak ada yang pernah benar-benar menggunakannya. Itu adalah salah satu misteri kecil kehidupan di SMA Harapan Bangsa Sejahtera Sentosa, seperti mengapa mesin fotokopi selalu rusak saat tenggat waktu paling mendesak.
+
+## Investigasi Mandiri dan Teori Konspirasi Gelas Kertas
+
+Bu Ratna, didorong oleh kafein dan keyakinan pada metode ilmiah, memutuskan untuk melakukan investigasi. Dia mulai mengumpulkan data: waktu terakhir stapler terlihat (Jumat sore, di dekat tumpukan formulir cuti sakit), saksi mata (Pak Bejo, tetapi kesaksiannya tentang "alien merah jambu yang meminjam alat tulis" dianggap tidak dapat diandalkan), dan petunjuk fisik (beberapa staples bekas yang tergeletak seperti korban pembantaian kecil di dekat mesin kopi).
+
+Dia bahkan mengembangkan teori yang rumit melibatkan konspirasi gelas kertas. Gelas-gelas kertas itu, yang disediakan oleh sekolah dalam jumlah yang tampaknya tak terbatas, memiliki kualitas yang sangat buruk. Begitu buruknya, sehingga Bu Ratna berteori bahwa mereka sengaja dirancang untuk bocor, memaksa para guru untuk terus-menerus mengambil gelas baru, sehingga meningkatkan konsumsi dan, entah bagaimana, menguntungkan produsen gelas kertas yang misterius. Mungkin, pikirnya, stapler itu adalah korban tak sengaja dari skema besar ini, terjatuh ke tempat sampah bersama tumpukan gelas bocor yang dibuang dengan kesal. Ini adalah teori yang bagus, melibatkan intrik korporat dan fisika fluida dasar, dua hal yang sangat ia kuasai.
+
+Sementara itu, suasana di ruang guru semakin tegang. Aliansi terbentuk. Guru-guru IPA bersatu di belakang Bu Ratna, sementara guru-guru IPS secara diam-diam mendukung teori Pak Budi tentang "artefak sejarah yang hilang". Guru Bahasa membentuk kelompok diskusi untuk menganalisis semantik dari kata "hilang" versus "dicuri". Guru Olahraga, Pak Danang, hanya mengangkat bahu dan menyarankan semua orang untuk lari keliling lapangan untuk melepaskan stres, sebuah saran yang ditolak secara universal.
+
+Puncak ketegangan terjadi ketika Pak Bejo terbangun dan, dalam keadaan setengah sadar, mencoba menstaples roti lapisnya dengan penjepit kertas besar, sambil bergumam tentang "efisiensi maksimum". Hampir terjadi perkelahian kecil, yang hanya bisa dilerai oleh intervensi bel istirahat yang memekakkan telinga.
+
+## Kebenaran yang Mengecewakan dan Takdir Sebuah Stapler
+
+Saat para guru berhamburan keluar untuk menghadapi gerombolan siswa yang kelaparan, Bu Ratna melihat sesuatu yang berkilauan di bawah tumpukan kertas daur ulang yang meluap—ujung merah jambu yang familier. Dengan jantung berdebar, dia menariknya keluar. Itu dia, stapler Tipe 7-X "EconoStaple", utuh meskipun sedikit penyok.
+
+Tapi bagaimana ia bisa sampai di sana? Jawabannya datang dalam bentuk Marni, petugas kebersihan sekolah yang pendiam, yang kebetulan lewat sambil membawa kantong sampah besar. Melihat ekspresi bingung Bu Ratna, Marni tersenyum tipis.
+
+"Oh, stapler itu, Bu? Maaf, kemarin saya pinjam sebentar," katanya lembut. "Anak saya ada tugas prakarya, harus menstaples banyak daun kering ke karton. Stapler di rumah rusak. Saya lupa mengembalikannya ke meja, jadi saya taruh saja di dekat tempat sampah biar gampang diambil nanti."
+
+Hening. Seluruh drama, kecurigaan, teori konspirasi, aliansi yang rapuh, dan potensi perkelahian kecil—semuanya disebabkan oleh tugas prakarya daun kering seorang anak SD. Kebenaran itu begitu ... biasa. Begitu mengecewakan. Tidak ada konspirasi gelas kertas, tidak ada sabotase matematis, tidak ada pencurian artefak sejarah. Hanya sebuah tindakan meminjam yang sederhana dan sedikit kelupaan.
+
+Bu Ratna menatap stapler plastik merah jambu di tangannya. Benda itu tampak mengejeknya dengan keberadaannya yang murah dan sekali pakai. Dia meletakkannya kembali di meja kopi, tepat di sebelah tumpukan sendok plastik yang masih terus bertambah secara misterius. Mungkin beberapa misteri memang tidak dimaksudkan untuk dipecahkan. Atau mungkin, jawabannya selalu ada di depan mata, tersembunyi di balik hal-hal yang paling biasa dan mudah dibuang. Seperti sendok plastik itu. Atau mungkin seperti harapan para guru itu sendiri.
+
+---
+**Illustration:** "A chaotic teacher's lounge overflowing with disposable paper cups and plastic spoons, centered around a single, slightly dented, offensively pink plastic stapler sitting triumphantly atop a precarious stack of unmarked exam papers. In the background, a disheveled teacher suspiciously eyes a janitor casually whistling while emptying an overflowing recycling bin filled mostly with identical leaky paper cups."

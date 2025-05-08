@@ -1,0 +1,56 @@
+# Gelombang Mual Pengumpul Gambar
+
+### Perihal Ketakutan Eksistensial di Taman Rekreasi Pinggir Kota
+
+Barnaby Klump memiliki masalah. Ini bukanlah masalah biasa seperti keran bocor atau kaus kaki yang hilang sebelah di mesin cuci – masalah semacam itu bisa diselesaikan dengan kunci inggris atau penerimaan filosofis atas ketidaksempurnaan alam semesta tekstil. Tidak, masalah Barnaby jauh lebih spesifik, jauh lebih menggelisahkan, dan melibatkan probabilitas muntah yang secara statistik signifikan. Masalahnya adalah Roller Coaster 'Pelintir Usus' di Taman Hiburan 'Gelegar Gembira', dan sebuah kartu koleksi bernama "Jeritan Abadi Edisi Platinum".
+
+'Gelegar Gembira' sendiri adalah sebuah anomali arsitektur dan sanitas. Terletak di pinggiran kota yang terkenal karena tidak terkenal akan apapun, taman hiburan ini tampak seperti dibangun oleh komite yang anggotanya tidak pernah saling bicara, mungkin hanya berkomunikasi melalui serangkaian memo internal yang salah kirim. Catnya mengelupas dengan optimisme yang dipaksakan, maskotnya – seekor tupai bermata juling dengan senyum yang terlalu lebar bernama Giggles – tampak lebih mengundang terapi daripada tawa. Dan di jantung neraka keceriaan yang meragukan ini berdirilah 'Pelintir Usus'.
+
+Roller coaster ini bukanlah sekadar wahana. Ia adalah legenda urban, subjek bisik-bisik ngeri di forum-forum online para pencari adrenalin tingkat lanjut. Konon, lintasannya dirancang oleh seorang insinyur yang, setelah ditolak cintanya oleh seorang ahli fisika partikel, memutuskan untuk menyalurkan seluruh kepedihannya ke dalam penciptaan tikungan paling anti-gravitasi dan turunan paling menguras isi perut yang diizinkan (atau mungkin sedikit di luar batas izin) oleh hukum fisika dan peraturan keselamatan setempat.
+
+Dan mengapa Barnaby, seorang pria yang menganggap naik eskalator yang agak curam sebagai tantangan keberanian, peduli pada monster baja bengkok ini? Jawabannya terletak pada obsesi seumur hidupnya: Kartu Koleksi 'Puncak Sensasi'. Kartu-kartu ini, yang menampilkan gambar-gambar absurd seperti "Momen Sebelum Kepala Terbentur Palang Rendah" atau "Ekspresi Wajah Saat Menyadari Dompet Tertinggal di Kereta", hanya bisa didapatkan dengan satu cara: menaklukkan 'Pelintir Usus'. Setiap kali naik, sebuah mesin dispenser otomatis yang tampak curiga akan mengeluarkan satu kartu acak. Dan Barnaby, oh Barnaby, hanya kekurangan satu kartu untuk melengkapi set legendarisnya: "Jeritan Abadi Edisi Platinum". Kartu ini, menurut legenda kolektor (yang biasanya beredar di buletin fotokopian berkualitas rendah), hanya muncul pada hari Selasa ketiga setiap bulan ganjil, itupun hanya jika konstelasi bintang sedang mendukung dan operator wahana sedang dalam mood yang baik, atau setidaknya tidak terlalu buruk.
+
+### Antrean Menuju Ketidakpastian dan Lawan yang Menyebalkan
+
+Maka, di sinilah Barnaby berdiri, pada hari Selasa ketiga di bulan Juli yang lembap, di bawah langit yang dihiasi awan *cirrostratus nebulosus* yang tampak mengancam (Barnaby yakin awan jenis ini punya dendam pribadi padanya). Antrean menuju 'Pelintir Usus' lebih mirip pertemuan kelompok dukungan untuk orang-orang dengan selera hiburan yang sangat dipertanyakan. Ada remaja dengan rambut berwarna neon yang tampak bergetar karena kombinasi kafein dan antisipasi, ada pasangan paruh baya yang berpegangan tangan seolah-olah akan menghadapi regu tembak, dan – oh tidak – ada Reginald Pustule.
+
+Reginald adalah antitesis Barnaby dalam segala hal. Jika Barnaby adalah kecemasan yang berjalan, Reginald adalah keangkuhan yang mengenakan jaket kulit imitasi. Dia adalah saingan abadi Barnaby dalam perburuan kartu 'Puncak Sensasi', selalu muncul entah dari mana untuk memamerkan kartu langka yang baru didapatnya atau sekadar untuk melontarkan komentar sinis.
+
+"Klump!" seru Reginald, senyumnya setajam pecahan kaca. "Kukira kau sudah menyerah dan beralih mengoleksi prangko bergambar jamur. Lebih aman, kan?"
+
+Barnaby hanya menggumamkan sesuatu yang tidak jelas, tangannya mencengkeram tiketnya begitu erat hingga buku-buku jarinya memutih. Perhatiannya teralih pada operator wahana, seorang wanita bernama Brenda Siku. Brenda memiliki aura seseorang yang sudah melihat segalanya, mungkin dua kali, dan tidak terkesan sama sekali. Ekspresinya datar seperti dataran garam, dan matanya seolah bisa melihat langsung ke dalam jiwa penumpangnya dan menilai kelayakan mereka untuk mengalami teror mekanis.
+
+"Baiklah, dengarkan baik-baik, para pencari sensasi murahan," suara Brenda memecah keheningan canggung antrean, datar dan tanpa emosi. "Peraturan standar berlaku: jaga tangan dan kaki di dalam kereta setiap saat. Jangan berdiri, jangan melambai, jangan mencoba melakukan swafoto di tengah putaran-ganda-terbalik. Dan yang terpenting," jeda Brenda sejenak, matanya menyapu antrean, "pegang erat-erat properti Anda, atau properti Anda yang akan memegang erat-erat Anda. Mengerti? Bagus. Berikutnya!"
+
+Instruksi terakhir itu terasa aneh. Barnaby melirik Reginald, yang hanya mengangkat bahu dengan angkuh. Mungkin itu hanya bagian dari persona Brenda yang sinis. Tapi Barnaby, yang otaknya selalu bekerja lembur mencari skenario terburuk, merasa ada sesuatu yang tidak beres. Udara di sekitar wahana terasa aneh, ada bau samar seperti ozon terbakar atau mungkin belerang – sulit dibedakan dari bau popcorn gosong yang meresap di seluruh taman. Dan apakah hanya perasaannya saja, atau salah satu manekin penjaga antrean yang mengenakan seragam 'Gelegar Gembira' tadi sempat mengedipkan mata padanya? Tidak, itu pasti hanya imajinasinya. Pasti.
+
+### Pengalaman Lintas Batas Kewarasan
+
+Akhirnya, giliran Barnaby. Dia duduk di kursi yang terasa dingin dan sedikit lengket, sabuk pengaman dikencangkan oleh asisten Brenda yang bergerak dengan efisiensi robotik (Barnaby curiga dia mungkin benar-benar robot, atau setidaknya sangat kurang tidur). Reginald duduk di kereta di belakangnya, masih dengan senyum mengejeknya. Kereta mulai bergerak perlahan menaiki tanjakan pertama, suara rantai yang berderit terdengar seperti tawa jahat dari neraka mekanis.
+
+Apa yang terjadi selanjutnya sulit dijelaskan dengan bahasa manusia normal. Itu bukan sekadar naik roller coaster; itu adalah serangan habis-habisan terhadap indra dan hukum fisika. Lintasan tampak bergeser dan meliuk dengan cara yang tidak mungkin secara geometris. Ada kilatan cahaya aneh, suara bisikan yang sepertinya berasal dari sandaran kepala ("Apakah kau sudah cukup takut? Tekanan darahmu sedikit rendah..."), dan pada satu titik, Barnaby bersumpah melihat seekor penguin memegang papan bertuliskan "Keluar di Sini" sebelum kereta menukik tajam ke terowongan gelap yang berbau seperti kaus kaki basah dan ambisi yang gagal.
+
+Dia melirik ke belakang dengan panik. Reginald tampak sedang mengutak-atik sesuatu di dekat roda keretanya. Sabotase! Barnaby tahu itu! Reginald pasti mencoba membuatnya jatuh agar bisa merebut kartu "Jeritan Abadi" untuk dirinya sendiri! Ketakutan Barnaby bercampur dengan kemarahan yang benar.
+
+Di puncak tertinggi, tepat sebelum turunan yang tampak seperti terjun langsung ke inti bumi, kereta berhenti sejenak. Di depan Barnaby, sebuah lengan mekanis muncul dari kompartemen tersembunyi, memegang sebuah kartu yang berkilauan di bawah cahaya bulan purnama yang mengintip malu-malu dari balik awan *cirrostratus nebulosus* (awan sialan itu!). Itu dia. "Jeritan Abadi Edisi Platinum". Warnanya perak menyilaukan dengan pinggiran emas holografik, dan gambar di atasnya... yah, itu adalah representasi artistik dari paru-paru yang berteriak begitu keras hingga hampir meledak.
+
+### Kebenaran yang Lebih Aneh dari Fiksi (dan Jauh Lebih Tidak Menyenangkan)
+
+Dengan tangan gemetar, Barnaby meraih kartu itu. Saat ujung jarinya menyentuh permukaan laminasi yang dingin, dia merasakan sesuatu yang aneh. Sedikit tonjolan. Dia membalik kartu itu. Tertanam di bagian belakangnya adalah sebuah chip kecil, berkedip dengan cahaya merah lembut.
+
+Dan tiba-tiba, semuanya masuk akal dengan cara yang paling mengerikan. Instruksi Brenda ("pegang erat-erat properti Anda, atau properti Anda yang akan memegang erat-erat Anda"), bau ozon, bisikan aneh, manekin yang mengedip (mungkin itu bukan manekin), bahkan mungkin penguin itu (oke, mungkin penguin itu hanya halusinasinya). Kartu-kartu ini bukan sekadar barang koleksi. Mereka adalah alat!
+
+Kartu Koleksi 'Puncak Sensasi' adalah bagian dari sistem *feedback* biometrik yang gila, dirancang oleh pendiri taman yang eksentrik dan mungkin sedikit sinting, Dr. Phileas Foggbottom (nama yang terdengar terlalu fiktif untuk jadi nyata, tapi begitulah adanya). Tujuannya? Untuk "mengukur puncak sensasi" secara kuantitatif. Chip di kartu merekam detak jantung, konduktivitas kulit, tingkat adrenalin, dan – yang paling penting untuk kartu Platinum – desibel dan frekuensi jeritan. Kartu "Jeritan Abadi" hanya diberikan kepada mereka yang data biometriknya melintasi ambang batas yang oleh Dr. Foggbottom secara klinis disebut sebagai "Teror Murni yang Menggembirakan".
+
+Barnaby menoleh ke belakang lagi. Reginald tidak sedang menyabotase keretanya. Dia meringkuk di kursinya, wajahnya sepucat hantu, mencengkeram kartu "Ekspresi Kaget Level Perak" dengan tatapan kosong. Dia sama takutnya, sama bingungnya.
+
+### Koleksi atau Dikoleksi
+
+Kereta akhirnya melambat dan berhenti di stasiun dengan sentakan lembut yang terasa anti-klimaks setelah semua kekacauan tadi. Barnaby turun dengan kaki gemetar, lututnya terasa seperti jeli basi. Dia mendapatkan kartunya. Koleksinya lengkap. Tapi rasa kemenangan itu hampa, digantikan oleh perasaan mual yang aneh dan kesadaran bahwa dia baru saja menjadi tikus laboratorium dalam eksperimen psikologis paling aneh di dunia.
+
+Brenda Siku berdiri di platform, mengawasi penumpang yang turun dengan ekspresi datar yang sama. Saat Barnaby melewatinya, Brenda memberinya kedipan mata singkat, hampir tak terlihat. Apakah itu simpati? Atau sekadar pengakuan bahwa Barnaby sekarang secara resmi adalah bagian dari statistik Dr. Foggbottom?
+
+Barnaby berjalan keluar dari Taman Hiburan 'Gelegar Gembira', melewati Giggles si tupai yang senyumnya kini tampak lebih mengerikan dari sebelumnya. Dia memegang kartu "Jeritan Abadi Edisi Platinum" di tangannya. Kartu itu berkilauan samar di bawah lampu jalan yang berkedip-kedip. Koleksinya lengkap. Tapi entah kenapa, dia merasa baru saja dikoleksi. Dan dia punya firasat buruk bahwa data biometrik "Teror Murni"-nya akan berakhir di grafik pai dalam presentasi PowerPoint Dr. Foggbottom berikutnya. Sungguh prospek yang menggelisahkan.
+
+---
+**Illustration:** "A ridiculously terrified middle-aged man, Barnaby Klump, clinging for dear life onto a platinum trading card that has a tiny blinking red chip on it, while riding a ludicrously twisted roller coaster ('Pelintir Usus'). In the background, a bored-looking female operator, Brenda Siku, casually presses a big red button, and a slightly sinister-looking squirrel mascot, Giggles, waves with an unnerving grin. The style should be cartoonish, absurdist, and slightly unsettling, reminiscent of Terry Gilliam's animations mixed with a cheap theme park aesthetic."

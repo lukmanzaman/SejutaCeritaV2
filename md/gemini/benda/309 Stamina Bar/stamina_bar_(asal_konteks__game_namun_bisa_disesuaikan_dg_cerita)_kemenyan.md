@@ -1,0 +1,44 @@
+# Sindrom Energi Rendah dan Aroma Nenek Sihir
+
+## Episode Satu: Meteran Menukik Tajam
+
+Di kota Megakarya Prima Sejahtera—sebuah nama yang dipilih oleh komite pemasaran yang jelas dibayar per suku kata—kehidupan diukur, dikuantifikasi, dan ditampilkan dalam bentuk batang hijau kecil yang bersinar. Setiap warga, dari bayi yang baru belajar merangkak hingga pensiunan yang hobi utamanya adalah mengeluhkan generasi muda, dilengkapi dengan Gawai Pengukur Vitalitas Pribadi™, atau GPVP™. Alat ini, yang terlihat mencurigakan seperti jam tangan pintar yang menyerah pada ambisinya, menampilkan satu hal krusial: 'Stamina Bar'. Turun di bawah 70% dianggap lesu. Di bawah 50% adalah alasan resmi untuk cuti sakit. Di bawah 20%? Anda mungkin sebaiknya mulai menulis surat wasiat.
+
+Adalah Barnabas Alit, seorang pria yang eksistensinya begitu rata-rata sehingga kurva lonceng statistik pun akan menguap bosan melihatnya. Pekerjaannya di Divisi Koordinasi Antar-Departemen Urusan Minor terdengar penting, tetapi pada praktiknya melibatkan pemindahan map dari tumpukan 'Belum Diproses' ke tumpukan 'Mungkin Akan Diproses Nanti'. Rutinitas Barnabas ditentukan oleh GPVP™-nya. Bangun, cek bar (harus di atas 95% setelah tidur 'optimal'), minum Kopi™ SuperCharged (rasanya seperti campuran air aki dan kaus kaki basah, tapi menjanjikan +5% stamina instan), berangkat kerja, menatap layar hingga bar turun ke 60%, makan siang 'Nutri-Blok™ Efisiensi' (+15% stamina, -20% kebahagiaan), bekerja lagi hingga bar mencapai 40%, pulang, makan malam hambar, tidur, ulangi.
+
+Suatu Selasa pagi yang biasa-biasa saja (semua Selasa di Megakarya Prima Sejahtera memang biasa-biasa saja), terjadi sesuatu yang luar biasa… biasa buruknya. Stamina Bar Barnabas, yang seharusnya berada di 96% setelah delapan jam tidur presisi, malah menunjukkan angka mengerikan: 58%. Dia menepuk GPVP™-nya, mengira ada kerusakan. Tidak. Angka itu tetap menatapnya dengan dingin. Kopi™ SuperCharged hanya menaikkannya ke 61%. Kepanikan mulai merayap seperti semut di celana piknik.
+
+## Episode Dua: Pandemi Kelesuan dan Aroma Aneh
+
+Ternyata, Barnabas tidak sendirian. Di seluruh Megakarya Prima Sejahtera, Stamina Bar anjlok seperti harga saham perusahaan dot-com yang baru saja mengaku produk andalannya adalah imajinasi. Orang-orang terhuyung-huyung di jalan, percakapan terhenti di tengah kalimat karena penuturnya kehabisan energi untuk membentuk kata berikutnya, dan beberapa pegawai Divisi Koordinasi Antar-Departemen Urusan Minor bahkan tertidur pulas dengan dahi menempel di tumpukan 'Mungkin Akan Diproses Nanti'.
+
+Pemerintah kota, dalam kepanikan yang terukur (karena panik berlebihan menghabiskan stamina), membentuk Gugus Tugas Tanggap Darurat Sindrom Energi Rendah Akut Nasional (GTTDSERAN). Rapat pertama mereka dibubarkan setelah lima belas menit karena ketua gugus tugas tertidur saat membacakan agenda poin kedua. Nutri-Blok™ dan Kopi™ SuperCharged terbukti tak berdaya. Kota yang biasanya berdenyut dengan efisiensi kini bergerak selambat siput yang sedang kontemplasi filosofis.
+
+Barnabas, dengan Stamina Bar yang kini berkedip-kedip di angka 18%, merasa ajalnya sudah dekat. Dalam keputusasaan, dia melakukan hal yang tak terpikirkan: berjalan tanpa tujuan. Langkahnya yang lesu membawanya ke pinggiran kota, sebuah area yang dihindari karena dianggap 'tidak cukup terukur efisiensinya'. Di sanalah dia menciumnya – aroma aneh, manis, sedikit pedas, dan entah bagaimana… membangkitkan semangat? Aromanya seperti campuran kayu cendana, rempah-rempah eksotis, dan sesuatu yang samar-samar mengingatkannya pada perpustakaan tua yang nyaman.
+
+Mengikuti aroma itu seperti anjing pelacak yang kehabisan pilihan, Barnabas tiba di sebuah rumah kecil reyot yang dikelilingi taman liar. Di terasnya, duduk seorang wanita tua dengan rambut putih keriting acak-acakan, sedang mengipasi kepulan asap tipis dari sebuah mangkuk tanah liat. Wanita itu adalah Nenek Rubiyah, sosok legendaris lokal yang dikenal karena keengganannya memakai GPVP™ dan kebiasaannya berbicara dengan tanaman.
+
+## Episode Tiga: Kemenyan, Kosmos, dan Konspirasi Korporat
+
+"Anak muda, kamu terlihat seperti cucian kemarin yang lupa dijemur," sapa Nenek Rubiyah tanpa basa-basi, matanya yang keriput bersinar jenaka. Barnabas, terlalu lelah untuk tersinggung, hanya bisa ambruk di kursi rotan terdekat.
+
+Nenek Rubiyah terkekeh. "Kalian semua terlalu sibuk menatap kotak kecil di pergelangan tangan sampai lupa cara mengisi 'baterai' yang asli." Dia menunjuk mangkuk tanah liat. "Ini kemenyan. Bukan sembarang kemenyan, tentu saja."
+
+Menurut Nenek Rubiyah (yang penjelasannya melibatkan referensi ke konstelasi bintang yang tidak ada di peta astronomi modern dan resep kue jahe rahasia), kemenyan itu berasal dari getah pohon *Incendium Animus*, yang konon hanya tumbuh di kawah gunung berapi yang dijaga oleh badger pemarah. Asapnya, jelasnya lagi dengan serius, mengandung "partikel eterik positif" yang langsung menyatu dengan "aura vitalitas intrinsik" manusia. GPVP™, menurutnya, adalah "pengalih perhatian murahan" yang hanya mengukur efek samping energi, bukan sumbernya.
+
+Skeptis, tetapi putus asa, Barnabas memperhatikan GPVP™-nya. Setiap kali kepulan asap kemenyan melayang ke arahnya, barnya berkedip hijau dan naik… 0.01%. Itu tidak banyak, tapi itu *sesuatu*. Nenek Rubiyah menyodorkan secangkir teh herbal yang anehnya nikmat. Perlahan, Barnabas merasa sedikit lebih… tidak seperti akan pingsan.
+
+Sementara itu, GTTDSERAN, setelah beberapa kali rapat yang gagal karena ketiduran massal, akhirnya menemukan petunjuk. Seorang teknisi junior yang terlalu banyak minum Kopi™ SuperCharged (efek plasebo memang luar biasa) secara tidak sengaja menemukan log sistem dari 'Stabilisator Frekuensi Energi Atmosferik Regional™' (SFEAR™) milik MegaKorpora Energi Terpadu™, pemasok tunggal energi kota. Ternyata, seminggu sebelumnya, mereka mengaktifkan protokol "Efisiensi Harmonik Maksimal" baru pada SFEAR™, yang dirancang untuk menyaring 'gangguan energi latar' demi penghematan biaya. Efek samping yang tidak terdokumentasi (dan sama sekali tidak terduga oleh para insinyur yang mendesainnya sambil setengah tertidur): protokol itu juga secara efisien menyaring partikel energi kosmik alami yang secara tidak sadar menopang Stamina Bar seluruh penduduk kota. Kecuali, entah bagaimana, partikel aneh dari kemenyan Nenek Rubiyah lolos begitu saja.
+
+## Episode Empat: Resolusi Beraroma Asap
+
+Berbekal pengetahuan baru (dan sebungkus kecil kemenyan dari Nenek Rubiyah), Barnabas menyerbu rapat GTTDSERAN berikutnya. Tentu saja, mereka menganggapnya sudah gila karena kurang tidur dan terlalu banyak menghirup asap aneh. Namun, ketika Stamina Bar ketua gugus tugas turun ke angka kritis 9% dan dia mulai berbicara tentang kelinci ungu yang menawarinya investasi properti di Bulan, mereka mulai putus asa.
+
+Solusinya absurd sekaligus brilian: Nenek Rubiyah dibujuk (dengan iming-iming pasokan teh herbal langka seumur hidup) untuk melakukan ritual pembakaran kemenyan massal di alun-alun kota, tepat di bawah antena SFEAR™. MegaKorpora Energi Terpadu™, dihubungi via telepon oleh Barnabas yang tiba-tiba penuh semangat (efek kemenyan memang cepat), setuju untuk 'sementara menonaktifkan protokol efisiensi' dengan alasan 'pemeliharaan mendadak', lebih karena takut PR buruk daripada percaya pada teori partikel eterik.
+
+Hasilnya spektakuler. Saat asap kemenyan mengepul ke langit, Stamina Bar di seluruh kota melonjak naik seperti roket tahun baru. Kekacauan yang terjadi kemudian adalah jenis kekacauan yang penuh energi: orang-orang menari di jalan, menyelesaikan pekerjaan yang tertunda selama seminggu dalam sepuluh menit, dan beberapa bahkan mencoba berlari maraton spontan di sekitar gedung balai kota.
+
+Krisis berakhir secepat dimulainya. SFEAR™ diam-diam kembali ke pengaturan lamanya. Kehidupan di Megakarya Prima Sejahtera kembali 'normal', meskipun kini dengan lapisan aroma kemenyan tipis yang permanen di udara. Nenek Rubiyah menjadi pahlawan lokal yang enggan, sementara Barnabas Alit kembali ke Divisi Koordinasi Antar-Departemen Urusan Minor, kini dengan reputasi sebagai 'pria kemenyan'. Dia masih memakai GPVP™-nya, tapi lebih sering melirik kantong kemenyan di sakunya daripada batang hijau di pergelangan tangannya. Efisiensi mungkin penting, tapi sedikit aroma misterius, tampaknya, juga tidak ada salahnya.
+
+---
+**Illustration:** "A comically average office worker, Barnabas Alit, looking utterly exhausted with a glowing green 'stamina bar' on his wrist showing nearly empty, desperately sniffing the smoke wafting from a small, ornate incense burner held by an eccentric old woman, Nenek Rubiyah, who is nonchalantly fanning the smoke towards him amidst a backdrop of a grey, overly modern cityscape where other citizens are slumped over in low-energy despair."

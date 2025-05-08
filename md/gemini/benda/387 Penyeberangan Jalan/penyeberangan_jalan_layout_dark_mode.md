@@ -1,0 +1,44 @@
+# Saga Penyeberangan Berkontras Negatif
+
+## Zebra Cross yang Lebih Terang dari Masa Depan Rata-rata Orang
+
+Barnaby Klump bukanlah orang yang mudah terkesan oleh cahaya. Faktanya, ia menganggap cahaya, terutama varian putih terang yang populer di layar gawai dan, ironisnya, di marka jalan, sebagai serangan personal terhadap korneanya dan ketenangan batinnya. Barnaby adalah seorang penganut fanatik *dark mode*. Bukan sekadar preferensi, melainkan sebuah filosofi hidup. Ponselnya? *Dark mode*. Komputernya? *Dark mode*. Kulkas pintarnya? Entah bagaimana ia berhasil meretasnya agar menampilkan daftar belanjaan dengan teks putih redup di atas latar belakang hitam pekat, yang seringkali membuatnya salah membeli cuka alih-alih susu. Baginya, *light mode* adalah konspirasi global yang dirancang oleh koalisi rahasia antara produsen bola lampu dan dokter mata untuk memastikan pasokan pasien rabun senja yang tak pernah habis.
+
+Masalahnya, dunia nyata belum sepenuhnya mengadopsi visi estetika gelap Barnaby. Dan rintangan terbesar dalam perang salib kontras rendahnya adalah Zebra Cross Maut di ujung Jalan Kenari. Ini bukan zebra cross biasa. Legenda urban (yang mungkin dimulai oleh Barnaby sendiri) mengatakan bahwa cat putihnya dicampur dengan bubuk berlian hasil sitaan kasus penyelundupan yang gagal dan pigmen reflektif yang awalnya dikembangkan untuk satelit mata-mata yang perlu terlihat jelas dari orbit Mars. Hasilnya adalah penyeberangan jalan yang pada hari cerah mampu memantulkan sinar matahari dengan intensitas yang cukup untuk membuat burung camar mempertimbangkan kembali jalur migrasinya dan menyebabkan pilot pesawat terbang melaporkan penampakan UFO tingkat rendah.
+
+Hari ini, Barnaby harus menaklukkan monster berpendar itu. Kabel pengisi daya ponselnya yang berwarna hitam *matte* kesayangannya (satu-satunya warna yang dapat diterima) telah menyerah pada keausan duniawi, dan satu-satunya toko elektronik yang masih menjual model spesifik itu berada tepat di seberang Zebra Cross Maut.
+
+## Operasi Senyap di Siang Bolong
+
+Barnaby mendekati penyeberangan itu dengan hati-hati, seperti seorang agen rahasia mendekati markas musuh yang dijaga ketat oleh laser (yang dalam kasus ini, adalah pantulan cahaya matahari yang brutal). Strategi pertamanya: menunggu awan. Ia berdiri di tepi trotoar, menatap langit dengan intensitas seorang peramal cuaca yang kariernya dipertaruhkan pada prediksi hujan lokal. Lima belas menit berlalu. Matahari bersinar tanpa henti, seolah mengejek usahanya. Awan-awan tampak sengaja menghindar, berparade di cakrawala jauh seperti penonton yang menikmati penderitaannya dari jarak aman.
+
+Strategi kedua: kamuflase optik. Ia mengeluarkan koleksi kacamata hitamnya. Bukan satu, tapi tiga pasang, dikenakan berlapis-lapis. Kacamata penerbang di lapisan terdalam, kacamata *wayfarer* di tengah, dan kacamata ski *wraparound* besar di lapisan terluar. Dunia berubah menjadi lanskap gelap gulita yang hanya diterangi oleh siluet samar gedung-gedung. Dengan percaya diri buta, ia melangkah maju. Hasilnya bisa ditebak: ia menabrak tiang lampu yang, sialnya, juga dicat putih cerah. Untungnya, lapisan kacamata menyelamatkannya dari gegar otak ringan, meskipun egonya sedikit memar.
+
+Strategi ketiga, yang paling putus asa: negosiasi. Ia melihat Pak Bejo, petugas lalu lintas yang tampak bosan mengatur kendaraan yang jumlahnya bisa dihitung dengan jari satu tangan di jam sepi itu. "Pak," kata Barnaby, mendekat dengan hati-hati, "kalau lampu lalu lintas di ujung sana dimatikan sebentar saja, kira-kira lima menit, ada kompensasi finansial yang... signifikan."
+
+Pak Bejo menatapnya seolah ia baru saja menawarkan untuk membeli jembatan Suramadu dengan kupon diskon supermarket. "Lampu merah itu satu-satunya alasan saya punya kerjaan, Mas. Lagian ini siang bolong, lampu jalan nggak nyala."
+
+Barnaby mendesah. Birokrasi dan logika *light mode* memang tak tertembus. Ia kembali menatap Zebra Cross Maut. Di salah satu ujung garis putih pertama, ada sebuah kotak logam kecil yang tampak tidak pada tempatnya, dengan lensa bundar kecil menghadap ke jalan. Barnaby tidak pernah terlalu memperhatikannya sebelumnya, menganggapnya mungkin sensor kecepatan atau alat pengukur polusi udara yang tidak berfungsi. Tapi hari ini, dalam keputusasaannya, sebuah ide gila muncul. Bagaimana jika... bagaimana jika itu adalah panel kontrol tersembunyi? Sebuah *backdoor* ke sistem pencahayaan zebra cross?
+
+## Retasan Aurora Gelap dan Irama Lo-Fi
+
+Dengan tekad seorang peretas film Hollywood (yang biasanya hanya menekan tombol acak dengan sangat cepat), Barnaby mendekati kotak misterius itu. Tidak ada tombol. Hanya lensa itu. Ia mencoba mengetuknya. Tidak terjadi apa-apa. Ia mencoba menutupinya dengan tangan. Masih nihil. Lalu, ia teringat pada ponselnya, yang selalu disetel ke kecerahan paling rendah. Mungkin sensor ini bereaksi terhadap tingkat cahaya tertentu?
+
+Ia mengeluarkan ponselnya, membuka aplikasi senter (yang tentu saja telah ia modifikasi menjadi *dark mode* dengan cahaya hitam yang nyaris tak terlihat), dan mengarahkannya tepat ke lensa sensor. Selama beberapa detik, tidak ada yang terjadi. Barnaby hampir menyerah, mengutuk imajinasinya yang terlalu liar.
+
+Tiba-tiba, terdengar bunyi *klik* lembut dari dalam kotak. Dan kemudian... keajaiban (atau bencana, tergantung sudut pandang) terjadi. Garis-garis putih Zebra Cross Maut mulai meredup. Bukan menjadi abu-abu kusam, tetapi seolah-olah cahaya itu diserap ke dalam kehampaan. Aspal jalan di antara garis-garis itu menggelap menjadi hitam obsidian. Dan yang paling aneh, dari proyektor tak terlihat di tiang lampu, muncullah hologram tipis berwarna ungu tua dan biru malam, membentuk pola yang mirip aurora borealis, menari-nari lembut di atas penyeberangan. Bersamaan dengan itu, dari pengeras suara tersembunyi yang tak seorang pun tahu ada di sana, mengalunlah musik *lo-fi hip hop beats to relax/cross the street to*.
+
+Barnaby ternganga. Ini... ini sempurna! Inilah visi *dark mode* yang selama ini ia impikan untuk dunia. Ia tidak tahu bagaimana atau mengapa, tapi ia berhasil. Dengan senyum penuh kemenangan, ia melangkah ke Zebra Cross Maut yang kini telah bertransformasi menjadi "Jalur Penyeberangan Estetika Gelap". Cahayanya lembut, visualnya menenangkan, musiknya santai. Ia menyeberang dengan anggun, merasa seperti protagonis dalam video musik *ambient*.
+
+Di belakangnya, kekacauan mulai terbentuk. Pengemudi pertama yang mendekat mengerem mendadak, terpesona oleh aurora gelap yang tak terduga. Pengemudi di belakangnya membunyikan klakson. Pengemudi ketiga, yang sedang mendengarkan musik rock keras, mengira ia sedang berhalusinasi dan menepi, menyebabkan kemacetan kecil. Seorang pengendara sepeda motor berhenti di tengah jalan, mencoba merekam fenomena aneh itu dengan ponselnya (yang tentu saja dalam *light mode* terang benderang, merusak suasana menurut standar Barnaby). Pak Bejo hanya bisa melongo, peluitnya tergantung tak berdaya di bibirnya.
+
+## Kemenangan dalam Ketidaktahuan
+
+Barnaby, yang sama sekali tidak menyadari simfoni klakson dan kebingungan massal di belakangnya (karena ia terlalu fokus menikmati estetika *dark mode* penyeberangan), sampai di seberang jalan dengan selamat. Ia masuk ke toko elektronik, dengan bangga membeli kabel hitam *matte*-nya, dan keluar lagi.
+
+Jalanan kini macet total. Aurora gelap masih menari-nari, musik *lo-fi* masih mengalun. Beberapa orang keluar dari mobil mereka, menatap pemandangan itu dengan campuran kebingungan dan kekaguman. Barnaby, melihat pemandangan itu, hanya mengangguk puas. "Nah," gumamnya pada diri sendiri, "begini seharusnya dunia terlihat. Jauh lebih menenangkan."
+
+Ia kembali menyeberang melalui Jalur Penyeberangan Estetika Gelap-nya, melewati mobil-mobil yang terjebak dan tatapan bingung orang-orang, merasa telah memenangkan pertempuran penting melawan tirani *light mode*. Ia mungkin satu-satunya orang di kota itu yang menganggap kekacauan lalu lintas total sebagai sebuah peningkatan desain urban yang signifikan. Dan sejujurnya, ia tidak peduli. Setidaknya, korneanya aman.
+
+---
+**Illustration:** "A chaotic city street scene at midday, cars honking and drivers looking confused, centered around a zebra crossing where the white stripes are mysteriously dimmed. Above the crossing floats a faint, dark purple and deep blue aurora borealis hologram. A single man, Barnaby Klump, wearing three layers of sunglasses pushed up on his forehead, strolls casually across this darkened, aurora-lit crossing holding a new phone charger, oblivious to the surrounding traffic jam mayhem, while lo-fi hip hop beat visualisation subtly emanates from unseen speakers."

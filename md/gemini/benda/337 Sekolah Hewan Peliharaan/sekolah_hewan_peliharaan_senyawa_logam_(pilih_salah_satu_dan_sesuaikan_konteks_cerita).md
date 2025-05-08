@@ -1,0 +1,46 @@
+# Akademi Keunggulan Empat Kaki
+
+## Hari yang Dimulai dengan Laporan Merah Kucing
+
+Semua berawal dari sebuah amplop berwarna kuning telur busuk yang mendarat dengan bunyi *plop* lembut di keset depan rumah Budi. Amplop itu, yang entah bagaimana berhasil selamat dari sergapan anjing tetangga yang memiliki dendam kesumat terhadap semua bentuk surat-menyurat, berasal dari institusi pendidikan paling prestisius (atau setidaknya paling mahal) untuk makhluk berbulu di kota: Akademi Keunggulan Empat Kaki. Isinya, singkatnya, adalah sebuah bencana akademis skala felin. Schrödinger, kucing kesayangan Budi yang dinamai demikian karena kemampuannya untuk secara bersamaan tidur di sofa *dan* merencanakan kudeta terhadap burung gereja di taman, rupanya mendapat nilai D- dalam mata pelajaran fundamental: "Teknik Mengabaikan Panggilan Manusia Tingkat Lanjut".
+
+Budi menghela napas. Ini bukan kali pertama. Minggu lalu, Schrödinger hampir dikeluarkan dari kelas "Fisika Tidur Siang di Berbagai Permukaan" karena bersikeras bahwa hukum gravitasi tidak berlaku padanya saat ia berada di rak buku paling atas. Mempertahankan reputasi akademis seekor kucing ternyata jauh lebih melelahkan daripada yang dibayangkan Budi. Surat itu juga berisi undangan halus (sehalus batu bata yang dilempar ke jendela) untuk berkonsultasi dengan wali kelas Schrödinger, seekor marmut bernama Profesor Quentin Squeakerton, yang memiliki gelar PhD dalam bidang "Dinamika Psikologis Menggerogoti Kabel".
+
+## Suasana Akademis yang Sedikit… Berbulu
+
+Memasuki lobi Akademi Keunggulan Empat Kaki rasanya seperti melangkah ke dalam mimpi demam seorang pecinta binatang yang terlalu banyak minum kopi. Udara dipenuhi simfoni gonggongan sopran, meongan bariton, dan bunyi *ciit-ciit* misterius yang mungkin berasal dari departemen hewan pengerat atau sekadar pipa ledeng yang sudah uzur. Dindingnya dihiasi potret-potret alumni terhormat: seekor anjing golden retriever yang menyeringai lebar sambil memegang gulungan ijazah di mulutnya (dengan sedikit air liur), seekor kakatua yang tampak bijaksana dengan kacamata bertengger di paruhnya, dan seekor ikan mas koki yang… yah, hanya menatap kosong, mungkin merenungkan makna eksistensi dalam akuarium.
+
+Budi menemukan ruang kelas Profesor Squeakerton di ujung koridor yang berbau samar-samar seperti serbuk gergaji dan ambisi yang tidak terpenuhi. Di dalam, kelas "Analisis Komparatif Tekstur Sofa" sedang berlangsung. Sekelompok anjing berbagai ukuran dengan serius mencakari sampel kain beludru, kulit imitasi, dan wol kasar, sementara seekor beagle tua dengan papan klip mencatat temuan mereka dengan sungguh-sungguh. Di sudut lain, sesi "Meditasi Mengejar Ekor" tampak berjalan kurang lancar; beberapa peserta terlihat pusing dan satu anjing terrier bahkan terjatuh ke tempat sampah.
+
+Profesor Squeakerton, seekor marmut gempal dengan kumis yang berkedut-kedut karena konsentrasi, sedang menjelaskan diagram kompleks di papan tulis mini. Diagram itu tampak seperti campuran antara sirkuit listrik dan peta harta karun yang digambar oleh bajak laut yang mabuk. "Jadi, kelas," cicitnya dengan suara melengking, "seperti yang bisa kalian lihat, sudut optimal untuk mengabaikan panggilan manusia saat mereka sedang memegang sekaleng tuna adalah 73,4 derajat, dengan mempertimbangkan kecepatan angin rata-rata dan tingkat keputusasaan dalam suara mereka."
+
+## Konspirasi, Biji Bunga Matahari, dan Logam Aneh
+
+Saat Budi menunggu Profesor Squeakerton menyelesaikan kuliahnya, ia tak sengaja mendengar percakapan tegang antara dua pemilik hewan di lorong. Mereka berbisik tentang Pascal, seekor hamster jenius yang dituduh melakukan penggelapan besar-besaran terhadap cadangan biji bunga matahari strategis milik akademi.
+
+"Tidak mungkin Pascal melakukannya," kata seorang wanita yang memeluk seekor anjing Chihuahua yang gemetaran hebat (entah karena takut atau karena terlalu banyak kafein). "Dia terlalu sibuk menyempurnakan teori terowongan relativistiknya."
+
+"Tapi kepala sekolah, Profesor Wuffington, bersikeras!" balas seorang pria berkumis tebal yang menggendong seekor iguana yang tampak bosan. "Katanya sidik jari kaki Pascal ada di seluruh brankas biji!"
+
+Budi mengangkat alis. Kepala Sekolah Alistair Wuffington adalah sosok legendaris – ada yang bilang dia seekor Basset Hound yang entah bagaimana belajar bicara dan mendapatkan gelar kehormatan dari Oxford, ada juga yang bilang dia hanya manusia eksentrik yang lebih suka berkomunikasi melalui gonggongan rendah. Yang jelas, Wuffington dikenal karena proyek-proyek ambisiusnya. Proyek terbarunya, menurut rumor yang beredar di grup WhatsApp orang tua murid, adalah pengembangan kalung logam revolusioner yang terbuat dari senyawa misterius bernama "Caninium Stabilium". Konon, kalung itu bisa menerjemahkan pikiran hewan menjadi bahasa manusia yang bisa dimengerti. Tentu saja, rumor juga menyebutkan efek samping kecil: membuat hewan jadi lebih sinis, pemalas, dan cenderung mengutip filsuf Prancis secara acak.
+
+Profesor Squeakerton akhirnya selesai mengajar dan mempersilakan Budi masuk ke kantornya yang sempit, yang dipenuhi tumpukan buku setinggi lutut dengan judul-judul seperti "Mengapa Menggerogoti Itu Menyenangkan: Sebuah Perspektif Eksistensial" dan "Seratus Satu Cara Menggunakan Roda Putar untuk Menghasilkan Energi Terbarukan".
+
+"Ah, Tuan Budi," cicit Profesor Squeakerton, merapikan dasi kupu-kupunya yang terbuat dari daun selada kering. "Tentang Schrödinger… prestasinya dalam mengabaikan panggilan, terus terang, sangat mengkhawatirkan. Dia terlalu… responsif. Kemarin, saat Anda memanggilnya untuk makan malam, dia datang *hanya* dalam waktu lima menit. Itu tidak bisa diterima di tingkat lanjut!"
+
+Budi ingin membela Schrödinger, menjelaskan bahwa mungkin kucingnya hanya lapar, tapi Profesor Squeakerton sudah melanjutkan. "Namun," katanya, menurunkan suaranya menjadi bisikan konspiratif, "saya punya teori. Saya curiga ini ada hubungannya dengan proyek 'kalung pintar' Profesor Wuffington. Beberapa siswa yang paling cerdas tampaknya sengaja menyabotase nilai mereka sebagai bentuk protes. Mereka menganggap teknologi itu sebagai penghinaan terhadap kecerdasan bawaan mereka." Ia menunjuk ke sebuah kalung logam kusam yang tergeletak di mejanya. "Ini prototipenya. Caninium Stabilium. Saya 'meminjamnya' dari lab Wuffington. Baunya seperti kaus kaki basah dan keputusasaan."
+
+Tiba-tiba, Budi teringat sesuatu. Saat mendaftarkan Schrödinger, pihak akademi memang memberikan kalung 'identitas' baru, terbuat dari logam yang anehnya ringan dan terasa dingin saat disentuh. Schrödinger membencinya sejak awal, sering mencoba melepaskannya dengan cakarnya.
+
+## Kebenaran yang Menggelikan
+
+Saat itulah pintu kantor Profesor Squeakerton terbuka dengan keras. Di sana berdiri Profesor Wuffington, yang ternyata adalah seorang pria jangkung kurus dengan rambut acak-acakan dan jas lab yang ternoda sesuatu yang tampak seperti saus apel. Ia tidak menggonggong, tapi tatapannya cukup tajam untuk membuat seekor Doberman merasa minder.
+
+"Squeakerton!" seru Wuffington. "Kembalikan prototipe Caninium Stabilium itu! Dan kau, Budi! Kucingmu itu jenius! Dia bukan gagal, dia memimpin pemberontakan!"
+
+Ternyata, teori Profesor Squeakerton benar. Schrödinger dan beberapa hewan cerdas lainnya (termasuk Pascal si hamster, yang tidak mencuri biji tapi sedang mencoba meretas sistem keamanan akademi untuk menonaktifkan jaringan kalung pintar) memang sengaja menggagalkan ujian. Kalung Caninium Stabilium itu, alih-alih menerjemahkan pikiran, malah menyebabkan sakit kepala ringan, keinginan tak tertahankan untuk tidur siang, dan dalam kasus seekor pudel bernama Fifi, obsesi aneh terhadap opera sabun berbahasa Spanyol.
+
+Proyek kalung pintar itu akhirnya dibatalkan. Profesor Wuffington kembali ke proyek sebelumnya: mencoba mengajari merpati bermain catur. Pascal dibebaskan dari semua tuduhan dan diberi dana penelitian untuk mengembangkan sistem ventilasi bertenaga hamster. Dan Schrödinger? Dia mendapat nilai A++ dalam "Teknik Mengabaikan Panggilan Manusia Tingkat Lanjut" dan dianugerahi gelar kehormatan dalam "Seni Pemberontakan Pasif-Agresif Menggunakan Tatapan Menghakimi". Budi hanya bisa menggelengkan kepala. Mungkin lain kali ia akan mendaftarkan Schrödinger ke kursus melukis jari saja. Pasti lebih tidak rumit.
+
+---
+**Illustration:** "A chaotic classroom scene in a pet academy. A Basset Hound professor (Prof. Wuffington, looking flustered in a lab coat) is gesturing wildly at a blackboard covered in paw prints and complex diagrams involving fish bones. In the foreground, a smug-looking cat (Schrödinger) wearing a tiny mortarboard hat pointedly ignores a frantic hamster (Pascal) trying to show it blueprints for a tunnel system drawn on a sunflower seed husk. Other animals are engaged in absurd activities like meditating while chasing their tails or analyzing the texture of a fire hydrant with intense concentration. A discarded, dull metal collar labeled 'Caninium Stabilium Prototype' lies sparking faintly in a corner."

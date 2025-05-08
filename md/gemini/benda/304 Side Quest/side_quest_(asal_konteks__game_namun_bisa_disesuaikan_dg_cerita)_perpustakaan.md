@@ -1,0 +1,48 @@
+# Ekspedisi Marka Buku nan Absurd
+
+## Misi yang Tak Diundang di Kuil Kesunyian (yang Agak Berisik)
+
+Barnaby Button memiliki ambisi yang mulia: menjalani hidup yang sedatar mungkin. Ia bercita-cita menjadi catatan kaki dalam sejarah seseorang yang lebih penting, atau mungkin figuran di latar belakang foto liburan orang asing. Hari itu, dalam upayanya memperkaya daftar hobi mediokernya, ia memutuskan untuk mempelajari seni lukis kuku jempol kaki kompetitif. Untuk itu, ia memerlukan buku panduan, dan tempat paling logis (atau setidaknya, tempat terakhir yang terlintas di benaknya) adalah Perpustakaan Umum Kota Tua yang megah dan terkenal membingungkan.
+
+Memasuki perpustakaan itu seperti melangkah ke dalam pikiran seorang birokrat yang baru saja minum tiga teko kopi espresso dan memutuskan untuk menata ulang alam semesta berdasarkan warna debu. Rak-rak menjulang tinggi, meliuk-liuk dengan logika yang hanya bisa dipahami oleh ngengat buku yang sangat tercerahkan. Tanda-tanda penunjuk arah tampak saling bertentangan: "Fiksi – Sebagian Besar Benar" bersebelahan dengan "Non-Fiksi – Mungkin Mengandung Kacang", sementara lorong "Biografi Tokoh Tak Dikenal yang Mungkin Pernah Hidup" berujung buntu di dinding yang ditempeli poster motivasi bergambar kapibara yang sedang merenung.
+
+Barnaby, yang hanya ingin menemukan bagian "Hobi Aneh dan Tidak Menguntungkan", segera tersesat di antara "Ensiklopedia Suara yang Dibuat Lemari Es Tua" dan "Panduan Lengkap Mengartikan Pola Retakan di Langit-langit". Di sinilah, di sudut yang diterangi remang-remang oleh lampu neon yang berkedip-kedip seirama dengan detak jantungnya yang mulai panik, ia bertemu dengan Elara Vanya.
+
+Elara adalah Pustakawan Kepala, atau mungkin hanya Pustakawan yang Kebetulan Berdiri di Dekat Meja Informasi Hari Itu. Sulit untuk memastikannya. Ia memiliki tatapan mata yang bisa membekukan lahar dan berkomunikasi melalui kombinasi unik antara dengusan penuh arti, gerakan tangan teatrikal, dan kutipan samar dari sistem Klasifikasi Dewey yang tampaknya ia ciptakan sendiri saat sarapan. Melihat Barnaby yang berdiri mematung dengan ekspresi campuran antara putus asa dan ingin buang air kecil, Elara salah mengartikannya sebagai tatapan seorang pencari kebenaran sejati.
+
+Tanpa sepatah kata pun, Elara menyodorkan sebuah buku berjilid kulit yang tampak lebih tua dari konsep waktu itu sendiri. Judulnya terukir dalam huruf emas pudar: *Klasifikasi Tak Terlukiskan dari Gagasan-Gagasan yang Salah Tempat*. Kemudian, dengan serangkaian batuk dramatis yang entah bagaimana terdengar seperti instruksi militer dan gerakan menunjuk yang anggun namun membingungkan ke arah buku tersebut, ia berhasil menyampaikan (atau setidaknya Barnaby *mengira* ia menyampaikan) sebuah misi: menemukan "Marka Buku Konteks Tertinggi".
+
+Sebagai bukti keseriusan misi ini (atau mungkin karena ia baru saja selesai minum teh), Elara menyerahkan sebuah benda kecil yang basah: label kantong teh bekas. Barnaby, yang tingkat kebingungannya kini telah melampaui kapasitas otaknya untuk memproses, hanya bisa mengangguk. Menolak tampak seperti ide yang membutuhkan terlalu banyak usaha dan konfrontasi. Selain itu, label teh itu beraroma *earl grey* yang cukup enak.
+
+## Perburuan di Labirin Pengetahuan (yang Meragukan)
+
+Maka dimulailah perburuan Barnaby. Berbekal label teh lembap dan buku *Klasifikasi Tak Terlukiskan* yang beratnya setara dengan seekor anjing beagle kecil, ia menjelajahi perut perpustakaan yang semakin aneh. Ia melewati Galeri Berbisik, tempat buku-buku tua tampaknya saling berdebat tentang akhir cerita yang lebih baik; Arsip Kaus Kaki Hilang, yang secara mengejutkan sangat terorganisir; dan Departemen Kata Sifat Mubazir Departemen yang Mubazir, yang lorongnya berputar kembali ke dirinya sendiri.
+
+Di tengah kekacauan terstruktur ini, ia bertemu Profesor Quentin Quibble, seorang akademisi dengan janggut yang tampaknya memiliki kehidupan sendiri dan tatapan mata yang menerawang jauh ke dalam kekosongan intelektual. Profesor Quibble sedang dalam pencarian pribadi untuk menemukan makna filosofis terdalam dari catatan kaki di buku resep abad ke-18.
+
+"Ah, seorang pencari!" seru Profesor Quibble, matanya berbinar melihat buku *Klasifikasi Tak Terlukiskan* di tangan Barnaby. "Anda pasti sedang mengejar Marka Buku Konteks Tertinggi! Sebuah artefak semiotik yang luar biasa! Menurut teori saya, marka buku itu bukanlah objek fisik, melainkan manifestasi konseptual dari pemahaman intertekstual absolut! Kemungkinan besar tersembunyi secara metaforis di bagian Filsafat Timur, di antara risalah tentang kekosongan dan risalah tentang mengapa teh hijau lebih unggul!"
+
+Barnaby mendengarkan dengan sopan selama dua puluh menit tentang implikasi eksistensial dari koma yang salah tempat, sambil diam-diam berharap Profesor Quibble akan tersedot ke dalam salah satu lubang plot di rak Fiksi Ilmiah Murahan. Meskipun sebagian besar ceramah Profesor melayang di atas kepalanya seperti balon helium yang kesepian, ada sesuatu yang ia katakan tentang "akar historis perpustakaan" dan "kebiasaan minum teh pendiri eksentrik" yang menempel di benak Barnaby seperti permen karet di bawah meja.
+
+Di dekat air mancur yang sudah rusak permanen (Barnaby samar-samar ingat melewatinya di dekat pintu masuk, bertanya-tanya mengapa perpustakaan membutuhkan air mancur dalam ruangan), seekor kucing berbulu oranye besar dengan ekspresi menghakimi sedang menjilati cakarnya. Ini adalah Chairman Meow, penguasa de facto perpustakaan, yang kehadirannya diterima oleh staf dan pengunjung dengan campuran rasa hormat dan ketakutan ringan. Kucing itu mengabaikan Barnaby sepenuhnya, yang entah mengapa terasa melegakan.
+
+Merasa putus asa dan lelah, Barnaby memutuskan untuk menyerah pada pencarian Marka Buku dan, sebagai gantinya, mencoba membaca *Klasifikasi Tak Terlukiskan* – mungkin ada petunjuk di dalamnya. Buku itu ternyata sama membosankannya dengan kedengarannya, penuh dengan daftar, sub-daftar, dan catatan kaki tentang catatan kaki. Namun, di halaman 734, dalam sebuah catatan kaki kecil yang menjelaskan preferensi teh pendiri perpustakaan, Aloysius Pumble, Barnaby menemukan sebuah kalimat: "...Pumble sangat menyukai teh Earl Grey merek 'Seduh Tenang', dan bersikeras labelnya harus disobek dengan cara tertentu sebelum diseduh..."
+
+Label teh di tangannya. Merek "Seduh Tenang". Barnaby merasakan sengatan listrik kecil di otaknya – bukan ide cemerlang, lebih seperti statis dari karpet murah. Ia teringat ceramah Profesor Quibble tentang "akar historis" dan tatapannya tertuju pada air mancur yang rusak. Tempat yang paling tidak mungkin. Tempat yang paling diabaikan.
+
+## Klimaks yang Kurang Memuaskan dan Kepulangan yang Biasa Saja
+
+Dengan semangat baru yang didorong oleh keputusasaan dan kafein sisa dari aroma label teh, Barnaby mendekati air mancur yang menyedihkan itu. Di baliknya, sedikit tersembunyi oleh plakat peringatan yang tulisannya sudah tidak terbaca, ada sebuah batu bata yang tampak longgar. Dengan sedikit usaha (dan banyak debu), Barnaby menarik batu bata itu keluar.
+
+Di ceruk kecil di belakangnya, tergeletak sebuah benda pipih dari karton. Bukan artefak bercahaya. Bukan kunci menuju pemahaman universal. Itu adalah sebuah marka buku biasa, sedikit usang, dengan gambar bebek kartun di satu sisi. Namun, di sisi lainnya, ada sesuatu yang jauh lebih menarik: sebuah sketsa kasar denah lantai perpustakaan – denah *asli*, yang jauh lebih sederhana dan logis, sebelum ditambahi sayap-sayap aneh dan lorong-lorong tak berguna. Ditandatangani "A. Pumble".
+
+Marka Buku Konteks Tertinggi. Bukan karena sihir, tapi karena memberikan konteks harfiah tentang tata letak perpustakaan yang sebenarnya. Para pustakawan modern, tampaknya, telah membuat segalanya menjadi rumit untuk... yah, mungkin hanya untuk bersenang-senang. Atau untuk mengamankan anggaran tahunan mereka. Sulit dikatakan.
+
+Barnaby membawa penemuannya kembali ke Elara Vanya, yang sedang sibuk mengurutkan kartu katalog berdasarkan tingkat kehalusan kertasnya. Ia menyerahkan marka buku itu. Elara mengambilnya, memeriksanya dengan cermat dari kedua sisi, lalu mengangkat bahu dengan gerakan yang bisa berarti apa saja, mulai dari "Luar biasa!" hingga "Oh, ini lagi?".
+
+Kemudian, ia melakukan tarian interpretatif singkat yang melibatkan banyak putaran lambat dan satu lompatan kecil yang mengejutkan, yang Barnaby tafsirkan sebagai "kepuasan ringan atas tugas yang diselesaikan". Akhirnya, Elara menyimpan marka buku itu di laci berlabel "Ephemera Lain-lain, Mungkin Terkutuk".
+
+Dan begitulah. Tidak ada terompet kemuliaan. Tidak ada ucapan terima kasih. Tidak ada hadiah (kecuali mungkin kepuasan samar karena telah memecahkan teka-teki yang tidak ingin ia pecahkan). Barnaby Button meninggalkan perpustakaan, masih tanpa buku panduan melukis kuku jempol kaki, merasa sedikit lebih bingung dari sebelumnya, namun anehnya, merasa tugasnya selesai. Misi sampingannya berakhir dengan cara yang paling absurd dan antiklimaks, memastikan perjalanannya menuju mediokritas sempurna tetap berada di jalur yang benar.
+
+---
+**Illustration:** "A bewildered man in a slightly-too-tight sweater, holding a damp tea bag tag, stands utterly lost inside a bizarrely architected library with Escher-like staircases and signs pointing in contradictory directions like 'Fiction - Mostly True' and 'Self-Help Books for Paranoid Goldfish'. A stern-looking cat wearing a tiny fez watches him judgmentally from atop a pile of books titled 'The Futility of It All, Vol. IX'."

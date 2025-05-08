@@ -1,0 +1,52 @@
+# Payung Penentu Nasib Atau Sekedar Basah
+
+## Perkenalan Pak Bambang dan Payung SSR-nya yang Menyebalkan
+
+Di kota Grintisari, yang terkenal bukan karena pemandangannya yang spektakuler atau kulinernya yang menggugah selera, melainkan karena tingkat curah hujannya yang setara dengan kesabaran seorang petugas layanan pelanggan di hari Senin pagi, hiduplah seorang pria bernama Bambang Purnomo. Bambang adalah definisi berjalan dari kata 'biasa-biasa saja'. Pekerjaannya di divisi pembukuan tingkat menengah di sebuah pabrik penjepit kertas daur ulang tidak memberinya banyak kegembiraan, begitu pula apartemennya yang menghadap tembok bata tetangga. Namun, ada satu hal tentang Bambang yang tidak biasa: payungnya.
+
+Di Grintisari, payung bukan sekadar alat untuk menangkal hujan. Sejak Departemen Meteorologi dan Probabilitas Absurd (DMPA) meluncurkan inisiatif "Cuaca Berbasis Peluang" beberapa tahun lalu, setiap warga negara diwajibkan memiliki dan mendaftarkan satu Payung Probabilitas™ resmi. Mekanismenya sederhana namun membingungkan: setiap kali payung dibuka – idealnya saat hujan, meskipun ada saja orang nekat yang mencobanya saat terik matahari demi sensasi – payung tersebut akan memberikan 'Efek Harian' acak kepada penggunanya. Efek ini ditentukan oleh tingkat kelangkaan payung, mirip sistem lotere gacha yang membuat ketagihan: *Common* (Biasa Saja), *Rare* (Agak Lumayan), *Super Rare* (Wah Sekali), dan yang paling didambakan sekaligus ditakuti, *Super Super Rare* (SSR - Siap-Siap Ribet).
+
+Payung milik Bambang, yang didapatkannya melalui undian wajib tahunan DMPA (karena membeli langsung harganya setara ginjal sehat di pasar gelap), secara statistik adalah sebuah anomali. Payung itu berjenis SSR. Seharusnya ini menjadi sumber kebanggaan, mungkin sedikit kesombongan. Namun, bagi Bambang, payung SSR berwarna ungu kusam dengan motif bebek karet bersenjata laser itu adalah kutukan pribadi.
+
+Efek hariannya selalu, tanpa kecuali, merepotkan dengan cara yang sangat spesifik dan tidak berguna. Pernah sekali efeknya adalah "Kemampuan Sementara untuk Memahami Bahasa Tupai, tapi Hanya Tupai yang Sedang Mengeluh tentang Harga Kacang". Kali lain, "Aura Tak Terlihat yang Membuat Semua Mesin Fotokopi dalam Radius Sepuluh Meter Mencetak Resep Sup Buntut". Dan yang paling sering muncul, favorit pribadi alam semesta untuk mengerjai Bambang: "Menarik Perhatian Semua Kucing Liar dalam Radius Lima Kilometer untuk Meminta Belaian Secara Bersamaan". Bambang yakin payungnya rusak, dikutuk, atau mungkin dirasuki arwah seorang komedian gagal.
+
+## Misteri Payung Tetangga dan Gosip Birokrasi
+
+Ironisnya, Bambang tinggal bersebelahan dengan Bu Susi, seorang pensiunan guru TK yang payungnya hanya berjenis *Common*. Payung Bu Susi berwarna krem pudar, model standar tanpa embel-embel. Namun, efek hariannya selalu menyenangkan dan praktis. "Menemukan Koin Lima Ratus Perak di Saku Jaket Lama", "Mendapat Diskon Tak Terduga Saat Membeli Roti Tawar", atau "Tanaman Hias di Jendela Tumbuh Satu Sentimeter Lebih Tinggi". Keberuntungan kecil yang konsisten ini membuat Bambang mendidih dalam kecemburuan yang tenang dan sopan.
+
+"Pasti ada yang tidak beres," gumam Bambang pada suatu pagi yang gerimis, sambil mengintip dari balik tirai jendelanya saat Bu Susi dengan riang membuka payung kremnya dan segera menemukan voucher belanja gratis terselip di bawah pot bunga. "Mungkin dia menyogok petugas DMPA. Atau payungnya hasil *reroll* ilegal."
+
+Desas-desus memang beredar di kalangan warga Grintisari yang kurang beruntung dengan payung mereka. Konon, ada praktik "pemutihan statistik" di DMPA, di mana data efek payung dimanipulasi untuk menjaga agar populasi tidak terlalu stres atau terlalu bahagia. Ada juga teori konspirasi yang lebih liar tentang pasar gelap "chip peningkat keberuntungan" yang bisa diselipkan di gagang payung.
+
+Didorong oleh keputusasaan dan aroma kopi diskon Bu Susi yang tercium hingga ke apartemennya, Bambang memutuskan untuk mencoba jalur resmi. Dia pergi ke kantor pusat DMPA yang megah dan membingungkan, sebuah bangunan yang arsitekturnya tampak seperti hasil persilangan antara benteng abad pertengahan dan mesin pinball raksasa. Antreannya meliuk-liuk keluar gedung, penuh dengan orang-orang yang memegang payung dengan ekspresi penuh harap atau putus asa. Formulir pengajuan keluhan atau permintaan penukaran payung (Formulir DMPA-7B/sub-bagian K/paragraf 3.14) setebal kamus kecil, dan membutuhkan informasi absurd seperti "riwayat alergi terhadap pola polkadot", "pendapat pribadi tentang eksistensi gravitasi pada hari Selasa", dan lampiran berupa "gambar cap jempol kaki kiri yang diambil saat bulan purnama". Setelah dua jam mengantre hanya untuk mendapatkan nomor urut yang baru akan dipanggil tiga minggu lagi, Bambang menyerah.
+
+## Investigasi Mandiri yang Berakhir Basah Kuyup
+
+"Baiklah," putus Bambang, "jika birokrasi tidak bisa diandalkan, saatnya melakukan investigasi gaya detektif amatir." Rencananya sederhana: menguntit Bu Susi dan mencari tahu rahasia di balik payung *Common*-nya yang ajaib.
+
+Selama beberapa hari, Bambang mengikuti Bu Susi (tentu saja dari jarak yang aman dan tidak mencurigakan, setidaknya menurut standarnya). Dia melihat Bu Susi pergi ke pasar, ke taman, ke pertemuan klub merajutnya. Setiap kali gerimis mulai turun, Bu Susi dengan sigap mengeluarkan payung kremnya. Tapi Bambang memperhatikan sesuatu yang aneh. Bu Susi tidak pernah *benar-benar* membuka payungnya lebar-lebar. Dia hanya mengeluarkannya dari tas, memegangnya sebentar seolah-olah itu adalah tongkat kerajaan mini, lalu memasukkannya kembali begitu hujan sedikit reda atau dia sampai di tempat tujuan.
+
+Pada hari keempat penguntitannya, hujan turun cukup deras. Bambang, yang bersembunyi di balik tong sampah besar (demi penyamaran, katanya pada diri sendiri), melihat Bu Susi mengeluarkan payungnya. Tapi kali ini, sebuah bus datang tepat waktu, dan Bu Susi langsung naik tanpa membuka payungnya sama sekali. Namun, beberapa saat kemudian, Bambang melihat Bu Susi melambai riang dari jendela bus, menunjukkan kupon makan gratis yang baru saja ia temukan di kursinya.
+
+Sebuah gagasan mengerikan mulai terbentuk di benak Bambang. Mungkinkah... mungkinkah efek "keberuntungan" Bu Susi tidak ada hubungannya dengan payung *Common*-nya? Mungkinkah itu hanya kebetulan, atau hasil dari sikap positif dan kebiasaan baiknya? Mungkinkah seluruh sistem Payung Probabilitas™ ini... omong kosong?
+
+Terguncang oleh kemungkinan ini, Bambang berdiri termangu di tengah hujan yang makin deras. Dia sendiri belum membuka payung SSR-nya hari itu, terlalu sibuk menjadi detektif gadungan. Air hujan membasahi kemejanya, menetes dari ujung hidungnya. Anehnya, tidak ada efek aneh yang terjadi. Tidak ada kucing liar yang menyerbu, tidak ada mesin fotokopi yang memberontak di kejauhan. Hanya dingin dan basah. Untuk pertama kalinya, ketiadaan efek terasa lebih membingungkan daripada kehadiran efek itu sendiri.
+
+## Pencerahan di Tengah Genangan
+
+Basah kuyup dan menggigil, Bambang berjalan pulang dengan langkah gontai. Dia melewati taman kota yang kini dipenuhi genangan air. Di salah satu genangan terbesar, seorang anak kecil sedang melompat-lompat riang di bawah payung berwarna biru cerah. Itu adalah payung *Rare*. Tiba-tiba, genangan air di sekitar anak itu mulai mengeluarkan suara dengungan aneh, yang perlahan berubah menjadi nada-nada melengking yang samar-samar terdengar seperti aria opera "Nessun Dorma" yang dinyanyikan oleh paduan suara katak serak. Efek payung anak itu: "Membuat Genangan Air Bernyanyi Opera Minor". Anak itu tertawa terbahak-bahak, jelas menganggapnya hal paling lucu di dunia.
+
+Bambang berhenti. Dia melihat anak itu, lalu memikirkan payung SSR-nya. Menarik kucing liar. Memahami keluhan tupai. Membuat awan berbentuk topi. Itu semua memang merepotkan. Tapi... bukankah itu juga unik? Aneh? Sedikit... menghibur, jika dilihat dari sudut pandang yang berbeda? Mungkin masalahnya bukan pada payungnya, tapi pada dirinya sendiri yang selalu mengharapkan efek "normal" atau "berguna". Mungkin dia terlalu fokus pada ketidaknyamanan sehingga lupa pada absurditasnya yang sebenarnya cukup menghibur.
+
+Dengan ragu, masih di tengah hujan, Bambang membuka payung SSR ungu bergambar bebek lasernya. Dia menunggu. Beberapa detik kemudian, dia merasakan sensasi geli di atas kepalanya. Dia mendongak. Awan tepat di atasnya perlahan-lahan berubah bentuk, membentuk replika sempurna sebuah topi fedora raksasa yang melayang dengan anggun. Tidak berguna sama sekali. Tapi Bambang tidak bisa menahan senyum kecil. Lalu tawa kecil. Lalu dia tertawa terbahak-bahak, sendirian di tengah hujan, di bawah awan berbentuk topi fedora.
+
+## Nasib Tetap Acak, Tapi Setidaknya Kering
+
+Bambang akhirnya sampai di apartemennya, masih sedikit lembap tapi dengan semangat yang anehnya lebih ringan. Dia tidak akan lagi menyalahkan payungnya. Mungkin hidup di Grintisari memang ditakdirkan untuk menjadi sedikit kacau dan tidak dapat diprediksi, seperti lemparan dadu kosmik yang payah.
+
+Saat dia mengeringkan payung SSR-nya dengan hati-hati (karena bagaimanapun, itu satu-satunya payungnya), matanya menangkap selembar pengumuman baru dari DMPA yang tertempel di pintu kulkasnya (efek payung minggu lalu: "Pengiriman Surat Kilat Langsung ke Pintu Kulkas"). Pengumuman itu mengabarkan *update* sistem terbaru: peluncuran kategori payung baru yang lebih langka, UR (Ultra Rare), dengan contoh efek perdana: "Memberikan Kemampuan Terbang Rendah (Maksimal 30 cm di Atas Tanah) Selama Lima Detik Setiap Kali Pengguna Bersin". Bambang bisa membayangkan antrean di DMPA besok pagi akan mencapai rekor baru.
+
+Dia hanya tersenyum, melipat pengumuman itu, dan menyeduh teh hangat. Di luar jendela, hujan masih turun. Tapi entah kenapa, suaranya tidak lagi terdengar seperti ancaman, melainkan seperti latar belakang yang menenangkan untuk kehidupannya yang absurd dan agak basah. Setidaknya, dia punya payung untuk menghadapinya.
+
+---
+**Illustration:** "A man in a soggy office shirt, standing alone in the rain under a giant, cloud-shaped fedora hat hovering directly above him. He is laughing uncontrollably. In the background, barely visible, is a cat peeking around a corner, looking intrigued. The overall style should be quirky and slightly melancholic, like a Raymond Briggs illustration meeting The Far Side."

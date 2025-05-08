@@ -1,0 +1,52 @@
+# Perhitungan Soda Kue dan Nasib Buruk Lainnya
+
+### Angka-Angka yang Sebaiknya Dihindari, Kecuali Anda Suka Kejutan
+
+Barnaby Puttergill bukanlah orang yang percaya takhayul. Tentu saja tidak. Dia adalah seorang akuntan junior di firma akuntansi medioker bernama 'Hitung Mundur & Rekan' (nama yang membuatnya bergidik setiap pagi), dan akuntan adalah makhluk logika murni. Namun, Barnaby juga memiliki pemahaman yang sangat, *sangat* mendalam tentang angka-angka mana saja yang, secara statistik lintas budaya dan sejarah, cenderung berasosiasi dengan kejadian yang kurang menyenangkan. Empat, misalnya. Atau sembilan di Jepang. Tiga belas, tentu saja, klasik. Tujuh belas di Italia. Dan jangan lupakan dua puluh enam di India, atau tiga puluh sembilan di Afghanistan. Daftar itu panjang, rumit, dan Barnaby menghabiskan sebagian besar waktu luangnya memperbaruinya dari jurnal antropologi yang kurang terkenal dan forum internet yang sangat meragukan.
+
+Ini bukan takhayul, tegasnya pada dirinya sendiri saat dengan hati-hati menolak naik lift ke lantai empat kantornya (dia selalu naik ke lantai lima lalu turun satu lantai lewat tangga darurat yang remang-remang dan berbau samar seperti keputusasaan). Ini adalah manajemen risiko proaktif. Sama seperti membawa payung saat mendung, atau tidak menantang badak untuk beradu panco.
+
+Masalah terbaru Barnaby bukanlah angka secara langsung, melainkan manifestasinya pada produk konsumen. Produsen baking soda favoritnya, merek 'Bersih Cemerlang', baru saja mendesain ulang kemasannya. Di sudut kanan atas, tercetak dengan bangga angka '4' besar berwarna merah menyala, menandakan "Empat Kali Kekuatan Pembersih!" (sebuah klaim yang meragukan secara kimiawi dan sangat mengganggu secara numerologis). Ini memaksa Barnaby melakukan ekspedisi darurat ke supermarket besar di pinggir kota, tempat satu-satunya merek baking soda lain yang tersedia adalah 'Soda Perkasa' – dijual dalam kotak seukuran batu bata bangunan, dengan berat bersih 13 kilogram. Tiga belas! Barnaby hampir pingsan di lorong pembersih. Tapi pilihan apa yang dia punya? Tidak menggunakan baking soda sama sekali? Mustahil. Baking soda adalah landasan peradaban modern, baik untuk membersihkan nat kamar mandi maupun meredakan asam lambung setelah makan malam yang terlalu ambisius. Dengan enggan, dan setelah melakukan perhitungan cepat untuk memastikan jumlah langkahnya dari rak ke kasir bukanlah kelipatan dari empat atau tujuh belas, dia membeli kotak raksasa itu.
+
+### Tetangga yang Terlalu Antusias dan Sayuran Mencurigakan
+
+"Wah, Barnaby, mau buka toko roti?"
+
+Itu Felicity Pring, tetangga sebelah Barnaby. Felicity adalah tipe orang yang antusiasmenya terhadap hal-hal duniawi seperti berkebun dan merajut bisa menyaingi semangat seorang revolusioner. Dia sedang menyirami sesuatu di tamannya yang tampak seperti persilangan antara labu raksasa dan balon udara zeppelin kecil berwarna hijau.
+
+Barnaby, yang sedang berjuang membawa kotak baking soda 13 kilogram itu menaiki tiga anak tangga menuju apartemennya (dia tinggal di nomor 12A, sebuah kompromi yang dia buat setelah menolak keras apartemen nomor 4 dan 13B), hanya bisa mendengus.
+
+"Baking soda, Felicity," jawabnya terengah-engah. "Untuk... keperluan domestik."
+
+"Sebanyak itu?" tanya Felicity, matanya berbinar. "Aku baru saja dapat sampel 'Pupuk Super Ajaib' gratis dari majalah berkebun. Tidak ada mereknya, hanya kantong putih polos. Lihat labu raksaksaku ini! Tumbuh hampir setengah meter dalam semalam!" Dia menepuk 'labu' itu dengan bangga. Benda itu bergetar sedikit.
+
+Barnaby tidak terlalu peduli pada sayuran mutan Felicity. Pikirannya dipenuhi oleh angka 13 yang tertera di kotak baking soda di tangannya. Angka itu seolah mengejeknya, menjanjikan serangkaian kesialan kecil hingga menengah dalam waktu dekat. Dia akhirnya berhasil masuk ke apartemennya, meletakkan kotak itu di sudut dapur, dan mencoba melupakannya. Dia memutuskan untuk membersihkan wastafel sebagai terapi – menggunakan baking soda merek lama yang kemasannya masih aman secara numerologis (dia membeli selusin sebelum desain ulang).
+
+### Konspirasi Soda dan Birokrasi yang Membingungkan
+
+Beberapa hari kemudian, hal-hal aneh mulai terjadi. Pertama, keran dapurnya mulai menetes dengan ritme yang sangat spesifik: tiga tetes cepat, jeda, lalu satu tetes lambat. Pola 3-1. Jika dibalik menjadi 13. Kemudian, tagihan listriknya datang dengan jumlah total yang diakhiri angka ,17. Dan yang paling parah, saat mencoba menelepon layanan pelanggan perusahaan internetnya (yang kebetulan bernama 'Koneksi Empat Penjuru'), dia disambut oleh sistem suara otomatis yang berkata, "Untuk layanan Bahasa Indonesia, tekan empat. Untuk masalah teknis, tekan tiga belas. Untuk berbicara dengan operator yang mungkin tidak ada, tekan tujuh belas."
+
+Ini bukan kebetulan. Ini adalah pola. Alam semesta, atau setidaknya departemen pemasaran beberapa perusahaan besar, jelas-jelas sedang berkomplot melawannya menggunakan angka-angka sial. Dan entah bagaimana, dia curiga 'Soda Perkasa' ada di balik semua ini. Mungkin baking soda mereka mengandung semacam feromon numerologis yang menarik kesialan? Teori itu terdengar gila, bahkan untuknya.
+
+Didorong oleh campuran paranoia dan kebosanan (pekerjaannya di 'Hitung Mundur & Rekan' sebagian besar melibatkan pengecekan ulang perhitungan orang lain, yang jarang sekali salah), Barnaby mencoba menyelidiki 'Soda Perkasa'. Situs web mereka adalah labirin tautan rusak dan jargon pemasaran yang tidak berarti tentang "keunggulan natrium bikarbonat holistik". Tidak ada nomor telepon layanan pelanggan, hanya formulir kontak online yang kolom 'Kode Pos'-nya secara otomatis menolak angka yang mengandung 4 atau 13.
+
+Frustrasi, dia menjelajahi forum-forum internet yang lebih gelap, tempat orang-orang mendiskusikan teori konspirasi tentang aditif makanan dan kontrol pikiran oleh perusahaan multinasional. Di sana, di antara utas tentang chemtrails dan reptilian shapeshifters, dia menemukan beberapa postingan samar tentang 'Soda Perkasa'. Orang-orang mengeluhkan efek samping aneh – bukan saat dimakan, tapi saat digunakan di taman. Rumput yang tumbuh terlalu cepat, jamur aneh berwarna neon, dan – ini yang menarik – siput yang tampak sedikit... berbusa?
+
+### Pencerahan Berbusa dan Kesimpulan yang Lengket
+
+Saat itulah Barnaby teringat pada labu raksasa Felicity dan kantong pupuk putih tanpa mereknya. Dia menatap kotak 'Soda Perkasa' seberat 13 kilogram di sudut dapurnya. Nomor *batch* produksi yang tercetak di sisinya adalah rangkaian angka panjang yang, setelah dianalisis cepat, mengandung angka 4, 13, dan 17 secara berurutan. Sebuah trifecta kesialan!
+
+Dia harus menyingkirkan benda ini. Tapi bagaimana? Membuangnya ke tempat sampah terasa tidak bertanggung jawab. Mungkin dia bisa menetralkannya? Dia membawa kotak itu ke balkon kecilnya, berniat melarutkannya sedikit demi sedikit di wastafel (memastikan tidak melakukannya pada hari Selasa keempat atau Jumat tanggal 13). Saat itulah gerimis mulai turun. Beberapa tetes air hujan mengenai bubuk putih yang sedikit tumpah di atas kotak.
+
+Reaksi terjadi seketika. Bubuk itu mulai mendesis, lalu mengembang dengan cepat menjadi busa putih pekat yang berbau samar seperti lemon meringue pai. Busa itu merayap keluar dari kotak, menutupi sebagian lantai balkon. Seekor siput yang kebetulan sedang melintas (siput sering mengunjungi balkon Barnaby, mungkin mencari perlindungan dari antusiasme berkebun Felicity) menyentuh busa itu dan langsung ikut tertutup lapisan buih yang menggelegak pelan. Siput itu tampak sangat terkejut.
+
+Barnaby ternganga. Jadi *ini* efek sampingnya! Bukan feromon numerologis, bukan konspirasi angka sial. 'Soda Perkasa' secara tidak sengaja telah menciptakan semacam agen pembuih siput super sekaligus pupuk turbo. Kantong putih tanpa merek Felicity pastilah sampel awal produk ini. Angka-angka sial (4, 13, 17) yang menghantuinya hanyalah hasil dari ketidakbecusan total departemen pemasaran dan IT 'Soda Perkasa', yang mungkin membiarkan seorang karyawan magang yang terobsesi numerologi merancang sistem penomoran batch dan kampanye promosi mereka.
+
+Merasa sedikit pusing karena pencerahan ini (dan mungkin karena menghirup uap lemon meringue), Barnaby mengambil ponselnya. Dia menemukan nomor telepon darurat 'Soda Perkasa' yang tersembunyi di bagian 'Tanggung Jawab Lingkungan' di situs web mereka (hanya bisa diakses jika tanggal hari itu adalah bilangan prima). Setelah melewati serangkaian menu otomatis yang lebih membingungkan ("Jika Anda menyaksikan insiden pembusaan fauna skala kecil, tekan Pi"), dia akhirnya terhubung dengan seorang manajer bernama Kevin.
+
+Kevin terdengar lelah dan panik. Setelah Barnaby menjelaskan penemuannya tentang busa siput dan menghubungkannya dengan sayuran gigantis Felicity, Kevin mengerang. "Baiklah, baiklah! Ya, ada sedikit... insiden formulasi di Batch 4-13-17," akunya. "Kami sedang mencoba menariknya diam-diam. Dengar, bagaimana kalau kami kirimkan Anda pasokan seumur hidup baking soda *normal* kami, ditambah voucher diskon 50% untuk biskuit jahe merek sepupu kami? Anggap saja ini sebagai ucapan terima kasih karena... menjaga kerahasiaan."
+
+Barnaby Puttergill, sang akuntan yang logis namun dihantui angka, mempertimbangkan tawaran itu. Pasokan baking soda seumur hidup memang menarik. Dan setidaknya, sekarang dia tahu bahwa alam semesta tidak secara aktif mencoba membuatnya sial dengan angka. Hanya saja, alam semesta, seperti halnya banyak perusahaan besar, terkadang bisa sangat, sangat ceroboh dan sedikit absurd. Dia menerima tawaran itu, meskipun dia memutuskan untuk tidak pernah lagi melihat siput atau lemon meringue pai dengan cara yang sama. Di sebelah, labu Felicity tampaknya sudah mulai mengembangkan kesadarannya sendiri.
+
+---
+**Illustration:** "A man in slightly rumpled office clothes (Barnaby) standing on a tiny apartment balcony, looking utterly bewildered at a huge, overflowing box labeled 'Soda Perkasa 13kg' which is erupting in vast quantities of white, meringue-like foam that is engulfing a very surprised-looking garden slug. In the background, a neighbouring garden features a comically oversized, almost pulsating green marrow vegetable next to a cheerfully oblivious woman (Felicity) holding a watering can."

@@ -1,0 +1,60 @@
+# Protokol Perbuluan Tak Lazim
+
+## Mengenai Sebuah Gedung dan Sedikit Ketidaknyamanan Berbulu
+
+Balai Kota Grimsborough berdiri dengan kemegahan yang agak dipaksakan di tengah alun-alun kota yang lebih sering digunakan sebagai tempat parkir ilegal daripada pusat kegiatan masyarakat. Bangunan itu sendiri, sebuah monumen arsitektur gaya Neo-Gotik yang campur aduk dengan sentuhan Brutalisme tahun 70-an (hasil renovasi yang sangat disesalkan), lebih dikenal karena sistem pipa ledengnya yang suka bersenandung lagu-lagu daerah pada jam-jam ganjil dan liftnya yang memiliki kecenderungan filosofis untuk mempertanyakan tujuan hidup setiap kali berhenti di antara lantai. Saya, Bartholomew Quill, juru ketik tingkat rendah di Departemen Pengarsipan Keluhan Trivial, memiliki kehormatan (atau lebih tepatnya, kewajiban kontrak) untuk menyaksikan drama absurd yang terungkap di koridor-koridor berdebunya.
+
+Semua dimulai pada suatu Selasa pagi yang lembap dan suram, jenis pagi di mana bahkan secangkir kopi terkuat pun terasa seperti air bekas cucian kaus kaki. Kehebohan kecil meletus di dekat Ruang Arsip Sektor Gamma-7, area yang biasanya hanya dihuni oleh debu berusia berabad-abad dan Tuan Horace Grumbles, sang arsiparis kepala yang kecintaannya pada sistem klasifikasi melampaui kasih sayang pada sesama manusia. Laporan awal simpang siur: ada yang bilang suara garukan aneh, ada yang mencium bau samar seperti "kandang burung yang dikelola dengan buruk", dan seorang petugas kebersihan junior bersumpah melihat "sesuatu yang gemuk dan berbulu" menghilang di balik rak dokumen pajak tahun 1983.
+
+## Pembentukan Komite yang Paling Tidak Perlu
+
+Berita tentang "Insiden Berbulu di Gamma-7" (begitu julukan resminya di memo internal yang diedarkan dengan tingkat kerahasiaan "Mungkin Agak Penting") akhirnya sampai ke telinga Walikota Reginald Pumble. Pak Pumble adalah tipe pria yang menganggap krisis eksistensial terbesar dalam hidupnya adalah ketika dasinya miring satu derajat ke kiri. Reaksinya terhadap insiden ini dapat diprediksi: membentuk sebuah komite. Maka lahirlah Komite Investigasi Fenomena Avian Tak Terduga (KIFATT), sebuah nama yang begitu birokratis hingga mampu membuat burung beo paling cerewet pun terdiam karena bosan.
+
+Anggota KIFATT dipilih dengan cermat berdasarkan kriteria yang tampaknya hanya dipahami oleh logika internal Pak Pumble yang berkelok-kelok. Ada Bu Agnes Periwinkle, Kepala Departemen Sanitasi dan Estetika Gedung, seorang wanita yang alergi terhadap hampir semua hal, terutama debu, bulu, dan pekerjaan mendadak. Lalu ada Tuan Horace Grumbles sendiri, yang lebih khawatir dokumen tahun 1983 akan terganggu daripada kemungkinan adanya monster berbulu yang mengintai di kantornya. Dan, entah karena nasib buruk atau karena saya kebetulan lewat saat Pak Pumble mencari korban ketiga, saya, Bartholomew Quill, ditunjuk sebagai Sekretaris Pencatat Notulen dan Pengamat Umum. Tugas saya, sejauh yang saya pahami, adalah terlihat sibuk dan mengangguk pada waktu yang tepat.
+
+## Penyelidikan yang Lebih Membingungkan Daripada Teka-teki Silang Kriptik
+
+Penyelidikan KIFATT dimulai dengan semangat yang setara dengan keong yang mencoba mendaki gunung berlumut. Kami mengumpulkan "bukti": beberapa helai bulu berwarna kelabu kecokelatan yang anehnya terasa kasar, jejak kaki yang membingungkan di lantai berdebu (Bu Agnes bersin tanpa henti selama proses ini), dan serangkaian kesaksian yang lebih mirip plot film surealis daripada laporan faktual.
+
+Petugas keamanan malam, misalnya, dengan yakin menggambarkan makhluk itu sebagai "penguin dengan masalah kelenjar tiroid, mungkin dari daerah tropis". Sementara itu, sekretaris Walikota, Nona Penelope Flutter, yang kebetulan sedang mengambil arsip resep kue bolu neneknya (jangan tanya), bersikeras bahwa itu adalah "ayam kalkun yang sedang mengalami depresi berat, Anda bisa melihatnya dari sorot matanya". Tuan Grumbles, di sisi lain, hanya bergumam tentang potensi kerusakan pada sistem pengarsipan akibat "getaran tak terduga yang disebabkan oleh entitas biologis non-manusia".
+
+Sebuah teori populer yang beredar (didorong oleh memo internal yang bocor secara misterius dari kantor anggota dewan kota Herbert Higgins) adalah bahwa makhluk itu tak lain adalah Pipsqueak, burung beo Afrika Abu milik Tuan Higgins yang hilang seminggu sebelumnya setelah pertengkaran sengit mengenai kualitas biji bunga matahari. Teori ini menjadi umpan palsu yang sempurna. Seluruh Balai Kota menghabiskan dua hari penuh mencari Pipsqueak, memasang poster "Burung Hilang" di setiap sudut, dan bahkan menyiarkan rekaman suara Tuan Higgins yang memanggil "Pipsqueak, anak baik, pulanglah, Papa punya biskuit!" melalui sistem pengeras suara gedung. Tentu saja, Pipsqueak tidak ditemukan (dia kemudian ditemukan sedang berlibur di sangkar burung kenari tetangga Tuan Higgins, menikmati perubahan suasana).
+
+Sebagai narator yang tidak bisa dipercaya namun memiliki akses ke mesin ketik, saya mulai mengembangkan teori saya sendiri. Mungkinkah makhluk ini adalah perwujudan fisik dari Birokrasi itu sendiri, yang akhirnya bosan bersembunyi di balik tumpukan formulir dan memutuskan untuk meregangkan kakinya? Atau mungkin roh penjaga arsip kuno yang marah karena Tuan Grumbles mengganti label rak tanpa izinnya? Teori-teori ini saya catat dengan saksama dalam notulen, hanya untuk melihatnya dicoret oleh Bu Agnes dengan alasan "tidak relevan dengan standar kebersihan".
+
+## Lapisan Bawang Kebenaran yang Aneh
+
+Namun, di tengah kekacauan pencarian beo dan teori-teori liar saya, beberapa petunjuk nyata mulai muncul, seperti remah roti yang ditinggalkan oleh seorang detektif yang sangat pelupa. Tuan Grumbles, saat merapikan arsip yang "terkontaminasi", tanpa sengaja menemukan sebuah map berlabel "Proyek Fauna Kantor: SANGAT RAHASIA - MUSNAHKAN SETELAH DIBACA (Tapi Jangan Terlalu Cepat)".
+
+Isinya sungguh menakjubkan. Ternyata, Walikota sebelumnya, seorang pria eksentrik bernama Theodore Widdershins (yang karir politiknya berakhir setelah mencoba mengganti air mancur alun-alun dengan air soda), pernah mencanangkan proyek gila untuk meningkatkan moral pegawai dengan memperkenalkan "satwa liar jinak dan inspiratif" ke lingkungan Balai Kota. Proyek ini melibatkan upaya rekayasa genetika yang sangat ambisius (dan mungkin ilegal) untuk menghidupkan kembali beberapa spesies yang telah punah, dengan alasan bahwa "tidak ada yang lebih memotivasi daripada melihat keajaiban evolusi saat Anda sedang mengisi formulir rangkap tiga".
+
+Dan di antara daftar "kandidat kebangkitan" terdapat satu nama yang digarisbawahi tiga kali: *Raphus cucullatus*. Burung Dodo.
+
+Proyek itu, tentu saja, gagal total. Catatan terakhir menyebutkan "insiden kecil" yang melibatkan seekor Dodo remaja yang baru menetas, beberapa potong sandwich tuna yang hilang secara misterius dari kulkas kantor Walikota, dan keputusan tergesa-gesa untuk "menghentikan program dan membersihkan semua bukti".
+
+Tiba-tiba, bulu kasar, jejak kaki aneh, dan deskripsi "gemuk dan berbulu" itu masuk akal dengan cara yang paling tidak masuk akal. Makhluk di Ruang Arsip Sektor Gamma-7 bukanlah beo hilang, bukan penguin tropis, bukan pula ayam kalkun depresi. Itu adalah seekor Dodo. Seekor Dodo yang entah bagaimana berhasil selamat dari "pembersihan" bertahun-tahun lalu dan hidup secara klandestin di dalam perut Balai Kota Grimsborough, bertahan hidup dari sisa makanan rapat komite dan mungkin sesekali mengunyah salinan anggaran tahunan. Dan, menurut secarik kertas catatan kaki yang tercecer di map itu, nama kode spesimen yang selamat adalah "Unit Eksperimental #7", atau disingkat "Kevin".
+
+## Operasi Penangkapan Kevin yang Penuh Komedi
+
+Berita bahwa Balai Kota dihuni oleh seekor Dodo prasejarah bernama Kevin menyebar lebih cepat daripada gosip terbaru tentang skandal romantis petugas arsip magang. Pak Walikota Pumble, setelah pulih dari keterkejutannya (dan memastikan dasinya masih lurus sempurna), melihat peluang emas untuk publisitas. KIFATT segera diberi mandat baru: Menangkap Kevin, hidup-hidup jika memungkinkan, sesuai dengan Protokol Penanganan Satwa Liar Tak Terduga Pasal 12 Ayat 3b (yang baru saja ia tulis di serbet kertas).
+
+Apa yang terjadi selanjutnya adalah tontonan kekacauan murni yang akan membuat film komedi slapstick paling liar pun terlihat seperti dokumenter alam yang tenang. Bu Agnes memimpin serangan dengan bersenjatakan semprotan disinfektan ukuran industri dan jaring kupu-kupu yang jelas terlalu kecil. Tuan Grumbles berlarian panik, mencoba melindungi arsip berharganya dari potensi "kontaminasi dodo". Saya sendiri ditugaskan untuk memancing Kevin keluar dengan menawarkan sepotong biskuit basi yang saya temukan di laci meja.
+
+Kevin, sang Dodo, ternyata lebih cerdik dari yang kami duga. Dia menghindari jaring Bu Agnes dengan kelincahan mengejutkan untuk seekor burung yang seharusnya tidak bisa terbang, menyebabkan Bu Agnes tersandung kabel printer dan memicu alarm kebakaran palsu. Dia mematuk ujung sepatu Tuan Grumbles, membuatnya melompat ke atas meja arsip sambil berteriak tentang pentingnya pelestarian dokumen bersejarah. Biskuit basi saya diabaikannya sama sekali, mungkin karena dia sudah terbiasa dengan kualitas katering Balai Kota yang lebih baik.
+
+Kekacauan memuncak ketika petugas kebersihan mencoba menggunakan selang pemadam kebakaran untuk "membilas" Kevin keluar dari persembunyiannya di balik mesin fotokopi, mengakibatkan banjir kecil di koridor lantai tiga dan membuat Pak Walikota Pumble terpaksa menyampaikan pidato improvisasi tentang "ketahanan infrastruktur kota dalam menghadapi tantangan hidrologis tak terduga" kepada kerumunan pegawai yang basah kuyup dan bingung.
+
+Akhirnya, bukan strategi KIFATT yang berhasil, melainkan kebosanan Kevin sendiri. Setelah lelah berlarian dan mungkin sedikit pusing akibat semprotan disinfektan, Kevin dengan santai berjalan ke sebuah kotak kardus bekas tempat printer baru dan meringkuk di dalamnya, seolah berkata, "Baiklah, kalian menang. Sekarang di mana makan siangnya?"
+
+## Epilog Seekor Dodo Birokratis
+
+Penangkapan Kevin dirayakan sebagai kemenangan besar. Pak Walikota Pumble mengadakan konferensi pers (dengan dasi yang sangat lurus), memuji "kerja tim yang luar biasa dari KIFATT" dan mengumumkan penemuan Dodo hidup sebagai "lompatan kuantum bagi citra kota Grimsborough sebagai pusat inovasi tak terduga".
+
+Kevin kini tinggal di sebuah kandang kaca mewah yang dibangun khusus di lobi utama Balai Kota, lengkap dengan replika pohon palem palsu dan dispenser air otomatis. Dia menjadi maskot tidak resmi, daya tarik wisata minor, dan gangguan konstan bagi pengunjung penting yang dasinya sering menjadi sasaran patukan isengnya.
+
+Saya, Bartholomew Quill, kembali ke tugas mengetik keluhan trivial, meskipun sekarang dengan kesadaran baru bahwa di balik fasad birokrasi yang membosankan, keanehan yang paling liar bisa saja bersembunyi. Kadang-kadang, saya bertanya-tanya mana yang lebih mungkin punah: spesies burung yang telah lama hilang atau akal sehat di dalam gedung ini.
+
+Oh, dan sebagai catatan kaki terakhir: minggu lalu, kandang Kevin ditemukan kosong di pagi hari. Tidak ada tanda-tanda kerusakan. Namun, beberapa petugas melaporkan melihat sosok berbulu gemuk sedang tidur siang dengan nyaman di kursi empuk Walikota Pumble, dengan beberapa klip kertas berserakan di dekat mekanisme kunci kandang. Sepertinya, evolusi tidak pernah benar-benar berhenti, terutama jika ada cukup waktu luang dan akses tak terbatas ke alat tulis kantor.
+
+---
+**Illustration:** "A chaotic scene inside a drab, bureaucratic city hall office. A plump, bewildered-looking Dodo bird named Kevin is deftly dodging a tiny butterfly net wielded by a sneezing woman in a cleaning uniform (Agnes), while an elderly archivist (Horace) frantically tries to shield dusty file cabinets. In the background, a pompous mayor (Pumble) attempts to direct the chaos using a rolled-up blueprint, accidentally getting sprayed by a fire hose wielded by a janitor. Papers fly everywhere, and a discarded, half-eaten sandwich lies near an empty cardboard box labeled 'Printer'."

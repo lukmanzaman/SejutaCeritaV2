@@ -1,0 +1,38 @@
+# Klasifikasi Profesional Debu Sub-Ranjang
+
+### Tentang Dedikasi, Kartu, dan Kolong yang Kurang Terjamah
+
+Bambang Purbakala adalah pria yang percaya pada sistem. Bukan sistem pemerintahan, sistem pencernaan, atau bahkan sistem tata surya—hal-hal itu terlalu besar dan berantakan. Bambang percaya pada sistem personal, yang rapi, terkontrol, dan idealnya, melibatkan kartu-kartu kecil berwarna pastel. Tepatnya, sistem *flashcard*. Ia telah mendedikasikan sebagian besar usia dewasanya—sebuah periode yang ditandai dengan pergantian tiga jenis sampo anti-ketombe dan kegagalan spektakuler dalam memelihara kaktus—untuk menyempurnakan metode belajar menggunakan kartu indeks.
+
+Metodenya bukanlah metode *flashcard* nenekmu, kecuali nenekmu adalah seorang pustakawan kuantum dengan obsesi pada teori warna dan algoritma penjadwalan acak. Sistem Bambang melibatkan tujuh warna kartu berbeda (masing-masing melambangkan tingkat urgensi pemahaman, mulai dari 'Santai Kayak di Pantai' hingga 'PANIK SEKARANG ATAU LUPAKAN SELAMANYA'), tiga ukuran font (menunjukkan kompleksitas subjek), dan sebuah jadwal rotasi harian yang memerlukan kalkulator ilmiah dan kalender lunar untuk dipahami. Topiknya? Apa saja. Mulai dari "Sejarah Singkat Garpu Makan di Eropa Tenggara" hingga "Daftar Lengkap Awan Cumulonimbus yang Pernah Terlihat di Atas Kabupaten Sleman Antara Mei dan Juni 1998".
+
+Masalahnya, seperti yang sering terjadi pada sistem yang terlalu sempurna, adalah ruang. Apartemen studio Bambang, yang lebih mirip lemari besar dengan fasilitas pipa ledeng opsional, mulai kehabisan permukaan datar yang belum dikolonisasi oleh tumpukan kartu. Meja, kursi, ambang jendela, bahkan permukaan datar kulkas mini-nya telah menyerah. Hanya ada satu perbatasan terakhir yang belum dijelajahi: kolong tempat tidurnya.
+
+### Ekspedisi ke Dunia Bawah yang Berdebu
+
+Kolong tempat tidur, bagi kebanyakan orang, adalah dimensi saku tempat kaus kaki ganjil pergi untuk merenungkan tujuan hidupnya, bersama dengan monster debu purba dan koin-koin yang terlupakan. Bagi Bambang, itu adalah real estat utama untuk Pusat Arsip Flashcard Internasional cabang kamarnya. Dengan semangat penjelajah yang salah alamat, ia mulai memindahkan peradaban kartunya ke dunia bawah yang gelap dan berdebu itu.
+
+Prosesnya tidak mudah. Pertama, ia harus melakukan apa yang disebutnya "Reklamasi Ekologis", yang pada dasarnya berarti menyapu bersih ekosistem debu yang sudah mapan di sana. Saat itulah ia menemukan artefak pertama: sebuah jepit rambut berwarna merah muda menyala yang jelas bukan miliknya (Bambang botak plontos), sebuah kaset mixtape bertuliskan "Lagu Galau 90-an Untukmu, Beb", dan sebongkah gumpalan debu yang memiliki bentuk mencurigakan mirip miniatur Gunung Bromo (ini akan menjadi penting nanti, meskipun Bambang belum menyadarinya. Itulah keindahan sistem alam semesta yang acak, bukan?).
+
+Setelah kolong tempat tidur dinyatakan layak huni (menurut standar Bambang, yang mencakup "cukup ruang untuk merangkak tanpa menelan laba-laba"), ia mulai mengatur kartunya. Ia menciptakan sub-sistem dalam sistemnya: zona untuk "Pengetahuan Segera", "Pengetahuan Mungkin Berguna Suatu Hari Nanti Jika Kiamat Zombie Terjadi", dan "Pengetahuan yang Mungkin Sebaiknya Dilupakan Tapi Sayang Kartunya Sudah Dicetak". Merangkak keluar-masuk kolong tempat tidur menjadi ritual hariannya, sebuah ziarah pengetahuan yang membuatnya berlumuran debu dan sering kali salah mengenali kaus kakinya sendiri sebagai makhluk tak dikenal.
+
+### Anomali dalam Sistem dan Misteri Jepit Rambut
+
+Kehidupan berjalan dengan ritme baru yang aneh. Bambang akan merangkak masuk untuk mengambil kartu tentang "Teknik Mengupas Apel dengan Satu Tangan", dan keluar dengan kartu tambahan yang tertempel di punggungnya tentang "Filsafat Bahasa Paus Bungkuk". Entah bagaimana, kolong tempat tidur itu tampaknya memiliki agenda sendiri, mencampuradukkan kategori pengetahuannya dengan cara yang hanya bisa digambarkan sebagai 'kreatif secara kosmik'. Suatu pagi, ia menemukan kartu "Daur Hidup Kutu Buku" tergabung dengan kartu "Resep Rahasia Nasi Goreng Mawut Pak Kumis", menciptakan sebuah konsep kuliner-entomologis yang membuatnya merinding sekaligus sedikit penasaran.
+
+Kegilaan ini memuncak ketika ia mencoba menemukan kembali kartu tentang "Konsekuensi Teoritis Jika Waktu Berjalan Mundur Setiap Selasa Ketiga". Ia merangkak lebih dalam dari biasanya, melewati tumpukan kartu "Sejarah Peniti" dan "Varietas Jamur di Hutan Amazon". Di sudut terjauh, di balik gumpalan debu berbentuk Gunung Bromo yang kini tampak sedikit lebih besar dan, entah kenapa, sedikit *berdengung*, ia menemukan sesuatu yang lain.
+
+Bukan kartu. Bukan debu. Bukan jepit rambut merah muda yang familier itu (yang anehnya sekarang ada *dua*). Itu adalah sebuah buku catatan kecil bersampul kulit imitasi murahan. Di dalamnya, terdapat tulisan tangan yang rapi namun sedikit miring, merinci observasi harian tentang... debu di kolong tempat tidur Bambang.
+
+### Sang Kolektor Debu Profesional
+
+Buku itu milik penghuni kamar sebelumnya, seorang wanita bernama Larasati Jingga, yang rupanya memiliki hobi paling spesifik di alam semesta: mengklasifikasikan dan memberi nama setiap gumpalan debu signifikan yang terbentuk di bawah tempat tidur itu. Ada "Gunung Bromo" (ternyata nama resmi!), "Awan Stratus Kelabu", "Formasi Karang Mini", bahkan "Nebula Kaus Kaki Hilang". Buku itu berisi sketsa detail, analisis komposisi (berdasarkan pengamatan visual saja, syukurlah), dan catatan tentang tingkat pertumbuhannya. Jepit rambut merah muda itu adalah penanda halamannya. Kaset mixtape? Rupanya musik latar untuk sesi observasi debunya.
+
+Bambang tercengang. Sistem *flashcard*-nya yang rumit, dedikasinya pada pengetahuan terstruktur, tampak seperti permainan anak-anak dibandingkan dengan katalogisasi debu yang obsesif dan puitis ini. Ia menatap gumpalan debu "Gunung Bromo" dengan pandangan baru. Benda itu tidak lagi hanya sekumpulan serat dan sel kulit mati; itu adalah subjek studi, sebuah monumen kecil bagi entropi dan ketekunan manusia yang aneh.
+
+Ia merangkak keluar dari kolong tempat tidur, tidak membawa kartu tentang waktu yang berjalan mundur, tetapi membawa buku catatan Larasati. Sistem *flashcard*-nya masih ada di sana, tumpukan warna-warni pengetahuan yang menunggu untuk dihafal. Tapi entah kenapa, mempelajari "Pola Migrasi Belalang Sembah Afrika" terasa kurang mendesak sekarang. Ada dunia lain yang baru terbuka di bawah kakinya, dunia debu yang terstruktur, bernama, dan jauh lebih menarik daripada yang pernah ia bayangkan.
+
+Mungkin, pikir Bambang sambil membersihkan debu dari kacamatanya, sudah waktunya untuk memulai kategori *flashcard* baru: "Debu: Klasifikasi, Filosofi, dan Potensi Artistik". Kartu pertamanya? Tentu saja, tentang "Gunung Bromo" yang berdengung samar di bawah sana. Siapa tahu, mungkin ada hubungannya dengan frekuensi radio tertentu. Perlu riset lebih lanjut.
+
+---
+**Illustration:** "A man with glasses, Bambang, crawling awkwardly under a messy bed, completely covered in dust. Flashcards of various pastel colors are stuck haphazardly to his back and hair. He stares in bewildered amazement at a meticulously drawn sketch of a dust bunny labeled 'Gunung Bromo' inside a cheap imitation leather notebook he just found. Around him, other named dust formations (like 'Awan Stratus Kelabu') are subtly visible in the gloom, along with a bright pink hairpin and an old cassette tape."

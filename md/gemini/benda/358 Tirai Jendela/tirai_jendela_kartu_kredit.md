@@ -1,0 +1,54 @@
+# Gorden Pembawa Petaka Finansial
+
+## Permulaan dari Akhir Ketenangan Dompet
+
+Hidup Agus Pambudi, seorang staf biasa di Departemen Pengarsipan Keluhan Publik Divisi Keluhan yang Terlupakan, bisa dibilang selevel dengan antusiasme menonton cat tembok mengering. Datar, dapat diprediksi, dan umumnya tidak mengundang tepuk tangan meriah. Namun, semua berubah ketika Brenda, kekasihnya yang memiliki selera estetika setajam silet dan keyakinan bahwa kebahagiaan bisa dibeli cicilan, memutuskan bahwa tirai jendela apartemen Agus adalah sebuah kejahatan terhadap desain interior modern.
+
+"Agus, sayang," kata Brenda suatu sore, matanya menyipit menilai tirai krem kusam yang menggantung lunglai seperti semangat kerja Agus di hari Senin. "Tirai ini membuat ruanganmu terlihat seperti ruang tunggu klinik gigi tahun 1987. Kita butuh sesuatu yang... *berbicara*."
+
+Agus, yang lebih suka tirainya tetap diam dan tidak ikut campur urusan pribadinya, hanya bisa mengangguk pasrah. Di bawah pengawasan ketat Brenda, Agus menjelajahi labirin tak berujung toko online, hingga akhirnya matanya (dan kursor mouse-nya) tertumbuk pada sebuah produk revolusioner: Tirai Jendela Cerdas "MoodMist 3000". Deskripsinya menjanjikan kemampuan berubah warna sesuai suasana hati penghuni, menggunakan teknologi *bio-resonant chromatherapy* yang terdengar sangat ilmiah dan mahal. "Ini dia!" seru Brenda. "Praktis sekaligus futuristik!"
+
+Pembelian dilakukan menggunakan kartu kredit "SemestaKaya" milik Agus, sebuah kartu plastik berwarna emas menyilaukan dengan logo galaksi spiral yang tampak berputar jika dilihat dari sudut tertentu. Anehnya, beberapa hari sebelumnya, Agus menerima email notifikasi bahwa limit kartunya dinaikkan tiga kali lipat, dengan subjek email "Selamat! Anda Terpilih untuk Potensi Kebangkrutan yang Lebih Besar!" Agus mengabaikannya, menganggapnya sebagai spam atau kesalahan sistem yang menguntungkan. Toh, tirai ini tidak semahal itu. *Seharusnya*.
+
+Dengan sedikit rasa bangga yang tak beralasan, Agus menceritakan kepada saya (ya, saya adalah Agus, narator yang mungkin sedikit bias dalam menilai kecanggihan tirai saya sendiri) betapa canggihnya tirai MoodMist 3000 ini. Sebuah lompatan kuantum dari tirai lamanya yang satu-satunya fungsi adalah mengumpulkan debu dan menyembunyikan pandangan Pak Broto, tetangga sebelah.
+
+## Ketika Warna Tak Lagi Sesuai Perasaan
+
+Pemasangan MoodMist 3000 berjalan lancar, jika Anda mengabaikan fakta bahwa Agus hampir jatuh dari tangga dan instruksi pemasangannya ditulis dalam bahasa yang tampaknya merupakan campuran Bahasa Basque dan resep masakan Klingon. Tirai itu tergantung anggun, awalnya menampilkan warna biru lembut yang menenangkan. "Lihat? Cocok dengan *mood* tenangmu," kata Brenda puas.
+
+Masalah dimulai keesokan harinya. Saat Agus sedang menikmati kopi paginya dengan perasaan damai, tirai itu tiba-tiba berubah menjadi merah menyala seperti alarm kebakaran. Ketika Agus panik karena lupa membayar tagihan listrik, tirainya malah berubah menjadi hijau cerah ceria. Dan saat Agus mencoba bermeditasi, tirai itu berkedip-kedip antara ungu dan oranye seperti lampu disko yang kelebihan kafein. Klaim *bio-resonant chromatherapy* tampaknya lebih merupakan *bio-hazard colour lottery*.
+
+Bersamaan dengan kekacauan warna itu, datanglah tagihan kartu kredit SemestaKaya. Angkanya membuat Agus tersedak kopinya. Bukan hanya harga tirai, tapi ada serentetan transaksi misterius: langganan seumur hidup majalah "Dunia Lumut Kutub", pembelian 500 unit pembuka kaleng elektrik untuk orang kidal, tiket pesawat sekali jalan ke Pulau Pitcairn (kelas bisnis), dan donasi besar ke "Yayasan Pelestarian Kucing Sphynx Berjenggot". Agus yakin seratus persen tidak pernah membeli semua itu. Dia bahkan tidak tahu kucing Sphynx bisa punya jenggot.
+
+Upaya menghubungi layanan pelanggan SemestaKaya adalah sebuah perjalanan menuju neraka birokrasi. Setelah berjibaku dengan sistem respons suara interaktif (IVR) yang tampaknya dirancang oleh filsuf eksistensialis yang sedang depresi ("Untuk mengetahui saldo Anda, tekan 1. Untuk merenungkan kehampaan makna hidup, tekan 2"), Agus akhirnya terhubung dengan seorang operator bernama Bambang (atau mungkin nama samaran robotik), yang dengan suara monoton membacakan skrip: "Sesuai catatan kami, semua transaksi valid, Pak Agus. Mungkin Bapak lupa? Atau mungkin ada anggota keluarga yang menggunakan kartu Bapak untuk membeli persediaan lumut kutub?"
+
+Brenda, bukannya bersimpati, malah menyalahkan Agus. "Sudah kubilang, kamu harus lebih bijak mengelola keuangan! Jangan-jangan kamu diam-diam tertarik pada filateli Uzbekistan?" Fokusnya tetap pada tirai yang warnanya semakin absurd. "Mungkin tirai ini tahu kamu boros, makanya warnanya jadi merah terus?" Logika Brenda terkadang sama membingungkannya dengan menu IVR SemestaKaya.
+
+Di tengah kekalutan itu, Pak Broto, sang tetangga pengamat, muncul di depan pintu Agus, membawa sepiring kue lapis legit yang mencurigakan. "Tirai baru, ya, Gus?" katanya, matanya melirik ke arah MoodMist 3000 yang saat itu berwarna kuning neon. "Saya perhatikan sinyalnya agak aneh. Seperti... dengungan radio amatir yang disetel ke frekuensi yang salah. Hati-hati, Gus, sinyal seperti itu bisa menarik perhatian... *hal-hal* yang tidak diinginkan." Agus hanya tersenyum sopan, menganggapnya sebagai efek samping terlalu banyak menonton saluran teori konspirasi di TV kabel.
+
+## Terungkapnya Konspirasi Gorden dan Kartu Kredit
+
+Hari-hari berlalu, tagihan SemestaKaya semakin menggunung, dan warna tirai semakin tidak karuan. Suatu malam, setelah tirai itu berubah menjadi pola kotak-kotak hitam putih seperti papan catur yang sedang mabuk, kesabaran Agus habis. Dia meraih obeng dan mulai membongkar mekanisme 'pintar' MoodMist 3000.
+
+Tidak ada chip canggih, tidak ada sensor *bio-resonant*. Yang ada hanyalah beberapa lampu LED murahan, motor kecil yang berputar lambat, dan sebuah label kertas kecil yang tersembunyi di balik jahitan, bertuliskan: "Produk Revolusioner dari Pabrik Antah Berantah. Peringatan: Dapat Menyebabkan Interferensi Ringan pada Perangkat Keuangan Berbasis NFC Tingkat Keamanan Rendah Hingga Menengah. Nikmati!"
+
+Saat itulah kepingan puzzle mulai menyatu di benak Agus yang sudah lelah. Tirai murahan ini, dengan komponen elektroniknya yang asal-asalan, memancarkan gelombang radio frekuensi rendah yang kacau. Gelombang inilah yang secara tidak sengaja 'membangunkan' chip NFC di kartu kredit SemestaKaya miliknya, membuatnya bertingkah seperti remaja yang baru dapat akses internet tanpa batas – terhubung secara acak ke terminal pembayaran di seluruh penjuru dunia maya dan melakukan transaksi tanpa izin. Dan kenaikan limit misterius itu? Bukan hadiah, tapi *bug* sistem SemestaKaya yang dipicu oleh frekuensi aneh yang sama, membuka pintu lebih lebar bagi bencana finansial Agus.
+
+Tiba-tiba, Agus teringat kata-kata Pak Broto. Dia berlari ke apartemen sebelah. Pak Broto sedang menyolder sesuatu yang tampak seperti antena TV model lama yang dimodifikasi. "Sudah kuduga," kata Pak Broto tanpa menoleh. "Frekuensi 7.83 Hz yang tidak stabil, tipikal produk gagal dari divisi R&D yang dibubarkan. Dulu saya pernah mengerjakan proyek serupa, Tirai Pengendali Pikiran, tapi dianggap 'tidak etis' dan 'terlalu konyol'. Padahal potensinya besar." Ternyata Pak Broto bukan sekadar pensiunan biasa, melainkan mantan insinyur radio jenius (atau gila) yang dipecat karena ide-idenya yang terlalu liar.
+
+Dan di sinilah saya, Agus sang narator, harus membuat pengakuan. Sebenarnya, sejak awal saya curiga tirai MoodMist 3000 itu agak... abal-abal. Deskripsi *bio-resonant chromatherapy* terdengar seperti sesuatu yang dibuat oleh tim marketing yang terlalu banyak minum kopi. Tapi saya terlalu malu untuk mengakuinya pada Brenda, takut dianggap tidak 'berkelas'. Saya juga, ehm, sedikit 'lupa' bahwa ketika limit kartu SemestaKaya saya naik, saya langsung mengklik "Setuju dengan Semua Syarat dan Ketentuan" tanpa membacanya satu huruf pun, karena tergoda oleh potensi belanja yang lebih besar. Ya, mungkin sebagian ini salah saya. Mungkin. Sedikit.
+
+## Resolusi yang Tidak Terlalu Memuaskan
+
+Dengan bantuan diagram skematik yang digambar Pak Broto di belakang kalender bekas, Agus berhasil merakit sebuah alat penetralisir frekuensi dari saringan teh, aluminium foil, dan baterai jam dinding. Ajaibnya, alat itu bekerja. Dengungan aneh dari tirai berhenti, dan transaksi misterius di kartu kredit SemestaKaya pun lenyap.
+
+Namun, berurusan dengan SemestaKaya adalah babak neraka yang berbeda. Mereka tetap menolak menghapus tagihan yang sudah terjadi. "Pak Agus," kata Bambang (atau robot lain dengan nama Bambang) di telepon, "dalam Pasal 37 Ayat 12b Sub-ayat Kecil iv Bagian Lampiran Zeta, jelas tertulis bahwa nasabah bertanggung jawab penuh atas segala kerugian akibat interferensi frekuensi tak terduga yang berasal dari perabotan rumah tangga, termasuk namun tidak terbatas pada tirai jendela, pemanggang roti, atau hamster peliharaan yang terlalu aktif."
+
+Agus terpaksa menjual sebagian besar barang berharganya, termasuk MoodMist 3000 (yang, anehnya, laku dengan harga tinggi di forum online "Konspirasi Perabotan Rumah Tangga Global") untuk membayar sebagian kecil dari gunung utangnya.
+
+Anehnya, Brenda tidak marah. Dia malah terlihat... bersemangat. "Wow, Gus! Kamu baru saja mengalami petualangan finansial yang seru! Ini membuka mata kita pada risiko dan peluang di dunia modern! Bagaimana kalau selanjutnya kita coba investasi *cryptocurrency* yang baru diluncurkan oleh Pangeran Nigeria?"
+
+Agus hanya bisa menatap nanar tirai krem kusamnya yang lama, yang kini tergantung kembali di jendelanya. Warnanya memang membosankan, tapi setidaknya tidak membuatnya dikejar-kejar penagih utang lintas benua. Mungkin, pikir Agus, hidup yang datar itu tidak seburuk itu. Setidaknya rekening banknya tidak menjerit histeris setiap kali dia membukanya. Dia masih belum yakin apakah Pak Broto benar-benar pensiunan biasa atau agen rahasia intergalaksi yang sedang menyamar. Tapi satu hal yang pasti, Agus kini memiliki keahlian langka: mendeteksi frekuensi radio berbahaya dari tirai jendela. Keahlian yang pasti akan sangat berguna suatu saat nanti. Mungkin saat melawan invasi alien yang menggunakan gorden sebagai senjata pemusnah massal. Atau mungkin juga tidak.
+
+---
+**Illustration:** "An absurdly complex contraption made of a tea strainer, aluminum foil, and a wall clock battery, duct-taped to a window curtain rod. The curtain itself is flashing chaotically between neon pink and camouflage green. In the foreground, a man with a bewildered expression holds a credit card statement with an impossibly long list of bizarre purchases. Next to him, an elderly man in a lab coat (despite being indoors) gives a knowing thumbs-up while adjusting a makeshift antenna on his head."

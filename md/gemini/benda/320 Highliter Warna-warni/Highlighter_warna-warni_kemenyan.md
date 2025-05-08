@@ -1,0 +1,44 @@
+# Protokol Pewarna Wangi Departemen Ganjil
+
+## Di Mana Pena Berhenti Menari
+
+Budi Santoso adalah seorang pria yang hidupnya diatur oleh warna. Bukan warna pelangi yang melengkung indah setelah hujan tropis yang membuat cucian setengah kering jadi basah lagi, melainkan warna-warna neon yang menusuk mata dari koleksi *highlighter*-nya. Bekerja di Departemen Penyelarasan Entitas Kurang Relevan (DPEKR), sebuah badan pemerintah yang tujuannya begitu kabur hingga bahkan para pegawainya sering lupa apa yang mereka kerjakan di antara jam makan siang dan waktu pulang, Budi menemukan kepastian dalam gradasi warna stabilo. Kuning untuk urgensi tingkat rendah, jingga untuk urgensi yang sedikit lebih tinggi tapi mungkin bisa ditunda jika kopi datang, merah muda untuk memo internal yang lebih baik dibaca sebelum basi, hijau untuk laporan lingkungan (yang biasanya hanya berisi satu kalimat: "Lingkungan ada di luar gedung"), dan biru—warna biru sakral—hanya digunakan untuk menandai tanggal gajian di kalender mejanya.
+
+Sistem ini, yang ia kembangkan selama tujuh tahun pengabdian tanpa cela (atau setidaknya tanpa cela yang tercatat secara resmi), adalah satu-satunya benteng kewarasan di tengah lautan birokrasi yang berputar-putar seperti air di lubang WC kosmik. Sampai pada hari Selasa itu. Selasa yang dimulai seperti Selasa lainnya: dengan suara lift yang mengerang seperti kerbau sekarat dan aroma kopi instan yang kualitasnya dipertanyakan. Budi duduk, mengeluarkan *highlighter* kuning kesayangannya, siap menandai memo tentang "Optimalisasi Penggunaan Stapler Berkelanjutan", dan... tidak terjadi apa-apa. Ujung pena itu meluncur di atas kertas dengan keheningan yang mematikan, meninggalkan jejak tak berwarna yang sama menyedihkannya dengan semangat kerja di hari Senin.
+
+Panik mulai merayapi Budi seperti semut di atas sepotong roti tawar. Dia mencoba *highlighter* jingga. Gagal. Merah muda. Nihil. Hijau. Kosong. Bahkan biru keramatnya menolak mengeluarkan tinta, seolah sedang mogok kerja menuntut kenaikan tunjangan risiko. Ini bencana. Ini lebih buruk dari kehabisan kertas HVS ukuran F4 saat tenggat waktu tinggal lima menit lagi. Bagaimana ia bisa berfungsi tanpa kode warnanya? Bagaimana DPEKR bisa berjalan tanpa kontribusinya yang penuh warna? (Sebenarnya bisa, sangat bisa, tapi Budi tidak suka memikirkan kemungkinan itu).
+
+## Sebuah Aroma yang Mencurigakan dan Solusi Tak Terduga
+
+Saat Budi sedang mempertimbangkan untuk mengajukan klaim stres kerja tingkat akut, Ibu Siti, petugas kebersihan merangkap filsuf paruh waktu kantor, melintas dengan sapu ijuknya yang legendaris. Ibu Siti adalah sosok yang kehadirannya lebih terasa daripada terlihat; ia bergerak tanpa suara, sering muncul tiba-tiba di samping meja seseorang tepat ketika mereka sedang mengeluh tentang pekerjaan, dan memiliki kebiasaan memberikan nasihat samar yang anehnya seringkali relevan.
+
+"Auranya lagi redup, Mas Budi," gumamnya sambil menyapu debu yang entah bagaimana selalu tampak sama setiap hari. "Mungkin perlu sedikit... pembersihan energi." Ia mengedipkan mata, lalu tanpa penjelasan lebih lanjut, meletakkan sebongkah kecil benda cokelat kusam di sudut meja Budi. "Ini *kemenyan* sisa acara syukuran departemen sebelah tahun lalu. Siapa tahu membantu."
+
+Budi menatap bongkahan itu dengan curiga. Kemenyan? Di kantor pemerintah? Itu pasti melanggar setidaknya selusin peraturan tentang keselamatan kebakaran dan aroma tak sedap di ruang kerja (Peraturan 7 ayat 3b: "Aroma yang diperbolehkan terbatas pada kopi, teh, dan keputusasaan ringan"). Tapi keputusasaan Budi sendiri sudah tidak bisa dibilang ringan lagi. Laporan Triwulanan Penggunaan Klip Kertas harus ditandai sebelum jam makan siang, dan Bapak Wijaya, kepala departemen yang ekspresinya selalu berada di antara 'sedikit kecewa' dan 'sangat kecewa', sudah mulai melirik ke arah mejanya.
+
+Dengan tangan gemetar, merasa seperti sedang melakukan ritual terlarang (yang memang benar), Budi menyalakan ujung kemenyan itu dengan korek api yang ia simpan untuk "keadaan darurat rokok". Asap tipis beraroma manis dan sedikit aneh mulai mengepul pelan. Budi mengambil *highlighter* kuningnya lagi, lebih karena kebiasaan daripada harapan, dan menggoreskannya pada memo stapler.
+
+Dan terjadilah keajaiban birokrasi. Garis kuning neon cemerlang terbentang di atas kertas, seterang harapan palsu kenaikan pangkat. Budi ternganga. Dia mencoba *highlighter* jingga. Berhasil! Merah muda! Hijau! Biru keramat! Semuanya berfungsi sempurna, seolah baru saja diisi ulang oleh malaikat pelindung alat tulis kantor. Tapi ada syaratnya: pena itu hanya bekerja dalam radius sekitar satu meter dari kepulan asap kemenyan. Begitu ujung pena keluar dari zona aromatik itu, tintanya kembali menghilang seperti anggaran perjalanan dinas di akhir tahun.
+
+## Kehidupan di Tengah Kepulan Asap dan Kode Warna
+
+Hari-hari berikutnya bagi Budi adalah sebuah balet absurd antara efisiensi birokrasi dan manajemen asap. Dia harus terus-menerus membakar kemenyan secara diam-diam di bawah mejanya, mencoba mengarahkan asapnya agar tidak terlalu mencolok sambil tetap menjaga agar *highlighter*-nya berfungsi. Rekan-rekan kerjanya mulai mengeluh.
+
+"Bau apa ini, Bud? Kayak ada dukun lagi praktek," kata Rahmat dari meja seberang, sambil mengipasi udara dengan map laporan yang sudah tiga bulan mangkrak.
+
+"Ini... pengharum ruangan aroma terapi baru," dalih Budi, berusaha terdengar santai sambil diam-diam menendang wadah kemenyan yang mulai berasap terlalu tebal. "Katanya bagus untuk meningkatkan fokus."
+
+Bapak Wijaya bahkan memanggilnya ke ruangannya. "Santoso," katanya dengan nada datar, "Saya menghargai upaya Anda untuk menciptakan suasana kerja yang... unik. Tapi beberapa kolega melaporkan adanya aroma yang mengingatkan mereka pada pemakaman kakek buyut mereka. Tolong pastikan 'inovasi aromatik' Anda tidak mengganggu produktivitas, atau lebih penting lagi, tidak memicu alarm kebakaran. Kita belum memperbarui sertifikat pemadam api sejak 2015."
+
+Situasi mencapai puncaknya saat Budi menemukan sebuah memo tua yang terselip di laci paling bawah mejanya, bertanggal tahun 1978. Memo itu, ditulis dengan mesin tik yang beberapa hurufnya sudah aus, berjudul: "Studi Awal Mengenai Interkoneksi Partikel Pigmen Fluorescent Tipe Gamma dengan Emisi Resin *Boswellia Sacra* dalam Lingkungan Kelembaban Terkontrol". Isinya penuh dengan jargon ilmiah yang membingungkan, tetapi intinya jelas: ada semacam fenomena fisika kuantum aneh yang membuat tinta *highlighter* tertentu hanya bisa terlihat jika terpapar molekul spesifik yang dilepaskan oleh pembakaran kemenyan jenis tertentu, dan itu pun hanya jika tekanan udaranya tepat. Memo itu ditandai "RAHASIA KANTOR – UNTUK DIABAIKAN SECARA AKTIF".
+
+Penemuan ini tidak banyak membantu, selain mengkonfirmasi bahwa kewarasan adalah konsep yang relatif di DPEKR. Budi kini terjebak dalam rutinitas membakar kemenyan, menyoroti dokumen, dan berdoa agar tidak ada inspeksi mendadak dari bagian K3 (Keselamatan dan Kesehatan Kerja, divisi yang paling ditakuti setelah bagian audit internal).
+
+## Epilog: Keseimbangan Baru yang Rapuh
+
+Kisah ini tidak berakhir dengan ledakan atau pengungkapan konspirasi besar. Suatu pagi, tanpa alasan yang jelas, *highlighter* Budi kembali berfungsi normal, bahkan tanpa kepulan asap kemenyan. Mungkin tekanan udara berubah, mungkin partikel pigmennya sudah beradaptasi, atau mungkin Ibu Siti diam-diam menukar semua *highlighter* di kantor dengan merek baru saat semua orang pulang. Tidak ada yang tahu pasti.
+
+Budi Santoso tetap melanjutkan pekerjaannya, menandai dokumen dengan sistem warnanya yang rumit. Namun, kini ada sebongkah kecil kemenyan yang selalu tersimpan di laci mejanya, "untuk berjaga-jaga". Kadang-kadang, saat merasa tingkat stresnya mulai mendekati level "jingga", ia akan membakarnya sebentar, bukan karena perlu, tapi lebih karena kebiasaan—sebuah ritual pribadi di tengah absurditas pekerjaannya. Dan sesekali, ia bisa bersumpah melihat Ibu Siti tersenyum penuh arti dari ujung koridor, seolah mengetahui rahasia alam semesta yang bahkan tidak tercantum dalam memo paling rahasia sekalipun. Departemen Penyelarasan Entitas Kurang Relevan terus berjalan, satu dokumen berwarna dan satu kepulan asap misterius pada satu waktu.
+
+---
+**Illustration:** "A frantic office worker in a drab cubicle secretly burning incense under his desk, wisps of smoke curling up towards his brightly colored highlighters which are glowing magically as he tries to mark a ridiculously official-looking document. His colleagues in the background look confused and are sniffing the air suspiciously. The overall style should be cartoonish and absurdly bureaucratic."

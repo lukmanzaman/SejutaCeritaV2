@@ -1,0 +1,62 @@
+# Protokol Pengerasan Fondasi Jiwa
+
+## Audit Kecil yang Berujung Getaran Aneh
+
+Budi Santoso adalah pria yang percaya pada kekuatan formulir. Baginya, formulir adalah jangkar realitas di lautan kemungkinan birokrasi yang bergelora. Jika sesuatu tidak tertulis dalam formulir rangkap tiga yang disahkan dengan stempel basah berhologram (dan difotokopi untuk arsip cadangan), maka secara de facto dan de jure, hal itu tidak ada. Saat ini, formulir yang ada di hadapannya, formulir nomor PBJ/VII/SK-42b/Lampiran-C tentang Pengadaan Material Minor Proyek Tamanisasi Estetika Perkantoran, membuatnya sedikit, yah, *bergelora*.
+
+Masalahnya ada pada item nomor 4: "Adonan Semen Kualitas Prima Tipe 'Penetrasi Dalam', kuantitas 17,8 Ton Metrik". Tujuh belas koma delapan ton. Untuk apa? Proyek Tamanisasi Estetika Perkantoran, setahu Budi, hanya melibatkan pembuatan satu buah instalasi seni modern berbahan dasar—menurut memo klarifikasi dari Bagian Tata Ruang Hijau—"logam daur ulang dan inspirasi spontan". Tidak ada kata semen di sana. Apalagi 17,8 ton, jumlah yang cukup untuk membangun bunker anti-nuklir skala kecil, atau setidaknya fondasi untuk gedung apartemen lima lantai yang sangat kokoh.
+
+"Permisi, Pak Hardiman?" Budi memberanikan diri mengetuk pintu mahoni tebal berplakat "Kepala Bagian Pengadaan Barang dan Jasa – Ketuk Dulu, Kecuali Anda Membawa Kopi."
+
+Pak Hardiman, pria tambun dengan kumis melintang yang seolah menantang gravitasi, mendongak dari tumpukan katalog baut dan mur. "Ah, Budi. Masuk. Ada masalah struktural? Atau sekadar retak rambut pada regulasi?" Nada bicaranya selalu terdengar seolah ia sedang menaksir kekuatan beton sebuah jembatan, bukan menyapa kolega.
+
+"Ini soal formulir PBJ/VII/SK-42b, Pak. Item nomor empat," kata Budi, meletakkan formulir itu dengan hati-hati di atas meja, seolah itu adalah artefak kuno yang rapuh dan bisa meledak jika disentuh terlalu keras. "Adonan semen 17,8 ton?"
+
+Pak Hardiman mengangguk pelan, seolah jumlah itu adalah hal paling wajar di dunia, seperti memesan staples atau tinta printer yang warnanya selalu salah. "Ah, ya. Semen 'Penetrasi Dalam'. Spesifikasi khusus. Sangat penting untuk integritas proyek. Tanpanya, keseluruhan bangunan bisa mengalami defleksi moral."
+
+"Tapi, Pak," Budi mencoba lagi, suaranya sedikit bergetar karena menentang otoritas berkumis tebal, "Proyeknya kan hanya instalasi seni logam? Tidak ada komponen semen dalam deskripsinya. Saya sudah cek lampiran spesifikasi teknisnya tiga kali."
+
+Pak Hardiman mencondongkan tubuhnya, suaranya berbisik konspiratif, seolah membagikan rahasia campuran beton terbaik. "Budi, Budi. Dalam konstruksi birokrasi, apa yang terlihat di permukaan seringkali hanya fasad tipis yang menutupi keretakan internal. Semen itu... katakanlah, untuk *fondasi*. Fondasi yang tak terlihat, tapi krusial untuk menopang keseluruhan struktur mental gedung ini."
+
+Budi mengerjap. Fondasi tak terlihat? Apakah ini semacam metafora lagi? Pak Hardiman terkenal gemar berbicara dalam analogi bangunan, pernah suatu kali ia menjelaskan pemotongan anggaran kopi sebagai "penyesuaian beban mati pada struktur fiskal kafein". "Maksud Bapak... metafora struktural?"
+
+"Metafora?" Pak Hardiman tertawa, suara tawanya mirip kerikil yang digiling dalam molen beton yang sedikit rusak. "Oh, tidak, Budi. Ini sangat literal. Sangat, sangat literal. Ini menyangkut Protokol Pengerasan Fondasi Jiwa Gedung. Peraturan Walikota No. 1138/Tahun Entah Kapan Pasal 7 Ayat C. Anda pasti tahu itu, kan? Ada di memo edaran internal tahun lalu, atau mungkin tahun sebelumnya."
+
+Budi merasa kepalanya mulai pening, seperti habis menghirup uap cat tembok terlalu lama. Protokol Pengerasan Fondasi Jiwa Gedung? Dia sudah bekerja di Balai Kota selama tujuh tahun, menguasai seluk-beluk tata persuratan dan pengarsipan hingga tingkat Zen, tapi dia belum pernah mendengar peraturan obskur itu. Dia bahkan punya daftar semua peraturan aktif dan non-aktif sejak zaman kolonial.
+
+## Penyelidikan di Lorong Berdebu dan Basement Bergetar
+
+Merasa penjelasannya belum memenuhi standar akuntabilitas formulir yang dianutnya, Budi memutuskan melakukan investigasi mandiri. Ini melanggar setidaknya tiga prosedur internal tentang alur komunikasi vertikal, tapi rasa penasarannya yang birokratis sudah terlanjur terusik. Langkah pertamanya adalah menuju arsip di basement, sebuah labirin lembap tempat dokumen-dokumen yang lebih tua dari peradaban modern disimpan dalam lemari-lemari besi berkarat yang dijaga oleh koloni tungau debu purba.
+
+Di lorong basement yang remang-remang dan berbau kapur barus campur keputusasaan dokumen terlupakan, Budi bertemu Mbah Jarwo, petugas kebersihan legendaris Balai Kota. Usianya tidak diketahui secara pasti, ada rumor dia sudah ada sejak peletakan batu pertama gedung ini, atau mungkin bahkan sebelum itu. Mbah Jarwo sedang menyapu lantai dengan sapu ijuk yang tampaknya sama tuanya dengan konsep birokrasi itu sendiri. Gerakannya lambat, meditatif, seolah sedang melakukan ritual kuno untuk menenangkan arwah formulir yang hilang.
+
+"Permisi, Mbah," sapa Budi, mencoba terdengar santai meski jantungnya berdebar karena melanggar zona kewenangannya. "Pernah dengar Peraturan Walikota No. 1138 tentang Protokol Pengerasan Fondasi Jiwa Gedung?"
+
+Mbah Jarwo berhenti menyapu. Matanya yang redup menatap Budi sejenak, seolah mengukur kadar kepatuhan prosedural dalam jiwanya. "Ah, peraturan lama," gumamnya, suaranya serak seperti amplas kasar. "Datang lagi musimnya, ya? Sudah kuduga. Lantai basement ini mulai bergetar lagi kalau malam. Persis seperti siklus lima tahunan."
+
+Bergetar? "Maksud Mbah? Ada masalah struktural?" Budi langsung berpikir tentang potensi pelanggaran standar keselamatan bangunan.
+
+"Getaran halus," kata Mbah Jarwo, kembali menyapu seolah percakapan tadi tidak pernah terjadi. "Seperti... dengungan mesin cuci raksasa yang sedang mencuci dosa-dosa birokrasi. Mulai terasa sejak truk-truk semen aneh itu mulai datang diam-diam tengah malam minggu lalu."
+
+Truk semen datang tengah malam? Ini semakin aneh dan jauh dari deskripsi proyek tamanisasi. Budi mengucapkan terima kasih dengan canggung dan melanjutkan pencariannya di antara rak-rak arsip yang menjulang seperti tebing dokumen. Setelah berjam-jam berjibaku dengan debu yang bisa memfosilkan paru-paru dan map-map rapuh yang mengancam disintegrasi total jika disentuh dengan energi negatif, dia akhirnya menemukannya: sebuah buku peraturan bersampul kulit imitasi yang sudah lapuk, terjepit di antara laporan sensus ternak tahun 1968 dan panduan penggunaan mesin ketik manual.
+
+Peraturan Walikota No. 1138/Tahun Tidak Tercatat Jelas (tintanya luntur), Pasal 7 Ayat C: "Demi menjaga stabilitas emosional kolektif, meredam tingkat sinisme, dan meningkatkan produktivitas aparatur sipil negara yang beraktivitas di dalam Gedung Balai Kota, maka secara berkala, sesuai dengan rekomendasi Tim Ahli Metafisika Perkotaan (yang anggotanya kini sudah pensiun atau menghilang secara misterius), perlu dilakukan injeksi Adonan Semen Spesifikasi Khusus ('Penetrasi Dalam' dengan campuran *serbuk turmalin* dan *air doa* dari tujuh sumber mata air keramat) ke dalam rongga-rongga substruktur fondasi utama gedung, terutama di bawah Ruang Rapat Paripurna, Kantin Pegawai, dan Toilet Lantai Tiga Sayap Barat (yang terkenal angker), untuk menetralisir akumulasi energi negatif birokratis, gelombang frustrasi publik, dan residu rapat alot yang tidak produktif."
+
+Budi membaca ulang ayat itu. Lalu membacanya lagi sambil memijat pelipisnya. Energi negatif birokratis? Gelombang frustrasi publik? Dinetralisir dengan semen bercampur turmalin dan air doa? Ini melampaui batas absurditas yang bisa diproses oleh otaknya yang terbiasa dengan logika sebab-akibat yang jelas dan terukur dalam formulir. Apakah ini alasan sebenarnya di balik pesanan 17,8 ton semen itu? Bukan untuk patung abstrak, bukan untuk korupsi terselubung, tapi untuk semacam... *spa struktural* berskala industri? Dan bagaimana bisa dia tidak pernah tahu tentang ini? Formulir pengadaannya pasti melewati mejanya! Oh, tunggu... formulir itu menggunakan kode nomenklatur material "Penguat Struktur Non-Visual", sebuah celah brilian dalam sistem klasifikasi yang selama ini dia anggap sebagai kesalahan ketik.
+
+## Pertunjukan Semen Tengah Malam dan Kedamaian Birokratis
+
+Penasaran (dan sedikit ngeri membayangkan apa yang terjadi jika dosisnya salah), Budi memutuskan untuk memverifikasi cerita Mbah Jarwo. Malam itu, alih-alih pulang ke apartemennya yang sunyi dan penuh tumpukan fotokopi peraturan daerah tentang tinggi pagar rumah, dia bersembunyi di balik semak-semak bugenvil di taman belakang Balai Kota, dekat lokasi proyek instalasi seni yang masih berupa gundukan tanah tak berbentuk.
+
+Sekitar pukul satu dini hari, sebuah truk molen besar berwarna abu-abu kusam tanpa logo perusahaan datang merayap masuk ke area parkir belakang dengan senyap, seperti hantu industrial. Beberapa sosok berpakaian gelap—yang samar-samar Budi kenali sebagai petugas keamanan internal yang biasanya tertidur di pos jaga dan beberapa orang dari Bagian Umum yang terkenal gesit kalau urusan lembur rahasia—mulai mengoperasikan selang panjang dari truk molen menuju sebuah lubang yang tersembunyi rapi di bawah pot bunga raksasa dekat fondasi gedung, tepat di bawah area yang Budi perkirakan adalah kantin pegawai.
+
+Adonan semen berwarna abu-abu pekat dengan kilauan aneh (mungkin dari serbuk turmalin?) mengalir deras ke dalam lubang itu. Tidak ada suara bising konstruksi yang normal, hanya desisan hidrolik yang teredam dan gumaman pelan para pekerja yang terdengar seperti mantra. Budi bisa merasakan getaran halus namun konstan di tanah tempatnya bersembunyi, persis seperti yang dikatakan Mbah Jarwo. Proses itu berlangsung hampir satu jam penuh, lalu truk molen pergi secepat dan sesenyap kedatangannya, meninggalkan keheningan malam dan bau semen basah yang anehnya terasa... menenangkan dan sedikit beraroma melati?
+
+Budi kembali ke mejanya keesokan paginya dengan perasaan campur aduk antara ngeri karena potensi penyalahgunaan dana publik untuk hal mistis, bingung karena logika di baliknya, dan entah kenapa, sedikit lebih damai dan optimis tentang prospek revisi tata naskah dinas yang sedang digodok. Dia menatap formulir PBJ/VII/SK-42b/Lampiran-C itu lagi. 17,8 ton semen 'Penetrasi Dalam'. Mungkin, hanya mungkin, Pak Hardiman benar. Mungkin ini memang fondasi tak terlihat yang menopang kewarasan kolektif Balai Kota dari keruntuhan akibat rapat maraton dan keluhan warga yang tak berkesudahan.
+
+Tiba-tiba, Walikota melintas di koridor, bersiul riang sebuah lagu pop lawas sambil memutar-mutar dasi barunya yang berwarna kuning cerah seperti stabilo. Beliau tampak sangat cerah dan bersemangat pagi itu, tidak seperti biasanya yang sering mengeluh soal sakit kepala atau tekanan darah tinggi. "Selamat pagi, Budi!" sapanya riang, menepuk pundak Budi dengan antusiasme yang tidak biasa. "Udara di Balai Kota terasa lebih segar dan positif hari ini, ya? Pasti karena antisipasi instalasi seni baru kita nanti! Sangat menginspirasi! Saya jadi punya banyak ide brilian untuk reformasi birokrasi!"
+
+Budi hanya bisa tersenyum tipis, senyum seseorang yang baru saja menyaksikan pipa ledeng metafisika diperbaiki. Instalasi seni. Ya, tentu saja. Dia mengambil stempel "DISETUJUI", menekannya dengan mantap pada formulir pesanan semen (yang berkode 'Penguat Struktur Non-Visual'), lalu mulai mengisik formulir berikutnya dengan energi baru. Ada sistem pengarsipan digital baru yang harus segera diimplementasikan, dan entah kenapa, hari ini dia merasa sangat termotivasi dan yakin bisa menyelesaikannya sebelum makan siang. Getaran skeptisisme publik dan energi negatif birokratis sepertinya sudah berhasil dinetralisir oleh adonan semen ajaib itu. Setidaknya untuk sementara waktu, sampai siklus lima tahunan berikutnya tiba.
+
+---
+**Illustration:** "A comically serious-looking bureaucrat (Budi) with thick glasses stamps a large, important-looking form with 'APPROVED' while glancing nervously over his shoulder towards a dimly lit city hall corridor. In the background, the flamboyant Mayor in a blindingly yellow tie whistles cheerfully, oblivious. Nearby, a wizened old janitor (Mbah Jarwo) leans on his broom, giving a subtle, knowing wink towards a barely visible crack in the floor from which a faint, calming grey mist (implied cement fumes) seems to rise. The scene is rendered in a slightly surreal, bureaucratic-absurdist style."

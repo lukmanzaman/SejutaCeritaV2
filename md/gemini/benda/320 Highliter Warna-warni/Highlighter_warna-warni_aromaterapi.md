@@ -1,0 +1,42 @@
+# Memoar Fluoresen Beraroma Lavender
+
+## Bab Satu: Di Mana Ketenangan Bertemu Neon
+
+Bagi Barnabas Wijaya, akuntan junior di firma terhormat (atau setidaknya, firma yang gedungnya cukup tinggi untuk dianggap terhormat) "Cermat & Cermat Sekali Lagi", hidup adalah tentang keseimbangan. Keseimbangan antara debit dan kredit, antara kopi pagi dan teh sore, antara keinginan untuk pulang tepat waktu dan kenyataan pahit lembur. Namun, keseimbangan rapuh ini mulai goyah, seperti menara kartu yang dibangun di atas mesin cuci yang sedang berputar, ketika Dr. Alodia Prameswari, M.Psi., MBA., Cert.Aroma., (gelar terakhir ini masih dalam proses verifikasi keabsahannya oleh asosiasi aromaterapis yang bahkan tidak yakin mereka ada) diangkat menjadi Kepala Divisi Optimalisasi Sumber Daya Manusia dan Sinergi Lingkungan Kerja.
+
+Dr. Alodia, seorang wanita dengan antusiasme yang hanya bisa disaingi oleh volume suaranya saat menjelaskan konsep "Feng Shui Kubikel", memperkenalkan sebuah inisiatif baru yang revolusioner, atau setidaknya, sangat merepotkan: Sistem Manajemen Emosi Berbasis Warna dan Aroma, disingkat SMEBWDA (sebuah akronim yang sengaja dibuat sulit diucapkan agar terdengar lebih penting).
+
+Intinya sederhana, atau begitulah menurut presentasi PowerPoint Dr. Alodia yang menampilkan lebih banyak gradasi warna daripada pelangi setelah hujan asam. Setiap dokumen kini harus diberi penanda (highlighter) sesuai dengan "muatan emosional" yang terkandung di dalamnya. Kuning cerah untuk optimisme dan kabar baik (seperti bonus tahunan, yang terakhir terlihat lima tahun lalu). Oranye untuk urgensi moderat ("Tolong selesaikan sebelum makan siang, tapi kalau tidak juga tidak apa-apa, mungkin"). Merah muda menyala (disebut "Magenta Motivasi") untuk tugas super penting yang membutuhkan semangat membara. Biru tenang untuk data faktual dan laporan tanpa emosi (sebagian besar pekerjaan Barnabas). Dan Hijau dedaunan untuk proyek jangka panjang dan berkelanjutan (yang biasanya berakhir terlupakan di folder "Nanti Saja").
+
+Tidak cukup sampai di situ. Setiap zona di kantor kini memiliki diffuser aromaterapi yang diatur secara terpusat, memompa aroma spesifik untuk "mengkalibrasi suasana hati kolektif". Area umum beraroma Lavender untuk "ketenangan proaktif". Ruang rapat disemprot Peppermint untuk "fokus laser" (efek samping: beberapa rekan kerja mulai mengira mereka adalah permen). Dan area dekat mesin kopi diberi aroma Lemon untuk "ledakan energi pagi" (yang ironisnya membuat orang semakin sering ke mesin kopi, bukan untuk bekerja).
+
+## Bab Dua: Kekacauan Kromo-Olfaktori
+
+Masalah dimulai ketika Barnabas, dalam kepanikan deadline, secara tidak sengaja menandai laporan audit yang berisi berita buruk tentang potensi kebangkrutan klien dengan highlighter Magenta Motivasi. Klien tersebut, alih-alih khawatir, malah mengirim email balasan yang isinya penuh emoji api dan kalimat "AYO KITA BANGKIT BERSAMA!!!". Rupanya, warna pink menyala itu lebih persuasif daripada angka-angka suram di laporan.
+
+Di sisi lain kantor, terjadi insiden kecil namun signifikan ketika rapat pemutusan hubungan kerja (yang seharusnya ditandai dengan suasana biru tenang dan mungkin sedikit aroma Cendana untuk "kontemplasi bijak") malah berlangsung di ruangan yang diffuser-nya macet dan terus-menerus menyemburkan aroma Lemon. Hasilnya, sesi yang seharusnya muram berubah menjadi ajang saling menyemangati yang aneh, diakhiri dengan karyawan yang dipecat menepuk-nepuk bahu manajernya sambil berkata, "Jangan khawatir, Pak! Bapak pasti bisa lebih baik lagi! Semangat!"
+
+Barnabas mulai memperhatikan efek samping yang lebih aneh. Wati dari divisi sebelah mengeluh sakit kepala "berwarna hijau neon dengan aksen oranye". Pak Suryo, yang duduk di dekat diffuser Lavender, mulai berbicara dengan sangat lambat dan puitis, seringkali berhenti di tengah kalimat untuk merenungkan "keindahan fana dari angka nol".
+
+Ketakutan terbesar Barnabas adalah "Audit Sensorik" mingguan yang diadakan Dr. Alodia. Dengan membawa clipboard dan alat pengukur intensitas aroma (yang mencurigakan mirip pengering rambut), Dr. Alodia akan berkeliling, memeriksa kesesuaian warna highlighter pada dokumen terbaru dengan aroma yang sedang beredar di kubikel tersebut. "Barnabas," tegur Dr. Alodia suatu hari, alisnya terangkat setinggi gedung kantor mereka, "Saya mendeteksi jejak Magenta Motivasi pada laporan rekonsiliasi bank Anda, namun atmosfer kubikel Anda lebih condong ke Biru Tenang. Ini adalah disonansi kromo-olfaktori yang serius! Bisa mengganggu aliran energi positif perusahaan!"
+
+Barnabas hanya bisa bergumam permintaan maaf, diam-diam menyembunyikan fakta bahwa highlighter Biru Tenang-nya sudah habis dan dia terpaksa menggunakan spidol biru biasa milik anaknya, yang aromanya lebih mirip permen karet daripada ketenangan faktual.
+
+## Bab Tiga: Konspirasi Minyak Esensial dan Ujung Pulpen yang Tumpul
+
+Puncak kegilaan terjadi saat Barnabas menemukan memo internal yang salah kirim. Memo tersebut, ditandai dengan warna Hijau Jangka Panjang (namun ironisnya berisi rencana jangka pendek yang sangat licik), mengungkapkan bahwa seluruh sistem SMEBWDA adalah bagian dari studi kelayakan pasar yang didanai oleh konglomerat raksasa "Stabilia Alat Tulis & Aroma Nusantara" (SATAN). Mereka ingin membuktikan bahwa kombinasi spesifik highlighter dan aromaterapi dapat meningkatkan produktivitas sebesar 0,05%, angka yang cukup untuk memenangkan tender pengadaan alat tulis dan diffuser untuk seluruh kementerian di negeri ini.
+
+Dr. Alodia Prameswari ternyata bukan doktor psikologi, melainkan mantan manajer pemasaran divisi pengharum ruangan mobil di SATAN. Gelar Cert.Aroma.-nya didapat dari kursus online kilat selama tiga jam (termasuk jeda makan siang).
+
+Saat Barnabas sedang merenungkan absurditas ini, pintu kantor terbuka dan masuklah petugas kebersihan, Pak Bejo, yang selama ini dikenal pendiam dan hanya berkomunikasi melalui anggukan dan sapuan pelnya. "Jangan khawatir, Mas Barnabas," kata Pak Bejo dengan suara yang jernih dan tegas, sama sekali tidak seperti gumaman yang biasa didengar Barnabas. Pak Bejo membuka kancing seragamnya, memperlihatkan mikrofon kecil tersembunyi. "Semua data tentang disonansi kromo-olfaktori ini sudah saya rekam. Serikat pekerja akan senang mendengarnya."
+
+Ternyata, Pak Bejo adalah investigator rahasia dari serikat pekerja nasional, yang menyamar untuk mengungkap praktik manajemen yang tidak manusiawi (atau setidaknya, sangat aneh).
+
+## Bab Empat: Kembali ke Hitam Putih (Dengan Sedikit Warna dan Aroma)
+
+Eksperimen SATAN gagal total. Data yang dikumpulkan Pak Bejo menunjukkan bahwa produktivitas di "Cermat & Cermat Sekali Lagi" justru menurun drastis akibat kebingungan warna, sakit kepala beraroma, dan karyawan yang terlalu tenang untuk bekerja atau terlalu termotivasi untuk melakukan hal yang benar. Dr. Alodia dipindahkan kembali ke divisi pengharum mobil (kali ini untuk varian truk gandeng), dan kantor kembali ke era hitam putih yang membosankan namun dapat diprediksi.
+
+Diffuser dicabut, tumpukan highlighter warna-warni disumbangkan ke panti asuhan (yang kemudian melaporkan peningkatan kreativitas anak-anak sebesar 200%, sebuah ironi yang luput dari perhatian semua orang di "Cermat & Cermat Sekali Lagi"). Barnabas kembali ke rutinitasnya, menatap angka-angka dalam ketenangan monokromatik. Namun, jauh di dalam laci mejanya, terselip sebuah highlighter Magenta Motivasi dan botol kecil minyak esensial Lavender. Bukan untuk pekerjaan, tentu saja. Hanya untuk jaga-jaga, kalau-kalau hidup terasa terlalu seimbang. Karena sedikit kekacauan berwarna dan beraroma, kadang-kadang, adalah bumbu yang diperlukan dalam sup kehidupan akuntansi yang hambar.
+
+---
+**Illustration:** "A panicked office worker, Barnabas, sitting at his desk surrounded by teetering stacks of documents marked with chaotic, clashing highlighter colors (neon pink on a gloomy report, calming blue on an urgent memo). Steam faintly rises from multiple aromatherapy diffusers emitting different colored mists (lavender purple, peppermint green, lemon yellow). In the background, a stern-looking woman in a power suit, Dr. Alodia, inspects a highlighter mark on a paper with a ridiculously large magnifying glass, while a janitor, Pak Bejo, nonchalantly mops the floor nearby, secretly speaking into a hidden microphone on his uniform. The overall style should be quirky, slightly exaggerated, and reminiscent of bureaucratic absurdity."

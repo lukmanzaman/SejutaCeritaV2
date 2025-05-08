@@ -1,0 +1,42 @@
+# Masalah Lima Lengan di Kediaman Kuno
+
+## Sebuah Kastil, Beberapa Keluhan, dan Makhluk Laut yang Kurang Ajar
+
+Kastil Grumblesnark bukanlah tempat yang Anda kunjungi untuk menikmati pemandangan laut yang indah. Oh, lautnya memang ada, tepat di bawah tebing tempat kastil itu bertengger dengan gaya yang lebih mirip keledai mabuk daripada benteng pertahanan. Masalahnya, laut di bagian ini terkenal pelit pemandangan dan murah hati dalam hal angin dingin serta aroma amis yang menusuk. Kastil itu sendiri adalah tumpukan batu tua yang tampaknya dirancang oleh seseorang yang sangat membenci garis lurus dan konsep atap kedap air. Pemiliknya saat ini, Baron Augustus Von Grumblesnark, adalah pria yang mewarisi kastil, nama keluarga yang kurang beruntung, dan kecenderungan untuk mengembangkan obsesi yang sangat spesifik dan merepotkan. Obsesi terbarunya: bintang laut.
+
+Bukan sekadar ketertarikan akademis yang sehat. Baron yakin bintang laut, makhluk-makhluk kecil lengket yang tampaknya tidak punya agenda selain menempel di batu, sedang merencanakan sesuatu. "Perhatikan lengan-lengan itu, Barty!" serunya pada suatu Selasa pagi yang lembap, menunjuk dengan sendok selainya ke arah makhluk laut berwarna jingga pucat yang entah bagaimana berakhir di dalam toples gulanya. "Lima lengan! Struktur radial! Ini jelas sebuah pernyataan. Mungkin semacam kode."
+
+Bartholomew "Barty" Higgins, yang jabatannya secara samar-samar mencakup kepala pelayan, tukang kebun, pembasmi jamur, dan penafsir omong kosong Baron, hanya menghela napas. "Mungkin dia hanya tersesat, Tuan," kata Barty, memikirkan kemungkinan pipa ledeng bocor lagi. Pipa-pipa di Kastil Grumblesnark memiliki integritas struktural seperti puding yang ditinggal di bawah terik matahari. "Atau mungkin burung camar iseng."
+
+"Burung camar!" Baron mendengus. "Terlalu jelas, Barty. Ini lebih dalam. Ini melibatkan... simetri kosmik! Dan mungkin, hanya mungkin, solusi untuk masalah kelembapan di dinding perpustakaan barat."
+
+## Kedatangan Seorang Ilmuwan dan Eskalasi Keanehan Akuatik
+
+Untuk membuktikan teorinya (atau setidaknya mendapatkan seseorang yang bisa diajak bicara tentang bintang laut tanpa mata mereka berkaca-kaca), Baron Von Grumblesnark telah mengundang Dr. Penelope Pincer, seorang ahli biologi kelautan dengan reputasi cemerlang dan kesabaran yang kini sedang diuji hingga batasnya. Dr. Pincer tiba dengan semangat ilmiah, membayangkan penelitian terobosan tentang ekosistem laut lokal. Apa yang dia dapatkan adalah tur kastil yang dipandu oleh seorang Baron yang mengoceh tentang "konspirasi echinodermata" dan seorang kepala pelayan yang diam-diam menyelipkan catatan bertuliskan "LARI SELAGI BISA" ke dalam tasnya.
+
+Masalah bintang laut memburuk. Mereka tidak lagi hanya muncul di tempat-tempat yang *mungkin* dijelaskan oleh pipa bocor atau burung camar yang sangat berdedikasi. Seekor bintang laut ungu kusam ditemukan meringkuk di dalam helm ksatria abad pertengahan. Satu lagi muncul di atas lampu gantung ruang dansa, berayun pelan seolah sedang mempertimbangkan pilihan karirnya. Puncaknya adalah ketika Barty menemukan satu spesimen yang sangat besar dan tampak kesal sedang duduk di kursi favorit Baron, seolah-olah baru saja selesai membaca koran pagi.
+
+"Ini pasti ulah keluarga Snodgrass!" raung Baron pada suatu malam, setelah nyaris menginjak bintang laut yang bersembunyi di bawah permadani. Keluarga Snodgrass adalah tetangga jauh yang terkenal dengan lelucon praktis mereka yang melibatkan makanan laut dan ketidaksukaan turun-temurun terhadap keluarga Von Grumblesnark. "Mereka selalu iri dengan... dengan..." Baron berhenti, tidak yakin apa sebenarnya yang bisa membuat iri dari Kastil Grumblesnark. "...koleksi penindih kertas antik saya!"
+
+Dr. Pincer mencoba menerapkan metode ilmiah. Dia memasang kamera mini (yang langsung berembun). Dia mengambil sampel air dari setiap keran (rasanya semua seperti kesedihan encer). Dia bahkan mencoba mewawancarai bintang laut, sebuah proses yang sebagian besar melibatkan tatapan kosong dari kedua belah pihak. Satu-satunya pola yang dia temukan adalah bahwa semua bintang laut yang muncul di dalam kastil memiliki warna ungu kusam yang aneh, warna yang sama persis dengan sulaman naga yang sangat buruk di permadani dinding ruang makan. Ini adalah detail yang tampaknya tidak penting, seperti remah roti di tengah badai, tapi Dr. Pincer mencatatnya di buku catatannya yang semakin basah.
+
+## Eksperimen Agung dan Kebenaran yang Lengket
+
+Baron Von Grumblesnark memutuskan bahwa pendekatan pasif tidak cukup. Dia perlu berkomunikasi. "Kita akan membangun Mesin Resonansi Interspesies Radial!" umumkannya dengan penuh semangat. Mesin ini, yang dirakit Barty dengan enggan dari bagian-bagian sepeda tua, beberapa rak pemanggang roti, dan organ pipa yang sudah tidak berfungsi, tampak lebih mungkin menyebabkan korsleting daripada percakapan antarspesies.
+
+Puncaknya adalah "Eksperimen Agung". Baron, mengenakan jubah beludru dan topi koki (karena alasan yang hanya dia yang tahu), berdiri di depan mesinnya yang berderak. Dr. Pincer berdiri di sampingnya, memegang alat pemadam api kecil dengan ekspresi pasrah. Barty berada di sudut, tampaknya sedang menghitung retakan di langit-langit. Baron memutar engkol. Mesin itu mengeluarkan suara dengungan rendah, lalu batuk, lalu mengeluarkan percikan api biru. Lampu-lampu berkedip. Di suatu tempat di Menara Barat, terdengar suara dentuman keras diikuti semburan air.
+
+"Eureka!" teriak Baron, meskipun tidak ada yang terjadi selain potensi kebakaran listrik dan banjir lokal.
+
+Barty, bagaimanapun, bergegas menuju Menara Barat. Suara air deras itu tidak normal, bahkan untuk standar Grumblesnark. Dr. Pincer dan Baron mengikuti. Di sana, di dasar menara, sebuah pipa besar yang selalu tampak sedikit basah kini telah pecah total. Air menyembur keluar, dan bersamanya... puluhan, mungkin ratusan, bintang laut berwarna ungu kusam yang tampak sangat tidak senang.
+
+Di tengah kekacauan, sebuah buku catatan tua yang terikat kulit terlepas dari dinding yang basah kuyup. Dr. Pincer memungutnya. Itu adalah jurnal arsitek asli kastil, seorang pria bernama Ebenezer Squiggleworth, yang ternyata memiliki obsesi bintang laut yang menyaingi Baron saat ini. Halaman-halaman yang lapuk mengungkapkan kebenaran yang absurd: Squiggleworth telah mencampur mortar fondasi kastil dengan fosil bintang laut yang dihancurkan, percaya bahwa "ketahanan simetri radial primordial" akan membuat bangunan itu tahan gempa dan, entah bagaimana, meningkatkan moral penghuninya. Dia tidak memperhitungkan bahwa kombinasi aneh dari pasang surut, getaran dari permainan akordeon Baron yang mengerikan setiap Jumat malam, dan pipa bocor yang strategis di Menara Barat akan menciptakan semacam... portal kelembapan kuantum, menarik bintang laut ungu kusam (spesies yang kebetulan mendominasi area laut tempat fosil asli ditemukan) langsung melalui sistem perpipaan kastil.
+
+## Resolusi Basah dan Pertanyaan Tak Terjawab
+
+Banjir bintang laut akhirnya berhasil diatasi (Barty menggunakan lobak pusaka keluarga yang sangat besar untuk menyumbat pipa yang pecah – sebuah solusi sementara yang anehnya berhasil). Baron Von Grumblesnark, alih-alih merasa malu, menyatakan Eksperimen Agung sebagai "keberhasilan yang memenuhi syarat", mengklaim dia telah "membuka dialog" dengan penghuni laut kastil. Dr. Pincer diam-diam mengemasi tasnya, bergumam tentang perlunya liburan panjang di tempat yang sangat, sangat kering, mungkin gurun.
+
+Kastil Grumblesnark kembali ke keadaan normalnya yang agak lembap dan sedikit aneh. Bintang laut ungu kusam masih sesekali muncul di tempat yang tidak terduga, tetapi sekarang dianggap lebih sebagai gangguan domestik daripada pertanda kosmik. Barty hanya menambahkan "pemeriksaan bintang laut rutin" ke dalam daftar tugasnya yang sudah panjang. Apakah masalah mendasar dari fondasi kastil yang dicampur bintang laut teratasi? Tentu saja tidak. Tapi setidaknya, untuk saat ini, tidak ada lagi bintang laut di dalam toples gula. Dan bagi penghuni Kastil Grumblesnark, itu sudah cukup.
+
+---
+**Illustration:** "An eccentric Baron in a velvet robe and chef's hat, standing proudly beside a bizarre Rube Goldberg-like machine made of bicycle parts and toast racks that is sparking erratically. Beside him, a weary scientist holds a small fire extinguisher. In the background, a butler is calmly sweeping up a pile of disgruntled-looking purple starfish near a gushing, broken pipe inside a damp, ancient castle tower."

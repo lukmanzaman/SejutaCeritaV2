@@ -1,0 +1,48 @@
+# Misteri Monotonik Muka Manusia
+
+## Angka Aneh dan Alis yang Berkedut
+
+Barnaby Buttercup adalah pria yang hidup berdasarkan dua prinsip fundamental yang, sejujurnya, tidak terlalu fundamental bagi orang lain: pertama, angka 42½ adalah kunci kosmik untuk segala hal yang baik dan menguntungkan; kedua, setiap kedutan otot di wajah manusia adalah jendela transparan menuju jiwa mereka, atau setidaknya, pertanda cuaca esok hari. Mengapa 42½? Karena 42, seperti yang semua orang tahu dari berbagai sumber obskur yang Barnaby kumpulkan, adalah Jawaban Atas Pertanyaan Utama tentang Kehidupan, Alam Semesta, dan Segalanya, tetapi Barnaby merasa perlu menambahkan setengah poin untuk orisinalitas dan, terus terang, karena angka 43 terasa terlalu ganjil.
+
+Kemampuan membaca ekspresi wajahnya, menurut klaimnya sendiri yang belum terverifikasi secara ilmiah, setara dengan superkomputer yang didedikasikan untuk menganalisis mengapa seseorang mengerutkan hidung saat melihat brokoli rebus. Dia bisa membedakan antara "senyum tulus", "senyum karena atasanmu menyuruhmu tersenyum", dan "senyum karena kamu baru saja mengingat di mana kamu meninggalkan kunci mobilmu tiga hari yang lalu". Keyakinan ini bermula ketika seorang kasir minimarket dengan ekspresi bosan yang legendaris memberinya kembalian sambil sedikit mengangkat sudut bibirnya. Barnaby, yakin ini adalah pertanda kosmik, segera membeli lotre dan memenangkan hadiah hiburan: sebuah penghapus berbentuk alpukat yang agak penyok. "Lihat?" katanya pada dirinya sendiri, mengabaikan fakta bahwa dia menghabiskan lebih banyak uang untuk tiket lotre daripada harga penghapus itu. "Ilmuku bekerja!"
+
+Sayangnya, "ilmu" Barnaby tidak begitu dihargai di tempat kerja sebelumnya. Dia adalah seorang pencicip rasa profesional di "Nutty Notions", sebuah perusahaan yang berdedikasi untuk menciptakan varian selai kacang yang semakin aneh. Karirnya berakhir mendadak ketika dia bersikeras bahwa rasa "Klasik Lembut" sebenarnya memiliki *subtle hint* konspirasi global yang disamarkan dengan terlalu banyak garam, dan bahwa kedutan mata kiri CEO Reginald Splinter (yang wajahnya permanen seperti baru menelan lemon utuh) jelas menandakan kejatuhan pasar selai kacang dalam waktu dekat. Reginald, yang kedutan matanya sebenarnya karena kurang tidur akibat mencoba memahami laporan penjualan Barnaby yang ditulis dalam bentuk puisi haiku, memutuskan bahwa Barnaby lebih cocok mengejar karir di bidang lain. Bidang apa saja, asal jauh dari selai kacang.
+
+## Perburuan Pekerjaan Berdasarkan Numerologi Wajah
+
+Menganggur, Barnaby memutuskan untuk menerapkan "Metode Ilmiah Buttercup" dalam mencari pekerjaan baru. Langkah pertama: hanya melamar ke perusahaan yang berlokasi di gedung dengan nomor yang secara matematis berhubungan dengan 42½. Ini terbukti lebih sulit dari yang dibayangkan, karena sebagian besar arsitek tampaknya memiliki selera humor yang buruk dan lebih suka angka bulat membosankan seperti 10 atau 25. Setelah kompromi yang melibatkan rata-rata, akar kuadrat, dan sedikit pemaksaan interpretasi, dia menemukan satu kandidat: "Solusi Sinkronisasi Stapler Global", sebuah entitas korporat megah yang bertempat di gedung nomor 85. "Aha!" seru Barnaby. "85 adalah DUA KALI LIPAT dari 42½! Ini pertanda ganda! Keberuntungan ganda! Mungkin aku akan dapat dua pekerjaan!"
+
+Langkah kedua: Menganalisis ekspresi wajah pewawancara untuk menentukan apakah pekerjaan itu "ditakdirkan" untuknya. Dia mempersiapkan diri dengan menatap intens kucing oranye gemuk milik tetangganya selama berjam-jam, mencoba menguraikan makna di balik tatapan kosong dan dengkuran kerasnya. Dia menyimpulkan bahwa kucing itu sedang merenungkan sifat dualitas eksistensi, meskipun kemungkinan besar kucing itu hanya memikirkan kapan waktu makan berikutnya.
+
+Wawancara dijadwalkan pukul 14:30 (angka 30 adalah sekitar 42½ dikurangi 12½, "angka penyesuaian kosmik," gumam Barnaby). Dia tiba tepat waktu, membawa tas kerja berisi salinan CV-nya, sebatang cokelat untuk energi (dan jika pewawancaranya tampak murung), dan tentu saja, penghapus alpukat keberuntungannya.
+
+## Pertarungan Ekspresi Melawan Agnes Periwinkle
+
+Agnes Periwinkle, Kepala Departemen Penilaian Potensi Sumber Daya Manusia (atau semacamnya, Barnaby tidak terlalu memperhatikan gelarnya), adalah tantangan terbesar bagi sistem Barnaby. Wajahnya adalah mahakarya ketiadaan ekspresi. Seperti kanvas kosong yang baru saja dicat putih, lalu dilapisi lagi dengan cat putih untuk memastikan tidak ada sedikit pun warna yang tersisa. Matanya menatap lurus, bibirnya membentuk garis horizontal sempurna, dan alisnya tampak terpaku di tempatnya oleh semacam kekuatan gravitasi pribadi.
+
+Barnaby merasa panik. Teorinya runtuh. Bagaimana dia bisa membaca tanda-tanda kosmik jika tidak ada tanda sama sekali? Dia mencoba taktik pertama: lelucon. "Kenapa stapler menyeberang jalan?" tanyanya dengan senyum lebar yang dia harap menular. Agnes hanya berkedip pelan, satu kali. "Saya tidak tahu, Tuan Buttercup. Kenapa?" jawabnya dengan nada datar yang bisa digunakan untuk meratakan adonan kue. Barnaby kehilangan momentum. "Eh... karena... dia ingin menyatukan kedua sisi?" jawabnya lemah. Keheningan menyelimuti ruangan, hanya terganggu oleh detak jam dinding yang sepertinya mengejek ketidakmampuan Barnaby. Jam menunjukkan 14:42. "Aha! 42!" pikir Barnaby, merasa sedikit lebih baik.
+
+Dia mencoba taktik kedua: suara aneh. Dia meniru suara lumba-lumba yang sedang gembira, lengkap dengan gerakan tangan menggapai-gapai. Alis Agnes terangkat sepersekian milimeter, mungkin seperlima puluh dari 42½ milimeter. "Apakah Anda baik-baik saja, Tuan Buttercup?" tanya Agnes, masih tanpa nada. Barnaby, salah mengartikan gerakan alis mikro itu sebagai "minat mendalam pada cetacea", menjawab, "Sangat baik! Saya hanya mengekspresikan antusiasme saya terhadap potensi sinergi di perusahaan ini!"
+
+Dalam keputusasaan, sambil mencoba menjelaskan pengalamannya di Nutty Notions (dia melewatkan bagian tentang konspirasi global dan puisi haiku), Barnaby secara tidak sengaja menyenggol gelas air di meja, menumpahkannya ke tumpukan dokumen Agnes. Dia membeku, menunggu ledakan amarah, atau setidaknya sedikit kerutan di dahi. Tidak ada. Agnes hanya mengambil tisu dari kotak di mejanya dengan gerakan robotik yang tenang dan mulai mengeringkan dokumen. Pupil matanya sedikit melebar. "Rasa takjub akan spontanitasku!" simpul Barnaby dalam hati, benar-benar salah.
+
+## Pengungkapan yang Mengejutkan (dan Sedikit Memalukan)
+
+Setelah keheningan yang terasa seperti berlangsung selama 42½ menit (sebenarnya hanya 30 detik), Agnes Periwinkle akhirnya berbicara, dan nadanya, untuk pertama kalinya, memiliki sedikit... sesuatu. Bukan emosi, tapi mungkin semacam tujuan.
+
+"Tuan Buttercup," katanya, menatap lurus ke mata Barnaby. "Perusahaan kami, Solusi Sinkronisasi Stapler Global, sedang mencari individu dengan kemampuan observasi yang luar biasa. Posisi yang Anda lamar, 'Analis Mikro-Ekspresi Klien Senior', membutuhkan seseorang yang dapat mendeteksi perubahan emosi sekecil apa pun pada klien kami selama negosiasi stapler berisiko tinggi."
+
+Barnaby menganga. Analis Mikro-Ekspresi? Itu... persis seperti yang dia *pikir* dia lakukan!
+
+Agnes melanjutkan, "Wawancara ini dirancang untuk menguji kemampuan tersebut. Lelucon Anda, imitasi suara mamalia laut, dan insiden hidrasi dokumen saya barusan... semuanya adalah bagian dari tes untuk melihat bagaimana Anda bereaksi dan, yang lebih penting, bagaimana Anda membaca *saya*." Ekspresi datarnya, ternyata, adalah *tes* pamungkas. Dan angka 42½? "Angka hanyalah angka, Tuan Buttercup," kata Agnes datar. "Tidak relevan dengan kemampuan sinkronisasi stapler."
+
+Barnaby merasa dunianya runtuh, lalu dengan cepat membangun dirinya kembali dengan logika yang baru dan sama-sama tidak masuk akal. Dia telah gagal total dalam tes membaca ekspresi. Dia salah mengartikan setiap sinyal (atau ketiadaan sinyal). Dia sama sekali tidak kompeten untuk posisi itu.
+
+"Menarik," kata Agnes, kembali ke ketiadaan ekspresinya. "Meskipun kemampuan analisis mikro-ekspresi Anda, terus terang, memerlukan pengembangan... signifikan," jeda sejenak, "kami terkesan dengan... kegigihan Anda. Dan kepercayaan diri Anda yang... unik. Kami memiliki posisi lain yang mungkin cocok."
+
+Barnaby diterima bekerja. Bukan sebagai Analis Mikro-Ekspresi Klien Senior, tentu saja. Dia ditempatkan di posisi yang baru dibuat khusus untuknya: "Asisten Junior Divisi Pengarsipan Dokumen dengan Tingkat Urgensi Ambigu". Pekerjaannya sebagian besar melibatkan memindahkan tumpukan kertas dari satu lemari ke lemari lain dan memastikan tidak ada yang tumpah di atasnya.
+
+Saat meninggalkan gedung nomor 85, Barnaby tersenyum. Angka 42½ mungkin tidak membawanya ke posisi analis, tapi membawanya ke pekerjaan. Dan ekspresi datar Agnes? Dia sekarang yakin itu berarti "potensi tersembunyi yang sangat, sangat, sangat membingungkan tapi mungkin menguntungkan dalam jangka panjang". Ilmu pengetahuan memang bergerak dengan cara yang misterius. Terutama jika ilmu itu dibuat-buat oleh dirimu sendiri.
+
+---
+**Illustration:** "A man (Barnaby Buttercup) with wide, slightly crazed eyes and wearing a mismatched suit, nervously interviewing with a woman (Agnes Periwinkle) who has an unnervingly blank, almost mannequin-like facial expression. Barnaby is accidentally spilling water from a glass onto her perfectly neat stack of papers, while holding a small, avocado-shaped eraser in his other hand. The office setting is sterile and grey, with a clock on the wall showing exactly 2:42 and a half. A fat orange cat peeks from under the desk, looking utterly bored."

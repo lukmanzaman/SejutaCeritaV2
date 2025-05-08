@@ -1,0 +1,46 @@
+# Energi Visual yang Sungguh Merepotkan
+
+## Fenomena Ganjil di Lower Piddleworth
+
+Lower Piddleworth adalah jenis kota yang akan Anda lewati dalam perjalanan ke tempat yang lebih menarik, seandainya saja jalan utamanya tidak secara misterius dirancang untuk menjebak pengendara dalam putaran searah jarum jam yang tak berujung di sekitar alun-alun kota yang menampilkan patung perunggu sosok yang dilupakan sejarah, yang kini lebih dikenal sebagai "Tempat Burung Camar Berkumpul". Namun, bukan tata ruang kota yang membingungkan atau sejarahnya yang biasa-biasa saja yang membuat Lower Piddleworth layak disebut – meskipun hanya dalam bisik-bisik penuh kebingungan – melainkan fenomena visual yang melanda warganya: Bar Stamina.
+
+Ini semua dimulai setelah program kesehatan wajib dari Dewan Kota, yang melibatkan distribusi suplemen harian bernama "Vita-Vigor: Ledakan Zat Besi untuk Warga!". Tujuannya mulia, yaitu memerangi epidemi kelesuan yang tampaknya mencengkeram kota seperti kabut basah di hari Selasa. Efek sampingnya, bagaimanapun, agak kurang mulia dan jauh lebih... terlihat. Di atas kepala setiap penduduk, melayanglah sebuah bar hijau berpendar, mirip dengan yang biasa ditemukan dalam permainan video arkade tahun 80-an yang kurang populer, yang menunjukkan tingkat "stamina" mereka secara real-time. Atau setidaknya, itulah teorinya.
+
+Bagi Arthur Pumble, seorang akuntan yang hidupnya tampaknya didedikasikan untuk seni memindahkan angka dari satu kolom ke kolom lain tanpa menimbulkan kegembiraan yang tidak semestinya, bar stamina adalah sumber penderitaan konstan. Barnya, tidak seperti optimismenya yang sudah lama padam, jarang sekali terisi lebih dari seperempat. Bar itu melayang di atas kepalanya seperti pengingat hijau neon yang memalukan akan kondisinya yang terus-menerus hampir kehabisan tenaga, bahkan setelah delapan jam tidur yang, sejujurnya, lebih terasa seperti latihan koma ringan.
+
+Sebaliknya, tetangganya, Nyonya Higgins, seorang wanita yang aktivitas utamanya tampaknya melibatkan pengamatan dunia dari balik tirai jendelanya dan mengonsumsi bayam kalengan dalam jumlah yang mengkhawatirkan, memiliki bar stamina yang hampir selalu penuh. Barnya bersinar dengan vitalitas hijau yang cerah, sebuah mercusuar energi yang membingungkan di tengah lautan kebosanan Lower Piddleworth. Arthur curiga ini ada hubungannya dengan merek bayam spesifik yang disukainya: "Popeye's Power Pellets - Kini dengan Ekstra Ferrous Oksida!". Brosurnya mengklaim itu "hampir seperti zat besi murni!".
+
+## Manuver Veridian Menjelang Evaluasi
+
+Masalah bar stamina Arthur menjadi sangat mendesak karena evaluasi kinerjanya yang akan datang dengan Tuan Sternhammer. Tuan Sternhammer adalah tipe manajer yang percaya bahwa efisiensi berbanding lurus dengan kekakuan tulang punggung dan volume suara saat menegur bawahan. Lebih penting lagi, Tuan Sternhammer sangat percaya pada validitas Bar Stamina sebagai ukuran produktivitas. Memiliki bar yang hampir kosong di hadapannya sama saja dengan mengakui secara terbuka bahwa Anda lebih memilih tidur siang di bawah meja daripada mengagumi keindahan spreadsheet neraca saldo.
+
+Putus asa, Arthur memulai serangkaian upaya yang semakin absurd untuk meningkatkan barnya. Teori-teori liar beredar di kota. Ada yang bilang menyanyikan lagu kebangsaan sambil berdiri dengan satu kaki membantu. Yang lain bersikeras bahwa hanya memikirkan pikiran-pikiran energik akan berhasil. Arthur mencoba keduanya, yang hanya menghasilkan tatapan aneh dari tukang pos dan bar stamina yang tetap rendah secara menyedihkan.
+
+Dia kemudian beralih ke teori zat besi. Jika Vita-Vigor adalah penyebabnya, dan zat besi adalah kuncinya, mungkin lebih banyak zat besi adalah jawabannya? Dia mulai sarapan dengan sereal yang diperkaya zat besi begitu banyak hingga sendoknya terasa tertarik secara magnetis ke mangkuk. Dia makan siang bayam kalengan (merek Popeye's Power Pellets, tentu saja) sampai giginya terasa seperti dilapisi logam. Puncaknya adalah ketika dia menghabiskan Sabtu sore mencoba memoles pagar besi berkarat di depan rumahnya, dengan harapan samar bahwa kontak fisik dengan oksidasi besi murni entah bagaimana akan mentransfer esensi energetiknya ke barnya. Pagar itu tetap berkarat, dan bar Arthur tetap loyo, meskipun lengannya terasa sangat pegal.
+
+Kunjungan ke Dokter Abernathy, dokter lokal yang praktiknya tampak membeku di suatu tempat sekitar tahun 1953, juga tidak membantu. "Ah, Bar Stamina," gumam Dokter Abernathy, mengetuk-ngetuk barnya sendiri yang berkedip-kedip tidak menentu. "Fenomena yang menarik. Mungkin polaritas zat besi Anda terbalik? Coba tidur dengan kepala menghadap utara magnetis. Atau mungkin selatan? Sejujurnya saya lupa mana yang lebih baik untuk sirkulasi bio-energetik. Atau mungkin Anda hanya perlu lebih banyak... *semangat*?" Saran terakhir ini diberikan dengan kedipan mata yang membuat Arthur bertanya-tanya apakah dokter itu diam-diam menjual tonik plasebo.
+
+Arthur juga memperhatikan keanehan pada bar Tuan Sternhammer sendiri. Barnya sering berkedip dan turun sedikit setiap kali dia mendekati stapler logam besar di mejanya. Sebuah kebetulan? Atau petunjuk penting? Arthur tidak yakin, tapi dia mulai mempertimbangkan untuk membawa magnet tapal kuda besar ke kantor.
+
+## Pertemuan Puncak yang Tidak Terduga
+
+Hari evaluasi tiba seperti awan mendung yang membawa surat tagihan pajak. Arthur masuk ke kantor Tuan Sternhammer, bar staminanya melayang rendah dengan menyedihkan, hampir menyentuh garis rambutnya yang menipis. Tuan Sternhammer duduk tegak, barnya sendiri tampak cukup solid di tiga perempat penuh. Stapler logam terkutuk itu duduk dengan angkuh di sudut mejanya.
+
+"Pumble," Tuan Sternhammer memulai, suaranya memiliki resonansi drum bass. "Laporan kuartalanmu... bisa diterima. Tapi tingkat energimu..." Dia melirik ke atas kepala Arthur dengan cemberut. "Memprihatinkan. Dewan mengharapkan vitalitas, Pumble! Dinamisme! Bukan..." Dia melambai ke arah bar Arthur yang menyedihkan. "...ini."
+
+Saat itulah hal aneh terjadi. Untuk menekankan maksudnya, Tuan Sternhammer menggebrak meja dengan tinjunya. Gebrakan itu cukup keras untuk membuat stapler logam itu melompat sedikit. Ada percikan kecil, bau ozon samar, dan tiba-tiba, Bar Stamina Tuan Sternhammer jatuh. Tidak hanya turun sedikit, tapi langsung anjlok ke zona merah kritis, berkedip-kedip panik seperti lampu neon yang sekarat.
+
+Wajah Tuan Sternhammer memucat. Dia tergagap. Arthur, karena terkejut, hanya berdiri di sana. Tiba-tiba, bar Arthur yang seperempat penuh tampak sangat sehat dibandingkan dengan bencana energi visual bosnya.
+
+Pada saat yang hampir bersamaan, seorang petugas pemeliharaan muncul di pintu, membawa alat pengukur yang aneh. "Permisi, Tuan Sternhammer," katanya riang. "Hanya memeriksa kabel. Ada lonjakan aneh dari medan magnet sisa pabrik kaleng tua di ujung jalan. Sepertinya mengganggu beberapa peralatan elektronik... dan tampaknya juga bereaksi aneh dengan senyawa besi dalam suplemen Vita-Vigor itu. Membuat indikatornya jadi kacau balau, terutama di dekat benda logam besar." Dia menunjuk ke arah stapler yang kini berasap tipis.
+
+## Realitas Absurd yang Baru
+
+Evaluasi berakhir dengan canggung. Tuan Sternhammer, terlalu sibuk mengkhawatirkan barnya yang ambruk dan kemungkinan adanya masalah jantung (padahal hanya stapler korsleting), memberi Arthur ulasan "memuaskan" dan menyuruhnya pergi.
+
+Arthur berjalan keluar, bukan dengan perasaan kemenangan, tapi dengan pemahaman yang membingungkan. Bar Stamina itu omong kosong. Itu tidak mengukur energi atau vitalitas atau bahkan keinginan untuk bangun dari tempat tidur. Itu hanyalah indikator sensitivitas seseorang terhadap medan magnet aneh kota yang berinteraksi dengan suplemen zat besi wajib, yang diperburuk oleh keberadaan logam di dekatnya. Bar Nyonya Higgins yang selalu penuh mungkin karena pipa-pipa besi tua yang melilit rumahnya bertindak sebagai semacam antena penguat. Bar Arthur yang rendah mungkin karena kantornya memiliki pelindung magnetik untuk melindungi komputer kuno mereka. Memoles pagar besi berkarat itu sama sekali tidak berguna, kecuali untuk melatih otot lengannya.
+
+Hidup di Lower Piddleworth tidak menjadi kurang aneh, tetapi setidaknya Arthur sekarang tahu bahwa barnya yang rendah tidak berarti dia adalah seorang pemalas yang tidak berharga. Itu hanya berarti dia tidak terlalu resonan secara magnetis. Dan dalam skala absurditas kosmik, itu terasa seperti sebuah kemenangan kecil. Dia memutuskan untuk berhenti makan bayam kalengan.
+
+---
+**Illustration:** "A slightly bewildered accountant with a very low, flickering green 'stamina bar' hovering over his head, miserably polishing a ridiculously rusty Victorian iron gate with a tiny cloth, while next door, an oblivious old lady with a blindingly full stamina bar peers through her curtains, a half-eaten can of spinach labeled 'Popeye's Power Pellets - Now with Extra Ferrous Oxide!' visible on her windowsill. The setting is a dreary, slightly surreal British town street."

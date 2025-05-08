@@ -1,0 +1,42 @@
+# Tanduk di Antara Tumpukan Kertas
+
+## Perkenalan yang Tidak Perlu pada Rutinitas Pagi
+
+Senin pagi di ruang guru SMA Harapan Bangsa 7 biasanya memiliki aroma khas: campuran kopi basi, kertas HVS murah, dan keputusasaan yang merayap pelan. Pak Budi, guru sejarah yang rambutnya mulai menipis seiring menipisnya anggaran sekolah, menyeret langkah menuju sumber kafein satu-satunya di ruangan itu. Mesin kopi baru sumbangan komite orang tua berdiri angkuh, dilengkapi lebih banyak tombol daripada kokpit pesawat ulang-alik dan manual instruksi setebal kamus dwibahasa yang tak seorang pun pernah baca. Harapannya sederhana: secangkir kopi hitam pekat untuk menumpulkan realitas bahwa ia harus menjelaskan Perang Diponegoro kepada sekumpulan remaja yang perhatiannya lebih mudah tertangkap oleh notifikasi ponsel daripada strategi gerilya Pangeran.
+
+Namun, pagi ini, ada yang berbeda. Bukan hanya aroma kopi yang belum jadi, tapi juga aroma lain yang samar-samar mengingatkan pada kandang sapi yang kurang terawat dan… sedikit ozon? Dan di depan mesin kopi itu berdiri sesosok makhluk yang jelas-jelas tidak tercantum dalam daftar hadir rapat guru terakhir. Tingginya sekitar dua meter lebih sedikit, berotot padat, dan ditutupi bulu cokelat kasar. Kakinya adalah kuku belah yang tampak kikuk di atas lantai linoleum. Dan yang paling mencolok, tentu saja, adalah kepala banteng besar dengan sepasang tanduk melengkung mengancam yang nyaris menyundul lampu neon di langit-langit. Makhluk itu, yang secara teknis bisa disebut Minotaur, sedang menatap mesin kopi dengan ekspresi yang bisa diartikan sebagai kebingungan eksistensial atau sekadar kesulitan memahami ikon "Cappuccino".
+
+Pak Budi berhenti. Otaknya, yang sudah terbiasa memproses absurditas kurikulum baru dan memo tak berujung dari kepala sekolah, butuh beberapa detik untuk mengategorikan pemandangan ini. Teror? Panik? Mungkin sedikit. Tapi setelah dua puluh lima tahun mengajar, ambang batas keterkejutannya sudah setinggi Gunung Krakatau sebelum meletus. Reaksi utamanya adalah kejengkelan ringan. "Permisi," katanya, suaranya serak karena kurang tidur dan terlalu banyak mengoreksi esai, "antreannya di sebelah sini."
+
+Minotaur itu menoleh, mengeluarkan dengusan rendah yang membuat cangkir-cangkir di rak bergetar. Matanya, yang anehnya tampak cerdas di balik tatapan kebinatangan, menyipit.
+
+## Birokrasi Mitologis dan Masalah Logistik
+
+Ternyata, Minotaur itu—yang kemudian diketahui bernama Asterion setelah seseorang menemukan kartu identitas pegawai sementara terselip di bulu lehernya—adalah "personel pendukung baru". Tidak ada yang tahu persis apa tugasnya. Memo dari kepala sekolah hanya menyebutkan tentang "Peningkatan Sinergi Lintas Disiplin melalui Integrasi Sumber Daya Mitologis" dan "Optimalisasi Paradigma Pemikiran Labirin dalam Lingkungan Edukatif". Bu Ratna, guru kimia yang memegang teguh peraturan seolah itu adalah Tabel Periodik Unsur, mencoba meminta Asterion mengisi Formulir Kehadiran Karyawan Baru (Formulir 7-B Revisi 4), tapi Asterion hanya mendengus dan tanpa sengaja menyenggol tumpukan Rencana Pelaksanaan Pembelajaran (RPP) miliknya hingga berhamburan.
+
+Kehadiran Asterion menimbulkan serangkaian masalah logistik yang tidak pernah diantisipasi oleh manual prosedur sekolah. Pertama, dietnya. Ia membawa bekal makan siang dalam kantong goni besar yang berbau mencurigakan. Ketika ia membukanya di dekat kulkas guru, aroma daging mentah (atau sesuatu yang mirip) membuat beberapa guru vegetarian nyaris pingsan. Kedua, ukurannya. Ia kesulitan melewati pintu ruang guru tanpa harus memiringkan kepalanya, dan beberapa kali tanduknya tersangkut di kabel proyektor atau hiasan dinding motivasional ("Gantungkan Cita-citamu Setinggi Langit!"). Ketiga, kebiasaan pribadinya. Ia cenderung mendengkur keras saat sesi "Pengembangan Profesional Berkelanjutan" yang membosankan, dan suara dengkurannya mirip kombinasi mesin pemotong rumput dan badai guntur.
+
+Namun, yang paling aneh adalah bagaimana para guru lain bereaksi. Setelah kejutan awal, mereka memperlakukan Asterion seperti ketidaknyamanan minor lainnya dalam hidup mereka—seperti printer yang macet, AC yang bocor, atau kebijakan baru tentang ukuran margin pada laporan bulanan. Keluhan utama bukanlah tentang keberadaan makhluk mitologis setengah manusia setengah banteng di tengah mereka, melainkan hal-hal sepele: "Asterion pakai gelas saya lagi," atau "Siapa yang mengajari Minotaur itu cara menggunakan mesin fotokopi? Tintanya habis lagi!"
+
+Pak Budi mendapati dirinya lebih sering frustrasi karena Asterion menghabiskan susu terakhir untuk kopinya daripada fakta bahwa ia berbagi ruang dengan makhluk dari legenda Kreta. Ada sesuatu yang sangat melelahkan tentang absurditas birokrasi sekolah sehingga kehadiran Minotaur terasa... biasa saja. Mungkin bahkan sedikit melegakan, sebagai pengalih perhatian dari tumpukan tugas yang sebenarnya.
+
+## Krisis Sistem dan Solusi Tak Terduga
+
+Puncak absurditas terjadi pada hari batas waktu pengiriman nilai semester ke sistem daring baru yang dinamai "SISKO-Nektar EduPrima" (akronim yang tidak ada artinya tapi terdengar canggih). Sistem ini, yang dijanjikan akan merevolusi administrasi sekolah, ternyata lebih merupakan labirin digital yang dirancang oleh seseorang yang jelas membenci guru. Antarmukanya tidak intuitif, sering *error*, dan membutuhkan setidaknya tiga kata sandi berbeda yang harus diganti setiap minggu.
+
+Tepat satu jam sebelum *deadline*, SISKO-Nektar EduPrima memutuskan untuk melakukan *siesta* digital. Sistem *down*. Kepanikan melanda ruang guru lebih cepat daripada gosip tentang hubungan asmara antarstaf. Bu Ratna hampir hiperventilasi sambil membacakan pasal-pasal tentang sanksi keterlambatan pengiriman nilai. Pak Budi merasa tekanan darahnya melonjak ke level yang biasanya hanya dicapai saat rapat evaluasi tahunan.
+
+Di tengah kekacauan itu, Asterion, yang sedang mencoba meraih sekotak biskuit di rak paling atas, tanpa sengaja menyenggol unit *server* utama sekolah yang—demi efisiensi ruang, kata kepala sekolah—ditempatkan di sudut ruang guru, di antara lemari arsip dan tempat sampah daur ulang. Terdengar bunyi *klunk* yang memuakkan, diikuti oleh dengungan keras, lalu hening sejenak.
+
+Dan kemudian, keajaiban terjadi. Layar komputer serentak menyala. SISKO-Nektar EduPrima kembali berfungsi, lima puluh menit sebelum *deadline*. Para guru bersorak lega, segera kembali sibuk mengklik dan mengetik, berlomba dengan waktu. Tidak ada yang memperhatikan Asterion yang berdiri canggung di dekat *server*, memegang biskuit yang agak remuk di tangannya yang besar.
+
+## Epilog di Mesin Kopi
+
+Keesokan harinya, sebuah memo dari kepala sekolah beredar, memuji "ketahanan dan adaptabilitas" staf dalam menghadapi "tantangan teknis minor" dan mengapresiasi "intervensi katalitik tak terduga" yang menyelamatkan situasi. Tidak ada yang menyebut nama Asterion, tapi semua orang tahu siapa yang dimaksud.
+
+Kehidupan di ruang guru kembali normal—atau senormal mungkin jika Anda berbagi ruang dengan Minotaur. Asterion masih di sana, masih sesekali menyebabkan masalah logistik kecil, tapi ia telah menjadi bagian dari lanskap absurditas SMA Harapan Bangsa 7. Ia bahkan terlihat mencoba membantu Bu Ratna menyusun ulang RPP-nya, meskipun jari-jarinya yang tebal lebih sering merobek kertas daripada merapikannya.
+
+Pak Budi akhirnya berhasil membuat kopinya. Mesin baru itu masih membingungkan, tapi setidaknya hari ini ada susu. Saat ia menyesap cangkir pertamanya, ia mendeteksi rasa aneh yang samar. Bukan susu kedelai, bukan juga susu almond. Rasanya agak seperti… jerami? Ia melirik Asterion yang sedang mengunyah sesuatu dengan tenang di sudut ruangan. Pak Budi hanya menghela napas. Dibandingkan mengisi formulir observasi kelas model baru, kopi rasa jerami bukanlah masalah besar. Setidaknya, mesinnya berfungsi. Untuk saat ini.
+
+---
+**Illustration:** "A dimly lit, cluttered school teachers' lounge. In the center, a large, hairy Minotaur with impressive horns is wearing reading glasses and struggling intently to operate a complex, modern espresso machine, spilling coffee grounds everywhere. A weary, middle-aged teacher in a rumpled shirt watches him with resigned exasperation, holding an empty mug."

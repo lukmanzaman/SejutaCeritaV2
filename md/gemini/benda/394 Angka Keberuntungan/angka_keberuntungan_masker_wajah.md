@@ -1,0 +1,42 @@
+# Nasib di Balik Lapisan Ketujuh
+
+## Bab Satu: Di Mana Sebuah Dompet Menghilang dan Angka Tujuh Mengambil Alih
+
+Barnaby Klump adalah seorang pria yang hidupnya diatur dengan presisi matematis yang membingungkan, terutama jika matematika itu melibatkan angka tujuh. Baginya, tujuh bukan sekadar angka prima yang canggung; itu adalah denyut nadi alam semesta, cetak biru keberuntungan, dan alasan mengapa ia selalu memesan kopi dengan *tujuh* butir gula (yang sering kali membuat barista menatapnya seolah ia baru saja meminta susu dari unicorn). Profesinya sebagai akuntan mungkin tampak membosankan, tetapi di balik layar spreadsheet dan laporan pajak, Barnaby adalah seorang mistikus numerologi gadungan yang berdedikasi penuh pada kultus angka tujuh pribadinya.
+
+Masalah dimulai pada suatu Selasa pagi yang secara signifikan *bukan* hari ketujuh dalam minggu itu, yang sudah merupakan pertanda buruk. Barnaby baru saja menyelesaikan ritual mingguan "Pencerahan Wajah Keberuntungan" menggunakan masker lumpur premium dari Laut Mati. Masker ini istimewa bukan karena kandungan mineralnya yang konon bisa membuat kulit bayi iri, tetapi karena kemasannya dengan bangga menampilkan *tujuh* bintang emas kecil yang berkilauan—sebuah tanda kosmik yang jelas, menurut Barnaby. Setelah membilas wajahnya (tepat tujuh kali, tentu saja), ia meraih jaketnya, siap menghadapi dunia dengan kulit yang tercerahkan dan aura keberuntungan yang diperbarui. Saat itulah ia menyadari: dompetnya lenyap.
+
+Ini bukan sembarang dompet. Dompet kulit imitasi murahan itu berisi harta karun terbesarnya: sebuah tiket lotre. Bukan tiket lotre biasa, melainkan tiket dengan kombinasi angka yang dihitung secara cermat berdasarkan fase bulan ketujuh tahun lalu, usia kucing tetangganya (yang kebetulan berulang tahun pada tanggal 7 Juli), dan jumlah langkah yang dibutuhkannya untuk mencapai toko lotre dari pintu apartemennya (yang secara ajaib berjumlah 777 langkah, setelah ia berjalan mundur tujuh langkah untuk memastikan). Kehilangan dompet itu sama saja dengan kehilangan takdirnya. Ia yakin masker lumpur itu ada hubungannya. Mungkin lumpur itu menyerap keberuntungannya? Atau mungkin bintang emas ketujuh di kemasan itu sebenarnya adalah lubang hitam mini yang menelan dompetnya? Logika mulai kabur, digantikan oleh kepanikan berangka tujuh.
+
+## Bab Dua: Investigasi Numerologis dan Saksi-Saksi Ganjil
+
+Pencarian pun dimulai, dipandu oleh prinsip suci angka tujuh. Barnaby memutuskan hanya akan mencari di tempat-tempat yang secara numerologis signifikan. Langkah pertama: memeriksa kembali apartemennya, tetapi hanya di area yang berjarak tujuh langkah dari jendela atau yang memiliki tujuh sudut (yang ternyata lebih banyak dari yang ia duga, terutama setelah ia mulai menghitung sudut imajiner).
+
+Selanjutnya, ia turun ke jalan. Ia mengabaikan tempat-tempat yang jelas seperti kafe tempat ia sarapan (karena nomor mejanya adalah 6, angka yang jelas-jelas sial) dan malah menuju halte bus rute 7. Ia tidak perlu naik bus itu, ia hanya perlu *berada* di sana, menyerap energi angka tujuh. Di sana, ia memutuskan untuk menerapkan strategi wawancara inovatif: ia akan bertanya kepada siapa saja yang ia temui tepat pada menit ketujuh setiap jam.
+
+Pukul 10:07, ia mencegat seorang wanita yang sedang terburu-buru membawa tujuh tas belanjaan (pertanda baik!). "Permisi, Nyonya," sapa Barnaby dengan nada serius, "Apakah Anda kebetulan melihat sebuah dompet berwarna cokelat kusam yang memancarkan aura potensi kekayaan luar biasa, mungkin terjatuh di sekitar sini tujuh menit yang lalu?" Wanita itu hanya menatapnya, menggumamkan sesuatu tentang orang aneh dan diskon 70% di toko sepatu, lalu bergegas pergi.
+
+Pukul 11:07, targetnya adalah seorang pria tua yang sedang memberi makan merpati. "Pak," kata Barnaby, "Saya sedang melakukan investigasi metafisik. Apakah formasi terbang merpati-merpati ini membentuk angka tujuh jika dilihat dari sudut pandang kosmik yang benar?" Pria tua itu, tanpa mengalihkan pandangan dari burung-burungnya, menjawab, "Nak, mereka hanya merpati. Mereka lebih tertarik pada remah roti daripada numerologi. Tapi kemarin saya melihat tujuh kucing berkelahi di gang sebelah." Petunjuk? Mungkin. Barnaby mencatatnya.
+
+Di antara sesi wawancara yang membingungkan ini, Barnaby terus mencoba mengingat detail pagi itu. Apakah ia menggunakan sachet masker *ketujuh* dari kotak? Ia membeli tujuh kotak, masing-masing berisi tujuh sachet, karena itulah cara alam semesta bekerja. Ingatannya kabur, terdistorsi oleh filter angka tujuh. Ia mulai curiga pada penjual masker online yang memberinya diskon 7%. "Pasti dia tahu!" gumam Barnaby. "Diskon itu adalah umpan untuk mencuri takdirku!"
+
+Sebuah penemuan kecil membuatnya bersemangat: secarik kertas di saku celananya bertuliskan "777". Petunjuk ilahi! Sebuah pesan dari alam semesta! Ia hampir menangis terharu sebelum menyadari itu adalah nomor antrean dari tempat cuci kilo langganannya. Kekecewaan itu begitu mendalam sehingga ia merasa perlu melakukan ritual masker wajah darurat di bangku taman terdekat, mengabaikan tatapan aneh dari tujuh orang pejalan kaki yang kebetulan lewat.
+
+## Bab Tiga: Lumpur, Takdir, dan Kebenaran yang Lengket
+
+Pencarian berlanjut dengan tingkat absurditas yang semakin meningkat. Barnaby mencoba menghitung jumlah retakan di trotoar blok 7, membaginya dengan tujuh, dan berharap hasilnya adalah nomor telepon seseorang yang menemukan dompetnya. Ia bahkan mencoba bertanya pada patung pahlawan di taman (yang didirikan 77 tahun lalu) apakah ia melihat sesuatu yang mencurigakan. Patung itu, tentu saja, tetap diam membisu, yang ditafsirkan Barnaby sebagai "jawaban ada di dalam dirimu... atau mungkin di dalam lumpur."
+
+Lelah, putus asa, dan wajahnya mulai terasa kaku karena lapisan masker ketiga hari itu, Barnaby kembali ke apartemennya. Ia merasa dikalahkan oleh konspirasi angka non-tujuh yang menguasai dunia. Tinggal satu harapan terakhir: sachet masker ketujuh dari kotak ketujuh. Ini pasti sachet pamungkas, yang menyimpan semua jawaban.
+
+Dengan tangan gemetar, ia merobek tepi sachet perak itu. Lumpur berwarna abu-abu kehitaman mulai merembes keluar, membawa aroma Laut Mati dan... sesuatu yang lain. Sesuatu yang kaku dan tidak seharusnya ada di dalam sachet masker wajah. Dengan hati-hati, ia merogoh ke dalam, melewati lapisan lumpur yang lengket. Jari-jarinya menyentuh sesuatu yang familier. Kulit imitasi.
+
+Ia menariknya keluar. Di sana, tertutup lumpur tebal tapi tidak salah lagi, adalah dompetnya.
+
+Kebenarannya ternyata jauh lebih membosankan dan tidak melibatkan konspirasi kosmik sama sekali. Saat ia memakai masker pertama pagi itu, dalam keadaan setengah sadar antara tidur dan obsesi angka tujuh, ia pasti meletakkan dompetnya di meja rias, tepat di sebelah tumpukan kotak masker. Ketika ia meraih sachet baru, dompet malang itu entah bagaimana terjatuh ke dalam kotak, terlipat, dan tanpa sengaja ikut terbungkus ke dalam salah satu sachet saat ia menutupnya kembali dengan ceroboh. Dompet itu telah melakukan perjalanan satu hari penuh di dalam sachet masker, menunggu untuk ditemukan.
+
+Barnaby menatap dompet berlumpur di tangannya, lalu ke tiket lotre di dalamnya. Dengan firasat buruk, ia memeriksa tanggal pengundian. Ternyata, pengundiannya adalah minggu lalu. Tiket itu tidak berharga. Semua perhitungan rumit, semua ritual angka tujuh, semua masker wajah keberuntungan... sia-sia.
+
+Ia duduk di lantai, dikelilingi tumpukan sachet masker kosong dan bukti kegagalan numerologisnya. Lalu, sebuah pemikiran baru muncul. Mungkin angka keberuntungan sejatinya bukanlah tujuh. Mungkin itu adalah satu. Satu dompet yang ditemukan. Satu kebenaran yang lengket. Ia tersenyum tipis. Besok, ia akan memesan satu kotak masker wajah baru. Hanya satu. Untuk memulai lagi. Atau mungkin tujuh kotak lagi, hanya untuk jaga-jaga. Sulit untuk melepaskan kebiasaan lama, terutama jika melibatkan angka prima yang begitu menarik.
+
+---
+**Illustration:** "A man with a comically bewildered expression, face half-covered in drying grey mud mask, holding up a mud-caked wallet he just pulled out of a torn silver face mask sachet. Around him, on the floor of a slightly messy apartment, are numerous empty mask sachets and scattered pieces of paper with the number 7 scribbled frantically on them. The lighting is slightly dramatic, highlighting the absurdity of the discovery."

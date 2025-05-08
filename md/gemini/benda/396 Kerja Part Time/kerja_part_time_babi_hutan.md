@@ -1,0 +1,50 @@
+# Simfoni Dengusan Pinggir Kota
+
+## Kontrak Kerja yang Lebih Membingungkan dari Instruksi Merakit Furnitur Swedia
+
+Bagi Baskoro—atau Budi, begitu ibunya masih memanggilnya saat lupa bahwa putranya sudah berhak memilih dalam pemilu tiga kali—kehidupan seringkali terasa seperti komedi situasi yang ditulis oleh seseorang yang baru saja menenggak tiga liter kopi basi dan membaca kamus secara acak. Pekerjaan terakhirnya, misalnya, melibatkan pengujian tingkat kenyaringan alarm asap di gedung yang belum memiliki sistem pemadam kebakaran. Pekerjaan sebelumnya adalah menghitung jumlah semut merah yang melintasi trotoar tertentu antara pukul 14:07 dan 14:23 setiap hari Selasa ketiga. Jadi, ketika ia menemukan lowongan pekerjaan "Pengamat Fauna Nokturnal Lokal (Divisi Suara)" di papan pengumuman perpustakaan daerah yang bau debu dan keputusasaan, ia tidak terlalu terkejut.
+
+Iklan itu sendiri adalah sebuah mahakarya ambiguitas. Dicetak miring dengan font yang tampak seperti campuran antara Times New Roman dan tulisan cakar ayam, isinya menjanjikan "upah kompetitif" (yang biasanya berarti setara harga sebungkus keripik kentang premium), "jam kerja fleksibel" (yang seringkali berarti kapan saja pemberi kerja menelepon, termasuk saat Anda sedang mandi), dan "lingkungan kerja yang dinamis" (yang bisa berarti apa saja dari kantor modern hingga berdiri di tengah hujan badai). Syaratnya hanya dua: memiliki kemampuan pendengaran di atas rata-rata (Budi pernah salah dengar saat dipanggil untuk wawancara kerja dan malah datang ke audisi grup kasidah) dan "apresiasi mendalam terhadap ekosistem pinggir kota yang sering diremehkan". Di bagian bawah, tercetak kecil: "Kemampuan observasi detil terhadap fauna lokal *tertentu* sangat dihargai."
+
+Pemberi kerjanya, seorang pria yang hanya dikenal sebagai Pak Handoko, berkomunikasi secara eksklusif melalui catatan yang ditinggalkan di bawah pot geranium layu di taman kota atau pesan suara yang direkam dengan kualitas mikrofon kentang. Instruksi pertama Budi sangat jelas dalam ketidakjelasannya: Datang ke sebuah alamat di pinggir kota—area perumahan baru yang berbatasan langsung dengan sepetak hutan yang tampak terlalu lebat untuk ukuran pinggir kota—setiap malam dari pukul 21:00 hingga 03:00. Tugasnya? "Mengamati dan mencatat aktivitas Subjek." Siapa atau apa Subjek itu tidak dijelaskan.
+
+## Pertemuan Pertama dengan Sang Maestro Mendengus
+
+Malam pertama Budi terasa seperti adegan pembuka film horor anggaran rendah. Ia duduk di bangku taman reyot di batas perumahan dan hutan, bersenjatakan buku catatan, pensil yang baru diraut, termos berisi teh melati suam-suam kuku, dan perasaan bahwa ia mungkin telah membuat kesalahan karir yang monumental. Udara malam dipenuhi suara jangkrik yang sepertinya sedang berlomba siapa yang bisa berdecit paling keras dan lolongan anjing jauh yang terdengar sangat sedih, seolah baru saja menyadari harga paket data internet.
+
+Sekitar pukul 21:37, sesosok makhluk muncul dari balik semak belukar yang lebatnya bisa menyembunyikan gajah kecil atau setidaknya tiga salesman ensiklopedia yang sangat gigih. Makhluk itu besar, berbulu kasar, dan memiliki moncong yang sepertinya dirancang khusus untuk menggali hal-hal yang sebaiknya dibiarkan terkubur. Seekor babi hutan. Bukan sembarang babi hutan, Budi kemudian menyadari, tapi seekor spesimen yang tampak luar biasa… biasa saja. Kecuali mungkin tatapan matanya yang, jika Budi tidak salah lihat di bawah cahaya rembulan yang tertutup awan tipis, memancarkan semacam kebosanan intelektual.
+
+Budi, berdasarkan pengalamannya dengan fauna liar yang terbatas pada mengejar kucing tetangga dari tempat sampah, berasumsi tugasnya adalah mengusir hewan ini. Mungkin properti Pak Handoko ada di dekat sini dan ia tidak ingin tamannya diobrak-abrik. Budi berdiri, berdeham, dan mencoba taktik pengusiran universal: melambaikan tangan dan membuat suara "Hush! Pergi sana!" yang lebih mirip orang tersedak kerupuk.
+
+Babi hutan itu berhenti. Ia mengangkat moncongnya sedikit, menatap Budi dengan ekspresi yang bisa diartikan sebagai "Kau serius?" lalu mengeluarkan serangkaian dengusan. Bukan dengusan marah atau takut. Lebih seperti… komentar sarkastik. Grunt-grunt-snort-snuffle-oink. Kemudian, ia berbalik dengan anggun (seanggun mungkin bagi makhluk seberat karung semen) dan kembali menghilang ke dalam semak.
+
+Budi mencatat di bukunya: "21:39 - Subjek (kemungkinan besar babi hutan, ukuran sedang, tampak tidak terkesan) muncul. Mengeluarkan suara-suara. Berhasil diusir dengan teknik suara minor." Ia merasa cukup bangga.
+
+## Misteri Pola Sonik dan Teori Konspirasi Pribadi
+
+Malam-malam berikutnya berjalan serupa, namun dengan variasi. Babi hutan itu (Budi mulai memanggilnya Brenda dalam hati, karena nama itu terdengar cocok untuk makhluk dengan sikap acuh tak acuh seperti itu) selalu muncul sekitar waktu yang sama. Kadang ia hanya melintas, kadang ia berhenti untuk mengendus sesuatu yang tidak terlihat di tanah, kadang ia menatap Budi dengan tatapan penuh teka-teki sebelum mendengus lagi. Dengusannya berbeda-beda setiap malam. Ada dengusan pendek dan tajam, dengusan panjang dan bergetar, kombinasi rumit yang terdengar seperti kode Morse yang dimainkan dengan trombon rusak.
+
+Budi mulai ragu dengan asumsi awalnya. Catatan dari Pak Handoko semakin aneh. "Fokus pada *variasi* sonik," bunyi satu catatan. "Apakah ada pola ritmis yang terdeteksi?" tanya yang lain. "Abaikan gangguan visual, prioritaskan output auditori," instruksi berikutnya membingungkan Budi lebih jauh.
+
+Gangguan visual? Apa maksudnya? Apakah Brenda kadang memakai topi fedora? Budi mulai mengembangkan teori. Mungkin Pak Handoko adalah seorang peneliti akustik eksentrik? Atau ahli bahasa hewan? Atau mungkin… Budi melirik catatan kecil di iklan lowongan kerja yang disimpannya: "Kemampuan observasi detil terhadap fauna lokal *tertentu* sangat dihargai." Fauna tertentu. Aktivitas Subjek. Variasi sonik. Pola ritmis.
+
+Otak Budi, yang biasanya beroperasi pada kecepatan santai, tiba-tiba berputar seperti mesin cuci yang kelebihan muatan. Jangan-jangan… tugasnya bukan mengusir Brenda, tapi *mendengarkan* dan *mencatat* dengusannya? Itu konyol. Itu absurd. Itu… sangat mungkin terjadi, mengingat rekam jejak pekerjaan Budi sebelumnya.
+
+Dengan perspektif baru ini, Budi mulai bekerja lebih serius. Ia mencoba mengkategorikan dengusan Brenda: "Dengusan Penasaran", "Dengusan Skeptis", "Dengusan 'Aku Baru Saja Menemukan Jamur Enak'". Ia bahkan mulai menggambar grafik frekuensi amatir di buku catatannya. Pekerjaan ini berubah dari tugas penjaga malam rendahan menjadi semacam proyek kriptografi interspesies yang sangat aneh.
+
+## Puncak Simfoni dan Wahyu yang Tidak Terduga
+
+Suatu malam, seminggu sebelum tanggal gajian yang dijanjikan (melalui catatan, tentu saja), Brenda tampak sangat gelisah. Ia mondar-mandir di batas hutan, moncongnya bergerak-gerak cepat, dan dengusannya menjadi rentetan kompleks yang belum pernah Budi dengar sebelumnya. Terdengar seperti gabungan antara alarm mobil rusak, suara mesin faks sekarat, dan dengkuran kakek-kakek setelah makan rendang. Budi mencatat secepat mungkin, pensilnya menari di atas kertas, berusaha menangkap setiap nuansa *grunt*, *snort*, dan *snuffle*.
+
+Tepat pukul 02:58, Brenda berhenti mendadak, mengeluarkan satu dengusan panjang terakhir yang terdengar hampir… puas? Lalu ia menghilang ke dalam hutan. Budi, kelelahan tapi merasa telah menyaksikan (atau lebih tepatnya, mendengar) sesuatu yang penting, merapikan catatannya.
+
+Keesokan harinya, ia meninggalkan buku catatannya di bawah pot geranium layu sesuai instruksi. Sorenya, sebuah amplop tebal berisi uang tunai (jumlahnya secara mengejutkan lebih dari harga keripik kentang premium, bahkan cukup untuk membayar sewa bulan depan) muncul di bawah keset apartemennya, bersama secarik kertas bertuliskan: "Kerja bagus. Data sangat berharga."
+
+Budi merasa lega sekaligus bingung. Data apa? Untuk apa dengusan babi hutan itu? Misteri itu baru terpecahkan beberapa hari kemudian ketika ia membaca koran lokal (yang ia beli untuk membungkus sampah, tapi kadang ia baca juga judul-judulnya). Di halaman bisnis, ada berita tentang perusahaan investasi lokal "Sentosa Abadi Investama" milik Pak Handoko yang tiba-tiba merugi besar karena salah memprediksi pergerakan saham perusahaan teknologi baru "Sinyal Digital Nusantara". Yang menarik perhatian Budi adalah kutipan dari seorang analis pasar anonim yang mengatakan, "Strategi promosi Sinyal Digital Nusantara sangat unik, mereka bahkan punya *jingle* internal non-verbal yang hanya dipahami karyawan kunci mereka, terdengar seperti rangkaian suara aneh..."
+
+Budi terdiam. Ia teringat rentetan dengusan kompleks Brenda malam itu. Ia teringat iklan lowongan kerja, catatan Pak Handoko, fokus pada suara. Ia membayangkan Pak Handoko, duduk di kantor mewahnya, mencoba menerjemahkan dengusan babi hutan menjadi nasihat investasi, mengira itu semacam kode alam semesta untuk kekayaan.
+
+Malam itu, Budi kembali ke taman di pinggir kota, bukan untuk bekerja, tapi hanya untuk melihat. Benar saja, Brenda muncul dari semak-semak, kali ini mengendus-endus sebuah klakson sepeda tua yang tergeletak di rumput. Ia menatap Budi, lalu mengeluarkan dengusan pendek yang familier. Budi hampir bisa mendengarnya berkata, "Dasar manusia." Hidup, pikir Budi, memang komedi situasi yang ditulis dengan sangat buruk, tapi setidaknya kali ini ia dibayar lumayan untuk menontonnya.
+
+---
+**Illustration:** "A slightly bewildered young Indonesian man (Budi) in a mismatched security-like outfit, sitting on a park bench at night, meticulously writing notes. Nearby, a large wild boar (Brenda) is nonchalantly sniffing at a discarded stock market newspaper page on the ground, looking utterly unimpressed. The scene is lit by a single, slightly flickering streetlamp, with the dark, mysterious woods looming in the background. Style: quirky, humorous cartoon with exaggerated character expressions."

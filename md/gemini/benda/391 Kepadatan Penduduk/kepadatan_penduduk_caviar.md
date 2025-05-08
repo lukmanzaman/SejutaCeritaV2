@@ -1,0 +1,52 @@
+# Sesendok Ruang di Kota Telur Ikan
+
+## Selamat Datang di Neraka Vertikal
+
+Sesakpolis bukanlah kota yang dirancang dengan mempertimbangkan konsep seperti "ruang pribadi" atau "oksigen yang tidak terbagi". Itu lebih merupakan eksperimen arsitektur yang ambisius di mana seseorang bertanya, "Seberapa banyak manusia yang bisa kita tumpuk sebelum hukum fisika menyerah dan pergi minum teh?" Jawabannya, ternyata, adalah "lebih banyak lagi". Bangunan-bangunan mencakar langit bukan hanya mencakar, tapi juga saling berpelukan erat seolah takut kesepian, berbagi dinding, pipa ledeng, dan kadang-kadang, mimpi buruk kolektif tentang lift macet.
+
+Di tengah kekacauan vertikal ini hiduplah Budi Susanto, seorang pria yang profesinya sebagai akuntan memberinya apresiasi mendalam terhadap keteraturan dan kolom yang rapi – dua hal yang sama langkanya dengan tempat parkir gratis di Sesakpolis. Satu-satunya tempat perlindungan Budi adalah apartemennya, sebuah ruangan yang dulunya mungkin lemari penyimpanan sapu, tetapi dengan sedikit imajinasi (dan banyak membungkuk), bisa dianggap sebagai tempat tinggal. Baginya, itu adalah istana, benteng kesendirian di lautan siku dan napas orang lain.
+
+Kehidupan sehari-hari di Sesakpolis adalah koreografi kekacauan. Jadwal penggunaan kamar mandi bersama di lantai Budi diatur dengan presisi militer yang akan membuat seorang jenderal Swiss bangga, meskipun sering kali dilanggar oleh Bu Parmi dari unit 7B yang percaya bahwa waktu mandi adalah konsep yang fleksibel, terutama jika menyangkut lulur alpukatnya. Bepergian dengan transportasi umum lebih mirip upaya memecahkan teka-teki geser tiga dimensi yang melibatkan banyak sekali ketiak daripada sekadar perjalanan dari titik A ke B.
+
+## Telur Ikan Adalah Masa Depan (Kata Mereka)
+
+Suatu Selasa pagi yang pengap seperti biasanya, sebuah pengumuman dari Walikota Barnaby Grumblesole yang selalu tampak seperti baru saja menelan tawon asam, mengguncang kota (secara metaforis, karena secara harfiah kota itu selalu bergetar karena terlalu banyak orang melompat di tempat yang sama). Walikota, dengan ekspresi wajah yang menunjukkan bahwa dia lebih suka berada di tempat lain – mungkin di planet lain – mengumumkan solusi "inovatif" untuk masalah kepadatan penduduk yang kronis: Program "Populasi Terkondensasi".
+
+Intinya, program ini, yang dengan cepat dijuluki "Caviarisasi" oleh media (yang selalu haus akan istilah menarik), diusulkan oleh ilmuwan kota yang agak eksentrik, Dr. Quentin Quibble. Dr. Quibble, seorang pria dengan rambut seperti sarang burung yang baru saja dihantam badai dan kacamata yang selalu melorot ke ujung hidungnya, menjelaskan dengan antusiasme yang meresahkan tentang bagaimana jiwa manusia, melalui proses kuantum yang rumit (dan sama sekali tidak masuk akal), dapat ditransfer dan disimpan dengan aman di dalam telur ikan sturgeon yang diawetkan secara khusus.
+
+"Bayangkan!" seru Dr. Quibble dalam konferensi pers, nyaris menjatuhkan mikrofon karena gerakan tangannya yang liar. "Keabadian! Keheningan! Bebas dari keharusan mencari colokan listrik untuk ponsel Anda! Semua dalam kemewahan sebutir telur ikan!"
+
+Narator berita malam itu, seorang wanita dengan senyum permanen yang tampak dipatri ke wajahnya, memuji inisiatif ini sebagai "langkah berani menuju masa depan yang lebih lapang," sambil dengan hati-hati mengabaikan fakta bahwa penjelasan Dr. Quibble lebih banyak melibatkan kata "ajaib" daripada "ilmiah". Ini, tentu saja, adalah puncak kecerdasan pemerintah kota, sebuah solusi yang begitu absurd sehingga tidak ada yang benar-benar tahu bagaimana harus menanggapinya.
+
+Reaksi publik, seperti biasa di Sesakpolis, terbagi. Sebagian besar terlalu sibuk mencoba bernapas untuk peduli. Namun, sebagian kecil, seperti tetangga sebelah Budi, Pak Joko, seorang pensiunan guru olahraga yang menghabiskan hari-harinya mengenang masa kejayaan tim volinya, menyambut ide itu dengan antusiasme yang mengkhawatirkan. "Akhirnya, Bud!" seru Pak Joko suatu sore, sambil memamerkan brosur Caviarisasi yang mengkilap. "Kesempatan untuk menjadi sesuatu yang benar-benar berharga! Aku sudah memilih paket Beluga!"
+
+## Antrean Menuju Keabadian Kalengan
+
+Dalam beberapa minggu, Pusat Caviarisasi bermunculan di seluruh kota, biasanya di bekas gedung bioskop atau pusat perbelanjaan yang ditinggalkan (karena tidak ada cukup ruang untuk berjalan di dalamnya). Antrean mengular bermil-mil, pemandangan yang biasa di Sesakpolis, tetapi kali ini orang-orang tidak mengantre untuk roti diskon atau tiket konser band terbaru, melainkan untuk kesempatan mengubah diri mereka menjadi makanan pembuka mewah.
+
+Orang-orang membawa barang-barang pribadi paling berharga mereka dalam tas kecil – foto keluarga, boneka masa kecil, resep rahasia nenek – seolah-olah mereka akan melakukan perjalanan jauh, bukan transformasi molekuler menjadi telur ikan. Iklan-iklan Caviarisasi memenuhi layar-layar publik: "Rasakan Ketenangan Abadi dalam Kaleng Berpendingin!", "Caviarisasi: Lebih Luas dari Apartemen Anda!", dan yang paling populer, "Bergabunglah dengan Elit Abadi – Diskon Grup Tersedia!". Ini adalah umpan palsu yang brilian, menyiratkan semacam eksklusivitas surgawi, padahal kenyataannya adalah antrean terpanjang menuju sesuatu yang sangat mencurigakan.
+
+Budi menyaksikan semua ini dengan skeptisisme yang semakin meningkat. Suatu pagi, dia melihat Pak Joko di antrean, sudah mengenakan pakaian renang model lama yang ketat dan kacamata selam bertengger di dahinya. "Siap untuk berenang dalam keabadian, Bud!" teriak Pak Joko riang, mengabaikan tatapan aneh dari orang-orang di sekitarnya. Budi hanya bisa menggelengkan kepala. Sesuatu terasa sangat, sangat amis, dan itu bukan hanya karena mereka berdiri di dekat pasar ikan.
+
+## Bau Amis Kebenaran
+
+Kecurigaan Budi mencapai puncaknya ketika dia secara tidak sengaja melihat konvoi truk berpendingin besar bertuliskan "Produk Laut Segar Quibble" meninggalkan Pusat Caviarisasi terdekat. Alih-alih menuju fasilitas penyimpanan cryogenic super canggih yang digambarkan dalam brosur (lengkap dengan cahaya biru futuristik dan musik ambient), truk-truk itu menuju ke arah pelabuhan tua yang terkenal sebagai tempat transaksi barang selundupan dan pertemuan camar laut yang kurang bermoral.
+
+Didorong oleh rasa ingin tahu yang mengalahkan rasa takutnya pada ruang sempit (ironis, mengingat di mana dia tinggal), Budi memutuskan untuk melakukan sedikit penyelidikan. Dengan kelincahan yang mengejutkan untuk seorang akuntan, dia berhasil menyelinap ke kompleks perkantoran Dr. Quibble yang dijaga ketat (penjaganya ternyata sedang sibuk mengantre untuk Caviarisasi). Kantor Dr. Quibble bukanlah laboratorium canggih seperti yang dibayangkan Budi. Itu lebih mirip gudang pedagang grosir ikan, dipenuhi tumpukan kaleng caviar kosong, jaring ikan tua, dan yang paling mencurigakan, setumpuk brosur liburan mewah ke pulau-pulau tropis pribadi.
+
+Di atas meja mahoni besar (satu-satunya perabot yang tampak mahal), Budi menemukan sebuah map tebal berlabel "Proyek Relokasi Populasi Skala Besar – Sangat Rahasia, Bakar Setelah Dibaca (Tapi Jangan Terlalu Cepat, Tintanya Mahal)". Di dalamnya, bukanlah diagram kuantum yang rumit, melainkan rencana rinci untuk memindahkan ribuan warga Sesakpolis ke sebuah pulau terpencil bernama Pulau Sengsara (nama yang kurang menarik perhatian di brosur), lengkap dengan faktur pembelian caviar asli dalam jumlah astronomis atas nama Kantor Walikota. Tidak ada transfer jiwa, tidak ada keabadian kalengan. Hanya penipuan kolosal berbau ikan.
+
+## Sendok Terakhir
+
+Berbekal bukti yang memberatkan ini, Budi mencoba melakukan hal yang benar: melapor ke pihak berwenang. Namun, usahanya sia-sia. Kantor polisi terlalu sibuk menangani kerusuhan kecil yang disebabkan oleh orang-orang yang berebut posisi terbaik di antrean Caviarisasi. Departemen Pengawasan Kota tampaknya telah "dicalaviarkan" secara kolektif (atau mungkin hanya mengambil cuti panjang di Pulau Sengsara). Media, yang dibayar mahal oleh kampanye iklan Caviarisasi, menolak ceritanya sebagai "teori konspirasi yang tidak berdasar dan berbau amis".
+
+Dalam upaya terakhir yang putus asa, Budi berhasil menyelinap (dia menjadi cukup ahli dalam hal ini) ke kediaman Walikota Grumblesole, sebuah penthouse mewah yang memiliki satu-satunya balkon pribadi di seluruh Sesakpolis. Dia menemukan Walikota sedang menikmati sarapan caviar asli yang berkilauan (jelas bukan jenis yang dijanjikan kepada warga), disajikan di atas blini emas oleh seorang pelayan berseragam.
+
+"Caviarisasi?" dengus Walikota ketika Budi membeberkan temuannya, sambil menyendok gundukan telur ikan hitam ke mulutnya. "Oh, program itu? Sukses besar, bukan? Kota ini terasa jauh lebih... lapang. Sekarang, jika Anda permisi, saya punya janji penting dengan sendok perak saya."
+
+Kembali di apartemen gudang sapunya, Budi merasa lebih sesak dari sebelumnya, terhimpit oleh beban kebenaran yang tidak diinginkan siapa pun. Beberapa minggu kemudian, dia menerima kartu pos. Gambarnya menunjukkan pantai berbatu yang suram dan sekelompok orang yang tampak bingung mengenakan pakaian renang. Di baliknya, tulisan tangan Pak Joko yang ceria: "Salam dari Keabadian, Bud! Sedikit lebih berangin dari yang kubayangkan, tapi pemandangannya... unik!"
+
+Narator berita malam itu, dengan senyumnya yang tak tergoyahkan, melaporkan bahwa Program Populasi Terkondensasi telah melampaui semua target, mengurangi kepadatan penduduk secara signifikan dan memenangkan Walikota Grumblesole Penghargaan Kemanusiaan Internasional untuk "Visi Perkotaan yang Berani". Di suatu tempat di Pulau Sengsara, seseorang mungkin baru saja menemukan bahwa "keabadian" ternyata sangat mirip dengan menunggu bus yang tidak pernah datang, sementara di Sesakpolis, setidaknya ada sedikit lebih banyak ruang siku, jika Anda bisa mengabaikan bau ikan yang samar-samar.
+
+---
+**Illustration:** "A ridiculously long queue of diverse, slightly bewildered people snakes through a cramped, futuristic cityscape towards a giant, comical machine shaped like a vintage caviar tin labeled 'Quibble's Quantum Caviarization Center - Now Serving Eternity!'. In the foreground, a grumpy-looking mayor in a fancy suit is sneakily eating real caviar from a golden spoon on a lavish balcony overlooking the chaotic queue, completely ignoring a frantic accountant type waving damning documents at him."

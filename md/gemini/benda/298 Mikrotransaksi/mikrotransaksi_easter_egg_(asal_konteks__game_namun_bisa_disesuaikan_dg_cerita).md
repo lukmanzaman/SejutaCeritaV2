@@ -1,0 +1,42 @@
+# Mesin Mimpi Berbayar dan Kode Rahasia Kucing Menari
+
+## Sebuah Departemen yang Lebih Membingungkan dari Instruksi Perakitan Perabot Swedia
+
+Departemen Verifikasi Ingatan Spontan, atau yang oleh para pegawainya (termasuk saya, Budi Santoso, spesialis formulir rangkap tiga bernomor ganjil) lebih suka disingkat DEVIS—karena kedengarannya lebih penting daripada kenyataannya—adalah salah satu pilar kokoh penopang peradaban modern. Atau setidaknya, itulah yang tertulis di brosur selamat datang yang dicetak miring pada kertas berwarna beige pucat. Tugas utama kami, secara teori, adalah mencatat, memverifikasi, dan mengarsipkan ingatan-ingatan spontan warga negara—mimpi aneh, deja vu saat mengantre di toilet umum, atau kilasan tiba-tiba bahwa Anda mungkin lupa mematikan kompor tiga hari lalu. Penting? Mungkin tidak. Tapi birokrasi punya cara unik untuk menciptakan kebutuhannya sendiri, seperti jamur yang tumbuh di sudut kamar mandi yang lembap.
+
+Hidup di DEVIS berjalan seperti alunan musik lift yang monoton namun menenangkan, sampai suatu Selasa pagi yang kelabu, ketika Memo Internal Nomor 42-Omega-Bis tiba. Memo ini, ditulis dengan gaya bahasa yang membuat pengacara paling berpengalaman pun mengernyitkan dahi, mengumumkan peluncuran sistem baru: "Koin Kenangan". Intinya, kami sekarang harus memungut biaya untuk hampir semua hal. Verifikasi mimpi buruk tentang dikejar oleh roti tawar raksasa? Itu 2 Koin Kenangan. Permintaan salinan formulir kehilangan ingatan tentang nama hewan peliharaan masa kecil? 3 Koin Kenangan, plus biaya materai tak terlihat. Bahkan bertanya jam berapa sekarang kepada petugas keamanan dikenai tarif setengah Koin Kenangan (dibayarkan di muka). Ini adalah mikrotransaksi yang dibawa ke tingkat absurditas birokratis.
+
+Tentu saja, ini menimbulkan kepanikan halus di kalangan warga. Koin Kenangan tidak bisa dibeli dengan uang biasa; Anda harus menukarkannya dengan "Poin Pengalaman Hidup", yang didapat dari mengisi formulir lain yang lebih rumit lagi. Sistem ini begitu membingungkan sehingga banyak orang memilih untuk menyimpan saja mimpi mereka tentang dikejar dispenser air galon daripada harus berurusan dengan Formulir PPK-7B (Permohonan Penukaran Koin).
+
+## Bisikan Tentang Jalan Pintas dan Obsesi Warna Pastel
+
+Di tengah kekacauan administratif ini, muncul desas-desus. Seperti jamur liar setelah hujan (tema jamur tampaknya populer hari ini), tersebar kabar tentang adanya "Fitur Tersembunyi" dalam sistem DEVIS yang baru. Semacam kode rahasia, kombinasi ketukan pena di meja, atau mungkin urutan tertentu saat menyerahkan formulir, yang konon bisa memberikan diskon Koin Kenangan, atau bahkan layanan gratis. Ini adalah *easter egg* versi birokrasi, sebuah harapan kecil di lautan formulir berwarna pastel.
+
+Saya sendiri, Budi Santoso, tidak terlalu percaya. Bagi saya, birokrasi adalah entitas logis, meskipun logikanya sering kali menyerupai logika seekor tupai yang mencoba menjelaskan teori relativitas menggunakan kacang. Namun, banyak yang tidak sependapat. Salah satunya adalah Ibu Puspita, seorang pensiunan guru yang dihantui mimpi berulang tentang dikejar dispenser air galon merek "AquaMurni" yang bisa berbicara (dispenser itu selalu mengkritik pilihan tirai di rumahnya). Beliau bertekad menemukan Fitur Tersembunyi itu untuk menghindari biaya verifikasi mimpi yang menurutnya "lebih mahal dari biaya psikoterapi sungguhan".
+
+Di sisi lain, muncul Pak Joko "Si Pengendus", detektif swasta paruh waktu yang spesialisasinya adalah menemukan kucing hilang dan suami yang pura-pura lembur. Sekelompok warga yang sangat frustrasi menyewanya untuk menyelidiki kemungkinan korupsi di balik sistem Koin Kenangan. Pak Joko, dengan insting detektifnya yang setajam sendok plastik, langsung mencurigai Pak Hartono, Kepala Sub-Bagian Pengarsipan. Mengapa? Karena Pak Hartono selalu terlihat sibuk secara misterius di ruang arsip dan sering bergumam tentang "harmoni warna" dan "gradasi sempurna". Jelas, pikir Pak Joko, dia menyembunyikan sesuatu. Uang hasil Koin Kenangan, mungkin? Ini adalah umpan palsu yang sempurna, begitu jelas mencurigakan sehingga pasti salah.
+
+## Konfrontasi di Sarang Formulir dan Wahyu Seekor Kucing Digital
+
+Puncak penyelidikan Pak Joko terjadi pada suatu sore yang lembap, ketika aroma kertas tua dan keputusasaan menguar pekat di koridor DEVIS. Ia menggerebek ruang arsip Pak Hartono, siap mengungkap skandal Koin Kenangan terbesar abad ini.
+
+"Hartono! Menyerahlah!" seru Pak Joko, sambil mengacungkan kaca pembesar (alat investigasi andalannya). "Di mana kau sembunyikan Koin-Koin itu? Di balik lemari formulir warna salmon?"
+
+Pak Hartono, yang sedang asyik menyusun tumpukan formulir keluhan pelanggan berdasarkan tingkat kemarahan yang tersirat dari pilihan warna tinta (biru untuk kesal, merah untuk murka, hijau untuk pasrah), menoleh dengan bingung. "Koin apa? Joko, tolong jangan ganggu. Aku hampir berhasil menciptakan gradasi sempurna dari warna 'kecewa tapi tidak ingin merepotkan' ke 'sedikit tersinggung'."
+
+Ternyata, obsesi Pak Hartono murni estetika birokratis. Dia tidak peduli soal Koin Kenangan; dia hanya ingin arsipnya terlihat indah secara kromatik. Sumber masalah sebenarnya jauh lebih konyol dan, seperti biasa, melibatkan teknologi yang salah kaprah.
+
+Di ruang server DEVIS, yang dijaga oleh satu teknisi bernama Agus yang lebih sering tertidur daripada terjaga, terungkap bahwa sistem Koin Kenangan adalah produk sampingan yang tidak disengaja. Seorang anak magang bernama Dodo, dalam upayanya menciptakan *shortcut* keyboard rahasia untuk memesan kopi secara otomatis dari kantin (Ctrl+Alt+Shift+Gambar Terong), secara tidak sengaja malah mengaktifkan modul perangkat lunak usang dari proyek pemerintah yang gagal total beberapa tahun sebelumnya: "Proyek Pajak Udara Bernapaskan". Modul ini dirancang untuk mikrotransaksi, dan entah bagaimana, ia mengintegrasikan dirinya dengan sistem DEVIS yang sudah rapuh. Fitur Tersembunyi yang dicari-cari sebenarnya adalah *bug* yang Dodo coba perbaiki, bukan jalan pintas diskon.
+
+## Resolusi yang Tidak Terlalu Resolutif
+
+Kebenaran yang absurd ini akhirnya terungkap, bukan melalui investigasi brilian, tetapi karena Dodo secara tidak sengaja menumpahkan soda ke keyboard server saat mencoba kombinasi *shortcut* lain (kali ini untuk mencari meme kucing lucu). Sistem Koin Kenangan mengalami *crash* spektakuler, menampilkan pesan eror "Kesalahan Logika Birokrasi: Silakan Coba Lagi Kemarin".
+
+Sistem Koin Kenangan akhirnya dinonaktifkan sementara, menunggu "perbaikan" yang kemungkinan besar akan memperkenalkan masalah baru yang lebih aneh. Pak Joko kembali fokus mencari kucing hilang, merasa sedikit malu karena menuduh seorang fanatik warna pastel.
+
+Dan Ibu Puspita? Dalam kekacauan pasca-*crash* sistem, saat mencoba mengisi formulir keluhan terakhirnya, jemarinya secara acak menekan kombinasi Ctrl+Alt+Shift+Gambar Terong. Tidak ada diskon yang muncul. Sebaliknya, di layar monitor pegawai terdekat (milik saya, Budi), muncul animasi kecil seekor kucing oranye yang menari tarian tap dengan latar belakang pelangi. Itulah *easter egg* yang sebenarnya, sebuah lelucon digital yang ditinggalkan Dodo, sama sekali tidak berguna namun anehnya menghibur.
+
+Saya sendiri, sebagai narator yang mungkin tidak sepenuhnya memahami gambaran besarnya, tetap yakin bahwa semua ini—Koin Kenangan, Fitur Tersembunyi, kucing menari—adalah bagian dari rencana efisiensi tingkat tinggi yang terlalu canggih untuk dipahami oleh pikiran biasa seperti saya. Atau mungkin, birokrasi memang punya selera humor yang sangat, sangat aneh. Siapa tahu? Yang penting, formulir rangkap tiga saya masih perlu diarsipkan berdasarkan nomor ganjil. Pekerjaan tidak pernah menunggu, bahkan ketika dispenser air galon mulai berbicara.
+
+---
+**Illustration:** "An elderly woman (Ibu Puspita) looking utterly bewildered as she accidentally presses a bizarre key combination (Ctrl+Alt+Shift+Eggplant symbol) on a clunky office computer keyboard. On the monitor, instead of a discount, a small, pixelated orange cat is tap-dancing enthusiastically against a rainbow background. In the background, a detective (Pak Joko) is dramatically sniffing a pastel-colored form file, completely oblivious, while another office worker (Budi) stares blankly at the dancing cat on his screen. The office setting looks drab and bureaucratic, contrasting sharply with the absurdity of the dancing cat."

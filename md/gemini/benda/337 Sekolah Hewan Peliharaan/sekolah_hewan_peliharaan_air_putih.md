@@ -1,0 +1,42 @@
+# Lembaga Pendidikan Tinggi Meneguk Kesunyian
+
+## Sebuah Investasi Pendidikan yang Jernih
+
+Barnaby Sutjipto selalu percaya pada pendidikan. Bukan sembarang pendidikan, tentu saja, melainkan pendidikan yang benar-benar *berkualitas*. Itulah sebabnya, ketika ia mendengar tentang Lembaga Pendidikan Tinggi Hewan Kesayangan "Fauna Cendekia", sebuah institusi eksklusif yang berdedikasi untuk mengasah potensi terpendam sahabat berkaki empat (atau bersirip, atau bersayap, mereka cukup inklusif), ia tak ragu mendaftarkan Puspita, kucing Persia kesayangannya yang memiliki tatapan meremehkan dan kebiasaan menjatuhkan barang dari meja dengan presisi seorang insinyur sipil.
+
+Fauna Cendekia bukanlah sekolah hewan biasa tempat mereka diajari berguling atau berjabat tangan – oh, tidak, itu terlalu *plebeian*. Di sini, kurikulumnya dirancang untuk membuka cakra intelektual para hewan. Ada kelas "Apresiasi Seni Kontemporer Melalui Pola Karpet", "Dasar-Dasar Negosiasi Pembagian Sofa", dan tentu saja, mata kuliah wajib yang paling bergengsi: "Hidrasi Filosofis".
+
+Mata kuliah inilah yang paling membuat Barnaby terkesan. Instrukturnya, Dr. Humphrey Quibble, seorang pria dengan kacamata setebal dasar botol soda dan antusiasme yang sedikit berlebihan terhadap segala sesuatu yang cair, menjelaskan bahwa kunci membuka potensi sejati seekor hewan terletak pada hidrasi yang tepat. Bukan sembarang hidrasi, melainkan hidrasi menggunakan air putih murni yang telah melalui proses "penyelarasan molekuler kuantum" (Barnaby tidak begitu paham detailnya, tapi kedengarannya sangat ilmiah dan mahal, jadi pasti bagus). Setiap siswa diwajibkan meminum setidaknya satu mangkuk penuh air spesial ini setiap pagi sebelum kelas dimulai. Katanya, ini untuk "menjernihkan kanal pikiran" dan "memfasilitasi resonansi empatik antarspesies". Barnaby manggut-manggut setuju, membayangkan Puspita suatu hari nanti bisa berdiskusi tentang Schopenhauer dengannya.
+
+## Keheningan yang Membahana
+
+Beberapa minggu pertama berjalan lancar, setidaknya menurut standar Barnaby. Puspita memang tampak lebih… tenang. Sangat tenang. Dulu, ia akan menyambut Barnaby dengan serangkaian "meong" menuntut yang bisa diartikan sebagai "beri aku makan sekarang atau hadapi konsekuensi kemurkaan felin". Sekarang, Puspita hanya akan menatap Barnaby dengan tatapan kosong yang damai, seolah-olah ia baru saja mencapai pencerahan tingkat tinggi atau sekadar lupa cara kerja pita suaranya.
+
+Barnaby awalnya menganggap ini sebagai kemajuan pesat. "Lihat," katanya pada teman-temannya sambil menunjuk Puspita yang sedang duduk diam menatap dinding dengan intensitas seorang biksu Zen, "Kurikulum Fauna Cendekia benar-benar bekerja! Tingkat stresnya menurun drastis. Mungkin dia sedang merenungkan hakikat keberadaan mangkuk makannya."
+
+Namun, keanehan mulai menumpuk. Bukan hanya Puspita. Seluruh siswa Fauna Cendekia – mulai dari anjing Chihuahua yang biasanya histeris hingga burung beo yang sebelumnya tak henti-hentinya meniru suara alarm mobil – kini menunjukkan tingkat ketenangan yang hampir bersifat geometris. Mereka bergerak dengan efisiensi yang sunyi, duduk dalam formasi rapi di kelas, dan yang paling mencolok, mereka semua minum air putih spesial Dr. Quibble dengan antusiasme yang biasanya hanya diperuntukkan bagi daging asap atau mainan berdecit.
+
+Ada desas-desus di antara para pemilik hewan (yang berbisik-bisik di lobi sambil menunggu kelas usai, karena berbicara terlalu keras dianggap "mengganggu medan energi belajar"). Beberapa menyebutnya "Efek Penjernihan Pikiran". Yang lain, yang sedikit lebih sinis, menyebutnya "Efek Obat Penenang Mahal". Ada juga teori konspirasi liar yang melibatkan gelombang radio tersembunyi di dispenser air, tapi itu biasanya datang dari pemilik hamster yang juga percaya bahwa pemerintah mengendalikan cuaca menggunakan roti panggang.
+
+Barnaby mencoba mengabaikannya. Ini pasti bagian dari proses. Mungkin seperti detoksifikasi spiritual, pikirnya. Namun, suatu sore, saat menjemput Puspita, ia tak sengaja melihat secarik kertas jatuh dari saku jas Dr. Quibble. Kertas itu berisi diagram aneh yang tampak seperti persilangan antara sirkuit elektronik dan notasi musik, dengan tulisan tangan kecil bertuliskan: "Optimasi frekuensi H2O untuk transmisi data psikis kolektif. Target: Indeks Pasar Global. Kucing Persia menunjukkan resistensi tak terduga. Perlu penyesuaian dosis sonik."
+
+Barnaby mengerutkan kening. "Transmisi data psikis? Indeks Pasar Global?" Kedengarannya jauh lebih rumit daripada sekadar "Hidrasi Filosofis". Dan apa maksudnya Puspita menunjukkan resistensi? Kucingnya mungkin sering menjatuhkan barang, tapi Barnaby yakin ia bukan tipe pemberontak anti-kemapanan.
+
+## Kompetisi Kontemplasi dan Kekacauan Cair
+
+Puncak keanehan terjadi selama "Olimpiade Intelektual Fauna Cendekia" tahunan. Acara utamanya bukanlah lomba lari atau menangkap frisbee, melainkan "Kontemplasi Mangkuk Air Terlama". Para hewan duduk berjajar di depan mangkuk air putih spesial mereka, dan pemenangnya adalah yang bisa menatap air paling lama tanpa berkedip atau menunjukkan tanda-tanda pemikiran independen. Puspita, entah bagaimana, didiskualifikasi di babak penyisihan karena tertangkap basah mencoba mendorong mangkuk air anjing pudel di sebelahnya hingga jatuh. Barnaby merasa sedikit malu, tapi juga sedikit bangga. Setidaknya kucingnya masih punya inisiatif.
+
+Malam itu, didorong oleh rasa penasaran dan secuil kecurigaan yang mulai menggelegak seperti air mendidih, Barnaby menyelinap kembali ke Fauna Cendekia. Ia mengikuti kabel-kabel aneh yang menjulur dari dispenser air utama di ruang Hidrasi Filosofis, yang ternyata terhubung ke sebuah perangkat besar berdengung di ruang belakang kantor Dr. Quibble. Di sana, ia menemukan Dr. Quibble sedang bergumam pada serangkaian monitor yang menampilkan grafik rumit dan… harga saham?
+
+"Sedikit lagi," gumam Dr. Quibble pada seekor kura-kura yang duduk diam di atas meja dengan elektroda kecil menempel di tempurungnya. "Kesadaran kolektif hampir sinkron. Begitu energi psikis mereka terfokus melalui medium air terionisasi ini, kita akan bisa memprediksi Dow Jones dengan akurasi 99.8%! Lupakan anjing, lupakan kucing… Kura-kura! Mereka konduktor yang stabil!"
+
+Barnaby ternganga. Jadi, ini bukan tentang pencerahan hewan? Ini tentang manipulasi pasar saham menggunakan telepati hewan yang diinduksi air? Ini adalah tingkat absurditas yang bahkan melampaui kelas "Menafsir Puisi Lewat Gonggongan".
+
+Saat itulah Puspita, yang rupanya mengikuti Barnaby, melompat ke atas meja kontrol dengan kelincahan yang selama ini disembunyikannya. Dengan satu kibasan ekor yang elegan dan penuh perhitungan, ia menyenggol gelas air putih Dr. Quibble – air "spesial" yang belum diminumnya – tepat ke panel kontrol utama perangkat berdengung itu.
+
+Percikan api beterbangan. Dengungan mesin berubah menjadi suara erangan sekarat. Lampu-lampu berkedip liar. Dan di ruang utama, terdengar simfoni suara yang telah lama hilang: gonggongan, meongan, kicauan, dan decitan yang membahana. Para hewan "terbangun", tampak bingung, sedikit basah (karena beberapa mangkuk air terguling dalam kekacauan), tetapi jelas-jelas kembali menjadi diri mereka sendiri. Seekor anjing Golden Retriever segera mulai mengejar ekornya sendiri dengan gembira. Burung beo mulai menirukan suara mesin rusak. Dan Puspita? Ia duduk di tengah kekacauan, menjilati cakarnya dengan ekspresi puas yang tak terbaca.
+
+Dr. Quibble hanya bisa menatap nanar pada reruntuhan rencananya yang ambisius dan basah. Barnaby meraih Puspita, memutuskan bahwa pendidikan tradisional mungkin lebih cocok untuk kucingnya. Setidaknya di rumah, satu-satunya "frekuensi sonik" yang perlu dikhawatirkan adalah suara pembuka kaleng makanan basah. Mungkin Puspita tidak belajar filsafat hari itu, tapi ia jelas telah memberikan pelajaran berharga tentang bahaya mencampur hidrasi dengan ambisi pasar modal yang tidak sehat.
+
+---
+**Illustration:** "A chaotic scene inside a bizarre pet school classroom. A Persian cat with a smug look nonchalantly knocks over a glass of water onto a complex, sparking machine labeled 'Psychic Stock Predictor 5000'. In the background, dogs are barking confusedly, birds are squawking, a hamster is running frantically on its wheel, and an eccentric scientist type in a lab coat (Dr. Quibble) looks horrified amidst the mayhem. The water dispenser in the corner has weird glowing wires attached to it."

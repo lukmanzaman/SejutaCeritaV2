@@ -1,0 +1,66 @@
+# Balada Genangan di Pusat Jajan Fata Morgana
+
+Pusat Jajan Samudra Rasa di lantai dasar Plaza Fata Morgana hari itu sedang mengalami fenomena yang, bagi pengunjung reguler, sudah dianggap sebagai bagian dari *ambience* unik tempat tersebut. Air setinggi mata kaki menggenang, mengalir tenang di antara meja-meja plastik berwarna cerah dan kursi-kursi yang beberapa di antaranya sudah mulai berkarat di bagian kaki karena paparan air asin misterius yang periodik ini. Fenomena pasang surut di dalam ruangan berpendingin udara ini sudah berlangsung selama tiga bulan terakhir, namun manajemen mal, dalam kebijaksanaannya yang tak terhingga, hanya memasang papan pengumuman kecil bertuliskan: "Mohon Maaf Atas Ketidaknyamanan Lantai yang Sedang Beradaptasi Secara Hidrologis".
+
+## ## Air Pasang dan Seporsi Soto Mengapung
+
+Pak Sobirin, pemilik kedai "Soto Tsunami Barokah", dengan tenang menyendok kuah panas ke dalam mangkuk yang dipegangnya sedikit lebih tinggi dari biasanya. Air keruh kecoklatan—campuran antara kuah soto yang tumpah, saus sambal yang larut, dan entah-apa-lagi yang dibawa arus dari sudut lain pujasera—beriak lembut di sekitar kakinya yang terbungkus sepatu bot karet setinggi lutut.
+
+"Tambah kerupuk udang, Mas?" tanyanya pada seorang pelanggan yang duduk di kursi tinggi, kakinya terangkat aman dari genangan. Pelanggan itu, seorang pemuda berkacamata tebal bernama Dodo, mengangguk sambil sibuk memotret genangan dengan ponselnya. "Buat konten, Pakde," ujarnya tanpa mengalihkan pandangan dari layar. "Judulnya: Sensasi Kuliner Akuatik di Tengah Kota Beton."
+
+Pak Sobirin hanya tersenyum maklum. Sejak 'anomali hidrologis' ini dimulai, kedainya malah semakin ramai. Beberapa orang datang karena penasaran, yang lain karena memang menyukai sensasi makan soto sambil merendam kaki. Pak Sobirin bahkan sudah menambahkan menu baru: "Soto Pasang Naik", yang disajikan dalam mangkuk lebih besar agar tidak mudah tumpah saat air mulai meninggi. Ia juga menjual pelampung mini berbentuk bebek untuk ponsel dan dompet. Inovasi adalah kunci bertahan hidup, bahkan jika medan perangnya adalah genangan misterius di pujasera.
+
+Di sudut lain, dekat tempat sampah yang kini lebih mirip pelampung raksasa, Mas Paijo, petugas kebersihan senior, sedang berusaha menyapu air dengan alat pel bergagang panjang. Usahanya sia-sia, tentu saja. Air datang dan pergi sesuka hatinya, mengikuti siklus aneh yang tampaknya berkorelasi dengan jam tayang sinetron Turki di televisi lobi mal. Mas Paijo sudah mencoba segalanya: dari mengepel biasa, menggunakan *vacuum cleaner* air (yang korsleting pada hari pertama), hingga mencoba membangun tanggul mini dari sisa tulang ayam dan tisu bekas (yang dengan cepat hanyut terbawa arus). Sekarang, ia lebih banyak bersandar pada alat pelnya, menatap genangan dengan tatapan filsuf yang baru saja kehilangan argumen melawan alam semesta.
+
+"Sudah nasib, Mas," katanya pada udara kosong, atau mungkin pada seekor kecoa yang berenang gaya punggung melewatinya. "Air ini punya kehendak sendiri. Mungkin dia lelah terus-terusan di luar, ingin merasakan dinginnya AC juga."
+
+Tiba-tiba, terdengar pengumuman dari pengeras suara mal, suaranya sedikit terdistorsi oleh gema air: *"Pemberitahuan kepada para pengunjung Pusat Jajan Samudra Rasa. Fase surut diperkirakan akan dimulai dalam lima belas menit. Mohon untuk tidak meninggalkan barang berharga di lantai. Manajemen tidak bertanggung jawab atas sandal jepit yang hanyut atau ikan teri yang tersesat."* Pengumuman ini diulang tiga kali, diselingi lagu pop Melayu lawas yang entah kenapa selalu diputar saat air akan surut.
+
+## ## Misteri Kerupuk Asin dan Teori Konspirasi Ikan Lele
+
+Bu Lilis, seorang ibu paruh baya dengan tas belanja penuh sayuran (ia selalu mampir ke pujasera sepulang dari pasar basah, menganggap genangan ini sebagai latihan rendam kaki gratis), sedang asyik memancing di dekat kedai es campur "Pelangi Tropis". Bukan memancing ikan sungguhan, tentu saja. Ia menggunakan joran mainan anaknya, dengan umpan sepotong kerupuk kulit yang diikat di ujung senar. Targetnya adalah kunci motornya yang jatuh dan kini entah berada di mana di dasar genangan keruh itu.
+
+"Dapat!" serunya tiba-tiba, menarik jorannya dengan hati-hati. Yang tersangkut di kail mainan itu bukan kunci motor, melainkan sebungkus kecil Kerupuk Asin Samudra, produk unggulan dari kios camilan "Renyah Jaya" di ujung lorong. Kemasannya sedikit basah, tapi isinya tampak masih utuh.
+
+"Ah, kerupuk lagi," keluh Bu Lilis. "Sudah tiga kali saya dapat ginian. Jangan-jangan memang ada konspirasi antara produsen kerupuk ini dengan penguasa air pasang." Ia melemparkan kembali kailnya dengan umpan baru: sepotong kecil tahu goreng.
+
+Kerupuk Asin Samudra memang menjadi fenomena tersendiri sejak pasang surut dimulai. Entah bagaimana, kerupuk ini sering ditemukan terapung atau terdampar di berbagai sudut pujasera setelah air surut. Beberapa orang mulai berteori. Ada yang bilang kerupuk itu sengaja disebar oleh pemilik kios untuk promosi gerilya. Ada yang berbisik bahwa kandungan garamnya yang luar biasa tinggi (labelnya mengklaim "Rasa Laut Asli Hingga ke Molekul Terakhir!") entah bagaimana menarik air pasang. Teori paling liar datang dari seorang mahasiswa jurusan Sastra Jawa Kuno yang sering nongkrong di sana: kerupuk itu adalah persembahan untuk Nyi Roro Kidul versi urban yang bosan dengan pantai dan kini lebih suka suasana mal.
+
+Pak Hartono, manajer Plaza Fata Morgana, sama sekali tidak ambil pusing dengan fenomena air pasang maupun teori konspirasi kerupuk asin. Duduk di kantornya yang nyaman di lantai lima, ia lebih sibuk menganalisis data penggunaan tisu toilet di seluruh mal. Baginya, pasang surut di pujasera hanyalah masalah minor terkait pipa pembuangan yang mungkin sedikit tersumbat oleh lemak sate kambing. "Sudah saya instruksikan bagian teknik untuk menyiramnya dengan air panas seminggu sekali," katanya pada asistennya, sambil menunjuk grafik batang yang menunjukkan puncak penggunaan tisu terjadi setiap Senin pagi. "Prioritas kita adalah efisiensi operasional, bukan genangan estetis."
+
+Tanpa sepengetahuannya, di sudut kantornya, sebuah akuarium kecil berisi seekor ikan cupang bernama Budi berkedip-kedip lampunya secara tidak beraturan. Pompa airnya mengeluarkan suara *gluk-gluk* aneh setiap beberapa jam, dan setiap kali suara itu mencapai nada tertentu, permukaan air di pujasera empat lantai di bawahnya mulai beriak.
+
+## ## Fase Surut dan Penemuan Tak Terduga
+
+Sesuai pengumuman, lima belas menit kemudian, air mulai surut. Prosesnya tidak sedramatis air pasang. Air hanya perlahan-lahan meresap ke dalam lantai keramik, seolah-olah lantai itu memiliki pori-pori raksasa yang haus. Dalam waktu setengah jam, lantai pujasera kembali kering, meninggalkan lapisan tipis garam halus dan berbagai macam 'harta karun' yang terdampar.
+
+Mas Paijo memulai tugasnya dengan semangat baru. Fase surut adalah momennya untuk bersinar. Ia menyapu remah-remah makanan, tisu basah, beberapa koin receh, sepotong sandal jepit sebelah kiri, dan tentu saja, beberapa bungkus Kerupuk Asin Samudra. Ia mengumpulkan semua kerupuk itu dalam kantong plastik terpisah. "Lumayan buat teman minum kopi nanti," gumamnya.
+
+Dodo si pembuat konten sudah pergi, mungkin mencari fenomena aneh lainnya untuk diabadikan. Bu Lilis akhirnya menemukan kunci motornya, tersangkut di kaki meja kedai jus buah. Ia membersihkannya dengan tisu, mengomel tentang betapa merepotkannya mencari kunci di 'dasar laut' pujasera.
+
+Pak Sobirin mulai membersihkan area kedainya, mengelap meja dan kursi yang basah. Ia menumpuk sepatu bot karetnya di sudut, siap digunakan lagi untuk fase pasang berikutnya yang biasanya datang sekitar jam makan malam. Ia memperhatikan sesuatu yang aneh di lantai dekat etalase sotonya. Sebuah benda pipih, berwarna perak, berkilauan di bawah cahaya lampu neon.
+
+Dengan hati-hati, ia mengambilnya. Benda itu ternyata adalah sisik ikan berukuran tak wajar, sebesar telapak tangan orang dewasa. Sisik itu terasa dingin dan halus, dengan pola rumit yang samar-samar menyerupai denah Plaza Fata Morgana itu sendiri. Pak Sobirin mengerutkan kening. Ia sudah biasa menemukan hal-hal aneh setelah air surut—dari bintang laut mini hingga pesan dalam botol berisi keluhan tentang harga parkir—tapi sisik sebesar ini baru pertama kali.
+
+Ia memasukkan sisik itu ke dalam saku celemeknya, memutuskan untuk tidak terlalu memikirkannya. Mungkin hanya sisik ikan gabus raksasa yang entah bagaimana tersesat dari sungai terdekat, terbawa arus 'bawah tanah' yang sama yang menyebabkan pasang surut ini. Logika sederhana lebih menenangkan daripada memikirkan kemungkinan adanya makhluk laut mistis yang gemar makan soto.
+
+Sementara itu, di kios "Renyah Jaya", pemiliknya, Pak Kumis (nama aslinya Sugeng, tapi semua orang memanggilnya Pak Kumis karena kumisnya yang melintang bagai gagang pintu), sedang menghitung stok Kerupuk Asin Samudra. Stoknya menipis lebih cepat dari biasanya.
+
+"Laris manis tanjung kimpul," senandungnya riang. Ia tidak tahu menahu mengapa kerupuknya begitu populer belakangan ini, atau mengapa bungkusannya sering ditemukan berserakan setelah air surut. Ia hanya berasumsi bahwa orang-orang sangat menyukai rasa asinnya yang ekstrem itu. Ia bahkan tidak menyadari bahwa formula rahasia kerupuknya, yang ia dapat dari mimpi setelah makan durian terlalu banyak, mengandung sejenis garam langka yang bereaksi aneh terhadap fluktuasi medan kuantum minor—seperti yang dihasilkan oleh pompa akuarium Budi yang rusak di kantor Pak Hartono.
+
+## ## Malam Tiba, Siklus Berulang
+
+Malam mulai turun di luar jendela Plaza Fata Morgana. Lampu-lampu di pujasera menyala lebih terang, menciptakan pantulan surealis pada lantai keramik yang kini sudah kering sempurna, namun masih menyisakan jejak garam halus seperti debu perak. Pengunjung mulai berdatangan lagi untuk makan malam.
+
+Pak Sobirin kembali mengenakan sepatu botnya. Ia sudah hafal polanya. Sekitar pukul tujuh malam, lantai akan mulai terasa lembab. Lalu terdengar suara *gluk-gluk* samar dari arah langit-langit (yang sebenarnya berasal dari kantor Pak Hartono di lantai lima, tapi siapa yang tahu?). Tak lama kemudian, air akan mulai merembes naik dari celah-celah lantai, perlahan tapi pasti, memulai siklus pasang sekali lagi.
+
+Bu Lilis sudah pulang, tapi beberapa pengunjung baru datang membawa peralatan 'anti-basah' mereka sendiri: ada yang memakai sandal gunung, ada yang membawa kursi lipat kecil agar bisa duduk lebih tinggi, bahkan ada sekelompok mahasiswa yang datang membawa perahu karet mini. Mereka memesan makanan, mengobrol, tertawa, seolah makan malam di tengah genangan air asin setinggi mata kaki adalah hal paling normal di dunia.
+
+Mas Paijo bersandar lagi di alat pelnya, kali ini sambil mengunyah Kerupuk Asin Samudra yang ia kumpulkan tadi sore. Rasanya memang luar biasa asin, sampai membuat lidahnya terasa sedikit kebas. "Mungkin air pasang ini datang karena rindu rasa asin kerupuk ini," pikirnya dalam hati, sebuah teori yang lebih masuk akal baginya daripada masalah pipa tersumbat.
+
+Di kantornya, Pak Hartono akhirnya selesai dengan analisis tisu toiletnya. Ia mematikan komputer, meregangkan badan, dan melirik ke arah akuarium Budi. Lampunya masih berkedip aneh, dan suara *gluk-gluk* dari pompanya terdengar lebih keras malam ini. "Besok harus panggil tukang servis akuarium," gumamnya. Ia sama sekali tidak menyadari bahwa 'kerusakan kecil' pada pompa ikan cupangnya adalah episentrum dari seluruh anomali hidrologis di pusat jajanan empat lantai di bawahnya. Ikan cupang Budi, di dalam tankinya, meniupkan satu gelembung udara besar, seolah setuju.
+
+Di bawah, air terus naik. Pak Sobirin dengan sigap menyajikan "Soto Pasang Naik" kepada pelanggan yang duduk di perahu karet. Kuah soto panas mengepul, aromanya bercampur dengan bau samar garam laut dan desinfektan lantai. Di suatu tempat di bawah genangan keruh itu, sisik ikan raksasa yang tadi ditemukan Pak Sobirin mungkin mulai berdenyut pelan, merespon getaran aneh dari pompa akuarium Budi dan konsentrasi garam yang meningkat dari remah-remah Kerupuk Asin Samudra yang larut dalam air. Siklus absurd di Pusat Jajan Samudra Rasa terus berlanjut, sebuah komedi sehari-hari tentang adaptasi, ketidakpedulian, dan misteri air asin di tempat yang paling tidak terduga. Mungkin besok akan ada penemuan baru yang terdampar, mungkin gurita kecil yang mencari jalan pulang, atau mungkin hanya lebih banyak bungkus kerupuk asin. Siapa tahu? Di Plaza Fata Morgana, logika sudah lama menyerah pada arus.
+
+---
+**Illustration:** "A bustling Indonesian food court interior with water pooling ankle-deep around brightly colored plastic tables and chairs. A vendor in knee-high rubber boots calmly ladles soup ('Soto Tsunami') while customers eat with their feet lifted or sit in a small inflatable raft. A janitor leans defeatedly on his mop amidst the shallow water. Floating debris includes stray flip-flops and packets of 'Kerupuk Asin Samudra' crackers. The overall mood is absurdly normal despite the indoor tide."

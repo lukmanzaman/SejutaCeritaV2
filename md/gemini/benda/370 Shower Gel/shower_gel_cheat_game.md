@@ -1,0 +1,40 @@
+# Sabun Mandi Penembus Realitas Permainan
+
+## Ketika Kebersihan Membawa Kecurangan
+
+Barry Muntaha adalah tipe pria yang nasib baiknya sering kali tertinggal bus, ketinggalan kereta, atau sekadar lupa alamat rumahnya. Hidupnya adalah serangkaian kejadian nyaris—nyaris dapat promosi, nyaris menang undian, nyaris berhasil memasak telur mata sapi tanpa kuningnya pecah. Satu-satunya pelariannya adalah "Kosmik Kombat XIII," sebuah permainan video daring yang terkenal brutal dan tidak adil, di mana ia secara konsisten menempati peringkat terbawah, tepat di atas pemain yang koneksi internetnya diputus paksa oleh induk semangnya karena telat bayar sewa.
+
+Suatu sore yang lembap dan penuh keputusasaan, setelah kalah telak untuk ke-87 kalinya hari itu (lawannya adalah bot level pemula yang menurut rumor sengaja diprogram untuk sesekali mengalah agar pemain tidak bunuh diri), Barry kehabisan sabun mandi. Perjalanan muram ke minimarket terdekat membawanya pada sebuah produk baru yang berkilauan di rak paling bawah, terjepit di antara deodoran diskon dan obat kumur rasa durian. Namanya bombastis: "Aroma Kejayaan Subuh - Gel Mandi Pembangkit Potensi Terpendam." Botolnya berwarna ungu elektrik dengan deskripsi samar yang menjanjikan "sensasi kemenangan yang meresap hingga ke pori-pori terdalam." Harganya anehnya murah, seolah produsennya lebih tertarik menyebarkan produk ini daripada mencari untung. Barry, yang prinsip ekonominya adalah "murah dulu, menyesal kemudian," membelinya tanpa pikir panjang.
+
+Malamnya, setelah sesi permainan yang kembali berakhir dengan kekalahan memalukan, Barry mencoba gel mandi barunya. Aromanya aneh—campuran antara udara setelah badai petir, roti panggang yang sedikit gosong, dan samar-samar bau ozon. Tidak persis seperti 'Kejayaan Subuh', lebih mirip 'Kecelakaan Laboratorium Senin Pagi'. Namun, saat ia kembali duduk di depan komputernya untuk satu ronde terakhir "Kosmik Kombat XIII" sebelum menyerah pada takdir pecundangnya, sesuatu yang ajaib terjadi.
+
+Karakter petarungnya, Zorg si Pembelah Galaksi (yang biasanya lebih mirip Zorg si Tersandung Kerikil), tiba-tiba bergerak dengan kelincahan yang belum pernah terjadi sebelumnya. Tembakannya selalu tepat sasaran. Serangan spesial yang biasanya membutuhkan kombinasi 15 tombol rumit kini bisa diaktifkan hanya dengan memencet tombol spasi sambil bersin. Lawannya, seorang pemain peringkat tinggi dengan nama pengguna "RajaJagad69", takluk dalam waktu kurang dari tiga menit. Barry ternganga. Ini bukan keahlian. Ini bukan keberuntungan. Ini... ini cheat!
+
+## Aroma Misterius dan Kode Tak Terduga
+
+Barry, yang otaknya biasanya bekerja secepat modem dial-up di tahun 1998, mulai menghubungkan titik-titik. Satu-satunya hal berbeda yang ia lakukan malam ini adalah menggunakan sabun mandi baru itu. Mungkinkah? Mungkinkah sebuah gel mandi seharga kopi saset bisa mengaktifkan cheat di game online paling aman di galaksi Bima Sakti bagian pinggiran? Itu gagasan yang sangat absurd, bahkan untuk standar Barry yang sering kali menganggap iklan televisi sebagai sumber berita terpercaya.
+
+Ia mencoba lagi. Mandi lagi dengan "Aroma Kejayaan Subuh," lalu main lagi. Hasilnya sama. Kemenangan demi kemenangan diraih dengan mudah. Ia bahkan berhasil mengalahkan juara bertahan turnamen mingguan, seorang remaja Korea Selatan yang dikabarkan bisa bermain sambil tidur dan meracik kimchi sekaligus. Papan peringkatnya meroket. Reputasinya berubah dari "karung tinju digital" menjadi "dewa permainan misterius."
+
+Namun, ada yang aneh. Cheat ini tidak konsisten. Kadang ia mendapatkan tembakan tak terbatas, kadang lompatan super tinggi, kadang kemampuan untuk mengubah musuh menjadi pot bunga kaktus (yang secara mengejutkan efektif untuk memblokir jalan). Tidak ada pola yang jelas. Satu-satunya pemicu yang pasti adalah mandi dengan gel ungu beraroma aneh itu.
+
+Barry mulai bereksperimen. Mandi hanya di lengan kiri? Cheat hanya aktif untuk senjata di tangan kiri. Mandi sambil mendengarkan lagu dangdut koplo? Karakter gamenya mulai menari secara acak di tengah pertempuran. Mandi dengan air dingin? Cheatnya menjadi lebih defensif, seperti perisai tak terlihat yang berbau samar seperti roti gosong.
+
+Obsesinya beralih dari memenangkan game menjadi memahami sabun itu. Ia membaca daftar komposisi di botolnya: Aqua, Sodium Laureth Sulfate, Parfum (yang ini ditulis sangat kecil), Ekstrak Bunga Wijaya Kusuma Langka (yang ia ragu benar-benar ada), dan sebuah zat misterius bernama "Konduktor Bio-Resonansi Zeta-7." Barry mencoba mencari zat terakhir di internet, namun mesin pencarinya hanya memberikan hasil berupa forum teori konspirasi tentang kadal penjelajah waktu dan resep kue bolu pandan.
+
+## Efek Samping yang Tidak Tercantum di Botol
+
+Kehidupan Barry berubah. Ia menjadi legenda di dunia "Kosmik Kombat XIII." Namun, kejayaan digitalnya mulai merembes ke dunia nyata dengan cara yang tidak menyenangkan. Setelah mandi, ia kadang mendapati dirinya bisa membuka kunci pintu rumah hanya dengan menatapnya intens. Atau saat ia memesan kopi, barista memberinya tiga gelas gratis dengan senyum kaku seolah diprogram. Suatu kali, saat terjebak macet, mobil di depannya tiba-tiba melayang beberapa senti dari tanah sebelum jatuh kembali dengan bunyi 'gedebuk'. Pengemudinya keluar, memeriksa ban mobilnya dengan bingung, sama sekali tidak menyadari Barry baru saja tanpa sengaja mengaktifkan 'cheat mode' lalu lintas.
+
+Situasi memuncak ketika Barry, setelah mandi ekstra lama dengan harapan mendapatkan cheat 'kekayaan tak terbatas', malah membuat semua lampu di kompleks perumahannya berkedip-kedip mengikuti irama detak jantungnya. Tetangganya mulai berbisik tentang hantu atau gangguan listrik skala besar. Pak RT bahkan menyarankan diadakannya ruwatan massal.
+
+Barry menyadari bahwa "Aroma Kejayaan Subuh" bukanlah sekadar cheat game. Itu adalah semacam... peretasan realitas tingkat rendah dengan efek samping yang semakin merepotkan. Zat "Konduktor Bio-Resonansi Zeta-7" itu tampaknya berinteraksi dengan medan bio-elektriknya, menciptakan anomali lokal yang kebetulan termanifestasi sebagai cheat di dalam struktur logika permainan video, tetapi juga sebagai gangguan minor pada hukum fisika di sekitarnya.
+
+Ia mencoba berhenti menggunakan sabun itu. Tapi godaan untuk kembali menjadi raja "Kosmik Kombat XIII" terlalu besar. Ditambah lagi, sisa sabun mandinya yang lama kini terasa membosankan, seperti kembali menggunakan ponsel poliponik setelah terbiasa dengan smartphone terbaru.
+
+Akhirnya, dalam sebuah momen kejernihan yang langka (mungkin karena efek sabunnya mulai luntur), Barry mengambil keputusan drastis. Ia membawa botol "Aroma Kejayaan Subuh" yang tersisa ke halaman belakang, menggali lubang kecil di dekat pohon mangga tetangga (yang buahnya selalu jatuh ke halaman rumahnya), dan mengubur botol itu dalam-dalam.
+
+Kembali ke depan komputernya, ia login ke "Kosmik Kombat XIII." Tanpa kekuatan sabun ajaib, ia langsung kalah di ronde pertama. Peringkatnya mulai merosot kembali ke habitat aslinya di dasar jurang. Tapi anehnya, Barry merasa lega. Setidaknya, lampu di rumahnya tidak lagi berkedip-kedip aneh, dan ia tidak perlu khawatir secara tidak sengaja mengubah kucing tetangga menjadi teko teh. Mungkin menjadi pemain payah yang jujur lebih baik daripada menjadi juara curang yang berisiko memicu kiamat kecil-kecilan setiap kali mandi. Lagipula, setidaknya sekarang ia punya cerita absurd untuk diceritakan—jika ada yang mau percaya.
+
+---
+**Illustration:** "A slightly panicked man in a towel, Barry Muntaha, standing in his messy room, looking bewildered as his computer monitor shows his video game character from 'Kosmik Kombat XIII' inexplicably turning an enemy spaceship into a giant, floating rubber duck, while outside his window, a neighbor's cat briefly flickers like a faulty hologram. The shower gel bottle, labeled 'Aroma Kejayaan Subuh', sits innocently on his desk emitting a faint purple glow and a wisp of smoke smelling vaguely of burnt toast."

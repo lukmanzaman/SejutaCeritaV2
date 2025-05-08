@@ -1,0 +1,62 @@
+# Balada Kuapan di Lantai Bursa Paling Absurd Sedunia
+
+Pak Djarwo Bengong menatap layar monitor dengan intensitas yang biasanya hanya ia cadangkan untuk mengamati semut berbaris di retakan dinding kantornya. Di layar itu, angka-angka dan simbol-simbol aneh berkelap-kelip seperti kunang-kunang mabuk tuak. Ini bukan Bursa Efek Jakarta atau Nyu Yok Stok Ekschange yang membosankan itu. Ini adalah Bursa Efek Konsep Absurd (BEKA), tempat orang memperdagangkan saham-saham seperti PT Mimpi Basah Siang Bolong Tbk (MIMPI), Koperasi Penyesalan Setelah Makan Gorengan (SESAL), atau yang paling populer belakangan ini, Dana Investasi Kolektif Kebosanan Kronis (BOSAN). Dan Pak Djarwo, seorang pegawai rendahan di Departemen Pengarsipan Stapler Bekas, sedang di ambang keputusan finansial terbesar dalam hidupnya yang datar.
+
+## ## Kuapan Pertama Sebagai Sinyal Kosmik (Atau Mungkin Hanya Kurang Tidur)
+
+Kantor Pak Djarwo, terletak di lantai 42 Gedung Menara Linu Panggul di Kota Alun-Alun Tak Berujung, adalah sebuah monumen untuk kemonotonan. Dindingnya berwarna krem pudar yang mengingatkan pada warna roti tawar yang sudah seminggu terbuka. Udara beraroma campuran unik antara kertas tua, pengharum ruangan rasa melati sintetis, dan keputusasaan ringan. Satu-satunya benda berwarna di mejanya adalah Kalkulator Melodi Dangdut kesayangannya, sebuah artefak teknologi dari era lampau yang akan memainkan cuplikan lagu dangdut koplo setiap kali tombol sama dengan (=) ditekan. Kadang-kadang, kalkulator itu suka ngadat dan memainkan melodi yang salah, atau bahkan hanya mendesis lirih.
+
+Hari itu, tingkat kebosanan Pak Djarwo mencapai level yang belum pernah terpetakan sebelumnya. Pekerjaannya mengarsipkan stapler bekas berdasarkan tingkat kekaratan dan potensi tetanus sudah selesai ia kerjakan—untuk bulan ini. Rekan kerjanya, Ibu Ratna Menguap, sedang berkompetisi sengit dengan mesin fotokopi dalam lomba mengeluarkan suara dengkuran paling keras. Di luar jendela, awan-awan berbentuk seperti kembang kol raksasa bergerak dengan kelambanan yang menyiksa.
+
+Tiba-tiba, sebuah kuapan dahsyat mengguncang tubuh kurus Pak Djarwo. Kuapan itu begitu lebar, begitu dalam, begitu… signifikan. Rahangnya terasa hampir lepas. Saat puncak kuapan tercapai, matanya yang berair menangkap pergerakan di layar BEKA. Saham BOSAN baru saja naik 0.01 poin. Sebuah ilham, atau mungkin hanya efek samping kekurangan oksigen ke otak, menyambar Pak Djarwo. Bagaimana jika... bagaimana jika kuapannya adalah sinyal? Sinyal dari alam semesta, atau setidaknya dari sistem metabolismenya yang lelah, tentang pergerakan pasar?
+
+Logika absurd ini terasa begitu menyegarkan di tengah gurun kebosanannya. Ia memutuskan: ia akan bermain saham, dan kuapannya akan menjadi penasihat investasinya. Semakin lebar kuapannya, semakin besar jumlah lot yang akan ia beli. Jika kuapannya diiringi bunyi "krek" di leher, itu pertanda untuk menahan. Jika kuapannya sampai membuatnya menitikkan air mata, itu saatnya jual. Ini adalah sistem yang sempurna dalam ketidakmasukakalannya.
+
+## ## Memasuki Sarang Pialang Nyentrik
+
+Dengan tekad membara (atau setidaknya hangat suam-suam kuku), Pak Djarwo menghubungi pialang sahamnya, seorang figur legendaris di dunia BEKA yang dikenal sebagai Broker Semprul. Broker Semprul tidak memiliki kantor fisik. Ia beroperasi dari sebuah gerobak bakso modifikasi yang mangkal secara nomaden di sudut-sudut Kota Alun-Alun Tak Berujung yang paling tidak terduga. Komunikasinya pun unik. Ia menolak menggunakan telepon atau email, menganggapnya terlalu... biasa. Broker Semprul hanya menerima instruksi melalui pantomim atau, jika klien bersikeras, melalui syair-syair epik yang harus dideklamasikan dengan penghayatan penuh di depan gerobaknya, tak peduli hujan badai atau razia Satpol PP.
+
+Pak Djarwo menemukan gerobak Broker Semprul hari itu di dekat Patung Ikan Lele Berkumis Melintang, sebuah monumen kota yang didedikasikan untuk seekor ikan lele yang konon pernah memprediksi hasil pemilihan lurah secara akurat. Broker Semprul, seorang pria kurus dengan kacamata tebal dan rambut yang ditata menyerupai grafik saham naik-turun, sedang serius mengelap mangkuk bakso sambil bersenandung lagu tentang volatilitas pasar pagi.
+
+"Broker Semprul," Pak Djarwo memulai, mencoba terdengar meyakinkan. Ia kemudian melakukan serangkaian gerakan pantomim yang rumit: ia menguap selebar mungkin, menunjuk ke arah langit (simbol potensi tak terbatas), lalu menggosok-gosokkan kedua telapak tangannya (simbol uang, tentu saja). Ia mengakhiri penampilannya dengan menunjuk logo BOSAN yang samar-samar terlihat di layar tablet butut milik sang broker.
+
+Broker Semprul mengamati dengan saksama, sesekali mengangguk atau mengernyitkan dahi. Setelah Pak Djarwo selesai, sang broker terdiam sejenak, lalu membalas dengan serangkaian gerakan balet yang aneh, melibatkan putaran cepat, lompatan kecil, dan ekspresi wajah yang berubah-ubah antara optimisme hati-hati dan keraguan filosofis. Akhirnya, ia mengacungkan jempolnya. Transaksi disetujui. Pak Djarwo baru saja menginvestasikan seluruh tabungan pensiunnya—yang jumlahnya cukup untuk membeli sekitar tiga gerobak bakso standar—ke dalam saham Kebosanan Kronis, berdasarkan sebuah kuapan.
+
+## ## Metode Kuapan Mengguncang Pasar
+
+Ajaibnya, metode investasi Pak Djarwo berhasil. Luar biasa berhasil. Setiap kali ia menguap lebar di kantor, saham BOSAN naik tipis. Ketika ia hampir tertidur di rapat evaluasi kinerja kuartalan (yang membahas pentingnya efisiensi penggunaan klip kertas), ia menguap sampai mengeluarkan air mata, dan segera menjual sebagian kecil sahamnya tepat sebelum koreksi pasar minor terjadi. Kalkulator Melodi Dangdut-nya kadang memainkan nada sumbang saat ia hendak mengambil keputusan beli yang terlalu gegabah, yang ia tafsirkan sebagai peringatan dari "entitas finansial gaib" (padahal mungkin hanya baterainya yang mau habis).
+
+Berita tentang "Investor Kuapan" mulai menyebar di kalangan komunitas BEKA yang aneh. Orang-orang mulai memperhatikan frekuensi dan intensitas kuapan Pak Djarwo. Sebuah buletin finansial bawah tanah, "Bisikan Bursa Bawah Bantal," bahkan menerbitkan grafik mingguan yang memetakan pola kuapan Pak Djarwo terhadap pergerakan Indeks Don Jon Absurd Composite (DJAC).
+
+Kantor Pak Djarwo mendadak menjadi pusat perhatian. Orang-orang dari departemen lain—bahkan dari Departemen Pengembangan Aroma Kaus Kaki Baru—mulai sering mampir hanya untuk "berkonsultasi," yang sebenarnya berarti mengamati apakah Pak Djarwo terlihat mengantuk atau tidak. Ibu Ratna Menguap, yang awalnya merasa tersaingi, kini justru bangga karena suasana monoton di departemen mereka ternyata berkontribusi pada kesuksesan finansial rekan kerjanya. Ia bahkan mulai menjual "Air Mineral Bekas Kumur Pak Djarwo" dengan klaim dapat meningkatkan intuisi pasar (dan tentu saja, itu laku keras).
+
+Pak Djarwo, yang pada dasarnya hanya ingin mengusir kebosanan, kini malah dibebani oleh ekspektasi pasar. Setiap kuapannya diteliti. Setiap kedipan matanya dianalisis. Kebosanannya, ironisnya, menjadi semakin terstruktur dan penuh tekanan. Ia mulai merindukan hari-hari ketika satu-satunya keputusannya adalah memilih antara stapler berkarat sedang atau berkarat parah.
+
+## ## Kalkulator Dangdut dan Prediksi Akhir Zaman (Versi Pasar Modal)
+
+Puncak ketenaran Pak Djarwo terjadi saat ia diundang menjadi pembicara tamu di Konferensi Tahunan Investor Konsep Absurd (KONTAK), yang diadakan di sebuah gedung opera tua yang interiornya didekorasi ulang menyerupai bagian dalam mesin pinball raksasa. Ia diminta berbagi "rahasia sukses"-nya.
+
+Berdiri di podium, di bawah sorotan lampu yang membuatnya berkeringat dan semakin mengantuk, Pak Djarwo merasa canggung. Ia hanya membawa Kalkulator Melodi Dangdut kesayangannya. Ketika ditanya tentang prediksinya untuk saham "Harapan Palsu Pagi Hari" (PALSU), Pak Djarwo, karena gugup, tanpa sengaja menekan tombol akar kuadrat (√) pada kalkulatornya. Alih-alih menampilkan angka, kalkulator itu mengeluarkan suara desisan statis yang panjang, diikuti melodi dangdut koplo yang temponya dipercepat dua kali lipat, lalu mati total.
+
+Hening sejenak. Kemudian, seseorang di barisan depan berteriak, "Itu dia! Sinyalnya! Jual semua PALSU! Kalkulatornya bilang pasar akan *koplo* lalu *mati*!"
+
+Dalam sekejap, terjadi kepanikan. Para investor—yang terdiri dari pensiunan filsuf, penyair gagal, ahli teori konspirasi, dan beberapa ibu rumah tangga yang bosan—serempak mengeluarkan ponsel pintar berbentuk aneh mereka (ada yang berbentuk terung, ada yang seperti sandal jepit) dan mulai menjual saham PALSU secara membabi buta. Broker Semprul, yang hadir dengan gerobak baksonya (ia berhasil menyelinap masuk dengan menyamar sebagai stan katering), terlihat melakukan gerakan pantomim panik yang menyerupai ayam kehilangan kepala.
+
+Harga saham PALSU anjlok. Namun, anehnya, saham BOSAN malah meroket. Kenapa? Teori yang berkembang di kalangan analis pasar absurd adalah: kepanikan massal akibat prediksi Kalkulator Dangdut Pak Djarwo justru menciptakan gelombang kebosanan baru yang masif di antara para investor yang tadinya berharap cepat kaya dari saham PALSU. Mereka kini kembali ke zona nyaman mereka: merasa bosan dan meratapi nasib, sehingga permintaan akan saham BOSAN meningkat drastis.
+
+Pak Djarwo, sang katalisator kekacauan, hanya bisa berdiri terpaku di podium, memandangi kalkulatornya yang kini benar-benar mati. Ia tidak kaya mendadak, tidak juga bangkrut total. Portofolionya naik sedikit karena lonjakan BOSAN, tapi ia merasa lebih lelah dan bingung dari sebelumnya. Ia berhasil mengguncang pasar modal paling absurd di dunia hanya dengan sebuah kuapan dan kalkulator rusak.
+
+## ## Kembali ke Arsip Stapler, Dengan Sedikit Perbedaan
+
+Beberapa minggu setelah insiden KONTAK, demam "Investasi Kuapan" mulai mereda. Pasar kembali ke tingkat keanehan normalnya. Saham "Tawa Tertahan Saat Rapat" (HAHA) naik sedikit, sementara "Optimisme Berlebihan Hari Senin" (SENIN) cenderung stagnan. Pak Djarwo kembali ke rutinitasnya di Departemen Pengarsipan Stapler Bekas.
+
+Namun, sesuatu telah berubah. Kebosanannya kini terasa berbeda. Bukan lagi kebosanan datar yang pasif, melainkan kebosanan yang mengandung sedikit ironi, sedikit kenangan akan absurditas yang pernah ia ciptakan. Ia masih menguap, tentu saja, tapi kini kuapannya tidak lagi terasa seperti sinyal kosmik. Rasanya hanya seperti... menguap.
+
+Ia mencoba memperbaiki Kalkulator Melodi Dangdut-nya, namun tidak berhasil. Benda itu kini menjadi pajangan bisu di mejanya, sebuah monumen kecil untuk petualangan finansialnya yang ganjil. Kadang-kadang, saat ia merasa sangat jenuh, ia akan menekan tombol sama dengan (=) di kalkulator mati itu, hanya untuk mendengar keheningan yang dihasilkannya. Anehnya, keheningan itu terasa lebih menghibur daripada melodi dangdut koplo mana pun.
+
+Broker Semprul sesekali masih mengiriminya kartu pos bergambar grafik saham abstrak dengan pesan-pesan samar ditulis dalam bentuk puisi haiku di baliknya. Ibu Ratna Menguap mencoba meluncurkan produk baru, "Debu Meja Kerja Pak Djarwo (Edisi Terbatas)," tapi kali ini tidak laku.
+
+Pak Djarwo menemukan cara baru untuk mengatasi kebosanan. Ia mulai mengumpulkan karet gelang bekas dan merangkainya menjadi replika Patung Ikan Lele Berkumis Melintang skala 1:50. Ini adalah pekerjaan yang membutuhkan konsentrasi tinggi, ketelitian, dan sama sekali tidak ada hubungannya dengan pasar saham atau kuapan. Ia merasa cukup puas. Mungkin, pikirnya, kebosanan itu sendiri bukanlah masalah yang harus dipecahkan, melainkan kanvas kosong tempat kita bisa melukis keanehan-keanehan kecil kita sendiri. Atau mungkin ia hanya perlu tidur siang. Sulit untuk memastikannya. Yang jelas, arsip stapler bekas menunggunya, dan entah kenapa, hari itu warnanya tidak lagi tampak sekrem biasanya.
+
+---
+**Illustration:** "A slightly disheveled Indonesian man, Pak Djarwo, standing awkwardly at a podium in a bizarrely decorated opera house (like the inside of a pinball machine). He's holding a dead, old-fashioned calculator that plays dangdut music. In front of him, a chaotic crowd of eccentric investors (philosophers, conspiracy theorists) are panicking, frantically using weirdly shaped phones (eggplant-shaped, flip-flop shaped). In the background, a street food cart labeled 'Broker Semprul' is visible, with the broker doing panicked ballet moves."

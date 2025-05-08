@@ -1,0 +1,48 @@
+# Bangku Berlumut Menuju Pencerahan Atau Kebingungan
+
+## Episentrum Kehijauan yang Meresahkan
+
+Sekolah Menengah Atas Tunas Bangsa adalah institusi pendidikan yang membanggakan dirinya karena tiga hal: tingkat kelulusan yang nyaris sempurna (jika Anda mengabaikan tahun ketika sistem komputer salah menghitung dan meluluskan seekor kucing liar yang sering nongkrong di kantin), tim bola volinya yang entah bagaimana selalu berhasil mencapai semifinal meskipun separuh anggotanya menganggap net sebagai hiasan opsional, dan koleksi bangku kayu jati era kolonial yang kini lebih mirip artefak arkeologi daripada perabot fungsional.
+
+Namun, belakangan ini, reputasi sekolah sedikit tercoreng oleh fenomena baru yang aneh, meresahkan, dan berwarna hijau neon: infestasi ganggang. Bukan sembarang ganggang yang tumbuh di kolam ikan atau dinding kamar mandi yang lembap. Ini adalah jenis ganggang yang sangat spesifik, *Algorithmus scholasticus* (nama sementara yang diberikan oleh satu-satunya orang yang antusias dengan kejadian ini), yang memilih habitat eksklusifnya di permukaan bangku-bangku kayu jati kelas 11 IPA 2. Hanya di sana. Tidak di kelas lain, tidak di meja guru, apalagi di potret kepala sekolah yang tergantung miring di lobi.
+
+Bagi sebagian besar siswa dan guru, ini adalah gangguan. Noda hijau yang lengket, bau samar seperti kaus kaki basah yang terlupakan di dasar tas olahraga, dan sensasi geli yang aneh saat siku tak sengaja menyentuhnya. Tapi bagi Pak Hardiman, guru Biologi Lanjutan merangkap Kepala Divisi Amatir Studi Lumut dan Kerabatnya, ini adalah panggilan alam semesta. "Anak-anak," serunya pada suatu pagi yang cerah, sambil mengamati sepetak ganggang di Bangku Nomor 12 dengan kaca pembesar seukuran piring makan, "Kita sedang menyaksikan evolusi mikro di depan mata kita! Ini bukan sekadar noda, ini... ini adalah simfoni kehidupan bersel satu!"
+
+Budi Santoso, penghuni sementara Bangku Nomor 12 yang sial, hanya bisa mendesah. Evolusi mikro atau bukan, yang ia tahu hanyalah lengan kemeja seragam barunya kini memiliki bercak hijau permanen yang membuatnya tampak seperti baru saja bergulat dengan Shrek.
+
+## Observasi Partisipatif dan Formulir yang Hilang
+
+Masalahnya tidak berhenti pada estetika dan kebersihan. Murid-murid yang duduk di bangku-bangku yang terinfeksi mulai melaporkan efek samping yang... menarik. Siti, yang duduk di Bangku Nomor 7, tiba-tiba terkikik geli selama pelajaran Matematika tentang logaritma, mengklaim bahwa angka-angka itu "menari waltz". Doni dari Bangku Nomor 15 mendadak fasih berbahasa Swahili, meskipun yang ia ucapkan sebenarnya adalah lirik lagu dangdut koplo dengan aksen aneh. Dan Rina (Bangku Nomor 4) mengembangkan obsesi mendalam pada pola awan kumulonimbus, menggambar bentuk-bentuknya di setiap permukaan kosong, termasuk punggung Budi.
+
+Pak Hardiman, tentu saja, berada di puncak kegembiraan. "Fenomena psiko-algal!" serunya, mencatat dengan penuh semangat di buku catatan kumalnya. "Ganggang ini mungkin melepaskan spora psikoaktif ringan! Kita harus melakukan studi! Observasi partisipatif!"
+
+Maka dimulailah "Proyek Observasi Partisipatif Ganggang Euforia" (POPGE), di mana para siswa 'beruntung' yang duduk di bangku berganggang diminta mengisi kuesioner harian tentang suasana hati, mimpi semalam, dan keinginan tiba-tiba untuk makan acar bawang. Budi, yang bangkunya termasuk salah satu yang paling subur ditumbuhi ganggang, menjadi subjek utama. Kuesionernya paling tebal, dan Pak Hardiman sering menatapnya dengan intensitas seorang ilmuwan yang baru saja menemukan kunci alam semesta di dalam sepotong roti basi.
+
+Sementara Pak Hardiman sibuk dengan euforia ilmiahnya, pihak administrasi sekolah, yang diwakili oleh Bu Endang, Wakil Kepala Sekolah bidang Sarana, Prasarana, dan Pengarsipan Formulir Tak Berujung, memiliki pendekatan yang berbeda. Baginya, ganggang ini adalah pelanggaran kode inventaris. "Bangku-bangku ini memiliki nomor seri," jelasnya dengan nada datar kepada Pak Hardiman, sambil memegang setumpuk kertas setinggi lutut. "Setiap perubahan kondisi fisik, termasuk 'infestasi flora non-standar', harus dilaporkan menggunakan Formulir BK-07/G rangkap tiga, ditandatangani oleh wali kelas, koordinator lab, dan petugas kebersihan shift pagi."
+
+Masalahnya, Formulir BK-07/G terakhir terlihat sekitar enam bulan lalu, kemungkinan terselip di antara laporan evaluasi kantin dan proposal pengadaan bola pingpong baru. Tanpa formulir itu, Bu Endang bersikeras, tidak ada tindakan pembersihan yang bisa dilakukan. Bangku-bangku itu secara birokratis masih dianggap dalam kondisi "baik", meskipun secara biologis mereka menjadi tuan rumah peradaban ganggang yang sedang berkembang pesat.
+
+## Misteri Bangku Nomor 17 dan Kebenaran yang Licin
+
+Rumor mulai beredar tentang Bangku Nomor 17. Bangku paling pojok, dekat jendela yang engselnya rusak, ini dikabarkan sebagai 'Ground Zero' infestasi. Pola ganggang di permukaannya konon paling kompleks, menyerupai peta galaksi mini atau, menurut Doni, denah warung soto langganannya. Pak Hardiman menghabiskan waktu berjam-jam mencoba memecahkan 'kode' di Bangku Nomor 17, yakin bahwa itu menyimpan rahasia siklus hidup ganggang atau mungkin resep rendang terenak di dunia.
+
+Budi, sementara itu, mulai curiga. Efek 'psikoaktif' itu terasa terlalu... dibuat-buat. Siti terkikik karena memang geli dengan penjelasan logaritma. Doni hanya iseng menyanyikan lagu koplo. Dan Rina? Dia memang selalu suka menggambar awan. Mungkin saja ini semua hanya sugesti massal yang dipicu oleh antusiasme Pak Hardiman dan kebosanan kolektif kelas 11 IPA 2.
+
+Pencerahan datang secara tidak sengaja. Saat Budi mencoba menggeser Bangku Nomor 12 untuk menghindari sinar matahari langsung, tangannya tergelincir. Bukan karena efek psikoaktif, tapi karena permukaan bangku yang tertutup ganggang itu ternyata *sangat licin*. Licin seperti lantai yang baru dipel dengan minyak jelantah. Dia hampir terjatuh, menabrak Doni, yang kemudian menjatuhkan bekal roti selai kacangnya tepat di atas Bangku Nomor 17.
+
+Dan saat itulah Pak Hardiman, yang sedang mengamati insiden itu, tiba-tiba membelalak. "Selai kacang!" pekiknya. "Tentu saja! *Arachis hypogaea*! Sumber nitrogen dan lipid yang sempurna!"
+
+Ternyata, beberapa minggu sebelumnya, Pak Hardiman sedang mengerjakan proyek sampingan: membuat pupuk super organik untuk koleksi kaktusnya menggunakan kultur ganggang eksperimental yang berbeda. Karena sedikit ceroboh (atau mungkin terlalu bersemangat menjelaskan siklus Krebs pada pot kaktus), ia tidak sengaja menumpahkan sebagian kultur itu di dekat ventilasi udara yang mengarah langsung ke kelas 11 IPA 2. Spora ganggang yang ringan terbang dan mendarat di bangku-bangku kayu tua yang permukaannya sedikit berpori.
+
+Dan Bangku Nomor 17? Itu adalah bangku yang paling sering diduduki oleh Dita, siswi yang dikenal selalu membawa bekal roti selai kacang setiap hari. Tetesan-tetesan kecil selai kacang selama berbulan-bulan telah menjadi nutrisi gourmet bagi koloni ganggang di sana, menjelaskan mengapa pertumbuhannya paling subur dan 'kompleks'. Tidak ada kode rahasia, hanya sisa sarapan.
+
+## Pembersihan Beraroma Cuka dan Birokrasi yang Kecewa
+
+Solusinya ternyata jauh lebih sederhana daripada teori psikoaktif atau kode galaksi. Mengikuti resep turun-temurun dari neneknya untuk membersihkan noda membandel (yang biasanya digunakan untuk panci gosong), Pak Hardiman mengorganisir 'Operasi Pembersihan Cuka Jeruk'. Dengan larutan cuka putih dan ekstrak kulit jeruk, para siswa (dengan Budi sebagai komandan lapangan yang enggan) berhasil membersihkan semua bangku dalam satu sore. Aroma kelas berubah dari kaus kaki basah menjadi salad dressing raksasa.
+
+Tepat saat bangku terakhir selesai digosok hingga mengkilap, Bu Endang muncul dengan penuh kemenangan, melambaikan selembar Formulir BK-07/G yang agak lecek. "Akhirnya ketemu!" serunya. "Terselip di dalam map laporan kehilangan tutup pulpen tahun lalu! Sekarang kita bisa secara resmi memulai prosedur pembe..." Matanya menyapu kelas yang bersih dan bebas ganggang. Ekspresinya berubah dari kemenangan menjadi kekecewaan birokratis yang mendalam. "Sudah dibersihkan? Tanpa formulir? Ini... ini tidak sesuai prosedur!"
+
+Ganggang itu akhirnya diberi nama ilmiah resmi: *Algae bureaucraticus hardimanii*, untuk menghormati lingkungan tempat ia tumbuh subur (kebingungan birokrasi) dan penemunya yang antusias (dan sedikit ceroboh). Budi kembali ke dunianya yang apatis, meskipun kini ia selalu memeriksa bangkunya dua kali sebelum duduk dan mengembangkan sedikit fobia terhadap selai kacang. Sekolah Tunas Bangsa kembali normal, atau setidaknya senormal sekolah yang pernah meluluskan seekor kucing liar bisa diharapkan.
+
+---
+**Illustration:** "A chaotic classroom scene in the style of absurdist cartoons. Several old wooden school desks are covered in vibrant, almost glowing green algae. One student is laughing uncontrollably while staring at a math textbook. Another student is drawing complex cloud shapes on a classmate's back. In the foreground, a frantic-looking teacher wearing a lab coat (Pak Hardiman) is examining a patch of algae on a desk (Bangku 17) with a ridiculously oversized magnifying glass, while spilled peanut butter sandwich lies nearby. In the background, a stern-looking administrator (Bu Endang) holds up a single, very important-looking form with a frustrated expression, oblivious to the surrounding chaos."

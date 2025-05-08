@@ -1,0 +1,62 @@
+# Insiden Minyak Esensial di Gerbang Tujuh Belas
+
+## Bab Satu: Di Mana Sebuah Ide Cemerlang (dan Berbau Wangi) Lahir
+
+Bandara Internasional Langit Cerah Tanpa Henti (nama yang dipilih oleh komite pemasaran yang jelas-jelas tidak pernah melihat keluar jendela) memiliki masalah. Bukan masalah biasa seperti penundaan kronis, bagasi yang gemar berpetualang sendiri ke benua lain, atau harga air mineral yang bisa membeli sebidang tanah kecil di pinggiran kota. Tidak, masalah kali ini lebih... halus. Manajemen memutuskan bahwa tingkat stres kolektif di bandara telah mencapai titik di mana para penumpang mulai memancarkan aura negatif yang mengganggu sinyal Wi-Fi gratis.
+
+Solusinya? Tentu saja, bukan dengan memperbaiki jadwal penerbangan atau melatih staf agar tidak terlihat seperti baru saja kehilangan taruhan besar. Solusinya adalah teknologi. Lebih tepatnya, teknologi aromaterapi. Dan bukan sembarang aromaterapi murahan yang biasa Anda temui di spa pinggir jalan. Ini adalah Sistem Aromaterapi Terintegrasi Global Holistik (atau SATIGH, karena akronim yang keren adalah separuh keberhasilan proyek birokrasi), sebuah mahakarya rekayasa olfaktori yang dirancang untuk memandikan seluruh terminal dalam lautan ketenangan berbasis minyak esensial.
+
+Otak (dan hidung) di balik proyek ambisius ini adalah Esmeralda Wangi-Semerbak, seorang konsultan aromaterapi yang berbicara dengan nada lembut menenangkan namun memiliki tatapan mata yang bisa meyakinkan seekor badak untuk mencoba yoga. Esmeralda, dengan syal sutra ungunya yang berkibar dramatis bahkan di dalam ruangan ber-AC, menjelaskan kepada dewan direksi bandara (yang terdiri dari pria-pria paruh baya berkemeja sedikit kusut yang tampak lebih membutuhkan kopi kental daripada minyak lavender) bahwa SATIGH akan merevolusi pengalaman terbang.
+
+"Bayangkan," bisik Esmeralda, tangannya bergerak anggun di udara seolah sedang memahat patung tak terlihat dari molekul aroma, "Penumpang memasuki terminal dan seketika disambut oleh gelombang halus *Citrus bergamia* untuk mengangkat semangat. Saat mereka mengantre check-in, semburan lembut *Lavandula angustifolia* akan meredakan kecemasan. Di ruang tunggu, perpaduan *Rosmarinus officinalis* dan *Mentha piperita* akan meningkatkan fokus mereka pada papan pengumuman, mengurangi kemungkinan ketinggalan pesawat."
+
+Salah satu direktur, Pak Hardiman, yang terkenal pragmatis dan satu-satunya kekhawatirannya adalah apakah sistem ini akan mengganggu jadwal patroli anjing pelacak, menyela, "Tapi... apakah ini tidak akan membuat anjing kami bingung? Bagaimana kalau mereka malah ingin mengejar aroma lavender alih-alih bahan peledak?"
+
+Esmeralda tersenyum penuh pengertian. "Ah, Pak Hardiman. Justru sebaliknya! Kami memiliki frekuensi aroma khusus 'Fokus Tugas K-9' yang akan mempertajam indra penciuman mereka. Semuanya sudah dipikirkan. Sistem ini dilengkapi sensor *bio-feedback* yang membaca *mood* dominan di setiap zona dan menyesuaikan campuran aroma secara *real-time*. Canggih, bukan?"
+
+Para direktur, terpesona oleh jargon dan mungkin sedikit terhipnotis oleh aroma *frankincense* samar yang selalu menguar dari syal Esmeralda, menyetujui proyek tersebut dengan anggaran yang bisa memberi makan satu negara kecil selama seminggu. Puluhan diffuser raksasa, yang tampak seperti persilangan antara pengeras suara konser rock dan dispenser sabun otomatis, dipasang di setiap sudut, langit-langit, bahkan tersembunyi di balik pot tanaman plastik yang tampak mencurigakan. Detail kecil yang luput dari perhatian semua orang adalah panel kontrol utama sistem ini, yang terletak di ruang utilitas yang jarang dikunjungi di sebelah toilet pria dekat Gerbang Tujuh Belas, tepat di bawah pipa bocor yang ditambal seadanya dengan lakban.
+
+## Bab Dua: Fase Bulan Madu Aromatik (dan Keanehan yang Menyertainya)
+
+Hari peluncuran SATIGH disambut dengan antusiasme yang dibuat-buat oleh staf bandara dan kebingungan ringan oleh penumpang. Udara terminal yang biasanya beraroma campuran parfum duty-free, keringat kecemasan, dan makanan cepat saji yang sudah dingin, kini terasa... berbeda. Ada lapisan wangi yang tak teridentifikasi, seperti seseorang menumpahkan sebotol penuh penyegar udara di dalam toko bunga.
+
+Awalnya, tampak berhasil. Antrean check-in bergerak sedikit lebih lancar, mungkin karena aroma lavender membuat orang terlalu rileks untuk mengeluh. Petugas informasi di meja bantuan, yang biasanya menjawab pertanyaan dengan gerutuan satu kata, kini memberikan jawaban puitis tentang makna perjalanan dan keindahan awan, berkat dosis *sandalwood* yang menenangkan. Seorang pilot bahkan melaporkan melalui radio bahwa ia merasa "sangat damai" dan bertanya apakah mungkin untuk menunda keberangkatan sejenak agar ia bisa bermeditasi.
+
+Namun, benih-benih kekacauan mulai bertunas. Di area pengambilan bagasi, aroma peppermint yang dimaksudkan untuk memberi energi membuat para petugas bekerja dengan kecepatan super, melemparkan koper ke ban berjalan seolah-olah itu adalah cabang olahraga baru di Olimpiade. Beberapa koper pecah, isinya berhamburan seperti confetti dalam perayaan yang tidak diinginkan.
+
+Di konter imigrasi, aroma *ylang-ylang* yang seharusnya "menciptakan suasana sensual dan menenangkan" ternyata terlalu efektif. Beberapa petugas tertidur pulas di pos mereka, paspor menumpuk tak tersentuh, sementara penumpang yang bingung membentuk antrean yang semakin panjang dan semakin tidak sensual.
+
+Yang paling aneh adalah efek aroma jeruk *uplifting* yang disemprotkan di dekat area food court. Tiba-tiba, semua orang merasakan keinginan tak tertahankan untuk minum jus jeruk. Kedai jus kecil yang biasanya sepi diserbu massa, menciptakan kerumunan yang lebih padat daripada saat ada pengumuman pembatalan penerbangan massal. Harga jus jeruk meroket, tetapi orang-orang tetap membelinya dengan senyum lebar dan mata berkaca-kaca.
+
+Esmeralda Wangi-Semerbak, berkeliling terminal dengan tablet di tangan dan senyum puas, menganggap semua ini sebagai "penyesuaian energi minor". Ketika Pak Broto, Kepala Keamanan yang tampak semakin khawatir (dan hidungnya mulai gatal), melaporkan tentang petugas imigrasi yang tertidur dan insiden pelemparan koper, Esmeralda hanya menenangkan, "Itu hanya pelepasan blok energi negatif, Pak Broto. Sebentar lagi sistem akan menyeimbangkan dirinya sendiri."
+
+## Bab Tiga: Ketika Chakra Bertabrakan dengan Jadwal Penerbangan
+
+Penyeimbangan diri yang dijanjikan Esmeralda tidak pernah datang. Sebaliknya, sistem SATIGH, yang sensor *bio-feedback*-nya mungkin salah mengartikan kepanikan penumpang yang jus jeruknya habis sebagai "lonjakan kebahagiaan ekstrem", mulai menggila. Algoritma canggihnya, yang dirancang untuk menciptakan harmoni olfaktori, tampaknya memutuskan bahwa cara terbaik mencapai harmoni adalah dengan menyemprotkan *semua* aroma sekaligus dengan intensitas maksimal.
+
+Terminal berubah menjadi medan perang aromatik. Di satu sudut, semburan lavender pekat membuat sekelompok turis menangis tersedu-sedu tanpa alasan jelas, meratapi keindahan pola lantai keramik. Di sudut lain, dosis ganda jeruk dan peppermint menyebabkan beberapa pebisnis tertawa histeris sambil mencoba melakukan tarian *breakdance* di dekat eskalator. Aroma *patchouli* yang berat membuat beberapa orang merasa sangat filosofis dan mulai mendeklarasikan teori konspirasi tentang bagaimana bandara sebenarnya adalah simulasi raksasa.
+
+Kekacauan total pecah. Seorang wanita paruh baya, kemungkinan terpengaruh oleh kombinasi tak terduga antara *rosemary* dan *eucalyptus*, mencoba memanjat tiang penyangga atap sambil meneriakkan resep sup ayam. Petugas keamanan yang mencoba menurunkannya malah terpeleset genangan air (atau mungkin air mata lavender?) dan berakhir dengan pose yoga yang tidak disengaja.
+
+Esmeralda, wajahnya kini pucat pasi di balik syal ungunya, berlari ke ruang kontrol darurat (yang ternyata hanyalah sebuah lemari sapu dengan tombol merah besar bertuliskan "JANGAN DITEKAN KECUALI SANGAT WANGI"). Dia mencoba menetralisir situasi dengan melepaskan "Aroma Penyeimbang Chakra Kosmik Tingkat Lanjut", yang menurut deskripsinya berbau seperti "pelukan alam semesta". Sayangnya, bagi sebagian besar orang di terminal, pelukan alam semesta ternyata berbau seperti campuran rumput laut busuk dan kamper. Situasi memburuk.
+
+Pak Broto, akhirnya menyerah pada logika dan akal sehat, memutuskan tindakan drastis. Mengingat pelatihan anti-terornya (yang ironisnya tidak mencakup skenario perang aroma), ia mencoba menangkap sumber bau yang paling menyengat menggunakan jaring penangkap kupu-kupu ukuran industri yang entah bagaimana ia simpan di kantornya. Hasilnya bisa ditebak: ia hanya berhasil menjerat seorang pramugari yang sedang panik dan pot tanaman plastik yang mencurigakan.
+
+## Bab Empat: Solusi Tak Terduga dari Sumber yang Paling Tidak Wangi
+
+Di tengah hiruk-pikuk aromatik, di koridor terlupakan dekat Gerbang Tujuh Belas, seorang pahlawan tanpa tanda jasa sedang menjalankan tugasnya. Namanya Agus, petugas kebersihan junior yang menderita alergi parah terhadap hampir semua hal yang memiliki bau lebih kuat dari sabun batangan tanpa pewangi. Karena kondisinya ini, Agus selalu memakai masker N95 ganda dan kacamata pelindung bahkan saat hanya menyapu lantai, membuatnya tampak seperti sedang bersiap melakukan operasi bedah otak di lorong bandara.
+
+Agus sedang membersihkan ruang utilitas tempat panel kontrol utama SATIGH berada. Ruangan itu pengap, lembap karena pipa bocor, dan anehnya, tidak terlalu terpengaruh oleh badai aroma di luar – mungkin karena ventilasinya tersumbat debu dan sarang laba-laba purba. Saat ia mencoba menggapai sudut langit-langit yang berdebu dengan kemocengnya, ia tanpa sengaja menyenggol sebuah kotak logam besar berwarna abu-abu dengan banyak lampu berkedip aneh. Kemocengnya tersangkut pada sebuah saklar merah besar bertuliskan "DAYA UTAMA SISTEM AROMA - JANGAN DIMATIKAN KECUALI ANDA INGIN KEMBALI KE BAU NORMAL YANG MEMBOSANKAN".
+
+Dengan sedikit tarikan untuk melepaskan kemocengnya, saklar itu turun dengan bunyi *klik* yang memuaskan. Lampu-lampu di kotak itu padam.
+
+Di luar, di terminal utama, keajaiban (atau ketiadaan keajaiban wangi) terjadi. Diffuser-diffuser raksasa mendesis pelan lalu mati. Perlahan, lapisan tebal aroma sintetis mulai menipis, digantikan oleh bau bandara yang familiar dan, jujur saja, cukup melegankan: sedikit bau avtur, sedikit bau roti basi dari kafe, sedikit bau disinfektan lantai, dan banyak bau keputusasaan standar penumpang yang delay.
+
+Orang-orang berhenti menangis tanpa alasan, berhenti tertawa histeris, dan berhenti mencoba memanjat perabotan. Mereka saling memandang dengan bingung, seolah baru saja terbangun dari mimpi yang sangat aneh dan berbau menyengat.
+
+Esmeralda Wangi-Semerbak lenyap secepat aroma *bergamot* menguap di udara panas. Satu-satunya jejak keberadaannya adalah tagihan konsultasi astronomis yang ditemukan di meja Pak Hardiman dan secarik kertas ungu bertuliskan: "Vibrasi tempat ini terlalu rendah. Saya pergi mencari pencerahan (dan udara segar)."
+
+Pak Broto, setelah berhasil melepaskan diri dari jaringnya sendiri, memutuskan bahwa satu-satunya "program peningkatan suasana" yang dibutuhkan bandara adalah mesin kopi yang berfungsi baik dan petugas kebersihan yang rajin seperti Agus. Bandara Internasional Langit Cerah Tanpa Henti kembali ke kekacauan normalnya, dan semua orang setuju, meskipun tidak ada yang mengatakannya keras-keras, bahwa bau normal yang membosankan jauh lebih baik daripada harmoni aromatik yang dipaksakan. Agus, sang pahlawan tanpa disadari, mendapat bonus kecil karena "menjaga kebersihan ruang kontrol", meskipun tidak ada yang tahu persis apa yang telah ia lakukan. Dan pelajaran moralnya? Mungkin beberapa masalah memang lebih baik dibiarkan berbau seperti masalah saja.
+
+---
+**Illustration:** "A chaotic airport terminal scene in the style of a slightly absurd cartoon. Panicked passengers are reacting bizarrely to multi-colored clouds of 'aroma' spewing from oversized, futuristic diffusers resembling gramophones mixed with soap dispensers. One passenger tries to climb a pillar, another weeps dramatically over a floor tile pattern, a security guard awkwardly tries to catch scents with a giant butterfly net, ensnaring a flight attendant instead. In the foreground, oblivious, a janitor wearing a double N95 mask and goggles accidentally bumps a ridiculously complex control panel with a feather duster, causing sparks."

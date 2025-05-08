@@ -1,0 +1,50 @@
+# Akademi Kejar Ekor Butuh Akreditasi
+
+## Perihal Penerimaan yang Agak Ganjil
+
+Akademi Pelatihan Peliharaan Prima, atau yang lebih sering disebut AP3 oleh mereka yang merasa perlu menyingkat nama institusi pendidikan hewan paling snob di tri-kabupaten, adalah tempat di mana anjing belajar menggonggong dengan aksen yang benar dan kucing diajarkan cara mengabaikan pemiliknya dengan tingkat keanggunan yang nyaris menyakitkan. Barnaby Putterman, yang jabatannya secara resmi adalah "Teknisi Sanitasi Senior" (baca: tukang pel), adalah salah satu dari sedikit manusia yang diizinkan berkeliaran di koridor berkarpet mewah itu, sebagian besar karena ia ahli dalam menghilangkan noda misterius yang sering ditinggalkan oleh murid berbulu yang terlalu bersemangat mempelajari "Seni Mengekspresikan Diri Melalui Cairan Tubuh".
+
+Pagi itu, seperti pagi-pagi lainnya yang dipenuhi aroma samar disinfektan dan ambisi hewan peliharaan, Barnaby sedang berjuang membersihkan bekas cakaran abstrak di dinding dekat ruang Kepala Sekolah, Madame Fifi LaBlanc (seekor Pudel Toy dengan silsilah keluarga yang lebih panjang dari daftar keluhan Barnaby tentang gajinya). Tiba-tiba, pintu mahoni berat itu terbuka, dan Madame Fifi keluar dengan ekspresi yang biasanya hanya muncul saat persediaan biskuit salmon organiknya menipis. Di belakangnya, melompat-lompat dengan energi yang jelas-jelas tidak sesuai dengan standar ketenangan AP3, adalah... seekor tupai.
+
+Bukan tupai domestik hasil persilangan aneh yang kadang muncul di majalah hewan eksotis. Ini adalah tupai biasa, jenis yang sering Barnaby lihat mencuri makan siang para pekerja konstruksi di taman seberang jalan. Tupai itu, yang kemudian dikenal hanya sebagai "Si Pelompat" (karena kurangnya dokumentasi resmi dan kecenderungannya untuk, yah, melompat), memegang selembar formulir pendaftaran yang tampak mencurigakan. Formulir itu terbuat dari daun maple yang agak layu dan diisi dengan apa yang tampak seperti tinta dari buah beri liar yang dilumatkan.
+
+"Barnaby," desah Madame Fifi, merapikan bulu keritingnya yang sempurna, "tolong pastikan koridor steril. Kita baru saja menerima... uh... transfer murid dari cabang... alam liar. Inisiatif keragaman spesies baru kami."
+
+Barnaby hanya mengangguk. Dia sudah cukup lama bekerja di AP3 untuk tahu bahwa mempertanyakan kebijakan "inklusivitas" yang melibatkan hewan pengerat liar dengan formulir berbahan dasar kompos adalah cara cepat untuk mendapatkan tugas membersihkan toilet hamster setelah insiden ledakan biji bunga matahari. Namun, dia tidak bisa tidak memperhatikan jejak kaki kecil berlumpur yang kini menghiasi karpet Persia menuju ruang kelas "Pengantar Menatap Dinding Selama Berjam-jam". Sesuatu terasa ganjil, bahkan untuk standar AP3.
+
+## Kurikulum Bertabrakan dengan Realitas Pengerat
+
+Kehadiran Si Pelompat di AP3 segera menimbulkan riak—atau lebih tepatnya, gelombang kekacauan kecil yang konstan. Di kelas "Teori Lanjutan Menguap dengan Elegan" yang diajar oleh Profesor Snugglesworth, seekor Kucing Persia dengan pandangan filosofis tentang tidur siang, Si Pelompat menolak untuk diam. Alih-alih menguap, ia malah berlarian di langit-langit, menyebabkan plester berjatuhan seperti salju prematur ke atas bulu para Anggora yang sedang bermeditasi.
+
+"Ah, ekspresi pemberontakan yang menarik terhadap norma-norma katatonik!" seru Profesor Snugglesworth, mencoba melihat sisi positif saat sepotong plester mendarat di teh herbalnya. "Murid ini jelas menantang paradigma istirahat itu sendiri!" Para murid lain hanya menatap kosong, terlalu sibuk memikirkan jadwal tidur siang berikutnya.
+
+Di kelas "Manajemen Aset Makanan: Seni Mengemis Tanpa Kehilangan Martabat", Si Pelompat justru menjadi bintang. Dalam hitungan detik, ia berhasil mengumpulkan semua biskuit hati ayam dari murid lain menggunakan kombinasi decitan memelas dan gerakan akrobatik yang membingungkan. Guru kelas, seekor Beagle bernama Mayor Barksdale (pensiunan anjing pelacak yang kini mengajar etiket makan), hanya bisa menggelengkan kepala. "Tekniknya... tidak ortodoks," gumamnya, "tapi efektivitasnya tidak bisa disangkal. Mungkin ada bab baru yang bisa kita tambahkan: 'Agresi Pengerat Sebagai Alat Negosiasi'."
+
+Barnaby, dari pos pengamatannya yang strategis di balik troli pembersih, menyaksikan semua ini dengan campuran geli dan firasat buruk. Dia juga memperhatikan hal-hal kecil: persediaan kacang kenari premium di dapur staf yang menyusut secara misterius, kabel proyektor di ruang "Presentasi Menggonggong Efektif" yang terlihat seperti dikunyah oleh gigi kecil tapi penuh tekad, dan tumpukan biji ek yang rapi di bawah potret pendiri AP3, Sir Reginald Woofington III. Semua jejak mengarah pada Si Pelompat, tapi motifnya tetap menjadi misteri. Apakah ini hanya kenakalan biasa? Atau ada sesuatu yang lebih... terorganisir?
+
+## Operasi Kenari Himalaya dan Kebocoran Resep
+
+Klimaks terjadi selama acara tahunan "Pameran Bakat Tersembunyi", di mana murid-murid diharapkan menampilkan keterampilan unik mereka—biasanya sesuatu seperti menyeimbangkan biskuit di hidung atau tidur dalam posisi yang sangat tidak nyaman. Ketika giliran Si Pelompat tiba, semua orang menunggu dengan napas tertahan. Apa yang akan dilakukan hewan liar ini? Memanjat tirai dengan kecepatan kilat? Mengubur kacang di wig Madame Fifi?
+
+Kenyataannya jauh lebih spektakuler dan jauh lebih terencana. Alih-alih melakukan trik, Si Pelompat mengeluarkan serangkaian decitan bernada tinggi yang anehnya terdengar seperti sinyal morse. Dalam sekejap, jendela ruang serbaguna pecah berantakan, dan puluhan tupai liar lainnya menyerbu masuk, bergerak dengan presisi militer menuju satu target: gudang penyimpanan makanan darurat AP3. Fokus utama mereka? Sekarung besar Kacang Kenari Glasir Madu Himalaya edisi terbatas, kebanggaan pribadi Madame Fifi.
+
+Kekacauan total meletus. Anjing-anjing menggonggong panik, kucing-kucing mendesis dari atas lemari, dan hamster-hamster berputar di roda mereka dengan kecepatan yang belum pernah tercapai sebelumnya. Di tengah keributan itu, Barnaby, yang sedang mencoba menyapu pecahan kaca, tanpa sengaja menyenggol sebuah rak berisi buku catatan lama. Sebuah kertas kecil, ditulis dengan tinta buah beri yang familiar, jatuh di kakinya. Isinya bukan ancaman atau daftar tuntutan, melainkan... resep pai kacang yang sangat, sangat detail. Lengkap dengan instruksi suhu oven dan saran penyajian ("Sajikan dengan sesendok ironi dingin").
+
+## Epilog Penuh Sabun dan Kacang
+
+Saat itulah Madame Fifi tiba, bulunya berdiri karena panik. Tapi bukan karena invasi tupai atau hilangnya kacang kenari kesayangannya. Matanya tertuju pada resep pai di tangan Barnaby. "Resepku!" pekiknya, suaranya naik beberapa oktaf. "Resep Pai Kacang Warisan Keluarga LaBlanc yang legendaris! Bagaimana bisa...?!"
+
+Dan kemudian semuanya menjadi jelas, setidaknya sejelas mungkin dalam situasi yang melibatkan tupai mata-mata internasional. Si Pelompat bukanlah murid transfer biasa. Dia adalah agen lapangan dari Sindikat Pengerat Pencuri Resep (SPPR), sebuah organisasi bawah tanah yang terkenal karena mencuri rahasia kuliner paling berharga di dunia. Formulir pendaftaran dari daun maple itu? Itu adalah kamuflase untuk salinan resep pai Madame Fifi, yang entah bagaimana berhasil didapatkan Si Pelompat (kemungkinan melibatkan penyusupan tingkat tinggi ke dapur pribadi Madame Fifi saat sesi perawatan kuku mingguan). Invasi tupai ini bukanlah serangan acak, melainkan operasi ekstraksi yang direncanakan dengan cermat untuk mengambil kembali agen mereka beserta hasil curiannya.
+
+Tepat ketika pemimpin pasukan tupai (yang memakai sesuatu yang mirip monokel dari tutup botol) hendak merebut resep dari tangan Barnaby yang gemetar, takdir—dalam bentuk seember air sabun—turut campur. Barnaby, dalam kebingungannya, tersandung embernya sendiri, mengirimkan gelombang busa licin ke seluruh lantai. Para tupai, yang tidak terbiasa dengan medan perang bersabun, terpeleset dan bertabrakan satu sama lain dalam adegan komedi slapstick yang kacau. Resep pai yang berharga itu terbang ke udara, berputar-putar sejenak, sebelum mendarat dengan lembut di pangkuan Profesor Snugglesworth, yang baru saja terbangun dari tidurnya.
+
+"Hmm, menarik," gumam Profesor Snugglesworth, mengamati resep itu dengan saksama. "Sebuah metafora kuliner tentang kerapuhan eksistensi... atau mungkin ide bagus untuk menu spesial kafetaria minggu depan."
+
+Para tupai penyusup, misi mereka gagal total, menghilang secepat mereka datang, meninggalkan kekacauan, aroma sabun lemon, dan Madame Fifi yang meratap histeris tentang nasib warisan kulinernya.
+
+Hari berikutnya, AP3 kembali ke rutinitasnya yang aneh. Menu kafetaria memang menyajikan "Pai Kacang Misterius ala Profesor Snugglesworth" yang rasanya mencurigakan seperti legenda. Madame Fifi mengumumkan kebijakan keamanan baru yang melibatkan pemindai retina untuk akses ke gudang kacang. Dan Barnaby? Dia hanya bisa menggelengkan kepala sambil mengepel sisa-sisa kekacauan, diam-diam bertanya-tanya apakah dia harus menambahkan "konsultan keamanan resep pai" ke dalam daftar pekerjaannya. Setidaknya, hari itu tidak membosankan.
+
+***
+
+---
+**Illustration:** "A chaotic scene inside a school pantry labelled 'AP3 Premium Nuts Storage'. Dozens of squirrels, some wearing tiny makeshift spy gear like bottle-cap monocles or twig antennas, are raiding sacks of nuts, slipping comically on a soapy floor. In the middle, a bewildered janitor in overalls, Barnaby, holding a mop, looks utterly confused as nuts and soap bubbles fly everywhere. A dramatically horrified Poodle wearing a pearl necklace (Madame Fifi) peeks in from the doorway, clutching her chest, while a fluffy Persian cat (Professor Snugglesworth) sits calmly amidst the chaos, thoughtfully examining a berry-stained piece of paper that looks suspiciously like a recipe. The style is whimsical, highly detailed, and filled with frantic energy, in the vein of quirky British book illustrations."

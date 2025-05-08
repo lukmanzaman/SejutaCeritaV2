@@ -1,0 +1,42 @@
+# Pondok Mas Joko Penggagas Konsep Akuarium Skala Kota
+
+## Episentrum Aroma Bahari di Daratan
+
+Di sebuah sudut kota yang lebih dikenal karena kemacetan knalpot daripada kesegaran angin laut, berdiri sebuah anomali arsitektural yang membingungkan peta dan indra penciuman. Bangunan ini, yang pada mulanya dirancang sebagai ruko dua lantai yang membosankan, kini telah bermetamorfosis menjadi sesuatu yang menyerupai instalasi seni surealis bertema bahari, atau mungkin tempat kejadian perkara kecelakaan kapal tanker ikan. Ini adalah kerajaan sekaligus kediaman Mas Joko, seorang visioner paruh baya yang mendedikasikan hidupnya untuk satu hal: seafood. Namun, bukan untuk disantap dengan sambal terasi, melainkan untuk dikoleksi dengan semangat seorang kurator museum yang sedikit kehilangan arah.
+
+Mas Joko bukanlah penimbun biasa yang mengoleksi tumpukan koran atau memorabilia masa lalu. Tidak, spesialisasi Mas Joko jauh lebih… licin dan berlendir. Rumahnya adalah sebuah labirin akuarium yang saling tumpang tindih, kolam terpal improvisasi yang menguji hukum gravitasi, dan konstelasi ember plastik yang menjadi rumah bagi diaspora makhluk laut dari berbagai penjuru pasar ikan. Bayangkan udang galah merenungkan eksistensinya di dalam toples bekas acar, sementara seekor gurita pemalu telah mendeklarasikan mesin cuci yang sudah pensiun sebagai kedaulatan teritorialnya. Rumah Mas Joko adalah sebuah ekosistem mandiri yang menentang logika, sanitasi, dan kesabaran para tetangga.
+
+## Evolusi Seorang Kolektor
+
+Semua bermula dari hobi sederhana: memancing di akhir pekan. Namun, berbeda dengan pemancing pada umumnya yang membayangkan hasil tangkapannya berakhir di atas piring panas, Mas Joko melihat potensi persahabatan dalam setiap sisik dan capit. Ikan-ikan kecil yang seharusnya menjadi umpan, malah menjadi penghuni pertama akuarium daruratnya. Hobi ini, seperti ganggang di dinding akuarium yang jarang dibersihkan, tumbuh tak terkendali. Mas Joko mulai melakukan ekspedisi rutin ke pasar ikan, bukan untuk mencari bahan makan malam, tetapi untuk "mengadopsi" anggota baru bagi koloninya yang terus berkembang. Kriteria seleksinya bukan kesegaran, melainkan "karakter" dan "kecocokan sosial" dengan penghuni lama. Akibatnya, kepiting bakau kini berbagi ruang tamu dengan barisan kerang dara, sementara ikan buntal cemberut mengambang di wastafel dapur, menciptakan pemandangan domestik yang akan membuat desainer interior mana pun mempertanyakan pilihan karirnya. Tagihan air PDAM Mas Joko pun meroket, menyaingi harga properti di pusat kota.
+
+## Simfoni Laut di Tengah Kompleks Perumahan
+
+Reaksi lingkungan sekitar bisa ditebak: campuran antara kebingungan, kejengkelan, dan sedikit rasa mual. Selain aroma khas pesisir yang kini menjadi identitas blok perumahan tersebut (mengalahkan aroma roti bakar dari toko sebelah), kediaman Mas Joko juga menjadi sumber orkestra malam hari yang unik. Ada suara ritmis capit kepiting yang berbaris di lantai keramik, desisan dramatis lobster yang mungkin terjepit di antara bantal sofa, dan tentu saja, gemericik air dari sistem filtrasi akuarium rakitan yang lebih mirip percobaan sains gila daripada alat penunjang kehidupan akuatik. Keluhan dari tetangga ditanggapi Mas Joko dengan filosofi zen yang membingungkan. "Mereka hanya sedang beraklimatisasi dengan lingkungan baru," ujarnya tentang bau amis yang membuat lalat pun berpikir dua kali untuk mendekat. "Itu adalah melodi alam bawah laut, simfoni kehidupan," jawabnya ketika ditanya tentang keributan yang terdengar seperti pertarungan geng kerang di malam hari.
+
+Puncak dari proyek ambisius Mas Joko adalah ketika ia memutuskan bahwa koleksinya membutuhkan "ruang terbuka hijau", atau lebih tepatnya, "ruang terbuka biru". Dengan menggunakan terpal truk bekas, beberapa batang bambu sisa renovasi pos ronda, dan optimisme yang tak terbatas, ia membangun sebuah kolam monumental di halaman depan rumahnya. Kolam ini, yang diisi dengan air ledeng (menyebabkan petugas pencatat meteran mengalami krisis eksistensial ringan), segera dihuni oleh skuadron ikan bandeng dan beberapa kakap merah yang tampak sama bingungnya dengan para tetangga. Kolam ini dengan cepat menjadi landmark lokal, meskipun lebih sebagai subjek taruhan warga ("Kapan jebolnya?") daripada objek wisata edukasi.
+
+## Kunjungan Birokrasi yang Tak Terhindarkan
+
+Suatu pagi yang cerah (meskipun sedikit beraroma amis), sebuah mobil dinas berlogo ikan dan jangkar berhenti di depan kediaman Mas Joko. Keluarlah Pak Budi, seorang pegawai negeri sipil dari Dinas Kelautan, Perikanan, Pertanian, dan Kehutanan Kota (atau semacamnya, namanya terlalu panjang untuk diingat dan terlalu birokratis untuk dipedulikan), dengan ekspresi wajah yang menyiratkan bahwa ia lebih memilih berurusan dengan serangan hiu daripada situasi ini. Pak Budi datang atas dasar laporan masyarakat mengenai "gangguan ekosistem non-standar yang berpotensi mengganggu harmoni sosial dan sanitasi lingkungan".
+
+"Selamat pagi, Pak Joko," ujar Pak Budi, mengerahkan seluruh kekuatan tekadnya untuk menjaga otot hidungnya tetap rileks. "Saya Budi, dari Dinas... yang itu. Kami menerima beberapa laporan mengenai... instalasi akuatik Anda."
+
+"Wah, Pak Budi!" sambut Mas Joko dengan senyum lebar, seolah menyambut teman lama. "Pasti mau lihat rekrutan terbaru saya? Saya baru dapat lobster Kanada! Agak jetlag, sih, tapi kalau Bapak beruntung, dia suka melambai dengan capitnya dari balik tumpukan kaleng biskuit."
+
+Pak Budi menarik napas dalam-dalam, mencoba mencari oksigen murni di tengah kepungan aroma laut. "Pak Joko," katanya dengan nada sabar yang dipaksakan. "Ini bukan tentang lobster baru. Ini tentang... yah... *totalitas* ini." Tangannya membuat gerakan melingkar yang ambigu, mencoba merangkum seluruh kekacauan visual dan olfaktori di sekelilingnya. "Ini, terus terang, tidak higienis, Pak. Untuk Bapak, dan untuk... uhm... para *tenant*."
+
+"Tidak higienis bagaimana?" balas Mas Joko, alisnya berkerut tulus. "Lihat saja mereka, ceria semua! Teripang-teripang saya bahkan sudah mulai membentuk grup diskusi mingguan. Sangat progresif!"
+
+Pak Budi merasa denyut di pelipisnya mulai berirama seperti genderang perang. "Pak Joko, Anda tidak bisa memelihara sekawanan ikan lele dumbo di dalam *bathtub*. Itu melanggar beberapa pasal peraturan kebersihan kota dan, saya cukup yakin, hukum termodinamika."
+
+"Tapi mereka nyaman di sana!" sanggah Mas Joko. "Airnya selalu hangat, dan pemandangannya langsung ke jemuran tetangga. Hiburan!"
+
+Dialog absurd ini bergulir selama hampir satu jam. Pak Budi berusaha menyuntikkan logika tentang kesehatan, keselamatan, dan ketertiban umum, sementara Mas Joko dengan bangga memperkenalkan "anggota keluarga"-nya satu per satu, termasuk seekor ikan pari yang ia klaim memiliki kemampuan meramal cuaca (meskipun prediksinya seringkali salah).
+
+Akhirnya, Pak Budi mengibarkan bendera putih metaforis. Bernegosiasi dengan Mas Joko terasa seperti mencoba menjelaskan teori relativitas kepada seekor kerang. Ia hanya bisa meninggalkan selembar surat peringatan resmi (yang kemungkinan besar akan dilaminating oleh Mas Joko dan dijadikan hiasan dinding akuarium) dan bergumam tentang perlunya kembali dengan tim ahli biologi kelautan, psikolog, dan mungkin beberapa truk tangki kosong.
+
+Setelah Pak Budi pergi, Mas Joko kembali ke singgasananya—sofa usang yang dikelilingi oleh ember-ember penuh kehidupan laut. Ia memandang ke kolam terpal di halaman, di mana seekor bandeng melompat kecil, memecah permukaan air yang keruh. Mas Joko tersenyum puas. Baginya, ini bukan sekadar tumpukan makhluk laut. Ini adalah sebuah komunitas yang hidup, sebuah eksperimen berani dalam integrasi ekosistem perkotaan dan bahari. Mungkin dunia belum mengerti, pikirnya, tapi ia percaya, suatu hari nanti, orang-orang akan mengakui kejeniusannya dalam merintis "akuarium skala kota". Setidaknya, mereka akan berhenti mengeluh soal baunya dan mulai menganggapnya sebagai "aroma khas lingkungan".
+
+---
+**Illustration:** "A slightly overwhelmed-looking man, Mas Joko, beaming proudly amidst a chaotic living room overflowing with aquariums of various sizes, plastic tubs filled with crabs and shellfish, and an old washing machine repurposed as an octopus den. Outside the window, a comically large, makeshift tarp pool filled with confused-looking fish dominates the suburban front yard. A disgruntled neighbor peeks from behind a curtain next door, pinching their nose."

@@ -1,0 +1,55 @@
+# Sumur Keramat Nomor Tiga Belas Setengah
+
+## Angka yang Lebih Sial dari Sekadar Sial
+
+Barnaby Pringgodigdo bukanlah orang yang mudah percaya pada kebetulan. Baginya, alam semesta adalah sebuah mesin raksasa yang beroperasi berdasarkan serangkaian aturan ketat, sebagian besar dirancang khusus untuk membuatnya tersandung, menumpahkan kopi ke kemeja putih satu-satunya, atau menyadari ritsleting celananya terbuka tepat setelah presentasi penting di depan komite desa. Dan inti dari semua konspirasi kosmik ini, menurut penelitian pribadi Barnaby yang melibatkan banyak sekali teh kamomil dan diagram alir yang digambar di serbet bekas, adalah Angka. Bukan sembarang angka, tentu saja, melainkan Angka Tiga Belas Setengah.
+
+Anda mungkin bertanya, mengapa tiga belas *setengah*? Bukankah tiga belas saja sudah cukup merepotkan bagi kebanyakan orang yang rentan terhadap takhayul? Pertanyaan yang bagus, tetapi menunjukkan kurangnya pemahaman mendalam tentang Kompleksitas Kesialan Terstruktur, sebuah bidang studi yang Barnaby rintis sendiri. Menurutnya, angka 13 terlalu jelas, terlalu *mainstream*. Alam semesta, dalam kebijaksanaannya yang tak terbatas dan sedikit menyebalkan, lebih suka menggunakan angka yang lebih halus, angka yang menyelinap tanpa disadari, seperti 13½. Angka ini muncul dalam hidup Barnaby dengan frekuensi yang mengkhawatirkan: tagihan listriknya pernah mencapai Rp135.000 (yang jelas-jelas pembulatan licik dari 13½ kali sepuluh ribu), dia pernah menunggu bus nomor 7 selama tepat 13½ menit sebelum menyerah dan berjalan kaki (lalu busnya lewat begitu dia berbelok di tikungan), dan yang paling traumatis, resep kue lumpur favorit mendiang neneknya secara misterius membutuhkan 13½ sendok makan gula aren (sebuah pengukuran yang membuat apoteker setempat mengerutkan dahi).
+
+Obsesi Barnaby dengan angka unik ini menjadi bahan gunjingan halus di Lembah Kembang Kol Goyang, desa tempat ia menghabiskan sebagian besar hidupnya mencoba menghindari retakan di trotoar dan kucing hitam yang membawa pesan samar. Lembah Kembang Kol Goyang sendiri adalah tempat yang aneh. Terjepit di antara dua bukit yang bentuknya agak mirip brokoli raksasa yang sedang merajuk, desa ini terkenal bukan karena pemandangannya (yang biasa saja) atau keramahan penduduknya (yang standar), melainkan karena koleksi takhayulnya yang luar biasa banyak dan spesifik. Mereka punya hari khusus untuk tidak menyisir rambut ke arah barat, ritual tahunan melempar kaus kaki bekas ke sungai untuk menangkal flu burung, dan keyakinan kuat bahwa bersiul setelah matahari terbenam akan mengundang sekawanan tupai pencuri identitas.
+
+## Sumur Tua dan Spekulasi Liarnya
+
+Namun, pusat dari semua mitologi lokal yang membingungkan ini adalah Sumur Tua. Terletak persis di tengah alun-alun desa, Sumur Tua bukanlah sumur biasa. Dinding batunya ditumbuhi lumut dengan pola yang menurut beberapa orang mirip peta rasi bintang yang belum ditemukan, dan airnya (jika ada yang cukup berani menimbanya) konon memiliki rasa samar seperti penyesalan dan sedikit rasa mint. Tidak ada yang tahu persis kapan atau oleh siapa sumur itu dibangun, tetapi semua orang setuju bahwa sumur itu *penting*.
+
+Bagi Barnaby, Sumur Tua adalah Ground Zero, pusat episentrum dari semua kesialan bernuansa 13½ yang menimpanya. Dia yakin sumur itu adalah semacam portal, atau mungkin antena, yang menyalurkan energi negatif spesifik angka tersebut ke desa. Teorinya, yang ia presentasikan dengan penuh semangat (dan beberapa grafik tangan yang agak miring) dalam rapat desa terakhir, disambut dengan campuran antara kebingungan sopan dan keinginan kolektif untuk segera menyantap kue putu yang disediakan.
+
+Penduduk desa lain punya teori sendiri tentang Sumur Tua, masing-masing lebih fantastis dari yang sebelumnya:
+*   Mbah Pairo, tetua desa yang ingatannya seperti saringan teh (banyak lubang dan kadang menyisakan ampas yang tidak relevan), bersikeras bahwa sumur itu adalah tempat peristirahatan terakhir topi kesayangan pendiri desa, yang konon bisa meramalkan cuaca dan harga cabai.
+*   Juminten, pemilik warung kelontong yang selalu curiga, percaya sumur itu adalah pintu masuk rahasia ke jaringan pasar gelap keju ilegal yang dioperasikan oleh sekte musang berjubah.
+*   Agus Bedul, pemuda skeptis yang bekerja paruh waktu sebagai penguji kekenyalan kasur, menganggap sumur itu hanyalah lubang besar berisi air keruh dan kemungkinan beberapa sepeda curian. Tentu saja, takhayul desa selalu menemukan cara untuk "menghukum" skepticismenya; minggu lalu dia terpeleset kulit pisang tepat di depan sumur dan mendarat di tumpukan karung goni berisi pupuk kandang (insiden yang oleh Mbah Pairo segera ditafsirkan sebagai kemarahan roh topi pendiri desa).
+
+Barnaby, tentu saja, menepis semua teori lain sebagai omong kosong. "Jelas sekali ini ada hubungannya dengan 13½!" serunya pada Agus suatu sore, sambil menunjuk ke arah sumur dengan penggaris kayu yang patah (patah di tanda 13½ cm, tentu saja). "Lihat saja kedalamannya! Aku yakin persis 13½ depa! Atau mungkin 13½ kali tinggi rata-rata kambing etawa!"
+
+Agus hanya menghela napas. "Pak Barnaby, minggu lalu Anda bilang kedalamannya 13½ kali panjang kumis Pak Lurah. Konsisten sedikit, dong."
+
+## Ekspedisi Setengah Hati ke Dasar Misteri
+
+Didorong oleh keyakinan fanatiknya (dan fakta bahwa dia baru saja kalah taruhan 13½ butir kelereng dengan keponakannya), Barnaby memutuskan untuk membuktikan teorinya sekali dan untuk selamanya. Rencana pertamanya adalah menurunkan kamera tahan air kecil yang diikatkan pada seekor ayam pemberani bernama Kolonel Sanders II. Rencana ini gagal total ketika Kolonel Sanders II memutuskan lebih tertarik mematuki lumut di bibir sumur dan menolak diturunkan lebih dari setengah meter.
+
+Rencana kedua melibatkan magnet super kuat yang dipinjam dari bengkel Pak Bejo, dengan harapan menarik "artefak kesialan 13½" dari dasar sumur. Hasilnya adalah koleksi sendok bengkok, tutup botol, kunci pas yang hilang tiga tahun lalu, dan sebuah gigi palsu yang diklaim Mbah Pairo sebagai miliknya (meskipun beliau masih memiliki gigi lengkap, sebuah fakta yang dengan sopan diabaikan semua orang).
+
+Frustrasi, Barnaby menuntut diadakannya musyawarah desa darurat untuk membahas penutupan permanen Sumur Tua. Musyawarah ini, seperti kebanyakan musyawarah di Lembah Kembang Kol Goyang, berlangsung selama enam jam, menghabiskan dua nampan besar lemper ayam dan satu galon es teh manis, tetapi hanya menghasilkan tiga keputusan konkret: 1) Warna taplak meja rapat berikutnya harus diganti dari hijau lumut menjadi biru langit. 2) Perlu dibentuk panitia kecil untuk mempelajari dampak penutupan sumur terhadap populasi capung lokal. 3) Rapat ditunda minggu depan untuk membahas poin nomor dua lebih lanjut.
+
+Sementara Barnaby sibuk merancang proposal setebal 13½ halaman tentang metode penutupan sumur yang paling aman (melibatkan jeli rasa jeruk dan mantra pengusir sial berbahasa Sansekerta palsu), Agus Bedul, yang bosan menunggu rapat selesai, iseng melemparkan batu kerikil ke dalam sumur. Alih-alih bunyi "plung" yang memuaskan, terdengar bunyi "klang!" yang aneh, diikuti serangkaian bunyi berderit dan desisan.
+
+## Kebenaran yang Mengecewakan (Tapi Lucu)
+
+Penasaran, Agus mengintip lebih dalam. Dengan bantuan senter ponselnya yang baterainya tinggal 13½ persen (sebuah kebetulan yang pasti akan membuat Barnaby pingsan karena validasi), dia melihat sesuatu yang berkilauan di dasar sumur. Bukan air, bukan harta karun, bukan portal dimensi. Itu adalah... pipa logam besar berkarat dengan katup raksasa.
+
+Setelah sedikit penyelidikan lebih lanjut (yang melibatkan meminjam tangga dari tukang kebun balai desa dan mengabaikan peringatan Mbah Pairo tentang "ular penjaga sumur bermata tiga"), terungkaplah kebenaran yang jauh lebih membosankan namun secara komedi antiklimaks. Sumur Tua ternyata bukanlah sumber kesialan mistis, melainkan bagian dari sistem irigasi yang sudah lama ditinggalkan dan salah desain, dibangun pada tahun 1950-an oleh seorang insinyur Belanda eksentrik yang terobsesi menanam lobak raksasa. Pipa di dasarnya adalah katup utama yang macet, dan bunyi "klang" tadi adalah batu Agus yang secara tidak sengaja memukul tuas kecil yang tersembunyi lumut, melepaskan tekanan udara yang terperangkap selama puluhan tahun (yang menjelaskan desisan misterius). Air "rasa penyesalan" itu kemungkinan besar hanyalah air hujan yang tergenang dan terkontaminasi karat pipa.
+
+Bagaimana dengan hubungan dengan angka 13½? Ternyata, plakat peresmian sistem irigasi yang asli (ditemukan tergeletak di semak-semak dekat sumur, tertutup kotoran burung) mencantumkan tanggal "13 Mei 195X", tetapi angka terakhirnya terhapus sebagian, tampak seperti setengah angka "5" atau mungkin "6". Barnaby, dalam pencariannya akan konfirmasi bias, secara tidak sadar hanya melihat apa yang ingin dia lihat: angka 13 dan sesuatu yang mirip setengah.
+
+Reaksi penduduk desa beragam. Mbah Pairo tampak kecewa karena tidak ada topi ajaib. Juminten bergumam tentang bagaimana ini pasti pengalihan isu dari konspirasi keju musang. Agus Bedul hanya tersenyum puas.
+
+## Epilog Setengah Sadar
+
+Barnaby Pringgodigdo butuh waktu seminggu untuk memproses kenyataan ini. Dia mengurung diri di rumah, menolak berbicara dengan siapa pun kecuali Kolonel Sanders II, dan menggambar ulang semua diagram alir kesialannya. Akhirnya, dia muncul kembali di alun-alun desa, tampak lebih tenang, meskipun sedikit lebih kusut.
+
+"Saya salah tentang sumur," katanya kepada Agus, yang sedang menikmati es cendol di dekat bekas lokasi Sumur Tua (yang sekarang ditutup papan kayu sederhana bertuliskan "Awas Lobang - Proyek Lobak Gagal"). "Tapi," lanjutnya, matanya berbinar dengan semangat baru, "Saya pikir saya telah menemukan sumber kesialan yang sebenarnya. Ini semua ada hubungannya dengan pola awan kumulonimbus pada hari Selasa ketiga setiap bulan ganjil, terutama jika bertepatan dengan diskon popok bayi di supermarket seberang..."
+
+Agus hanya bisa menghela napas dan menyeruput cendolnya. Di Lembah Kembang Kol Goyang, satu misteri mungkin terpecahkan, tetapi selalu ada selusin teori konspirasi absurd lainnya yang siap menggantikannya. Dan mungkin, itulah yang membuatnya menjadi tempat yang begitu menarik, dengan caranya sendiri yang sedikit gila dan sangat tidak bisa diprediksi.
+
+---
+**Illustration:** "A slightly frazzled man (Barnaby) wearing mismatched socks stands triumphantly next to an old, mossy well in a village square. He holds a ridiculously complex diagram drawn on a napkin, pointing emphatically at the number '13½'. Around him, quirky villagers look on with varying degrees of confusion and mild boredom. One villager (Agus) nonchalantly drops a pebble into the well, causing a rusty pipe valve at the bottom to clang unexpectedly. In the background, two hills shaped like grumpy broccoli loom over the scene."

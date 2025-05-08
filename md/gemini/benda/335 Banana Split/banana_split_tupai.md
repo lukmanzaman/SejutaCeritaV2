@@ -1,0 +1,44 @@
+# Esok Pisang Terbelah Lagi Mungkin
+
+## Obsesi Dingin dan Musuh Berbulu
+
+Barnaby Buttercup (nama yang ironisnya sama sekali tidak mencerminkan kepribadiannya yang kaku dan cenderung asam) memiliki satu ambisi tunggal dalam hidupnya yang, sejujurnya, agak kurang berwarna: menciptakan Banana Split Sempurna. Bukan sekadar enak, bukan sekadar *Instagrammable*, tetapi sebuah mahakarya beku yang akan membuat para filsuf Yunani kuno mengangguk setuju dan malaikat meneteskan air liur surgawi (jika malaikat memang punya kelenjar ludah, sebuah topik yang masih diperdebatkan di lingkaran teologi minor).
+
+Selama bertahun-tahun, Barnaby telah mengabdikan sore hari Minggu-nya untuk ritual ini. Pisangnya harus memiliki tingkat kematangan yang presisi, diukur dengan kolorimeter digital dan tes ketukan sonik. Es krimnya—vanila Madagaskar, cokelat Belgia 72%, dan stroberi dari kebun organik yang dijaga oleh biarawati bisu—harus diambil dengan sendok perak warisan yang suhunya dijaga tepat minus 4 derajat Celcius. Saus cokelatnya adalah ramuan rahasia yang melibatkan biji kakao yang dipetik saat bulan purnama oleh suku pedalaman Amazon yang (menurut Barnaby) belum pernah melakukan kontak dengan dunia luar, kecuali dengan pemasok bahan kuenya. Dan yang terpenting, ceri maraschino-nya. Oh, ceri itu. Diimpor dari lembah terpencil di Italia Utara, direndam dalam sirup yang resepnya dijaga seketat kode nuklir, setiap buah adalah permata merah delima yang menjanjikan ledakan rasa manis yang nyaris ilegal. Itu adalah Ceri *Luxardo Originale Sangue di Drago*, edisi terbatas yang hanya diproduksi setahun sekali jika panennya diberkati oleh uskup setempat.
+
+Ritual ini biasanya dilakukan di teras belakang rumahnya yang menghadap taman kecil yang terawat—terlalu terawat, sebenarnya, seolah setiap helai rumput takut tumbuh miring. Dan di sanalah, di tengah ketenangan yang dipaksakan ini, masalah dimulai. Masalah itu kecil, berbulu, dan memiliki obsesi yang menyaingi Barnaby sendiri, meskipun untuk alasan yang jauh lebih sederhana: bertahan hidup dan, tampaknya, mengganggu Barnaby. Seekor tupai.
+
+## Insiden Ceri yang Menggemparkan
+
+Kejadian pertama nyaris tak kentara. Saat Barnaby membalikkan badan sejenak untuk mengambil serbet linen bersulam monogram BB-nya, salah satu dari tiga Ceri *Luxardo Originale Sangue di Drago* yang telah ditempatkan dengan hati-hati di puncak gunung es krim vanila, lenyap. Tidak ada jejak, tidak ada suara, hanya kekosongan merah menganga di tempat yang seharusnya menjadi puncak kesempurnaan.
+
+Barnaby, makhluk logika dan keteraturan, awalnya menyalahkan angin (meskipun hari itu tenang), kemudian refraksi cahaya yang aneh, dan bahkan kemungkinan lubang cacing mikro sesaat yang secara spesifik hanya menyedot ceri maraschino Italia. Ide tentang pencurian oleh makhluk berbulu ekor lebat dianggap terlalu melodramatis. Tupai, dalam pandangannya, adalah makhluk sederhana yang puas dengan kacang dan sesekali mencuri makanan burung. Mereka tidak memiliki apresiasi terhadap *haute cuisine* beku.
+
+Minggu berikutnya, Barnaby lebih waspada. Mata elangnya (meskipun dikoreksi oleh kacamata berlensa tebal) mengawasi setiap sudut. Banana Split hampir selesai, tinggal sentuhan akhir berupa taburan kacang almond panggang. Dia berbalik ke meja sebelah untuk mengambil penjepit perak khusus kacang. Sekembalinya—kurang dari tiga detik—bukan hanya ceri yang hilang, tetapi seluruh pisang! Kedua belah pisang, yang telah dibelah dengan presisi bedah, lenyap, meninggalkan palung es krim yang tampak seperti lembah kesedihan glasial. Hanya ada jejak kaki kecil berlumpur di tepi mangkuk kristalnya.
+
+"Baiklah," gumam Barnaby, nadanya sedingin es krim yang kini mulai mencair tanpa pelindung pisangnya. "Ini pernyataan perang."
+
+## Eskalasi Persenjataan Dapur
+
+Minggu-minggu berikutnya menjadi saksi bisu perlombaan senjata yang absurd antara seorang pria paruh baya yang terobsesi dengan dessert dan seekor hewan pengerat yang tampaknya memiliki kecerdasan strategis setingkat jenderal bintang empat. Barnaby memulai dengan langkah-langkah sederhana: jaring halus di atas teras, lonceng kecil yang diikat pada gagang pintu. Tupai itu melewatinya seolah-olah itu hanyalah dekorasi taman yang norak.
+
+Kemudian Barnaby meningkatkan permainannya. Dia memasang sensor gerak yang terhubung ke penyiram otomatis yang diisi dengan air dingin. Tupai itu belajar waktu tunda sensor dan melesat melewatinya dalam interval 0,8 detik. Dia mencoba peluit ultrasonik pengusir hewan pengerat; tupai itu tampaknya menikmatinya, terlihat menggerak-gerakkan kepalanya seirama dengungan bernada tinggi yang hanya bisa didengar oleh anjing dan, tampaknya, tupai penikmat musik avant-garde.
+
+Frustrasi, Barnaby memesan "Sistem Pertahanan Taman Anti-Tupai Mark IV" dari katalog obskur yang berspesialisasi dalam solusi pengendalian hama yang berlebihan. Sistem ini melibatkan medan gaya statis tingkat rendah ("sepenuhnya aman untuk manusia, sedikit menggelitik untuk tupai," klaim brosur), penembak jaring mini, dan umpan holografik berbentuk kacang kenari raksasa.
+
+Pada hari Minggu implementasi Mark IV, Barnaby menyiapkan Banana Split-nya dengan keyakinan seorang ilmuwan yang baru saja memecahkan fusi dingin. Dia meletakkan mangkuk itu di tengah zona pertahanan, mengaktifkan sistem, dan duduk kembali dengan senyum puas. Beberapa saat kemudian, seekor tupai—*tupai itu*—turun dari pohon oak di dekatnya, bukan menuju teras, tetapi ke unit kontrol utama Mark IV yang dipasang di dinding. Dengan ketangkasan seorang teknisi bom, tupai itu menggerogoti kabel berwarna biru (jelas mengabaikan kabel merah dan kuning yang tampak lebih menggoda), menyebabkan seluruh sistem mengeluarkan kepulan asap kecil berbau ozon dan mati total. Kemudian, dengan santai, ia melompat ke teras, mengambil—kali ini bukan pisang atau ceri—tetapi hanya sesendok kecil es krim cokelat Belgia dengan cakarnya, lalu menghilang kembali ke atas pohon, meninggalkan Barnaby yang ternganga di tengah reruntuhan teknologi anti-pengeratnya.
+
+## Epifani Glasial
+
+Kekalahan telak itu, anehnya, membawa semacam pencerahan bagi Barnaby. Dia menatap Banana Split-nya yang kini sedikit ternoda oleh jejak kaki tupai dan kehilangan sejumput es krim cokelat. Dia memandang ke arah pohon oak, di mana sang antagonis berbulu mungkin sedang menikmati hasil jarahannya.
+
+Mungkinkah... mungkinkah tupai itu bukan sekadar pencuri? Mungkinkah ia adalah kritikus kuliner? Apakah ia hanya mengambil ceri karena menganggap komposisi tiga ceri itu berlebihan? Apakah ia mengambil pisang karena merasa sudut belahannya kurang 0,5 derajat dari kesempurnaan geometris? Dan hari ini, apakah ia hanya mengambil es krim cokelat karena, setelah analisis mendalam, ia menyimpulkan bahwa hanya elemen itulah yang benar-benar layak untuk dicicipi dari keseluruhan karya? Atau mungkin, dan ini adalah pemikiran yang paling mengganggu sekaligus membebaskan, tupai itu hanya menyukai Ceri *Luxardo Originale Sangue di Drago* karena warnanya merah terang dan rasanya manis, seperti halnya makhluk lain di planet ini?
+
+Barnaby mengambil sendok. Dia mencicipi sisa Banana Split-nya. Es krimnya masih dingin, sausnya masih kaya, stroberinya masih segar. Itu tidak sempurna menurut standarnya yang mustahil, tetapi rasanya... enak. Sangat enak, malah.
+
+Dia menatap ke arah pohon lagi. Dia tidak bisa melihat tupai itu. Mungkin ia sedang merencanakan strategi minggu depan. Mungkin ia sedang tidur siang setelah makan cokelat. Atau mungkin, hanya mungkin, ia telah menemukan sumber kacang yang lebih mudah di taman sebelah.
+
+Barnaby mengangkat bahu, sebuah gerakan yang terasa asing di bahunya yang biasanya kaku. Dia menghabiskan Banana Split-nya, tidak lagi memikirkan kesempurnaan, tetapi hanya menikmati rasa dingin dan manis di hari yang cerah. Mungkin kesempurnaan itu terlalu dilebih-lebihkan. Atau mungkin, kesempurnaan sejati adalah memiliki musuh bebuyutan seekor tupai yang cerdas dan berbagi dessert dengannya, meskipun secara tidak sengaja. Dia memutuskan minggu depan dia akan membeli ceri maraschino biasa dari supermarket. Mungkin tupai itu bahkan tidak akan menyadari perbedaannya. Atau mungkin justru itulah yang akan memicu Perang Banana Split jilid berikutnya. Entahlah. Dan untuk pertama kalinya, ketidaktahuan itu terasa cukup menyenangkan.
+
+---
+**Illustration:** "A middle-aged man in an overly pristine apron staring in disbelief at a ridiculously complex anti-squirrel contraption made of wires, sensors, and Tupperware, which is sparking uselessly, while a cunning squirrel sits nonchalantly on top of the control box, nibbling on a single, perfect maraschino cherry held delicately in its paws. The setting is a hyper-manicured suburban garden."

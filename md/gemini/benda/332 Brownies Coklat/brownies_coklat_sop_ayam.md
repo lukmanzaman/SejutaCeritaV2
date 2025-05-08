@@ -1,0 +1,46 @@
+# Kudapan Penyebab Kegemparan Desa
+
+## Prolog Tentang Ketenangan yang Meragukan
+
+Desa Suka Makmur adalah jenis tempat yang akan dilupakan oleh pembuat peta jika bukan karena dua pilar kulinernya yang, terus terang saja, sedikit berlebihan reputasinya. Pertama, ada Sop Ayam Bu Parmi, sebuah ramuan berkuah kuning keruh yang menurut legenda lokal bisa menyembuhkan segala penyakit mulai dari masuk angin hingga patah hati yang akut, meskipun bukti ilmiahnya setipis kaldu sop itu sendiri saat Bu Parmi sedang hemat ayam. Kedua, adalah Brownies Coklat Pak Bejo, bongkahan padat berwarna gelap yang konon bisa membangkitkan semangat juang yang padam dan membuat orang merasa mampu menaklukkan dunia, atau setidaknya, mampu menghadapi rapat RT tanpa menguap.
+
+Ke dalam idyll pedesaan yang agak mencurigakan inilah Budi Santoso, seorang petugas kesehatan muda dengan tingkat skeptisisme yang sehat (atau mungkin tidak sehat, tergantung sudut pandang), ditugaskan. Bagi Budi, klaim-klaim bombastis tentang sop dan brownies itu hanyalah produk sampingan dari kebosanan kolektif dan kurangnya akses internet yang stabil. Misinya jelas: memperkenalkan logika, sanitasi, dan sesekali, parasetamol. Namun, Desa Suka Makmur punya agenda lain untuknya.
+
+## Fenomena Aneh di Warung Makan
+
+Semua dimulai pada hari Selasa yang cerah dan membosankan, hari yang sempurna untuk tidak terjadi apa-apa. Lalu telepon di puskesmas Budi berdering. Bukan suara panik, tapi suara tawa. Tawa yang tak henti-henti, tercekik, dan sedikit mengkhawatirkan. Di ujung sana, Pak RT melaporkan bahwa separuh peserta arisan ibu-ibu mendadak terjangkit tawa akut setelah menyantap sop ayam Bu Parmi. "Mereka tertawa sampai guling-guling, Dik Budi," lapor Pak RT, diselingi cegukan tawa miliknya sendiri. "Saya cuma mencicip sedikit kuahnya, dan sekarang... hehe... saya tidak bisa berhenti... hahaha... membayangkan kumis Pak Lurah... hohoho..."
+
+Budi menutup telepon dengan kening berkerut. Sebelum ia sempat merumuskan teori tentang histeria massal atau keracunan jamur liar, laporan kedua masuk. Kali ini dari pos ronda. Beberapa pemuda yang baru saja menikmati brownies Pak Bejo sebagai teman begadang, kini dilaporkan menangis tersedu-sedu di gardu. Bukan tangisan biasa, tapi tangisan penuh penyesalan mendalam tentang masa kecil yang hilang, ikan mas koki piaraan yang kabur (padahal mereka tak pernah punya ikan mas), dan keputusan buruk memilih rasa es krim dua dekade lalu.
+
+"Ini... tidak logis," gumam Budi pada stetoskopnya, yang tentu saja tidak menjawab. Dua makanan ikonik desa, yang biasanya membawa 'kesembuhan' dan 'semangat', kini malah memicu luapan emosi yang salah alamat. Sop ayam menjadi pemicu tawa, brownies menjadi katalisator kesedihan. Dunia Budi yang teratur mulai terasa sedikit... goyah.
+
+## Investigasi di Tengah Tawa dan Air Mata
+
+Budi memutuskan untuk melakukan investigasi lapangan, sebuah istilah yang terdengar lebih gagah daripada sekadar mengunjungi dua warung makan sederhana. Bu Parmi, seorang wanita gempal dengan senyum permanen (yang hari itu tampak sedikit tegang), bersumpah tidak mengubah resep sopnya sedikit pun. "Sama saja, Dik. Ayam kampung pilihan, bumbu rahasia warisan leluhur, dan doa restu," jelasnya, sambil sesekali menyeka air mata yang entah kenapa muncul saat ia menatap panci sopnya.
+
+Di sisi lain desa, Pak Bejo, pria kurus berkacamata tebal, juga sama bingungnya. Adonan browniesnya dibuat dengan presisi matematis, menggunakan coklat lokal kualitas terbaik dan mentega pilihan. "Saya bahkan baru coba pupuk organik baru, 'Gembira Cair', katanya bikin pohon coklat saya lebih produktif dan bahagia," ujarnya, sebelum tiba-tiba terisak mengingat betapa bahagianya pohon coklat itu dibandingkan nasibnya yang kini dituduh membuat pemuda desa menangis.
+
+Budi mencatat dua hal aneh: Bu Parmi baru saja menanam deretan tanaman hias dengan bunga ungu murung di dekat jendela dapurnya – warga menyebutnya "Kembang Sedih" karena getahnya konon bikin mata perih – dan Pak Bejo menyebut pupuk "Gembira Cair". Nama-nama itu terasa... terlalu pas dengan gejala yang muncul. Tapi itu tidak mungkin, kan? Itu melanggar setidaknya tiga hukum fisika dan akal sehat.
+
+Sementara Budi berkutat dengan sampel sop dan brownies di lab puskesmas yang ala kadarnya (hasilnya hanya menunjukkan komposisi normal plus beberapa molekul tak teridentifikasi yang bentuknya mirip perpaduan antidepresan dan propelan roket mainan), kekacauan di desa meningkat. Rapat darurat desa berubah menjadi pertunjukan tragikomedi, di mana separuh hadirin tertawa terbahak-bahak menanggapi usulan serius, sementara separuh lainnya menangis pilu mengenang masa lalu yang indah (atau tragis, tergantung siapa yang habis makan brownies). Seorang warga bahkan dilaporkan tertawa histeris saat mengumumkan kematian ayam kesayangannya, sementara yang lain menangis haru saat melihat iklan deterjen di TV.
+
+## Tupai Tersangka Utama dan Pengejaran Absurd
+
+Di puncak keputusasaan, saat mempertimbangkan untuk menulis surat pengunduran diri dan pindah ke kota besar untuk menjual asuransi (pekerjaan yang setidaknya logis), Budi melihatnya. Seekor tupai. Bukan sembarang tupai, tapi seekor tupai gembul yang tampak sangat sibuk berlarian antara kebun coklat Pak Bejo dan jendela dapur Bu Parmi. Tupai itu terlihat mengunyah sesuatu berwarna ungu (mirip Kembang Sedih) sebelum melompat ke pohon coklat dan menjilati tanah di bawahnya (tempat sisa pupuk Gembira Cair mungkin berada), lalu berlari lagi ke arah dapur Bu Parmi, sesekali menggaruk-garuk bulunya yang mungkin membawa serbuk sari atau sisa pupuk.
+
+Sebuah hipotesis gila, tidak ilmiah, dan benar-benar absurd terbentuk di benak Budi: Tupai ini adalah biang keroknya. Makhluk kecil berbulu ini, dalam kesibukannya mencari makan atau sekadar iseng, telah menjadi agen kontaminasi silang biologis-emosional. Liurnya yang terkontaminasi getah Kembang Sedih mungkin terciprat ke adonan brownies saat ia mengintip dari jendela Pak Bejo. Dan serbuk sari atau residu pupuk Gembira Cair dari bulunya mungkin terbawa angin atau jatuh ke dalam panci sop Bu Parmi yang dibiarkan terbuka untuk 'mendapatkan energi alam semesta' (begitu kata Bu Parmi).
+
+Ini adalah teori paling bodoh yang pernah Budi pikirkan. Tapi di Desa Suka Makmur, teori paling bodoh seringkali adalah satu-satunya yang masuk akal.
+
+"Kita harus menangkap tupai itu!" seru Budi pada pertemuan warga berikutnya, yang disambut dengan campuran tawa histeris dan isak tangis.
+
+Maka dimulailah operasi penangkapan tupai paling absurd dalam sejarah desa. Budi, bersenjatakan jaring ikan dan tekad bulat, memimpin sekelompok warga yang emosinya tidak stabil. Pengejaran melibatkan adegan-adegan seperti warga yang tertawa terpingkal-pingkal saat jatuh tersandung, warga lain yang menangis minta maaf pada tupai karena mengejarnya, dan Budi sendiri yang harus menahan diri untuk tidak ikut tertawa atau menangis saat tupai itu dengan lincahnya melompat dari atap ke atap, seolah mengejek hukum gravitasi dan kewarasan. Akhirnya, dengan keberuntungan belaka dan sebuah perangkap pisang yang dimodifikasi, tupai itu berhasil 'diamankan' (baca: dibujuk masuk kandang dengan iming-iming kacang kualitas ekspor).
+
+## Epilog Tentang Ketenangan yang Baru Ditemukan (dan Laporan yang Disensor)
+
+Setelah sang tupai dipindahkan dengan hormat ke hutan di seberang sungai, dan Bu Parmi serta Pak Bejo melakukan pembersihan besar-besaran (termasuk mencabut Kembang Sedih dan membuang sisa Pupuk Gembira Cair), keajaiban terjadi. Perlahan tapi pasti, sop ayam kembali menjadi sop ayam biasa (klaim penyembuhnya tetap jadi perdebatan), dan brownies kembali menjadi kudapan coklat yang lezat tanpa efek samping psikoaktif.
+
+Desa Suka Makmur kembali tenang, meskipun sedikit lebih bijak dan punya banyak bahan cerita untuk tujuh turunan. Budi Santoso, dalam laporan resminya ke dinas kesehatan kabupaten, menulis tentang insiden "kontaminasi silang tak teridentifikasi akibat faktor lingkungan yang unik", dengan sengaja menghilangkan peran seekor tupai hiperaktif dalam plot tersebut. Terkadang, demi menjaga kewarasan birokrasi (dan pekerjaannya), sedikit penyensoran diperlukan. Dia mulai menerima bahwa logika dan Suka Makmur adalah dua konsep yang sebaiknya tidak dipaksakan untuk bertemu terlalu sering. Mungkin sedikit absurditas adalah bumbu yang diperlukan dalam kehidupan pedesaan. Atau mungkin dia hanya terlalu banyak menghirup aroma brownies saat investigasi. Siapa tahu?
+
+---
+**Illustration:** "A whimsical, slightly chaotic village scene in bright, slightly off-kilter colors. A young, bewildered health worker (Budi) wearing a white coat is chasing a hyperactive, chubby squirrel with a butterfly net. Around them, villagers are in various states of absurd emotional distress: some rolling on the ground laughing hysterically, others weeping dramatically into handkerchiefs over seemingly nothing. In the background, two food stalls labeled 'Sop Ayam Ajaib Bu Parmi' and 'Brownies Coklat Dahsyat Pak Bejo' stand slightly askew. The overall style is reminiscent of a quirky storybook illustration with a touch of surreal humor."

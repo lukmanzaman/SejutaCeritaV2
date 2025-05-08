@@ -1,0 +1,40 @@
+# Tragedi Numerik Kadal Kolosal
+
+## Mengenai Ketidaknyamanan Menjadi Spesies Dominan yang Percaya Takhayul
+
+Sejarah, seperti yang sering dicatat oleh para sejarawan yang kurang kerjaan dan dibayar per kata, jarang sekali rapi. Seringkali ia lebih mirip tumpukan cucian kotor yang ditinggalkan terlalu lama di sudut galaksi yang lembap. Ambil contoh Zaman Kapur Akhir. Periode yang indah, penuh pakis raksasa, serangga seukuran burung camar, dan tentu saja, dinosaurus. Makhluk-makhluk agung ini, penguasa planet selama jutaan tahun, memiliki satu kelemahan fatal yang jarang disebutkan dalam buku teks membosankan Anda: mereka sangat, sangat buruk dalam matematika, dan lebih buruk lagi, sangat percaya takhayul tentang angka tertentu.
+
+Catatan kaki ini, yang saya kumpulkan dari fragmen data yang ditemukan di server yang ditinggalkan di bulan keenam Jupiter (yang kebetulan memiliki kedai kopi yang lumayan), mencoba meluruskan—atau mungkin lebih membengkokkan—kisah akhir mereka. Ini bukan tentang asteroid semata. Oh, tidak. Itu terlalu… sinematik. Kisah sebenarnya jauh lebih konyol dan melibatkan obsesi kolektif terhadap angka yang paling ditakuti di seluruh Pangea prasejarah: angka Tiga Belas.
+
+## Perkembangan Aritmatika Reptil dan Kepanikan Massal
+
+Anda mungkin bertanya, bagaimana kadal raksasa dengan otak seukuran kenari mengembangkan konsep numerologi yang rumit? Pertanyaan bagus. Jawabannya, seperti kebanyakan hal di alam semesta, adalah kombinasi dari kebosanan evolusioner dan kecelakaan murni. Suatu hari, seekor *Compsognathus* yang agak cerdas (relatif, tentu saja) menyadari bahwa setelah menghitung dua belas jari kakinya sendiri (dia punya kelainan genetik yang menarik), jari kaki berikutnya, jika ada, akan terasa... canggung. Konsep ini menyebar lebih cepat daripada flu burung di peternakan unggas intergalaksi. Dalam beberapa generasi, Tiga Belas menjadi sinonim untuk "hal-yang-sebaiknya-tidak-dihitung-jika-kau-tahu-apa-yang-baik-untuk-sisikmu".
+
+Obsesi ini meresap ke setiap aspek kehidupan dinosaurus. *Tyrannosaurus rex*, makhluk yang seharusnya menjadi puncak predator tanpa rasa takut, akan menolak mengejar mangsa jika itu berarti harus mengambil langkah ketiga belas dalam satu menit. Sarang *Triceratops* tidak pernah berisi lebih dari dua belas telur; telur ketiga belas, jika muncul secara tidak sengaja, akan segera digulingkan ke jurang terdekat dengan permintaan maaf yang canggung kepada hukum alam semesta. Para *Pterodactyl* bahkan mengembangkan pola terbang rumit untuk menghindari terbang dalam formasi tiga belas, yang sering kali mengakibatkan tabrakan di udara yang spektakuler namun sangat tidak efisien.
+
+Konon, ada sekte *Velociraptor* pemikir bebas yang mencoba memperkenalkan sistem basis dua belas untuk menyiasati masalah ini, tetapi mereka dengan cepat dicap sebagai bidah dan dikejar-kejar melintasi dataran garam purba oleh gerombolan *Ankylosaurus* yang marah dan bersenjatakan pentungan ekor alami. Kemajuan memang sulit diterima, terutama jika melibatkan angka.
+
+## Ketika Kalender Berkata Sial
+
+Kepanikan mencapai puncaknya ketika para dukun *Stegosaurus* (yang metode ramalannya melibatkan menatap pola lumut di batu dan berharap yang terbaik) mengumumkan bahwa siklus bulan purba yang sangat tidak dapat diandalkan menunjukkan mendekatnya Bulan Ketiga Belas pada Hari Ketiga Belas. Tentu saja, tidak ada yang benar-benar tahu bagaimana kalender itu bekerja, atau bahkan jika itu benar-benar ada, tetapi pengumuman itu sudah cukup.
+
+Seluruh ekosistem prasejarah dilanda histeria numerik. Dinosaurus mulai melakukan ritual pencegahan yang semakin absurd. Sekelompok *Iguanodon* terlihat mencoba berjalan mundur selama tiga belas jam berturut-turut, berharap membingungkan nasib buruk. Yang lain menutupi diri mereka dengan lumpur beraroma buah busuk, percaya bahwa bau tak sedap akan mengusir roh angka jahat. Ada desas-desus tentang *Diplodocus* yang mencoba mengikat lehernya menjadi simpul pelindung, sebuah manuver yang, bisa ditebak, berakhir buruk bagi anatomi leher panjang.
+
+Di tengah kekacauan ini, seekor *Archaeopteryx* tua yang sinis bernama Gregorius (nama ini kemungkinan besar adalah kesalahan transkripsi oleh server Jupiter, tapi kita pakai saja) mencoba menyadarkan rekan-rekannya. "Dengar," cicitnya dari dahan pohon sikas yang tinggi, "Ini hanya angka! Tidak ada kekuatan magis di dalamnya! Mungkin kita harus lebih khawatir tentang gunung berapi yang batuk-batuk di sebelah sana, atau bau belerang aneh yang dibawa angin?"
+
+Tentu saja, tidak ada yang mendengarkan Gregorius. Dia segera dicap sebagai "Pembawa Angka Ganjil" dan dilempari biji pinus busuk sampai dia terpaksa mengungsi ke puncak pohon tertinggi, merenungkan kebodohan spesies dominan. Dia juga memperhatikan beberapa batu aneh berkilauan yang mulai sering jatuh dari langit akhir-akhir ini, mengumpulkannya karena tampak menarik, tetapi tidak berani menyebutkannya karena takut dianggap membawa pertanda sial *lagi*. Ini, tentu saja, adalah kesalahan fatal, tapi siapa yang bisa menyalahkannya di tengah kegilaan angka ini?
+
+## Jawaban yang Datang dari Arah yang Salah
+
+Dan kemudian, Hari Ketiga Belas di Bulan Ketiga Belas (atau apa pun itu menurut kalender lumut yang meragukan) tiba. Suasana begitu tegang sehingga Anda bisa memotongnya dengan cakar *Allosaurus*. Para dinosaurus bersembunyi di gua, di bawah semak-semak lebat, atau dalam kasus beberapa *Parasaurolophus* yang sangat panik, mencoba menggali lubang dengan kepala mereka. Mereka menghitung mundur dari dua belas, menahan napas, menunggu malapetaka numerik yang tak terhindarkan.
+
+Malapetaka memang datang, tetapi sama sekali tidak ada hubungannya dengan angka tiga belas.
+
+Apa yang muncul di langit bukanlah kutukan angka atau roh jahat, melainkan sebongkah batu antargalaksi yang sangat, sangat besar, bergerak dengan kecepatan yang membuat *Cheetah* prasejarah terlihat seperti siput mabuk. Asteroid Chicxulub, sebagaimana kemudian dikenal oleh segelintir mamalia kecil yang beruntung dan para penulis catatan kaki intergalaksi, sama sekali tidak peduli dengan takhayul reptil. Ia hanya melakukan tugasnya: mengikuti hukum fisika dan gravitasi (yang pada zaman itu terkenal lebih moody) menuju pertemuan yang sangat tidak menyenangkan dengan permukaan planet.
+
+Saat batu raksasa itu memenuhi langit, membakar atmosfer dengan gesekan kosmik, mungkin ada beberapa dinosaurus yang sempat berpikir, "Tunggu sebentar, ini tidak ada hubungannya dengan angka tiga belas, kan?" Tetapi pikiran itu cepat hilang dalam hiruk-pikuk api, ledakan, dan kesadaran mendadak bahwa mereka telah menghabiskan energi kolektif mereka untuk mengkhawatirkan hal yang salah. Batu-batu berkilauan yang dikumpulkan Gregorius? Itu adalah fragmen meteor kecil, peringatan dini yang sempurna, terabaikan karena tidak sesuai dengan narasi ketakutan numerik.
+
+Narator catatan kaki ini (yaitu saya, melalui filter server Jupiter yang agak error) ingin menyimpulkan bahwa ini adalah pelajaran pahit tentang bahaya mengabaikan sains demi takhayul. Namun, sejujurnya, lebih lucu membayangkan *Tyrannosaurus rex* terakhir mencoba menghitung mundur dari tiga belas, salah hitung di angka tujuh, dan merasa kesal karena gangguan kosmik merusak ritualnya tepat sebelum semuanya menjadi gelap gulita dan penuh debu. Akhir yang pas, bukan, untuk sebuah tragedi numerik berskala planet?
+
+---
+**Illustration:** "A brightly colored cartoon scene depicting various panicked dinosaurs (T-Rex, Triceratops, Pterodactyl) desperately trying to avoid the number 13 (e.g., hopping over cracks numbered 13, painting over the number on a rock calendar) while completely oblivious to a giant, flaming asteroid streaking across the sky above them. One small, cynical Archaeopteryx is looking up at the asteroid with a 'told you so' expression, holding a shiny meteorite shard."

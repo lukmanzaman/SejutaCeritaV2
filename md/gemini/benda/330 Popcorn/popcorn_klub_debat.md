@@ -1,0 +1,46 @@
+# Argumen Mentega Asin
+
+## Sebuah Pertarungan Intelektual (dan Camilan)
+
+Universitas Metropolitan Megah Prima (atau UMM Prima, bagi mereka yang menghargai efisiensi suku kata) bukanlah tempat yang terkenal karena inovasinya dalam bidang perdebatan sengit. Sejujurnya, universitas ini lebih dikenal karena labirin birokrasi pendaftarannya yang legendaris dan kantinnya yang menyajikan hidangan misterius bernama "Kejutan Hari Senin". Namun, setahun sekali, UMM Prima menjadi tuan rumah bagi acara yang ditunggu-tunggu: Laga Polemik Antar-Fakultas Tahunan, sebuah kontes di mana argumen diasah setajam silet dan ego dikembangkan sebesar balon udara zeppelin.
+
+Tahun ini, acara tersebut disponsori oleh "Ledakan Logika Ltd.", sebuah perusahaan rintisan baru yang bergerak di bidang, yah, mereka belum sepenuhnya yakin, tetapi slogan mereka adalah "Meledakkan Pikiran, Bukan Anggaran!" Sebagai bagian dari paket sponsor—yang sebagian besar dinegosiasikan melalui serangkaian memo internal yang membingungkan dan rapat komite yang tampaknya tak berujung—Ledakan Logika menyediakan pasokan popcorn gratis tanpa batas untuk semua hadirin dan peserta. Ini bukan popcorn biasa, tentu saja. Ini adalah "Popkorn Pro-Pikir™", sebuah produk eksperimental yang diklaim dapat "meningkatkan kejernihan mental dan ketajaman argumentatif melalui stimulasi sinaptik berbasis pati jagung". Brosurnya menampilkan diagram otak yang tampak rumit dengan panah-panah berkilauan menunjuk ke arah kernel popcorn. Tak seorang pun benar-benar mengerti, tetapi gratis adalah gratis.
+
+## Para Ksatria Meja Bundar (Retorika)
+
+Klub debat UMM Prima, yang menamakan diri mereka "Aristotelian Avengers" (nama yang dipilih setelah pemungutan suara yang sangat diperdebatkan yang berlangsung selama tiga pertemuan), sedang mempersiapkan diri untuk menghadapi rival abadi mereka, "Dialektika Dinamit" dari Fakultas Teknik. Tema debat tahun ini, yang dipilih melalui proses seleksi acak yang melibatkan seekor hamster dan roda keberuntungan bernomor, adalah: "Diputuskan: Bahwa Sendok Garpu Adalah Konsep Yang Secara Inheren Lebih Unggul Daripada Sumpit."
+
+Tim Avengers dipimpin oleh Reginald Pumble, seorang mahasiswa sejarah tahun ketiga yang keyakinannya pada superioritas sendok garpu hanya dilampaui oleh koleksi rompi rajutnya yang luas. Rekan setimnya adalah Fiona Quibble, seorang ahli linguistik yang mampu membedah argumen lawan dengan presisi bedah, sering kali berfokus pada penggunaan koma Oxford yang salah tempat. Di sisi lain, Dinamit Teknik mengandalkan logika dingin B আর্থ (Bartholomew Earth, yang bersikeras pada moniker singkatnya yang terinspirasi tabel periodik) dan presentasi visual canggih dari Clarissa Cogsworth, yang presentasi PowerPoint-nya tentang efisiensi aerodinamis sumpit dalam mengambil kacang polong hampir memenangkan debat tahun lalu tentang keberadaan Yeti.
+
+Moderator debat adalah Profesor Alistair Finch, seorang pria yang tampaknya terbuat dari debu buku dan kekecewaan akademis. Tugas utamanya adalah memastikan argumen tetap pada topik, sebuah tugas yang mirip dengan mencoba menggembalakan kucing menggunakan seruling.
+
+## Babak Pertama: Serangan Pembuka dan Aroma Mentega
+
+Debat dimulai dengan Reginald Pumble meluncurkan serangan pembukaannya. "Saudara-saudari sekalian, para pencari kebenaran!" ia memulai, suaranya bergetar karena semangat (dan mungkin sedikit kafein berlebih). "Selama berabad-abad, peradaban manusia telah berjuang menuju efisiensi, menuju kemudahan! Dan dalam ranah peralatan makan, puncak evolusi tidak dapat disangkal adalah... sendok dan garpu!"
+
+Saat Reginald berbicara, aroma mentega yang kaya mulai memenuhi ruangan, berasal dari mesin Popkorn Pro-Pikir™ yang berputar dengan riang di sudut. Beberapa penonton mulai meraih mangkuk kertas pertama mereka. Barnaby Shuttleworth, salah satu juri (dan seorang penggemar berat makanan ringan gratis), mencatat dalam buku catatannya: "Argumen pembuka Pumble—agak bertele-tele, tetapi memiliki semangat yang mengagumkan. Popcornnya memiliki nada mentega yang kuat, hampir agresif. Mungkin ada sedikit rasa keju parmesan? Atau itu hanya imajinasiku?"
+
+Fiona Quibble kemudian mengambil alih, membongkar konsep "efisiensi" dengan menunjukkan bahwa sumpit membutuhkan lebih sedikit bahan baku untuk diproduksi dan, secara teknis, dapat digunakan untuk menusuk *dan* menjepit, memberikannya fungsi ganda yang elegan. Saat Fiona berbicara, popcorn di tangan Barnaby tampak berubah. "Menarik," tulisnya. "Argumen Quibble yang tajam dan analitis tampaknya menghasilkan rasa popcorn yang lebih... bersih? Sedikit asin, dengan sentuhan akhir mineral yang samar. Hampir seperti menjilat batu baterai yang sangat enak."
+
+## Babak Kedua: Eskalasi dan Efek Samping Tak Terduga
+
+Tim Teknik membalas dengan B আর্থ menyajikan data statistik tentang jumlah kalori yang terbakar saat menggunakan sumpit dibandingkan sendok garpu (sumpit menang tipis karena membutuhkan kontrol motorik halus yang lebih besar). Clarissa kemudian menampilkan grafik 3D yang memukau tentang bagaimana desain sendok yang cekung secara inheren tidak efisien untuk menangani makanan berbentuk kubus.
+
+Pada titik ini, efek Popkorn Pro-Pikir™ mulai terlihat lebih jelas. Seorang penonton di barisan depan tiba-tiba berdiri dan mulai mendeklarasikan dukungannya pada spork sebagai sintesis dialektika tertinggi dari tesis sendok dan antitesis garpu. Dia dengan cepat ditenangkan oleh petugas keamanan acara (yang juga diam-diam mengunyah popcorn). Profesor Finch mengetuk-ngetukkan mikrofonnya. "Mohon perhatiannya! Mari kita tetap pada parameter yang ditentukan dari mosi ini!" katanya, meskipun matanya sendiri tampak sedikit berkaca-kaca saat menatap mesin popcorn.
+
+Barnaby Shuttleworth semakin asyik dengan pengalamannya. "Presentasi B আর্থ dingin dan logis. Popcornnya terasa... hambar? Tidak, bukan hambar. Lebih seperti... *netral*. Seperti air yang dikarbonasi. Grafik Clarissa, bagaimanapun, memicu ledakan rasa buah yang aneh. Raspberry? Mungkin delima? Sangat membingungkan. Perlu sampel lagi untuk analisis." Dia mengambil segenggam besar.
+
+## Babak Final: Rebuttal dan Kekacauan Kernel
+
+Saat debat memasuki babak rebuttal terakhir, ketegangan (dan kadar mentega di udara) mencapai puncaknya. Reginald, yang sekarang tampak sedikit hiperaktif, mengutip contoh-contoh sejarah di mana penggunaan sendok garpu bertepatan dengan periode pencerahan budaya. Fiona menambahkan argumen linguistik tentang bagaimana kata "sendok" secara fonetis lebih memuaskan daripada "sumpit".
+
+Clarissa dari tim Teknik, dalam upaya terakhir yang dramatis, mencoba mendemonstrasikan keunggulan sumpit dengan mencoba mengambil satu kernel popcorn dari mangkuk juri menggunakan sepasang sumpit titanium yang dibuat khusus. Di sinilah segalanya mulai menjadi benar-benar aneh.
+
+Saat ujung sumpit mendekati kernel popcorn tertentu—kernel yang tampak sedikit lebih besar dan lebih berkilau dari yang lain—mesin Popkorn Pro-Pikir™ mengeluarkan suara mendesis yang keras, diikuti oleh kepulan asap berwarna ungu. Lampu di ruangan berkedip-kedip. Kernel yang ditargetkan oleh Clarissa tiba-tiba melesat ke udara dengan kecepatan tinggi, memantul dari kepala Profesor Finch (yang mengeluarkan suara "Oof!" yang teredam), mengenai tombol darurat di dinding (yang entah kenapa berlabel "JANGAN DITEKAN KECUALI ADA SERANGAN GORILA ROBOT"), dan memicu sistem penyiram api di langit-langit.
+
+Dalam kekacauan berikutnya—air menyemprot, penonton berteriak, Profesor Finch mencoba mengeringkan kepalanya dengan sapu tangan—debat itu sendiri terlupakan. Barnaby Shuttleworth, basah kuyup tetapi tampak tercerahkan, menulis entri terakhir di buku catatannya: "Kernel Pemberontak™! Rasa yang tak terlukiskan. Campuran antara kemenangan, kebingungan eksistensial ringan, dan sedikit rasa sabun dari sistem penyiram. Kesimpulan: Popcorn Pro-Pikir™ mungkin memerlukan pengujian lebih lanjut. Atau mungkin lebih sedikit pengujian. Sulit dikatakan. Skor untuk kedua tim: tidak relevan. Skor untuk popcorn: 10/10, akan basah kuyup lagi."
+
+Laga Polemik Antar-Fakultas tahun itu dibatalkan karena "insiden tak terduga yang melibatkan peralatan katering dan aktivasi sistem keselamatan gedung yang terlalu bersemangat". Ledakan Logika Ltd. diam-diam menarik Popkorn Pro-Pikir™ dari pasar, menggantinya dengan produk yang lebih aman bernama "Keripik Kentang Kompeten™". Aristotelian Avengers dan Dialektika Dinamit setuju untuk gencatan senjata sementara, dipersatukan oleh pengalaman traumatis bersama mereka dengan jagung berondong yang terlalu ambisius. Dan tidak ada yang pernah benar-benar memutuskan apakah sendok garpu lebih unggul dari sumpit, meskipun kebanyakan orang setuju bahwa keduanya jauh lebih baik daripada mencoba makan sup dengan jari.
+
+---
+**Illustration:** "A chaotic university debate hall. Water sprinklers are going off, soaking elegantly dressed debaters and a bewildered audience clutching soggy popcorn boxes. In the center, a lone, glowing popcorn kernel bounces off the head of a flustered, tweed-wearing professor who is holding a microphone. A popcorn machine in the corner emits puffs of purple smoke. One judge in the foreground is happily writing notes amidst the downpour, looking enlightened."

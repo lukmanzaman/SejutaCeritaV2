@@ -1,0 +1,42 @@
+# Operasi Pemutihan Langit Lavender
+
+## Ketika Pemasaran Menjadi Bencana Atmosferik
+
+Peristiwa yang kemudian dikenal sebagai "Insiden Lavender Panggangan Rendah" dimulai, seperti kebanyakan bencana kecil yang tak perlu, dengan antusiasme berlebihan dan anggaran pemasaran yang sedikit salah alokasi. Perusahaan yang bertanggung jawab adalah entitas multinasional raksasa bernama Grup Solusi Universal Prima (GSUP), sebuah perusahaan yang spesialisasinya begitu luas dan tidak jelas sehingga tidak ada seorang pun, bahkan mungkin CEO-nya sendiri, yang benar-benar tahu apa yang mereka jual. Kali ini, produk unggulannya adalah "Oksigen Murni Kalengan: Hirupan Kesegaran Kapan Saja!"—sebuah konsep yang secara fundamental meragukan di kota kecil seperti Panggangan Rendah, yang udaranya, sejujurnya, sudah cukup segar, kecuali mungkin pada hari pasar ketika pedagang ikan teri memutuskan untuk menjemur dagangannya di alun-alun.
+
+Untuk merayakan peluncuran produk revolusioner ini, departemen pemasaran GSUP, yang dipimpin oleh seorang pria muda penuh semangat bernama Dodi Pranoto—yang antusiasmenya hanya bisa disaingi oleh ketidakpahamannya tentang fisika dasar—memutuskan untuk mengadakan acara peluncuran megah. Bagian terpenting dari acara ini adalah demonstrasi "Awan Kesegaran," yang melibatkan mesin asap industri raksasa yang disewa dari perusahaan efek khusus film yang biasanya menangani adegan ledakan gunung berapi atau invasi alien skala kecil. Mesin ini, menurut brosur, dirancang untuk mengeluarkan kepulan asap tipis beraroma *lavender*, mensimulasikan "embun pagi di pegunungan Alpen Swiss," atau setidaknya versi murahnya.
+
+Sebagai pemanis, setiap warga yang hadir dan membeli sekaleng Oksigen Murni akan mendapatkan hadiah promo eksklusif: "Penggetar Emosi Saku™" – sebuah gadget misterius yang dijanjikan dapat "mengkalibrasi ulang medan aura Anda untuk kebahagiaan maksimal." Tidak ada yang tahu persis apa itu, tapi kata "gratis" dan "gadget" sudah cukup untuk menarik kerumunan sederhana di alun-alun kota Panggangan Rendah pagi itu.
+
+## Malfungsi yang Wangi Namun Merepotkan
+
+Masalah dimulai sekitar pukul 10:07 pagi, tepat setelah Dodi Pranoto, dengan senyum selebar layar bioskop, menekan tombol merah besar berlabel "AKTIFKAN KESEGARAN." Alih-alih kepulan tipis beraroma lavender, mesin asap itu mengeluarkan suara batuk tersedak yang mengerikan, diikuti oleh semburan asap *ungu* pekat yang luar biasa tebal. Asap ini tidak hanya pekat, tetapi juga memiliki tekstur yang aneh, hampir seperti beludru cair, dan tentu saja, beraroma lavender yang begitu kuat hingga membuat mata berair dan hidung terasa seperti baru saja menghirup sebotol penuh pengharum ruangan mobil.
+
+Dalam hitungan menit, alun-alun kota menghilang di balik tabir ungu. Segera setelah itu, jalan utama lenyap. Kemudian, kantor kelurahan, warung mi ayam Pak Kumis, dan bahkan patung perunggu pendiri kota yang terkenal karena ekspresi wajahnya yang selalu tampak agak mulas, semuanya tertelan oleh kabut lavender artifisial.
+
+Dodi Pranoto, yang awalnya mencoba meyakinkan kerumunan (yang kini tak terlihat) bahwa ini adalah bagian dari "pengalaman imersif multi-indrawi," segera menyadari bahwa situasinya sedikit di luar kendali. Terutama ketika dia mendengar teriakan panik samar-samar dari arah panggung, diikuti oleh suara dentuman keras yang mencurigakan mirip suara mesin asap raksasa jatuh terguling ke dalam kolam air mancur kota.
+
+Sementara itu, warga Panggangan Rendah mendapati diri mereka dalam situasi yang benar-benar baru: hidup dalam dunia yang sepenuhnya ungu dan beraroma kuat. Pandangan terbatas pada ujung hidung sendiri (jika beruntung). Komunikasi dilakukan dengan berteriak ke arah yang *diperkirakan* merupakan lokasi orang lain. Navigasi menjadi permainan tebak-tebak arah berdasarkan ingatan samar tentang tata letak kota dan intensitas aroma lavender yang semakin pekat di dekat sumbernya (mesin asap yang kini tenggelam).
+
+Ibu Ratna, seorang pensiunan guru yang terkenal galak, terdengar berteriak dari suatu tempat di dalam kabut, "Siapa yang menaruh tembok ungu di depan pintu rumah saya? Saya ada janji arisan!" Sementara Pak Bejo, penjual kerupuk keliling, dilaporkan menabrak tiang listrik yang sama sebanyak tiga kali karena mengira itu adalah pelanggan potensial yang berdiri diam.
+
+## Investigasi Aroma dan Hadiah yang Mengecewakan
+
+Kepala Dinas Kebersihan dan Pertamanan Kota, Pak Hartono—seorang pria yang menghabiskan karirnya berurusan dengan masalah-masalah duniawi seperti sampah yang meluap dan rumput liar—kini dihadapkan pada krisis atmosferik yang tidak ada dalam buku panduannya. "Manual standar operasi prosedur untuk kabut asap ungu beraroma lavender akibat promosi produk kalengan yang gagal... terus terang tidak ada," keluhnya kepada ajudannya (yang keberadaannya hanya bisa ia pastikan melalui suara batuknya).
+
+Investigasi darurat pun dilakukan, yang sebagian besar melibatkan Pak Hartono dan timnya meraba-raba dalam kabut sambil membawa kipas angin meja, mencoba mengusir asap dengan sia-sia. Mereka akhirnya menemukan sumber masalah: mesin asap yang setengah terendam di kolam air mancur. Setelah perjuangan heroik untuk mengeringkannya (yang melibatkan beberapa handuk dan pengering rambut pinjaman), ditemukan penyebab malfungsi tersebut: sebuah tusuk sate ayam gosong yang tersangkut di katup pengatur tekanan utama. Rupanya, salah satu teknisi mesin asap terlalu bersemangat menikmati sarapan paginya.
+
+Sementara kekacauan berlangsung, beberapa warga yang gigih masih mencoba mengklaim "Penggetar Emosi Saku™" mereka. Dengan meraba-raba menuju meja promosi GSUP (yang lokasinya kini hanya diketahui berdasarkan gema suara Dodi Pranoto yang masih mencoba menjelaskan konsep "sinergi pemasaran holistik" kepada siapa saja yang mau mendengarkan dalam kabut), mereka akhirnya mendapatkan hadiah yang dijanjikan.
+
+Kekecewaan kolektif hampir bisa dirasakan menembus pekatnya asap. "Penggetar Emosi Saku™" ternyata adalah sebuah gantungan kunci plastik murahan berbentuk hati, yang ketika ditekan, mengeluarkan bunyi 'tit' elektronik yang menyedihkan dan lampu LED kecil yang berkedip sekali. Sama sekali tidak menggetarkan emosi, kecuali mungkin emosi jengkel dan rasa tertipu.
+
+## Pemulihan dan Pelajaran Lavender
+
+Asap ungu itu akhirnya mulai menipis menjelang sore, bukan karena upaya heroik Pak Hartono dengan kipas angin mejanya, tetapi lebih karena mesinnya sudah kehabisan cairan lavender dan tusuk satenya akhirnya terlepas karena getaran kolam. Pemandangan Panggangan Rendah yang muncul kembali dari kabut adalah pemandangan yang sedikit surealis: semuanya dilapisi debu ungu tipis dan beraroma seperti kamar mandi nenek-nenek yang terlalu antusias dengan pengharum ruangan.
+
+GSUP segera mengeluarkan permintaan maaf resmi, yang ditulis dalam bahasa korporat yang begitu berbelit-belit sehingga hampir sama membingungkannya dengan asap itu sendiri. Mereka menawarkan kompensasi berupa satu kaleng Oksigen Murni gratis untuk setiap warga—sebuah tawaran yang disambut dengan keheningan dingin dan tatapan curiga. Dodi Pranoto dipindahkan ke divisi arsip GSUP di ruang bawah tanah tanpa jendela, ditugaskan untuk menyusun "strategi pengoptimalan klip kertas."
+
+Panggangan Rendah perlahan kembali normal, meskipun aroma lavender samar masih tercium selama berminggu-minggu, terutama saat hujan. Warga belajar beberapa pelajaran berharga: jangan pernah mempercayai promosi yang melibatkan mesin asap raksasa, skeptislah terhadap hadiah gratis dengan nama bombastis, dan tusuk sate ayam sebaiknya dijauhkan dari peralatan industri yang kompleks. Kota itu mungkin tidak mendapatkan oksigen murni kalengan, tetapi mereka mendapatkan cerita aneh untuk diceritakan kepada cucu-cucu mereka, tentang hari ketika kota mereka berubah menjadi ungu dan beraroma seperti mimpi demam seorang penjual bunga.
+
+---
+**Illustration:** "A comical scene of a small town square completely engulfed in thick, swirling purple smoke smelling strongly of lavender. People are bumping into each other and lampposts, looking utterly confused. In the center, a giant, slightly malfunctioning smoke machine is half-submerged in a fountain, spewing out more purple smoke. A frantic marketing executive in a suit tries to hand out cheap plastic heart-shaped keychains to invisible figures in the smoke, while a grumpy official nearby consults a ridiculously thick manual titled 'Standard Operating Procedures for Unexpected Lavender Haze'."

@@ -1,0 +1,46 @@
+# Lendir Kenyamanan Anguilla
+
+## Sebuah Pengantar ke Dunia Per-sidat-an Paruh Waktu
+
+Budi Santoso, seorang individu yang deskripsi pekerjaannya paling akurat adalah "sedang berada di antara peluang karir", baru saja menemukan dirinya dalam posisi yang agak... licin. Bukan licin dalam artian metaforis tentang moralitas yang meragukan, meskipun itu juga mungkin ada benarnya, tetapi lebih ke arti harfiah. Pekerjaan paruh waktunya melibatkan kuantitas lendir yang tidak proporsional dengan gaji yang ditawarkan. Ia adalah, menurut kartu nama yang baru dicetaknya sendiri dengan sedikit rasa malu, seorang "Spesialis Validasi Kenyamanan Anguilliform Akuatik Junior". Dalam bahasa manusia normal, ia adalah penguji kasur air miniatur untuk ikan sidat.
+
+Pekerjaan ini, yang ia temukan melalui selebaran yang tertempel miring di tiang listrik dekat halte bus yang terkenal sering disinggahi anjing liar, berlokasi di sebuah bangunan tanpa jendela yang terjepit di antara toko ban bekas dan warung makan spesialis jeroan. Nama resminya adalah "Institut Riset Kesejahteraan Anguilla Terapan" (IRKAT), sebuah nama yang terdengar jauh lebih megah daripada fasilitasnya yang remang-remang dan berbau samar seperti kombinasi air kolam yang tidak diganti dan ambisi yang terlupakan.
+
+Bos Budi, seorang pria bernama Dr. Purnama yang hanya berkomunikasi melalui memo yang diselipkan di bawah pintu laboratorium atau kadang-kadang melalui interkom yang suaranya terdengar seperti kaleng kerupuk yang digulingkan menuruni tangga, memiliki obsesi tunggal: memastikan bahwa sidat-sidat premium koleksinya mendapatkan kualitas tidur terbaik yang bisa dibeli (atau lebih tepatnya, dirancang) oleh sains modern. Mengapa? Memo terakhir hanya menyebutkan "optimalisasi potensi bio-luminesen laten untuk aplikasi pasar masa depan", yang bagi Budi terdengar seperti cara lain untuk mengatakan "Saya punya terlalu banyak uang dan waktu luang".
+
+## Misteri Kamar 4B dan Formulir Tujuh-Bravo-Alfa
+
+Tugas utama Budi berpusat di Kamar 4B, sebuah ruangan steril yang didominasi oleh serangkaian akuarium mini, masing-masing berisi satu ekor sidat yang tampak bosan dan sebuah kasur air seukuran roti tawar. Tugasnya adalah memantau subjek uji coba, Sidat Nomor Empat Puluh Dua (yang secara pribadi ia juluki "Si Licin"), dan mencatat tingkat kenyamanannya pada berbagai prototipe kasur air menggunakan serangkaian prosedur yang rumitnya menyaingi peluncuran satelit.
+
+Prosedur ini melibatkan pengukuran viskositas lendir per jam ("Untuk korelasi tingkat relaksasi epidermal," bunyi instruksi manual setebal batu bata), penghitungan frekuensi kedipan mata (jika sidat memang berkedip, Budi belum yakin), dan analisis pola geliatan menggunakan perangkat lunak pelacak gerakan yang tampaknya dipinjam dari departemen efek visual film monster tahun 80-an. Semua data ini harus dimasukkan ke dalam Formulir Kepuasan Sidat 7B-Alpha, sebuah dokumen multi-halaman yang membutuhkan tanda tangan di tiga tempat berbeda dan cap jempol (milik Budi, bukan sidatnya, meskipun instruksi awalnya agak ambigu).
+
+Masalahnya, Sidat Nomor Empat Puluh Dua adalah makhluk yang sangat sulit dibaca. Ia menghabiskan sebagian besar waktunya melingkar di sudut kasur air, tampak sama sekali tidak terkesan oleh teknologi tidur mutakhir yang disajikan padanya. Grafiknya datar. Tingkat viskositas lendirnya stabil dalam batas normal yang membosankan. Kedipan matanya, jika ada, terlalu cepat untuk ditangkap oleh mata manusia atau kamera resolusi rendah yang disediakan IRKAT.
+
+"Mungkin dia tidak suka motif polkadot di kasur Prototipe Gamma?" Budi bergumam pada dirinya sendiri, sambil menatap Si Licin yang tidak bergerak. "Atau mungkin tekanan airnya kurang pas? Manual bilang 0.78 PSI, tapi bagaimana jika Empat Puluh Dua ini tipe sidat yang lebih suka 0.79? Ini bisa mengubah segalanya!" Ia merasa beban tanggung jawab ilmiah (dan kebutuhan untuk membayar sewa kos) menekan pundaknya. Ia bahkan mulai curiga, mungkin ada konspirasi yang lebih besar di balik ini. Mungkinkah kenyamanan sidat adalah kunci energi terbarukan? Atau mungkin pesan alien pertama akan datang melalui desisan sidat yang puas? Spekulasi ini membuatnya sedikit lebih bersemangat mengisi Formulir 7B-Alpha.
+
+## Musik Klasik dan Ketidaknyamanan Eksistensial Seekor Ikan Licin
+
+Setelah berminggu-minggu tanpa kemajuan berarti dan tumpukan Formulir 7B-Alpha yang semakin menggunung dengan data yang monoton, Budi mulai putus asa. Kasur air Prototipe Delta (dengan fitur pijat gelombang mikro) dan Prototipe Epsilon (yang mengeluarkan aroma plankton sintetis) gagal total membangkitkan reaksi apa pun dari Si Licin.
+
+Suatu sore, didorong oleh kombinasi kebosanan akut dan kafein dari kopi instan tiga-ribuan, Budi memutuskan untuk mencoba sesuatu di luar manual. Ia mengeluarkan ponselnya, membuka aplikasi streaming musik, dan setelah beberapa saat menimbang-nimbang antara Mozart dan lagu dangdut koplo terbaru, ia memilih Konserto Biola Beethoven. Ia menempelkan ponsel ke kaca akuarium.
+
+Awalnya tidak terjadi apa-apa. Si Licin tetap diam membatu. Namun, saat biola mulai melengking di bagian *allegro ma non troppo*, sesuatu yang aneh terjadi. Si Licin mulai menggeliat. Bukan geliatan malas biasa, tapi serangkaian putaran dan sentakan energik yang belum pernah Budi lihat sebelumnya. Sensor gerak di atas akuarium berkedip-kedip panik. Sebuah alat ukur aneh di sudut ruangan, yang selama ini Budi anggap sebagai hiasan—Detektor Getaran Kebahagiaan Sidat™ (nama tidak resmi dari Budi)—tiba-tiba mengeluarkan bunyi 'bip' pelan dan jarumnya melonjak ke zona merah bertuliskan "Euforia Akuatik Maksimal?".
+
+"Eureka!" seru Budi, nyaris menumpahkan kopinya. "Musik! Kuncinya adalah musik klasik! Empat Puluh Dua adalah sidat dengan jiwa seni!" Ia buru-buru mencatat temuannya di bagian "Observasi Lain-Lain" pada Formulir 7B-Alpha, merasa seperti baru saja membuat terobosan ilmiah abad ini.
+
+Tepat saat ia hendak menambahkan detail tentang preferensi tempo sidat, interkom berderak hidup. Suara Dr. Purnama terdengar, kali ini lebih jelas dari biasanya, bercampur sedikit nada panik. "Santoso! Matikan musik itu segera! Apa kau tidak lihat grafik bio-metriknya? Subjek Empat Puluh Dua sedang menunjukkan tingkat stres akut tertinggi! Frekuensi denyut jantungnya melewati batas aman! Getaran itu bukan kebahagiaan, itu adalah upaya panik untuk melarikan diri dari kebisingan yang mengerikan itu!"
+
+Budi terdiam, ponselnya masih menempel di kaca. Si Licin kini melingkar lebih rapat dari sebelumnya, seolah mencoba mengecilkan diri hingga menghilang. Jarum Detektor Getaran Kebahagiaan Sidat™ ternyata tidak menunjuk ke "Euforia Akuatik Maksimal?" tapi ke label kecil di bawahnya yang tertulis: "Peringatan: Potensi Serangan Jantung Sidat".
+
+## Epilog: Tentang Pesanan Makan Siang dan Hilangnya Ilusi Kebesaran
+
+Memo berikutnya dari Dr. Purnama tiba lima menit kemudian, lebih tebal dari biasanya. Isinya menjelaskan bahwa berdasarkan "reaksi adversif ekstrem" Sidat Nomor Empat Puluh Dua terhadap Beethoven, dapat disimpulkan bahwa preferensi auditorial subjek cenderung ke arah keheningan absolut. Memo itu juga melampirkan Formulir 7B-Alpha yang sudah direvisi.
+
+"Ngomong-ngomong, Santoso," tulis Dr. Purnama di bagian catatan kaki, "Saya perhatikan Anda belum mengisi bagian preferensi menu pada Formulir 7B-Alpha. Data historis menunjukkan korelasi kuat antara kenyamanan tidur dan pilihan diet. Tolong segera konfirmasi apakah Subjek Empat Puluh Dua lebih menyukai cacing tanah cincang atau pelet udang kering untuk makan siangnya besok. Ini krusial untuk fase berikutnya dari 'riset'."
+
+Budi menatap formulir di tangannya. Bagian "Preferensi Menu Harian Sidat" yang selama ini ia abaikan karena dianggap tidak relevan, kini tampak mencolok. Seluruh prosedur rumit, pengukuran lendir, analisis kedipan mata, kasur air berteknologi tinggi, Detektor Getaran Kebahagiaan Sidat™... semua itu bermuara pada pertanyaan: cacing atau pelet?
+
+Pekerjaan paruh waktunya yang ia kira berada di garis depan sains kesejahteraan anguilliform ternyata hanyalah bentuk glorifikasi dari tugas seorang pelayan pribadi untuk seekor ikan pemilih. Ilusi kebesaran ilmiahnya mengempis lebih cepat dari kasur air Prototipe Beta yang bocor minggu lalu. Dengan helaan napas panjang yang berbau samar keputusasaan dan air akuarium, Budi mengambil pena dan dengan mantap melingkari pilihan "Cacing Tanah Cincang". Setidaknya, pekerjaan ini masih membayar sewa kos. Dan siapa tahu, mungkin cacing tanah adalah kunci menuju bio-luminesen laten itu. Atau mungkin juga tidak. Dengan sidat, kau tidak pernah benar-benar tahu.
+
+---
+**Illustration:** "A slightly bewildered young man in a cheap lab coat nervously holding a clipboard (Form 7B-Alpha prominent) next to a tiny waterbed inside a small aquarium. Inside the waterbed, an eel (Anguilla) looks utterly unimpressed, coiled tightly. Surrounding them are bizarre, Rube Goldberg-esque contraptions with blinking lights and nonsensical dials, one labeled 'Eel Happiness Detector' pointing firmly to 'Mildly Annoyed'. The overall atmosphere is dimly lit, slightly damp, and hilariously bureaucratic despite the aquatic subject."

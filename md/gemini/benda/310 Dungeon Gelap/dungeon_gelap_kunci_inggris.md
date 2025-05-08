@@ -1,0 +1,42 @@
+# Perihal Perawatan Pipa di Tempat yang Tidak Seharusnya
+
+### Memo Interdepartemen dan Sebuah Kunci Pas Bersejarah
+
+Semua bermula dari sebuah memo. Bukan memo biasa yang berisi pengingat rapat atau keluhan tentang mesin kopi yang lagi-lagi rusak. Memo ini, dicetak di atas kertas yang terasa agak lembap dan beraroma seperti kaus kaki yang terlupakan di dasar tas olahraga selama musim hujan, mendarat di meja kerja Bambang Sugondo dengan bunyi *plop* yang menyedihkan. Bambang, seorang pria yang dedikasinya pada dunia perpipaan hanya bisa disaingi oleh kecintaannya pada teh tubruk tanpa gula, membacanya dengan kening berkerut.
+
+"Kepada: Teknisi Lapangan Senior (B. Sugondo)," begitu bunyinya. "Subjek: Penanganan Insiden Kebocoran Kritis, Sektor 7-G, Lantai Basement Minus Dua Belas. Diperlukan tindakan segera. Bawa peralatan standar dan kunci pas ukuran non-metrik jika memungkinkan. Hormat kami, Departemen Pengelolaan Infrastruktur Bawah Tanah dan Hal-Hal Lain yang Sebaiknya Tidak Ditanyakan."
+
+Bambang mendengus. "Basement Minus Dua Belas?" gumamnya. Gedung kantor mereka saja hanya punya tiga lantai basement, yang sebagian besar digunakan untuk menyimpan arsip pajak dari tahun 1978 dan koleksi pot bunga retak milik direktur. Namun, perintah adalah perintah, terutama jika datang dari departemen dengan nama sepanjang itu. Sambil menghela napas, Bambang meraih tas perkakasnya yang setia, memastikan "Si Ratu"—kunci inggris kesayangannya yang telah bersamanya melewati penyumbatan saluran air terparah hingga instalasi keran paling rewel—berada di tempatnya. Si Ratu bukan kunci inggris biasa; gagangnya terbuat dari paduan logam yang tidak diketahui yang secara misterius selalu terasa hangat saat disentuh, dan kepalanya bisa disetel ke ukuran baut apa pun, mulai dari sekrup kacamata hingga, mungkin, baut penahan poros bumi (meskipun Bambang belum pernah mencobanya).
+
+### Navigasi di Tempat Kerja yang Kurang Penerangan
+
+Pintu menuju Sektor 7-G ternyata berada di belakang lemari arsip berdebu di Basement Tiga, tersembunyi di balik poster motivasi bergambar anak kucing yang tergantung miring dengan tulisan "Bertahanlah!". Pintu itu sendiri terbuat dari batu kasar dan berat, jelas bukan standar konstruksi bangunan modern. "Pelanggaran kode keselamatan bangunan," gumam Bambang sambil mendorongnya terbuka. Udara dingin dan lembap menyambutnya, membawa aroma lumut, tanah basah, dan sesuatu yang samar-samar seperti keju basi yang dibiarkan terlalu lama di bawah sinar bulan purnama.
+
+Tempat itu gelap. Sangat gelap. Satu-satunya sumber cahaya adalah lampu darurat yang berkedip-kedip di langit-langit yang sangat tinggi, menghasilkan lebih banyak bayangan menari daripada penerangan yang sebenarnya. Dindingnya terbuat dari batu-batu besar yang tidak rata, dan lantainya licin karena lapisan tipis lendir kehijauan. "Perlu sistem drainase yang lebih baik," catat Bambang dalam hati, sambil menyalakan senter kepalanya.
+
+Dia mulai berjalan menyusuri koridor batu yang berkelok-kelok, mengikuti tanda panah kasar yang digoreskan di dinding dengan kapur. Suara tetesan air bergema di kejauhan, sesekali diselingi oleh suara gesekan aneh atau pekikan lirih yang mungkin berasal dari tikus ukuran tidak wajar atau pipa yang sedang mengalami tekanan berlebih. Bambang mengabaikannya. Fokusnya adalah pada "kebocoran kritis".
+
+Sesekali, dia melewati ceruk-ceruk di dinding yang berisi tumpukan tulang atau patung-patung aneh dengan terlalu banyak mata. "Dekorasi yang tidak perlu dan berpotensi membahayakan," komentarnya, sambil memastikan tidak tersandung akar pohon aneh yang mencuat dari lantai batu. Di satu titik, sesuatu yang besar dan berbulu melesat melewati kakinya dalam kegelapan. "Hama," pikir Bambang. "Perlu menghubungi divisi pengendalian hama nanti, kalau divisi itu benar-benar ada di perusahaan ini."
+
+### Diagnosis Masalah Perpipaan yang Tidak Biasa
+
+Setelah berjalan selama—menurut jam tangannya yang tahan air dan guncangan—dua puluh tujuh menit dan tiga belas detik, Bambang akhirnya tiba di sebuah ruangan besar berbentuk gua. Di tengah ruangan, terdapat struktur logam berkarat yang rumit, penuh dengan pipa, katup, dan roda gigi yang tampaknya tidak melayani tujuan logis apa pun. Dan dari salah satu sambungan pipa terbesar, menyembur bukan air, melainkan cairan hijau bercahaya yang sama dengan yang melapisi lantai koridor. Cairan itu mendesis saat mengenai batu, mengeluarkan uap tipis yang berbau seperti ozon dan kaus kaki basah.
+
+"Ah, ini dia masalahnya," kata Bambang, mendekati struktur itu dengan hati-hati. Dia mengamati kebocoran itu dengan mata seorang profesional. "Sambungan flensa longgar. Pekerjaan yang ceroboh. Atau mungkin getaran struktural jangka panjang." Dia sama sekali tidak terganggu oleh fakta bahwa cairan itu bercahaya atau bahwa struktur itu tampak seperti sesuatu yang dirakit oleh pandai besi gila selama mimpi buruk. Baginya, ini hanyalah pekerjaan lain.
+
+Dia mengeluarkan Si Ratu dari tasnya. Kepala kunci inggris itu berkilau sesaat dalam cahaya hijau yang menari. Bambang mendekati baut raksasa yang menahan sambungan flensa yang bocor. Baut itu tampak kuno, ditutupi lapisan karat dan lumut hijau, dan ukurannya jelas tidak standar. "Ukuran non-metrik, ya?" gumamnya, mengingat memo itu. "Departemen Pengelolaan Infrastruktur Bawah Tanah memang tahu barang mereka, walau penamaan departemennya agak berlebihan."
+
+Dengan presisi seorang ahli bedah, Bambang menyetel Si Ratu agar pas dengan kepala baut yang aneh itu. Dia menempatkan kunci inggris pada baut dan mulai memutar. Awalnya terasa berat, seperti mencoba membuka stoples selai yang sudah mengeras selama satu dekade. Tapi perlahan, dengan geraman pelan dari Bambang dan dengungan samar dari Si Ratu, baut itu mulai bergerak.
+
+### Efek Samping Tak Terduga dari Pengencangan Baut
+
+Saat baut itu semakin kencang, terjadi beberapa hal sekaligus. Pertama, semburan cairan hijau mulai melambat, lalu berhenti total, hanya menyisakan tetesan sesekali. Kedua, suara gemuruh rendah yang sejak tadi tidak disadari Bambang mulai mereda, digantikan oleh keheningan yang nyaris mutlak, hanya terganggu oleh suara tetesan terakhir cairan hijau. Ketiga, sebuah bagian dinding batu di sisi lain ruangan bergeser dengan suara gerinda pelan, memperlihatkan jalan keluar menuju koridor lain yang tampak lebih terang dan—anehnya—beraroma seperti pembersih lantai pinus.
+
+Bambang sama sekali tidak terkesan. Dia mengencangkan baut itu sekali lagi untuk memastikan, lalu menepuk struktur logam itu. "Selesai," katanya pada dirinya sendiri. Dia membersihkan Si Ratu dengan lap dari sakunya, menyimpannya kembali ke dalam tas, lalu mengeluarkan formulir laporan kerja dari sakunya yang lain.
+
+Di bawah cahaya senter kepalanya, dia mulai menulis: "Lokasi: Sektor 7-G, Lantai Basement Minus Dua Belas. Masalah: Kebocoran signifikan pada instalasi pipa non-standar (jenis cairan: tidak teridentifikasi, korosif ringan, berpendar). Penyebab: Kelonggaran baut flensa utama akibat usia/getaran. Tindakan: Pengencangan baut flensa menggunakan Kunci Inggris Universal Model XJ-7 (Si Ratu). Hasil: Kebocoran teratasi. Catatan Tambahan: Diperlukan inspeksi struktural menyeluruh dan peningkatan sistem drainase. Ventilasi buruk. Potensi infestasi hama ukuran besar. Penerangan tidak memadai. Pintu keluar darurat baru terbuka pasca perbaikan (lihat lampiran peta kasar)."
+
+Dia melipat formulir itu, memasukkannya ke dalam amplop internal perusahaan, dan berjalan menuju pintu keluar yang baru terbuka, mengabaikan sepenuhnya relief rumit di sekitar pintu yang menggambarkan makhluk-makhluk mengerikan dikalahkan oleh sosok yang memegang sesuatu yang mirip kunci inggris raksasa. Prioritasnya sekarang adalah kembali ke atas, menyerahkan laporan, dan melihat apakah masih ada sisa teh tubruk di pantry. Petualangan? Monster? Sihir kuno? Itu semua tidak sepenting memastikan tekanan air di lantai tiga stabil.
+
+---
+**Illustration:** "A deadpan plumber in a dimly lit, cavernous stone dungeon, wearing overalls and a headlamp, diligently tightening a massive, glowing green goo-leaking bolt on an ancient, ridiculously complex rusty metal structure with a disproportionately shiny adjustable wrench. Ignore the scattered bones and weird carvings on the wall. The plumber looks slightly annoyed, as if fixing a leaky faucet. The style should be humorous and slightly absurd."

@@ -1,0 +1,36 @@
+# Nasib Teflon di Jam Sibuk
+
+### Pekerjaan yang Agak Lengket
+
+Budi Santoso, seorang pemuda yang cita-citanya terbentang antara menjadi astronot dan menemukan cara agar kaus kaki tidak pernah hilang sebelah di mesin cuci, mendapati dirinya dalam posisi yang agak kurang glamor: pekerja paruh waktu di "Warung Sarapan Kuantum Pak Hardiman". Nama tempatnya saja sudah seharusnya menjadi peringatan dini, tapi lowongan itu menjanjikan "upah kompetitif dan pengalaman kerja di garis depan inovasi kuliner pagi hari," yang bagi Budi terdengar jauh lebih menarik daripada deskripsi jujurnya: "Anda akan menggoreng telur dan sosis menggunakan peralatan yang mungkin, atau mungkin tidak, mematuhi hukum fisika dasar."
+
+Pekerjaan Budi, pada intinya, sederhana. Dia harus berdiri di depan kompor gas model lama yang mendesis seperti seekor ular kobra yang sedang kesal, memegang sebuah wajan penggorengan. Tapi ini bukan wajan penggorengan biasa. Oh, tentu tidak. Wajan ini, yang oleh Pak Hardiman disebut sebagai "Sang Konduktor Kelezatan Pagi" atau kadang-kadang, saat lupa, "Si Item yang Itu", terbuat dari bahan yang tampak seperti besi tuang biasa, tapi memancarkan aura... sesuatu. Sesuatu yang membuat bulu kuduk Budi berdiri setiap kali dia mengangkatnya, seolah-olah wajan itu diam-diam sedang menilai teknik membalik telur dadarnya.
+
+Instruksi penggunaannya pun tidak kalah ajaib. Terpampang di dinding dapur dalam bentuk diagram alir yang lebih rumit daripada rencana peluncuran roket, instruksi itu mencakup hal-hal seperti: "Gunakan hanya minyak bunga matahari yang dipanen saat bulan purnama ketiga setelah ekuinoks musim semi," "Aduk telur searah jarum jam jika pelanggan mengenakan kacamata, berlawanan arah jika tidak," dan yang paling membingungkan, "Jangan sekali-kali menggoreng sosis lebih dari tiga setengah menit jika hari itu ada berita tentang penampakan ubur-ubur di lepas pantai utara." Budi tidak pernah tahu cara memeriksa berita ubur-ubur dengan cepat sambil memastikan telur mata sapinya tidak gosong, jadi dia biasanya hanya berharap yang terbaik.
+
+### Fenomena Penggorengan yang Membingungkan
+
+Pak Hardiman, pemilik warung yang selalu memakai celemek bergambar rumus E=mc² (dengan tambahan kecil "+ Telur Dadar" ditulis spidol permanen), adalah sumber utama kebingungan Budi. Penjelasannya tentang wajan selalu samar dan penuh metafora sarapan. "Lihat, Budi," katanya suatu pagi sambil menunjuk wajan dengan spatula, "anggap saja wajan ini seperti alam semesta kecil. Panasnya adalah Big Bang, telurmu adalah materi gelap yang lezat, dan tugasmu adalah memastikan singularitas kerenyahannya tercapai tanpa menyebabkan paradoks waktu... atau gosong." Budi hanya mengangguk, berharap Pak Hardiman tidak akan mengujinya tentang materi gelap.
+
+Keanehan mulai menumpuk. Suatu Selasa pagi, Budi tanpa sengaja membiarkan sepotong sosis tergoreng selama empat menit penuh (dia terlalu sibuk mencoba mengingat apakah Pluto masih dianggap planet atau tidak). Tepat pada detik ke-240, semua jam digital di warung itu berkedip dan menunjukkan pukul 00:00, sementara seorang pelanggan di sudut tiba-tiba mulai berbicara dalam bahasa Latin kuno tentang resep roti bakar terbaik di Roma. Pak Hardiman hanya mendesah, mengambil wajan dari tangan Budi, menggoyangnya tiga kali sambil menggumamkan sesuatu tentang "kalibrasi ulang fluktuasi temporal sarapan," dan semuanya kembali normal. Kecuali pelanggan berbahasa Latin itu, yang kini hanya bisa memesan dengan menunjuk gambar di menu sambil sesekali mengumpat "Tempus Fugit!"
+
+Ada juga Susi, kolega Budi yang bertugas membuat kopi. Susi adalah wanita pendiam yang tampaknya memiliki hubungan telepati dengan mesin espressonya. Dia sering menatap wajan Budi dengan tatapan penuh perhitungan, seolah sedang memecahkan kode enigma. Suatu kali, dia berbisik kepada Budi, "Jangan terlalu percaya pada lapisan anti-lengketnya. Itu bukan teflon biasa. Itu... sesuatu yang lain. Sesuatu yang mengamati." Budi memutuskan untuk tidak bertanya lebih lanjut, terutama karena Susi saat itu sedang serius mengukur suhu buih susu dengan termometer laser.
+
+### Ketika Telur Menjadi Katalisator Kekacauan
+
+Puncak keanehan terjadi pada suatu Kamis pagi yang sibuk. Seorang pria berjas hujan (meskipun cuaca cerah) masuk dan memesan "Telur mata sapi, setengah matang di sisi kiri, matang sempurna di sisi kanan, dengan tingkat ketidakpastian kuning telur sekitar 37%." Budi, yang otaknya sudah terasa seperti orak-arik setelah mencoba memahami pesanan sebelumnya ("Kopi tanpa kafein, tapi dengan tendangan semangat pagi hari Selasa"), merasa panik. Dia meraih wajan "Si Item yang Itu", menuang minyak (yang dia curigai bukan berasal dari bunga matahari, melainkan mungkin dari sumur minyak di dimensi lain), dan memecahkan telur dengan gaya yang dia harap terlihat profesional.
+
+Entah karena tekanan pesanan aneh itu, atau karena dia lupa aturan tentang arah adukan telur (pria berjas hujan itu memakai kacamata hitam, yang tidak ada dalam diagram alir), Budi melakukan kesalahan fatal. Dia tanpa sengaja memiringkan wajan terlalu ke kiri saat kuning telur hampir matang. Terdengar suara *zzzzrrriippp* yang aneh, bukan dari telur, tapi dari wajan itu sendiri. Seketika, semua pelanggan di warung itu bertukar pakaian satu sama lain. Pria berjas hujan kini memakai gaun bunga-bunga milik seorang nenek, sementara nenek itu memakai setelan bisnis seorang eksekutif muda. Pak Hardiman, yang sedang menjelaskan filosofi roti panggang kepada Susi, tiba-tiba bertukar celemek dengan seragam polisi lalu lintas yang entah dari mana muncul di dekat mesin kasir.
+
+Kekacauan total. Pelanggan berteriak bingung, polisi lalu lintas itu mencoba menilang mesin kopi, dan Susi hanya mengangkat bahu sambil berkata, "Sudah kuduga lapisan anti-lengketnya mulai tidak stabil."
+
+Pak Hardiman, anehnya, tampak tenang. Dia berjalan mendekati Budi, menepuk pundaknya, dan berkata, "Ah, akhirnya terjadi juga. Wajan ini, Budi, adalah prototipe awal 'Sinkronisator Garmen Komunal Pagi Hari'. Kami pikir proyeknya gagal, tapi tampaknya hanya butuh tingkat kematangan telur yang tepat untuk mengaktifkannya."
+
+"Jadi... pekerjaan saya?" tanya Budi, masih memegang wajan yang kini terasa dingin dan sedikit malu.
+
+"Oh, kau tetap bekerja di sini," kata Pak Hardiman sambil mencoba melepaskan helm polisi dari kepalanya yang kini tersangkut celemek E=mc². "Tapi mungkin untuk sementara waktu, kita kembali pakai wajan biasa saja. Setidaknya sampai kami menemukan cara agar celana pelanggan tidak tertukar dengan rok."
+
+Budi menatap wajan "Si Item yang Itu". Dia tidak yakin apakah dia akan merindukan sensasi menggoreng telur sambil mempertaruhkan kontinuitas ruang-waktu dan mode pakaian seisi kota. Mungkin lebih baik fokus pada misteri kaus kaki yang hilang saja. Setidaknya itu tidak melibatkan pertukaran pakaian mendadak dengan orang asing.
+
+---
+**Illustration:** "A chaotic diner scene where a flustered young chef (Budi) stares in horror at a smoking frying pan on a stove. Around him, customers in mismatched clothes are yelling in confusion – an old lady wears a business suit, a businessman wears a floral dress. The diner owner, wearing a chef's apron tangled with a traffic cop's helmet, calmly pats Budi's shoulder amidst the pandemonium. The frying pan subtly glows with an odd energy."

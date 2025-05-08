@@ -1,0 +1,46 @@
+# Anomali Pendidikan Bundaran Tengah
+
+## Properti Pendidikan di Lokasi Prima (Menurut Dinas Tata Ruang yang Mungkin Sedang Bercanda)
+
+Budi menatap Sekolah Dasar Negeri Persimpangan Harapan Bangsa 03 Pagi (atau SDN PHB 03 Pagi, bagi mereka yang menghargai efisiensi suku kata) dengan ekspresi yang biasanya hanya terlihat pada wajah seseorang yang baru saja diberitahu bahwa kucing kesayangannya sebenarnya adalah agen pajak menyamar. Sekolah itu berdiri megah, atau setidaknya berusaha terlihat megah, di tengah-tengah sebuah bundaran lalu lintas raksasa yang berfungsi sebagai episentrum kekacauan transportasi kota. Empat lajur jalan raya dari delapan penjuru mata angin bertemu, berputar, dan berpisah lagi di sekeliling bangunan sekolah, menciptakan simfoni klakson, deru mesin, dan umpatan sopir truk yang konstan sebagai musik latar pendidikan.
+
+"Ayah yakin ini sekolahnya?" tanya Budi, suaranya nyaris tenggelam oleh raungan knalpot motor yang baru saja melesat beberapa senti dari sepatunya. Mereka berdiri di trotoar sempit yang memisahkan sekolah dari lautan aspal. Untuk mencapai gerbang sekolah, mereka harus menyeberangi apa yang tampak seperti versi miniatur medan perang urban.
+
+Ayah Budi, seorang pria yang baru dipindahtugaskan ke Divisi Sinkronisasi Lampu Merah Intergalaksi (atau setidaknya begitulah nama departemennya terdengar di telinga Budi), menepuk pundak anaknya. "Tentu saja, Nak. Lokasi strategis. Akses mudah dari mana saja, selama kau bisa menghindari tabrakan beruntun." Ayahnya tampak tulus, yang justru membuat Budi semakin khawatir.
+
+## Orientasi Siswa Baru: Bertahan Hidup 101
+
+Memasuki gerbang sekolah terasa seperti melintasi portal menuju dimensi di mana logika telah mengambil cuti panjang dan digantikan oleh peraturan keselamatan yang ditulis oleh komite yang tampaknya terdiri dari instruktur aerobik hiperaktif dan insinyur spesialis bunker kiamat. Hal pertama yang menyambut Budi bukanlah senyum ramah kepala sekolah, melainkan papan pengumuman digital raksasa yang menampilkan "Indeks Peluang Selamat Menyeberang Hari Ini: 63.7% (Turun 2% dari Kemarin Akibat Insiden Gerobak Bakso Melawan Gravitasi)".
+
+Di dalam, suasana tidak kalah aneh. Semua siswa dan guru mengenakan rompi oranye berpendar terang, bahkan di dalam kelas yang cahayanya cukup untuk melakukan operasi mata pada kecoa. Lorong-lorong dihiasi diagram alur penyeberangan yang rumit, poster motivasi seperti "Lihat Kanan, Lihat Kiri, Lihat Atas (Siapa Tahu Ada Piano Jatuh!)", dan jadwal pelajaran yang mencakup mata pelajaran seperti "Fisika Dasar Momentum Kendaraan Berat", "Seni Diplomasi Gestur Tangan pada Pengendara Ugal-ugalan", dan "Sejarah Zebra Cross: Dari Garis Putih Polos Hingga Simbol Harapan yang Rapuh".
+
+Guru kelas Budi, Bu Sinta, adalah seorang wanita energik yang berbicara dengan kecepatan seorang komentator pacuan kuda. "Selamat datang, Budi! Senang sekali ada darah baru! Di kelas ini, kita tidak hanya belajar membaca dan berhitung, tapi juga seni bertahan hidup urban tingkat lanjut! Hari ini kita akan membahas bab 7: Menghitung Waktu Aman Menyeberang Berdasarkan Volume Asap Knalpot Bus Kota."
+
+Budi duduk di bangku kayu tua yang tampak telah menyaksikan lebih banyak insiden nyaris celaka daripada gabungan semua film laga tahun 80-an. Bangku itu terasa kokoh, seolah dirancang untuk menahan getaran konstan dari lalu lintas di luar. Di bawah permukaan meja, Budi merasakan ada ukiran-ukiran aneh, seperti coretan kode rahasia.
+
+## Teori Konspirasi Tingkat Sekolah Dasar
+
+Hari-hari berlalu dalam kabut kebingungan dan adrenalin. Budi belajar bahwa bel istirahat berbunyi bukan berdasarkan waktu, tetapi berdasarkan jeda singkat dalam arus lalu lintas yang memungkinkan siswa berlari ke kantin (yang terletak di seberang 'jalan' internal sekolah). Dia juga bertemu Joni "Si Kilat", murid kelas enam legendaris yang konon bisa menyeberangi empat lajur saat jam sibuk hanya dengan mengandalkan intuisi dan sepasang sepatu kets usang.
+
+"Kuncinya," bisik Joni pada Budi suatu sore saat mereka terjebak di tengah 'pulau aman' buatan yang lebih mirip target latihan tembak, "adalah merasakan ritme klakson. Klakson panjang berarti frustrasi, dia lambat. Klakson pendek-pendek, itu panik, dia ngebut tapi ragu. Klakson tidak beraturan... nah, itu waktunya kau berdoa."
+
+Aturan rompi oranye terus mengganggu Budi. Kenapa harus dipakai di dalam kelas? Dan ukiran di bawah mejanya? Setelah dibersihkan dari debu dan permen karet fosil, ukiran itu tampak seperti serangkaian simbol aneh: sebuah mata, sebuah grafik detak jantung, dan logo perusahaan minuman energi terkenal "Zing!". Ini terasa sangat tidak pada tempatnya, bahkan untuk sekolah seaneh ini.
+
+Budi mulai mengamati lebih dekat. Pak Hardjo, sang kepala sekolah, sering terlihat berbicara di telepon dengan nada serius sambil memegang grafik berwarna-warni yang bukan diagram alur penyeberangan. Bu Sinta kadang-kadang melirik jam tangannya bukan untuk melihat waktu, tapi sepertinya untuk mencatat sesuatu setiap kali ada suara decitan rem mendadak dari luar. Dan rompi oranye itu... Budi menyadari ada tonjolan kecil di bagian belakang leher, hampir tak terlihat.
+
+## Ketika Bangku Sekolah Lebih Informatif dari Guru
+
+Suatu malam, didorong oleh rasa penasaran yang mengalahkan rasa takut akan kemungkinan ditabrak truk pengangkut ayam beku dalam misi penyelidikannya, Budi menyelinap kembali ke sekolah. Dengan hanya berbekal senter dan keberanian nekat seorang anak kelas empat, dia memeriksa bangku sekolahnya lagi. Ukiran "Zing!" itu terasa longgar. Dengan sedikit usaha, panel kayu kecil terbuka, memperlihatkan sebuah slot kartu memori mikro.
+
+Di rumah, dengan jantung berdebar lebih kencang daripada saat dia nyaris diserempet bajaj, Budi memasukkan kartu itu ke laptop tuanya. Isinya bukanlah catatan contekan matematika atau gambar-gambar iseng, melainkan file-file data, spreadsheet, dan laporan penelitian. Judul proyeknya: "Proyek Adrenalin Zing!: Studi Longitudinal Respon Fisiologis Anak Usia Sekolah Dasar Terhadap Stimulus Stres Lingkungan Berkelanjutan."
+
+Ternyata, SDN PHB 03 Pagi bukanlah sekadar sekolah dengan lokasi malang. Sekolah ini adalah laboratorium raksasa yang sangat tidak etis, didanai secara diam-diam oleh Zing! Corp. Tujuannya? Mengukur tingkat adrenalin, fokus, dan ketahanan stres anak-anak yang setiap hari hidup di ambang bahaya lalu lintas, untuk mengembangkan formula minuman energi generasi berikutnya yang lebih 'nendang'. Rompi oranye itu bukan hanya untuk visibilitas; itu adalah alat monitor biometrik canggih. Ukiran di bangku adalah peninggalan dari subjek tes sebelumnya yang mencoba membocorkan rahasia. Dan kepindahan ayah Budi ke kota ini? Bukan kebetulan. Kakek Budi, seorang ilmuwan sosial eksentrik yang terobsesi dengan adaptasi manusia (dan diam-diam pemegang saham minoritas di Zing! Corp), adalah salah satu penggagas awal proyek ini. Ayahnya 'dipindahkan' untuk memastikan 'warisan penelitian' keluarga berlanjut, dengan Budi sebagai subjek generasi baru yang tidak sadar.
+
+Semua keanehan sekolah – kurikulum gila, obsesi keselamatan yang berlebihan, lokasi absurd – semuanya adalah bagian dari desain eksperimen besar untuk menjaga tingkat stres siswa tetap tinggi namun terkendali. Joni "Si Kilat"? Dia adalah produk paling sukses dari eksperimen ini, seorang anak dengan refleks super yang dikembangkan oleh paparan bahaya konstan.
+
+Budi duduk terpaku di depan layar laptopnya. Kebenaran itu jauh lebih absurd dan mengerikan daripada yang bisa dia bayangkan. Sekolahnya bukan hanya tempat belajar, tapi juga kandang tikus percobaan raksasa, dan dia adalah salah satu tikus barunya.
+
+Keesokan paginya, Budi kembali ke sekolah, mengenakan rompi oranyenya dengan perasaan baru yang aneh. Dia menyeberang jalan dengan hati-hati, bukan hanya karena takut tertabrak, tapi karena sadar bahwa setiap detak jantungnya yang dipercepat, setiap tetes keringat dinginnya, sedang dicatat, dianalisis, dan mungkin akan berkontribusi pada rasa minuman bersoda rasa buah tropis di masa depan. Dia melirik Joni yang sedang melakukan sprint zig-zag di antara mobil-mobil, lalu menatap Bu Sinta yang tersenyum lebar sambil memegang stopwatch. Pelajaran hari ini: "Analisis Tingkat Kebisingan Klakson sebagai Indikator Agresi Pengemudi". Semuanya berjalan normal, atau setidaknya, senormal mungkin di Anomali Pendidikan Bundaran Tengah.
+
+---
+**Illustration:** "A comical, slightly chaotic scene of an elementary school located precariously in the middle of a busy traffic roundabout. Students in bright orange safety vests are dashing across zebra crossings between moving cars and trucks. One teacher stands on a small 'safe island' frantically teaching using a flip chart showing complex diagrams of traffic patterns, while another teacher nervously checks a stopwatch as a student barely dodges a large truck. The school building itself looks slightly battered from near-misses, with maybe a tire mark on one wall. The overall style is whimsical and absurd, capturing a sense of barely controlled chaos."

@@ -1,0 +1,62 @@
+# Legenda Dokumen yang Terjilid Sempurna
+
+## Kedatangan Seorang Pengarsip yang Terlalu Bersemangat
+
+Barnaby Featherstonehaugh (yang namanya, demi kewarasan bersama, akan kita singkat menjadi Barnaby Fanshaw, sesuai cara pengucapannya yang benar-benar tidak masuk akal) tiba di Kastil Gloomsbury dengan perasaan campur aduk. Di satu sisi, ini adalah promosi. Dari Departemen Pengarsipan Surat Keluhan Salah Alamat Tingkat Rendah ke Kantor Pusat Penyimpanan Dokumen Tidak Terlalu Penting Nasional adalah lompatan karir yang, dalam skala kosmik birokrasi, setara dengan seekor amuba yang berhasil berevolusi menjadi spons laut. Di sisi lain, tempat ini adalah kastil. Kastil sungguhan. Dengan menara-menara (yang salah satunya miring mencurigakan), parit (yang kini lebih mirip kolam ikan lele obesitas), dan, konon, setidaknya satu setengah hantu gentayangan.
+
+Barnaby adalah pria yang hidup untuk keteraturan. Baginya, alam semesta yang kacau balau hanya bisa ditaklukkan dengan klip kertas yang tepat, map berkode warna, dan, tentu saja, stapler yang handal. Obsesinya pada penjilidan dokumen yang sempurna sudah melegenda di kantor lamanya. Pernah suatu kali ia menghabiskan tiga hari kerja penuh hanya untuk memastikan margin staples pada laporan setebal dua halaman benar-benar simetris di kedua sisi. Atasannya saat itu, seorang pria bernama Budi Santoso yang filosofi hidupnya adalah "asal kerjaan kelar", memutuskan bahwa mempromosikan Barnaby ke tempat lain adalah solusi paling efisien untuk menjaga kewarasan departemen.
+
+Kastil Gloomsbury, meskipun megah dari luar (jika Anda mengabaikan plesteran yang mengelupas dan beberapa jendela yang ditutup papan), di dalamnya adalah labirin koridor berdebu yang dipenuhi rak-rak logam reyot. Rak-rak itu dijejali jutaan, mungkin miliaran, dokumen yang tingkat kepentingannya berkisar dari "agak membosankan" hingga "mengapa ini disimpan?". Di sinilah Barnaby bertemu atasannya yang baru, Agnes Periwinkle.
+
+## Misteri Stapler Keramat dan Komunikasi Memo
+
+Agnes Periwinkle adalah fosil hidup birokrasi. Ia telah bekerja di kastil ini selama 47 tahun, sebuah periode waktu yang cukup lama bagi peradaban untuk bangkit, berjaya, dan runtuh kembali menjadi debu (atau setidaknya cukup lama untuk melihat tiga renovasi kantin yang semuanya gagal total). Agnes tidak pernah berbicara. Sama sekali. Komunikasinya dilakukan secara eksklusif melalui catatan memo berwarna kuning pucat, yang selalu, tanpa kecuali, distapler dengan rapi menggunakan stapler mini berwarna pink mencolok yang entah bagaimana selalu terisi isi ulang berbentuk hati. Stapler pink ini tampak sangat kontras dengan suasana muram kastil dan kepribadian Agnes yang sekaku papan setrika. Ini adalah detail kecil yang Barnaby catat dalam buku agendanya di bawah judul "Anomali Kantor - Perlu Investigasi Lebih Lanjut?".
+
+Tugas pertama Barnaby, yang disampaikan melalui serangkaian tujuh memo terstapler (masing-masing berisi satu kata dan satu tanda seru), adalah melakukan inventarisasi Ruang Arsip Utama. Ruangan ini, yang terletak di bekas ruang dansa kastil, dijaga oleh pintu kayu ek setebal lengan gorila dan dijanjikan berisi artefak paling berharga dalam sejarah perkantoran: Staplex Magnus 7000.
+
+Menurut legenda kantor (yang diceritakan dengan antusias oleh petugas kebersihan paruh waktu bernama Kevin, yang sumber informasinya diragukan), Staplex Magnus 7000 adalah mahakarya teknik stapler. Dibuat dari logam meteorit (atau mungkin aluminium daur ulang, detailnya agak kabur), ia mampu menjilid 700 lembar kertas folio dengan satu tekanan jari kelingking. Isi ulangnya, konon, terbuat dari emas murni 24 karat, atau setidaknya kuningan yang dipoles sangat mengkilap. Stapler ini adalah simbol efisiensi, ketepatan, dan kekuatan penjilidan yang sempurna.
+
+Masalahnya? Staplex Magnus 7000 hilang. Lenyap. Raib. Tidak ada di tempatnya yang seharusnya, sebuah kotak beludru mewah di atas tumpukan laporan pajak tahun 1953. Kepanikan melanda Barnaby. Auditor dari Kementerian Keefektifan Birokrasi (sebuah badan pemerintah yang keberadaannya saja sudah ironis) akan datang minggu depan. Kehilangan artefak sepenting Staplex Magnus bisa berarti bencana. Status Kantor Pusat Penyimpanan Dokumen Tidak Terlalu Penting Nasional bisa dicabut! Apa jadinya nasib dokumen-dokumen ini? Akankah mereka berakhir di tempat daur ulang? Atau lebih buruk, dibaca orang?
+
+Lord Reginald Gloomsbury XII, pemilik kastil yang lebih mirip karikatur bangsawan daripada manusia sungguhan, dipanggil. Lord Gloomsbury adalah pria jangkung kurus dengan kumis melintang yang tampaknya memiliki kehidupan sendiri. Ia lebih tertarik pada koleksi 3.487 pembuka surat antik miliknya daripada nasib kastil atau stapler legendaris itu. "Hilang, katamu?" tanyanya, sambil mengagumi pembuka surat perak berbentuk miniatur guillotine. "Sayang sekali. Itu stapler yang bagus. Pernah kucoba untuk membuka kenari dengan itu. Tidak berhasil, tentu saja. Terlalu rapi jepretannya."
+
+Pencarian pun dimulai. Barnaby, dengan semangat detektif amatir yang baru menonton terlalu banyak serial misteri di televisi, mulai mengumpulkan petunjuk. Kevin si petugas kebersihan bersikeras bahwa hantu Sir Reginald yang Pertama, leluhur Lord Gloomsbury yang wasiatnya konon tidak distapler dengan benar, adalah pelakunya. "Dia selalu mencari stapler itu, Tuan," bisik Kevin. "Katanya arwahnya takkan tenang sampai semua dokumen di kastil ini terjilid sempurna!" Ini jelas merupakan umpan palsu yang dirancang untuk mengalihkan perhatian dari kebenaran yang jauh lebih... birokratis.
+
+Barnaby menghabiskan dua hari berikutnya mencoba metode-metode investigasi paranormal yang ia baca dari pamflet murah: menaburkan tepung di koridor gelap (hanya menangkap jejak kaki tikus gendut), meninggalkan perekam suara semalaman (hanya merekam suara dengkuran Lord Gloomsbury dari kamarnya di ujung lorong), dan bahkan mencoba berkomunikasi menggunakan papan Ouija darurat yang terbuat dari tutup kotak pizza dan gelas plastik (huruf-huruf yang muncul hanya mengeja "LELE GEMUK BUTUH MAKAN"). Hasilnya nihil, kecuali penemuan bahwa tikus kastil memiliki pola makan yang tidak sehat.
+
+Sementara itu, memo-memo dari Agnes terus berdatangan, semakin mendesak. "AUDITOR!" "STAPLER?!" "CARI!!" Masing-masing distapler dengan stapler pink berbentuk hati yang sama. Barnaby mulai memperhatikan bunyi khas stapler itu. Klik-klak kecil yang menyedihkan, sama sekali tidak berwibawa. Sangat berbeda dari bunyi "KLUNG!" megah yang ia bayangkan dari Staplex Magnus 7000. Sebuah detail sepele, seperti remah roti di hutan yang luas, namun terus mengusik pikiran Barnaby yang terstruktur.
+
+## Kebenaran yang Terjilid Rapi (dan Agak Mengecewakan)
+
+Hari kedatangan auditor semakin dekat. Barnaby hampir putus asa. Ia duduk di ruang arsip utama, dikelilingi tumpukan dokumen setinggi pinggang, meratapi kegagalannya. Di sudut ruangan, Agnes Periwinkle dengan tenang sedang menjilid laporan inventarisasi terbaru. Klik-klak. Klik-klak. Bunyi stapler pink itu bergema di keheningan yang sarat debu.
+
+Tiba-tiba, sebuah ide gila melintas di benak Barnaby. Ide yang begitu absurd sehingga mungkin saja benar di tempat seabsurd Kastil Gloomsbury. Ia mendekati Agnes. Untuk pertama kalinya, ia tidak menunggu memo.
+
+"Nyonya Periwinkle," katanya, suaranya sedikit bergetar karena campuran kafein dan keputusasaan. "Staplex Magnus 7000... apakah..."
+
+Agnes berhenti menjilid. Ia menatap Barnaby dengan mata birunya yang pucat, sebuah tatapan yang bisa membekukan teh panas dalam sekejap. Perlahan, ia meraih sebuah memo baru, menulis sesuatu dengan tulisan tangannya yang kaku namun rapi, dan menstaplernya dengan stapler pinknya. Klik-klak. Ia menyerahkannya pada Barnaby seolah sedang memberikan resep rahasia keabadian (atau setidaknya resep sup jamur kastil yang terkenal hambar).
+
+Memo itu berbunyi: "TERLALU MEMUASKAN."
+
+Barnaby mengerutkan kening. Kalimat itu menggantung di udara seperti balon timah. "Terlalu memuaskan?"
+
+Agnes mengangguk perlahan, sebuah gerakan minimalis yang hampir tak terlihat. Ia meraih memo lain, menulis lagi. Klik-klak. "BUNYINYA."
+
+Memo ketiga. Klik-klak. "MENGGANGGU."
+
+Memo keempat. Klik-klak. "PRODUKTIVITAS."
+
+Memo kelima, yang terakhir, disodorkan dengan penekanan dramatis (sejauh seorang Agnes bisa melakukannya). Klik-klak. "DI BAWAH LANTAI RUANG DANSA. KODE: 1953."
+
+Sebuah bola lampu imajiner, mungkin bertenaga 15 watt dan sedikit berkedip, meledak di atas kepala Barnaby. Staplex Magnus 7000 tidak hilang karena dicuri hantu atau digunakan Lord Gloomsbury untuk membuka kenari. Ia disembunyikan! Disembunyikan oleh Agnes sendiri, sang penjaga gerbang birokrasi! Kenapa? Bukan karena alasan spionase internasional atau kutukan kuno, tetapi karena bunyinya saat menjilid dokumen – bunyi "KLUNG!" megah yang memuaskan itu – ternyata membuat para arsiparis lain (yang populasinya kini menyusut menjadi hanya Barnaby dan Agnes) menjadi iri dan tidak fokus bekerja! Mereka jadi lebih sering menjilid dokumen secara asal-asalan hanya untuk mendengar bunyi surgawi itu lagi. Produktivitas menurun drastis pada era 70-an. Solusi Agnes yang dingin dan efisien? Sembunyikan stapler keramat itu di bawah papan lantai yang longgar (di bawah tumpukan laporan pajak tahun 1953 yang kebetulan memang butuh pemberat) dan hanya mengizinkan penggunaan stapler yang bunyinya "cukup menyedihkan untuk tidak membangkitkan rasa iri" seperti stapler pink miliknya. Sebuah solusi yang sangat logis dalam logika birokrasi yang terdistorsi.
+
+Barnaby, dibantu Kevin (yang sedikit kecewa karena teori hantunya tidak terbukti benar, tapi senang bisa terlibat dalam sesuatu yang lebih menarik daripada menyapu debu berusia berabad-abad), berhasil mengangkat papan lantai yang dimaksud setelah perjuangan singkat melawan rayap dan hukum fisika. Di sana, terbungkus kain beludru yang agak berdebu namun masih mewah, terbaringlah Staplex Magnus 7000. Bentuknya memang mengesankan, berkilauan redup dalam cahaya remang-remang ruang dansa yang kini lebih sering digunakan untuk menyimpan pembersih lantai.
+
+Ketika auditor dari Kementerian Keefektifan Birokrasi tiba keesokan harinya, mereka disambut oleh Barnaby yang berdiri tegak (meskipun sedikit gemetar karena kurang tidur) di depan Staplex Magnus 7000 yang dipajang kembali di tempatnya. Auditor itu, seorang wanita dengan kacamata tebal dan ekspresi wajah yang menunjukkan bahwa ia telah melihat segala bentuk ketidakefisienan di alam semesta, hanya melirik sekilas ke arah stapler legendaris itu.
+
+"Oh, stapler tua itu," gumamnya, lebih tertarik pada retakan di langit-langit. "Kami punya tiga yang seperti itu di gudang arsip Kementerian. Selalu macet kalau dipakai untuk lebih dari sepuluh lembar kertas thermal. Isi ulangnya juga mahal bukan main." Ia kemudian mengalihkan perhatiannya pada kerapian tumpukan memo di meja Agnes. "Nah, ini baru efisiensi komunikasi!" serunya dengan antusiasme yang mengejutkan, sambil mengagumi jajaran staples berbentuk hati yang simetris. "Rapi sekali penjilidannya!"
+
+Barnaby hanya bisa menghela napas panjang, mengeluarkan udara yang terasa seperti campuran debu arsip dan harapan yang pupus. Mungkin beberapa legenda memang sebaiknya tetap menjadi legenda, tersimpan rapi di bawah papan lantai yang longgar. Setidaknya, dokumen-dokumen tidak terlalu penting itu aman untuk satu tahun lagi dari ancaman pengkategorian ulang atau, lebih buruk lagi, digitalisasi. Dan stapler pink Agnes? Ia terus berbunyi klik-klak, menjilid misteri-misteri kecil birokrasi hari demi hari, sebuah metronom absurd di jantung kastil yang aneh itu.
+
+---
+**Illustration:** "An overly enthusiastic archivist, Barnaby Fanshaw, comically sinking waist-deep into a turbulent sea of yellowing documents inside a ridiculously dusty, gothic castle archive room. In a calm corner, the stern, elderly archivist Agnes Periwinkle meticulously uses a tiny, offensively bright pink heart-shaped stapler on a single memo, utterly oblivious to Barnaby's plight. Nearby, the eccentric, mustachioed Lord Gloomsbury is intently examining a bizarre, ornate letter opener shaped exactly like a miniature version of the legendary Staplex Magnus 7000 stapler, perhaps considering its potential for opening walnuts."

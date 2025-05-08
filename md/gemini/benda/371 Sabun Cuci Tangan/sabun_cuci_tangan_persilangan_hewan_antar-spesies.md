@@ -1,0 +1,130 @@
+# Aroma Bersih dari Dunia Lain yang Tidak Seberapa Jauh
+
+Di Kota Higienis, sebuah metropolis yang trotoarnya lebih mengkilap daripada dahi filsuf yang baru tercerahkan, kebersihan bukanlah sekadar kebiasaan—itu adalah obsesi kolektif. Di sini, sabun cuci tangan bukan hanya produk pembersih; ia adalah simbol status, topik perbincangan hangat di kedai kopi hip, dan bahkan, kadang-kadang, penyebab kehebohan berskala kecil yang anehnya diterima dengan lapang dada. Dan produk yang paling banyak dibicarakan adalah lini dari FloraFauna Sabun™, perusahaan yang didirikan oleh Profesor Quentin Quibble yang eksentrik, seorang pria yang percaya bahwa solusi untuk semua masalah dunia—mulai dari perubahan iklim hingga kaus kaki yang hilang misterius di mesin cuci—dapat ditemukan dalam kombinasi yang tepat antara saponifikasi dan biologi sintetik antar-spesies. Sabun mereka tidak hanya membersihkan; mereka menjanjikan pengalaman sensorik unik yang terinspirasi, atau lebih tepatnya, diekstrak dari makhluk-makhluk hibrida yang hanya ada dalam imajinasi Profesor Quibble... atau begitulah yang semua orang pikirkan. Baskoro Wibisono, seorang akuntan dengan kecintaan pada keteraturan dan alergi terhadap kejutan, mulai curiga bahwa ada sesuatu yang lebih dari sekadar "inspirasi" di balik Sabun Kucing-Camar Rasa Laut Dalam atau Busa Lembut Tikus-Merak Berkilau.
+
+## Bab I: Munculnya Busa yang Meragukan
+
+Baskoro Wibisono adalah pria yang hidupnya diatur oleh spreadsheet dan jadwal yang presisi. Dunianya adalah dunia angka, keseimbangan debet dan kredit, serta kepuasan sunyi dari laporan keuangan yang sempurna. Namun, ketertiban ini mulai terusik bukan oleh anomali fiskal, melainkan oleh fenomena dermatologis yang aneh. Semuanya dimulai pada suatu Selasa pagi yang biasa-biasa saja di Kota Higienis.
+
+Saat itu, Baskoro sedang mencuci tangannya di wastafel kantor menggunakan produk terbaru FloraFauna Sabun™, varian "Lumba-Hamster Akuatik Ceria". Sabun itu beraroma seperti kombinasi aneh antara semangka dan serbuk gergaji segar, dan menghasilkan busa yang sangat melimpah. Sambil mengeringkan tangan, Baskoro tanpa sadar memperhatikan ujung jarinya. Selama sekitar tiga detik, kuku-kukunya memancarkan cahaya biru redup dan mengeluarkan suara mencicit ultrasonik yang samar, cukup tinggi untuk membuat anjing pudel di seberang jalan memiringkan kepalanya dengan bingung. Lalu, efek itu hilang seolah tak pernah terjadi.
+
+Baskoro, sebagai seorang akuntan yang teliti, mencatat kejadian ini di buku catatannya, di bawah entri "Pengeluaran Tak Terduga: Cahaya Biru Jari & Decitan Lumba-Hamster (Tidak Dapat Diklaim Pajak)". Awalnya, ia menganggapnya sebagai halusinasi akibat kurang tidur atau terlalu banyak mengonsumsi kopi instan berkualitas meragukan dari pantry kantor. Namun, kejadian serupa mulai dilaporkan oleh rekan-rekannya, meskipun dengan variasi yang aneh.
+
+Bu Retno dari departemen Sumber Daya Manusia, setelah menggunakan "Sabun Kupu-Bajing Edisi Terbatas Aroma Kacang Pinus Melayang", mengeluh bahwa selama beberapa menit, telinganya terasa sangat ringan dan ia memiliki dorongan tak tertahankan untuk mengumpulkan kacang-kacangan, meskipun ia alergi kacang. Pak Joko dari bagian Pemasaran, pengguna setia "Sabun Kecoak-Kenari Melodi Subuh", bersumpah bahwa ia bisa merasakan antenanya berkedut secara imajiner setiap kali mendengar musik klasik—sebuah efek samping yang, anehnya, meningkatkan kemampuannya dalam menjual produk asuransi jiwa melalui telepon.
+
+Desas-desus menyebar lebih cepat daripada diskon akhir tahun di toko elektronik. Forum online lokal, "HigienisNet", dipenuhi dengan utas berjudul seperti: "Apakah Normal Jika Jari Saya Berbau Seperti Hutan Hujan Basah dan Sedikit Berlendir Setelah Pakai Sabun Bunglon-Katak?" atau "Bantuan! Kulit Saya Sementara Berpola Seperti Sayap Ngengat-Puyuh!". FloraFauna Sabun™ hanya mengeluarkan pernyataan samar tentang "efek sensorik imersif" dan "teknologi aroma bio-aktif" yang dipatenkan.
+
+Baskoro, dengan naluri akuntannya yang tajam terhadap ketidakberesan, merasa ada sesuatu yang tidak beres. Ini bukan sekadar efek samping acak; polanya terlalu konsisten, terlalu spesifik pada jenis sabun yang digunakan. Ketidakseimbangan ini, bukan dalam buku besar, tapi dalam realitas biologis sehari-hari, mengganggunya lebih dari sekadar kesalahan pembulatan sen. Ia memutuskan, dengan tekad seorang auditor yang mencium bau kecurangan (atau dalam kasus ini, bau sabun yang mencurigakan), untuk menyelidiki FloraFauna Sabun™ lebih dalam. Misinya: menyeimbangkan neraca antara klaim pemasaran dan kenyataan berbusa yang aneh.
+
+## Bab II: Profesor Quibble dan Filosofi Higienis Hibrida
+
+Markas besar FloraFauna Sabun™ bukanlah gedung perkantoran biasa. Terletak di pinggiran Kota Higienis, bangunannya berbentuk seperti dispenser sabun cair raksasa berwarna hijau limau, lengkap dengan pompa besar di atap yang sesekali mengeluarkan kepulan uap beraroma melati (atau setidaknya, sesuatu yang berusaha keras menjadi melati). Keamanan gedungnya terkenal ketat, bukan dengan penjaga berotot, tetapi dengan sistem pemindai kebersihan tangan otomatis yang akan menolak akses jika tingkat mikroba Anda melebihi ambang batas yang ditentukan secara acak oleh algoritma Profesor Quibble.
+
+Profesor Quentin Quibble sendiri adalah sosok yang hampir mitos. Jarang terlihat di depan umum, ia lebih suka menghabiskan waktunya di laboratorium pribadinya di lantai teratas gedung dispenser sabun. Foto-foto dirinya yang beredar menunjukkan seorang pria paruh baya dengan rambut putih acak-acakan yang menentang gravitasi, kacamata tebal yang sering bertengger di ujung hidungnya, dan senyum yang tampak setengah jenius, setengah baru saja menelan lalat secara tidak sengaja. Rumor mengatakan ia memiliki kebiasaan aneh, seperti berkomunikasi secara eksklusif melalui catatan yang ditulis di kertas tisu higienis atau sesekali mengepakkan daun telinganya seperti sayap kolibri saat sedang bersemangat memikirkan formula sabun baru. Tentu saja, tidak ada yang menganggap rumor terakhir itu serius. Atau mungkin mereka sengaja tidak menganggapnya serius.
+
+Filosofi Profesor Quibble, yang ia tuangkan dalam manifesto setebal 800 halaman berjudul "Saponifikasi Sublim: Menuju Manusia Ultra-Bersih Melalui Persilangan Konseptual", cukup... unik. Ia percaya bahwa kebersihan sejati tidak hanya menghilangkan kotoran, tetapi juga menyelaraskan pengguna dengan "esensi murni" alam. Namun, menurut Quibble, alam dalam bentuknya yang sekarang "agak membosankan dan tidak efisien". Solusinya? Menciptakan makhluk hibrida konseptual—dan mungkin lebih dari sekadar konseptual—yang mewujudkan sifat-sifat kebersihan ideal.
+
+Misalnya, Kucing-Camar (Felis marinus quibblei) diciptakan dalam teorinya untuk menggabungkan kelincahan pembersihan diri kucing dengan kemampuan camar untuk menemukan dan menghilangkan sisa makanan terkecil dari permukaan apa pun. Tikus-Merak (Rattus pavo syntheticus) dirancang untuk menyebarkan keindahan higienis melalui partikel berkilauan yang secara alami mengusir debu. Dan Lumba-Hamster (Delphinus cricetus sonicatus) dibayangkan mampu membersihkan pada tingkat ultrasonik sambil mempertahankan kelucuan yang menenangkan—kombinasi yang menurut Profesor Quibble sangat penting untuk kesehatan mental di dunia yang semakin kotor.
+
+Dalam manifestonya, Quibble berteori bahwa mengekstrak "esensi bio-kimia" dari makhluk-makhluk ini (yang keberadaan fisiknya tidak pernah secara eksplisit ia konfirmasi atau sangkal) dan memasukkannya ke dalam sabun akan memungkinkan pengguna untuk secara sementara menyerap sifat-sifat higienis unggul tersebut. Efek samping seperti jari bercahaya atau keinginan mendadak untuk mengumpulkan kacang dianggap sebagai "penyesuaian sementara sistem saraf terhadap cetak biru kebersihan yang superior".
+
+Baskoro, setelah berhasil mendapatkan salinan manifesto Quibble yang langka (dibeli dari seorang kolektor barang aneh seharga tiga botol pembersih lantai edisi terbatas), membacanya dengan campuran antara kengerian dan kekaguman seorang akuntan yang menemukan sistem pembukuan yang benar-benar baru, meskipun gila. Filosofi Quibble mungkin absurd, tetapi ada logika internal yang mengerikan di dalamnya. Pertanyaannya kini bukan lagi *apakah* sabun itu menyebabkan efek aneh, tetapi *bagaimana* Profesor Quibble benar-benar melakukannya. Apakah makhluk-makhluk hibrida itu nyata? Dan jika ya, di mana mereka? Baskoro merasa penyelidikannya baru saja memasuki lapisan busa yang jauh lebih dalam dan licin.
+
+## Bab III: Investigasi Licin dan Petunjuk Berlendir
+
+Berbekal manifesto Quibble dan daftar efek samping yang terus bertambah dari forum HigienisNet, Baskoro memulai fase investigasi lapangannya. Ia menyamar, bukan sebagai agen rahasia, tetapi sebagai "Penggemar Berat FloraFauna Sabun™ Tingkat Platinum", sebuah persona yang ia ciptakan dengan membeli sejumlah besar sabun varian berbeda dan menghafal jargon pemasaran perusahaan.
+
+Tujuan pertamanya adalah mewawancarai pengguna sabun lain yang melaporkan efek paling aneh. Ia bertemu dengan seorang seniman jalanan bernama Guntur Halilintar (nama asli, bukan nama panggung) di sebuah kafe yang dindingnya dihiasi mural bertema mikroba baik. Guntur adalah pengguna setia "Sabun Bunglon-Katak Kamuflase Hutan".
+
+"Ya, Bung Baskoro," kata Guntur sambil menyeruput kopi luwak etisnya, "Sabun itu luar biasa untuk inspirasi. Tapi kadang-kadang, pas lagi fokus melukis, kulit lengan saya suka tiba-tiba berubah warna jadi sewarna dinding di belakang saya. Pernah sekali saya hampir dicat ulang sama petugas kebersihan kota!" Ia menunjukkan lengannya, yang saat itu berwarna normal, meskipun Baskoro bersumpah melihat sedikit pola bata merah samar muncul saat Guntur bersemangat menjelaskan teknik melukisnya. "Dan ya, kadang-kadang ada lendir tipis. Anggap saja pelembap alami."
+
+Selanjutnya, Baskoro menemui Ibu Siti, seorang pensiunan guru SD yang tinggal di kompleks perumahan bernama "Cluster Kuman Fobia". Ibu Siti menyukai "Sabun Ngengat-Puyuh Cahaya Malam".
+
+"Oh, sabun itu harumnya seperti buku tua dan lavender," kata Ibu Siti dengan lembut. "Tapi memang, Nak Baskoro, kadang kalau malam, pas lampu dimatikan, kulit saya suka berpendar sedikit. Seperti kunang-kunang yang kelelahan. Dan pola sayap itu? Hanya muncul kalau saya kaget. Kemarin ada cicak jatuh dari plafon, tahu-tahu lengan saya sudah seperti permadani terbang mini." Ibu Siti terkekeh, menganggapnya sebagai keunikan yang menawan di usia senjanya.
+
+Petunjuk paling signifikan datang dari sumber yang tidak terduga: seorang tukang ledeng bernama Pak Bejo, yang dipanggil untuk memperbaiki wastafel bocor di lobi gedung FloraFauna Sabun™. Pak Bejo, sambil mengencangkan mur dengan kunci Inggris seukuran lengan bawahnya, bercerita kepada Baskoro (yang kebetulan sedang "mengagumi arsitektur higienis" di dekat situ).
+
+"Gedung ini aneh, Mas," gumam Pak Bejo. "Pipa-pipanya bukan cuma bawa air. Ada pipa-pipa lain, warnanya pelangi, bunyinya kayak... kayak kucing mendengkur campur suara modem dial-up. Terus kemarin saya lihat ada petugas bawa ember isinya bukan air, tapi kayak jeli warna-warni yang gerak-gerak sendiri. Katanya sih 'konsentrat aroma', tapi kok aromanya kayak kaos kaki basah sama bunga mawar?"
+
+Pipa pelangi? Jeli bergerak? Kucing mendengkur campur modem? Ini lebih dari sekadar efek samping sabun. Baskoro mulai curiga bahwa Profesor Quibble tidak hanya mengekstrak "esensi", tetapi mungkin secara aktif memelihara atau bahkan *memproduksi* sumber dari esensi tersebut di dalam gedung dispenser sabun raksasa itu.
+
+Baskoro juga memperhatikan satu detail kecil yang konsisten dalam laporan efek samping: durasinya selalu singkat, jarang lebih dari beberapa menit. Ini membuatnya teringat pada catatan awalnya tentang Sabun Kupu-Bajing Edisi Terbatas, yang efek ringannya terasa sangat cepat hilang. Entah mengapa, sabun spesifik itu terasa penting, seperti angka ganjil dalam kolom yang seharusnya genap semua. Ia memutuskan untuk mendapatkan sampel sabun langka itu lagi, entah bagaimana caranya. Mungkin ia bisa menukarnya dengan koleksi kalkulator antik miliknya?
+
+Penyelidikan Baskoro membawanya ke kesimpulan yang tak terhindarkan: ia harus masuk ke dalam gedung FloraFauna Sabun™. Bukan sebagai penggemar, tetapi sebagai penyusup. Seorang akuntan yang siap mengaudit realitas biologis Profesor Quibble.
+
+## Bab IV: Menyusup ke Dispenser Sabun Raksasa
+
+Masuk ke markas FloraFauna Sabun™ terbukti lebih sulit daripada menyeimbangkan anggaran pemerintah kota setelah festival durian tahunan. Sistem pemindai kebersihan tangan di pintu masuk adalah penghalang pertama. Baskoro mencoba berbagai cara: menggosok tangannya dengan alkohol 99%, merendamnya dalam larutan pemutih (yang langsung ia sesali), bahkan mencoba mengelabui pemindai dengan tangan palsu yang ia beli dari toko perlengkapan pesta (pemindai itu hanya menampilkan pesan: "MATERIAL SINTETIS TERDETEKSI. SILAKAN COBA LAGI DENGAN ORGANIK ANDA.").
+
+Putus asa, ia teringat pada Sabun Kupu-Bajing Edisi Terbatas. Ia berhasil mendapatkan sebotol kecil dari seorang kolektor sabun eksentrik (menukarnya dengan kalkulator Casio antik dan janji untuk membantu menghitung pajak koleksi perangkonya). Sabun itu beraroma aneh, seperti hutan pinus setelah hujan gerimis bercampur bau ozon samar. Di etiketnya tertulis peringatan kecil: "Dapat menyebabkan perasaan ringan dan disorientasi spasial sesaat. Jangan digunakan sebelum mengoperasikan alat berat atau mengisi formulir pajak."
+
+Baskoro punya ide gila. Ia pergi ke pintu masuk belakang gedung, yang dijaga oleh pemindai yang sama. Ia mencuci tangannya dengan Sabun Kupu-Bajing tepat di depan pemindai. Seperti yang ia harapkan (dan sedikit takutkan), efeknya muncul seketika. Selama sekitar lima detik, ia merasa dirinya menjadi sangat ringan, seolah-olah gravitasi hanya memberikan saran, bukan perintah. Kakinya terangkat beberapa senti dari tanah. Dan yang terpenting, pemindai itu tampak bingung. Lampu indikatornya berkedip-kedip antara merah dan hijau sebelum akhirnya menampilkan pesan: "ANOMALI BIOMETRIK TERDETEKSI. AKSES SEMENTARA DIBERIKAN. HARAP LAPOR KE BAGIAN KALIBRASI GRAVITASI." Pintu pun terbuka sedikit.
+
+Baskoro menyelinap masuk sebelum efek sabun hilang sepenuhnya dan ia kembali menapak bumi dengan bunyi gedebuk pelan. Ia kini berada di dalam perut dispenser sabun raksasa. Koridornya melengkung dan berwarna hijau limau mengkilap, diterangi oleh lampu-lampu berbentuk gelembung sabun. Udara dipenuhi aroma campuran berbagai sabun FloraFauna™, menciptakan wangi yang membingungkan—sedikit laut dalam, sedikit hutan pinus, sedikit serbuk gergaji, dan sedikit sesuatu yang tak terlukiskan seperti mimpi demam seekor kapibara.
+
+Ia mengikuti petunjuk Pak Bejo tentang pipa-pipa aneh. Benar saja, di balik panel dinding yang sedikit longgar, ia melihat jaringan pipa berwarna pelangi yang berdenyut lembut, mengeluarkan suara dengkuran-modem yang khas. Suhu di dekat pipa terasa hangat. Baskoro menyentuh salah satu pipa ungu—rasanya licin dan sedikit berlendir.
+
+Mengikuti jaringan pipa itu membawanya semakin dalam ke kompleks tersebut, melewati laboratorium-laboratorium tempat para teknisi berjubah putih tampak sedang mengaduk cairan berwarna cerah dalam tabung reaksi seukuran termos nasi. Di salah satu lab, ia melihat sekilas sesuatu yang membuatnya berhenti: sebuah tangki kaca besar berisi cairan hijau keruh. Di dalamnya, mengambang sesuatu yang tampak seperti persilangan antara gurita dan burung beo, lengkap dengan paruh yang sesekali mengeluarkan gelembung berwarna-warni dan tentakel yang berujung bulu. Makhluk itu menatap Baskoro dengan mata yang tampak terlalu cerdas untuk seekor unggas atau moluska.
+
+Baskoro buru-buru berbalik, jantungnya berdebar lebih kencang daripada saat ia menemukan kesalahan pembulatan di laporan audit penting. Makhluk hibrida itu nyata. Profesor Quibble benar-benar membuatnya. Sabun-sabun itu bukan sekadar "terinspirasi"—mereka adalah produk sampingan, atau mungkin tujuan utama, dari eksperimen biologi yang gila.
+
+Pipa-pipa pelangi itu membawanya ke sebuah pintu besar bertuliskan: "Laboratorium Pribadi Profesor Q. Quibble - Zona Higienis Maksimal - Dilarang Masuk Tanpa Memiliki Setidaknya Tiga Jenis Sabun Berbeda di Kantong Anda". Untungnya, penyamaran Baskoro sebagai penggemar berat telah membuatnya membawa lebih dari cukup. Pintu itu, secara mengejutkan, tidak terkunci. Baskoro menarik napas dalam-dalam, mencium aroma kombinasi lavender, buku tua, dan sedikit amonia, lalu mendorong pintu itu terbuka.
+
+## Bab V: Konfrontasi Berbusa dan Esensi Universal
+
+Laboratorium pribadi Profesor Quibble adalah pemandangan yang kacau namun teratur secara aneh. Tabung-tabung reaksi berkilauan di rak, diagram anatomi makhluk yang mustahil terpampang di dinding (seekor Bekicot-Elang, Kuda Nil-Kumbang Badak), dan di tengah ruangan, sebuah mesin rumit yang tampak seperti persilangan antara alat penyulingan raksasa dan mesin pembuat permen kapas, berdengung pelan. Pipa-pipa pelangi dari seluruh gedung bertemu di mesin ini.
+
+Dan di sana, di depan panel kontrol mesin, berdiri Profesor Quentin Quibble. Ia persis seperti di foto: rambut menentang gravitasi, kacamata tebal, dan senyum yang sulit diartikan. Ia sedang memegang gelas kimia berisi cairan emas berkilauan, mengendusnya dengan apresiasi seorang ahli anggur. Ia tidak tampak terkejut melihat Baskoro.
+
+"Ah, Tuan Wibisono, sang akuntan penyelidik," kata Profesor Quibble, suaranya tenang dan sedikit berderak, seperti kertas amplas halus di atas kayu cendana. "Saya sudah menduga Anda akan datang. Keingintahuan Anda terhadap ketidakseimbangan, bahkan dalam skala biologis mikro, sungguh mengagumkan."
+
+"Profesor," kata Baskoro, berusaha menjaga suaranya tetap stabil meskipun lututnya terasa seperti jeli rasa Lumba-Hamster. "Makhluk-makhluk itu... hibrida... Anda benar-benar membuatnya?"
+
+Quibble terkekeh, suara yang anehnya mirip campuran desisan teko dan dengkuran kucing. "Membuatnya? Istilah yang terlalu mekanis, Tuan Wibisono. Saya lebih suka 'membantu evolusi menemukan jalan pintas yang lebih higienis'. Alam, Anda tahu, kadang perlu sedikit dorongan kreatif." Ia menunjuk ke mesin raksasa. "Dan ini adalah puncak karya saya. Mesin Ekstraktor Esensi Universal."
+
+"Esensi Universal?" tanya Baskoro.
+
+"Tepat!" seru Profesor Quibble, dan Baskoro bersumpah melihat daun telinga sang profesor bergetar sedikit. "Setelah bertahun-tahun menyempurnakan hibrida individual—Kucing-Camar untuk kejernihan permukaan, Tikus-Merak untuk kilau anti-debu, Lumba-Hamster untuk pembersihan sonik—saya menyadari itu tidak cukup. Saya butuh satu esensi yang mencakup semuanya. Satu sabun untuk membersihkan segalanya, secara fisik, metaforis, bahkan mungkin sedikit spiritual!"
+
+Ia menepuk mesin itu dengan bangga. "Mesin ini menggabungkan esensi terbaik dari semua ciptaan saya. Hasilnya adalah... yah, lihat saja sendiri." Ia menekan sebuah tombol. Mesin berderak lebih keras, dan dari sebuah cerat di bagian bawah, mulai mengalir cairan kental berwarna perak cair yang berkilauan seperti ribuan berlian kecil. Aromanya... sulit digambarkan. Seperti udara setelah badai petir di hutan pinus, dicampur dengan bau roti panggang segar dan sedikit ozon.
+
+"Esensi Sabun Universal!" proklamir Quibble. "Ini akan merevolusi kebersihan! Satu tetes bisa membersihkan stadion sepak bola! Satu botol bisa menjernihkan sungai yang tercemar! Efek sampingnya? Minimal! Mungkin hanya sedikit perasaan damai universal dan keinginan sementara untuk mengatur ulang koleksi kaus kaki berdasarkan warna."
+
+Namun, saat cairan perak itu terus mengalir, mesin mulai bergetar hebat. Lampu-lampu di panel kontrol berkedip-kedip liar. Suara dengkuran-modem berubah menjadi raungan digital yang menyakitkan telinga.
+
+"Oh, sedikit cegukan," kata Quibble, tampak sedikit gugup sekarang, mengetuk-ngetuk salah satu pengukur. "Keseimbangan antar-esensi mungkin sedikit... bersemangat."
+
+Cairan perak mulai bergolak dan mengeluarkan gelembung-gelembung besar yang pecah dengan suara 'plop' yang keras, melepaskan kepulan asap berwarna pelangi. Ruangan mulai terasa aneh. Baskoro merasa kulitnya sedikit gatal, seolah-olah ingin menumbuhkan pola bulu merak mini. Di sudut matanya, ia melihat Profesor Quibble tanpa sadar mulai mengepakkan tangannya seolah-olah sedang mencoba terbang rendah.
+
+"Profesor, hentikan mesinnya!" seru Baskoro. "Ini tidak stabil!"
+
+"Tidak bisa!" balas Quibble, panik. "Keseimbangannya sudah terlanjur miring! Jika saya hentikan sekarang, bisa terjadi... yah, saya tidak menghitung skenario itu, tapi pasti tidak higienis!"
+
+Mesin bergetar semakin hebat. Baskoro melihat salah satu pipa pelangi retak, mengeluarkan semburan jeli ungu yang berdenyut. Dalam kepanikan, mata Baskoro tertuju pada botol kecil Sabun Kupu-Bajing di sakunya. Efek ringan, disorientasi spasial... mungkin itu kuncinya?
+
+Dengan keberanian yang lahir dari keputusasaan seorang akuntan yang melihat potensi bencana neraca (biologis), Baskoro berlari ke mesin, membuka botol sabun, dan menuangkan isinya ke dalam corong input utama tempat berbagai esensi dicampur.
+
+Untuk sesaat, tidak terjadi apa-apa. Lalu, mesin mengeluarkan suara 'wuuush' yang lembut. Getarannya mereda. Cairan perak berhenti bergolak dan mulai mengalir dengan tenang, meskipun warnanya sekarang memiliki semburat kehijauan samar dari Sabun Kupu-Bajing. Suara raungan berubah kembali menjadi dengkuran-modem yang menenangkan.
+
+Profesor Quibble menatap Baskoro dengan mata terbelalak di balik kacamatanya. "Sabun Kupu-Bajing? Tentu saja! Esensi 'keringanan' dan 'pengumpulan fokus' menstabilkan volatilitas Lumba-Hamster dan euforia Tikus-Merak! Jenius! Kenapa tidak terpikir olehku?" Ia tampak benar-benar terkesan.
+
+Baskoro hanya bisa bersandar di mesin, terengah-engah, merasa lega sekaligus sangat bingung dengan apa yang baru saja ia lakukan. Ia baru saja menyelamatkan situasi menggunakan sabun cuci tangan edisi terbatas. Karirnya sebagai akuntan tidak pernah mempersiapkannya untuk hal ini.
+
+## Bab VI: Neraca Baru Kebersihan
+
+Setelah insiden di laboratorium, segalanya berubah—meskipun dengan cara yang sangat khas Kota Higienis. Profesor Quibble, setelah ditenangkan dengan secangkir teh kamomil dan janji bahwa formula Sabun Universalnya (yang sekarang sedikit beraroma pinus) akan dipelajari lebih lanjut (oleh komite etika kebersihan yang baru dibentuk), setuju untuk lebih transparan tentang "sumber inspirasi" produknya.
+
+Makhluk-makhluk hibrida itu tidak diperlihatkan ke publik, tetapi keberadaan mereka diakui secara samar sebagai "aset biologis berpemilik yang dikelola secara etis untuk tujuan penelitian saponifikasi". FloraFauna Sabun™ meluncurkan lini baru bernama "Sabun Esensi Seimbang", yang efek sampingnya jauh lebih ringan dan dapat diprediksi (misalnya, Sabun Bekicot-Elang hanya menyebabkan keinginan sesaat untuk melihat dunia dari tempat tinggi dan meninggalkan jejak lendir berkilauan yang sangat tipis).
+
+Baskoro Wibisono kembali ke pekerjaannya sebagai akuntan. Ia dipuji sebagai pahlawan lokal, meskipun detail tindakannya sengaja dibuat kabur dalam laporan resmi ("Tuan Wibisono memberikan masukan krusial mengenai keseimbangan formula pada saat yang genting"). Ia menerima penghargaan "Warga Higienis Teladan" berupa pasokan sabun FloraFauna™ seumur hidup (ia memilih varian paling membosankan: Sabun Ekstrak Lidah Buaya Biasa, Tanpa Hibrida).
+
+Namun, pengalaman itu mengubah Baskoro. Ia masih mencintai keteraturan angka, tetapi ia kini memiliki toleransi yang lebih tinggi terhadap sedikit kekacauan dalam hidup. Kadang-kadang, saat sedang menatap spreadsheet yang rumit, ia tanpa sadar akan menggosok ujung jarinya, setengah berharap melihat cahaya biru redup atau merasakan dorongan aneh untuk mengumpulkan kacang. Ia juga menjadi satu-satunya akuntan di firma itu yang selalu membawa sebotol kecil Sabun Kupu-Bajing di tas kerjanya, "untuk keadaan darurat kalibrasi gravitasi," jelasnya kepada rekan kerja yang bingung.
+
+Kota Higienis tetap terobsesi dengan kebersihan, mungkin bahkan lebih dari sebelumnya. Sabun FloraFauna™ tetap populer, kini dengan daya tarik tambahan berupa misteri yang sedikit terungkap. Orang-orang berbisik tentang efek samping ringan yang baru, menganggapnya sebagai lencana kehormatan kecil dalam pencarian mereka akan kemurnian absolut.
+
+Profesor Quibble terus bereksperimen di laboratoriumnya, kini dengan pengawasan lebih ketat. Proyek terbarunya dikabarkan melibatkan persilangan antara lumut kerak dan burung sekretaris, dengan tujuan menciptakan sabun yang tidak hanya membersihkan tetapi juga secara otomatis mengisi formulir dan mengatur jadwal. Hasilnya masih ditunggu.
+
+Dan di suatu tempat di kedalaman gedung dispenser sabun raksasa, di dalam tangki-tangki berpenerangan lembut, makhluk-makhluk hibrida itu terus menjalani kehidupan mereka yang aneh, esensi mereka diekstraksi dengan hati-hati untuk dunia yang mendambakan kebersihan sempurna, bahkan jika itu berarti sesekali merasakan keinginan mendadak untuk berkamuflase dengan wallpaper atau mengepakkan telinga seperti kolibri. Neraca kebersihan di Kota Higienis telah diseimbangkan kembali, meskipun dengan beberapa catatan kaki yang sangat, sangat aneh.
+
+---
+**Illustration:** "A meticulously clean accountant, Baskoro, wearing a slightly bewildered expression, stands inside a giant lime-green soap dispenser building. He's pouring glowing, pine-scented hand soap from a small bottle labeled 'Sabun Kupu-Bajing' into a complex, steaming machine made of chrome and rainbow-colored pipes. In the background, the eccentric Professor Quibble, with gravity-defying white hair, is flapping his arms slightly as if trying to fly, watching the accountant with wide-eyed amazement. Strange hybrid creatures like a Cat-Seagull and a Mouse-Peacock are visible in hazy diagrams on the wall."

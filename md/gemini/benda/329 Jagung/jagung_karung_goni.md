@@ -1,0 +1,42 @@
+# Algoritma Kebahagiaan Karung Goni
+
+## Prolog yang Sebenarnya Tidak Perlu Tapi Tetap Ditulis
+
+Di Desa Karang Jagung Goni—sebuah nama yang, terus terang, lebih terdengar seperti hasil lemparan dadu acak oleh panitia pemekaran kecamatan yang kelelahan daripada pilihan sadar—sedang terjadi sesuatu yang monumental. Atau setidaknya, sesuatu yang melibatkan banyak sekali jagung dan karung goni, yang bagi penduduk desa sudah cukup mendekati definisi 'monumental', mengingat dua komoditas itulah tulang punggung (dan kadang-kadang, penyebab sakit punggung) ekonomi lokal.
+
+Pusat kehebohan ini adalah sebuah gubuk reyot yang baru-baru ini dicat ulang dengan warna biru langit yang optimis, meskipun catnya sudah mulai mengelupas sebelum benar-benar kering. Di plang depannya tertulis, dengan huruf-huruf yang sedikit miring seolah malu-malu: "Pusat Riset Interdisipliner Pati Jagung dan Serat Goni untuk Kemaslahatan Umat Manusia (dan Sekitarnya)". Di bawahnya, dengan huruf lebih kecil, ditambahkan: "(Hasil Sementara Belum Bisa Dijamin)". Penanggung jawab pusat riset yang namanya lebih panjang dari rata-rata masa tanam jagung itu adalah Profesor Al Goritma.
+
+## Sudut Pandang yang Berbeda, Kebingungan yang Sama
+
+Profesor Al Goritma, seorang pria dengan kacamata setebal dasar botol soda dan antusiasme yang berbanding terbalik dengan tingkat keberhasilannya sejauh ini, percaya bahwa ia berada di ambang penemuan terbesar abad ini. "Lihat!" serunya kepada sekelompok penduduk desa yang berkumpul dengan ekspresi campuran antara penasaran dan ingin segera kembali ke ladang. Ia menunjuk sebuah karung goni yang menggembung aneh di atas meja laboratorium (yang sebenarnya adalah meja makan bekas). "Ini bukan sekadar karung goni berisi jagung pipil kualitas ekspor! Ini adalah prototipe Generator Kebahagiaan Afirmatif!"
+
+Karung goni itu memang tampak sedikit aneh. Selain menggembung, ia mengeluarkan dengungan rendah yang samar, mirip suara kulkas tua yang sedang mempertimbangkan untuk pensiun dini. Sesekali, pendar hijau redup tampak berdenyut dari sela-sela seratnya. "Dengan memanfaatkan resonansi kuantum antara struktur selulosa goni dan matriks amilopektin jagung," Profesor Al Goritma menjelaskan, nadanya seperti seseorang yang baru saja membaca kamus istilah ilmiah dan memutuskan untuk menggunakan semuanya sekaligus, "kita bisa menghasilkan gelombang harmonis yang secara langsung merangsang pusat kebahagiaan di otak! Tingkat kebahagiaan yang terukur mencapai 8.2 Skala Riang!"
+
+Penduduk desa saling pandang. Pak Sobirin, petani jagung paling senior, memberanikan diri bertanya, "Jadi... itu nanti bisa bikin harga jagung naik, Prof?"
+
+Profesor Al Goritma tampak sedikit bingung, seolah pertanyaan itu datang dari dimensi lain. "Harga jagung? Tentu saja tidak relevan! Ini tentang kebahagiaan universal!"
+
+Sementara itu, di sudut lain desa, Bambang "Goni" Prakoso, seorang wiraswasta lokal dengan naluri bisnis yang tajam seperti sendok mentega, melihat peluang berbeda. Ia tidak terlalu peduli dengan Skala Riang atau resonansi kuantum. Yang ia lihat adalah: Profesor aneh + jagung + karung goni = potensi keuntungan. Dengan gesit, ia mulai memproduksi massal gantungan kunci berupa miniatur karung goni yang diisi sebutir jagung pilihan. Ia memasarkannya sebagai "Jimat Keberuntungan Agro-Teknologi: Menarik Energi Positif Serat dan Pati!". Anehnya, benda itu laku keras, terutama di kalangan turis kota yang menganggapnya "unik dan otentik". Ini adalah umpan palsu yang sempurna; semua orang mengira kehebohan ini hanyalah akal-akalan Bambang dan Profesor eksentrik itu.
+
+Namun, tidak semua orang senang. Dewi Sekar Jagung, seorang aktivis lingkungan dengan semangat membara dan volume suara yang mampu menyaingi traktor, melihat proyek ini sebagai bentuk penindasan terhadap jagung. "Bebaskan jagung!" teriaknya dalam unjuk rasa tunggal di depan gubuk Profesor Al Goritma, membawa spanduk dari pelepah pisang bertuliskan "Karung Goni adalah Penjara Pati!". "Jagung berhak tumbuh bebas, merasakan sinar matahari, bukan dikurung dalam karung gelap dan dipaksa beresonansi kuantum! Ini pelanggaran hak asasi tanaman!"
+
+Profesor Al Goritma mencoba menjelaskan bahwa jagung yang digunakan sudah dipipil dan secara teknis tidak lagi "tumbuh", tapi argumennya tenggelam dalam pekikan Dewi tentang "genosida butir jagung".
+
+## Ketika Kebenaran Lebih Aneh dari Fiksi (atau Kebohongan)
+
+Hari-hari berlalu dengan ritme yang aneh di Desa Karang Jagung Goni. Generator Kebahagiaan terus berdengung dan berpendar samar, jimat Bambang "Goni" semakin populer (ia bahkan meluncurkan varian "Glow in the Dark"), dan Dewi Sekar Jagung mulai mengorganisir "Malam Renungan untuk Jagung yang Tertindas". Keganjilan mulai muncul. Beberapa penduduk melaporkan bahwa setelah berdiri terlalu lama di dekat gubuk Profesor, mereka merasa sangat ingin makan popcorn rasa keju, padahal sebelumnya tidak suka. Yang lain mengklaim karung goni di rumah mereka mulai mengeluarkan suara desisan aneh saat hujan.
+
+Klimaks terjadi saat kunjungan mendadak dari delegasi berkemeja rapi dengan logo perusahaan minuman soda multinasional di saku mereka. Mereka tidak terlihat tertarik pada kebahagiaan universal atau jimat keberuntungan. Mereka mencari Profesor Al Goritma untuk menanyakan "perkembangan proyek pemanfaatan limbah sirup jagung fruktosa tinggi".
+
+Dan saat itulah tabir tersingkap, mengubah seluruh pemahaman tentang Proyek Jagung Goni. Ternyata, Profesor Al Goritma bukanlah seorang profesor sungguhan. Nama aslinya adalah Agus Gurnito, seorang mantan pustakawan yang sangat berdedikasi namun sedikit linglung. Ia menemukan sebuah buku resep kuno berjudul "Pengawetan Optimal Jagung dalam Wadah Goni" dan salah menginterpretasikannya sebagai manual teknologi futuristik. Dengungan dan pendar hijau itu? Hanya reaksi kimia sederhana antara jagung yang mulai memfermentasi dan kelembaban dalam serat goni, ditambah sedikit jamur *Aspergillus flavus* yang kebetulan tumbuh subur.
+
+Perusahaan minuman soda itu? Mereka hanya mencari cara termurah dan paling tidak mencolok untuk membuang kelebihan produksi sirup jagung mereka. Menyalurkannya sebagai "dana riset" untuk proyek absurd di desa terpencil tampak seperti solusi brilian di atas kertas, terutama karena Agus alias Profesor Al Goritma setuju menggunakan karung goni sebagai "media penyerap super" (yang sebenarnya tidak menyerap apa-apa selain harapan palsu). Skala Riang? Itu hanya angka yang ia lihat di label kaleng cat yang digunakannya untuk mengecat gubuk.
+
+## Epilog yang Sama Tidak Perlunya dengan Prolog
+
+Kebenaran, seperti sering terjadi, ternyata jauh lebih membosankan dan sedikit menyedihkan daripada fantasi absurd yang dibangun. Perusahaan soda menarik dana mereka dengan diam-diam. Agus Gurnito kembali ke kota, mungkin untuk mencoba memahami resep acar lobak kali ini. Bambang "Goni" dengan cepat mengubah lini bisnisnya menjadi "Terapi Aroma Karung Goni Bekas Resonansi Jagung". Entah bagaimana, itu juga laku.
+
+Dewi Sekar Jagung mendeklarasikan kemenangan mutlak atas "kekuatan korporasi penindas jagung", meskipun sebagian besar penduduk desa masih tidak yakin siapa melawan siapa. Desa Karang Jagung Goni kembali tenang, menyisakan tumpukan karung goni yang tidak terpakai dan kenangan samar tentang masa ketika desa mereka hampir menjadi pusat kebahagiaan universal, atau setidaknya pusat pembuangan limbah sirup jagung. Beberapa karung goni itu kini menghiasi pagar rumah, memberikan sentuhan surealis pada lanskap pedesaan yang damai. Dan mungkin, hanya mungkin, jika Anda mendengarkan baik-baik di malam hari, Anda masih bisa mendengar dengungan samar dari karung goni yang terlupakan, atau mungkin itu hanya suara kulkas Pak Sobirin yang akhirnya benar-benar pensiun.
+
+---
+**Illustration:** "A whimsical, slightly chaotic scene in a rural village. In the center, a man resembling a flustered librarian (Profesor Al Goritma) wearing thick glasses proudly presents a lumpy burlap sack filled with corn, which glows faintly green and emits comical 'buzz' lines. Around him, confused villagers stare. To the side, another man (Bambang 'Goni') enthusiastically sells tiny burlap sack keychains. In the background, a woman (Dewi Sekar Jagung) holds a banana leaf banner reading 'GONI JAHAT!' with fierce determination. The overall style is cartoonish and absurd, capturing the essence of misguided enthusiasm and rural bewilderment."

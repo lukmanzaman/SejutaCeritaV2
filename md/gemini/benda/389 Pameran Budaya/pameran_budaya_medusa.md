@@ -1,0 +1,44 @@
+# Kepala Ular Karet dan Kepanikan Parsial
+
+## Sebuah Perhelatan Budaya (dan Alasan Lainnya)
+
+Pameran Budaya Nusantara Kontemporer ke-7, sebuah nama yang panjangnya nyaris menyaingi antrean masuknya sendiri, diadakan di gedung serbaguna yang biasanya lebih akrab dengan acara pernikahan massal atau bazar sembako murah. Bagi Budi Santoso, seorang pria yang mengukur kebahagiaan dalam satuan kafein dan suhu ruangan yang nyaman, daya tarik utama acara ini bukanlah tarian daerah yang ditampilkan dengan antusiasme berlebihan atau kerajinan tangan yang harganya membuat dompet menjerit pilu. Bukan. Daya tariknya adalah voucher kopi gratis dari sponsor utama dan janji pendingin ruangan yang berfungsi—dua hal langka di kotanya yang lebih dikenal karena kemacetan abadi daripada apresiasi seni.
+
+Dengan tekad sekuat baja (atau setidaknya sekuat keinginan untuk tidak berkeringat lagi), Budi menyerahkan tiketnya—yang didapat dari rekan kerja yang tiba-tiba sakit perut setelah melihat brosur pameran—dan melangkah masuk. Udara dingin yang menyambutnya hampir membuatnya menitikkan air mata haru. Tujuan pertama: stan kopi. Namun, seperti biasa dalam narasi kehidupan Budi yang sering kali terasa ditulis oleh komite yang mabuk, jalan menuju kafein gratis tidak pernah lurus. Papan petunjuk arah tampak dirancang oleh seseorang yang percaya bahwa kebingungan adalah bentuk seni tersendiri. Setelah salah belok tiga kali dan nyaris bergabung dengan kelompok senam lansia, Budi mendapati dirinya di lorong remang-remang bertuliskan: "Zona Interaktif: Gema Mitos dalam Jiwa Modern". Terdengar sangat tidak menjanjikan kopi.
+
+## Pertemuan dengan Kengerian (Versi Anggaran Terbatas)
+
+Di ujung lorong, sebuah ruangan terbuka menyajikan pemandangan yang membuat Budi mengerutkan kening lebih dalam daripada saat ia mencoba memahami laporan keuangan kuartalan. Ruangan itu gelap, hanya diterangi beberapa lampu sorot yang berkedip-kedip dengan ritme yang mengganggu. Di beberapa sudut, berdiri patung-patung setengah jadi yang aneh. Beberapa tampak seperti orang yang membeku saat mencoba menggaruk punggung, yang lain seperti manekin toko pakaian yang menyerah pada kehidupan. Aura surealis ini diperkuat oleh sosok di tengah ruangan.
+
+Seorang wanita mengenakan sesuatu yang samar-samar menyerupai kostum Medusa—jika Medusa adalah penggemar berat selang taman hijau dan karet busa murah—berdiri canggung. "Ular-ular" di kepalanya terkulai lemas, beberapa bahkan sudah terlepas dan tergeletak di lantai seperti korban pertempuran antar reptil mainan. Wanita itu, yang tampaknya lebih fokus memperbaiki hiasan kepalanya daripada menebar teror mitologis, sesekali mencoba memasang ekspresi garang yang lebih mirip orang sakit gigi.
+
+"Selamat datang di pengalaman imersif Medusa!" Suara melengking ceria memecah keheningan canggung. Ibu Ratna Wiguna, sang kurator pameran yang antusiasmenya berbanding terbalik dengan kepraktisan idenya, muncul dari balik patung pria membeku dengan pose sedang bersin. "Di sini," lanjutnya sambil menunjuk ke arah wanita berkostum, "Anda bisa merasakan langsung tatapan mematikan Sang Gorgon! Tentu saja, disimulasikan dengan aman menggunakan teknologi kedip LED inovatif dari sponsor kami, Pabrik Bohlam 'Terang Benderang Seadanya'."
+
+Budi hanya bisa menatap kosong. Teknologi LED kedip murah. Pengalaman imersif. Selang taman. Kombinasi ini terasa seperti resep bencana, atau setidaknya sakit kepala.
+
+## Benih-Benih Kepanikan yang Tidak Perlu
+
+Beberapa pengunjung lain, yang mungkin sama tersesatnya dengan Budi, mulai berkerumun. Seorang anak kecil, setelah menatap kostum Medusa selama lima detik, langsung menangis histeris. "Mungkin efeknya terlalu realistis," gumam Ibu Ratna bangga, mengabaikan fakta bahwa kostum itu lebih mirip dekorasi Halloween yang gagal. Sang ibu, jelas tidak terkesan, menarik anaknya pergi sambil mengomel tentang trauma masa kecil dan pentingnya filter konten.
+
+Sementara Ibu Ratna sibuk menjelaskan filosofi di balik "ular selang taman sebagai metafora kompleksitas feminin", Budi memperhatikan sesuatu yang aneh. Di sudut ruangan yang tadi ia yakini kosong, kini berdiri dua patung baru. Satu tampak seperti wanita yang membeku saat mencoba membuka stoples selai yang membandel, satu lagi seperti pria yang terkejut oleh tagihan listriknya. "Mungkin bagian dari pertunjukan," pikir Budi, lebih tertarik pada kemungkinan menemukan jalan keluar menuju stan kopi. Ini pasti semacam efek panggung otomatis, pikirnya, sambil mengabaikan detail kecil bahwa patung-patung itu tampak mengenakan pakaian kantor modern.
+
+Namun, imajinasi pengunjung lain mulai liar. Bisik-bisik menyebar lebih cepat dari diskon toko online. "Kau lihat itu? Patungnya bertambah!" "Jangan tatap matanya langsung! Katanya bisa bikin kuota internet habis!" "Saya dengar ini Medusa asli yang diawetkan!" Logika tampaknya telah mengambil cuti panjang dari gedung pameran ini.
+
+Kepanikan level rendah mulai terasa. Seseorang menyenggol Pak Hardjono, petugas keamanan yang sedang asyik mengisi teka-teki silang di sudut dekat pintu keluar darurat (yang terkunci). "Pak, itu... itu Medusa!" seru seorang wanita panik. Pak Hardjono mengangkat sebelah alisnya, melirik sekilas ke arah Sandra "Medusa" Jelita yang kini sedang berusaha menempelkan kembali ular selang taman dengan selotip, lalu kembali ke teka-teki silangnya. "Tujuh huruf mendatar, 'makhluk mitos Yunani penyebab orang jadi kaku'," gumamnya. "Ah, pasti 'BIROKRAT'."
+
+## Gelap, Jatuh, dan Manekin yang Salah Alamat
+
+Tepat ketika tingkat absurditas mencapai puncaknya, terjadi sesuatu yang bahkan lebih absurd. Dengan suara *pletak* yang menyedihkan, lampu sorot utama padam, diikuti oleh lampu-lampu LED kedip murah lainnya. Ruangan menjadi gelap gulita. Kepanikan yang tadinya hanya bisik-bisik kini berubah menjadi jeritan tertahan dan suara orang-orang saling bertabrakan. Terdengar bunyi *gedebuk* keras, diikuti seruan, "Aduh! Ularku!"
+
+Beberapa detik kemudian, lampu darurat—yang ternyata hanya satu bohlam 5 watt di atas pintu keluar darurat yang terkunci—menyala remang-remang. Pemandangan yang tersaji sungguh... unik. Sandra "Medusa" Jelita terjerat di tengah ruangan oleh kostumnya sendiri, tampak seperti gurita karet yang kalah berkelahi. Di sekelilingnya, lebih banyak lagi patung aneh bermunculan. Dan yang paling membingungkan, salah satu patung itu adalah replika sempurna Pak Hardjono, lengkap dengan pose mengisi teka-teki silang.
+
+Butuh waktu beberapa menit (dan bantuan petugas kebersihan yang kebetulan lewat membawa pel) untuk mengurai kekacauan. Ternyata, "patung-patung" misterius itu adalah properti dari pameran sebelah: "Instalasi Seni: Manekin dan Keseharian yang Terlupakan". Seorang petugas kebersihan baru, yang hanya diberi instruksi samar oleh Ibu Ratna melalui memo yang ditulis di belakang brosur diskon pijat refleksi ("Taruh 'benda-benda kaku' di zona mitos"), dengan patuh memindahkan manekin-manekin itu ke ruangan Medusa setiap kali ia merasa ada ruang kosong. Lampu padam karena instalasi LED murah Ibu Ratna tidak kuat menanggung beban listrik bersamaan dengan mesin pembuat kabut (yang juga idenya). Suara jatuh adalah Sandra yang tersandung ularnya sendiri dalam gelap.
+
+Dan patung Pak Hardjono? Itu memang bagian dari instalasi manekin. Pak Hardjono yang asli ditemukan tertidur pulas di pos jaganya di lobi utama, teka-teki silangnya sudah selesai dengan sempurna. Kunci jawaban 'makhluk mitos Yunani penyebab orang jadi kaku' ternyata adalah 'DEADLINE'.
+
+Ibu Ratna, dengan kemampuan luar biasa untuk memutarbalikkan fakta, segera mendeklarasikan insiden itu sebagai "puncak pengalaman performatif yang spontan dan tak terduga, mengeksplorasi kerapuhan batas antara mitos dan realitas... serta pentingnya memeriksa kapasitas sekring." Sandra, setelah dibebaskan dari jeratan selang taman, langsung menuntut pembayaran uang lembur dan kompensasi bahaya kerja.
+
+Budi? Ia akhirnya berhasil menemukan stan kopi. Kopinya memang gratis, tapi rasanya agak aneh, seperti campuran air bekas pel dan sedikit aroma karet busa. Sambil menyeruput minuman meragukan itu, ia merenung. Mungkin dunia seni kontemporer memang serumit dan seaneh ini. Atau mungkin, hanya saja orang-orang butuh lebih banyak tidur. Dan kopi yang lebih enak. Ia bersumpah, mulai hari ini, ia akan selalu curiga setiap kali melihat selang taman.
+
+---
+**Illustration:** "A dimly lit, chaotic museum exhibit room. In the center, a woman in a hilariously bad Medusa costume made of green garden hoses and foam rubber is tangled in her own snakes. Around her are scattered several oddly posed office mannequins, one looking exactly like a bored security guard doing a crossword puzzle. A single, weak emergency light bulb hangs overhead. A man in the corner (Budi) looks utterly confused while finally holding a steaming paper cup."

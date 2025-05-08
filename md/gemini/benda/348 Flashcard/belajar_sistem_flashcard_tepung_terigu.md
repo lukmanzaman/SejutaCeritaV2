@@ -1,0 +1,44 @@
+# Penggilingan Kognitif Gandum
+
+## Ambisi Tepung Budi
+
+Budi Pranoto bukanlah tipe pria yang Anda harapkan memiliki ambisi besar. Dia lebih mirip tipe pria yang ambisi terbesarnya adalah berhasil memasang pelindung layar ponsel tanpa gelembung udara, sebuah prestasi yang, harus diakui, belum pernah ia capai. Namun, di balik penampilan luarnya yang biasa-biasa saja—sedikit membungkuk, kacamata yang selalu melorot, dan aura kebingungan permanen—bersemayam sebuah hasrat yang membara: menguasai dunia tepung terigu. Bukan dalam arti mengendalikan pasokan global atau memonopoli pasar roti, melainkan dalam arti mengetahui, secara intim dan mendalam, setiap jenis tepung terigu yang pernah digiling oleh peradaban manusia, atau setidaknya yang tersedia di radius lima belas kilometer dari tempat tinggalnya.
+
+Untuk mencapai tujuan mulia ini, Budi tidak mengandalkan metode belajar konvensional seperti membaca buku resep atau, Tuhan melarang, benar-benar mencoba membuat kue. Tidak, Budi adalah seorang penganut efisiensi abad ke-21. Dia berinvestasi—kata yang ia gunakan dengan bangga, seolah baru saja membeli saham di perusahaan teknologi yang menjanjikan—pada sistem pembelajaran terbaru: "Neuro-Flour 5000". Sistem ini, yang terdiri dari setumpuk kartu berwarna aneh dan sebuah aplikasi ponsel yang lebih rumit dari panel kontrol pesawat ruang angkasa, diciptakan oleh seorang guru produktivitas semi-terkenal bernama Profesor Montgomery Wibawa. Profesor Wibawa dikenal karena kemampuannya mengubah tugas paling sepele menjadi tantangan mental yang melelahkan, semua atas nama "optimalisasi kognitif".
+
+## Kartu-Kartu Kebingungan
+
+Sistem Neuro-Flour 5000 bekerja berdasarkan prinsip repetisi spasial yang dimodifikasi, atau setidaknya itulah yang tertulis di bab pembuka manual setebal bantal sofa. Dalam praktiknya, ini berarti Budi harus menatap kartu-kartu tersebut pada interval waktu yang ditentukan secara algoritmis oleh aplikasi, sambil melakukan serangkaian tugas pendamping yang tampaknya tidak relevan.
+
+Misalnya, untuk menghafal karakteristik Tepung Terigu Protein Rendah "Angsa Emas", Budi harus menatap kartu berwarna *beige* pucat selama 7,3 detik, lalu segera membayangkan aroma roti tawar yang baru dipanggang sambil menahan napas, dan terakhir, menggumamkan kata "renyah" sebanyak tiga kali dengan aksen Skandinavia (aplikasi menyediakan contoh audio, yang anehnya terdengar seperti seseorang mencoba meniru koki Swedia dari acara anak-anak). Jika berhasil, kartu itu akan "naik level" dan muncul lagi tiga hari kemudian. Jika gagal—dan aplikasi memiliki sensor mikrofon dan giroskop untuk mendeteksi kepatuhan—kartu akan "turun level" dan Budi harus mengulanginya satu jam lagi, kali ini sambil melompat dengan satu kaki.
+
+Terdapat 372 kartu dalam set standar Neuro-Flour 5000 edisi "Penggilingan Lokal", masing-masing mewakili jenis tepung yang berbeda, mulai dari yang umum seperti "Segitiga Biru" hingga yang obskur seperti "Cap Badak Ngantuk" (konon hanya diproduksi saat gerhana bulan parsial). Budi, dengan tekad seorang martir yang menghadapi singa lapar, memulai perjalanannya.
+
+## Resonansi Roti yang Aneh
+
+Minggu pertama berjalan… yah, berjalan. Budi berhasil menghafal sekitar dua belas jenis tepung, meskipun ia mulai curiga bahwa aplikasi lebih sering menghukumnya daripada memberinya hadiah. Namun, masalah sebenarnya dimulai ketika ia sampai pada kartu nomor 113: Tepung Terigu Serbaguna "Cap Kupu-Kupu Malam". Kartu ini berwarna ungu gelap yang aneh dan instruksinya melibatkan menatapnya selama tepat 11 detik sambil memikirkan tekstur adonan *choux pastry* yang sempurna dan bersenandung nada rendah C#.
+
+Setiap kali Budi mencoba menghafal kartu ini dan (tak terhindarkan) gagal, sesuatu yang ganjil terjadi. Bukan hanya aplikasi yang mengeluarkan suara dengungan kecewa yang berkepanjangan, tetapi Budi sendiri mulai merasakan sensasi aneh. Pertama, ia melihat pola geometris samar di dinding kamarnya, seperti wallpaper tak terlihat yang hanya muncul selama beberapa detik. Kemudian, tanaman hiasnya (yang biasanya tampak pasrah pada nasib) mulai terlihat sedikit lebih tegak dari biasanya. Puncaknya adalah ketika tetangganya, Ibu Rumi, seorang wanita yang komunikasi utamanya adalah melalui ketukan keras di dinding, mulai menggedor dengan ritme yang tidak biasa, seolah-olah sedang mengirim pesan Morse tentang resep bolu kukus.
+
+Budi, yang logikanya biasanya sekaku papan setrika, mulai merasa terganggu. Mungkinkah Neuro-Flour 5000, dalam upayanya mengoptimalkan kognisinya, secara tidak sengaja membuka semacam portal ke dimensi roti alternatif? Atau mungkin dia hanya kurang tidur dan terlalu banyak menghirup uap dari ketel airnya?
+
+## Investigasi Tepung Terigu
+
+Upayanya mencari jawaban sama membingungkannya dengan sistem flashcard itu sendiri. Profesor Wibawa, ketika dihubungi melalui fitur *chat* premium aplikasi (biaya per karakter berlaku), hanya menjawab dengan kutipan filosofis tentang "sifat fana ingatan dan elastisitas persepsi", yang sama sekali tidak membantu. Manual Neuro-Flour 5000 lebih banyak membahas sejarah penggilingan gandum di Mesopotamia daripada troubleshooting efek samping melihat pola aneh di dinding.
+
+Putus asa, Budi memutuskan untuk melakukan sesuatu yang radikal: mencari tepung "Cap Kupu-Kupu Malam" di dunia nyata. Ini ternyata lebih sulit dari yang dibayangkan. Supermarket besar tidak pernah mendengarnya. Toko bahan kue lokal menatapnya seolah dia baru saja meminta uranium tingkat senjata. Akhirnya, setelah mengikuti serangkaian petunjuk samar dari forum online pecinta roti (sebuah tempat yang jauh lebih aneh dari yang Budi bayangkan), ia menemukannya di sebuah toko kelontong sempit di gang belakang pasar tradisional, terjepit di antara acar lobak dan obat nyamuk bakar.
+
+Kemasan tepung itu sendiri tampak biasa saja, kecuali gambar kupu-kupu malam yang terlihat mencurigakan dan terlalu detail. Namun, saat Budi membaliknya, matanya menangkap sesuatu yang hampir terlewatkan: sebaris teks kecil di bagian paling bawah, dicetak dengan huruf yang begitu mungil sehingga ia harus menggunakan fitur *zoom* di ponselnya untuk membacanya.
+
+Bunyinya: *"Peringatan: Produk ini mengandung jejak partikel gandum kuantum-resonansi minor (tidak berbahaya). Hindari pemikiran terkonsentrasi berulang pada produk ini saat menggunakan perangkat optimalisasi kognitif berbasis repetisi spasial. Efek samping potensial meliputi: distorsi visual ringan, peningkatan sementara pada kesadaran tanaman, dan komunikasi dinding non-standar dari tetangga."*
+
+## Gandum Kuantum dan Kesimpulan yang Tidak Memuaskan
+
+Budi tertegun. Jadi, bukan sistem flashcardnya yang gila (meskipun itu tetap gila). Bukan juga otaknya yang korsleting. Itu adalah tepungnya. Tepung Terigu Serbaguna "Cap Kupu-Kupu Malam", tampaknya, adalah hasil dari eksperimen penggilingan yang terlalu ambisius di sebuah pabrik kecil yang dijalankan oleh seseorang yang mungkin seharusnya tetap fokus pada pembuatan mi instan. Partikel "kuantum-resonansi" itu, ketika "dipikirkan" dengan intensitas yang dihasilkan oleh Neuro-Flour 5000, menciptakan semacam gangguan realitas lokal berskala mikro.
+
+Solusinya, setelah penyebabnya diketahui, ternyata sangat sederhana dan antiklimaks. Budi mengambil kartu ungu nomor 113, menyobeknya dengan hati-hati, dan menggantinya dengan kartu kosong yang ia tulisi sendiri: "Tepung Ini Sebaiknya Dibiarkan Saja."
+
+Anehnya, itu berhasil. Pola di dinding menghilang. Tanaman hiasnya kembali ke kondisi lesu yang biasa. Ibu Rumi kembali menggedor dinding dengan pola standar "kecilkan volume TV-mu". Budi melanjutkan perjalanannya menghafal 371 jenis tepung lainnya, kini dengan sedikit rasa gentar setiap kali melewati bagian tepung di toko. Dia mungkin tidak akan pernah menjadi master tepung terigu seperti yang ia impikan, tetapi setidaknya ia tahu tepung mana yang harus dihindari jika Anda kebetulan memiliki sistem flashcard yang terlalu pintar dan tetangga yang sensitif terhadap gangguan kuantum. Profesor Wibawa, ketika diberitahu tentang penemuan ini, hanya mengirim balasan singkat: "Fascinating! Iterasi 6.0 akan menyertakan disclaimer."
+
+---
+**Illustration:** "A slightly overwhelmed man wearing glasses that are sliding down his nose, sitting at a desk covered in bizarrely colored flashcards. He's staring intently at a purple flashcard while holding his breath and trying to hum. In the background, faint geometric patterns flicker on the wall, a potted plant looks unusually alert, and a comical speech bubble shaped like a rhythmic banging sound comes from the adjacent wall. The overall style should be quirky and slightly surreal cartoon."

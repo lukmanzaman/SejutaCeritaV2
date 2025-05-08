@@ -1,0 +1,44 @@
+# Saluran Air Menuju Kegilaan Birokrasi
+
+## Sang Pembawa Berkah Cair dan Gelar Berlapis
+
+Bapak Drs. Ing. H. Bambang 'Bam' Sukirman, M.Sc., Ph.D. (cand.) bukanlah orang sembarangan. Gelar-gelar yang berjejer di belakang namanya, yang membutuhkan kartu nama ukuran A5 untuk menampungnya, adalah bukti nyata. Beliau adalah Kepala Dinas Sumber Daya Air dan Pengairan Ultra-Modern Provinsi Antah Berantah, sebuah jabatan yang terdengar sangat penting, meskipun tak seorang pun, termasuk mungkin Bapak Bambang sendiri, yang benar-benar yakin apa arti "Ultra-Modern" dalam konteks pengairan. Hari ini, beliau, dengan setelan safari kremnya yang sedikit terlalu ketat di bagian perut dan kacamata hitam yang bertengger gagah meski matahari malu-malu di balik awan, akan meresmikan Proyek Irigasi Superlatif Omega-Plus di Desa Suka Mundur. Saya, Dimas, ajudan setianya (baca: pembawa tas, pengingat jadwal, dan kadang-kadang tameng hidup dari pertanyaan wartawan yang terlalu kritis), menyertainya dengan perasaan campur aduk antara bangga dan cemas.
+
+Desa Suka Mundur, sejujurnya, adalah tempat yang namanya lebih terdengar seperti diagnosa daripada destinasi. Terletak di lekukan lembah yang bahkan GPS menyerah untuk memetakannya dengan akurat, desa ini terkenal karena dua hal: singkongnya yang konon bisa menyembuhkan kerinduan (klaim yang belum terverifikasi secara ilmiah, tapi laris di toko oleh-oleh) dan sistem irigasinya yang sebelumnya lebih mirip serangkaian kubangan lumpur yang dihubungkan oleh harapan dan doa. Proyek baru ini, dengan pipa-pipa beton mengkilap dan pintu air otomatis yang berdengung misterius, menjanjikan revolusi hijau. Atau setidaknya, revolusi warna apa pun yang muncul ketika air bertemu tanah.
+
+## Desas-desus Hidro-Geometris dan Bebek Berjalan Terbalik
+
+Namun, seperti halnya proyek pemerintah yang ambisius (atau sekadar proyek pemerintah pada umumnya), rumor mulai beredar lebih cepat daripada air di saluran baru itu sendiri. Ada yang bilang air dari irigasi Omega-Plus ini membuat tanaman padi tumbuh membentuk pola fraktal yang membingungkan lebah. Yang lain bersumpah mendengar saluran itu mendesiskan lagu dangdut koplo versi instrumental saat bulan purnama. Tentu saja, Bapak Bambang, dalam pidato sambutannya yang berdurasi 45 menit (padahal drafnya hanya 15 menit, sisanya improvisasi tentang teori chaos dan pentingnya sarapan seimbang), menepis semua itu sebagai "folklor lokal yang tidak relevan secara empiris".
+
+Peresmian ditandai dengan penekanan tombol merah besar yang entah kenapa selalu ada di setiap acara peresmian, seolah-olah mengalirkan air irigasi sama kompleksnya dengan meluncurkan roket antarplanet. Air pun mengalir deras, bening, dan tampak… normal. Sangat normal, malah. Mungkin sedikit terlalu normal, hingga membosankan. Tapi kemudian, keanehan mulai muncul seperti jamur di musim hujan (atau seperti politisi menjelang pemilu). Sekawanan bebek yang dengan antusias menceburkan diri ke saluran untuk minum, setelah keluar, mulai berjalan mundur serempak menuju kandang mereka.
+
+"Ah, itu," kata Pak Kades, seorang pria gempal dengan kumis melintang yang tampak permanen terkejut, sambil terkekeh gugup. "Itu… eh… ciri khas bebek Suka Mundur, Pak. Mereka suka bernostalgia."
+
+Bapak Bambang mengangguk-angguk paham, atau setidaknya berpura-pura paham. "Tentu saja! Fenomena retro-ambulasi aviary! Ini pasti berkaitan dengan resonansi hidro-kinetik partikel sub-atomik dalam air Omega-Plus yang berinteraksi dengan medan geomagnetik lokal. Saya pernah membaca studinya di jurnal… eh… *Hydro-Quackery Today*," jelasnya dengan penuh percaya diri, sambil mengetik catatan penting di tabletnya yang layarnya retak di sudut. Saya hanya bisa manggut-manggut, mencoba mengingat apakah *Hydro-Quackery Today* itu nama jurnal ilmiah atau merek sabun cair.
+
+## Memo Rahasia di Balik Ambisi Doktoral
+
+Kecurigaan saya mulai tumbuh lebih subur daripada padi berpola fraktal yang dirumorkan. Saat Bapak Bambang sedang asyik menjelaskan kepada seorang ibu-ibu mengapa ayamnya tiba-tiba berkokok dengan aksen Prancis (jawabannya melibatkan "interferensi gelombang longitudinal dan nostalgia kolonialisme", tentu saja), saya tak sengaja melihat secarik kertas terlipat menyembul dari saku samping tas beliau yang biasanya hanya berisi permen pelega tenggorokan dan salinan tesis S2-nya yang sudah menguning. Didorong oleh rasa ingin tahu yang tidak profesional (dan sedikit kebosanan), saya mengambilnya.
+
+Judulnya: **"PROYEK OMEGA-PLUS: Aplikasi Praktis Aliran Air Termodulasi Sonik untuk Induksi Zona Waktu Disosiatif Lokal Skala Mikro - CATATAN DRAFT DISERTASI BAB IV"**.
+
+Jantung saya berdegup lebih kencang daripada pompa air di gardu induk. Tulisan di bawahnya lebih mengejutkan lagi. Proyek irigasi ini, mahakarya teknik sipil yang dipuja-puji, ternyata hanyalah kedok. Tujuan sebenarnya? Menciptakan semacam gelembung waktu lokal yang berjalan sedikit lebih lambat, atau bahkan mundur, menggunakan vibrasi frekuensi rendah yang dialirkan melalui air. Dan motifnya? Bukan untuk kemajuan pertanian Desa Suka Mundur, melainkan agar Bapak Drs. Ing. H. Bambang 'Bam' Sukirman, M.Sc., Ph.D. (cand.) akhirnya punya cukup waktu untuk menyelesaikan disertasi Ph.D.-nya yang sudah molor hampir dua dekade karena kesibukannya meresmikan proyek-proyek lain. Rumor aneh, bebek berjalan mundur, ayam beraksen Prancis – itu semua adalah efek samping yang "diharapkan namun tidak sepenuhnya terduga", begitu tertulis di memo itu.
+
+Tiba-tiba, semua pidato panjangnya tentang "efisiensi temporal dalam agrikultur" dan "optimalisasi alokasi momentum kronologis" terdengar jauh lebih mengerikan. Narasi yang saya pegang selama ini – tentang pejabat berdedikasi membawa kemajuan – hancur berkeping-keping, digantikan gambaran seorang akademisi putus asa yang rela membengkokkan ruang-waktu demi sebuah gelar tambahan. Dan saya? Saya adalah ajudan seorang ilmuwan gila yang menyamarkan laboratorium waktunya sebagai saluran irigasi.
+
+## Klimaks Mundur Massal
+
+Puncak acara adalah pelepasan bibit ikan secara simbolis ke saluran utama. Bapak Bambang, dengan senyum lebar yang kini tampak agak menyeramkan, mengangkat ember berisi ikan mas kecil. Tapi saat beliau hendak menuangkannya, sesuatu yang aneh terjadi. Gerakannya melambat, lalu tersendat, lalu… mundur. Beliau menarik kembali ember itu, ikan-ikan melompat kembali ke dalamnya seolah ditarik magnet tak terlihat. Lalu, beliau mengucapkan kata sambutan terakhirnya… secara terbalik. ".itasergotni nakgnitamenepeknem uti nagned ,airajagirk lamitpo nad…"
+
+Kekacauan pun pecah. Orang-orang di sekitar saluran mulai merasakan dorongan aneh. Seorang wartawan mulai membacakan pertanyaannya dari kata terakhir. Anak-anak yang tadinya berlarian riang kini berlari mundur sambil tertawa terbahak-bahak. Para petani mencoba mencangkul dengan gerakan terbalik, hanya menghasilkan lubang yang kembali tertutup. Bahkan angin sepoi-sepoi terasa bertiup ke arah yang salah.
+
+Di tengah hiruk-pikuk itu, Bapak Bambang tampak tenang, bahkan sedikit puas. Beliau berjalan mundur beberapa langkah, "Hanya kalibrasi," gumamnya, sambil terus mencatat di tabletnya. "Fluktuasi temporal dalam batas toleransi… sebagian besar."
+
+## Epilog yang Sedikit Miring
+
+Bapak Bambang mendeklarasikan proyek "sukses parsial dengan beberapa anomali minor yang menarik" dan segera pamit dengan mobil dinasnya (yang sempat berjalan mundur beberapa meter sebelum sopirnya berhasil mengendalikan efek zona waktu). Beliau meninggalkan Desa Suka Mundur dalam keadaan… unik. Sebuah tempat di mana setiap Selasa ketiga, semua jam dinding berputar ke kiri selama lima menit, dan memesan kopi berarti Anda akan mendapatkan cangkir kosong lalu perlahan terisi dari udara tipis.
+
+Saya ditinggalkan di sini, di kantor desa yang sekarang dihiasi kalender yang halamannya kadang-kadang membalik sendiri. Tugas saya adalah menulis laporan resmi tentang peresmian ini. Sebuah tugas yang sulit ketika jari-jari saya terus-menerus mencoba mengetik "nalasajrep naropal" alih-alih "laporan perjalanan". Nasib disertasi Bapak Bambang? Entahlah. Mungkin beliau berhasil menyelesaikannya, atau mungkin beliau kini terjebak dalam putaran waktu, selamanya merevisi Bab III sambil berjalan mundur. Satu hal yang pasti, irigasi di Desa Suka Mundur kini benar-benar "Ultra-Modern", dengan cara yang tidak pernah dibayangkan siapa pun.
+
+---
+**Illustration:** "A chaotic village scene by a gleaming concrete irrigation canal. A portly official in an ill-fitting safari suit (Bambang) is gleefully taking notes on a cracked tablet while walking backwards. Around him, villagers and ducks are also moving in reverse, chickens are wearing tiny berets, and crops are growing in weird fractal patterns. The overall mood is confused, absurd, and brightly colored."

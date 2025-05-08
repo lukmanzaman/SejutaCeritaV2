@@ -1,0 +1,40 @@
+# Fluoresensi Fana dan Fiksi Fanta
+
+## Di Mana Kertas Berwarna Beige Bermimpi
+
+Departemen Verifikasi Ulang Fakta Trivial (DVUFT) bukanlah tempat yang sering muncul dalam percakapan seru. Terletak di lantai tujuh setengah sebuah gedung pemerintah yang arsitekturnya tampak terinspirasi oleh tumpukan formulir pajak yang ditolak, DVUFT adalah muara akhir bagi informasi-informasi yang begitu tidak penting sehingga bahkan internet pun enggan menyimpannya. Di sinilah Barnabas Puspawira menghabiskan sebagian besar jam sadarnya, memverifikasi hal-hal seperti jumlah rata-rata bulu hidung per kapita di kecamatan Cijeruk atau apakah benar mitos bahwa menatap wallpaper motif bunga terlalu lama dapat menyebabkan apresiasi mendadak terhadap musik akordeon.
+
+Hidup Barnabas berjalan dalam siklus beige yang monoton: datang, duduk, menatap kertas berwarna beige, pulang. Sampai suatu Selasa pagi yang tidak lebih beige dari biasanya, ia menemukan warisan tak terduga di mejanya. Bukan warisan berupa uang atau properti, melainkan sebuah kotak berisi selusin *highlighter* dengan warna-warna yang tampaknya diciptakan oleh komite desainer interior yang sedang mabuk berat. Ada 'Hijau Alpukat Gelisah', 'Merah Jambu Kejut Listrik', 'Biru Samudra Keraguan', dan yang paling aneh, 'Ungu Lembayung Penantian Tak Pasti'. Kotak itu disertai catatan singkat: "Gunakan dengan bijak. Atau tidak. Terserah. -Agus". Agus adalah pendahulu Barnabas, seorang pria yang menghilang secara misterius beberapa minggu lalu, meninggalkan hanya desas-desus tentang obsesinya pada "resonansi kromatik" dan hutang kantin yang belum lunas.
+
+## Gelembung Kebetulan Berkarbonasi
+
+Bersamaan dengan munculnya highlighter aneh itu, fenomena lain melanda DVUFT. Mesin penjual minuman otomatis di ujung koridor, sebuah monolitos logam abu-abu yang biasanya hanya menyediakan kopi instan rasa kardus dan soda rasa penyesalan, mulai mengeluarkan produk-produk baru dengan nama-nama yang membingungkan. Ada "Limun Logika Bengkok", "Teh Tarik Teori Konspirasi", dan favorit baru Barnabas, "Soda Gembira Ambigu".
+
+Minuman-minuman ini tidak hanya memiliki nama yang aneh, tetapi juga efek samping yang… unik. "Limun Logika Bengkok" dilaporkan membuat peminumnya mampu berargumen bahwa 2+2 bisa sama dengan ikan teri, setidaknya selama lima menit. "Teh Tarik Teori Konspirasi" menyebabkan paranoia singkat namun intens tentang niat jahat penjepit kertas. Dan "Soda Gembira Ambigu"? Yah, tidak ada yang tahu pasti apa efeknya, yang justru membuatnya semakin populer. Orang-orang meminumnya dan kemudian saling bertanya, "Apakah kamu merasakan sesuatu?" yang biasanya dijawab dengan, "Mungkin? Entahlah."
+
+Barnabas, awalnya skeptis, mendapati dirinya mulai bereksperimen. Suatu hari, didorong oleh kebosanan yang mencapai tingkat molekuler, ia menandai kata "bonus" pada memo internal yang sangat membosankan dengan highlighter 'Kuning Optimisme Berlebihan'. Beberapa jam kemudian, kepala departemen, Pak Wibawa—seorang pria yang senyumnya sekaku papan setrika—secara tak terduga membagikan permen jahe kepada semua orang, sesuatu yang belum pernah terjadi sejak era pra-internet. Kebetulan? Mungkin.
+
+Tapi kemudian Barnabas mencoba menandai laporan cuaca yang meramalkan hujan dengan 'Biru Samudra Keraguan'. Anehnya, langit di luar jendela langsung cerah benderang, membuat seorang penyiar radio di seberang jalan terdengar gagap karena ramalannya meleset total. Dengan rasa ingin tahu yang berbahaya, ia menandai kata "tenggat waktu" pada tumpukan dokumen dengan 'Merah Jambu Kejut Listrik'. Seketika, AC kantor mengeluarkan suara seperti kucing tersedak dan suhu ruangan melonjak drastis.
+
+## Simfoni Warna dan Desis Soda
+
+Rumor tentang Agus mulai beredar kembali. Konon, Agus percaya bahwa kombinasi frekuensi warna tertentu dan komposisi kimia minuman berkarbonasi dapat membuka "celah kecil dalam kain kebosanan realitas". Barnabas menemukan buku catatan Agus yang tersembunyi di bawah laci paling bawah mejanya. Isinya adalah coretan-coretan rumit, diagram aliran yang menghubungkan warna Pantone dengan kadar gula minuman, dan teori-teori gila tentang bagaimana "Hijau Alpukat Gelisah" yang dikombinasikan dengan dua teguk "Limun Logika Bengkok" dapat membuat seseorang sementara waktu memahami mengapa formulir B-72 memerlukan tiga tanda tangan berbeda untuk permintaan staples.
+
+Salah satu halaman terakhir berisi catatan samar: "Kuncinya bukan pada warna mencolok atau rasa eksplosif. Kuncinya ada pada *penyangkalan* warna dan *ketiadaan* rasa. Ungu Lembayung + Netralitas." Di bawahnya ada gambar kasar sebuah kaleng minuman bertuliskan "Air Mineral Biasa Saja, Mungkin?" dan sebuah highlighter berwarna ungu yang tampak paling pudar di antara koleksi warisan Agus – 'Ungu Lembayung Penantian Tak Pasti' yang selama ini diabaikan Barnabas karena warnanya yang begitu tidak meyakinkan.
+
+Sementara itu, kantor DVUFT mulai tergelincir ke dalam absurditas ringan. Rapat mingguan berubah menjadi ajang debat filosofis tentang sifat warna beige setelah seseorang secara tidak sengaja menandai agenda rapat dengan 'Kuning Optimisme Berlebihan' sambil menenggak "Soda Gembira Ambigu". Printer kantor mulai mencetak dokumen dalam pola polka-dot setelah ditandai dengan 'Hijau Alpukat Gelisah'. Pak Wibawa terlihat mencoba membayar makan siangnya di kantin dengan penjepit kertas setelah meminum "Teh Tarik Teori Konspirasi".
+
+Kekacauan mencapai puncaknya saat perayaan ulang tahun departemen. Kue tart yang seharusnya berwarna cokelat klasik, entah bagaimana berubah menjadi kaleidoskop warna psikedelik setelah seseorang 'memperbaikinya' dengan beberapa goresan highlighter. Situasi diperparah ketika minuman "Ledakan Konfeti Berkarbonasi" (produk terbaru mesin otomatis) disajikan, menyebabkan para pegawai secara spontan mulai berbicara dalam rima dan berjalan mundur.
+
+Di tengah keriuhan itulah Barnabas teringat catatan Agus. Ia berlari ke mejanya, mengambil highlighter 'Ungu Lembayung Penantian Tak Pasti' yang nyaris tak berwarna itu. Kemudian, ia bergegas ke mesin minuman, menekan tombol untuk "Air Mineral Biasa Saja, Mungkin?". Dengan tangan gemetar, ia menandai label kaleng yang membosankan itu dengan highlighter ungu pudar tersebut.
+
+## Kembali ke Pangkuan Beige
+
+Tidak ada ledakan. Tidak ada kilatan cahaya. Yang terjadi hanyalah desisan lembut saat Barnabas membuka kaleng itu. Ia meminumnya. Rasanya? Seperti air. Biasa saja. Mungkin.
+
+Perlahan, tapi pasti, normalitas merayap kembali ke DVUFT. Para pegawai berhenti berbicara dalam rima. Printer kembali mencetak hitam putih. Pak Wibawa menatap penjepit kertas di tangannya dengan ekspresi bingung. Kue ulang tahun kembali ke warna cokelat yang menenangkan, meskipun sedikit pucat. Highlighter di meja Barnabas kini hanya meninggalkan jejak warna biasa pada kertas, tanpa efek samping realitas. Mesin minuman otomatis kembali menjual kopi rasa kardus.
+
+Agus tidak pernah kembali. Mungkin ia berhasil menemukan kombinasi warna dan soda yang tepat untuk 'menghilang' ke tempat yang tidak terlalu beige. Barnabas tidak tahu pasti. Yang ia tahu, hidupnya kembali ke siklus beige yang familiar. Namun, kadang-kadang, saat menatap tumpukan formulir di mejanya, ia bersumpah melihat secercah warna ungu lembayung di sudut matanya, atau merasakan gelembung ambigu di tenggorokannya. Ia menyimpan highlighter ungu pudar itu dan satu kaleng "Air Mineral Biasa Saja, Mungkin?" di laci mejanya. Untuk berjaga-jaga. Atau tidak. Terserah.
+
+---
+**Illustration:** "A bewildered office worker, Barnabas, stands amidst mild chaos in a beige office. Colleagues are walking backwards and speaking in rhymes. A psychedelic birthday cake sits melting on a desk. Barnabas holds a bland-looking water can marked 'Plain Water, Maybe?' and nervously highlights its label with a very faint purple highlighter, causing the surrounding absurdity to subtly fade back to boring normality. The style is whimsical, slightly surreal, and cartoonish."

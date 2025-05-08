@@ -1,0 +1,52 @@
+# Operasi Wajah Kale Kosmik
+
+## Sebuah Permulaan yang Licin dan Hijau
+
+Adalah fakta yang secara universal diakui, atau setidaknya sering diulang-ulang di kolom gaya hidup majalah yang sampulnya menampilkan orang-orang dengan gigi terlalu putih, bahwa manusia modern sangat membutuhkan *superfood*. Bukan makanan biasa, tentu saja. Itu untuk orang-orang zaman batu atau mereka yang belum tercerahkan oleh infografis berwarna cerah di internet. Kita butuh *superfood*: buah beri dari puncak gunung yang hanya bisa dipetik oleh biarawan Shaolin kidal, biji-bijian yang difermentasi oleh bakteri langka dari ventilasi hidrotermal, atau, dalam kasus yang akan kita bahas, kale. Bukan sembarang kale, tapi kale yang ditanam di lereng gunung berapi semi-aktif, disirami air embun pagi yang dikumpulkan secara manual, dan dinyanyikan lagu pengantar tidur oleh petani bersertifikat organik setiap malam. Kale jenis ini, konon, mengandung partikel-partikel kebijaksanaan universal dan antioksidan tingkat dewa.
+
+Bambang Sumantri, seorang pria yang keberadaannya di alam semesta ini setara dengan signifikansi sebutir debu di karpet galaksi yang luas, memutuskan bahwa hidupnya kurang *super*. Bukan karena kekurangan prestasi monumental atau kontribusi signifikan pada peradaban manusia, tetapi lebih karena kulit wajahnya yang, menurut standar iklan terbaru, tampak "kusam seperti Senin pagi yang mendung". Solusinya? Tentu saja bukan tidur cukup atau mengurangi stres dari pekerjaannya sebagai Pengisi Formulir Tingkat Madya di sebuah perusahaan yang memproduksi penjepit kertas dengan berbagai tingkat kekenyalan. Solusinya adalah produk terbaru yang menggabungkan dua obsesi terbesar era ini: SuperKale Glow Mask 5000.
+
+Masker ini, menurut brosur digital interaktif yang menampilkan animasi ledakan bintang mini, tidak hanya mengandung ekstrak kale super tingkat platinum, tetapi juga "partikel cahaya nebula" (istilah yang kemungkinan besar diciptakan oleh tim marketing setelah sesi brainstorming yang melibatkan terlalu banyak kopi dan minuman energi). Dijanjikan bahwa setelah pemakaian rutin, wajah pengguna akan memancarkan cahaya lembut yang "menarik perhatian positif dan energi kosmik keberuntungan". Bambang, yang energi kosmik keberuntungannya belakangan ini lebih mirip sinyal Wi-Fi lemah di ruang bawah tanah, segera memesannya secara online.
+
+## Efek Samping yang Tidak Tercantum dalam Manual
+
+Paket SuperKale Glow Mask 5000 tiba dalam kemasan yang lebih mirip artefak alien daripada produk perawatan kulit. Berbentuk dodecahedron berwarna hijau zamrud yang bersinar redup dalam gelap, dibutuhkan waktu sepuluh menit dan tiga video tutorial YouTube untuk membukanya. Di dalamnya terdapat toples kecil berisi pasta hijau kental yang berbau seperti salad yang sangat antusias dicampur dengan ozon setelah badai petir.
+
+Malam itu, Bambang mengoleskan masker tersebut dengan saksama, mengikuti instruksi yang menyarankan meditasi singkat sambil membayangkan wajahnya menyerap "energi foton kale". Setelah dua puluh menit yang terasa seperti keabadian salad, ia membilasnya. Hasilnya… mengejutkan. Wajahnya memang tampak lebih cerah. Bukan cerah normal seperti habis cuci muka, tapi cerah yang agak… literal. Ada semacam pendar hijau lembut yang samar-samar memancar dari kulitnya, mirip efek cahaya pada jam tangan murah di kegelapan. "Wow," gumam Bambang pada bayangannya di cermin, "Energi kosmik keberuntungan, ini aku datang!"
+
+Keesokan harinya, keberuntungan kosmik belum juga menampakkan diri, tapi sesuatu yang lain mulai muncul. Awalnya hanya seekor ngengat aneh dengan corak sayap seperti peta bintang yang menabrak jendela kantornya. Lalu beberapa kumbang kecil berwarna biru elektrik yang berdengung di sekitar kepalanya saat makan siang. Menjelang malam, saat ia berjalan pulang, ia diikuti oleh segerombolan makhluk terbang kecil yang berpendar redup, mirip versi miniatur dari lampu disko alam. Mereka tidak menyerang, hanya melayang-layang di sekeliling wajahnya dengan ketertarikan yang membingungkan.
+
+## Menghubungi Pencipta dan Birokrasi Absurd
+
+Panik mulai merayapi Bambang seperti tanaman rambat yang terlalu bersemangat. Ia menghubungi layanan pelanggan SuperKale Glow Mask 5000. Setelah melewati labirin menu otomatis yang sepertinya dirancang oleh filsuf eksistensialis yang sedang bad mood ("Tekan 1 jika Anda mempertanyakan makna cahaya wajah Anda, Tekan 2 jika wajah Anda menarik fauna nokturnal yang tidak teridentifikasi…"), ia akhirnya terhubung dengan Dr. Arimbi Puspita, sang "superfoodologist" di balik formula masker tersebut.
+
+"Ah, Tuan Sumantri!" sambut Dr. Arimbi dengan antusiasme yang berlebihan. "Efek bio-luminisen sekunder yang menarik serangga, ya? Brilian! Kami menduga ini mungkin terjadi pada 0.003% pengguna dengan pH kulit tertentu yang bereaksi dengan partikel cahaya nebula varian Zeta! Ini penemuan luar biasa! Mungkinkah Anda bersedia kami observasi lebih lanjut? Mungkin kami bisa mengembangkan lini produk baru: 'Parfum Feromon Serangga Eksotis'!"
+
+Bambang menutup telepon dengan perasaan campur aduk antara ngeri dan ingin melempar toples masker ke gunung berapi tempat kale itu berasal. Ia memutuskan untuk menempuh jalur resmi: melaporkan produk ini ke Badan Regulasi Nutrisi Eksotis dan Sayuran Berkilau (BRNESB), sebuah lembaga pemerintah yang keberadaannya sama misteriusnya dengan fungsi sebenarnya.
+
+Perjalanan ke kantor BRNESB adalah sebuah epik tersendiri, melibatkan tiga kali salah naik angkutan umum dan sebuah insiden di mana sekelompok kunang-kunang raksasa (yang jelas bukan kunang-kunang biasa) mencoba bersarang di rambutnya. Kantor BRNESB terletak di sebuah gedung tua yang sepertinya dibangun dengan tujuan utama untuk membingungkan pengunjung, penuh koridor yang berbelok tanpa alasan dan pintu-pintu bertanda "Jangan Dibuka Kecuali Hari Selasa Ketiga Setelah Bulan Purnama Ganjil".
+
+Ia akhirnya bertemu dengan Pak Sutisna, seorang pria paruh baya dengan kacamata setebal dasar botol soda dan ekspresi wajah yang menunjukkan bahwa kegembiraan terakhirnya terjadi sekitar zaman Pencerahan. Pak Sutisna mendengarkan keluhan Bambang dengan perhatian yang terbagi antara cerita Bambang dan setumpuk formulir berwarna beige di mejanya.
+
+"Jadi," kata Pak Sutisna setelah Bambang selesai bercerita, suaranya datar seperti lanskap gurun. "Anda mengatakan wajah Anda menarik serangga berpendar?"
+"Ya, Pak! Sangat mengganggu!"
+Pak Sutisna mengangguk pelan. "Menarik. Formulir keluhan Anda, B-7-gamma, sudah benar. Tapi apakah Anda sudah mengisi formulir F-12-omega mengenai potensi interaksi flora dan fauna akibat produk nutraceutical berbasis kale?"
+"Saya… saya tidak tahu, Pak."
+"Dan bagaimana dengan sertifikasi arah tanam kale? Formulir K-9-delta. Sangat penting untuk mengetahui apakah kale ditanam menghadap utara atau selatan. Itu mempengaruhi medan bio-elektromagnetiknya, Anda tahu." Pak Sutisna menatap Bambang seolah menjelaskan hukum termodinamika pada seekor hamster. "Serangga berpendar itu… apakah mereka meninggalkan residu?"
+"Saya tidak periksa, Pak!" seru Bambang frustrasi.
+"Harap periksa dan isi formulir R-3-epsilon. Kami butuh data lengkap." Pak Sutisna menyodorkan setumpuk formulir lagi. "Prosedur harus diikuti. Kami tidak bisa memproses keluhan tanpa dokumentasi lengkap mengenai arah tanam kale dan properti residu serangga."
+
+## Pencerahan (dan Solusi) di Malam Bulan Purnama
+
+Bambang meninggalkan kantor BRNESB dengan perasaan bahwa alam semesta memang tempat yang absurd dan birokrasi adalah lelucon kosmik terbesarnya. Malam itu, kebetulan bulan purnama. Bambang, dalam upaya putus asa untuk hidup normal, memberanikan diri kencan dengan Rina, rekan kerjanya yang selama ini ia coba kesankan. Mereka duduk di taman kota.
+
+Saat itulah neraka (versi serangga) pecah. Cahaya bulan purnama tampaknya mengaktifkan sesuatu dalam pendar hijau di wajah Bambang. Bukan hanya serangga kecil, tapi makhluk-makhluk terbang aneh dalam berbagai ukuran, bentuk, dan tingkat keganjilan, mulai berdatangan seperti tamu tak diundang di pesta paling aneh di dunia. Ada yang mirip capung tapi bersayap beludru, ada yang seperti lebah tapi mengeluarkan suara dentingan lonceng, bahkan ada satu makhluk besar yang tampak seperti persilangan antara burung hantu dan lampu lava. Mereka semua tertarik pada wajah Bambang. Kencan itu berakhir dengan Rina lari sambil berteriak dan Bambang berguling-guling di tanah mencoba mengusir makhluk-makhluk itu.
+
+Di tengah kepanikannya, Bambang menyadari sesuatu. Serangga-serangga ini tidak tertarik pada *cahaya* wajahnya, tapi pada *sesuatu* yang dipicu oleh cahaya bulan purnama. Mungkin feromon aneh yang tidak sengaja tercipta? Dalam sebuah ilham putus asa, ia teringat masker lumpur murah yang pernah dibelinya di toko diskon. Ia berlari pulang, mengoleskan lumpur coklat itu tebal-tebal di atas pendar hijaunya.
+
+Ajaibnya, berhasil. Serangga-serangga itu kehilangan minat, tampak bingung sejenak, lalu bubar ke kegelapan malam. Lumpur biasa, produk *low-tech* tanpa embel-embel kosmik, telah menyelamatkannya.
+
+Keesokan paginya, pendar hijau itu memudar, digantikan oleh kulit yang sedikit iritasi karena kombinasi kale super dan lumpur murah. Bambang membuang sisa SuperKale Glow Mask 5000 ke tempat sampah (yang kemudian secara misterius menarik perhatian petugas kebersihan yang mengira itu kompos alien). Ia menerima email dari Dr. Arimbi yang menawarkan diskon untuk produk baru "Serum Pemikat Capung Beludru" dan surat dari Pak Sutisna yang berisi formulir tambahan mengenai "Klasifikasi Ukuran dan Tingkat Kebisingan Fauna Nokturnal yang Tertarik pada Wajah". Bambang mengabaikan keduanya dan memutuskan bahwa kulit kusam seperti Senin pagi yang mendung mungkin tidak terlalu buruk. Setidaknya, itu tidak menarik perhatian makhluk terbang tak dikenal. Energi kosmik keberuntungan, sepertinya, harus dicari di tempat lain, mungkin dengan mencoba penjepit kertas dengan tingkat kekenyalan yang berbeda.
+
+---
+**Illustration:** "A comical scene set at night in a city park under a bright full moon. A man (Bambang) with a faintly glowing green face is sitting on a park bench, looking utterly terrified as he's surrounded by a swarm of bizarre, glowing insects of various shapes and sizes – some like velvet-winged dragonflies, others like tiny bell-ringing bees, and one large owl-lava lamp hybrid hovering menacingly. His date is seen running away in the background, screaming silently. The style should be absurd and cartoonish, capturing the panic and weirdness of the situation."

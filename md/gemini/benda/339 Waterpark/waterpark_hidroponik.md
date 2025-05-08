@@ -1,0 +1,38 @@
+# Wahana Air Penghasil Sayuran
+
+## Selamat Datang di Tirta Ambu Aqua-Agro Park
+
+Tirta Ambu Aqua-Agro Park, demikian nama lengkapnya tertera pada brosur yang sedikit lembap dan berbau kaporit samar-samar, adalah sebuah konsep yang mungkin hanya bisa lahir dari pikiran seseorang yang terlalu banyak minum air kolam renang sambil membaca katalog pertanian hidroponik. Tempat ini berjanji memberikan "keseruan basah-basahan sekaligus edukasi agrikultur masa depan," sebuah kalimat yang seharusnya sudah menjadi peringatan dini bagi siapa saja yang menghargai kewarasan dan pakaian renang yang tidak berlubang secara misterius.
+
+Pengelola utamanya, seorang pria bernama Pak Sanusi, memiliki antusiasme yang berbanding terbalik dengan kondisi cat yang mengelupas di sebagian besar wahana. Ia percaya sepenuh hati bahwa masa depan rekreasi keluarga terletak pada integrasi tanpa batas antara seluncuran air berkecepatan tinggi dan budidaya selada romaine. "Mengapa harus memilih antara bersenang-senang atau makan sehat?" tanyanya retoris pada setiap pengunjung baru, sambil menepuk-nepuk pipa PVC besar yang dialiri air keruh yang juga mengairi petak-petak kangkung terapung di sebelah loket tiket.
+
+Di sinilah Barnabas memulai hari pertamanya sebagai "Spesialis Sinergi Akuatik dan Flora"—jabatan yang terdengar jauh lebih megah daripada kenyataannya, yaitu membersihkan lumut dari seluncuran dan sesekali menyiangi tanaman cabai yang tumbuh terlalu dekat dengan jalur pendaratan Kolam Riak Gembira. Pak Sanusi menjelaskan tugasnya dengan semangat membara, "Anda lihat, Barnabas, kita tidak sekadar menawarkan cipratan air. Kita menawarkan *pengalaman*! Pengalaman di mana setiap tetes air yang mengenai wajah Anda telah berkontribusi pada pertumbuhan tomat ceri organik!" Barnabas hanya mengangguk, bertanya-tanya apakah tomat ceri organik itu juga yang menyebabkan ruam aneh di lengan beberapa pengunjung kemarin.
+
+## Misteri Air Ajaib dan Seluncuran Berbumbu
+
+Salah satu kebanggaan Pak Sanusi adalah sumber air unik waterpark tersebut. Bukan berasal dari PDAM atau sumur bor biasa, melainkan dari sebuah mata air bawah tanah yang secara tidak sengaja ditemukan ketika kontraktor sedang menggali fondasi untuk wahana "Sungai Malas Anti-Stres". Mata air ini, menurut Pak Sanusi (yang mengutip hasil tes laboratorium independen yang tak pernah dilihat siapa pun), memiliki kandungan mineral "spektakuler" yang tidak hanya "menyegarkan kulit" tetapi juga "memacu pertumbuhan vegetatif secara eksponensial."
+
+"Ini bukan sekadar air, Barnabas! Ini adalah eliksir kehidupan cair!" seru Pak Sanusi, menunjuk ke arah sebuah seluncuran tertutup bernama "Lorong Hijau Abadi". "Di dalam sana, kita sedang menguji coba sistem hidroponik vertikal terintegrasi. Pengunjung meluncur, airnya menyirami tanaman, simbiosis mutualisme!"
+
+Barnabas kemudian ditugaskan untuk melakukan "inspeksi rutin" di Lorong Hijau Abadi. Berbekal senter kepala dan alat pemangkas ranting, ia merangkak masuk. Gelap, lembap, dan berbau seperti campuran kaporit dan pupuk kompos. Di sepanjang dinding terowongan, memang benar, tumbuh barisan tanaman—kebanyakan selada dan beberapa jenis herbal tak dikenal yang daunnya berkilauan samar dalam gelap. Namun, di beberapa bagian, tumbuh pula tanaman cabai rawit jenis baru hasil eksperimen Pak Sanusi, yang buahnya menjuntai tepat di jalur luncuran. Barnabas mendadak teringat keluhan seorang anak kecil kemarin tentang "seluncuran pedas". Mungkin ini bukan hanya metafora.
+
+Di Kolam Riak Gembira, situasinya tidak kalah aneh. Di satu sisi kolam, di area yang agak dangkal, Pak Sanusi telah memasang rakit-rakit hidroponik berisi sawi pakcoy dan bayam. "Sistem filtrasi alami!" jelasnya bangga. "Tanaman menyerap nutrisi berlebih dari air, menjaga kejernihan kolam, sekaligus menghasilkan panen!" Masalahnya, sistem "panen" belum sepenuhnya efektif. Beberapa pengunjung melaporkan menemukan daun sawi mengambang di air atau merasakan sesuatu yang licin dan hijau menyentuh kaki mereka saat ombak buatan diaktifkan. Seorang ibu bahkan bersumpah menemukan separuh batang bayam tersangkut di tali bikininya.
+
+## Hari Panen Raya (yang Tidak Direncanakan)
+
+Puncak keanehan terjadi pada hari Minggu yang ramai. Pak Sanusi, dalam upaya promosi silang yang brilian menurutnya sendiri, memutuskan untuk mengadakan "Festival Hidroponik Akuatik Ceria". Pengunjung dijanjikan diskon tiket masuk jika membawa pulang minimal satu kilogram sayuran "segar dari kolam".
+
+Acara dimulai dengan demonstrasi memanen selada langsung dari rakit di Kolam Riak Gembira oleh Pak Sanusi sendiri, yang mengenakan topi koki di atas baju renangnya. Kemudian, ia mengumumkan atraksi utama: "Lomba Meluncur Sambil Memetik Tomat Ceri di Lorong Hijau Abadi!"
+
+Barnabas, yang berdiri di dekat panel kontrol seluncuran, merasakan firasat buruk. Benar saja. Peserta pertama, seorang bapak berperut buncit dengan semangat kompetisi membara, meluncur turun Lorong Hijau Abadi dengan kecepatan penuh. Karena terlalu fokus meraih tomat ceri (yang ditanam Pak Sanusi terlalu dekat dengan jalur), ia tidak sengaja menyenggol salah satu pipa irigasi utama sistem hidroponik cabai rawit super pedas. Pipa itu retak.
+
+Akibatnya, bukan hanya air biasa yang menyembur, melainkan larutan nutrisi cabai pekat yang disemprotkan langsung ke jalur luncuran. Beberapa detik kemudian, serangkaian teriakan melengking—jauh lebih keras dari teriakan gembira biasa—terdengar dari dalam lorong, diikuti oleh keluarnya beberapa pengunjung dengan wajah merah padam dan mata berair, mengipas-ngipas mulut sambil tergopoh-gopoh mencari keran air terdekat. Mereka tidak hanya basah; mereka juga merasa seperti baru saja berkumur saus sambal terpedas di dunia.
+
+Sementara itu, di Kolam Riak Gembira, aktivasi mesin ombak untuk menambah kemeriahan festival justru menciptakan efek tak terduga pada rakit-rakit hidroponik. Ombak besar menghantam rakit sawi dan bayam, menyebabkan sebagian besar tanaman terlepas dan tersapu ke tengah kolam, menciptakan pusaran hijau raksasa yang menjerat para perenang dalam pelukan sayuran organik. Suasana berubah dari festival panen menjadi adegan film horor bertema salad raksasa.
+
+Pak Sanusi, melihat kekacauan dari menara pengawas, meraih mikrofon. Bukannya panik, ia justru mengumumkan dengan suara bergetar karena antusiasme, "Luar biasa! Para pengunjung yang terhormat, Anda baru saja menyaksikan demonstrasi tak terduga dari ketahanan panen hidroponik kami dalam kondisi ekstrem! Harap tenang, tim Sinergi Akuatik dan Flora kami akan segera melakukan evakuasi sayuran!"
+
+Barnabas hanya bisa menghela napas, mengambil jaring besar yang biasanya digunakan untuk membersihkan daun, dan berjalan menuju Kolam Riak Gembira. Sepertinya hari ini tugasnya bukan hanya membersihkan lumut, tapi juga menyelamatkan perenang dari serangan bayam agresif. Ia mulai serius mempertimbangkan kembali karirnya di bidang sinergi akuatik dan flora. Mungkin menjadi akuntan pajak tidak seburuk kedengarannya.
+
+---
+**Illustration:** "A chaotic scene at a rundown waterpark pool named 'Kolam Riak Gembira'. Panicked swimmers tangled in huge amounts of floating hydroponic lettuce and spinach churned up by wave machine. In the background, a man in a chef hat over swim trunks (Pak Sanusi) beams proudly from a lifeguard tower, holding a microphone. Another employee (Barnabas) looks exasperated while trying to scoop out vegetables with a giant pool net. Some swimmers look annoyed, others terrified by the aggressive salad."

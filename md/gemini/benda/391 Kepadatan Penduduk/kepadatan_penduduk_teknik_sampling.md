@@ -1,0 +1,50 @@
+# Sensus Jiwa yang Sedikit Terlalu Penuh Sesak
+
+## Di Mana Ruang Pribadi Adalah Mitos Urban
+
+Kota Padat Makmur adalah sebuah anomali geografis dan demografis. Didesain oleh seorang perencana kota yang tampaknya percaya bahwa manusia adalah makhluk cair yang dapat mengisi wadah apa saja, kota ini mencapai tingkat kepadatan yang membuat kaleng sarden terlihat seperti padang rumput luas. Dan di jantung kota ini, terletak Distrik Sempit Bahagia, sebuah area yang namanya mengandung ironi setajam silet yang baru diasah. Di Sempit Bahagia, konsep "ruang pribadi" dianggap sebagai lelucon usang, seperti celana cutbray atau gagasan bahwa politisi selalu jujur.
+
+Di sinilah Barnaby Kliwontoro menghabiskan hari-harinya, atau lebih tepatnya, mencoba menghabiskan hari-harinya tanpa secara tidak sengaja berakhir di ruang tamu orang lain saat mencoba mengikat tali sepatunya. Barnaby bekerja untuk Departemen Urusan Kepadatan dan Hal-Hal Sepele Lainnya (DUKHSLM), sebuah lembaga birokrasi yang misinya sejelas instruksi perakitan furnitur Swedia yang diterjemahkan melalui tiga bahasa mati. Tugas terbaru Barnaby, yang diturunkan dari tingkat atas dengan momentum batu longsor birokratis, adalah melakukan sensus *yang tepat dan akurat* di Distrik Sempit Bahagia. Bukan untuk tujuan praktis seperti perencanaan infrastruktur atau distribusi bantuan sosial, oh tidak. Itu terlalu masuk akal. Sensus ini diperlukan untuk memenuhi pasal 7, sub-bagian 12b, paragraf ketiga dari Peraturan Daerah Nomor 473-G/1788, yang disahkan pada suatu Selasa sore yang sangat membosankan tiga abad lalu, yang menuntut pengukuran periodik "Kehadiran Total Jiwa" di distrik tersebut. Tidak ada yang tahu mengapa, tapi peraturan adalah peraturan, terutama jika sudah cukup tua untuk memiliki janggut dan mengoleksi perangko.
+
+## Upaya Menghitung yang Tak Terhitung
+
+Upaya awal Barnaby untuk menghitung populasi Sempit Bahagia berakhir dengan bencana yang dapat diprediksi. Mencoba menghitung kepala secara langsung menyebabkan kepanikan massal skala kecil dan tuduhan mencoba mencuri topi orang. Survei dari pintu ke pintu gagal total karena sebagian besar pintu, ketika dibuka, langsung mengarah ke punggung tetangga sebelah atau, dalam satu kasus yang membingungkan, ke dalam lemari es yang penuh dengan acar lobak. Fotografi udara hanya menghasilkan gambar lautan atap seng, jemuran yang tak terhitung jumlahnya, dan satu kucing yang tampak sangat puas diri.
+
+Kepala Departemen Baskoro, seorang pria yang efisiensinya hanya dilampaui oleh kecintaannya pada formulir rangkap tiga, mulai kehilangan kesabaran, yang dalam bahasa birokrasi berarti dia mulai menggunakan lebih banyak singkatan dalam memo-memonya. "BKB," tulisnya kepada Barnaby (Butuh Kemajuan Cepat), "Segera implementasikan MSTR!" (Metode Sampling Tercanggih Rasional).
+
+Di sinilah Profesor Elang Samudra masuk ke dalam gambar, atau lebih tepatnya, berteleportasi secara metaforis ke dalam kantor Barnaby yang sempit. Profesor Samudra adalah akademisi terkemuka di bidang Statistik Teoritis Absurd, dan dia datang dengan solusi: "Sampling Keterikatan Kuantum" atau SKK. Teorinya, sejauh yang Barnaby bisa pahami di antara dengungan jargon tentang partikel subatomik hipotetis dan fluktuasi ruang-waktu lokal, melibatkan penembakan laser berenergi rendah yang disinkronkan dengan jam atom ke seluruh distrik. Dengan menganalisis "resonansi simpatetik" antara... sesuatu... dan... sesuatu yang lain... Profesor mengklaim bisa mendapatkan hitungan populasi dengan tingkat akurasi plus minus satu orang, asalkan tidak ada yang bersin terlalu keras di tiga blok sebelah. Itu adalah umpan palsu yang sangat canggih dan mahal.
+
+Kepala Baskoro, terpesona oleh kata "Kuantum" dan potensi untuk menulis laporan setebal buku telepon, segera menyetujui dana multi-miliar rupiah. Barnaby ditugaskan untuk mengawasi pemasangan rig SKK. Hasilnya adalah kekacauan yang spektakuler. Laser secara tidak sengaja memanggang mie instan di atap seorang warga, menyebabkan pertikaian sengit tentang hak memasak udara. Jam atom kehilangan sinkronisasi setiap kali trem lokal lewat, atau ketika Ibu Parmi di Gang Melati III memutuskan untuk menggunakan blender lamanya yang berisik. Proyek ini menjadi simbol sempurna dari upaya pemerintah: sangat mahal, sangat rumit, dan sama sekali tidak berguna.
+
+## Pencerahan di Tengah Kesesakan
+
+Di ambang keputusasaan dan kehabisan kopi, Barnaby memutuskan untuk melakukan apa yang seharusnya dilakukan sejak awal: berjalan-jalan (atau lebih tepatnya, menyelinap dan merayap) di sekitar Distrik Sempit Bahagia. Udara terasa padat bukan hanya oleh manusia, tetapi juga oleh aroma masakan yang saling bertabrakan, suara sinetron dari seribu televisi, dan rasa frustrasi kolektif yang nyaris kasatmata.
+
+Dia berakhir di depan sebuah jendela terbuka di lantai dasar sebuah bangunan apartemen yang tampak seperti dibangun dari sisa-sisa bangunan lain. Di dalamnya, seorang wanita paruh baya, Ibu Ratmi, sedang mengomel pada bebek karet tiup besar berwarna kuning cerah yang duduk dengan bangga di atas meja. "Lihat kan, Bebek?" katanya, "Setiap jam makan siang, pas adegan sedih di sinetron 'Cinta di Atas Angkot', semua orang di distrik ini menghela napas bersamaan. Udara sampai bergeser! Kau lihat sendiri, badanmu sampai goyang-goyang!"
+
+Barnaby berhenti. Sesuatu dalam gerutuan Ibu Ratmi – sesuatu yang tersembunyi di antara keluhan tentang harga cabai dan plot sinetron yang tidak masuk akal – memicu percikan di otaknya yang lelah karena birokrasi. Dia teringat kata-kata persis dari Perda kuno itu: "Kehadiran Total Jiwa." Bukan jumlah kepala. Bukan jumlah KTP. *Kehadiran*. Sesuatu yang lebih... atmosferik.
+
+## Bebek Karet Sebagai Alat Ukur Ilmiah
+
+Tepat saat itu, klimaks sinetron "Cinta di Atas Angkot" mencapai puncaknya. Karakter utama baru saja mengetahui bahwa tunangannya sebenarnya adalah saudara kembarnya yang lama hilang yang juga diam-diam adalah alien penyamar (plot sinetron di Padat Makmur memang cenderung kompleks). Helaan napas kolektif menggema di seluruh distrik, sebuah gelombang kesedihan massal yang begitu kuat hingga Barnaby merasa udara di sekitarnya sedikit memadat.
+
+Dan bebek karet Ibu Ratmi? Bebek itu bergoyang. Tidak banyak, tapi jelas terlihat. Dengan gerakan tiba-tiba yang mengejutkan dirinya sendiri, Barnaby mengeluarkan busur derajat plastik yang entah bagaimana ada di sakunya (mungkin sisa dari proyek sekolah anaknya yang gagal). Dia berlutut, menyipitkan mata, dan dengan tangan gemetar, mengukur sudut goyangan bebek itu. Tiga koma tujuh derajat.
+
+Sementara itu, di seberang distrik, rig SKK Profesor Samudra yang megah bersiap untuk pengujian akhir. Lampu-lampu kota meredup saat daya dialihkan ke kapasitor raksasa. Profesor Samudra bergumam tentang probabilitas dan boson Higgs.
+
+Barnaby, mencengkeram busur derajatnya seperti artefak suci, berlari kembali ke kantor DUKHSLM, menerobos kerumunan dengan kelincahan yang baru ditemukan. Dia menyerbu masuk ke ruang rapat tempat Kepala Baskoro sedang mengagumi proyeksi holografik partikel subatomik.
+
+"Pak!" seru Barnaby, terengah-engah. "Saya sudah dapat hasilnya! Kehadiran Total Jiwa di Sempit Bahagia adalah... tiga koma tujuh Goyangan Bebek per Hektar!"
+
+Kepala Baskoro menatapnya, lalu ke busur derajat, lalu kembali ke Barnaby. Kemarahan birokratis mulai mendidih di matanya. "Goyangan... Bebek? Kliwontoro, apakah Anda sudah kehilangan akal sehat? Proyek Kuantum kita hampir—"
+
+"Peraturan Daerah 473-G, pasal 7, sub-bagian 12b, paragraf ketiga, Pak!" potong Barnaby, menyodorkan salinan lusuh peraturan itu. "Tidak menyebutkan jumlah orang. Hanya 'Kehadiran Total Jiwa'. Ini mengukur perpindahan atmosferik kolektif! Bebek itu adalah proksi yang sempurna! Dan biayanya... yah, saya mungkin perlu mengganti busur derajat ini."
+
+Terjadi keheningan yang panjang dan berat, hanya dipecahkan oleh suara dengungan samar dari rig SKK di kejauhan yang sekarang tampak sangat konyol. Kepala Baskoro membaca ulang peraturan itu, bibirnya bergerak tanpa suara. Perlahan, ekspresi kemarahan digantikan oleh sesuatu yang mirip keengganan untuk mengakui logika absurd tersebut. Secara teknis... sangat teknis... Barnaby benar. Dan yang lebih penting, metodenya hampir gratis.
+
+Profesor Elang Samudra kemudian terdengar mengeluh bahwa bebek karet tidak memiliki cukup dimensi ruang-waktu untuk analisis yang tepat, sebelum akhirnya mengalihkan perhatiannya untuk menerapkan prinsip Keterikatan Kuantum pada prediksi pacuan kuda. Proyek SKK dibatalkan secara diam-diam.
+
+Dan begitulah, berkat seekor bebek karet tiup dan pemahaman literal terhadap birokrasi kuno, masalah sensus Distrik Sempit Bahagia terpecahkan. Laporan resmi mencatat populasi distrik bukan dalam jiwa per meter persegi, tetapi dalam satuan Goyangan Bebek yang membingungkan namun secara hukum akurat. Kehidupan terus berjalan dengan sesak, tetapi setidaknya sekarang, tingkat kesesakannya memiliki satuan ukur resmi yang benar-benar absurd. Ini adalah pengingat, jika ada yang membutuhkannya, bahwa terkadang solusi paling elegan untuk masalah yang rumit melibatkan seekor unggas tiup dan kemampuan untuk memperhatikan hal-hal kecil yang bergoyang ketika dunia menghela napas.
+
+---
+**Illustration:** "A cartoonish, slightly surreal scene depicting a man (Barnaby) frantically kneeling on a crowded, narrow balcony in an impossibly dense city district, using a plastic protractor to measure the wobble of a large, bright yellow inflatable duck sitting on a table inside a window. Below him, a sea of diverse people crammed shoulder-to-shoulder are looking upwards and sighing dramatically towards the sky. In the background, slightly out of focus, ridiculously complex laser equipment is emitting smoke, clearly malfunctioning amidst the chaotic urban landscape. The style should be reminiscent of whimsical absurdity."

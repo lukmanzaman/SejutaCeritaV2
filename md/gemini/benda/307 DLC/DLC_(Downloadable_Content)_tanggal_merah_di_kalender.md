@@ -1,0 +1,50 @@
+# Konten Tambahan Untuk Kemalasan Nasional
+
+## Babak Satu: Memo yang Lebih Membingungkan dari Instruksi Merakit Perabot Swedia
+
+Namaku Budi Santoso, dan pekerjaanku adalah menatap kalender. Bukan kalender biasa dengan gambar anak kucing lucu atau pemandangan gunung yang membosankan. Bukan. Aku bekerja di Departemen Pengelolaan Hari Libur Nasional dan Konten Tambahan (DPHNKKT), sebuah entitas pemerintah yang keberadaannya hanya diketahui oleh segelintir orang yang kurang beruntung, termasuk diriku. Tugas utamaku adalah memastikan tanggal-tanggal merah di kalender nasional tidak saling bertabrakan dengan cara yang… yah, tidak diinginkan. Apa artinya itu? Jujur, aku tidak begitu yakin. Atasanku, Pak Purnomo, pernah mencoba menjelaskannya sekali, tapi penjelasannya melibatkan diagram alir yang menyerupai peta sistem pencernaan cacing tanah dan referensi ke peraturan pemerintah tahun 1973 tentang "Sinkronisasi Euforia Kolektif". Aku memutuskan lebih mudah untuk mengangguk saja dan memastikan tidak ada dua tanggal merah yang jatuh pada hari yang sama, kecuali kalau memang seharusnya begitu.
+
+Kehidupan di DPHNKKT berjalan dengan ritme yang bisa membuat siput merasa seperti sedang ikut balapan Formula 1. Highlight harianku biasanya adalah ketika troli teh sore datang, membawa biskuit kelapa yang rasanya seperti kardus manis. Tapi hari itu berbeda. Sebuah memo elektronik mendarat di inbox-ku dengan subjek yang mencurigakan: "Peningkatan Moral Publik Melalui Konten Liburan Unduhan (Versi Beta 2.1 - WAJIB DIBACA!)".
+
+Memo itu, seperti kebanyakan memo di DPHNKKT, adalah mahakarya ambiguitas birokratis. Ditulis dengan font Comic Sans (sebuah kejahatan terhadap kemanusiaan itu sendiri), isinya penuh dengan jargon korporat yang dipaksakan seperti "sinergi waktu luang", "optimalisasi relaksasi", dan "platform liburan digital terintegrasi". Intinya, sejauh yang bisa kutangkap di antara keinginan kuat untuk tidur siang, pemerintah meluncurkan sistem baru: DLC Hari Libur. Ya, Downloadable Content, seperti di video game, tapi ini untuk kehidupan nyata. Masyarakat sekarang bisa "mengunduh" paket hari libur tambahan untuk, kutipan langsung, "meningkatkan indeks kebahagiaan nasional dan mengurangi keluhan tentang kurangnya waktu untuk menyortir kaus kaki".
+
+Di bagian bawah memo, ada tautan besar berwarna biru mencolok dengan tulisan "Aktifkan Paket Liburan Perdana SEKARANG!". Normalnya, aku akan mengabaikannya, mengarsipkannya di folder "Baca Nanti (Mungkin Tidak Akan Pernah)", dan kembali menatap kalenderku. Tapi hari itu, rasa bosan menggerogotiku seperti rayap kelaparan. Selain itu, tautan itu berkedip-kedip. Sangat sulit menolak tautan yang berkedip-kedip. Jadi, dengan semangat apatis yang sama seperti saat aku memilih menu makan siang, aku mengkliknya. Sebuah progress bar muncul, mengisi dengan kecepatan yang mencurigakan, lalu menghilang. Tidak ada kembang api digital, tidak ada notifikasi "Selamat! Anda baru saja menambahkan hari libur!". Hanya kesunyian kantor yang biasa, dipecah oleh suara dengkuran halus dari bilik sebelah. "Ah, mungkin cuma uji coba," pikirku, lalu kembali ke tugas maha pentingku: memastikan Hari Raya Kuningan tidak bentrok dengan potensi hari libur baru bernama "Hari Apresiasi Kertas Pembungkus Nasi Nasional".
+
+## Babak Dua: Krisis Kebersihan Laci Skala Nasional
+
+Keesokan paginya, aku datang ke kantor mengharapkan rutinitas yang sama membosankannya. Namun, suasana terasa aneh. Orang-orang tidak duduk di meja mereka sambil menatap layar dengan tatapan kosong seperti biasa. Mereka… sibuk. Sangat sibuk. Pak Purnomo, atasanku yang biasanya bergerak dengan kecepatan glasial, terlihat panik membongkar laci mejanya, mengeluarkan tumpukan formulir kadaluwarsa, klip kertas berkarat, dan sesuatu yang tampak seperti mumi seekor cicak.
+
+"Budi! Cepat bantu saya! Kita harus menyelesaikan ini sebelum inspeksi pukul sepuluh!" serunya, keringat membasahi keningnya yang lebar.
+
+"Inspeksi apa, Pak? Bukankah rapat evaluasi efisiensi baru minggu depan?" tanyaku bingung.
+
+Pak Purnomo menatapku seolah aku baru saja bertanya apakah bumi itu datar dan terbuat dari keju. "Evaluasi efisiensi? Siapa yang peduli soal itu! Ini Hari Raya Pembersihan Laci Meja Nasional, Budi! Hari libur resmi! Semua aktivitas non-pembersihan laci ditangguhkan! Ini perintah dari pusat!"
+
+Aku mengerjap. "Hari Raya… apa?"
+
+"Pembersihan Laci Meja Nasional! Astaga, Budi, kamu tidak baca memo DLC kemarin? Ini paket liburan perdana! Semua warga negara wajib berpartisipasi membersihkan minimal satu laci properti pribadi atau kantor antara pukul 08:00 hingga 16:00. Ada denda bagi yang melanggar, kalau tidak salah setara dengan harga tiga karung beras kualitas medium!"
+
+Aku terdiam. Klik isengku kemarin… ternyata berhasil. Aku baru saja, secara tidak sengaja, memicu hari libur nasional paling absurd dalam sejarah republik ini. Seluruh negeri, dari Sabang sampai Merauke, kemungkinan besar sedang panik membongkar laci-laci mereka. Aku membayangkan presiden menghentikan rapat kabinet penting untuk menyortir koleksi pulpennya. Aku membayangkan para jenderal menghentikan latihan perang untuk memilah-milah kancing seragam cadangan.
+
+Kekacauan di kantor DPHNKKT adalah pemandangan yang surealis. Bu Retno dari bagian arsip menangis tersedu-sedu di depan laci filing kabinetnya yang tampak seperti portal menuju dimensi lain yang penuh kertas. Pak Agus dari IT mencoba menggunakan algoritma *machine learning* untuk mengkategorikan koleksi kabel USB-nya yang kusut. Aku sendiri hanya berdiri terpaku, menatap laci mejaku yang berisi sebungkus biskuit sisa kemarin, tiga karet gelang, dan sebuah stapler tanpa isi. Haruskah aku membersihkannya? Atau haruskah aku mencari cara untuk membatalkan bencana nasional yang tanpa sengaja kuciptakan ini? Pilihan kedua terdengar jauh lebih merepotkan, jadi aku memutuskan untuk fokus pada stapler.
+
+## Babak Tiga: Operasi Pembatalan yang Melibatkan Formulir Hilang dan Secangkir Kopi Dingin
+
+Sementara kepanikan pembersihan laci melanda bangsa, aku mulai merasa sedikit… bertanggung jawab. Bukan karena patriotisme atau rasa bersalah, tapi lebih karena acara makan siang gratis bulanan dibatalkan demi "fokus pada urgensi kebersihan laci". Ini tidak bisa dibiarkan. Aku harus membatalkan DLC ini.
+
+Mencari informasi tentang cara membatalkan DLC Hari Libur ternyata lebih sulit daripada mencari jarum di tumpukan formulir birokrasi. Aku bertanya pada Pak Agus di IT, tapi dia terlalu sibuk mencoba memutuskan apakah kabel charger Nokia lamanya termasuk kategori "nostalgia" atau "sampah elektronik". Aku mencoba menghubungi divisi "Inovasi Digital dan Percobaan Kopi" yang kabarnya merancang sistem DLC ini, tapi ternyata divisi itu sudah dibubarkan tiga tahun lalu setelah insiden ledakan mesin espresso eksperimental.
+
+Satu-satunya petunjuk datang dari Bu Retno, di sela-sela isak tangisnya. "Saya dengar… *hik*… ada formulir pembatalan darurat… *hik*… tapi katanya terselip di laci Pak Dirjen… *hik*… laci yang sudah tidak dibuka sejak zaman Orde Baru…"
+
+Ini dia! Sebuah misi! Menemukan formulir legendaris di laci keramat Pak Dirjen! Aku merasa seperti pahlawan dalam film petualangan murahan. Aku menyelinap ke ruangan Pak Dirjen yang kosong (beliau pasti sedang sibuk membersihkan laci koleksi batu akiknya). Laci mejanya terkunci, tentu saja. Tapi sebagai pegawai DPHNKKT berpengalaman, aku tahu triknya: sedikit goyangan ke kiri, sedikit tekanan ke kanan, dan *voila!* Laci terbuka, mengeluarkan bau debu dan kapur barus yang menyengat.
+
+Di dalamnya, di antara tumpukan dokumen vergeeld dan foto hitam putih orang-orang berkumis tebal, aku menemukannya: selembar formulir berwarna merah muda pudar berjudul "Formulir Pembatalan Aktivasi Konten Liburan Tambahan Darurat (FPALKTDD) - Rangkap Tujuh". Instruksinya lebih rumit dari diagram sirkuit pesawat ulang-alik. Aku harus mengisi alasannya (aku menulis: "Menyebabkan pembatalan makan siang gratis"), mendapatkan tanda tangan dari tiga kepala bagian yang berbeda (yang semuanya sedang sibuk dengan laci mereka), dan mengirimkannya melalui pos internal ke "Sub-Direktorat Pembatalan Spontan" yang alamatnya hanya tertulis sebagai "Gedung Belakang, Lantai Tidak Jelas".
+
+Dengan putus asa, aku mengisi formulir sebisaku, memalsukan beberapa tanda tangan dengan gaya tulisan ceker ayam, memasukkannya ke amplop coklat, dan melemparkannya ke keranjang surat keluar dengan harapan samar. Aku kembali ke mejaku, merasa kalah. Mungkin memang takdir bangsa ini untuk memiliki hari libur membersihkan laci.
+
+Ajaibnya, sekitar satu jam kemudian, sebuah memo baru muncul di inbox semua orang. Subjeknya: "PEMBERITAHUAN: Pembatalan Mendadak Hari Raya Pembersihan Laci Meja Nasional Dikarenakan Kesalahan Teknis Tak Terduga. Mohon Kembali Bekerja Seperti Biasa. Segala Ketidaknyamanan Amat Sangat Disesalkan (Tapi Tidak Akan Dikompensasi)."
+
+Tidak ada yang tahu bagaimana atau mengapa hari libur itu dibatalkan begitu saja. Orang-orang menggerutu karena acara bersih-bersih mereka terinterupsi. Pak Purnomo menatap tumpukan barang dari lacinya dengan bingung. Aku? Aku hanya tersenyum tipis. Aku mungkin tidak mendapatkan makan siang gratis hari ini, tapi setidaknya aku berhasil mengembalikan negara ke tingkat kebosanan normalnya. Dan laci mejaku? Masih berisi sebungkus biskuit, tiga karet gelang, dan stapler tanpa isi. Beberapa hal memang tidak perlu diubah.
+
+---
+**Illustration:** "A chaotic government office scene where panicked bureaucrats in drab uniforms are frantically emptying their desk drawers, throwing out piles of old forms, rusty paperclips, and a mummified gecko. One employee in the foreground, looking utterly bored amidst the chaos, is simply staring at a single, empty stapler inside his drawer. The office clock on the wall absurdly shows 'Drawer Cleaning Time!' instead of numbers. Use a slightly distorted, fish-eye lens perspective for comedic effect."

@@ -1,0 +1,50 @@
+# Kegelapan Marmer Paling Tidak Menyeramkan
+
+## Tentang Sebuah Wahana dan Sedikit Kegelisahan Finansial
+
+Taman Hiburan "Ceria Walau Terpaksa" mungkin bukan nama yang paling mengundang antusiasme massa, tetapi setidaknya jujur. Terletak strategis di antara pabrik pengolahan limbah dan tempat pembuangan akhir ban bekas, taman ini adalah buah pikiran (atau mungkin lebih tepatnya, kepanikan finansial) Barnaby Crocket. Barnaby adalah pria yang rambutnya menipis secepat jumlah pengunjung taman hiburannya, dan kerutan di dahinya lebih dalam daripada lubang anggaran tahunan taman tersebut.
+
+Andalan terbaru Barnaby, usahanya yang kesekian untuk menarik lebih dari sekadar lalat dan petugas pajak, adalah wahana "Istana Kegelapan Marmer". Nama ini dipilih setelah sesi brainstorming selama tiga hari yang melibatkan Barnaby, petugas kebersihan paruh waktu, dan seekor kucing liar yang kebetulan lewat (kucing itu menyarankan "Meeeooowww", yang ditolak karena dianggap kurang berkelas). Ide dasarnya adalah rumah hantu, tetapi dengan sentuhan kemewahan—semua dinding, lantai, dan bahkan beberapa hantu palsu (terbuat dari gips yang dicat menyerupai marmer) konon terbuat dari marmer asli Italia yang terkutuk. Tentu saja, "konon" adalah kata kuncinya. Kenyataannya, marmer itu lebih mirip campuran semen, serbuk gergaji, dan mungkin sedikit keju basi, yang dibeli Barnaby dalam jumlah besar dari sebuah perusahaan yang bangkrut secara spektakuler setelah mencoba menjual "Marmer Cair" dalam kemasan semprot.
+
+Operator wahana ini adalah Brenda Switch, seorang wanita muda yang tingkat antusiasmenya terhadap pekerjaannya setara dengan semangat seekor kungkang yang baru saja menenggak obat tidur. Sebagian besar waktunya dihabiskan untuk mengisi teka-teki silang yang tingkat kesulitannya menyaingi upaya memahami formulir asuransi Barnaby, sambil sesekali menekan tombol "Jeritan Mencekam" atau "Tawa Setan Menggema" dengan ekspresi bosan yang sama.
+
+## Geologi Emosional dan Keluhan Pelanggan yang Aneh
+
+Masalah dimulai bukan dengan jeritan ketakutan, melainkan dengan keluhan yang aneh. Pengunjung yang keluar dari Istana Kegelapan Marmer tidak tampak pucat karena takut; mereka tampak... murung. Beberapa melaporkan perasaan sedih yang mendalam tanpa alasan jelas. Seorang pria paruh baya bahkan menangis tersedu-sedu selama dua puluh menit setelah wahana berakhir, bukan karena hantu plastik yang melompat keluar, tetapi karena tiba-tiba teringat pada hamster peliharaannya yang mati lima belas tahun lalu. Yang lain mengeluhkan dorongan kuat yang tak dapat dijelaskan untuk merenovasi kamar mandi mereka dengan ubin marmer Carrara asli, sebuah keinginan yang sangat spesifik dan mahal untuk sebuah taman hiburan kelas menengah ke bawah.
+
+Barnaby, yang awalnya mengira ini hanyalah efek samping dari sosis kedaluwarsa yang dijual di dekat pintu masuk, mulai khawatir ketika keluhan tersebut konsisten. Kepanikannya memuncak ketika seorang pengunjung mengancam akan menuntut karena wahana tersebut telah "merusak feng shui emosionalnya". Ini adalah jenis klaim yang membuat perusahaan asuransi tertawa terbahak-bahak sebelum menolak mentah-mentah.
+
+Di tengah kekacauan ini, muncullah Profesor Quentin Quibble. Profesor Quibble adalah satu-satunya akademisi di dunia (sejauh yang diketahui) yang mengkhususkan diri dalam bidang "Petrologi Psikosomatik", studi tentang bagaimana batuan dapat mempengaruhi suasana hati—atau sebaliknya, bagaimana suasana hati dapat mempengaruhi batuan (bagian kedua ini masih dalam tahap hipotesis awal dan belum berhasil menarik dana penelitian). Dengan membawa palu geologi kecil dan serangkaian grafik suasana hati yang membingungkan, Profesor Quibble tiba di taman hiburan, yakin bahwa "marmer terkutuk" itu benar-benar memancarkan aura kesedihan atau, kemungkinan lain, gelombang energi yang memicu keinginan renovasi rumah yang kompulsif.
+
+"Ini fenomena yang menarik, Tuan Crocket," kata Profesor Quibble sambil mengetuk-ngetuk dinding wahana yang berdebu dengan palu kecilnya. Dinding itu mengeluarkan bunyi tumpul yang lebih mirip kardus basah daripada batu mulia. "Ada resonansi frekuensi rendah di sini. Mungkin sisa-sisa emosi dari para penambang Italia kuno? Atau mungkin hanya getaran dari mesin pembuat es serut di sebelah."
+
+Barnaby hanya bisa mengangguk pasrah, pikirannya melayang pada premi asuransi yang akan segera naik.
+
+## Misteri Kelereng Pemberat Kertas
+
+Penyelidikan Profesor Quibble melibatkan pengambilan sampel "marmer" (yang lebih mirip kue gagal daripada batuan sedimen), wawancara mendalam dengan Brenda (yang sebagian besar jawabannya adalah "lima huruf, mendatar, sinonim untuk 'apatis'"), dan pemasangan alat pendeteksi "getaran emosional" yang tampak mencurigakan mirip dengan pemanggang roti tua dengan beberapa kabel tambahan.
+
+Sementara itu, Barnaby, dalam upaya putus asa untuk menemukan penjelasan yang lebih murah daripada "kutukan marmer Italia asli", mulai memeriksa catatan inventaris lama. Di sanalah dia menemukan detail kecil yang terlupakan. Saat pembangunan wahana, para pekerja menemukan sebuah kelereng aneh di lokasi. Bukan kelereng biasa, melainkan bola marmer sempurna, seukuran bola golf kecil, berwarna hitam pekat dengan bintik-bintik emas samar, dan terasa anehnya berat. Karena terlihat menarik dan tidak ada yang tahu asalnya, Barnaby mengambilnya dan menjadikannya pemberat kertas di mejanya yang reyot di kantor taman hiburan. Kelereng itu duduk di sana selama berbulan-bulan, menahan tumpukan tagihan dan surat peringatan, benar-benar tidak berbahaya. Atau begitulah kelihatannya.
+
+Profesor Quibble, setelah berminggu-minggu mengukur "aura kesedihan" dan memetakan "zona keinginan renovasi", menemui jalan buntu. Material dinding itu, setelah dianalisis di laboratorium universitas (yang sebenarnya adalah dapur staf), terbukti tidak lebih dari semen berkualitas rendah dengan pewarna makanan abu-abu. Tidak ada kutukan, tidak ada energi mistis, hanya potensi bahaya kesehatan jika tertelan.
+
+Brenda, yang secara tidak sengaja menumpahkan kopinya ke panel kontrol wahana suatu sore, menemukan sesuatu yang aneh. Ketika dia membersihkan kekacauan itu, dia menyenggol salah satu kabel longgar di bawah panel. Secara bersamaan, lampu kantor Barnaby, yang terlihat dari jendela pos jaga Brenda, berkedip-kedip aneh. Penasaran, dia menyenggol kabel itu lagi. Lampu kantor Barnaby berkedip lagi, dan kali ini, radio di pos jaga Brenda tiba-tiba mulai memainkan lagu balada sedih dari tahun 70-an.
+
+## Penjelasan yang Sangat Tidak Spektakuler
+
+Teori mulai terbentuk di benak Brenda, sebuah teori yang jauh lebih masuk akal daripada kutukan Italia atau petrologi psikosomatik. Dia berjalan ke kantor Barnaby. Di sana, di atas meja, di antara tumpukan kertas, duduklah kelereng hitam berat itu.
+
+"Boleh saya pinjam ini sebentar, Pak Crocket?" tanya Brenda, menunjuk kelereng itu.
+
+Barnaby, terlalu sibuk menghitung potensi kerugian jika dia harus mengganti seluruh "marmer" dengan sesuatu yang benar-benar aman, hanya mengangguk tanpa berpikir.
+
+Brenda membawa kelereng itu kembali ke pos jaganya. Dia meletakkannya di dekat panel kontrol yang terbuka. Seketika, lampu wahana mulai berkedip-kedip tak menentu, dan sistem suara mulai mengeluarkan suara rintihan pelan yang terdengar seperti paus sedang patah hati. Ketika dia menjauhkan kelereng itu, semuanya kembali normal (atau setidaknya, kembali ke tingkat disfungsi normal).
+
+Ternyata, kelereng itu adalah satu-satunya benda marmer *asli* di seluruh taman hiburan. Dan bukan sembarang marmer, tetapi jenis yang sangat langka dengan kandungan logam berat yang tidak biasa, membuatnya sedikit bersifat magnetis dan mampu menginterferensi frekuensi radio rendah. Panel kontrol wahana, yang dirakit dengan standar kualitas yang kurang lebih setara dengan "semoga berhasil", memiliki kabel yang sangat buruk sehingga rentan terhadap gangguan elektromagnetik sekecil apa pun. Kelereng di meja Barnaby, yang kebetulan berada dalam jangkauan efektif medan magnet lemahnya dengan kabel-kabel di wahana, secara acak mengacaukan sistem—menyebabkan lampu berkedip, memutar efek suara yang salah (termasuk, rupanya, rekaman yang dirancang untuk menenangkan anjing peliharaan yang ditinggal sendirian, menjelaskan perasaan sedih para pengunjung), dan mungkin, entah bagaimana, memicu bagian otak yang bertanggung jawab atas keinginan mendadak untuk lantai kamar mandi baru.
+
+Ketika kelereng itu dipindahkan ke ujung lain taman hiburan (dijadikan hiasan di toilet pria dekat wahana komidi putar), semua masalah di Istana Kegelapan Marmer lenyap seketika. Pengunjung keluar dengan ekspresi normal—sedikit kecewa karena wahananya tidak terlalu menakutkan, tetapi tidak lagi dilanda kesedihan mendalam atau keinginan renovasi yang tak tertahankan.
+
+Profesor Quibble sangat kecewa. Teorinya tentang petrologi psikosomatik runtuh, digantikan oleh penjelasan tentang kabel murahan dan kelereng aneh. Barnaby merasa lega karena tidak perlu berurusan dengan kutukan atau tuntutan feng shui, meskipun dia sedikit sedih kehilangan pemberat kertasnya yang unik. Brenda? Dia akhirnya bisa menyelesaikan teka-teki silangnya. Jawabannya, tujuh huruf, menurun, untuk "penjelasan yang sangat membosankan untuk misteri yang tampak rumit", adalah "ANTI KLIMAKS". Dan itu, seperti yang sering terjadi di alam semesta yang penuh dengan ketidakcocokan aneh, adalah akhir dari cerita itu.
+
+---
+**Illustration:** "A dimly lit, slightly decrepit haunted house ride control booth. Brenda, the bored operator with massive headphones, is focused intently on a crossword puzzle. Next to the control panel overflowing with messy wires, a single, heavy black marble sphere with faint gold flecks sits ominously. Outside the booth window, Barnaby Crocket, the stressed park owner, is arguing with Professor Quibble, who is gesturing wildly with a tiny geological hammer towards a wall made of obviously fake, crumbly 'marble'. The overall mood is absurdly mundane despite the 'haunted' setting."

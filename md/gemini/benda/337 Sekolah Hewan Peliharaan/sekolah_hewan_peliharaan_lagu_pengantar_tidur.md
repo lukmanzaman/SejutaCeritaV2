@@ -1,0 +1,50 @@
+# Nada Tidur Para Pengejar Ekor
+
+## Akademi dan Ketidaknyamanan Berbulu Pertama
+
+Akademi Harmoni Hewani Profesor Quentin Quibble bukanlah tempat yang akan Anda temukan di brosur pariwisata lokal, sebagian besar karena tidak ada yang benar-benar yakin apakah itu sepenuhnya legal atau hanya sebuah gudang tua yang disewa oleh seorang pria dengan terlalu banyak waktu luang dan obsesi aneh pada ketenangan fauna domestik. Terletak di antara toko reparasi mesin pemotong rumput yang bangkrut dan tempat parkir bertingkat yang arsitekturnya tampaknya terinspirasi oleh kesedihan, akademi ini menjanjikan transformasi radikal pada hewan peliharaan Anda, dari makhluk pengacau karpet menjadi filsuf berbulu yang merenung.
+
+Saya, Schrödinger, seekor kucing dengan garis keturunan yang diragukan dan kecenderungan untuk menguji hukum fisika dengan menjatuhkan barang-barang dari rak, mendapati diri saya terdaftar di institusi meragukan ini oleh Manusia Saya, Agnes. Agnes, setelah insiden kesekian kalinya di mana saya 'menata ulang' koleksi porselennya menjadi mosaik di lantai, memutuskan bahwa 'harmonisasi' adalah apa yang saya butuhkan. Saya curiga dia hanya ingin beberapa jam tenang tanpa perlu waspada terhadap serangan hendap dari balik sofa.
+
+Profesor Quentin Quibble sendiri adalah pemandangan yang patut direnungkan. Tingginya sedang, dengan rambut yang tampaknya memiliki pendapat sendiri tentang arah gravitasi, dan kecintaan pada rompi rajut berwarna cerah yang bentrok tidak hanya satu sama lain tetapi juga dengan konsep dasar teori warna. "Selamat datang di kuil ketenangan kami!" serunya saat kami tiba, senyumnya begitu lebar hingga tampak seperti bisa menelan seekor chihuahua kecil. "Di sini, kami tidak melatih. Kami... membuka potensi zen!" Saya hanya bisa mendengus, sebuah suara yang saya latih khusus untuk menyampaikan campuran antara penghinaan dan kebosanan eksistensial ringan.
+
+## Kurikulum Aneh dan Senandung yang Meresahkan
+
+Jadwal harian di akademi ini lebih mirip daftar kegiatan retret spiritual yang salah arah daripada sekolah hewan. Ada kelas "Meditasi Mangkuk Kosong," di mana kami diharapkan menatap mangkuk makanan kosong dan merenungkan sifat kefanaan keinginan. Ada juga "Seni Mengabaikan Tupai," sesi praktis yang diadakan di dekat jendela yang menghadap pohon ek yang dihuni oleh keluarga tupai paling provokatif di kota. Yang paling membingungkan adalah "Terapi Menatap Dinding," di mana kami semua duduk berjajar menghadap dinding bercat krem pucat selama dua puluh menit. Profesor Quibble mengklaim ini "membersihkan palet mental." Saya curiga dia hanya kehabisan ide.
+
+Namun, puncak dari setiap hari adalah sesi "Terapi Lagu Pengantar Tidur." Di sebuah ruangan yang remang-remang, dilapisi karpet shaggy berwarna lavender, kami semua akan dibaringkan di atas bantal-bantal empuk (atau dalam kasus saya, saya lebih suka meringkuk di bawah meja, mengamati dengan skeptis). Kemudian, dari speaker tua yang berdengung, mengalunlah melodi yang paling monoton dan tidak bersemangat yang pernah diciptakan. Liriknya, sejauh yang bisa saya tangkap di antara dengkuran seekor bulldog bernama Winston, adalah pengulangan frasa-frasa seperti "tidur nyenyak, bulu lembut" dan "mimpi indah, tanpa cakar." Itu adalah jenis musik yang akan membuat bahkan kopi paling kuat pun menguap dalam keputusasaan.
+
+Awalnya, saya menganggapnya sebagai bagian lain dari absurditas tempat ini. Tapi kemudian saya mulai memperhatikan. Winston si bulldog, yang biasanya menghabiskan waktunya mencoba memakan sepatunya sendiri, kini hanya tergeletak diam, matanya setengah tertutup dengan ekspresi kekosongan yang mendalam. Polly si beo, yang terkenal karena tiruannya yang sempurna terhadap suara alarm mobil, kini hanya bertengger diam, sesekali mengeluarkan bunyi "krook" yang menyedihkan. Bahkan Ricky si hamster, juara bertahan lari roda tiga tahun berturut-turut, kini hanya duduk di sudut kandangnya, menatap serutan kayu seolah-olah sedang mempertimbangkan pilihan hidupnya. Ada sesuatu yang tidak beres. Sesuatu yang berhubungan dengan senandung mengerikan itu.
+
+## Kelesuan Massal dan Hipotesis Konspirasi Kucing
+
+Perlahan tapi pasti, efek lagu itu mulai merayap ke dalam diri saya juga. Keinginan untuk melompat ke atas lemari arsip tertinggi atau menyergap pergelangan kaki Profesor Quibble saat dia lewat mulai memudar, digantikan oleh keinginan yang aneh untuk... tidak melakukan apa-apa. Ini mengkhawatirkan. Tidak melakukan apa-apa adalah pilihan sadar bagi seekor kucing, bukan kondisi yang dipaksakan oleh melodi yang membosankan.
+
+Di rumah, Agnes awalnya senang. "Lihat betapa tenangnya dia!" katanya kepada temannya di telepon. "Profesor Quibble benar-benar ajaib!" Tapi seiring berjalannya waktu, antusiasmenya memudar. Dia mulai meninggalkan bola benang di tempat yang strategis, menggoyang-goyangkan mainan bulu di depan hidung saya, bahkan mencoba memulai permainan kejar-kejaran laser. Saya hanya menatapnya dengan tatapan yang saya pinjam dari Winston, tatapan yang mengatakan, "Apakah semua ini benar-benar perlu?" Saya bisa melihat kerinduan di matanya – kerinduan akan kucing menyebalkan yang dulu dikenalnya.
+
+Pemilik hewan lain juga mulai menyuarakan keprihatinan serupa, meskipun dengan sangat sopan. "Barnaby tampaknya... kehilangan semangatnya sedikit," kata pemilik seekor anjing golden retriever yang dulu selalu bersemangat. Profesor Quibble, dengan senyumnya yang tak tergoyahkan, menepisnya. "Ah, itu hanya fase transisi menuju ketenangan batin yang lebih dalam! Resistensi ego hewani sedang larut!" Jargonnya semakin tidak masuk akal setiap hari.
+
+Saya mulai melakukan 'investigasi' versi kucing. Ini sebagian besar melibatkan tidur di tempat-tempat yang tidak biasa di sekitar akademi, terutama di dekat ruang musik, sambil menjaga satu telinga tetap waspada. Saya mengembangkan teori: Profesor Quibble, dalam usahanya yang salah arah untuk mencapai ketenaran di dunia terapi hewan yang kompetitif, secara tidak sengaja (atau mungkin sengaja?) telah menemukan frekuensi sonik yang menyebabkan lobotomi sementara pada hewan peliharaan. Lagu pengantar tidur itu bukan terapi; itu adalah senjata pemusnah semangat! Tujuannya? Mungkin untuk menciptakan pasukan hewan peliharaan yang patuh untuk mengambil alih industri makanan hewan global. Kedengarannya masuk akal bagi saya saat itu.
+
+## Sabotase Sonata dan Simfoni Kekacauan
+
+Hari penentuan tiba saat sesi lagu pengantar tidur berikutnya. Saya, dengan tekad yang baru ditemukan (didorong oleh mimpi buruk tentang dunia yang hanya diisi oleh kucing yang duduk diam), menyelinap ke dekat pemutar kaset tua yang menjadi sumber malapetaka musikal ini. Sementara Profesor Quibble sedang mendemonstrasikan 'posisi tidur optimal' menggunakan boneka anjing floppy, saya melihat kesempatan saya. Kabel listrik yang berjuntai tampak sangat menarik.
+
+Dengan lompatan yang gesit – sisa-sisa semangat lama saya muncul kembali – saya mendarat di atas meja, pura-pura tertarik pada debu, dan 'secara tidak sengaja' menyenggol kabel daya dengan ekor saya. Steker terlepas dari stopkontak dengan bunyi *pluk* yang memuaskan. Keheningan yang tiba-tiba terasa begitu keras setelah alunan monoton tadi.
+
+Selama beberapa detik, tidak ada yang terjadi. Lalu, perlahan, seperti orkestra yang membangun crescendo, kehidupan kembali ke ruangan itu. Winston si bulldog mengeluarkan gonggongan serak, diikuti oleh serangkaian gonggongan yang lebih antusias saat dia menemukan kembali ketertarikannya pada sepatunya. Polly si beo mulai menirukan suara truk mundur dengan volume penuh. Ricky si hamster melompat ke rodanya dan mulai berlari dengan kecepatan yang akan membuat iri mesin Formula 1. Anjing-anjing lain mulai mengejar ekor mereka, menggonggong pada bayangan, dan secara umum menciptakan tingkat kekacauan yang sehat dan normal.
+
+Profesor Quibble berdiri terpaku, matanya melebar karena tidak percaya, rompi rajutnya tampak bergetar karena shock. Dia mencoba meniup peluit bebeknya, tetapi suaranya tenggelam dalam simfoni kebangkitan hewan yang mulia. Itu adalah pemandangan yang indah. Kekacauan murni dan tak terkendali.
+
+## Epilog: Harmoni dalam Ketidakharmonisan
+
+Ketika Agnes datang menjemput saya sore itu, dia disambut oleh pemandangan Profesor Quibble yang sedang mencoba memisahkan dua anjing beagle yang bertengkar memperebutkan bantal lavender, sementara seekor burung parkit menukik di atas kepalanya. Saya sendiri sedang asyik mempertajam cakar saya di kaki sofa beludru yang malang.
+
+"Schrödinger!" seru Agnes, campuran antara lega dan putus asa dalam suaranya. Dia menggendong saya, dan meskipun saya biasanya tidak menyukainya, saya mengizinkannya kali ini, bahkan memberikan dengkuran kecil sebagai tanda kemenangan.
+
+Di rumah, segalanya kembali normal. Saya kembali menjatuhkan barang-barang, menyergap pergelangan kaki, dan menuntut makanan pada jam 4 pagi. Agnes menghela napas lebih sering, tetapi ada senyum kecil di wajahnya. Rupanya, harmoni sejati tidak terletak pada ketenangan yang dipaksakan, tetapi pada penerimaan kekacauan yang menggemaskan.
+
+Adapun Profesor Quibble dan Akademi Harmoni Hewani-nya? Saya dengar dia mengganti nama sesi itu menjadi "Eksplorasi Diam Meditatif" dan sekarang menggunakan headphone peredam bising untuk hewan. Saya ragu dia pernah mengerti apa yang sebenarnya terjadi dengan lagu pengantar tidurnya. Mungkin memang lebih baik begitu. Beberapa melodi sebaiknya dibiarkan tak terdengar.
+
+---
+**Illustration:** "A chaotic scene inside a brightly colored, slightly dilapidated pet daycare room. A bewildered man in a clashing knitted vest (Professor Quibble) is blowing a duck whistle futilely. Animals are running amok: a bulldog chewing its own foot, a parrot mimicking a car alarm perched on a lampshade, a hamster running frantically in its wheel, dogs chasing tails, and a smug-looking cat (Schrödinger) sharpening its claws on an expensive-looking velvet sofa, while an electrical cord lies unplugged near an old cassette player."

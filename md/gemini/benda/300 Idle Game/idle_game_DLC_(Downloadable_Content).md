@@ -1,0 +1,54 @@
+# Kehidupan Bisa Diunduh Asal Ada Kuota
+
+## Pagi yang Sama Seperti Seribu Pagi Lainnya, Hanya Sedikit Lebih Lembap
+
+Budi Santoso terbangun oleh suara alarm ponselnya, melodi polifonik ceria yang entah kenapa terdengar seperti ancaman terselubung setiap pukul 6:07 pagi. Tujuh menit ekstra itu, pikirnya sambil mengucek mata, adalah kompromi yang ia buat dengan alam semesta, semacam gencatan senjata harian antara keinginan untuk tetap terlelap dalam ketidaksadaran dan tuntutan tak terhindarkan dari sesuatu yang orang sebut "tanggung jawab". Hidup Budi, jika boleh jujur pada diri sendiri (sesuatu yang biasanya ia hindari sebelum kopi kedua), berjalan dalam ritme yang sangat mirip dengan *idle game* yang pernah ia mainkan semalaman suntuk di masa kuliahnya yang penuh penyesalan. Klik tombol 'Bangun'. Dapatkan poin 'Kebersihan Minimal'. Klik tombol 'Sarapan Sereal'. Dapatkan bonus kecil 'Energi Sementara'. Klik tombol 'Berangkat Kerja'. Habiskan poin 'Kesabaran' dalam kemacetan. Dan seterusnya, dan seterusnya, hingga tombol 'Tidur' ditekan, hanya untuk mengulang siklus yang sama besok. Poin-poin yang terkumpul (gaji bulanan, anggukan samar dari atasan, sesekali traktiran bakso dari teman kantor) terasa… yah, ada, tapi tidak benar-benar mengubah *gameplay* secara signifikan. Semuanya berjalan otomatis, nyaris tanpa input sadar, seperti menonton deret angka bertambah pelan di layar sambil berharap sesuatu yang spektakuler terjadi. Sesuatu yang, tentu saja, tidak pernah terjadi.
+
+## Sebuah Email yang Lebih Mencurigakan dari Penjual Obat Kuat di Lampu Merah
+
+Hari itu, di antara rentetan email tagihan, notifikasi media sosial yang menampilkan kebahagiaan palsu orang lain, dan memo kantor tentang "Optimalisasi Penggunaan Stapler", terselip sebuah pesan dengan subjek yang agak kurang ajar: "Bosan dengan Patch Kehidupan Anda Saat Ini? Unduh Konten Baru!" Pengirimnya adalah entitas misterius bernama "Solusi Hidup Instan Corp." (disingkat SHICorp, yang terdengar seperti cegukan korporat). Isinya menjanjikan sesuatu yang begitu absurd sehingga Budi hampir menandainya sebagai spam, kalau saja rasa bosannya tidak sedang berada di level "bersedia mencoba memakan kaktus jika ada yang bilang itu bisa menambah keseruan".
+
+SHICorp, menurut brosur digital mereka yang didesain dengan buruk (menggunakan font Comic Sans dan gambar clipart tahun 90-an), menawarkan "Downloadable Content (DLC) untuk Kehidupan Nyata". Mereka mengklaim, dengan keyakinan seorang penjual karpet terbang, bahwa aspek-aspek kehidupan seperti "Percakapan Menarik", "Petualangan Spontan", "Romansa Tak Terduga", bahkan "Pemahaman Mendalam tentang Filsafat Kuantum (Versi Ringan)" dapat diunduh dan diinstal langsung ke dalam eksistensi seseorang. Prosesnya, tentu saja, melibatkan pengisian formulir online sepanjang 17 halaman (yang menanyakan hal-hal seperti golongan darah, preferensi rasa es krim, dan pendapat tentang teori konspirasi pendaratan di bulan), transfer biaya administrasi yang jumlahnya ganjil (Rp 77.777,-), dan persetujuan terhadap syarat dan ketentuan yang lebih panjang dari kitab suci dan ditulis dalam bahasa hukum yang sepertinya sengaja dirancang untuk menyebabkan sakit kepala migrain.
+
+"Ini pasti penipuan," gumam Budi. Tapi kemudian, sebuah pikiran licik menyelinap masuk, jenis pikiran yang biasanya muncul setelah tegukan ketiga minuman berenergi murah. "Tapi bagaimana jika *tidak*?" Bagaimana jika ini adalah *cheat code* kehidupan yang selama ini ia cari? Lagipula, apa ruginya? Paling-paling ia kehilangan uang sejumlah harga dua mangkuk bakso spesial dan martabak delapan rasa. Sebuah harga yang pantas untuk secercah harapan, bukan? (Narator di kepala Budi, yang suaranya sangat mirip Budi sendiri tetapi dengan nada sedikit lebih optimis dan naif, mengangguk setuju).
+
+## DLC Percakapan: Ketika Template Mengambil Alih
+
+DLC pertama yang Budi coba adalah "Paket Percakapan Menarik Tingkat Pemula". Deskripsinya menjanjikan kemampuan untuk "memecah keheningan canggung dengan anekdot ringan yang relevan" dan "memberikan respons cerdas tanpa terdengar seperti ensiklopedia berjalan". Proses 'instalasi' melibatkan mendengarkan suara statis selama sepuluh menit melalui *earphone* sambil menatap dinding kosong – sebuah aktivitas yang, sejujurnya, tidak terlalu berbeda dari rapat mingguan di kantornya.
+
+Hasilnya… unik. Keesokan harinya, saat bertemu Bu Retno dari divisi akunting di dekat mesin fotokopi, Budi merasakan dorongan aneh untuk berbicara. Otaknya seperti mengakses *database* percakapan yang baru diunduh.
+"Selamat pagi, Bu Retno," sapa Budi, normal sejauh ini.
+"Pagi, Budi," jawab Bu Retno sambil menunggu mesin memanas.
+Keheningan canggung mulai merayap. *Saatnya beraksi*, pikir Budi. DLC teraktivasi.
+"Tahukah Anda," kata Budi dengan nada datar robotik, "bahwa rata-rata kecepatan terbang seekor burung walet tanpa muatan adalah sekitar 35 kilometer per jam?"
+Bu Retno mengerjap. "Oh… benarkah? Saya tidak tahu itu."
+"Fakta menarik lainnya," lanjut Budi, tidak bisa berhenti, seolah *script*-nya berjalan otomatis, "statistik menunjukkan bahwa kemungkinan seseorang disambar petir lebih tinggi daripada memenangkan lotre nasional."
+"Eh… baiklah," kata Bu Retno, perlahan mundur dari mesin fotokopi, melupakan tujuannya semula. "Saya… saya ada perlu mendadak."
+Budi menatap kepergian Bu Retno dengan bingung. DLC itu jelas bekerja, ia *berbicara*, ia menyampaikan *fakta*. Mengapa reaksinya aneh? Mungkin Bu Retno belum mengunduh "Paket Apresiasi Fakta Acak Tingkat Menengah", pikir Budi, mencoba mencari pembenaran rasional untuk kegagalan sosialnya yang spektakuler.
+
+## DLC Petualangan: Tersesat Secara Terstruktur
+
+Tidak kapok, Budi memutuskan mencoba DLC yang lebih ambisius: "Paket Petualangan Akhir Pekan Ekstrem (Level Rendah)". Ia membayangkan dirinya mendaki gunung, arung jeram, atau setidaknya menemukan kafe tersembunyi yang *instagrammable*. Proses 'instalasi' kali ini melibatkan berjalan memutari blok rumahnya tiga kali sambil memakai topi kerucut pesta ulang tahun – tetangganya menatap curiga, mungkin mengira Budi sedang direkrut oleh sekte pemuja es krim.
+
+Sabtu pagi, aplikasi SHICorp di ponselnya memberikan instruksi pertama: "Berjalanlah ke arah matahari terbit selama 17 menit. Abaikan semua jalur pejalan kaki." Budi, dengan semangat seorang penjelajah yang salah kostum (ia memakai sandal jepit dan celana pendek), mematuhinya. Ini membawanya melewati taman bermain anak-anak (di mana ia dicurigai sebagai penculik mainan ayunan), melintasi halaman belakang rumah orang (yang diteriaki pemiliknya), dan berakhir di depan sebuah tembok tinggi berlumut di belakang kompleks pertokoan tua. Instruksi berikutnya: "Panjat tembok ini menggunakan teknik 'Kepiting Mabuk'." Budi menatap tembok itu, lalu ke ponselnya. Tidak ada penjelasan teknik 'Kepiting Mabuk'. Setelah lima belas menit mencoba menempelkan diri ke tembok seperti cicak kelebihan berat badan, ia menyerah dan mencari jalan memutar. Serangkaian instruksi absurd lainnya membawanya ke halte bus yang sudah tidak terpakai, sebuah lapangan parkir kosong tempat seekor kucing menatapnya dengan tatapan menghakimi, dan akhirnya, kembali ke depan pintu rumahnya sendiri, tepat saat matahari terbenam. Ia lelah, kotor, dan hanya berhasil 'berpetualang' dalam radius 500 meter dari tempat tidurnya. Ini jelas bukan petualangan ekstrem, kecuali jika 'ekstrem' yang dimaksud adalah ekstrem membosankan.
+
+## Kegagalan Romantis yang Terprogram
+
+Puncak dari eksperimen Budi dengan SHICorp adalah ketika ia, dalam momen putus asa dan diskon 50%, membeli "Paket Romansa Spontan (Diskon Spesial!)". Proses 'pengunduhan' adalah yang paling aneh sejauh ini. Ia harus menyanyikan *jingle* iklan deterjen di depan cermin selama lima menit, mengganti semua kaus kakinya dengan pasangan yang belang, dan mengirim email kosong ke alamat acak yang disediakan aplikasi.
+
+Keesokan harinya, aplikasi memberinya misi: "Dekati individu pertama yang Anda lihat mengenakan sesuatu berwarna kuning cerah. Ucapkan kalimat: 'Langit mungkin biru, sepatu Anda mungkin kotor, tapi apakah takdir kita bertemu di persimpangan roti bakar?'" Budi merasa konyol, tapi ia sudah membayar. Ia menunggu di dekat kedai kopi favoritnya. Tak lama, seorang wanita berjaket kuning cerah lewat. Budi menarik napas dalam-dalam, mengumpulkan keberanian, dan mendekat.
+"Permisi," katanya, jantungnya berdebar. Wanita itu menoleh.
+"Ya?"
+"Langit mungkin biru," Budi memulai, suaranya sedikit bergetar, "sepatu Anda mungkin kotor…" Ia melirik sepatu wanita itu, yang ternyata sangat bersih. "...tapi apakah takdir kita bertemu di persimpangan roti bakar?"
+Wanita itu menatapnya dengan ekspresi campuran antara bingung, kasihan, dan sedikit ngeri. "Maaf?"
+"Roti bakar," ulang Budi, menyadari betapa bodohnya itu terdengar. "Persimpangan… takdir?"
+Wanita itu menggeleng pelan. "Saya rasa Anda salah orang. Dan saya alergi gluten." Ia berjalan cepat menjauh, meninggalkan Budi berdiri termangu di trotoar, merasa lebih kesepian dari sebelumnya. Paket Romansa Spontan ternyata lebih menghasilkan Penolakan Cepat daripada koneksi jiwa.
+
+## Epilog yang Sama Membingungkannya
+
+Beberapa bulan kemudian, Budi masih menjalani hidup *idle game*-nya. Klik, klik, klik. Namun, sesuatu terasa berbeda. Atau setidaknya, itulah yang ia katakan pada dirinya sendiri. Ia masih menggunakan aplikasi SHICorp sesekali, meskipun DLC yang ia unduh lebih sering menghasilkan kekacauan daripada keajaiban. Ia mengklaim bahwa percakapan anehnya adalah bentuk "humor eksentrik", petualangannya yang gagal adalah "eksplorasi urban mikro", dan penolakan romantisnya adalah "latihan membangun ketahanan emosional".
+
+Apakah SHICorp itu nyata? Apakah DLC itu benar-benar mengubah sesuatu dalam otaknya, atau hanya memberinya alasan untuk bertingkah aneh? Apakah ini semua hanya efek plasebo raksasa yang dijalankan oleh beberapa *scammer* cerdas di ruang bawah tanah entah di mana? Atau, kemungkinan yang paling mengganggu, apakah DLC itu *bekerja persis seperti yang diiklankan*, hanya saja Budi terlalu Budi untuk bisa memanfaatkannya dengan benar? Narator di kepalanya (yang masih terdengar seperti Budi) tidak memberikan jawaban pasti, hanya sebuah senyum samar yang ambigu dan tagihan bulanan otomatis dari SHICorp yang terus datang. Hidup mungkin tidak menjadi lebih baik, tapi setidaknya, sekarang ada biaya langganannya.
+
+---
+**Illustration:** "A slightly disheveled man in mismatched socks nervously trying to recite a bizarre pickup line ('Did destiny meet us at the crossroads of toast?') to a confused woman in a bright yellow jacket on a busy sidewalk. The man is holding a phone displaying a glitchy app interface from 'Instant Life Solutions Corp.' with nonsensical progress bars. The overall mood is awkwardly humorous and surreal."

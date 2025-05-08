@@ -1,0 +1,32 @@
+# Getaran Alpukat Kosmik
+
+## Sebuah Alat Dapur Dengan Ambisi Berlebihan
+
+Barnaby Button adalah tipe pria yang percaya bahwa kemajuan teknologi bisa diukur dari jumlah tombol pada peralatan dapurnya. Oleh karena itu, ia baru saja menjadi pemilik bangga dari "OmniBlend Vortex Pro Max 9000", sebuah blender yang brosurnya menjanjikan kemampuan melumat "apa saja dari strawberry hingga keraguan eksistensial" (meskipun Barnaby curiga bagian terakhir itu lebih bersifat metaforis, atau mungkin hanya kesalahan terjemahan dari brosur asli berbahasa Klingon). Blender itu memiliki lebih banyak pengaturan daripada panel kontrol pesawat ulang-alik kelas menengah, termasuk mode misterius berlabel "Resonansi Sub-Atomik" yang, menurut buku manual setebal kamus, "sebaiknya tidak digunakan saat ada hewan peliharaan kecil atau porselen antik dalam radius lima belas meter."
+
+Hari itu, Barnaby memutuskan untuk menaklukkan alpukat yang tampak sangat keras kepala. Alpukat itu dibelinya tiga minggu lalu dengan janji "matang sempurna dalam dua hari," namun hingga kini masih sekeras batu bata dan memancarkan aura permusuhan pasif-agresif. "Inilah saatnya, wahai buah iblis hijau," gumam Barnaby, memasukkan alpukat itu ke dalam tabung OmniBlend yang terbuat dari bahan yang terdengar seperti campuran polikarbonat dan optimisme berlebihan. Ia menekan tombol "Pulverize++", mengabaikan peringatan halus tentang porselen antik (ia tidak punya) dan hewan peliharaan kecil (ikan masnya, Kevin, tampak cukup tangguh).
+
+Apa yang terjadi selanjutnya sulit digambarkan dengan kosakata standar. Alih-alih suara blender biasa, yang terdengar adalah kombinasi unik antara geraman macan kumbang yang sedang kesal, dengungan frekuensi rendah yang membuat gigi Barnaby bergemeletuk, dan sedikit nada sumbang dari konser biola yang dimainkan oleh sekawanan bajing mabuk. Seluruh apartemen bergetar. Kevin si ikan mas tampak berputar-putar di akuariumnya dengan ekspresi yang bisa diartikan sebagai "akhir zaman sudah dekat."
+
+## Optik yang Terganggu dan Pandangan yang Tak Terduga
+
+Getaran dahsyat itu, selain gagal melumatkan alpukat terkutuk (yang kini hanya tergores sedikit dan tampak lebih mengejek), berhasil melakukan sesuatu yang jauh lebih signifikan. Di sudut ruangan, sebuah teleskop murah yang dibeli Barnaby beberapa tahun lalu dalam fase singkat ketertarikannya pada astronomi (yang berakhir setelah ia menyadari bahwa sebagian besar bintang terlihat seperti titik putih membosankan) bergeser dari dudukannya. Teleskop itu, yang biasanya diarahkan ke langit-langit dengan penuh keputusasaan, kini miring ke bawah, mengarah tepat ke jendela apartemen seberang.
+
+Setelah dengungan OmniBlend mereda dan Barnaby berhasil meyakinkan Kevin bahwa itu bukan pertanda kiamat (setidaknya, bukan kiamat *ikan*), ia menyadari posisi baru teleskopnya. Didorong oleh rasa ingin tahu yang samar dan kebosanan pasca-kegagalan alpukat, Barnaby mendekat dan mengintip melalui lensa okuler.
+
+Alih-alih konstelasi Andromeda atau cincin Saturnus, yang dilihat Barnaby adalah interior kulkas milik tetangganya, Nyonya Esmeralda Higginsbottom. Bukan sembarang pemandangan kulkas biasa. Di rak paling atas, di sebelah sekotak susu kedaluwarsa dan sepotong keju yang tampak curiga, duduklah seekor siput. Bukan sekadar siput biasa. Siput ini memakai helm balap mini berwarna merah menyala dan sedang berlari di atas treadmill berukuran sangat kecil yang tampaknya dibuat khusus. Di dinding kulkas tertempel grafik performa bertuliskan "Latihan Harian 'Kilat': Target Kecepatan Sub-Licht".
+
+Barnaby mundur dari teleskop, berkedip beberapa kali. Mungkin OmniBlend tidak hanya menggetarkan apartemen, tapi juga realitas itu sendiri? Ia mengintip lagi. Ya, siput itu masih di sana, kaki mungilnya bergerak dengan kecepatan impresif di atas treadmill mini. Keringat (atau lendir?) tampak berkilauan di bawah cahaya lampu kulkas yang redup.
+
+## Misteri Tetangga Sebelah dan Konspirasi Gastropoda
+
+Nyonya Higginsbottom selalu tampak seperti pensiunan guru yang manis dan tidak berbahaya, yang hobi utamanya adalah merajut penutup teko teh yang mengerikan dan mengeluhkan harga biskuit jahe. Barnaby tidak pernah menyangka bahwa di balik fasad kelembutan itu tersembunyi seorang manajer tim balap siput ilegal (atau setidaknya, sangat aneh).
+
+Pikiran Barnaby berputar. Apakah ini semacam liga rahasia? Apakah ada taruhan besar yang terlibat? Apakah susu kedaluwarsa itu adalah minuman energi khusus siput? Dan yang terpenting, mengapa di dalam kulkas? Apakah suhu dingin meningkatkan performa gastropoda? Pertanyaan-pertanyaan ini berkerumun di benaknya seperti lalat di sekitar… yah, sesuatu yang sangat menarik bagi lalat.
+
+Tiba-tiba, buku manual OmniBlend yang tebal jatuh dari meja, terbuka di halaman yang menjelaskan mode "Resonansi Sub-Atomik". Di sana, dalam cetakan kecil di bagian bawah, tertulis: *"Peringatan Tambahan: Penggunaan mode ini secara tidak sengaja dapat menyelaraskan frekuensi optik dengan medan kuantum kulkas rumah tangga dalam radius dua puluh meter. Pabrikan tidak bertanggung jawab atas penemuan tak terduga terkait isi lemari es tetangga, termasuk namun tidak terbatas pada: eksperimen kuliner yang gagal, koleksi saus sambal yang berlebihan, atau program pelatihan rahasia untuk invertebrata berkinerja tinggi."*
+
+Barnaby menatap blender itu, lalu ke teleskop, lalu ke arah jendela Nyonya Higginsbottom. Alpukat yang masih utuh di dalam blender seolah menyeringai padanya. Ternyata, kemajuan teknologi tidak hanya diukur dari jumlah tombol, tapi juga dari potensi absurditas yang bisa dihasilkannya. Ia bertanya-tanya apakah ada mode di OmniBlend untuk membuat kopi yang sangat kuat. Ia merasa akan membutuhkan banyak kafein untuk memproses semua ini. Mungkin ia harus mulai mengawasi Kevin lebih dekat – jangan-jangan ikan mas itu juga punya agenda tersembunyi.
+
+---
+**Illustration:** "A slightly bewildered man peering through a cheap telescope pointed directly into the brightly lit interior of a refrigerator visible through a window across the way. Inside the fridge, a large snail wearing a tiny red racing helmet is running determinedly on a miniature treadmill next to a carton of milk and a suspicious-looking block of cheese. The scene is mundane yet utterly absurd, with a ridiculously complex blender sitting ominously in the foreground."

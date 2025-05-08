@@ -1,0 +1,40 @@
+# Perihal Produktivitas Pasif di Ruang Publik Hijau
+
+## Sebuah Bangku Taman dan Ambisi Minimalis
+
+Barnaby Pringadi memiliki satu ambisi sederhana dalam hidup: menduduki bangku taman favoritnya di Taman Harmoni Lestari setidaknya selama dua jam setiap sore. Bukan ambisi yang mengguncang dunia, memang, tapi bagi Barnaby, itu adalah puncak pencapaian eksistensial. Taman Harmoni Lestari sendiri adalah sebuah anomali urban; sebuah petak hijau yang lebih terkenal karena papan-papan peraturannya yang berjumlah lebih banyak dari spesies tanamannya daripada keindahannya. Ada aturan tentang sudut kemiringan bersandar, volume tawa yang diperbolehkan, bahkan klasifikasi remah roti berdasarkan ukuran partikel untuk memberi makan unggas (Lihat: Peraturan Daerah No. 1138/Sub-Bagian Merpati/Ayat 4c).
+
+Suatu Selasa sore yang cerah dan tidak menaruh curiga, Barnaby berhasil mengamankan BKTF (Bangku Kayu Taman Favorit) miliknya. Namun, sesuatu terasa janggal. Bangku itu tampak... lebih mengkilap dari biasanya. Bukan sekadar bersih, tapi memancarkan aura samar kepuasan material. Lalu, setiap kali seekor merpati – makhluk yang biasanya hanya berfungsi sebagai mesin pembuat noda biologis – mendarat di dekatnya, terdengar bunyi *‘cling’* samar, seperti notifikasi ponsel yang sangat sopan. Barnaby merasakan dorongan aneh yang tak bisa dijelaskan untuk menepuk sandaran lengan bangku. Ia menepisnya sebagai efek samping dari teh kamomil yang diminumnya pagi itu.
+
+## Akumulasi Sumber Daya dan Birokrasi Merpati
+
+Hari-hari berikutnya, keanehan itu tidak menghilang; malah bermetastasis. Barnaby memperhatikan pengunjung taman lainnya. Seorang wanita paruh baya menatap petak bunga anyelir dengan intensitas seorang pialang saham yang memantau indeks Nasdaq, sesekali mengangguk puas seolah baru saja mendapatkan ‘poin bonus’. Di sudut lain, seorang pria muda dengan cermat menghitung jumlah kotoran merpati di jalur setapak, mencatatnya dalam buku catatan kecil dengan ekspresi konsentrasi penuh.
+
+Tentu saja, anomali ini tidak luput dari perhatian Pak Joko, Kepala Seksi Pengawasan dan Penertiban Taman (KSPPT), seorang pria yang dedikasinya pada peraturan hanya bisa disaingi oleh kecintaannya pada seragam khaki-nya yang kaku. Berbekal Buku Panduan Regulasi Taman Jilid 7B, Sub-seksi 12-alpha (tentang Aktivitas Mencurigakan yang Tidak Terdefinisi Secara Spesifik), Pak Joko mulai berkeliling, mencoba mendenda orang-orang atas pelanggaran baru yang ia ciptakan di tempat: "Akumulasi Sumber Daya Pasif Tanpa Izin". Usahanya sebagian besar gagal karena tidak ada yang mengerti apa maksudnya, termasuk Pak Joko sendiri.
+
+Sementara itu, BKTF milik Barnaby mulai memproduksi kerikil-kerikil kecil yang bulat sempurna dan berkilau secara berkala. Kerikil itu muncul begitu saja di permukaan kayu, seolah bangku itu sedang bertelur. Barnaby, tanpa tahu mengapa, mulai mengumpulkannya dalam kantong celananya. Rasanya seperti hal yang benar untuk dilakukan. Ia juga memperhatikan bahwa merpati-merpati di taman itu mulai menunjukkan tingkat organisasi yang mengkhawatirkan. Mereka tidak lagi sekadar berjalan acak; terkadang mereka berbaris dalam formasi V kecil sebelum bubar kembali ke kekacauan biasa. Seekor merpati tertentu, yang dapat dikenali dari bulu lehernya yang sedikit berwarna-warni seperti tumpahan oli (mari kita sebut dia Merpati Iridescent), tampaknya ‘menjatuhkan’ kerikil yang lebih besar dan lebih berkilau setiap kali mendekati Barnaby. Ini jelas melanggar Perda No. 1138/Sub-Bagian Merpati/Ayat 7 tentang Distribusi Benda Asing oleh Fauna Taman.
+
+Puncak keanehan terjadi ketika air mancur utama taman, yang biasanya hanya menyemburkan air keruh beraroma kaporit, tiba-tiba mulai memancarkan semburan limun bersoda rasa anggur. Seorang remaja yang terpaku pada ponselnya, yang entah bagaimana memiliki kosakata untuk fenomena ini, berseru, “Whoa! *Rare Resource Spawn Event!*” sebelum mencoba menampung limun itu dengan topinya.
+
+## Pemicu Prestise dan Konfeti Kewenangan
+
+Pak Joko, yang akhirnya menemukan pelanggaran yang bisa ia artikulasikan ("Pengambilan Cairan Non-Standar dari Fasilitas Taman"), mendekati remaja itu dengan buku dendanya teracung. Namun, sebelum ia sempat menulis, ia melihat Barnaby sedang memungut kerikil berkilau super besar yang baru saja dijatuhkan oleh Merpati Iridescent tepat di kakinya.
+
+"Aha!" seru Pak Joko, mengalihkan targetnya. "Saudara Barnaby Pringadi! Anda tertangkap basah melakukan Akumulasi Kerikil Ilegal Tingkat Lanjut!"
+
+Tepat saat Pak Joko membuka buku dendanya ke halaman yang relevan, remaja tadi berteriak lagi, lebih keras, "Dude! *Prestige Event Triggered!*"
+
+Seketika, patung perunggu di tengah taman – sebuah monumen absurd yang didedikasikan untuk 'Ketidakaktifan Sipil yang Terpuji' dan memiliki plakat berkarat yang tidak pernah dibaca siapa pun – mulai bersinar lembut dengan cahaya hijau pucat. Dan kemudian, hal yang paling membingungkan terjadi: setiap orang di taman, termasuk Barnaby dan Pak Joko, secara serempak dan tanpa sadar menggaruk daun telinga kiri mereka selama tepat tiga detik. Itu adalah tindakan massal yang begitu sinkron dan begitu tidak berarti sehingga terasa sangat signifikan.
+
+Saat garukan kolektif itu berakhir, buku denda di tangan Pak Joko meledak, bukan dengan api, tetapi dengan semburan konfeti warna-warni yang beterbangan riang di udara sore.
+
+## Kembalinya Kenormalan yang Meragukan
+
+Cahaya patung meredup. Air mancur kembali menyemburkan air keruh biasa (meskipun mungkin sedikit lebih berbuih dari biasanya). Kerikil-kerikil berhenti muncul. Merpati Iridescent terbang ke dahan pohon terdekat dan mulai membersihkan bulunya seolah tidak terjadi apa-apa. Kerumunan orang di taman tampak bingung sesaat, lalu mengangkat bahu secara kolektif dan kembali ke aktivitas mereka sebelumnya, meskipun dengan perasaan puas yang samar dan tak dapat dijelaskan, seolah-olah mereka baru saja menyelesaikan level sulit dalam permainan yang tidak mereka sadari sedang mereka mainkan.
+
+Barnaby diam-diam mengantongi kerikil terakhirnya. Ia masih tidak tahu untuk apa kerikil itu, tapi rasanya penting. Pak Joko berdiri terpaku, menatap sisa-sisa buku dendanya yang kini menjadi tumpukan konfeti di kakinya dengan ekspresi campuran antara ngeri dan kebingungan birokratis.
+
+Barnaby terus mengunjungi Taman Harmoni Lestari setiap sore. Keanehan besar telah mereda, kembali ke tingkat absurditas latar belakang yang biasa. Kadang-kadang, BKTF-nya masih tampak sedikit lebih berkilau dari seharusnya. Sesekali, seekor merpati mungkin terlihat mengedipkan mata padanya (meskipun itu mungkin hanya efek cahaya). Hidup kembali normal, atau setidaknya, senormal mungkin di taman yang dikelola oleh peraturan tentang sudut kemiringan bersandar. Mungkin 'permainan' itu telah berakhir, atau mungkin hanya berpindah lokasi ke Perpustakaan Kota, di mana para pustakawan sekarang mungkin secara tidak sadar mengumpulkan poin untuk setiap desibel keheningan yang mereka tegakkan. Barnaby menyimpulkan bahwa taman, pada dasarnya, adalah tempat yang aneh, penuh dengan sistem tak terlihat dan tujuan yang tidak jelas, paling baik dinikmati dengan tingkat partisipasi pasif yang membingungkan. Dan mungkin, hanya mungkin, kerikil-kerikil itu akan berguna suatu hari nanti. Atau tidak. Siapa yang tahu?
+
+---
+**Illustration:** "A surreal city park scene at its climax: a bronze statue of a man lounging passively glows with a faint green light. Around it, diverse park-goers (an old lady, a teenager, a man in a suit like Barnaby) are all simultaneously scratching their left ears with bewildered yet focused expressions. A park warden in a khaki uniform stares in horror as his official-looking book explodes into colorful confetti. Near Barnaby's feet lies a ridiculously shiny, large pebble dropped by a pigeon with iridescent neck feathers perched on the glowing statue's head. The fountain in the background is sputtering fizzy purple lemonade. The overall style is slightly cartoonish, absurd, and brightly lit by the afternoon sun."

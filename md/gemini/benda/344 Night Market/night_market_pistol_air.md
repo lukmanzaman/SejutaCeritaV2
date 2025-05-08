@@ -1,0 +1,80 @@
+# Pertarungan Basah di Pasar Senggol Rembulan
+
+Pasar Senggol Rembulan bukanlah pasar malam biasa, meskipun ia berusaha keras meyakinkan orang luar bahwa ia hanyalah kumpulan lapak pedagang kaki lima yang menjual kaus kaki bergambar pahlawan super lokal yang diragukan keaslian lisensinya dan arum manis yang bersinar lebih terang dari lampu neon di sebelahnya. Namun, bagi para pengunjung tetap dan penduduk sekitar Kelurahan Mekar Jaya Asri Sejahtera Sentosa (nama yang dipilih melalui sayembara sengit melibatkan adu pantun dan lempar gasing), pasar ini adalah arena sakral tempat berlangsungnya peristiwa tahunan yang paling ditunggu-tunggu: Perlombaan Siram Universal. Sebuah ajang adu ketangkasan menggunakan pistol air yang, entah bagaimana, telah berevolusi dari sekadar permainan anak-anak menjadi kompetisi penuh gengsi dengan senjata yang memiliki efek samping lebih aneh daripada ramuan penumbuh kumis instan yang dijual di lapak paling ujung.
+
+## ## Malam Keramat dan Aroma Asinan Bogor Meragukan
+
+Malam itu, udara Pasar Senggol Rembulan terasa berbeda. Lebih lembap, mungkin karena antisipasi akan hujan lokal buatan manusia bersenjata plastik, atau mungkin karena lapak asinan Bogor Pak Cecep menggunakan cuka yang difermentasi selama tiga siklus bulan purnama menggunakan metode yang dirahasiakannya rapat-rapat (gosipnya melibatkan nyanyian sumbang dan tatapan intens). Aroma gula gosong dari kerak telor bercampur dengan wangi melati samar dari penjual kembang tujuh rupa untuk keperluan non-mistis (katanya untuk aromaterapi dompet), menciptakan simfoni olfaktori yang unik dan sedikit membingungkan.
+
+Di tengah keramaian itu, dua sosok legendaris pasar malam mempersiapkan diri. Pertama adalah Pak Bronto, pria paruh baya dengan kumis melintang yang kerapiannya berbanding terbalik dengan lapaknya yang menjual "Jamu Peningkat Kepercayaan Diri Sesaat" dan "Kristal Pembawa Keberuntungan Spesifik Hari Selasa". Pak Bronto tampak tenang, memoles pistol air model lawasnya yang terbuat dari logam aneh berwarna perunggu kusam, yang konon mampu menembakkan air dengan tekanan cukup untuk membuat targetnya lupa cara mengikat tali sepatu selama lima menit. Nama pistolnya: "Si Lembayung Senja". Jangan tanya kenapa. Pak Bronto hanya akan tersenyum misterius dan menawarkan diskon untuk batu akik penangkal cegukan.
+
+Pesaing utamanya adalah Bu Laksmi, ratu gudeg Pasar Senggol Rembulan yang gudegnya terkenal seantero kelurahan karena rasa manisnya yang pas dan nangkanya yang empuk secara konsisten, sebuah pencapaian yang menurut para ahli kuliner lokal setara dengan menemukan kaus kaki yang hilang di mesin cuci. Bu Laksmi, dengan celemek bergambar kucing naik sepeda motor, tampak mengkalibrasi pistol air raksasanya yang berwarna merah muda menyala dengan aksen emas imitasi. Pistol itu, yang dijulukinya "Merona Membara 3000" (versi tahun lalu bernama "Merona Membara 2000 SE Plus"), dikenal karena semprotannya yang tidak hanya deras, tapi juga kadang-kadang menyebabkan korban mengalami keinginan mendadak untuk berbicara dengan aksen pesisir utara selama beberapa jam.
+
+Perlombaan Siram Universal tahun ini menjanjikan hadiah utama yang lebih menggiurkan dari biasanya: prototipe legendaris "Aqua Magnum 9001", sebuah pistol air mitos yang rumornya beredar di forum-forum daring pecinta pertempuran air amatir. Konon, Aqua Magnum 9001 tidak hanya memiliki jangkauan tembak yang melampaui nalar sehat, tetapi juga mampu mengubah air biasa menjadi air soda berperisa sarsaparila secara spontan saat ditembakkan. Sebuah fitur yang, meskipun terdengar sepele, dianggap revolusioner oleh komunitas penggemar minuman bersoda rumahan.
+
+## ## Babak Penyisihan: Baptisan Kejutan dan Rambut Pelangi Sementara
+
+Perlombaan dimulai tepat pukul sembilan malam, ditandai dengan bunyi letusan balon air raksasa yang dipecahkan oleh ketua panitia, Pak Lurah Setyadi, yang mengenakan topi berbentuk corong es krim. Arena utama adalah alun-alun kecil di tengah pasar, yang kini dipenuhi tong-tong air strategis dan beberapa penghalang berupa tumpukan ban bekas yang dicat warna-warni ceria.
+
+Babak penyisihan berlangsung cepat dan brutal, dalam arti sebrutal mungkin untuk sebuah pertarungan pistol air. Para peserta, mulai dari remaja tanggung berseragam sekolah yang sudah sedikit lusuh hingga bapak-bapak pensiunan yang mencari sensasi selain menonton berita pagi, saling menyemprot dengan antusiasme yang biasanya hanya terlihat saat ada diskon minyak goreng besar-besaran.
+
+Pak Bronto melaju mulus. Dengan gerakan yang tenang dan efisien, ia melumpuhkan lawan-lawannya satu per satu. Tembakan Si Lembayung Senja memang tidak spektakuler, tapi efek sekundernya yang membuat lawan linglung sejenak terbukti efektif. Seorang pemuda berjaket denim harus keluar dari arena setelah tiga kali mencoba mengikat tali sepatunya yang ternyata jenis selop. Lawan lain, seorang ibu-ibu penjual pecel lele, tiba-tiba berhenti menyerang dan mulai merapikan dagangan imajiner di udara setelah terkena semprotan Pak Bronto di bagian pelipis.
+
+Bu Laksmi, di sisi lain, mengandalkan kekuatan dan intimidasi. Merona Membara 3000 miliknya menyemburkan air layaknya hidran kebakaran mini. Seorang peserta malang yang mencoba menyerangnya dari belakang harus rela rambutnya berubah warna menjadi pelangi gradasi selama sepuluh menit (efek samping lain yang tidak terdokumentasi dari Merona Membara 3000). Yang lain menyerah setelah merasakan tekanan air yang membuat mereka merasa seperti baru saja berenang melawan arus Sungai Progo saat banjir. Beberapa penonton bahkan melaporkan mendengar korban Bu Laksmi tiba-tiba mengumpat dalam dialek Tegal yang kental sebelum akhirnya mundur teratur.
+
+Di antara kekacauan itu, muncullah Si Kuncir, bocah misterius berusia sekitar sepuluh tahun dengan rambut kuncir ikonik yang menantang gravitasi. Tidak ada yang tahu pasti siapa Si Kuncir atau dari mana asalnya. Ia muncul begitu saja di Pasar Senggol Rembulan beberapa tahun lalu, kadang membantu Pak Bronto menyortir batu akik, kadang membantu Bu Laksmi mengipasi arang sate, kadang hanya duduk di atas tumpukan karung goni sambil membaca buku filsafat tingkat lanjut (atau mungkin hanya komik dengan sampul yang menipu). Dalam Perlombaan Siram Universal, Si Kuncir adalah variabel bebas. Ia tidak terdaftar sebagai peserta, tapi ia ada di mana-mana, kadang memberikan informasi taktis yang anehnya akurat kepada salah satu pihak, kadang sengaja menumpahkan ember berisi air di jalur peserta favorit. Malam itu, ia terlihat cekikikan sambil mengarahkan cermin kecil untuk memantulkan sinar lampu ke mata seorang peserta yang sedang membidik Bu Laksmi. Peserta itu gagal total dan malah menyemprot Pak Satpam Sentosa.
+
+## ## Intermezzo Filosofis Pak Satpam dan Invasi Bebek Karet Raksasa
+
+Pak Satpam Sentosa, seorang pria kurus berkumis tipis yang selalu membawa buku catatan kecil dan pensil, menghela napas panjang saat semprotan air dingin mengenai seragamnya. Ia tidak marah, hanya sedikit kecewa. "Ah," gumamnya sambil menyeka air dari kacamatanya. "Seperti kata filsuf obskur abad ke-17, Gregorius Bingung, 'Kelembapan yang tak terduga adalah metafora bagi ketidakpastian fundamental dalam tatanan kosmik, atau mungkin sekadar tanda bahwa atap bocor.' Dalam kasus ini, jelas yang kedua, eh, maksud saya, yang pertama... tapi disebabkan oleh pistol air." Ia mencatat sesuatu di buku kecilnya sebelum kembali mengawasi kerumunan dengan tatapan bijaksana yang sedikit lelah.
+
+Sementara Pak Satpam merenungkan makna kebasahan eksistensial (maaf, maksudnya kebasahan fundamental), sebuah insiden tak terduga terjadi. Bebek karet raksasa berwarna kuning cerah, yang biasanya menjadi maskot lapak permainan lempar gelang Pak Udin, tiba-tiba terlepas dari tambatannya. Entah karena angin malam yang aneh, sabotase Si Kuncir, atau bebek itu sendiri memutuskan sudah saatnya ia melihat dunia, ia mulai bergulir perlahan melintasi arena pertempuran.
+
+Ukurannya yang masif (setinggi orang dewasa dan lebar dua gerobak bakso) menciptakan kekacauan baru. Para peserta harus menghindar, mengubah strategi, dan beberapa bahkan mencoba menggunakan bebek itu sebagai perisai bergerak, dengan hasil yang beragam. Pak Bronto nyaris tergencet, namun berhasil menghindar dengan kelincahan yang mengejutkan untuk seorang penjual jamu. Bu Laksmi, sebaliknya, melihat peluang. Dengan teriakan perang yang menggelegar ("Rasakno iki, Bebek Kuning Sialan!"), ia menembakkan Merona Membara 3000 tepat ke katup udara si bebek.
+
+Bukannya meletus, bebek itu malah mengeluarkan suara desisan panjang dan mulai terbang tak terkendali di atas pasar malam, menyemburkan sisa udara dari katupnya seperti jet propulsi darurat. Ia melayang rendah, menabrak beberapa lampu hias, menyebabkan hujan kelopak bunga kertas, sebelum akhirnya mendarat dengan lembut di atas tumpukan hadiah hiburan (kebanyakan gantungan kunci berbentuk terong ungu). Insiden bebek ini, meskipun singkat, cukup untuk mengeliminasi tiga peserta lagi yang terlalu sibuk tertawa atau panik.
+
+## ## Final Sengit: Jamu vs Gudeg, Sarsaparila vs Aksen Pesisir
+
+Setelah serangkaian duel absurd lainnya (termasuk satu yang melibatkan negosiasi sengit tentang definisi "area vital" yang boleh disemprot), hanya tersisa dua finalis: Pak Bronto dan Bu Laksmi. Alun-alun dibersihkan, tong-tong air diisi ulang, dan ketegangan terasa lebih pekat dari kuah gudeg Bu Laksmi yang sudah dimasak semalaman.
+
+Di satu sisi, Pak Bronto berdiri tenang, Si Lembayung Senja di tangannya terasa dingin dan mantap. Di sisi lain, Bu Laksmi menyeringai lebar, Merona Membara 3000 siap ditembakkan. Hadiah utama, Aqua Magnum 9001 yang legendaris, dipajang di atas podium darurat yang terbuat dari peti kayu bekas buah naga. Pistol itu tampak sederhana, berwarna perak metalik dengan desain minimalis, tapi aura kekuatannya terasa samar-samar, seperti bau ozon sebelum badai atau aroma roti bakar yang hampir gosong.
+
+"Sudah siap mengakui keunggulan gudegku... eh, maksudku, pistol airku, Bronto?" tantang Bu Laksmi, suaranya menggema.
+
+Pak Bronto hanya tersenyum tipis. "Ketenangan adalah kunci, Laksmi. Seperti memilih batu akik yang tepat untuk meredakan sakit pinggang. Terburu-buru hanya akan menghasilkan pilihan yang suboptimal."
+
+Pertarungan dimulai. Kali ini bukan sekadar saling semprot membabi buta. Ini adalah duel taktis. Pak Bronto bergerak lincah, memanfaatkan penghalang ban bekas, menembakkan semprotan presisi yang memaksa Bu Laksmi terus bergerak. Bu Laksmi membalas dengan rentetan tembakan kuat, mencoba mengurung Pak Bronto dengan volume air.
+
+Satu tembakan Bu Laksmi mengenai lengan Pak Bronto. "Hah!" seru Bu Laksmi. "Piye kabare, Dab?" Tiba-tiba Pak Bronto menjawab dengan aksen pesisir yang kental, "Apik-apik wae, Yu! Tapi iki lengenku kok kroso anyep yo?" Efek Merona Membara 3000 mulai bekerja.
+
+Pak Bronto, meskipun sedikit terganggu oleh perubahan logatnya sendiri, tidak kehilangan fokus. Ia berhasil mengenai kaki Bu Laksmi dengan Si Lembayung Senja. Bu Laksmi berhenti sejenak, menatap tali sepatunya (yang sebenarnya model slip-on tanpa tali) dengan ekspresi bingung. "Lho? Kok angel iki nguncule?" gumamnya. Efek linglung Si Lembayung Senja menyerang.
+
+Kesempatan emas! Pak Bronto melesat maju, siap melepaskan tembakan penentu. Tapi Bu Laksmi, didorong oleh insting kompetitif murni (dan mungkin sedikit sisa gula dari gudegnya), pulih lebih cepat dari perkiraan. Ia mengarahkan Merona Membara 3000 tepat ke dada Pak Bronto.
+
+Keduanya menembak pada saat bersamaan. Air dari kedua pistol bertemu di udara, menciptakan percikan spektakuler di bawah sorotan lampu pasar malam. Untuk sesaat, waktu seolah berhenti. Penonton menahan napas. Pak Satpam Sentosa mencatat sesuatu dengan cepat di buku kecilnya ("Fenomena pertemuan arus hidrodinamis: potensi metafora rekonsiliasi? Atau sekadar fisika dasar? Perlu riset lebih lanjut.").
+
+## ## Deus Ex Aqua Magnum dan Kesimpulan Rasa Sarsaparila
+
+Saat air dari kedua pistol bertemu, sesuatu yang aneh terjadi. Bukan ledakan, bukan percikan biasa. Aliran air itu tampak membeku sesaat di udara, membentuk struktur kristal es yang rumit sebelum jatuh ke tanah seperti hujan es kecil yang langsung mencair. Di tengah kebingungan itu, Aqua Magnum 9001 di atas podium tiba-tiba bersinar redup dan mengeluarkan suara mendesis pelan.
+
+Perlahan, moncong Aqua Magnum 9001 mulai meneteskan cairan bening yang berkarbonasi. Setetes jatuh ke lantai, mengeluarkan bunyi "psssst" samar dan aroma sarsaparila yang kuat. Rupanya, rumor itu benar. Pistol itu memang bisa membuat air soda. Tapi bukan saat ditembakkan. Ia melakukannya secara pasif, terus-menerus, seperti keran bocor kosmik yang menghasilkan minuman ringan.
+
+Pak Bronto dan Bu Laksmi saling pandang, pistol mereka masih teracung tapi kini tampak ragu. Kekuatan Aqua Magnum 9001 ternyata bukanlah kekuatan ofensif, melainkan kekuatan produksi minuman yang tenang dan berkelanjutan. Kehebatan mitosnya terletak pada kemampuannya menyediakan pasokan sarsaparila gratis tanpa henti, sebuah prospek yang lebih menarik bagi pengusaha warung daripada petarung air.
+
+"Jadi... pistol ini cuma bikin air soda?" tanya Bu Laksmi, nada bicaranya sudah kembali normal, kekecewaan terdengar jelas.
+
+"Sepertinya begitu," jawab Pak Bronto, aksen pesisirnya juga sudah memudar. "Agak... antiklimaks, ya?"
+
+Tiba-tiba Si Kuncir muncul di antara mereka, entah dari mana. Ia menadah tetesan sarsaparila dari Aqua Magnum 9001 dengan cangkir plastik kecil. "Lumayan," katanya setelah menyesap. "Tapi kurang manis dikit."
+
+Pak Lurah Setyadi naik ke panggung darurat, tampak sedikit bingung. "Err... berhubung kedua finalis tampaknya... terhidrasi secara bersamaan, dan hadiah utamanya lebih bersifat... minuman, maka panitia memutuskan..." Ia berdehem. "...pertandingan tahun ini berakhir seri! Aqua Magnum 9001 akan kita letakkan di pos ronda sebagai fasilitas umum penyedia sarsaparila gratis bagi warga!"
+
+Keputusan itu disambut sorak-sorai ambigu dari penonton. Pak Bronto dan Bu Laksmi saling pandang lagi, lalu mengangkat bahu bersamaan. Persaingan sengit mereka seolah menguap bersama aroma sarsaparila di udara.
+
+Malam itu berakhir dengan suasana yang anehnya damai. Pak Bronto dan Bu Laksmi terlihat mengobrol santai di dekat lapak kerak telor, mungkin merencanakan strategi untuk tahun depan atau sekadar bertukar resep (meskipun Bu Laksmi mungkin hanya akan memberikan resep palsu). Si Kuncir menghilang secepat ia muncul, mungkin mencari pemanis untuk sarsaparilanya. Pak Satpam Sentosa menutup buku catatannya dengan puas. "Kesimpulan malam ini," gumamnya, "Absurditas bisa jadi adalah bentuk tatanan tertinggi. Atau mungkin saya hanya perlu tidur."
+
+Pasar Senggol Rembulan perlahan kembali normal, atau senormal mungkin untuk pasar malam di mana bebek karet bisa terbang dan pistol air legendaris ternyata adalah mesin soda otomatis. Aroma sarsaparila kini samar-samar bercampur dengan bau gula gosong dan melati, menambah satu lagi lapisan keunikan pada malam yang basah dan sedikit aneh di Kelurahan Mekar Jaya Asri Sejahtera Sentosa. Dan di pos ronda, Aqua Magnum 9001 terus meneteskan sarsaparila, setetes demi setetes, sebuah monumen bisu untuk pertarungan air paling absurd tahun itu.
+
+---
+**Illustration:** "A chaotic night market scene in Indonesia (Pasar Senggol Rembulan). In the center, Pak Bronto (middle-aged man with a neat mustache, holding a dull bronze water pistol) and Bu Laksmi (woman in a cat-themed apron, wielding a giant pink and gold water pistol) are frozen mid-battle. Water streams from their pistols meet mid-air, strangely forming tiny ice crystals that sparkle under colourful market lights. In the background, a giant inflatable yellow duck is comically lodged atop a stall selling purple eggplant keychains. A mysterious kid with a gravity-defying topknot (Si Kuncir) sips from a cup under the legendary Aqua Magnum 9001 pistol perched on a wooden crate podium, which is slowly dripping carbonated sarsaparilla soda. A thin security guard (Pak Satpam Sentosa) calmly takes notes in a small book amidst the watery chaos."

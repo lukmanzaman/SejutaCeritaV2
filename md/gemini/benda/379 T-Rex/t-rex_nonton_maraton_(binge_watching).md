@@ -1,0 +1,46 @@
+# Kadal Raksasa Kecanduan Kisah Bangsawan
+
+## Tetangga yang Sedikit Lebih Besar dari Rata-Rata
+
+Begini, saya bukan tipe orang yang suka mengeluh. Norman Butterworth nama saya, pensiunan akuntan, pria yang menghabiskan hidupnya memastikan angka-angka di kolom debit dan kredit berjumlah sama, sebuah profesi yang menuntut ketenangan dan keteraturan. Ketenangan dan keteraturan adalah dua hal yang secara definitif menguap dari Jalan Akasia nomor 12 sejak kedatangan… *dia*. Tetangga baru saya. Yang kebetulan adalah seekor Tyrannosaurus Rex.
+
+Jangan tanya bagaimana dia bisa sampai di sini. Penjelasan resminya melibatkan formulir antar-waktu yang salah diisi rangkap tiga, kesalahan penempatan koma desimal pada koordinat temporal, dan petugas birokrasi zaman kapur yang rupanya memiliki tulisan tangan seburuk dokter. Intinya, alih-alih berakhir di pameran dinosaurus interaktif di Nebraska, makhluk ini malah mendapatkan akta kepemilikan rumah kosong di sebelah rumah saya. Rumah itu dulunya milik Nyonya Higgins, seorang wanita tua manis yang hobi merajut penutup teko. Sekarang, rumah itu dihuni oleh reptil seberat enam ton dengan napas yang berbau seperti tempat sampah yang dilupakan selama seminggu di musim panas.
+
+Mereka memanggilnya "Rexy". Nama yang, terus terang, kurang imajinatif. Saya pribadi lebih suka memanggilnya "Penyebab Utama Retaknya Tembok Ruang Tamu Saya". Sejak kedatangannya, hidup saya dipenuhi getaran subtil yang konstan, seolah-olah ada truk pengaduk semen yang parkir permanen di halaman belakangnya. Dan jangan mulai bicara soal kebiasaannya.
+
+## Drama Periode dan Cakar yang Kikuk
+
+Anda mungkin berpikir masalah terbesar bertetangga dengan T-Rex adalah potensi dimakan saat sedang membuang sampah, atau mungkin raungannya yang memecahkan kaca jendela (yang memang terjadi, dua kali minggu lalu). Tapi tidak. Masalah terbesar dengan Rexy, sejauh pengamatan saya dari balik tirai jendela ruang kerja saya, adalah obsesinya yang tak terduaskan dengan serial televisi. Bukan film dokumenter alam liar atau program sains tentang kepunahan massal, oh tidak. Rexy adalah penggemar berat drama periode Inggris.
+
+Ya, Anda tidak salah baca. Makhluk yang giginya sebesar pisang ini menghabiskan sebagian besar waktunya terpaku di depan layar televisi plasma 80 inci (yang entah bagaimana berhasil dipasangnya sendiri, mungkin dengan bantuan beberapa kerusakan struktural minor pada dinding), menonton kisah-kisah intrik bangsawan abad ke-19, lengkap dengan teh sore, skandal tersembunyi, dan dialog penuh sindiran halus yang sepertinya benar-benar dia pahami, dilihat dari geraman apresiatif atau dengusan jijik yang sesekali terdengar.
+
+Tentu saja, ada tantangan logistik. Lengan depannya yang terkenal mungil itu membuatnya kesulitan mengoperasikan remote control standar. Awalnya, dia mencoba menggunakan hidungnya, yang mengakibatkan beberapa kali layar televisi retak dan satu insiden di mana dia secara tidak sengaja berlangganan saluran memancing selama setahun penuh. Akhirnya, seorang insinyur lokal yang agak eksentrik (dan mungkin sedikit nekat) bernama Dr. Quentin Quibble merancang sebuah remote khusus untuknya. Benda itu sebesar papan setrika, dengan tombol-tombol seukuran piring makan, terbuat dari titanium yang diperkuat. Selain tombol volume dan ganti saluran yang jelas, Dr. Quibble, dalam semangat inovasi yang berlebihan, menambahkan beberapa fitur ekstra: tombol 'Raungan Dramatis Otomatis', tombol 'Pesan Ulang Pizza Favorit x100', dan, yang paling membingungkan, tombol darurat yang entah bagaimana terhubung ke sistem peringatan dini bencana alam kota. Mengapa? "Untuk jaga-jaga," kata Dr. Quibble sambil lalu, sebelum buru-buru pergi untuk proyek berikutnya: pemanggang roti bertenaga antimateri. Benda itu, remote raksasa itu, adalah bom waktu teknologi di cakar yang salah.
+
+## Malam Maraton yang Mengguncang Fondasi
+
+Malam itu adalah malam final musim serial kesayangannya, *Kebun Mawar Lady Agnes*. Saya tahu karena getaran di lantai rumah saya meningkat intensitasnya sekitar pukul tujuh malam, disertai serangkaian geraman antisipasi yang membuat kucing saya, Mittens (seekor makhluk pemberani yang kini lebih banyak menghabiskan waktu di atas lemari), melolong pilu.
+
+Rexy memulai sesi nonton maratonnya. Setiap plot twist, setiap pengkhianatan halus, setiap momen ketegangan romantis diiringi oleh reaksi fisik yang... berlebihan. Hentakan kaki raksasanya saat seorang pelayan licik terungkap mencuri sendok perak membuat pot bunga di ambang jendela saya bergetar hebat. Raungan frustrasinya ketika sang duke pujaan hati salah paham dengan Lady Agnes terdengar seperti mesin jet yang sedang batuk. Saya mencoba menelepon saluran pengaduan dewan kota, tetapi operator hanya bertanya apakah saya sudah mencoba berbicara baik-baik dengan tetangga saya. Saya menutup telepon. Bagaimana Anda berbicara baik-baik dengan sesuatu yang bisa menelan mobil Anda sebagai camilan?
+
+Jam demi jam berlalu. Getaran semakin kuat. Raungan semakin keras. Saya mulai khawatir tentang integritas struktural rumah saya, tentang sanitas mental saya sendiri, tentang kemungkinan Mittens akan membutuhkan terapi seumur hidup. Fokus saya sepenuhnya pada gangguan fisik yang ditimbulkan oleh kadal raksasa yang terlalu emosional di sebelah.
+
+## Insiden Saus Ekstra dan Sirene yang Memekakkan Telinga
+
+Lalu, sekitar pukul sebelas malam, saat adegan klimaks – momen pengakuan cinta yang ditunggu-tunggu antara Lady Agnes dan tukang kebunnya yang misterius (plot twist yang agak murahan, menurut saya) – terjadilah malapetaka yang sesungguhnya.
+
+Dalam puncak emosinya, Rexy mengayunkan lengannya yang mungil itu dengan antusiasme yang tak terkendali. Cakar besarnya menghantam remote raksasa itu. Bukan hanya satu tombol. Oh, tidak. Dengan presisi yang hanya mungkin terjadi dalam kekacauan absolut, dia menekan DUA tombol sekaligus: tombol 'Pesan Ulang Pizza Favorit x100' (favoritnya adalah pepperoni ekstra keju dengan saus barbekyu – pilihan yang mengerikan, terus terang) DAN tombol 'Aktifkan Sistem Peringatan Kota'.
+
+Detik berikutnya, dunia berubah menjadi simfoni kekacauan. Sirene peringatan tornado mulai meraung di seluruh kota, memekakkan telinga dan menabur kepanikan. Lampu-lampu jalan berkedip-kedip. Orang-orang berlarian keluar rumah dengan piyama, menatap langit yang cerah tanpa awan dengan kebingungan. Dan seolah itu belum cukup, armada kecil kurir pizza dari setiap gerai di kota mulai berdatangan ke Jalan Akasia, semuanya membawa tumpukan kotak pizza yang menggunung, mencari alamat nomor 12 dengan ekspresi wajah yang merupakan campuran antara ketakutan dan ketidakpercayaan. Ratusan pizza. Untuk seekor T-Rex.
+
+## Resolusi yang Agak Lengket dan Berbau Keju
+
+Kekacauan total berlangsung selama sekitar satu jam. Polisi datang, pemadam kebakaran datang, tim penjinak bom (entah kenapa) juga muncul sebentar sebelum menyadari tidak ada yang meledak kecuali mungkin kesabaran warga. Saya, Norman Butterworth, pensiunan akuntan yang mencintai keteraturan, menemukan diri saya berdiri di halaman depan rumah saya pada tengah malam, dikelilingi oleh tumpukan pizza dan tetangga yang panik, mencoba menjelaskan kepada seorang sersan polisi yang tampak sangat lelah bahwa ini semua disebabkan oleh seekor dinosaurus yang terlalu terbawa suasana oleh drama televisi.
+
+Anehnya, sayalah yang akhirnya membantu menenangkan situasi. Mungkin karena naluri akuntan saya yang tidak tahan melihat pemborosan (ratusan pizza!), saya mulai mengorganisir pembagian pizza darurat ke seluruh lingkungan. "Anggap saja ini pesta blok dadakan!" seru saya dengan nada ceria yang dipaksakan, sambil menyerahkan sekotak pepperoni ke Nyonya Gable dari nomor 15.
+
+Rexy, sementara itu, berdiri di depan jendelanya yang pecah, menatap kekacauan yang ditimbulkannya. Dia mengeluarkan geraman pelan, yang kali ini, entah bagaimana, terdengar seperti permintaan maaf yang tulus. Atau mungkin itu hanya suara perutnya yang keroncongan melihat semua pizza itu. Sulit membedakannya.
+
+Malam itu berakhir dengan Jalan Akasia beraroma kuat keju dan saus barbekyu, sirene akhirnya dimatikan, dan sebagian besar warga kembali ke tempat tidur dengan perut kenyang dan cerita aneh untuk diceritakan di kantor besok. Saya kembali ke rumah saya yang sedikit retak, menuangkan segelas susu hangat, dan merenungkan absurditas hidup bertetangga dengan Tyrannosaurus Rex pencinta drama periode yang secara tidak sengaja bisa memicu kiamat pizza lokal. Mungkin, pikir saya sambil menatap rumah sebelah yang kini sunyi (kecuali suara samar dengkuran reptilian), hidup yang teratur itu sedikit... membosankan. Tapi hanya sedikit.
+
+---
+**Illustration:** "A massive, slightly goofy-looking T-Rex wearing reading glasses, peeking out from behind a suburban house window at night. The T-Rex has tiny arms struggling to hold a giant, oversized TV remote control that looks like a complicated dashboard with huge buttons. Outside, the street is chaotic with confused pizza delivery drivers on scooters surrounding mountains of pizza boxes, while emergency sirens flash in the background under a clear, starry sky. A small, bewildered cat sits on a nearby fence watching the scene."

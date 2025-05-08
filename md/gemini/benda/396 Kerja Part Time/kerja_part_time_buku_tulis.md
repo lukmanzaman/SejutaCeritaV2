@@ -1,0 +1,58 @@
+# Catatan Harian Seorang Penghapus Profesional
+
+## Lowongan Paling Tidak Masuk Akal di Jagat Raya (Mungkin)
+
+Semua berawal dari secarik kertas kumal yang tertempel—atau lebih tepatnya, *terjebak* oleh kombinasi lakban dan permen karet bekas—di tiang listrik paling miring se-kecamatan. Iklan itu, dicetak dengan font yang sepertinya dipilih saat mesin cetaknya sedang bersin, menawarkan posisi yang terdengar seperti lelucon yang dibuat oleh departemen filsafat yang kekurangan dana: "Dibutuhkan Segera: Spesialis Restorasi Permukaan Selulosa Bekas."
+
+Deskripsinya lebih lanjut tidak membantu menjernihkan keadaan. "Jam kerja fleksibel (antara sangat pagi hingga sangat malam, tergantung mood universal)," bunyi kalimat berikutnya. "Gaji di atas rata-rata penderita insomnia. Tidak perlu pengalaman, hanya dibutuhkan kesabaran setingkat biksu yang sedang bermeditasi di tengah konser heavy metal dan kemampuan superior untuk tidak bertanya terlalu banyak (serius, jangan tanya)."
+
+Sebagai Budi, seorang mahasiswa yang kondisi keuangannya lebih mirip abstraksi daripada angka konkret, iklan ini—terlepas dari keanehannya yang monumental—terlihat seperti tiket emas. Atau setidaknya, tiket perunggu yang sedikit berkarat. Maka, dengan tingkat optimisme yang hanya bisa disaingi oleh orang yang baru saja membeli jembatan dari penipu ulung, saya melamar ke alamat yang tertera: sebuah gang sempit di belakang pasar loak yang aromanya merupakan perpaduan kompleks antara ikan asin, debu abad pertengahan, dan kekecewaan.
+
+Tidak ada papan nama megah bertuliskan "Palimpsest Solutions," nama perusahaan yang tertera di iklan. Hanya ada stiker kecil di pintu kayu lapuk bergambar buku tulis yang sedang tersenyum—senyum yang agak dipaksakan, seolah buku itu tahu sesuatu yang mengerikan akan terjadi padanya.
+
+Saya disambut oleh Pak Herman, seorang pria paruh baya dengan kemeja yang disetrika dengan sangat rapi, kontras dengan kekacauan halus di matanya. Beliau adalah Manajer Divisi Pemurnian Narasi Residual, atau setidaknya itulah yang beliau katakan setelah monolog lima belas menit yang melibatkan istilah-istilah seperti "optimalisasi siklus hidup materi tulis," "dekonstruksi konten pre-loved," dan "sinergi penghapusan berkelanjutan." Intinya, sejauh yang bisa saya tangkap di antara dengungan AC yang bunyinya mirip paus terdampar, pekerjaan saya adalah menghapus tulisan dari buku-buku tulis bekas. Sesederhana itu. Atau serumit itu. Sulit dibedakan.
+
+"Ini alat utamamu," kata Pak Herman, menyodorkan sebotol cairan berwarna lavender pucat yang memancarkan cahaya redup dan sarung tangan karet setebal kulit badak. "Namanya Cairan Amnesia Aksara V.4.2. Jangan sampai kena kulit, jangan diminum meski warnanya menarik seperti sirup anggur, dan usahakan jangan menghirup uapnya terlalu lama. Efek sampingnya... yah, *paperwork*-nya jadi agak merepotkan." Saya mengangguk, mencoba mengabaikan bau samar seperti udara setelah badai petir bercampur permen karet rasa tutti frutti yang sudah dikunyah tiga hari.
+
+## Seni Menghapus Kenangan (atau Hanya Coretan Matematika?)
+
+Ruang kerja saya lebih mirip gudang penyitaan barang bukti kasus keputusasaan massal. Rak-rak reyot menjulang hingga langit-langit, dipenuhi tumpukan buku tulis bekas dalam segala bentuk dan ukuran. Ada catatan kuliah Kalkulus Integral yang dipenuhi rumus serumit hubungan percintaan remaja, ada diari berisi curhatan tentang hamster yang kabur, ada pula sketsa-sketsa denah rumah impian yang jelas-jelas melanggar hukum gravitasi. Tugas saya adalah mengambil buku-buku ini, satu per satu, dan mengembalikan halaman-halamannya ke kondisi suci primordial: kosong.
+
+Prosesnya sendiri anehnya meditatif. Oleskan Cairan Amnesia Aksara dengan kuas khusus, tunggu tepat tiga menit tujuh belas detik (Pak Herman sangat spesifik soal ini), lalu gosok perlahan dengan spons berbentuk bintang laut. Ajaibnya, tulisan itu lenyap tanpa bekas, meninggalkan halaman putih bersih seolah tak pernah ternoda tinta. Kertasnya pun, secara misterius, tidak menipis atau rusak. Mungkin cairan itu juga mengandung pelembab kertas.
+
+Namun, setelah beberapa jam berkutat dengan mahakarya sastra gagal dan rumus fisika yang terlupakan, saya mulai merasakan sesuatu yang aneh. Ruangan terasa sedikit miring. Suara gemerisik kertas dari tumpukan buku terdengar seperti bisikan konspirasi. Saya bahkan sempat yakin melihat salah satu spons bintang laut mengedip ke arah saya, meskipun saya segera menganggapnya sebagai halusinasi akibat kurang tidur atau terlalu banyak menghirup uap lavender-permen karet.
+
+Rasa penasaran mulai menggerogoti. Apa sebenarnya isi buku-buku ini sebelum dihapus? Beberapa tampak biasa saja, tapi yang lain... ada diagram mesin waktu yang digambar dengan krayon, formula kimia untuk mengubah air keran menjadi soda gembira, bahkan sebuah risalah filosofis setebal 50 halaman tentang mengapa donat berlubang di tengah. Saya mencoba membaca satu buku yang judulnya "Panduan Lengkap Memahami Bahasa Tubuh Kucing Tetangga," tapi baru sampai paragraf kedua, kepala saya terasa seperti dihantam kamus tebal dan saya langsung lupa apa yang barusan saya baca. Yang tersisa hanya keinginan kuat untuk minum teh manis.
+
+Pak Herman punya kebiasaan muncul entah dari mana, seperti ninja korporat, selalu membawa teko kesayangannya yang isinya berubah warna setiap hari. Kadang hijau neon, kadang biru elektrik, kadang oranye membara. "Bagaimana progres sinergi penghapusannya, Budi?" tanyanya suatu sore, sambil menuangkan cairan berwarna kuning stabilo ke cangkirnya. "Ingat, jangan terlalu terikat secara emosional dengan material sumber. Anggap saja ini seperti... membersihkan loteng pikiran kolektif." Komentar itu tidak membantu sama sekali.
+
+## Buku Tulis yang Berbisik dan Konspirasi Tingkat Kelurahan
+
+Kecurigaan saya tumbuh subur seperti jamur di musim hujan. Tidak mungkin ada orang waras yang rela membayar mahal hanya untuk menghapus catatan resep rendang gagal atau puisi cinta picisan. Pasti ada sesuatu yang lebih besar. Saya mencoba mencari "Palimpsest Solutions" di internet, hasilnya nihil. Tidak ada website, tidak ada akun media sosial, bahkan tidak terdaftar di direktori perusahaan mana pun. Kantor ini seolah eksis di luar jaringan realitas normal, seperti anomali birokrasi.
+
+Suatu hari, saya menemukan sebuah buku tulis yang entah bagaimana lolos dari tumpukan "sudah diproses". Buku ini berbeda. Halamannya dipenuhi sketsa rapi dan perhitungan matematis yang njelimet. Judulnya: "Prototipe Mesin Pembuat Kopi Instan Sekaligus Peramal Cuaca Akurat (Akurasi Estimasi: 98.7%, Margin Error untuk Hujan Gerimis Lokal Belum Terkalkulasi)". Ini bukan sekadar ide gila; ini adalah cetak biru yang detail untuk sebuah penemuan yang bisa mengubah peradaban... atau setidaknya pasar payung.
+
+Saat itulah saya sadar. Buku-buku ini bukan sekadar sampah kertas. Mereka adalah wadah ide-ide brilian, aneh, revolusioner, atau mungkin sekadar terlalu merepotkan bagi status quo. Palimpsest Solutions bukanlah perusahaan restorasi, melainkan semacam badan sensor swasta yang bertugas menghapus ide-ide "berbahaya" atau "tidak nyaman" dari eksistensi, satu halaman buku tulis pada satu waktu.
+
+Naluri pemberontak (yang biasanya hanya aktif saat disuruh mencuci piring) muncul. Saya menyelipkan buku "Mesin Kopi Peramal Cuaca" ke dalam tas ransel saya. Tepat saat ritsleting tertutup, sebuah bunyi *bip* lembut tapi menusuk terdengar entah dari mana. Tidak ada alarm yang terlihat, tapi Pak Herman muncul di ambang pintu dalam hitungan detik, senyumnya setipis kertas tisu, tekonya hari ini berisi cairan ungu gelap yang berputar perlahan.
+
+"Ada sedikit anomali dalam alur kerja material, Budi?" tanyanya, nadanya datar tapi matanya menari-nari. Beliau kemudian melanjutkan dengan ceramah panjang lebar tentang "stabilitas ekosistem inovasi," "potensi disrupsi pasar teh celup global secara prematur," dan "pentingnya kurasi naratif terkontrol." Tidak ada ancaman langsung, tapi pesan tersiratnya jelas: kembalikan buku itu, atau bersiaplah menghadapi konsekuensi yang kemungkinan besar melibatkan banyak formulir dan minuman berwarna aneh. Dengan berat hati, buku itu kembali ke tumpukan.
+
+## Resolusi yang Tidak Terlalu Memuaskan (Seperti Rasa Kopi Instan Tanpa Gula)
+
+Saya berdiri di persimpangan jalan metaforis (dan juga persimpangan gang sempit yang bau ikan asin). Pilihan pertama: terus bekerja, dapatkan uang, dan berpura-pura tidak tahu bahwa saya adalah bagian dari mesin sensor ide raksasa yang menyamar sebagai pekerjaan *part-time* aneh. Pilihan kedua: berhenti, kehilangan sumber penghasilan yang lumayan, dan menghadapi kemungkinan dikejar oleh orang-orang yang minum cairan berwarna neon dan berbicara dalam jargon birokrasi.
+
+Saat itulah kepingan puzzle terakhir jatuh ke tempatnya, dibantu oleh denyut samar di pelipis saya setiap kali saya terlalu dekat dengan botol cairan lavender. Cairan Amnesia Aksara itu bekerja dua arah. Ia tidak hanya menghapus tulisan di kertas, tapi juga secara perlahan namun pasti menghapus ingatan *saya* tentang apa yang saya hapus. Setiap ide brilian, setiap rumus aneh, setiap puisi buruk, lenyap dari buku dan juga dari benak saya tak lama setelah saya menyelesaikannya. Bau ozon dan permen karet itu bukan sekadar bau; itu adalah penanda subliminal, seperti bel Pavlov untuk kepatuhan dan kelupaan.
+
+Saya mengambil selembar kertas dari buku yang baru saja saya "pulihkan" dan menulis surat pengunduran diri terpendek dalam sejarah: "Saya berhenti. Terima kasih untuk... pengalamannya?"
+
+Pak Herman menerimanya tanpa mengubah ekspresi wajahnya yang tampak permanen diatur pada mode "netral membingungkan." Beliau menyesap cairan dari tekonya, yang hari ini anehnya bening tapi berkilauan seperti pecahan berlian. "Keputusan yang bisa dimengerti," gumamnya. "Prosedur penghentian hubungan kerja standar berlaku. Formulirnya ada di meja depan. Tujuh belas lembar. Mohon diisi lengkap, rangkap tiga, gunakan pena tinta biru atau hitam saja."
+
+Saya berjalan keluar dari gang itu, merasa lega sekaligus hampa, seperti balon yang baru saja kehilangan semua udaranya. Saya tidak yakin seratus persen apakah Palimpsest Solutions itu nyata, atau hanya produk sampingan dari imajinasi saya yang terlalu aktif dan paparan uap kimia berkepanjangan. Saya mencoba mengingat lagi tentang mesin kopi peramal cuaca itu, tapi yang muncul di pikiran saya hanyalah instruksi cara memasak mi instan dengan benar. Mungkin itu lebih berguna dalam jangka panjang.
+
+Sejak saat itu, saya kembali menjalani kehidupan normal seorang mahasiswa kere. Mencari pekerjaan *part-time* yang lebih konvensional, seperti menjadi pengisi survei online atau, dalam satu momen keputusasaan ekstrem, menjadi manekin hidup di etalase toko pakaian (pengalaman yang tingkat keabsurdannya hampir menyaingi Palimpsest Solutions).
+
+Namun, terkadang, di tengah malam yang sunyi atau saat melewati toko alat tulis, saya masih bisa mencium bau samar ozon dan permen karet. Dan setiap kali melihat buku tulis kosong, ada sedikit rasa gelisah yang merayap di benak saya. Sebuah pertanyaan yang tak terjawab: berapa banyak ide brilian yang telah lenyap di gang sempit itu, dihapus oleh cairan lavender dan dilupakan oleh dunia?
+
+---
+**Illustration:** "A slightly bewildered student wearing oversized rubber gloves stares blankly at a pristine white notebook page, while behind him, a mysterious man in a crisp shirt calmly sips a glowing purple drink from a teapot. The room is chaotically filled with towering stacks of old notebooks, and a single starfish-shaped sponge on the desk seems to wink mischievously. The overall mood is comically absurd and bureaucratic."

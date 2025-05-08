@@ -1,0 +1,46 @@
+# Regulasi Kedipan Digital dan Spektrum Stabilo
+
+## Ketika Birokrasi Bertemu Warna Neon
+
+Di gedung perkantoran yang warnanya mirip puding vanila yang sudah agak basi, tepatnya di lantai empat belas setengah (lantai tiga belas sengaja dilewati karena takhayul, dan lantai empat belas digunakan sebagai gudang penyimpanan stapler bekas), bersemayamlah sebuah entitas birokrasi yang keberadaannya seringkali lebih membingungkan daripada formulir pajak berganda dalam tiga bahasa mati: Departemen Harmonisasi Ekspresi Piktografik Internal, atau disingkat DHEPI. Jangan tanya kenapa singkatannya tidak nyambung, itu salah satu misteri departemen yang dijaga seketat resep rahasia saus kacang nenek buyut Kepala Departemen.
+
+Protagonis kita, jika kata muluk itu boleh disematkan pada sosok sekusut kertas karbon bekas bernama Archibald Pimlico, adalah seorang Staf Analis Piktogram Tingkat Tiga. Pekerjaannya, secara teori, adalah memastikan bahwa setiap kedipan digital—atau yang oleh kaum awam disebut 'emoji' atau 'emotikon'—yang digunakan dalam komunikasi antar-departemen, sesuai dengan standar kesopanan emosional yang baru saja ditetapkan. Standar ini, yang tebalnya mengalahkan kamus Oxford dan beratnya setara dengan seekor anjing basset hound yang sedang merajuk, adalah gagasan cemerlang (atau setidaknya, sangat berwarna) dari Kepala Departemen, Madam Esmeralda Flickerwick.
+
+Madam Flickerwick, seorang wanita yang gaya rambutnya menentang gravitasi dan kecintaannya pada warna neon hanya bisa disaingi oleh ngengat yang sedang mabuk kepayang, percaya bahwa komunikasi modern terlalu liar dan emosional. Solusinya? Sebuah sistem kode warna menggunakan *highlighter*. Setiap emoji yang dikirim dalam memo resmi harus, dan ini ditekankan dengan tiga garis bawah menggunakan stabilo magenta menyilaukan dalam memo pengumumannya, ditandai dengan warna stabilo yang sesuai dengan tingkat "dampak emosional yang diizinkan".
+
+Misalnya, senyum tipis 🙂 harus distabilo kuning lembut (kode: Ketenangan Profesional Level 1). Jempol ke atas 👍 distabilo hijau pupus (kode: Persetujuan Tanpa Antusiasme Berlebih). Wajah menangis terisak 😭? Dilarang keras, kecuali jika Anda bisa membuktikan kematian seekor hewan peliharaan departemen yang sangat dicintai (bukti foto dan surat keterangan dokter hewan wajib dilampirkan, distabilo biru langit – kode: Dukacita Terkendali).
+
+## Stabilo Takdir dan Memo yang Membingungkan
+
+Archibald Pimlico menatap layar komputernya dengan ekspresi yang biasanya hanya terlihat pada orang yang baru saja menyadari bahwa kunci mobilnya tertinggal di dalam kulkas. Di hadapannya terbentang sebuah memo elektronik dari Departemen Pengadaan Alat Tulis (yang ironisnya selalu kehabisan pulpen). Memo itu berisi permintaan persetujuan untuk pembelian seratus ribu penjepit kertas warna pelangi. Masalahnya bukan pada penjepit kertas itu sendiri, melainkan pada emoji yang menyertainya: sebuah wajah berkacamata hitam 😎.
+
+Menurut Buku Panduan Stabilo Emosi Digital (Edisi ke-7, Revisi Minor ke-12), emoji 😎 masuk kategori "Keren yang Ambigu" dan seharusnya distabilo jingga terang (kode: Keyakinan Profesional dengan Sedikit Gaya). Namun, pengirim memo dari Departemen Pengadaan, seorang pria bernama Kevin Klip, malah menstabilo emoji itu dengan warna *teal* kehijauan. Menurut buku panduan, *teal* adalah warna untuk "Kepuasan yang Tenang Setelah Menyelesaikan Tugas Kompleks" (hal. 947, paragraf 3b). Apa yang begitu memuaskan dari memesan penjepit kertas? Apakah Kevin baru saja berhasil menyusun menara penjepit kertas setinggi tiga meter?
+
+Archibald menghela napas, mengeluarkan koleksi stabilo multiwarnanya yang kini lebih mirip senjata pelangi seorang penyihir frustrasi. Ia harus mengirim balasan, menanyakan klarifikasi warna stabilo pada emoji 😎. Balasannya sendiri harus disertai emoji yang tepat, tentu saja. Mungkin wajah berpikir 🤔, distabilo ungu lavender (kode: Keraguan Konstruktif)? Tapi menunggu balasan dari Kevin Klip bisa memakan waktu berhari-hari; pria itu terkenal lambat merespons, konon karena sibuk mengklasifikasikan karet gelang berdasarkan tingkat keelastisannya.
+
+Di sudut ruangan, kolega Archibald, Petunia Pootle, sedang berdebat sengit dengan mesin faksimili, tampaknya karena mesin itu mengirim emoji marah 😠 tanpa distabilo merah padam (kode: Ketidaksetujuan Formal Maksimal). "Kau pikir kau siapa, hah? Mengirim amarah tanpa otorisasi warna!" seru Petunia pada benda mati itu. Archibald hanya bisa menggelengkan kepala. Sejak sistem stabilo ini diterapkan, produktivitas departemen anjlok sekitar 70%, namun penggunaan stabilo meroket 9000%. Madam Flickerwick menganggap ini sebagai indikator keberhasilan.
+
+## Krisis Piktografik dan Stabilo Ungu Misterius
+
+Kekacauan memuncak seminggu kemudian. Sebuah memo super-penting dari kantor pusat, berisi pengumuman tentang bonus tahunan (atau ketiadaannya), dikirim dengan emoji wajah terkejut 😮. Sialnya, seorang staf magang yang panik karena kehabisan kopi, salah menstabilo emoji tersebut dengan warna *pink* neon terang benderang. Menurut buku panduan, *pink* neon adalah kode untuk "Antusiasme Berlebihan Terhadap Gosip Kantor" (hal. 21, catatan kaki 5).
+
+Kontan, seluruh gedung perkantoran gempar. Semua orang berasumsi bahwa bonus tahunan digantikan dengan skandal besar yang melibatkan Kepala Keuangan dan seekor llama sewaan. Telepon berdering tanpa henti, mesin kopi meledak karena terlalu sering digunakan oleh karyawan yang stres, dan pasar saham lokal (yang entah kenapa sensitif terhadap rumor llama) anjlok tiga poin.
+
+Madam Flickerwick murka. Ia mengumpulkan seluruh staf DHEPI di ruang rapat darurat (yang baunya seperti campuran pemutih dan keputusasaan). "Siapa yang bertanggung jawab atas bencana piktografik ini?!" raungnya, wajahnya memerah hampir menyamai warna stabilo merah padam. Semua mata tertuju pada Archibald, karena dialah yang terakhir kali terlihat di dekat komputer staf magang tersebut (sebenarnya ia hanya ingin meminjam penghapus).
+
+Dalam kepanikannya, Archibald merogoh laci mejanya, mencari stabilo putih (kode: Koreksi Netral) untuk mencoba memperbaiki keadaan. Namun, tangannya malah menggenggam sebuah stabilo yang belum pernah ia lihat sebelumnya: sebuah stabilo berwarna ungu pekat, berkilauan seperti galaksi mini. Dari mana datangnya stabilo ini? Ia tidak ingat pernah memesannya. Mungkin ini bagian dari suplai misterius yang kadang muncul begitu saja, seperti kaus kaki ganjil di mesin cuci.
+
+Tanpa pikir panjang, didorong oleh insting purba untuk "melakukan sesuatu, apa saja!", Archibald membuka memo bencana itu di komputernya dan menstabilo emoji 😮 yang sudah terlanjur *pink* neon itu dengan stabilo ungu misteriusnya. Ajaibnya, stabilo ungu itu tidak hanya menimpa warna *pink*, tapi mengubah emoji 😮 menjadi sesuatu yang sama sekali baru: gambar secangkir teh hangat yang mengepulkan uap berbentuk hati kecil ❤️.
+
+Seketika, keheningan melanda ruang rapat. Bahkan Madam Flickerwick berhenti berteriak. Di layar monitor besar, memo terkutuk itu kini menampilkan pesan bonus (yang ternyata memang tidak ada) disertai gambar secangkir teh yang menenangkan. Kepanikan di seluruh gedung mereda secepat datangnya. Orang-orang mulai berbicara tentang betapa nikmatnya secangkir teh di sore hari. Pasar saham llama kembali stabil.
+
+## Epilog Berwarna Teh Hangat
+
+Stabilo ungu misterius itu kemudian diketahui sebagai prototipe gagal dari Departemen Riset & Pengembangan (yang lokasinya dirahasiakan, diduga berada di balik mesin penjual otomatis yang rusak di lobi). Stabilo itu disebut "Penanda Empati Subliminal", dirancang untuk secara otomatis memilih emoji paling menenangkan dalam situasi krisis. Proyek itu dihentikan karena dianggap "terlalu efektif dan tidak cukup birokratis". Stabilo itu mungkin tidak sengaja tercampur dalam pengiriman alat tulis DHEPI.
+
+Madam Flickerwick, setelah gagal memahami bagaimana secangkir teh bisa menyelesaikan krisis nasional, dipromosikan secara horizontal ke departemen baru yang bertugas mengatur penggunaan tanda baca dalam resep masakan internal. Archibald Pimlico, secara tidak sengaja menjadi pahlawan hari itu, diberi penghargaan berupa pasokan stabilo kuning lembut seumur hidup. Sistem stabilo emoji dihapuskan, digantikan dengan sistem baru yang melibatkan stiker beraroma buah (yang dengan cepat menimbulkan masalah baru ketika orang mulai alergi terhadap aroma durian sintetis).
+
+Archibald sendiri kembali ke mejanya, menatap tumpukan memo yang menunggu. Ia mengambil stabilo ungu misterius itu, menyimpannya di laci paling bawah. Mungkin suatu hari nanti berguna lagi. Atau mungkin ia akan menggunakannya untuk menandai daftar belanjaan. Siapa tahu? Di dunia birokrasi berwarna neon ini, apa pun bisa terjadi. Ia lalu membuka memo baru, memilih emoji secangkir teh, dan mengirimkannya tanpa stabilo sama sekali. Rasanya... membebaskan.
+
+---
+**Illustration:** "A frazzled office worker, Archibald Pimlico, sitting at a desk overflowing with brightly highlighted memos, accidentally highlighting a shocked emoji on his computer screen with a mysterious, sparkling deep purple highlighter, causing the emoji to transform into a steaming cup of tea with a heart-shaped steam cloud, while his boss, Madam Flickerwick, stares in disbelief in the background amidst office chaos."

@@ -1,0 +1,64 @@
+# Kejuaraan Ganjil di Atas Angin Puyuh Tempe
+
+Di Kelurahan Awan Menggantung, sebuah pemukiman yang namanya lebih puitis daripada kondisi jalannya yang berlubang secara artistik, acara tahunan selalu dinanti-nanti melebihi pembagian bantuan langsung tunai rasa durian. Acara tersebut adalah Hompimpa Aeronautika Akbar, sebuah kompetisi adu jari yang diselenggarakan di dalam keranjang rotan reyot sebuah balon udara raksasa komunal bernama "Si Kembung Abadi". Balon ini bukan sembarang balon; kainnya terbuat dari campuran serat nanas dan spandeks bekas baju senam aerobik tahun 80-an, memberikannya elastisitas yang mencemaskan sekaligus warna jingga-ungu yang memukau saat matahari terbenam, atau saat ada diskon cat tembok di toko material terdekat. Tahun ini, hadiahnya sungguh prestisius: selembar Sertifikat Kelayakan Terbang Seumur Hidup untuk Seekor Ayam Peliharaan Pilihan Pemenang. Sebuah hadiah yang, diakui atau tidak, lebih menggoda daripada prospek pensiun dini di pulau tropis yang dihuni oleh kapibara ramah.
+
+## Babak Penyisihan di Ketinggian yang Meragukan
+
+Si Kembung Abadi mulai mengudara dengan anggun, jika anggun bisa diartikan sebagai proses naik perlahan diiringi bunyi derit keranjang rotan dan desahan pasrah dari Profesor Al Ghoritmi, sang juru kendali api sekaligus meteorolog paruh waktu yang reputasinya tercoreng insiden prediksi hujan es batu rasa cincau. Profesor, dengan kacamata tebal yang salah satu lensanya retak membentuk pola rasi bintang biduk kecil, menggenggam tuas pembakar seolah itu adalah ular kobra berbisa yang baru saja menghina tesis doktoralnya. "Tekanan udara stabil pada 1012 milibar," gumamnya, "Suhu... cukup untuk membuat telur mata sapi jika dijatuhkan di dek. Posisi tangan para peserta... nah, ini yang rumit."
+
+Di sudut keranjang, Pak Sobirin, pensiunan penemu alat-alat ajaib namun kurang aplikatif (seperti sisir anti-gravitasi yang hanya berfungsi pada rambut palsu dan pembuka botol yang bisa menerjemahkan keluhan sumbat gabus ke Bahasa Isyarat Kucing), sedang mengkalibrasi penemuan terbarunya: Sarung Tangan Penggetar Frekuensi Alfa. Sarung tangan kulit imitasi berwarna coklat kusam itu berdengung pelan, dihubungkan oleh kabel spiral ke sebuah kotak baterai seukuran batu bata yang terselip di ikat pinggangnya. "Dengan getaran alfa ini," jelasnya pada siapa saja yang mau (atau terpaksa) mendengarkan, "Sinyal neuron dominan lawan akan terbaca, memungkinkan saya memilih gestur kontra yang paling efektif secara kuantum. Probabilitas menang: 97.8%, margin eror hanya berlaku jika lawan berpikir menggunakan organ selain otak, seperti limpa atau jempol kaki."
+
+Di seberangnya, Ibu Ratmi, pemilik Warung Tempe Fermentasi Eksotis "Ragi Berbisik", duduk bersila dengan tenang. Di pangkuannya ada sebuah bungkusan daun pisang berisi bekal andalannya: Tempe Angin. Ini bukan tempe biasa. Dibuat dengan ragi khusus yang ditemukan tumbuh di antena parabola tua yang pernah disambar petir tiga kali, tempe ini konon memiliki khasiat meningkatkan intuisi dan, sebagai efek samping kecil, memproduksi gas metana dengan aroma melati samar. "Hompimpa itu bukan sekadar permainan tangan, Nak," katanya lembut pada Agus "Si Jari Lentik" Purnomo yang sedang melakukan pemanasan jari dengan gerakan menyerupai tarian balet miniatur. "Ini adalah penyelarasan energi cerna dengan kosmos. Saat perutmu damai, tanganmu akan tahu jalan."
+
+Agus, sang juara bertahan, hanya tersenyum tipis. Jari-jarinya yang lentik dan terawat (dirumorkan direndam dalam air embun pagi dan minyak ular sanca kembang) bergerak lincah, membentuk gunting, batu, dan kertas dengan keanggunan yang membuat para penonton (beberapa ekor burung gereja yang kebetulan hinggap di tepi keranjang) terkesima. Kehebatannya bukan pada strategi rumit atau kekuatan supranatural. Agus hanya... sangat beruntung, dan pandai membuat lawan salah fokus dengan kerlingan mata atau komentar tidak relevan tentang bentuk awan yang mirip kembang kol rebus.
+
+## Tangan, Batu, dan Aroma Melati Samar
+
+Kompetisi dimulai. Profesor Al Ghoritmi meniup peluit wasit yang bunyinya lebih mirip tikus terjepit daripada sinyal resmi. Tangan-tangan terangkat.
+"HOM-PIM-PA ALAIHUM GAMBRENG!"
+
+Seruan menggema di udara tipis, sedikit teredam oleh dengungan sarung tangan Pak Sobirin dan bunyi keroncongan perut kolektif yang menantikan makan siang.
+Putaran pertama, Pak Sobirin dengan percaya diri mengaktifkan Sarung Tangan Penggetar Frekuensi Alfa mode 'Agresif'. Getarannya terasa sampai ke gigi palsunya. Ia membentuk 'batu' sekeras keyakinannya pada sains abal-abal. Ibu Ratmi, setelah menarik napas dalam-dalam dan merasakan bisikan raginya, mengeluarkan 'kertas' dengan kelembutan seorang ibu membungkus nasi uduk. Agus, dengan senyum miring andalannya, mengeluarkan 'gunting' yang ujung jarinya hampir menyentuh hidung Pak Sobirin.
+
+"Agus menang!" seru Profesor Al Ghoritmi, mencatat hasilnya di papan skor yang terbuat dari tutup panci bekas. Pak Sobirin menggerutu, menekan tombol 'Kalibrasi Ulang' di kotak baterainya, yang malah membuat sarung tangannya bergetar lebih kencang dengan pola irama dangdut koplo.
+
+Putaran demi putaran berlangsung dengan pola serupa. Agus menang terus. Teori kuantum Pak Sobirin tampaknya kalah oleh keberuntungan murni dan teknik distraksi Agus. Ibu Ratmi tetap tenang, sesekali mengunyah sepotong kecil Tempe Angin untuk menjaga 'keseimbangan energi'. Efeknya mulai terasa; aroma melati samar mulai tercium tipis di udara, bersaing dengan bau minyak tanah dari pembakar balon.
+
+Di tengah panasnya persaingan (dan panasnya udara di dalam keranjang), sebuah rumor mulai beredar di antara beberapa penumpang gelap—tiga ekor kecoa albino yang menyelinap dari dapur Profesor Al Ghoritmi. Mereka berbisik (jika kecoa bisa berbisik, mungkin lebih seperti getaran antena) bahwa Agus curang. Konon, ia menyembunyikan cermin super mini di balik kuku jempolnya yang berkilauan, memungkinkannya melihat pilihan lawan sepersekian detik sebelum tangannya turun. Rumor ini menyebar cepat, lebih cepat dari diskon minyak goreng di supermarket, membuat Pak Sobirin semakin frustrasi dan menaikkan level getaran sarung tangannya ke 'Intervensi Ilahi'.
+
+## Getaran Ganjil dan Intervensi Burung Camar
+
+Ketinggian balon terus bertambah. Profesor Al Ghoritmi, yang kini percaya bahwa gestur 'batu' menyebabkan tekanan udara naik dan 'kertas' menstabilkan angin, mulai panik mengatur semburan api berdasarkan hasil hompimpa. Setiap kali Agus menang dengan 'gunting', Profesor menyalakan api lebih besar, yakin itu akan 'memotong' awan cumulonimbus yang tampak mencurigakan di kejauhan. Akibatnya, Si Kembung Abadi kini melayang di ketinggian yang membuat burung elang pun merasa perlu membawa tabung oksigen cadangan.
+
+Ketegangan mencapai puncaknya. Hanya tersisa Pak Sobirin, Ibu Ratmi, dan Agus di babak final perebutan Sertifikat Kelayakan Terbang untuk Ayam Peliharaan. Ayam siapa yang akan beruntung? Ayam jago Pak Sobirin yang pandai berkokok menirukan lagu kebangsaan? Ayam kate Ibu Ratmi yang bisa bertelur telur asin rasa pandan? Atau ayam cemani milik Agus yang bulunya hitam legam sampai ke tulang dan dikabarkan bisa meramal cuaca (meski sering salah)?
+
+"HOM-PIM-PA ALAIHUM GAMBRENG!" seruan terakhir terdengar lebih serak, mungkin karena oksigen tipis atau ketegangan.
+
+Pak Sobirin, dengan mata menyala dan sarung tangan bergetar hebat di mode 'Intervensi Ilahi', membentuk 'batu'. Getarannya begitu kuat hingga baut-baut keranjang ikut berderik simpatik. Frekuensi getaran itu, secara kebetulan kosmik yang hanya mungkin terjadi di Kelurahan Awan Menggantung, bersinggungan dengan frekuensi resonansi alami serat nanas dan spandeks bekas Si Kembung Abadi.
+
+Di saat yang bersamaan, Ibu Ratmi, merasakan puncak koneksi spiritualnya (atau mungkin efek puncak Tempe Angin), mengeluarkan 'kertas' dengan kekuatan batin penuh. Sebagai manifestasi energi dalamnya, sekelompok gas metana beraroma melati yang cukup signifikan terlepas dari sistem pencernaannya. Udara tipis di ketinggian membuat gas ini menyebar dengan cepat dan efisien di dalam keranjang yang tertutup.
+
+Agus, sedikit terganggu oleh aroma melati yang semakin kuat dan getaran aneh dari arah Pak Sobirin, agak terlambat mengeluarkan 'gunting'-nya.
+
+Namun, sebelum Profesor Al Ghoritmi sempat mengumumkan hasilnya, kombinasi aneh dari getaran frekuensi alfa, resonansi kain balon, dan emisi gas metana beraroma melati menciptakan sebuah fenomena aero-gastro-akustik yang belum pernah tercatat dalam jurnal ilmiah manapun. Si Kembung Abadi tidak meledak atau jatuh. Sebaliknya, ia mulai berputar perlahan pada porosnya, mengeluarkan nada melodis yang aneh dan lembut, seperti perpaduan antara gamelan Jawa, seruling Sunda, dan suara mesin cuci rusak. Balon udara itu berubah menjadi kotak musik raksasa yang mengambang dan berputar.
+
+Semua orang terdiam. Permainan hompimpa terlupakan. Pak Sobirin menatap sarung tangannya dengan campuran ngeri dan bangga. Ibu Ratmi tersenyum damai, merasa telah mencapai pencerahan gastro-intestinal. Agus mengerutkan kening, mencoba memahami apakah ini bagian dari distraksi baru atau memang dunia sudah kehilangan akal sehatnya. Profesor Al Ghoritmi menjatuhkan papan skornya, matanya melebar di balik kacamata retak. "Eureka?" bisiknya ragu.
+
+Di tengah keheningan yang musikal itu, seekor burung camar laut yang entah bagaimana tersesat begitu jauh dari pantai, terbang masuk ke dalam keranjang yang berputar. Mungkin tertarik oleh melodi aneh atau aroma melati yang samar-samar mengingatkannya pada losion tabir surya. Burung itu mendarat dengan kikuk di tengah lingkaran pemain, salah satu sayapnya terbentang rata di atas lantai keranjang.
+
+Profesor Al Ghoritmi, naluri wasitnya kembali, menunjuk sayap burung itu. "KER-TAS!" serunya. "Burung camar memilih kertas! Kertas mengalahkan batu Pak Sobirin dan gunting Agus! Pemenangnya adalah... burung camar?"
+
+Sebelum ada yang sempat memprotes logika absurd ini, burung camar itu, seolah mengerti, mematuk Sertifikat Kelayakan Terbang untuk Ayam Peliharaan yang tergeletak di dekat kaki Profesor, lalu terbang keluar dari keranjang secepat ia datang, menghilang di balik awan berbentuk brokoli kukus.
+
+## Epilog Berputar di Ketinggian Filosofis
+
+Si Kembung Abadi terus berputar lembut, memainkan melodi anehnya. Di dalamnya, tiga finalis dan satu meteorolog yang kini mempertanyakan seluruh karirnya, menatap ke angkasa. Pertarungan sengit demi sertifikat ayam kini terasa begitu... remeh. Mereka ditinggalkan dengan pertanyaan yang lebih mendalam: Apakah burung camar itu memang memahami aturan hompimpa? Apakah Tempe Angin adalah kunci perjalanan antar-dimensi? Dan yang paling penting, apakah getaran sarung tangan Pak Sobirin bisa diatur untuk memainkan lagu "Bengawan Solo"?
+
+Pak Sobirin mulai membongkar kotak baterainya, bergumam tentang potensi komersial balon musik. Ibu Ratmi menutup mata, menikmati sensasi putaran lembut dan aroma melati yang kini terasa menenangkan. Agus "Si Jari Lentik" Purnomo memandangi jari-jarinya, untuk pertama kalinya meragukan kekuatan keberuntungan dan pesona pribadinya di hadapan seekor unggas laut oportunistik.
+
+Profesor Al Ghoritmi, di sisi lain, sedang sibuk mencoret-coret di balik tutup panci bekasnya, merumuskan teori baru: "Prinsip Levitasi Aero-Gastro-Akustik Berbasis Permainan Jari Tangan dan Fermentasi Kedelai Unggul." Ia yakin penemuan ini akan merevolusi dunia penerbangan, atau setidaknya, memberikan penjelasan ilmiah untuk perut kembung di ketinggian.
+
+Sementara itu, jauh di bawah, warga Kelurahan Awan Menggantung menatap ke langit, melihat titik jingga-ungu yang berputar dan mendengar melodi samar terbawa angin. Mereka tidak tahu persis apa yang terjadi di atas sana, tapi mereka yakin, itu pasti sesuatu yang sangat penting dan, kemungkinan besar, melibatkan tempe. Lagi pula, di Kelurahan Awan Menggantung, hal-hal paling aneh seringkali adalah yang paling masuk akal, dalam logika mereka sendiri yang terpelintir dengan indah. Si Kembung Abadi terus berputar, sebuah monumen absurditas yang mengapung, membawa penumpangnya dalam perjalanan entah ke mana, diiringi musik misterius dan aroma samar bunga melati.
+
+---
+**Illustration:** "A large, lumpy hot air balloon made of garish orange and purple patchwork fabric is spinning slowly mid-air against a cloudy sky. Inside the rickety wicker basket: an old man stares intently at his vibrating gloves, a woman meditates serenely amidst faint green wisps smelling faintly of jasmine, a stylish young man looks bewildered at his own elegant fingers, and a frantic professor scribbles notes on a saucepan lid. A single seagull is flying away from the basket, triumphantly carrying a fancy certificate in its beak."

@@ -1,0 +1,46 @@
+# Kota Yang Terlalu Penuh Untuk Berpikir Jernih
+
+## Sebuah Perkenalan yang Agak Miring
+
+Megapoliprimus bukanlah kota yang ramah bagi mereka yang menghargai ruang pribadi, konsep seperti "jarak aman", atau bahkan kemampuan untuk berjalan lurus. Kota ini begitu padat sehingga penduduknya telah berevolusi – atau mungkin lebih tepatnya, terpaksa beradaptasi – untuk berjalan miring seperti kepiting yang sedang terburu-buru ke rapat penting. Bangunan-bangunan menjulang begitu tinggi hingga puncaknya sering tertukar dengan awan kumulonimbus ambisius, dan satu-satunya ruang terbuka yang tersisa adalah celah-celah sempit di antara gedung yang disebut "lorong angin optimis" oleh para pengembang properti.
+
+Di tengah hiruk-pikuk vertikal dan horizontal ini, hiduplah (atau lebih tepatnya, *terselip*) seorang pria bernama Barnaby Buttercup. Barnaby bekerja di Departemen Penataan Ruang Vertikal dan Horizontal Kota Megapoliprimus, sebuah lembaga yang namanya mengandung ironi yang begitu pekat hingga bisa diiris dengan pisau tumpul. Kantornya sendiri adalah bilik sempit yang terjepit di antara lift barang yang selalu macet dan toilet yang mengeluarkan suara-suara filosofis tentang makna kehidupan setiap kali disiram. Tugas utama Barnaby biasanya berkisar pada memastikan bahwa tidak ada warga yang secara tidak sengaja membangun balkon tambahan yang menjorok ke jalur pejalan kaki miring tetangganya.
+
+## Krisis Wortel dan Konspirasi Kol
+
+Kehidupan yang sudah cukup absurd di Megapoliprimus menjadi semakin aneh ketika kota itu secara resmi dinyatakan mengalami krisis pangan. Bukan karena kekurangan makanan, oh tidak, makanan masih berlimpah ruah di supermarket bawah tanah berlapis-lapis. Masalahnya adalah ruang. Lahan pertanian terakhir telah dikonversi menjadi "Apartemen Mikro Efisien Langit Biru Tingkat 9000", meninggalkan kota tanpa sumber pangan lokal. Lebih penting lagi, kegiatan memasak dianggap memakan terlalu banyak ruang dapur yang berharga dan energi yang bisa digunakan untuk menyalakan lebih banyak layar iklan holografik yang mempromosikan apartemen mikro yang lebih sempit lagi.
+
+Solusinya, yang diumumkan dengan kemeriahan minimalis (karena tidak ada ruang untuk kemeriahan besar), adalah "Gerakan Kembali ke Akar: Diet Makanan Mentah Total". Pemerintah, dalam kebijaksanaannya yang terbatas oleh ruang gerak, memutuskan bahwa semua warga harus beralih mengonsumsi makanan mentah. Argumennya sederhana: tidak perlu kompor, tidak perlu panci, tidak perlu ruang untuk membalik pancake. Cukup kupas, cuci (jika ada cukup air), dan kunyah. Atau telan bulat-bulat, jika Anda pengikut aliran "Anti-Kunyah" yang baru populer.
+
+Barnaby, karena nasib buruk atau karena atasannya tidak bisa menjangkaunya di balik tumpukan berkas untuk menunjuk orang lain, ditugaskan menjadi ujung tombak sosialisasi diet baru ini. Tugas yang membuatnya harus keluar dari biliknya yang relatif (sangat relatif) nyaman dan berinteraksi dengan sesama penghuni kota yang miring.
+
+## Petualangan Perut Kosong dan Pikiran Bingung
+
+Perjalanan Barnaby membawanya bertemu dengan berbagai spesimen unik penghuni Megapoliprimus. Pertama, ia mengunjungi Chef Antoine "Le Sushi" Dubois, seorang maestro sushi Prancis yang kini menganggur dan depresi. "Mereka pikir makan ikan mentah itu mudah?" ratap Antoine, sambil mengiris mentimun dengan presisi bedah yang menyedihkan. "Ini seni! Keseimbangan! Tapi sekarang? Semua orang hanya melempar salmon mentah ke mulut mereka seperti anjing laut kelaparan! Dimana *élan*? Dimana *je ne sais quoi*?" Barnaby hanya bisa mengangguk prihatin, sambil diam-diam mengeluarkan remah biskuit terakhir dari sakunya.
+
+Kemudian, ia menghadiri pertemuan kelompok "Aliansi Anti-Kunyah Megapoliprimus" (AAKM) yang diadakan di lorong sempit di belakang pabrik daur ulang udara. Pemimpin mereka, seorang wanita kurus bernama Seraphina Stick, berpidato dengan semangat (meskipun sulit melihat ekspresinya karena semua orang berdiri terlalu rapat). "Mengunyah adalah pemborosan waktu kinetik!" serunya. "Bayangkan berapa banyak energi yang bisa kita hemat jika kita menelan langsung! Energi itu bisa digunakan untuk... untuk..." Ia berhenti sejenak, tampak berpikir keras, "...untuk berdiri lebih efisien!" Para anggota AAKM mengangguk serempak, nyaris menyebabkan efek domino di lorong itu.
+
+Barnaby juga sempat mengunjungi laboratorium Dr. Phileas Foggbottom, seorang ilmuwan eksentrik yang terobsesi menciptakan "solusi nutrisi cair". Laboratoriumnya, yang terletak di bekas tangki air di atap sebuah gedung pencakar langit, penuh dengan tabung reaksi berisi cairan berwarna mencurigakan. "Bayangkan, Buttercup!" seru Dr. Foggbottom, matanya berbinar di balik kacamata setebal dasar botol. "Sayuran cair! Buah cair! Bahkan... steak cair! Bisa diminum sambil berjalan miring! Efisiensi puncak!" Barnaby menolak tawaran untuk mencoba "Prototipe Brokoli Cair Mark III" dengan sopan. Ada sesuatu dalam gelembung hijaunya yang membuatnya teringat pada toilet kantornya.
+
+Semua ini tampak seperti solusi yang aneh tapi mungkin perlu untuk masalah kepadatan yang jelas terlihat. Fokus semua orang tertuju pada makanan mentah sebagai jalan keluar. Sebuah umpan yang sempurna.
+
+## Bau Amis Kebenaran
+
+Namun, seiring berjalannya waktu, Barnaby mulai menyadari bahwa diet makanan mentah tidak menyelesaikan apa pun. Kota justru semakin bau amis. Kasus keracunan makanan melonjak. Pasar gelap untuk kentang panggang dan roti bakar berkembang pesat di lorong-lorong tergelap. Kepadatan tidak berkurang; orang hanya menjadi lebih sengsara sambil berdesakan.
+
+Suatu sore, ketika sedang mencoba merapikan tumpukan formulir "Keluhan Bau Kubis Berlebihan" di biliknya, sebuah map tebal jatuh dari ventilasi udara yang tersumbat di atas kepalanya, mendarat tepat di atas kepalanya dengan bunyi *thwack* yang memuaskan. Map itu bertuliskan "SANGAT RAHASIA - PROYEK PADAT EMAS - RUANG TAK TERBATAS LTD."
+
+Didorong oleh rasa ingin tahu (dan sedikit gegar otak ringan), Barnaby membukanya. Isinya mengubah seluruh pandangannya tentang Megapoliprimus. Dokumen-dokumen itu, lengkap dengan memo internal dan proyeksi keuntungan yang memusingkan, mengungkapkan bahwa seluruh narasi "kepadatan penduduk ekstrem" adalah fabrikasi canggih yang didalangi oleh Ruang Tak Terbatas Ltd., pengembang properti terbesar di kota. Mereka telah memanipulasi data sensus, menyebarkan foto-foto hasil editan kerumunan massa, dan membayar *influencer* media sosial untuk mengeluh tentang betapa sempitnya hidup mereka. Tujuannya? Menciptakan kepanikan massal agar orang-orang berebut membeli unit apartemen mikro mereka yang harganya selangit. Diet makanan mentah? Itu hanyalah langkah brilian lainnya untuk membuat hidup di apartemen biasa terasa lebih tidak nyaman, mendorong orang menuju "solusi" Ruang Tak Terbatas. Krisis itu palsu. Kepadatan itu dilebih-lebihkan. Semuanya adalah trik pemasaran raksasa. Konteksnya berubah drastis.
+
+## Kembali ke Bilik yang Sama, Tapi Lebih Lapar
+
+Berbekal kebenaran yang eksplosif ini, Barnaby mencoba menyebarkannya. Dia mencoba memberitahu Chef Antoine, tapi chef itu terlalu sibuk mencoba mengajari sekelompok turis cara menghargai "tekstur halus sashimi tanpa saus kecap". Dia mencoba berbicara pada Seraphina Stick, tapi wanita itu sedang memimpin meditasi kelompok tentang "menelan udara secara efisien". Dia bahkan kembali ke Dr. Foggbottom, tetapi ilmuwan itu kini sedang sibuk mengembangkan "udara cair" sebagai solusi polusi.
+
+Tidak ada yang peduli. Semua orang terlalu sibuk dengan masalah palsu mereka – berdesakan, mengeluh tentang ruang, dan mencoba mencerna seledri mentah – untuk mendengarkan masalah yang sebenarnya.
+
+Barnaby kembali ke biliknya, merasa kalah dan sangat lapar. Dia menatap map rahasia di tangannya. Kertas. Terbuat dari serat tumbuhan. Mentah. Dengan putus asa yang tenang, dia mulai mengunyah sudut salah satu dokumen. Rasanya tidak enak, seperti kebohongan birokrasi dengan sedikit tinta.
+
+Dia bersandar di kursinya (yang segera membentur lemari arsip), menatap keluar jendela satu-satunya (yang menghadap dinding bata gedung sebelah). Kota Megapoliprimus terus berdengung di luar, lautan manusia yang berjalan miring, terobsesi dengan kepadatan yang mungkin tidak separah yang mereka kira, mengunyah wortel mentah menuju masa depan yang dirancang oleh departemen pemasaran sebuah perusahaan properti. Ironis sekali. Dan Barnaby Buttercup, satu-satunya orang yang tahu kebenarannya, terjebak di bilik sempitnya, memakan bukti, satu gigitan hambar pada satu waktu. Mungkin setidaknya ini lebih bergizi daripada Prototipe Brokoli Cair Mark III. Mungkin.
+
+---
+**Illustration:** "A man named Barnaby Buttercup, looking defeated and slightly bewildered, crammed into a ridiculously tiny office cubicle overflowing with papers. He is miserably chewing on a corner of a secret document labeled 'TOP SECRET'. Outside his small window, a stylized, exaggeratedly dense cityscape with people walking sideways like crabs can be seen, hinting at the absurd reality of Megapoliprimus."

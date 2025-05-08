@@ -1,0 +1,54 @@
+# Mesin Pengocok Kontinuum Dapur
+
+## Pengantar Sebuah Keajaiban (atau Malapetaka) Berputar
+
+Reginald Puspawinata memandang Aeromix 5000 dengan campuran kekaguman dan kecurigaan yang biasanya hanya diperuntukkan bagi politisi yang menjanjikan pajak lebih rendah atau kucing yang baru saja muntah di karpet persia. Mixer kue ini bukan sembarang mixer. Bodinya berkilauan seperti pesawat ruang angkasa miniatur, tombol-tombolnya menyala dengan cahaya biru lembut yang menenangkan sekaligus mengganggu, dan dengungannya, menurut brosur, "disetel pada frekuensi resonansi kebahagiaan universal." Reginald, seorang pria yang mengatur koleksi perangkonya berdasarkan tingkat kelembapan udara dan warna perekat, sangat menghargai presisi semacam itu.
+
+Di samping Aeromix 5000, bertenggerlah sebuah kalender meja. Bukan kalender digital canggih, melainkan jenis karton kuno dengan spiral di atasnya, menampilkan gambar anak kucing berbeda untuk setiap bulan – sebuah konsesi ironis pada kekacauan dari seorang pria yang jadwal hariannya dicetak dalam font Times New Roman ukuran 11.5 poin. Hari itu, menurut kalender dan jadwal Reginald yang tak pernah salah, adalah Selasa, 14 Mei. Waktunya membuat *financier*, kue almond Prancis kecil yang membutuhkan tingkat pengadukan yang sangat presisi, pekerjaan sempurna untuk Aeromix 5000.
+
+Dengan upacara khidmat, Reginald memasukkan bahan-bahan ke dalam mangkuk stainless steel yang tampak lebih kokoh daripada beberapa bunker nuklir. Dia menekan tombol 'Mulai'. Aeromix 5000 berdengung lembut, lalu berputar dengan kecepatan yang membuat Reginald sedikit pusing. Cahaya biru berkedip ritmis. Dan saat itulah keanehan dimulai. Mata Reginald, secara kebetulan, melirik kalender meja. Gambar anak kucing bulan Mei yang sedang bermain benang tiba-tiba berganti menjadi anak kucing Juni yang sedang mengejar kupu-kupu. Angka di bawahnya menunjukkan: Kamis, 6 Juni.
+
+"Aneh," gumam Reginald. "Mungkin spiralnya kendor." Dia mematikan mixer. Dengungannya berhenti. Dia membalik halaman kalender kembali ke Selasa, 14 Mei. Anak kucing yang bermain benang kembali ke posisinya. Reginald menyalakan mixer lagi. *Wusss!* Dengungan dimulai, cahaya biru berkedip, dan kalender itu kembali melompat ke Kamis, 6 Juni. Reginald mematikan mixer. Selasa, 14 Mei. Menyalakan. Kamis, 6 Juni. Mematikan. Selasa, 14 Mei.
+
+"Ini tidak ada dalam brosur," kata Reginald pada dirinya sendiri, merasa sedikit tertipu. Brosur itu menyebutkan tentang "pengalaman mengaduk yang melampaui batas", tetapi Reginald cukup yakin mereka tidak bermaksud melampaui batas antar-tanggal.
+
+## Investigasi Lintas Hari Selasa dan Jumat
+
+Reginald memutuskan pendekatan ilmiah. Dia menyiapkan buku catatan (bersampul kulit, tentu saja) dan pena (dengan tinta permanen berwarna biru malam). Eksperimen pertama: menyalakan mixer selama tepat sepuluh detik. Hasil: Kalender melompat ke Jumat, 17 Mei. Eksperimen kedua: menyalakan mixer dengan kecepatan rendah. Hasil: Kalender bergetar sedikit, halaman Mei dan Juni tampak berdebat sesaat, lalu menetap di Rabu, 15 Mei. Eksperimen ketiga: memasukkan adonan *financier* dan mengaduk sesuai resep. Hasil: Kalender melaju cepat melewati Juni, Juli, Agustus, dan berhenti mendadak di Senin, 2 September, menampilkan anak kucing yang tampak bosan di tumpukan daun musim gugur. Adonan *financier* di mangkuk tampak... biasa saja. Mungkin sedikit lebih halus dari biasanya.
+
+Merasa buntu, Reginald membuka manual Aeromix 5000. Manual itu setebal novel perang dan damai, dicetak di atas kertas daur ulang yang beraroma lavender samar, dan ditulis dalam gaya yang tampaknya merupakan campuran antara instruksi perakitan IKEA, puisi Haiku, dan ramalan cuaca yang ambigu. Satu bagian berbunyi: "Untuk aktivasi Mode Sinkronisasi Temporal Opsional (MSTO), tekan tombol perak kecil di bagian belakang unit sambil melantunkan tiga suku kata pertama dari nama hewan peliharaan masa kecil Anda." Reginald tidak punya hewan peliharaan masa kecil, kecuali kutu buku yang bersarang di ensiklopedia lamanya. Dia menemukan tombol perak kecil itu. Di sebelahnya ada ikon aneh: jam pasir yang meleleh menjadi spiral galaksi. Dia memutuskan untuk tidak menekannya. Untuk saat ini.
+
+Dia melirik kalender mejanya lagi. Di sudut kanan bawah tanggal 14 Mei, ada coretan kecil tak berarti yang dia buat minggu lalu saat mencoba pena barunya. Coretan itu tampak seperti... spiral kecil. Hampir identik dengan bagian ikon jam pasir yang meleleh di mixer. Reginald merinding sedikit, sensasi yang biasanya hanya muncul saat dia menyadari ada perangko yang salah katalog.
+
+## Teori Ragi dan Relativitas Rumah Tangga
+
+Reginald mulai merumuskan hipotesis. Hipotesis A: Mixer itu, melalui getaran sonik ultra-rendah, entah bagaimana mengganggu medan krono-statis lokal di sekitar kalender meja, menyebabkan pergeseran probabilistik dalam matriks temporal kertas karton. Hipotesis B: Kalender itu sebenarnya adalah artefak alien yang menyamar, dan mixer kue adalah kunci aktivasinya. Hipotesis C: Dia mulai gila, dan mungkin harus mengurangi konsumsi teh hijaunya.
+
+Dia mencoba membungkus kalender dengan aluminium foil, berharap memblokir sinyal apa pun. Hasil: Saat mixer dinyalakan, aluminium foil itu mulai bersenandung pelan dan kalender melompat ke tahun depan, menampilkan anak kucing berpakaian Santa Claus. Dia mencoba memindahkan kalender ke ruangan lain. Hasil: Mixer menolak menyala, mengeluarkan bunyi 'bip' sedih seolah-olah kehilangan teman baiknya.
+
+"Ini jelas lebih dari sekadar pengaduk adonan," gumam Reginald, menatap tajam pada Aeromix 5000. "Kau ini apa sebenarnya?" Mixer itu hanya berdengung pelan sebagai jawaban, cahaya birunya berkedip dengan pola yang tampak mengejek. Mungkin dia salah mengartikan semuanya. Mungkin bukan mixer yang mempengaruhi kalender. Mungkin kalender itu yang, entah bagaimana, *mengendalikan* mixer, menggunakan gelombang temporal kucing-lucu untuk... yah, untuk apa? Membuat kue yang sempurna lintas waktu?
+
+Reginald merasa kepalanya pening. Dia ingat pernah membaca artikel tentang bagaimana persepsi waktu bisa subjektif. Mungkin dia tidak benar-benar melihat kalender berubah. Mungkin mixer itu mengeluarkan gas tak terlihat yang mempengaruhi lobus temporalnya, membuatnya *berpikir* kalender itu melompat. Ini akan menjelaskan mengapa hanya dia yang tampaknya menyadari fenomena tersebut. Dia merasa sedikit lebih baik dengan penjelasan ini, meskipun itu berarti peralatan dapurnya mencoba memanipulasi otaknya. Setidaknya itu lebih masuk akal daripada kalender alien.
+
+## Pencerahan di Dasar Mangkuk Adonan
+
+Putus asa, Reginald memutuskan untuk mencoba hal tergila: menekan tombol perak kecil itu sambil menggumamkan "Ku-tu Bu-ku", tiga suku kata pertama dari nama 'hewan peliharaan' masa kecilnya. Dia menyalakan mixer.
+
+Tidak ada lompatan tanggal. Kalender tetap diam di Selasa, 14 Mei. Namun, sesuatu yang lain terjadi. Layar LCD kecil di mixer, yang biasanya menunjukkan kecepatan dan waktu pengadukan, kini menampilkan serangkaian angka dan simbol yang tampak seperti koordinat astrofisika yang rumit, diikuti dengan kata: "TARGET: KAMIS, 6 JUNI. KUE: CROTIA PARMESAN PEDAS. STATUS: MENUNGGU KONFIRMASI BAHAN."
+
+Reginald ternganga. Dia melihat kembali manual itu, bagian tentang MSTO. Di bawah instruksi aktivasi, ada catatan kaki kecil yang hampir tak terlihat: "*Mode Sinkronisasi Temporal Opsional dirancang untuk koki yang ingin menyiapkan hidangan untuk acara di masa depan. Cukup masukkan tanggal target dan jenis hidangan yang diinginkan. Aeromix 5000 akan secara otomatis menghitung komposisi bahan optimal dan parameter pengadukan untuk memastikan kesegaran puncak tepat pada tanggal target. Kalender meja yang disertakan (Model: ChronoCat-Display 7) berfungsi sebagai antena penerima preferensi temporal dan indikator visual tanggal target. Jangan dibungkus aluminium foil.*"
+
+Jadi, mixer itu tidak memanipulasi waktu. Kalender itu bukan artefak alien. Mereka adalah sistem perencanaan makan masa depan yang terlalu canggih! Lompatan tanggal yang dia lihat sebelumnya adalah mixer yang mencoba 'mengunci' tanggal target berdasarkan bahan awal yang dia masukkan (mentega, gula, almond untuk *financier*) dan mungkin preferensi bawah sadarnya yang terdeteksi oleh sensor biometrik di gagang mangkuk. Coretan spiral di kalender? Itu mungkin tanda kalibrasi pabrik, cocok dengan ikon MSTO. Semuanya masuk akal, dalam cara yang paling tidak masuk akal.
+
+## Masa Depan (atau Mungkin Kemarin) Adalah Kue
+
+Reginald kini memandang Aeromix 5000 dan kalender ChronoCat-Display 7 dengan pemahaman baru. Dia bukan korban teknologi yang lepas kendali; dia adalah pemilik sistem penjadwalan kuliner presisi tinggi. Dia bisa, secara teori, membuat kue ulang tahun untuk cicitnya yang bahkan belum lahir.
+
+Dia mencoba lagi. Dia memasukkan tanggal target: Besok, Rabu, 15 Mei. Dia memasukkan jenis hidangan: "Roti Tawar Biasa." Mixer berdengung setuju, layar menampilkan "TARGET: RABU, 15 MEI. KUE: ROTI TAWAR (VARIAN STANDAR). STATUS: MENGADUK." Kalender tetap diam. Setelah beberapa menit, mixer berhenti. Adonan roti tawar tampak normal.
+
+Keesokan paginya, Reginald memanggang roti itu. Hasilnya adalah roti tawar paling sempurna yang pernah dia rasakan. Teksturnya ideal, rasanya pas, dan entah bagaimana, roti itu terasa... tepat waktu.
+
+Sejak saat itu, dapur Reginald menjadi laboratorium temporal kuliner. Dia mengirim *cupcake* ke masa depan untuk pesta kantor minggu depan, menyiapkan *casserole* untuk makan malam dua hari lagi, bahkan mencoba mengirim puding ke masa lalunya sendiri (eksperimen ini gagal total, hanya menghasilkan mangkuk kosong dan aroma karamel yang membingungkan). Aeromix 5000 dan kalender kucing itu menjadi pusat alam semestanya yang teratur. Meskipun terkadang, saat mixer berdengung dan kalender melompat ke tanggal acak sebelum mengunci target, Reginald masih bertanya-tanya apakah ada sesuatu yang lebih aneh sedang terjadi, sesuatu yang bahkan manual setebal novel tidak jelaskan. Tapi kemudian dia mencium aroma *croissant* masa depan yang baru matang, dan memutuskan untuk tidak terlalu memikirkannya. Beberapa misteri lebih baik dinikmati dengan secangkir kopi pagi.
+
+---
+**Illustration:** "A slightly frazzled middle-aged man in an apron staring wide-eyed at a sleek, futuristic kitchen mixer that is glowing blue, next to it, a simple desk calendar with kitten pictures is rapidly flipping its pages forward through the months, stopping on a picture of a kitten wearing a tiny party hat for December. Scattered around are measuring cups, flour dust, and an absurdly thick instruction manual titled 'Aeromix 5000: More Than Just Mixing'."

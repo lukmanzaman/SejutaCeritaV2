@@ -1,0 +1,44 @@
+# Horison Vertikal Pulau Ganjil
+
+### Sebuah Pengantar Mengenai Ruang yang Agak Relatif
+
+Pulau Ganjil, sejujurnya, bukanlah nama resminya. Nama resminya terukir di sebuah plakat perunggu yang dipoles dengan sangat baik (setiap Selasa ketiga oleh Petugas Kebersihan Plakat Paruh Waktu, Tuan Sudiro) di dermaga utama, tapi plakat itu terletak begitu dekat dengan tempat pembuangan limbah pabrik pengolahan rumput laut lokal sehingga tak seorang pun pernah benar-benar ingin mendekat cukup lama untuk membacanya. Jadilah ia dikenal sebagai Pulau Ganjil, sebuah nama yang, harus diakui, cukup akurat menggambarkan kondisinya.
+
+Masalah utama Pulau Ganjil, seperti yang akan diterangkan oleh siapa saja yang berhasil Anda ajak bicara tanpa sengaja menyikut ginjal mereka, adalah ruang. Atau lebih tepatnya, kekurangan ruang. Pulau ini kecil. Amat sangat kecil. Jika Anda bersin terlalu keras ke arah barat, ada kemungkinan sapu tangan Anda akan mendarat di wilayah yurisdiksi negara tetangga (yang penduduknya terkenal sangat sensitif soal sapu tangan bekas). Akibatnya, kepadatan penduduk di sini mencapai level yang oleh para ahli demografi di daratan utama disebut sebagai "Secara Statistik Mustahil, Mungkin Anda Salah Hitung". Kami, tentu saja, tidak salah hitung. Kami hanya sangat, sangat berdekatan.
+
+Saya sendiri, Barnaby Tepu, bekerja di Departemen Pengelolaan Spasi Personal Antar Warga (DPSPAW), sebuah lembaga yang didirikan dengan tujuan mulia untuk memastikan bahwa setiap warga mendapatkan alokasi ruang pribadi minimum yang diamanatkan undang-undang – sekitar luas selembar kertas A4, jika Anda berdiri tegak dan tidak bernapas terlalu dalam. Ini pekerjaan yang menantang, penuh intrik birokrasi, dan memerlukan pemahaman mendalam tentang geometri non-Euclidean serta seni negosiasi tingkat tinggi saat dua warga bersikeras bahwa siku mereka memiliki hak prioritas atas titik koordinat yang sama.
+
+### Dilema Ayunan dan Konspirasi Arah Angin
+
+Belakangan ini, situasi di Pulau Ganjil semakin… padat. Bukan padat dalam artian ada lebih banyak orang – sensus terakhir (yang dilakukan dengan metode inovatif melempar jaring ke alun-alun dan menghitung siapa saja yang tertangkap) menunjukkan populasi yang relatif stabil. Masalahnya adalah *persepsi* kepadatan. Orang-orang mulai merasa lebih terhimpit dari biasanya. Ketegangan meningkat.
+
+Ambil contoh insiden di Taman Satu-Satunya Ayunan. Taman ini, sejujurnya, lebih mirip petak rumput seukuran handuk mandi dengan satu ayunan reyot di tengahnya. Namun, tempat ini menjadi pusat konflik terpanas di pulau itu minggu lalu. Gara-garanya, jadwal penggunaan ayunan yang telah disepakati bersama (setiap warga mendapat jatah 37 detik per kuartal) dilanggar oleh Nyonya Puspita, yang mengklaim bahwa kucingnya, Si Manis, memerlukan terapi ayunan ekstra untuk mengatasi "kecemasan arah mata angin"-nya. Hal ini memicu protes dari kelompok pro-anjing, yang berargumen bahwa anjing mereka lebih berhak karena mereka bisa mengayun sendiri jika saja tali ayunannya tidak terlalu tinggi. DPSPAW terpaksa turun tangan, membentuk sub-komite khusus untuk meneliti "Implikasi Psiko-Spasial Terapi Ayunan Lintas Spesies". Hasilnya? Kami merekomendasikan pembangunan ayunan kedua, sebuah proposal yang langsung ditolak oleh Departemen Keuangan dengan alasan "keterbatasan lahan horizontal yang signifikan".
+
+Ini hanyalah puncak gunung es, atau mungkin lebih tepatnya, puncak tumpukan manusia. Ada teori konspirasi yang beredar bahwa "Sindikat Penimbun Udara Segar" sengaja memonopoli oksigen di area-area tertentu, memaksa warga lain untuk bernapas lebih dangkal dan, akibatnya, merasa lebih sesak. Teori lain menyalahkan perubahan arah angin musiman yang kini bertiup secara vertikal, menekan semua orang ke bawah. Sebagai pegawai DPSPAW, saya secara resmi menganggap teori-teori ini tidak berdasar. Secara tidak resmi, saya menyimpan tabung oksigen kecil di bawah meja saya, untuk jaga-jaga.
+
+### Birokrasi Sebagai Solusi (Atau Bukan)
+
+Atasan saya, Tuan Direktur Agung Permana (gelar "Agung" ditambahkan sendiri setelah ia berhasil menegosiasikan penambahan ruang laci meja sebesar 0.5 sentimeter persegi), adalah penganut solusi birokrasi. Menanggapi krisis kepadatan yang dirasakan ini, ia mengeluarkan memo setebal 87 halaman (dicetak bolak-balik dengan margin minimal untuk menghemat kertas, dan ruang) yang menguraikan "Prosedur Operasional Standar untuk Interaksi Mikro-Spasial dalam Kondisi Densitas Tinggi".
+
+Isinya, antara lain, adalah peraturan baru tentang arah bersin (wajib ke atas dengan sudut minimal 75 derajat), sistem poin untuk setiap sentuhan fisik yang tidak disengaja (poin dapat ditukar dengan kupon diskon di toko penjual satu-satunya jenis sabun di pulau), dan yang paling ambisius, program "Berjalan Vertikal". Ide dasarnya adalah melatih warga untuk berjalan di dinding atau bahkan langit-langit (jika struktur bangunan memungkinkan) untuk memanfaatkan ruang tiga dimensi secara maksimal. Pelatihan awal melibatkan banyak plester, beberapa kasus gegar otak ringan, dan keluhan dari Departemen Gravitasi (yang sebenarnya tidak ada, tapi Tuan Agung bersikeras departemen itu ada dan selalu menyalahkan mereka jika ada programnya yang gagal).
+
+Saya ditugaskan untuk mengawasi uji coba program "Berjalan Vertikal" di Sektor 7B, sebuah area yang terkenal karena langit-langitnya yang rendah dan penduduknya yang skeptis. Hasilnya beragam. Beberapa warga menunjukkan bakat alami, mampu menempel di langit-langit seperti cicak berpengalaman sambil tetap membaca koran pagi (yang harus dilipat menjadi 1/16 ukuran aslinya). Yang lain, kurang beruntung. Pak Bejo, misalnya, salah menginterpretasikan instruksi dan mencoba berjalan *menembus* dinding, yang berakhir dengan kunjungan ke klinik (yang antreannya melingkar tiga kali mengelilingi bangunan).
+
+### Sebuah Wahyu yang Agak Miring
+
+Saat saya sedang sibuk menyusun laporan evaluasi program "Berjalan Vertikal" (dengan kesimpulan diplomatis bahwa program ini "menunjukkan potensi signifikan dengan ruang untuk optimalisasi lebih lanjut"), saya menemukan sebuah anomali. Peta resmi Pulau Ganjil yang kami gunakan sebagai dasar semua pengukuran DPSPAW tampak sedikit… aneh. Garis pantainya terlihat bergeser beberapa milimeter dibandingkan peta edisi tahun lalu.
+
+Awalnya saya mengira itu hanya kesalahan cetak, atau mungkin Tuan Sudiro terlalu bersemangat saat membersihkan plakat dan tak sengaja menggeser seluruh dermaga. Tapi rasa penasaran (dan kebosanan akut akibat membaca memo Tuan Agung) mendorong saya untuk menyelidiki. Saya membandingkan peta dari sepuluh tahun terakhir. Polanya jelas: pulau ini menyusut. Bukan, bukan menyusut secara geologis yang lambat dan membosankan. Menyusut dengan kecepatan yang cukup untuk membuat agen real estate paling optimis pun berkeringat dingin.
+
+Saya membawa temuan ini ke Tuan Agung. Dia melihat peta-peta itu, mengangguk pelan, lalu berkata, "Ah, ya. Efek Kompresi Lateral Tahunan. Sudah dianggarkan dalam Rencana Pembangunan Jangka Sangat Panjang. Jangan khawatir, Tepu. Justru ini bagus! Semakin kecil pulaunya, semakin efisien pengelolaan ruang kita!"
+
+Saya terdiam. Jadi, semua kepanikan ini, semua peraturan absurd, semua upaya berjalan di dinding… bukan karena *persepsi* kepadatan, tapi karena pulau ini benar-benar semakin sempit? Dan pimpinan saya mengetahuinya tapi menganggapnya sebagai... efisiensi?
+
+"Tapi, Tuan," gagap saya, "Jika pulaunya terus menyusut, kita akhirnya akan..."
+
+"Akan menjadi model efisiensi spasial tertinggi di dunia!" potongnya dengan senyum lebar, menepuk-nepuk tumpukan formulir pengajuan izin bernapas. "Sekarang, kembali bekerja, Tepu. Jadwal penggunaan koridor udara Sektor 4 perlu direvisi. Tampaknya ada konflik antara rute terbang burung camar dan jalur jemuran Nyonya Puspita."
+
+Saya kembali ke meja saya, menatap peta yang menyusut itu. Entah kenapa, perasaan sesak yang saya rasakan sepanjang minggu ini tiba-tiba terasa berbeda. Bukan lagi sesak karena terlalu banyak orang, tapi sesak karena menyadari bahwa fondasi tempat kita berpijak, secara harfiah, sedang menghilang di bawah kaki kita, sementara kita sibuk memperdebatkan hak ayunan seekor kucing. Mungkin "Sindikat Penimbun Udara Segar" itu tidak sepenuhnya salah. Setidaknya mereka punya rencana.
+
+---
+**Illustration:** "A bizarrely overcrowded tiny island where people are stacked vertically like books on a shelf, some attempting to walk sideways on walls, while one official in a tiny booth labeled 'Personal Space Department' measures the minuscule gap between two people's elbows with a giant, comical caliper. In the background, a single dilapidated swing set has a ridiculously long queue of both humans and animals."

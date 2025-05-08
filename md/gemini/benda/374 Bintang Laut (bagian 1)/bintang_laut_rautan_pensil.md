@@ -1,0 +1,47 @@
+# Masalah Krustasea Tumpul
+
+## Kegelisahan Seorang Pengarsip Presisi
+
+Barnaby Button adalah tipe pria yang namanya terdengar seperti sesuatu yang Anda temukan terselip di saku celana tua yang sudah lama tidak dipakai: agak terlupakan, sedikit kusut, tapi secara mengejutkan masih berfungsi. Pekerjaannya sebagai pegawai arsip paruh waktu di Museum Sejarah Alam Pantai Utara—sebuah institusi yang dindingnya lebih sering melihat laba-laba daripada pengunjung—memberinya kepuasan tersendiri. Bukan karena arsipnya menarik, oh tidak, sebagian besar isinya adalah catatan pengiriman kerang dari tahun 1973 dan keluhan tentang kualitas teh di kantin. Kepuasan Barnaby datang dari keteraturan. Pensilnya selalu teraut sempurna, klip kertasnya diurutkan berdasarkan ukuran, dan debu di mejanya, jika ada, akan segera menemui ajalnya di ujung kemoceng pribadinya.
+
+Namun, belakangan ini, alam semesta keteraturan Barnaby terusik. Penyebabnya bukan gempa bumi atau invasi alien (meskipun keduanya terasa lebih masuk akal baginya daripada masalah sebenarnya), melainkan sebuah bintang laut. Bukan sembarang bintang laut, tapi Spesimen 47-B, seekor *Protoreaster nodosus* yang diawetkan dalam formalin dan dipajang dengan bangga (jika sebuah bintang laut mati bisa merasa bangga) di ruang penyimpanan bawah tanah yang lembap. Masalahnya, menurut standar presisi Barnaby yang setajam silet, salah satu dari lima lengan Spesimen 47-B tampak... sedikit tumpul. Tidak mengerikan, tidak rusak parah, hanya... kurang runcing secara geometris dibandingkan keempat saudaranya.
+
+"Ini tidak bisa diterima," gumam Barnaby pada dirinya sendiri, sambil memicingkan mata ke arah lengan yang bermasalah itu. "Ini merusak simetri fundamental. Ini seperti koma yang salah tempat dalam soneta kosmik." Bagi Barnaby, ketidaksempurnaan kecil ini adalah penghinaan terhadap tatanan alam semesta. Ditambah lagi, rautan pensil kesayangannya, sebuah model kuningan antik peninggalan kakek buyutnya yang konon pernah meraut pensil untuk Ratu Victoria (klaim yang belum terverifikasi, tapi Barnaby memilih untuk percaya), telah hilang selama tiga hari. Dua tragedi dalam satu minggu? Ini pasti konspirasi.
+
+## Investigasi Invertebrata dan Alat Tulis yang Hilang
+
+Didorong oleh campuran kafein murah dari mesin penjual otomatis dan rasa keadilan geometris yang membara, Barnaby memutuskan untuk bertindak. Logika sederhananya berkata: jika pensil bisa diraut agar runcing, mengapa bintang laut tidak? Tentu, bintang laut terbuat dari kalsium karbonat dan jaringan lunak, bukan grafit dan kayu, tapi prinsipnya, pikir Barnaby, pasti sama.
+
+Maka, dimulailah serangkaian eksperimen rahasia di sudut gelap ruang penyimpanan. Pertama, ia mencoba menggunakan rautan pensil plastik standar kantor. Hasilnya? Serpihan kecil formalin menyemprot ke matanya dan rautan itu patah. Kedua, ia mencoba kikir kuku yang ia temukan di laci meja resepsionis yang ditinggalkan. Ini hanya menggores permukaan lengan bintang laut itu dengan cara yang sangat tidak memuaskan secara estetika. Ketiga, dalam keputusasaan, ia bahkan mempertimbangkan untuk menggunakan parutan keju dari dapur staf, tetapi segera mengurungkan niatnya ketika membayangkan potensi kontaminasi silang antara keju cheddar dan echinodermata.
+
+Kegiatannya yang mencurigakan ini tidak luput dari perhatian Dr. Penelope Pincer, kurator senior bagian Invertebrata Laut. Dr. Pincer adalah wanita yang memandang dunia dengan keseriusan seorang ahli bedah saraf yang sedang menangani aneurisma aorta, terutama jika menyangkut koleksi bintang lautnya. "Button!" hardiknya suatu pagi, menemukan Barnaby sedang mencoba mengukur sudut kelancipan lengan bintang laut dengan busur derajat. "Apa yang *demi Neptunus* sedang kau lakukan pada Spesimen 47-B?"
+
+Barnaby, tergagap, mencoba menjelaskan teorinya tentang simetri universal dan pentingnya kelancipan. Dr. Pincer hanya menatapnya dengan pandangan yang bisa membekukan lahar panas. "Itu bintang laut, Button, bukan pensil 2B! Tinggalkan spesimen saya sendiri atau saya akan memastikan Anda menghabiskan sisa karir Anda mengarsipkan spora jamur di Antartika!"
+
+Ancaman itu membuat Barnaby mundur, tapi tidak menyerah. Dia kini yakin ada sesuatu yang lebih besar sedang terjadi. Mengapa lengan bintang laut itu tumpul? Siapa yang diuntungkan dari ketidaksimetrisan ini? Dan di mana rautan pensil antiknya? Dia mulai menyelidiki arsip-arsip lama, mencari petunjuk. Dia menemukan beberapa catatan aneh dari kurator sebelumnya tentang "eksperimen meningkatkan daya tarik visual invertebrata" dan "proyek simetri radikal", tapi semuanya berakhir buntu. Satu-satunya petunjuk datang dari Pak Tono, petugas kebersihan museum yang bijaksana dan pendiam, yang bergumam tentang melihat "sesuatu yang berkilau seperti emas" di dekat meja Dr. Pincer beberapa hari yang lalu. Emas? Seperti rautan pensil kuningan antik Barnaby? Kecurigaan mulai terbentuk.
+
+## Kebenaran yang Meruncing
+
+Dengan keberanian yang dipicu oleh secangkir teh Earl Grey yang terlalu kuat, Barnaby menyelinap ke kantor Dr. Pincer saat jam makan siang. Kantor itu, seperti pemiliknya, sangat rapi dan terorganisir, kecuali satu laci meja yang sedikit terbuka. Rasa ingin tahu (dan obsesi pada rautan pensilnya) mengalahkan rasa takutnya. Dia menarik laci itu.
+
+Di dalamnya, di antara tumpukan jurnal ilmiah tentang fisiologi teripang dan diagram anatomi cumi-cumi, tergeletak rautan pensil kuningan antik miliknya. Hatinya melonjak! Tapi kemudian, dia melihat benda lain di sebelahnya: sebuah catatan tulisan tangan yang rapi di atas kertas memo museum. Isinya membuat alis Barnaby terangkat begitu tinggi hingga hampir menyatu dengan garis rambutnya.
+
+*Catatan Eksperimen Pribadi – Subjek: Protoreaster nodosus (Spesimen 47-B)*
+*Hari ke-3: Aplikasi tekanan abrasif ringan menggunakan instrumen kuningan (lihat lampiran: Rautan Pensil Antik, dipinjam tanpa izin dari B. Button – kembalikan jika ingat). Hasil: Pengurangan kelancipan lengan distal sebesar 3 derajat. Tujuan: Menantang tirani kesempurnaan simetris dalam echinodermata. Memperkenalkan elemen 'wabi-sabi' bahari. Pemberontakan estetika invertebrata telah dimulai.*
+
+Barnaby membaca catatan itu dua kali. Lalu tiga kali. Jadi... Dr. Pincer, sang dewi ketertiban ilmiah, diam-diam adalah seorang anarkis estetika? Dia sengaja *menumpulkan* bintang laut itu menggunakan rautan pensilnya? Alasannya bukan sabotase, bukan kecelakaan, tapi semacam protes filosofis terhadap simetri? Ini lebih absurd daripada mencoba meraut bintang laut dengan parutan keju.
+
+Saat itulah Dr. Pincer masuk kembali ke kantornya, membawa nampan berisi sandwich tuna (dipotong diagonal dengan presisi bedah, ironisnya). Keheningan canggung menyelimuti ruangan, hanya dipecah oleh suara dengungan samar lampu neon dan detak jantung Barnaby yang berdebar kencang.
+
+"Button," kata Dr. Pincer datar, matanya tertuju pada laci yang terbuka dan rautan pensil di tangan Barnaby. "Saya bisa jelaskan."
+
+"Anda... Anda meraut bintang laut saya?" tanya Barnaby, lebih fokus pada pelanggaran terhadap alat tulisnya daripada pada pemberontakan estetika invertebrata.
+
+"Secara teknis, saya menumpulkannya," koreksi Dr. Pincer. "Dan itu spesimen *museum*, bukan milikmu. Rautan pensilmu, di sisi lain... yah, itu memang milikmu. Maaf soal itu. Alatnya sangat efektif."
+
+Terjadilah percakapan paling aneh dalam sejarah Museum Sejarah Alam Pantai Utara. Barnaby mencoba memahami mengapa seseorang ingin membuat bintang laut kurang simetris, sementara Dr. Pincer mencoba menjelaskan konsep keindahan dalam ketidaksempurnaan menggunakan analogi tentang pola acak pada karang dan bentuk organik kerang abalon. Pak Tono sempat melongok ke dalam, melihat rautan pensil dan bintang laut di atas meja, lalu hanya mengangkat bahu dan melanjutkan menyapu koridor seolah itu hal paling normal di dunia.
+
+Pada akhirnya, tidak ada resolusi besar. Barnaby mendapatkan kembali rautan pensilnya, meskipun dia merasa perlu membersihkannya secara menyeluruh dari sisa-sisa formalin dan filsafat radikal. Dr. Pincer setuju untuk tidak lagi menggunakan alat tulis pribadi staf untuk eksperimen estetika bawah airnya. Spesimen 47-B tetap sedikit tumpul di satu lengan, sebuah monumen bisu untuk pemberontakan yang nyaris tidak diketahui siapa pun. Museum kembali tenang, tetapi kini ada ketegangan baru yang tak terucapkan antara pegawai arsip yang terobsesi dengan kelancipan dan kurator yang diam-diam memperjuangkan hak bintang laut untuk menjadi sedikit tidak sempurna. Dan di suatu tempat di ruang penyimpanan yang lembap, sebuah bintang laut mungkin, hanya mungkin, merasa sedikit lebih unik dari sebelumnya. Atau mungkin juga tidak. Sulit untuk mengatakannya dengan makhluk yang tidak memiliki ekspresi wajah.
+
+---
+**Illustration:** "A slightly frazzled man in a tweed jacket (Barnaby) looking utterly bewildered as he holds up a beautiful antique brass pencil sharpener, while across a desk, a stern-looking woman in a lab coat (Dr. Pincer) calmly gestures towards a preserved starfish in a jar, one of its arms noticeably blunter than the others. The office is filled with marine biology paraphernalia and looks slightly outdated. In the background, a janitor nonchalantly sweeps the floor, ignoring the absurd confrontation."

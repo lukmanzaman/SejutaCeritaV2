@@ -1,0 +1,44 @@
+# Akademi Bulu Berotak Encerrrr
+
+## Tentang Sebuah Institusi Pendidikan yang Agak Licin
+
+Di sudut kota yang lebih terkenal karena jumlah lubang di jalannya daripada jumlah pencapaian intelektualnya, berdiri megah sebuah bangunan yang, jika dilihat dari brosurnya yang dicetak di atas kertas bertekstur kulit ular imitasi, adalah mercusuar harapan bagi para pemilik hewan peliharaan yang merasa piaraan mereka kurang... bergengsi. Akademi Fauna Cendekia Primata Unggul (AFCPU), demikian nama institusi tersebut, menjanjikan transformasi radikal. Dari sekadar makhluk berbulu yang kerjaannya tidur dan makan, menjadi entitas berkesadaran tinggi yang mampu, setidaknya menurut klaim samar di halaman belakang brosur, "berkontribusi pada diskursus sosio-ekonomi global." Tentu saja, tak ada yang tahu persis apa artinya itu, tapi kedengarannya mahal, dan bagi klien AFCPU, itulah yang terpenting.
+
+Kepala Sekolah sekaligus pendiri tunggal akademi ini adalah Dr. Ignatius Plankton. Seorang pria dengan kumis yang tampaknya memiliki kehidupan sendiri dan kecenderungan untuk menjelaskan segala sesuatu menggunakan istilah-istilah yang ia temukan di bagian belakang sereal sarapan impor. Metode pengajaran andalannya, yang ia sebut "Neuro-Stimulasi Proprietary™ dengan Sinergi Kuantum Bio-Resonan," pada dasarnya melibatkan penempatan hewan di ruangan individual yang dilengkapi tablet layar sentuh canggih. Apa yang ditampilkan di tablet itu? Ah, itu bagian dari "proprietary"-nya. Rahasia dagang, katanya.
+
+## Murid Baru dan Kecurigaan yang Mengganggu
+
+Adalah Pak Timbul, seorang guru biologi yang baru saja pensiun dini karena insiden malang melibatkan katak laboratorium dan mesin fotokopi (jangan tanya), yang memutuskan untuk mencari pekerjaan paruh waktu yang lebih tenang. Mengajar hewan tampak seperti pilihan yang damai. Sedikit mengajar alfabet pada kakatua, mungkin mengajarkan anjing cara mengambil koran tanpa mengunyah bagian berita utama. Betapa salahnya dia.
+
+Hari pertamanya di AFCPU adalah serangkaian kejutan yang membuat alisnya (yang sudah tipis) semakin menipis. Di "Kelas Strategi Tingkat Lanjut," ia menyaksikan seekor kucing Persia bernama Ratu Cleopatra III mengalahkan program catur komputer tingkat master dalam tujuh langkah, sambil sesekali membersihkan bulunya dengan ekspresi bosan. Di "Laboratorium Probabilitas Terapan," sekumpulan kelinci Anggora sedang menghitung peluang teoritis hujan meteor lokal menggunakan rumus kalkulus yang bahkan Pak Timbul sendiri lupa. Dan jangan lupakan seekor hamster bernama Jenderal Gregor yang, di dalam kandangnya yang kini dilengkapi menara pengawas mini dari stik es krim, sedang menggambar peta strategi pertahanan teritorial menggunakan serutan pensil.
+
+"Luar biasa, bukan?" Dr. Plankton berdehem di samping Pak Timbul, kumisnya bergetar penuh arti. "Ini semua berkat Neuro-Stimulasi Proprietary™ kami. Gelombang alfa-beta-gama-zulu bekerja langsung pada korteks serebral fauna, membuka potensi terpendam mereka."
+
+Pak Timbul mengangguk pelan, meskipun bagian otaknya yang masih berfungsi normal bertanya-tanya sejak kapan gelombang 'zulu' ditemukan dalam spektrum elektromagnetik. Ada sesuatu yang janggal. Semua hewan ini, meskipun tampak sibuk dengan tugas-tugas intelektual mereka, memiliki satu kesamaan: mata mereka terpaku pada layar tablet di depan mereka dengan intensitas yang biasanya hanya dimiliki oleh remaja yang kehabisan kuota internet di tengah malam. Sesekali terdengar suara-suara aneh dari tablet itu – dentingan koin virtual, ledakan laser kosmik, dan kadang-kadang, teriakan perang dalam bahasa yang tidak dikenal yang terdengar seperti campuran antara bahasa Klingon dan suara modem dial-up rusak.
+
+## Misteri Tablet Berkilauan
+
+Rasa penasaran Pak Timbul, yang biasanya hanya aktif saat ada diskon besar-besaran di toko perkakas, mulai terusik. Setiap kali ia mencoba mendekati salah satu tablet untuk melihat lebih jelas, Dr. Plankton akan muncul entah dari mana, mengalihkan perhatiannya dengan pembicaraan panjang lebar tentang "paradigma pembelajaran interspesies" atau menawarkan kue kering yang rasanya mencurigakan seperti makanan ikan.
+
+Keanehan semakin menjadi-jadi. Jenderal Gregor si hamster mulai mengeluarkan memo internal yang ditulis di atas sobekan kertas tisu, menuntut pengakuan kedaulatan atas sudut barat daya ruang kelas. Memo itu ditandatangani dengan cap jempol kaki yang sangat rapi. Sementara itu, Ratu Cleopatra III dan beberapa kucing lainnya membentuk apa yang mereka sebut "Aliansi Meong Strategis" (AMS), yang tujuan utamanya tampaknya adalah meretas sistem inventaris dapur akademi untuk memastikan pasokan tuna kalengan tidak pernah di bawah tingkat siaga satu. Anjing-anjing, dipimpin oleh seekor Bulldog bernama Winston yang tiba-tiba fasih mengutip undang-undang perburuhan (yang ia dengar dari tabletnya, tentu saja), mengorganisir aksi mogok jalan-jalan pagi, menuntut jam istirahat yang lebih manusiawi dan biskuit bebas gluten.
+
+Situasi ini, bagi kebanyakan orang, akan menjadi tanda bahwa ada sesuatu yang sangat, sangat salah. Tapi bagi para pemilik hewan yang membayar mahal, ini adalah bukti keberhasilan AFCPU. "Oh, Puffy sekarang bisa menyeimbangkan pembukuan rumah tangga!" seru seorang wanita sosialita dengan gembira, tidak menyadari bahwa Puffy, seekor anjing Chihuahua, hanya meniru pola algoritma perdagangan saham dari game yang sedang dimainkannya.
+
+## Pengungkapan yang Tidak Terlalu Mengejutkan (Jika Anda Memperhatikan)
+
+Suatu sore, ketika Dr. Plankton sedang sibuk menjelaskan kepada wartawan lokal (yang tampak lebih tertarik pada kumisnya daripada metode pengajarannya) tentang "lompatan evolusioner" yang terjadi di akademinya, Pak Timbul melihat kesempatannya. Ia menyelinap ke ruang kontrol tablet (yang secara mengejutkan tidak dikunci, hanya diberi label "Jangan Sentuh, Properti Kuantum!") dan berhasil mengintip salah satu layar yang sedang aktif dimainkan oleh seekor kura-kura bernama Aristoteles.
+
+Di layar itu bukanlah program pembelajaran canggih atau simulasi matematika rumit. Yang ada adalah antarmuka grafis yang penuh warna-warni norak, menampilkan karakter alien berkepala tiga yang sedang membangun sebuah kerajaan antargalaksi, lengkap dengan tulisan "Simulasi Kehidupan Universal 7: Edisi Galaksi Alpha Centauri (v.1.3.37 - CRACKED by xX_L33tH4x0r_Xx)". Di sudut layar, sebuah ikon unduhan berkedip-kedip dengan nama file "SKU7_Final_NoVirus_PastiJalan_BajakanSuperMurah.rar".
+
+Semuanya menjadi jelas dalam sekejap mata yang menyakitkan. Tidak ada Neuro-Stimulasi Proprietary™. Tidak ada gelombang alfa-beta-gama-zulu. Yang ada hanyalah sebuah game simulasi strategi luar angkasa yang sangat kompleks dan adiktif, versi bajakan pula, yang entah bagaimana berhasil diunduh Dr. Plankton dari sudut tergelap internet (kemungkinan besar saat mencari tutorial memperbaiki keran bocor). Game inilah yang secara tidak sengaja menstimulasi otak para hewan malang itu, memberi mereka bukan kebijaksanaan, tetapi kemampuan meniru pola-pola kompleks, obsesi membangun peradaban mini, dan kosakata penuh jargon strategi militer alien.
+
+## Epilog yang Sama Absurdnya
+
+Apakah penemuan ini mengakhiri kejayaan AFCPU? Tentu saja tidak. Ini adalah dunia di mana logika seringkali mengambil cuti panjang tanpa pemberitahuan. Ketika kebenaran (yang sedikit disaring dan dibumbui istilah ilmiah palsu oleh Dr. Plankton) terungkap, akademi justru semakin terkenal. Orang-orang tidak peduli *bagaimana* hewan mereka menjadi 'pintar', yang penting hasilnya terlihat mengesankan di pesta makan malam.
+
+Dr. Plankton, alih-alih dipenjara karena penipuan dan pelanggaran hak cipta skala kosmik, malah menjadi bintang seminar motivasi, berbicara tentang "Membuka Kunci Kecerdasan Hewani Melalui Teknologi Disruptif." Jenderal Gregor mendapatkan kesepakatan penerbitan untuk memoarnya, "Dari Roda Putar ke Singgasana Kekuasaan: Perjalanan Seorang Hamster." Ratu Cleopatra III berhasil menegosiasikan kontrak pasokan tuna seumur hidup untuk AMS.
+
+Dan Pak Timbul? Ia akhirnya benar-benar pensiun, membuka sebuah kedai teh kecil di pinggir kota. Tempat yang tenang, kecuali sesekali ia mendengar pelanggan mengeluh bahwa burung beo peliharaan mereka tiba-tiba mulai memberikan nasihat investasi yang sangat agresif atau anjing mereka menolak makan kecuali disajikan dalam mangkuk yang sesuai dengan standar protokol diplomatik antarspesies. Ah, dunia modern.
+
+---
+**Illustration:** "A chaotic classroom scene in a pet school. A Persian cat wearing a tiny crown plays chess against a computer tablet showing a cracked space strategy game interface. In the background, a hamster in a tiny general's hat stands proudly beside a miniature fortress made of straws and bottle caps inside its cage. A bewildered, balding teacher (Pak Timbul) peeks from behind a door, looking horrified. The overall style is colorful, slightly surreal, and comically exaggerated."

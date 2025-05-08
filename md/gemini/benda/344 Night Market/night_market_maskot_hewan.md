@@ -1,0 +1,44 @@
+# Pasar Malam dan Problematika Primata Hidung Besar
+
+## Catatan Kaki dari Kerajaan Lempar Gelang
+
+Pasar Malam Rembulan Miring bukanlah tempat Anda mencari pencerahan spiritual atau bahkan, jujur saja, kesenangan yang benar-benar berkualitas. Tempat ini lebih mirip laboratorium sosial yang lepas kendali, di mana hukum fisika dan kewarasan sesekali mengambil cuti bersama. Saya tahu betul, karena saya adalah salah satu spesimen yang terjebak di dalamnya, tepatnya di balik tumpukan gelang plastik murahan dan botol-botol soda kosong yang berpura-pura menjadi target sulit di Stan Lempar Gelang "Harapan Palsu". Nama stan itu ide saya, tapi Pak Broto, si pemilik sirkus keliling rasa pasar malam ini, menolaknya. Katanya kurang menjual. Jadilah namanya "Raih Keberuntunganmu di Sini!". Ironis.
+
+Malam ini, seperti malam-menerus lainnya, udara dipenuhi aroma campuran antara popcorn gosong, keringat kolektif, dan sesuatu yang samar-samar mirip ambisi yang kandas. Lampu-lampu kelap-kelip murahan berusaha keras meniru bintang, tapi lebih mirip kunang-kunang mabuk yang lupa arah pulang. Pengunjung berdesakan, mata mereka berkilauan oleh pantulan cahaya dari hadiah-hadiah plastik yang kemungkinan besar akan rusak sebelum mereka sampai di rumah. Di sinilah, di tengah simfoni kekacauan terorganisir ini, Pak Broto memutuskan untuk memperkenalkan inovasi terbarunya: maskot.
+
+## Debut Sang Hidung Aristokrat
+
+Bukan sembarang maskot, tentu saja. Pak Broto, dalam kebijaksanaannya yang tak terbatas (atau mungkin karena kehabisan ide setelah maskot ayam geprek tahun lalu secara misterius berakhir di stan sate), memilih Bekantan. Ya, monyet berhidung besar dari Kalimantan itu. Kostumnya, harus diakui, cukup mengesankan. Detail bulunya lumayan, meski warnanya lebih mirip karpet kantor yang sudah terlalu sering diinjak. Tapi hidungnya... oh, hidungnya. Benda itu menjuntai dengan kemegahan yang nyaris tragis, bergoyang-goyang seperti pendulum yang menghitung mundur menuju bencana kecil yang tak terhindarkan. Nama resminya, menurut spanduk yang ditulis terburu-buru, adalah "Probosastro, Sang Sahabat Hutan Kota". Saya lebih suka memanggilnya Si Hidung Pesimis.
+
+Awalnya, Probosastro melakukan tugasnya dengan kepasrahan standar seorang pekerja berkostum maskot: melambai kaku, berfoto dengan anak-anak yang separuh takut separuh terpesona, dan sesekali tersandung kabel listrik. Cukup normal untuk ukuran Pasar Malam Rembulan Miring. Namun, seiring malam beranjak, keanehan mulai merayap masuk, seperti kecoa yang menyelinap dari balik lemari pendingin minuman.
+
+## Distraksi Mesin Capit dan Filosofi Kacang Rebus
+
+Keanehan pertama Probosastro mungkin luput dari perhatian banyak orang, karena saat itu terjadi insiden besar di stan sebelah: mesin capit boneka "Cakar Emas" tiba-tiba mengalami semacam pencerahan mekanis dan memuntahkan seluruh isinya—boneka panda lusuh, gantungan kunci menara Eiffel miring, dan bola karet aneka warna—ke kerumunan yang histeris. Orang-orang berebutan, menciptakan kekacauan kecil yang sempurna untuk mengalihkan perhatian dari apa pun. Pak Broto sibuk menenangkan pemilik stan yang hampir pingsan sambil bergumam tentang "anomali statistik".
+
+Sementara semua mata tertuju pada hujan boneka gratis, saya melihat Probosastro melakukan sesuatu yang janggal. Dia berdiri di depan stan kacang rebus, bukan untuk membeli, tapi tampak terlibat dalam percakapan serius dengan penjualnya, Pak Tua Bejo. Saya tidak bisa mendengar apa yang mereka bicarakan dari tempat saya, tapi Probosastro beberapa kali menunjuk hidungnya sendiri, lalu ke arah kacang rebus, seolah sedang menjelaskan teori relativitas menggunakan kacang sebagai model atom. Pak Tua Bejo hanya mengangguk-angguk pelan, ekspresinya campuran antara bingung dan tercerahkan secara kosmik. Tak lama kemudian, Probosastro mengambil selembar koran bekas bungkus kacang dan mulai membacanya dengan intensitas seorang pialang saham yang memantau kejatuhan pasar. Sesekali dia menggelengkan kepala, seolah tidak setuju dengan berita utama tentang kenaikan harga bawang.
+
+Ini hanyalah permulaan. Beberapa saat kemudian, saya melihatnya memberikan semacam konsultasi spontan kepada sepasang remaja yang sedang bingung memilih hadiah di stan tembak balon. Probosastro menepuk pundak si laki-laki, menunjuk ke arah boneka lumba-lumba berwarna ungu neon, lalu berbisik sesuatu yang membuat wajah si laki-laki pucat pasi. Pasangan itu buru-buru pergi, tanpa membeli apa pun. Mungkin nasihat keuangan yang melibatkan investasi jangka panjang pada produk derivatif pasar malam? Siapa tahu.
+
+## Eskalasi Primata Vertikal
+
+Kehebohan mesin capit mulai mereda, digantikan oleh desas-desus baru tentang siapa yang berhasil mendapatkan boneka panda paling tidak penyok. Namun, Probosastro tampaknya merasa perhatian publik terlalu cepat beralih darinya. Dia butuh panggung yang lebih besar. Dan dia menemukannya.
+
+Di tengah pasar malam, menjulang bianglala "Roda Nasib" yang berputar dengan kecepatan yang membuat penumpangnya mempertanyakan pilihan hidup mereka. Dengan kelincahan yang mengejutkan untuk makhluk berkostum sebesar itu, Probosastro mulai memanjat salah satu tiang penyangga bianglala. Bukan sekadar memanjat iseng, tapi memanjat dengan determinasi seorang pendaki gunung yang melihat puncak Everest di balik kincir angin mainan.
+
+Kerumunan terdiam. Musik dangdut dari pengeras suara utama tiba-tiba terasa tidak relevan. Semua mata tertuju pada siluet bekantan berhidung besar yang menempel di tiang besi, diterangi lampu sorot pasar malam. Dia naik terus, meter demi meter, hidungnya yang besar bergoyang melawan gravitasi. Beberapa orang mulai bersorak, mengira ini bagian dari pertunjukan. Pak Broto berlari ke bawah tiang, tangannya terangkat, wajahnya perpaduan antara panik dan kekaguman yang aneh. "Probosastro! Turun! Asuransinya tidak mencakup aksi nekat primata imitasi!" teriaknya, suaranya tenggelam oleh sorakan.
+
+Tepat ketika mencapai sekitar dua pertiga ketinggian tiang, Probosastro berhenti. Dia menoleh ke bawah, ke arah kerumunan yang menatapnya dengan napas tertahan. Lalu, dia melakukan sesuatu yang membekukan darah (atau setidaknya membuat alis terangkat): dia mengeluarkan seruling bambu entah dari mana (mungkin disembunyikan di dalam hidungnya?) dan mulai memainkan melodi yang anehnya terdengar seperti lagu tema film dokumenter alam liar yang digubah ulang oleh band metal progresif.
+
+## Penjelasan yang Tidak Menjelaskan Apa-apa
+
+Aksi panjat tiang dan konser seruling dadakan itu menjadi puncak malam itu. Petugas keamanan pasar malam (dua remaja tanggung yang lebih sibuk main game di ponsel) akhirnya berhasil membujuk Probosastro turun dengan janji es krim gratis rasa durian.
+
+Siapa sebenarnya di dalam kostum Probosastro? Itulah pertanyaan di benak semua orang. Jawabannya, seperti biasa di Pasar Malam Rembulan Miring, tidak memuaskan sekaligus sangat masuk akal dalam ketidakmasukakalannya. Ternyata, orang di dalam kostum itu adalah Dr. Alistair Finch, seorang ahli primatologi yang sangat dihormati namun agak eksentrik, yang sedang melakukan "studi partisipatif mendalam" tentang perilaku manusia dalam lingkungan karnaval jika dihadapkan pada representasi primata berhidung besar. Aksi memanjat tiang, katanya, adalah bagian dari eksperimen untuk menguji "respons kerumunan terhadap dominasi vertikal simbolik". Konser seruling itu? "Ekspresi spontan dari keterasingan spesies," jelasnya dengan tenang kepada Pak Broto yang melongo.
+
+Pak Broto, setelah memastikan Dr. Finch tidak akan menuntut ganti rugi karena kondisi kerja yang "kurang kondusif secara ilmiah", memutuskan untuk tetap mempekerjakannya. "Setidaknya dia totalitas," gumam Pak Broto, sambil menatap nanar ke arah stan lempar gelang saya, seolah mencari jawaban atas misteri alam semesta di antara botol-botol kosong.
+
+Malam itu berakhir seperti malam-malam lainnya. Pengunjung pulang membawa hadiah-hadiah tak berguna dan cerita aneh untuk dibagikan. Saya membereskan gelang-gelang plastik, merenungkan absurditas keberadaan di tengah pasar malam yang dikelola oleh orang-orang yang mungkin lebih aneh dari maskot bekantan mereka. Mungkin besok Probosastro akan mencoba menjelaskan teori string menggunakan gulali. Siapa tahu? Di Pasar Malam Rembulan Miring, apa pun bisa terjadi, dan biasanya memang terjadi.
+
+---
+**Illustration:** "A whimsical, slightly chaotic night market scene. In the center, a person in a large, slightly shabby Proboscis Monkey costume (named Probosastro, with a comically large nose) is precariously climbing a tall support beam of a Ferris wheel. Below, a crowd of astonished and amused onlookers watches, mouths agape. The market is lit by cheap, colorful string lights. The monkey mascot is inexplicably playing a bamboo flute while climbing. The overall style should be humorous, slightly surreal, and reminiscent of quirky book illustrations."

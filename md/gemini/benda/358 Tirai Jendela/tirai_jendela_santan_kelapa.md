@@ -1,0 +1,44 @@
+# Pemandangan Kelabu Beraroma Gurih
+
+### Tentang Ketidaksempurnaan Kosmis dan Kelembapan Berlebih
+
+Barnaby Puspawinata adalah pria yang hidup untuk ketidaksempurnaan yang sempurna. Bukan sembarang ketidaksempurnaan, tentu saja. Ia adalah kolektor tirai jendela dengan pola konstelasi bintang yang *salah*. Benar-benar salah. Bukan sekadar rasi bintang yang kurang dikenal atau peta bintang dari peradaban alien yang belum ditemukan, melainkan representasi langit malam yang secara fundamental keliru, seolah-olah digambar oleh seseorang yang pernah mendengar tentang bintang tetapi menganggapnya sebagai sejenis serangga bercahaya yang berkumpul secara acak. Tirai terbarunya, sebuah mahakarya kekeliruan berwarna biru malam, hampir membuatnya mencapai nirwana kolektor, seandainya saja bintang yang seharusnya menjadi Betelgeuse tidak tergelincir 0.03 milimeter ke kiri. Sebuah tragedi berskala kosmik, setidaknya di ruang tamu Barnaby.
+
+Masalahnya, ketidakakuratan 0.03 milimeter ini mengganggu konsentrasinya. Dan konsentrasi adalah aset berharga bagi Barnaby, karena sumber penghasilan utamanya, melalui serangkaian peristiwa yang terlalu rumit dan membosankan untuk dijelaskan di sini, berasal dari kemampuannya mengisi teka-teki silang di koran lokal dengan kecepatan dan akurasi yang membuat para editor curiga ia menggunakan mesin waktu atau sejenisnya. Tirai yang *hampir* sempurna tapi cacat ini membuatnya terusik, seolah ada nada fals dalam simfoni keheningan apartemennya.
+
+Apartemen Barnaby, omong-omong, memiliki keunikan tersendiri. Selain menjadi rumah bagi koleksi tirai paling membingungkan di belahan bumi selatan, apartemen itu juga secara rutin mengalami fenomena meteorologi lokal yang aneh: hujan santan kelapa. Bukan hujan air biasa yang kemudian *terasa* seperti santan, tapi benar-benar santan, dengan kekentalan sedang dan aroma gurih yang khas, yang turun dari langit pada hari Selasa ketiga setiap bulan, atau kadang-kadang lebih sering jika tekanan udara sedang rendah. Penduduk kota sudah lama menerima ini sebagai bagian dari kehidupan, sama seperti mereka menerima kemacetan lalu lintas atau kenaikan harga tahu bulat. Masalahnya bagi Barnaby, atap apartemennya, yang dibangun oleh kontraktor yang jelas-jelas lebih ahli dalam membuat alasan daripada struktur bangunan, selalu bocor saat hujan santan. Dan aroma gurih yang meresap itu mulai mengancam integritas serat-serat tirai antiknya.
+
+### Investigasi Aroma dan Spekulasi Jamur Roti
+
+Didorong oleh kombinasi frustrasi visual akibat bintang yang salah tempat dan ancaman olfaktori terhadap koleksinya, Barnaby memutuskan bahwa sesuatu harus dilakukan. Logikanya, yang sering kali berjalan di jalur yang lebih menyerupai labirin daripada jalan lurus, menyimpulkan bahwa pasti ada hubungan antara tirai yang cacat dan hujan santan yang semakin intens. Mungkin ada konspirasi kosmik yang melibatkan pola bintang palsu dan emulsi lemak nabati dari langit? Tentu saja.
+
+Langkah pertamanya adalah berkonsultasi dengan Nyonya Esmeralda Guntur, tetangga lantai bawahnya. Nyonya Guntur adalah pensiunan peramal cuaca yang, setelah kariernya berakhir secara mendadak akibat salah memprediksi "hujan meteor permen kapas" yang ternyata hanya sekawanan burung camar yang kelebihan gula, kini mengabdikan dirinya pada seni meramal masa depan melalui pola jamur yang tumbuh di roti tawar gandum utuh.
+
+"Ah, Barnaby," sapa Nyonya Guntur, matanya menyipit meneliti sepotong roti yang tampak mencurigakan. "Hujan santan lagi, ya? Jamur di roti saya pagi ini membentuk pola yang menyerupai... hm, entah itu peta jalur pipa atau usus besar seekor tapir. Sulit dibedakan. Tapi intinya, ada sesuatu yang *diproses* secara besar-besaran di utara kota. Sesuatu yang melibatkan kelapa, atau setidaknya sesuatu yang *berpura-pura* menjadi kelapa. Carilah 'Pabrik Kelapa Langit', anak muda."
+
+Meskipun kredibilitas ramalan berbasis jamur roti bisa diperdebatkan, Barnaby tidak punya petunjuk lain. Berbekal informasi samar ini, ia menuju ke utara kota, sebuah area yang terkenal karena tingkat kebosanannya yang mencapai skala industri. Di sanalah, di antara pabrik-pabrik pembuat komponen elektronik yang tidak jelas fungsinya dan gudang-gudang penyimpan barang-barang yang mungkin tidak seorang pun inginkan, Barnaby menemukan sebuah bangunan yang tampak normal namun mengeluarkan aroma santan samar yang menggelitik hidungnya. Tidak ada plang nama, hanya nomor seri panjang yang tertera di dinding: PB-StatKlm-734.
+
+### Pengungkapan yang Efisien dan Cairan Pendingin Tropis
+
+Pintu pabrik tidak terkunci. Di dalamnya, alih-alih mesin pemeras kelapa raksasa atau kebun kelapa hidroponik, Barnaby menemukan deretan komputer super besar yang berdengung pelan, kabel-kabel berwarna-warni menjalar seperti tanaman rambat logam, dan seorang pria berkacamata tebal yang sedang memarahi mesin fotokopi. Pria itu adalah Tuan Waluyo Pranoto, Kepala Divisi Optimalisasi Data Statistik Klimatologi Regional, atau setidaknya itulah yang tertera di lencana namanya yang ditulis dengan font Times New Roman ukuran 6. Di pergelangan tangan kirinya, melingkar tiga jam tangan digital, masing-masing menampilkan waktu untuk zona waktu yang tampaknya hanya ada dalam imajinasi Tuan Waluyo sendiri (UTC+7.3, Waktu Standar Atlantis, dan Zona Waktu Makan Siang).
+
+"Anda pasti tersesat," kata Tuan Waluyo tanpa mengalihkan pandangannya dari mesin fotokopi yang bandel. "Ini fasilitas pengolahan data, bukan toko kelontong. Kecuali Anda adalah data, saya sarankan Anda mencari pintu keluar."
+
+Barnaby, dengan kegigihan seseorang yang koleksi tirainya terancam oleh presipitasi kuliner, menjelaskan misinya mencari sumber hujan santan dan hubungannya dengan pola tirai bintang yang salah.
+
+Tuan Waluyo akhirnya menoleh, satu alisnya terangkat sedikit di balik kacamata tebalnya. "Hujan santan? Ah, itu. Produk sampingan yang tak terhindarkan dari Sistem Pendingin Cair Berbasis Kelapa Modifikasi Genetik (SPCBKMG) kami. Jauh lebih efisien secara biaya daripada freon impor, meskipun sedikit... beraroma. Uapnya terkondensasi di lapisan atmosfer rendah. Sedikit gangguan, tapi parameter efisiensi kami meningkat 0.8% kuartal ini." Ia menunjuk ke arah salah satu superkomputer yang berdengung paling keras. "Dan tirai Anda? Dengan pola konstelasi salah?"
+
+Tuan Waluyo berjalan ke sebuah terminal, mengetik beberapa perintah dengan kecepatan jari yang mengkhawatirkan. Sebuah diagram rumit muncul di layar, penuh garis-garis bersilangan dan simbol-simbol aneh yang samar-samar *memang* menyerupai peta bintang yang digambar oleh seseorang yang sedang mabuk.
+
+"Ini," kata Tuan Waluyo dengan bangga, "adalah diagram sirkuit primer untuk unit pendingin SPCB KMG model 7. Salah satu teknisi kami, Pak Budi, punya hobi sampingan mendesain pola kain. Rupanya ada sedikit kebocoran data saat ia mentransfer desain pribadinya minggu lalu. File diagram ini tidak sengaja tercampur dan terkirim ke percetakan tekstil langganannya. Mereka mencetaknya di bahan tirai. Kesalahan prosedur minor, sudah kami catat."
+
+### Epilog Gurih dan Keberuntungan Teka-Teki
+
+Barnaby berdiri terpaku. Jadi, tidak ada konspirasi kosmik. Tidak ada dewa kelapa yang marah. Hanya birokrasi yang efisien, cairan pendingin eksotis, dan seorang teknisi ceroboh dengan hobi desain tekstil. Hujan santan akan terus turun, aroma gurih akan terus meresap, tetapi setidaknya misteri tirai itu terpecahkan.
+
+Sebagai permintaan maaf resmi (sesuai prosedur standar pasal 14 ayat 3b tentang Kompensasi Kebocoran Data Desain Sirkuit), Tuan Waluyo memberikan Barnaby satu set tirai baru dengan cetakan diagram sirkuit pendingin yang *benar*. Polanya seratus kali lebih membosankan daripada konstelasi yang salah.
+
+Kembali di apartemennya, Barnaby menatap tirai lamanya yang cacat. Bintang Betelgeuse yang tergelincir 0.03 milimeter itu kini tampak seperti sebuah lelucon pribadi antara dirinya dan alam semesta (atau setidaknya, antara dirinya dan sistem pendingin superkomputer). Anehnya, sambil merenungkan kekeliruan kosmik 0.03 milimeter itu, ia mendapat ilham untuk jawaban teka-teki silang tersulit minggu itu. Jawaban itu membawanya memenangkan lotre teka-teki silang tahunan, sebuah hadiah yang cukup besar untuk membeli lapisan atap anti-santan berbahan titanium dan satu set tirai baru dengan pola nebula kepiting yang akurat secara astronomis. Hujan santan masih turun, tapi setidaknya kini ia bisa menikmatinya dari balik jendela yang kering, dengan pemandangan langit malam (buatan) yang benar.
+
+---
+**Illustration:** "A man wearing thick glasses and three wristwatches proudly points at a ridiculously complex circuit diagram on a computer screen that vaguely resembles a wrong star constellation, while another man looks on in bewildered realization inside a bland server room that slightly smells of coconut milk leaking from pipes overhead. Cartoonish, slightly absurd style."

@@ -1,0 +1,48 @@
+# Frekuensi Fatal di Kolam Ombak
+
+## Sebuah Tempat Bernama Basah dan Bahagia Secara Paksa
+
+Aqua-Ganza Extravaganza Waterpark mengklaim dirinya sebagai "Tempat Paling Bahagia di Muka Bumi yang Sengaja Dibasahi". Klaim ini, seperti banyak klaim pemasaran lainnya, lebih merupakan aspirasi ambisius daripada deskripsi faktual. Tempat itu memang basah, tak diragukan lagi. Air ada di mana-mana: di kolam-kolam yang luasnya menyaingi kesabaran orang tua, di seluncuran yang menjanjikan kecepatan leher-patah, bahkan di dalam roti hotdog yang entah bagaimana berhasil menyerap kelembapan atmosferik dengan efisiensi spons juara. Namun, soal 'bahagia', itu lebih subjektif dan, sejujurnya, agak dipaksakan.
+
+Barnaby Gruber, seorang pria yang menganggap puncak kegembiraan adalah menemukan ketidaksesuaian senilai tujuh rupiah dalam laporan keuangan setebal kamus, menemukan dirinya terjebak di episentrum kebasahan dan kebahagiaan paksa ini. Departemen Sumber Daya Manusia perusahaannya, dalam kebijaksanaan mereka yang tak terbatas, memutuskan bahwa satu hari di waterpark akan "meningkatkan sinergi tim melalui relaksasi terstruktur dan paparan sinar matahari yang berpotensi berbahaya". Barnaby curiga 'sinergi' adalah kata kode untuk "melihat siapa yang paling cepat menyerah pada sengatan matahari dan dehidrasi".
+
+Berdiri canggung di tepi Kolam Ombak Buatan Manusia (yang ombaknya lebih mirip riak panik di bak mandi), Barnaby merasa sangat tidak pada tempatnya. Celana renang pinjaman dari kantor (dengan motif nanas yang mencurigakan) terasa seperti sedang mencoba melakukan konstriksi boa pada pahanya. Bau klorin yang menyengat berpadu dengan aroma samar tabir surya basi dan keputusasaan eksistensial ringan. Pandangannya menyapu area itu, melewati lautan manusia berkulit merah muda dan pelampung berbentuk flamingo yang tragis, hingga akhirnya terpaku pada sebuah bangunan aneh di sudut terjauh: "Terowongan Misteri Berair". Bangunan itu tampak lusuh dan diabaikan, seperti ide bagus yang kehilangan dana di tengah jalan. Yang menarik perhatian Barnaby bukanlah terowongannya, melainkan sebuah jendela kecil di lantai dua bangunan itu, tertutup oleh tirai jendela berwarna krem pucat. Tirai itu tampak... terlalu bersih. Terlalu rapi. Sangat tidak cocok dengan kekacauan basah di sekitarnya. Ada sesuatu yang salah secara fundamental dengan tirai itu, sesuatu yang mengusik jiwa akuntannya.
+
+## Kejanggalan Hidrolik dan Es Loli Prioritas
+
+Hari itu bergulir dengan serangkaian insiden minor yang, bagi kebanyakan orang, akan dianggap sebagai bagian dari pesona waterpark yang tak terduga. Air di Kolam Ombak mendadak tenang selama tepat 3,7 detik, cukup lama untuk membuat beberapa orang mempertanyakan hukum fisika sebelum ombak kembali mengamuk. Seluncuran "Kamikaze Drop" – sebuah tabung vertikal yang menjanjikan perjalanan secepat penyesalan setelah makan cabai terpedas – tiba-tiba mengeluarkan suara melengking seperti persilangan antara kucing terjepit dan klarinet yang disetel buruk. Dan yang paling meresahkan, mesin pembuat *slushie* rasa "Biru Misterius" (rasa yang secara konsisten digambarkan sebagai "biru") mulai memuntahkan busa berwarna *beige* dengan aroma samar seperti kaus kaki basah dan harapan yang pupus.
+
+Barnaby, yang otaknya terprogram untuk mencari pola dalam kekacauan, mendekati Manajer Waterpark, Reginald Piffle. Piffle adalah pria tambun yang tampaknya secara permanen dilapisi lapisan tipis keringat dan antusiasme palsu. "Ah, insiden kecil!" Piffle terkekeh, menyeka dahinya dengan saputangan yang sudah jenuh. "Mungkin hanya fluktuasi kuantum minor di generator ombak. Atau burung camar yang terlalu bersemangat mencoba mencuri es loli lagi. Jangan khawatir, es loli rasa baru kami, 'Ungu Kejutan', laris manis!"
+
+"Tapi suara dari seluncuran itu..." Barnaby memulai.
+
+"Pipa, Tuan... Gruber, ya? Pipa bisa mengeluarkan suara aneh. Seperti perut saya setelah makan tiga hotdog kemarin. Sekarang, permisi, saya harus memastikan pasokan 'Ungu Kejutan' mencukupi. Prioritas!" Piffle bergegas pergi, jelas lebih peduli pada profit bekunya daripada anomali akustik atau hidrolik.
+
+Barnaby semakin yakin. Tirai jendela itu. Pasti ada hubungannya. Dia mencoba mendekati "Terowongan Misteri Berair". Usaha pertamanya digagalkan oleh sekelompok remaja yang tiba-tiba memutuskan untuk melakukan *flash mob* tarian Macarena tepat di jalurnya. Usaha keduanya dihentikan oleh maskot waterpark, seekor berang-berang raksasa bernama "Splishy" (yang kostumnya terlihat sedikit terlalu murung untuk maskot), yang bersikeras memberinya brosur tentang keamanan penggunaan pelampung.
+
+Frustrasi, Barnaby menyelinap ke kantor administrasi yang sepi (semua orang mungkin sedang menangani krisis busa *beige*). Di sana, di antara tumpukan formulir klaim kehilangan kacamata renang dan jadwal pembersihan filter, dia menemukan sebuah map berdebu berlabel "Perawatan - Terowongan Misteri". Di dalamnya, sebuah entri singkat dari lima tahun lalu menarik perhatiannya: "Insiden Tirai 4B. Solusi sementara diterapkan. Jangan disentuh. Panggil Prof. Q jika terulang (Catatan: Prof. Q sudah meninggal. Jangan panggil)." Sisanya dihitamkan dengan spidol permanen yang sangat tebal.
+
+## Wahyu Gorden dan Akustik Air
+
+Malam mulai turun, mengubah waterpark dari arena kekacauan cerah menjadi lanskap bayangan yang sedikit menyeramkan. Dengan tekad seorang auditor yang mencium bau penggelapan pajak, Barnaby akhirnya berhasil menyelinap melewati Splishy yang tampak tertidur (atau mungkin hanya pingsan karena kepanasan di dalam kostum) dan masuk ke "Terowongan Misteri Berair".
+
+Bagian dalamnya gelap, lembap, dan berbau seperti lumut dan penyesalan. Air menetes dari langit-langit dengan irama yang tidak menyenangkan. Di ujung terowongan remang-remang itu, ada jendela dengan tirai krem yang menghantuinya sepanjang hari. Tirai itu tampak biasa saja, sedikit membosankan bahkan. Barnaby mendekat, ragu-ragu. Dia menyentuh kainnya. Getaran halus menjalari ujung jarinya. Ini bukan tirai biasa.
+
+Matanya menyapu sekeliling. Di balik pot tanaman pakis plastik yang tampak sangat palsu, dia melihat sebuah panel logam kecil. Dengan jari gemetar, dia membukanya. Di dalamnya bukan mekanisme tirai biasa, melainkan serangkaian tombol, lampu berkedip, dan sebuah plakat kecil bertuliskan: "Modulator Frekuensi Hidro-Akustik Eksperimental - Milik Profesor Quentin Quibble (Jangan Diutak-atik oleh Reginald!)".
+
+Ingatan Barnaby menyatukan potongan-potongan puzzle: Profesor Q, "Insiden Tirai 4B", keanehan waterpark hari ini. Tirai ini bukan sekadar penutup jendela; itu adalah perangkat sonik gila yang dirancang untuk, entah bagaimana, memanipulasi air menggunakan suara! Profesor Quibble yang eksentrik pasti mencoba menciptakan pengalaman waterpark yang harmonis secara akustik. Tapi alat itu jelas tidak stabil. "Insiden Tirai 4B" mungkin saat alat itu lepas kendali – mungkin mengubah air menjadi sesuatu yang tidak seharusnya, seperti... jeli anggur? Dan Reginald Piffle yang malang, mewarisi teknologi aneh ini, memilih untuk menutupinya daripada menghadapi skandal "air berubah jadi makanan penutup". Keanehan hari ini hanyalah gejala dari modulator yang sedikit rusak, mengirimkan frekuensi kacau ke seluruh penjuru taman.
+
+Dengan rasa determinasi yang biasanya hanya muncul saat menyeimbangkan neraca, Barnaby mengeluarkan kalkulator sakunya – model Casio andalannya. Dia mempelajari panel kontrol, angka-angka frekuensi yang berkedip liar. Ini seperti neraca yang tidak seimbang, pikirnya. Dengan beberapa penyesuaian hati-hati pada tombol putar (yang secara mengejutkan responsif) dan sedikit selotip yang dia temukan di sakunya untuk menahan salah satu tombol yang longgar, dia berhasil 'menyeimbangkan' output frekuensi modulator itu. Getaran di tirai berhenti. Suara tetesan air di terowongan tampak sedikit lebih... harmonis.
+
+## Epilog Basah dan Sedikit Sinergis
+
+Saat Barnaby keluar dari terowongan, dia disambut oleh Reginald Piffle yang tampak pucat. "Anda... Anda memperbaikinya?" bisik Piffle.
+
+"Saya hanya menyeimbangkan angkanya," kata Barnaby datar. "Anda seharusnya melakukan perawatan rutin pada aset teknologi sonik eksperimental Anda."
+
+Piffle menelan ludah. "Dengar, Gruber, bagaimana kalau Anda lupakan semua ini? Saya bisa menawarkan Anda... pasokan es loli 'Ungu Kejutan' seumur hidup? Atau mungkin posisi baru sebagai... Konsultan Tirai Senior?"
+
+Barnaby hanya menggelengkan kepala. Liburan paksanya sudah berakhir. Anehnya, setelah berurusan dengan tirai sonik yang berpotensi mengubah air jadi jeli, rapat anggaran hari Senin tampak tidak terlalu menakutkan. Dia merasa, dalam cara yang sangat aneh dan tidak terduga, sedikit lebih 'sinergis'. Dia berjalan keluar dari Aqua-Ganza Extravaganza Waterpark, meninggalkan Piffle, Splishy yang masih terkulai, dan tirai krem yang kini diam, menyimpan rahasia akustik Profesor Quibble – setidaknya sampai fluktuasi kuantum berikutnya.
+
+---
+**Illustration:** "A dimly lit, damp tunnel interior. In the center, a nerdy accountant type (Barnaby Gruber) wearing slightly-too-tight swim trunks is intensely focused on adjusting knobs on a strange control panel hidden behind a potted plastic fern, using a pocket calculator and a piece of duct tape. A large, sweaty man in a loud Hawaiian shirt (Reginald Piffle) peeks nervously from the tunnel entrance. The window behind the control panel has a plain beige curtain hanging perfectly still. The overall mood is absurdly serious yet comical."

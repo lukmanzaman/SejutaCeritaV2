@@ -1,0 +1,56 @@
+# Misteri Reflektor Retina di Lorong Gelap
+
+## Sebuah Introduksi pada Kepanikan yang Tidak Perlu
+
+Barnaby "Pencinta Ketenangan" Pringgodigdo adalah pria yang hidupnya didedikasikan untuk menghindari kejutan. Rutinitasnya sekaku jadwal kereta api di negara yang sangat efisien tapi membosankan. Pukul 19.03, ia menyeduh teh chamomile. Pukul 19.17, ia duduk di kursi favoritnya yang sedikit miring ke kiri. Pukul 19.25 hingga 20.45, ia mengabdikan diri pada hobi terkininya: mengkategorikan koleksi kerikil halusnya berdasarkan tingkat kebulatan absolut, sebuah tugas yang menurutnya memberikan ketenangan jiwa yang tak terlukiskan, meskipun orang lain mungkin menyebutnya "agak aneh".
+
+Malam itu, seperti malam-malam lainnya, Barnaby sedang dalam proses pemisahan krusial antara kerikil "hampir bulat sempurna" dan "bulat dengan sedikit penyok tak kasat mata" ketika alam semesta memutuskan untuk menguji batas toleransinya terhadap hal-hal tak terduga. Tepat pukul 20.11 (menyimpang empat menit dari jadwal ketenangan batinnya), lampu di apartemennya berkedip tiga kali dengan gaya dramatis yang mengingatkan pada film horor anggaran rendah, lalu padam total. Gelap gulita menyelimuti ruangan, hanya menyisakan siluet samar tumpukan kerikilnya yang kini tampak mengancam.
+
+Barnaby membeku. Kegelapan total adalah anomali level lima dalam skala ketidaknyamanan pribadinya. Jantungnya mulai berdebar dengan ritme yang tidak akan disetujui oleh ahli kardiologi manapun. Ia meraba-raba mencari senter darurat yang selalu ia siapkan di laci meja—senter model terbaru dengan klaim "mampu menerangi sisi gelap bulan jika diarahkan dengan benar".
+
+Saat itulah terjadi.
+
+*Gedebuk! KRAAAK! SHHHHHH...*
+
+Suara itu datang dari arah lorong menuju dapur. Bukan sekadar suara benda jatuh. Ini adalah simfoni kekacauan—gedebuk berat diikuti suara sesuatu yang pecah berkeping-keping, diakhiri dengan desisan panjang yang menyeramkan. Barnaby yakin seratus persen—tidak, seribu persen—bahwa ini adalah *invasi*. Entah itu maling bertubuh gempal yang tersandung sapu, agen rahasia negara rival yang salah alamat, atau, kemungkinan yang paling masuk akal dalam benaknya saat itu, seekor badger mutan yang marah karena habitatnya tergusur pembangunan pusat perbelanjaan baru.
+
+## Investigasi di Bawah Tekanan Optik
+
+Dengan tangan gemetar, Barnaby akhirnya berhasil menyalakan senternya. Cahayanya begitu terang menyilaukan, seolah-olah matahari memutuskan untuk muncul prematur di dalam apartemennya. Ia mengarahkan sorot cahaya itu ke lorong dengan gerakan ragu-ragu, mirip penari balet yang diminta berjalan di atas pecahan kaca.
+
+Dan di sanalah mereka. Dua titik hijau berpendar, melayang di tengah kegelapan pekat lorong. Mata. Terpisah sekitar sepuluh sentimeter, menatap lurus ke arahnya tanpa berkedip. Mata itu tidak memancarkan kehangatan atau rasa ingin tahu. Mereka memancarkan sesuatu yang lebih primordial: penghakiman diam-diam dan kemungkinan niat buruk yang tak terucapkan.
+
+"Si-siapa di sana?" suara Barnaby bergetar, lebih mirip lengkingan tikus terjepit daripada pertanyaan seorang pemberani.
+
+Tidak ada jawaban. Hanya sepasang mata hijau itu yang tetap terpaku padanya. Barnaby mulai membangun narasi di kepalanya. Jelas, pemilik mata ini adalah dalang di balik suara mengerikan tadi. Mungkin makhluk nokturnal dari dimensi lain (ia pernah membaca artikel spekulatif tentang ini di majalah sains pinggiran), atau mungkin robot pembunuh mini yang dikirim oleh pesaingnya di klub kolektor kerikil (persaingan di sana bisa sangat brutal). Atau, mungkin lebih buruk lagi, perwujudan fisik dari semua tenggat waktu yang pernah ia lewatkan, datang untuk menagih hutang kecemasan.
+
+Ia melangkah maju perlahan, senter diacungkan seperti senjata. Setiap derit lantai kayu di bawah kakinya terdengar seperti ledakan meriam di telinganya. Semakin dekat ia ke lorong, semakin jelas ia bisa melihat garis samar bentuk di balik mata itu. Bentuk yang rendah, berbulu, dan... agak familier? Sesuatu yang mengingatkannya pada bantal sofa tua yang sudah menyerah pada kehidupan.
+
+"Jangan bergerak!" seru Barnaby, mencoba terdengar mengancam. "Saya... saya bersenjata... dengan kerikil yang sangat bulat dan beberapa argumen filosofis tentang sifat realitas yang mungkin akan membuat Anda pusing!" Entah kenapa, ancaman itu terdengar kurang meyakinkan, bahkan di telinganya sendiri. Rasanya seperti mencoba menakuti badai dengan payung koktail.
+
+Mata hijau itu sedikit menyipit. Seolah mengevaluasi tingkat ancaman yang ditimbulkan oleh kerikil bulat dan metafisika amatir. Lalu, bentuk itu bergerak sedikit, memperlihatkan siluet ekor panjang yang bergoyang malas dengan ritme yang menyiratkan kebosanan kosmik.
+
+Kucing.
+
+Tentu saja. Kucing hitam legam milik Nyonya Widayat dari lantai atas, si Ompong, yang terkenal suka menyelinap masuk lewat jendela dapur yang engselnya longgar dan filosofi hidupnya berkisar pada "pintu tertutup hanyalah saran". Barnaby merasa sedikit lega, namun segera digantikan oleh gelombang paranoia baru. Bagaimana jika kucing ini bukan sekadar kucing? Bagaimana jika ia adalah *konsultan* independen untuk kekuatan jahat? Atau mungkin ia adalah perwujudan fisik dari Hukum Murphy, yang hadir hanya untuk memastikan segala sesuatu yang bisa salah, akan salah, dan melibatkan pecahan keramik? Lagipula, mata hijaunya itu... terlalu hijau, terlalu bersinar, seolah menyimpan rahasia alam semesta atau setidaknya tahu di mana Barnaby menyimpan biskuit ikannya.
+
+## Rekonstruksi Kekacauan yang Memalukan
+
+Dengan keberanian yang dipaksakan oleh rasa malu yang mulai merayapinya, Barnaby mengarahkan senternya ke sumber suara tadi, melewati si Ompong yang kini tampak begitu bosan hingga nyaris mencapai pencerahan nirwana felinoid. Kucing itu mulai menjilati kakinya dengan khidmat, seolah insiden menegangkan beberapa saat lalu hanyalah gangguan kecil dalam jadwal meditasi mendalamnya tentang kekosongan eksistensial mangkuk makanan.
+
+Pemandangan yang menyambutnya adalah puncak dari komedi slapstick yang tak disengaja, sebuah mahakarya kekacauan domestik. Tumpukan majalah berkebun Nyonya Widayat (yang entah bagaimana bisa sampai ke apartemen Barnaby—mungkin dibawa Ompong sebagai proposal proyek lanskap?) tergeletak berantakan di lantai seperti korban pembantaian kertas. Di atasnya, sebuah vas bunga keramik—yang Barnaby yakin seratus persen tadinya berfungsi sebagai penahan pintu darurat imajiner—pecah berkeping-keping dengan keindahan destruktif yang tragis. Dan yang paling memalukan, sumber desisan panjang nan menyeramkan itu adalah kaleng krim kocok yang tergeletak miring, isinya menyembur perlahan ke lantai dengan determinasi yang tenang, membentuk pola abstrak yang mungkin akan membuat Jackson Pollock mengangguk setuju sebelum bertanya di mana kopinya.
+
+Barnaby mulai merekonstruksi kejadian dengan logika yang baru saja kembali dari liburan singkatnya di negeri kepanikan. Listrik padam. Ia panik dan melakukan gerakan spontan yang mirip tarian kejang saat mencari senter. Kakinya tersandung udara tipis (atau mungkin kerikilnya sendiri yang memberontak). Tubuhnya menabrak meja kecil dekat jendela dengan gaya gravitasi yang berlebihan. Vas bunga terdorong, melakukan lompatan bunuh diri ke tumpukan majalah Nyonya Widayat (Gedebuk dramatis!). Vas pecah dengan suara yang memilukan bagi pecinta keramik (KRAAAK!). Kaleng krim kocok, yang secara misterius juga ada di meja itu (sisa dari upaya Barnaby membuat hidangan penutup ambisius bernama "Gunung Salju Abadi di Atas Puding Biskuit"), ikut terjatuh dan katupnya mengalami kerusakan struktural saat membentur lantai, menyebabkan semburan busa putih yang tak terkendali (SHHHHHH... yang panjang dan menyedihkan).
+
+Jadi, "jump scare" mengerikan yang hampir membuatnya mempertanyakan kewarasannya itu sepenuhnya disebabkan oleh kombinasi antara ketidakstabilan jaringan listrik kota, koordinasi motorik Barnaby yang meragukan, dan penempatan objek acak yang buruk. Dan si Ompong? Kucing itu mungkin hanya kebetulan lewat dalam tur inspeksi malamnya, atau mungkin tertarik oleh potensi makanan gratis yang dihasilkan oleh kekacauan (krim kocok sering dianggap sebagai kaviar oleh komunitas kucing tertentu), atau mungkin—dan ini teori favorit Barnaby sekarang—ia datang sebagai pengamat netral dari Persatuan Kucing Antar-Apartemen untuk mendokumentasikan tingkat kecanggungan manusia. Mata hijaunya yang berpendar hanyalah fenomena fisika optik biasa—pantulan cahaya senter super terangnya pada *tapetum lucidum* di retina kucing. Tidak ada badger mutan, tidak ada agen rahasia, tidak ada perwujudan tenggat waktu. Hanya kekacauan domestik skala kecil, seekor kucing yang apatis secara filosofis, dan lantai yang lengket.
+
+Barnaby menghela napas panjang, suara yang merupakan campuran kompleks antara lega, malu, dan keinginan tiba-tiba untuk pindah ke biara terpencil di mana satu-satunya kejutan adalah jadwal doa pagi. Ia menatap Ompong, yang balas menatapnya dengan ekspresi yang bisa diartikan sebagai "Pertunjukan selesai? Tagihannya dikirim ke Nyonya Widayat, ya."
+
+"Yah," gumam Barnaby pada si kucing, nadanya datar karena kelelahan emosional, "setidaknya malam ini memberikan materi anekdot yang bagus... jika aku berani menceritakannya."
+
+Ompong hanya menguap lebar, sebuah gestur universal yang melintasi spesies untuk menyatakan "Aku tidak peduli", memamerkan ketiadaan beberapa giginya yang menambah pesona misteriusnya. Kemudian, dengan kelincahan yang membantah kemalasannya beberapa saat lalu, ia melompat ke ambang jendela dapur dan menghilang ke dalam malam, mungkin untuk menulis laporan pengamatannya atau sekadar mencari tempat tidur yang lebih tenang. Ia meninggalkan Barnaby sendirian dengan kekacauan krim kocok, pecahan vas yang kini tampak seperti artefak peradaban yang hilang, tumpukan majalah berkebun yang seolah mengejeknya, dan koleksi kerikilnya yang kini terasa jauh kurang menenangkan dan lebih seperti saksi bisu kebodohannya.
+
+Tepat saat itu, lampu tiba-tiba menyala kembali dengan dengungan lembut, menerangi Tempat Kejadian Perkara yang memalukan itu dengan cahaya yang kejam dan tanpa ampun. Pukul 20.28. Jadwal ketenangan Barnaby bukan hanya hancur malam itu; ia telah dirobek-robek, diinjak-injak, dan mungkin dijadikan alas tidur oleh seekor kucing hitam filosofis.
+
+---
+**Illustration:** "A man in mismatched pajamas (Barnaby), hair standing on end, looking utterly panicked and bewildered, shines an absurdly powerful flashlight beam down a dimly lit, messy apartment hallway. Caught dramatically in the center of the beam are two intensely glowing green cat eyes belonging to a sleek black cat (Ompong) sitting regally amidst the hilarious aftermath: scattered gardening magazines, fragments of a ceramic vase, and a tipped-over can of whipped cream spraying a comical arc of foam onto the floor, narrowly missing the cat. Barnaby is defensively holding up a single, perfectly round, shiny pebble as if it's a powerful talisman. The overall atmosphere is one of pure slapstick chaos meets mild existential dread, rendered in a slightly surreal, cartoonish style."

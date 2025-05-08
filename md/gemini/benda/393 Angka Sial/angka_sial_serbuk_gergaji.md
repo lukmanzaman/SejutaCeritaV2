@@ -1,0 +1,48 @@
+# Bencana Angka dan Debu Kayu
+
+## Di Mana Ketakutan Bertemu Serat Kayu
+
+Ignatius Guntur adalah seorang pria yang menjalani hidupnya dengan kehati-hatian yang biasanya hanya diperuntukkan bagi penjinak bom yang alergi terhadap kabel berwarna biru langit. Penyebab kewaspadaan ekstrem ini bukanlah ancaman nyata seperti tagihan kartu kredit atau prospek harus bersosialisasi di pesta kantor, melainkan sebuah angka. Bukan angka biasa seperti 4 atau 8 yang ramah dan mudah dibagi, melainkan angka 17.
+
+Bagi sebagian besar populasi planet ini, 17 hanyalah angka prima ganjil yang terjepit di antara 16 yang genap dan bersahaja serta 18 yang sudah legal secara hukum. Namun bagi Ignatius, 17 adalah portal menuju malapetaka, lubang hitam numerik yang mengisap keberuntungan dan memuntahkan kesialan murni. Ketakutannya, yang dikenal dalam lingkaran psikiatri yang sangat sempit (dan mungkin hanya dibuat-buat oleh Ignatius sendiri) sebagai *Heptadecaphobia Kronis dengan Komplikasi Serbuk Gergaji*, telah mengatur setiap aspek hidupnya. Dia tidak akan pernah naik bus nomor 17, tinggal di lantai 17, atau bahkan makan 17 butir kacang polong dalam sekali duduk.
+
+Masalah terbaru Ignatius, yang tentu saja terjadi pada tanggal 17 bulan ini (sebuah fakta yang membuatnya berkeringat dingin selama dua minggu sebelumnya), melibatkan ambisinya yang salah arah untuk membuat rak buku bergaya Skandinavia dari nol. Proyek ini, yang diiklankan di sebuah blog DIY bernama "Kerajinan Kayu untuk Kaum Ceroboh", seharusnya mudah. Namun, Ignatius, dalam upayanya menghindari penggunaan paku ke-17, secara tidak sengaja menggergaji papan utama menjadi 17 potongan kecil yang tidak berguna dan menghasilkan tumpukan serbuk gergaji yang cukup untuk mengisi kolam renang anak-anak. Serbuk ini, berwarna coklat muda yang mencurigakan dan beraroma seperti pinus yang putus asa, kini menggunung di garasinya, sebuah monumen kayu untuk kegagalan dan heptadecaphobianya.
+
+## Upaya Pembuangan yang Digagalkan Angka
+
+Membuang serbuk gergaji itu ternyata lebih rumit daripada fisika kuantum atau mencoba merakit furnitur IKEA tanpa instruksi. Upaya pertama Ignatius melibatkan memasukkan serbuk itu ke dalam kantong sampah hitam standar. Dia dengan hati-hati menghitung kantong yang digunakannya, memastikan jumlahnya tidak mendekati 17. Namun, tepat ketika dia mengangkat kantong ke-16 (dia sengaja berhenti di sana), bagian bawah kantong itu robek dengan suara sobekan yang menyedihkan, menumpahkan isinya kembali ke lantai garasi yang sudah berdebu. Dia curiga kualitas kantong sampah telah menurun drastis sejak perusahaan itu memindahkan pabriknya ke alamat nomor 17 di Jalan Industri.
+
+Upaya kedua melibatkan menunggu truk sampah kota. Ignatius mengamati dari balik tirai jendela garasinya seperti mata-mata Perang Dingin yang kehabisan kopi. Truk itu biasanya datang sekitar pukul tujuh pagi. Tapi hari ini, oh tentu saja hari ini, truk itu baru muncul pukul 17:00 lewat 17 menit menurut jam digitalnya yang berkedip-kedip mengancam. Dan lebih buruk lagi, petugas sampah yang bertugas hari itu memiliki nomor punggung 17 di seragamnya yang kotor. Ignatius memutuskan untuk tidak mengambil risiko. Serbuk gergaji itu tetap aman (atau tidak aman) di garasinya.
+
+Di tengah keputusasaannya, dia menemukan secercah harapan (atau lebih tepatnya, secercah keanehan lain) di sudut terdalam internet, sebuah forum daring bernama "Solusi Supranatural untuk Masalah Rumah Tangga". Di sana, seorang pengguna dengan nama samaran "KayuMistis77" (angka 77 jelas lebih baik daripada 17 ganda, pikir Ignatius) mengklaim bahwa serbuk gergaji dari pohon *Glimmerwood* (Ignatius cukup yakin kayu yang dibelinya berlabel *Glimmerwood*, atau mungkin *Gloomwood*, dia tidak terlalu memperhatikan selain harganya yang diskon 17%) memiliki khasiat penangkal kutukan numerik. Ritualnya, yang melibatkan menaburkan serbuk dalam pola bintang bersudut 17 sambil melantunkan daftar belanjaan mundur sebanyak 17 kali, tampak sangat masuk akal bagi pikiran Ignatius yang sudah lelah.
+
+## Tetangga dan Teori Konspirasi Kayu
+
+Saat Ignatius sedang sibuk menggambar pola bintang yang rumit di lantai garasi dengan kapur tulis (dia memastikan tidak menggunakan batang kapur ke-17 dari kotaknya), sesosok bayangan muncul di ambang pintu garasi yang terbuka. Itu adalah Bu Ratmi, tetangga sebelah rumahnya, seorang wanita dengan kemampuan luar biasa untuk muncul tepat ketika seseorang sedang melakukan sesuatu yang aneh atau memalukan.
+
+"Sedang apa, Pak Ignatius?" tanya Bu Ratmi, matanya menyipit melihat tumpukan serbuk gergaji dan gambar bintang di lantai. "Mau memanggil alien atau sekadar menata ulang feng shui garasi?" Bu Ratmi memiliki kecenderungan untuk mencampuradukkan konsep New Age dengan kecurigaan murni.
+
+"Ini... eh... proyek seni instalasi, Bu," gagap Ignatius, mencoba menyembunyikan buku catatan berisi instruksi ritual di balik punggungnya. "Mengeksplorasi tema kerapuhan eks... eh... kerapuhan kayu."
+
+"Oh," kata Bu Ratmi, tidak yakin. "Saya kira Bapak sedang mencoba membuang serbuk gergaji itu. Tadi saya lihat truk sampah lewat jam lima lebih. Tumben sekali, biasanya pagi. Pasti ada yang aneh. Jangan-jangan ini konspirasi perusahaan sampah untuk menghemat bahan bakar? Atau mungkin mereka sengaja datang terlambat karena tahu Bapak punya serbuk gergaji banyak? Mereka bisa menjualnya lagi, lho. Katanya bagus untuk pupuk tanaman anggrek."
+
+Ignatius hanya bisa mengangguk pelan, terlalu lelah untuk membantah teori konspirasi Bu Ratmi yang melibatkan kartel sampah internasional dan pasar gelap serbuk gergaji. Kehadiran Bu Ratmi membuatnya semakin gugup. Dia melirik jam tangannya. Pukul 17:50. Dia harus segera memulai ritual sebelum angka sial itu kembali menghantuinya.
+
+## Ritual Serbuk dan Realitas yang Mengecewakan
+
+Setelah Bu Ratmi akhirnya pergi (setelah memberikan nasihat tambahan tentang cara terbaik mengusir tikus menggunakan serbuk kayu dan lada hitam, sebuah kombinasi yang menurut Ignatius terdengar seperti resep masakan yang gagal), Ignatius memulai ritualnya. Dia berdiri di tengah bintang bersudut 17, memegang kantong serbuk gergaji *Glimmerwood* (atau *Gloomwood*) terakhir yang masih utuh.
+
+Dia mulai melantunkan daftar belanjaannya mundur: "...susu, telur, roti, sabun cuci..." sambil menaburkan serbuk gergaji dengan gerakan dramatis. Udara dipenuhi debu kayu halus yang berkilauan tertimpa cahaya lampu neon garasi yang berkedip-kedip (lampu itu sudah berkedip-kedip sejak dia mencoba mengganti bohlamnya 17 hari yang lalu).
+
+Tidak ada yang terjadi. Tidak ada kilatan cahaya magis, tidak ada suara genderang mistis. Hanya keheningan yang canggung, diselingi suara batuk Ignatius karena menghirup terlalu banyak debu kayu. Dia mencoba lagi, kali ini dengan lebih banyak semangat, menaburkan serbuk dengan lebih liar.
+
+Hasilnya sedikit berbeda. Serbuk gergaji yang beterbangan rupanya memicu sensor asap di langit-langit garasi (sensor yang dipasangnya setelah insiden roti panggang yang hampir membakar rumah pada tanggal 17 dua bulan lalu). Alarm berbunyi nyaring, memekakkan telinga. Dan seolah itu belum cukup, getaran dari alarm membuat tumpukan kaleng cat tua di rak atas goyah dan jatuh. Satu kaleng cat berwarna hijau limau terbuka dan isinya tumpah, menciptakan genangan lengket yang dengan cepat menyerap serbuk gergaji di lantai, mengubah pola bintang mistis menjadi karya seni abstrak modern yang mengerikan.
+
+Di tengah kekacauan itu, Ignatius memperhatikan sesuatu. Lampu neon di atasnya berkedip dengan pola yang aneh: dua kedipan pendek, jeda, satu kedipan panjang, jeda, tujuh kedipan cepat. 2... 1... 7? Dia melihat ke panel listrik di dinding. Sebuah stiker kecil tertempel di sana: "Pemeriksaan Terakhir: 17/07/2017". Mungkin masalahnya bukanlah angka 17 itu sendiri, tapi instalasi listriknya yang sudah tua dan mungkin sedikit... temperamental, terutama ketika beban listrik mencapai titik tertentu, yang secara kebetulan sering terjadi sekitar pukul 17 sore saat dia menyalakan semua lampu dan peralatan DIY-nya.
+
+Dan serbuk gergaji *Glimmerwood* itu? Dia mengambil kantong plastiknya. Di bagian bawah, dengan huruf kecil yang nyaris tak terbaca, tertulis: "Peringatan: Dapat menyebabkan iritasi ringan pada saluran pernapasan dan kecenderungan sementara untuk mempercayai ritual internet yang meragukan."
+
+Ignatius Guntur menatap genangan cat hijau limau dan serbuk gergaji, mendengarkan raungan alarm asap. Dia tidak tahu harus tertawa atau menangis. Mungkin angka 17 tidak benar-benar sial. Mungkin alam semesta tidak secara aktif berkomplot melawannya menggunakan aritmetika. Mungkin dia hanya seorang pria paruh baya yang ceroboh dengan instalasi listrik yang buruk dan kecenderungan membeli kayu diskon yang meragukan. Itu adalah kesadaran yang jauh lebih biasa, dan entah bagaimana, jauh lebih menakutkan daripada kutukan numerik. Dia mengambil sapu. Setidaknya, membersihkan kekacauan ini tidak melibatkan angka apa pun. Kecuali mungkin jumlah kalori yang akan dia bakar.
+
+---
+**Illustration:** "A middle-aged man in a dusty garage, standing defeated amidst a chaotic mess. Sawdust covers everything, mixed with a large, sticky puddle of lime-green paint splattered on the floor in the shape of a ruined 17-pointed star. A smoke alarm is blaring red light overhead. The man holds a broom, looking utterly bewildered and slightly sneezy from the dust. The style should be whimsical, slightly surreal, capturing the essence of comedic failure in the vein of Douglas Adams."

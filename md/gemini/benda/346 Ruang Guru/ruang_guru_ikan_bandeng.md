@@ -1,0 +1,46 @@
+# Insiden Fauna Licin di Pusat Saraf Pendidikan
+
+## Aroma Pagi yang Tidak Dijadwalkan
+
+Ruang guru SMA Tunas Harapan Bangsa Jaya Raya Sentosa (nama yang dipilih oleh komite yang terdiri dari orang-orang yang tidak pernah benar-benar mengajar, tetapi sangat pandai dalam rapat panjang dan pemilihan akronim) biasanya memiliki aroma khas. Campuran antara kopi instan yang terlalu manis, kertas fotokopi yang sedikit hangat, dan keputusasaan samar yang menempel di dinding seperti lapisan cat tak terlihat. Namun, pagi ini, ada tambahan baru dalam repertoar olfaktori tersebut: bau amis yang tajam, menusuk, dan tidak salah lagi, berasal dari sesuatu yang pernah berenang untuk mencari nafkah.
+
+Di tengah meja bundar besar – tempat biasanya para guru berkumpul untuk mengeluh tentang kurikulum baru atau membandingkan tingkat kelelahan mereka – tergeletak seekor ikan bandeng. Bukan ikan bandeng mainan. Bukan pula representasi artistik dari ikan bandeng yang terbuat dari tanah liat. Ini adalah ikan bandeng asli, perak mengkilap, dengan mata menatap langit-langit seolah merenungkan pilihan hidupnya yang buruk yang membawanya ke sini, jauh dari laut yang nyaman dan penuh plankton.
+
+Keheningan yang canggung menyelimuti ruangan. Para guru, makhluk yang terbiasa menghadapi kekacauan remaja hormonal dan mesin fotokopi yang macet pada momen paling krusial, tampak bingung menghadapi anomali biologis ini.
+
+## Investigasi Internal Tingkat Tinggi (dan Rendah)
+
+Bu Wati, penjaga gerbang segala bentuk prosedur dan formulir, adalah yang pertama memecah keheningan. "Apakah ada yang sudah mengisi Formulir Laporan Penemuan Objek Asing di Zona Guru Kode IJ-7B?" tanyanya, matanya menyapu ruangan mencari persetujuan prosedural. Tidak ada yang menjawab. Sebagian besar guru bahkan tidak tahu formulir itu ada, apalagi di mana menyimpannya. Mungkin terselip di antara tumpukan Rencana Pelaksanaan Pembelajaran (RPP) yang sudah kedaluwarsa atau di bawah koleksi mug 'Guru Terbaik' yang berdebu.
+
+Pak Budi, guru olahraga yang percaya bahwa setiap masalah bisa diselesaikan dengan sedikit peregangan dan banyak usaha fisik, mendekati meja. "Biar saya singkirkan," katanya dengan percaya diri, menyingsingkan lengan kemeja batiknya. Namun, ikan bandeng, bahkan dalam keadaan post-mortemnya, terbukti lebih licin dari perkiraan. Usaha Pak Budi hanya menghasilkan gerakan terhuyung-huyung yang hampir merobohkan dispenser air galon dan pekikan tertahan dari Ibu Dian, guru seni.
+
+"Hati-hati, Pak! Aura artistiknya bisa rusak!" seru Ibu Dian, yang sudah mengeluarkan buku sketsa dan mulai menggambar ikan tersebut dengan ekspresi terpukau. Baginya, ini bukan sekadar ikan mati di tempat yang salah; ini adalah *memento mori* yang tak terduga, sebuah komentar tentang kefanaan eksistensi dalam konteks birokrasi pendidikan.
+
+Sementara itu, Pak Anwar, guru sejarah dengan kecenderungan melihat konspirasi di balik setiap kejadian (termasuk hilangnya spidol papan tulis miliknya minggu lalu), sudah mengembangkan teori. "Ini pasti ulah SMA Bina Prestasi Gemilang!" desisnya. "Mereka iri dengan peringkat akreditasi kita yang 'Unggul Minus Dengan Catatan Perbaikan di Sektor Sanitasi'. Ikan bandeng ini... ini simbol! Simbol perlawanan bawah air terhadap hegemoni pendidikan kita!" Teorinya disambut dengan tatapan kosong. Bahkan untuk standar ruang guru SMA Tunas Harapan Bangsa Jaya Raya Sentosa, itu sedikit berlebihan.
+
+Kepala Sekolah, Pak Karto, akhirnya muncul, ditarik dari persembunyiannya oleh desas-desus yang menyebar lebih cepat dari gosip tentang kenaikan tunjangan sertifikasi. Wajahnya pucat. Bukan karena ikan bandeng itu sendiri, tetapi karena potensi skandal. "Siapa yang bertanggung jawab atas... insiden perikanan ini?" tanyanya, suaranya bergetar. "Pastikan tidak ada media yang tahu! Citra sekolah bisa tercoreng! Kita bisa turun jadi 'Unggul Minus Dengan Catatan Perbaikan di Sektor Sanitasi dan Manajemen Fauna Liar'!"
+
+Investigasi pun dimulai, meskipun lebih mirip perburuan kambing hitam daripada pencarian fakta. Kecurigaan sempat jatuh pada Jono, siswa kelas XI yang reputasinya sebagai biang onar sudah melegenda. Tapi Jono punya alibi: dia sedang menjalani hukuman membersihkan gudang arsip (tempat yang baunya, ironisnya, tidak jauh berbeda dengan ruang guru pagi ini) karena insiden yang melibatkan ketapel dan patung pendiri sekolah.
+
+## Kebenaran yang Lebih Licin dari Dugaan
+
+Petunjuk pertama muncul ketika Bu Wati, dalam usahanya mencari Formulir IJ-7B, secara tidak sengaja menemukan memo lama dari kepala sekolah sebelumnya. Memo tersebut merujuk pada Peraturan Sekolah Bab 17 Ayat 3b: "Setiap objek biologis non-manusia yang ditemukan di properti sekolah, terutama yang memiliki sisik atau potensi menyebabkan lantai licin, harus segera diamankan menggunakan Wadah Karantina Objek Biologis Tipe-B (WKOB-B) sesuai standar operasional yang berlaku." Masalahnya, tidak ada seorang pun, termasuk Pak Karto, yang tahu apa itu WKOB-B, apalagi di mana letaknya.
+
+Petunjuk kedua datang dari Pak Slamet, petugas kebersihan malam yang tampak lebih gugup dari biasanya. Setelah diinterogasi secara halus (yang melibatkan tawaran kopi instan ekstra manis dan pertanyaan basa-basi tentang kesehatan keluarganya), Pak Slamet mengaku. Tadi malam, saat membersihkan ruang guru, bekal makan siangnya – sebungkus bandeng presto – terjatuh dari tasnya. Karena panik dan takut dimarahi (peraturan tidak tertulis melarang membawa makanan berbau tajam ke ruang guru setelah jam 5 sore), dia kabur begitu saja.
+
+Kasus tampak selesai. Para guru menghela napas lega. Pak Karto mulai menyusun pidato tentang pentingnya integritas dan kejujuran. Namun, ada satu masalah kecil. Pak Anwar, dengan ketelitian seorang sejarawan forensik, menunjuk pada ikan di meja. "Bandeng presto itu durinya lunak," katanya. "Yang ini... durinya masih terlihat cukup mengancam." Dia benar. Ikan di meja itu jelas bukan bandeng presto.
+
+Saat itulah Ibu Dian tiba-tiba terbatuk. Wajahnya memerah. "Ehmm," mulainya ragu-ragu. "Saya rasa... mungkin... itu punya saya." Semua mata tertuju padanya. Dengan suara pelan, dia menjelaskan bahwa pagi-pagi sekali, dia pergi ke pasar ikan untuk mencari "inspirasi tekstur dan warna" untuk proyek lukisan terbarunya. Di tengah keramaian, seekor ikan bandeng segar, dalam lompatan terakhirnya yang penuh semangat kebebasan, entah bagaimana berhasil mendarat di dalam tas kanvasnya yang terbuka, di antara kuas dan palet cat. Dia tidak menyadarinya sampai aroma khas itu mulai menguar di ruang guru. Dia pikir itu hanya imajinasinya yang terlalu aktif atau efek samping dari menghirup terpentin terlalu banyak.
+
+## Resolusi dan Memo Internal Berikutnya
+
+Jadi, misteri ikan bandeng di ruang guru bukanlah hasil sabotase, kelalaian petugas kebersihan, atau lelucon siswa. Itu adalah kombinasi absurd antara kebetulan pasar ikan, kecintaan seorang guru seni pada inspirasi mentah, dan hukum fisika yang memungkinkan ikan melompat ke dalam tas yang salah pada waktu yang salah.
+
+Bu Wati, meskipun kebenaran sudah terungkap, tetap bersikeras bahwa prosedur harus diikuti. Setelah pencarian panik selama lima belas menit, WKOB-B akhirnya ditemukan. Ternyata itu adalah kotak P3K tua berkarat yang diberi label baru, sebuah solusi birokratis cerdas dari masa lalu untuk memenuhi persyaratan akreditasi tanpa benar-benar membeli wadah karantina sungguhan.
+
+Pak Budi, dengan bantuan lap pel dan tekad baja, akhirnya berhasil memasukkan ikan bandeng tersebut ke dalam WKOB-B (setelah satu kali lagi tergelincir dan hampir menabrak lemari piala). Pak Anwar mulai merencanakan seminar tentang "Implikasi Ontologis Penemuan Fauna Laut di Lingkungan Akademis Kontemporer". Ibu Dian merasa sedikit malu tetapi juga mendapatkan inspirasi besar untuk seri lukisan terbarunya yang berjudul "Kejutan Sisik Perak".
+
+Pak Karto, lega karena skandal berhasil diredam, segera mengeluarkan memo internal baru: "Peningkatan Kewaspadaan Terhadap Benda Asing dan Himbauan untuk Memeriksa Isi Tas Belanja Sebelum Memasuki Area Sekolah." Kehidupan di SMA Tunas Harapan Bangsa Jaya Raya Sentosa kembali normal, atau setidaknya, senormal mungkin di tempat di mana seekor ikan bandeng bisa menjadi pusat perhatian selama satu pagi penuh. Dan aroma di ruang guru? Kembali ke campuran kopi, kertas, dan keputusasaan yang familiar. Setidaknya sampai insiden tak terduga berikutnya.
+
+---
+**Illustration:** "A chaotic school staff room scene in the style of quirky cartoon realism. In the center, on a large round table littered with papers and coffee mugs, lies a single, very dead, silvery milkfish, staring blankly upwards. Several teachers react in exaggerated ways: one elderly female teacher frantically searching through a tall stack of forms, a sporty male teacher slipping comically while trying to grab the fish, a female art teacher dreamily sketching the fish in a notepad, and a male history teacher pointing accusingly at a spot outside the window. The principal stands nearby, looking horrified and pale, clutching his chest. The room is slightly messy, with motivational posters slightly askew on the walls."

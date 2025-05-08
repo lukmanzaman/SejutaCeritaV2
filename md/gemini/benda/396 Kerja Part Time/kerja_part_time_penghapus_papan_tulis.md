@@ -1,0 +1,62 @@
+# Nasib Aneh Seorang Penggosok Debu Profesional
+
+## Panggilan Takdir (atau Sekadar Butuh Uang Jajan)
+
+Budi Pranoto adalah seorang pria yang hidupnya, sejauh ini, bisa diringkas dalam tiga kata: biasa, agak membosankan, dan sangat membutuhkan dana tambahan untuk membiayai obsesi terbarunya—mengoleksi perangko edisi terbatas bergambar tapir dalam berbagai pose kontemplatif. Pasar perangko tapir, rupanya, sedang bergejolak, dan Budi tidak ingin ketinggalan kereta (atau, dalam hal ini, amplop). Maka, dengan semangat membara seorang filatelis yang terancam kehabisan stok tapir, ia menjelajahi kolom lowongan kerja daring yang biasanya hanya menawarkan posisi seperti "Pengisi Angket Profesional" atau "Penguji Kesabaran Telemarketer".
+
+Di antara lautan lowongan yang menjemukan itu, satu iklan menarik perhatiannya. Bunyinya samar-samar mengancam, namun menjanjikan upah di atas rata-rata industri tapir: "Dibutuhkan Segera: Spesialis Higienitas Permukaan Vertikal Berbasis Kapur (Paruh Waktu). Pengalaman tidak diutamakan, kemampuan untuk tidak banyak bertanya dihargai."
+
+"Spesialis Higienitas Permukaan Vertikal Berbasis Kapur," gumam Budi. "Kedengarannya seperti cara yang terlalu rumit untuk mengatakan 'tukang bersih-bersih papan tulis'." Tapi uang adalah uang, dan tapir-tapir itu tidak akan mengoleksi diri mereka sendiri.
+
+Maka, Budi pun mengirimkan lamaran—yang isinya lebih banyak membahas dedikasinya pada kebersihan visual daripada pengalamannya yang sebenarnya (yang terbatas pada membersihkan coretan spidol permanen adiknya dari dinding kamar). Ajaibnya, atau mungkin karena memang tidak ada orang lain yang melamar posisi dengan nama seaneh itu, ia dipanggil wawancara keesokan harinya di sebuah gedung bernama "Institut Kajian Kapur dan Derivasinya" (IKKD).
+
+Gedung IKKD tampak mencurigakan normal dari luar. Beton abu-abu, jendela standar, pintu masuk yang tidak mengancam. Namun, begitu Budi melangkah masuk, ia disambut oleh labirin koridor yang tampaknya sengaja dirancang untuk membingungkan sistem navigasi internal manusia paling canggih sekalipun. Setiap belokan tampak identik, setiap pintu tidak berlabel, dan satu-satunya petunjuk arah adalah serangkaian panah kapur samar di lantai yang kadang-kadang menunjuk ke dinding buntu atau, dalam satu kasus yang sangat membingungkan, ke langit-langit. Setelah nyaris menyerah dan memutuskan bahwa perangko tapir tidak sepadan dengan potensi tersesat selamanya di labirin birokrasi, ia akhirnya menemukan ruang wawancara—sebuah ruangan kecil yang didominasi oleh papan tulis raksasa yang bersih berkilauan. Pewawancaranya, seorang wanita dengan kacamata setebal dasar botol soda dan ekspresi wajah yang menyiratkan bahwa senyum adalah konsep asing, hanya mengajukan satu pertanyaan: "Seberapa serius Anda memandang debu?"
+
+Budi, yang menganggap debu sebagai gangguan minor dalam skema besar alam semesta, memutuskan untuk berbohong demi tapir. "Sangat serius," jawabnya dengan keyakinan palsu. "Saya percaya debu adalah manifestasi entropi yang harus ditangani dengan presisi dan dedikasi tanpa kompromi."
+
+Wanita itu mengangguk pelan, seolah jawaban Budi adalah wahyu filosofis terpenting abad ini. "Anda diterima. Mulai besok. Jangan terlambat. Dan jangan sentuh penghapus berwarna biru di rak ketiga."
+
+## Institut Misterius dan Seni Menghapus yang Rumit
+
+Hari pertama Budi di IKKD berjalan persis seperti yang ia bayangkan, hanya saja sepuluh kali lebih aneh. Deskripsi tugas resminya, yang tertuang dalam buku panduan setebal kamus berukuran sedang, adalah "Melakukan evaluasi taktil dan kinetik terhadap berbagai macam alat penghilang jejak kapur pada permukaan datar non-permanen, serta mengkategorikan residu partikulat berdasarkan koefisien gesekan dan potensi alergenik." Intinya, ia harus mencoba berbagai jenis penghapus papan tulis.
+
+Ia berbagi ruang kerja—yang lebih mirip laboratorium steril daripada kantor—dengan dua individu lain yang tampaknya telah mendedikasikan hidup mereka untuk seni menghapus. Pertama adalah Pak Sastro, seorang pria paruh baya yang rambutnya berdiri tegak seolah terus-menerus terkejut oleh keberadaan debu kapur. Pak Sastro terobsesi dengan menemukan "sudut penghapusan optimal" dan sering terlihat menggumamkan rumus-rumus fisika sambil mengayunkan penghapus dengan gerakan presisi seorang ahli bedah. Kedua adalah Bu Leni, seorang wanita yang berbicara dengan nada berbisik konspiratif dan meyakini bahwa setiap penghapus memiliki "aura" dan "kepribadian" unik. Ia sering menghabiskan waktu berjam-jam menatap penghapus seolah sedang mencoba berkomunikasi secara telepatis.
+
+Atasan mereka, yang hanya dikenal sebagai "Supervisor Unit 7G", berkomunikasi secara eksklusif melalui memo singkat yang ditulis dengan kapur berwarna berbeda di papan tulis kecil yang tergantung di luar kantornya. Pesan pertamanya untuk Budi berbunyi: "Selamat datang. Ingat: Kebersihan adalah gerbang menuju kejernihan pikiran. Kegagalan dalam tugas Anda dapat menyebabkan distorsi realitas skala kecil. Tidak ada tekanan."
+
+Di antara tumpukan penghapus standar—yang terbuat dari kain flanel biasa, busa generik, dan bahan-bahan membosankan lainnya—ada satu yang menonjol. Diberi label "Prototipe X-7", penghapus ini terasa sedikit lebih berat dari yang lain, permukaannya terbuat dari bahan aneh yang menyerupai campuran bulu burung dodo sintetis dan busa memori yang tampaknya bisa mengingat bentuk tulisan yang baru saja dihapusnya. Budi diingatkan (melalui memo kapur berwarna ungu) untuk memperlakukan X-7 dengan "kehati-hatian ekstrem" dan hanya menggunakannya pada "skenario pengujian terkontrol tipe Alfa". Budi mengangkat bahu. Itu hanyalah penghapus. Seberapa berbahayakah sebuah penghapus?
+
+## Insiden Debu Berwarna Pelangi dan Konsekuensi Tak Terduga
+
+Pekerjaan Budi, meskipun aneh, ternyata cukup monoton. Ia menghabiskan hari-harinya menghapus tulisan-tulisan standar ("Ini adalah contoh tulisan kapur", "Uji coba penghapusan #345", "Jangan lupa beli susu") dari papan tulis standar menggunakan penghapus standar. Pak Sastro sesekali menginterupsi untuk mendemonstrasikan teknik penghapusan baru yang melibatkan putaran pergelangan tangan 72 derajat, sementara Bu Leni kadang-kadang memperingatkan Budi tentang "energi negatif" yang terpancar dari penghapus tertentu.
+
+Suatu sore yang membosankan, saat Budi sedang membersihkan papan tulis setelah Pak Sastro mencoba menulis ulang hukum termodinamika kedua agar lebih "efisien secara penghapusan", ia secara tidak sengaja meraih sebatang kapur dari wadah yang salah. Kapur itu tidak berwarna putih pucat seperti biasanya, melainkan berwarna hijau limau terang yang hampir menyilaukan, dan terasa sedikit hangat di tangannya. Tanpa pikir panjang, Budi mencoretkan kapur itu ke papan tulis, membuat sebuah gambar tapir yang sedang tersenyum (ia sedang memikirkan koleksinya).
+
+Kemudian, ia meraih penghapus terdekat—yang sialnya adalah Prototipe X-7. Saat permukaan bulu dodo sintetis itu menyentuh coretan tapir hijau limau, sesuatu yang aneh terjadi. Alih-alih menghasilkan awan debu putih yang biasa, penghapus itu mengeluarkan kepulan debu berwarna-warni seperti pelangi mini, yang berputar-putar sejenak di udara sebelum mengendap di lantai, meninggalkan aroma samar seperti roti panggang yang baru diangkat dan mungkin sedikit gosong.
+
+Detik berikutnya, alarm meraung memekakkan telinga. Lampu merah berkedip-kedip di langit-langit. Pak Sastro menjatuhkan penghapusnya dan berteriak, "Kode Pelangi! Ini bukan latihan! Ambil posisi bertahan debu!" Bu Leni mulai melantunkan mantra pelindung aura sambil memeluk erat sebuah penghapus flanel tua. Pintu kantor Supervisor Unit 7G terbanting terbuka, dan untuk pertama kalinya, sang supervisor muncul secara langsung—seorang pria kecil berkeringat dengan dasi kupu-kupu miring dan mata melotot panik.
+
+"Apa yang kaulakukan, Pranoto?!" teriaknya, suaranya melengking karena panik, melupakan sepenuhnya protokol komunikasi memo kapur. "Kau menggunakan X-7 pada spesimen Kapur Konseptual Kategori Lima?!"
+
+## Penghapus Bukan Sembarang Penghapus
+
+Dalam kekacauan yang terjadi selanjutnya, di tengah raungan alarm dan gumaman panik Pak Sastro tentang sudut dispersi partikulat pelangi, Supervisor Unit 7G menyeret Budi ke sudut dan menjelaskan—dengan kecepatan seorang penyiar pacuan kuda yang mencoba merangkum seluruh sejarah alam semesta dalam tiga puluh detik—apa sebenarnya yang terjadi di IKKD.
+
+Ternyata, IKKD bukan sekadar lembaga yang terobsesi dengan kapur dan penghapus dalam arti harfiah. Mereka mempelajari "informasi residual"—jejak konsep, ide, dan bahkan emosi yang tertinggal di permukaan setelah tulisan dihapus. Kapur hijau limau yang digunakan Budi bukanlah kapur biasa; itu adalah "Kapur Konseptual Kategori Lima", sebuah medium yang digunakan oleh departemen sebelah (Departemen Ide Liar dan Eksperimen Pikiran Berisiko) untuk menuliskan "konsep-konsep destabilisasi fundamental". Dalam kasus ini, gambar tapir tersenyum Budi, ketika ditulis dengan kapur itu, secara tidak sengaja hampir mewujudkan konsep universal tentang "kebahagiaan tapir yang menular secara eksponensial", sebuah ide yang, jika menyebar, bisa menyebabkan runtuhnya pasar saham global karena semua orang tiba-tiba merasa terlalu bahagia untuk bekerja.
+
+Dan Prototipe X-7? Itu bukanlah penghapus biasa. Itu adalah "Neutralizer Konseptual Portabel", sebuah alat canggih yang dirancang khusus untuk menyerap dan menetralkan ide-ide berbahaya yang bocor. Bulu dodo sintetisnya berfungsi sebagai penangkap konsep, dan busa memorinya menganalisis dan membongkar struktur ide tersebut. Debu pelangi beraroma roti panggang adalah efek samping yang menandakan bahwa proses netralisasi berhasil—konsep kebahagiaan tapir yang berbahaya telah diubah menjadi partikel multiwarna yang tidak berbahaya dan sedikit berbau sarapan.
+
+Dengan kata lain, Budi Pranoto, si pencari kerja paruh waktu yang hanya ingin membeli perangko tapir, secara tidak sengaja telah menyelamatkan dunia—atau setidaknya indeks Dow Jones—dari krisis kebahagiaan yang tak terkendali, hanya dengan menggunakan penghapus papan tulis.
+
+## Kenaikan Gaji, Perangko Tapir, dan Pertanyaan Baru
+
+Setelah alarm dimatikan dan Pak Sastro berhasil ditenangkan dengan janji akan diberikan satu set penghapus ergonomis baru, Supervisor Unit 7G menepuk pundak Budi. "Pranoto," katanya dengan nada serius yang baru, "Anda telah menunjukkan bakat alami—atau setidaknya keberuntungan yang luar biasa—dalam menghadapi anomali konseptual. Kami sangat terkesan."
+
+Budi diberi bonus yang jumlahnya cukup untuk membeli tidak hanya satu set, tetapi seluruh katalog perangko tapir edisi terbatas, termasuk yang sangat langka bergambar tapir mengenakan topi bowler. Lebih dari itu, ia ditawari posisi permanen sebagai "Analis Senior Residu Konseptual dan Operator Alat Netralisasi Darurat", lengkap dengan tunjangan bahaya konseptual dan akses tak terbatas ke mesin kopi terbaik di gedung itu.
+
+Budi, yang masih mencoba mencerna fakta bahwa pekerjaannya melibatkan pertempuran melawan ide-ide abstrak menggunakan peralatan kebersihan kantor, hanya bisa mengangguk setuju. Uangnya bagus, dan setidaknya pekerjaannya tidak membosankan lagi.
+
+Malam itu, duduk di meja barunya yang mengkilap, Budi menatap Prototipe X-7 yang kini menjadi bagian resmi dari peralatannya. Penghapus itu tergeletak diam, tampak sama polosnya seperti penghapus lainnya. Namun, saat Budi mengamatinya, ia bersumpah melihatnya sedikit bergetar, seolah-olah sedang mencerna sisa-sisa terakhir dari konsep kebahagiaan tapir, atau mungkin… sedang memikirkan sesuatu yang lain. Budi menggelengkan kepalanya. Pasti hanya imajinasinya. Lagi pula, seberapa berbahayakah sebuah penghapus? Kali ini, ia tidak begitu yakin lagi.
+
+---
+**Illustration:** "A bewildered office worker, Budi, wearing a slightly-too-large lab coat, staring wide-eyed at a rainbow-colored cloud of dust rising from a blackboard where he just erased a drawing of a smiling tapir using a bizarre-looking eraser made of fluffy feathers and memory foam. In the background, two eccentric colleagues react in panic: one is diving under a desk clutching a regular eraser, the other is attempting complex calculations on a tiny notepad amidst flashing red alarm lights."

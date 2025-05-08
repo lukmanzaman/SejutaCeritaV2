@@ -1,0 +1,42 @@
+# Saga Sendok Siram dan Senjata Debu Kapur
+
+## Prolog Sebuah Krisis Hidrolik Minor
+
+Segalanya dimulai, seperti kebanyakan malapetaka kecil dalam sejarah peradaban birokrasi, di sebuah kamar mandi. Bukan sembarang kamar mandi, tentu saja. Ini adalah kamar mandi lantai empat Gedung Departemen Penyelarasan Prosedur Seremonial (DPPS), sebuah institusi yang keberadaannya sering dipertanyakan bahkan oleh pegawainya sendiri, namun entah bagaimana terus mendapatkan anggaran tahunan yang cukup untuk membeli stapler berlapis kromium dan dispenser air minum yang bisa menyanyikan lagu mars departemen (meskipun nadanya sering fals).
+
+Saya, Bambang Suwiryo, Staf Sub-Bagian Verifikasi Formulir Rangkap Tiga, adalah orang pertama yang menyadari anomali yang mengganggu tatanan kosmik pagi itu. Gayung biru langit kesayangan saya, artefak plastik yang telah menemani momen-momen kontemplasi terpenting dalam karir saya (biasanya terjadi saat menatap dinding keramik dengan tatapan kosong), telah lenyap dari singgasananya di bibir bak mandi. Ini bukan sekadar kehilangan benda. Ini adalah pelanggaran terhadap harmoni universal, sebuah disrupsi pada aliran energi *chi* yang vital bagi kelancaran administrasi DPPS. Setidaknya, begitulah yang saya yakini setelah membaca pamflet "Feng Shui Toilet untuk Produktivitas Maksimal" yang terselip di antara tumpukan memo internal minggu lalu.
+
+Kepanikan mulai menjalari pembuluh darah saya seperti tinta murah yang merembes di kertas berkualitas rendah. Tanpa gayung biru itu—dengan retakan kecil yang khas di gagangnya, yang menurut imajinasi saya menyerupai konstelasi Ursa Minor jika dilihat dari sudut yang tepat—bagaimana saya bisa memulai hari dengan benar? Bagaimana departemen ini bisa berfungsi? Ini bencana. Bencana berskala gayung.
+
+## Investigasi Internal dan Teori Konspirasi Kapur
+
+Laporan kehilangan saya disambut dengan keseriusan yang mengejutkan oleh Ibu Roro Mendut, Kepala Bagian Kebersihan dan Ornamen Estetika, seorang wanita yang memandang tata letak kantor dengan fanatisme seorang jenderal yang merencanakan invasi. Baginya, hilangnya gayung biru (yang posisinya telah ia tentukan secara presisi menggunakan kompas dan tabel astrologi Jawa kuno) adalah pertanda buruk. "Ini bisa mengganggu aliran rezeki departemen, Bambang!" serunya, matanya membelalak seolah baru saja melihat hantu auditor negara. "Kita harus bertindak cepat!"
+
+Maka, dimulailah investigasi internal paling absurd dalam sejarah DPPS. Memo-memo darurat diedarkan (tentu saja dalam rangkap tiga), rapat-rapat mendadak diadakan di ruang rapat yang pendingin udaranya lebih sering mengeluarkan suara misterius daripada udara dingin, dan spekulasi liar mulai berkembang biak lebih cepat dari jamur di karpet kantor yang lembap. Ada yang menduga ini ulah sabotase dari Departemen Klasifikasi Stapler di lantai lima, yang memang terkenal iri dengan koleksi pot tanaman sukulen milik Ibu Roro. Ada pula yang berbisik tentang kemungkinan intervensi makhluk luar angkasa yang tertarik pada desain ergonomis gayung plastik buatan lokal.
+
+Sementara departemen sibuk tenggelam dalam paranoia gayung, sebuah fenomena aneh lain mulai luput dari perhatian. Pak Jatmiko, petugas kebersihan veteran kami yang baru saja kembali dari lokakarya "Menemukan Pencerahan Melalui Aktivitas Mengelap", sedang bereksperimen dengan teknik baru membersihkan papan tulis di ruang rapat. Ia mengklaim telah menemukan metode "pemurnian aura papan tulis" yang melibatkan penggunaan penghapus papan tulis yang dibasahi dengan apa yang ia sebut "air kehidupan dari sumber keramat". Sumber keramat itu, tentu saja, adalah gayung biru malang milik saya, yang ia temukan tergeletak manis di kamar mandi dan anggap sebagai fasilitas umum untuk pencerahan spiritual.
+
+Akibatnya, debu kapur yang dibersihkan dengan metode revolusioner ini tidak hilang begitu saja. Sebaliknya, ia mulai berkumpul di sudut-sudut ruangan, membentuk pola-pola geometris yang rumit dan agak mengganggu. Bentuknya menyerupai campuran antara diagram sirkuit yang gagal dan lukisan abstrak karya seniman yang sedang mengalami krisis identitas. Namun, semua orang terlalu sibuk mengkhawatirkan nasib gayung untuk memperhatikan tumpukan debu kapur yang semakin artistik ini. Fokus kami telah dialihkan dengan sempurna oleh drama hidrolik minor tersebut.
+
+## Klimaks Bersin dan Pengakuan Bersahaja
+
+Krisis mencapai puncaknya saat rapat pleno darurat membahas "Strategi Pemulihan Aset Gayung Strategis". Tepat ketika Ibu Roro sedang memaparkan teorinya tentang bagaimana hilangnya gayung telah menciptakan "lubang hitam feng shui" yang menyedot keberuntungan departemen, tiba-tiba pendingin udara di ruang rapat mengeluarkan suara seperti kucing tersedak lalu mati total.
+
+Keheningan canggung hanya berlangsung sesaat sebelum digantikan oleh simfoni bersin massal. Ternyata, matinya AC membuat tumpukan debu kapur artistik karya Pak Jatmiko beterbangan ke udara, memenuhi ruangan seperti badai salju mikro yang sangat menjengkelkan. Di tengah hiruk-pikuk suara "Hatchiii!" dan "Hatchooo!", Pak Jatmiko, dengan wajah polos tanpa dosa, mengangkat tangannya.
+
+"Mohon maaf, Ibu, Bapak," ujarnya dengan nada tenang, seolah sedang mengumumkan waktu minum teh. "Sepertinya debu kapur dari teknik pembersihan spiritual saya sedikit menyumbat filter AC. Saya tadi mencoba membersihkan ventilasinya pakai penghapus yang sudah saya basahi dengan air dari gayung biru di kamar mandi itu. Airnya terasa lebih berenergi, bagus untuk mengangkat aura negatif papan tulis."
+
+Hening. Semua mata tertuju pada Pak Jatmiko, lalu pada penghapus papan tulis lembap yang masih ia pegang, dan akhirnya pada tumpukan debu kapur yang kini mulai menempel di rambut klimis Kepala Departemen.
+
+Ibu Roro adalah yang pertama pulih dari keterkejutan. "Astaga, Jatmiko! Pola debu itu!" serunya sambil menunjuk ke sudut ruangan. "Itu kan diagram Ba Gua yang terbalik! Pantas saja energi kantor jadi kacau! Kamu hampir saja memanggil arwah penunggu mesin fotokopi!"
+
+## Resolusi Minimalis dan Kembalinya Keseimbangan Plastik
+
+Setelah pengakuan sederhana Pak Jatmiko, ketegangan pun mereda, digantikan oleh rasa lelah kolektif dan sedikit rasa malu. Gayung biru langit kesayangan saya akhirnya kembali ke tangan saya. Saya segera membawanya kembali ke kamar mandi, melakukan ritual pembersihan singkat (hanya membilasnya tiga kali, sesuai rekomendasi pamflet feng shui), dan meletakkannya kembali di posisi semula dengan presisi seorang ahli bedah saraf. Keseimbangan kosmik—atau setidaknya keseimbangan plastik di kamar mandi lantai empat—telah pulih.
+
+Pak Jatmiko mendapat teguran lisan dan diminta untuk kembali menggunakan metode pembersihan konvensional yang melibatkan lap basah biasa, bukan penghapus berenergi spiritual. Ia menerima keputusan itu dengan sedikit kekecewaan, bergumam tentang bagaimana dunia belum siap untuk revolusi debu kapur. Ibu Roro segera memerintahkan reorganisasi tata letak furnitur besar-besaran untuk "memulihkan aliran energi positif" dan menetralisir efek "Ba Gua terbalik" ciptaan Pak Jatmiko.
+
+Bagi saya, hari itu berakhir dengan kelegaan yang mendalam. Gayung saya aman. Departemen selamat dari potensi keruntuhan feng shui. Namun, sebuah pertanyaan kecil masih mengganjal di benak saya: apakah benar ini hanya kecerobohan Pak Jatmiko? Atau adakah tangan-tangan tak terlihat dari Departemen Klasifikasi Stapler yang sengaja menaruh gayung itu di tempat yang mudah ditemukan oleh Pak Jatmiko? Misteri ini, saya rasa, akan tetap menjadi bagian dari legenda Departemen Penyelarasan Prosedur Seremonial. Setidaknya sampai krisis berikutnya yang melibatkan dispenser air minum yang tiba-tiba hanya mau menyanyikan lagu dangdut.
+
+---
+**Illustration:** "A chaotic office scene during a mass sneezing fit caused by flying chalk dust. In the center, a bewildered cleaning guy (Pak Jatmiko) holds up a damp chalkboard eraser and a bright blue plastic water ladle like trophies. Around him, bureaucrats in formal attire are sneezing dramatically, papers flying everywhere. One stern-looking woman (Ibu Roro) points accusingly at strange geometric chalk dust patterns accumulating in a corner. The overall mood is absurdly bureaucratic yet frantic."

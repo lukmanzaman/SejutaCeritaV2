@@ -1,0 +1,48 @@
+# Potret Gantung dan Kata Terlarang
+
+## Departemen Tempat Ambisi Pergi untuk Mati Perlahan
+
+Di sudut kota yang terkenal karena kemacetannya yang begitu legendaris hingga para ahli fisika kuantum mulai mempertimbangkan apakah waktu benar-benar melambat di dalamnya, terdapat sebuah bangunan pemerintah yang begitu kelabu dan tanpa ciri sehingga burung-burung dara pun enggan hinggap di atapnya karena takut tertular kebosanan. Di lantai tujuh setengah gedung ini—jangan tanya mengapa ada lantai setengah, birokrasi bekerja dengan cara misterius yang seringkali melibatkan kesalahan pengukuran saat pembangunan—bersemayamlah Departemen Pengarsipan Kegagalan Administratif Minor, atau DPKAM. Ini adalah tempat di mana dokumen-dokumen tentang kesalahan penempatan koma, formulir yang salah diisi tiga kali, dan memo yang dikirim ke alamat yang sudah tidak ada sejak zaman Pencerahan, datang untuk beristirahat dalam damai abadi di dalam lemari arsip berwarna krem pucat.
+
+Protagonis kita, jika kata itu bisa diterapkan pada seseorang yang puncak kegembiraannya minggu ini adalah menemukan staples yang tidak macet, adalah Barnaby Pringle. Barnaby adalah seorang pria yang keberadaannya begitu tidak mencolok sehingga sistem absensi otomatis kantor seringkali menandainya sebagai "anomali furnitur bergerak". Pekerjaannya melibatkan pemindahan tumpukan kertas dari satu sisi meja ke sisi lain, sebuah tugas yang menurut deskripsi pekerjaan resminya memerlukan "perhatian tinggi terhadap detail dan pemahaman mendalam tentang sistem pengarsipan alfanumerik", tetapi dalam praktiknya lebih mirip latihan zen tingkat lanjut dalam kesia-siaan.
+
+Satu-satunya percikan warna dalam eksistensi monokrom Barnaby adalah sebuah foto berbingkai kayu murahan yang tergantung sedikit miring di dinding di seberang mejanya. Foto itu menampilkan seorang pria paruh baya dengan jenggot yang begitu lebat dan tidak teratur sehingga tampak seperti seekor luwak yang sedang tidur siang di wajahnya. Ekspresi pria itu ambigu; bisa jadi dia sedang merenungkan makna alam semesta, atau mungkin hanya mencoba mengingat di mana dia meletakkan kunci mobilnya. Tidak ada yang tahu pasti siapa pria itu. Atau lebih tepatnya, semua orang *mengaku* tahu, tetapi setiap versi cerita saling bertentangan dengan cara yang membingungkan. Bendahara kantor bersumpah dia adalah penemu selotip dua sisi. Petugas kebersihan paruh waktu mengklaim dia adalah juara dunia makan acar bawang tahun 1978. Sekretaris kepala departemen hanya akan berkata, "Oh, *dia*," dengan nada yang menyiratkan skandal besar melibatkan kue jahe dan seekor flamingo peliharaan.
+
+## Permainan Kata Sebagai Olahraga Ekstrem Kantor
+
+Setiap hari Kamis, tepat pukul 12:31 siang (jam makan siang dimulai pukul 12:30, tetapi perlu satu menit untuk semua orang bangkit dari kursi mereka dengan bunyi erangan kolektif), DPKAM memiliki tradisi suci: Permainan Tebak Kata. Ini bukan permainan tebak kata biasa yang Anda mainkan di pesta ulang tahun anak-anak. Di DPKAM, ini adalah arena gladiator verbal, pertarungan kecerdasan yang brutal di mana reputasi bisa dibangun dan dihancurkan hanya dengan satu sinonim yang salah pilih.
+
+Juara bertahan tak terkalahkan adalah Agnes Periwinkle, seorang wanita dengan tatapan mata seintens elang pemburu dan kemampuan kosakata yang bisa membuat kamus paling tebal pun merasa minder. Agnes mendekati permainan ini dengan keseriusan seorang ahli bedah saraf yang sedang melakukan operasi transplantasi otak pada seekor tupai yang gelisah. Dia selalu menang. Selalu.
+
+Barnaby, meskipun biasanya pasif dalam sebagian besar aspek kehidupan, memiliki satu ambisi kecil yang membara: mengalahkan Agnes dalam Permainan Tebak Kata. Ambisi kedua, yang lebih membingungkan, adalah mengungkap identitas sebenarnya Pria Berjenggot di Dinding. Dia memiliki firasat aneh bahwa kedua hal ini entah bagaimana terhubung, sebuah firasat yang sebagian besar didasarkan pada fakta bahwa setiap kali seseorang menyebutkan foto itu selama permainan, Agnes akan mengernyit seolah baru saja menggigit lemon basi.
+
+Kamis ini, suasana di ruang istirahat DPKAM terasa lebih tegang dari biasanya. Mungkin karena AC sentral mengeluarkan suara seperti seekor paus beluga yang sedang tersedak biskuit, atau mungkin karena Agnes datang mengenakan ikat kepala "Ratu Kata" yang dia buat sendiri dari klip kertas dan label bekas. Permainan dimulai. Kata-kata beterbangan: "sinergi", "paradigma", "efisiensi birokrasi" (yang ini membutuhkan waktu lama karena definisinya terus berubah tergantung siapa yang Anda tanya).
+
+## Jenggot yang Mengguncang Birokrasi
+
+Ketika giliran Barnaby tiba untuk memberikan petunjuk, otaknya terasa seperti agar-agar basi. Dia melihat ke seberang ruangan, matanya tertuju pada foto Pria Berjenggot. Inspirasi (atau mungkin keputusasaan) melanda. Kata yang harus ditebak timnya adalah "WARISAN".
+
+"Oke," kata Barnaby, mengumpulkan keberanian. "Ini adalah sesuatu yang ditinggalkan oleh seseorang... seringkali setelah mereka... yah, pergi. Bisa berupa uang, properti, atau... atau mungkin sebuah departemen yang didirikan oleh pria dengan... um... *hiasan wajah lebat*." Dia menunjuk samar ke arah foto.
+
+Keheningan menyelimuti ruangan. Suara AC yang mirip paus tersedak tiba-tiba terdengar memekakkan telinga. Agnes Periwinkle membeku, mulutnya setengah terbuka, siap meneriakkan jawaban, tetapi tidak ada suara yang keluar. Tuan Reginald Grumblesole, kepala departemen yang biasanya menghabiskan makan siangnya dengan menatap kosong ke dinding sambil menggumamkan peraturan pensiun, menjatuhkan cangkir tehnya dengan bunyi denting keras yang bergema di keheningan. Cangkir itu tidak pecah, tetapi genangan teh berbentuk aneh di lantai tampak seperti peta Tasmania yang sangat tidak akurat.
+
+Dan kemudian, sesuatu yang lebih aneh terjadi. Foto Pria Berjenggot di dinding tampak bergetar sedikit. Bukan getaran mistis, tentu saja. Kemudian diketahui bahwa itu disebabkan oleh petugas pemeliharaan di lantai delapan yang sedang mencoba melepaskan mesin fotokopi yang tersangkut menggunakan palu godam. Tapi pada saat itu, rasanya seperti pertanda kosmik.
+
+## Kebenaran yang Mengecewakan dan Penjepit Kertas Fatal
+
+Tuan Grumblesole menghela napas panjang, suara yang terdengar seperti balon udara yang kempes perlahan. "Baiklah, Pringle," katanya, nadanya lelah. "Kurasa sudah waktunya kau tahu."
+
+Dia kemudian menceritakan kisah yang begitu biasa dan antiklimaks sehingga hampir terasa seperti lelucon kosmik tersendiri. Pria di foto itu adalah Archibald Fluffernutter, pendiri dan kepala pertama DPKAM. Dia bukanlah pahlawan revolusioner atau penemu jenius. Dia adalah seorang pria yang dipecat secara memalukan setelah melakukan kesalahan ketik monumental dalam sebuah memo internal. Dia bermaksud memesan 10.000 *map kertas* untuk pengarsipan, tetapi entah bagaimana jarinya terpeleset, dan dia malah memesan 10.000 *penjepit kertas*. Masalahnya, memo itu ditujukan ke Departemen Pengendalian Hama Tikus Perkotaan. Bayangkan kekacauan ketika truk pengiriman tiba di kantor pembasmi tikus dengan muatan penjepit kertas yang cukup untuk menjepit seluruh populasi tikus di kota menjadi karya seni origami yang mengerikan.
+
+Archibald dipecat, tentu saja. Foto itu digantung bukan sebagai penghormatan, tetapi sebagai pengingat abadi akan bahaya laten dari tombol 'P' yang terlalu dekat dengan tombol 'M' pada keyboard model lama, dan konsekuensi bencana dari ketidakakuratan birokrasi.
+
+Dan Permainan Tebak Kata? Itu adalah gagasan Archibald sendiri. Dia percaya bahwa latihan kosakata yang intens dapat mencegah kesalahan ketik di masa depan. Ironisnya, kata-kata yang berhubungan dengan kegagalannya sendiri—seperti "jenggot" (dia mencukur jenggotnya setelah dipecat karena malu), "penjepit kertas", "tikus", dan bahkan "map" (karena mengingatkan pada apa yang *seharusnya* dia pesan)—secara tidak resmi menjadi tabu dalam permainan. Bukan karena kutukan, tetapi karena Tuan Grumblesole merasa tidak enak jika terus-menerus diingatkan pada insiden penjepit kertas setiap Kamis siang.
+
+Dan Agnes? "Dia cucu buyut Archibald dari pihak sepupu ibunya," gumam Tuan Grumblesole. "Dia tahu semua kata yang harus dihindari. Itu sebabnya dia selalu menang. Sedikit curang, memang, tapi siapa yang peduli di DPKAM?"
+
+Barnaby duduk tertegun. Rahasia besar di balik foto dan permainan kata ternyata hanyalah sebuah kisah tentang kesalahan ketik dan penjepit kertas. Rasanya... sangat DPKAM sekali. Dia tidak tahu harus merasa kecewa atau terhibur.
+
+Agnes tersenyum tipis, senyum kemenangan yang kini memiliki lapisan makna baru yang sedikit menyedihkan. Tuan Grumblesole mengambil lap dari laci mejanya dan mulai membersihkan tumpahan teh berbentuk Tasmania. Kehidupan di Departemen Pengarsipan Kegagalan Administratif Minor kembali ke ritme monotonnya, kini dengan kesadaran baru bahwa bahkan kebosanan pun bisa memiliki latar belakang cerita yang sangat, sangat aneh. Foto Archibald Fluffernutter tetap tergantung, sedikit miring, jenggotnya seolah mengejek dunia dengan ketidakpedulian kosmik seorang pria yang kariernya dihancurkan oleh alat tulis kantor.
+
+---
+**Illustration:** "A drab, grey office breakroom scene. In the center, a man (Barnaby) looks stunned during a word game. Another woman (Agnes) smirks knowingly, wearing a homemade paperclip crown. An older man (Grumble sole) is mopping up a tea spill shaped vaguely like Tasmania. On the wall hangs a slightly crooked portrait of a man with an absurdly bushy beard, the portrait vibrating slightly due to unseen comedic chaos."

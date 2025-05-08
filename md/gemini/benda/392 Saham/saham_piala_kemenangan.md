@@ -1,0 +1,46 @@
+# Hikayat Emas Konstipasi Alpaka
+
+## Sebuah Obsesi Berbentuk Mamalia Andes
+
+Barnaby Rumpel menjalani hidup yang, jika digambarkan dalam grafik, akan menyerupai garis datar sempurna yang digambar oleh seseorang yang sangat bosan menggunakan penggaris yang sangat lurus di atas kertas yang sangat abu-abu. Sebagai akuntan junior di firma Gudang Angka & Derivatif Tak Terbatas, puncaknya adalah ketika mesin kopi mengeluarkan dua gula padahal dia hanya menekan satu. Namun, suatu Selasa pagi yang lembap, sebuah selebaran berwarna mencolok mendarat di mejanya dengan keanggunan seekor badak yang mencoba balet. Selebaran itu mengumumkan Kompetisi Investasi Tahunan Perusahaan Penjepit Kertas Alpaka Internasional (PKAPI), dengan hadiah utama yang membuat jantung Barnaby berdetak seirama drum band yang jatuh dari tangga: Piala Prestise Emas Murni Berbentuk Alpaka Sembelit.
+
+Bukan emasnya yang menarik Barnaby, meskipun itu tentu saja bonus yang menyenangkan. Bukan juga prestisenya, karena Barnaby menganggap prestise sebagai sesuatu yang terjadi pada orang lain, seperti menemukan tempat parkir kosong di hari Sabtu. Bukan, itu adalah bentuknya. Alpaka. Sembelit. Barnaby adalah kolektor miniatur alpaka yang berdedikasi, dan prospek menambahkan spesimen emas murni yang tampak menderita secara pencernaan ke koleksinya adalah sesuatu yang tidak bisa dia abaikan. Masalahnya, saham PKAPI terkenal liar seperti pesta ulang tahun kungkang yang diberi espresso. Produk andalan mereka, penjepit kertas berbentuk alpaka yang bisa bersenandung lagu "Nenek Moyangku Seorang Pelaut" jika dijentikkan dengan benar (dan hanya jika bulan berada di fase sabit akhir), adalah keajaiban teknologi yang tidak dibutuhkan siapa pun.
+
+Di bagian bawah selebaran, tercetak kecil—sangat kecil, seolah-olah ditulis oleh semut yang sedang terburu-buru—bahwa aturan lengkap kompetisi terdapat dalam buklet terpisah. Buklet ini, yang kemudian Barnaby dapatkan setelah menukar makan siangnya dengan petugas arsip yang muram, ternyata setebal direktori telepon kota metropolitan dan, yang lebih mengkhawatirkan, tampaknya merupakan terjemahan langsung dari bahasa Klingon ke Bahasa Indonesia menggunakan perangkat lunak terjemahan versi beta yang sangat, sangat awal. Barnaby mengabaikannya. Toh, seberapa rumit aturan kompetisi penjepit kertas bisa?
+
+## Pasar Saham, Fase Bulan, dan Nasihat Seekor Kucing
+
+Barnaby terjun ke dunia investasi PKAPI dengan antusiasme seorang leming yang baru saja melihat pamflet liburan tebing. Metodenya, bisa dibilang, tidak konvensional. Keputusan beli atau jual didasarkan pada kombinasi rumit antara jumlah awan berbentuk aneh yang terlihat dari jendela kantornya, pola ampas kopi di dasar cangkirnya, dan apakah lift pagi itu berbau seperti penyesalan atau pengharum ruangan murahan. Anehnya, untuk beberapa saat, ini berhasil. Sahamnya naik tipis.
+
+Merasa membutuhkan panduan profesional, Barnaby mencari broker. Pilihannya jatuh pada Brenda Glitterstone, seorang wanita misterius yang kantornya adalah bilik telepon umum di ujung jalan yang tampaknya selalu hujan lokal. Brenda, yang mengenakan kacamata hitam bahkan di dalam bilik telepon yang remang-remang, menganalisis pasar menggunakan grafik fase bulan yang dicoret-coret, laporan cuaca dari stasiun penelitian Antartika, dan sesekali, dengan mengocok sekantong kelereng berwarna cerah. "Intuisi pasar itu seperti ubur-ubur, Barnaby," katanya dengan suara serak, "Licin, transparan, dan kadang-kadang menyengat tanpa alasan." Brenda meyakinkan Barnaby bahwa metodenya adalah perpaduan revolusioner antara mistisisme finansial dan keberuntungan murni. Barnaby, yang tidak tahu apa-apa tentang pasar atau ubur-ubur, mengangguk setuju.
+
+Persaingan terketat datang dari Reginald Piffle, kolega Barnaby dari departemen Audit Absurditas. Reginald memiliki pendekatan yang berbeda: dia berkonsultasi dengan kucing Persia gemuknya yang bernama Chairman Meow. Setiap pagi, Reginald akan membacakan berita pasar kepada Chairman Meow dan menafsirkan kedutan kumis, kibasan ekor, atau dengkuran acuh tak acuh sebagai sinyal beli, jual, atau tidur siang. Anehnya, metode ini juga tampak bekerja secara sporadis.
+
+Saham PKAPI sendiri bergerak dengan logika seekor tupai di atas skateboard. Harganya anjlok ketika CEO PKAPI, Tuan Magnus Tanglewood—seorang pria yang tidak pernah terlihat tanpa topi fedora berbentuk alpaka di kepalanya—secara tidak sengaja datang ke kantor memakai dua kaus kaki berbeda. Harganya melonjak ketika sekretaris Tuan Tanglewood membawa bekal roti lapis salmon asap yang aromanya memenuhi seluruh gedung, memicu gelombang optimisme irasional. Barnaby sempat nyaris bangkrut ketika salah menafsirkan suara dengkuran radiator sebagai sinyal "jual semua", sebelum akhirnya untung besar secara tidak sengaja. Dia panik menekan tombol "beli" di aplikasi tradingnya tepat ketika harga saham jatuh ke titik terendah akibat insiden tumpahan kopi skala epik di ruang server utama PKAPI, yang untuk sementara waktu membuat semua penjepit kertas alpaka di dunia hanya bisa bersenandung statis radio rusak.
+
+## Klimaks Emas dan Klausul Kecil Berbahasa Klingon
+
+Hari pengumuman pemenang tiba, diselimuti ketegangan yang bisa diiris dengan penjepit kertas (meskipun mungkin butuh beberapa kali mencoba). Barnaby dan Reginald duduk berdampingan, saling melirik curiga. Chairman Meow, yang diizinkan hadir dengan syarat tidak mencakar furnitur antik kantor CEO, tidur pulas di pangkuan Reginald.
+
+Tuan Magnus Tanglewood berdiri di depan podium darurat yang terbuat dari tumpukan buklet aturan kompetisi. Topi alpakanya sedikit miring, memberikan kesan otoritas yang agak meragukan. "Setelah perhitungan yang cermat," katanya, suaranya sedikit teredam oleh wol topi, "mempertimbangkan volatilitas pasar, intervensi kosmik, dan jumlah rata-rata jentikan per penjepit kertas yang menghasilkan nada benar... Pemenangnya adalah... Barnaby Rumpel!"
+
+Barnaby melompat kegirangan, nyaris menjatuhkan pot kaktus di meja sebelah. Dia maju ke depan, menerima Piala Prestise Emas Murni Berbentuk Alpaka Sembelit dari tangan Tuan Tanglewood. Piala itu berat, berkilau, dan ekspresi alpaka itu benar-benar menangkap esensi ketidaknyamanan pencernaan. Ini lebih indah dari yang dia bayangkan.
+
+"Selamat, Tuan Rumpel," kata Tuan Tanglewood sambil tersenyum lebar, memperlihatkan gigi yang sedikit terlalu putih. "Dan sebagai pemenang, sesuai dengan aturan halaman 742, paragraf 3, sub-bagian gamma-epsilon-prime..." Dia mengeluarkan salinan buklet aturan yang sudah lecek. "...yang, diterjemahkan secara kasar dari bahasa Klingon asli yang puitis, menyatakan bahwa pemenang kompetisi tidak hanya menerima piala ini sebagai simbol..." Dia menepuk piala emas itu. "...tetapi juga secara otomatis dan tanpa syarat setuju untuk mengakuisisi seluruh sisa saham pengendali Perusahaan Penjepit Kertas Alpaka Internasional dengan harga premium pasar saat ini, ditambah bonus kecil untuk itikad baik."
+
+Mata Barnaby melebar. "Apa?"
+
+"Oh, dan juga," tambah Tuan Tanglewood seolah baru teringat, "mengambil alih seluruh liabilitas dan hutang yang belum dibayar dari Departemen Riset dan Pengembangan Penjepit Kertas Bernyanyi Lintas Genre kami. Ternyata membuat penjepit kertas yang bisa menyanyikan opera rock dalam tiga bahasa itu mahal sekali. Setara PDB Luksemburg, kurang lebih."
+
+Senyum Tuan Tanglewood semakin lebar. "Piala ini," jelasnya dengan riang, "lebih seperti... token serah terima jabatan. Selamat datang di kursi panas, CEO Rumpel!"
+
+## Epilog di Tengah Senandung Sumbang
+
+Barnaby Rumpel kini duduk di kursi kulit imitasi Tuan Tanglewood yang berderit, di kantor CEO PKAPI. Di sekelilingnya, berserakan prototipe penjepit kertas alpaka: satu menyanyikan lagu blues dengan nada sumbang, satu lagi mencoba beatbox, yang lain hanya mengeluarkan suara seperti ban kempes. Piala emas berbentuk alpaka sembelit berdiri tegak di mejanya, kilaunya memantulkan lampu neon yang berkedip-kedip.
+
+Reginald Piffle terlihat terakhir kali sedang berjalan santai keluar gedung, Chairman Meow mendengkur puas di gendongannya, seolah baru saja menghindari peluru metaforis. Brenda Glitterstone telah lenyap; bilik teleponnya kini ditempati oleh seorang pria yang menjual ramuan herbal yang diklaim bisa menumbuhkan rambut di bola billiard.
+
+Barnaby menghela napas panjang, yang disambut oleh paduan suara sumbang dari penjepit kertas di sekelilingnya. Dia mengambil satu penjepit kertas berbentuk alpaka berwarna ungu, menjentikkannya dengan hati-hati. Alih-alih "Nenek Moyangku Seorang Pelaut", yang keluar adalah suara klakson kapal feri yang sangat keras dan sangat dekat. Barnaby meletakkannya kembali perlahan. Dia telah memenangkan piala. Dia telah mencapai puncak. Puncak gunung hutang dan absurditas penjepit kertas. Setidaknya, koleksi miniatur alpakanya sekarang memiliki anggota baru yang sangat, sangat mahal.
+
+---
+**Illustration:** "A bewildered man in a cheap suit (Barnaby Rumpel) sitting behind a large, messy CEO desk, staring in horror at a gleaming golden trophy shaped like a constipated alpaca. Around him, the office is cluttered with bizarre alpaca-shaped paperclips, some appearing to sing badly or make odd noises (represented by musical notes and static symbols). In the background, through the window, a single telephone booth stands forlornly in the rain."

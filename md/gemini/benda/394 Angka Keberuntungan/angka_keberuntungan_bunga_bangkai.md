@@ -1,0 +1,44 @@
+# Tujuh Belas Alasan Bau Busuk
+
+## Perihal Angka dan Aroma yang Kurang Ajar
+
+Barnabas Plumpton bukanlah orang yang percaya takhayul. Setidaknya, itulah yang selalu ia katakan pada dirinya sendiri di cermin setiap pagi, tepat setelah menyikat giginya selama persis tujuh belas detik per kuadran mulut. Ia hanya... menghargai keteraturan numerik. Dan angka yang paling teratur, paling estetik, paling memuaskan secara geometris di alam semesta ini, tak perlu diragukan lagi, adalah tujuh belas. Mengapa? Jangan tanya. Beberapa kebenaran universal memang tidak memerlukan penjelasan logis, seperti mengapa roti selalu jatuh dengan sisi bermentega di bawah atau mengapa remote TV selalu hilang saat acara favorit akan dimulai.
+
+Hidup Barnabas berjalan cukup teratur—sarapan pukul 7:17, berangkat kerja melewati 17 lampu merah (ia punya rute khusus), dan pulang tepat pukul 17:17—sampai Paman Archibald memutuskan untuk, yah, berhenti hidup dan mewariskan satu-satunya asetnya yang agak merepotkan: sebongkah tanaman dalam pot raksasa yang tampak seperti persilangan antara jantung alien yang salah alamat dan lobak ungu yang sedang depresi berat. Namanya *Amorphophallus titanum*, tapi Paman Archibald, dengan selera humornya yang setara dengan jamur kuping, menamainya "Si Busuk Budi". Bersama pot itu, secarik kertas kumal bertuliskan: "Harta karun mekar saat waktunya tepat. Tujuh belas tahu."
+
+Barnabas, tentu saja, mengabaikan nama konyol itu dan fokus pada bagian "Tujuh Belas Tahu". Ini jelas pertanda! Angka keramatnya! Harta karun! Mungkin Paman Archibald menyembunyikan peta ke El Dorado di dalam umbinya, atau nomor rekening bank Swiss, atau resep rahasia sambal terasi yang legendaris itu. Satu-satunya masalah kecil: tanaman itu, menurut buku panduan berkebun setebal batu bata yang ikut diwariskan, hanya mekar setiap beberapa tahun sekali, kadang-kadang satu dekade, dan mengeluarkan aroma yang dideskripsikan dengan istilah-istilah seperti "bangkai tikus", "kaus kaki busuk", dan "keju basi yang ditinggal di bawah jok mobil selama musim panas". Dan yang lebih parah, berdasarkan siklus terakhirnya dan perhitungan astronomi yang melibatkan posisi bulan relatif terhadap tiga pot geranium tetangga, Si Busuk Budi diprediksi akan mekar sekitar tanggal 21 bulan ini.
+
+Tanggal dua puluh satu! Angka yang ganjil, tidak simetris, dan sama sekali tidak memiliki keanggunan matematis seperti tujuh belas. Ini bencana. Jelas pesan Paman Archibald menyiratkan bahwa harta karun hanya akan muncul jika tanaman itu mekar pada tanggal *tujuh belas*. Barnabas harus melakukan intervensi ilahi. Atau setidaknya, intervensi hortikultura yang sangat memaksa.
+
+## Operasi Percepatan Pembusukan (Secara Elegan)
+
+Misi Barnabas dimulai. Mengubah jadwal biologis tanaman tropis raksasa yang keras kepala ternyata lebih rumit daripada mencoba menjelaskan aturan offside kepada seekor kucing. Pertama, ia mencoba pendekatan suhu. Siang hari, ia mengarahkan tujuh belas pengering rambut (dibeli khusus untuk keperluan ini) ke arah pot, menciptakan badai panas lokal yang membuat kucing tetangga menatapnya dengan curiga. Malam hari, ia menempelkan kantong-kantong es batu (tepatnya 17 kantong ukuran sedang) di sekitar batang, berharap kejutan termal akan membingungkan Si Busuk Budi agar mempercepat prosesnya. Hasilnya? Tagihan listrik melonjak dan tanaman itu tampak semakin muram.
+
+Selanjutnya, pendekatan auditori. Barnabas menyusun playlist berisi tujuh belas lagu. Bukan sembarang lagu, tapi lagu-lagu yang ia anggap memiliki "frekuensi tujuh belas" – sebuah konsep yang ia ciptakan sendiri yang melibatkan penjumlahan digit tanggal rilis lagu, jumlah huruf dalam judul, dan usia penyanyi saat merekamnya, yang semuanya harus bisa dimanipulasi secara matematis (dengan sedikit kreativitas) untuk menghasilkan angka 17. Playlist itu mencakup segalanya mulai dari nyanyian Gregorian, lagu disko era 70-an, hingga rekaman suara paus bungkuk yang sedang bersin. Ia memainkan playlist itu non-stop melalui speaker yang diarahkan langsung ke kuncup tanaman. Si Busuk Budi tidak bergeming, meskipun beberapa tetangga mulai mengeluhkan gangguan suara "paus tersedak".
+
+Lalu ada pendekatan nutrisi. Ia membeli pupuk organik paling mahal, mengukurnya dengan hati-hati menjadi tujuh belas pelet kecil per hari, yang ia tempatkan di tanah dengan pola geometris menyerupai angka 17 jika dilihat dari sudut yang sangat spesifik dan dengan sedikit imajinasi. Tanaman itu memang tampak sedikit lebih hijau, tapi kuncupnya tetap tertutup rapat seperti rahasia negara.
+
+Gangguan datang dalam bentuk Reginald Piffle, seorang kolektor tanaman eksotis rival yang tinggal di ujung jalan. Piffle memiliki kumis melintang yang tampak hidup sendiri dan kebiasaan mengintip dari balik pagar sambil membawa kamera dengan lensa sebesar teleskop. "Hanya mengagumi spesimen Anda, Plumpton!" serunya suatu sore, saat Barnabas sedang mencoba menghipnotis tanaman dengan jam saku antik (yang berdetak 17 kali per menit, setelah dimodifikasi). Barnabas yakin Piffle hanya ingin mencuri Si Busuk Budi atau setidaknya memotretnya dalam kondisi pra-mekar yang memalukan. Ini menambahkan lapisan paranoia pada misinya yang sudah cukup absurd.
+
+## Hari Ha, atau Lebih Tepatnya, Hari Tujuh Belas
+
+Tanggal tujuh belas tiba dengan langit mendung dan harapan Barnabas yang setipis kertas tisu. Ia memutuskan untuk melakukan ritual terakhir. Mengenakan jubah mandi terbaiknya (warna biru dongker, tentu saja, karena 'biru dongker' memiliki 11 huruf, dan jika ditambah 6—jumlah kancingnya—menjadi 17!), ia mengelilingi pot sebanyak tujuh belas kali searah jarum jam, sambil membisikkan afirmasi positif yang melibatkan angka keramatnya. "Kau akan mekar hari ini, wahai keajaiban bernomor tujuh belas! Kekuatan tujuh belas menyertaimu!"
+
+Si Busuk Budi tetap diam membisu. Kuncupnya yang besar dan berwarna ungu kecoklatan itu tampak mengejeknya. Reginald Piffle terlihat mengintai dari balik pohon tetangga, mungkin menunggu momen kegagalan Barnabas untuk diabadikan. Seharian Barnabas menunggu, menatap tanaman itu dengan intensitas yang bisa melubangi baja. Tapi tidak ada yang terjadi. Matahari terbenam, membawa serta harapan Barnabas dan aroma samar kekecewaan (yang anehnya sedikit mirip bau kaus kaki basah). Angka tujuh belas telah mengkhianatinya.
+
+## Ironi Aromatik dan Hadiah Hiburan
+
+Barnabas tertidur di kursinya di depan pot, kelelahan dan putus asa. Ia terbangun beberapa hari kemudian, pada tanggal dua puluh satu, oleh suara berdengung aneh dan aroma yang... luar biasa. Bukan aroma busuk yang menjijikkan seperti yang ia bayangkan, tapi sesuatu yang kompleks, menusuk hidung, seperti campuran durian matang, keringat kuda pacu, dan ambisi politisi yang gagal. Si Busuk Budi telah mekar. Bunga raksasa itu terbuka dengan megah, memperlihatkan spadix kuning pucat di tengahnya. Indah, dalam cara yang agak mengerikan.
+
+Barnabas merasa hancur. Tanggal 21! Gagal total! Pesan Paman Archibald pasti salah, atau angka tujuh belas hanyalah lelucon kosmik. Namun, saat ia mendekat untuk mengamati bunga itu lebih dekat (sambil menahan napas), matanya menangkap sesuatu yang aneh menempel di spadix, terjepit di antara permukaan yang tampak lengket itu. Secarik kertas kecil, tergulung rapi.
+
+Dengan tangan gemetar, Barnabas mengambilnya. Itu adalah tiket lotre usang. Dan nomor pemenangnya adalah: 4, 8, 12, 20, 28... dan angka bonus... 17.
+
+Barnabas ternganga. Ia memeriksa tanggal pengundian di tiket itu. Sudah lewat seminggu. Ia lalu memeriksa hadiahnya. Bukan jutaan. Bukan El Dorado. Hadiahnya adalah tujuh belas ribu Rupiah dan sebuah voucher cuci mobil gratis di tempat cuci mobil "Kilau 17" di ujung kota.
+
+Pesan Paman Archibald bukanlah ramalan mistis. Itu adalah instruksi praktis yang dikemas dalam humor kering khasnya. "Tujuh belas tahu" bukan berarti angka itu sakti, tapi Paman Archibald *tahu* Barnabas akan terobsesi dengan angka 17 itu dan menempelkan tiket lotre di sana sebagai lelucon terakhir, berharap keponakannya akan menemukannya saat bunga itu mekar, kapan pun itu.
+
+Barnabas menatap bunga bangkai yang mekar dengan megah, lalu ke tiket lotre di tangannya. Tujuh belas ribu Rupiah. Cukup untuk membeli pupuk baru. Ia mulai tertawa, tawa yang bergema aneh di tengah aroma pembusukan yang agung itu. Mungkin angka tujuh belas memang ajaib. Setidaknya, cukup ajaib untuk membuatnya mencuci mobilnya gratis.
+
+---
+**Illustration:** "A man in a slightly-too-small blue bathrobe performing a ritual dance around a giant, slightly menacing-looking corpse flower (Amorphophallus titanum) in a suburban garden. He's holding seventeen hairdryers aimed at the plant like weapons. In the background, another man with an enormous moustache and a ridiculously large camera lens peeks suspiciously over a fence. The overall mood is absurdly serious yet utterly comical."

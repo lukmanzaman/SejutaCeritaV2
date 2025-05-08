@@ -1,0 +1,53 @@
+# Siku Tetangga di Halaman Memorabilia
+
+## Episentrum Kepadatan dan Kegemaran Foto Tahunan
+
+Distrik 7G bukanlah tempat bagi mereka yang memiliki konsep berlebihan tentang ruang pribadi, seperti, katakanlah, ruang untuk mengayunkan seekor kucing. Mengayunkan seekor hamster pun akan dianggap sebagai tindakan ekspansi teritorial yang agresif. Di Distrik 7G, kepadatan penduduk bukan sekadar statistik demografi; itu adalah seni pertunjukan partisipatif yang berlangsung 24/7, di mana setiap individu adalah penari yang enggan dalam balet siku dan lutut yang tak pernah berakhir. Satu-satunya hal yang lebih padat dari trotoarnya pada jam sibuk (yang berlangsung dari pukul 06:00 hingga 05:59 keesokan harinya) adalah daftar tunggu untuk menyewa lemari pakaian yang telah diubah fungsi menjadi "apartemen studio mikro-eksklusif".
+
+Namun, di tengah himpitan eksistensi ini, ada satu tradisi yang dijunjung tinggi dengan keseriusan yang biasanya hanya diperuntukkan bagi final piala dunia atau peluncuran model ponsel terbaru: Buku Tahunan Komunitas Distrik 7G. Ini bukan buku tahunan sekolah biasa yang penuh dengan foto canggung masa remaja dan kutipan inspirasional yang basi. Oh, tidak. Ini adalah *magnum opus* tahunan, sebuah artefak suci yang mendokumentasikan setiap jiwa (atau setidaknya setiap jiwa yang berhasil tertangkap kamera tanpa terhalang oleh bahu orang lain) di distrik tersebut. Menjadi bagian dari buku tahunan adalah satu-satunya cara untuk membuktikan bahwa Anda pernah ada di Distrik 7G, sebuah klaim yang, mengingat kondisinya, cukup berani untuk dibuat.
+
+Dan arsitek agung di balik tugu peringatan tahunan ini adalah Barnaby "Barn" Botol, Perekam Kenangan Resmi Distrik 7G. Barnaby mendekati tugasnya dengan semangat seorang ksatria Templar yang mencari Cawan Suci, atau mungkin seorang akuntan yang sangat teliti saat musim pajak. Baginya, buku tahunan bukan sekadar kumpulan foto; itu adalah benteng terakhir melawan gelombang anonimitas yang mengancam menelan semua orang di lautan manusia ini.
+
+## Perjuangan Seorang Perekam Kenangan
+
+Tahun ini, seperti tahun-tahun sebelumnya, Barnaby memulai misinya dengan kamera terpercaya (yang lensanya selalu tampak sedikit berkeringat, mungkin karena terlalu dekat dengan napas orang lain) dan buku catatan untuk mengumpulkan kutipan pribadi. Tugas pertama: mengambil foto individu. Kedengarannya sederhana, bukan? Di Distrik 7G, itu setara dengan mencoba memotret seekor yeti yang sedang bermain catur dengan Nessie di bawah sinar bulan purnama biru.
+
+"Permisi, bisakah Anda minggir sebentar? Hanya satu detik?" pinta Barnaby pada seorang pria yang hidungnya praktis menempel di lensa kameranya.
+"Minggir ke mana?" balas pria itu, matanya melirik ke kiri dan ke kanan, di mana lautan bahu dan kepala membentang sejauh mata memandang (yang, dalam kasus ini, sekitar dua puluh sentimeter). "Satu-satunya arah adalah ke atas, dan saya tidak yakin saya cukup aerodinamis untuk itu."
+
+Barnaby menghela napas, sebuah tindakan yang segera ditegur oleh wanita di belakangnya karena dianggap "pemborosan oksigen komunal". Dia mencoba lagi, kali ini dengan sudut yang berbeda, berharap menangkap profil Nyonya Periwinkle, seorang pensiunan guru yang terkenal karena koleksi topi rajutnya yang spektakuler. Hasilnya: foto yang menampilkan ujung topi Nyonya Periwinkle, telinga kiri seorang kurir sepeda, dan iklan pasta gigi berukuran besar di gedung seberang. "Hmm, komposisi yang menarik," gumam Barnaby, mencoba melihat sisi positifnya. "Menangkap dinamisme urban."
+
+Mengumpulkan kutipan pribadi pun tak kalah menantang. Privasi di Distrik 7G adalah konsep teoretis, seperti lubang hitam atau politisi jujur. Ketika Barnaby bertanya kepada seorang pemuda bernama Kevin apa kutipan favoritnya, percakapan itu segera berubah menjadi debat publik yang melibatkan setidaknya tujuh orang asing tentang interpretasi eksistensial dari lirik lagu pop tahun 90-an.
+
+"Kutipan saya adalah: 'Ruang adalah ilusi, keramaian adalah kenyataan'," kata seorang wanita bernama Esmeralda yang mengklaim tinggal di dalam poros lift barang yang sudah tidak berfungsi. Dia menawarkan ini sambil menyeruput sup dari termos, sikunya dengan nyaman bersandar di bahu Barnaby. "Ini sangat membebaskan ketika Anda menerimanya."
+
+Barnaby juga mewawancarai Tuan Grumbles, yang hobi utamanya adalah menghitung jumlah ubin yang retak di trotoar (proyek seumur hidup yang tampaknya takkan pernah selesai) dan seorang filsuf otodidak yang bersikeras bahwa kepadatan ekstrem ini adalah langkah logis berikutnya dalam evolusi kesadaran manusia. "Kita menjadi satu organisme besar, Barnaby!" serunya, hampir menjatuhkan Barnaby dari "slot berdirinya" yang disewa per jam. "Pikiran kita akan segera bergabung menjadi jaringan sinaptik kolektif raksasa! Atau kita hanya akan saling menginjak kaki lebih sering. Salah satunya."
+
+## Konspirasi Foto Tua dan Kesalahan Ketik Kolosal
+
+Di tengah kekacauan pengumpulan data, Barnaby tersandung pada sebuah anomali di arsip buku tahunan edisi 1972. Sebuah foto hitam putih buram menunjukkan jalan utama Distrik 7G. Ada mobil, beberapa pejalan kaki, bahkan – astaga! – sebidang trotoar kosong yang cukup luas untuk melakukan tarian cha-cha singkat. Distrik 7G yang lengang? Ini seperti menemukan bukti bahwa unicorn pernah beternak di pusat kota.
+
+Otak Barnaby, yang sudah sedikit tertekan oleh kekurangan oksigen kronis dan paparan konstan terhadap opini orang asing, langsung melompat ke kesimpulan yang paling dramatis: konspirasi! Jelas, seseorang atau sesuatu telah secara sistematis memadatkan distrik ini. Mungkin Tuan Magnus Sterling, pengembang properti yang senyumnya lebih licin dari belut yang diminyaki, yang membangun menara apartemen setinggi langit dengan unit-unit seukuran kotak sepatu. Atau mungkin Dewan Perencanaan Kota, sebuah entitas birokrasi yang terkenal karena rapat-rapatnya yang berlangsung berhari-hari hanya untuk memutuskan warna tempat sampah baru.
+
+Barnaby merasa seperti detektif dalam film noir murahan, hanya saja tanpa mantel parit (terlalu panas dan memakan tempat) atau femme fatale (terlalu sulit untuk diajak bicara tanpa didengarkan oleh lima belas orang lain). Investigasinya membawanya ke Kantor Catatan Sipil dan Kependudukan, sebuah bangunan yang interiornya menyerupai kaleng sarden raksasa yang diisi dengan formulir dan pegawai yang tampak lelah. Setelah berjam-jam mengantri (di mana ia tanpa sengaja mempelajari tiga resep rendang baru dan seluk-beluk masalah rumah tangga tetangga antriannya), ia berhasil mendapatkan akses ke dokumen perencanaan asli Distrik 7G.
+
+Dan di sanalah kebenaran terungkap, bukan dalam bentuk memo rahasia atau rencana jahat, tetapi dalam bentuk kesalahan ketik yang sangat sepele namun berdampak kolosal. Dokumen tahun 1968 menetapkan batas hunian maksimum untuk Distrik 7G. Seseorang, mungkin seorang juru ketik yang mengantuk atau terganggu oleh lalat yang berdengung, secara tidak sengaja menambahkan dua angka nol ekstra pada angka batas populasi. Hasilnya adalah target populasi yang secara matematis hanya mungkin tercapai jika setiap warga bersedia berbagi ruang hidup dengan setidaknya dua puluh orang lain dan seekor kambing gunung berukuran sedang.
+
+Alih-alih mengakui kesalahan konyol itu, birokrasi yang datang kemudian, dalam kebijaksanaannya yang tak terbatas, menafsirkannya bukan sebagai kesalahan, tetapi sebagai "target pertumbuhan populasi yang sangat ambisius dan berwawasan ke depan". Dan Buku Tahunan Komunitas, yang dimulai sebagai proyek iseng seorang fotografer lokal, secara bertahap menjadi alat tak resmi untuk menjaga agar "target" itu tercapai. Dengan memberikan pengakuan tahunan, rasa memiliki, dan bukti keberadaan yang nyata (meskipun terjepit), buku itu secara halus mendorong orang untuk tetap tinggal, untuk menanggung sesaknya demi sepotong kecil keabadian di halaman yang mengkilap.
+
+Barnaby menatap dokumen itu, lalu ke kerumunan orang yang berdesakan di sekelilingnya. Tidak ada konspirasi jahat. Tidak ada dalang tersembunyi. Hanya kesalahan ketik, inersia birokrasi, dan kebutuhan manusia yang aneh untuk merasa dilihat, bahkan ketika mereka secara fisik hampir tak terlihat. Seluruh teorinya runtuh seperti souffle yang pintunya dibanting. Dia bukan detektif pemberani yang mengungkap kejahatan, dia hanyalah seorang pria dengan kamera yang mendokumentasikan akibat dari kecerobohan tanda baca.
+
+## Epilog di Lautan Manusia
+
+Barnaby Botol menyelesaikan Buku Tahunan Komunitas Distrik 7G edisi tahun itu dengan pendekatan baru. Foto-foto individu yang mustahil digantikan oleh kolase panorama kerumunan yang semarak dan kacau. Setiap halaman adalah mosaik wajah, siku, tas belanja, dan potongan-potongan kehidupan yang tumpang tindih. Kutipan-kutipan warga dijalin bersama, menciptakan puisi kolektif yang absurd tentang kehidupan di ruang sempit.
+
+Di halaman terakhir, di bawah foto dokumen perencanaan asli yang diperbesar dengan kesalahan ketiknya yang monumental dilingkari merah, Barnaby menambahkan catatan kaki kecil: *"Mungkin inilah sebabnya kita semua begitu... akrab."*
+
+Buku tahunan itu menjadi sensasi. Orang-orang tidak membelinya karena sentimentalitas, tetapi karena humor gelapnya yang brutal dan jujur. Itu adalah cermin yang agak retak namun akurat dari realitas mereka.
+
+Barnaby tetap menjadi Perekam Kenangan Resmi. Pekerjaannya tidak berubah, tetapi perspektifnya sedikit bergeser. Dia masih berjuang untuk mendapatkan bidikan yang bagus, masih menavigasi lautan manusia, tetapi sekarang dengan kesadaran yang sedikit geli akan absurditas kosmik di balik itu semua.
+
+Saat dia mencoba mengambil foto selfie untuk halaman editor, sebuah siku menyenggol kameranya, sebuah tas belanja menghalangi separuh wajahnya, dan suara klakson mobil meraung di dekatnya. Barnaby hanya tersenyum, senyum lelah seseorang yang telah menerima bahwa dalam balet kehidupan Distrik 7G, Anda tidak selalu mendapatkan ruang untuk pose terbaik, tetapi Anda pasti mendapatkan banyak penari latar.
+
+---
+**Illustration:** "A ridiculously overcrowded city street scene in the style of a Where's Wally/Waldo picture, but focusing on a flustered photographer (Barnaby) trying to take a portrait of an old lady wearing a large knitted hat. Dozens of other people are crammed into the frame, photobombing unintentionally with elbows, shopping bags, and bizarre facial expressions. In the background, tiny apartments are visibly crammed into impossible spaces. The overall mood is chaotic, overwhelming, but darkly humorous."

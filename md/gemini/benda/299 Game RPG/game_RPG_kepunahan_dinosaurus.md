@@ -1,0 +1,48 @@
+# Petualangan Prasejarah Paling Keliru
+
+## Mengenai Barry dan Obsesi Terbarunya
+
+Barry Budianto bukanlah tipe orang yang Anda ajak bicara tentang cuaca, kecuali jika cuaca tersebut adalah bagian dari *update patch* terbaru untuk game online favoritnya. Hidupnya, bisa dibilang, berputar di sekitar layar monitor dengan intensitas yang biasanya hanya ditemukan pada lubang hitam atau penggemar fanatik tim sepak bola yang selalu kalah. Obsesi terbarunya adalah "Primordia: Dino-Might", sebuah MMORPG yang menjanjikan pengalaman menjadi dinosaurus paling otentik yang pernah ada, lengkap dengan grafik ultra-realistis dan, menurut brosur digitalnya, "sistem pencernaan yang akurat secara ilmiah". Barry, tentu saja, langsung terpikat.
+
+Dia menghabiskan tiga jam hanya untuk memilih kelas karakternya. Bukan Tyrannosaurus Rex yang gagah perkasa atau Velociraptor yang gesit. Tidak. Barry, setelah analisis mendalam terhadap tabel statistik dan perdebatan sengit di forum game (yang sebagian besar terjadi antara dirinya sendiri dan dua akun *alt*-nya), memilih kelas yang paling tidak intuitif: Ankylosaurus Healer. Logikanya? "Semua orang akan jadi DPS atau Tank," gumamnya pada kucingnya yang tampak tidak peduli, "Tapi siapa yang akan menyembuhkan mereka saat ekor berduri Stegosaurus secara tidak sengaja mengenai pantat Triceratops? Aku! Itulah strategi jangka panjang!" Kucingnya hanya menguap, sebuah kritik pedas yang sayangnya tidak dipahami Barry.
+
+## Tutorial oleh Seekor Reptil Terbang yang Terlalu Bersemangat
+
+Memasuki dunia Primordia untuk pertama kalinya terasa seperti dilempar ke dalam blender yang diisi salad daun pakis raksasa dan kebingungan murni. Tutorialnya seharusnya diberikan oleh NPC Pterodactyl bernama Pterry (nama yang menunjukkan tingkat kreativitas developer yang... efisien). Masalahnya, Pterry terbang dengan kecepatan supersonik sambil mengoceh tentang mekanika dasar permainan, membuat instruksinya terdengar seperti "Kumpulkan sepuluh [suara angin kencang] untuk meningkatkan [kibasan sayap] sebelum [lenyap di balik gunung]". Barry hanya berhasil menangkap kata "bunga" dan "bahaya", yang sejujurnya bisa berlaku untuk hampir semua hal dalam hidup.
+
+Quest pertamanya, setelah berhasil menerjemahkan sisa-sisa instruksi Pterry melalui log quest yang ditulis dengan font Times New Roman ukuran 6 (keputusan desain yang aneh), adalah "Kumpulkan 10 Bunga Kembang Sepatu Prasejarah Pemicu Alergi". Deskripsi quest menambahkan: "Penting untuk ekosistem... mungkin. Atau mungkin hanya untuk membuatmu sibuk. Siapa tahu?" Barry, sebagai pemain RPG yang taat, tidak mempertanyakan logika ini. Dia mulai menjelajahi hutan digital yang lebat, sesekali berhenti untuk mengagumi tekstur kulit Ankylosaurus-nya yang (harus diakui) memang sangat realistis, sebelum melanjutkan pencarian bunga terkutuk itu.
+
+Dalam perjalanannya, dia bertemu pemain lain. Ada Brenda_The_Bruiser, seekor Stegosaurus Tank yang tampaknya memiliki kesabaran setipis lapisan ozon di atas pabrik aerosol, dan Rexy_McRawrFace, T-Rex yang menghabiskan sebagian besar waktunya mencoba memakan namanya sendiri di layar karakter. Komunikasi antar pemain agak terbatas, mengingat mereka semua adalah dinosaurus. Sebagian besar interaksi terdiri dari geraman, anggukan kepala yang ambigu, dan sesekali, sebuah emotikon ":)" yang muncul secara aneh di atas kepala dinosaurus, hasil dari *plugin chat* pihak ketiga yang meragukan.
+
+## Batu Aneh dan Gosip Kepunahan
+
+Saat sedang *grinding* (atau dalam kasus Barry, saat sedang mencoba menyembuhkan seekor Compsognathus NPC yang tampaknya tersedak biji palem), Barry menemukan sebuah item yang tidak biasa. Tergeletak di bawah semak belukar digital yang tampak mencurigakan, adalah sebuah "Batu Mengkilap yang Agak Lembab". Deskripsinya hanya berbunyi: "Benda ini ada di sini. Mungkin ada gunanya. Mungkin juga tidak. Semoga berhasil." Barry, dengan insting kolektornya, segera menyimpannya di inventaris, di antara tumpukan bunga pemicu alergi dan beberapa potong kulit dinosaurus yang tidak sengaja dia kumpulkan. Ini adalah jenis item yang biasanya dilupakan pemain, hanya untuk dijual ke vendor NPC seharga tiga koin tembaga virtual. Tapi entah kenapa, batu ini terasa... signifikan. Atau mungkin hanya lembab. Sulit dibedakan.
+
+Sementara itu, forum game dipenuhi dengan spekulasi tentang *event* besar yang akan datang: "Kiamat Kadal" atau "The Great Dirt Nap", tergantung siapa yang Anda tanya. Developer, sebuah perusahaan bernama "Palaeo-Logic Interactive" yang dijalankan oleh seorang pria eksentrik bernama Dr. Reginald Piffle (yang fotonya di situs web perusahaan tampak seperti dia baru saja dikejutkan oleh roti panggang), hanya memberikan petunjuk samar tentang "peristiwa yang akan mengubah permainan selamanya". Teori paling populer, tentu saja, adalah asteroid raksasa. Itu dramatis, klise, dan mudah diprogram. Beberapa teori lain yang lebih liar termasuk: serangan jamur parasit alien, kebosanan kolektif para dinosaurus, atau pajak properti prasejarah yang terlalu tinggi.
+
+Quest utama Barry sekarang adalah "Cegah Peristiwa Kepunahan yang (Kemungkinan Besar) Tak Terhindarkan (Level 65+ Sangat Direkomendasikan, Tapi Cobalah Saja Kalau Berani)". Masalahnya, tidak ada yang tahu *bagaimana* cara mencegahnya, atau bahkan *apa* yang harus dicegah. Para pemain berlarian panik, mencoba menyelesaikan quest sampingan sebanyak mungkin sebelum server di-reset oleh batu angkasa imajiner.
+
+## Kesalahan Fatal Seekor Penyembuh Berduri
+
+Momen krusial itu tiba bukan dengan ledakan kosmik, melainkan dengan suara "Hatchiii!" yang sangat keras dan bergema. Barry, dalam upaya heroiknya untuk menyelamatkan Compsognathus yang masih tersedak (rupanya biji itu benar-benar menyangkut), secara tidak sengaja mengaktifkan Batu Mengkilap yang Agak Lembab alih-alih mantra penyembuhan standarnya ("Sentuhan Lembut Buntut Berduri Level 3").
+
+Efeknya instan dan katastropik. Alih-alih menyembuhkan si Compy kecil, batu itu melepaskan gelombang energi aneh ke seluruh server. Di sudut layar setiap pemain, muncul ikon *debuff* baru: tengkorak dengan bunga aster di rongga matanya, bertuliskan "Alergi Serbuk Sari Eksistensial Tingkat Akut".
+
+Apa artinya itu? Artinya, setiap dinosaurus di Primordia, baik pemain maupun NPC, mulai bersin. Bukan bersin biasa yang lucu. Ini adalah bersin seismik yang mengguncang layar, membuat pohon-pohon virtual bergoyang, dan menyebabkan *lag* server yang begitu parah sehingga terasa seperti waktu itu sendiri sedang mengalami cegukan. "The Great Lag" yang dirumorkan ternyata bukanlah *event* yang direncanakan, melainkan efek samping tak terduga dari alergi massal prasejarah.
+
+Pengumuman panik dari Dr. Piffle muncul di layar, penuh dengan typo dan penggunaan tanda seru yang berlebihan: "PERHATIAN SEMUA PEMAIN!!! ADA SEDIKIT MASALAH TEKNIS (BERSIN)!! JANGAN PANIK!!! KAMI SEDANG MEMPERBAIKINYA DENGAN PATCH BARU!! (SEMOGA)!!!"
+
+Patch darurat pun dirilis. Sayangnya, alih-alih memperbaiki masalah, patch tersebut tampaknya secara tidak sengaja mengubah serbuk sari penyebab alergi menjadi varian yang lebih mematikan dan, entah bagaimana, psikoaktif. Dinosaurus tidak hanya bersin lebih keras, tetapi mereka juga mulai melihat halusinasi geometris berwarna pastel.
+
+## Akhir dari Era Bersin
+
+Kepunahan massal itu tidak datang dari langit, tapi dari hidung. Dalam beberapa jam, server Primordia menjadi sunyi. Para dinosaurus, setelah bersin dengan kekuatan yang cukup untuk meluncurkan diri mereka ke orbit rendah (secara kiasan, tentu saja, meskipun *lag*-nya memang separah itu), satu per satu menghilang dari dunia game. Bukan karena kematian heroik melawan asteroid, tapi karena koneksi mereka terputus akibat server yang menyerah pada tekanan bersin kolektif. Mereka *poof* begitu saja, meninggalkan dunia prasejarah yang kosong dan penuh serbuk sari digital.
+
+Kecuali satu.
+
+Barry, sang Ankylosaurus Healer, entah bagaimana masih online. Rupanya, kelas Healer yang dia pilih dengan susah payah memiliki *resistance* pasif terhadap "Debuff Berbasis Udara dan Serbuk Bunga", sebuah detail kecil di deskripsi kelas yang dia (dan semua orang) abaikan karena dianggap tidak relevan. Dia berdiri sendirian di tengah hutan yang sunyi, hanya ditemani suara angin digital dan notifikasi *achievement* yang baru saja muncul: "Penyintas Tunggal Apokalips Bersin: Anda berhasil tidak bersin sampai punah. Selamat? Mungkin."
+
+Dr. Piffle mengumumkan penutupan permanen server Primordia beberapa hari kemudian, dengan alasan "ketidakstabilan ekosistem serbuk sari yang tidak terduga". Barry kembali ke kehidupan nyata, sedikit bingung dan mungkin sedikit trauma oleh pengalaman bersin virtualnya. Dia memutuskan untuk rehat sejenak dari MMORPG dan mungkin mencoba game simulasi berkebun. Setidaknya di sana, serbuk sari cenderung tidak menyebabkan kiamat. Tapi dia masih menyimpan tangkapan layar Batu Mengkilap yang Agak Lembab itu, sebagai pengingat aneh akan hari ketika dia, seekor Ankylosaurus penyembuh, secara tidak sengaja menyebabkan kepunahan dinosaurus melalui alergi.
+
+---
+**Illustration:** "A slightly overweight Ankylosaurus wearing reading glasses and a healer's cross symbol painted on its back, standing alone in a hyper-realistic prehistoric jungle. Around it, faint ghostly outlines of other dinosaurs are sneezing violently, pixelating and disappearing into thin air. A small, slightly damp-looking glowing rock sits innocently at the Ankylosaurus's feet. The overall mood is absurdly calm amidst digital chaos."
