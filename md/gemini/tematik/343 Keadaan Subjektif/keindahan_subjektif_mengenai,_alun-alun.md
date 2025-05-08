@@ -1,0 +1,97 @@
+# Pergulatan Makna Persegi Panjang Berumput di Tengah Kota
+
+## Awal Mula Sebuah Lapangan Ambisius
+
+Kota Megalopolis Minor, sebuah aglomerasi urban yang namanya terdengar jauh lebih mengesankan daripada kenyataannya, memiliki sebuah jantung yang berdetak dengan irama birokrasi dan ambisi estetika yang seringkali bertabrakan. Jantung itu adalah Alun-Alun Pusat Keharmonisan Semu, sebuah nama yang dipilih oleh komite penamaan yang terdiri dari tiga pensiunan pustakawan dan seorang ahli feng shui paruh waktu, setelah perdebatan sengit selama enam bulan mengenai penggunaan koma dan kata sifat.
+
+Alun-alun itu sendiri adalah sebuah mahakarya kompromi desain. Di tengahnya berdiri kokoh sebuah air mancur yang, karena kesalahan instalasi pipa minor namun permanen, secara samar namun konsisten mengeluarkan aroma jeruk nipis dari airnya yang beriak, seolah-olah dewa lokal sedang mencoba membuat limun raksasa yang gagal total. Bangku-bangku taman yang tersebar di sekelilingnya adalah hasil desain ergonomis revolusioner dari Dr. Anatolius Kleptov, seorang chiropraktor yang lisensinya dicabut karena mencoba 'menyelaraskan' tulang punggung pasien dengan menggunakan palu karet dan antusiasme berlebih. Hasilnya, duduk di bangku tersebut lebih dari lima menit akan memberikan pengalaman postural yang unik, seringkali digambarkan sebagai "sensasi tulang belakang ingin melarikan diri dari tubuh".
+
+Sebagai pusat perhatian visual, selain air mancur beraroma sitrus, adalah patung perunggu monumental berjudul 'Pahlawan Tak Dikenal yang Mungkin Pernah Membeli Roti di Toko Kelontong Sudut Itu, Sekitar Tahun 1983'. Patung itu menggambarkan sosok ambigu yang tampak sedang ragu-ragu memilih antara roti tawar atau roti gandum, sebuah dilema abadi yang diabadikan dalam logam dingin. Pohon beringin yang diklaim keramat dan berusia ratusan tahun, pada kenyataannya, adalah spesimen muda yang baru ditanam minggu lalu setelah pohon asli tumbang diterpa angin sepoi-sepoi dan keluhan warga mengenai 'akar yang terlalu agresif mengganggu fondasi warung pecel lele terdekat'. Pohon baru ini berdiri sedikit miring, seolah ikut merenungkan ketidakpastian eksistensi bersama patung pahlawan roti.
+
+Mengawasi semua ini, dari kantornya yang menghadap langsung ke alun-alun melalui jendela antipeluru (dipasang setelah insiden lemparan tomat busuk tahun lalu terkait kebijakan pajak tempat sampah), adalah Walikota Agripinus Puspawarna. Seorang pria dengan kumis yang dipangkas presisi geometris dan kecintaan membara pada formulir, peraturan, dan konsep abstrak yang ia sebut 'Keserasian Universal Versi Revisi 17B'. Baginya, Alun-Alun Pusat Keharmonisan Semu bukanlah sekadar ruang publik, melainkan manifestasi fisik dari keteraturan birokrasi yang ia puja.
+
+## Kompetisi yang (Lagi-Lagi) Hampir Terlaksana
+
+Dalam semangat mempromosikan apresiasi terhadap visi estetika terukurnya, Walikota Agripinus mengumumkan penyelenggaraan 'Kompetisi Apresiasi Estetika Alun-Alun Tahunan ke-3'. Perlu dicatat bahwa kompetisi pertama dibatalkan karena panitia kehabisan tinta printer untuk mencetak formulir pendaftaran, dan kompetisi kedua terhenti di tengah jalan karena perdebatan filosofis tak berujung mengenai apakah bayangan patung pahlawan roti di pukul tiga sore dapat dianggap sebagai 'elemen desain yang disengaja' atau 'kontaminasi visual temporal'.
+
+Kali ini, Walikota bertekad bulat. Pengumuman kompetisi, yang dicetak pada kertas berwarna beige pucat dengan margin standar 2,54 cm di semua sisi, ditempel di papan pengumuman kota yang dijaga oleh satpam bermata jeli untuk mencegah vandalisme artistik (seperti penambahan kumis spidol pada foto Walikota). Kompetisi ini, menurut pamflet resmi, bertujuan untuk "mengukur dan menguantifikasi indeks keindahan alun-alun melalui lensa apresiasi warga yang terstruktur dan terverifikasi". Hadiah utamanya adalah sebuah plakat akrilik dan voucher makan gratis di kantin balai kota (nilai maksimal Rp 50.000, tidak termasuk minuman).
+
+Namun, seperti biasa di Megalopolis Minor, konsep 'keindahan' ternyata sama licinnya dengan belut yang dilumuri oli mesin. Pengumuman kompetisi segera memicu gelombang interpretasi subjektif yang mengancam meruntuhkan fondasi 'Keserasian Universal Versi Revisi 17B' yang begitu rapuh.
+
+## Perspektif Sang Birokrat Agung
+
+Bagi Walikota Agripinus Puspawarna, keindahan alun-alun tidak terletak pada gemericik air mancur beraroma jeruk nipis (yang diam-diam ia anggap sebagai 'deviasi aromatik minor') atau pada patung pahlawan roti (yang ia setujui hanya karena proposalnya memiliki format margin yang benar). Keindahan sejati, dalam pandangannya yang terstruktur rapi, terpancar dari efisiensi administratif yang mengelolanya.
+
+"Lihatlah," katanya pada ajudannya yang tampak bosan, sambil menunjuk ke luar jendela. "Perhatikan bagaimana jalur pejalan kaki itu dirancang dengan sudut 90 derajat yang sempurna. Perhatikan penempatan strategis tempat sampah setiap 15,7 meter sesuai dengan Peraturan Daerah Nomor 11/2022 tentang Optimalisasi Pembuangan Limbah Publik Skala Mikro. Itulah keindahan! Keteraturan! Prediktabilitas!"
+
+Ajudannya, seorang pemuda bernama Dodo yang bercita-cita menjadi pemain ukulele profesional tapi terjebak dalam dunia memo dan rapat, hanya mengangguk sopan. "Sangat geometris, Pak Walikota," gumamnya.
+
+Walikota melanjutkan monolognya, matanya berbinar seperti baru saja menandatangani anggaran baru. "Dan puncaknya! Mahakarya subtil dari perencanaan kota yang tercerahkan!" Ia menunjuk ke satu titik spesifik di tengah hamparan paving block abu-abu monoton. "Ubin magenta itu! Satu-satunya! Sebuah deklarasi berani tentang individualitas dalam keseragaman! Simbol stabilitas di tengah arus perubahan! Itu adalah jangkar visual kita!"
+
+Ubin berwarna magenta terang itu memang mencolok. Terletak agak janggal di dekat salah satu jalur utama, warnanya tampak seperti kesalahan cetak pabrik atau lelucon mahasiswa iseng. Tapi bagi Walikota Agripinus, itu adalah Parthenon pribadinya, bukti nyata bahwa desain yang dipikirkan matang (atau setidaknya, desain yang sesuai dengan formulir pengadaan barang) bisa mencapai keagungan. Ia sangat khawatir kompetisi ini akan dipenuhi oleh 'interpretasi liar' yang tidak menghargai 'presisi matematis' dari ubin magentanya. "Formulir penilaian harus jelas," perintahnya pada Dodo. "Bobot tertinggi untuk Kepatuhan Terhadap Tata Ruang yang Ada. Poin minus untuk 'ide-ide aneh'."
+
+## Sang Seniman dan Sendok Garpu Metaforisnya
+
+Berita kompetisi sampai ke telinga Zargoth Kliwonesia, seorang seniman avant-garde yang baru saja pindah ke Megalopolis Minor dari sebuah komune seni di pedalaman yang bubar setelah perdebatan sengit tentang penggunaan warna nila dalam lukisan mural bertema 'Kegelisahan Ubi Jalar'. Zargoth, dengan rambut gimbal yang diikat simpul rumit dan kacamata berlensa tebal sebelah, melihat Alun-Alun Pusat Keharmonisan Semu bukan sebagai ruang publik, tapi sebagai "manifestasi tragis dari kekosongan jiwa urban yang terkomodifikasi".
+
+"Keindahan?" dengusnya saat membaca pamflet beige pucat itu di sebuah kedai kopi yang terlalu mahal. "Mereka bicara keindahan seolah itu bisa diukur dengan jangka sorong birokrasi! Keindahan sejati itu menusuk! Mengganggu! Seperti garpu yang tak sengaja tertelan saat makan malam keluarga yang canggung!"
+
+Terinspirasi oleh metaforanya sendiri, Zargoth segera menyusun proposal tandingan. Bukan untuk mengikuti kompetisi, tapi untuk 'mengintervensi ruang publik dengan kejujuran radikal'. Proyeknya berjudul: "777 Sendok Garpu Bekas Merefleksikan Tatapan Kosong Kapibara Eksistensial". Rencananya adalah mengumpulkan 777 sendok garpu bekas dari restoran dan rumah tangga di seluruh kota, mengelasnya menjadi patung seekor kapibara raksasa yang sedang merenung, dan menempatkannya secara ilegal di tengah alun-alun, tepat di sebelah patung pahlawan roti.
+
+"Ini akan menjadi dialog visual," jelasnya pada seorang barista yang tampak bingung. "Antara keraguan konsumerisme (pahlawan roti) dan kontemplasi pasca-konsumsi (kapibara sendok garpu). Keindahan terletak pada ketidaknyamanan yang dihasilkannya!"
+
+Tentu saja, proposal lisan Zargoth (karena ia menolak menggunakan formulir apapun) ditolak mentah-mentah oleh petugas perizinan kota, yang mengatakan bahwa instalasi tersebut "tidak memiliki sertifikat kelayakan struktural, melanggar peraturan kebersihan publik, dan berpotensi menyebabkan cedera tetanus pada warga yang penasaran". Tak gentar, Zargoth memutuskan untuk melakukan protes diam. Ia akan duduk di tengah alun-alun setiap hari dari jam 9 pagi sampai 5 sore, hanya dengan memegang satu sendok garpu bekas yang mengkilap, menatap kosong ke arah air mancur beraroma jeruk nipis. Baginya, itulah bentuk keindahan yang paling murni: perlawanan pasif terhadap estetika yang dipaksakan.
+
+## Fauna Imajiner dan Rumput Presisi Militer
+
+Di sudut lain alun-alun, di bawah pohon beringin yang sedikit miring, Pangeran Sastrodimedjo (gelar yang ia anugerahkan sendiri setelah membaca buku sejarah Jawa yang salah cetak) sedang sibuk dengan teropongnya. Baginya, keindahan Alun-Alun Pusat Keharmonisan Semu tidak terletak pada ubin magenta Walikota atau potensi protes artistik Zargoth. Keindahan sejati, menurut keyakinannya yang teguh, tersembunyi dalam potensi ekologisnya – spesifiknya, sebagai kemungkinan habitat terakhir dari Burung Pipit Berkepala Kotak ( Passer cubocephalus minoris ), spesies yang hanya muncul dalam catatan seorang naturalis eksentrik abad ke-19 yang juga mengklaim telah melihat tupai terbang bertenaga uap.
+
+"Lihat getaran daun itu!" bisiknya pada seekor kucing liar yang tidak peduli. "Pola pergerakan angin di sekitar cabang ketiga dari bawah! Ini adalah tanda-tanda klasik kehadiran Passer cubocephalus!" Kompetisi estetika? Omong kosong, pikirnya. Yang penting adalah apakah desain alun-alun ini cukup 'ramah kotak' untuk menarik perhatian burung legendaris itu. Dia berencana mengajukan proposal untuk mengganti semua lampu taman dengan lampu berbentuk kubus dan menanam semak-semak yang dipangkas persegi.
+
+Sementara Pangeran Sastrodimedjo sibuk dengan ornitologi imajinernya, Nyonya Primadona van der Klomp, seorang pensiunan guru tata krama dengan suara melengking dan tatapan tajam, sedang melakukan inspeksi independen di hamparan rumput alun-alun. Berbekal penggaris logam sepanjang 30 cm dan kaca pembesar, ia mengukur tinggi setiap helai rumput dengan ketelitian seorang ahli forensik.
+
+"Tidak bisa diterima!" serunya pada siapa saja yang mau mendengarkan (yang biasanya hanya tupai yang kebetulan lewat). "Ada variasi ketinggian hingga 0,3 milimeter! Ini anarki hortikultura! Keindahan sejati terletak pada keseragaman absolut! Rumput ini harus dipotong dengan presisi militer!"
+
+Bagi Nyonya Primadona, keindahan adalah nostalgia akan 'masa lalu yang lebih baik', sebuah era rekaan di mana rumput alun-alun selalu setinggi tepat 5 sentimeter, bunga mawar berwarna merah putih patriotik (bukan warna-warni 'liberal' seperti sekarang), dan air mancur mengeluarkan air biasa, bukan 'minuman bersoda murahan yang merusak email gigi palsu'. Ia melihat kompetisi ini sebagai kesempatan emas untuk menyuarakan tuntutannya: pemecatan kepala tukang kebun, pengadaan mesin pemotong rumput berpemandu laser, dan larangan permanen terhadap patung-patung 'absurd' dan 'tidak mendidik'. Ia bahkan membentuk 'Gerakan Rumput Rata Megalopolis Minor' (GRRMM), yang anggotanya saat ini hanya dirinya sendiri dan mungkin seekor merpati yang sering hinggap di dekatnya.
+
+## Pertemuan Para Apresiator dan Gejolak Bawah Tanah
+
+Rapat persiapan kompetisi di balai kota berubah menjadi medan pertempuran definisi. Walikota Agripinus bersikeras pada formulir penilaian berbasis poin kuantitatif. Zargoth Kliwonesia (yang berhasil menyelinap masuk dengan menyamar sebagai petugas katering) meneriakkan slogan-slogan tentang 'dekonstruksi makna' dan 'tirani simetri'. Pangeran Sastrodimedjo mempresentasikan slide buram yang diklaimnya sebagai 'bukti bayangan' Pipit Berkepala Kotak. Nyonya Primadona membacakan manifesto setebal 12 halaman tentang standar pemotongan rumput internasional.
+
+Rapat berakhir tanpa kesimpulan, hanya menyisakan tumpukan kertas beige pucat yang berserakan dan aroma samar kekecewaan birokratis. Di luar, di alun-alun, ketegangan mulai terasa. Protes diam Zargoth menarik perhatian beberapa turis yang mengira dia adalah bagian dari pertunjukan jalanan. Klaim Pangeran Sastrodimedjo tentang penampakan bayangan burung memicu panggilan ke Dinas Pengendalian Hama, yang mengirim dua petugas kikuk bersenjatakan jaring kupu-kupu raksasa, menyebabkan kepanikan kecil di antara para pengunjung yang sedang bersantai. Gerakan Rumput Rata Nyonya Primadona melakukan aksi simbolis dengan mencoba meratakan sepetak rumput menggunakan setrika baju (yang dicolokkan ke stopkontak publik terdekat, menyebabkan korsleting singkat).
+
+Walikota Agripinus, semakin tertekan oleh 'kekacauan interpretatif' ini, menghabiskan waktunya mondar-mandir di kantornya, sesekali menatap penuh harap pada ubin magenta kesayangannya, seolah mencari penegasan kosmik atas visinya.
+
+Di tengah semua hiruk-pikuk ini, ada satu orang yang tetap tenang: Pak Jumadi, petugas kebersihan veteran alun-alun. Dengan sapu lidi setianya dan tatapan lelah namun penuh kearifan jalanan, ia menyaksikan semua drama itu terungkap. Baginya, keindahan alun-alun adalah sesuatu yang jauh lebih sederhana: kondisi bersih dan kosong pada pukul 5 pagi, tepat sebelum keramaian dimulai dan sebelum Walikota melakukan inspeksi mendadaknya. Dia tahu setiap sudut dan celah alun-alun, termasuk rahasia-rahasia kecil yang tersembunyi di baliknya – seperti siapa yang sering meninggalkan puntung rokok di pot bunga azalea, atau jalur tikus got mana yang paling aktif setelah hujan.
+
+## Insiden Lumpur Petis dan Terungkapnya Misteri Magenta
+
+Dan kemudian, terjadilah. Pada suatu Selasa pagi yang cerah, tepat ketika Walikota Agripinus hendak memulai pidato pembukaan (yang tertunda) untuk kompetisi, air mancur di tengah alun-alun tidak lagi menyemburkan air beraroma jeruk nipis. Sebaliknya, ia memuntahkan semburan lumpur coklat kental yang berbau menyengat seperti petis udang yang sudah melewati tanggal kedaluwarsa.
+
+Kekacauan meletus. Pengunjung berlarian sambil menutup hidung. Nyonya Primadona menjerit ngeri, mengklaim air mancur itu telah 'dirasuki oleh roh jahat lumpur'. Pangeran Sastrodimedjo berspekulasi bahwa ini adalah 'fenomena geologis langka' yang mungkin berhubungan dengan pola bersarang Pipit Berkepala Kotak (yang diduga suka menggali). Zargoth Kliwonesia berdiri terpaku, matanya berbinar, seolah baru saja menyaksikan wahyu artistik.
+
+Walikota Agripinus pucat pasi. Ini adalah bencana estetika dan PR. Investigasi darurat segera diluncurkan. Teori konspirasi beterbangan lebih cepat dari lalat di sekitar lumpur petis. Apakah ini sabotase dari Zargoth sebagai bentuk protes artistik radikal? Apakah Pangeran Sastrodimedjo secara tidak sengaja merusak pipa saat mencari sarang bawah tanah? Atau jangan-jangan Nyonya Primadona, dalam kemarahannya terhadap air mancur soda, telah melakukan sesuatu yang nekat?
+
+Di tengah saling tuduh dan kepanikan, Pak Jumadi, yang sedang menyapu daun kering di dekatnya, menghela napas panjang. Dengan langkah santai yang seolah tak terpengaruh oleh bau petis yang menusuk, ia berjalan menuju ubin magenta yang selama ini menjadi kebanggaan Walikota. Tanpa banyak bicara, ia menyelipkan ujung sapunya di celah ubin itu dan mengangkatnya dengan mudah.
+
+Terungkaplah apa yang ada di bawahnya: bukan fondasi stabilitas kosmik, melainkan sebuah katup kontrol darurat utama untuk sistem perpipaan air mancur. Di sekitar katup itu, tampak sebuah sarang improvisasi yang terbuat dari sobekan kertas beige pucat (kemungkinan besar formulir-formulir Walikota yang dibuang) dan beberapa helai rumput liar. Seekor tikus got sebesar anak kucing gemuk mendongak kaget dari dalam sarang, sebelum akhirnya ngacir ke dalam lubang pipa yang gelap. Rupanya, aktivitas pengerat berukuran jumbo inilah yang secara tidak sengaja menyenggol katup, mengubah aliran air dan mengaduk endapan lumpur berbau petis dari dasar pipa-pipa tua yang jarang dibersihkan.
+
+## Epilog Beraroma Ambiguitas
+
+Keheningan canggung menyelimuti alun-alun, hanya dipecahkan oleh suara gemericik sisa lumpur yang menetes dari air mancur. Walikota Agripinus menatap lubang menganga di tempat ubin magentanya dulu berada, wajahnya campuran antara shock, pengkhianatan, dan kemungkinan pencerahan birokratis yang menyakitkan. Simbol stabilitasnya ternyata hanyalah penutup katup tikus.
+
+Kompetisi Apresiasi Estetika Alun-Alun Tahunan ke-3 secara resmi dibatalkan (lagi), kali ini dengan alasan resmi "kontaminasi estetika tak terduga oleh intervensi fauna subterania yang tidak terdaftar".
+
+Namun, insiden ini membawa dampak tak terduga bagi para protagonis kita. Zargoth Kliwonesia mendeklarasikan semburan lumpur petis sebagai "puncak karya seni organik, sebuah metafora cair nan bau tentang pencernaan budaya yang tersumbat". Ia menulis esai panjang tentang hal itu yang secara mengejutkan diterbitkan di jurnal seni independen obskur, memberinya ketenaran sesaat di kalangan yang menghargai seni yang benar-benar, benar-benar aneh.
+
+Pangeran Sastrodimedjo, bukannya kecewa, malah semakin bersemangat. Ia mengklaim tikus got raksasa itu adalah 'spesies mamalia pendamping ekologis' yang esensial bagi kelangsungan hidup Pipit Berkepala Kotak, menambahkan lapisan baru pada teorinya yang sudah rumit. Ia kini mulai mencari jejak kaki tikus dengan kaca pembesar.
+
+Nyonya Primadona van der Klomp, setelah pulih dari kengeriannya, segera mengalihkan fokusnya. Ia menyalahkan kualitas semen yang buruk di sekitar ubin magenta dan menuntut audit penuh terhadap semua proyek konstruksi alun-alun sejak tahun 1978, mengancam akan membawa penggarisnya ke rapat dewan kota berikutnya.
+
+Dan Pak Jumadi? Ia menerima bonus kecil dari kantor Walikota karena 'kecepatan tanggapnya dalam mengidentifikasi sumber masalah'. Tak seorang pun bertanya mengapa ia tahu persis di mana katup itu berada atau mengapa ubin itu begitu mudah diangkat. Pak Jumadi hanya tersenyum tipis, memasukkan bonusnya ke saku, dan kembali menyapu. Beberapa rahasia, seperti halnya beberapa definisi keindahan, lebih baik dibiarkan terkubur di bawah lapisan paving block dan ketidakpedulian birokratis.
+
+Alun-Alun Pusat Keharmonisan Semu, kini dengan aroma petis samar yang menolak hilang dan sebuah lubang menganga di tempat ubin magenta pernah berada, terus ada. Keindahannya, lebih dari sebelumnya, kini benar-benar subjektif, berlapis-lapis, dan mungkin sedikit berbau amis. Apakah tikus itu benar-benar hanya tikus? Atau ada kekuatan lain yang bermain di bawah permukaan kota Megalopolis Minor? Pertanyaan itu menggantung di udara, sehangat aroma petis di siang hari yang terik.
+
+---
+
+**Illustration:** "An absurd, chaotic scene in a town square. A fountain is spewing thick brown mud smelling faintly of shrimp paste. A panicked mayor in a suit points accusingly at a missing magenta tile on the ground, revealing a valve underneath where a large rat is nesting in bureaucratic forms. An avant-garde artist with dreadlocks looks enlightened. An old lady measures the mud puddle with a ruler. A self-proclaimed prince peers into the hole with binoculars. A weary janitor leans calmly on his broom amidst the chaos. Douglas Adams-esque humor style, detailed, slightly fish-eye perspective."

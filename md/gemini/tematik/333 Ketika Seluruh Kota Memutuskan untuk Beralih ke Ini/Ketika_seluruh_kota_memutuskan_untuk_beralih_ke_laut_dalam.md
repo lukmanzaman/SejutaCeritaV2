@@ -1,0 +1,93 @@
+# Formulir Relokasi Ke Wilayah Basah
+
+Keputusan itu datang bukan seperti badai tropis yang mengamuk atau gempa bumi yang menggeser lempeng tektonik dengan amarah geologis, melainkan lebih mirip memo antar-departemen yang salah alamat, terselip di antara laporan pengadaan staples dan proposal pembangunan taman bermain berbentuk brokoli raksasa. Kota Kerontang Jaya, sebuah permukiman yang ironisnya terkenal karena musim kemaraunya yang panjang dan debu yang beterbangan seperti konfeti permanen, secara resmi memutuskan untuk memindahkan seluruh eksistensinya ke dasar Palung Mariana. Atau setidaknya, ke bagian yang cukup dalam untuk membuat ikan anglerfish merasa sedikit sesak napas.
+
+Argo Purnomo, pegawai tingkat staf pelaksana di Dinas Perpindahan Massa Tak Terencana (DPMTT) – sebuah nama departemen yang semakin hari semakin terasa akurat secara menyakitkan – adalah salah satu orang pertama yang mengetahui rencana monumental ini. Bukan melalui pengumuman resmi atau rapat strategis tingkat tinggi, melainkan karena tumpukan formulir setebal kamus Oxford mendarat di mejanya dengan bunyi 'bruk' yang menyiratkan beban administratif luar biasa. Judul formulirnya: "Formulir FR-KW-BD-001: Aplikasi Relokasi Permanen Warga dan Infrastruktur ke Zona Bertekanan Tinggi (Wilayah Basah)".
+
+"Wilayah Basah?" Argo bergumam pada penjepit kertas berbentuk tapir perak di tangannya. Itu bukan sekadar penjepit kertas biasa; itu adalah warisan dari kakek buyutnya yang konon pernah bekerja sebagai kolektor lumut profesional di Antartika. Penjepit itu terasa dingin dan solid, kontras dengan kekacauan panas yang mulai membara di kepalanya. "Sejak kapan kita punya 'Wilayah Basah' yang butuh formulir sebanyak ini?"
+
+## Memo yang Menenggelamkan Segalanya
+
+Penyebab resmi perpindahan massal ini, seperti yang kemudian dijelaskan dengan antusiasme membingungkan oleh Pak Lurah Wibowo dalam pidato publiknya yang disiarkan di saluran TV lokal (yang sinyalnya sering terganggu oleh kawanan burung gereja yang bersarang di antena pemancar), adalah hasil dari "Survei Kepuasan Warga Ultra-Modern". Survei tersebut, yang dirancang oleh konsultan manajemen dari firma "Solusi Sinergis Abadi" (yang kantornya ternyata berada di atas toko laundry koin), berisi pertanyaan-pertanyaan ambigu seperti "Apakah Anda mendambakan kedalaman lebih dalam hidup Anda?" dan "Seberapa terbenam Anda dalam komunitas lokal?".
+
+Rupanya, mayoritas warga Kerontang Jaya, yang mungkin saat itu sedang jenuh dengan debu atau baru saja menonton film dokumenter tentang paus bungkuk, menjawab pertanyaan-pertanyaan tersebut dengan tingkat antusiasme yang tidak terduga. Algoritma canggih milik firma konsultan – yang dicurigai Argo sebenarnya hanyalah seorang karyawan magang yang terlalu banyak minum kopi instan – menafsirkan jawaban ini secara harfiah. Kesimpulannya: Warga Kerontang Jaya secara kolektif menginginkan pengalaman hidup yang lebih dalam dan terbenam. Solusi logis berikutnya? Pindah ke dasar laut.
+
+"Ini adalah lompatan kuantum bagi peradaban Kerontang Jaya!" seru Pak Lurah Wibowo dari podium darurat yang dibangun di alun-alun kota, tepat di sebelah patung pendiri kota yang sedang memegang sekop dengan ekspresi agak putus asa. "Kita akan menjadi pionir, kota bawah air pertama di dunia! Bayangkan, tidak perlu lagi menyiram tanaman! Tidak perlu lagi khawatir kebakaran! Hanya kedamaian biru yang menenangkan dan… biota laut yang menarik!"
+
+Di kerumunan, Bu Parmi, Ketua RT 03 RW 07 Kelurahan Mekar Jaya (salah satu kelurahan di Kerontang Jaya), mengangguk-angguk penuh semangat. Beliau sudah melihat peluang bisnis. "Betul, Pak Lurah! Saya sudah siapkan paket wisata 'Snorkeling di Pekarangan Tetangga' dan 'Kursus Kilat Bahasa Isyarat Gurita'! Dijamin lancar dalam tiga hari, atau uang kembali dipotong biaya administrasi gelembung!" pekiknya, mengabaikan fakta bahwa gurita berkomunikasi melalui perubahan warna dan tekstur kulit, bukan isyarat tangan akuatik. Kesaksiannya tentang bagaimana keputusan ini diambil dalam sebuah 'rapat dewan rahasia di bawah sinar bulan purnama' juga terdengar semakin fantastis setiap kali dia menceritakannya.
+
+Argo hanya bisa memijat pelipisnya. Formulir FR-KW-BD-001 memiliki kolom isian yang menanyakan hal-hal seperti "Preferensi Tingkat Tekanan Air (dalam Atmosfer)", "Alergi Terhadap Plankton (Sebutkan Jenis)", dan "Jumlah Tentakel yang Diinginkan untuk Adaptor Colokan Listrik Universal Bawah Air". Ini akan menjadi hari yang panjang. Dan basah. Sangat basah.
+
+## Logistik Lumpur dan Lumut Anti-Karat
+
+Proses perpindahan itu sendiri adalah sebuah simfoni kekacauan birokrasi dan improvisasi panik. Dinas Pekerjaan Umum ditugaskan membangun Kubah Pelindung Raksasa di dasar laut yang telah ditentukan – sebuah lokasi yang dipilih berdasarkan peta harta karun bajak laut abad ke-17 yang ditemukan di belakang lemari arsip kantor pajak. Sementara itu, DPMTT, tempat Argo bekerja, kebanjiran pertanyaan-pertanyaan eksistensial dari warga.
+
+"Pak Argo, bagaimana nasib koleksi perangko saya? Apakah lemnya akan luntur di bawah air?" tanya seorang pensiunan guru dengan cemas.  
+"Pak Argo, kucing saya, si Belang, phobia air. Apakah ada program desensitisasi akuatik untuk hewan peliharaan?" rengek seorang wanita muda sambil memeluk kucing oranye gembul yang menatap Argo dengan pandangan penuh penghakiman.  
+"Pak Argo, apakah Wi-Fi di sana kencang? Saya harus streaming tutorial merajut terbaru dari Nenek Agnetta di Norwegia!" tuntut seorang remaja dengan rambut dicat biru neon.
+
+Argo, yang instruksi satu-satunya dari atasannya adalah "pastikan semua formulir terisi lengkap, terutama bagian preferensi warna ubur-ubur peliharaan," hanya bisa menawarkan jawaban-jawaban mengambang. "Semua sedang dalam proses kajian teknis, Bu/Pak/Dik. Kami bekerja sama dengan Profesor Zulkifli untuk memastikan transisi yang mulus."
+
+Profesor Zulkifli adalah harapan teknologi kota. Seorang ilmuwan brilian namun eksentrik yang laboratoriumnya dipenuhi tabung reaksi berisi air laut keruh, model kapal selam dari botol plastik, dan sebuah mesin aneh yang diklaimnya bisa menerjemahkan dengkuran ikan buntal menjadi puisi haiku. Saat ditemui Argo untuk membahas masalah adaptasi lingkungan bawah air, Profesor Zulkifli sedang asyik mengamati pola renang seekor cacing laut di dalam toples acar.
+
+"Tekanan? Oh, itu masalah sepele, Argo," kata Profesor Zulkifli, tanpa mengalihkan pandangannya dari si cacing. "Saya sedang mengembangkan gel bio-luminescent berbasis lendir siput laut yang bisa melapisi kulit manusia, memberikan ketahanan tekanan setara kapal selam riset kelas berat. Efek sampingnya paling hanya kulit sedikit kehijauan dan keinginan tak tertahankan untuk memakan alga. Bisa diatasi dengan suplemen vitamin D dosis tinggi."
+
+"Tapi, Prof... bagaimana dengan rumah? Perabotan? Sofa kulit Italia saya?" tanya Argo, teringat sofa warisan yang baru saja selesai dicicilnya.
+
+"Sofa? Hmm," Profesor Zulkifli akhirnya menoleh, matanya berbinar. "Bagaimana jika kita rekayasa genetik jamur tiram raksasa yang bisa tumbuh menjadi perabotan tahan air? Mereka bisa membersihkan diri sendiri dan bahkan menyediakan sumber protein alternatif! Tinggal bagaimana kita melatihnya agar tidak tumbuh terlalu besar dan memenuhi seluruh ruang tamu."
+
+Argo memutuskan untuk tidak bertanya lebih lanjut. Dia kembali ke mejanya, menatap tumpukan formulir FR-KW-BD-001 yang seolah bertambah tinggi setiap kali dia berkedip, dan mencengkeram penjepit kertas tapir peraknya erat-erat. Benda itu, entah kenapa, terasa seperti satu-satunya hal yang waras di tengah kegilaan ini.
+
+## Selamat Datang di Kerontang Jaya Submarina
+
+Beberapa bulan kemudian, setelah serangkaian insiden yang melibatkan derek raksasa yang tak sengaja menjatuhkan patung pendiri kota ke laut (membuatnya menjadi terumbu karang artifisial pertama mereka), protes dari komunitas pecinta bonsai yang menuntut kompartemen khusus bertekanan rendah untuk tanaman mereka, dan kepanikan singkat ketika pasokan tinta tahan air untuk formulir hampir habis, sebagian besar Kerontang Jaya berhasil dipindahkan ke dalam Kubah Pelindung Raksasa di dasar laut.
+
+Kubah itu sendiri merupakan keajaiban rekayasa yang membingungkan. Dirancang oleh tim Profesor Zulkifli (dengan masukan desain estetika dari Bu Parmi, yang bersikeras menambahkan ornamen berbentuk sirip hiu di puncaknya), kubah itu terbuat dari bahan transparan super kuat yang disebut "Poli-Karbonat Laut Dalam Fleksibel" (atau disingkat "Poli-Kadal Flex" oleh para pekerja konstruksi). Dari dalam, warga bisa melihat pemandangan dasar laut yang monoton namun sesekali diinterupsi oleh lewatnya makhluk-makhluk aneh berpendar atau kapal selam pengantar pizza yang sering tersesat.
+
+Kehidupan di Kerontang Jaya Submarina, begitu nama baru kota itu, penuh dengan penyesuaian. Udara didaur ulang melalui sistem kompleks yang melibatkan ganggang bio-rekayasa dan filter berteknologi tinggi yang mengeluarkan suara mendengung lembut secara konstan. Gravitasi terasa sedikit berbeda karena tekanan air, membuat lompatan kecil terasa lebih melayang, dan menjatuhkan kunci rumah (sekarang berbentuk kartu akses kedap air) menjadi momen panik karena benda itu bisa melayang entah ke mana.
+
+Bu Parmi dengan cepat mendirikan "Pusat Adaptasi Akuatik Komunitas", menawarkan kelas-kelas seperti "Memasak dengan Bahan Dasar Bioluminesensi", "Yoga Tekanan Tinggi", dan "Mengidentifikasi Ancaman Gurita Kolosal dari Jarak Aman". Popularitasnya meroket, meskipun beberapa instruksinya terbukti meragukan, seperti sarannya untuk menggunakan ubur-ubur sebagai topi mandi alami (yang menyebabkan beberapa kasus sengatan ringan dan gaya rambut yang sangat aneh). Dia terus meyakinkan semua orang bahwa keputusan pindah ini adalah visi jenius Pak Lurah, meskipun Pak Lurah sendiri lebih sering terlihat murung di kantornya, memandangi layar sonar yang menampilkan titik-titik tak berarti.
+
+Argo Purnomo kini bekerja di Departemen Manajemen Sedimen dan Lalu Lintas Amfibi (DMSLTA), sebuah evolusi dari DPMTT. Tugasnya termasuk mengatur jadwal pembersihan jendela kubah dari kotoran ikan paus dan menangani keluhan warga tentang suara sonar kapal selam riset yang mengganggu tidur siang mereka. Dia masih menyimpan penjepit kertas tapir peraknya, kini diletakkan di atas pemberat kertas berbentuk bintang laut.
+
+## Masalah di Surga Basah
+
+Namun, surga bawah air ini bukannya tanpa masalah. Sistem daur ulang udara mulai mengeluarkan bau aneh yang mengingatkan pada kaus kaki basah dan ambisi yang gagal. Profesor Zulkifli menyalahkan varian baru plankton yang resisten terhadap filter, sementara Bu Parmi menyalahkan warga yang diam-diam memelihara kepiting hermit ilegal di ventilasi udara. Pak Lurah hanya mengeluarkan memo yang menyarankan semua orang untuk "menghirup lebih dalam dan berpikir positif tentang aroma laut".
+
+Lalu, muncul masalah yang lebih besar. Kubah Poli-Kadal Flex, yang seharusnya tahan terhadap tekanan laut dalam dan serangan cumi-cumi raksasa yang penasaran, mulai menunjukkan retakan-retakan mikro. Awalnya kecil, nyaris tak terlihat, namun perlahan tapi pasti, air laut mulai merembes masuk di beberapa titik, menciptakan genangan-genangan kecil yang licin di koridor-koridor kota.
+
+Kepanikan mulai menyebar lebih cepat daripada spora jamur di lingkungan lembab. Profesor Zulkifli dan timnya bekerja siang malam, mencoba menambal retakan dengan campuran resin epoksi eksperimental dan lendir belut listrik (dengan hasil yang bisa ditebak: beberapa teknisi mengalami kejang ringan dan rambut mereka berdiri selama seminggu).
+
+Pak Lurah Wibowo mengadakan konferensi pers darurat. "Warga Kerontang Jaya Submarina yang saya cintai," katanya dengan suara bergetar, entah karena tekanan air atau tekanan situasi. "Memang benar, ada sedikit… eh… kelembaban struktural yang tidak terduga. Namun, saya ingin meyakinkan Anda semua bahwa situasi sepenuhnya terkendali. Profesor Zulkifli sedang mengembangkan solusi permanen yang melibatkan… melibatkan… nanobot pemakan garam dan doa bersama lintas spesies!"
+
+Warga tidak terlalu yakin. Fokus kemarahan dan ketakutan mulai tertuju pada Pak Lurah dan Profesor Zulkifli. Mereka dianggap sebagai biang keladi dari ide gila pindah ke laut dalam ini dan ketidakmampuan mereka mengatasi krisis yang muncul. Teori konspirasi bermunculan: Apakah ini semua rencana jahat perusahaan real estat permukaan untuk merebut kembali tanah Kerontang Jaya yang asli? Apakah Profesor Zulkifli sebenarnya agen rahasia dari bangsa duyung yang ingin menguasai dunia darat?
+
+Di tengah kekacauan itu, Argo Purnomo merasa ada sesuatu yang janggal. Dia teringat formulir FR-KW-BD-001 yang pertama kali dilihatnya. Ada bagian yang selalu membuatnya bingung: lampiran teknis setebal 50 halaman tentang spesifikasi material kubah, yang tampaknya ditulis dalam bahasa teknis yang sangat rumit dan penuh singkatan aneh. Saat itu, dia hanya melewatinya, berasumsi itu urusan para insinyur.
+
+Dengan firasat buruk, Argo memutuskan untuk menggali kembali arsip digital DPMTT (yang sekarang disimpan di server kedap air berpendingin air laut). Dia mencari memo asli yang memicu seluruh proses survei dan keputusan relokasi. Dia melewati ratusan memo tentang efisiensi penggunaan paperclip, jadwal piket kebersihan toilet, hingga proposal pembelian mesin fotokopi yang bisa membuat kopi.
+
+## Penjepit Kertas Penyelamat (atau Penyebab?)
+
+Setelah berjam-jam menatap layar monitor yang memantulkan cahaya biru redup dari ikan lentera yang lewat di luar jendela kantornya, Argo menemukannya. Sebuah memo singkat dari Departemen Perencanaan Jangka Sangat Panjang (DPJSP), tertanggal setahun sebelum ide relokasi muncul. Judulnya: "Studi Kelayakan Preliminer: Optimalisasi Penggunaan Lahan Vertikal dan Eksplorasi Zona Kedalaman".
+
+Isinya terdengar seperti jargon birokrasi biasa, penuh kata-kata seperti "sinergi", "paradigma baru", dan "pemberdayaan ruang". Namun, ada satu kalimat yang menarik perhatian Argo, terkubur di paragraf ketiga: "…dengan potensi penurunan permukaan tanah akibat ekstraksi air tanah berlebih di Kerontang Jaya, studi komparatif menyarankan eksplorasi opsi relokasi ke zona dengan tekanan hidrostatik positif sebagai solusi jangka panjang untuk stabilitas struktural fondasi kota, mungkin meniru konsep habitat bawah air yang sedang tren di kalangan komunitas ilmiah avant-garde…"
+
+Argo membaca ulang kalimat itu. Lalu dia teringat sesuatu. Saat itu, ada desas-desus tentang masalah penurunan tanah, tapi dengan cepat dibantah oleh pemerintah kota sebagai "isu minor yang dibesar-besarkan media". Fokus publik dengan cepat dialihkan ke peluncuran logo baru kota (yang menampilkan kaktus tersenyum memakai topi sombrero).
+
+Kemudian, Argo melihat lampiran memo itu. Sebuah file PDF berisi analisis teknis awal tentang kemungkinan membangun struktur bawah tanah atau bawah air. Dan di sana, di bagian material, tertulis: "Peringatan: Penggunaan Poli-Karbonat Laut Dalam Fleksibel (Poli-Kadal Flex) standar tidak direkomendasikan untuk kedalaman melebihi 500 meter tanpa lapisan penguat sekunder berbahan [Nama Logam Langka yang Sangat Spesifik dan Sulit Diucapkan] untuk menahan retakan mikro akibat fluktuasi tekanan termal."
+
+Nama logam langka itu… Argo merasa pernah melihatnya. Dia meraih penjepit kertas tapir peraknya. Kakek buyutnya, si kolektor lumut Antartika, juga seorang ahli metalurgi amatir. Dia pernah bercerita bahwa penjepit kertas ini bukan perak biasa, tapi terbuat dari paduan logam eksperimental yang ditemukannya saat ekspedisi, sangat tahan terhadap korosi dan tekanan ekstrem. Nama logam itu… cocok persis dengan yang tertulis di memo!
+
+Sebuah kesadaran dingin menyelimuti Argo, lebih dingin dari air laut di luar kubah. Perpindahan ini bukan karena survei yang salah tafsir atau keinginan kolektif untuk hidup lebih dalam. Itu adalah cara putus asa dan ditutup-tutupi untuk menghindari bencana penurunan tanah yang sebenarnya mengancam Kerontang Jaya di permukaan. Mereka memilih solusi paling drastis dan paling mahal, mungkin karena panik atau karena seseorang di DPJSP terlalu terobsesi dengan novel fiksi ilmiah bawah air. Dan mereka menggunakan material kubah yang salah, atau setidaknya, tidak cukup kuat tanpa penguat khusus!
+
+Fokus kemarahan pada Pak Lurah dan Profesor Zulkifli hanyalah pengalihan. Mereka mungkin tahu sebagian, tapi keputusan aslinya dibuat jauh lebih tinggi, dan detail krusial tentang material kubah sengaja diabaikan atau hilang dalam rantai birokrasi. Bu Parmi, dengan segala antusiasme dan rumornya, hanyalah pion yang tak sadar dalam permainan yang lebih besar dan lebih basah.
+
+Tiba-tiba, alarm berbunyi nyaring di seluruh kota bawah air. Lampu merah berkedip-kedip, menerangi wajah-wajah panik warga yang mulai berkumpul di alun-alun pusat. Sebuah retakan besar muncul di langit-langit kubah, tepat di atas patung pendiri kota versi terumbu karang. Air menyembur masuk dengan deras.
+
+Di tengah kekacauan, Argo menatap penjepit kertas tapir di tangannya. Benda kecil ini, warisan aneh dari kakek buyutnya, adalah kunci untuk memahami mengapa mereka ada di sini dan mengapa mereka dalam bahaya. Tapi apakah itu juga bisa menjadi bagian dari solusi? Dia teringat Profesor Zulkifli pernah mengeluh tentang kesulitan menemukan material yang tepat untuk menstabilkan reaktor fusi mini yang dia coba bangun untuk sumber energi cadangan kubah. Reaktor itu membutuhkan logam yang bisa menahan tekanan dan suhu ekstrem tanpa meleleh atau bereaksi…
+
+Argo melihat ke arah laboratorium Profesor Zulkifli yang lampunya masih menyala terang, lalu ke retakan yang semakin membesar di langit-langit kubah. Pilihan harus dibuat, dan formulir untuk itu sepertinya belum tersedia. Mungkin sudah saatnya berhenti mengisi formulir dan mulai menggunakan penjepit kertas untuk sesuatu yang lebih… struktural.
+
+---
+
+**Illustration:** "An absurdist underwater cityscape inside a giant, slightly cracked dome made of 'Poli-Kadal Flex'. Panicked citizens in slightly damp, mismatched scuba gear are running around. In the foreground, a flustered office worker named Argo Purnomo is holding up a small, antique tapir-shaped paperclip towards a sputtering, jury-rigged emergency control panel covered in barnacles and blinking lights, while a nearby eccentric scientist, Professor Zulkifli, wearing a lab coat over a wetsuit, excitedly points at the paperclip with one hand and holds a confused-looking jellyfish in the other. An overly enthusiastic woman, Bu Parmi, tries to sell 'anti-shark goggles' to a passing clownfish amidst the chaos. The background shows glimpses of bizarre deep-sea creatures peering curiously through the dome's transparent walls."

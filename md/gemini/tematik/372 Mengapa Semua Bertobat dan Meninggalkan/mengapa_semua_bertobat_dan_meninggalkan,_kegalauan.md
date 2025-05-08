@@ -1,0 +1,87 @@
+# Simfoni Kegalauan Pasca-Insyaf Serentak
+
+Kota Gerimis, sebuah entitas geografis yang namanya terdengar seperti ramalan cuaca yang pesimis, biasanya dikenal karena tiga hal: tingkat curah hujan yang konsisten membosankan, populasi pensiunan petugas pos yang mengejutkan banyaknya, dan sebuah patung perunggu di alun-alun kota yang menggambarkan seekor merpati sedang berpikir keras, mungkin tentang mengapa ia harus diabadikan dalam logam dingin alih-alih mencari remah roti. Kehidupan di sana mengalir seperti sirup mapel dingin—lambat, agak lengket, dan umumnya tidak mengarah ke mana-mana dengan tergesa-gesa.
+
+Namun, pada suatu Selasa pagi yang sama lembapnya seperti hari-hari lain, sesuatu yang luar biasa—dan terus terang saja, agak mengganggu—mulai terjadi. Dimulai dengan bisik-bisik, lalu menjadi gumaman, dan akhirnya meledak menjadi fenomena sosial skala penuh yang oleh Harian Pagi Gerimis (satu-satunya koran lokal, dicetak di atas kertas yang selalu terasa sedikit basah) dijuluki sebagai "Epidemi Insyaf Mendadak".
+
+## Awal Mula Keanehan Roti dan Kaus Kaki
+
+Kasus pertama yang terdokumentasi, meskipun saat itu belum ada yang mendokumentasikannya secara resmi kecuali seorang anak kecil yang menggambar kejadian itu dengan krayon ungu di trotoar, melibatkan Bambang "Si Kiri" Pangaribuan. Bambang adalah pria paruh baya dengan kumis yang tampaknya memiliki pendapatnya sendiri tentang arah angin. Selama tiga puluh tahun hidupnya yang tercatat (catatan kelahirannya agak kabur, melibatkan bidan yang juga seorang pesulap paruh waktu), Bambang memiliki satu ritual sakral: ia selalu memulai makan roti tawar dari sisi kiri. Bukan kanan, bukan tengah, apalagi remah-remahnya. Kiri. Itu adalah konstanta kosmik dalam hidupnya yang penuh variabel minor seperti lupa di mana menaruh kunci atau mengapa celana panjangnya selalu terasa sedikit kependekan di hari Rabu.
+
+Pagi itu, di Warung Kopi "Seduh Resah" langganannya, Bambang memesan roti bakar selai kacang seperti biasa. Roti datang, panas dan beraroma surgawi (atau setidaknya, beraroma kacang panggang). Bambang mengangkat pisau, siap memulai ritual pemotongan sisi kiri. Namun, tangannya berhenti di udara. Matanya terpaku pada roti itu seolah baru pertama kali melihat karbohidrat panggang. Keringat dingin mulai membasahi dahinya yang luas. Kumisnya bergetar.
+
+"Ada apa, Bang?" tanya Siti, pemilik warung yang gesit, sambil mengelap meja dengan kain yang mungkin pernah berwarna putih.
+
+Bambang menelan ludah dengan susah payah. "Saya... saya tidak bisa, Siti," bisiknya, suaranya serak oleh emosi yang tak terduga. "Memulai dari kiri... rasanya... salah. Sangat, sangat salah. Seperti mengkhianati... keseimbangan universal!"
+
+Siti mengerjap. "Keseimbangan universal? Bang, ini cuma roti bakar."
+
+Tapi bagi Bambang, itu bukan cuma roti bakar. Itu adalah simbol dari kehidupan lamanya yang penuh keberpihakan pada sisi kiri. Pagi itu, tanpa alasan jelas, ia merasa dorongan kuat untuk bertobat dari kebiasaan itu. Ia meninggalkan warung kopi tanpa menyentuh rotinya, berjalan sempoyongan di bawah gerimis abadi Kota Gerimis, dilanda kegalauan mendalam tentang bagaimana cara memulai makan roti selanjutnya. Dari kanan? Tengah? Atau mungkin... tidak makan roti sama sekali? Pikiran terakhir itu membuatnya bergidik ngeri.
+
+Fenomena aneh ini tidak berhenti pada Bambang dan rotinya. Dalam beberapa jam, laporan serupa mulai bermunculan. Ibu Ratna, seorang guru TK yang dikenal karena koleksi kaus kaki belangnya yang ceria (setiap hari pasangan yang berbeda, tidak pernah serasi), tiba-tiba muncul di sekolah dengan kaus kaki putih polos yang serasi. Wajahnya pucat pasi. Kepada kepala sekolah yang bingung, ia mengaku merasa "beban moral yang tak tertahankan" karena ketidaksimetrisan alas kakinya selama ini. Ia telah membakar seluruh koleksi kaus kaki belangnya dalam sebuah upacara kecil di halaman belakang rumahnya, hanya menyisakan abu dan aroma samar poliester hangus.
+
+Kemudian ada Joko Santoso, yang dikenal di kalangan terbatas (sangat terbatas, mungkin hanya tiga orang termasuk dirinya sendiri) sebagai "Joko Melon Pahit". Hobinya adalah mengumpulkan tutup botol soda merek "Gas Melon Pahit Merana", sebuah minuman yang rasanya persis seperti namanya dan anehnya tetap diproduksi. Joko memiliki ribuan tutup botol, disusun rapi berdasarkan tingkat kepahitan yang tertera dalam kode produksi mikroskopis. Pagi itu, ia terbangun dengan perasaan hampa. Koleksinya yang berharga tiba-tiba terasa seperti tumpukan logam tak berarti. Ia mengemasi semua tutup botol itu ke dalam karung goni dan meninggalkannya di depan panti asuhan lokal, dengan catatan singkat: "Semoga lebih berguna untuk kalian. Saya sudah insyaf." Anak-anak panti asuhan, tentu saja, tidak tahu harus berbuat apa dengan sekarung tutup botol soda rasa aneh.
+
+## Teori Profesor dan Kepanikan Massal
+
+Kota Gerimis panik, atau setidaknya, bingung dengan cara yang sangat khas Kota Gerimis—tidak terlalu heboh, lebih seperti gerutuan kolektif di bawah payung. Harian Pagi Gerimis menerbitkan tajuk utama: "GELOMBANG PERTOBATAN ANEH MELANDA! ROTI, KAUS KAKI, DAN TUTUP BOTOL DITINGGALKAN! APAKAH INI AKHIR ZAMAN (VERSI LOKAL)?"
+
+Di tengah kebingungan inilah muncul Profesor Algebriana Manikam. Profesor Manikam adalah akademisi semi-pensiunan dari Universitas Lokal Gerimis (ULG), sebuah institusi yang lebih terkenal karena tim debatnya yang selalu kalah dan kantinnya yang menyajikan "Nasi Goreng Kejutan"—kejutan karena kau tidak pernah tahu apa isinya. Profesor Manikam memiliki spesialisasi dalam bidang yang ia sebut sebagai "Psiko-Fisika Terapan Benda Sehari-hari".
+
+Entah bagaimana, seorang jurnalis muda yang terlalu bersemangat dari Harian Pagi Gerimis menemukan sebuah makalah obskur yang pernah ditulis Profesor Manikam untuk konferensi yang dihadiri tujuh orang (termasuk dirinya dan seorang petugas kebersihan yang tersesat). Judul makalah itu: "Dampak Asimetri Alas Kaki Terhadap Fluktuasi Moralitas Temporal: Studi Kasus Kaus Kaki Belang."
+
+Dalam makalah tersebut, yang lebih merupakan hasil dari terlalu banyak minum kopi dan tenggat waktu yang mepet daripada penelitian ilmiah rigor, Profesor Manikam berteori (dengan banyak grafik batang yang membingungkan dan persamaan yang melibatkan simbol pi yang digunakan secara tidak benar) bahwa memakai kaus kaki yang tidak serasi dapat menyebabkan "disonansi kuantum minor" dalam jiwa pemakainya, yang secara perlahan mengikis rasa etika dan tanggung jawab sosial.
+
+Jurnalis itu, yang mungkin tidak membaca lebih dari abstrak dan kesimpulan bombastisnya, mengutip makalah itu di luar konteks. Dalam sekejap, Profesor Manikam menjadi selebriti dadakan. Ia diwawancarai di radio lokal (yang sinyalnya sering hilang jika ada awan terlalu tebal), diundang ke pertemuan darurat dewan kota, dan bahkan diminta memberikan ceramah motivasi di klub pensiunan petugas pos.
+
+"Ya, memang benar," kata Profesor Manikam dalam sebuah wawancara radio, berusaha terdengar meyakinkan sambil diam-diam menyesuaikan kaus kaki kirinya yang bergambar alpukat di bawah meja, yang jelas tidak serasi dengan kaus kaki kanannya yang bergambar nanas. "Penelitian saya menunjukkan korelasi yang signifikan—atau setidaknya, korelasi yang terlihat signifikan jika Anda memiringkan grafiknya sedikit—antara ketidakserasian kaus kaki dan penurunan standar moralitas pribadi. Ini adalah fenomena yang saya sebut 'Sindrom Kaus Kaki Asimetris Temporal' atau SKAT."
+
+Teori Profesor Manikam, meskipun didasarkan pada fondasi ilmiah yang lebih goyah daripada jeli di atas mesin cuci, menyebar seperti api di musim kemarau (sesuatu yang jarang terjadi di Kota Gerimis, tentu saja). Orang-orang mulai saling curiga. Apakah tetangga sebelah yang selalu ramah itu diam-diam memakai kaus kaki belang di balik sepatu botnya? Apakah penurunan angka partisipasi dalam kerja bakti membersihkan selokan ada hubungannya dengan tren kaus kaki polkadot dan garis-garis?
+
+"Pertobatan" kaus kaki menjadi yang paling heboh. Toko-toko pakaian kehabisan stok kaus kaki putih dan hitam polos. Pasar gelap kaus kaki serasi bermunculan di gang-gang gelap, di mana orang bisa membeli sepasang kaus kaki abu-abu polos dengan harga selangit. Beberapa warga yang lebih ekstrem bahkan mulai memakai dua kaus kaki di satu kaki untuk memastikan keserasian absolut, mengakibatkan gaya berjalan yang aneh dan masalah sirkulasi darah.
+
+Sementara itu, Bambang "Si Kiri" masih berjuang dengan dilema rotinya. Ia mencoba makan dari sisi kanan, tapi rasanya canggung dan tidak memuaskan. Ia mencoba memotong roti persis di tengah, tetapi usahanya selalu menghasilkan dua bagian yang tidak simetris secara menyakitkan. Ia mulai kehilangan berat badan dan mengembangkan obsesi baru pada tingkat kerataan permukaan meja.
+
+Joko "Melon Pahit" mencoba mengisi kekosongan hidupnya dengan hobi baru. Pertama, ia mencoba mengumpulkan label peringatan kedaluwarsa dari kemasan makanan, tetapi itu terlalu depresif. Kemudian ia beralih ke mengumpulkan debu jendela dari berbagai lokasi di kota, mengkatalogkannya dalam toples-toples kecil dengan label tulisan tangan yang rapi: "Debu Jendela Kantor Pos, Sisi Utara, 14:32", "Debu Jendela Warung Siti, Dekat Tempat Gula, Agak Lengket". Itu adalah hobi yang tenang, meskipun agak sulit dijelaskan kepada orang lain.
+
+## Birokrasi Kegalauan dan Pamflet Misterius
+
+Pemerintah kota, yang biasanya sibuk memperdebatkan warna baru untuk bangku taman atau jadwal pemotongan rumput alun-alun, merasa perlu melakukan sesuatu. Mereka membentuk "Komite Penanggulangan Kegalauan Pasca-Insyaf Spontan" (KPKPIS). Rapat pertama KPKPIS berlangsung selama enam jam dan hanya menghasilkan keputusan untuk memesan donat (yang ironisnya, memicu perdebatan sengit tentang apakah lubang di tengahnya melanggar prinsip simetri yang baru ditemukan).
+
+KPKPIS mewawancarai Bambang, Ibu Ratna, Joko, dan puluhan "pensiunan kebiasaan" lainnya. Mereka semua melaporkan perasaan gelisah, hampa, dan kebingungan yang sama. Psikolog yang didatangkan komite (setelah perdebatan panjang tentang apakah psikolog tersebut memakai kaus kaki serasi) menyebutnya sebagai "Sindrom Kehilangan Ritual Minor Akut".
+
+Di tengah semua kekacauan ini, sebuah detail kecil yang tampaknya tidak penting mulai menarik perhatian segelintir orang yang lebih observan (atau mungkin hanya kurang sibuk merasa galau). Beberapa minggu sebelum epidemi insyaf melanda, sebuah perusahaan deterjen nasional bernama "Cemerlang!" meluncurkan kampanye iklan besar-besaran di Kota Gerimis. Pamflet-pamflet mengkilap disebar ke seluruh penjuru kota, menampilkan gambar pakaian yang begitu putih hingga menyilaukan dan slogan utama: "Cemerlang! Untuk Hati & Pakaian yang Lebih Bersih!"
+
+Namun, di bagian paling bawah pamflet itu, dengan huruf yang sangat kecil, hampir mikroskopis, tercetak kalimat tambahan yang aneh, kemungkinan besar akibat kesalahan cetak atau keisengan desainer grafis yang bosan: "Saatnya tinggalkan kebiasaan lama yang kotor, sambut kecerahan baru yang membebaskan!"
+
+Kalimat ini, yang mungkin dimaksudkan sebagai metafora untuk kebersihan, tampaknya telah disalahartikan oleh alam bawah sadar kolektif warga Kota Gerimis yang mudah terpengaruh (dan mungkin sedikit bosan). "Kebiasaan lama yang kotor" diterjemahkan menjadi makan roti sisi kiri, memakai kaus kaki belang, atau mengoleksi tutup botol melon pahit. "Kecerahan baru yang membebaskan" menjadi pertobatan mendadak yang membingungkan itu.
+
+Awalnya, ini hanyalah teori liar yang dibisikkan di warung kopi. Tapi kemudian, seseorang—seorang pustakawan paruh waktu bernama Agus yang memiliki hobi mengamati pola pada sayap capung—memperhatikan hal lain. Patung merpati perunggu di alun-alun kota. Sejak kampanye "Cemerlang!" dimulai, petugas kebersihan kota, dalam semangat efisiensi yang baru ditemukan (atau mungkin hanya untuk menghabiskan stok deterjen gratis), mulai memoles patung itu setiap hari dengan deterjen Cemerlang!. Hasilnya, sayap kiri patung itu menjadi sangat mengkilap, jauh lebih berkilau daripada bagian lainnya.
+
+Pada jam-jam tertentu di pagi hari, ketika matahari berhasil menembus lapisan awan gerimis yang tipis, pantulan sinar dari sayap kiri yang super mengkilap itu menyapu kerumunan orang yang lalu lalang di alun-alun. Agus, dengan bantuan teropong pengamat burungnya dan kalkulator tua, menghitung bahwa pantulan itu memiliki frekuensi dan sudut yang aneh. Mungkinkah pantulan hipnotis inilah, ditambah dengan sugesti bawah sadar dari pamflet, yang memicu gelombang insyaf massal? Teori itu terlalu absurd untuk dipercaya, bahkan untuk standar Kota Gerimis. Tapi semakin Agus memikirkannya, semakin masuk akal dalam ketidakmasukakalannya.
+
+## Pencerahan yang Agak Mengecewakan
+
+Agus membawa temuannya (bersama dengan beberapa sketsa kasar pantulan cahaya dan grafik frekuensi yang dibuat di belakang tagihan listrik) ke rapat KPKPIS berikutnya. Awalnya, ia dicemooh. Anggota komite terlalu sibuk memperdebatkan apakah kegalauan Bambang lebih parah daripada kegalauan Joko (sebuah perdebatan yang melibatkan skala penilaian subjektif dari 1 hingga 10, di mana 10 adalah "kegalauan tingkat ingin mengumpulkan debu").
+
+Namun, Profesor Algebriana Manikam, yang hadir sebagai konsultan ahli (dan diam-diam merasa semakin tidak nyaman dengan ketenarannya yang tidak berdasar), tiba-tiba terdiam. Wajahnya memucat. Ia teringat sesuatu. Pagi hari pertama epidemi, ia sedang berjalan melintasi alun-alun dalam perjalanan ke ULG, merenungkan betapa membosankannya hidup, ketika ia tiba-tiba silau oleh pantulan dari patung merpati. Saat itulah ide "brilian" tentang bahaya kaus kaki belang muncul di benaknya, seolah-olah diwahyukan oleh seekor burung logam yang terlalu bersih. Dan ia juga ingat melihat pamflet "Cemerlang!" menempel di tiang lampu tepat sebelum itu.
+
+Dengan suara bergetar, Profesor Manikam mengakui segalanya. Makalah kaus kakinya adalah omong kosong. Penelitiannya tidak pernah ada. Ia hanya seorang akademisi bosan yang kebetulan berada di tempat yang salah (atau benar, tergantung sudut pandang pemasaran deterjen) pada waktu yang salah, dengan sepasang kaus kaki yang memang kebetulan tidak serasi hari itu. "Saya... saya bahkan suka kaus kaki belang," isaknya. "Yang gambar alpukat dan nanas itu favorit saya!"
+
+Pengakuan Profesor Manikam, ditambah dengan teori pamflet/patung dari Agus, akhirnya memberikan penjelasan—meskipun penjelasan yang sangat aneh—atas epidemi insyaf massal. Ternyata itu semua adalah kombinasi dari iklan yang terlalu ambigu, kesalahan cetak mikroskopis, kebersihan patung yang berlebihan, dan kerentanan kolektif warga Kota Gerimis terhadap sugesti aneh. Tidak ada campur tangan alien, tidak ada konspirasi pemerintah, hanya sebuah kebetulan kosmik tingkat kota kecil yang lembap.
+
+Berita itu menyebar. Ada rasa lega kolektif, tetapi juga sedikit kekecewaan. Ternyata kegalauan eksistensial mereka dipicu oleh deterjen dan patung burung. Rasanya kurang dramatis.
+
+## Kehidupan Setelah Insyaf (atau Tidak)
+
+Epidemi insyaf mereda secepat ia datang. Orang-orang perlahan kembali ke kebiasaan lama mereka, meskipun dengan sedikit rasa canggung. Ibu Ratna terlihat malu-malu memakai kembali kaus kaki belangnya, dimulai dengan kombinasi yang tidak terlalu mencolok seperti biru tua dan biru laut. Pasar gelap kaus kaki serasi runtuh.
+
+Namun, tidak semuanya kembali seperti semula. Bambang "Si Kiri", setelah mengalami trauma roti, memutuskan untuk beralih ke bubur ayam. "Setidaknya bubur tidak punya sisi," katanya filosofis. Joko "Melon Pahit", meskipun tahu penyebab insyafnya sepele, menemukan bahwa ia benar-benar menikmati ketenangan mengumpulkan debu jendela. Ia bahkan mulai mempertimbangkan untuk membuka galeri debu.
+
+Profesor Algebriana Manikam mengundurkan diri dari ULG dan menghilang dari peredaran, dikabarkan membuka toko kaus kaki khusus belang di kota tetangga. Pamflet "Cemerlang!" ditarik dari peredaran dan dicetak ulang dengan peringatan: "Hanya untuk pakaian. Tidak dimaksudkan sebagai panduan spiritual. Efek samping mungkin termasuk keinginan mendadak untuk simetri." Patung merpati di alun-alun kini hanya dipoles seminggu sekali, dan sayap kirinya sengaja dibiarkan sedikit lebih kusam.
+
+Kota Gerimis kembali menjadi tempat yang tenang dan agak membosankan. Hujan masih turun dengan setia. Para pensiunan petugas pos masih berjalan-jalan di taman. Tapi ada sesuatu yang berubah. Ada kesadaran baru yang samar tentang betapa tipisnya garis antara kebiasaan sehari-hari dan jurang kegalauan absurd, dan betapa mudahnya sebuah slogan deterjen yang salah cetak bisa mengguncang fondasi realitas sebuah kota kecil. Kehidupan terus berjalan, mungkin sedikit lebih hati-hati saat memilih kaus kaki atau membaca pamflet. Dan sesekali, seseorang akan melirik patung merpati itu dengan curiga, bertanya-tanya apakah burung logam itu diam-diam sedang merencanakan sesuatu yang baru.
+
+---
+
+**Illustration:** "A slightly damp, perpetually overcast town square. In the center, a bronze pigeon statue, its left wing gleaming unnaturally bright, reflecting sunlight onto bewildered townspeople. One man stares in horror at a slice of toast, unable to decide which side to bite. Another woman is dramatically throwing mismatched colorful socks into a small bonfire. A third person is carefully arranging tiny jars filled with differently colored window dust on a park bench. The overall mood is one of confused, low-key absurdity under a grey sky. Style: whimsical, slightly cartoonish, detailed."

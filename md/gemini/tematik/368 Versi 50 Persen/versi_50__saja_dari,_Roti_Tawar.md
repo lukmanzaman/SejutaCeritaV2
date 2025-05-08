@@ -1,0 +1,43 @@
+# Peraturan Presisi Porositas Pangan
+
+## Birokrasi Roti di Grumpling-Bawah-Karpet
+
+Di kota Grumpling-Bawah-Karpet, sebuah entitas yang keberadaannya sering diperdebatkan bahkan oleh warganya sendiri, berdiri megah (atau setidaknya, berdiri dengan kokoh karena semennya terlalu banyak) gedung Departemen Kesejahteraan Roti Tawar, atau DKRT. Lembaga ini, seperti namanya, mengabdikan seluruh birokrasinya yang rumit dan berliku untuk memastikan bahwa setiap irisan roti tawar yang dikonsumsi di dalam batas kota mematuhi standar yang, terus terang, hanya dipahami sepenuhnya oleh komputer kuantum yang sudah pensiun dan kini menghabiskan hari tuanya bermain catur korespondensi dengan pemanggang roti.
+
+Di jantung labirin formulir rangkap tujuh dan memo antar-departemen yang ditulis dalam sandi birokrasi yang membingungkan, duduklah Agil Pradonggo. Agil adalah Arsiparis Data Kelembaban Tingkat Tiga, sebuah jabatan yang terdengar jauh lebih penting daripada kenyataannya, yang sebagian besar melibatkan pemastian bahwa grafik kadar air roti tidak menyimpang lebih dari 0,002% dari standar yang ditetapkan dalam Lampiran Sub-bagian 47-Gamma-Kuadrat dari Manual Regulasi Keempukan Roti Edisi ke-17 Revisi Minor ke-89. Agil menyukai keteraturan ini. Formulir yang rapi, grafik yang presisi, aroma samar kertas dan tinta—semua itu adalah pelipur lara bagi jiwanya yang mendambakan prediktabilitas dalam dunia yang tampaknya semakin tidak masuk akal. Setidaknya, itulah yang selalu dia katakan pada dirinya sendiri sambil menatap nanar tumpukan berkas berjudul "Variasi Ketebalan Kulit Roti: Analisis Komparatif Periode Triwulan Kedua".
+
+Narator ini, demi transparansi penuh (sesuatu yang tidak akan pernah Anda temukan di DKRT), harus mengakui bahwa penggambaran Agil mungkin sedikit diwarnai oleh rasa kasihan. Atau mungkin iri. Sulit dibedakan ketika Anda menghabiskan terlalu banyak waktu mengamati birokrasi roti. Yang jelas, kehidupan Agil berada di jalur yang sama lurus dan membosankannya dengan irisan roti tawar standar yang telah melalui proses persetujuan tujuh belas tahap DKRT. Sampai suatu hari, jalur itu berbelok tajam seperti tikungan di sirkuit balap keong mabuk.
+
+## Anomali Aroma dan Tekstur Tak Terduga
+
+Semuanya dimulai dengan Formulir Inspeksi Mendadak Tipe Omega-Zeta, sebuah dokumen yang sangat jarang muncul sehingga banyak pegawai DKRT menganggapnya mitos, seperti halnya makan siang gratis atau toilet yang tisu gulungnya tidak habis. Formulir itu mendarat di meja Agil dengan bunyi pluk yang tidak menyenangkan, memerintahkannya untuk melakukan inspeksi visual dan taktil (sentuhan) terhadap sampel roti terbaru dari "Pabrik Roti Harum Semerbak Tapi Tetap Patuh Regulasi", sebuah nama yang jelas merupakan hasil kompromi komite pemasaran yang melelahkan.
+
+Agil, dengan patuh mengikuti prosedur—mengisi Formulir Permintaan Sarung Tangan Inspeksi (rangkap tiga), Formulir Pernyataan Bebas Alergi Gluten (rangkap dua, dengan cap jempol), dan Formulir Laporan Niat Melakukan Inspeksi (rangkap lima, dikirim ke tiga departemen berbeda dan satu mesin faks yang sudah rusak sejak 1998)—akhirnya berhadapan dengan sampel roti tersebut.
+
+Di sinilah segalanya mulai menjadi aneh. Roti itu... sempurna. Terlalu sempurna. Warnanya bukan sekadar cokelat keemasan; itu adalah warna matahari terbenam di atas ladang gandum yang dilukis oleh seniman Renaisans yang sedang jatuh cinta. Teksturnya, saat Agil (setelah mengisi Formulir Izin Menyentuh Sampel) menekannya dengan lembut, bukan hanya empuk; itu adalah definisi keempukan itu sendiri, sebuah simfoni gluten dan udara yang membuat standar DKRT terasa seperti bantalan beton. Dan aromanya... oh, aromanya. Itu bukan sekadar aroma roti panggang; itu adalah nostalgia masa kecil yang belum pernah Anda alami, janji petualangan di negeri dongeng, dan bisikan lembut bahwa mungkin, mungkin saja, hidup bisa lebih dari sekadar mengisi formulir tentang kadar air.
+
+Agil terguncang. Roti ini jelas-jelas merupakan pelanggaran berat terhadap setidaknya 347 regulasi DKRT. Ini adalah anarki dalam bentuk karbohidrat. Seharusnya dia segera menekan tombol alarm "Pelanggaran Kritis Tingkat Magenta", mengisi Formulir Laporan Anomali Roti (rangkap sembilan, dengan diagram), dan menyerahkan bukti terkutuk itu ke Divisi Pemusnahan Produk Non-Standar.
+
+Tapi dia tidak melakukannya. Sebaliknya, didorong oleh impuls yang sama sekali tidak sesuai dengan karakternya dan mungkin dipicu oleh uap dari mesin kopi kantor yang terkenal suka berhalusinasi, Agil melakukan sesuatu yang tak terbayangkan: dia menyelipkan roti tawar ilegal itu ke dalam tas kerjanya, di antara salinan Manual Regulasi dan bekal makan siangnya (sandwich roti tawar standar DKRT yang rasanya seperti karton basah). Mungkin narator ini salah melihatnya. Mungkin Agil hanya ingin membawanya ke laboratorium untuk analisis lebih lanjut. Ya, itu pasti. Agil terlalu patuh untuk melakukan hal senekat itu. Pasti.
+
+## Bayang-Bayang Inspektur dan Mimpi Aneh
+
+Kabar tentang anomali roti menyebar di DKRT lebih cepat daripada gosip tentang siapa yang menggunakan penjepit kertas terakhir. Bukan melalui memo resmi, tentu saja—itu akan terlalu efisien—tetapi melalui jaringan bisik-bisik di dekat pendingin air dan pandangan penuh arti di atas sekat kubikel. Dan kabar itu akhirnya sampai ke telinga yang paling ditakuti di seluruh departemen: telinga Inspektur Kepala Gerinda Kertaswati.
+
+Inspektur Gerinda bukanlah tipe orang yang Anda undang ke pesta ulang tahun, kecuali jika Anda ingin semua balon diuji standar tekanannya dan kue tart dianalisis komposisi gulanya. Dia bergerak dengan efisiensi tanpa ampun dari mesin penghancur kertas industri, matanya setajam pemotong formulir, dan senyumnya (jika bisa disebut begitu) memiliki kehangatan lemari es yang rusak. Dia adalah perwujudan hidup dari regulasi DKRT, dan dia bisa mencium aroma ketidakpatuhan dari jarak tiga gedung.
+
+"Pradonggo," suara Inspektur Gerinda memecah keheningan steril kantor Agil seperti palu godam menghantam biskuit tawar. "Ada laporan... fluktuasi... dalam data sampel terbaru dari Pabrik Harum Semerbak."
+
+Agil merasa jantungnya mencoba melarikan diri melalui kerongkongannya. Dia berusaha memasang ekspresi netral birokratis terbaiknya, ekspresi yang telah dia latih selama bertahun-tahun menatap grafik kelembaban. "Fluktuasi, Inspektur? Saya yakin semua sesuai dengan prosedur standar, Lampiran..."
+
+"Jangan sebut lampiran pada saya, Pradonggo!" potong Gerinda, matanya menyipit. "Saya mencium aroma... kegembiraan yang tidak sah. Aroma roti yang berani melampaui batas keempukan yang diizinkan. Apakah Anda menyembunyikan sesuatu?"
+
+Agil menelan ludah, merasakan roti terlarang di tasnya seolah-olah memancarkan panas. "Tidak, Inspektur. Hanya... sisa aroma dari makan siang saya, mungkin?" Itu adalah kebohongan terburuk dalam sejarah birokrasi, dan Agil tahu itu. Gerinda hanya menatapnya tajam, sebuah tatapan yang bisa membuat adonan paling keras sekalipun mengkerut ketakutan.
+
+Malam itu, Agil tidak bisa tidur. Roti itu ada di dapurnya, tersembunyi di dalam kaleng biskuit bergambar pemandangan pegunungan yang ironisnya datar. Dia tidak berani memakannya, tapi aromanya seolah meresap ke seluruh apartemen kecilnya. Ketika dia akhirnya tertidur, mimpinya aneh. Dia bermimpi terbang di atas Grumpling-Bawah-Karpet menunggangi sepotong roti tawar raksasa, dikejar oleh Inspektur Gerinda yang mengendarai mesin fotokopi terbang sambil menembakkan staples. Dia melihat formulir-formulir DKRT beterbangan seperti konfeti, dan untuk pertama kalinya, dia merasa... bebas.
+
+Keesokan paginya, Agil terbangun dengan perasaan aneh. Dunia tampak sedikit lebih berwarna. Kopi instannya terasa sedikit lebih enak. Bahkan tumpukan formulir di mejanya tampak... menggelikan. Dan ketika dia melirik roti terlarang di kaleng biskuit, dia menyadari sesuatu. Roti itu bukan hanya roti. Itu adalah sesuatu yang lain. Sesuatu yang mungkin bisa mengubah segalanya. Dan saat itu, dia mendengar langkah kaki tegas mendekat di koridor apartemennya. Langkah kaki yang tidak salah lagi: Inspektur Kepala Gerinda Kertaswati. Perburuan telah dimulai.
+
+---
+
+**Illustration:** "A terrified, nerdy office worker, Agil Pradonggo, clutching a subtly glowing, impossibly perfect loaf of white bread inside a biscuit tin decorated with flat mountains. He's peeking nervously from behind his apartment door as the menacing, sharp shadow of Inspector Gerinda Kertaswati, depicted like a walking filing cabinet with piercing eyes, falls across his floor. The apartment is filled with the faint, whimsical aroma of rebellious toast."

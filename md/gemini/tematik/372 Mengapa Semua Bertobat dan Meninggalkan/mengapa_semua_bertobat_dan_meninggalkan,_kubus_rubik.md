@@ -1,0 +1,81 @@
+# Epilog Enam Sisi Yang Tertinggal
+
+## Fenomena Pelunturan Antusiasme Plastik
+
+Semuanya dimulai dengan sebuah dengungan. Bukan dengungan listrik yang familiar atau dengungan nyamuk kurang ajar di tengah malam buta, melainkan dengungan yang lebih subtil, nyaris tak terdengar, seperti bisikan alam semesta yang sedang bosan dan memutuskan untuk iseng. Dengungan ini, menurut catatan tak resmi yang ditemukan terselip di antara bon pembelian kuaci kadaluwarsa dan buku panduan merakit rak sepatu yang kehilangan separuh halamannya, pertama kali dirasakan oleh seorang pria bernama Djoko Pangaribuan III, seorang akuntan paruh waktu yang juga merupakan juara bertahan lomba meniup gelembung sabun tingkat kecamatan selama tujuh tahun berturut-turut.
+
+Djoko sedang berada di puncak konsentrasinya, jari-jemarinya menari lincah di atas permukaan kubus plastik berwarna-warni kesayangannya, sebuah artefak peninggalan pamannya yang bekerja sebagai penguji kesabaran profesional. Tinggal dua putaran lagi menuju rekor pribadi barunya (sub-satu menit, sebuah pencapaian yang akan dirayakannya dengan memesan martabak spesial tanpa keju, karena keju dianggapnya terlalu... stabil). Saat itulah dengungan itu merayap masuk ke telinganya, halus namun persisten, seperti suara hati nurani yang mencoba mengingatkannya bahwa ia belum membayar iuran RT tiga bulan terakhir.
+
+Awalnya Djoko mengabaikannya. Mungkin hanya suara AC tua yang merajuk, atau tikus di plafon sedang latihan dansa tango. Tapi dengungan itu semakin intens, beresonansi dengan getaran plastik di tangannya. Tiba-tiba, sensasi aneh menjalari ujung jarinya. Kubus itu, yang beberapa detik lalu terasa sebagai tantangan logis yang memuaskan, kini terasa… melelahkan. Warna-warninya yang cerah mendadak tampak norak. Sudut-sudutnya yang presisi terasa menghina kecerdasannya yang terbatas.
+
+Dengan gerakan lambat yang tak wajar, seolah tangannya dikendalikan oleh entitas tak terlihat yang baru saja minum terlalu banyak kopi luwak, Djoko meletakkan kubus itu di meja. Ia menatapnya. Kubus itu seolah balas menatap, keenam sisinya memancarkan aura kebosanan kolektif yang begitu pekat hingga udara di sekitarnya terasa sedikit lebih kental. Djoko bergidik. Ia bangkit, berjalan ke jendela, dan tanpa pikir panjang, melemparkan kubus itu ke tempat sampah di seberang jalan, tepat mengenai seekor kucing belang tiga yang sedang merenungkan makna keberadaan kaleng sarden kosong. Kucing itu mendesis, bukan karena kaget, tapi lebih karena merasa filosofinya yang baru tumbuh diganggu oleh benda trivial berwarna pelangi.
+
+Kejadian yang menimpa Djoko bukanlah insiden terisolasi. Dalam hitungan hari, gelombang "pertobatan kubikal"—begitu istilah yang dicetuskan oleh Agam Wijaya, jurnalis investigasi lepas untuk tabloid "Kabar Kabur"—menyapu kota, lalu negara, dan kemudian (menurut beberapa laporan yang belum terverifikasi dari stasiun penelitian Antartika yang kebetulan sedang kehabisan stok saus sambal) menyebar ke seluruh penjuru dunia yang memiliki akses ke benda-benda plastik berwarna tersebut.
+
+Orang-orang, dari anak-anak sekolah yang baru belajar algoritma dasar hingga para speedcuber profesional yang jari-jarinya bisa membuat mesin jahit merasa inferior, tiba-tiba merasakan keengganan mendalam terhadap kubus Rubik dan segala variasinya. Kubus-kubus itu ditinggalkan begitu saja: di meja kerja, di laci, di tas sekolah, bahkan di tengah jalan saat pemiliknya sedang menyeberang dan tiba-tiba merasa tercerahkan oleh suara klakson bajaj. Tempat-tempat sampah meluap dengan plastik berwarna-warni. Sungai-sungai mulai menunjukkan pola aliran baru yang membingungkan para ahli hidrologi, dibentuk oleh ribuan kubus yang hanyut menuju laut lepas, mungkin untuk memulai peradaban baru di dasar samudra bersama kepiting pertapa yang skeptis.
+
+## Investigasi Kabur Agam Wijaya
+
+Agam Wijaya menyeruput kopi paginya – sebuah ramuan pahit yang dibelinya dari warung Ibu Rempong, yang terkenal bukan karena kualitas kopinya, tapi karena Ibu Rempong sendiri sering terlihat berdebat sengit dengan teko air panasnya tentang teori konspirasi terbaru. Tugas terbaru Agam dari "Kabar Kabur" adalah menguak misteri di balik Fenomena Pelunturan Antusiasme Plastik ini. Editornya, Pak Broto, seorang pria dengan kumis yang tampaknya memiliki kehidupan sosial lebih aktif daripadanya, hanya memberinya petunjuk singkat: "Cari tahu kenapa orang buang mainan kotak warna-warni itu, Gam. Mungkin ada hubungannya sama alien, atau pajak baru, atau diskon besar-besaran di toko peralatan memancing. Cepat, sebelum beritanya basi kayak roti tawar di mejaku."
+
+Agam memulai investigasinya dengan mewawancarai para "korban". Hasilnya membingungkan. Seorang ibu rumah tangga mengaku kubusnya mulai mengeluarkan aroma melati setiap kali ia mendekati solusi, membuatnya teringat pada mantan pacarnya yang menghilang secara misterius setelah mencoba memecahkan teka-teki silang di koran lokal dengan menggunakan tinta tak terlihat. Seorang remaja kutu buku bersumpah kubusnya bergetar dan menampilkan pesan "Error 404: Makna Tidak Ditemukan" di salah satu sisi kuningnya. Yang paling aneh adalah kesaksian seorang pensiunan guru fisika yang mengklaim kubusnya secara spontan mengubah konfigurasi warnanya menjadi pola wajah politisi lokal yang sedang tersandung kasus korupsi dana bantuan sosial penanam pohon pisang.
+
+Merasa tidak mendapatkan jawaban konkret, Agam beralih ke para ahli. Yang pertama adalah Profesor Kribo Sutisna, mantan Kepala Departemen Studi Ketidakbergunaan Terapan di Universitas Mana Saja Juga Boleh, yang kini menghabiskan masa pensiunnya mengembangkan teori tentang pengaruh medan magnet bulan purnama terhadap pola kemacetan di jam pulang kerja.
+
+"Ah, Fenomena Pelunturan!" seru Profesor Kribo, rambutnya yang memang sudah menyerupai sarang burung manyar yang baru saja terkena angin puting beliung tampak semakin antusias. Ia menyeret Agam ke laboratorium pribadinya di ruang bawah tanah, yang lebih mirip gudang barang bekas berisi tabung reaksi berisi cairan berwarna mencurigakan, tumpukan jurnal ilmiah tentang "Psikologi Udang Rebus", dan sebuah papan tulis penuh rumus-rumus yang tampaknya mencoba menghitung probabilitas kucingnya akan mau dimandikan minggu ini.
+
+"Ini bukan sekadar kebosanan biasa, anak muda," jelas Profesor Kribo sambil menunjuk sebuah grafik rumit yang menghubungkan popularitas K-Pop dengan harga telur puyuh. "Ini adalah manifestasi dari apa yang saya sebut sebagai 'Emisi Gelombang Futilitas Kronis' atau EGFK! Kubus-kubus ini, setelah diputar dan dimanipulasi berulang kali selama bertahun-tahun, mulai memancarkan radiasi subtil yang secara langsung menyerang lobus frontalis otak yang bertanggung jawab atas motivasi dan kepuasan jangka pendek!"
+
+"Radiasi?" tanya Agam skeptis, sambil mengamati sebuah alat aneh di sudut ruangan yang tampak seperti pemanggang roti yang disilangkan dengan terompet.
+
+"Tentu saja! Radiasi Futilitas!" Profesor Kribo mengangguk mantap. "Pikirkan saja: Anda memutar, mencocokkan warna, merasa puas sesaat, lalu apa? Anda mengacaknya lagi. Siklus tanpa akhir! Otak kita tidak dirancang untuk repetisi tanpa makna seperti itu dalam jangka panjang. Kubus-kubus ini, secara kolektif, telah mencapai titik jenuh eks— eh, maksud saya, titik jenuh energetik! Mereka kini memancarkan aura 'buat-apa-sih' yang begitu kuat hingga menular ke pemiliknya!"
+
+Teori Profesor Kribo terdengar... masuk akal, dalam konteks absurditas yang sedang melanda. Namun, Agam merasa ada sesuatu yang janggal. Radiasi Futilitas? Kedengarannya seperti nama band indie yang gagal.
+
+## Bisikan Warung dan Burung Merpati Berfilsafat
+
+Agam memutuskan mencari pendapat kedua. Ia kembali ke warung Ibu Rempong, bukan untuk kopi, tapi untuk mendengarkan teori sang pemilik warung. Ibu Rempong, seorang wanita paruh baya dengan tatapan mata yang bisa menembus lapisan keempat dinding realitas, sedang menyeka meja dengan lap yang pernah berwarna putih, mungkin di era prasejarah.
+
+"Radiasi Futilitas? Halah, teori orang pintar kebanyakan makan micin itu mah," dengus Ibu Rempong, menyodorkan segelas teh tawar hangat ke arah Agam tanpa diminta. "Yang bener itu, kubus-kubus itu mulai ngomong."
+
+"Ngomong?" alis Agam terangkat.
+
+"Iya, ngomong. Berbisik," Ibu Rempong merendahkan suaranya, matanya melirik ke tumpukan kaleng kerupuk seolah takut didengar. "Awalnya saya kira saya salah dengar. Malam-malam, pas warung udah tutup, saya sering dengar suara dari laci kasir tempat saya nyimpen kubus Rubik lama punya almarhum suami saya. Suaranya lirih, kayak orang lagi curhat tapi males."
+
+"Curhat tentang apa, Bu?" tanya Agam, mencoba menahan keinginan untuk mencubit lengannya sendiri.
+
+"Ya macem-macem. Kadang ngeluh kenapa warna hijaunya selalu sebelahan sama oranye padahal mereka nggak cocok. Kadang mempertanyakan kenapa dia harus terus menerus diputar-putar padahal dia cuma pengen diem dan merenung. Paling sering sih, dia ngeluh soal betapa sia-sianya hidup jadi kotak plastik yang kerjaannya cuma dicocokin warnanya doang. 'Apa gunanya semua ini?' gitu katanya. Bikin saya ikut-ikutan galau!" Ibu Rempong menghela napas panjang. "Lama-lama saya nggak tahan dengernya. Akhirnya kubus itu saya buang ke kali belakang. Biar dia curhat sama ikan lele aja."
+
+Agam mencatat kesaksian Ibu Rempong dengan perasaan campur aduk antara geli dan ngeri. Kubus yang berbisik tentang keputusasaan? Ini semakin aneh. Di satu sisi, teori Ibu Rempong lebih surealis, tapi entah kenapa terasa lebih... personal daripada radiasi futilitas Profesor Kribo. Namun, keduanya terasa seperti pengalihan. Pasti ada penjelasan lain yang lebih mendasar, sesuatu yang terlewatkan.
+
+Saat berjalan pulang dari warung Ibu Rempong, pikirannya kalut, Agam tanpa sadar menendang sesuatu di trotoar. Benda itu berputar beberapa kali sebelum berhenti. Sebuah kubus Rubik yang sudah kusam, salah satu sisinya retak. Agam memungutnya, merasakan sensasi dingin plastik di tangannya. Tidak ada dengungan, tidak ada bisikan, tidak ada aura futilitas. Hanya sebuah mainan rusak.
+
+Namun, saat ia hendak memasukkannya ke saku, matanya menangkap sesuatu yang aneh di permukaan kubus itu. Noda kecil berwarna keputihan dengan semburat hijau kebiruan, seperti... kotoran burung. Dan saat ia mendongak, ia melihatnya. Bertengger di kabel listrik di atasnya, seekor burung merpati dengan bulu leher berwarna ungu metalik yang mencolok dan tatapan mata yang tampak penuh pertimbangan filosofis, sedang membersihkan paruhnya. Itu bukan merpati biasa. Itu adalah Merpati Jingkrak Filosofis (Columba Saltitans Cogitabundus), spesies langka yang terkenal karena kebiasaannya merenung di tempat-tempat tinggi dan, menurut legenda urban yang dipercaya oleh segelintir penjual lotre keliling, kotorannya memiliki efek psikoaktif ringan jika dihirup dalam dosis tertentu.
+
+Agam pernah membaca artikel selintas tentang burung ini di edisi lama majalah "Fauna Aneh dan Di Mana Menemukannya (Jika Anda Benar-Benar Kurang Kerjaan)". Di artikel itu disebutkan, secara sambil lalu di antara resep membuat umpan pancing dari jangkrik dan selai kacang, bahwa enzim pencernaan unik dalam kotoran Merpati Jingkrak Filosofis memiliki kemampuan tak terduga untuk bereaksi dengan polimer plastik tertentu, terutama jenis yang digunakan dalam pembuatan mainan teka-teki berwarna. Artikel itu menganggapnya sebagai trivia tak berguna.
+
+Sebuah ide gila tapi entah kenapa terasa sangat pas mulai terbentuk di benak Agam.
+
+## Pencerahan Kotoran Burung
+
+Agam menghabiskan dua hari berikutnya melakukan riset intensif yang melibatkan pengamatan diam-diam terhadap populasi Merpati Jingkrak Filosofis di sekitar tempat pembuangan sampah kubus Rubik (yang kini lebih mirip monumen kegagalan logika berwarna-warni), mengumpulkan sampel kotoran burung dengan penjepit jemuran dan wadah selai bekas (sebuah pekerjaan yang membuatnya mempertanyakan pilihan kariernya), dan melakukan eksperimen darurat di dapur apartemennya yang sempit dengan menggunakan kubus Rubik sitaan dari keponakannya dan bantuan mikroskop mainan yang dibelinya di pasar loak.
+
+Hasilnya mengejutkan, bahkan untuk standar dunia yang sudah kehilangan akal sehatnya.
+
+Ternyata, enzim dalam kotoran Merpati Jingkrak Filosofis, ketika mengering dan bereaksi dengan jenis plastik polistirena spesifik yang digunakan pada mayoritas kubus Rubik, menghasilkan senyawa volatil mikroskopis yang tidak berbau dan tidak berwarna. Senyawa ini, jika terhirup atau terserap melalui kontak kulit dalam dosis yang cukup (yang ironisnya terakumulasi justru saat seseorang sedang fokus memutar-mutar kubus), memiliki efek neurologis yang sangat spesifik: ia secara selektif menonaktifkan pusat kesenangan di otak yang terkait dengan penyelesaian masalah logis repetitif.
+
+Ini bukan "Radiasi Futilitas" atau "Bisikan Eksistensial". Ini adalah reaksi kimia murni yang diinduksi oleh kotoran burung filsuf! Orang-orang tidak "bertobat" dalam artian spiritual atau moral. Mereka secara harfiah kehilangan kemampuan biologis untuk merasakan kenikmatan dari memecahkan kubus Rubik. Sensasi "melelahkan", "membosankan", atau "tidak berguna" yang dilaporkan para korban adalah gejala langsung dari otak mereka yang berkata, "Maaf, jalur dopamin untuk aktivitas ini sedang dalam perbaikan karena kontaminasi feses unggas."
+
+Dengungan yang dirasakan Djoko Pangaribuan III kemungkinan besar adalah efek plasebo atau halusinasi auditori ringan yang dipicu oleh paparan awal senyawa tersebut. Semakin banyak orang membuang kubus mereka, semakin banyak Merpati Jingkrak Filosofis (yang entah kenapa tertarik pada warna-warna cerah) hinggap di tumpukan sampah kubus, semakin banyak kotoran bereaksi dengan plastik, semakin banyak senyawa volatil dilepaskan ke udara, menciptakan lingkaran setan penolakan kubikal berbasis kotoran burung.
+
+Agam menulis artikelnya dengan semangat membara, mencampurkan penemuan ilmiahnya yang absurd dengan gaya bahasa bombastis khas "Kabar Kabur". Judulnya: "TERUNGKAP! Kotoran Merpati Filosofis Penyebab Kiamat Kubus Rubik! Profesor Kribo dan Ibu Rempong Diminta Fokus ke Hobi Lain!"
+
+Artikel itu menjadi sensasi. Orang-orang berhenti menyalahkan alien atau pajak baru. Mereka kini menatap setiap merpati dengan tatapan curiga bercampur geli. Profesor Kribo, setelah membaca artikel Agam, mengumumkan bahwa ia akan mengalihkan penelitiannya ke "Pengaruh Kotoran Merpati Terhadap Keinginan Membeli Asuransi Jiwa". Ibu Rempong memutuskan bahwa teko air panasnya mungkin lebih menarik diajak bicara daripada para pelanggannya.
+
+Dan kubus-kubus itu? Mereka tetap terlupakan. Tumpukan sampah berwarna-warni perlahan dibersihkan, sebagian didaur ulang menjadi tatakan gelas dengan desain yang membingungkan, sebagian lagi mungkin benar-benar memulai peradaban baru di dasar laut. Manusia, makhluk yang mudah beradaptasi sekaligus mudah bosan, dengan cepat menemukan obsesi baru: kompetisi meniup gelembung permen karet bentuk hewan, merajut syal untuk tiang listrik, atau mencoba mengajari kucing mereka bermain catur (dengan hasil yang bisa ditebak).
+
+Fenomena Pelunturan Antusiasme Plastik berakhir bukan dengan ledakan, tapi dengan kepakan sayap merpati dan bau samar amonia yang terlupakan. Agam Wijaya mendapatkan bonus akhir tahun berupa voucher makan bakso gratis selama sebulan, yang segera ditukarnya dengan langganan majalah "Fauna Aneh" seumur hidup. Kadang, saat melihat merpati di taman, ia tersenyum tipis, teringat bahwa jawaban atas misteri terbesar dalam hidup seringkali tersembunyi di tempat yang paling tidak terduga, dan terkadang, sedikit menjijikkan.
+
+---
+
+**Illustration:** "A hyper-realistic, slightly grungy city scene. Piles upon piles of discarded Rubik's Cubes overflow from bins and litter the street like colorful cobblestones. Perched atop the largest pile is a single, peculiar-looking pigeon with iridescent purple neck feathers (Merpati Jingkrak Filosofis), looking down with an unnervingly thoughtful expression. In the foreground, a confused-looking journalist in a rumpled suit (Agam Wijaya) hesitantly pokes a discarded cube with a pen, while a quirky old woman (Ibu Rempong) gestures wildly towards a steaming teapot on her nearby food stall cart. The overall mood is absurd, comical, and slightly grimy."

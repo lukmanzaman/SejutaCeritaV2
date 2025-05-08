@@ -1,0 +1,63 @@
+# Evolusi Terkini Mengarah ke Dahi Ikan
+
+## Sebuah Awal yang Berkilau
+
+Namaku Wawan Piranha, dan jangan biarkan nama keluargaku menipumu. Aku mungkin satu-satunya Piranha di garis keturunanku yang akan pingsan melihat darah, apalagi menggigit sesuatu yang lebih keras dari puding karamel. Namun, antusiasme? Oh, itu aku punya berton-ton. Terutama ketika aku diterima bekerja di tempat paling visioner abad ini: Kepala Maju Aquatics. Sebuah perusahaan rintisan (atau mungkin lebih tepatnya, rintisan-yang-sudah-agak-lama-tapi-masih-merasa-rintisan) yang berani menatap masa depan tepat di… yah, di kepala ikan.
+
+Kantornya, terletak terjepit di antara toko reparasi vakum kuno dan kedai kopi yang berspesialisasi pada kopi rasa rumput laut, tidaklah megah. Tapi siapa yang butuh kemegahan jika punya misi? Misi Kepala Maju Aquatics, seperti yang dijelaskan oleh Bapak Gurami Perdana sang CEO saat wawancara (yang lebih mirip sesi curhat filosofis tentang bentuk tengkorak ikan gabus), adalah "Membuka Potensi Kognitif Terpendam Sirip Berotak". Aku mengangguk penuh semangat, meskipun bagian 'sirip berotak' itu sedikit membingungkan. Bukankah otak ada di kepala? Mungkin itu bagian dari inovasinya.
+
+Pekerjaan pertamaku? Analis Ekspresi Mikro Wajah Ikan Mas Koki Divisi Pagi. Kedengarannya prestisius, bukan? Tugas utamaku adalah duduk di depan akuarium-akuarium berisi ikan mas koki (hanya kepalanya yang terlihat menonjol dari semacam kerah berteknologi tinggi yang tampak seperti mangkuk terbalik mini) dan mencatat perubahan sekecil apa pun pada—aku kutip dari buku panduan setebal bantal sofa—"lanskap emosional periorbital dan gerakan operkulum minor". Pada dasarnya, aku mengamati apakah ikan-ikan itu tampak sedikit lebih bosan hari ini dibandingkan kemarin, atau mungkin sedikit terkejut ketika lampu neon di atas berkedip. Aku mencatat semuanya dalam formulir KMA-3B/Psi (Kepala Maju Aquatics Formulir 3B/Psikologis), menggunakan skala Likert 1 sampai 7, di mana 1 adalah "Sangat Tidak Terganggu Secara Filosofis" dan 7 adalah "Berpotensi Merencanakan Kudeta Akuarium".
+
+Ini pekerjaan yang membutuhkan dedikasi, ketelitian, dan kemampuan untuk tidak tertawa ketika seekor ikan mas koki menatapmu dengan tatapan yang sama persis seperti tatapan bibimu ketika kamu mengaku tidak sengaja menumpahkan kuah rendang ke kucing anggoranya. Aku merasa berada di garis depan kemajuan ilmu pengetahuan. Atau setidaknya, garis depan sesuatu yang sangat spesifik.
+
+## Rekan Kerja dan Rahasia Sisik
+
+Tentu saja, aku tidak sendirian dalam misi mulia ini. Ada Mbak Teri Gelisah, kepala divisi "Optimalisasi Frekuensi Kedipan Ikan Lele Dumbo". Meja kerjanya selalu dikelilingi tumpukan grafik berbentuk aneh dan dia sering terlihat berbisik pada dirinya sendiri atau pada potret berbingkai seekor ikan lele dengan kumis yang sangat rapi. "Ini bukan sekadar kedipan, Wawan," bisiknya suatu hari kepadaku saat mengambil air dari dispenser yang mengeluarkan suara seperti paus terdampar. "Ini adalah bahasa. Bahasa yang akan mengubah cara kita memesan pizza!" Aku hanya mengangguk sopan, mencoba membayangkan bagaimana kedipan lele bisa menyampaikan keinginan untuk topping nanas ekstra.
+
+Lalu ada Mas Patin Santuy, sang maestro "Estetika Dahi Ikan Belida". Dia menghabiskan harinya dengan lembut memoles dahi-dahi ikan belida pilihan menggunakan kapas bertangkai panjang dan larutan rahasia yang berbau seperti mentimun dan ambisi. "Kilau yang tepat, Wan," katanya sambil mengagumi hasil karyanya pada seekor belida yang tampak pasrah. "Kilau dahi ini mencerminkan kedamaian batin. Atau setidaknya, memantulkan cahaya dengan cara yang sangat memuaskan secara geometris." Mas Patin tampaknya tidak terlalu peduli dengan makna di balik pekerjaannya, selama hasilnya mengkilap.
+
+Dan tentu saja, ada sang nakhoda kapal absurd ini, Bapak Gurami Perdana. Seorang pria berperawakan sedang dengan rambut yang selalu tampak seperti baru saja beradu argumen dengan pengering rambut dan kalah telak. Antusiasmenya terhadap kepala ikan menular, meskipun arah antusiasmenya seringkali berkelok seperti sungai Amazon setelah terlalu banyak minum kopi. Dia sering mengadakan rapat dadakan di mana dia akan memaparkan teori-teorinya yang semakin kompleks: bagaimana pola sisik di pelipis ikan mujair berkorelasi dengan indeks harga saham gabungan, atau bagaimana dengkuran halus ikan cupang sebenarnya adalah bentuk awal dari komunikasi berbasis sonar yang bisa digunakan untuk menemukan kunci mobil yang hilang.
+
+Di sudut mejanya, di dalam akuarium pribadi yang lebih mewah dari apartemen pertamaku, bersemayamlah Si Emas Bertopi. Seekor ikan mas koki gendut berwarna oranye cerah yang memakai topi bowler hitam mungil yang terpasang entah bagaimana di kepalanya. Topi itu tampak konyol, tentu saja, seperti aksesori yang dipesan dari katalog lelucon antarspesies. Tapi Pak Gurami memperlakukannya dengan hormat yang nyaris religius. "Dia bukan sekadar ikan, Wawan," kata Pak Gurami dengan nada serius suatu pagi. "Dia adalah… konektor." Konektor ke mana, dia tidak menjelaskan lebih lanjut, hanya menatap Si Emas dengan pandangan penuh harap. Detail kecil yang aneh, topi itu. Tapi di kantor ini, apa sih yang tidak aneh? Aku mencatatnya dalam buku catatan mentalku, di antara "Jangan lupa siram tanaman kaktus palsu" dan "Cari tahu kenapa dispenser berbunyi seperti paus".
+
+## Hari Ketika Filter Udara Berulah
+
+Semuanya berjalan lancar—atau setidaknya, selancar mungkin di tempat kerja di mana evaluasi kinerja tahunanmu mungkin melibatkan seberapa baik kamu menafsirkan kedutan bibir seekor ikan buntal—sampai suatu Selasa pagi yang kelabu. Dimulai dengan suara mendesis aneh dari unit AC sentral, diikuti oleh bau samar seperti kaus kaki basah yang mencoba belajar bermain terompet. Kemudian, filter bio-harmonik akuarium utama—mesin rumit seukuran lemari es yang seharusnya menjaga mood ikan tetap stabil—mulai mengeluarkan asap ungu tipis dan suara batuk-batuk yang menyedihkan.
+
+Kepanikan mikro meletus. Ikan-ikan mas koki di divisiku berhenti berekspresi sama sekali, mencapai tingkat baru skala Likert yang mungkin harus kuciptakan: "Nol Mutlak Emosional, Mungkin Sudah Pindah ke Dimensi Lain". Ikan lele Mbak Teri mulai berkedip dengan pola acak yang menurut interpretasinya bisa berarti "Kiamat sudah dekat" atau "Stok kopi di pantry habis". Mas Patin menjatuhkan kapas pemolesnya dengan ngeri ketika dahi ikan belida favoritnya tiba-tiba tampak… kusam.
+
+"Tenang semua!" seru Pak Gurami, berlari keluar dari ruangannya, rambutnya berdiri lebih tegak dari biasanya. "Ini hanya gangguan atmosferik sementara! Wawan, bacakan puisi! Yang menenangkan!"
+
+Aku, yang kebetulan sedang membawa buku kumpulan puisi absurdis karya penyair lokal bernama Joko Sentausa (judulnya "Ode untuk Kaus Kaki yang Hilang Sebelah"), segera membuka halaman acak dan mulai membacakan dengan suara gemetar: "Oh, kenop pintu perunggu, mengapa engkau begitu bulat? Apakah lingkaranmu menyimpan rahasia alam semesta, atau hanya mekanisme pegas sederhana?"
+
+Anehnya, beberapa ikan mas koki tampak sedikit mengangkat alis (jika ikan punya alis). Mungkin puisi absurdis adalah kunci komunikasi universal yang selama ini kita cari. Namun, asap ungu dari filter semakin tebal. Mbak Teri mulai menyusun grafik darurat di papan tulis, menggambar panah-panah panik yang menghubungkan "Frekuensi Kedipan Abnormal" ke "Potensi Invasi Siput Intergalaksi".
+
+Di tengah kekacauan itu, Mbak Teri menarikku ke sudut dekat dispenser yang kini mengeluarkan suara seperti lumba-lumba tersedak kerupuk. "Wawan," bisiknya, matanya melirik ke arah kantor Pak Gurami. "Ini bukan soal filter. Ini soal dia." Dia menunjuk dengan dagunya ke arah akuarium Si Emas Bertopi. "Proyek Sirip Akhir… ini ada hubungannya dengan topi itu. Pak Gurami percaya topi itu bukan sekadar aksesori. Itu… antena."
+
+Antena? Untuk apa? Menangkap siaran TV kabel dari dasar laut? Pikiran itu melintas sebelum aku menyadari betapa naifnya aku. Di Kepala Maju Aquatics, penjelasan paling absurd biasanya yang paling mendekati kebenaran.
+
+## Sentuhan yang Mengubah Segalanya
+
+Pak Gurami sedang sibuk mencoba menenangkan filter bio-harmonik dengan menyanyikan lagu nina bobo Swedia kuno (jangan tanya), ketika sebuah ide—mungkin bukan ide yang brilian, tapi jelas sebuah ide—muncul di kepalaku yang terlalu antusias ini. Jika topi itu antena, mungkin posisinya kurang optimal? Mungkin perlu sedikit penyesuaian untuk menangkap sinyal... apa pun itu... dengan lebih baik?
+
+Dengan langkah seorang pahlawan yang tidak tahu apa yang dilakukannya (tipe pahlawan favoritku), aku mendekati meja Pak Gurami. Si Emas Bertopi menatapku dengan tatapan ikan mas koki klasiknya: campuran antara ketidakpedulian kosmik dan kemungkinan berpikir tentang pelet berikutnya. Dengan jari gemetar, aku meraih ke dalam air dan dengan sangat lembut… menyenggol topi bowler mungil itu. Sedikit saja. Mungkin hanya beberapa milimeter ke kiri.
+
+Hasilnya tidak seperti yang diharapkan. Atau mungkin, justru persis seperti yang seharusnya diharapkan di tempat ini.
+
+Lampu neon di langit-langit mulai berkedip-kedip liar seperti sedang disko dadakan. Mesin fotokopi di sudut ruangan tiba-tiba hidup dan mulai mencetak halaman demi halaman berisi resep gulai kepala ikan kakap dengan instruksi yang ditulis dalam bahasa Klingon. Dispenser air berhenti bersuara seperti paus dan mulai melantunkan lagu Gregorian dengan nada sumbang. Dan yang paling aneh, Mas Patin Santuy, yang biasanya hanya berkomentar soal kilap dahi, tiba-tiba berdiri tegak dan mendeklarasikan dalam bahasa Latin Klasik yang fasih, "Alea iacta est! O tempora, o mores! Ubi est mea kapas?" (Dadu telah dilempar! Oh zaman, oh adat! Di mana kapas saya?)
+
+Pak Gurami berhenti menyanyikan lagu nina bobo Swedia. Dia menoleh, matanya melebar. Dia melihat topi Si Emas yang sedikit miring. Dia melihat kekacauan di sekelilingnya. Ekspresi marah awalnya berubah menjadi… pemahaman?
+
+"Miring…" bisiknya. "Kenapa aku tidak pernah berpikir untuk membuatnya miring?"
+
+Ternyata, selama ini Pak Gurami tidak hanya terobsesi dengan potensi kognitif ikan. Dia secara tidak sengaja—saat mencoba memperbaiki radio lamanya dengan menempelkan antena darurat ke akuarium terdekat bertahun-tahun lalu—menangkap sinyal aneh. Sinyal yang dia yakini berasal dari kecerdasan luar angkasa. Sinyal yang, setelah bertahun-tahun penelitian menggunakan metode yang hanya bisa dipahami olehnya (dan mungkin oleh ikan itu sendiri), dia lacak sumbernya ke Si Emas Bertopi, terutama ketika memakai topi bowler itu (yang awalnya hanya lelucon kostum Halloween ikan).
+
+Semua pekerjaan di Kepala Maju Aquatics—analisis ekspresi, optimalisasi kedipan, pemolesan dahi—adalah usahanya yang putus asa dan serampangan untuk 'memperkuat' dan 'memahami' sinyal tersebut. Dia pikir ekspresi ikan adalah respons terhadap data, kedipan adalah kode biner, dan kilap dahi meningkatkan konduktivitas psiko-akuatik. Dan topi itu? Itu memang antena. Antena yang menangkap siaran dari stasiun radio bernama WKRK-9 di suatu tempat di Sabuk Kuiper, yang isinya hanya lawakan buruk tentang lubang hitam dan laporan harga pasar amonia beku secara real-time.
+
+Posisi miring topi yang tidak sengaja kusentuh itu, entah bagaimana, mengubah frekuensi penerimaan, membuat sinyalnya 'bocor' dan mengacaukan semua peralatan elektronik (dan Mas Patin). Tujuan 'inovatif' perusahaan ini, yang tersembunyi di balik jargon dan rutinitas aneh, adalah menjadi penerjemah radio antarplanet pertama di dunia, yang dijalankan oleh ikan mas bertopi.
+
+Dan aku? Aku, Wawan Piranha, sang Analis Ekspresi Mikro Wajah Ikan Mas Koki Divisi Pagi? Aku baru saja secara tidak sengaja merevolusi komunikasi intergalaksi (atau setidaknya, penerimaan lawakan alien tingkat rendah). Aku tidak bisa lebih bangga lagi. Mungkin aku bisa mengusulkan segmen baru untuk WKRK-9: "Puisi Absurdis dari Bumi". Pasti akan jadi hit. Pekerjaan ini benar-benar berada di garis depan!
+
+---
+
+**Illustration:** "A wide-eyed, slightly naive office worker (Wawan Piranha) beaming with misplaced pride, gently adjusting a tiny black bowler hat on a fat goldfish (Si Emas Bertopi) swimming in a fancy aquarium on a messy office desk. Around them, the office is in mild chaos: flickering fluorescent lights, a photocopier spewing pages with fish recipes in Klingon font, another coworker (Mas Patin Santuy) striking a dramatic pose and speaking Latin, and a nervous coworker (Mbak Teri Gelisah) frantically drawing chaotic graphs on a whiteboard showing blinking patterns leading to alien spaceships. The overall style is whimsical, slightly absurd, and brightly lit office environment. Focus on the interaction with the goldfish in the hat."

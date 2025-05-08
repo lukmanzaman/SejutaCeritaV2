@@ -1,0 +1,98 @@
+# Persekongkolan Filamen Vanila
+
+Purnomo Glepung bukanlah tipe orang yang secara aktif mencari petualangan, apalagi yang melibatkan perangkat penerangan. Hidupnya adalah simfoni lembut dari ketidaknyamanan minor: kaus kaki yang selalu kehilangan pasangannya di mesin cuci (ia curiga mesin cucinya adalah portal ke dimensi yang hanya dihuni kaus kaki tunggal), kopi pagi yang suhunya selalu salah tiga derajat Celcius (terlalu panas untuk diminum, terlalu dingin untuk dinikmati), dan bosnya yang memiliki kebiasaan menjelaskan metafora dengan metafora lain hingga semua makna lenyap dalam kabut kebingungan linguistik.
+
+Maka, ketika selembar brosur berwarna kuning pucat yang tampak mencurigakan menempel di sepatunya sepulang kerja—seperti permen karet yang kurang berkomitmen—Purnomo hanya mendesah. Brosur itu, dicetak dengan font yang tampaknya dipilih oleh seseorang yang baru saja menemukan tombol ‘WordArt’ dan sedikit terlalu bersemangat, mengiklankan "Kursus Kilat Efisiensi Luminositas Praktis: Menguak Rahasia Bohlam, Menuju Masa Depan Gemilang (dan Lebih Hemat Tagihan!)". Diselenggarakan oleh "Yayasan Sinar Terang Benderang Tapi Agak Redup Sebenarnya". Biayanya? "Hampir Gratis! (Ditambah biaya administrasi kecil, biaya sertifikat opsional tapi sangat direkomendasikan, iuran keanggotaan klub alumni eksklusif, dan donasi sukarela untuk pelestarian kunang-kunang)".
+
+Sesuatu dalam deskripsi itu—mungkin kombinasi antara jargon bombastis dan struktur biaya yang menyerupai jebakan finansial berlapis—membuat alarm internal Purnomo berbunyi. Bukan alarm bahaya yang nyaring, lebih seperti dengungan rendah kulkas tua yang mungkin akan mati kapan saja, tapi mungkin juga tidak. Namun, di sisi lain brosur, ada testimonial: "Hidup saya berubah setelah kursus ini! Sekarang saya bisa melihat debu di sudut ruangan yang sebelumnya tidak saya sadari!" - Wati C., Kolektor Debu Profesional (?).
+
+Entah karena kebosanan yang akut atau dorongan masokis halus yang sering membimbing keputusan-keputusan kecil dalam hidupnya, Purnomo memutuskan untuk mendaftar. Mungkin, pikirnya, ia bisa belajar sesuatu tentang mengapa lampu di kamar mandinya selalu berkedip tiga kali sebelum benar-benar menyala, seolah sedang mengirimkan kode Morse tentang penyesalan eksistensialnya. Plus, ia baru saja membeli termos baru yang sangat membosankan—berwarna krem pucat, mampu menahan suhu suam-suam kuku selama berjam-jam—dan ia merasa perlu membawanya ke suatu tempat. Mungkin kursus ini adalah takdir termosnya.
+
+## Babak Pertama: Kejanggalan di Aula Melati Wangi (Tapi Baunya Agak Apek)
+
+Lokasi kursus adalah Aula Serbaguna Melati Wangi, yang ironisnya lebih beraroma campuran kapur barus, cairan pembersih lantai generik, dan keputusasaan samar yang menempel di dinding bercat kusam. Udara terasa berat, seolah dipenuhi partikel-partikel teori konspirasi yang belum terucap. Kursi-kursi lipat logam disusun dalam barisan yang tidak presisi, menghadap panggung kecil tempat tiga sosok berdiri dengan canggung. Mereka adalah para instruktur.
+
+Yang pertama, Dr. Spektrum Silau, adalah seorang pria berperawakan kurus dengan kacamata tebal yang membiaskan cahaya dengan cara yang membuat matanya tampak berada di dua zona waktu berbeda. Ia mengenakan jas lab di atas kemeja batik, sebuah pilihan busana yang menyiratkan kebingungan fundamental tentang identitas profesional. Ia berbicara dengan rentetan jargon teknis yang begitu padat sehingga Purnomo curiga ia menelan kamus fisika kuantum dan sekarang sedang mengeluarkannya secara acak. "Fluktuasi fotonik inheren dalam matriks dioda pemancar cahaya modern," katanya dengan nada datar, seolah mengomentari cuaca, "menciptakan resonansi harmonik suboptimal jika tidak dikalibrasi dengan vektor intensitas kromatik yang tepat!" Beberapa peserta mengangguk-angguk dengan tampang serius, mungkin berharap osmosis pengetahuan akan terjadi.
+
+Di sebelahnya berdiri Mbak Candra Watt-son, seorang wanita dengan senyum permanen yang terlalu lebar dan antusiasme yang terasa sedikit... dipaksakan, seperti pemandu sorak yang diberi terlalu banyak minuman energi. Rambutnya dikuncir kuda begitu kencang hingga Purnomo khawatir tarikannya bisa mengubah rotasi bumi. "Filamen! Ah, filamen!" serunya dengan nada gembira yang tidak wajar. "Jiwa dari bohlam pijar! Arwah cahaya yang menari! Tidakkah kalian merasakan getarannya?" Ia memeluk sebuah bohlam pijar besar (yang tidak menyala) seolah itu adalah anak kucing yang hilang. Energinya begitu meluap hingga membuat Purnomo merasa lelah hanya dengan melihatnya.
+
+Instruktur ketiga adalah misteri berjalan. Namanya, menurut papan nama yang terlipat di meja, adalah Pak Redup Gulita. Ia tampak... tembus pandang di bagian tepinya. Kadang ia terlihat solid, kadang seperti gambar televisi dengan sinyal buruk. Ia tidak banyak bicara, hanya sesekali bergumam sesuatu yang terdengar seperti "entropi..." atau "tegangan permukaan ekspektasi..." sebelum tatapannya kembali kosong. Ia mungkin seorang filsuf mendalam, atau mungkin ia hanya lupa sarapan. Sulit dibedakan.
+
+Para peserta kursus sama eksentriknya. Ada seorang pria paruh baya dengan topi aluminium foil yang tersembunyi di balik peci ("Untuk menangkal gelombang pikiran bohlam jahat," bisiknya pada Purnomo). Ada seorang ibu-ibu yang tanpa henti merajut sesuatu yang tampak seperti penutup bohlam (bulb cozy) dari benang wol berwarna neon. Ada seorang akuntan yang tampak sangat tegang, membawa koper berisi entah apa, dan terus-menerus memeriksa arlojinya seolah takut terlambat untuk audit pajak alam semesta.
+
+Purnomo duduk di barisan belakang, memeluk termos kremnya yang berisi teh tawar suam-suam kuku. Itu adalah jangkar kewarasannya di lautan absurditas ini. Dr. Spektrum mulai menjelaskan "paradigma pergeseran lumen" menggunakan diagram alir yang lebih rumit dari silsilah kerajaan Eropa. Mbak Candra memimpin sesi "Menyalurkan Energi Positif ke Sirkuit Anda" yang melibatkan banyak gerakan tangan aneh dan afirmasi seperti "Saya adalah konduktor kebahagiaan yang efisien!" Pak Redup hanya berdiri diam, mungkin sedang melakukan fotosintesis internal.
+
+"Ah, termos!" Mbak Candra tiba-tiba menunjuk ke arah Purnomo saat sesi tanya jawab yang membingungkan. "Pastikan isinya tidak mengganggu medan kuantum ruangan, ya! Cairan dengan suhu ambivalen bisa menyebabkan distorsi fasa minor!" Purnomo hanya mengangguk bingung, memeluk termosnya lebih erat. Detail kecil yang aneh, pikirnya, tapi ia terlalu sibuk mencoba memahami mengapa Dr. Spektrum sekarang membahas hubungan antara siklus bulan dan umur LED.
+
+## Babak Kedua: Cahaya yang Menggelitik Saraf Tawa (Atau Saraf Lainnya)
+
+Setelah istirahat singkat yang diisi dengan air mineral merek "Aqua Pura Fotonika" (rasanya seperti air biasa, tapi dengan harga premium dan klaim molekuler yang meragukan), sesi praktik dimulai. Tujuannya: memasang "Bohlam Revolusioner Hemat Energi Super Efisien 'Nyala Terus'", produk eksklusif dari Yayasan. Bohlam-bohlam itu tampak biasa saja, seperti bohlam LED standar, tapi saat dipegang terasa sedikit... lengket? Dan memancarkan dengungan frekuensi sangat rendah yang hanya bisa dirasakan di ujung jari dan gigi geraham.
+
+Proses pemasangannya jauh dari kata sederhana. Dr. Spektrum mengeluarkan cetak biru rumit yang katanya adalah "Diagram Penyelarasan Medan Energi Domestik". Ternyata, bohlam tidak bisa asal dipasang. Harus diputar searah jarum jam sebanyak 3.14 putaran (konstanta Pi, tentu saja), sambil menggumamkan mantra "Lux Fiat, Tagihan Susut" (Jadilah Terang, Tagihan Menyusut), dan harus sejajar dengan "garis ley imajiner" yang ditandai di lantai aula dengan selotip isolasi murahan.
+
+"Pastikan polaritas spiritual Anda selaras dengan terminal positif!" seru Mbak Candra dengan riang, mendemonstrasikan cara memegang bohlam dengan dua jari sambil berdiri dengan satu kaki. Purnomo mencoba menirunya, hampir kehilangan keseimbangan dan menjatuhkan termosnya.
+
+Saat bohlam-bohlam khusus itu mulai menyala satu per satu, suasana di aula berubah. Cahayanya memang terang, tapi memiliki kualitas aneh, seperti cahaya matahari yang disaring melalui puding vanila. Dengungannya menjadi sedikit lebih jelas, seperti nyamuk kosmik yang berdengung di tepi kesadaran.
+
+Dan para peserta mulai bertingkah aneh. Akuntan yang tegang tiba-tiba mengeluarkan semir sepatu dari kopernya dan mulai menggosok sepatunya dengan intensitas obsesif, bergumam tentang "kilap optimal" dan "depresiasi aset alas kaki". Ibu perajut mulai memasukkan potongan-potongan kawat tipis ke dalam rajutan penutup bohlamnya, menciptakan benda yang tampak seperti senjata abad pertengahan mini. Pria bertopi aluminium foil mulai berbicara cepat tentang bagaimana frekuensi cahaya ini selaras dengan transmisi dari satelit pengontrol pikiran di Jupiter.
+
+Purnomo sendiri merasakan dorongan aneh dan tak tertahankan untuk merapikan kursi-kursi di sekitarnya berdasarkan warna karat pada kakinya. Kemudian, muncul keinginan kuat untuk mengurutkan arsip berdasarkan abjad, padahal ia tidak punya arsip apa pun di sana. Ia melawan dorongan itu dengan susah payah, meneguk teh tawarnya yang suam-suam kuku dari termos kremnya. Rasa hambar dan suhu netral itu seolah menjadi penawar sementara bagi keanehan yang merayap di udara.
+
+Di sudut ruangan, Purnomo melihat Dr. Spektrum berbicara ke perangkat komunikasi yang tampak seperti gabungan telepon putar tua dan kalkulator ilmiah. "Fase Gamma-Tau aktif," bisiknya pelan. "Subjek heterogen menunjukkan tingkat kepatuhan yang diharapkan... kecuali Subjek Glepung. Resistensi terdeteksi. Mungkinkah variabel tak terkendali... minuman dalam wadah krem itu? Analisis spektral cairan diperlukan..." Dr. Spektrum melirik ke arah Purnomo dan termosnya dengan tatapan penuh perhitungan, sebelum kembali fokus pada diagram garis ley.
+
+## Babak Ketiga: Misteri Termos dan Konspirasi Watt Rendah
+
+Waktu istirahat kedua terasa lebih menegangkan. Dengungan bohlam 'Nyala Terus' kini menjadi latar konstan, seperti tinitus massal. Kue-kue yang disajikan ("Biskuit Fotonik Rendah Entropi") terasa seperti karton beraroma vanila. Purnomo mencoba mencari sudut yang tidak terlalu terang, berharap bisa menjernihkan pikirannya.
+
+Ia tanpa sengaja mendengar percakapan antara dua peserta dari kursus angkatan sebelumnya, yang tampaknya hadir sebagai "mentor".  
+"…setelah lulus, produktivitas saya di MegaKorpora Efisiensi Total naik 300%!" kata seorang pria dengan senyum kaku. "Sekarang saya bisa memproses formulir T-7B/Alpha dalam tidur saya!"  
+"Benar," timpal wanita di sebelahnya, matanya berkaca-kaca aneh. "Dan lingkungan di Distrik Sub-Urban Ceria jadi sangat harmonis sejak semua orang mengganti bohlam mereka. Tidak ada lagi keluhan tentang jadwal pembuangan sampah!"
+
+MegaKorpora Efisiensi Total? Distrik Sub-Urban Ceria? Nama-nama itu terdengar seperti sesuatu dari novel distopia yang ditulis oleh birokrat yang terlalu banyak minum kopi. Purnomo merinding. Mungkinkah kursus ini bukan sekadar penipuan finansial atau pemujaan bohlam aneh? Mungkinkah ini… lebih besar?
+
+Saat ia merenung, Pak Redup Gulita tiba-tiba muncul di sebelahnya, seolah baru saja memadat dari udara. "Frekuensinya," gumamnya pelan, menatap bohlam di langit-langit dengan tatapan menerawang, "menyatu dengan jaringan kepuasan kotamadya... mengoptimalkan... kepatuhan..."  
+"Pak Redup!" Mbak Candra muncul entah dari mana, senyumnya menegang. "Waktunya sesi meditasi filamen! Jangan membocorkan... eh, maksud saya, jangan membuat peserta bingung dengan detail teknis lanjutan!" Ia menarik Pak Redup menjauh, yang tampak menguap sedikit di bagian tepinya saat ditarik.
+
+Purnomo kembali ke kursinya, pikirannya berpacu. Jaringan kepuasan kotamadya? Kepatuhan? Bohlam-bohlam ini bukan sekadar hemat energi, mereka adalah alat… pengendali pikiran? Atau setidaknya, pengendali mood? Untuk membuat orang menjadi pekerja yang lebih efisien dan warga negara yang lebih penurut? Absurditas situasinya begitu besar hingga hampir lucu, jika tidak begitu mengerikan.
+
+Tiba-tiba, terjadi keributan di depan. Dr. Spektrum tampak panik. "Kunci pas filamen! Kunci pas filamen nomor 7-Gamma hilang!" serunya, menggeledah sakunya dengan panik. "Kita tidak bisa melanjutkan kalibrasi akhir tanpa itu!" Semua perhatian teralih pada pencarian kunci pas filamen fiktif (Purnomo yakin benda itu tidak pernah ada). Akuntan menawarkan untuk melakukan audit inventaris alat, ibu perajut memeriksa rajutannya kalau-kalau kunci pas itu tersangkut, pria bertopi aluminium foil menuduh kaum Agarthan mencurinya melalui portal mini. Ini adalah pengalihan perhatian yang sempurna, Purnomo menyadari. Sementara semua orang sibuk dengan kunci pas imajiner, dengungan halus dari bohlam semakin kuat, dan rasa ingin Purnomo untuk melakukan pekerjaan administratif yang membosankan semakin tak tertahankan. Ia hampir saja menawarkan diri untuk menyusun ulang brosur kursus berdasarkan kepadatan tinta.
+
+## Babak Keempat: Teh Tawar Sebagai Senjata Pemusnah Kebosanan Massal
+
+Sesi terakhir diumumkan sebagai "Puncak Sinkronisasi Kolektif: Menjadi Satu dengan Arus Efisiensi". Semua peserta diminta berdiri, bergandengan tangan dalam lingkaran besar di bawah cahaya vanila yang kini terasa menyesakkan. Dengungan bohlam 'Nyala Terus' telah mencapai nada yang membuat gigi Purnomo bergemeletuk.
+
+"Rasakan aliran efisiensi!" seru Mbak Candra, matanya bersinar dengan semangat yang tidak sehat. "Biarkan produktivitas mengisi jiwa Anda! Abaikan keraguan! Rangkullah formulir!"  
+Dr. Spektrum memegang sebuah remot kontrol aneh dengan satu tombol merah besar bertuliskan "AKTIFKAN KEPATUHAN OPTIMAL". Pak Redup berdiri di sudut, tampak bergetar pelan.
+
+Purnomo merasa意志nya terkuras. Gambaran tumpukan dokumen yang perlu diarsipkan, email yang harus dibalas dengan frasa standar, laporan pengeluaran yang harus diisi – semuanya tampak begitu menarik, begitu… memuaskan. Keinginan untuk menjadi roda gigi kecil yang efisien dalam mesin birokrasi raksasa terasa luar biasa. Ia melihat akuntan di sebelahnya tersenyum блаженно, bergumam tentang rekonsiliasi bank. Ibu perajut mulai menggumamkan pola rajutan yang monoton.
+
+Perlawanan terakhir Purnomo adalah naluri kikuknya yang sudah mendarah daging. Saat ia mencoba menyesuaikan genggamannya pada tangan pria bertopi aluminium foil (yang terasa dingin dan sedikit lembap), sikunya secara tidak sengaja menyenggol termos krem kesayangannya yang diletakkan di kursi di belakangnya.
+
+Termos itu jatuh dengan gerakan lambat yang dramatis. Tutupnya terbuka di udara, dan isinya—teh tawar suam-suam kuku yang hambar dan netral secara termal—menyembur keluar dalam lengkungan yang tidak mengesankan, mendarat tepat di atas kotak kontrol utama lampu-lampu 'Nyala Terus'. Kotak itu, sebuah perangkat rumit penuh kabel warna-warni, tombol misterius, dan layar kecil yang menampilkan grafik aneh, tampak seperti sesuatu yang dirakit di garasi oleh insinyur gila dengan anggaran terbatas.
+
+Terjadi percikan api. Bukan ledakan dramatis, lebih seperti kembang api yang kecewa. Kotak kontrol mengeluarkan suara mendesis sedih. Ternyata, sistem kelistrikan super canggih (atau setidaknya, super rumit) dari Yayasan Sinar Terang Benderang Tapi Agak Redup Sebenarnya sangat sensitif terhadap cairan yang tidak memiliki profil termal atau rasa yang pasti. Teh tawar yang netral dan suam-suam kuku adalah anomali yang tidak dapat diproses oleh logika absurd sistem tersebut.
+
+Bohlam-bohlam 'Nyala Terus' mulai berkedip liar, berganti-ganti antara cahaya vanila yang menenangkan dan strobo ungu yang mengganggu. Dengungannya berubah menjadi serangkaian bunyi 'bip' dan 'bup' yang tidak harmonis, seperti modem dial-up yang sedang mengalami krisis paruh baya.
+
+Efek pengendali mood/pikiran itu pecah seketika. Lingkaran tangan terlepas. Para peserta tersentak, melihat sekeliling dengan ekspresi bingung, seolah baru saja bangun dari mimpi aneh tentang efisiensi administratif.  
+"Apa yang terjadi?" tanya akuntan itu, mengerutkan kening. "Mengapa saya ingin sekali menyeimbangkan neraca aula ini?"  
+"Rajutan saya… ada kawatnya?" seru ibu perajut dengan ngeri, mulai mengurainya dengan panik.  
+"Reptilian! Mereka mengacaukan frekuensinya!" teriak pria bertopi aluminium foil, menunjuk-nunjuk langit-langit. "Atau mungkin teh itu!"
+
+## Babak Kelima: Epilog Redup dan Pertanyaan Menggantung
+
+Kekacauan adalah kata yang terlalu sopan untuk menggambarkan apa yang terjadi selanjutnya. Aula Melati Wangi berubah menjadi panggung komedi absurd yang tak terkendali. Peserta yang baru sadar mulai menuntut pengembalian dana (termasuk biaya sertifikat opsional dan donasi kunang-kunang).
+
+Para instruktur bereaksi dengan cara mereka masing-masing. Dr. Spektrum berlari mondar-mandir, meneriakkan instruksi teknis yang saling bertentangan ("Balikkan polaritas fluks! Tidak, maksud saya, defragmentasi matriks foton! Cek sekring kuantum!"). Mbak Candra mencoba menenangkan massa dengan memimpin nyanyian tentang "kedamaian lumen", tetapi ia lupa liriknya di tengah jalan dan malah mulai bersenandung lagu pop lawas dengan nada sumbang.
+
+Dan Pak Redup Gulita? Ia melakukan hal yang paling sesuai dengan namanya. Perlahan, ia menjadi semakin transparan, tepiannya memudar, hingga akhirnya ia lenyap begitu saja, hanya menyisakan sedikit aroma ozon dan pertanyaan menggantung tentang sifat keberadaannya. Mungkin ia kembali ke dimensinya, atau mungkin ia hanya pergi ke toilet dan tersesat di lorong.
+
+Di tengah keributan itu, Purnomo Glepung mengambil termosnya yang kini penyok dan bernoda teh. Ia menyelinap keluar dari Aula Melati Wangi (yang baunya kini bertambah aroma kepanikan dan listrik statis), meninggalkan di belakangnya sebuah eksperimen sosial-luminoteknikal yang gagal total.
+
+Beberapa minggu kemudian, Purnomo duduk di mejanya di kantor. Hidup kembali ke rutinitas ketidaknyamanan minornya yang familier. Namun, ada yang berbeda. Pihak manajemen gedung baru saja memasang lampu hemat energi baru di seluruh lantai. Lampu-lampu itu memancarkan cahaya putih yang efisien dan… dengungan yang sangat samar. Hampir tak terdengar, tapi ada. Purnomo melirik ke termos barunya—kali ini berwarna biru cerah dan berisi teh jahe hangat dengan sedikit gula—dengan tatapan waspada. Mungkin paranoia, mungkin sisa efek kursus, tapi ia merasa perlu penangkal.
+
+Apakah MegaKorpora Efisiensi Total nyata? Apakah Distrik Sub-Urban Ceria benar-benar ada, dihuni oleh warga yang bahagia secara artifisial berkat bohlam? Apakah teh tawar suam-suam kuku adalah kunci perlawanan terhadap tirani efisiensi halus? Purnomo tidak tahu pasti. Yang ia tahu hanyalah, lain kali ia melihat brosur kursus yang mencurigakan, ia akan memilih untuk menghadapi kaus kakinya yang hilang saja. Itu terasa lebih aman. Dan mungkin, hanya mungkin, ia akan mulai mempertimbangkan lilin. Setidaknya lilin tidak berdengung dengan niat tersembunyi.
+
+---
+
+**Illustration:** "An absurdly complex control panel, sparking weakly after being splashed by lukewarm tea from a plain beige thermos lying on its side. In the background, a chaotic scene unfolds in a dilapidated community hall: eccentric people (one wearing a tinfoil hat under a peci, another frantically unravelling a knitted bulb cozy embedded with wires, a tense accountant demanding a refund) look confused under flickering, strangely colored LED bulbs. One instructor, a woman with an overly enthusiastic smile, tries to lead a calming chant amidst the chaos. Another instructor, a man in a lab coat over a batik shirt, shouts conflicting jargon while gesturing wildly. A third instructor is subtly fading out of existence in a corner. The overall style is humorous, slightly retro-sci-fi, and chaotic."

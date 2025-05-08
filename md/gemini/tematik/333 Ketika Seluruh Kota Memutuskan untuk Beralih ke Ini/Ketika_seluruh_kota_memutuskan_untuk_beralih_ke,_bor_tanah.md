@@ -1,0 +1,89 @@
+# Kegemparan Spiral di Kota Keriukulum
+
+Namaku Jatmiko Linglung. Sebagian besar hidupku kuhabiskan di Perpustakaan Umum Keriukulum, sebuah bangunan megah yang ironisnya lebih terkenal karena koleksi tungau debunya yang beragam ketimbang buku-bukunya. Aku adalah kepala—dan satu-satunya—staf di departemen klasifikasi partikel udara halus, sebuah posisi yang kubuat sendiri setelah menyadari bahwa lebih banyak orang bersin di dekat rak sejarah lokal daripada di dekat novel roman picisan. Tugasku, sederhananya, adalah memahami debu. Debu itu logis. Debu itu bisa diprediksi. Debu tidak pernah tiba-tiba memutuskan untuk mengubah seluruh tatanan alam semesta hanya karena salah dengar siaran radio. Tidak seperti warga Keriukulum lainnya.
+
+Semua dimulai pada suatu Selasa pagi yang lembap, jenis pagi di mana kelembapan udara terasa seperti baru saja menelan handuk basah. Radio tua di sudut ruang baca perpustakaan, yang biasanya hanya menyiarkan suara statis yang menenangkan dan sesekali lagu keroncong lawas, tiba-tiba menggelegar dengan suara serak Walikota Pringgodani Reksohastungkoro. Bapak Walikota adalah sosok yang, terus terang saja, berkomunikasi dengan cara yang membuat ramalan cuaca terlihat seperti instruksi manual perakitan yang jelas. Beliau gemar perumpamaan yang melibatkan fauna eksotis dan peralatan dapur yang sudah tidak diproduksi sejak Perang Dunia Pertama.
+
+"Warga Keriukulum yang saya banggakan!" suara Walikota terdengar berderak, diselingi bunyi kresek-kresek yang mungkin suara tupai menggerogoti kabel pemancar atau memang efek suara yang disengaja untuk menambah kesan dramatis. "Kita berada di ambang... kresek... sebuah era baru! Era pembaharuan... krosok... yang menuntut kita untuk menggali lebih dalam! Menggali potensi terpendam... ngiiik... sampai ke akar masalah yang sesungguhnya! Kita harus... zzzt... fokus pada penetrasi... kresek-pop... mendasar! Mulai hari ini, mari kita semua beralih ke... BRRRZZZZTTT... bor tanah!"
+
+Hening sejenak di seluruh kota, hanya menyisakan suara dengungan radio yang kini kembali ke siaran statis favoritnya. Lalu, perlahan tapi pasti, seperti kecambah yang menembus aspal, sebuah gagasan mulai berakar di benak kolektif Keriukulum. Bor tanah. Tentu saja. Kenapa tidak terpikirkan sebelumnya? Solusi untuk semua masalah: ekonomi lesu, got mampet, bahkan misteri hilangnya kaus kaki kiri setiap kali mencuci. Jawabannya adalah bor tanah.
+
+Aku sendiri, Jatmiko Linglung, awalnya agak skeptis. Bor tanah? Di perpustakaan? Apa yang mau dibor? Rak buku? Lantai marmer peninggalan kolonial? Atau mungkin kepala pembaca yang mendengkur terlalu keras? Namun, skeptisismeku segera tenggelam dalam gelombang antusiasme kolektif yang anehnya sangat terorganisir. Keriukulum, kota yang sebelumnya dikenal karena kerupuk udang berbentuk bintang laut bersin dan festival layang-layang tahunan yang selalu berakhir dengan semua layang-layang tersangkut di menara jam, kini memiliki fokus baru. Fokus yang berputar, berisik, dan agak destruktif.
+
+## Revolusi Berulir di Setiap Sudut
+
+Dalam hitungan hari, Keriukulum bertransformasi. Toko-toko kelontong mulai menjual berbagai macam mata bor di samping telur dan terasi. Toko pakaian memamerkan gaun malam bermotif spiral pengeboran dan dasi dengan gambar bor tanah ukuran penuh. Ibu Laksmi Gergaji, pemilik warung makan "Soto Sekrup" yang legendaris (nama itu sudah ada sebelum kegilaan ini, sebuah kebetulan kosmik yang membingungkan), dengan cepat beradaptasi. Menunya kini mencakup "Nasi Goreng Galian", "Sayur Asem Inti Bumi", dan hidangan penutup andalan barunya, "Puding Lumpur Minyak dengan Saus Oli Sintetis Rasa Vanila". Aku pernah mencobanya sekali. Rasanya persis seperti namanya, yang entah bagaimana justru membuatnya semakin populer.
+
+Jalanan kota menjadi simfoni baru yang memekakkan telinga. Suara klakson mobil digantikan oleh deru mesin bor. Orang-orang tidak lagi berjalan kaki; mereka mengebor jalan pintas melalui taman kota, trotoar, bahkan sesekali dinding rumah tetangga (yang dianggap sebagai bentuk silaturahmi yang agak agresif). Sepeda dimodifikasi dengan bor mini di bagian depan, bukan untuk tujuan praktis, melainkan sebagai pernyataan mode. Memiliki bor terbesar dan paling berisik menjadi simbol status baru.
+
+Di perpustakaan, aku mencoba mempertahankan sedikit kewarasan. Aku menolak memasang bor di meja informasiku, meskipun ada tekanan halus dari Komite Keindahan Bor Kota (KKBBK) yang baru dibentuk. Sebaliknya, aku mulai mengklasifikasikan jenis-jenis serbuk kayu dan logam yang terbawa angin dari aktivitas pengeboran di luar. Ini memberiku semacam ketenangan palsu. Aku bahkan menemukan serbuk dari jenis kayu yang sudah punah di Keriukulum, berasal dari meja mahoni tua yang tampaknya dibor oleh seseorang hanya karena menghalangi pemandangan bor tetangga. Sungguh tragis, tapi setidaknya menghasilkan sampel debu yang menarik.
+
+Namun, ada satu benda yang diam-diam kusimpan di laci mejaku: sebuah bor tanah mainan bertenaga baterai, hadiah ulang tahun dari keponakanku bertahun-tahun lalu. Warnanya oranye terang, bisa mengeluarkan suara "ngiiing" yang lucu jika ditekan tombolnya, dan ujung bornya terbuat dari plastik tumpul. Aku menyimpannya bukan karena ikut arus, tapi karena benda itu mengingatkanku pada masa sebelum Keriukulum memutuskan bahwa melubangi planet adalah hobi nasional yang baru. Benda kecil itu tampak begitu konyol dan tidak pada tempatnya di tengah kegilaan ini, seperti titik koma di tengah kalimat yang hanya berisi tanda seru.
+
+## Munculnya Sang Nabi Pengeboran
+
+Di tengah euforia pengeboran ini, muncullah sosok yang seolah ditakdirkan untuk memimpin Keriukulum menuju kedalaman baru (secara harfiah): Profesor Agastya Borologi. Tidak ada yang tahu dari mana dia berasal. Suatu hari dia tidak ada, keesokan harinya dia sudah berdiri di alun-alun kota, mengenakan jubah laboratorium yang dihiasi gambar mata bor berkilauan, memberikan ceramah tentang "Filosofi Pengeboran Transendental".
+
+"Saudara-saudara seperjuangan dalam lumpur!" serunya dengan suara bariton yang meyakinkan, "Kalian telah mengambil langkah pertama yang mulia! Tapi ingat, pengeboran bukanlah sekadar aktivitas fisik, melainkan sebuah perjalanan spiritual! Setiap putaran mata bor membawa kita lebih dekat pada kebenaran hakiki yang tersembunyi di bawah permukaan realitas superfisial kita!"
+
+Profesor Agastya, yang gelar "Borologi"-nya tampaknya ia anugerahkan sendiri, dengan cepat menjadi idola. Dia membuka kursus-kursus seperti "Meditasi Getaran Bor Tingkat Lanjut", "Feng Shui Lubang Bor untuk Kemakmuran", dan "Menafsirkan Mimpi Melalui Pola Galian". Tentu saja, semua kursus ini memerlukan biaya pendaftaran yang tidak sedikit dan pembelian "Kit Pengeboran Pencerahan" eksklusif darinya (yang isinya mencurigakan mirip dengan peralatan standar yang dijual di toko bangunan, hanya saja dikemas ulang dalam kotak beludru ungu).
+
+Aku menghadiri salah satu ceramahnya, sebagian karena penasaran, sebagian lagi karena perpustakaan sepi sekali (semua orang sibuk mengebor sesuatu). Aku duduk di belakang, di antara kerumunan yang terpukau, mencatat dengan cermat di buku agendaku.
+
+"Esensi sejati," Profesor Agastya melanjutkan, matanya berkilat-kilat, "adalah memahami kekosongan yang diciptakan oleh bor! Lubang itu bukanlah ketiadaan, melainkan potensi! Potensi untuk diisi dengan... yah, dengan lebih banyak pengeboran, tentu saja!"
+
+Aku menulis di buku catatanku: "Profesor tampaknya menyamakan pengeboran dengan pencerahan. Argumennya mengandung beberapa lompatan logika yang signifikan. Perlu diverifikasi apakah jubahnya tahan api. Tercium bau oli samar dari arah podium." Aku merasa ada sesuatu yang tidak beres, tapi suara deru bor serempak dari luar jendela seolah menenggelamkan keraguanku dalam kebisingan kolektif. Mungkin aku saja yang belum menggali cukup dalam.
+
+## Retakan di Permukaan (dan di Bawahnya)
+
+Namun, seperti halnya fondasi yang terus-menerus digerogoti, struktur sosial (dan fisik) Keriukulum mulai menunjukkan tanda-tanda keretakan. Pengeboran yang serampangan dan tanpa koordinasi mulai menimbulkan masalah. Pertama, pipa-pipa air bawah tanah pecah satu per satu, menciptakan geyser-geyser dadakan di tengah jalan yang oleh sebagian warga dianggap sebagai "atraksi air mancur bor interaktif". Pasokan air bersih menjadi langka, tapi anehnya penjualan minuman bersoda rasa oli justru meningkat.
+
+Kemudian, tanah mulai ambles di beberapa titik. Sebuah toko roti terkenal tiba-tiba miring sepuluh derajat ke kiri, membuat semua kue tartnya meluncur ke satu sisi. Pemiliknya, alih-alih panik, justru mengiklankannya sebagai "Kue Tart Gravitasi Khas Keriukulum". Ekonomi yang tadinya diharapkan membaik justru anjlok. Industri kerupuk udang berbentuk bintang laut bersin bangkrut total karena tidak ada yang tertarik lagi pada makanan ringan yang tidak bisa digunakan untuk melubangi sesuatu.
+
+Keluhan mulai terdengar, awalnya hanya bisik-bisik, lalu semakin keras. Namun, Profesor Agastya selalu punya jawaban. "Ini adalah ujian!" serunya dalam rapat darurat dewan kota (yang kini semua kursinya dilengkapi bor kecil di sandaran lengannya). "Tanah ambles? Itu karena getaran pengeboran kita belum cukup harmonis! Pipa pecah? Itu tanda bahwa energi bumi sedang menyesuaikan diri dengan frekuensi baru kita! Solusinya? Lebih banyak mengebor! Lebih dalam! Lebih serempak!"
+
+Dan entah bagaimana, warga Keriukulum percaya. Mereka membeli bor yang lebih besar, mata bor yang lebih mahal, dan mengikuti kursus "Sinkronisasi Getaran Kolektif" dari Profesor Agastya (dengan biaya tambahan, tentu saja). Kegilaan ini tampaknya tidak memiliki dasar logika, tapi begitulah Keriukulum. Kami mungkin lambat dalam memahami ironi, tapi kami sangat cepat dalam mengadopsi tren absurd secara massal.
+
+Sementara itu, aku di perpustakaan mulai merasa ada yang aneh dengan ingatanku sendiri. Aku menemukan catatan-catatan di mejaku yang tidak kuingat pernah kutulis. Satu catatan berbunyi: "Jangan lupa periksa arsip siaran radio minggu lalu. Ada sesuatu tentang... perumpamaan...?" Tapi aku tidak bisa mengingat kenapa aku menulisnya atau apa maksudnya. Mungkin efek samping dari menghirup terlalu banyak debu bor. Atau mungkin aku hanya terlalu lelah mencoba memahami dunia yang berputar di luar kendali. Aku lebih sering bermain dengan bor mainan oranyeku di laci, menekan tombolnya untuk mendengar suara "ngiiing" yang menenangkan di tengah kekacauan.
+
+## Festival Pengeboran Akbar dan Penemuan yang Mengguncang
+
+Puncak dari era bor tanah Keriukulum adalah rencana penyelenggaraan "Festival Pengeboran Akbar". Idenya sederhana sekaligus mengerikan: pada hari yang ditentukan, tepat pukul dua belas siang, seluruh warga kota akan menyalakan bor mereka secara serempak dan mengebor tanah di depan rumah masing-masing selama satu jam penuh. Tujuannya, menurut Profesor Agastya, adalah untuk "menyelaraskan getaran kota dengan inti bumi dan membuka portal menuju kemakmuran abadi" (atau setidaknya membuat lubang yang sangat besar).
+
+Persiapan festival berlangsung gegap gempita. Lampu-lampu jalan diganti dengan lampu sorot berkekuatan industri yang diarahkan ke bawah. Alun-alun kota dipasangi sistem pengeras suara raksasa yang akan menyiarkan hitungan mundur dan musik mars pengeboran yang diciptakan khusus untuk acara ini. Aku sendiri diminta oleh KKBBK untuk "mendekorasi" perpustakaan dengan gulungan kabel bor bekas dan beberapa mata bor raksasa yang dipinjam dari museum geologi (yang sekarang diubah namanya menjadi Museum Borologi Terapan).
+
+Sehari sebelum festival, saat aku sedang mencoba menggantung mata bor berkarat seberat tiga puluh kilogram di atas pintu masuk perpustakaan (sebuah tugas yang jelas melanggar semua peraturan keselamatan kerja perpustakaan), aku tidak sengaja menyenggol tumpukan kotak arsip tua di sudut ruang penyimpanan. Kotak-kotak itu jatuh berdebam, isinya berhamburan: kaset-kaset audio usang, map-map berdebu, dan gulungan kertas menguning.
+
+Di antara kekacauan itu, sebuah kaset menarik perhatianku. Labelnya ditulis tangan dengan gaya tulisan Walikota Pringgodani yang seperti cakar ayam: "Pidato Pembaharuan Mendalam - Draft Awal (Jangan Dipakai!!! Terlalu Banyak Metafora Burung Unta!)". Tiba-tiba, catatan samar yang kutemukan di mejaku kembali terngiang: "periksa arsip siaran radio... perumpamaan..."
+
+Dengan tangan sedikit gemetar, aku mencari pemutar kaset tua di gudang—benda yang kuanggap artefak prasejarah di era bor tanah ini. Aku memasukkan kaset itu, menekan tombol 'play', dan mendengarkan.
+
+Suara Walikota terdengar jelas, tanpa gangguan statis. "...dan karena itu, warga Keriukulum, kita harus berani berubah tanah pikiran kita! Menggali potensi inovasi, bukan secara harfiah tentu saja, tapi secara metaforis! Kita perlu boros tanah kreativitas kita untuk menemukan solusi baru! Fokus pada... eh... ber-otak nanah... bukan, maksud saya, berotak cerdas! Ya, itu dia! Mari kita semua beralih ke... berbenah tanah air kita!"
+
+Hening. Aku memutar ulang bagian akhir itu. Berbenah tanah air. Bukan bor tanah. Seluruh kegilaan ini, seluruh revolusi spiral yang mencengkeram Keriukulum, ternyata hanyalah hasil dari kombinasi fatal: sinyal radio yang buruk, artikulasi Walikota yang amburadul, dan kecenderungan kolektif warga Keriukulum untuk mendengar apa yang ingin mereka dengar (atau apa yang terdengar paling aneh). Bukti kesalahpahaman itu ada di sini sepanjang waktu, tersembunyi di depan mata, di dalam perpustakaan tempat aku bekerja, terkubur di bawah arsip yang kuabaikan karena terlalu sibuk mengklasifikasikan debu hasil kegilaan itu sendiri.
+
+## Antiklimaks yang Bergetar
+
+Aku berlari keluar perpustakaan, kaset di tangan, mencoba menghentikan Festival Pengeboran Akbar yang akan dimulai kurang dari satu jam lagi. Alun-alun sudah penuh sesak. Warga berdiri siaga di samping bor mereka, wajah mereka tegang penuh antisipasi. Profesor Agastya berdiri di panggung utama, jubahnya berkilauan di bawah lampu sorot, siap memberikan aba-aba terakhir.
+
+"Lima... empat... tiga..." suara dari pengeras suara menggema.
+
+Aku berteriak, mencoba menjelaskan, mengacungkan kaset itu. Tapi suaraku tenggelam oleh deru ribuan mesin bor yang mulai dinyalakan sebagai pemanasan. Tidak ada yang mendengarkan. Mereka terlalu fokus pada lubang yang akan mereka ciptakan.
+
+"...dua... satu... BOR!"
+
+Getaran yang dihasilkan sungguh luar biasa. Tanah berguncang hebat. Aku terlempar ke belakang, kaset terlepas dari tanganku dan pecah berkeping-keping di aspal. Lampu-lampu sorot berkedip-kedip liar. Dari bawah tanah terdengar suara gemuruh yang mengerikan, bukan suara inti bumi yang terbuka, melainkan suara infrastruktur kota yang akhirnya menyerah total.
+
+Dan kemudian, hening. Semua bor mati serempak. Listrik padam total. Satu-satunya suara adalah desahan kolektif kebingungan dan bunyi kriuk samar dari beberapa bangunan yang mulai miring lebih jauh.
+
+Di tengah kegelapan dan keheningan yang canggung itu, sesuatu yang kecil dan oranye menggelinding dari sakuku dan jatuh ke salah satu retakan besar di tanah. Bor mainanku. Ia mendarat tepat di atas pipa utama saluran pembuangan yang baru saja pecah, menyumbat lubang itu dengan sempurna. Secara tidak sengaja, benda paling konyol dan tidak berguna di era bor tanah ini justru melakukan satu-satunya tindakan konstruktif hari itu.
+
+Apa yang terjadi setelah itu agak kabur dalam ingatanku (mungkin efek getaran tadi, atau mungkin aku hanya memilih untuk tidak mengingatnya terlalu jelas). Profesor Agastya menghilang secara misterius di tengah kekacauan, meninggalkan tagihan kursus yang belum dibayar dan jubah bornya yang tersangkut di antena radio kota. Walikota Pringgodani muncul entah dari mana, tampak bingung mengapa semua orang memegang bor, lalu memberikan pidato baru tentang pentingnya "merajut kembali benang-benang komunitas dengan jarum kesabaran" yang hanya menambah kebingungan.
+
+Keriukulum tidak pernah benar-benar kembali normal, karena memang tidak pernah benar-benar normal sejak awal. Tapi era bor tanah telah berakhir, meninggalkan kota yang penuh lubang, pipa rusak, dan tumpukan bor bekas yang kini tidak tahu harus diapakan. Beberapa warga mencoba mengubah bor mereka menjadi pot bunga atau rak buku, dengan hasil yang beragam. Ibu Laksmi kembali ke menu Soto Sekrup klasiknya, meskipun kadang-kadang masih menawarkan "Es Lumpur Bekas Galian" sebagai menu spesial.
+
+Dan aku? Aku kembali ke perpustakaan, ke duniaku yang penuh debu dan katalog. Aku masih mengklasifikasikan partikel udara, tapi sekarang dengan apresiasi baru terhadap ketidakpastian. Aku tidak pernah menemukan semua kepingan kaset pidato Walikota itu, dan mungkin itu lebih baik. Terkadang, kebenaran yang utuh bisa lebih merusak daripada kesalahpahaman yang paling absurd sekalipun. Aku hanya menyimpan satu pengingat dari masa itu: sebuah retakan kecil di lantai marmer dekat mejaku, tempat bor mainan oranye itu jatuh. Sebuah pengingat bahwa kadang-kadang, solusi paling tak terduga datang dari tempat yang paling tidak masuk akal, tersembunyi di depan mata, seperti debu di rak buku yang menunggu untuk diklasifikasikan.
+
+---
+
+**Illustration:** "A chaotic city square in Keriukulum during the 'Great Drilling Festival'. Thousands of eccentric townspeople in spiral-patterned clothes are poised with oversized, noisy drills aimed at the ground. In the center, a flamboyant 'professor' in a lab coat adorned with drill bit symbols gestures wildly from a stage. The ground is cracked, buildings tilt precariously, and geysers of water erupt from broken pipes. Amidst the chaos, a small, meek librarian (Jatmiko Linglung) desperately holds up a broken cassette tape, unheard. In the foreground, a bright orange toy drill comically plugs a large crack in the ground. The style is whimsical, absurd, and slightly unsettling, capturing the Douglas Adams-esque humor."

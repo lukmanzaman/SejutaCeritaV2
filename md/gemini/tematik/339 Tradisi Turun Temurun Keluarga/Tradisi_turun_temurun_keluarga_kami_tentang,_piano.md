@@ -1,0 +1,81 @@
+# Sonata Sumbang Gigi Geraham Kakek Buyut
+
+## Kedatangan Takdir Berbentuk Dentang Minor
+
+Gondo Rengkeng menatap kalender di dinding kamarnya dengan perasaan campur aduk antara mual samar dan firasat buruk yang spesifik. Tanggal tiga belas bulan depan dilingkari dengan spidol merah menyala oleh ayahnya, Pak Probo Rengkeng, seorang pria yang memandang kehidupan sebagai serangkaian spreadsheet yang perlu diseimbangkan dan jadwal yang harus ditaati dengan presisi militer. Lingkaran merah itu bukan menandai hari libur nasional atau kunjungan ke dokter gigi (meskipun Gondo diam-diam berharap begitu), melainkan hari ulang tahunnya yang ketiga belas. Dan di Keluarga Rengkeng, ulang tahun ketiga belas bukan sekadar perayaan bertambahnya usia; itu adalah gerbang menuju ritual sakral, absurd, dan sedikit mengerikan yang dikenal sebagai "Ujian Harmoni Pemakaman".
+
+Tradisi turun-temurun Keluarga Rengkeng, yang asal-usulnya diselimuti kabut tebal kesalahpahaman dan cerita nenek yang semakin tidak koheren seiring waktu, menyatakan bahwa setiap anggota keluarga, pada makan malam pertama setelah ulang tahun ketiga belas mereka, wajib mempersembahkan interpretasi solo dari "Mars Pemakaman" karya Chopin di atas piano pusaka keluarga. Piano ini, yang secara tidak resmi dijuluki "Tuts Gading Gigi" oleh generasi Rengkeng yang lebih sinis (termasuk Gondo), adalah sebuah instrumen yang tampak seperti hasil persilangan antara peti mati era Victoria dan lemari es yang gagal desain. Konon, kayunya berasal dari pohon nangka tunggal yang selamat dari tiga sambaran petir langsung dan satu insiden hampir tertabrak gerobak siomay keliling. Yang lebih meresahkan, beberapa tuts putihnya yang menguning legendaris terbuat dari koleksi gigi palsu Kakek Buyut Eustachius Rengkeng, yang hilang secara misterius setelah insiden diplomatis yang melibatkan seekor angsa yang sangat teritorial dan argumen sengit tentang kualitas roti gambang terbaik di kota.
+
+Kegagalan dalam Ujian Harmoni Pemakaman tidak berakibat pengucilan sosial atau kehilangan warisan (keluarga Rengkeng tidak punya banyak warisan selain piano itu dan tumpukan tagihan pajak properti yang membingungkan). Konsekuensinya jauh lebih aneh dan, dalam banyak hal, lebih memalukan. Pelanggar tradisi diwajibkan memakai topi berbentuk kembang kol raksasa selama tujuh hari penuh, termasuk saat tidur dan mandi (ada topi kembang kol tahan air khusus untuk itu). Gondo bergidik membayangkan dirinya berjalan ke sekolah dengan hiasan kepala sayuran hijau subur. Reputasinya sebagai kolektor tutup botol limun edisi terbatas yang disegani (di kalangan sesama kolektor tutup botol limun edisi terbatas, yang jumlahnya bisa dihitung dengan jari satu tangan tukang kayu yang kurang beruntung) akan hancur seketika.
+
+## Resonansi Aneh dan Formulir yang Hilang
+
+Rumah Keluarga Rengkeng sendiri seolah bersekongkol menambah kecemasan Gondo. Bangunan itu berdiri sedikit miring ke kiri, hasil dari keputusan impulsif Kakek Buyut Eustachius untuk membangun di atas bekas rawa yang diklaimnya "memiliki karakter". Akibatnya, berjalan di lorong terasa seperti menaiki kapal feri saat cuaca buruk, dan semua perabotan harus diganjal dengan koleksi buku telepon lama atau potongan kayu acak agar tidak meluncur ke satu sisi ruangan. Piano Tuts Gading Gigi berdiri dengan angkuh (atau mungkin hanya miring secara struktural) di ruang tamu, memancarkan aura debu kuno dan ancaman musikal yang samar.
+
+Latihan piano Gondo adalah sebuah epik penderitaan tersendiri. Guru pianonya, Bu Siska, adalah seorang wanita bertubuh mungil dengan obsesi aneh pada acar bawang bombay. Dia hanya menerima pembayaran dalam bentuk toples-toples acar bawang bombay buatannya sendiri, yang resepnya dia jaga lebih ketat daripada kode nuklir. Masalahnya, Bu Siska memiliki teori pengajaran yang melibatkan "menyelaraskan energi jari dengan medan kuantum bawang". Ini sering kali berarti Gondo harus memainkan tangga nada sambil menyeimbangkan sepotong acar bawang di punggung tangannya. Hasilnya bisa ditebak: lebih banyak acar mendarat di tuts piano daripada nada yang benar keluar dari instrumen itu.
+
+"Rasakan vibrasinya, Gondo!" seru Bu Siska suatu sore, sementara Gondo berjuang memainkan intro "Mars Pemakaman" yang terdengar lebih seperti kucing berkelahi di atas tumpukan kaleng kosong. "Biarkan aroma tajam bawang membimbing jemarimu menuju kesedihan melodis yang hakiki!"
+
+Gondo hanya bisa mengangguk pasrah, diam-diam bertanya-tanya apakah Chopin pernah membayangkan karyanya akan diasosiasikan dengan umbi-umbian yang difermentasi. Piano itu sendiri tampaknya memiliki pendapatnya sendiri tentang latihan ini. Terkadang, saat Gondo menekan tuts tertentu – terutama salah satu tuts gigi palsu Kakek Buyut yang terlihat sedikit lebih longgar dari yang lain – piano itu tidak mengeluarkan nada sama sekali, melainkan suara mendesis pelan seperti radio rusak yang mencoba menangkap siaran dari dimensi lain, atau kadang suara mirip bebek tercekik. Bu Siska menganggap ini sebagai "pelepasan energi negatif instrumen" dan menyuruh Gondo mengulang bagian itu sambil memvisualisasikan bawang bombay yang lebih besar.
+
+Di tengah kekacauan musikal ini, Pak Probo Rengkeng menambah lapisan stres birokratis. Dia bersikeras bahwa setiap sesi latihan harus didokumentasikan dalam "Formulir Kemajuan Jari 7B/Revisi 4", sebuah dokumen empat halaman yang menanyakan hal-hal seperti "Tingkat Kelembaban Jari Kelingking Kiri (Skala 1-10)" dan "Jumlah Kesalahan Nada Minor per Menit Kuadrat". Masalah muncul ketika Pak Probo, dalam kepanikan karena salah meletakkan stapler kesayangannya (yang memiliki nomor seri dan jadwal pembersihan rutin), secara tidak sengaja membuang satu bundel Formulir 7B/Rev.4 yang sudah diisi Gondo ke tempat sampah daur ulang kertas, yang kemudian diambil oleh petugas kebersihan yang mengira itu adalah instruksi origami yang sangat rumit. Kepanikan melanda Pak Probo. Bagaimana dia bisa mengukur kemajuan Gondo tanpa data historis? Bagaimana dia bisa membuat grafik pie chart efisiensi jari mingguan? Dunia keteraturan Pak Probo runtuh.
+
+Sementara itu, Ibu Laksmi Rengkeng, seorang pelukis abstrak yang karyanya sering dikira sebagai tumpahan sarapan yang artistik, mencoba membantu Gondo dengan caranya sendiri. Dia percaya bahwa kunci memahami musik adalah melalui warna. Dia mulai melukis "interpretasi visual" dari "Mars Pemakaman" langsung di dinding kamar Gondo menggunakan palet warna yang sebagian besar terdiri dari selai stroberi, saus barbekyu, dan sedikit kunyit bubuk untuk "aksen optimisme tragis". Kamar Gondo kini menyerupai TKP di pabrik selai.
+
+## Versi Nenek dan Bisikan dari Masa Lalu
+
+Sumber kebingungan terbesar, bagaimanapun, adalah Oma Ratmi, nenek Gondo dari pihak ibu. Oma Ratmi adalah matriark keluarga yang ceria namun pelupa, dan ingatannya tentang asal-usul tradisi piano berubah setiap kali ditanya. Dialah saksi kunci sejarah keluarga, namun kesaksiannya lebih mirip kaleidoskop cerita yang terus berubah.
+
+Suatu hari, Oma Ratmi bersumpah bahwa Kakek Buyut Eustachius memulai tradisi ini setelah mendapat ilham dalam mimpi dari arwah Beethoven, yang mengeluh bahwa musiknya terlalu ceria dan butuh lebih banyak nada minor pemakaman. Seminggu kemudian, dia dengan yakin menyatakan bahwa piano itu adalah hadiah dari sirkus keliling sebagai ganti rugi karena salah satu gajah mereka secara tidak sengaja duduk di atas gerobak es krim Kakek Buyut. Versi favorit Gondo adalah ketika Oma Ratmi berbisik konspiratif bahwa piano itu sebenarnya adalah mesin waktu yang disamarkan, dan memainkan "Mars Pemakaman" dengan benar akan membuka portal ke era Dinosaurus ("Hati-hati jangan sampai salah nada, Cung," pesannya, "Nanti kamu malah berakhir di rapat dewan direksi perusahaan asuransi abad ke-22. Membosankan sekali di sana.").
+
+"Tapi Oma," Gondo mencoba mengklarifikasi suatu sore, di sela-sela menghindari olesan selai Bu Laksmi dan mengisi Formulir 7B/Rev.5 (yang kini menyertakan pertanyaan tentang "Potensi Interferensi Aroma Acar Bawang"), "Kemarin Oma bilang Kakek Buyut belajar piano dari seekor tupai yang bisa bicara?"
+
+Oma Ratmi menyesap teh melatinya, matanya menerawang. "Oh, itu? Itu versi hari Selasa, Nak. Hari ini hari Rabu. Hari Rabu adalah hari cerita tentang alien penjelajah waktu yang menukar teknologi warp drive mereka dengan resep rahasia sambal terasi keluarga kita. Piano ini adalah bagian dari kesepakatan. Mereka butuh sesuatu untuk menaruh remot kontrol antar galaksinya." Dia menunjuk ke salah satu tuts gigi palsu yang agak longgar. "Itu dia tombolnya. Tapi jangan ditekan sembarangan."
+
+Gondo mulai merasa curiga. Cerita Oma Ratmi terlalu banyak dan terlalu fantastis. Ditambah lagi, suara desisan aneh dan sensasi longgar pada tuts gigi palsu itu semakin sering terasa. Apakah Oma Ratmi, dalam kekacauannya, secara tidak sengaja mengatakan sesuatu yang mendekati kebenaran? Atau apakah itu hanya efek samping dari terlalu banyak menghirup uap acar bawang Bu Siska?
+
+Didorong oleh rasa ingin tahu dan keputusasaan untuk menghindari topi kembang kol, Gondo memutuskan untuk melakukan penyelidikan sendiri. Dia mulai menggeledah loteng rumah yang miring itu, sebuah tempat yang dipenuhi tumpukan barang-barang Rengkeng dari generasi ke generasi: koleksi perangko bergambar jamur Kakek Buyut, mesin jahit yang hanya bisa menjahit pola zig-zag terbalik, dan setidaknya lima kerangka payung yang rusak secara misterius. Di sudut berdebu, di dalam sebuah koper kulit buaya palsu yang terkunci, dia menemukan sebuah buku catatan kecil bersampul beludru hijau lumut. Itu adalah buku harian Kakek Buyut Eustachius Rengkeng.
+
+Dengan jantung berdebar, Gondo berhasil membuka kunci koper menggunakan jepit rambut yang dia pinjam (tanpa izin) dari laci rias Bu Laksmi. Halaman-halaman buku harian itu rapuh dan berbau seperti campuran kapur barus dan penyesalan samar. Tulisan tangan Kakek Buyut rapi namun sedikit miring, mungkin karena dia menulisnya di rumah yang juga miring. Gondo membolak-balik halaman, mencari petunjuk tentang piano dan tradisi terkutuk itu.
+
+Sebagian besar isinya adalah keluhan tentang harga lobak di pasar, sketsa kasar angsa yang tampak marah, dan resep-resep eksperimental yang melibatkan ubi jalar dan jinten. Namun, di bagian akhir, Gondo menemukan sebuah entri yang relevan, tertanggal beberapa hari setelah piano itu tiba di rumah:
+
+"Piano baru ini sungguh merepotkan. Berat sekali. Aku hanya ingin tempat menaruh koleksi gigi palsuku yang berharga setelah insiden angsa itu. Kenapa juga aku harus belajar memainkan lagu pemakaman menyedihkan itu? Siapa itu Shop-Pan? Aku hanya salah dengar instruksi dari Nyonya Wilhelmina sebelah saat dia memberiku resep kue bolu pandan andalannya! Dia bilang 'campurkan chopan gula halus', bukan 'mainkan Chopin'! Sekarang seluruh keluarga mengira aku penggemar musik muram. Dan tuts gigi palsu itu... rasanya agak longgar. Mungkin sebaiknya aku selipkan catatan resep bolu pandan itu di baliknya, untuk jaga-jaga kalau aku lupa lagi."
+
+Gondo ternganga. Jadi, seluruh tradisi keluarga yang sakral dan menakutkan itu... hanyalah hasil dari kesalahpahaman resep kue bolu? Kakek Buyut Eustachius tidak pernah bermaksud memulai ritual musik pemakaman. Dia hanya butuh tempat aman untuk menyimpan gigi palsunya dan salah dengar instruksi membuat kue! Dan tuts gigi palsu yang longgar itu... tempat dia menyembunyikan resepnya?
+
+## Malam Pertunjukan dan Kejutan di Balik Gigi
+
+Malam makan malam ulang tahun ketiga belas Gondo tiba lebih cepat dari perkiraan jadwal Pak Probo (yang menyebabkan sedikit kepanikan karena grafik proyeksi kedatangannya meleset 0.7%). Suasana di ruang makan terasa tegang, meskipun Bu Laksmi mencoba mencairkannya dengan menyajikan hidangan utama di atas piring yang dia lukis sendiri dengan motif "Kegelisahan Eksistensial Kentang Tumbuk". Pak Probo memeriksa arlojinya setiap tiga puluh detik. Oma Ratmi bergumam tentang kemungkinan serangan mendadak dari bajak laut waktu.
+
+Setelah hidangan penutup (kue bolu pandan, ironisnya, dibuat oleh Bu Laksmi menggunakan resep Nyonya Wilhelmina yang ditemukan kembali), saatnya tiba. Semua mata tertuju pada Gondo. Pak Probo mengeluarkan Formulir Penilaian Akhir (Formulir 8C/Final). Bu Laksmi menyiapkan kanvas baru dan selai nanas. Oma Ratmi menyilangkan jari, mungkin untuk menangkal alien atau memastikan portal waktu terbuka ke tujuan yang benar.
+
+Dengan langkah berat, Gondo mendekati Tuts Gading Gigi. Piano itu tampak lebih mengancam dari biasanya di bawah cahaya lampu gantung yang berayun sedikit karena kemiringan rumah. Dia duduk di bangku piano yang salah satu kakinya diganjal kamus tebal sinonim-antonim. Dia menarik napas panjang, mencium aroma samar debu, kayu tua, dan sisa-sisa acar bawang Bu Siska.
+
+Dia meletakkan jari-jarinya di atas tuts. Keheningan menyelimuti ruangan, hanya dipecahkan oleh suara detak jam dinding dan gumaman Pak Probo tentang standar deviasi ketukan metronom. Gondo mulai memainkan intro "Mars Pemakaman". Nada-nada awal keluar dengan ragu-ragu, sedikit fals, tapi setidaknya dikenali sebagai musik, bukan suara unggas tertekan.
+
+Dia terus bermain, pikirannya terbagi antara konsentrasi pada partitur (yang beberapa bagiannya tertutup bercak saus barbekyu), ingatan akan entri buku harian Kakek Buyut, dan bayangan mengerikan topi kembang kol. Saat dia mencapai bagian di mana tuts gigi palsu yang longgar itu harus ditekan, dia ragu sejenak. Inikah saatnya?
+
+Dengan sedikit tekanan ekstra, dia menekan tuts itu.
+
+Tidak ada suara desisan kali ini. Tidak ada suara bebek. Sebaliknya, terdengar bunyi klik pelan, dan tuts gigi palsu itu sedikit terangkat dari dudukannya. Gondo berhenti bermain. Semua orang menatapnya.
+
+Dengan jari gemetar, Gondo mencungkil tuts gigi palsu itu. Benar saja, di rongga kecil di bawahnya, terlipat rapi selembar kertas kecil yang sudah menguning. Itu bukan remot kontrol antar galaksi. Itu adalah...
+
+"Resep Bolu Pandan Nyonya Wilhelmina!" seru Gondo, mengangkat kertas itu tinggi-tinggi. "Tradisi ini bohong! Kakek Buyut hanya salah dengar! Dia tidak suka Chopin, dia suka kue bolu!"
+
+Keheningan total menyelimuti ruang makan. Pak Probo menjatuhkan Formulir 8C/Final-nya. Bu Laksmi membekukan kuas selainya di udara. Oma Ratmi mengerjap.
+
+Lalu, Pak Probo memungut formulirnya. "Kesalahpahaman resep? Tidak ada dalam prosedur standar operasi keluarga Rengkeng. Ini... ini... tidak terjadwal!"
+
+Bu Laksmi tiba-tiba tersenyum lebar. "Jadi... nuansa muram itu sebenarnya tentang keinginan terpendam akan manisnya pandan? Ini membuka interpretasi artistik yang baru!" Dia mulai mengoleskan selai nanas dengan semangat baru ke kanvasnya.
+
+Oma Ratmi tertawa terbahak-bahak. "Sudah kubilang piano ini penuh rahasia! Mungkin resep itu kode untuk portal waktu? Coba mainkan nada sesuai urutan bahan-bahannya, Cung!"
+
+Dan Gondo? Dia merasakan beban berat terangkat dari pundaknya. Tidak ada topi kembang kol. Tidak ada lagi latihan dengan acar bawang. Dia bebas. Dia melihat piano Tuts Gading Gigi, bukan lagi sebagai instrumen penyiksaan, tetapi sebagai monumen absurditas keluarganya yang aneh dan, entah bagaimana, attachable.
+
+Malam itu, tidak ada lagi "Mars Pemakaman". Sebagai gantinya, Keluarga Rengkeng memutuskan untuk mencoba membuat bolu pandan menggunakan resep yang baru ditemukan. Hasilnya agak bantat dan sedikit gosong (karena Pak Probo mencoba menerapkan prinsip manajemen proyek pada proses pengovenan), tetapi mereka memakannya dengan gembira diiringi suara Gondo yang iseng menekan tuts-tuts piano secara acak, menghasilkan simfoni sumbang yang anehnya terdengar pas di rumah miring mereka. Tradisi mungkin telah runtuh, tetapi kekacauan Rengkeng yang familiar tetap utuh, sekarang dengan aroma pandan yang samar.
+
+---
+
+**Illustration:** "An eccentric family in a slightly tilted living room gathered around an old, ornate piano. A teenage boy (Gondo) holds up a loose piano key made of a fake tooth, revealing a tiny rolled-up paper recipe inside. His father, a man in a suit, looks shocked and drops a clipboard full of forms. His mother, an artsy woman, pauses mid-painting on a nearby canvas using jam. His grandmother beams, looking conspiratorial. The piano itself looks slightly menacing and dusty. Absurd, humorous, detailed cartoon style."

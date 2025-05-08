@@ -1,0 +1,91 @@
+# Hikayat Obeng Fusia Pak Murtado
+
+## Anomali Statistik di Kecamatan Sekrup Kendor
+
+Kecamatan Sekrup Kendor adalah tempat di mana hukum fisika tampaknya mengambil cuti panjang dan logika seringkali ditemukan sedang menyeruput kopi di warung sambil membaca koran kemarin lusa. Lampu lalu lintas, misalnya, terkenal mengubah warna bukan berdasarkan waktu atau volume kendaraan, tetapi berdasarkan tingkat kecemasan kolektif pengemudi yang menunggu. Semakin banyak yang gelisah, semakin lama lampu merah menyala, seolah-olah menyerap energi negatif untuk bertahan hidup. Kantor kecamatan itu sendiri, sebuah bangunan peninggalan kolonial yang lelah, sedikit miring ke barat daya, sebuah fakta yang oleh pejabat setempat dijelaskan bukan karena masalah struktural, melainkan sebagai "penyesuaian feng shui proaktif terhadap pergeseran lempeng tektonik minor yang belum terdeteksi."
+
+Di tengah-tengah ketidakteraturan yang telah menjadi norma inilah, hiduplah sosok yang telah mencapai status mitos lokal: Pak Murtado Kuncoro. Legenda urban—atau lebih tepatnya, legenda kecamatan—menyebutkan bahwa Pak Murtado menjalani hidupnya hanya dengan satu benda. Bukan rumah, bukan pekerjaan tetap, bukan bahkan sepasang sandal jepit cadangan. Hanya sebuah obeng.
+
+Tentu saja, klaim ini sering disambut dengan kerutan dahi atau tawa skeptis oleh pendatang baru. Namun, bagi penduduk asli Sekrup Kendor, keberadaan Pak Murtado dan obengnya adalah bagian tak terpisahkan dari lanskap surealis mereka, sama normalnya dengan sungai yang kadang mengalir mundur saat musim kemarau atau patung pahlawan lokal di alun-alun yang tangannya secara misterius berganti posisi setiap bulan purnama ketiga.
+
+Narator kisah ini—yang kredibilitasnya mungkin setara dengan ramalan cuaca berbasis pola terbang capung—pernah mendengar selentingan bahwa kondisi Pak Murtado ini bermula dari sebuah insiden traumatik yang dikenal sebagai "Tragedi Lemari Es Dua Pintu Berdansa Samba". Detailnya kabur dan kontradiktif; ada yang bilang lemari es itu tiba-tiba hidup dan menjual semua perabotan Pak Murtado untuk membeli tiket kapal pesiar, sementara versi lain menyebutkan Pak Murtado kalah taruhan filosofis dengan lemari es tersebut mengenai makna kebahagiaan, dengan konsekuensi kehilangan semua harta benda kecuali alat yang paling sering ia gunakan untuk mencoba (dan gagal) memperbaiki si lemari es. Apapun kebenarannya, hasilnya tetap sama: Pak Murtado dan obengnya.
+
+Dan ini bukan sembarang obeng. Oh, bukan. Itu adalah sebuah obeng Phillips ukuran sedang, dengan gagang plastik berwarna pink fusia yang sudah pudar di beberapa bagian, tampak seperti permen karet yang sudah dikunyah terlalu lama. Yang paling mencolok adalah ujung logamnya yang sedikit, namun jelas, bengkok ke kanan. Kebengkokan ini, menurut gosip yang beredar di warung kopi Bu Tumini (yang kopinya terkenal bisa membuat orang melihat masa depan, meskipun biasanya hanya masa depan tentang penyesalan memesan kopi tersebut), adalah hasil dari sebuah pertarungan epik antara Pak Murtado, kaleng biskuit Khong Guan edisi lebaran yang menolak dibuka, dan seekor kucing oranye milik tetangga yang memiliki pandangan sinis terhadap integritas struktural kaleng tersebut. Obeng inilah satu-satunya pendamping hidup Pak Murtado.
+
+## Filosofi Putar Kanan Kencangkan, Putar Kiri Kendurkan
+
+Bagaimana seseorang bisa "hidup" hanya dengan obeng? Pertanyaan logis ini seringkali menguap begitu saja di udara Sekrup Kendor yang penuh anomali. Pak Murtado, seorang pria paruh baya dengan rambut yang tampaknya selalu menentang gravitasi dan ekspresi wajah yang datar seperti permukaan meja biliar, memiliki caranya sendiri.
+
+Untuk makan, misalnya, ia sering terlihat di pasar buah, tidak membeli, melainkan menawarkan "jasa pengencangan sekrup kios" kepada para pedagang. Biasanya, tidak ada sekrup yang kendor, tapi Pak Murtado akan mengetuk-ngetuk pilar kios dengan obeng pink-nya, mengeluarkan suara "kencangkan" yang meyakinkan, dan sebagai gantinya menerima beberapa buah pisang atau sebiji mangga. Terkadang, ia terlihat sedang 'bernegosiasi' dengan mesin penjual minuman otomatis yang terkenal rewel di depan kantor pos, menggunakan ujung obengnya yang bengkok untuk menekan kombinasi tombol rahasia yang hanya ia yang tahu (atau mungkin mesin itu kasihan padanya), menghasilkan sebotol limun hangat sebagai imbalan.
+
+Membayar tagihan adalah tantangan lain. Kantor pembayaran lokal memiliki loket khusus untuk "Transaksi Non-Standar," yang biasanya melayani orang yang ingin membayar pajak bumi dan bangunan dengan sekarung ubi jalar atau menukar denda tilang dengan puisi haiku. Pak Murtado adalah pelanggan tetap. Ia akan mendekati loket, menyerahkan lembar tagihan (yang entah bagaimana selalu berhasil ia dapatkan), lalu dengan khidmat mengetuk-ngetuk meja loket dengan obengnya—dua ketukan pendek, satu panjang, jeda, tiga ketukan pendek—sebuah kode Morse aneh yang entah bagaimana diterjemahkan oleh petugas loket (seorang pria bernama Pak Bejo yang matanya selalu setengah terpejam) sebagai "Lunas." Bagaimana sistem ini bekerja adalah misteri yang lebih besar daripada mengapa ayam menyeberang jalan di Sekrup Kendor (jawabannya: karena trotoarnya miring ke arah warung sate ayam).
+
+Interaksi sosialnya juga unik. Pak Murtado jarang berbicara. Komunikasinya sebagian besar dilakukan melalui obeng. Menunjuk arah dilakukan dengan mengacungkan obeng. Mengungkapkan persetujuan adalah dengan mengangguk sambil memutar obeng searah jarum jam di udara. Ketidaksetujuan? Putaran berlawanan arah jarum jam. Ekspresi kebingungan yang mendalam? Menyeimbangkan obeng secara vertikal di ujung jarinya. Anehnya, orang-orang di Sekrup Kendor tampaknya memahami bahasa isyarat obeng ini dengan sempurna.
+
+Tentu saja, ada skeptis. Bu Lilis Penasaran, tetangga sebelah lahan kosong tempat Pak Murtado sering terlihat 'bermeditasi' (duduk bersila sambil memoles obengnya dengan daun talas), awalnya menganggapnya gila. "Masa hidup cuma modal obeng, Mas? Itu kan nggak logis!" serunya pada tukang sayur keliling. Tapi seiring waktu, setelah menyaksikan Pak Murtado 'membayar' tagihan listriknya dan 'memperbaiki' gerobak siomay Pak Kumis yang mogok hanya dengan beberapa ketukan obeng (yang secara kebetulan bersamaan dengan Pak Kumis menendang ban gerobaknya), Bu Lilis mulai berubah pikiran. Mungkin, pikirnya, ada kebijaksanaan mendalam di balik kesederhanaan ekstrem ini.
+
+## Sensasi Minimalis dan Mimpi Birokrasi
+
+Kehidupan Pak Murtado yang tenang dan absurd berubah drastis ketika Mbak Sekar Wangi Inspirasi datang ke Sekrup Kendor. Mbak Sekar adalah seorang influencer gaya hidup dan penulis blog semi-terkenal dengan nama pena "Napas Pagi Pencerahan". Ia datang mencari cerita unik untuk konten terbarunya, dan legenda Pak Murtado langsung menarik perhatiannya.
+
+Setelah 'wawancara' singkat (yang sebagian besar terdiri dari Mbak Sekar berbicara dengan antusias sementara Pak Murtado merespons dengan berbagai putaran dan ketukan obeng), Mbak Sekar langsung menulis artikel viral berjudul: "Revolusi Obeng Pink: Pak Murtado Kuncoro, Guru Zen Minimalisme yang Menemukan Kebahagiaan Hanya dengan Satu Alat!"
+
+Artikel itu meledak. Dibagikan ribuan kali di media sosial. Sekrup Kendor mendadak menjadi tujuan wisata spiritual bagi kaum urban yang lelah dengan kepemilikan barang. Turis-turis berdatangan, membawa kamera dan buku catatan, berharap menyerap aura kebijaksanaan Pak Murtado. Mereka mengamatinya dari jauh saat ia 'bernegosiasi' dengan mesin limun, mencatat gerak-gerik obengnya seolah itu adalah mudra suci. Beberapa bahkan mulai mencoba "Diet Obeng"—hanya membawa obeng selama sehari, yang biasanya berakhir dengan frustrasi, kelaparan, dan jari yang tergores.
+
+Bu Lilis Penasaran, yang tadinya skeptis, kini menjadi murid nomor satu Pak Murtado. Ia membuka warung kecil di depan rumahnya yang menjual "Obeng Pencerahan" (obeng biasa yang dicat pink) dan menawarkan lokakarya "Menemukan Sekrup Jiwa Anda". Tentu saja, Pak Murtado tidak pernah mengajarinya apa pun, tapi Bu Lilis merasa mendapat 'transfer energi kebijaksanaan' hanya dengan berada di dekatnya.
+
+Namun, popularitas ini membawa masalah baru dalam bentuk birokrasi. Bapak Suparman Kertas, S.Sos. (Sarjana Sosialisasi Sekrup, mungkin?), kepala Seksi Pendataan Aset Bergerak dan Tetap Non-Esensial dari Kantor Kecamatan Sekrup Kendor, merasa terganggu. Data Pak Murtado adalah sebuah anomali yang merusak keindahan spreadsheet-nya.
+
+"Pak Murtado," kata Bapak Suparman pada suatu pagi yang cerah ketika ia mencegat Pak Murtado di dekat patung pahlawan yang tangannya kini menunjuk ke arah toko es krim, "data Anda tidak valid secara statistik. Formulir F-OBG-07B Revisi 3.14 jelas menyatakan bahwa setiap warga negara produktif harus memiliki minimal dua item dalam inventarisasi aset bergerak non-properti per kapita. Sistem kami dirancang untuk pluralitas, Pak! Pluralitas! Bagaimana saya bisa memasukkan 'Obeng (1)' ke dalam kolom 'Aset Lain-lain (Sebutkan minimal dua)'?"
+
+Pak Murtado hanya menatapnya datar, lalu perlahan mengangkat obeng pink-nya dan mengetuk-ngetuk udara di depan hidung Bapak Suparman: pendek-pendek-panjang, panjang-pendek-panjang.
+
+Bapak Suparman menghela napas, mengeluarkan buku panduan saku berjudul "Menerjemahkan Bahasa Isyarat Obeng untuk Pemula". Ia membolak-balik halaman. "Ah, ini dia... 'Saya menolak secara sopan namun tegas untuk berpartisipasi dalam sistem kategorisasi artifisial yang membatasi potensi ekspresi kepemilikan individual'?" Bapak Suparman memijat pelipisnya. "Pak Murtado, ini bukan soal filosofi, ini soal integritas data! Bagaimana jika semua orang memutuskan hanya punya satu barang? Bayangkan kekacauan sensusnya! Pikirkan dampaknya pada perhitungan PDB per kapita! Statistik bisa runtuh!"
+
+Pak Murtado merespons dengan memutar obengnya berlawanan arah jarum jam dengan sangat lambat.
+
+"Oh, jadi Anda tidak peduli dengan runtuhnya statistik?" Bapak Suparman tampak putus asa. "Baiklah, Pak Murtado. Demi kelancaran administrasi, saya perintahkan Anda untuk segera mengakuisisi minimal satu barang lagi! Terserah apa saja! Peniti! Karet gelang! Selembar tisu bekas! Apapun! Yang penting jumlahnya jadi dua!"
+
+Pak Murtado hanya mengangkat bahu, lalu menggunakan obengnya untuk menggaruk punggungnya yang gatal, sebelum berjalan pergi meninggalkan Bapak Suparman yang bergumam tentang anomali dan formulir yang tidak kooperatif.
+
+## Krisis Gerbang Sekrup Anti-Maling Level Dewa
+
+Kehidupan di Sekrup Kendor kembali ke ritme absurdnya, meskipun kini dengan tambahan turis-turis aneh yang mencoba berkomunikasi dengan tiang listrik menggunakan kunci inggris. Sampai suatu hari, bencana melanda. Bukan bencana alam biasa seperti banjir atau gempa bumi. Ini adalah bencana khas Sekrup Kendor: Gerbang Masuk Utama Kecamatan macet total.
+
+Gerbang ini bukan gerbang biasa. Itu adalah proyek prestise kepala desa sebelumnya (yang menghilang secara misterius setelah diduga mencoba membayar pajak dengan koleksi tutup botol langka). Gerbang otomatis super canggih ini dinamai "Gerbang Benteng Sekrup Anti-Maling Level Dewa Mark II", dilengkapi dengan sensor laser, pemindai retina (yang sering salah mengira mata kucing sebagai mata pejabat), dan sistem penguncian berlapis yang menggunakan sekrup titanium khusus yang konon hanya bisa dibuka dengan alat dari masa depan atau doa yang sangat khusyuk. Pagi itu, setelah sebuah truk pengangkut durian mencoba menerobos karena remnya blong (dan berhasil dihentikan oleh sistem keamanan gerbang yang menyemprotkan busa pemadam api beraroma lavender), gerbang itu macet dalam posisi tertutup rapat. Tidak ada yang bisa masuk, tidak ada yang bisa keluar.
+
+Panik melanda. Truk sayur tertahan di luar, pasokan kopi Bu Tumini menipis, dan Bapak Suparman Kertas terjebak di dalam, terpisah dari formulir-formulirnya yang tercinta di kantor. Para ahli dipanggil: tukang kunci terbaik se-kabupaten (gagal), tim insinyur dari ibu kota (mereka hanya berdebat tentang jenis logam sekrupnya selama tiga jam), bahkan seorang dukun lokal yang mencoba membuka gerbang dengan mantra dan kepulan asap kemenyan (yang hanya membuat sensor asap gerbang berbunyi nyaring).
+
+Hari berganti sore. Penduduk mulai gelisah. Turis-turis minimalis mulai mempertanyakan pilihan hidup mereka. Di tengah keputusasaan itulah, Bu Lilis Penasaran mendapat ilham. "Pak Murtado!" serunya. "Hanya Pak Murtado yang bisa menyelamatkan kita!"
+
+Semua mata tertuju pada Bu Lilis. Awalnya ada keraguan, tapi mengingat rekam jejak Pak Murtado dalam menyelesaikan masalah-masalah aneh di kecamatan (seperti saat ia 'memperbaiki' sinyal TV satu kampung dengan menancapkan obengnya ke pot bunga kaktus), orang-orang mulai setuju. Pak Murtado dicari dan ditemukan sedang 'berkomunikasi' dengan patung pahlawan (patung itu tampaknya mengeluh tentang burung merpati).
+
+## Klimaks Fusia dan Interpretasi Fleksibel
+
+Pak Murtado dibawa ke gerbang yang macet. Kerumunan menahan napas. Mbak Sekar Wangi Inspirasi sudah siap dengan kamera ponselnya, siap merekam momen "kebijaksanaan obeng dalam aksi". Bapak Suparman Kertas, yang terjebak di sisi dalam gerbang, menempelkan wajahnya ke celah sempit, berharap spreadsheet-nya baik-baik saja.
+
+Pak Murtado mendekati panel kontrol gerbang yang tampak rumit dan mengintimidasi. Ia mengabaikan tombol-tombol berwarna-warni dan layar sentuh yang menampilkan pesan error dalam tiga bahasa (termasuk bahasa Klingon, entah kenapa). Matanya tertuju pada satu titik di bagian bawah panel, tersembunyi di balik plakat peringatan "Dilarang Keras Mencungkil Dengan Benda Tajam Apapun!". Di sana, nyaris tak terlihat, ada sebuah sekrup kecil. Sangat kecil. Dan letaknya sangat canggung, di dalam sebuah lekukan sempit.
+
+Para insinyur sebelumnya telah melihat sekrup itu, tetapi mengabaikannya. "Itu hanya sekrup penahan kosmetik," kata salah satu dari mereka dengan angkuh. "Tidak mungkin berhubungan dengan mekanisme utama." Mereka mencoba membongkar panel dari atas dengan bor listrik dan linggis, tanpa hasil.
+
+Pak Murtado mengeluarkan obeng pink fusia kesayangannya. Kerumunan menahan napas. Ia mendekatkan ujung obengnya yang bengkok itu ke sekrup tersembunyi. Dan di sinilah keajaiban (atau kebetulan kosmik) terjadi. Kebengkokan unik pada obengnya, hasil pertarungan dengan kaleng Khong Guan dan kucing skeptis itu, ternyata memiliki sudut yang sempurna untuk mencapai dan memutar sekrup kecil yang tersembunyi di lekukan sempit itu. Sesuatu yang tidak bisa dilakukan obeng lurus standar.
+
+Dengan satu putaran mantap berlawanan arah jarum jam, Pak Murtado memutar sekrup itu. Ada bunyi klik kecil. Lalu, bukan bunyi mesin gerbang yang terbuka. Melainkan serangkaian bunyi klontang-klontang-GEDEBUK! yang sangat keras.
+
+Panel kontrol itu terlepas seluruhnya dari dinding gerbang, jatuh ke tanah dengan bunyi yang memilukan. Di belakangnya, terlihat bukan mekanisme canggih, melainkan sebuah tuas kayu sederhana bertuliskan "BUKA/TUTUP" yang rupanya macet karena seekor cicak terjepit di dalamnya. Lebih parah lagi, lepasnya panel kontrol tampaknya memicu mekanisme darurat yang salah desain. Bukannya membuka, kedua sisi gerbang raksasa itu malah melipat ke dalam dengan kecepatan tinggi, bertabrakan di tengah dengan bunyi dentuman logam yang memekakkan telinga, sebelum akhirnya ambruk ke depan, menciptakan tumpukan besi tua yang sangat besar namun secara ajaib tidak mengenai siapa pun.
+
+Jalan masuk ke Kecamatan Sekrup Kendor kini terbuka lebar. Sangat lebar. Gerbang itu praktis sudah tidak ada lagi.
+
+Hening sejenak. Lalu, Mbak Sekar Wangi Inspirasi berseru, "Luar biasa! Sebuah dekonstruksi metaforis terhadap penghalang birokrasi! Pak Murtado tidak hanya membuka jalan, ia menghancurkan konsep gerbang itu sendiri! Ini adalah disruptive problem-solving tingkat tinggi!"
+
+Bapak Suparman Kertas, akhirnya bebas, berjalan melewati reruntuhan gerbang dengan ekspresi aneh di wajahnya. Ia menatap tumpukan besi, lalu menatap Pak Murtado, lalu kembali menatap tumpukan besi. "Hmm," gumamnya. "Secara teknis... ini bisa dikategorikan sebagai 'penyederhanaan akses infrastruktur'. Tidak perlu lagi formulir izin melintas. Efisien. Saya akan membuat laporan revisi." Ia mengeluarkan buku catatannya.
+
+Bu Lilis menangis terharu. "Lihat? Kekuatan fokus pada satu titik! Energi obeng telah membebaskan kita semua!" Ia segera mengumumkan lokakarya baru: "Membongkar Hambatan Hidup dengan Filosofi Sekrup Bengkok."
+
+Pak Murtado sendiri? Ia hanya menatap obeng pink-nya sejenak, membersihkan sedikit debu dari ujungnya, lalu mengangkat bahu. Ia melihat sebungkus keripik singkong yang terjatuh dari salah satu turis saat panik tadi. Dengan cekatan, ia menggunakan ujung obengnya untuk menyobek bungkus keripik yang alot itu, mengambil sepotong, dan mulai mengunyah dengan ekspresi datar yang sama seperti biasanya.
+
+Apakah ia seorang jenius minimalis? Seorang yang beruntung secara absurd? Atau hanya seorang pria aneh dengan obeng bengkok yang kebetulan berada di tempat dan waktu yang tepat di kecamatan yang memang sudah miring sejak awal? Kisah inspiratifnya, seperti yang diceritakan oleh narator yang mungkin sedikit bias dan banyak mengarang ini, mungkin lebih tentang kemampuan kita untuk melihat makna (atau kekonyolan) dalam segala hal, terutama ketika satu-satunya alat yang Anda miliki adalah obeng pink fusia yang sedikit bengkok. Kebenaran sesungguhnya, seperti sekrup tersembunyi di balik plakat peringatan, mungkin tersembunyi di depan mata, terlalu jelas untuk dianggap serius.
+
+---
+
+**Illustration:** "An absurdly detailed scene in the quirky town of 'Kecamatan Sekrup Kendor'. A large, overly complicated, now dramatically collapsed metal gate lies in a heap of scrap. Standing calmly amidst the debris is Pak Murtado, a middle-aged man with gravity-defying hair and a blank expression, casually using his distinctive faded pink screwdriver with a bent tip to pry open a bag of cassava chips. Around him, a crowd reacts with comical extremes: a trendy influencer type (Mbak Sekar) films excitedly with her phone, a confused but adoring woman (Bu Lilis) clasps her hands in awe, and a flustered bureaucrat (Bapak Suparman) is already taking notes on the 'streamlined infrastructure access'. The town buildings in the background are slightly crooked."

@@ -1,0 +1,123 @@
+# Saga Pipa Berdengung dari Perumahan Puri Pertiwi Permai
+
+## Episentrum Keanehan di Blok Cendrawasih
+
+Perumahan Puri Pertiwi Permai bukanlah tempat yang dirancang untuk menampung hal-hal luar biasa. Sebaliknya, ia dibangun dengan presisi monoton yang hampir menyakitkan, sebuah monumen untuk keseragaman kelas menengah yang bercita-cita tinggi. Setiap rumah adalah fotokopi dari tetangganya, dibedakan hanya oleh pilihan warna cat pintu depan (variasi antara ‘Krem Lembayung Senja’, ‘Biru Telur Asin Optimis’, dan ‘Hijau Alpukat Hampir Matang’) serta tingkat kemiringan patung flamingo merah muda yang, berdasarkan Peraturan Tata Tertib Warga Bab IV Pasal 2 ayat c, wajib hukumnya ditancapkan di halaman depan dengan sudut kemiringan minimal 15 derajat dari sumbu vertikal imajiner yang ditarik dari pusat bumi khayalan. Jadwal pembuangan sampah ditentukan bukan oleh kalender Gregorian, melainkan oleh siklus pasang surut emosi kolektif Ibu-Ibu PKK yang bertemu setiap Selasa Kliwon untuk memutuskan apakah minggu itu termasuk kategori ‘organik sentimental’ atau ‘anorganik apatis’.
+
+Di tengah keteraturan yang dipaksakan inilah, di Blok Cendrawasih Nomor 17, tinggal sosok yang merupakan anomali berjalan: Profesor Agamemnon Gunturwijaya. Gelar ‘Profesor’ tersebut, perlu dicatat, dianugerahkan oleh dirinya sendiri setelah berhasil merakit sebuah rak buku dari IKEA tanpa sisa satu baut pun (sebuah prestasi yang, menurut standarnya, setara dengan penemuan fisi nuklir). Spesialisasinya? Terompet. Atau lebih tepatnya, teori-teori kompleks dan seringkali kontradiktif mengenai terompet, yang ia kembangkan melalui pengamatan intensif terhadap video marching band di YouTube dan sesekali mencoba meniup sedotan limun hingga pipinya menggelembung seperti ikan buntal yang baru saja mendengar lelucon tidak lucu.
+
+Kehidupan Profesor Agamemnon yang relatif tenang (jika ‘tenang’ bisa digunakan untuk mendeskripsikan seseorang yang pernah mencoba mengukur frekuensi dengungan nyamuk menggunakan garpu tala dan semangkuk spageti dingin) mendadak berubah pada suatu Rabu Legi yang cerah namun penuh firasat. Sebuah paket tiba di depan pintunya, terbungkus kertas coklat kusam yang berbau samar seperti kapur barus dan ambisi yang kandas. Pengirimnya hanya tertulis: "Dari Seorang Pengagum Akustik Masa Lalu (dan Mungkin Juga Masa Depan, Tergantung Kondisi Angin)".
+
+Di dalamnya, tergeletak sebuah terompet. Tapi ini bukan terompet biasa. Instrumen itu tampak seperti hasil persilangan yang kurang direstui antara tuba berukuran mini, alat penyiram tanaman, dan sesuatu yang mungkin pernah menjadi bagian dari mesin pembuat sosis di Bavaria abad ke-18. Logamnya berkilauan aneh, bukan seperti tembaga atau kuningan, melainkan lebih mirip campuran perunggu yang dilebur bersama keju cheddar yang sudah melewati masa jayanya dan beberapa ons harapan palsu. Terompet itu memiliki jumlah katup yang membingungkan – lima buah, padahal biasanya hanya tiga – dan salah satunya, katup keempat dari kiri, terasa sedikit lebih hangat saat disentuh dibandingkan yang lain, seperti baru saja bersalaman dengan hamster yang gugup. Yang lebih aneh lagi, di bagian belnya yang melebar, terukir sebuah goresan halus namun jelas, berbentuk siluet capung yang tampak sedang melakukan manuver terbang yang sangat tidak stabil, mungkin setelah terlalu banyak mengonsumsi nektar fermentasi. Detail ini, tentu saja, segera diabaikan oleh Profesor Agamemnon, yang pikirannya sudah melayang ke kemungkinan-kemungkinan agung: penemuan kembali nada Atlantis yang hilang, kunci membuka portal ke dimensi di mana kaus kaki selalu berpasangan, atau setidaknya, alat untuk membuat anjing tetangga berhenti menggonggong pada jam tiga pagi.
+
+## Simfoni Disonansi dan Teori Konspirasi Flamingo
+
+Dengan semangat seorang penjelajah yang baru saja menemukan benua baru di dalam laci dapurnya, Profesor Agamemnon mengangkat terompet antik itu ke bibirnya. Ia menarik napas dalam-dalam, membayangkan dentuman heroik yang akan menggema di seluruh Puri Pertiwi Permai, mengumumkan era baru pencerahan akustik. Ia meniup.
+
+Apa yang keluar bukanlah nada musik surgawi. Bukan juga nada musik duniawi. Yang terdengar adalah serangkaian suara yang tampaknya diambil secara acak dari arsip audio mimpi buruk seorang teknisi suara: pertama, suara kuak bebek yang jelas-jelas sedang mengalami kesulitan menelan ikan terlalu besar; diikuti oleh dengungan monoton sebuah kulkas tua yang merenungkan makna keberadaannya; dan sebagai klimaks, ketika Profesor meniup dengan kekuatan penuh putus asa, terompet itu mengeluarkan kutipan singkat – hanya tiga detik – dari pidato seorang pejabat departemen perizinan tentang pentingnya mengisi formulir rangkap tujuh dengan tinta biru permanen.
+
+Profesor Agamemnon tertegun. Ia mencoba lagi. Kali ini, terompet itu menghasilkan suara decitan pintu berkarat yang sedang membuka ke sebuah ruangan penuh kekecewaan, disusul suara gemericik air yang mencurigakan seperti toilet yang lupa disiram.
+
+Di luar, di dunia nyata Puri Pertiwi Permai, efeknya mulai terasa. Patung-patung flamingo merah muda di halaman depan Blok Cendrawasih mulai bergetar pelan, seolah merasakan kehadiran sesuatu yang secara fundamental mengganggu tatanan alam semesta mereka yang statis. Seekor kucing belang tiga milik Bu Partini di nomor 19, yang sedang asyik menjilati bulunya di bawah sinar matahari pagi, tiba-tiba berhenti, menatap kosong ke angkasa, lalu mulai berjalan mundur perlahan dengan ekspresi kebingungan filosofis di wajahnya.
+
+Ketidaknyamanan sonik ini tak luput dari perhatian para tetangga Profesor Agamemnon, yang telinganya telah terlatih untuk mendeteksi penyimpangan sekecil apa pun dari norma kebisingan perumahan (batas atas adalah suara mesin pemotong rumput Pak RT pada Sabtu pagi, batas bawah adalah desahan kolektif saat harga cabai naik lagi).
+
+Yang pertama bereaksi adalah Ibu Ratmi dari nomor 15, ketua arisan Blok Cendrawasih merangkap kepala intelijen gosip setempat. Beliau adalah seorang wanita dengan sanggul setinggi menara Pisa dan keyakinan teguh bahwa semua kejadian aneh di dunia, mulai dari harga telur yang fluktuatif hingga pola awan yang menyerupai tapir, adalah bagian dari konspirasi besar yang melibatkan reptilian bawah tanah, perusahaan minuman bersoda, dan (entah kenapa) mantan pembawa acara kuis televisi tahun 90-an.
+
+"Saya dengar itu!" seru Ibu Ratmi kepada suaminya yang sedang khusyuk membaca koran (halaman iklan baris, mencari diskon pupuk kompos). "Itu bukan suara biasa! Itu frekuensi alfa-zeta yang digunakan kaum Agarthan untuk mengendalikan pikiran flamingo kita! Agamemnon pasti agen mereka!"
+
+Sementara itu, di nomor 21, Pak Broto, pensiunan petugas arsip Dinas Kearsipan dan Dokumentasi Entah Apa, dengan cermat mencatat semua kejadian di buku catatan bersampul kulit imitasi berwarna coklat lumpur. Pak Broto adalah kolektor label botol kecap manis (koleksinya mencakup 347 varian berbeda, termasuk edisi terbatas ‘Rasa Udang Galah Merajuk’) dan memiliki obsesi untuk mendokumentasikan segala sesuatu, mulai dari jumlah semut yang melintasi terasnya antara pukul 07:00 hingga 07:15, hingga perubahan warna awan kumulonimbus di atas atap tetangga.
+
+Catatannya tentang peristiwa pagi itu berbunyi: “Pukul 09:17. Sumber suara tak teridentifikasi berasal dari kediaman No. 17. Spektrum: disonan, mengandung elemen unggas air tertekan dan kemungkinan interferensi birokrasi. Efek teramati: vibrasi minor pada flamingo statis (amplitudo ~0.2 Skala Richter Miniatur), perilaku retrograsi pada Felis catus belang tiga milik Ny. Partini. Pengamatan tambahan: Terlihat siluet P. Agamemnon di jendela, tampak sedikit… mengambang? (Catatan: Perlu periksa resep kacamata. Mungkin efek refraksi cahaya pagi atau sisa halusinasi dari sarapan bubur sumsum kemarin).” Kesaksian Pak Broto, meskipun detail, seringkali diwarnai oleh interpretasi pribadinya yang cenderung fantastis dan bias konfirmasi terhadap keyakinannya bahwa dunia ini jauh lebih aneh daripada yang terlihat di permukaan (keyakinan yang ironisnya cukup akurat dalam konteks ini).
+
+Alih-alih merasa malu atau terganggu oleh reaksi tetangganya, Profesor Agamemnon justru semakin bersemangat. Suara-suara aneh itu bukanlah kegagalan, pikirnya, melainkan bukti! Bukti bahwa terompet ini bukan sekadar instrumen musik, melainkan sebuah… sebuah sesuatu yang lain. Sebuah perangkat komunikasi antarspesies? Sebuah generator medan kuantum lokal? Sebuah pembuka kaleng sonik yang sangat canggih?
+
+Maka dimulailah fase "penelitian intensif". Profesor Agamemnon membawa terompet itu ke halaman belakang. Ia meniupnya ke arah pot tanaman lidah mertua (tanaman itu tampak sedikit layu dan mengeluarkan desahan samar). Ia mencoba berkomunikasi dengan rombongan semut yang sedang berbaris rapi (semut-semut itu bubar jalan dengan panik, meninggalkan sebutir remah biskuit). Ia bahkan mencoba mengukur "resonansi sonik pasca-prandial" terompet setelah makan siang (menggunakan penggaris plastik, semangkuk bubur kacang hijau hangat, dan aplikasi pengukur desibel di ponselnya yang terus menerus menampilkan pesan error). Hasilnya? Tidak ada yang konklusif, kecuali fakta bahwa bubur kacang hijau ternyata memiliki sifat akustik yang sangat mengecewakan.
+
+## Eskalasi Absurditas dan Rapat Darurat Flamingo
+
+Hari-hari berikutnya, Puri Pertiwi Permai berubah menjadi laboratorium raksasa untuk eksperimen sonik Profesor Agamemnon yang tidak disengaja. Efek samping dari tiupan terompet semakin aneh dan meresahkan, merembet seperti gosip di grup WhatsApp ibu-ibu.
+
+Flamingo-flamingo merah muda di halaman depan kini tidak hanya bergetar; mereka mulai berputar perlahan pada porosnya, seperti penari balet yang kebingungan mencari panggung. Kecepatannya bervariasi, tampaknya tergantung pada "nada" spesifik yang berhasil (atau gagal) dihasilkan oleh Profesor. Suara kuak bebek membuat mereka berputar searah jarum jam, sementara dengungan kulkas menyebabkan putaran berlawanan arah. Kutipan pidato pejabat? Itu membuat mereka berhenti total selama tiga detik sebelum melanjutkan putaran dengan kecepatan dua kali lipat.
+
+Siaran televisi di seluruh perumahan menjadi tidak stabil. Sinetron terbaru yang sedang digandrungi tiba-tiba terinterupsi oleh episode acak "Losmen Bu Broto" dari tahun 1980-an, lengkap dengan kualitas gambar berbintik dan dialog yang terasa relevan secara universal. Program berita malam berganti menjadi tayangan ulang kompetisi meniup seruling hidung tingkat kecamatan dari dekade lalu.
+
+Bahkan pasokan makanan pun terpengaruh. Roti tawar yang dijual di Toko Kelontong Makmur Jaya milik Pak Udin mendadak memiliki tekstur yang aneh – sedikit lebih kenyal dari biasanya, dan mengeluarkan aroma samar lavender saat dipanggang. Beberapa warga melaporkan bahwa keripik kentang mereka terasa agak… melankolis.
+
+Puncaknya adalah ketika Ibu Ratmi, dalam sebuah momen kepanikan eksistensial (meskipun kita sepakat tidak menggunakan kata itu) saat melihat flamingo di halamannya berputar sambil mengedipkan salah satu matanya, memutuskan bahwa tindakan harus segera diambil. Ia menggebrak meja (yang kebetulan terbuat dari rotan sintetis berkualitas meragukan), dan mendeklarasikan Rapat Darurat Warga Blok Cendrawasih.
+
+"Ini sudah keterlaluan!" seru Ibu Ratmi di depan forum warga yang berkumpul di balai serbaguna perumahan – sebuah ruangan serbaguna yang ironisnya jarang digunakan untuk lebih dari satu guna (biasanya arisan atau rapat pemilihan ketua RT yang selalu berakhir aklamasi). "Profesor Agamemnon itu! Terompetnya bukan sekadar berisik! Itu adalah pemancar gelombang pengendali pikiran! Saya yakin dia bekerja sama dengan kaum reptilian dari pusat Bumi untuk menggantikan kita semua dengan klon flamingo!"
+
+Suasana menjadi tegang. Beberapa warga mengangguk setuju, yang lain tampak bingung, sementara Pak Broto dengan sigap membuka buku catatannya.
+
+"Menurut data saya," ujar Pak Broto dengan suara datar namun penuh keyakinan, "terdapat korelasi statistik yang signifikan antara aktivasi sonik instrumen milik No. 17 dengan peningkatan aktivitas seismik mikro pada objek flamingo artifisial, deviasi perilaku pada fauna domestik, anomali siaran terestrial, dan perubahan organoleptik pada produk roti kemasan. Selain itu," ia berhenti sejenak, membalik halaman dengan penuh drama, "saya memiliki catatan visual tentang subjek Agamemnon yang mengalami levitasi singkat pada pukul 09:17 tiga hari yang lalu. Fenomena ini perlu investigasi lebih lanjut, kemungkinan melibatkan medan anti-gravitasi lokal atau efek samping dari konsumsi bubur sumsum yang difermentasi secara tidak sengaja."
+
+Di tengah kebingungan dan tuduhan yang beterbangan liar seperti nyamuk di musim hujan, muncul seorang pria tak dikenal di barisan belakang. Dia mengenakan jas hujan meskipun cuaca cerah, kacamata hitam di dalam ruangan, dan membawa tas kerja yang tampak mencurigakan menggembung.
+
+"Permisi," katanya dengan suara serak, "Saya Dr. Cornelius Pumble, ahli Trompetologi Komparatif dan Fenomena Akustik Anomali dari Universitas Entah Dimana. Saya mendengar tentang... insiden ini. Instrumen yang Anda deskripsikan terdengar seperti Terompet Gema Kuno dari peradaban Lemuria yang hilang. Sangat berbahaya! Konon dapat membuka portal ke Dimensi Selai Kacang!"
+
+Semua mata tertuju pada Dr. Pumble. Teori Ibu Ratmi tentang reptilian sejenak terlupakan. Pak Broto mulai mencatat dengan kecepatan dua kali lipat. Fokus telah dialihkan. Profesor Agamemnon, yang mencoba menyela untuk menjelaskan teorinya sendiri tentang "osilasi sonik pasca-prandial", sama sekali tidak didengarkan. Dr. Pumble, dengan penuh percaya diri, mulai menjelaskan ritual rumit yang melibatkan garam batu, bulu ayam albino, dan nyanyian Gregorian yang dinyanyikan mundur untuk "menetralisir" energi terompet. Tidak ada yang mempertanyakan kredensialnya atau mengapa seorang ahli terompet Lemuria kebetulan berada di Puri Pertiwi Permai pada hari itu. Pengalihannya sempurna.
+
+Merasa terpojok dan disalahpahami, Profesor Agamemnon memutuskan satu-satunya jalan keluar adalah pembuktian. "Omong kosong!" teriaknya, berhasil merebut perhatian sejenak. "Itu bukan Terompet Lemuria atau alat reptilian! Itu adalah instrumen ilmiah yang canggih! Saya akan buktikan! Saya akan mengadakan konser! Di sini! Besok malam! Saya akan tunjukkan kekuatan sebenarnya dari... dari benda ini!"
+
+## Konser Kekacauan dan Intervensi Insektivora
+
+Keputusan Profesor Agamemnon untuk mengadakan "Konser Pembuktian Ilmiah" disambut dengan campuran antara skeptisisme, ketakutan, dan rasa ingin tahu yang tak tertahankan – kombinasi emosi yang sama yang biasanya menyertai peluncuran produk baru minuman rasa durian pedas. Persiapan konser dilakukan dengan semangat gotong royong yang kacau balau. Balai serbaguna didekorasi dengan sisa balon dari perayaan ulang tahun ke-7 anak Pak RT tahun lalu (beberapa masih kempes menyedihkan), spanduk bertuliskan "SELAMAT DATANG PESERTA LOMBA MEWARNAI" yang huruf 'M'-nya dicoret dan diganti 'K' dengan spidol permanen menjadi "KONSER", dan sebuah sound system sewaan yang lebih sering mengeluarkan bunyi desisan statis daripada amplifikasi suara, seolah-olah sedang berbisik rahasia kelam tentang masa lalunya di acara dangdutan kampung.
+
+Malam konser tiba. Udara terasa berat dengan antisipasi dan aroma samar kapur barus dari jas hujan Dr. Pumble (yang tetap hadir, berdiri di sudut ruangan sambil menggenggam segenggam garam batu). Warga Puri Pertiwi Permai Blok Cendrawasih memenuhi balai serbaguna, duduk di kursi plastik dengan ekspresi wajah campuran antara penonton konser avant-garde dan pasien di ruang tunggu dokter gigi.
+
+Profesor Agamemnon naik ke panggung darurat (dua meja rapat yang disatukan). Ia mengenakan jas lab putih (yang sebenarnya jas dokter gigi bekas pamannya) di atas kemeja batiknya. Di tangannya, terompet aneh itu berkilauan di bawah cahaya lampu neon balai serbaguna yang berkedip-kedip. Ia tampak gugup namun bertekad.
+
+"Para hadirin, warga Puri Pertiwi Permai yang tercerahkan!" mulainya, suaranya sedikit bergetar. "Malam ini, Anda akan menyaksikan bukan sekadar musik, tetapi... sains! Demonstrasi kekuatan akustik yang terkunci dalam artefak luar biasa ini!"
+
+Ia mengangkat terompet ke bibirnya. Hening sejenak. Lalu ia meniup. Bukan tiupan biasa, tapi tiupan sekuat tenaga, mengerahkan seluruh kapasitas paru-parunya dan keyakinan membabi buta seorang ilmuwan gila yang yakin akan mengubah dunia (atau setidaknya, menghentikan flamingo berputar).
+
+Hasilnya adalah sebuah simfoni kekacauan absolut.
+
+Terompet itu tidak mengeluarkan satu suara, melainkan rentetan suara acak yang menghantam balai serbaguna seperti tsunami sonik: suara gerinda kopi yang sedang menggiling batu kerikil, tawa histeris bayi raksasa, bunyi alarm mobil yang terjebak dalam loop tak terbatas, dan potongan-potongan acak dari lagu tema serial ksatria baja hitam.
+
+Efeknya instan dan dramatis.
+
+Di luar, semua flamingo merah muda di Blok Cendrawasih serentak terbang dari tancapannya, melayang rendah dalam formasi yang membingungkan di atas atap balai serbaguna, seperti skuadron penjaga pantai yang kehilangan arah.
+
+Di dalam, air di dispenser galon di sudut ruangan mulai bergolak dan berubah warna, dari bening menjadi oranye terang, dan mengeluarkan aroma tajam jeruk nipis hangat.
+
+Pak Broto, yang sedang sibuk mencatat, tiba-tiba berdiri tegak, matanya melebar, dan mulai berbicara dengan lancar dalam bahasa yang tidak dikenalinya sendiri. "Kael'thas sunstrider... ngorongoro crater... Zanzibar!" serunya dengan fasih, sebelum kembali duduk dengan bingung. Belakangan, setelah riset mendalam menggunakan kamus pinjaman dari perpustakaan keliling, ia menyimpulkan bahwa ia baru saja mengutip campuran nama karakter game online, nama kawah di Tanzania, dan nama pulau rempah-rempah dalam Bahasa Swahili Kuno.
+
+Ibu Ratmi melompat dari kursinya. "Saya tahu! Itu dia! Itu bukan frekuensi alfa-zeta! Itu adalah panggilan kawin ultrasonik untuk Belut Listrik Raksasa Purba yang bersembunyi di sistem selokan perumahan kita! Kita semua akan tersengat!"
+
+Dr. Pumble mulai melemparkan garam batu ke udara sambil menggumamkan sesuatu yang terdengar seperti resep kue bolu dalam bahasa Latin yang kacau.
+
+Kekacauan mencapai puncaknya. Orang-orang mulai panik. Kursi plastik bergesekan. Flamingo terus berputar di luar. Dispenser galon mengeluarkan gelembung aroma jeruk nipis. Profesor Agamemnon terus meniup, wajahnya merah padam, matanya terpejam, yakin bahwa ia hampir mencapai "nada kunci" yang akan menjelaskan segalanya.
+
+Dan kemudian, di tengah hiruk-pikuk itu, sesuatu yang kecil dan tidak terduga terjadi.
+
+Seekor capung – seekor capung biasa, mungkin sedikit lebih besar dari rata-rata, dengan pola sayap yang rumit – terbang masuk melalui jendela balai serbaguna yang terbuka. Ia terbang berputar-putar sejenak, tampak sama bingungnya dengan semua orang, sebelum akhirnya tertarik pada kilauan logam hangat dari terompet Profesor Agamemnon. Dengan ketepatan yang mengejutkan, capung itu mendarat. Bukan di sembarang tempat, tapi tepat di atas katup keempat dari kiri – katup yang terasa sedikit lebih hangat itu. Katup yang bentuknya sedikit mengingatkan pada… ya, goresan berbentuk capung mabuk di bel terompet itu.
+
+Saat kaki-kaki kecil capung menyentuh logam hangat katup tersebut, terjadi keajaiban. Atau setidaknya, sesuatu yang sangat aneh.
+
+Semua suara kacau dari terompet itu berhenti seketika. Digantikan oleh satu nada tunggal yang jernih, merdu, dan panjang. Nada itu begitu indah, begitu murni, sehingga terasa seperti paduan suara malaikat yang sedang menikmati es teh manis di jam istirahat makan siang mereka. Nada itu memenuhi ruangan, menenangkan saraf yang tegang, meluruskan pikiran yang kusut.
+
+Efeknya, seperti kekacauan sebelumnya, juga instan.
+
+Flamingo-flamingo di luar perlahan turun kembali ke halaman, menancapkan diri mereka kembali ke tanah (meskipun beberapa tampak sedikit miring dan pusing). Air di dispenser kembali menjadi bening dan tawar (dengan sedikit sisa rasa jeruk nipis yang samar). Pak Broto berhenti berbicara Swahili Kuno dan kembali menggerutu tentang kualitas tinta di pulpennya. Ibu Ratmi terdiam, mulutnya masih setengah terbuka, mencoba memproses kegagalan teori Belut Listrik Raksasanya. Dr. Pumble tersandung kakinya sendiri dan menjatuhkan sisa garam batunya.
+
+Profesor Agamemnon berhenti meniup, terengah-engah. Ia menatap capung yang bertengger dengan tenang di katup terompetnya. Lalu ia menatap goresan berbentuk capung di bel terompet. Lalu ia menatap katup yang terasa hangat. Sebuah bola lampu khayalan (mungkin 15 watt, hemat energi) menyala di atas kepalanya.
+
+"Ah!" serunya, lebih kepada dirinya sendiri daripada kepada penonton yang masih terpaku. "Tentu saja! Begitu jelas sekarang! Ini... ini bukan artefak Lemuria atau pemancar reptilian! Ini... ini semacam... eh..." Ia berhenti, mencari kata-kata yang tepat (dan gagal menemukannya). "Semacam... pengusir serangga sonik frekuensi ultra-tinggi yang sangat canggih! Tapi... sepertinya... ada kesalahan kalibrasi minor akibat... kemungkinan... residu keju cheddar tua yang bereaksi dengan aloi perunggu-harapan-palsu, menyebabkan frekuensinya turun ke spektrum yang bisa didengar manusia dan flamingo! Dan katup hangat ini... ini semacam... pemikat feromon insektivora! Dan capung ini... dia melengkapi sirkuitnya! Ya! Masuk akal!"
+
+Penjelasannya disambut dengan keheningan total. Tidak ada yang benar-benar mengerti, termasuk Profesor Agamemnon sendiri. Tapi kekacauan telah berhenti. Itu sudah cukup.
+
+## Epilog: Norma Baru yang Sedikit Miring
+
+Kehidupan di Perumahan Puri Pertiwi Permai perlahan kembali ke keadaan normal. Atau setidaknya, versi baru dari normal yang sekarang mencakup flamingo halaman depan yang kadang-kadang terlihat mengedipkan mata secara misterius dan aroma samar jeruk nipis yang sesekali tercium di dekat dispenser air balai serbaguna. Teori konspirasi Ibu Ratmi beralih ke kemungkinan adanya jaringan mata-mata tupai yang mengendalikan harga properti. Dr. Cornelius Pumble menghilang secepat kemunculannya, meninggalkan segenggam garam batu dan kebingungan.
+
+Profesor Agamemnon Gunturwijaya menyimpan terompet aneh itu di dalam lemari pajangan di ruang tamunya, tepat di sebelah koleksi 57 tutup botol limun berbagai merek dan sebuah batu apung yang menurutnya mirip wajah politisi terkenal. Ia sesekali mengeluarkannya, bukan untuk dimainkan, tetapi untuk mengelap debunya dengan hati-hati dan memastikan tidak ada capung lain yang mencoba "melengkapi sirkuit". Ia mulai menulis makalah ilmiah berjudul: "Investigasi Awal Mengenai Interaksi Akustik Antara Aloi Berbasis Keju, Frekuensi Audio Sub-optimal, dan Ordo Odonata dalam Konteks Lingkungan Suburban".
+
+Pak Broto menambahkan entri terakhir pada bagian "Insiden Terompet Ajaib" di buku catatannya: “Kasus Ditutup. Hipotesis kerja: Fenomena anomali kemungkinan besar disebabkan oleh kombinasi fluktuasi atmosferik minor, kualitas udara di bawah standar, dan potensi efek psikoakustik massal yang dipicu sugesti. Bukti levitasi subjek No. 17 direklasifikasi sebagai kemungkinan ilusi optik akibat kelelahan mata/kesalahan refraksi. Kesimpulan akhir: Diperlukan penelitian lebih lanjut mengenai dampak produk susu fermentasi terhadap konduktivitas sonik logam campuran. Juga, perlu beli kacamata baru.”
+
+Dan begitulah, misteri terompet pipa berdengung dari Puri Pertiwi Permai berakhir, bukan dengan ledakan, tetapi dengan dengungan samar, kepakan sayap capung, dan kesadaran yang agak mengganggu bahwa terkadang, penjelasan paling absurd pun mungkin tidak cukup absurd untuk menjelaskan kenyataan yang memang sudah terlanjur absurd. Atau mungkin itu hanya efek samping dari menghirup terlalu banyak aroma lavender dari roti tawar. Siapa yang tahu? Yang pasti, lain kali ada paket misterius datang, sebaiknya periksa dulu tanggal kedaluwarsa kejunya.
+
+---
+
+**Illustration:** "An eccentric, self-proclaimed professor in a slightly stained lab coat over a batik shirt, frantically blowing into a bizarre-looking trumpet made of a weird, cheesy-looking bronze alloy with extra valves. Around him in a chaotic community hall, plastic flamingos are flying low in circles, water from a dispenser has turned bright orange, a man in the audience is shouting random Swahili words, and a woman is pointing accusingly while another man in a raincoat throws salt in the air. A single, large dragonfly is perched precisely on one of the trumpet's valves, and the trumpet is emitting a single, beautiful, golden musical note amidst the chaos. The style should be humorous, detailed, and slightly surreal, reminiscent of quirky comic book art."

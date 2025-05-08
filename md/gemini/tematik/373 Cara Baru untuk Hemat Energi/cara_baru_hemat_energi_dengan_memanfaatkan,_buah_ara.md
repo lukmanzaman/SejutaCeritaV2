@@ -1,0 +1,107 @@
+# Revolusi Senyap di Kebun Belakang
+
+Pak Tugiman dari Kota Repotkreasi bukanlah penemu biasa. Ia adalah seorang visioner domestik, seorang ksatria penghematan skala rumah tangga. Obsesinya bukan pada penemuan mobil terbang atau ramuan awet muda, melainkan pada efisiensi mikro yang sering terlewatkan: bagaimana cara mengeringkan kaus kaki 0.3 detik lebih cepat, atau sudut optimal menyandarkan sapu agar tidak memakan energi potensial gravitasi secara berlebihan. Proyek terbarunya, sebelum insiden buah ara, melibatkan upaya rumit untuk memanfaatkan listrik statis dari bulu tiga ekor kucing kampung yang sering nongkrong di pagarnya. Hasilnya? Kucing-kucing itu kini memiliki gaya rambut punk permanen dan sedikit trauma terhadap sisir, sementara tagihan listrik Pak Tugiman tetap sama—ditambah biaya ekstra untuk membeli makanan kucing premium sebagai permintaan maaf.
+
+## Pak Tugiman dan Obsesi Listrik Statis Kucing Kampung
+
+Kota Repotkreasi sendiri adalah tempat yang subur bagi keanehan semacam itu. Sebuah kota kecil yang terjepit di antara pabrik kerupuk udang raksasa dan cagar alam burung kuntul imajiner, Repotkreasi memiliki peraturan daerah yang mengharuskan warganya tersenyum simpul setiap hari Selasa ketiga setiap bulan (untuk meningkatkan moral kolektif) dan melarang keras penanaman pohon pepaya yang berbuah lebih dari tujuh buah per tangkai (dianggap pamer kemakmuran yang tidak perlu). Di sinilah Pak Tugiman merasa di rumah, di tengah komunitas yang menganggap ide menyuling energi dari dengkuran kolektif saat ronda malam sebagai proposal yang patut dipertimbangkan dalam rapat RT.
+
+Istrinya, Bu Sulasmi, adalah sauh kewarasan dalam lautan eksentrisitas Pak Tugiman. Dengan kesabaran seorang santo yang mengelola taman kanak-kanak berisi filsuf balita, ia menanggapi setiap ide baru suaminya dengan kombinasi helaan napas panjang dan anggukan samar. "Asal jangan meledakkan dapur lagi, Pak," adalah batas toleransinya, sebuah referensi pada 'Insiden Fermentasi Tape Super Efisien' tahun lalu yang mengakibatkan separuh dinding dapur terlapisi ragi berwarna ungu selama tiga minggu.
+
+Proyek listrik statis kucing kampung, yang diberi nama sandi "Operasi Meong Volt," melibatkan serangkaian sisir tembaga mini yang terhubung ke kapasitor bekas radio transistor dan umpan ikan teri kualitas ekspor. Teorinya, gesekan bulu kucing saat mereka melompat turun dari pagar akan menghasilkan muatan yang cukup untuk menyalakan lampu LED kecil di teras. Praktiknya, kucing-kucing itu—Bernama Kliwon, Legi, dan Pon (Pak Tugiman menamai mereka berdasarkan hari pasaran Jawa saat pertama kali muncul)—lebih tertarik pada ikan teri daripada berpartisipasi dalam revolusi energi. Mereka cenderung menjilat sisir tembaga (menyebabkan kejutan statis kecil yang membuat kumis mereka berdiri) atau mencuri kapasitor untuk dijadikan mainan. Kegagalan ini membuat Pak Tugiman merenung selama beberapa hari, menatap kosong ke arah kebun belakangnya yang ditumbuhi tanaman-tanaman aneh hasil eksperimen hortikultura sebelumnya, termasuk varietas tomat yang rasanya seperti permen karet mint.
+
+## Insiden Selai Ara yang Mengubah Segalanya
+
+Semuanya berubah pada suatu sore yang lengket dan membosankan. Pak Tugiman, dalam upaya mengalihkan pikirannya dari kegagalan Operasi Meong Volt, memutuskan untuk membuat selai dari buah ara yang melimpah di kebun belakangnya. Ini bukan buah ara biasa. Ini adalah varietas lokal yang dikenal sebagai "Ara Genit Kuning," terkenal karena warnanya yang kuning cerah menyala, rasa manisnya yang hampir agresif, dan—yang paling aneh—kemampuannya mengeluarkan pendaran hijau samar jika diperas terlalu keras di bawah sinar bulan purnama (sebuah fakta yang biasanya hanya dibicarakan oleh para penjual rujak paling eksentrik di pasar).
+
+Sambil memotong-motong buah ara di meja dapur, Pak Tugiman tanpa sadar mulai bersenandung. Bukan lagu populer, melainkan rangkaian nada sumbang tanpa pola yang jelas, mirip suara modem dial-up yang sedang bermeditasi. Entah karena bosan atau dorongan bawah sadar organisasionalnya, ia mulai menyusun potongan-potongan ara di atas talenan dalam formasi geometris yang aneh: segitiga sama sisi yang dikelilingi oleh heptagon tak beraturan, dengan satu potongan ara tepat di tengah, berdiri tegak seperti monolit mini.
+
+Saat itulah terjadi. Lampu neon di atas meja dapur berkedip sekali, lalu meredup sekitar sepuluh persen. Radio tua di sudut ruangan, yang tadinya memainkan lagu keroncong standar, tiba-tiba mengeluarkan suara statis singkat sebelum melanjutkan siaran dengan volume yang sedikit lebih rendah. Pak Tugiman berhenti bersenandung. Ia mengambil satu potongan ara dari formasi itu. Lampu kembali normal, radio kembali ke volume semula. Ia meletakkan potongan ara itu kembali ke tempatnya, lalu bersenandung nada sumbang yang sama. Lampu kembali meredup. Radio kembali mengecil.
+
+Matanya melebar. Bukan karena takut, tapi karena percikan api penemuan yang familiar. Ia melupakan selai. Kucing-kucing di luar bisa kelaparan. Listrik statis mereka tidak ada apa-apanya dibandingkan ini. Ia menatap formasi Ara Genit Kuning di atas talenan dengan intensitas seorang ahli strategi perang yang merencanakan manuver terakhir. Sesuatu yang luar biasa baru saja terjadi, melibatkan buah lengket, senandung sumbang, dan fisika yang kemungkinan besar akan membuat Isak Niyuton (atau parodinya yang lebih terkenal) berputar di kuburnya.
+
+## Teori Resonansi Figural dan Gumaman Nada Dasar
+
+Selama beberapa minggu berikutnya, dapur Pak Tugiman berubah menjadi laboratorium rahasia. Aroma manis buah ara bercampur dengan dengungan nada-nada aneh yang keluar dari mulutnya pada jam-jam ganjil. Bu Sulasmi hanya bisa menggelengkan kepala ketika menemukan suaminya sedang mengatur formasi buah ara di lantai ruang tamu sambil bergumam tentang "frekuensi harmonik pulpik" dan "medan peredam energi berbasis fruktosa."
+
+Pak Tugiman, dengan semangat seorang ilmuwan gila yang baru saja menemukan cara mengubah timah menjadi keju, mulai merumuskan teorinya. Ia menyebutnya "Teori Resonansi Figural Terinduksi Sonik"—atau disingkat TRFTS, karena ia suka akronim yang terdengar penting. Intinya, menurut catatannya yang ditulis di belakang kalender bekas bergambar pemandangan gunung tahun 1998, buah Ara Genit Kuning memiliki struktur seluler unik yang, ketika disusun dalam pola geometris tertentu dan dirangsang oleh frekuensi suara spesifik (gumaman nada dasarnya yang sumbang itu), akan menghasilkan "medan negasi energi" lokal. Medan ini tidak menghasilkan energi, tetapi mengurangi konsumsi energi perangkat elektronik di sekitarnya dengan cara yang belum bisa ia jelaskan—ia menduga melibatkan interaksi aneh dengan boson Higs atau mungkin peri-peri tak kasat mata yang tinggal di dalam buah ara.
+
+"Ini revolusioner, Bu!" serunya pada suatu malam, sambil menunjukkan formasi terbaru dari dua belas buah ara yang disusun seperti logo sebuah grup musik rok lawas yang obskur. "Lihat! Lampu teras jadi lebih redup 15% hanya dengan gumaman di kunci G minor disfungsional!"
+
+Bu Sulasmi, yang sedang mencoba membaca resep bolu kukus di bawah cahaya lampu yang kini temaram, hanya mendesah. "Bagus, Pak. Tapi bisakah Bapak membuatnya tidak mempengaruhi sinyal televisi? Serial Cinta Berkabut di Persawahan episode penting malam ini."
+
+Memang, efek samping mulai bermunculan. Selain meredupkan lampu dan mengganggu sinyal TV, formasi ara Pak Tugiman terkadang menyebabkan sendok garpu di laci bergetar pelan, membuat cicak di dinding berjalan mundur, dan—pada satu kesempatan yang mengkhawatirkan—mengubah warna tirai jendela dari biru menjadi magenta pucat selama hampir lima menit. Pak Tugiman mencatat semua ini dengan cermat, menganggapnya sebagai "anomali data yang menarik" yang suatu hari nanti akan ia pahami. Kuncinya, ia yakin, terletak pada tingkat kematangan ara dan presisi gumamannya. Sedikit saja fals, efeknya bisa hilang sama sekali, atau malah membuat teko listriknya bersiul lagu dangdut koplo.
+
+## Tetangga, Spekulasi, dan Kemunculan Profesor Kriptonus
+
+Keanehan di rumah Pak Tugiman tidak luput dari perhatian tetangga. Pak RT Sastro, yang rumahnya bersebelahan, mulai mengeluh bahwa lampu taman otomatisnya menyala dan mati pada waktu yang aneh, seolah-olah sedang mengirimkan kode Morse tentang diskon pupuk kompos. Ibu-ibu arisan di ujung jalan bergosip bahwa rumah Pak Tugiman mungkin dihantui oleh arwah penasaran penagih kredit panci yang meninggal karena tersedak buah ara. Spekulasi paling liar datang dari Warno, penjual mi ayam keliling, yang bersumpah melihat aura hijau samar mengelilingi rumah Pak Tugiman saat ia lewat tengah malam, disertai suara dengungan mirip lebah raksasa yang sedang sakit gigi.
+
+Berita tentang "fenomena energi aneh di kediaman Tugiman" menyebar seperti gosip di grup WhatsApp ibu-ibu kompleks. Mencapai telinga seseorang yang reputasinya di Kota Repotkreasi sama eksentriknya dengan Pak Tugiman sendiri: Profesor Doktor Insinyur Adalberto Kriptonus. Tidak ada yang tahu persis dari mana Profesor Kriptonus berasal atau apa bidang keahliannya yang sebenarnya. Ia muncul beberapa tahun lalu, menyewa sebuah ruko bekas toko kelontong, dan mendeklarasikannya sebagai "Institut Kajian Fenomena Pinggiran dan Metafisika Terapan Kota Repotkreasi." Gelar akademiknya yang panjang sering ia ucapkan dengan cepat, seolah-olah khawatir ada yang akan menanyakan detailnya. Ia dikenal karena sering memberikan ceramah publik tentang topik-topik seperti "Pengaruh Pola Awan Cumulonimbus terhadap Harga Cabai Rawit" atau "Psikologi Kuantum Batu Akik."
+
+Mendengar desas-desus tentang energi ara, Profesor Kriptonus segera melihat peluang. Dengan jas lab yang sedikit kebesaran dan kacamata tebal yang selalu melorot di hidungnya, ia muncul di depan pintu rumah Pak Tugiman pada suatu pagi, membawa sebuah alat yang tampak seperti gabungan antara detektor logam dan pengocok telur listrik.
+
+"Salam Vibrasi Positif!" sapanya dengan suara menggelegar. "Saya Profesor Doktor Insinyur Adalberto Kriptonus. Saya mendeteksi adanya fluktuasi chrono-synclastic infundibulum yang signifikan di area ini. Apakah Anda pemilik properti yang bertanggung jawab atas emisi harmonik sub-kuantum berbasis buah ini?"
+
+Pak Tugiman, yang awalnya terkejut, segera merasa menemukan rekan sejiwa. Akhirnya, seseorang yang berbicara dalam bahasanya! (Meskipun ia tidak mengerti separuh kata yang diucapkan Profesor).
+
+## Validasi Semu dan Harmonik Sub-Kuantum Buah
+
+Profesor Kriptonus dengan cepat mengambil alih situasi. Setelah demonstrasi singkat oleh Pak Tugiman (yang melibatkan tiga buah Ara Genit Kuning, gumaman nada F kres minor yang goyah, dan menyebabkan jam dinding Profesor berhenti berdetak), sang profesor mengangguk-angguk penuh arti.
+
+"Ah, persis seperti dugaan saya!" serunya, sambil mengutak-atik alat pengocok telur-detektor logamnya, yang kini mengeluarkan bunyi 'bip-bip' acak. "Ini jelas merupakan manifestasi dari resonansi partikel figton! Sebuah partikel sub-atomik hipotetikal yang saya teorikan dalam makalah saya yang belum terbit, 'Interkonektivitas Fruktosa dan Dimensi Keempat'."
+
+Pak Tugiman manggut-manggut, meskipun ia lebih curiga jam dinding Profesor berhenti karena baterainya habis.
+
+Profesor Kriptonus kemudian mulai "memvalidasi" penemuan Pak Tugiman dengan serangkaian prosedur yang tampak ilmiah tapi sebenarnya tidak masuk akal. Ia mengukur "indeks refraksi pulpik" buah ara menggunakan penggaris plastik, menguji "konduktivitas sonik kulit ara" dengan mengetuknya menggunakan sendok teh, dan menggambar diagram rumit di papan tulis kecil yang dibawanya, penuh dengan simbol-simbol aneh, panah tak bertujuan, dan persamaan yang sepertinya melibatkan π, akar kuadrat dari -1, dan resep rahasia sambal terasi Bu Sulasmi.
+
+"Penemuan Anda, Tuan Tugiman," kata Profesor dengan nada serius, "bukan hanya akan merevolusi penghematan energi, tapi juga pemahaman kita tentang hubungan antara botanika, akustika, dan mekanika kuantum! Kita perlu menyempurnakan 'Array Resonansi Figural' ini. Saya sarankan menggunakan pola 'Hexagram Fibonacci Terbalik' untuk efisiensi maksimal, dan gumaman Anda perlu dimodulasi dengan frekuensi sub-sonik 17.4 Hertz untuk menstabilkan medan negasi."
+
+Pak Tugiman, yang hanya mengerti kata "efisiensi maksimal," setuju dengan antusias. Di bawah arahan Profesor Kriptonus, mereka mulai merancang versi yang lebih besar dan (konon) lebih canggih dari formasi ara, menggunakan puluhan Ara Genit Kuning segar yang dipetik langsung dari kebun. Bu Sulasmi hanya bisa mengamati dari jauh, sambil memastikan tabung pemadam api ringan berada dalam jangkauan. Kota Repotkreasi memiliki sejarah panjang dalam menyambut "validasi ilmiah" semacam ini, terutama jika melibatkan istilah-istilah keren dan potensi menjadi berita lokal.
+
+## Demonstrasi Publik dan Efek Samping Tak Terduga
+
+Atas desakan Profesor Kriptonus, yang melihat potensi publisitas (dan mungkin pendanaan dari kecamatan), diputuskan untuk mengadakan demonstrasi publik kecil di alun-alun Kota Repotkreasi. Pak RT Sastro, yang rasa ingin tahunya mengalahkan kekesalannya pada lampu tamannya yang aneh, membantu mengatur acara tersebut. Sebuah panggung kecil didirikan, beberapa kursi plastik diletakkan, dan tentu saja, spanduk sederhana bertuliskan: "DEMONSTRASI HEMAT ENERGI MASA DEPAN: KEKUATAN BUAH ARA!" (dengan catatan kaki kecil: Hasil dapat bervariasi. Institut tidak bertanggung jawab atas perubahan warna mendadak atau keinginan tak terkendali untuk makan rujak).
+
+Pada hari H, sekitar tiga puluh warga berkumpul, campuran antara orang penasaran, skeptis, dan mereka yang hanya mencari hiburan gratis di sore hari. Di atas panggung, Pak Tugiman, dengan kemeja batik terbaiknya, berdiri di samping Profesor Kriptonus dan "Array Resonansi Figural Mark II"—sebuah konstruksi rumit dari 64 buah Ara Genit Kuning yang disusun rapi di atas nampan bambu besar dalam pola Hexagram Fibonacci Terbalik. Kabel-kabel (yang sebenarnya tidak terhubung ke mana pun, tapi ditambahkan oleh Profesor untuk "efek visual ilmiah") menjuntai dari bawah nampan.
+
+Profesor Kriptonus memberikan pidato pembukaan yang penuh jargon, berbicara tentang "era baru efisiensi berkelanjutan" dan "memanfaatkan energi laten biosfer." Kemudian, ia memberi isyarat kepada Pak Tugiman. Dengan sedikit gugup, Pak Tugiman mengambil napas dalam-dalam dan mulai bersenandung—nada F kres minor yang goyah, kini sedikit dimodulasi seperti yang disarankan Profesor (meskipun ia tidak yakin apakah berhasil melakukannya dengan benar).
+
+Awalnya tidak terjadi apa-apa. Penonton mulai berbisik. Lalu, perlahan tapi pasti, lampu-lampu jalan di sekitar alun-alun mulai meredup. Sekitar 20%, menurut pengukuran Profesor Kriptonus menggunakan aplikasi pengukur cahaya di ponsel pintarnya (yang keakuratannya diragukan). Ada gumaman kekaguman dari penonton.
+
+Namun, efek samping yang tidak terduga segera menyusul. Sekawanan burung merpati yang sedang bertengger di atap kantor kecamatan tiba-tiba terbang membentuk formasi segitiga sempurna, berputar-putar di atas alun-alun seolah sedang latihan baris-berbaris angkatan udara. Gerobak es krim Pak Slamet di sudut alun-alun mulai mengeluarkan asap tipis, dan ketika Pak Slamet membukanya, semua es krimnya telah meleleh menjadi genangan warna-warni yang menyerupai lukisan abstrak karya pelukis surealis. Yang paling aneh, beberapa buah Ara Genit Kuning dalam array mulai berpendar hijau lembut, meskipun matahari masih bersinar terang. Fenomena pendaran yang biasanya hanya terjadi di bawah sinar bulan purnama kini muncul di siang bolong, disertai aroma manis yang samar.
+
+Profesor Kriptonus tampak sedikit panik tetapi berusaha menutupinya. "Fenomena koherensi kuantum yang luar biasa!" serunya. "Sinkronisasi aviary dan transmutasi kriogenik spontan! Ini melebihi ekspektasi terliar kami!" Penonton terbagi antara bingung, terhibur, dan sedikit khawatir tentang es krim mereka.
+
+## Festival Hemat Energi dan Ara Genit Berdendang
+
+Terlepas dari (atau mungkin justru karena) efek samping yang aneh, demonstrasi itu dianggap sukses besar di Kota Repotkreasi. Berita tentang "Ara Ajaib Pak Tugiman" menyebar, dan Walikota Repotkreasi (seorang pria praktis yang juga percaya bahwa memelihara ikan louhan bisa meningkatkan PAD) memutuskan untuk memasukkan penemuan ini ke dalam acara puncak Festival Hemat Energi Tahunan kota.
+
+Festival tahun ini bertema "Repotkreasi Bersinar (Tapi Tidak Terlalu Terang)". Idenya adalah menggunakan Array Resonansi Figural Mark III (versi lebih besar, dengan 144 buah Ara Genit Kuning dan tambahan kristal kuarsa—ide Profesor Kriptonus untuk "memfokuskan matriks energi") untuk meredupkan seluruh penerangan utama kota selama satu jam puncak acara, sebagai simbol komitmen terhadap penghematan energi.
+
+Malam festival tiba. Alun-alun penuh sesak. Array Mark III diletakkan di panggung utama, tampak megah dan sedikit lengket. Pak Tugiman, kini dianggap sebagai selebriti lokal, berdiri di depan mikrofon, siap untuk melakukan "Konser Gumaman Hemat Energi." Bu Sulasmi berdiri di samping panggung, memegang alat pemadam api kecil, hanya untuk berjaga-jaga. Profesor Kriptonus sibuk mengarahkan beberapa relawan yang mengenakan jas lab pinjaman.
+
+Tepat pukul delapan malam, Pak Tugiman memulai gumamannya. Kali ini, dengan pengeras suara, nada F kres minor disfungsionalnya bergema di seluruh alun-alun. Lampu-lampu jalan utama, lampu hias, bahkan lampu sorot panggung mulai meredup serempak. Penonton bersorak.
+
+Namun, kali ini, efeknya lebih luas dan lebih aneh. Jam besar di menara kantor kecamatan, yang biasanya berdentang setiap jam, tiba-tiba mulai memainkan bagian pembuka opera Carmen dengan suara loncengnya. Semua ponsel di alun-alun secara bersamaan mengganti nada deringnya menjadi lagu tema serial anak-anak "Doli Si Domba Pintar". Kincir ria mini di sudut alun-alun mulai berputar dengan kecepatan tidak menentu, kadang cepat, kadang lambat, seolah-olah digerakkan oleh operator yang sedang mabuk kepayang. Buah-buah ara di array berpendar lebih terang dari sebelumnya, memancarkan cahaya hijau lembut yang membuat wajah Pak Tugiman tampak seperti makhluk dari dimensi lain.
+
+## Kekacauan Terkendali dan Legenda Lokal Baru
+
+Kekacauan itu berlangsung selama sekitar lima belas menit sebelum Profesor Kriptonus, menyadari situasi mulai di luar kendali (terutama ketika bianglala mulai berputar mundur), memberi isyarat panik kepada Pak Tugiman untuk berhenti. Pak Tugiman, yang terlalu asyik dengan "konsernya," baru berhenti ketika Bu Sulasmi naik ke panggung dan dengan lembut menepuk bahunya sambil berkata, "Sudah cukup, Pak. Nanti kebablasan sampai lampu kulkas tetangga ikut mati."
+
+Seketika gumaman berhenti, semua kembali normal. Lampu menyala terang, jam menara kembali diam, ponsel kembali ke nada dering semula, dan kincir ria berhenti dengan sentakan tiba-tiba, membuat beberapa penumpangnya sedikit mual.
+
+Meskipun tujuan penghematan energi tercapai (secara teknis, selama 15 menit), metode Ara Genit Kuning dianggap terlalu tidak stabil dan tidak dapat diprediksi untuk penggunaan praktis skala kota. Keputusan resmi dari rapat evaluasi festival adalah: "Inovatif, namun memerlukan studi lebih lanjut terkait efek samping pada fauna lokal, produk susu beku, dan jam menara bersejarah."
+
+Namun, penemuan Pak Tugiman tidak dilupakan. Array Resonansi Figural (versi Mark I yang lebih kecil dan lebih aman) kini dipajang secara permanen di Museum Sejarah dan Keanehan Kota Repotkreasi, di sebelah koleksi tutup botol langka dan diorama 'Insiden Fermentasi Tape Super Efisien'. Kisah tentang buah ara yang bisa meredupkan lampu dengan gumaman sumbang menjadi legenda lokal, daya tarik wisata unik yang diceritakan kepada pengunjung sambil menikmati rujak buah (yang kini seringkali menyertakan Ara Genit Kuning sebagai bahan utama).
+
+## Epilog: Menuju Perbatasan Absurditas Berikutnya
+
+Pak Tugiman tidak berkecil hati. Baginya, ini hanyalah satu langkah dalam perjalanan panjang menuju efisiensi tertinggi. Saat orang lain melihat kegagalan praktis, ia melihat data berharga dan potensi yang belum tergali. Malam itu, setelah festival usai, Bu Sulasmi menemukannya di kebun belakang, bukan menatap pohon ara, melainkan mengamati sekelompok remaja yang sedang nongkrong bosan di pos ronda.
+
+"Bu," katanya dengan mata berbinar, "Pernahkah Ibu berpikir berapa banyak energi kinetik mikro yang terbuang dalam setiap helaan napas kebosanan? Bagaimana jika kita bisa memanennya?"
+
+Bu Sulasmi hanya tersenyum tipis, mengambil beberapa buah Ara Genit Kuning yang tersisa dari keranjang. Ia mungkin tidak sepenuhnya mengerti jalan pikiran suaminya, tapi ia tahu satu hal: hidup di Kota Repotkreasi bersama Pak Tugiman tidak akan pernah membosankan. Dan mungkin, ada baiknya menyimpan beberapa buah ara di rumah, siapa tahu suatu saat dibutuhkan untuk meredupkan tagihan listrik, atau sekadar membuat burung merpati menari.
+
+---
+
+**Illustration:** "An absurdly large array of glowing yellow figs arranged in a complex geometric pattern on a stage in a town square at night. A slightly bewildered middle-aged Indonesian man in a batik shirt (Pak Tugiman) is humming into a microphone, causing streetlights to dim erratically. Nearby, pigeons fly in perfect triangular formation, a Ferris wheel spins backwards slowly, and a professorial figure in an oversized lab coat (Profesor Kriptonus) frantically consults a device resembling an egg beater mixed with a metal detector, all while bewildered townspeople watch."

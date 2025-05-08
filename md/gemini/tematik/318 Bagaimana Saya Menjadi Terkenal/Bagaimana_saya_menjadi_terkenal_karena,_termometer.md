@@ -1,0 +1,69 @@
+# Riwayat Singkat Merkuri yang Menari-nari
+
+Di Kota Menggigil, sebuah tempat yang termasyhur karena ketidakmampuan penduduknya untuk menyepakati suhu ideal sebuah ruangan (perdebatan sengit tentang 23.5°C vs 23.6°C pernah memicu kerusuhan kecil yang melibatkan roti bakar dan selai nanas), hiduplah seorang pria bernama Pipito Pengumpul Barang Aneh. Namanya cukup deskriptif; Pipito memiliki kecenderungan tak tersembuhkan untuk memungut benda-benda yang dianggap orang lain sebagai sampah eksotis atau artefak dari peradaban yang sangat membingungkan. Koleksinya meliputi tutup botol limun dari tahun yang tak pernah ada, kaus kaki sebelah kiri dengan pola flamingo bermain catur, dan sebuah buku panduan merakit pesawat kertas dari roti tawar.
+
+Suatu hari, saat sedang menyusuri lorong belakang Pasar Barang Bekas "Kemarin Masih Berguna", mata Pipito tertumbuk pada sebuah objek berkilauan yang terjepit di antara tumpukan kalender kadaluwarsa dan patung-patung taman berbentuk gnome yang tampak sedang merencanakan sesuatu. Objek itu adalah sebuah termometer kuno, terbuat dari kuningan yang sedikit penyok dan kaca yang berembun misterius. Skalanya tidak menunjukkan Celcius atau Fahrenheit, melainkan serangkaian simbol aneh yang tampak seperti campuran antara hieroglif Mesir, resep kue yang gagal, dan notasi musik untuk tarian perut belalang. Cairan di dalamnya bukanlah merkuri merah atau alkohol biru biasa, melainkan zat perak cair yang tampak hidup, berdenyut lembut seolah memiliki detak jantung sendiri. Pipito, tentu saja, merasa wajib menyelamatkannya.
+
+## Penemuan Tak Sengaja dan Fungsi Ajaib
+
+Pipito membawa pulang termometer itu, membersihkannya dengan penuh kasih sayang menggunakan sikat gigi bekas dan sedikit cuka apel (yang menurutnya baik untuk patina kuningan), lalu menggantungnya di dinding ruang tamunya, tepat di sebelah poster bergambar kucing yang sedang mempertanyakan pilihan hidupnya. Ia sama sekali tidak berniat menggunakannya untuk mengukur suhu. Baginya, itu hanyalah tambahan estetika, sebuah "pemecah kebekuan percakapan" jika ada tamu yang cukup berani untuk berkunjung dan bertanya, "Pipito, benda aneh apa lagi ini?"
+
+Namun, Termometer Kejanggalan Cuaca (demikian Pipito menjulukinya dalam hati, karena terdengar lebih dramatis) punya rencana lain. Keesokan paginya, saat Pipito sedang menikmati sarapan sereal rasa nostalgia masa lalu, ia melihat cairan perak di dalam termometer itu bergerak-gerak liar. Tidak naik atau turun seperti termometer normal yang membosankan, melainkan berputar, membentuk spiral, lalu tiba-tiba berhenti di sebuah simbol yang menyerupai topi penyihir yang sedang bersin. Pipito mengangkat bahu. Mungkin hanya efek samping dari cuka apel semalam.
+
+Tapi kemudian, tepat pukul 10:17 pagi, terjadi insiden aneh di pusat kota. Patung pendiri Kota Menggigil, Jenderal Kekakuan Von Celsius (ironisnya, seorang tokoh fiktif yang diciptakan komite pariwisata untuk menarik turis penggemar sejarah fiktif), tiba-tiba mengenakan topi kerucut lalu lintas berwarna oranye terang. Tidak ada yang tahu siapa pelakunya atau bagaimana topi itu bisa sampai di sana. Polisi hanya bisa menggelengkan kepala dan mencatatnya sebagai "vandalisme imajinatif". Pipito, yang mendengar berita itu di radio sambil mencuci piring, melirik ke arah termometer. Cairan perak itu sekarang tenang, berhenti tepat di simbol yang sama. Sebuah kebetulan yang menggelitik.
+
+## Festival Pengukuran Suhu Tahunan dan Nubuat Kaus Kaki
+
+Kota Menggigil sangat terobsesi dengan pengukuran. Mereka memiliki festival untuk hampir semua hal yang bisa diukur: Festival Panjang Tali Sepatu, Kontes Kecepatan Tumbuh Kuku Jari Kelingking, dan tentu saja, acara puncaknya, Festival Pengukuran Suhu Tahunan. Ini adalah hari di mana seluruh penduduk kota keluar rumah dengan membawa termometer kesayangan mereka, dari model digital canggih yang bisa mengirim notifikasi ke ponsel jika suhu bergeser 0.01 derajat, hingga termometer rektal kuda peninggalan kakek buyut (yang untungnya hanya digunakan sebagai pajangan). Tujuannya adalah untuk secara kolektif menentukan suhu "resmi" kota pada pukul 12 siang tepat.
+
+Tahun itu, Pipito, didorong oleh rasa iseng dan sedikit kebosanan, memutuskan untuk membawa Termometer Kejanggalan Cuaca miliknya ke alun-alun kota. Ia meletakkannya dengan hati-hati di atas bangku taman, di antara kerumunan orang yang sibuk membandingkan angka dan berdebat tentang akurasi kalibrasi. Tepat saat lonceng jam besar kota berdentang dua belas kali, cairan perak di termometer Pipito mulai menari lagi. Kali ini, ia berputar membentuk angka delapan horizontal, lalu melesat ke atas dan berhenti di simbol yang jelas-jelas berbentuk kaus kaki belang.
+
+Orang-orang di sekitar Pipito tertawa. "Lihat termometer orang aneh itu!" seru seorang wanita sambil menunjuk. "Mungkin ia sedang mencoba mengukur tingkat keabsurdan festival ini!" Profesor Akurasi Dingin, kepala Institut Metrologi Presisi Tinggi Kota Menggigil, berjalan mendekat dengan dahi berkerut. Ia mengeluarkan termometer laser platinumnya, mengarahkannya ke termometer Pipito, dan mendengus. "Tidak akurat. Tidak ilmiah. Bahkan tidak masuk akal. Suhunya... tidak terdefinisi!"
+
+Namun, beberapa menit kemudian, keajaiban (atau mungkin kebetulan statistik yang sangat liar) terjadi. Angin kencang tiba-tiba bertiup melintasi alun-alun, bukan membawa debu atau daun kering, melainkan ratusan kaus kaki belang beraneka warna. Mereka beterbangan di udara seperti konfeti tekstil, mendarat di kepala orang, tersangkut di patung, dan menari-nari di udara sebelum jatuh perlahan ke tanah. Kekacauan yang meriah pun terjadi. Orang-orang terheran-heran, beberapa mencoba menangkap kaus kaki favorit mereka, yang lain hanya berdiri terpaku dengan mulut ternganga.
+
+Semua mata kemudian tertuju pada Pipito dan termometernya yang aneh. Bagaimana mungkin? Profesor Akurasi Dingin tampak seolah baru saja melihat hukum termodinamika melakukan tarian salsa. Dalam sekejap, Pipito Pengumpul Barang Aneh berubah menjadi Pipito Sang Peramal Kaus Kaki, Pawang Suhu Absurd dari Kota Menggigil.
+
+## Ketenaran yang Tidak Disengaja dan Kultus Termometer
+
+Berita tentang "Nubuat Kaus Kaki" menyebar lebih cepat dari gosip tentang perselingkuhan walikota dengan mesin penjual otomatis di balai kota. Dalam semalam, Pipito menjadi selebriti lokal. Wartawan dari "Surat Kabar Esok Mungkin Cerah" dan "Majalah Spekulasi Mingguan" berkemah di depan pintu rumahnya. Tetangga yang sebelumnya hanya menganggapnya sebagai pria eksentrik yang suka mengumpulkan sampah, kini meminta tanda tangannya di termometer mereka sendiri (yang tentu saja tidak bisa melakukan apa pun selain mengukur suhu).
+
+Pipito, yang pada dasarnya adalah seorang introvert yang lebih nyaman berbicara dengan tutup botolnya daripada dengan manusia sungguhan, merasa kewalahan. Namun, ia juga merasa sedikit geli. Ia mencoba menjelaskan bahwa ia tidak tahu apa-apa, bahwa termometer itu mungkin hanya rusak atau memiliki selera humor yang aneh. Tapi tidak ada yang mau mendengarkan. Mereka ingin percaya. Mereka butuh percaya pada sesuatu yang ajaib di kota mereka yang terobsesi dengan angka presisi.
+
+Ketenaran Pipito semakin meroket ketika Termometer Kejanggalan Cuaca membuat "prediksi" aneh lainnya. Suatu Selasa pagi, cairan peraknya membentuk pola yang menyerupai seekor siput yang mengenakan helm viking. Pipito, yang sekarang merasa sedikit tertekan untuk tampil, dengan ragu-ragu mengumumkan kepada kerumunan kecil di luar rumahnya, "Yah... termometer ini... sepertinya menunjukkan... mungkin akan ada... siput... dengan helm?"
+
+Dua jam kemudian, sebuah truk pengangkut properti untuk produksi opera lokal berjudul "Saga Sigurd si Siput Pemberani" mengalami pecah ban di jalan utama. Muatannya tumpah, melepaskan ratusan replika helm viking mini dan beberapa siput taman raksasa (yang digunakan sebagai cameo dalam adegan pertempuran). Pemandangan siput-siput yang secara kebetulan merangkak di dekat atau di bawah helm-helm viking mini itu menjadi viral. Pipito dielu-elukan sebagai seorang jenius, seorang visioner, seorang maestro pengukuran hal-hal tak terukur.
+
+Profesor Akurasi Dingin semakin frustrasi. Ia mengadakan konferensi pers, menunjukkan grafik-grafik rumit yang membuktikan secara matematis bahwa korelasi antara pembacaan termometer Pipito dan peristiwa-peristiwa aneh tersebut adalah murni kebetulan acak dengan tingkat signifikansi statistik di bawah ambang batas kewarasan. Namun, publik sudah terlanjur jatuh cinta pada Pipito dan termometernya. Siapa yang butuh grafik membosankan jika kau bisa mendapatkan nubuat tentang kaus kaki terbang dan siput viking?
+
+## Tantangan dari Sang Profesor dan Interpretasi Liar
+
+Profesor Akurasi Dingin, tidak mau kalah, memutuskan untuk menantang Pipito dalam sebuah debat publik: "Akurasi vs. Absurditas: Pertarungan untuk Jiwa Pengukuran Kota Menggigil". Acara ini disiarkan langsung di saluran TV lokal, "Kanal Frekuensi Tak Menentu".
+
+Debat itu sendiri adalah sebuah mahakarya kekacauan yang terorganisir. Profesor Dingin datang bersenjatakan slide presentasi PowerPoint yang penuh dengan persamaan diferensial dan analisis regresi. Ia berbicara panjang lebar tentang pentingnya kalibrasi, standar internasional, dan bahaya pemikiran magis dalam masyarakat yang rasional. Argumennya solid, logis, dan sangat, sangat membosankan.
+
+Pipito, di sisi lain, hanya membawa Termometer Kejanggalan Cuaca. Ketika gilirannya berbicara, ia hanya mengangkat bahu dan berkata, "Saya tidak tahu, Tuan Profesor. Benda ini hanya... melakukan apa yang dilakukannya." Kemudian, ia melihat ke arah termometer. Cairan perak itu berputar-putar membentuk sesuatu yang tampak seperti tanda tanya terbalik yang sedang mengendarai sepeda roda satu. "Hari ini," Pipito mengumumkan dengan ragu, "termometer mengatakan... mungkin ada kebingungan tentang... transportasi roda satu?"
+
+Penonton terdiam sejenak, lalu pecah dalam tawa dan tepuk tangan. Profesor Dingin memutar matanya begitu keras hingga hampir terkilir. Namun, tepat pada saat itu, seorang petugas keamanan berlari ke atas panggung dengan panik. "Profesor! Ada masalah di tempat parkir! Sepeda roda satu Anda... entah bagaimana... berakhir di atas mobil walikota!"
+
+Profesor Dingin, yang diam-diam adalah anggota klub penggemar sepeda roda satu eksklusif, menjadi pucat pasi. Debat berakhir dengan kekacauan. Pipito, sekali lagi, secara tidak sengaja divalidasi oleh alam semesta yang tampaknya memiliki selera humor yang sangat spesifik.
+
+Setelah debat, kultus Termometer Kejanggalan Cuaca mencapai puncaknya. Orang-orang mulai menafsirkan setiap kedutan cairan perak. Simbol bunga mekar? "Ah, pasti harga kembang kol di pasar akan naik!" Simbol awan dengan kacamata hitam? "Jelas pertanda bahwa kita harus mewaspadai burung camar yang terlalu modis!" Pipito menjadi semacam Oracle Delphi modern, hanya saja alih-alih menghirup uap vulkanik, ia hanya perlu melirik termometer kuningan penyoknya.
+
+Ia bahkan mulai menerima tawaran sponsor. Sebuah perusahaan sereal ingin meluncurkan "Pipito's Predicting Puffs". Sebuah merek minuman ringan ingin membuat "Termometer Tonic: Minuman dengan Prediksi di Setiap Tegukan!". Pipito menolak semuanya. Ia hanya ingin kembali ke kehidupannya yang tenang, mengumpulkan barang-barang aneh tanpa tekanan untuk meramalkan masa depan absurd kota.
+
+## Memudarnya Keajaiban dan Kembalinya Kenormalan (yang Aneh)
+
+Seperti semua tren aneh dan ketenaran instan, popularitas Pipito dan termometernya mulai memudar. Mungkin karena prediksinya menjadi semakin tidak jelas ("Hari ini... tingkat nostalgia untuk permen karet rasa sabun... sedikit meningkat?") atau mungkin karena kota menemukan obsesi baru: kompetisi menatap dinding paling intens.
+
+Perlahan tapi pasti, kerumunan di depan rumah Pipito menipis. Wartawan beralih meliput skandal terbaru (seekor tupai dituduh melakukan penggelapan dana pensiun burung dara). Profesor Akurasi Dingin, meskipun masih sedikit trauma dengan insiden sepeda roda satu, mulai mendapatkan kembali kredibilitasnya di kalangan akademisi (meskipun ia diam-diam mulai memeriksa termometer laser platinumnya apakah bisa memprediksi harga kaus kaki).
+
+Suatu pagi, Pipito bangun dan menemukan Termometer Kejanggalan Cuaca tergeletak di lantai, kacanya retak halus, dan cairan perak di dalamnya membeku dalam posisi netral, tidak menunjukkan simbol apa pun. Seolah-olah ia telah memutuskan untuk pensiun. Pipito tidak sedih. Ia merasa lega.
+
+Ia mengambil termometer yang rusak itu, membersihkannya sekali lagi, dan meletakkannya kembali di tempat terhormat di rak koleksinya, di antara tutup botol limun dan buku panduan merakit pesawat roti tawar. Itu bukan lagi alat peramal, bukan lagi sumber ketenaran yang tidak diinginkan. Itu hanyalah sebuah benda aneh lainnya, sebuah kenang-kenangan dari periode paling absurd dalam hidupnya dan dalam sejarah Kota Menggigil.
+
+Pipito kembali menyusuri lorong-lorong belakang pasar barang bekas, mencari harta karun berikutnya. Kota Menggigil terus berdebat tentang suhu ideal. Dan di suatu tempat, mungkin, alam semesta sedang terkekeh, menyiapkan kebetulan aneh berikutnya, menunggu termometer atau kolektor barang aneh lainnya untuk mengungkapkannya. Ketenaran Pipito karena termometer mungkin telah berakhir, tetapi warisan absurditasnya tetap ada, seperti embun misterius di kaca termometer tua itu.
+
+---
+
+**Illustration:** "A slightly overwhelmed man, Pipito, standing in a bustling town square surrounded by people looking expectantly at him. He holds an antique brass thermometer with strange symbols instead of degrees. Inside the thermometer, a silvery liquid forms the impossible shape of a rubber chicken riding a unicycle. In the background, brightly colored socks are inexplicably raining down from a clear blue sky, landing on confused townspeople and a statue of a fictional general wearing a traffic cone hat."

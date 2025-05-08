@@ -1,0 +1,105 @@
+# Kiamat Kecil dalam Gelas Berembun
+
+## Rutinitas Presisi Agapetus Sulinggih
+
+Agapetus Sulinggih adalah seorang pria yang hidupnya diatur oleh presisi mikroskopis dan jadwal yang lebih kaku daripada tulang punggung patung perunggu Jenderal Sudirman di depan kantornya. Setiap pagi, tepat pukul 07:13, ia akan tiba di halte bus nomor 3B, bukan 3A atau 3C, karena bus 3B memiliki reputasi konsisten terlambat tujuh menit, yang memberinya waktu ekstra tiga menit untuk merenungkan ketidakefektifan transportasi publik sebelum bus benar-benar tiba pukul 07:20. Ia bekerja di Kementerian Urusan Ketidakjelasan Praktis (KUKP), sebuah entitas birokrasi yang keberadaannya sendiri merupakan sebuah studi kasus dalam ambiguitas administratif. Tugas KUKP, sejauh yang bisa dipahami Agapetus (dan sejujurnya, tidak banyak yang memahaminya, termasuk mungkin Menterinya sendiri), adalah mengarsipkan, mengkategorikan, dan sesekali, secara tidak sengaja, menghilangkan dokumen-dokumen yang relevansinya sangat dipertanyakan atau terlalu jelas sehingga dianggap mencurigakan.
+
+Kantor Agapetus terletak di lantai empat setengah gedung KUKP – sebuah lantai tambahan yang dibangun pada tahun 1978 karena kesalahan perhitungan kontraktor dan kemudian disahkan keberadaannya melalui memo internal setebal 300 halaman yang kini tersimpan di Arsip Kategori Zeta-9 (Sangat Tidak Perlu Tapi Terlalu Merepotkan Untuk Dibuang). Ruangan Agapetus adalah kubikel berwarna krem-pucat yang identik dengan ratusan kubikel lainnya, dibedakan hanya oleh setumpuk map berwarna jingga-pudar yang menggunung di sudut kiri belakang dan sebuah gelas minum yang memiliki ciri khas mencolok: retakan halus berbentuk seperti konstelasi Ursa Minor jika dilihat dari sudut 37 derajat saat bulan purnama. Gelas ini, sebuah artefak dari masa orientasi pegawai 15 tahun lalu, adalah satu-satunya wadah minum yang Agapetus percayai. Ia memiliki teori pribadi, yang tidak pernah ia utarakan kepada siapa pun, bahwa retakan tersebut berfungsi sebagai filter partikel mikro-agresi dari rekan kerja dan radiasi ketidakbecusan birokrasi.
+
+Rutinitas minum Agapetus sama kakunya. Pukul 09:00, teh hitam panas tanpa gula. Pukul 11:30, air putih suhu ruangan. Pukul 14:00, teh herbal kamomil (untuk menenangkan saraf yang tergerus oleh formulir F-117b/revisi 3). Semua dari gelas retaknya. Kehidupan Agapetus adalah simfoni monoton yang menenangkan, sebuah benteng pertahanan melawan kekacauan dunia luar yang ia amati dengan kecemasan dari balik jendela kubikelnya yang menghadap tembok bata gedung sebelah. Ia membenci kejutan lebih dari ia membenci formulir yang dicetak miring.
+
+## Anomali Termal dan Keputusasaan Pantry
+
+Namun, pada suatu Selasa di pertengahan musim kemarau yang ganasnya melegenda, rutinitas Agapetus terancam kolaps total. Suhu udara di Jakarta meroket hingga mencapai level yang biasanya hanya ditemukan di brosur wisata neraka jahanam. Yang lebih parah, sistem pendingin udara di Gedung KUKP, sebuah mesin purba yang lebih banyak mengeluarkan suara mengerang daripada udara dingin, akhirnya menyerah dengan desisan terakhir yang menyedihkan, mirip suara balon kempes yang ditusuk garpu tala. Lantai empat setengah berubah menjadi sauna komunal yang dipenuhi pegawai berkeringat dan berbau keputusasaan birokratis.
+
+Pukul 14:00 mendekat, dan Agapetus merasakan panggilan alamiah untuk secangkir kamomil penenang saraf. Namun, kunjungannya ke pantry lantai empat setengah disambut pemandangan tragis. Dispenser air kosong melompong. Stok teh hitam dan kamomil ludes, kemungkinan besar menjadi korban kepanikan massal akibat dehidrasi. Bahkan gula pasir pun lenyap, mungkin digunakan sebagai bahan barter darurat untuk mendapatkan kipas angin tangan atau sekadar simpati. Yang tersisa hanyalah beberapa sachet kopi instan 3-in-1 rasa durian (sebuah eksperimen pemasaran yang gagal total dari divisi pengadaan), sebotol sirup markisa yang sudah mengkristal di bagian bawah, dan sebuah kotak misterius berlabel "Proyek Schrödinger - Kertas Memo Uji Coba Rasa Vanila - JANGAN DIMAKAN".
+
+Di sudut lain, di bawah wastafel yang bocor, tergeletak beberapa bungkus permen tenggorokan kadaluarsa rasa akar manis, sisa dari kampanye kesehatan internal tahun lalu yang dibatalkan karena pesertanya lebih banyak yang sakit tenggorokan setelah memakan permennya. Di dekat jendela pantry yang berembun karena perbedaan suhu ekstrem, Agapetus melihat tetesan air kondensasi menetes dari pipa AC yang kini mati suri ke dalam sebuah pot tanaman kaktus yang tampak sama menderitanya.
+
+Keputusasaan mulai merayapi Agapetus. Tanpa asupan cairan rutinnya, presisi mentalnya mulai goyah. Formulir-formulir di mejanya tampak mulai bergelombang. Ia bisa merasakan potensi kesalahan fatal dalam pengarsipan dokumen Kategori Epsilon-4 (Lumayan Tidak Jelas Tapi Berpotensi Meledak Jika Salah Tempat). Ia harus minum sesuatu. Apa saja.
+
+Dengan tekad seorang pria yang terpojok, Agapetus mengambil gelas retaknya. Ia menampung tetesan air kondensasi dari pipa AC, berharap proses evaporasi dan kondensasi alamiah telah cukup menyucikannya (ia mengabaikan fakta bahwa pipa itu mungkin dilapisi debu dan spora jamur berusia puluhan tahun). Airnya terasa... hambar dan sedikit metalik. Ia butuh rasa. Matanya tertuju pada kotak Proyek Schrödinger. Kertas memo rasa vanila? Kedengarannya cukup absurd untuk level KUKP. Ia mengambil selembar, merendamnya dalam air kondensasi itu. Warnanya berubah menjadi kuning keruh yang tidak menggugah selera. Ia butuh pemanis. Sirup markisa terlalu berisiko. Kopi durian adalah tabu. Tinggal permen tenggorokan akar manis kadaluarsa. Dengan enggan, ia menghancurkan dua butir permen dan melarutkannya ke dalam ramuan anehnya. Cairan itu kini berwarna coklat kehitaman dengan aroma samar vanila sintetis bercampur akar manis yang menusuk hidung.
+
+Agapetus menatap ciptaannya dengan campuran antara jijik dan kebutuhan mendesak. Ia kembali ke kubikelnya, duduk, dan dengan ritualitas yang dipaksakan, meminum tegukan pertama dari gelas retaknya. Rasanya… aneh. Tidak enak, tentu saja, tapi juga tidak sepenuhnya menjijikkan. Ada sensasi dingin palsu dari menthol permen, rasa manis getir akar manis, dan aftertaste kertas yang samar. Cukup untuk mengelabui otaknya agar merasa lebih baik.
+
+## Momen Epifani yang Keliru
+
+Saat Agapetus sedang meneguk tegukan ketiga, mencoba menganalisis kompleksitas rasa yang tidak menyenangkan itu, seorang pemuda berjaket kurir berwarna oranye terang dan berambut Mohawk hijau neon tiba-tiba muncul di depan kubikelnya. Namanya Junaidi, seorang kurir magang baru yang tersesat mencari Departemen Penggandaan Stempel Karet. Junaidi memiliki ambisi menjadi influencer gaya hidup urban, dan matanya yang terlatih untuk mencari konten unik langsung tertuju pada Agapetus.
+
+Bukan pada Agapetus yang tampak lesu dan sedikit mual, tapi pada gelas retaknya yang, karena sudut pencahayaan aneh dari lampu neon yang berkedip-kedip dan pantulan dari map jingga-pudar, membiaskan cahaya dengan cara yang spektakuler. Retakan berbentuk Ursa Minor itu tampak berpendar seperti galaksi mini, dan cairan coklat keruh di dalamnya berkilauan misterius. Bagi Junaidi, ini adalah visual emas.
+
+"Wow, Bang! Minuman apaan tuh? Keren banget gelasnya, kayak ada efek filternya gitu!" seru Junaidi, langsung mengeluarkan ponselnya.
+
+Agapetus, terkejut oleh intrusi mendadak dan volume suara Junaidi, hanya bisa bergumam, "Ini... eh... cuma... minuman... buat kerja."
+
+"Minuman kerja? Gila, aesthetic abis! Namanya apa, Bang? Pasti resep rahasia KUKP, ya?" Junaidi sudah merekam video pendek, menyorot gelas berpendar itu dari berbagai sudut.
+
+"Bukan... ini... cuma... campuran..." Agapetus terlalu malu dan bingung untuk menjelaskan asal-usul minuman menjijikkannya.
+
+"Campuran Eksotis! Oke, sip!" Junaidi menangkap kata "campuran" dan otaknya yang dipenuhi tagar langsung bekerja. Ia mengunggah video itu ke akun media sosialnya (@JunaidiJalanJalanKece) dengan caption: “Nemuin harta karun tersembunyi di jantung birokrasi! ✨ Minuman kerja rahasia pegawai KUKP, namanya ‘Campuran Eksotis Sulinggih’ (kayaknya nama bapaknya Sulinggih, tadi kedengeran samar). Gelasnya ajaib, minumannya pasti bikin jenius! 🤯 #MinumanViral #HiddenGemJakarta #BirokrasiKeren #EliksirSulinggih #GelasGalaksi”
+
+Agapetus hanya bisa melongo saat Junaidi berlari pergi sambil berseru, "Makasih infonya, Bang! Sukses ya sama Eliksir Sulinggih-nya!" sebelum kembali tersesat mencari Departemen Penggandaan Stempel Karet. Agapetus menghela napas, menatap minumannya yang kini terasa semakin aneh, dan tidak menyadari bahwa ia baru saja menekan tombol peluncuran sebuah fenomena absurditas nasional.
+
+## Ledakan Popularitas Cairan Ambar Meresahkan
+
+Video Junaidi, berkat kombinasi algoritma TikTok yang tidak dapat diprediksi, kebetulan dibagikan ulang oleh seorang selebgram kuliner ternama yang sedang kehabisan ide konten, dan fakta bahwa kata "Eliksir Sulinggih" terdengar cukup mistis dan mahal, meledak dalam semalam. Tagar #EliksirSulinggih menjadi trending topic. Orang-orang terobsesi. Apa rasanya? Apa efeknya? Di mana bisa mendapatkannya?
+
+Kafe-kafe hipster di seluruh penjuru negeri berlomba-lomba menciptakan interpretasi mereka sendiri. Muncul varian "Eliksir Sulinggih Matcha Fusion", "Eliksir Sulinggih Cold Brew with Activated Charcoal", dan bahkan "Deconstructed Eliksir Sulinggih Experience" (yang hanya menyajikan segelas air keruh, selembar kertas tisu rasa vanila, dan sebongkah permen akar manis di piring terpisah dengan harga Rp 150.000). Tentu saja, tidak ada yang tahu resep aslinya, jadi mereka berimprovisasi dengan bahan-bahan yang terdengar sama anehnya. Pasar gelap tiba-tiba dibanjiri permintaan kertas memo bekas (semakin banyak coretannya, semakin dianggap otentik), permen tenggorokan kadaluarsa (rasa akar manis menjadi komoditas panas), dan bahkan filter air darurat yang terbuat dari kaus kaki bergaris bekas (karena ada desas-desus bahwa Agapetus menggunakan metode penyaringan unik).
+
+Yang lebih aneh, mulai bermunculan laporan tentang efek "unik" dari Eliksir Sulinggih (versi tiruan, tentunya). Beberapa orang mengaku merasa lebih kreatif, beberapa melihat pola geometris aneh saat menatap langit-langit, dan ada yang bersumpah bisa mendengar bisikan samar tentang jadwal rapat KUKP yang akan datang. Dokter dan ilmuwan bingung. Mungkinkah ini efek plasebo massal? Atau apakah salah satu kafe secara tidak sengaja mencampurkan jamur psikedelik ke dalam resepnya?
+
+Agapetus Sulinggih, sang pencipta yang tidak sengaja, menjadi selebriti dalam semalam. Fotonya (yang buram dan diambil dari jauh oleh paparazzi amatir) muncul di berbagai blog gaya hidup. Wawancara imajiner dengannya diterbitkan di majalah-majalah trendi. Ia dijuluki "Sang Alkemis Birokrat", "Guru Zen Minuman Kerja", dan "Pria di Balik Gelas Galaksi". Di kantor, rekan-rekannya mulai menatapnya dengan campuran antara kagum, iri, dan curiga. Beberapa bahkan mencoba mencuri gelas retaknya saat ia ke toilet. Agapetus semakin tertekan. Ia hanya ingin kembali ke rutinitas kamomilnya yang membosankan.
+
+## Investigasi Tim Cairan Ambar
+
+Pemerintah, melihat potensi krisis kesehatan masyarakat (dan mungkin juga potensi pajak dari tren baru ini), membentuk satuan tugas khusus: Tim Investigasi Cairan Ambar Meresahkan (TICAM). Dipimpin oleh Ibu Puspita Rengganis, seorang Deputi Bidang Kepatuhan Standar Minuman Dingin yang terkenal kaku, sangat efisien, dan memiliki alergi parah terhadap semua jenis teh dan ironi.
+
+Pertemuan pertama TICAM dengan Agapetus Sulinggih adalah sebuah mahakarya komedi kesalahpahaman. Ibu Puspita, dengan tatapan tajam menusuk, langsung memberondong Agapetus dengan pertanyaan-pertanyaan teknis tentang pH air kondensasi, tingkat kelarutan senyawa vanilin sintetis dalam suhu ruangan, dan potensi interaksi farmakologis antara menthol dan glisirizin dari akar manis.
+
+"Saudara Sulinggih," kata Ibu Puspita, suaranya datar tanpa emosi, "Data awal kami menunjukkan anomali statistik yang signifikan terkait laporan efek psikoaktif ringan. Bisa Anda jelaskan komposisi molekuler eksak dari… 'Eliksir' Anda?"
+
+Agapetus, yang kosa kata ilmiahnya terbatas pada "asam" dan "basa" dari pelajaran kimia SMA, hanya bisa tergagap. "Itu... Bu... cuma... air dari pipa AC... sama kertas... dari kotak Proyek Schrödinger... sama permen tenggorokan..."
+
+Ibu Puspita mencatat dengan cermat. "Proyek Schrödinger? Apakah itu terkait dengan aplikasi fisika kuantum dalam hidrasi seluler?"
+
+"Bukan, Bu... itu... proyek gagal... kertas memo rasa vanila..."
+
+"Ah, vanila," gumam Ibu Puspita. "Senyawa aromatik kompleks. Mungkin bereaksi dengan residu tembaga dari pipa AC tua dan katalis dari glisirizin? Menarik. Dan 'permen tenggorokan'? Merk dan nomor batch, silakan."
+
+Agapetus menyebutkan merk permen kadaluarsa itu. Ibu Puspita mengerutkan kening. "Permen itu ditarik dari peredaran tiga tahun lalu karena menyebabkan iritasi ringan pada langit-langit mulut pada 0.02% pengguna. Tidak signifikan secara statistik untuk efek psikoaktif."
+
+Interogasi berlangsung selama tiga jam. Agapetus semakin bingung dan takut, memberikan jawaban-jawaban yang semakin ambigu dan tidak sengaja terdengar misterius. TICAM meninggalkan pertemuan itu dengan lebih banyak pertanyaan daripada jawaban, yakin bahwa Agapetus Sulinggih adalah seorang jenius eksentrik yang menyembunyikan formula revolusioner. Mereka mulai menganalisis sampel-sampel Eliksir Sulinggih palsu dari berbagai kafe, menghasilkan data yang saling bertentangan dan semakin memperkeruh suasana. Ada yang mengandung kafein tinggi, ada yang mengandung ekstrak lavender, ada yang positif mengandung deterjen (kemungkinan dari filter kaus kaki yang tidak dicuci bersih). Laporan TICAM setebal 500 halaman menyimpulkan bahwa "fenomena Eliksir Sulinggih menunjukkan kompleksitas multidimensional yang memerlukan studi lanjutan dengan anggaran lebih besar."
+
+## Bug, Kertas Memo, dan Kebenaran yang Tersembunyi
+
+Sementara TICAM sibuk menganalisis kaus kaki bekas dan kertas memo, kebenaran sesungguhnya bersembunyi di tempat yang paling tidak terduga, namun sangat jelas bagi siapa saja yang mau melihat melampaui histeria Eliksir.
+
+Kebenaran pertama terungkap di kantor pusat "AntarCepat Sedunia", aplikasi pesan-antar makanan terbesar di negeri itu. Seorang programmer magang bernama Dimas, saat sedang begadang memperbaiki bug minor di sistem rekomendasi, tidak sengaja membuat kesalahan ketik. Ia seharusnya mengetik exclude_category: 'minuman_kadaluarsa' tapi malah mengetik include_category: 'minuman_kadalruarsa'. Secara kebetulan yang luar biasa, algoritma AI sistem rekomendasi, yang baru saja diperbarui dengan modul "Pencarian Tren Unik Berbasis Fonetik", menginterpretasikan "kadalruarsa" sebagai kata kunci baru yang menarik. Ketika tagar #EliksirSulinggih mulai naik, AI tersebut menemukan kemiripan fonetik antara "Sulinggih" dan "kadalruarsa" (jangan tanya bagaimana caranya, AI punya logikanya sendiri yang seringkali absurd). Akibatnya, sistem secara agresif mempromosikan semua minuman di platform yang memiliki deskripsi aneh atau nama yang tidak umum, terutama yang dijual oleh kafe-kafe independen kecil, kepada jutaan pengguna dengan label "Direkomendasikan: Mirip Eliksir Sulinggih!". Lonjakan pesanan inilah yang sebenarnya memicu sebagian besar kegilaan awal, bukan rasa atau efek misteriusnya. Kebenaran ini terkubur dalam log server sepanjang ribuan baris yang tidak pernah diperiksa siapa pun.
+
+Kebenaran kedua tersembunyi di dalam kertas memo Proyek Schrödinger itu sendiri. Proyek itu dibatalkan bukan hanya karena rasanya aneh, tapi karena salah satu bahan kimia yang digunakan untuk menstabilkan aroma vanila sintetis pada kertas daur ulang (senyawa eksperimental bernama Pseudo-Euphorin-7) ternyata memiliki efek samping tak terduga. Jika direndam dalam air dengan pH sedikit basa (seperti air kondensasi AC yang melewati pipa tembaga tua) dan dikombinasikan dengan pemanis tertentu (seperti sakarin dalam permen tenggorokan kadaluarsa), ia melepaskan molekul yang sangat mirip dengan endorfin alami. Efeknya ringan – perasaan senang sesaat, sedikit pusing, dan keinginan samar untuk minum lagi – cukup untuk menciptakan buzz dan sugesti massal tentang "efek ajaib" Eliksir Sulinggih. Dokumen tentang efek samping ini tersimpan rapi di Arsip Kategori Zeta-9 KUKP, tempat Agapetus sendiri yang mengarsipkannya setahun lalu, tanpa pernah membacanya karena judulnya terlalu panjang dan membosankan: "Laporan Analisis Toksikologi Minor Senyawa Eksperimental dalam Substrat Selulosa Aromatik Sintetis Fase Uji Coba Gamma".
+
+Sementara itu, Agapetus sendiri sebenarnya mengalami efek samping ringan itu setiap kali ia (dengan terpaksa) meminum ramuannya untuk menjaga citra di depan rekan kerja yang kini mengawasinya. Wajahnya yang sering tampak lesu dan sedikit pusing dianggap oleh para pengamat tren sebagai bagian dari "aura misterius" sang alkemis birokrat, bukan sebagai gejala keracunan ringan.
+
+## Krisis Permen dan Pudarnya Euforia
+
+Kegilaan mencapai puncaknya saat terjadi "Insiden Krisis Permen Tenggorokan Nasional". Pasokan permen akar manis kadaluarsa merk spesifik yang digunakan Agapetus (dan kini diburu oleh para peniru) tiba-tiba habis total di seluruh negeri. Kepanikan melanda komunitas penggemar Eliksir Sulinggih. Harga permen selundupan meroket. Muncul demo-demo kecil di depan apotek-apotek besar menuntut "Hak Kami Atas Akar Manis Kadaluarsa!". Teori konspirasi bermunculan: pemerintah sengaja menimbun permen untuk mengendalikan pikiran rakyat melalui Eliksir; perusahaan farmasi pesaing menyabotase pasokan; alien membutuhkan akar manis untuk bahan bakar UFO mereka.
+
+Wajah Agapetus Sulinggih terpampang di poster-poster demo, kadang digambarkan sebagai pahlawan rakyat, kadang sebagai antek konspirasi permen. Ia tidak bisa lagi pergi ke kantin tanpa dikerumuni orang yang meminta tanda tangan di gelas kertas atau resep rahasia Eliksir. Ia mulai mempertimbangkan untuk pindah kerja ke divisi pengarsipan data cuaca di Antartika.
+
+Namun, secepat datangnya, tren itu mulai memudar. Dimas si programmer magang akhirnya menemukan kesalahan ketiknya dan memperbaikinya diam-diam (takut dimarahi bos). Rekomendasi "Mirip Eliksir Sulinggih" lenyap dari aplikasi AntarCepat Sedunia. Pasokan kertas memo Proyek Schrödinger dari gudang KUKP juga habis total, dan tidak ada yang berniat memproduksinya lagi. Tanpa dorongan algoritma dan bahan kunci yang menghasilkan efek euforia ringan, Eliksir Sulinggih kehilangan daya tariknya. Orang-orang mulai menyadari bahwa minuman itu sebenarnya tidak terlalu enak, dan melihat pola geometris di langit-langit mungkin tidak sekeren kedengarannya.
+
+Sebuah tren baru yang lebih absurd dengan cepat menggantikannya: berkomunikasi hanya menggunakan siulan berdasarkan nada lagu anak-anak populer. Jalanan kini dipenuhi orang-orang yang bersiul "Naik-Naik ke Puncak Gunung" untuk menanyakan arah atau "Balonku Ada Lima" untuk memesan kopi.
+
+## Kembali ke Ketenangan (Yang Sedikit Berbeda)
+
+Agapetus Sulinggih akhirnya bisa bernapas lega. Kegilaan Eliksir mereda. Ia kembali ke rutinitasnya, meskipun sedikit terusik. Mejanya kini sering mendapat kiriman sampel minuman energi rasa rendang atau teh detoks berbahan lumut dari perusahaan yang masih berharap merekrutnya. Ia menolak semuanya dengan sopan tapi tegas.
+
+Ia kembali meminum air putih suhu ruangan dari gelas retaknya pada pukul 11:30. Namun, ada yang berbeda. Gelas itu kini terasa… berat. Bukan secara fisik, tapi secara historis. Gelas itu, saksi bisu penciptaan tidak sengaja sebuah tren nasional, kini menjadi artefak. Sebuah museum tren sesaat bahkan menawarinya sejumlah uang yang tidak masuk akal untuk mengasuransikan gelas tersebut sebagai "Simbol Ketidakkekalan Hype Milenial Akhir".
+
+Agapetus menatap retakan berbentuk Ursa Minor itu. Mungkin teorinya tentang filter mikro-agresi tidak sepenuhnya salah. Gelas itu telah melindunginya, dalam cara yang sangat aneh, dari kegilaan dunia luar. Ia bersumpah pada dirinya sendiri, ia tidak akan pernah lagi, dalam kondisi sepanas atau seputus asa apa pun, mencoba berimprovisasi minuman di pantry KUKP. Air putih saja sudah cukup.
+
+Di luar jendela kubikelnya, ia bisa mendengar alunan siulan sumbang "Potong Bebek Angsa" dari dua orang pegawai yang sedang berdebat tentang formulir F-117b/revisi 4. Agapetus menghela napas panjang. Setidaknya, kali ini bukan salahnya.
+
+---
+
+**Illustration:** "A slightly nauseous, bewildered office worker named Agapetus Sulinggih, sitting in a drab beige cubicle overflowing with orange folders, reluctantly sipping a murky brown liquid from a cracked glass that refracts light like a tiny galaxy (Ursa Minor constellation shape). Outside his cubicle window, people are absurdly communicating only by whistling popular children's song tunes. In the background, discarded vanilla-flavored paper memos and empty expired throat lozenge wrappers litter the office floor. The overall mood is mundane bureaucratic chaos meets surreal pop culture phenomenon."

@@ -1,0 +1,109 @@
+# Operasi Domba Berbumbu Omega
+
+## Departemen Yang Seharusnya Tidak Pernah Ada
+
+Di sudut kota yang paling tidak menarik, terjepit di antara pabrik pengolahan limbah tahu dan museum perangko gagal, berdirilah sebuah bangunan kelabu monumental yang menampung Departemen Koordinasi Kuliner Strategis dan Penyelarasan Aroma Nusantara, atau lebih dikenal oleh para penghuninya yang malang sebagai DKKSPASAN. Nama yang panjang dan megah ini menyembunyikan fakta bahwa tidak ada seorang pun, termasuk mungkin pendirinya sendiri (yang rumornya menghilang setelah mencoba menyelaraskan aroma durian dengan angin muson barat), yang benar-benar tahu apa fungsi departemen tersebut. Hari-hari di DKKSPASAN biasanya dihabiskan dengan memindahkan tumpukan formulir dari satu meja ke meja lain, menghadiri rapat tentang urgensi penyusunan agenda rapat berikutnya, dan sesekali mempertimbangkan secara mendalam apakah teh celup merek "Seduh Tenang" benar-benar lebih menenangkan daripada merek "Hantam Pagi".
+
+Djoko Pitono adalah salah satu roda penggerak kecil di mesin birokrasi DKKSPASAN yang berderit ini. Bukan berarti dia penggerak yang penting; lebih mirip sekrup longgar yang entah bagaimana masih menempel. Ambisi terbesarnya dalam hidup bukanlah menaiki tangga karier yang reyot di departemen itu, melainkan melengkapi koleksi perangko langka edisi "Fauna Nokturnal Pulau Terpencil yang Salah Cetak". Setiap pagi, Djoko akan menyelundupkan katalog perangko terbarunya, disembunyikan di dalam map berkas "Analisis Dampak Aroma Bawang Merah Terhadap Produktivitas Kuartal Keempat", dan menghabiskan sebagian besar jam kerjanya dengan pura-pura menganalisis grafik penjualan jinten sambil diam-diam mengagumi gambar kelelawar buah bermata juling yang harganya selangit.
+
+Hari itu dimulai seperti hari-hari lainnya: dengan suara dengungan lampu neon yang lelah dan aroma samar disinfektan yang berusaha keras menutupi bau misterius dari ventilasi (beberapa berspekulasi itu adalah sisa eksperimen "Penyelarasan Aroma Petai" yang gagal total tahun lalu). Namun, ketenangan relatif itu pecah ketika sebuah memo internal, dicetak di atas kertas berwarna panik-oranye dan diberi stempel "ULTRA PRIORITAS OMEGA", mendarat di meja setiap pegawai. Memo itu singkat, membingungkan, dan ditulis dalam jargon birokrasi yang begitu padat sehingga bisa digunakan sebagai pemberat kertas untuk kertas yang lebih ringan. Intinya adalah: DKKSPASAN ditugaskan untuk melaksanakan "Operasi Domba Berbumbu Omega" dengan tenggat waktu yang sangat tidak masuk akal, yaitu matahari terbenam lusa.
+
+Kepala Departemen, Bapak Purnomo Wibisono III, seorang tokoh legendaris yang kabarnya belum pernah dilihat siapa pun secara langsung dalam dekade terakhir, mengumumkan mandat ini melalui sistem interkom kantor yang terkenal rewel. Suaranya, seperti biasa, disaring melalui modulator suara yang membuatnya terdengar persis seperti bebek yang sedang tersedak kerupuk. "Kwek! Perhatian, para pilar aroma bangsa! Kwek! Operasi Domba Berbumbu Omega adalah... kwek... krusial! Kegagalan bukan pilihan, hanya formulir evaluasi kinerja yang sangat panjang! Kwek! Djoko Pitono, Anda ditunjuk sebagai Koordinator Lapangan Utama! Selamat bertugas! Kwek! klik."
+
+Djoko nyaris menjatuhkan kaca pembesarnya ke atas gambar tarsius langka. Dia? Koordinator Lapangan Utama? Untuk operasi dengan nama sandi yang terdengar seperti judul film mata-mata kelas B yang melibatkan ternak? "Tapi, Pak," Djoko mencoba memprotes ke arah interkom yang sudah mati, "Saya bahkan tidak tahu Omega itu bumbu jenis apa! Dan pengalaman lapangan saya terbatas pada mencari tukang fotokopi yang kertasnya tidak nyangkut!"
+
+Protesnya tenggelam dalam keheningan kantor yang tiba-tiba menjadi tegang. Semua mata tertuju padanya. Surtini Bunga, rekan kerjanya yang duduk di seberang, menatapnya dengan campuran kekaguman dan kengerian birokratis. Surtini adalah tipe pegawai yang menganggap buku panduan prosedur setebal kamus sebagai bacaan ringan sebelum tidur. Dia bisa mengutip nomor pasal dan ayat tentang penggunaan klip kertas berdasarkan ukuran dokumen tanpa berkedip. "Selamat, Mas Djoko!" seru Surtini dengan antusiasme yang sedikit berlebihan. "Ini kesempatan emas untuk menerapkan Prosedur Manajemen Proyek Ad-Hoc Skala Menengah sesuai dengan Lampiran 7B Paragraf 3 Ayat Kecil iv! Saya sudah siapkan draf formulir awal!"
+
+Djoko menghela napas panjang, merasakan semangat filatelisnya layu seketika. Operasi Domba Berbumbu Omega. Entah apa pun itu, dia punya firasat buruk bahwa ini akan jauh lebih rumit daripada sekadar mencari perangko bergambar hewan yang dicetak terbalik. Dan dia benar.
+
+## Formulir, Kambing, dan Kegilaan Metodis
+
+Tugas pertama Djoko sebagai Koordinator Lapangan Utama adalah memahami apa sebenarnya "Operasi Domba Berbumbu Omega" itu. Dia menelusuri tumpukan dokumen pendukung yang tebalnya menyaingi ensiklopedia resep masakan dunia. Isinya adalah labirin formulir, regulasi, memo internal, dan diagram alir yang tampaknya dirancang oleh seseorang yang percaya bahwa cara terbaik memasak gulai kambing adalah dengan membuatnya serumit mungkin secara administratif.
+
+Tidak ada penjelasan langsung tentang tujuan akhir operasi ini. Hanya ada serangkaian instruksi yang sangat spesifik tentang proses pembuatan satu porsi gulai kambing. Tapi bukan gulai kambing biasa. Ini adalah Gulai Kambing Omega, yang bahan dan metodenya diatur oleh peraturan yang tampaknya ditulis oleh komite yang terdiri dari koki neurotik, ahli fisika kuantum, dan birokrat paling kaku di alam semesta.
+
+Misalnya, Formulir BK-001 ("Permohonan Akuisisi Bahan Baku Utama - Kategori Ternak Berkaki Empat") mensyaratkan daging kambing dari jenis "Capra Aegagrus Hircus var. Senja Puspita", yang menurut catatan kaki, adalah varietas kambing yang hanya makan kembang sepatu ungu saat senja dan lahir tepat pada saat bulan purnama bertepatan dengan hari libur nasional yang jatuh pada hari Selasa. Mencari kambing seperti itu membuat bagian pengadaan DKKSPASAN nyaris menyerah dan mempertimbangkan untuk menggantinya dengan tahu yang diukir menyerupai kambing (sebuah proposal yang ditolak mentah-mentah oleh Surtini karena melanggar Regulasi Otentisitas Bahan R-Alfa-9).
+
+Lalu ada Regulasi Santan Sempurna (RSS-Gamma) yang mengatur tingkat kekeruhan santan hingga lima angka desimal, suhu perasan pertama (harus antara 37,2 dan 37,4 derajat Celcius), dan bahkan mensyaratkan kelapa berasal dari pohon yang kemiringan batangnya tidak lebih dari 3 derajat dari sumbu vertikal absolut. Djoko menghabiskan satu sore penuh mencoba mengkalibrasi termometer digital dengan menggunakan air mendidih dan es batu, sementara Surtini sibuk membuat diagram Venn yang rumit untuk memvisualisasikan kriteria pemilihan kelapa.
+
+Bumbu-bumbunya pun tak kalah rumit. Ada Formulir Bumbu Presisi (FBP-Delta) yang mencantumkan berat setiap rempah hingga miligram, dengan instruksi spesifik tentang urutan penambahan dan metode pengadukan (searah jarum jam selama 3,14 menit untuk kunyit, berlawanan arah jarum jam dengan kecepatan variabel untuk ketumbar). Bahkan ada Memo Internal MI-Bawang/07 tentang "Optimalisasi Sudut Potong Bawang Merah untuk Pelepasan Aroma Maksimal", lengkap dengan diagram tiga dimensi dan persamaan diferensial parsial.
+
+"Ini gila, Tin," keluh Djoko, menatap nanar pada tumpukan formulir yang mengancam akan menelan mejanya. "Kita tidak sedang memasak gulai, kita sedang mencoba memecahkan kode Enigma dengan menggunakan panci dan spatula!"
+
+"Justru itu tantangannya, Mas Djoko!" balas Surtini dengan mata berbinar. "Bayangkan kepuasan saat kita berhasil memenuhi setiap klausul dan sub-klausul! Ini adalah puncak efisiensi prosedural!"
+
+Di tengah kekacauan birokratis ini, Djoko secara tidak sengaja menemukan sesuatu yang aneh di laci mejanya yang paling bawah, terjepit di antara stempel "DITERIMA DENGAN CATATAN" dan sekotak klip kertas berkarat. Itu adalah selembar kertas kumal dan rapuh, tulisan tangan kuno dengan tinta yang sudah pudar. Sekilas tampak seperti resep masakan biasa, resep gulai kambing warisan nenek buyutnya yang selalu dia anggap sebagai coretan tak berarti. Ada daftar bahan yang aneh (disebutkan "air mata bulan" dan "jiwa ketumbar"), dan instruksi yang lebih puitis daripada praktis ("aduk dengan kesabaran fajar menyingsing"). Djoko hampir membuangnya, tetapi sesuatu menahannya. Dia melipatnya dengan hati-hati dan memasukkannya ke dalam saku kemejanya, lebih karena sentimen daripada alasan praktis. Detail kecil yang terlupakan di tengah badai formulir.
+
+Sementara itu, suara bebek dari interkom terus memberikan instruksi tambahan yang semakin membingungkan. "Kwek! Pastikan panci menghadap Kiblat saat merebus daging! Kwek! Gunakan hanya sendok pengaduk yang terbuat dari kayu pohon Gaharu yang tumbuh di lereng barat daya! Kwek! Laporkan tingkat keempukan daging setiap tujuh menit menggunakan Formulir LKD-Sigma!" Terkadang, di sela-sela "kwek"-nya, Djoko merasa mendengar nada panik atau urgensi yang aneh, tapi mungkin itu hanya imajinasinya atau gangguan pada sistem interkom yang sudah tua.
+
+Untuk membantu proses memasak yang sebenarnya (jika mereka berhasil melewati tahap pengadaan bahan dan persetujuan formulir), DKKSPASAN memiliki KokiTron 5000, sebuah unit dapur AI canggih yang diprogram dengan ribuan resep dan teknik memasak. Sayangnya, KokiTron 5000 memiliki quirk yang agak mengganggu: ia cenderung menyisipkan kutipan filsafat eksistensial dan puisi acak ke dalam instruksinya.
+
+"Untuk menumis bumbu halus," KokiTron 5000 akan berkata dengan suara monotonnya yang menenangkan, "Panaskan tiga sendok makan minyak kelapa murni dalam wajan cekung. Seperti halnya makna hidup yang fana, minyak harus mencapai titik asap sebelum Anda memasukkan pasta bumbu. Aduk rata, merenungkan sifat sementara dari segala sesuatu, hingga aroma harum menguar, sebuah metafora singkat untuk kebahagiaan sesaat dalam kehampaan kosmik. Tambahkan serai dan daun jeruk. Ingat, seperti kata penyair Rumi, 'Di luar gagasan tentang benar dan salah, ada sebuah ladang. Aku akan menemuimu di sana.' Atau mungkin tambahkan sedikit garam dulu."
+
+Djoko dan Surtini hanya bisa saling pandang, mencoba menerjemahkan nasihat kuliner-filosofis itu menjadi langkah-langkah praktis sambil memastikan mereka tidak melanggar satu pun dari 1.247 regulasi yang berlaku.
+
+## Dapur Darurat dan Aroma Misterius
+
+Setelah perjuangan heroik melawan birokrasi pengadaan (yang melibatkan negosiasi alot dengan peternak kambing eksentrik di puncak gunung, pencarian kelapa sempurna menggunakan drone dan waterpas laser, serta debat sengit di Komite Etik Penggunaan Pala), bahan-bahan untuk Gulai Kambing Omega akhirnya terkumpul. Dapur darurat didirikan di ruang arsip yang pengap, di antara rak-rak berisi dokumen-dokumen yang mungkin tidak pernah dilihat cahaya matahari lagi.
+
+Suasana di dapur darurat itu adalah perpaduan antara laboratorium kimia yang kacau, medan perang kuliner, dan kantor pos yang sibuk. Surtini, dengan celemek berlogo DKKSPASAN dan kacamata keselamatan, dengan teliti menimbang jinten menggunakan timbangan analitik digital sambil memegang stopwatch di tangan lainnya. Djoko, yang ditugaskan memotong bawang sesuai Memo Internal MI-Bawang/07, berkeringat deras bukan hanya karena panas kompor portabel, tetapi juga karena mencoba memahami diagram sudut potong yang rumit.
+
+"Mas Djoko, pastikan inklinasi pisaunya 32,7 derajat relatif terhadap meridian bawang!" seru Surtini dari seberang ruangan, tanpa mengalihkan pandangan dari timbangannya. "Dan jangan lupa Formulir Verifikasi Konsistensi Irisan Bawang FV-KIB/epsilon!"
+
+KokiTron 5000 berdengung di sudut, memproyeksikan hologram tiga dimensi dari molekul capsaicin sambil membacakan puisi tentang kesepian cabai rawit. "Panasnya adalah jeritan sunyi," intonasinya datar, "Sebuah ledakan singkat dalam monoton keberadaan. Seperti cinta pertama, ia membakar sejenak, lalu meninggalkan rasa hangat yang samar dan pertanyaan tentang apa artinya semua ini."
+
+"KokiTron, bisa tolong beritahu saja berapa lama daging ini harus direbus?" tanya Djoko, mencoba mengabaikan analogi pedas AI itu.
+
+"Waktu adalah konstruksi sosial, Djoko," jawab KokiTron. "Namun, berdasarkan algoritma termodinamika dan analisis tekstur prediktif, dengan mempertimbangkan tekanan atmosfer saat ini dan fase bulan yang mendekat, waktu perebusan optimal adalah... oh, lihat, seekor kupu-kupu digital!" Sebuah gambar kupu-kupu berwarna-warni muncul sebentar di layar KokiTron sebelum kembali menampilkan grafik keempukan daging. "Maaf, ada sedikit glitch pada subrutin puitis saya. Waktu perebusan adalah 1 jam 47 menit dan 12 detik, plus minus 3 detik untuk ketidakpastian kuantum."
+
+Di tengah kekacauan yang terorganisir itu, sebuah insiden kecil terjadi. Saat Djoko mencoba menuangkan santan kental (yang sudah diverifikasi kekeruhannya oleh Surtini menggunakan alat ukur laser khusus) ke dalam panci, sikunya tidak sengaja menyenggol botol tinta stempel berwarna ungu terang yang tergeletak di meja formulir terdekat. Beberapa tetes tinta ungu itu terciprat, satu tetes mendarat tepat di atas kertas resep neneknya yang menyembul dari saku kemejanya, sementara beberapa tetes lagi tanpa sengaja jatuh ke dalam panci gulai yang sedang mendidih pelan.
+
+"Astaga!" pekik Surtini. "Pelanggaran Prosedur Kontaminasi Bahan P-KB/zeta! Kita harus mengisi Formulir Laporan Insiden dan mungkin memulai ulang seluruh proses!"
+
+"Tenang, Tin," kata Djoko, mencoba menyembunyikan kepanikannya. "Hanya sedikit. Tidak akan ada yang tahu." Dia cepat-cepat mengaduk gulai, berharap warna ungu itu akan larut dan menghilang dalam kuah kekuningan yang kaya rempah. Dia juga melipat kembali resep neneknya, tidak terlalu memperhatikan noda ungu aneh yang kini menghiasi tulisan tangan kuno itu. Toh, itu hanya coretan lama, pikirnya. Perhatiannya kembali teralih pada instruksi KokiTron yang kini sedang menjelaskan hubungan antara titik didih air dan teori chaos. Fokus semua orang tertuju pada proses memasak yang rumit dan formulir yang menumpuk, mengira itulah inti dari Operasi Domba Berbumbu Omega. Pengalihan fokus yang sempurna.
+
+Waktu terus berjalan. Aroma gulai yang kaya dan kompleks mulai memenuhi ruang arsip, bercampur dengan bau kertas tua dan sedikit aroma ozon dari KokiTron. Itu adalah aroma yang luar biasa, meskipun proses pembuatannya sangat menyiksa. Namun, saat matahari mulai turun di ufuk barat pada hari kedua, Djoko menyadari ada yang tidak beres. Meskipun mereka telah mengikuti (atau setidaknya mencoba mengikuti) setiap regulasi dan prosedur dengan susah payah, gulai itu... terasa salah. Warnanya sedikit terlalu pucat, aromanya kurang nendang, dan dagingnya, meskipun secara teknis empuk menurut Formulir LKD-Sigma, terasa hambar.
+
+"Ini tidak mungkin benar," gumam Djoko, mencicipi sedikit kuah dengan sendok steril (sesuai Prosedur Uji Rasa PUR-Omega). "Semua bahan sudah sesuai spesifikasi, semua langkah sudah diikuti. Apa yang salah?"
+
+Surtini memeriksa ulang diagram alirnya dengan panik. KokiTron mulai menampilkan pesan error eksistensial ("Apakah tujuan akhir dari sebuah gulai? Apakah ia hanya kumpulan molekul yang ditakdirkan untuk entropi?"). Suara bebek dari interkom terdengar semakin sering dan semakin panik. "Kwek! Laporan status! Segera! Kwek! Tingkat Omega harus tercapai sebelum... kwek... sebelum terlambat!"
+
+## Pencerahan Beraroma Rempah dan Tinta Ungu
+
+Keputusasaan mulai menyelimuti dapur darurat. Tenggat waktu hanya beberapa jam lagi. Gulai Kambing Omega versi birokrasi mereka adalah sebuah kegagalan kuliner yang terdokumentasi dengan sangat baik. Djoko duduk terkulai di atas tumpukan Formulir Permintaan Cengkeh Cadangan, kepalanya berdenyut. Koleksi perangko terasa begitu jauh sekarang.
+
+Kemudian, secara kebetulan, tangannya masuk ke saku kemeja dan menyentuh kertas resep neneknya yang kusut. Dia mengeluarkannya, berniat membuangnya sebagai simbol kegagalannya. Tapi saat itulah dia melihatnya. Noda tinta ungu yang tadi terciprat ke atas kertas itu kini bereaksi dengan uap panas dari gulai yang masih mengepul di panci. Di tempat tinta ungu itu menetes, tulisan tangan kuno itu tampak bersinar samar, dan beberapa simbol aneh yang sebelumnya tidak terlihat kini muncul di antara daftar bahan. Simbol-simbol itu... tampak familiar. Djoko menyipitkan mata. Itu bukan simbol biasa. Itu mirip dengan tanda air rahasia yang kadang ditemukan pada perangko edisi terbatas!
+
+"Tunggu sebentar..." gumam Djoko. Dia mengambil kaca pembesar dari saku lainnya (alat wajib bagi filatelis serius) dan mengamati kertas resep itu lebih dekat di bawah cahaya lampu neon yang redup. Resep neneknya... ini bukan resep gulai biasa. Daftar bahan "air mata bulan" dan "jiwa ketumbar" bukanlah metafora puitis. Dan instruksi "aduk dengan kesabaran fajar menyingsing"...
+
+"Tin! KokiTron!" seru Djoko, tiba-tiba bersemangat. "Coba analisis simbol-simbol ini! Dan cocokkan dengan database... mungkin database keamanan gedung atau protokol darurat?"
+
+Surtini ragu-ragu. "Tapi Mas, itu tidak ada dalam Prosedur Analisis Resep Warisan PARW-Theta..."
+
+"Lakukan saja!" desak Djoko, firasatnya semakin kuat.
+
+KokiTron, setelah jeda singkat untuk merenungkan sifat ambiguitas simbolik, mulai memindai kertas resep itu dengan lasernya. Layarnya berkedip-kedip dengan cepat, menampilkan rangkaian kode dan diagram yang rumit. "Menganalisis... Struktur simbolik tidak sesuai dengan database kuliner standar... Melakukan pencarian silang dengan protokol keamanan internal DKKSPASAN tingkat KAPPA... Kecocokan ditemukan! Ini bukan resep masakan, Djoko. Ini adalah bagian dari kunci enkripsi sonik-aromatik untuk mengaktifkan... oh, ini menarik... Sistem Pertahanan Aroma Strategis Gedung (SPASG)."
+
+Djoko dan Surtini ternganga. Sistem Pertahanan Aroma Strategis?
+
+"Kwek! Betul sekali!" Suara bebek dari interkom tiba-tiba terdengar jernih, tanpa efek modulator. Itu suara Bapak Purnomo Wibisono III, terdengar lega sekaligus tegang. "Operasi Domba Berbumbu Omega tidak pernah tentang membuat gulai untuk dimakan! Itu adalah kamuflase! Kami mendeteksi adanya upaya peretasan frekuensi aroma oleh sindikat mata-mata kuliner saingan dari Departemen Bumbu Rahasia Global! Mereka mencoba menonaktifkan SPASG kita! Satu-satunya cara mengaktifkan kembali perisai aroma pelindung gedung adalah dengan menghasilkan frekuensi Omega yang tepat, yang hanya bisa dicapai dengan kombinasi bahan dan metode yang sangat spesifik... yang secara kebetulan terkandung dalam resep kuno nenek buyutmu, yang ternyata adalah salah satu pendiri DKKSPASAN!"
+
+Semuanya menjadi jelas. Kegilaan birokrasi, formulir yang mustahil, instruksi aneh, suara bebek palsu... itu semua adalah pengalihan dan langkah keamanan yang berlebihan. Tinta ungu yang tidak sengaja tumpah ke dalam panci ternyata adalah katalis terakhir yang dibutuhkan, bereaksi dengan kombinasi rempah spesifik untuk menghasilkan "nada" aroma Omega yang hilang.
+
+"Tapi... gulai kita rasanya aneh," kata Surtini bingung.
+
+"Tentu saja!" kata suara Bapak Purnomo. "Fokusnya bukan pada rasa, tapi pada gelombang aromanya! Cepat, arahkan uap panci ke Ventilasi Inti Utama! Sesuai dengan Diagram Alir Darurat Omega-7!"
+
+Dengan panduan KokiTron (yang sekarang memberikan instruksi yang jelas dan bebas puisi), Djoko dan Surtini mengarahkan panci gulai berwarna keunguan itu ke sebuah lubang ventilasi besar yang tersembunyi di balik rak arsip berdebu. Uap beraroma aneh mengepul masuk ke dalam sistem ventilasi gedung. Beberapa saat kemudian, terdengar suara dengungan rendah dari dinding, dan lampu-lampu di seluruh gedung berkedip sejenak sebelum kembali normal.
+
+"Kwek! Berhasil!" seru suara bebek itu lagi, kini kembali menggunakan modulatornya. "Perisai Aroma telah aktif! Ancaman dinetralisir! Kerja bagus, tim! Kwek! Operasi Domba Berbumbu Omega sukses!"
+
+Djoko dan Surtini saling pandang di tengah dapur darurat yang berantakan, dikelilingi formulir dan aroma gulai yang aneh. Mereka baru saja menyelamatkan gedung (atau setidaknya sistem pertahanan aromanya) dengan memasak gulai kambing yang mungkin tidak akan mau dimakan siapa pun.
+
+Bapak Purnomo Wibisono III tidak pernah muncul. Djoko menerima memo pujian resmi (dengan catatan kaki tentang insiden tinta ungu yang memerlukan investigasi lebih lanjut) dan bonus berupa voucher makan siang di kantin DKKSPASAN (yang terkenal dengan menu "Nasi Goreng Ketidakpastian"). Surtini sibuk membuat laporan akhir operasi setebal novel perang dan damai, lengkap dengan lampiran formulir dan analisis kegagalan minor dalam kepatuhan prosedur.
+
+Djoko kembali ke mejanya, ke katalog perangkonya. Dia menatap gambar kelelawar buah bermata juling itu lama sekali. Mungkin, pikirnya, ada hal-hal yang lebih aneh di dunia ini daripada perangko yang salah cetak. Mungkin, kadang-kadang, selembar resep gulai tua dan sedikit tinta ungu bisa menjadi lebih penting daripada semua formulir di dunia. Tapi kemudian dia mengangkat bahu. Setidaknya dia punya cerita baru untuk ditukar dengan sesama filatelis di pertemuan berikutnya. Cerita tentang bagaimana dia hampir memulai perang aroma antar departemen dengan panci gulai kambing.
+
+---
+
+**Illustration:** "An absurdly chaotic office kitchen scene. Djoko, a bewildered office worker in a slightly stained shirt, and Surtini, an overly enthusiastic colleague wearing safety goggles and an official-looking apron, are frantically consulting ridiculously complex forms and diagrams amidst overflowing piles of paperwork. In the center, a pot of purplish-glowing goat stew is steaming profusely, its vapor directed towards a large ventilation shaft by a sleek, slightly malfunctioning robot (KokiTron 5000) which is projecting faint, holographic butterflies. The overall atmosphere is a blend of bureaucratic nightmare and culinary emergency, with a distinct Douglas Adams-esque comedic feel."

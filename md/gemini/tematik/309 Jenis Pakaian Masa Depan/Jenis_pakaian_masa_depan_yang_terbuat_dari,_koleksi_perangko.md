@@ -1,0 +1,94 @@
+# Mode Yang Melekat Di Hati Dan Baju
+
+## Kota yang Agak Lengket
+
+Kota Pos Terdepan bukanlah tempat yang Anda kunjungi untuk mencari sensasi kosmopolitan atau pemandangan alam yang memukau. Tidak, Kota Pos Terdepan terkenal karena satu hal, dan hanya satu hal: obsesinya yang nyaris patologis terhadap segala sesuatu yang berkaitan dengan pos. Jalan-jalannya dinamai berdasarkan jenis amplop ("Jalan Raya Cokelat Manila," "Gang Kecil Berperekat Sendiri"), patung pahlawan lokalnya adalah seorang tukang pos legendaris yang dikabarkan mampu mengantar surat ke alamat yang belum dibangun, dan acara tahunan terbesarnya adalah "Festival Perangko Tahunan dan Lomba Menjilat Amplop Tercepat."
+
+Di kota yang udaranya samar-samar berbau lem kertas dan debu arsip inilah Glembus Pliket menemukan panggilannya. Glembus bukanlah pria biasa. Dengan kacamata tebal yang selalu melorot ke ujung hidungnya yang agak bengkok dan rambut yang tampak seperti baru saja bergulat dengan mesin pemilah surat otomatis (dan kalah), ia memancarkan aura seseorang yang idenya mungkin sedikit... di luar amplop. Selama bertahun-tahun, Glembus bekerja di Departemen Pengembalian Surat Tak Terkirim, sebuah pekerjaan yang memberinya akses tak terbatas ke harta karun berupa perangko-perangko terlupakan dari seluruh penjuru dunia.
+
+"Lihat ini," katanya suatu sore kepada seekor cicak yang kebetulan sedang berjemur di tumpukan surat retur ke Antartika. "Perangko ini... teksturnya... warnanya... bukankah ini kain yang menunggu untuk diciptakan?" Cicak itu hanya mengedipkan mata, sebuah respons yang ditafsirkan Glembus sebagai dukungan penuh semangat.
+
+Maka, dimulailah proyek ambisius Glembus: menciptakan "filatextile," sebuah bahan revolusioner yang terbuat seluruhnya dari perangko bekas. Prosesnya, seperti yang kemudian dijelaskan Glembus dalam sebuah pamflet yang dicetak pada kertas daur ulang dari formulir bea cukai lama, melibatkan "pemilahan cermat berdasarkan denominasi dan tema, penenunan presisi dengan teknik perforasi silang yang dipatenkan (paten masih dalam proses, jangan tanya), dan aplikasi lem protein nabati termodifikasi yang, sejujurnya, masih dalam tahap eksperimen." Eksperimen awal melibatkan banyak jari yang lengket, beberapa ledakan kecil di dapurnya (ternyata lem protein nabati tertentu bereaksi keras terhadap panas dari pemanggang roti), dan satu insiden di mana seekor kucing tetangga secara tidak sengaja terbungkus prototipe syal perangko Liberia dan harus diselamatkan oleh petugas pemadam kebakaran yang agak bingung.
+
+Narator cerita ini, yang kebetulan adalah saya, harus mengakui bahwa pada awalnya, ide Glembus terdengar seperti sesuatu yang hanya bisa muncul dari seseorang yang terlalu banyak menghirup uap dari lem stik tua. Tapi di Kota Pos Terdepan, keanehan seringkali dianggap sebagai bentuk seni tersendiri.
+
+## Debut yang Meragukan dan Pengguna yang Malang
+
+Peluncuran koleksi pertama Glembus, yang diberi nama bombastis "Edisi Perforasi Perdana," diadakan di aula serbaguna kantor pos pusat. Para tamu undangan, yang sebagian besar terdiri dari pensiunan pegawai pos dan kolektor perangko lokal, menyaksikan dengan campuran antara ketidakpercayaan dan rasa ingin tahu saat para model (yang sebenarnya adalah keponakan Glembus dan teman-temannya yang dibujuk dengan janji pizza gratis) berjalan di atas panggung darurat yang terbuat dari palet kayu pengiriman.
+
+Koleksinya... unik. Ada sebuah jaket bomber yang seluruhnya terbuat dari perangko peringatan misi Apollo 11, sebuah gaun malam elegan (meskipun agak kaku) dari perangko bunga Ratu Victoria, dan bahkan satu set pakaian dalam (yang syukurlah tidak diperagakan secara langsung) yang konon dibuat dari perangko-perangko bertema fauna eksotis yang sangat langka. Salah satu karya paling mencolok adalah sebuah jas hujan berwarna-warni cerah yang dijahit dari ribuan perangko segitiga dari Tanjung Harapan. Glembus mengklaimnya "tahan air," sebuah klaim yang segera diragukan ketika salah satu model tidak sengaja menumpahkan segelas limun ke lengannya, menyebabkan sebagian perangko era George V mulai melunak dan melorot dengan menyedihkan.
+
+Di antara penonton adalah Wawan Tergulung, seorang pegawai rendahan di Departemen Lisensi Perangko Televisi (sebuah departemen yang keberadaannya masih menjadi misteri bahkan bagi pegawainya sendiri). Wawan, yang selalu ingin tampil beda tapi tidak pernah benar-benar tahu caranya, terpikat oleh keanehan kreasi Glembus. Dengan sisa gajinya bulan itu, dia membeli sebuah rompi yang dibuat dari perangko-perangko Jerman Timur era Perang Dingin.
+
+"Ini akan membuatku menonjol di pesta kantor!" seru Wawan dengan antusias kepada Glembus, yang hanya mengangguk sambil sibuk mencoba melepaskan jari telunjuknya dari selembar perangko Uruguay yang sangat lengket.
+
+Nasib Wawan dengan rompi barunya adalah sebuah studi kasus tentang mengapa beberapa ide sebaiknya tetap menjadi ide. Pertama, ternyata lem "AbadiLekat 5000" yang digunakan Glembus, meskipun diklaim ramah lingkungan, mengeluarkan aroma vanila samar yang sangat menarik bagi anjing-anjing jenis tertentu. Perjalanan Wawan ke kantor keesokan harinya berubah menjadi parade aneh di mana ia diikuti oleh selusin anjing pudel, terrier, dan beberapa jenis tak dikenal yang terus-menerus mencoba menjilati rompinya. Kedua, hujan gerimis sore itu membuktikan bahwa klaim "tahan segala cuaca" Glembus mungkin sedikit berlebihan. Rompi Wawan tidak langsung hancur, tetapi warnanya mulai luntur, menciptakan efek psikedelik yang tidak disengaja pada kemeja putihnya di bawahnya, dan beberapa perangko bergambar tokoh-tokoh sosialis mulai mengelupas di bagian tepi. Puncaknya adalah ketika bosnya, seorang pria kaku bernama Pak Kertas Karbon, memanggilnya ke ruangannya bukan untuk memuji pilihan busananya, melainkan untuk bertanya mengapa ada gambar Erich Honecker yang setengah terlepas menempel di laporan keuangan kuartalan.
+
+"Saya hanya mencoba mengikuti mode, Pak," kata Wawan lirih, sambil diam-diam mencoba menempelkan kembali perangko Walter Ulbricht yang mengancam akan jatuh ke dalam cangkir teh Pak Kertas Karbon. Perlu dicatat bahwa sebuah perangko Blue Mauritius palsu yang digunakan Wawan sebagai pengganti kancing yang hilang, yang dia temukan di laci meja Glembus, berkilauan samar di bawah lampu neon kantor. Sebuah detail kecil yang tampaknya tidak penting saat itu.
+
+## Sang Kritikus dan Sang Birokrat
+
+Tidak semua orang terkesan dengan revolusi filatextile Glembus. Musuh bebuyutannya muncul dalam wujud Filatus Oblong, presiden seumur hidup "Perkumpulan Filatelis Ortodoks Kota Pos Terdepan" dan seorang pria yang menganggap penggunaan perangko untuk hal lain selain dikumpulkan, dikatalogkan, dan disimpan dalam album bebas asam adalah sebuah penistaan tingkat tertinggi.
+
+Filatus adalah kebalikan Glembus. Rapi, klimis, dengan kumis tipis yang dirawat dengan pinset setiap pagi, dia memandang Glembus sebagai ancaman bagi peradaban filateli. "Ini barbarisme!" teriak Filatus dalam pertemuan darurat perkumpulannya (yang dihadiri oleh tujuh anggota lainnya, termasuk seekor kura-kura peliharaan bernama Sheldon yang memiliki koleksi perangko bergambar reptilnya sendiri). "Perangko adalah jendela sejarah! Artefak budaya! Bukan bahan untuk... untuk... rompi!"
+
+Debat publik antara Glembus dan Filatus menjadi tontonan mingguan di stasiun radio lokal ("Suara Amplop FM"). Glembus akan berbicara tentang "demokratisasi filateli" dan "membawa seni perangko ke jalanan," sementara Filatus akan mengutip nomor katalog Stanley Gibbons dan meratapi nasib perforasi yang dirusak oleh jarum jahit.
+
+"Anda merusak warisan!" tuduh Filatus.  
+"Aku memberinya kehidupan baru!" balas Glembus. "Pakaianku adalah album berjalan!"  
+"Album berjalan yang akan luntur saat Anda berkeringat!" cibir Filatus.  
+"Itu namanya patina artistik!" sergah Glembus.
+
+Sementara Glembus dan Filatus sibuk berdebat tentang estetika dan etika, kekuatan lain mulai bergerak di latar belakang. Nyonya Jilat Amplopina, Kepala Sub-Direktorat Pengawasan Penggunaan Material Pos Non-Konvensional di Kementerian Perangkoan dan Tekstil (sebuah kementerian yang baru dibentuk minggu lalu), melihat peluang dalam kekacauan ini. Nyonya Amplopina adalah tipe birokrat yang senyumnya tidak pernah mencapai matanya dan yang meja kerjanya dipenuhi tumpukan formulir berwarna pastel yang membingungkan.
+
+"Industri filatextile ini," katanya dalam sebuah memo internal yang bocor (kemungkinan besar dibocorkan olehnya sendiri), "menunjukkan potensi pertumbuhan yang signifikan, tetapi juga risiko ketidakstabilan pasar perangko dan penyalahgunaan material pos bersejarah. Regulasi yang ketat diperlukan."
+
+Regulasi yang diusulkan Nyonya Amplopina sangatlah... menyeluruh. Setiap pakaian filatextile harus didaftarkan dengan nomor seri pos unik (dengan biaya administrasi, tentu saja). Pajak akan dikenakan berdasarkan nilai katalog gabungan dari setiap perangko yang digunakan (membuat gaun malam Ratu Victoria Glembus menjadi barang mewah yang tak terjangkau). Penggunaan perangko dari negara-negara yang sudah tidak ada lagi memerlukan izin khusus dari Departemen Geografi Historis Filateli (yang belum ada). Dan yang paling aneh, setiap produsen filatextile diwajibkan menyerahkan sampel lem yang mereka gunakan untuk "pengujian kualitas dan keamanan" setiap bulan.
+
+"Ini demi melindungi konsumen dan integritas filateli!" Nyonya Amplopina menyatakan dalam konferensi pers, sambil diam-diam menyelipkan beberapa lembar perangko langka bergambar kucing Siam dari tumpukan barang bukti ke dalam tas tangannya. Sejujurnya, narator ini mulai curiga bahwa agenda Nyonya Amplopina tidak semurni kedengarannya. Fokus publik pada perseteruan Glembus-Filatus adalah pengalih perhatian yang sempurna baginya.
+
+## Ledakan Mode dan Pasar Gelap Lem
+
+Anehnya, atau mungkin justru karena kontroversinya, mode filatextile meledak. Apa yang dimulai sebagai ide gila Glembus menjadi tren global. Majalah mode menampilkan editorial berjudul "Stamp Chic: The Sticky New Trend," selebriti terlihat mengenakan jaket perangko di karpet merah (dengan tim khusus yang siap siaga dengan lem dan pinset untuk perbaikan darurat), dan harga perangko bekas, bahkan yang paling umum sekalipun, meroket. Tukang pos tiba-tiba mendapati diri mereka didekati oleh orang-orang aneh yang menawarkan uang untuk amplop bekas mereka.
+
+Hal ini tentu saja membuat Filatus Oblong semakin murka. Dia melihat koleksi berharga menyusut nilainya karena perangko langka kini dipotong dan dilem menjadi bustier. Dia mencoba meluncurkan kampanye tandingan, "Pakai Kain, Bukan Perangko!", tetapi gaungnya kalah oleh gemerlap dunia mode. Dalam keputusasaannya, dia mulai menyebarkan desas-desus tentang bahaya lem Glembus ("Menyebabkan gatal-gatal dan keinginan tak terkendali untuk mengurutkan surat!") dan bahkan mencoba membanjiri pasar dengan perangko palsu berkualitas rendah dengan harapan mendiskreditkan seluruh industri.
+
+Sementara itu, regulasi Nyonya Amplopina menciptakan pasar gelap baru. "Penjahit perangko" bawah tanah bermunculan di gang-gang belakang Kota Pos Terdepan, menawarkan pembuatan pakaian filatextile tanpa nomor seri pos dan menggunakan lem racikan sendiri yang diragukan kualitasnya (beberapa dilaporkan menggunakan campuran lem kayu dan selai kacang). Nyonya Amplopina, dengan dalih menegakkan hukum, melakukan penggerebekan besar-besaran, menyita berton-ton "kain perangko ilegal" dan, yang lebih penting baginya, tumpukan perangko langka yang kini disimpan di gudang pribadinya yang dijaga ketat. Narator ini cukup yakin gudang itu berbau seperti kantor pos tua dan sedikit vanila.
+
+Glembus sendiri, meskipun kini kaya raya dan terkenal, mulai merasakan tekanan. Pasokan perangko berkualitas semakin sulit didapat. Dia harus bersaing dengan pasar gelap dan terus-menerus berurusan dengan formulir Nyonya Amplopina yang semakin rumit (Formulir 7B-Perforasi-Alfa: Pernyataan Penggunaan Perangko dengan Gambar Unggas Air yang Menghadap ke Kiri). Dan lem AbadiLekat 5000 andalannya, yang dibuat oleh pemasok misterius yang hanya berkomunikasi melalui kartu pos bergambar samar, mulai menunjukkan keanehan. Beberapa batch terakhir memiliki aroma vanila yang lebih kuat dari biasanya. Glembus mengabaikannya, terlalu sibuk mempersiapkan acara puncaknya: "Philately Fantasia Gala."
+
+## Gala Kacau, Kumbang, dan Alergi Birokrat
+
+Philately Fantasia Gala dijanjikan sebagai acara mode abad ini. Diadakan di hangar tua bandara pos yang didekorasi ulang dengan tirai dari kertas kado pos udara dan lampu gantung dari kaca pembesar filatelis raksasa, acara ini menarik perhatian media internasional dan, tentu saja, Nyonya Jilat Amplopina (yang duduk di barisan depan dengan senyum puas) serta Filatus Oblong (yang menyelinap masuk dengan menyamar sebagai petugas katering, membawa alat penyiram tanaman besar yang tampak mencurigakan).
+
+Pertunjukan dimulai dengan gemilang. Model-model meluncur di catwalk mengenakan kreasi Glembus yang paling ambisius: gaun dansa yang berkilauan dari perangko emas foil, setelan bisnis tajam dari perangko definitif era modern, bahkan topi tinggi yang seluruhnya terbuat dari perangko Zeppelin. Glembus berdiri di belakang panggung, berkeringat bukan hanya karena panas lampu, tetapi juga karena kegugupan.
+
+Lalu, kekacauan dimulai.
+
+Pertama, Filatus, dari posisinya di dekat pintu keluar darurat, menyalakan alat penyiram tanamannya, yang ternyata telah dimodifikasi menjadi mesin hujan mini. Gerimis buatan mulai turun di atas bagian depan catwalk, menyebabkan beberapa gaun perangko mulai menunjukkan tanda-tanda kelelahan struktural. Para model mencoba tetap profesional sambil merasakan lem mulai melunak di punggung mereka.
+
+Namun, itu baru permulaan. Aroma vanila yang kuat dari lem AbadiLekat 5000 pada pakaian-pakaian baru itu, yang diperkuat oleh panas lampu sorot, ternyata memiliki efek yang tidak terduga. Itu menarik Scarabaeus glutiophagus, spesies kumbang langka pemakan lem yang dikira telah punah sejak insiden ledakan pabrik lem kanji tahun 1978. Entah dari mana, ribuan kumbang kecil berwarna pelangi mulai berkerumun di dalam hangar, tertarik pada pakaian para model seperti ngengat ke api.
+
+Para penonton panik. Model-model menjerit ketika kumbang mulai hinggap di gaun perangko mereka, beberapa bahkan mulai menggerogoti lem di antara jahitan perforasi. Di tengah kekacauan itu, Wawan Tergulung, yang hadir sebagai tamu VIP (berkat ketenaran mendadaknya setelah jaket luntur Jerman Timurnya dipuji sebagai "masterpiece dekonstruktivis pasca-pos" oleh seorang kritikus seni berpengaruh), tanpa sengaja menyenggol detektor logam dengan kancing Blue Mauritius palsunya. Alarm keamanan internasional meraung-raung, menambah hiruk-pikuk.
+
+Inilah saat yang ditunggu-tunggu Nyonya Jilat Amplopina. Dia melompat ke atas panggung, merebut mikrofon dari pembawa acara yang kebingungan. "Atas nama keamanan pos dan stabilitas filateli nasional!" serunya, "Saya menyatakan keadaan darurat! Semua material filatextile di tempat ini disita untuk penyelidikan!" Dia memberi isyarat kepada tim "penegak hukum pos" (yang tampak seperti petugas keamanan mal biasa dengan topi tukang pos) untuk mulai mengumpulkan pakaian-pakaian (dan kumbang-kumbang) itu.
+
+Namun, rencananya gagal secara spektakuler. Saat salah satu petugas menyerahkan gaun perangko kucing Siam yang sangat didambakannya, Nyonya Amplopina tiba-tiba mulai bersin-bersin hebat. Matanya memerah, hidungnya berair. Ternyata, ironi terbesar dalam hidupnya, Nyonya Jilat Amplopina alergi parah terhadap jenis lem tertentu yang digunakan pada perangko kucing Siam antik. Rencananya untuk menguasai dunia filateli (atau setidaknya koleksi perangko kucing) berakhir dengan serangan alergi yang memalukan di tengah panggung, dikelilingi oleh kumbang pemakan lem dan alarm yang meraung.
+
+## Resolusi yang Melekat (atau Tidak)
+
+Keesokan harinya, Kota Pos Terdepan mencoba memahami apa yang baru saja terjadi.
+
+Glembus Pliket, secara tak terduga, menjadi pahlawan mode lagi. Kumbang Scarabaeus glutiophagus yang tertarik pada lemnya, alih-alih menjadi bencana, justru dianggap sebagai "aksesori bio-kinetik" yang revolusioner. Desainer lain segera mencoba meniru, menciptakan pakaian yang menarik serangga jenis lain (dengan hasil yang beragam – gaun penarik lebah terbukti kurang populer). Glembus, meskipun masih bingung, meluncurkan lini baru: "Koleksi Entomologi Elegans."
+
+Filatus Oblong, dalam usahanya menyabotase acara dengan mesin hujannya, secara tidak sengaja menemukan bahwa air yang tercampur dengan residu lem tertentu dan lendir dari siput taman yang kebetulan ada di alat penyiramnya menciptakan perekat baru yang sangat kuat, tahan air, dan ramah lingkungan. Dengan enggan, ia mematenkannya sebagai "Lendir Oblong" dan menjadi pemasok lem utama untuk industri filatextile yang sangat dibencinya, membuatnya kaya raya tetapi juga sangat sengsara.
+
+Nyonya Jilat Amplopina dipindahkan. Setelah insiden alergi yang memalukan dan terungkapnya motif koleksi kucing pribadinya, dia diturunkan pangkatnya dan ditugaskan ke Departemen Pengawasan Pertumbuhan Lumut di Trotoar Kota Pos Terdepan Bagian Barat Laut, sebuah posisi yang dianggap paling tidak berhubungan dengan perangko atau lem.
+
+Wawan Tergulung menikmati ketenaran singkatnya sebagai seniman. Museum seni modern membeli rompi Jerman Timurnya yang ternoda seharga mahal. Namun, ketenarannya memudar secepat cat perangko yang luntur ketika ia mencoba mereplikasi kesuksesannya dengan media lain (patung dari amplop bekasnya dianggap "kurang memiliki kedalaman tematik").
+
+Dan Kota Pos Terdepan? Kota itu, seperti biasa, terus berjalan. Tren filatextile perlahan memudar, digantikan oleh kegemaran baru yang sama anehnya: seni melipat formulir pajak menjadi origami rumit. Glembus sedang mempertimbangkan untuk beralih ke pembuatan furnitur dari katalog pos lama. Filatus mengawasi pabrik lemnya dengan cemberut. Dan narator ini? Yah, saya masih di sini, mencoba memahami semuanya, sambil bertanya-tanya apakah perangko di surat yang baru saja saya terima akan cocok untuk dijadikan dasi. Di Kota Pos Terdepan, Anda tidak pernah tahu mode apa yang akan melekat selanjutnya.
+
+---
+
+**Illustration:** "An absurdly chaotic fashion gala scene inside an old postal hangar. Models in stiff, colorful, slightly peeling stamp-made couture outfits are swatting away swarms of iridescent beetles attracted to their clothes. In the background, a stern-looking man in a catering uniform (Filatus Oblong) aims a modified watering can creating a mini-rain shower on the runway. Center stage, a bureaucratic woman in a severe suit (Nyonya Jilat Amplopina) is sneezing violently amidst the chaos, surrounded by guards in postal hats. The style is whimsical, detailed, slightly retro-futuristic, capturing the comedic panic and bizarre high-fashion elements."

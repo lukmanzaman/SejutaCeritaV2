@@ -1,0 +1,103 @@
+# Legenda Bulu Zamrud di Antah Berantah
+
+## Prolog: Sebuah Catatan Kaki yang Tidak Perlu Tentang Bambang Sutjipto
+
+Bambang Sutjipto IV bukanlah orang yang Anda harapkan menemukan namanya tercetak tebal dalam buku sejarah, atau bahkan dalam catatan kaki yang samar-samar di jurnal entomologi yang terlupakan. Namun, takdir, dalam kejenakaannya yang seringkali kurang dihargai, memiliki rencana lain. Perlu dicatat bahwa Bambang Sutjipto I, II, dan III tidak relevan dengan kisah ini, kecuali fakta bahwa mereka semua bertemu ajal dalam insiden terpisah yang melibatkan unggas domestik dan kesalahpahaman fundamental tentang aerodinamika ayam. Bambang Sutjipto IV, untungnya atau sayangnya, ditakdirkan untuk berurusan dengan unggas yang jauh lebih flamboyan.
+
+Semua bermula dari sebuah ekspedisi yang sangat salah arah untuk mencari spesies jamur langka yang konon bisa menyembuhkan cegukan kronis. Ekspedisi ini, yang disponsori oleh sebuah perusahaan minuman bersoda yang mencoba mendiversifikasi lini produk mereka ke ranah "kesehatan holistik yang agak meragukan," berakhir dengan Bambang terdampar di tempat yang oleh brosur perjalanan yang salah cetak disebut sebagai "Nirwana Ekor Pelangi."
+
+Nirwana Ekor Pelangi, pada kenyataannya, adalah bekas kompleks resor mewah yang pembangunannya dihentikan di tengah jalan karena serangkaian bencana birokrasi, serangan rayap pemakan beton yang tak terduga, dan penemuan bahwa sumber air panas alaminya sebenarnya adalah pipa pembuangan limbah pabrik pengolahan keju tetangga yang bocor. Tempat itu ditinggalkan begitu saja, dan alam, dengan selera humornya yang kering, memutuskan untuk mengisinya dengan satu hal: burung merak. Ratusan, mungkin ribuan, burung merak.
+
+## Babak Pertama: Kedatangan dan Kesadaran Unggas
+
+Bambang Sutjipto IV terbangun dengan kepala pusing dan rasa logam samar di mulutnya, yang mungkin berasal dari kaleng biskuit basi terakhir yang dia makan sebelum helikopter sewaan perusahaan minuman bersoda itu mengalami apa yang oleh pilot disebut sebagai "ketidaksejajaran aerodinamis sementara yang melibatkan seekor pelikan yang sangat keras kepala." Dia mendapati dirinya terbaring di atas hamparan lumut neon yang anehnya empuk, di tengah lobi hotel yang setengah jadi. Kolom-kolom marmer berdiri canggung seperti tamu di pesta yang salah, dan langit-langit bolong memperlihatkan langit biru cerah yang tidak peduli.
+
+Hal pertama yang benar-benar dia sadari bukanlah reruntuhan di sekelilingnya, tetapi suara itu. Suara melengking, menusuk, yang terdengar seperti campuran klakson kapal feri dan kucing yang ekornya terjepit pintu. Lalu dia melihat mereka.
+
+Merak. Di mana-mana. Merak jantan dengan ekor megah terbentang seperti permadani psikedelik. Merak betina yang lebih sederhana, berjalan mondar-mandir dengan ekspresi penghakiman yang samar. Anak-anak merak berlarian seperti bola kapas berbulu yang terlalu banyak minum kopi. Mereka bertengger di lampu gantung yang berkarat, berjalan santai melintasi lantai mosaik yang pecah-pecah, dan sesekali mematuk sesuatu yang tidak terlihat di udara dengan konsentrasi seorang ahli bedah saraf.
+
+Perlahan, Bambang memeriksa dirinya. Ajaibnya, dia tidak terluka parah. Hanya memar di sana-sini dan harga dirinya yang sedikit penyok. Ponselnya hancur berkeping-keping. Perlengkapan ekspedisinya hilang, kecuali ransel kecil yang entah bagaimana masih tersangkut di punggungnya. Isinya: setengah botol air mineral, sebungkus permen mint basi, buku panduan "Bertahan Hidup di Alam Liar untuk Pemula yang Optimis" (yang sebagian besar halamannya kini menempel jadi satu karena tumpahan minuman bersoda), dan sebuah benda aneh yang dia temukan di saku jaketnya beberapa hari sebelumnya – sebuah peluit ultrasonik berbentuk nanas. Dia membelinya dari toko barang bekas karena mengira itu adalah pembuka botol yang eksotis. Sampai saat itu, dia belum pernah mencoba menggunakannya. Dia memasukkannya kembali ke saku, menganggapnya sama tidak bergunanya dengan saran di buku panduannya yang menyarankan membangun rakit dari tanaman merambat imajiner.
+
+Hari-hari pertama berlalu dalam kabut kebingungan dan kelaparan ringan. Bambang menjelajahi reruntuhan resor, menemukan dapur yang dijarah habis (kecuali satu kaleng acar bawang bombay raksasa yang tanggal kedaluwarsanya sudah menjadi artefak sejarah), beberapa kamar mandi dengan keran yang hanya mengeluarkan debu, dan kolam renang kosong yang kini berfungsi sebagai arena tarian merak saat senja. Sumber makanan satu-satunya tampaknya adalah lumut neon (rasanya seperti karpet basah) dan beberapa buah beri ungu kecil yang meninggalkan rasa seperti penyesalan di lidahnya.
+
+Dia mencoba mengabaikan merak-merak itu, menganggap mereka sebagai bagian dari lanskap yang aneh dan berisik. Namun, merak-merak itu tidak mengabaikannya. Mereka mengikutinya. Mereka menatapnya dengan mata kecil mereka yang seperti manik-manik. Mereka sesekali mengeluarkan suara melengking tepat di telinganya saat dia mencoba tidur.
+
+Dan kemudian, sebuah kesadaran mengerikan mulai merayap masuk ke benak Bambang: di Nirwana Ekor Pelangi ini, satu-satunya makhluk hidup lain yang bisa diajak berinteraksi, satu-satunya "sumber daya" yang melimpah ruah, adalah burung merak. Buku panduannya tidak memiliki bab tentang "Cara Memanfaatkan Populasi Merak Berlebih untuk Keuntungan Pribadi Tanpa Menyakiti Perasaan Mereka."
+
+Catatan dari Peneliti Amatir: Harus saya akui, momen pencerahan Tuan Sutjipto ini sering saya bayangkan dalam studi saya. Apakah itu momen teror murni? Atau, seperti yang saya curigai, awal dari sebuah simbiosis antarspesies yang belum pernah terjadi sebelumnya? Data saya, yang dikumpulkan dari observasi jarak jauh menggunakan teropong bekas opera dan mikrofon parabola yang saya modifikasi dari payung pantai, menunjukkan bahwa Tuan Sutjipto pada awalnya menunjukkan tanda-tanda penolakan klasik. Dia terlihat berteriak pada seekor merak jantan yang sangat besar karena memblokir pintu masuk ke satu-satunya kamar mandi yang memiliki sisa tisu toilet. Ini, tentu saja, adalah fase adaptasi yang normal.
+
+## Babak Kedua: Diplomasi Bulu dan Birokrasi Berkaki Dua
+
+Bambang Sutjipto IV segera menyadari bahwa mencoba memanfaatkan merak secara langsung adalah ide yang buruk. Percobaan pertamanya adalah mengumpulkan bulu-bulu indah yang rontok di mana-mana, dengan gagasan samar untuk membuat selimut atau mungkin topi yang sangat modis. Namun, setiap kali dia membungkuk untuk mengambil sehelai bulu ekor berwarna zamrud atau safir, seekor merak betina yang tampak galak akan mematuk jarinya dengan ketepatan yang mengerikan.
+
+Percobaan kedua, didorong oleh rasa lapar dan bab samar di buku panduannya tentang "Sumber Protein Darurat", adalah mencari telur merak. Dia berhasil menemukan sarang tersembunyi di balik tumpukan brosur resor yang menguning. Namun, saat tangannya mendekati telur berbintik-bintik itu, telur itu mulai bergetar hebat dan mengeluarkan suara mendesis pelan sebelum, yah, meletus dalam kepulan asap hijau berbau belerang. Bambang memutuskan bahwa telur merak di Nirwana Ekor Pelangi mungkin memiliki mekanisme pertahanan diri yang agak berlebihan, atau mungkin hanya alergi terhadap niat kuliner manusia.
+
+Kegagalan demi kegagalan ini membawanya pada kesimpulan yang tak terhindarkan: jika dia tidak bisa mengambil dari merak, mungkin dia bisa berinteraksi dengan mereka. Dia mulai mengamati. Dia melihat bagaimana merak jantan memamerkan ekornya bukan hanya untuk menarik perhatian betina, tetapi juga dalam konteks lain – saat berebut tempat bertengger favorit, saat menemukan buah beri ungu yang sangat ranum, atau saat seekor kadal kecil yang kurang ajar mencoba melintasi wilayah mereka.
+
+Dia mulai memperhatikan pola. Kibasan ekor tertentu tampaknya berarti "Minggir!", getaran bulu tertentu berarti "Saya menemukan lumut neon yang enak!", dan anggukan kepala yang lambat bisa berarti apa saja dari "Cuaca hari ini menyenangkan" hingga "Saya sedang mempertimbangkan makna keberadaan dalam konteks kekosongan kolam renang ini."
+
+Catatan dari Peneliti Amatir: Di sinilah kejeniusan Tuan Sutjipto benar-benar bersinar! Dia tidak menyerah pada keputusasaan, tetapi mulai mendekripsi kode merak! Pengamatan saya menunjukkan dia menghabiskan berjam-jam duduk di tepi kolam renang kosong, meniru gerakan kepala merak dengan akurasi yang mengkhawatirkan. Saya bahkan mencatat satu insiden di mana dia berhasil menukar permen mint basi terakhirnya dengan akses tak terbatas ke air mancur yang menetes (yang ternyata hanya kondensasi AC rusak) setelah melakukan tarian kibasan ekor yang rumit selama dua puluh menit kepada seekor merak yang tampaknya memegang posisi penting dalam hierarki sosial mereka. Sungguh sebuah terobosan!
+
+Apa yang oleh peneliti amatir itu disebut sebagai "hierarki sosial" ternyata adalah sesuatu yang jauh lebih rumit dan, terus terang, birokratis. Bambang segera menemukan bahwa komunitas merak di Nirwana Ekor Pelangi beroperasi di bawah sistem yang samar-samar menyerupai dewan kota kecil yang terlalu banyak minum kopi dan terlalu banyak membaca Kafka.
+
+Ada Merak Inspektur Kebersihan Sarang, yang akan memeriksa setiap sudut dan celah dengan tatapan kritis sebelum mengeluarkan suara "KRAAA!" yang menandakan ketidakpuasan. Ada Merak Bendahara Bulu Rontok, seekor jantan tua dengan sehelai bulu putih di jambulnya, yang tampaknya bertugas menginventarisasi setiap bulu yang jatuh dan memastikan distribusinya adil (meskipun konsep "adil" menurut merak ini masih menjadi misteri bagi Bambang). Ada juga Merak Humas, seekor betina yang sangat cerewet yang tugasnya tampaknya hanya berkeliling dan mengeluarkan suara melengking tanpa henti, mungkin menyebarkan gosip atau pembaruan kebijakan terbaru.
+
+Interaksi pertama Bambang dengan sistem ini terjadi ketika dia mencoba membangun tempat berteduh yang lebih permanen dari beberapa papan kayu lapuk dan terpal robek. Merak Inspektur datang, mengitarinya tiga kali, mematuk salah satu tiang penyangga dengan curiga, lalu mengeluarkan "KRAAA!" panjang yang menggema. Keesokan harinya, tempat berteduhnya telah dibongkar dengan rapi, papan-papannya ditumpuk di satu sisi, terpalnya dilipat (agak serampangan) di sisi lain.
+
+Bambang mulai belajar bernegosiasi. Dia menemukan bahwa Merak Bendahara sangat menyukai benda-benda mengkilap. Tutup botol, pecahan kaca (yang diasahnya dengan hati-hati agar tidak tajam), bahkan kancing cadangan dari kemejanya menjadi mata uang dalam ekonomi mikro yang absurd ini. Sebagai gantinya, dia bisa mendapatkan "izin" untuk mengumpulkan lumut neon di area tertentu, atau jaminan bahwa Merak Inspektur tidak akan mengutuk upaya arsitekturnya berikutnya.
+
+Dia bahkan mulai memahami beberapa nuansa "bahasa" merak. Suara "ngiiiik" rendah berarti bahaya (biasanya kucing liar kurus yang sesekali menyelinap masuk). Getaran ekor cepat berarti ada sesuatu yang menarik (seringkali hanya serangga besar yang lewat). Dan keheningan total dari seluruh koloni biasanya berarti ada sesuatu yang sangat salah.
+
+## Babak Ketiga: Ancaman Mesin dan Peluit Nanas
+
+Kehidupan Bambang Sutjipto IV di Nirwana Ekor Pelangi telah mencapai semacam keseimbangan yang aneh. Dia tidak lagi kelaparan (lumut neon dan beri ungu, meskipun membosankan, cukup untuk bertahan hidup). Dia memiliki tempat berteduh semi-permanen yang telah disetujui (dengan beberapa modifikasi yang disarankan oleh Merak Inspektur, melibatkan penempatan strategis beberapa ranting berkilauan). Dia bahkan mulai merasa sedikit terikat pada komunitas unggas yang eksentrik ini. Dia tahu merak mana yang pemarah, mana yang suka pamer, dan mana yang diam-diam menyimpan koleksi tutup botol paling mengesankan.
+
+Catatan dari Peneliti Amatir: Fase stabilisasi! Tuan Sutjipto telah berhasil mengintegrasikan dirinya ke dalam masyarakat merak. Observasi saya menunjukkan peningkatan signifikan dalam interaksi positif. Dia terlihat berbagi buah beri ungu dengan seekor merak muda, dan bahkan mencoba mengajarkan permainan "lempar tangkap" menggunakan kerikil bulat (meskipun merak-merak itu tampaknya lebih tertarik untuk menelan kerikil tersebut). Ini adalah bukti adaptabilitas luar biasa, sebuah studi kasus tentang...
+
+Namun, keseimbangan ini rapuh. Ancaman datang bukan dari alam liar atau kelaparan, tetapi dari sisa-sisa peradaban manusia yang terlupakan. Suatu pagi, Bambang terbangun bukan oleh lengkingan merak, tetapi oleh suara gemuruh rendah yang bergetar di tanah. Suara itu semakin keras, disertai bunyi logam beradu dan desisan hidrolik.
+
+Para merak menjadi gelisah. Ekor mereka bergetar bukan karena pamer, tetapi karena ketakutan. Suara "ngiiiik" rendah terdengar dari segala penjuru. Bambang memanjat ke atap lobi hotel yang rusak untuk melihat sumber keributan.
+
+Di kejauhan, bergerak perlahan namun tak terhindarkan melintasi lapangan golf yang sudah ditumbuhi rumput liar, adalah sebuah mesin raksasa. Tampak seperti persilangan antara mesin pemotong rumput industri dan tank ringan, dengan bilah-bilah berputar besar di depan dan lampu sorot yang berkedip-kedip seperti mata serangga jahat. Mesin itu tampaknya beroperasi secara otomatis, mengikuti pola yang telah ditentukan sebelumnya, mungkin sisa dari program perawatan lapangan golf yang tidak pernah dimatikan. Dan pola itu mengarah langsung ke jantung Nirwana Ekor Pelangi, tempat sebagian besar merak bersarang.
+
+Kepanikan melanda koloni merak. Mereka berlarian tanpa tujuan, menabrak satu sama lain, suara melengking mereka kini dipenuhi teror murni. Merak Humas berlari berputar-putar, tampaknya mencoba memberikan pengumuman darurat tetapi terlalu panik untuk membentuk suku kata yang koheren. Merak Inspektur mencoba memeriksa mesin itu dari kejauhan, tetapi dengan cepat mundur dengan "KRAAA!" ketakutan yang belum pernah didengar Bambang sebelumnya.
+
+Bambang tahu dia harus melakukan sesuatu. Merak-merak ini, dengan segala keanehan dan birokrasi mereka, telah menjadi... yah, semacam tetangganya. Atau mungkin teman serumahnya yang sangat berbulu. Dia tidak bisa membiarkan mereka dilumat oleh mesin pemotong rumput otomatis yang terlalu bersemangat.
+
+Dia mencoba berteriak pada mesin itu. Dia mencoba melemparkan batu (yang hanya memantul tanpa bekas). Dia bahkan mencoba melakukan tarian kibasan ekor paling mengancam yang bisa dia kumpulkan, tetapi mesin itu tidak terkesan.
+
+Kemudian, dia teringat. Tangannya merogoh saku dan mengeluarkan benda kecil berbentuk buah itu. Peluit ultrasonik berbentuk nanas. Dia tidak tahu apa fungsinya. Dia tidak tahu apakah itu akan berhasil. Tapi itu adalah satu-satunya alat non-merak yang dia miliki.
+
+Dia menarik napas dalam-dalam, meletakkan peluit itu ke bibirnya, dan meniup sekuat tenaga.
+
+Tidak ada suara yang terdengar oleh telinga manusia. Tapi sesuatu terjadi.
+
+Keheningan total menyelimuti koloni merak. Semua lengkingan berhenti. Semua gerakan panik terhenti. Semua kepala merak, serempak, menoleh ke satu arah – ke arah puncak pohon beringin raksasa yang menjulang di tepi kompleks resor.
+
+Dari puncak pohon itu, sesosok makhluk turun dengan anggun. Itu adalah merak jantan, tetapi tidak seperti merak lainnya. Ukurannya hampir dua kali lipat merak jantan terbesar yang pernah dilihat Bambang. Bulu ekornya berkilauan dengan warna-warna yang tampak mustahil, seperti minyak di atas air di bawah cahaya bulan alien. Setiap mata di ekornya tampak bersinar dengan kecerdasan kuno dan sedikit rasa bosan. Ini, Bambang sadar dengan campuran rasa takut dan takjub, pastilah Merak Alfa legendaris yang hanya pernah dia dengar dalam bisik-bisik "ngiiiik" rendah dari merak-merak lain.
+
+Merak Alfa mendarat dengan lembut di depan mesin pemotong rumput raksasa yang terus mendekat. Dia tidak tampak terintimidasi. Dia hanya berdiri di sana, memiringkan kepalanya sedikit, seolah sedang mempertimbangkan sebuah teka-teki matematika yang agak sederhana.
+
+Kemudian, Merak Alfa membuka paruhnya dan mengeluarkan suara. Bukan lengkingan melengking seperti merak lainnya. Bukan pula "KRAAA!" penghakiman. Itu adalah nada resonansi rendah yang dalam, yang tampaknya bergetar tidak hanya di udara, tetapi juga di tanah, di reruntuhan bangunan, dan di tulang-tulang Bambang sendiri.
+
+Mesin pemotong rumput itu berhenti. Lampu sorotnya berkedip tidak menentu. Bilah-bilahnya melambat, lalu berhenti total. Setelah beberapa detik hening yang menegangkan, mesin itu mengeluarkan serangkaian bunyi 'bip' dan 'bup' yang menyedihkan, berbalik arah, dan mulai bergerak menjauh, kembali ke lapangan golf, seolah-olah baru saja dimarahi oleh ibunya.
+
+Merak Alfa memperhatikan mesin itu pergi, lalu menoleh ke arah Bambang. Dia menatap Bambang selama beberapa saat dengan mata manik-maniknya yang tak terbaca. Lalu, dia mengangguk sekali – anggukan yang jelas berarti sesuatu antara "Sama-sama" dan "Lain kali jangan ganggu tidur siangku" – sebelum melompat kembali ke udara dan terbang kembali ke puncak pohon beringinnya, menghilang di antara dedaunan.
+
+Koloni merak perlahan-lahan kembali normal, meskipun dengan nada yang sedikit lebih tenang dari biasanya. Merak Humas mulai mengeluarkan suara lagi, mungkin menceritakan kembali peristiwa itu dengan banyak bumbu tambahan. Merak Bendahara terlihat sibuk mengumpulkan beberapa baut kecil yang jatuh dari mesin pemotong rumput yang ketakutan itu.
+
+Bambang Sutjipto IV berdiri di sana, peluit nanas masih di tangannya, merasa sedikit pusing. Dia telah menyelamatkan komunitas merak dari mesin pemotong rumput raksasa menggunakan peluit ultrasonik berbentuk nanas yang memanggil Merak Alfa legendaris. Ini jelas bukan sesuatu yang tercakup dalam buku panduan "Bertahan Hidup di Alam Liar untuk Pemula yang Optimis."
+
+Catatan dari Peneliti Amatir: LUAR BIASA! Peluit itu! Tentu saja! Saya selalu curiga benda itu memiliki signifikansi tersembunyi! Observasi saya, meskipun sedikit terhalang oleh getaran tanah yang disebabkan oleh... eh... aktivitas seismik lokal... mengkonfirmasi intervensi dari Spesimen M-Alfa yang sulit dipahami! Tuan Sutjipto tidak hanya beradaptasi, dia telah menjadi tokoh kunci, seorang diplomat antarspesies, seorang pahlawan tanpa tanda jasa! Penemuan ini akan merevolusi bidang studi unggas hias dan hubungan manusia-merak! Saya harus segera mempublikasikan ini... setelah saya menemukan cara mengisi ulang baterai laptop saya menggunakan lumut neon.
+
+## Epilog: Status Quo yang Berbulu
+
+Kehidupan Bambang Sutjipto IV di Nirwana Ekor Pelangi kembali ke rutinitasnya yang aneh, tetapi dengan perubahan halus. Dia sekarang dipandang dengan tingkat penghormatan baru oleh penghuni berbulu kompleks itu. Merak Inspektur tidak lagi terlalu kritis terhadap upaya konstruksinya. Merak Bendahara sesekali memberinya bulu ekor yang sangat indah tanpa meminta tutup botol sebagai gantinya. Merak Humas bahkan kadang-kadang membawakannya buah beri ungu terbaik.
+
+Dia tidak pernah mencoba menggunakan peluit nanas itu lagi, menyimpannya dengan hati-hati sebagai pengingat akan hari ketika dia secara tidak sengaja menjadi pahlawan bagi sekawanan burung merak. Dia tidak tahu apakah dia akan pernah diselamatkan. Dia tidak tahu apakah dia ingin diselamatkan. Dunia di luar sana, dengan pajak, lalu lintas, dan kurangnya merak yang bisa diajak bernegosiasi, tampak semakin tidak menarik.
+
+Kadang-kadang, saat senja, dia akan duduk di tepi kolam renang kosong, berbagi lumut neon dengan beberapa merak yang lebih ramah, dan bertanya-tanya apakah jamur penyembuh cegukan itu benar-benar ada. Mungkin tidak. Tapi setidaknya, di sini, di Nirwana Ekor Pelangi, dia telah menemukan sesuatu yang lain: sebuah kehidupan yang sepenuhnya tidak masuk akal, namun entah bagaimana, terasa pas. Sebuah kisah yang mungkin tidak akan pernah tercatat, kecuali dalam catatan kaki seorang peneliti amatir yang sangat antusias dan di antara bisik-bisik "ngiiiik" dan "KRAAA!" dari satu-satunya teman-teman yang dia miliki. Dan bagi Bambang Sutjipto IV, itu sudah lebih dari cukup.
+
+---
+
+**Illustration:** "An absurdly bureaucratic scene inside a dilapidated luxury resort lobby. Bambang Sutjipto IV, a disheveled man in slightly torn clothes, is earnestly negotiating with a peacock wearing a tiny green accountant's visor (the Peacock Feather Treasurer). Bambang is offering a shiny bottle cap. Other peacocks mill around, some looking bored, some inspecting crumbling marble columns. In the background, visible through a hole in the ceiling, is the silhouette of a giant peacock (Peacock Alpha) perched on a distant large tree. Bambang has a pineapple-shaped ultrasonic whistle hanging around his neck. The style should be whimsical, slightly surreal, and detailed, capturing the Douglas Adams-esque humor."

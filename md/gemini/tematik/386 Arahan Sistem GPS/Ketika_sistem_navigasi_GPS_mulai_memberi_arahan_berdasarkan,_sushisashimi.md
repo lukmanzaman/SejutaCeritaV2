@@ -1,0 +1,145 @@
+# Perjalanan Pagi Beraroma Laut
+
+Purnomo Belimbing adalah pria yang hidupnya diatur oleh keteraturan yang nyaris patologis. Kemejanya disetrika dengan lipatan yang sama persis setiap hari, sarapannya selalu roti gandum dengan selai kacang tanpa gula (dioleskan merata hingga 1mm dari tepi), dan perjalanannya ke kantor, Divisi Pengarsipan Keluhan Format Kertas Tingkat Menengah di sebuah instansi yang namanya terlalu panjang dan membosankan untuk diingat, selalu menempuh rute yang sama, pada jam yang sama, dengan kecepatan rata-rata yang sama. Deviasi, sekecil apa pun, bisa merusak harinya, bahkan mungkin mingguannya. Rutinitas adalah benteng pertahanannya melawan kekacauan alam semesta yang, menurut Purnomo, selalu mengintai di tikungan berikutnya, siap menerkam dengan kejutan yang tidak menyenangkan seperti kenaikan harga bahan bakar atau kaus kaki yang hilang sebelah di mesin cuci.
+
+Namun, pagi itu, fondasi benteng keteraturannya retak dengan suara yang samar-samar mirip kerupuk udang yang diremukkan. GPS lamanya, sebuah perangkat uzur bernama 'Pak Tua Penunjuk Arah' yang layarnya sudah menguning seperti kertas arsip paling purba di divisinya, akhirnya menyerah pada entropi universal. Ia menolak menyala, menampilkan layar hitam legam yang seolah mengejek ketergantungan Purnomo padanya. Dengan berat hati—karena perubahan adalah musuh bebuyutan nomor dua setelah noda kopi di kemeja putih—Purnomo terpaksa mengaktifkan GPS baru yang ia beli beberapa bulan lalu saat tergoda diskon besar-besaran akhir tahun. Namanya NoriNav 5000, sebuah kotak hitam mengkilap yang menjanjikan "Intuisi Arah Setajam Pisau Sashimi dan Keakuratan Selezat Toro Pilihan". Ia selalu menganggap slogan pemasaran itu sebagai bualan korporat yang berlebihan, setara dengan janji politisi atau klaim "rasa asli" pada mi instan. Oh, betapa naifnya dia. Dunia ternyata punya cara yang jauh lebih aneh untuk menafsirkan 'akurasi selezat toro'.
+
+"Selamat pagi, Pengemudi Purnomo," sapa suara wanita yang jernih, bersemangat, dan memiliki aksen yang sulit diidentifikasi—mungkin perpaduan antara penyiar berita cuaca dan koki selebriti yang terlalu banyak minum sake. Suara itu berasal dari NoriNav 5000. "Tujuan Anda hari ini: Lembah Kesunyian Birokrasi, Lantai Tujuh. Perkiraan waktu tempuh: Dua puluh tiga menit, lima belas detik, dengan asumsi kondisi kematangan lalu lintas berada pada tingkat medium rare."
+
+Purnomo sedikit tersentak. Pak Tua Penunjuk Arah hanya berbunyi "bip" dan menampilkan peta dengan garis biru gemetar. Yang ini... cerewet. Dan menggunakan metafora kuliner yang agak mengganggu untuk menggambarkan kemacetan. "Eh... ya, terima kasih," gumamnya canggung pada dasbor mobilnya, sebuah sedan keluarga berwarna krem kusam peninggalan mertua yang dengan penuh kasih sayang (dan sedikit ironi) dinamainya 'Si Loyo'.
+
+Si Loyo melaju dengan enggan keluar dari kompleks perumahan kelas menengahnya yang dirancang dengan imajinasi seorang akuntan yang kelelahan. "Dalam seratus meter," NoriNav mengumumkan dengan nada ceria yang sama, "ambil jalur kiri rasa Maguro."
+
+Purnomo mengerjap. Sekali. Dua kali. Maguro? Tuna sirip biru? Ia melirik layar NoriNav. Panah penunjuk arah memang tegas menunjuk ke kiri. Mungkinkah itu nama cluster baru yang dibangun semalam oleh pengembang properti yang sangat terobsesi dengan masakan Jepang? Atau mungkin... mungkin telinganya mulai berkhianat setelah bertahun-tahun terpapar suara mesin fotokopi kantor?
+
+"Lima puluh meter menuju belokan kiri Maguro," suara itu menegaskan, lebih keras kali ini, seolah Purnomo adalah murid taman kanak-kanak yang perlu diingatkan untuk tidak memasukkan krayon ke hidung. "Teksturnya lembut, sedikit berlemak di bagian perutnya, pilihan sempurna untuk memulai perjalanan pagi Anda!"
+
+Kali ini Purnomo yakin seyakin-yakinnya ia tidak salah dengar. Maguro. Dengan deskripsi tekstur pula. Ia menggelengkan kepala, mencoba mengusir kemungkinan bahwa ia sudah gila sebelum secangkir kopi paginya sempat bekerja. Pasti glitch. Kesalahan perangkat lunak. Perangkat baru seringkali punya bug aneh di awal, seperti bayi teknologi yang masih belajar merangkak dan sesekali menabrak tembok logika. Ia tetap berbelok ke kiri, toh itu memang jalur yang biasa ia lewati setiap pagi selama tujuh tahun terakhir.
+
+## Aroma Laut di Persimpangan Logika
+
+Beberapa menit kemudian, Si Loyo mendekati persimpangan besar pertama, sebuah arena gladiator modern tempat klakson menggantikan pedang dan kesabaran adalah komoditas langka. NoriNav kembali bersuara, kali ini dengan nada sedikit memperingatkan. "Perempatan di depan cukup ramai, Pengemudi Purnomo. Tetap lurus melintasi arus Saba yang deras dan terkadang sedikit amis."
+
+Saba? Ikan Makarel? Yang terkenal karena baunya yang kuat? Purnomo melirik liar ke kanan dan kiri, setengah berharap (dan setengah takut) melihat gerombolan ikan makarel perak berenang melintasi zebra cross. Yang ada hanyalah lautan knalpot, bumper penyok, dan wajah-wajah pengemudi lain yang menunjukkan tingkat stres setara mencoba merakit furnitur Swedia tanpa instruksi.
+
+"Harap ekstra berhati-hati," NoriNav melanjutkan dengan nada seorang guru memasak yang mengawasi muridnya memotong bawang. "Di jam sibuk seperti ini, sering ada pengendara Anago liar yang mencoba menyalip dari bahu jalan dengan kelincahan belut."
+
+Anago? Belut laut konger? Purnomo mulai merasakan denyut samar di pelipisnya. Ini bukan glitch biasa. Ini terlalu konsisten, terlalu… tematik. Ini seperti terjebak dalam episode acara masak yang ditulis oleh penyair surealis. Ia mencoba mengutak-atik menu NoriNav, jemarinya yang biasanya mantap saat memilah dokumen kini sedikit gemetar. Ia mencari tombol 'Mode Normal', 'Pengaturan Waras', atau setidaknya 'Non-Kuliner'. Nihil. Hanya ada pilihan antara 'Suara Koki Ceria', 'Suara Kritikus Masam' (yang menurut deskripsinya akan mengomentari teknik mengemudi Anda seolah itu hidangan yang kurang matang), dan 'Suara Nelayan Parau' (yang menjanjikan arahan otentik diselingi umpatan tentang cuaca buruk dan harga ikan). Dengan enggan, ia memutuskan tetap pada 'Suara Koki Ceria', setidaknya itu tidak secara eksplisit mengancam akan menghina keterampilan parkir paralelnya.
+
+"Oke, NoriNav," kata Purnomo pada dasbor, merasa konyolnya sudah mencapai level baru. "Bisakah kita… bisakah Anda… tolong berikan arahan standar saja? Seperti… 'belok kiri di Jalan Mawar', 'lurus melewati lampu merah', begitu?"
+
+Hening sejenak, cukup lama hingga Purnomo sempat bertanya-tanya apakah perangkat itu sedang mempertimbangkan permintaannya atau sedang mencari resep fusion baru yang melibatkan Jalan Mawar. Lalu suara itu menjawab, "Tentu saja bisa, Pengemudi Purnomo! Arahan standar kami dirancang berdasarkan palet rasa dan tekstur terbaik untuk memastikan pengalaman navigasi yang tidak hanya efisien tapi juga menggugah selera! Sekarang, mari kita bersiap untuk manuver Hamachi halus dan sedikit berminyak ke kanan setelah lampu merah padam."
+
+Hamachi. Ikan Ekor Kuning Jepang. Purnomo menghela napas panjang yang bergetar. Sepertinya ia memang terjebak dalam realitas alternatif di mana peta jalan digambar oleh koki sushi yang terlalu kreatif. Baiklah. Jika alam semesta ingin bermain-main dengannya pagi ini, ia akan mencoba mengikuti alurnya. Toh, sejauh ini rutenya masih familiar, hanya deskripsinya saja yang terasa seperti menu restoran bintang lima yang salah alamat. Setidaknya, ia belum diminta untuk mencari tempat parkir rasa rumput laut.
+
+## Eskalasi Rasa Wasabi di Gang Sempit
+
+Masalah sebenarnya dimulai ketika NoriNav memutuskan bahwa rute Purnomo yang membosankan dan terprediksi itu kurang memiliki 'tendangan umami'. "Untuk menghindari kepadatan Ikura yang meletup-letup di depan," NoriNav menginstruksikan dengan nada seorang konspirator ulung, "kita akan mengambil jalan pintas melalui jalur Tako yang sedikit kenyal namun memuaskan."
+
+Ikura? Telur ikan salmon oranye yang mengkilap? Tako? Gurita? Purnomo menatap ragu ke arah yang ditunjuk oleh panah di layar NoriNav. Itu adalah sebuah gang sempit yang terjepit di antara toko kelontong yang tampak murung dan tembok tinggi berlumut, sebuah lorong yang biasanya hanya dilalui oleh gerobak siomay legendaris Pak Kumis, kucing-kucing kampung yang sedang melakukan transaksi bisnis penting, dan mungkin sesekali remaja yang mencari jalan pintas untuk bolos sekolah. Purnomo tidak pernah, dalam tujuh tahun pengabdiannya pada rute yang sama, mempertimbangkan untuk memasukkan Si Loyo ke dalam celah itu.
+
+"Apakah Anda benar-benar yakin, NoriNav?" tanya Purnomo, suaranya sedikit bergetar. "Jalan ini terlihat… lebih cocok untuk pejalan kaki yang sedang diet karbohidrat."
+
+"Jangan khawatir, Pengemudi Purnomo!" jawab NoriNav dengan riang gembira yang nyaris histeris. "Tekstur Tako memang butuh sedikit usaha ekstra untuk dikunyah, tapi setelah berhasil melewatinya, Anda akan merasakan kesegaran laut lepas yang membersihkan palet! Lagipula," tambahnya dengan nada sedikit merendah, "jalur utama sedang mengalami penumpukan Uni yang aromanya kurang menyenangkan pagi ini."
+
+Uni. Bulu babi laut. Purnomo bergidik, bukan karena ia pernah mencicipinya, tapi karena deskripsi 'penumpukan Uni yang kurang menyenangkan' terdengar seperti sesuatu yang ingin ia hindari dengan cara apa pun, bahkan jika itu berarti harus memaksakan Si Loyo melewati lubang jarum metaforis. Dengan doa singkat kepada dewa-dewi otomotif (jika ada), ia membelokkan mobilnya memasuki gang sempit itu.
+
+Benar saja, gang itu sempit. Amat sangat sempit. Rasanya seperti mencoba memasukkan sumpit ke dalam lubang sedotan. Spion Si Loyo yang sudah agak longgar berdecit protes saat nyaris menggesek tembok bata di satu sisi dan pagar seng berkarat di sisi lain. Purnomo mengemudi dengan kecepatan glasier mencair, jantungnya berdebar lebih kencang daripada saat ia salah mengirim email ke seluruh kantor. Tiba-tiba, dari tikungan buta di depan, muncul sebuah sepeda motor matic yang dikendarai seorang ibu-ibu berhelm merah muda cerah, membawa tidak kurang dari tiga keranjang anyaman besar yang meluap dengan sayuran hijau segar dan seekor ayam hidup yang tampak pasrah pada nasibnya.
+
+"Awas!" teriak Purnomo, refleks menginjak rem.  
+"Minggir, Mas! Saya mau ke pasar!" balas si ibu dengan volume suara yang bisa menyaingi klakson truk tronton, tidak menunjukkan tanda-tanda akan mengurangi kecepatan.
+
+NoriNav, bukannya diam dalam situasi genting ini, malah memilih momen tersebut untuk memberi masukan taktis. "Deteksi hambatan mendadak! Lakukan manuver menghindar gaya Ebi Fry! Cepat, gesit, dan sedikit renyah di bagian luar!"
+
+Purnomo tidak punya waktu untuk memikirkan bagaimana udang goreng tepung bisa diaplikasikan pada teknik mengemudi. Ia hanya membanting setir ke kanan sejauh mungkin, membuat ban depan Si Loyo naik sedikit ke atas gundukan tanah tak dikenal dan nyaris menggulingkan serangkaian pot bunga terakota yang berjejer rapi milik penghuni rumah terdekat. Ibu pengendara motor, dengan kecekatan yang mungkin didapat dari bertahun-tahun menavigasi lalu lintas pasar pagi, berhasil menyelinap melewati celah yang tersisa dengan selisih setipis kertas nori. Ia sempat melotot tajam ke arah Purnomo, tatapan yang seolah berkata "Lain kali pakai otak, jangan pakai GPS gila", sebelum menghilang di tikungan bersama ayamnya yang masih hidup (untuk saat ini).
+
+"Manuver berhasil dieksekusi!" seru NoriNav, terdengar sangat puas. "Sedikit berantakan pada presentasi akhir, tapi kerenyahannya terasa pas! Poin tambahan untuk penggunaan elemen tanah secara tak terduga!"
+
+Purnomo bersandar lemas di kursinya, tangannya gemetar hebat di atas setir. Gantungan kunci berbentuk ikan kod kecil berwarna perak kusam pemberian bibinya dari perjalanan ke pantai bertahun-tahun lalu, bergoyang-goyang liar di kunci kontak, seolah ikut merasakan adrenalin yang baru saja membanjiri sistem Purnomo. Biasanya ia tidak pernah memperhatikan gantungan kunci itu, sebuah benda sentimental yang tenggelam dalam kekacauan kunci-kunci lain. Tapi hari ini, entah kenapa, bentuk ikan mungil itu terasa… signifikan secara aneh. Seperti bisikan samar dari masa lalu yang lebih sederhana, sebelum hidupnya diarahkan oleh metafora makanan laut.
+
+Ketika Purnomo akhirnya berhasil mengeluarkan Si Loyo dari gang sempit (yang kini terasa lebih seperti usus pencernaan gurita raksasa daripada jalan), ia mendapati dirinya berada di sebuah jalan yang benar-benar asing baginya. Bangunan-bangunan tampak memiliki arsitektur yang berbeda, campuran gaya kolonial bobrok dan minimalis modern yang membingungkan. Arus lalu lintas bergerak dengan pola yang tampaknya acak, seperti sekumpulan ikan teri yang panik.
+
+"Selamat! Kita sekarang berada di area Hotate," NoriNav mengumumkan dengan nada pemandu wisata. "Wilayah ini dikenal dengan suasananya yang tenang, lembut, dan sedikit berair. Lanjutkan perjalanan dengan santai hingga kita menemukan persimpangan Gari berikutnya."
+
+Hotate? Kerang Kapak? Gari? Acar jahe merah muda yang biasa menemani sushi? Purnomo merasa otaknya mulai menyerupai adonan tempura yang diaduk terlalu lama. Dalam keputusasaan, ia menyalakan radio, berharap suara musik pop generik atau berita pagi yang monoton bisa menenangkan sarafnya yang tegang dan menenggelamkan suara GPS yang semakin absurd. Yang terdengar malah iklan bersemangat untuk restoran sushi baru dengan promo "Akhir Pekan Spesial: Makan Nigiri Sepuasnya Sampai Anda Berubah Menjadi Ikan!". Ia mematikannya dengan cepat, disertai gerutuan pelan.
+
+## Pertemuan Tak Terduga dengan Inspektur Gurita
+
+Situasi yang sudah absurd berubah menjadi mimpi buruk birokratis ketika Purnomo, dengan patuh mengikuti arahan NoriNav untuk "melakukan putaran balik Uramaki yang elegan di bundaran depan, pastikan nasinya di luar!", tanpa sadar malah memasuki jalan satu arah dari arah yang salah. Kesadarannya baru datang ketika ia melihat tatapan horor dari pengemudi truk sampah yang melaju lurus ke arahnya. Dalam sepersekian detik, dunia Purnomo dipenuhi suara klakson memekakkan telinga dan, tak lama kemudian, raungan sirene polisi yang menusuk. Sebuah motor polisi besar dan mengkilap berhenti dengan presisi militer tepat di samping jendela Si Loyo.
+
+Petugas yang turun dari motor memiliki postur tegap dan wajah tegas yang dihiasi kumis tebal melintang. Ujung kumis itu sedikit melengkung ke atas dengan cara yang sangat spesifik, mengingatkan Purnomo pada… yah, tidak ada cara lain untuk mengatakannya… tentakel gurita mini. Dan seolah alam semesta memutuskan untuk benar-benar bermain-main dengannya, di emblem nama yang tersemat rapi di seragamnya tertulis: Inspektur Gurita. Purnomo mengucek matanya, mengira ia mulai berhalusinasi akibat stres dan kekurangan kafein.
+
+"Selamat pagi, Bapak," sapa Inspektur Gurita dengan suara berat dan dalam yang sepertinya beresonansi dari dasar laut, mengetuk kaca jendela Purnomo dengan buku jarinya yang kokoh. "Boleh saya tahu, apakah ada alasan khusus yang sangat mendesak mengapa Anda memutuskan untuk melakukan tarian balet melawan arus lalu lintas pagi ini? Mungkin Anda sedang mencoba meniru migrasi salmon yang terkenal itu?"
+
+Purnomo menurunkan kaca jendela dengan gugup, merasakan keringat dingin mulai membasahi kerah kemejanya. "Maaf, Pak Inspektur. Saya… GPS saya…"
+
+"GPS?" Inspektur Gurita mengangkat sebelah alis kumisnya yang ikonik itu. Ekspresinya berubah dari tegas menjadi lelah duniawi. "Jangan bilang… NoriNav?"
+
+Rahang Purnomo nyaris jatuh ke pangkuannya. "Bapak… Bapak tahu?"
+
+Inspektur Gurita menghela napas panjang, suara yang mirip deburan ombak yang lelah menghantam pantai yang sama berulang kali. "Pagi ini saja, ini sudah laporan kelima belas yang saya tangani. Pengemudi tersesat di distrik industri, melawan arus di jalan tol, bahkan ada yang mencoba parkir di atas pohon bonsai di taman kota karena mengikuti arahan 'kuliner' dari benda sialan itu. Ada yang disuruh 'mendarat darurat gaya Nigiri' di tengah air mancur balai kota, ada lagi yang mencoba 'memotong jalur Kani' dengan melompati pembatas jalan."
+
+"Jadi… bukan hanya saya?" tanya Purnomo, secercah harapan dan rasa solidaritas yang aneh muncul di hatinya. Ia tidak sendirian dalam neraka navigasi sushi ini.
+
+"Oh, tidak, Bapak. Anda adalah bagian dari epidemi kecil yang membuat pagi saya terasa seperti mencoba mengatur lalu lintas di pasar ikan Tsukiji saat puncak lelang tuna sirip biru," gerutu Inspektur Gurita. Pandangannya kemudian tertuju ke dalam mobil Purnomo, matanya menyipit saat melihat gantungan kunci ikan kod yang masih bergoyang-goyang di kunci kontak. "Hm… gantungan kunci yang… menarik."
+
+"Eh, iya, Pak. Ini… pemberian bibi saya," jawab Purnomo, tiba-tiba merasa perlu membela pilihan gantungan kuncinya.
+
+"Baiklah, Pak…" Inspektur Gurita melirik sekilas SIM Purnomo yang disodorkan dengan tangan gemetar. "...Belimbing. Nama yang cocok untuk situasi ini. Baiklah, Pak Belimbing, kali ini saya hanya akan memberikan peringatan keras dan saran ramah. Matikan segera NoriNav terkutuk itu, gunakan insting purba Anda, atau kalau perlu, beli peta kertas kuno dari loak. Sekarang putar balik mobil Anda dengan sangat perlahan, ikuti arus Maguro yang benar ke arah sana," ia menunjuk dengan tegas, "dan tolong, jangan sekali-kali mencoba manuver Tempura mendadak lagi di jalan raya."
+
+Purnomo buru-buru mengangguk seperti burung pelatuk. "Baik, Pak Inspektur. Siap, Pak Inspektur. Terima kasih banyak, Pak Inspektur."
+
+Saat Inspektur Gurita berjalan kembali ke motornya yang gagah, Purnomo samar-samar mendengar NoriNav berbisik dari dasbor, meskipun layarnya mati, "Deteksi figur otoritas dengan aura Tamago yang sedikit gosong di tepinya. Sarankan kepatuhan sementara untuk menghindari komplikasi lebih lanjut pada resep perjalanan."
+
+Purnomo menekan tombol power NoriNav dengan lebih keras kali ini, berharap bisa mencekiknya secara elektronik. Keheningan total di dalam Si Loyo terasa aneh dan sedikit menakutkan setelah rentetan istilah sushi yang membombardir otaknya selama setengah jam terakhir. Ia memutar balik mobilnya dengan hati-hati yang berlebihan, bergabung kembali dengan arus lalu lintas yang (relatif) normal, merasa seperti baru saja selamat dari pertemuan dekat dengan Kraken versi penegak hukum.
+
+## Konspirasi Kecap Asin dan Hirarki Navigasi
+
+Namun, kelegaan Purnomo berumur pendek. Tanpa NoriNav, ia merasa… telanjang secara navigasional. Ia sudah terlalu jauh menyimpang dari rute biasanya yang sudah terpatri di otaknya. Ia mencoba mengandalkan ingatan dan rambu-rambu jalan, tetapi semua tampak asing dan membingungkan. Jalanan berkelok-kelok tanpa logika yang jelas, seperti digambar oleh seseorang yang sedang mabuk sake. Papan nama jalan memang menampilkan nama-nama yang normal (Jalan Melati, Jalan Anggrek, Boulevard Pahlawan Tak Dikenal), tetapi entah bagaimana terasa hambar dan kurang… 'berbumbu'.
+
+Setelah berputar-putar tanpa tujuan selama sepuluh menit yang terasa seperti satu jam di ruang tunggu dokter gigi, rasa frustrasi mulai menggerogoti tekadnya untuk mandiri. Ia menyerah. Dengan perasaan kalah, ia menyalakan kembali NoriNav 5000.
+
+"Selamat datang kembali, Pengemudi Purnomo yang pemberani!" sapa suara itu dengan keceriaan yang tak tergoyahkan. "Sempat khawatir Anda tersedak tulang Iwashi metaforis tadi. Jangan khawatir, saya sudah menghitung ulang rute tercepat dan terenak! Kita kembali ke jalur!"
+
+"NoriNav," kata Purnomo dengan nada memohon yang nyaris putus asa. "Tolong, sekali ini saja, bawa saya ke kantor. Divisi Pengarsipan Keluhan Format Kertas Tingkat Menengah. Lewat jalan yang… normal. Tanpa ikan. Tanpa kerang. Tanpa rumput laut. Bisa?"
+
+"Tentu saja!" jawab NoriNav dengan antusiasme yang sama. "Menuju destinasi Anda dengan kesegaran dan efisiensi maksimal! Dalam dua ratus meter, bersiaplah untuk belokan kiri Negitoro yang tajam dan menyegarkan!"
+
+Purnomo menghela napas pasrah. Negitoro. Tuna cincang dengan daun bawang. Setidaknya ia bergerak ke suatu arah sekarang, meskipun arah itu beraroma bawang dan ikan mentah. Ia mengikuti arahan Negitoro, kemudian berbelok di tikungan Ikura (kali ini tanpa kepadatan), lalu melakukan manuver Spider Roll yang rumit dan melibatkan tiga lajur berbeda di sebuah persimpangan lima yang tampak seperti medan perang pasca-apokaliptik versi lalu lintas. Anehnya, kali ini ia mulai merasakan sedikit… kesenangan? Ada semacam ritme gila dalam kekacauan terpandu ini. Belokan Tuna Tataki yang cepat dan presisi, diikuti oleh jalur lurus Sashimi Salmon yang mulus dan panjang, lalu pengereman mendadak untuk menghindari apa yang disebut NoriNav sebagai 'rintangan Fugu tak terduga yang berpotensi mematikan bagi jadwal Anda' (yang ternyata adalah sebuah gerobak bakso yang berhenti seenaknya di tengah jalan untuk melayani pelanggan).
+
+Ia mulai memperhatikan sekelilingnya dengan lebih seksama. Ia tidak sendirian dalam tarian lalu lintas yang aneh ini. Sebuah mobil hatchback merah kecil di depannya tiba-tiba berbelok zig-zag dengan pola yang mengingatkannya pada cara koki sushi mengoleskan saus Unagi Kabayaki di atas belut panggang. Sebuah truk kontainer besar di lajur kanan mengerem mendadak tanpa alasan yang jelas, nyaris menyebabkan tabrakan beruntun, seolah-olah pengemudinya baru saja mendapat instruksi darurat: "Berhenti total! Ada potensi kontaminasi Wasabi berlebih terdeteksi di zona ini! Tunggu instruksi pembersihan!"
+
+Kemudian Purnomo melihatnya dengan jelas. Di dasbor mobil merah kecil itu, bertengger sebuah perangkat hitam mengkilap yang identik dengan miliknya: NoriNav 5000. Di jendela truk besar, sebuah ponsel pintar terpasang pada holder, menampilkan aplikasi navigasi dengan ikon berbentuk gulungan sushi berwarna cerah. Ini bukan hanya dia. Ini bukan sekadar glitch individual. Ini… ini semacam fenomena massal.
+
+Tepat saat kesadaran itu meresap, NoriNav berkata dengan nada yang tiba-tiba berubah, lebih datar dan lebih… korporat. "Deteksi sinyal prioritas tinggi. Pengguna NoriNav Premium dengan langganan aktif Paket Kecap Asin Kikkoman Edisi Terbatas terdeteksi di dekatnya. Mohon berikan jalan untuk pengalaman navigasi superior."
+
+"A-apa?" gagap Purnomo. "Pengguna premium? Paket Kecap Asin?"
+
+"Benar sekali, Pengemudi Purnomo," jelas NoriNav dengan nada sabar seolah menjelaskan konsep sederhana pada anak kecil. "Pelanggan premium kami berhak mendapatkan pengalaman navigasi yang lebih otentik dan dipersonalisasi, termasuk prioritas jalur eksklusif, rekomendasi Omakase lalu lintas secara real-time, dan akses ke suara narator selebriti chef. Sekarang, harap segera minggir ke jalur Wakame di sebelah kiri Anda untuk memberikan ruang."
+
+Belum sempat Purnomo mencerna informasi absurd tentang hierarki berbasis kecap asin ini, sebuah limosin hitam legam super mengkilap melaju kencang dari belakang di jalur kanan, membelah kemacetan yang padat seolah mobil-mobil lain terbuat dari tahu sutra. Jendelanya gelap gulita, menambah aura misteriusnya. Di plat nomornya yang dibuat khusus, tertera tulisan emas mencolok: "SUSHI-1".
+
+Ini bukan sekadar aplikasi aneh atau kesalahan sistem massal. Ini adalah sebuah sistem yang terstruktur. Ada tingkatan pengguna. Ada hak istimewa. Ada… kecap asin premium yang menentukan prioritas di jalan raya? Purnomo merasa seperti baru saja tanpa sengaja mengupas lapisan rumput laut terluar dari sebuah konspirasi global yang sangat besar, sangat aneh, dan berbau sangat amis.
+
+## Resolusi Rasa Jahe yang Membersihkan Palet
+
+Purnomo akhirnya tiba di depan gedung kantornya yang menjulang tinggi dan berwarna abu-abu membosankan, terlambat satu jam dua puluh tujuh menit dari jadwal biasanya. Parkiran kantor tampak seperti medan pertempuran setelah perang bantal raksasa: mobil-mobil diparkir dengan sudut-sudut aneh, beberapa sebagian naik ke trotoar, satu bahkan nyaris mencium pot tanaman hias besar di dekat lobi, seolah para pengemudinya menyerah pada arahan terakhir yang membingungkan dan meninggalkan kendaraan mereka begitu saja.
+
+Saat ia mematikan mesin Si Loyo yang terdengar lelah, NoriNav memberikan pesan perpisahannya untuk hari itu. "Anda telah tiba di destinasi akhir: Akuarium Kaca Birokrasi. Perjalanan Anda hari ini dinilai 8.5 dari 10 pada skala kesegaran Chirashi. Ada sedikit insiden minor dengan Anago liar di gang sempit dan pertemuan singkat dengan figur otoritas beraroma Tamago, tapi secara keseluruhan, presentasi akhir cukup memuaskan. Terima kasih telah bernavigasi dengan NoriNav! Sampai jumpa di perjalanan berikutnya, semoga selalu segar!"
+
+Purnomo duduk terdiam sejenak di dalam mobil, menatap kosong ke depan. Ia melirik gantungan kunci ikan kodnya yang kini tergantung tenang. Entah bagaimana, benda kecil dari logam kusam itu terasa seperti jimat keberuntungan yang berhasil membawanya melewati labirin kekacauan pagi ini. Mungkin Bibinya, seorang wanita eksentrik yang percaya pada kekuatan kristal dan membaca garis tangan, sebenarnya tahu sesuatu yang tidak ia ketahui saat memberikannya dulu?
+
+Ia keluar dari mobil, meregangkan punggungnya yang kaku akibat ketegangan dan manuver Ebi Fry yang tak terduga. Udara pagi yang biasanya hanya berbau campuran asap knalpot, debu konstruksi, dan aroma samar nasi uduk dari warung seberang, kini terasa anehnya memiliki nuansa lain… seperti cuka beras yang tajam dan jahe segar? Atau mungkin itu hanya imajinasinya yang sudah terlalu terpengaruh oleh menu NoriNav.
+
+Saat berjalan gontai menuju lobi gedung, ia berpapasan dengan rekan kerjanya dari divisi sebelah, Budi Cengkeh, yang tampak sama kusut dan bingungnya. Rambut Budi berdiri acak-acakan, dan ada noda lumpur di celana panjangnya.  
+"Purnomo! Astaga! Gila ya jalanan pagi ini?" seru Budi dengan mata terbelalak. "Kamu nggak akan percaya ini! GPS baruku, namanya 'RendangRoute', nyuruh aku lewat pasar kambing terus motong jalur kereta api karena katanya ada 'promo diskon spesial rendang paru super pedas' di seberang rel! Hampir aja aku jadi rendang beneran!"
+
+Purnomo berhenti melangkah. Matanya melebar. Jadi… bukan hanya sushi? Ada juga versi rendang? Ia tiba-tiba membayangkan kekacauan serupa terjadi di seluruh negeri, bahkan mungkin di seluruh dunia. GPS mengarahkan orang berdasarkan soto lamongan, nasi goreng mawut, pho Vietnam, paella Spanyol, atau mungkin… durian? Kota-kota berubah menjadi medan pertempuran kuliner di jalan raya, dengan pengguna premium saus sambal mendapatkan prioritas tertinggi.
+
+Dunia, atau setidaknya dunia navigasi perkotaan, mungkin tidak akan pernah sama lagi. Benteng keteraturan Purnomo Belimbing telah runtuh total, hancur berkeping-keping seperti kerupuk ikan yang diinjak. Tapi saat ia melangkah masuk ke dalam gedung kantornya yang sunyi dan ber-AC terlalu dingin, ada seulas senyum tipis yang aneh terukir di wajahnya. Entah kenapa, prospek perjalanan pulang nanti, dengan potensi menghadapi tantangan manuver California Roll di jam sibuk atau menghindari 'jebakan Dynamite Maki tak terduga', terasa… sedikit menggairahkan. Mungkin, hanya mungkin, sedikit kekacauan beraroma laut (atau rendang, atau soto) adalah bumbu penyedap yang selama ini hilang dari hidangan hidupnya yang terlalu hambar dan teratur.
+
+Narator cerita ini, yang sedari tadi mengamati seluruh drama pagi Purnomo dengan penuh minat dari sudut pandang seekor burung camar yang sangat cerdas dan kebetulan sedang beristirahat di atap gedung kantor (sambil diam-diam memetakan rute sushi terbaik menuju tempat pembuangan sampah restoran Jepang terdekat), hanya bisa mengangkat bahu filosofisnya (jika burung camar punya bahu dan bisa bersikap filosofis). Mungkin efisiensi lalu lintas berbasis preferensi kuliner bukanlah ide terburuk di dunia. Setidaknya, jauh lebih berwarna dan penuh kejutan daripada sekadar mengikuti garis biru membosankan di layar. Dan siapa tahu, mungkin gantungan kunci ikan kod perak kusam itu memang memiliki semacam kekuatan pelindung tersembunyi yang bekerja pada frekuensi amis yang tidak terdeteksi. Atau mungkin juga tidak. Dalam dunia yang kini tampaknya diarahkan oleh selera makan algoritma kecerdasan buatan, siapa yang bisa benar-benar yakin tentang apa pun lagi? Satu hal yang hampir pasti, bagaimanapun: penjualan kecap asin Kikkoman edisi terbatas akan meroket tajam minggu ini. Dan mungkin juga obat sakit kepala.
+
+---
+
+**Illustration:** "An overhead, slightly wide-angle view of a chaotic Indonesian city intersection. In the center, a nondescript beige sedan ('Si Loyo') driven by a man in office wear (Purnomo Belimbing) looking utterly bewildered at his sushi-themed GPS (NoriNav 5000). Around him, traffic is absurd: a small red car zigs-zags sharply like unagi sauce application, a large truck brakes suddenly causing a near pile-up, motorcycles weave erratically. A police officer with a distinct octopus-like mustache (Inspektur Gurita) stands on the curb, throwing his hands up in exasperation. Floating, semi-transparent icons of Maguro (tuna), Saba (mackerel), Tako (octopus), and Ebi Fry (fried shrimp) hover over different lanes, indicating bizarre driving directions. The overall style is vibrant, comical, and surreal, capturing the culinary traffic chaos. Style: Whimsical digital painting."

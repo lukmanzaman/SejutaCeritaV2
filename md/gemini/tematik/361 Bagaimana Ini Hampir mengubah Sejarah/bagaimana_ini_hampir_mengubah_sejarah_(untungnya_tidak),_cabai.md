@@ -1,0 +1,111 @@
+# Kejadian Merah yang Mengguncang Tatanan Roti Tawar
+
+Di sudut kota yang dilupakan oleh pembuat peta dan hanya diingat oleh petugas pajak yang paling gigih, terdapat sebuah laboratorium. Bukan laboratorium gemerlap penuh layar sentuh dan robot fasih berbahasa Swahili, melainkan jenis laboratorium yang berbau seperti kaus kaki basah bertemu ambisi ilmiah yang basi. Di sinilah Profesor Agni Sastro-Pedas, seorang pria yang rambutnya menyerupai sarang burung gereja setelah badai dan kacamatanya lebih sering bertengger di ujung hidung daripada di tempat seharusnya, melakukan pekerjaan hidupnya. Dan pekerjaan hidupnya, saat itu, adalah cabai.
+
+Bukan sembarang cabai, tentu saja. Profesor Agni tidak tertarik pada cabai rawit biasa yang hanya bisa membuat lidah terbakar dan menyesali pilihan hidup. Tidak, dia mengejar sesuatu yang lebih… signifikan. Sesuatu yang bisa, katakanlah, mengubah cara kita berinteraksi, berkomunikasi, bahkan mungkin cara kita memesan pizza. Dan dia menemukannya. Atau lebih tepatnya, dia menciptakannya di dalam bioreaktor yang terlihat mencurigakan seperti mesin cuci tua yang dimodifikasi dengan kabel warna-warni dan banyak selotip.
+
+Namanya Capsicum Revelatio, Cabai Pengungkap. Secara fisik, ia adalah sebuah keajaiban botani yang membingungkan. Warnanya ungu gelap, bukan merah menyala, dan di kegelapan ia memancarkan cahaya lembut kehijauan, seolah malu-malu mengakui keberadaannya. Rasanya, menurut catatan laboratorium Profesor Agni (yang ditulis di belakang tagihan listrik yang sudah jatuh tempo), adalah “ledakan supernova di ujung lidah, diikuti oleh sensasi hangat nostalgia seperti dipeluk oleh bibi jauh yang selalu memberimu permen basi tapi niatnya baik.”
+
+Namun, bukan rasa atau warnanya yang membuatnya istimewa. Capsicum Revelatio memiliki efek samping yang agak… terbuka. Siapapun yang mengonsumsinya, bahkan secuil saja, akan mengalami periode kejujuran verbal absolut yang tak terkendali selama tepat lima belas menit. Bukan kejujuran sopan macam "Gaunmu agak ketat, mungkin?", tapi jenis kejujuran brutal yang bisa menghancurkan persahabatan, karier, dan mungkin fondasi peradaban seperti yang kita kenal. Semakin pedas cabai itu terasa bagi individu tersebut (toleransi pedas bervariasi, tentu saja), semakin dalam dan tanpa filter kejujuran yang keluar.
+
+Aku tahu semua ini karena aku adalah—yah, mari kita sebut saja aku 'pengamat yang sangat terlibat'. Mungkin asisten lab paruh waktu yang dibayar dengan kupon makan siang kedaluwarsa, mungkin hanya catatan kaki anonim dalam sejarah yang hampir terjadi. Ingatanku agak kabur, seperti pemandangan melalui jendela berembun di pagi hari yang sangat membosankan. Tapi aku ingat jelas hari ketika Profesor Agni memutuskan untuk melakukan uji coba manusia pertama. Pada dirinya sendiri, tentu saja. Etika ilmiah adalah konsep yang fleksibel di lab kami, sejajar dengan jadwal kebersihan kulkas.
+
+Dia menggigit ujung Capsicum Revelatio dengan semangat seorang penjelajah yang baru menemukan benua baru yang penuh dengan mesin penjual otomatis gratis. Matanya melebar. Keringat mulai membasahi dahinya yang luas. Dan kemudian, dia menatap Phteven, petugas kebersihan malam kami yang pendiam dan selalu membawa sapu seolah itu adalah artefak kuno yang sakral.
+
+"Phteven," kata Profesor Agni, suaranya bergetar karena kombinasi capsaicin dan kejujuran yang meledak-ledak. "Aku harus memberitahumu. Pendanaan laboratorium ini sebenarnya berasal dari Tuan Tanuwijaya, CEO Saus Tomat 'Cap Jempol Kaki'! Dia bosan dengan tomat dan ingin sesuatu yang lebih... menggigit! Dan sapumu itu... astaga, itu terlihat seperti sesuatu yang digunakan penyihir untuk membersihkan kandang griffon!"
+
+Keheningan yang canggung menyelimuti laboratorium, hanya dipecahkan oleh dengungan samar bioreaktor dan suara Phteven menjatuhkan sapunya. Ternyata, Phteven bukan sekadar petugas kebersihan. Dia adalah Agen Lapangan Senior (Divisi Pengawasan Bumbu dan Rempah Tak Lazim) dari Kementrian Urusan Kepedasan Nasional, atau KUKENAS. Sebuah badan pemerintah yang keberadaannya sama rahasianya dengan resep asli minuman soda paling terkenal di dunia, dan sama birokratisnya dengan antrian di kantor pos pada hari Senin pagi.
+
+Phteven, yang nama aslinya ternyata Bambang Perkasa (nama samaran Phteven dipilih karena dianggap lebih ‘menyatu dengan lingkungan pembersihan’), segera mengirimkan laporan berkode ke markas KUKENAS. Laporan itu, yang penuh dengan akronim membingungkan dan referensi silang ke formulir yang belum ada, menyebabkan kepanikan tingkat menengah di kalangan petinggi KUKENAS.
+
+## Birokrasi Bertemu Kepedasan
+
+Markas KUKENAS bukanlah tempat yang glamor. Terletak di sebuah gedung beton tanpa jendela yang menyamar sebagai distributor alat tulis grosir, interiornya didominasi oleh warna krem yang menyedihkan dan bau samar kertas fotokopi yang terlalu panas. Di sinilah Tuan Bronto Sukamaju, Kepala Sub-Direktorat Penanganan Insiden Rempah Minor (Skala 7-B), menerima memo berkode dari Agen Bambang/Phteven.
+
+Tuan Bronto adalah tipe birokrat yang menganggap prosedur lebih penting daripada hasil, dan formulir yang diisi dengan benar adalah puncak pencapaian manusia. Dia memiliki kumis yang rapi, perut yang menandakan apresiasi mendalam terhadap makan siang kantor, dan sebuah koleksi sendok teh antik dari berbagai negara yang dia banggakan secara berlebihan kepada siapapun yang terjebak dengannya di lift. Satu detail kecil tentang Tuan Bronto, yang biasanya hanya relevan saat memesan salad di kantin, adalah alerginya yang spesifik dan agak aneh: dia alergi terhadap debu paprika merah mentah. Bukan paprikanya sendiri jika dimasak atau diolah, hanya debunya saat masih mentah. Ini adalah fakta yang sering dia keluhkan saat mengisi formulir klaim kesehatan tahunan. Fakta yang tampak sepele, seperti remah roti di permadani alam semesta yang luas.
+
+Membaca laporan tentang cabai kejujuran, Tuan Bronto mengerutkan kening. Bukan karena potensi dampaknya pada tatanan sosial, tapi karena Agen Bambang menggunakan formulir laporan tipe J-14b padahal situasi jelas-jelas membutuhkan formulir K-22 revisi 3. Dia menghabiskan dua jam berikutnya menyusun memo balasan yang mengoreksi kesalahan prosedur tersebut, sebelum akhirnya menyadari bahwa mungkin ada masalah yang lebih mendesak.
+
+"Cabai... yang membuat orang jujur?" gumam Tuan Bronto pada asistennya, seorang pemuda bernama Dodo yang tampaknya menghabiskan sebagian besar waktunya mencoba membuat mesin kopi kantor berfungsi dengan benar. "Ini... ini tidak ada dalam buku peraturan! Bagaimana kita mengklasifikasikannya? Ancaman kuliner? Senjata psikologis nabati? Pelanggaran privasi berbasis capsaicin?"
+
+Kepanikan mulai menyebar seperti noda sambal di kemeja putih. Entah bagaimana – mungkin Tuan Bronto salah menekan tombol 'reply all' pada email internal yang berisi ringkasan insiden, atau mungkin Dodo mengoceh saat mencoba memperbaiki mesin kopi di lobi – berita tentang Capsicum Revelatio bocor ke dunia luar.
+
+Dan dunia luar, seperti biasa, bereaksi dengan cara yang paling tidak membantu: kepanikan massal dan teori konspirasi liar. Media sosial meledak. Tagar #CabaiJujur dan #KiamatKepedasan menjadi trending. Orang-orang mulai saling curiga. Apakah tetangga sebelah benar-benar menyukai pagar baru mereka? Apakah bos benar-benar berpikir laporan Anda 'cukup bagus'? Apakah politisi favorit mereka benar-benar percaya pada janji kampanye mereka sendiri?
+
+Di tengah kekacauan ini, muncullah Laksmi Peniti. Seorang jurnalis investigasi dengan ambisi sebesar egonya dan gaya berpakaian yang seolah-olah dia baru saja merampok toko pakaian bekas dari era disko. Laksmi melihat Capsicum Revelatio bukan sebagai ancaman, tapi sebagai peluang. Peluang untuk ketenaran, penghargaan jurnalistik, dan mungkin sebuah buku laris yang bisa diadaptasi menjadi film dengan anggaran besar. Dia bertekad untuk mendapatkan cabai itu dan mengungkap kebenaran – atau setidaknya, versi kebenaran yang paling sensasional.
+
+Sementara itu, Profesor Agni 'diundang' oleh KUKENAS untuk 'diskusi mendalam' di fasilitas rahasia mereka (yang ternyata adalah ruang rapat cadangan di gedung alat tulis grosir). Interogasi, yang dipimpin oleh Tuan Bronto, berjalan lambat. Sebagian besar waktu dihabiskan untuk membahas formulir persetujuan pengambilan sampel tanaman (Formulir R-77) dan prosedur penyimpanan barang bukti biologis (Lampiran 12-C). Profesor Agni, yang masih sedikit di bawah pengaruh sisa-sisa kejujuran cabai dari uji coba sebelumnya, dengan jujur menyatakan bahwa dia menganggap seluruh proses itu "sama menariknya dengan menonton cat mengering di dinding berwarna krem yang menyedihkan." Ini tidak membantu mempercepat proses.
+
+Aku, si pengamat anonim, hanya bisa menyaksikan dari jauh (atau mungkin aku sedang bersembunyi di lemari arsip sambil memakan biskuit basi, ingatanku agak selektif). Aku mencatat kegelisahan yang meningkat. Dunia tampak di ambang perubahan besar, semua gara-gara buah kecil berwarna ungu yang berpendar. Sejarah, tampaknya, sedang memegang garpu dan pisau, siap untuk menyantap hidangan utama yang pedas.
+
+## Talkshow Pagi dan Serbuk Merah Bencana
+
+Laksmi Peniti, dengan kegigihan seekor luwak yang mencium aroma kopi terbaik, berhasil mendapatkan sampel Capsicum Revelatio. Bagaimana caranya? Rumor mengatakan dia menukar informasi rahasia tentang lokasi mesin penjual otomatis KUKENAS yang selalu terisi penuh dengan Agen Bambang/Phteven, yang ternyata memiliki kelemahan pada keripik kentang rasa barbekyu edisi terbatas. Atau mungkin dia hanya menyelinap masuk saat semua orang sibuk berdebat tentang jenis map yang tepat untuk menyimpan memo tentang cabai. Sumberku (mungkin hanya suara di kepalaku) tidak begitu jelas mengenai detailnya.
+
+Yang jelas, Laksmi kini memiliki senjatanya. Dia mengatur penampilan eksklusif di "Selamat Pagi Nusantara!", acara talkshow pagi paling populer di negeri ini, yang dibawakan oleh duo presenter ceria bernama Rian dan Rini, yang senyumnya tampak permanen terpaku di wajah mereka. Laksmi berencana untuk tidak hanya mengungkapkan keberadaan cabai itu, tapi juga mendemonstrasikan efeknya secara langsung di televisi nasional. Dia akan memakannya sendiri, lalu membongkar semua 'kebenaran' yang dia anggap perlu didengar publik – mulai dari skandal kecil di industri hiburan hingga konspirasi pemerintah (yang sebagian besar dia karang sendiri berdasarkan forum internet anonim).
+
+"Ini akan menjadi revolusi kejujuran!" serunya pada produsernya, yang tampak lebih khawatir tentang rating daripada potensi runtuhnya tatanan sosial. "Dunia yang lebih baik, dunia yang transparan, dimulai dari sini! Dari cabai ini!"
+
+Kabar tentang rencana Laksmi sampai ke telinga Tuan Bronto di KUKENAS. Untuk pertama kalinya dalam karier birokratisnya, Tuan Bronto merasakan sesuatu yang mirip dengan urgensi. Bukan karena potensi kekacauan global, tapi karena siaran langsung ini jelas tidak sesuai dengan Prosedur Operasional Standar Penanganan Informasi Sensitif Tanaman (POS PIST-009).
+
+"Kita harus menghentikannya!" perintah Tuan Bronto, sambil merapikan kumisnya yang sedikit bergetar. "Tim Omega 7, aktifkan Protokol Pencegahan Publikasi Prematur!"
+
+Tim Omega 7 KUKENAS bukanlah pasukan elit bertopeng seperti yang mungkin dibayangkan. Mereka terdiri dari tiga agen junior yang lebih terbiasa menangani masalah seperti penyelundupan jinten ilegal atau pemalsuan sertifikat kayu manis. Dipimpin oleh Agen Dodo (yang dipromosikan sementara karena hanya dia yang tahu cara mengoperasikan proyektor di ruang rapat), mereka berangkat ke studio televisi dengan misi: menghentikan Laksmi Peniti, dengan cara apa pun yang sesuai dengan setidaknya tiga formulir KUKENAS yang berbeda.
+
+Suasana di belakang panggung "Selamat Pagi Nusantara!" tegang. Rian dan Rini sedang berlatih senyum mereka di depan cermin. Laksmi Peniti mondar-mandir, memegang Capsicum Revelatio ungu berpendar itu seperti trofi. Dia sudah menggigit sedikit ujungnya sebagai 'pemanasan', merasakan sensasi petir dan pelukan nenek pikun menjalari sistem sarafnya. Matanya berkilat-kilat dengan antisipasi dan kejujuran yang siap meledak.
+
+Tim Omega 7 mencoba melakukan sabotase halus. Agen pertama mencoba menukar cabai ungu itu dengan terong ungu biasa, tapi malah tersandung kabel dan menjatuhkan seluruh nampan kue untuk para tamu. Agen kedua mencoba menyabotase mikrofon Laksmi, tapi malah salah mematikan mikrofon Rian, menyebabkan keheningan canggung selama segmen tips berkebun hidroponik. Agen Dodo, sang pemimpin, sibuk mencoba mengisi Formulir Laporan Insiden Lapangan (Formulir Z-4 Alpha) di ponselnya, tapi sinyalnya buruk.
+
+Saat Laksmi bersiap untuk naik ke panggung, Tuan Bronto memutuskan untuk mengambil tindakan langsung. Dia mencegat Laksmi di koridor remang-remang di belakang panggung, tepat di sebelah tumpukan properti acara masak yang tidak terpakai.
+
+"Nona Peniti!" seru Tuan Bronto, berusaha terdengar tegas tapi lebih mirip paman yang kecewa karena ponakannya lupa mengembalikan buku pinjaman. "Anda tidak bisa melakukan ini! Ini melanggar... setidaknya tujuh belas peraturan KUKENAS!"
+
+Laksmi, yang kini sepenuhnya di bawah pengaruh Capsicum Revelatio, menatap Tuan Bronto dengan tatapan tajam yang menusuk. "Peraturan?" desisnya. "Kebenaran tidak butuh peraturan, Tuan Birokrat! Dan izinkan aku jujur padamu, kumismu itu terlihat seperti dua ulat bulu yang berkelahi di atas bibirmu. Dan koleksi sendok tehmu? Ya Tuhan, itu adalah puncak dari keputusasaan eksis... eh, maksudku, kebosanan tingkat tinggi!"
+
+Tuan Bronto tersentak mundur, lebih karena serangan verbal terhadap koleksi sendoknya daripada ancaman terhadap tatanan dunia. Dalam keterkejutannya, dia tersandung kakinya sendiri. Dan saat itulah terjadi. Kotak bekal makan siangnya, yang selalu dia bawa dari rumah karena kantin KUKENAS sering kehabisan menu favoritnya (tumis paprika), terlepas dari genggamannya.
+
+Kotak itu menghantam lantai dengan bunyi gedebuk yang menyedihkan. Tutupnya terbuka. Isinya – salad paprika tiga warna yang segar dan renyah – berhamburan ke udara. Potongan paprika merah, kuning, dan hijau beterbangan seperti confetti dalam parade yang salah arah. Dan yang paling penting, serbuk halus dari paprika merah mentah itu melayang di udara koridor yang pengap.
+
+## Bersin yang Menyelamatkan (atau Merusak?) Segalanya
+
+Udara di koridor belakang panggung tiba-tiba terasa berat, bukan hanya karena ketegangan atau bau samar parfum Rini yang terlalu manis, tapi karena awan mikroskopis debu paprika merah mentah. Bagi kebanyakan orang, ini mungkin hanya akan menyebabkan sedikit iritasi hidung atau keinginan tiba-tiba untuk makan fajitas. Tapi bagi Laksmi Peniti, itu adalah malapetaka pribadi berskala epik.
+
+Ternyata, di antara ambisi jurnalistiknya yang membara dan seleranya yang meragukan dalam fashion, Laksmi menyembunyikan satu kelemahan: alergi parah yang tidak terdiagnosis terhadap debu paprika merah mentah. Sesuatu yang tidak pernah muncul karena dia benci paprika dan selalu menghindarinya seperti menghindari fakta yang tidak sesuai dengan narasinya. Alergi ini adalah detail kecil, catatan kaki dalam buku hidupnya yang penuh drama, yang sekarang tiba-tiba menjadi pusat perhatian.
+
+Reaksi dimulai dengan cepat. Hidungnya berkedut. Matanya mulai berair. Dan kemudian...
+
+"Haaa... Haaa... CHUUUU!"
+
+Bersin pertama Laksmi begitu dahsyat hingga mengguncang lampu neon di langit-langit. Itu bukan bersin biasa yang sopan, melainkan ledakan kataklismik yang seolah berasal dari lubuk jiwanya yang paling dalam (atau setidaknya, dari sinusnya yang sangat teriritasi).
+
+"Haaa... CHUUUU! Ya Tuhan... CHUUU! Kumis... CHUUU! Sendok... HATCHIII!"
+
+Efek Capsicum Revelatio, yang membutuhkan konsentrasi dan kemampuan berbicara yang koheren untuk melepaskan kejujuran brutalnya, langsung terganggu. Laksmi tidak bisa merangkai kalimat. Setiap upaya untuk berbicara dipotong oleh gelombang bersin yang tak terbendung. Rencananya untuk mengungkap konspirasi besar di televisi nasional kini tenggelam dalam lautan ingus dan suara "CHUUU!" yang memekakkan telinga.
+
+Di studio, Rian dan Rini menunggu dengan senyum kaku. Penonton di rumah mulai gelisah. Produser di ruang kontrol menggigit kukunya. Tim Omega 7 KUKENAS berdiri membeku, tidak yakin apakah ini bagian dari rencana atau hanya nasib buruk yang sangat spesifik. Agen Dodo buru-buru mencoba mencari formulir yang relevan untuk 'Insiden Alergi Tak Terduga Selama Operasi Pencegahan'.
+
+Tuan Bronto, berdiri di tengah awan debu paprika yang mulai menipis, menatap Laksmi yang sedang berjuang melawan serangan bersinnya. Dia melihat saladnya yang berharga berantakan di lantai. Dia merasakan sedikit rasa bersalah, tapi lebih banyak lagi rasa lega karena bencana birokrasi (dan mungkin sosial) telah dihindari. Dia bahkan merasa sedikit kasihan pada Laksmi, meskipun dia baru saja menghina koleksi sendoknya.
+
+Siaran langsung "Selamat Pagi Nusantara!" hari itu menjadi legenda karena alasan yang salah. Segmen Laksmi Peniti dibatalkan karena 'gangguan teknis mendadak' (yang secara teknis benar, jika 'teknis' merujuk pada mekanisme biologis bersin). Beberapa cuplikan Laksmi yang sedang bersin hebat bocor ke internet, memicu gelombang meme baru tentang 'Wartawan Flu Terburuk di Dunia'. Isu tentang 'Cabai Kejujuran' dengan cepat meredup, dianggap sebagai aksi publisitas aneh yang gagal total, hoaks internet, atau mungkin hanya kasus keracunan makanan yang sangat dramatis.
+
+Sejarah, yang tadinya sudah siap menyimpang ke jalur kejujuran absolut yang canggung dan berpotensi menghancurkan, menghela napas lega (secara metaforis, tentu saja) dan kembali ke jalurnya yang biasa, penuh dengan kebohongan kecil yang nyaman, kesalahpahaman, dan birokrasi yang membingungkan.
+
+## Gema Ungu yang Memudar
+
+Setelah 'Insiden Bersin Paprika' (begitu KUKENAS secara resmi menamakannya dalam laporan akhir setebal 300 halaman, lengkap dengan diagram alir respons alergi dan analisis dampak pada harga paprika grosir), keadaan perlahan kembali ke tingkat keanehan yang lebih normal.
+
+Profesor Agni Sastro-Pedas dibebaskan dari 'diskusi mendalam' KUKENAS dengan perjanjian kerahasiaan yang sangat ketat dan larangan seumur hidup untuk meneliti tanaman apa pun yang berwarna ungu atau memiliki potensi untuk menyebabkan kejujuran yang tidak diinginkan. Dia dilaporkan telah mengalihkan perhatiannya pada potensi terapeutik dari pola jamur yang tumbuh di roti basi, sebuah bidang yang dianggap KUKENAS cukup aman (meskipun mereka tetap menugaskan Agen Dodo untuk memantau pembelian spora jamurnya).
+
+Laksmi Peniti pulih dari serangan alerginya, tetapi karier jurnalistik investigasinya tidak pernah benar-benar sama. Dia mencoba menulis buku tentang pengalamannya, berjudul "Konspirasi Bersin Nasional: Bagaimana Debu Paprika Hampir Mengubah Dunia (dan Merusak Karir Saya)", tetapi penerbit menolaknya dengan alasan 'kurang menarik bagi demografi utama kami, yaitu orang yang tidak alergi paprika'. Dia akhirnya menjadi penulis kolom gosip selebriti untuk majalah daring yang kurang terkenal.
+
+Tuan Bronto Sukamaju menerima penghargaan internal KUKENAS: sebuah plakat kecil bertuliskan "Untuk Dedikasi Luar Biasa dalam Menjaga Stabilitas Rempah Nasional (dan Penggunaan Bekal Makan Siang yang Tepat Waktu)" dan sebuah voucher makan siang senilai lima puluh ribu rupiah, yang ironisnya hanya bisa digunakan di kantin KUKENAS pada hari ketika menu spesialnya adalah sup krim paprika. Dia menerimanya dengan bangga dan segera mengajukan formulir permintaan penggantian kotak bekalnya yang rusak (Formulir PB-Rusak-03).
+
+Dan Capsicum Revelatio? Cabai ungu berpendar itu diklasifikasikan sebagai Rahasia Negara Tingkat Gamma-Minus ("Berpotensi Merepotkan, Hindari Kontak Jika Memungkinkan"). Seluruh stok dan bibitnya disita dan disimpan di brankas bawah tanah KUKENAS yang paling aman, tepat di sebelah lemari pajangan berisi koleksi sendok teh antik Tuan Bronto yang terus bertambah. Beberapa rumor (yang mungkin disebarkan olehku, si narator yang tidak bisa diandalkan ini, saat sedang bosan) mengatakan bahwa KUKENAS kadang-kadang menggunakan ekstrak cabai dalam dosis sangat kecil selama interogasi internal untuk memastikan kejujuran tentang siapa yang terakhir menghabiskan kopi di pantry. Tapi itu mungkin hanya spekulasi liar. Atau mungkin tidak.
+
+Jadi, begitulah ceritanya. Bagaimana sebutir cabai ungu aneh hampir saja merobek selubung kesopanan dan kebohongan kecil yang menyatukan peradaban kita, hanya untuk digagalkan oleh alergi yang tidak terduga dan kecintaan seorang birokrat pada salad paprika. Sejarah tidak berubah. Kita masih hidup di dunia di mana orang bisa mengatakan "Rambutmu bagus hari ini" tanpa benar-benar bersungguh-sungguh, di mana politisi bisa berjanji tanpa niat menepati, dan di mana KUKENAS bisa terus beroperasi dalam kerahasiaan birokratisnya.
+
+Untungnya? Mungkin. Atau mungkin kita melewatkan kesempatan untuk dunia yang lebih jujur, meskipun jauh lebih canggung dan penuh air mata (dan mungkin lebih banyak bersin). Aku sendiri? Aku masih menyimpan satu biji Capsicum Revelatio kering di laci mejaku, di antara kupon makan siang kedaluwarsa dan catatan lab yang tidak jelas. Hanya untuk berjaga-jaga. Kau tak pernah tahu kapan sedikit kejujuran brutal (atau alergi tak terduga) mungkin diperlukan. Atau mungkin aku hanya suka melihatnya berpendar dalam gelap. Ingatanku, seperti yang kubilang, agak kabur.
+
+---
+
+**Illustration:** "A chaotic backstage scene at a brightly lit morning talk show studio. In the center, a stylishly dressed female journalist (Laksmi Peniti) is mid-sneeze, eyes watering, mouth wide open in an epic 'ACHOO!', holding a strange, faintly glowing purple chili pepper. Around her, a cloud of red paprika dust hangs in the air like disastrous confetti, originating from an overturned lunchbox on the floor spilling a colorful salad. A flustered, mustachioed bureaucrat (Tuan Bronto) stares in shock at his ruined lunch. Three incompetent-looking secret agents in ill-fitting suits (Tim Omega 7) stand frozen in comical poses of failed sabotage nearby. The overall style is absurd, slightly cartoonish, capturing the moment of unexpected, allergy-induced historical non-change. Dramatic, slightly fish-eye lens perspective."

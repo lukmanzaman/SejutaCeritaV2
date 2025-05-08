@@ -1,0 +1,85 @@
+# Keputusan Gravitasi Massa Walikota Juminten
+
+Kota Kembang Sepatu Neutronika dulunya hanyalah sebuah kota biasa, terkenal karena tiga hal: festival bunga sepatu tahunannya yang medioker, populasi kucing liar yang melebihi jumlah penduduk manusianya dengan rasio tiga banding satu, dan sistem administrasi kependudukan yang serumit teori string namun jauh lebih membingungkan. Semua berubah ketika Walikota Juminten Pranoto, dalam sebuah rapat paripurna yang disiarkan langsung di kanal YouTube kecamatan, mengumumkan bahwa kota tersebut akan beralih—secara kolektif dan antusias—ke Bintang Neutron Municipal (BNM) "Nayla" sebagai sumber inspirasi, energi terbarukan (secara teoritis), dan maskot kota yang baru, menggantikan maskot sebelumnya, patung durian fiberglas setinggi tiga meter yang bisa menangis jika cuaca mendung.
+
+## Babak 1: Ambisi Astral di Balai Kota
+
+Semuanya dimulai dari sebuah pamflet lusuh yang ditemukan Walikota Juminten terselip di antara tagihan PBB dan undangan pernikahan keponakan jauhnya. Pamflet itu berasal dari "Kosmik Kebutuhan Rumah Tangga & Perkotaan (KKRTP)", sebuah entitas bisnis antar-dimensi yang meragukan dengan alamat korespondensi terdaftar di koordinat nebula Kepiting. Menawarkan "Solusi Surgawi untuk Masalah Duniawi", katalog KKRTP menampilkan berbagai macam objek astronomi dengan garansi terbatas dan kebijakan pengembalian yang melibatkan perjalanan lebih cepat dari cahaya (biaya ditanggung pelanggan).
+
+Walikota Juminten, seorang visioner yang seringkali visinya melampaui batas anggaran kota dan hukum fisika dasar, langsung terpikat pada deskripsi Bintang Neutron kelas Pulsar. "Lihat ini!" serunya dalam rapat pagi Senin, mengacungkan pamflet bergambar artistik sebuah bintang kecil yang bersinar garang. "Kepadatan tak tertandingi! Rotasi super cepat! Medan magnet maha dahsyat! Inilah metafora sempurna untuk efisiensi birokrasi dan semangat kerja yang kita dambakan di Kota Kembang Sepatu!"
+
+Para kepala dinas saling pandang dengan cemas. Kepala Dinas Pertamanan, Pak Broto, yang masih trauma dengan insiden maskot durian menangis yang menyebabkan banjir lokal air mata buatan, memberanikan diri bertanya, "Maaf, Bu Walikota. Tapi... bagaimana kita akan... mendapatkannya? Dan, eh, menyimpannya? Saya dengar benda-benda ini agak... panas. Dan berat."
+
+"Detail teknis!" Walikota Juminten mengibaskan tangan. "Saya sudah membentuk departemen baru: Dinas Astrofisika Terapan dan Tata Ruang Kota. Profesor Agastya Reksobumi yang akan mengurusnya. Yang penting adalah visi! Bayangkan, Kembang Sepatu Neutronika! Kota pertama di ekuator yang ditenagai dan diinspirasi oleh keajaiban kosmik!"
+
+Di sudut ruangan, Profesor Agastya Reksobumi, yang baru saja dipindahkan dari Dinas Kearsipan dan Perpustakaan Daerah karena dianggap "terlalu banyak berpikir", memijat pelipisnya. Ia merasa karirnya baru saja mengalami singularitas pribadi. Di luar jendela balai kota, tanpa ada yang menyadari, kompas beberapa warga mulai berputar tak menentu, dan jam digital di ponsel mereka menunjukkan perbedaan sepersekian detik dari waktu standar nasional. Pertanda kecil dari perubahan gravitasi besar yang akan datang.
+
+## Babak 2: Profesor Reksobumi dan Logika Pulsar
+
+Profesor Agastya Reksobumi bukanlah astrofisikawan sungguhan. Gelar profesornya didapat dari kursus korespondensi online tentang "Filsafat Eksplorasi Angkasa Luar dan Manajemen Arsip" dari Universitas Terbuka Antar Galaksi Cabang Rasi Bintang Biduk Kecil (status akreditasi masih dalam proses banding). Namun, di Kota Kembang Sepatu Neutronika, pemahamannya tentang perbedaan antara lubang hitam dan lubang di jalan sudah cukup untuk membuatnya menjadi pakar terkemuka di bidang baru Astrofisika Terapan dan Tata Ruang Kota.
+
+Tugas pertamanya: "memasang" Bintang Neutron Municipal "Nayla". Untungnya, KKRTP menawarkan paket instalasi "Zona Aman Gravitasi Lokal" (ZAGL), yang melibatkan serangkaian proyektor medan gaya kuantum yang ditenagai oleh baterai seukuran aki mobil, namun dengan label peringatan dalam bahasa alien yang tidak terbaca. "Instalasi" ini secara esensial berarti menempatkan Nayla—sebuah objek dengan massa lebih besar dari matahari namun hanya seukuran kota kecil—dalam semacam gelembung penahan sub-ruang yang mengorbit secara tak terlihat di atas alun-alun kota, sekitar 500 meter di atas patung pahlawan lokal yang memegang cangkul.
+
+"Secara teknis," Profesor Reksobumi menjelaskan dalam konferensi pers yang dihadiri tiga wartawan lokal dan seekor kucing, "BNM Nayla tidak benar-benar berada di sini dalam ruang-waktu normal kita. Ia berada dalam lipatan dimensi yang terhubung secara gravitasi dan elektromagnetik terkontrol. Efeknya akan terasa, tapi, eh, secara aman. Sebagian besar."
+
+Ia kemudian mencoba menjelaskan konsep kepadatan neutronium menggunakan analogi tumpukan dodol Garut yang tak terbatas, rotasi pulsar dengan gasing mainan yang rusak, dan medan magnet dengan tarikan antara mantan pasangan yang baru putus. Penjelasannya hanya menambah kebingungan, tetapi visualisasi dodol yang padat tampaknya cukup meyakinkan bagi sebagian besar warga.
+
+Departemen baru Profesor Reksobumi segera dibanjiri pekerjaan. Bukan hanya memantau emisi sinar-X Nayla (yang untungnya teredam oleh ZAGL, meskipun kadang bocor dan menyebabkan siaran radio dangdut terdengar seperti suara kosmik latar belakang), tetapi juga menangani keluhan warga. Formulir keluhan baru harus dirancang, mencakup kolom untuk "Anomali Gravitasi Minor", "Interferensi Medan Magnet pada Peralatan Dapur", dan "Perasaan Aneh tentang Ruang dan Waktu (jelaskan di bawah)". Profesor Reksobumi menghela napas. Dulu di kearsipan, masalah terbesarnya adalah kutu buku dan debu. Sekarang, ia berurusan dengan potensi paradoks waktu dan tarikan pasang surut skala bintang.
+
+## Babak 3: Kehidupan Sehari-hari di Bawah Naungan Nayla
+
+Adaptasi warga Kota Kembang Sepatu Neutronika terhadap kehadiran BNM Nayla berjalan dengan kecepatan yang... bervariasi, tergantung kedekatan mereka dengan ZAGL di atas alun-alun. Kehidupan sehari-hari mulai diwarnai keanehan-keanehan yang dengan cepat menjadi normalitas baru.
+
+Bu Parmi, pemilik Warung Makan Sederhana Tapi Rumit, adalah salah satu yang paling cepat beradaptasi. Menunya kini mencantumkan "Nasi Goreng Supernova" (dengan telur mata sapi yang kuningnya tampak sedikit melengkung karena efek lensa gravitasi mikro), "Sayur Asem Singularitas" (rasanya asam secara tak terduga), dan "Es Teh Medan Magnet" (disajikan dengan sedotan logam yang menempel kuat di gelas). "Ini inovasi, Mas," katanya pada seorang pelanggan yang sedang berjuang melepaskan sendok garpunya dari piring logam. "Menyesuaikan kearifan lokal dengan fenomena kosmik."
+
+Pak Tedjo, pensiunan guru fisika yang kini menekuni seni bonsai, menjadi salah satu pengkritik paling vokal. "Lihat bonsai kesayangan saya ini!" keluhnya pada rapat RT. "Daunnya semua mengarah ke alun-alun! Ini pasti karena gradien gravitasi dari 'benda' itu! Belum lagi kutu daunnya jadi punya semacam orientasi spin kuantum yang aneh! Dulu zaman maskotnya awan teh botol hangat setidaknya tanaman saya dapat irigasi gratis!"
+
+Lalu lintas menjadi tantangan baru. Di jalan-jalan yang lebih dekat ke alun-alun, terjadi efek dilatasi waktu minor. Pengendara motor yang berhenti di lampu merah dekat ZAGL bisa mengalami keterlambatan beberapa detik dibandingkan dengan mereka yang berhenti lebih jauh. Ini menyebabkan argumen sengit tentang siapa yang sebenarnya melanggar lampu merah dan perdebatan filosofis singkat tentang hakikat waktu di tengah kemacetan. Dinas Perhubungan mencoba mengatasi ini dengan memasang rambu baru: "Hati-hati, Zona Perlambatan Waktu Lokal. Harap Sesuaikan Ekspektasi Jadwal Anda."
+
+Medan magnet Nayla juga menimbulkan keunikan tersendiri. Kunci motor, koin receh, dan sendok garpu Bu Parmi seringkali 'terbang' perlahan menuju pusat kota jika tidak diamankan dengan benar. Anak-anak menemukan permainan baru: melempar tutup botol ke udara dan melihatnya melayang horizontal ke arah alun-alun. Sementara itu, sinyal televisi untuk sinetron favorit "Azab Pedagang Cilok Curang yang Tersedot Lubang Cacing" sering terganggu, digantikan oleh suara statik aneh yang menurut Profesor Reksobumi mungkin merupakan emisi radio sporadis dari Nayla, atau mungkin hanya interferensi dari pemancar radio tetangga. Sulit dibedakan.
+
+## Babak 4: Festival Bintang Neutron Tahunan Pertama
+
+Untuk merayakan satu tahun "adopsi" BNM Nayla dan mengukuhkan status baru kota, Walikota Juminten mengumumkan penyelenggaraan Festival Bintang Neutron Tahunan Pertama. Acara ini dijanjikan akan lebih spektakuler daripada festival bunga sepatu tahunan yang kini dianggap "terlalu terestrial".
+
+Alun-alun kota dihias dengan lampu kelap-kelip yang polanya meniru diagram rotasi pulsar dan spanduk bertuliskan slogan-slogan seperti "Kembang Sepatu Neutronika: Kota dengan Kepadatan Semangat Tertinggi!" atau "Gravitasi Nayla Menarik Kita Semua Menuju Kemajuan!". Profesor Reksobumi ditugaskan sebagai ketua panitia bidang Keamanan Fisika Fundamental, sebuah posisi yang membuatnya tidak bisa tidur selama seminggu.
+
+Acara puncaknya beragam dan unik. Ada "Lomba Tarik Tambang Medan Magnet", di mana dua tim menarik tali non-logam di area dengan gradien magnetik yang sengaja ditingkatkan sedikit oleh Profesor Reksobumi (dengan banyak doa dan perhitungan). Pemenangnya adalah tim yang berhasil menarik lawan ke zona "tarikan magnetik tak tertahankan", yang ditandai dengan garis kapur dan beberapa sendok garpu yang menempel permanen di aspal.
+
+Kemudian ada "Kontes Memasak Efek Lensa Gravitasi". Para koki ditantang untuk memasak hidangan di mana presentasinya memanfaatkan distorsi visual minor yang disebabkan oleh ZAGL. Juri menilai berdasarkan "keindahan pembengkokan cahaya" dan "keselarasan rasa dengan kelengkungan ruang-waktu lokal". Pemenangnya adalah seorang ibu rumah tangga yang berhasil membuat gado-gado tampak seperti galaksi spiral mini.
+
+Tentu saja, pidato Walikota Juminten menjadi sorotan utama. Berdiri di mimbar khusus yang dilengkapi perisai medan gaya ringan (ide Profesor Reksobumi), Bu Walikota berbicara dengan penuh semangat tentang "Era Baru Kepadatan Kosmik" dan "Energi Pulsar dalam Setiap Jiwa Warga". Saking bersemangatnya, gestur tangannya yang menghentak tampaknya sempat menyebabkan fluktuasi kecil pada ZAGL. Selama beberapa detik, bayangan semua orang di alun-alun tampak sedikit meregang dan bergetar, dan arloji Profesor Reksobumi melompat maju 0.7 detik. "Hanya anomali atmosfer biasa!" seru Walikota, sedikit gugup, sementara Profesor Reksobumi buru-buru memeriksa panel kontrol ZAGL di tabletnya.
+
+Festival ditutup dengan pesta kembang api yang pola ledakannya dirancang menyerupai diagram supernova tipe II, meskipun beberapa roket meluncur sedikit melengkung karena pengaruh gravitasi Nayla, menambah elemen kejutan pada pertunjukan.
+
+## Babak 5: Komplikasi Kosmik dan Solusi Pragmatis
+
+Setelah kemeriahan festival, muncul beberapa komplikasi yang tak terhindarkan dari memiliki bintang neutron sebagai tetangga atas. Rotasi Nayla, yang seharusnya stabil, mulai menunjukkan variasi mikro-detik yang tidak terduga. Menurut perhitungan Profesor Reksobumi, ini disebabkan oleh "interaksi resonansi kuantum tak terduga antara medan magnet Nayla dan jaringan pipa PDAM kota yang baru ditingkatkan". Efeknya? Lonjakan energi sporadis dari ZAGL yang menyebabkan lampu jalan berkedip acak dan beberapa mesin kasir di toko kelontong mencetak bon dalam aksara Sirilik.
+
+Masalah lain muncul ketika ZAGL, karena suatu alasan yang belum dipahami (Profesor Reksobumi mencurigai ada hubungannya dengan siklus birahi populasi kucing liar kota), mulai menarik objek-objek kecil dari dimensi tetangga. Warga melaporkan penampakan kaus kaki yang tidak serasi, kunci Allen ukuran ganjil, dan sesekali, gumpalan debu antarbintang berwarna ungu yang muncul entah dari mana di halaman belakang mereka.
+
+Walikota Juminten menuntut solusi cepat dan, yang terpenting, murah. Profesor Reksobumi, setelah menghabiskan tiga hari tanpa tidur dengan kopi dan perhitungan tensor kalkulus di belakang amplop tagihan listrik, mengajukan solusi yang sangat Kembang Sepatu Neutronika.
+
+"Untuk menstabilkan rotasi Nayla," jelasnya dalam rapat darurat, "kita perlu memberikan 'sentakan' momentum sudut balik yang terkalkulasi. Secara teori, jika seluruh populasi kota melompat serentak pada waktu yang ditentukan, menghadap ke arah barat daya, dengan tingkat antusiasme kolektif minimal 7.8 skala Richter Emosional, kita bisa menciptakan gelombang gravitasi mikro yang cukup untuk mengoreksi putaran Nayla."
+
+Untuk masalah objek antar-dimensi, solusinya lebih pragmatis. "Kita akan membentuk Satuan Tugas Pengumpul Objek Antar-Dimensi Liar, atau SATGAS P.O.A.L," lanjut Profesor Reksobumi. "Mereka akan berpatroli dengan jaring kupu-kupu yang diperkuat serat karbon dan kantong kedap ruang-waktu. Barang-barang yang terkumpul akan dilelang setiap bulan purnama untuk mendanai operasional dinas."
+
+Ajaibnya, atau mungkin karena warga sudah terlalu terbiasa dengan keanehan, kedua solusi tersebut diterima. Acara "Lompatan Sinkronisasi Kosmik" diadakan pada hari Minggu berikutnya, dipimpin langsung oleh Walikota Juminten dari atas panggung alun-alun. Meskipun tidak ada cara untuk memastikan apakah lompatan itu benar-benar berhasil secara ilmiah, lonjakan energi aneh berhenti tak lama kemudian (kemungkinan besar karena Profesor Reksobumi diam-diam menyetel ulang salah satu relay daya ZAGL). SATGAS P.O.A.L. pun mulai beroperasi, dengan cepat menjadi salah satu pekerjaan paling diminati di kota karena "potensi menemukan suvenir unik dari realitas alternatif".
+
+## Babak 6: Normalitas Baru yang Padat
+
+Tahun-tahun berlalu di Kota Kembang Sepatu Neutronika. Kehadiran BNM Nayla bukan lagi hal baru atau aneh; ia telah sepenuhnya menyatu dengan identitas dan ritme kehidupan kota. Orang tidak lagi heran melihat sendok terbang sesekali atau merasakan sedikit peregangan waktu saat mengantri di bank dekat alun-alun. Itu hanyalah bagian dari menjadi warga Neutronika.
+
+Kurikulum sekolah dasar kini mencakup mata pelajaran "Pengantar Fisika Bintang Neutron dan Dampaknya pada Jadwal Piket Kelas". Pelajaran olahraga kadang-kadang memasukkan latihan "Menghindari Singularitas Miniatur Spontan" (lebih merupakan latihan kelincahan daripada fenomena nyata, setidaknya sejauh ini). Harga properti sekarang sangat dipengaruhi oleh "Indeks Stabilitas Gravitasi Lokal" dan "Tingkat Kebisingan Magnetik Latar Belakang", yang dikeluarkan setiap bulan oleh Dinas Astrofisika Terapan dan Tata Ruang Kota.
+
+Profesor Agastya Reksobumi, kini dengan uban yang tampak sedikit melengkung, telah menjadi figur publik yang dihormati, meskipun ia masih sering terlihat bergumam tentang persamaan medan Einstein saat mengantri membeli martabak. Ia berhasil mengembangkan aplikasi ponsel "NaylaWatch" yang memberikan peringatan dini tentang potensi fluktuasi energi atau anomali ruang-waktu minor, lengkap dengan saran praktis seperti "Disarankan membawa payung non-logam hari ini" atau "Hindari perjalanan waktu singkat ke masa lalu sebelum sarapan".
+
+Bu Parmi terus berinovasi dengan menunya, menawarkan "Mie Ayam Lubang Cacing" (mie-nya tampak menghilang di satu sisi mangkuk dan muncul di sisi lain, murni trik penyajian optik, katanya) dan "Kopi Hitam Materi Gelap" (sangat pahit dan efeknya misterius). Pak Tedjo akhirnya menyerah dan mulai membentuk bonsai-bonsainya mengikuti pola medan magnet lokal, menghasilkan karya seni yang secara aneh menarik namun secara botanikal membingungkan.
+
+Walikota Juminten Pranoto, setelah terpilih kembali untuk periode ketiga dengan slogan "Lebih Padat, Lebih Cepat, Lebih Neutronik!", sudah mulai melirik katalog KKRTP edisi terbaru. Matanya tertuju pada penawaran spesial untuk "Lubang Hitam Supermasif Dekoratif Skala Taman Kota". "Agastya," katanya suatu sore pada sang profesor, "Bagaimana menurutmu kalau kita tambahkan sedikit... daya tarik gravitasi di air mancur alun-alun?"
+
+Profesor Reksobumi hanya bisa menghela napas panjang, merasakan sakit kepala yang familiar mulai berdenyut di pelipisnya. Di Kota Kembang Sepatu Neutronika, normalitas adalah konsep yang relatif, dan masa depan selalu tampak lebih padat dari masa lalu.
+
+---
+
+**Illustration:** "A slightly distorted wide-angle view of the First Annual Neutron Star Festival in the town square of Kota Kembang Sepatu Neutronika. In the center, Mayor Juminten enthusiastically gives a speech from a podium shielded by a faint shimmering force field. Below, two teams strain in a 'Magnetic Tug-of-War', with metal objects like spoons and keys visibly pulled towards a line on the ground. In the background, food stalls display signs like 'Nasi Goreng Supernova', and a cooking contestant proudly presents a swirling galaxy-shaped gado-gado salad whose light seems slightly bent. Pak Tedjo stands grumpily nearby, holding a bonsai whose leaves all point unnaturally towards the sky above the square where the unseen neutron star resides."

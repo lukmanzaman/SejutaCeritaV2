@@ -1,0 +1,85 @@
+# Riwayat Mekanis Seorang Mantan Pegas
+
+Baiklah, mari kita luruskan satu hal sejak awal. Pengakuan ini mungkin terdengar sedikit… alot. Seperti mencoba menelan baut M12 tanpa pelumas. Tapi percayalah, setiap kata yang akan keluar adalah kebenaran, setidaknya sejauh yang bisa diingat oleh seseorang yang menghabiskan periode formatif dalam hidupnya sebagai lempengan logam datar dengan pegas di dalamnya. Ya, Anda tidak salah baca. Saya, Gondo Prakoso – yang kini berprofesi sebagai kurator spesialis kenop pintu antik era kolonial akhir (sebuah bidang yang, terus terang, lebih banyak debunya daripada glamornya) – pernah menjadi timbangan badan.
+
+Bukan metafora. Bukan perumpamaan puitis tentang beban hidup atau tekanan sosial. Saya benar-benar, secara fisik, selama tiga tahun tujuh bulan dan empat hari (saya menghitungnya berdasarkan siklus pembersihan lantai oleh Perawat Jumiati), adalah sebuah Timbangan Analog Presisi™ model 'Kokoh Mantap 3000' di Klinik Keseimbangan Semu Abadi. Klinik itu sendiri adalah sebuah monumen arsitektur bergaya 'Depresi Birokratis Awal', terletak terjepit di antara toko reparasi mesin jahit khusus kelim tak terlihat dan sebuah kedai yang hanya menjual varian es teh tawar dengan tingkat kemanisan negatif.
+
+Bagaimana transisi dari manusia fungsional (meskipun agak membosankan, saya akui) menjadi alat ukur berat badan terjadi? Itu bagian yang agak kabur. Ingatan saya tentang 'sebelum' didominasi oleh sensasi samar-samar dikejar-kejar oleh petugas penagih pajak agresif yang selalu memakai sepatu dengan sol berdecit dan bau kamper yang menusuk, serta mimpi buruk berulang tentang formulir aplikasi yang berkembang biak di laci meja saya. Lalu, poof. Satu momen saya sedang mencoba menjelaskan kepada petugas pajak bahwa kehilangan tanda terima pembelian lemari es tahun 1987 bukanlah manuver penggelapan pajak, momen berikutnya saya adalah benda pipih dingin yang merasakan tekanan familiar di permukaan saya, disertai suara Dokter Pinset bergumam, "Kalibrasi awal. Titik nol stabil. Lumayan."
+
+## Kehidupan Datar di Klinik Keseimbangan Semu Abadi
+
+Menjadi timbangan badan bukanlah karir yang saya cita-citakan. Tidak ada brosur mengkilap yang menggambarkan kepuasan menyaksikan jarum bergeser ke angka yang tepat, atau kegembiraan samar merasakan getaran langkah kaki pasien yang mendekat. Kehidupan sebagai Kokoh Mantap 3000 sebagian besar terdiri dari dinginnya ubin keramik di bawah saya, kehangatan singkat telapak kaki (seringkali lembap dan beraroma samar jamur roti), dan pemandangan tak berujung dari pergelangan kaki, ujung celana panjang, dan sesekali, ujung rok Perawat Jumiati yang disetrika dengan ketelitian geometris yang mengerikan.
+
+Ah, Perawat Jumiati. Dia adalah konstanta dalam alam semesta datar saya. Setiap pagi pukul 06:58, dia akan tiba dengan ember berisi larutan pembersih beraroma pinus agresif yang dicampur, saya curiga, dengan ambisi pribadinya yang terpendam. Nama produknya adalah "Kilap Abadi Plus Anti-Gravitasi Ringan". Saya tidak tahu apa fungsi 'Anti-Gravitasi Ringan' itu, tapi saya bersumpah, kadang-kadang setelah dia selesai mengepel dengan semangat membara, debu-debu di sudut ruangan tampak ragu-ragu untuk mendarat kembali. Perawat Jumiati memiliki obsesi khusus pada area di sekitar saya. Mungkin dia merasa saya adalah representasi paling murni dari ketertiban di klinik yang, sejujurnya, seringkali terasa di ambang kekacauan kuantum. Dia akan menggosok ubin di sekeliling saya sampai berkilau, memastikan tidak ada sehelai benang atau sebutir debu pun yang berani mengkontaminasi zona presisi saya. Ada satu ubin tertentu, tepat di sebelah kiri depan saya, yang sedikit goyang. Setiap kali Perawat Jumiati menginjaknya dengan sepatu perawatnya yang berdecit tegas, saya akan merasakan getaran mikro yang membuat pegas internal saya berdengung pelan, seperti desahan mekanis. Ubin goyang itu, dan aroma Kilap Abadi Plus, adalah penanda irama harian saya.
+
+Dokter Pinset, kepala klinik, adalah entitas lain. Namanya, konon, berasal dari kegemarannya menggunakan pinset untuk segala hal – dari membalik halaman rekam medis hingga menggaruk telinganya yang gatal. Dia pria kurus dengan kacamata setebal dasar botol soda dan kecenderungan untuk berbicara kepada benda mati seolah-olah mereka adalah anggota komite yang lalai. "Nah, Kokoh Mantap," katanya suatu pagi, menepuk-nepuk permukaan saya dengan jari-jarinya yang panjang dan dingin, "Hari ini kita harapkan data yang konsisten. Tidak ada fluktuasi anomali seperti Selasa lalu. Komite Standarisasi Metrologi Internal mengirim memo peringatan. Sangat tidak menyenangkan."
+
+Saya tidak ingat pernah menyebabkan fluktuasi anomali, tapi siapa saya untuk membantah? Saya hanyalah sebuah timbangan. Tugas saya adalah menerima beban, mengukurnya, dan menampilkannya. Filosofi sederhana, namun penuh dengan potensi krisis mikro. Setiap pasien adalah alam semesta ketidakpastian. Ada Nyonya Kembang, yang selalu melepas sepatunya dengan dramatis, menaruh tas tangannya yang beratnya setara dengan anjing jenis kecil di lantai, menarik napas dalam-dalam seolah-olah akan menyelam ke dasar samudra, lalu melangkah ke atas saya dengan keanggunan seekor flamingo yang mencoba mendarat di atas skateboard. Angka yang muncul selalu disambut dengan desahan kecewa atau pekikan tertahan.
+
+Lalu ada Pak Bronto, seorang pria besar yang mendekati saya dengan keraguan seorang penjinak bom mendekati paket mencurigakan. Dia akan menginjak saya dengan hati-hati, satu kaki dulu, lalu kaki lainnya, seolah takut saya akan runtuh menjadi tumpukan pegas dan sekrup. Getarannya terasa berbeda, berat tapi ragu. Dan Tuan Wicaksono, seorang akuntan muda yang terobsesi dengan angka prima. Dia hanya akan menimbang dirinya jika angka terakhir pada jam digital di dinding adalah angka prima. Dia pernah menunggu 17 menit hanya karena jam menunjukkan 14:56. Ketika akhirnya dia naik, dia akan bergumam, "Haruskah saya menghitung berat jenis kaus kaki saya secara terpisah untuk akurasi maksimal?"
+
+Dialog-dialog di atas kepala saya adalah simfoni absurditas.  
+"Dok, apakah mungkin berat badan saya naik karena saya baru saja memikirkan rendang?"  
+"Perawat, timbangan ini pasti salah. Saya merasa jauh lebih ringan setelah sesi meditasi kupon diskon saya."  
+"Pinset, data pasien nomor 304 menunjukkan penurunan massa 0.02 gram setelah bersin. Perlu dicatat dalam log anomali sub-atomik?" (Ini Dokter Pinset, tentu saja, berbicara pada dirinya sendiri atau mungkin pada pinsetnya).
+
+Saya belajar banyak tentang sifat manusia dari perspektif setinggi mata kaki. Tentang harapan dan kekecewaan yang terukur dalam kilogram. Tentang penyangkalan yang bisa membuat seseorang percaya bahwa jaket denim seberat dua kilo tidak menambah beban sama sekali. Tentang ritual aneh yang dilakukan orang sebelum menghadapi kebenaran numerik: menahan napas, menyilangkan jari kaki, atau bergumam mantra pada dewa-dewa metabolisme.
+
+## Kalibrasi, Birokrasi, dan Krisis Sub-Gram
+
+Kehidupan di Klinik Keseimbangan Semu Abadi tidak hanya tentang menahan beban pasien. Ada juga sisi birokratisnya. Setiap bulan sekali, datanglah Tuan Setiawan dari 'Dinas Metrologi dan Penyesuaian Realitas Terukur'. Dia membawa sebuah koper berisi beban-beban logam standar yang berkilauan dan formulir rangkap lima yang tampak lebih rumit dari diagram sirkuit pesawat ruang angkasa.
+
+Proses kalibrasi adalah ritual yang khusyuk. Tuan Setiawan akan membersihkan permukaan saya dengan kain mikrofiber khusus (yang baunya seperti janji-janji kosong), lalu dengan hati-hati menempatkan beban-beban itu satu per satu. 5kg, 10kg, 20kg, 50kg. Setiap kali beban ditambahkan, dia akan membungkuk, menyipitkan mata ke arah jarum penunjuk saya, dan mencatat hasilnya di formulir dengan pensil mekanik yang diraut setajam keraguan eksistensial.
+
+"Hmm, deviasi 0,003% pada beban 20kg," gumamnya suatu kali, sambil mengernyit. "Sedikit di luar batas toleransi kuartal ketiga, menurut lampiran B paragraf 7 sub-ayat ii dari Regulasi Standar Berat Badan Nasional revisi 2019."  
+Dokter Pinset, yang selalu mengawasi proses ini dengan kecemasan seorang ayah yang menunggu hasil ujian anaknya, akan mondar-mandir. "Apakah ini signifikan, Setiawan? Apakah ini berarti... penyesuaian?"  
+"Bisa jadi, Dokter," jawab Tuan Setiawan, menikmati momen kekuasaannya. "Saya harus merujuk pada tabel koreksi faktor kelembaban relatif dan pengaruh medan magnetik lokal. Anda tahu kan, menara pemancar radio di seberang jalan itu?"
+
+Saya, tentu saja, hanya bisa diam dan merasakan tekanan logam dingin di permukaan saya. Deviasi 0,003%? Itu mungkin hanya karena seekor lalat buah memutuskan untuk mendarat di sisi saya tepat saat beban 20kg diletakkan. Tapi bagaimana saya bisa menjelaskannya? Saya tidak punya mulut. Saya hanya punya jarum penunjuk dan serangkaian angka. Komunikasi saya terbatas pada representasi kuantitatif massa.
+
+Kadang-kadang, saya merindukan kemampuan untuk berbicara. Untuk memberi tahu Nyonya Kembang bahwa kue lapis legit tiga potong yang dia nikmati semalam memang berkontribusi pada angka di display. Untuk menyarankan Pak Bronto agar tidak memakai sepatu bot kerja berlapis baja saat menimbang diri. Untuk bertanya pada Dokter Pinset apa sebenarnya 'Potensi Kekecewaan Individu' yang sering dia gumamkan saat mempelajari data pasien tertentu.
+
+Saya mulai memperhatikan pola-pola aneh. Beberapa pasien, terutama yang tampak gelisah atau murung, sepertinya membuat jarum saya bergetar sedikit lebih lama sebelum berhenti. Dokter Pinset tampaknya sangat tertarik pada pasien-pasien ini, seringkali membuat catatan tambahan dengan kode-kode aneh di margin formulir mereka setelah mereka turun dari saya. Apakah saya hanya membayangkan ini? Apakah kebosanan kronis mulai menggerogoti sirkuit logika internal saya (jika timbangan punya sirkuit logika)?
+
+## Insiden Kilap Abadi dan Walikota Sembiring
+
+Puncak karir saya sebagai timbangan badan, atau mungkin nadirnya, tergantung sudut pandang Anda, terjadi pada suatu Selasa pagi yang cerah dan penuh dengan aroma pinus yang menusuk hidung. Hari itu adalah jadwal kunjungan Walikota Sembiring. Walikota adalah pria tambun periang yang menganggap Klinik Keseimbangan Semu Abadi sebagai bagian penting dari citra publiknya yang peduli kesehatan (meskipun kunjungannya lebih sering bertepatan dengan perilisan menu baru di kedai soto terkenal di sebelah klinik).
+
+Kedatangan Walikota selalu memicu kepanikan tingkat rendah di klinik. Perawat Jumiati menjadi dua kali lebih energik dengan pel-nya. Kali ini, dia tampak sangat bersemangat. Dia menyemprotkan 'Kilap Abadi Plus Anti-Gravitasi Ringan' dalam jumlah yang, menurut perkiraan saya, cukup untuk membuat seekor gajah melayang sesaat. Uapnya begitu pekat, saya hampir bisa merasakannya meresap ke dalam mekanisme internal saya. Dan tentu saja, dia tidak lupa menggosok area di sekitar saya dengan kekuatan badai tropis, membuat ubin goyang di sebelah kiri saya berderit protes lebih keras dari biasanya.
+
+Ketika Walikota Sembiring akhirnya tiba, dikelilingi oleh ajudan dan kilatan kamera ponsel wartawan lokal yang bosan, suasana menjadi tegang. Dokter Pinset merapikan kacamatanya yang sudah rapi. Perawat Jumiati berdiri tegak seperti tiang bendera.  
+"Silakan, Bapak Walikota," ujar Dokter Pinset dengan suara bergetar. "Kokoh Mantap 3000 siap melayani."
+
+Walikota, dengan senyum lebar yang tampak sedikit dipaksakan, melangkah maju. Karena kerumunan kecil dan manuver kikuk seorang ajudan yang mencoba mengambil sudut foto terbaik, Walikota terpaksa melangkah ke atas saya dari sisi kiri, tepat menginjak ubin goyang itu terlebih dahulu sebelum memindahkan seluruh bebannya ke permukaan saya.
+
+Saat itulah segalanya menjadi aneh.
+
+Biasanya, jarum saya akan melesat cepat ke sekitar angka 115kg dan berhenti dengan mantap. Tapi kali ini, dipicu oleh kombinasi getaran dari ubin goyang, tekanan mendadak dari berat Walikota, dan kemungkinan besar, efek 'Anti-Gravitasi Ringan' yang meresap ke pegas saya, jarum itu mulai berputar tak menentu.
+
+Ia melesat melewati angka 150kg, berputar penuh, kembali ke nol, lalu berhenti sejenak di angka 42. Kemudian, ia mulai berkedut, menunjuk urutan angka yang tampak acak: 7... 3... 1... J... U... M... I... A... T... I...?
+
+Ruangan menjadi sunyi senyap, hanya terdengar suara degukan tertahan dari salah satu ajudan. Mata semua orang terpaku pada jarum saya yang kini menari-nari di antara huruf-huruf imajiner. Walikota Sembiring membeku, senyumnya luntur, wajahnya pucat pasi. Perawat Jumiati, yang namanya tiba-tiba muncul di display mekanis saya, memekik pelan dan pingsan dengan keanggunan karung beras yang jatuh.
+
+Dokter Pinset tampak seperti akan meledak. Dia melompat ke depan, menutupi display saya dengan tangannya yang gemetar. "Ah, sedikit... sedikit gangguan teknis minor!" serunya dengan suara melengking. "Interferensi elektromagnetik dari... dari bulan! Ya, posisi bulan sedang tidak menguntungkan untuk pengukuran presisi hari ini, Bapak Walikota. Sangat tidak biasa!"
+
+Dalam kekacauan itu, saat Dokter Pinset mencoba menenangkan Walikota yang tampak curiga dan para ajudan sibuk mengipasi Perawat Jumiati yang terkapar, saya merasakan sesuatu yang lain. Sebuah sentakan internal. Sensasi pegas yang meregang... lalu kembali ke bentuk yang berbeda. Udara di sekitar saya terasa... lebih tipis? Aroma Kilap Abadi Plus tiba-tiba terasa sangat menyengat dari perspektif yang lebih tinggi.
+
+## Transisi Kembali dan Kenop Pintu Antik
+
+Ingatan berikutnya adalah saya duduk di kursi ruang tunggu klinik, mengenakan setelan yang sama yang saya pakai saat terakhir kali berurusan dengan petugas pajak bertahun-tahun lalu (agak kusut dan berbau samar kamper dan Kilap Abadi Plus), memegang formulir keluar pasien yang anehnya kosong kecuali cap 'GANGGUAN TEKNIS PERMANEN'. Dokter Pinset menghindari tatapan saya, sibuk memunguti pinsetnya yang terjatuh. Perawat Jumiati, sudah siuman tapi masih pucat, menawari saya segelas air dengan tangan gemetar, seolah takut saya akan tiba-tiba menunjukkan berat badannya dalam satuan ons.
+
+Tidak ada penjelasan. Tidak ada permintaan maaf. Saya hanya... kembali.
+
+Apakah saya benar-benar sebuah timbangan? Apakah Klinik Keseimbangan Semu Abadi adalah semacam proyek rahasia aneh yang mencoba mengukur 'Potensi Kekecewaan Individu' menggunakan timbangan yang dimodifikasi, seperti yang pernah saya dengar Dokter Pinset gumamkan? Apakah Kilap Abadi Plus Anti-Gravitasi Ringan adalah semacam halusinogen ringan yang memicu delusi kolektif? Atau apakah saya, Gondo Prakoso, hanya mengalami episode psikotik berkepanjangan yang melibatkan fiksasi aneh pada peralatan medis?
+
+Saya tidak tahu pasti. Ingatan saya terasa seperti laci yang penuh dengan kaus kaki yang tidak serasi – beberapa detail jelas, yang lain kabur dan saling bertentangan. Ubin goyang itu, misalnya. Apakah itu benar-benar ada, atau hanya metafora untuk ketidakstabilan fundamental dalam realitas klinik? Dan pesan 'JUMIATI'? Apakah itu malfungsi acak, atau semacam teriakan minta tolong bawah sadar dari mekanisme yang tertekan?
+
+Yang saya tahu, saya tidak pernah kembali ke klinik itu. Saya menggunakan sisa tabungan saya (yang secara misterius muncul kembali di rekening bank saya, dikurangi biaya administrasi yang tidak dapat dijelaskan) untuk memulai bisnis kenop pintu antik saya. Ini pekerjaan yang tenang. Kenop pintu jarang sekali menghakimi berat badan Anda atau menyebabkan krisis diplomatik dengan walikota.
+
+Kadang-kadang, ketika saya membersihkan kenop porselen era Victoria yang dingin atau memoles gagang pintu kuningan art deco, saya merasakan sensasi samar tekanan familiar di telapak tangan saya. Dan setiap kali saya mencium bau pembersih lantai beraroma pinus, saya merasa sedikit mual dan dorongan aneh untuk memeriksa apakah ada ubin yang goyang di dekat saya.
+
+Saya punya timbangan kamar mandi digital murah sekarang. Setiap pagi saya menimbang diri, hanya untuk memastikan. Sejauh ini, ia hanya menunjukkan angka. Tidak ada huruf. Tidak ada pesan rahasia. Tapi saya selalu memeriksanya dua kali. Hanya untuk berjaga-jaga. Mungkin suatu hari nanti ia akan menampilkan pesan: "Kalibrasi diperlukan. Harap jangan memikirkan rendang." Siapa tahu? Di dunia ini, tampaknya, segalanya mungkin terjadi. Bahkan menjadi timbangan badan.
+
+---
+
+**Illustration:** "An old-fashioned analog weighing scale, model 'Kokoh Mantap 3000', placed in a sterile, slightly dilapidated clinic room. The scale's needle is wildly pointing at nonsensical letters instead of numbers, spelling out 'JUMIATI?'. A portly, confused mayor in a suit stands frozen on the scale. A stern-looking nurse in a white uniform has fainted dramatically nearby. A thin doctor with thick glasses is frantically trying to cover the scale's display with his hands, looking panicked. The floor tiles gleam aggressively, suggesting an overuse of pine-scented cleaner, with one tile visibly loose near the scale. Style: Absurd, slightly cartoonish realism, reminiscent of awkward bureaucratic illustrations."

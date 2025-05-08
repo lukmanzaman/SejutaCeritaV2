@@ -1,0 +1,108 @@
+# Fenomena Fiskal Filateli Fiktif
+
+Sendangsari Minus Satu bukanlah tempat yang Anda temukan di peta biasa. Mungkin ada di lipatan yang salah, atau terjatuh di belakang laci arsip Kementerian Kartografi saat petugasnya sedang sibuk mencari stapler yang dipinjam dan tak pernah kembali tiga tahun lalu. Kota ini beroperasi pada frekuensi kenyataan yang sedikit berbeda, di mana hukum fisika seringkali hanya dianggap sebagai saran yang sopan, dan logika adalah konsep yang fleksibel, seperti jadwal kereta api antarkota yang selalu terlambat dengan alasan "gangguan tupai pada sistem persinyalan kosmik".
+
+Warga Sendangsari Minus Satu, secara umum, adalah orang-orang yang baik hati, meskipun agak mudah teralihkan perhatiannya. Mereka bisa menghabiskan satu sore penuh memperdebatkan apakah awan berbentuk seperti kelinci yang sedang membaca buku atau bebek yang sedang mempertimbangkan karir di bidang akuntansi. Ekonomi lokalnya cukup stabil, sebagian besar bergantung pada ekspor musiman keset kaki berbahan dasar kulit durian (inovasi lokal yang, jujur saja, lebih sukses dalam membuat tamu tersandung daripada membersihkan sepatu) dan industri pariwisata yang belum sepenuhnya lepas landas, terutama karena brosurnya cenderung menampilkan foto-foto tempat wisata di kota tetangga secara tidak sengaja.
+
+Di jantung hiruk pikuk yang tenang ini adalah Agus Geprek, pemilik warung "Geprek Menggelegar Rasa Semesta". Ayam gepreknya legendaris, bukan hanya karena rasanya yang konon bisa membuat lidah Anda mempertanyakan pilihan hidupnya, tetapi juga karena tingkat kepedasannya yang memiliki skala sendiri, mulai dari "Sedikit Tersengat Lebah Pemalu" hingga "Reaktor Nuklir Meleleh di Rongga Mulut Anda". Agus sendiri adalah pria yang lugu, sedikit gempal, dengan kumis yang tampaknya memiliki agendanya sendiri dan sering bergerak-gerak independen saat ia sedang berpikir keras, yang biasanya terjadi ketika ia mencoba menghitung kembalian.
+
+Ah, kembalian. Uang receh. Momok abadi bagi pedagang kecil di seluruh galaksi yang diketahui maupun yang belum sempat diinventarisir. Di Sendangsari Minus Satu, masalah receh adalah keluhan latar yang konstan, seperti dengungan samar kulkas tua atau suara tetangga sebelah yang berlatih yodel di jam tiga pagi. Agus, seperti biasa, sering menggerutu tentang kelangkaan koin Rp100, Rp200, dan Rp500. Ia bahkan memiliki sebuah toples kaca besar di belakang kasirnya, yang seharusnya penuh dengan receh, tetapi lebih sering berisi koleksi benda-benda aneh: beberapa kancing baju yang kehilangan pemiliknya, sebuah sekrup misterius, selembar daun kering yang bentuknya agak mirip peta Pulau Jawa jika dilihat sambil menyipitkan mata, dan tentu saja, koin Rp500 perak keluaran tahun 1997.
+
+Koin yang satu ini agak istimewa bagi Agus. Entah kenapa, warnanya lebih mengkilap dari koin sejenis lainnya, seperti baru saja selesai dipoles oleh pasukan semut metalurgi yang sangat berdedikasi. Agus menemukannya terjepit di antara ubin lantai warungnya saat pertama kali membuka usaha. Menganggapnya sebagai jimat keberuntungan (atau setidaknya pemberat kertas yang bagus), ia meletakkannya di atas tumpukan kertas resep rahasianya, yang ditulis dengan sandi rumit melibatkan simbol-simbol yang hanya dipahami olehnya dan mungkin seekor lumba-lumba telepati yang kebetulan lewat. Koin itu duduk di sana, berkilauan di bawah cahaya lampu neon warung, sebuah detail kecil yang sama sekali tidak signifikan dalam skema besar kosmos Sendangsari Minus Satu. Sama sekali tidak signifikan. Tentu saja.
+
+## Gejolak Logam Mulia (Versi Recehan)
+
+Semuanya dimulai pada hari Selasa yang unremarkable, hari yang biasanya di Sendangsari Minus Satu diisi dengan perdebatan sengit tentang rasa baru keripik singkong (kali ini rasa "Debu Bulan") atau kompetisi meniup gelembung sabun terjauh antar-RW. Namun, Selasa ini berbeda. Seperti bisikan angin yang membawa spora jamur halusinogen ringan, sebuah rumor mulai menyebar. Awalnya samar, seperti cerita hantu yang didengar dari sepupu teman tetangga yang pernah bekerja sebagai penjaga malam di pabrik biskuit.
+
+"Katanya," bisik Bu Parmi, penjual sayur langganan Agus, sambil menyerahkan seikat kangkung yang layunya sudah mencapai tingkat filosofis, "koin cepek sekarang harganya bisa buat beli motor bebek bekas."
+
+Agus, yang sedang sibuk menghitung berapa banyak cabai yang dibutuhkan untuk level "Ledakan Supernova Usus Dua Belas Jari", hanya mendengus. "Ah, Ibu ini ada-ada saja. Kemarin katanya daun kelor bisa buat ngusir sinyal 5G."
+
+Tapi rumor itu, seperti noda sambal di kemeja putih, sulit dihilangkan dan cenderung menyebar. Sumbernya tidak jelas. Ada yang bilang berasal dari grup WhatsApp "Paguyuban Pecinta Batu Akik & Teori Konspirasi Ringan", ada yang menyalahkan postingan viral di platform media sosial lokal "CelotehSendang" yang menampilkan gambar tumpukan receh dengan caption ambigu "Investasi Masa Depan!!! 🚀🚀🚀", ada pula yang bersumpah mendengarnya langsung dari seekor kucing liar yang tampak sangat bijaksana (kucing itu kemudian diketahui hanya mengeong karena lapar).
+
+Apapun sumbernya, efeknya mulai terasa. Mula-mula halus. Orang-orang mulai melirik curiga pada kembalian receh mereka. Senyum kasir minimarket menjadi sedikit tegang ketika menyerahkan koin Rp500. Lalu, seperti bendungan yang retak oleh tekanan psikologis kolektif, keadaan menjadi tidak terkendali.
+
+Hari Rabu, pasar tradisional berubah menjadi medan perburuan harta karun. Harga seikat bayam yang biasanya Rp2.000 tiba-tiba ditawarkan seharga "dua koin cepek saja, Mas, lagi BU nih!". Orang-orang menolak keras menerima uang kertas sebagai kembalian. "Maaf, Pak, adanya kertas," kata seorang penjual lotek dengan nada meminta maaf yang tulus, seolah ia baru saja menawarkan limbah radioaktif sebagai pengganti kacang tanah.
+
+"Kertas?!" pekik pelanggannya, seorang bapak berkumis tebal yang biasanya terkenal kalem, "Sampean pikir saya ini mau bikin origami? Saya butuh LOGAM! Yang bulat, yang bunyi 'kring' kalau jatuh! Yang katanya bisa buat DP rumah tipe 21 di cluster 'Anggrek Nebula'!"
+
+Warung Agus Geprek tiba-tiba menjadi pusat perhatian. Toples kaca legendarisnya, yang biasanya diabaikan, kini menjadi objek pemujaan dan spekulasi liar. Orang-orang tidak lagi datang untuk memesan ayam level "Tamparan Malaikat Maut", melainkan berkerumun di depan warung, berbisik-bisik dan menunjuk-nunjuk ke arah toples.
+
+"Itu dia! Harta karun Agus Geprek!"  
+"Konon isinya koin Rp200 perak cetakan khusus dengan gambar Candi Borobudur menghadap ke kiri!"  
+"Saya dengar dia punya koin Rp500 yang bisa menyala dalam gelap dan menyanyikan lagu kebangsaan!"
+
+Agus, yang pada dasarnya hanya ingin menggoreng ayam dan memberikan sensasi terbakar yang menyenangkan (atau mengerikan, tergantung perspektif) kepada pelanggannya, menjadi panik. Ia mencoba menjelaskan bahwa isi toplesnya hanyalah receh biasa (dan beberapa benda acak lainnya), tetapi suaranya tenggelam dalam hiruk-pikuk ekspektasi finansial yang tidak rasional. Ia merasa seperti seorang pustakawan pemalu yang tiba-tiba didapuk menjadi bintang rock hanya karena memiliki koleksi cap tanggal kedaluwarsa yang lengkap.
+
+## Birokrasi Beraksi (Dengan Kecepatan Siput Tersandung)
+
+Kabar kekacauan receh ini akhirnya sampai ke telinga Ibu Ratmi Rotikawati, Kepala Desa Sendangsari Minus Satu. Ibu Ratmi adalah sosok wanita yang, jika diibaratkan sebagai kapal, lebih mirip kapal pesiar mewah yang berlayar di kolam renang anak-anak. Prioritasnya cenderung pada hal-hal yang estetik dan seremonial. Saat pertama kali mendengar laporan tentang "krisis moneter mikro", reaksinya adalah membentuk sebuah komite.
+
+Maka lahirlah "Satgas Penanggulangan Krisis Moneter Receh Spesifik" (SPKMRS). Anggotanya dipilih berdasarkan kriteria yang hanya dipahami oleh Ibu Ratmi sendiri, melibatkan faktor-faktor seperti kemampuan membuat pantun spontan, memiliki koleksi taplak meja bordir terbanyak, dan kesediaan untuk memakai seragam satgas berwarna ungu lavender dengan aksen hijau limau. Rapat perdana SPKMRS berlangsung selama empat jam, menghasilkan tiga keputusan penting: (1) desain akhir seragam (diputuskan setelah perdebatan sengit mengenai jenis kancing yang paling 'berwibawa'), (2) jadwal piknik bersama anggota satgas untuk 'mempererat soliditas tim', dan (3) pembentukan sub-komite untuk mempelajari kemungkinan pembuatan maskot satgas berbentuk koin antropomorfik yang ramah anak. Masalah inflasi receh itu sendiri hanya dibahas sekilas dalam sesi "Lain-lain", tepat sebelum acara makan siang prasmanan.
+
+Sementara birokrasi berputar-putar dalam lingkaran efisiensinya sendiri, Profesor Zulkifli Zuingli, ilmuwan residen Sendangsari Minus Satu (spesialisasinya adalah persilangan antara fisika partikel dan optimasi kerenyahan tempe mendoan), muncul dengan penjelasannya sendiri. Di depan kerumunan warga yang bingung di alun-alun kota (yang sebagian besar datang karena mengira ada pembagian sembako gratis), Profesor Zuingli, dengan kacamata melorot dan rambut yang menentang gravitasi, memaparkan teorinya.
+
+"Saudara-saudara sekalian!" serunya, sambil menunjuk grafik rumit yang digambar di belakang kalender bekas bergambar pemandangan gunung. "Fenomena yang kita alami ini bukanlah sekadar inflasi biasa! Ini adalah manifestasi dari 'Paradoks Kuantum Nilai Tukar Intrinsik Partikel Elementer dalam Resonansi Harmonik dengan Medan Energi Psikis Kolektif Skala Lokal'!"
+
+Hening. Seekor lalat berdengung malas melewati telinga seorang warga.
+
+"Intinya," lanjut Profesor Zuingli, mencoba menyederhanakan, "karena kita semua terlalu sering memikirkan betapa tidak berharganya receh, alam semesta, dalam kebijaksanaannya yang tak terbatas dan sedikit sarkastik, memutuskan untuk membalikkan keadaan! Koin-koin ini menyerap energi 'diabaikan' kita dan mengubahnya menjadi nilai finansial murni! Semakin Anda meremehkan koin Rp100, semakin mahal harganya!"
+
+Teori ini, meskipun sama sekali tidak masuk akal dari sudut pandang ekonomi konvensional (atau fisika, atau akal sehat), memiliki daya tarik tersendiri bagi warga Sendangsari Minus Satu. Terdengar ilmiah, rumit, dan sedikit menakutkan – kombinasi sempurna untuk dipercaya tanpa banyak bertanya. Beberapa warga bahkan mulai mencoba 'mempercepat' proses dengan sengaja menghina tumpukan uang kertas mereka, berharap nilainya akan turun dan nilai receh semakin meroket. Hasilnya bisa ditebak: tidak ada yang berubah, kecuali beberapa lembar uang Rp50.000 yang kini memiliki harga diri yang terluka.
+
+Di sudut lain kota, sekelompok pemuda yang menamakan diri "Komplotan Anak Senja Pecinta Kopi Saset" melihat peluang. Mereka dengan cepat meluncurkan aplikasi ponsel bernama "KoinKlik". Antarmukanya membingungkan, servernya seringkali down (kemungkinan karena dayanya berasal dari hamster yang berlari di roda), tetapi KoinKlik menjadi platform de facto untuk perdagangan receh spekulatif. Koin Rp100 ditawarkan seharga Rp10.000, Rp200 seharga Rp25.000, dan Rp500 – oh, Rp500 adalah primadona – harganya bisa mencapai ratusan ribu rupiah, tergantung pada 'tingkat kilap', 'profil gambar pahlawan', dan 'keberuntungan feng shui' yang dirasakan oleh penjual. Pasar gelap receh pun merebak di gang-gang sempit, melibatkan transaksi bisik-bisik dan penyerahan koin dalam kantong kresek hitam.
+
+Sementara itu, Pak Bejo, seorang pensiunan guru SD yang hobi mengumpulkan kancing baju bekas dari seluruh penjuru negeri (koleksinya mencakup kancing dari seragam kondektur kereta api era kolonial hingga kancing jaket kulit seorang rocker lokal yang tidak terkenal), hanya bisa menggelengkan kepala melihat kegilaan itu. "Receh? Kenapa repot-repot?" gumamnya pada koleksi kancing terbarunya, sebuah kancing plastik berbentuk bunga matahari. "Kancing itu abadi. Kancing punya cerita." Tak ada yang memperhatikannya. Ia hanyalah orang tua aneh dengan hobi aneh di kota yang semakin aneh.
+
+## Bunker Darurat dan Bungkus Gorengan Pencerahan
+
+Situasi di Sendangsari Minus Satu mencapai titik nadir. Toko kelontong Mak Eroh kehabisan stok mi instan karena pelanggannya menolak membayar dengan apapun selain koin Rp200 perak bergambar burung jalak Bali (yang entah kenapa dianggap paling 'bertuah'). Bengkel Pak Udin tutup karena semua murnya hilang, dicuri oleh orang yang mengira benda logam bulat kecil apapun pasti bernilai tinggi. Bahkan kotak amal di masjid menjadi sasaran, bukan isinya yang diambil, tapi beberapa jamaah justru mencoba 'menukar' uang kertas mereka dengan recehan di dalam kotak, menyebabkan perdebatan teologis singkat tentang hukum karma dan nilai tukar pasar gelap.
+
+Agus Geprek, yang kini merasa seperti buronan kelas kakap padahal kesalahannya hanya memiliki toples berisi receh kembalian, memutuskan untuk mengambil langkah drastis. Di bawah warungnya, terdapat sumur tua yang sudah lama kering. Dengan bantuan dua keponakannya yang lebih tertarik bermain game online daripada menggali, ia mengubah sumur itu menjadi bunker darurat. Ia memindahkan stok ayam, bumbu rahasia, beberapa jeriken air minum, radio transistor tua, dan tentu saja, toples kaca berisi 'harta karun'-nya ke dalam sumur. Tak lupa, ia membawa serta koin Rp500 mengkilap kesayangannya, yang masih setia menjaga tumpukan kertas resepnya.
+
+Dari dalam bunkernya, Agus hanya bisa mendengarkan siaran radio lokal yang melaporkan perkembangan krisis dengan nada panik yang dibuat-buat, diselingi iklan obat kuat dan lagu dangdut koplo. Ibu Ratmi muncul di radio, mengumumkan 'keberhasilan' SPKMRS dalam mendesain brosur sosialisasi bahaya spekulasi receh (brosurnya sendiri belum dicetak karena tender percetakannya masih dalam tahap adu pantun antar calon penyedia jasa). Profesor Zuingli terus memperbarui teorinya, kini melibatkan pengaruh medan magnet kulkas dan fase bulan terhadap nilai intrinsik logam. Sendangsari Minus Satu berada di ambang kelumpuhan total, tersedak oleh kelimpahan logam yang ironisnya tidak bisa digunakan untuk membeli secangkir kopi pun.
+
+Pencerahan datang dari tempat yang paling tidak terduga, dan melibatkan sesuatu yang sama sekali tidak glamor: koran bekas pembungkus gorengan. Profesor Zuingli, setelah seharian penuh mencoba mengukur 'fluktuasi energi psikis' di sekitar tumpukan koin menggunakan alat yang tampak seperti pengering rambut yang dimodifikasi dengan antena TV rusak, merasa lapar. Ia membeli sebungkus tempe mendoan dari warung kecil di dekat laboratoriumnya (warung itu masih buka karena pemiliknya tuli dan tidak mengikuti berita).
+
+Sambil mengunyah mendoan yang kerenyahannya kali ini mencapai 8.7 Skala Zuingli, pandangannya jatuh pada koran bekas pembungkusnya. Itu adalah "Warta Sendangsari", koran lokal yang oplahnya mungkin hanya sedikit di atas jumlah penduduk kota, terkenal dengan tata letak yang semrawut dan berita utama yang kadang-kadang tentang kucing tetangga yang melahirkan. Di halaman iklan baris, di antara iklan sedot WC dan jasa pijat refleksi, matanya menangkap sesuatu.
+
+Sebuah iklan kecil menawarkan koleksi perangko seri "Fauna Langka Nusantara" seharga Rp1.500.000. Tidak ada yang aneh dengan itu. Tapi, karena kesalahan layout yang fatal – mungkin akibat mesin cetak tua mereka yang sering batuk-batuk atau operatornya yang mengantuk setelah begadang nonton pertandingan bulu tangkis – angka "Rp1.500.000" itu tercetak miring dan sebagian tintanya meluber. Dan tepat di sebelahnya, sebagai ilustrasi generik untuk iklan lain yang tidak jadi dimuat, ada gambar vektor sederhana bergambar tumpukan koin receh.
+
+Akibatnya? Bagi pembaca sepintas lalu (yang merupakan mayoritas pembaca "Warta Sendangsari"), iklan itu tampak seperti pengumuman bahwa tumpukan receh (Rp100, Rp200, Rp500) kini bernilai JUTAAN RUPIAH. Koran itu terbit minggu lalu. Semua orang sudah membacanya, menggunakannya untuk alas makan, pembungkus cabai, atau bahkan bahan bakar improvisasi untuk mengusir nyamuk. Bukti penyebab kekacauan massal ini telah beredar luas, tersembunyi di depan mata semua orang, diabaikan seperti saran dari mertua.
+
+Profesor Zuingli terdiam. Rahangnya berhenti mengunyah. Ia menatap koran itu, lalu menatap langit-langit, lalu kembali ke koran. Bukan fluktuasi kuantum. Bukan energi psikis. Hanya kesalahan cetak biasa yang monumental. Absurditas situasi itu menghantamnya seperti sebongkah tempe mendoan beku.
+
+## Koin Penyelamat dan Kembalinya Kenormalan (Versi Sendangsari)
+
+Menyebarkan kebenaran di Sendangsari Minus Satu ternyata lebih sulit daripada memulai rumornya. Profesor Zuingli mencoba menjelaskan temuannya, tetapi warga sudah terlalu terhanyut dalam demam receh. "Ah, Profesor cuma iri karena teorinya salah!" seru seseorang. "Ini pasti konspirasi Bank Dunia untuk menjatuhkan nilai receh kita!" tuduh yang lain.
+
+Sementara itu, di dalam bunkernya, Agus Geprek mulai kehabisan persediaan micin. Ini adalah bencana eksistensial bagi seorang penjual ayam geprek. Dengan berat hati, didorong oleh kebutuhan akan penyedap rasa, ia memutuskan untuk keluar sebentar mencari pasokan. Saat ia memanjat keluar dari sumur dengan canggung, membawa tas belanja kosong dan tampang putus asa, sesuatu yang berkilau jatuh dari sakunya. Koin Rp500 perak tahun 1997 kesayangannya.
+
+Koin itu menggelinding dengan riang di jalanan berdebu, melewati kaki-kaki warga yang masih sibuk berdebat tentang nilai tukar receh vs. batu akik, sebelum akhirnya berhenti tepat di depan kantor redaksi "Warta Sendangsari". Kebetulan (atau mungkin takdir kosmik yang humoris), Pak Jono, teknisi mesin cetak paruh waktu, sedang berada di sana, mencoba memperbaiki mesin cetak tua yang rewel itu, yang ironisnya rusak karena insiden tinta meluber minggu lalu.
+
+Agus, dengan napas terengah-engah, mengejar koinnya. Ia memungutnya tepat saat Profesor Zuingli tiba di kantor koran, membawa bukti koran bekas pembungkus mendoannya. Terjadi momen kebingungan singkat. Profesor menunjuk iklan yang salah cetak. Agus memegang koinnya yang mengkilap.
+
+"Lihat!" seru Profesor Zuingli, menunjuk gambar ilustrasi receh di koran. "Itu hanya gambar! Bukan pengumuman harga!"  
+"Tapi... tapi kelihatannya mirip..." gumam seorang warga yang kebetulan lewat dan ikut nimbrung.
+
+Dan di situlah koin Agus memainkan perannya. Agus, entah kenapa merasa perlu membela koin kesayangannya, mengangkatnya tinggi-tinggi. "Ini! Ini koin Rp500 asli! Lihat baik-baik!"
+
+Saat itulah semua orang melihatnya. Koin asli milik Agus, dengan detailnya yang jelas (meskipun sedikit aus dimakan usia, kecuali kilapnya yang misterius), sangat berbeda dengan gambar vektor kasar dan generik di koran. Perbedaan itu begitu mencolok, begitu jelas, sehingga seperti ada bohlam lampu kolektif yang menyala di atas kepala warga Sendangsari Minus Satu. Ilustrasi di koran itu bahkan tidak mirip koin asli jika dilihat dengan seksama. Kesalahpahaman massal itu mulai terurai, seperti benang kusut yang ditarik ujungnya.
+
+Koran "Warta Sendangsari", dengan sedikit bantuan tendangan persuasif dari Pak Jono pada mesin cetaknya, akhirnya berhasil mencetak edisi klarifikasi darurat (meskipun di halaman belakang masih ada iklan yang menawarkan "Jasa Pengusiran Roh Jahat dari Dompet Anda"). Perlahan tapi pasti, demam receh mulai mereda.
+
+Kota Sendangsari Minus Satu tidak jadi bubar. Kekacauan berganti menjadi rasa malu kolektif yang canggung. Orang-orang diam-diam mengeluarkan simpanan receh mereka dari bawah kasur, dari dalam celengan ayam tanah liat, dari pot bunga. Transaksi kembali normal, meskipun beberapa kasir masih sedikit gemetar saat memberikan kembalian receh.
+
+Agus Geprek kembali ke warungnya, sedikit trauma tetapi lega. Ia meletakkan kembali koin Rp500 mengkilapnya di atas tumpukan resep, kini dengan rasa hormat yang baru. Ia bahkan mulai memberikan bonus kerupuk bagi pelanggan yang membayar dengan uang pas.
+
+Ibu Ratmi Rotikawati, tentu saja, mengklaim keberhasilan SPKMRS dalam 'menstabilkan situasi moneter melalui pendekatan persuasif dan brosur informatif' (yang baru selesai dicetak seminggu setelah krisis berakhir). Ia kini sedang menggalang dana untuk pembangunan Monumen Receh Perdamaian di alun-alun kota.
+
+Profesor Zuingli kembali ke laboratoriumnya, sedikit kecewa karena teorinya salah, tetapi sudah menemukan topik penelitian baru: "Analisis Dampak Psikologis Kesalahan Cetak Iklan Baris pada Masyarakat Skala Kecil".
+
+Komplotan Anak Senja Pecinta Kopi Saset dengan cepat menghapus aplikasi KoinKlik dan pivot ke bisnis baru: menjual sertifikat digital keaslian bungkus gorengan legendaris yang membongkar krisis.
+
+Dan Pak Bejo? Ia tetap tenang di berandanya, menyortir koleksi kancingnya yang terus bertambah, sesekali tersenyum penuh arti. Mungkin ia tahu sesuatu yang tidak diketahui orang lain. Atau mungkin ia hanya senang dengan kancing barunya yang berbentuk seperti miniatur Sendangsari Minus Satu. Siapa tahu? Di kota ini, apa saja bisa terjadi. Kehidupan kembali ke tingkat absurditasnya yang biasa, seolah-olah gejolak logam mulia recehan itu hanyalah mimpi demam kolektif yang aneh.
+
+---
+
+**Illustration:** "A chaotic small town square in Indonesia. In the center, a portly man (Agus Geprek) nervously emerges from a dry well bunker, clutching a single shiny Rp 500 coin. Around him, townsfolk are in a frenzy: some hoarding piles of coins, others arguing over a newspaper ad ('Warta Sendangsari') held by an eccentric scientist (Professor Zuingli) next to a broken printing press. A stern-looking village head (Ibu Ratmi) tries to direct incompetent purple-uniformed task force members. In the background, youths frantically operate a makeshift 'CoinKlik' app booth. The overall mood is absurd panic mixed with confusion, under a slightly surreal sky. Style: Whimsical, detailed cartoon, reminiscent of chaotic 'Where's Waldo' scenes but with Indonesian elements."

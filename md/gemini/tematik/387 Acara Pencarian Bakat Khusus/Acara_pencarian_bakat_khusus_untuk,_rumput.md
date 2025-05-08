@@ -1,0 +1,89 @@
+# Panggung Klorofil yang Bergetar
+
+Studio 7B stasiun televisi lokal KRTV (Komunitas Rumput Televisi – nama yang dipilih setelah rapat dewan direksi yang panjang dan penuh perdebatan sengit tentang apakah akronimnya harus menyertakan huruf ‘U’ untuk ‘Unggul’) berdengung dengan antisipasi yang terasa agak… lembap. Bukan karena AC sentralnya bermasalah (meskipun itu juga benar, unit pendingin tersebut mengeluarkan suara mirip paus beluga yang sedang mencoba belajar memainkan trombon), melainkan karena malam ini adalah malam puncak acara realitas paling ditunggu-tunggu tahun ini: "Hijau Berdendang". Sebuah kontes pencarian bakat yang, dalam sebuah lompatan logika korporat yang membingungkan bahkan bagi para eksekutif yang merancangnya, didedikasikan khusus untuk menemukan… rumput paling berbakat di negeri ini.
+
+## Aura Studio yang Meragukan
+
+Panggungnya sendiri adalah sebuah mahakarya kekacauan estetika. Lantai ditutupi karpet hijau sintetis yang terlalu terang, begitu menyilaukan sehingga beberapa kru kamera harus memakai kacamata hitam las. Di latar belakang, sebuah layar LED raksasa menampilkan animasi berulang berupa sehelai rumput bergoyang lembut, sesekali berkedip menampilkan logo sponsor utama: "Pupuk Cair Cap Kaki Seribu Tertawa – Karena Rumput Anda Juga Berhak Tergelak!". Di sudut kanan panggung, agak tersembunyi di balik pot pakis plastik yang tampak lesu, berdiri sebuah penyiram otomatis antik berlapis perunggu. Benda itu tampak megah sekaligus menyedihkan, seperti bangsawan tua yang terpaksa menjual perhiasan keluarga untuk membeli obat batuk. Konon, benda itu adalah properti sisa dari syuting opera sabun kolosal berjudul "Intrik di Taman Versailles KW Super" yang produksinya dihentikan mendadak karena sang pemeran utama pria bersikeras bahwa karakternya, Louis XIV, seharusnya berkomunikasi hanya melalui pantomim dan suara klakson sepeda. Penyiram itu terkenal sering macet, kadang menyemburkan air dengan tekanan tak terduga, kadang hanya mendesis pasrah.
+
+Pembawa acara, Guntur Geger, sedang merapikan kerah kemeja sequin hijaunya yang menyilaukan di depan cermin retak di belakang panggung. Guntur adalah tipe pria yang antusiasmenya melebihi kapasitas paru-parunya, dan narsismenya hanya bisa ditandingi oleh koleksi swafoto dirinya bersama tanaman hias di kantor. "Malam ini! Malam penentuan!" serunya pada bayangannya sendiri, matanya berbinar. "Kita akan menemukan… bilah hijau paling fenomenal sejagat raya KRTV! Atau setidaknya di kecamatan ini!" Ia berlatih senyum khasnya – campuran antara keramahan penjual mobil bekas dan ekspresi kaget permanen.
+
+Sementara itu, di meja juri yang berbentuk seperti daun semanggi raksasa (sebuah keputusan desain yang membuat para juri harus duduk dengan posisi agak canggung dan seringkali saling menyikut tanpa sengaja), tiga individu paling tidak cocok untuk menilai bakat botani sedang bersiap.
+
+Barnabas Blunderfuss, yang memperkenalkan dirinya sebagai "ahli botanik independen dan kurator sendok teh bergambar wakil walikota periode 1978-1982", sedang menggosok-gosok sendok bergambar wajah seorang pria berkumis tebal dengan kain mikrofiber. "Hmm, perhatikan patina pada cekungan sendok ini," gumamnya pada siapa saja yang (tidak) mau mendengar. "Menunjukkan tingkat keasaman teh yang konsisten, kemungkinan besar Earl Grey yang diseduh terlalu lama. Sama sekali tidak ada hubungannya dengan struktur rhizoma Poa pratensis, tentu saja, tapi tetap menarik." Keahliannya di bidang perumputan sama meragukannya dengan klaimnya bahwa ia pernah melihat seekor bajing mengendarai sepeda roda satu.
+
+Di sebelahnya, Roro Rempong, mantan bintang sinetron laga-romantis "Cinta Bersemi di Atas Traktor Terguling", sedang memejamkan mata dan menempelkan telinganya ke permukaan meja. Rambutnya disasak tinggi menyerupai sarang burung manyar yang baru saja terkena angin puting beliung. "Ssst! Aku merasakan getarannya," bisiknya dramatis. "Rumput-rumput ini… mereka gugup! Ada energi kompetitif yang kuat di udara. Dan… oh! Salah satu dari mereka baru saja mengeluh tentang kualitas pencahayaan panggung. Katanya terlalu kuning, membuat klorofilnya terlihat pucat." Roro meyakini ia memiliki kemampuan unik untuk menerjemahkan "bisikan frekuensi rendah" dari dunia tumbuhan, sebuah keyakinan yang seringkali membuatnya memesan pupuk kompos berdasarkan "permintaan langsung" dari pot anggrek di jendelanya.
+
+Dan terakhir, Profesor Quentin Quibble, dari Departemen Studi Vegetasi Komparatif Universitas Terapan Entah Dimana (UTED), sedang sibuk menyusun tumpukan grafik dan diagram lingkaran di depannya. Kacamata tebalnya melorot di ujung hidung. "Berdasarkan analisis regresi multivariat saya terhadap data awal," jelasnya dengan suara monoton yang bisa membuat kopi paling kuat sekalipun mengantuk, "kandidat nomor empat memiliki 'Indeks Ketahanan Aerodinamis Terhadap Sapuan Kaki Ceroboh' (IKATSKC) tertinggi, yakni 7.8 skala Quibble. Namun, korelasi antara IKATSKC dengan potensi 'star quality' masih memerlukan studi longitudinal lebih lanjut, idealnya mencakup setidaknya tiga musim tanam dan variasi curah hujan yang signifikan."
+
+Kombinasi ketiga juri ini menjanjikan malam penjurian yang… informatif secara eksentrik, jika tidak bisa dibilang benar-benar relevan.
+
+## Parade Peserta Hijau
+
+Guntur Geger melangkah ke tengah panggung dengan hentakan yang nyaris membuat salah satu lampu sorot bergoyang panik. "Selamat malaaam, para pecinta flora dan fauna studio! Selamat datang di malam final 'Hijau Berdendang'!" Suaranya menggema, sedikit terdistorsi oleh sistem suara yang sepertinya disetel untuk konser rock stadion, bukan kontes rumput.
+
+"Malam ini," lanjut Guntur, senyumnya merekah lebar, "kita akan menyaksikan pertunjukan spektakuler dari finalis-finalis kita! Spesimen-spesimen terbaik dari kerajaan Plantae, divisi Magnoliophyta, kelas Liliopsida, ordo Poales, famili Poaceae! Atau dalam bahasa awam… rumput!"
+
+Penonton di studio, yang sebagian besar terdiri dari staf KRTV yang diwajibkan hadir, kerabat jauh para kontestan (jika rumput bisa punya kerabat jauh), dan beberapa orang yang salah mengira ini adalah audisi acara masak, bertepuk tangan dengan sopan namun agak bingung.
+
+Kontestan pertama adalah Rumput #1, "Zoy Zoysia", sepetak rumput Zoysia Japonica yang ditanam dalam pot keramik mewah. Rumput ini tampak sangat rapi, hijau pekat, dan dipotong dengan presisi geometris yang nyaris mustahil. "Zoy Zoysia berasal dari halaman belakang kediaman Duta Besar Republik Pisang Goreng!" seru Guntur. "Bakatnya? Kemampuan mempertahankan warna hijau zamrud bahkan di bawah tekanan psikologis tatapan juri!"
+
+Zoy Zoysia hanya… berdiri di sana. Hijau. Rapi. Profesor Quibble segera mencatat sudut kemiringan setiap helai daunnya. Roro Rempong mengklaim mendengar Zoy Zoysia membisikkan resep rahasia pupuk organiknya (yang melibatkan kulit telur dan air cucian beras). Barnabas Blunderfuss justru lebih tertarik pada pola retakan di pot keramiknya, yang menurutnya mirip peta jalan kota kelahirannya jika dilihat dari sudut tertentu setelah minum tiga cangkir kopi.
+
+Kontestan berikutnya lebih beragam. Ada Rumput #13, "Si Goyang Lentur", sekelompok rumput gandum liar yang bisa bergoyang sangat luwes saat AC studio dinyalakan pada setelan tertinggi. Ada Rumput #27, "Raja Embun", rumput jenis Paspalum yang entah bagaimana berhasil menahan butiran embun (hasil semprotan air kru panggung) lebih lama dari kontestan lain. Bakatnya ini didemonstrasikan dengan Guntur menyemprotnya dengan botol spray sambil berteriak, "Lihat! Tahan lama! Seperti cinta sejati… atau cat tembok berkualitas!"
+
+Kemudian, tibalah giliran Rumput #42, "Primadona Plastik". Dari kejauhan, ia tampak sempurna. Hijaunya seragam, tingginya ideal, tidak ada satu helai pun yang layu atau menguning. "Dan inilah dia!" Guntur mengumumkan dengan nada penuh kekaguman. "Sebuah contoh kesempurnaan botani! Begitu hijau, begitu rapi, begitu… konsisten!"
+
+Para juri terkesima. Profesor Quibble memuji "keseragaman morfologis absolut"-nya. Roro Rempong mengaku tidak bisa 'mendengar' apa-apa darinya, yang ia tafsirkan sebagai "ketenangan batin yang luar biasa". Barnabas Blunderfuss sedikit curiga, "Aneh," gumamnya, "teksturnya mengingatkanku pada taplak meja plastik di warung makan langgananku." Namun, keraguannya tenggelam dalam decak kagum umum. Primadona Plastik tampak seperti calon kuat juara.
+
+Namun, suasana sedikit berubah ketika Rumput #7, "Si Pemberontak", dibawa ke atas panggung. Ia adalah segumpal rumput liar yang jelas-jelas dicabut paksa dari pinggir jalan tol – beberapa helainya bahkan masih menempelkan bekas aspal. Tumbuhnya tidak beraturan, beberapa helai mencuat ke arah yang aneh, dan warnanya hijau kusam dengan semburat kecoklatan di ujungnya. Ia diletakkan dalam pot plastik bekas cat tembok.
+
+"Dan… eh… finalis terakhir kita," Guntur tampak sedikit kehilangan antusiasme. "Rumput nomor tujuh… Si Pemberontak. Ditemukan… yah, di suatu tempat. Bakatnya?" Guntur membaca catatannya dengan dahi berkerut. "Menurut formulir pendaftarannya, bakatnya adalah 'menentang ekspektasi' dan 'mengeluarkan aroma misterius saat stres'."
+
+Si Pemberontak hanya diam, tampak… memberontak. Profesor Quibble mencibir pada "kurangnya data kuantitatif" tentang bakatnya. Barnabas Blunderfuss tiba-tiba tertarik, "Tunggu sebentar," katanya sambil mendekat. "Pola tumbuhnya ini… spiral Fibonacci terbalik? Dan apakah saya mencium… aroma samar roti bakar yang sedikit gosong?" Roro Rempong membelalakkan matanya. "Getaran ini! Kuat sekali! Dia… dia memprotes standarisasi keindahan dalam industri perumputan! Dia bilang… 'Hijau bukan segalanya! Tekstur adalah kunci!'"
+
+Si Pemberontak menjadi anomali yang membingungkan di tengah parade kehijauan yang (kebanyakan) rapi. Ada sesuatu yang aneh tentang kehadirannya, sesuatu yang tidak bisa dijelaskan oleh rumus Profesor Quibble atau intuisi Roro Rempong sekalipun. Dan entah mengapa, logo "Pupuk Cair Cap Kaki Seribu Tertawa" di layar LED di belakangnya tampak berkedip sedikit lebih cepat setiap kali kamera menyorot Rumput #7.
+
+## Intervensi Tak Terduga
+
+Penjurian berlangsung alot dan penuh perdebatan absurd. Profesor Quibble mengeluarkan kalkulator ilmiahnya untuk menghitung "Rasio Penyerapan Cahaya Optimal per Helai Daun". Roro Rempong bersikeras bahwa Rumput #13 baru saja menyanyikan aria sedih tentang kehilangan teman cacing tanahnya. Barnabas Blunderfuss menemukan kemiripan antara pola akar Zoy Zoysia dengan motif di salah satu sendok teh langka miliknya (bergambar skandal korupsi pengadaan mesin fotokopi tahun 1981).
+
+Sementara itu, narator cerita ini – yang kebetulan adalah seekor lalat rumah yang sedang beristirahat di salah satu lampu sorot dan sedikit pusing karena panas dan dengungan listrik – mengamati semua ini dengan perspektif unik. Dari ketinggian, pola rumput di panggung tampak seperti konstelasi aneh di galaksi hijau. Gerak-gerik manusia di bawah tampak lambat dan tidak logis. Mengapa mereka begitu peduli pada tanaman-tanaman diam ini? Mengapa pria berkemeja berkelip itu terus berteriak? Dan mengapa penyiram perunggu di sudut itu tampak bergetar halus, seolah menahan bersin mekanis? Lalat itu mengangkat kaki depannya, membersihkan antena, dan memutuskan bahwa urusan manusia (dan rumput) terlalu rumit untuk dipikirkan. Lebih baik fokus mencari sisa donat yang mungkin jatuh di area katering.
+
+Saat para juri sedang berdebat sengit tentang apakah "kemampuan menahan injakan sepatu hak tinggi tanpa patah" adalah bakat yang valid (usulan Roro Rempong), terjadi sesuatu yang tidak terduga. Sebuah catatan kecil terlipat jatuh dari langit-langit studio, mendarat tepat di depan Profesor Quibble. Catatan itu ditulis dengan tulisan tangan rapi namun tergesa-gesa: "Fokus pada #7. Potensi pasar emosional tinggi. Abaikan plastik. Perintah KST."
+
+Profesor Quibble membaca catatan itu, mengerutkan dahi, melihat ke atas (tidak ada apa-apa kecuali instalasi lampu dan seekor lalat), lalu dengan cepat memasukkan catatan itu ke sakunya, seolah tidak terjadi apa-apa. Namun, sikapnya sedikit berubah. Ia mulai mencari-cari argumen ilmiah (yang dibuat-buat) untuk mendukung keunikan Rumput #7. "Meskipun secara estetika konvensional kurang menarik," katanya tiba-tiba, "struktur seluler Rumput #7 menunjukkan tingkat 'ketidakpastian kuantum' yang menarik, berpotensi menghasilkan pola pertumbuhan adaptif yang revolusioner!"
+
+Barnabas dan Roro saling pandang, bingung dengan perubahan mendadak itu. Di sudut panggung, penyiram perunggu antik itu kembali bergetar, kali ini lebih keras, mengeluarkan suara mendesis pelan.
+
+## Klimaks Berwarna Ungu
+
+Akhirnya, tiba saatnya pengumuman pemenang. Guntur Geger berdiri di tengah panggung, memegang sebuah amplop emas (yang sebenarnya hanya kertas karton disemprot cat emas murahan). Ketegangan terasa… lengket, seperti lantai studio setelah tumpahan minuman soda.
+
+"Dan pemenang 'Hijau Berdendang' tahun ini adalah…" Guntur membuka amplop dengan dramatis. Matanya membelalak sedikit saat membaca hasilnya. "Dengan pertimbangan mendalam atas… eh… 'potensi disruptif di pasar lanskap urban'… dan 'resonansi frekuensi rendah yang menyentuh jiwa'… serta 'indeks ketidakpastian kuantum yang menjanjikan'… pemenangnya adalah… RUMPUT NOMOR TUJUH, SI PEMBERONTAK!"
+
+Penonton terdiam sesaat, terkejut. Rumput liar dari pinggir jalan tol? Mengalahkan Zoy Zoysia yang aristokrat dan Primadona Plastik yang sempurna?
+
+Saat Guntur mengangkat potongan Rumput #7 (dalam pot plastiknya yang lusuh) sebagai simbol kemenangan, terjadilah kekacauan. Dengan suara KLANG! yang keras, diikuti desisan mirip naga marah, penyiram otomatis perunggu antik di sudut panggung tiba-tiba hidup! Tapi bukan air yang disemprotkannya.
+
+Pancaran cairan kental berwarna **UNGU TERANG** menyembur deras ke seluruh panggung, mengenai para juri, Guntur, dan tentu saja, para kontestan rumput.
+
+Barnabas Blunderfuss menjerit kaget saat jas tweed favoritnya berubah warna menjadi ungu lavender. Roro Rempong terpekik, "Energi ungu! Warna cakra mahkota! Rumput-rumput ini mencapai pencerahan spiritual!" Profesor Quibble mencoba melindungi grafiknya, tetapi terlambat sudah, semuanya basah kuyup oleh cairan ungu lengket.
+
+Efek pada rumput-rumput itu sangat berbeda. Zoy Zoysia tampak kaget dan sedikit layu di bawah lapisan ungu. Rumput #13 bergoyang panik. Raja Embun kehilangan semua embunnya seketika. Tapi Rumput #42, Primadona Plastik, mulai menunjukkan reaksi aneh. Di bawah siraman ungu, permukaannya yang sempurna mulai sedikit meleleh, memperlihatkan lapisan dasar plastik berwarna krem yang tidak menarik. "Astaga!" seru Barnabas, lupa sejenak pada jasnya. "Itu… itu bukan rumput sungguhan!"
+
+Namun, reaksi paling aneh datang dari sang pemenang, Rumput #7. Alih-alih layu atau rusak, Si Pemberontak tampak menyerap cairan ungu itu. Helai-helainya yang tadinya kusam kini berkilauan dengan warna ungu metalik. Dan yang lebih aneh lagi, ia mulai tumbuh dengan kecepatan yang tidak wajar, helai-helainya meliuk dan membentuk pola yang rumit. Dalam beberapa detik, di tengah pot plastiknya, Rumput #7 telah membentuk… logo "Pupuk Cair Cap Kaki Seribu Tertawa" yang tersenyum sinis.
+
+Guntur Geger, meskipun basah kuyup dan berwarna ungu dari ujung rambut sampai ujung sepatu sequin-nya, justru bertepuk tangan. "Luar biasa! Efek visual yang tak terduga! Sungguh klimaks yang dramatis! Ini akan viral!"
+
+## Epilog yang Meragukan
+
+Acara berakhir dalam kekacauan ungu. Pemenangnya secara teknis adalah Rumput #7, meskipun kemenangannya kini terasa sangat mencurigakan. Primadona Plastik didiskualifikasi secara anumerta (atau setidaknya, secara post-leleh). Profesor Quibble kemudian terlihat di belakang panggung, berbicara di telepon dengan suara pelan, menyebut-nyebut tentang "uji coba lapangan yang sukses" dan "parameter peluncuran produk baru". Roro Rempong masih bermeditasi di kursinya, yakin bahwa ia baru saja menyaksikan kebangkitan spiritual massal di kalangan famili Poaceae. Barnabas Blunderfuss menemukan bahwa noda ungu di jasnya ternyata bisa dibersihkan dengan campuran cuka dan air perasan lobak, sebuah penemuan yang jauh lebih menarik baginya daripada seluruh acara itu sendiri.
+
+Tidak ada yang pernah secara resmi mengakui siapa atau apa yang menyebabkan penyiram otomatis itu menyala dan menyemprotkan pewarna ungu. Namun, beberapa minggu kemudian, iklan "Pupuk Cair Cap Kaki Seribu Tertawa – Varian Ungu Euforia: Untuk Rumput yang Berani Berekspresi!" mulai muncul di seluruh KRTV, menampilkan gambar Rumput #7 yang berkilauan ungu dengan bangga. Dalang di balik layar, sang 'KST' (Kaki Seribu Tertawa?), tetap tak terlihat, mengendalikan nasib rumput (dan selera estetika pemirsa) dari balik tirai korporat yang nyaman.
+
+Dan lalat rumah yang tadi bertengger di lampu sorot? Ia berhasil menemukan remah donat cokelat di dekat tempat sampah katering. Baginya, itulah akhir yang paling memuaskan dari malam yang sangat aneh di Studio 7B. Kebenaran tentang siapa yang benar-benar menarik tali di balik "Hijau Berdendang" tetap sama kaburnya dengan logika di balik mengadakan kontes bakat untuk rumput sejak awal.
+
+---
+
+**Illustration:** "An absurdly chaotic TV talent show stage for plants. Three eccentric judges (an old man obsessed with antique spoons, a former soap opera diva with huge hair, a nerdy professor with charts) are splashed bright purple by a malfunctioning antique bronze sprinkler. The host, wearing a gaudy sequin suit, is also purple but applauds maniacally. On stage, a patch of perfect plastic grass is melting slightly under the purple spray, while the winning contestant, a scruffy weed in a paint bucket, is glowing metallic purple and has rapidly grown into the shape of a laughing centipede logo. The overall mood is vibrant, messy, and comically bizarre. Style: Douglas Adams book cover illustration."

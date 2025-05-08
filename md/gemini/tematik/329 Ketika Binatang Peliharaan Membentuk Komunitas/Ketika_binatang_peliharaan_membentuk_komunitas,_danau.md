@@ -1,0 +1,111 @@
+# Musyawarah Fauna Domestik Tepi Perairan
+
+## Bab Satu: Tentang Danau, Kegalauan Pensiunan, dan Seekor Kucing yang Terlalu Rapi
+
+Danau itu sendiri sebenarnya tidak terlalu istimewa. Orang-orang menyebutnya Danau Lembayung Senja, nama yang terdengar puitis namun sama sekali tidak akurat, mengingat posisinya yang terjepit di antara kompleks apartemen "Griyaloka Sejahtera Sentosa Asri Permai" (yang kenyataannya tidak sejahtera, jauh dari sentosa, apalagi permai) dan sebuah pabrik pengolahan limbah tapioka yang kadang mengeluarkan aroma mirip kaus kaki atlet yang terlupakan di tas selama tiga minggu. Satu-satunya momen lembayung senja yang benar-benar bisa dinikmati di sana adalah jika Anda kebetulan membawa kacamata berwarna lembayung dan memakainya saat senja, yang mana, sejujurnya, lebih merepotkan daripada menikmati pemandangan asli yang didominasi warna abu-abu beton dan hijau keruh air danau.
+
+Pak Broto, seorang pensiunan auditor pajak yang menghabiskan masa tuanya dengan mengamati burung (sebuah hobi yang dipilihnya karena dianggap paling tidak menimbulkan potensi audit di kemudian hari), adalah salah satu dari sedikit manusia yang rutin mengunjungi danau tersebut. Belakangan ini, rutinitas Pak Broto mulai terasa... mengganggu. Bukan karena burung-burungnya berkurang, oh tidak, burung-burung gereja dan merpati tetap setia hadir, melakukan hal-hal keburungan mereka yang biasa: menciap, mematuk remah roti basi, dan secara umum terlihat bosan. Yang mengganggu Pak Broto adalah fauna non-unggas di sekitar danau. Tepatnya, binatang peliharaan yang entah bagaimana menjadikan tepi Danau Lembayung Senja sebagai titik kumpul favorit mereka.
+
+Awalnya, Pak Broto menganggapnya sebagai fenomena urban biasa. Kucing liar mencari sisa makanan, anjing-anjing diajak jalan-jalan sore oleh pemiliknya yang lebih tertarik pada layar ponsel daripada tali kekang. Tapi kemudian, pola-pola aneh mulai muncul. Kucing-kucing itu, misalnya. Mereka tidak lagi sekadar berkeliaran acak. Setiap Selasa dan Jumat sore, tepat pukul 16:17 (Pak Broto sangat presisi soal waktu, warisan profesi lamanya), sekumpulan kucing akan berkumpul di bawah pohon beringin tua yang akarnya mencuat seperti urat nadi bumi yang kelebihan kolesterol. Mereka duduk membentuk setengah lingkaran yang rapi, menghadap seekor kucing Persia gembrot berwarna oranye pucat yang duduk di atas sebuah batu pipih, seolah sedang memimpin rapat dewan direksi.
+
+"Ah, mungkin musim kawin," gumam Pak Broto pada teropongnya, mencoba mencari penjelasan rasional. Tapi tidak ada tanda-tanda romansa kucing di sana. Tidak ada jeritan malam yang memilukan, tidak ada pengejaran dramatis. Hanya... duduk. Menatap si kucing oranye dengan intensitas yang biasanya hanya ditemukan pada para kolektor prangko langka yang menemukan edisi cacat cetak.
+
+Kucing oranye itu sendiri, yang belakangan Pak Broto identifikasi (setelah bertanya pada seorang anak kecil yang sedang melempar batu ke air) sebagai Puspita Ambarsari Notonegoro III – atau "Pus" bagi yang tidak punya waktu – tampak berwibawa secara absurd. Bulunya mengembang sempurna, kumisnya terawat rapi, dan tatapannya tajam menusuk. Kadang, Pus akan menggerakkan satu kakinya dengan gerakan pendek dan tegas, seolah sedang menandatangani mosi tidak percaya atau menyetujui anggaran pembangunan jembatan mini dari ranting pohon.
+
+Dan bukan hanya kucing. Anjing-anjing pun mulai bertingkah aneh. Sekelompok anjing berbagai ras – dari Chihuahua yang gemetaran konstan hingga Golden Retriever yang tampak terlalu bahagia untuk situasi apa pun – mulai melakukan patroli teratur di sepanjang tepi danau. Rute mereka aneh, seringkali melibatkan penghentian mendadak untuk mengendus sebuah pot bunga retak selama tepat tiga puluh detik, atau menggonggong serempak ke arah bebek-bebek plastik yang terapung di tengah danau. Pemimpin 'patroli' ini tampaknya adalah seekor Beagle bernama Kopral Wuff (nama yang lagi-lagi didapat Pak Broto dari sumber tidak resmi, yaitu kalung anjingnya), yang berjalan dengan langkah tegap dan sesekali menyalak dengan nada yang menurut Pak Broto terdengar seperti perintah "Bubaaar... grak!".
+
+Di sudut lain, dekat rumpun alang-alang yang tumbuh subur berkat pupuk alami dari pabrik tapioka, aktivitas yang lebih kecil namun tak kalah membingungkan terjadi. Sekawanan hamster dan marmut – jelas-jelas hewan peliharaan yang kabur atau dilepasliarkan oleh pemilik yang bosan – tampak sibuk menggali. Bukan sekadar menggali lubang acak, tapi serangkaian terowongan yang saling terhubung, lengkap dengan pintu masuk berkamuflase daun kering dan, Pak Broto bersumpah pernah melihatnya sekilas, semacam sistem ventilasi mini yang dibuat dari sedotan bekas.
+
+Pak Broto menghela napas panjang, menyeka lensa teropongnya untuk kesekian kali. Mungkin udara pabrik tapioka mulai mempengaruhi otaknya. Atau mungkin, hanya mungkin, komunitas binatang peliharaan di Danau Lembayung Senja sedang merencanakan sesuatu. Sesuatu yang melibatkan rapat kucing, patroli anjing, dan terowongan hamster. Sesuatu yang jelas-jelas di luar nalar dan, sejujurnya, sedikit membuat bulu kuduknya berdiri. Di dekat kakinya, tergeletak sebuah benda yang sudah ada di sana selama berminggu-minggu, terabaikan oleh semua orang termasuk petugas kebersihan taman: sebuah pemancar radio mainan berwarna merah menyala, dengan antena patah dan baterai yang mungkin sudah lama bocor. Pak Broto menendangnya sedikit tanpa sadar, fokusnya kembali pada Pus si kucing oranye yang baru saja mengangkat ekornya tinggi-tinggi, sebuah gestur yang entah kenapa terasa sangat signifikan.
+
+## Bab Dua: Birokrasi Bulu dan Filsafat Menggonggong
+
+Keganjilan di Danau Lembayung Senja tidak mereda, malah semakin terstruktur. Pak Broto, yang awalnya hanya pengamat pasif, kini menjadi investigator amatir yang didorong oleh rasa penasaran dan sedikit paranoia. Ia mulai mencatat observasinya dalam sebuah buku catatan kecil bersampul kulit imitasi murahan, yang dulunya berisi catatan tentang potensi penggelapan pajak perusahaan kerupuk udang.
+
+"Hari ke-12 Observasi Hewani," tulis Pak Broto dengan tulisan tangan miring yang rapi. "Pukul 16:17, Rapat Kucing Komite Tetap Urusan Distribusi Ikan Teri Kering (KKTUDITK) dimulai. Pus (Ketua) memimpin. Agenda: Peninjauan kembali kuota jatah tulang ikan untuk sub-sektor kucing belang tiga. Terjadi perdebatan sengit antara perwakilan Blok Utara (seekor kucing hitam legam dengan bekas luka di telinga, kemungkinan bernama 'Garong') dan Blok Selatan (seekor Anggora putih bersih yang tampak arogan, dijuluki 'Putri Salju')."
+
+Tentu saja, Pak Broto tidak benar-benar mengerti apa yang mereka 'diskusikan'. Interpretasinya murni berdasarkan bahasa tubuh kucing yang diterjemahkan melalui lensa pemahaman birokrasi yang sudah mendarah daging dalam dirinya. Desisan Garong diartikannya sebagai interupsi keras, sementara kibasan ekor anggun Putri Salju dianggapnya sebagai argumen tandingan yang disampaikan dengan gaya pasif-agresif. Pus, sang ketua, hanya sesekali mengeong pelan dan panjang, yang ditafsirkan Pak Broto sebagai "Harap tenang, mari kita kembali ke pokok permasalahan sesuai tata tertib."
+
+Sementara itu, patroli anjing pimpinan Kopral Wuff semakin canggih. Mereka kini memiliki 'pos pemeriksaan' di tiga titik strategis: dekat tempat sampah utama (untuk memantau potensi sumber makanan ilegal), di bawah jembatan penyeberangan kecil (mengawasi lalu lintas amfibi, terutama katak), dan di depan patung pahlawan tak dikenal yang tangannya putus sebelah (yang fungsinya masih menjadi misteri bagi Pak Broto).
+
+Pak Broto bahkan pernah menyaksikan sebuah 'sesi latihan'. Kopral Wuff berdiri di atas gundukan tanah, menyalak dengan berbagai intonasi, sementara anjing-anjing lain merespons dengan gerakan-gerakan spesifik: berguling jika gonggongan bernada tinggi, duduk jika bernada rendah, dan berlari memutar jika gonggongannya terdengar seperti tersedak tulang. Ini bukan sekadar main-main, Pak Broto yakin. Ini adalah... manuver taktis. Tapi untuk apa? Melawan invasi tupai? Mencegah penyelundupan biji bunga matahari?
+
+Suatu sore, Pak Broto memberanikan diri mendekati salah satu 'anggota patroli', seekor anjing kampung kurus berbulu coklat kusam yang tampak lebih tertarik merenung daripada berpatroli. Anjing itu duduk di tepi danau, menatap riak air dengan ekspresi yang, menurut Pak Broto, sangat filosofis.
+
+"Permisi," sapa Pak Broto ragu-ragu. Anjing itu menoleh pelan, satu telinganya terangkat. "Sedang apa kau di sini?"
+
+Anjing itu tidak menjawab, tentu saja. Ia hanya memiringkan kepalanya, lalu menguap lebar, memperlihatkan gigi-geligi yang agak kuning.
+
+"Kalian... kalian ini sedang apa sebenarnya?" tanya Pak Broto lagi, merasa konyol berbicara pada seekor anjing. "Rapat kucing, patroli anjing, terowongan hamster... ini semua... apa maksudnya?"
+
+Anjing itu menggaruk-garuk belakang telinganya dengan kaki belakang, lalu menjilat hidungnya sendiri. Setelah jeda yang terasa cukup lama untuk Pak Broto mempertanyakan seluruh pilihan hidupnya, anjing itu mengeluarkan suara lirih, "Guk."
+
+"Guk?" ulang Pak Broto. "Hanya itu? Setelah semua ini? Apa arti 'guk' dalam konteks patroli terorganisir dan potensi kudeta antar faksi kucing?"
+
+Anjing itu bangkit, meregangkan tubuhnya, lalu berjalan gontai menuju tempat sampah terdekat, meninggalkan Pak Broto dengan lebih banyak pertanyaan daripada jawaban. Mungkin anjing itu memang filsuf. Mungkin 'guk' adalah jawaban atas segalanya, sebuah ungkapan singkat tentang absurditas keberadaan dan ketidakpastian masa depan di tepi danau yang tercemar limbah tapioka. Atau mungkin anjing itu hanya ingin mencari sisa tulang ayam. Pak Broto tidak yakin mana yang lebih mengganggu.
+
+Di antara semua kebingungan ini, pemancar radio mainan merah itu tetap tergeletak di tempatnya, semakin tertutup debu dan daun kering. Kadang, seekor semut melintasinya. Kadang, angin meniup daun kering hingga menyentuh antenanya yang patah. Tidak ada yang menganggapnya penting. Termasuk Pak Broto, yang terlalu sibuk mencoba memecahkan kode gonggongan Kopral Wuff dan menerjemahkan bahasa tubuh birokratis Puspita Ambarsari Notonegoro III.
+
+## Bab Tiga: Proyek Ambisius dan Krisis Pelampung Bebek
+
+Komunitas Hewan Tepi Danau (KHTD), demikian Pak Broto mulai menyebut mereka dalam catatannya (karena KKTUDITK dan sejenisnya mulai terlalu panjang untuk ditulis berulang kali), kini memasuki fase baru: pembangunan. Proyek pertama mereka adalah dermaga mini. Dibangun dengan susah payah dari ranting-ranting yang dikumpulkan oleh regu anjing pengumpul (sub-divisi baru di bawah komando Kopral Wuff) dan dirakit oleh tim kucing arsitek (yang diawasi langsung oleh Pus dengan tatapan kritis), dermaga itu menjorok sekitar tiga puluh sentimeter ke dalam air danau yang keruh. Fungsinya? Tidak jelas. Pak Broto menduga itu mungkin untuk memudahkan akses ke sumber air minum, atau mungkin sebagai landasan peluncuran untuk ekspedisi penangkapan ikan teri skala kecil.
+
+Proyek kedua lebih ambisius: sebuah menara observasi. Menggunakan tumpukan batu bata bekas yang entah dari mana datangnya (Pak Broto curiga ada keterlibatan tim penggali hamster/marmut), mereka mulai menyusun struktur yang goyah namun penuh tekad di titik tertinggi tepi danau. Seekor burung beo cerewet berwarna hijau pupus, yang baru-baru ini bergabung dengan KHTD dan menunjuk dirinya sendiri sebagai 'Menteri Komunikasi dan Informasi', sering terlihat bertengger di puncak 'menara' yang belum jadi itu, memekikkan frasa-frasa acak seperti "Polly mau kerupuk!", "Awas ada razia!", dan "Reformasi birokrasi sekarang!" yang sepertinya dipelajarinya dari pemilik sebelumnya. Pak Broto menamai beo itu 'Si Corong', karena fungsinya tampak lebih mirip pengeras suara rusak daripada penyampai informasi.
+
+Namun, di tengah euforia pembangunan ini, krisis melanda. Sumbernya adalah sebuah objek kuning cerah yang mengapung dengan tenang di tengah danau: sebuah pelampung bebek karet raksasa yang ditinggalkan oleh pengunjung piknik akhir pekan sebelumnya. Bagi manusia, itu hanyalah sampah visual. Bagi KHTD, itu adalah... sesuatu yang lain.
+
+Rapat darurat segera digelar di bawah pohon beringin. Kali ini, tidak hanya kucing, tapi juga perwakilan anjing (dipimpin Kopral Wuff), delegasi hamster/marmut (diwakili oleh seekor hamster gemuk bernama Cokro yang selalu membawa biji bunga matahari di pipinya), dan bahkan Si Corong si beo ikut hadir, bertengger di dahan terendah sambil sesekali nyeletuk, "Inflasi naik lagi!".
+
+Pak Broto, bersembunyi di balik semak-semak dengan teropongnya, mencoba memahami urgensi situasi. Pus tampak gelisah, ekornya bergerak-gerak cepat. Kopral Wuff mondar-mandir dengan cemas. Cokro si hamster tampak mengunyah biji bunga mataharinya dengan kecepatan dua kali lipat. Apa masalahnya dengan bebek karet itu? Apakah dianggap sebagai ancaman teritorial? Mata-mata dari komunitas bebek liar di danau seberang? Atau mungkin... dewa baru?
+
+Perdebatan (atau apa pun yang mereka lakukan) berlangsung lama. Ada banyak desisan, gonggongan, decitan, dan pekikan "Reformasi!". Akhirnya, sebuah keputusan tampaknya tercapai. Seekor anjing Labrador hitam yang besar dan kuat, bernama Brutus menurut kalungnya, ditugaskan untuk 'menetralisir' ancaman bebek karet tersebut.
+
+Dengan disaksikan oleh seluruh anggota KHTD yang berkumpul di tepi danau (bahkan para penggali menghentikan aktivitas terowongan mereka sejenak), Brutus menceburkan diri ke air danau yang keruh. Ia berenang dengan gaya anjing yang efisien menuju si bebek karet raksasa. Pak Broto menahan napas. Apa yang akan dilakukan Brutus? Menggigitnya hingga kempis? Mendorongnya ke tepi? Mengajaknya bernegosiasi?
+
+Brutus mencapai si bebek. Ia mengitarinya beberapa kali, mengendus-endus plastik kuning cerah itu. Lalu, dengan sebuah lompatan kikuk, ia mencoba naik ke atas punggung si bebek. Hasilnya bisa ditebak: bebek karet itu terguling, Brutus tercebur kembali ke air sambil menyalak kaget, dan bebek itu kini terbalik, memperlihatkan bagian bawahnya yang bertuliskan "Made in Somewhere Probably Cheap".
+
+Kegagalan misi Brutus disambut dengan keheningan kolektif dari tepi danau. Pus hanya menghela napas panjang (versi kucing). Kopral Wuff menggelengkan kepalanya (versi anjing). Cokro mengunyah lebih cepat (versi hamster). Si Corong memecah keheningan dengan pekikan, "Harga saham anjlok!"
+
+Pak Broto menghela napas. Krisis bebek karet ini jelas merupakan pukulan telak bagi moral KHTD. Tapi ia juga menyadari sesuatu yang lain. Di tengah semua kekacauan ini, di tengah semua perilaku aneh dan proyek absurd ini, ada satu konstanta: pemancar radio mainan merah di dekat kakinya. Tadi, ketika Brutus melompat, air danau sedikit beriak, dan riaknya menyentuh pemancar itu. Antenanya yang patah bergetar sedikit. Apakah mungkin... tidak, itu terlalu konyol. Pasti hanya kebetulan. Pasti hanya efek samping limbah tapioka. Pasti.
+
+## Bab Empat: Pengungkapan yang Tidak Terlalu Mengejutkan dan Kesimpulan yang Menggantung
+
+Hari-hari berikutnya di Danau Lembayung Senja diwarnai oleh suasana muram pasca-insiden bebek karet. Proyek pembangunan menara observasi terhenti. Rapat-rapat komite menjadi lebih singkat dan kurang bersemangat. Bahkan patroli Kopral Wuff tampak kehilangan ketegasannya; beberapa kali Pak Broto melihat anggotanya malah asyik mengejar kupu-kupu atau tidur siang di bawah sinar matahari. Komunitas Hewan Tepi Danau tampaknya sedang mengalami krisis kepemimpinan dan motivasi.
+
+Pak Broto sendiri mulai merasa lelah. Investigasinya tidak membuahkan hasil. Teori-teorinya – mulai dari polusi udara, kontaminasi air, hingga hipnosis massal oleh penjual es krim keliling yang misterius – semuanya menemui jalan buntu. Mungkin memang tidak ada penjelasan logis. Mungkin ini hanyalah sekumpulan binatang peliharaan yang sedikit eksentrik, dan imajinasinya saja yang terlalu liar setelah bertahun-tahun berkutat dengan angka dan peraturan pajak.
+
+Suatu sore, ketika sedang merenungkan kemungkinan untuk beralih hobi menjadi pengamat formasi awan (yang tampaknya lebih stabil secara psikologis), Pak Broto melihat seorang anak kecil berlari riang di tepi danau. Anak itu, yang sama yang dulu memberitahunya nama Pus, kini membawa sebuah mainan baru: sebuah mobil remot kontrol berwarna biru metalik. Ia meletakkannya di tanah, mengambil remotnya, dan mulai menggerakkan mobil itu maju mundur.
+
+Tiba-tiba, terjadi sesuatu yang aneh. Ketika mobil remot kontrol itu bergerak mendekati area di mana pemancar radio mainan merah tergeletak, Pus si kucing oranye, yang sedang tidur siang di bawah pohon beringin, mendadak terbangun dan duduk tegak. Kopral Wuff, yang sedang lesu di dekat pos pemeriksaan tempat sampah, tiba-tiba menyalak dengan nada perintah yang tegas. Para hamster penggali serentak mengeluarkan kepala mereka dari lubang-lubang terowongan.
+
+Anak kecil itu, tidak menyadari kehebohan mini yang ditimbulkannya, terus memainkan mobilnya. Ia menggerakkan mobil itu berputar-putar di dekat pemancar radio merah. Dan semakin dekat mobil itu, semakin 'terorganisir' pula perilaku para hewan. Kucing-kucing mulai membentuk formasi setengah lingkaran lagi. Anjing-anjing mulai berbaris. Bahkan Si Corong si beo terbang ke dahan terdekat dan memekik, "Rapat dimulai! Rapat dimulai!"
+
+Pak Broto ternganga. Ia melihat ke arah mobil remot kontrol, lalu ke pemancar radio merah yang terlupakan itu. Sebuah ide gila, namun entah kenapa terasa sangat mungkin dalam konteks Danau Lembayung Senja, mulai terbentuk di benaknya.
+
+Ia berjalan perlahan mendekati pemancar radio merah itu. Anak kecil itu, melihat Pak Broto mendekat, menghentikan mobilnya dan menatapnya dengan curiga.
+
+"Nak," kata Pak Broto, berusaha terdengar setenang mungkin. "Boleh pinjam remot kontrolmu sebentar?"
+
+Anak itu ragu-ragu, tapi akhirnya menyerahkan remot berwarna biru itu. Pak Broto mengambilnya dengan tangan sedikit gemetar. Ia melihat tombol-tombol di remot itu, lalu ke pemancar radio merah di tanah. Pemancar merah itu jelas sudah rusak, antenanya patah, tidak ada baterai. Tapi... bagaimana jika...
+
+Pak Broto menekan salah satu tombol di remot biru itu. Tidak terjadi apa-apa pada mobil biru. Tapi pemancar radio merah di tanah tiba-tiba mengeluarkan suara statis lemah, sangat lemah, hampir tak terdengar. Dan seketika itu juga, seluruh hewan di tepi danau membeku, lalu serempak menoleh ke arah Pak Broto. Tatapan mereka... intens.
+
+"Ah," gumam Pak Broto pelan. "Jadi begitu."
+
+Ternyata, pemancar radio mainan merah yang rusak itu, entah bagaimana caranya, bertindak sebagai semacam... penerima pasif. Frekuensi yang dipancarkan oleh remot kontrol mobil biru (dan mungkin juga remot-remot lain yang pernah dimainkan di sekitar danau sebelumnya, atau bahkan sinyal Wi-Fi liar dari kompleks apartemen) secara tidak sengaja 'ditangkap' dan 'diterjemahkan' oleh otak kolektif para binatang peliharaan itu menjadi semacam perintah atau sinyal organisasi. Mungkin karena kombinasi unik antara polusi tapioka, jenis plastik pemancar, dan kebosanan kronis hewan peliharaan urban. Logikanya mungkin bengkok seperti sendok yang coba ditekuk Uri Geller, tapi di Danau Lembayung Senja, itu tampaknya masuk akal.
+
+Semua rapat komite, patroli terstruktur, proyek pembangunan ambisius... itu semua hanyalah respons acak terhadap sinyal radio liar yang disalahartikan sebagai instruksi. Pus bukanlah ketua dewan direksi, ia hanya kucing yang kebetulan paling sensitif terhadap frekuensi tertentu. Kopral Wuff bukanlah komandan militer, ia hanya anjing yang gonggongannya kebetulan mirip sinyal 'berkumpul'. Terowongan hamster mungkin hanya... terowongan hamster biasa, tapi kebetulan digali searah dengan gelombang radio terkuat.
+
+Pak Broto menekan tombol lain di remot biru. Kali ini, pemancar merah mengeluarkan bunyi 'bip' singkat. Seketika, semua hewan mulai bergerak lagi, tapi kali ini dengan pola yang berbeda. Kucing-kucing mulai mengejar ekor mereka sendiri dalam lingkaran. Anjing-anjing mulai menggonggong ke arah langit. Para hamster mulai menimbun kerikil alih-alih menggali.
+
+Pak Broto tertawa kecil, tawa yang lebih terdengar lelah daripada geli. Misteri terpecahkan. Tidak ada konspirasi, tidak ada kecerdasan hewan super, hanya sebuah kebetulan teknologi yang absurd. Ia mengembalikan remot itu kepada si anak kecil, yang menatapnya seolah ia baru saja melihat kakeknya mencoba breakdance.
+
+"Terima kasih, Nak," kata Pak Broto. "Kau baru saja... menyelamatkan kewarasanku. Mungkin."
+
+Ia berbalik, meninggalkan anak kecil yang bingung dan para hewan yang kini sibuk melakukan aktivitas baru yang sama-sama tidak masuk akal di bawah pengaruh sinyal radio acak. Ia berjalan menjauh dari Danau Lembayung Senja, tidak lagi membawa buku catatannya. Mungkin besok ia akan mulai mengamati awan. Awan setidaknya tidak pura-pura mengadakan rapat komite.
+
+Namun, saat ia berjalan pergi, ia tidak melihat bebek karet kuning yang terbalik itu perlahan-lahan mulai bergerak sendiri di tengah danau. Bukan karena angin, bukan karena arus. Ia bergerak dengan tujuan yang jelas, menuju tepi danau di mana pemancar radio merah itu tergeletak. Dan dari dalam bebek karet itu, terdengar suara mendesis statis yang samar, sangat mirip dengan suara yang dikeluarkan pemancar tadi. Mungkin krisis bebek karet belum benar-benar berakhir. Mungkin itu bukan sekadar pelampung. Tapi Pak Broto sudah terlalu lelah untuk peduli. Setidaknya untuk hari ini.
+
+---
+
+**Illustration:** "An absurdly bureaucratic, fluffy orange Persian cat named Pus, wearing a tiny imaginary monocle, sits majestically on a flat rock under a large banyan tree by a murky urban lake. It presides over a semicircle of diverse cats (a scarred black cat, a snooty white Angora) sitting attentively like a board meeting. Nearby, a Beagle in a dog collar labeled 'Kopral Wuff' leads a patrol line of various dogs (a trembling Chihuahua, a goofy Golden Retriever) past a broken statue. In the background, hamsters are seen digging coordinated tunnels near a tapioca factory emitting faint smog. A discarded, broken red toy radio transmitter lies ignored in the foreground. The overall mood is serious yet utterly ridiculous, capturing the organized absurdity of the animal community. Style: Whimsical, detailed cartoon like Quentin Blake meets low-key sci-fi absurdity."

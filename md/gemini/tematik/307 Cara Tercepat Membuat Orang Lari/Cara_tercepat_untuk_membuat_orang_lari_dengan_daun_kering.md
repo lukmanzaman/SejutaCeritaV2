@@ -1,0 +1,97 @@
+# Mandat Musim Gugur Pritikitiw
+
+## Pegawai Negeri Sipil dan Teka-teki Rerumputan Kering
+
+Gondo Pangaribuan menatap tumpukan formulir di mejanya dengan ekspresi yang biasanya hanya diperuntukkan bagi tagihan pajak tak terduga atau berita bahwa pasokan kopi kantor telah terkontaminasi oleh antusiasme berlebihan dari divisi motivasi. Tumpukan itu, setinggi tiga perempat gelas air mineral yang sudah mengering, memiliki judul yang dicetak tebal dengan font yang tampaknya dipilih khusus untuk menimbulkan sakit kepala ringan: **PROYEK EVAKUASI SPONTAN RENDAH BIAYA (PESERBU) – FASE UJI COBA: INDUKSI GERAK MASSA MELALUI FLORA NON-AKTIF (DAUN KERING).**
+
+Gondo bekerja di Dinas Kebersihan dan Ketakutan Publik (DKKP) Kota Pritikitiw. Sebuah nama dinas yang, bagi orang luar, mungkin terdengar seperti lelucon yang ditulis oleh komite yang terlalu banyak minum limun fermentasi. Namun, bagi warga Pritikitiw, DKKP adalah pilar masyarakat yang sama pentingnya dengan, katakanlah, peraturan kota yang mewajibkan semua kucing peliharaan memakai topi fedora mini pada hari Selasa ketiga setiap bulan (sebuah peraturan yang ditegakkan dengan semangat yang membingungkan). Pritikitiw adalah kota yang beroperasi pada frekuensi logikanya sendiri, sebuah simfoni sumbang dari kebiasaan aneh, peraturan birokrasi yang membingungkan, dan fobia kolektif yang tampaknya muncul begitu saja seperti jamur setelah hujan gerimis di bulan Juli yang lembap. Mereka pernah melarang penggunaan kata "lembab" selama tiga minggu karena dianggap "terlalu sugestif".
+
+Tugas Gondo kali ini, yang tertera dengan jelas di formulir paling atas (Formulir PESERBU-DKKP-001-Alfa-Rev.3b), adalah menemukan "cara tercepat dan paling efisien secara fiskal untuk membuat populasi umum Pritikitiw berlari—bukan berjalan santai, bukan joging iseng, tapi berlari dalam mode panik ringan yang terkendali—dengan menggunakan secara eksklusif sumber daya terbarukan yang melimpah di musim gugur: daun kering."
+
+Gondo menghela napas, suara yang mirip dengan ban sepeda yang perlahan kehilangan semangat hidupnya. Kenapa daun kering? Kenapa bukan, misalnya, pengumuman diskon besar-besaran di Toko Serba Ada Pak Klimis, yang terbukti secara historis dapat menyebabkan kerumunan yang bergerak lebih cepat daripada teori relativitas khusus dalam lorong deterjen? Atau mungkin menggunakan rekaman suara mertua kolektif kota yang datang berkunjung tanpa pemberitahuan? Efeknya pasti dahsyat. Tapi tidak, harus daun kering. Spesifik. Murah. Dan, sejauh ini, tampak mustahil.
+
+## Rapat Strategis Bersama Sosok Berkacamata Tanduk
+
+Pintu kantor Gondo terbuka tanpa ketukan, sebuah pelanggaran protokol kantor yang biasanya hanya dilakukan oleh dua entitas: angin kencang yang berhasil menyelinap melalui ventilasi atau Ibu Seruni Merinding, Kepala DKKP. Mengingat tidak ada angin dan suhu ruangan stabil pada tingkat "agak pengap", Gondo menduga kuat itu yang kedua.
+
+Benar saja, Ibu Seruni berdiri di ambang pintu, sosoknya membingkai cahaya koridor yang redup seperti malaikat birokrasi yang agak kesal. Kacamata bertanduknya bertengger di ujung hidungnya, memberikan kesan bahwa ia sedang menilai Gondo dan seluruh isi ruangannya berdasarkan kelayakan aerodinamis mereka.
+
+"Pangaribuan," suara Ibu Seruni memecah keheningan, terdengar seperti kerikil yang digiling di bawah sepatu bot kulit mahal. "Progres PESERBU? Saya harap Anda sudah menemukan solusi yang elegan dan, yang terpenting, tidak melibatkan api. Anggaran kita untuk pemadam kebakaran sudah mencapai titik 'mengkhawatirkan secara statistik'."
+
+Gondo menelan ludah. "Pagi, Bu Seruni. Saya sedang... mengkaji berbagai pendekatan, Bu. Potensi kinetik daun kering saat diaplikasikan dengan momentum tinggi, efek psikologis dari gemerisik massal, kemungkinan rekayasa genetika daun agar bisa berteriak 'lari!' saat diinjak..."
+
+Ibu Seruni mengangkat sebelah alisnya, sebuah gerakan kecil yang mengandung lebih banyak skeptisisme daripada seluruh panel juri di acara pencarian bakat tingkat RT. "Pangaribuan, kita ini Dinas Kebersihan dan Ketakutan Publik, bukan laboratorium fiksi ilmiah dengan anggaran tak terbatas dan etika yang fleksibel. PESERBU ini krusial. Simulasi terakhir menunjukkan waktu evakuasi rata-rata kita saat menghadapi 'Insiden Tak Terduga Skala Menengah'—seperti, katakanlah, invasi bebek karet raksasa atau diskon mendadak 90% untuk kaus kaki bermotif alpukat—masih 12% di bawah standar efisiensi yang ditetapkan oleh Komite Keamanan dan Kenyamanan Kota."
+
+"Tapi, Bu... daun kering?" Gondo memberanikan diri. "Secara intrinsik, daun kering itu... tenang. Diam. Kecuali kalau ada angin atau tupai hiperaktif. Membuat orang lari dengannya rasanya seperti mencoba menakut-nakuti hiu dengan roti tawar."
+
+"Justru itu tantangannya, Pangaribuan!" seru Ibu Seruni, sedikit terlalu antusias untuk ukuran seorang birokrat senior sebelum jam makan siang. "Pikirkan efisiensinya! Daun kering ada di mana-mana saat musim gugur! Gratis! Ramah lingkungan, jika Anda mengabaikan fakta bahwa kita akan menggunakannya untuk memicu kepanikan ringan! Bayangkan skenarionya: 'Insiden Tak Terduga' terjadi. Alih-alih sirene yang mahal dan memekakkan telinga, kita cukup... mengaktifkan 'Protokol Daun Gugur'. Warga berlarian ke zona aman, kota selamat, anggaran DKKP dipuji. Anda mendapat bonus kinerja, mungkin voucher makan bakso di kantin. Semua orang senang. Kecuali mungkin mereka yang alergi serbuk sari, tapi itu risiko yang sudah diperhitungkan."
+
+Gondo merasa sakit kepala ringannya mulai berevolusi menjadi migrain skala menengah. "Bagaimana cara 'mengaktifkan' Protokol Daun Gugur, Bu?"
+
+Ibu Seruni melambaikan tangannya dengan tidak sabar. "Itu detail teknis yang saya percayakan pada kejeniusan Anda, Pangaribuan. Mungkin meniupnya dengan kipas angin raksasa? Membuat hujan daun kering artifisial? Melatih pasukan merpati untuk menjatuhkannya secara strategis? Saya tidak tahu! Makanya Anda digaji! Cari caranya. Anda punya waktu sampai akhir pekan fiskal berikutnya. Jika tidak, saya terpaksa mempertimbangkan opsi B."
+
+"Opsi B?" tanya Gondo ngeri, membayangkan sesuatu yang melibatkan sengatan listrik atau musik dangdut koplo tanpa henti.
+
+"Robot penyapu jalan multifungsi terbaru kami," kata Ibu Seruni dengan senyum tipis yang tidak mencapai matanya. "Namanya 'Sapujagat 9000'. Awalnya dirancang untuk membersihkan tumpahan saus kacang dari trotoar, tapi tim IT kami yakin bisa memprogram ulang algoritma penghindarannya untuk... yah, 'menggembalakan' warga dengan manuver agresif dan bunyi 'bip-bop' yang sangat mengganggu. Tapi itu solusi yang kurang elegan dan berpotensi menimbulkan gugatan hukum karena pergelangan kaki terkilir. Saya lebih suka solusi daun kering Anda. Jadi, jangan mengecewakan saya, Pangaribuan."
+
+Dengan itu, Ibu Seruni berbalik dan menghilang secepat kemunculannya, meninggalkan Gondo sendirian dengan tumpukan formulir, migrain yang berkembang, dan tugas yang semakin terasa seperti lelucon kosmik yang diarahkan secara pribadi kepadanya.
+
+## Eksperimen Lapangan dan Kegagalan Spektakuler
+
+Gondo memutuskan untuk memulai dengan pendekatan paling langsung: intimidasi berbasis volume. Dengan susah payah, ia mengumpulkan lima karung besar berisi daun kering dari taman kota—sebuah proses yang menarik perhatian curiga dari beberapa pensiunan yang sedang bermain catur dan seekor anjing pudel yang tampaknya tersinggung oleh gangguan terhadap rutinitas paginya.
+
+Eksperimen pertama dilakukan di alun-alun kota yang relatif sepi pada jam makan siang. Targetnya adalah Pak Bejo, seorang penjual balon gas yang terkenal memiliki tingkat kewaspadaan seekor kungkang yang baru bangun tidur. Gondo bersembunyi di balik patung perunggu Walikota pertama Pritikitiw (yang anehnya digambarkan sedang memegang nanas raksasa), menunggu momen yang tepat. Ketika Pak Bejo sedang asyik mengikat balon berbentuk jerapah, Gondo melompat keluar sambil menumpahkan seluruh isi satu karung daun kering ke arahnya, diiringi teriakan perang yang ia latih di depan cermin pagi itu (sesuatu antara auman singa dan suara orang tersedak kerupuk).
+
+Hasilnya? Pak Bejo berkedip dua kali, meniup sehelai daun yang menempel di hidungnya, dan bertanya, "Mas Gondo lagi nyapu, ya? Rajin amat." Kemudian ia kembali mengikat balonnya. Eksperimen gagal total. Daun kering ternyata tidak memiliki faktor intimidasi yang signifikan, bahkan dalam volume besar.
+
+Eksperimen kedua melibatkan suara. Gondo berpikir, mungkin bukan visualnya, tapi gemerisiknya. Ia menghabiskan sore hari merekam suara gemerisik daun kering—daun diinjak, daun diremas, daun ditiup angin—lalu memutarnya melalui pengeras suara portabel dengan volume maksimal di dekat halte bus yang ramai. Efeknya beragam, tapi tidak ada yang mendekati 'panik ringan yang terkendali'. Beberapa orang menoleh penasaran, seorang remaja bertanya apakah itu sample terbaru dari band indie lokal bernama "Kerisik Jiwa", dan seorang wanita tua memarahinya karena "mengganggu ketenangan sore hari dengan suara berisik yang tidak perlu." Lagi-lagi, kegagalan.
+
+Percobaan ketiga lebih ambisius, dan terus terang, agak memalukan. Terinspirasi oleh film monster murahan yang ia tonton semalam, Gondo membuat kostum dari daun kering yang direkatkan ke setelan overall lamanya. Ia menambahkan mata dari bola pingpong dan antena dari ranting. Rencananya adalah melompat keluar dari balik tempat sampah besar dan menakut-nakuti pejalan kaki. Ia mencobanya pada sekelompok anak sekolah yang sedang pulang. Mereka berhenti, menatapnya, lalu salah satu anak bertanya, "Om lagi ikut karnaval daur ulang?" Gondo hanya bisa bergumam sesuatu tentang riset lapangan dan melarikan diri, meninggalkan jejak daun kering dan harga dirinya yang hancur.
+
+Kegagalan demi kegagalan menumpuk. Gondo mencoba melontarkan daun kering dengan ketapel raksasa (hasilnya hanya mengotori jendela kantor pajak), mencoba mencampur daun kering dengan bubuk cabai (hanya membuatnya bersin tanpa henti selama satu jam), bahkan mencoba menghipnotis seekor kucing liar untuk menyerang orang dengan daun kering (kucing itu hanya menatapnya dengan jijik sebelum pergi mencari makanan). Rasanya daun kering memang diciptakan untuk terurai dengan damai, bukan untuk memicu adrenalin massal.
+
+## Penemuan Tak Sengaja di Balik Kantor
+
+Putus asa dan kehabisan ide (serta dana operasional untuk membeli lebih banyak lem perekat dan bola pingpong), Gondo kembali ke kantor DKKP, siap menghadapi murka Ibu Seruni dan prospek digantikan oleh Sapujagat 9000. Ia duduk di bangku taman belakang kantor, area yang jarang dikunjungi kecuali oleh petugas kebersihan yang bertugas menyapu daun-daun yang gugur dari satu-satunya pohon di sana: Pohon Sendu Merana.
+
+Nama itu bukan nama resmi, tentu saja. Tapi entah bagaimana, nama itu melekat. Pohon itu tampak... murung. Cabang-cabangnya melengkung ke bawah seolah memikul beban kesedihan dunia, dan daun-daunya memiliki warna coklat kusam yang aneh, tidak seperti warna keemasan atau merah cerah daun musim gugur lainnya. Daun-daun Pohon Sendu Merana juga terkenal sangat rapuh dan tipis, menghasilkan suara gemerisik yang khas saat tertiup angin atau terinjak—suara yang lebih mirip desisan kertas tipis daripada kerusuk dedaunan biasa. Petugas kebersihan sering mengeluh bahwa daun-daun ini paling menyebalkan untuk disapu karena terlalu ringan dan mudah hancur menjadi debu. Gondo sendiri biasanya menghindari area itu; ada sesuatu yang membuatnya merinding, entah pohonnya atau tumpukan formulir tak berujung yang menunggunya di dalam.
+
+Sambil merenungi nasibnya, Gondo tanpa sadar menendang-nendang tumpukan kecil daun kering dari Pohon Sendu Merana yang terkumpul di dekat kakinya. Ia baru saja membeli sepasang sepatu baru kemarin—sepatu ortopedi yang direkomendasikan dokter kakinya, dengan sol karet tebal berpola aneh yang katanya bagus untuk postur tubuh tapi membuatnya berjalan seperti pinguin yang agak bingung.
+
+Saat sol karet berpola aneh itu menggesek dan menginjak tumpukan daun Sendu Merana yang rapuh, terdengar suara gemerisik yang aneh. Bukan gemerisik biasa, tapi serangkaian bunyi kriiiisik-tik-tik bernada tinggi yang tajam dan cepat, hampir seperti suara serangga elektronik kecil yang sedang panik.
+
+Tiba-tiba, Pak Jajang, petugas keamanan yang sedang patroli di dekatnya dan terkenal tidak pernah terkejut oleh apa pun (ia pernah tidur pulas saat simulasi kebakaran), tersentak hebat. Matanya melebar, wajahnya pucat pasi. Tanpa sepatah kata, ia menjatuhkan termos kopinya dan berlari terbirit-birit menuju gerbang depan, berteriak sesuatu yang terdengar seperti "Kode Ungu! Kode Ungu!"
+
+Gondo tertegun. Apa yang baru saja terjadi? Ia melihat sepatunya, lalu ke tumpukan daun Sendu Merana. Penasaran, ia mencoba mengulang gerakan tadi, menggesekkan sol sepatunya pada daun-daun itu lagi. Kriiiisik-tik-tik!
+
+Kali ini, Bu Lilis dari bagian Tata Usaha, yang sedang menyiram tanaman kaktus di jendela lantai dua, menjerit pendek, menjatuhkan pot kaktusnya (untungnya mendarat di semak-semak), dan berlari masuk ke dalam gedung sambil memegangi kepalanya.
+
+Gondo merasakan getaran aneh di udara. Bukan getaran fisik, tapi semacam... antisipasi. Ia menatap daun-daun Sendu Merana itu seolah baru pertama kali melihatnya. Mungkinkah? Mungkinkah ini jawabannya? Bukan daun kering secara umum, tapi daun kering spesifik ini? Dan bukan visualnya, bukan volumenya, tapi suaranya? Suara yang dihasilkan oleh kombinasi yang tidak disengaja antara daun super rapuh dan sol sepatu ortopedi berpola aneh?
+
+## Simfoni Kepanikan Ringan
+
+Dengan semangat baru yang bercampur rasa tidak percaya, Gondo mulai bereksperimen. Ia mengumpulkan lebih banyak daun Sendu Merana, menyebarkannya di trotoar depan kantor DKKP saat jam pulang kerja yang sibuk. Ia memakai kembali sepatu ortopedinya. Dengan jantung berdebar, ia mulai 'menari' di atas hamparan daun itu, mencoba mereplikasi suara kriiiisik-tik-tik bernada tinggi.
+
+Awalnya, orang-orang hanya menatapnya dengan pandangan aneh yang biasa mereka berikan pada Gondo. Tapi begitu suara itu mencapai intensitas tertentu, sesuatu berubah. Seorang pria bersepeda tiba-tiba mengerem mendadak, membuang sepedanya, dan lari ke arah berlawanan. Sepasang kekasih yang sedang bergandengan tangan melepaskan genggaman mereka dan berlari ke arah yang berbeda sambil berteriak panik. Antrean di kedai kopi seberang jalan bubar seketika, para pelanggan meninggalkan pesanan mereka dan berhamburan ke segala penjuru.
+
+Dalam hitungan menit, jalanan di depan kantor DKKP menjadi lautan manusia yang berlari terbirit-birit. Tidak ada teriakan massal, tidak ada saling dorong yang brutal. Anehnya, itu persis seperti yang dideskripsikan Ibu Seruni: 'panik ringan yang terkendali'. Orang-orang berlari dengan tekad bulat, mata mereka menunjukkan campuran kebingungan dan urgensi purba, seolah-olah mereka tiba-tiba teringat janji temu yang sangat penting di tempat lain, tempat yang sangat jauh dari suara kriiiisik-tik-tik itu.
+
+Gondo berdiri di tengah kekacauan yang anehnya teratur itu, dikelilingi hamparan daun Sendu Merana, sepatu ortopedinya kini terasa seperti instrumen kekuatan tak terduga. Ia berhasil. Ia telah menemukan cara tercepat membuat orang lari dengan daun kering. Masalahnya adalah, ia sama sekali tidak tahu mengapa cara ini berhasil.
+
+## Penjelasan yang Mungkin dan Promosi yang Membingungkan
+
+Ibu Seruni Merinding sangat gembira. Demonstrasi resmi PESERBU di hadapan Komite Keamanan dan Kenyamanan Kota berjalan sukses luar biasa. Dengan Gondo 'menari' di atas hamparan daun Sendu Merana yang disebar secara strategis di alun-alun, seluruh anggota komite (dan beberapa ratus warga sipil yang kebetulan berada di sana) berhasil 'dievakuasi' ke zona aman yang ditentukan dalam waktu rekor: 3 menit 14 detik, mengalahkan target efisiensi sebesar 22%.
+
+Gondo dipromosikan menjadi Kepala Sub-Bagian Flora Non-Aktif dan Aplikasi Kinetik Spontan. Ia mendapat bonus kinerja berupa voucher makan bakso selama setahun penuh di kantin DKKP. Namun, di tengah semua pujian dan jabat tangan (yang sebagian besar terasa agak terburu-buru, seolah orang-orang masih merasakan sisa urgensi untuk lari), Gondo tetap merasa bingung.
+
+Berbagai teori bermunculan untuk menjelaskan fenomena tersebut. Tim Riset Akustik DKKP (sebuah departemen yang keberadaannya baru diketahui Gondo) mengemukakan hipotesis bahwa frekuensi spesifik dari suara kriiiisik-tik-tik itu secara tidak sengaja beresonansi dengan tulang telinga bagian dalam warga Pritikitiw, memicu respons 'lawan atau lari' bawah sadar. Mereka bahkan memberikan grafik dan diagram gelombang suara yang rumit, yang bagi Gondo lebih mirip coretan iseng di buku catatan.
+
+Sejarawan lokal yang eksentrik, Profesor Agastya Lunglai, memiliki teori yang lebih fantastis. Ia mengklaim bahwa suara itu adalah pemicu ingatan kolektif terpendam dari "Invasi Jeli Bergetar" tahun 1978—sebuah peristiwa yang tidak tercatat dalam buku sejarah resmi mana pun, di mana kota Pritikitiw konon diserang oleh makhluk antar-dimensi berbentuk jeli raksasa yang hanya bisa diusir oleh suara gemerisik daun Sendu Merana yang dimainkan pada seruling bambu oleh seorang pertapa misterius. Sebagian besar orang menganggap Profesor Lunglai sudah terlalu banyak membaca komik fiksi ilmiah.
+
+Ada juga teori ketiga, yang dibisikkan di koridor-koridor DKKP: bahwa pendiri kota Pritikitiw yang legendaris dan agak paranoid, Eyang Prabu Wirjodikromo XII (yang juga mendesain patung nanas raksasa), telah menanam Pohon Sendu Merana secara strategis dan menyematkan respons terhadap suara gemerisik spesifik itu ke dalam cetak biru psikologis kota sebagai mekanisme evakuasi darurat rahasia. Ini menjelaskan mengapa hanya daun dari pohon itu yang bekerja, dan mengapa hanya warga Pritikitiw (dan mungkin Pak Jajang yang sensitif) yang terpengaruh.
+
+Mana teori yang benar? Tidak ada yang tahu pasti. Ibu Seruni tidak peduli selama metodenya berhasil dan anggarannya aman. Gondo, meskipun sekarang memegang jabatan baru yang mentereng, menghabiskan sebagian besar waktunya menatap sepasang sepatu ortopedi dan sekeranjang daun Sendu Merana di mejanya, bertanya-tanya apakah ia seorang jenius kebetulan, pembuka kunci rahasia kota, atau hanya seorang pria yang sangat beruntung dengan alas kaki yang tepat dan akses ke jenis sampah dedaunan yang sangat spesifik. Kota Pritikitiw kini memiliki sistem evakuasi paling aneh dan mungkin paling efisien di dunia, semuanya berkat dedikasi (dan keputusasaan) seorang pegawai negeri sipil dan suara misterius dari daun-daun pohon yang tampak sedih. Dan tak seorang pun, terutama Gondo, yang benar-benar mengerti cara kerjanya. Tapi setidaknya, voucher baksonya berlaku setiap hari.
+
+---
+
+**Illustration:** "An absurd scene in the quirky town square of Pritikitiw. Gondo Pangaribuan, a confused-looking civil servant in slightly rumpled office attire, is awkwardly dancing on a large pile of dull brown, brittle leaves (from the 'Pohon Sendu Merana'). He's wearing orthopedic shoes with strange, thick rubber soles. Around him, dozens of townspeople (dressed in slightly odd clothing, maybe some hats are askew) are running away in a comically orderly panic, looking mildly alarmed but mostly just determined to get away from the high-pitched 'kriiiisik-tik-tik' sound implied to come from Gondo's dancing on the leaves. In the background, a bronze statue of a mayor holding a giant pineapple watches impassively. The overall tone is humorous, bizarre, and slightly bureaucratic."

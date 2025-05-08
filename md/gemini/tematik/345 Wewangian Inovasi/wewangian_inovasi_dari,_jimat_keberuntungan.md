@@ -1,0 +1,95 @@
+# Aroma Kesempatan yang Agak Mencurigakan
+
+## Perkenalkan Sang Maestro Aroma dan Korbannya
+
+Di sudut kota yang terkenal karena jumlah lubang jalannya melebihi jumlah penduduk yang membayar pajak tepat waktu, berdirilah sebuah bangunan yang sama sekali tidak mencolok, terjepit di antara toko reparasi mesin faks kuno dan kedai kopi yang berspesialisasi dalam menyajikan kopi yang rasanya seperti penyesalan cair. Bangunan ini adalah markas besar—atau setidaknya, satu-satunya kantor—milik Profesor Alistair Pumbleforth, seorang pria yang mengklaim dirinya sebagai perintis di bidang "Psiko-Aromakologi Terapan dengan Sentuhan Keberuntungan Acak".
+
+Profesor Pumbleforth bukanlah tipe ilmuwan yang Anda temukan di jurnal ilmiah terkemuka. Fotonya lebih sering muncul di pamflet buram yang terselip di bawah wiper mobil atau di bagian iklan baris koran lokal yang paling tidak banyak dibaca, biasanya diapit oleh iklan pembasmi rayap dan jasa paranormal spesialis mencari kunci mobil yang hilang. Penampilannya pun mendukung reputasinya yang agak... cair. Ia sering terlihat mengenakan jas lab berwarna ungu terong yang bernoda secara misterius, kacamata dengan satu lensa retak yang ditahan selotip warna-warni, dan rambut yang tampaknya memiliki kesadaran sendiri dan secara aktif menentang konsep gravitasi dan kerapian.
+
+Produk terbarunya, yang diluncurkan dengan kehebohan yang hanya terdengar oleh anjing tetangga dan beberapa kelelawar yang kebetulan lewat, adalah "Aroma Keberuntungan Kuantum V.2.1 (Beta)". Menurut brosur promosinya (dicetak di atas kertas daur ulang yang mencurigakan, kemungkinan besar dari formulir pajak bekas), parfum ini bukan sekadar wewangian. Oh, tidak. Ini adalah "solusi olfaktori revolusioner yang dirancang untuk menyelaraskan getaran partikel subatomik pengguna dengan frekuensi keberuntungan universal". Bahan-bahannya dirahasiakan dengan ketat, meskipun rumor di forum internet paling aneh menyebutkan campuran antara ekstrak optimisme terkondensasi dari rapat pemegang saham yang dibatalkan, sedikit feromon dari platipus yang sedang jatuh cinta, dan aroma samar roti panggang yang nyaris gosong—dianggap sebagai aroma universal untuk "hampir berhasil".
+
+Sebagai bonus—atau mungkin sebagai cara untuk mengalihkan perhatian dari aroma parfum yang sejujurnya agak mirip kaus kaki basah yang ditinggal di dalam tas olahraga selama seminggu—setiap pembelian Aroma Keberuntungan Kuantum V.2.1 (Beta) disertai dengan "Jimat Probabilitas Positif". Jimat ini tidak seperti jimat pada umumnya. Bentuknya menyerupai miniatur brokoli yang terbuat dari resin akrilik berwarna jingga terang, dengan sebuah tombol kecil berwarna biru langit di batangnya yang tampaknya tidak melakukan apa-apa saat ditekan. Profesor Pumbleforth mengklaim jimat ini "dikalibrasi secara individual untuk menangkap anomali statistik yang menguntungkan".
+
+Di bagian lain kota, di sebuah bilik kantor berwarna krem yang menyedihkan di lantai 14 Gedung Menara Birokrasi Megah Sentosa (nama yang ironisnya luar biasa), duduklah Supratman bin Sukarjo, seorang pria yang dikenal rekan-rekannya—jika mereka ingat namanya—sebagai "Pak Man". Pak Man adalah definisi berjalan dari kata "biasa-biasa saja". Pekerjaannya melibatkan pemindahan data dari satu spreadsheet ke spreadsheet lain, sebuah tugas yang tingkat kegembiraannya bersaing ketat dengan menonton cat tembok mengering atau mendengarkan rekaman suara dengkuran sendiri. Hidup Pak Man adalah rangkaian rutinitas monoton yang hanya diselingi oleh kekecewaan kecil: mesin kopi rusak, bus terlambat, atau menyadari bahwa makan siangnya lagi-lagi tertukar dengan bekal salad sayur milik rekan kerjanya yang fanatik kesehatan.
+
+Suatu Selasa pagi yang kelabunya sama seperti Selasa pagi lainnya, saat sedang menelusuri berita online dengan harapan menemukan sesuatu—apa saja—yang bisa mengalihkan perhatiannya dari tumpukan formulir P-7B/Revisi 3, mata Pak Man terpaku pada sebuah iklan pop-up yang berkedip-kedip liar. Iklan itu menampilkan wajah Profesor Pumbleforth yang tersenyum lebar (memperlihatkan sepotong selada tersangkut di giginya) dan menjanjikan "Perubahan Nasib Radikal Hanya Dengan Sekali Semprot!". Deskripsi Aroma Keberuntungan Kuantum dan Jimat Probabilitas Positif, meskipun terdengar sangat tidak masuk akal, entah bagaimana berhasil menembus lapisan skeptisisme Pak Man yang biasanya setebal dinding bunker. Mungkin karena putus asa, mungkin karena kurang tidur, atau mungkin karena kopi pagi ini terasa lebih seperti air cucian piring daripada biasanya, Pak Man merasakan secercah harapan—atau setidaknya, rasa penasaran yang kuat.
+
+"Apa ruginya?" gumam Pak Man pada dirinya sendiri, sambil melirik tumpukan formulir yang seolah mengejeknya. "Hidupku sudah cukup absurd, sedikit lagi aroma aneh dan brokoli plastik mungkin tidak akan memperburuk keadaan." Dengan tekad yang baru ditemukan (dan sedikit gemetar karena kafein atau keputusasaan), Pak Man mengklik tombol "Pesan Sekarang Juga Sebelum Keberuntungan Anda Direbut Orang Lain!".
+
+## Akuisisi Harapan dalam Botol (dan Plastik)
+
+Paket dari Profesor Pumbleforth tiba dua hari kemudian, diantarkan oleh kurir yang tampak sama bingungnya dengan Pak Man saat menerima kotak kardus yang dibungkus kertas kado bergambar kucing naik sepeda roda satu. Kotak itu terasa ringan secara mencurigakan. Di dalamnya, terbungkus bubble wrap berwarna merah muda neon, terdapat sebuah botol kaca kecil berisi cairan keruh kehijauan—Aroma Keberuntungan Kuantum V.2.1 (Beta)—dan jimat brokoli jingga yang lebih kecil dan lebih mengecewakan daripada yang terlihat di iklan. Ada juga selembar instruksi yang dicetak miring pada kertas tipis, penuh dengan istilah ilmiah yang meragukan dan peringatan untuk "tidak menggunakan produk ini saat mengoperasikan alat berat, terutama jika alat berat tersebut adalah pemanggang roti antik atau mesin waktu pinjaman".
+
+Narator kisah ini—yang kebetulan adalah saya, sebuah entitas pengamat yang ditugaskan mencatat kejadian-kejadian aneh di sektor 7G alam semesta ini, dan yang diam-diam berharap Pak Man benar-benar beruntung karena saya bertaruh pada nasibnya dengan rekan kerja saya, sebuah nebula bernama Kevin—harus mengakui bahwa saya pun agak skeptis. Namun, tugas saya adalah melaporkan, bukan menghakimi (meskipun menghakimi jauh lebih menyenangkan).
+
+Malam itu, setelah mandi dan mengenakan piyama bergambar penguin favoritnya, Pak Man berdiri di depan cermin kamar mandi dengan botol parfum di tangan. Ia menarik napas dalam-dalam, memejamkan mata, dan menyemprotkan cairan itu ke lehernya. Seketika, ruangan itu dipenuhi aroma yang... kompleks. Ada sedikit bau rumput basah setelah hujan, diikuti oleh aroma samar ozon sebelum badai, sedikit bau buku tua, dan yang paling dominan, bau yang tak salah lagi mengingatkannya pada hamster peliharaan sepupunya yang sudah lama mati. Anehnya, tidak sepenuhnya tidak menyenangkan. Hanya... sangat, sangat aneh.
+
+"Yah," gumam Pak Man, membuka matanya dan menatap pantulan dirinya yang tampak sama bingungnya seperti sebelumnya. "Setidaknya aku tidak bau seperti keputusasaan lagi. Sekarang aku bau seperti... kebun binatang kecil yang dikelola oleh pustakawan?"
+
+Ia kemudian mengambil jimat brokoli jingga itu. Tombol biru kecil di batangnya tampak begitu menggoda. Pak Man menekannya. Tidak ada yang terjadi. Tidak ada suara klik, tidak ada lampu menyala, tidak ada getaran. Hanya tombol kecil yang diam. "Mungkin memang tidak berfungsi," pikir Pak Man, sedikit kecewa. Ia memasukkan jimat itu ke dalam saku piyama, tepat di sebelah ponselnya yang layarnya retak.
+
+## Rentetan Kejadian yang Mungkin Kebetulan (atau Mungkin Juga Tidak)
+
+Keesokan paginya, sesuatu yang tidak biasa terjadi. Saat berjalan menuju halte bus, Pak Man menemukan koin Rp1.000,- tergeletak di trotoar. "Wow!" serunya dalam hati, jantungnya berdegup sedikit lebih kencang. "Ini pasti karena parfumnya! Atau jimatnya!" Ia membungkuk untuk mengambilnya, tepat ketika seorang nenek tua dengan tongkat berseru, "Oh, itu dia koin keberuntunganku! Jatuh tadi!" Pak Man, merasa sedikit malu, menyerahkan koin itu kepada si nenek, yang memberinya permen jahe sebagai ucapan terima kasih. Permen jahe itu, sayangnya, sudah agak lengket dan tertutup bulu saku. Bukan awal keberuntungan yang gemilang.
+
+Namun, narator ini (saya) harus mencatat bahwa semangat Pak Man tidak surut. Ia menganggap kejadian itu sebagai "pemanasan kosmik". Di kantor, ia berjalan dengan langkah sedikit lebih ringan, mengabaikan tatapan aneh rekan-rekannya yang mungkin mencium aroma hamster dari arahnya.
+
+Kejadian "beruntung" berikutnya terjadi saat makan siang. Pak Man memesan nasi goreng spesial dari kantin kantor, yang terkenal karena tingkat kekecewaan yang konsisten. Namun hari itu, entah bagaimana, ia mendapatkan porsi ekstra ayam goreng tanpa diminta. "Lihat?" bisik Pak Man pada jimat brokoli di sakunya (ia memindahkannya dari piyama ke saku celana kerjanya). "Mulai bekerja!" Ia tidak menyadari bahwa porsi ekstra itu sebenarnya karena pegawai kantin baru yang salah menghitung jumlah ayam.
+
+Sore harinya, saat rapat evaluasi kinerja mingguan yang ditakuti semua orang, terjadi lagi keajaiban kecil. Tepat ketika Pak Jarwo, manajer departemen yang terkenal galak dan memiliki tatapan setajam silet baru, hendak memulai sesi pembantaian moralnya, tiba-tiba terdengar suara perut keroncongan yang sangat keras dari arah Pak Jarwo. Disusul dengan ekspresi panik dan lari terbirit-birit menuju toilet. Rapat dibatalkan. Seluruh departemen bersorak dalam hati. Pak Man tersenyum penuh arti. Ia yakin Aroma Keberuntungan Kuantum telah melepaskan gelombang psiko-akustik yang mengganggu sistem pencernaan Pak Jarwo. Kenyataannya? Pak Jarwo mencoba resep salad telur baru dari internet yang jelas-jelas merupakan ide buruk.
+
+Narator (masih saya, yang mulai berpikir mungkin ada sesuatu dengan produk Pumbleforth ini, meskipun logika saya berteriak tidak) memperhatikan pola ini. Setiap "keberuntungan" Pak Man selalu disertai penjelasan rasional yang sangat membosankan. Tapi Pak Man, yang kini sepenuhnya terhanyut dalam keyakinannya, mengabaikan semua itu. Ia mulai melihat tanda-tanda keberuntungan di mana-mana. Lampu lalu lintas hijau? Jimatnya bekerja! Menemukan stapler yang hilang di bawah tumpukan kertas? Kekuatan parfum! Tidak sengaja menumpahkan kopi ke celana rekan kerja yang menyebalkan? Alam semesta melindunginya!
+
+## Efek Samping Tak Terduga dari Nasib Baik (Versi Pak Man)
+
+Kepercayaan diri baru Pak Man mulai memanifestasikan dirinya dengan cara yang agak... eksentrik. Ia mulai menyapa mesin fotokopi dengan "Selamat pagi, Kawan Keberuntungan!", memberikan saran investasi kepada petugas kebersihan (yang sebagian besar melibatkan pembelian lebih banyak produk Profesor Pumbleforth), dan bersenandung lagu-lagu pop tahun 80-an dengan nada sumbang saat berjalan di koridor.
+
+Aroma parfumnya juga tampaknya memiliki efek samping yang tidak tercantum dalam brosur. Setiap kali Pak Man berada di dekat perangkat elektronik yang agak tua, perangkat itu akan mengeluarkan suara mendesis aneh atau mati sejenak. Komputer lamanya di kantor mulai menampilkan pesan error dalam bahasa Swahili kuno (setidaknya menurut Google Translate yang sama bingungnya). Dan yang paling aneh, semua kucing liar di sekitar kompleks apartemennya mulai mengikutinya pulang setiap malam, duduk dengan sabar di depan pintunya seolah menunggu instruksi.
+
+"Mereka bisa merasakan aura keberuntunganku," jelas Pak Man kepada tetangganya yang tampak khawatir, Bu Rumi, sambil mencoba mengusir seekor kucing belang tiga yang mencoba masuk ke dalam tas belanjaannya. Bu Rumi hanya mengangguk pelan dan cepat-cepat masuk ke apartemennya, mengunci pintu tiga kali.
+
+Profesor Pumbleforth sendiri tampaknya tidak terlalu peduli dengan efek samping ini. Ketika Pak Man menelepon layanan pelanggan (yang ternyata adalah nomor ponsel pribadi Profesor Pumbleforth), sang profesor hanya tertawa terbahak-bahak. "Ah, itu hanya 'resonansi kuantum minor', Tuan Supratman! Tanda bahwa matriks keberuntungan Anda sedang menyetel ulang! Kucing-kucing itu? Mungkin mereka tertarik pada ekstrak platipus! Platipus itu populer di kalangan kucing, kau tahu. Atau mungkin tidak. Siapa yang tahu pasti soal platipus?"
+
+Ponsel Pak Man juga mulai bertingkah aneh. Setiap kali ia menekan tombol biru di jimat brokoli (yang masih ia lakukan sesekali karena penasaran), layar ponselnya akan berkedip sebentar dengan pola titik-titik acak sebelum kembali normal. "Gangguan medan energi positif," gumam Pak Man dengan yakin.
+
+## Konfrontasi di Ruang Fotokopi (dan Penemuan Tak Sengaja)
+
+Keanehan Pak Man dan serangkaian "keberuntungannya" (yang sekarang termasuk memenangkan undian kantor berupa voucher diskon 5% untuk toko ban bekas dan menemukan sebungkus biskuit kedaluwarsa namun masih layak makan di laci meja kosong) mulai menarik perhatian Pak Jarwo, yang sudah pulih dari insiden salad telur tapi masih menyimpan dendam kesumat.
+
+Suatu sore, Pak Jarwo mencegat Pak Man di dekat mesin fotokopi, tempat Pak Man sedang mencoba meyakinkan mesin itu untuk mencetak dokumennya dengan "energi positif".
+
+"Supratman!" bentak Pak Jarwo, membuat Pak Man terlonjak kaget dan hampir menjatuhkan jimat brokolinya. "Apa-apaan ini semua? Aroma anehmu itu memenuhi seluruh lantai! Dan kudengar kau berbicara dengan peralatan kantor!"
+
+Pak Man menegakkan tubuhnya, mencoba memancarkan aura keberuntungan yang baru ditemukannya. "Ini adalah Aroma Keberuntungan Kuantum, Pak," jawabnya dengan nada sedikit menggurui. "Dan Jimat Probabilitas Positif ini membantu menyelaraskan..."
+
+"Omong kosong!" potong Pak Jarwo. "Kau bertingkah aneh sejak beberapa minggu terakhir. Aku curiga kau terlibat dalam sesuatu. Mungkin kau mata-mata dari perusahaan rival yang mencoba menyabotase produktivitas kita dengan bau hamstermu itu!"
+
+Saat mereka berdebat, dengan Pak Man mencoba menjelaskan fisika kuantum versinya sendiri dan Pak Jarwo semakin marah, tangan Pak Man tanpa sengaja menyenggol jimat brokoli di sakunya. Ia merasakan dorongan untuk menekan tombol biru itu lagi. Ia menekannya.
+
+Tidak ada yang terjadi.
+
+Atau begitulah kelihatannya.
+
+Tepat pada saat itu, mesin fotokopi di sebelah mereka, yang tadinya diam, tiba-tiba hidup dengan suara gemeretak keras. Layarnya berkedip-kedip liar, lalu mulai mencetak halaman demi halaman dengan kecepatan penuh. Tapi bukan dokumen Pak Man yang keluar. Yang keluar adalah salinan memo internal rahasia dari dewan direksi, berjudul "Rencana Restrukturisasi Radikal dan Optimalisasi Sumber Daya Manusia (Kode: Operasi Sapu Bersih)". Isinya? Rencana PHK massal yang akan memangkas separuh karyawan, termasuk Pak Jarwo dan, ironisnya, Pak Man sendiri.
+
+Kedua pria itu terdiam, menatap tumpukan kertas yang terus keluar dari mesin fotokopi dengan mata terbelalak. Mesin itu baru berhenti setelah mencetak sekitar 200 salinan memo tersebut, cukup untuk dibagikan ke seluruh lantai. Keheningan canggung menyelimuti ruangan, hanya dipecahkan oleh suara dengung mesin fotokopi yang kini kembali tenang dan bau samar hamster dari Pak Man.
+
+## Kesimpulan yang Agak Lembek (dan Mungkin Sedikit Berbau Brokoli)
+
+Memo rahasia itu, tentu saja, menyebabkan kekacauan total di Gedung Menara Birokrasi Megah Sentosa. Rencana PHK itu bocor ke media (diduga karena salah satu salinan memo tidak sengaja tertiup angin keluar jendela dan mendarat di pangkuan seorang reporter yang sedang makan siang di taman bawah). Dewan direksi panik, rencana dibatalkan, dan beberapa petinggi kehilangan pekerjaan mereka—termasuk Pak Jarwo, yang dianggap lalai karena membiarkan memo itu tercetak di mesin fotokopi departemennya.
+
+Dan Pak Man? Anehnya, ia selamat. Dalam kekacauan itu, semua orang terlalu sibuk untuk peduli pada pegawai rendahan yang bau hamster dan berbicara dengan mesin fotokopi. Ia bahkan dianggap sebagai pahlawan tanpa sengaja oleh beberapa rekan kerjanya karena "membongkar" rencana jahat itu. Tentu saja, Pak Man menganggap ini semua sebagai bukti pamungkas kehebatan Aroma Keberuntungan Kuantum dan Jimat Probabilitas Positif.
+
+Namun, narator yang bijaksana ini (masih saya, dan saya kalah taruhan dengan Kevin si Nebula karena ini lebih mirip kekacauan daripada keberuntungan murni) punya teori lain. Saya curiga tombol biru kecil di jimat brokoli itu bukanlah penerima sinyal keberuntungan kosmik. Saya curiga itu adalah pemancar Bluetooth jarak dekat yang sangat lemah, dirancang secara iseng oleh Profesor Pumbleforth (mungkin saat ia sedang bosan atau terlalu banyak mengendus produknya sendiri).
+
+Apa fungsinya? Mungkin untuk meretas perangkat elektronik terdekat yang keamanannya lemah dan membuatnya melakukan hal-hal acak. Seperti membuat komputer menampilkan pesan error aneh, atau mungkin... secara tidak sengaja memerintahkan mesin fotokopi yang terhubung ke jaringan kantor untuk mencetak dokumen terakhir yang ada di cache memorinya—dokumen rahasia yang mungkin baru saja dilihat atau dikirim oleh seseorang di dewan direksi?
+
+Apakah Aroma Keberuntungan Kuantum itu sendiri punya efek? Mungkin saja. Mungkin aroma hamster dan roti panggang gosong itu secara kimiawi membuat orang di sekitarnya sedikit lebih ceroboh atau mudah terdistraksi. Atau mungkin itu semua hanya plasebo raksasa yang bekerja pada pikiran Pak Man yang sudah matang untuk percaya pada apa saja.
+
+Akhir cerita ini, terus terang, agak ambigu. Pak Man terus menggunakan parfumnya (meskipun ia mulai mencampurnya dengan sedikit pewangi ruangan aroma pinus untuk menutupi bau hamsternya) dan membawa jimat brokolinya kemana-mana. Ia masih menemukan koin sesekali (yang mungkin memang dijatuhkan orang lain), mendapatkan porsi makanan ekstra karena kesalahan (yang ia anggap sebagai berkah), dan semua kucing di lingkungannya kini secara resmi menganggap teras apartemennya sebagai markas besar mereka.
+
+Apakah dia benar-benar lebih beruntung? Sulit dikatakan. Hidupnya masih cukup biasa, hanya saja sekarang sedikit lebih aneh dan berbau samar seperti sarapan pagi yang gagal dan hewan pengerat kecil. Profesor Pumbleforth sendiri sudah meluncurkan produk baru: "Kaus Kaki Kewaspadaan Finansial", yang diklaim bisa mendeteksi penipuan investasi melalui getaran statis. Mungkin Pak Man akan membelinya juga. Siapa tahu? Di alam semesta yang penuh dengan lubang jalan dan mesin faks kuno ini, apa pun bisa terjadi. Dan narator ini? Saya hanya bisa terus mencatat dan berharap taruhan saya berikutnya lebih berhasil. Mungkin saya akan bertaruh pada kaus kaki itu.
+
+---
+
+**Illustration:** "A slightly bewildered Indonesian office worker, Pak Man, stands triumphantly next to a malfunctioning photocopier spewing hundreds of secret memos titled 'Operasi Sapu Bersih'. In his pocket, a bright orange plastic broccoli amulet with a tiny blue button faintly glows. His grumpy boss, Pak Jarwo, looks on in apoplectic horror from the doorway. Wisps of strange greenish vapor rise from Pak Man's collar, smelling vaguely of hamster. Several cats are curiously peering from behind office furniture. Style: Absurdist cartoon, detailed, humorous."

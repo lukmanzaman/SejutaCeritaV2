@@ -1,0 +1,107 @@
+# Fenomena Serat Sintetis Spontan
+
+## Rutinitas Rak Minimarket yang Mengguncang Realitas
+
+Karsiman Wibowo bukanlah tipe orang yang Anda harapkan untuk memulai sebuah revolusi, apalagi revolusi yang melibatkan produk tekstil untuk kaki. Hari-harinya dihabiskan di bawah cahaya neon redup Minimarket Serba Pasti Ada, sebuah institusi lokal yang namanya lebih merupakan harapan daripada jaminan ketersediaan barang. Tugas utamanya adalah menata ulang rak-rak barang dengan presisi geometris yang membosankan, sesekali melayani pelanggan yang tampak sama lelahnya dengan lampu neon di atas kepala mereka, dan bermimpi tentang promosi menjadi “Kepala Seksi Penataan Biskuit Regal”, sebuah posisi yang, sejauh Karsiman tahu, belum pernah ada.
+
+Di waktu senggang—yang secara mengejutkan cukup banyak di Serba Pasti Ada—Karsiman mengasah bakat terpendamnya: sulap receh. Bukan jenis sulap yang melibatkan gergaji atau asisten berpakaian minim, melainkan jenis yang diajarkan di balik kotak sereal sarapan bergambar badut bermata juling. Trik favoritnya, "Koin Menghilang di Udara Tipis (atau di Balik Saku Anda)", seringkali berakhir dengan koin menggelinding di bawah rak gondola atau, pada satu kesempatan yang sangat memalukan, masuk ke dalam sanggul seorang pelanggan lansia yang sedang memilih acar bawang.
+
+Suatu Selasa sore yang lembap dan lengket, ketika satu-satunya suara di toko adalah dengungan lemari es minuman dan lalat buah yang mempertimbangkan kariernya di industri penerbangan, Karsiman memutuskan untuk mencoba lagi trik koin tersebut. Dengan konsentrasi penuh, ia menjentikkan koin seratus rupiah perak, membayangkan energi mistis mengalir dari ujung jarinya (seperti instruksi di kotak sereal). Namun, alih-alih menghilang secara elegan, koin itu meleset dari genggamannya, memantul dari kaleng kornet "Cap Daging Bahagia", dan menabrak piramida botol saus sambal super pedas "Gebrakan Mbah Gotho" dengan akurasi seorang penembak jitu yang sedang mabuk.
+
+Botol teratas, yang menyeimbangkan dirinya dengan kemiringan yang menentang hukum fisika dasar, terpelanting. Dalam gerak lambat yang hanya bisa diapresiasi oleh penonton film laga anggaran rendah, botol itu melayang di udara sejenak, memutar, sebelum akhirnya mendarat dengan bunyi 'splooosh' yang basah dan pedas tepat di atas tumpukan kaus kaki wol impor terbaru.
+
+Ini bukan sembarang kaus kaki wol. Ini adalah kaus kaki wol Antartika premium "Jejak Beku", yang menurut brosur promosi (yang dicetak sangat kecil hingga memerlukan mikroskop elektron untuk dibaca), ditenun dari bulu domba yang dibesarkan secara eksklusif dengan diet lumut bercahaya dan plankton Arktik. Di sudut labelnya, tersembunyi di antara instruksi pencucian yang rumit, terdapat serangkaian simbol aneh yang menyerupai coretan penguin mabuk. Karsiman selalu menganggapnya sebagai kesalahan cetak. Dia salah besar.
+
+## Reaksi Kimia Kaus Kaki dan Kelahiran Sebuah Tren
+
+Reaksi antara saus sambal "Gebrakan Mbah Gotho"—yang resep rahasianya konon melibatkan cabai dari lereng gunung berapi aktif dan sedikit ketidakpedulian terhadap peraturan keamanan pangan—dan serat wol Antartika yang secara kuantum tidak stabil itu sungguh spektakuler dan sama sekali tidak terduga.
+
+Awalnya, tidak terjadi apa-apa. Hanya ada noda merah menyala yang meresap ke dalam wol abu-abu kusam, menciptakan pola yang samar-samar mirip peta Kepulauan Galapagos jika dilihat dari sudut yang sangat spesifik oleh seseorang yang baru saja minum obat batuk terlalu banyak. Karsiman menghela napas lega, berpikir bencana terbesarnya hari itu hanyalah harus membersihkan kekacauan dan mungkin dipotong gaji untuk mengganti kaus kaki yang ternoda.
+
+Kemudian, kaus kaki sebelah kiri bergetar.
+
+Bukan getaran biasa seperti ponsel disetel ke mode senyap. Ini adalah getaran yang dalam, resonan, seolah-olah kaus kaki itu sedang membersihkan tenggorokannya atau mencoba mengingat lirik lagu kebangsaan. Lalu, dengan 'plop' lembut yang nyaris tak terdengar, kaus kaki kiri itu menghilang. Lenyap begitu saja.
+
+Karsiman mengedipkan mata. Mungkin lampu neon itu akhirnya benar-benar rusak dan menyebabkan halusinasi ringan. Dia membungkuk, mencari-cari di lantai, di bawah rak, bahkan di dalam sepatunya sendiri (Anda tidak pernah tahu). Tidak ada. Kaus kaki kiri itu benar-benar raib.
+
+Sebelum Karsiman sempat mempertimbangkan untuk memeriksakan kewarasannya ke klinik terdekat, terjadi 'plop' kedua, kali ini datang dari rak biskuit di seberang lorong. Di sana, terselip dengan rapi di antara kaleng biskuit wafer cokelat dan kaleng biskuit mentega bermotif kerajaan Inggris, duduklah kaus kaki kiri yang hilang itu. Masih sedikit lembap oleh saus sambal, tetapi tampak puas dengan lokasi barunya.
+
+Tepat pada saat itulah Ny. Puspita Rengganis melangkah masuk ke toko. Ny. Puspita adalah perwujudan dari kebosanan kelas atas yang kronis. Dengan tas tangan seharga mobil bekas dan kacamata hitam yang cukup besar untuk menyembunyikan identitas tiga mata-mata internasional, dia selalu mencari "pengalaman autentik" atau "getaran artistik" terbaru untuk dibagikan di akun media sosialnya yang memiliki pengikut lebih banyak daripada populasi beberapa negara kecil.
+
+Matanya yang terlatih untuk menangkap keanehan langsung tertuju pada kaus kaki di rak biskuit. "Oh, mon dieu! Karsiman, sayang!" serunya dengan nada yang biasanya digunakan orang untuk mengomentari lukisan abstrak yang sangat mahal atau kucing yang bisa bermain piano. "Ini... ini instalasi seni intervensi yang brilian! Subversi ruang ritel! Dialog antara tekstil domestik dan komoditas konsumsi massal! Siapa senimannya? Banksy? Atau mungkin... kamu?"
+
+Sebelum Karsiman bisa menjelaskan tentang kecelakaan saus sambal dan fisika kaus kaki yang meragukan, Ny. Puspita sudah mengeluarkan ponselnya yang bertatahkan kristal. "Ini harus diabadikan! Dunia perlu tahu!" Dia merekam kaus kaki di rak biskuit, menggeser ke arah Karsiman yang berdiri canggung dengan koin seratusan masih tergenggam erat, lalu kembali ke tumpukan kaus kaki di mana kaus kaki kanan kini mulai bergetar dengan antisipasi. Video itu diunggah dengan kecepatan kilat, disertai keterangan: "Menyaksikan kelahiran sebuah gerakan seni baru di Serba Pasti Ada! Karsiman, sang maestro kaus kaki, menantang persepsi kita tentang realitas. #SihirKausKaki #GebrakanKarsiman #SeniDiLorongMinimarket #Deep."
+
+Dalam beberapa jam, tagar #SihirKausKaki menjadi trending topic.
+
+## Fenomena Nasional dan Birokrasi yang Menggelikan
+
+Minimarket Serba Pasti Ada mendadak menjadi pusat perhatian nasional. Orang-orang berbondong-bondong datang, bukan untuk membeli kebutuhan sehari-hari, tapi untuk menyaksikan "Pertunjukan Kaus Kaki Karsiman". Mereka membawa kamera, tripod, bahkan beberapa membawa kursi lipat. Karsiman, yang kini dijuluki "Sang Maestro Kaus Kaki" oleh media, mendapati dirinya menjelaskan berulang kali tentang kecelakaan saus sambal, namun penjelasannya selalu dianggap sebagai bagian dari persona artistiknya yang rendah hati dan misterius.
+
+Fenomena ini dengan cepat menyebar ke luar minimarket. Orang-orang mulai bereksperimen di rumah. Forum online dipenuhi dengan tips dan trik: "Apakah saus tomat berfungsi?" (Tidak terlalu baik, hanya membuat kaus kaki lengket). "Bagaimana dengan kaus kaki nilon?" (Cenderung terbakar secara spontan jika terkena sambal jenis tertentu). "Bisakah kaus kaki memprediksi nomor lotre?" (Belum terbukti, tapi seorang pria di Bekasi mengklaim kaus kaki polyesternya berhasil menebak tiga angka terakhir plat nomor mobil tetangganya).
+
+Kekacauan domestik skala kecil merebak. Mesin cuci meledak karena campuran deterjen, pelembut kain, dan saus tiram. Laci-laci lemari pakaian ditemukan kosong, dengan jejak samar serat tekstil menuju jendela yang terbuka. Hewan peliharaan menjadi bingung; seekor kucing dilaporkan mencoba berkomunikasi dengan sepasang kaus kaki argyle menggunakan serangkaian meongan dan kedipan mata yang kompleks.
+
+Di tengah kehebohan ini, muncullah Profesor Zerumbul Zonk. Dengan jas lab putih bersih (yang tampak belum pernah melihat laboratorium sungguhan), kacamata tebal, dan gaya bicara yang memadukan jargon ilmiah dengan kebijaksanaan dukun pasar malam, Profesor Zonk dengan cepat menjadi "pakar kaus kaki kuantum" pilihan media. Di acara bincang-bincang pagi, ia menjelaskan fenomena tersebut dengan penuh percaya diri.
+
+"Anda lihat," katanya sambil menunjuk grafik rumit yang tampak seperti coretan anak TK yang diberi label 'Fluktuasi Vakum Serat Interdimensional', "kaus kaki wol Antartika ini memiliki struktur molekuler unik yang beresonansi dengan frekuensi tertentu dalam spektrum capsaicinoids yang ditemukan dalam saus sambal 'Gebrakan Mbah Gotho'. Ini menciptakan sebuah 'lubang cacing tekstil' sementara, memungkinkan kaus kaki untuk melakukan tunneling kuantum ke lokasi acak dalam radius sepuluh meter. Ini sains dasar, sungguh." Penjelasannya sama sekali tidak masuk akal, tetapi disampaikan dengan keyakinan sedemikian rupa sehingga pembawa acara hanya bisa mengangguk setuju sambil tersenyum kaku.
+
+Sementara itu, komunitas pesulap profesional merasa sangat terhina. "Ini pelecehan!" seru Mandragora The Magnificent, ketua Persatuan Pesulap Ilusionis Nusantara (PPIN), dalam konferensi pers yang diadakan di sebuah restoran cepat saji. "Kami berlatih bertahun-tahun untuk menyempurnakan seni misdirection, sleight of hand, dan mengeluarkan kelinci dari topi—yang mana, kelinci itu seringkali tidak kooperatif! Dan sekarang, orang-orang lebih terkesan dengan kaus kaki bau sambal yang berteleportasi? Di mana seninya? Di mana martabatnya?" Kelompok PPIN mengancam akan melakukan protes massal dengan menghilangkan semua sendok garpu di gedung DPR jika fenomena kaus kaki ini tidak dihentikan.
+
+Pemerintah, yang awalnya bingung, akhirnya memutuskan untuk bertindak. Bukan karena alasan keamanan atau sains, tetapi karena potensi birokrasi baru. Dibentuklah Departemen Urusan Keanehan dan Fenomena Tidak Terjelaskan (DUKFT), sebuah badan baru yang tampaknya terdiri dari pegawai negeri sipil yang dipindahkan dari departemen lain karena terlalu sering tidur di meja kerja atau memiliki hobi mengumpulkan staples bekas.
+
+Tindakan pertama DUKFT adalah mengeluarkan peraturan baru: semua kaus kaki yang menunjukkan "kemampuan berpindah tempat spontan" harus didaftarkan. Formulir Pendaftaran Kaus Kaki Berkemampuan Spontan (PKKBS) setebal 300 halaman, dicetak di atas kertas daur ulang berwarna kuning pucat, segera didistribusikan. Formulir ini meminta informasi rinci seperti "warna dominan kaus kaki saat istirahat", "frekuensi getaran pra-teleportasi (dalam Hertz)", "preferensi lokasi pendaratan (jika ada)", dan "riwayat hubungan kaus kaki dengan produk alas kaki lainnya". Setiap formulir harus diisi rangkap tujuh menggunakan tinta cumi-cumi segar dari Laut Arafura (tinta merek lain dianggap tidak sah) dan diserahkan langsung ke kantor DUKFT terdekat antara pukul 10:03 dan 10:17 pagi pada hari Rabu kedua setiap bulan ganjil.
+
+Sebagai "pencetus" fenomena ini, Karsiman Wibowo dibebani tanggung jawab untuk memastikan kepatuhan terhadap peraturan baru ini di Minimarket Serba Pasti Ada. Tiba-tiba, tugas menata kaleng sarden terasa seperti liburan yang menyenangkan.
+
+## Investigasi Amatir dan Rahasia Mbah Gotho
+
+Karsiman, yang kewalahan oleh birokrasi dan perhatian media yang tak henti-hentinya, memutuskan bahwa satu-satunya cara untuk mengakhiri kegilaan ini adalah dengan mencari tahu mengapa semua ini terjadi. Dia tidak sendirian dalam pencariannya.
+
+Ny. Puspita, yang kini secara de facto menjadi manajer humas dan media sosial Karsiman ("Kita perlu membangun brand 'Karsiman Kaus Kaki', sayang! Pikirkan merchandise!"), melihat ini sebagai peluang untuk konten eksklusif. Dia mulai mendokumentasikan "investigasi" mereka dengan serangkaian vlog berjudul "Mengungkap Misteri Serat Ajaib".
+
+Bantuan tak terduga datang dari GigaByte (nama asli: Agus Setiawan, tapi dia bersikeras dipanggil Giga), seorang peretas remaja lokal yang menghabiskan sebagian besar waktunya di sudut warung internet terdekat, didorong oleh minuman energi dan teori konspirasi. Giga yakin fenomena kaus kaki ini bukanlah kecelakaan atau seni, melainkan bukti adanya infiltrasi alien atau teknologi pemerintah rahasia. "Pikirkan saja, Man," katanya pada Karsiman lewat obrolan daring yang dienkripsi dengan buruk, "kaus kaki adalah benda yang paling dekat dengan kaki kita. Titik kontak utama! Mereka bisa memantau langkah kita, pola tidur kita, bahkan kadar keasaman keringat kita! Ini jelas operasi pengawasan canggih!"
+
+Giga mulai meneliti asal-usul kaus kaki "Jejak Beku". Setelah meretas server perusahaan tekstil Antartika (yang ternyata hanya sebuah blog WordPress yang dikelola oleh seorang pria bernama Steve di Selandia Baru), Giga menemukan bahwa wol tersebut memang berasal dari domba unik, tapi bukan karena diet lumut bercahaya. Wol itu secara tidak sengaja terkontaminasi oleh residu dari eksperimen geologi yang gagal di dekat peternakan domba tersebut. Dan simbol aneh di label? Giga berhasil menerjemahkannya menggunakan algoritma pemecah kode berbasis AI yang ia latih dengan lirik lagu dangdut koplo. Terjemahannya samar: "Peringatan: Dapat bereaksi tak terduga dengan zat pedas. Hindari kontak dengan paprika atau ambisi politik."
+
+Sementara itu, Ny. Puspita menggunakan koneksi sosialitanya untuk melacak Mbah Gotho, pembuat saus sambal legendaris. Ternyata, "Mbah" Gotho bukanlah seorang nenek tua bijaksana yang memasak di dapur berasap seperti yang dibayangkan banyak orang. Beliau adalah Dr. Gotama Adibrata, seorang fisikawan partikel pensiunan yang brilian namun eksentrik, yang setelah karir panjang meneliti quark dan gluon di akselerator partikel Eropa, memutuskan untuk mengabdikan masa pensiunnya pada tantangan yang lebih besar: menciptakan sambal paling pedas di alam semesta.
+
+"Ya, saya menambahkan sedikit... tendangan ekstra," aku Dr. Gotama ketika Karsiman dan Ny. Puspita (dengan Giga ikut serta melalui panggilan video di tablet Ny. Puspita) menemuinya di laboratorium dapurnya yang dipenuhi tabung reaksi, pembakar Bunsen, dan cobek batu raksasa. "Saya bereksperimen dengan resonansi capsaicin pada tingkat subatomik. Tujuannya adalah untuk merangsang reseptor rasa sakit dengan cara yang belum pernah terjadi sebelumnya. Efek sampingnya pada tekstil? Ah, itu anomali yang menarik. Mungkin terkait dengan entanglement kuantum... atau mungkin saya tidak sengaja menumpahkan sedikit larutan boson Higgs ke dalam batch terakhir. Sulit diingat."
+
+Penjelasan Dr. Gotama sama sekali tidak membantu dalam hal menghentikan fenomena tersebut, tetapi setidaknya memberikan konteks yang membingungkan. Kaus kaki itu adalah hasil dari kecelakaan sains ganda: wol yang terkontaminasi residu geologis bertemu dengan sambal yang ditingkatkan secara subatomik. Profesor Zerumbul Zonk, dengan teori lubang cacing tekstilnya, ternyata tidak sepenuhnya salah, hanya salah dalam detail, skala, dan hampir semua hal lainnya. Penjelasan ilmiah palsu Profesor Zonk hanyalah pengalih perhatian dari kebenaran yang jauh lebih aneh.
+
+## Festival Kaus Kaki dan Klimaks yang Basah
+
+DUKFT, dalam upayanya untuk "merayakan dan meregulasi" fenomena baru ini (dan mungkin juga untuk membenarkan anggaran mereka), memutuskan untuk menyelenggarakan "Festival Kaus Kaki Ajaib Nasional Pertama" di lapangan parkir sebuah pusat perbelanjaan yang agak terbengkalai di pinggiran kota. Acara ini dijanjikan akan menampilkan pameran kaus kaki bersejarah (termasuk replika kaus kaki yang diduga dikenakan oleh Gajah Mada saat Sumpah Palapa), lokakarya "Merajut Menuju Dimensi Lain" oleh Profesor Zonk, dan tentu saja, puncak acara: demonstrasi massal teleportasi kaus kaki oleh masyarakat umum.
+
+Karsiman diundang sebagai tamu kehormatan, sebuah gelar yang membuatnya merasa lebih seperti terdakwa daripada selebriti. Ny. Puspita sangat antusias, sudah merencanakan stan merchandise dengan gantungan kunci berbentuk kaus kaki mini. Giga memantau acara dari jarak jauh, yakin bahwa ini adalah jebakan alien/pemerintah.
+
+Hari festival tiba dengan cuaca cerah yang menipu. Ratusan orang berkumpul, membawa kaus kaki favorit mereka dan botol-botol kecil berisi berbagai macam saus dan sambal (meskipun DUKFT telah mengeluarkan daftar "Saus yang Disetujui Secara Resmi", banyak peserta membawa ramuan buatan sendiri). Atmosfernya meriah, sedikit tegang, dan berbau samar seperti cabai dan deterjen.
+
+Profesor Zonk naik ke panggung, siap memberikan ceramah pembukaan tentang "Etika Teleportasi Tekstil". Namun, sebelum ia bisa mengucapkan kalimat pertamanya, seorang petugas katering dari sponsor utama acara (sebuah merek es teh manis berperisa leci) tersandung kabel mikrofon, menyebabkan nampan besar berisi gelas-gelas es teh tumpah ke kerumunan di barisan depan—tepat mengenai para peserta yang sudah menyiapkan kaus kaki dan saus mereka.
+
+Reaksi antara es teh leci (yang mungkin juga mengandung pemanis buatan dengan struktur molekul yang tidak stabil), berbagai jenis saus, dan ratusan pasang kaus kaki (beberapa di antaranya mungkin juga wol Antartika selundupan) sungguh kacau balau.
+
+Kaus kaki mulai berteleportasi secara massal dan serampangan. Bukan hanya menghilang dan muncul kembali, tapi bertukar tempat satu sama lain, melesat di udara seperti peluru kendali mini, menghilang ke dalam tas belanjaan, muncul di dalam topi orang, dan bahkan mencoba menyusun diri menjadi formasi aneh di udara—satu kelompok tampak berusaha membentuk replika Menara Eiffel, sementara kelompok lain mencoba mengeja kata "BANTUAN" sebelum tercerai berai.
+
+Kepaniakan pecah. Orang-orang berteriak dan berlarian. Profesor Zonk, dalam upaya putus asa untuk mengendalikan situasi, mengeluarkan seruling bambu dari sakunya (mengapa seorang fisikawan kuantum gadungan membawa seruling bambu adalah misteri tersendiri) dan mulai meniupkan melodi yang sumbang. Anehnya, ini hanya membuat kaus kaki yang beterbangan mulai bergerak mengikuti irama yang tidak jelas, seperti sedang menari poco-poco kuantum.
+
+Di tengah kekacauan itu, Karsiman merasakan deja vu. Dia teringat akan trik sulap koin yang memulai semua ini. Dalam kepanikan murni, tanpa berpikir, tangannya secara otomatis melakukan gerakan yang telah ia latih ratusan kali. Menjentikkan koin seratusan yang entah bagaimana masih ada di sakunya sejak insiden pertama.
+
+Dan kali ini, berhasil.
+
+Koin itu menghilang dari tangannya. Bukan jatuh atau terpental. Lenyap begitu saja. Sesaat kemudian, terdengar bunyi 'klik' yang keras dari langit-langit tenda utama festival. Koin itu muncul kembali, entah bagaimana, tepat di tombol aktivasi darurat sistem sprinkler kebakaran.
+
+Dengan desisan keras, air menyembur dari pipa-pipa di atas kepala, membasahi seluruh lapangan parkir, para peserta yang panik, Profesor Zonk yang masih meniup serulingnya, dan tentu saja, ratusan kaus kaki yang sedang berdisko kuantum.
+
+Air dingin itu tampaknya menetralisir efek aneh dari campuran saus, teh leci, dan wol Antartika. Seketika, semua kaus kaki jatuh ke tanah dengan bunyi 'plop' basah yang menyedihkan. Teleportasi berhenti. Festival Kaus Kaki Ajaib Nasional berakhir dengan sangat basah dan antiklimaks.
+
+Tren sihir kaus kaki berakhir secepat dimulainya. Publik, yang mudah bosan, dengan cepat melupakan kaus kaki ajaib dan beralih ke kegemaran baru: mengumpulkan tutup botol limun soda retro langka bergambar hewan mitologi Jawa. DUKFT diam-diam dibubarkan, anggarannya dialihkan ke Komite Nasional Pelestarian Resep Nasi Goreng Tradisional.
+
+Karsiman kembali ke kehidupannya yang tenang di Minimarket Serba Pasti Ada, meskipun sekarang ia sedikit gemetar setiap kali harus menata rak kaus kaki atau melihat botol saus sambal. Ny. Puspita berhasil menerbitkan buku memoar laris berjudul "Kaus Kaki, Kuantum, dan Aku: Perjalanan Spiritual di Lorong Minimarket". Profesor Zerumbul Zonk, setelah skandal seruling bambu, beralih profesi dan membuka kursus online "Memahami Filsafat Timur Melalui Seni Menyulam Taplak Meja". Giga, yakin pemerintah telah menutupi insiden kaus kaki, kini fokus menyelidiki konspirasi besar di balik kelangkaan tutup botol limun bergambar Naga Gringsing.
+
+Dan Dr. Gotama Adibrata, alias Mbah Gotho? Ia tidak pernah sepenuhnya menyadari dampak global dari eksperimen sambalnya. Ia terus menyempurnakan resepnya di dapur laboratoriumnya, sesekali bertanya-tanya mengapa permintaan saus "Gebrakan Mbah Gotho" tiba-tiba melonjak tajam beberapa waktu lalu, sebelum akhirnya kembali normal. Ia mengangkat bahu, menambahkan sedikit antimateri ke dalam batch berikutnya (hanya untuk coba-coba), dan menyalakan radio untuk mendengarkan siaran favoritnya tentang teknik terbaru dalam budidaya jamur tiram hidroponik. Realitas, tampaknya, jauh lebih aneh daripada fiksi, terutama jika melibatkan kaus kaki dan sambal.
+
+---
+
+**Illustration:** "A chaotic outdoor festival scene. Hundreds of colorful socks are flying randomly through the air like confetti. In the center, a panicked, ordinary-looking man in a minimarket uniform (Karsiman) accidentally performs a coin magic trick. Nearby, a quirky socialite (Ny. Puspita) films the chaos gleefully with a jewel-encrusted phone. A man in a white lab coat (Professor Zonk) desperately plays a bamboo flute, seemingly trying to control the flying socks, which are vaguely dancing. People in the crowd are running in panic or staring in bewildered amusement as sprinklers suddenly spray water everywhere. The overall atmosphere is absurd, colorful, and wet."

@@ -1,0 +1,59 @@
+# Perihal Kantong Plastik Oranye dan Ketidaksengajaan yang Merepotkan
+
+## Sebuah Pagi yang Lebih Basah dari Biasanya
+
+Namaku Gunawan Pangaribuan, dan aku punya pengakuan. Aku adalah alasan mengapa selama tiga minggu yang ganjil di bulan Agustus lalu, separuh populasi kota ini terlihat seperti baru saja menginjak-injak tumpahan cat oranye saat mencoba menyelamatkan diri dari serangan flamingo yang marah. Ini bukan sesuatu yang kubanggakan. Atau mungkin sedikit. Sulit untuk memutuskannya, jujur saja. Semuanya dimulai, seperti kebanyakan bencana kecil dalam hidupku, di dalam perut logam Bis Kota Nomor 73B.
+
+Bis Nomor 73B bukanlah kendaraan biasa. Ia beroperasi berdasarkan prinsip-prinsip yang lebih mirip teori kemungkinan kuantum daripada jadwal transportasi publik. Kadang ia muncul tiga kali dalam lima menit, kadang ia menghilang selama dua hari, diduga sedang melakukan perjalanan spiritual ke dimensi lain di mana konsep waktu lebih fleksibel. Para penumpangnya adalah koleksi individu yang sama eksentriknya. Ada Ibu Partini yang selalu merajut syal sepanjang galaksi Bima Sakti, Pak Bejo yang yakin bahwa sinyal Wi-Fi adalah bentuk komunikasi alien, dan seorang pemuda yang hanya dikenal sebagai "Si Topi Ember" karena... yah, tebak saja. Aku sendiri? Aku hanyalah Gunawan, pria yang mencoba mencapai kantor akuntansinya tepat waktu, sebuah ambisi yang seringkali terbukti sama realistisnya dengan mengajari ikan mas bermain catur.
+
+Pagi itu istimewa. Hujan turun bukan lagi dalam bentuk tetesan, melainkan seperti seseorang di atas sana sedang mengosongkan kolam renang berukuran Olimpiade dengan ember bocor raksasa. Aku berhasil mencapai halte dengan kondisi basah kuyup yang membuat spons cuci piring paling berpengalaman pun akan merasa minder. Yang terparah adalah sepatuku. Sepatu kulit imitasi kesayanganku yang kubeli saat diskon akhir tahun kini lebih mirip dua wadah air keruh daripada alas kaki.
+
+Naik ke Bis 73B, aku mendapati genangan air kecil terbentuk di sekitarku setiap kali aku bergerak. Ini memalukan. Aku bisa merasakan tatapan kasihan (atau mungkin jijik?) dari Ibu Partini, yang rajutannya tampak bergidik sedikit. Pak Bejo bergumam sesuatu tentang konspirasi cuaca yang melibatkan satelit pengendali pikiran. Aku harus melakukan sesuatu.
+
+Di tasku, di antara bekal makan siang (roti lapis selai nanas dan ikan teri, jangan tanya) dan novel detektif yang plotnya lebih membingungkan dari instruksi perakitan furnitur Swedia, ada harta karun: dua kantong plastik bekas dari Supermarket "Murah Meriah Jaya Abadi". Warnanya oranye terang yang khas, jenis oranye yang biasanya hanya ditemukan pada kerucut lalu lintas atau matahari terbenam di planet Mars yang sedang mengalami krisis identitas. Tanpa pikir panjang, didorong oleh keputusasaan dan keinginan untuk menghentikan lantai bis menjadi danau pribadi, aku melepas sepatuku yang basah, memasukkannya ke dalam satu kantong, lalu membungkus masing-masing kakiku (yang masih berkaus kaki basah) dengan kantong plastik oranye yang tersisa. Aku mengikatnya erat-erat di pergelangan kaki dengan simpul ganda yang rumit, hasil dari pengalaman bertahun-tahun mengikat tali sepatu yang selalu lepas.
+
+Aku bersandar, merasa sedikit lebih baik. Lantai di sekitarku kini kering. Kaus kakiku mungkin masih terasa seperti spons dingin yang menyedihkan, tapi setidaknya aku tidak lagi menciptakan ekosistem baru di bawah kursiku. Aku melirik ke sekeliling. Anehnya, tidak ada yang tertawa. Ibu Partini hanya mengangguk pelan, seolah ini adalah pemandangan paling wajar di dunia. Pak Bejo malah terlihat mencatat sesuatu di buku kecilnya. Si Topi Ember... yah, dia tetap memakai embernya. Mungkin standar keanehan di Bis 73B memang sudah terlalu tinggi. Aku menghela napas lega, sama sekali tidak menyadari bahwa roda ketenaran yang absurd baru saja mulai berputar.
+
+## Efek Kupu-Kupu Berwarna Oranye
+
+Yang tidak kuketahui saat itu adalah kehadiran sosok penting di sudut bis: Siska "Trendsetter" Wijayanti. Siska adalah tipe orang yang bisa membuat memakai saringan teh sebagai kalung terlihat seperti puncak haute couture di Instagram-nya. Dia memiliki "mata" untuk tren, atau lebih tepatnya, kemampuan luar biasa untuk meyakinkan ribuan pengikutnya bahwa apa pun yang dia anggap keren memang keren, tidak peduli seberapa tidak masuk akalnya.
+
+Rupanya, Siska sedang mengalami "blok kreatif". Dia mencari inspirasi untuk unggahan berikutnya, sesuatu yang edgy, urban, dan autentik. Dan kemudian, dia melihatku. Dia tidak melihat Gunawan Pangaribuan yang malang dengan kaki basah. Dia melihat sebuah statement. Sebuah pernyataan berani melawan konvensi alas kaki! Sebuah simbol perlawanan terhadap cuaca buruk! Sebuah metafora visual tentang jiwa urban yang terbungkus dalam kepompong konsumerisme (kantong Supermarket Murah Meriah Jaya Abadi, ingat?).
+
+Dia mengeluarkan ponselnya yang lebih canggih dari komputer pengendali misi Apollo, mengambil beberapa foto candid kakiku yang terbungkus plastik oranye dari sudut yang artistik, menambahkan filter hitam-putih dramatis (kecuali pada bagian kantong plastiknya, yang dibiarkan berwarna oranye menyala), dan mengunggahnya dengan tagar #UrbanSurvivalChic, #OrangeFeetRevolution, dan #BisKotaCouture.
+
+Aku? Aku sama sekali tidak tahu. Aku sibuk mencoba mengabaikan rasa dingin lembap di kakiku dan merenungkan apakah selai nanas dan ikan teri benar-benar kombinasi yang baik (jawabannya: tidak terlalu).
+
+Dalam beberapa jam, unggahan Siska meledak. Ribuan 'like'. Ratusan komentar. "Jenius!" seru seorang pengguna. "Sangat post-modern!" timpal yang lain. "Di mana aku bisa mendapatkan kantong plastik oranye itu?" tanya seorang fashionista putus asa.
+
+Keesokan harinya, aku melihatnya. Seorang remaja di halte bis dengan bangga membungkus sepatu kets mahalnya dengan kantong plastik oranye. Lalu dua orang. Lalu seorang wanita karir dengan setelan rapi, menyeimbangkan tas laptop dan kaki berplastik oranye. Supermarket Murah Meriah Jaya Abadi tiba-tiba kehabisan stok kantong plastik oranye mereka. Orang-orang mulai menjualnya di pasar gelap daring dengan harga fantastis.
+
+Tren ini menyebar seperti wabah mode yang tak terhentikan. Orang-orang tidak hanya memakainya di bis. Mereka memakainya ke kantor, ke mal, ke pesta pernikahan. Muncul tutorial di YouTube tentang "Cara Mengikat Simpul Kantong Plastik Pangaribuan" (rupanya simpul gandaku yang rumit itu dianggap bagian penting dari estetika). Desainer lokal meluncurkan koleksi "Urban Grit" yang menampilkan sepatu bot kulit mahal dengan aksen... potongan kantong plastik oranye.
+
+## Puncak Ketenaran yang Licin
+
+Aku menjadi semacam selebriti lokal yang tidak disengaja. Seseorang mengenali sepatuku yang kini kering (dan tidak lagi dibungkus plastik) di bis. "Itu dia! Sang Pelopor Kaki Oranye!" serunya. Tiba-tiba aku dikerumuni. Orang-orang meminta tanda tangan di kantong plastik mereka. Mereka bertanya tentang "inspirasi filosofis" di balik tindakanku.
+
+"Saya hanya tidak mau kaus kaki saya basah," jawabku jujur.
+
+Mereka tertawa. "Ah, sangat rendah hati! Metafora yang dalam tentang menolak kelembapan eks... eh, maksudku, kelembapan masyarakat modern!" kata seorang pria berkacamata tebal yang memperkenalkan dirinya sebagai kritikus mode semiotika.
+
+Aku diwawancarai oleh stasiun TV lokal. Pembawa acaranya, seorang wanita dengan rambut yang ditata begitu kaku hingga tampak bisa membelah atom, bertanya dengan nada serius, "Bapak Gunawan, apa pesan yang ingin Anda sampaikan kepada dunia melalui revolusi oranye Anda?"
+
+Aku tergagap. "Pesan? Uh... mungkin... selalu bawa kantong plastik cadangan? Berguna untuk banyak hal. Membungkus bekal, misalnya. Atau... kaki?"
+
+Wawancara itu menjadi viral karena dianggap sebagai puncak humor satir yang disengaja. Aku dipuji karena "kecerdasan kering" dan "kritik sosial yang menyamar sebagai kepolosan". Aku mulai bertanya-tanya apakah aku benar-benar jenius yang menyamar, atau hanya orang paling beruntung (atau sial?) di kota ini. Sejujurnya, aku mulai menikmati sedikit perhatian itu. Aku bahkan mencoba mengulanginya – suatu hari aku sengaja memakai dua kaus kaki belang-belang yang berbeda mencolok di Bis 73B. Tidak ada yang peduli. Hari lain, aku mencoba membawa bekal makan siangku dalam sangkar burung antik. Ibu Partini hanya memberiku tatapan aneh sebelum kembali ke rajutannya yang tak berujung. Rupanya, petir mode absurd tidak menyambar dua kali.
+
+Namun, ada sesuatu yang menggangguku. Di tengah semua kegilaan "Kaki Oranye", aku perhatikan ada detail lain dalam foto viral Siska yang asli, sesuatu yang biasanya terpotong atau diabaikan. Di latar belakang fotoku di bis, tepat di atas kepalaku, ada stiker iklan lama yang sudah pudar untuk produk pembersih toilet bernama "Kilat Jamban". Entah bagaimana, dalam beberapa foto yang beredar, fokusnya tampak lebih pada stiker itu daripada kakiku. Dan yang lebih aneh, aku mulai melihat orang-orang menempelkan stiker "Kilat Jamban" (yang entah mereka dapat dari mana) di tas mereka, di laptop mereka, bahkan sebagai tato temporer. Apakah mungkin... tren sebenarnya bukanlah kakiku?
+
+## Senjakala Oranye dan Misteri Kilat Jamban
+
+Seperti semua tren yang lahir dari ketidaksengajaan dan kesalahpahaman massal, era "Kaki Oranye" berakhir secepat ia dimulai. Suatu hari, kantong plastik oranye itu keren. Keesokan harinya, sama sekali tidak. Digantikan oleh tren baru yang melibatkan memakai kacamata renang di dalam ruangan (jangan tanya aku, aku tidak terlibat kali ini). Supermarket Murah Meriah Jaya Abadi kembali menumpuk kantong plastik oranye mereka yang tidak laku. Para fashionista diam-diam menyimpan sepatu bot beraksen plastik mereka di bagian belakang lemari.
+
+Aku kembali menjadi Gunawan Pangaribuan, akuntan biasa yang naik Bis Nomor 73B. Kehidupan kembali normal, atau setidaknya senormal mungkin di bis yang jadwalnya ditentukan oleh lemparan dadu kosmik. Namun, misteri itu tetap ada. Apakah Siska, sang Trendsetter, sengaja mengalihkan perhatian ke kakiku untuk menutupi obsesinya yang baru ditemukan pada estetika iklan pembersih toilet vintage? Apakah simpul gandaku yang rumit itu, bukan kantongnya, yang sebenarnya ditiru orang? Atau mungkin, hanya mungkin, ekspresi wajahku yang bosan dan sedikit putus asa saat itu—tertangkap sempurna dalam foto Siska—yang secara tidak sadar beresonansi dengan jiwa kolektif kota yang lelah ini, dan kantong plastik oranye hanyalah aksesori yang kebetulan ada di sana?
+
+Aku tidak akan pernah tahu pasti. Aku hanyalah narator yang tidak bisa diandalkan dalam kisah hidupku sendiri, terjebak antara keinginan untuk menjadi biasa dan godaan ketenaran yang tidak disengaja. Satu hal yang pasti: aku masih membawa kantong plastik cadangan di tasku. Bukan untuk kakiku, tentu saja. Tapi untuk membungkus roti lapis selai nanas dan ikan teriku. Beberapa hal, betapapun anehnya, tidak pernah berubah. Dan kadang-kadang, di tengah keheningan Bis 73B yang bergoyang, aku bersumpah aku melihat Pak Bejo diam-diam menempelkan stiker kecil "Kilat Jamban" di buku catatannya. Mungkin tren sebenarnya baru saja dimulai.
+
+---
+
+**Illustration:** "A slightly bewildered, ordinary Indonesian man (Gunawan Pangaribuan) sitting on a public bus (Bus 73B). His feet are absurdly wrapped in bright orange plastic grocery bags from a fictional supermarket 'Murah Meriah Jaya Abadi', tied with complex knots. Other eccentric passengers surround him: an old lady knitting an impossibly long scarf, a man obsessively writing in a notebook (Pak Bejo), another man wearing a bucket on his head. Outside the window, rain is pouring heavily. In the background, slightly out of focus, is a faded, vintage-style advertisement sticker for a toilet cleaner called 'Kilat Jamban'. The overall style should be humorous, slightly surreal, and capture the mundane absurdity of the situation, reminiscent of a quirky indie comic."

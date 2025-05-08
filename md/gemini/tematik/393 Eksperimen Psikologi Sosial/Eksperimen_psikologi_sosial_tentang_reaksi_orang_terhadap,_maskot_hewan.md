@@ -1,0 +1,131 @@
+# Insiden Panda Merah Berpita di Lorong Ketidakpastian
+
+## Sebuah Prolog Mengenai Ambisi dan Bulu Sintetis
+
+Di sudut paling terlupakan dari Universitas Negeri Entah-Berantah, terjepit di antara laboratorium kimia yang secara berkala mengeluarkan asap berwarna jingga terang dan ruang arsip yang dijaga oleh seorang pria yang yakin bahwa staples adalah bentuk komunikasi alien, berdirilah Departemen Psikologi Sosial. Departemen ini, seperti banyak departemen akademis lainnya, dijalankan dengan anggaran yang tampaknya dihitung berdasarkan jumlah rata-rata serat karpet yang rontok per tahun fiskal, dan dipimpin oleh individu-individu yang dedikasinya pada ilmu pengetahuan hanya disaingi oleh kemampuan mereka untuk mengabaikan noda kopi mencurigakan di langit-langit kantor mereka.
+
+Salah satu bintang (atau mungkin lebih tepatnya, nebula gas yang berpotensi meledak) di departemen ini adalah Profesor Quentin Quibble. Profesor Quibble adalah pria dengan kacamata tebal yang selalu sedikit miring, dasi kupu-kupu yang tampaknya memiliki pikirannya sendiri, dan ambisi yang membumbung setinggi layang-layang yang tersangkut di kabel listrik bertegangan tinggi. Obsesi terbarunya, yang telah menghabiskan sebagian besar dana penelitian departemen yang sudah sekarat itu, adalah "Studi Komprehensif Mengenai Respon Afektif dan Kognitif Manusia Terhadap Entitas Antropomorfik Non-Primat dalam Konteks Intervensi Komersial Simulatif"—sebuah judul yang begitu panjang dan berbelit-belit sehingga sekretaris departemen, seorang wanita bernama Puan Larasati yang memiliki kesabaran setipis kertas tisu murah, telah mengusulkan untuk menyingkatnya menjadi "Proyek Maskot Aneh". Usulannya, tentu saja, ditolak mentah-mentah oleh Profesor Quibble yang merasa bahwa jargon ilmiah adalah benteng terakhir peradaban melawan barbarisme deskripsi yang jelas.
+
+Inti dari Proyek Maskot Aneh—maaf, maksud saya, Studi Komprehensif Profesor Quibble—adalah sebuah kostum. Bukan sembarang kostum, melainkan kostum panda merah seukuran manusia dewasa, lengkap dengan ekor berbulu lebat, telinga yang sedikit terkulai di satu sisi (hasil dari insiden tak terjelaskan yang melibatkan pintu putar dan seorang kurir pizza yang terlalu bersemangat), dan ekspresi wajah yang membeku dalam keadaan antara keterkejutan ringan dan kebingungan mendalam. Kostum ini, yang dijuluki Reginald oleh tim peneliti (yang terdiri dari Profesor Quibble sendiri dan siapa saja yang cukup sial untuk berjalan melewati kantornya saat dia sedang membutuhkan "sukarelawan"), adalah kunci untuk membuka misteri bagaimana manusia bereaksi ketika didekati oleh makhluk berbulu yang mencoba menjual sesuatu yang sama sekali tidak relevan.
+
+Dan di sinilah Bartholomew "Barty" Bumble masuk ke dalam cerita. Barty adalah mahasiswa psikologi tingkat akhir yang nasibnya tampaknya dikendalikan oleh serangkaian kesialan kecil yang berpuncak pada dirinya yang setuju—dalam momen kelemahan yang disebabkan oleh kombinasi kurang tidur, kafein berlebih, dan janji nilai A yang menggiurkan—untuk menjadi operator Reginald. Tugasnya sederhana, menurut Profesor Quibble: kenakan kostum, dekati subjek eksperimen di lorong yang telah ditentukan, sodorkan brosur tentang produk fiktif (kali ini adalah "Asuransi Jiwa Komprehensif untuk Alpaka Peliharaan"), dan biarkan Profesor mengamati reaksi dari balik cermin satu arah yang aman.
+
+Barty, saat ini berdiri di dalam ruang persiapan kecil yang berbau seperti campuran pengharum ruangan aroma pinus yang gagal dan keputusasaan akademis, menatap kostum Reginald dengan perasaan yang sama seperti seseorang menatap seekor kalajengking yang baru saja merangkak keluar dari roti isi mereka. Kostum itu tidak hanya tampak konyol, tetapi juga mengeluarkan aroma samar kaus kaki basah yang telah difermentasi dalam ambisi yang gagal. Ditambah lagi, Profesor Quibble, dalam antusiasmenya yang meluap-luap, telah menambahkan "fitur" baru: serangkaian tombol misterius di bagian dalam lengan kanan kostum.
+
+"Ingat, Barty," kata Profesor Quibble, menyetel dasi kupu-kupunya yang sekali lagi mencoba melarikan diri dari lehernya, "Tombol hijau untuk kipas internal, tombol biru untuk efek suara 'cekikikan ramah'—gunakan dengan hemat—dan tombol... uh... tombol berwarna puce itu?" Profesor Quibble menyipitkan mata, seolah mencoba mengingat fungsi sesuatu yang seharusnya tidak pernah dipasang. "Ah, ya. Itu... itu untuk situasi darurat yang sangat, sangat spesifik. Sebaiknya jangan disentuh sama sekali. Anggap saja itu hiasan. Ya, hiasan berwarna puce yang menarik."
+
+Barty menelan ludah. Warna puce—warna antara ungu kecoklatan pucat yang membangkitkan citra memar lama atau saus prem yang sudah kedaluwarsa—tidak tampak seperti warna yang dipilih untuk hiasan. Itu tampak seperti warna yang dipilih untuk sesuatu yang akan Anda sesali karena telah menekannya. Namun, prospek nilai A dan ancaman tersirat untuk harus mengulang mata kuliah Metodologi Penelitian Lanjutan sudah cukup untuk mendorongnya masuk ke dalam perut berbulu Reginald.
+
+"Saya hanya berharap ini cepat selesai, Prof," gumam Barty, suaranya teredam oleh kepala panda merah raksasa yang kini membungkus kepalanya seperti helm selam berbulu. "Dan semoga subjeknya bukan orang yang membawa semprotan merica."
+
+Profesor Quibble tertawa kecil, tawa yang terdengar seperti kerikil yang digerogoti di dalam kaleng biskuit kosong. "Jangan khawatir, Barty! Subjek pertama kita adalah Agnes Periwinkle, pensiunan pustakawati. Apa hal terburuk yang bisa terjadi?"
+
+Narator cerita ini, yang kebetulan memiliki akses ke catatan masa depan yang agak kabur dan cenderung melebih-lebihkan, hanya bisa tersenyum tipis. Oh, Profesor Quibble. Anda tidak tahu betapa salahnya Anda.
+
+## Pertemuan Pertama di Lorong Beraroma Ambigu
+
+Lorong tempat eksperimen berlangsung adalah koridor panjang dan remang-remang yang menghubungkan sayap timur Departemen Psikologi dengan apa yang secara resmi dikenal sebagai "Fasilitas Penyimpanan Peralatan Eksperimental Usang" tetapi lebih sering disebut sebagai "Tempat Barang Rongsokan Berhantu". Lorong ini memiliki reputasi tersendiri; beberapa mahasiswa mengklaim pernah mendengar suara bisikan aneh di malam hari (yang kemungkinan besar adalah suara pipa air tua), sementara yang lain bersumpah melihat bayangan bergerak di sudut mata mereka (yang hampir pasti adalah tikus laboratorium yang berhasil kabur). Pencahayaan yang redup dan aroma campuran debu, disinfektan murah, dan jejak samar formaldehida dari masa lalu menciptakan atmosfer yang sempurna untuk studi tentang ketidaknyamanan sosial.
+
+Di salah satu ujung lorong, tersembunyi di balik pintu bertanda "Ruang Observasi Gamma" (nama yang jauh lebih mengesankan daripada kenyataannya, yaitu lemari sapu yang dimodifikasi), Profesor Quibble duduk dengan penuh semangat di depan panel kaca besar. Ini seharusnya menjadi cermin satu arah, memungkinkan dia mengamati subjek tanpa terlihat. Namun, karena kesalahan pemasangan yang melibatkan instruksi manual dalam bahasa Swahili, seorang teknisi yang sedang patah hati, dan kemungkinan sabotase halus oleh saingan akademis Profesor Quibble (atau mungkin hanya kecerobohan murni, sulit dibedakan di lingkungan ini), cermin itu sebenarnya dipasang terbalik. Siapapun yang berjalan di lorong bisa dengan jelas melihat Profesor Quibble yang sedang membungkuk, mencatat dengan antusias di buku catatannya, sesekali menyesuaikan kacamatanya yang miring dengan ekspresi konsentrasi ilmiah yang intens. Fakta ini, tentu saja, sama sekali tidak disadari oleh Profesor Quibble.
+
+Di ujung lain lorong, pintu lift berdenting pelan, mengumumkan kedatangan subjek pertama: Agnes Periwinkle. Agnes adalah seorang wanita bertubuh kecil dengan rambut putih keperakan disanggul rapi, kacamata berbingkai runcing bertengger di hidungnya, dan ekspresi wajah yang menunjukkan bahwa dia telah melihat segala macam kekacauan di masa jayanya sebagai pustakawati dan tidak terkesan oleh sebagian besar darinya. Dia berjalan dengan langkah mantap dan terukur, tas tangannya digenggam erat seolah berisi rahasia negara atau, lebih mungkin, katalog kartu perpustakaan yang sangat terorganisir.
+
+Di tengah lorong, menunggu dengan jantung berdebar di dalam sangkar tulang rusuknya (dan sangkar kostum Reginald), Barty/Reginald menarik napas dalam-dalam, atau setidaknya mencoba. Udara di dalam kostum terasa pengap dan hangat, meskipun suhu lorong sebenarnya cukup sejuk. Dia bisa merasakan keringat mulai mengalir di punggungnya, membuat lapisan bulu sintetis terasa semakin tidak nyaman. Dia menggenggam setumpuk brosur "Asuransi Jiwa Komprehensif untuk Alpaka Peliharaan" dengan cakarnya yang besar dan kikuk. Brosur itu menampilkan gambar seekor alpaka yang tersenyum lebar (sesuatu yang secara biologis tidak mungkin dilakukan alpaka) di bawah slogan "Karena Sahabat Berbulu Anda Layak Mendapatkan Perlindungan Terbaik!"
+
+Saat Agnes mendekat, Barty/Reginald melangkah maju, mencoba meniru gaya berjalan ceria dan ramah yang telah dilatih Profesor Quibble padanya (latihan yang sebagian besar melibatkan Profesor Quibble yang melompat-lompat sambil menirukan suara cekikikan, membuat beberapa mahasiswa pascasarjana mempertanyakan kewarasan pemimpin departemen mereka).
+
+"Selamat siang, Nyonya!" suara Barty keluar, teredam dan sedikit melengking karena akustik kepala panda merah. "Apakah Anda sudah memikirkan masa depan finansial... eh... alpaka Anda?"
+
+Agnes Periwinkle berhenti. Dia tidak tampak terkejut. Dia tidak tampak geli. Dia bahkan tidak tampak bingung. Sebaliknya, dia memiringkan kepalanya sedikit, matanya yang tajam di balik kacamata runcing menyapu sosok Reginald dari kepala hingga ekor. Ada jeda yang panjang dan agak menegangkan, hanya diisi oleh suara dengungan samar lampu neon di atas dan detak jantung Barty yang berdebar kencang di telinganya sendiri.
+
+"Pertama-tama," kata Agnes akhirnya, suaranya datar dan penuh otoritas seperti seseorang yang terbiasa menyuruh remaja berisik diam di ruang baca. "Postur Anda buruk. Panda merah seharusnya tidak membungkuk seperti itu. Itu menunjukkan kurangnya kepercayaan diri pada produk yang Anda tawarkan."
+
+Barty/Reginald tertegun. Ini tidak ada dalam skenario.
+
+"Dan kedua," lanjut Agnes, melangkah lebih dekat dan menunjuk ke jahitan di lengan kostum Reginald. "Jahitan ini. Sangat tidak rapi. Apakah ini produk massal murahan? Saya tidak akan mempercayakan masa depan finansial, bahkan seekor alpaka pun, pada entitas yang tidak bisa menjahit lengan dengan benar."
+
+Di Ruang Observasi Gamma (yang sebenarnya adalah Panggung Observasi Gamma), Profesor Quibble mengerutkan kening. "Menarik," gumamnya, mencatat dengan cepat. "Subjek menunjukkan fiksasi pada detail superfisial sebagai mekanisme pertahanan terhadap stimulus yang tidak dikenal. Klasik. Mungkin ada elemen projection juga, mengkritik penampilan maskot sebagai cerminan ketidakamanan internalnya sendiri..." Dia sama sekali tidak menyadari bahwa Agnes mungkin hanya seorang wanita tua yang sangat jeli dan kritis.
+
+"Tapi... tapi ini tentang asuransi alpaka!" seru Barty/Reginald, mencoba mengembalikan percakapan ke jalur yang benar. "Sangat penting! Bagaimana jika alpaka Anda tersedak wortel eksotis? Atau terlibat dalam perselisihan perbatasan dengan llama tetangga?"
+
+Agnes mendengus pelan, suara yang bisa membekukan lahar panas. "Anak muda," katanya, meskipun dia hanya melihat kepala panda merah rapsasa. "Saya menghabiskan empat puluh tahun mengelola bagian fiksi ilmiah dan fantasi di perpustakaan pusat. Saya tahu lebih banyak tentang makhluk imajiner dan skenario mustahil daripada yang bisa Anda bayangkan. Dan izinkan saya memberi tahu Anda, panda merah yang menjual asuransi alpaka bahkan tidak masuk akal dalam standar fiksi kelas B."
+
+"Tapi panda merah itu nyata!" protes Barty/Reginald. "Dan alpaka juga!"
+
+"Secara individual, ya," balas Agnes. "Tetapi kombinasi ini? Dalam konteks finansial? Absurd. Mengapa bukan kapibara yang menjual reksa dana? Atau wombat yang menawarkan hipotek? Setidaknya ada aliterasi di sana. Ini hanya... malas."
+
+Argumen yang aneh dan semakin memanas ini mulai menarik perhatian. Seorang mahasiswa yang membawa tumpukan buku tebal melambat saat melewati lorong, melirik ke arah panda merah yang berdebat sengit dengan seorang wanita tua tentang kelayakan zoologis dari strategi pemasaran, lalu melirik ke arah Profesor Quibble yang terlihat jelas di balik "cermin satu arah", mencatat dengan penuh semangat seolah sedang menyaksikan penemuan abad ini. Mahasiswa itu menggelengkan kepalanya pelan dan mempercepat langkahnya. Mungkin sudah waktunya pindah jurusan.
+
+## Eskalasi Termal dan Aroma Tak Terduga
+
+Udara di dalam kostum Reginald kini terasa seperti sauna pribadi yang diisi dengan aroma kepanikan dan bulu sintetis. Barty merasa pusing. Perdebatan dengan Agnes Periwinkle tentang logika pemasaran antarspesies telah berlangsung selama tujuh menit yang terasa seperti tujuh tahun geologis. Argumen Agnes semakin tajam dan spesifik, menyentuh topik-topik seperti tingkat metabolisme rata-rata alpaka, preferensi habitat panda merah, dan sejarah singkat penipuan asuransi yang melibatkan hewan peliharaan eksotis. Barty kehabisan akal dan oksigen.
+
+"Dengar, Nyonya Periwinkle," desahnya, suaranya semakin teredam. "Ini hanya... ini hanya brosur. Ambil saja satu."
+
+"Mengambil brosur menyiratkan tingkat ketertarikan tertentu," balas Agnes tegas. "Dan saya tidak tertarik pada proposisi yang secara fundamental cacat secara konseptual. Selain itu," dia menambahkan, menyipitkan mata ke arah termostat kuno yang menempel di dinding lorong, "apakah hanya saya, atau suhu di lorong ini tiba-tiba menurun drastis?"
+
+Dia benar. Entah bagaimana, dalam kegelisahannya, Barty/Reginald telah menyenggol kontrol termostat dengan ekornya yang besar. Termostat itu, sebuah relik dari zaman ketika teknologi pemanasan dan pendinginan lebih merupakan seni hitam daripada ilmu pasti, terkenal karena reaksinya yang ekstrem dan tidak dapat diprediksi. Kali ini, ia memutuskan bahwa lorong tersebut membutuhkan simulasi mendadak iklim tundra Arktik di tengah musim dingin. Suhu mulai anjlok dengan kecepatan yang mengkhawatirkan.
+
+"Brrr! Sekarang saya benar-benar tidak nyaman," keluh Agnes, menggosok lengannya. "Pertama panda merah penjual asuransi yang posturnya buruk, sekarang hipotermia mendadak. Eksperimen macam apa ini?"
+
+Profesor Quibble, masih asyik di balik cermin terbaliknya, menulis dengan antusias. "Fase Dua: Pengenalan Stresor Lingkungan Ekstrem. Subjek menunjukkan peningkatan iritabilitas dan kecenderungan untuk menyalahkan stimulus antropomorfik atas ketidaknyamanan fisik. Fascinating!" Dia sama sekali tidak mempertimbangkan kemungkinan bahwa subjeknya mungkin benar-benar kedinginan dan kesal.
+
+Barty panik. Dia kedinginan di luar kostum, tetapi kepanasan di dalamnya. Dia perlu udara. Dia meraba-raba bagian dalam lengan kanan, mencari tombol hijau untuk kipas. Jari-jarinya yang gemetar karena campuran dingin dan gugup menyentuh deretan tombol. Hijau untuk kipas... Biru untuk cekikikan... Dan kemudian ada tombol itu. Tombol berwarna puce yang aneh. Tombol yang Profesor Quibble katakan untuk tidak disentuh. Tombol yang terasa begitu... menggoda dalam keputusasaan.
+
+Mungkin itu tombol pemanas? pikir Barty dalam kabut otaknya yang kekurangan oksigen dan kelebihan argumen alpaka. Atau mungkin tombol darurat yang akan memanggil tim penyelamat dengan selimut hangat dan cokelat panas? Logika telah meninggalkan gedung, atau lebih tepatnya, telah membeku di suatu tempat di lorong tundra buatan ini.
+
+Dengan jari yang gemetar, didorong oleh kombinasi putus asa dan rasa ingin tahu yang fatal, Barty Bumble menekan tombol berwarna puce.
+
+Untuk sesaat, tidak terjadi apa-apa. Barty menarik napas lega yang prematur. Mungkin Profesor Quibble benar, itu hanya hiasan.
+
+Lalu terjadilah.
+
+Dari serangkaian nosel kecil yang tersembunyi di sekitar kerah kostum Reginald, menyemburlah awan kabut kekuningan yang pekat. Dan bersamaan dengan kabut itu, datanglah aroma. Bukan aroma pinus. Bukan aroma kaus kaki basah. Bukan pula aroma ambisi akademis yang gagal. Itu adalah aroma yang kuat, menusuk, manis namun memuakkan, tak salah lagi: durian. Bukan durian asli yang lezat (bagi sebagian orang), melainkan konsentrat durian sintetis tingkat industri, hasil dari proyek sampingan mahasiswa teknik kimia yang dibatalkan karena dianggap "senjata biologis potensial". Rupanya, tombol puce itu adalah "Distraksi Olfaktori Darurat".
+
+Lorong yang dingin itu seketika dipenuhi oleh bau yang begitu kuat sehingga bisa membuat patung perunggu meneteskan air mata.
+
+Agnes Periwinkle terkesiap, lalu wajahnya memucat pasi. "Durian?" bisiknya ngeri. "Saya... saya alergi terhadap senyawa thiol sintetis!"
+
+Dan kemudian dia mulai bersin. Bukan bersin biasa yang sopan. Itu adalah rangkaian bersin seismik yang eksplosif, begitu kuat hingga kacamatanya melorot ke ujung hidungnya dan sanggul rambutnya mulai terurai. "Hachooo! HACHOOO! Oh, demi katalog Dewey Decimal! HAAAACHOOOOOO!"
+
+Di dalam Ruang Observasi Gamma (yang Jelas Terlihat), Profesor Quibble akhirnya menyadari ada sesuatu yang sangat, sangat salah. Bau durian sintetis mulai merembes masuk melalui celah pintu, dan suara bersin Agnes bergema seperti ledakan meriam kecil. Dia juga akhirnya memperhatikan pantulan aneh di "cermin" – pantulan dirinya sendiri yang terlihat panik. "Astaga," gumamnya. "Cerminnya... terbalik?" Kesadaran ini menghantamnya dengan kekuatan wahyu ilmiah yang sebenarnya, meskipun sedikit terlambat. Dia melompat dari kursinya dan berlari ke pintu, mencoba membukanya untuk campur tangan. Tentu saja, pintunya macet. Mungkin karena perubahan suhu yang drastis, atau mungkin karena alam semesta memiliki selera humor yang sangat kejam.
+
+Di tengah kekacauan bau dan suara bersin, Barty/Reginald tersandung kabel mikrofon tersembunyi yang dipasang Profesor Quibble (yang tentu saja tidak berfungsi). Dia terhuyung ke depan, kehilangan keseimbangan, dan jatuh dengan bunyi gedebuk yang menyedihkan. Dalam prosesnya, kepala panda merah raksasa itu terlepas dari kostum dan menggelinding beberapa meter di lantai, berhenti tepat di kaki Agnes yang masih bersin hebat.
+
+Lorong itu kini menampilkan pemandangan surealis: seorang wanita tua bersin tak terkendali di tengah kabut beraroma durian, di samping tubuh tanpa kepala kostum panda merah, sementara kepala panda merah raksasa menatap kosong ke langit-langit, dan di ujung lorong, seorang profesor panik menggedor-gedor pintu yang macet di balik cermin yang dipasang terbalik. Brosur asuransi alpaka berserakan di lantai seperti confetti di pesta yang sangat salah.
+
+## Kebenaran yang Licin dan Beraroma Perangko
+
+Pada titik inilah narator merasa perlu untuk menyela, mungkin untuk memberikan klarifikasi, atau mungkin hanya untuk menambah kebingungan. Anda lihat, sementara drama panda merah, pensiunan pustakawati yang alergi, dan profesor yang terkunci ini berlangsung dengan intensitas komik yang tragis, ada kemungkinan—hanya kemungkinan kecil, pikiran Anda, tetapi patut dipertimbangkan—bahwa seluruh kekacauan ini bukanlah fokus utama dari kejadian hari itu.
+
+Beberapa pengamat (terutama mereka yang cenderung melihat konspirasi di balik setiap sudut berdebu dan jadwal kuliah yang tidak masuk akal) berpendapat bahwa eksperimen Profesor Quibble, dengan segala kegagalannya yang spektakuler, hanyalah sebuah pengalihan perhatian. Sebuah layar asap, secara harfiah dalam kasus ini, untuk menutupi peristiwa yang jauh lebih signifikan, meskipun jauh lebih tenang.
+
+Menurut teori ini, saat Agnes bersin, Barty terjatuh, dan Quibble menggedor pintu, seorang tokoh lain bergerak tanpa terdeteksi di tengah kekacauan. Tokoh ini adalah Pak Gondo, petugas kebersihan paruh baya yang pendiam dari departemen tersebut, seorang pria yang dikenal karena kemampuannya untuk menyapu lantai dengan efisiensi tanpa suara dan kecintaannya yang mendalam pada filateli, khususnya perangko langka berbentuk sayuran.
+
+Teori tersebut menyatakan bahwa Pak Gondo telah lama merencanakan untuk memindahkan koleksi perangko brokoli Bavaria tahun 1923 miliknya yang tak ternilai (yang secara teknis adalah milik universitas karena ditemukan di dalam buku sumbangan yang dibuang) keluar dari gedung tanpa terdeteksi. Kekacauan yang disebabkan oleh eksperimen panda merah memberikan kesempatan sempurna. Sementara semua mata (dan hidung) tertuju pada Reginald dan Agnes, Pak Gondo diduga dengan tenang berjalan menyusuri lorong samping, sebuah troli pembersih yang tampak biasa saja di depannya, di dalamnya, tersembunyi di bawah kain pel kotor dan botol semprot kosong, terdapat harta karun filatelisnya. Bau durian yang menyengat bahkan berfungsi sebagai penyamaran tambahan, menutupi aroma khas lem perangko kuno.
+
+Apakah ini benar? Sulit dikatakan. Narator ini, harus diakui, memiliki kecenderungan untuk menyukai cerita yang bagus daripada kebenaran yang membosankan. Mungkin saja Pak Gondo hanya sedang mengambil cuti sakit hari itu. Atau mungkin narator mengarang seluruh subplot Pak Gondo ini untuk menutupi fakta bahwa dialah yang diam-diam menukar pemasangan cermin satu arah itu minggu lalu sebagai lelucon praktis yang keterlaluan. Atau, kemungkinan yang lebih meresahkan, mungkin Profesor Quibble, dalam kejeniusannya yang gila, sengaja merancang seluruh bencana ini—termasuk tombol puce dan alergi Agnes (yang mungkin dia ketahui dari arsip medis mahasiswa yang seharusnya rahasia)—untuk mempelajari... yah, siapa yang tahu apa yang ada di benak Profesor Quibble? Mungkin dia hanya ingin melihat apa yang terjadi. Beberapa ilmuwan memang seperti itu.
+
+Kebenaran, seperti jeli yang licin, cenderung lolos dari genggaman, terutama di koridor Universitas Negeri Entah-Berantah.
+
+## Akibat dan Aroma yang Tertinggal
+
+Akhirnya, pintu Ruang Observasi Gamma berhasil didobrak oleh petugas keamanan kampus, yang awalnya dipanggil karena laporan "keributan domestik yang melibatkan fauna eksotis dan kemungkinan senjata kimia" tetapi akhirnya hanya menemukan seorang profesor yang kebingungan, seorang mahasiswa yang setengah pingsan di dalam kostum panda merah tanpa kepala, dan seorang pensiunan pustakawati yang matanya merah karena bersin dan marah karena kualitas jahitan kostum.
+
+Eksperimen Profesor Quibble secara resmi dibatalkan di tempat, dengan catatan kaki yang tegas dari dekan tentang "penggunaan dana penelitian yang tidak bertanggung jawab" dan "pelanggaran etika olfaktori".
+
+Agnes Periwinkle diberi kompensasi berupa voucher diskon 10% untuk toko buku bekas di dekat kampus dan permintaan maaf tertulis yang dicetak pada kertas beraroma lavender (sebagai upaya menetralisir trauma durian). Dia menerima keduanya dengan anggun, meskipun dia bersikeras bahwa panda merah tetap merupakan pilihan maskot yang buruk untuk produk finansial.
+
+Barty Bumble diskors dari semua tugas yang melibatkan kostum hewan selama sisa karir akademisnya, yang dia anggap sebagai berkah tersembunyi. Namun, secara misterius, dia menerima nilai A+ untuk mata kuliah "Manajemen Krisis Spontan dan Improvisasi dalam Situasi Tekanan Tinggi", sebuah mata kuliah yang bahkan tidak dia ambil. Profesor Quibble, tampaknya, memiliki caranya sendiri untuk menghargai partisipasi dalam bencana ilmiah.
+
+Profesor Quibble sendiri, setelah sedikit penyesuaian pada kacamatanya dan banyak rasionalisasi pasca-kejadian, menulis makalah setebal 30 halaman berjudul "Reaksi Paradoksal Terhadap Stimuli Olfaktori-Antropomorfik dalam Kondisi Tekanan Suhu Ekstrem dan Disrupsi Ekspektasi Naratif: Sebuah Studi Kasus Kegagalan Metodologis yang Produktif". Makalah ini, seperti yang diduga, ditolak oleh setiap jurnal psikologi terkemuka di planet ini (dan beberapa di planet lain yang secara hipotetis mungkin ada). Namun, makalah tersebut menjadi sensasi bawah tanah di forum-forum online yang didedikasikan untuk teori konspirasi maskot dan bahaya tersembunyi dari buah-buahan tropis sintetis.
+
+Kostum Reginald si Panda Merah disita dan disimpan di gudang terdalam Fasilitas Penyimpanan Peralatan Eksperimental Usang, di sebelah prototipe mesin pembaca pikiran yang hanya bisa mendeteksi keinginan untuk makan biskuit jahe dan kursi psikoanalisis yang bisa melipat menjadi perahu karet (jangan tanya). Tombol berwarna puce di lengannya kini ditutupi dengan selotip tebal dan label tulisan tangan besar: "JANGAN PERNAH DITEKAN. TIDAK, SERIUS. KAMI TIDAK BERCANDA KALI INI."
+
+Dan Pak Gondo? Tidak ada yang bisa membuktikan apa pun tentang perangko sayuran. Dia kembali bekerja keesokan harinya, menyapu lantai dengan ketenangan seperti biasanya, meskipun beberapa orang bersumpah melihat senyum tipis yang penuh teka-teki di wajahnya selama beberapa minggu sesudahnya. Koleksi perangko brokoli Bavaria tidak pernah terlihat lagi, tetapi Departemen Filateli universitas tiba-tiba menerima sumbangan anonim berupa koleksi lengkap perangko bertema lobak dari Liechtenstein. Kebetulan belaka, tentu saja.
+
+Lorong tempat insiden itu terjadi masih mempertahankan aroma samar durian sintetis selama berbulan-bulan sesudahnya, pengingat abadi akan hari ketika ambisi ilmiah, kostum yang dirancang dengan buruk, dan satu tombol berwarna puce bertabrakan dalam simfoni kekacauan absurd yang hanya bisa terjadi di tempat seperti Universitas Negeri Entah-Berantah. Dan narator? Yah, narator hanya duduk kembali, tersenyum, dan bertanya-tanya cerita aneh apa lagi yang akan terungkap di sudut dunia yang terlupakan ini. Karena pada akhirnya, bukankah ketidakpastian itu sendiri yang membuat segalanya menjadi menarik? Atau mungkin itu hanya bau durian yang masih tersisa. Sulit dibedakan.
+
+---
+
+**Illustration:** "A chaotic, dimly lit university hallway. In the center, a panicked young man's head (Barty) is poking out of a headless, slumped red panda mascot costume (Reginald). Nearby, a small, elderly woman with messy hair and askew glasses (Agnes) is sneezing violently amidst a faint yellow mist smelling vaguely of synthetic durian. Scattered around are brochures featuring smiling alpacas. In the background, a frantic professor (Quibble) with crooked glasses and a bowtie is visible banging on the inside of a glass panel (a reversed one-way mirror), clearly panicked. The overall mood is absurd, frantic, and slightly smelly."

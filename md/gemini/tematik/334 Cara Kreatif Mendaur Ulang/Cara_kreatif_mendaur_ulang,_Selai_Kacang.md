@@ -1,0 +1,87 @@
+# Fondasi Legit Pembangunan Peradaban
+
+## Proyek Ambisius di Sudut Krumpulkarta
+
+Di kota Krumpulkarta, sebuah metropolis yang terkenal lebih karena koleksi peraturan daerahnya yang membingungkan daripada pencapaian arsitekturalnya, Profesor Agamemnon "Aga" Wiguno sedang memulai sebuah revolusi. Atau setidaknya, itulah yang selalu ia katakan pada siapa saja yang cukup malang untuk terjebak dalam lift bersamanya, atau kebetulan berdiri di sebelahnya dalam antrean di kantor pos—sebuah institusi yang Aga yakini berjalan murni menggunakan energi kekecewaan kolektif.
+
+Profesor Aga, seorang pria dengan kecenderungan memakai rompi rajut bahkan saat cuaca tropis Krumpulkarta sedang berusaha merebus aspal, dulunya adalah bintang yang sedang naik daun di Departemen Geologi Perkotaan. Karirnya menukik tajam setelah insiden yang melibatkan prediksi pergeseran tanah yang terlalu antusias dan sebuah kompetisi menanam lobak raksasa tingkat kota. Detailnya kabur dan sering berubah tergantung pada kadar gula darah Profesor saat bercerita, tetapi intinya melibatkan tuduhan "geofisika spekulatif" dan kerugian signifikan pada populasi umbi-umbian kota.
+
+Kini, terdegradasi ke divisi yang baru dibentuk dan kurang didanai bernama "Inovasi Material Alternatif Berbasis Pangan Sisa", Aga menemukan panggilan sejatinya: selai kacang. Bukan selai kacang segar yang menggoda di atas roti panggang, melainkan gunung-gunung selai kacang kadaluwarsa yang entah bagaimana selalu menumpuk di gudang logistik kota, sebuah produk sampingan dari program sarapan sekolah yang gagal dan promosi supermarket yang terlalu optimistis.
+
+"Ini bukan limbah!" Aga akan berteriak pada tumpukan toples kaca dan plastik yang menjulang, beberapa labelnya sudah memudar menjadi artefak sejarah kuliner yang meragukan. "Ini adalah blok bangunan masa depan! Perekat peradaban yang terbarukan dan, dalam keadaan darurat, dapat dikonsumsi sebagian!" Klaim terakhir ini belum teruji dan secara aktif tidak disarankan oleh satu-satunya staf Aga, seorang mahasiswa magang bernama Jatmiko yang tugas utamanya tampaknya adalah mengipasi Profesor dengan map berkas dan sesekali mengingatkannya untuk tidak mencoba menyebarkan hipotesisnya ke roti tawar yang ia bawa untuk makan siang.
+
+Proyek terbaru dan terhebat Profesor Aga adalah pembangunan fasilitas sanitasi publik—sebuah toilet umum—di sudut Taman Puspawarna yang jarang dikunjungi. Yang membuatnya revolusioner, menurut Aga, adalah material utamanya: seratus persen selai kacang kadaluwarsa yang dipadatkan dan diperkuat dengan teknik rahasia yang melibatkan tekanan hidrolik, paparan sinar bulan purnama (menurut Aga, ini penting untuk "ikatan molekuler optimal"), dan sedikit doa.
+
+"Lihatlah!" seru Aga pada Jatmiko suatu sore, menunjuk ke struktur berwarna cokelat berbintik-bintik yang bentuknya samar-samar menyerupai toilet umum, meskipun dengan aura organik yang sedikit mengganggu. "Keindahan Bio-Struktur Selai Kacang! Tahan cuaca, biorusak—pada akhirnya—dan memiliki aroma kacang panggang yang samar namun menenangkan."
+
+Jatmiko, yang hidungnya sudah beradaptasi dengan aroma tersebut hingga taraf yang mengkhawatirkan, hanya mengangguk lesu. "Iya, Prof. Sangat... kacang." Ia diam-diam bertanya-tanya apakah serat penguat yang disebut Profesor sebagai "miselium kacang yang dibudidayakan secara khusus" itu sebenarnya hanyalah jamur biasa yang tumbuh karena kelembaban.
+
+Struktur itu sendiri merupakan mosaik dari berbagai merek dan jenis selai kacang. Dinding utamanya didominasi oleh warna cokelat pekat dari "Selai Gurih Cap Jempol Makmur", sementara beberapa aksen oranye terang berasal dari "Selai Kacang Rasa Keju Pedas Edisi Terbatas" yang gagal total di pasaran. Namun, ada satu bagian yang sangat menarik perhatian, sebuah balok penyangga struktural di atas pintu masuk. Balok ini terbuat dari selai kacang yang warnanya lebih pucat, hampir keabu-abuan, dan berasal dari merek yang sangat spesifik: "Selai Kacang Cap Kuda Terbang Beryodium". Profesor Aga mendapatkannya dalam jumlah besar dari lelang sitaan bea cukai. "Kekuatan strukturalnya luar biasa!" klaim Aga. "Dan kandungan yodiumnya pasti baik untuk... yah, sesuatu. Mungkin tiroid struktur?" Pada malam hari, jika diamati dengan saksama, balok ini kadang-kadang memancarkan pendaran kehijauan yang sangat samar. Aga mengabaikannya sebagai "fenomena luminesensi sisa dari proses penjemuran kacang organik di bawah aurora borealis palsu yang dipasang pabrik untuk meningkatkan morale pekerja".
+
+## Pertarungan Birokrasi dan Aroma Kacang
+
+Berita tentang toilet selai kacang menyebar dengan kecepatan gosip di kantor kelurahan. Reaksi publik beragam. Beberapa seniman lokal memujinya sebagai instalasi seni konseptual yang berani. Sekelompok remaja menjadikannya latar belakang populer untuk foto-foto media sosial mereka, menambahkan tagar #ToiletTerlegit dan #BauKacangItuEstetik. Namun, sebagian besar warga hanya bingung dan sedikit mual.
+
+Masalah sebenarnya datang dalam bentuk Ratri Puspajingga, Kepala Seksi Perencanaan Tata Ruang dan Estetika Lingkungan Hidup (sebuah jabatan yang namanya lebih panjang dari anggaran tahunannya). Ratri adalah seorang wanita dengan setelan celana yang selalu rapi, kacamata berbingkai tegas, dan ekspresi wajah permanen seolah-olah ia baru saja mencium bau kaus kaki basah yang terlupakan di dasar tas olahraga. Ia adalah perwujudan birokrasi yang efisien namun tanpa imajinasi, dan proyek Profesor Aga adalah antitesis dari segala yang ia perjuangkan: keteraturan, prediktabilitas, dan ketiadaan aroma kacang yang mencurigakan di ruang publik.
+
+"Profesor Wiguno," kata Ratri datar pada pertemuan pertama mereka di lokasi proyek, suaranya setajam tepi penggaris logam. Ia memegang sebuah tablet yang menampilkan daftar panjang pelanggaran potensial. "Saya di sini untuk membahas... struktur ini." Ia mengucapkan kata 'struktur' seolah-olah itu adalah istilah medis untuk penyakit langka.
+
+"Ah, Ibu Ratri! Senang sekali Anda bisa menyaksikan keajaiban rekayasa pangan daur ulang!" sambut Aga dengan antusiasme yang sama sekali tidak dibalas. "Ini bukan sekadar toilet, ini adalah manifesto! Pernyataan melawan pemborosan! Simbol..."
+
+"Simbol potensi kontaminasi bakteriologis dan pelanggaran terhadap Peraturan Daerah Nomor 1138-B," potong Ratri, mengetuk layar tabletnya. "Yang secara spesifik melarang penggunaan 'pasta berbasis leguminosa yang tidak stabil secara termal' dalam konstruksi fasilitas sanitasi yang menanggung beban."
+
+"Tidak stabil? Omong kosong!" bantah Aga. "Formula saya telah melalui simulasi komputer yang ketat! Yah, sebagian besar simulasi berjalan lancar. Ada beberapa crash, tapi itu mungkin karena Jatmiko mengunduh terlalu banyak resep kue di latar belakang." Jatmiko tersedak ludahnya sendiri.
+
+"Dan bagaimana dengan aspek estetika, Profesor?" lanjut Ratri, mengamati dinding berbintik-bintik dengan pandangan jijik. "Ini terlihat seperti... seperti seseorang bersin setelah makan terlalu banyak gado-gado."
+
+"Itu namanya tekstur organik!" balas Aga, tersinggung. "Itu menunjukkan keragaman sumber daya kita! Setiap toples selai kacang kadaluwarsa memiliki ceritanya sendiri..."
+
+Perdebatan mereka berlangsung selama berminggu-minggu. Ratri mengirimkan memo, surat peringatan, dan ancaman pembongkaran. Aga membalas dengan laporan setebal buku telepon yang penuh dengan grafik yang meragukan, jargon pseudo-ilmiah, dan anekdot tentang ketahanan struktural sarang lebah (yang menurutnya relevan). Narator kisah ini, yang kebetulan adalah Jatmiko yang kini mulai mengagumi keteguhan hati Profesor meski seringkali sesat, mencatat setiap pertemuan dengan bias yang jelas. Memo Ratri digambarkan sebagai "serangan birokratis yang picik terhadap inovasi", sementara argumen Aga dicatat sebagai "pembelaan visioner atas masa depan berkelanjutan". Suara berderit aneh yang kadang terdengar dari struktur toilet diabaikan sebagai "penyesuaian alami material komposit" dan bau yang semakin tajam saat matahari terik disebut sebagai "aroma pematangan terroir kacang".
+
+Fokus Ratri adalah pada pelanggaran peraturan yang kasat mata: bau, potensi ketidakstabilan struktural (meskipun sejauh ini toilet itu tampak kokoh secara aneh), dan estetika yang dipertanyakan. Ia terus menekan pada poin-poin ini, yakin bahwa salah satunya akan cukup untuk menutup proyek gila Profesor Aga. Ia sama sekali tidak menyadari ancaman yang sebenarnya, yang datang bukan dari bawah (keruntuhan struktur) atau dari dalam (bakteri), tetapi dari atas.
+
+Sementara itu, populasi burung merpati di sekitar Taman Puspawarna mulai menunjukkan perilaku aneh. Mereka tampak lebih besar dari biasanya, lebih berani, dan sering terlihat hinggap dalam formasi yang tidak lazim di atap toilet selai kacang, terutama di dekat balok penyangga Cap Kuda Terbang Beryodium yang berpendar samar di malam hari. Aga menganggapnya sebagai tanda bahwa alam menerima ciptaannya. "Lihat, Jatmiko! Bahkan fauna perkotaan pun menghargai kehangatan dan aroma familiar dari mahakarya ini!" serunya suatu pagi. Jatmiko hanya mencatat dalam buku lognya: "Aktivitas avian meningkat. Motif tidak diketahui. Kemungkinan tertarik pada sisa-sisa kacang."
+
+## Festival, Frekuensi, dan Kekacauan Berbulu
+
+Klimaks dari saga selai kacang ini tiba bersamaan dengan acara tahunan kebanggaan Krumpulkarta: Festival Jajanan Kadaluwarsa. Sebuah perayaan unik di mana warga berkumpul untuk mencicipi (dengan hati-hati) makanan yang sudah melewati tanggal 'baik digunakan sebelum', mendengarkan musik dari band-band lokal yang kariernya juga bisa dibilang sudah kadaluwarsa, dan umumnya merayakan ketahanan perut manusia serta kegagalan sistem manajemen inventaris grosir. Tahun ini, festival diadakan di Taman Puspawarna, tepat di sebelah toilet selai kacang Profesor Aga.
+
+Suasana meriah. Ada stan yang menjual keripik kentang rasa "Kejutan Kemarin", soda yang gelembungnya sudah menyerah pada takdir, dan bahkan kompetisi memahat menggunakan keju balok yang sudah mengeras. Profesor Aga, melihat ini sebagai kesempatan emas untuk mempromosikan visinya, berdiri di dekat toiletnya, membagikan brosur tentang "Potensi Tak Terbatas dari Limbah Leguminosa".
+
+Saat matahari mulai terbenam dan lampu-lampu festival mulai dinyalakan, sesuatu yang aneh terjadi. Balok penyangga "Selai Kacang Cap Kuda Terbang Beryodium" mulai berpendar lebih terang dari biasanya, cahaya hijaunya berdenyut dengan ritme yang ganjil. Hampir bersamaan, merpati-merpati yang telah berkumpul di atap menjadi gelisah. Mereka tidak lagi sekadar hinggap; mereka mulai terbang dalam pola-pola geometris yang kompleks di atas toilet, seolah-olah merespons sinyal yang tak terdengar.
+
+"Luar biasa!" seru Aga, salah mengartikan fenomena tersebut. "Mereka menari! Sinkronisasi antarspesies melalui resonansi bio-struktural! Jatmiko, catat ini!"
+
+Namun, Ratri Puspajingga, yang sedang berpatroli di area festival untuk memastikan tidak ada yang keracunan makanan terlalu parah, merasakan firasat buruk. Pendaran hijau itu tidak normal, dan formasi terbang merpati itu terlalu presisi. Mereka terbang bukan seperti merpati biasa, melainkan seperti... drone.
+
+Dan memang benar. Merpati-merpati itu bukanlah merpati biasa. Mereka adalah unit pengintai biologis MK-II "Columba-Spy" yang dimodifikasi secara genetik, dikembangkan oleh kota tetangga yang menjadi rival abadi Krumpulkarta dalam segala hal, mulai dari efisiensi pengumpulan sampah hingga kejuaraan catur antar-pegawai negeri. Mereka biasanya tidak tertarik pada Krumpulkarta, tetapi sesuatu telah menarik perhatian mereka.
+
+Ternyata, "Selai Kacang Cap Kuda Terbang Beryodium" bukanlah produk gagal biasa. Itu adalah bagian dari eksperimen militer yang dibatalkan oleh negara asal produsennya (sebuah negara kecil yang terkenal karena ekspor keju eksotis dan ambisi nuklir skala rumahan). Yodium dalam selai kacang itu bukan yodium biasa, melainkan isotop radioaktif lemah yang dirancang untuk memancarkan sinyal frekuensi sub-sonik tertentu ketika terkena kombinasi tekanan atmosfer dan sinar bulan yang tepat—sesuatu yang secara tidak sengaja diciptakan oleh metode konstruksi Profesor Aga yang eksentrik. Sinyal ini, secara kebetulan, adalah frekuensi panggilan universal untuk unit Columba-Spy.
+
+Balok selai kacang itu, tanpa disadari Profesor Aga, telah berubah menjadi suar pemanggil burung mata-mata.
+
+Kekacauan meletus bukan karena toiletnya runtuh, tetapi karena efek samping dari manuver presisi tinggi ratusan merpati robotik. Dalam upaya untuk mendarat secara serempak di sumber sinyal (balok selai kacang), formasi Columba-Spy melakukan belokan tajam yang menghasilkan turbulensi udara mini. Turbulensi ini, sayangnya, terjadi tepat di atas atraksi utama lain festival itu: sebuah patung Walikota Klemens Wibisono seukuran aslinya, yang dengan bangga dibuat dari beberapa ton margarin daur ulang sumbangan pabrik roti lokal.
+
+Dengan suara wussshh kolektif dan bunyi gedebuk yang basah dan berlemak, patung margarin Walikota kehilangan kepalanya, yang kemudian menggelinding dan menabrak stan "Asinan Buah Prasejarah".
+
+## Pasca-Kekacauan dan Visi Tempe
+
+Di tengah serpihan margarin, bulu merpati (beberapa di antaranya mengeluarkan percikan api kecil), dan kebingungan umum, Profesor Aga berdiri tegak di samping toilet selai kacangnya yang masih utuh. "Sebuah demonstrasi yang tak terbantahkan!" ia mengumumkan kepada siapa saja yang mau mendengarkan (yang ternyata tidak banyak, karena kebanyakan orang sibuk membersihkan margarin dari pakaian mereka atau menatap ngeri pada merpati yang beberapa di antaranya kini berjalan dengan kaku dan mengeluarkan suara bzzzt). "Infrastruktur berbasis kacang saya tidak hanya stabil, tetapi juga mampu memfasilitasi komunikasi antar-entitas yang kompleks! Ini adalah lompatan kuantum dalam diplomasi bio-urban!"
+
+Ratri Puspajingga berdiri membeku, memegang surat tilang yang baru saja ia tulis untuk pelanggaran bau toilet, kini tampak sangat tidak relevan dibandingkan dengan pemenggalan kepala margarin Walikota oleh merpati robotik. Ia tidak tahu harus mulai dari mana mengisi formulir laporan insiden.
+
+Jatmiko, sang narator setia, dengan rajin mencatat peristiwa itu di buku lognya: "Insiden Avian Terkoordinasi di Sekitar Struktur Eksperimental SBK (Selai Biji Kacang). Interaksi tak terduga menghasilkan dekonstruksi instalasi seni berbasis lipid (margarin). Struktur SBK tetap stabil. Potensi aplikasi ganda (sanitasi dan komunikasi antar-spesies) terbukti. Perlu investigasi lebih lanjut mengenai sifat atraktan isotop yodium dalam leguminosa." Ia merasa narasi ini cukup akurat, dari sudut pandang tertentu.
+
+Akibat dari insiden tersebut, seperti kebanyakan hal di Krumpulkarta, agak absurd. Pembangunan menggunakan selai kacang dilarang keras melalui peraturan darurat baru (Nomor 1138-B Amandemen Kacang). Namun, Walikota Klemens Wibisono, setelah kepalanya yang terbuat dari margarin diganti dengan versi darurat yang terbuat dari lilin lebah daur ulang, secara mengejutkan terkesan dengan potensi "teknologi penarik burung" tersebut. Profesor Aga, alih-alih dihukum, malah diberi dana penelitian kecil untuk menyelidiki "potensi pemanfaatan leguminosa beryodium sebagai sistem pengiriman paket berbasis burung yang inovatif", sebuah proyek yang kemungkinan besar akan berakhir dengan kekacauan yang berbeda namun sama membingungkannya.
+
+Balok "Selai Kacang Cap Kuda Terbang Beryodium" yang menjadi sumber masalah disita sebagai barang bukti dan berakhir di loker berdebu di gudang arsip Balai Kota, di mana ia sesekali masih memancarkan pendaran hijaunya yang samar, menunggu kombinasi tekanan dan cahaya bulan yang tepat untuk memanggil sesuatu yang lain.
+
+Ratri Puspajingga, karena kebetulan berada di lokasi kejadian dan memegang formulir resmi saat kekacauan terjadi, secara keliru dipuji karena "penanganan cepat dan tegas terhadap krisis avian tak terduga" dan mendapat promosi menjadi Kepala Departemen Keamanan Margarin dan Fauna Terbang Tak Dikenal.
+
+Dan Profesor Agamemnon Wiguno? Ia sudah melupakan selai kacang. Di mejanya kini terbentang sketsa-sketsa baru yang ambisius: sebuah jembatan gantung melintasi kanal kota yang tercemar, yang seluruhnya akan dibangun menggunakan tempe fermentasi super padat. "Potensi strukturalnya luar biasa, Jatmiko!" serunya penuh semangat. "Dan bayangkan saja aroma umaminya saat angin bertiup!"
+
+Jatmiko hanya bisa menghela napas dan memastikan persediaan obat sakit kepalanya cukup. Krumpulkarta, tampaknya, tidak akan pernah kehabisan ide-ide aneh atau bahan bangunan yang meragukan.
+
+---
+
+**Illustration:** "A whimsical, slightly chaotic scene in a park at dusk. In the center stands a public toilet block clumsily constructed from mottled brown peanut butter. Strange, oversized, slightly robotic-looking pigeons are flying in precise geometric formations above it. One specific beam on the toilet structure, made of paler peanut butter ('Cap Kuda Terbang Beryodium' brand visible), glows with a faint green light. In the foreground, a butter sculpture of a mayor has just lost its head, which is rolling towards a food stall labeled 'Asinan Buah Prasejarah'. A man in a knitted vest (Prof. Aga) beams proudly beside the toilet, while a woman in a neat pantsuit (Ratri) stares in horror, holding a citation slip. A young intern (Jatmiko) nervously takes notes. The style should be colorful, cartoonish, and capture the absurdity and mild dystopia, reminiscent of humorous science fiction illustrations."

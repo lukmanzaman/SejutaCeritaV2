@@ -1,0 +1,85 @@
+# Perkumpulan Telapak Kaki Kiri Terhormat
+
+Di sudut kota yang terkenal karena tiga hal—kemacetan lalu lintasnya yang legendaris, patung merpati raksasa yang secara misterius selalu tertutup guano bahkan lima menit setelah dibersihkan, dan fakta bahwa semua toko roti tampaknya hanya menjual roti tawar gandum utuh—berdirilah sebuah bangunan apartemen sederhana yang menjadi markas besar sebuah perkumpulan yang bahkan lebih sederhana, namun jauh lebih spesifik: Klub Pengagum Sepatu Kiri Pak Rahmat (KPSKPR).
+
+Pak Rahmat sendiri, seorang pria paruh baya berperut buncit dengan kumis yang tampak selalu ragu-ragu untuk tumbuh sepenuhnya, adalah seorang petugas arsip tingkat menengah di Kantor Kelurahan Suka Mundur. Pekerjaannya melibatkan pengarsipan formulir dalam urutan abjad terbalik pada hari Selasa dan Kamis, serta memastikan bahwa mesin fotokopi tidak pernah memiliki cukup tinta saat paling dibutuhkan. Namun, bukan efisiensi birokrasinya (atau ketiadaannya) yang membuatnya menjadi objek pemujaan. Bukan pula kepiawaiannya dalam menebak sisa waktu pada lampu merah dengan akurasi yang mengganggu. Bukan. Yang membuat Pak Rahmat istimewa di mata segelintir orang terpilih adalah kakinya. Lebih tepatnya, alas kaki yang menutupi kaki kirinya.
+
+Selama bertahun-tahun, Pak Rahmat memiliki kebiasaan unik—atau mungkin sekadar ketidakpedulian mode yang ekstrem—untuk mengenakan sepatu yang tidak serasi. Entah bagaimana, sepatu kirinya hampir selalu berbeda merek, warna, atau bahkan gaya dari sepatu kanannya. Pernah suatu kali ia terlihat mengenakan sepatu pantofel hitam mengkilap di kaki kanan dan sepatu kets usang berwarna hijau lumut di kaki kiri. Di lain waktu, sandal jepit berpadu dengan sepatu bot kulit. Fenomena ini, yang bagi kebanyakan orang hanya akan menjadi anekdot kantor yang cepat dilupakan, bagi anggota KPSKPR adalah sumber inspirasi dan kekaguman yang tak ada habisnya.
+
+## Sang Nakhoda Kekirian
+
+Memimpin perkumpulan eksentrik ini adalah Barnabas Pringgodani, seorang pria dengan tatapan mata yang terlalu intens untuk seseorang yang menghabiskan sebagian besar waktunya memikirkan alas kaki orang lain. Barnabas dulunya adalah seorang kolektor perangko yang fanatik, namun ia meninggalkan hobinya setelah insiden malang yang melibatkan perangko langka bergambar capung bersayap tiga, secangkir teh chamomile panas, dan seekor kucing yang terlalu ingin tahu. Dalam kehampaan filatelisnya, ia menemukan panggilan baru: mendokumentasikan dan mengagumi setiap sepatu kiri yang pernah menghiasi kaki kiri Pak Rahmat.
+
+Kantor pusat KPSKPR—yang sejatinya adalah ruang tamu apartemen Barnabas yang sempit—dipenuhi dengan bukti dedikasinya. Dindingnya dihiasi puluhan foto buram yang diambil secara diam-diam, masing-masing menampilkan fokus close-up pada kaki kiri Pak Rahmat dalam berbagai situasi: melangkah keluar dari mobil dinas kelurahan, mengantre di warung makan siang, bahkan sekali tertangkap kamera sedang menyiram tanaman di balkon rumahnya (sebuah pencapaian fotografi intai yang dibanggakan Barnabas). Di sudut ruangan, sebuah lemari kaca kecil memajang apa yang Barnabas sebut sebagai "Artefak Suci": sebuah sol sepatu karet yang lepas, diduga kuat berasal dari sepatu kiri Pak Rahmat yang ditemukan di dekat tempat sampah kelurahan. Keasliannya masih diperdebatkan dalam rapat-rapat sengit.
+
+Barnabas juga dikenal karena koleksi sampingannya yang tak kalah aneh: 78 jenis penjepit kertas berbeda, tertata rapi dalam kotak beludru. Ada penjepit kertas standar, penjepit kertas jumbo, penjepit kertas berwarna-warni, bahkan satu yang berbentuk seperti tapal kuda mini, terbuat dari logam berkilauan yang entah kenapa selalu tampak sedikit lebih dingin saat disentuh. Benda ini sering ia mainkan saat sedang berpikir keras tentang strategi klub selanjutnya.
+
+## Anggota Inti dan Keanehan Kolektif
+
+Selain Barnabas, inti KPSKPR terdiri dari dua anggota lainnya, masing-masing dengan tingkat keanehan yang melengkapi lanskap absurditas klub.
+
+Agnesia Puspita menjabat sebagai Sekretaris Kehormatan. Seorang wanita lembut dengan kecenderungan memakai terlalu banyak bros berbentuk binatang, Agnesia bergabung dengan klub karena kesalahpahaman linguistik yang monumental. Ketika seorang teman menyebut tentang "klub pengagum sepatu kiri," Agnesia, yang pendengarannya sedikit terganggu oleh konser gamelan rock eksperimental beberapa tahun sebelumnya, mendengarnya sebagai "klub penyayang sapu lidi." Entah bagaimana, dalam benaknya, "sapu lidi" bermetamorfosis menjadi "kucing liar." Jadi, ia datang ke pertemuan pertama dengan membawa sekantong makanan kucing kering rasa tuna dan harapan untuk membahas program sterilisasi kucing jalanan. Meskipun kebenaran akhirnya terungkap, Agnesia tetap tinggal, sebagian karena ia terlalu sopan untuk pergi, sebagian lagi karena Barnabas meyakinkannya bahwa "mengamati sepatu kiri Pak Rahmat adalah bentuk kepedulian terhadap makhluk hidup yang sering terabaikan." Ia masih sering membawa makanan kucing ke rapat, berjaga-jaga jika topiknya tiba-tiba beralih.
+
+Kemudian ada Joko Santoso, yang lebih dikenal sebagai Joko "Setengah Matang." Ia adalah Bendahara klub, sebuah peran yang ia jalankan dengan filosofi yang sangat harfiah terhadap nama tidak resmi klub (KPSKPR, jika Anda ingat, tidak secara eksplisit menyebut kata 'setengah', tapi Joko tampaknya menangkap getaran itu). Joko hanya berurusan dengan uang receh dan bersikeras bahwa semua transaksi klub harus dilakukan "setengah-setengah." Jika iuran bulanan ditetapkan Rp10.000, Joko akan menagih Rp5.000 sekarang dan berjanji akan menagih sisanya "nanti," yang biasanya tidak pernah terjadi. Ia mengelola kas kecil klub dalam sebuah kaleng biskuit bekas yang setengah penuh dengan koin seratusan dan lima ratusan. Setiap laporan keuangannya selalu diakhiri dengan kalimat, "Dan sisanya... yah, kita lihat saja nanti." Anehnya, klub tidak pernah benar-benar bangkrut, mungkin karena pengeluarannya juga minimalis, terbatas pada pembelian baterai untuk kamera pengintai Barnabas dan sesekali membeli teh celup untuk rapat.
+
+Narasi tentang klub ini, seperti yang mungkin sudah Anda sadari, cenderung berfokus pada upaya Barnabas yang sungguh-sungguh namun seringkali keliru. Kita melihat dunia melalui lensa obsesinya, di mana ketidakserasian sepatu adalah puncak estetika dan rapat klub adalah forum debat filosofis yang serius. Namun, ada baiknya mengingat bahwa narator Anda, meskipun berusaha objektif, mungkin sedikit terpengaruh oleh absurditas yang melekat dalam situasi ini. Sulit untuk tetap sepenuhnya netral ketika subjek utama Anda sedang menjelaskan perbedaan nuansa antara sol karet sepatu kets dan sol kulit sepatu pantofel dengan semangat seorang kurator museum yang membahas karya Rembrandt.
+
+## Krisis Eksistensialitas Kekirian
+
+Kehidupan KPSKPR berjalan dalam ritme yang dapat diprediksi dan nyaman selama beberapa waktu. Rapat diadakan setiap Rabu malam. Agendanya biasanya meliputi: presentasi foto-foto terbaru sepatu kiri Pak Rahmat oleh Barnabas (seringkali dengan analisis mendalam tentang tingkat keusangan atau pilihan tali sepatu), laporan keuangan setengah matang dari Joko, dan upaya sopan Agnesia untuk mengarahkan pembicaraan ke arah kesejahteraan hewan, yang biasanya ditanggapi dengan tatapan kosong oleh dua anggota lainnya. Puncak aktivitas tahunan mereka adalah rencana ambisius untuk menggelar "Pameran Retrospektif Satu Dekade Kekirian Alas Kaki Pak Rahmat" di galeri seni lokal (yang sejauh ini selalu menolak proposal mereka dengan alasan "kurang relevan secara artistik" dan "agak menyeramkan").
+
+Namun, pada suatu Selasa pagi yang cerah dan tidak menyenangkan, bencana melanda. Barnabas, yang sedang melakukan misi pengintaian rutin di dekat kantor kelurahan dengan kamera tersembunyi di dalam pot tanaman palsu, menyaksikan pemandangan yang membuatnya membeku. Pak Rahmat keluar dari mobilnya, melangkah dengan percaya diri ke trotoar, dan... kedua sepatunya serasi. Bukan hanya serasi, tapi juga baru. Sepasang sepatu pantofel cokelat yang membosankan, identik satu sama lain dari ujung ke tumit.
+
+Barnabas merasa dunianya runtuh. Ia buru-buru mengambil beberapa foto sebagai bukti, tangannya gemetar. Hari berikutnya, sama saja. Dan hari setelahnya. Pak Rahmat, ikon ketidakserasian, simbol pemberontakan bawah sadar terhadap konformitas alas kaki, kini telah menyerah pada tirani keserasian.
+
+Rapat darurat KPSKPR malam itu dipenuhi atmosfer keputusasaan.  
+"Ini... ini pengkhianatan!" seru Barnabas, menggebrak meja kopinya yang reyot, menyebabkan koleksi penjepit kertasnya bergetar. "Bagaimana bisa dia melakukan ini pada kita? Pada kekirian itu sendiri?"  
+"Mungkin dia dapat hadiah sepatu?" Agnesia menyarankan dengan lembut, sambil tanpa sadar mengelus bros berbentuk tupai di kerahnya. "Atau mungkin... mungkin kakinya akhirnya tumbuh sama panjang?"  
+"Tidak mungkin!" bantah Barnabas. "Ini pasti ada hubungannya dengan kekuatan luar. Konspirasi! Mungkin... mungkin lobi industri sepatu serasi!"  
+Joko "Setengah Matang" menghela napas panjang. "Ini buruk untuk anggaran. Jika tidak ada lagi sepatu kiri unik untuk difoto, separuh dari alasan pengeluaran kita hilang. Saya mungkin harus mulai menagih iuran penuh." Ancaman itu menggantung di udara, lebih menakutkan daripada konspirasi industri sepatu.
+
+## Operasi Pengembalian Ketidakserasian
+
+Setelah beberapa hari berkabung dan menyusun teori konspirasi yang semakin liar (melibatkan alien, hipnotis massal, dan kemungkinan bahwa Pak Rahmat digantikan oleh kembaran jahat yang menyukai keserasian), Barnabas memutuskan bahwa KPSKPR harus bertindak. Mereka tidak bisa hanya duduk diam sementara simbol mereka dihancurkan. Mereka harus mengembalikan Pak Rahmat ke jalan kekirian yang benar.
+
+Operasi "Restorasi Asimetris" pun disusun. Rencananya, seperti kebanyakan hal yang melibatkan KPSKPR, rumit, tidak praktis, dan sangat bergantung pada keberuntungan serta ketidakpedulian target mereka.
+
+Fase pertama adalah investigasi. Mereka perlu mencari tahu mengapa Pak Rahmat tiba-tiba berubah. Barnabas mencoba mendekati istri Pak Rahmat dengan menyamar sebagai petugas survei kepuasan pelanggan toko sepatu (penyamaran yang gagal total ketika ia tidak bisa berhenti bertanya tentang preferensi sepatu kiri secara spesifik). Agnesia, dalam upayanya sendiri, mencoba meninggalkan jejak makanan kucing menuju tempat sampah di dekat rumah Pak Rahmat, berharap memancing keluar "sumber masalah" (ia masih curiga ada hubungannya dengan hewan). Joko ditugaskan untuk menyuap petugas kebersihan kelurahan dengan setengah batang cokelat untuk informasi, tetapi hanya berhasil mendapatkan gosip tentang siapa yang paling sering menghabiskan kertas toilet. Semua upaya ini gagal total.
+
+Fokus kemudian beralih. Jika mereka tidak bisa menemukan penyebabnya, mereka akan menciptakan penyebab baru untuk kembali ke ketidakserasian. Rencana baru pun lahir: sabotase halus.
+
+## Malam Sepatu yang Tertukar
+
+Diputuskan bahwa mereka akan mencoba menukar salah satu sepatu baru Pak Rahmat dengan salah satu sepatu lamanya yang tidak serasi (Barnabas memiliki beberapa kandidat dari "Artefak Suci" -nya, meskipun keasliannya diragukan). Misi ini dijadwalkan pada malam hari, ketika Pak Rahmat diperkirakan sedang tidur lelap.
+
+Barnabas, sebagai pemimpin, mengambil peran utama sebagai penyusup. Agnesia bertugas sebagai pengalih perhatian (rencananya melibatkan melepaskan seekor kucing liar yang sangat vokal di ujung jalan pada waktu yang tepat). Joko bertugas sebagai pengawas keuangan... maksudnya, pengawas dari jarak jauh, mengamati dari balik semak-semak dengan sepasang teropong yang lensanya retak sebelah.
+
+Malam itu gelap dan berangin, sempurna untuk misi rahasia yang absurd. Barnabas, mengenakan pakaian serba hitam (yang sebenarnya adalah piyama sutra hitamnya), mengendap-endap menuju teras rumah Pak Rahmat. Di tangannya, ia membawa sebuah sepatu kets hijau lumut usang yang berbau samar kapur barus.
+
+Saat ia mendekati rak sepatu di teras, jantungnya berdebar kencang. Sepasang sepatu pantofel cokelat baru itu ada di sana, beristirahat dengan tenang, mengejeknya dengan keserasian mereka. Tepat ketika Barnabas hendak melakukan pertukaran, sebuah suara "Meong!" yang memekakkan telinga terdengar dari ujung jalan. Agnesia telah melepaskan Kucing Jeritan, seekor kucing lokal yang terkenal karena volume suaranya yang setara dengan alarm mobil.
+
+Sayangnya, alih-alih mengalihkan perhatian Pak Rahmat (yang tampaknya tidur seperti kayu), Kucing Jeritan justru menarik perhatian seekor anjing galak dari rumah sebelah. Anjing itu menyalak dengan marah, memicu anjing-anjing lain di lingkungan itu untuk ikut bernyanyi dalam paduan suara gonggongan yang hingar bingar.
+
+Dalam kepanikannya, Barnabas tersandung pot bunga geranium. Ia jatuh, dan sepatu kets hijau lumut itu terlempar entah ke mana. Saat ia mencoba bangkit, tangannya meraba-raba mencari pegangan dan tanpa sengaja menyenggol rak sepatu. Kedua sepatu pantofel cokelat itu jatuh ke tanah. Dalam kegelapan dan kebingungan, sambil mendengar suara gonggongan yang semakin dekat dan teriakan samar Joko ("Separuh dari mereka datang ke arah sini!"), Barnabas meraih satu sepatu cokelat dan memasukkannya ke dalam tasnya, lalu buru-buru kabur.
+
+Tanpa ia sadari, saat ia jatuh tadi, sesuatu yang kecil dan berkilau terlepas dari saku piyamanya dan mendarat tepat di dalam salah satu sepatu pantofel cokelat yang tersisa di teras: penjepit kertas berbentuk tapal kuda mini miliknya.
+
+## Pagi Kebingungan dan Kemenangan Semu
+
+Keesokan paginya, Barnabas terbangun dengan perasaan campur aduk antara kegagalan dan harapan. Misinya kacau balau, tetapi setidaknya ia berhasil membawa pulang satu sepatu pantofel cokelat. Ia menatap sepatu itu dengan sedih. Rencananya untuk menukar sepatu telah gagal.
+
+Namun, beberapa jam kemudian, laporan datang dari Joko, yang melakukan pengintaian pagi (setelah menegosiasikan pembayaran separuh ongkos ojek). Pak Rahmat terlihat keluar rumah menuju kantor kelurahan. Dan... dia mengenakan sepatu pantofel cokelat di kaki kanan, dan sebuah sepatu olahraga biru tua yang agak kotor di kaki kiri!
+
+KPSKPR bersorak! Mereka berhasil! Entah bagaimana, kekacauan malam sebelumnya telah membuahkan hasil. Barnabas merasa seperti pahlawan. Ia tidak tahu persis bagaimana ini terjadi—mungkin Pak Rahmat tidak dapat menemukan sepatu kirinya yang hilang (yang sebenarnya ada di tas Barnabas) dan terpaksa memakai apa saja yang ada? Detailnya tidak penting. Yang penting adalah kekirian telah kembali!
+
+Tentu saja, narator Anda tahu sedikit lebih banyak. Pak Rahmat memang tidak bisa menemukan sepatu kirinya. Namun, alasan ia memakai sepatu olahraga biru tua adalah karena saat ia memakai sepatu pantofel cokelat kanannya pagi itu, ia merasakan sesuatu yang tajam dan dingin menusuk tumitnya. Ketika ia memeriksanya, ia menemukan penjepit kertas berbentuk tapal kuda mini yang aneh. Merasa kesal dan tidak punya waktu mencari penyebabnya (atau sepatu kirinya yang hilang), ia hanya menyambar sepatu olahraga pertama yang ia lihat. Ia bergumam tentang nasib sial dan penjepit kertas aneh sepanjang perjalanan ke kantor.
+
+Klub Pengagum Sepatu Kiri Pak Rahmat tidak pernah tahu kebenaran ini. Mereka merayakan "kemenangan" mereka dengan pesta teh dan setengah lusin donat (Joko hanya membayar untuk tiga). Barnabas memberikan pidato penuh semangat tentang ketahanan semangat kekirian. Agnesia mengusulkan agar penjepit kertas tapal kuda dijadikan lambang resmi klub (usul yang ditolak karena tidak ada yang tahu di mana benda itu sekarang). Joko melaporkan bahwa kas klub sekarang memiliki surplus sekitar seribu lima ratus rupiah, yang menurutnya cukup untuk "setengah perayaan lagi."
+
+Pak Rahmat, sementara itu, terus mengenakan sepatu yang tidak serasi selama beberapa minggu ke depan, sebagian karena malas mencari sepatu kirinya yang hilang, sebagian karena ia menemukan sepatu olahraga biru tua itu ternyata cukup nyaman. Akhirnya, istrinya membelikannya sepasang sepatu baru lagi (kali ini sandal gunung tahan air), dan siklus ketidakserasian yang membingungkan namun mengagumkan dimulai kembali.
+
+Dan KPSKPR? Mereka terus mengamati, mendokumentasikan, dan mengagumi, puas dalam keyakinan semu mereka bahwa merekalah penjaga api suci kekirian alas kaki, tidak menyadari bahwa realitas seringkali jauh lebih absurd dan acak daripada konspirasi paling liar yang bisa mereka bayangkan. Mereka tetap menjadi klub penggemar yang, dalam banyak hal, hanya memahami sekitar 50% dari apa yang sebenarnya terjadi – dan itu, entah bagaimana, terasa sangat pas.
+
+---
+
+**Illustration:** "An absurdly intense man (Barnabas) in black silk pajamas, frozen mid-fall over a geranium pot on a dark suburban porch. A single brown loafer flies through the air. In the background, a fluffy cat (Agnesia's distraction) is screeching on a fence, while another man (Joko) peers nervously through half-broken binoculars from behind a bush. The scene is chaotic and dimly lit, capturing the failure of a ridiculous secret mission. Style: quirky, slightly surreal cartoon."

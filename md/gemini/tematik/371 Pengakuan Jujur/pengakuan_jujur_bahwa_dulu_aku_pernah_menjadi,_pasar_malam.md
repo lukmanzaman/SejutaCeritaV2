@@ -1,0 +1,67 @@
+# Pengakuan Mengejutkan Dari Bilik Paling Belakang
+
+Baiklah, mari kita luruskan ini sejak awal. Pengakuan ini mungkin terdengar... tidak lazim. Sejujurnya, bahkan bagi saya sendiri, mengingatnya terasa seperti mencoba mengingat mimpi setelah minum tiga gelas limun basi. Tapi faktanya tetap fakta: dulu, sebelum saya menjadi Pak Karusel yang sekarang Anda kenal—pemilik toko kelontong paling muram di Kota Gerimis Abadi—saya adalah sebuah pasar malam keliling. Ya, lengkap dengan bianglala reyot, komidi putar kuda kayu yang tatapannya kosong, dan aroma popcorn gosong yang khas.
+
+## Bab Satu: Identitas yang Berputar-putar
+
+Nama saya saat itu, jika sebuah entitas kolektif dari besi tua, lampu kelap-kelip, dan harapan tipis bisa dibilang punya nama, adalah "Pasar Malam Keliling Jaya Abadi". Nama yang ironis, mengingat kejayaannya paling banter setingkat kutu buku yang berhasil memenangkan lomba makan kerupuk, dan keabadiannya terasa lebih seperti kutukan karat daripada anugerah.
+
+Menjadi pasar malam bukanlah pekerjaan paruh waktu. Itu adalah... keadaan. Saya tidak punya tubuh fisik seperti sekarang, melainkan sebuah kesadaran yang tersebar. Bayangkan kesadaran Anda terbentang di lahan seluas lapangan bola, sebagian merasakan getaran mesin diesel generator tua yang batuk-batuk (itu bagian perut saya, rasanya seperti masuk angin permanen), sebagian merasakan pusing berputar konstan dari Bianglala "Cakrawala Senja" (kepala saya), dan sebagian lagi merasakan sensasi lengket tak berkesudahan dari stan Kembang Gula "Manis Menggigit" (ini... yah, ini bagian yang sulit dijelaskan, tapi terasa di sekitar lutut kiri saya).
+
+Pikiran saya adalah keramaian itu sendiri. Suara tawa anak-anak yang melengking saat naik Kora-Kora "Naga Terbang Malas", teriakan kaget dari Rumah Hantu "Kejutan Murah Meriah" (yang isinya lebih banyak debu daripada hantu), dan tentu saja, musik dangdut koplo yang diputar tanpa henti dari pengeras suara toa yang suaranya pecah. Semua itu berbaur menjadi semacam gumaman internal yang konstan. Berpikir jernih adalah kemewahan yang hanya bisa saya nikmati saat pasar malam tutup pukul sebelas malam, itupun jika generator tidak memutuskan untuk mogok lebih awal.
+
+Saya ingat betul sensasi roda-roda truk pengangkut berderak di jalanan antar kota. Itu adalah kaki-kaki saya. Setiap lubang di jalan terasa seperti sengatan listrik kecil. Dan ketika kami tiba di lokasi baru—biasanya lapangan desa yang becek atau sudut kota yang terlupakan—rasanya seperti meregangkan otot setelah tidur terlalu lama di posisi yang salah. Proses "membangun diri" adalah ritual yang menyakitkan sekaligus memuaskan. Tiang-tiang dipancang, kabel-kabel disambungkan, tenda-tenda dibentangkan. Rasanya seperti tulang-tulang saya sedang disusun kembali oleh kru pekerja yang seringkali lebih tertarik pada rokok kretek mereka daripada keselamatan struktur saya.
+
+## Bab Dua: Interaksi yang Lengket dan Berisik
+
+Menjadi pasar malam berarti menjadi latar bagi ribuan cerita kecil. Saya adalah saksi bisu (atau lebih tepatnya, saksi berisik) dari kencan pertama yang canggung di bawah lampu Bianglala, tangisan anak kecil yang kehilangan balonnya, hingga tawar-menawar sengit di stan lempar gelang berhadiah sabun colek.
+
+Saya merasakan berat setiap orang yang naik ke wahana saya. Anak-anak terasa ringan dan penuh energi kinetik yang menggelitik. Orang dewasa seringkali terasa lebih berat, bukan hanya secara fisik, tapi juga membawa beban pikiran mereka—kekhawatiran tentang cicilan motor, pertengkaran dengan pasangan, atau sekadar kebosanan hidup. Saya bisa merasakannya sebagai getaran halus di rangka besi saya.
+
+Salah satu interaksi paling aneh adalah dengan makanan. Saya tidak makan dalam artian biologis, tentu saja. Tapi aroma popcorn yang melayang, manisnya kembang gula yang tertiup angin, bahkan bau samar sate ayam dari pedagang kaki lima di dekat gerbang masuk—semua itu terasa seperti bagian dari diri saya. Terutama area di sekitar stan Kembang Gula "Manis Menggigit". Entah kenapa, tanah di area itu selalu lengket secara permanen. Bahkan setelah kami pindah lokasi, saya bersumpah, ada semacam residu lengket metafisik yang tertinggal, seperti bekas permen karet kosmik. Sampai sekarang, kadang-kadang saya merasa ada sesuatu yang lengket di sol sepatu saya, padahal saya hanya berjalan di dalam toko kelontong saya yang berlantai semen.
+
+Ada pelanggan-pelanggan tertentu yang saya ingat. Seorang bapak tua yang selalu datang setiap malam hanya untuk duduk di bangku dekat Komidi Putar, menatap kuda-kuda kayu dengan pandangan menerawang. Sepasang remaja yang selalu bertengkar hebat di dekat stan pancingan bebek plastik, lalu berbaikan lima menit kemudian. Dan tentu saja, anak laki-laki bernama Dodo (atau mungkin Budi? Ingatan saya agak kabur di bagian detail nama) yang sangat terobsesi dengan mesin capit boneka "Cakar Keberuntungan Semu". Dia menghabiskan seluruh uang jajannya setiap minggu, mencoba mendapatkan boneka beruang berwarna ungu pudar yang matanya juling sebelah. Saya, sebagai mesin capit itu sendiri (bagian dari jari telunjuk kanan saya, rasanya sedikit kram), tahu persis bahwa cakar itu sengaja dibuat lemah. Itu bagian dari desain. Saya merasa sedikit bersalah, tapi bisnis adalah bisnis, bahkan untuk sebuah pasar malam yang sadar diri.
+
+## Bab Tiga: Hari-Hari Terakhir Sebagai Keramaian Berjalan
+
+Transformasi saya dari Pasar Malam Keliling Jaya Abadi menjadi Pak Karusel, pria paruh baya dengan tatapan kosong dan kecintaan berlebih pada acar mentimun, tidak terjadi dalam semalam. Itu adalah proses yang lambat, seperti karat yang menggerogoti besi.
+
+Semakin lama, saya merasa semakin lelah. Bukan lelah fisik karena generator yang mulai sering ngadat, atau Bianglala yang berderit semakin keras. Ini lebih seperti kelelahan... jiwa? Mungkin. Menjadi pusat keramaian itu menguras energi, bahkan untuk sebuah entitas non-biologis. Kebisingan konstan mulai terasa memekakkan telinga internal saya. Tawa anak-anak yang dulu merdu kini terdengar seperti garukan kuku di papan tulis. Musik dangdut koplo terasa seperti bor yang menusuk-nusuk bagian otak saya yang bertanggung jawab atas apresiasi melodi.
+
+Wahana-wahana saya mulai sering rusak. Komidi Putar kadang macet di tengah putaran, membuat anak-anak menangis dan orang tua marah. Kora-Kora "Naga Terbang Malas" pernah suatu kali benar-benar malas dan menolak bergerak sama sekali selama tiga hari. Rumah Hantu "Kejutan Murah Meriah" bahkan lebih menyedihkan; satu-satunya kejutan adalah ketika atapnya bocor saat hujan deras, membasahi satu-satunya "hantu" (sebuah manekin berambut palsu kusut).
+
+Pendapatan menurun. Orang-orang mulai lebih tertarik pada hiburan di ponsel pintar mereka atau pusat perbelanjaan ber-AC. Pasar malam keliling terasa seperti relik dari masa lalu, seperti telegram atau kesopanan di jalan raya. Kru saya juga mulai berkurang, satu per satu pergi mencari pekerjaan yang lebih stabil, atau setidaknya tidak terlalu berisik.
+
+Titik baliknya mungkin terjadi di sebuah desa terpencil bernama Kampung Angin Sepoi-Sepoi Basah. Kami mendirikan diri di lapangan desa yang lebih mirip kubangan lumpur. Hujan turun tanpa henti selama seminggu penuh. Pengunjung bisa dihitung dengan jari sebelah tangan yang kapalan. Generator akhirnya menyerah total, batuk sekali untuk terakhir kalinya, lalu diam selamanya. Kegelapan dan kesunyian menyelimuti saya untuk pertama kalinya dalam waktu yang sangat lama.
+
+Dalam kesunyian itulah saya mulai merasakan sesuatu yang aneh. Sensasi kesadaran saya yang tersebar mulai... mengerut. Seperti kain basah yang diperas. Bagian Bianglala, bagian Komidi Putar, bagian stan Kembang Gula (termasuk area lengket itu), semuanya mulai tertarik ke satu titik pusat. Rasanya tidak nyaman, seperti memakai sepatu yang ukurannya tiga nomor terlalu kecil.
+
+Prosesnya memakan waktu beberapa hari, mungkin seminggu. Saya tidak yakin. Waktu terasa relatif ketika Anda sedang bertransformasi dari sebuah entitas kolektif menjadi... sesuatu yang lain. Yang saya ingat adalah, ketika matahari akhirnya muncul kembali, menyinari lapangan berlumpur itu, yang tersisa dari Pasar Malam Keliling Jaya Abadi hanyalah tumpukan besi tua, tenda robek, dan genangan air. Dan di tengah-tengahnya, duduk seorang pria paruh baya, mengenakan kemeja flanel kotak-kotak yang entah dari mana datangnya, menatap kosong ke kejauhan. Pria itu adalah saya. Pak Karusel.
+
+Anehnya, area tempat stan Kembang Gula "Manis Menggigit" dulu berdiri masih terasa sedikit lengket di bawah kaki saya. Bahkan setelah saya menjadi manusia.
+
+## Bab Empat: Gema Masa Lalu di Kota Gerimis Abadi
+
+Hidup sebagai Pak Karusel di Kota Gerimis Abadi jauh berbeda. Jauh lebih... sunyi. Toko kelontong saya kecil, remang-remang, dan jarang dikunjungi orang. Rak-raknya penuh dengan barang-barang yang sepertinya tidak ada yang butuh: kaleng biskuit merek aneh, sabun batangan dengan aroma lavender yang terlalu menyengat, dan tentu saja, acar mentimun dalam jumlah yang mencurigakan.
+
+Tapi gema masa lalu saya sebagai pasar malam masih sering muncul. Kadang-kadang, ketika saya sedang menata kaleng sarden, tanpa sadar saya bersenandung lagu dangdut koplo dengan nada sumbang. Atau ketika ada pelanggan yang menawar harga terlalu rendah, lutut kiri saya tiba-tiba terasa lengket. Dan di malam hari, jika saya terlalu lelah, saya bisa mendengar suara samar Bianglala berderit dari dalam kepala saya.
+
+Yang paling merepotkan adalah kecenderungan saya untuk tiba-tiba menyalakan lampu kelap-kelip. Saya tidak tahu bagaimana ini terjadi. Suatu kali, saya sedang serius membaca tanggal kedaluwarsa pada sebungkus mi instan, tiba-tiba saja lampu neon di atas kepala saya mulai berkedip-kedip dengan pola acak seperti lampu disko murahan. Pelanggan satu-satunya di toko saat itu, seorang wanita tua yang sedang memilih bawang, menatap saya dengan curiga sebelum buru-buru membayar dan pergi.
+
+Dan area lengket itu. Oh, area lengket itu. Entah bagaimana caranya, sepetak kecil lantai semen di depan konter kasir toko saya memiliki tingkat kelengketan yang tidak bisa dijelaskan secara ilmiah. Saya sudah mencoba membersihkannya dengan segala macam cairan pembersih, dari karbol hingga cuka, bahkan air perasan jeruk nipis (atas saran seorang dukun lokal yang juga pelanggan acar mentimun saya). Tidak ada yang berhasil. Orang sering tersandung di situ. Kucing tetangga pernah terjebak selama setengah jam.
+
+Suatu hari, seorang salesman yang sangat gigih datang ke toko saya, mencoba menjual asuransi jiwa dengan metode pemasaran agresif yang melibatkan grafik pai dan banyak istilah yang tidak saya mengerti. Dia mondar-mandir di depan konter, berbicara tanpa henti, melambai-lambaikan brosur. Tentu saja, dia menginjak area lengket itu. Awalnya dia tidak sadar. Tapi ketika dia mencoba melangkah mundur untuk memberikan penekanan dramatis pada kata "premi rendah", sepatunya menolak untuk ikut. Dia mencoba menariknya, wajahnya memerah. Semakin keras dia menarik, semakin kuat lantai itu menahannya. Akhirnya, dengan satu tarikan putus asa, dia berhasil melepaskan kakinya, tapi sol sepatunya tertinggal, menempel dengan menyedihkan di lantai semen. Dia menatap sol sepatunya, lalu menatap saya, lalu kembali ke sol sepatunya, sebelum akhirnya bergumam "Saya rasa saya akan kembali lagi nanti," dan pergi dengan satu kaki hanya berkaus kaki. Saya tidak pernah melihatnya lagi. Area lengket itu, sisa dari stan Kembang Gula "Manis Menggigit", akhirnya berguna juga.
+
+## Bab Lima: Refleksi Seorang Mantan Keramaian
+
+Jadi, itulah pengakuan saya. Saya, Pak Karusel, pemilik toko kelontong paling tidak menarik di Kota Gerimis Abadi, dulunya adalah sebuah pasar malam keliling. Apakah saya merindukannya? Kadang-kadang. Saya merindukan sensasi menjadi sesuatu yang lebih besar dari diri saya sendiri, menjadi pusat tawa dan keramaian, meskipun itu melelahkan dan berisik.
+
+Tapi saya juga menikmati kesunyian sekarang. Saya bisa berpikir jernih (kebanyakan). Saya tidak perlu khawatir generator mogok atau Bianglala macet. Saya bisa makan acar mentimun kapan saja saya mau.
+
+Hidup sebagai manusia itu... aneh. Jauh lebih terbatas, tapi juga lebih fokus. Saya tidak lagi merasakan getaran ribuan langkah kaki atau mendengar gema tawa dari jauh. Hanya detak jam dinding di toko saya, suara gerimis di luar jendela, dan kadang-kadang, suara samar kuda-kuda komidi putar berderap di dalam ingatan saya.
+
+Mungkin suatu hari nanti saya akan berubah lagi. Mungkin menjadi stasiun kereta api. Atau perpustakaan keliling. Atau mungkin hanya tumpukan acar mentimun raksasa. Siapa tahu? Hidup ini penuh kejutan, bahkan untuk mantan pasar malam. Untuk saat ini, saya cukup puas menjadi Pak Karusel. Setidaknya, saya tidak perlu khawatir tentang karat lagi. Hanya tanggal kedaluwarsa biskuit. Dan tentu saja, area lengket di depan kasir. Itu mungkin akan tetap ada selamanya. Bagian dari Jaya Abadi yang benar-benar abadi.
+
+---
+
+**Illustration:** "A slightly gloomy, perpetually drizzling street scene in 'Kota Gerimis Abadi'. In the foreground, 'Pak Karusel', a middle-aged man with a blank expression wearing a flannel shirt, stands awkwardly outside his small, dimly lit grocery store ('Toko Kelontong Pak Karusel'). A small patch of the pavement in front of his store door is visibly, comically sticky, with a lost shoe sole firmly stuck to it. In the background, faintly visible through the drizzle, is the ghostly, translucent silhouette of a rickety Ferris wheel and a carousel, hinting at his past."

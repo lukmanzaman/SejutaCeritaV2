@@ -1,0 +1,73 @@
+# Drama Dingin Manis Berantakan
+
+## Prolog: Ambisi di Atas Panci Rebusan Gula Merah
+
+Sekolah Dasar Negeri Pelita Harapan Jompo (dinamai demikian bukan karena usia muridnya, melainkan karena lokasinya yang terjepit di antara panti wreda dan toko reparasi kursi goyang antik) sedang dilanda demam kreatifitas, atau mungkin lebih tepatnya, demam panggung stadium awal yang disertai gejala halusinasi ringan. Biang keladinya adalah Pak Broto Pangarso, guru kesenian merangkap pembina pramuka paruh waktu dan kolektor tutup botol limun langka, yang memutuskan bahwa puncak karir mengajarnya adalah mementaskan sebuah sandiwara kolosal dengan tema, tunggu dulu, "Es Campur: Simfoni Rasa Nusantara dalam Lima Babak".
+
+Ide ini muncul, konon katanya, setelah Pak Broto mengalami pengalaman spiritual saat tak sengaja meminum air rendaman kaki palsu kakek buyutnya yang dikiranya kuah santan sisa hajatan tetangga. Apapun asal-usul ilhamnya, Pak Broto kini bertekad bulat. Aula sekolah yang biasanya hanya ramai oleh suara sepatu kets berdecit dan teriakan "Awas, ada cicak jatuh!" kini berubah menjadi medan pertempuran artistik.
+
+"Anak-anak!" seru Pak Broto dengan suara menggelegar yang memantul dari dinding berjamur aula. Matanya berbinar seperti dua buah kolang-kaling yang baru direbus. "Hari ini, kita akan menyelami jiwa terdalam dari sebuah mahakarya kuliner! Es campur bukan sekadar minuman! Ia adalah metafora kehidupan! Ada manis, ada asam, ada kenyal, ada křiyuk! Ada alpukat yang melambangkan kebijaksanaan masa lalu, ada nangka yang mewakili harapan masa depan, dan ada... ada..." Pak Broto berhenti sejenak, mencari inspirasi di langit-langit aula yang dipenuhi sarang laba-laba berdebu. "...ada cincau hitam, lambang misteri tak terduga yang kadang menyangkut di sela gigi!"
+
+Murid-murid kelas 5B, para martir seni yang terpilih (atau lebih tepatnya, yang tidak berhasil kabur saat seleksi peran), menatapnya dengan campuran antara kebingungan dan kepasrahan. Di sudut ruangan, Junaidi, bocah berperawakan gempal yang didapuk memerankan 'Jeli Mutiara Merah Delima', sedang sibuk menusuk-nusuk hidungnya sendiri dengan jari telunjuk. Di sebelahnya, Kintamani, gadis kecil dengan kuncir dua setinggi antena radio transistor yang akan memerankan 'Sirup Cocopandan', tengah khusyuk mencoba menghipnotis seekor lalat buah dengan tatapan matanya. Sementara Baskoro, yang mendapat peran prestisius sebagai 'Cendol Hijau Nan Filosofis', malah tertidur pulas dengan mulut sedikit terbuka, mungkin sedang bermimpi dikejar-kejar dawet raksasa.
+
+Naskah yang ditulis Pak Broto sendiri setebal kamus ensiklopedia mini, penuh dialog puitis yang bahkan penyair paling melankolis pun akan merasa sedikit berlebihan. Ada adegan di mana Alpukat (diperankan oleh Wawan, bocah paling pendiam di kelas yang komunikasinya terbatas pada anggukan dan gelengan kepala) harus menyampaikan monolog sepanjang lima halaman tentang relativitas waktu sambil berputar-putar seperti gasing mabuk. Ada pula duet romantis antara Tape Singkong (diperankan oleh Siti, yang alergi ragi) dan Ketan Hitam (diperankan oleh Udin, yang phobia warna hitam).
+
+Properti panggung tak kalah ambisiusnya. Santan direpresentasikan oleh seember besar cat tembok putih encer yang aromanya menusuk hidung. Kelapa parut adalah tumpukan serutan pensil bekas. Dan yang paling megah, sebuah semangka raksasa yang terbuat dari ban traktor bekas yang ditemukan Pak Broto di belakang bengkel Pak Kumis, dicat hijau dengan garis-garis hitam seadanya. "Ini," kata Pak Broto bangga sambil menepuk ban traktor itu, menghasilkan bunyi 'bluk' yang sama sekali tidak mirip semangka, "adalah puncak realisme surealis! Sentuhan pièce de résistance!" Ban traktor itu diletakkan begitu saja di sudut panggung, tampak mengancam dan sama sekali tidak pada tempatnya, seperti gajah yang menyelinap masuk ke pesta teh para kurcaci. Tak seorang pun, termasuk Pak Broto, yang tahu persis apa fungsi dramatis ban traktor semangka itu dalam plot 'Hikayat Es Campur Nusantara'. Ia hanya ada di sana, besar, hijau belang-belang, dan berbau karet bekas.
+
+## Gladi Resik Rasa Santan Basi
+
+Gladi resik adalah sebuah parade kekacauan terorganisir, atau mungkin lebih tepatnya, kekacauan yang kebetulan terjadi dalam satu ruangan. Wawan si Alpukat hanya mengangguk dan menggeleng selama monolog lima halamannya, sesekali tersandung kakinya sendiri. Duet Tape Singkong dan Ketan Hitam berakhir dengan Siti bersin-bersin hebat sementara Udin bersembunyi di balik tirai, gemetar. Junaidi si Jeli Mutiara, dalam upaya mendalami peran sebagai 'sesuatu yang bulat dan licin', menghabiskan separuh latihannya dengan berguling-guling di lantai panggung sambil mengeluarkan bunyi "Ngiingg... ngiingg..."
+
+Pak Broto mondar-mandir di depan panggung, rambutnya yang mulai menipis berdiri tegak seperti baru tersengat listrik statis. "Bukan begitu, Kintamani!" teriaknya frustrasi ketika Kintamani si Sirup Cocopandan, alih-alih menuangkan 'sirup' (air berwarna merah dari botol bekas kecap) ke 'mangkuk' (ember pel bekas), malah menyiramkannya ke kepala Baskoro si Cendol yang baru saja terbangun dari tidurnya. Baskoro hanya mengucek mata, tampak pasrah menerima nasibnya sebagai kanvas hidup bagi interpretasi artistik yang salah arah.
+
+Di tengah kekacauan itu, Ibu Laksmi Widyastuti, Kepala Sekolah SD Pelita Harapan Jompo yang selalu tampil necis dengan sanggul setinggi menara Pisa dan senyum sekeras permen batu, datang berkunjung. Beliau duduk di barisan kursi terdepan, mengamati latihan dengan tatapan mata yang sulit diartikan. Ada kilatan aneh di matanya setiap kali terjadi kesalahan fatal di panggung.
+
+"Bagaimana persiapannya, Pak Broto?" tanya Ibu Laksmi dengan suara lembut yang kontras dengan tatapan tajamnya. "Saya dengar, Dewan Kesenian Kota akan mengirim perwakilan untuk menonton pertunjukan perdana besok malam. Mereka mencari 'bakat-bakat unik' dan 'pendekatan artistik yang segar' untuk didanai."
+
+Pak Broto langsung berkeringat dingin, membayangkan reputasinya (dan potensi dana tambahan untuk koleksi tutup botol limunnya) hancur berkeping-keping. "Oh, tentu saja, Ibu Kepala Sekolah!" jawabnya tergagap, berusaha terdengar percaya diri. "Ini... ini adalah bagian dari proses kreatif! Kami sedang mengeksplorasi... ee... disrupsi naratif dan improvisasi spontan! Semuanya terkendali!"
+
+Ibu Laksmi hanya tersenyum tipis. "Baguslah kalau begitu, Pak Broto. Saya percaya pada visi artistik Anda. Sangat... berani." Kata 'berani' itu diucapkannya dengan penekanan aneh, seolah menyiratkan sesuatu antara pujian dan ancaman terselubung. Sebelum pergi, matanya sempat melirik ke arah ban traktor semangka di sudut panggung, lalu beralih ke panel kontrol suara di belakang panggung yang dijaga oleh Pak Ujang, penjaga sekolah yang pendiam dan gemar mengutak-atik barang elektronik bekas. Ada senyum sekilas, hampir tak terlihat, di bibir Pak Ujang.
+
+Gladi resik berakhir dengan Pak Broto yang terduduk lemas di kursi sutradara (yang sebenarnya adalah kursi toilet bekas yang dicat emas), memijat pelipisnya. "Besok malam," gumamnya pada dirinya sendiri, "akan menjadi malam penentuan. Antara mahakarya abadi atau bencana paling memalukan dalam sejarah permusikan sekolah dasar." Dia tidak tahu betapa akuratnya prediksi bagian kedua dari gumamannya itu.
+
+## Malam Puncak Kekacauan Sirup
+
+Malam pertunjukan tiba secepat datangnya rasa mulas setelah makan rujak cingur terlalu pedas. Aula sekolah dipenuhi orang tua murid yang antusias (atau pura-pura antusias demi menjaga perasaan anak mereka), beberapa guru lain yang tampak lebih tertarik pada gosip terbaru di ruang guru, dan yang paling penting, dua orang perwakilan dari Dewan Kesenian Kota yang duduk di barisan depan dengan ekspresi serius dan buku catatan di tangan. Ibu Laksmi duduk diapit oleh mereka, senyumnya terpampang lebar, menyembunyikan ketegangan yang mungkin hanya bisa dideteksi oleh seismograf yang sangat sensitif.
+
+Di belakang panggung, suasana mirip kamp pengungsian setelah bencana alam skala kecil. Kostum tertukar – Junaidi si Jeli malah memakai kostum Cincau Hitam yang kebesaran, membuatnya tampak seperti karung goni yang bisa berjalan. Baskoro si Cendol, karena kostumnya basah oleh 'sirup' kemarin, terpaksa memakai kostum cadangan 'Buah Naga' yang warnanya pink menyala dan dilengkapi duri-duri dari spons cuci piring. Pak Broto berlarian panik, memberikan instruksi terakhir yang lebih mirip mantra penangkal sial daripada arahan sutradara.
+
+"Ingat, Wawan! Kontak mata! Rasakan penderitaan eksistensial Alpukat!" bisiknya pada Wawan yang hanya mengangguk kosong, matanya menerawang jauh, mungkin sedang memikirkan PR Matematika yang belum dikerjakan.
+
+Tirai akhirnya terbuka, disambut tepuk tangan sopan yang terdengar agak ragu. Adegan pertama dimulai. Seharusnya menampilkan 'Kelapa Tua Bijaksana' (diperankan oleh Pak Broto sendiri karena tidak ada murid yang mau) memberikan wejangan pada 'Air Kelapa Muda Jernih' (diperankan oleh Fitri, anak paling cerewet di kelas). Namun, yang terjadi adalah Pak Broto lupa dialognya sendiri dan hanya berdiri mematung sambil memegangi properti kelapa dari bola bowling, sementara Fitri malah berceloteh tentang kucing tetangganya yang baru melahirkan.
+
+Keanehan mulai terjadi. Saat adegan sentimentil di mana 'Nangka Manis' (diperankan oleh Dodi, yang sebenarnya ingin peran Cendol) menyatakan cintanya pada 'Susu Kental Manis' (diperankan oleh Ayu, yang giginya ompong), tiba-tiba terdengar suara klakson truk gandeng dari sound system. Pak Broto melotot ke arah Pak Ujang di panel kontrol, tapi Pak Ujang hanya mengangkat bahu dengan ekspresi polos, seolah berkata "Bukan saya, sumpah!"
+
+Kekacauan semakin menjadi-jadi. Properti 'Gula Merah Cair' (sebenarnya campuran kecap manis dan oli bekas) tumpah, membuat lantai panggung licin seperti arena seluncur es. Junaidi si Jeli/Cincau tersandung dan berguling tak terkendali, menabrak Kintamani si Sirup yang kemudian secara refleks menyiramkan sisa 'sirup' merahnya ke arah penonton barisan depan. Salah satu perwakilan Dewan Kesenian Kota menjerit kaget saat jas mahalnya ternoda warna merah terang.
+
+Di tengah kepanikan itu, Wawan si Alpukat akhirnya memulai monolog panjangnya. Namun, alih-alih kata-kata puitis tentang relativitas waktu, yang keluar dari mulutnya hanyalah serangkaian bunyi "Ngg... Ngg... Ngg..." yang monoton, sambil berputar kikuk di tempat. Anehnya, kedua perwakilan Dewan Kesenian Kota tampak terpukau. Salah satunya berbisik pada Ibu Laksmi, "Pendekatan minimalis yang berani! Menggambarkan kehampaan komunikasi di era modern!" Ibu Laksmi tersenyum semakin lebar.
+
+Puncaknya terjadi saat adegan 'Perang Rasa', di mana semua 'bahan' es campur seharusnya berdebat sengit tentang siapa yang paling penting. Dialog kacau balau, kostum morat-marit, lantai panggung licin. Pak Broto sudah hampir pingsan di belakang panggung. Tiba-tiba, terdengar suara gemuruh aneh. Semua mata tertuju ke sudut panggung.
+
+Ban traktor semangka raksasa itu, entah bagaimana caranya, mulai bergerak! Perlahan, lalu semakin cepat, ban hijau belang-belang itu menggelinding melintasi panggung yang licin, menggilas properti serutan pensil 'kelapa parut', menabrak ember 'santan' cat tembok hingga isinya muncrat ke mana-mana, dan akhirnya berhenti tepat di depan Wawan si Alpukat yang masih berputar sambil bergumam "Ngg... Ngg... Ngg...".
+
+Hening seketika. Penonton terpaku. Anak-anak di panggung membeku ketakutan. Pak Broto menutup mata, pasrah menunggu makian dan lemparan tomat busuk.
+
+Namun, yang terdengar justru tepuk tangan meriah! Lebih keras dari sebelumnya! Kedua perwakilan Dewan Kesenian Kota berdiri, memberikan standing ovation.
+
+"Brilian! Sungguh brilian!" seru salah satu dari mereka. "Penggunaan objek ready-made sebagai simbol interupsi kapitalisme dalam narasi kuliner tradisional! Sebuah masterpiece surealisme!"
+
+"Dan klimaks yang tak terduga itu!" timpal yang satunya. "Semangka sebagai deus ex machina! Metafora intervensi tak terduga dalam kehidupan! Luar biasa!"
+
+Ibu Laksmi tersenyum penuh kemenangan. "Sudah saya bilang, Pak Broto memiliki visi yang... berani," katanya dengan nada penuh arti.
+
+## Epilog: Tepuk Tangan untuk Tragedi Semangka
+
+Pertunjukan berakhir dengan sambutan luar biasa, meskipun tidak ada seorang pun di atas panggung (atau bahkan Pak Broto) yang mengerti mengapa. Pak Broto dipuji sebagai jenius teater avant-garde. SD Pelita Harapan Jompo mendapatkan dana tambahan dari Dewan Kesenian Kota untuk 'pengembangan program seni eksperimental'. Anak-anak, meskipun bingung, senang karena mendapat tepuk tangan dan tidak perlu mengulang latihan lagi.
+
+Saat semua orang sibuk merayakan 'kesuksesan' yang absurd itu, tak ada yang memperhatikan Pak Ujang, sang penjaga sekolah, yang diam-diam menyelipkan sebuah remote control kecil berwarna perak ke dalam sakunya. Remote itu memiliki beberapa tombol aneh dengan label tulisan tangan: 'Klakson Truk', 'Suara Bebek Kejepit', 'Gemuruh Misterius', dan satu tombol besar berwarna merah dengan tulisan 'AKTIFKAN SEMANGKA KIAMAT'. Dia tersenyum tipis, senyum seseorang yang tahu persis bagaimana mengubah bencana menjadi mahakarya (atau setidaknya, sesuatu yang dianggap mahakarya oleh orang-orang penting yang mudah terkesan).
+
+Di luar aula, panitia membagikan es campur asli sebagai penutup acara. Namun, rasanya agak aneh. Ada sedikit aroma cat tembok dari santannya, beberapa serutan pensil menyangkut di kelapa parutnya, dan entah kenapa, ada rasa samar-samar seperti karet ban di semangkanya. Tapi tak ada yang berani protes. Malam itu, semua sepakat bahwa es campur, seperti halnya seni, memang penuh misteri dan kejutan tak terduga. Terutama jika melibatkan ban traktor bekas dan penjaga sekolah yang punya selera humor aneh.
+
+---
+
+**Illustration:** "An absurdly chaotic school play stage resembling an ingredient explosion for the dessert 'Es Campur'. Children in bizarre, mismatched fruit costumes (a chubby kid as a red jelly pearl wearing an oversized black grass jelly costume, another kid in a bright pink dragon fruit costume made of sponges) look panicked. In the center, a giant green-striped tractor tire painted like a watermelon has just rolled onto the stage, knocking over a bucket of white paint labeled 'Santan' (Coconut Milk) and scattering pencil shavings labeled 'Kelapa Parut' (Grated Coconut). A frustrated, balding teacher (Pak Broto) despairs backstage. In the audience, two serious-looking officials in suits are giving a standing ovation, while the principal (Ibu Laksmi) beams proudly. A quiet janitor (Pak Ujang) subtly pockets a strange remote control in the background. Style: Humorous, surreal, cartoonish, reminiscent of quirky British comedy illustrations."

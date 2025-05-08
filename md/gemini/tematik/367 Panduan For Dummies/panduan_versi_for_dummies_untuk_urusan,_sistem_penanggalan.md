@@ -1,0 +1,105 @@
+# Kalender Kadaluarsa dan Konspirasi Kecoak Waktu
+
+Profesor Agamemnon Sungsang tinggal di sebuah loteng yang, jika deskripsi agen properti boleh dipercaya, memiliki 'karakter unik dan potensi pengembangan'. Terjemahan bebasnya: atapnya bocor saat hujan gerimis sekalipun, lantainya miring ke sudut barat daya dengan sudut yang membuat kelereng menggelinding penuh semangat, dan satu-satunya potensi pengembangan adalah potensi jamur jenis baru yang belum terklasifikasi oleh ilmu pengetahuan. Namun, bagi Profesor Sungsang, seorang pria yang menganggap dasi kupu-kupu sebagai puncak evolusi busana pria dan memiliki gelar Doktor Kehormatan (yang ia berikan sendiri) dalam bidang Kronologi Amatir Lanjutan, loteng ini adalah laboratorium, benteng pertahanan, dan satu-satunya tempat di alam semesta yang bisa mentolerir keberadaannya beserta koleksi jam weker bekasnya yang mengkhawatirkan.
+
+Masalah utama yang menghantui pikiran Profesor Sungsang, selain tagihan listrik dan kecenderungan marmut peliharaannya, Schrödinger, untuk secara acak muncul di dalam teko tehnya, adalah Waktu. Bukan Waktu dalam artian filosofis yang membuat penyair meratap dan filsuf menggaruk janggut, tapi Waktu dalam artian praktis yang menyebalkan. Menurut perhitungan Profesor Sungsang yang sangat rumit (melibatkan tiga kalkulator berbeda, sempoa warisan nenek buyut, dan analisis pola endapan kopi di dasar cangkirnya), Kalender Gregorian standar yang kita gunakan semua adalah bencana yang tertunda.
+
+"Lihat ini, Schrödinger!" seru Profesor Sungsang pada suatu Selasa pagi yang terasa anehnya seperti Kamis sore minggu lalu. Ia menunjuk grafik yang tampak seperti coretan anak TK yang terlalu banyak minum kopi, terpampang di dinding yang lembap. Schrödinger, seekor marmut gempal dengan tatapan kosong yang bisa diartikan sebagai kebijaksanaan mendalam atau kantuk berat, hanya mengunyah biji bunga matahari dengan khidmat. "Setiap empat tahun, kita menambahkan satu hari ekstra. Setiap seratus tahun, kita lewati satu, kecuali tahun itu habis dibagi empat ratus! Ini tambal sulam, Schrödinger! Tambal sulam temporal yang ceroboh! Akibatnya? Kebocoran!"
+
+Kebocoran yang dimaksud Profesor Sungsang bukanlah air hujan yang menetes dari atap (meskipun itu juga masalah), melainkan kebocoran waktu. Detik-detik mikro yang hilang, nanodetik yang terselip, menyebabkan anomali kecil namun mengganggu dalam struktur realitas sehari-hari. Kaus kaki yang hilang dari mesin cuci dan tidak pernah kembali. Kunci mobil yang tiba-tiba ditemukan di dalam kotak sereal. Sensasi déjà vu yang begitu kuat hingga kau bersumpah pernah mengucapkan kalimat yang sama persis kepada orang yang sama persis di tempat yang sama persis, padahal kau baru bertemu dengannya lima menit lalu. Dan yang paling parah, hari Rabu yang kadang terasa dua kali lebih panjang dari seharusnya.
+
+"Solusinya jelas," Profesor Sungsang mengumumkan dengan nada dramatis kepada Schrödinger dan Kevin, seekor kecoak Madagaskar mendesis berukuran impresif yang menghuni sebuah terrarium mewah di sudut loteng. Kevin adalah kunci dari mahakarya Profesor Sungsang: Kalender Kecoak-Sentris Absolut. "Siklus pencernaan Blaberus giganteus," jelas Profesor Sungsang sambil menunjuk Kevin dengan ujung penanya, "adalah konstanta kosmologis yang paling stabil dan dapat diandalkan di alam semesta ini. Jauh lebih presisi daripada rotasi planet kentang yang goyah ini!"
+
+Di atas meja kerjanya yang reyot, di antara tumpukan buku tentang teori dawai dan manual perbaikan pemanggang roti tahun 1978, tergeletak prototipe pertama kalendernya. Sebuah papan gabus besar dengan paku payung berwarna-warni yang menandai fase-fase penting dalam kehidupan Kevin: 'Fase Konsumsi Daun Selada', 'Periode Kontemplasi Dinding Kaca', 'Momen Defekasi Signifikan', dan seterusnya. Setiap 'Momen Defekasi Signifikan' menandai akhir dari satu 'Hari Kevini'. Menurut perhitungan Sungsang, satu tahun Gregorian setara dengan kira-kira 4.783 Hari Kevini, plus minus beberapa remah biskuit.
+
+Sebuah jam antik berornamen rumit, warisan dari kakeknya yang seorang pembuat jam eksentrik (dan diduga seorang penjelajah waktu paruh waktu), berdiri di sudut ruangan. Jam itu sudah lama berhenti berdetik, wajahnya retak, dan salah satu jarumnya sedikit bengkok. Beberapa minggu lalu, dalam sebuah insiden yang melibatkan kopi tumpah dan upaya panik untuk menyelamatkan catatan penelitiannya yang paling berharga (sebuah diagram alir tentang preferensi makanan Kevin), Profesor Sungsang tidak sengaja menyenggol jam itu. Untuk sesaat yang aneh, jarum detiknya bergerak mundur sepersekian detik sebelum kembali diam. Profesor Sungsang hanya mengomel tentang kecerobohannya dan melupakan kejadian itu.
+
+## Surat Cinta dari Birokrasi
+
+Kehidupan di loteng berjalan relatif normal (dalam standar Profesor Sungsang), sampai suatu pagi, sebuah amplop berwarna krem pucat dengan stempel resmi yang tampak sangat penting terselip di bawah pintu. Amplop itu berasal dari lembaga yang namanya saja sudah cukup untuk membuat bulu kuduk berdiri: Biro Standardisasi Waktu dan Ukuran Absurditas (BSWUA).
+
+Isinya adalah surat formal yang ditulis dengan gaya birokrasi paling murni, penuh dengan kalimat pasif, jargon yang tidak perlu, dan ancaman terselubung. Intinya, BSWUA telah mendeteksi "aktivitas kronologis non-standar yang berpotensi mengganggu kesinambungan temporal lokal" yang berasal dari alamat Profesor Sungsang. Mereka meminta penjelasan tertulis dalam rangkap tujuh, menggunakan formulir BSWUA-Form-T78/Alpha-Revision-3b (yang tentu saja tidak dilampirkan dan harus diminta secara terpisah melalui formulir lain).
+
+"Mereka tahu, Schrödinger!" bisik Profesor Sungsang panik, memegang surat itu seolah-olah itu adalah bom waktu (yang, dalam arti tertentu, memang benar). "Mereka tahu tentang Kalender Kecoak-Sentris! Ini pasti ulah Nyonya Perpetua Bingung!"
+
+Nyonya Perpetua Bingung adalah Kepala Divisi Penyesuaian Kalender Minor dan Keluhan Hari Selasa di BSWUA. Seorang wanita paruh baya dengan sanggul sekeras beton dan tatapan mata yang bisa membekukan lahar. Motivasinya dalam hidup tampaknya sederhana: memastikan semua formulir diisi dengan benar, semua prosedur diikuti sampai ke titik koma terakhir, dan pulang tepat waktu setiap hari pada pukul 16:59 untuk menonton sinetron favoritnya, "Cinta di Persimpangan Fotokopi". Inovasi, terutama inovasi yang melibatkan kecoak, adalah anatema baginya.
+
+Profesor Sungsang menghabiskan tiga hari berikutnya mencoba mengisi formulir permintaan formulir BSWUA-Form-T78/Alpha-Revision-3b, sebuah proses yang melibatkan pencarian definisi istilah seperti "koefisien deviasi temporal subdermal" dan "entropi jadwal mingguan yang diantisipasi". Schrödinger 'membantu' dengan tidur siang di atas tumpukan kertas karbon.
+
+Sementara itu, anomali waktu di sekitar loteng semakin menjadi-jadi. Suatu pagi, Profesor Sungsang menemukan sarapannya (roti panggang dengan selai aprikot) sudah menunggunya di meja makan sebelum dia sempat memasukkan roti ke dalam pemanggang. Di lain waktu, percakapannya dengan petugas pengantar pizza terulang tiga kali, setiap kali dengan variasi topping yang sedikit berbeda. Tetangganya di lantai bawah, Pak Bronto Kesal, mulai menggedor langit-langitnya dengan gagang sapu setiap malam, mengeluhkan suara "seperti blender raksasa sedang mengunyah kaleng bekas" yang berasal dari loteng. Itu adalah suara mesin waktu darurat Profesor Sungsang, yang dibuat dari blender bekas, beberapa komponen radio tua, dan banyak selotip.
+
+## Tamu Tak Diundang dan Ambisi Gelap
+
+Situasi menjadi lebih rumit ketika Dr. Guntur Gulita muncul. Dr. Gulita adalah rival abadi Profesor Sungsang di kancah kronologi amatir lokal. Seorang pria licin dengan kumis tipis melintang dan senyum yang tidak pernah mencapai matanya. Dendamnya pada Sungsang berakar dari insiden bertahun-tahun lalu di pesta RT, di mana Sungsang secara akurat menebak jumlah biji dalam semangka raksasa, mengalahkannya dan memenangkan hadiah utama: sebuah voucher belanja senilai lima puluh ribu rupiah. Sejak saat itu, Dr. Gulita bersumpah untuk mengungguli Sungsang dalam segala hal, terutama dalam hal penemuan kalender revolusioner.
+
+Dr. Gulita mulai berkeliaran di sekitar gedung apartemen Profesor Sungsang, berpura-pura sedang mencari kucingnya yang hilang (dia tidak punya kucing) atau mengagumi arsitektur bangunan (yang lebih mirip tumpukan bata yang lelah). Profesor Sungsang memergokinya beberapa kali sedang mencoba mengintip melalui lubang kunci lotengnya atau menyuap anak-anak tetangga untuk mendapatkan informasi tentang "pria aneh di atas yang berbicara dengan serangga".
+
+Suatu malam, ketika Profesor Sungsang sedang sibuk mengkalibrasi 'Indikator Defekasi' pada Kalender Kecoak-Sentrisnya, dia mendengar suara berderit dari arah pintu. Dengan hati-hati, dia mengintip melalui lubang intip darurat (lubang bekas paku di dinding). Di sana, di lorong yang remang-remang, Dr. Gulita sedang berjongkok, berusaha membuka kunci pintu loteng dengan menggunakan penjepit kertas dan kartu kredit kadaluarsa.
+
+Tiba-tiba, Dr. Gulita tersandung sesuatu yang tidak terlihat dan jatuh terjerembap dengan suara gedebuk yang memalukan. Dia mendarat tepat di atas keset bertuliskan "Selamat Datang di Zona Waktu Alternatif". Saat dia mencoba bangkit, matanya tertuju pada setumpuk jurnal tebal yang tergeletak di dekat pintu – jurnal-jurnal yang merinci siklus pencernaan Kevin dengan detail grafis yang mengerikan. Wajah Dr. Gulita memucat, lalu berubah hijau. Dia buru-buru bangkit dan melarikan diri, meninggalkan penjepit kertasnya.
+
+"Lihat, Schrödinger?" Profesor Sungsang berkata dengan puas kepada marmutnya, yang baru saja muncul dari balik tumpukan koran bekas. "Bahkan penjahat temporal pun punya batasnya." Schrödinger hanya mengedipkan mata perlahan, seolah menyimpan rahasia alam semesta, atau mungkin hanya ingin camilan lagi.
+
+## Melompat-lompat Melalui Hari Selasa
+
+Narasi hidup Profesor Sungsang mulai terasa seperti kaset rusak. Satu momen dia sedang menyeduh teh kamomil untuk menenangkan sarafnya, momen berikutnya dia menemukan dirinya sedang menjelaskan teori relativitas khusus kepada petugas sensus yang tampak bingung di depan pintunya, padahal sensus baru akan dilakukan tahun depan. Ingatannya tentang bagaimana dia pertama kali menyadari 'kebocoran waktu' juga menjadi kabur, terfragmentasi.
+
+Dia ingat pernah sangat frustrasi karena kehilangan kaus kaki kirinya yang bergambar flamingo. Hanya kaus kaki kiri. Selalu kaus kaki kiri. Dia membeli selusin pasang kaus kaki flamingo identik, berharap bisa mengelabui entitas pencuri kaus kaki itu. Tapi tetap saja, hanya kaus kaki kiri yang hilang. Suatu hari, dalam keputusasaan, dia menuduh Schrödinger. Marmut itu hanya menatapnya dengan pandangan polos, sambil diam-diam menyembunyikan sesuatu yang mencurigakan berbentuk kaus kaki di belakang punggungnya. Atau mungkin itu hanya imajinasinya.
+
+Di kantor BSWUA, Nyonya Perpetua Bingung sedang memimpin rapat Komite Ad Hoc Evaluasi Formulir Keluhan Temporal Minor. Rapat itu sudah berlangsung selama tiga jam dan sejauh ini mereka baru berhasil menyepakati warna tinta yang sebaiknya digunakan untuk mengisi kolom 'Sifat Anomali' (diputuskan: biru tua, kecuali pada hari Rabu ketiga setiap bulan ganjil, di mana hitam diperbolehkan).
+
+"Agenda berikutnya," kata Nyonya Bingung datar, menyesuaikan posisi sanggulnya, "adalah pembahasan proposal penggunaan font Comic Sans untuk formulir BSWUA-Form-T78/Alpha-Revision-3c. Ada pendapat?"
+
+Seorang pria kurus berkacamata tebal di ujung meja mengangkat tangan ragu-ragu. "Nyonya Ketua, bukankah Revision 3c belum disetujui oleh Sub-Komite Penamaan Formulir?"
+
+Nyonya Bingung mendesah. "Benar juga, Pak Cecep. Baiklah, kita tunda pembahasan font sampai rapat berikutnya. Sekarang, mari kita bahas kembali butir 7.2.a mengenai definisi 'sedikit terlambat' versus 'agak terlambat'. Saya ingin kita mencapai konsensus sebelum jam makan siang." Jam dinding di ruangan itu, sebuah jam digital besar yang menampilkan waktu dengan presisi hingga seperseribu detik, tiba-tiba berkedip dan menunjukkan pukul 17:01 selama sepersekian detik sebelum kembali ke waktu yang benar. Tidak ada yang memperhatikan, kecuali mungkin petugas kebersihan yang sedang mengepel di sudut ruangan, yang bersumpah dia melihat bayangan marmut berlari melintasi koridor.
+
+Kembali di loteng, Profesor Sungsang sedang melakukan uji coba lapangan skala kecil untuk Kalender Kecoak-Sentris. Dia mencoba menyinkronkan jam weker di mejanya dengan 'Momen Kontemplasi Dinding Kaca' Kevin yang berikutnya. Tiba-tiba, semua lampu di blok apartemennya berkedip-kedip liar, radio tetangganya mulai menyiarkan resep bolu kukus dari tahun 1950, dan seekor burung dara mendarat di jendela kamarnya, mengenakan topi bowler kecil yang jelas bukan miliknya. Eksperimen itu buru-buru dihentikan ketika Pak Bronto Kesal mulai menggedor langit-langit dengan intensitas yang mengkhawatirkan.
+
+Profesor Sungsang semakin yakin bahwa Schrödinger tahu lebih banyak daripada yang dia tunjukkan. Kadang-kadang, ketika Profesor Sungsang sedang frustrasi dengan perhitungannya, marmut itu akan mendorong sebuah buku tertentu dari rak dengan hidungnya, atau mencicit dengan nada yang anehnya terdengar seperti solusi persamaan diferensial parsial. Atau mungkin Profesor Sungsang hanya mulai berhalusinasi karena kurang tidur dan terlalu banyak menghirup uap dari terrarium Kevin.
+
+## Presentasi Puncak dan Kekacauan Kronologis
+
+Akhirnya, hari perhitungan tiba. BSWUA, setelah melalui proses birokrasi yang melibatkan pemungutan suara internal dan analisis risiko formulir yang hilang, secara resmi mengundang Profesor Sungsang untuk mempresentasikan penemuannya di hadapan Dewan Penasihat Temporal Tertinggi. Undangan itu lebih terdengar seperti panggilan pengadilan, lengkap dengan ancaman tindakan 'penyesuaian realitas' jika dia mangkir.
+
+Pada hari H, Profesor Sungsang mengenakan setelan terbaiknya (yang sedikit berbau kapur barus dan kecoak), membawa Kalender Kecoak-Sentris prototipenya (papan gabus besar yang canggung), dan Schrödinger di dalam tas jinjing khusus (dengan lubang udara dan persediaan biji bunga matahari darurat). Kevin terpaksa ditinggal di loteng, dijaga oleh sistem keamanan improvisasi yang melibatkan kaleng kosong dan seutas tali.
+
+Ruang rapat BSWUA adalah tempat yang suram dan megah, dengan karpet tebal berwarna beige yang menyerap suara dan semangat. Di satu sisi meja panjang duduk Dewan Penasihat: Nyonya Perpetua Bingung di tengah, diapit oleh serangkaian birokrat lain yang tampak sama kakunya. Di sisi lain, duduk Profesor Sungsang, merasa kecil dan gugup. Dan, yang mengejutkan, di sudut ruangan, menyeringai penuh kemenangan, adalah Dr. Guntur Gulita. Rupanya, dia berhasil meyakinkan BSWUA bahwa dia adalah 'konsultan independen' dalam masalah ini.
+
+"Profesor Sungsang," Nyonya Bingung memulai dengan nada monoton, "kami telah meninjau... eh... 'proposal' Anda. Dewan memiliki beberapa pertanyaan mengenai metodologi yang melibatkan... insekta."
+
+Profesor Sungsang menarik napas dalam-dalam dan mulai menjelaskan keunggulan siklus pencernaan kecoak sebagai penanda waktu universal. Dia baru sampai pada bagian tentang 'variabilitas musiman dalam konsumsi selada' ketika kekacauan dimulai.
+
+Jam digital besar di dinding mulai berkedip-kedip tak menentu, menampilkan tanggal dari masa depan, lalu masa lalu, lalu simbol-simbol aneh yang tampak seperti resep kue dalam bahasa alien. Lampu di ruangan meredup dan menyala kembali. Kertas-kertas di atas meja mulai beterbangan seolah-olah ada angin topan mini di dalam ruangan.
+
+"Ini dia! Kebocorannya!" teriak Profesor Sungsang, setengah panik setengah gembira. "Kalender Gregorian tidak stabil!"
+
+"Omong kosong!" balas Dr. Gulita, mencoba meraih papan kalender kecoak. "Ini pasti sabotase! Dia mencoba menutupi kelemahan sistemnya!"
+
+Saat kedua ilmuwan amatir itu mulai berebut papan gabus, tas jinjing Profesor Sungsang terjatuh. Schrödinger melompat keluar, tampak sedikit pusing tapi bertekad. Dengan kecepatan yang mengejutkan untuk seekor marmut, dia berlari melintasi ruangan, menghindari kaki-kaki birokrat yang panik, dan melompat ke atas meja konsol di bawah jam digital.
+
+Tepat pada saat itu, Nyonya Bingung, dalam upaya panik untuk memulihkan ketertiban (atau mungkin hanya mencoba menyelamatkan formulir notulen rapat), tidak sengaja menyenggol sebuah jam antik kecil yang diletakkan sebagai hiasan di atas konsol – sebuah replika miniatur dari jam kakek Profesor Sungsang. Jam replika itu jatuh dan membentur tombol darurat bertanda 'Reset Realitas Lokal Skala Kecil (Hanya Untuk Penggunaan Teknisi Terlatih)'.
+
+Namun, bukan itu yang menghentikan kekacauan. Schrödinger, dengan cakarnya yang kecil, mulai menekan tombol-tombol di bawah jam digital dengan pola yang aneh dan acak. Tiba-tiba, jam itu berhenti berkedip dan menampilkan waktu yang stabil: 12:00:00. Lampu kembali normal. Kertas-kertas jatuh ke lantai. Keheningan yang canggung memenuhi ruangan.
+
+Dr. Guntur Gulita membeku di tempat, tangannya masih terulur ke arah kalender kecoak, mulutnya menganga. Dia tampak terjebak dalam satu momen itu, mengulangi gerakan meraih dan ekspresi terkejutnya berulang-ulang seperti GIF animasi yang rusak. Dia telah menjadi korban dari lingkaran waktu lokalnya sendiri, terus-menerus mengulang momen memalukan saat mencoba mencuri ide kalender kecoak.
+
+## Resolusi Birokratis dan Kembalinya Kenormalan (Versi Absurd)
+
+Dewan Penasihat BSWUA, setelah pulih dari keterkejutan mereka (dan memastikan semua formulir aman), segera melakukan apa yang paling mereka kuasai: membentuk komite baru. Komite Investigasi Anomali Kronologis Tak Terduga (KIAKTT) dibentuk untuk mempelajari insiden tersebut secara mendalam. Rapat pertama dijadwalkan pada hari Rabu ketiga di bulan Februari tahun depan, asalkan formulir permintaan ruang rapat disetujui tepat waktu.
+
+Profesor Sungsang diminta untuk menyerahkan Kalender Kecoak-Sentrisnya sebagai 'barang bukti', yang langsung disegel dalam kantong plastik bening besar dan disimpan di gudang arsip BSWUA, kemungkinan besar akan terlupakan di antara laporan tentang hantu mesin fotokopi dan keluhan tentang hari Senin yang terasa terlalu pagi.
+
+Dengan Dr. Gulita terjebak dalam pengulangannya sendiri (BSWUA memutuskan untuk 'mempelajarinya' dari jarak aman), dan BSWUA sibuk dengan komite barunya, Profesor Sungsang diizinkan pulang. Dia kembali ke lotengnya, sedikit kecewa karena Kalender Kecoak-Sentrisnya tidak diakui, tetapi juga lega karena kekacauan waktu tampaknya telah mereda.
+
+Dia duduk di kursinya yang reyot, memandang ke luar jendela ke langit sore yang biasa-biasa saja. Schrödinger melompat ke pangkuannya, mendengkur pelan (atau mungkin itu hanya suara pencernaannya). Kevin di terrariumnya tampak tidak terpengaruh oleh semua kejadian itu, sibuk mengunyah sepotong wortel.
+
+Mungkin, pikir Profesor Sungsang, Kalender Gregorian tidak terlalu buruk. Mungkin sedikit kebocoran waktu adalah harga kecil yang harus dibayar untuk kewarasan kolektif. Atau mungkin, dia hanya perlu membeli lebih banyak kaus kaki flamingo cadangan. Dia melihat jam antik kakeknya di sudut ruangan. Anehnya, debu di permukaannya tampak sedikit berkurang, dan retakan di wajahnya terlihat sedikit berbeda. Dia mengangkat bahu. Mungkin itu hanya efek cahaya.
+
+Saat dia mulai merencanakan proyek berikutnya – sebuah studi tentang potensi penggunaan pola kerontokan bulu Schrödinger sebagai indikator cuaca jangka pendek – teleponnya berdering. Itu adalah nomor yang tidak dikenal, dengan kode area dari masa depan. Di layar muncul pesan teks singkat: "Jangan lupa ganti baterai jam kakekmu. Salam, Cucu Canggihmu."
+
+Profesor Sungsang menatap teleponnya, lalu ke jam antik, lalu ke Schrödinger yang sedang membersihkan kumisnya dengan gaya sok penting. Dia menghela napas panjang. Sepertinya urusan dengan waktu belum sepenuhnya selesai. Setidaknya, hidup tidak akan pernah membosankan di loteng ini. Dan mungkin, hanya mungkin, dia harus mulai memperhatikan apa yang dimakan Kevin dengan lebih saksama. Siapa tahu, mungkin ada pesan tersembunyi di dalam Momen Defekasi Signifikan berikutnya.
+
+---
+
+**Illustration:** "An absurdly chaotic scene in a stuffy, beige bureaucratic meeting room (BSWUA). In the center, Professor Agamemnon Sungsang (eccentric, bowtie, holding a large corkboard calendar covered in cockroach diagrams) argues with Dr. Guntur Gulita (slick, thin mustache) over the corkboard. Papers fly wildly. A large digital clock on the wall flickers erratically with dates from the past and future. Bureaucrats in suits cower under the table. In the foreground, a chubby guinea pig (Schrödinger) stands on a console, paws frantically pressing buttons beneath the malfunctioning clock. Dr. Gulita is frozen mid-grab, stuck in a visible time loop, repeating the same shocked expression and grabbing motion. The overall style should be reminiscent of humorous science fiction book covers, slightly retro, highly detailed and comical."

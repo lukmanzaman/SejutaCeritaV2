@@ -1,0 +1,97 @@
+# Keputusan Aneh Mengenai Krisan dan Kode Ninja
+
+## Kelahiran yang Kurang Direncanakan
+
+Di suatu sudut kota metropolitan yang lebih terkenal karena kemacetan lalu lintasnya daripada efisiensi pemerintahannya, sebuah entitas baru menggeliat dalam rahim birokrasi. Namanya panjang, megah, dan terdengar sangat penting: Direktorat Jenderal Harmonisasi Estetika Nippon dan Regulasi Haiku Spontan, atau yang kemudian lebih sering disingkat (dengan bisik-bisik di lorong) sebagai Dirjen HENS-ReHS. Tidak ada yang benar-benar tahu mengapa departemen ini tiba-tiba ada. Memo pembentukannya muncul begitu saja di tumpukan dokumen antar-departemen, terjepit di antara proposal pengadaan stapler baru dan laporan studi kelayakan pembangunan jembatan gantung untuk tupai.
+
+Kepala departemen yang baru ditunjuk, Bapak Probo Wikanjenggot, adalah pria paruh baya yang garis rambutnya mulai menyerah pada gravitasi dan antusiasmenya pada pekerjaan sudah lama pensiun dini. Pak Probo, hingga kemarin sore, adalah Kepala Sub-Bagian Arsip Dokumen Lokomotif Uap Pensiun di Kementerian Perhubungan Darat, Laut, Udara, dan Bawah Tanah (jika memang ada). Pemindahannya ke HENS-ReHS adalah sebuah misteri yang bahkan detektif paling cerdik pun akan menyerah dan memilih menekuni hobi merajut. Rumor mengatakan itu adalah kesalahan ketik fatal di bagian SDM; yang lain berbisik tentang balas dendam halus dari saingan lamanya di klub filateli. Apapun alasannya, Pak Probo kini duduk di kursi empuk yang terasa asing, menatap dinding kantor barunya yang dicat warna krem-yang-kurang-inspiratif.
+
+Kantor Dirjen HENS-ReHS sendiri merupakan mahakarya kompromi desain interior yang gagal. Satu sisi dinding dihiasi poster ukiyo-e berkualitas rendah yang warnanya sudah agak pudar, mungkin hasil cetak dari printer kantor yang tintanya hampir habis. Di sisi lain, tergantung kalender dinding bergambar pemandangan desa tahun 1998 yang menampilkan traktor, jelas warisan dari penghuni sebelumnya. Meja-meja staf terbuat dari logam abu-abu standar PNS, namun di atasnya berserakan pernak-pernik yang membingungkan: beberapa boneka maneki-neko plastik murah melambai lesu di samping tumpukan map coklat bertuliskan "SANGAT RAHASIA SEKALI (JANGAN DIBACA)", sebuah set teh keramik dengan cangkir retak duduk bersebelahan dengan dispenser air galon yang berbunyi aneh setiap 37 menit.
+
+Dan di sudut ruangan, dekat jendela yang menghadap tembok gedung sebelah, berdiri sebuah pot bonsai. Bukan bonsai biasa yang anggun dan artistik. Yang ini batangnya meliuk dengan cara yang tampak menantang hukum fisika dan keseimbangan, daun-daunnya terlihat sedikit terlalu hijau, seolah-olah baru saja menenggak minuman energi. Tidak ada yang tahu siapa yang membawanya atau mengapa ia ada di sana. Ia hanya ada, diam, mengamati kekacauan dengan ketabahan pohon kecil yang mungkin menyimpan rahasia alam semesta atau sekadar butuh disiram. Narator ini, misalnya, memiliki teori bahwa bonsai itu adalah mata-mata dari Kementerian Pertanian yang menyamar, tapi itu mungkin hanya efek terlalu banyak minum kopi instan sasetan.
+
+## Staf Eksentrik dan Rapat Perdana Absurd
+
+Pak Probo tidak sendirian dalam kebingungan ini. Stafnya adalah kumpulan individu yang tampaknya dipilih melalui proses lotere yang sangat aneh. Yang pertama adalah Santi Suminar, seorang lulusan baru yang matanya berbinar-binar dengan semangat yang biasanya hanya ditemukan pada karakter utama anime shonen tepat sebelum mereka mengeluarkan jurus pamungkas. Santi adalah seorang weeaboo tulen; dia berbicara dengan campuran Bahasa Indonesia baku dan istilah Jepang yang sering salah tempat ("Pak Probo-sama, mohon gomenasai atas keterlambatan saya, tadi ada matsuri kecil di halte bus!"). Dia melihat posisinya di HENS-ReHS bukan sebagai pekerjaan, tapi sebagai ikigai-nya untuk menyebarkan kawaii dan bushido (yang dia pahami sebagai "selalu membantu atasan membawakan tas") ke seluruh negeri.
+
+Anggota tim lainnya adalah sosok yang paling membingungkan: Raden Mas Ario Penangsang Kusumo Negoro, yang meminta dipanggil "Denmas Gepeng". Usianya sulit ditebak, bisa 40, bisa juga 400. Dia selalu mengenakan beskap Jawa lengkap dengan blangkon, bahkan di hari Selasa yang gerah. Konon, CV-nya ditemukan terdampar di pantai dalam sebuah botol bambu, ditulis dalam aksara kuno di atas daun lontar. Bagian SDM, yang mungkin sedang mabuk kopi luwak fermentasi, menganggap ini kualifikasi yang cukup untuk posisi "Konsultan Adat Timur Jauh". Denmas Gepeng berbicara dengan bahasa Jawa halus yang puitis dan seringkali tidak relevan dengan topik pembicaraan. Dia memiliki kebiasaan menatap kosong ke arah pot bonsai, seolah sedang berdialog batin dengannya.
+
+Rapat perdana Dirjen HENS-ReHS diadakan pada hari Senin pagi, diiringi suara dengungan samar dari AC yang sepertinya sedang mempertimbangkan untuk mogok kerja. Pak Probo, dengan setumpuk kertas kosong di depannya (karena dia tidak tahu harus menulis apa), mencoba membuka rapat dengan wibawa.
+
+"Baiklah, selamat pagi, rekan-rekan... eh... tim. Seperti yang kita ketahui, kita ada di sini... di departemen ini... yang baru... untuk... eh..." Pak Probo membolak-balik kertas kosongnya, berharap inspirasi akan muncul dari serat-seratnya.
+
+Santi mengangkat tangan dengan antusiasme seekor anjing golden retriever yang melihat tulang. "Pak Probo-sama! Misi kita adalah untuk Nippon-ka! Men-Jepang-kan bangsa ini demi harmoni dan estetika wabi-sabi!"
+
+"Ah, ya... wabi-sabi," gumam Pak Probo, mencoba mengingat apakah itu nama merek mi instan atau jenis penyakit kulit tropis. "Tentu saja. Estetika. Sangat penting. Ada... ada ide konkret?"
+
+"Saya usulkan kita mulai dengan standarisasi jumlah kelopak bunga sakura pada semua materi publikasi pemerintah!" seru Santi, matanya berkilat. "Harus ganjil! Tujuh atau sembilan! Angka genap itu membawa fukou, kesialan! Bayangkan jika brosur pajak bergambar sakura berkelopak enam! Bisa-bisa penerimaan negara anjlok!"
+
+Denmas Gepeng mengangguk pelan, jemarinya mengetuk-ngetuk meja dengan irama gamelan yang hanya bisa didengarnya sendiri. "Betul, Nimas Santi. Keseimbangan kosmik terletak pada ketidaksempurnaan yang disengaja. Seperti halnya keris pusaka yang pamornya tak pernah genap, demikian pula kelopak bunga lambang efemeralitas kehidupan. Namun," ia berhenti sejenak, menatap langit-langit, "jangan lupakan pula pentingnya arah hadap bunga. Bunga yang menghadap ngalor, ke utara, menyerap energi dingin malam, cocok untuk formulir klaim asuransi kematian. Yang menghadap ngidul, selatan, menyerap hangat mentari, lebih pas untuk iklan pariwisata pantai."
+
+Pak Probo merasakan sakit kepala mulai berdenyut di pelipisnya. "Baiklah... baiklah... standarisasi kelopak... arah hadap... dicatat," katanya, sambil mencoret-coret tanpa arti di kertasnya. "Bagaimana dengan... regulasi haiku spontan?"
+
+"Ah!" Santi berseru lagi. "Saya sudah siapkan draf Peraturan Dirjen! Setiap PNS diwajibkan menghasilkan satu haiku per hari, dilaporkan via aplikasi HaikuHub! Lima-tujuh-lima suku kata! Tentang pekerjaan, cuaca, atau rasa frustrasi terhadap mesin fotokopi! Ini akan meningkatkan mindfulness dan produktivitas!"
+
+"Haiku," Denmas Gepeng bergumam. "Gita ringkas jiwa fana. Tembang tiga larik. Di keraton kami dulu, ada parikan, pantun dua baris. Mungkin bisa dikombinasikan? Haiku-parikan? Misal: Kopi pagi hari / Dingin di meja kerja / Staplerku ilang maneh." (Kopi pagi hari / Dingin di meja kerja / Staplerku hilang lagi.)
+
+Pak Probo memijat keningnya. Rapat perdana ini berjalan persis seperti yang dia takutkan: sebuah simfoni absurditas yang dipimpin oleh konduktor yang tidak bisa membaca not balok. Satu-satunya hal yang jelas adalah bahwa Dirjen HENS-ReHS tampaknya ditakdirkan untuk menghasilkan lebih banyak kebingungan daripada harmonisasi. Di sudut ruangan, bonsai aneh itu tampak sedikit lebih miring dari sebelumnya, seolah ikut mendesah lelah.
+
+## Implementasi Program dan Kekacauan yang Tak Terhindarkan
+
+Beberapa minggu berlalu dalam kabut kebingungan birokrasi. Memo-memo dari "Direktorat Induk" (sebuah entitas yang keberadaannya sama misteriusnya dengan fungsi HENS-ReHS itu sendiri) mulai berdatangan. Isinya samar dan seringkali kontradiktif. Satu memo meminta laporan mingguan tentang "Tingkat Ke-Zen-an Rata-Rata Pegawai", sementara memo berikutnya memerintahkan diadakannya "Lomba Makan Ramen Tercepat Antar Divisi" untuk mempererat nakama (persahabatan).
+
+Santi, dengan semangat membara, mencoba menerjemahkan arahan-arahan absurd ini menjadi program nyata. Usulan "Standarisasi Kelopak Sakura" ditolak mentah-mentah oleh divisi percetakan yang berargumen bahwa mengubah semua template akan memakan biaya setara pembangunan tiga taman kota mini. Aplikasi HaikuHub gagal total karena servernya crash setelah dibanjiri ribuan haiku tentang antrian toilet dan kopi basi.
+
+Namun, Santi tidak menyerah. Dia memutuskan untuk mengambil inisiatif dengan program "Hari Peluk Gratis Ala Harajuku" di lobi utama gedung kementerian. Idenya sederhana: dia akan berdiri di lobi dengan papan bertuliskan "PELUKAN GRATIS DEMI HARMONI ANTAR PEGAWAI!", mengenakan headband telinga kucing, dan menawarkan pelukan kepada siapa saja yang lewat. Hasilnya adalah bencana kecil. Pegawai-pegawai senior yang terbiasa menjaga jarak aman personal bereaksi dengan campuran antara panik dan curiga. Beberapa mengira itu adalah modus penipuan baru, yang lain khawatir itu adalah bagian dari tes psikologi tersembunyi. Seorang kepala bagian yang terkenal galak dilaporkan pingsan setelah Santi mencoba memeluknya secara paksa sambil meneriakkan "Rasakan kehangatan kokoro ini, Senpai!". Hari Peluk Gratis dibubarkan paksa oleh satpam dalam waktu kurang dari lima belas menit.
+
+Sementara itu, Denmas Gepeng, dalam kapasitasnya sebagai Konsultan Adat Timur Jauh (yang lebih sering diinterpretasikannya sebagai Dukun Kantor), mencoba menyelesaikan konflik kecil antar staf menggunakan metodenya sendiri. Ketika terjadi perdebatan sengit antara Santi dan petugas kebersihan mengenai penempatan tempat sampah daur ulang (Santi bersikeras harus dipisahkan berdasarkan "aura positif" dan "aura negatif" sampah), Denmas Gepeng turun tangan. Dia menggelar tikar pandan di tengah koridor, menaburkan bunga tujuh rupa, dan mulai membakar kemenyan sambil menggumamkan mantra-mantra Jawa kuno. Asap kemenyan yang pekat memicu alarm kebakaran, menyebabkan evakuasi singkat seluruh lantai dan kunjungan tim pemadam kebakaran yang tampak sangat bingung. Konflik tempat sampah memang selesai (karena semua orang terlalu sibuk menjelaskan situasi kepada pemadam), tapi HENS-ReHS mendapat teguran resmi karena "mengganggu ketertiban umum dengan ritual berasap".
+
+Pak Probo semakin tenggelam dalam keputusasaan. Dia menghabiskan sebagian besar waktunya berpura-pura sibuk, membalas email-email yang tidak penting, atau menata ulang koleksi klip kertasnya berdasarkan ukuran dan tingkat kilap. Dia mulai curiga bahwa seluruh departemen ini adalah semacam lelucon rumit yang dirancang untuk mengujinya, atau mungkin hanya mimpi buruk yang disebabkan oleh makan malam sate kambing terlalu banyak. Satu-satunya pelariannya adalah menatap pot bonsai di sudut ruangan. Ada sesuatu yang menenangkan dalam keheningan dan keanehannya yang keras kepala. Kadang-kadang, dia bersumpah melihat salah satu dahannya bergerak sedikit ketika tidak ada yang melihat, tapi dia menganggapnya sebagai halusinasi akibat stres.
+
+Narator ini bisa saja memberitahu Pak Probo bahwa bonsai itu memang bergerak, karena ia bosan dan sedang mencoba melakukan peregangan yoga pohon, tapi itu akan merusak misteri. Biarlah manusia bergulat dengan ketidakpastian mereka sendiri.
+
+## Insiden Origami Maut dan Eskalasi Birokrasi
+
+Puncak absurditas Dirjen HENS-ReHS datang dalam bentuk sebuah acara yang awalnya dimaksudkan sebagai kegiatan rekreasional yang tidak berbahaya: Lomba Melipat Origami Antar Departemen. Ide ini, ironisnya, datang dari Direktorat Induk, dalam sebuah memo yang menyarankan "peningkatan keterampilan motorik halus dan apresiasi seni lipat kertas tradisional". Santi, tentu saja, menyambutnya dengan antusiasme tsunami.
+
+Persiapan lomba berjalan kacau. Santi bersikeras bahwa hanya kertas washi asli yang boleh digunakan, menyebabkan krisis pengadaan kecil karena Divisi Logistik hanya punya stok kertas HVS warna-warni murahan. Denmas Gepeng menawarkan diri menjadi juri kehormatan, dengan kriteria penilaian berdasarkan "keselarasan lipatan dengan garis nasib telapak tangan pelipatnya". Pak Probo ditugaskan (atau lebih tepatnya, dipaksa) menjadi MC, sebuah peran yang membuatnya berkeringat dingin membayangkan harus berbicara di depan umum tentang bangau kertas.
+
+Hari H tiba. Aula serbaguna kementerian dihias seadanya dengan lampion kertas (beberapa terpasang terbalik) dan spanduk bertuliskan "LOMBA ORIGAMI: LIPAT SAMPAI LUPUT!". Peserta dari berbagai departemen duduk tegang di meja-meja panjang, di depan mereka setumpuk kertas HVS warna-warni (kertas washi asli tidak pernah datang).
+
+Kompetisi dimulai dengan kategori "Bangau Klasik". Namun, masalah muncul ketika juri dari Departemen Keuangan mempermasalahkan jumlah lipatan pada bangau buatan tim Departemen Perencanaan. "Ini jelas tidak efisien! Ada tiga lipatan redundan di bagian ekor!" seru sang juri Keuangan, seorang pria berkacamata tebal yang sepertinya menghitung setiap molekul udara yang dihirupnya.
+
+Tim Perencanaan membalas, "Ini bukan soal efisiensi, tapi estetika struktural jangka panjang! Lipatan ini memberikan integritas aerodinamis pada leher bangau!"
+
+Perdebatan memanas. Segera, departemen lain ikut campur. Divisi Hukum mengeluarkan pendapat hukum setebal lima halaman tentang definisi "lipatan yang sah secara yuridis". Departemen Humas mulai membocorkan desain bangau "ilegal" ke media internal. Suasana menjadi tegang. Pak Probo, sebagai MC, mencoba menenangkan situasi dengan lelucon tentang perbedaan antara bangau dan burung unta, yang disambut dengan keheningan yang mematikan.
+
+Situasi berubah dari tegang menjadi absurd ketika seseorang (tidak ada yang tahu siapa, mungkin agen provokator dari departemen saingan) melemparkan sebuah katak kertas ke arah meja juri. Ini memicu reaksi berantai. Segera, aula berubah menjadi medan perang origami. Bangau kertas beterbangan seperti rudal jelajah miniatur. Bintang ninja (shuriken) kertas melesat di udara. Beberapa peserta yang lebih ambisius bahkan mencoba membuat naga kertas raksasa sebagai benteng pertahanan.
+
+Santi, alih-alih panik, malah terlihat gembira. "Sugoi! Ini seperti shinobi taisen (perang ninja) sungguhan!" serunya, sambil dengan gesit melipat perahu kertas untuk dijadikan perisai.
+
+Denmas Gepeng berdiri di atas panggung, mencoba menenangkan massa dengan melantunkan kidung Jawa tentang harmoni alam, yang tentu saja tidak didengar di tengah hiruk-pikuk kertas beterbangan.
+
+Pak Probo berlindung di bawah meja MC, memeluk erat map berisi teks pidato pembukaannya yang kini terasa sangat ironis. Dia melihat ke seberang ruangan, ke arah pintu keluar, di mana beberapa petugas keamanan tampak ragu-ragu untuk masuk, mungkin sedang menunggu instruksi atau sekadar menimbang risiko terkena sayatan kertas.
+
+Dan di tengah kekacauan itu, Pak Probo melihat sesuatu yang aneh. Pot bonsai yang entah bagaimana ikut dibawa ke aula sebagai "elemen dekoratif penyeimbang energi", tampak bergetar hebat. Daun-daunnya gemetar, dan dari balik salah satu lekukan batangnya yang aneh, sebuah lampu merah kecil berkedip-kedip dengan pola yang tidak beraturan. Apakah itu... alarm? Atau semacam sinyal? Sebelum Pak Probo bisa memikirkannya lebih lanjut, sebuah pesawat kertas supersonik menghantam kepalanya, membuatnya pingsan seketika.
+
+## Pembubaran Mendadak dan Misteri yang Tersisa
+
+Ketika Pak Probo siuman, aula sudah kosong, kecuali beberapa petugas kebersihan yang menyapu gunungan sampah kertas dengan ekspresi pasrah. Santi sedang duduk di sudut, dengan gembira membuat daftar "Korban Luka Akibat Senjata Origami" untuk laporan. Denmas Gepeng sedang bermeditasi di dekat pot bonsai, yang kini tampak tenang kembali, lampu merah kecilnya sudah padam.
+
+Keesokan harinya, sebuah memo baru tiba dari Direktorat Induk. Kali ini isinya singkat dan tegas: "Berdasarkan evaluasi kinerja dan insiden terakhir terkait properti kantor berbahan dasar selulosa, Dirjen Harmonisasi Estetika Nippon dan Regulasi Haiku Spontan (HENS-ReHS) dinyatakan DIBUBARKAN EFEKTIF SEGERA. Seluruh staf harap kembali ke pos masing-masing atau menunggu penempatan baru. Terima kasih atas partisipasinya dalam Eksperimen Birokrasi Omega-7."
+
+Pembubaran itu secepat dan semisterius pembentukannya. Tidak ada penjelasan lebih lanjut. "Eksperimen Birokrasi Omega-7"? Apa itu? Siapa dalangnya? Apakah ini semua hanya tes stres yang dirancang oleh divisi SDM yang kejam? Atau mungkin, seperti yang dicurigai oleh beberapa teori konspirasi di kantin, ini adalah cara halus untuk menguji sistem keamanan gedung terhadap serangan senjata non-konvensional berbahan dasar kertas?
+
+Pak Probo Wikanjenggot dipindahkan kembali ke Kementerian Perhubungan, kali ini ke Sub-Bagian Dokumentasi Sinyal Asap Kereta Api Antik. Dia tidak pernah benar-benar pulih dari pengalaman HENS-ReHS, dan kadang-kadang terbangun di malam hari karena mimpi buruk tentang bangau kertas raksasa yang mengejarnya.
+
+Santi Suminar dipindahkan ke bagian Perpustakaan Kementerian, di mana dia dengan cepat mencoba mengorganisir koleksi buku berdasarkan genre manga dan tingkat fanservice-nya, menyebabkan kebingungan baru di kalangan pustakawan senior.
+
+Denmas Gepeng menghilang begitu saja. Beberapa orang bilang dia kembali ke dimensi asalnya. Yang lain berkata dia terlihat terakhir kali sedang mencoba mengajarkan filosofi Jawa kepada mesin penjual minuman otomatis di lobi. CV lontarnya kemudian ditemukan digunakan sebagai pembungkus gorengan di kantin.
+
+Kantor Dirjen HENS-ReHS dikosongkan. Poster ukiyo-e pudar dan kalender traktor diturunkan. Meja-meja abu-abu diangkut pergi. Dispenser air yang berbunyi aneh akhirnya dibuang. Satu-satunya yang tertinggal adalah pot bonsai aneh di sudut ruangan. Petugas kebersihan yang datang untuk membersihkan ruangan terakhir kali ragu-ragu sejenak sebelum memutuskan untuk meninggalkannya di sana. Terlalu aneh untuk dibuang, terlalu merepotkan untuk dibawa.
+
+Saat pintu kantor ditutup dan dikunci untuk terakhir kalinya, ruangan menjadi gelap dan sunyi. Hanya cahaya remang dari jendela yang menyinari pot bonsai itu. Dan jika seseorang (atau narator yang sangat jeli ini) melihat cukup dekat pada batang bonsai yang meliuk aneh itu, mereka mungkin akan melihat lampu merah kecil itu berkedip sekali lagi, sangat singkat, sebelum padam sepenuhnya. Mungkin hanya pantulan cahaya. Atau mungkin, sinyal terakhir dari sebuah eksperimen yang lebih aneh dari yang siapa pun bayangkan. Siapa tahu? Dalam labirin birokrasi, logika seringkali menjadi korban pertama, dan absurditas adalah satu-satunya konstanta.
+
+---
+
+**Illustration:** "A chaotic office scene in a government building. In the center, an elderly Javanese nobleman in traditional attire (beskap and blangkon) is performing a ritual with incense and flower petals in front of a glitching server rack, trying to appease it. Around him, office workers panic as smoke fills the room and a small, oddly shaped bonsai tree in the corner seems to vibrate slightly. The overall style is surreal, slightly cartoonish, and captures bureaucratic absurdity."

@@ -1,0 +1,107 @@
+# Riwayat Finansial Beraroma Fermentasi Acar Timun
+
+## Bab Satu: Di Mana Sebuah Ambisi Lahir dan Kaus Kaki Kehilangan Pasangannya
+
+Gandrung Puspitoadi bukanlah tipe pria yang Anda harapkan akan mengguncang dunia keuangan, atau dunia mana pun dalam hal ini. Pekerjaan sehari-harinya melibatkan tugas yang sangat penting namun jarang dihargai: menjabat sebagai Analis Senior Tingkat Tiga (Bidang Pencocokan Pola dan Serat) di Departemen Penanganan Kehilangan Kaus Kaki Bilateral Antar-Regional, sebuah lembaga pemerintah yang keberadaannya sering dipertanyakan dalam rapat anggaran tahunan, tetapi selalu berhasil lolos berkat lobi industri deterjen yang kuat secara misterius.
+
+Kantor Gandrung adalah sebuah labirin kubikel berwarna krem pucat yang menyedihkan, diterangi oleh lampu neon yang berdengung dengan nada sumbang yang konstan, seolah-olah meratapi nasib kaus kaki yang hilang di seluruh negeri. Udara di sana beraroma campuran unik antara pemutih industri, debu arsip berusia puluhan tahun, dan keputusasaan ringan yang menempel pada setiap permukaan seperti lapisan tipis pernis yang tak terlihat. Tugas utama Gandrung adalah menatap layar monitor yang menampilkan database kaus kaki yatim piatu dari seluruh penjuru nusantara, mencoba menemukan kecocokan berdasarkan algoritma kompleks yang melibatkan variabel seperti "tingkat kelunturan akibat pencucian berulang", "elastisitas karet pergelangan kaki pasca-perebusan tak sengaja", dan "potensi residu keju dari insiden piknik tahun lalu". Itu adalah pekerjaan yang, terus terang, membuat jiwa sekreatif siput kebun pun akan merasa sedikit tertekan.
+
+Namun, di balik tatapan kosong yang terlatih untuk membedakan antara motif polkadot biru laut dan biru langit malam pada bahan katun campuran, Gandrung menyimpan sebuah rahasia: ambisi membara untuk menulis sebuah biografi. Bukan sembarang biografi, tetapi mahakarya definitif tentang kehidupan dan filosofi finansial Jatmiko Purnakarya, seorang sosok legendaris yang rumornya berhasil mengumpulkan kekayaan tak terhingga melalui metode yang sangat, sangat tidak konvensional. Nama Jatmiko sering dibisikkan di lorong-lorong bursa efek dengan campuran antara kekaguman dan kebingungan total, seperti legenda urban tentang investor yang bisa memprediksi jatuhnya pasar hanya dengan mengamati pola terbang capung di atas selokan.
+
+Masalahnya, detail tentang Jatmiko sangat langka. Tidak ada wawancara majalah, tidak ada profil televisi, hanya serangkaian anekdot aneh dan kutipan samar yang beredar di forum-forum internet yang didedikasikan untuk teori konspirasi keuangan dan resep acar buatan sendiri. Mimpi Gandrung tampak seperti mencoba merakit pesawat ruang angkasa dari tusuk gigi dan harapan.
+
+Sampai suatu hari, di sebuah toko buku bekas yang berdebu dan berbau seperti kertas tua yang menyerah pada waktu, Gandrung menemukan sebuah harta karun. Terselip di antara "Panduan Merajut untuk Kucing" dan "Seratus Satu Cara Menggunakan Penjepit Kertas Secara Kreatif", ada sebuah buku tipis bersampul kulit imitasi berwarna cokelat kusam. Judulnya terukir dengan huruf emas yang sedikit terkelupas: "Memoar Keuangan Jatmiko: Panduan Praktis Menuju Kekayaan Tak Terduga (dan Sedikit Membingungkan)". Jantung Gandrung berdebar lebih kencang daripada saat ia nyaris berhasil mencocokkan kaus kaki belang hijau limau dengan kaus kaki bergaris hijau alpukat (yang ternyata milik dua orang berbeda yang kebetulan kehilangan pasangannya di mesin cuci umum yang sama pada hari Selasa ketiga bulan April).
+
+Dengan tangan gemetar, Gandrung membelinya seharga tiga ribu rupiah ditambah bonus sebuah pembatas buku bergambar hamster memakai topi sombrero. Malam itu, di apartemennya yang sempit, di bawah cahaya lampu baca 40 watt yang berkedip-kedip, Gandrung mulai membaca. Dan dunianya, yang sudah sedikit miring karena bertahun-tahun menatap kaus kaki, mulai berputar pada poros yang sama sekali baru dan jauh lebih aneh.
+
+## Bab Dua: Filosofi Fermentasi dan Investasi Capung
+
+Buku Jatmiko bukanlah panduan keuangan biasa. Tidak ada grafik pai, tidak ada analisis pasar, tidak ada saran membosankan tentang dana indeks atau obligasi pemerintah. Sebaliknya, buku itu dipenuhi dengan filosofi yang terdengar seperti campuran antara nasihat bijak seorang paman eksentrik dan instruksi perakitan furnitur dari dimensi lain.
+
+Nasihat pertama yang benar-benar menarik perhatian Gandrung adalah: "Kunci pertama menuju kemakmuran sejati adalah likuiditas aset non-tradisional. Abaikan emas, lupakan properti. Masa depan ada pada tutup botol limun edisi terbatas, terutama yang bergambar fauna bersayap yang mampu menghasilkan suara. Secara spesifik, capung bersiul."
+
+Gandrung mengerutkan kening. Capung bersiul? Apakah itu ada? Pencarian cepat di internet tidak membuahkan hasil, hanya menghasilkan beberapa forum penggemar serangga yang memperdebatkan apakah capung bisa dilatih meniup peluit kecil. Tapi Jatmiko adalah Jatmiko. Jika dia bilang capung bersiul adalah kunci, maka Gandrung akan mencarinya. Selama beberapa minggu berikutnya, Gandrung menyisihkan sebagian besar gajinya yang pas-pasan untuk menjelajahi pasar loak, toko barang antik, dan bahkan tempat pembuangan sampah, mencari tutup botol limun bergambar capung bersiul. Hasilnya adalah koleksi yang mengesankan dari berbagai macam tutup botol – bergambar monyet bersepeda, kaktus menari, bahkan terong melankolis – tetapi tidak ada satu pun capung bersiul. Namun, ia berhasil mengumpulkan hampir seribu tutup botol bergambar capung biasa yang tampak sedikit terkejut, yang menurutnya cukup dekat. Dia menyimpannya dengan hati-hati di dalam kotak sepatu bekas di bawah tempat tidurnya, merasa sedikit lebih kaya secara potensial, meskipun dompetnya terasa jauh lebih ringan. Koleksi itu, berkilauan samar di bawah cahaya redup, tampak seperti harta karun kecil yang hanya menunggu waktu untuk diapresiasi dunia.
+
+Nasihat kedua bahkan lebih aneh: "Inflasi adalah musuh tabungan. Namun, alam semesta menyediakan solusi elegan: fermentasi. Simpanlah uang kertas Anda, terutama pecahan besar, terendam sepenuhnya dalam larutan acar timun buatan sendiri. Proses fermentasi tidak hanya melindungi nilai uang dari erosi ekonomi, tetapi juga, melalui proses alkimia mikroba yang kompleks, secara halus meningkatkan daya belinya. Gunakan resep tradisional keluarga, jika memungkinkan."
+
+Gandrung tidak punya resep acar keluarga, jadi dia membeli buku "Acar untuk Pemula Mutlak" dan satu karung timun. Apartemennya segera dipenuhi toples-toples kaca berbagai ukuran, masing-masing berisi timun, cuka, garam, dill, dan beberapa lembar uang lima puluh ribu dan seratus ribu rupiah yang terendam dengan canggung. Aroma asam cuka yang tajam mulai meresap ke dalam tirai, sofa, dan bahkan, entah bagaimana, ke dalam algoritma pencocokan kaus kakinya di kantor. Setiap pagi, ia memeriksa toples-toplesnya, mencari tanda-tanda "peningkatan daya beli". Sejauh ini, uangnya hanya terlihat sedikit lebih hijau dan jauh lebih lembap.
+
+Tetangganya, Seruni Manikam, seorang pensiunan guru tata boga yang memiliki ketajaman pengamatan setajam pisau fillet dan kecurigaan alami terhadap segala sesuatu yang menyimpang dari resep standar, adalah orang pertama yang menyadari perubahan atmosfer di sekitar Gandrung.
+
+"Bau apa ini, Gandrung?" tanyanya suatu sore di lorong, hidungnya berkerut. "Seperti ada yang mencoba mengawetkan kaus kaki bekas pakai dalam larutan cuka."
+
+"Oh, itu? Hanya... diversifikasi aset, Bu Seruni," jawab Gandrung samar, mencoba menyembunyikan sebuah toples kecil berisi uang dua ribuan yang baru difermentasi di belakang punggungnya.
+
+"Diversifikasi aset bau asam?" Seruni mengangkat alis. "Saya lebih suka deposito berjangka, terima kasih banyak. Setidaknya bunganya tidak membuat mata saya berair." Sejak saat itu, Seruni mulai mengawasi Gandrung dengan minat seorang ahli mikrobiologi yang menemukan strain bakteri baru yang berpotensi berbahaya (atau sangat lucu). Kesaksiannya tentang aktivitas Gandrung kepada ketua RT kemudian hari akan menjadi campuran antara fakta yang terdistorsi dan imajinasi yang dibumbui aroma cuka.
+
+## Bab Tiga: Awan Bernama Budi dan Burung Camar Penentu Tren
+
+Nasihat Jatmiko berikutnya membawa Gandrung ke ranah yang lebih... meteorologis. "Portofolio yang benar-benar terdiversifikasi melampaui batas bumi," tulis Jatmiko dengan gaya megah. "Pertimbangkan untuk berinvestasi dalam aset atmosfer. Secara spesifik, membeli hak penamaan eksklusif untuk awan kumulonimbus yang menjanjikan. Pilih awan dengan potensi curah hujan tinggi dan bentuk yang menarik secara estetika. Ini adalah real estate masa depan, tandai kata-kata saya."
+
+Gandrung menghabiskan seminggu penuh meneliti cara membeli hak penamaan awan. Ternyata, tidak ada prosedur standar untuk itu. Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) hanya menatapnya kosong ketika ia menelepon, sebelum menyarankannya untuk memeriksa apakah ia tidak sengaja menghirup terlalu banyak uap cuka. Tidak gentar, Gandrung memutuskan untuk mengambil pendekatan proaktif. Dia mengidentifikasi awan kumulonimbus besar yang tampak sangat mengesankan di atas kota, mencetak sertifikat kepemilikan palsu dengan printer kantornya (menggunakan kertas formulir pengembalian kaus kaki yang salah cetak), dan menamainya "Budi". Dia bahkan mengirim salinan sertifikat itu ke BMKG melalui pos tercatat, bersama dengan biaya administrasi simbolis sebesar sepuluh ribu rupiah (yang diambil dari toples acar paling baru).
+
+Masalah muncul beberapa minggu kemudian ketika "Budi" secara spektakuler melepaskan muatannya tepat di atas parade perayaan hari jadi kota, menyebabkan hujan lebat bercampur sedikit hujan es yang membubarkan kerumunan dan membuat pidato walikota terhenti di tengah kalimat tentang "masa depan cerah tanpa awan mendung". Surat somasi dari kantor pengacara walikota tiba tak lama kemudian, menuntut ganti rugi atas kerusakan properti, trauma emosional marching band, dan biaya dry cleaning seragam kehormatan walikota. Gandrung kini memiliki aset atmosferik yang berpotensi menimbulkan tuntutan hukum jutaan rupiah. Diversifikasi, pikirnya getir, memang penuh risiko.
+
+Sementara itu, nasihat Jatmiko yang terakhir mendorong Gandrung ke lingkungan yang sama sekali berbeda: "Pasar saham terlalu fana untuk diandalkan. Indikator ekonomi sejati dapat ditemukan di alam. Untuk prediksi paling akurat, amati pola migrasi dan perilaku makan burung camar di atas tempat pembuangan sampah kota utama. Jumlah kepakan sayap per menit, sudut pendaratan, dan preferensi mereka terhadap jenis sampah tertentu berkorelasi langsung dengan indeks harga saham gabungan. Catat dengan cermat."
+
+Maka, Gandrung mulai menghabiskan waktu istirahat makan siangnya dan akhir pekannya di Tempat Pembuangan Akhir (TPA) Bantar Gebang, dilengkapi dengan teropong, buku catatan, dan masker wajah (lebih untuk menahan bau daripada alasan kesehatan). Dia duduk di atas gundukan sampah yang membusuk dengan tenang, mengamati burung-burung camar berputar-putar di atasnya seperti pialang saham berbulu. Dia membuat catatan rinci: "Camar #1 (kaki kiri sedikit pincang): 120 kepakan/menit, mendarat di sudut 45 derajat, mematuk bungkus mi instan rasa kari ayam. Indikasi: Saham sektor konsumer akan naik tipis."
+
+Aktivitas ini tidak luput dari perhatian petugas keamanan TPA, sekelompok pria bertubuh tegap dengan tatapan curiga yang permanen. Mereka menganggap Gandrung sebagai mata-mata industri dari perusahaan daur ulang saingan, atau mungkin seorang aktivis lingkungan radikal yang berencana meledakkan tumpukan sampah dengan bom kompos. Gandrung beberapa kali diinterogasi, buku catatannya disita (dan dikembalikan dengan kebingungan setelah petugas mencoba memahami korelasi antara camar dan saham perbankan), dan ia nyaris dilarang masuk selamanya.
+
+Seruni Manikam, yang kebetulan memiliki keponakan yang bekerja sebagai sopir truk sampah, mendengar desas-desus tentang "pria aneh pengamat burung di TPA". Kesimpulannya cepat dan salah arah: Gandrung pasti terlibat dalam semacam sindikat penyelundupan barang ilegal yang disembunyikan di dalam sampah. Kesaksiannya kepada ketua RT semakin berwarna.
+
+## Bab Empat: Krisis Eksistensial Beraroma Cuka dan Birokrasi Kaus Kaki
+
+Kehidupan Gandrung dengan cepat berubah menjadi komedi tragis. Tabungannya habis untuk tutup botol dan timun. Apartemennya berbau seperti pabrik acar yang mengalami kebocoran. Dia menghadapi tuntutan hukum karena awan yang bahkan tidak bisa dia lihat dengan jelas tanpa teropong. Dan dia masuk dalam daftar pantauan keamanan TPA.
+
+Di kantor, situasinya tidak lebih baik. Pak Broto, Kepala Departemen Penanganan Kehilangan Kaus Kaki Bilateral Antar-Regional, adalah seorang pria yang dunianya berputar di sekitar ketepatan waktu minum teh pukul empat sore dan pengisian formulir KKB-007-Alpha (Permintaan Penggantian Stapler Hilang) dalam tiga rangkap dengan tinta biru permanen. Kehadiran Gandrung yang semakin eksentrik mulai mengganggu keteraturan birokratisnya.
+
+"Puspitoadi," panggil Pak Broto suatu pagi, suaranya kering seperti kertas amplas. "Ada keluhan dari Departemen sebelah. Mereka bilang aroma... fermentasi... dari kubikel Anda mengganggu konsentrasi mereka saat menghitung persentase penyusutan benang wol."
+
+"Itu hanya... aromaterapi produktivitas, Pak," dalih Gandrung. "Meningkatkan fokus."
+
+"Fokus pada apa? Membuat acar?" Pak Broto mendengus. "Dan laporan dari keamanan TPA? Mengamati burung camar? Apakah Anda sedang mempertimbangkan karier baru di bidang ornitologi limbah?"
+
+Gandrung mencoba menjelaskan filosofi keuangan Jatmiko, tetapi pembicaraan tentang korelasi camar dan saham hanya membuat dahi Pak Broto berkerut lebih dalam. "Puspitoadi," katanya dengan nada lelah. "Saya tidak peduli apakah burung camar lebih suka plastik atau sisa ikan. Yang saya pedulikan adalah Laporan Triwulanan Analisis Ketidakcocokan Kaus Kaki Motif Argyle yang jatuh tempo kemarin. Fokuslah pada itu, atau formulir PHK-001 akan segera mendarat di meja Anda."
+
+Pak Broto, dengan obsesinya pada prosedur dan ketidaktahuannya tentang dunia di luar formulir, tanpa sadar mengalihkan fokus dari masalah sebenarnya. Masalah Gandrung bukanlah kinerjanya yang sedikit menurun (meskipun bau acar memang tidak membantu), tetapi efek domino dari nasihat keuangan absurd yang diikutinya. Semua orang fokus pada gejala – bau, kunjungan TPA, surat pengacara – bukan pada akar masalahnya: sebuah buku tipis bersampul kulit imitasi cokelat.
+
+Di tengah kekacauan ini, Seruni Manikam memutuskan untuk bertindak. Meyakini Gandrung telah terjerumus ke dalam dunia kejahatan terorganisir yang melibatkan acar ilegal dan penyelundupan sampah, dia mengumpulkan "bukti" – sebuah toples acar yang bocor di lorong, foto buram Gandrung di TPA yang diambil keponakannya dari jarak jauh (lebih mirip gumpalan warna daripada manusia), dan kesaksiannya sendiri yang dibumbui imajinasi tentang Gandrung berbisik dengan burung camar – dan menyerahkannya kepada Pak Broto, berharap atasannya bisa "menyelamatkan" Gandrung.
+
+## Bab Lima: Ledakan Fermentasi, Kolektor Eksentrik, dan Kebenaran yang Sedikit Mengecewakan
+
+Titik nadir Gandrung tiba pada suatu Selasa malam yang lembap. Salah satu toples acar terbesarnya, yang berisi hampir seluruh sisa uang pesangon dari pekerjaan sebelumnya (yang dia tinggalkan karena terlalu normal), mengalami fermentasi berlebihan. Tutupnya meledak dengan suara dentuman keras, menyemburkan larutan cuka, potongan timun, dan uang kertas seratus ribuan yang basah kuyup ke seluruh penjuru apartemen. Sirene alarm kebakaran tetangga berbunyi. Seruni Manikam, yakin ini adalah ledakan bom acar rakitan, menelepon polisi.
+
+Ketika polisi tiba, diikuti oleh Pak Broto (yang dihubungi Seruni sebagai "atasan yang bertanggung jawab") dan beberapa petugas keamanan gedung, mereka menemukan Gandrung duduk di tengah kekacauan lengket, mencoba menyelamatkan uang kertas yang robek sambil bergumam tentang "potensi peningkatan nilai intrinsik yang tidak terduga".
+
+Situasi tampak suram. Gandrung menghadapi kemungkinan pengusiran, pemecatan, dan mungkin diagnosis psikiatri. Pak Broto menggelengkan kepala, siap mengeluarkan formulir PHK-001. Seruni memberikan kesaksian yang berapi-api (dan sebagian besar tidak akurat) tentang aktivitas mencurigakan Gandrung.
+
+Saat itulah bel pintu berbunyi lagi. Di ambang pintu berdiri seorang pria kecil berkacamata tebal, mengenakan setelan wol tiga potong meskipun cuaca panas, dan membawa koper aluminium berkilauan. Di belakangnya, berdiri dua pengawal bertubuh besar yang tampak bosan.
+
+"Permisi," kata pria kecil itu dengan suara melengking. "Apakah ini kediaman Tuan Gandrung Puspitoadi, sang kolektor legendaris?"
+
+Semua orang menoleh. "Kolektor?" tanya Pak Broto bingung.
+
+"Ya!" seru pria kecil itu, matanya berbinar di balik kacamata tebal saat melihat kekacauan di apartemen. "Saya Profesor Agastya Wirjawan, dari Perhimpunan Numismatika Tutup Botol Internasional! Saya telah melacak Anda selama berbulan-bulan! Kami mendengar desas-desus tentang koleksi luar biasa Anda!"
+
+Gandrung, masih berlumuran acar, hanya bisa menunjuk ke arah kotak sepatu di bawah tempat tidurnya. Profesor Agastya bergegas ke sana, membuka kotak itu dengan napas tertahan. Para pengawal dengan sigap menyingkirkan polisi dan Pak Broto.
+
+"Luar biasa! Fantastis!" pekik Profesor Agastya, mengangkat salah satu tutup botol bergambar capung terkejut. "Ini dia! Edisi terbatas 'Capung Kebingungan Pagi Hari' dari Limun Soda 'Segar Jaya' tahun 1978! Dicetak hanya 500 buah karena kesalahan cetak! Dan Anda punya... astaga... hampir seribu!"
+
+Ternyata, nasihat Jatmiko tentang tutup botol, meskipun absurd dalam premis capung bersiulnya, secara tidak sengaja mengarahkan Gandrung pada koleksi yang sangat langka dan berharga di kalangan kolektor super-eksentrik. Profesor Agastya, mewakili seorang miliarder anonim yang terobsesi dengan tutup botol era 70-an, menawarkan sejumlah uang yang cukup untuk membersihkan apartemen Gandrung secara profesional, membayar ganti rugi kepada walikota (yang pengacaranya tiba-tiba menjadi sangat kooperatif setelah mendengar jumlah tawaran), menenangkan Pak Broto (yang langsung melupakan formulir PHK), dan bahkan menyisakan cukup banyak untuk Gandrung hidup nyaman selama beberapa waktu. Tutup botol limun itu, detail kecil yang tampak konyol di awal, adalah kunci tak terduga Gandrung.
+
+Bagaimana dengan Jatmiko Purnakarya? Profesor Agastya, sebagai sesama kolektor barang aneh, kebetulan mengenalnya. "Oh, Jatmiko? Pria tua yang lucu," katanya sambil mengemasi tutup botol dengan hati-hati. "Dia mewarisi banyak uang dari pamannya yang pedagang acar. Buku itu? Dia menulisnya sebagai lelucon setelah terlalu banyak minum tuak aren suatu malam. Dia sendiri menginvestasikan semua uangnya pada perangko bergambar politisi yang sedang menguap. Kehilangan semuanya, tentu saja. Terakhir saya dengar, dia bekerja paruh waktu sebagai pencicip rasa keripik kentang."
+
+Kebenaran tentang sang maestro keuangan ternyata jauh lebih biasa dan sedikit menyedihkan.
+
+## Epilog: Biografi yang Berbeda dan Aroma Kaus Kaki yang Familiar
+
+Gandrung tidak menjadi kaya raya seperti legenda Jatmiko, tapi dia baik-baik saja. Dia membersihkan apartemennya (meskipun aroma cuka samar tetap ada, seperti hantu olfaktori). Dia menyelesaikan sengketa awan "Budi" (ternyata hujan asam disebabkan oleh eksperimen rahasia Seruni membuat acar kubis super pedas di atap). Dia bahkan mendapat promosi kecil di kantor, bukan karena keahliannya mencocokkan kaus kaki, tetapi karena Pak Broto sekarang sedikit takut padanya, menganggapnya sebagai sosok misterius dengan koneksi tak terduga di dunia tutup botol.
+
+Dia akhirnya menyelesaikan biografi Jatmiko Purnakarya. Bukan sebagai kisah sukses inspiratif, tetapi sebagai studi kasus yang mengharukan dan absurd tentang bagaimana nasihat keuangan terburuk di dunia secara tidak sengaja membawanya pada petualangan paling aneh dalam hidupnya. Buku itu, yang berjudul "Capung, Camar, dan Acar: Perjalanan Finansial yang Tidak Direkomendasikan", secara mengejutkan menjadi bestseller kultus, dipuji karena kejujurannya yang brutal dan humornya yang gelap.
+
+Gandrung masih bekerja di Departemen Penanganan Kehilangan Kaus Kaki Bilateral Antar-Regional. Terkadang, sambil menatap layar penuh kaus kaki yatim piatu, dia tersenyum. Hidupnya mungkin tidak bergelimang harta, tapi setidaknya tidak lagi hanya berbau pemutih dan keputusasaan. Sekarang ada sedikit aroma petualangan, fermentasi, dan kepuasan aneh karena mengetahui bahwa di suatu tempat di dunia, ada miliarder yang sangat bahagia dengan koleksi tutup botol bergambar capung terkejut miliknya. Dan Seruni? Dia masih mengawasinya, tapi sekarang dengan sedikit kekaguman – dan dia bersumpah akan menjaga resep acar kubis super pedasnya tetap rahasia. Dunia mungkin tidak masuk akal, tapi setidaknya, kadang-kadang, absurditas itu membayar. Atau setidaknya, menghasilkan cerita yang bagus.
+
+---
+
+**Illustration:** "A chaotic apartment scene. A man (Gandrung), covered in pickling brine and torn banknotes, sits amidst shattered jars and cucumbers. Standing over him are bewildered police officers, a flustered bureaucrat (Pak Broto), a suspicious elderly woman (Seruni), and an ecstatic, small man in a suit (Prof. Agastya) holding up a simple bottle cap featuring a surprised-looking dragonfly, flanked by two large, bored bodyguards. The air looks thick with the smell of vinegar. Style: Humorous, slightly surreal cartoon."

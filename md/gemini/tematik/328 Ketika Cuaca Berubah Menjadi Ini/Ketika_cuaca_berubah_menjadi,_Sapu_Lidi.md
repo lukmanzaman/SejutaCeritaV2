@@ -1,0 +1,106 @@
+# Fenomena Penyapuan Atmosferik
+
+## Prolog dari Ketinggian Menara Jam
+
+Izinkan saya, Profesor Agastya Von Pringgodani, ilmuwan terkemuka (setidaknya di radius lima meter dari laboratorium saya di puncak menara jam tua ini), untuk memulai narasi tentang peristiwa paling membingungkan yang pernah melanda kota kita tercinta, Resik Asri. Resik Asri, sebuah nama yang, terus terang, agak terlalu bersemangat dalam mendeskripsikan obsesi kolektif warganya. Di sini, sehelai daun gugur dianggap sebagai pelanggaran tata tertib pribadi terhadap alam semesta, dan debu diteropong dengan kecurigaan yang biasanya disediakan untuk agen mata-mata asing pembawa mikrofilm atau resep rendang palsu. Cuaca standar kami adalah mendung permanen yang menenangkan, diselingi gerimis halus nan konsisten – kondisi ideal, menurut Komite Kebersihan Lingkungan (yang anggotanya merangkap sebagai Komite Penilaian Warna Cat Tembok Seragam dan Komite Etika Penggunaan Keset), untuk menjaga partikel pengotor tetap lembap dan mudah ditaklukkan oleh armada sapu, pel, dan lap microfiber yang selalu siaga.
+
+Namun, pada suatu Selasa pagi yang seharusnya berjalan seperti selasa-selasa membosankan lainnya, sesuatu yang fundamental dalam tatanan kosmik lokal kami—atau setidaknya, dalam pola presipitasi—mengalami perubahan drastis. Perubahan yang akan menguji batas kewarasan kolektif, standar kebersihan, dan persediaan plester luka di klinik Pak Dokter Sobari.
+
+Saya sendiri sedang khusyuk mengkalibrasi higrometer roti tawar saya (sebuah instrumen presisi tinggi yang melibatkan sepotong roti gandum utuh dan sensor kelembaban yang saya pinjam secara permanen dari museum meteorologi kota sebelah) ketika anomali pertama terdeteksi. Bukan melalui instrumen canggih saya, tentu saja, tetapi melalui suara 'pluk' yang aneh di jendela menara jam, diikuti oleh 'plak' dan serangkaian 'tuk-tuk-tuk' ritmis di atap seng. Awalnya saya mengira itu hanyalah ulah burung gereja lokal yang sedang mencoba metode baru membangun sarang menggunakan kerikil, sebuah hipotesis yang segera saya buang ketika suara itu bertambah intensitasnya, menyerupai serbuan ribuan pemain angklung yang sangat tidak sinkron dan terjatuh dari langit.
+
+## Hujan yang Meresahkan Para Penyapu
+
+Di bawah sana, di Jalan Melati Nomor 17, Pak Basuki Gergaji, pensiunan Kepala Divisi Penyapuan Trotoar Zona 3B dan kini penjaga moral kebersihan lingkungan secara swadaya, sedang melakukan ritual paginya: memoles gagang sapu kesayangannya ("Si Kinclong," sebuah pusaka keluarga yang gagangnya konon terbuat dari tulang kering seekor naga yang alergi debu) sambil mengawasi pergerakan siput di taman depan rumahnya dengan teropong bintang warisan mertuanya. Pak Basuki adalah pria yang hidup dan bernapas demi keteraturan. Baginya, sehelai rambut yang salah tempat di karpet adalah undangan terbuka bagi kekacauan universal. Anda bisa bayangkan betapa terganggunya fondasi dunianya ketika benda pertama itu jatuh di halaman rumputnya yang dipangkas sempurna: sebuah sapu lidi utuh, lengkap dengan gagang bambu pendek dan ikatan serat aren yang rapi.
+
+Pak Basuki mengerjap. Dia melepas kacamatanya, membersihkannya dengan lap khusus mikrofiber (tentu saja), memakainya lagi, dan menatap benda asing itu. Mungkin salah satu tetangga sedang iseng? Atau mungkin ini bagian dari promosi produk kebersihan baru? Lalu, pluk! Satu lagi jatuh. Plak! Satu lagi menancap miring di pot bunga Begonianya. Dalam beberapa menit, halaman Pak Basuki bukan lagi contoh kesempurnaan hortikultura suburban, melainkan medan perang miniatur pasca serangan infantri bersenjatakan alat kebersihan rumah tangga.
+
+"Tidak mungkin," gumam Pak Basuki, suaranya bergetar, bukan karena takut, tapi karena pelanggaran fundamental terhadap hukum alam kebersihan. "Presipitasi... alat pembersih?"
+
+Di seberang jalan, di warung "Jus Sehat Walafiat," Bu Wati Blender baru saja berhasil menciptakan varian jus terbaru: "Detoks Ginjal Ekstravaganza," campuran bit, seledri, air kelapa, dan, secara tidak sengaja, sebuah kunci pas ukuran 10 yang jatuh dari rak perkakas di atas blendernya. Ia sedang menyaring ampas logam tersebut ketika mendengar keributan di luar.
+
+"Ya ampun, Gusti! Hujan sapu!" jeritnya, berlari ke depan warung, nyaris tersandung jeriken minyak jelantah bekas yang ia kumpulkan untuk proyek seni instalasi masa depannya. Langit kini benar-benar menghujani Resik Asri dengan ribuan, mungkin jutaan, sapu lidi. Mereka berjatuhan seperti tetesan hujan raksasa yang kaku dan mengancam, menari-nari diterpa angin sebelum mendarat dengan bunyi 'pluk' yang monoton namun semakin menyeramkan.
+
+"Ini pasti ulah mereka!" tuding Bu Wati ke arah cakrawala, meskipun tidak ada 'mereka' yang terlihat. "Pasti Perusahaan Cuaca Global Megakorpora itu! Menara terkutuk di pinggir kota itu! Mereka menyedot awan gerimis kita dan menggantinya dengan... dengan ini! Senjata pemusnah massal kebersihan!"
+
+Saya, dari ketinggian menara jam saya, hanya bisa menghela napas melihat kepanikan prematur Bu Wati. Tentu saja, menara metalik misterius yang baru didirikan oleh PCGM (singkatan yang selalu membuat saya ingin mengonsumsi obat sakit kepala) memang mencurigakan. Desainnya yang asimetris dan dengungan frekuensi rendah yang dipancarkannya pada jam-jam ganjil cukup untuk menimbulkan teori konspirasi di benak siapa pun yang punya waktu luang terlalu banyak atau terlalu sedikit minum kopi. Tapi menyalahkan mereka atas hujan sapu lidi? Itu terlalu... sederhana. Penjelasan ilmiahnya pasti jauh lebih kompleks dan, terus terang, lebih elegan.
+
+Teori awal saya, berdasarkan data awal dari higrometer roti tawar (yang kini menunjukkan tingkat kelembaban 'sangat renyah') dan analisis pola jatuhnya sapu lidi pertama (membentuk sudut 73.4 derajat terhadap sumbu vertikal imajiner), menunjuk pada fenomena ionisasi atmosferik langka yang dipicu oleh pelepasan mendadak gas metana dari tumpukan kompos kolektif warga Resik Asri. Gas ini, ketika mencapai lapisan stratosfer tertentu dan berinteraksi dengan medan geomagnetik lokal yang sedikit miring (akibat endapan bijih besi di bawah kantor kecamatan), kemungkinan menyebabkan polimerisasi spontan partikel-partikel organik di udara—serat tanaman, debu kosmik, mungkin sisa-sisa layang-layang yang hilang—menjadi struktur kaku menyerupai sapu lidi. Ya, itu terdengar... masuk akal. Setidaknya lebih masuk akal daripada konspirasi korporat pemanipulasi cuaca. Saya mencatat hipotesis ini dengan pena khusus saya yang tintanya terbuat dari ekstrak buah bit (untuk visibilitas optimal di bawah cahaya redup menara jam).
+
+## Kekacauan, Kepanikan, dan Peraturan Ember Terbalik
+
+Dalam satu jam, Resik Asri berubah dari kota terbersih se-provinsi menjadi pemandangan surealis pasca-pesta penyihir yang sangat tidak rapi. Sapu lidi menyumbat selokan, menyebabkan genangan air (yang ironisnya bersih karena baru jatuh dari langit, meski membawa potensi tetanus dari ujung lidi yang tajam). Mereka menusuk ban sepeda, balon helium anak-anak yang baru dibeli, dan bahkan topi fedora baru milik Pak Lurah Agus Pertama (dari tiga Agus di pemerintahan kota). Jalanan utama dipenuhi tumpukan sapu lidi setinggi lutut, membuat lalu lintas—yang biasanya hanya terdiri dari tiga mobil, dua gerobak sayur, dan seekor anjing pudel yang berjalan sangat lambat—lumpuh total.
+
+Yang paling ironis, tentu saja, adalah fakta bahwa alat yang didedikasikan untuk membersihkan, kini menjadi sumber kekacauan dan kekotoran terbesar. Ini adalah paradoks yang begitu mendalam, saya yakin filsuf mana pun akan pusing tujuh keliling mencoba memahaminya sebelum akhirnya menyerah dan pergi menyapu halaman rumahnya (jika dia bisa menemukan sapunya di bawah tumpukan sapu lidi lainnya).
+
+Pemerintah kota, yang terdiri dari trio Agus—Agus Pertama (Lurah, fokus pada citra dan kebersihan kantor), Agus Kedua (Sekretaris, fokus pada efisiensi birokrasi dan jenis staples terbaik), dan Agus Ketiga (Bendahara, fokus pada anggaran dan diskon pembelian kertas toilet grosir)—mengadakan rapat darurat di Balai Kota (yang atapnya kini bocor karena tertimpa hujan sapu lidi).
+
+Setelah perdebatan sengit selama tiga jam (yang sebagian besar dihabiskan untuk membahas apakah insiden ini harus diklasifikasikan sebagai 'Bencana Alam Non-Air', 'Insiden Material Jatuh Berulang', atau 'Agresi Alat Kebersihan Tak Dikenal'), mereka akhirnya mengeluarkan serangkaian Maklumat Darurat Bencana Sapu Lidi (MDB-SL) Edisi Pertama:
+
+  1. **Wajib Pelindung Kepala Ember Terbalik:** Seluruh warga yang terpaksa keluar rumah diwajibkan mengenakan pelindung kepala yang terbuat dari ember plastik terbalik (warna bebas, tapi dianjurkan biru muda untuk keseragaman estetika). Denda bagi pelanggar: membersihkan toilet umum Balai Kota selama seminggu menggunakan sikat gigi bekas.
+
+  2. **Pajak Sapu Lidi Insidental:** Setiap kepala keluarga dikenakan pajak berdasarkan jumlah sapu lidi yang mendarat di properti mereka per jam. Metode penghitungan: warga diminta jujur menghitung sendiri dan melaporkannya via SMS ke nomor khusus (yang ternyata salah sambung ke layanan pesan antar pizza).
+
+  3. **Rompi Anti-Peluru Wajib untuk Kucing:** Semua kucing domestik diwajibkan mengenakan rompi anti-peluru mini (ukuran disesuaikan). Ini adalah usulan Agus Ketiga, yang sangat menyayangi kucingnya, Si Belang, dan paranoid Si Belang akan tertusuk lidi saat tidur siang di teras. Sumber pendanaan rompi: pemotongan anggaran pembelian pupuk taman kota.
+
+  4. **Pembentukan Satgas Sapu Lidi:** Dibentuk Satuan Tugas Khusus Penanggulangan Bencana Sapu Lidi (Satgas Sapu Lidi), diketuai oleh Pak Basuki Gergaji (karena pengalamannya yang relevan, meskipun saat itu Pak Basuki sedang sibuk mencoba menyapu hujan sapu lidi menggunakan sapu ijuk biasa, sebuah usaha yang sama efektifnya dengan mencoba menepuk nyamuk dengan bulu ayam).
+
+
+
+
+Reaksi warga beragam. Sebagian besar terlalu sibuk menghindari tusukan sapu lidi atau mencoba menghitung pajak sapu lidi mereka (dengan tingkat akurasi yang meragukan) untuk benar-benar memprotes. Bu Wati, tentu saja, semakin yakin ini adalah konspirasi. "Lihat! Mereka membuat kita memakai ember! Mereka ingin kita terlihat bodoh saat mereka mengambil alih dunia dengan sapu mereka!" serunya kepada siapa saja yang mau mendengarkan (yaitu, seekor kucing liar yang mengenakan rompi anti-peluru darurat terbuat dari kardus bekas jus).
+
+## Sang Pahlawan Kebersihan dan Penangkal Sedotannya
+
+Sementara kota dilanda kepanikan birokratis dan meteorologis, Pak Basuki Gergaji mengalami krisis personal. Obsesinya pada kebersihan kini berhadapan langsung dengan manifestasi fisik dari kekacauan itu sendiri, dalam bentuk alat yang paling ia hormati. Setelah beberapa jam mencoba menyapu hujan (dan hanya berhasil membuat tumpukan sapu lidi semakin tinggi dan tidak teratur), ia terduduk lesu di terasnya, dikelilingi oleh ribuan saksi bisu kegagalannya. Si Kinclong tergeletak tak berdaya di sisinya.
+
+"Ini... ini tidak logis," gumamnya. "Bagaimana bisa alat pembersih... mengotori?" Pertanyaan itu menggema di benaknya, menggerogoti fondasi keyakinannya.
+
+Lalu, matanya tertumbuk pada pintu garasi. Di baliknya, tersimpan rapi dalam ratusan kotak kardus yang dilabeli dengan cermat, adalah koleksi seumur hidupnya: sedotan plastik bekas. Berbagai warna, ukuran, tingkat kelenturan. Sebuah hobi yang dimulai sebagai cara untuk mendaur ulang secara bertanggung jawab, namun berkembang menjadi obsesi tersendiri. Ribuan, mungkin puluhan ribu sedotan, dikatalogkan berdasarkan tanggal penemuan dan tingkat kekotoran awal. Orang-orang menganggapnya aneh. Bahkan istrinya sering mengancam akan membuangnya. Tapi sekarang...
+
+Sebuah ide gila, sebuah percikan harapan di tengah badai sapu lidi, mulai terbentuk di benak Pak Basuki. Bagaimana jika... bagaimana jika kekacauan bisa dilawan dengan keteraturan yang lebih besar? Bagaimana jika tumpukan sampah plastik yang ia kumpulkan dengan susah payah ini bisa menjadi penyelamat?
+
+"Sedotan!" serunya, melompat berdiri dengan semangat baru. "Jaring sedotan raksasa!"
+
+Dengan energi seorang pria yang baru saja menemukan tujuan hidup (atau setidaknya, cara untuk menyalurkan obsesinya pada proyek berskala epik), Pak Basuki mulai bekerja. Ia mengeluarkan kotak demi kotak sedotan, lem super kuat dalam jeriken industri (sisa proyek perbaikan trotoar tahun lalu), dan gulungan benang nilon tebal. Tetangga yang mengintip dari balik jendela yang tertutup rapat (takut pajak sapu lidi) hanya bisa menggelengkan kepala melihat Pak Basuki, dengan helm proyek dan ember terbalik di kepalanya, mulai merangkai ribuan sedotan menjadi sebuah struktur jaring yang ambisius dan, terus terang, tampak sangat tidak stabil. Ia bekerja tanpa lelah, gumaman tentang "tegangan permukaan plastik," "sudut interseksi optimal," dan "estetika daur ulang" terdengar di antara bunyi 'pluk' sapu lidi yang terus berjatuhan.
+
+## Ekspedisi Blender dan Penemuan Mengejutkan di Menara Jam
+
+Sementara Pak Basuki tenggelam dalam proyek sedotannya, Bu Wati memutuskan bahwa cukup sudah cukup. Diplomasi (berteriak pada menara dari kejauhan) jelas tidak berhasil. Saatnya untuk aksi langsung. Berbekal blender andalannya (kini diisi dengan jus durian paling basi yang bisa ia temukan, "senjata biologis" andalannya), sebuah spanduk bertuliskan "PCGM JAHAT! KEMBALIKAN GERIMIS KAMI YG LEMBUT!", dan ditemani oleh kucing berompi kardus sebagai satu-satunya sekutunya, ia memulai 'Ekspedisi Pembebasan Awan' menuju menara misterius di pinggir kota. Perjalanannya dipenuhi rintangan: tumpukan sapu lidi setinggi pinggang, selokan meluap, dan tatapan aneh dari warga berember terbalik lainnya.
+
+Di menara jam saya, sementara itu, saya mulai merasa ada yang tidak beres dengan hipotesis ionisasi metana kompos saya. Pertama, bau kompos di Resik Asri memang kuat, tapi tidak sekuat itu. Kedua, pembacaan medan geomagnetik saya (menggunakan kompas mainan yang dimodifikasi dengan magnet kulkas) tidak menunjukkan anomali yang signifikan. Ketiga, dan yang paling meresahkan, hamster saya, Copernicus, yang saya gunakan sebagai biosensor dalam alat pengukur 'indeks ke-sapu-lidi-an' udara (jangan tanya), tampak lebih tertarik mengunyah kabel daripada bereaksi terhadap kondisi atmosfer. Mungkin Copernicus bukan biosensor yang andal. Atau mungkin... mungkin saya salah.
+
+Sebuah pemikiran yang meresahkan bagi seorang ilmuwan sekaliber saya.
+
+Untuk mencari perspektif baru (dan menghindari tatapan menghakimi Copernicus), saya mengarahkan teleskop saya, 'Si Mata Langit' (yang lensanya kadang saya gunakan sebagai tatakan gelas teh), ke arah cakrawala, memindai sumber potensial anomali ini. Bukan ke atas, ke awan, tapi ke arah horizontal. Dan saat itulah saya melihatnya.
+
+Bukan menara PCGM yang mencurigakan itu. Bukan pula tumpukan kompos raksasa di belakang pasar. Tapi sesuatu yang jauh lebih biasa, namun dalam konteks ini, sangat luar biasa: Pabrik Kerajinan Tangan "Kumis Jenggot Sentosa".
+
+Pabrik milik Pak Kumis Jenggot ini terkenal di seantero kabupaten karena dua hal: efisiensinya yang legendaris dalam memproduksi sapu lidi, tusuk sate, dan kerajinan bambu lainnya, serta mesin-mesinnya yang menghasilkan suara berisik mirip sekawanan gajah sedang bermain trampolin di atas tumpukan kaleng biskuit. Biasanya, suara itu hanyalah latar belakang kehidupan Resik Asri. Tapi hari ini...
+
+Melalui 'Si Mata Langit', saya bisa melihat dengan jelas. Bukan asap yang keluar dari cerobong pabrik. Bukan pula polusi udara biasa. Tapi semburan konstan... sapu lidi! Ribuan sapu lidi dilontarkan ke udara dari sebuah lubang besar di atap pabrik, seperti air mancur alat kebersihan yang tidak terkendali. Sebuah sistem konveyor baru, yang mungkin dirancang untuk efisiensi tingkat dewa, tampaknya mengalami malfungsi katastrofik. Alih-alih mengarahkan produk jadi ke truk pengiriman, mesin itu justru meluncurkannya secara vertikal dengan kekuatan yang cukup untuk mencapai ketinggian beberapa ratus meter. Ditambah lagi, arah angin hari itu—yang secara kebetulan luar biasa bertiup stabil dari arah pabrik menuju pusat kota—menyempurnakan bencana ini.
+
+Hujan sapu lidi itu bukanlah fenomena atmosferik. Bukan konspirasi korporat. Itu adalah... kecelakaan industri skala epik.
+
+Saya terdiam. Seluruh teori elegan saya tentang ionisasi metana dan medan geomagnetik runtuh seketika. Penjelasan sebenarnya begitu... banal. Begitu... mekanis. Dan begitu... Resik Asri. Tentu saja ini ada hubungannya dengan produksi massal alat kebersihan. Kota ini memang ditakdirkan untuk tenggelam dalam ironi.
+
+## Epilog: Jaring Sedotan, Pajak Abadi, dan Kebenaran yang Tidak Memuaskan
+
+Tepat ketika saya hendak mengumumkan penemuan saya (dan diam-diam menghapus catatan tentang hipotesis metana saya), dua peristiwa terjadi hampir bersamaan.
+
+Pertama, di Pabrik Kumis Jenggot Sentosa, mesin konveyor pelontar sapu lidi itu akhirnya menyerah. Setelah berjam-jam bekerja di luar spesifikasi desainnya (yang mungkin tidak pernah mencantumkan "mode air mancur sapu lidi"), mesin itu kepanasan, mengeluarkan kepulan asap berbau oli terbakar dan bambu hangus, lalu mati total dengan bunyi 'klontang-gedebuk' yang memilukan. Semburan sapu lidi berhenti seketika.
+
+Kedua, di Jalan Melati Nomor 17, Pak Basuki Gergaji, dengan seruan kemenangan yang serak, berhasil mengikat simpul terakhir pada Jaring Penangkal Sapu Lidi Raksasanya. Struktur sedotan warna-warni itu kini membentang di atas halaman rumahnya, berkilauan di bawah cahaya mendung yang mulai kembali normal, sebuah monumen absurd untuk obsesi dan keputusasaan.
+
+Tentu saja, hujan sapu lidi berhenti bukan karena jaring sedotan Pak Basuki. Tapi siapa yang peduli pada detail teknis ketika ada narasi kepahlawanan yang bisa dibangun? Pak Basuki, dengan helm proyeknya sedikit miring dan wajah penuh jelaga lem super, dielu-elukan oleh para tetangga berember terbalik yang mulai berani keluar rumah. Ia dinobatkan sebagai "Pahlawan Kebersihan Penyelamat Resik Asri". Jaring sedotannya, meskipun tidak pernah menangkap satu pun sapu lidi (karena hujannya sudah berhenti), dinyatakan sebagai artefak bersejarah dan dibiarkan berdiri sebagai pengingat akan 'kemenangan' kota atas bencana sapu lidi.
+
+Bu Wati kembali dari ekspedisinya ke menara PCGM dengan sedikit kecewa. Ternyata menara itu hanyalah instalasi baru untuk menyiarkan saluran TV kabel definisi ultra-tinggi yang menayangkan acara memasak 24 jam. Tidak ada tombol pengendali cuaca, tidak ada tanki raksasa berisi sapu lidi. Hanya beberapa teknisi bingung yang menawarinya brosur paket langganan. Meskipun bukti menunjukkan sebaliknya, Bu Wati tetap yakin PCGM punya andil, mungkin secara tidak langsung, mungkin menggunakan "gelombang pikiran subliminal" untuk menyebabkan malfungsi pabrik. Ia menuangkan jus durian basinya ke selokan sebagai protes simbolis.
+
+Saya? Saya akhirnya turun dari menara jam, mencoba menjelaskan penemuan saya tentang malfungsi pabrik kepada trio Agus. Mereka mendengarkan dengan sopan (sambil berdebat tentang siapa yang harus membersihkan tumpukan sapu lidi di depan Balai Kota), lalu memutuskan bahwa penjelasan saya "terlalu teknis" dan "kurang heroik" dibandingkan cerita jaring sedotan Pak Basuki. Mereka secara resmi menyatakan bencana telah berakhir berkat "intervensi heroik warga dan ketahanan infrastruktur sedotan lokal". Maklumat Darurat Ember Terbalik dicabut, namun Pajak Sapu Lidi Insidental (yang perhitungannya kacau balau) diputuskan untuk dipertahankan sebagai "dana cadangan bencana non-konvensional". Rompi anti-peluru kucing juga tetap wajib, karena Agus Ketiga bersikeras bahwa "ancaman lidi liar masih laten".
+
+Dan begitulah, Resik Asri perlahan kembali ke rutinitasnya, meskipun kini dengan tumpukan sapu lidi di sudut-sudut jalan yang belum sempat dibersihkan, sebuah monumen sedotan plastik raksasa di halaman Pak Basuki, dan kesadaran baru yang meresahkan bahwa kadang-kadang, alat kebersihan bisa menjadi musuh terburukmu.
+
+Saya sendiri kembali ke menara jam, ke higrometer roti tawar saya (yang kini menunjukkan 'agak basi') dan hamster saya, Copernicus (yang tampaknya sedang merencanakan pelarian). Kebenaran tentang hujan sapu lidi itu memang terungkap, tapi rasanya tidak memuaskan. Tidak ada konspirasi jahat, tidak ada fenomena alam yang menakjubkan. Hanya sebuah mesin rusak di pabrik yang terlalu efisien. Mungkin, terkadang, penjelasan paling absurd adalah yang paling membosankan. Atau mungkin... mungkin masih ada hubungannya dengan frekuensi siaran radio dangdut lokal? Saya perlu meneliti lebih lanjut. Dan mungkin mencari hamster baru yang lebih kooperatif. Dunia ini penuh misteri, bahkan ketika misteri itu berbentuk sapu lidi.
+
+---
+
+**Illustration:** "An absurdly chaotic Indonesian town square during daytime, under a sky raining thousands of traditional Indonesian 'sapu lidi' brooms. Panicked townspeople wearing upside-down plastic buckets on their heads dodge the falling brooms. In the foreground, an elderly man in a sanitation worker uniform frantically tries to assemble a giant, colorful net made entirely of plastic drinking straws. In the background, a small, eccentric factory building has brooms shooting out of a hole in its roof like a fountain. The overall style should be whimsical, slightly surreal, and humorous, reminiscent of Douglas Adams's tone but visually distinct."

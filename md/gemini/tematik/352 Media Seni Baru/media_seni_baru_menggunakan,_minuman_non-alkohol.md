@@ -1,0 +1,85 @@
+# Simfoni Soda Sunyi Seorang Subkontraktor
+
+## Lorong Menuju Nirvana Cair
+
+Agus Pranoto, seorang pria yang dedikasinya pada ketepatan waktu pembayaran tagihan listrik hanya bisa disaingi oleh ketidaktahuannya tentang dunia seni kontempororer, mendapati dirinya berada dalam situasi yang, menurut kalkulasi internalnya yang biasanya akurat soal rute angkot dan diskon supermarket, sangat tidak seharusnya. Ia seharusnya berada di Kantor Pelayanan Pajak Pratama Cabang Kebon Jeruk III Sub-Unit Pelaporan SPT Tahunan Divisi Formulir Kurang Satu Materai. Sebaliknya, ia berdiri di depan sebuah bangunan berkaca gelap dengan plakat kuningan bertuliskan "Galeri Nektar Nirvana: Merayakan Hidrasi Jiwa". Kesalahan navigasi akibat aplikasi peta di ponselnya yang bersikeras bahwa kantor pajak kini berbagi alamat dengan pusat pencerahan artistik ini adalah awal dari sore yang akan menantang definisi Agus tentang 'biasa saja'.
+
+Pintu kaca otomatis berdesis terbuka, bukan dengan suara mekanis yang menenangkan, melainkan dengan desahan panjang yang terdengar seperti seseorang yang baru saja menyelesaikan teka-teki silang yang sangat sulit tentang filsuf pra-Sokrates. Udara di dalam galeri terasa aneh – campuran aroma jeruk nipis sintetis, mint samar-samar, dan sesuatu yang tak terlukiskan yang mungkin adalah ambisi artistik yang difermentasi. Dindingnya berwarna putih steril, diterangi oleh lampu sorot yang sepertinya lebih tertarik menonjolkan pantulan di lantai marmer daripada karya seni itu sendiri.
+
+"Selamat datang di pra-pembukaan pameran tunggal Maestro Rekso Panglimunan, 'Gelembung Jiwa: Simfoni Soda dalam Gelas Kehidupan'," sapa seorang wanita dengan rambut ditata seperti sarang burung kolibri yang sedang panik dan kacamata berbingkai tebal yang lensanya tampak membiaskan realitas itu sendiri. "Anda pasti dari pers?"
+
+Agus, yang merasa 'pers' terjauh dalam hidupnya adalah saat terjepit di KRL jam pulang kantor, hanya bisa mengerjap. "Saya... saya mencari... tempat untuk..." Ia ragu-ragu, merasa menyebut 'membayar pajak' di tempat seperti ini akan terdengar sama kasarnya dengan meminta saus sambal di acara minum teh kerajaan. "...formulir?" ia mengakhiri dengan lemah.
+
+Wanita itu, yang memperkenalkan dirinya sebagai Kurator Adinda Seruni Nirmala (sebuah nama yang terdengar seperti bisa ditemukan di bagian belakang botol sampo organik), memiringkan kepalanya. "Formulir? Oh, Anda pasti mencari 'Instalasi Partisipatif: Mengisi Kekosongan Birokratis dengan Esensi Limun'? Ada di sebelah sana, dekat 'Patung Es Teh Beku Menangis'." Ia menunjuk ke sudut ruangan di mana sebuah meja reyot berisi tumpukan kertas kosong diletakkan di sebelah bongkahan es teh raksasa yang memang tampak sedang menitikkan air mata kecoklatan ke dalam ember galvanis berlabel "Akumulasi Kesia-siaan Fana".
+
+Agus merasa otaknya mulai berkarbonasi. Ini jelas bukan kantor pajak. Tapi toilet pasti ada di suatu tempat, dan kebutuhan biologis seringkali mengalahkan kebingungan eksistensial, atau dalam kasus Agus, kebingungan geografis. Sambil bergumam terima kasih yang nyaris tak terdengar, ia mulai menyusuri galeri, mencoba terlihat seolah ia mengerti mengapa segelas soda berwarna biru terang yang diberi label "Birunya Kerinduan Senin Pagi" dianggap sebagai seni.
+
+## Maestro Minuman dan Kritikus Kolosal
+
+Di tengah ruangan, berdiri pusat perhatian pameran: "Ode untuk Dehidrasi Emosional". Instalasi ini adalah konstruksi megah dari rak-rak akrilik transparan yang menjulang, menampung ribuan gelas, piala, dan tabung reaksi berisi cairan berwarna-warni. Ada soda yang bergelembung riang, jus yang tenang dan pekat, sirup kental yang mengalir lambat, bahkan beberapa botol air mineral kemasan – semuanya disinari dari bawah oleh lampu LED yang terus berubah warna, menciptakan pemandangan kaleidoskopik yang memusingkan.
+
+Di depan mahakarya cair ini berdiri dua sosok kontras. Yang pertama adalah Rekso Panglimunan sendiri, sang maestro. Ia pria kurus dengan rambut gondrong yang diikat ke belakang dengan karet gelang (mungkin dipinjam dari ikat bungkus nasi uduk), mengenakan jubah hitam panjang yang tampak seperti pinjaman dari properti teater lokal bertema penyihir. Matanya bersinar dengan intensitas fanatik saat ia menjelaskan karyanya kepada sosok kedua.
+
+"Anda lihat, Profesor," Rekso berkata dengan suara bergetar penuh semangat, menunjuk ke arah gelembung-gelembung dalam tabung berisi cairan hijau neon, "ini bukan sekadar karbon dioksida yang terlarut. Ini adalah metafora visual dari aspirasi kolektif yang terperangkap dalam matriks sosio-ekonomi! Setiap letupan kecil adalah jeritan jiwa individual yang mendambakan transendensi!" Ia menggunakan soda formula khususnya, yang ia sebut "Efervesen Euforia Ekstrem" atau EEE, terkenal karena gelembungnya yang tahan lama dan, menurut rumor di kalangan mixologist bawah tanah, sedikit tidak stabil.
+
+Sosok kedua adalah Profesor Doktor Humbert Gugulawangsa, seorang kritikus seni yang reputasinya sebesar lingkar pinggangnya yang mengesankan. Mengenakan setelan tweed yang tampaknya satu ukuran terlalu kecil dan dasi kupu-kupu yang sedikit miring, Profesor Gugulawangsa mengamati instalasi melalui kacamata berlensa tebal dengan ekspresi konsentrasi mendalam yang biasanya diasosiasikan dengan ahli bedah otak atau seseorang yang mencoba mengingat di mana ia memarkir mobilnya.
+
+"Ah, ya, Rekso, brilian!" seru Profesor Gugulawangsa, suaranya menggelegar seperti pengumuman keberangkatan kereta api. "Penggunaan medium minuman non-alkohol sebagai kanvas temporal! Sungguh sebuah subversi radikal terhadap hegemoni pigmen tradisional! Saya melihat di sini," ia mendekatkan wajahnya ke segelas sirup merah kental, "sebuah komentar pedas tentang konsumerisme cair dan viskositas utang global! Dan gelembung-gelembung ini... ah, narasi pasca-strukturalis tentang efemeralitas keberadaan dalam gelembung filter media sosial! Magnifique!"
+
+Agus, yang kebetulan lewat dalam pencariannya yang semakin putus asa akan tanda panah bertuliskan "Pria", berhenti sejenak. Ia menatap gelas sirup merah itu. Baginya, itu lebih mirip pengingat bahwa ia lupa membeli sirop cocopandan untuk buka puasa nanti. Ia merogoh sakunya, bukan untuk mencari inspirasi artistik, tapi untuk memeriksa kembali alamat kantor pajak di secarik kertas lecek. Saat itulah jarinya menyentuh benda kecil, keras, terbungkus kertas timah: sebungkus permen mint "Nafas Naga Arktik", terkenal karena rasa dinginnya yang ekstrem dan kemampuannya untuk membekukan lidah seketika. Ia membelinya tadi pagi karena promo 'beli 2 gratis sedotan bengkok'.
+
+Sementara itu, di sudut lain, Chyntia Glamuria, seorang influencer gaya hidup dengan jumlah pengikut yang melebihi populasi beberapa negara kecil, sedang melakukan siaran langsung. Dengan senyum terpampang permanen dan filter wajah yang membuat kulitnya bersinar seperti lampu neon, ia mengarahkan ponselnya ke berbagai karya seni.
+
+"Hai, Glam Squad! Chyntia lagi live nih dari pameran super hype Maestro Rekso! Ini literally mind-blowing, guys! Liat deh, ini namanya 'Air Mancur Limun Melankolis'. Katanya sih, setiap tetesannya itu melambangkan air mata netizen yang kena cancel culture. Deep banget, kan? Jangan lupa like, comment, subscribe, dan beli merch minuman edisi terbatas kolaborasi aku sama Nektar Nirvana, 'Glamo-Fizz', rasa leci lavender dengan edible glitter!" Ia mengedipkan mata ke kamera, sama sekali tidak menyadari bahwa air mancur itu sebenarnya hanya selang bocor yang terhubung ke galon air lemon kemasan.
+
+## Gejolak dalam Gelas
+
+Narator cerita ini, yang memiliki akses terbatas pada hukum fisika namun pemahaman mendalam tentang ironi, merasa perlu untuk menunjukkan bahwa sementara Profesor Gugulawangsa terus merangkai kalimat-kalimat bombastis yang semakin jauh dari realitas cair di depannya, dan Chyntia sibuk menghitung potensi engagement rate, gelembung-gelembung dalam instalasi "Ode untuk Dehidrasi Emosional", khususnya yang mengandung Soda EEE, mulai menunjukkan perilaku yang sedikit... individualistis.
+
+Gelembung-gelembung itu tidak lagi naik dengan pola teratur yang menenangkan. Beberapa tampak berputar-putar dengan panik, seolah mencari jalan keluar. Yang lain berkumpul di permukaan, membentuk lapisan busa tipis yang bergetar aneh. Warna beberapa cairan mulai berubah secara halus – hijau neon menjadi sedikit lebih kuning, biru terang menjadi agak keruh. Rekso, terlalu asyik menjelaskan filosofi di balik karyanya ("Setiap molekul H2O di sini adalah kanvas mikro untuk dialog antar-atomis!"), tampaknya tidak menyadari perubahan ini. Profesor Gugulawangsa, sibuk merencanakan paragraf pembuka untuk ulasannya yang berjudul "Hidrasi Hegelian: Dialektika Rasa dalam Seni Post-Soda", juga tidak peduli.
+
+Agus Pranoto, bagaimanapun, menyadarinya. Bukan karena kepekaan artistik, tapi karena salah satu tabung reaksi yang bergelembung paling liar berada tepat di depan matanya saat ia mencoba membaca denah galeri (yang, secara membingungkan, digambar seperti diagram aliran proses pembuatan yogurt). Gelembung-gelembung itu tampak... marah? Bisakah gelembung marah? Agus menggelengkan kepalanya. Mungkin ia hanya terlalu lama tidak minum. Ia memutuskan untuk bertanya arah toilet pada kurator tadi.
+
+"Permisi, Mbak Adinda," Agus mendekati Kurator Adinda Seruni Nirmala yang sedang sibuk mengatur ulang beberapa gelas berisi air putih dengan pinset panjang. "Maaf mengganggu, tapi toiletnya di sebelah mana, ya?"
+
+Adinda menoleh, ekspresinya datar. "Toilet? Oh, Anda sedang mengalami 'Dorongan Fisiologis sebagai Interupsi Eksistensial'? Sebuah tema yang menarik. Maestro Rekso pernah membuat karya tentang itu, 'Refleksi Urinatif dalam Kubangan Publik', tapi sayangnya terlalu kontroversial untuk dipamerkan di sini. Untuk kebutuhan praktis Anda, ada di balik 'Tembok Ratapan Teh Tarik'." Ia menunjuk ke dinding di belakang instalasi utama.
+
+Agus berterima kasih dan berjalan menuju arah yang ditunjuk. Saat ia melewati "Ode untuk Dehidrasi Emosional", ia merasa sedikit gugup. Gelembung-gelembung itu sekarang bergolak cukup hebat, mengeluarkan suara desisan kolektif yang samar. Ia mempercepat langkahnya, tangannya tanpa sadar merogoh saku lagi, jari-jarinya kembali menyentuh bungkusan permen mint "Nafas Naga Arktik". Dan saat itulah nasib, atau mungkin hanya hukum fisika dasar yang dikombinasikan dengan kecerobohan manusia, memutuskan untuk ikut campur dalam pameran seni ini.
+
+Sebuah gelembung besar dari Soda EEE meletup dengan kekuatan tak terduga, menyemprotkan sedikit cairan hijau neon ke tangan Agus. Terkejut, Agus tersentak. Tangannya yang merogoh saku bergerak liar, dan sebungkus permen mint "Nafas Naga Arktik" terlepas dari genggamannya. Dalam gerakan lambat yang hanya bisa diapresiasi oleh sutradara film komedi slapstick, permen mint terbungkus timah itu melayang di udara sejenak, memantulkan cahaya lampu sorot, sebelum jatuh dengan suara 'plop' yang nyaris tak terdengar ke dalam salah satu piala terbesar berisi Soda EEE di bagian bawah instalasi.
+
+Untuk sesaat, tidak terjadi apa-apa.
+
+## Letusan Euforia Ekstrem
+
+Rekso Panglimunan baru saja mencapai puncak penjelasannya kepada Profesor Gugulawangsa. "...dan jadi, Anda lihat, Profesor, penambahan sedikit ekstrak alga biru-hijau ke dalam formula EEE ini bukan hanya untuk warna! Ini adalah simbolisme alkimia dari transformasi kesadaran primordial menuju pencerahan pasca-industri!"
+
+Profesor Gugulawangsa mengangguk-angguk setuju, matanya berkaca-kaca (entah karena terharu oleh seni atau karena setelan tweednya benar-benar membatasi aliran darah ke otaknya). "Luar biasa! Sebuah terobosan! Ini akan mengubah paradigma..."
+
+Perkataannya terputus oleh suara mendesis yang tiba-tiba menjadi sangat keras.
+
+Piala tempat permen mint "Nafas Naga Arktik" mendarat mulai bergolak hebat. Cairan hijau neon di dalamnya berubah menjadi busa padat dalam hitungan detik. Busa itu tidak berhenti di bibir piala; ia terus mengembang ke atas, seperti jin yang dilepaskan dari botol soda. Reaksi berantai pun dimulai. Busa dari piala pertama meluap, menyentuh cairan di gelas-gelas dan tabung-tabung di dekatnya. Dan karena banyak dari wadah itu juga berisi Soda EEE, atau cairan lain yang kini terkontaminasi oleh cipratan EEE, mereka juga mulai berbusa dengan liar.
+
+Menthol pekat dari "Nafas Naga Arktik" rupanya bertindak sebagai katalis nukleasi yang sangat efisien untuk karbon dioksida super-jenuh dalam Soda EEE. Hasilnya adalah reaksi pelarian yang spektakuler dan penuh warna.
+
+Dalam waktu kurang dari satu menit, seluruh instalasi "Ode untuk Dehidrasi Emosional" berubah menjadi gunung berapi busa multi-warna. Busa hijau, biru, merah, kuning, oranye menyembur ke segala arah, memenuhi udara dengan aroma campuran buah-buahan sintetis, mint yang menusuk hidung, dan sedikit bau alga biru-hijau yang mencurigakan.
+
+"Apa ini?! Bagian dari pertunjukan?!" pekik Chyntia Glamuria ke ponselnya, wajahnya campuran antara panik dan kegembiraan karena potensi konten viral. "Guys, ini gila! Tsunami soda di galeri seni! Jangan lupa pake kode voucher GLAMOFIZZ20 buat diskon minuman!"
+
+Rekso Panglimunan berdiri membeku, mulutnya ternganga. Ini jelas tidak ada dalam konsep artistiknya. Jubah hitamnya mulai basah oleh semprotan busa berwarna pelangi.
+
+Profesor Gugulawangsa, setelah beberapa saat tertegun, tiba-tiba matanya berbinar. "Astaga! Happening! Performa kinetik spontan! Ini... ini adalah dekonstruksi medium itu sendiri! Rekso, kau jenius! Kau telah melampaui batas instalasi statis menjadi peristiwa partisipatoris katarsis yang tak terduga! Ini adalah puncak dari Hidro-Estetika Karbonasi!" Ia mulai bertepuk tangan dengan antusias, meskipun busa sudah mencapai lututnya.
+
+Kurator Adinda Seruni Nirmala hanya menghela napas panjang, mengeluarkan buku catatan kecil dan mulai menulis. "Item 7: Reaksi tak terduga antara Permen Mint Ekstrem dan Soda EEE. Potensi sebagai karya seni epemeral baru? Catat: perlu tambahan biaya pembersihan."
+
+Sementara itu, Agus Pranoto, penyebab tak sengaja dari kekacauan ini, akhirnya menemukan pintu bertuliskan "Fasilitas Sanitasi Internal" (rupanya istilah galeri seni untuk toilet). Ia berhasil masuk tepat sebelum gelombang pertama busa setinggi pinggang menerjang koridor. Dari dalam bilik toilet yang relatif aman, ia bisa mendengar suara teriakan teredam, desisan busa yang tak henti-hentinya, dan gelegar suara Profesor Gugulawangsa yang kini tampaknya sedang memberikan analisis mendalam tentang tekstur dan signifikansi semiotik busa soda yang menempel di dasi kupu-kupunya.
+
+Agus menghela napas lega. Setidaknya di sini tenang. Ia menyelesaikan urusannya, mencuci tangan di wastafel (yang airnya keluar dengan tekanan rendah dan berwarna agak kuning, mungkin bagian dari instalasi seni lain?), dan merenung. Mungkin lain kali ia akan membayar tagihan listrik lewat transfer bank saja. Dunia seni kontemporer, terutama yang melibatkan minuman non-alkohol berkarbonasi tinggi dan permen mint super, jelas terlalu rumit untuknya.
+
+Ketika ia akhirnya memberanikan diri untuk keluar beberapa puluh menit kemudian, galeri itu tampak seperti adegan setelah pesta busa raksasa yang dihadiri oleh unicorn yang terlalu banyak minum sirup. Busa mulai surut, meninggalkan lapisan lengket berwarna-warni di lantai, dinding, dan beberapa pengunjung yang masih shock. Rekso Panglimunan sedang diwawancarai oleh Chyntia, kini mengklaim bahwa ledakan busa itu adalah bagian dari rencana artistiknya untuk "mengguncang ekspektasi penonton". Profesor Gugulawangsa sedang mendiktekan ulasan antusiasnya ke ponsel, menyebut peristiwa itu sebagai "momen paling signifikan dalam sejarah seni berbasis minuman sejak penemuan teh celup".
+
+Agus Pranoto menyelinap keluar melalui pintu samping, kembali ke jalanan Jakarta yang panas dan berdebu. Ia memeriksa alamat di kertas leceknya sekali lagi. Kantor Pelayanan Pajak Pratama Cabang Kebon Jeruk III Sub-Unit Pelaporan SPT Tahunan Divisi Formulir Kurang Satu Materai ternyata ada di gedung sebelah, sebuah bangunan beton abu-abu yang membosankan tanpa tanda-tanda busa soda atau ambisi artistik. Agus tersenyum kecil. Terkadang, kebosanan birokrasi terasa sangat menenangkan. Ia merogoh sakunya lagi, hanya untuk memastikan. Tidak ada lagi permen mint. Mungkin sebaiknya begitu.
+
+---
+
+**Illustration:** "An art gallery interior in chaos, filled waist-high with multi-colored soda foam (neon green, bright blue, pink, orange). In the center, a lanky artist in a wet black robe (Rekso Panglimunan) looks shocked but is being interviewed by a beaming influencer (Chyntia Glamuria) holding a smartphone. A large, tweed-clad art critic (Professor Gugulawangsa) stands nearby, gesturing enthusiastically at the foam, looking ecstatic. In the foreground, a bewildered ordinary man in a slightly damp office shirt (Agus Pranoto) is sneaking out the door, looking back at the mess with relief. The remnants of a large, complex installation made of glass containers are visible amidst the foam. The style should be vibrant, chaotic, and humorously absurd."

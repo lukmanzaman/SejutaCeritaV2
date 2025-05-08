@@ -1,0 +1,99 @@
+# Dekrit Darurat Tentang Makhluk Menggeliat
+
+## Pengumuman yang Kurang Penting Namun Mendesak
+
+Di sebuah kota yang lebih dikenal karena koleksi tutup botol limun antiknya daripada insiden internasional, sebuah pengumuman mendadak menggetarkan frekuensi radio sarapan pagi dan menginterupsi siaran ulang sinetron tentang cinta segitiga antara dokter hewan, arsitek lanskap, dan seekor kapibara yang bijaksana. Pengumuman itu datang dari entitas pemerintah yang namanya saja sudah cukup untuk membuat orang mengernyitkan dahi dan memeriksa kalender untuk memastikan ini bukan Hari Lelucon April yang datang terlalu cepat: Kementerian Urusan Perkara Remeh-temeh dan Ancaman Tak Terduga, atau yang lebih sering disingkat dengan helaan napas panjang, KUPRATATU.
+
+Juru bicara yang ditunjuk untuk menyampaikan kabar buruk ini adalah seorang pria bernama Dirdjo Sungsang. Pak Dirdjo memiliki kumis yang tampaknya memiliki kehidupan sendiri, sering berkedut tak sinkron dengan ekspresi wajahnya yang berusaha keras tampak berwibawa. Ia berdiri di podium yang sedikit miring, di depan mikrofon yang sesekali mengeluarkan bunyi statis mirip keluhan hamster yang terinjak.
+
+“Warga kota yang terhormat, namun mungkin segera kurang terhormat jika tidak waspada,” Pak Dirdjo memulai, suaranya sedikit serak, seolah ia baru saja menelan satu set peraturan birokrasi lengkap dengan jilidnya. “Dengan berat hati, namun dengan keteguhan setara beton cor yang baru mengering, kami dari KUPRATATU memberitahukan adanya… Ancaman Tingkat Subteranian.”
+
+Hening sejenak. Di studio radio, penyiar sarapan pagi bertukar pandang bingung. Di rumah-rumah, orang-orang berhenti mengoleskan selai kacang ke roti mereka. Ancaman Tingkat Subteranian? Apakah ini kode untuk diskon besar-besaran di toko perkakas bawah tanah?
+
+Pak Dirdjo berdeham, kumisnya melakukan gerakan gelombang kecil. “Ancaman ini,” lanjutnya, menurunkan nada suaranya seolah berbagi rahasia negara yang sangat memalukan, “berasal dari… Lumbricus terrestris.”
+
+Lagi-lagi hening, kali ini lebih panjang dan diwarnai suara sendok jatuh di beberapa dapur. Lumbricus terrestris. Nama Latin yang gagah untuk… cacing tanah biasa.
+
+“Ya, saudara-saudara!” seru Pak Dirdjo, kini lebih bersemangat, mungkin karena berhasil mengucapkan nama Latin itu tanpa tersedak. “Makhluk yang selama ini kita anggap remeh, teman para pemancing, pengurai kompos yang rendah hati! Ternyata, mereka adalah… bahaya laten! Sebuah bom waktu berbentuk tabung lendir yang siap meledak di bawah kaki kita!”
+
+Pengumuman itu berlanjut selama dua puluh menit yang terasa seperti tiga abad, merinci 'bahaya-bahaya' cacing tanah dengan hiperbola yang akan membuat penulis novel fiksi ilmiah paling liar pun tersipu malu. Cacing tanah dituduh bertanggung jawab atas retaknya trotoar (yang sebenarnya disebabkan oleh akar pohon beringin tua yang kesepian), penyumbatan pipa saluran pembuangan (yang lebih mungkin karena akumulasi tisu basah dan harapan palsu), dan bahkan penurunan nilai properti di area dengan populasi cacing tinggi (yang anehnya bertepatan dengan area di sebelah pabrik pengolahan limbah).
+
+Secara khusus, Pak Dirdjo menyoroti satu varian yang dianggap paling berbahaya: Lumbricus Terrifiantus Var. Fluorescentia. “Spesies ini,” jelasnya dengan nada genting, “tidak hanya lebih besar dan lebih… menggeliat… tapi juga dilaporkan mampu mengeluarkan pendaran hijau redup di malam hari dan menghasilkan bunyi ‘klik’ ritmis yang halus. Implikasinya… mengerikan!” Ia tidak merinci apa implikasi mengerikan itu, mungkin karena ia sendiri tidak tahu, atau karena rinciannya tertulis di halaman memo yang hilang terselip di antara formulir klaim perjalanan dinas.
+
+Kota itu, yang biasanya hanya heboh jika ada diskon besar untuk panci presto, kini dilanda kepanikan ringan beraroma tanah basah. Para ibu rumah tangga mulai memeriksa pot bunga mereka dengan curiga. Para pemancing menyimpan alat pancing mereka dengan perasaan bersalah. Dan KUPRATATU, untuk pertama kalinya sejak didirikan (konon untuk menangani krisis hipotetis invasi bajing terbang bersenjata sumpit), merasa relevan.
+
+## Kehidupan di Bawah Bayang-Bayang Geliat
+
+Di sudut kota yang tenang, di sebuah rumah mungil yang dikelilingi taman bonsai gagal, hiduplah Pak Gondo Pangaribowo. Pak Gondo adalah seorang pensiunan pegawai arsip yang menemukan ketenangan dalam kegiatan merajut penutup teko. Koleksinya meliputi bentuk-bentuk klasik seperti 'Jamur Merana' dan 'Kucing Terkejut', hingga karya eksperimental seperti 'Simulasi Big Bang dalam Benang Wol'. Hidupnya tenang, teratur, dan bebas dari ancaman subteranian, setidaknya sampai pengumuman Pak Dirdjo.
+
+Di bagian kota lain, di sebuah apartemen studio yang kebersihannya mendekati level laboratorium steril, Laras Sekar Melati sedang merencanakan rute perjalanannya ke kantor. Laras adalah seorang auditor junior yang memiliki fobia irasional terhadap noda di sepatu. Setiap pagi, ia menghabiskan sepuluh menit untuk memilih rute yang paling minim potensi genangan air, lumpur, atau insiden tak terduga yang melibatkan saus tomat tumpah. Pengumuman KUPRATATU membuatnya gelisah. Cacing tanah? Itu berarti… tanah. Tanah berarti… lumpur. Lumpur berarti… potensi noda permanen di sepatu kulit imitasi kesayangannya.
+
+Kepanikan cacing segera melahirkan serangkaian peraturan baru yang lebih absurd dari plot sinetron kapibara. Warga diwajibkan melaporkan penampakan cacing dengan panjang lebih dari sepuluh sentimeter ke Hotline Cacing KUPRATATU (yang selalu sibuk atau dijawab oleh mesin penjawab otomatis yang menyarankan untuk mencoba menghubungi Departemen Perikanan Air Tawar). Memancing dengan umpan cacing kini memerlukan Lisensi Khusus Penggunaan Invertebrata Subteranian (LK PIS), yang proses pengajuannya melibatkan formulir setebal kamus, tes psikologi singkat tentang perasaan Anda terhadap makhluk tanpa tulang belakang, dan biaya administrasi yang cukup untuk membeli umpan cacing sintetis seumur hidup.
+
+Yang paling merepotkan adalah kewajiban memiliki "Pendeteksi Getaran Cacing Berlisensi" (PGCB) model terbaru di setiap rumah. Alat ini, yang secara mencurigakan mirip pemanggang roti model tahun 1970-an yang dicat ulang warna coklat lumpur, konon bisa mendeteksi 'aktivitas cacing mencurigakan' dalam radius lima meter. Tak seorang pun tahu apa itu 'aktivitas cacing mencurigakan', tapi semua orang wajib memilikinya. Harganya pun tidak murah, setara dengan biaya sewa apartemen Laras selama dua bulan.
+
+Pak Gondo, dengan enggan, membeli PGCB tersebut. Ia meletakkannya di meja ruang tamu, di antara tumpukan benang wol dan sebuah penutup teko berbentuk gurita yang sedang dikerjakannya. Alat itu hanya diam saja, sesekali mengeluarkan bunyi 'ping' lembut yang membuatnya kaget. Ia lebih mempercayai PGCB model lama warisan almarhum kakeknya, sebuah kotak kayu reyot dengan antena kawat yang lebih mirip radio rusak daripada alat ilmiah. Alat tua itu tersimpan di gudang, dilupakan.
+
+Laras, di sisi lain, menolak membeli PGCB. Ia berargumen bahwa apartemennya di lantai 15 terlalu tinggi untuk diinvasi cacing tanah. Argumennya ditolak mentah-mentah oleh petugas KUPRATATU yang datang memeriksanya, yang menjelaskan dengan sabar bahwa Lumbricus Terrifiantus diketahui memiliki 'kemampuan memanjat vertikal yang belum terkonfirmasi namun sangat mungkin'. Laras akhirnya menyerah dan membeli alat itu, meletakkannya dengan jijik di sudut terjauh apartemennya, ditutupi kain lap.
+
+## Pasukan Elit Penggali Tanah
+
+Untuk 'menangani' krisis cacing ini secara 'proaktif dan komprehensif' (dua kata sifat favorit birokrasi saat tidak tahu harus berbuat apa), KUPRATATU membentuk Satuan Tugas Anti-Cacing, atau SATGAS CACING. Unit elit ini terdiri dari mantan petugas parkir, pensiunan pustakawan yang bosan, dan beberapa relawan yang mengira ini adalah program kebugaran luar ruangan gratis.
+
+Seragam mereka adalah sebuah mahakarya desain yang membingungkan. Jumpsuit berwarna coklat tanah yang tidak praktis, dilengkapi dengan bantalan lutut dan siku yang berlebihan, serta helm berbentuk ujung posterior cacing tanah yang tumpul. Perlengkapan mereka tak kalah aneh: sekop lipat mini yang mudah patah, semprotan berlabel 'Anti-Lendir Super Efektif' (yang baunya seperti campuran lemon dan kaus kaki basah), dan 'Sonar Tanah Akustik Portabel' yang mengeluarkan bunyi mirip bebek terjepit saat diaktifkan.
+
+Operasi pertama SATGAS CACING adalah 'penyisiran komprehensif' di Taman Kota Merdeka, lokasi yang dilaporkan memiliki 'konsentrasi getaran cacing mencurigakan' tertinggi menurut PGCB pusat KUPRATATU (yang belakangan diketahui hanya mendeteksi getaran mesin pemotong rumput). Tim SATGAS CACING, dipimpin oleh Komandan Lapangan Bambang Gemetar (seorang mantan guru les piano yang takut gelap), bergerak dengan kikuk di antara petak bunga mawar dan ayunan anak-anak.
+
+Sonar bebek mereka berbunyi nyaring. Sekop mini mereka menggali lubang-lubang kecil yang lebih mirip bekas cakaran kucing daripada operasi penggalian serius. Semprotan anti-lendir disemprotkan ke segala arah, membuat beberapa patung pahlawan tampak berkilau aneh dan menyebabkan seekor anjing pudel bersin tanpa henti.
+
+Hasil operasi perdana? Tiga sekop patah, dua anggota terkilir pergelangan kakinya karena tersandung akar, satu insiden penyemprotan anti-lendir tidak sengaja ke wajah Komandan Bambang, dan penangkapan satu 'tersangka utama'. Tersangka itu, setelah dianalisis di laboratorium darurat SATGAS CACING (sebuah tenda kemping bocor), ternyata adalah seutas karet gelang merah.
+
+Pak Gondo menyaksikan kekacauan itu dari jendela rumahnya yang menghadap taman. Ia menghela napas, lalu kembali merajut. Ia memutuskan membuat penutup teko baru, terinspirasi dari helm SATGAS CACING. Sementara itu, Laras, yang kebetulan melewati taman dalam perjalanan pulang kerja, harus melompat-lompat menghindari lubang galian dan genangan semprotan anti-lendir, mengotori sedikit ujung sepatu favoritnya. Ia menggeram tertahan.
+
+## Bisikan dari Bawah Tanah dan Memo yang Bocor
+
+Narasi resmi dari KUPRATATU, yang terus-menerus disiarkan melalui berbagai kanal media (termasuk layar informasi di halte bus yang biasanya menampilkan jadwal kedatangan yang optimis), adalah bahwa SATGAS CACING bekerja tanpa lelah dan berhasil 'menekan aktivitas subteranian ilegal'. Pak Dirdjo Sungsang sering muncul di televisi, kumisnya berkedut penuh keyakinan, melaporkan 'kemajuan signifikan' dan 'penemuan-penemuan penting' yang tidak pernah dirinci.
+
+Namun, bagi mereka yang jeli, atau yang kebetulan bekerja sebagai petugas kebersihan di gedung KUPRATATU, cerita yang sebenarnya mulai tercium, beraroma tanah lembap dan sedikit konspirasi. Memo-memo internal yang 'tidak sengaja' tercecer di dekat tempat sampah atau 'tertinggal' di mesin fotokopi mulai beredar di kalangan tertentu.
+
+Salah satu memo, yang tampaknya ditulis oleh Pak Dirdjo sendiri kepada atasannya (yang hanya disebut sebagai 'Figur Puncak Yang Terhormat Namun Jarang Terlihat'), berisi kalimat-kalimat aneh. "Operasi penangkapan L. Terrifiantus berjalan sesuai rencana… sekunder," tulis memo itu. "Fokus utama pada optimalisasi transmisi frekuensi rendah berjalan lancar. Sponsor utama, PT Deterjen Bersih Mengkilap Tanpa Noda Cacing, melaporkan peningkatan penjualan sebesar 15% di area dengan populasi Fluorescentia tinggi. Bunyi 'klik' dan pendaran tampaknya bekerja efektif sebagai… ehm… 'penanda biologis alami' untuk target demografi."
+
+Memo lain, dari divisi riset KUPRATATU (yang terdiri dari satu orang bernama Dr. Sigit Purnomo yang gelar doktornya diperoleh dari kursus online tentang 'Misteri Segitiga Bermuda'), membahas 'efek psiko-akustik getaran cacing'. "Subjek uji coba menunjukkan peningkatan keinginan irasional untuk membeli produk pembersih setelah terpapar getaran L. Terrifiantus selama 30 menit," catat Dr. Sigit. "Efek samping ringan termasuk keinginan mendadak untuk menyusun kerikil berdasarkan warna dan sedikit pusing jika berdiri terlalu cepat. Dapat diabaikan."
+
+Sementara itu, Pak Gondo, karena bosan dengan bunyi 'ping' PGCB barunya yang monoton, memutuskan untuk mencoba menghidupkan kembali PGCB tua warisan kakeknya. Setelah sedikit mengotak-atik kabel dan mengganti baterai dengan kentang (sesuai petunjuk manual asli yang ditulis tangan), alat reyot itu hidup kembali. Namun, alih-alih mendeteksi getaran, alat itu malah mengeluarkan serangkaian bunyi 'klik' ritmis yang aneh, mirip dengan yang dideskripsikan Pak Dirdjo tentang L. Terrifiantus. Iseng, Pak Gondo mencoba menyetel frekuensinya. Tiba-tiba, suara Pak Dirdjo terdengar dari speaker kecil alat itu, bukan dari siaran radio, tapi seperti suara langsung. "...pastikan semua PGCB model baru hanya mendeteksi getaran generik, jangan sampai menangkap frekuensi transmisi 'klik'. Kita tidak ingin publik tahu cacing-cacing ini sebenarnya sedang… berjualan." Pak Gondo tertegun. Alat kakeknya bukan pendeteksi getaran, tapi penerima frekuensi aneh itu!
+
+Di tempat lain, Laras sedang frustrasi membersihkan noda lumpur SATGAS CACING dari sepatunya ketika ia menemukan selembar kertas terselip di sol dalamnya. Itu bukan kertas biasa, tapi cetakan biru denah sistem irigasi bawah tanah taman kota. Yang aneh, di beberapa titik di denah itu, terdapat simbol-simbol kecil berbentuk cacing berpendar dengan panah menunjuk ke logo PT Deterjen Bersih Mengkilap Tanpa Noda Cacing. Di bagian bawah, ada catatan kecil: "Optimalisasi Jaringan Pemasaran Subteranian - Proyek Lumbricus Ad-Click". Laras menatap denah itu, lalu ke sepatunya yang ternoda, lalu kembali ke denah. Sesuatu yang sangat, sangat aneh sedang terjadi.
+
+## Konspirasi Menggeliat Terungkap
+
+Pak Gondo, berbekal alat kakeknya yang kini berfungsi sebagai 'Penerjemah Klik Cacing', mulai mendengarkan 'percakapan' bawah tanah. Ternyata bunyi 'klik' ritmis itu adalah semacam kode Morse versi cacing, yang jika diterjemahkan oleh alat antik tersebut, menghasilkan slogan-slogan iklan yang repetitif dan membosankan. "Beli Deterjen Bersih Mengkilap! Kilau Maksimal, Usaha Minimal! Klik! Klik! Beli Sekarang!"
+
+Ia juga menyadari sesuatu yang lain. Setiap kali ia berada di dekat rajutan penutup teko terbarunya yang berbentuk helm SATGAS CACING, suara iklan dari alat kakeknya melemah. Entah bagaimana, kombinasi benang wol tertentu dan bentuk helm yang aneh itu secara tidak sengaja menciptakan perisai frekuensi rendah. Pak Gondo, tanpa sadar, telah menciptakan 'Topi Aluminium Foil' versi rajutan untuk tekonya, dan secara tidak langsung, untuk otaknya sendiri. Ini menjelaskan mengapa ia tidak pernah merasakan dorongan aneh untuk membeli deterjen dalam jumlah besar.
+
+Laras, sementara itu, melakukan investigasi kecil-kecilan. Menggunakan denah yang ditemukannya dan keahlian auditnya, ia mulai mencocokkan laporan keuangan PT Deterjen Bersih Mengkilap dengan lokasi 'hotspot cacing' yang dipublikasikan KUPRATATU. Polanya jelas: di mana ada banyak laporan L. Terrifiantus Fluorescentia, di situ penjualan deterjen meroket. Ia juga menemukan bahwa KUPRATATU menerima 'dana hibah riset cacing' dalam jumlah besar dari perusahaan induk PT Deterjen.
+
+Keduanya, Pak Gondo dengan alat penerjemah kliknya dan Laras dengan bukti auditnya, secara terpisah sampai pada kesimpulan yang sama: Peringatan bahaya cacing tanah adalah sebuah kebohongan besar. Lumbricus Terrifiantus Var. Fluorescentia tidak berbahaya; mereka adalah bagian dari skema pemasaran bawah tanah yang paling absurd dalam sejarah periklanan. Pendaran hijau dan bunyi 'klik' itu adalah fitur, bukan bug. KUPRATATU, bukannya melindungi warga, malah bertindak sebagai 'agen manajemen' cacing untuk kepentingan korporasi. PGCB model baru sengaja dirancang untuk tidak mendeteksi frekuensi iklan, hanya getaran biasa untuk menjaga ilusi ancaman. SATGAS CACING hanyalah pengalih perhatian yang mahal dan kikuk.
+
+Pak Gondo mencoba melaporkan temuannya ke Hotline Cacing KUPRATATU, tapi hanya disambut mesin penjawab. Laras mencoba mengirim email anonim ke beberapa media, tapi emailnya mungkin terkubur di bawah spam tentang pembesaran bagian tubuh tertentu atau warisan dari pangeran Nigeria.
+
+## Siklus yang Tak Berujung (dan Sedikit Berlendir)
+
+Klimaks dari 'krisis' ini datang bukan dalam bentuk pengungkapan besar-besaran atau revolusi warga. Melainkan dalam bentuk pengumuman lain dari Pak Dirdjo Sungsang. Suatu pagi, dengan kumis yang tampak sedikit lebih terkulai dari biasanya, ia mengumumkan bahwa berkat kerja keras SATGAS CACING dan 'teknologi penahanan subteranian' KUPRATATU yang canggih (yaitu, tidak melakukan apa-apa selain membuat keributan), ancaman cacing tanah telah berhasil 'dinetralisir ke tingkat yang dapat diterima secara birokratis'.
+
+Peraturan tentang Lisensi Umpan Cacing dicabut diam-diam. Kewajiban memiliki PGCB dilonggarkan, meskipun alat itu tetap menjadi 'aksesori rumah tangga yang direkomendasikan untuk ketenangan pikiran'. SATGAS CACING dibubarkan, para anggotanya kembali ke pekerjaan mereka sebelumnya, meninggalkan taman kota dengan beberapa lubang tambahan dan aroma samar lemon dan kaus kaki basah.
+
+Apakah konspirasi itu terungkap? Tidak juga. Beberapa blog anonim dan utas forum online membahas 'Teori Cacing Iklan', tapi sebagian besar warga terlalu lega karena tidak perlu lagi khawatir tentang makhluk menggeliat di bawah kaki mereka untuk peduli. PT Deterjen Bersih Mengkilap Tanpa Noda Cacing melaporkan laba kuartalan yang memecahkan rekor, mengaitkannya dengan 'kampanye pemasaran inovatif' mereka. Pak Dirdjo Sungsang menerima penghargaan internal KUPRATATU untuk 'Manajemen Krisis Luar Biasa'.
+
+Pak Gondo kembali ke hobinya merajut penutup teko. Karya terbarunya adalah replika mini PGCB model lama kakeknya, lengkap dengan antena kawat dari benang perak. Ia kadang-kadang masih menyalakan alat aslinya, mendengarkan bisikan iklan bawah tanah yang kini terdengar lebih sayup, lebih tersembunyi.
+
+Laras berhasil membersihkan noda di sepatunya, meskipun meninggalkan bekas samar yang hanya terlihat olehnya. Ia kini lebih waspada terhadap genangan air dan denah sistem irigasi yang mungkin tercecer. Terkadang, saat berjalan pulang kerja melewati lorong supermarket, ia tanpa sadar meraih sebungkus Deterjen Bersih Mengkilap, sebelum menggelengkan kepala dan meletakkannya kembali.
+
+Kehidupan di kota kembali normal, atau senormal mungkin di tempat yang memiliki kementerian bernama KUPRATATU. Sampai suatu hari, Pak Dirdjo Sungsang muncul lagi di televisi, kali ini dengan ekspresi yang lebih genting dan kumis yang bergetar hebat.
+
+“Warga kota yang terhormat,” ia memulai, “dengan rasa urgensi yang setara dengan diskon akhir musim, kami dari KUPRATATU memberitahukan adanya… Ancaman Tingkat Arboreal…” Ia berhenti sejenak, menarik napas dalam-dalam. “Ancaman ini berasal dari… Oecophylla smaragdina.”
+
+Hening. Lalu suara kolektif orang-orang membuka mesin pencari di ponsel mereka. Oecophylla smaragdina. Semut rangrang. Siklus absurditas tampaknya siap dimulai kembali. Di suatu tempat di bawah tanah, seekor Lumbricus Terrifiantus Var. Fluorescentia berpendar samar dan mengeluarkan bunyi 'klik' pelan, nyaris tak terdengar. Mungkin sedang mengiklankan obat semut.
+
+---
+
+**Illustration:** "An absurdly incompetent task force (SATGAS CACING) in ill-fitting brown earthworm-shaped helmets and oversized knee pads, awkwardly trying to corner a single, faintly glowing earthworm (Lumbricus Terrifiantus Var. Fluorescentia) in a slightly damaged city park using tiny broken shovels and a duck-sounding sonar device. In the background, an old man (Pak Gondo) watches from a window while knitting a tea cozy shaped like one of the task force helmets. Nearby, a young woman (Laras) frantically tries to clean mud off her shoe with a tissue. The overall style should be whimsical, chaotic, and slightly satirical, reminiscent of bureaucratic absurdity. Cartoonish, detailed, humorous."

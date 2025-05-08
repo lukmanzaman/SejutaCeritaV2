@@ -1,0 +1,85 @@
+# Kisah Aspal Berperasaan dan Kiamat Lokal yang Urung Terjadi
+
+Sawang Sinawang, kota kecil tempat saya menghabiskan sebagian besar usia produktif saya untuk, yah, tidak terlalu produktif, adalah tempat yang biasanya tenang. Tenang dalam artian tidak ada invasi alien skala besar setiap Selasa ketiga, atau wabah spontan penyakit menari polka. Namun, ketenangan kami adalah jenis ketenangan yang tipis, seperti lapisan debu di atas furnitur tua yang siap beterbangan begitu ada yang bersin terlalu keras. Dan bersin keras itu datang dalam bentuk proyek perbaikan jalan yang paling tidak perlu dan paling merepotkan dalam sejarah peradaban Sawang Sinawang, mungkin juga dalam sejarah peradaban secara umum, meskipun saya tidak punya data pembanding yang valid soal jalanan di Atlantis atau El Dorado.
+
+Jalan yang dimaksud adalah Jalan Melonjak Bahagia. Nama yang ironis, mengingat jalan itu lebih sering membuat orang mengumpat pelan daripada melonjak karena bahagia. Kondisinya memang tidak ideal – beberapa lubang di sana-sini yang cukup besar untuk menelan seekor kucing berukuran sedang (seekor kucing bernama Comberan pernah membuktikannya, meskipun ia berhasil keluar lagi dengan sedikit trauma dan bau selokan permanen) – tapi tidak ada yang benar-benar menganggapnya sebagai ancaman peradaban. Namun, Walikota Purbawisesa Jati, seorang pria yang gaya rambutnya tampak menentang gravitasi dan logika secara bersamaan, punya ide lain. Beliau, dalam sebuah pidato yang penuh metafora olahraga yang membingungkan dan jargon pembangunan yang baru diciptakannya sendiri, mengumumkan "Era Baru Konektivitas Kinetik Berkelanjutan" untuk Sawang Sinawang, yang intinya adalah: kita akan memperbaiki Jalan Melonjak Bahagia.
+
+Tapi ini bukan perbaikan jalan biasa. Oh, tentu tidak. Itu terlalu sederhana untuk visi Walikota Purbawisesa Jati yang agung (dan mungkin sedikit kabur). Proyek ini akan menggunakan teknologi terbaru, terhebat, termutakhir, yang didanai oleh hibah misterius dari sebuah entitas bernama "Yayasan Pelestarian Seni Menggulung Karpet Antarplanet". Jangan tanya saya apa hubungan menggulung karpet antarplanet dengan aspal jalan raya di kota kecil yang bahkan tidak punya bandara. Logika adalah komoditas langka di kantor walikota.
+
+Kontraktor yang ditunjuk pun tidak kalah anehnya: "Konstruksi Kilat Jaya Abadi Selamanya Plus", sebuah nama yang terdengar seperti gabungan antara perusahaan konstruksi, sekte kiamat, dan layanan langganan majalah. Pemimpinnya, sosok bayangan bernama Tuan Grimbald Sengkarut, adalah legenda urban tersendiri. Konon ia hanya muncul di malam hari, selalu memakai topi fedora yang kebesaran hingga menutupi separuh wajahnya, dan berkomunikasi secara eksklusif melalui memo tulisan tangan dengan tinta ungu di atas kertas berwarna salmon, yang isinya seringkali ambigu dan dihiasi coretan-coretan spiral yang membingungkan. Tak seorang pun di Sawang Sinawang yang pernah benar-benar melihat wajah Tuan Grimbald.
+
+Saya sendiri, Kliwon Sudarmo, hanyalah pengamat biasa dalam drama ini. Pekerjaan saya sehari-hari melibatkan pengarsipan dokumen-dokumen yang sangat tidak penting di kantor kecamatan (seperti formulir keluhan tentang kebisingan jangkrik tahun 1987), dan hobi saya adalah mengoleksi tutup botol soda edisi terbatas. Sebuah hobi yang dianggap eksentrik oleh tetangga, tapi memberikan saya semacam ketertiban di tengah kekacauan dunia. Koleksi kebanggaan saya adalah tutup botol "Gleguk Euforia" rasa Leci Madagaskar edisi Olimpiade Musim Dingin '94, yang katanya punya efek menenangkan aneh jika digosok-gosok di antara jari. Tentu saja saya tidak percaya takhayul semacam itu. Tapi, yah, kadang-kadang saya menggosoknya juga. Untuk... memastikan keasliannya.
+
+## Permulaan yang Ganjil dan Memo Berwarna Salmon
+
+Proyek dimulai. Dan segera saja, keanehan mulai merayap masuk ke kehidupan kami seperti lumut di dinding kamar mandi yang lembap. Kru Konstruksi Kilat Jaya Abadi Selamanya Plus bekerja dengan jadwal yang tampaknya ditentukan oleh fase bulan atau harga saham lobak di pasar internasional. Kadang mereka muncul jam tiga pagi dengan mesin-mesin yang mengeluarkan suara mirip kombinasi antara penyedot debu tersedak dan seekor angsa yang sangat marah. Kadang mereka menghilang selama tiga hari tanpa jejak, meninggalkan lubang menganga di tengah jalan yang dengan cepat menjadi kolam renang darurat bagi anak-anak setempat (dan beberapa bebek liar yang tampaknya tersesat).
+
+Memo-memo dari Tuan Grimbald mulai bermunculan, ditempel di tiang listrik atau diselipkan di bawah pintu rumah warga secara acak. Isinya semakin membingungkan. Satu memo berbunyi: "Progres terkendala oleh resonansi harmonik spatula. Harap maklum." Memo lain menyatakan: "Pengiriman agregat kuantum tertunda. Mohon sediakan teh melati hangat untuk para pekerja (opsional, tapi sangat disarankan)."
+
+Gangguan terbesar pertama adalah penutupan total Jalan Melonjak Bahagia. Ini memaksa semua lalu lintas dialihkan melalui Jalan Tikus Berliku, sebuah gang sempit yang sebelumnya hanya digunakan oleh pedagang sayur keliling dan kucing-kucing yang ingin menghindari anjing galak Pak RT. Hasilnya adalah kemacetan total yang epik. Mobil, motor, gerobak, sepeda, bahkan seorang pria dengan kostum badut di atas sepeda roda satu, semua terjebak dalam simpul gordian transportasi yang tampaknya mustahil diurai. Ibu Parmi, penjual pecel legendaris yang lapaknya berada tepat di ujung Jalan Melonjak Bahagia, adalah korban pertama. Omzetnya anjlok. Pelanggannya tidak bisa mencapai lapaknya kecuali mereka bersedia melakukan parkour melintasi atap rumah atau berenang menyeberangi parit.
+
+"Ini bencana, Kliwon!" keluhnya suatu sore, sambil dengan sedih mengaduk bumbu kacang yang tidak ada pembelinya. "Walikota bilang ini demi 'mobilitas dinamis', tapi yang saya lihat cuma kemandekan statis dan dompet saya yang makin tipis!"
+
+Saya hanya bisa mengangguk simpatik sambil mengamati tutup botol soda "Gleguk Euforia" di saku saya. Entah kenapa, permukaannya terasa sedikit hangat. Mungkin hanya imajinasi saya.
+
+Di tengah kekacauan itu, ada satu orang yang tampak tenang: Pak Tejo, pensiunan penjaga mercusuar. Fakta bahwa Sawang Sinawang berjarak ratusan kilometer dari laut terdekat dan tidak pernah memiliki mercusuar tampaknya tidak relevan baginya. Setiap sore, ia akan duduk di balkon lantai dua rumahnya, memegang teropong kuningan tua yang mengkilap, dan menatap cakrawala (yang sebagian besar terdiri dari atap rumah tetangga dan menara masjid).
+
+"Angin berubah arah, Kliwon," katanya suatu hari ketika saya kebetulan lewat. Matanya menyipit ke arah lokasi proyek, meskipun terhalang oleh beberapa bangunan. "Ada sesuatu di udara. Sesuatu yang... berwarna."
+
+Saya menganggapnya sebagai omongan puitis orang tua, tapi saya seharusnya lebih memperhatikannya.
+
+## Aspal Emosional dan Perang Saudara Skala Kecil
+
+Setelah berminggu-minggu penggalian misterius, pemasangan pipa-pipa aneh yang berdengung lirih, dan taburan serbuk berkilauan yang tidak diketahui asalnya, tahap akhir dimulai: pengaspalan. Tapi ini bukan aspal hitam biasa yang membosankan. Oh, bukan. Ini adalah "Aspal Bio-Luminescent Emosional" – sebuah mahakarya teknologi (atau kesalahan besar, tergantung sudut pandang) yang konon bisa bereaksi terhadap mood kolektif warga kota.
+
+Awalnya, tidak ada yang percaya. Kami pikir itu hanya bagian dari jargon promosi Walikota Purbawisesa Jati. Sampai suatu pagi, Jalan Melonjak Bahagia dibuka kembali. Dan jalan itu... berwarna krem lembut. Netral. Membosankan.
+
+"Lihat? Biasa saja," kata seseorang dengan lega.
+
+Tapi kemudian, jam pulang kantor tiba. Kemacetan mulai terbentuk lagi (karena jalan baru itu entah kenapa lebih sempit dari sebelumnya). Pengemudi mulai frustrasi. Klakson mulai bersahutan. Dan perlahan tapi pasti, aspal mulai berubah warna. Dari krem menjadi kuning pucat, lalu oranye terang, dan akhirnya merah menyala seperti bara api. Jalanan itu tidak hanya berubah warna, tapi juga terasa hangat. Beberapa ban mobil bahkan mulai mengeluarkan asap tipis.
+
+Kepanikan melanda. Orang-orang meninggalkan mobil mereka. Teriakan terdengar. Walikota Purbawisesa Jati muncul (entah dari mana) dengan megafon, mencoba menenangkan massa dengan mengatakan, "Ini adalah manifestasi sinergis dari dinamika urban kita! Mari kita apresiasi umpan balik visual ini!" yang tentu saja tidak membantu sama sekali.
+
+Hari berikutnya, sebuah truk es krim terbalik di tikungan, menyebabkan kesedihan kolektif bagi anak-anak (dan beberapa orang dewasa) yang menantikannya. Aspal berubah menjadi biru kelabu muram dan mulai mengeluarkan suara dengungan rendah yang menyayat hati, mirip suara paus yang sedang patah hati.
+
+Situasi menjadi benar-benar tak terkendali ketika gosip terbaru tentang perselingkuhan kepala sekolah dengan guru olahraga menyebar seperti api. Jalanan berubah menjadi kuning cerah menyilaukan dan permukaannya menjadi sangat licin, menyebabkan serangkaian kecelakaan kecil yang melibatkan sepeda tergelincir, pejalan kaki terpeleset, dan seekor anjing pudel yang melakukan putaran 360 derajat tak terduga.
+
+Sawang Sinawang terbelah. Di satu sisi, ada faksi "Pro-Aspal Tenang", yang sebagian besar terdiri dari pengendara, pebisnis seperti Ibu Parmi, dan orang-orang yang hanya ingin jalanan berfungsi normal. Mereka menuntut agar aspal aneh itu dibongkar. Di sisi lain, muncul faksi "Anti-Aspal Sensitif" (mereka lebih suka menyebut diri "Pendukung Ekspresi Jalanan"), yang terdiri dari para seniman lokal (yang tiba-tiba mendapat inspirasi tak terbatas), sekelompok remaja yang percaya aspal itu adalah bentuk kecerdasan buatan yang mencoba berkomunikasi, dan beberapa warga yang hanya menikmati kekacauan itu.
+
+Perang dingin dimulai. Grafiti pro dan kontra muncul di tembok-tembok. Debat sengit terjadi di warung kopi. Ibu Parmi, dalam aksi protes solo, mencoba memasak pecel langsung di atas aspal merah yang panas (hasilnya tidak memuaskan, tapi pesannya jelas). Sekelompok remaja mencoba "menenangkan" jalanan dengan memainkan musik relaksasi dari sound system besar, yang justru membuat aspal berubah menjadi warna ungu tua yang berdenyut-denyut misterius.
+
+Walikota Purbawisesa Jati, bukannya menyelesaikan masalah, malah membentuk "Komite Khusus Studi Korelasi Emosi-Warna Aspal Perkotaan" (KKSKKEWAP), yang menghabiskan waktu berhari-hari memperdebatkan apakah warna magenta lebih mewakili rasa jengkel atau antusiasme tertahan. Memo dari Tuan Grimbald semakin langka dan semakin tidak bisa dipahami. Satu memo terakhir hanya berisi gambar seekor badger yang sedang minum teh. Ini dianggap sebagai pertanda buruk oleh banyak orang.
+
+## Rapat Darurat, Tutup Botol Ajaib, dan Kebenaran yang Lebih Aneh
+
+Situasi mencapai puncaknya pada suatu Kamis malam yang gerah. Walikota Purbawisesa Jati, di bawah tekanan besar, mengadakan rapat darurat di balai kota. Hampir seluruh warga Sawang Sinawang yang bisa berjalan, merangkak, atau digendong, hadir di sana. Udara penuh dengan ketegangan, kemarahan, kebingungan, dan bau samar bumbu pecel dari jaket Ibu Parmi.
+
+Rapat dimulai dengan pidato Walikota yang mencoba menyalahkan siklus bulan, perubahan iklim mikro lokal, dan kurangnya apresiasi warga terhadap inovasi disruptif. Tentu saja, ini hanya menyulut api. Perwakilan dari faksi Pro-Aspal Tenang (dipimpin oleh seorang akuntan pemarah bernama Pak Bronto) menuntut tindakan segera. Perwakilan dari Anti-Aspal Sensitif (seorang penyair eksentrik bernama Bening Puspita) membacakan puisi tentang "Jiwa Beton yang Menangis Pelangi".
+
+Suasana memanas. Teriakan saling bersahutan. Argumen meletus di setiap sudut ruangan. Pak Bronto dan Bening Puspita nyaris terlibat adu fisik menggunakan tumpukan notulen rapat. Di luar, Jalan Melonjak Bahagia (yang bisa terlihat dari jendela balai kota) berkedip-kedip liar antara merah marah, hijau iri, dan biru depresi, mencerminkan kekacauan di dalam. Kota ini benar-benar di ambang perpecahan, mungkin bahkan kerusuhan sipil skala kecil yang melibatkan lemparan sandal dan kata-kata kasar.
+
+Saya sendiri, Kliwon Sudarmo, terjepit di antara kerumunan, merasa pusing dan sedikit mual. Entah karena suasana tegang atau karena saya belum makan malam. Tanpa sadar, jari-jari saya merogoh saku dan menemukan benda dingin yang familiar: tutup botol "Gleguk Euforia" edisi Olimpiade Musim Dingin '94. Saya mulai menggosok-gosoknya pelan, sebuah kebiasaan gugup yang biasanya saya lakukan saat mengarsipkan formulir pajak yang rumit. Permukaannya terasa agak hangat, dan ada getaran halus yang aneh.
+
+Saat itulah sesuatu yang aneh terjadi. Di tengah teriakan dan debat kusir, seseorang di dekat jendela berseru, "Lihat jalannya!"
+
+Semua orang menoleh. Keajaiban (atau setidaknya, keanehan tingkat tinggi) terjadi. Di luar, Jalan Melonjak Bahagia yang tadinya berkedip-kedip liar seperti lampu disko rusak, perlahan-lahan memudar warnanya. Merah, hijau, biru, kuning... semuanya lenyap, digantikan oleh warna krem yang solid, netral, dan luar biasa membosankan. Suara dengungan dan isakan lirih dari aspal berhenti. Keheningan yang canggung menyelimuti balai kota, hanya dipecahkan oleh suara perut saya yang keroncongan.
+
+Semua orang bingung. Apa yang terjadi? Apakah aspalnya akhirnya menyerah pada tekanan? Apakah ini semacam gencatan senjata emosional?
+
+Kemudian, seorang kurir pos yang tampak kelelahan menerobos masuk, membawa sebuah paket agak penyok dengan stempel pos dari lokasi yang sangat jauh (sesuatu seperti "Stasiun Relay Kargo Orbital Ganymede"). Paket itu ditujukan kepada "Walikota, Kota Kecil Bumi dengan Masalah Jalan (Anda Tahu Siapa Anda)".
+
+Di dalamnya ada sebuah surat permintaan maaf resmi dari "Yayasan Pelestarian Seni Menggulung Karpet Antarplanet" dan sebuah memo klarifikasi terakhir dari Tuan Grimbald Sengkarut (kali ini ditulis dengan tinta emas di atas kertas perkamen, sedikit lebih mudah dibaca).
+
+Intinya adalah: terjadi kesalahan pengiriman kosmik yang monumental. Aspal Bio-Luminescent Emosional itu seharusnya dikirim ke pusat terapi kelompok di koloni rehabilitasi di Io, bulan Jupiter, untuk membantu para pasien mengekspresikan perasaan mereka. Sawang Sinawang seharusnya hanya mendapatkan aspal standar tipe B-7γ yang tahan lama dan membosankan. Tuan Grimbald dan Konstruksi Kilat Jaya Abadi Selamanya Plus, meskipun eksentrik, sebenarnya hanya menjalankan spesifikasi teknis yang salah diterima karena kesalahan birokrasi di level antarplanet. Memo badger minum teh itu rupanya adalah cara Tuan Grimbald untuk mengatakan "Saya tidak tahu apa yang terjadi, tapi saya tetap profesional".
+
+Dan kenapa aspal itu tiba-tiba menjadi netral? Surat itu menjelaskan bahwa sistem emosional aspal memiliki failsafe darurat yang akan menonaktifkannya jika mendeteksi frekuensi sub-sonik tertentu yang tidak terduga, yang biasanya hanya dipancarkan oleh perangkat penenang standar yang digunakan di fasilitas terapi Io.
+
+Semua mata tertuju pada saya. Tangan saya masih memegang tutup botol "Gleguk Euforia" yang kini terasa dingin kembali. Apakah... apakah tutup botol soda tua ini yang secara tidak sengaja memancarkan frekuensi penenang itu? Saya tidak tahu pasti. Mungkin saja. Atau mungkin itu hanya kebetulan kosmik yang sangat, sangat aneh. Saya, Kliwon Sudarmo, sang kolektor tutup botol, mungkin secara tidak sengaja telah menyelamatkan Sawang Sinawang dari perang saudara emosional. Atau mungkin juga tidak. Cerita ini, seperti banyak hal di Sawang Sinawang, berakhir dengan lebih banyak pertanyaan daripada jawaban.
+
+Walikota Purbawisesa Jati, tentu saja, dengan cepat mengklaim bahwa ini semua adalah bagian dari "strategi de-eskalasi multi-dimensi" yang telah direncanakannya sejak awal. Kota kami selamat dari kiamat lokalnya sendiri. Jalan Melonjak Bahagia kini menjadi jalanan berwarna krem yang paling membosankan di dunia, sebuah monumen permanen untuk kekacauan yang hampir terjadi. Ibu Parmi kembali berjualan pecel dengan lancar, meskipun kadang-kadang ia melirik ke arah jalanan seolah mengharapkan sedikit warna. Pak Tejo masih meneropong dari balkonnya, mungkin mencari tanda-tanda kesalahan pengiriman kosmik lainnya.
+
+Dan saya? Saya kembali ke pekerjaan saya mengarsipkan dokumen-dokumen tidak penting, sesekali menggosok tutup botol "Gleguk Euforia" saya, bertanya-tanya apakah saya memegang kunci ketenangan universal atau hanya sepotong logam tua. Sawang Sinawang kembali tenang, setidaknya untuk saat ini. Tapi kami semua tahu, di bawah permukaan yang krem dan membosankan itu, keanehan selalu menunggu kesempatan untuk melonjak bahagia lagi.
+
+---
+
+**Illustration:** "An absurdly chaotic town meeting in a small, slightly run-down Indonesian town hall. Exaggerated characters are yelling and gesturing wildly. Outside the large window, a street paved with wildly flashing, multi-colored asphalt (red, blue, green, yellow) can be seen, reflecting the emotional turmoil inside. In the foreground, a nervous, ordinary-looking man (Kliwon Sudarmo) is subconsciously rubbing a small, vintage bottle cap between his fingers. The style should be whimsical, slightly satirical, reminiscent of humorous illustrations for quirky novels."

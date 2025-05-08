@@ -1,0 +1,103 @@
+# Sensitivitas Serat Sintetis yang Berlebihan
+
+## Di Desa yang Namanya Sudah Menjelaskan Segalanya
+
+Desa Tepok Jidat, sebuah pemukiman yang namanya konon berasal dari reaksi kolektif para pendirinya saat menyadari mereka membangun desa tepat di atas bekas tempat pembuangan akhir pabrik biskuit rasa durian, sedang mengalami tingkat kehebohan yang tidak biasa. Biasanya, puncak keramaian desa ini adalah ketika Pak Lurah Waskito Pranotojoyodiningrat berhasil menemukan kembali stempel jabatannya yang hilang untuk ketiga kalinya dalam seminggu, atau saat ayam milik Bu Parmi berhasil menyanyikan bait pertama lagu kebangsaan (meskipun nadanya agak fals dan liriknya lebih mirip permintaan pakan).
+
+Namun, hari ini berbeda. Udara dipenuhi aroma aneh campuran antara cat sablon, kecemasan massal, dan samar-samar bau durian dari tanah di bawahnya. Alun-alun desa, yang biasanya hanya dihiasi oleh patung perunggu seorang pria tak dikenal yang sedang menggaruk siku dengan kebingungan, kini dipenuhi tenda-tenda darurat, kabel-kabel melintang semrawut, dan kerumunan orang yang membawa kaos polos dengan ekspresi antara antusiasme buta dan kepasrahan total. Penyebab semua ini? "Sayembara Sablon Sensitif Nasional Tingkat Kecamatan (Dengan Ambisi Internasional)".
+
+Di tengah kerumunan yang berdesakan, berdirilah Rembo Plangiten, atau Rem, seorang pria paruh baya dengan kacamata setebal dasar botol limun dan aura kebingungan permanen yang membuatnya tampak seperti baru saja tersesat dalam perjalanannya menuju rak buku fiksi ilmiah. Rem sejatinya adalah mantan pustakawan yang hidupnya didedikasikan pada ketenangan terstruktur Sistem Desimal Dewey. Keterlibatannya dalam sayembara ini adalah hasil dari serangkaian kesalahpahaman monumental yang melibatkan formulir pendaftaran yang tertukar dengan formulir lomba merajut syal tercepat se-kecamatan, ketidakmampuannya mengatakan 'tidak' pada petugas kelurahan yang terlalu bersemangat, dan keyakinan keliru bahwa 'sablon sensitif' berarti menyablon gambar anak kucing yang sedang bersin.
+
+Satu-satunya bekal yang ia bawa, selain kaos katun putih polos ukuran XXL yang tampak kebesaran di badannya yang kurus, adalah sebuah buku tebal bersampul kulit imitasi kusam: "Katalog Lengkap Variasi Benang Jahit Global Edisi 1978". Buku ini, warisan dari bibinya yang seorang penjahit obsesif-kompulsif, tampak sama sekali tidak relevan dengan kompetisi sablon kaos. Namun, Rem membawanya ke mana-mana sebagai semacam jimat penenang, halaman-halamannya yang penuh kode warna dan nomor seri benang memberinya rasa keteraturan di dunia yang semakin kacau.
+
+## Tinta yang Berperasaan dan Ambisi yang Berduri
+
+Sayembara ini digagas oleh sosok eksentrik bernama Profesor Alistair Quibble, seorang ilmuwan lepas (lebih tepatnya, ilmuwan yang sering dilepaskan oleh institusi tempatnya bekerja) yang mengklaim telah menemukan "Tinta Reaktif Emosional™". Menurut brosur promosi yang dicetak miring dan menggunakan tiga jenis font berbeda dalam satu kalimat, tinta ini mampu "menangkap dan memproyeksikan esensi jiwa terdalam sang penyablon ke dalam serat kain, lalu menyebarkannya secara aerosol ke lingkungan sekitar." Deskripsi yang lebih jujur mungkin adalah: tinta ini membuat kaos menjadi senjata biologis berbasis emosi skala kecil.
+
+Profesor Quibble sendiri, dengan jas lab berwarna ungu terong, rambut acak-acakan yang menentang gravitasi, dan kacamata yang satu lensanya retak membentuk pola mirip konstelasi Ursa Minor, kini berdiri di panggung darurat yang terbuat dari palet kayu bekas. "Selamat datang, para seniman katun! Para perajut perasaan!" serunya melalui megafon yang mengeluarkan suara statis lebih banyak daripada suaranya. "Hari ini, kalian bukan sekadar menyablon! Kalian akan menelanjangi... eh, maksud saya, mengekspresikan palet emosi terdalam kalian! Tinta Reaktif Emosional™ saya akan menjadi kuas, dan kaos polos ini adalah kanvas jiwa!"
+
+Di antara kerumunan peserta yang tampak sama bingungnya dengan Rem, satu sosok menonjol. Klorofila Dendam, seorang influencer sablon dengan rambut hijau neon, tindik di alis berbentuk squeegee mini, dan ekspresi wajah yang menyiratkan bahwa dunia ini adalah kanvas yang belum cukup gelap baginya. Ia adalah bintang di dunia sablon daring, terkenal dengan desain-desainnya yang menampilkan gambar-gambar seperti roti tawar menangis atau keran air yang merenungi arti kebocoran. Di sampingnya, dalam pot terakota kecil, duduk Duriat, kaktus peliharaannya yang konon menjadi sumber inspirasi terbesarnya.
+
+"Lihat siapa ini," desis Klorofila saat melihat Rem, suaranya seperti amplas menggesek sutra. "Pustakawan kesasar? Kupikir ini lomba sablon, bukan lomba mengurutkan buku berdasarkan tingkat kebosanan."
+
+Rem hanya bisa tersenyum kaku. "Saya... eh... saya pikir ini kesempatan bagus untuk... mencoba hal baru?" jawabnya, lebih sebagai pertanyaan daripada pernyataan. Ia mencengkeram Katalog Benang Jahitnya lebih erat.
+
+"Hal baru?" Klorofila tertawa sinis. "Sayang sekali, dunia sablon bukan untuk amatiran yang masih bingung membedakan screen dan squeegee. Ini arena gladiator serat dan tinta!" Ia menepuk pot Duriat. "Benar kan, Duri?" Kaktus itu tidak merespon, mungkin karena ia adalah kaktus.
+
+Sementara itu, Pak Lurah Waskito Pranotojoyodiningrat, dengan seragam Korpri-nya yang sedikit kusut dan keringat yang mulai membasahi peci hitamnya, berlari hilir mudik mencoba mengatur kerumunan dengan instruksi-instruksi yang semakin tidak relevan. "Harap tenang! Antre yang rapi sesuai urutan abjad nama depan hewan peliharaan Anda! Yang tidak punya, silakan berimajinasi!" teriaknya, sebelum tersandung kabel dan hampir jatuh ke dalam drum berisi tinta warna kuning cerah yang diberi label "Optimisme Naif".
+
+Profesor Quibble melanjutkan penjelasannya, "Ingat, Tinta Reaktif Emosional™ sangat peka! Jika Anda merasa marah saat menyablon, kaos Anda akan memancarkan aura kemarahan! Jika Anda merasa... entahlah... sedikit kembung? Mungkin kaosnya akan membuat orang di sekitar Anda ingin minum soda jahe! Sains itu indah, bukan?" Ia terkekeh sendiri, seolah baru saja menceritakan lelucon paling lucu di alam semesta. Tidak ada orang lain yang tertawa. Mereka terlalu sibuk mencoba memahami implikasi dari kaos yang bisa menyebabkan keinginan minum soda jahe secara massal.
+
+## Babak Penyisihan: Emosi Bocor di Mana-Mana
+
+Kompetisi dimulai. Para peserta, dibekali satu set Tinta Reaktif Emosional™ dalam warna-warna primer yang mencurigakan (Merah Marah Membara, Biru Sedih Mendalam, Kuning Ceria Berlebihan, Hijau Iri Hati Akut, dan Ungu Bingung Tak Tentu Arah), mulai menuangkan jiwa mereka – atau setidaknya apa yang mereka pikir jiwa mereka – ke atas layar sablon.
+
+Hasilnya adalah sebuah parade psiko-tekstil yang kacau balau. Seorang ibu rumah tangga yang stres menyablon gambar tumpukan cucian kotor; kaosnya segera membuat semua orang dalam radius lima meter merasa lelah dan ingin rebahan. Seorang remaja emo menyablon puisi tentang kehampaan; kaosnya menyebabkan wabah tatapan kosong dan desahan kolektif. Seorang salesman asuransi yang terlalu antusias menyablon grafik penjualan menanjak; kaosnya membuat orang-orang di dekatnya secara kompulsif mencoba menjual pulpen atau jaminan hari tua satu sama lain.
+
+Klorofila Dendam, dengan konsentrasi mengerikan, menciptakan desain rumit bergambar awan hujan yang menangisi secangkir kopi dingin. Hasilnya adalah gelombang melankolia instan yang membuat beberapa panitia mulai menulis surat pengunduran diri massal dengan alasan "kehilangan makna dalam administrasi desa."
+
+Dan Rem? Rem Plangiten panik. Di tengah kebisingan, kekacauan emosional, dan bau tinta yang menyengat, otaknya melakukan apa yang selalu dilakukannya saat stres: mencari keteraturan. Pikirannya melayang ke Sistem Desimal Dewey, ke bagian 600 (Teknologi), lalu spesifik ke 641 (Makanan dan Minuman), dan entah bagaimana berakhir di sub-sub-sub-bagian 641.59 (Masakan berdasarkan Wilayah Geografis). Sambil tanpa sadar menggumamkan kode-kode klasifikasi buku masak Skandinavia, tangannya yang gemetar menggerakkan squeegee di atas layar sablon.
+
+Ia tidak punya desain spesifik. Yang muncul di kaosnya adalah serangkaian garis-garis acak, kotak-kotak tak beraturan, dan beberapa lingkaran konsentris yang tampak seperti diagram sirkuit yang digambar oleh seseorang yang baru saja minum terlalu banyak kopi dan membaca manual VCR rusak. Warnanya dominan Ungu Bingung Tak Tentu Arah, dengan sedikit cipratan Biru Sedih Mendalam dan noktah kecil Merah Marah Membara di sudut kanan bawah. Itu adalah mahakarya ketidaksengajaan yang membingungkan.
+
+Awalnya, kaos Rem tidak menimbulkan reaksi dramatis seperti yang lain. Tidak ada tangisan massal, tidak ada kemarahan spontan. Namun, perlahan tapi pasti, efeknya mulai terasa. Orang-orang di sekitar Rem mulai mengerutkan kening. Seorang petugas keamanan yang tadinya tertidur pulas tiba-tiba bangun dan mulai memeriksa kartu identitas pohon beringin di alun-alun. Pak Lurah Waskito mendadak merasa perlu untuk memverifikasi ulang semua stempel yang pernah ia gunakan sejak menjabat. Antrean spontan mulai terbentuk di depan toilet umum, meskipun tidak ada yang tahu pasti untuk apa mereka mengantre.
+
+Kaos Rem Plangiten memancarkan aura... Kebingungan Administratif.
+
+## Sabotase Saus Tomat dan Misteri Gurita Pemalu
+
+Klorofila Dendam, yang kaos melankolisnya mulai kehilangan efek karena orang-orang terlalu sibuk mempertanyakan validitas formulir parkir mereka, menatap Rem dengan curiga. "Apa yang kau lakukan, Pustakawan?" geramnya. "Kaosmu membuat semua orang ingin mengisi formulir PBB tahun 1998!"
+
+Rem, yang juga mulai merasa dorongan aneh untuk mengkatalog ulang koleksi kerikil di alun-alun, hanya bisa mengangkat bahu. "Saya... saya tidak tahu. Saya hanya memikirkan tentang... eh... klasifikasi..."
+
+Klorofila tidak percaya. Ini pasti trik. Tidak mungkin seorang amatir bisa menciptakan efek sekuat ini, meskipun efeknya adalah keinginan massal untuk melakukan birokrasi. Ia memutuskan untuk bertindak. Dengan kelicikan seekor musang yang baru saja lulus kursus spionase korespondensi, ia menyelinap ke meja Rem saat Rem sedang sibuk menjelaskan perbedaan antara fiksi dan non-fiksi kepada patung pria menggaruk siku. Klorofila menukar botol Tinta Merah Marah Membara milik Rem dengan botol saus tomat yang ia bawa dari warung soto terdekat. Ia juga 'meminjam' squeegee keberuntungan Rem (sebuah squeegee tua dengan gagang kayu yang sedikit melengkung).
+
+Sementara itu, di sudut lain alun-alun, Profesor Quibble sedang mengamati kekacauan dengan senyum puas, sesekali mencatat sesuatu di buku catatan kecilnya. Ia teringat saat pertama kali menemukan Tinta Reaktif Emosional™. Itu terjadi beberapa tahun lalu, dalam sebuah insiden yang melibatkan upaya membuat selai stroberi yang bisa merasakan suasana hati orang yang akan memakannya (proyek sampingan untuk mengatasi sarapan paginya yang monoton). Ada sedikit ledakan di laboratorium daruratnya (baca: dapur apartemen), melibatkan blender yang terlalu bersemangat, ekstrak alga laut dalam yang diragukan kehalalannya, dan seekor gurita pemalu bernama Gregorius yang ia pelihara di akuarium bekas mesin cuci. Entah bagaimana, cipratan selai eksperimental yang terkena lendir Gregorius yang sedang stres karena suara blender, menghasilkan substansi ajaib yang kini dikenal sebagai Tinta Reaktif Emosional™. Gregorius, sang gurita, tidak pernah sama lagi setelah itu; ia mengembangkan ketakutan irasional pada alat pengocok telur dan obsesi pada opera sabun sore hari. Quibble, tentu saja, tidak pernah menyebutkan peran Gregorius dalam penemuannya. Itu akan merusak citra ilmiahnya (dan mungkin mengundang pertanyaan dari aktivis hak-hak cephalopoda).
+
+Rem, kembali ke mejanya, tidak menyadari sabotase tersebut. Ia terlalu sibuk mencoba menahan keinginan untuk merapikan kabel-kabel yang semrawut berdasarkan warna dan ketebalan. Pak Lurah Waskito menghampirinya, wajahnya pucat pasi. "Rembo, anakku," katanya dengan suara bergetar (Pak Lurah cenderung memanggil semua orang 'anakku' saat panik), "Kaosmu! Ini bencana birokratis! Kantor kelurahan lumpuh total! Semua staf sedang mencoba mengajukan cuti hamil serentak, padahal separuhnya laki-laki! Mereka bilang formulirnya terasa sangat 'memanggil'!"
+
+Rem menatap kaosnya yang membingungkan. "Tapi, Pak Lurah, saya tidak..."
+
+"Kau harus melakukan sesuatu!" potong Pak Lurah. "Atau setidaknya, cari tahu kenapa kaosmu bertingkah seperti pegawai negeri yang kelebihan beban kerja!"
+
+Didorong oleh keputusasaan Pak Lurah (dan sedikit rasa bersalah karena mungkin dialah penyebab kekacauan administratif ini), Rem mulai memeriksa area kerjanya. Ia tidak menemukan sesuatu yang aneh, kecuali botol tinta merahnya yang berbau agak... tomat. Dan squeegee kesayangannya hilang. Namun, di bawah meja, terselip selembar kertas catatan kecil, ditulis dengan tulisan tangan miring yang sama dengan brosur promosi: "Kunci ketenangan seringkali tersembunyi di antara benang kusut rutinitas. P.S.: Gurita lebih suka acar timun daripada stroberi."
+
+Rem mengerutkan kening. Benang kusut rutinitas? Gurita? Acar timun? Ini lebih membingungkan daripada sistem katalogisasi perpustakaan Vatikan. Tapi kata 'benang' memicu sesuatu di benaknya. Ia menatap Katalog Benang Jahit Global Edisi 1978 miliknya.
+
+## Babak Final: Benang Penenang Melawan Kaktus Distopia
+
+Waktu berlalu dalam kabut kebingungan administratif dan ledakan emosi sporadis. Banyak peserta yang didiskualifikasi karena berbagai alasan absurd: satu orang kaos 'Kedamaian Batin'-nya terlalu kuat hingga ia mencapai nirwana dan menolak melanjutkan lomba, yang lain kaos 'Keraguan Diri'-nya membuatnya mempertanyakan eksistensinya sendiri dan pulang untuk menanam bonsai, beberapa lagi menyerah pada dorongan birokratis yang dipancarkan kaos Rem dan kini sedang sibuk menyusun proposal pembentukan sub-komite ad-hoc untuk standarisasi ukuran lubang kancing di desa.
+
+Akhirnya, hanya tersisa dua finalis: Rem Plangiten, sang pustakawan penyebab kekacauan formulir, dan Klorofila Dendam, sang ratu sablon melankolis berduri. Tema babak final, yang diumumkan oleh Profesor Quibble dengan nada dramatis berlebihan, adalah: "Masa Depan Desa Tepok Jidat: Sebuah Visi Tekstil".
+
+Klorofila menyeringai. Ini adalah keahliannya. Dengan gerakan cepat dan penuh percaya diri (meskipun sedikit terganggu oleh keinginan samar untuk memeriksa tanggal kedaluwarsa KTP-nya akibat kedekatan dengan Rem), ia mulai menyablon. Desainnya adalah lanskap distopia yang mengerikan: bangunan-bangunan runtuh ditumbuhi kaktus raksasa, langit berwarna abu-abu putus asa, dan di tengahnya, siluet Pak Lurah sedang mencoba menempelkan materai pada duri kaktus. Kaos itu memancarkan aura pesimisme tajam yang membuat Duriat, kaktus peliharaannya, tampak mengangguk setuju (atau mungkin hanya bergoyang tertiup angin).
+
+Rem, di sisi lain, membeku. Masa depan Desa Tepok Jidat? Ia bahkan tidak tahu apa yang akan ia makan untuk makan malam. Kepanikan mulai merayapinya. Ia meraih botol tinta merah untuk menambahkan sedikit 'semangat juang' pada desainnya, tapi yang keluar adalah saus tomat kental. Ia menatap botol itu, lalu ke arah Klorofila yang tersenyum penuh kemenangan. Sabotase! Dan squeegee-nya masih hilang!
+
+Dalam keputusasaannya, matanya tertuju pada Katalog Benang Jahit Global Edisi 1978. Benang kusut rutinitas... kunci ketenangan... Ia membuka buku itu secara acak. Halaman itu menampilkan diagram pola jahitan silang yang sangat rumit untuk taplak meja bergambar angsa berenang di kolam. Polanya terdiri dari ribuan jahitan kecil, teratur, repetitif, hampir meditatif. Entah mengapa, menatap pola itu terasa... menenangkan. Membosankan, ya, tapi menenangkan. Seperti menonton cat kering atau mendengarkan laporan cuaca maritim.
+
+Sebuah ide gila (atau mungkin satu-satunya ide yang tersisa) muncul di benaknya. Tanpa squeegee yang layak, ia menggunakan tepi Katalog Benang Jahitnya yang keras sebagai alat darurat. Dengan hati-hati, menggunakan Tinta Biru Sedih Mendalam (karena hanya itu yang tersisa selain saus tomat) yang ia encerkan sedikit dengan air minumnya, ia mulai menyalin pola jahitan silang taplak meja angsa itu ke kaosnya. Ia bekerja dengan konsentrasi penuh, mengabaikan aura distopia kaktus yang mulai membuatnya merasa sedikit berduri.
+
+## Resolusi Katun dan Ambisi Selimut
+
+Hasilnya adalah dua kaos dengan efek yang sangat berlawanan. Kaos Klorofila memancarkan gelombang pesimisme dan paranoia kaktus yang begitu kuat sehingga para juri (termasuk Profesor Quibble dan Pak Lurah) mulai merasa kulit mereka gatal dan memiliki keinginan kuat untuk mencari tempat yang banyak sinar matahari dan sedikit air. Mereka mulai saling memandang curiga, seolah takut yang lain akan mencuri jatah air atau pupuk mereka.
+
+Sebaliknya, kaos Rem, dengan pola jahitan silangnya yang monoton, memancarkan aura ketenangan yang luar biasa... membosankan. Kekacauan administratif mereda seketika. Orang-orang berhenti mengisi formulir imajiner dan mulai menguap. Antrean di depan toilet bubar, digantikan oleh keinginan kolektif untuk tidur siang. Keheningan yang nyaman (dan sedikit mengantuk) menyelimuti alun-alun. Bahkan Duriat si kaktus tampak sedikit layu.
+
+Profesor Quibble, sambil menggaruk lengannya yang tiba-tiba terasa berduri, menatap kedua kaos itu, lalu ke kerumunan yang mengantuk. "Luar biasa!" serunya, meskipun antusiasmenya sedikit teredam oleh keinginan untuk berfotosintesis. "Eksperimen... maksud saya, kompetisi ini sukses besar!"
+
+Siapa pemenangnya? Tidak ada yang bisa memutuskan. Para juri terlalu sibuk merasakan sensasi duri hantu atau melawan kantuk. Akhirnya, Profesor Quibble membuat pengumuman. "Mengingat kompleksitas emosi yang ditampilkan dan dampak signifikan pada psikologi kolektif serat katun," katanya dengan nada otoritatif, "Saya nyatakan... semua serat kapas di Desa Tepok Jidat sebagai pemenang bersama!"
+
+Pak Lurah, yang perlahan pulih dari paranoia kaktusnya, tampak lega. Setidaknya desanya akan masuk berita, pikirnya. Judulnya mungkin agak aneh ("Epidemi Kantuk Massal Melanda Lomba Sablon, Para Ahli Menyalahkan Pola Jahitan Silang"), tapi publisitas adalah publisitas.
+
+Belakangan, sebuah rumor beredar (dimulai oleh petugas kebersihan yang tidak sengaja mendengar percakapan telepon Profesor Quibble dengan seseorang bernama 'Tuan Kaus Kaki'). Rupanya, seluruh sayembara ini hanyalah riset pasar terselubung yang sangat rumit. Profesor Quibble sedang mengembangkan produk baru: "Selimut Penenang Emosional Quibble™" dan "Karpet Kemarahan Pasif-Agresif™", yang menggunakan prinsip Tinta Reaktif Emosional™ yang sama. Kompetisi ini adalah cara murah untuk menguji efek berbagai emosi pada populasi yang tidak menaruh curiga. Catatan tentang gurita dan acar timun itu? Hanya pengalih perhatian acak yang ia pikir akan terdengar misterius.
+
+Rem Plangiten kembali ke kehidupannya yang relatif tenang, meskipun kini ia memiliki reputasi lokal sebagai "Pawang Kantuk Berbasis Kaos". Ia menolak tawaran untuk menjadi konsultan tidur di puskesmas desa, tetapi membuka jasa kecil-kecilan di garasinya: "Sablon Meditatif Rembo: Menenangkan Jiwa Anda, Satu Pola Jahitan Sekaligus". Katalog Benang Jahit Global Edisi 1978 kini menjadi alat kerja utamanya.
+
+Klorofila Dendam merajuk selama seminggu, menyalahkan konspirasi pustakawan dan ketidakadilan kosmik, sebelum akhirnya bangkit kembali dengan ide viral baru: challenge merajut helm pengaman dari serat kaktus asli. Proyek itu berakhir prematur setelah insiden yang melibatkan banyak jeritan dan kunjungan ke UGD.
+
+Desa Tepok Jidat perlahan kembali normal, meskipun beberapa warga dilaporkan masih sesekali membentuk antrean acak tanpa tujuan yang jelas, dan patung pria menggaruk siku di alun-alun kini sering ditemukan mengenakan selimut berpola jahitan silang. Di suatu tempat yang jauh, mungkin di sebuah kantor mewah yang dilapisi kaus kaki sutra, seseorang tersenyum penuh arti. Pasar selimut penenang tampak sangat menjanjikan.
+
+---
+
+**Illustration:** "An absurdly chaotic village square scene. In the center, a man wearing an oversized t-shirt with confusing circuit-like patterns (Rem Plangiten) looks bewildered as people around him spontaneously form pointless queues and fill out imaginary forms. Nearby, an edgy influencer with neon green hair (Klorofila Dendam) glares, holding a t-shirt depicting a crying cactus apocalypse, while judges (including an eccentric purple-suited professor and a flustered mayor in uniform) are starting to look prickly and sleepy. The style should be whimsical, slightly cartoonish, capturing the essence of bureaucratic confusion mixed with emotional leakage, reminiscent of Douglas Adams's humor."

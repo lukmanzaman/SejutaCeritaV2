@@ -1,0 +1,134 @@
+# Catatan Kaki Terlupakan di Sejarah Pemanggang Roti
+
+## Pengantar: Tentang Sarapan, Prediksi, dan Sedikit Kekacauan Kronologis
+
+Sejarah, seperti yang sering dikatakan oleh orang-orang yang mungkin tidak terlalu memikirkannya, ditulis oleh para pemenang. Namun, terkadang, sejarah juga ditulis oleh orang yang paling cepat menemukan mesin tik, atau oleh komite yang sangat ingin makan siang tepat waktu dan karenanya memutuskan untuk menyederhanakan beberapa detail yang agak... merepotkan. Inilah yang, kurang lebih, terjadi pada kisah penemuan monumental Profesor Agamemnon Periwinkle: Mesin Pembuat Roti Bakar yang Selalu Tepat Waktu Memprediksi Cuaca Esok Hari, atau yang lebih dikenal di kalangan internal (yang terdiri dari Profesor sendiri dan asistennya yang sering menggerutu) sebagai "Toastomatis Prognostikator 9000".
+
+Penemuan ini seharusnya merevolusi sarapan pagi dan meteorologi secara bersamaan, sebuah ambisi yang, harus diakui, cukup unik. Bayangkan: Anda memasukkan sepotong roti tawar biasa, dan beberapa menit kemudian, keluarlah roti bakar renyah berwarna keemasan sempurna, dengan cetakan kecil di permukaannya yang secara akurat meramalkan apakah Anda perlu membawa payung, kacamata hitam, atau mungkin sekoci darurat kecil untuk perjalanan ke kantor besok. Sayangnya, seperti banyak kisah hebat lainnya yang melibatkan genius eksentrik, asisten yang kurang dibayar, dan alat hitung kuno yang tidak pada tempatnya, ada satu bab—atau lebih tepatnya, sebuah catatan kaki yang sangat memalukan—yang dengan sengaja dihilangkan dari buku-buku sejarah resmi.
+
+Di sinilah Seraphina Quibble memasuki narasi kita, bertahun-tahun kemudian. Seraphina adalah seorang sejarawan junior di Institut Pelestarian Fakta yang Mungkin Sedikit Membosankan Tapi Tetap Penting (IPFMSMTTP), sebuah lembaga yang gedungnya terjepit di antara toko reparasi penyedot debu dan pabrik biskuit anjing, dan yang mottonya adalah "Kami Mengingat Apa yang Semua Orang Lupakan, Terutama Jika Melibatkan Formulir." Misi pribadi Seraphina adalah menggali kebenaran di balik bisik-bisik samar dan anomali catatan arsip yang mengelilingi peluncuran Toastomatis Prognostikator 9000. Dia memiliki firasat—firasat yang sering membuatnya terjaga di malam hari ditemani secangkir teh kamomil dingin dan tumpukan dokumen berdebu—bahwa ada sesuatu yang jauh lebih aneh, jauh lebih absurd, yang terjadi pada hari penting itu daripada sekadar demonstrasi teknologi sarapan yang sukses. Sesuatu yang melibatkan, entah bagaimana, sebuah sempoa.
+
+Tentu saja, gagasan bahwa alat hitung berusia ribuan tahun bisa hampir menggagalkan puncak teknologi abad ke-20 terdengar konyol. Tapi di dunia Profesor Periwinkle, di mana logika seringkali mengambil cuti panjang tanpa pamit, kekonyolan adalah mata uang standar. Dan sempoa itu? Oh, sempoa itu bukan sembarang sempoa. Itu adalah milik Barnabas "Barney" Grumblesole, asisten Profesor yang setia namun sinis, dan memiliki ceritanya sendiri. Atau setidaknya, itulah yang coba diyakinkan oleh narator cerita ini kepada Anda, meskipun ingatan narator sendiri terkadang terasa seperti keju Swiss yang sudah terlalu lama ditinggal di bawah sinar matahari.
+
+## Babak Pertama: Ambisi dan Sebuah Alat Hitung Kuno
+
+Laboratorium Profesor Agamemnon Periwinkle bukanlah tempat bagi mereka yang lemah jantung, alergi debu, atau memiliki keterikatan emosional yang kuat pada konsep lantai yang bersih. Terletak di loteng sebuah toko buku bekas yang pemiliknya tampaknya percaya bahwa ventilasi adalah mitos perkotaan, ruangan itu merupakan perpaduan yang membingungkan antara bengkel insinyur gila, dapur percobaan yang serampangan, dan tempat perlindungan bagi spesies jamur yang belum teridentifikasi. Kabel-kabel menjuntai seperti liana logam, tumpukan buku teknis bersaing memperebutkan ruang dengan toples selai kosong yang digunakan kembali untuk menyimpan baut dan mur, dan di sudut ruangan, di bawah tatapan curiga seekor burung hantu awetan yang kehilangan satu mata, berdirilah mahakarya Profesor: Toastomatis Prognostikator 9000.
+
+Mesin itu sendiri adalah sebuah keajaiban desain yang serampangan. Tingginya sekitar satu setengah meter, sebagian besar terbuat dari tembaga yang dipoles (di beberapa bagian), baja tahan karat (yang mulai menunjukkan tanda-tanda tidak tahan), dan sejumlah komponen yang tampaknya diselamatkan dari jam kakek tua dan mesin jahit antik. Di bagian tengahnya terdapat slot roti standar, tetapi di sekelilingnya terdapat rangkaian tabung vakum yang berkedip-kedip, dial-dial dengan label membingungkan seperti "Indeks Kelembaban Relatif Roti" dan "Konverter Probabilitas Presipitasi Adonan", serta, yang paling membingungkan, sebuah kandang kecil berisi tiga ekor marmut mini bernama Celsius, Fahrenheit, dan Kelvin, yang berlarian tanpa henti di atas roda-roda kecil yang terhubung ke generator mini. Profesor Periwinkle bersikeras bahwa energi kinetik marmut, yang dipengaruhi oleh medan bio-elektromagnetik roti yang sedang dipanggang, adalah kunci akurasi ramalan cuaca. Tidak ada yang berani membantahnya, terutama karena Profesor akan mulai menggambar diagram yang rumit di serbet bekas jika ditanya lebih lanjut.
+
+Di tengah kekacauan terorganisir ini (atau mungkin hanya kekacauan biasa), bergeraklah Barnabas "Barney" Grumblesole. Barney adalah pria paruh baya dengan ekspresi wajah permanen seolah-olah dia baru saja mencium bau kaus kaki basi. Tugasnya secara resmi adalah "Asisten Riset Senior," yang dalam praktiknya berarti melakukan segala hal mulai dari menyolder sirkuit rumit hingga membersihkan kandang marmut dan mengingatkan Profesor untuk makan siang (sesuatu yang sering dilupakan Profesor, kecuali jika makan siangnya melibatkan eksperimen dengan roti). Barney dibayar dengan gaji yang tidak seberapa, ditambah bonus berupa kupon diskon 20% untuk buku-buku fiksi ilmiah terbitan sebelum tahun 1970 di toko buku lantai bawah. Dia bertahan, sebagian karena rasa tanggung jawab yang salah tempat, sebagian karena dia diam-diam berharap suatu hari nanti Toastomatis akan meledak dan dia bisa mengklaim asuransi (meskipun dia tidak yakin apakah laboratorium itu diasuransikan).
+
+Satu hal yang selalu menyertai Barney, seperti bayangan yang terbuat dari kayu dan manik-manik, adalah abakus kesayangannya. Bukan sembarang abakus plastik murah. Ini adalah pusaka keluarga Grumblesole, sebuah benda indah namun kokoh yang terbuat dari kayu eboni gelap dan manik-manik giok berwarna krem, kecuali satu. Satu manik-manik di baris ketiga dari atas, kolom kelima dari kanan, berwarna ungu lavender yang aneh dan tampak sedikit berpendar dalam cahaya redup laboratorium. Menurut legenda keluarga (yang biasanya diceritakan oleh Paman buyut Barney setelah terlalu banyak minum brendi jahe), abakus itu pernah dimiliki oleh seorang akuntan sirkus keliling yang menghilang secara misterius di Segitiga Bermuda saat mencoba menghitung keuntungan dari penjualan popcorn selama pertunjukan singa laut akrobatik. Barney tidak terlalu percaya cerita itu, tapi dia menyukai berat abakus di tangannya, suara 'klik-klak' manik-maniknya yang menenangkan saat dia menggunakannya untuk menghitung hal-hal penting seperti jumlah remah roti yang jatuh per sesi pemanggangan (data penting untuk kalibrasi mesin, menurut Profesor) atau berapa hari lagi sampai gajinya cair (data penting untuk kewarasannya).
+
+Narator (yang mungkin adalah Seraphina Quibble yang sedang membaca catatannya, atau mungkin hanya suara acak di kepala Anda) merasa perlu untuk menyela di sini dan menekankan betapa normalnya kehadiran abakus itu di laboratorium. Semua orang—yah, Profesor Periwinkle—menganggapnya sebagai bagian dari pemandangan, seperti tumpukan jurnal ilmiah yang belum dibaca atau bau samar ozon dari salah satu eksperimen Profesor yang gagal. Tidak ada yang menganggapnya penting. Kesalahan fatal, tentu saja. Karena sejarah, seperti roti bakar yang dibiarkan terlalu lama, cenderung menjadi gelap dan pahit jika Anda tidak memperhatikan detail-detail kecil. Dan manik-manik ungu itu... yah, mari kita simpan itu untuk nanti. Atau mungkin tidak. Sulit untuk diingat dengan pasti.
+
+## Babak Kedua: Hari Demonstrasi yang Ditakdirkan (atau Tidak)
+
+Hari demonstrasi adalah hari yang dimulai dengan kepanikan tingkat rendah yang perlahan meningkat menjadi kekacauan penuh. Profesor Periwinkle terbangun dengan keyakinan kuat bahwa hari itu adalah hari Selasa, padahal jelas-jelas Kamis, dan menghabiskan dua jam pertama mencoba menemukan dasi kupu-kupu keberuntungannya yang berwarna polkadot hijau limau, yang ternyata telah digunakan Barney sebagai kain lap darurat seminggu sebelumnya (sebuah fakta yang Barney putuskan lebih baik dirahasiakan).
+
+Sementara Profesor mondar-mandir sambil menggumamkan persamaan diferensial kompleks yang entah bagaimana berhubungan dengan pola awan kumulonimbus dan tekstur roti gandum utuh, Barney sibuk melakukan persiapan akhir. Ini melibatkan pemolesan bagian tembaga Toastomatis hingga berkilau (mengabaikan bagian baja tahan karat yang mulai berkarat), memberi makan marmut-marmut peramal dengan biji bunga matahari pilihan (Kelvin tampak sedikit murung pagi itu, yang dianggap Barney sebagai pertanda buruk), dan, tentu saja, membersihkan abakus kesayangannya. Dia menggosok bingkai kayu eboni dengan kain lembut dan memastikan setiap manik-manik giok (dan satu manik-manik ungu misterius) dapat meluncur dengan mulus di kawatnya. Entah mengapa, dia merasa perlu membawa abakus itu selama demonstrasi. Mungkin untuk menghitung jumlah kerutan di dahi para anggota komite, atau mungkin hanya karena kebiasaan.
+
+Komite Pendanaan dari "Yayasan Pengembangan Sarapan dan Fenomena Atmosfer" (YPSFA) tiba tepat pukul sepuluh pagi. Mereka terdiri dari tiga individu yang tampak penting dan sedikit bosan: Tuan Reginald Pinstripe III, seorang bankir investasi yang menganggap apa pun yang tidak menghasilkan bunga majemuk sebagai pemborosan waktu; Dr. Araminta Pumble, seorang ahli meteorologi yang sangat skeptis terhadap metode peramalan non-tradisional (terutama yang melibatkan hewan pengerat); dan Nyonya Esmeralda Higgins-Bottom, seorang sosialita kaya yang menjadi pelindung seni dan sains karena itu membuatnya tampak lebih menarik di pesta-pesta koktail, dan yang lebih tertarik pada kualitas kanape yang akan disajikan setelah demonstrasi.
+
+Mereka disambut oleh Profesor Periwinkle, yang berhasil menemukan dasi kupu-kupu lain (kali ini berwarna oranye terang dengan gambar bebek karet kecil), dan Barney, yang berdiri canggung di latar belakang sambil memegangi abakusnya seperti perisai.
+
+"Selamat datang, selamat datang!" seru Profesor, mengabaikan debu yang beterbangan saat dia memberi isyarat ke arah Toastomatis. "Anda akan menyaksikan fajar era baru dalam efisiensi sarapan dan prediksi cuaca! Mesin ini," dia menepuk sisi logamnya dengan bangga, menghasilkan suara dentingan yang agak meragukan, "akan membuat ramalan cuaca semalam menjadi usang seperti... seperti..."  
+"...celana komprang?" sela Barney pelan, lebih pada dirinya sendiri.  
+"...seperti telegram!" Profesor melanjutkan, tidak mendengar. "Masukkan roti, dapatkan ramalan! Sesederhana itu!"
+
+Tuan Pinstripe melirik arlojinya. Dr. Pumble mengangkat alisnya dengan skeptis. Nyonya Higgins-Bottom bertanya apakah ada pilihan roti bebas gluten.
+
+Detik-detik demonstrasi terasa menegangkan. Profesor memberikan penjelasan teknis yang panjang lebar dan sebagian besar tidak dapat dipahami, melibatkan istilah-istilah seperti "resonansi harmonik remah" dan "fluktuasi kuantum ragi." Barney berdiri siap di dekat panel kontrol, jari-jarinya melayang di atas tombol 'AKTIFKAN'. Para anggota komite bertukar pandang tidak sabar. Celsius, Fahrenheit, dan Kelvin berlari semakin cepat di roda mereka, mungkin merasakan tekanan.
+
+Dan kemudian terjadilah. Tepat ketika Profesor memberi isyarat dramatis kepada Barney untuk menekan tombol, salah satu kabel daya yang menjuntai (yang telah diperingatkan Barney kepada Profesor berkali-kali untuk dirapikan) tersangkut di kaki Barney saat dia melangkah maju. Dengan pekikan kaget yang tidak elegan, Barney kehilangan keseimbangan. Dalam upaya putus asa untuk tidak jatuh, dia mengayunkan tangannya—tangan yang memegang abakus kesayangannya.
+
+Abakus itu terbang di udara dalam gerakan lambat yang mengerikan, manik-manik giok dan ungu berputar-putar, sebelum mendarat dengan bunyi 'PLONK' yang sangat jelas tepat di dalam slot roti Toastomatis Prognostikator 9000.
+
+Keheningan menyelimuti ruangan, hanya dipecahkan oleh suara decitan roda marmut yang panik.
+
+"Oh, sial," gumam Barney, wajahnya pucat pasi.
+
+Profesor Periwinkle membeku, mulutnya ternganga. Para anggota komite menatap dengan campuran kengerian dan kebingungan.
+
+"Apakah... apakah itu bagian dari demonstrasi?" tanya Nyonya Higgins-Bottom ragu-ragu, mungkin berharap ini adalah semacam seni pertunjukan avant-garde.
+
+Sebelum ada yang bisa menjawab, Profesor, dalam kepanikan murni, membanting tangannya ke tombol 'AKTIFKAN'.
+
+Mesin itu bergetar hebat. Tabung-tabung vakum berkedip tak menentu. Asap tipis berwarna biru mulai mengepul dari ventilasi samping. Suara dengungan rendah berubah menjadi suara gerinda yang tidak menyenangkan, diselingi dengan bunyi 'klik-klak' ritmis yang aneh—bunyi manik-manik abakus yang terguncang di dalam perut mesin.
+
+Setelah apa yang terasa seperti keabadian (sekitar empat puluh lima detik), dengan bunyi 'DING!' yang keras, sepotong roti bakar terlontar keluar dari slot. Tapi itu bukan roti bakar biasa. Warnanya agak kehijauan di pinggirnya, dan di tengahnya, alih-alih simbol matahari atau awan, tercetak dengan jelas gambar kecil seekor kucing yang mengenakan topi fedora dan tulisan: "Walikota akan memakai kaus kaki bergaris merah muda dan kuning besok. Juga, hindari ikan di Kantin YPSFA."
+
+Keheningan kembali menyelimuti ruangan, kali ini lebih berat dan lebih canggung.
+
+"Kaus kaki merah muda?" bisik Tuan Pinstripe, terdengar tersinggung secara pribadi.  
+"Prediksi diet kantin?" Dr. Pumble bergumam, mencatat sesuatu di buku catatannya dengan kerutan dalam di dahinya.  
+Nyonya Higgins-Bottom tampak kecewa. "Tidak ada tentang gluten?"
+
+Toastomatis berbunyi 'DING!' lagi, mengeluarkan sepotong roti bakar kedua, kali ini dengan ramalan: "Skandal kecil akan mengguncang Klub Hortikultura Kota – melibatkan perselingkuhan terong dan zucchini. Hujan ringan di sore hari."
+
+Dan lagi: "Kucing Nyonya Pettleworth dari seberang jalan akan mencoba (dan gagal) mencuri jemuran pada pukul 14:32."
+
+Kekacauan pun pecah. Profesor Periwinkle mencoba menjelaskan (tidak berhasil) bahwa ini hanyalah 'anomali kalibrasi minor'. Barney mencoba (tidak berhasil) untuk mengambil abakusnya dari dalam mesin yang panas. Komite Pendanaan, setelah beberapa menit berunding dengan berbisik-bisik marah, menyatakan demonstrasi itu sebagai 'bencana yang menarik namun sama sekali tidak dapat didanai'. Tuan Pinstripe mengumumkan bahwa mereka akan menarik semua dukungan finansial. Dr. Pumble menyatakan metode marmut 'secara ilmiah tidak masuk akal dan berpotensi kejam terhadap hewan pengerat'. Nyonya Higgins-Bottom hanya ingin tahu di mana kanape itu.
+
+Pada akhirnya, sebuah keputusan dibuat di koridor berkarpet tebal YPSFA hari itu. Insiden abakus terlalu memalukan, terlalu absurd untuk dicatat. Penemuan Profesor Periwinkle, meskipun jelas-jelas rusak atau setidaknya sangat eksentrik, memang menghasilkan roti bakar dan semacam prediksi. Jadi, demi menjaga martabat (dan mungkin untuk menghindari pertanyaan lebih lanjut tentang kaus kaki walikota), sejarah resmi akan mencatat Toastomatis Prognostikator 9000 sebagai keberhasilan yang memenuhi syarat, dengan sedikit penyesuaian pada fungsinya. Peran abakus kayu eboni dan manik-manik ungunya akan dihapus sama sekali dari narasi. Hilang, terkubur di bawah tumpukan laporan komite dan keinginan kolektif untuk melupakan seluruh kejadian memalukan itu.
+
+## Babak Ketiga: Gema Sebuah Kekonyolan Bersejarah
+
+Waktu, seperti yang sering dilakukannya ketika tidak ada yang memperhatikan, terus berjalan. Profesor Periwinkle, meskipun kehilangan pendanaan YPSFA, entah bagaimana berhasil mematenkan versi 'aman' dari Toastomatis (versi yang hanya meramal cuaca, meskipun akurasinya agak menurun tanpa input kuantum dari abakus yang hilang) dan menjadi cukup kaya untuk membeli toko buku bekas tempat laboratoriumnya dulu berada. Dia menghabiskan sisa hidupnya dengan nyaman, meskipun orang-orang mengatakan dia mengembangkan obsesi aneh untuk mengumpulkan kaus kaki berwarna cerah dan kadang-kadang terlihat bergumam tentang konspirasi terong di pasar petani lokal.
+
+Barney Grumblesole? Setelah insiden itu, dia mengundurkan diri (atau mungkin dipecat, detailnya kabur). Dia akhirnya mendapatkan kembali abakusnya, meskipun sedikit hangus dan satu manik-manik gioknya retak. Dia menghilang dari dunia sains dan membuka toko barang antik kecil yang berspesialisasi dalam alat hitung kuno dan artefak kantor yang terlupakan. Dia menjadi pria tua yang lebih pemarah dari sebelumnya, sering mengeluh tentang bagaimana teknologi modern tidak memiliki 'jiwa' seperti abakus lamanya.
+
+Dan sejarah? Sejarah melakukan apa yang terbaik dilakukannya: menyederhanakan, merapikan, dan melupakan hal-hal yang tidak sesuai dengan narasi yang rapi. Toastomatis Prognostikator 9000 dikenang sebagai keingintahuan teknologi yang menarik, pelopor alat pembuat sarapan pintar, tetapi kisah tentang demonstrasi yang kacau dan peran penting sebuah sempoa memudar menjadi legenda urban yang samar, diceritakan hanya oleh segelintir orang yang ada di sana (dan bahkan mereka tidak yakin apakah mereka mengingatnya dengan benar).
+
+Di sinilah Seraphina Quibble kembali ke dalam cerita kita, puluhan tahun kemudian, duduk di kantornya yang sempit di IPFMSMTTP, dikelilingi oleh tumpukan file dan aroma samar biskuit anjing dari pabrik sebelah. Dia telah meneliti kehidupan Profesor Periwinkle selama berbulan-bulan, tertarik oleh inkonsistensi dalam catatan resmi dan desas-desus tentang 'insiden' yang dirahasiakan.
+
+"Pasti ada sesuatu di sini," gumam Seraphina pada dirinya sendiri, menyeruput teh kamomilnya yang sekarang sudah dingin. "Catatan Profesor penuh dengan diagram aneh tentang marmut dan referensi samar tentang 'variabel tak terduga' pada hari demonstrasi. Dan laporan komite YPSFA... terlalu rapi. Terlalu normal."
+
+Pencariannya membawanya ke toko barang antik Barney Grumblesole, sebuah tempat pengap yang dipenuhi jam berdentang, mesin tik berdebu, dan, ya, berbagai macam alat hitung. Barney, sekarang seorang pria tua dengan rambut putih tipis dan mata yang masih menyimpan kilatan sinis, awalnya enggan berbicara.
+
+"Profesor Periwinkle? Toastomatis?" gerutunya. "Masa lalu, Nak. Sejarah yang terkubur. Lebih baik biarkan saja."
+
+Tapi Seraphina gigih. Dia bertanya tentang laboratorium, tentang marmut, tentang hari demonstrasi. Barney memberikan jawaban yang samar-samar, kadang-kadang bertentangan. Satu saat dia mengklaim demonstrasi berjalan lancar, saat berikutnya dia bergumam tentang 'kekacauan total' dan 'sesuatu yang jatuh'. Ingatannya tampak seperti jaring laba-laba tua, penuh lubang dan helai yang rapuh. Apakah dia benar-benar lupa, atau dia sengaja menyembunyikan sesuatu? Seraphina tidak yakin. Narator cerita ini juga tidak yakin, jujur saja.
+
+Namun, satu hal menarik perhatian Seraphina. Di sudut toko, di atas rak berdebu di sebelah kalkulator Curta antik, ada sebuah abakus kayu eboni yang tampak familier dari deskripsi samar dalam beberapa catatan kaki yang tidak jelas. Dan di sana, di baris ketiga, kolom kelima, ada manik-manik berwarna ungu lavender yang aneh.
+
+"Abakus itu..." Seraphina memulai.  
+Mata Barney menyipit. "Hanya pusaka tua. Tidak penting." Tapi ada nada defensif dalam suaranya yang membuat Seraphina semakin curiga.
+
+Penyelidikan Seraphina menemui jalan buntu sampai dia melakukan sesuatu yang kebanyakan sejarawan hindari: membaca manual pengguna asli untuk Toastomatis Prognostikator 9000, versi 1.0 (edisi pra-insiden yang sangat langka, yang dia temukan terselip di dalam salinan 'Panduan Merajut Pola Galaksi' di arsip Profesor). Sebagian besar manual berisi instruksi standar dan peringatan keselamatan yang membosankan. Tapi di halaman terakhir, di bagian berjudul "Pemecahan Masalah Tingkat Lanjut & Fenomena Tak Terduga", di bawah sub-bagian "Entitas Eksternal yang Tidak Disengaja dalam Rongga Pemanggangan", ada satu baris cetakan kecil: "Peringatan: Jangan memasukkan alat hitung berbasis manik-manik, terutama yang memiliki komponen anomali berwarna ungu, ke dalam slot roti saat mesin beroperasi. Hasil dapat bervariasi dan mungkin melibatkan prediksi tentang pakaian dalam pejabat kota atau gosip hortikultura."
+
+Seraphina menatap kalimat itu. Tersembunyi di depan mata, di tempat yang paling tidak terduga. Bukti itu ada di sana selama ini, diabaikan karena siapa yang akan membaca bagian pemecahan masalah tingkat lanjut untuk pemanggang roti?
+
+Dia juga menemukan sesuatu yang lain, tersembunyi di dalam buku resep pribadi Profesor Periwinkle yang berjudul "Lima Puluh Nuansa Roti Bakar". Di antara resep untuk roti bakar kayu manis dan roti bakar keju, ada satu resep aneh untuk "Roti Bakar Prediksi Akurat (Membutuhkan Katalis Eksternal)". Bahan-bahannya standar, tetapi instruksinya... aneh. Langkah 5 berbunyi: "Jika terjadi kontaminasi rongga pemanggangan oleh artefak kalkulasi historis dengan inklusi mineraloid ekstra-terestrial minor (warna: lavender spektral), segera konsultasikan diagram sirkuit kuantum marmut dan bersiaplah untuk konsekuensi naratif yang tidak terduga."
+
+Mineraloid ekstra-terestrial? Manik-manik ungu. Teori Seraphina mulai terbentuk, seaneh kedengarannya.
+
+## Babak Keempat: Kebenaran, atau Sesuatu yang Menyerupainya
+
+Dengan potongan-potongan teka-teki—catatan samar Profesor, kesaksian Barney yang tidak dapat diandalkan, manual pengguna yang aneh, resep berkode, dan abakus dengan manik-manik ungu misterius—Seraphina Quibble mencoba merekonstruksi apa yang sebenarnya terjadi.
+
+Dia kembali ke Barney, kali ini membawa salinan manual dan resep itu. Wajah lelaki tua itu memucat saat melihatnya.
+
+"Jadi... Anda menemukannya," gumam Barney, akhirnya menyerah. "Ya, abakus itu... jatuh. Tepat ke dalamnya. Dan mesin itu... menjadi gila."
+
+Tapi mengapa? Apa yang istimewa dari abakus itu, selain sejarah keluarganya yang meragukan?
+
+"Manik-manik ungu itu," kata Barney pelan, menunjuk ke abakus di rak. "Profesor selalu tertarik padanya. Dia pernah meminjamnya untuk 'analisis spektroskopi', katanya. Menggumamkan sesuatu tentang komposisi yang tidak biasa... jejak iridium... pola resonansi aneh."
+
+Teori Seraphina, yang awalnya tampak seperti fiksi ilmiah murahan, kini terasa... mungkin. Mungkinkah manik-manik ungu itu benar-benar berasal dari meteorit kecil? Dan mungkinkah entah bagaimana ia berinteraksi dengan medan energi aneh yang dihasilkan oleh Toastomatis—medan energi yang ditenagai oleh marmut—untuk membuka semacam saluran prediksi acak ke alam semesta? Atau apakah abakus itu sendiri, seperti yang disiratkan oleh legenda keluarga Grumblesole yang kabur, memiliki semacam kemampuan prekognitif laten yang secara tidak sengaja diperkuat oleh mesin?
+
+Atau, kemungkinan yang paling mungkin dan paling absurd: Apakah itu semua hanya kebetulan yang luar biasa konyol? Abakus jatuh, mesin rusak, dan kebetulan menghasilkan prediksi aneh yang secara kebetulan menjadi kenyataan (Seraphina kemudian mengkonfirmasi melalui arsip surat kabar lama bahwa walikota memang memakai kaus kaki merah muda dan kuning hari itu, dan memang ada skandal kecil di klub hortikultura, meskipun detail tentang terong dan zucchini tetap tidak terverifikasi).
+
+Kebenaran, seperti seringkali terjadi dalam sejarah yang melibatkan pemanggang roti peramal dan abakus sirkus, tetap sulit dipahami, ambigu, dan mungkin sedikit mengecewakan bagi mereka yang mencari jawaban pasti. Barney sendiri tidak yakin. "Profesor punya teorinya sendiri," katanya sambil mengangkat bahu. "Sesuatu tentang hubungan antara mekanika kuantum, karbohidrat panggang, dan takdir. Saya berhenti mendengarkan setelah dia mulai berbicara tentang bagaimana bentuk remah mempengaruhi pasar saham."
+
+Apa yang jelas adalah bahwa insiden abakus adalah katalisatornya. Itu adalah momen absurd yang hampir menghancurkan penemuan besar, momen yang begitu aneh sehingga para pemegang kekuasaan memutuskan lebih mudah untuk menghapusnya dari sejarah daripada mencoba menjelaskannya.
+
+Seraphina Quibble akhirnya menerbitkan makalahnya, "Pengaruh Tak Terduga Alat Hitung Kuno pada Teknologi Sarapan Abad ke-20: Studi Kasus Toastomatis Prognostikator 9000". Makalah itu disambut dengan campuran antara ketidakpercayaan dan geli di kalangan akademisi. IPFMSMTTP memberinya bonus kecil (dalam bentuk lebih banyak kupon buku bekas) tetapi dengan sopan menyarankan agar penelitian selanjutnya mungkin lebih fokus pada topik yang tidak terlalu... eksentrik.
+
+Dan abakus itu? Setelah kematian Barney beberapa tahun kemudian, abakus itu disumbangkan ke museum lokal. Tidak ke bagian pameran teknologi atau penemuan penting, tentu saja. Tapi ke bagian "Kehidupan Sehari-hari Abad Lalu", diletakkan di samping setrika arang dan telepon putar, dengan label sederhana: "Sempoa Kayu, ca. 1900. Digunakan untuk perhitungan." Tidak ada penyebutan tentang sirkus, Segitiga Bermuda, meteorit, atau ramalan kaus kaki. Tersembunyi di depan mata sekali lagi.
+
+Namun, narator merasa perlu menambahkan satu catatan akhir yang agak meresahkan. Teknisi komputer di museum itu baru-baru ini mengeluh tentang gangguan aneh pada sistem inventaris digital mereka. Entah bagaimana, setiap kali dia mencoba memasukkan data tentang artefak baru di dekat pajangan sempoa itu, komputernya mulai secara acak menampilkan prediksi cuaca yang anehnya akurat dan saran mode yang agak spesifik untuk staf museum. Mungkin hanya kebetulan. Atau mungkin, hanya mungkin, sejarah memiliki cara yang lucu untuk mengulang kekonyolannya.
+
+---
+
+**Illustration:** "An incredibly complex, steampunk-style toaster machine made of copper pipes, glowing vacuum tubes, dials, and a small hamster cage with hamsters running on wheels inside (the 'Toastomatis Prognosticator 9000'). An old-fashioned wooden abacus with jade and one strange lavender bead is tumbling dramatically mid-air into the bread slot of the machine. In the background, an eccentric, wild-haired professor (Prof. Periwinkle) looks on in horror, mouth agape. A grumpy-looking assistant (Barney) is stumbling over a loose cable, having just accidentally thrown the abacus. Three stiff, bored-looking committee members in suits watch the chaos unfold with expressions of disbelief and mild annoyance. The scene is set in a cluttered, dusty attic laboratory filled with books, wires, and strange gadgets. Absurd, chaotic, slightly vintage sci-fi feel."
