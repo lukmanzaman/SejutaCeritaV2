@@ -1,0 +1,120 @@
+# Kiamat Kecil di Meja Kreditur
+
+Renggo Pangaribuan adalah pria yang hidup dalam simfoni angka. Bukan simfoni megah Beethoven, lebih mirip suara tetesan keran bocor di tengah malam buta – monoton, teratur, dan cukup untuk membuat orang waras mempertanyakan pilihan hidupnya. Sebagai akuntan junior di entitas korporat dengan nama yang terdengar seperti hasil generator nama acak yang kehabisan ide – Perusahaan Konveksi Garmen Jaya Abadi Sejahtera Sentosa (PKGJASS) – dunianya berputar pada kolom debit, kredit, dan ancaman laten salah memasukkan satu angka nol.
+
+Kantor PKGJASS sendiri adalah sebuah studi kasus tentang entropi birokrasi. Terletak di lantai tujuh setengah sebuah gedung yang arsiteknya jelas memiliki dendam pribadi terhadap garis lurus, tata letaknya menyerupai usus buntu yang membengkak. Ada memo yang ditempel di mesin fotokopi tentang larangan menyalin lebih dari tiga lembar dokumen berwarna magenta pada hari Rabu Kliwon. Liftnya, entitas temperamental bernama "Si Cepat Lambat", konon hanya mau turun jika dinyanyikan lagu pop era 90-an dengan nada sumbang. Renggo memilih naik tangga. Selalu.
+
+Di tengah kekacauan terstruktur ini, Renggo memiliki satu jangkar kewarasan: Kalkulator Matematikus Agung 7000 miliknya. Benda berwarna krem pudar itu adalah veteran pertempuran anggaran dan rekonsiliasi bank yang tak terhitung jumlahnya. Tombol-tombolnya lembut dan responsif, layarnya jernih menampilkan digit-digit hitam tegas. Kecuali satu anomali. Sebuah tombol persegi kecil berwarna ungu terang, terletak canggung di antara tombol persen (%) dan akar kuadrat (√), dihiasi simbol yang tampak seperti persilangan antara cumi-cumi mabuk dan diagram sirkuit yang gagal total. Renggo tidak pernah berani menekannya. Imajinasi liarnya – yang biasanya terkunci rapat di balik benteng logika akuntansi – membayangkan tombol itu bisa memicu audit pajak global, mengubah semua angka 7 menjadi ∏, atau sekadar menghapus saldo kas kecil yang sudah tipis. Jadi, tombol ungu itu tetap perawan, sebuah misteri kecil di oasis keteraturan Renggo.
+
+Hari itu dimulai seperti hari-hari lainnya: dengan aroma kopi instan basi dan gumaman kolektif karyawan yang mempertanyakan eksis… ah, tidak, mempertanyakan kenapa stok biskuit kelapa di pantry selalu habis lebih cepat dari laporan bulanan. Renggo sedang khusyuk berjibaku dengan faktur kaos kaki bermotif alpukat – sebuah produk misterius yang entah bagaimana selalu diproduksi berlebih meskipun tidak ada bukti nyata permintaannya di pasar. Tiba-tiba, pintu kaca kantor yang biasanya hanya terbuka untuk kurir paket atau petugas kebersihan yang tampak lelah, berderit terbuka dengan dramatis.
+
+## Kedatangan Sang Ksatria Neon
+
+Memasuki ruangan adalah sosok yang membuat Renggo nyaris menumpahkan kopi instan basinya ke atas Matematikus Agung 7000. Pria itu, yang memperkenalkan dirinya sebagai "Wira Pedangcahaya, Konsultan Motivasi Intergalaksi dan Ahli Sinergi Kuartal Keempat," tampak seperti persilangan antara pesulap pesta ulang tahun yang salah kostum dan pahlawan super anggaran rendah. Jubahnya berkilauan dengan payet perak yang tampaknya dijahit sendiri, dan di pinggangnya terselip bukan senjata laser atau alat komunikasi canggih, melainkan sebuah pedang mainan plastik besar.
+
+Pedang itu berwarna biru neon yang menyilaukan, jenis warna yang biasanya hanya ditemukan pada stabilo atau minuman energi yang menjanjikan kemampuan melihat menembus waktu (tapi biasanya hanya menyebabkan jantung berdebar). Setiap kali Wira bergerak – dan dia banyak bergerak, mengitari kubikel-kubikel dengan gaya yang dia sebut "manuver energi positif" – pedang itu mengeluarkan serangkaian efek suara elektronik murahan: "Zwing!", "Clash!", "Woosh!". Kedengarannya persis seperti mainan yang akan kau menangkan dari mesin capit boneka setelah menghabiskan uang saku sebulan.
+
+Namun, Wira memperlakukan pedang plastik itu dengan keseriusan seorang ksatria Templar yang menjaga Cawan Suci. "Ini," katanya dengan suara menggelegar yang sedikit teredam oleh akustik kantor yang buruk, "adalah Excaliborg Biru! Artefak legendaris dari Dimensi Kelipatan Tujuh, ditempa dalam api nebula Purba dan didinginkan dalam embun pagi planet Glorbon-5!" Dia mengayunkannya dengan gagah, nyaris mengenai pot tanaman kaktus di meja Bu Retno, kepala bagian utang, yang hanya mendengus dan kembali menatap layar komputernya. "Excaliborg Biru ini," lanjut Wira, menurunkan suaranya menjadi bisikan konspiratif, "bisa menyalurkan gelombang motivasi kosmik... atau, jika medan energinya sedang tidak sinkron, membuka portal langsung ke divisi keluhan pelanggan di kantor pusat. Sangat efisien."
+
+Renggo menelan ludah. Dia melirik Pak Brotoseno, Direktur Sumber Daya Manusia dan Pengadaan Feng Shui, yang berdiri di dekat pintu dengan senyum puas. Pak Brotoseno adalah penggemar berat segala hal yang berbau "alternatif", mulai dari piramida orgon di mejanya hingga kebiasaannya menyelaraskan cakra kantor dengan membakar dupa beraroma cendana dan kebijakan pemotongan anggaran secara bersamaan. Jelas, Wira Pedangcahaya adalah rekrutan terbarunya dalam perang melawan "energi negatif kemalasan karyawan".
+
+Sesi "motivasi" dimulai dengan kekacauan yang bisa diprediksi. Wira menyuruh para akuntan, yang sebagian besar lebih terbiasa berdebat sengit tentang penggunaan tanda kurung dalam laporan laba rugi, untuk melakukan "simulasi pertempuran anggaran". Ini melibatkan penggunaan penggaris sebagai pedang, stapler sebagai perisai, dan teriakan slogan-slogan motivasi yang canggung seperti "Demi efisiensi arus kas!" atau "Laba bersih akan menjadi milik kita!". Renggo, yang tingkat testosteronnya mungkin lebih rendah dari tingkat bunga deposito bank, hanya bisa meringkuk di kursinya, memeluk Matematikus Agung 7000 seolah-olah itu adalah pelampung di tengah lautan absurditas.
+
+Dan saat itulah mata Wira Pedangcahaya tertuju pada kalkulator Renggo. Pupil matanya melebar, seolah baru saja melihat laporan keuangan yang sempurna tanpa satu pun catatan kaki. "Aha!" serunya, meluncur melintasi lantai linoleum yang usang menuju meja Renggo, Excaliborg Biru mengeluarkan suara "Zwing!" yang antusias. "Benda ini! Ini bukan sekadar mesin hitung biasa!"
+
+Renggo berkedip. "Ini... Matematikus Agung 7000, Pak. Sangat bagus untuk menghitung PPN."
+
+"PPN?" Wira tertawa terbahak-bahak, suara yang bergema aneh di keheningan kantor yang tegang. "Anak muda, ini adalah Orakel Angka! Sebuah kompas numerik kuno yang dapat membaca denyut nadi pasar kaos kaki alpukat!" Dia mencondongkan tubuhnya, menatap layar kalkulator Renggo yang menampilkan hasil sederhana dari perhitungan terakhir Renggo sebelum kekacauan dimulai: 17 + 34 = 51.
+
+"Lima Puluh Satu!" Wira mengumumkan dengan penuh kemenangan. "Kode kosmik yang jelas! Ini berarti... Lima Puluh Satu Naga Finansial Tidur yang akan bangkit dari Neraca Keuangan jika persediaan kopi di pantry tidak diisi ulang sebelum jam makan siang!"
+
+Terjadi keheningan sesaat, diikuti oleh suara derap langkah kaki panik menuju pantry. Bu Retno, yang biasanya bergerak dengan kecepatan glasial, terlihat memimpin gerombolan itu. Renggo hanya bisa menatap layar kalkulatornya, lalu ke Wira, lalu kembali ke kalkulatornya. Lima puluh satu naga finansial? Kalkulatornya bahkan tidak punya tombol naga.
+
+## Sang Ahli Numerologi Kaos Kaki
+
+Pak Brotoseno, tentu saja, sangat terpesona. "Luar biasa, Wira! Luar biasa!" serunya, menepuk punggung Wira dengan antusias (dan nyaris mengenai tombol efek suara Excaliborg Biru). "Renggo! Mulai hari ini, Anda dipromosikan!"
+
+Renggo mengerjap lagi. Promosi? Karena kalkulatornya menampilkan angka 51? "Dipromosikan... menjadi apa, Pak?"
+
+"Menjadi Ahli Numerologi Strategis Kaos Kaki Alpukat Senior!" Pak Brotoseno mengumumkan dengan bangga. "Tugas Anda adalah menggunakan... eh... Orakel Angka ini," dia menunjuk Matematikus Agung 7000 dengan hormat, "untuk memandu keputusan strategis perusahaan. Prediksi tren pasar, ramal cuaca di ruang fotokopi, tentukan hari terbaik untuk memesan makan siang kantor!"
+
+Renggo ingin protes. Dia ingin menjelaskan tentang dasar-dasar aritmatika, tentang fungsi tombol tambah, kurang, kali, bagi. Dia ingin menunjukkan buku manual Matematikus Agung 7000 (yang terselip rapi di lacinya, lengkap dengan garansi yang sudah kedaluwarsa sepuluh tahun lalu). Tapi melihat binar fanatik di mata Pak Brotoseno dan senyum penuh arti Wira Pedangcahaya, kata-kata itu tersangkut di tenggorokannya seperti tulang ikan birokrasi.
+
+Hidup Renggo berubah menjadi komedi absurd. Rekan-rekannya yang dulu hanya bertanya soal selisih pembulatan kini mendatanginya dengan pertanyaan seperti, "Renggo, menurut Orakel Angka, apakah hari ini baik untuk meminta kenaikan gaji?" atau "Renggo, bisakah Orakel meramal apakah lift Si Cepat Lambat akan berfungsi sore ini?". Renggo hanya bisa menekan tombol-tombol acak di kalkulatornya dan memberikan jawaban yang samar-samar, berharap tidak ada yang menyadari bahwa "prediksinya" hanyalah hasil dari 123 * 456 atau akar kuadrat dari nomor telepon kantor.
+
+Wira Pedangcahaya menjadi bayangan konstannya. Dia akan muncul tiba-tiba di samping meja Renggo, Excaliborg Biru terhunus ("Untuk menangkal getaran negatif dari laporan piutang tak tertagih!"), dan meminta "bacaan kosmik harian". "Apa kata Orakel tentang potensi sinergi antara divisi kancing dan divisi resleting, Renggo? Apakah bintang-bintang anggaran sejajar?"
+
+Stres mulai menggerogoti Renggo. Dia kurang tidur, lebih banyak minum kopi instan basi, dan mulai curiga bahwa tombol ungu di kalkulatornya benar-benar memiliki kekuatan gelap. Dalam salah satu momen kepanikan saat mencoba "meramal" kapan persediaan tinta printer akan habis, Renggo secara tidak sengaja menyenggol Matematikus Agung 7000 hingga jatuh dari meja. Dengan jantung berdebar, dia membungkuk untuk mengambilnya. Saat itulah, jari telunjuknya yang gemetar secara tidak sengaja menekan tombol ungu misterius itu.
+
+Ada bunyi *klik* yang nyaris tak terdengar. Layar kalkulator berkedip sesaat, lalu kembali normal, menampilkan angka nol besar yang familier. Tidak ada ledakan. Tidak ada audit pajak global. Tidak ada transformasi angka 7 menjadi ∏. Renggo menghela napas lega. Itu hanya tombol biasa yang mungkin tidak terhubung ke mana pun. Sebuah artefak desain industri yang aneh. Dia meletakkan kalkulator itu kembali ke mejanya, sedikit lebih tenang, tidak menyadari riak kecil yang baru saja ia lepaskan ke dalam kolam kekacauan PKGJASS.
+
+## Krisis Finansial dan Angka Keramat
+
+Di balik tirai absurditas ramalan kaos kaki dan pedang mainan neon, PKGJASS sebenarnya sedang menuju jurang finansial. Ini bukan karena kurangnya permintaan kaos kaki alpukat (meskipun itu mungkin berkontribusi), melainkan karena serangkaian keputusan manajemen yang spektakuler buruknya, sebagian besar diilhami oleh intuisi "energi positif" Pak Brotoseno. Pembelian Air Mancur Keberuntungan Giok seukuran lemari es untuk lobi ("Menarik chi kemakmuran!") telah menguras anggaran operasional kuartal ketiga. Seminar motivasi Wira Pedangcahaya, meskipun menghibur dengan cara yang aneh, juga tidak murah.
+
+Laporan keuangan Renggo yang cermat dan akurat, yang menunjukkan tanda-tanda bahaya ini dengan jelas, kini terabaikan. Semua mata tertuju pada "Orakel Angka" dan kemampuannya yang dianggap ajaib. Ironisnya, alat yang bisa menyelamatkan perusahaan – logika akuntansi Renggo – telah digantikan oleh alat yang sama sekali tidak relevan, setidaknya menurut pemahaman Renggo.
+
+Tekanan mencapai puncaknya ketika PKGJASS memutuskan untuk mengikuti tender besar: penyediaan seragam resmi untuk timnas kriket Kaledonia Baru. Ini adalah pertaruhan besar. Jika menang, perusahaan akan selamat. Jika kalah, pintu kebangkrutan akan terbuka lebar, mungkin diiringi suara "Clash!" dari Excaliborg Biru sebagai ucapan selamat tinggal.
+
+Pak Brotoseno dan Wira Pedangcahaya kini memperlakukan Renggo seperti nabi agung. Mereka memberinya ruang kerja khusus (bekas gudang penyimpanan map-map usang), membawakannya teh herbal "peningkat intuisi", dan terus-menerus bertanya tentang "angka keramat" untuk tawaran tender.
+
+"Orakel harus memberikan kita angka yang tepat, Renggo!" desak Pak Brotoseno, matanya berkilat cemas. "Angka yang akan beresonansi dengan energi kosmik panitia tender Kaledonia Baru!"
+
+"Dan angka yang tidak terlalu rendah sehingga kita rugi, tapi juga tidak terlalu tinggi sehingga mereka memilih pesaing!" tambah Wira, mengayunkan Excaliborg Biru dengan gerakan yang dia sebut "Tarian Pedang Penyeimbang Anggaran". "Keseimbangan adalah kunci, Renggo! Seperti Yin dan Yang dalam laporan arus kas!"
+
+Renggo putus asa. Dia mencoba segalanya. Dia memasukkan tanggal berdirinya PKGJASS, jumlah karyawan, nomor plat mobil Pak Brotoseno, bahkan mencoba membagi lingkar pinggang Wira dengan harga rata-rata kaos kaki alpukat. Hasilnya selalu angka-angka biasa yang tidak terasa "keramat" sama sekali. 42. 1987. 3.14159 (dia mencoba tombol pi sekali, untuk jaga-jaga).
+
+Namun, sesuatu yang aneh mulai terjadi. Sejak insiden tombol ungu, kalkulatornya kadang-kadang menampilkan rangkaian angka yang tampak acak saat Renggo tidak sedang menggunakannya. 78.50. Lalu 112.34. Kemudian serangkaian digit panjang: 6.877.421.999. Dan terkadang, hanya angka yang sangat familiar bagi siapa saja yang pernah iseng membalik kalkulator saat bosan di kelas matematika: 80085.
+
+Renggo mengabaikannya sebagai gangguan elektronik minor, mungkin baterainya mulai lemah atau roh mesin fotokopi magenta telah merasukinya. Dia tidak tahu bahwa tombol ungu itu telah mengaktifkan fungsi tersembunyi Kalkulator Matematikus Agung 7000. Fungsi yang sama sekali tidak ada hubungannya dengan matematika atau ramalan, tetapi sangat berkaitan dengan pedang mainan biru neon yang selalu dibawa Wira. Tanpa sepengetahuan Renggo, kalkulatornya kini secara sporadis mencegat dan menampilkan data... data dari sumber yang sangat tidak terduga. Harga saham perusahaan tekstil saingan utama PKGJASS (78.50). Koordinat GPS gudang rahasia mereka yang menyimpan bahan katun murah berkualitas tinggi (112.34 lintang/bujur, mungkin?). Nomor telepon pribadi CEO perusahaan saingan itu, seorang pria flamboyan yang menggunakan nama alias Jaka Tingkir saat bermain game strategi online (6.877.421.999). Dan 80085? Mungkin hanya kebetulan statistik... atau kode akses ke server internal mereka? Renggo tidak tahu, dan terus mencoba menghitung ulang amortisasi aset tidak berwujud.
+
+## Klimaks di Ruang Presentasi (dan Sedikit Percikan Api)
+
+Hari presentasi tender tiba dengan atmosfer campuran antara harapan putus asa dan aroma samar dupa cendana dari kantor Pak Brotoseno. Renggo, dengan lingkaran hitam di bawah matanya yang bisa menyaingi motif panda di beberapa desain kaos kaki PKGJASS yang gagal, berdiri di depan dewan direksi dan perwakilan Kaledonia Baru (yang tampak sedikit bingung dengan dekorasi feng shui kantor). Di sisinya, Wira Pedangcahaya berdiri tegak, Excaliborg Biru bersinar di bawah lampu neon kantor.
+
+"Dan sekarang," Pak Brotoseno mengumumkan dengan suara bergetar, "Ahli Numerologi Strategis kita, Renggo Pangaribuan, akan mengungkapkan angka penawaran keramat yang telah dibisikkan oleh Orakel Angka!"
+
+Semua mata tertuju pada Renggo. Dia menatap Matematikus Agung 7000 di tangannya. Layarnya menampilkan... 80085. Angka iseng itu lagi. Dia panik. Angka apa ini? Apa artinya? Haruskah dia mengarang angka lain? Tapi otaknya kosong, hanya terisi gema suara "Zwing!" dan bayangan naga finansial.
+
+Dengan suara serak, Renggo membacakan angka yang tertera di layar. "Delapan... kosong... kosong... delapan... lima." Dia berhenti sejenak, lalu menambahkan dengan putus asa, "Unit mata uang Kaledonia Baru Franc Pasifik, mungkin? Atau Dolar Zimbabwe. Orakel tidak terlalu spesifik soal itu."
+
+Wira Pedangcahaya tersentak, matanya berbinar. "80085! Tentu saja! Delapan Kosong Kosong Delapan Lima! Gerbang Keberuntungan Terbuka Lima Kali Lipat! Angka yang sempurna!"
+
+Sebelum ada yang bisa memproses interpretasi kosmik Wira, pintu ruang rapat didobrak terbuka. Sekelompok orang berjas mahal, dipimpin oleh seorang pria berkacamata hitam meskipun berada di dalam ruangan (yang ternyata adalah Jaka Tingkir alias CEO perusahaan saingan), menerobos masuk.
+
+"Spionase!" teriak Jaka Tingkir, menunjuk Renggo. "Perusahaan Anda telah mencuri data rahasia kami! Harga saham kami! Lokasi gudang kami! Bahkan nomor ponsel pribadi saya yang hanya saya gunakan untuk memesan pizza pepperoni ekstra keju!" Dia mengacungkan setumpuk kertas yang tampaknya berisi log akses server yang aneh.
+
+Kekacauan meletus. Pak Brotoseno tergagap tentang energi positif. Perwakilan Kaledonia Baru saling berbisik, tampak lebih terhibur daripada khawatir.
+
+Wira Pedangcahaya, melihat ini sebagai "Ujian Kosmik Terakhir," memutuskan untuk bertindak. "Jangan takut!" serunya. "Excaliborg Biru akan melindungi medan energi tender ini!" Dia mengayunkan pedang mainannya dengan liar. Dalam manuver yang terlalu antusias, ujung pedang biru neon itu mengenai proyektor di langit-langit ruangan.
+
+Terjadi percikan api, diikuti kegelapan sesaat. Ketika lampu darurat menyala redup, proyektor mulai menampilkan serangkaian gambar aneh di layar: grafik penjualan kaos kaki alpukat yang menurun drastis, diagram alir birokrasi PKGJASS yang menyerupai labirin Minotaur, dan – entah bagaimana – foto-foto liburan Pak Brotoseno di pantai Anyer, lengkap dengan topi berbentuk nanas dan celana renang bermotif batik.
+
+Dalam kebingungan berikutnya, Excaliborg Biru terlempar dari tangan Wira dan mendarat dengan bunyi *klontang* plastik di atas meja, tepat mengenai Kalkulator Matematikus Agung 7000 milik Renggo.
+
+Kali ini, ada lebih dari sekadar bunyi *klik*. Terjadi percikan api kedua, lebih terang, berbau ozon dan sedikit seperti plastik terbakar. Layar kalkulator Renggo menyala terang benderang, bukan menampilkan angka, tetapi logo kecil yang Renggo belum pernah lihat sebelumnya: gambar roket mainan tersenyum dengan tulisan "Mainan Ceria Sedunia Tapi Agak Licik Inc." Di bawah logo, teks bergulir muncul:
+
+`**KalkuLink™ Remote Access Deactivated. Target Signal Lost (Excaliborg Unit #80085 Offline). Data Intercept Log Cleared. Thank you for (unwittingly) participating in our market research program!**`
+
+Keheningan menyelimuti ruangan, hanya dipecah oleh suara dengung samar lampu darurat dan bunyi "Zwing!" terakhir yang sekarat dari Excaliborg Biru sebelum benar-benar mati.
+
+Semua orang menatap kalkulator, lalu ke pedang mainan, lalu ke Wira Pedangcahaya yang wajahnya kini sepucat hantu yang baru saja melihat laporan pajaknya.
+
+Ternyata, Kalkulator Matematikus Agung 7000, terutama tombol ungu misteriusnya, adalah remote control rahasia. Dan Excaliborg Biru (serta ribuan pedang mainan sejenis lainnya yang tersebar di seluruh dunia) bukanlah artefak intergalaksi, melainkan alat pengumpul data pasar yang disamarkan dengan sangat buruk (atau sangat brilian, tergantung sudut pandang). Setiap kali Wira mengayunkan pedangnya dan berteriak slogan motivasi, mikrofon tersembunyi di gagangnya merekam reaksi orang-orang, preferensi merek yang disebutkan, atau sekadar keluhan tentang kopi pantry. Tombol ungu di kalkulator Renggo secara tidak sengaja mengaktifkan mode "penerimaan data", mencegat sinyal dari pedang Wira dan mungkin pedang Excaliborg lain di dekatnya (seperti milik putra Jaka Tingkir yang kebetulan sedang bermain di lobi gedung sebelah). Angka-angka "ramalan" itu? Itu adalah data mentah – harga saham dari percakapan bisnis yang tidak sengaja terekam, koordinat dari tag lokasi ponsel terdekat, nomor telepon dari panggilan yang tercegat. Wira Pedangcahaya? Dia hanyalah korban iklan yang terlalu bersemangat, seorang konsultan motivasi yang tanpa sadar menjadi agen riset pasar untuk perusahaan mainan yang sangat, sangat licik.
+
+## Epilog Absurd dan Alpaka Baru
+
+Penyelesaian masalah ini sama absurdnya dengan penyebabnya. Tim hukum dari "Mainan Ceria Sedunia Tapi Agak Licik Inc." tiba tak lama kemudian, mengenakan kostum badut yang tampak tidak nyaman dan membawa map-map berisi perjanjian kerahasiaan dan voucher diskon 20% untuk pembelian pedang mainan berikutnya. Setelah negosiasi yang membingungkan (melibatkan banyak gestur balon dan beberapa pai krim yang nyaris mengenai Pak Brotoseno), masalah hukum itu menguap begitu saja, mungkin tersedot kembali ke dimensi dari mana ide KalkuLink™ berasal.
+
+Anehnya, PKGJASS memenangkan tender Kaledonia Baru. Panitia tender, yang ternyata terdiri dari penggemar berat komedi surealis, menganggap tawaran "80085" sebagai puncak humor bisnis yang berani dan menyegarkan. Mereka bosan dengan proposal setebal kamus dan presentasi PowerPoint yang mematikan jiwa. Tawaran PKGJASS, meskipun secara numerik tidak masuk akal, terasa "jujur dalam keanehannya". Produksi seragam kriket dimulai, meskipun ada sedikit kebingungan awal mengenai apakah warna neon lebih cocok daripada hijau tradisional.
+
+Renggo Pangaribuan sudah muak. Dia muak dengan angka, dengan kaos kaki alpukat, dengan pedang mainan, dengan naga finansial, dan terutama dengan tekanan menjadi nabi kalkulator. Dia mengetik surat pengunduran diri yang singkat dan sopan (menggunakan font Times New Roman, ukuran 12, spasi tunggal, sesuai standar korespondensi bisnis yang benar), meletakkannya di meja Pak Brotoseno (di sebelah piramida orgon), dan berjalan keluar dari kantor PKGJASS untuk terakhir kalinya. Dia membawa serta Matematikus Agung 7000 (yang kini hanya berfungsi sebagai kalkulator biasa, meskipun tombol ungunya masih ada sebagai pengingat bisu) dan, dalam dorongan impulsif yang aneh, mengambil Excaliborg Biru yang tergeletak tak berdaya di sudut ruangan. Sebagai suvenir.
+
+Saat dia melangkah keluar dari gedung ke trotoar yang ramai, Renggo iseng mengayunkan pedang mainan itu. Terdengar suara "Zwing!" yang sangat samar, hampir seperti bisikan elektronik. Tepat pada saat itu, lampu jalan di seberangnya berkedip sekali, lalu padam. Renggo berhenti sejenak, menatap lampu yang mati, lalu ke pedang di tangannya. Dia mengangkat bahu. Mungkin hanya kebetulan. Mungkin hanya bohlam yang sudah tua. Atau mungkin… tidak. Dia menyelipkan pedang itu di bawah lengannya dan terus berjalan, menuju masa depan yang tidak pasti tetapi setidaknya bebas dari ramalan kaos kaki.
+
+Kembali di PKGJASS, Pak Brotoseno memutuskan bahwa energi Wira Pedangcahaya "terlalu kacau". Sebagai gantinya, dia menyewa konsultan motivasi baru: seekor alpaka bernama Fernando yang diklaim bisa membaca aura karyawan melalui analisis mendalam tentang tekstur karpet kantor. Fernando tampak cukup populer, terutama karena dia tidak pernah mencoba membuat siapa pun melakukan pertempuran anggaran dengan stapler.
+
+Wira Pedangcahaya, tidak gentar oleh penyingkapan KalkuLink™, melihat peluang baru. Dia meluncurkan serangkaian seminar online yang sangat sukses berjudul: "Excaliborg Jiwa Anda: Menemukan Kekuatan Tersembunyi dalam Pemanggang Roti dan Peralatan Rumah Tangga Lainnya". Tiketnya terjual habis. Rupanya, banyak orang yang curiga bahwa blender mereka memiliki potensi terpendam.
+
+---
+**Illustration:** "An absurdly chaotic office scene. In the center, a nervous accountant (Renggo) holds a mundane beige calculator displaying '80085'. A flamboyant man in a cheap, sparkly robe (Wira) triumphantly swings a bright blue neon toy sword ('Zwing!' sound effect visible), accidentally hitting a projector hanging from the ceiling, causing sparks. The projector displays bizarre images on the wall: stock charts, nonsensical diagrams, and a photo of a man in a pineapple hat on a beach. Another man in a suit and sunglasses (Jaka Tingkir) bursts into the room yelling, pointing accusingly. In the background, office workers react with panic and confusion amidst overflowing file cabinets and motivational posters. One executive (Pak Brotoseno) beams proudly near a large jade fountain shaped like a cabbage. The overall style is humorous, slightly surreal, reminiscent of a bureaucratic nightmare mixed with low-budget sci-fi."

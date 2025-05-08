@@ -1,0 +1,86 @@
+# Kisruh Legokbubur dan Tragedi Nasi Beraroma Buah
+
+Desa Legokbubur adalah tempat yang, pada sebagian besar hari dalam setahun, berjalan dengan ritme yang membosankan namun menenangkan, seperti dengkuran lembut traktor tua atau suara butiran beras yang diayak perlahan. Namun, setahun sekali, kedamaian ini pecah oleh hiruk-pikuk yang hanya bisa ditandingi oleh pasar malam yang diserbu koloni lebah madu yang kelebihan kafein. Momen ini adalah Festival Harmoni Dua Rasa, sebuah perayaan tahunan yang didedikasikan untuk dua pilar peradaban Legokbubur: semangka dan beras.
+
+Tahun ini, antisipasi mencapai tingkat demam yang biasanya hanya terjadi saat ada diskon besar-besaran deterjen di toko kelontong satu-satunya di desa. Pasalnya, Profesor Agaton Gumble, ilmuwan residen desa yang eksentrik dan rambutnya menyerupai sarang burung yang baru saja dihantam badai kecil, mengumumkan penemuan revolusioner: Beras Wangi Semangka. Sebuah mahakarya kuliner yang, menurut brosur yang dicetaknya sendiri dengan tinta beraroma lavender (karena kehabisan tinta hitam), menjanjikan "simfoni rasa yang akan membuat lidah Anda menari tango dengan gembira."
+
+Namun, seperti kebanyakan hal yang melibatkan Profesor Gumble dan ambisinya yang seringkali melampaui hukum fisika dan akal sehat, masalah pun muncul. Tepat tiga hari sebelum festival dimulai, prototipe Beras Wangi Semangka – satu karung penuh berharga yang dijaga seperti permata mahkota – lenyap dari laboratorium Profesor yang lebih mirip gudang barang rongsokan daripada fasilitas ilmiah.
+
+## Komite Investigasi dan Kegelisahan Gastronomi
+
+Kabar hilangnya beras ajaib itu menyebar lebih cepat daripada gosip terbaru tentang perselingkuhan antar pot bunga di beranda rumah Pak Lurah. Pak Sastro Mendung, Kepala Desa Legokbubur, seorang pria yang hidupnya diatur oleh formulir rangkap tiga dan keyakinan teguh bahwa setiap masalah bisa diselesaikan dengan rapat yang cukup panjang, segera bertindak.
+
+"Ini bencana!" serunya dalam rapat darurat yang diadakan di balai desa, suaranya sedikit teredam oleh kacamata berwarna sepia tebal yang selalu dikenakannya. Bukan karena gaya, tapi karena kondisi langka yang membuatnya sangat tidak nyaman dengan kombinasi warna merah dan hijau secara bersamaan. Melihat semangka utuh, baginya, adalah pengalaman visual yang setara dengan mendengarkan konser gamelan yang dimainkan oleh kucing-kucing yang sedang bertengkar. "Festival terancam! Reputasi kita dipertaruhkan! Saya segera membentuk Komite Investigasi Kehilangan Beras Aroma Semangka, disingkat KIKBAS!"
+
+KIKBAS, seperti komite-komite bentukan Pak Sastro sebelumnya (termasuk Komite Penyelarasan Arah Angin untuk Jemuran dan Komite Standarisasi Ukuran Lubang Donat Kampung), segera terjebak dalam labirin birokrasi ciptaannya sendiri. Rapat pertama dihabiskan untuk memperdebatkan warna map yang paling cocok untuk menyimpan dokumen kasus (diputuskan warna krem pucat, setelah perdebatan sengit tentang apakah kuning telur terlalu 'optimistis' untuk kasus pencurian), jenis penjepit kertas yang ideal (spiral atau lurus?), dan apakah teh atau kopi yang lebih kondusif untuk berpikir investigatif (hasilnya seri, jadi disediakan keduanya, menyebabkan masalah logistik baru).
+
+Sementara KIKBAS sibuk merumuskan 'Prosedur Operasional Standar Interogasi Saksi Potensial Termasuk Unggas dan Mamalia Kecil', kecurigaan di kalangan warga mulai berputar liar.
+
+Tersangka utama, setidaknya di warung kopi Bu Parmi, adalah Ibu Lintang Senja. Juara bertahan tiga kali lomba masak nasi semangka, Ibu Lintang dikenal memiliki ambisi sekokoh batu kali dan senyum semanis sirup jagung yang bisa berubah sepahit empedu dalam sekejap mata jika resepnya ditiru. Kehilangan beras inovatif Profesor Gumble jelas menguntungkannya, membiarkan hidangan 'Nasi Semangka Kejayaan Leluhur'-nya (yang resepnya melibatkan bisikan mantera ke dalam panci dan penggunaan air embun pagi yang dikumpulkan dari daun talas pilihan) kembali tak tertandingi.
+
+"Saya?" desis Ibu Lintang ketika diinterogasi (secara tidak resmi) oleh dua anggota KIKBAS yang berhasil menyelinap keluar dari rapat pembahasan font untuk kop surat laporan. "Mencuri beras itu? Cih! Karya saya adalah seni sejati, bukan trik murahan laboratorium! Kalau saya mau menang, saya akan menang dengan keahlian, bukan pencurian!" Namun, kedutan aneh di sudut matanya dan fakta bahwa ia baru saja membeli sepuluh kilogram semangka jenis 'Merah Delima Tanpa Biji Super Jumbo' membuat beberapa alis terangkat.
+
+Teori lain menunjuk ke desa tetangga, Garing Kering. Hubungan Legokbubur dan Garing Kering selalu diwarnai persaingan sengit, konon berawal seabad lalu akibat sengketa resep acar kulit semangka terenak se-kecamatan. Mencuri beras inovatif Legokbubur akan menjadi kudeta telak bagi Garing Kering dalam perang dingin kuliner mereka. Pak Sastro bahkan sempat mengusulkan pengiriman nota protes diplomatik resmi, ditulis di atas kertas daur ulang kulit pisang untuk menunjukkan keprihatinan lingkungan sekaligus superioritas moral, namun ide itu tertahan di Sub-Komite Pemilihan Kata Sapaan yang Tepat.
+
+Lalu ada Ciko, seekor musang lokal dengan kecerdasan yang mengkhawatirkan dan reputasi sebagai kleptomania barang berkilau. Karung beras Profesor Gumble, yang terbuat dari bahan sintetis perak mengkilap (karena Profesor percaya itu bisa 'memantulkan energi kosmik positif ke dalam butiran beras'), jelas masuk dalam kategori target Ciko. Beberapa warga bersumpah melihat Ciko menyelinap di dekat laboratorium malam itu, meskipun kesaksian mereka sedikit diragukan karena mereka juga mengklaim Ciko memakai topi fedora kecil dan bersiul lagu keroncong. Narator cerita ini sendiri mendapatkan informasi tentang Ciko dari sumber anonim yang hanya mau dibayar dengan biji bunga matahari kualitas premium, jadi kebenarannya mungkin sedikit... berbumbu.
+
+## Eksperimen Gagal dan Alergi Aneh
+
+Profesor Agaton Gumble sendiri tampaknya tidak terlalu terganggu oleh kehilangan itu. Ia lebih sibuk mencoba menyempurnakan penemuan terbarunya yang lain: alat pembuat jus semangka otomatis yang ditenagai oleh hamster yang berlari di roda, yang sejauh ini lebih banyak menghasilkan percikan jus ke langit-langit daripada ke dalam gelas.
+
+"Hilang? Ah, ya, beras itu," gumamnya ketika dikunjungi KIKBAS (yang akhirnya berhasil menyepakati format laporan awal). "Sayang sekali. Itu batch yang menjanjikan. Aroma semangkanya benar-benar... *meledak*. Mungkin terlalu meledak? Saya menambahkan sedikit ekstrak 'Kebahagiaan Murni' dari bunga matahari liar yang tumbuh di belakang gudang. Mungkin itu kuncinya?"
+
+Laboratorium Profesor Gumble adalah pemandangan yang menakjubkan sekaligus membingungkan. Blender dapur dimodifikasi dengan antena parabola kecil. Mikroskop terhubung ke pemanggang roti. Ada diagram rumit di papan tulis yang tampaknya menggambarkan struktur molekul nasi yang sedang berdebat filosofis dengan atom semangka. Di sudut, tumpukan buku resep kuno bersanding dengan jurnal fisika kuantum dan majalah gosip selebriti. Salah satu buku resep, yang sampulnya terbuat dari kulit semangka kering yang anehnya awet, terbuka di halaman berjudul "Ramuan Nasi Euforia Bulan Purnama" – sebuah detail yang luput dari perhatian tim KIKBAS yang lebih fokus pada sidik jari di gagang pintu (yang ternyata milik seekor cicak).
+
+Sementara itu, Pak Sastro terus berjuang dengan penyelidikannya, terhambat oleh 'kondisi visual'-nya. Saat memeriksa TKP di laboratorium Profesor, kacamata sepianya membuatnya salah mengira tumpahan jus bit (sisa eksperimen 'Sup Bit Rasa Permen Karet') sebagai noda darah, memicu kepanikan singkat dan pengisian Formulir Laporan Potensi Tindak Kekerasan Skala Kecil (Formulir 7B-Rev 4). Ketika ditunjukkan sepotong kulit semangka sebagai barang bukti potensial, ia menggambarkannya dalam laporannya sebagai "objek melengkung berwarna abu-abu kecoklatan yang mencurigakan, mungkin bagian dari cangkang kura-kura alien." Alerginya, yang biasanya hanya menjadi gangguan kecil saat piknik desa, kini menjadi penghalang investigasi yang signifikan.
+
+## Gejala Aneh dan Sabotase Kuliner
+
+Di tengah kebingungan mencari beras yang hilang, beberapa warga Legokbubur mulai menunjukkan perilaku yang... tidak biasa. Pak Bejo, petani singkong yang pendiam, tiba-tiba mulai menulis puisi cinta yang sangat mendalam untuk gerobak dorongnya setelah sarapan nasi putih biasa (yang ia yakini mungkin sedikit terkontaminasi sisa sampel Profesor yang tercecer). Bu Minah, penjual jamu gendong, tertangkap basah sedang mencoba memanjat tiang listrik sambil menyanyikan lagu tentang manfaat jus semangka untuk kesehatan spiritual.
+
+Gejala-gejala ini awalnya dianggap sebagai efek samping dari stres pra-festival, atau mungkin karena Bu Minah memang selalu sedikit eksentrik setelah minum jamu racikannya sendiri. Tidak ada yang menghubungkannya dengan sampel Beras Wangi Semangka yang sempat dibagikan Profesor Gumble dalam jumlah sangat kecil kepada beberapa tetangga dekatnya seminggu sebelum hilang – sebagai 'uji coba rasa beta', katanya. Narator, yang kebetulan mencoba sejumput kecil (demi riset jurnalistik, tentu saja), hanya merasa sedikit lebih sentimental terhadap sendok garpu favoritnya, tapi menganggap itu hal normal.
+
+Festival Harmoni Dua Rasa akhirnya tetap dimulai, meskipun tanpa bintang utamanya. Lomba masak nasi semangka menjadi ajang persaingan brutal. Ibu Lintang Senja, dengan tatapan mata seorang jenderal yang memimpin pasukan ke medan perang terakhir, menyajikan 'Simfoni Merah Putih di Atas Awan Ketan'. Pesaingnya, Pak Karso dari blok sebelah, mencoba membalas dengan 'Ledakan Rasa Tropis Beras Merah Berendam Jus Semangka Naga', yang presentasinya melibatkan kepulan asap dari *dry ice* dan patung kecil dewa padi yang terbuat dari mentimun. Sabotase halus merajalela: garam yang tiba-tiba jadi gula, lada yang diganti bubuk cabai terpedas di dunia, bahkan seekor ayam hidup yang secara misterius muncul di dalam panci kukus salah satu peserta.
+
+Lomba ukir semangka juga tak kalah kacau. Alih-alih menghasilkan karya seni buah yang indah, hasilnya lebih mirip parade monster prasejarah berwarna hijau dan merah. Semangka diukir menjadi bentuk-bentuk absurd: gurita berkepala nanas, alien bermata tiga yang tersenyum miring, bahkan replika kantor balai desa yang sedikit penyok. Pemenangnya adalah ukiran semangka raksasa berbentuk... yah, tidak ada yang benar-benar yakin itu bentuk apa, tapi ukurannya sangat mengesankan dan detailnya rumit, meskipun sedikit mengganggu.
+
+## Penemuan dan Kekacauan Emosional Massal
+
+Di tengah hiruk-pikuk final lomba masak, ketika juri sedang berdebat sengit apakah rasa 'sedikit seperti kaus kaki basah' adalah fitur yang disengaja atau kecelakaan, seorang bocah kecil yang sedang bermain petak umpet berteriak dari dekat panggung lomba ukir.
+
+"Ada karung aneh di dalam semangka raksasa ini!"
+
+Semua mata tertuju pada ukiran semangka misterius pemenang lomba. Dengan susah payah, beberapa warga membelah buah raksasa itu. Dan di dalamnya, tersembunyi di antara daging buah merah berair dan biji-biji hitam, tergeletaklah sebuah karung perak mengkilap. Beras Wangi Semangka telah ditemukan!
+
+Siapa yang menyembunyikannya di sana? Misteri itu langsung terlupakan oleh kegembiraan penemuan kembali. Profesor Gumble, yang dipanggil dari eksperimen terbarunya (mencoba mengajari bebek berhitung mundur), tampak bingung tapi senang. "Ah, baguslah ketemu!" katanya. "Saya sempat berpikir mungkin saya tidak sengaja menggunakannya untuk mengisi bantal leher saya."
+
+Pak Sastro, meskipun lega, segera memerintahkan pengisian Formulir Penemuan Kembali Barang Hilang (Formulir 12C, dengan lampiran sketsa lokasi penemuan). Ia memutuskan, dalam semangat festival, beras itu harus segera dimasak dan dibagikan kepada semua orang sebagai puncak perayaan.
+
+Keputusan inilah yang mengubah Festival Harmoni Dua Rasa dari sekadar kacau menjadi legendaris dalam sejarah kekonyolan Legokbubur.
+
+Nasi dari Beras Wangi Semangka itu memang luar biasa. Aromanya memenuhi udara, campuran wangi pandan, melati, dan tentu saja, semangka segar yang baru dipotong. Rasanya… tak terlukiskan. Lembut, manis, gurih, dengan sentuhan akhir buah yang mengejutkan namun menyenangkan. Warga desa menyantapnya dengan lahap.
+
+Lalu, efeknya dimulai.
+
+Perlahan, tapi pasti. Bu Parmi, pemilik warung kopi yang terkenal keras hati, tiba-tiba mulai menangis tersedu-sedu saat melihat taplak meja berwarna merah. Bukan tangisan sedih, tapi tangisan haru yang mendalam, seolah taplak itu adalah pahlawan perang yang baru kembali. Pak Karso, yang tadinya muram karena kalah lomba masak, mulai tertawa terbahak-bahak setiap kali melihat sesuatu berwarna hijau – daun, botol limun, bahkan ingus anak kecil yang kebetulan lewat.
+
+Dalam hitungan menit, balai desa dan lapangan sekitarnya berubah menjadi zona melodrama massal. Orang-orang menangis histeris melihat tomat ceri di piring salad, tertawa tak terkendali pada warna rumput, menjadi sangat puitis tentang keindahan geometris pola batik Pak Lurah, atau menyatakan cinta abadi pada tiang bendera. Emosi meledak tak terkendali, dipicu oleh spektrum warna merah dan hijau. Itu adalah simfoni tawa dan air mata yang paling absurd yang pernah ada.
+
+## Resolusi Sepia dan Warisan Emosional
+
+Di tengah kekacauan itu, hanya satu orang yang tampak tenang: Pak Sastro Mendung. Berkat kacamata sepianya, ia kebal dari pemicu warna. Baginya, dunia tetap berwarna krem, coklat, dan abu-abu yang menenangkan. Ia melihat warganya berpelukan dengan pohon pisang sambil menangis, atau mencoba melakukan tarian interpretatif tentang kesedihan sebuah sendok, dengan kebingungan yang perlahan berubah menjadi pemahaman.
+
+"Profesor!" panggilnya, menarik lengan Agaton Gumble yang sedang asyik terkikik melihat warna kemejanya sendiri di cermin. "Ekstrak bunga matahari liar itu! Yang di belakang gudang! Apakah warnanya... mencolok?"
+
+Profesor Gumble, di sela tawanya, berhasil mengangguk. "Merah menyala dan hijau cemerlang, Pak Kades! Indah sekali! Seperti... seperti jiwa semesta yang sedang bersin!"
+
+Saat itulah Pak Sastro menyadarinya. Alerginya! Ketidaknyamanannya terhadap kombinasi merah dan hijau selama ini bukanlah alergi biasa. Itu adalah reaksi tingkat rendah terhadap serbuk sari bunga liar aneh yang sama, yang entah bagaimana terbawa angin ke sawah tempat Profesor Gumble menanam padi eksperimennya, dan bereaksi tak terduga dengan proses 'infusi aroma semangka'-nya. Bertahun-tahun terpapar dosis rendah telah membuatnya kebal terhadap efek emosional penuh yang kini melanda desanya. Detail kecil yang dianggap sekadar keunikan pribadi, ternyata adalah kunci dari seluruh kekacauan ini.
+
+Solusi? Tidak ada penawar instan. Namun, Pak Sastro, dengan ketenangan birokratisnya, berhasil mengorganisir sebuah 'Sesi Pendinginan Emosional Massal' menggunakan musik gamelan yang temponya diperlambat secara drastis dan pembagian air putih dalam gelas berwarna netral. Efeknya perlahan mereda seiring nasi dicerna, meninggalkan warga desa dengan perasaan lelah, sedikit bingung, dan kenangan kabur tentang mengapa mereka tiba-tiba merasa sangat terikat secara emosional dengan pot gerabah.
+
+Anehnya, insiden itu tidak membuat Legokbubur trauma. Sebaliknya, desa itu menjadi terkenal. Turis berdatangan, penasaran ingin mencoba 'Wisata Emosi Beras Semangka' (meskipun produksinya diatur sangat ketat dan hanya disajikan dalam dosis mikro di bawah pengawasan Komite Pengendalian Dampak Emosional Pangan). Profesor Gumble, setelah mengisi setumpuk formulir permohonan maaf dan laporan insiden setebal bantal, secara mengejutkan malah menerima penghargaan inovasi daerah (kategori 'Potensi Tak Terduga'). Ibu Lintang Senja memenangkan lomba masak tahun berikutnya dengan hidangan bernama 'Nasi Pelukan Hangat dalam Dekapan Semangka Senja', yang konon bisa membuat juri paling sinis pun menitikkan air mata bahagia (atau mungkin karena bawangnya terlalu banyak).
+
+Dan Ciko si musang? Dia dilaporkan terakhir terlihat sedang mencoba menukar karung perak kosong dengan sebongkah keju tua di pasar gelap hewan pengerat. Kisah Beras Wangi Semangka menjadi legenda, pengingat abadi bahwa di Legokbubur, bahkan hal sesederhana nasi dan semangka bisa berubah menjadi petualangan absurd yang penuh tawa, air mata, dan banyak sekali formulir. Narator sendiri masih sedikit curiga setiap kali makan nasi, berjaga-jaga kalau tiba-tiba merasa ingin menulis ode untuk sendoknya lagi. Atau mungkin itu hanya efek samping dari terlalu banyak berpikir tentang semangka. Siapa tahu?
+
+---
+**Illustration:** "An absurdly chaotic village festival scene in Indonesia. People are reacting with exaggerated emotions: one man weeps dramatically at a red tablecloth, another laughs hysterically at a green leaf, a woman tries to hug a banana tree emotionally. In the center, a man wearing thick sepia-tinted glasses (Pak Sastro) looks calmly confused amidst the pandemonium, holding a bureaucratic form. Scattered around are remnants of watermelon and rice dishes. Style: whimsical, slightly cartoonish, reminiscent of chaotic illustrations."

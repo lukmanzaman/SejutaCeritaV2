@@ -1,0 +1,84 @@
+# Fenomena Filamen Hijau di Neraca Keuangan Pribadi
+
+## Prolog: Sebuah Pengantar pada Ketertiban dan Kengerian Kecil
+
+Purnomo Klemperer adalah seorang pria yang percaya pada kekuatan angka, keteraturan kolom, dan ketenangan jiwa yang hanya bisa didapatkan dari neraca keuangan pribadi yang seimbang sempurna hingga sen terakhir. Hidupnya adalah simfoni presisi yang tenang, diorkestrasi oleh jadwal yang kaku, preferensi teh chamomile pada pukul 16:07 tepat (tidak lebih, tidak kurang, karena fluktuasi waktu dapat menyebabkan riak ketidakpastian dalam kosmos pribadinya), dan kebencian mendalam terhadap segala sesuatu yang bersifat spontan, berantakan, atau, surga melarang, *biologis* dan tidak terencana. Apartemennya di Jalan Dedalu Senja nomor 7B adalah kuil minimalisme steril; bahkan debu pun tampaknya terlalu malu untuk berlama-lama di permukaan yang diseka Purnomo tiga kali sehari dengan larutan pembersih yang komposisi kimianya ia hafal.
+
+Namun, pada suatu Selasa pagi yang seharusnya biasa saja – hari yang didedikasikan untuk rekonsiliasi pengeluaran belanja bahan makanan minggu sebelumnya – alam semesta memutuskan untuk melemparkan kunci pas organik yang licin dan berwarna hijau ke dalam mesin keteraturan Purnomo yang berjalan mulus.
+
+Semuanya dimulai dengan buku catatan. Bukan sembarang buku catatan, tentu saja. Ini adalah Buku Besar Pengeluaran Pribadi Merk "Presisi Abadi", model LX-7, dengan sampul karton tebal berwarna abu-abu kusam (warna yang menurut Purnomo paling menenangkan karena minim stimulasi visual), kertas bergaris halus dengan jarak antar garis 7mm standar ISO 216, dan tulang punggung yang dijahit dengan benang nilon berkekuatan tinggi. Di buku inilah Purnomo mencatat setiap rupiah yang keluar dari dompetnya, dari pembelian sebungkus permen pelega tenggorokan rasa mentol (Rp 3.500, dicatat dengan kode kategori "Kesehatan & Kebutuhan Minor Tak Terduga") hingga cicilan bulanan untuk ensiklopedia dua puluh empat jilid tentang sejarah penjepit kertas (Rp 112.850, kode "Pengembangan Diri & Investasi Pengetahuan Kantor").
+
+Pada Selasa pagi itu, setelah dengan cermat mencatat pembelian lima ratus buah klip kertas ukuran standar (Rp 18.000, kode "Perlengkapan Kantor Esensial - Non-Stapler"), Purnomo melihatnya. Di sudut kanan bawah halaman 37, tepat di bawah catatan tentang klip kertas, ada noda kehijauan. Bukan noda tinta biasa, bukan pula bekas tumpahan teh chamomile (hal yang tak terbayangkan). Noda itu tampak... hidup. Berfilamen. Seperti miniatur karpet lumut yang memutuskan untuk menggelar piknik di atas kolom debetnya.
+
+Purnomo membeku. Jantungnya, yang biasanya berdetak dengan keteraturan metronom, mulai melakukan tarian cha-cha panik di dalam rongga dadanya. Dia mendekatkan wajahnya, kacamatanya hampir menyentuh kertas. Itu jelas bukan jamur kertas biasa. Warnanya terlalu cerah, terlalu *hijau*, dan strukturnya tampak kompleks, hampir... disengaja. Dan yang lebih aneh lagi, ada aroma samar yang menguar darinya. Bukan aroma apek atau lembap yang biasa diasosiasikan dengan pertumbuhan biologis tak diundang, melainkan aroma hangat dan nyaman seperti roti panggang yang baru diolesi mentega.
+
+Dengan tangan gemetar, Purnomo mengambil penghapus pensil terdekat – sebuah artefak presisi buatan Jerman yang dirancang untuk menghilangkan grafit tanpa merusak serat kertas – dan mencoba menghapus noda hijau itu. Hasilnya? Filamen hijau itu hanya sedikit tercoreng, meninggalkan jejak kehijauan samar seperti hantu botanikal, dan aroma roti panggang mentega menjadi sedikit lebih kuat. Kepanikan Purnomo meningkat dari level "ketidaknyamanan minor" menjadi "alarm eksistensial tingkat rendah".
+
+## Intervensi Ilmiah dan Teori-Teori Liar
+
+Ketidakmampuan Purnomo untuk mengatasi anomali hijau ini dengan alat-alat keteraturan standarnya (penghapus, penggaris untuk mencoba mengikisnya, bahkan tatapan tajam yang biasanya cukup untuk membuat tukang pos mundur teratur) memaksanya melakukan sesuatu yang sangat ia benci: mencari bantuan dari luar, terutama dari sumber yang terkenal tidak teratur dan eksentrik. Sumber itu adalah tetangga sebelahnya di 7A, Profesor Algedon von Grünen.
+
+Profesor von Grünen adalah seorang ahli fikologi – studi tentang ganggang – yang reputasinya di kalangan komunitas ilmiah sama kaburnya dengan air kolam yang paling ia sukai untuk diteliti. Dia adalah pria jangkung kurus dengan rambut putih acak-acakan yang tampaknya menentang gravitasi, mata yang berbinar dengan antusiasme manik terhadap segala sesuatu yang berlendir dan fotosintetik, dan kebiasaan mengenakan jas lab putih yang, ironisnya, ditumbuhi bercak-bercak lumut dan ganggang *asli*. ("Kamuflase lapangan, mein lieber Purnomo! Harus menyatu dengan subjek penelitian!" jelasnya suatu kali, tanpa sedikit pun ironi). Aksennya adalah perpaduan membingungkan antara presisi Jermanik dan lengkingan Sunda yang muncul entah dari mana.
+
+Dengan sangat enggan, membawa buku catatan terkutuk itu seolah-olah membawa bom waktu biologis, Purnomo mengetuk pintu apartemen 7A, yang dihiasi dengan plakat kuningan bertuliskan "Laboratorium Mikro-Flora von Grünen: Harap Lepas Alas Kaki dan Jangan Mengganggu Proses Osmosis".
+
+Pintu terbuka dengan derit dramatis, mengungkapkan Profesor von Grünen yang sedang memegang tabung reaksi berisi cairan hijau keruh dengan tatapan penuh kasih sayang. "Ah, Herr Klemperer! Sungguh suatu kebetulan kosmik! Anda datang tepat saat Klorela-7 saya sedang menunjukkan tanda-tanda pembelahan sel yang menjanjikan! Ada perlu apa? Apakah Anda akhirnya memutuskan untuk mencoba suplemen spirulina buatan saya?"
+
+Purnomo, mengabaikan tawaran suplemen yang berbau seperti kaus kaki basah, dengan hati-hati menunjukkan halaman 37 di buku catatannya. "Profesor," katanya dengan suara tercekat, "Ada... sesuatu... di buku saya."
+
+Mata Profesor von Grünen melebar. Dia merebut buku catatan itu dari tangan Purnomo dengan kecepatan yang mengejutkan, hampir menjatuhkan tabung reaksi Klorela-7 kesayangannya. Dia mengeluarkan kaca pembesar seukuran piring kecil dari saku jas labnya yang berlumut dan mulai memeriksa filamen hijau itu dengan intensitas seorang ahli permata yang menemukan berlian Hope di dalam keripik kentang.
+
+"Faszinierend! Luar biasa!" seru Profesor, aroma roti panggang mentega dari buku catatan kini bercampur dengan aroma samar kolam dari jas labnya. "Struktur selnya tidak biasa! Kloroplasnya... oh, kloroplasnya bernyanyi! Ini bukan spesies terestrial yang saya kenal! Mungkinkah ini *Xenophycus bibliotheca*, ganggang antarplanet yang rumornya menumpang asteroid dan hanya tumbuh subur di selulosa yang diresapi dengan data numerik?"
+
+Purnomo hanya bisa menatap kosong. "Antarplanet? Profesor, ini buku catatan pengeluaran saya. Saya baru saja mencatat pembelian klip kertas."
+
+"Justru itu!" sahut Profesor dengan gembira. "Energi kuantum dari tindakan pencatatan yang monoton! Mungkin getaran frekuensi rendah dari kebosanan terkonsentrasi Anda telah membuka portal mikro ke dimensi alga! Atau mungkin spora dari roti panggang mentega yang Anda makan minggu lalu?"
+
+Selama beberapa minggu berikutnya, apartemen Purnomo yang tadinya steril berubah menjadi cabang tidak resmi dari Laboratorium Mikro-Flora von Grünen. Profesor membawa berbagai peralatan aneh: mikroskop yang terhubung ke pemutar piringan hitam ("Untuk menganalisis respons getaran sonik ganggang!"), serangkaian botol semprot berisi berbagai nutrisi alga ("Yang ini kaldu tulang ikan sarden fermentasi, favorit *Nostoc commune*!"), dan bahkan sebuah alat musik tiup aneh yang terbuat dari bambu dan tabung reaksi yang diklaim Profesor dapat menghasilkan "frekuensi harmonik alga primer".
+
+Yang mereka temukan adalah bahwa ganggang itu tampaknya bereaksi terhadap *isi* catatan Purnomo. Setelah Purnomo mencatat biaya langganan tahunan majalah "Dunia Stapler" (Rp 250.000, kode "Publikasi Profesional & Riset Mekanisme Pengikat"), ganggang itu tumbuh sedikit lebih lebat, aromanya menjadi lebih kuat. Ketika dia mencatat denda parkir karena lupa memindahkan mobilnya tepat tiga menit setelah meteran habis (Rp 75.000, kode "Kelalaian Pribadi & Denda Administratif Tak Terhindarkan"), ganggang itu tampak sedikit menyusut dan warnanya sedikit memudar.
+
+"Eureka!" pekik Profesor pada suatu sore, setelah Purnomo mencatat pembelian sebungkus teh chamomile (Rp 22.500, kode "Minuman Rutin & Penunjang Ketenangan"). "Ganggang ini memakan kebosanan! Semakin membosankan dan rutin catatan Anda, semakin subur ia tumbuh! Denda parkir itu memiliki unsur drama kecil, sedikit penyimpangan dari norma, sehingga ia tidak menyukainya!"
+
+Teori ini, meskipun terdengar gila, tampaknya konsisten. Purnomo, dalam keputusasaannya, mencoba melakukan eksperimen. Dia mencoba mencatat sesuatu yang "menarik". "Membeli... kaus kaki baru," tulisnya dengan ragu. "Warna... biru tua. Bahan... campuran katun-poliester. Diskon 10%." Ganggang itu tidak bergeming. Rupanya, standar "menarik" bagi ganggang ini jauh lebih tinggi daripada petualangan tekstil Purnomo.
+
+Sementara itu, Profesor von Grünen terus mengajukan teori-teori yang semakin liar, masing-masing lebih tidak mungkin dari yang sebelumnya. "Mungkin ini simbiosis! Anda memberinya data numerik yang membosankan, dia memberi Anda... aroma roti panggang?" Atau, "Bisa jadi ini adalah bentuk kecerdasan kolektif alga yang mencoba berkomunikasi melalui media yang paling Anda pahami: buku besar!" Setiap teori baru diumumkan dengan penuh semangat, membuat Purnomo semakin bingung dan putus asa, mengalihkan perhatian dari petunjuk-petunjuk halus yang mungkin terlewatkan.
+
+## Anomali Ungu dan Keputusasaan Beraroma Roti
+
+Situasi memburuk. Ganggang itu terus tumbuh. Tidak lagi terbatas pada sudut halaman, filamen hijau beraroma roti panggang itu mulai merayap ke margin, melilit angka-angka, dan bahkan membentuk pola-pola aneh yang samar-samar menyerupai diagram alir organisasi atau grafik pai. Buku catatan itu menjadi berat dan lembap. Purnomo mulai menyembunyikannya di dalam kotak kue kaleng bekas setiap kali ada tamu (yang jarang terjadi) atau petugas sensus tahunan yang terlalu ingin tahu (yang sayangnya sering terjadi).
+
+"Kita harus melakukan sesuatu yang drastis!" kata Purnomo pada suatu malam, menatap buku catatan yang sekarang lebih mirip terarium daripada alat akuntansi. Ganggang itu telah mencapai halaman 50, tepat setelah catatan pembelian satu set perangko edisi terbatas bergambar jenis-jenis jamur lendir nasional (Rp 45.000, kode "Filateli & Kepentingan Botani Minor").
+
+Profesor von Grünen mengangguk setuju, matanya bersinar. "Drastis, ya! Saya punya ide! Bagaimana jika kita mencoba *mengejutkannya*? Memberinya input yang sama sekali tidak terduga, sesuatu yang di luar paradigma numerik-membosankannya?"
+
+Maka dimulailah serangkaian upaya putus asa yang semakin absurd. Mereka mencoba membacakan puisi Vogon palsu ke buku catatan (ganggang itu tampak sedikit menggeliat, mungkin karena kualitas puisinya yang memang buruk). Mereka mencoba memutarkan musik tekno keras (tidak ada reaksi, kecuali keluhan dari tetangga di lantai bawah). Mereka bahkan mencoba membekukan buku catatan itu di dalam freezer Purnomo selama semalam, di antara kantong kacang polong beku dan es batu berbentuk penguin. Hasilnya? Ganggang itu hanya tampak sedikit lebih segar keesokan paginya, seolah baru saja menikmati spa kriogenik, dan aroma roti panggangnya kini memiliki sedikit *hint* mentol dari permen yang pernah Purnomo catat.
+
+Di tengah kekacauan ini, Purnomo teringat sesuatu. Beberapa minggu sebelumnya, jauh sebelum invasi alga dimulai, dia melakukan pembelian yang sangat tidak biasa baginya. Toko alat tulis langganannya sedang mengadakan obral cuci gudang, dan dia tergoda (kata yang jarang ada dalam leksikon Purnomo) untuk membeli sebotol tinta *ungu neon*. Warnanya begitu mencolok, begitu tidak akuntan-sentris, tapi harganya diskon 70%. Dia mencatatnya di buku catatan itu: "Tinta Fountain Pen, Ungu Neon, Merk 'Kilau Galaksi', 1 botol, Rp 15.000 (Diskon Spesial), kode 'Perlengkapan Tulis Eksperimental & Potensi Kesalahan Pembelian'". Catatan itu ada di halaman 23, jauh sebelum ganggang pertama muncul di halaman 37. Tinta itu sendiri teronggok di sudut mejanya, belum dibuka, sumber rasa malu estetika kecil setiap kali Purnomo meliriknya.
+
+Malam itu, dalam puncak keputusasaan, ketika ganggang itu tampak mengancam untuk melompat dari halaman dan mulai mengkolonisasi taplak mejanya, Purnomo menatap botol tinta ungu neon itu. Sebuah ide gila, lahir dari kelelahan dan paparan berlebihan terhadap teori Profesor von Grünen, muncul di benaknya.
+
+"Profesor," kata Purnomo dengan suara serak, "Bagaimana jika... bagaimana jika kita memberinya... warna?"
+
+Profesor tampak bingung sejenak, lalu matanya berbinar lagi. "Warna! Tentu saja! Spektrum visual! Mungkin ia kekurangan foton pada panjang gelombang tertentu! Brilian, Herr Klemperer! Logika Anda terkadang mengejutkan!"
+
+Tanpa pikir panjang lagi, Purnomo membuka botol tinta ungu neon itu. Cairan kental berwarna ungu terang yang hampir menyilaukan itu berbau samar seperti buah beri sintetis. Dengan tangan yang tidak lagi gemetar karena panik, melainkan karena semacam kepasrahan absurd, Purnomo dengan hati-hati menuangkan sedikit tinta ungu itu ke halaman yang paling parah ditumbuhi ganggang.
+
+Apa yang terjadi selanjutnya tidak terduga.
+
+Alih-alih menolak atau mengabaikan cairan asing itu, ganggang hijau itu tampak... *menyerapnya*. Filamen-filamen hijau mulai berdenyut pelan, dan secara bertahap, warna hijau cerah itu mulai berubah. Dari tepi ke tengah, seperti efek cat air terbalik, warna ungu neon menyebar ke seluruh massa ganggang. Dalam beberapa menit, seluruh koloni ganggang di halaman itu telah berubah menjadi ungu cerah yang semarak, berkilauan di bawah cahaya lampu meja Purnomo.
+
+Dan kemudian, hal yang paling menakjubkan terjadi. Pertumbuhannya berhenti. Benar-benar berhenti. Ganggang ungu itu tetap ada, tetapi tidak lagi merayap, tidak lagi meluas. Ia hanya diam di sana, ungu dan bersemangat, memancarkan aroma roti panggang mentega yang sekarang entah bagaimana terasa lebih... eksotis.
+
+Purnomo dan Profesor von Grünen saling pandang, terdiam.
+
+"Luar biasa," bisik Profesor akhirnya. "Tampaknya... ia menyukainya. Pigmen ungu neon itu... mungkin mengandung semacam... nutrisi estetika yang hilang? Atau mungkin ia alergi terhadap monotonitas warna hijau itu sendiri setelah sekian lama?" Dia mengeluarkan buku catatannya sendiri (yang terbuat dari kertas daur ulang rumput laut) dan mulai mencatat dengan panik. "Hipotesis baru: *Alga Chromaticus Tediumii* – spesies yang berkembang biak karena kebosanan tetapi mendambakan stimulasi visual spektrum tinggi! Potensi aplikasi untuk dekorasi kantor yang membosankan tidak terbatas!"
+
+Purnomo menatap buku catatannya yang sekarang sebagian besar berwarna ungu dan beraroma aneh. Keteraturan abu-abunya telah rusak selamanya. Tapi, anehnya, dia tidak merasa panik lagi. Mungkin sedikit... geli. Dia mengambil penanya, mencelupkannya ke dalam tinta hitam standarnya (dia tidak akan pernah benar-benar menggunakan tinta ungu itu untuk mencatat), dan di bawah massa ganggang ungu yang tenang, dia membuat catatan baru:
+
+"Eksperimen Pengendalian Pertumbuhan Alga Tak Terduga: Sukses (sementara?). Biaya: Satu botol tinta ungu neon (Rp 15.000). Status Buku Besar: Stabil tapi secara estetika dipertanyakan. Aroma: Roti panggang mentega dengan hint buah beri sintetis. Kode: Insiden Aneh & Resolusi Tak Terduga."
+
+Ganggang ungu itu tidak bereaksi. Purnomo Klemperer, pria yang hidup untuk keteraturan, sekarang memiliki artefak kekacauan berwarna ungu di jantung sistem keuangannya. Dan entah kenapa, dunia terasa sedikit lebih... menarik. Meskipun dia mungkin tidak akan pernah mengakuinya.
+
+---
+**Illustration:** "An extremely neat, sterile accountant's office. On the desk lies a thick, grey accounting ledger book wide open. However, vibrant, almost glowing purple algae are growing thickly across the pages, spilling slightly onto the desk. The algae look bizarrely beautiful, like a neon purple moss. Next to the book is a small, spilled bottle of bright neon purple ink. Standing beside the desk are two men: one is a prim, horrified-looking accountant in glasses (Purnomo), staring wide-eyed at the purple algae. The other is an eccentric, wild-haired scientist (Professor von Grünen) in a lab coat stained with actual green moss, peering excitedly at the purple algae through a comically large magnifying glass. Wisps of steam smelling faintly of buttered toast should seem to emanate from the algae-covered book. Style: Absurdist, slightly cartoonish realism, reminiscent of humorous sci-fi book covers."

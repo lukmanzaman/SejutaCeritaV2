@@ -1,0 +1,118 @@
+# Piala Emas Pangkal Pinang dan Paradox Pakan Pipit
+
+Di kota yang terkenal karena tiga hal—kemacetan lalu lintasnya yang legendaris, populasi kucing liar yang secara statistik mustahil, dan Kejuaraan Balap Merpati Antar-Kelurahan "Pangkal Pinang Emas"—hari besar itu akhirnya tiba. Matahari menggantung di langit seperti kuning telur yang ragu-ragu, seolah tidak yakin apakah ia ingin menyaksikan tontonan yang akan berlangsung atau lebih baik kembali tidur. Di pusat alun-alun kota, di atas panggung yang dibangun semalam oleh kru yang tampak lebih tertarik pada filosofi eksistensial daripada presisi struktural, berdiri objek pemujaan hari itu: Piala Pangkal Pinang Emas.
+
+Piala itu sendiri adalah sebuah karya seni yang... dipertanyakan. Tingginya sekitar dua meter, terbuat dari logam campuran yang berkilauan mencurigakan (gosip menyebutkan itu adalah campuran kuningan bekas, timah solder, dan sedikit plutonium sisa perang dingin yang ditemukan di pasar loak), dan berbentuk seperti seekor merpati yang sedang mencoba melakukan yoga pose 'Pohon Terbalik' sambil secara bersamaan mencoba menelan nanas utuh. Ia besar, ia mencolok, dan ia memiliki kecenderungan aneh untuk mengeluarkan dengungan rendah bernada C kres minor tepat pada pukul 3:17 sore setiap hari Kamis.
+
+Mengawasi persiapan akhir dengan ekspresi campuran antara kepanikan eksistensial dan gangguan pencernaan adalah Pramoedya Ananta Nurdin, atau Pak Pram, sebagaimana ia dikenal oleh mereka yang cukup malang untuk harus berurusan dengannya secara teratur. Pak Pram adalah Ketua Komite Penyelenggara, Pelaksana, dan Pengawas Protokol Higienis Merpati (KP4HM), sebuah badan yang keberadaannya merupakan bukti nyata bahwa birokrasi dapat berkembang biak lebih cepat dari ganggang di kolam yang terabaikan. Pak Pram memegang sebuah clipboard yang tebalnya menyaingi novel perang dan damai, dipenuhi dengan peraturan, sub-peraturan, amandemen, dan catatan kaki yang ditulis dengan font mikroskopis. Obsesinya saat ini adalah Bab 17b, sub-bagian Kappa-9: Standarisasi Pakan Pra-Lomba.
+
+"Tidak, tidak, tidak!" serunya, menusuk-nusuk udara dengan pena ballpoint murah. "Jarak minimum antar sangkar harus 1,78 meter, bukan 1,775! Apakah Anda ingin menimbulkan disonansi aerodinamis antar kontestan? Pikirkan konsekuensi getarannya!" Petugas lapangan yang dimarahi hanya mengangguk lesu, bertanya-tanya apakah getaran yang dimaksud Pak Pram ada hubungannya dengan dengungan aneh yang baru saja mulai dipancarkan piala raksasa di belakang mereka.
+
+Di antara kerumunan pelatih merpati yang gelisah, dua sosok menonjol. Yang pertama adalah Guntur "Gurun" Sagara, seorang pria dengan kemeja batik yang sedikit pudar, celana jins belel, dan aura ketenangan yang hanya bisa dicapai oleh seseorang yang telah menyerah pada kenyataan atau baru saja menikmati tidur siang yang sangat nyenyak. Di sampingnya, di dalam sangkar berukir rumit yang tampak lebih mewah daripada apartemen studio kebanyakan orang, duduklah Sokrates. Sokrates bukan merpati biasa. Bulunya berwarna abu-abu arang yang elegan, dan matanya memancarkan kecerdasan yang meresahkan. Gurun mengklaim Sokrates dapat memahami tiga bahasa manusia (termasuk sarkasme), memiliki opini kuat tentang musik jazz era bebop, dan sesekali memberikan nasihat keuangan yang sangat baik (meskipun selalu dalam bentuk kuukan samar yang perlu interpretasi cermat).
+
+Pesaing utama Gurun adalah Baroness von Schnitzelburg, seorang wanita bangsawan Eropa Timur (negaranya selalu berubah tergantung pada siapa yang bertanya) yang memancarkan aura disiplin baja dan parfum mahal yang berbau seperti bunga alpine yang sedikit marah. Merpati andalannya, Kaiser Wilhelm XII, adalah spesimen yang dimodifikasi secara genetika hingga batas etika (dan mungkin sedikit melampauinya). Kaiser Wilhelm XII mengenakan monokel kecil yang dibuat khusus, memiliki pemahaman intuitif tentang persamaan diferensial parsial (menurut Baroness), dan bulu-bulunya disisir rapi ke belakang, memberikan penampilan aerodinamis yang mengintimidasi. Baroness terkenal dengan metode pelatihannya yang ketat, yang kabarnya melibatkan ceramah berjam-jam tentang teori politik Prusia abad ke-19 dan latihan fisik yang akan membuat seorang Spartan menangis.
+
+Rivalitas antara Gurun dan Baroness adalah legenda lokal. Mereka mewakili dua kutub filosofi pelatihan merpati: pendekatan santai-namun-agak-misterius Gurun versus disiplin ilmiah-aristokratik Baroness. Taruhannya tinggi, bukan hanya karena Piala Pangkal Pinang Emas yang aneh itu, tetapi juga karena hak membual selama setahun penuh di kedai kopi lokal tempat para penggemar merpati berkumpul.
+
+## Persiapan Absurd dan Protokol Pakan
+
+Di belakang panggung, suasana tegang dan sedikit berbau amonia. Gurun terlihat sedang memainkan saksofon tenornya dengan lembut ke arah sangkar Sokrates. Not-not melankolis "Round Midnight" karya Thelonious Monk tampaknya membuat Sokrates mengangguk-angguk setuju, atau mungkin hanya mencoba membersihkan sesuatu dari paruhnya. "Musik menenangkan jiwa, kawan," jelas Gurun kepada seorang reporter lokal yang tampak bingung. "Dan bagi Sokrates, itu membantu menyelaraskan cakra navigasinya. Plus, dia benci pop modern."
+
+Sementara itu, di sudut lain, Baroness von Schnitzelburg sedang memberikan instruksi menit terakhir kepada Kaiser Wilhelm XII menggunakan serangkaian ketukan Morse yang rumit pada jeruji sangkar dengan tongkat kecil bertatahkan permata. "Ingat, Wilhelm," desisnya, monokelnya berkilauan di bawah cahaya lampu neon yang berkedip-kedip, "lintasan parabola optimal adalah kunci. Abaikan godaan untuk mengejar kupu-kupu berwarna cerah. Itu jebakan borjuis." Kaiser Wilhelm XII mengetukkan paruhnya dua kali, yang menurut Baroness berarti, "Yawohl, Frau Baroness!"
+
+Di tengah semua ini, Pak Pram berlarian seperti atom yang tereksitasi, memverifikasi setiap detail terakhir. Dia mengukur rentang sayap setiap merpati menggunakan interferometer laser portabel yang dia pesan dari katalog belanja tengah malam yang meragukan. "Presisi adalah segalanya!" gumamnya. "Satu milimeter penyimpangan dapat menyebabkan efek kupu-kupu yang mengubah hasil lomba menjadi... yah, menjadi sesuatu yang tidak sesuai dengan Formulir 7-Gamma!"
+
+Fokus utamanya, bagaimanapun, tetap pada Bab 17b, sub-bagian Kappa-9. "Pakan!" serunya kepada asistennya yang kelelahan. "Apakah semua kontestan sudah menerima ransum standar 'Biji Gandrung Sorgawi'?" Merek pakan ini, yang dipilih melalui proses tender yang melibatkan 47 rapat komite dan analisis spektral biji-bijian yang tidak perlu, adalah satu-satunya yang diizinkan dalam 24 jam sebelum lomba. Pak Pram percaya ini adalah kunci keadilan absolut, menghilangkan variabel nutrisi yang mungkin menguntungkan satu merpati di atas yang lain. Dia membawa sebuah kantong sampel "Biji Gandrung Sorgawi" seperti relik suci, sesekali mengendusnya dengan ekspresi seorang pencicip anggur yang menilai *bouquet* kompleks dari campuran millet, sorgum, dan entah-apa-lagi yang murah.
+
+"Semua sudah diberi makan sesuai protokol, Pak," lapor asisten itu, meskipun matanya menyiratkan keraguan mendalam tentang relevansi semua ini dalam skema besar kosmos.
+"Bagus, bagus," kata Pak Pram, sedikit rileks. "Integritas kompetisi harus dijaga, bahkan jika itu berarti kita harus secara pribadi mencicipi setiap biji..." Dia berhenti, menyadari implikasi dari pernyataannya sendiri, dan buru-buru menambahkan, "...secara metaforis, tentu saja."
+
+Tanpa sepengetahuan Pak Pram, atau siapa pun kecuali Gurun dan mungkin Sokrates sendiri, satu merpati telah menolak "Biji Gandrung Sorgawi". Sokrates, dengan kepekaan filosofisnya, tampaknya menganggap campuran biji-bijian yang diproduksi secara massal itu sebagai penghinaan terhadap paletnya yang halus. Setelah beberapa kali kuukan protes yang jelas dan penolakan tegas untuk menyentuh mangkuk makannya, Gurun, yang lebih menghargai kebahagiaan merpatinya daripada peraturan birokrasi yang membingungkan, diam-diam memberinya segenggam biji bunga matahari organik artisanal yang dia beli dari toko makanan kesehatan. "Anggap saja ini protes diam terhadap konformitas pangan," bisik Gurun pada Sokrates. Sokrates tampak setuju, atau setidaknya, dia memakan biji bunga matahari itu dengan antusias. Detail kecil ini, keputusan yang didorong oleh rasa hormat (atau kemalasan) terhadap preferensi seekor burung, melayang tanpa disadari di udara, seperti spora jamur yang menunggu kondisi yang tepat untuk berkembang biak.
+
+## Peluncuran Kacau dan Kegilaan di Angkasa
+
+Tepat pukul dua siang, dengan dentang lonceng gereja lokal yang beradu aneh dengan dengungan C kres minor dari piala, lomba dimulai. Ini bukanlah pelepasan merpati yang anggun dan sederhana. Oh tidak. Komite KP4HM, dalam kebijaksanaan mereka yang tak terbatas, telah memutuskan bahwa metode peluncuran standar "terlalu abad ke-20". Sebaliknya, setiap merpati ditempatkan di dalam kapsul kecil yang kemudian diluncurkan dari serangkaian katapel bertenaga uap yang rumit dan sedikit berkarat.
+
+Hasilnya adalah kekacauan yang spektakuler. Beberapa kapsul meluncur dengan sempurna. Lainnya terlempar ke samping, hampir mengenai stan penjual es cendol. Satu kapsul, milik kontestan bernama "Bambang", macet total dan hanya mengeluarkan kepulan asap berbau belerang sebelum terkulai lemas.
+
+Kaiser Wilhelm XII, tentu saja, diluncurkan dengan presisi Jermanik yang dingin, monokelnya tetap terpasang dengan gagah berani. Baroness mengangguk puas. Sokrates, di sisi lain, tampak keluar dari kapsulnya dengan ekspresi kebingungan ringan, seolah terbangun dari mimpi tentang relativitas umum. Dia melayang sejenak, memandang kerumunan di bawah, lalu ke arah piala yang berkilauan aneh, sebelum akhirnya memutuskan arah umum yang harus dituju.
+
+"Dan mereka melesat!" teriak komentator lomba, suaranya berderak melalui sistem pengeras suara yang tampaknya berasal dari era yang sama dengan piala. "Kaiser Wilhelm XII memimpin di depan, terbang dengan formasi yang akan membuat skuadron Luftwaffe bangga! Sementara itu, Sokrates... yah, Sokrates tampaknya sedang menikmati pemandangan."
+
+Lomba ini bukan sekadar adu kecepatan garis lurus. Rute tersebut dirancang oleh seseorang yang jelas memiliki dendam terhadap burung merpati atau selera humor yang sangat gelap. Ada bagian di mana merpati harus menavigasi melalui labirin balon udara promosi yang diikat terlalu rendah. Ada zona "angin turbulen artifisial" yang dihasilkan oleh kipas angin industri raksasa. Dan yang paling aneh, ada segmen pendek di mana mereka harus terbang melalui semprotan air mawar yang disemprotkan dari patung-patung cupid yang dipasang di atap gedung balai kota ("Untuk menyegarkan semangat kompetitif," bunyi penjelasan resmi).
+
+Rivalitas Gurun dan Baroness segera memanas di udara. Ada laporan (belum dikonfirmasi) tentang Kaiser Wilhelm XII yang mencoba manuver "Prussian Pincer" pada merpati lain. Sementara itu, beberapa pengamat mengklaim melihat Sokrates terbang dalam pola spiral yang aneh, seolah sedang menghitung konstanta Pi atau mencari inspirasi puitis di awan.
+
+Di darat, Pak Pram berlari mondar-mandir di ruang kontrol darurat (yang sebenarnya adalah tenda pramuka tua yang dipinjam dari keponakannya), memelototi layar radar yang berkedip-kedip dan sesekali meneriakkan referensi peraturan yang tidak jelas ke mikrofon. "Pelanggaran Zona Udara Terlarang Paragraf 9-Delta! Merpati nomor 37, Anda terbang terlalu dekat dengan iklan pasta gigi! Penalti waktu lima detik!"
+
+Di tengah kekacauan ini, sesuatu yang aneh mulai terjadi di sekitar Piala Pangkal Pinang Emas. Dengungannya menjadi lebih keras, lebih tidak menentu. Orang-orang di dekat panggung mulai melaporkan sensasi aneh – deja vu singkat, jam tangan yang tiba-tiba melompat maju atau mundur beberapa detik, perasaan bahwa waktu sedikit... licin. Kebanyakan orang mengabaikannya sebagai efek dari terlalu banyak minum es teh manis atau ketegangan lomba. Namun, piala itu sendiri tampak berkilauan dengan energi yang tidak wajar, seolah logam anehnya bereaksi terhadap sesuatu. Mungkin konsentrasi kolektif dari harapan, ketegangan, dan pakan merpati standar di udara.
+
+## Checkpoint Pakan dan Spektrometer yang Menggila
+
+Di tengah rute, terletak pos pemeriksaan wajib yang paling ditakuti: Pos Pemeriksaan Pakan Higienis, yang diawasi secara pribadi oleh Pak Pram. Setiap merpati harus mendarat sebentar sementara Pak Pram, menggunakan spektrometer portabel canggih (yang juga dibeli dari katalog meragukan yang sama dengan interferometer lasernya), menganalisis sampel kecil dari isi tembolok mereka untuk memastikan mereka hanya mengonsumsi "Biji Gandrung Sorgawi" yang disetujui.
+
+Baroness von Schnitzelburg tiba lebih dulu dengan Kaiser Wilhelm XII. Merpati itu mendarat dengan presisi militeristik. Pak Pram melakukan pemindaiannya. "Bersih!" umumnya. "Hanya jejak Biji Gandrung Sorgawi dan sedikit... hmm, residu teori kuantum? Aneh." Baroness tersenyum tipis. "Dia sedang merenungkan dualitas partikel-gelombang untuk mengoptimalkan jalur," jelasnya dengan angkuh. Kaiser Wilhelm XII lepas landas lagi, monokelnya berkilau.
+
+Beberapa menit kemudian, Sokrates meluncur turun dengan anggun, mendarat di dekat Pak Pram dengan ketenangan seorang biksu Zen. Gurun, yang telah menunggu dengan cemas, menghela napas lega. Pak Pram mendekat dengan spektrometernya, alat itu berdengung antisipatif. Dia mengarahkan sensor ke arah Sokrates.
+
+Dan kemudian, spektrometer itu menggila.
+
+Layar kecilnya berkedip-kedip liar, menampilkan serangkaian simbol acak, diagram kimia yang tidak mungkin, dan sesekali, resep kue lapis legit. Alarm melengking bernada tinggi mulai berbunyi, suara yang biasanya diasosiasikan dengan kehancuran nuklir yang akan segera terjadi atau mesin kasir yang kehabisan kertas struk.
+
+"Apa ini?!" Pak Pram tergagap, memukul-mukul spektrometer itu seolah-olah itu adalah serangga yang mengganggu. "Bacaan tidak stabil! Terdeteksi... terdeteksi... jejak helianthus annuus organik! Biji bunga matahari! Ini pelanggaran berat terhadap Bab 17b, sub-bagian Kappa-9, paragraf Epsilon-Minor!"
+
+Mata Pak Pram melebar karena ngeri dan sedikit kemenangan birokratis. "Diskualifikasi!" pekiknya. "Sokrates didiskualifikasi!"
+
+"Tunggu!" seru Gurun, melangkah maju. "Ada penjelasan!"
+"Tidak ada penjelasan untuk pelanggaran pakan!" bentak Pak Pram, memegangi spektrometernya yang masih melengking. "Peraturan adalah peraturan! Keadilan buta!"
+"Tapi dia menolaknya!" balas Gurun. "Sokrates menolak Biji Gandrung Sorgawi! Dia... dia punya alasan!"
+"Alasan?" Baroness, yang baru saja kembali untuk menyaksikan drama itu, mendengus. "Alasan seekor burung rendahan tidak relevan di hadapan Protokol!"
+
+Saat itulah sesuatu yang jauh lebih aneh dari sekadar spektrometer yang mengamuk mulai terjadi. Dengungan dari Piala Pangkal Pinang Emas di alun-alun, beberapa kilometer jauhnya, tiba-tiba melonjak menjadi raungan yang menggetarkan. Langit di atas kota mulai beriak seperti permukaan air yang terganggu. Jam digital di pos pemeriksaan berputar tak menentu. Seorang petugas lapangan tiba-tiba mendapati dirinya mengenakan pakaian gaya tahun 70-an selama beberapa detik sebelum kembali normal. Waktu mulai compang-camping di tepinya.
+
+## Wahyu Biji Bunga Matahari dan Merpati Penyelamat Waktu
+
+"Saya memberinya biji bunga matahari karena dia tidak mau makan pakan standar!" Gurun menjelaskan dengan putus asa, mencoba berteriak di atas dengungan piala yang semakin keras dan suara jam yang berputar liar. "Dia terus menatap pakan itu, lalu menatap ke arah alun-alun, lalu kembali ke pakan, dan mengeluarkan kuukan yang sangat spesifik – nada G minor ketujuh – yang biasanya dia gunakan saat dia mendeteksi logam tidak murni atau ironi dramatis!"
+
+Pak Pram hanya menatap kosong. "G minor ketujuh... itu tidak ada dalam buku peraturan..."
+
+"Bukan itu intinya!" seru Gurun. "Saya pikir dia hanya rewel! Tapi mungkin... mungkin dia tahu sesuatu! Mungkin ada yang salah dengan Biji Gandrung Sorgawi itu!"
+
+Saat itulah potongan-potongan puzzle yang absurd itu mulai jatuh ke tempatnya dengan bunyi *klik* yang memuakkan. Pakan "Biji Gandrung Sorgawi" yang murah meriah itu, ketika dimetabolisme oleh sistem pencernaan merpati dalam radius tertentu dari Piala Pangkal Pinang Emas yang terbuat dari logam campuran aneh itu, secara tidak sengaja bertindak sebagai katalisator. Ia memperkuat ketidakstabilan temporal inheren piala tersebut. Semakin banyak merpati yang memproses pakan itu di dekat piala, semakin parah distorsi waktu yang terjadi. Obsesi Pak Pram pada pakan standar, upayanya untuk mencapai keadilan absolut, secara tidak sengaja hampir meruntuhkan struktur lokal ruang-waktu.
+
+Sokrates, dengan kepekaannya yang entah bagaimana (mungkin berasal dari terlalu banyak mendengarkan jazz atau dari nenek moyangnya yang pernah tinggal di dekat Segitiga Bermuda), telah merasakan interaksi berbahaya ini. Penolakannya terhadap pakan standar bukanlah tindakan rewel, melainkan tindakan pencegahan naluriah. Biji bunga matahari organik, yang untungnya tidak memiliki sifat katalitik temporal yang sama, telah menyelamatkan temboloknya – dan mungkin juga seluruh kota – dari kekacauan waktu yang lebih parah.
+
+"Omong kosong!" cibir Baroness. "Ini jelas trik untuk menghindari diskualifikasi! Tangkap dia karena penipuan pakan!"
+
+Tetapi bahkan Baroness pun tidak bisa mengabaikan kenyataan bahwa alun-alun kota sekarang tampak berkedip-kedip masuk dan keluar dari fokus, dan seorang penjual balon terlihat menua dan meremaja secara cepat. Pak Pram, dihadapkan pada krisis yang sama sekali tidak tercakup dalam manual KP4HM setebal 800 halaman miliknya, tampak di ambang kehancuran total. Dia mulai membolak-balik buku peraturannya dengan panik, mencari pasal tentang "Anomali Kronologis yang Dipicu oleh Metabolisme Unggas". Tentu saja, tidak ada.
+
+Di tengah kepanikan yang meningkat, Sokrates melakukan sesuatu yang tidak terduga. Dengan kepakan sayap yang kuat, dia meluncur ke udara, bukan ke arah garis finis, tetapi langsung kembali ke arah alun-alun kota yang berdenyut aneh.
+
+"Sokrates, tidak!" teriak Gurun.
+
+Merpati filosofis itu mengabaikannya. Dia terbang lurus menuju Piala Pangkal Pinang Emas yang sekarang bergetar hebat, memancarkan gelombang distorsi waktu yang kasat mata. Kerumunan orang tersentak ngeri, mengira burung itu akan menguap atau berubah menjadi puding tapioka temporal.
+
+Sokrates mendarat dengan mantap di puncak piala yang berbentuk nanas. Dia mengabaikan dengungan yang memekakkan telinga dan kilatan energi aneh. Dengan ketenangan yang luar biasa, dia mulai mengetuk-ngetukkan paruhnya pada serangkaian tanda atau rune kecil yang terukir di dasar logam piala – tanda-tanda yang selama ini dianggap semua orang sebagai cacat produksi atau coretan iseng dari pembuatnya. Dia mengetuk dalam urutan yang kompleks, ritmis, hampir musikal – serangkaian nada yang anehnya mengingatkan pada melodi G minor ketujuh yang sebelumnya dia gunakan.
+
+Perlahan, tapi pasti, dengungan piala mulai mereda. Getarannya melambat. Riak-riak di udara menghilang. Jam-jam kembali berdetak serempak (atau setidaknya, dengan tingkat ketidakakuratan yang biasa). Penjual balon berhenti berubah usia. Alun-alun kota kembali solid dan membosankan seperti biasanya. Dengan bunyi *plop* terakhir yang lembut, Piala Pangkal Pinang Emas terdiam, hanya menyisakan kilauan logam campurannya yang sedikit mencurigakan di bawah sinar matahari sore.
+
+Keheningan menyelimuti alun-alun, hanya dipecahkan oleh suara Pak Pram yang menjatuhkan buku peraturannya. Tidak ada merpati yang secara teknis melintasi garis finis karena seluruh konsep "garis finis" menjadi agak kabur selama beberapa menit terakhir.
+
+## Piala untuk Penstabil Ruang-Waktu
+
+Pak Pram menatap Sokrates, yang sekarang sedang membersihkan bulunya di atas piala yang tenang seolah tidak terjadi apa-apa. Dia menatap Gurun. Dia menatap Baroness yang mulutnya ternganga. Dia menatap reruntuhan birokrasinya yang teratur. Lalu, dia melakukan satu-satunya hal yang bisa dilakukan oleh seorang birokrat yang kompeten dalam menghadapi absurditas total: dia mengimprovisasi peraturan baru di tempat.
+
+"Berdasarkan... eh... Bab 1, Sub-bagian Alpha-Alpha," ia mengumumkan dengan suara bergetar namun tegas, "tentang 'Keadaan Luar Biasa yang Mengancam Kontinuum Lokal dan Tindakan Heroik Tak Terduga oleh Peserta Terdaftar'... dengan ini saya menyatakan Sokrates... sebagai pemenang Kejuaraan Balap Merpati Antar-Kelurahan Pangkal Pinang Emas tahun ini!"
+
+Ada jeda kebingungan, diikuti oleh tepuk tangan yang ragu-ragu, lalu semakin keras saat orang-orang menyadari bahwa mereka baru saja menyaksikan seekor merpati menyelamatkan mereka dari kemungkinan paradoks temporal yang mengerikan (atau setidaknya, ketidaknyamanan penjadwalan yang signifikan).
+
+Baroness von Schnitzelburg membuka mulutnya untuk protes, tetapi tidak ada kata-kata yang keluar. Bagaimana Anda bisa membantah seekor merpati yang baru saja melakukan penyetelan ulang jam kosmik lokal? Dia hanya bisa mendengus kesal dan memerintahkan Kaiser Wilhelm XII (yang tampak agak kecewa karena tidak bisa menyelesaikan perhitungan lintasannya) untuk mundur secara teratur.
+
+Gurun, dengan senyum lebar, maju untuk menerima Piala Pangkal Pinang Emas yang sangat besar dan sekarang sedikit hangat itu. Dia menepuk kepala Sokrates. "Sudah kubilang dia punya pendapat kuat tentang logam campuran," gumamnya. Dia sekarang dihadapkan pada masalah praktis di mana harus meletakkan piala setinggi dua meter yang berpotensi aktif secara temporal di apartemennya yang sudah sempit.
+
+Pak Pram, setelah selamat dari krisis, segera merasa terinspirasi. Dia mengeluarkan buku catatan baru dan mulai membuat draf peraturan tambahan yang rumit tentang interaksi antara pakan unggas, paduan logam eksotis, dan stabilitas ruang-waktu. Perlombaan tahun depan, dia memutuskan, akan memiliki protokol keamanan temporal yang jauh lebih ketat, mungkin melibatkan fisikawan kuantum residen dan pemeriksaan latar belakang metafisik untuk semua merpati.
+
+Saat matahari terbenam, mewarnai langit dengan warna oranye dan ungu yang tidak terlalu mengganggu struktur realitas, Gurun berjalan pulang, berjuang dengan berat piala kemenangannya. Di bahunya, Sokrates bertengger dengan tenang, tampak puas. Mungkin dia baru saja membuktikan poin filosofis tentang sifat kemenangan yang tidak bergantung pada garis finis, tetapi pada kemampuan untuk memperbaiki kesalahan kosmik yang disebabkan oleh birokrasi yang terlalu bersemangat. Atau mungkin dia hanya senang karena akhirnya mendapatkan biji bunga matahari yang enak. Dengan merpati seperti Sokrates, sulit untuk memastikannya. Dan mungkin, itulah intinya.
+
+---
+**Illustration:** "An extremely large, bizarrely shaped golden trophy resembling a pigeon doing inverted yoga while swallowing a pineapple sits on a stage. The trophy is emitting a faint, strange glow. On top of the trophy perches a calm-looking grey pigeon (Sokrates). Below, a flustered official in a slightly-too-small suit (Pak Pram) is frantically flipping through an enormous rulebook. Beside him, a laid-back man in a batik shirt (Gurun) is trying to casually lean on the giant trophy, while an aristocratic woman in severe attire (Baroness von Schnitzelburg) glares daggers, her own pigeon wearing a tiny monocle looking equally annoyed. In the background, subtle visual distortions ripple the air, and a clock on a nearby building shows multiple hands spinning erratically. Absurdist, humorous, slightly chaotic scene."

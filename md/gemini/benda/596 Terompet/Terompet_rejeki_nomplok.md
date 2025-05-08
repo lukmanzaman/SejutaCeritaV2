@@ -1,0 +1,131 @@
+# Melodi Keberuntungan Rasa Ikan Teri
+
+Kriptonius Panggalih, atau Kripto sebagaimana ia lebih suka dipanggil (meskipun tidak ada yang pernah memanggilnya demikian kecuali petugas sensus yang salah dengar), adalah seorang pria yang eksistensinya begitu datar sehingga bisa digunakan sebagai permukaan untuk melicinkan kertas kusut. Pekerjaannya di Kantor Dinas Pengendalian Populasi Siput Kebun Kota Praja Megapolitan Sentosa, khususnya di Sub-Bagian Verifikasi Stempel Basah Formulir Lampiran C7-bis, adalah puncak dari monoton. Hari-harinya dihabiskan untuk memastikan bahwa stempel basah pada formulir permohonan izin pemusnahan siput tanpa cangkang jenis *Arion Rufus Var. Albus Sporadis* (yang populasinya nihil di kota itu selama 30 tahun terakhir) memiliki tingkat kebasahan yang sesuai standar ISO 9001:2015-Lampiran Zeta-Omega. Itu adalah pekerjaan yang memerlukan tingkat konsentrasi setara dengan mencoba merakit kapal dalam botol sambil naik unicycle di atas tali jemuran saat terjadi gempa ringan. Dan Kripto melakukannya dengan semangat seorang martir yang lupa apa tujuannya.
+
+Kehidupan pribadinya tidak jauh lebih semarak. Apartemen kontrakannya, terletak di atas toko reparasi jam kukuk yang semua jamnya berdentang pada waktu yang berbeda, adalah monumen bagi mediokritas. Satu-satunya warisan berharga yang pernah ia terima adalah dari Paman Gondo, seorang kerabat jauh yang dikenal karena koleksi tutup botol limun antik dan keyakinannya bahwa burung dara adalah mata-mata pemerintah yang menyamar. Warisan itu bukanlah uang atau properti, melainkan sebuah peti kayu reyot berdebu di loteng yang belum pernah Kripto buka selama lima tahun menyewa tempat itu. Sampai suatu Sabtu pagi yang kelabu, ketika kebosanan mencapai tingkat kritis yang biasanya hanya dialami oleh lumut di dinding kamar mandi, Kripto memutuskan untuk menyelidiki peti tersebut.
+
+Di dalamnya, di antara tumpukan majalah resep masakan usang bertema "Kreasi Unik dari Jeroan Kalkun" dan satu set kartu pos bergambar pemandangan pabrik pengolahan limbah dari berbagai negara, tergeletak sebuah terompet. Bukan terompet biasa yang mengilap dan gagah. Terompet ini tampak lelah. Logamnya, yang seharusnya tembaga atau kuningan, memiliki warna kehijauan kusam seperti perunggu yang terlalu lama berendam di air acar timun. Bentuknya agak penyok di sana-sini, seolah pernah digunakan dalam perkelahian sengit antara dua pemain trombon yang berselisih paham soal nada B-mol. Yang paling aneh adalah corongnya (bagian *bell*) yang tidak bulat sempurna, melainkan sedikit oval, seperti telur yang menyerah pada tekanan hidup. Dan di dekat katup-katupnya yang macet, terdapat sebuah tombol kecil berwarna ungu pudar yang tampak tidak pada tempatnya, seperti jerawat di hidung patung pahlawan nasional.
+
+## Nada Sumbang Pertama dan Burung Pembawa Berita (Buruk?)
+
+Didorong oleh campuran antara rasa ingin tahu dan keputusasaan eksistensial ringan (jenis yang muncul ketika Anda menyadari acara TV favorit Anda baru saja dibatalkan setelah *cliffhanger* besar), Kripto mengangkat terompet itu. Beratnya terasa janggal, tidak seimbang. Ia meniup debu dari *mouthpiece*-nya, sebuah tindakan yang segera ia sesali ketika awan debu itu ternyata mengandung spora jamur berusia puluhan tahun yang membuatnya bersin tiga kali berturut-turut dengan suara mirip klakson sepeda rusak.
+
+Setelah paru-parunya pulih dari serangan biologis mini itu, Kripto mencoba meniup terompet tersebut. Ia mengumpulkan segenap udara yang bisa ditampung rongga dadanya yang biasa-biasa saja, memonyongkan bibirnya seperti ikan koi meminta makan, dan meniup. Hasilnya bukanlah nada C mayor yang megah atau bahkan suara kentut logam yang memalukan. Yang keluar adalah serangkaian suara yang membingungkan: pertama, kuakan panik seekor bebek yang terkejut; diikuti oleh dentingan samar sendok perak jatuh di atas tumpukan kapas; dan diakhiri dengan desahan panjang yang terdengar seperti seseorang baru saja menyelesaikan cicilan rumah selama 30 tahun.
+
+Kripto menurunkan terompet itu, alisnya berkerut. "Aneh," gumamnya pada cicak yang sedang merenung di langit-langit. Cicak itu, tampaknya setuju, menjatuhkan ekornya sebagai tanda persetujuan (atau mungkin karena kaget oleh suara terompet tadi).
+
+Tepat pada saat itu, seekor burung merpati dengan tampang preman mendarat di jendela apartemen Kripto yang terbuka. Burung itu memiringkan kepalanya, menatap Kripto dengan pandangan menilai, lalu, dengan gerakan tiba-tiba, menjatuhkan sesuatu dari paruhnya ke pangkuan Kripto sebelum terbang lagi sambil terkekeh (setidaknya kedengarannya seperti itu).
+
+Benda itu adalah sebuah bros berbentuk nanas yang terbuat dari plastik murahan berwarna emas pudar, dengan beberapa batu imitasi yang sudah copot. Di belakangnya tertempel secarik kertas kecil bertuliskan: "Maaf, salah alamat. Salam, Gertrud."
+
+Kripto menatap bros nanas itu, lalu ke arah jendela tempat merpati tadi menghilang. "Rejeki nomplok?" tanyanya pada dirinya sendiri. Rasanya kurang tepat. Ini lebih seperti... sampah nomplok. Tapi ada sesuatu yang aneh. Kejadian itu terjadi *tepat* setelah ia meniup terompet aneh itu. Narator cerita ini, yang memiliki akses terbatas pada pikiran Kripto dan seringkali terdistraksi oleh pola awan di luar jendela, hanya bisa menduga bahwa Kripto saat itu merasakan secercah harapan yang irasional, seperti orang yang membeli tiket lotre bermodalkan tanggal lahir kucing tetangga.
+
+Hari itu, Kripto menukar bros nanas plastik itu dengan sebungkus keripik kentang rasa "Gulai Kepala Ikan Kakap Pedas Manis Edisi Terbatas Musim Hujan" di warung kelontong Pak Suroso, yang ternyata memiliki koleksi bros plastik aneh. Rasanya? Cukup enak, meskipun sedikit terlalu amis dan manis untuk selera Kripto yang lebih menyukai rasa "Original Tanpa Rasa". Tetap saja, itu adalah sebungkus keripik gratis. Mungkin ini memang awal dari sesuatu?
+
+## Simfoni Kesialan Tetangga dan Fantasi Kekayaan
+
+Beberapa hari berlalu. Kehidupan Kripto kembali ke rutinitasnya yang membosankan, diwarnai oleh perdebatan internal apakah stempel basah yang sedikit miring masih bisa dianggap sah menurut ayat 4b paragraf 3 peraturan internal kantor. Terompet itu teronggok di sudut ruangan, sesekali menangkap debu dengan sikap pasrah.
+
+Namun, pikiran tentang "rejeki nomplok" terus menggelitik benak Kripto. Terutama karena tetangganya di lantai bawah, Bu Parmi, seorang wanita paruh baya yang hobi utamanya adalah menyetel radio dangdut dengan volume maksimal pada pukul 5 pagi dan mengeluh tentang segala hal mulai dari kualitas udara hingga bentuk awan kumulonimbus, semakin menjadi-jadi. Keluhannya hari itu adalah tentang suara "bebek bengek" misterius yang kadang terdengar dari apartemen Kripto.
+
+Didorong oleh kombinasi antara kekesalan pada Bu Parmi dan rasa penasaran yang belum padam, Kripto memutuskan untuk mencoba terompet itu lagi. Kali ini, ia melakukannya dengan lebih hati-hati. Ia membuka jendela lebar-lebar, berharap suara aneh itu akan langsung terbang keluar dan tidak mengganggu penghuni lain (atau setidaknya, hanya mengganggu burung dara mata-mata pemerintah).
+
+Ia meniup lagi. Kali ini, suaranya berbeda. Dimulai dengan suara gemericik air seperti toilet yang sedang diisi ulang, diikuti oleh raungan singkat singa ompong, dan diakhiri dengan nada tinggi melengking mirip peluit wasit yang ditiup oleh lumba-lumba.
+
+Tidak ada merpati jatuh kali ini. Tidak ada bros plastik. Kripto merasa sedikit kecewa. Mungkin tiupan pertama hanya kebetulan. Ia baru saja akan meletakkan terompet itu ketika ponselnya berdering. Nomor tidak dikenal.
+
+"Halo, dengan Bapak Kriptonius Panggalih?" suara di seberang terdengar resmi dan sedikit terburu-buru.
+"Iya, saya sendiri," jawab Kripto waspada. Biasanya telepon dari nomor tak dikenal hanya menawarkan kartu kredit atau pinjaman online dengan bunga setara harga ginjal di pasar gelap.
+"Kami dari Perusahaan Relokasi Antarbenua 'Pindah Cepat Sampai Kiamat'. Kami hanya ingin mengonfirmasi jadwal penjemputan barang-barang Ibu Parmi besok pagi pukul 7."
+Kripto terdiam. "Bu Parmi... pindah?"
+"Betul, Pak. Ke Stasiun Riset Amundsen-Scott, Antartika. Beliau mendapat tawaran pekerjaan mendadak sebagai Kepala Divisi Pengembangan Program Persilangan Penguin Kaisar dengan Ayam Kalkun. Katanya sih, ingin mencari suasana baru yang lebih tenang dan dingin."
+Telepon ditutup. Kripto berdiri terpaku. Bu Parmi pindah ke Antartika? Untuk beternak Pinguin-Kalkun? Ini... ini tidak masuk akal. Tapi ini juga berarti... tidak ada lagi dangdut jam 5 pagi! Tidak ada lagi keluhan tentang bentuk awan! Ini adalah keajaiban! Ini adalah *rejeki nomplok* dalam bentuk ketenangan jiwa!
+
+Narator, yang saat itu sedang mencoba mengingat apakah penguin bertelur atau melahirkan (jawabannya bertelur, tentu saja, dasar narator pelupa), mencatat adanya senyum lebar yang langka merekah di wajah Kripto. Senyum itu sedikit miring dan membuat Kripto tampak seperti baru saja memenangkan lomba makan kerupuk tingkat RT, tapi itu tetaplah sebuah senyum.
+
+Sekarang Kripto yakin. Terompet ini bukan sekadar terompet tua penyok. Ini adalah katalisator keberuntungan absurd. Ia mulai berfantasi. Jika dua tiupan saja bisa menghasilkan keripik gratis dan kepergian tetangga menyebalkan, apa yang bisa dilakukan tiupan ketiga? Keempat? Kelima? Mungkin ia bisa meniup jalan menuju kekayaan? Memenangkan undian berhadiah mobil terbang (meskipun ia tidak punya SIM)? Mendapatkan promosi menjadi Kepala Dinas Pengendalian Populasi Siput Kebun Seluruh Galaksi Bima Sakti? Kemungkinannya tampak tak terbatas, membentang di hadapannya seperti prasmanan makan malam gratis di hotel bintang lima imajiner.
+
+Ia menatap terompet itu dengan penuh harap, mengabaikan tombol ungu kecil di dekat katupnya. Tombol itu tampak begitu tidak signifikan, begitu... ungu. Siapa yang peduli dengan tombol ungu ketika ada potensi kekayaan tak terbatas yang bisa ditiup?
+
+## Kemunculan Kolektor Eksentrik dan Birokrat Ambisius
+
+Kabar tentang Kripto dan "keberuntungannya" yang aneh mulai menyebar, bukan melalui berita utama atau gosip tetangga biasa, melainkan melalui saluran-saluran yang jauh lebih esoteris dan, terus terang, lebih aneh. Rupanya, suara bebek bersin diikuti dentingan sendok jatuh yang dihasilkan tiupan pertama terompet itu secara tidak sengaja tertangkap oleh parabola satelit milik Perkumpulan Kolektor Artefak Auditif Absurd (PKAAA), sebuah organisasi rahasia yang anggotanya terdiri dari para audiophile eksentrik yang mengoleksi suara-suara langka dan tidak biasa, seperti suara pintu kulkas menutup di malam hari, dengkuran marmut albino, atau keheningan canggung setelah lelucon yang gagal total.
+
+Presiden PKAAA, seorang pria bernama Bambang Gergaji – dinamai demikian bukan karena profesinya sebagai tukang kayu, melainkan karena tawa khasnya yang terdengar seperti gergaji mesin memotong kayu jati – segera mengenali tanda-tanda sonik dari artefak legendaris yang hanya dikenal sebagai "Trompet Disonansi Probabilistik". Menurut legenda perkumpulan (yang tertulis di atas perkamen yang terbuat dari kulit pisang kering), trompet itu mampu mengubah probabilitas kejadian di sekitarnya melalui emisi gelombang suara sub-harmonik yang tidak koheren. Atau dengan kata lain, meniupnya bisa membuat hal-hal aneh terjadi. Bambang Gergaji harus memilikinya untuk melengkapi koleksinya, yang saat ini baru berisi rekaman bersin seekor trenggiling dan simfoni klakson truk tronton yang dimainkan secara terbalik.
+
+Di sisi lain, di koridor Kantor Dinas Pengendalian Populasi Siput Kebun Kota Praja Megapolitan Sentosa yang remang-remang dan berbau disinfektan murah, seorang birokrat ambisius bernama Drs. Haryanto Dengkul, M.Si. (Magister Siputologi Imajinatif), Kepala Sub-Bagian Pencatatan Keluhan Siput Anonim, juga mendengar desas-desus. Bukan tentang suara terompet, melainkan tentang keberuntungan mendadak Kripto Panggalih, rival abadinya dalam perebutan kursi Kepala Bagian Pengawasan Lendir Siput (posisi yang sebenarnya belum ada tapi Haryanto yakin akan segera dibentuk). Haryanto, seorang pria yang kecurigaannya setajam sudut siku-siku dan ambisinya sebesar egonya (yang cukup besar untuk memiliki kode pos sendiri), yakin bahwa Kripto pasti menggunakan cara-cara kotor atau mistis untuk maju. Ketika salah satu stafnya (yang juga informan paruh waktu Haryanto) menyebutkan tentang terompet tua aneh di apartemen Kripto, Haryanto langsung menyimpulkan: itulah sumbernya! Terompet itu pasti semacam jimat keberuntungan birokratis!
+
+Maka, dimulailah pengejaran terompet itu, meskipun Kripto sama sekali tidak menyadarinya. Bambang Gergaji mengirimkan agen-agen PKAAA yang menyamar dengan buruk. Salah satunya mencoba masuk ke apartemen Kripto dengan berpura-pura sebagai petugas survei kepuasan pelanggan terhadap kualitas udara di celah bawah pintu. Yang lain menyamar sebagai pengantar pizza yang membawa kotak kosong sambil menanyakan apakah Kripto "punya alat musik tiup logam berwarna kehijauan yang bunyinya aneh".
+
+Sementara itu, Haryanto Dengkul menggunakan taktik birokratis. Ia mengirim memo internal rangkap lima kepada Kripto, memerintahkannya untuk segera mendaftarkan semua "aset pribadi berpotensi memengaruhi kinerja" (termasuk alat musik tiup warisan) ke Sub-Bagian Inventarisasi Barang Milik Pegawai yang Tidak Relevan. Ketika Kripto mengabaikan memo itu (karena memo itu terselip di antara tumpukan formulir C7-bis lainnya), Haryanto meningkatkan tekanannya. Ia mulai menyebarkan rumor di kantor bahwa Kripto menggunakan terompet itu untuk menghipnotis siput agar tidak mau berkembang biak, sehingga menciptakan krisis populasi siput palsu demi mendapat pujian dari atasan. Rumor ini tentu saja absurd, bahkan untuk standar kantor mereka, tapi cukup untuk membuat beberapa rekan kerja menatap Kripto dengan curiga sambil memegang erat-erat kaleng semprot anti-siput mereka.
+
+Kripto, yang terlalu sibuk merencanakan tiupan ketiganya (kali ini ia membidik sebuah mobil sport warna kuning cerah, atau setidaknya voucher makan gratis seumur hidup di warteg favoritnya), sama sekali tidak menyadari bahwa dunianya yang datar mulai dikepung oleh keanehan dari luar. Narator merasa perlu menunjukkan bahwa fokus Kripto pada potensi keuntungan pribadi membuatnya buta terhadap ancaman yang mendekat, sebuah sifat manusiawi yang seringkali menjadi sumber komedi yang bagus, atau tragedi yang mahal. Kali ini, kemungkinan besar keduanya.
+
+## Opera Sabotase Kantor dan Konfrontasi Absurd
+
+Situasi mulai memanas, atau setidaknya menjadi lebih aneh, di Kantor Dinas Pengendalian Populasi Siput Kebun. Haryanto Dengkul, frustrasi karena memo-memonya diabaikan dan rumornya hanya menghasilkan tatapan bingung, memutuskan untuk mengambil tindakan lebih langsung. Ia menyelinap ke meja kerja Kripto saat jam makan siang, berniat mencari petunjuk tentang terompet itu, atau setidaknya mencuri stapler kesayangan Kripto sebagai balas dendam kecil-kecilan.
+
+Apa yang ia temukan bukanlah terompet (Kripto cukup pintar untuk tidak membawanya ke kantor), melainkan sebuah buku catatan kecil berisi daftar "Target Tiupan Terompet". Isinya bervariasi dari "Mobil Sport Kuning (Merk: Apa Saja Asal Keren)" hingga "Liburan Gratis ke Bulan (Kalau Bisa Sekalian Bawa Oleh-oleh Batu Bulan Asli)" dan "Menyelesaikan Misteri Kenapa Kaus Kaki Selalu Hilang Sebelah di Mesin Cuci". Haryanto membaca daftar itu dengan jijik dan iri. Jelas sudah, Kripto sedang menggunakan kekuatan gelap untuk kepentingan pribadi!
+
+Tepat saat Haryanto hendak menyobek halaman itu, Kripto kembali dari makan siang (menu hari itu: nasi rames dengan lauk misterius yang mungkin dulunya ayam atau tahu). Terjadilah konfrontasi canggung.
+"Drs. Dengkul! Apa yang Anda lakukan di meja saya?" tanya Kripto, curiga.
+Haryanto, terkejut, mencoba menyembunyikan buku catatan itu di balik punggungnya, sebuah manuver yang gagal total karena buku itu jatuh ke lantai dengan bunyi 'buk' yang menyedihkan. "Saya... saya hanya... memastikan feng shui meja Anda optimal untuk produktivitas, Panggalih! Tampaknya aliran chi Anda sedikit terhambat oleh tumpukan formulir itu," dalih Haryanto, sambil mencoba menendang buku catatan itu ke bawah meja.
+"Feng shui? Sejak kapan Anda peduli feng shui, Pak? Bukankah Anda pernah bilang feng shui itu 'konsep usang yang tidak relevan dalam paradigma birokrasi modern berbasis kinerja'?" Kripto memungut buku catatannya. Matanya menyipit. "Anda membaca ini?"
+"Tentu tidak!" sanggah Haryanto terlalu cepat. "Saya hanya... mengagumi kualitas kertasnya. Sangat... berserat."
+
+Percakapan itu mungkin akan berlanjut menjadi adu argumen pasif-agresif khas perkantoran jika tidak ada gangguan dari luar. Seorang pria berjas hujan (meskipun cuaca cerah) dan berkacamata hitam (meskipun di dalam ruangan) tiba-tiba muncul di pintu ruangan. Dia adalah agen PKAAA yang menyamar sebagai "Inspektur Kebersihan Saluran Ventilasi Udara".
+"Permisi," katanya dengan suara datar, "Saya perlu memeriksa ventilasi di ruangan ini. Ada laporan tentang... anomali akustik." Matanya melirik ke arah Kripto, lalu ke arah Haryanto, lalu kembali ke Kripto dengan intensitas seorang kolektor perangko yang baru saja melihat Prangko Biru Mauritius di pasar loak.
+
+Situasi menjadi tegang. Kripto mencengkeram buku catatannya. Haryanto mencoba tampak tidak bersalah sambil melirik ke arah pintu keluar. Agen PKAAA mulai mendekat, tangannya meraih sesuatu di balik jas hujannya. Narator, yang sempat tertidur sejenak, terbangun tepat pada waktunya untuk menyaksikan kekacauan yang akan terjadi. Mungkin inilah saatnya rejeki nomplok yang sesungguhnya muncul? Atau mungkin hanya lebih banyak kesialan? Siapa yang tahu? Dalam dunia yang diatur oleh logika terompet penyok, apa pun bisa terjadi.
+
+Agen PKAAA itu mengeluarkan... bukan senjata, melainkan sebuah alat pengukur tingkat kebisingan yang sangat besar dan rumit, dengan banyak antena dan tombol berkedip. "Saya harus mengkalibrasi ini," gumamnya, lebih pada dirinya sendiri. Ia mulai berjalan mondar-mandir di ruangan kecil itu, sesekali berhenti untuk mengarahkan alatnya ke sudut-sudut aneh, seperti pot tanaman kaktus atau tempat sampah.
+
+Kripto dan Haryanto saling pandang, sama-sama bingung dan waspada. Keheningan yang canggung hanya dipecahkan oleh bunyi 'bip' dan 'bup' dari alat pengukur aneh itu.
+"Apakah... apakah ada masalah dengan ventilasi kami?" tanya Kripto hati-hati.
+"Masalah?" Agen itu berhenti, menatap Kripto lekat-lekat. "Oh, bukan masalah biasa, Tuan. Ini... resonansi. Resonansi sub-sonik yang sangat langka. Frekuensinya cocok dengan deskripsi... Trompet Disonansi Probabilistik!" Matanya berbinar di balik kacamata hitam. "Di mana Anda menyembunyikannya?"
+
+Sebelum Kripto bisa menjawab (atau bahkan memproses apa arti kata-kata itu), Haryanto Dengkul melihat kesempatan. "Dia tidak punya terompet!" serunya, menunjuk Kripto. "Dia hanya pegawai biasa yang tidak kompeten! Mungkin resonansi itu berasal dari... dari sistem pencernaan saya setelah makan siang tadi!"
+Agen PKAAA itu menatap Haryanto dengan pandangan jijik. "Sistem pencernaan manusia tidak menghasilkan harmonik ketujuh yang terdistorsi seperti ini. Jangan menghina inteligensia saya, Tuan Birokrat!"
+Ia kembali fokus pada Kripto. "Saya tahu Anda memilikinya. Serahkan artefak itu kepada PKAAA, dan Anda tidak akan diganggu lagi. Kami akan memastikan ia dirawat dengan baik di fasilitas kedap suara kami, di antara rekaman sendawa paus biru dan suara es mencair di puncak Kilimanjaro."
+
+"Saya tidak tahu apa yang Anda bicarakan!" Kripto bersikeras, meskipun dalam hati ia mulai panik. Orang ini tahu tentang terompetnya!
+Perebutan pun dimulai. Bukan perebutan fisik yang heroik, melainkan perebutan yang kikuk dan absurd khas perkantoran. Agen PKAAA mencoba meraih tas kerja Kripto, mengira terompet itu ada di dalamnya. Haryanto mencoba menghalangi agen itu, bukan untuk melindungi Kripto, tapi karena ia ingin menjadi orang yang pertama menemukan terompet 'jimat' itu. Kripto mencoba menghindar sambil memegangi tas kerjanya erat-erat (yang sebenarnya hanya berisi bekal makan siangnya yang belum habis dan beberapa formulir C7-bis cadangan).
+
+Dalam kekacauan itu, mereka bertiga tersandung kabel alat pengukur kebisingan, jatuh bertumpukan di lantai dalam posisi yang sangat tidak bermartabat, diiringi bunyi 'bip' keras dan protes dari alat tersebut.
+
+## Hujan Amis dan Kekayaan Bau Pesing
+
+Di tengah tumpukan manusia yang meronta dan saling menyalahkan itu, Kripto merasakan sesuatu yang keras di sakunya. Bukan ponselnya. Bukan kunci apartemennya. Melainkan... terompet itu! Ia lupa telah memasukkannya ke saku jasnya tadi pagi, berniat membersihkannya sepulang kerja.
+
+Agen PKAAA melihat kilatan logam kehijauan. "Itu dia!" serunya, matanya (yang kini terlihat karena kacamatanya miring) bersinar penuh kemenangan. Ia mencoba merebutnya.
+Haryanto juga melihatnya. "Jimat keberuntungan!" pekiknya, ikut mencoba meraih.
+
+Dalam kepanikan dan refleks, Kripto menarik terompet itu, mencoba menjauhkannya dari kedua orang itu. Jarinya secara tidak sengaja menekan tombol kecil berwarna ungu pudar yang selama ini ia abaikan.
+
+Tidak ada suara bebek bersin. Tidak ada raungan singa ompong. Yang ada hanyalah satu bunyi 'klik' lembut, hampir tidak terdengar di tengah keributan.
+
+Untuk sesaat, tidak terjadi apa-apa. Ketiganya berhenti bergerak, menatap terompet itu dengan napas tertahan.
+Lalu, langit di luar jendela yang tadinya cerah tiba-tiba menjadi gelap. Bukan gelap karena mendung biasa, melainkan gelap karena... ikan.
+
+Hujan ikan teri asin mulai turun di seluruh Kota Praja Megapolitan Sentosa. Ribuan, jutaan, mungkin miliaran ikan teri kecil berwarna perak menghujani jalanan, atap rumah, mobil, taman kota, dan tentu saja, atap Kantor Dinas Pengendalian Populasi Siput Kebun. Suara 'pletak-pletok' ikan teri menghantam jendela terdengar seperti tepuk tangan meriah dari penonton yang sangat aneh.
+
+Di dalam ruangan, Kripto, Haryanto, dan agen PKAAA menatap ke luar jendela dengan mulut ternganga. Jalanan di bawah dengan cepat tertutup lapisan ikan teri setinggi mata kaki. Bau amis yang menyengat mulai meresap ke dalam ruangan melalui celah jendela.
+
+"I... ikan teri?" gagap Haryanto.
+Agen PKAAA tampak bingung. "Ini... ini tidak ada dalam catatan sejarah Trompet Disonansi Probabilistik. Seharusnya efeknya lebih... subtil."
+Kripto menatap terompet di tangannya, lalu ke tombol ungu yang baru saja ditekan. Jadi, bukan tiupan yang penting, tapi tombol ini? Dan hasilnya... hujan ikan teri?
+
+Berita tentang "Hujan Ikan Teri Ajaib" menyebar lebih cepat dari bau amisnya. Awalnya dianggap bencana ekologis atau lelucon dewa cuaca yang sedang iseng. Tapi kemudian, datanglah kabar dari Asosiasi Pengusaha Kerupuk dan Peyek Nasional (APEKPENAS). Mereka sedang mengalami krisis bahan baku ikan teri terparah dalam sejarah akibat perubahan arus laut dan serangan ubur-ubur raksasa pemakan teri di lepas pantai. Hujan ikan teri ini adalah jawaban doa mereka!
+
+Dalam sekejap, Kripto Panggalih, pegawai rendahan Sub-Bagian Verifikasi Stempel Basah, menjadi pahlawan tak terduga bagi industri kerupuk nasional. Orang-orang dari APEKPENAS datang menemuinya, bukan untuk meminta terompetnya (mereka tidak tahu-menahu soal itu), tapi untuk mengucapkan terima kasih dan memberinya kontrak eksklusif seumur hidup sebagai "Konsultan Fenomena Atmosfer Berbasis Ikan Teri" dengan bayaran yang sangat, sangat besar. Mereka bahkan memberinya gelar kehormatan "Bapak Teri Nasional".
+
+Haryanto Dengkul, yang mencoba mengklaim bahwa hujan teri itu adalah hasil dari program "Optimalisasi Ekosistem Laut Melalui Intervensi Birokratis" yang ia rancang, hanya ditertawakan dan diskors sementara karena dianggap mengganggu proses evakuasi ikan teri dari lobi kantor. Agen PKAAA menghilang begitu saja di tengah kekacauan, mungkin kembali ke markasnya untuk merevisi catatan tentang Trompet Disonansi Probabilistik, menambahkan catatan kaki tentang potensi efek samping berupa presipitasi ikan asin.
+
+Jadi, Kripto mendapatkan rejeki nomploknya. Bukan mobil sport kuning atau liburan ke bulan, melainkan kekayaan dan ketenaran yang berbau sangat amis. Apartemennya kini selalu dikelilingi oleh pengusaha kerupuk yang berharap ia bisa memicu hujan teri lagi (terutama jenis teri Medan). Pekerjaannya di kantor menjadi lebih ringan, karena tidak ada yang berani mengganggunya lagi (siapa yang mau cari masalah dengan orang yang bisa membuat hujan ikan?). Tapi hidupnya tidak lantas menjadi mudah atau normal. Ia harus belajar hidup dengan bau amis yang samar-samar selalu mengikutinya ke mana pun ia pergi, dan julukan "Bapak Teri" yang melekat lebih erat dari stempel basah pada formulir C7-bis.
+
+Terompet itu? Ia menyimpannya baik-baik di dalam lemari besi mini yang dilapisi bahan penyerap bau. Ia tidak pernah meniupnya lagi, dan terutama, ia tidak pernah menyentuh tombol ungu itu lagi. Terlalu berisiko. Siapa tahu tekanan berikutnya akan menghasilkan hujan cumi-cumi, atau lebih buruk lagi, hujan formulir pajak yang sudah jatuh tempo.
+
+Narator cerita ini, sambil menutup catatan dengan perasaan campur aduk antara geli dan sedikit mual karena membayangkan bau ikan teri, hanya bisa menyimpulkan bahwa keberuntungan, seperti halnya terompet tua dan birokrasi, seringkali datang dalam bentuk yang paling tidak terduga dan paling absurd. Dan terkadang, baunya agak pesing.
+
+---
+**Illustration:** "A slightly bewildered, ordinary-looking middle-aged man in a drab office uniform (Kriptonius Panggalih) stands amidst a chaotic office scene. He is holding an old, dented, greenish trumpet with a strange small purple button near the valves. Outside the large office window, instead of rain, millions of small silver anchovies (ikan teri) are falling from the sky, covering the cityscape below. Two other figures are on the floor amidst tangled wires and a large, complex noise-measuring device: one is a rival bureaucrat in a slightly-too-tight suit (Haryanto Dengkul) looking up in disbelief, the other is a man in a raincoat and askew sunglasses (PKAAA agent) looking utterly confused. The overall tone is absurd, chaotic, and slightly fishy. Style: Whimsical, slightly cartoonish, reminiscent of illustrations for humorous sci-fi."

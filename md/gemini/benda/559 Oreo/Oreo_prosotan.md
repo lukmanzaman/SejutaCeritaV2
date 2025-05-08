@@ -1,0 +1,80 @@
+# Balada Biskuit Melingkar dan Gravitasi Krim
+
+Kota Gerimis, sebuah nama yang ironisnya tidak mencerminkan kondisi cuacanya yang cenderung panas membosankan, memiliki satu obsesi kolektif yang melampaui nalar sehat: ketertiban yang dibawa ke tingkat absurditas tertinggi. Setiap aspek kehidupan diatur oleh formulir, sub-komite, dan peraturan tambahan yang dicetak dengan huruf kecil di belakang pamflet yang tidak pernah dibaca siapa pun. Bahkan cara menggaruk hidung di depan umum memiliki pedoman tidak tertulis yang, jika dilanggar, bisa membuat Anda menerima surat teguran dari Departemen Etiket Publik dan Partikel Debu Hidung.
+
+Di tengah kekakuan ini, taman kota adalah satu-satunya oasis kewarasan… setidaknya, dulu begitu. Sampai Walikota Purnomo, setelah mimpi demam akibat terlalu banyak makan rendang semalam suntuk yang dibarengi meneguk tiga liter limun rasa leci, mengumumkan Proyek Mercusuar Kota: sebuah prosotan raksasa. Bukan sembarang prosotan, tentu saja. Itu terlalu biasa untuk Kota Gerimis. Ini adalah Prosotan Oreo Raksasa.
+
+## Kelahiran Sebuah Legenda Lengket
+
+Ide ini, seperti kebanyakan ide brilian yang lahir dari gangguan pencernaan, disambut dengan campuran antara kebingungan total dan antusiasme yang dipaksakan. Bagaimana cara kerjanya? Apakah akan terbuat dari Oreo asli? Siapa yang akan membersihkan remah-remahnya? Pertanyaan-pertanyaan logis ini segera tenggelam dalam pusaran birokrasi yang tak terhindarkan.
+
+Departemen Regulasi Luncur Rekreasional dan Biskuit Krim (DRLRBK), sebuah badan yang sebelumnya hanya mengurusi kemiringan ayunan dan standar kekenyalan permen karet bekas di bawah bangku taman, tiba-tiba menjadi pusat perhatian. Kepala departemennya, Pak Gunawan Sudrajat, seorang pria yang hidupnya tampaknya tersusun dari map-map berwarna krem pucat dan penjepit kertas berukuran presisi, menyambut tantangan ini dengan semangat seorang akuntan yang menemukan kesalahan pembulatan senilai tiga rupiah.
+
+"Prosotan ini," Pak Gunawan mengumumkan dalam rapat perdana Komite Ad-Hoc Pembangunan Infrastruktur Berbasis Biskuit (KAPHIBB), suaranya datar seperti permukaan meja rapatnya, "harus memenuhi standar keamanan, kebersihan, dan kenikmatan luncur yang tertuang dalam Peraturan Daerah Nomor 743/IX/ Pasal 12 ayat B, sub-ayat iii, mengenai Koefisien Gesek Permukaan Manis Buatan."
+
+Tentu saja, tidak ada yang tahu apa arti semua itu, tetapi semua orang mengangguk setuju. Proyek pun dimulai. Konstruksinya sendiri merupakan epik birokrasi. Kontraktor utama adalah PT Baja Garing Sejahtera, yang lebih terbiasa membangun jembatan daripada replika camilan raksasa. Sub-kontraktor untuk lapisan 'krim' adalah CV Krim Abadi Sentosa, yang portofolionya sebagian besar terdiri dari pembuatan isian roti murahan dan lapisan gula untuk kue ulang tahun tingkat kelurahan.
+
+Hasilnya adalah sebuah struktur monumental yang menjulang di tengah taman kota. Dua lempengan hitam raksasa, terbuat dari komposit polimer khusus yang *seharusnya* menyerupai biskuit cokelat, mengapit lapisan putih tebal dari bahan vinil fleksibel yang diisi dengan sesuatu yang secara teknis disebut 'substansi pelumas viskoelastis beraroma vanila sintetis'. Singkatnya, krim palsu. Prosotan itu meliuk-liuk dengan elegan, berakhir di sebuah kolam dangkal berisi bola-bola plastik berwarna biru muda (untuk melambangkan susu, demikian penjelasan dalam memo internal DRLRBK).
+
+Pada hari peresmian, Pak Gunawan, dengan setelan abu-abu andalannya, berdiri di podium. Di sebelahnya, tampak canggung, berdiri Walikota Purnomo yang perutnya masih sedikit bermasalah. "Dengan bangga," kata Pak Gunawan, membaca dari naskah setebal katalog suku cadang traktor, "kami persembahkan… Struktur Luncur Rekreasional Berbasis Ikonografi Biskuit Sendok Krim Internasional!"
+
+Tepuk tangan terdengar sopan, bercampur dengan suara perut Walikota yang bergejolak. Seorang anak kecil pemberani (yang kemudian diketahui bernama Dimas, 7 tahun, dan segera menerima surat peringatan karena 'antusiasme tidak sesuai prosedur') menjadi orang pertama yang mencoba meluncur. Ia melesat turun dengan teriakan gembira, lalu… berhenti mendadak di tengah lapisan krim palsu. Lengket. Sangat lengket. Butuh tiga petugas taman dan sebotol pelarut industri ringan untuk melepaskannya.
+
+Insiden Dimas hanyalah awal dari serangkaian masalah. Pengunjung lain melaporkan pengalaman serupa. Beberapa meluncur terlalu cepat di bagian awal yang curam, hanya untuk terhenti total di bagian tengah yang landai dan lengket. Yang lain mengeluh krimnya terlalu dingin di pagi hari dan terlalu lembek di sore hari. Ada juga laporan (meskipun tidak terkonfirmasi) tentang seekor tupai yang terjebak selama dua hari sebelum akhirnya berhasil mengunyah jalan keluarnya, meninggalkan lubang berbentuk tupai di lapisan vinil.
+
+## Munculnya Perlawanan dan Ilmuwan Aneh
+
+Di sinilah Ratih Suryani memasuki arena. Ratih adalah pendiri dan satu-satunya anggota tetap Gerakan Pembebasan Luncur Oreo (GPLO), sebuah organisasi yang ia dirikan setelah pengalaman masa kecil yang traumatis ketika ibunya secara tidak sengaja menukar Oreo kesayangannya dengan biskuit marie regal saat piknik kelas. Baginya, insiden prosotan lengket adalah penghinaan terhadap warisan agung biskuit krim.
+
+Berbekal megafon berbentuk biskuit raksasa (yang sering disangka orang sebagai alat bantu dengar eksperimental) dan spanduk bertuliskan "Luncurkan Oreo, Bukan Lengketkan Rakyat!", Ratih memulai kampanye protesnya. Ia berdiri di depan kantor DRLRBK setiap pagi, meneriakkan slogan-slogan seperti, "Regulasi Krim adalah Opresi!" dan "Formulir AZ-74B adalah Tirani!".
+
+Formulir AZ-74B adalah 'masterpiece' terbaru Pak Gunawan. Setelah insiden Dimas dan keluhan lainnya, DRLRBK mengeluarkan peraturan baru: setiap calon peluncur harus mengisi formulir AZ-74B rangkap empat, yang berisi pertanyaan-pertanyaan seperti "Jelaskan hubungan filosofis Anda dengan biskuit lapis krim dalam 500 kata," "Lampirkan sertifikat kalibrasi indeks massa tubuh terakhir Anda," dan "Apakah Anda memiliki alergi terhadap vanila sintetis atau ambisi birokrasi?" Formulir ini harus disetujui oleh setidaknya tiga sub-komite berbeda sebelum izin meluncur (berlaku untuk satu kali luncuran, tidak dapat dipindahtangankan) bisa dikeluarkan.
+
+"Ini adalah prosedur standar untuk memastikan keamanan dan pengalaman luncur yang optimal!" tegas Pak Gunawan dalam konferensi pers yang hanya dihadiri oleh Ratih dan seekor kucing taman yang tampak bosan.
+
+"Optimal lengketnya, maksud Anda!" balas Ratih melalui megafon biskuitnya. "Ini penghalang akses rekreasi publik! Setiap warga berhak merasakan sensasi meluncur di replika biskuit kesayangan mereka tanpa harus menulis esai tentang eks… eh, tentang perasaan mereka!"
+
+Sementara Pak Gunawan dan Ratih terkunci dalam perang dingin birokrasi dan megafon, ada pihak ketiga yang mengamati situasi dengan minat yang sangat spesifik: Profesor Al Giebran. Profesor Al Giebran adalah kepala Departemen Fisika Terapan dan Fenomena Kuliner Aneh di Universitas Lokal Kota Gerimis. Laboratoriumnya, yang terletak di ruang bawah tanah gedung fakultas sains yang paling sering bocor atapnya, dipenuhi peralatan aneh: ada Krimo-Dinamometer yang mengukur tingkat kelengketan relatif berbagai jenis isian pai, Remah-O-Skop untuk menganalisis pola jatuhnya remah roti dari ketinggian berbeda, dan proyek terbarunya, sebuah alat yang tampak seperti pengering rambut raksasa yang terhubung ke tabung reaksi berisi cairan hijau berpendar.
+
+Profesor Al Giebran melihat prosotan Oreo bukan sebagai masalah rekreasi atau birokrasi, tetapi sebagai laboratorium lapangan skala besar. Ia terobsesi dengan pertanyaan: bisakah sifat aerodinamis remah Oreo dimanfaatkan untuk menciptakan sistem transportasi mikro? Atau lebih mendesak: bisakah formula krim di prosotan dimodifikasi untuk mencapai koefisien gesek nyaris nol?
+
+Di buku catatannya, yang penuh dengan rumus-rumus rumit dan gambar-gambar hamster memakai helm dari tutup botol, Profesor Al Giebran menulis: "Hipotesis: Pengenalan nanopartikel berbasis ekstrak daun talas ke dalam matriks polivinil vanila dapat mengurangi tegangan permukaan secara signifikan, memungkinkan luncuran nyaris tanpa gesekan. Potensi aplikasi sampingan: saus salad anti-tumpah." Ia juga mencatat pengamatan aneh tentang formulir AZ-74B milik Pak Gunawan, khususnya jenis penjepit kertas spesifik yang selalu digunakannya – merek ‘Jepit Mantap’ ukuran jumbo, yang menurut rumor lokal, dibuat dari logam bekas satelit cuaca yang jatuh. Profesor mencatatnya sebagai "Anomali Material Menarik (AMM)". Detail kecil ini, seperti remah biskuit di sudut ruangan, tampak tidak penting.
+
+## Eskalasi dan Festival yang Hampir Gagal
+
+Situasi memanas menjelang Festival Oreo Tahunan Kota Gerimis, sebuah acara yang ironisnya sudah ada jauh sebelum prosotan dibangun, biasanya hanya melibatkan lomba makan Oreo dan kontes menara Oreo tertinggi. Tahun ini, acara puncaknya adalah "Luncuran Oreo Massal Terkoordinasi," sebuah ide ambisius yang melibatkan 100 warga terpilih (yang telah berhasil melewati labirin formulir AZ-74B) meluncur secara bersamaan.
+
+Pak Gunawan sibuk memastikan setiap aspek acara sesuai dengan regulasi. Ia bahkan mengeluarkan memo setebal 20 halaman tentang urutan meluncur yang benar, berdasarkan berat badan, tinggi badan, dan preferensi rasa Oreo (Golden vs Classic). Ratih, di sisi lain, melihat ini sebagai kesempatan emas untuk aksi protes besar-besaran. Ia berencana menyelinap ke puncak prosotan dan membentangkan spanduk raksasa bertuliskan "Bebaskan Luncuran! Hancurkan Formulir!"
+
+Profesor Al Giebran juga punya rencana. Malam sebelum festival, dengan bantuan asistennya yang selalu mengantuk, Bejo, ia berhasil menyelinap ke area prosotan. Dengan menggunakan alat penyemprot bertekanan tinggi yang disamarkan sebagai penyiram tanaman otomatis, ia melapisi seluruh permukaan krim palsu dengan formula eksperimental terbarunya: Krim Anti-Lengket Superluncur XG-7. Cairan hijau berpendar itu meresap ke dalam vinil, tidak meninggalkan jejak kecuali bau samar daun talas dan ambisi ilmiah. "Ini akan menjadi pembuktian konsep yang sempurna!" gumamnya, mengabaikan Bejo yang tertidur sambil bersandar di salah satu pilar prosotan.
+
+Keesokan harinya, suasana festival meriah, meskipun sedikit tegang. Pak Gunawan, dengan clipboard di tangan dan ekspresi cemas permanen, memeriksa ulang daftar peserta. Ratih, menyamar sebagai petugas kebersihan dengan kumis palsu yang miring, perlahan bergerak menuju tangga akses prosotan. Profesor Al Giebran berdiri di kerumunan, memegang alat pengukur kecepatan angin mini, siap mencatat data.
+
+Saat hitungan mundur dimulai, Pak Gunawan memberikan aba-aba. Seratus warga terpilih, dengan helm replika Oreo di kepala, meluncur. Apa yang terjadi selanjutnya melampaui dugaan semua orang.
+
+Berkat lapisan Krim Anti-Lengket Superluncur XG-7 Profesor Al Giebran, gesekan di prosotan menjadi nyaris nol. Seratus peluncur melesat turun dengan kecepatan yang mengerikan. Mereka tidak melambat sama sekali. Mereka meluncur melewati kolam bola plastik biru, menabrak pagar pembatas taman, dan meluncur terus melintasi jalan raya (untungnya sedang sepi), beberapa bahkan dilaporkan terlihat meluncur menanjak di jalan layang terdekat sebelum akhirnya kehilangan momentum dan berhenti di depan sebuah toko ban diskon. Tidak ada yang terluka parah, sebagian besar hanya bingung dan sedikit berbau daun talas.
+
+Di puncak prosotan, Ratih, yang baru saja akan membentangkan spanduknya, terkejut melihat kekacauan di bawah. Ia kehilangan keseimbangan dan tanpa sengaja terpeleset. Ia meluncur turun dengan kecepatan yang sama mengerikannya, megafon biskuitnya terbang entah ke mana. Ia mendarat dengan selamat (relatif) di tumpukan karung berisi pupuk kompos di seberang jalan.
+
+Pak Gunawan pucat pasi. Ini bencana regulasi. Ini di luar parameter formulir manapun. Namun, saat ia melihat ke arah prosotan, sesuatu yang aneh terjadi. Akibat tekanan dan kecepatan luncuran massal, salah satu panel 'biskuit' hitam raksasa di bagian atas sedikit melonggar. Sebuah sekrup besar terlihat kendur. Jika panel itu jatuh…
+
+## Penjepit Kertas Penyelamat dan Akhir yang Baru
+
+Dalam momen krisis itu, naluri birokrat Pak Gunawan mengambil alih. Ia teringat detail yang selalu ia perhatikan: penjepit kertas 'Jepit Mantap' ukuran jumbo yang selalu dibawanya. Ia ingat catatan Profesor Al Giebran (yang entah bagaimana pernah dilihatnya sekilas di sebuah rapat komite yang membosankan) tentang 'Anomali Material Menarik' pada penjepit itu. Tanpa pikir panjang, ia berlari ke dasar struktur prosotan, memanjat dengan gesit (sesuatu yang mengejutkan dirinya sendiri), dan menggunakan penjepit kertas raksasa itu sebagai tuas darurat untuk mengencangkan kembali sekrup panel yang longgar tepat sebelum panel itu jatuh menimpa stan penjual es cincau di bawahnya. Logam bekas satelit itu ternyata sangat kuat.
+
+Di tengah keheningan yang canggung pasca-kekacauan, Profesor Al Giebran mendekati Pak Gunawan. "Eksperimen saya… tampaknya sedikit terlalu berhasil," katanya, sambil mencatat data dengan antusias. "Koefisien geseknya mendekati nol! Luar biasa!"
+
+Ratih, yang baru saja membersihkan kompos dari rambutnya, menghampiri mereka. "Apa yang terjadi? Kenapa semua orang meluncur seperti… seperti peluru?"
+
+Pak Gunawan, masih terengah-engah dan memegangi penjepit kertasnya yang sedikit bengkok, menatap Profesor, lalu Ratih. Untuk pertama kalinya, ekspresi selain kepatuhan pada regulasi muncul di wajahnya. Itu adalah ekspresi kebingungan murni yang dicampur sedikit rasa… lega?
+
+"Saya rasa," kata Pak Gunawan perlahan, menatap prosotan yang kini berkilauan aneh di bawah sinar matahari, "kita perlu… formulir baru."
+
+Dan begitulah, Prosotan Oreo Raksasa Kota Gerimis tidak ditutup. Sebaliknya, ia menjadi atraksi yang lebih aneh lagi. Dengan lapisan super licin Profesor Al Giebran (yang kini diproduksi massal oleh CV Krim Abadi Sentosa dengan nama dagang 'Luncur Kilat Rasa Talas'), prosotan itu menjadi tantangan ekstrem bagi pencari adrenalin. Formulir AZ-74B digantikan oleh Formulir XK-99 (rangkap lima), yang kini menyertakan pertanyaan tentang asuransi jiwa dan kerabat terdekat yang bisa dihubungi.
+
+Ratih mendirikan kelompok baru: Aliansi Keselamatan Peluncur Super Cepat (AKPSC), yang ironisnya kini sering bekerja sama dengan Pak Gunawan untuk merancang prosedur pengereman darurat menggunakan jaring ikan raksasa dan tumpukan bantal sofa bekas. Profesor Al Giebran mendapatkan dana penelitian besar untuk mengembangkan aplikasi lain dari Krim Anti-Lengketnya, termasuk pelapis wajan anti-gosong permanen dan kondisioner rambut super licin (yang ditarik dari peredaran setelah menyebabkan beberapa insiden kepala tergelincir dari bantal).
+
+Narator cerita ini? Yah, saya hanya warga biasa Kota Gerimis yang sekarang harus mengisi formulir tambahan (Formulir NR-01: Laporan Observasi Naratif Insiden Publik) setiap kali ingin menceritakan kembali kisah ini. Setidaknya, antrean di prosotan sekarang jauh lebih pendek. Dan penjepit kertas 'Jepit Mantap' ukuran jumbo kini dipajang di museum kota, di sebelah replika formulir AZ-74B dan megafon biskuit Ratih yang penyok. Hidup di Kota Gerimis tidak pernah membosankan, hanya sangat, sangat teratur dalam keanehannya.
+
+---
+**Illustration:** "An absurdly giant Oreo cookie slide structure in a city park. At the bottom, 100 people in Oreo-themed helmets have overshot the landing pool and are sliding chaotically across a road towards a discount tire shop. One activist figure, disguised badly with a fake mustache, is tumbling down the super-slippery slide at high speed, a giant biscuit-shaped megaphone flying away. At the base of the slide, a stern-looking bureaucrat in a grey suit is heroically using a ridiculously oversized metal paperclip to tighten a loose screw on the giant cookie structure. Nearby, an eccentric scientist gleefully takes notes amidst the chaos, holding a strange handheld device. The overall tone is chaotic, surreal, and brightly colored."

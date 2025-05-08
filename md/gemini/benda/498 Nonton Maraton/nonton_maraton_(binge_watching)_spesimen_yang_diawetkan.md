@@ -1,0 +1,50 @@
+# Riwayat Hidup dalam Toples Acar
+
+## Sebuah Obsesi yang Basah dan Berlendir
+
+Barnaby Witherbottom adalah tipe pria yang menganggap puncak kegembiraan dalam hidup adalah menemukan jenis jamur baru yang tumbuh di antara ubin kamar mandinya. Bukan karena dia seorang ahli mikologi—jauh dari itu—tetapi karena itu memberinya sesuatu untuk dikatalogkan dengan cermat dalam buku catatannya yang berjilid kulit imitasi murahan. Pekerjaannya sebagai kurator junior di Departemen Spesimen Basah Tak Teridentifikasi di Museum Sejarah Alam Lokal (yang namanya terlalu panjang dan membosankan untuk diulang, tetapi melibatkan banyak kata seperti "komprehensif", "regional", dan "diabaikan") memberinya banyak kesempatan untuk memanjakan hasrat anehnya ini.
+
+Departemennya, yang terletak di ruang bawah tanah yang lembap dan berbau seperti kaus kaki basah yang terlupakan, adalah rumah bagi koleksi toples-toples berisi makhluk-makhluk yang tampaknya telah membuat keputusan buruk dalam hidup, atau setidaknya, dalam memilih tempat untuk mati. Ada ikan dengan ekspresi terkejut permanen, katak yang tampak merenungkan makna keberadaan, dan sesuatu yang samar-samar menyerupai gurita tetapi dengan jumlah tentakel yang secara matematis meresahkan. Spesimen terakhir inilah, yang diberi label "Albert" (nama itu ditemukan tertulis di secarik kertas tahan air yang terselip di bawah toples ketika ditemukan di sebuah rawa gambut oleh seorang pencari kunci mobil yang bernasib sial), yang menjadi pusat perhatian Barnaby.
+
+Albert bukanlah spesimen yang menarik secara konvensional. Dia mengapung dalam cairan hijau keruh yang mungkin pernah bening berabad-abad yang lalu, dan bentuknya lebih mirip kecelakaan dapur daripada makhluk hidup. Namun, Barnaby merasa ada sesuatu yang... resonan tentang Albert. Mungkin karena tatapan kosong dari salah satu matanya yang tidak fokus (yang lain tampaknya telah menyerah pada kebosanan dan larut) mengingatkannya pada ekspresi wajahnya sendiri saat rapat staf mingguan.
+
+## Gelombang Suara yang Mengungkap Segalanya
+
+Semuanya berubah pada suatu Selasa malam yang sangat membosankan. Barnaby, seperti kebanyakan makhluk berakal (dan beberapa yang tidak) di planet ini, memiliki kelemahan: serial televisi. Bukan serial drama bergengsi atau dokumenter yang mencerahkan, tentu saja tidak. Barnaby adalah penggemar berat "Penjaga Galaksi Delta Kuadran 7: Pembalasan Klon Nebula", sebuah opera sabun luar angkasa dengan anggaran rendah yang efek spesialnya tampak dibuat oleh anak magang yang dibayar dengan keripik kentang basi.
+
+Malam itu, Barnaby sedang menikmati maraton episode musim ketiga, headphone murahnya (yang terkenal karena respons frekuensi bass yang berlebihan dan kemampuan untuk membuat ledakan pesawat ruang angkasa terdengar seperti kaleng cat jatuh) terpasang erat di telinganya. Dia membawa laptopnya ke ruang bawah tanah museum, berpikir bahwa keheningan (dan bau formalin yang menenangkan) akan meningkatkan pengalaman menontonnya. Dia duduk di mejanya, toples Albert berada tepat di samping tumpukan kertas kerjanya yang belum selesai.
+
+Saat adegan klimaks episode keempat berlangsung—di mana Kapten Zorp bertarung melawan tiruan jahatnya sendiri di atas asteroid yang terbuat dari keju Swiss (jangan tanya)—sesuatu yang aneh terjadi. Ketika efek suara ledakan laser yang sangat tidak meyakinkan berbunyi melalui headphone Barnaby, cairan hijau di dalam toples Albert mulai berdenyut lembut. Bukan sekadar getaran dari bass yang berlebihan, tetapi denyutan berirama yang aneh.
+
+Barnaby, yang awalnya mengira itu hanyalah efek samping dari terlalu banyak minum kopi instan, melepas headphone-nya. Denyutan itu berhenti. Penasaran, dia memakainya lagi tepat saat Kapten Zorp menembakkan "Sinar Penghancur Omega"-nya. Cairan itu berdenyut lagi, dan kali ini, sesuatu yang lain terjadi. Di tengah kekeruhan hijau, sebuah gambar hantu mulai terbentuk. Itu buram pada awalnya, seperti sinyal televisi yang buruk dari galaksi tetangga, tetapi perlahan-lahan menjadi lebih jelas.
+
+Itu adalah Albert. Atau setidaknya, versi Albert yang tampak jauh lebih hidup dan jauh lebih tidak terendam dalam cairan pengawet. Makhluk itu tampak... sedang mengisi formulir pajak? Ya, tidak salah lagi. Tentakelnya yang sekarang tampak jelas menggenggam semacam pena bulu intergalaksi dan dengan susah payah mencoret-coret angka pada apa yang tampak seperti formulir birokrasi yang rumit. Latar belakangnya adalah kantor yang aneh, dengan dinding yang terbuat dari sesuatu yang berkilauan dan perabotan yang tampak tidak nyaman secara ergonomis.
+
+Barnaby ternganga. Dia menekan tombol 'pause' pada laptopnya. Gambar itu menghilang. Dia menekan 'play'. Adegan pertempuran luar angkasa berlanjut, dan gambar Albert yang sedang berjuang dengan pajak kembali muncul. Dia mencoba memutar lagu lain, musik klasik yang menenangkan. Tidak ada yang terjadi. Dia mencoba podcast tentang sejarah pembuatan acar. Tetap tidak ada. Hanya frekuensi spesifik dari ledakan laser murahan dan musik latar dramatis dari "Penjaga Galaksi Delta Kuadran 7" yang tampaknya memicu fenomena tersebut. Rupanya, headphone murahnya yang memiliki distorsi audio unik adalah kunci tak disengaja untuk membuka arsip kehidupan Albert yang diawetkan.
+
+## Kecanduan Konten Spesimen
+
+Minggu-minggu berikutnya menjadi kabur bagi Barnaby. Pekerjaannya terbengkalai. Tumpukan kertas di mejanya tumbuh setinggi menara Babel versi miniatur yang terbuat dari laporan insiden museum dan permintaan formulir antar-departemen. Jamur di kamar mandinya mungkin telah berevolusi menjadi peradaban kecil yang cerdas; dia tidak tahu dan tidak peduli.
+
+Setiap malam, dan kadang-kadang menyelinap saat istirahat makan siang, Barnaby akan turun ke ruang bawah tanah, memasang headphone-nya, dan menonton kehidupan Albert terungkap dalam serpihan-serpihan holografik yang dipicu oleh petualangan antariksa Kapten Zorp. Dia menjadi kecanduan. Bukan pada drama Kapten Zorp, tetapi pada kehidupan Albert yang luar biasa biasa saja.
+
+Dia menyaksikan Albert berdebat dengan rekan kerjanya (makhluk mirip siput raksasa) tentang penggunaan stapler kantor yang benar. Dia melihat Albert dengan canggung mencoba mengajak kencan seekor betina dari spesiesnya di sebuah kedai kopi yang menyajikan lumpur panas. Dia menyaksikan Albert menghabiskan akhir pekan dengan menyusun model kapal luar angkasa di dalam botol (sebuah hobi yang ironis, mengingat keadaan Albert saat ini).
+
+Setiap episode "Penjaga Galaksi" yang dia tonton mengungkapkan potongan lain dari teka-teki kehidupan Albert. Itu adalah sebuah narasi yang anehnya memikat, sebuah drama domestik kosmik yang diputar ulang melalui lensa cairan pengawet dan efek suara murahan. Barnaby mulai merasa mengenal Albert. Dia bersimpati pada perjuangan Albert dengan birokrasi intergalaksi, dia ikut merasakan kegembiraan Albert ketika berhasil menegosiasikan harga yang bagus untuk pupuk alga, dia bahkan merasa sedikit sedih ketika melihat Albert patah hati setelah kencan lumpur panasnya tidak berjalan lancar.
+
+## Sebuah Kesimpulan yang Kurang Klimaks
+
+Obsesi Barnaby akhirnya diketahui ketika atasannya, Dr. Phileas Foggerty (tidak ada hubungan dengan penjelajah terkenal, meskipun dia sering berharap demikian), turun ke ruang bawah tanah untuk menanyakan mengapa laporan inventaris spesimen gurita triwulanan terlambat enam minggu. Dr. Foggerty menemukan Barnaby terisak pelan di depan toples Albert, headphone terpasang, sementara di layar laptopnya Kapten Zorp baru saja meledakkan sebuah planet kecil (yang kebetulan terlihat mencurigakan seperti brokoli raksasa).
+
+"Witherbottom!" bentak Dr. Foggerty. "Apa yang sebenarnya sedang terjadi di sini? Dan mengapa kau menangis melihat acar gurita?"
+
+Barnaby, dengan mata berkaca-kaca, menunjuk ke arah toples. "Albert... dia... dia baru saja ditolak untuk promosi jabatan!" serunya, suaranya pecah. "Padahal dia sudah bekerja sangat keras pada proyek alga itu!"
+
+Dr. Foggerty menatap Barnaby, lalu ke toples Albert, lalu kembali ke Barnaby. Dia menghela napas panjang, jenis helaan napas yang hanya bisa dihasilkan oleh seseorang yang berurusan dengan birokrasi museum dan staf eksentrik sepanjang karirnya. "Witherbottom," katanya dengan nada lelah. "Saya pikir Anda perlu cuti. Dan mungkin... kurangi menonton televisi di ruang bawah tanah."
+
+Barnaby akhirnya dibujuk untuk mengambil cuti. Toples Albert dipindahkan ke bagian penyimpanan arsip yang lebih aman (dan lebih kedap suara). Serial "Penjaga Galaksi Delta Kuadran 7" dibatalkan setelah musim keempat karena peringkat yang buruk dan insiden di mana aktor utama secara tidak sengaja terpaku pada set properti asteroid keju.
+
+Barnaby tidak pernah lagi bisa memicu hologram Albert. Mungkin headphone barunya tidak memiliki distorsi frekuensi yang tepat, atau mungkin Albert, setelah akhirnya menyelesaikan urusan pajaknya dalam kehidupan holografiknya, memutuskan sudah waktunya untuk benar-benar beristirahat dalam damai di toplesnya. Barnaby kembali ke pekerjaannya, sedikit lebih sedih, sedikit lebih bijaksana, dan dengan apresiasi baru terhadap kebosanan relatif dari mengkatalogkan jamur kamar mandi. Kadang-kadang, dia masih menatap ruang kosong di mejanya tempat Albert dulu berada, bertanya-tanya apakah Albert pernah mendapatkan promosi itu di alam baka acar.
+
+---
+**Illustration:** "A slightly disheveled man wearing cheap, oversized headphones sits slumped in a dimly lit, damp basement office cluttered with jars of preserved specimens. He stares intently, with a mix of obsession and pity, at one specific large jar containing a murky green liquid and a vaguely squid-like creature. Projected faintly within the jar is a holographic image of the same squid-like creature sitting miserably at an alien office desk, surrounded by stacks of futuristic paperwork. On a laptop screen next to the jar, a cheesy sci-fi space battle scene is paused."

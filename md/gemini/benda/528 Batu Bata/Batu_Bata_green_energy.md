@@ -1,0 +1,110 @@
+# Simfoni Tanah Liat Beraroma Cuka
+
+Profesor Alistair Pringlebottom memandang dunia melalui lensa yang sedikit miring, mungkin karena salah satu lensa kacamatanya selalu sedikit lebih tebal dari yang lain, hasil dari insiden masa kecil yang melibatkan seekor angsa yang sangat teritorial dan ketapel yang salah sasaran. Beliau tinggal di sebuah apartemen yang sempitnya nyaris komikal, terjepit di atas "Acar Abadi Gherkin," sebuah toko yang, sesuai namanya, menjual acar dalam segala bentuk dan ukuran yang bisa dibayangkan, dan beberapa yang mungkin tidak seharusnya dibayangkan. Udara di apartemen Profesor Pringlebottom secara permanen beraroma kombinasi aneh antara ozon dari eksperimen listriknya yang sering gagal dan fermentasi cuka yang meresap dari lantai bawah.
+
+Tetangganya, satu-satunya orang yang tinggal di lantai yang sama, adalah Brenda Splutterworth. Brenda adalah seorang wanita dengan semangat yang sama kuatnya dengan obsesinya pada benda-benda berbentuk sendok. Bukan sembarang sendok, tentu saja. Koleksinya terdiri dari sendok suvenir dari tempat-tempat yang tidak pernah ada, sendok dengan ukiran politisi yang terlupakan, dan satu sendok yang diklaimnya pernah digunakan oleh seekor yeti saat liburan ski. Kehidupan Brenda berputar di sekitar dua hal: mengelap koleksi sendoknya dengan kain mikrofiber khusus dan mengeluhkan kebisingan serta bau yang berasal dari laboratorium darurat Profesor Pringlebottom.
+
+Kondisi di kota Glimmering Gables sedang tidak ideal. Sebuah epidemi aneh telah melanda populasi tupai lokal. Bukan rabies, bukan flu burung, melainkan kecanduan akut terhadap lapisan pelindung kabel serat optik berkecepatan tinggi yang baru dipasang di seluruh kota. Tupai-tupai ini, tampaknya, menganggap polimer berteknologi tinggi itu sebagai semacam kaviar arboreal. Akibatnya, koneksi internet terputus-putus, sistem perbankan online mengalami cegukan digital, dan yang terburuk, pasokan listrik kota menjadi tidak stabil karena gangguan pada jaringan pintar yang mengandalkan komunikasi serat optik tersebut. Walikota Reginald Fumbleton, seorang pria yang prioritas utamanya tampaknya adalah memastikan dasi kupu-kupu hari itu cocok dengan warna kaus kakinya, berada di ambang kepanikan. Festival Lobak Tahunan—acara puncak kalender sosial Glimmering Gables—tinggal beberapa minggu lagi, dan ancaman pemadaman listrik massal membayangi prospek pameran lobak raksasa dan kontes ukir lobak yang sangat dinanti.
+
+## Ilham dari Tumpukan Terakota
+
+Profesor Pringlebottom, seperti biasa, melihat krisis ini sebagai peluang. Peluang untuk akhirnya membuktikan teorinya yang paling berani tentang energi terbarukan. Usaha sebelumnya kurang berhasil. Panel surya buatannya ternyata hanya menghasilkan daya yang cukup untuk menyalakan satu lampu LED kecil, dan itu pun hanya selama hujan meteor Perseid. Turbin angin mikro yang dirancangnya untuk dipasang di jendela apartemennya lebih sering berputar karena getaran dari teriakan frustrasi Brenda daripada oleh angin sebenarnya.
+
+Ilham datang bukan dari langit atau dari buku teks fisika kuantum yang rumit, tetapi dari pemandangan yang sangat biasa. Saat membuang kantong teh bekas yang secara eksperimental telah ia coba gunakan sebagai bio-reaktor mini (hasilnya hanya teh basi yang lebih basi), matanya tertuju pada tumpukan batu bata merah sisa renovasi fasad toko Acar Abadi Gherkin. Batu bata itu teronggok begitu saja di lorong belakang, diabaikan, biasa, membosankan.
+
+Tapi tidak bagi Profesor Pringlebottom. Di benaknya yang selalu berputar, sebuah ide mulai terbentuk, sebuah ide yang begitu absurd namun begitu Pringlebottom-esque sehingga hampir masuk akal dalam konteks dunianya. "Energi Kinetik Laten!" gumamnya pada dirinya sendiri, menyebabkan seekor kucing liar yang sedang mengais tong sampah di dekatnya melompat kaget. "Tentu saja! Proses pembuatan batu bata—pemadatan tanah liat, pembakaran pada suhu tinggi, hentakan saat diletakkan oleh tukang bangunan—semua itu menanamkan energi potensial yang luar biasa di dalam strukturnya!"
+
+Teorinya adalah bahwa setiap batu bata adalah baterai energi kinetik yang tertidur, menunggu untuk 'digelitik' dengan frekuensi resonansi yang tepat. Jika dia bisa menemukan cara untuk membangunkan energi ini, Glimmering Gables bisa diselamatkan dari ancaman kegelapan yang disebabkan oleh tupai rakus. Dalam beberapa jam, laboratoriumnya berdengung dengan aktivitas baru. Dengan menggunakan solder, beberapa kabel bekas dari radio rusak, antena TV darurat yang dibuat dari garpu makan yang dibengkokkan dengan hati-hati, dan—ini bagian penting—inti dari sebongkah keju cheddar berusia tiga tahun ("Untuk stabilisasi frekuensi quark dan memberikan aroma yang... menarik," jelasnya pada kucingnya yang tampak skeptis), Profesor Pringlebottom menciptakan prototipe pertamanya: Batu Bata Resonansi Harmonik Model Z-7. Itu tampak seperti batu bata biasa yang mengalami krisis identitas teknologi.
+
+## Polka, Sendok, dan Tupai Menari
+
+Eksperimen dimulai dengan sungguh-sungguh. Profesor Pringlebottom, dengan Model Z-7 terhubung ke osiloskop tua dan pengeras suara yang diselamatkan dari tempat sampah, mencoba berbagai frekuensi untuk 'menggelitik' batu bata itu. Dia memulai dengan musik klasik—Bach, Mozart—tidak ada hasil. Kemudian jazz—batu bata itu tampak sedikit bergetar selama solo saksofon, tetapi tidak menghasilkan energi yang terukur. Dia mencoba suara alam—kicau burung, deburan ombak—nol.
+
+Frustrasi, dia beralih ke koleksi rekaman pribadinya yang eklektik. Musik polka Bavaria yang riang. Anehnya, osiloskop melonjak sedikit. Lampu kecil yang terhubung ke batu bata berkedip lemah, sinkron dengan ketukan *oom-pah-pah*. "Menarik," gumam Profesor. Selanjutnya, rekaman dengkuran keras kucing kesayangannya, Schrödinger (yang ironisnya sangat mudah ditemukan). Batu bata itu berdengung lembut. Akhirnya, dia mencoba memutar rekaman audio ceramah berdurasi empat jam tentang sejarah perkembangan peniti dari Abad Pertengahan hingga era industri. Batu bata itu tidak merespons sama sekali, seolah-olah ikut tertidur bosan.
+
+Namun, efek samping dari eksperimen sonik ini mulai terasa di luar apartemen. Lampu-lampu jalan di sepanjang blok mulai berkedip-kedip mengikuti irama polka yang dimainkan Profesor. Di apartemen sebelah, Brenda Splutterworth menjerit ngeri ketika seluruh koleksi sendoknya yang berharga tiba-tiba berputar serempak di rak pajangannya, semua gagangnya kini menunjuk tepat ke arah utara magnetik seolah-olah sedang melakukan semacam ritual sendok misterius. Dan yang paling aneh, beberapa penduduk melaporkan melihat kelompok-kelompok tupai berkumpul di taman kota, tidak lagi menggerogoti kabel, melainkan tampak mencoba menari waltz dengan kikuk di bawah sinar bulan.
+
+Bagi Brenda, ini adalah batasnya. Eksperimen tetangganya sudah melewati batas dari sekadar mengganggu menjadi benar-benar mengancam kewarasan koleksi sendoknya. Dengan marah, dia menyerbu keluar apartemennya, tetapi berhenti di lorong belakang. Matanya tertuju pada tumpukan batu bata sisa renovasi. Salah satu batu bata tampak sedikit berbeda, memiliki noda gelap yang mencurigakan, hampir seperti... ya, seperti bekas tumpahan jus acar. "Ini dia!" serunya. "Bukti nyata dari kegilaan ini!" Dia mengambil batu bata bernoda itu, menganggapnya sebagai artefak sempurna untuk mendukung keluhannya yang akan segera dia ajukan ke Balai Kota. Batu bata itu terasa agak lengket dan mengeluarkan bau samar cuka.
+
+## Pertemuan Balai Kota dan Birokrasi Bata
+
+Walikota Reginald Fumbleton sedang menatap koleksi dasi kupu-kupunya dengan cemas. Krisis energi tupai semakin parah. Laporan tentang pemadaman sporadis meningkat. Tekanan dari dewan kota dan warga—terutama dari Komite Penyelenggara Festival Lobak Tahunan—membuatnya pusing. Dia baru saja berhasil memilih dasi polkadot biru yang serasi dengan sapu tangan sutranya ketika sekretarisnya mengumumkan kedatangan Brenda Splutterworth, membawa "bukti fisik" dan keluhan resmi tentang seorang ilmuwan gila di gedungnya.
+
+Pertemuan itu kacau. Brenda, sambil mengacungkan batu bata bernoda acar, menceritakan dengan penuh semangat tentang sendok-sendoknya yang berputar, lampu jalan yang berkedip, dan keyakinannya bahwa Profesor Pringlebottom sedang mencoba membuka portal ke dimensi lain yang dihuni oleh makhluk sendok. Walikota Fumbleton, yang pikirannya lebih terfokus pada apakah polkadotnya terlalu besar untuk pertemuan sore nanti, hanya menangkap kata kunci: "energi" dan "Profesor Pringlebottom".
+
+Dalam keputusasaannya, ide gila tampak lebih menarik daripada tidak ada ide sama sekali. Dia memanggil Profesor Pringlebottom. Sang Profesor tiba dengan membawa Model Z-7, menjelaskan teorinya tentang Energi Kinetik Laten dengan antusiasme yang menular, meskipun penjelasannya seringkali menyimpang ke arah diskusi tentang sifat paradoks keju cheddar dan mekanika kuantum garpu bengkok.
+
+Walikota Fumbleton, tidak memahami sepatah kata pun tetapi terkesan oleh keyakinan Profesor (dan putus asa untuk solusi apa pun), setuju untuk mendanai proyek "Energi Bata". "Tapi ada syaratnya, Profesor," katanya tegas, meluruskan dasi kupu-kupunya. "Anda punya waktu 48 jam. Tepat sebelum upacara pembukaan Festival Lobak. Tidak ada lobi-lobi listrik, tidak ada lobak yang layu!"
+
+Tentu saja, tidak ada proyek kota yang lengkap tanpa lapisan birokrasi yang menyesakkan. Walikota segera membentuk Departemen Perencanaan Batu Bata dan Energi Alternatif (DPBEA). Kepala departemen, satu-satunya pegawai, dan sekaligus petugas magang fotokopi adalah seorang pemuda gugup bernama Kevin, yang kualifikasi utamanya tampaknya adalah kemampuannya membuat kopi yang lumayan dan tidak pernah mempertanyakan perintah atasannya. Kevin segera mengeluarkan serangkaian memo tebal berisi peraturan baru: "Protokol Standar Peletakan Batu Bata untuk Optimalisasi Resonansi Harmonik (PSPBORH)", "Panduan Koefisien Kekerasan Gelitikan Berdasarkan Skala Mohs Terbalik (PKKGB SMT)", dan "Formulir Aplikasi Izin Emisi Aroma Keju Cheddar (FAIEAKC)". Profesor Pringlebottom hanya bisa menghela napas.
+
+## Generator Bata Skala Kota dan Aroma Kegagalan
+
+Dengan dana darurat kota (yang sebagian besar dialokasikan untuk membeli lebih banyak keju cheddar tua) dan 'bantuan' dari Kevin yang terus-menerus mengutip pasal-pasal dari memo DPBEA, Profesor Pringlebottom mulai bekerja membangun Generator Bata Resonansi Skala Kota di alun-alun utama, tepat di sebelah panggung yang sedang disiapkan untuk kontes lobak.
+
+Mereka mengumpulkan semua batu bata sisa dari proyek konstruksi yang terbengkalai di Glimmering Gables: batu bata dari rencana pembangunan perpustakaan baru yang tidak pernah terwujud, batu bata dari perluasan tempat parkir Balai Kota yang dibatalkan, bahkan beberapa batu bata paving antik yang secara misterius hilang dari trotoar di depan toko kue. Hasilnya adalah tumpukan batu bata raksasa yang tampak seperti karya seni instalasi yang sangat buruk, dihiasi dengan kabel-kabel acak, antena garpu yang lebih besar, dan beberapa bongkahan keju cheddar strategis.
+
+Uji coba pertama dilakukan pada sore hari. Profesor Pringlebottom, dengan Kevin di sisinya memegang clipboard dan stopwatch, memutar rekaman polka Bavaria dengan volume maksimal melalui sistem pengeras suara kota. Tumpukan batu bata itu bergetar sedikit. Sangat sedikit. Beberapa lampu di sekitar alun-alun berkedip sebentar, lalu mati lagi. Bau samar keju cheddar basi yang agak menyengat memenuhi udara. Sekelompok tupai yang berkumpul di pohon terdekat tampak menguap. Kegagalan total.
+
+Dari jendela apartemennya, Brenda Splutterworth menyaksikan pemandangan itu dengan kepuasan masam. Namun, saat matanya menyapu tumpukan batu bata yang kacau itu, sesuatu menarik perhatiannya. Di dekat puncak tumpukan, terselip di antara dua batu bata berwarna krem, adalah sebuah batu bata dengan noda gelap yang familiar. Batu bata bernoda acar miliknya! Entah bagaimana, saat kekacauan pengumpulan batu bata, artefak keluhannya itu secara tidak sengaja ikut terangkut dan menjadi bagian dari generator Profesor yang konyol. Dia mendengus kesal, tidak menyadari signifikansi dari penemuan kecilnya itu. Bukti kegilaannya kini menjadi bagian dari kegilaan itu sendiri.
+
+## Momen Eureka Beraroma Cuka
+
+Profesor Pringlebottom duduk terkulai di atas tumpukan batu bata yang dingin dan mengecewakan. Waktu terus berjalan. Festival Lobak semakin dekat. Mimpi energi batu batanya tampak hancur berkeping-keping seperti batu bata yang dilempar dari ketinggian. Kevin mencoba menghiburnya dengan membacakan statistik tentang kepadatan rata-rata batu bata di Glimmering Gables, tetapi itu tidak membantu.
+
+Untuk menenangkan diri, Profesor mengeluarkan bekal makan siangnya: sandwich acar mentimun ekstra asam di atas roti gandum basi, hidangan favoritnya. Sambil meratapi nasibnya dan mengunyah dengan lesu, sepotong remah acar yang basah oleh cuka jatuh dari sandwich-nya dan mendarat tepat di atas Batu Bata Resonansi Harmonik Model Z-7 yang tertanam di dekatnya.
+
+Seketika, terjadi sesuatu yang luar biasa. Batu bata Z-7 itu mulai berdengung keras, jauh lebih keras dari sebelumnya. Kabel-kabelnya bergetar hebat. Inti keju cheddarnya tampak berdenyut. Dan yang paling menakjubkan, seluruh batu bata itu mulai bersinar dengan cahaya hijau lembut yang stabil. Osiloskop di dekatnya melonjak liar, jarumnya menabrak batas skala.
+
+Profesor Pringlebottom terlonjak. Matanya melebar di balik kacamatanya yang tidak serasi. "Acar!" pekiknya, menakuti Kevin hingga menjatuhkan clipboard-nya. "Bukan frekuensi suara! Bukan Energi Kinetik Laten! Ini *asam asetat*!"
+
+Sebuah teori baru yang lebih absurd—namun anehnya lebih masuk akal dalam konteks Acar Abadi Gherkin di bawah apartemennya—membanjiri benaknya. Teori 'Energi Kinetik Laten' itu salah total. Batu bata, terutama yang tua dan sedikit berpori seperti kebanyakan batu bata sisa di Glimmering Gables, ternyata seperti spons lingkungan. Selama bertahun-tahun, batu bata di dekat toko Pak Gherkin (termasuk batu bata bernoda yang diambil Brenda) telah menyerap uap cuka asam dari proses pengacaran. Asam asetat ini, ketika bereaksi dengan mineral tanah liat tertentu di dalam batu bata dan 'digelitik' oleh frekuensi resonansi yang anehnya dihasilkan oleh keju cheddar tua yang berinteraksi dengan garpu bengkok, melepaskan semburan energi! Itu adalah penjelasan ilmiah yang paling tidak ilmiah, namun saat itu, lampu hijau lembut dari Model Z-7 adalah bukti yang cukup baginya.
+
+## Banjir Acar dan Penyelamatan Lobak
+
+"Kita butuh lebih banyak acar!" seru Profesor Pringlebottom, matanya berbinar gila. "Jus acar! Sebanyak mungkin!"
+
+Kevin, yang selalu siap menjalankan perintah meskipun tidak masuk akal, tampak bingung. "Tapi, Profesor, peraturan DPBEA bagian 7, sub-bagian C, ayat 12a dengan jelas melarang penggunaan 'cairan berbumbu yang mudah menguap' dalam instalasi energi skala kota..."
+
+"Persetan dengan peraturan!" bentak Profesor, sebuah kata yang jarang keluar dari mulutnya. "Ini darurat lobak!"
+
+Mereka berdua berlari menuju Acar Abadi Gherkin. Pemiliknya, Mr. Gherkin, seorang pria gempal dengan kumis menyerupai dua acar mentimun kecil, sedang mengatur toples-toples acar dill raksasa ketika Profesor dan Kevin menyerbu masuk.
+
+"Pak Gherkin! Kami butuh semua jus acar Anda! Untuk sains! Untuk kota! Untuk lobak!" seru Profesor Pringlebottom.
+
+Mr. Gherkin, yang sudah lama curiga terhadap aktivitas aneh di lantai atas, menyilangkan lengannya. "Jus acar saya? Ini resep rahasia keluarga! Tidak untuk disiram-siram ke tumpukan batu bata konyol!"
+
+Terjadi perdebatan sengit yang melibatkan tawar-menawar, ancaman halus tentang peraturan kesehatan (yang dibuat-buat oleh Kevin di tempat), dan akhirnya, sebuah kesepakatan dicapai ketika Profesor Pringlebottom berjanji akan menamai hukum fisika baru yang ditemukannya (jika berhasil) dengan nama "Efek Gherkin".
+
+Dengan beberapa tong besar jus acar yang berharga, mereka kembali ke alun-alun. Dengan bantuan beberapa petugas kota yang kebingungan (yang diyakinkan oleh Kevin bahwa ini adalah bagian dari "Prosedur Hidrasi Bata Darurat"), mereka mulai menyiram tumpukan batu bata raksasa itu dengan cairan berbau tajam.
+
+Hasilnya seketika dan spektakuler. Seluruh tumpukan batu bata mulai bergemuruh. Cahaya hijau lembut menyebar dari dasar hingga ke puncak, semakin terang setiap detiknya. Dengungan rendah memenuhi udara. Lampu-lampu di alun-alun menyala terang benderang. Kemudian, satu per satu, lampu-lampu di seluruh Glimmering Gables menyala. Air mancur di taman kota kembali menari. Di kejauhan, sirene pabrik (yang sudah lama tidak aktif) melolong sebentar. Krisis energi berakhir.
+
+Kerumunan kecil yang berkumpul untuk menyaksikan kegagalan yang diharapkan kini bersorak-sorai. Walikota Fumbleton, yang baru saja tiba dengan dasi kupu-kupu bertema lobak, hampir menangis karena lega. Festival Lobak Tahunan terselamatkan! Tupai-tupai, yang tampaknya tertarik oleh bau cuka yang kuat, turun dari pohon, bukan untuk menggerogoti kabel, tetapi untuk mencoba menjilati trotoar yang basah oleh percikan jus acar.
+
+Di tengah sorak-sorai, hanya Brenda Splutterworth yang berdiri terpaku di jendela apartemennya, menatap ngeri pada tumpukan batu bata yang kini bersinar. Di puncaknya, bersinar paling terang dari semuanya, adalah batu bata bernoda acar miliknya. Batu bata yang paling lama terpapar uap cuka dari toko di bawah, batu bata yang tanpa disadari menjadi konduktor paling kuat dalam simfoni tanah liat beraroma cuka ini.
+
+Walikota Fumbleton, dalam euforianya, memberikan Profesor Pringlebottom Medali Kehormatan Glimmering Gables—sebuah medali darurat yang dibuat dari tutup botol acar terbesar yang bisa ditemukan Mr. Gherkin, digantung pada pita sutra ungu.
+
+## Warisan Acar dan Keluhan Sonik
+
+Namun, cerita belum berakhir. Saat perayaan kecil berlangsung di alun-alun yang kini terang benderang (dan berbau sangat acar), Mr. Gherkin, sedikit mabuk oleh keberhasilan mendadak dan prospek ketenaran ilmiah melalui "Efek Gherkin", mulai membual tentang resep rahasianya.
+
+"Bukan sembarang cuka, tahu!" katanya kepada siapa saja yang mau mendengarkan. "Dan saya punya bahan rahasia untuk kerenyahan ekstra! Sudah bertahun-tahun saya tambahkan... sedikit 'mineral khusus'!"
+
+Profesor Pringlebottom, telinganya yang terlatih untuk anomali ilmiah, mendekat. "Mineral khusus, katamu, Pak Gherkin?"
+
+Dengan bangga, Mr. Gherkin mengeluarkan sebuah kantong kecil dari sakunya. Isinya adalah bubuk abu-abu halus. "Ya! Saya menemukannya bertumpuk di belakang bengkel elektronik tua di ujung jalan. Membuat acar saya jadi *super* renyah!"
+
+Profesor mengambil sejumput bubuk itu, mengendusnya, lalu menjilat ujung jarinya sedikit (kebiasaan ilmiah yang agak tidak higienis). Matanya melebar lagi. "Pak Gherkin... ini bukan mineral biasa. Ini... ini terlihat seperti... *serbuk katoda baterai lithium-ion bekas*!"
+
+Terungkaplah kebenaran terakhir yang absurd. Dalang sebenarnya di balik energi baru Glimmering Gables bukanlah Profesor Pringlebottom dengan teorinya yang berubah-ubah, bukan pula batu bata itu sendiri. Itu adalah Mr. Gherkin, si pembuat acar yang obsesif, yang tanpa sadar telah mencemari resep keluarganya dengan limbah elektronik dalam usahanya mengejar kerenyahan acar yang sempurna. Serbuk baterai itulah yang bereaksi hebat dengan asam asetat dan mineral tanah liat, difasilitasi oleh frekuensi aneh keju-dan-garpu Profesor. Mr. Gherkin adalah The Puppet Master yang tidak disengaja dari revolusi energi ini.
+
+Glimmering Gables memasuki era baru: Era Energi Acar Bata. Setiap beberapa hari, sebuah truk tangki yang dulunya membawa susu kini diisi dengan jus acar (dengan tambahan 'mineral khusus' yang sekarang dipasok secara resmi oleh departemen sanitasi kota) berkeliling menyirami instalasi-instalasi batu bata strategis yang didirikan di seluruh penjuru kota. Glimmering Gables mungkin menjadi kota pertama di dunia yang sepenuhnya ditenagai energi terbarukan, meskipun baunya sangat, sangat khas.
+
+Brenda Splutterworth, dalam ironi terakhir, menemukan ketenaran barunya. Batu bata bernoda acarnya, yang secara resmi dinamai "Batu Bata Katalisator Utama Gherkin-Pringlebottom", dipindahkan dengan hati-hati dari generator dan kini dipajang dalam kotak kaca antipeluru di Museum Sejarah Lokal Glimmering Gables. Brenda diangkat menjadi Penjaga Kehormatan Batu Bata Suci tersebut. Koleksi sendoknya masih menunjuk ke utara, meskipun sekarang kadang-kadang dilaporkan berputar liar setiap kali ada promosi beli-satu-dapat-satu untuk acar dill di supermarket lokal.
+
+Dan Profesor Alistair Pringlebottom? Dia sudah beralih ke proyek berikutnya. Terinspirasi oleh keluhan Brenda yang tak henti-hentinya selama bertahun-tahun (dan teriakan marahnya saat batu bata kesayangannya dipindahkan ke museum), dia sekarang sedang merancang sebuah alat yang menurutnya akan merevolusi energi sonik: Konverter Keluhan Splutterworth. Teorinya adalah bahwa frekuensi tinggi dan volume keluhan Brenda mengandung potensi energi yang belum tergali. Proyek ini, tentu saja, membuat Brenda semakin banyak mengeluh, yang menurut Profesor, adalah bukti awal yang sangat menjanjikan. Dunia mungkin belum siap, tetapi Profesor Pringlebottom selalu selangkah lebih maju, atau setidaknya selangkah ke samping, dalam jalur absurditas ilmiah.
+
+---
+**Illustration:** "An eccentric, wild-haired scientist (Professor Pringlebottom) and a nervous young bureaucrat (Kevin) frantically pouring large vats of pickle juice onto a giant, haphazard pile of mismatched bricks in a town square. The bricks are glowing with a soft green light. In the background, squirrels are attempting to waltz, and a woman (Brenda) watches in horror from an apartment window, her collection of oddly shaped spoons visible behind her, all pointing north. A sign for the annual 'Radish Festival' hangs nearby. The scene is chaotic, slightly steampunk, and smells vaguely of vinegar and old cheese. Style: Absurdist cartoon, detailed."

@@ -1,0 +1,76 @@
+# Fenomena Padi Berdengung dari Lorong Tiga
+
+## Ketika Nasi Menggantikan Ngopi
+
+Dunia, atau setidaknya bagian dunia yang dihuni oleh Guntur Gelagapan, sedang mengalami revolusi sarapan. Bukan revolusi jenis sereal gandum utuh yang menjanjikan usus bahagia namun terasa seperti karton basah, bukan pula penemuan smoothie alpukat-kangkung yang membuat dompet menangis. Ini adalah revolusi berbasis karbohidrat pokok, yang datang dalam karung goni berlogo ceria: Beras Kilat, produk andalan terbaru dari Korporasi Kembung Pagi (KKP).
+
+Beras Kilat bukan sekadar beras. Oh, tentu, ia bisa dimasak menjadi nasi yang pulen, warnanya putih bersih seperti nurani malaikat yang belum pernah terjebak macet di jam pulang kantor. Tapi keajaibannya terletak pada aroma dan efeknya. Setiap butir nasi yang mengepul seolah berbisik janji produktivitas, mengeluarkan aroma kopi robusta panggang medium yang begitu kuat hingga mampu membangunkan beruang dari hibernasi tiga abad. Dan efeknya? Satu piring nasi setara dengan menenggak tiga cangkir espresso pekat, tanpa rasa pahit yang menyiksa lidah atau noda cokelat di gigi. Kota ini, yang sebelumnya sudah keranjingan kafein hingga titik di mana mesin kopi dianggap sebagai anggota keluarga, menyambutnya dengan tangan (dan mulut) terbuka.
+
+Guntur Gelagapan, seorang auditor junior tingkat II-B (apapun artinya itu) di Departemen Pengawasan Makanan yang Lembek (DPML) – sebuah lembaga pemerintah yang namanya saja sudah cukup untuk memicu serangan kantuk – awalnya hanya mengangkat bahu. Baginya, ini hanyalah tren makanan aneh lainnya, seperti keripik rasa rendang atau es krim rasa sambal matah. Ia lebih menyukai ketenangan secangkir teh chamomile hangat dan prospek tidur siang yang tidak terganggu oleh laporan setebal kamus tentang kandungan gizi biskuit bayi.
+
+Namun, kota mulai berdenyut dengan irama yang berbeda. Irama yang terlalu cepat. Orang-orang berjalan seperti sedang dikejar waktu (atau mungkin oleh tawon imajiner). Percakapan di halte bus terdengar seperti rekaman suara yang diputar dengan kecepatan 4x. Burung-burung merpati, yang biasanya puas dengan remah roti atau mencuri kentang goreng, terlihat mencoba membangun sarang aerodinamis dari kabel charger ponsel bekas di atas patung pahlawan lokal yang tampak semakin cemas. Puncaknya adalah ketika Walikota Agung Permana dilaporkan mencoba membayar tagihan listrik kota dengan selembar puisi haiku tentang keindahan gardu induk, yang ditulis dengan spidol permanen di atas tisu toilet gulung. Jelas, sesuatu yang lebih dari sekadar "semangat pagi" sedang terjadi.
+
+Dan tentu saja, seperti nasib sial yang selalu tahu alamat kantornya, Guntur ditugaskan untuk menyelidiki fenomena Beras Kilat ini. Surat tugasnya, dicetak di atas kertas berwarna *beige* pucat khas DPML yang terkenal memiliki efek hipnotis ringan jika ditatap terlalu lama, mendarat di mejanya dengan bunyi *pluk* yang menyedihkan.
+
+## Duet Maut Auditor dan Penggemar Fanatik
+
+"Ini adalah puncak evolusi sarapan, Guntur!" seru Ratih Riweuh, rekan kerja Guntur yang ditugaskan menemaninya. Ratih adalah antitesis Guntur. Jika Guntur adalah personifikasi ketenangan sebelum badai (atau lebih tepatnya, ketenangan selama badai karena dia mungkin sedang tidur), Ratih adalah badai itu sendiri, lengkap dengan kilat, guntur, dan hujan antusiasme yang berlebihan. Hari ini, antusiasmenya ditenagai oleh termos perak mengkilap berisi air rebusan Beras Kilat panas yang selalu dibawanya. "Bayangkan, energi tiga espresso tanpa harus antre di kedai kopi! Kita bisa menyelesaikan laporan tahunan DPML sebelum jam makan siang!"
+
+Guntur bergidik membayangkan prospek itu. Menyelesaikan laporan DPML sebelum jam makan siang terdengar seperti sebuah pelanggaran terhadap hukum alam, seperti kucing mengejar anjing atau politisi menepati janji kampanye. "Ratih," katanya pelan, mencoba menyaring kebisingan internal yang disebabkan oleh semangat Ratih, "Tugas kita adalah memastikan produk ini aman, bukan menulis ulasan bintang lima di aplikasi pesan-antar makanan."
+
+Investigasi mereka dimulai dengan mengunjungi beberapa konsumen "berat" Beras Kilat. Seorang seniman abstrak bernama Baskoro Blibet mengaku kini bisa menyelesaikan lima lukisan sebelum matahari terbit, meskipun lukisannya kini lebih mirip coretan panik pasien rumah sakit jiwa yang diberi terlalu banyak gula. Seorang ibu rumah tangga, Ibu Puspita Pusing, telah merajut syal sepanjang tiga kilometer untuk jerapah kesayangannya (dia tidak punya jerapah). Dan seorang programmer, Dodi Dengkung, berhasil membuat kode yang bisa memesan pizza secara otomatis setiap tiga puluh detik, menyebabkan kebangkrutan lokal sebuah waralaba pizza ternama.
+
+"Lihat kan, Guntur? Produktivitas!" seru Ratih, matanya berbinar-binar seperti lampu sorot stadion.
+
+"Aku lebih melihatnya sebagai gejala overdosis sesuatu, Ratih," gumam Guntur, sambil mencatat dengan tulisan tangan yang semakin miring di formulir *beige*-nya. Ada sesuatu yang janggal. Semua orang membicarakan "efek kafein", tapi gejalanya terasa... berbeda. Lebih ke arah manik aneh daripada sekadar terjaga. Fokus investigasi DPML adalah pada kandungan kafein – apakah sintetis? Apakah melebihi batas aman? Semua orang, termasuk Ratih, terpaku pada kata "kafein". Guntur mulai curiga ini adalah pengalihan perhatian yang sempurna, entah disengaja atau tidak.
+
+Di sela-sela wawancara, Guntur sempat membaca sekilas laporan awal tentang KKP. Ada catatan kecil tentang masalah hama di gudang penyimpanan beras mereka – sejenis kutu baru yang dijuluki "Kutu Kafeinoid" karena ketertarikannya pada biji kopi yang (konon) digunakan dalam proses "infusi energi" Beras Kilat. Laporan itu menganggapnya sebagai gangguan minor yang sudah diatasi. Guntur menandainya sebagai "tidak relevan", pikirannya terlalu sibuk mencoba memahami mengapa Baskoro Blibet melukis kumis pada semua potret buahnya.
+
+## Ziarah ke Kuil Karbohidrat Berenergi
+
+Markas besar Korporasi Kembung Pagi (KKP) terletak di pinggiran kota, sebuah bangunan kubus berwarna krem kusam yang tampak seperti sengaja dirancang agar tidak menarik perhatian, kontras dengan produknya yang heboh. Di dalamnya, suasananya aneh. Lorong-lorongnya dipenuhi aroma kopi yang menyengat bercampur bau samar pupuk kandang. Karyawan berjalan hilir mudik dengan kecepatan mengkhawatirkan, mata mereka sedikit terlalu lebar, senyum mereka sedikit terlalu kaku.
+
+Mereka disambut oleh Profesor Padi Pening, CEO dan pendiri KKP. Profesor Pening adalah sosok yang… mencolok. Tingginya hampir dua meter, kurus kering seperti orang-orangan sawah yang lupa makan, dan selalu memakai topi berbentuk biji kopi raksasa yang sedikit miring. Dia berbicara dengan aksen petani pedalaman yang kental, dicampur dengan jargon pseudo-ilmiah yang tampaknya ia ciptakan sendiri saat itu juga.
+
+"Selamat datang, selamat datang di episentrum revolusi agrikultural-kafeinistik!" sambutnya, menjabat tangan Guntur terlalu erat dan tangan Ratih dengan antusiasme yang membuat termosnya hampir jatuh. "Kalian pasti dari DPML, Departemen Pengawasan Makanan yang… Luar Biasa! Ya, Luar Biasa!"
+
+Tur pabrik adalah pengalaman yang surealis. Profesor Pening menjelaskan proses "infusi energi kuantum biji kopi robusta pilihan ke dalam matriks amilopektin beras varietas unggul" menggunakan diagram alir yang lebih mirip peta harta karun anak TK. Mesin-mesin mendesis dan berdeguk dengan cara yang tidak meyakinkan. Ada tangki-tangki besar bertuliskan "Ekstrak Semangat Pagi" dan "Konsentrat Anti-Ngantuk".
+
+Guntur mencoba bertanya tentang proses kontrol kualitas, tentang kemungkinan efek samping jangka panjang. Profesor Pening hanya tertawa, tawa yang terdengar seperti kerikil diguncang dalam kaleng kosong. "Efek samping? Anak muda, satu-satunya efek samping adalah produktivitas yang membumbung tinggi! Seperti elang perkasa yang menunggangi angin kemajuan!"
+
+Ketika Guntur dengan hati-hati menyinggung tentang laporan Kutu Kafeinoid, Profesor Pening melambaikan tangannya dengan acuh. "Ah, serangga kecil pengganggu! Sudah kami basmi dengan semprotan aroma lavender organik. Tidak ada hubungannya dengan keajaiban Beras Kilat kami. Fokus pada energi positifnya, anak muda! Fokus pada kopinya!"
+
+Ratih tampak terpesona, mencatat setiap kata Profesor Pening seolah itu adalah wahyu ilahi. Guntur, sebaliknya, merasa semakin gelisah. Ada yang disembunyikan di balik fasad kopi dan produktivitas ini. Sesuatu yang mungkin tidak ada hubungannya dengan kafein sama sekali. Narasi sang Profesor terlalu sempurna, terlalu fokus pada satu hal.
+
+## Ketika Kota Kehilangan Remnya
+
+Minggu berikutnya, kegilaan di kota mencapai level baru. Dinas kebersihan melaporkan adanya warga yang mencoba memilah sampah berdasarkan warna aura. Pasar saham lokal mengalami fluktuasi liar karena para pialang, yang kini sarapan Beras Kilat, melakukan transaksi jual-beli dalam hitungan nanodetik berdasarkan intuisi yang datang dari "bisikan butir nasi". Ratih Riweuh sendiri mulai menunjukkan gejala yang mengkhawatirkan. Bicaranya kini lebih cepat dari suara kipas angin di kecepatan maksimum, dan ia mulai menyusun rencana untuk mereformasi sistem birokrasi DPML menggunakan algoritma yang terinspirasi dari pola terbang capung. Ia bahkan mencoba meyakinkan Guntur bahwa formulir *beige* DPML sebenarnya adalah kanvas kosong untuk seni ekspresionis.
+
+Guntur mulai meragukan kewarasannya sendiri. Apakah hanya dia yang melihat keanehan ini? Atau apakah dia yang aneh karena *tidak* merasa perlu mengatur ulang koleksi penjepit kertasnya berdasarkan abjad produsen? Mungkin sedikit Beras Kilat tidak ada salahnya? Pikiran itu muncul sekilas sebelum Guntur mengusirnya dengan paksa, meraih cangkir teh chamomile-nya seperti pelampung di lautan kegilaan.
+
+Malam itu, terjebak lembur di kantor DPML yang sunyi (karena semua orang sudah pulang dengan kecepatan cahaya untuk mengejar hobi baru mereka: merajut penutup lubang got), Guntur secara tidak sengaja menyenggol tumpukan arsip kasus-kasus lama yang belum terselesaikan (yang jumlahnya cukup untuk membangun replika Candi Borobudur skala 1:10). Di antara kertas-kertas yang berhamburan, sebuah map tipis menarik perhatiannya. Isinya: laporan penelitian independen yang dipesan DPML beberapa bulan lalu tentang hama pertanian baru, si Kutu Kafeinoid.
+
+Laporan itu, yang rupanya diabaikan karena dianggap "kurang mendesak" dibandingkan kasus kontaminasi bakteri pada selai kacang merek "Goyang Lidah", mengungkapkan fakta yang mengejutkan. Kutu Kafeinoid memang tertarik pada aroma kopi, tetapi mereka tidak memakannya. Mereka memakan beras. Dan kotoran mereka – ya, kotoran mereka – mengandung senyawa alkaloid kompleks yang belum pernah teridentifikasi sebelumnya. Senyawa ini memiliki efek stimulan kuat pada sistem saraf pusat mamalia, jauh lebih kuat dari kafein, tetapi juga memiliki efek samping psikoaktif ringan hingga sedang: euforia, percepatan proses berpikir (hingga ke tingkat yang tidak koheren), dan kecenderungan kuat untuk melihat pola bermakna dalam hal-hal acak. Senyawa itu SAMA SEKALI BUKAN KAFEIN.
+
+Guntur menatap laporan itu, lalu teringat ucapan Profesor Padi Pening yang meremehkan kutu itu. Teringat fokus berlebihan pada "kafein". Teringat aroma pupuk kandang samar di pabrik. KKP tidak menginfuskan energi kopi ke dalam beras. Mereka, entah sengaja atau tidak sengaja pada awalnya, memanen efek dari kotoran kutu yang berpesta di gudang beras mereka. Beras Kilat pada dasarnya adalah Nasi Rasa Kotoran Kutu Berenergi Tinggi.
+
+"Oh, sial," gumam Guntur pada kantor yang kosong. Ini menjelaskan segalanya. Kegilaan kota. Kecepatan Ratih. Puisi haiku Walikota. Semuanya adalah efek samping dari stimulan berbasis serangga yang disalahartikan sebagai kafein.
+
+## Resolusi Rasa Pupuk Organik
+
+Konfrontasi dengan Profesor Padi Pening berjalan antiklimaks. Guntur, ditemani Ratih yang sedang sibuk mencoba berkomunikasi dengan mesin fotokopi kantor KKP menggunakan bahasa isyarat buatannya sendiri, membeberkan penemuannya.
+
+Profesor Padi Pening tidak menyangkal. Dia malah tampak lega. "Akhirnya! Rahasia ini membebani pundak agrikultural saya!" serunya, melepas topi biji kopinya dan mengipas-ngipas wajahnya. "Jujur saja, berpura-pura ini semua karena kopi itu melelahkan. Kutu-kutu itu jauh lebih efisien! Dan kotoran mereka, astaga, potensi bisnisnya luar biasa!"
+
+Dia menjelaskan bahwa dia menemukan efek kutu itu secara tidak sengaja ketika stok berasnya terkontaminasi. Melihat potensi pasarnya, dia memutuskan untuk "membingkainya" sebagai produk berbasis kafein karena lebih mudah dipasarkan daripada "Nasi Super dari Feses Artropoda".
+
+"Tapi sekarang saya sudah bosan dengan beras," lanjutnya, matanya bersinar dengan ide baru. "Saya sedang mengembangkan Kentang Ketawa! Bayangkan, kentang yang membuat Anda cekikikan hanya dengan mengupasnya! Potensi terapeutiknya tak terbatas!"
+
+Resolusi dari DPML pun sama absurdnya. Setelah rapat panjang yang diwarnai perdebatan sengit tentang apakah kotoran kutu bisa diklasifikasikan sebagai "bahan tambahan pangan alami" (dan beberapa anggota rapat yang mengonsumsi Beras Kilat mulai mencoba menyusun argumen mereka dalam bentuk pantun), diputuskan bahwa Beras Kilat boleh tetap beredar. Namun, namanya diubah menjadi "Beras Peningkat Kinerja Pagi Hari (Sumber Stimulan: Sekresi Artropoda Spesies *Nitidula Kopiophilus*)". Label peringatannya diperbarui dengan daftar efek samping yang sangat panjang, ditulis dalam font Comic Sans berwarna pelangi, dan menyarankan pengguna untuk "tidak mengoperasikan mesin berat, beruang sirkus, atau alat musik tiup selama minimal 4 jam setelah konsumsi".
+
+Kota itu, entah bagaimana, menerima perubahan ini dengan tenang. Mungkin karena sebagian besar warganya sudah terlalu terstimulasi untuk peduli pada detail kecil seperti asal-usul energi pagi mereka. Mereka hanya menyesuaikan diri. Merpati kini membangun sarang dari sedotan bekas minuman energi, walikota mulai menulis memo dinas dalam bentuk limerick, dan Ratih Riweuh sedang menyusun proposal untuk menjadikan air rebusan Beras Kilat sebagai minuman resmi DPML.
+
+Guntur kembali ke mejanya, ke teh chamomile-nya, dan ke tumpukan formulir *beige* yang menenangkan. Dunia terasa sedikit lebih aneh, sedikit lebih cepat, dan sedikit lebih… lengket. Ia menatap keluar jendela, melihat seorang pria mencoba mengajari lampu lalu lintas cara bermain catur. Mungkin, pikir Guntur sambil menyeruput tehnya, normalitas itu hanyalah keadaan pikiran yang belum cukup terstimulasi oleh kotoran kutu. Atau mungkin dia hanya butuh tidur siang. Ya, tidur siang terdengar sangat bagus.
+
+---
+**Illustration:** "A chaotic city street scene in absurdist cartoon style. People are moving unnaturally fast, a blur of motion. In the foreground, a pigeon is meticulously weaving a nest out of brightly colored phone charger cables on top of a nervous-looking bronze statue. In the background, a man in a suit is earnestly trying to pay an electric meter with a long scroll of toilet paper covered in handwritten haiku. The overall atmosphere is energetic, bizarre, and slightly manic, rendered in vibrant, slightly off-kilter colors."

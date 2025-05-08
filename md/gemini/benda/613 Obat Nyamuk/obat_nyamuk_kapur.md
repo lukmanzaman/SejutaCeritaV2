@@ -1,0 +1,68 @@
+# Ritual Lingkaran Kapur dan Kepulan Asap Senja
+
+## Pengumuman yang Menggemparkan (Menurut Standar Kampung Suka Ribut)
+
+Di Kampung Suka Ribut, sebuah pemukiman yang namanya lebih merupakan aspirasi ketimbang deskripsi akurat tentang tingkat kebisingannya (kecuali saat musim durian atau final liga dangdut), ada satu tradisi yang dipegang teguh melebihi gotong royong membersihkan selokan atau arisan bapak-bapak: Lomba Tahunan Pengusiran Nyamuk Paling Efektif, atau yang lebih sering disingkat LTPNPE. Ini bukan sekadar lomba; ini adalah ajang pembuktian supremasi filosofi pengendalian hama tingkat domestik, sebuah perhelatan yang ditunggu-tunggu dengan antusiasme yang biasanya hanya diperuntukkan bagi diskon minyak goreng besar-besaran.
+
+Pak Broto Suseno, Ketua RT yang rambutnya mulai menipis seiring dengan kesabarannya menghadapi keluhan warga soal saluran air mampet dan kucing tetangga yang hobi tidur di jemuran, berdiri di atas panggung darurat yang terbuat dari tumpukan peti bekas minuman soda. Di tangannya tergenggam mikrofon nirkabel yang sesekali mengeluarkan bunyi *kresek-kresek* seolah ikut gugup.
+
+"Bapak-bapak, Ibu-ibu, Mas-mas, Mbak-mbak, serta hadirin sekalian yang berbahagia dan belum digigit nyamuk malam ini!" Suara Pak Broto menggema, sedikit terdistorsi oleh pengeras suara toa masjid yang dipinjam khusus untuk acara ini. "Dengan bangga dan sedikit was-was, saya nyatakan LTPNPE ke-tujuh... belas... atau mungkin delapan belas? Ah, pokoknya tahun ini, resmi dibuka!"
+
+Tepuk tangan terdengar, tidak terlalu meriah, lebih seperti tepukan sopan orang yang sedang menahan gatal akibat gigitan nyamuk yang baru saja mendarat. Di udara, selain aroma khas tanah basah setelah hujan sore, tercium pula persaingan. Persaingan sengit antara dua mazhab utama pengusiran nyamuk di Kampung Suka Ribut: Kubu Kapur Ajaib dan Gerombolan Asap Spiral.
+
+## Dua Maestro, Dua Filosofi
+
+Di sudut kanan panggung darurat, berdiri dengan sikap tenang namun penuh perhitungan, adalah Bu Parmi Wijayanti, juara bertahan tiga tahun berturut-turut dari Aliansi Kapur Sakti Pembatas Dunia (AKSPD). Bu Parmi adalah seorang purist. Baginya, kapur anti-serangga bukan sekadar alat, melainkan medium seni, perisai tak kasat mata yang ditarik dengan presisi geometris untuk menciptakan zona larangan terbang bagi makhluk bersayap pengisap darah. Ia membawa kotak kayu mahoni berisi koleksi kapur berbagai ukuran dan merek, termasuk pusaka andalannya: sebatang kapur impor bermerek "Chalk-Ra," yang menurut brosur promosi (yang ditulis dengan font sangat kecil dan ambigu) dibuat dari "debu bintang purba yang dipadatkan melalui proses kuantum-gravitasi hipotetis." Tak ada yang tahu pasti apa artinya itu, tapi kedengarannya sangat meyakinkan, terutama bagi Bu Parmi.
+
+Di sudut kiri, dengan senyum lebar dan jaket kulit imitasi yang sedikit kepanasan di iklim tropis, berdiri Mas Jatmiko "Jet" Purnomo, pentolan Tim Obat Nyamuk Bakar Spiral Abadi (ONBSA). Jet adalah seorang inovator, seorang eksperimentalis asap. Baginya, obat nyamuk bakar adalah simfoni aroma dan kepulan, tarian partikel halus yang tidak hanya mengusir nyamuk tapi juga (menurut klaimnya) meningkatkan mood dan mempertajam intuisi. Koleksinya mencakup berbagai merek obat nyamuk bakar, dari yang klasik hijau hingga edisi terbatas beraroma lavender-vanilla, melati-kemangi, bahkan yang paling kontroversial: "Aroma Kenangan Mantan," sebuah formula rahasia yang baunya, sejujurnya, agak mirip campuran antara buku lama basah dan penyesalan samar.
+
+Narator cerita ini, yang kebetulan punya alergi ringan terhadap asap tapi sangat menghargai garis lurus yang rapi, mungkin sedikit bias. Namun, harus diakui, kedua kontestan ini adalah raksasa di bidangnya masing-masing. Bu Parmi dengan garis kapur "Chalk-Ra"-nya yang legendaris, mampu menciptakan perimeter yang bahkan semut pun berpikir dua kali untuk melintasinya. Sementara Jet, dengan formasi spiral obat nyamuk bakarnya, bisa menghasilkan kepulan asap yang membentuk pola-pola rumit, dari naga hingga logo tim sepak bola favoritnya (yang sering kalah).
+
+## Persiapan Menuju Pertarungan Sengit
+
+Hari-hari menjelang malam final LTPNPE diwarnai dengan persiapan intens dan sedikit absurd. Bu Parmi terlihat khusyuk mengukur tingkat kelembaban dinding teras rumahnya menggunakan higrometer digital pinjaman dari laboratorium fisika sekolah anaknya. "Kapur 'Chalk-Ra' ini," bisiknya pada kucing belang tiga yang kebetulan lewat, "membutuhkan tingkat kelembaban antara 65 sampai 68 persen untuk pelepasan partikel anti-nyamuk mikroskopis yang optimal. Kurang dari itu, ia hanya jadi kapur biasa. Lebih dari itu, ia... yah, kita tidak ingin tahu apa yang terjadi jika lebih dari itu." Kucing itu hanya mengeong, mungkin setuju, mungkin minta makan.
+
+Sementara itu, Jet mengubah garasi rumahnya menjadi laboratorium aerodinamika asap. Kipas angin berbagai ukuran diarahkan ke obat nyamuk bakar yang menyala, sementara Jet mencatat pola aliran asap menggunakan kamera ponsel dan aplikasi pengukur kecepatan angin yang biasanya digunakan untuk bermain layang-layang. "Lihat ini!" serunya pada Pak Broto yang kebetulan mampir untuk menagih iuran sampah. "Dengan sudut kemiringan 15 derajat dan kecepatan angin 0,5 meter per detik, 'Aroma Kenangan Mantan' ini bisa menyebar merata seluas 10 meter persegi dalam waktu kurang dari 5 menit! Nyamuk mana yang berani mendekat kalau teringat cicilan panci mantan pacarnya?" Pak Broto hanya mengangguk pelan, lebih tertarik pada bau sangit samar yang mulai memenuhi garasi.
+
+Beberapa insiden kecil mewarnai persiapan. Garis kapur latihan Bu Parmi di pagar rumah tiba-tiba terhapus sebagian, diduga oleh Jet yang "tak sengaja" menyenggolnya saat jogging pagi. Keesokan harinya, persediaan obat nyamuk bakar "Aroma Kenangan Mantan" milik Jet ditemukan sedikit lembab, diduga oleh Bu Parmi yang "tak sengaja" menyiram tanaman terlalu bersemangat di dekat jendela garasi Jet. Perang dingin mulai memanas, meski kedua belah pihak menyangkal keterlibatan dengan senyum tipis yang penuh arti.
+
+## Malam Penentuan di Arena Uji
+
+Malam final LTPNPE akhirnya tiba. Sebuah area persegi berukuran 5x5 meter di tengah lapangan kampung telah disiapkan sebagai arena uji. Di sekelilingnya, warga berkumpul dengan membawa kursi lipat, tikar, dan termos berisi kopi atau teh jahe. Udara terasa tegang, bukan hanya karena potensi gigitan nyamuk, tapi juga karena rivalitas legendaris antara Bu Parmi dan Jet.
+
+Pak Broto, selaku wasit utama merangkap pembawa acara, berdiri di tengah arena dengan sebuah toples besar berisi nyamuk-nyamuk yang tampak lesu dan pasrah pada nasib. "Baiklah!" serunya, setelah memastikan mikrofon tidak berbunyi *kresek-kresek* lagi (ia sudah mengganti baterainya dengan merek paling mahal di warung sebelah). "Para kontestan dipersilakan mempersiapkan zona pertahanan masing-masing! Waktu persiapan: 15 menit!"
+
+Bu Parmi, dengan gerakan anggun seorang seniman kaligrafi, mulai menggambar. Menggunakan kapur "Chalk-Ra" andalannya, ia tidak hanya membuat garis lurus di sekeliling separuh area uji miliknya. Ia menciptakan sebuah labirin konsentris yang rumit, penuh sudut siku-siku dan jalan buntu palsu. "Ini bukan sekadar garis," gumamnya pada dirinya sendiri, "Ini adalah arsitektur pertahanan psikologis untuk arthropoda. Mereka akan bingung, kehilangan arah, dan akhirnya menyerah pada keputusasaan." Garis-garis putih itu tampak tegas dan presisi di bawah sorotan lampu petromaks.
+
+Di sisi lain, Jet mengeluarkan senjata pamungkasnya. Bukan hanya satu, tapi lima obat nyamuk bakar "Aroma Kenangan Mantan" dipasang dalam formasi bintang lima di atas tatakan keramik tahan panas. Dengan korek api gas super panjang, ia menyalakan ujung-ujungnya secara bersamaan. Asap mulai mengepul, menciptakan pusaran abu-abu kecoklatan yang perlahan naik dan menyebar, membawa serta aroma khas yang membuat beberapa penonton di barisan depan terlihat sedikit melankolis tanpa alasan jelas. "Rasakan kekuatan nostalgia yang mematikan, wahai serangga pengganggu!" seru Jet dengan dramatis.
+
+"Waktu habis!" umum Pak Broto. "Sekarang, saatnya melepaskan... para penantang!" Dengan hati-hati, ia membuka tutup toples. Sekawanan nyamuk, yang tadinya lesu, mendadak menjadi energik mendengar kebebasan (atau mungkin mencium bau penonton) dan beterbangan ke segala arah di dalam arena uji.
+
+## Ketika Rencana Berantakan Secara Spektakuler
+
+Awalnya, semua berjalan sesuai ekspektasi (atau setidaknya, ekspektasi absurd para kontestan). Nyamuk-nyamuk yang terbang mendekati area Bu Parmi tampak ragu-ragu di depan garis kapur pertama, beberapa berputar-putar seolah mencoba membaca peta labirin yang tak terlihat. Di area Jet, nyamuk yang masuk ke kepulan asap tampak sedikit oleng, terbang dengan pola tak menentu seolah sedang mencoba mengingat di mana mereka meletakkan kunci motor mereka. Kedua kubu pendukung bersorak pelan.
+
+Namun, kemudian sesuatu yang aneh mulai terjadi. Garis kapur "Chalk-Ra" Bu Parmi, yang tadinya putih bersih, mulai berpendar. Bukan pendaran terang, tapi cahaya hijau redup yang berdenyut lembut, mirip lampu tidur alien. Bu Parmi mengerutkan kening. Ini tidak ada dalam brosur. Atau mungkin ada, di bagian peringatan super kecil yang ia abaikan karena fokus pada klaim debu bintang.
+
+Sementara itu, di area Jet, asap "Aroma Kenangan Mantan" tidak hanya mengusir nyamuk. Justru sebaliknya. Dari kegelapan di luar arena, muncul makhluk-makhluk baru. Bukan nyamuk, tapi sejenis kumbang sebesar kelereng dengan sayap yang berkilauan warna-warni seperti bola disko mini. Mereka terbang masuk ke dalam kepulan asap Jet, berputar-putar dengan gembira seolah menemukan lantai dansa impian mereka. Jet tampak bingung. Formulanya seharusnya mengusir, bukan mengundang pesta kumbang.
+
+Kekacauan pun pecah. Nyamuk-nyamuk yang tadinya terbagi dua, kini benar-benar panik. Beberapa yang dekat dengan garis kapur Bu Parmi tiba-tiba menghilang begitu saja saat menyentuh pendaran hijau, seolah tersedot ke dimensi lain yang mungkin penuh dengan kapur raksasa. Yang lain, tertarik oleh keramaian (atau mungkin feromon aneh dari asap Jet), bergabung dengan pesta kumbang disko, terbang berputar-putar dalam kebingungan eksistensial yang hanya bisa dialami oleh serangga kecil di tengah situasi yang sangat tidak masuk akal.
+
+Pak Broto tiba-tiba menepuk dahinya. "Astaga! Kapur Chalk-Ra! Saya ingat sekarang! Di peringatan kecilnya tertulis: 'Dapat menyebabkan dislokasi spasial minor pada organisme berbasis kitin di bawah kondisi atmosfer tertentu'! Itu bukan debu bintang, itu... itu gerbang saku!"
+
+Warga yang menonton mulai berbisik-bisik. Beberapa mundur perlahan, khawatir ikut tersedot ke dimensi kapur atau diajak dansa oleh kumbang. Bu Parmi tampak pucat, menyadari kesalahannya mempercayai brosur dengan klaim bombastis. Jet mencoba mengipasi asapnya agar pergi, tapi kumbang-kumbang disko itu kini menganggapnya sebagai DJ favorit mereka.
+
+## Pemenang yang Tak Terduga (dan Sedikit Anti-klimaks)
+
+"Stop! Hentikan lombanya!" teriak Pak Broto, meniup peluit wasitnya berkali-kali, yang suaranya nyaris tenggelam oleh dengungan nyamuk yang panik dan dentuman imajiner dari pesta kumbang disko. "Karena... eh... gangguan teknis interdimensional dan invasi fauna eksotis tak terduga, LTPNPE tahun ini dibatalkan!"
+
+Bu Parmi didiskualifikasi karena "penggunaan material properti interdimensional tanpa izin resmi dari Dinas Pertamanan dan Perlintasan Dimensi Antar-RT." Jet juga didiskualifikasi karena "menciptakan gangguan ekosistem lokal dengan memperkenalkan spesies kumbang disko invasif melalui emisi aerosol berbasis nostalgia."
+
+Saat kekacauan perlahan mereda (kumbang disko mulai bosan dan terbang mencari pesta lain, pendaran kapur meredup setelah baterai kuantum hipotetisnya habis), Pak Broto menghela napas panjang. Di meja juri yang terlupakan, tergeletak sebotol losion anti-nyamuk standar merek "Sari Wangi Bebas Gatal" yang tadi ia pakai sebelum acara dimulai. Tak ada satu nyamuk pun mendekati meja itu sepanjang malam.
+
+Dengan suara lelah, Pak Broto mengangkat botol losion itu. "Saudara-saudara," katanya pelan ke mikrofon. "Setelah mempertimbangkan semua aspek... efektivitas, keamanan, dan tidak membuka portal ke dimensi lain atau mengundang pesta serangga... saya nyatakan pemenang LTPNPE tahun ini adalah... losion ini."
+
+Hening sejenak. Lalu tepuk tangan terdengar lagi, kali ini sedikit lebih tulus, mungkin karena lega lombanya selesai, atau mungkin karena menyadari bahwa solusi paling sederhana kadang memang yang terbaik. Atau mungkin mereka hanya ingin segera pulang sebelum kumbang disko itu kembali dengan teman-temannya. Narator, sambil menggaruk bekas gigitan nyamuk yang berhasil menyelinap di awal acara, hanya bisa merenungkan betapa rumitnya usaha manusia untuk mengalahkan makhluk sekecil nyamuk, dan betapa seringnya usaha itu berakhir dengan cara yang jauh lebih aneh dari yang dibayangkan.
+
+---
+**Illustration:** "A chaotic night scene in a village square. In the center, glowing green chalk lines form a labyrinth on the ground, with tiny sparks where confused mosquitoes vanish. On the other side, swirling brown smoke rises from burning mosquito coils, attracting dozens of large, iridescent disco-ball-like beetles dancing wildly in the smoke. A panicked, balding man in the middle (Pak Broto) blows a whistle frantically. Bemused villagers watch from the sidelines. Style: whimsical, slightly surreal cartoon."

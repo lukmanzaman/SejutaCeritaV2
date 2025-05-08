@@ -1,0 +1,116 @@
+# Masalah Kepulan di Lantai Empat Puluh
+
+## Departemen yang Sedikit Berasap
+
+Gumpalan Tinta & Kepulan Strategis Inc. (GTKS) bukanlah perusahaan biasa. Tentu, mereka menempati gedung pencakar langit berkilauan yang menusuk cakrawala Kembulun seperti tusuk gigi krom raksasa yang menantang hukum gravitasi dan selera desain yang baik. Tentu, mereka menghasilkan produk—pamflet, brosur, kartu nama dengan sudut yang presisi secara obsesif—yang dicetak di atas kertas yang terasa lebih mahal dari beludru kerajaan. Namun, metode komunikasi internal mereka, yang diputuskan oleh pendiri eksentrik perusahaan, almarhum Barnabas T. Gumpalan (yang ironisnya meninggal karena tersedak asap dupa saat bermeditasi tentang efisiensi), adalah sesuatu yang membuat departemen komunikasi di perusahaan lain mengernyitkan dahi hingga membentuk lipatan permanen. GTKS berkomunikasi antar divisi utama melalui sinyal asap.
+
+Di lantai empat puluh, di sebuah balkon yang dirancang khusus dengan sistem ventilasi yang lebih rumit dari paru-paru paus biru, berdirilah Agni Baskoro, Kepala Divisi Komunikasi Asap. Agni adalah seorang pria yang antusiasmenya terhadap pembakaran terkontrol hanya bisa disaingi oleh koleksi lencana pramukanya yang kini sudah memenuhi tiga lemari pajangan di apartemennya. Baginya, asap bukanlah sekadar produk sampingan pembakaran; itu adalah kanvas efemeral, medium semiotika yang halus, bahasa yang hanya bisa dipahami oleh jiwa-jiwa yang tercerahkan (dan mereka yang kebetulan berdiri di arah angin yang benar). Setiap pagi, ritualnya dimulai dengan pemilihan kayu bakar. Bukan sembarang kayu. Agni memiliki katalog pribadi, lengkap dengan catatan tentang kepadatan asap, kecepatan naik, warna kepulan, dan—ini favoritnya—aroma subtil yang menyertainya. Mahoni untuk urgensi tinggi, pinus untuk pengumuman rutin, dan cemara untuk memo antar departemen yang sifatnya, yah, cemara-cemara saja.
+
+"Hari ini," gumam Agni pada dirinya sendiri, matanya bersinar di balik kacamata berbingkai tebalnya, "kita butuh sesuatu yang... berwibawa. Sesuatu yang mengatakan 'Inovasi!' sekaligus 'Serius, jangan sampai salah cetak lagi kali ini'." Dia memilih sebatang kayu yang baru saja tiba kemarin, spesimen langka dari pedalaman yang jauh, dikenal oleh penduduk setempat sebagai "Meranti Berbisik". Pemasoknya meyakinkan bahwa kayu ini menghasilkan kepulan yang sangat jernih dan stabil, sempurna untuk pesan kompleks. Dia belum pernah mencobanya, tapi label "Edisi Terbatas Kolektor" sudah cukup meyakinkannya.
+
+Dengan korek api seremonial berlapis perak (hadiah dari perkumpulan filatelis asap yang dia dirikan sendiri), Agni menyalakan tumpukan kecil Meranti Berbisik di atas tungku perunggu yang dipoles mengkilap. Asap mulai mengepul naik, awalnya tipis dan malu-malu, lalu membentuk kolom yang solid dan berwarna abu-abu muda. Agni tersenyum puas. "Sempurna." Dia mulai memanipulasi aliran udara dengan sepasang kipas anyaman bambu besar, membentuk kepulan-kepulan yang, menurut Buku Kode Asap Internal GTKS Edisi ke-7 Revisi ke-12, berarti: "PELUNCURAN PRODUK BARU - STOPLES ACAR RASA KOPI - SEGERA CETAK 50.000 PAMFLET PROMOSI - DESAIN KODE ALFA-7-OMEGA."
+
+## Penerjemah yang Terganggu Teka-Teki Silang
+
+Di lantai tiga puluh lima, di sebuah bilik kantor yang menghadap jendela dengan pemandangan langsung ke balkon asap Agni, duduklah Seruni Cahya. Posisi resminya adalah Asisten Administratif Senior untuk Wakil Presiden Divisi Operasional Regional Internal, sebuah jabatan yang kedengarannya jauh lebih penting daripada kenyataannya. Tugas utamanya, selain menyortir memo yang tampaknya berkembang biak di malam hari dan memastikan mesin kopi tidak pernah kehabisan biji Kolombia Supremo, adalah menerjemahkan sinyal asap dari lantai empat puluh untuk diteruskan ke Departemen Percetakan di lantai lima belas.
+
+Seruni tidak pernah secara sukarela mengambil tanggung jawab ini. Itu terjadi begitu saja. Suatu hari, penerjemah asap resmi perusahaan tiba-tiba mengundurkan diri setelah insiden di mana pesan "Rapat Dewan Direksi Pukul 3" salah diterjemahkan menjadi "Serangan Belalang Raksasa Pukul 3", menyebabkan kepanikan massal dan evakuasi gedung yang tidak perlu. Karena meja Seruni adalah satu-satunya yang memiliki pandangan jelas ke balkon Agni, tugas itu jatuh ke pangkuannya. Dia diberi buku kode setebal kamus dan harapan terbaik.
+
+Pagi itu, Seruni lebih tertarik pada teka-teki silang di koran Kembulun Pagi. "Lima huruf mendatar, sinonim untuk 'kebingungan', diawali huruf K," gumamnya, mengetuk-ngetuk pena ke dagunya. "K... Ka... Kacau? Kabut? Kusut?" Pandangannya melayang ke luar jendela tepat saat kepulan pertama dari pesan Agni membubung. "Ah, kerjaan lagi."
+
+Dia mengamati kepulan-kepulan itu dengan mata setengah terpejam, mencoba mencocokkannya dengan diagram rumit di buku kode. "Oke, kepulan tebal lurus... itu 'P'... dua kepulan pendek cepat... 'E'... cincin asap ganda... 'L'... U... N..." Prosesnya membosankan dan membutuhkan konsentrasi yang biasanya dia simpan untuk memutuskan antara nasi goreng atau mie ayam untuk makan siang.
+
+Namun, ada sesuatu yang aneh hari ini. Saat dia mencoba fokus pada bentuk asap utama, dia melihat sesuatu yang lain di sudut matanya. Kepulan tipis, nyaris tak terlihat, seperti utas asap hantu, melayang sedikit di belakang dan di atas asap utama Agni. Itu tidak sesuai dengan kode apa pun. Warnanya sedikit berbeda, lebih keperakan, dan gerakannya tampak... bergelombang aneh. Dia menggosok matanya. Mungkin hanya pantulan cahaya matahari dari gedung sebelah? Atau mungkin dia perlu menambah minus kacamatanya lagi.
+
+Dia kembali fokus pada pesan utama. "STOP... LES... ACAR... RASA... KOP... I..." Terjemahannya tampak jelas. Tapi kemudian, saat dia mencoba menguraikan kode desain "ALFA-7-OMEGA", kepulan-kepulan itu tampak bergetar dan sedikit kabur, seolah-olah udara di sekitarnya beriak. Dan utas asap hantu itu... sepertinya menari-nari di tepian penglihatannya, membentuk pola yang tidak jelas tapi mengganggu. "Mungkin Agni mencoba teknik baru yang terlalu artistik," pikirnya, mengabaikan keanehan itu. Dia menyelesaikan terjemahannya: "PELUNCURAN PRODUK BARU - STOPLES ACAR RASA KOPI - SEGERA CETAK 50.000 PAMFLET PROMOSI - DESAIN KODE... hmm... KAPPA-9-ZETA?" Kode terakhir itu tampak goyah, tapi dia yakin itulah yang dia lihat. Dia mengetik pesan itu ke sistem interkom internal yang terhubung langsung ke lantai lima belas, lalu kembali ke teka-teki silangnya. "Lima huruf, kebingungan, mulai K... Ah! KISRUH!" Dia menulisnya dengan puas.
+
+## Mesin Cetak Temperamental dan Alergi Tinta
+
+Di lantai lima belas, di tengah dengungan dan dentuman mekanis yang konstan, berkuasalah Gutenberg Slamet, Manajer Departemen Percetakan. Gutenberg adalah pria yang hidupnya didedikasikan untuk satu hal: presisi cetak. Dia bisa membedakan antara font Times New Roman 12pt dan Times New Roman 11.9pt dari jarak lima meter dalam pencahayaan redup. Namun, dedikasinya ini dibayar mahal dengan serangkaian neurosis dan alergi yang membuat daftar pantangannya lebih panjang dari novel epik. Dia alergi terhadap debu kertas, lem penjilidan, dan hampir semua jenis tinta—kecuali satu formula khusus yang terbuat dari ekstrak bit ungu organik yang harus diimpor dari biara terpencil di pegunungan Alpen Swiss dengan biaya selangit.
+
+Pusat dunianya adalah "Hilda", sebuah mesin cetak Heidelberg Cylinder antik buatan Jerman tahun 1950-an yang dia rawat seperti anak sendiri. Hilda adalah monster besi dan baja seberat beberapa ton, dengan roda gigi, rol, dan tuas yang cukup untuk membuat insinyur kereta api paling berpengalaman pun merasa minder. Gutenberg mengklaim Hilda memiliki kepribadian—sensitif, sedikit temperamental, tapi jika diperlakukan dengan benar, mampu menghasilkan cetakan yang begitu tajam hingga bisa memotong kertas itu sendiri.
+
+Ketika pesan dari Seruni muncul di layar terminalnya, Gutenberg mendengus. "Stoples Acar Rasa Kopi? Produk macam apa itu? Pasti ide dari Divisi Pemasaran Eksperimental lagi. Orang-orang itu akan mencoba menjual udara dalam kaleng jika mereka bisa." Dia memeriksa kode desain: "KAPPA-9-ZETA." Alisnya berkerut. "Kappa-9-Zeta? Aku tidak punya templat desain untuk kode itu. Yang paling dekat adalah Alfa-7-Omega, desain standar untuk produk makanan baru."
+
+Dia mencoba menghubungi Seruni melalui interkom. Tidak ada jawaban. Mungkin sedang sibuk dengan teka-teki silangnya lagi. Dia kemudian mencoba menghubungi Agni Baskoro langsung melalui saluran darurat (sebuah tabung pneumatik kuno yang masih berfungsi entah bagaimana). Tabung itu kembali dengan secarik kertas hangus di tepinya, bertuliskan: "PESAN SUDAH JELAS. GUNAKAN MERANTI BERBISIK. HASIL DIJAMIN MEMUASKAN."
+
+"Meranti Berbisik? Apa hubungannya jenis kayu bakar dengan desain pamflet?" Gutenberg menggerutu. Dia menatap Hilda. Mesin itu berdengung pelan, seolah menunggu instruksi. "Baiklah, Hilda sayang," katanya sambil mengelus salah satu rol tintanya (dengan sarung tangan katun putih, tentu saja). "Kita improvisasi saja. Mungkin Kappa-9-Zeta itu semacam variasi artistik dari Alfa-7-Omega. Sedikit... *je ne sais quoi*."
+
+Dia memasukkan plat cetak untuk desain Alfa-7-Omega, tapi kemudian, terinspirasi oleh kebingungan kode dan mungkin sedikit terpengaruh oleh aroma bit ungu yang samar-samar manis dari tong tinta di dekatnya, dia membuat beberapa penyesuaian kecil pada pengaturan tekanan dan aliran tinta. "Sedikit lebih tebal di sini, mungkin sedikit miring di sana... anggap saja ini interpretasi kreatif."
+
+Dia menekan tombol hijau besar bertuliskan "DRUCKEN". Hilda bergetar, mengerang, lalu mulai beraksi dengan irama yang mantap. Lembar-lembar kertas berkualitas tinggi meluncur masuk, bertemu dengan plat cetak yang dilapisi tinta bit ungu, dan keluar di sisi lain. Gutenberg mengambil lembar pertama yang keluar.
+
+Dia menatapnya. Lalu menatapnya lagi. Alih-alih gambar stoples acar yang menggiurkan dengan biji kopi mengambang di dalamnya (sesuai desain Alfa-7-Omega), pamflet itu menampilkan gambar yang tampak seperti... gurita yang sedang mencoba membuka stoples acar dengan tentakelnya, sementara gelembung-gelembung berbentuk biji kopi melayang di sekelilingnya. Slogan di bawahnya, yang seharusnya "Rasa Baru yang Mengejutkan!", kini terbaca: "Kejutan Baru yang Meragukan!".
+
+"Tidak mungkin," bisik Gutenberg. Dia memeriksa plat cetaknya. Sempurna. Dia memeriksa pengaturan mesin. Sesuai standar (atau interpretasi kreatifnya). Dia mencium pamflet itu. Hanya aroma bit ungu dan kertas mahal. "Hilda," dia berkata pada mesin itu dengan nada terluka, "Apa yang telah kau lakukan?"
+
+Hilda hanya berdengung sebagai jawaban, terus mencetak ribuan pamflet bergambar gurita acar kopi dengan kecepatan yang mengkhawatirkan. Gutenberg mulai panik. Ini pasti sabotase. Atau mungkin Hilda akhirnya benar-benar rusak. Atau... mungkin tinta bit ungunya? Apakah mungkin bit-bit itu telah melakukan fermentasi anaerobik spontan dan menghasilkan semacam psikoaktif ringan yang memengaruhi sensor optik mesin? Itu teori yang paling masuk akal baginya saat itu.
+
+## Asap Kecurigaan dan Merpati yang Mabuk
+
+Sementara itu, di pos keamanannya di lobi utama, Pak Broto sedang mengasah teropong kesayangannya. Pak Broto adalah seorang pria yang melihat potensi ancaman di balik setiap pot tanaman hias dan mencurigai setiap kurir sepeda sebagai mata-mata industri. Sistem komunikasi sinyal asap GTKS adalah sumber kecemasan terbesarnya. "Tidak aman," gerutunya kepada Kopral, merpati pos peliharaannya yang sedang mematuk-matuk remah biskuit di mejanya. "Siapa saja bisa mengirim pesan palsu dari atap gedung sebelah. Bisa memicu kekacauan. Atau lebih buruk lagi, membocorkan resep rahasia kantin!"
+
+Pagi itu, perhatian Pak Broto terusik oleh sesuatu yang tidak biasa di langit. Bukan asap utama dari lantai empat puluh—itu rutin. Tapi ada kepulan asap tipis lain, hampir seperti fatamorgana, muncul dari arah yang sedikit berbeda, seolah-olah berasal dari gang di seberang jalan. "Aha!" serunya, menyambar teropongnya. "Aktivitas mencurigakan!"
+
+Dia memfokuskan teropongnya. Asap tipis itu tampaknya berasal dari gerobak sate Madura di sudut jalan. "Sudah kuduga! Operasi terselubung! Mereka menggunakan aroma sate sebagai kedok untuk mengirim pesan rahasia!" Dia mulai mencatat pola asap sate itu di buku catatannya, mencoba menguraikannya menggunakan diagram dari buku manual kontra-spionase Perang Dingin yang dia simpan di bawah mejanya.
+
+Tiba-tiba, Kopral, yang biasanya tenang dan bermartabat, mulai bertingkah aneh. Merpati itu terbang dalam lingkaran-lingkaran kecil di dalam pos keamanan, menabrak dinding sesekali, dan mengeluarkan suara "kurrr" yang terdengar seperti cekikikan.
+
+"Kopral? Kamu kenapa?" tanya Pak Broto, menurunkan teropongnya. Kopral terbang keluar jendela yang terbuka, menuju ke atas, tampaknya tertarik oleh sesuatu di udara. Pak Broto melihat merpatinya terbang sempoyongan melewati jalur asap tipis misterius itu, lalu berbelok tajam dan kembali ke pos keamanan, mendarat dengan kurang anggun di atas kepalanya. Mata Kopral tampak berkaca-kaca.
+
+"Pasti ada hubungannya," gumam Pak Broto. "Mereka tidak hanya mengirim pesan, mereka menggunakan semacam... gas asap pengendali pikiran! Dan target pertama mereka adalah merpati posku!" Teorinya semakin liar. Dia memutuskan untuk meningkatkan patroli di sekitar gedung dan menginterogasi penjual sate itu secepatnya. Fokusnya kini sepenuhnya pada "konspirasi asap sate", mengabaikan kekacauan yang mulai terjadi di dalam gedung akibat pamflet gurita acar kopi.
+
+## Kekacauan Pamflet dan Naga Bersin
+
+Berita tentang pamflet aneh menyebar seperti api (atau mungkin lebih tepatnya, seperti asap yang tertiup angin). Departemen Pemasaran panik. Departemen Penjualan dibanjiri telepon dari klien yang bingung dan sedikit terganggu. Departemen Hukum mulai menyusun klausul penyangkalan tanggung jawab atas potensi trauma psikologis akibat gambar gurita acar.
+
+Agni Baskoro, di lantai empat puluh, sama sekali tidak menyadari kekacauan di bawah. Dia menerima keluhan dari Gutenberg (melalui tabung pneumatik yang berasap) tentang desain Kappa-9-Zeta yang tidak ada. "Omong kosong!" seru Agni. "Pesanku jelas! Mungkin penerjemahnya yang salah lihat! Atau mungkin mesin cetak antik itu akhirnya menyerah pada karat!"
+
+Untuk membuktikan kejelasan sinyalnya, Agni memutuskan mengirim pesan klarifikasi super kompleks. Kali ini, dia tidak hanya menggunakan kepulan standar, tapi juga mencoba teknik baru yang melibatkan asap berwarna (dia membakar beberapa bungkus permen jeli) dan bentuk tiga dimensi. Tujuannya adalah mengirim pesan: "KODE DESAIN ADALAH ALFA-7-OMEGA. ULANGI: ALFA-7-OMEGA. ABAIKAN SEMUA PESAN SEBELUMNYA. INI BUKAN LATIHAN."
+
+Hasilnya adalah pemandangan spektakuler di langit Kembulun. Kolom asap abu-abu utama kini diselingi kepulan-kepulan merah, hijau, dan kuning, yang berputar dan meliuk-liuk dalam upaya membentuk huruf. Namun, karena angin yang tiba-tiba bertiup dan mungkin efek samping dari pembakaran gelatin gula tinggi, formasi asap itu malah terlihat seperti naga abstrak raksasa yang sedang bersin hebat, menyebarkan percikan asap berwarna ke segala arah.
+
+Seruni, di lantai tiga puluh lima, hanya bisa menatap nanar dari jendelanya. "Oke, sekarang dia benar-benar sudah gila," gumamnya, menutup buku teka-teki silangnya. Pesan itu sama sekali tidak terbaca. Dia hanya mengirim pesan singkat ke Gutenberg: "Sumber asap mengalami gangguan artistik. Disarankan menunggu instruksi lebih lanjut via email atau metode komunikasi abad ke-21 lainnya."
+
+Gutenberg, di lantai lima belas, semakin putus asa. Dia mencoba mencetak permintaan maaf resmi atas nama GTKS. Namun, Hilda, yang tampaknya kini memiliki kehendaknya sendiri (atau mungkin masih terpengaruh oleh dugaan fermentasi bit ungu), menolak mencetak teks permintaan maaf. Sebaliknya, mesin itu mulai mengeluarkan lembaran-lembaran berisi resep tulisan tangan yang tampak kuno untuk "Kue Lumpur Legit Nenek Slamet".
+
+"Tidak! Tidak! Bukan resep Ibuku!" jerit Gutenberg, mencoba menghentikan mesin itu. Tapi Hilda terus mencetak, seolah-olah didorong oleh kekuatan nostalgia yang tak terhentikan. Ribuan resep kue lumpur kini mulai menumpuk di lantai percetakan.
+
+## Pengungkapan Kayu Berbisik
+
+Seruni merasa cukup. Antara naga asap bersin di atas dan laporan tentang mesin cetak yang terobsesi dengan kue lumpur di bawah, ditambah lagi dengan Pak Broto yang terus mengoceh tentang konspirasi sate dan merpati mabuk melalui interkom keamanan, hari itu sudah melampaui batas absurditas normal di GTKS. Dia memutuskan untuk menyelidiki sendiri.
+
+Dia teringat sesuatu. Kepulan asap hantu tipis yang dia lihat tadi pagi. Asap yang tampak berbeda. Dan dia ingat Agni sempat menyebutkan sesuatu tentang kayu bakar baru pagi ini melalui tabung pneumatik saat membalas keluhan Gutenberg. "Meranti Berbisik," gumamnya. Dia membuka intranet perusahaan (yang untungnya masih berfungsi) dan mencari informasi tentang kayu itu.
+
+Hasilnya mengejutkan. Selain catatan tentang kualitas asapnya yang jernih, ada anotasi kecil dari Departemen Riset & Pengembangan (sebuah departemen yang keberadaannya sering dilupakan): "Peringatan: Pembakaran Meranti Berbisik (Dalbergia Susurrans) dalam kondisi tertentu dapat menghasilkan asap sekunder yang mengandung alkaloid volatil ringan, Dymethyltryptamine-Asapium (DMA). Efek pada manusia: disorientasi visual ringan, perubahan persepsi warna, kemungkinan interpretasi simbolik yang tidak akurat pada jarak pandang menengah. Efek pada Columbidae (merpati): euforia singkat diikuti kebingungan navigasi."
+
+Semuanya menjadi jelas. Kayu bakar baru Agni adalah penyebabnya. Asap sekunder yang hampir tak terlihat itulah yang mengacaukan persepsinya saat menerjemahkan pesan, mengubah "Alfa-7-Omega" menjadi "Kappa-9-Zeta". Itu juga yang membuat Kopral terbang sempoyongan dan mungkin juga yang secara halus memengaruhi sensor optik sensitif Hilda, membuatnya salah menginterpretasikan plat cetak atau bahkan, entah bagaimana, mengakses file resep lama yang tersimpan di memori internalnya yang kuno (Gutenberg pernah iseng memindai buku resep ibunya bertahun-tahun lalu). Masalahnya bukan pada Agni secara langsung, bukan pada Seruni, bukan pada Hilda, dan jelas bukan pada penjual sate. Masalahnya adalah kayu terkutuk itu.
+
+Dia segera naik lift ke lantai empat puluh. Dia menemukan Agni Baskoro di balkon, masih mencoba berkomunikasi dengan naga asapnya yang kini lebih mirip cumi-cumi kejang. Agni tampak sedikit linglung, matanya berkaca-kaca.
+
+"Pak Agni," kata Seruni tegas. "Kayu Meranti Berbisik Anda. Itu masalahnya."
+
+Agni menoleh perlahan, senyum lebar tersungging di wajahnya. "Seruni! Kau tidak akan percaya! Aku baru saja berhasil! Awan Kumulonimbus di sebelah barat baru saja membalas pesanku! Dia bilang... dia bilang cuaca besok cerah berawan dengan kemungkinan hujan meteor permen kapas!"
+
+Seruni menghela napas. Sepertinya Agni sudah terlalu banyak menghirup asapnya sendiri. Dia kemudian turun ke lantai lima belas. Gutenberg sedang duduk di lantai, dikelilingi tumpukan resep kue lumpur, sambil berbicara lembut kepada Hilda.
+
+"Pak Gutenberg," kata Seruni. "Mesin Anda tidak rusak. Ini semua karena kayu bakar dari lantai empat puluh."
+
+Gutenberg mendongak, matanya bersinar dengan pemahaman baru. "Jadi... bukan tinta bit ungu yang berfermentasi?" Dia tampak sedikit kecewa. Lalu dia melihat tumpukan resep di sekelilingnya. "Tapi... mungkin ini pertanda. Aku selalu merasa panggilanku bukan di dunia tinta dan kertas, tapi di dunia tepung dan telur."
+
+## Resolusi yang Agak Lengket dan Berbulu
+
+Berita tentang efek samping Meranti Berbisik dengan cepat sampai ke telinga manajemen puncak (via email darurat, tentu saja). Untuk menghindari skandal "Asap Halusinogen Korporat", GTKS bertindak cepat. Kayu Meranti Berbisik segera dilarang digunakan di seluruh gedung dan dikarantina oleh tim Hazmat (yang datang dengan pakaian pelindung lengkap, menimbulkan kehebohan baru).
+
+Agni Baskoro diberi cuti panjang untuk "memulihkan hubungan diplomatiknya dengan formasi awan". Gutenberg Slamet secara mengejutkan mengajukan pengunduran dirinya dan mengumumkan rencananya membuka toko kue bernama "Tinta & Adonan", dengan Kue Lumpur Legit Nenek Slamet sebagai menu andalannya. Hilda, setelah dibersihkan secara menyeluruh, kembali normal, meskipun sesekali masih mengeluarkan selembar resep secara acak jika dibiarkan menyala terlalu lama.
+
+Pak Broto sangat kecewa karena teori konspirasi satenya terbukti salah. Dia menulis laporan panjang berjudul "Analisis Ancaman Asap yang Dibatalkan: Pelajaran dari Insiden Meranti" dan mengajukan proposal untuk melengkapi semua merpati pos dengan masker gas mini, yang ditolak dengan sopan.
+
+Sebagai solusi komunikasi baru, GTKS memutuskan untuk menghidupkan kembali divisi merpati pos mereka yang sudah lama tidak aktif, dengan sedikit modifikasi modern. Merpati-merpati itu kini dilatih untuk membawa gulungan kertas mini yang dicetak oleh Hilda (yang ternyata tidak alergi terhadap ukuran kertas ini). Seruni Cahya, karena dianggap sebagai satu-satunya orang yang tetap waras selama krisis, dipromosikan menjadi Kepala Divisi Komunikasi Merpati Pos yang baru dibentuk. Tugas pertamanya adalah mencari cara agar Kopral (yang tampaknya mengalami efek jangka panjang ringan dan kini memiliki ketertarikan aneh pada benda berkilau) berhenti mencoba menukar pesan penting dengan tutup botol soda.
+
+Pamflet "Kejutan Baru yang Meragukan" dengan gambar gurita acar kopi, alih-alih menjadi bencana PR, secara tidak sengaja menjadi viral di kalangan kolektor seni absurd dan penggemar kriptozoologi kuliner. GTKS bahkan meluncurkan lini produk terbatas "Stoples Acar Rasa Kopi" asli, yang rasanya ternyata... mengejutkan dan meragukan, persis seperti iklannya, dan laku keras.
+
+Di atap gedung GTKS, kadang-kadang masih terlihat siluet samar Agni Baskoro, yang menyelinap naik pada malam hari, mencoba mengirim sinyal asap rahasia ke bintang-bintang menggunakan ranting biasa dan banyak harapan. Di bawah, kota Kembulun terus berdengung, tidak menyadari bahwa kekacauan sehari-hari mereka pernah hampir disebabkan oleh sepotong kayu yang berbisik dan kesalahpahaman semiotika di ketinggian.
+
+---
+**Illustration:** "An overly enthusiastic man in a scout-like uniform (Agni Baskoro) frantically waves large bamboo fans on a skyscraper balcony, trying to create complex smoke signals with multi-colored smoke billowing from a bronze brazier, but the smoke accidentally forms the shape of a sneezing, abstract dragon; below, visible through an office window, a woman (Seruni Cahya) looks bewildered while holding a crossword puzzle; nearby, a neurotic man (Gutenberg Slamet) lovingly hugs a massive, antique Heidelberg printing press (Hilda) surrounded by scattered pamphlets depicting an octopus trying to open a pickle jar filled with coffee beans; in the corner, a security guard (Pak Broto) peers through binoculars with intense suspicion, while his pigeon (Kopral) flies erratically nearby, looking dazed, through a wisp of strange, thin smoke."

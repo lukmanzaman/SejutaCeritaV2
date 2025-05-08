@@ -1,0 +1,72 @@
+# Kronik Kejatuhan Sebutir Roti Gandum Utuh
+
+## Sebuah Awal yang Renyah dan Agak Lembab
+
+Kwekbert bukanlah bebek biasa. Tentu, dia memiliki bulu standar mallard, paruh oranye kekuningan yang kompeten dalam menangkap serangga lengah, dan kaki berselaput yang sangat efisien untuk mengayuh di air keruh taman kota. Namun, Kwekbert memiliki satu obsesi yang mengangkatnya dari sekadar unggas air menjadi seorang *connoisseur*, seorang pencari, seorang peziarah di altar karbohidrat kompleks: roti sourdough cranberry-walnut dari Toko Roti "Adonan Mengembang". Bukan sembarang sourdough, pikiran Anda, tapi varian spesifik yang hanya dipanggang pada hari Selasa ketiga setiap bulan ganjil, dan itu pun jika sang pembuat roti, Pak Gembul, sedang tidak bertengkar dengan mesin pengaduknya yang temperamental.
+
+Hari itu adalah Selasa ketiga bulan Juli. Matahari bersinar dengan intensitas yang hanya bisa digambarkan sebagai 'agak menyebalkan' bagi makhluk berbulu tebal seperti Kwekbert. Dia sedang berpatroli di tepi kolam, matanya yang kecil dan tajam mengawasi trotoar dengan kewaspadaan seorang agen rahasia yang menyamar sebagai bebek. Di paruhnya, tergenggam erat Kapten Karet, mainan bebek kuning kecil kesayangannya, teman seperjalanan dalam pencarian epik ini. Kapten Karet adalah saksi bisu banyak petualangan Kwekbert, sebagian besar melibatkan penghindaran anak-anak kecil yang berisik dan negosiasi teritorial dengan angsa-angsa yang sok kuasa.
+
+Dan kemudian, terjadilah. Sebuah keajaiban kecil berbalut tepung. Seorang wanita dengan topi yang sangat tidak praktis, sambil menggerutu tentang aplikasi penunjuk arah di ponselnya, secara tidak sengaja menjatuhkan sepotong besar – oh, kemuliaan! – roti sourdough cranberry-walnut. Roti itu memantul sekali di trotoar dengan bunyi *'pluk'* yang menjanjikan, lalu dengan keanggunan tragis seorang primadona opera yang terpeleset kulit pisang, meluncur dan menghilang ke dalam jeruji selokan besi.
+
+Bagi bebek lain, ini mungkin akhir cerita. Sebuah desahan kecewa, mungkin sedikit kuakan protes, lalu kembali mencari remah roti standar atau alga yang kurang memuaskan. Tapi tidak bagi Kwekbert. Ini bukan sekadar makanan; ini adalah *takdir*. Dengan pekikan perang yang lebih mirip suara klakson sepeda rusak, Kwekbert melesat maju. Dalam ketergesaannya, Kapten Karet terlepas dari paruhnya, ikut terjatuh ke dalam kegelapan selokan yang lembab, satu detik sebelum Kwekbert sendiri, dengan sedikit kesulitan karena lingkar pinggangnya yang agak royal, berhasil menyelipkan dirinya melalui jeruji besi. Kegelapan menyambutnya, bersama aroma khas air tergenang dan sesuatu yang samar-samar seperti ambisi yang terlupakan.
+
+## Selamat Datang di Subterra Aqua, Harap Lap Kaki Anda
+
+Narator kisah ini, yang memilih untuk tetap anonim demi menghindari tuntutan hukum dari serikat pekerja bawah tanah (yang ternyata ada dan sangat gigih), harus mengakui bahwa apa yang Kwekbert temukan bukanlah selokan biasa. Setelah meluncur menuruni pipa yang licin dan berlumut (pengalaman yang tidak akan direkomendasikannya, bahkan untuk musuh terburuknya, seekor angsa bernama Reginald), Kwekbert mendarat dengan bunyi *'sploosh'* yang tidak elegan di atas tumpukan sesuatu yang lembut dan berbau seperti kaus kaki basah yang ditinggalkan terlalu lama di tas olahraga.
+
+Cahaya redup, berasal dari jamur-jamur berpendar aneka warna yang tumbuh di dinding-dinding melengkung, menerangi sebuah ruangan besar yang lebih mirip stasiun kereta api terlantar yang didekorasi oleh perancang interior yang sangat menyukai pipa dan kelembaban. Struktur aneh menjulang di kejauhan, terbuat dari pipa-pipa berkarat yang saling terkait, beberapa meneteskan cairan misterius ke dalam kolam-kolam kecil yang tersebar di lantai batu yang tidak rata. Udara terasa berat dan lembab, sarat dengan aroma tanah basah dan ozon samar. Dan di sana, di tengah genangan kecil tak jauh darinya, mengapung dengan tenang potongan roti sourdough idamannya. Dan di sebelahnya... Kapten Karet!
+
+Sebelum Kwekbert bisa merayakan reuni ganda ini, sesosok makhluk muncul dari balik pilar pipa yang besar. Makhluk itu humanoid, pucat pasi seperti sudah terlalu lama tidak melihat matahari (yang memang benar adanya), mengenakan seragam abu-abu kusam yang tampak dijahit dari bahan tirai kamar mandi tua. Di tangannya tergenggam sebuah papan klip basah dan pena yang sepertinya bocor tinta lumut.
+
+"Selamat datang di Unit Penerimaan Sementara Subterra Aqua, Sektor 7-Gamma," kata makhluk itu dengan suara monoton yang bisa membuat kopi paling kuat pun tertidur. "Nama saya Basilius Lembab, Petugas Klasifikasi Tingkat Tiga. Mohon sebutkan nama, spesies, tujuan kedatangan, dan apakah Anda membawa spora atau material kering dari Dunia Atas yang berpotensi mengganggu Keseimbangan Lembab."
+
+Kwekbert hanya bisa memiringkan kepalanya dan mengeluarkan suara "Kuak?" yang paling diplomatis yang bisa ia kerahkan.
+
+Basilius Lembab menghela napas, embun mengumpul di kumis tipisnya. "Ah, Spesies Unggas Air, sub-kategori Bebek Mallard, kemungkinan jantan berdasarkan pola bulu leher. Tujuan kedatangan: kemungkinan besar tidak disengaja, akibat gravitasi atau pengejaran objek nutrisi Kelas C – Roti Olahan. Status pembawa spora: belum ditentukan." Dia mulai mencoret-coret formulir di papan klipnya dengan pena lumut. "Anda harus mengisi Formulir Kedatangan Tak Terduga 17-B/Lmbp. Tiga rangkap. Ditandatangani dengan jejak kaki berselaput basah. Harap dicatat, penggunaan tinta selain tinta lumut resmi dapat mengakibatkan penundaan pemrosesan hingga siklus jamur berikutnya."
+
+Kwekbert menatap formulir itu, lalu ke arah roti dan Kapten Karet yang mengapung begitu menggoda. Ini akan menjadi hari yang panjang. Sang narator, dari tempat persembunyiannya yang aman (di balik jamur berpendar yang sangat besar), hanya bisa menggelengkan kepala. Birokrasi, bahkan ratusan meter di bawah tanah, tetaplah birokrasi. Selalu ada formulir.
+
+## Dilema Jamur Berpendar dan Bebek yang Bingung
+
+Kehadiran Kwekbert di Subterra Aqua, seperti yang bisa diduga, menimbulkan kehebohan kecil. Sebagian besar penduduk (yang merupakan campuran aneh dari keturunan pekerja konstruksi kereta bawah tanah yang hilang puluhan tahun lalu dan beberapa spesies jamur semi-sentient yang berevolusi di lingkungan lembab) belum pernah melihat bebek sungguhan. Mereka lebih terbiasa dengan tikus got mutan dan kecoak seukuran kepalan tangan.
+
+Seorang tokoh penting, Ibu Jamuria, kepala Departemen Mikologi dan Pencegahan Kekeringan, segera menyatakan Kwekbert sebagai potensi ancaman biologis. "Makhluk Dunia Atas ini!" serunya dalam rapat darurat Dewan Pipa Tertinggi. "Bulu-bulunya itu! Kering! Penuh dengan partikel debu matahari yang mengerikan! Dia bisa membawa 'Spora Kering Pembawa Petaka' yang diramalkan dalam Gulungan Lumut Kuno!"
+
+Gulungan Lumut Kuno, harus dijelaskan, adalah kumpulan teks suci bagi sebagian penduduk Subterra Aqua, yang ditulis (atau lebih tepatnya, tumbuh) di atas lembaran lumut pipih raksasa berabad-abad yang lalu. Isinya sebagian besar adalah resep sup jamur dan keluhan tentang pipa bocor, tetapi ada beberapa bagian apokaliptik yang samar-samar tentang "Makhluk Bersayap dari Tanah Kering" yang akan membawa kehancuran melalui kekeringan absolut. Kwekbert, dengan bulu-bulunya yang relatif kering (dibandingkan dengan kelembaban konstan Subterra Aqua), cocok dengan deskripsi tersebut.
+
+Sementara Dewan berdebat apakah Kwekbert harus dikarantina, dibedah untuk penelitian spora, atau hanya diabaikan dengan harapan dia akan pergi sendiri, Kwekbert sendiri sedang menghadapi masalah yang lebih mendesak. Dia telah berhasil mengambil roti sourdough dan Kapten Karet dari genangan, tetapi sekarang dia terjebak dalam labirin pipa dan koridor remang-remang. Tujuannya sederhana: menemukan jalan keluar dan kembali ke taman kota yang cerah (meskipun agak menyebalkan).
+
+Di sinilah narator merasa perlu menyisipkan sedikit pengalihan perhatian. Sementara semua orang fokus pada Kwekbert sebagai potensi pembawa bencana kering, masalah sebenarnya di Subterra Aqua sedang berkembang tanpa terdeteksi. Jauh di Sektor 9-Delta, sistem drainase kuno yang mengontrol aliran air dari Dunia Atas mulai tersumbat oleh akumulasi benda-benda aneh yang jatuh dari selokan selama bertahun-tahun: koin keberuntungan, kunci mobil yang hilang, satu set gigi palsu, dan, yang paling baru, sejumlah besar mainan fidget spinner yang sedang tren beberapa tahun lalu. Sumbatan ini menyebabkan tekanan air meningkat secara perlahan namun pasti. Subterra Aqua, ironisnya, terancam oleh banjir, bukan kekeringan.
+
+## Kuakan yang Menyelamatkan (Secara Tidak Sengaja)
+
+Kwekbert, yang tidak menyadari perannya sebagai terduga pembawa kiamat kering maupun ancaman banjir yang sebenarnya, terus menjelajahi Subterra Aqua. Dia menemukan hal-hal aneh: perpustakaan yang buku-bukunya terbuat dari kulit jamur yang diawetkan, pasar gelap yang memperdagangkan tetesan kondensasi langka, dan bahkan sebuah bioskop yang hanya memutar film dokumenter tentang pertumbuhan lumut (sangat populer, rupanya).
+
+Dia juga berhasil mendapatkan Formulir 17-B/Lmbp dari Basilius Lembab, setelah proses negosiasi yang panjang yang melibatkan demonstrasi cara membuat jejak kaki berselaput yang benar. Kwekbert menyimpan formulir itu (yang sekarang agak lecek dan basah) di bawah sayapnya, entah kenapa merasa itu mungkin penting nanti.
+
+Perjalanannya membawanya ke dekat Sektor 9-Delta, tepat ketika tekanan air mencapai titik kritis. Dinding pipa raksasa mulai bergetar. Jamur-jamur berpendar berkedip-kedip panik. Penduduk Subterra Aqua mulai merasakan getaran aneh di bawah kaki mereka. Ibu Jamuria semakin yakin ini adalah awal dari Kiamat Kering yang disebabkan oleh Kwekbert.
+
+Kwekbert, bagaimanapun, hanya merasa terganggu oleh getaran itu. Itu membuatnya sulit untuk berkonsentrasi pada peta kasar Subterra Aqua yang berhasil didapatkannya dari seekor tikus mutan dengan imbalan beberapa remah roti sourdough (dia rela berbagi sedikit demi kebebasan). Tiba-tiba, sebuah pipa besar di atasnya mengeluarkan suara mengerang yang mengerikan. Sebagian langit-langit runtuh, menjatuhkan debu dan kerikil.
+
+Dalam kepanikan naluriah, Kwekbert melakukan apa yang dilakukan bebek ketika terkejut dan sedikit kesal: dia mengeluarkan kuakan paling keras, paling nyaring, paling menusuk gendang telinga yang pernah terdengar di Subterra Aqua. Kuakan itu bergema melalui sistem pipa yang rumit, memantul dari dinding ke dinding.
+
+Dan di sinilah keajaiban (atau kebetulan fisika akustik yang sangat beruntung) terjadi. Frekuensi spesifik dari kuakan Kwekbert, diperkuat oleh lorong-lorong pipa, secara kebetulan cocok dengan frekuensi resonansi dari akumulasi fidget spinner yang menyumbat pipa drainase utama di Sektor 9-Delta. Sumbatan itu bergetar hebat, pecah, dan seluruh massa koin, kunci, gigi palsu, dan fidget spinner meluncur turun ke saluran pembuangan yang lebih dalam, membebaskan aliran air. Tekanan turun. Getaran berhenti. Subterra Aqua selamat dari banjir.
+
+Tentu saja, tidak ada yang menyadari ini. Ibu Jamuria yakin "getaran kering" telah diusir oleh kekuatan Kelembaban Agung. Basilius Lembab hanya mencatat "Insiden Akustik Tak Terjadwal, Sumber: Unggas Air" di formulirnya yang lain.
+
+## Sebuah Kepulangan dan Formulir yang Terlupakan
+
+Setelah insiden kuakan tersebut, entah bagaimana jalan keluar tampak lebih jelas bagi Kwekbert. Mungkin karena beberapa pipa yang sebelumnya diblokir kini terbuka, atau mungkin karena penduduk Subterra Aqua terlalu sibuk merayakan "keajaiban" penyelamatan mereka untuk memperhatikan seekor bebek yang menyelinap pergi.
+
+Dengan Kapten Karet tergenggam erat di paruh (meskipun sedikit lebih berlumut dari sebelumnya) dan roti sourdough (yang mulai terasa agak basi) terselip aman, Kwekbert menemukan jalan kembali ke pipa licin tempat dia pertama kali masuk. Perjalanan ke atas jauh lebih sulit daripada turun, tetapi motivasi untuk keluar dari tempat lembab yang penuh dengan birokrat pucat dan jamur berpendar itu sangat kuat.
+
+Akhirnya, dengan dorongan terakhir yang melelahkan, dia berhasil keluar kembali melalui jeruji selokan, muncul ke dunia luar yang silau dan bising. Taman kota tampak sama seperti sebelumnya, meskipun sekarang Kwekbert melihatnya dengan perspektif baru. Kolam itu tampak sangat bersih, sinar matahari terasa menyenangkan (bukan menyebalkan), dan bahkan angsa sok kuasa, Reginald, terlihat tidak terlalu mengintimidasi.
+
+Dia duduk di tepi kolam, membersihkan bulunya, Kapten Karet di sisinya. Roti sourdough itu, setelah petualangan bawah tanahnya, tidak lagi tampak begitu menggoda. Dia meninggalkannya begitu saja. Mungkin bebek lain akan menemukannya.
+
+Namun, ada satu hal yang tertinggal. Saat Kwekbert merapikan bulu di bawah sayapnya, selembar kertas basah dan lecek jatuh ke tanah. Formulir Kedatangan Tak Terduga 17-B/Lmbp, lengkap dengan jejak kaki berselaput Kwekbert yang dibuat dengan tinta lumut. Angin sepoi-sepoi meniupnya, membuatnya menari-nari sejenak sebelum mendarat di genangan air kecil.
+
+Sang narator, yang kini duduk di bangku taman terdekat sambil menyamar sebagai pria tua yang sedang membaca koran terbalik, tersenyum tipis. Penduduk Subterra Aqua mungkin tidak pernah tahu siapa penyelamat mereka yang sebenarnya. Mereka mungkin akan terus memperdebatkan Gulungan Lumut Kuno dan bahaya kekeringan. Dan Basilius Lembab mungkin akan menghabiskan sisa karirnya mencari rangkap ketiga dari Formulir 17-B/Lmbp milik seekor bebek yang datang dan pergi seperti mimpi basah yang aneh. Bagi Kwekbert, itu hanyalah satu lagi Selasa sore yang sedikit lebih aneh dari biasanya. Dia menatap Kapten Karet, lalu ke arah kolam. Mungkin sudah waktunya untuk berenang. Petualangan memang melelahkan.
+
+---
+**Illustration:** "A slightly plump mallard duck (Kwekbert) wearing a tiny, imaginary captain's hat, stands nervously before a pale, bureaucratic humanoid figure (Basilius Lembab) in a damp, dimly lit underground city made of pipes and glowing mushrooms. The humanoid holds a soggy clipboard and a leaky pen made of moss. The duck is trying to hand over a wet, official-looking form stamped with its webbed footprint. In the background, strange, dripping pipes and bizarre fungal architecture fill the scene. Style: Whimsical, absurd, slightly gloomy, detailed."

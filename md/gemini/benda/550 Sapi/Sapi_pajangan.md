@@ -1,0 +1,96 @@
+# Keramik Gembala dan Misteri Rumput Plastik
+
+Konon, ketenangan jiwa bisa ditemukan di tempat-tempat paling tak terduga. Bagi Bapak Sugondo, pensiunan akuntan pajak yang menghabiskan tiga puluh tahun karirnya bergulat dengan formulir 1770S yang membingungkan dan klien yang lebih membingungkan lagi, ketenangan itu datang dalam bentuk keramik. Lebih spesifik lagi, keramik berbentuk sapi. Ratusan, mungkin ribuan—sulit menghitungnya, karena Bapak Sugondo punya kebiasaan menata ulang koleksinya setiap Selasa ketiga dan Kamis kedua setiap bulan (kecuali jika ada gerhana bulan parsial, yang menurut kalender Jawa Kuno edisi revisi 1998 miliknya, mengharuskan periode kontemplasi tanpa sentuhan keramik).
+
+Rumah keluarga Sugondo, sebuah bangunan bata merah yang seharusnya biasa saja di pinggiran kota yang juga biasa saja, telah berubah menjadi semacam kuil pribadi untuk fauna porselen ini. Rak-rak kaca menjulang di ruang tamu, dipoles hingga berkilau oleh Bapak Sugondo sendiri menggunakan campuran rahasia cuka apel, air destilasi, dan—menurut rumor yang disebarkan oleh Dimas, putra remajanya yang cenderung dramatis—sedikit air mata kebahagiaan murni. Di atas rak-rak itu, berdirilah pasukan sapi keramik dalam segala pose, ukuran, dan tingkat keabsurdan. Ada sapi perah klasik dengan senyum ganjil, sapi Texas Longhorn dengan tanduk yang panjangnya tidak proporsional hingga hampir menusuk sapi di sebelahnya, sapi Highland berbulu lebat yang tampak seperti keset kamar mandi yang diberi mata, bahkan beberapa spesimen avant-garde yang menyerupai sapi hanya jika Anda memicingkan mata dan baru saja minum tiga cangkir kopi tubruk terlalu kental.
+
+Saya sendiri? Ah, anggap saja saya pengamat yang berkepentingan. Mungkin lalat di dinding, mungkin sepupu jauh dari pihak istri yang hanya mampir saat Lebaran untuk mencicipi opor ayam legendaris Ibu Wati, atau mungkin hanya seseorang yang terlalu banyak waktu luang dan teropong binokular warisan kakek. Detailnya tidak penting. Yang penting adalah cerita tentang bagaimana koleksi sapi keramik ini, yang dimulai sebagai hobi haru seorang pensiunan, hampir memicu insiden diplomatik tingkat RT dan mengungkap rahasia yang lebih aneh dari sapi keramik bercorak zebra.
+
+## Episentrum Keramik dan Kecurigaan Tetangga
+
+Pusat alam semesta Bapak Sugondo adalah rak paling tengah di ruang tamu, di bawah sorotan lampu LED khusus yang katanya meniru cahaya fajar di padang rumput Swiss (meskipun saya cukup yakin Swiss lebih terkenal dengan cokelat dan jam daripada padang rumput yang disinari LED). Di sinilah spesimen paling berharga dipajang. Termasuk—dan ini penting, meskipun saat itu tidak ada yang menyadarinya kecuali mungkin debu di sudut rak—seekor sapi Holstein Friesian mini. Ukurannya tak lebih besar dari kepalan tangan anak-anak, dengan corak hitam putih standar. Namun, ada satu keanehan: salah satu titik hitam di sisi kirinya, jika dilihat dari sudut yang tepat setelah makan siang dan sebelum kantuk sore menyerang, bentuknya *persis* seperti peta Pulau Kalimantan. Lengkap dengan lekukan pantai dan tonjolan Tanjung Mangkalihat. Hanya saja, terbalik. Seolah-olah Kalimantan memutuskan untuk melakukan handstand geografis. Bapak Sugondo sendiri menganggapnya cacat produksi yang menawan, bukti ketidaksempurnaan yang membuat hidup (dan keramik) menarik. "Memberi karakter," gumamnya suatu kali sambil mengelapnya dengan kain mikrofiber khusus berwarna lavender.
+
+Sementara Bapak Sugondo tenggelam dalam nirwana porselennya, dunia luar terus berputar, seringkali dengan gesekan. Gesekan utama datang dari arah rumah sebelah kanan, kediaman Bu Roro, seorang janda enerjik yang memandang dunia melalui lensa kecurigaan dan tirai renda jendela dapurnya. Bu Roro yakin seyakin-yakinnya bahwa keluarga Sugondo menyembunyikan sesuatu. "Tidak normal," bisiknya pada kucing anggora gemuknya, Si Manis (yang ironisnya, memiliki ekspresi paling masam di kompleks perumahan itu). "Siapa yang mengoleksi sapi keramik sebanyak itu? Pasti ada hubungannya dengan aliran sesat. Pemujaan ternak porselen! Saya pernah baca di majalah misteri loh, edisi khusus kultus aneh."
+
+Kecurigaan Bu Roro mencapai puncaknya setiap malam Selasa ketiga dan Kamis kedua (kecuali ada gerhana bulan parsial, tentu saja). Pada malam-malam penataan ulang itu, Bapak Sugondo akan menyalakan lampu LED "fajar Swiss"-nya hingga larut, kadang sambil bersenandung lagu-lagu keroncong lawas. Dari jendela dapurnya, Bu Roro hanya melihat siluet Bapak Sugondo bergerak di antara rak-rak, kadang membungkuk seolah berbisik pada salah satu sapi. "Ritual!" pekik Bu Roro tertahan pada Si Manis. "Dia pasti sedang melakukan ritual pemanggilan arwah sapi!" Si Manis hanya mendengkur, lebih tertarik pada prospek makan malam sarden kalengan.
+
+## Insiden Tanduk Patah dan Sabotase Terselubung
+
+Ketegangan laten antara kedua rumah itu akhirnya meletus pada suatu Minggu pagi yang cerah, ketika Bapak Sugondo menemukan salah satu koleksinya—seekor sapi Zebu flamboyan dengan tanduk melengkung yang elegan—tergeletak di lantai dengan salah satu tanduknya patah bersih. Keheningan mencekam turun di ruang tamu keluarga Sugondo, hanya dipecahkan oleh suara detak jam dinding antik berbentuk lumbung padi (lengkap dengan burung pipit mekanis yang keluar setiap jam sambil berkicau nada sumbang).
+
+Bapak Sugondo memungut pecahan tanduk itu dengan tangan gemetar. Wajahnya memucat, lalu memerah, lalu kembali pucat seperti warna sapi Charolais keramik favoritnya. "Sabotase!" raungnya, suaranya menggema di antara pasukan porselen yang diam membisu. "Ini pasti ulah *dia*!"
+
+*Dia* yang dimaksud tentu saja adalah Bu Roro. Tidak ada bukti. Tidak ada saksi. Hanya keyakinan membara di hati seorang kolektor yang terluka. Ibu Wati, istri Bapak Sugondo yang biasanya pragmatis dan lebih khawatir soal tagihan listrik dari lampu LED "fajar Swiss", mencoba menenangkan. "Mungkin tersenggol angin, Pak? Semalam kan jendelanya sedikit terbuka."
+
+"Angin?" bentak Bapak Sugondo. "Angin macam apa yang punya dendam pribadi pada sapi Zebu saya? Angin yang iri dengan keindahan tanduknya? Tidak mungkin! Ini pasti rencana jahat Bu Roro! Dia tidak suka koleksi saya! Dia iri! Dia... dia mungkin agen rahasia dari asosiasi kolektor guci antik yang ingin menjatuhkan pamor kolektor sapi keramik!" Teorinya semakin liar seiring kemarahannya.
+
+Di sudut ruangan, Dimas mendengus pelan sambil terus menatap layar ponselnya, jarinya lincah mengendalikan traktor virtual yang sedang membajak ladang gandum di planet Mars. "Mungkin kucing Bu Roro, Pak," gumamnya tanpa mengalihkan pandangan. "Si Manis suka nyelinap lewat ventilasi."
+
+"Kucing?" Bapak Sugondo berbalik, matanya menyala. "Kucing itu hanya pion! Dalangnya tetap Bu Roro!"
+
+Sementara itu, Ibu Wati, di tengah kekacauan itu, melirik ke arah rak lain. Di sana, bertengger dengan sudut yang sedikit miring—seperti biasa—adalah seekor sapi keramik berwarna hijau lumut yang aneh. Sapi ini memiliki reputasi buruk: ia selalu tampak goyah, seolah-olah mempertimbangkan untuk melakukan lompatan bunuh diri dari rak. Ibu Wati membencinya. Setiap kali membersihkan debu, ia harus ekstra hati-hati di sekitar si hijau lumut ini. Dalam hati, Ibu Wati berharap *sapi itu* yang jatuh dan pecah, bukan Zebu malang bertanduk patah. Sebuah pikiran jahat melintas: mungkin ini kesempatannya? Di tengah tuduhan sabotase terhadap Bu Roro, siapa yang akan curiga jika si hijau lumut "secara tidak sengaja" tersenggol saat ia "membantu" Bapak Sugondo membereskan kekacauan? Rencana licik mulai terbentuk di benak Ibu Wati, tersembunyi di balik ekspresi prihatinnya.
+
+Peristiwa tanduk patah ini, seperti yang bisa Anda bayangkan, hanya memperburuk hubungan antar tetangga. Bapak Sugondo, didorong oleh paranoia dan keyakinan teguh akan konspirasi porselen, memutuskan untuk meningkatkan keamanan.
+
+## Operasi Benteng Keramik dan Misteri Titik Kalimantan
+
+Dalam beberapa hari berikutnya, rumah keluarga Sugondo berubah menjadi sesuatu yang menyerupai persilangan antara galeri seni dan bunker militer tingkat rendah. Bapak Sugondo memasang sensor gerak laser di sekitar rak utama (dibeli dari toko mainan diskon, awalnya ditujukan untuk permainan perang-perangan laser anak-anak). Ia juga menempatkan bel pintu nirkabel di bawah beberapa sapi "strategis", berharap akan berbunyi jika ada penyusup (atau, lebih mungkin, jika seekor lalat mendarat terlalu keras). Puncaknya adalah pemasangan kamera pengawas mini—yang sebenarnya adalah webcam lama Dimas yang sudah tidak terpakai—yang diarahkan langsung ke rak tengah, terhubung ke laptop tua yang layarnya kadang berkedip seperti lampu disko rusak.
+
+"Sekarang," kata Bapak Sugondo dengan puas, menyeka keringat di dahinya sambil memandang sistem keamanannya yang absurd. "Kita lihat siapa yang berani mengganggu kedamaian para gembala keramik ini."
+
+Ibu Wati hanya bisa menghela napas, diam-diam merencanakan bagaimana cara menonaktifkan sensor di dekat sapi hijau lumut yang dibencinya. Dimas, di sisi lain, menemukan sumber hiburan baru: meretas webcam ayahnya dari kamarnya dan menambahkan filter kumis dan topi bajak laut pada rekaman langsung sapi-sapi itu.
+
+Di tengah kegilaan keamanan ini, detail kecil yang terlupakan mulai muncul ke permukaan. Suatu sore, saat Dimas sedang bosan menunggu game barunya selesai diunduh (koneksi internet di rumah mereka terkenal lambat, konon karena kabelnya harus melewati area yang dihuni oleh koloni semut yang sangat teritorial), ia iseng membersihkan beberapa sapi keramik di meja belajar ayahnya yang kebetulan diletakkan di sana untuk "penilaian estetika sementara". Salah satunya adalah si Holstein Friesian mini dengan titik berbentuk Kalimantan terbalik.
+
+Entah karena dorongan iseng atau karena permukaan sapi itu terasa sedikit lengket (mungkin bekas selai nanas dari sarapan Bapak Sugondo), Dimas memutarnya di tangannya. Saat itulah ia merasakan sesuatu yang aneh. Titik hitam berbentuk Kalimantan itu terasa sedikit lebih menonjol dari permukaan keramik lainnya. Dan ketika ia menekannya dengan sedikit kekuatan—sekali lagi, mungkin hanya karena iseng atau frustrasi karena kecepatan unduhan yang mirip siput mabuk—ia mendengar bunyi *klik* yang sangat pelan.
+
+Bunyi *klik* itu begitu halus sehingga awalnya Dimas mengira itu hanya suara perutnya yang keroncongan. Tapi ia menekannya lagi. *Klik*. Rasa penasaran mengalahkan kebosanannya. Ia memeriksa sapi itu lebih teliti. Tidak ada tombol yang terlihat. Tidak ada celah. Hanya titik hitam solid berbentuk Kalimantan terbalik. Ia mencoba menekan titik-titik hitam lainnya. Tidak ada yang terjadi. Hanya titik Kalimantan itu yang menghasilkan bunyi *klik*.
+
+"Aneh," gumam Dimas pada dirinya sendiri. Ia meletakkan sapi itu kembali, pikirannya mulai berputar. Mungkinkah ini... sesuatu? Atau hanya cacat produksi lain yang lebih interaktif? Ponselnya berbunyi, menandakan game-nya selesai diunduh. Misteri titik Kalimantan untuk sementara terlupakan, tergantikan oleh kebutuhan mendesak untuk membangun armada kapal kargo antarplanet.
+
+Namun, benih kecurigaan telah tertanam. Sapi kecil itu bukan sekadar pajangan cacat. Ia punya rahasia.
+
+## Eskalasi Halaman Depan dan Pengungkapan Tak Terduga
+
+Sementara Dimas bergulat dengan misteri internal sapi keramik, ketegangan eksternal antara Bapak Sugondo dan Bu Roro mencapai puncaknya. Pemicunya sepele: rumput sintetis. Bapak Sugondo, dalam upayanya mempercantik fasad rumah agar lebih "menyambut" bagi para penggemar sapi keramik (yang sebenarnya tidak ada), memutuskan untuk mengganti rumput asli di halaman depannya yang kecil dengan rumput sintetis berwarna hijau neon yang menyilaukan.
+
+Bagi Bu Roro, ini adalah deklarasi perang estetika. "Rumah itu sudah seperti toko keramik berjalan, sekarang halamannya seperti lapangan golf alien!" keluhnya pada Si Manis, yang hanya menatap kosong pada hamparan hijau plastik yang baru dipasang itu.
+
+Konfrontasi tak terhindarkan. Suatu Sabtu pagi, Bu Roro keluar dengan membawa semprotan tanaman berisi air sabun, mengklaim hendak "membersihkan hama imajiner" yang mungkin tertarik pada warna rumput yang tidak alami itu, sambil sesekali "tidak sengaja" menyemprot ke arah teras Bapak Sugondo. Bapak Sugondo, yang sedang mengagumi pantulan sapi keramiknya di jendela dari halaman, membalas dengan mengacungkan pengki berhias stiker sapi lucu yang baru dibelinya.
+
+"Jauhkan air sabun Anda dari zona keramik saya, Bu Roro!" seru Bapak Sugondo.
+
+"Zona keramik? Ini halaman depan saya juga, Pak Sugondo! Cahaya dari rumput palsu Anda itu membuat silau kucing saya!" balas Bu Roro, mengarahkan semprotannya lebih tinggi.
+
+Di tengah adu mulut yang semakin sengit itu, Ibu Wati keluar, mencoba menengahi. "Sudahlah, Pak, Bu Roro... mari kita bicarakan baik-baik..." Namun, matanya melirik ke arah tong sampah di sudut jalan. Kesempatan emas. Dengan gerakan cepat yang nyaris tak terlihat, ia menyelinap kembali ke dalam, mengambil sapi hijau lumut yang dibencinya dari rak (sensor gerak laser rupanya sedang mengalami gangguan teknis akibat pantulan sinar matahari dari rumput neon), dan bergegas menuju tong sampah.
+
+Di dalam rumah, Dimas, yang mendengar keributan di luar, memutuskan untuk mengabaikannya. Ia kembali teringat pada sapi Kalimantan. Bunyi *klik* itu mengganggunya. Ia mengambil sapi itu lagi. *Klik*. Ia memeriksanya lebih teliti. Di bagian bawah sapi, ada tulisan kecil yang hampir tak terlihat, terukir samar: "Tekan Kalimantan, Putar Tanduk Kanan 3x Searah Jarum Jam".
+
+Tanduk? Sapi Holstein Friesian tidak punya tanduk sebesar itu. Tapi sapi keramik ini punya dua tanduk kecil. Dimas menekan titik Kalimantan dengan ibu jarinya, lalu dengan hati-hati memutar tanduk kanan kecil itu. Satu putaran. Dua putaran. Tiga putaran.
+
+Terdengar bunyi *krek* yang lebih keras kali ini, bukan dari sapi itu sendiri, melainkan dari rak buku tua di sudut ruangan—rak buku yang sama sekali tidak mencurigakan, penuh dengan buku-buku akuntansi lama Bapak Sugondo. Salah satu panel kayu di bagian bawah rak buku itu sedikit bergeser, membuka celah kecil.
+
+Dengan jantung berdebar, Dimas mendekati rak buku itu. Ia menarik panel kayu yang longgar. Di baliknya, tersembunyi sebuah kompartemen rahasia. Bukan brankas berisi emas batangan atau dokumen rahasia negara. Bukan pula peta harta karun bajak laut.
+
+Di dalamnya, tersusun rapi, adalah puluhan stoples kaca kecil. Masing-masing berisi... acar bawang. Ya, acar bawang. Berbagai jenis bawang, berbagai tingkat keasaman, beberapa bahkan diberi label tulisan tangan Bapak Sugondo yang rapi: "Acar Bawang Merah Super Pedas Edisi Gerhana Matahari Total 1983", "Acar Bawang Bombay Eksperimen Gagal #7 (Terlalu Manis)", "Acar Bawang Putih Tunggal Spesial Malam Jumat Kliwon". Di samping stoples-stoples itu, ada sebuah buku catatan tebal bersampul kulit imitasi murahan, berjudul: "Manifesto Acar Bawang: Sebuah Perjalanan Rasa dan Fermentasi".
+
+Di halaman depan, konfrontasi Bapak Sugondo dan Bu Roro tiba-tiba terhenti. Bukan karena mediasi Ibu Wati (yang baru saja berhasil memasukkan sapi hijau lumut ke dalam tong sampah dengan perasaan lega yang luar biasa), melainkan karena kehadiran pihak ketiga yang tak terduga. Seekor kucing liar berwarna oranye belang, mungkin tertarik oleh kilauan rumput neon atau aroma samar sarden dari rumah Bu Roro, melompat ke teras Bapak Sugondo, menyambar salah satu sapi keramik kecil yang diletakkan di dekat pot bunga (seekor sapi Simmental yang tampak bingung), dan kabur secepat kilat melintasi halaman hijau palsu itu.
+
+Baik Bapak Sugondo maupun Bu Roro terdiam, menatap kepergian si kucing pencuri keramik dengan mulut ternganga. Momen absurd itu entah bagaimana meredakan ketegangan.
+
+## Epilog Acar dan Keraguan Naratif
+
+Dimas menutup kembali kompartemen rahasia itu, pikirannya dipenuhi aroma cuka dan bawang. Jadi, obsesi ayahnya yang sebenarnya bukanlah sapi keramik? Atau mungkin sapi keramik hanyalah kamuflase untuk hasrat terpendamnya pada seni fermentasi bawang? Misteri titik Kalimantan terpecahkan, tapi malah membuka kotak Pandora acar bawang.
+
+Bapak Sugondo, setelah pulih dari keterkejutan akibat pencurian keramik oleh kucing, tampak sedikit lebih tenang. Kehilangan satu sapi Simmental mini terasa tidak seberapa dibandingkan potensi sabotase terorganisir. Ia bahkan menawarkan gencatan senjata pada Bu Roro dengan memberikan sebotol kecil cairan pembersih kaca "ramah lingkungan" (yang sebenarnya hanya air cuka). Bu Roro menerimanya dengan curiga, tapi setidaknya semprotan air sabun sudah diturunkan.
+
+Ibu Wati tersenyum penuh kemenangan. Sapi hijau lumut musuh bebuyutannya kini berada di tempat yang semestinya, menuju tempat pembuangan akhir. Kedamaian, atau setidaknya versi keluarga Sugondo dari kedamaian, tampaknya telah kembali.
+
+Bapak Sugondo kemudian menemukan kompartemen acar bawangnya terbuka. Anehnya, ia tidak marah pada Dimas. Sebaliknya, ia tampak lega. "Ah, akhirnya ada yang tahu," katanya sambil mengambil buku "Manifesto Acar Bawang"-nya. "Mau coba resep acar bawang spesial gerhana matahari? Rasanya... transendental." Dimas hanya bisa mengangguk pelan, masih mencoba memproses hubungan antara sapi keramik, Kalimantan terbalik, dan acar bawang.
+
+Dan saya? Pengamat Anda yang rendah hati? Saya hanya bisa melaporkan apa yang saya *pikir* saya lihat dan dengar. Apakah Bapak Sugondo benar-benar pensiunan akuntan? Apakah Bu Roro hanya tetangga usil biasa? Apakah Dimas benar-benar menemukan kompartemen acar, atau itu hanya halusinasi akibat terlalu banyak bermain game simulasi pertanian Mars? Dan apakah sapi hijau lumut itu benar-benar berakhir di tong sampah, atau diam-diam ia berhasil kabur dan memulai hidup baru sebagai pemberat kertas di kantor kelurahan?
+
+Mungkin semua itu hanya cerita yang dibesar-besarkan. Mungkin keluarga Sugondo hanyalah keluarga biasa dengan hobi yang sedikit tidak biasa. Atau mungkin, hanya mungkin, di balik setiap koleksi keramik yang tampak membosankan, tersembunyi rahasia yang jauh lebih aneh, lebih asam, dan lebih berbau bawang daripada yang bisa kita bayangkan. Siapa yang tahu pasti apa yang terjadi di balik tirai rumah bata merah itu, di bawah tatapan ribuan mata porselen?
+
+---
+**Illustration:** "An absurdly cluttered living room filled shelf-to-shelf with hundreds of ceramic cow figurines of all shapes and sizes. In the center, a middle-aged man wearing an apron (Bapak Sugondo) is proudly holding a tiny Holstein Friesian ceramic cow with a bizarrely accurate, upside-down map of Borneo island as one of its black spots. Next to him, a teenage boy (Dimas) looks bewildered while holding open a secret compartment hidden behind a bookshelf, revealing rows upon rows of glass jars filled with pickled onions. Outside the window, a nosy neighbor woman (Bu Roro) is peering in suspiciously with binoculars, while a stray cat dashes across a patch of blindingly bright neon green artificial grass, carrying a small stolen ceramic cow in its mouth. The overall style is quirky, detailed, and slightly chaotic, capturing the essence of humorous absurdity."

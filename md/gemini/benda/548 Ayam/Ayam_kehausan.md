@@ -1,0 +1,80 @@
+# Elegi Sebotol Kecap Asin untuk Unggas yang Berdahaga
+
+Kopral Sutikno, seekor ayam jantan ras kampung dengan ambisi yang jauh melampaui kapasitas otaknya yang seukuran kacang kenari (meskipun ia bersikeras ukurannya setidaknya sebesar buah duku matang), sedang dilanda kehausan. Ini bukan kehausan biasa yang bisa dipuaskan oleh genangan air sisa hujan semalam atau tetesan embun pagi di ujung daun talas. Oh, tidak. Kehausan Kopral Sutikno adalah kehausan metafisik, kehausan jiwa yang bergolak, kehausan spesifik yang hanya bisa dipadamkan oleh satu hal: minuman legendaris yang menghantui mimpi-mimpinya, "Aqua Mineralis Super Premium Rasa Kecap Asin Cap Tapir Terbang".
+
+Tidak ada yang tahu pasti dari mana obsesi ini berasal. Beberapa unggas tetangga bergosip itu bermula ketika Sutikno, dalam sebuah insiden yang melibatkan kaleng cat biru langit dan kesalahpahaman fatal tentang konsep kamuflase, secara tidak sengaja mematuk selembar halaman majalah gaya hidup usang yang tertiup angin entah dari mana. Halaman itu, yang kini compang-camping namun disimpan Sutikno di bawah tumpukan jerami paling rahasianya, menampilkan iklan setengah halaman berwarna pudar untuk minuman ajaib tersebut. Gambarnya menunjukkan sebuah botol berkilauan dengan siluet tapir bersayap samar di etiketnya, dikelilingi oleh apa yang tampak seperti ledakan rasa berwarna coklat kehitaman dan gelembung-gelembung kebahagiaan murni. Teksnya menjanjikan "sensasi umami yang menyegarkan hingga ke sel terkecil bulu Anda" dan "hidrasi tingkat lanjut untuk makhluk berjiwa petualang". Bagi Sutikno, itu adalah wahyu. Sejak saat itu, air biasa terasa hambar, embun pagi seperti kebohongan, dan genangan air hujan adalah penghinaan terhadap eksistensinya yang mendamba kecap asin dalam bentuk cair yang elegan. Di paruhnya, terjepit erat seolah jimat paling berharga, adalah sebuah tutup botol plastik berwarna perak kusam dengan logo tapir bersayap yang nyaris tak terlihat lagi – satu-satunya artefak fisik yang menghubungkannya dengan minuman impiannya, ditemukan di dekat tempat sampah beberapa minggu setelah insiden kaleng cat.
+
+Perjalanan mencari Tapir Terbang dimulai di bawah terik matahari Selasa siang yang anehnya terasa seperti Kamis sore. Udara berbau seperti ozon bercampur aroma samar roti bakar gosong dari rumah nomor 42, yang penghuninya terkenal sering lupa mematikan pemanggang. Langkah Sutikno, biasanya tegap dan penuh percaya diri khas ayam jantan, kini sedikit gontai, paruhnya terbuka sedikit, mengeluarkan bunyi "krrrookk" lirih yang menyiratkan penderitaan dehidrasi eksistensial.
+
+## Warung Kelontong Aroma Merica dan Logika Terpelintir
+
+Tujuan pertama Sutikno adalah Warung Kelontong "Sumber Rejeki Tapi Agak Seret" milik Agnes Penumbuk Merica. Agnes adalah seorang wanita paruh baya dengan rambut disanggul ketat seperti mencoba menahan ide-ide liar agar tidak keluar, dan apronnya selalu memiliki bercak putih misterius yang bisa jadi tepung, bedak bayi, atau serbuk merica halus – kemungkinan besar yang terakhir. Warungnya adalah labirin rak-rak reyot yang dipenuhi barang-barang yang tampaknya tidak memiliki hubungan logis satu sama lain: sabun cuci batangan di sebelah permen jahe, obat nyamuk bakar diapit kaleng sarden dan buku mewarnai dinosaurus. Dan tentu saja, merica. Stoples-stoples besar berisi merica butir hitam, putih, bahkan beberapa varian eksotis yang diklaim Agnes berasal dari "lereng gunung api yang hanya aktif saat gerhana bulan parsial".
+
+"Ah, Kopral Sutikno!" sapa Agnes, suaranya serak seperti dua batu kali digosokkan. Ia sedang sibuk menumbuk sesuatu di lumpang batunya dengan semangat yang mengkhawatirkan. "Tampak lesu? Paruhmu kering kerontang seperti harapan di musim kemarau politik! Pasti kurang merica dalam dietmu!"
+
+Sutikno hanya bisa menggeleng lemah, berusaha mengartikulasikan kebutuhannya yang mendesak. Ia menunjuk paruhnya, lalu ke arah tutup botol Tapir Terbang yang dijepitnya, lalu melakukan gerakan minum yang dramatis.
+
+Agnes mengamati tutup botol itu dengan curiga. "Tapir Terbang? Minuman para filsuf gagal dan akuntan yang bosan, kataku. Terlalu banyak sodium, kurang *tendangan*. Kau butuh sesuatu yang membangunkan jiwa dan pori-pori!"
+
+Tanpa menunggu jawaban, Agnes menyendok air dari sebuah ember seng kusam di sudut warung (yang juga berfungsi sebagai penampung air hujan, tempat cuci kaki darurat, dan kadang-kadang, kolam renang mini untuk seekor ikan cupang depresi bernama Budi), lalu dengan murah hati menaburkan sejumput besar merica hitam yang baru ditumbuknya ke dalam sebuah mangkuk kaleng penyok. "Ini! Air Merica Spesial Agnes! Menyegarkan, menyehatkan, dan membuatmu bersin dengan gaya!"
+
+Sutikno menatap ramuan keruh itu dengan pandangan ngeri. Itu berbau seperti kaus kaki basah yang mencoba menjadi pedas. Ia mencoba menjelaskan lagi, menunjuk-nunjuk iklan usang yang entah bagaimana berhasil ia selipkan di bawah sayapnya.
+
+"Oh, iklan itu," dengus Agnes, menyeka tangannya di apron berbecak. "Tipuan marketing murahan. Aku pernah coba sekali. Rasanya seperti kaus kaki basah *yang benar-benar* pedas dicampur kecap manis kadaluwarsa. Tidak ada tapirnya, tidak ada terbangnya. Hanya kekecewaan dalam botol. Yang kau butuhkan, Kopral, adalah realita yang dibumbui dengan baik!" Ia mendorong mangkuk air merica itu lebih dekat.
+
+Sutikno mundur selangkah, sayapnya bergetar karena frustrasi dan kehausan yang semakin menjadi. Berdebat dengan Agnes tentang nuansa rasa minuman legendaris adalah seperti mencoba mengajari ikan paus menari balet di atas trampolin. Sia-sia dan berpotensi basah. Ia mengeluarkan bunyi "krrroookk" putus asa, lalu berbalik dan melanjutkan perjalanannya, meninggalkan Agnes yang bergumam tentang generasi unggas modern yang tidak menghargai kearifan merica. Mungkin Agnes benar soal rasa Tapir Terbang, tapi bagi Sutikno, itu bukan sekadar rasa, itu adalah *ide*, sebuah *konsep* hidrasi yang transenden.
+
+## Perbincangan Penuh Debu di Persimpangan Takdir
+
+Matahari semakin tinggi, mengubah aspal jalanan menjadi wajan raksasa yang memanggang harapan. Sutikno menyeret kakinya melewati persimpangan jalan yang ditandai dengan lampu lalu lintas yang selalu terjebak di warna kuning dan sebuah patung ganjil berbentuk gabungan antara teko dan landak. Di sanalah ia bertemu Pak Raden Pengumpul Debu.
+
+Pak Raden adalah sosok kurus kering berjubah abu-abu (yang mungkin dulunya berwarna lain, tapi kini telah menyerah pada elemen yang paling dicintainya). Ia memegang sapu lidi dengan gagang yang diukir rumit dan sebuah pengki antik dari zaman kolonial. Namun, ia tidak menyapu jalanan. Ia sedang berjongkok, mengamati sepetak debu di pinggir trotoar dengan intensitas seorang ahli permata memeriksa berlian langka.
+
+"Luar biasa," gumam Pak Raden pada dirinya sendiri, atau mungkin pada debu itu. "Ini jelas bukan Debu Selasa Siang Biasa. Ada jejak subtil Debu Penyesalan Pagi Hari, bercampur dengan nuansa tipis Debu Mimpi yang Terlupakan... Ah, Kopral Sutikno! Sedang menikmati koleksi urban kontemporer?"
+
+Sutikno, terlalu lelah dan haus untuk basa-basi, hanya mampu menunjuk paruhnya yang kering dan tutup botol Tapir Terbang.
+
+Mata Pak Raden berbinar sejenak, bukan karena melihat penderitaan Sutikno, tapi karena tutup botol itu. "Ah, artefak yang menarik! Mengingatkanku pada Debu Kehilangan Benda Kecil Berkilau. Sangat populer di sekitar sini minggu lalu. Aku menemukannya di dekat tempat sampah di lorong belakang, bersama remah-remah biskuit jahe dan sehelai bulu burung dara yang tampak sangat cemas." Ia kembali fokus pada debu di depannya. "Tapi lihat ini, Kopral. Partikel debu ini... teksturnya... menceritakan sebuah kisah."
+
+Sutikno mendekat, berharap ada petunjuk tentang Tapir Terbang dalam gumaman Pak Raden. Siapa tahu, mungkin debu memang menyimpan rahasia alam semesta, atau setidaknya lokasi distributor minuman kecap asin.
+
+"Kisah tentang apa?" tanya Sutikno dalam bahasa ayam yang paling sopan, yang terdengar seperti kokokan tertahan.
+
+Pak Raden mengangkat sejumput debu dengan ujung jarinya yang keriput. "Kisah tentang... tapir! Ya, seekor tapir! Bukan yang terbang, tentu saja, itu konyol. Tapir biasa, tampak agak bingung, berjalan tertatih-tatih melewati persimpangan ini kemarin sore. Ia membawa sesuatu... berkilau... mungkin sebotol... limun? Atau mungkin... kecap asin? Sulit dikatakan dari sudut pandang debu." Pak Raden menghela napas panjang. "Sayangnya, jejak debunya terputus di dekat pabrik kecap asin tua di ujung jalan sana. Mungkin ia mampir untuk mengisi ulang persediaan?"
+
+Harapan melonjak di dada Sutikno, mengabaikan fakta bahwa Pak Raden baru saja mengakui ketidakpastian informasinya dan kemungkinan besar hanya berhalusinasi karena terlalu banyak menghirup debu. Pabrik kecap asin! Tentu saja! Di mana lagi Tapir Terbang akan mendapatkan pasokan bahan bakunya? Ia mengangguk penuh semangat pada Pak Raden, mengucapkan terima kasih dengan kokokan yang sedikit lebih optimis, lalu bergegas menuju arah yang ditunjuk, meninggalkan Pak Raden yang kembali tenggelam dalam kontemplasi debu, mungkin mencoba menguraikan apakah tapir itu memakai sepatu atau tidak berdasarkan pola endapan sedimen mikro. Narasi Pak Raden, meski penuh ketidakpastian dan bias debu-sentris, tanpa sengaja telah mendorong Sutikno ke arah yang secara kebetulan benar, meskipun alasannya sepenuhnya salah.
+
+## Wahyu Bau Kecap dan Genangan Takdir
+
+Pabrik Kecap Asin "Kedelai Jaya Namun Agak Bangkrut" adalah bangunan bata merah kusam yang tampak lelah oleh waktu dan persaingan dari merek-merek kecap dengan iklan televisi yang lebih menarik. Udara di sekitarnya kental dengan aroma fermentasi kedelai yang kuat, manis, dan sedikit sangit – bau yang bagi Sutikno adalah parfum surga, pertanda ia semakin dekat dengan tujuan mulianya.
+
+Tidak ada tanda-tanda kehidupan, kecuali seekor kucing belang tiga yang tidur nyenyak di atas tumpukan karung goni kosong. Sutikno berjalan mengitari pabrik, matanya liar mencari tanda-tanda Tapir Terbang atau sumber minuman legendaris itu. Di bagian belakang pabrik, di dekat dinding yang retak dan ditumbuhi lumut, ia menemukannya.
+
+Bukan mata air ajaib yang berkilauan. Bukan pula dispenser otomatis canggih berlogo tapir bersayap.
+
+Melainkan sebuah pipa ledeng tua yang bocor. Air menetes perlahan dari sambungan yang berkarat, membentuk genangan kecil di tanah berdebu. Tepat di sebelah genangan itu, tergeletak miring, adalah sebuah botol kecap asin kosong merek "Kedelai Jaya", labelnya sedikit terkelupas. Dan di samping botol itu, setengah terendam dalam genangan, adalah sebuah mainan tapir plastik kecil berwarna abu-abu pudar dengan salah satu sayapnya patah. Mainan yang tampak persis seperti yang mungkin hilang dari seorang anak kecil, atau mungkin seorang pensiunan pengumpul debu yang diam-diam bernostalgia.
+
+Dan yang paling penting: dari pipa yang bocor itu, selain air, tampak juga merembes sedikit cairan hitam kental – sisa-sisa kecap asin dari dalam pabrik yang entah bagaimana ikut keluar melalui retakan pipa. Rembesan itu bercampur dengan air di genangan, menciptakan pusaran warna coklat kehitaman yang samar.
+
+Sutikno terpaku. Otaknya yang seukuran duku matang (menurut perkiraannya sendiri) bekerja keras, mencoba memproses pemandangan di depannya melalui lensa obsesinya. Kebocoran pipa... rembesan kecap asin... genangan air... tapir (mainan) yang tergeletak... Ini pasti tempatnya! Inilah sumber keramat itu! Botol kecap asin kosong itu pasti wadah asli Tapir Terbang! Dan tutup botol perak di paruhnya... ia mencocokkannya dengan mulut botol kosong itu. Pas! Sempurna!
+
+Semua potongan teka-teki (yang hanya ada di kepalanya) kini menyatu. Pak Raden benar tentang tapir (mainan) dan pabrik kecap asin. Agnes salah tentang rasa minuman itu (atau mungkin ia hanya belum menemukan sumber yang asli ini). Iklan di majalah itu tidak bohong! Ini dia, Aqua Mineralis Super Premium Rasa Kecap Asin Cap Tapir Terbang, dalam bentuknya yang paling murni dan primordial: genangan air bercampur rembesan kecap asin pabrik di sebelah tapir plastik rusak.
+
+Dengan jantung berdebar dan paruh bergetar karena antisipasi, Kopral Sutikno mendekati genangan itu. Ia menundukkan kepalanya, mengabaikan bau tanah basah dan aroma kecap yang sedikit tengik. Ia memejamkan matanya, membayangkan sensasi umami yang dijanjikan iklan, hidrasi tingkat lanjut, ledakan rasa berwarna coklat kehitaman. Lalu, ia minum.
+
+Air genangan itu terasa... basah. Dan sedikit asin. Dan ada nuansa samar kedelai fermentasi. Tidak ada ledakan rasa spektakuler. Tidak ada gelembung kebahagiaan murni. Tapi bagi Sutikno, dalam kehausan fisik dan psikologisnya yang akut, ditambah kekuatan sugesti dari tutup botol, cerita Pak Raden, dan kebenciannya pada air merica Agnes, rasanya... pas. Ya, inilah dia. Akhirnya. Kehausannya terpuaskan. Jiwanya tenang. Bulu-bulunya terasa sedikit lebih mengembang.
+
+Ia minum lagi, lebih banyak. Ia bahkan mematuk-matuk kecil tapir plastik itu sebagai bentuk penghormatan. Ia merasa seperti seorang peziarah yang telah mencapai tanah suci.
+
+Dari kejauhan, tanpa sepengetahuan Sutikno, Pak Raden Pengumpul Debu muncul dari balik tikungan, sapu dan pengkinya siap. Matanya tertuju pada tapir plastik di genangan air. "Astaga! Si Kliwon! Mainan masa kecil cucuku yang hilang! Kukira sudah didaur ulang menjadi Debu Plastik Melankolis!" gumamnya, lebih tertarik pada mainan itu daripada pada ayam yang sedang minum dari genangan air beraroma kecap di sebelahnya.
+
+Tepat ketika Sutikno mengangkat kepalanya, merasa segar dan tercerahkan (atau setidaknya, tidak terlalu haus lagi), sesosok bayangan muncul di samping Pak Raden. Agnes Penumbuk Merica, entah bagaimana berhasil melacak Sutikno, membawa mangkuk kalengnya yang kini berisi air merica yang lebih pekat.
+
+"Nah, Kopral!" serunya riang. "Sudah menemukan 'sumbermu'? Bagus! Tapi pasti kurang *greget*, kan? Ini, tambahkan sedikit merica spesialku! Akan menyeimbangkan rasa tanah dan kecapnya, percayalah!"
+
+Kopral Sutikno menatap genangan airnya, lalu ke mangkuk merica Agnes, lalu ke tapir plastik yang kini digendong Pak Raden seperti bayi. Ia merasa sedikit pusing, mungkin karena dehidrasi, mungkin karena kecap asin, atau mungkin karena absurditas kosmik dari itu semua. Ia tidak yakin lagi apa itu rasa haus sejati, atau apa rasa Tapir Terbang seharusnya. Tapi untuk saat ini, genangan air ini terasa cukup. Ia menggeleng sopan pada tawaran Agnes, lalu berjalan gontai menjauh, meninggalkan Pak Raden yang sedang membersihkan mainan tapirnya dan Agnes yang mengangkat bahu sambil menaburkan merica ke dalam genangan air itu, "Siapa tahu, mungkin ini jadi tren baru," gumamnya.
+
+Kopral Sutikno berjalan pulang, tutup botol Tapir Terbang masih terjepit di paruhnya, kini terasa sedikit lengket oleh air genangan. Ia merasa puas, meski samar-samar menyadari ada rasa aneh yang mulai berkembang di tenggorokannya, seperti kombinasi karat, kedelai, dan sedikit penyesalan. Tapi hei, setidaknya ia tidak minum air merica. Dan itu, dalam skema besar kehidupan seekor ayam kampung yang haus, adalah sebuah kemenangan tersendiri. Perjalanan mungkin absurd, tujuannya mungkin ilusi, tapi kepuasan, betapapun salah kaprahnya, terasa sangat nyata. Setidaknya untuk saat ini.
+
+---
+**Illustration:** "An absurdly serious-looking kampung chicken (Kopral Sutikno) taking a long drink from a muddy puddle next to a dilapidated soy sauce factory pipe leaking brown liquid. Beside the puddle lies a broken grey plastic toy tapir with one wing snapped off. In the background, a skinny old man in dusty grey robes (Pak Raden) lovingly wipes the toy tapir, while a stern middle-aged woman in an apron (Agnes) skeptically sprinkles pepper into the puddle the chicken just drank from. The overall style is whimsical, slightly grimy, and comedic, capturing the bizarre satisfaction of the chicken."

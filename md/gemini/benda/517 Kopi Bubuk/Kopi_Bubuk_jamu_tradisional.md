@@ -1,0 +1,86 @@
+# Saga Sendok Takar dan Alergi Antarspesies Kucing
+
+## Kedai Kopi di Ambang Kewarasan
+
+Di sebuah sudut kota yang terkenal karena jumlah trotoar retaknya melebihi jumlah penduduk yang membayar pajak tepat waktu, berdirilah sebuah anomali arsitektural bernama 'Sruput Semesta Raya'. Kedai kopi ini adalah manifestasi fisik dari antusiasme Gempita Riuh yang meluap-luap, seorang pria yang meyakini kafein bukan sekadar stimulan, melainkan kunci evolusi berikutnya bagi umat manusia, atau setidaknya cara jitu untuk tidak tertidur saat rapat anggaran kelurahan. Interior kedai itu sendiri merupakan perpaduan membingungkan antara estetika Skandinavia minimalis dan obsesi berlebihan pada tabung reaksi serta kabel warna-warni yang menjuntai dari langit-langit tanpa tujuan jelas. Mesin espressonya berdesis bukan seperti mesin kopi biasa, melainkan lebih mirip suara paus sperma yang sedang mencoba menyanyikan lagu kebangsaan secara mundur.
+
+Gempita sendiri adalah sosok yang energik hingga ke taraf mengganggu. Rambutnya berdiri seolah-olah baru saja memasukkan jari ke stopkontak bertegangan tinggi (yang, mengingat beberapa eksperimen kopinya, mungkin tidak terlalu jauh dari kenyataan), dan matanya bersinar dengan fanatisme yang biasanya hanya ditemukan pada pemimpin sekte atau orang yang baru saja menemukan diskon besar-besaran untuk kaus kaki berpola alpaka. Kebanggaannya adalah Kopi 'Ledakan Subatomik Pagi Hari', sebuah ramuan yang diklaimnya digiling menggunakan "frekuensi resonansi harmonik kuantum" dan sedikit "debu nebula opsional" yang ia pesan dari katalog yang sangat meragukan. Satu hal yang selalu ia pegang teguh saat meracik mahakaryanya adalah sebuah *sendok takar perak* kusam berukir pola geometris ganjil yang lebih mirip diagram sirkuit alien daripada hiasan. Ia mengklaim sendok itu warisan dari nenek buyutnya yang pernah menjadi juru masak untuk ekspedisi pencarian Atlantis yang gagal total karena kehabisan biskuit.
+
+Tepat di seberang trotoar retak dari 'Sruput Semesta Raya', terdapat entitas yang sama sekali berbeda namun tak kalah anehnya: Gerobak Jamu 'Linu Sirna Permanen (Garansi Tukar Tambah)'. Gerobak reyot ini dikelola oleh Mbah Sri Rejeki Tapi Jarang, seorang wanita sepuh yang keriputnya tampak menyimpan peta menuju peradaban yang hilang atau setidaknya resep rahasia sambal terasi yang legendaris. Mbah Sri jarang tersenyum, lebih sering menatap dunia dengan sorot mata tajam yang seolah mampu menembus lapisan kepura-puraan dan langsung mendeteksi kadar kolesterol jahat seseorang dari jarak sepuluh meter. Di gerobaknya, berjejer botol-botol kaca gelap berisi cairan berwarna misterius dengan nama-nama seperti 'Jamu Kuat Tidur Berdiri', 'Pegal Hilang Jiwa Melayang', dan andalannya, 'Anti Ngantuk Level Dewa tapi Efek Samping Cuma Bersin Polkadot'. Ia menumbuk ramuannya menggunakan lesung batu purba yang, menurut legendanya (yang ia ceritakan sendiri dengan nada datar), pernah digunakan untuk meracik obat penenang bagi seekor naga Jawa yang sedang patah hati.
+
+Kedua usaha ini hidup berdampingan dalam semacam gencatan senjata dingin, saling melirik curiga melintasi lalu lintas pejalan kaki yang terdiri dari orang-orang yang tampak sama-sama membutuhkan kopi kuat *dan* jamu penghilang linu.
+
+## Pelanggan yang Terlalu Berambisi
+
+Masuklah Pak Dimas Kancil. Bukan, namanya tidak ada hubungannya dengan kelicikan hewan pengerat dalam dongeng, melainkan lebih karena kebiasaannya yang gugup dan selalu terlihat seperti baru saja hampir tertabrak sepeda roda tiga. Pak Dimas adalah pegawai rendahan di Dinas Perizinan Hal-Hal Kecil Tapi Ribet, sebuah lembaga birokrasi yang tujuan utamanya tampaknya adalah menciptakan formulir baru untuk setiap formulir yang sudah ada. Hari itu, Pak Dimas menghadapi tumpukan dokumen setinggi Gunung Semeru (versi miniatur, tentu saja) dan membutuhkan dorongan energi yang tidak hanya membangunkannya, tapi juga memberinya kemampuan untuk memahami jargon birokrasi tingkat tinggi dan mungkin sedikit kemampuan telekinesis untuk mengambil staples dari seberang ruangan.
+
+Dengan tekad membara yang biasanya hanya ia tunjukkan saat ada diskon mi instan di warung sebelah kantor, Pak Dimas pertama-tama melangkah ke 'Sruput Semesta Raya'.
+"Satu Ledakan Subatomik, Mas Gempita," pintanya, berusaha terdengar tegas tapi suaranya sedikit bergetar.
+Gempita menyeringai lebar, memperlihatkan gigi yang terlalu putih untuk seseorang yang minum kopi sebanyak itu. "Pilihan yang sangat tercerahkan, Pak Dimas! Anda siap merasakan percepatan partikel dalam aliran darah Anda? Hari ini saya menggunakan biji dari lereng gunung berapi aktif yang dipetik oleh biarawan Shaolin pelompat kuantum!" Gempita mulai meracik kopi dengan gerakan teatrikal, menggunakan *sendok takar perak* keramatnya untuk menuang bubuk kopi berwarna gelap pekat ke dalam porta filter. Mesin espresso mendesis seperti sekumpulan ular kobra yang sedang berdiskusi filsafat.
+
+Beberapa menit kemudian, secangkir cairan hitam pekat yang mengeluarkan aroma seperti campuran ban terbakar dan harapan yang pupus tersaji di depan Pak Dimas. Ia menenggaknya dalam satu tegukan berani. Sensasi pertama adalah seperti disambar petir kecil di ujung lidah, diikuti gelombang energi yang membuatnya merasa bisa berlari maraton sambil menyusun laporan keuangan tiga tahun terakhir secara bersamaan.
+
+Namun, ambisi Pak Dimas tidak berhenti di situ. Ia melirik ke seberang jalan, ke gerobak Mbah Sri. "Mungkin," pikirnya dengan logika yang kini sudah sedikit terdistorsi oleh kafein kuantum, "kombinasi teknologi kopi modern dan kearifan jamu tradisional akan menciptakan sinergi energi super!"
+
+Dengan langkah sedikit limbung tapi penuh semangat baru, ia menyeberang dan menghampiri Mbah Sri. "Mbah, Jamu Anti Ngantuk Level Dewa satu," katanya, kini lebih percaya diri.
+Mbah Sri menatapnya datar. "Habis ngopi di seberang, toh?" tanyanya, nadanya mengandung campuran diagnosis medis dan tuduhan terselubung. "Jangan salahkan jamu saya kalau nanti kuping sampeyan bisa nangkap siaran radio dari planet Neptunus."
+Tanpa menunggu jawaban, Mbah Sri menuangkan cairan hijau keruh dari salah satu botol gelapnya ke dalam cangkir batok kelapa. Aromanya seperti campuran rumput basah, jahe, dan sedikit keputusasaan. Pak Dimas, didorong oleh visi menjadi pegawai paling produktif abad ini, menenggaknya juga. Rasanya... bersahaja. Seperti minum tanah subur yang baru disiram air hujan, tapi dengan sedikit tendangan pedas di akhir.
+
+Untuk sesaat, Pak Dimas merasa luar biasa. Dunia tampak lebih cerah, lebih tajam. Ia merasa otaknya bekerja dengan kecepatan superkomputer. Ia bahkan bersumpah bisa melihat molekul udara di sekitarnya sedang melakukan tarian *line dance* yang cukup rumit. "Berhasil!" serunya dalam hati.
+
+## Efek Samping yang Tidak Tercantum di Brosur
+
+Kejayaan Pak Dimas, seperti kebanyakan kejayaan yang melibatkan kombinasi zat stimulan tak teruji, berumur pendek. Gejala pertama muncul saat ia kembali ke mejanya di Dinas Perizinan Hal-Hal Kecil Tapi Ribet. Setiap kali ia berkedip, ia mendengar suara dentingan lembut *glockenspiel*. Awalnya ia mengira itu suara dari ponsel rekan kerjanya yang memiliki selera nada dering eksotis. Tapi suara itu terus mengikutinya, *cling-cling-cling*, setiap kali kelopak matanya menutup dan membuka.
+
+Lalu datanglah fenomena kaus kaki. Saat ia sedang merasa tenang menyortir formulir KP-07b (Permohonan Izin Mengganti Warna Keset Selamat Datang), kaus kaki katun putih polosnya tampak normal. Namun, ketika atasannya tiba-tiba meminta laporan yang seharusnya baru jatuh tempo minggu depan, gelombang panik melanda Pak Dimas. Dan bersamaan dengan itu, kaus kakinya berubah warna menjadi merah padam yang menyala-nyala. Rekan kerjanya, Bu Endang dari bagian Arsip Dokumen Tak Terbaca, menatapnya heran. "Pak Dimas, kok... kaus kakinya?"
+
+Pak Dimas menunduk dan terbelalak. Ia mencoba menenangkan diri, menarik napas dalam-dalam. Perlahan, warna merah itu memudar menjadi oranye, lalu kuning pucat saat ia berhasil menemukan sedikit ketenangan. Ini aneh. Ini sangat, sangat aneh. Sepanjang hari, kaus kakinya terus berubah warna sesuai fluktuasi emosinya: biru langit saat ia berhasil menemukan staples, hijau lumut saat ia merasa bosan, ungu terong saat ia tak sengaja menumpahkan tinta ke formulir penting, dan bahkan pola polkadot merah muda dan biru saat ia merasa bingung harus makan siang apa.
+
+Puncaknya adalah ketika ia mencoba menjelaskan masalah kaus kakinya kepada Pak Kepala Bagian (yang terkenal tidak punya selera humor dan alergi terhadap hal-hal yang tidak tercantum dalam peraturan resmi). Rasa gugup yang hebat melandanya. Dan saat itulah gejala baru muncul. Kata-katanya keluar terbalik. "Kantor ke pergi saya harus tidak, Pak... eh, maksud saya, kaus kaki ini masalah ada!" ucapnya terbata-bata, sementara kaus kakinya kini menampilkan pola kaleidoskopik yang berputar-putar liar. Pak Kepala Bagian hanya menatapnya dengan pandangan kosong sebelum menyarankan Pak Dimas mengambil cuti sakit untuk "memeriksakan kestabilan pigmen tekstil dan sintaksis verbalnya".
+
+## Investigasi Absurd dan Pertikaian Antar Peracik
+
+Merasa dipermalukan dan sangat bingung (kaus kakinya kini berwarna abu-abu berkabut), Pak Dimas memutuskan untuk kembali ke sumber masalahnya: Gempita Riuh dan Mbah Sri Rejeki Tapi Jarang. Ia mendatangi keduanya secara bersamaan, berdiri di tengah trotoar retak, menunjuk-nunjuk kakinya yang kini menampilkan warna hijau neon stabilo (ia sedang merasa sedikit mual).
+
+"Lihat ini!" seru Pak Dimas. "Kopi Anda dan jamu Anda melakukan sesuatu yang aneh pada saya! Saya mendengar *glockenspiel* setiap berkedip, kaus kaki saya jadi indikator *mood* pribadi, dan saya bicara terbalik kalau gugup!"
+
+Gempita dan Mbah Sri saling pandang dengan sengit.
+"Pasti jamu kuno itu!" tuduh Gempita, mengacungkan *sendok takar perak*-nya seperti senjata. "Mengandung vibrasi astral negatif yang mengganggu medan kuantum serat katun dan pusat bahasa di otak!"
+"Halah, omong kosong!" balas Mbah Sri, mengetuk-ngetukkan alu lesungnya ke gerobak. "Jelas kopi alienmu itu yang salah! Dibuat dari biji hasil rekayasa genetika laboratorium rahasia di Area 51, dicampur pemanis buatan dari antimateri!"
+
+Perdebatan sengit pun terjadi. Gempita mengeluarkan diagram rumit yang katanya menjelaskan "interferensi frekuensi kafein-herbal pada tingkat sub-seluler". Mbah Sri membalas dengan mengutip primbon Jawa kuno tentang "larangan mencampur energi bumi dari jamu dengan energi langit buatan dari kopi sangrai berlebihan". Mereka mulai memeriksa bahan baku masing-masing dengan penuh kecurigaan. Gempita mengendus seikat akar kunyit Mbah Sri seolah itu bahan peledak. Mbah Sri menatap biji kopi Gempita seolah biji itu akan hidup dan menggigitnya.
+
+Pak Dimas, terjebak di tengah, hanya bisa meratapi nasibnya. Kaus kakinya berubah menjadi pola kotak-kotak hitam putih saat ia merasa terjebak dalam situasi catur yang mustahil dimenangkan. Suara *glockenspiel* terus berdentang di telinganya. Fokus investigasi (jika pertikaian tak jelas ini bisa disebut investigasi) terus berputar pada siapa yang salah antara kopi dan jamu (inilah pengalihan fokus yang sempurna), sementara akar masalah sebenarnya sedang tidur siang dengan damai di bawah gerobak jamu.
+
+Mereka mencoba merekonstruksi kejadian. Pak Dimas disuruh minum kopi lagi (hanya sedikit), lalu jamu lagi (juga sedikit). Hasilnya? Kaus kakinya berubah menjadi pola kamuflase hutan tropis, dan ia mulai menyanyikan lagu iklan deterjen tahun 80-an secara spontan. Jelas tidak membantu. Gempita memeriksa *sendok takar perak*-nya, mengagumi ukirannya yang rumit. Mbah Sri mengelus lesung batunya, bergumam tentang "energi leluhur". Tak ada yang memperhatikan seekor kucing belang tiga gembul yang menguap malas di bawah gerobak Mbah Sri.
+
+## Pencerahan Berbulu dan Resolusi Kaus Kaki
+
+Ketegangan mencapai puncaknya. Gempita mengangkat mesin penggiling kopi kecilnya, siap melemparkannya. Mbah Sri menggenggam alu lesungnya erat-erat. Pak Dimas menutup mata, siap mendengar bentrokan epik antara teknologi kopi dan tradisi jamu (dan mungkin suara *glockenspiel* yang lebih keras).
+
+Tiba-tiba, seekor makhluk berbulu melompat ke atas meja darurat tempat mereka meletakkan sisa-sisa kopi dan jamu. Itu adalah Belang Telon Hipnotis, kucing kesayangan Mbah Sri yang namanya sesuai dengan kemampuannya menatap kosong hingga membuat orang lupa di mana mereka memarkir kendaraan. Dengan santai, Belang Telon menjilat sedikit sisa jamu hijau keruh yang tumpah di meja. Kemudian, seolah tak terjadi apa-apa, ia berjalan mendekati Pak Dimas dan menggesek-gesekkan badannya dengan manja ke celana panjang Pak Dimas, tepat di dekat pergelangan kakinya.
+
+Seketika itu juga, terjadi reaksi berantai yang spektakuler. Kaus kaki Pak Dimas yang tadinya berpola kamuflase mendadak meledak dalam pola tartan psikedelik berwarna ungu, oranye, dan hijau limau yang menyilaukan. Dan dari mulut Pak Dimas, bukan kata-kata terbalik atau lagu iklan, melainkan suara klakson kapal feri yang keras dan menggema: "TUUT! TUUUUT!"
+
+Gempita menurunkan penggiling kopinya. Mbah Sri melepaskan alu lesungnya. Keduanya menatap Pak Dimas, lalu ke kucing, lalu kembali ke Pak Dimas yang masih mengeluarkan suara "TUUT!" dengan wajah kaget.
+
+Dalam momen keheningan canggung yang hanya dipecahkan oleh suara klakson Pak Dimas yang mulai mereda, sebuah teori mulai terbentuk di benak Mbah Sri yang tajam (meskipun ia takkan mengakuinya). Ia teringat bahwa Belang Telon memiliki alergi aneh terhadap salah satu herbal langka dalam Jamu Anti Ngantuk Level Dewa – herbal yang sama yang secara tidak sengaja sedikit tumpah tadi. Ia juga samar-samar mencium bau logam aneh dari *sendok takar perak* Gempita saat mereka berdebat tadi. Mungkinkah...?
+
+"Tunggu sebentar," kata Mbah Sri pelan, menatap sendok takar Gempita, lalu ke Belang Telon, lalu ke kaus kaki Pak Dimas yang kini mulai memudar menjadi pola zebra berwarna pastel. "Sendokmu itu... terbuat dari apa, Gempita?"
+Gempita mengangkat bahu. "Entahlah. Warisan. Kata nenek buyut sih dari 'bintang jatuh' yang mendarat di kebun belakang rumahnya."
+Mbah Sri manggut-manggut perlahan. "Dan kucing saya ini," lanjutnya, menunjuk Belang Telon yang kini menjilati bulunya dengan acuh tak acuh, "alergi pada akar *Widoro Payung Senja* yang ada di jamu saya."
+
+Potongan-potongan puzzle absurd itu mulai menyatu. Bukan kopi itu sendiri. Bukan jamu itu sendiri. Bahkan bukan kombinasi keduanya. Masalahnya adalah:
+1.  Kucing Belang Telon alergi terhadap jamu.
+2.  Sendok takar Gempita terbuat dari logam meteorit aneh yang meninggalkan residu mikroskopis pada cangkir kopi Pak Dimas.
+3.  Residu logam meteorit ini, entah bagaimana, bereaksi dengan alergen dari bulu kucing (yang telah terkontaminasi jamu) ketika kucing menggesekkan diri ke celana Pak Dimas (yang mungkin masih ada sedikit serbuk kopi 'Ledakan Subatomik').
+4.  Reaksi sub-molekuler-alergi-antarspesies-logam-meteorik inilah yang menyebabkan fenomena kaus kaki berwarna, suara *glockenspiel* (yang mungkin merupakan frekuensi resonansi logam meteorit yang teraktivasi), dan gangguan pusat bahasa saat gugup (efek samping yang benar-benar acak dan tidak bisa dijelaskan).
+
+Gempita dan Mbah Sri saling pandang, kali ini bukan dengan permusuhan, melainkan dengan rasa malu yang canggung. Mereka hampir saja berperang gara-gara alergi kucing dan sendok luar angkasa.
+
+Sebagai tanda perdamaian (dan mungkin untuk menutupi rasa malu), mereka memutuskan berkolaborasi. Menciptakan minuman baru yang mengerikan bernama "Kopi Jamu Harmoni Semesta Kaus Kaki". Rasanya? Persis seperti deskripsinya: perpaduan aneh antara kopi pahit, jamu bersahaja, dan aroma samar kaus kaki katun yang baru dipakai. Anehnya, minuman ini cukup laku, terutama di kalangan seniman abstrak dan orang-orang yang suka tantangan kuliner ekstrem.
+
+Pak Dimas? Ia mendapatkan kompensasi berupa pasokan kaus kaki putih polos seumur hidup (yang untungnya tidak berubah warna lagi setelah ia rajin mencuci celananya dan menghindari kontak fisik dengan Belang Telon) dan voucher kursus meditasi mengendalikan suara internal (terutama suara klakson kapal feri). Ia tidak pernah lagi mencoba mencampur stimulan, dan memutuskan bahwa energi yang cukup untuk melewati hari di Dinas Perizinan Hal-Hal Kecil Tapi Ribet mungkin bisa didapat dari tidur cukup dan sesekali mengonsumsi biskuit jahe. Meskipun, terkadang, saat ia sangat lelah, ia bersumpah masih mendengar dentingan *glockenspiel* yang sangat samar.
+
+---
+**Illustration:** "A whimsical, slightly chaotic scene: A man (Pak Dimas) stands in shock, his socks displaying a wild psychedelic tartan pattern, emitting a faint 'TOOT!' sound effect bubble. Flanking him, a hyperactive barista (Gempita) holding a strange coffee grinder and an old woman (Mbah Sri) holding a pestle look sheepishly at a fat, three-colored cat (Belang Telon) nonchalantly licking spilled green liquid off a makeshift table between them. In the background, a quirky coffee shop ('Sruput Semesta Raya') clashes with a rickety traditional herbal medicine cart ('Jamu Linu Sirna'). Gempita holds a strange, intricately carved silver measuring spoon. The overall style is cartoonish and absurd, reminiscent of Douglas Adams' humor."

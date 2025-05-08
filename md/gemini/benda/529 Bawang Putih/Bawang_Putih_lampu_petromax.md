@@ -1,0 +1,108 @@
+# Gejolak Aroma Gasolin dan Umbi Tunggal
+
+Gang Seroja bukanlah tempat yang akan Anda temukan di peta wisata mana pun, kecuali mungkin peta wisata yang secara spesifik didedikasikan untuk gang-gang sempit yang dihuni oleh orang-orang dengan obsesi yang sangat, sangat spesifik. Di Gang Seroja, kehidupan berputar mengelilingi dua pilar peradaban lokal: umbi agung yang dikenal sebagai Bawang Putih varietas "Tunggal Berkabut", dan sumber penerangan mulia, lampu petromax model "Terang Benderang 78X".
+
+Menurut catatan tak resmi—yang sebagian besar bersumber dari gumaman Pak RT Sugondo di pos ronda sambil mengunyah keripik singkong basi, jadi tingkat akurasinya mungkin sedikit… fleksibel—setiap kepala keluarga di Gang Seroja wajib hukumnya memiliki setidaknya tiga siung Tunggal Berkabut yang dipajang di jendela depan (konon untuk menangkal roh jahat dan sales panci) dan satu unit Terang Benderang 78X yang siap dinyalakan saat pemadaman listrik atau sekadar untuk pamer tingkat kecerahan pada malam Minggu. Mengapa dua benda ini? Mengapa bukan, katakanlah, koleksi tutup botol limun atau seni melipat struk belanja? Pertanyaan semacam itu dianggap tabu, setara dengan mempertanyakan hukum gravitasi atau mengapa kucing selalu mendarat dengan kakinya (kecuali jika dijatuhkan dengan roti bermentega di punggungnya, sebuah eksperimen yang untungnya belum pernah dicoba di Gang Seroja, setidaknya secara terbuka).
+
+## Episentrum Persaingan Aromatik
+
+Di jantung pusaran obsesi bawang-dan-lampu ini bersemayamlah dua titan lokal, dua kutub magnetik yang definisinya adalah rivalitas abadi: Pak Sobirin dan Bu Laksmi. Pak Sobirin, seorang pensiunan pegawai bagian pengarsipan surat-surat tidak penting di kantor kelurahan, mendedikasikan masa purnabaktinya untuk membudidayakan Tunggal Berkabut dengan tingkat kemurnian yang, menurut klaimnya sendiri, mendekati kesempurnaan surgawi. Kebun kecil di petak tanah seukuran keset selamat datang miliknya adalah laboratorium alkimia bawang putih, tempat ia berbisik pada umbi-umbinya, menyanyikan lagu nina bobo, dan (menurut gosip yang beredar) sesekali memijatnya dengan minyak kelapa murni.
+
+Di seberang gang, mendiami rumah dua lantai bercat kuning gading yang sedikit mencolok dibandingkan rumah-rumah lain yang lebih memilih warna ‘debu praktis’, adalah Bu Laksmi. Seorang janda mendiang pengusaha minyak jelantah sukses, Bu Laksmi adalah Ratu Petromax Gang Seroja. Koleksinya mencakup berbagai model Terang Benderang, dari edisi pertama yang legendaris hingga prototipe 78X-Turbo yang konon bisa menerangi lapangan bola standar FIFA. Mahkotanya adalah sebuah petromax antik, warisan dari kakek buyutnya yang seorang kolektor barang aneh, model "Terang Benderang 78X Edisi Capung Langka". Lampu ini tidak hanya berkilauan lebih terang (atau setidaknya Bu Laksmi bersikeras begitu), tapi juga memiliki ukiran logam halus berbentuk capung dengan empat sayap di bagian tangki kuninganannya. Detail yang tampak sepele, mungkin, seperti motif bunga di teko teh atau jumlah lubang di saringan santan. Siapa sangka ukiran capung itu akan menjadi lebih penting daripada, katakanlah, rem darurat di sepeda Pak RT? Tapi narator ini, yang menyaksikan semuanya dari jendela lantai dua sambil pura-pura menyiram kaktus, cenderung melompat ke kesimpulan. Mungkin ukiran itu hanya… ukiran. Kita lihat saja nanti.
+
+Pak RT Sugondo, dalam kapasitasnya sebagai pengamat lingkungan (baca: tukang gosip utama), sering berujar bahwa persaingan antara Sobirin dan Laksmi adalah bumbu kehidupan Gang Seroja. "Tanpa mereka berdua saling sindir soal kualitas bawang dan lumen lampu," katanya suatu kali sambil menyeruput kopi instan, "gang ini bakal sepi kayak kuburan pas hari kerja." Sedikit yang ia tahu, atau mungkin sengaja ia abaikan demi menjaga narasi dramatisnya, bahwa ‘bumbu’ itu akan segera berubah menjadi sesuatu yang jauh lebih… menyengat.
+
+## Malam Panjang Beraroma Bencana
+
+Semuanya dimulai pada Selasa Kliwon, malam yang menurut kalender Jawa paling cocok untuk memulai hal baru atau, dalam kasus Gang Seroja, memulai kekacauan baru. Saat bulan menggantung seperti koin perak usang di langit yang mendung, sebuah aroma asing mulai merayap masuk ke dalam gang. Bukan aroma bawang putih segar yang tajam dan menggugah selera. Bukan pula bau minyak tanah yang khas dari lampu petromax yang baru dinyalakan. Ini adalah sesuatu yang lain. Sesuatu yang… ofensif.
+
+Deskripsi terbaik yang bisa dirangkum dari kesaksian warga yang hidungnya masih berfungsi normal (beberapa sudah kebal karena terlalu sering mencium bawang dan minyak tanah) adalah: perpaduan antara bawang putih yang sudah melewati masa jayanya, difermentasi paksa dalam rendaman minyak tanah bekas servis motor, dengan *aftertaste* samar kaus kaki atlet yang lupa dicuci selama seminggu. Aroma itu begitu kuat, begitu menusuk, hingga mampu membangunkan Pak Sastro dari tidurnya yang terkenal lelap (ia pernah tidur melewati tiga kali gempa bumi skala kecil dan satu kali kunjungan paksa penagih utang).
+
+Pintu-pintu terbuka serentak. Warga berhamburan keluar, piyama dan sarung berkibar ditiup angin malam yang kini terasa tercemar. Jari-jari mulai menunjuk. Tuduhan beterbangan lebih cepat dari lalat di pasar ikan.
+
+"Laksmi! Pasti kau! Kau sengaja membakar sampah busukmu dekat kebun bawangku!" raung Pak Sobirin, wajahnya merah padam, lebih karena marah daripada efek aroma misterius itu. Tangannya menggenggam erat sebuah sekop kecil, seolah siap menggali parit pertahanan di depan rumahnya.
+
+"Sembarangan!" balas Bu Laksmi dari balkon lantai duanya, suaranya melengking seperti rem sepeda yang butuh oli. Ia menunjuk ke arah lampu petromax antik kesayangannya yang baru saja ia poles hingga berkilau. "Justru kau, Sobirin, yang sengaja membakar bawang-bawang gagal panenmu itu! Kau iri karena petromax capungku ini baru saja menang kontes ‘Kilau Malam Gang Seroja’ tingkat RT!" (Kontes yang pesertanya hanya dia dan tidak ada jurinya selain dirinya sendiri).
+
+Pak RT Sugondo, mencoba menengahi dengan wibawa seorang pemimpin yang bingung, hanya bisa menggaruk-garuk kepalanya yang tidak gatal. "Sabar, sabar, Bapak-bapak, Ibu-ibu… Mungkin ini hanya… angin malam. Ya, angin malam pembawa aroma tak terduga. Mungkin dari pabrik tahu di kecamatan sebelah? Atau… mungkin ada konspirasi dari penjual parfum merek ‘Eau de Comberan’ yang ingin menjatuhkan pamor wangi alami gang kita?" Teorinya disambut dengan tatapan kosong dan dengusan kolektif. Jelas sekali, Pak RT lebih berbakat dalam mengonsumsi keripik daripada menyelesaikan misteri olfaktori. Narator ini, dari ketinggian yang aman, hanya bisa mencatat dalam buku harian mentalnya: *Selasa Kliwon. Aroma aneh. Potensi perang saudara skala gang. Catatan: Beli masker gas besok.*
+
+## Eskalasi Absurditas dan Komite Tak Berguna
+
+Bau menyengat itu tidak menghilang. Ia datang dan pergi sesuka hati, biasanya muncul tepat saat makan malam atau ketika episode terbaru sinetron kesayangan warga dimulai. Dan bersamaan dengan bau itu, mulailah terjadi keanehan-keanehan lain yang membuat logika menyerah dan pergi berlibur ke tempat yang lebih rasional.
+
+Kucing-kucing di Gang Seroja, yang biasanya dikenal karena kemalasan dan kemampuan tidur di posisi paling tidak nyaman, tiba-tiba mengembangkan hobi baru: berjalan mundur. Mereka melakukannya dengan gaya yang anggun, seolah sedang mengikuti kursus dansa Cha-Cha-Cha terbalik. Lalu, jam dinding di rumah-rumah mulai menunjukkan gejala pemberontakan waktu; jarum detik berputar melawan arah jarum jam, seolah mencoba mengulang kembali masa lalu yang (mungkin) lebih wangi.
+
+Puncak keanehan terjadi di gubuk reyot milik Pak Dibyo, seorang pensiunan teknisi radio amatir yang kini lebih banyak menghabiskan waktu merakit teori konspirasi dari potongan koran bekas dan sinyal radio acak. Radio ham antik miliknya, sebuah perangkat penuh tombol dan kabel yang tampak seperti bisa meledak kapan saja, mulai menangkap transmisi aneh setiap kali bau menyengat itu muncul. Bukan kode morse, bukan siaran berita luar negeri, tapi suara yang terdengar persis seperti dua ekor bebek sedang terlibat dalam perdebatan sengit mengenai dualisme Cartesian.
+
+"Yang satu bilang 'Cogito Ergo Sum'," lapor Pak Dibyo dengan mata berbinar-binar pada rapat darurat warga yang diadakan di pos ronda (yang kini beraroma campuran kopi, keripik, dan Eau de Comberan samar). "Yang satu lagi menyahut 'Quack! Itu simplistis! Bagaimana dengan pengalaman sensorik subjektif, hah?' Filsafat tingkat tinggi, ini!"
+
+Keputusasaan mulai melanda Gang Seroja. Pak RT Sugondo, merasa tekanannya setara dengan memimpin misi pendaratan di bulan dengan anggaran seadanya, akhirnya membentuk "Tim Investigasi Aroma Tak Sedap Gang Seroja" atau TIATS. Tim ini beranggotakan dirinya sendiri, Pak Sobirin (karena dia paling vokal soal bawang), Bu Laksmi (karena dia paling vokal soal lampu), Pak Dibyo (karena dia punya radio bebek filosofis), dan Bu Parmi, penjual gado-gado yang dipilih karena dianggap netral dan punya penciuman tajam (untuk membedakan bumbu kacang segar dan basi).
+
+Rapat pertama TIATS berlangsung kacau balau. Alih-alih membahas strategi penyelidikan, mereka menghabiskan dua jam berdebat tentang:
+1.  Desain logo TIATS (Pak Sobirin mengusulkan gambar bawang putih bersayap, Bu Laksmi menuntut siluet petromax, Pak Dibyo ingin logo alien memegang bebek).
+2.  Warna seragam resmi (Hijau stabilo vs. Oranye menyala).
+3.  Siapa yang berhak memegang notulen rapat (berakhir dengan kertas notulen sobek jadi dua).
+
+Sementara TIATS sibuk dengan birokrasi internal mereka yang absurd, narator ini—mari kita sebut saja saya, pengamat dari jendela lantai dua—mulai mengembangkan teori sendiri. Mungkinkah ini semua hanyalah halusinasi massal akibat terlalu banyak menghirup uap minyak tanah dan senyawa sulfur dari bawang putih? Atau jangan-jangan, Pak RT benar soal konspirasi parfum, tapi targetnya bukan gang kita, melainkan hidung para dewa lokal yang marah karena persembahan sesajennya kurang variatif? Teori bebek filosofis Pak Dibyo juga menarik, meskipun saya lebih curiga itu hanya gangguan dari stasiun radio negara tetangga yang sedang menyiarkan drama radio eksperimental. Fokus utama warga yang terus menyalahkan Sobirin atau Laksmi terasa seperti menonton dua orang berdebat siapa yang kentut di lift yang macet; mungkin menarik sesaat, tapi jelas mengalihkan perhatian dari masalah sebenarnya: bagaimana cara keluar dari lift (atau dalam kasus ini, dari kepungan bau busuk).
+
+## Secercah Cahaya (dan Umbi) di Ujung Gang
+
+Di tengah kebuntuan investigasi TIATS dan semakin anehnya perilaku fauna dan flora (tanaman cabai Bu Parmi mulai menghasilkan buah berbentuk tanda tanya), secercah harapan muncul dari dua sumber yang tak terduga.
+
+Pertama, Pak Dibyo. Terobsesi dengan suara bebek filosofisnya, ia mulai mencoba melacak sumber sinyal menggunakan peralatan buatannya sendiri: sebuah helm proyek bekas yang ditempeli antena dari kumpulan sendok dan garpu makan, dihubungkan ke radionya dengan kabel telepon bekas. Berjalan terseok-seok di sepanjang gang sambil memutar-mutar kepalanya seperti burung hantu mekanik, ia menyadari bahwa sinyal terkuat—suara 'Quack! Eksistensi mendahului esensi!'—selalu mencapai puncaknya ketika ia berada di dekat rumah Bu Laksmi. Lebih spesifik lagi, ketika lampu petromax antik berukiran capung bersayap empat itu sedang menyala terang benderang di terasnya. Awalnya ia mengira Bu Laksmi diam-diam memelihara bebek intelektual di bawah tempat tidurnya, sebuah teori yang ia simpan untuk dirinya sendiri karena kedengarannya terlalu… normal untuk standar Gang Seroja.
+
+Kedua, datang dari seorang bocah ingusan bernama Udin Kecil (disebut demikian karena ada tiga Udin lain di gang itu, dan dia yang paling pendek). Saat sedang bermain kelereng di dekat kebun mini Pak Sobirin, salah satu kelerengnya menggelinding ke bawah rumpun Bawang Tunggal Berkabut. Ketika Udin Kecil meraih kelerengnya, ia melihat sesuatu yang aneh. Beberapa siung bawang putih terbesar di rumpun itu—bawang-bawang kebanggaan Pak Sobirin—tampak… berdenyut. Pelan, tapi jelas terlihat di bawah sinar bulan sabit yang berhasil menyelinap di antara awan polusi tipis. Denyutannya ritmis, seolah bawang itu memiliki detak jantung sendiri. Udin Kecil, yang imajinasinya lebih sering diisi oleh monster di bawah tempat tidur daripada fenomena agrikultural aneh, segera berlari pulang sambil berteriak tentang "bawang zombi".
+
+Tentu saja, ketika Udin Kecil menceritakan penemuannya kepada orang dewasa (termasuk narator ini, yang kebetulan sedang di luar, pura-pura mencari sinyal Wi-Fi tetangga), ceritanya dianggap sebagai bualan anak kecil yang terlalu banyak makan permen. "Bawang berdenyut? Hahaha, ada-ada saja kau, Din," kata Pak RT sambil menepuk kepala Udin. "Mungkin matamu kelilipan debu. Atau mungkin itu hanya… efek cahaya bulan pada embun pagi?" Bahkan Pak Sobirin, sang empunya bawang, hanya tertawa gugup, meskipun raut wajahnya menyiratkan sedikit keraguan. *Mungkinkah pupuk kompos eksperimental barunya yang dicampur serbuk meteorit palsu dari toko online itu punya efek samping tak terduga?* pikirnya dalam hati.
+
+Narator ini? Saya mencatatnya dalam buku harian mental: *Kamis Legi. Laporan bawang berdenyut dan sinyal bebek filosofis dari arah rumah Laksmi. Kemungkinan: 1) Halusinasi massal makin parah. 2) Pak Dibyo salah setel frekuensi radionya. 3) Udin Kecil butuh kacamata. 4) Kombinasi absurd dari lampu antik dan bawang aneh adalah penyebabnya? Teori terakhir ini terlalu masuk akal untuk Gang Seroja, jadi kemungkinan besar salah.* Ah, betapa naifnya saya saat itu.
+
+## Pengungkapan Besar di Bawah Cahaya Capung
+
+Dipicu oleh rasa penasaran yang mengalahkan rasa takut dianggap gila (sesuatu yang sudah sering ia alami), Pak Dibyo memutuskan untuk melakukan investigasi langsung. Dengan helm antena sendok-garpunya terpasang erat, ia mendekati rumah Bu Laksmi pada malam berikutnya, tepat saat lampu petromax capung dinyalakan untuk "mengusir energi negatif" (dan secara tidak sengaja memanggil bebek filosofis).
+
+Kebetulan, Pak Sobirin juga sedang berada di luar, membawa salah satu bawang "berdenyut"-nya yang ia bungkus dengan kain beludru merah (untuk menjaga ‘martabat’ sang umbi, katanya). Ia berniat mengkonfrontasi Bu Laksmi sekali lagi, kali ini dengan bukti fisik (meskipun bukti itu sendiri sangat aneh).
+
+Pertemuan tak sengaja di depan teras Bu Laksmi itu menjadi momen pencerahan—secara harfiah dan kiasan. Begitu Pak Sobirin yang membawa bawang berdenyut itu mendekati radius pancaran cahaya dari petromax capung Bu Laksmi, tiga hal terjadi hampir bersamaan:
+1.  Lampu petromax itu mulai bersenandung pelan, nada rendah yang bergetar di udara. Ukiran capung bersayap empatnya tampak berkilauan dengan intensitas yang tidak wajar.
+2.  Bawang putih di tangan Pak Sobirin mulai berdenyut lebih kencang, hampir seperti jantung kelinci yang ketakutan, dan mengeluarkan aura kehijauan samar.
+3.  Radio Pak Dibyo meledak dengan suara statik yang memekakkan telinga, diikuti oleh satu pekikan ‘QUAAAACK!’ terakhir yang sangat keras, sebelum akhirnya mati total.
+
+Bu Laksmi, yang keluar karena mendengar keributan, ternganga melihat pemandangan itu. Pak RT Sugondo, yang kebetulan lewat dalam patroli malamnya (mencari sumber keripik baru), menjatuhkan senternya. Bahkan kucing-kucing yang sedang berjalan mundur serempak berhenti sejenak, tampak bingung.
+
+Setelah keheningan yang canggung (hanya dipecah oleh suara dengung lampu dan denyut bawang), Pak Dibyo, dengan wajah penuh jelaga dari radionya yang berasap, mulai merangkai potongan puzzle yang absurd itu.
+
+"Ini… ini bukan sekadar lampu antik, Bu Laksmi!" serunya, menunjuk petromax capung itu dengan sendok yang masih menempel di helmnya. "Ini… ini pemancar! Frekuensi ultra-rendah! Saya pernah baca di majalah ‘Konspirasi Mingguan’ edisi lawas! Ukiran capung ini bukan hiasan, tapi semacam… antena fraktal! Dan sumbunya!" Ia mencondongkan tubuhnya, mengendus-endus sumbu lampu yang menyala. "Ini bukan sumbu biasa! Baunya aneh… seperti lumut yang tumbuh di sisi gelap bulan!"
+
+Bu Laksmi tampak tersinggung. "Lumut bulan? Enak saja! Ini sumbu impor kualitas super, beli di toko online terpercaya!"
+
+"Dan bawang ini!" lanjut Pak Dibyo, beralih ke Pak Sobirin. "Bawang Tunggal Berkabut Anda, Pak Sobirin! Tanah di Gang Seroja ini pasti punya kandungan mineral aneh, sisa-sisa peradaban kuno atau… tumpahan limbah pabrik baterai purba! Itu membuat bawang Anda memiliki sifat resonansi piezoelektrik terhadap frekuensi yang dipancarkan lampu itu!"
+
+"Piezo-apa?" tanya Pak Sobirin, memeluk bawangnya protektif.
+
+"Intinya," simpul Pak Dibyo, mengabaikan kebingungan di sekitarnya, "Ketika lampu ini menyala dengan sumbu ‘lumut bulan’-nya, ia memancarkan gelombang aneh. Gelombang itu kemudian diamplifikasi oleh bawang Anda yang beresonansi. Interaksi energi ini menciptakan… semacam gangguan realitas skala mikro! Bau menyengat itu adalah produk sampingan dari molekul udara lokal yang terionisasi secara tidak wajar! Kucing jalan mundur, jam berputar terbalik, bebek filosofis di radio saya… itu semua efek samping dari medan energi kacau ini!"
+
+Keheningan kembali menyelimuti gang. Penjelasan Pak Dibyo begitu detail, begitu percaya diri, dan begitu absurd sehingga tidak ada yang berani membantahnya. Mungkin karena mereka tidak mengerti setengah dari kata-katanya, atau mungkin karena penjelasan itu, dalam konteks Gang Seroja, terdengar… masuk akal.
+
+Narator ini? Saya harus mengakui, teori saya tentang parfum dan halusinasi massal terdengar sangat membosankan sekarang. Saya salah. Sangat salah. Tapi setidaknya, persaingan Sobirin-Laksmi memang *memperburuk* situasi, kan? Mereka menyalakan lampu dan menanam bawang itu dengan penuh semangat kompetitif. Jadi, saya tidak sepenuhnya salah. Ya, kan? (Buku harian mental: *Jumat Pahing. Misteri terpecahkan. Penyebab: Fisika kuantum absurd melibatkan lampu capung, bawang berdenyut, dan kemungkinan lumut bulan. Catatan: Perlu merevisi pemahaman saya tentang hukum alam.*)
+
+## Solusi Pasta Gigi dan Perdamaian yang Rapuh
+
+Jadi, apa solusinya? Membuang lampu antik berharga itu? Mencabut semua Bawang Tunggal Berkabut yang menjadi ikon gang? Ide-ide itu sama tidak masuk akalnya dengan penyebab masalah itu sendiri bagi warga Gang Seroja. Itu seperti meminta orang Inggris berhenti minum teh atau orang Italia berhenti bicara dengan tangan.
+
+Setelah perdebatan sengit lainnya (kali ini tentang apakah ‘piezoelektrik’ bisa dimakan), mereka mencapai konsensus yang hanya bisa lahir di Gang Seroja. Solusinya ditemukan secara tidak sengaja oleh Udin Kecil, yang saat itu sedang menyikat giginya di teras sambil mengamati orang dewasa berdebat. Iseng, ia mengoleskan sedikit pasta gigi rasa stroberi ke salah satu bawang berdenyut yang diletakkan Pak Sobirin di tanah. Ajaibnya, denyutan bawang itu melambat, dan aura hijaunya meredup.
+
+"Pasta gigi!" seru Pak Dibyo, matanya berbinar lagi. "Tentu saja! Kandungan fluoride dan *mild abrasive*-nya pasti menetralisir resonansi piezoelektrik aneh itu! Atau mungkin… stroberinya?"
+
+Dan begitulah solusi ditemukan. Lampu petromax capung hanya boleh dinyalakan pada malam-malam tertentu (setelah konsultasi rumit dengan kalender Jawa, fase bulan, dan jadwal siaran ulang drama radio bebek filosofis). Dan setiap Bawang Tunggal Berkabut yang menunjukkan tanda-tanda "aktivitas" harus segera diolesi dengan pasta gigi rasa stroberi (merek tertentu masih menjadi perdebatan sengit).
+
+Aroma menyengat itu menghilang. Kucing-kucing kembali berjalan maju (meskipun beberapa masih terlihat sedikit bingung). Jam dinding kembali patuh pada hukum waktu universal. Radio Pak Dibyo kembali menangkap siaran berita cuaca biasa (yang jujur saja, kurang menarik dibandingkan bebek filosofis).
+
+Apakah kedamaian akhirnya tercipta di Gang Seroja? Yah, semacam. Pak Sobirin dan Bu Laksmi tidak lagi berperang soal kualitas bawang atau kecerahan lampu. Sekarang mereka berdebat tentang merek pasta gigi stroberi mana yang paling efektif dan memiliki aroma paling serasi dengan Bawang Tunggal Berkabut. Persaingan hanya berganti medan perang, dari hortikultura dan iluminasi ke kebersihan mulut umbi-umbian.
+
+Pak RT Sugondo, dalam pidato penutupan kasus ini (yang ia sampaikan sambil mengunyah keripik rasa baru: bawang-pasta gigi), menyatakan bahwa ini adalah bukti ketahanan dan kecerdikan warga Gang Seroja. Ia juga menambahkan bahwa pentingnya menjaga kebersihan (bawang) tidak boleh diremehkan.
+
+Dan narator ini? Saya masih di sini, di jendela lantai dua, mengamati semuanya sambil pura-pura menyiram kaktus. Gang Seroja mungkin sudah bebas dari aroma aneh, tapi absurditasnya tetap menguar pekat di udara, lebih kental dari bau minyak tanah dan bawang putih. Dan sesekali, saat angin malam berhembus sedikit aneh, saya masih setengah berharap mendengar suara 'Quack!' samar dari radio Pak Dibyo. Mungkin saja, hanya mungkin.
+
+---
+**Illustration:** "An absurdly chaotic scene in a narrow Indonesian alleyway at night. In the center, a man (Pak Dibyo) wearing a makeshift helmet made of a cooking pot adorned with spoon and fork antennas, holding a smoking, broken vintage radio. Next to him, another man (Pak Sobirin) nervously holds a large, glowing green garlic bulb that seems to pulse faintly. Nearby, a woman (Bu Laksmi) stands proudly beside an antique brass pressure lantern (petromax) lit brightly, featuring an intricate engraving of a four-winged dragonfly that also seems to glow strangely. Confused neighbors in pajamas and sarongs watch the spectacle, while several cats in the background are inexplicably walking backward. The overall mood is comedic chaos under the dim moonlight."

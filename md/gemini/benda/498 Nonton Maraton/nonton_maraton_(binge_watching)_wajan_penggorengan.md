@@ -1,0 +1,42 @@
+# Sesi Nonton Sampai Wajan Berdansa
+
+## Sebuah Komitmen yang Dipertanyakan Kewarasannya
+
+Budi Prasetiyo bukanlah tipe orang yang setengah-setengah. Jika dia memutuskan untuk melakukan sesuatu, dia akan melakukannya dengan totalitas yang seringkali berbatasan—atau lebih tepatnya, melompati pagar pembatas—dengan obsesi murni. Contoh terbaru adalah keputusannya untuk menaklukkan mahakarya televisi tujuh musim, "Kronik Ksatria Kentang", dalam satu sesi maraton nonton tunggal. Tujuh musim. Seratus dua puluh delapan episode. Estimasi kasar menempatkan durasi totalnya di sekitar empat hari non-stop, jika mengabaikan kebutuhan biologis dasar seperti makan, tidur, dan mempertanyakan pilihan hidup.
+
+Apartemen Budi, sebuah ruang yang biasanya bisa digambarkan sebagai 'minimalis fungsional jika Anda seorang mahasiswa yang sangat miskin', kini bertransformasi menjadi sarang penimbun bungkus camilan dan kaleng minuman energi. Di tengah kekacauan terorganisir ini, Budi duduk terbenam di sofa, matanya terpaku pada layar, menyerap setiap plot twist kentang dan intrik umbi-umbian. Di sudut lain ruangan, di dapur yang remang-remang, tergeletak sebuah wajan penggorengan besi cor. Tua, berat, dan dilapisi patina misterius yang mungkin berasal dari sisa telur dadar tahun lalu atau, siapa tahu, debu kosmik purba. Wajan itu sudah ada di sana sejak Budi pindah, peninggalan penghuni sebelumnya yang selera masaknya tampaknya terbatas pada 'gosong' dan 'sangat gosong'. Untuk saat ini, wajan itu hanyalah bagian dari lanskap domestik Budi yang terlupakan. Atau begitulah pikirnya.
+
+## Fase Delirium Pertama yang Beraroma Kafein
+
+Memasuki jam kedelapan belas, realitas mulai terasa seperti konsep yang dinegosiasikan. Dunia Budi menyempit menjadi cahaya layar dan narasi heroik Sir Reginald Kentang Emas melawan pasukan Lobak Merah Barbar. Dia mulai melihat detail-detail yang mencurigakan. Apakah kumis Kepala Suku Lobak itu sedikit bergerak sendiri di adegan sebelumnya? Dan bukankah warna jubah Sir Reginald tadi hijau zamrud, bukan biru royal? "Mungkin efek pencahayaan," gumam Budi pada dirinya sendiri, atau mungkin pada tumpukan bungkus keripik di sebelahnya. Dia tidak yakin lagi siapa audiensnya.
+
+Kebutuhan akan kafein menjadi setara dengan kebutuhan oksigen. Dengan gerakan robotik yang dipelajari dari karakter android pelayan di musim ketiga, Budi bangkit menuju dapur. Saat melewati kompor, matanya secara tidak sengaja menangkap kilatan aneh dari permukaan wajan penggorengan. Kilatan itu tampak... berdenyut? Samar, tapi ada. Disertai bunyi *cling* lembut, seolah wajan itu baru saja menyelesaikan sebuah pemikiran penting. "Kurang tidur," diagnosis Budi cepat, sambil menuangkan bubuk kopi instan langsung ke mulutnya dan menenggaknya dengan air keran. Efisiensi adalah kunci dalam maraton seperti ini. Wajan berdenyut? Absurd. Jelas produk sampingan dari otak yang digoreng oleh plot kentang dan kafein dosis tinggi.
+
+## Interupsi yang Mengganggu dan Logam yang Gelisah
+
+Gangguan pertama datang dalam bentuk dering telepon yang menusuk keheningan dramatis episode pengepungan Kastil Brokoli. Itu pasti Pak Hardiman, bosnya, menanyakan laporan yang seharusnya selesai tiga hari lalu. Budi mengabaikannya. Prioritas. Sir Reginald dalam bahaya. Saat dering telepon berhenti, Budi bersumpah dia mendengar suara *krieeet* pelan dari arah dapur. Seperti logam menggesek logam. Dia menoleh. Wajan itu masih di tempatnya, tampak sama tidak berbahayanya seperti biasanya. Mungkin hanya suara pipa air tua. Atau tikus. Atau tikus yang sedang memperbaiki pipa air tua. Logis.
+
+Gangguan kedua adalah bel pintu. Siapa pula yang bertamu jam tiga pagi? Mungkin petugas sensus antargalaksi yang salah alamat? Atau pengantar pizza yang sangat, sangat terlambat? Budi memilih untuk tidak mencari tahu. Saat suara bel mereda, kali ini dia yakin melihatnya. Gagang wajan itu bergerak sepersekian milimeter, seolah menunjuk ke arah pintu depan. "Oke, Budi," katanya pada langit-langit apartemen, "kau benar-benar kehilangan akal sehatmu sekarang. Mungkin kau harus mempertimbangkan untuk... berkedip?"
+
+## Wajan Penggorengan: Agen Rahasia atau Sekadar Alat Masak Psikotik?
+
+Pikiran Budi mulai berputar liar, membangun narasi yang lebih kompleks daripada alur cerita "Kronik Ksatria Kentang" itu sendiri. Bagaimana jika wajan itu bukan sekadar wajan? Bagaimana jika itu adalah artefak kuno yang bereaksi terhadap emosi manusia, atau lebih spesifik lagi, emosi yang dipicu oleh drama televisi berkualitas tinggi? Atau mungkin—dan ini teori favoritnya sejauh ini—wajan itu adalah perangkat mata-mata canggih yang ditanam oleh aliansi rahasia produsen panci anti-lengket untuk memantau loyalitas konsumen terhadap peralatan masak besi cor tradisional?
+
+Didorong oleh campuran paranoia dan kebosanan sesaat (episode ini agak lambat, terlalu banyak dialog tentang filosofi pertanian kentang), Budi mendekati wajan itu. "Jadi," Budi berbisik, merasa konyol tapi tak bisa menahan diri, "bagaimana menurutmu subplot tentang perselingkuhan Putri Wortel? Agak dipaksakan, bukan?" Wajan itu tetap diam, seperti yang diharapkan dari sebuah benda mati. Namun, saat Budi mendekatkan telinganya, dia mendengar suara mendesis sangat pelan. Mungkin sisa minyak yang menguap? Atau mungkin... wajan itu sedang menahan tawa? Ide itu begitu absurd hingga Budi tertawa sendiri, suara seraknya memecah kesunyian apartemen.
+
+## Pertarungan Final Kentang dan Tarian Besi Cor
+
+Akhirnya, episode terakhir. Musim ketujuh, episode pamungkas. Sir Reginald Kentang Emas berhadapan dengan musuh bebuyutannya, Naga Kubis Raksasa Bermata Seribu, di puncak Gunung Seledri. Pertarungan berlangsung epik. Efek suara menggelegar dari speaker murahan Budi. Pedang kentang beradu dengan sisik kubis. Dunia di layar bergetar.
+
+Dan kemudian, dunia di dapur Budi ikut bergetar. Awalnya hanya getaran halus, seperti ponsel dalam mode senyap di atas meja. Lalu semakin kuat. Wajan penggorengan itu mulai berdenting keras, bergetar hebat di atas kompor. Budi, terbelalak antara ngeri dan takjub, hanya bisa menonton saat wajan besi cor seberat lima kilogram itu tiba-tiba melompat—benar-benar melompat—dari kompor, melakukan salto canggung di udara, dan mendarat dengan bunyi *BRAKKK!!!* yang memekakkan telinga di lantai linoleum dapur. Hening. Di layar, Sir Reginald berhasil menusuk jantung kubis sang naga. Kredit penutup mulai bergulir. Maraton selesai.
+
+## Kebenaran yang Mungkin Tidak Sepenting Tidur
+
+Budi duduk membeku selama beberapa menit, otaknya mencoba memproses dua peristiwa seismik: akhir dari sebuah saga epik dan pemberontakan alat masaknya. Akhirnya, dengan lutut gemetar, dia bangkit dan mendekati tempat kejadian perkara dapur. Wajan itu tergeletak miring, tampak sedikit malu, jika benda mati bisa merasakan malu. Tidak ada tanda-tanda kerusakan sihir atau teknologi alien. Hanya wajan tua yang jatuh.
+
+Namun, saat Budi mengangkat wajan itu, dia melihat sesuatu di lantai tempat wajan tadi berada. Bukan portal ke dimensi lain atau pesan dari masa depan. Hanya sebuah sekrup kecil yang tampak longgar dan sedikit berkarat. Sekrup itu cocok dengan salah satu lubang di kaki kompor gas tua miliknya. Tiba-tiba sebuah teori, yang anehnya masuk akal dalam keadaan setengah sadarnya, terbentuk. Getaran. Getaran dari sound system bututnya, yang disetel ke volume maksimal selama adegan pertarungan klimaks, pasti telah menciptakan resonansi frekuensi tertentu. Frekuensi yang kebetulan sempurna untuk menggoyang sekrup longgar di kompor itu, yang pada gilirannya, secara kumulatif, menggoyangkan wajan besi cor yang berat itu hingga kehilangan keseimbangan dan... menari tarian terakhirnya dari atas kompor. Penjelasan yang membosankan, sebenarnya.
+
+Atau, mungkin saja wajan itu benar-benar tidak tahan melihat kekerasan terhadap sayuran sesama. Budi memutuskan dia tidak terlalu peduli mana penjelasan yang benar. Yang dia butuhkan sekarang adalah tidur. Mungkin selama seminggu. Dan ya, mungkin sudah waktunya membeli wajan baru. Yang tidak terlalu... ekspresif.
+
+---
+**Illustration:** "A disheveled man with wide, caffeine-fueled eyes staring in disbelief from his messy living room sofa towards the kitchen, where a heavy cast iron frying pan is caught mid-air, seemingly leaping off an old gas stove amidst swirling potato chip wrappers and empty energy drink cans. The TV in the background shows a blurry image of a knight fighting a cabbage monster."

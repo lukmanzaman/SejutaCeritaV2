@@ -1,0 +1,48 @@
+# Rekor Dunia Sayuran dan Sofa
+
+## Episode Perdana Kelelahan Akut
+
+Budi Santoso bukanlah tipe orang yang akan Anda ingat setelah bertemu dengannya di lift. Pekerjaannya di Divisi Pengarsipan Dokumen Kadaluwarsa Departemen Urusan Hal-Hal Sepele adalah definisi dari kata 'monoton'. Namun, setiap Jumat malam, Budi bertransformasi. Bukan menjadi pahlawan super atau agen rahasia, melainkan menjadi Juara Dunia Tak Resmi Maraton Nonton Serial Televisi Paling Membosankan. Targetnya akhir pekan ini: "Kehidupan Dramatis Jamur Tiram di Hutan Norwegia," sebuah serial dokumenter alam 12 musim yang terkenal mampu membuat bahkan burung hantu paling hiperaktif pun menguap.
+
+Persiapannya matang. Sofa telah dilapisi bantal tambahan hingga menyerupai benteng kenyamanan. Stok keripik kentang berbagai rasa (asin, keju, barbekyu misterius) sudah menggunung. Minuman bersoda berkafein tinggi berjejer rapi seperti pasukan siap tempur. Dan, sebagai konsesi ironis pada gagasan gaya hidup sehat yang entah dari mana muncul di benaknya pukul dua pagi Rabu lalu, sebungkus besar seledri segar. Seledri itu, dengan batang hijaunya yang tegas dan daunnya yang tampak optimis secara naif, berdiri canggung di antara lautan kemasan makanan olahan, seperti seorang biarawan di tengah pesta pora Romawi.
+
+"Kau adalah alibiku, wahai sayuran berserat," gumam Budi pada seledri itu, sambil menekan tombol 'play' pada episode pertama. "Jika ada yang bertanya, aku sedang detoks." Tentu saja, tidak akan ada yang bertanya. Kontak sosial Budi selama akhir pekan biasanya terbatas pada interaksi singkat dengan kurir pengantar makanan, yang komunikasinya lebih sering berupa anggukan dan pertukaran uang kertas yang sedikit lecek.
+
+## Pertarungan Melawan Kantuk dan Klorofil
+
+Jam demi jam berlalu. Di layar, jamur tiram tumbuh dengan kecepatan glasial. Narator, dengan suara monoton yang bisa menidurkan gunung berapi, menjelaskan proses pembusukan daun ek dengan detail yang menyiksa. Budi, didorong oleh kafein dan tekad baja yang hanya dimiliki oleh orang yang sangat bosan dengan kehidupannya sendiri, bertahan. Matanya mulai terasa seperti amplas kasar yang digosokkan ke bola kasti.
+
+Sekitar jam ke-30, sesuatu mulai terasa aneh. Mungkin karena kurang tidur, mungkin karena overdosis MSG, atau mungkin karena jamur tiram itu benar-benar mulai berkomunikasi dengannya melalui layar dengan bahasa spora yang rumit. Tapi fokus keanehan Budi tertuju pada seledri. Batang-batang hijau itu tampak... lebih hijau dari biasanya. Lebih tegas. Seolah-olah mereka *memperhatikannya*. Setiap kali dia meraih keripik kentang, dia bisa merasakan tatapan menghakimi dari tumpukan seledri di meja kopi.
+
+"Oke, Budi, tenang," katanya pada diri sendiri, sambil meraih sebatang seledri dan mengunyahnya dengan ragu. Rasanya... renyah. Sehat. Hampir *menuduh*. Seledri itu seolah berkata dalam kerenyahannya, "Lihat dirimu. Terpuruk di sofa, menyaksikan flora yang bahkan tidak punya sistem saraf pusat. Aku, di sisi lain, penuh vitamin K dan antioksidan. Aku adalah puncak evolusi nabati yang renyah dan menyegarkan."
+
+Ini, tentu saja, adalah interpretasi Budi yang otaknya sudah mulai menyerupai sup jamur basi yang difermentasi terlalu lama di bawah sinar bulan purnama yang aneh. Logika telah meninggalkan ruangan beberapa jam yang lalu, digantikan oleh paranoia ringan dan keinginan mendalam untuk tahu apa yang terjadi pada spora jamur di Musim ke-7 Episode 4.
+
+Jam ke-48. Budi mulai mengembangkan teori. Seledri itu bukan sekadar sayuran. Itu adalah artefak kuno. Atau mungkin perangkat komunikasi antar-spesies. Ya, antena! Untuk apa? Dia belum yakin. Mungkin untuk menerima sinyal dari peradaban jamur tiram yang maju yang diam-diam menguasai dunia melalui jaringan miselium bawah tanah? Atau mungkin itu adalah perangkat pengawas yang ditanam oleh Departemen Urusan Hal-Hal Sepele untuk memastikan dia tidak menggunakan waktu kerjanya untuk memikirkan teori konspirasi jamur? Kemungkinan terakhir ini terasa lebih masuk akal dalam kerangka pikir birokratis yang dikenalnya.
+
+Dia mengambil sebatang seledri lagi, memegangnya seperti memegang tongkat komando kosmik, atau setidaknya remot TV yang sangat organik. "Laporkan status operasional unit," perintahnya pada seledri itu dengan suara serak karena kurang minum air putih (minuman bersoda tidak dihitung). Seledri itu tidak menjawab, yang menurut logika Budi yang sudah terdistorsi oleh 48 jam paparan dokumenter alam Skandinavia, adalah konfirmasi absolut bahwa seledri itu sedang dalam mode operasional senyap tingkat tinggi. "Bagus," gumamnya, "Jaga kerahasiaan misi."
+
+## Insiden Pipa dan Wahyu Sayuran
+
+Krisis sejati, seperti sering terjadi dalam kehidupan orang-orang seperti Budi, tidak datang dari konspirasi jamur atau pengawasan departemen, melainkan dari infrastruktur domestik yang lelah. Kejadian itu mencapai puncaknya pada jam ke-65 maraton nontonnya. Saat sedang mencoba menyeimbangkan batang seledri di hidungnya (sebuah prosedur yang dia yakini sebagai 'kalibrasi frekuensi antena nabati', meskipun lebih mirip atraksi sirkus yang gagal), Budi mendengar suara gemericik aneh yang mengganggu. Bukan dari TV, yang masih setia menayangkan adegan menegangkan tentang seekor kumbang kayu yang berjalan sangat lambat melintasi batang jamur. Suara itu datang dari dapur.
+
+Dengan langkah sempoyongan yang membuatnya tampak seperti sedang menari tarian rakyat yang sangat buruk, Budi menginvestigasi sumber suara. Wastafel dapurnya telah berubah menjadi air terjun mini yang muram. Air keruh berwarna kecoklatan menggenang di lantai linoleum, membawa serta remah-remah keripik kentang, beberapa butir nasi sisa makan malam Kamis, dan harapan Budi untuk menyelesaikan maraton nontonnya tanpa insiden rumah tangga yang memalukan. Penyebab penyumbatan yang memicu bencana lokal ini? Sebatang seledri yang entah bagaimana caranya—mungkin saat Budi melakukan manuver 'pembersihan residu sinyal antena' tanpa sadar dengan melemparkannya ke arah wastafel—telah berhasil menyangkut dengan sempurna di lekukan pipa U. Seledri itu, yang beberapa jam lalu dianggap sebagai alat komunikasi canggih, kini terbukti lebih efektif sebagai sumbat pipa ledeng.
+
+Di tengah genangan air setinggi mata kaki, dikelilingi puing-puing peradaban camilan modern, dengan suara narator dokumenter jamur yang terus mengoceh tentang pentingnya kelembaban bagi pertumbuhan miselium sebagai latar belakang yang sureal, Budi menatap seledri penyumbat itu. Batang hijau yang dulu tampak tegas dan penuh potensi konspiratif itu kini terlihat menyedihkan dan basah. Dan tiba-tiba, seperti kilatan petir di langit cerah (atau lebih tepatnya, seperti bohlam 15 watt yang berkedip di gudang yang lembap), Budi mengerti.
+
+Seledri itu bukan antena. Bukan mata-mata departemen. Bukan artefak kuno. Itu adalah *pesan*. Pesan dari alam semesta yang pragmatis (atau mungkin hanya dari hukum fisika dasar tentang benda padat yang menyumbat saluran sempit) bahwa gaya hidupnya ini... tidak berkelanjutan. Bahwa maraton nonton 72 jam dengan diet keripik kentang dan minuman bersoda, yang hanya diselingi oleh rasa bersalah yang dipicu seledri, mungkin bukan puncak pencapaian spesies manusia.
+
+"Jadi... kau hanya seledri?" tanya Budi pada batang hijau yang kini tampak lunglai dan berlumuran sisa makanan tak teridentifikasi itu. Pertanyaan itu menggantung di udara dapur yang lembap, sarat dengan kekecewaan eksistensial ringan.
+
+Seledri itu, tentu saja, tidak menjawab. Tapi kali ini, kesunyiannya terasa berbeda. Bukan kesunyian operasional rahasia yang penuh teka-teki, melainkan kesunyian definitif sebuah sayuran berserat yang bernasib sial terjebak di pipa pembuangan dapur sebuah apartemen kecil.
+
+## Epilog di Genangan Air yang Surut
+
+Budi Santoso tidak menyelesaikan maraton nontonnya akhir pekan itu. Rekor dunia tak resmi dalam ketahanan menonton tayangan membosankan harus menunggu kesempatan lain. Sebagai gantinya, dia menghabiskan sisa akhir pekannya berurusan dengan tukang ledeng bernama Pak Joko, seorang filsuf pipa paruh waktu yang sangat tidak terkesan dengan penjelasan Budi tentang "eksperimen kalibrasi frekuensi antena sayuran interspesies". Pak Joko hanya mengangguk pelan, menarik napas dalam-dalam, dan menaikkan tagihannya sebesar dua puluh persen untuk "faktor keanehan".
+
+Ketika akhirnya apartemennya kering, berbau samar pembersih lantai dan keputusasaan, dan Pak Joko telah pergi (sambil menggelengkan kepala dan bergumam tentang perlunya hobi yang melibatkan udara segar), Budi duduk kembali di sofanya yang sedikit lembap. Dia menatap layar TV yang gelap untuk waktu yang lama. Lalu, dia bangkit, berjalan ke dapur dengan tekad baru, membuka kulkas, melewati sisa seledri yang menatapnya dengan tatapan kosong, dan mengambil... sebotol air mineral.
+
+Dia mungkin tidak akan pernah melihat seledri dengan cara yang sama lagi. Atau jamur tiram. Atau bahkan sofa kesayangannya. Tapi setidaknya, dia punya cerita yang jauh lebih menarik untuk diceritakan pada dirinya sendiri daripada sekadar "Saya menonton TV selama hampir tiga hari tanpa henti." Meskipun dia ragu ada orang lain yang akan percaya bagian tentang antena seledri kosmik. Mungkin memang lebih baik begitu. Beberapa wahyu paling baik disimpan di antara seorang pria, sofanya, dan pipa dapurnya yang trauma.
+
+---
+**Illustration:** "A man in slightly damp pajamas stands ankle-deep in murky water in his kitchen, staring forlornly at a single stalk of celery stuck in the U-bend pipe under the overflowing sink. Empty snack bags float around his feet like tiny, sad boats. The lighting is dim, coming mostly from the glow of a TV screen in the adjacent living room showing a close-up of a mushroom."

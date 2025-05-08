@@ -1,0 +1,60 @@
+# Misteri Lipatan Dasi Profesor Prumpung
+
+## Kegemilangan Sutra dan Baja Tahan Karat
+
+Profesor Algedi Prumpung adalah seorang pria yang meyakini bahwa efisiensi adalah musuh kreativitas, dan bahwa solusi paling elegan untuk suatu masalah seringkali melibatkan jumlah komponen bergerak terbanyak yang secara teoretis dimungkinkan. Rumahnya, sebuah bangunan miring yang tampak seperti baru saja kalah dalam pertandingan gulat dengan hukum gravitasi, dipenuhi dengan penemuan-penemuan yang sama membingungkannya: pemanggang roti yang bisa mengirim faks, payung yang bisa memprediksi pasar saham (dengan akurasi yang meragukan), dan koleksi jam weker yang hanya berbunyi ketika tidak ada orang di rumah.
+
+Namun, obsesi terbesarnya, fokus dari sebagian besar energi mentalnya yang berputar-putar seperti baling-baling helikopter yang lepas, adalah dasi kupu-kupu. Bukan sembarang dasi kupu-kupu, tentu saja. Bagi Profesor Prumpung, dasi kupu-kupu adalah kanvas kosong untuk inovasi, sebuah pernyataan mode yang berteriak, "Saya mungkin terlihat seperti akan menghadiri pesta kebun, tapi saya juga bisa membuka kaleng kacang polong tanpa perlu beranjak dari kursi saya."
+
+Ciptaan terbarunya adalah puncak dari filosofi ini: Dasi Kupu-Kupu "Libellula Ferrea" Mark VII. Terbuat dari sutra biru langit yang diselingi benang titanium tipis, dasi ini tidak hanya terlihat gagah (menurut standar Profesor Prumpung, yang melibatkan setidaknya tiga warna mencolok dan satu pola geometris yang membingungkan), tetapi juga menyembunyikan mekanisme pembuka kaleng terintegrasi yang paling rumit di sisi ini khatulistiwa. Mekanisme ini tidak menggunakan pisau putar sederhana. Oh, tidak. Itu terlalu… *biasa*. Mark VII menggunakan sistem tuas mikro yang saling terkait, jarum penusuk berbahan keramik komposit, dan generator getaran sonik mini yang dirancang untuk melemahkan segel kaleng pada tingkat molekuler. Teorinya, setidaknya. Dalam praktiknya, ia cenderung membuat suara mendengung aneh dan kadang-kadang melontarkan percikan api kecil. Profesor Prumpung menganggap ini sebagai fitur, bukan bug. "Menambah drama pembukaan," gumamnya pada dirinya sendiri.
+
+Detail kecil pada mekanisme ini, yang sering diabaikannya, adalah jarum penusuk keramiknya. Jarum itu memiliki ujung berbentuk bintang lima yang sangat spesifik, sebuah keputusan desain yang dibuat Profesor Prumpung pada suatu Selasa sore yang membosankan karena dia baru saja melihat diskon besar untuk cetakan keramik berbentuk bintang. Dia pikir itu tampak "futuristik".
+
+## Mata-Mata di Balik Pagar Pembatas
+
+Di seberang jalan dari laboratorium-rumah Profesor Prumpung yang reyot, di sebuah bungalow yang rapi dan terawat dengan obsesif, tinggal Barnabas Blencong. Barnabas adalah Pengawas Senior Kebersihan dan Integritas Struktural Selokan Kota Sektor 7G. Pekerjaan ini memberinya banyak waktu untuk merenung dan, yang lebih penting, mengamati tetangganya yang eksentrik. Barnabas tidak mempercayai Profesor Prumpung. Dia tidak mempercayai dasi kupu-kupunya, penemuannya yang berisik, atau caranya bersiul sumbang setiap kali dia berhasil membuat pemanggang rotinya mengirim faks ke nomor yang salah.
+
+Suatu sore, ketika sedang memangkas rumputnya dengan presisi geometris yang berlebihan, Barnabas menyaksikan sebuah peristiwa yang mengukuhkan kecurigaannya. Profesor Prumpung, berdiri di terasnya dengan bangga mengenakan Libellula Ferrea Mark VII, mencoba membuka sekaleng sarden. Barnabas mengamati dengan napas tertahan (dan sedikit jijik karena sarden) saat dasi itu mulai mendengung, bergetar, dan mengeluarkan percikan api. Tiba-tiba, dengan suara *'plop'* yang teredam diikuti oleh semburan minyak ikan yang mengkhawatirkan, kaleng itu terbuka. Atau lebih tepatnya, sebagian kecil tutupnya terlempar ke udara, mendarat dengan bunyi 'ting' di gnome taman Barnabas.
+
+"Aha!" seru Barnabas dalam hati, matanya menyipit. "Senjata! Dia sedang menguji senjata berkedok aksesori fesyen! Mungkin senjata sonik untuk mengganggu frekuensi komunikasi selokan! Atau lebih buruk lagi, untuk memanggil ikan sarden raksasa dari dimensi lain!"
+
+Segera, Barnabas melapor ke Departemen Keamanan Lingkungan Absurditas Perkotaan (DKLAPER), sebuah lembaga birokrasi yang terkenal karena formulirnya yang lebih panjang dari daftar belanjaan seorang kolektor perangko kompulsif. Laporannya, yang mendeskripsikan "aktivitas subversif menggunakan perangkat fesyen berenergi tinggi yang berpotensi mengganggu ekosistem perikanan kalengan dan stabilitas gnome taman," diterima dengan sopan oleh seorang petugas bernama Purnomo Klembak, yang kemudian menggunakannya untuk menahan pintu kantornya yang selalu tertutup sendiri. Laporan Barnabas, yang dibumbui paranoia dan interpretasi liarnya, dianggap sebagai gangguan rutin dari Sektor 7G. Mereka lebih khawatir tentang laporan adanya pudel yang bisa berbicara bahasa Prancis dengan aksen Normandia di Sektor 3B.
+
+## Legenda Pembuka Kaleng Kupu-Kupu Zargoth
+
+Sementara itu, di bagian kota yang lebih berdebu dan dipenuhi toko barang antik yang berbau kapur barus dan harapan yang pupus, Seraphina Kutilang sedang dalam perburuannya. Seraphina adalah seorang kolektor yang bersemangat, tetapi minatnya tidak terletak pada lukisan Renaisans atau perhiasan Faberge. Dia mengoleksi alat pembuka kaleng. Secara khusus, dia mencari "Pembuka Kaleng Kupu-Kupu Zargoth" yang mistis, sebuah artefak yang dikabarkan berasal dari era ketika kaleng masih disegel dengan mantra dan timah hitam. Legenda mengatakan bahwa hanya Zargoth yang bisa membuka "Kaleng Sup Abadi"—kaleng yang konon berisi resep sup paling lezat yang pernah ada, mampu menyembuhkan kesedihan dan membuat orang melupakan hutang kartu kredit mereka.
+
+Melalui jaringan informan bawah tanahnya (yang sebagian besar terdiri dari pustakawan pensiunan dan pedagang kaki lima yang menjual kaus kaki bermotif aneh), Seraphina mendengar desas-desus tentang seorang penemu eksentrik di Sektor 7G yang telah menciptakan alat pembuka kaleng berbentuk dasi kupu-kupu. Jantung Seraphina berdebar kencang. Mungkinkah ini dia? Reinkarnasi modern dari Zargoth yang legendaris? Deskripsi tentang mekanisme rumit dan bentuk kupu-kupu sangat cocok. Dia harus menyelidikinya.
+
+Dengan menyamar sebagai "peneliti ergonomi aksesori leher pria," Seraphina mendekati kediaman Profesor Prumpung. Profesor, yang baru saja gagal membuat sepatunya memarut keju (hasilnya lebih mirip keju yang ditaburi serpihan kulit sepatu), langsung curiga.
+
+"Ergonomi aksesori leher?" ulang Profesor Prumpung, menyipitkan matanya ke arah Seraphina yang tersenyum manis sambil memegang clipboard. "Anda pasti mata-mata dari Korporasi Perangkat Keras Klise! Mereka selalu mencoba mencuri ide-ide saya! Pergi! Pergi sebelum saya melepaskan… eh… anjing penjaga robot saya!" (Profesor Prumpung tidak punya anjing penjaga robot, tapi dia punya penyedot debu otonom yang sering menabrak pergelangan kaki orang).
+
+## Kekacauan, Kebingungan, dan Air Selokan
+
+Interaksi yang canggung antara Seraphina dan Profesor Prumpung tidak luput dari perhatian Barnabas Blencong. Dari pos pengintainya di balik tong sampah daur ulang, dia melihat semuanya. Seorang wanita mencurigakan dengan clipboard, seorang profesor gila dengan dasi senjata, percakapan tegang. Ini jelas konspirasi.
+
+"Agen asing!" desis Barnabas. "Dia pasti agen asing yang datang untuk mengambil teknologi dasi senjata itu! Mereka akan menggunakannya untuk… untuk… membuka semua kaleng tuna di dunia secara bersamaan, menyebabkan tsunami merkuri!"
+
+Dipicu oleh paranoia dan rasa tanggung jawab sipil yang salah arah, Barnabas memutuskan untuk bertindak. Dia mengambil selang taman yang terhubung ke sistem penyaringan air selokan eksperimentalnya (yang dia klaim menghasilkan "air ultra-higienis dengan sedikit aroma tanah basah") dan menyelinap mendekat. Tepat ketika Seraphina mencoba menjelaskan bahwa dia hanya tertarik pada "aspek historis dan mekanis dari mekanisme pembukaan kaleng tertentu," Barnabas muncul dari balik semak-semak flamboyan, berteriak, "Demi kebersihan selokan!" dan menyemprotkan air keruh ke arah Profesor dan Seraphina.
+
+Kekacauan pun terjadi. Profesor Prumpung terpeleset di genangan air berlumpur, dasi kupu-kupunya terlepas dan terbang melayang sebelum mendarat dengan anggun di tangan Seraphina yang terkejut. Seraphina, basah kuyup tapi naluri kolektornya mengambil alih, menggenggam dasi itu erat-erat. Barnabas, puas dengan tindakannya, mencoba melarikan diri tetapi tersandung kabelnya sendiri dan jatuh ke dalam tumpukan kompos Profesor Prumpung.
+
+## Kebenaran di Dasar Kaleng Antik
+
+Di tengah kebingungan, Seraphina, dengan dasi Libellula Ferrea Mark VII di tangannya, teringat akan tujuan utamanya. Dia mengeluarkan sebuah kaleng tua berkarat dari tasnya. Ini bukan Kaleng Sup Abadi, tapi sebuah kaleng pusaka keluarga yang misterius, yang tidak pernah bisa dibuka oleh alat pembuka kaleng modern mana pun. Tutupnya disegel dengan paku keling kecil berpola bintang lima yang aneh.
+
+Dengan tangan gemetar, dia mengaktifkan mekanisme dasi Profesor Prumpung. Dasi itu mendengung, bergetar, dan kali ini, tanpa percikan api, jarum keramik berbentuk bintang lima itu masuk dengan sempurna ke dalam paku keling. Dengan bunyi *klik* yang memuaskan, tutup kaleng terbuka.
+
+Di dalamnya, tidak ada resep sup legendaris. Tidak ada emas atau permata. Yang ada hanyalah selembar kertas perkamen yang menguning, berisi instruksi manual bergambar yang sangat rumit untuk merakit rak buku model "BJÖRKFLÄRK" dari sebuah perusahaan furnitur Swedia yang terkenal membingungkan. Rupanya, kakek buyutnya adalah salah satu orang pertama yang mencoba merakitnya dan menyerah, menyegel instruksi itu dalam kaleng sebagai peringatan bagi generasi mendatang. Mekanisme pembuka kaleng Profesor Prumpung, dengan jarum bintang lima yang dipilih secara acak, kebetulan adalah satu-satunya alat di dunia yang bisa membuka kaleng spesifik itu.
+
+Profesor Prumpung, yang baru saja membersihkan lumpur dari telinganya, melihat ini dan wajahnya berseri-seri. "Berhasil! Desain saya sempurna! Bukan untuk sarden memang, tapi untuk… literatur perakitan furnitur!"
+
+Seraphina merasa sedikit kecewa karena tidak menemukan sup, tetapi prospek untuk akhirnya bisa merakit rak buku yang telah menghantui ruang tamunya selama bertahun-tahun memberinya kepuasan tersendiri.
+
+Sementara itu, Barnabas Blencong dijemput oleh petugas DKLAPER, Purnomo Klembak, yang kebetulan sedang lewat untuk menyelidiki laporan tentang pudel berbahasa Prancis. Setelah mendengar penjelasan Barnabas yang berbelit-belit tentang konspirasi dasi, kaleng sarden, dan potensi tsunami merkuri, Purnomo memutuskan bahwa Barnabas tidak berbahaya, hanya terlalu imajinatif. "Ide Anda tentang festival kaleng sarden cukup menarik," kata Purnomo sambil membantu Barnabas membersihkan sisa kompos dari rambutnya. "Mungkin bisa kita ajukan untuk anggaran tahun depan."
+
+Dasi kupu-kupu dikembalikan ke Profesor Prumpung, yang segera mulai merancang prototipe baru: sebuah topi bowler yang bisa memoles sepatu secara otomatis. Misteri lipatan dasinya mungkin telah terpecahkan, tetapi absurditas di Sektor 7G terus berlanjut, seperti siklus putaran mesin cuci yang tidak pernah berakhir.
+
+---
+**Illustration:** "A comical scene where an eccentric, slightly disheveled professor in a lab coat (Professor Prumpung) beams with pride, holding up a ridiculously complex bow tie gadget (the Libellula Ferrea Mark VII). Next to him, a well-dressed but damp woman (Seraphina Kutilang) looks bewilderedly at an opened, ancient-looking tin can, from which emerges a ridiculously complicated Swedish furniture assembly instruction manual. In the background, a man in a janitor's uniform (Barnabas Blencong) is being calmly escorted away by a bored-looking official (Purnomo Klembak), while covered in compost. The setting is a slightly chaotic suburban front yard with a wonky house nearby. Absurd, detailed, humorous style."

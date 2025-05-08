@@ -1,0 +1,78 @@
+# Elegi Monokrom di Sendang Sepia
+
+Sendang Sepia dulunya adalah kota yang, yah, berwarna. Bukan jenis warna mencolok yang membuat mata silau seperti di brosur pariwisata murahan, tapi jenis warna sehari-hari yang menenangkan: hijau daun mangga tetangga yang menjulur ke jalan, biru langit yang kadang diselingi awan berbentuk aneh (seperti pernah sekali mirip sandal jepit Pak RT), merah bata genteng rumah-rumah tua, dan kuning cerah becak motor Pak Udin yang knalpotnya berbunyi seperti sekawanan bebek tersedak. Lalu, datanglah Era Kebeige-an.
+
+## Munculnya Fenomena Non-Fenomenal
+
+Tidak ada ledakan dramatis atau pengumuman dari langit. Fenomena ini merayap masuk seperti tamu tak diundang yang kelewat sopan, dimulai dari sudut-sudut penglihatan. Awalnya orang mengira hanya mata mereka yang lelah. Bu Mirna, pemilik warteg paling ramai se-kecamatan, mengeluh rendangnya tampak pucat pasi, padahal bumbunya sudah ia ulek dengan kekuatan penuh dendam kesumat pada harga cabai yang naik. Pak Guntur, guru seni lukis SD Negeri 03 Pagi Sekali, mulai memberi nilai C pada semua murid karena lukisan pelangi mereka tampak seperti gradasi lumpur kering.
+
+Secara perlahan namun pasti, dunia di Sendang Sepia mulai kehilangan saturasinya. Merah menjadi cokelat kusam, biru menjadi abu-abu kelabu, hijau menjadi lumut pudar. Akhirnya, semua warna menyerah dan terdegradasi menjadi satu spektrum dominan yang monoton dan membosankan: Beige. Dari krem pucat hingga cokelat susu basi, seluruh kota kini tampil dalam nuansa warna yang sama menyedihkannya dengan dinding kantor kelurahan yang belum dicat ulang sejak zaman penjajahan Belanda, atau mungkin Romawi, catatannya agak kabur.
+
+Bimo Waskito, Arsiparis Kota Madya Sendang Sepia Bagian Dokumen Kurang Penting Tapi Tetap Harus Disimpan, merasakan dampak Kebeige-an ini secara profesional dan personal. Secara profesional, pekerjaannya menjadi mimpi buruk. Bagaimana membedakan map "Sangat Penting" (merah) dari map "Boleh Dibakar Kalau Perlu Ruang" (kuning) jika keduanya kini berwarna beige kecokelatan yang identik? Sistem pengarsipan berdasarkan warna yang sudah ia sempurnakan selama lima belas tahun kini sama gunanya dengan sisir bagi orang botak.
+
+Secara personal, Bimo merasa... sedikit lebih jengkel dari biasanya. Sarapan paginya, nasi uduk dengan telur balado favoritnya, kini tampak seperti gundukan pasir dengan batu kerikil berwarna agak gelap. Kopi hitamnya terlihat persis seperti teh tawar encer. Bahkan kemeja flanel warna-warni kesayangannya (yang menurut istrinya membuatnya tampak seperti tabel periodik berjalan) kini hanya kumpulan kotak-kotak beige dalam berbagai tingkat kekusaman. Ini bukan tragedi. Ini lebih seperti gangguan skala kota yang sangat, sangat menyebalkan.
+
+Satu-satunya percikan non-beige di kantor Bimo, dan mungkin di seluruh kota, adalah sebuah rajutan penutup teko teh milik Ibu Rembulan, seorang pensiunan guru TK yang sering mampir untuk sekadar mengeluh tentang cucunya atau teori konspirasi terbaru (minggu ini: burung gereja adalah drone mata-mata pemerintah). Penutup teko itu dibuat di era pra-Beige, sebuah mahakarya rajutan benang wol berwarna pelangi norak yang menyilaukan. Bimo sering menyuruh Ibu Rembulan menyimpannya di tas, karena benda itu kini terasa seperti anomali visual yang mengganggu di tengah lautan beige.
+
+## Pakar dan Pengusaha Panik (Secara Profesional)
+
+Berita tentang Sendang Sepia yang kehilangan warnanya akhirnya sampai ke telinga dunia luar, atau setidaknya ke telinga orang-orang yang membaca kolom "Berita Aneh Tapi Nyata" di koran sore. Hal ini memicu dua kedatangan penting.
+
+Pertama adalah Dr. Lembayung Senja, seorang wanita dengan kacamata tebal berbingkai ungu (yang kini terlihat seperti bingkai abu-abu tua kusam) dan gelar "Psikolog Kromatik Terapan" dari universitas yang namanya sulit diucapkan dan mungkin tidak benar-benar ada. Dr. Senja tiba dengan antusiasme seorang ilmuwan yang baru menemukan spesies baru jamur di bawah kulkasnya.
+
+"Fenomena yang luar biasa!" serunya pada pertemuan darurat di balai kota yang dihadiri pejabat setempat yang tampak sama bingungnya dengan warna dasi mereka (semuanya beige). "Ini adalah kesempatan emas untuk mempelajari dampak *privasi kromatik* pada *psike kolektif*!"
+
+Dr. Senja segera memulai penelitiannya. Ia meminta warga mengisi kuesioner panjang tentang perasaan mereka terhadap warna beige ("Apakah Anda merasa lebih tenang, atau hanya sangat bosan?"). Ia mencoba terapi hipnosis untuk membangkitkan "memori warna laten." Ia bahkan menggelar lokakarya "Merasakan Merah Tanpa Melihat Merah," yang sebagian besar melibatkan orang-orang menutup mata dan mencoba membayangkan tomat sambil didengarkan musik gamelan yang temponya dipercepat. Hasilnya, tentu saja, nihil, kecuali meningkatnya jumlah warga yang mengeluh sakit kepala.
+
+Kedatangan kedua, yang lebih membawa dampak langsung (terutama pada tingkat kebisingan), adalah Tuan Probo Negoro. Tuan Probo adalah pemilik PT Kreasi Kilap Kencana, satu-satunya industri besar di Sendang Sepia. Perusahaannya memproduksi sesuatu yang ironisnya sangat bergantung pada warna cerah: rompi keselamatan berpendar. Atau setidaknya, *dulu* berpendar. Kini rompi-rompi produksinya berwarna beige menyala yang samar-samar, membuatnya lebih mirip aksesori mode distopia daripada alat keselamatan.
+
+Tuan Probo, seorang pria tambun dengan kumis melintang yang selalu tampak sedikit berkeringat, jelas panik. Kebeige-an ini adalah bencana PR baginya. Ia segera meluncurkan kampanye tandingan: "Sendang Sepia: Merangkul Keindahan Monokrom!" Spanduk-spanduk (dicetak dalam berbagai gradasi beige, tentu saja) dipasang di seluruh kota. Ada lomba foto "Sudut Beige Terindah," kontes puisi "Ode untuk Krem," bahkan rencana meluncurkan lini busana "Beige Elegan" bekerja sama dengan desainer lokal (yang kini hanya bisa membedakan tekstur kain, bukan warna).
+
+"Ini bukan masalah, ini peluang!" gembar-gembor Tuan Probo dalam konferensi pers yang dihadiri tiga wartawan lokal (yang buku catatannya juga beige). "Beige adalah warna ketenangan! Warna stabilitas! Warna... yah, warna yang sangat tersedia saat ini! Kreasi Kilap Kencana bangga menjadi pionir dalam industri keselamatan berwarna beige!" Di belakangnya, setumpuk rompi beige terbaru tampak muram.
+
+Bimo Waskito, yang dipaksa hadir oleh atasannya (yang kini memakai setelan beige yang membuatnya nyaris menyatu dengan dinding kantor), hanya bisa menghela napas. Di tengah semua kekacauan beige ini, ada sesuatu yang terasa janggal. Pabrik Tuan Probo terletak di pinggir kota, dekat dengan sumber air utama. Beberapa bulan sebelum Kebeige-an dimulai, Bimo samar-samar ingat pernah membaca berita kecil tentang insiden "tumpahan toner industri minor" di pabrik itu. Berita itu cepat hilang, terkubur di bawah berita utama tentang lomba makan kerupuk tingkat RT. Mungkin tidak ada hubungannya. Mungkin hanya kebetulan yang sangat, sangat beige.
+
+## Arsip Tua dan Rajutan Ajaib
+
+Kehidupan di Sendang Sepia terus berjalan dalam kemonotonan beige. Dr. Lembayung Senja mulai kehabisan teori dan dana penelitian. Tuan Probo Negoro mulai kehabisan slogan dan kesabaran investor. Warga kota mulai lupa seperti apa warna merah itu sebenarnya. Apakah seperti darah? Atau seperti stroberi? Atau seperti mobil pemadam kebakaran yang kini hanya gumpalan beige besar berisik?
+
+Bimo Waskito, di tengah keputusasaannya mengurai sistem arsipnya yang kacau, memutuskan melakukan sesuatu yang radikal: membaca arsip-arsip paling tua dan paling tidak relevan di gudang belakang. Mungkin ada petunjuk di sana, atau setidaknya sesuatu untuk membunuh waktu selain menatap dinding beige. Ia menemukan dokumen-dokumen lapuk berdebu tentang sejarah kota, sensus penduduk abad ke-19, dan catatan rapat dewan desa tahun 1920-an.
+
+Di antara tumpukan kertas menguning (yang ironisnya masih tampak sedikit lebih kuning dari beige di sekitarnya), Bimo menemukan dua hal menarik. Pertama, sebuah legenda lokal yang hampir terlupakan, dicatat oleh seorang misionaris Belanda yang jelas punya terlalu banyak waktu luang. Legenda itu berkisah tentang "Pulas Pucat," kutukan yang konon akan menimpa desa jika keseimbangan alam terganggu, menyebabkan semua warna memudar menjadi "warna tanah liat basah." Legenda itu menyebut keterlibatan seekor luwak raksasa yang sangat, sangat membosankan. Bimo mendengus. Tipikal cerita rakyat.
+
+Penemuan kedua lebih konkret, meskipun awalnya tampak sama tidak bergunanya. Itu adalah salinan kontrak tanah tua dari awal abad ke-20, ketika sebidang tanah di pinggiran desa (lokasi pabrik Kreasi Kilap Kencana sekarang) dijual kepada seorang pengusaha perkebunan Belanda eksentrik. Kontrak itu menyertakan lampiran hasil analisis tanah yang sangat detail, yang dilakukan oleh ahli geologi Jerman dengan nama yang rumit. Analisis itu menyebutkan adanya konsentrasi tinggi senyawa mineral langka yang tidak biasa di area tersebut, dengan catatan kaki kecil: "*Sehr reaktiv mit bestimmten industriellen Leuchtpigmentvorläufern*" (Sangat reaktif dengan prekursor pigmen berpendar industri tertentu).
+
+Bimo mengerutkan kening. Prekursor pigmen berpendar? Seperti yang digunakan untuk membuat... rompi keselamatan? Dan "tumpahan toner industri minor" beberapa bulan lalu? Otaknya yang biasanya dipenuhi katalog nomor arsip mulai berputar.
+
+Tepat saat itu, terjadi keributan di luar kantor. Sekelompok warga, dipimpin oleh Ibu Rembulan yang energik, menggelar demonstrasi kecil di depan gerbang pabrik Kreasi Kilap Kencana. Mereka tidak menuntut warna kembali (sebagian besar sudah pasrah), tapi menuntut kompensasi atas penurunan nilai estetika properti mereka. Tuan Probo keluar, mencoba menenangkan massa dengan brosur "Liburan Akhir Pekan Bertema Beige."
+
+Di tengah hiruk-pikuk itu, Ibu Rembulan, sambil mengacungkan penutup teko teh pelanginya yang ikonik ke arah Tuan Probo, tanpa sengaja menyenggol sebuah pipa pembuangan kecil yang sedikit bocor di dekat gerbang pabrik. Cairan bening keabu-abuan (tentu saja, beige cair) menetes ke rajutan wol warna-warni itu.
+
+Dan kemudian, sesuatu yang aneh terjadi. Sesuatu yang tidak beige.
+
+Bagian dari rajutan yang terkena tetesan itu mulai... bersinar. Bukan pendaran hantu, tapi warna-warna aslinya – merah, kuning, hijau, biru – tampak hidup kembali, kontras menyolok dengan dunia beige di sekitarnya. Warnanya tidak hanya kembali, tapi seolah lebih cerah, lebih hidup dari sebelumnya.
+
+Bimo, yang kebetulan melihat keluar jendela pada saat itu, menjatuhkan bundel arsip legenda luwak beige. Dr. Lembayung Senja, yang sedang mencoba mengukur "tingkat kebosanan atmosfer" dengan alat aneh menyerupai pengocok telur raksasa, ternganga. Tuan Probo Negoro berhenti di tengah kalimat tentang "paket spa lumpur beige eksklusif." Semua mata tertuju pada penutup teko Ibu Rembulan yang kini sebagian bersinar seperti lampu disko mini.
+
+## Solusi Tekstil dan Ketakutan Baru
+
+Penemuan itu memicu serangkaian peristiwa yang bergerak dengan kecepatan yang tidak biasa bagi birokrasi Sendang Sepia. Dr. Lembayung Senja segera menyita penutup teko itu atas nama ilmu pengetahuan (dan mempublikasikan makalah awal berjudul "Fenomena Reaktivasi Kromatik Spontan pada Artefak Tekstil Pascakolonial di Lingkungan Monokrom Terinduksi"). Bimo Waskito, dengan enggan, menunjukkan catatan arsipnya tentang tanah reaktif dan prekursor pigmen. Tuan Probo Negoro, setelah beberapa jam berdebat dengan pengacaranya melalui telepon satelit (karena sinyal ponsel di Sendang Sepia juga tampaknya ikut mem-beige), akhirnya mengakui adanya "insiden kecil tak disengaja" yang melibatkan "bahan pencerah eksperimental" yang tumpah dan meresap ke tanah.
+
+Ternyata, "toner" itu adalah prekursor pigmen super berpendar yang gagal, yang ketika bereaksi dengan mineral unik di tanah Sendang Sepia, menghasilkan efek samping aneh: menonaktifkan kemampuan reseptor warna di mata manusia untuk sementara waktu, mengunci persepsi pada frekuensi beige. Dan cairan dari pipa bocor itu? Itu adalah air tanah yang terkontaminasi residu bahan kimia tersebut.
+
+Lalu, mengapa rajutan Ibu Rembulan bereaksi? Setelah analisis kimia panik yang melibatkan laboratorium keliling pinjaman dari kota sebelah (yang teknisinya terus-menerus mengeluh tentang kurangnya kontras warna pada sampel uji), jawabannya ditemukan. Benang wol tua itu diwarnai menggunakan pewarna alami kuno yang berasal dari ekstrak kumbang langka dan lumut gunung tertentu. Kombinasi kimiawi dalam pewarna alami ini, secara kebetulan murni, bertindak sebagai *penetral* efek pigmen beige-induksi.
+
+Solusinya, meskipun absurd, kini jelas: Sendang Sepia membutuhkan lebih banyak rajutan Ibu Rembulan. Atau lebih tepatnya, pewarna alami dari kumbang dan lumut itu.
+
+Tuan Probo Negoro, melihat kesempatan untuk membalikkan bencana PR menjadi kisah penebusan (dan menghindari tuntutan hukum yang lebih besar), segera mengumumkan "Inisiatif Pemulihan Warna Komunitas Sendang Sepia," yang didanai sepenuhnya oleh Kreasi Kilap Kencana. Pabriknya, yang sebelumnya memproduksi rompi beige, kini dialihfungsikan untuk memproduksi massal ekstrak pewarna ajaib itu. Kumbang langka dan lumut gunung dibudidayakan secara intensif di lahan belakang pabrik (menimbulkan masalah baru dengan hama ulat bulu berwarna beige).
+
+Ekstrak itu didistribusikan dalam botol semprot kecil (berwarna... yah, Anda bisa tebak). Warga diinstruksikan untuk menyemprotkannya secara berkala ke mata mereka (setelah menandatangani surat pernyataan bebas tuntutan sepanjang lima halaman). Perlahan, warna mulai kembali ke Sendang Sepia. Merah bukan lagi hanya ingatan samar, tapi warna darah yang mengalir saat Pak RT tak sengaja teriris pisau saat memotong pita peresmian "Program Semprot Mata Nasional." Biru kembali mewarnai langit, meskipun sekarang banyak warga yang merasa sedikit mual melihatnya setelah sekian lama terbiasa dengan abu-abu kusam.
+
+Kota itu tidak lagi beige. Tapi bekas lukanya tersisa. Ada ketakutan kolektif yang baru terhadap warna beige. Penjualan cat rumah warna krem anjlok. Pakaian beige menjadi tabu sosial. Bahkan roti tawar pun dicurigai. Dr. Lembayung Senja sekarang sibuk meneliti "Sindrom Stres Pasca-Monokrom" dan menawarkan terapi "Rekonsiliasi Warna."
+
+Bimo Waskito akhirnya bisa merapikan kembali arsipnya, meskipun ia sekarang menyimpan map merah dan kuning di lemari terpisah, hanya untuk berjaga-jaga. Ibu Rembulan menjadi selebriti lokal, penutup teko pelanginya dipajang di museum kota (yang baru dicat ulang dengan warna hijau limau yang agak menyakitkan mata).
+
+Tuan Probo Negoro menerima penghargaan "Wirausaha Peduli Komunitas," meskipun di malam hari ia masih sering terbangun karena mimpi buruk dikejar luwak raksasa berwarna beige. Dan di pinggiran kota, dari cerobong pabrik Kreasi Kilap Kencana yang kini memproduksi ekstrak anti-beige, kadang-kadang terlihat kepulan asap tipis berwarna... hijau chartreuse yang aneh. Tapi mungkin itu hanya ilusi optik. Atau mungkin juga tidak. Di Sendang Sepia, Anda tidak pernah bisa terlalu yakin tentang warna.
+
+---
+**Illustration:** "A slightly bewildered, deadpan archivist (Bimo Waskito) holding up a ridiculously bright, rainbow-colored knitted tea cozy that glows faintly. Behind him, a sweating, mustachioed businessman (Tuan Probo Negoro) tries to give a press conference to confused townspeople all dressed in various dull shades of beige. A woman in thick glasses (Dr. Lembayung Senja) attempts to measure the tea cozy with a bizarre contraption resembling a giant egg whisk with wires. The background is a drab, beige townscape with a nondescript factory looming. Indonesian setting. Absurd humor style."

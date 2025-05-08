@@ -1,0 +1,94 @@
+# Pantulan yang Terlalu Bersemangat
+
+Purbawisesa Digdaya, atau Purbo bagi mereka yang cukup berani menyingkat namanya yang agung (atau cukup malas mengucapkannya secara lengkap), memiliki pekerjaan yang, terus terang saja, tidak akan pernah muncul dalam brosur karier sekolah menengah mana pun. Ia adalah Pemoles Refleksi Senior Kelas III di Departemen Kilau dan Refleksi Metafisik, sebuah entitas birokrasi yang keberadaannya seringkali lebih samar daripada debu di sudut ruangan yang jarang disapu. Tugas utamanya adalah memastikan Cermin Agung Paramita, pusaka nasional yang memantulkan lebih banyak daripada sekadar citra fisik, tetap berkilau prima. Ini melibatkan lebih dari sekadar lap dan cairan pembersih jendela biasa. Ini melibatkan Semir Sepatu Kilap Abadi Cap Kecoak Terbang.
+
+Jangan tanya mengapa semir sepatu. Protokol adalah protokol, bahkan ketika protokol tersebut tampak disusun oleh panitia yang mabuk sirup obat batuk kadaluwarsa. Ada berbagai jenis Kilap Abadi: Perak Subuh Biasa untuk kejernihan sehari-hari, Emas Senja Nostalgia untuk momen-momen reflektif yang mendalam, dan yang paling jarang digunakan, Hitam Keabadian Galaksi, yang konon bisa memoles goresan pada ego yang paling rapuh sekalipun—meskipun efek sampingnya terdaftar dalam manual setebal buku telepon kota kecil sebagai "berpotensi menimbulkan diskontinuitas realitas minor jika diaplikasikan dengan antusiasme berlebih." Purbo biasanya hanya berurusan dengan Perak Subuh Biasa. Itu pekerjaan yang stabil, jika tidak bisa dibilang membosankan.
+
+Pagi itu dimulai seperti pagi-pagi lainnya di kantor Departemen Kilau. Udara terasa pengap dengan aroma kertas formulir triplikat yang sudah lapuk dan keputusasaan halus yang tampaknya menjadi standar emisi gedung pemerintahan. Purbo baru saja menenggak cangkir ketiganya Kopi Ginseng Rasa Asbak—minuman kantor yang rasanya persis seperti namanya dan efek kafeinnya lebih mirip sengatan listrik tegangan rendah daripada dorongan energi—ketika sebuah memo mendarat di mejanya dengan bunyi *plop* yang menyedihkan. Memo itu berasal dari Jelita Puspawarni, Kepala Divisi Pemeliharaan Ego Reflektif, atasan Purbo yang berkomunikasi hampir secara eksklusif melalui kertas berwarna pastel dengan nada pasif-agresif yang begitu kental hingga hampir bisa dioleskan ke roti.
+
+Memo itu berbunyi: *“Yth. Sdr. Purbawisesa. Cermin Agung Paramita menunjukkan tingkat ‘kemurungan suboptimal’ pada kuadran tujuh belas. Mohon segera aplikasikan prosedur pemolesan standar untuk mengembalikan ‘kilau optimis regulasi’. Harap berhati-hati. Kita tidak ingin insiden ‘angsa berkepala nanas’ tahun lalu terulang. Terima kasih atas perhatiannya (yang diharapkan).”* Tanda tangan Jelita tergores di bagian bawah seperti bekas cakaran kucing yang tidak puas.
+
+Purbo mendesah. Kemurungan suboptimal. Istilah birokrasi untuk cermin yang tampak sedikit... bosan. Ia bangkit, meregangkan otot punggungnya yang menjerit protes karena terlalu lama duduk di kursi ergonomis yang ironisnya sama sekali tidak ergonomis, dan berjalan menuju lemari penyimpanan persediaan. Di sinilah nasib, atau mungkin hanya kecerobohan akibat Kopi Ginseng Rasa Asbak, mulai memainkan perannya. Kaleng-kaleng Kilap Abadi berjejer rapi, hampir identik kecuali label kecil berwarna. Mungkin karena pencahayaan koridor yang terkenal redup, atau mungkin karena pikirannya masih memikirkan kemungkinan logistik seekor angsa berkepala nanas, Purbo tanpa sadar meraih kaleng dengan label hitam legam, bukan perak pucat. Kaleng Hitam Keabadian Galaksi. Ia menyelipkannya ke dalam tas kerjanya tanpa memeriksa ulang.
+
+## Prosedur Pemolesan dan Kesalahan Fatal yang Berkilau
+
+Cermin Agung Paramita bukanlah cermin biasa. Tingginya menjulang tiga lantai di atrium utama gedung Departemen Kilau, permukaannya beriak lembut seperti air yang tenang, namun kadang-kadang memantulkan pemandangan yang tidak ada di depannya: jalanan kota dari lima puluh tahun lalu, lanskap planet asing yang belum ditemukan, atau, yang paling sering, versi sedikit lebih kecewa dari orang yang sedang bercermin. Merawatnya membutuhkan perancah khusus dan tingkat konsentrasi yang biasanya hanya dimiliki oleh para biksu pertapa atau orang yang mencoba merakit furnitur Swedia tanpa instruksi.
+
+Purbo naik ke atas perancah, kaleng semir di satu tangan, kain lap khusus berbahan serat mimpi buruk di tangan lain. Ia membuka kaleng Hitam Keabadian Galaksi, aroma aneh—seperti ozon bercampur vanila dan sedikit bau kaus kaki basah—menguar ke udara. Seharusnya ini menjadi peringatan pertama, karena Perak Subuh Biasa hanya berbau seperti... yah, tidak ada. Tapi Purbo, yang telinganya masih berdenging samar akibat memo Jelita, hanya menganggapnya sebagai bagian dari pesona pekerjaan.
+
+Ia mulai memoles kuadran tujuh belas, area di sudut kiri atas cermin yang memang tampak agak kusam, seolah-olah cermin itu sendiri sedang merenungkan pilihan hidupnya yang buruk. Purbo bekerja dengan gerakan memutar yang sudah dihafalnya, menyenandungkan lagu pop lawas yang liriknya salah semua. Ia begitu fokus pada tugasnya sehingga tidak memperhatikan keanehan-keanehan kecil yang mulai terjadi.
+
+Pertama, pantulan dirinya di cermin itu mengedip padanya. Bukan kedipan biasa, tapi kedipan konspiratorial, seolah-olah mereka berdua tahu sebuah rahasia lucu yang tidak diketahui orang lain. Purbo, yang mengira itu hanya matanya yang lelah atau efek samping Kopi Ginseng Rasa Asbak yang belum terdokumentasi, hanya mengedip balik dan terus memoles.
+
+Kemudian, pantulan seekor merpati yang kebetulan terbang melewati jendela atrium tampak terbang mundur dalam cermin. Ia mengepakkan sayapnya dengan panik ke arah yang salah sebelum menghilang dari pandangan. Purbo berhenti sejenak. "Aneh," gumamnya, lalu mengangkat bahu. Mungkin hanya hari Selasa. Hari Selasa seringkali aneh.
+
+Ia menyelesaikan pemolesan kuadran tujuh belas, mengagumi hasilnya. Area itu sekarang berkilau dengan kedalaman yang hampir mengganggu, hitam pekat seperti lubang hitam yang baru saja dipoles. Puas dengan pekerjaannya, Purbo turun dari perancah, membereskan peralatannya (masih belum menyadari kesalahannya), dan kembali ke mejanya untuk menulis laporan—dokumen setebal dua puluh halaman yang merinci penggunaan satu ons semir sepatu pada sebagian kecil cermin. Birokrasi memang luar biasa.
+
+## Ketika Pantulan Mulai Berulah
+
+Kekacauan tidak datang seperti banjir bandang, melainkan lebih seperti keran bocor yang tetesannya semakin cepat. Laporan pertama datang dari Departemen Lalu Lintas Metafisik (jangan tanya). Rupanya, pantulan lampu lalu lintas di genangan air hujan setelah badai semalam mulai menunjukkan sinyal yang bertentangan dengan lampu aslinya. Lampu asli merah, pantulan hijau. Lampu asli hijau, pantulan menampilkan gambar kucing menari. Hasilnya adalah kekacauan lalu lintas terburuk sejak insiden "jalan tol berubah menjadi selai kacang" tahun sebelumnya.
+
+Kemudian, laporan-laporan lain membanjir. Seorang wanita menelepon saluran bantuan darurat kota, panik karena pantulan kucing kesayangannya di jendela toko roti terus menyalak seperti anjing Doberman. Seorang politisi terkenal pingsan di tengah konferensi pers ketika pantulannya di mimbar mahoni yang mengkilap tiba-tiba mulai membocorkan skandal keuangan pribadinya dengan detail yang memalukan. Di kebun binatang kota, seekor flamingo dilaporkan mengalami krisis identitas setelah melihat pantulannya di kolam sedang melakukan gerakan tarian hip-hop yang rumit.
+
+Telepon di kantor Departemen Kilau berdering tanpa henti. Jelita Puspawarni keluar dari ruangannya, wajahnya sepucat kertas memo yang biasa ia gunakan. "Purbo!" serunya, nadanya tidak lagi pasif-agresif tetapi aktif-panik. "Cermin Agung! Pasti Cermin Agung lagi! Apa yang sudah kau lakukan?"
+
+Purbo, yang sedang sibuk mencoba menjelaskan kepada penelepon ke-17 mengapa pantulan roti tawarnya di pemanggang roti bersikeras memberikan nasihat investasi yang buruk, tergagap. "Saya? Saya hanya... memoles kuadran tujuh belas, Bu. Sesuai memo."
+
+"Kuadran tujuh belas?" Mata Jelita menyipit. "Area itu memang selalu sedikit... temperamental. Kita harus segera melakukan diagnostik penuh! Bentuk tim investigasi! Panggil ahli cermin kuno dari pegunungan! Jangan hanya berdiri di situ, Purbo, lakukan sesuatu!"
+
+Dan inilah bagaimana Purbo, orang yang secara tidak sengaja menyebabkan seluruh kekacauan ini, ditugaskan untuk memimpin investigasi terhadap Cermin Agung Paramita. Fokus semua orang tertuju pada cermin raksasa yang malang itu. Seminar darurat diadakan tentang "Psikologi Permukaan Reflektif". Tim ahli cermin kuno, yang terdiri dari tiga orang tua renta yang berkomunikasi hanya melalui dengungan tenggorokan dan menunjuk-nunjuk dengan jari keriput, didatangkan dengan helikopter. Semua orang sibuk menyalahkan cermin. Tidak ada yang melirik kaleng-kaleng semir sepatu di gudang. Terutama kaleng Hitam Keabadian Galaksi.
+
+## Investigasi yang Salah Arah dan Eskalasi Absurditas
+
+Purbo merasa seperti kapten kapal yang mencoba menavigasi badai dengan peta restoran pizza. Ia memimpin rapat, mendengarkan teori-teori aneh dari para ahli ("Mungkin Cermin Agung sedang mengalami pubertas kedua?"), dan mengisi formulir demi formulir. Ia mewawancarai Cermin Agung itu sendiri, yang tentu saja tidak menjawab, hanya memantulkan wajah Purbo yang semakin bingung dan lelah.
+
+Sementara itu, di luar gedung Departemen Kilau, kota semakin tenggelam dalam kekacauan reflektif. Orang-orang mulai takut pada cermin. Penjualan tirai dan penutup jendela meroket. Beberapa orang mencoba berkomunikasi dengan pantulan mereka, mencoba bernegosiasi atau bahkan berteman. Sebuah kultus baru muncul, menyembah "Entitas Pantulan Agung" dan mengklaim bahwa pantulan adalah jiwa sejati kita yang akhirnya memberontak. Pasar saham anjlok karena pantulan para pialang di layar monitor mereka menolak untuk menjual saham dan malah mulai menggambar bunga aster.
+
+Purbo sendiri tidak kebal. Pantulannya di layar komputernya yang mati mulai memberikan kritik pedas tentang pilihan dasinya. Pantulannya di sendok supnya saat makan siang memberinya tatapan menghakimi. Dan suatu pagi, ketika ia bercukur, pantulannya di cermin kamar mandi menolak untuk meniru gerakannya dan malah mulai melakukan aerobik dengan penuh semangat.
+
+"Ini tidak mungkin hanya Cermin Agung," gumam Purbo pada dirinya sendiri suatu sore, sambil menatap pantulan teko kopinya yang tampak sedang menulis puisi di atas uapnya sendiri. "Ini terlalu... menyebar luas."
+
+Ia mulai memperhatikan hal-hal kecil. Kilau aneh pada gagang pintu kantornya. Sepatu bot kulit milik petugas keamanan yang bersinar dengan intensitas yang hampir menyilaukan. Tumpukan kaleng Kilap Abadi kosong yang mencurigakan di dekat tempat sampah di luar pabrik pengolahan air kota—pabrik yang, kebetulan, terletak tepat di sebelah PT Kilau Maksimal Lestari, produsen tunggal Semir Sepatu Kilap Abadi Cap Kecoak Terbang.
+
+Sebuah pikiran mengerikan mulai terbentuk di benaknya, pikiran yang jauh lebih menakutkan daripada angsa berkepala nanas atau pantulan yang melakukan aerobik. Pikiran tentang kaleng hitam yang diambilnya secara tidak sengaja. Pikiran tentang aroma ozon dan vanila.
+
+## Momen Pencerahan (atau Kepanikan Lebih Lanjut)
+
+Dengan tangan gemetar, Purbo berlari kembali ke lemari penyimpanan. Ia memeriksa tumpukan kaleng semir yang tersisa. Benar saja. Kaleng Perak Subuh Biasa masih penuh. Kaleng Hitam Keabadian Galaksi yang seharusnya tidak tersentuh, kini terbuka dan isinya berkurang sekitar satu ons.
+
+Ia meraih kaleng hitam itu dan membaca label peringatan kecil di bagian belakang, tulisan yang begitu kecil sehingga ia memerlukan kaca pembesar kantor (yang pantulannya, untungnya, sedang tidur siang). Di sana, di antara peringatan tentang "jangan dimakan" dan "jauhkan dari jangkauan makhluk interdimensional", tertulis kalimat yang kini terasa seperti lonceng kiamat: *"Mengandung ekstrak ubur-ubur nebula kuantum langka. Pada permukaan dengan ketahanan ego rendah (misalnya: cermin murung, genangan air yang ragu-ragu, logam mengkilap yang kurang percaya diri), dapat menyebabkan diskontinuitas reflektif minor hingga sedang, manifestasi kepribadian laten pantulan, dan/atau keinginan mendadak pantulan untuk mengejar karier di bidang seni pertunjukan."*
+
+"Ekstrak ubur-ubur nebula kuantum..." bisik Purbo. Ia ingat pernah membaca memo internal yang sangat membosankan setahun lalu tentang perubahan formula rahasia Kilap Abadi, sesuatu tentang meningkatkan "faktor kilau transendental". Mereka pasti menambahkan bahan baru ini ke *semua* lini produk mereka, bukan hanya Hitam Keabadian Galaksi. Dan jika ada sedikit saja kontaminasi silang di pabrik... atau jika, entah bagaimana, bahan aktif ini bocor ke pasokan air...
+
+Bukan Cermin Agung Paramita yang menjadi masalah utama. Cermin itu hanyalah amplifier raksasa, permukaan dengan ego paling rendah dan paling reflektif di kota. Masalah sebenarnya adalah semir sepatu itu sendiri. Kilap Abadi Cap Kecoak Terbang telah mengubah setiap permukaan mengkilap di kota menjadi panggung bagi pemberontakan pantulan. Fokus pada Cermin Agung hanyalah pengalih perhatian kolosal.
+
+Purbo merasa campuran antara ngeri dan semacam kelegaan aneh. Setidaknya sekarang ia tahu penyebabnya. Masalahnya, apa yang harus dilakukan? Apakah ada "Penawar Kilap Abadi Cap Lalat Pusing"?
+
+## Operasi Pembersihan Reflektif Skala Kota
+
+Jelita Puspawarni tidak menerima kabar itu dengan baik. Setelah Purbo menjelaskan teorinya (dengan hati-hati menghilangkan bagian tentang kesalahannya sendiri dalam mengambil kaleng yang salah), wajah Jelita melewati serangkaian warna yang biasanya hanya terlihat pada gurita yang sedang stres berat.
+
+"Semir... sepatu?" desisnya. "Semua ini... karena semir sepatu? Dan PT Kilau Maksimal Lestari? Pak Bronto Kusumo dan obsesinya pada 'kilau ultimatif' itu!"
+
+Pak Bronto Kusumo, CEO PT Kilau Maksimal Lestari, adalah seorang pria eksentrik yang percaya bahwa kunci kebahagiaan universal adalah permukaan yang sangat mengkilap. Mottonya adalah "Jika tidak menyilaukan, itu tidak cukup bersih." Rupanya, dalam pengejaran kilau ultimatifnya, ia telah menambahkan bahan yang sedikit terlalu... aktif.
+
+Tidak ada waktu untuk menyalahkan. Kota berada di ambang kehancuran reflektif total. Jelita, dengan efisiensi dingin yang hanya bisa lahir dari kepanikan birokrasi tingkat tinggi, segera menyusun rencana. PT Kilau Maksimal Lestari digerebek (yang ternyata mudah karena semua petugas keamanan terlalu sibuk berdebat dengan pantulan mereka sendiri). Formula penawar—yang untungnya ada, meskipun diberi label "Semir Anti-Kilap Cap Kutu Loncat"—ditemukan di brankas pribadi Pak Bronto, di samping rencana bisnis untuk memoles bulan.
+
+Operasi pembersihan pun dimulai. Seluruh pegawai Departemen Kilau (dan beberapa sukarelawan dari kultus pantulan yang kecewa karena pantulan mereka ternyata tidak se-ilahi yang mereka kira) dikerahkan. Dengan menggunakan truk pemadam kebakaran yang dimodifikasi, helikopter penyiram tanaman, dan ribuan kain lap, mereka mulai mengaplikasikan Semir Anti-Kilap ke setiap permukaan reflektif di kota.
+
+Itu adalah pemandangan yang absurd. Orang-orang memoles genangan air, jendela toko, kap mobil, sendok garpu di restoran, bahkan kacamata orang lain. Purbo sendiri memimpin tim yang menangani Cermin Agung Paramita, dengan hati-hati mengoleskan penawar ke kuadran tujuh belas. Pantulannya, yang sebelumnya sedang mencoba juggling tiga bola lampu imajiner, perlahan-lahan berhenti dan kembali meniru gerakan Purbo dengan ekspresi sedikit cemberut.
+
+Perlahan tapi pasti, kekacauan mereda. Pantulan kembali menjadi pantulan—membosankan, dapat diprediksi, dan tidak lagi memberikan nasihat keuangan atau melakukan aerobik. Lalu lintas kembali normal (artinya macet seperti biasa, tapi setidaknya lampu lalu lintas sudah sinkron). Kucing kembali mengeong, politisi kembali berbohong tanpa bantuan pantulan mereka, dan flamingo kembali berdiri dengan satu kaki tanpa irama hip-hop.
+
+## Kilau yang Tersisa
+
+Kehidupan di kota kembali normal, atau setidaknya, versi normal yang baru dan sedikit lebih waspada terhadap permukaan mengkilap. PT Kilau Maksimal Lestari ditutup sementara (sampai mereka bisa membuktikan bahwa formula baru mereka tidak akan menyebabkan pemberontakan peralatan makan). Pak Bronto Kusumo dijatuhi hukuman pelayanan masyarakat: memoles semua gagang pintu di gedung balai kota dengan semir biasa, di bawah pengawasan ketat.
+
+Purbo kembali ke mejanya di Departemen Kilau. Sebuah memo baru dari Jelita Puspawarni menunggunya. Kali ini, kertasnya berwarna kuning cerah yang hampir ceria. Isinya: *“Yth. Sdr. Purbawisesa. Kerja bagus dalam menangani ‘insiden diskontinuitas reflektif’. Tingkat kilau optimis regulasi telah tercapai. Sebagai catatan, penggunaan Hitam Keabadian Galaksi untuk selanjutnya memerlukan persetujuan tertulis tiga lapis dari dewan antar-dimensi. Harap lebih berhati-hati di masa depan. Terima kasih.”* Tidak ada tanda seru, yang menurut standar Jelita, hampir setara dengan parade pita dan konfeti.
+
+Purbo menghela napas lega, meskipun sedikit lelah. Ia menuang secangkir lagi Kopi Ginseng Rasa Asbak. Saat ia mengangkat cangkir, ia melirik pantulannya di permukaan kopi yang gelap. Pantulannya menatap balik, tampak normal. Tapi kemudian, tepat sebelum Purbo menyesapnya, pantulan itu memberinya kedipan mata yang sangat, sangat samar. Sama seperti yang dilihatnya di Cermin Agung Paramita hari itu.
+
+Purbo menurunkan cangkirnya perlahan. Mungkin tidak semua ekstrak ubur-ubur nebula kuantum berhasil dinetralkan. Atau mungkin... mungkin pantulan memang selalu memiliki sedikit kepribadian mereka sendiri, dan mereka hanya butuh sedikit dorongan dari semir sepatu yang terlalu bersemangat untuk menunjukkannya. Purbo mengangkat bahu. Selama pantulan kopinya tidak mulai mengkritik pilihan hidupnya, mungkin sedikit kedipan mata sesekali tidak terlalu buruk. Setidaknya itu membuat hari Selasa sedikit kurang membosankan.
+
+---
+**Illustration:** "An absurdly chaotic Indonesian city street. Reflections in shop windows, puddles, and shiny car hoods are misbehaving wildly: a cat's reflection barks like a dog, a reflected traffic light shows a dancing banana, a man argues furiously with his own reflection in a polished hubcap. In the background, a giant, shimmering mirror (Cermin Agung Paramita) looms over the city. In the foreground, a man in a slightly rumpled uniform (Purbawisesa 'Purbo' Digdaya) nervously polishes a puddle with shoe polish from a can labelled 'Kilap Abadi Cap Kecoak Terbang', looking bewildered by the surrounding chaos. The style is vibrant, slightly cartoonish, capturing the bureaucratic absurdity and reflective madness."

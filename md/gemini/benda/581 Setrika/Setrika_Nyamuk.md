@@ -1,0 +1,60 @@
+# Perang Dingin di Atas Papan Setrika
+
+## Purnomo dan Altar Kerapiannya
+
+Purnomo Jingga adalah seorang pria yang mendekati usia di mana punggung mulai mengeluarkan bunyi-bunyian aneh saat membungkuk, tetapi semangatnya untuk kemeja yang licin sempurna masih membara sepanas inti matahari mini. Baginya, kekusutan pada kain bukan sekadar ketidakteraturan estetika; itu adalah penghinaan pribadi, serangan langsung terhadap tatanan alam semesta yang rapuh, yang kebetulan berpusat di lemari pakaiannya.
+
+Ruang setrikanya, sebuah bilik sempit di ujung lorong yang dulunya mungkin dirancang sebagai gudang sapu oleh arsitek yang kurang imajinatif (atau mungkin terlalu imajinatif, tergantung perspektif Anda), adalah kuilnya. Di dalamnya bersemayam artefak suci: The Flattenator 5000. Ini bukan sekadar setrika uap. Oh, bukan. Menurut Purnomo, yang sering terlibat dalam percakapan satu arah dengannya saat larut malam, The Flattenator 5000 memiliki tingkat kesadaran setara dengan moluska yang sangat cerdas atau politisi tingkat rendah. Setrika itu memiliki tombol-tombol yang berkilauan misterius, mengeluarkan desisan penuh makna, dan, yang paling penting, mampu mengubah sehelai kain lecek menjadi manifestasi fisik dari ketenangan batin. Atau setidaknya, itulah yang Purnomo yakini setelah membaca brosur penjualannya yang ditulis dalam bahasa pemasaran hiperbolik tingkat tinggi.
+
+Papan setrikanya, model "EverFlat Pro Deluxe", berdiri gagah laksana altar, disinari lampu neon yang berkedip-kedip seirama dengan detak jantung Purnomo yang penuh antisipasi setiap kali sesi penyetrikaan dimulai. Udara di ruangan itu selalu pengap, beraroma campuran unik antara uap panas, pelembut pakaian "Aroma Fajar di Pelabuhan Kertas", dan sedikit keputusasaan eksistensial ringan yang tampaknya menempel pada semua bilik sempit tanpa jendela.
+
+## Serangan Mendadak Pasukan Miniatur
+
+Masalah dimulai pada suatu Selasa sore yang gerah, hari yang biasanya ditandai Purnomo di kalendernya sebagai "Hari Penaklukan Katun". Saat ia sedang khusyuk meratakan kerah kemeja putih kesayangannya (kemeja yang sama yang pernah ia pakai saat berhasil membeli roti terakhir di toko sebelum tutup), sesuatu yang ganjil terjadi. Seekor nyamuk.
+
+Bukan sembarang nyamuk, pikiran Purnomo segera bekerja lembur. Nyamuk biasa akan berdengung di telinga, mencari kapiler yang lengah, dan umumnya berperilaku seperti parasit menjengkelkan yang memang seharusnya. Tapi nyamuk ini berbeda. Ia terbang dengan keanggunan yang aneh, mengabaikan lengan Purnomo yang terbuka dan berkeringat, dan mendarat dengan lembut tepat di permukaan The Flattenator 5000 yang sedang panas membara.
+
+Purnomo tertegun. Apakah nyamuk itu memiliki kecenderungan bunuh diri yang puitis? Apakah ia ingin merasakan sensasi terakhir dari panas ekstrem sebelum bergabung dengan paduan suara nyamuk di alam baka? Tapi tidak. Nyamuk itu hanya duduk di sana, menggosok-gosok kaki depannya seolah sedang merenungkan makna kehidupan atau, kemungkinan besar, hanya membersihkan debu. Lalu, ia terbang lagi, bergabung dengan dua temannya yang tiba-tiba muncul entah dari mana dan melakukan manuver serupa di atas kemeja yang baru saja disetrika, meninggalkan jejak kaki mungil yang hampir tak terlihat namun bagi Purnomo terasa seperti grafiti di atas Mona Lisa.
+
+Dalam beberapa hari, insiden ini berkembang menjadi invasi skala penuh. Lusinan, mungkin ratusan (Purnomo tidak pandai menghitung serangga terbang kecil di bawah tekanan), nyamuk mulai menjadikan ruang setrika sebagai tempat nongkrong favorit mereka. Mereka tidak menggigit. Mereka tidak berdengung mengganggu. Mereka hanya... hinggap. Di setrika panas, di pakaian yang baru licin, di kabel listrik, seolah-olah mereka adalah turis-turis kecil yang mengagumi keajaiban teknologi pemanas modern.
+
+"Ini bukan kebetulan," gumam Purnomo pada The Flattenator 5000 suatu malam, sambil mengamati formasi V aneh yang dibentuk nyamuk-nyamuk itu di langit-langit. "Mereka terorganisir. Ini pasti ulah 'Sindikat Nyamuk Anti-Kusut Distrik 7'. Aku pernah membacanya di pamflet kesehatan masyarakat yang sangat tidak bisa diandalkan." Narator cerita ini, yang kebetulan bersimpati pada penderitaan Purnomo (atau mungkin hanya bosan), merasa perlu menambahkan bahwa eksistensi 'Sindikat Nyamuk Anti-Kusut Distrik 7' sangat diragukan di luar kepala Purnomo sendiri.
+
+## Eskalasi Menuju Kebuntuan Tekstil
+
+Perang dingin pun dimulai. Purnomo, merasa dirinya sebagai benteng terakhir peradaban melawan anarki entomologis, melancarkan serangkaian serangan balasan yang semakin absurd. Pertama, ia mencoba perangkap lengket standar, tetapi nyamuk-nyamuk itu, dengan kecerdasan licik yang hanya bisa dibayangkan oleh Purnomo, tampaknya mampu mendeteksi perekat dari jarak jauh dan menghindarinya dengan manuver udara yang memukau.
+
+Kemudian, ia beralih ke senjata kimia: semprotan anti-serangga beraroma pinus Alpen imitasi. Efeknya justru bencana. Nyamuk-nyamuk itu tampaknya menikmati aroma kimiawi tersebut, sementara The Flattenator 5000 mengeluarkan bunyi mendesis protes yang jelas-jelas tersinggung (setidaknya menurut interpretasi Purnomo). Udara di ruangan menjadi begitu pekat dengan aroma pinus palsu sehingga Purnomo sendiri mulai merasa seperti pohon Natal yang gagal.
+
+Strategi berikutnya melibatkan diplomasi, atau setidaknya upaya Purnomo untuk itu. Ia mencoba berkomunikasi dengan para penyusup bersayap itu menggunakan serangkaian dengungan bernada tinggi dan rendah yang ia yakini meniru bahasa nyamuk, berdasarkan artikel blog yang ia temukan berjudul "Berbicara dengan Serangga: Panduan untuk Pemula yang Optimis". Hasilnya hanya tatapan kosong dari para nyamuk (jika nyamuk bisa menatap kosong) dan sakit tenggorokan bagi Purnomo.
+
+Dalam keputusasaannya, Purnomo kembali ke sumber pengetahuan tertinggi: buku panduan The Flattenator 5000. Buku itu, setebal novel perang dan ditulis dalam bahasa birokrasi teknis yang tampaknya sengaja dirancang untuk membingungkan, menawarkan sedikit bantuan praktis. Bab tentang "Pemeliharaan Rutin dan Interaksi dengan Fauna Lokal" hanya berisi satu kalimat samar: "Dalam kasus interferensi biologis non-standar, konsultasikan dengan Lampiran G-Subseksi Delta-9." Tentu saja, Lampiran G-Subseksi Delta-9 hilang, kemungkinan digunakan sebagai tatakan gelas oleh pemilik sebelumnya atau diculik oleh faksi nyamuk yang lebih radikal.
+
+Di halaman terakhir buku panduan itu, tertempel sebuah stiker kecil berwarna kuning pucat dengan tulisan dalam font mikroskopis. Purnomo, yang matanya sudah lelah karena membaca jargon teknis, selama ini mengabaikannya, menganggapnya sebagai peringatan standar tentang bahaya listrik atau garansi yang sudah kedaluwarsa.
+
+## Wahyu Beraroma Lavender
+
+Suatu malam, ketika frustrasinya mencapai puncak dan ia nyaris mempertimbangkan untuk menyetrika nyamuk satu per satu (sebuah ide yang cepat ia buang karena potensi kekacauan dan noda permanen pada permukaan setrika), sikunya secara tidak sengaja menyenggol tombol aneh di sisi The Flattenator 5000. Tombol ini tidak ada dalam diagram utama buku panduan dan Purnomo selalu menganggapnya sebagai hiasan atau fitur sisa dari model prototipe.
+
+Terdengar bunyi *klik* lembut, diikuti desisan halus. Kemudian, semburan kabut tipis beraroma lavender menyelimuti ruangan. Itu adalah fitur "Semprotan Penyegar Kain Otomatis" yang Purnomo anggap sebagai gimmick pemasaran murahan dan tidak pernah ia aktifkan.
+
+Reaksi nyamuk-nyamuk itu seketika dan dramatis. Dengungan kolektif mereka berubah nada, dari dengungan santai menjadi suara panik bernada tinggi. Mereka terbang tak menentu, menabrak dinding, lampu, dan satu sama lain, seolah-olah aroma lavender adalah sinyal serangan udara nuklir bagi spesies mereka. Dalam beberapa detik, seluruh armada udara bersayap itu berhamburan keluar ruangan melalui celah ventilasi kecil yang selama ini Purnomo tidak sadari keberadaannya.
+
+Purnomo berdiri terpaku, menghirup aroma lavender yang menenangkan. Keheningan yang tiba-tiba terasa memekakkan telinga. Solusinya ada di sana selama ini, tersembunyi di depan mata, sebuah tombol konyol yang ia abaikan. Senjata pamungkas melawan Sindikat Nyamuk Anti-Kusut bukanlah perangkap rumit atau semprotan kimia, melainkan fitur opsional yang dirancang untuk membuat pakaian berbau seperti taman nenek-nenek.
+
+## Gencatan Senjata yang Wangi dan Kebenaran di Dasar Botol
+
+Namun, kemenangan Purnomo berumur pendek. Keesokan harinya, saat ia hendak memulai sesi penyetrikaan dengan hati gembira dan bebas nyamuk, ia menyadari sesuatu. Ruangan itu memang bebas nyamuk, tetapi aroma lavender yang samar masih tertinggal. Dan ketika ia menyemprotkan pelembut pakaian favoritnya, "Aroma Fajar di Pelabuhan Kertas," ke atas kemeja, seekor nyamuk tunggal, mungkin pengintai atau pembelot, muncul dari ventilasi, terbang ragu-ragu, lalu mendarat dengan gembira tepat di area yang baru disemprot pelembut.
+
+Sebuah bola lampu imajiner (mungkin model hemat energi) menyala di atas kepala Purnomo. Lavender mengusir mereka. Tapi... apa yang menarik mereka sejak awal? Ia mengendus botol pelembut pakaian itu. Aromanya memang menyenangkan, perpaduan kompleks antara kertas koran basah, sedikit garam laut, dan sesuatu yang manis dan samar-samar... menarik serangga?
+
+Stiker kuning kecil di buku panduan setrika itu! Dengan tangan gemetar, Purnomo mengambil kaca pembesar (yang biasanya ia gunakan untuk memeriksa serat kain). Tulisan mikroskopis itu berbunyi: "Peringatan: Penggunaan bersamaan dengan pelembut pakaian berbasis Fero-Sukrosa Sintetis dapat menarik spesies *Culicidae* tertentu. Untuk daftar lengkap merek yang tidak kompatibel, lihat situs web kami (saat ini sedang dalam perbaikan)."
+
+Jadi, bukan The Flattenator 5000 yang menjadi daya tarik utama. Bukan panasnya. Bukan dugaan kesadarannya. Itu adalah pelembut pakaiannya! Nyamuk-nyamuk itu, yang ternyata hanyalah nyamuk biasa yang sangat menyukai aroma aneh dari pelembut pakaian Purnomo, secara tidak sengaja menemukan surga wewangian di ruang setrika yang hangat. Seluruh teori konspirasi Sindikat Nyamuk Anti-Kusut runtuh seperti rumah kartu di tengah angin sepoi-sepoi.
+
+Purnomo menatap botol pelembut pakaian itu, lalu ke setrika, lalu ke ventilasi tempat para nyamuk menghilang. Ia bisa saja mengganti pelembut pakaiannya. Itu solusi logis. Tapi entah kenapa, gagasan itu terasa... antiklimaks. Setelah semua drama, semua strategi perang dingin tekstil, semua percakapan larut malam dengan setrika semi-sadar, kembali ke pelembut pakaian biasa terasa seperti pengkhianatan terhadap absurditas yang telah ia bangun dengan susah payah.
+
+Maka, Purnomo Jingga membuat keputusan. Ia akan tetap menggunakan "Aroma Fajar di Pelabuhan Kertas". Tapi ia juga akan menyalakan fitur semprotan lavender setiap sepuluh menit sekali. Ini akan menjadi gencatan senjata yang rapuh, perang aroma yang konstan, sebuah tarian aneh antara daya tarik dan penolakan di kuil kerapiannya. Mungkin, pikirnya sambil tersenyum tipis, sedikit kekacauan bersayap adalah harga yang pantas untuk pakaian yang licin sempurna dan cerita yang bagus untuk diceritakan kepada setrika kesayangannya. Narator, sambil menggelengkan kepala, diam-diam setuju.
+
+---
+**Illustration:** "A middle-aged man, Purnomo Jingga, wearing an overly neat, crisp shirt, stands in a cramped, steamy laundry room. He's aiming his high-tech steam iron, The Flattenator 5000 (which looks slightly sentient with glowing buttons), like a weapon towards a swarm of mosquitoes. The mosquitoes aren't attacking him, but instead are absurdly congregating and landing peacefully on the hot iron and a freshly ironed shirt on the board, leaving tiny footprints. One large mosquito sits nonchalantly on the iron's handle. In the background, a bottle labeled 'Aroma Fajar di Pelabuhan Kertas' fabric softener sits ominously on a shelf. The scene has a humorous, slightly paranoid, absurd feel. Style: Cartoonish realism with exaggerated details."

@@ -1,0 +1,106 @@
+# Warisan Wangi Firaun Nyentrik
+
+Firaun Tutankhamun III Setengah bukanlah pemimpin Mesir Jaman Batu Bara yang biasa Anda bayangkan dari buku sejarah yang sampulnya sudah agak lecek. Alih-alih terobsesi dengan piramida megah atau menaklukkan negeri tetangga yang warganya terkenal suka makan keripik bawang terlalu keras, Yang Mulia Firaun justru memiliki ambisi yang jauh lebih... aromatik. Beliau ingin dikenang sepanjang masa bukan karena kebijaksanaannya, tapi karena berhasil menciptakan lilin wangi paling sempurna, paling abadi, dan paling spesifik aromanya di seluruh alam semesta (atau setidaknya di lembah Nil bagian hilir). Kisah ini adalah tentang pencarian epik beliau akan warisan wangi yang membingungkan para ahli warisnya kelak.
+
+## ## Ambisi Setinggi Api Lilin
+
+Istana Firaun Tutankhamun III Setengah tidak dipenuhi oleh suara pahat batu atau teriakan mandor proyek raksasa. Sebaliknya, udara dipenuhi aroma-aroma eksperimental yang kadang menyenangkan (seperti "Embun Pagi di Ladang Papirus"), kadang membingungkan ("Debu Kosmik Setelah Kejadian Besar yang Tidak Pernah Terjadi"), dan seringkali gagal total ("Keringat Unta Kehujanan"). Sang Firaun sendiri, seorang pria berperawakan sedang dengan mahkota yang selalu sedikit miring ke kiri, sering terlihat mondar-mandir di lorong istana, bukan memeriksa peta militer, melainkan mengendus-endus sampel lilin terbaru yang disajikan oleh kepala perajin lilin kerajaannya.
+
+"Imhotep KW Super!" seru Firaun suatu pagi yang cerah, suaranya menggema di aula pertemuan yang dindingnya dihiasi relief dewa-dewi yang tampak bosan. "Sampel terbaru ini... aromanya seperti... seperti birokrasi yang terlalu bersemangat tapi kurang tidur. Bukan ini yang kumaksud!"
+
+Imhotep KW Super, seorang pria kurus dengan janggut kepang rapi dan tatapan mata serius yang biasanya hanya dimiliki oleh arsitek piramida (sebuah profesi yang diam-diam ia rindukan), membungkuk hormat. "Ampun, Yang Mulia Penguasa Wangi. Menciptakan aroma 'Kepuasan Setelah Mengisi Formulir Pajak dengan Benar' memang terbukti lebih sulit dari perkiraan. Mungkin kita perlu menambahkan sedikit esensi bunga teratai langka yang hanya mekar saat bulan purnama gerhana sebagian?"
+
+Firaun mengibas-ngibaskan tangannya. "Teratai? Terlalu klise! Aku ingin sesuatu yang... abadi! Sesuatu yang ketika orang menciumnya ribuan tahun dari sekarang, mereka akan berkata, 'Ah, ini pasti zaman Tutankhamun III Setengah, masa keemasan efisiensi pencatatan inventaris gudang kerajaan!'" Beliau berhenti sejenak, menatap ke langit-langit aula dengan tatapan menerawang. "Aku ingin Lilin Abadi Agung! Lilin yang sumbunya takkan pernah habis, nyalanya takkan pernah padam, dan wanginya... wanginya harus menangkap esensi keabadian itu sendiri!"
+
+Imhotep KW Super menelan ludah. Ini adalah proyek paling ambisius yang pernah ditugaskan kepadanya, bahkan lebih rumit daripada mendesain tempat lilin anti-gravitasi yang sempat diminta Firaun minggu lalu (proyek itu berakhir dengan beberapa vas bunga melayang tak terkendali di taman istana). "Keabadian, Paduka?" tanyanya hati-hati. "Aroma keabadian itu seperti apa persisnya? Apakah seperti pasir gurun yang tak berujung? Atau seperti tatapan Sphinx yang tahu segalanya tapi memilih diam?"
+
+"Bukan, bukan!" Firaun menjentikkan jarinya. "Lebih spesifik! Aku ingin aroma... momen hening tepat sebelum bersin! Ya! Ada antisipasi, ada ketegangan, ada janji pelepasan yang tak terhindarkan! Itu dia! Keabadian adalah antisipasi bersin yang tak kunjung datang! Ciptakan itu dalam bentuk lilin, Imhotep KW Super!"
+
+Imhotep KW Super hanya bisa mengangguk pasrah. Menciptakan aroma momen sebelum bersin. Tugas ini akan membutuhkan lebih dari sekadar bunga teratai. Mungkin ia perlu berkonsultasi dengan para dewa, atau setidaknya dengan divisi penelitian dan pengembangan aroma kerajaan yang baru dibentuk (yang saat ini hanya terdiri dari satu orang juru tulis yang alergi serbuk sari).
+
+## ## Perburuan Bahan Baku Absurd
+
+Menciptakan Lilin Abadi Agung dengan aroma "Antisipasi Bersin Abadi" memerlukan bahan-bahan yang tidak bisa ditemukan di pasar lokal atau bahkan di katalog pemasok bahan kerajinan Mesir Jaman Batu Bara yang paling lengkap sekalipun. Imhotep KW Super memulai perburuannya dengan semangat seorang ilmuwan gila yang baru saja diberi dana penelitian tak terbatas.
+
+Target pertama: lilin (wax) dasar. Bukan sembarang lilin lebah. Firaun menginginkan sesuatu yang memiliki potensi keabadian intrinsik. Setelah berminggu-minggu mempelajari teks-teks kuno (yang lebih banyak membahas cara mengawetkan ikan daripada membuat lilin), Imhotep KW Super menemukan referensi samar tentang Kumbang Kilaumalam Gurun. Kumbang ini, menurut legenda yang ditulis di atas pecahan tembikar yang ditemukan di bawah tumpukan cucian kotor seorang pendeta rendahan, menghasilkan sekresi lilin yang berpendar lembut dalam gelap dan konon bisa bertahan dari panas ekstrem serta kutukan ringan.
+
+Mendapatkan lilin Kumbang Kilaumalam Gurun bukanlah perkara mudah. Ekspedisi harus dikirim ke Gurun Desikasi Total, sebuah tempat yang begitu kering hingga fatamorgana pun malas muncul. Tim ekspedisi, yang dipimpin oleh seorang veteran perang melawan suku barbar pemakan acar lobak, kembali setelah tiga bulan dengan hanya membawa satu toples kecil berisi lilin berwarna mutiara yang berpendar samar. "Kumbangnya sangat pemalu, Tuan Imhotep," lapor pemimpin ekspedisi, wajahnya masih merah karena terbakar matahari dan sedikit trauma karena dikejar kalajengking raksasa yang bisa bermain harmonika. "Dan mereka hanya mau mengeluarkan lilin jika diputarkan musik harpa dengan tempo *allegro non troppo*." (Ini adalah detail kecil yang penting untuk dicatat).
+
+Bahan berikutnya: sumbu abadi. Sumbu biasa dari kapas atau linen jelas tidak akan cukup. Imhotep KW Super menghabiskan waktu berhari-hari di perpustakaan kerajaan, mengabaikan peringatan pustakawan tentang denda keterlambatan pengembalian papirus resep masakan Firaun sebelumnya. Akhirnya, ia menemukan solusi dalam sebuah manuskrip tentang botani mistis: serat dari tanaman Rambat Kekal Abadi, tanaman parasit yang konon tumbuh di puncak gunung paling terpencil di ujung dunia (atau setidaknya di ujung peta yang digambar oleh kartografer yang agak malas). Mendapatkan serat ini melibatkan negosiasi alot dengan suku penjaga gunung yang komunikasinya hanya menggunakan siulan dan bahasa isyarat yang rumit melibatkan gerakan alis.
+
+Dan akhirnya, komponen paling krusial: aroma "Antisipasi Bersin Abadi". Bagaimana cara menangkap esensi momen tersebut? Imhotep KW Super mencoba berbagai pendekatan. Ia mencoba menyuling udara dari ruangan tempat orang-orang sering menahan bersin (hasilnya beraroma debu dan sedikit kekecewaan). Ia mencoba mengekstrak minyak dari bulu hidung kucing Firaun, Meongkhamun, yang terkenal sering terlihat seperti akan bersin tapi tidak pernah jadi (Meongkhamun sangat tidak kooperatif dan hanya memberikan tatapan menghina).
+
+Solusi datang dari sumber yang tak terduga. Anubis Penjaga Gudang Lilin, dewa berkepala jakal yang diturunkan pangkatnya menjadi manajer inventaris karena kesalahan administrasi di alam baka (kesalahan melibatkan formulir reinkarnasi yang tertukar), mengeluh kepada Imhotep KW Super suatu sore. "Aku bersumpah, Imhotep," gerutu Anubis sambil membersihkan kacamata bacanya, "bau ozon tipis sebelum badai debu di Lembah Para Bangsawan itu... entah kenapa selalu membuat hidungku gatal. Rasanya seperti mau bersin, tapi tidak pernah benar-benar terjadi. Sangat mengganggu konsentrasiku saat menghitung stok lilin aroma 'Papirus Lembab'."
+
+Mata Imhotep KW Super berbinar. Ozon tipis sebelum badai debu! Itulah kuncinya! Ia segera memerintahkan tim penangkap badai (sebuah divisi baru yang dibentuk khusus untuk proyek ini) untuk mengumpulkan sampel udara pra-badai dari lokasi paling strategis. Proses ini berbahaya dan seringkali berakhir dengan anggota tim tersesat atau tertimbun pasir, tetapi demi Lilin Abadi Agung, semua pengorbanan dianggap... dapat diterima.
+
+Sementara itu, di gudang lilin yang luas dan remang-remang, Anubis terus menggerutu. "Lilin lagi, lilin lagi," gumamnya sambil memeriksa tanggal kedaluwarsa pada lilin aroma 'Nil Menguap'. "Dulu tugasku menimbang jantung manusia melawan bulu Ma'at. Sekarang? Memastikan lilin aroma 'Ketombe Sphinx' tidak meleleh di musim panas. Sungguh penurunan karir yang drastis." Di sudut lain, Meongkhamun, kucing Firaun yang memiliki akses tak terbatas ke seluruh istana, dengan sengaja menyenggol sebuah prototipe lilin kecil hingga jatuh dan pecah, lalu menjilat cakarnya dengan ekspresi puas yang tak terbaca.
+
+## ## Uji Coba, Kegagalan, dan Sabotase Halus
+
+Proses pembuatan Lilin Abadi Agung dipenuhi serangkaian uji coba yang spektakuler dan seringkali berakhir dengan kegagalan yang sama spektakulernya. Laboratorium Imhotep KW Super, yang terletak di sayap istana yang paling terpencil (untuk meminimalkan keluhan tentang bau aneh dari para pejabat lain), menjadi saksi bisu berbagai bencana kecil.
+
+Prototipe pertama, menggunakan lilin lebah biasa dengan sedikit campuran debu mumi (ide buruk sejak awal), menghasilkan lilin yang mengeluarkan asap hitam pekat beraroma penyesalan kuno dan membuat semua orang di radius lima puluh meter merasa ingin meminta maaf kepada nenek buyut mereka.
+
+Prototipe kedua, mencoba menggabungkan lilin Kumbang Kilaumalam Gurun dengan sumbu biasa, menghasilkan nyala api yang sangat terang tetapi tidak stabil. Lilin itu meledak secara tiba-tiba saat Firaun sedang mengamatinya dengan penuh harap, meninggalkan jelaga berbentuk tanda tanya di langit-langit laboratorium dan alis Firaun yang sedikit hangus. "Hmm," gumam Firaun sambil mengusap alisnya, "kurang abadi, lebih seperti kembang api yang terlalu bersemangat. Coba lagi, Imhotep KW Super!"
+
+Prototipe ketiga, menggunakan sumbu Rambat Kekal Abadi dengan lilin standar, terbakar dengan stabil tetapi aromanya salah total. Alih-alih "Antisipasi Bersin Abadi", lilin itu mengeluarkan aroma "Handuk Basah yang Terlupakan di Dasar Keranjang Cucian". Firaun hampir memecat Imhotep KW Super di tempat, tetapi kepala perajin itu berhasil meyakinkannya bahwa ini adalah bagian dari proses ilmiah yang rumit dan tak terhindarkan.
+
+Di tengah semua kegagalan ini, ada faktor lain yang bermain: Meongkhamun. Kucing Firaun ini, dengan kecerdasannya yang sinis dan gerakannya yang senyap, tampaknya memiliki agenda tersendiri. Beberapa kali, sampel lilin Kumbang Kilaumalam Gurun yang berharga ditemukan terguling di lantai, sumbu Rambat Kekal Abadi tampak seperti habis dikunyah-kunyah, dan catatan penting Imhotep KW Super ditemukan dengan jejak kaki kecil berlumpur di atasnya. Imhotep mencurigai adanya sabotase, mungkin dari pendeta Dewa Matahari Ra yang iri karena Firaun lebih fokus pada lilin daripada ritual matahari terbit, atau mungkin dari serikat pembuat obor yang bisnisnya terancam. Ia memasang perangkap tikus mini di sekitar laboratorium, tetapi yang tertangkap hanyalah seorang juru tulis yang sedang mencari tempat untuk tidur siang.
+
+Kecurigaan Imhotep sempat teralihkan ketika sebuah insiden aneh terjadi. Salah satu lilin eksperimental, yang dirancang untuk menangkap aroma "Keheningan Perpustakaan", secara tidak sengaja mulai mengeluarkan suara mendesis pelan yang terdengar seperti keluhan birokratis tentang formulir yang hilang. Lilin itu kemudian secara spontan memanggil dewa minor pelindung sandal yang hilang, sosok kecil kebingungan yang muncul sekejap di atas nyala api sebelum menghilang lagi, meninggalkan aroma samar kulit sandal tua. "Ini semakin aneh," gumam Imhotep sambil mencatat kejadian itu di buku lognya. "Mungkin ada kutukan pada proyek ini."
+
+Namun, petunjuk sebenarnya ada di depan matanya. Suatu malam, saat bekerja lembur ditemani secangkir teh kamomil Mesir, Imhotep melihat Meongkhamun mendekati meja kerjanya. Kucing itu melompat dengan anggun, mengendus toples berisi lilin Kumbang Kilaumalam Gurun, lalu dengan sengaja mendorongnya dengan hidungnya hingga hampir jatuh. Imhotep berhasil menangkapnya tepat waktu. "Aha!" seru Imhotep pelan. "Jadi kau biang keladinya, wahai makhluk berbulu perusak!" Meongkhamun hanya balas menatap dengan ekspresi datar, lalu mulai membersihkan bulunya seolah-olah tidak ada yang terjadi. Motif sabotase kucing itu tetap menjadi misteri. Mungkin ia hanya bosan. Mungkin ia tidak suka aroma antisipasi bersin. Atau mungkin, ia hanya seekor kucing yang melakukan hal-hal kucingiah, tetapi dalam skala firaunik.
+
+## ## Terobosan Berpendar dan Aroma yang... Cukup
+
+Setelah berbulan-bulan penuh kegagalan, ledakan kecil, aroma aneh, dan sabotase kucing, Imhotep KW Super hampir menyerah. Dana penelitian menipis, kesabaran Firaun mulai mencapai batasnya (terlihat dari frekuensi beliau menghela napas panjang saat melewati laboratorium), dan bahkan Anubis mulai menawarkan solusi alternatif dari alam baka (kebanyakan melibatkan pengorbanan kambing, yang ditolak Imhotep karena alasan logistik dan kebersihan).
+
+Namun, saat itulah Imhotep teringat detail kecil dari laporan ekspedisi Gurun Desikasi Total: Kumbang Kilaumalam Gurun hanya mau mengeluarkan lilinnya jika diputarkan musik harpa dengan tempo *allegro non troppo*. "Mungkin," pikir Imhotep, "kualitas lilinnya sendiri dipengaruhi oleh getaran harmonis?"
+
+Dengan secercah harapan terakhir, Imhotep KW Super memutuskan untuk mencoba pendekatan baru. Ia mengumpulkan sisa lilin Kumbang Kilaumalam Gurun yang berharga, serat Rambat Kekal Abadi yang sudah diperbaiki setelah insiden pengunyahan oleh Meongkhamun, dan esensi "Ozon Pra-Badai Debu" yang berhasil dikumpulkan tim penangkap badai (meskipun dengan beberapa korban sengatan listrik statis).
+
+Kali ini, alih-alih mencampurnya begitu saja, Imhotep mengatur proses peleburan dan pencetakan lilin diiringi alunan musik harpa lembut yang dimainkan oleh musisi istana terbaik (yang biasanya bermain untuk menidurkan Firaun). Ia memastikan tempo persis *allegro non troppo*. Udara di laboratorium terasa berbeda, lebih tenang, lebih... harmonis. Bahkan Meongkhamun, yang mengintip dari balik tumpukan papirus bekas, tampak sedikit mengantuk dan tidak berminat merusak apa pun.
+
+Lilin dituangkan ke dalam cetakan khusus berbentuk obelisk mini (atas permintaan Firaun yang tiba-tiba merasa bentuk silinder terlalu membosankan). Serat Rambat Kekal Abadi dimasukkan sebagai sumbu. Esensi ozon ditambahkan pada saat-saat terakhir, tepat ketika lilin mulai mengeras. Proses pendinginan dilakukan secara perlahan di dalam ruangan kedap suara yang didinginkan oleh kipas bertenaga budak (yang diberi bonus minuman kurma dingin).
+
+Hasilnya adalah sebuah lilin yang tampak sederhana namun elegan. Warnanya mutiara lembut, dan ketika dinyalakan, ia mengeluarkan pendaran redup yang menenangkan, persis seperti deskripsi lilin Kumbang Kilaumalam Gurun. Nyalanya stabil, tidak berkedip, tidak berasap. Dan aromanya...
+
+Imhotep mendekat, mengendus hati-hati. Bukan aroma handuk basah. Bukan aroma penyesalan kuno. Bukan ledakan. Aromanya halus, nyaris tak terasa. Ada sedikit bau ozon yang bersih, sedikit nuansa debu halus di udara, dan... ya, semacam ketegangan yang menggantung. Bukan persis seperti antisipasi bersin, mungkin lebih mirip antisipasi... sesuatu. Sesuatu yang tidak terlalu penting, tapi tetap dinantikan. Mungkin seperti menunggu giliran di kantor pos antardimensi.
+
+"Ini... berhasil?" bisik Imhotep pada dirinya sendiri. Lilin itu terus menyala dengan tenang, pendarannya menerangi wajahnya yang lelah namun puas. Sumbu Rambat Kekal Abadi tampaknya bekerja, tidak memendek sama sekali setelah satu jam terbakar. Lilin Kumbang Kilaumalam Gurun memberikan stabilitas dan pendaran. Dan aromanya... yah, cukup dekat. Mungkin "Antisipasi Pengumuman Minor yang Tidak Terlalu Mendesak" adalah deskripsi yang lebih akurat, tapi Imhotep memutuskan untuk tidak mengatakannya kepada Firaun. Cukup adalah cukup baik, terutama setelah semua kekacauan sebelumnya.
+
+## ## Peresmian Agung dan Perhatian yang Terbagi
+
+Peresmian Lilin Abadi Agung (atau setidaknya, Lilin Cukup Tahan Lama dengan Aroma Lumayan Spesifik) diadakan dengan kemegahan yang hanya bisa dibayangkan oleh seorang Firaun yang baru saja menemukan hobi baru. Aula utama istana didekorasi dengan untaian bunga teratai (meskipun Firaun sebelumnya bilang itu klise, staf dekorasi tetap menggunakannya karena stok melimpah) dan spanduk papirus bertuliskan slogan-slogan seperti "Menerangi Masa Depan dengan Wangi!" dan "Era Baru Penciuman Dimulai Hari Ini!".
+
+Firaun Tutankhamun III Setengah duduk di singgasananya, mengenakan jubah terbaiknya dan mahkota yang kali ini berhasil dipasang lurus. Di hadapannya, di atas tumpuan obsidian yang dipoles mengkilap, berdirilah Lilin Abadi Agung, belum dinyalakan. Imhotep KW Super berdiri di sampingnya, tampak tegang namun bangga, memegang obor kecil dengan api suci (yang sebenarnya diambil dari dapur istana).
+
+"Wahai rakyatku!" seru Firaun, suaranya diperkuat oleh akustik aula (dan dua orang pembisik yang berdiri di belakang pilar). "Hari ini, kita menyaksikan puncak pencapaian peradaban kita! Bukan piramida batu yang dingin, bukan kuil emas yang mencolok, tapi sebuah lilin! Lilin yang akan membawa nama Mesir Jaman Batu Bara keabadian!"
+
+Terdengar tepuk tangan sopan dari para pejabat dan bangsawan yang hadir. Beberapa di antara mereka tampak sedikit bingung, bertanya-tanya apakah warisan berupa lilin benar-benar sebanding dengan, katakanlah, menaklukkan Nubia.
+
+Imhotep KW Super melangkah maju, membungkuk dalam-dalam, lalu dengan hati-hati menyalakan sumbu Lilin Abadi Agung. Api kecil menyala, stabil dan tenang, mengeluarkan pendaran mutiara lembut yang memukau. Aroma halus mulai menyebar di udara.
+
+Firaun turun dari singgasananya, mendekati lilin itu dengan penuh harap. Ia membungkuk, mengendus dalam-dalam. Matanya menyipit. Ia mengendus lagi. "Hmm," gumamnya. "Ini... ini dia! Aroma... antisipasi! Aku bisa merasakannya! Seperti menunggu pengumuman pemenang lomba balap kura-kura tahunan!"
+
+Imhotep KW Super menghela napas lega. Setidaknya Firaun puas, meskipun interpretasi aromanya sedikit melenceng.
+
+Firaun berdiri tegak, senyum lebar menghiasi wajahnya. "Luar biasa, Imhotep KW Super! Kau berhasil! Ini akan menjadi warisanku! Lilin ini akan ditempatkan di ruang paling suci di makamku kelak, menyala selamanya sebagai pengingat..."
+
+Tepat pada saat itu, perhatian Firaun teralihkan oleh sesuatu di lantai dekat kakinya. Seorang pelayan tanpa sengaja menjatuhkan nampan berisi kurma, dan beberapa kerikil kecil yang digunakan sebagai pemberat nampan ikut terguling. Salah satu kerikil memiliki bentuk yang agak tidak biasa, sedikit lonjong dengan guratan menarik.
+
+Firaun membungkuk, memungut kerikil itu. Ia memutarnya di tangannya, matanya berbinar dengan minat baru. "Lihat ini!" serunya, benar-benar melupakan lilin yang baru saja diresmikan. "Bentuk kerikil ini sungguh unik! Seperti miniatur... entahlah, mungkin miniatur bebek yang sedang merenung? Aku harus mulai mengoleksi ini! Kerikil Berbentuk Menarik! Itu akan menjadi warisan keduaku!"
+
+Para hadirin bertukar pandang bingung. Imhotep KW Super hanya bisa menepuk dahinya pelan. Lilin Abadi Agung, puncak karyanya, kini terlupakan demi sebuah kerikil.
+
+Lilin itu akhirnya dipindahkan, bukan ke ruang makam paling suci, tapi ke sebuah gudang penyimpanan sekunder di dekat tempat Anubis biasa menyortir label lilin. Nyalanya yang abadi dan pendarannya yang lembut kini hanya menerangi tumpukan peti kayu dan sesekali mengejutkan tikus gudang.
+
+Anubis, tentu saja, tidak senang. "Hebat," gerutunya sambil mencoba membaca daftar inventaris di bawah cahaya redup lilin abadi itu. "Sekarang aku punya lampu malam permanen yang beraroma aneh. Bagaimana aku bisa tidur dengan nyala lilin konstan dan bau antisipasi yang tidak jelas ini?"
+
+Imhotep KW Super kembali ke laboratoriumnya, sudah memikirkan proyek berikutnya. Jika Firaun kini tertarik pada benda-benda kecil berbentuk unik, mungkin ia bisa merancang obelisk mini beraroma kerikil? Atau mungkin piramida saku?
+
+Dan Meongkhamun? Ia menemukan tempat favorit baru untuk tidur siang: di lantai dekat Lilin Abadi Agung, memanfaatkan sedikit kehangatan yang dipancarkannya. Kucing itu mendengkur pelan, mungkin memimpikan kekacauan berikutnya yang bisa ia ciptakan, atau mungkin hanya menikmati aroma "Antisipasi Pengumuman Minor yang Tidak Terlalu Mendesak" yang ternyata cukup menenangkan bagi seekor kucing firaunik. Warisan wangi Firaun Tutankhamun III Setengah mungkin tidak se-abadi atau se-agung yang dibayangkannya, tetapi setidaknya, lilin itu tetap menyala. Dan menyala. Dan menyala. Sedikit membingungkan, cukup wangi, dan sangat, sangat absurd.
+
+---
+**Illustration:** "A dimly lit ancient Egyptian warehouse. Anubis, the jackal-headed god wearing reading glasses, sits grumpily at a wooden desk piled with papyrus scrolls, trying to read under the faint, pearlescent glow of a single, small obelisk-shaped candle (the Eternal Candle) placed nearby. In the foreground, the pharaoh's cat, Meongkhamun, is curled up asleep near the candle's base, looking utterly content amidst the dusty crates and forgotten relics."

@@ -1,0 +1,93 @@
+# Opera Jari Berminyak di Planet Glembung
+
+Zorp Klipklop, seorang individu yang profesinya dapat digambarkan secara longgar sebagai "pengantar barang antar-kuadran dengan kecenderungan tinggi untuk tersesat", mendapati dirinya dalam situasi yang bahkan menurut standarnya sendiri cukup licin. Pesawat kurirnya, 'Karpet Terbang Berkarat Mk. II', baru saja melakukan manuver pendaratan darurat yang lebih mirip seluncuran panik tak terkendali di permukaan sebuah planet yang tidak ada dalam peta rutenya, peta cadangannya, atau bahkan dalam brosur wisata paling obskur yang kadang ia temukan terselip di antara bantalan kursinya.
+
+## Pendaratan yang Tidak Direncanakan (dan Licin)
+
+Semua dimulai beberapa siklus standar yang lalu, ketika Zorp mencoba mengambil jalan pintas melewati Nebula Mentega Cair yang terkenal licin. Peringatan di manual navigasi sangat jelas: "Hindari. Kecuali Anda menikmati sensasi pesawat Anda menari waltz tak terkendali dengan hukum fisika." Zorp, yang menganggap manual lebih sebagai saran opsional, tentu saja mengabaikannya. Hasilnya adalah serangkaian putaran, selip, dan akhirnya tabrakan lembut namun menentukan dengan atmosfer atas sebuah planet berwarna pastel yang tampak seperti permen karet raksasa yang baru saja dikunyah.
+
+Pendaratan itu sendiri adalah sebuah karya seni kinetik yang kacau. 'Karpet Terbang Berkarat Mk. II' meluncur melintasi permukaan planet dengan gaya yang akan membuat juara seluncur es Olimpiade paling berbakat pun merasa iri, sebelum akhirnya berhenti dengan bunyi 'gedebuk' yang basah di tepi hutan tanaman aneh berbentuk spiral yang mengeluarkan embun berkilauan.
+
+Ketika Zorp berhasil melepaskan diri dari sabuk pengaman yang entah bagaimana melilit lehernya seperti ular piton yang terlalu antusias, ia melangkah keluar ke dunia yang sunyi senyap. Tidak ada suara angin, tidak ada kicauan burung, hanya keheningan yang pekat. Permukaan di bawah kakinya terasa aneh – kenyal dan luar biasa licin. Ia hampir terjatuh beberapa kali hanya untuk berdiri tegak.
+
+Kemudian, mereka muncul dari hutan spiral. Makhluk-makhluk humanoid tinggi kurus dengan kulit berwarna lavender pucat dan jari-jari yang sangat panjang dan lentik. Mereka tidak bersuara sama sekali. Sebaliknya, tangan mereka bergerak dalam serangkaian gerakan yang rumit, cepat, dan membingungkan. Jari-jari mereka menari, melipat, menunjuk, dan berputar dengan kecepatan dan presisi yang membuat Zorp pusing.
+
+"Halo?" Zorp mencoba, suaranya terdengar keras dan kasar di tengah kesunyian. "Pesawat saya, eh, sedikit mengalami insiden pelumasan berlebih. Ada yang bisa bantu panggil derek?"
+
+Para makhluk itu, yang kemudian Zorp ketahui sebagai Glembungian, hanya menatapnya dengan mata bulat besar berwarna perak, tangan mereka terus bergerak dalam balet jari yang tak bisa dipahami. Salah satu dari mereka mengulurkan tangan – bukan untuk berjabat tangan, Zorp menyadari dengan sedikit ngeri – tetapi untuk melakukan serangkaian gerakan memutar yang rumit tepat di depan wajahnya. Rasanya seperti diteriaki dalam bahasa isyarat yang paling agresif.
+
+Zorp memperhatikan genangan cairan bening berkilauan di mana-mana, tampaknya berasal dari embun tanaman spiral. Cairan inilah yang membuat permukaan planet begitu berbahaya licin. Dia melangkah mundur dengan hati-hati, hampir terpeleset lagi, dan memutuskan bahwa diplomasi verbal mungkin bukan pendekatan terbaik di sini.
+
+## Pelajaran Bahasa Isyarat Minyak
+
+Tanpa sepatah kata pun (tentu saja), para Glembungian mengantar Zorp – lebih tepatnya, mereka dengan lembut mendorongnya menggunakan tongkat panjang berujung empuk, jelas enggan melakukan kontak fisik langsung – menuju sebuah bangunan kubah rendah yang terbuat dari bahan tembus pandang berwarna madu. Di dalamnya, lebih banyak Glembungian bergerak tanpa suara, tangan mereka sibuk berkomunikasi.
+
+Zorp mendapati dirinya duduk di depan seorang Glembungian yang tampaknya adalah semacam instruktur. Makhluk ini, yang Zorp putuskan untuk sebut dalam hatinya sebagai Jari-Kilat Flix karena kecepatan gerak jarinya yang absurd, mulai memberinya pelajaran bahasa isyarat Glembungian.
+
+Ini bukanlah tugas yang mudah. Bahasa isyarat Glembungian bukanlah sekadar abjad jari atau gerakan sederhana. Itu adalah simfoni tiga dimensi yang melibatkan setiap sendi dari setiap jari, pergelangan tangan, dan bahkan kadang-kadang siku, semuanya dilakukan dengan kecepatan yang membuat Zorp merasa seperti mencoba menangkap kilat dalam botol. Ada isyarat untuk "selamat datang" yang melibatkan gerakan memutar delapan jari secara bersamaan sambil menekuk pergelangan tangan pada sudut 37 derajat yang tepat. Isyarat untuk "tolong" mengharuskan jari kelingking dan telunjuk membentuk simpul sementara tiga jari lainnya bergetar dengan frekuensi tertentu.
+
+Yang paling membingungkan adalah banyaknya kosakata yang didedikasikan untuk berbagai tingkat dan jenis "kelicinan". Ada isyarat berbeda untuk "licin karena embun pagi", "licin akibat tumpahan produk industri", "licin secara metaforis", dan bahkan "licin yang menyenangkan secara tak terduga". Zorp menghabiskan satu siklus penuh hanya untuk mencoba membedakan antara isyarat untuk "hati-hati, lantai ini agak licin" dan "peringatan, kelicinan eksponensial akan segera terjadi".
+
+Proses belajar diperparah oleh fakta bahwa lantai di dalam kubah itu, seperti di luar, dilapisi lapisan tipis tapi persisten dari cairan licin yang sama. Zorp menghabiskan sebagian besar "pelajarannya" dengan terpeleset, tergelincir, dan melakukan pendaratan tak terduga di berbagai posisi yang memalukan. Flix, sang instruktur, hanya akan menatapnya dengan mata peraknya yang tanpa ekspresi, lalu dengan sabar mengulangi isyarat yang rumit, seolah-olah mengatakan (dengan jari-jarinya, tentu saja), "Gravitasi adalah konsep yang harus Anda kuasai terlebih dahulu sebelum kita beralih ke konjugasi kata kerja tak beraturan melalui gerakan buku jari."
+
+Zorp mulai curiga bahwa seluruh peradaban ini mungkin merupakan lelucon kosmik yang dirancang untuk menguji kesabaran dan keseimbangan makhluk non-Glembungian. Dia juga mulai memperhatikan bahwa cairan licin itu tampaknya berasal dari wadah-wadah besar yang tersebar di seluruh pemukiman, tempat tanaman spiral diperas dengan hati-hati oleh Glembungian lain menggunakan gerakan tangan ritmis yang sama membingungkannya. Minyak ini, yang disebut "Lunyu-Super Nova" dalam salah satu isyarat yang paling sulit Zorp pelajari, tampak menjadi pusat dari segalanya di sini. Dan ada sesuatu tentangnya yang terasa... tidak stabil.
+
+## Ekonomi Licin Glembung
+
+Perlahan tapi pasti, melalui kombinasi pantomim putus asa, gambar kasar yang digoreskan di atas tablet data Zorp yang setengah rusak, dan kemajuan minimal dalam bahasa isyarat jari-mematahkan, Zorp mulai memahami inti dari masyarakat Glembung. Seluruh ekonomi mereka, budaya mereka, mungkin bahkan alasan keberadaan mereka, berputar di sekitar produksi dan ekspor Lunyu-Super Nova.
+
+Ternyata, Lunyu-Super Nova adalah pelumas paling efisien yang pernah dikenal di sebagian besar galaksi yang beradab (dan beberapa yang tidak terlalu beradab). Satu tetes kecil bisa membuat mesin berukuran planet berjalan tanpa gesekan selama satu milenium standar. Ia juga merupakan bahan dasar untuk semir lantai paling berbahaya di alam semesta dan, anehnya, bahan utama dalam permen karet Glembungian yang sangat populer di beberapa sektor (meskipun peringatan "dapat menyebabkan selip internal mendadak" dicetak dengan huruf sangat kecil).
+
+Proses ekstraksinya adalah tontonan tersendiri. Para Glembungian, dengan keanggunan balet yang sunyi, akan berdiri di sekitar tanaman spiral raksasa, tangan mereka bergerak serempak dalam pola yang kompleks. Gerakan ini entah bagaimana merangsang tanaman untuk mengeluarkan minyak berharga itu ke dalam saluran pengumpul yang terbuat dari kristal berwarna pelangi. Namun, ada ketegangan yang jelas di udara selama proses ini. Gerakan harus tepat. Satu kesalahan kecil, satu jari yang salah tempat, dan tanaman itu bisa bereaksi tak terduga, menyemprotkan minyak ke mana-mana atau, lebih buruk lagi, hanya layu dan menolak bekerja sama selama satu siklus penuh.
+
+Bahaya tidak berhenti di situ. Tong-tong penyimpanan Lunyu-Super Nova adalah ancaman konstan. Permukaannya sangat licin sehingga bahkan Glembungian yang paling gesit pun terkadang kehilangan pijakan dan melakukan seluncuran tak terkendali yang hanya bisa dihentikan oleh jaring pengaman yang diposisikan secara strategis (dan dioperasikan dengan isyarat tangan, tentu saja). Zorp menyaksikan dengan ngeri ketika seorang Glembungian terpeleset dan meluncur seperti torpedo manusia melintasi alun-alun utama, hanya untuk dihentikan beberapa sentimeter dari dinding oleh jaring yang muncul entah dari mana. Tidak ada yang berteriak atau panik; mereka hanya melanjutkan gerakan tangan mereka seolah-olah itu adalah kejadian sehari-hari.
+
+Di tengah perjuangannya memahami dunia baru yang aneh ini, Zorp kadang-kadang merenungkan bagaimana ia bisa sampai di sini. Sebuah kilas balik singkat, dipicu oleh rasa frustrasi saat mencoba membuat isyarat untuk "di mana kamar kecil?", membawanya kembali ke terminal pengiriman yang kacau di Stasiun Orbital Kargo K-7. Seorang petugas pengiriman Vog... maksudnya, seorang petugas pengiriman yang sangat birokratis dan tidak membantu, dengan jelas telah menukar label alamat pada paket penting berisi "Suku Cadang Stabilisator Warp Tingkat Lanjut" dengan paket lain yang ditujukan ke "Kontes Lumut Bercahaya Antargalaksi, Sektor Glembung". Zorp, yang sedang terburu-buru untuk memenuhi kuota pengirimannya, tidak memeriksa ulang. Kesalahan konyol itulah yang membawanya ke planet paling licin dan paling sunyi yang pernah ia bayangkan.
+
+## Isyarat Bahaya yang Terabaikan
+
+Seiring berjalannya waktu (atau apa pun yang digunakan Glembungian untuk mengukur waktu; Zorp curiga itu ada hubungannya dengan kecepatan jari tertentu), Zorp secara mengejutkan mulai sedikit memahami bahasa isyarat yang rumit itu. Dia masih jauh dari fasih – isyaratnya untuk "saya lapar" sering disalahartikan sebagai "serangan jamur ungu sudah dekat" – tetapi dia bisa menangkap inti percakapan sederhana, asalkan dilakukan dengan kecepatan glasial.
+
+Dia mulai memperhatikan pola. Flix, instruktur sabarnya, dan Glembungian lain yang bekerja di dekat fasilitas penyimpanan Lunyu-Super Nova terbesar, sering melakukan serangkaian isyarat yang tampak mendesak dan berulang-ulang. Gerakannya cepat, tajam, dan melibatkan pukulan telapak tangan ke pergelangan tangan dengan cara tertentu. Zorp, dalam kebijaksanaannya yang terbatas, berasumsi ini adalah semacam jargon teknis terkait produksi minyak. Mungkin itu cara mereka mengatakan "tingkat viskositas optimal tercapai" atau "perlu menambahkan lebih banyak kilauan pada batch berikutnya." Dia bahkan mencoba menirunya beberapa kali, berpikir itu akan membuatnya tampak lebih menyatu dengan penduduk setempat. Hasilnya adalah tatapan kosong dari Flix dan isyarat balasan yang jelas berarti "tolong berhenti melakukan itu, Anda baru saja memberi isyarat bahwa Anda ingin celana Anda diisi dengan belut listrik."
+
+Zorp terlalu sibuk mencoba menguasai isyarat dasar untuk "di mana pintu keluar?" atau "apakah ada sesuatu di planet ini yang tidak licin?" sehingga dia tidak terlalu memikirkan isyarat-isyarat mendesak itu. Perhatiannya lebih terfokus pada bagaimana cara memperbaiki pesawatnya dan pergi dari sana sebelum dia secara permanen mengembangkan gaya berjalan seperti kepiting karena terus-menerus mencoba menjaga keseimbangan. Dia tidak menyadari bahwa isyarat yang dia abaikan bukanlah tentang efisiensi produksi, melainkan tentang sesuatu yang jauh lebih... licin.
+
+## Krisis Kelicinan Global (Hampir)
+
+Sifat asli Lunyu-Super Nova, yang tidak disebutkan dalam pelajaran bahasa isyarat tingkat pemula Zorp, adalah ketidakstabilannya yang inheren. Minyak itu bukan hanya pelumas super; itu adalah zat semi-hidup yang merespons frekuensi getaran tertentu – khususnya, frekuensi yang dihasilkan oleh isyarat tangan Glembungian yang spesifik. Jika tidak secara teratur "ditenangkan" atau "diharmonisasi" oleh isyarat tangan penahan yang rumit – isyarat yang sama yang Zorp lihat dan abaikan – molekul-molekul di dalam minyak akan mulai beresonansi secara tak terkendali.
+
+Pada titik kritis tertentu, resonansi ini akan memicu reaksi berantai eksotermik yang aneh. Hasilnya bukanlah ledakan, melainkan "ledakan kelicinan". Dalam sekejap, Lunyu-Super Nova akan kehilangan semua kohesi internalnya dan menyebar dengan kecepatan luar biasa, melapisi segala sesuatu dalam radius yang luas (berpotensi seluruh planet, menurut beberapa teks kuno yang diisyaratkan dengan gugup) dengan lapisan zat yang sangat licin sehingga bahkan atom pun akan kesulitan mendapatkan pijakan. Itu adalah skenario kiamat versi Glembungian: dunia di mana segala sesuatu meluncur tanpa henti.
+
+Dan Zorp, dalam ketidaktahuannya yang bahagia dan usahanya yang kikuk untuk meniru isyarat, tanpa sadar telah mengganggu ritme penahanan yang rapuh. Isyaratnya yang salah telah mengirimkan frekuensi yang salah ke dalam tong-tong penyimpanan, mempercepat proses resonansi.
+
+Tanda pertama adalah dengungan bernada rendah yang tampaknya datang dari mana-mana dan tidak dari mana-mana. Kemudian, lampu-lampu di dalam kubah mulai berkedip – bukan sembarang kedipan, tetapi pola cahaya yang meniru isyarat tangan untuk "BAHAYA TINGKAT MAKSIMUM – SEMUA JARI SIAGA". Alarm visual, tentu saja.
+
+Para Glembungian langsung bereaksi. Keheningan yang biasanya tenang pecah menjadi badai gerakan tangan yang panik. Semua orang – Flix, pekerja pabrik, bahkan Glembungian tua yang tampak sedang merajut dengan jari kaki – mulai melakukan isyarat penahanan dengan intensitas putus asa. Jari-jari mereka kabur, menciptakan pola udara yang begitu kompleks sehingga Zorp merasa otaknya mulai meleleh.
+
+## Opera Jari Penyelamat (dan Sedikit Keberuntungan)
+
+Kekacauan adalah deskripsi yang terlalu ringan. Zorp, benar-benar bingung dan sekarang sangat khawatir, mencoba mencari perlindungan tetapi langsung terpeleset di genangan Lunyu-Super Nova yang tampaknya semakin membesar. Dia meluncur tak terkendali melintasi ruangan, melewati Glembungian yang panik, langsung menuju panel kontrol utama fasilitas penyimpanan – sebuah konsol rumit yang seluruhnya terdiri dari sensor optik yang membaca gerakan tangan.
+
+Dalam upaya putus asa untuk menghentikan luncurnya, Zorp menggapai-gapai liar. Tangannya yang panik secara tidak sengaja menari di atas panel kontrol, melakukan serangkaian gerakan acak yang tidak berarti apa-apa dalam bahasa isyarat Glembungian normal. Namun, di antara gerakan-gerakan panik itu, secara kebetulan murni, jari-jarinya membentuk kombinasi yang sangat kuno, sangat kompleks, dan hampir terlupakan. Itu adalah isyarat yang dia lihat sekilas tergambar di halaman belakang buku pelajaran bahasa isyaratnya yang berdebu, di bawah judul "Isyarat Seremonial dan Arkaik – Hanya untuk Tujuan Akademis". Itu adalah "Isyarat Harmonisasi Lemak Primordial".
+
+Tidak ada yang pernah menggunakan isyarat itu selama ribuan siklus. Itu dianggap sebagai legenda, sisa dari zaman ketika Lunyu-Super Nova bahkan lebih liar dan tidak dapat diprediksi. Tapi entah bagaimana, dalam kekacauan total, jari-jari Zorp yang tidak terlatih menemukannya.
+
+Efeknya seketika. Dengungan berhenti. Lampu berhenti berkedip. Ada keheningan yang lebih dalam dari sebelumnya. Minyak di tong-tong besar tampak menghela napas lega secara kolektif, kilaunya sedikit meredup menjadi cahaya yang lebih lembut dan stabil.
+
+Para Glembungian membeku, tangan mereka berhenti di tengah isyarat panik. Mereka semua menoleh ke arah Zorp, yang sekarang terbaring telentang di depan panel kontrol, tampak seperti kura-kura yang terbalik dan sangat bingung. Flix menatapnya dengan campuran kekaguman, ketidakpercayaan, dan kemungkinan besar, keinginan kuat untuk mendorongnya kembali ke pesawatnya secepat mungkin.
+
+## Keberangkatan yang Dipercepat (dan Sedikit Trauma Jari)
+
+Para Glembungian mungkin sunyi, tapi mereka tidak bodoh. Mereka dengan cepat (dan tanpa suara) menyimpulkan bahwa meskipun Zorp secara tidak sengaja telah menyelamatkan planet mereka dari bencana kelicinan total, kehadirannya secara umum merupakan faktor destabilisasi yang tidak dapat ditoleransi. Dia terlalu... bersuara. Terlalu kikuk. Terlalu rentan terhadap memicu kiamat licin secara tidak sengaja.
+
+Dengan efisiensi yang hanya bisa dicapai oleh peradaban yang mengoperasikan segalanya dengan isyarat tangan presisi tinggi, mereka memperbaiki 'Karpet Terbang Berkarat Mk. II' dalam waktu singkat. Zorp menemukan mesinnya tidak hanya berfungsi kembali tetapi juga berkilau aneh, mungkin karena dilapisi lapisan tipis Lunyu-Super Nova sebagai tindakan pencegahan (atau lelucon).
+
+Sebelum dia sempat memprotes atau mencoba mengucapkan terima kasih (yang kemungkinan besar akan keluar sebagai isyarat untuk "kadal terbang itu mencuri topi saya"), Zorp dengan lembut tapi tegas didorong kembali ke kokpitnya. Sebagai hadiah perpisahan, Flix memberinya sebuah tabung kecil berisi Lunyu-Super Nova murni, disertai isyarat tangan yang sangat rumit yang Zorp tebak berarti sesuatu seperti "gunakan dengan sangat hati-hati, atau mungkin jangan digunakan sama sekali, kami tidak yakin mana yang lebih aman untuk alam semesta."
+
+Zorp tidak menunggu lama. Begitu penutup kokpit tertutup, dia menyalakan mesin dan meluncur pergi dari Planet Glembung secepat yang dimungkinkan oleh stabilisatornya yang baru diperbaiki (dan dilumasi secara berlebihan). Tabung Lunyu-Super Nova itu dibuang ke nebula sampah terdekat pada kesempatan pertama.
+
+Saat 'Karpet Terbang Berkarat Mk. II' melesat menjauh, Zorp Klipklop bersumpah pada dirinya sendiri dua hal: Pertama, dia tidak akan pernah lagi mengambil jalan pintas melalui nebula apa pun yang namanya terdengar seperti produk susu atau olesan roti. Kedua, dia akan menjalani sisa hidupnya dengan menghindari segala bentuk margarin, minyak sayur, atau apa pun yang bahkan samar-samar mengingatkannya pada kelicinan yang hampir mengakhiri segalanya. Jari-jarinya sedikit berkedut, seolah mengingat trauma opera bisu yang baru saja dia alami.
+
+---
+
+**Illustration:** "Zorp Klipklop, a clumsy space courier in a slightly battered uniform, slipping spectacularly on a rainbow-sheened oily floor inside a honey-colored dome. His flailing hands are accidentally hitting a complex, glowing hand-gesture control panel. In the background, tall, slender, lavender-skinned Glembungian aliens with long fingers are frozen mid-panic, making complex hand gestures amidst puddles of the shimmering Lunyu-Super Nova oil."

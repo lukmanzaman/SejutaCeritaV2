@@ -1,0 +1,58 @@
+# Fauna Air Tawar dan Konsekuensi Cairnya
+
+## Sebuah Ide yang Agak Lembap
+
+Barnaby Plintir bukanlah orang yang mudah puas dengan pemandangan dari jendela apartemennya di lantai tujuh. Sejujurnya, pemandangan itu lebih mirip studi mendalam tentang tekstur dinding bata tetangga sebelah, lengkap dengan variasi lumut musiman dan grafiti remaja yang mencoba mengeja kata-kata sulit dengan hasil yang… artistik, dalam arti yang sangat longgar. Suatu Selasa pagi yang muram, saat sedang merenungi nasib tembok bata tersebut sambil mengunyah biskuit rasa keju sintetis, mata Barnaby menangkap secarik iklan kusam di halaman koran bekas pembungkus ikan asin kemarin. "Jendela Akuarium 'AquaVista'," bunyinya dengan huruf miring yang agak mabuk. "Ubah Pandangan Dunia Anda dari Abu-abu Menjadi Biru Kehijauan! Hubungi Pak Sumbing, Spesialis Solusi Transparan Berair."
+
+Bagi kebanyakan orang, ide mengganti jendela kaca standar dengan tangki berisi air dan ikan mungkin terdengar… basah. Atau setidaknya tidak praktis. Tapi bagi Barnaby, yang otaknya sering beroperasi pada frekuensi yang hanya bisa ditangkap oleh radio gelombang pendek yang rusak, ini adalah pencerahan. Tembok bata? Kuno! Akuarium? Masa depan pemandangan urban! Dengan semangat membara yang biasanya hanya ia tunjukkan saat diskon besar-besaran deterjen, Barnaby segera menghubungi nomor Pak Sumbing.
+
+Pak Sumbing, seorang pria dengan senyum lebar yang memperlihatkan lebih banyak gusi daripada gigi dan antusiasme yang sedikit terlalu berlebihan terhadap properti higroskopis kaca akrilik, tiba keesokan harinya membawa prototipe AquaVista. "Ini bukan sekadar jendela, Pak Plintir," katanya sambil menepuk-nepuk panel bening yang tebal. "Ini adalah portal menuju ketenangan! Bayangkan, alih-alih tembok, Anda melihat tarian anggun ikan mas koki!"
+
+Barnaby terpesona. Pak Sumbing memasang AquaVista dengan kecepatan mencurigakan, meninggalkan Barnaby dengan sebuah jendela yang kini berisi sekitar seratus liter air, beberapa tanaman plastik berwarna neon, dan seekor ikan mas koki tunggal berwarna oranye menyala yang menatapnya dengan ekspresi bosan yang mendalam. Pak Sumbing menamainya Horatio. "Dia punya karakter," kata Pak Sumbing sebelum menghilang secepat ia datang, meninggalkan faktur dengan jumlah nol yang tampak berlebihan dan garansi yang ditulis tangan di belakang nota pembelian roti. Salah satu sirip Horatio tampak sedikit bengkok, detail yang dicatat Barnaby sebagai ciri khas yang unik.
+
+## Sudut Pandang Sirip Oranye
+
+Dari dalam habitat barunya yang agak sempit, Horatio si Ikan Mas Koki (yang sebenarnya lebih suka dipanggil 'Subjek Tes Air 7B' sesuai penamaan di laboratorium tempat ia dibiakkan sebelum 'dibebaskan' oleh Pak Sumbing) memandang dunia luarnya yang baru – interior apartemen Barnaby Plintir – dengan ketidakpedulian yang dipelajari. Manusia ini, pikirnya sambil menggerakkan insangnya dengan irama monoton, jelas merupakan spesimen yang menarik dari sudut pandang studi perilaku irasional. Dia berbicara pada pemanggang roti, menyusun koleksi tutup botol berdasarkan warna, dan kini, mengganti penghalang solid antara dirinya dan kejatuhan tujuh lantai dengan wadah air tipis. Logis.
+
+Satu hal yang menarik perhatian Horatio, di antara kekacauan domestik Barnaby, adalah keran di wastafel dapur. Keran itu kadang menetes. Satu tetes setiap 3,7 detik (Horatio punya banyak waktu luang untuk menghitung). Air keran! Air segar yang belum didaur ulang melalui filter murahan Pak Sumbing yang berbau samar-samar seperti kaus kaki basah dan ambisi gagal. Oh, betapa Horatio merindukan sensasi air ledeng murni di insangnya. Fokusnya terpaku pada keran itu, sebuah mercusuar harapan di lautan kebosanan akuatik. Siripnya yang sedikit bengkok berkedut tanpa sadar.
+
+Sementara itu, Barnaby menikmati 'pemandangan' barunya. Tentu, tidak ada cakrawala atau matahari terbenam, hanya seekor ikan mas koki yang tampaknya sedang menghakimi pilihan hidupnya. Tapi setidaknya itu bukan tembok bata. Dia merasa sangat modern dan inovatif, sampai tetesan pertama muncul di langit-langit Nyonya Gerendel di lantai bawah.
+
+## Investigasi Lembaga Berwenang (dan Agak Bingung)
+
+Nyonya Gerendel adalah tipe tetangga yang menganggap suara langkah kaki normal sebagai gempa bumi minor dan aroma masakan orang lain sebagai serangan senjata kimia. Jadi, ketika bercak lembap seukuran piring kecil muncul di langit-langit ruang tamunya, tepat di bawah jendela baru Barnaby, reaksinya bisa ditebak. Ia menelepon semua orang: manajer gedung, pemadam kebakaran (yang dengan sopan menolak datang untuk 'insiden rembesan minor'), dan akhirnya, Dinas Perumahan dan Perikanan Absurd (DPPA), satu-satunya lembaga pemerintah yang namanya terdengar cukup aneh untuk mungkin mengurusi masalah jendela-akuarium.
+
+Ajaibnya, DPPA merespons. Mereka mengirim Inspektur Gluguk, seorang pria kurus dengan kumis terpangkas rapi, kacamata tebal, dan aura birokrat yang telah menyerah pada sukacita hidup sekitar tahun fiskal 1998. Inspektur Gluguk tiba dengan membawa buku peraturan setebal kamus besar yang berjudul "Standar Fenestrasi Akuatik Non-Statis di Lingkungan Hunian Vertikal, Volume IX, Amandemen ke-17b".
+
+"Pak Plintir," kata Inspektur Gluguk dengan nada datar setelah memeriksa AquaVista dengan tatapan penuh kecurigaan. "Menurut Peraturan DPPA Sub-seksi 7, Pasal 14, Ayat Omicron-Gamma-3, setiap instalasi jendela yang mengandung lebih dari lima liter H2O dan setidaknya satu (1) spesimen *Pisces* non-endemik memerlukan formulir persetujuan rangkap delapan belas, sertifikasi ketahanan tekanan hidrostatik dari laboratorium terakreditasi, dan bukti bahwa fauna akuatik tersebut tidak memiliki kecenderungan untuk mengembangkan rencana pengambilalihan properti."
+
+Barnaby, yang bahkan tidak yakin apakah Horatio bisa merencanakan makan siangnya sendiri, mencoba menjelaskan bahwa ini hanyalah cara inovatif untuk memperbaiki pemandangan. "Lihat, Inspektur," katanya, menunjuk ke arah Horatio yang sedang menatap keran dapur dengan intensitas seorang filsuf. "Dia hanya ikan mas koki biasa. Tidak berbahaya."
+
+"Semua fauna akuatik berpotensi merencanakan sesuatu, Pak Plintir," balas Inspektur Gluguk, membolak-balik halamannya. "Pernah ada kasus di Apartemen Tulip Merah, seekor Guppy mencoba memanipulasi pasar saham melalui serangkaian gelembung udara yang kompleks. Jangan anggap remeh." Dia kemudian menunjuk tetesan air yang kini mengalir lebih deras di sudut bawah bingkai AquaVista. "Dan ini jelas pelanggaran Pasal 22, mengenai 'Integritas Struktural Wadah Transparan Berpenghuni'. Ada potensi kebocoran."
+
+Nyonya Gerendel, yang menguping dari pintu apartemennya yang sedikit terbuka di lantai bawah, semakin histeris. Dia yakin Barnaby sedang membangun portal ke Atlantis atau setidaknya memelihara kraken mini. Dia mulai mendengar suara 'gluguk-gluguk' aneh di malam hari, yang sebenarnya adalah suara Inspektur Gluguk yang kembali untuk memeriksa pipa ledeng di lorong dengan stetoskop pinjaman dari sepupunya yang dokter hewan.
+
+## Kebenaran yang Agak Memabukkan
+
+Situasi memuncak pada hari Jumat. Kebocoran semakin parah. Inspektur Gluguk, dengan penyesalan birokratis yang tulus (atau mungkin hanya kebosanan), menyatakan AquaVista sebagai 'Ancaman Kelembapan Tingkat Tiga' dan mengeluarkan surat perintah pembongkaran paksa dalam 24 jam, disertai denda yang bisa membeli beberapa ratus ikan mas koki lagi. Barnaby putus asa. Dia menatap Horatio, yang masih terpaku pada keran dapur yang menetes.
+
+"Ini semua salahmu, ikan aneh!" seru Barnaby, lebih pada dirinya sendiri daripada pada Horatio.
+
+Saat itulah terjadi. Horatio, seolah mengerti (atau mungkin hanya kebetulan yang sangat beruntung), menggunakan siripnya yang sedikit bengkok itu. Dengan manuver yang mengejutkan gesit untuk seekor ikan mas koki, ia menyenggol sebuah tonjolan kecil, hampir tak terlihat, di panel bagian dalam akuarium. Tonjolan itu, yang tampak seperti cacat produksi, ternyata adalah tuas miniatur yang terhubung ke mekanisme tersembunyi yang dipasang Pak Sumbing. Terdengar bunyi *klik* pelan, dan panel depan AquaVista sedikit terbuka, seperti jendela geser mini.
+
+Bukan air yang menyembur keluar lebih deras. Sebaliknya, aroma tajam dan agak manis memenuhi udara. Aroma fermentasi.
+
+Inspektur Gluguk, yang sedang bersiap menulis laporan akhir dengan ekspresi muram, mengendus udara. Matanya yang biasanya kusam tiba-tiba bersinar dengan minat yang tidak biasa. Dia mendekat ke AquaVista, mengabaikan tetesan air, dan mengendus panel yang sedikit terbuka.
+
+"Ini..." gumamnya, nadanya berubah dari birokratis menjadi apresiatif. "Ini bukan sekadar air, Pak Plintir. Ini... distilasi?"
+
+Ternyata, Pak Sumbing yang 'jenius' tidak hanya menjual jendela-akuarium. Dia diam-diam telah memasang sistem penyulingan *arak ilegal* skala mikro di balik panel belakang AquaVista, menggunakan panas dari lampu akuarium untuk proses fermentasi dan kondensasi. Kebocoran yang dikeluhkan Nyonya Gerendel bukanlah air akuarium, melainkan produk sampingan berkualitas rendah dari eksperimen alkohol ilegal Pak Sumbing. Horatio, yang terganggu oleh air akuariumnya yang semakin tercemar oleh uap alkohol dan hanya menginginkan air keran segar, tanpa sengaja mengungkap seluruh operasi tersebut dengan keinginannya yang sederhana. Sirip bengkoknya adalah kunci tak terduga.
+
+Barnaby ternganga. Nyonya Gerendel, yang mengintip lagi, hanya bisa mencium bau aneh dan semakin bingung.
+
+Inspektur Gluguk, bukannya marah karena pelanggaran berlapis-lapis (termasuk kemungkinan pelanggaran undang-undang cukai), justru tampak terkesan. "Inovatif," katanya sambil mengangguk perlahan. "Penggunaan ruang yang efisien. Memanfaatkan panas lampu... Cerdas." Dia melirik Barnaby, lalu ke buku peraturannya yang tebal, lalu kembali ke Barnaby dengan senyum tipis yang langka. "Pak Plintir, sepertinya ada... kesalahpahaman mengenai sifat 'kebocoran' ini. Mungkin kita bisa membahas 'solusi pemeliharaan preventif'?"
+
+Surat perintah pembongkaran dicabut. Denda dibatalkan. Sebagai gantinya, tercapai 'kesepakatan pemahaman' di mana Barnaby akan menyediakan 'sampel uji kualitas rutin' kepada Inspektur Gluguk setiap bulan. Barnaby kini memiliki jendela-akuarium yang berfungsi ganda sebagai penyulingan ilegal mini, dan seekor ikan mas koki dengan sirip bengkok yang ternyata memiliki bakat mekanik terpendam dan selera yang sangat spesifik terhadap air ledeng. Pemandangan dari apartemennya mungkin tidak berubah banyak, tapi hidupnya jelas menjadi jauh lebih… cair. Dan sedikit ilegal.
+
+---
+**Illustration:** "An illustration in a whimsical, slightly surreal cartoon style. Inside a cluttered apartment room, a large window has been replaced by a functioning aquarium filled with water and a single, grumpy-looking goldfish named Horatio who has one slightly bent fin. A nervous, middle-aged man (Barnaby Plintir) is sweating profusely. Standing stiffly before the window-aquarium is a stern-faced bureaucrat in an ill-fitting uniform (Inspector Gluguk), holding a ludicrously thick rulebook titled 'DPPA Aquatic Fenestration Standards Vol. IX'. Outside the 'window', instead of a view, is the blurry interior of the aquarium. Horatio the goldfish is pointedly ignoring the humans and staring intently at a dripping kitchen faucet visible in the background. A faint, almost invisible tube snakes from behind the aquarium towards a hidden corner. The overall mood is absurd bureaucratic tension mixed with domestic chaos."

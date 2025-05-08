@@ -1,0 +1,72 @@
+# Hikayat Manisan Kosmik dan Minuman Kebijaksanaan Lokal
+
+Di Kota Rengginang Renyah, sebuah metropolis yang trotoarnya terbuat dari adukan semen dan remah peyek udang pilihan, hiduplah berbagai individu yang memiliki obsesi unik. Kota ini terkenal bukan karena gedung pencakar langitnya yang terbuat dari biskuit jahe raksasa (meskipun ada satu), melainkan karena dedikasinya yang nyaris fanatik terhadap dua pilar kuliner: donat dan cendol. Kisah ini berpusat pada pencarian makna melalui medium gula, tepung, dan santan.
+
+## Monokel Beraroma Pandan dan Kegelisahan Bangsawan Donat
+
+"Sampah! Ini bukan donat, ini penghinaan terhadap geometri sakral lubang di tengah!" seru Raden Mas Tumenggung Sastrodonat III. Monokel berlapis gula karamelnya bergetar di depan mata kanannya, membiaskan cahaya lampu warung menjadi spektrum warna pastel yang membosankan. Beliau baru saja menggigit sebuah donat bertabur meses warna-warni yang dibelinya dari gerobak di seberang jalan. "Teksturnya seperti spons cuci piring yang menyerah pada kehidupan. Dan isiannya? Selai stroberi sintetis yang bahkan tidak bisa menipu semut!"
+
+Duduk di seberangnya, di sebuah bangku plastik reyot di kedai sederhana Bu Parmi Cendoldawet, adalah Profesor Kismis. Profesor, yang nama aslinya telah lama hilang dalam kabut kegagalan akademis dan ledakan laboratorium kecil yang melibatkan ekstrak durian dan nitrogen cair, hanya mengangguk pelan sambil mencatat sesuatu di buku hariannya yang terbuat dari kulit pisang kering. "Fascinating," gumamnya. "Tingkat kekecewaan Raden Mas berbanding lurus dengan tingkat fluoresensi meses. Ada korelasi kuantum di sini, saya yakin."
+
+Raden Mas mengabaikan Profesor Kismis, perhatiannya kini teralih pada mangkuk di depannya. Mangkuk itu berisi Cendol Istimewa Bu Parmi, minuman legendaris yang konon dapat memberikan pencerahan sesaat, atau setidaknya sensasi geli yang aneh di ujung jari kaki. "Setidaknya," desah Raden Mas, "ada pelipur lara di tengah gurun kuliner ini." Beliau menyeruput cendol itu melalui sedotan bambu yang dipoles halus.
+
+Seketika, ekspresinya berubah. "Aneh," katanya, menyentuh monokelnya. "Monokel saya... terasa... beraroma pandan?" Beliau melepas monokel itu dan mengendusnya. "Luar biasa! Dan sedikit... mint? Bu Parmi, apa yang Anda masukkan ke dalam cendol ini? Antimateri?"
+
+Bu Parmi, seorang wanita paruh baya dengan senyum setenang permukaan santan kelapa murni, hanya mengangkat bahu sambil mengaduk kuali besar berisi cairan putih kehijauan dengan gayung logam tua yang penyok di sana-sini. "Resep biasa, Raden Mas. Santan, gula aren, daun suji, sedikit garam biar gurih. Mungkin Raden Mas terlalu banyak pikiran soal donat."
+
+Profesor Kismis mencatat dengan panik. "Interaksi lintas-indera! Monokel gula menangkap senyawa volatil pandan melalui transmisi sinaptik taktil! Atau mungkin hanya gula yang lengket."
+
+Raden Mas Sastrodonat III tidak peduli penjelasan ilmiahnya. Obsesinya yang sebenarnya bukanlah sekadar donat yang enak. Ia mencari "Donat Pencerahan", sebuah artefak kuliner mitologis yang menurut legenda keluarga Sastrodonat, dapat menyelaraskan cakra perut dengan konstelasi Ursa Mayor dan memberikan pemahaman tentang misteri alam semesta, atau setidaknya, resep bolu kukus yang sempurna. Setiap donat yang gagal memenuhi standar imajinernya ini dianggap sebagai langkah mundur dalam evolusi pastri.
+
+## Perkumpulan Rahasia Tepung dan Gayung Misterius
+
+Tanpa sepengetahuan Raden Mas maupun Profesor Kismis, percakapan mereka diamati dari seberang jalan oleh dua sosok berjubah coklat kusam, warna yang mengingatkan pada roti gandum yang sedikit terlalu lama dipanggang. Mereka adalah anggota Komunitas Pelestari Tepung Terigu Purba, atau KOPTETIPU, sebuah organisasi rahasia yang misinya lebih ambigu daripada instruksi perakitan perabot murah.
+
+"Dia menyebut 'geometri sakral lubang'," bisik anggota pertama, yang dikenal hanya sebagai Agen Ragi. "Itu kode! Mengacu pada proporsi emas dalam fermentasi adonan!"
+
+"Dan 'antimateri' dalam cendol," tambah anggota kedua, Agen Gluten. "Jelas referensi pada energi vakum kuantum yang terkandung dalam biji gandum Einkorn asli yang belum terjamah modifikasi genetik!"
+
+KOPTETIPU percaya bahwa Donat Pencerahan bukan sekadar mitos. Bagi mereka, itu adalah kunci untuk membuka potensi penuh gluten, mengubahnya dari sekadar protein kenyal menjadi medium komunikasi antar-dimensi. Mereka mengikuti Raden Mas Sastrodonat III kemana-mana, mencatat setiap keluhannya tentang donat, setiap pujiannya pada tekstur roti, berharap menemukan petunjuk tersembunyi. Mereka sering salah mengartikan keluhan biasa tentang harga naik sebagai sandi konspirasi global tepung.
+
+Sementara itu, di kedainya, Bu Parmi terus melayani pelanggan. Gayung logam tuanya bergerak ritmis, menuangkan kuah santan di atas gundukan cendol hijau kenyal dan es serut. Gayung itu adalah warisan turun-temurun, sudah ada sejak zaman nenek buyutnya yang konon pernah membuatkan cendol untuk seorang raja Jawa yang sedang sakit gigi (cendolnya tidak menyembuhkan sakit gigi, tapi sang raja dilaporkan bisa berbicara dengan kucingnya selama lima belas menit setelah minum). Bu Parmi tidak pernah berpikir macam-macam tentang gayung itu. Baginya, itu hanyalah alat kerja, sedikit penyok, sedikit kusam, tapi pas di tangan. Ia tidak tahu bahwa komposisi logamnya yang tidak biasa—campuran timah, perak, dan sedikit unsur tak dikenal yang hanya bisa ditemukan di meteorit kecil yang jatuh di belakang rumah nenek buyutnya seabad lalu—bereaksi secara halus dengan asam laktat dalam santan dan tanin dari gula aren, menghasilkan senyawa psikoaktif ringan yang bertanggung jawab atas reputasi "ajaib" cendolnya.
+
+Profesor Kismis, di sisi lain, mulai mencurigai gayung itu. Bukan karena analisis metalurgi, tetapi karena ia memperhatikan bahwa setiap kali Bu Parmi tidak sengaja mengetukkan gayung itu ke tepi kuali dengan nada tertentu (sekitar C# minor), lalat buah di radius tiga meter akan mulai menari salsa secara sinkron. "Pasti ada resonansi frekuensi sonik yang memodulasi struktur molekul gula," gumamnya, sambil mencoba mereplikasi suara ketukan itu menggunakan garpu tala dan sepotong keju edam. Hasilnya hanya membuat seekor cicak di dinding menatapnya dengan pandangan menghina.
+
+## Piala Glazur Keemasan dan Eksperimen Gastronomi Kuantum
+
+Kota Rengginang Renyah sedang bersiap untuk acara tahunan terbesarnya: "Piala Glazur Keemasan dan Santan Surgawi". Ini adalah kompetisi kuliner paling bergengsi, di mana para pembuat donat dan cendol terbaik (dan paling aneh) dari seluruh penjuru kota (dan beberapa desa tetangga yang terkenal dengan tape ketan halusinogeniknya) berkumpul untuk memperebutkan piala yang terbuat dari gula tarik berlapis emas tipis dan diisi dengan santan murni dari kelapa albino langka.
+
+Raden Mas Sastrodonat III didapuk menjadi ketua juri kehormatan untuk kategori donat. Ini membuatnya semakin stres. Bagaimana ia bisa menilai donat-donat duniawi ini tanpa standar absolut Donat Pencerahan? Ia menghabiskan hari-harinya mencoba merekonstruksi donat impian itu di dapur pribadinya yang dilengkapi oven berbahan bakar arang batok kelapa pilihan dan pengaduk adonan bertenaga uap dari mesin jahit antik. Hasilnya sejauh ini adalah donat yang terlalu keras hingga bisa dipakai sebagai pemberat kertas, donat yang terlalu lembut hingga meleleh seperti es krim di Sahara, dan satu donat yang secara misterius mengembangkan kesadaran singkat dan mengeluh tentang kurangnya lubang di tengahnya sebelum akhirnya kembali menjadi adonan biasa.
+
+Bu Parmi, seperti biasa, enggan ikut kompetisi. "Ribet, Mas," katanya kepada seorang panitia yang mencoba membujuknya. "Jualan biasa saja sudah cukup. Lagian pialanya nanti susah dibersihkan kalau kena kuah gula aren." Namun, tekanan dari para pelanggan setianya yang ingin melihat "cendol ajaib" diakui secara resmi, ditambah iming-iming pasokan gula aren kualitas super selama setahun penuh untuk juara pertama, mulai membuatnya bimbang.
+
+Profesor Kismis melihat kompetisi ini sebagai kesempatan emas untuk memamerkan penemuan terbarunya: Cendol Sintetis Kuantum™ dan Donat Aerogel Ultraringan©. Cendolnya dibuat dari air deionisasi, polimer hidrofilik berwarna hijau, dan pemanis buatan yang diekstraksi dari lubang hitam mini yang ia ciptakan (dan segera tutup kembali) di laboratoriumnya. Rasanya, menurut Profesor, "melampaui persepsi rasa manusia biasa," yang dalam praktiknya berarti terasa seperti listrik statis dan sedikit penyesalan. Donatnya, di sisi lain, 99% udara, dengan struktur jaringan silika yang dilapisi esens rasa donat terkonsentrasi. Donat itu sangat ringan sehingga harus ditambatkan agar tidak melayang pergi. "Ini masa depan kuliner!" serunya pada kucing tetangga yang kebetulan lewat. Kucing itu hanya menguap.
+
+KOPTETIPU juga punya rencana. Mereka bertekad untuk menyusup ke area penjurian dan mengganti catatan Raden Mas dengan interpretasi mereka sendiri tentang kriteria Donat Pencerahan, yang melibatkan analisis tekstur gluten menggunakan garpu tala dan penilaian aroma berdasarkan spektrum warna aura donat (mereka belum tahu cara melihat aura donat, tapi mereka yakin itu ada).
+
+## Hari Kompetisi: Kekacauan Santan dan Pencerahan Sederhana
+
+Hari kompetisi tiba. Udara di Alun-alun Kota Rengginang Renyah kental dengan aroma gula terbakar, pandan, dan sedikit ozon dari stan Profesor Kismis. Raden Mas Sastrodonat III duduk di meja juri dengan ekspresi muram, monokelnya berkilauan di bawah sinar matahari. Di sebelahnya, juri lain—seorang pensiunan pustakawan yang menilai cendol berdasarkan "ketenangan jiwa" yang diberikannya, dan seorang binaragawan yang hanya peduli pada kandungan protein dalam donat—tampak sama-sama bingung.
+
+Profesor Kismis mempersembahkan Cendol Sintetis Kuantum™ nya dengan penuh percaya diri. "Perhatikan," katanya sambil menuangkan cairan hijau neon itu ke mangkuk juri. "Tidak ada ampas, tidak ada variasi—konsistensi sempurna!" Saat juri pustakawan menyeruputnya, matanya melebar. "Saya... saya melihat... katalog Dewey Decimal System... tersusun dalam spiral galaksi!" serunya sebelum pingsan. Profesor Kismis tersenyum bangga. "Efek samping yang diharapkan," catatnya.
+
+Kemudian giliran Donat Aerogel Ultraringan©. Profesor melepaskan tambatannya, dan donat itu melayang anggun di depan Raden Mas. "Sentuhlah!" ajak Profesor. Raden Mas menyentuhnya dengan hati-hati. Donat itu hancur menjadi debu halus yang berbau seperti vanili dan janji kosong. "Inovatif," kata Raden Mas datar, "tapi saya lebih suka sesuatu yang bisa saya gigit tanpa perlu menyewa tim arkeologi untuk menemukan remahannya."
+
+Sementara itu, Agen Ragi dan Agen Gluten dari KOPTETIPU mencoba menyelinap ke belakang panggung. Agen Ragi, yang membawa garpu tala raksasa untuk mengukur "resonansi gluten", tidak sengaja menyenggol tabung nitrogen cair di stan Profesor Kismis. Terjadi ledakan kecil yang membekukan patung selamat datang dari mentega menjadi bongkahan es surealis.
+
+Di tengah kekacauan, Bu Parmi dengan tenang menyajikan cendolnya. Ia menggunakan gayung tuanya seperti biasa. Saat ia menuangkan santan, gayung itu terbentur bibir mangkuk Raden Mas, menghasilkan nada C# minor yang samar. Seketika, semua lalat buah di alun-alun berhenti berdansa salsa dan mulai membentuk formasi geometris yang kompleks di udara.
+
+Raden Mas menyeruput cendol Bu Parmi. Tidak ada visi galaksi, tidak ada sensasi listrik statis. Hanya rasa gurih santan segar, manis legit gula aren asli, kenyal lembut cendol pandan, dan dinginnya es serut yang pas. Sederhana, jujur, dan entah bagaimana... menenangkan.
+
+Lalu ia menatap gayung Bu Parmi. Penyoknya, warnanya yang kusam, usianya yang tampak tua. Tiba-tiba sebuah ingatan melintas: masa kecilnya, di dapur neneknya, memakan donat gula sederhana yang baru diangkat dari penggorengan. Donat itu tidak sempurna—sedikit gosong di satu sisi, bentuknya tidak bulat betul—tapi rasanya... benar. Hangat, manis, penuh cinta. Itulah "pencerahan" yang selama ini ia cari. Bukan formula kosmik, bukan geometri sakral, tapi kenangan rasa yang jujur dan sederhana.
+
+"Bu Parmi," kata Raden Mas, suaranya terdengar berbeda, lebih tenang. "Cendol Anda... luar biasa." Ia tidak lagi peduli pada Donat Pencerahan versinya yang muluk. Ia mengambil donat kentang biasa dari salah satu peserta lain, menggigitnya, dan tersenyum tulus untuk pertama kalinya hari itu. "Dan donat ini," katanya, "cukup enak."
+
+Bu Parmi tersenyum simpul. Profesor Kismis menggerutu karena Cendol Kuantum™-nya menyebabkan juri binaragawan menyusut seukuran boneka aksi. Anggota KOPTETIPU ditangkap satpam karena mencoba mengukur kekenyalan tiang bendera dengan garpu tala.
+
+Bu Parmi memenangkan Piala Santan Surgawi, bukan karena keajaiban, tapi karena cendolnya memang enak sekali. Piala Glazur Keemasan secara mengejutkan dimenangkan oleh donat kentang sederhana yang tadi dimakan Raden Mas, karena semua juri (yang sadar) setuju itu yang paling "membumi". Raden Mas Sastrodonat III pulang ke rumah, membuang semua catatan rumitnya tentang donat, dan mulai bereksperimen dengan resep bolu kukus neneknya.
+
+Di Kota Rengginang Renyah, hidup terus berjalan dengan absurditasnya yang tenang. Cendol Bu Parmi tetap laris, kadang-kadang masih membuat orang melihat pola aneh atau merasa jari mereka seperti sosis koktail selama beberapa menit (terutama jika gayungnya terbentur dengan sudut yang tepat). Dan di suatu tempat, Profesor Kismis sedang mencoba mengekstrak "esensi kebahagiaan" dari gelembung udara dalam adonan roti tawar, dengan hasil yang bisa ditebak: ledakan kecil dan bau roti panggang yang samar-samar melankolis. Misteri Donat Pencerahan mungkin tidak terpecahkan secara kosmik, tapi setidaknya, semua orang mendapatkan makanan penutup yang enak.
+
+---
+**Illustration:** "An overhead shot of a chaotic food competition in 'Kota Rengginang Renyah'. In the center, Bu Parmi calmly serves cendol from a large pot using a dented, ancient metal ladle. To her left, Professor Kismis panics as his neon green 'Quantum Cendol' makes a judge faint dramatically, while a nearby ultra-light 'Aerogel Donut' floats away, tethered by a flimsy string. To her right, Raden Mas Sastrodonat III, wearing a sugar-glazed monocle, smiles serenely while eating a simple potato donut, ignoring two figures in flour-dusted brown robes (KOPTETIPU) being apprehended by security guards after causing a small explosion involving a giant tuning fork and liquid nitrogen."

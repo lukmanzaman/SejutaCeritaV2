@@ -1,0 +1,84 @@
+# Elegi Formulir di Aspal Retak
+
+## Prolog: Permen Karet dan Antisipasi yang Meragukan
+
+Hari itu dimulai seperti kebanyakan hari di Distrik Administratif Sektor Tujuh Belas: dengan aroma samar kertas tua, keputusasaan yang terstruktur rapi, dan perasaan umum bahwa alam semesta mungkin memiliki selera humor yang agak kejam, atau setidaknya, sangat membosankan. Namun, hari ini ada sedikit perbedaan. Ada kerumunan kecil yang berkumpul di dekat awal jalan setapak menuju Menara Megah Departemen Pengarsipan Hal-Hal Yang Nyaris Terlupakan (DPYHNT), sebuah bangunan yang arsitekturnya tampaknya terinspirasi oleh tumpukan formulir pajak yang ditinggalkan terlalu lama di bawah sinar matahari.
+
+Saya sendiri, sang narator yang rendah hati dan saat ini agak lengket, mengamati pemandangan ini dari posisi yang kurang menguntungkan. Sepatu kiri saya, sebuah artefak kulit imitasi yang pernah menjanjikan kenyamanan namun kini lebih sering menawarkan lecet, telah menjalin hubungan yang intim dan tidak diinginkan dengan seonggok permen karet berwarna magenta pudar yang kemungkinan besar telah menghuni trotoar ini sejak zaman pemerintahan Walikota Gembira Ketiga – seorang pria yang terkenal karena kebijakannya yang mewajibkan semua permen karet dikunyah dengan irama mars patriotik. Jadi, di sinilah saya, terpaku, saksi enggan dari apa yang dijanjikan sebagai acara tahunan yang paling ditunggu-tunggu sekaligus paling membingungkan: Kompetisi Tari Interpretatif Jalan Setapak DPYHNT.
+
+Gagasan bahwa birokrasi yang paling kaku dan tidak imajinatif di sektor ini akan menyelenggarakan kompetisi *tari interpretatif* sudah cukup untuk membuat alis sinis mana pun terangkat begitu tinggi hingga berisiko menyatu dengan garis rambut. Tapi di DPYHNT, absurditas sering kali disajikan sebagai prosedur operasi standar. Kerumunan yang berkumpul – sebagian besar adalah pegawai DPYHNT yang tampak pasrah, dipaksa hadir oleh memo internal yang ditulis dengan font Comic Sans ukuran 18 – bergumam pelan, sesekali melirik jam tangan mereka seolah menghitung mundur detik-detik menuju kebebasan makan siang atau, kemungkinan besar, menuju sesi pengisian formulir berikutnya.
+
+Di tengah ruang kosong kecil yang sengaja dibuat di jalan setapak, berdiri Agni Prastawa. Agni adalah pegawai tingkat rendah di Divisi Pemilahan Dokumen Tak Relevan Secara Marginal. Dia memiliki postur tubuh yang seolah-olah terus-menerus meminta maaf atas keberadaannya, kacamata yang selalu melorot di hidungnya, dan ekspresi tekad membara yang tampak sangat tidak pada tempatnya di wajahnya yang biasanya pasif. Hari ini, tekad itu diarahkan pada seni tari. Atau, setidaknya, pada apa yang Agni *yakini* sebagai seni tari. Di tangannya tergenggam erat sebuah kaleng semprotan berwarna hijau neon yang mencolok, dengan label yang sudah agak terkelupas, menampilkan gambar kartun nyamuk yang tersenyum aneh. Benda itu tampak sama sekali tidak relevan dengan acara tari, tapi siapa saya untuk mempertanyakan logika DPYHNT? Mungkin itu bagian dari koreografi. Mungkin nyamuk adalah metafora untuk birokrasi yang mengisap jiwa. Atau mungkin Agni hanya sangat membenci serangga.
+
+## Babak Pertama: Ekspresi Kaku Borang B-73
+
+Baroto Senja, Kepala DPYHNT yang terhormat sekaligus pencetus acara aneh ini, berdiri di tepi 'panggung' jalan setapak. Dia adalah pria yang perawakannya menyerupai lemari arsip yang sedikit penyok, dengan wajah yang ekspresinya berkisar antara 'bosan' hingga 'sangat bosan'. Di tangannya ada clipboard yang berisi, konon katanya, kriteria penilaian. Beberapa pegawai berbisik bahwa kriteria tersebut termasuk hal-hal seperti "Tingkat Keselarasan Gerakan dengan Paragraf Ambigu" dan "Potensi Interpretasi Ganda yang Menguntungkan Departemen". Baroto mengangkat peluit ke bibirnya – peluit standar birokrasi, yang bunyinya lebih mirip desahan lelah daripada sinyal – dan meniupnya.
+
+Kompetisi dimulai.
+
+Agni menarik napas dalam-dalam, nyaris tersedak udara yang sarat aroma knalpot dan keputusasaan samar. Dia mengangkat kaleng semprotan neon itu tinggi-tinggi, seolah itu adalah piala suci atau mungkin tongkat estafet dalam lomba lari menuju promosi yang mustahil. Musik? Tentu saja tidak ada musik. Musik dianggap terlalu 'subjektif' dan 'tidak efisien secara prosedural' oleh Baroto. Agni harus menari dalam keheningan yang canggung, hanya diiringi oleh suara lalu lintas di kejauhan, gumaman penonton, dan detak jantungnya sendiri yang mungkin berirama seperti mesin fotokopi rusak.
+
+Dan kemudian, dia mulai bergerak.
+
+Jika Anda pernah membayangkan bagaimana sebatang penggaris mencoba melakukan tarian perut setelah minum terlalu banyak kopi basi, Anda mungkin memiliki gambaran samar tentang apa yang terjadi selanjutnya. Agni menyebut tariannya sebagai "Interpretasi Proses Pengisian Formulir B-73 Ayat 4 Paragraf C: Permohonan Penggantian Stapler yang Hilang". Gerakannya kaku, patah-patah, dan penuh dengan gestur menunjuk yang tiba-tiba, seolah dia sedang mencoba mengusir lalat tak kasat mata atau mungkin menunjukkan lokasi lubang plot dalam peraturan departemen.
+
+Ada momen di mana dia membungkuk sangat rendah, hampir menyentuh lututnya ke dagu, yang konon katanya melambangkan "Pencarian Pena yang Jatuh di Bawah Meja Saat Tenggat Waktu Mepet". Kemudian diikuti serangkaian putaran kecil yang goyah, dimaksudkan untuk mewakili "Kebingungan Membaca Instruksi yang Bertentangan". Dia mengayunkan kaleng semprotan hijaunya dalam lengkungan yang tidak menentu, hampir mengenai seorang penonton di barisan depan yang buru-buru mundur sambil memegangi topinya. Mungkin ini adalah interpretasi dari "Bahaya Tersembunyi dalam Penggunaan Peralatan Kantor yang Tidak Benar"? Sulit dikatakan.
+
+Saya, masih terpaku oleh permen karet prasejarah, hanya bisa mengamati dengan campuran antara geli dan kasihan. Agni jelas sangat serius. Dia mencurahkan seluruh jiwa raganya – jiwa raga seorang pegawai arsip tingkat rendah – ke dalam setiap gerakan kikuknya. Dia mungkin benar-benar percaya bahwa penampilan ini adalah tiket emasnya keluar dari Divisi Pemilahan Dokumen Tak Relevan Secara Marginal. Sungguh sebuah harapan yang tragis sekaligus lucu.
+
+Di sudut mata saya, saya melihat Jelita Puspita, resepsionis DPYHNT yang memiliki aura misterius dan senyum tipis yang membuat orang bertanya-tanya apakah dia tahu lelucon kosmik yang tidak diketahui orang lain. Dia berbisik kepada Agni dari pinggir, "Lebih dalam, Agni! Rasakan beban formulir itu menekan jiwamu! Jadilah materai!" Saran yang sangat membantu, tentu saja. Saya kemudian ingat pernah mendengar desas-desus aneh tentang Jelita: bahwa dia adalah bagian dari kelompok tari bawah tanah yang sangat eksperimental, yang pertunjukan terkenalnya melibatkan interpretasi pergerakan kerak bumi atau siklus hidup jamur lendir. Mungkin dia melihat potensi dalam kekikukan Agni yang bahkan Agni sendiri tidak sadari. Atau mungkin dia hanya menikmati kekacauan itu.
+
+Baroto Senja, sementara itu, mengamati dengan ekspresi yang sama datarnya seperti permukaan meja rapat yang baru dipoles. Dia sesekali membuat catatan di clipboard-nya, mungkin sesuatu seperti: "Gerakan menunjuk: 7/10 (kurang tegas pada poin 3b)." Atau "Ekspresi wajah: Terlalu banyak harapan. Kurangi 2 poin." Sulit untuk tidak merasa bahwa seluruh acara ini hanyalah bentuk penyiksaan birokrasi yang lebih rumit.
+
+## Interlude: Serangan Tupai dan Keraguan Naratif
+
+Saat Agni sedang melakukan gerakan yang tampaknya meniru mesin faks yang macet, sebuah gangguan tak terduga terjadi. Seekor tupai – makhluk yang biasanya terlihat sibuk mengubur kacang atau merencanakan pengambilalihan taman kota – tiba-tiba melesat keluar dari semak-semak terdekat. Matanya terpaku pada satu hal: kaleng semprotan hijau neon di tangan Agni.
+
+Dengan kelincahan yang mengejutkan, tupai itu melompat ke arah Agni, mencoba merebut benda berkilauan itu. Agni, terkejut dari konsentrasi interpretatifnya, bereaksi dengan refleks seorang pegawai yang terbiasa melindungi makan siangnya dari rekan kerja yang oportunis. Dia mengelak, mengayunkan kaleng itu menjauh, dan secara tidak sengaja memasukkan gerakan mengusir tupai ke dalam koreografinya. Ini menghasilkan serangkaian lompatan panik dan ayunan lengan liar yang, ironisnya, mungkin merupakan bagian paling ekspresif dari seluruh penampilannya sejauh ini.
+
+Penonton terkesiap. Baroto mengerutkan kening – sebuah pencapaian ekspresif yang langka baginya. Apakah ini bagian dari tarian? Apakah tupai itu metafora untuk "Audit Mendadak dari Kantor Pusat"? Atau mungkin hanya seekor tupai yang menyukai warna-warna cerah? Tupai itu, setelah gagal dalam misinya, mencicit marah dan menghilang kembali ke semak-semak, mungkin untuk menyusun strategi baru atau sekadar mengeluh kepada tupai lain tentang betapa tidak adilnya dunia ini.
+
+Insiden tupai ini, sekecil apa pun itu, menanamkan benih keraguan lebih lanjut dalam pikiran saya (selain fakta bahwa saya masih tidak bisa menggerakkan kaki kiri saya). Apa sebenarnya tujuan semua ini? Apakah kompetisi ini nyata? Ataukah ini semacam eksperimen psikologis yang dirancang oleh Baroto untuk mengukur tingkat kepatuhan atau mungkin batas kewarasan para pegawainya? Narasi yang saya saksikan terasa... tidak bisa diandalkan. Seolah-olah ada lapisan makna lain yang sengaja disembunyikan di balik fasad tarian konyol dan birokrasi yang membosankan ini. Mungkin kaleng semprotan itu lebih dari sekadar properti? Mungkin tupai itu bukan sekadar tupai? Atau mungkin saya hanya terlalu banyak berpikir karena terjebak dengan permen karet berusia puluhan tahun. Sulit untuk memastikan.
+
+Sementara itu, Agni, sedikit terguncang tetapi tidak patah semangat, mencoba melanjutkan tariannya. Dia sekarang berada di bagian yang melambangkan "Menunggu Persetujuan dari Tiga Tingkat Manajemen Berbeda". Ini sebagian besar melibatkan berdiri diam dengan satu kaki terangkat, sambil sesekali melirik ke langit seolah mencari tanda-tanda ilahi atau setidaknya memo persetujuan.
+
+## Klimaks: Asap Ungu dan Kebenaran yang Mengejutkan
+
+Agni mendekati grand finale tariannya: "Interpretasi Penolakan Formulir B-73 Karena Kurang Satu Tanda Tangan di Halaman Lampiran Ketujuh Belas". Ini adalah momen puncak emosional (atau setidaknya, puncak kekakuan). Dia menjatuhkan dirinya ke tanah dengan bunyi gedebuk yang menyedihkan, anggota tubuhnya terentang kaku, meniru selembar kertas yang dibuang ke tempat sampah. Kaleng semprotan hijau neon itu terlepas dari genggamannya dan menggelinding beberapa senti di aspal retak.
+
+Dan pada saat itulah segalanya menjadi benar-benar aneh. Bahkan lebih aneh dari tarian interpretatif tentang formulir.
+
+Kaleng semprotan itu mulai mendesis. Bukan desisan biasa seperti saat Anda menyemprot nyamuk. Ini adalah desisan yang lebih dalam, lebih mengancam, seperti teko yang sangat marah atau ular kobra yang baru saja membaca peraturan pajak terbaru. Kemudian, dari noselnya, bukan cairan anti-serangga yang keluar, melainkan kepulan asap tebal berwarna ungu cerah. Asap itu berbau aneh – campuran yang membingungkan antara lavender, ban mobil terbakar, dan sedikit aroma ozon seperti setelah badai petir di dalam pabrik karet.
+
+Asap ungu itu mengepul, tidak menyebar seperti asap biasa, tetapi tampak memiliki tujuannya sendiri. Asap itu melayang rendah di atas jalan setapak, langsung menuju Baroto Senja. Baroto, yang masih memegang clipboard-nya, tampak bingung sesaat, lalu ngeri. Asap ungu itu menyelimuti clipboard-nya. Ketika asap itu sedikit menipis, terdengar pekikan tertahan dari kerumunan.
+
+Semua tulisan di formulir penilaian Baroto telah hilang. Lenyap. Halaman-halaman itu sekarang bersih seputih ambisi Agni sebelum dia mulai bekerja di DPYHNT.
+
+Wajah Baroto yang biasanya datar berubah menjadi topeng kepanikan murni. Warna kulitnya memudar menjadi warna yang mirip dengan kertas formulir yang baru saja dikosongkan. "Formulirku!" pekiknya, suaranya pecah karena ngeri. "Kriteria! Efisiensi! Prosedur!" Dia meraba-raba halaman kosong itu dengan putus asa, seolah berharap tulisannya akan muncul kembali jika dia cukup menginginkannya.
+
+Dan saat itulah Jelita Puspita bergerak.
+
+Dengan keanggunan yang tiba-tiba dan tak terduga, dia melangkah maju dari pinggir. Dia tidak lagi tampak seperti resepsionis yang sedikit misterius. Dia bergerak dengan presisi dan kekuatan yang menakjubkan. Gerakannya cair, kompleks, dan sangat kontras dengan kekakuan Agni. Dia berputar, melompat, dan membungkuk dalam serangkaian gerakan yang tampak menceritakan sebuah kisah – kisah yang jauh lebih menarik daripada formulir stapler.
+
+Seseorang di kerumunan berbisik, "Dia menari! Tapi... apa itu?"
+
+Saya menyipitkan mata, mencoba memahami. Gerakan Jelita... ada sesuatu yang familier tentangnya. Gestur menyapu yang seolah membersihkan udara, diikuti oleh pose kaku yang menyiratkan penutupan paksa, lalu gerakan berputar cepat yang berakhir dengan membeku... Tiba-tiba saya sadar. Dia tidak hanya menari. Dia *menginterpretasikan*. Dia menginterpretasikan "Keputusan Mendadak Pembubaran Divisi Riset dan Pengembangan Eksperimental DPYHNT Lima Tahun Lalu Akibat Insiden Asap Ungu Misterius yang Melenyapkan Seluruh Arsip Proyek Rahasia".
+
+Semua mata kini tertuju pada Jelita dan kekacauan asap ungu. Agni Prastawa, yang masih terbaring di tanah dalam pose 'formulir ditolak', benar-benar dilupakan. Kompetisi itu sendiri, tujuan awalnya, lenyap dalam kabut ungu dan tarian yang tak terduga. Kaleng semprotan itu... itu bukan anti-serangga. Itu adalah sisa dari proyek R&D yang dibubarkan itu – alat pengusir birokrasi eksperimental yang secara keliru diberi label ulang dan entah bagaimana berakhir di tangan Agni. Dan Jelita, sang penari bawah tanah, entah bagaimana mengetahui semua ini.
+
+## Epilog: Bau Lavender dan Rute Alternatif
+
+Kekacauan akhirnya mereda seperti air surut setelah banjir bandang birokrasi. Baroto Senja, tidak mampu mengatasi kehilangan data proseduralnya yang berharga, pingsan dengan gaya dramatis yang ironisnya jauh lebih teatrikal daripada tarian Agni. Dia tergeletak di samping clipboard-nya yang kosong, seperti monumen runtuh untuk efisiensi yang hilang.
+
+Asap ungu perlahan menghilang, meninggalkan aroma lavender dan ban terbakar yang aneh di udara, serta rasa kebingungan yang kental. Agni Prastawa perlahan bangkit, membersihkan debu dari celananya, wajahnya kosong. Apakah dia menang? Apakah dia menyebabkan bencana departemen? Apakah dia akan dipromosikan atau dipecat? Tidak ada yang tahu, dan pada titik ini, sepertinya tidak ada yang peduli.
+
+Jelita Puspita, setelah menyelesaikan tarian interpretatifnya tentang skandal departemen yang terlupakan, kembali memasang senyum tipisnya yang penuh teka-teki. Dengan anggun dia melangkah melewati Baroto yang pingsan dan menghilang kembali ke dalam gedung DPYHNT, mungkin untuk menjawab telepon atau memilah surat masuk seolah tidak ada yang terjadi.
+
+Dan saya? Dengan sentakan terakhir yang penuh tekad (dan mungkin sedikit kerusakan pada sepatu saya), saya akhirnya berhasil melepaskan diri dari cengkeraman permen karet kuno itu. Saya berdiri di sana, merenungkan puing-puing sore yang aneh itu. Tidak ada pemenang yang diumumkan. Tidak ada piala yang diberikan (kecuali mungkin tutup kaleng semprotan neon itu, yang saya lihat sekilas dibawa kabur oleh tupai yang sama tadi, dipegang dengan bangga seolah itu adalah hadiah utama).
+
+Kompetisi Tari Interpretatif Jalan Setapak DPYHNT, jika memang itu tujuannya, berakhir bukan dengan ledakan, tetapi dengan kepulan asap ungu dan kesadaran samar bahwa beberapa hal di dunia ini mungkin memang tidak memiliki tujuan sama sekali, selain menjadi aneh. Mungkin Baroto hanya ingin menguji kesabaran semua orang. Mungkin Agni hanya butuh alasan untuk melatih gerakan kakunya. Mungkin Jelita hanya menunggu kesempatan untuk mengungkapkan kebenaran melalui tarian.
+
+Satu-satunya hal yang pasti adalah jalan setapak menuju DPYHNT sekarang memiliki aroma yang sangat khas, dan besok, saya pikir saya akan mencoba mengambil rute yang berbeda. Rute yang semoga bebas dari permen karet prasejarah dan asap ungu yang melenyapkan formulir.
+
+---
+**Illustration:** "In a cracked pavement setting leading to a drab bureaucratic building (DPYHNT), a clumsy office worker (Agni) is frozen mid-awkward dance move, looking confused. Purple smoke smelling of lavender and burnt tires billows from a dropped neon green spray can nearby. Another office worker (Baroto), resembling a filing cabinet, has fainted dramatically next to a clipboard with blank pages. In the midst of the purple haze, a mysterious receptionist (Jelita) performs an elegant, complex interpretive dance. In the background, a squirrel is seen triumphantly escaping with the neon green cap of the spray can. The overall mood is absurd, chaotic, and strangely bureaucratic. Style: surreal, humorous, slightly retro."

@@ -1,0 +1,70 @@
+# Balada Air Asin dan Teri Terbang
+
+## Epidemi Aneh di Pesisir Paling Lembap
+
+Kampung Belanak Basah bukanlah tempat yang Anda kunjungi untuk liburan kecuali definisi Anda tentang liburan melibatkan kelembapan permanen yang meresap ke tulang dan aroma samar-samar amis yang menolak untuk dinegosiasikan. Kampung ini terjepit di antara laut yang murung dan tebing kapur yang tampaknya selalu berkeringat. Masalah utama mereka, bagaimanapun, bukanlah lokasi geografisnya yang agak suram, melainkan fenomena meteorologi yang unik dan sangat mengganggu: gerimis air asin hangat yang turun hampir tanpa henti.
+
+Bukan air laut yang terangkat badai, bukan pula hujan biasa yang terasa asin karena dekat pantai. Ini adalah gerimis yang konsisten, suam-suam kuku, dengan tingkat salinitas yang membuat tanaman hias menangis dan logam berkarat dalam hitungan jam. Payung menjadi sia-sia karena air asin ini memiliki kemampuan licik untuk merembes melalui bahan paling tahan air sekalipun, seolah-olah ia memiliki dendam pribadi terhadap kekeringan. Penduduk kampung telah beradaptasi dengan cara mereka sendiri, yang sebagian besar melibatkan banyak lapisan plastik pembungkus dan sikap pasrah yang mendalam.
+
+Namun, kesabaran ada batasnya, bahkan untuk orang-orang yang menamai kampung mereka "Belanak Basah". Ketika gerimis air asin mulai memengaruhi kualitas rasa kerupuk udang lokal – sebuah tragedi yang tak terkatakan – para tetua memutuskan bahwa tindakan drastis diperlukan. Solusinya, seperti yang sering terjadi di tempat-tempat yang logikanya sering mengambil cuti panjang, bersifat ritualistik dan melibatkan ikan laut dalam: Tarian Tuna Penghalau Sendu. Tarian kuno ini, yang resepnya ditemukan tertulis di bagian belakang kalender diskon toko ikan tahun 1978, dipercaya sebagai satu-satunya cara untuk menenangkan langit dan mengembalikan presipitasi ke jenis H2O yang lebih konvensional.
+
+Masalahnya, tidak ada yang benar-benar tahu cara melakukannya. Koreografer terakhir yang memahami nuansa rumit tarian ini telah pindah ke kota tiga puluh tahun lalu untuk mengejar karir sebagai penata gaya rambut anjing pudel, sebuah bidang yang dianggapnya memiliki lebih banyak kepastian. Di sinilah Pak Purnomo Pangaribuan masuk.
+
+## Kedatangan Sang Maestro Meteorologi Ritual
+
+Pak Purnomo Pangaribuan adalah seorang pria yang kariernya di bidang peramalan cuaca televisi berakhir secara spektakuler setelah ia secara keliru memprediksi hujan salju di khatulistiwa selama musim kemarau, sebuah insiden yang melibatkan peta cuaca terbalik dan argumen sengit tentang apakah awan kumulonimbus bisa dianggap sebagai "agak genit". Sekarang bekerja sebagai konsultan meteorologi independen (klien utamanya adalah seorang bibi jauh yang ingin tahu kapan waktu terbaik untuk menjemur kasur kapuknya), Pak Purnomo menerima panggilan dari Kampung Belanak Basah dengan campuran antara putus asa finansial dan rasa ingin tahu yang enggan.
+
+Ia tiba dengan sebuah koper berisi diagram tekanan udara, higrometer digital yang tampak cemas, dan setelan safari berwarna khaki yang entah bagaimana berhasil terlihat terlalu ketat dan terlalu longgar pada saat yang bersamaan. "Jadi," katanya kepada komite penyambutan yang terdiri dari kepala desa yang basah kuyup dan beberapa warga yang memegang payung bocor dengan sedih, "Anda mengalami anomali presipitasi lokal dengan salinitas abnormal. Menarik. Formulir B-7 Silakan diisi."
+
+Pak Purnomo, seorang birokrat dalam jiwa meskipun profesinya melibatkan menatap awan, segera mencoba menerapkan metode ilmiah pada tarian tuna. "Menurut catatan sejarah tak resmi yang Anda berikan," ia menjelaskan dalam rapat desa darurat, sambil menunjuk pada kalender ikan yang sudah menguning, "Langkah pertama adalah 'Gerakan Sirip Menggapai Harapan'. Ini jelas kiasan untuk perubahan gradien tekanan. Saya sarankan kita mulai dengan simulasi depresi tropis skala kecil, diikuti dengan manuver antisiklon yang dimodifikasi."
+
+Penduduk desa, yang sebagian besar hanya berharap bisa mengeringkan pakaian mereka suatu hari nanti, mengangguk dengan sopan meskipun tidak mengerti sepatah kata pun. Mereka lebih tertarik pada bagian kostum. Dalam beberapa hari, kampung itu dipenuhi warga yang mencoba membuat kostum tuna dari apa pun yang tersedia: ember cat bekas untuk kepala, piringan hitam tua untuk sirip punggung, dan jaring ikan compang-camping untuk efek sisik yang berkilauan (dan agak gatal).
+
+Sementara itu, di sudut lain kampung yang sama lembapnya, Dr. Larasati Belimbingwuluh sedang mengumpulkan sampel gerimis air asin dengan ekspresi perpaduan antara frustrasi ilmiah dan keheranan murni. Larasati adalah seorang ahli biologi kelautan muda yang kebetulan sedang meneliti pola migrasi kepiting langka di pantai terdekat ketika ia terjebak oleh fenomena air asin ini. "Ini tidak masuk akal," gumamnya pada tabung reaksi yang berisi cairan keruh. "Salinitasnya tidak konsisten dengan air laut. Dan... apakah ini bau cuka? Dan ada... serpihan?"
+
+Penyelidikannya membawanya ke satu-satunya industri signifikan di kampung itu selain perikanan sporadis: pabrik pengawetan teri semi-bangkrut bernama "Teri Abadi", yang dijalankan oleh Pak Gembus yang eksentrik. Pabrik itu tampak seperti tumpukan seng berkarat yang secara aktif mencoba larut ke dalam lanskap basah di sekitarnya. Dari cerobongnya keluar asap tipis beraroma asam yang menusuk. Di dekat pabrik, Larasati memperhatikan genangan air berwarna aneh merembes dari bawah fondasi, dekat dengan pipa air utama desa yang tampak sama tuanya dengan waktu itu sendiri. Pak Gembus, ketika ditanya, hanya tersenyum lebar, menawarkan Larasati sebotol teri acar "resep rahasia keluarga", dan dengan cepat mengganti topik pembicaraan ke pola cuaca yang tidak dapat diprediksi. Larasati mencatat aroma cuka yang kuat dan serpihan misterius itu dalam buku catatannya, sebuah detail yang tampak tidak penting saat itu, seperti catatan kaki dalam sebuah ensiklopedia tentang kebosanan.
+
+## Gladi Resik Menuju Kekacauan Terstruktur
+
+Persiapan Tarian Tuna Penghalau Sendu berjalan dengan tingkat efisiensi yang hanya bisa dicapai ketika keputusasaan bertemu dengan birokrasi yang tidak pada tempatnya. Pak Purnomo menghasilkan setumpuk diagram koreografi setebal buku telepon kota kecil, lengkap dengan anotasi tentang kecepatan angin yang optimal dan pengaruh fase bulan terhadap "resonansi sirip caudal imitatif".
+
+"Ingat!" seru Pak Purnomo pada sesi latihan yang kacau di alun-alun desa yang becek. "Ketika kita melakukan 'Lompatan Sirip Putus Asa', sudut lutut harus tepat 37,4 derajat, disesuaikan dengan indeks kelembaban relatif! Dan pastikan 'Goyangan Insang Elegi' Anda tersinkronisasi dengan pembacaan higrometer saya! Kita tidak ingin mengirim sinyal atmosfer yang salah!"
+
+Para penduduk desa, yang kini terbungkus kostum tuna darurat mereka, mencoba yang terbaik. Hasilnya adalah pemandangan yang luar biasa absurd: lusinan orang dewasa terhuyung-huyung dalam ember di kepala mereka, mengibaskan sirip vinil dengan tidak berirama, sambil sesekali melirik cemas ke arah Pak Purnomo yang sedang mengutak-atik instrumen cuacanya dengan ekspresi seorang ahli bedah saraf yang melakukan operasi otak pada seekor ubur-ubur. Narator, yang mungkin adalah mantan penduduk kampung yang kini mengamati dari jauh dengan campuran geli dan kasihan (atau mungkin hanya imajinasi Pak Purnomo yang terlalu aktif saat menulis laporannya nanti), hanya bisa mencatat bahwa antusiasme mereka jauh melampaui koordinasi mereka.
+
+Dr. Larasati menyaksikan latihan itu dari kejauhan, sesekali mencelupkan kertas lakmus ke dalam genangan air di dekatnya. Kertas itu berubah menjadi warna merah muda yang sangat mencurigakan. "Cuka fermentasi," gumamnya. "Dan sesuatu yang berprotein tinggi... seperti... limbah pengolahan ikan?" Ia melirik ke arah pabrik Pak Gembus yang berasap samar. Sebuah hipotesis mulai terbentuk di benaknya, jauh lebih masuk akal daripada tarian tuna, tetapi mungkin kurang menghibur.
+
+Malam sebelum tarian besar, Pak Gembus terlihat mondar-mandir di dekat pabriknya, membawa kunci inggris besar dan bergumam tentang "tekanan pipa yang tidak kooperatif". Dia melambai ceria pada Larasati, senyumnya sedikit terlalu lebar, sebelum menghilang kembali ke dalam bangunan reyotnya.
+
+## Puncak Presipitasi Paling Aneh
+
+Hari H tiba, disambut dengan gerimis air asin yang sama menyebalkannya seperti biasa. Alun-alun desa telah dihiasi dengan rumput laut kering dan beberapa balon berbentuk ikan buntal yang tampak murung. Pak Purnomo berdiri di podium darurat, memegang megafon di satu tangan dan anemometer (pengukur kecepatan angin) di tangan lainnya.
+
+"Baiklah, para pejuang meteorologi!" ia mengumumkan dengan suara bergetar karena campuran adrenalin dan kegugupan. "Saatnya kita menunjukkan kepada atmosfer ini siapa bosnya! Ingat formasi! Sinkronisasi sirip! Dan yang terpenting... percaya pada data!"
+
+Musik dimulai – rekaman suara paus bungkuk yang diputar mundur dengan iringan gamelan yang samar-samar – dan Tarian Tuna Penghalau Sendu pun dimulai. Itu adalah sebuah mahakarya kekacauan. Orang-orang bertabrakan, sirip kardus copot, ember kepala terlepas dan menggelinding. Pak Purnomo meneriakkan instruksi yang semakin teknis dan tidak relevan ("Modulasi frekuensi kibasan ekor! Perhatikan vortisitas relatif!"). Gerimis air asin terus turun, seolah mengejek usaha mereka.
+
+Dr. Larasati berdiri di tepi alun-alun, memegang perangkat penguji air portabelnya. Tiba-tiba, tanah di bawah kakinya sedikit bergetar. Bukan gempa bumi, lebih seperti getaran ritmis yang dalam. Getaran itu berasal dari puluhan pasang kaki berkostum tuna yang menghentak-hentak tanah dalam langkah tarian yang paling energik namun paling tidak terkoordinasi: "Hentakan Dasar Laut Mengguncang Langit".
+
+Dan kemudian, sesuatu berubah. Bukan gerimis air asin yang berhenti. Malah, terjadi sesuatu yang jauh lebih aneh. Dari langit mulai turun... bukan air. Bukan es. Bukan salju. Melainkan hujan teri. Teri kecil yang sudah diasinkan dan sedikit berbau cuka. Ribuan, mungkin jutaan, teri mungil menghujani Kampung Belanak Basah.
+
+## Resolusi Beraroma Cuka
+
+Keheningan melanda alun-alun, hanya dipecahkan oleh suara 'plop-plop' lembut teri yang mendarat di ember kepala, payung, dan tanah becek. Penduduk desa menatap ke langit, lalu satu sama lain, lalu ke teri yang menempel di kostum mereka.
+
+Pak Purnomo menurunkan megafonnya perlahan. "Hmm," gumamnya, mengambil seekor teri dari bahu setelan safarinya. "Presipitasi padat, jenis Clupeidae, sub-spesies Engraulidae. Tingkat keasaman konsisten dengan... acar ringan." Ia tampak berpikir keras. "Secara teknis, jenis presipitasi *telah* berubah. Saya kira... ini bisa dianggap sebagai keberhasilan parsial?"
+
+Pada saat yang hampir bersamaan, Dr. Larasati melihat semburan air (air tawar biasa!) menyembur dari sambungan pipa utama yang baru saja retak di dekat pabrik Pak Gembus. Pak Gembus sendiri muncul dari pabriknya, tampak sangat lega dan sedikit malu.
+
+"Ah, Dokter Larasati!" katanya, sambil menepis beberapa teri dari celemeknya. "Pipa tua itu akhirnya pecah juga! Mungkin karena getaran tarian tadi? Kebetulan sekali! Yah, setidaknya kebocoran larutan acar rahasia saya dari tangki penyimpanan dekat pipa itu mungkin akan berhenti sekarang." Ia terdiam, menyadari apa yang baru saja dikatakannya. "Ups."
+
+Misteri air asin terpecahkan. Bukan kutukan langit, melainkan hasil dari kebocoran larutan cuka super asam dan limbah ikan dari pabrik Teri Abadi Pak Gembus yang merembes ke dalam sistem pasokan air desa melalui pipa yang retak. Getaran dari tarian tampaknya menjadi pukulan terakhir bagi pipa yang sudah rapuh itu, menyebabkannya pecah total dan, dalam proses yang logikanya hanya bisa dijelaskan oleh hukum fisika yang sangat spesifik dan mungkin sedikit mabuk, entah bagaimana menyemprotkan isi tangki acar teri ke atmosfer lokal. Atau mungkin tidak. Mungkin hujan teri itu benar-benar efek samping aneh dari tarian itu sendiri. Siapa yang tahu pasti? Narator sendiri tampaknya ragu-ragu antara penjelasan pipa ledeng dan sentuhan magis yang samar.
+
+Anehnya, penduduk Kampung Belanak Basah tidak terlalu marah. Gerimis air asin yang menyiksa telah berhenti. Sebagai gantinya, mereka mendapatkan hujan teri gratis. "Lumayan," kata kepala desa sambil mengunyah segenggam teri yang baru jatuh. "Setidaknya ini bisa dimakan. Dan tidak membuat kerupuk lembek."
+
+Pak Purnomo Pangaribuan menulis laporan akhir yang sangat kreatif, mengklaim keberhasilan dalam "modifikasi presipitasi non-konvensional melalui intervensi koreografi berbasis data". Ia bahkan menambahkan "Spesialis Hujan Piscine" ke dalam daftar keahlian di profil LinkedIn-nya. Dr. Larasati menghela napas, menulis catatannya tentang kontaminasi industri yang diselesaikan oleh ritual absurd, dan memutuskan bahwa ia mungkin perlu berlibur di tempat yang sangat, sangat kering.
+
+Kampung Belanak Basah, sementara itu, menikmati hujan teri pertama (dan semoga terakhir) mereka. Mereka mungkin tidak mendapatkan hujan air tawar yang mereka harapkan, tetapi mereka mendapatkan sesuatu yang jauh lebih berkesan. Dan di tempat di mana logika seringkali hanya sekadar saran, itu sudah cukup baik. Detail kecil tentang teri yang berjatuhan dari langit tetap menjadi misteri yang menyenangkan, sebuah bukti bahwa kadang-kadang, jawaban yang paling absurd adalah yang paling memuaskan, terutama jika Anda bisa memakannya.
+
+---
+**Illustration:** "An extremely chaotic scene in a soggy village square under a drizzle. Dozens of people wearing ridiculously crude, homemade tuna fish costumes (bucket heads, vinyl record fins) are attempting a clumsy dance. In the center, a panicked man in a khaki safari suit shouts into a megaphone while looking at weather gadgets. From the sky, instead of rain, thousands of tiny pickled anchovies are falling down onto everyone. The overall mood is utter baffled confusion mixed with reluctant acceptance. Style: quirky, detailed cartoon reminiscent of British absurd humor illustrations."

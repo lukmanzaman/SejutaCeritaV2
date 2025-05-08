@@ -1,0 +1,101 @@
+# Ritus Api Unggun Sarapan
+
+Waskito Gundala Putra bukanlah orang yang rumit. Ambisinya dalam hidup cukup sederhana: mencapai nirwana roti bakar setiap pagi. Bukan sembarang roti bakar, tentu saja. Roti bakar Waskito adalah sebuah simfoni presisi, sebuah opera karbohidrat yang dipentaskan di atas panggung porselen putih kesayangannya. Tingkat kematangan harus tepat di antara "semburat senja di padang gandum" dan "kecoklatan samar seperti peta harta karun yang baru ditemukan". Olesannya pun memiliki hierarki sakral: selai kacang super lengket di sisi kiri, selai coklat dengan butiran meses di kanan, selai keju krim di tengah atas, dan akhirnya, selai stroberi tanpa biji sebagai penutup di tengah bawah. Setiap potongan harus diagonal sempurna, menciptakan dua segitiga siku-siku identik yang siap mengantarkan jiwa ke alam kenikmatan sarapan. Ritual ini berlangsung di dapur mungilnya di kota Gemiricik Udara Pagi, sebuah tempat yang namanya terdengar lebih seperti efek suara daripada lokasi geografis, dan yang penduduknya memiliki kecenderungan aneh untuk merayakan hal-hal yang biasanya tidak dirayakan, seperti festival tahunan bentuk awan paling mirip hewan pengerat.
+
+## Penemuan di Kuil Karbohidrat
+
+Pagi itu dimulai seperti pagi-pagi lainnya. Matahari mengintip malu-malu dari balik gedung arsip kota tempat Waskito bekerja mengkategorikan dokumen-dokumen yang tingkat kepentingannya berkisar dari "mungkin suatu hari berguna jika terjadi invasi siput raksasa" hingga "entah kenapa kita masih menyimpan ini". Udara dipenuhi aroma embun pagi dan harapan samar akan kopi yang cukup kuat. Waskito, dalam balutan piyama bermotif pemanggang roti terbang, mendekati altar sarapannya: meja dapur yang didominasi oleh Pemanggang Roti Merk "Kilat Gosong 3000", sebuah mesin krom mengkilap yang ia modifikasi sendiri dengan termostat presisi tingkat laboratorium dan slot roti yang dilapisi serat karbon anti-lengket.
+
+Ia baru saja memasukkan dua lembar roti tawar gandum utuh pilihan (dipilih setelah melalui proses seleksi ketat melibatkan penggaris, timbangan digital, dan sedikit intuisi mistis) ke dalam slot Kilat Gosong 3000 ketika matanya menangkap sesuatu yang tidak biasa. Di samping pemanggang, tergeletak dengan posisi heroik yang aneh, adalah sebuah figur plastik kecil. Tingginya tak lebih dari sepuluh sentimeter, mengenakan baju zirah berwarna kuning mentega dengan detail lelehan coklat di bagian bahu. Helmnya berbentuk seperti roti tawar yang baru keluar dari pemanggang, lengkap dengan visor transparan berwarna selai raspberry. Di tangannya tergenggam sebuah perisai berbentuk lingkaran mentega dan pedang mini yang tampak mencurigakan seperti pisau oles selai.
+
+Waskito mengerjap. Ini bukan bagian dari rutinitas. Rutinitasnya melibatkan roti, pemanggang, selai, dan piring. Figur aksi plastik jelas bukan bagian dari persamaan sakral itu. Ia mengambil benda kecil itu dengan hati-hati. Di kakinya, tertempel secarik kertas kecil yang terlipat rapi. Dengan jari gemetar karena khawatir mengganggu gradien suhu pemanggangnya, Waskito membuka kertas itu. Tertulis dengan huruf kapital yang rapi namun sedikit miring: "UNTUKMU, PENJAGA KARBOHIDRAT. JAGA DIA BAIK-BAIK."
+
+Waskito menatap figur aksi itu, lalu ke pemanggang, lalu kembali ke figur aksi. Otaknya, yang biasanya berputar di sekitar kalkulasi rasio selai dan waktu pemanggangan, kini mencoba memproses anomali ini. Siapa yang meletakkannya di sini? Dan kenapa? Apakah ini semacam ujian? Sebuah pertanda? Atau hanya tetangga iseng yang kelebihan figur aksi bertema sarapan? Figur itu sendiri terasa solid di tangannya. Detailnya mengagumkan. Di bagian belakang jubah menteganya, tertera tulisan kecil: "Prajurit Mentega Lebur - Edisi Terbatas Kolektor - Seri Ksatria Roti Panggang Galaksi".
+
+Tepat saat Waskito merenungkan misteri kosmik figur plastik ini, *TING!* Kilat Gosong 3000 mengumumkan bahwa mahakarya roti bakarnya telah siap. Untuk sesaat, dunia kembali normal. Ia meletakkan Prajurit Mentega Lebur di samping toples selai kacang super lengketnya dan fokus pada tugas suci mengoles dan memotong. Namun, kehadiran benda kecil berwarna mentega itu terasa mengganggu, seperti remah roti yang salah tempat di keyboard semesta.
+
+## Mata Mengintai dari Balik Tirai Renda
+
+Kehidupan di Gemiricik Udara Pagi berjalan dengan ritmenya sendiri, sering kali ditentukan oleh gosip terbaru atau diskon musiman di toko kelontong satu-satunya di kota itu. Dan salah satu sumber gosip paling produktif adalah Ruminah Seruling Senja, pensiunan guru balet yang tinggal persis di seberang dapur Waskito. Jendela dapur mereka saling berhadapan, dipisahkan oleh halaman belakang sempit yang ditumbuhi tanaman hias yang tampak selalu sedikit kecewa.
+
+Ruminah memiliki dua gairah dalam hidupnya setelah pensiun: memelihara kaktus sukulen yang diberi nama-nama bangsawan Eropa abad ke-18, dan mengoleksi action figure dari seri "Ksatria Roti Panggang Galaksi". Koleksinya hampir lengkap, tersusun rapi dalam lemari kaca di ruang tamunya, membentuk diorama epik berjudul "Pertempuran Sarapan Terakhir di Nebula Nebula Krim Kocok". Hampir lengkap, kecuali satu figur. Satu figur legendaris yang keberadaannya hanya didengar lewat bisik-bisik di forum kolektor daring: Prajurit Mentega Lebur.
+
+Pagi itu, sambil menyeruput teh kamomil dari cangkir porselen bergambar angsa bermahkota, mata Ruminah yang terlatih menangkap kilatan warna kuning mentega yang tidak biasa dari dapur Waskito. Awalnya ia mengira itu hanya pantulan sinar matahari pada toples madu, tapi kemudian ia melihatnya. Berdiri tegak di samping toples selai kacang yang menjijikkan itu. Prajurit Mentega Lebur. Dalam daging plastiknya. Di dapur pria aneh yang menganggap roti bakar sebagai bentuk seni tertinggi.
+
+Cangkir teh bergetar di tangan Ruminah. Ini dia. Kepingan terakhir yang hilang. Mahkota di koleksinya. Prajurit yang konon dibuat hanya 50 buah di seluruh dunia, masing-masing dilukis tangan oleh biarawan pembuat keju di Pegunungan Alpen Swiss (meskipun detail ini belum terkonfirmasi dan kemungkinan besar hanyalah bumbu pemasaran yang absurd). Ruminah harus memilikinya. Diorama "Pertempuran Sarapan Terakhir" tidak akan lengkap tanpanya. Kehormatan kolektornya dipertaruhkan.
+
+## Operasi Mentega: Serangkaian Upaya yang Semakin Aneh
+
+Ruminah Seruling Senja bukanlah tipe orang yang menyerah begitu saja. Bertahun-tahun melatih remaja canggung melakukan *plié* dan *grand jeté* telah menempanya menjadi individu dengan tekad baja dan kelenturan strategis yang mengejutkan. Mendapatkan Prajurit Mentega Lebur dari Waskito Gundala Putra kini menjadi misi utamanya.
+
+Upaya pertama dilakukan dengan pendekatan diplomatis, atau setidaknya, apa yang dianggap Ruminah sebagai diplomasi. Sore harinya, ia mengetuk pintu Waskito sambil membawa sebuah album tebal.
+"Selamat sore, Tuan Waskito," sapanya dengan senyum yang sedikit terlalu lebar, memperlihatkan gigi yang putih cemerlang. "Saya perhatikan Anda memiliki minat pada benda-benda... unik. Saya punya tawaran menarik."
+Ia membuka album itu, memperlihatkan koleksi perangko langka bergambar sayuran akar dari berbagai negara. "Ini koleksi kebanggaan saya. Perangko lobak dari Liechtenstein tahun 1973, sangat langka. Atau ini, seri ubi jalar dari Vanuatu. Saya bersedia menukarnya dengan... yah, katakanlah, 'dekorasi' kecil berwarna kuning yang ada di dapur Anda."
+Waskito, yang baru saja selesai mengarsipkan laporan tentang populasi capung di taman kota, menatap perangko-perangko itu dengan tatapan kosong. "Maaf, Bu Ruminah, tapi saya tidak terlalu tertarik pada filateli umbi-umbian. Prajurit itu... dia punya tempat khusus." Ia menepuk dadanya, lalu menyadari itu agak berlebihan, jadi ia menunjuk ke arah dapur. "Maksud saya, di dekat pemanggang."
+Tawaran ditolak. Ruminah tersenyum kaku, matanya menyipit. "Baiklah kalau begitu. Semoga hari Anda menyenangkan... dan berkarbohidrat."
+
+Upaya kedua lebih licik. Keesokan paginya, bel pintu Waskito berbunyi. Di depan pintu berdiri seorang wanita berkacamata tebal, mengenakan seragam biru pudar yang tampak sedikit kebesaran, dan membawa clipboard.
+"Selamat pagi," katanya dengan suara sengau. "Saya dari Dinas Sensus Peralatan Dapur Nasional. Kami sedang melakukan pendataan rutin untuk memastikan efisiensi energi dan potensi pemberontakan toaster di wilayah ini."
+Waskito curiga. Seragam itu tampak seperti jaket almamater lama yang diwarnai ulang, dan kacamata itu terlihat seperti kacamata baca yang lensanya diganti dengan dasar botol soda. Dan yang paling mencurigakan, wanita itu memakai sepatu balet berwarna pink mencolok.
+"Dinas Sensus Peralatan Dapur?" tanya Waskito. "Saya tidak pernah mendengarnya."
+"Kami baru dibentuk," jawab wanita itu cepat, mencoba mengintip ke dalam rumah melewati bahu Waskito. "Sangat penting. Apakah Anda memiliki pemanggang roti? Blender? Pengocok telur elektrik? Mungkin... figur aksi bertema sarapan?"
+"Sepatu Anda," kata Waskito datar, menunjuk ke bawah.
+Wanita itu (yang jelas-jelas Ruminah dalam penyamaran buruk) melihat ke bawah, terkejut. "Oh ini? Ini... sepatu kerja ortopedi standar dinas. Sangat nyaman untuk inspeksi mendadak."
+Waskito menutup pintu pelan-pelan. Penyamaran gagal total.
+
+Upaya ketiga melibatkan sabotase langsung. Ruminah, memanfaatkan momen ketika Waskito sedang menyiram tanaman kaktusnya yang diberi nama Archibald, menyelinap ke dapur melalui jendela yang sedikit terbuka. Dengan gerakan secepat kilat seperti penari profesional menghindari lampu sorot yang jatuh, ia menukar toples selai stroberi favorit Waskito dengan pasta gigi rasa mint berformula pemutih ekstra. Rencananya: Waskito akan jijik dengan rasa roti bakarnya, menyalahkan kehadiran figur aksi itu sebagai pembawa sial, dan membuangnya.
+Namun, Ruminah tidak memperhitungkan satu hal: indra penciuman selai Waskito yang setajam elang. Begitu kembali ke dapur, Waskito langsung mencium aroma mint yang aneh dan tidak pada tempatnya. "Aroma ini... terlalu bersih. Terlalu... dental," gumamnya. Ia membuka toples yang salah tempat itu dan mengendusnya. "Pasta gigi! Upaya sabotase yang kurang ajar!" Ia segera menemukan toples selai stroberinya yang asli, tersembunyi di balik kantong tepung terigu. Rencana Ruminah kembali gagal.
+
+## Dialog di Tepi Pemanggang
+
+Sementara Ruminah merencanakan strategi berikutnya (yang melibatkan katapel, selai blueberry, dan penyamaran sebagai burung merpati), Waskito mulai mengembangkan hubungan yang aneh dengan Prajurit Mentega Lebur. Awalnya ia hanya meletakkannya di samping pemanggang sebagai hiasan. Tapi lama kelamaan, dalam kesunyian dapurnya, ia mulai berbicara pada figur plastik itu.
+
+"Menurutmu tingkat kematangan ini sudah pas, Prajurit?" tanyanya pada suatu pagi, sambil memegang selembar roti bakar yang baru diangkat.
+Tentu saja, figur itu tidak menjawab. Tapi dalam benak Waskito, ia bisa mendengar suara bariton yang gagah, sedikit teredam oleh helm roti tawarnya. *"Sedikit lagi di sisi kiri, Penjaga! Konsistensi adalah kunci kemenangan melawan kegosongan!"*
+"Benar juga," gumam Waskito, memasukkan kembali roti itu ke pemanggang selama tiga detik lagi.
+
+Interaksi ini menjadi semakin sering. Prajurit Mentega Lebur (atau setidaknya, versi imajiner Waskito tentangnya) menjadi penasihat sarapannya, komentator bisu atas pilihan selainya, dan benteng pertahanan moral melawan gangguan eksternal seperti tetangga yang terobsesi action figure.
+*"Tetangga itu, Ruminah Seruling Senja,"* kata suara imajiner Prajurit itu suatu sore, saat Waskito sedang membersihkan remah-remah dari Kilat Gosong 3000. *"Dia mengincar artefak mentega ini! Kita harus waspada! Perkuat pertahanan perimeter dapur! Siapkan parit selai!"*
+"Parit selai?" Waskito mengerutkan kening. "Itu terdengar... lengket dan tidak praktis. Mungkin cukup kunci jendela saja?"
+*"Kompromi yang bisa diterima,"* jawab suara itu setelah jeda sejenak. *"Tapi tetap waspada! Kejahatan tidak pernah tidur, terutama jika menyangkut koleksi langka!"*
+
+Apakah Waskito mulai kehilangan kewarasannya karena stres mempertahankan rutinitas roti bakarnya? Atau apakah Prajurit Mentega Lebur benar-benar memiliki semacam kesadaran kuantum tingkat rendah yang hanya bisa disetel oleh frekuensi otak seorang pecinta roti bakar sejati? Cerita ini, seperti selai berlapis di roti bakar Waskito, menolak untuk memberikan jawaban yang mudah. Yang jelas, kehadiran Prajurit Mentega Lebur telah mengubah dinamika sarapan Waskito selamanya.
+
+## Interludium: Sejarah Singkat Festival Roti Bakar dan Faksi Kolektor
+
+Penting untuk dipahami bahwa obsesi Gemiricik Udara Pagi terhadap roti bakar bukanlah fenomena baru atau terbatas pada Waskito saja. Kota ini adalah tuan rumah Festival Roti Bakar Tahunan, sebuah acara yang konon dimulai seabad lalu karena kesalahpahaman terjemahan resep kue bolu peninggalan leluhur pendiri kota. Resep itu, yang ditulis dalam dialek lokal yang sudah punah, salah diterjemahkan sebagai instruksi untuk memanggang roti hingga kering lalu mengolesinya dengan mentega dan gula, bukannya membuat adonan kue yang lembut. Hasilnya adalah roti bakar pertama di kota itu, yang secara mengejutkan dinikmati oleh semua orang. Sejak saat itu, festival ini diadakan setiap tahun, menampilkan atraksi seperti Lomba Lempar Roti Gosong Jarak Jauh, Pameran Seni Ukir Mentega, dan tentu saja, acara puncaknya: Lomba Kreasi Roti Bakar Artistik.
+
+Sementara itu, di bawah permukaan kota yang tenang, bergolak persaingan sengit di antara komunitas kolektor action figure. Ini bukan sekadar hobi; ini adalah gaya hidup, lengkap dengan faksi-faksi yang bersaing. Ada Aliansi Plastik Kaku, yang percaya pada kemurnian pose statis dan menolak figur dengan lebih dari lima titik artikulasi. Lalu ada Federasi Sendi Fleksibel, yang mengagungkan figur super-poseable dengan ratusan sendi, bahkan jika itu berarti figur tersebut cenderung ambruk di bawah beratnya sendiri. Dan tentu saja, ada berbagai sub-faksi yang lebih kecil, seperti Ordo Miniatur Peralatan Makan dan Liga Pahlawan Berbasis Produk Susu. Ruminah Seruling Senja adalah anggota terhormat (dan ditakuti) dari faksi Ksatria Roti Panggang Galaksi, sebuah kelompok elit yang fokusnya sangat spesifik dan anggarannya seringkali melebihi PDB negara kecil. Penemuan Prajurit Mentega Lebur di tangan Waskito, seorang 'non-kolektor', telah mengirimkan gelombang kejut melalui komunitas bawah tanah ini.
+
+## Pertarungan di Puncak Karbohidrat
+
+Festival Roti Bakar Tahunan Gemiricik Udara Pagi adalah pemandangan yang luar biasa. Udara dipenuhi aroma roti panggang yang semerbak, bercampur dengan bau mentega cair dan gula karamel. Lapangan kota dipenuhi stan-stan yang menjual segala jenis variasi roti bakar yang bisa dibayangkan (dan beberapa yang tidak bisa), mulai dari roti bakar pelangi hingga roti bakar rasa rendang yang kontroversial. Patung mentega raksasa berbentuk pemanggang roti kuno berdiri megah di tengah lapangan, perlahan meleleh di bawah sinar matahari sore.
+
+Waskito memutuskan untuk mengikuti Lomba Kreasi Roti Bakar Artistik. Bukan untuk menang, tapi sebagai pernyataan. Pernyataan bahwa roti bakar adalah seni, dan bahwa Prajurit Mentega Lebur adalah muse-nya. Ia membawa Kilat Gosong 3000 portabelnya, satu set lengkap selai andalannya, dan tentu saja, Prajurit Mentega Lebur yang ia letakkan dengan bangga di samping area kerjanya.
+
+Ruminah juga ada di sana, tidak sebagai peserta, tetapi sebagai pengamat. Matanya tidak pernah lepas dari figur kecil berwarna mentega itu. Di bawah selendang sutranya, ia menyembunyikan senjata rahasianya: pistol lem panas mainan dan sekantong kecil kelereng. Rencananya sederhana: ciptakan kekacauan, rebut Prajurit Mentega Lebur di tengah kebingungan.
+
+Saat Waskito mulai merangkai mahakaryanya – sebuah diorama roti bakar yang menggambarkan "Fajar Pertama di Lembah Selai Kacang" – Ruminah beraksi. Dengan kelincahan mengejutkan, ia melepaskan tembakan lem panas ke arah kabel listrik stan minuman di dekatnya, menyebabkan percikan api kecil dan kepanikan sesaat. Kemudian, ia menggelindingkan kelereng-kelerengnya ke jalur para juri yang sedang berkeliling, menyebabkan salah satu juri (yang kebetulan adalah kepala perpustakaan kota) terpeleset dan jatuh ke dalam tong besar berisi adonan wafel.
+
+Kekacauan pecah. Di tengah hiruk-pikuk, Ruminah melesat menuju meja Waskito. Tapi Waskito, diperingatkan oleh insting roti bakarnya (atau mungkin bisikan dari Prajurit Mentega Lebur: *"Awas serangan dari arah jam tiga! Gunakan selai pertahanan! Gunakan selai!"*), sudah siap.
+
+Ia meraih toples selai kacang super lengketnya. Saat Ruminah mengulurkan tangan untuk mengambil Prajurit Mentega Lebur, Waskito dengan sigap mengoleskan segumpal besar selai kacang tepat di jalur tangan Ruminah. Tangan Ruminah menabrak gumpalan lengket itu.
+"Argh! Apa ini?!" pekik Ruminah, mencoba menarik tangannya yang kini menempel erat di permukaan meja.
+Waskito mengambil pisau olesnya. "Selai kacang. Varian ekstra lengket. Cocok untuk merekatkan ambisi yang berlebihan."
+
+Ruminah meronta, menyebabkan meja bergoyang. Prajurit Mentega Lebur terlempar ke udara. Untuk sesaat, waktu seolah melambat. Figur kecil itu berputar di udara, sinar matahari sore memantul dari helm roti tawarnya. Waskito dan Ruminah sama-sama melompat untuk menangkapnya.
+
+Namun, takdir (atau mungkin fisika selai yang tak terduga) punya rencana lain. Prajurit Mentega Lebur mendarat dengan selamat tepat di atas patung mentega raksasa yang mulai goyah. Ruminah, yang masih berusaha melepaskan tangannya, kehilangan keseimbangan dan menabrak patung itu. Dengan suara gemuruh lembut, patung mentega berbentuk pemanggang roti itu runtuh, menimpa Ruminah dalam longsoran kuning lembut beraroma susu.
+
+## Remah-Remah Setelah Pertempuran
+
+Waskito tidak memenangkan Lomba Kreasi Roti Bakar Artistik. Kreasinya, "Fajar Pertama di Lembah Selai Kacang", dianggap "terlalu konseptual" dan "kurang memiliki integritas struktural setelah insiden selai kacang". Pemenangnya adalah seorang nenek berusia 80 tahun yang membuat replika balai kota menggunakan roti jahe panggang.
+
+Namun, Waskito berhasil menyelamatkan Prajurit Mentega Lebur dari puncak reruntuhan patung mentega. Figur itu sedikit berminyak tapi utuh. Ruminah Seruling Senja dievakuasi dari timbunan mentega oleh petugas festival, tampak sangat malu dan licin. Keesokan harinya, terdengar kabar bahwa ia memutuskan untuk pensiun dari dunia koleksi action figure dan beralih ke hobi yang lebih tenang: mengumpulkan miniatur peralatan berkebun.
+
+Kehidupan Waskito Gundala Putra kembali ke ritme normalnya, atau setidaknya, senormal mungkin bagi seseorang yang menganggap roti bakar sebagai panggilan jiwa. Prajurit Mentega Lebur kini memiliki tempat permanen di samping Kilat Gosong 3000, menjadi penjaga bisu ritual sarapannya. Misteri siapa pengirim aslinya tidak pernah terpecahkan, menjadi salah satu dari banyak keanehan kecil yang membentuk permadani kehidupan di Gemiricik Udara Pagi.
+
+Setiap pagi, saat Waskito mengoles selai kacang super lengketnya, ia terkadang melirik ke arah Prajurit Mentega Lebur. Dan terkadang, hanya terkadang, ia merasa seolah-olah helm roti tawar kecil itu sedikit mengangguk setuju. Atau mungkin itu hanya pantulan cahaya dari permukaan krom pemanggangnya. Siapa yang tahu pasti? Yang penting, roti bakarnya hari itu hampir sempurna. Dan di dunia Waskito, itu sudah cukup.
+
+---
+**Illustration:** "A highly detailed, slightly absurd scene inside a cozy but cluttered kitchen. In the center, a gleaming chrome retro toaster oven sits on a counter next to various jars of colorful jam. A small, 10cm tall action figure resembling a knight clad in butter-yellow armor with chocolate-smear details and a toast-shaped helmet stands heroically beside the toaster. Opposite him, a middle-aged man in pajamas patterned with flying toasters (Waskito) is carefully applying peanut butter to a slice of toast with intense concentration. In the background, seen through a window, an elderly woman (Ruminah) disguised poorly as a pigeon is attempting to use a tiny slingshot, looking frustrated. The overall style should be whimsical and slightly exaggerated, capturing the mundane absurdity."

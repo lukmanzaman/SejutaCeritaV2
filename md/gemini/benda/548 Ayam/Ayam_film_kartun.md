@@ -1,0 +1,80 @@
+# Operasi Penggerebekan Frekuensi Rendah
+
+## Episentrum Kekacauan Berbulu
+
+Di sudut Kota Tepok Jidat yang terkenal karena tingkat kebingungan warganya yang secara statistik signifikan lebih tinggi dari rata-rata nasional, hiduplah seekor ayam jago bernama Pangeran Kokok. Nama ini tidak diberikan oleh pemiliknya, Ibu Ratmi Sastrodimulyo – seorang wanita yang menganggap pemberian nama pada unggas setara dengan mencoba merajut sweter untuk ikan paus – melainkan gelar yang tampaknya ia anugerahkan sendiri melalui serangkaian kokokan yang terdengar angkuh setiap fajar.
+
+Pangeran Kokok bukanlah ayam jago biasa. Tentu, ia memiliki bulu, paruh, dan kecenderungan untuk menggaruk tanah seolah mencari kunci mobil yang hilang. Namun, di balik tatapan matanya yang kecil dan tajam, bersemayam sebuah intelek yang, jika bisa diukur, mungkin akan membuat grafik IQ ayam standar terlihat seperti garis datar di dasar diagram. Obsesinya bukanlah cacing gemuk atau betina berbulu halus, melainkan artefak peradaban manusia yang paling membingungkan sekaligus memikat: televisi. Lebih spesifik lagi, film kartun klasik yang diputar ulang tanpa henti di saluran lokal nomor tujuh, saluran yang kualitas siarannya membuat salju di layar tampak seperti fitur definisi tinggi.
+
+Ibu Ratmi, sang pemilik de facto, lebih sering terpaku pada drama telenovela impor berjudul "Asmara di Kebun Alpukat" yang menampilkan protagonis pria dengan kumis yang secara aerodinamis mustahil. Ia jarang memperhatikan perilaku ganjil Pangeran Kokok, menganggap kokokan aneh atau lompatan tiba-tiba sebagai bagian dari "karakter unggas" yang tidak perlu dipikirkan lebih lanjut, sama seperti ia tidak mempertanyakan mengapa alpukat dalam telenovela itu berwarna biru neon. Namun, remote control televisi model lama yang tombolnya sebagian besar sudah pudar seringkali berpindah tempat secara misterius, kerap ditemukan tergeletak canggung di dekat pagar kandang Pangeran Kokok, kadang-kadang bahkan dihiasi sehelai bulu yang mencurigakan. Ibu Ratmi hanya akan mendengus, mengambilnya, dan menyalahkan "angin" atau "hantu iseng penikmat telenovela".
+
+Sementara itu, di dalam batas-batas kandangnya yang sederhana (Kandang Impian Mewah No. 7, menurut plang kecil yang dipasang oleh Pangeran Kokok sendiri menggunakan lumpur dan ranting), sang ayam jago tidak hanya menonton. Ia *mempelajari*. Baginya, dunia dua dimensi yang penuh warna di layar kaca bukanlah sekadar hiburan; itu adalah buku teks fisika alternatif. Ia mengamati dengan saksama bagaimana seekor coyote bisa berlari melewati tepi jurang selama beberapa detik sebelum hukum gravitasi dengan enggan menyadari kehadirannya. Ia mencatat bagaimana karakter bisa mengeluarkan palu raksasa dari balik punggung mereka yang secara anatomis tidak mungkin menyembunyikan lebih dari selembar tisu. Ini, pikir Pangeran Kokok (dalam bentuk serangkaian pemikiran ayam yang kompleks dan sulit diterjemahkan ke bahasa manusia, tetapi kurang lebih bermakna demikian), adalah kunci menuju eksistensi yang lebih… fleksibel.
+
+## Tetangga yang Gelisah dan Remote yang Rewel
+
+Kehidupan Pangeran Kokok yang penuh perenungan kartunis ini mungkin akan terus berjalan damai jika tidak ada faktor eksternal yang mengganggu: Pak Wibowo Purnomo. Pak Wibowo adalah tetangga sebelah Ibu Ratmi, seorang pria paruh baya dengan rambut yang menipis dan aura kekecewaan yang begitu kental hingga hampir bisa dibotolkan dan dijual sebagai parfum pesimis. Dahulu kala, ia adalah seorang animator yang penuh harapan di Studio Animasi "Pena Goyang", sebuah perusahaan yang ambisinya jauh melampaui bakatnya dan akhirnya runtuh di bawah beban proyek impian mereka yang gagal total: sebuah film epik animasi tentang petualangan siput akuntan.
+
+Sekarang, Pak Wibowo menghabiskan hari-harinya mencoba menciptakan "seni" dari tutup botol bekas dan menggerutu tentang standar animasi modern. Tidurnya yang sudah rapuh seringkali diganggu oleh kokokan Pangeran Kokok – bukan kokokan biasa, tapi serangkaian suara yang menurut Pak Wibowo terdengar seperti klakson rusak yang mencoba menyanyikan lagu kebangsaan secara terbalik.
+
+Namun, gangguan terbesar datang bukan dari suara, melainkan dari hilangnya sebuah benda pusaka: remote control universal model "OmniZap 3000". Ini bukan remote biasa. Benda itu adalah prototipe gagal dari masa kejayaannya di Pena Goyang, dirancang untuk mengontrol tidak hanya televisi, tetapi juga proyektor, mesin kopi, dan (menurut rumor kantor yang tidak pernah terbukti) suasana hati direktur keuangan. Remote itu besar, kikuk, memiliki lebih banyak tombol daripada kokpit pesawat kecil, dan cenderung menyebabkan lampu di seberang jalan berkedip aneh jika tombol "Mute" ditekan terlalu keras. Remote inilah yang kini raib dari meja kopi Pak Wibowo yang penuh remah biskuit.
+
+Kecurigaan Pak Wibowo langsung tertuju pada unggas berisik di sebelah. Ia pernah melihat Pangeran Kokok menatap jendela rumahnya dengan intensitas yang tidak wajar untuk seekor ayam. Serangkaian upaya Pak Wibowo untuk mengintai dan merebut kembali remote tersebut berubah menjadi komedi slapstick tingkat rendah. Suatu pagi, ia mencoba menyelinap ke halaman Ibu Ratmi, hanya untuk terpeleset kulit pisang yang entah bagaimana bisa ada di sana (Pangeran Kokok mengamati dari kandangnya dengan ekspresi yang bisa diartikan sebagai kepuasan ilmiah). Di lain waktu, ia mencoba memancing ayam itu keluar dengan jejak biji jagung, tetapi Pangeran Kokok malah menggunakan biji-biji itu untuk menulis pesan samar di tanah: "GRAVITASI ADALAH OPINI".
+
+Ibu Ratmi, ketika ditanya oleh ketua RT yang prihatin tentang perseteruan aneh ini, hanya mengangkat bahu. "Oh, itu Pak Wibowo sama si Kokok," katanya sambil mengipasi diri dengan brosur pinjaman tanpa agunan. "Kemarin saya lihat si Kokok lari cepat sekali, terus kakinya muter kayak baling-baling. Lucu. Terus Pak Wibowo jatuh lagi, tapi kali ini ada awan debu kecil di atas kepalanya, bentuknya kayak tanda seru. Mungkin dia kesandung akar pohon lagi." Kesaksian Ibu Ratmi ini, seperti biasa, adalah campuran pengamatan sekilas, imajinasi telenovela, dan ketidakpedulian total terhadap hukum fisika dasar, menjadikannya saksi yang sangat tidak bisa diandalkan namun menghibur.
+
+## Ambisi Tersembunyi di Balik Kokokan
+
+Seiring berjalannya waktu, menjadi jelas bahwa obsesi Pangeran Kokok terhadap kartun bukanlah sekadar hobi unggas yang eksentrik. Itu adalah bagian dari sebuah Rencana Agung. Remote OmniZap 3000 yang dicurinya bukanlah target utama, melainkan alat krusial. Kokok telah memperhatikan bahwa setiap kali ia berhasil menekan kombinasi tombol tertentu pada remote curian itu (proses yang melibatkan paruh, cakar, dan banyak keberuntungan), dunia di sekitarnya sejenak tampak... berbeda. Warna rumput menjadi sedikit lebih cerah, suara kokokannya bergema dengan efek suara *boing* samar, dan sekali waktu, seekor kucing yang mencoba menyelinap ke kandangnya terpeleset dan meluncur keluar halaman dengan jejak asap kartun.
+
+Pangeran Kokok sampai pada kesimpulan (lagi-lagi, ini interpretasi narator terhadap serangkaian getaran otak ayam): remote itu tidak hanya mengganti saluran TV. Itu mengganti *saluran realitas*, setidaknya secara lokal dan temporer. Ia bisa, dengan kombinasi yang tepat, membuat hukum fisika di sekitar kandangnya sedikit lebih longgar, sedikit lebih mirip dengan dunia di layar kaca yang ia puja.
+
+Ini membawa kita pada pengalihan perhatian yang sempurna: Kompetisi "Ayam Paling Berbakat Se-Kelurahan Tepok Jidat". Acara tahunan ini adalah puncak kalender sosial kelurahan, sebuah ajang di mana ayam-ayam dinilai berdasarkan kriteria yang kabur seperti "kegagahan bulu", "volume kokokan", dan "kemampuan menatap juri tanpa berkedip". Hadiah utamanya adalah pasokan jagung premium seumur hidup (atau sampai panitia lupa) dan sebuah piala berbentuk jagung emas raksasa yang terbuat dari plastik murahan yang disemprot cat emas yang mudah luntur.
+
+Pangeran Kokok sama sekali tidak tertarik pada jagung atau piala plastik. Namun, Pak Wibowo, dalam upayanya untuk mempermalukan ayam itu atau setidaknya mendapatkan kembali remotenya, melihat kompetisi ini sebagai kesempatan emas. Ia mendekati Ibu Ratmi dengan proposal untuk mendaftarkan Pangeran Kokok.
+
+"Ibu Ratmi," katanya dengan nada yang dibuat semanis mungkin, menyembunyikan kekesalannya, "ayam jago Ibu itu... unik. Berbakat! Dia harus ikut kompetisi kelurahan. Bayangkan, dia bisa jadi juara!"
+
+Ibu Ratmi, yang sedang sibuk mencoba memahami mengapa karakter utama "Asmara di Kebun Alpukat" tiba-tiba memutuskan untuk berkomunikasi hanya melalui tarian interpretatif, hanya bergumam, "Oh, boleh saja, Pak Bowo. Asal tidak mengganggu jadwal nonton saya."
+
+Maka, panggung telah disiapkan. Pak Wibowo berencana menggunakan keramaian kompetisi untuk menyudutkan Kokok dan merebut kembali OmniZap 3000. Pangeran Kokok, di sisi lain, melihat kerumunan dan kekacauan yang akan datang sebagai penutup sempurna untuk tahap akhir Rencana Agungnya. Tujuan sebenarnya jauh lebih aneh daripada sekadar memenangkan jagung atau menerapkan fisika kartun di halaman belakang: ia ingin pergi ke *sumbernya*.
+
+## Grand Finale di Arena Unggas
+
+Hari kompetisi tiba, membawa serta panas terik, bau campuran pupuk kandang dan popcorn, serta tingkat antusiasme yang biasanya hanya ditemukan pada peluncuran produk pembersih serbaguna baru. Arena kompetisi adalah lapangan kelurahan yang dihiasi spanduk warna-warni dan panggung darurat. Ayam-ayam peserta, mulai dari ayam kate mungil hingga ayam cemani legam, berkotek gugup di kandang pajangan mereka.
+
+Pangeran Kokok, dibawa ke arena oleh Pak Wibowo (dengan Ibu Ratmi mengekor sambil membawa kipas tangan dan fokus pada episode terbaru telenovela di ponselnya), tampak tenang secara mencurigakan. Di bawah sayapnya, tersembunyi dengan cerdik, adalah OmniZap 3000.
+
+Saat giliran Pangeran Kokok tampil, suasana menjadi tegang. Pak Wibowo berdiri di tepi panggung, matanya terpaku pada tonjolan aneh di bawah sayap ayam itu. Para juri, terdiri dari pensiunan kepala sekolah, pemilik toko kelontong yang terkenal pelit, dan seorang wanita yang mengklaim bisa berbicara dengan merpati, tampak bosan.
+
+"Baiklah, peserta nomor tujuh, Pangeran Kokok!" seru MC dengan suara terlalu keras. "Tunjukkan bakatmu!"
+
+Di sinilah kekacauan dimulai. Alih-alih berkokok merdu atau mematuk jagung dengan anggun, Pangeran Kokok mengeluarkan OmniZap 3000. Dengan serangkaian patukan dan cakaran yang terkoordinasi secara mengejutkan, ia mulai menekan tombol-tombolnya.
+
+Lampu panggung mulai berkedip liar. Sound system mengeluarkan suara *sproing!* dan *whizz!* yang aneh. Pak Wibowo, melihat kesempatannya, melompat ke panggung. "Remote saya!"
+
+Tapi Pangeran Kokok sudah siap. Dengan tekanan tombol terakhir, ia mengarahkan remote ke lantai di depan Pak Wibowo. Seketika, bagian lantai itu menjadi licin seperti baru dipoles dengan mentega cair super. Pak Wibowo meluncur tak terkendali, menabrak tumpukan piala plastik dan berakhir dengan posisi terbalik di dalam drum bekas tempat sampah.
+
+Para penonton terkesiap, lalu bertepuk tangan, mengira itu bagian dari pertunjukan. Para juri saling pandang, kebingungan. Ibu Ratmi hanya berkomentar ke orang di sebelahnya, "Tuh kan, ayam saya memang lincah."
+
+Kokok tidak berhenti di situ. Ia menekan tombol lain. Sebuah lubang hitam portabel (atau setidaknya tampak seperti itu – lingkaran hitam pekat berdiameter satu meter) muncul sekejap di udara, menelan beberapa selebaran kompetisi sebelum menghilang dengan suara *plop!* yang memuaskan. Ia kemudian mengarahkan remote ke kandang ayam saingannya, menyebabkan semua pintu terbuka serentak dan ayam-ayam lain berlarian panik ke segala arah.
+
+Di tengah kekacauan itu, Pangeran Kokok mengarahkan OmniZap 3000 ke satu titik di udara di depannya. Remote itu bergetar hebat, mengeluarkan percikan api berwarna pelangi. Pak Wibowo, berhasil merangkak keluar dari drum, hanya bisa menatap ngeri saat udara di depan ayam itu mulai beriak seperti permukaan air yang terusik.
+
+Inilah puncak dari penelitian Pangeran Kokok, fungsi tersembunyi dari OmniZap 3000 yang bahkan penciptanya, Pak Wibowo, tidak sadari sepenuhnya. Remote itu bukan sekadar 'Animator Realitas' prototipe yang gagal; itu adalah kunci pas antar-dimensi yang sangat tidak stabil. Itu bisa, untuk sesaat, merobek celah kecil ke dimensi lain – khususnya, dimensi di mana hukum fisika menyerupai... yah, film kartun.
+
+Sebuah portal kecil, berkilauan dengan warna-warna primer yang menyilaukan dan mengeluarkan nada musik *looney* yang samar, terbuka di udara. Inilah tujuan akhir Pangeran Kokok. Bukan jagung, bukan piala, bukan balas dendam pada Pak Wibowo. Ia ingin hijrah ke dunia di mana gravitasi adalah pilihan, di mana landasan besi bisa dijatuhkan di kepala tanpa cedera permanen, di mana logika adalah konsep yang fleksibel. Surga bagi seekor ayam dengan ambisi yang tidak konvensional.
+
+Dengan kokokan terakhir yang terdengar seperti campuran antara teriakan kemenangan dan efek suara *sproing-boing-boing*, Pangeran Kokok melompat ke dalam portal yang berkilauan itu. Portal itu menutup seketika di belakangnya dengan suara *zip!* yang tegas, meninggalkan keheningan canggung yang hanya dipecahkan oleh kotekan ayam-ayam yang masih berlarian dan erangan Pak Wibowo.
+
+OmniZap 3000 jatuh ke tanah dengan bunyi gedebuk, layarnya kini kosong dan beberapa tombolnya meleleh.
+
+## Akibat dari Ambisi Unggas
+
+Kompetisi Ayam Paling Berbakat Se-Kelurahan Tepok Jidat tahun itu dibatalkan karena "insiden teknis yang melibatkan unggas dan dugaan pelanggaran hukum fisika lokal". Pak Wibowo Purnomo menghabiskan beberapa minggu berikutnya mencoba menjelaskan kepada siapa saja yang mau (atau tidak mau) mendengarkan tentang ayam jago antar-dimensi dan remote control pengubah realitas, yang hanya memperkuat reputasinya sebagai pria eksentrik yang mungkin terlalu banyak menghirup uap cat dari tutup botolnya.
+
+Ibu Ratmi Sastrodimulyo menerima kompensasi kecil dari panitia atas "kehilangan unggas berbakat" dan segera membeli ayam jago baru yang sangat normal, membosankan, dan tidak menunjukkan minat sama sekali pada televisi. Kadang-kadang, saat menonton saluran lokal nomor tujuh, ia merasa mendengar kokokan yang sangat samar dan aneh dari dalam TV, terutama saat adegan kejar-kejaran klasik sedang diputar. Tapi ia hanya menganggapnya sebagai gangguan sinyal atau efek samping dari terlalu banyak menonton "Asmara di Kebun Alpukat".
+
+Tidak ada yang pernah melihat Pangeran Kokok lagi di Kota Tepok Jidat. Apakah ia berhasil mencapai nirwana kartunnya? Apakah ia menjadi bintang di dimensi baru itu, atau hanya berakhir sebagai figuran dalam adegan ledakan pabrik dinamit? Tidak ada yang tahu pasti. Namun, di suatu tempat di multiverse yang luas dan absurd, kemungkinan besar ada seekor ayam jago yang sedang mencoba menjelaskan konsep pajak kepada seekor bebek pelaut yang pemarah, sambil dengan cekatan menghindari landasan besi yang jatuh dari langit. Dan mungkin, hanya mungkin, ia sesekali merindukan rasa jagung asli, meskipun gravitasi di sana jauh lebih bisa dinegosiasikan.
+
+---
+**Illustration:** "An absurdly chaotic scene at a local village chicken competition. In the center, a proud-looking rooster, Pangeran Kokok, is leaping dramatically into a small, shimmering, cartoonishly colorful portal crackling with rainbow sparks in mid-air. Below him on a makeshift stage, a disheveled middle-aged man, Pak Wibowo, looks on in horror, half-stuck upside down in a trash can amidst scattered plastic trophies. Other chickens are running frantically in all directions. An old lady, Ibu Ratmi, stands calmly in the background, fanning herself and looking mildly amused. The overall style should be comical, slightly surreal, capturing the Douglas Adams-esque humor of the moment, vibrant colors, dynamic action lines suggesting cartoon physics."

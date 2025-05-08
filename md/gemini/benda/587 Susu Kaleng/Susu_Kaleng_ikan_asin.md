@@ -1,0 +1,108 @@
+# Simfoni Asin Manis Tak Terduga
+
+## Laboratorium Balkon dan Teori Konspirasi Perikanan
+
+Pak Wiryo bukan sekadar pensiunan petugas arsip Departemen Kelautan dan Perikanan. Di dalam benaknya yang dipenuhi aroma samar formalin dan debu kertas krep tua, ia adalah seorang visioner, seorang penjelajah ranah yang tak terpetakan, seorang pelopor yang misinya—meskipun dirahasiakan dari Ibu RT yang curiga dan kucing lingkungan yang selalu lapar—adalah menemukan kembali peradaban legendaris: Atlantis Ikan Asin. Lokasinya, menurut perhitungan rumit yang melibatkan pola migrasi teri medan, kalender Jawa, dan tanggal kedaluwarsa pada kaleng susu kental manis, berada di suatu tempat di stratosfer rendah, tepat di atas warung pecel lele Pak Kumis.
+
+Untuk mencapai surga asin nan legendaris ini, Pak Wiryo tidak memerlukan kapal selam canggih atau balon udara panas bertenaga harapan. Tidak, medium transportasinya jauh lebih… domestik. Di balkon apartemennya yang sempit, di antara pot-pot layu tanaman cabai yang menyerah pada takdir dan jemuran kaus kaki bergaris yang berkibar seperti bendera kekalahan, berdiri mahakarya rekayasa amatirnya: "Garuda Asin I". Pada dasarnya, itu adalah gerobak dorong tua yang telah mengalami modifikasi signifikan. Roda-rodanya diganti dengan ban sepeda bekas, kerangkanya diperkuat dengan lakban perak berkilauan, dan yang paling penting, sistem propulsinya terdiri dari rangkaian rumit kaleng-kaleng susu kental manis merek "Cap Manis Legit Sekali" yang saling terhubung oleh selang-selang akuarium dan doa-doa khusyuk.
+
+"Prinsipnya sederhana, Debu," Pak Wiryo menjelaskan pada satu-satunya rekan kerjanya, sebuah robot pembersih debu model "Debu-Sirna 3000" yang bentuknya menyerupai kura-kura logam ceper yang terlalu banyak berpikir. "Energi kinetik laten dalam sukrosa terkonsentrasi! Saat dipicu oleh percikan listrik dari baterai radio bekas ini, terjadi reaksi berantai yang menghasilkan daya dorong setara… yah, setara dengan keinginan kuat untuk makan ikan asin di ketinggian."
+
+Debu-Sirna 3000 hanya berputar pelan, lampu indikatornya berkedip-kedip dalam ritme yang bisa diartikan sebagai skeptisisme robotik atau sekadar notifikasi bahwa kantong debunya hampir penuh. Akhir-akhir ini, prosesor logikanya mulai disibukkan oleh kontemplasi yang lebih dalam daripada sekadar memetakan rute optimal untuk menghindari kaki kursi. Ia mulai merenungkan dualitas fundamental eksistensi, terutama yang berkaitan dengan rasa. Bagaimana sesuatu yang begitu tajam dan menusuk seperti rasa asin bisa berpadu—bahkan secara konseptual—dengan kelembutan manis yang membuai? Pesan-pesan singkat yang ditulisnya dengan debu di lantai keramik—"ASIN?", "MANIS?", "MENGAPA TIDAK KEDUANYA?"—belum mendapat perhatian dari penciptanya yang terlalu sibuk menyolder kaleng susu.
+
+## Panen Tak Terduga di Atap Tetangga
+
+Sementara Pak Wiryo bermimpi tentang samudera ikan asin di langit, beberapa lantai di atasnya, Agnes Puspita, seorang ahli botani urban dengan spesialisasi pada varietas mikro-tomat yang bisa tumbuh di kaleng biskuit bekas, sedang menghadapi krisis agrikultur yang sama sekali berbeda. Niat awalnya mulia: membuktikan bahwa bahkan di hutan beton Jakarta, manusia bisa menanam makanannya sendiri. Ia telah dengan susah payah mengumpulkan tanah kompos, benih unggul (yang dibelinya online dari penjual dengan nama pengguna "BibitAjaib69"), dan mendirikan rumah kaca mini dari plastik bekas dan bambu di sudut atap gedung yang terlupakan.
+
+Namun, alam semesta, dalam kebijaksanaannya yang seringkali membingungkan dan berbau amis, punya rencana lain untuk Agnes. Alih-alih tomat ceri mungil yang manis, tanaman merambat eksperimentalnya mulai menghasilkan… ikan asin. Kecil-kecil, kering, dan beraroma tajam khas ikan jambal roti yang dijemur terlalu lama di bawah terik matahari khatulistiwa. Panen pertamanya datang sebagai kejutan total. Satu buah lonjong berwarna keperakan menggantung dari sulur hijau. Saat disentuh, kulitnya terasa kasar dan kering. Ketika tanpa sengaja terjatuh dan pecah di lantai semen, aroma yang menusuk hidung segera memenuhi udara. Itu jelas bukan tomat.
+
+"Ini… ini tidak mungkin," gumam Agnes pada dirinya sendiri, menatap ngeri pada "buah" yang kini tergeletak di kakinya. Ia mencium jari-jarinya. Asin. Sangat asin. Dalam beberapa minggu berikutnya, mimpi buruk botani ini berkembang biak. Tanaman itu tumbuh subur, sulurnya merambat liar, dan lusinan ikan asin kering berbagai ukuran kini bergelantungan seperti hiasan Natal yang sangat aneh dan berbau menyengat.
+
+Keputusasaan Agnes mencapai puncaknya. Bau ikan asin yang konstan mulai menarik perhatian yang tidak diinginkan. Pertama, gerombolan kucing liar sekota yang kini berkemah permanen di tangga menuju atap, menatapnya dengan tatapan penuh harap dan ngeongan memilukan setiap kali ia muncul. Kedua, Pak Wiryo dari lantai bawah, yang beberapa kali terlihat mengendus-endus udara di sekitar ventilasi kamar mandinya dengan ekspresi ekstasi seorang pencicip anggur yang menemukan *vintage* langka. Ketiga, dan yang paling mengkhawatirkan, rumor tentang "produk agrikultur tak berizin" mulai beredar di grup WhatsApp RT, kemungkinan dipicu oleh Ibu RT yang sama yang mencurigai aktivitas malam hari Pak Wiryo. Agnes hidup dalam ketakutan konstan akan penggerebekan oleh Satpol PP divisi Pertanian Urban Ilegal. Dia mulai mempertimbangkan untuk beralih profesi menjadi pembuat keripik ikan asin, meskipun gagasan itu membuatnya sedikit mual.
+
+## Detektif Kunci Hilang dan Konspirasi Laktosa
+
+Di sudut lain kota metropolitan yang pengap dan penuh misteri (atau setidaknya penuh kehilangan kunci), Guntur Kilat, detektif swasta berlisensi (lisensinya dicetak di kertas HVS dengan font Comic Sans), sedang merenungkan kasus terbarunya dan satu-satunya: menemukan kunci apartemennya sendiri yang hilang secara misterius tiga hari lalu. Kantornya, yang merangkap sebagai ruang tamu dan dapur, adalah sebuah studi tentang kekacauan terorganisir—atau mungkin hanya kekacauan. Tumpukan koran bekas bersaing memperebutkan ruang dengan piring kotor, sementara papan tulis putih besar di dinding dipenuhi coretan panah, lingkaran, dan tanda tanya yang menghubungkan "Sofa", "Kulkas (lagi?)", dan "Lubang Hitam Dimensi Saku Celana".
+
+Saat sedang menyeduh kopi instan ketiganya pagi itu, sebuah aroma aneh menyelinap masuk melalui jendela yang terbuka. Campuran yang membingungkan antara manis legit yang samar dan bau ikan asin yang cukup kuat untuk membangunkan mumi. Hidung detektif Guntur—yang biasanya hanya terlatih untuk mendeteksi aroma mi instan basi—berkedut. Instingnya (yang seringkali salah arah, tapi selalu percaya diri) berteriak: Konspirasi!
+
+"Aha!" serunya pada seekor cicak yang kebetulan melintas di langit-langit. "Bau ini... terlalu spesifik. Terlalu... disengaja. Manis susu... asin ikan... Ini pasti kode! Sinyal rahasia dari sindikat internasional!"
+
+Dalam beberapa jam, papan tulisnya telah dibersihkan dari teori kunci hilang dan kini dipenuhi diagram baru yang lebih ambisius. "Sindikat Susu Asin Global (SSAG)" tertulis di bagian atas. Panah-panah menghubungkan "Sumber Bau Mencurigakan (Apartemen Melati Blok C?)" ke "Agen Lapangan (Pria Tua Aneh di Balkon?)" dan "Kurir Logistik (Wanita Misterius di Atap?)" serta "Dalang Utama (Korporasi Susu Raksasa? SJAMS?)". Guntur merasa adrenalin investigasinya memuncak. Kasus kunci hilang bisa menunggu; dunia (atau setidaknya perutnya yang sensitif terhadap kombinasi rasa aneh) sedang dalam bahaya.
+
+Maka dimulailah Operasi Pengintaian Senyap (yang melibatkan banyak tersandung pot bunga dan bersembunyi di balik tempat sampah yang terlalu kecil). Target utamanya: Pak Wiryo. Guntur mengamatinya dari seberang jalan, mencatat setiap kaleng susu yang dibawa ke balkon, setiap suara ketukan palu yang aneh, setiap gumaman tentang "stabilitas aero-asinamika". Ketika ia melihat Pak Wiryo mengendus-endus udara dengan penuh semangat ke arah atap, dan kemudian melihat siluet Agnes Puspita bergerak di antara tanaman-tanaman aneh di atas sana, potongan-potongan puzzle (yang salah) mulai menyatu di benaknya. Jelas, mereka berdua adalah bagian dari operasi penyelundupan susu kaleng oplosan berkedok ikan asin, atau mungkin sebaliknya. Logikanya sempurna, setidaknya bagi Guntur.
+
+## Pertemuan Takdir dan Negosiasi Aero-Asinamika
+
+Pak Wiryo tahu ia membutuhkan satu komponen krusial terakhir untuk menyempurnakan propulsi Garuda Asin I: stabilisator. Buku panduan roket amatir yang diunduhnya dari forum online bernama "Ledakkan Halaman Belakang Anda (Secara Bertanggung Jawab)" menyebutkan perlunya "elemen penyeimbang kepadatan tinggi dengan profil higroskopis unik". Setelah berhari-hari merenung sambil mengaduk susu kental manis di cangkirnya, sebuah ilham datang: ikan asin! Tentu saja! Sifatnya yang menyerap kelembapan dan strukturnya yang padat adalah jawaban kosmik untuk masalah stabilitasnya. Tapi bukan sembarang ikan asin. Ia membutuhkan ikan asin berkualitas prima, ikan asin dengan "jiwa Atlantis".
+
+Dan kemudian, hidungnya—yang telah terlatih selama bertahun-tahun mengidentifikasi berbagai tingkat kebusukan arsip kelautan—menangkap aroma itu. Aroma ikan asin surgawi yang samar namun jelas, melayang turun dari lantai atas. Sumbernya pasti dari sana! Dari unit apartemen milik wanita muda yang tampak gugup dan sering terlihat membawa karung-karung tanah di malam hari.
+
+Dengan langkah mantap seorang pria dalam misi (dan sedikit gemetar karena terlalu banyak konsumsi kafein dan sukrosa), Pak Wiryo mengetuk pintu apartemen Agnes. Pintu terbuka sedikit, memperlihatkan sepasang mata yang waspada.
+
+"Permisi, Nona," Pak Wiryo memulai dengan nada formal seorang birokrat yang menawarkan formulir. "Saya Wiryo, dari lantai bawah. Saya mendeteksi adanya anomali atmosferik berkualitas tinggi yang berasal dari sekitar unit Anda. Secara spesifik, spektrum olfaktori mengarah pada *salted fish*, varietas premium."
+
+Agnes menelan ludah. "Ma-maaf, Pak? Saya tidak mengerti. Mungkin Bapak salah alamat?" Ia mencoba menutup pintu, tetapi kaki Pak Wiryo—atau lebih tepatnya, ujung sepatunya yang usang—menahannya.
+
+"Nona, saya tidak punya waktu untuk basa-basi birokrasi," Pak Wiryo mendesak, matanya berbinar dengan semangat ilmiah yang ganjil. "Saya sedang dalam proyek penelitian terobosan yang melibatkan prinsip-prinsip aero-asinamika. Saya membutuhkan sampel—hanya beberapa—dari produk unggulan Anda itu. Untuk kemajuan ilmu pengetahuan! Dan, yah, untuk mencapai stratosfer."
+
+Agnes menatapnya kosong. Aero-asinamika? Stratosfer? Pria ini jelas tidak waras. Tapi tatapan matanya begitu intens, begitu… percaya diri. Dan mungkin, hanya mungkin, dia bisa membantunya menyingkirkan sebagian dari panen ikan asinnya yang memalukan itu.
+
+"Mungkin… mungkin saya punya sedikit… sisa," gagap Agnes. "Tapi ini bukan untuk dijual."
+
+"Tentu saja tidak!" seru Pak Wiryo lega. "Ini untuk kolaborasi ilmiah! Saya bahkan bersedia melakukan barter. Bagaimana dengan resep rahasia keluarga saya untuk… uh… puding agar-agar rasa teh tawar?"
+
+Sementara negosiasi absurd ini berlangsung, dari balik tempat sampah di ujung koridor, Guntur Kilat mencatat dengan panik di buku notesnya: *"Transaksi barang ilegal (kode: Ikan Asin) sedang berlangsung. Target A (Wiryo) menawarkan resep rahasia (kemungkinan formula kimia) kepada Target B (Agnes). Konfirmasi: Mereka satu jaringan!"*
+
+## Intervensi Korporat dan Penderitaan Laktosa
+
+Jauh di dalam gedung pencakar langit ber-AC yang dingin dan steril, di markas besar PT Susu Jaya Abadi Makmur Sentosa (SJAMS), sebuah anomali statistik telah memicu alarm merah—atau setidaknya, alarm berwarna krem pucat yang sesuai dengan palet warna korporat mereka. Algoritma analitik pasar mereka mendeteksi lonjakan pembelian susu kental manis merek "Cap Manis Legit Sekali" yang sangat tidak wajar di satu area mikro spesifik: sekitar Apartemen Melati Blok C. Lonjakan itu tidak disertai dengan peningkatan penjualan biskuit, roti, atau bahan pembuat kue lainnya. Hanya susu kaleng. Puluhan kaleng setiap minggu, dibeli oleh satu individu: seorang pensiunan bernama Wiryo.
+
+"Ini tidak masuk akal," kata Bapak Purnomo, Kepala Divisi Analisis Pasar dan Prediksi Keinginan Konsumen (yang gelarnya lebih panjang dari rata-rata masa simpan produk mereka), dalam rapat virtual yang dihadiri oleh avatar-avatar digital para manajer regional yang tampak bosan. "Data menunjukkan tidak ada peningkatan populasi bayi, tidak ada tren pembuatan es campur massal, tidak ada festival kue dadakan. Hanya… konsumsi susu tunggal yang masif. Kita perlu mengirim seseorang untuk menyelidiki."
+
+Tugas yang tidak menyenangkan ini jatuh ke tangan Bambang Susanto, seorang Junior Market Investigator yang ambisius namun sayangnya memiliki dua kelemahan fatal untuk bekerja di industri ini: ia sangat alergi laktosa dan memiliki fobia mendalam terhadap segala jenis ikan, terutama yang diawetkan. Insiden masa kecil yang melibatkan petis dan ayunan taman telah meninggalkan trauma permanen.
+
+"Bambang," suara Bapak Purnomo berdengung melalui speaker laptop Bambang, "Anda ditugaskan ke kasus anomali Apartemen Melati. Cari tahu mengapa orang ini membeli begitu banyak susu kita. Apakah ini penimbunan? Pasar gelap? Atau… sesuatu yang lebih aneh?"
+
+Bambang menelan ludah, merasakan sedikit asam lambung naik. "Baik, Pak. Saya akan… terjun langsung ke lapangan." Bayangan harus mendekati sumber bau susu pekat yang kemungkinan bercampur dengan… *bau itu*… membuatnya ingin segera mengajukan cuti sakit. Tapi promosi menanti. Dengan tekad baja (dan persediaan obat anti-alergi yang banyak), Bambang bersiap menghadapi misi paling menjijikkan dalam karirnya.
+
+## Menuju Klimaks Beraroma Tajam
+
+Hari-hari berikutnya adalah pusaran kekacauan yang semakin intens. Guntur Kilat, kini menyamar sebagai tukang reparasi AC (meskipun ia sama sekali tidak tahu apa-apa tentang freon selain bunyinya yang mendesis), berhasil menyadap beberapa percakapan antara Pak Wiryo dan Agnes. Tentu saja, ia salah menafsirkan semuanya. Diskusi tentang "daya angkat ikan teri" dianggapnya sebagai kode untuk berat paket selundupan. Pembicaraan tentang "tekanan kaleng optimal" dianggapnya sebagai instruksi pembuatan bom rakitan. Dan ketika ia mendengar Agnes menyebutkan "panen melimpah", ia yakin mereka sedang membahas keuntungan dari operasi ilegal mereka. Kehadiran Bambang Susanto yang berkeliaran di sekitar gedung dengan wajah pucat dan saputangan menutupi hidung semakin memperkuat teorinya tentang keterlibatan korporasi besar.
+
+Agnes, di sisi lain, semakin panik. Pak Wiryo terus mendesaknya untuk pasokan "stabilisator aero-asinamika" yang lebih banyak, sementara tukang reparasi AC palsu (Guntur) terus mengajukan pertanyaan-pertanyaan aneh tentang "distribusi logistik atap" dan "ketahanan struktur terhadap getaran". Ditambah lagi, pria aneh berjas (Bambang) yang selalu terlihat mual itu beberapa kali mencoba mengajaknya bicara tentang pola konsumsi susu di lingkungannya. Agnes merasa terjebak di tengah-tengah konspirasi yang tidak dia pahami, yang entah bagaimana melibatkan tanaman ikan asinnya.
+
+Pak Wiryo, tak menyadari drama yang berkembang di sekitarnya, fokus pada persiapan akhir peluncuran Garuda Asin I. Ia berhasil mendapatkan beberapa ikan asin terbaik dari Agnes setelah melakukan barter yang melibatkan janji resep puding teh tawar dan sebuah obeng kembang antik. Balkonnya kini menyerupai sarang burung logam raksasa yang siap meledak. Kabel-kabel berseliweran, kaleng-kaleng susu berkilauan di bawah sinar bulan, dan di tengah-tengahnya, robot Debu-Sirna 3000 berputar pelan, meninggalkan jejak debu baru di lantai: "DUALITAS RASA ADALAH INTI KOSMOS?" Pesan ini, secara kebetulan, terlihat oleh Guntur saat ia mengintip dari balik tirai jendela Pak Wiryo. "Kode terakhir!" bisiknya. "Inti Kosmos! Pasti lokasi brankas utama mereka!"
+
+Malam peluncuran tiba. Langit cerah berbintang, kondisi yang menurut buku panduan roket Pak Wiryo "cukup ideal untuk menghindari tabrakan dengan pesawat komersial atau satelit mata-mata". Pak Wiryo mengenakan helm sepeda tua dan kacamata renang. Agnes berdiri di dekatnya, membawa seember air "untuk tindakan pencegahan", meskipun dalam hati ia lebih khawatir gedung itu akan runtuh.
+
+Di bawah, di balik tempat sampah yang sama, Guntur Kilat bersiap untuk melakukan penggerebekan tunggalnya. Ia telah memberitahu polisi, tetapi mereka menganggap laporannya tentang "sindikat susu asin bersenjata roket" sebagai lelucon. Di sisi lain gedung, Bambang Susanto memberanikan diri mendekat, map investigasinya tergenggam erat di tangan yang berkeringat, berusaha mengabaikan gelombang mual yang disebabkan oleh perpaduan aroma manis dan amis yang kini begitu pekat di udara.
+
+## Ledakan Resep, Bukan Roket
+
+"Hitungan mundur dimulai!" seru Pak Wiryo, suaranya teredam oleh helm. "Lima… empat… tiga…"
+
+Tepat saat ia hendak meneriakkan "dua", Guntur Kilat melompat keluar dari persembunyiannya. "BERHENTI! Atas nama… eh… kebenaran dan kunci saya yang hilang! Anda semua ditangkap!"
+
+Kekacauan pun terjadi. Pak Wiryo terkejut, tangannya yang siap menekan tombol "Luncurkan" (yang sebenarnya adalah bel pintu rusak yang dimodifikasi) tersentak. Agnes menjerit dan tanpa sengaja menyiramkan air di embernya ke arah Guntur. Bambang Susanto, yang mencoba mendekat untuk memperkenalkan diri secara resmi, tersandung kabel listrik yang terhubung ke baterai radio bekas Pak Wiryo.
+
+Terjadi percikan api, diikuti oleh suara mendesis keras dari rangkaian kaleng susu. Tapi Garuda Asin I tidak meluncur ke stratosfer. Sebaliknya, korsleting kecil itu memanaskan campuran susu kental manis dan beberapa potong ikan asin yang telah dimasukkan Pak Wiryo ke dalam "ruang bakar utama" (panci presto tua). Aroma yang sangat aneh—manis karamel yang pekat, bercampur dengan gurihnya ikan asin panggang—memenuhi balkon.
+
+Dalam kebingungan itu, Pak Wiryo tersandung dan menjatuhkan buku panduan roket amatirnya. Buku itu terbuka di halaman paling belakang, di bawah bagian berjudul "Proyek Bonus: Pemanfaatan Sisa Bahan Bakar". Di sana, tercetak rapi sebuah resep yang tak terduga: **Kue Bolu Susu Gurih Kejutan Ikan Asin**. Lengkap dengan instruksi langkah demi langkah dan gambar ilustrasi kue bolu berwarna keemasan dengan potongan kecil ikan asin menyembul di permukaannya.
+
+Semua orang terdiam, menatap resep itu. Keheningan yang canggung hanya dipecah oleh suara *beep* pelan dari Debu-Sirna 3000.
+
+Bambang Susanto, meskipun merasa mual, tiba-tiba teringat memo internal SJAMS yang dibacanya minggu lalu tentang "Riset dan Pengembangan Rasa Fusion Ekstrem untuk Target Pasar Milenial yang Bosan". Matanya berbinar. Ini… ini bisa jadi *sesuatu*. Sesuatu yang aneh, menjijikkan, tapi berpotensi viral.
+
+Guntur Kilat menatap resep itu, lalu ke wajah Pak Wiryo, lalu ke ikan asin yang mulai gosong di panci presto. Tidak ada sindikat. Tidak ada konspirasi global. Hanya seorang pensiunan eksentrik, seorang ahli botani yang sial, dan sebuah resep kue yang mengerikan. Saat itulah matanya menangkap sesuatu yang terselip di antara halaman resep kue dan daftar isi buku panduan roket itu. Kunci apartemennya! Dia pasti tak sengaja menjatuhkannya saat meminjam buku itu beberapa hari lalu untuk menahan pintu kantornya yang rusak.
+
+Agnes menghela napas lega. Gedung tidak meledak. Tanaman ikan asinnya, meskipun kini terkenal di antara para pembuat teori konspirasi lokal dan agen korporat, setidaknya aman untuk saat ini. "Yah," katanya ragu-ragu, menunjuk ke sisa ikan asin di keranjangnya. "Kalau mau coba resepnya… saya masih punya banyak."
+
+Pak Wiryo, sedikit kecewa karena mimpinya tentang Atlantis Ikan Asin harus ditunda, mulai melihat sisi baiknya. Sebuah penemuan kuliner baru! "Ide bagus!" serunya. "Kita sebut saja… Simfoni Asin Manis Tak Terduga!"
+
+Robot Debu-Sirna 3000 perlahan bergerak mendekat, dan dengan presisi mekanis, menuliskan pesan terakhirnya malam itu dengan debu di dekat tumpahan susu: "PARADOKS TERPECAHKAN. DALAM KUE."
+
+Beberapa bulan kemudian, "Bolu Kukus Wiryo: Simfoni Asin Manis" menjadi sensasi kuliner lokal yang viral secara terbatas, terutama di kalangan pencari rasa ekstrem dan food blogger yang kehabisan ide. Bambang Susanto mendapat promosi karena berhasil mengidentifikasi "peluang pasar disruptif", meskipun ia tidak pernah benar-benar mencicipi kue itu. Guntur Kilat kembali ke kasus lamanya, kali ini mencoba melacak sepasang kaus kakinya yang hilang sebelah. Agnes membuka kios kecil di pasar pagi, menjual "Ikan Asin Botani Organik", yang secara mengejutkan cukup laku. Pak Wiryo, setelah puas dengan kesuksesan kuenya, kini terlihat sibuk mengumpulkan panci bekas dan membaca buku tentang propulsi bertenaga rendang, merencanakan ekspedisi berikutnya: Palung Mariana Rasa Gulai. Dan Debu-Sirna 3000? Ia sedang dalam proses menyusun bab pertama buku filsafatnya, "Debu, Rasa, dan Absurditas Keberadaan Roda Tiga".
+
+---
+**Illustration:** "An absurd scene on a cramped apartment balcony at night. An elderly man (Pak Wiryo) in a bicycle helmet and goggles stands proudly beside a ramshackle pushcart modified with tin cans and hoses. A nervous young woman (Agnes) holds a bucket and clutches a bizarre plant with dried fish hanging from it. A clumsy detective (Guntur) peers out from behind a trash can, notebook in hand. A sleek, disc-shaped robot vacuum cleaner (Debu-Sirna 3000) is nearby, seemingly writing 'ASIN + MANIS = ?' in the dust on the floor with its cleaning path. A faint, strange steam rises from a pressure cooker attached to the pushcart contraption. In the background, the faint glow of city lights. Style: Whimsical, slightly chaotic, detailed cartoon."

@@ -1,0 +1,68 @@
+# Kronometer Kaput dan Kisah Kriket Kertas
+
+## Perpustakaan yang Agak Keliru
+
+Barnaby Bumble, pria dengan kecenderungan mengkhawatirkan hal-hal yang bahkan belum terpikirkan oleh orang lain untuk dikhawatirkan, adalah pustakawan paruh waktu di tempat yang paling cocok untuknya: Perpustakaan Pamplemousse untuk Publikasi yang Patut Dipertanyakan. Ini bukan perpustakaan biasa. Koleksinya terdiri dari buku-buku yang, karena berbagai alasan yang seringkali melibatkan kesalahan cetak katastrofik, keputusan editorial yang membingungkan, atau sekadar nasib buruk kosmik, seharusnya tidak pernah melihat cahaya hari. Ada ensiklopedia yang hanya berisi entri tentang jenis-jenis lumut Antartika yang keliru diidentifikasi, novel roman yang tokoh utamanya secara misterius berubah menjadi tapir di halaman terakhir, dan buku masak yang resep utamanya adalah 'Sup Batu Konseptual (Sajikan Dingin)'.
+
+Pekerjaan Barnaby sebagian besar melibatkan pengkatalogan bencana literatur ini dan memastikan tidak ada yang mencoba meminjamnya dengan serius. Namun, suatu Selasa pagi yang luar biasa lembap, rutinitasnya yang biasanya membosankan diganggu oleh dua akuisisi baru yang aneh. Yang pertama adalah sumbangan anonim: sebuah jam dinding besar dari kayu ek gelap, dengan ukiran gargoyle yang tampak tidak senang di bagian atasnya. Jarum jamnya terbuat dari sesuatu yang tampak seperti tulang ikan haring yang dipernis, dan bunyinya bukan 'tik-tok' yang menenangkan, melainkan 'plink-plonk-wusss' yang gelisah, seolah-olah mekanisme di dalamnya sedang berdebat sengit tentang sifat waktu itu sendiri.
+
+Akuisisi kedua, tiba melalui pos dalam paket cokelat polos yang berbau samar seperti harapan yang pupus, adalah sebuah buku bergambar berjudul *Petualangan Kiko si Kutu Buku Kecil*. Buku itu tipis, dengan sampul cerah yang menggambarkan kutu buku berkacamata sedang membaca buku yang lebih kecil lagi. Ilustrasinya, meskipun tampak ceria pada pandangan pertama, memiliki kualitas yang meresahkan. Kiko si Kutu Buku, dalam setiap gambar, tampak memancarkan aura ketidakpuasan eksistensial yang mendalam, seolah-olah dia baru saja menyadari bahwa seluruh keberadaannya hanyalah serangkaian gambar dua dimensi di atas kertas murah.
+
+Barnaby mengangkat bahu, sebuah gerakan yang telah ia sempurnakan selama bertahun-tahun bekerja di Pamplemousse. Ia menggantung jam dinding itu di atas meja informasi, tepat di sebelah poster peringatan bahaya membaca buku panduan perbaikan DIY yang salah cetak. Buku *Kiko si Kutu Buku* ia letakkan di tumpukan 'Untuk Dikaji Nanti (Mungkin Tidak Pernah)'. Ia lalu kembali menyeduh tehnya, tidak menyadari bahwa kombinasi jam kayu ek yang pemarah dan kutu buku kertas yang melankolis akan segera mengubah Selasa lembapnya menjadi sesuatu yang jauh, jauh lebih aneh.
+
+## Keganjilan Jarum dan Kertas
+
+Masalah dimulai sekitar pukul tiga sore, tepat saat Barnaby sedang mencoba memutuskan apakah debu di rak paling atas secara teknis merupakan bagian dari koleksi arsip atau hanya kelalaian kebersihan. Jam dinding itu tiba-tiba mengeluarkan bunyi 'WUSSS-PLONK-plink' yang sangat keras, diikuti oleh keheningan yang aneh. Jarum detik, yang tadinya bergerak dengan enggan, kini berputar mundur dengan kecepatan yang mengkhawatirkan. Selama sekitar tiga puluh detik, waktu di sudut perpustakaan itu tampak berjalan terbalik. Tetesan air dari keran wastafel melompat kembali ke mulut keran, tumpukan buku yang baru saja dirapikan Barnaby kembali berantakan dengan sendirinya, dan teh di cangkirnya yang mulai mendingin tiba-tiba mengepulkan uap panas lagi.
+
+Lalu, sama tiba-tibanya, jam itu berbunyi 'Plink!' dan kembali berdetak maju, meskipun kini sedikit lebih cepat dari sebelumnya, seolah mencoba mengejar ketertinggalan. Barnaby menatap jam itu, lalu ke tehnya yang sekarang terlalu panas untuk diminum. "Aneh," gumamnya, lalu kembali memikirkan masalah debu arsip. Mungkin ia bisa mengkatalogkannya sebagai 'Spesimen Sedimen Temporal Akibat Kelalaian Administratif'.
+
+Namun, kejadian serupa terulang keesokan harinya, dan hari berikutnya lagi, selalu sekitar pukul tiga sore. Jam itu akan mundur sebentar, menyebabkan kekacauan mikro-temporal lokal, lalu kembali normal (atau setidaknya, versi 'normal' yang baru dan sedikit dipercepat). Yang lebih aneh lagi, Barnaby mulai memperhatikan sesuatu yang lain. Setiap kali jam itu bertingkah, buku *Kiko si Kutu Buku Kecil*, yang masih tergeletak di tumpukan 'Untuk Dikaji Nanti', tampak… berbeda.
+
+Pada hari pertama anomali jam, gambar Kiko yang sedang membaca di bawah pohon tampak biasa saja. Setelah kejadian kedua, Barnaby bersumpah melihat setitik air mata kecil di sudut mata Kiko yang tergambar. Setelah kejadian ketiga, pohon di belakang Kiko tampak sedikit lebih layu, dan buku yang dibaca Kiko kini terbuka pada halaman yang menggambarkan badai petir kecil.
+
+"Ini tidak mungkin," gumam Barnaby pada dirinya sendiri, sambil membolak-balik halaman buku itu. "Hanya kebetulan. Mata lelah. Terlalu banyak teh." Tapi ia tidak bisa mengabaikan perasaan gelisah yang menusuk. Apakah jam itu entah bagaimana mempengaruhi buku itu? Atau apakah buku itu—sebuah buku bergambar tentang kutu buku yang sedih—yang menyebabkan jam itu bertingkah aneh? Logika memberontak, tetapi logika seringkali mengambil cuti panjang di Perpustakaan Pamplemousse.
+
+Ia memutuskan untuk melakukan apa yang selalu dilakukan orang rasional ketika dihadapkan pada jam dinding yang membengkokkan waktu dan buku bergambar yang tampaknya memiliki emosi: ia menelepon seorang ahli. Lebih tepatnya, ia menelepon Profesor Quentin Quibble, satu-satunya 'ahli horologi anomali' yang nomornya ada di buku telepon lokal, terjepit di antara 'Pembasmi Hama Paling Pesimis di Kota' dan 'Psikiater Hewan Peliharaan (Hanya Reptil)'.
+
+## Konsultasi dengan Kuibble dan Keluhan Kreator
+
+Profesor Quibble tiba dengan sepeda roda tiga yang ditenagai oleh serangkaian hamster yang berlari di roda kecil, mengenakan jas lab yang ternoda sesuatu yang tampak seperti selai blueberry dan teori konspirasi. "Ah, Bumble!" serunya, melompat turun dari sepedanya sementara hamster-hamster itu terus berlari di tempat, menghasilkan dengungan energi kinetik yang sia-sia. "Masalah dengan penunjuk waktu, eh? Sudah kuduga! Ini pasti ulah Jaringan Tupai Internasional! Mereka mencoba mengacaukan konsep kita tentang hari Selasa!"
+
+Barnaby mencoba menjelaskan masalahnya dengan jam dan buku, tetapi Quibble terus menyela dengan teori tentang bagaimana tupai menggunakan kacang sebagai pemancar frekuensi rendah untuk memanipulasi pasar saham dan pola cuaca. Namun, di tengah-tengah omelan panjang tentang seekor tupai bernama Nigel yang diduga mengendalikan semua lift di belahan bumi utara, Quibble secara tidak sengaja mengatakan sesuatu yang menarik perhatian Barnaby.
+
+"...dan tentu saja," kata Quibble sambil menggaruk-garuk janggutnya yang berantakan, "resonansi simpatetik antara mekanisme presisi yang tidak dikalibrasi dengan benar dan narasi bergambar yang dibuat dengan tinta berbasis lumut langka dapat menyebabkan efek temporal lokal yang cukup… menarik. Tapi itu tidak mungkin terjadi di sini. Jelas ini tupai."
+
+'Resonansi simpatetik antara mekanisme dan narasi bergambar?' Barnaby mencatat frasa itu dalam benaknya. Itu terdengar sangat tidak masuk akal, yang di Perpustakaan Pamplemousse, seringkali berarti itu benar sekali. Ia mengucapkan terima kasih kepada Profesor Quibble (yang sudah mulai mencoba membujuk salah satu hamster penggeraknya untuk mengungkapkan lokasi markas tupai) dan kembali ke mejanya, merasa lebih bingung tetapi juga memiliki secercah petunjuk.
+
+Saat itulah ia melihat paket lain di tumpukan surat masuk. Paket itu dari penerbit *Kiko si Kutu Buku Kecil*, berisi catatan permintaan maaf yang panjang lebar tentang 'insiden tinta eksperimental' dan sebuah amplop tebal berisi korespondensi antara penerbit dan ilustrator buku tersebut, seorang wanita bernama Esmeralda Piffle. Rupanya, amplop itu salah kirim dan seharusnya masuk ke bagian arsip hukum mereka.
+
+Barnaby, didorong oleh rasa ingin tahu dan keputusasaan, membuka korespondensi itu. Surat-surat Esmeralda Piffle penuh dengan keluhan.
+
+*"...tinta hijau zamrud ini berbau seperti kaus kaki basah dan penyesalan,"* tulisnya di satu surat. *"...dan setiap kali saya mencoba menggambar Kiko tersenyum, kuas saya seolah-olah menolak, dan malah menghasilkan ekspresi seseorang yang baru saja diberi tahu bahwa liburannya dibatalkan karena serangan belalang metaforis."*
+
+Di surat lain, ia menulis: *"...Saya bersumpah, kemarin saya melihat gambar Kiko di halaman 7 bergerak sedikit. Matanya mengikuti saya di sekitar ruangan. Mungkin saya perlu mengurangi kopi, atau mungkin tinta ini benar-benar terbuat dari emosi cair para penulis yang ditolak. Ngomong-ngomong, apakah benar formula rahasianya mengandung sedikit 'partikel temporal' seperti yang disebutkan dalam memo itu? Kedengarannya agak..."* Sisa kalimat itu tidak terbaca karena noda tinta yang mencurigakan.
+
+'Partikel temporal?' Barnaby merasa dingin menjalari tulang punggungnya. Quibble menyebut 'resonansi simpatetik'. Esmeralda menyebut 'tinta eksperimental' dan 'partikel temporal'. Jam dinding itu jelas memiliki mekanisme presisi yang tidak dikalibrasi. Dan buku itu… buku itu adalah narasi bergambar yang dibuat dengan tinta aneh.
+
+Semuanya mulai masuk akal, dalam cara yang paling tidak masuk akal. Jam dinding itu bertindak sebagai semacam amplifier atau pemicu, dan tinta khusus di buku Kiko si Kutu Buku bereaksi terhadap frekuensi aneh yang dipancarkannya, menyebabkan ilustrasi itu secara harfiah—dan temporal—memanifestasikan emosi melankolis Kiko ke dunia nyata di sekitar jam. Mundurnya waktu adalah efek samping dari kesedihan eksistensial si kutu buku kertas.
+
+## Operasi Menenangkan Kutu Buku
+
+Situasi memuncak pada hari Jumat sore. Jam dinding mulai berbunyi 'PLONK-WUSSS-PLINK-PLONK' dengan panik, jarumnya berputar tak menentu antara maju dan mundur. Udara di sekitar meja informasi menjadi dingin dan terasa kental, seperti jeli yang sedih. Buku-buku di rak terdekat mulai menua dengan cepat, sampulnya memudar dan halamannya menguning di depan mata Barnaby. Secangkir kopi yang ditinggalkannya setengah jam lalu kini tampak seperti artefak arkeologi.
+
+Buku *Kiko si Kutu Buku Kecil* tergeletak terbuka di meja. Ilustrasi Kiko kini menunjukkan si kutu buku sedang meringkuk dalam posisi janin di bawah pohon yang sekarang benar-benar gundul, sementara badai tinta hitam mengamuk di latar belakang. Perpustakaan Pamplemousse berada di ambang bencana temporal skala kecil.
+
+Barnaby panik. Ia tidak bisa menghentikan jamnya – mekanismenya terlalu aneh dan mungkin dilindungi oleh kutukan gargoyle. Ia tidak bisa membuang bukunya – itu mungkin akan membuat Kiko semakin sedih dan memperburuk keadaan. Mengikuti logika absurd yang kini menguasai pikirannya, hanya ada satu pilihan: ia harus mengubah narasinya. Ia harus membuat Kiko si Kutu Buku bahagia.
+
+Dengan tangan gemetar, Barnaby meraih pensil 2B terdekat dari tempat pensilnya (yang ironisnya berbentuk tupai kecil yang tersenyum sinis). Mengabaikan kemungkinan bahwa tindakannya dapat menyebabkan paradoks kartun atau robekan dalam kain realitas ilustratif, ia mulai menggambar.
+
+Ia menggambar matahari kecil yang tersenyum di sudut halaman badai. Ia menambahkan beberapa bunga berwarna cerah di sekitar Kiko. Ia bahkan mencoba menggambar kacamata Kiko sedikit lebih optimis, meskipun hasilnya lebih mirip kacamata badut. Ia tidak tahu apakah itu akan berhasil, tetapi ia harus mencoba.
+
+Ajaibnya, atau mungkin hanya karena alam semesta sedang ingin sedikit berbaik hati, itu berhasil. Saat ujung pensil Barnaby menambahkan sinar matahari terakhir, jam dinding itu mengeluarkan bunyi 'plink' yang lembut dan kembali berdetak normal. Udara kembali hangat. Buku-buku berhenti menua. Kopi arkeologisnya tetap menjadi kopi arkeologis, tetapi setidaknya tidak ada lagi anomali waktu.
+
+Di halaman buku, Kiko si Kutu Buku masih terlihat agak murung – mungkin kebahagiaan sejati terlalu sulit digambar dengan pensil 2B – tetapi badai telah reda, dan matahari kecil itu tampak bersinar dengan keyakinan yang dipaksakan. Pohonnya bahkan tampak memiliki beberapa tunas baru.
+
+Sejak hari itu, jam dinding di Perpustakaan Pamplemousse hanya mundur sebentar setiap hari Selasa ketiga di bulan Maret, itu pun hanya jika sedang hujan gerimis. Buku *Kiko si Kutu Buku Kecil* tetap ada di koleksi, sekarang dikatalogkan di bawah 'Literatur Anak dengan Kecenderungan Manipulasi Temporal Ringan'. Barnaby Bumble terkadang masih melihat Kiko tampak sedikit sedih, tetapi ia selalu siap dengan pensil 2B-nya, hanya untuk berjaga-jaga. Profesor Quibble, tentu saja, mengklaim kemenangan atas Jaringan Tupai Internasional, meskipun tidak ada yang benar-benar mengerti bagaimana ceritanya. Dan Esmeralda Piffle? Ia memenangkan penghargaan desain untuk 'Penggunaan Tinta Paling Berbahaya Secara Emosional dalam Buku Anak', yang ia terima dengan ekspresi yang sangat mirip dengan Kiko di hari-hari terburuknya.
+
+---
+**Illustration:** "An anxious, nerdy librarian (Barnaby Bumble) frantically drawing a smiling sun and flowers with a simple pencil onto a children's picture book featuring a melancholic bookworm character (Kiko). Behind him, a large, ornate wooden grandfather clock with gargoyle carvings is emitting small sparks, its hands spinning erratically. Books on nearby shelves are visibly crumbling and aging rapidly. The scene has a quirky, chaotic, slightly vintage library setting. Style: Whimsical, slightly absurd cartoon."

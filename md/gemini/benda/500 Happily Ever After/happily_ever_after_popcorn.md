@@ -1,0 +1,38 @@
+# Manual Pemeliharaan Bahagia Berondong
+
+## Perihal Prosedur Standar Kebahagiaan dan Implikasinya pada Suplai Jagung
+
+Di sudut alam semesta yang cenderung diabaikan oleh para pembuat peta kosmik karena dianggap "terlalu biasa-biasa saja untuk dicantumkan", terdapat sebuah bangunan berwarna krem pucat yang menampung Departemen Inter-Naratif untuk Pengarsipan Akhir Cerita Bahagia (DINPACAB). Tugas mereka, secara teori, sederhana: memastikan bahwa setiap entitas yang berhak mendapatkan status "Bahagia Selamanya" benar-benar menerimanya, mempertahankannya, dan, yang paling penting, mengisi formulir yang relevan dalam rangkap tiga.
+
+Bartholomew Bumble, seorang pegawai tingkat menengah dengan kecenderungan kronis untuk merapikan klip kertas berdasarkan warna, adalah salah satu roda penggerak kecil di mesin birokrasi kebahagiaan ini. Pekerjaannya secara spesifik berada di Sub-Divisi Logistik Kudapan Euforia, yang, dalam istilah awam, berarti dia bertanggung jawab atas distribusi jagung berondong (popcorn). Ya, popcorn. Ternyata, menurut Regulasi Universal Pasal 42 Ayat 7b (sub-bagian jagung), pencapaian "Bahagia Selamanya" secara otomatis mengaktifkan langganan seumur hidup (atau selama durasi kebahagiaan, mana yang lebih dulu berakhir) untuk pasokan popcorn berkualitas premium. Jangan tanya kenapa. Beberapa hal di alam semesta memang begitu adanya, seperti gravitasi atau kecenderungan kaus kaki untuk menghilang secara misterius di mesin cuci.
+
+Pagi itu, seperti pagi-pagi lainnya yang tak terhitung jumlahnya, dimulai dengan secangkir teh suam-suam kuku dan setumpuk laporan insiden. Salah satunya menarik perhatian Bartholomew, bukan karena urgensinya, tetapi karena ketidaklaziman keluhannya. Klien #8,675,309, seorang Putri Esmeralda dari Kerajaan Jauh Sekali Tapi Masih Terjangkau Dengan Kereta Api Ekspres Malam, melaporkan bahwa pasokan popcorn mingguannya terasa... sedikit kurang *bahagia*. "Rasa Mentega Matahari Terbenamnya," tulis sang putri dengan tulisan tangan yang anggun namun tegas, "lebih terasa seperti Mentega Senja Mendung Dengan Kemungkinan Gerimis."
+
+## Komplikasi Kernel dan Krisis Eksistensial Skala Kecil
+
+Bartholomew mendesah. Masalah kualitas popcorn adalah duri dalam daging departemennya. Itu bukan sekadar camilan; itu adalah bagian integral dari *paket* Bahagia Selamanya. Ada teori yang beredar di lorong-lorong DINPACAB, biasanya dibisikkan di dekat mesin pendingin air yang sering rusak, bahwa kernel popcorn tersebut mengandung semacam partikel sub-atomik penstabil realitas yang secara halus mempertahankan kondisi euforia klien. Kehilangan kualitas dapat, secara hipotetis, menyebabkan degradasi kebahagiaan. Tentu saja, ini tidak pernah terbukti secara ilmiah, sebagian besar karena Divisi Riset terlalu sibuk memperdebatkan apakah warna biru langit benar-benar warna yang paling menenangkan secara universal.
+
+Masalahnya diperparah oleh Grizelda, kepala departemen yang berkomunikasi secara eksklusif melalui memo internal yang ditulis dengan tinta ungu beraroma lavender dan sering kali berisi ancaman terselubung tentang audit mendadak. Sebuah memo baru saja mendarat di meja Bartholomew dengan bunyi *plop* yang tidak menyenangkan. Isinya: "Perihal: Klien #8,675,309. Fluktuasi Kualitas Popcorn. Potensi Pelanggaran Klausul Kebahagiaan Berkelanjutan. Segera Tindak Lanjuti. *Performa Anda Sedang Dievaluasi.* Salam Lavender."
+
+Bartholomew merasa sedikit pusing. Ia memeriksa catatan pengiriman. Pemasok utama mereka, Korporasi Kernel Kosmik, baru-baru ini mengalami "sedikit gangguan rantai pasokan" karena armada pengiriman mereka secara tidak sengaja terbang melalui nebula yang mengubah semua rasa mentega menjadi rasa brokoli rebus. Ini menjelaskan keluhan Putri Esmeralda.
+
+Saat itulah telepon antar-departemennya berdering. Itu Filius Phileas dari Divisi Penanganan Ancaman Naratif Minor. "Bartholomew? Ada laporan tentang... yah, seekor naga terlihat mengendus-endus di sekitar menara Putri Esmeralda. Apakah itu bagian dari paket 'Bahagia Selamanya'-nya? Semacam hewan peliharaan eksotis?"
+
+"Naga?" Bartholomew menggosok pelipisnya. "Tidak, tidak. Naga biasanya masuk kategori 'Rintangan Akhir Yang Harus Diatasi' atau 'Sumber Daya Alam Yang Belum Dimanfaatkan Untuk Industri Kulit'. Itu jelas bukan urusan popcorn." Ia menutup telepon. Naga. Seolah-olah masalah popcorn rasa brokoli belum cukup.
+
+## Solusi Bermentega dan Akhir yang Cukup Memuaskan
+
+Situasi memuncak ketika sistem peringatan dini DINPACAB – sebuah bel sepeda tua yang dipasang di dinding – berbunyi nyaring. Sebuah cetakan dari Divisi Pemantauan Realita menunjukkan bahwa tingkat "kebahagiaan terukur" Putri Esmeralda telah turun 0,03%, sebuah angka yang tampaknya kecil tetapi secara statistik signifikan dalam skala kosmik kebahagiaan abadi. Jika terus menurun, kerajaannya bisa berubah kembali menjadi rawa berlumpur, atau lebih buruk lagi, ia mungkin mulai mempertanyakan pilihan hidupnya.
+
+Panik mulai menjalari Bartholomew, sebuah sensasi yang biasanya ia kaitkan dengan kehabisan staples. Ia harus mendapatkan popcorn Mentega Matahari Terbenam yang asli, dan cepat. Korporasi Kernel Kosmik tidak membantu. Satu-satunya alternatif adalah Pemasok Jagung Alternatif Pete, sebuah operasi satu orang yang dijalankan oleh makhluk interdimensional bernama Pete yang reputasinya sedikit meragukan dan metode pengirimannya melibatkan ketapel raksasa dan banyak harapan.
+
+Namun, dalam Buku Peraturan DINPACAB yang tebalnya mengalahkan kamus ensiklopedia, ada satu klausul obskur yang hampir tidak pernah digunakan: Pasal 1138-Omega, tentang "Substitusi Kudapan Darurat Dalam Kondisi Ancaman Degradasi Kebahagiaan Akut". Klausul ini mengizinkan penggunaan pemasok non-standar jika, dan hanya jika, formulir permintaan Z-9 rangkap lima ditandatangani oleh kepala departemen (atau perwakilan yang ditunjuk jika kepala departemen sedang bermeditasi lavender) dan disaksikan oleh setidaknya satu entitas non-karbon.
+
+Dengan putus asa, Bartholomew mengetik formulir Z-9, berlari mencari Grizelda (yang untungnya sedang tidak bermeditasi tetapi hanya menatap dinding dengan intens), dan berhasil mendapatkan tanda tangan seekor jamur berpendar yang kebetulan sedang mengantarkan surat internal sebagai saksi non-karbon. Ia mengirimkan formulir itu ke Pete melalui faks pneumatik antar-dimensi.
+
+Beberapa jam kemudian, yang terasa seperti keabadian birokratis, sebuah paket besar mendarat dengan bunyi *gedebuk* di halaman kastil Putri Esmeralda, sedikit penyok di sudut tapi untungnya masih utuh. Isinya: popcorn Mentega Matahari Terbenam yang sempurna, hangat, dan beraroma kebahagiaan murni. Tingkat kebahagiaan sang putri segera kembali normal. Memo dari Grizelda kali ini hanya berisi satu kata: "Memuaskan." ditulis dengan tinta emas.
+
+Bartholomew bersandar di kursinya, lega. Naga itu? Ternyata ia hanya tersesat mencari kedai es krim terdekat. Hari itu, seperti hari-hari lainnya, berakhir. Mungkin tidak persis "Bahagia Selamanya" bagi Bartholomew, tetapi setidaknya cukup sampai besok pagi ketika tumpukan laporan baru menanti. Dan mungkin, hanya mungkin, popcornnya kali ini tidak akan terasa seperti brokoli.
+
+---
+**Illustration:** "A slightly frazzled office worker wearing a tie, Bartholomew Bumble, frantically filling out quintuplicate forms labelled 'Z-9 Emergency Popcorn Request' on a cluttered desk under the passive-aggressive gaze of a portrait of his boss, Grizelda, smelling a lavender flower. Next to him, a small, glowing mushroom patiently waits with a pen, ready to sign as a non-carbon witness. Outside the office window, a confused-looking dragon can be seen peering at a map."

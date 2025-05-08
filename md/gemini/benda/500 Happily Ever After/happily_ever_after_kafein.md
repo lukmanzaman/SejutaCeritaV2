@@ -1,0 +1,36 @@
+# Dentuman Espresso Menuju Surga Fana
+
+## Prolog: Di Mana Kebahagiaan Bersembunyi (Petunjuk: Bukan di Teh Herbal)
+
+Budi Santoso adalah seorang pria yang percaya pada konsep "happily ever after" dengan tingkat keyakinan yang biasanya hanya ditemukan pada orang-orang yang baru saja memenangkan lotre atau berhasil merakit perabot IKEA tanpa sisa satu baut pun. Baginya, kebahagiaan abadi bukanlah sekadar slogan kartu ucapan murahan; itu adalah tujuan akhir yang sangat nyata, mungkin terparkir manis di suatu tempat antara menemukan jodoh yang sempurna dan mendapatkan diskon permanen di kedai kopi favoritnya. Masalahnya, definisi "sempurna" bagi Budi sangat dipengaruhi oleh faktor tunggal yang paling dominan dalam hidupnya: kafein.
+
+Hidup Budi tidak dimulai dengan kokok ayam jantan atau alarm ponsel yang mengganggu. Tidak, hidupnya dimulai dengan simfoni mendesis dan menggelegak dari mesin espresso tua warisan kakeknya, sebuah mesin yang tampak lebih cocok menjadi properti film steampunk daripada alat dapur fungsional. Aroma biji kopi yang baru digiling adalah oksigennya, detak jantungnya berirama selaras dengan tetesan kopi hitam pekat yang mengisi cangkir keramik kesayangannya – sebuah cangkir dengan tulisan "Jangan Bicara Padaku Sebelum Kopi Ini Habis" yang ia anggap sebagai filosofi hidup paling mendalam. Tanpa dosis paginya, Budi hanyalah sekumpulan atom yang kebetulan berbentuk manusia, bergerak dengan kelambatan glasial dan memancarkan aura keputusasaan yang bisa membuat bunga layu.
+
+## Eskalasi Berkafein: Cinta, Karir, dan Getaran Aneh
+
+Pencarian "happily ever after" Budi berjalan seiring, atau lebih tepatnya, diseret paksa oleh kebutuhannya akan stimulan coklat pahit itu. Dia yakin bahwa kebahagiaan sejati pasti melibatkan seseorang yang mengerti urgensi secangkir kopi pukul tujuh pagi. Kencan-kencannya seringkali berakhir prematur karena kriteria utamanya bukanlah kecocokan kepribadian atau minat bersama, melainkan kecepatan calon pasangan dalam menemukan kedai kopi terdekat atau, lebih ideal lagi, kemampuan mereka membuat Americano yang layak.
+
+"Jadi," Budi pernah bertanya pada seorang wanita malang di kencan pertama mereka, matanya sedikit berputar liar karena baru menenggak espresso ganda lima menit sebelumnya, "pada skala satu sampai sepuluh, seberapa penting bagimu bahwa pasanganmu tidak berubah menjadi monster pemarah tanpa kafein sebelum jam sembilan pagi?" Wanita itu, yang lebih menyukai teh chamomile, hanya bisa mengedipkan mata beberapa kali sebelum diam-diam mencari alasan untuk pergi ke toilet dan tidak pernah kembali.
+
+Upayanya dalam berkarir juga tak kalah absurd. Dia pernah mencoba menjadi barista, berpikir itu adalah langkah logis menuju nirwana kafein. Namun, karirnya berakhir singkat setelah manajer menemukan bahwa Budi lebih sering "menguji kualitas produk" daripada melayani pelanggan, mengakibatkan kerugian finansial yang signifikan dan Budi sendiri mengalami tremor tangan permanen yang membuatnya kesulitan memegang cangkir tanpa menumpahkannya. Pekerjaan lain sebagai penulis lepas gagal total karena setiap kali dia mencoba menulis kalimat puitis tentang cinta atau kehidupan, entah bagaimana selalu berakhir menjadi ode untuk biji kopi Arabika.
+
+Efek samping dari konsumsi kafeinnya yang berlebihan mulai diterjemahkan Budi sebagai pertanda kosmik menuju kebahagiaan. Jantung yang berdebar kencang setelah cangkir kelima? "Ah, ini pasti resonansi jiwaku dengan alam semesta!" Pikiran yang melompat dari satu ide gila ke ide gila lainnya? "Ini adalah kilasan jenius kreatif yang akan membawaku pada kesuksesan!" Insomnia kronis? "Tentu saja! Siapa yang butuh tidur jika kau bisa terjaga selamanya dalam kebahagiaan?" Dia bahkan mulai curiga bahwa sensasi ingin buang air kecil setiap lima belas menit adalah cara tubuhnya membuang energi negatif untuk memberi ruang bagi sukacita abadi.
+
+## Krisis Kopi: Ketika Dunia Kehilangan Warnanya (dan Aromanya)
+
+Suatu pagi yang menentukan, bencana melanda. Mesin espresso kesayangannya, setelah bertahun-tahun melayani tuannya dengan setia (meskipun sering menggerutu), akhirnya menyerah. Dengan suara desisan terakhir yang menyedihkan, mesin itu mati total, meninggalkan Budi dalam keheningan yang mengerikan dan tanpa sumber kafein paginya.
+
+Dunia Budi runtuh. Warna-warna tampak memudar menjadi abu-abu yang monoton. Suara burung di luar jendela terdengar seperti decitan logam berkarat. Bahkan pikirannya sendiri terasa lamban dan tumpul, seperti mencoba berlari di dalam jeli. Dia mencoba membuat kopi instan, tetapi rasanya seperti air bekas cucian kaus kaki. Dia berlari ke kedai kopi terdekat, tetapi antreannya begitu panjang hingga dia yakin matahari akan terbenam sebelum dia mendapatkan pesanannya.
+
+Hari itu adalah siksaan. Tanpa kafein, konsep "happily ever after" terasa seperti lelucon kejam. Kebahagiaan? Dia bahkan tidak bisa mengumpulkan energi untuk merasa sedih. Dia hanya... ada. Mengambang dalam kekosongan tanpa kafein yang hampa. Untuk pertama kalinya, dia mempertanyakan seluruh pencariannya. Mungkinkah kebahagiaan yang selama ini dia kejar hanyalah ilusi yang ditenagai oleh stimulan? Mungkinkah "happily ever after" hanyalah efek samping kimiawi dari terlalu banyak kopi?
+
+## Pencerahan Espresso: Kebahagiaan dalam Gelas Keramik
+
+Setelah hari terkelam dalam hidupnya (atau setidaknya, hari paling tidak berkafein), Budi melakukan sesuatu yang radikal. Dia membeli mesin espresso baru – yang lebih canggih, lebih tenang, dan jauh lebih efisien. Saat dia menyesap tegukan pertama dari cangkir paginya yang baru, dunia kembali berwarna. Burung-burung kembali bernyanyi (meskipun mungkin sedikit terlalu keras), dan pikirannya kembali berpacu dengan kecepatan cahaya (atau setidaknya kecepatan tupai yang sangat bersemangat).
+
+Dan di sanalah, di tengah kepulan uap dan aroma kopi yang kuat, Budi mendapatkan pencerahannya. Mungkin "happily ever after" bukanlah tujuan akhir yang statis. Mungkin itu bukanlah tentang menemukan satu orang atau satu pekerjaan yang sempurna. Mungkin, hanya mungkin, "happily ever after" adalah tentang menemukan ritual-ritual kecil yang membuat setiap pagi terasa sedikit lebih tertahankan, sedikit lebih berwarna, sedikit lebih… berkafein.
+
+Dia mungkin tidak akan pernah menemukan cinta sejati ala dongeng atau pekerjaan impian yang membuatnya kaya raya. Tangannya mungkin akan terus gemetar, dan dia mungkin akan terus berbicara terlalu cepat setelah cangkir ketiganya. Tapi saat dia duduk di sana, menikmati kopinya, dengan mesin baru yang mendengkur puas di sampingnya, Budi merasa… cukup bahagia. Tidak abadi, mungkin. Tapi cukup untuk saat ini. Dan terkadang, "cukup untuk saat ini" adalah permulaan terbaik untuk sesuatu yang, jika kau beruntung dan punya cukup kopi, bisa bertahan cukup lama. Setidaknya sampai cangkir berikutnya.
+
+---
+**Illustration:** "A man with wildly ecstatic eyes and slightly vibrating hands, blissfully hugging a brand new, shiny espresso machine that has steam gently rising from it. Around him, the world is depicted in vibrant, almost psychedelic colors, contrasting with a single, sad-looking cup of instant coffee sitting forlornly in a greyed-out corner. The man wears a t-shirt that says 'Caffeine is my soulmate'."

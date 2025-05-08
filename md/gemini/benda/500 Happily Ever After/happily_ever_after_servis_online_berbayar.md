@@ -1,0 +1,54 @@
+# Langganan Senyum Selamanya
+
+## Perkenalan dengan Keputusasaan dan Prospek Cerah Berbayar
+
+Barnaby Butterworth menatap layar komputernya dengan ekspresi yang biasanya hanya terlihat pada seekor trenggiling yang baru saja diberitahu bahwa asuransi liabilitas semutnya telah kedaluwarsa. Hubungan terakhirnya baru saja berakhir dengan cara yang spektakuler dan, sejujurnya, agak memalukan. Penelope meninggalkannya bukan karena ketidakcocokan jiwa atau perbedaan pandangan hidup, melainkan karena alergi mendadak terhadap koleksi tutup botol limun antik milik Barnaby yang, menurut Penelope, "memancarkan aura kesedihan masa lalu yang pekat dan berdebu."
+
+Dalam jurang keputusasaan yang hanya bisa ditandingi oleh kedalaman palung samudra atau antrean di kantor pos pada hari Senin pagi, Barnaby melakukan apa yang biasa dilakukan orang modern saat dilanda kesuraman: menjelajahi internet tanpa tujuan, berharap menemukan jawaban, atau setidaknya diskon pizza. Dan saat itulah ia menemukannya. Sebuah iklan *pop-up* yang berkilauan dengan janji manis dan *font* yang menenangkan: **EternaSuka.com - Langganan Kebahagiaan Abadi Anda Dimulai Hari Ini!**
+
+Barnaby, yang tingkat skeptisismenya saat itu setara dengan kemampuan seekor lemming untuk menolak terjun dari tebing, mengklik iklan itu lebih cepat daripada politisi mengingkari janji kampanye. Situs EternaSuka.com tampak profesional secara mengkhawatirkan. Desainnya minimalis, palet warnanya menenangkan (campuran biru langit cerah dan putih awan kapas), dan testimoninya… oh, testimoninya! Ada Brenda dari Bekasi yang mengaku menemukan jodohnya DAN tempat parkir strategis di mal setiap akhir pekan sejak berlangganan. Ada Joko dari Jayapura yang bisnis keripik singkongnya tiba-tiba meledak setelah upgrade ke paket ‘Platinum Plus Smile’.
+
+"Kebahagiaan abadi," gumam Barnaby. "Kedengarannya lebih baik daripada… yah, daripada ini." 'Ini' merujuk pada apartemennya yang berantakan, koleksi tutup botol yang kini terasa mengejek, dan sisa mi instan semalam yang menatapnya dengan pandangan menghakimi.
+
+## Proses Pendaftaran yang Agak Lain
+
+Proses pendaftaran EternaSuka.com bukanlah sekadar mengisi nama dan alamat email. Oh, tidak. Itu adalah sebuah odisei psikologis yang dikemas dalam formulir daring. Pertanyaan-pertanyaannya berkisar dari yang standar ("Tanggal lahir?") hingga yang membingungkan ("Jika kebahagiaan adalah warna, apakah ia memiliki rasa, dan jika ya, apakah cocok dipadukan dengan saus kacang?") dan yang benar-benar ganjil ("Pada skala 1 sampai 10, seberapa sering Anda merasa iri pada kemampuan burung camar mencuri kentang goreng?").
+
+Barnaby menjawab semuanya dengan sungguh-sungguh, mencurahkan isi hati dan pikirannya yang paling dalam (dan beberapa pendapat ngawur tentang burung camar). Setelah menyelesaikan kuesioner 78 halaman itu (yang entah bagaimana terasa lebih melelahkan daripada lari maraton mundur), ia diminta memilih paket langganan. Ada paket ‘Senyum Dasar’ (diskon 10% untuk cuaca cerah tak terduga), paket ‘Tawa Menengah’ (termasuk penemuan uang receh mingguan dan lalu lintas lancar sesekali), dan paket ‘Euforia Premium’ (menjanjikan "sinkronisitas kosmik tingkat lanjut" dan kemungkinan besar bertemu belahan jiwa, syarat dan ketentuan berlaku).
+
+Tentu saja, Barnaby memilih ‘Euforia Premium’. Harganya memang sedikit lebih mahal daripada sewa apartemennya, tapi hei, siapa yang butuh atap di atas kepala jika hatimu dipenuhi sinar matahari abadi, bukan? Setelah memasukkan detail kartu kreditnya dengan tangan sedikit gemetar, sebuah pesan muncul di layar: "Selamat! Matriks Kebahagiaan Anda sedang dikalibrasi. Mohon tunggu notifikasi kebahagiaan pertama Anda dalam 24-48 jam kerja universal."
+
+## Tetesan Kebahagiaan dan Pertemuan yang Terlalu Sempurna
+
+Awalnya, keajaiban EternaSuka.com terasa halus. Barnaby menemukan koin Rp1.000 di saku jaket lamanya. Bus yang biasa terlambat datang tepat waktu. Bahkan kucing tetangga yang biasanya galak mendadak menggesekkan badannya ke kakinya (meskipun mungkin itu hanya karena Barnaby tak sengaja menginjak sekaleng sarden yang jatuh). Barnaby mulai merasa *lebih baik*. Senyumnya lebih sering muncul, langkahnya lebih ringan. Aplikasi EternaSuka di ponselnya mengirim notifikasi-notifikasi ceria: "Peringatan Kebahagiaan Tingkat Mikro: Pelangi terlihat di ufuk barat!" atau "Optimasi Hari: Antrean kasir di supermarket Anda diprediksi 37% lebih pendek hari ini."
+
+Lalu, datanglah email yang ditunggu-tunggu: "Pencocokan Jiwa Potensial Terdeteksi! Kami telah menemukan individu dengan kompatibilitas kebahagiaan 98,7% dengan profil Anda: Leticia Languish. Silakan konfirmasi untuk memulai interaksi terjadwal."
+
+Leticia Languish. Namanya saja sudah terdengar seperti melodi lembut yang dimainkan pada harpa di padang bunga. Pertemuan pertama mereka, yang diatur oleh algoritma EternaSuka.com di sebuah kafe dengan tingkat pencahayaan optimal dan musik latar yang menenangkan, berjalan mulus tanpa cela. Leticia menyukai tutup botol limun antik. Leticia tertawa pada semua lelucon Barnaby (bahkan yang tidak lucu sekalipun). Leticia memiliki pendapat yang sama persis dengannya tentang burung camar pencuri kentang goreng. Dia sempurna. *Terlalu* sempurna.
+
+Kencan-kencan berikutnya berjalan dengan pola yang sama. Tidak pernah ada keheningan canggung. Tidak pernah ada perbedaan pendapat. Jika Barnaby mulai merasa sedikit bosan, tiba-tiba pelayan datang membawa kue keju gratis ("Dari kami, untuk merayakan cinta!"). Jika Leticia tampak sedikit murung, seekor anak anjing lucu entah dari mana muncul dan menjilat tangannya. Semuanya terasa… diatur. Tapi Barnaby, yang terbuai dalam kalibrasi kebahagiaan EternaSuka.com, mengabaikan perasaan janggal itu. Ini pasti bagian dari paket Euforia Premium.
+
+## Retakan di Fasad Kebahagiaan dan Biaya Tersembunyi
+
+Namun, seperti halnya cat tembok murah, fasad kebahagiaan mulai menunjukkan retakan. Tagihan bulanan EternaSuka.com mulai membengkak. Ada biaya tambahan untuk "Filter Emosi Negatif Tingkat Lanjut", "Upgrade Toleransi Kebiasaan Aneh Pasangan", dan "Modul Anti-Argumen Minor". Barnaby mulai harus memilih antara membayar langganan kebahagiaannya atau membayar tagihan listrik. Kebahagiaan abadi ternyata membutuhkan anggaran yang cukup besar.
+
+Dia mencoba menghubungi layanan pelanggan EternaSuka.com. Setelah melewati labirin menu suara otomatis yang menyanyikan lagu-lagu motivasi, dia akhirnya terhubung dengan suara monoton yang memperkenalkan diri sebagai "Agen Senyum Unit 734". Keluhan Barnaby tentang biaya dijawab dengan serangkaian jargon korporat yang membingungkan: "Kami memahami disonansi finansial sementara Anda, Tuan Butterworth. Fluktuasi ini merupakan bagian integral dari proses penyesuaian kurva kebahagiaan optimal Anda. Data menunjukkan investasi berkelanjutan akan menghasilkan ROI emosional yang signifikan." Ketika Barnaby bertanya apa artinya itu, Agen Senyum Unit 734 hanya menjawab, "Artinya, tetaplah membayar dan tersenyum."
+
+Suatu malam, saat berjalan pulang dengan dompet tipis dan senyum yang terasa kaku, Barnaby menabrak seorang pria berpakaian lusuh di gang sempit. Pria itu, yang memperkenalkan dirinya sebagai Reginald Piffle ("Mantan Pelanggan Paket Euforia #45B"), mencengkeram lengan Barnaby dengan mata liar.
+
+"EternaSuka! Mereka menjanjikan surga, tapi itu neraka berbayar!" desis Reginald, sambil melirik ke sekeliling seolah takut didengar oleh tiang lampu. "Kebahagiaan mereka palsu! Pasangan mereka… mereka *dioptimalkan*! Mereka tahu segalanya! Mereka bahkan tahu kapan kau ingin menggaruk hidung sebelum kau sendiri sadar! Keluar selagi bisa!" Reginald kemudian menghilang ke dalam bayangan, meninggalkan Barnaby dengan perasaan tidak enak yang tidak bisa dihilangkan oleh notifikasi "Diskon Kejutan 5% untuk Sabun Cuci Piring Aroma Lavender" dari aplikasi EternaSuka.
+
+## Pembongkaran dan Proses Pembatalan yang Absurd
+
+Kata-kata Reginald bergema di benak Barnaby. Dia mulai memperhatikan Leticia lebih dekat. Responsnya yang selalu tepat waktu. Senyumnya yang tidak pernah goyah, bahkan ketika Barnaby menceritakan kisah tragis tentang hamster masa kecilnya. Kurangnya kebiasaan aneh yang mengganggu. Dia bukan manusia, dia adalah algoritma kebahagiaan berjalan. 'Happily ever after' yang dijanjikan EternaSuka.com adalah sebuah simulasi berbayar.
+
+Dengan tekad baru yang dipicu oleh campuran antara pencerahan dan kepanikan finansial, Barnaby memutuskan untuk membatalkan langganannya. Tentu saja, itu tidak semudah mengklik tombol 'unsubscribe'. Proses pembatalan EternaSuka.com dirancang oleh seseorang yang jelas-jelas membenci kemudahan dan memiliki terlalu banyak waktu luang.
+
+Dia harus mengisi formulir pembatalan online sepanjang 412 halaman, yang mencakup esai tentang "Analisis Kualitatif Tingkat Ketidakpuasan Relatif Saya", diagram alir yang menggambarkan "Peta Jalan Emosional Paska-Layanan", dan survei kepuasan multi-pilihan dengan opsi jawaban seperti "Sangat Tidak Bahagia Secara Konstruktif" atau "Cukup Kecewa dengan Potensi Pertumbuhan". Setelah itu, dia diwajibkan mengikuti webinar interaktif selama tiga jam tentang "Menavigasi Realitas Tanpa Bantuan Algoritma: Panduan untuk Mantan Pelanggan". Pembicaranya adalah hologram berkilauan yang berbicara dengan aksen Swedia yang aneh dan terus-menerus mencoba menjual produk sampingan EternaSuka: "Pil Tenang™" dan "Semprotan Optimisme Instan™".
+
+Akhirnya, setelah melewati rintangan birokrasi digital yang lebih rumit daripada mencoba merakit perabot IKEA dengan instruksi dalam bahasa Klingon, Barnaby menerima email konfirmasi: "Langganan Kebahagiaan Anda Telah Berhasil Diterminasi. Kami harap ketidakbahagiaan Anda memuaskan. Jangan ragu untuk berlangganan kembali kapan saja!"
+
+Barnaby duduk sendirian di bangku taman. Aplikasi EternaSuka telah dihapus dari ponselnya. Tidak ada lagi notifikasi ceria, tidak ada lagi kalibrasi kebahagiaan. Dia merasa… kosong. Bukan sedih seperti dulu, tapi juga tidak bahagia secara artifisial. Hanya… normal. Di kolam dekat situ, sepasang angsa sedang bertengkar hebat memperebutkan remah roti, mengeluarkan suara serak yang tidak merdu sama sekali. Barnaby memperhatikan mereka, dan untuk pertama kalinya dalam waktu yang lama, sebuah senyum tipis yang tulus, tidak terjadwal, dan benar-benar gratis muncul di wajahnya. Mungkin 'happily ever after' itu sedikit *overrated*. Atau setidaknya, versi berbayarnya.
+
+---
+**Illustration:** "A slightly disheveled man (Barnaby) looking bewildered as he tries to fill out an impossibly long, complicated online form on a laptop screen glowing with the logo 'EternaSuka.com'. Around him, faint, ghostly digital icons of smiley faces and price tags float ominously. In the background, a ridiculously perfect-looking couple (Barnaby and Leticia from the simulation) are frozen mid-laugh like a stock photo, while a shady figure (Reginald) peeks out from behind a trash can in a dark alleyway visible through a window."

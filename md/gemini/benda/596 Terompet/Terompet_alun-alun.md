@@ -1,0 +1,119 @@
+# Sonata Sumbang di Pusat Gravitasi Lokal
+
+Alun-Alun Konstelasi Tujuh bukanlah alun-alun biasa, meskipun ia berusaha keras untuk tampak seperti itu. Letaknya strategis, terjepit di antara Kantor Urusan Perizinan Hal-Hal Sepele dan Toko Kelontong yang Menjual Secara Eksklusif Kacang Kedelai Fermentasi Dalam Kemasan Vakum Berbentuk Bintang. Secara teori, alun-alun ini adalah jantung kota, tempat warga berkumpul, bersantai, dan sesekali mempertanyakan pilihan hidup mereka sambil menatap patung di tengahnya. Patung itu, yang secara resmi dinamai "Monumen Aspirasi Memegang Roti Tawar", menggambarkan seorang tokoh heroik tak dikenal yang ekspresinya tampak ragu antara ingin menginspirasi atau sekadar memastikan roti tawarnya tidak basi.
+
+Yang membuat Alun-Alun Konstelasi Tujuh sedikit menyimpang dari norma kealun-alunan adalah detail-detail kecil yang sering diabaikan oleh pengunjung biasa, namun sangat meresahkan bagi mereka yang memiliki kepekaan terhadap absurditas kosmik skala lingkungan Rukun Tetangga. Misalnya, jam buka dan tutupnya yang tidak mengikuti pola matahari, bulan, atau bahkan jadwal kereta api lokal, melainkan siklus migrasi spesies burung puyuh langka yang terakhir terlihat di daerah itu dua abad lalu. Atau bangku-bangku taman yang secara berkala dan tanpa penjelasan logis, bertukar posisi satu sama lain di malam hari, menciptakan teka-teki spasial minor bagi para lansia yang rutin senam pagi. Dan tentu saja, ada Pak Pringgodani.
+
+## Birokrasi Berbalut Aroma Pelumas
+
+Pak Pringgodani Nugroho Sastrodimulyo (gelar lengkapnya, jika Anda punya waktu luang sekitar lima belas menit untuk mendengarkannya dieja) adalah Kepala Sub-Direktorat Pengawasan Estetika Lanskap dan Kontrol Polusi Akustik Area Publik Pusat Kota Sektor 7-B, sebuah jabatan yang lebih panjang dari rata-rata ular sanca batik dewasa. Namun, semua orang di sekitar alun-alun memanggilnya Pak Pringgo, sebagian karena efisiensi linguistik, sebagian lagi karena mencoba mengucapkan jabatan lengkapnya berisiko menyebabkan keseleo lidah atau krisis identitas mendadak.
+
+Pak Pringgo adalah perwujudan birokrasi yang berjalan dan bernapas, meskipun napasnya sering kali beraroma samar pelumas mesin jahit. Ia memiliki obsesi yang nyaris patologis terhadap formulir, peraturan, dan ketertiban absolut. Baginya, alun-alun bukanlah tempat rekreasi, melainkan sebuah sistem kompleks yang harus diatur dengan presisi matematis dan kepatuhan mutlak pada Buku Panduan Operasional Alun-Alun setebal 1.247 halaman (tidak termasuk lampiran revisi mingguan). Kegemarannya adalah mengukur tingkat kelengkungan rumput dengan jangka sorong digital dan memastikan bahwa semua tupai di area tersebut memiliki Nomor Induk Kependudukan Hewan Pengerat yang valid.
+
+Salah satu tugas yang paling menyita perhatian Pak Pringgo adalah perawatan "Monumen Aspirasi Memegang Roti Tawar". Patung perunggu raksasa itu, selain menjadi titik fokus visual, juga memiliki engsel tersembunyi di bagian bahu dan pinggang – sebuah fitur desain yang ditambahkan oleh pematungnya (yang kemudian menghilang secara misterius setelah mencoba mematenkan sendok garpu yang bisa melipat diri menjadi origami angsa) dengan alasan yang tidak pernah sepenuhnya dipahami. Engsel ini cenderung macet, terutama saat musim hujan atau ketika ada gerhana bulan parsial. Untuk mengatasi ini, Pak Pringgo selalu membawa sekaleng semprotan pelumas merek "WD-41: Satu Angka Lebih Baik", produk lokal misterius yang diklaim dapat melumasi segalanya mulai dari engsel pintu hingga persendian eksistensial (klaim terakhir ini belum teruji secara klinis). Ia akan terlihat setiap Selasa Kliwon dan Jumat Legi, memanjat tangga reyot sambil membawa kaleng WD-41-nya, menyemprot engsel patung dengan khidmat seolah sedang melakukan ritual kuno. Kebiasaan ini dianggap warga sebagai salah satu keunikan lokal yang tidak berbahaya, seperti halnya pedagang es cincau yang hanya muncul saat hujan deras.
+
+Hari itu, ketenangan birokratis Pak Pringgo terusik. Penyebabnya adalah seorang pemuda bernama Banyu Biru, yang datang ke pos jaga alun-alun dengan membawa sebuah benda yang, setelah melalui proses identifikasi visual yang rumit (melibatkan perbandingan dengan diagram dalam lampiran Buku Panduan Bab 37, Sub-bab C, Pasal 2, Ayat iv), disimpulkan sebagai sebuah terompet. Tapi bukan sembarang terompet.
+
+## Instrumen Warisan dan Formulir Tak Berkesudahan
+
+Banyu Biru adalah tipe pemuda yang tampak seperti baru saja tersesat dari dekade yang berbeda, mungkin dekade di mana jaket denim dengan gambar elang menyala dianggap sebagai puncak mode. Ia membawa sebuah terompet yang tampak sama tuanya dengan konsep waktu itu sendiri. Logamnya kusam, bentuknya sedikit penyok di sana-sini, dan corongnya memiliki lekukan aneh yang membuatnya lebih mirip alat penyiram tanaman avant-garde ketimbang instrumen musik.
+
+"Saya mau daftar Lomba Tiup Terompet Tahunan Alun-Alun, Pak," kata Banyu Biru dengan senyum lebar yang naif, seolah mendaftar lomba adalah kegiatan semudah membeli gorengan.
+
+Pak Pringgo mengernyit. Lomba Tiup Terompet Tahunan adalah salah satu acara terjadwal di alun-alun (tercantum di halaman 862 Buku Panduan), sebuah tradisi yang asal-usulnya hilang ditelan waktu dan revisi peraturan. Namun, proses pendaftarannya dirancang untuk menyaring peserta yang kurang memiliki dedikasi birokratis.
+
+"Tentu saja," jawab Pak Pringgo datar, sambil mengeluarkan setumpuk formulir dari laci mejanya yang tampaknya tak berdasar. "Silakan isi Formulir Pendaftaran Awal (rangkap 7), Formulir Pernyataan Keaslian Instrumen Musik Tiup (rangkap 5, bermaterai), Formulir Riwayat Kesehatan Pernapasan Tiga Generasi (rangkap 3, dilegalisir dokter paru berlisensi), Formulir Pernyataan Tidak Akan Menyebabkan Polusi Suara Di Atas Ambang Batas Kebisingan Alun-Alun Pasal 11 Ayat 2b (rangkap 12), dan jangan lupa Lampiran Foto Instrumen dari Empat Sudut Berbeda dengan Latar Belakang Polos Warna Biru Langit Kode Pantone 291 C."
+
+Mata Banyu Biru sedikit melebar, tapi semangatnya tak surut. "Baik, Pak. Ini terompet warisan kakek buyut saya. Namanya... eh... agak panjang."
+
+"Semua nama harus dicantumkan sesuai akta kepemilikan atau surat wasiat yang relevan," potong Pak Pringgo, sudah siap dengan pena dan formulir tambahan.
+
+"Namanya... Terompet Kebenaran Absolut versi Tiga Koma Empat Belas," ucap Banyu Biru ragu. "Kata kakek buyut, suaranya bisa membuat orang... jujur."
+
+Pak Pringgo berhenti menulis sejenak. Alisnya terangkat satu milimeter, sebuah ekspresi gejolak emosi yang luar biasa baginya. "Kejujuran sonik? Itu tidak ada dalam daftar efek akustik yang diizinkan di Bab 63 Buku Panduan. Apakah Anda memiliki sertifikat kalibrasi kejujuran dari lembaga terakreditasi?"
+
+Banyu Biru hanya bisa menggeleng pelan. Proses pendaftaran ini tampaknya akan lebih rumit dari yang ia bayangkan. Namun, ia bertekad untuk ikut serta. Terompet ini adalah satu-satunya warisan berharga keluarganya, selain resep rahasia sambal terasi yang tingkat kepedasannya bisa mengubah peta geologi lokal.
+
+Sementara Banyu Biru bergulat dengan labirin formulir, narator cerita ini (yang kebetulan sedang menyapu dedaunan kering di dekat pos jaga dan memiliki pendengaran super sonik hasil dari terlalu sering mendengarkan keluhan pengunjung tentang harga parkir) mulai merenung. Narator ini, sebut saja Parto Pengamat, merasa ada sesuatu yang aneh dengan terompet itu. Bukan hanya bentuknya, tapi aura samar yang mengelilinginya, seperti bau ozon sebelum badai atau aroma samar roti tawar panggang yang muncul entah dari mana. Parto yakin ini bukan sekadar lomba tiup terompet biasa. Sesuatu yang signifikan, atau setidaknya sangat aneh, akan terjadi. Atau mungkin ia hanya terlalu banyak menghirup asap knalpot dari jalan raya di sebelah alun-alun. Sulit dibedakan akhir-akhir ini.
+
+## Para Pesaing dan Latihan yang Mengguncang Realitas
+
+Setelah melewati perjuangan epik melawan birokrasi (yang melibatkan sumpah tertulis tidak akan menggunakan terompet untuk hipnosis massal atau mengubah warna lampu lalu lintas), Banyu Biru akhirnya terdaftar sebagai peserta. Ia bukan satu-satunya kontestan dengan ambisi sonik.
+
+Ada Seraphina Sonata, seorang diva lokal dengan rambut ditata setinggi menara pemancar radio dan gaun berkilauan yang bisa memantulkan sinar matahari hingga ke satelit terdekat. Terompetnya adalah kebalikan dari milik Banyu Biru: baru, berkilau, terbuat dari paduan logam eksotis yang katanya ditambang dari asteroid, dan mampu menghasilkan nada tinggi yang bisa memecahkan kacamata di radius tiga blok. Secara teknis, permainannya sempurna, meskipun beberapa kritikus (terutama Parto Pengamat) menganggapnya kurang memiliki 'jiwa' dan lebih mirip alarm mobil mewah yang sedang berteriak.
+
+Lalu ada Guntur Gemuruh, sosok eksentrik yang terompetnya tampak dirakit dari suku cadang mesin cuci bekas, kaleng biskuit, dan beberapa pipa ledeng. Bunyinya... unik. Kadang seperti klakson kapal feri yang sedang masuk angin, kadang seperti sekawanan bebek yang berdebat tentang filsafat Stoikisme. Guntur mengklaim musiknya adalah ekspresi murni dari "kekacauan primordial alam semesta", sebuah klaim yang biasanya disambut dengan tatapan kosong atau permintaan sopan untuk mengecilkan volume.
+
+Jadwal latihan di alun-alun diatur dengan ketat oleh Pak Pringgo, lengkap dengan slot waktu presisi per milidetik dan zona latihan yang ditandai dengan pita kuning bertuliskan "Area Potensi Kebisingan Terstruktur". Seraphina berlatih dengan disiplin militer, menghasilkan rangkaian nada yang menusuk gendang telinga dengan keindahan teknis yang dingin. Guntur, di sisi lain, lebih suka 'berimprovisasi dengan medan energi alun-alun', yang seringkali berakhir dengan ia meniup terompetnya ke arah patung roti tawar atau mencoba berkomunikasi dengan sistem irigasi otomatis.
+
+Namun, latihan Banyu Biru-lah yang mulai menarik perhatian – dan kepanikan – Pak Pringgo. Saat Banyu Biru pertama kali meniup nada lembut dari Terompet Kebenaran Absolut V.3.14, tidak terjadi apa-apa yang dramatis. Hanya nada melankolis yang terdengar agak sumbang. Tapi kemudian, hal-hal aneh mulai terjadi.
+
+Pedagang es dawet yang biasanya pendiam tiba-tiba berteriak kepada pelanggannya, "Sebenarnya saya pakai pemanis buatan kelas industri!" Sepasang kekasih yang sedang bermesraan di bangku taman mendadak terlibat perdebatan sengit tentang siapa yang terakhir kali lupa membuang sampah. Bahkan Pak Pringgo, yang sedang mengawasi dari kejauhan sambil memoles kaleng WD-41 kesayangannya, tanpa sadar bergumam, "Formulir ini... sebenarnya agak membosankan." Ia langsung menutup mulutnya, terkejut oleh pengkhianatan verbalnya sendiri terhadap prinsip birokrasi.
+
+Efeknya tidak berhenti di situ. Saat Banyu Biru mencoba nada yang lebih tinggi, beberapa merpati yang sedang bertengger di kepala patung tiba-tiba melayang terbalik selama beberapa detik sebelum mendarat kembali dengan ekspresi bingung. Parto Pengamat bersumpah ia melihat warna langit berubah sekejap menjadi pola kotak-kotak hijau limau dan magenta, meskipun ia mengakui kemungkinan itu adalah efek samping dari onde-onde spesial yang baru dicobanya dari warung di sudut alun-alun (yang pemiliknya baru saja mengaku menggunakan tepung kedaluwarsa).
+
+Pak Pringgo panik. "Polusi kejujuran sonik! Ini pelanggaran berat terhadap Pasal 48 Ayat 7c tentang 'Distorsi Realitas Akustik Non-Izin'!" gumamnya sambil buru-buru mencari formulir pelaporan anomali sonik. Ia mendekati Banyu Biru dengan langkah tegap seorang birokrat yang misinya terancam.
+
+"Anak muda," katanya dengan suara bergetar, "Instrumen Anda ini... tidak sesuai standar. Ia menyebabkan... keterusterangan yang tidak terjadwal dan potensi ketidakstabilan struktural pada fauna terbang lokal!"
+
+Banyu Biru tampak bingung. "Tapi, Pak, ini hanya musik. Kakek buyut bilang ini musik yang jujur."
+
+"Kejujuran itu relatif dan harus diatur!" balas Pak Pringgo tegas. "Ada formulir khusus untuk menyatakan kejujuran, dan itu harus diajukan minimal tiga hari kerja sebelumnya! Terompet Anda ini... berbahaya! Saya harus mempertimbangkan untuk melarang penggunaannya di area publik!"
+
+Sementara itu, Seraphina dan Guntur, dari sudut pandang mereka masing-masing, menyaksikan fenomena aneh ini dengan campuran antara geli dan iri. Seraphina mencibir, menganggapnya trik murahan. Guntur, sebaliknya, tampak terpesona, bergumam tentang "resonansi kebenaran kuantum" dan mencoba meniru efeknya dengan meniup terompet kalengnya ke arah sekelompok semut, tanpa hasil yang berarti selain membuat semut-semut itu berlarian panik.
+
+Parto Pengamat, dari pos pengamatannya di balik gerobak siomay, merasa alur cerita semakin menarik. Ini bukan lagi sekadar lomba. Ini adalah pertarungan antara ketertiban birokratis, ambisi artistik, dan sebuah terompet tua yang mungkin secara tidak sengaja memegang kunci untuk memahami sifat dasar realitas, atau setidaknya kunci untuk membuat orang mengakui bahwa mereka diam-diam tidak suka acar di nasi goreng. Fokus cerita tampak bergeser dari siapa yang akan menang, menjadi apakah alun-alun ini akan selamat dari dosis kejujuran sonik yang berlebihan. Dan Parto juga mulai curiga, jangan-jangan semprotan WD-41 yang selalu dibawa Pak Pringgo itu bukan sekadar pelumas biasa. Ada sesuatu yang terlalu... berkilau pada kaleng itu. Atau mungkin lagi-lagi efek onde-onde. Sulit untuk memastikan.
+
+## Hari H: Harmoni Kekacauan dan Patung yang Bergoyang
+
+Hari Lomba Tiup Terompet Tahunan tiba. Alun-Alun Konstelasi Tujuh lebih ramai dari biasanya. Warga berbondong-bondong datang, sebagian tertarik oleh janji hiburan musik gratis, sebagian lagi penasaran setelah mendengar desas-desus tentang terompet yang bisa membuat orang mengaku dosa atau melihat warna-warna baru. Udara dipenuhi aroma campur aduk antara kembang gula, onde-onde segar, dan ketegangan birokratis yang dipancarkan oleh Pak Pringgo.
+
+Pak Pringgo berdiri di dekat panggung darurat (yang dibangun sesuai spesifikasi Bab 112 Buku Panduan tentang 'Struktur Panggung Sementara Tahan Getaran Akustik Moderat'), memegang alat pengukur desibel di satu tangan dan setumpuk formulir pelanggaran di tangan lain. Kaleng WD-41 kesayangannya terselip rapi di sabuk perkakas multifungsinya, di antara obeng minus kecil dan meteran gulung mini. Matanya awas mengamati setiap sudut, siap menindak segala bentuk penyimpangan dari norma akustik yang telah ditetapkan.
+
+Seraphina Sonata tampil pertama. Dengan percaya diri Ratu Angkasa, ia memainkan komposisi yang secara teknis brilian. Nada-nadanya melesat seperti peluru perak, presisi dan menusuk. Penonton terpukau oleh keahliannya, meskipun beberapa tampak sedikit meringis karena frekuensi tingginya yang nyaris ultrasonik. Pak Pringgo mencatat dengan puas di formulirnya: "Kepatuhan desibel: Marginal. Potensi pecah gendang telinga: Terkendali. Estetika: Sesuai standar minimal krom."
+
+Giliran Guntur Gemuruh. Ia melangkah ke panggung dengan terompet kalengnya, membungkuk hormat ke arah patung roti tawar, lalu mulai meniup. Suara yang keluar adalah simfoni kekacauan yang membingungkan. Ada bunyi derit, lengkingan, gemuruh rendah, dan sesekali suara yang mirip orang tersedak kuaci. Anehnya, beberapa penonton tampak menikmatinya, bergoyang pelan seolah terhanyut oleh irama ketidakberaturan kosmik. Pak Pringgo menghela napas panjang, menulis di formulirnya: "Kepatuhan desibel: Tidak relevan. Potensi kebingungan massal: Tinggi. Estetika: Di luar spektrum penilaian standar. Memerlukan pembentukan komite ad-hoc."
+
+Akhirnya, giliran Banyu Biru. Ia naik ke panggung dengan gugup, memegang Terompet Kebenaran Absolut V.3.14 dengan kedua tangan. Udara terasa tegang. Parto Pengamat, yang kini menyamar sebagai penjual balon (untuk mendapatkan sudut pandang yang lebih baik), menahan napas.
+
+Banyu Biru menarik napas dalam, lalu meniup nada pertama. Lembut, melankolis, dan sedikit sumbang, seperti suara hati nurani yang lama terpendam.
+
+Dan kemudian, kekacauan yang jujur pun dimulai.
+
+"Sebenarnya aku tidak suka onde-onde ini, rasanya seperti kapur!" teriak seorang ibu dari kerumunan, menunjuk ke arah stan onde-onde terlaris.
+"Dan aku muak dengan dasimu yang selalu miring itu, Pringgo!" seru seorang pria berkumis tebal, menunjuk ke arah Pak Pringgo yang langsung merapikan dasinya secara refleks.
+"Patung ini... terus terang saja... agak jelek!" celetuk seorang anak kecil, yang langsung dibungkam ibunya.
+"Saya tidak pernah membaca Buku Panduan itu! Saya hanya mengarang sebagian besar peraturan!" jerit salah satu bawahan Pak Pringgo, sebelum pingsan karena tekanan pengakuan.
+
+Alun-alun berubah menjadi lautan pengakuan spontan yang brutal dan tidak perlu. Orang-orang mengungkapkan keluhan terpendam, rahasia kecil, dan opini jujur tentang gaya rambut tetangga mereka. Suasana menjadi riuh rendah oleh kejujuran yang meluap-luap.
+
+Namun, efek terompet tidak berhenti di situ. Saat Banyu Biru, terbawa suasana atau mungkin hanya mencoba menyelesaikan lagunya, meniup nada yang lebih kuat dan bergetar, sesuatu yang lebih mengkhawatirkan terjadi. "Monumen Aspirasi Memegang Roti Tawar" mulai berderit. Bukan derit biasa karena angin atau usia, tapi derit mekanis yang dalam dan mengganggu. Perlahan, patung perunggu raksasa itu mulai bergerak. Lengannya yang memegang roti tawar bergetar, kepalanya sedikit menoleh, dan yang paling mengerikan, pinggangnya mulai miring ke satu sisi – tepat ke arah stan onde-onde terlaris yang kini pemiliknya sedang sibuk berdebat dengan pelanggan tentang kandungan kapur dalam produknya.
+
+Engsel patung, yang selama ini dirawat dengan WD-41 oleh Pak Pringgo, tampaknya bereaksi aneh terhadap getaran sonik kejujuran. Mungkin kejujuran itu terlalu berat untuk ditanggung oleh logam tua, atau mungkin formula WD-41 memiliki efek samping tak terduga ketika terpapar frekuensi tertentu. Apapun alasannya, patung itu kini mengancam akan roboh dan menimpa sumber utama pendapatan pajak tidak langsung alun-alun: stan onde-onde.
+
+Pak Pringgo membeku sesaat. Situasi ini jelas tidak tercakup dalam Buku Panduan. Tidak ada formulir untuk "Patung Raksasa Mengalami Krisis Struktural Akibat Paparan Kejujuran Akustik Berlebih". Otak birokratisnya mengalami korsleting.
+
+## Resolusi Pelumas dan Onde-Onde yang Terselamatkan
+
+Dalam momen panik yang langka, di mana insting dasar mengalahkan prosedur operasional standar, mata Pak Pringgo tertuju pada kaleng WD-41 yang tergantung di sabuknya. Sebuah ide gila, tidak logis, dan sama sekali tidak birokratis melintas di benaknya.
+
+Ia berlari ke arah patung yang terus berderit dan miring, mengabaikan teriakan jujur yang kini membahas tentang utang pinjaman online dan preferensi kaus kaki berlubang. Dengan gesit (untuk ukuran seorang birokrat paruh baya), ia memanjat tangga darurat yang masih terpasang di dekat patung. Banyu Biru, tidak menyadari drama yang terjadi di belakangnya, justru mencapai puncak lagu, meniup nada tertinggi yang paling jujur dan paling bergetar dari Terompet Kebenaran Absolut V.3.14.
+
+Tepat pada saat itu, Pak Pringgo sampai di engsel pinggang patung yang macet parah. Tanpa ragu, ia menyemprotkan seluruh isi kaleng WD-41 ke celah engsel yang berderit.
+
+Apa yang terjadi selanjutnya akan menjadi bahan perdebatan dan legenda urban di kota itu selama bertahun-tahun. Kombinasi antara nada tinggi kejujuran sonik, getaran logam purba, dan formula kimia misterius dari WD-41 (yang mungkin memang satu angka lebih baik dalam hal menyebabkan keanehan) menciptakan reaksi yang spektakuler.
+
+Patung itu berhenti miring. Ia menegakkan kembali badannya. Lalu, dengan keanggunan yang mengejutkan untuk seonggok perunggu seberat beberapa ton, ia melakukan gerakan yang menyerupai tarian salsa singkat – beberapa goyangan pinggul, putaran lengan yang luwes – sebelum akhirnya kembali ke posisi tegak semula. Namun, ada satu perubahan kecil: di tangannya kini bukan lagi roti tawar, melainkan sebuah onde-onde raksasa yang entah bagaimana muncul dari udara tipis (atau mungkin terlempar dari stan saat terjadi kepanikan).
+
+Kekacauan di alun-alun seketika mereda. Semua orang terdiam, menatap patung yang kini tampak lebih puas memegang onde-onde ketimbang roti tawar. Suara terompet Banyu Biru memudar. Keheningan yang canggung menyelimuti alun-alun, hanya dipecah oleh suara kaleng WD-41 kosong yang jatuh dari tangan Pak Pringgo.
+
+Lomba Tiup Terompet Tahunan resmi dibatalkan dengan alasan "terjadinya anomali struktural-akustik tak terduga yang melibatkan flora, fauna, dan infrastruktur tetap, serta tingkat kejujuran verbal yang melampaui batas aman kenyamanan sosial." Banyu Biru didiskualifikasi karena instrumennya dianggap sebagai "senjata pemusnah kepura-puraan massal", namun ia secara tidak resmi dianggap pahlawan karena secara tidak langsung menyelamatkan industri onde-onde lokal dan memberikan patung alun-alun sebuah makeover yang lebih relevan secara kuliner.
+
+Pak Pringgo, setelah pulih dari syoknya, menghabiskan seminggu berikutnya menulis laporan insiden setebal bantal guling, yang pada akhirnya menyimpulkan bahwa fenomena tersebut disebabkan oleh kombinasi unik antara kondisi atmosfer langka, fluktuasi medan magnet bumi, dan kemungkinan adanya gas rawa yang tidak terdeteksi naik dari sistem drainase bawah tanah. Ia sama sekali tidak menyebutkan peran WD-41 atau kejujuran sonik, namun ia menerima penghargaan internal dari Kantor Urusan Perizinan Hal-Hal Sepele atas "Manajemen Krisis Inovatif dan Penggunaan Alat Non-Standar dalam Situasi Darurat Struktural". Ia juga diam-diam memesan satu peti WD-41 lagi, untuk berjaga-jaga.
+
+Alun-Alun Konstelasi Tujuh perlahan kembali ke keadaan normalnya yang sedikit aneh. Patung "Aspirasi Memegang Onde-Onde" (nama barunya yang tidak resmi) menjadi daya tarik wisata baru. Banyu Biru tidak pernah memenangkan lomba terompet, tapi Terompet Kebenaran Absolut V.3.14 miliknya menjadi legenda. Konon, jika didengarkan baik-baik pada malam bulan purnama, masih terdengar nada-nada jujur yang samar dari arah alun-alun, atau mungkin itu hanya suara engsel patung yang sesekali perlu dilumasi lagi.
+
+Parto Pengamat, setelah merenungkan seluruh kejadian sambil menyeruput es cincau (yang penjualnya kini memasang tanda "Dijamin Jujur Tentang Pemanisnya"), menyimpulkan bahwa kebenaran itu memang sesuatu yang licin dan relatif, terutama bila diukur dengan desibel dan formulir rangkap tujuh belas. Mungkin terompet itu memang membangkitkan semacam kesadaran kolektif alun-alun yang muak dengan kepura-puraan dan roti tawar. Atau mungkin, hanya mungkin, semua orang di kota itu memang sudah sedikit gila sejak awal. Yang jelas, onde-onde selamat, dan itu, dalam skema besar hal-hal yang penting di Alun-Alun Konstelasi Tujuh, adalah hal yang paling utama. Setidaknya, itulah yang ingin Parto percayai, sambil diam-diam memeriksa apakah balon jualannya mulai melayang terbalik.
+
+---
+**Illustration:** "A chaotic town square scene in absurd humor style. In the center, a giant bronze statue, previously holding a loaf of bread, is now awkwardly holding a giant sesame ball (onde-onde) after doing a brief salsa dance. A flustered, meticulous bureaucrat in a slightly-too-tight uniform (Pak Pringgo) stands on a rickety ladder beside the statue, holding an empty, gleaming can labelled 'WD-41: One Point Better'. Below, a naive young man (Banyu Biru) looks bewildered, holding an ancient, dented trumpet (Terompet Kebenaran Absolut V.3.14). The surrounding crowd looks stunned, some shouting random, brutally honest confessions ('My cat wears my socks!'), while others stare blankly. Lightweight objects like hats and pigeons are floating upside down momentarily. The sky has faint, bizarre patterns like green lime and magenta checkerboards. A sneaky-looking observer disguised as a balloon vendor (Parto Pengamat) watches the scene with amusement. The overall atmosphere is one of bizarre cosmic comedy and bureaucratic panic colliding."

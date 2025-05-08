@@ -1,0 +1,60 @@
+# Kisah Sepasang Alat Makan Pemantik Kegemparan
+
+Pak Juminto sama sekali tidak menyangka bahwa penemuannya di belakang kandang kambing Mbah Rejo akan mengubah hidupnya secara fundamental, atau setidaknya, mengubah frekuensi ketukan sendok di piring makannya. Sepasang sumpit kayu berukir naga mini yang sedang berusaha menelan ekornya sendiri tergeletak begitu saja, sedikit tertutup daun singkong kering dan harga diri seekor bekicot yang baru saja kalah lomba lari. Sumpit itu tampak antik, sedikit melengkung—seperti baru saja dipakai bergulat—dan mengeluarkan aura yang, menurut Pak Juminto, sangat berbau keberuntungan, atau mungkin hanya bau kambing saja.
+
+## Penemuan Tak Sengaja dan Keyakinan Buta
+
+Desa Suka Ketuk, tempat Pak Juminto bermukim seumur hidupnya sambil sesekali merantau ke kecamatan sebelah untuk membeli obat nyamuk bakar, adalah desa yang unik. Keunikannya bukan terletak pada pemandangan sawah yang hijau royo-royo atau keramahan penduduknya yang kadang berlebihan sampai menawarkan ginjalnya untuk digadaikan, melainkan pada obsesi kolektif terhadap bunyi-bunyian yang dihasilkan dari ketukan. Komunikasi verbal seringkali diselingi—atau bahkan digantikan—oleh ritme ketukan jari di meja, pukulan sendok di gelas, atau jika sedang sangat emosional, dentuman kepala ke tiang listrik (dengan helm SNI, tentu saja).
+
+Pak Juminto sendiri adalah seorang maestro ketukan sendok garpu. Ia bisa menyampaikan rasa kecewa, gembira, hingga permintaan tambah sambal hanya dengan variasi ketukan di piring sengnya. Maka, ketika menemukan sumpit kayu itu, insting perkusi Pak Juminto langsung bergetar. "Wah," gumamnya sambil mengetuk-ngetukkan kedua sumpit itu ke lututnya, menghasilkan bunyi 'tok-tok-pletok' yang agak fals. "Ini bukan sumpit biasa. Ini pasti... Sumpit Pembawa Rezeki Cap Kembang Goyang!" Nama itu muncul begitu saja di benaknya, terdengar sangat meyakinkan dan sedikit menggelikan, persis seperti nama produk jamu masuk angin legendaris.
+
+Bu Parmi, istrinya, yang sedang sibuk menumbuk ketukan ritmis pada bumbu rujak di dapur, hanya mendengus. "Rezeki dari mana, Pak? Wong nemunya di dekat tempat Mbah Rejo biasa buang popok bekas cucunya."
+
+"Hus! Kamu tidak mengerti aura mistisnya, Bu," balas Pak Juminto, matanya berbinar sambil menggosok-gosok sumpit itu dengan lengan bajunya yang bermotif batik mega mendung campur saus kacang. "Ini jimat keberuntungan! Lihat saja nanti, hidup kita akan berubah drastis! Mungkin besok kita sudah bisa beli helikopter!"
+
+Bu Parmi hanya membalas dengan ketukan lesung yang semakin cepat dan keras, sebuah pola ritmis yang dalam bahasa Suka Ketuk berarti, "Terserah, asal jangan lupa bayar tagihan listrik."
+
+## Manifestasi Keberuntungan yang Agak Miring
+
+Hari pertama Pak Juminto membawa pulang Sumpit Pembawa Rezeki Cap Kembang Goyang (selanjutnya disingkat SPRCKG demi menghemat tinta imajiner), keberuntungan tampak malu-malu untuk muncul. Ia hanya menemukan uang Rp 2.000,- di saku celana yang sudah setahun tidak dicuci. "Nah kan, Bu! Baru permulaan!" serunya penuh kemenangan. Bu Parmi membalas dengan ketukan sendok di panci: 'dung-dung-pret', yang artinya, "Itu memang uangmu sendiri, Pak."
+
+Keberuntungan mulai sedikit meningkat keesokan harinya. Saat berjalan ke warung Kopi Mpok Leha, Pak Juminto nyaris tertimpa buah nangka raksasa yang jatuh dari pohon. Namun, tepat sepersekian detik sebelum buah itu mendarat di kepalanya yang mulai menipis rambutnya, ia tersandung akar pohon mahoni dan jatuh terjengkang. Nangka itu jatuh persis di tempat ia berdiri tadi. "Hah! Selamat!" seru Pak Juminto sambil menepuk-nepuk debu di pantatnya. "Berkat SPRCKG!" Ia tidak menyadari bahwa saat terjatuh, dompetnya meluncur keluar dari saku belakang dan mendarat dengan manis di selokan terdekat. Keberuntungan yang agak mahal, tampaknya.
+
+Manifestasi "keberuntungan" berikutnya semakin aneh. Ayam jago kesayangannya, Kliwon, yang biasanya hanya berkokok saat subuh dan saat ditagih hutang oleh ayam tetangga, tiba-tiba berkokok merdu dengan nada lagu "Gambang Suling" versi dangdut koplo di tengah hari bolong. Para tetangga terheran-heran, bahkan ada yang mencoba merekamnya untuk dijadikan nada dering. Pak Juminto bangga bukan kepalang. Namun, sore harinya, Kliwon ditemukan pingsan karena kelelahan pita suara. Dokter hewan desa, Pak Mantri Sutikno, yang metode diagnosisnya melibatkan ketukan stetoskop berirama di tubuh pasien, menyatakan Kliwon butuh istirahat total dan dilarang berkokok selama seminggu. "Keberuntungan?" gumam Bu Parmi sinis, sambil mengetuk-ngetukkan jari telunjuknya di kening Pak Juminto (ritme 'tik-tik-tok-tok' yang berarti "Mikir, Pak, Mikir!").
+
+Puncak keanehan terjadi saat makan malam. Pak Juminto bersikeras menggunakan SPRCKG untuk makan nasi goreng spesial buatan Bu Parmi. Masalahnya, sumpit itu seolah memiliki kehendak sendiri. Setiap kali Pak Juminto mencoba menyuap nasi, sumpit itu bergerak liar. Sejumput nasi terbang mengenai cicak di dinding, sebutir telur mata sapi mendarat di sanggul Bu Parmi, dan sepotong acar timun melesat keluar jendela mengenai kepala Pak RT yang sedang patroli malam sambil mengetuk tiang listrik dengan tempo waltz.
+
+"Pak! Sudahlah! Pakai sendok saja!" jerit Bu Parmi sambil membersihkan telur dari rambutnya dengan ketukan lap yang panik.
+
+"Tidak bisa, Bu! Ini proses adaptasi! Sumpit ini sedang menguji kesetiaan kita pada keberuntungan!" balas Pak Juminto, masih berusaha mengendalikan sumpit yang kini bergetar hebat seolah sedang kesurupan arwah penari jaipong.
+
+## Jimat Desa dan Kompetisi Ketukan Absurd
+
+Kabar mengenai SPRCKG milik Pak Juminto menyebar lebih cepat dari gosip diskon minyak goreng di grup WhatsApp ibu-ibu PKK. Warga Desa Suka Ketuk terbelah menjadi dua kubu. Kubu pertama, dipimpin oleh Pak Juminto sendiri, percaya bahwa sumpit itu adalah anugerah ilahi yang akan membawa kemakmuran bagi desa, meskipun manifestasinya agak eksentrik. Kubu kedua, dipimpin oleh Bu Parmi dan didukung oleh mereka yang pernah menjadi korban lemparan acar atau senggolan tapir nyasar (insiden lain yang melibatkan "keberuntungan" Pak Juminto saat menghindari sepeda motor), menganggap sumpit itu sebagai biang kerok kekacauan.
+
+Pak Lurah Ketuk, seorang pria bijaksana yang berkomunikasi utamanya melalui seperangkat kendang mini yang selalu dibawanya, memutuskan untuk menengahi. Setelah sesi musyawarah yang diwarnai debat sengit dalam bentuk poliritmia ketukan meja dan hentakan kaki, Pak Lurah mengetuk kendangnya dengan pola yang kompleks dan megah. Terjemahan bebasnya kira-kira: "Saudara-saudara sekalian yang berbahagia dengan ketukan masing-masing! Daripada kita bertengkar seperti simbal sumbang, mari kita adakan Kompetisi Ketukan Sumpit Tahunan Istimewa! Pemenangnya berhak menyimpan SPRCKG selama setahun penuh!"
+
+Ide ini disambut dengan antusiasme (dan berbagai variasi ketukan persetujuan). Desa Suka Ketuk memang selalu mencari alasan untuk mengadakan kompetisi yang melibatkan bunyi-bunyian aneh. Persiapan pun dimulai. Arena kompetisi dibangun di lapangan desa, lengkap dengan panggung bambu dan mikrofon sensitif yang mampu menangkap ketukan paling halus sekalipun.
+
+Pak Juminto, tentu saja, menjadi peserta unggulan. Ia berlatih siang malam, mencoba menjinakkan SPRCKG. Ia mencoba berbagai metode: meditasi sambil mengetuk sumpit, merendam sumpit dalam air kembang tujuh rupa dicampur kopi tubruk, bahkan menyanyikan lagu nina bobo untuk sumpit itu dengan iringan ketukan sendok di kaleng biskuit kosong. Hasilnya? Sumpit itu tetap liar, namun kini gerakan liarnya sedikit lebih artistik, kadang membentuk pola abstrak di udara sebelum melontarkan makanan ke target acak.
+
+Kompetisi dimulai dengan meriah. Para peserta menampilkan keahlian mengetuk sumpit mereka dengan berbagai gaya. Ada yang mengetuk sumpit di mangkuk porselen menghasilkan melodi gamelan mini, ada yang menggunakan sumpit sebagai stik drum mini di atas tumpukan kaleng kerupuk, bahkan ada seorang pemuda nekat yang mencoba mengetuk sumpit di giginya sendiri (dan langsung didiskualifikasi karena dianggap membahayakan email gigi).
+
+## Klimaks Keroncongan dan Epilog Perkusif
+
+Tibalah giliran Pak Juminto. Dengan penuh percaya diri, ia naik ke panggung, membawa sepiring gado-gado sebagai medium ketukannya. Penonton menahan napas (dan beberapa menahan tawa). Pak Juminto mengangkat SPRCKG tinggi-tinggi, mengambil posisi kuda-kuda, lalu mulai beraksi.
+
+Apa yang terjadi selanjutnya sulit dideskripsikan dengan kata-kata, namun lebih mudah divisualisasikan sebagai perpaduan antara pertunjukan memasak yang kacau balau, tarian kontemporer yang membingungkan, dan serangan sporadis sayur-mayur. Sumpit di tangan Pak Juminto bergerak liar. Bumbu kacang terciprat ke arah juri kehormatan (seekor kucing anggora milik Pak Lurah yang terkenal kritis terhadap seni perkusi). Potongan lontong melesat seperti peluru, nyaris mengenai lampu sorot. Tauge beterbangan seperti konfeti dalam perayaan yang salah alamat.
+
+Namun, di tengah kekacauan itu, terdengar bunyi ketukan yang aneh namun memikat. SPRCKG, entah bagaimana, menghasilkan simfoni ketukan yang kompleks pada piring, potongan sayur, bahkan udara di sekitarnya. Bunyinya tidak harmonis dalam pengertian konvensional, tapi memiliki ritme internal yang aneh dan menggelitik. Penonton terdiam, terpukau oleh absurditas pertunjukan itu. Bahkan Pak Lurah tampak manggut-manggut, mengetuk-ngetuk kendang mininya mengikuti irama kacau balau itu.
+
+Pertunjukan Pak Juminto berakhir ketika sepotong tahu goreng mendarat tepat di dalam mulut Pak Lurah yang sedang menganga karena takjub. Setelah beberapa detik mengunyah dengan ekspresi bingung, Pak Lurah mengangkat tangannya dan mengetuk kendangnya tiga kali: 'DANG-DUT-DANG!' Tanda kemenangan universal di Desa Suka Ketuk.
+
+Pak Juminto dinyatakan sebagai pemenang, bukan karena tekniknya yang rapi, tapi karena "Ekspresi Artistik Tak Terduga dan Kemampuan Mengintegrasikan Unsur Kejutan Kuliner dalam Komposisi Perkusif", demikian bunyi pengumuman resmi yang dibacakan sambil diiringi ketukan kentongan bertempo mars.
+
+Sejak saat itu, Pak Juminto menjadi penjaga resmi SPRCKG. Ia tidak pernah benar-benar bisa mengendalikannya, tapi ia belajar untuk 'berkolaborasi' dengan sumpit itu. Keberuntungan yang dibawanya tetap aneh: ia sering menemukan barang hilang milik orang lain, memenangkan lotre dengan hadiah berupa pasokan kecap manis seumur hidup (padahal ia tidak terlalu suka manis), atau secara tidak sengaja menciptakan resep masakan baru ketika SPRCKG kembali berulah di dapur (nasi goreng rasa permen karet mint menjadi hit sesaat di kalangan remaja desa).
+
+Desa Suka Ketuk sendiri menjadi sedikit lebih kacau, tapi juga lebih berwarna. Kompetisi Ketukan Sumpit menjadi acara tahunan yang ditunggu-tunggu. SPRCKG, sang jimat keberuntungan yang miring, menjadi ikon desa, simbol bahwa keberuntungan, sama seperti ritme kehidupan itu sendiri, tidak selalu harus harmonis atau masuk akal untuk bisa dinikmati. Kadang, keberuntungan terbaik datang dalam bentuk sepasang sumpit kayu bekas yang suka melempar acar timun ke arah Pak RT. Dan Pak Juminto, sang maestro ketukan sendok garpu, kini dikenal sebagai Maestro Ketukan Sumpit Kembang Goyang, sebuah gelar yang ia sandang dengan bangga, sambil sesekali mengelap bumbu kacang dari wajahnya. Bu Parmi? Ia akhirnya membeli helm proyek untuk dipakai saat makan malam bersama suaminya. Adaptasi, katanya, sambil mengetuk helmnya dengan sendok sayur.
+
+---
+**Illustration:** "A middle-aged Indonesian man (Pak Juminto) in traditional batik shirt stands on a bamboo stage, looking determined but slightly panicked, holding a pair of visibly warped, ornate chopsticks (SPRCKG). Around him, pieces of gado-gado (vegetables, tofu, egg, peanut sauce) are flying wildly through the air in mid-motion. One piece of tofu is about to land perfectly in the open mouth of a distinguished man (Pak Lurah) sitting nearby holding mini traditional drums. The audience looks on with mixed expressions of horror, amusement, and percussive fascination. The overall scene is chaotic yet strangely rhythmic."

@@ -1,0 +1,103 @@
+# Dilema Tropis di Kolam Renang Tuan Tanah
+
+Profesor Agam Nababan bukanlah tipe orang yang Anda harapkan menemukan kutu air di sup alfabetnya, sebagian besar karena dia tidak pernah makan sup alfabet. Dia menganggapnya terlalu… prediktif. Preferensinya lebih condong pada hidangan yang membutuhkan tingkat interpretasi tertentu, seperti kari terong dengan petunjuk samar keberadaan rasa mangga atau puding beras yang teksturnya mengingatkan pada permukaan bulan yang belum dijelajahi. Namun, jika ada satu hal yang lebih tidak terduga daripada menu makan malam Profesor Agam, itu adalah lokasi laboratoriumnya: sebuah kubah geodesik raksasa yang tertanam dengan canggung di antara gedung pencakar langit berwarna abu-abu monoton di jantung distrik bisnis kota yang paling sibuk dan paling tidak tropis.
+
+Di dalam kubah ini, Profesor Agam, seorang pria yang perawakannya mengingatkan pada tanda tanya yang agak kelebihan berat badan dan selalu mengenakan topi jerami yang tampak curiga terlalu bahagia, memelihara dua subjek penelitian utamanya. Pertama, ada Kelvin, sebatang pohon kelapa yang luar biasa rewel. Kelvin bukan sembarang pohon kelapa; dia adalah spesimen *Cocos nucifera var. Egocentrica*, varietas yang dikembangkan sendiri oleh Profesor Agam, yang diklaimnya memiliki kesadaran diri setara dengan seorang akuntan pajak tingkat menengah yang baru saja menyadari telah salah mengisi formulir selama lima belas tahun terakhir. Kelvin berdiri megah (atau setidaknya, berdiri dengan sikap pasif-agresif) di tengah kubah, daun-daunnya yang biasanya hijau subur kini mulai menguning di tepinya, suatu kondisi yang oleh Profesor Agam didiagnosis bukan sebagai kekurangan nutrisi, tetapi sebagai "kejenuhan lingkungan yang akut."
+
+Subjek kedua adalah Reginald. Reginald adalah seekor kuda nil. Bukan kuda nil biasa yang Anda temukan sedang menguap malas di sungai berlumpur dalam dokumenter alam. Reginald adalah kuda nil urban, spesies (atau mungkin hanya individu yang sangat unik) yang tampaknya lebih menyukai ketenangan kontemplatif sebuah kolam renang pribadi berukuran sedang daripada hiruk pikuk alam liar. Kolam Reginald terletak persis di sebelah petak pasir tempat Kelvin berakar, sebuah pengaturan yang menurut Profesor Agam akan mendorong "pertukaran energi lintas-spesies yang bermanfaat." Sejauh ini, satu-satunya energi yang tampak bertukar adalah gelombang suara dari pemutar kaset portabel Reginald, yang hampir secara eksklusif memutar koleksi jazz fusion obskur dari akhir tahun 70-an.
+
+"Reginald, sobat," kata Profesor Agam pada suatu Selasa pagi yang lembap secara artifisial, sambil mengipasi dirinya dengan brosur perjalanan ke Antartika yang entah bagaimana berakhir di mejanya. "Bisakah kita sedikit menurunkan volume Isotope Collective? Kelvin tampaknya sedang dalam suasana hati yang introspektif hari ini."
+
+Reginald, yang sedang mengapung telentang dengan mata terpejam dan satu kaki mengetuk-ngetuk irama drum yang rumit di permukaan air, hanya mengeluarkan suara dengusan rendah yang bisa berarti apa saja mulai dari "Tentu, Profesor, segera" hingga "Jazz adalah ekspresi jiwa yang terbebaskan, jangan batasi aliranku, manusia." Profesor Agam memilih untuk menafsirkannya sebagai yang pertama, sebagian besar karena konfrontasi dengan kuda nil seberat dua ton sebelum sarapan tidak ada dalam agendanya.
+
+Yang *ada* dalam agendanya adalah masalah Kelvin yang semakin murung. "Dia tidak merespons terapi cahaya," gumam Profesor Agam sambil menatap grafik rumit di layarnya yang menampilkan tingkat klorofil Kelvin versus paparan simulasi matahari terbenam di Karibia. "Dia juga menolak sesi aromaterapi pinacolada minggu lalu. Aku mulai khawatir dia mengembangkan semacam… *ennui* palem."
+
+Di sudut kubah, sebuah alat penyiram otomatis yang tampak terlalu rumit untuk tugasnya yang sederhana—menyiram satu pohon kelapa—berkedip-kedip dengan lampu indikator berwarna jingga. Alat ini, yang dijuluki 'Hidrator 9000' oleh Profesor Agam dalam momen kreativitas yang kurang inspiratif, memiliki reputasi sedikit temperamental. Kadang-kadang ia menyiram tepat waktu, kadang-kadang menyiram pot kaktus di sebelahnya (yang secara konsisten memprotes perlakuan ini melalui duri yang tampak lebih tajam dari biasanya), dan pada satu kesempatan yang sangat membingungkan, ia mencoba menyiram topi jerami Profesor Agam saat ia sedang membungkuk untuk memeriksa kelembaban tanah. Topi itu, sebuah model 'Panama Pencerah' edisi terbatas dengan pita berwarna pelangi yang norak, masih sedikit lembap di bagian dalamnya. Profesor Agam menganggapnya sebagai fitur keamanan yang terlalu protektif.
+
+## Diagnosa Daun Kuning dan Dengusan Disonan
+
+Hari-hari berikutnya tidak membawa perbaikan pada kondisi Kelvin. Daun-daunnya terus menguning dengan kecepatan yang mengkhawatirkan, seperti metafora visual untuk harapan Profesor Agam yang memudar. Upaya untuk menghibur pohon itu semakin aneh. Profesor Agam mencoba membacakan puisi Vogon (yang secara universal dianggap sebagai bentuk penyiksaan terburuk ketiga di galaksi, meskipun Profesor Agam menemukannya secara kebetulan di bagian 'puisi inspirasional' di toko buku bekas), yang hanya mengakibatkan Kelvin menjatuhkan buah kelapa dengan bunyi gedebuk yang tidak menyenangkan tepat di samping kaki Profesor.
+
+"Tidak menghargai seni," keluh Profesor Agam, sambil menendang pelan buah kelapa itu. "Mungkin dia lebih suka sesuatu yang visual." Dia kemudian menghabiskan satu sore penuh mencoba mengatur pertunjukan wayang kulit menggunakan siluet potongan kardus berbentuk monyet dan kepiting, dengan narasi yang dia improvisasi tentang petualangan mereka mencari resep es kelapa muda terbaik di kepulauan Seribu. Kelvin tetap tidak terkesan, daun-daunnya terkulai seperti kumis basah.
+
+Sementara itu, perilaku Reginald menjadi semakin eksentrik. Dia mulai menolak makanan favoritnya (semangka utuh dan sesekali ember berisi selada romaine organik) dan menghabiskan lebih banyak waktu mendengarkan album solo pemain saksofon bass Swedia yang sangat tidak terkenal. Dengusannya menjadi lebih kompleks, lebih bernuansa, seolah-olah dia sedang mencoba mengomunikasikan teori-teori rumit tentang sinkopasi atau struktur harmoni modal.
+
+"Aku curiga ada sesuatu yang terjadi di antara mereka," Profesor Agam berteori kepada dirinya sendiri, sambil menyesap minuman yang dia sebut 'Teh Ketenangan Tropis' (yang pada dasarnya adalah air hangat dengan sedikit ekstrak vanila dan pewarna makanan biru). "Mungkin semacam… aliansi aneh. Pohon yang depresi dan kuda nil pencinta jazz. Kedengarannya seperti premis sitkom yang buruk."
+
+Narator cerita ini (yang identitasnya tetap menjadi misteri yang menyenangkan, mungkin seorang petugas kebersihan yang terlalu banyak membaca filsafat, atau mungkin AI yang mengelola sistem pendingin kubah) merasa perlu untuk menyela di sini. Profesor Agam, terlepas dari semua kejeniusannya yang tak terbantahkan dalam bidang botani eksentrik, memiliki kecenderungan untuk melihat konspirasi di tempat-tempat yang paling tidak mungkin. Pernah sekali dia yakin bahwa koleksi perangko langka miliknya dicuri oleh sindikat penguin internasional yang menyamar sebagai kurir pizza. Ternyata perangko itu hanya terselip di bawah sofa. Namun, kecurigaannya terhadap Kelvin dan Reginald kali ini memiliki dasar yang… yah, setidaknya lebih berakar (pun intended).
+
+Fokus Profesor Agam pada musik jazz Reginald, bagaimanapun, mungkin sedikit meleset dari sasaran. Sementara dengusan kuda nil itu memang semakin mirip improvisasi Miles Davis, ada hal lain yang luput dari perhatian sang profesor. Sesuatu yang berkaitan dengan tumpukan pipa PVC bekas dan gulungan selotip industri yang mulai menumpuk secara misterius di dekat tepi kolam Reginald pada malam hari, hanya untuk menghilang sebelum fajar menyingsing.
+
+Kemudian, Hidrator 9000 mulai bertingkah lebih aneh dari biasanya. Suatu pagi, alih-alih menyemprotkan air murni yang telah difilter tiga kali, alat itu mengeluarkan semburan soda jeruk hangat ke akar Kelvin. Pohon kelapa itu bereaksi dengan gemetar hebat yang hampir merontokkan semua buahnya.
+
+"Soda jeruk?" Profesor Agam berseru, berlari ke arah panel kontrol Hidrator 9000. "Ini keterlaluan! Aku secara spesifik memprogramnya untuk air mineral pegunungan Alpen dengan pH seimbang! Siapa yang berani mengutak-atik pengaturannya?" Matanya menyipit ke arah kolam Reginald, di mana sang kuda nil terlihat sedang asyik membaca majalah *Popular Mechanics* edisi lama, atau setidaknya memegangnya terbalik dengan ekspresi penuh konsentrasi.
+
+## Operasi Pencarian Makna yang Lebih Basah
+
+Keesokan paginya, bencana (atau setidaknya, ketidaknyamanan besar dalam skala laboratorium pribadi) melanda. Reginald hilang. Kolamnya kosong, hanya menyisakan genangan air berlumpur dan beberapa gelembung sisa yang meletup dengan sedih. Di dinding ubin putih di samping kolam, tertulis dengan lumpur cokelat tebal dalam gaya tulisan tangan yang surprisingly rapi untuk seekor kuda nil:
+
+*P. Agam,*
+*Pergi mencari makna yang lebih basah.*
+*Jangan tunggu makan malam.*
+*- R.*
+
+PS: *Tolong matikan Isotope Collective jika aku belum kembali jam 9.*
+
+Profesor Agam menatap catatan itu dengan campuran antara kepanikan dan kebingungan. "Makna yang lebih basah? Apa maksudnya itu? Apakah dia bergabung dengan sekte pemuja air? Atau mungkin dia hanya ingin kolam yang lebih besar?" Jantungnya berdebar. Reginald mungkin eksentrik, tapi dia adalah kuda nil yang bisa diandalkan. Biasanya.
+
+Pikiran Profesor Agam langsung melompat ke kesimpulan paling dramatis. "Penculikan! Pasti ini ulah sindikat perdagangan kuda nil ilegal yang sama yang mencoba menjualku ensiklopedia palsu tahun lalu! Atau mungkin… mungkin ini ada hubungannya dengan Kelvin!" Dia menoleh ke arah pohon kelapa itu, yang tampak lebih murung dari sebelumnya, seolah-olah kehilangan teman dengarnya.
+
+(Narator ingin menambahkan bahwa teori sindikat penguin internasional juga sempat terlintas di benak Profesor Agam, tetapi dengan cepat dikesampingkan karena kurangnya bukti berupa jejak kaki berselaput atau bau ikan yang mencurigakan).
+
+Berbekal topi jeraminya (yang sekarang terasa seperti helm pelindung terhadap ketidakpastian dunia), kaca pembesar antik warisan kakeknya (yang lebih sering digunakan untuk memeriksa semut di meja daripada petunjuk kejahatan), dan tekad yang goyah, Profesor Agam memulai Operasi Pencarian Makna yang Lebih Basah.
+
+Metode detektifnya, seperti yang telah disinggung, sangat dipengaruhi oleh novel misteri bergambar sampul norak yang dia koleksi. Dia mulai dengan menganalisis pola cipratan lumpur di sekitar kolam, menggambar diagram rumit di buku catatannya yang tidak berarti apa-apa bahkan bagi dirinya sendiri. "Hmm, sudut percikan ini menunjukkan kecepatan keluar minimal 3 kilometer per jam," gumamnya. "Dan ada jejak samar… aroma biskuit jahe?"
+
+Biskuit jahe adalah kelemahan Reginald selain jazz fusion. Mengikuti jejak remah yang nyaris tak terlihat (atau mungkin hanya serpihan tanah biasa yang imajinasinya tafsirkan sebagai remah), Profesor Agam menjelajahi sudut-sudut tersembunyi kubah geodesiknya yang ternyata jauh lebih luas dan aneh daripada yang terlihat dari luar. Dia melewati Ruang Simulasi Hutan Hujan Amazon (yang saat ini rusak dan hanya menampilkan pemandangan pantai berbatu di Skotlandia), menyusuri koridor yang dipenuhi rak-rak berisi toples acar eksperimental (acar mentimun rasa durian, acar bawang rasa kopi), dan bahkan tanpa sengaja masuk ke Gudang Proyek Gagal, tempat manekin flamingo berwarna merah muda pucat menatapnya dengan mata kosong dan prototipe mesin pembuat awan mini mengeluarkan kabut beraroma lavender.
+
+Tidak ada tanda-tanda Reginald. Profesor Agam mulai putus asa. Dia bahkan mencoba mewawancarai beberapa tanaman hias yang tampak paling bijaksana. "Permisi, Nona Lidah Mertua," sapanya pada tanaman Sansevieria yang tampak angkuh. "Apakah Anda melihat seekor kuda nil bertubuh besar, mungkin membawa pipa PVC, lewat sini sekitar… subuh tadi?" Tanaman itu, tentu saja, tetap diam membisu, mungkin karena memang tanaman, atau mungkin karena tersinggung dipanggil 'Nona'.
+
+## Konfrontasi di Panel Kontrol dan Hujan Buatan
+
+Setelah berjam-jam pencarian yang sia-sia dan beberapa kali hampir tersandung kabel listrik yang menjuntai sembarangan, Profesor Agam mendengar suara dengungan keras yang tidak biasa datang dari area pusat kubah, dekat tempat Kelvin berdiri. Diikuti oleh suara percikan air yang aneh dan sesekali bunyi 'klik' mekanis. Dengan hati-hati, dia mengintip dari balik rumpun bambu hias yang terlalu lebat.
+
+Pemandangan yang menyambutnya sungguh di luar dugaan. Di sana, di depan panel kontrol Hidrator 9000 yang terbuka lebar dengan kabel-kabel berwarna-warni menjuntai keluar seperti spaghetti logam, berdiri Reginald. Kuda nil itu tampak sangat fokus, memegang kunci inggris besar di mulutnya (dari mana dia mendapatkannya adalah misteri lain) dan sesekali menyenggol beberapa tombol dengan hidungnya yang besar. Beberapa pipa PVC baru terlihat terhubung secara serampangan ke saluran keluar utama Hidrator 9000, mengarah langsung ke kolam Reginald.
+
+"Reginald!" seru Profesor Agam, setengah lega, setengah marah. "Apa yang kau lakukan pada Hidrator 9000 ku yang malang? Dan apa maksud catatan 'makna yang lebih basah' itu?"
+
+Reginald menoleh, tampak sedikit terkejut. Dia meletakkan kunci inggris itu dengan hati-hati dan mengeluarkan serangkaian dengusan, geraman rendah, dan anggukan kepala yang kompleks. Profesor Agam, yang selama bertahun-tahun telah mengembangkan semacam kamus mental untuk 'bahasa' Reginald (meskipun akurasinya sering dipertanyakan, bahkan oleh dirinya sendiri), mencoba menafsirkannya.
+
+"Kau… bosan… dengan air tawar?" Profesor Agam bertanya, mengerutkan kening. Reginald mengangguk antusias. "Dan kau… mencoba… memodifikasi… sistem… untuk menyemprotkan… jus nanas dingin?" Reginald mengangguk lagi, lebih antusias, bahkan sedikit melompat-lompat (yang cukup mengkhawatirkan mengingat berat badannya). "Jus nanas? Dari semua hal? Mengapa jus nanas?" Dengusan Reginald berikutnya terdengar rumit, melibatkan nada tinggi dan getaran aneh. "Karena… rasanya… seperti liburan… di Bahama?" Profesor Agam menghela napas. Logika kuda nil memang sulit dipahami.
+
+"Dan Kelvin?" tanya Profesor Agam, menunjuk ke arah pohon kelapa yang tampak mengamati interaksi mereka dengan minat yang baru ditemukan. "Apa hubungannya dia dengan semua ini?"
+
+Reginald mengeluarkan dengusan lembut dan panjang, lalu menunjuk ke arah Kelvin dengan moncongnya. Dia kemudian membuat suara gemuruh rendah yang bergetar di udara.
+
+"Kelvin… berkomunikasi… denganmu?" Profesor Agam bertanya, tak percaya. Reginald mengangguk. "Melalui… getaran frekuensi rendah… yang hanya bisa didengar kuda nil… dan mungkin beberapa jenis tikus tanah?" Anggukan lagi. "Dan dia memberitahumu bahwa dia… bosan dengan semprotan artifisial… dan menginginkan… hujan… sungguhan?" Anggukan paling antusias sejauh ini.
+
+"Ini gila," gumam Profesor Agam. "Benar-benar gila. Aku punya pohon kelapa yang menginginkan cuaca Inggris dan kuda nil yang bercita-cita menjadi bartender tropis." Dia melangkah maju, berniat menghentikan Reginald sebelum kuda nil itu secara tidak sengaja mengubah seluruh kubah menjadi kolam jus nanas raksasa. "Reginald, hentikan ini! Kau bisa merusak seluruh sistem irigasi!"
+
+Saat Profesor Agam mengulurkan tangan untuk menekan tombol darurat di panel kontrol, dia tersandung kabel yang menjuntai. Kehilangan keseimbangan, dia melambai-lambaikan tangannya dengan panik, mencoba meraih pegangan. Satu-satunya hal yang berhasil dia raih adalah panel kontrol itu sendiri, dan secara tidak sengaja, topi jeraminya—topi 'Panama Pencerah' dengan pita norak dan chip mikrokontroler eksperimental yang tertanam—membentur keras serangkaian tombol dan sakelar yang tidak berlabel.
+
+Terjadi percikan api. Lampu-lampu di panel berkedip liar. Hidrator 9000 mengeluarkan suara mengerang seperti mesin cuci yang sekarat, lalu, dengan semburan hebat, ia mulai menyemprotkan cairan ke segala arah. Tapi bukan hanya air. Bukan hanya soda jeruk. Bukan hanya jus nanas. Itu adalah campuran kacau dari ketiganya, ditambah semburan air mineral bersoda yang entah dari mana asalnya, dan—secara ajaib—tetesan air dingin yang tampak dan terasa seperti hujan sungguhan, hasil kondensasi dari sistem pendingin kubah yang tiba-tiba bekerja terlalu keras akibat korsleting.
+
+## Epilog Basah dan Berbunga Nanas
+
+Kekacauan berlangsung selama beberapa menit. Profesor Agam basah kuyup, berdiri terpaku dengan ekspresi bingung di wajahnya. Reginald, sebaliknya, tampak sangat gembira. Dia berendam di kolamnya yang sekarang beraroma seperti koktail buah tropis yang terlalu manis, sesekali menyemburkan air mancur jus nanas-soda-jeruk dari lubang hidungnya.
+
+Dan Kelvin? Pohon kelapa itu tampak… bahagia. Untuk pertama kalinya dalam berminggu-minggu, daun-daunnya tidak terkulai. Dia bergoyang lembut di bawah siraman aneh itu, seolah-olah sedang menari mengikuti irama hujan buatan yang absurd. Warna hijau cerah mulai kembali ke pelepahnya.
+
+Ketika semprotan akhirnya mereda, meninggalkan kubah dalam keadaan lengket dan beraroma aneh, Profesor Agam menatap pemandangan itu. Reginald mengapung santai, mengenakan kacamata hitam entah dari mana (mungkin properti dari Gudang Proyek Gagal). Kelvin berdiri tegak, tampak segar kembali.
+
+"Hmm," kata Profesor Agam, sambil memeras air soda jeruk dari topi jeraminya. "Eksperimen yang… berhasil secara tak terduga. Mungkin sedikit modifikasi diperlukan, tapi intinya… tercapai." Dia mengabaikan fakta bahwa 'keberhasilan' ini murni karena kecelakaan dan malfungsi teknologi. Dalam benaknya (atau setidaknya, dalam narasi yang sekarang dia bangun), ini semua adalah bagian dari rencana induknya yang brilian untuk mengatasi *ennui* palem dan keinginan kuda nil akan variasi hidrasi.
+
+(Narator, sambil membersihkan genangan jus nanas dari keyboardnya, hanya bisa menggelengkan kepala dengan geli atas kemampuan Profesor Agam untuk merevisi kenyataan agar sesuai dengan egonya).
+
+Beberapa hari kemudian, kehidupan di kubah geodesik kembali ke semacam normalitas baru yang lengket. Hidrator 9000, setelah perbaikan darurat yang melibatkan banyak selotip dan beberapa doa kepada dewa pipa ledeng, sekarang memiliki opsi baru: 'Mode Tropis Kacau', yang sesekali menyemprotkan campuran aneh atas permintaan Reginald (yang dikomunikasikan melalui serangkaian dengusan terkalibrasi). Kelvin tampak puas, meskipun ada efek samping yang aneh: dia mulai menumbuhkan buah kelapa yang bentuknya samar-samar menyerupai nanas kecil. Profesor Agam menganggapnya sebagai 'evolusi adaptif yang menarik' dan mulai menulis makalah ilmiah tentang hal itu.
+
+Profesor Agam sendiri kembali menyibukkan diri dengan proyek-proyek barunya, sesekali bergumam tentang perlunya mencari psikiater spesialis kuda nil atau setidaknya kursus komunikasi antarspesies. Dia masih memakai topi jerami 'Panama Pencerah'-nya, meskipun sekarang sedikit penyok dan berbau samar seperti pembersih sirkuit. Dia tidak pernah tahu betapa pentingnya topi itu dalam menyelesaikan krisis terbaru di laboratoriumnya.
+
+Dan Reginald? Dia kembali menikmati jazz fusion-nya, meskipun sekarang dengan volume yang lebih sopan. Namun, jika Anda mengintip ke bawah permukaan kolamnya yang sekarang beraroma buah, Anda mungkin melihat kilatan cahaya biru samar dari perangkat elektronik kedap air dan beberapa diagram teknik yang disembunyikan dengan cerdik di balik batu hias. Makna yang lebih basah mungkin telah tercapai, tetapi sepertinya Reginald masih memiliki beberapa proyek rahasia lainnya. Mungkin sesuatu yang melibatkan propulsi hidro-jet dan rencana pensiun dini di Karibia. Tapi itu, tentu saja, adalah cerita untuk hari lain.
+
+---
+**Illustration:** "An eccentric, slightly overweight professor wearing a dented, rainbow-banded straw hat panics in front of a sparking, chaotic control panel labeled 'Hidrator 9000'. Next to him, a large hippopotamus wearing sunglasses floats blissfully in a small pool filled with orange and yellow liquid, casually holding a large wrench. In the center, a tall, grumpy-looking palm tree (Kelvin) is being showered by a malfunctioning sprinkler system spraying a bizarre mix of orange soda, pineapple juice, and fizzy water, while tiny pineapple-shaped coconuts start to grow on its branches. The setting is a giant, messy geodesic dome laboratory filled with strange plants and forgotten prototypes."

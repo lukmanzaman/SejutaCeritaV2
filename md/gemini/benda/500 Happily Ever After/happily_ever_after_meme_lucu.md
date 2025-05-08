@@ -1,0 +1,44 @@
+# Algoritma Kebahagiaan Kekal Piksel
+
+## Pernikahan dan Resolusi Resolusi Tinggi
+
+Bambang Hartono dan Siti Nurjanah baru saja mengikat janji suci, sebuah peristiwa yang biasanya ditandai dengan lemparan buket bunga, tangisan haru kerabat jauh yang bahkan namanya tidak mereka ingat, dan sumpah setia untuk saling menemani dalam suka dan duka hingga maut memisahkan—atau, dalam kasus Bambang dan Siti, hingga koneksi internet terputus di tengah unggahan krusial. Bagi mereka, "happily ever after" bukanlah sekadar konsep usang dari buku dongeng berdebu; itu adalah target kuantitatif, sebuah KPI (Key Performance Indicator) pernikahan yang harus dicapai dengan metrik yang jelas: menciptakan Meme Terlucu Sepanjang Masa™ yang akan menggoncang jagat maya dan membuat nama mereka terpatri abadi dalam sejarah humor digital.
+
+Narator kisah ini—yang mungkin saja adalah tetangga sebelah yang terlalu banyak minum kopi tubruk atau mungkin seekor capung yang kebetulan hinggap di jendela mereka—mencatat bahwa ambisi ini dianggap sangat wajar oleh kedua mempelai. Di dunia di mana nilai seseorang sering kali diukur dari jumlah *likes* dan *shares*, menjadikan supremasi meme sebagai fondasi kebahagiaan rumah tangga terdengar… yah, setidaknya lebih terukur daripada konsep abstrak seperti "cinta sejati". Mereka bahkan sudah menyiapkan papan skor digital di ruang tamu, lengkap dengan target *engagement rate* dan grafik pertumbuhan *follower*.
+
+## Ekspedisi Awal Menuju Puncak Viralitas
+
+Langkah pertama mereka adalah mengabadikan Schrödinger, kucing peliharaan mereka yang dinamai demikian bukan karena pemahaman mendalam tentang fisika kuantum, melainkan karena kucing itu punya kebiasaan menghilang entah ke mana tepat saat waktu makan malam tiba. Foto Schrödinger dengan ekspresi bingung sambil mengenakan topi kerucut dari kertas koran diharapkan menjadi gebrakan awal. Hasilnya? Tiga *likes* (dari Bambang, Siti, dan akun *spam* penjual obat peninggi badan) dan satu komentar dari bibi jauh Siti yang bertanya, "Kasihan kucingnya, kok kurus begitu?" Jelas, dunia belum siap untuk kejeniusan mereka.
+
+Merasa butuh pencerahan, mereka sowan ke Pak RT Wibowo, seorang pria paruh baya yang kebijaksanaannya setara dengan kemampuannya memenangkan lomba makan kerupuk tingkat RW tiga tahun berturut-turut. "Pak RT," ujar Bambang dengan nada serius, seolah sedang membahas strategi pertahanan negara, "bagaimana cara menjaga api asmara—maksud saya, *engagement*—tetap membara dalam rumah tangga?"
+
+Pak RT, sambil mengelus kumisnya yang tebalnya menyaingi kamus besar Bahasa Indonesia, menjawab dengan petuah klasik, "Kuncinya komunikasi, Nang. Saling terbuka. Beri kejutan-kejutan kecil."
+
+Bambang dan Siti bertukar pandang penuh arti. Komunikasi terbuka? Kejutan kecil? Tentu saja! Mereka harus membuat meme kejutan yang sangat komunikatif tentang… api! Ide brilian! Malam itu, dapur mereka menjadi saksi bisu upaya pembuatan meme "Api Asmara Literal" yang melibatkan roti bakar berbentuk hati, lilin aromaterapi, dan tabung gas elpiji tiga kilogram yang—secara tak terduga dan sama sekali tidak lucu saat kejadian—bocor. Meme yang dihasilkan memang viral sesaat: foto dapur gosong dengan *caption* "Ketika cinta terlalu membara #RelationshipGoals #DamkarMana". Namun, jenis viralitas yang membuat petugas pemadam kebakaran datang sambil geleng-geleng kepala bukanlah yang mereka impikan.
+
+## Perang Dingin Konten Kreatif
+
+Masalah diperparah oleh kehadiran Agus dan Maimunah, tetangga sebelah yang juga mengidap sindrom obsesi-meme-akut. Persaingan antara dua keluarga ini lebih sengit daripada debat kusir tentang rasa Indomie terenak. Mereka saling menyabotase properti foto—Agus pernah mengganti gula di dapur Bambang dengan garam tepat sebelum Siti membuat konten video tutorial *dalgona coffee*; Maimunah membalas dengan menempelkan stiker "Dijual Cepat BU" di dahi patung taman berbentuk flamingo milik Agus yang selalu dijadikan latar belakang meme andalannya. Fokus cerita seolah bergeser pada persaingan konyol ini, membuat kita lupa bahwa inti masalahnya adalah definisi "happily ever after" yang sudah melenceng jauh dari rel kewarasan.
+
+Bambang dan Siti mencoba segala format: GIF perulangan Schrödinger yang mencoba menangkap titik laser, komik strip absurd tentang kehidupan sehari-hari yang melibatkan percakapan filosofis dengan tukang sayur keliling, bahkan video *lip-sync* lagu dangdut koplo dengan filter wajah alien. Setiap upaya berakhir dengan kegagalan yang semakin inventif. Meme mereka tentang pentingnya membayar iuran keamanan RT, misalnya, secara tak terduga membuat Pak RT Wibowo menjadi selebgram lokal dengan julukan "Bapak Keamanan Viral", lengkap dengan *endorsement* produk siskamling. Semua orang terkenal, kecuali Bambang dan Siti.
+
+## Epifani Bebek Bertopi dan Makna Engagement
+
+Titik balik terjadi pada suatu sore yang cerah ketika mereka sedang mencoba membuat meme melibatkan seekor bebek tetangga yang berhasil mereka pakaikan topi fedora mini. Proyek ini berjudul ambisius: "Bebek Detektif Mengungkap Misteri Rumput yang Lebih Hijau di Sebelah". Di tengah kekacauan menangkap bebek yang tampaknya tidak menghargai nilai seni fotografi, terjadi kesalahpahaman kolosal di grup WhatsApp kompleks mengenai kata "engagement". Bambang, yang mencoba mempromosikan akun meme mereka, menulis, "Mohon *engagement*-nya ya Bapak-Ibu!". Ini ditanggapi oleh Bu RT dengan, "Wah selamat ya Bambang dan Siti! Akhirnya *tunangan* juga! Kapan acaranya?"
+
+Seluruh kompleks gempar. Ucapan selamat membanjir. Ada yang menawarkan jasa katering, ada yang menyarankan vendor dekorasi. Di tengah kepanikan menjelaskan bahwa "engagement" yang dimaksud adalah interaksi media sosial, bukan pertunangan (lagi pula, mereka sudah menikah!), dan sambil terus dikejar bebek bertopi yang marah, Bambang dan Siti mengalami momen pencerahan. Mungkin… mungkin saja… kebahagiaan itu tidak diukur dari jumlah *retweet* atau berapa banyak orang asing yang tertawa melihat foto kucing mereka.
+
+Informasi baru ini datang seperti efek kaleidoskop, mengubah seluruh pandangan mereka. Semua usaha, semua persaingan, semua stres mengejar viralitas, tiba-tiba terasa… hampa. Dan sangat, sangat konyol.
+
+Ironisnya, tanpa mereka sadari, rekaman CCTV pos satpam yang menangkap momen paling memalukan mereka—ketika mereka berdua, dalam balutan kostum pisang sisa proyek meme gagal lainnya, panik mencoba menangkap Schrödinger yang kabur melintasi lapangan voli kompleks—telah bocor. Video berjudul "Invasi Pisang Mengejar Kucing Ninja" itu viral dengan sendirinya, ditonton jutaan kali, diremix menjadi lagu tekno, dan bahkan dianalisis oleh pakar perilaku hewan di televisi nasional. Mereka mencapai puncak viralitas justru saat mereka tidak menginginkannya.
+
+## Menemukan Kebahagiaan dalam Ketidakjelasan Piksel
+
+Bambang dan Siti memutuskan untuk pensiun dini dari kancah permeman duniawi. Papan skor digital di ruang tamu mereka kini menampilkan resep gulai kambing favorit Siti. Mereka mulai menikmati hal-hal kecil: secangkir teh hangat di pagi hari, pertengkaran sepele tentang siapa yang giliran membuang sampah, dan tentu saja, kejenakaan alami Schrödinger yang tetap misterius.
+
+Anehnya, kehidupan normal mereka (jika bisa disebut normal) terus menghasilkan momen-momen absurd yang menjadi legenda lokal. Seperti ketika Bambang mencoba memperbaiki talang air dan malah berakhir terjebak di atap bersama seekor musang yang ramah, atau ketika Siti secara tidak sengaja memenangkan lomba menghias tumpeng tingkat kelurahan dengan tumpeng minimalis yang hanya terdiri dari satu kerucut nasi putih polos ("Ini adalah representasi kesederhanaan," jelasnya pada juri yang bingung).
+
+Mereka menemukan "happily ever after" mereka bukan dalam gemerlap ketenaran digital, tetapi dalam kekacauan kecil sehari-hari yang mereka hadapi bersama. Mereka mungkin tidak lagi mengejar meme terlucu, tetapi entah bagaimana, hidup mereka sendiri telah menjadi meme terbaik. Agus dan Maimunah? Kabar terakhir menyebutkan mereka sedang mengikuti *bootcamp* intensif "Menjadi Influencer Viral dalam 7 Hari" di Puncak, dan tampak semakin stres setiap harinya. Bambang dan Siti hanya bisa tersenyum simpul, lalu kembali berdebat tentang apakah Schrödinger benar-benar bisa membuka kulkas sendiri atau tidak. Kebahagiaan, tampaknya, memang sesuatu yang sangat personal dan sering kali, tidak masuk akal.
+
+---
+**Illustration:** "A slightly frazzled couple, Bambang and Siti, wearing matching banana costumes, frantically chasing a blurry, fast-moving cat (Schrödinger) across a suburban volleyball court. In the background, a security guard in a CCTV booth is seen laughing hysterically. The overall style should be cartoonish and absurd, capturing the chaotic energy of the moment."

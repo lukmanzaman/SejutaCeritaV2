@@ -1,0 +1,114 @@
+# Frekuensi Serat Kayu Jati Belanda
+
+## Studio Beraroma Api Unggun
+
+Stasiun Radio Suara Tungku 7.8 FM bukanlah mercusuar jurnalisme investigatif, bukan pula pemandu sorak budaya populer terkini. Ia adalah, secara harfiah dan kiasan, sebuah anomali yang hangat dan berderak di pinggiran kota yang terlalu sibuk melupakan keberadaannya. Terletak di bangunan bekas gudang arang yang direnovasi seadanya—kata "renovasi" di sini digunakan dengan sangat longgar, lebih mirip sekumpulan tambalan optimis pada struktur yang pasrah—studio ini memiliki satu keunikan fundamental: sebagian besar operasionalnya, dari pemancar hingga mesin kopi otomatis (yang sering salah menyeduh air rendaman kaus kaki), ditenagai oleh sebuah generator uap mini yang rewel dan sangat pemilih soal bahan bakarnya. Bahan bakar tersebut, tentu saja, adalah kayu bakar.
+
+Mengawasi kerajaan kecil berasap ini adalah Pak Bambang Batok, seorang pria paruh baya dengan kumis lebat yang tampaknya memiliki kehidupannya sendiri, sering terlihat berkedut mengikuti irama derak kayu di tungku. Pak Bambang bukanlah manajer stasiun radio pada umumnya. Minatnya pada rating pendengar berada jauh di bawah kepeduliannya pada nilai kalor per kilogram kayu mahoni dibandingkan dengan kayu sengon laut pada hari mendung. Diskusi dengannya tentang strategi pemrograman seringkali berbelok menjadi kuliah dadakan tentang teknik pengeringan kayu optimal atau teori konspirasi tentang kartel kayu bakar internasional yang diam-diam mengendalikan harga pasar gambut. Di mejanya, di antara tumpukan naskah drama radio yang belum dibaca dan tagihan listrik generator cadangan (yang hampir tak pernah dipakai karena dianggap "kurang berjiwa"), tergeletak higrometer kayu digital dan beberapa sampel kayu eksotis yang ia tatap dengan intensitas seorang ahli permata memeriksa berlian langka.
+
+Tim inti Pak Bambang—jika sekumpulan individu eksentrik yang kebetulan bekerja di tempat yang sama bisa disebut tim—terdiri dari:
+
+Pertama, Wawan Warbler, sang maestro efek suara. Wawan adalah seorang jenius auditif yang terperangkap dalam tubuh pria kurus berkacamata tebal yang selalu mencium bau asap samar. Dia bisa menirukan suara apa saja, mulai dari kepakan sayap kolibri yang sedang patah hati hingga gemuruh perut seekor badak yang baru saja menyantap tiga porsi acar lobak. Sumber inspirasi utamanya? Tumpukan kayu bakar di belakang studio. Dia memiliki koleksi pribadi ranting, serpihan, dan batang kayu dari berbagai jenis dan tingkat kekeringan, yang ia "mainkan" dengan berbagai alat—disikat, diketuk, dipatahkan, digesek—untuk menciptakan lanskap suara yang kaya dan, seringkali, membingungkan. “Setiap kayu punya jiwanya sendiri, Pak,” katanya suatu kali pada Pak Bambang, “dan jiwa kayu pinus terdengar sangat berbeda saat basah kuyup dibandingkan saat merindukan hujan.” Pak Bambang hanya mengangguk, lebih tertarik pada potensi pembakaran kayu pinus basah tersebut.
+
+Kedua, Melati Melolong, aktris suara primadona stasiun. Dengan suara yang mampu menggetarkan gelas air dari jarak sepuluh meter dan jangkauan emosi dari bisikan paling lirih hingga jeritan histeris yang bisa memecahkan kaca jendela (jika saja jendela studio tidak terbuat dari akrilik tebal bekas penutup akuarium), Melati adalah bintang tak terbantahkan dari drama radio andalan Suara Tungku, "Dendang Serpihan Cemara". Sayangnya, bakat dramatisnya sering berbenturan dengan realisme obsesif Wawan. “Wawan, sayang,” Melati pernah berkata dengan nada sabar yang dipaksakan, suaranya bergetar penuh vibrato, “ketika naskah bilang ‘pintu terbanting keras’, aku membayangkan kemarahan yang membahana, bukan suara… dahan randu jatuh menimpa tumpukan kompos basah.” Wawan, tanpa mengalihkan pandangan dari sepotong kayu jati yang sedang digergajinya perlahan dengan kikir kuku, hanya bergumam, “Tapi itu suara yang paling akurat secara fisik.” Hubungan mereka adalah perpaduan antara kekaguman artistik dan iritasi kronis, diperparah oleh fakta bahwa Melati memiliki alergi ringan terhadap serbuk gergaji, yang berarti sebagian besar sesi rekaman diiringi oleh dengusan tertahan dan mata berair.
+
+Ketiga, Joko Jingle, penulis naskah residen. Joko adalah seorang penyair frustrasi yang menemukan pelipur lara (dan sumber pendapatan yang tidak menentu, kadang dibayar dengan karung kayu bakar kualitas menengah) dalam menulis skrip untuk Suara Tungku. Karyanya cenderung berada di antara dua ekstrem: metafora kayu yang begitu dalam dan berlapis hingga maknanya hilang di kedalaman hutan filsafat, atau dialog yang begitu literal tentang proses penebangan dan penggergajian hingga terdengar seperti manual instruksi mesin pemotong kayu. Episode terbarunya, yang sedang dalam produksi, berjudul "Ketika Akar Berbisik Rindu Pada Ranting". Pak Bambang menyukainya karena secara akurat menggambarkan proses penyerapan air oleh sistem akar pohon ek. Melati menyukainya karena memberinya kesempatan untuk melolongkan monolog sepanjang lima menit sebagai "roh pohon yang kesepian". Wawan… yah, Wawan sedang sibuk mencoba menciptakan suara akar yang berbisik.
+
+## Krisis Kayu Bakar dan Suara Misterius
+
+Masalah dimulai pada suatu Selasa pagi yang cerah dan berbau asap seperti biasa. Pasokan kayu bakar mahoni andalan Pak Bambang, yang terkenal dengan nyala apinya yang stabil dan aroma maskulin yang samar, tiba-tiba habis. Pemasok langganannya, seorang pria bernama Pak Sardi Serat Halus yang berkomunikasi hanya melalui telegram berkode sandi berbasis jenis pohon, mengirimkan pesan singkat: "MAHONI KOSONG. STOK BARU: KAYU JATI BELANDA HIBRIDA. AROMA UNIK. NILAI KALOR VARIABEL. HATI-HATI JAMUR UNGU."
+
+Pak Bambang menatap telegram itu dengan kening berkerut. "Jati Belanda Hibrida? Jamur Ungu?" gumamnya pada kumisnya, yang tampak bergetar cemas. "Ini tidak ada dalam katalog saya." Namun, tanpa pilihan lain, satu truk penuh kayu berwarna pucat dengan guratan aneh dan bercak-bercak kecil berwarna ungu kehitaman tiba sore itu. Kayu itu terasa lebih ringan dari mahoni, dan ketika sepotong dilemparkan ke tungku generator, ia terbakar dengan nyala api biru kehijauan yang tidak stabil dan mengeluarkan suara desisan pelan yang aneh, seperti ribuan serangga kecil sedang bergosip.
+
+Di studio rekaman, efek dari kayu bakar baru ini segera terasa. Wawan, yang biasanya mampu mengendalikan setiap desibel suara di ruangannya, mulai mendengar anomali. Saat Melati sedang merekam dialog puncak sebagai pohon cemara yang meratapi nasibnya ditebang ("Oh, kejamnya gergaji besi! Memisahkan aku dari tanah ibuku!"), sebuah suara latar yang samar namun persisten terekam. Bukan suara dengungan listrik biasa, bukan pula suara truk sampah dari kejauhan. Itu adalah suara getaran bernada rendah yang naik turun secara tidak teratur, seperti dengungan lebah raksasa yang sedang bermeditasi atau… mungkin suara akar yang benar-benar berbisik?
+
+"Wawan, apa itu?" tanya Melati, menghentikan lolongannya, matanya menyipit ke arah mikrofon seolah-olah benda itu baru saja menghinanya.
+
+Wawan melepas headphone-nya, wajahnya pucat. "Aku tidak tahu, Mel. Tidak ada dalam skrip efek suara saya." Dia memutar ulang rekaman itu. Suara itu ada di sana, samar tapi jelas, berkelok-kelok di bawah suara Melati seperti sungai bawah tanah yang misterius. "Mungkin gangguan frekuensi dari… entahlah, pemancar radio tetangga?"
+
+Tapi Suara Tungku 7.8 FM tidak punya tetangga dalam radius lima kilometer, kecuali beberapa sapi yang tampaknya tidak memiliki minat pada penyiaran radio.
+
+Sementara itu, Joko Jingle, terinspirasi oleh aroma unik kayu bakar baru yang memenuhi studio (campuran antara vanili, tanah basah, dan sedikit bau kaus kaki olahraga lama), mulai merevisi naskahnya secara drastis. Dialog tentang kerinduan akar kini melibatkan referensi pada "simfoni miselium ungu" dan "resonansi serat trans-dimensi". Pak Bambang, yang kebetulan membaca draf revisi sambil memeriksa suhu tungku, mengangguk setuju. "Ya, ya, miselium ungu. Pak Sardi menyebutkan jamur ungu. Mungkin Joko menangkap sesuatu yang penting di sini. Mungkin jamur ini meningkatkan konduktivitas termal kayu?"
+
+Keesokan harinya, masalah bertambah. Satu-satunya pendengar setia stasiun yang diketahui, Nenek Rondong yang tinggal di sebuah gubuk terpencil di balik Bukit Jengkol, menelepon melalui saluran telepon darurat bertenaga engkol yang dipasang Pak Bambang bertahun-tahun lalu (sebagai bagian dari "paket kesetiaan pendengar premium"). Suara Nenek Rondong, biasanya serak dan penuh kritik konstruktif ("Drama kemarin kurang garam, Cu. Dan suara kudanya lebih mirip keledai sakit gigi."), kini terdengar panik.
+
+"Bambang! Bambang, kau dengar aku?" suaranya berderak di speaker. "Ada yang aneh dengan siaranmu! Suara-suara itu… suara-suara kayu itu… mereka bicara padaku!"
+
+Pak Bambang, yang sedang sibuk mengukur tingkat kelembaban sepotong Jati Belanda Hibrida, mendengus. "Nenek, ini drama radio. Tentu saja ada suara-suara. Itu intinya."
+
+"Bukan suara aktornya, Bambang! Suara kayunya! Kayu yang kau bakar itu! Mereka bilang… mereka bilang mereka tidak suka direbus!"
+
+Terjadi keheningan sejenak di studio, hanya dipecah oleh desisan kayu bakar baru dari generator di ruang sebelah. Wawan dan Melati saling pandang. Joko berhenti mengetik.
+
+"Direbus?" ulang Pak Bambang, bingung. "Nek, ini generator uap, bukan panci presto. Prinsip kerjanya berbeda."
+
+"Mereka tidak peduli prinsip kerjamu, Bambang! Mereka hanya tahu mereka basah dan panas dan tidak suka! Mereka bilang… mereka akan membalas!" Telepon mati dengan bunyi klik keras, diikuti suara engkol yang diputar panik dari seberang.
+
+Pak Bambang meletakkan gagang telepon perlahan. "Nenek Rondong sepertinya perlu menambah dosis vitaminnya," gumamnya, meskipun sehelai rambut di kumisnya tampak berdiri sedikit lebih tegak dari biasanya. Narator cerita ini, yang mungkin saja adalah Wawan yang sedang terlalu banyak menghirup asap Jati Belanda atau mungkin entitas lain yang gemar melihat kebingungan manusia, memilih untuk tidak mengomentari kewarasan Nenek Rondong lebih jauh, lebih tertarik pada bagaimana pola jamur ungu di kayu bakar itu tampak berubah bentuk setiap kali generator mendesis keras.
+
+## Eskalasi Auditif dan Obsesi Lignin
+
+Hari-hari berikutnya di Suara Tungku 7.8 FM dipenuhi ketegangan yang bisa diiris dengan gergaji tumpul. Suara getaran misterius dalam rekaman semakin keras dan kompleks. Kadang terdengar seperti paduan suara biksu Gregorian yang menyanyikan daftar belanjaan dalam bahasa Latin yang buruk, kadang seperti simfoni perkusi yang dimainkan oleh sekawanan tupai hiperaktif pada instrumen yang terbuat dari kaleng biskuit kosong dan tulang ikan.
+
+Wawan Warbler terobsesi. Dia menghabiskan waktu berjam-jam di ruang efek suara, tidak lagi mencoba meniru suara dunia luar, tetapi mencoba mengisolasi dan memahami suara aneh dari dalam studio. Dia memasang mikrofon kontak langsung pada batang-batang Jati Belanda Hibrida, menempelkan stetoskop ke dinding ruang generator, bahkan mencoba berkomunikasi dengan suara itu menggunakan serangkaian klik dan gesekan kayu yang rumit. "Saya pikir saya mulai mengerti polanya," bisiknya pada Melati suatu sore, matanya bersinar di balik kacamata tebalnya. "Ini bukan kebisingan acak. Ini semacam… bahasa."
+
+Melati, yang alerginya semakin parah akibat serbuk kayu baru yang tampaknya lebih agresif, hanya mendengus skeptis. "Bahasa? Wawan, itu mungkin hanya suara perutmu keroncongan. Kapan terakhir kali kau makan sesuatu selain keripik kayu manis?" Namun, diam-diam, dia mulai memperhatikan bahwa vibrato alaminya terkadang tampak selaras secara aneh dengan dengungan latar belakang saat dia berlatih dialog.
+
+Pak Bambang, di sisi lain, mengembangkan teorinya sendiri. Dia yakin jamur ungu pada kayu Jati Belanda Hibrida adalah kuncinya. Bukan karena jamur itu berkomunikasi, tentu saja tidak. Itu konyol. Tapi karena jamur itu, menurut hipotesis terbarunya yang melibatkan grafik rumit dan perhitungan termodinamika yang meragukan, berinteraksi dengan gelombang radio dari pemancar, menciptakan semacam "resonansi lignin harmonik" yang menghasilkan suara aneh sebagai produk sampingan. Dia mulai mengumpulkan sampel jamur, mengeringkannya di bawah lampu meja, dan mencoba mengekstrak "esensi frekuensi"-nya menggunakan blender dapur tua. Hasilnya sebagian besar adalah bubur ungu berbau aneh yang membuat mesin kopi otomatis mogok selama dua hari. Detail kecil ini, sebuah blender dapur penuh bubur jamur ungu, tampak begitu sepele di tengah kekacauan produksi drama radio, namun entah bagaimana terasa penting, seperti sekrup longgar di mesin yang sangat kompleks.
+
+Joko Jingle, tenggelam dalam revisi naskahnya, menghasilkan karya yang semakin mendekati manifesto surealis. Drama "Ketika Akar Berbisik Rindu Pada Ranting" kini menampilkan karakter baru: Duta Besar Miselium Antargalaksi, yang dialognya sepenuhnya terdiri dari deskripsi pola pertumbuhan jamur dan keluhan tentang kelembaban udara yang tidak ideal. Joko bersikeras ini adalah puncak pencapaian artistiknya. Yang lain curiga dia terlalu banyak mencicipi bubur jamur ungu Pak Bambang.
+
+Sementara itu, Nenek Rondong terus menelepon setiap hari, laporannya semakin mendesak dan aneh. "Kayu-kayu itu sedang menyusun rencana, Bambang! Mereka bilang sesuatu tentang 'koordinasi serat' dan 'pembalasan termal'! Mereka tahu kau punya blender!"
+
+"Bagaimana mereka tahu saya punya blender?" tanya Pak Bambang curiga, melirik blender di mejanya.
+
+"Mereka dengar lewat radio! Gelombang udaramu itu seperti jalan tol informasi buat mereka!" seru Nenek Rondong sebelum sambungan kembali terputus dengan suara engkol panik.
+
+Pak Bambang mulai merasa tidak nyaman. Dia memerintahkan Wawan untuk memasang filter suara tambahan pada mikrofon, mencoba menyaring dengungan aneh itu. Tapi suara itu seolah menembus filter, bahkan terkadang terdengar lebih jelas. Dia juga mencoba mengganti kayu bakar dengan sisa-sisa kayu sengon laut lama, tetapi generator langsung batuk-batuk dan mengeluarkan asap hitam pekat, seolah-olah menolak bahan bakar inferior setelah merasakan "kemewahan" Jati Belanda Hibrida. Stasiun radio itu tampaknya telah kecanduan kayu bakar misterius tersebut.
+
+## Siaran Langsung Simfoni Serat
+
+Malam siaran langsung episode terbaru "Ketika Akar Berbisik Rindu Pada Ranting" tiba dengan atmosfer yang tegang. Udara di studio terasa berat, sarat dengan aroma Jati Belanda Hibrida, serbuk gergaji, dan kepanikan yang samar. Pak Bambang mondar-mandir di ruang kontrol, memelototi pengukur suhu generator seolah itu adalah musuh pribadi. Joko Jingle duduk di sudut, memeluk naskahnya yang tebal sambil menggumamkan dialog tentang spora. Melati Melolong mencoba melakukan latihan vokal, tetapi suaranya terus-menerus disela oleh dengungan latar yang kini terdengar seperti paduan suara ribuan gergaji mesin mini yang sedang menyanyikan lagu mars.
+
+Wawan Warbler berada di puncak permainannya, atau mungkin di ambang kegilaan. Dia telah menyiapkan rangkaian instrumen kayu baru yang kompleks di sekitar mikrofon efek suaranya: potongan Jati Belanda Hibrida digantung seperti gamelan, serpihan kayu ditata seperti tuts piano darurat, dan sebatang kayu besar dengan pola jamur ungu paling pekat diletakkan di tengah, dikelilingi oleh mikrofon sensitif. Dia tampak seperti seorang dirigen yang bersiap memimpin orkestra paling aneh di dunia.
+
+"Lima menit mengudara," umumkan Pak Bambang lewat interkom, suaranya tegang.
+
+"Wawan, suara apa itu?" tanya Melati, menunjuk ke batang kayu berjamur ungu yang tampak bergetar pelan dengan sendirinya.
+
+"Itu… uh… resonansi pra-pertunjukan," jawab Wawan, menyeka keringat di dahinya. "Atau mungkin hanya getaran dari generator." Narator cerita ini, yang kini merasa sedikit pusing karena aroma di studio, diam-diam bertanya-tanya apakah Wawan benar-benar tahu apa yang terjadi, atau apakah dia hanya menunggangi gelombang kekacauan sonik ini.
+
+Saat lampu "ON AIR" menyala merah, Melati mengambil napas dalam-dalam dan mulai membacakan monolog pembuka sebagai Roh Pohon Cemara. Suaranya megah dan penuh perasaan seperti biasa. Namun, di bawahnya, dengungan itu dimulai. Kali ini, tidak samar. Kali ini, keras dan jelas. Itu bukan lagi sekadar getaran; itu adalah rangkaian nada yang kompleks, melodi yang aneh dan hipnotik yang tampaknya merespons langsung pada suara Melati.
+
+Wawan, dengan mata terbelalak, mulai "memainkan" instrumen kayunya, bukan untuk menciptakan efek suara yang direncanakan, tetapi untuk berinteraksi dengan melodi aneh itu. Dia mengetuk, menggesek, mematahkan serpihan kayu, dan suara-suara itu menyatu dengan dengungan misterius, menciptakan simfoni yang benar-benar asing dan surealis.
+
+Di ruang kontrol, Pak Bambang menatap meteran audio dengan ngeri. Level suara melampaui batas aman, tetapi bukan karena suara Melati atau efek Wawan. Itu adalah suara aneh itu, suara kayu yang "berbicara".
+
+Tiba-tiba, telepon darurat Nenek Rondong berdering nyaring. Pak Bambang mengangkatnya. "Nek! Apa lagi sek—"
+
+"MEREKA MENYUKAINYA, BAMBANG!" teriak Nenek Rondong, suaranya penuh kegembiraan yang aneh. "Mereka suka musiknya! Terutama bagian Melati tentang kerinduan! Mereka bilang itu sangat menyentuh inti serat mereka!"
+
+Di studio, sesuatu yang lebih aneh terjadi. Saat Melati mencapai bagian dialog tentang "simfoni miselium ungu" yang ditulis Joko, batang kayu berjamur ungu di depan Wawan mulai bersinar lembut dengan cahaya ungu kehijauan. Dan suara dengungan itu berubah menjadi sesuatu yang menyerupai… nyanyian? Paduan suara yang harmonis dan kompleks dalam bahasa yang tidak dikenal, tetapi entah bagaimana terdengar sangat kuno dan penuh makna.
+
+Wawan menjatuhkan alat gesek kayunya, terpana. Melati berhenti bicara, mulutnya ternganga. Joko Jingle melompat dari kursinya, berseru, "Saya tahu! Saya tahu itu bukan sekadar metafora!"
+
+Siaran langsung "Ketika Akar Berbisik Rindu Pada Ranting" berubah menjadi konser improvisasi antara aktris suara, penata suara yang kebingungan, dan sekelompok kayu bakar Jati Belanda Hibrida yang tampaknya memiliki kesadaran kolektif dan apresiasi terhadap seni pertunjukan. Suara itu mengalir keluar dari pemancar Suara Tungku 7.8 FM, bukan hanya menjangkau Nenek Rondong, tetapi juga, entah bagaimana, menjangkau pendengar lain yang tidak pernah mereka ketahui—orang-orang yang secara kebetulan menyetel frekuensi aneh itu, tertarik oleh suara yang tidak seperti apa pun yang pernah mereka dengar.
+
+## Gema di Gelombang Udara dan Pertanyaan Lignin
+
+Keesokan paginya, Stasiun Radio Suara Tungku 7.8 FM menjadi sensasi lokal, bahkan mungkin regional. Telepon berdering tanpa henti, bukan dari Nenek Rondong (yang kini mengirim telegram ucapan selamat yang ditandatangani "Atas Nama Komite Kayu Jati Belanda"), tetapi dari orang-orang yang mengaku mendengar "konser kayu" tadi malam. Beberapa terpesona, beberapa ketakutan, beberapa ingin tahu di mana bisa membeli CD-nya.
+
+Pak Bambang Batok mendapati dirinya dalam posisi yang aneh. Dia bukan lagi hanya manajer stasiun radio kecil; dia adalah penjaga gerbang fenomena sonik kayu. Dia mulai memberikan wawancara (dengan hati-hati menghindari kata "berbicara" saat merujuk pada kayu), berbicara tentang "fenomena resonansi bio-akustik yang unik" dan "potensi energi terbarukan dari frekuensi lignin". Dia bahkan mulai merencanakan festival musik kayu tahunan. Obsesinya pada kayu bakar telah mencapai tingkat yang baru dan jauh lebih aneh. Blender berisi bubur jamur ungu kini dipajang di lobi sebagai "artefak kunci penemuan". Apakah ini bukti kejeniusannya atau hanya kebetulan yang beruntung? Cerita ini, seperti pola serat kayu, menolak memberikan jawaban sederhana.
+
+Wawan Warbler menjadi selebriti di kalangan audiophile eksperimental. Dia menerima tawaran untuk membuat soundtrack film menggunakan hanya suara kayu dan mulai mengembangkan "Bahasa Kayu Terpadu" berdasarkan analisisnya terhadap suara Jati Belanda Hibrida. Dia masih belum yakin apakah dia berkomunikasi dengan kayu atau hanya menafsirkan suara acak dengan sangat kreatif, tapi dia terlalu sibuk menikmati perhatian itu untuk terlalu memikirkannya.
+
+Melati Melolong, setelah mengatasi alerginya (mungkin karena paparan terus-menerus atau mungkin karena kayu itu "memutuskan" untuk tidak membuatnya bersin lagi), menemukan ceruk baru. Dia mulai berspesialisasi dalam "interpretasi vokal lintas spesies", mencoba menyanyikan opera dalam "bahasa" kayu, lumut, dan bahkan, pada satu kesempatan yang agak disesalkan, jamur tiram.
+
+Joko Jingle akhirnya mendapatkan pengakuan yang didambakannya. Naskahnya dipuji sebagai karya visioner yang secara profetik menangkap esensi komunikasi antar-kingdom. Dia sedang mengerjakan sekuel epik, "Pembalasan Serat: Ketika Tungku Menjadi Takhta", yang melibatkan plot rumit tentang politik kayu dan perang saudara antara faksi mahoni dan jati belanda.
+
+Namun, di tengah semua ketenaran baru ini, sebuah pertanyaan menggantung di udara berasap Suara Tungku 7.8 FM, sama persistennya dengan dengungan samar yang terkadang masih terdengar dari tumpukan kayu bakar di belakang studio. Apakah kayu itu benar-benar hidup dan berkomunikasi? Ataukah semua itu hanyalah produk dari kombinasi aneh antara kayu eksotis, generator uap rewel, akustik studio yang buruk, dan imajinasi kolektif yang terlalu aktif dari sekelompok orang eksentrik? Mungkin Nenek Rondong benar. Mungkin juga Pak Bambang benar tentang resonansi lignin. Atau mungkin Wawan, dalam obsesinya, tanpa sadar menciptakan suara itu sendiri.
+
+Narator cerita ini, yang merasa sudah waktunya untuk mencari udara segar, memilih untuk membiarkan pertanyaan itu menggantung. Mungkin jawabannya tidak penting. Yang penting adalah bahwa di sudut dunia yang terlupakan, sebuah stasiun radio kecil yang ditenagai oleh kayu bakar telah, untuk sesaat, membuat dunia mendengarkan suara yang paling tidak terduga dari semuanya: bisikan kayu itu sendiri. Atau setidaknya, sesuatu yang sangat mirip dengannya. Dan itu, dalam skala absurditas kosmik, sudah cukup menarik.
+
+---
+**Illustration:** "An eccentric radio studio filled with strange equipment and piles of unusual firewood with purple spots. Pak Bambang Batok, a man with a huge twitching mustache, listens intently to a log with a stethoscope. Melati Melolong, a dramatic woman, strikes an operatic pose into a vintage microphone, seemingly unfazed by the smoke. Wawan Warbler, a thin man with thick glasses, seriously conducts an 'orchestra' of wood scraps and branches, hitting them with small mallets. In the background, a bizarre steam generator fueled by the glowing purple-spotted wood emits strange blue-green steam. On a desk, a kitchen blender is filled with glowing purple goo. The overall atmosphere is chaotic, smoky, and absurdly serious. Style: Douglas Adams book cover illustration, detailed, whimsical, slightly grimy."

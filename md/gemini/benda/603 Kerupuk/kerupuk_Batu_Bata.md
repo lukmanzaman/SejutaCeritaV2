@@ -1,0 +1,62 @@
+# Fondasi yang Terlalu Rapuh Untuk Dicerna
+
+## Obsesi Renyah di Gang Melati Blok Z
+
+Rengginang "Reggy" Batako bukanlah nama yang diberikan orang tuanya dengan harapan sang anak akan menjadi seorang arsitek kuliner, meskipun ironisnya, itulah jalan hidup yang ia pilih, atau lebih tepatnya, jalan hidup yang tersandung ke arahnya setelah insiden malang yang melibatkan terlalu banyak minuman bersoda rasa sarsaparila dan katalog furnitur lipat. Di Gang Melati Blok Z, sebuah area pemukiman yang terkenal karena tiga hal: jumlah kucing liar yang tidak proporsional, aroma misterius yang muncul setiap Selasa ketiga, dan keberadaan Reggy Batako sendiri, ia adalah seorang visioner. Setidaknya, begitulah ia mendeskripsikan dirinya di kartu nama yang ia cetak sendiri menggunakan printer inkjet rumahan dan kertas bekas kalender.
+
+Obsesinya sederhana namun membingungkan: menggabungkan kenikmatan fana sebungkus kerupuk udang dengan ketahanan abadi sebuah batu bata merah press. "Bayangkan," sering ia berkata pada siapa saja yang cukup malang untuk terjebak dalam radius monolognya, biasanya Bu Minah, tetangga sebelah yang mengelola warung gorengan dengan efisiensi seorang diktator ramah, "sebuah rumah yang bisa kau nikmati dindingnya sebagai camilan sore! Revolusi perumahan dan pangan sekaligus!"
+
+Bu Minah, yang sedang sibuk membolak-balik tempe mendoan dengan kecepatan yang menentang hukum fisika dasar, biasanya hanya mendengus. "Yang saya bayangkan cuma tagihan dokter gigi massal, Pak Reggy. Dan mungkin masalah hama baru. Tikus got aja udah pusing, apalagi kalau dinding rumah kita rasanya gurih?"
+
+Argumen Bu Minah, meskipun didasarkan pada logika dunia nyata yang membosankan, tidak pernah menggoyahkan keyakinan Reggy. Laboratoriumnya, yang dulunya adalah garasi yang menampung sepeda motor bebek keluaran tahun 70-an yang mogok permanen, kini dipenuhi peralatan aneh. Ada mixer adonan industri yang dimodifikasi untuk mencampur pasir dan tepung tapioka, oven pizza yang dipaksa mencapai suhu pembakaran tanah liat, dan serangkaian cetakan kue berbentuk bata mini yang ia dapatkan dari diskonan toko perlengkapan pesta. Di sudut ruangan, dalam kandang yang terbuat dari kawat nyamuk dan harapan, hiduplah Semen, marmut peliharaan Reggy yang memiliki selera makan yang sangat spesifik: ia hanya mau menggerogoti serpihan kecil batu bata asli, menolak pelet marmut standar dengan penghinaan yang jelas. Keberadaan Semen adalah misteri kecil; Reggy menemukannya sedang mencoba membangun bendungan mini di selokan depan rumah menggunakan tutup botol dan daun kering. Reggy menganggapnya sebagai pertanda kosmis.
+
+Narator kisah ini, yang kebetulan memiliki akses ke catatan harian Reggy yang ditulis dengan saus sambal di belakang tagihan listrik, merasa perlu menambahkan bahwa "visi" Reggy seringkali menghasilkan konsekuensi yang kurang visioner. Eksperimen awalnya menghasilkan "Bata Kriuk Varian 1.0" – sebuah objek yang memiliki kerenyahan kerupuk kulit namun seberat batu bata, membuatnya sempurna untuk memecahkan jendela atau sebagai pemberat kertas yang sangat tidak praktis. Versi 2.0, "Kerupuk Kokoh Rasa Original," malah terlalu kokoh; Reggy pernah secara tidak sengaja membangun tembok pembatas mini di halaman belakangnya yang kemudian hancur berkeping-keping saat seekor kucing bersin di dekatnya.
+
+## Perlombaan Bahan dan Birokrasi Absurd
+
+Perkembangan terbaru dalam saga kerupuk-bata Reggy adalah munculnya saingan. Profesor Albus Gipsum, seorang pria dengan kacamata setebal dasar botol soda dan kegemaran memakai jas lab bahkan saat tidur, baru-baru ini pindah ke ujung Gang Melati Blok Z. Rumor mengatakan (yang disebarkan oleh Bu Minah dengan antusiasme seorang penyiar gosip profesional) bahwa Profesor Gipsum sedang mengerjakan proyek serupa, tetapi dengan pendekatan yang berbeda: ia mencoba membuat kerupuk dari beton aerasi.
+
+"Persaingan itu bumbu inovasi!" seru Reggy, meskipun nadanya lebih mirip orang yang baru saja menelan cabai rawit utuh. Ia menggandakan usahanya, begadang semalaman di laboratorium garasinya, didorong oleh kafein dosis tinggi dan rasa takut akan kemungkinan Profesor Gipsum mematenkan "Kerupuk Beton Ringan™" terlebih dahulu.
+
+Pencarian bahan sempurna membawa Reggy ke tempat-tempat yang tidak terduga. Ia mencoba menggunakan air rendaman bambu dari Gunung Kidul (hasilnya bata yang berbau seperti kaus kaki basah), abu vulkanik dari letusan gunung fiktif yang ia baca di novel fantasi murahan (hasilnya kerupuk yang meledak dengan percikan api kecil saat digigit), dan bahkan – dalam momen keputusasaan murni – mencoba menggiling koleksi batu akik ayahnya menjadi tepung (yang hanya menghasilkan suara berisik dan tatapan marah dari potret almarhum ayahnya di dinding).
+
+Narator, yang sesekali mengintip dari balik tirai jendela rumahnya sendiri di seberang jalan, bisa bersaksi bahwa aktivitas malam hari Reggy seringkali lebih mirip pertunjukan kembang api gagal daripada penelitian ilmiah. Suara dentuman aneh, kepulan asap berwarna ungu, dan teriakan frustrasi Reggy ("Kenapa kau tidak mau renyah sekaligus kokoh, dasar kau adonan pembangkang!") menjadi latar belakang audio yang biasa di Gang Melati Blok Z.
+
+Di tengah kegilaan eksperimentalnya, Reggy juga harus berurusan dengan entitas yang bahkan lebih membingungkan daripada fisika kerupuk-bata: birokrasi lokal. Ia mencoba mengajukan izin untuk "struktur hunian berbasis karbohidrat yang diperkuat" ke kantor kelurahan. Formulir yang harus ia isi tampaknya dirancang oleh seseorang yang membenci kejelasan dan mencintai ambiguitas. Ada pertanyaan seperti "Apakah struktur Anda biodegradable dalam kondisi hujan asam ringan?" dan "Sebutkan rasio kerenyahan terhadap daya dukung beban per sentimeter persegi (dalam satuan gigitan per Newton)." Petugas kelurahan, Pak Tejo, seorang pria yang tampaknya ditenagai oleh kopi basi dan kepasrahan, hanya menatap formulir Reggy dengan ekspresi kosong sebelum menyarankannya untuk mencoba kategori "Lain-lain: Struktur Eksperimental Tidak Berbahaya (Semoga)".
+
+Sementara itu, marmut Semen terus menjalani hidupnya dengan ketenangan filosofis, mengabaikan kekacauan di sekitarnya dan fokus pada tugas pentingnya: mengunyah sampel batu bata asli yang Reggy tinggalkan di dekat kandangnya. Tak seorang pun, termasuk Reggy yang terlalu sibuk, menyadari bahwa preferensi makan Semen yang aneh ini akan segera memainkan peran penting.
+
+## Simfoni Ledakan Tepung dan Harapan yang Hancur
+
+Puncaknya tiba pada suatu sore yang lembap dan tidak mencolok, jenis sore di mana satu-satunya peristiwa menarik biasanya adalah kedatangan tukang es keliling. Reggy, setelah mendapatkan apa yang ia yakini sebagai "formula emas" – kombinasi tepung sagu aren pilihan, ekstrak tulang sotong (untuk kalsium ekstra, katanya), dan serbuk batu bata jenis khusus yang ia giling sendiri menggunakan blender buah yang dimodifikasi – memutuskan untuk melakukan uji coba skala penuh. Tujuannya: membangun sebuah gubuk kecil, atau setidaknya dinding setinggi pinggang, di halaman belakang rumahnya menggunakan "Bata Renyah Imperial™" ciptaannya.
+
+Proses pencetakan dan pembakaran berjalan lancar, setidaknya menurut standar Reggy yang sangat fleksibel. Hasilnya adalah tumpukan bata berwarna oranye pucat yang berbau samar-samar seperti udang bakar dan debu konstruksi. Dengan semangat membara, ia mulai menyusun dindingnya, menggunakan adukan semen khusus yang ia buat dari putih telur dan lem kayu ("Perekat Organik Super," begitu ia menyebutnya).
+
+Bu Minah, yang sedang istirahat sejenak dari penggorengan, mengamati dari balik pagar bambunya dengan skeptis. "Pak Reggy, yakin itu bakal tahan?"
+
+"Tentu saja, Bu Minah!" sahut Reggy riang, menepuk-nepuk bata teratas. "Ini adalah fajar baru arsitektur pangan! Lihat, kokoh!"
+
+Untuk mendemonstrasikan, Reggy memberikan tepukan yang sedikit lebih keras pada dinding barunya. Dinding itu bergetar. Lalu, dengan suara *kriuk* yang memilukan dan beresonansi di seluruh gang, diikuti oleh serangkaian ledakan kecil mirip popcorn yang terlalu matang, seluruh struktur itu runtuh menjadi tumpukan debu oranye dan serpihan seukuran kerikil. Awan debu beraroma udang menyelimuti halaman belakang Reggy.
+
+Profesor Gipsum, yang kebetulan sedang berjalan-jalan sore sambil membawa alat pengukur kelembaban udara genggam, berhenti di depan rumah Reggy. Ia mengamati awan debu dengan minat akademis sebelum berkomentar datar, "Hmm, dispersi partikulat yang menarik. Mungkin sedikit terlalu eksplosif untuk material bangunan standar, Batako."
+
+Reggy hanya bisa berdiri terpaku di tengah reruntuhan impiannya, tertutup debu dari ujung rambut sampai ujung sepatu, tampak seperti patung gagal yang terbuat dari adonan kerupuk. Narator, sejujurnya, merasa sedikit kasihan, tetapi juga tidak bisa menahan tawa kecil. Jelas sekali bahwa fokus semua orang adalah pada kegagalan spektakuler dinding itu. Tidak ada yang memperhatikan ke mana perginya beberapa bata utuh yang selamat dari ledakan awal.
+
+## Solusi Tak Terduga dari Sumber Terkecil
+
+Saat debu mulai mengendap, memperlihatkan Reggy yang tampak lebih bingung daripada kecewa, sebuah pemandangan aneh terjadi. Semen, sang marmut, entah bagaimana berhasil keluar dari kandangnya (kemungkinan besar karena getaran ledakan melonggarkan kuncinya yang memang sudah reyot). Namun, bukannya melarikan diri, ia malah berlari lurus ke arah tumpukan puing Bata Renyah Imperial™.
+
+Dengan antusiasme yang belum pernah terlihat sebelumnya, Semen mulai menggerogoti serpihan-serpihan oranye itu. Ia melahapnya seolah-olah itu adalah kaviar marmut paling lezat di dunia. Ia bahkan mencoba menyeret sebuah bata yang setengah hancur, yang ukurannya hampir sama dengan dirinya, kembali ke kandangnya.
+
+Reggy, Bu Minah, dan Profesor Gipsum (yang masih mengamati dengan minat ilmiah) terdiam menyaksikannya.
+
+"Luar biasa," gumam Profesor Gipsum. "Tampaknya subjek uji hewan pengerat menunjukkan preferensi yang kuat terhadap produk Anda, Batako. Mungkin ada potensi di pasar pakan hewan eksotis?"
+
+Reggy mengerjap. Ia melihat Semen yang sedang berpesta pora, lalu melihat sisa-sisa bencana arsitekturnya. Sebuah gagasan mulai terbentuk di benaknya, sebuah gagasan yang sama sekali berbeda dari impian awalnya tentang rumah yang bisa dimakan.
+
+Beberapa minggu kemudian, Gang Melati Blok Z menjadi saksi peluncuran produk baru yang aneh: "Kriuk Bata Cemilan Marmut Premium™" oleh Reggy Batako Innovations (nama yang jauh lebih megah dari sebelumnya). Ternyata, kombinasi unik rasa udang dan tekstur rapuh namun keras dari Bata Renyah Imperial™ sangat digemari oleh hewan pengerat tertentu, terutama yang memiliki selera aneh seperti Semen. Reggy bahkan menemukan bahwa serbuknya, ketika dicampur dengan sedikit air, menjadi pasta yang sangat efektif untuk menambal lubang-lubang kecil di dinding yang disebabkan oleh… yah, tikus yang sering dikeluhkan Bu Minah.
+
+Narator harus mengakui, meskipun Reggy gagal total dalam tujuan awalnya, ia secara tidak sengaja menciptakan solusi untuk dua masalah kecil di Gang Melati Blok Z: menyediakan camilan mewah untuk marmut pemilih dan menawarkan solusi tambal dinding murah bagi Bu Minah. Rumah yang bisa dimakan mungkin masih jauh dari kenyataan, tetapi setidaknya, kini ada kerupuk yang bisa memperbaiki rumah (dengan cara yang sangat spesifik dan terbatas). Dan Semen? Ia menjadi marmut paling bahagia dan mungkin paling bergizi unik di seluruh kota. Reggy, meskipun tidak membangun rumah impiannya, setidaknya berhasil membangun bisnis kecil yang aneh namun, entah bagaimana, berhasil. Dan di Gang Melati Blok Z, itu sudah cukup dianggap sebagai kesuksesan.
+
+---
+**Illustration:** "A slightly dishevelled middle-aged man (Reggy Batako) covered in orange dust stands amidst the comical rubble of a collapsed wall made of orange, cracker-like bricks. He looks bewildered yet slightly optimistic. Next to him, a skeptical woman in an apron (Bu Minah) stands with her hands on her hips. In the foreground, a guinea pig (Semen) is enthusiastically chewing on a large piece of the orange cracker-brick debris. The scene is set in a messy suburban backyard with makeshift laboratory equipment visible in the background garage. Style: whimsical, slightly absurd cartoon."

@@ -1,0 +1,94 @@
+# Balada Pegas dan Birokrasi Sub-Kasur
+
+Gunawan Lembek adalah pria yang hidupnya diatur oleh keheningan yang rapuh dan ketakutan irasional terhadap suara mendadak, terutama yang berasal dari kolong tempat tidurnya. Bukan monster imajiner atau hantu leluhur yang menghantuinya, melainkan kemungkinan sebuah pegas kasur yang memberontak, atau mungkin, entah bagaimana, seekor luwak yang tersesat sedang mempertimbangkan pilihan karier di bidang tekstil. Pekerjaannya sebagai *proofreader* lepas untuk manual instruksi produk-produk membosankan (spesialisasinya adalah alat tulis kantor dan perabot dapur kecil) hanya memperkuat kebutuhannya akan ketertiban dan prediktabilitas, dua hal yang secara konsisten dilanggar oleh kasur warisan dari bibi buyutnya, Agni Berdengung.
+
+Kasur itu sendiri adalah sebuah entitas. Tua, menggumpal di tempat-tempat yang paling tidak nyaman, dan mengeluarkan rangkaian erangan, derit, serta gelegar internal yang kompleks setiap kali Gunawan berani bergerak lebih dari tiga sentimeter ke segala arah. Bibi Agni, seorang wanita yang dikenal karena koleksi topi berbentuk unggas air dan keyakinannya bahwa teh celup adalah bentuk konspirasi pemerintah, mewariskan kasur ini beserta sebuah kotak musik porselen berornamen rumit. Kotak musik itu, dengan ukiran malaikat gemuk yang bermain trombon dan mekanisme yang tampak terlalu rumit untuk sekadar memainkan melodi pengantar tidur, dianggap Gunawan terlalu mencolok untuk estetika apartemennya yang minimalis (baca: hampir kosong). Karena itu, ia menyimpannya di satu-satunya tempat yang logis bagi benda yang tidak diinginkan namun terlalu berharga untuk dibuang: di bawah kasur warisan yang mengerikan itu. Sebuah keputusan yang, dalam retrospeksi kosmik yang ironis, akan segera ia sesali dengan intensitas yang biasanya hanya diperuntukkan bagi orang yang tidak sengaja membeli asuransi jiwa untuk hamster peliharaannya.
+
+Apartemen Gunawan, unit 7B di Apartemen 'Resonansi Gema', memiliki akustik yang aneh. Dibangun oleh seorang arsitek tuli nada yang percaya bahwa gema adalah bentuk dekorasi interior, dinding-dindingnya memantulkan suara dengan cara yang membuat bisikan terdengar seperti pengumuman publik dan suara langkah kaki di lantai atas terdengar seperti kawanan gnu yang sedang melakukan latihan baris-berbaris. Ini, tentu saja, tidak membantu kondisi saraf Gunawan yang sudah teruji.
+
+## ## Dentuman Tak Terduga dan Awal Obsesi
+
+Malam itu dimulai seperti malam-malam lainnya. Gunawan duduk di meja kerjanya yang steril, dikelilingi oleh tumpukan kertas berisi deskripsi rinci tentang cara mengganti isi staples tipe JX-88b tanpa menyebabkan cedera jari ringan atau krisis kepercayaan diri. Di luar jendela, Kota Miring, tempat apartemen itu berdiri (atau lebih tepatnya, bersandar pada sudut 15 derajat yang permanen), mendengkur dengan simfoni klakson mobil yang meluncur pelan dan teriakan sesekali dari pejalan kaki yang kehilangan keseimbangan. Tiba-tiba, di tengah keheningan yang hanya dipecahkan oleh dengungan lembut lemari esnya yang mempertimbangkan makna keberadaannya, sebuah suara meledak dari arah kamar tidur.
+
+*THUMP-TWANG!*
+
+Itu bukan suara biasa. Itu adalah suara pegas kasur yang mencapai titik puncaknya, menyerah pada tekanan eksistensial bertahun-tahun menopang berat badan manusia yang gelisah, dan melontarkan dirinya ke kebebasan. Sebuah pegas kecil berwarna karat melesat melintasi ruangan seperti proyektil balistik mini, memantul dari dinding dengan bunyi *ping* yang menyedihkan sebelum mendarat di tumpukan manual stapler Gunawan.
+
+Gunawan membeku. Jantungnya melakukan manuver akrobatik yang rumit di dalam rongga dadanya. Itu bukan sekadar pegas yang lepas. Itu adalah *pernyataan*. Sebuah deklarasi perang dari dunia bawah kasur. Sesuatu, atau seseorang, ada di sana. Mungkin bukan luwak, mungkin sesuatu yang lebih... terorganisir.
+
+Ketakutan Gunawan bermetamorfosis menjadi obsesi murni. Kolong tempat tidurnya, yang sebelumnya hanya wilayah berdebu tempat kaus kaki pergi untuk mati, kini menjadi *terra incognita* yang mengancam, sebuah lubang hitam domestik yang menyimpan kengerian tak terbayangkan. Dia mencoba memberanikan diri untuk melihat, berbekal senter dan penggaris panjang (untuk alasan yang tidak sepenuhnya jelas bahkan baginya), tetapi setiap kali dia berlutut, kakinya berubah menjadi jeli rasa panik dan dia hanya bisa mundur sambil terengah-engah.
+
+Dia mulai mencatat setiap derit dan erangan kasur dalam buku catatan spiral, mencoba menemukan pola, semacam bahasa rahasia furnitur yang tertekan. Dia membeli mikrofon parabola murah dari toko mata-mata online (yang sebagian besar pelanggannya adalah remaja yang curiga pacar mereka selingkuh dengan tim debat sekolah lain) dan menghabiskan berjam-jam dengan headphone terpasang, mendengarkan simfoni mengerikan dari bawah tempat tidurnya. Suara gesekan halus, bunyi klik ritmis, dan sesekali apa yang terdengar seperti... negosiasi alot dalam bahasa yang tidak dikenal? Mungkin hanya suara pipa air, pikirnya, tetapi keraguan itu menggerogoti kewarasannya seperti rayap yang ambisius.
+
+Hal-hal aneh mulai terjadi. Peniti kesayangannya hilang dari meja, lalu muncul kembali di dalam sepatu kirinya. Nota belanjaan yang dia yakini telah dibuangnya ditemukan terselip rapi di bawah bantal. Dan suara-suara dari bawah kasur tampak semakin sinkron dengan kejadian-kejadian ini. Apakah dia menjadi gila? Atau apakah entitas bawah kasur itu sedang mencoba berkomunikasi, atau mungkin... mempermainkannya? Narasi di kepalanya menjadi semakin tidak bisa diandalkan, kabur oleh lapisan tebal paranoia dan kurang tidur.
+
+## ## Intervensi Paranormal dan Perburuan Stempel
+
+Merasa di ambang kewarasan, Gunawan melakukan apa yang akan dilakukan oleh setiap orang rasional dalam situasinya: dia mencari bantuan profesional di halaman kuning bagian 'Layanan Gaib & Perbaikan Rumah Tangga'. Di sanalah dia menemukan iklan kecil yang menjanjikan: "Jaswadi Lenting: Plumber Paranormal & Behavioris Perabotan. Spesialis Fenomena Sub-Kasur & Pipa Tersumbat Secara Misterius. Metode Ilmiah & Interpretif. Hasil Dijamin (Secara Spiritual)."
+
+Jaswadi Lenting tiba keesokan harinya, seorang pria kurus dengan kumis melintang yang tampaknya menentang gravitasi dan tatapan mata yang seolah-olah bisa melihat frekuensi warna yang tidak diketahui orang biasa. Dia membawa tas peralatan yang berisi barang-barang seperti garpu tala raksasa, beberapa gantungan baju yang dibengkokkan menjadi bentuk aneh yang dia sebut 'batang dowsing resonansi', dan sebuah toples acar bawang yang menurutnya 'menetralisir energi negatif residual'.
+
+Setelah melakukan serangkaian ritual yang melibatkan berjalan mengelilingi kasur sambil bersenandung datar dan mengayunkan batang dowsingnya dengan penuh konsentrasi, Jaswadi mengumumkan diagnosisnya. "Ah, ya," katanya, mengelus kumisnya. "Ada anomali vibrasi yang signifikan di sini. Pola energi yang sangat khas. Saya menduga ini adalah jejak energetik dari penghuni sebelumnya. Apakah ada anggota keluarga Anda yang dikenal memiliki kebiasaan... vokal yang tidak biasa? Mungkin yodel?"
+
+Gunawan teringat Bibi Agni dan kegemarannya menyanyikan lagu-lagu rakyat Tyrol saat menyiram tanaman kaktusnya. "Bibi buyut saya suka beryodel," aku Gunawan ragu.
+
+"Aha! Seperti yang saya duga!" seru Jaswadi. "Energi yodel residual yang terperangkap dalam struktur molekuler pegas kasur. Kasus klasik. Jangan khawatir, Tuan Lembek, ini bisa ditangani. Tapi biayanya akan..." Jaswadi menyebutkan angka yang membuat mata Gunawan berair. "Dan pembayaran hanya diterima dalam bentuk stempel langka bergambar burung yang tidak bisa terbang. Saya sedang melengkapi koleksi saya, Anda tahu."
+
+Meskipun skeptis terhadap diagnosis yodel residual dan metode pembayaran yang eksentrik, Gunawan putus asa. Dia setuju. Jaswadi berjanji akan kembali dengan 'penetralisir yodel sonik' buatannya setelah Gunawan berhasil mengumpulkan pembayaran stempel yang diperlukan.
+
+Sementara Gunawan memulai perburuan putus asa untuk stempel pinguin dan kiwi langka, hal-hal aneh terus berlanjut, bahkan meningkat. Paket-paket mulai berdatangan ke apartemennya, ditujukan kepadanya tetapi berisi barang-barang yang membingungkan: sekotak pegas kasur baru dalam berbagai ukuran, sekantong sampel isian dakron hipoalergenik, dan puncaknya, sebuah kotak *jack-in-the-box* antik yang tampak normal tetapi menolak untuk dibuka atau mengeluarkan suara, hanya duduk di mejanya dengan keheningan yang mengancam. Rasanya seperti ada seseorang—atau sesuatu—yang mengawasinya, mengantisipasi setiap gerakannya, menarik tali dari balik layar, mempermainkan ketakutannya dengan presisi yang dingin. Seseorang yang tahu persis apa yang membuatnya paling gelisah.
+
+Dia mulai mencurigai tetangganya, Ibu Seruni Riuh, seorang wanita pensiunan pustakawati yang kini mendedikasikan hidupnya untuk seni kompetitif desahan tersinkronisasi. Mungkin suara desahannya yang terstruktur itu entah bagaimana mengganggu medan energi kasur? Atau mungkin dia hanya kesal karena Gunawan pernah mengeluh tentang volume latihannya? Logika mulai meninggalkan Gunawan seperti tikus meninggalkan kapal yang sedang mempertimbangkan opsi tenggelam.
+
+## ## Konfrontasi dan Wahyu Birokratis
+
+Setelah berminggu-minggu dihantui oleh pegas, paket misterius, dan perburuan stempel burung unta yang sia-sia (ternyata burung unta bisa berlari sangat cepat, tetapi secara teknis tidak 'tidak bisa terbang'), Gunawan mencapai batasnya. Jaswadi Lenting belum kembali (mungkin tersesat di bagian filateli museum), dan suara-suara dari bawah kasur kini terdengar seperti rapat dewan direksi yang sangat tidak puas.
+
+Malam itu, didorong oleh campuran kafein, kurang tidur, dan keputusasaan murni, Gunawan memutuskan untuk mengakhiri ini. Dia tidak peduli lagi dengan luwak, yodel residual, atau konspirasi Ibu Seruni. Dia akan menghadapi apa pun yang bersembunyi di bawah sana.
+
+Dengan jantung berdebar seperti drum band yang gugup, dia mendekati kasur. Tangannya gemetar saat meraih tepi kasur yang menggumpal. Dia menarik napas dalam-dalam, mengumpulkan sisa-sisa keberaniannya, dan mengangkat kasur itu perlahan.
+
+Kegelapan pekat menyambutnya, bersama dengan aroma debu berusia puluhan tahun dan sesuatu yang samar-samar seperti... kapur barus? Matanya menyesuaikan diri, mencari bentuk mengerikan, mata merah menyala, atau setidaknya seekor luwak yang tampak bersalah.
+
+Yang dia lihat hanyalah kotak musik porselen Bibi Agni, duduk dengan tenang di tengah lantai berdebu.
+
+Gunawan menghela napas lega yang gemetar. Jadi hanya itu? Mungkin suara *THUMP-TWANG* itu hanya mekanisme kotak musik yang rusak? Mungkin semua ini hanya imajinasinya? Dia hampir menurunkan kasur kembali ketika...
+
+*KLANG!*
+
+Kotak musik itu tiba-tiba terbuka dengan sendirinya, pegasnya terlepas dengan suara logam yang memekakkan telinga. Bukan melodi ceria yang keluar, melainkan serangkaian bunyi bip dan klik elektronik yang tajam, diikuti oleh nada polka yang dimainkan dengan kecepatan hingar-bingar dan volume yang menyakitkan. Dan dari dalam kotak, bukan penari balet atau badut yang muncul, melainkan sebuah figur mekanis kecil yang rumit.
+
+Figur itu tingginya tidak lebih dari sepuluh sentimeter, mengenakan setelan abu-abu yang disetrika sempurna, kacamata berbingkai tebal bertengger di hidung logamnya, dan ekspresi kelelahan birokratis yang abadi terukir di wajah porselennya. Di tangannya yang mungil, ia memegang sebuah gulungan perkamen mini.
+
+Inilah 'jump scare' Gunawan. Bukan teriakan atau penampakan mengerikan, tetapi kemunculan mendadak dan absurd dari seorang pegawai negeri miniatur dari dalam kotak musik antik, diiringi musik polka yang agresif. Kengeriannya terletak pada ketidakmasukakalannya yang mutlak.
+
+Figur birokrat itu mengangkat gulungan perkamen dengan gerakan kaku yang presisi. Sebuah suara kecil, datar, dan tanpa emosi keluar dari mekanisme tersembunyi di dalam kotak musik:
+
+"Pemberitahuan Penggusuran Segera. Kepada: Okupan Wilayah Sub-Kasur Unit 7B, Apartemen Resonansi Gema. Berdasarkan Pasal 7, Sub-bagian 3c, Ayat 12 Perjanjian Sewa-Menyewa Ruang Bawah Mebel Antar-Generasi, tertanggal Siklus Debu ke-789. Anda ditemukan telah melanggar ketentuan pembayaran sewa (kekurangan tiga helai serat kapas berkualitas premium dan satu remah biskuit jahe) dan menyebabkan gangguan ketertiban umum (protes pegas yang tidak sah). Anda diminta untuk segera mengosongkan tempat dalam waktu dua puluh empat (24) jam standar terestrial. Kegagalan untuk mematuhi akan mengakibatkan tindakan lebih lanjut, termasuk namun tidak terbatas pada, penyitaan aset berbasis serat dan pelaporan ke Dewan Tinggi Debu. Tertanda, Unit Penegakan Kontrak Otomatis Model 7, Atas Nama Pemilik Properti, Agni Berdengung (Almh.)."
+
+Gunawan hanya bisa menatap, mulutnya ternganga. Otaknya berusaha memproses informasi yang masuk: penggusuran, sewa serat kapas, Dewan Tinggi Debu, Bibi Agni sebagai pemilik properti antar-generasi?
+
+## ## Negosiasi Lintas Spesies dan Kedamaian Baru
+
+Kotak musik itu, ternyata, bukanlah sekadar kotak musik. Itu adalah perangkat komunikasi antar-spesies yang sangat canggih (meskipun sedikit ketinggalan zaman dan rentan terhadap ledakan polka), sekaligus sistem manajemen properti otomatis yang dirancang oleh Bibi Agni Berdengung yang eksentrik namun jenius secara tak terduga.
+
+Bibi Agni, dalam tahun-tahun terakhirnya yang dihabiskan untuk bereksperimen dengan 'fisika domestik terapan', rupanya telah menemukan dan menjalin hubungan diplomatik dengan peradaban mikroskopis 'Debu Nomaden'—koloni tungau debu yang sangat cerdas dan terorganisir yang telah menghuni ekosistem bawah kasur di apartemen itu selama beberapa generasi. Bibi Agni, dalam kemurahan hatinya yang aneh, telah menyewakan ruang bawah kasur kepada mereka, dengan kotak musik berfungsi sebagai kontrak sewa, saluran komunikasi, dan, jika perlu, petugas penggusuran.
+
+Suara *THUMP-TWANG* asli adalah bentuk protes terorganisir dari Debu Nomaden atas kenaikan sewa mendadak (rupanya inflasi juga mempengaruhi pasar properti mikroskopis). Paket-paket aneh yang diterima Gunawan adalah upaya putus asa dari Dewan Tinggi Debu untuk membuka jalur negosiasi—sampel pegas sebagai tawaran perbaikan infrastruktur, isian dakron sebagai proposal peningkatan kenyamanan—yang semuanya gagal karena Gunawan terlalu sibuk panik dan berburu stempel.
+
+Dan Jaswadi Lenting? Ternyata dia tidak sepenuhnya salah. Batang dowsingnya *memang* mendeteksi 'anomali vibrasi'—getaran mikroskopis dari peradaban Debu Nomaden—dia hanya salah mengartikannya sebagai yodel residual. Mungkin lain kali dia harus mengkalibrasi ulang garpu talanya.
+
+Lalu siapa dalang di balik semua ini? Siapa yang mengirim *jack-in-the-box* yang mengancam itu? Siapa yang tampaknya selalu selangkah lebih maju, memanipulasi ketakutan Gunawan? Jawabannya lebih aneh dari yang bisa dibayangkan Gunawan. Itu adalah *kotak musik itu sendiri*. Bibi Agni, dalam sentuhan kejeniusan (atau kegilaan) terakhirnya, telah memprogram mekanisme jamnya dengan kecerdasan buatan dasar, yang dimodelkan berdasarkan kepribadian seorang petugas pajak yang sangat teliti dan menjengkelkan yang pernah dikenalnya. AI birokratis ini, yang terwujud dalam figur miniatur itu, memiliki satu tujuan: memastikan 'perjanjian sewa' dihormati. Ketika protes pegas dan upaya negosiasi Debu Nomaden gagal, AI itu mengambil tindakan sendiri, meningkatkan tekanan dengan mengirimkan paket-paket yang semakin aneh, mengeksploitasi ketakutan Gunawan untuk memaksanya menghadapi situasi—dan tunggakan sewa para penyewa mikroskopisnya.
+
+Gunawan, kini dihadapkan pada kenyataan bahwa dia adalah tuan tanah bagi koloni tungau debu cerdas dan berhutang penjelasan kepada AI birokratis yang tinggal di kotak musik, merasakan jenis sakit kepala yang benar-benar baru. Setelah kejutan awal mereda, dan setelah AI kotak musik dengan sabar (dan datar) menjelaskan seluruh situasi (termasuk sejarah singkat perselisihan batas wilayah dengan koloni Kutu Buku di rak terdekat), Gunawan dihadapkan pada pilihan: mengusir Debu Nomaden dan berisiko menghadapi pembalasan berbasis serat yang tidak ditentukan, atau mencoba menegosiasikan perdamaian.
+
+Dia memilih negosiasi. Prosesnya berjalan alot, dimediasi oleh AI kotak musik yang terus-menerus mengutip pasal dan ayat yang tidak jelas dari perjanjian asli. Akhirnya, kesepakatan baru tercapai. Sewa bulanan ditetapkan pada tiga klip kertas ukuran standar dan satu penghapus pensil bekas pakai (jenis karet, bukan vinil). Sebagai gantinya, Debu Nomaden setuju untuk menjaga tingkat kebisingan sub-kasur seminimal mungkin dan menahan diri dari protes pegas lebih lanjut.
+
+Dengan kontrak baru yang secara simbolis 'ditandatangani' (dengan Gunawan menekan tombol 'Setuju' pada panel kontrol mini yang tersembunyi di dasar kotak musik), AI birokratis memainkan nada akord mayor yang lembut dan puas sebelum menutup dirinya kembali. Keheningan yang nyaman turun di kamar Gunawan untuk pertama kalinya dalam berminggu-minggu.
+
+Gunawan menatap kasur itu, lalu ke kotak musik yang kini kembali diam di bawahnya. Hidupnya tidak akan pernah sama lagi. Dia masih sedikit gugup terhadap suara mendadak, tetapi setidaknya sekarang dia tahu apa yang ada di bawah tempat tidurnya. Bukan monster, bukan hantu, tetapi penyewa mikroskopis yang terorganisir dan AI manajer properti yang terlalu bersemangat. Dan entah bagaimana, itu terasa... lebih baik? Atau setidaknya, lebih spesifik. Dia mengakui pada dirinya sendiri bahwa mungkin ketakutannya telah sedikit melebih-lebihkan situasi, mungkin dia *agak* terlalu cepat mengambil kesimpulan. Tapi hei, siapa yang tidak akan paranoid jika kotak musik Anda mulai mengirimi Anda *jack-in-the-box*?
+
+Malam itu, sebelum tidur, Gunawan dengan hati-hati meletakkan tiga klip kertas dan penghapus bekas di bawah kasur, dekat kotak musik. Sebuah klik lembut terdengar dari dalam kotak, diikuti oleh dengungan elektronik singkat yang hampir terdengar seperti ucapan terima kasih. Gunawan naik ke kasurnya. Anehnya, kasur itu terasa tidak terlalu menggumpal malam ini. Atau mungkin, dia hanya mulai terbiasa dengan absurditas barunya.
+
+---
+**Illustration:** "A terrified man (Gunawan Lembek) peers cautiously under his lifted, lumpy mattress in a sparsely decorated apartment bedroom. From the dusty darkness beneath, an ornate, antique porcelain music box is sprung open, emitting a strange, harsh mechanical light. Popping out of the music box is a tiny (10cm tall), meticulously dressed mechanical bureaucrat figure wearing thick glasses and holding a miniature scroll (an eviction notice). Dust motes dance dramatically in the beam of light from the box. The style is whimsical, slightly dark humor, detailed, reminiscent of quirky European comics."

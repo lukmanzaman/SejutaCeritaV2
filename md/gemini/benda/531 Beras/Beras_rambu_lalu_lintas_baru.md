@@ -1,0 +1,64 @@
+# Simfoni Karbohidrat di Lampu Merah
+
+## Munculnya Monolit Oranye yang Meresahkan
+
+Kota Gerimis, sebuah tempat yang namanya terdengar seperti membutuhkan antidepresan ringan dan secangkir teh hangat permanen, biasanya berjalan dengan ritme yang dapat diprediksi. Senin adalah hari penyesalan akhir pekan, Selasa adalah latihan untuk Rabu, Rabu adalah puncak gundukan minggu, Kamis adalah antisipasi Jumat, Jumat adalah euforia singkat sebelum kembali ke Senin, dan akhir pekan adalah kabut samar antara mencuci baju dan bertanya-tanya ke mana perginya waktu. Rutinitas ini, bagaimanapun, tiba-tiba diguncang oleh kehadiran sebuah objek baru yang membingungkan di persimpangan paling sibuk kota itu, Persimpangan Tiga Harapan (dinamai demikian karena setiap orang berharap bisa melewatinya tanpa terjebak lampu merah selama tiga siklus).
+
+Objek itu adalah rambu lalu lintas. Tapi bukan sembarang rambu. Tingginya standar, tiangnya abu-abu kusam seperti kebanyakan harapan di Kota Gerimis. Namun, papan di atasnya adalah sebuah pernyataan artistik yang membingungkan sekaligus menyakitkan mata. Warnanya oranye. Bukan oranye ceria seperti jeruk Sunkist, tapi oranye dalam-dalam, jenis oranye yang ditemukan pada rompi keselamatan yang sudah terlalu sering dicuci atau matahari terbenam di planet yang atmosfernya penuh polusi industri berat. Secara teknis, menurut seorang pengamat amatir perkeretaapian yang kebetulan lewat, warnanya adalah RAL 2011, 'Deep Orange'. Fakta ini, tentu saja, sama sekali tidak membantu siapa pun memahami apa maksud rambu itu.
+
+Yang lebih membingungkan adalah simbol di tengahnya. Itu bukan gambar orang berjalan, sepeda, atau tanda seru yang familier. Itu adalah... sesuatu. Bentuk lonjong kecil berwarna putih, terbelah menjadi tiga bagian yang tidak rata. Beberapa orang berpendapat itu mirip kacang almond yang mengalami kecelakaan tragis. Yang lain bersikeras itu adalah representasi abstrak dari amoeba yang sedang mengalami krisis identitas. Namun, konsensus yang paling populer, yang menyebar lebih cepat dari gosip terbaru tentang perselingkuhan kepala kantor pos, adalah bahwa simbol itu menyerupai sebutir beras. Sebutir beras yang, entah karena alasan apa, pecah menjadi tiga. Rambu Lalu Lintas Beras Pecah Tiga. Nama itu melekat, meskipun tidak resmi dan sama sekali tidak membantu.
+
+## Perspektif dari Trotoar dan Seragam
+
+Kopral Pringgodani Subroto, seorang pria yang garis rambutnya surut lebih cepat dari anggaran departemennya dan yang membenci nama tengahnya lebih dari kemacetan jam lima sore, ditugaskan untuk memastikan kepatuhan terhadap rambu baru tersebut. Masalahnya, tidak ada yang memberitahunya apa yang harus dipatuhi. Memo yang diterimanya dari Dinas Perhubungan Antarkota dan Pemeliharaan Trotoar Lokal (nama yang selalu membuatnya bertanya-tanya apakah mereka juga mengurusi hubungan antarkota antar trotoar) hanya menyatakan bahwa rambu "Signifikansi Visual Oranye Omega-3" (nama resmi yang lebih membingungkan dari simbolnya) adalah "prioritas tinggi" dan "harus ditegakkan dengan semangat ambigu namun tegas."
+
+"Tegas bagaimana?" gumam Kopral Pringgodani pada dirinya sendiri, sambil menyeka keringat dari dahinya yang semakin luas. "Saya bahkan tidak tahu apa yang dilarang atau dianjurkan. Apakah saya harus menilang orang yang membawa beras? Atau justru menyuruh mereka berhenti dan merenungkan makna perpecahan butir?" Ia memutuskan untuk mengambil pendekatan paling aman bagi seorang birokrat yang bingung: terlihat sibuk dan penting. Ia meniup peluitnya dengan frekuensi acak, menunjuk ke arah yang tidak jelas, dan sesekali membentak pengendara yang tampak terlalu santai. "Hayati rambunya, Pak! Jangan cuma lewat!" teriaknya pada seorang pengendara motor yang jelas-jelas hanya ingin pulang untuk makan siang.
+
+Sementara itu, di seberang jalan, Bu Tumini, pemilik warung nasi uduk paling legendaris di sisi timur Sungai Keruh (sungai yang namanya sangat deskriptif), menatap rambu itu dengan kecemasan yang mendalam. Bu Tumini adalah wanita praktis, tetapi ia memiliki satu kelemahan rahasia: fobia ringan terhadap pola geometris yang tidak beraturan, terutama jika melibatkan angka tiga. Dan rambu baru itu, dengan beras pecah tiganya, terasa seperti serangan pribadi terhadap ketenangan batinnya.
+
+"Tidak bisa," bisiknya pada gerobak nasi uduknya yang setia, 'Si Jago'. "Energi negatifnya terlalu kuat. Aku bisa merasakannya mengganggu keseimbangan santan dan aroma pandanku." Ia yakin rambu itu secara implisit melarang kehadiran aroma pandan wangi dalam radius sepuluh meter. Tidak ada bukti, tentu saja, selain getaran aneh yang ia rasakan di ujung sendok pengaduk nasinya. Dengan berat hati, ia memutuskan untuk mengambil rute memutar melalui Gang Kenanga IV, sebuah jalan sempit yang terkenal hanya dihuni oleh tiga keluarga, seekor anjing pemalas bernama Brutus, dan populasi kucing liar yang tampaknya sedang menyelenggarakan konferensi filsafat jalanan permanen.
+
+Di sudut lain persimpangan, duduk di kursi plastik reyot di depan warung kopi "Sruput Pagi", adalah Dr. Arundaya Pingit. Dr. Pingit adalah sosok yang dianggap sebagai filsuf lokal, meskipun kualifikasi akademisnya agak kabur (ada rumor tentang gelar doktor filsafat dari universitas korespondensi yang berbasis di Antartika, tetapi tidak pernah terkonfirmasi). Rambu baru itu telah menyalakan api intelektual dalam dirinya. Ia melihatnya bukan sebagai masalah lalu lintas, tetapi sebagai teka-teki kosmik.
+
+"Perhatikan," katanya kepada siapa saja yang mau mendengarkan (yang biasanya adalah pemilik warung kopi yang sudah kebal), sambil menunjuk dengan sendok kopinya. "Oranye RAL 2011! Warna yang secara historis diasosiasikan dengan transformasi spiritual dan... diskon supermarket. Dan simbol itu! Jelas bukan sekadar beras. Itu adalah *archetype* primordial dari keterpisahan! Tritunggal yang retak! Mungkin representasi dari pikiran, tubuh, dan jiwa yang tidak selaras dalam masyarakat konsumeris modern! Atau," ia merendahkan suaranya, "resep rahasia rendang Padang yang hilang dari abad ke-17." Ia mengeluarkan meteran gulung dan mulai mengukur jarak rambu dari selokan terdekat, yakin bahwa proporsi geometrisnya menyimpan kunci jawaban.
+
+## Eskalasi Kekacauan dan Penjelasan yang Lebih Membingungkan
+
+Hari-hari berlalu, dan Persimpangan Tiga Harapan berubah menjadi Persimpangan Tiga Ribu Keluhan. Kemacetan semakin parah karena pengendara melambat untuk menatap rambu, mencoba menguraikan pesannya yang bisu. Kopral Pringgodani semakin frustrasi, jumlah tilang 'pelanggaran spiritual terhadap rambu'-nya meningkat secara eksponensial, meskipun tidak ada yang tahu apa artinya. Bu Tumini melaporkan bahwa kucing-kucing di Gang Kenanga IV mulai menulis puisi haiku tentang kesia-siaan eksistensi di tutup botol bekas, yang ia yakini sebagai efek samping dari energi rambu yang menyimpang. Dr. Arundaya telah mengisi tiga buku catatan dengan teori-teori yang semakin rumit, melibatkan alien kuno, konspirasi produsen panci presto, dan kemungkinan bahwa rambu itu sendiri adalah portal ke dimensi lain di mana semua orang terbuat dari ketan.
+
+Sebuah insiden kecil nyaris menjadi bencana ketika dua mobil hampir bertabrakan tepat di bawah rambu. Dari sudut pandang Kopral Pringgodani, itu adalah kesalahan pengemudi sedan biru karena "kurang menghayati aura oranye peringatan". Dari sudut pandang Bu Tumini (yang kebetulan sedang mengintip dari ujung gang), getaran rambu jelas menyebabkan gangguan sementara pada sistem pengereman mobil hijau. Bagi Dr. Arundaya, itu adalah bukti nyata dari "fenomena disonansi piktogramik akut" yang ia prediksi di halaman 72 buku catatan keduanya.
+
+Akhirnya, tekanan publik memaksa Dinas Perhubungan Antarkota dan Pemeliharaan Trotoar Lokal untuk angkat bicara. Mereka mengirim juru bicara terbaik mereka, seorang pria bernama Bejo Kuncoro, yang memiliki bakat langka untuk berbicara selama satu jam penuh tanpa benar-benar mengatakan apa pun yang substantif.
+
+Di hadapan kerumunan kecil yang penasaran dan beberapa wartawan dari koran lokal "Suara Gerimis" (yang oplahnya hampir sama banyaknya dengan jumlah orang yang benar-benar memahami aturan pajak penghasilan), Pak Bejo memulai penjelasannya dengan senyum lebar yang tidak mencapai matanya.
+
+"Saudara-saudara sekalian," mulainya, suaranya mengalir lancar seperti minyak pelumas bekas. "Kami memahami adanya sedikit... kebingungan interpretatif mengenai instalasi artistik terbaru kami di ruang publik yang kita cintai ini."
+
+Ia melanjutkan dengan penjelasan berbelit-belit tentang "paradigma baru manajemen lalu lintas proaktif berbasis stimulus visual-emosional". Rambu itu, katanya, adalah bagian dari proyek percontohan revolusioner. Tujuannya? "Untuk menginspirasi ketertiban melalui ambiguitas yang merangsang pikiran."
+
+"Lalu bagaimana dengan simbol beras pecah tiga itu?" teriak seseorang dari kerumunan.
+
+"Ah, itu!" seru Pak Bejo, seolah baru saja diberi pertanyaan paling cerdas di dunia. "Itu adalah kesalahpahaman visual yang menarik! Tim desain kami, yang terdiri dari seniman-seniman visioner, awalnya merancang simbol 'hati yang terbagi tiga'. Melambangkan tiga pilar pengendara yang bijaksana: Sabar, Waspada, dan..." ia berhenti sejenak untuk efek dramatis, "...sedikit lapar, sehingga termotivasi untuk segera sampai tujuan tanpa melanggar batas kecepatan."
+
+Kerumunan terdiam, mencoba mencerna logika tersebut.
+
+"Namun," lanjut Pak Bejo, "terjadi sedikit miskomunikasi artistik. Seniman yang bertugas mengeksekusi desain akhir, tampaknya, baru saja menikmati makan siang nasi padang yang sangat berkesan. Akibatnya, interpretasi visualnya sedikit... terdistorsi secara gastronomis."
+
+"Jadi, itu tidak ada artinya?" tanya Kopral Pringgodani, merasa dunianya runtuh.
+
+"Oh, tentu saja ada artinya!" bantah Pak Bejo dengan cepat. "Artinya adalah... pentingnya komunikasi yang jelas! Dan juga pengingat bahwa seni itu subjektif. Rambu ini tidak memiliki aturan spesifik yang melekat padanya. Tidak ada larangan membawa beras, tidak ada anjuran merenung. Ia hanya ada di sana. Untuk... menginspirasi."
+
+"Lalu kenapa warnanya oranye menyakitkan mata itu?" tanya Dr. Arundaya, meterannya siap.
+
+Pak Bejo tersenyum lebih lebar. "RAL 2011 'Deep Orange'? Itu adalah warna favorit istri Kepala Dinas kami. Beliau merasa warna itu membawa ketenangan..."
+
+## Epilog di Persimpangan Absurditas
+
+Penjelasan resmi itu, meskipun lebih absurd dari masalah awalnya, entah bagaimana berhasil meredakan ketegangan. Bukan karena orang-orang mengerti, tetapi karena mereka menyadari bahwa mencoba mengerti adalah usaha yang sia-sia. Kekacauan di persimpangan perlahan kembali ke tingkat normal pra-rambu.
+
+Kopral Pringgodani, karena dianggap "terlalu imajinatif" dalam penegakan hukum, dipindahkan ke bagian pengarsipan formulir rangkap tujuh di ruang bawah tanah kantor dinas, sebuah tempat di mana ambiguitas adalah norma. Bu Tumini kembali ke rute biasanya, menyimpulkan bahwa rambu itu mungkin hanya alergi terhadap hari Selasa dan gerobaknya. Dr. Arundaya Pingit menerbitkan monograf setebal 500 halaman berjudul "Psiko-semiotika Piktogram Gastronomikal dalam Ruang Publik Urban: Studi Kasus Rambu Beras Pecah Tiga di Kota Gerimis", yang langsung menjadi nominasi kuat untuk kategori "Buku Paling Tidak Dibaca Tahun Ini".
+
+Dan rambu itu? Rambu Oranye Beras Pecah Tiga tetap berdiri tegak di Persimpangan Tiga Harapan. Sesekali, seekor burung merpati hinggap di atasnya, mungkin merenungkan makna keberadaannya sendiri, atau mungkin hanya mencari tempat yang nyaman untuk buang air. Rambu itu menjadi monumen bisu untuk birokrasi yang membingungkan, kesalahpahaman artistik, kekuatan sugesti, dan fakta bahwa terkadang, masalah paling rumit di dunia berakar pada sesuatu yang sesederhana nasi padang dan pilihan warna cat yang buruk. Kota Gerimis kembali ke ritme biasanya, hanya sedikit lebih absurd dari sebelumnya.
+
+---
+**Illustration:** "A bizarre, overly complicated new traffic sign in a slightly dreary Indonesian city intersection. The sign is a painful orange color (RAL 2011 Deep Orange) and features a poorly drawn symbol that looks like a grain of rice broken into three pieces. A confused traffic cop (Kopral Pringgodani) with a receding hairline is scratching his head, trying to direct chaotic traffic. Nearby, an old lady (Bu Tumini) with a legendary 'nasi uduk' food cart looks distressed, peering suspiciously at the sign. A quirky, academic-looking man (Dr. Arundaya) wearing glasses is intensely studying the sign with a ridiculously large measuring tape. The overall style is absurdist humor with slightly exaggerated realism, capturing the mundane chaos and confusion."

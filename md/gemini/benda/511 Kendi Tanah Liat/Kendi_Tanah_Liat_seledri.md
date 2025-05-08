@@ -1,0 +1,117 @@
+# Balada Seledri Terbang dan Kendi Keramatnya
+
+Di Kota Rendang Kering, sebuah metropolis yang terkenal karena obsesinya pada kerenyahan sayuran dan kelembapan tembikar yang ideal, persiapan untuk Festival Gemitir Seledri tahunan mencapai puncaknya. Di tengah hiruk pikuk ini, hiduplah Pak Sudarmo, seorang pria paruh baya dengan kumis melintang yang dirawat lebih teliti daripada bonsai langka, dan kecintaan pada kendi tanah liat miliknya yang melampaui batas kewajaran. Kendinya, yang ia beri nama Kendilbert, bukanlah kendi sembarangan; ia adalah pusaka keluarga yang dikabarkan memiliki kemampuan menjaga kesegaran seledri hingga taraf kuantum.
+
+## Babak I: Ritual Pemolesan Kendilbert
+
+Pagi itu, matahari baru saja menampakkan sinarnya yang berwarna jingga pucat—warna yang menurut ahli meteorologi lokal disebabkan oleh partikel debu rendang kering di atmosfer—ketika Pak Sudarmo sudah khusyuk di beranda belakang rumahnya. Ia duduk bersila di atas tikar pandan sintetis (lebih ramah lingkungan, katanya, meskipun baunya sedikit seperti ban bekas), memegang Kendilbert dengan kedua tangan seolah sedang menimang bayi naga.
+
+"Nah, Kendilbert," gumam Pak Sudarmo, suaranya lembut penuh hormat. "Hari ini adalah harimu. Hari kita." Ia mengambil sehelai kain lap khusus, yang terbuat dari serat nanas hibrida dan sutra ulat bulu gunung, dan mulai memoles permukaan kendi dengan gerakan memutar yang ritmis.
+
+Di sudut beranda, seekor kapibara bernama Kapten Mengunyah—peliharaan sekaligus pengamat filosofis Pak Sudarmo—mengawasi dengan mata setengah terpejam. Kapten Mengunyah memiliki teori bahwa obsesi manusia pada objek mati seperti Kendilbert adalah kompensasi atas ketidakmampuan mereka memahami misteri agung seperti mengapa rumput tertentu lebih enak dikunyah daripada yang lain. Namun, ia memilih menyimpan pemikiran ini untuk dirinya sendiri, karena mengartikulasikannya hanya akan mengganggu rutinitas mengunyah paginya.
+
+Proses pemolesan Kendilbert bukanlah sekadar membersihkan debu. Itu adalah ritual. Setiap lekukan, setiap pori-pori tanah liat, harus disentuh dengan tekanan yang tepat. Pak Sudarmo percaya bahwa frekuensi getaran yang dihasilkan oleh gesekan kain lap istimewanya dapat 'membangunkan' energi laten Kendilbert. Energi ini, menurut legenda keluarga Sudarmo, adalah kunci untuk menjaga Seledri Aerodinamis Varietas Unggul (SAVU)—jenis seledri khusus yang menjadi bintang festival—tetap segar dan, yang terpenting, stabil secara aerodinamis.
+
+"Kau tahu, Kapten," kata Pak Sudarmo tanpa menoleh, seolah kapibara itu adalah rekan diskusinya yang paling cerdas, "SAVU tahun ini berbeda. Ada... kilauan halus padanya. Sedikit kehijauan neon. Kata Profesor Sitompul dari Institut Agrikultur Absurditas, ini adalah hasil persilangan terbaru dengan plankton bioluminesen. Katanya untuk 'nilai estetika tambahan'."
+
+Kapten Mengunyah hanya mendengus pelan, yang bisa berarti apa saja mulai dari "Menarik sekali" hingga "Bisakah kau geser sedikit agar aku bisa mencapai rumput gajah di pot itu?".
+
+Kendilbert sendiri, sejujurnya, tampak seperti kendi tanah liat berkualitas baik pada umumnya. Mungkin sedikit lebih simetris daripada rata-rata, dengan warna terakota yang dalam dan hangat. Tidak ada tanda-tanda kekuatan mistis, kecuali mungkin segores retakan halus di dekat bibirnya, yang menurut Pak Sudarmo adalah 'garis senyum kebijaksanaan'. Retakan inilah yang akan memainkan peran tak terduga nantinya, sebuah detail kecil yang diabaikan dalam kemeriahan persiapan.
+
+## Babak II: Seledri Aerodinamis dan Kegelisahan Pra-Festival
+
+Festival Gemitir Seledri bukan sekadar pameran sayuran. Itu adalah perayaan presisi, kesegaran, dan, yang paling aneh, potensi aerodinamika laten dalam seledri. Legenda urban Kota Rendang Kering menyebutkan bahwa pendiri kota, seorang ahli botani eksentrik bernama Eyang Suparman bin Aerodinamika, menemukan bahwa jenis seledri tertentu, jika disimpan dalam kondisi kelembapan dan suhu yang sempurna (hanya bisa dicapai oleh kendi tanah liat pilihan), dapat menunjukkan sifat anti-gravitasi ringan saat terkena frekuensi suara tertentu—khususnya, suara gemerincing kunci yang dijatuhkan ke lantai marmer dari ketinggian tepat 1,72 meter.
+
+Tentu saja, belum ada yang pernah benar-benar melihat seledri terbang. Tapi keyakinan itu begitu kuat, sehingga festival ini menjadi ajang pembuktian tidak langsung. Kategori utama kompetisi adalah "Kerenyahan Harmonis," di mana juri akan menggigit batang seledri SAVU yang telah disimpan di kendi peserta selama 24 jam, dan menilai kualitas suara 'kres'-nya menggunakan peralatan akustik super sensitif. Ada juga kategori "Presentasi Statis," di mana keindahan visual seledri dan keserasiannya dengan kendi dinilai.
+
+Pak Sudarmo mengincar gelar juara di kedua kategori. Ia mengeluarkan seikat SAVU dari lemari pendingin khusus yang suhunya dijaga pada 4.4 derajat Celcius (angka keberuntungan istrinya). Seledri itu memang tampak luar biasa. Batangnya kokoh, daunnya hijau segar dengan semburat neon halus seperti yang ia sebutkan. Jika dilihat sangat dekat, tampak ada pola urat daun yang aneh, hampir seperti miniatur sirkuit elektronik organik.
+
+"Indah, bukan, Kendilbert?" Pak Sudarmo memperlihatkan seledri itu pada kendinya. "Tahun ini kita pasti menang. Akan kubuktikan bahwa metode penyimpanan warisan kakek buyutku, yang melibatkan bisikan kata-kata penyemangat pada kendi setiap jam ganjil, benar-benar bekerja."
+
+Kapten Mengunyah menguap lebar, memperlihatkan gigi seri yang impresif. Ia lebih tertarik pada potensi SAVU sebagai camilan daripada potensi aerodinamis atau akustiknya. Ia pernah mencoba menggigit seledri biasa milik Pak Sudarmo sekali waktu, dan hasilnya adalah tatapan kecewa yang begitu mendalam dari pemiliknya, sehingga Kapten Mengunyah merasa seperti telah mengkhianati prinsip dasar persahabatan kapibara-manusia.
+
+Kegelisahan mulai merayapi Pak Sudarmo. Bagaimana jika suhu udara tiba-tiba berubah? Bagaimana jika juri tahun ini lebih menyukai seledri dengan kilauan biru daripada hijau neon? Bagaimana jika Kendilbert sedang 'bad mood' dan memutuskan untuk tidak mengeluarkan energi penyegar optimalnya? Pertanyaan-pertanyaan ini berputar di kepalanya seperti gasing yang kehilangan keseimbangan.
+
+Ia memutuskan untuk melakukan ritual tambahan: menyanyikan lagu nina bobo tradisional Kota Rendang Kering untuk Kendilbert, yang liriknya sebagian besar terdiri dari variasi kata "kres" dan "segar". Kapten Mengunyah memutar bola matanya (sejauh anatomi kapibara memungkinkan) dan memutuskan ini saat yang tepat untuk tidur siang.
+
+## Babak III: Di Arena Festival Gemitir Seledri
+
+Arena festival adalah alun-alun utama kota, yang untuk sementara diubah menjadi lautan hijau dan terakota. Meja-meja panjang diatur rapi, masing-masing menampilkan sebuah kendi berisi seledri SAVU andalannya. Udara dipenuhi aroma tanah basah, seledri segar, dan sedikit bau rendang kering dari warung-warung di pinggir arena.
+
+Pak Sudarmo, dengan Kendilbert digendong hati-hati menggunakan gendongan bayi yang dimodifikasi, berjalan menuju meja nomor 17 (angka sial menantunya, tapi ia berharap bisa membalikkan nasib). Ia meletakkan Kendilbert dengan sangat perlahan, memastikan posisinya menghadap tepat ke arah panggung utama, di mana para juri—terdiri dari ahli akustik sayuran, seniman tembikar ternama, dan seorang pensiunan insinyur penerbangan yang entah bagaimana tersesat ke acara ini—duduk dengan ekspresi serius.
+
+Di sebelahnya, Ibu Ratmi, rival bebuyutannya dalam kompetisi kerenyahan, sedang memoles kendinya yang berbentuk angsa dengan semprotan berisi air embun pegunungan yang dikumpulkan saat bulan purnama. Mereka bertukar pandang singkat, sebuah komunikasi tanpa kata yang mengandung campuran persaingan sengit dan rasa hormat mutual terhadap obsesi aneh mereka.
+
+"Semoga kendimu tidak masuk angin, Darmo," sindir Ibu Ratmi, suaranya setajam ujung daun seledri.
+"Semoga angsamu tidak bertelur kejutan di tengah penjurian, Ratmi," balas Pak Sudarmo dengan senyum tipis.
+
+Babak "Presentasi Statis" berjalan lancar. Para juri berkeliling, mengamati setiap kendi dan seledri dengan kaca pembesar dan sesekali mengangguk atau menggeleng secara misterius. Kendilbert dan SAVU neon Pak Sudarmo tampaknya menarik perhatian positif, terutama dari pensiunan insinyur penerbangan yang tampak terpesona oleh pola urat daun seledri.
+
+Kemudian, tibalah saatnya untuk kategori "Kerenyahan Harmonis". Satu per satu, peserta membawa kendi mereka ke panggung. Juri ahli akustik akan mengambil sebatang seledri, memasangnya di mikrofon khusus, dan menggigitnya dengan gigi palsu berlapis platinum yang terkalibrasi sempurna. Spektogram suara "kres" akan ditampilkan di layar besar.
+
+Ketegangan terasa di udara, lebih pekat daripada kuah rendang yang dimasak semalaman. Ketika giliran Pak Sudarmo tiba, jantungnya berdebar kencang. Ia menyerahkan Kendilbert kepada asisten juri dengan tangan sedikit gemetar.
+
+Ahli akustik, Dr. Harmonika Sayuran (nama asli, bukan panggung), memilih batang SAVU terbesar. Ia memasangnya di mikrofon, mengambil napas dalam-dalam, dan...
+
+*KRRREESSSSSSSSSHHHHHH!*
+
+Suara yang dihasilkan begitu jernih, begitu resonan, begitu... sempurna. Grafik spektogram di layar melonjak membentuk pola simetris yang indah, menyerupai kembang api sonik. Penonton menahan napas. Ini adalah suara "kres" terbaik yang pernah terdengar di sejarah Festival Gemitir Seledri.
+
+Pak Sudarmo hampir pingsan karena lega dan bangga. Ia sudah bisa merasakan medali emas (yang sebenarnya terbuat dari perunggu berlapis emas imitasi) di lehernya.
+
+## Babak IV: Insiden Aeronautika yang Tak Terduga
+
+Namun, tepat pada saat puncak euforia itu, sesuatu yang aneh terjadi. Saat Dr. Harmonika meletakkan sisa batang seledri yang telah digigitnya di atas meja juri, batang itu tidak jatuh begitu saja. Ia melayang sejenak, sekitar dua sentimeter di atas permukaan meja, sebelum berputar pelan dan melesat ke atas dengan kecepatan yang mengejutkan.
+
+Keheningan sontak pecah menjadi gumaman kebingungan, lalu teriakan kaget. Batang seledri SAVU itu kini terbang mengitari panggung seperti serangga hijau neon raksasa yang kebingungan. Ia menukik, berbelok tajam, bahkan melakukan manuver *loop-the-loop* kecil di atas kepala pensiunan insinyur penerbangan, yang kini mencatat dengan panik di buku catatannya.
+
+"Itu... itu terbang!" pekik seseorang dari kerumunan.
+"Legenda itu benar!" sahut yang lain.
+"Tangkap seledri itu! Mungkin ia membawa pesan dari Eyang Suparman!" teriak seorang fanatik sejarah lokal.
+
+Kekacauan pun terjadi. Orang-orang mulai melompat-lompat, mencoba menangkap batang seledri terbang itu dengan jaring kupu-kupu, topi, bahkan dengan tangan kosong. Para juri berlindung di bawah meja, kecuali sang insinyur yang malah berdiri di atas kursi untuk mendapatkan pandangan lebih baik.
+
+Pak Sudarmo terpaku. Seledrinya. Seledri juaranya. Terbang. Bagaimana ini bisa terjadi? Apakah ini karena bisikan kata-kata penyemangatnya terlalu efektif? Atau apakah plankton bioluminesen itu memiliki efek samping yang tidak tercantum di brosur?
+
+Kemudian ia teringat sesuatu. Retakan halus di bibir Kendilbert. Mungkinkah retakan itu, dikombinasikan dengan frekuensi spesifik dari suara "kres" super resonan tadi, menciptakan semacam medan energi aneh yang memicu sifat aerodinamis laten SAVU? Teorinya absurd, tentu saja, tapi di Kota Rendang Kering, absurditas seringkali merupakan penjelasan yang paling masuk akal.
+
+Sementara itu, batang seledri terbang itu, seolah bosan dengan panggung, melesat ke arah kerumunan, menyebabkan gelombang kepanikan baru. Ia terbang zig-zag melewati kepala orang-orang, daun neonnya meninggalkan jejak cahaya samar.
+
+"Kendilbert!" seru Pak Sudarmo tiba-tiba, sebuah ide gila muncul di benaknya. Ia merebut kembali kendinya dari asisten juri yang masih terpana. "Hanya kau yang bisa menghentikannya!"
+
+Ia berlari mengejar seledri terbang itu, memegang Kendilbert di depannya seperti perisai atau mungkin... penangkal petir sayuran? Kapten Mengunyah, yang entah bagaimana berhasil menyelinap ke arena festival (kemungkinan besar tertarik oleh aroma seledri yang melimpah), mengamatinya dari bawah meja penjual es cincau dengan ekspresi datar yang biasa. Mungkin ia berpikir, "Nah, ini baru tontonan yang menarik."
+
+## Babak V: Pengejaran dan Kesimpulan yang Renyah
+
+Pengejaran berlangsung sengit dan penuh komedi. Pak Sudarmo, dengan Kendilbert teracung, berlari melewati kerumunan yang kacau. Seledri terbang itu tampak mempermainkannya, terbang rendah lalu tiba-tiba melesat tinggi, melakukan manuver yang akan membuat pilot jet tempur paling berpengalaman pun pusing.
+
+"Kembalilah, SAVU! Kembali ke Kendilbert!" teriak Pak Sudarmo, merasa sedikit konyol berteriak pada sebatang sayuran terbang.
+
+Tiba-tiba, seledri itu terbang lurus ke arah menara jam tua di tengah alun-alun. Ia menabrak lonceng besar di puncaknya dengan bunyi *'ting!'* yang nyaring. Anehnya, bunyi lonceng itu sepertinya memiliki efek pada seledri. Kilauan neonnya meredup sedikit, dan gerakannya menjadi kurang stabil.
+
+"Frekuensi!" gumam Pak Sudarmo. "Frekuensi suara mempengaruhinya!"
+
+Ia melihat sekeliling dengan panik mencari sumber suara yang tepat. Matanya tertuju pada Ibu Ratmi, yang sedang berusaha menenangkan kendinya yang berbentuk angsa, yang tampak gelisah karena keributan itu. Kendi angsa Ibu Ratmi memiliki fitur unik: sebuah peluit kecil di paruhnya yang akan berbunyi jika air di dalamnya terlalu panas atau terlalu dingin.
+
+"Ratmi!" seru Pak Sudarmo. "Peluit angsamu! Bunyikan!"
+Ibu Ratmi menatapnya bingung. "Untuk apa?"
+"Tidak ada waktu untuk menjelaskan! Mungkin itu bisa menetralisir... efek terbangnya!"
+
+Meski ragu, persaingan mereka sejenak terlupakan demi mengatasi krisis sayuran terbang ini. Ibu Ratmi meniup peluit di paruh kendi angsanya. Suara melengking yang aneh, mirip suara tikus terjepit dicampur seruling bambu sumbang, memenuhi udara.
+
+Ajaibnya, itu berhasil. Seledri terbang itu mulai bergetar hebat, kilauannya meredup total, dan ia jatuh perlahan seperti daun layu. Dengan refleks yang mengejutkan untuk usianya, Pak Sudarmo melompat dan menangkap batang seledri itu tepat sebelum menyentuh tanah, mendaratkannya dengan lembut di dalam Kendilbert.
+
+Keheningan kembali menyelimuti alun-alun, hanya dipecahkan oleh suara kunyahan Kapten Mengunyah yang menemukan sisa keripik rendang di bawah meja.
+
+Para juri perlahan muncul dari bawah meja. Dr. Harmonika Sayuran merapikan jasnya. "Baiklah," katanya dengan suara sedikit bergetar. "Setelah... demonstrasi aerodinamika yang tak terduga... kami memutuskan untuk menambahkan kategori baru tahun ini: 'Potensi Kinetik Tak Terduga'."
+
+Pak Sudarmo, memeluk Kendilbert dan seledri yang kini kembali normal (meski sedikit lemas), dinyatakan sebagai pemenang ganda: Kerenyahan Harmonis dan Potensi Kinetik Tak Terduga. Ibu Ratmi mendapat penghargaan khusus untuk "Intervensi Akustik Darurat".
+
+Malam itu, Pak Sudarmo duduk di beranda, memoles Kendilbert dengan lebih lembut dari biasanya. Kapten Mengunyah tidur di kakinya, mungkin memimpikan padang rumput seledri terbang. SAVU yang tadi terbang kini tersimpan aman di dalam kendi, tidak menunjukkan tanda-tanda akan melakukan penerbangan lagi.
+
+"Kau memang istimewa, Kendilbert," bisik Pak Sudarmo. "Mungkin retakanmu itu bukan sekadar senyum kebijaksanaan. Mungkin itu adalah portal menuju kemungkinan yang... renyah."
+
+Di kejauhan, menara jam kota berdentang, dan untuk sesaat, Pak Sudarmo bersumpah ia melihat daun seledri di dalam Kendilbert berkedip samar. Atau mungkin itu hanya pantulan lampu jalan pada permukaan tanah liat yang basah. Di Kota Rendang Kering, batas antara kenyataan dan absurditas memang setipis kulit bawang.
+
+---
+**Illustration:** "A middle-aged Indonesian man (Pak Sudarmo) with a well-groomed mustache frantically chasing a single, glowing green celery stalk that is flying erratically through a chaotic town square festival. The man is holding a traditional clay water jug (Kendi) defensively. In the background, confused townspeople look up, some trying to catch the celery with butterfly nets. A capybara wearing a small hat observes the scene calmly from under a food stall. The style should be humorous and slightly surreal."

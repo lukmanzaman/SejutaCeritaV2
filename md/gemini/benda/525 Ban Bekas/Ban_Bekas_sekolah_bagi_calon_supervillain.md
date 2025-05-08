@@ -1,0 +1,86 @@
+# Akademi Vulkanisir Visi Vilain
+
+Institut Kegelapan Karet Kendaraan, atau yang lebih sering disebut IKKK oleh segelintir orang yang tahu keberadaannya (dan berani menyebut namanya tanpa tertawa terbahak-bahak), adalah sebuah institusi pendidikan yang unik. Tersembunyi di balik gunungan ban bekas tertinggi di sisi kota yang paling sering dilupakan oleh petugas kebersihan dan peta pariwisata, IKKK mendedikasikan dirinya pada seni dan ilmu kejahatan skala kecil hingga menengah, dengan penekanan kurikulum yang agak... spesifik. Bagi kami, para siswa yang beruntung (atau cukup putus asa) untuk diterima, ini adalah gerbang menuju masa depan gemilang sebagai antagonis yang disegani, setidaknya di tingkat kelurahan. Aku, Dimas Getas, adalah salah satu calon legenda tersebut, dan ini adalah sedikit catatan tentang tahun pertamaku yang penuh pencerahan.
+
+Tentu saja, dari luar, IKKK tidak tampak seperti pusat keunggulan jahat. Bangunannya adalah bekas gudang vulkanisir yang ditinggalkan setelah pemilik sebelumnya menyadari bahwa mencoba menambal ban traktor raksasa dengan lem super dan harapan adalah model bisnis yang cacat. Catnya mengelupas seperti kulit terbakar matahari, atapnya bocor di tempat-tempat yang paling tidak terduga (seringkali tepat di atas proyektor saat presentasi "Rencana Lima Tahunan Menguasai Pasar Gelap Tutup Pentil"), dan aroma karet terbakar permanen yang samar-samar menyelimuti area itu bukanlah bagian dari efek khusus atmosferik, melainkan masalah ventilasi kronis.
+
+Namun, seperti yang selalu dikatakan Kepala Sekolah Dr. Mangkrak dengan tatapan mata lelah yang seolah memikul beban seluruh ban bekas di dunia, "Penampilan bisa menipu, terutama jika kau cukup pintar untuk meletakkan ban kempes di depan pintu masuk yang sebenarnya." Beliau adalah sosok yang... kompleks. Bertubuh kurus dengan jas yang selalu tampak kebesaran dan dasi kupu-kupu miring yang sepertinya menyerah pada gravitasi bertahun-tahun lalu, Dr. Mangkrak memancarkan aura kegagalan yang hampir agung. Tapi jangan salah, di balik kacamata tebal dan helaan napas panjangnya, tersimpan visi—visi di mana ban bekas bukan sekadar sampah, melainkan metafora, alat, dan terkadang, senjata tumpul yang mengejutkan.
+
+"Ingat, anak-anak," ceramahnya pada hari orientasi kami, sambil menunjuk tumpukan ban motor di sudut aula utama (yang juga berfungsi sebagai kantin dan laboratorium kimia dasar), "Ban adalah lingkaran kehidupan... yang kempes. Ia melambangkan siklus keberuntungan yang naik turun, potensi yang tak terpenuhi, dan yang terpenting, kemampuan untuk menggelinding ke tempat yang tidak seharusnya dan menyebabkan ketidaknyamanan minor!" Kami semua mengangguk khidmat, meskipun aku curiga beberapa dari kami hanya terpesona oleh bagaimana debu menari-nari di sorot lampu bohlam 40 watt yang berkedip di atas kepalanya.
+
+## Kurikulum Karet dan Karakter Keras Kepala
+
+Struktur pendidikan di IKKK, harus kuakui, sangat inovatif. Lupakan matematika atau sastra. Di sini, kami mempelajari mata kuliah seperti "Dasar-dasar Tawa Jahat Tingkat Pemula" (diajarkan oleh Profesor Ngakak, yang ironisnya memiliki suara paling monoton di dunia), "Seni Menyelinap Dengan Elegan (di atas tumpukan ban tanpa menimbulkan suara 'kriet' yang mencurigakan)", "Pengantar Sabotase Peralatan Rumah Tangga Menggunakan Karet Gelang", dan tentu saja, mata kuliah wajib andalan: "Ekonomi Kejahatan Berbasis Ban Bekas".
+
+Yang terakhir ini diajarkan oleh Bu Pentilawati, seorang wanita energik dengan obsesi yang agak mengkhawatirkan pada pola tapak ban. Beliau bisa mengidentifikasi merek, model, dan tahun pembuatan ban hanya dengan melihat bekasnya di lumpur, sebuah keahlian yang, menurutnya, "tak ternilai harganya saat kau perlu menuduh kambing hitam yang salah atas insiden penggembosan massal di tempat parkir." Teorinya berkisar pada bagaimana ban bekas dapat didaur ulang menjadi alat kejahatan yang hemat biaya, mulai dari ketapel raksasa untuk meluncurkan pesan ancaman (yang ditulis di sobekan ban dalam), hingga perisai darurat saat dikejar oleh anjing penjaga yang terlalu antusias.
+
+Praktikumnya selalu menjadi sorotan. Pernah kami ditugaskan membuat "perangkap non-letal" dari tiga ban sepeda dan seutas tali jemuran. Hasilnya bervariasi. Regina Roda, saingan abadiku yang ambisius tapi otaknya sepertinya terbuat dari karet busa, berhasil membuat instalasi seni modern yang secara tidak sengaja menjerat Profesor Ngakak selama jam makan siang. Sementara itu, karyaku, sebuah mekanisme pelontar ban canggih (menurut interpretasiku), malah meluncurkan dirinya sendiri ke jendela kantor Dr. Mangkrak dengan presisi yang mengagumkan. Kepala Sekolah hanya menghela napas lebih panjang dari biasanya hari itu. Ini, tentu saja, adalah bagian dari proses pembelajaran yang brilian, mengasah kemampuan kita untuk berimprovisasi dalam menghadapi kegagalan—sebuah keahlian supervillain yang krusial.
+
+Di antara siswa, ada beragam karakter. Ada Guntur Gelinding, pria besar pendiam yang berkomunikasi hanya melalui dengusan dan mampu melempar ban truk seperti frisbee. Ada juga Si Kembar Licin, Lana dan Lini, yang spesialisasinya adalah menyelinap masuk dan menukar semua ban kiri di tempat parkir dengan ban kanan, menyebabkan kebingungan massal saat jam pulang kerja. Dan tentu saja, Regina Roda, dengan rambut dikuncir dua yang mencuat seperti antena dan senyum licik permanen. Dia selalu berusaha mengungguli semua orang, terutama aku, dalam setiap tugas. Obsesinya pada ban truk monster hampir legendaris; dia bahkan memiliki poster ban Bigfoot ukuran penuh di dinding asramanya (yang sebenarnya adalah lemari sapu yang dialihfungsikan).
+
+Aku sendiri, Dimas Getas, melihat diriku sebagai calon dalang intelektual. Mungkin aku tidak sekuat Guntur atau selicin si kembar, tapi aku punya otak! Aku menghabiskan waktu luangku di perpustakaan IKKK (sebuah rak buku reyot berisi manual mobil bekas tahun 80-an dan beberapa komik detektif yang halamannya lengket) merancang skema-skema brilian. Rencana terbaruku melibatkan penggunaan strategis ban-ban go-kart untuk menciptakan kekacauan koreografi di festival makanan lokal. Tentu saja, aku masih memikirkan detail logistiknya, seperti bagaimana mendapatkan go-kart tanpa ketahuan dan bagaimana memastikan ban-ban itu tidak malah menabrak stan es krim favoritku. Kejahatan membutuhkan perencanaan matang.
+
+Satu hal yang selalu ditekankan oleh Dr. Mangkrak adalah pentingnya Proyek Akhir Semester. Tahun ini, temanya adalah "Kekacauan Skala Lingkungan: Demonstrasi Keusilan Menggunakan Minimal Lima Ban Bekas". Seluruh sekolah berdengung dengan antisipasi. Regina berencana membangun "monster ban" raksasa untuk menakut-nakuti merpati di taman kota. Guntur, kudengar, ingin mencoba menggelindingkan ban traktor raksasa menuruni bukit menuju balai kota (tujuannya masih belum jelas, mungkin hanya untuk melihat apa yang terjadi). Aku sendiri sedang menyempurnakan rencanaku yang melibatkan serangkaian ban sepeda yang dicat fluorescent dan diatur untuk mengeja pesan samar ("AWAS LICIN"?) di lapangan utama saat malam hari. Potensi kejahatannya mungkin tidak langsung terlihat, tapi aku yakin efek psikologisnya akan mendalam. Atmosfer kompetisi sangat terasa, semua orang ingin membuat Dr. Mangkrak terkesan dan memenangkan "Piala Pentil Emas" tahunan.
+
+## Benda Pusaka dan Ancaman Tak Terduga
+
+Di tengah kesibukan persiapan proyek akhir semester ini, ada satu objek di IKKK yang selalu menarik perhatianku, meski tampak tak berguna bagi kebanyakan orang. Di sudut kantor Dr. Mangkrak yang berantakan, di atas lemari arsip yang miring, tergeletak sebuah ban mobil tua yang tampak biasa saja, kecuali warnanya yang agak pudar dan ada plakat kecil di sebelahnya: "Ban Pirelli Peninggalan Perang Dunia II. Diduga Kuat Pernah Melindas Dokumen Sangat Rahasia (Atau Mungkin Hanya Genangan Air)". Dr. Mangkrak sangat bangga pada ban ini. Beliau sering menunjuknya saat memberi kuliah tentang "Artefak Kejahatan Bersejarah", mengklaim bahwa ban ini memiliki "aura kegagalan birokrasi" yang kuat.
+
+"Perhatikan baik-baik, Getas," katanya suatu kali ketika aku sedang dipanggil ke kantornya (karena insiden peluncuran ban ke jendela itu). "Ban ini adalah saksi bisu sejarah. Bayangkan kemungkinan dokumen apa yang pernah dilindasnya! Rencana invasi? Kode rahasia? Daftar belanjaan seorang jenderal? Ketidakpastian itulah yang membuatnya berharga!" Aku mengangguk sopan, meskipun dalam hati berpikir ban itu lebih cocok jadi pot bunga atau ayunan darurat. Regina sering mengejek ban itu, menyebutnya "barang rongsokan Mangkrak".
+
+Kami semua begitu terfokus pada Proyek Akhir Semester, pada persaingan internal, pada mimpi-mimpi kecil kami tentang kejahatan tingkat RT, sehingga kami tidak menyadari awan gelap (yang lebih gelap dari asap ban terbakar biasanya) mulai berkumpul di atas IKKK. Fokus kami pada kompetisi internal adalah pengalihan perhatian yang sempurna dari masalah yang sebenarnya.
+
+Semua dimulai pada suatu Selasa pagi yang cerah dan berbau karet seperti biasa. Saat Bu Pentilawati sedang mendemonstrasikan cara paling efisien untuk menggunakan dongkrak mobil sebagai alat intimidasi non-verbal, pintu depan gudang terbuka dengan bantingan keras. Bukan Dr. Mangkrak, bukan pula siswa yang terlambat. Di ambang pintu berdiri seorang wanita tua kecil bertubuh bungkuk, mengenakan celemek bermotif bunga-bunga, topi rajut ungu, dan ekspresi wajah yang bisa membuat susu paling segar pun langsung basi. Di belakangnya, tampak beberapa sosok kekar dengan kaus bertuliskan "Tim Penagih Profesional: Kami Tidak Menerima Alasan, Hanya Pembayaran (Atau Ban Bekas Jika Kondisinya Bagus)".
+
+Wanita itu adalah Nyonya Karburator, pemilik lahan tempat IKKK berdiri, termasuk gunung ban bekas yang menjadi latar belakang kami sehari-hari. Dan dia tidak terlihat senang.
+
+"Mangkrak!" suaranya melengking, memecah keheningan aula yang biasanya hanya diisi dengungan mesin vulkanisir imajiner dan tawa jahat yang dipaksakan. "Sewanya sudah jatuh tempo tiga bulan lalu! Aku sudah memberimu kelonggaran karena aku kasihan melihat usahamu yang... unik ini. Tapi kesabaranku ada batasnya, sama seperti tapak ban yang terus menerus digunakan!"
+
+Dr. Mangkrak muncul dari kantornya, wajahnya lebih pucat dari ban dalam baru. "Nyonya Karburator! Sungguh sebuah... kejutan yang tidak menyenangkan! Saya... eh... kami sedang dalam proses finalisasi transfer dana antar-dimensi yang agak rumit, Anda tahu, bisnis supervillain..."
+
+"Jangan coba-coba membual soal dimensi denganku, anak muda!" bentak Nyonya Karburator, menunjuk dengan jari keriputnya. "Aku sudah berurusan dengan penyewa yang lebih aneh darimu. Ada kelompok pemuja jamur bercahaya, ada perkumpulan kolektor tutup botol langka... setidaknya mereka bayar sewa tepat waktu! Kau punya waktu sampai matahari terbenam untuk melunasi tunggakan, atau tempat ini akan kujadikan peternakan ulat sutra terbesar di kecamatan!"
+
+Kepala Sekolah tergagap. Para siswa membeku. Proyek Akhir Semester mendadak terasa tidak penting. Ini adalah krisis nyata! IKKK, rumah kami, tempat kami belajar menjadi ancaman masyarakat skala kecil, terancam punah!
+
+## Kekacauan Kreatif dan Solusi Tak Terduga
+
+Panik menyebar lebih cepat daripada api di tumpukan ban kering. Rencana-rencana jahat mini terlupakan. Semua energi kini tercurah untuk menyelamatkan sekolah. Regina, dalam momen keputusasaan yang langka, menyarankan untuk membangun barikade raksasa dari ban truk monster di pintu masuk. Guntur hanya mendengus setuju dan mulai mengangkat ban-ban terdekat. Si Kembar Licin mengusulkan untuk menyelinap ke rumah Nyonya Karburator dan menukar semua label di kaleng makanannya.
+
+"Tidak, tidak!" seru Dr. Mangkrak, meremas-remas dasi kupu-kupunya. "Kekerasan dan sabotase skala kecil tidak akan berhasil padanya! Dia kebal terhadap trik-trik murahan! Pernah ada penyewa yang mencoba menghipnotisnya dengan jam saku antik; dia malah menggunakan jam itu untuk memukul kepala si penghipnotis!"
+
+Di tengah kekacauan itu, mataku tertuju pada kantor Dr. Mangkrak. Pada ban Pirelli antik yang tergeletak di atas lemari arsip. Sebuah ide gila—atau mungkin brilian?—mulai terbentuk. Aku teringat klaim Dr. Mangkrak tentang ban itu bisa membuat orang tersandung jika diletakkan dengan benar. Mungkin itu hanya bualan, tapi dalam situasi genting seperti ini...
+
+"Kepala Sekolah!" seruku, berlari ke arahnya. "Ban Perang Dunia II Anda! Yang katanya bisa bikin orang tersandung!"
+
+Dr. Mangkrak menatapku kosong sejenak, lalu matanya melebar. "Ban Pirelli keramat itu! Getas, kau jenius! Itu bukan sekadar ban, itu adalah artefak ketidakberuntungan terkonsentrasi! Tapi... bagaimana?"
+
+"Kita letakkan di jalur yang paling mungkin dilewati Nyonya Karburator saat dia kembali nanti sore!" usulku. "Di tempat yang agak gelap, dekat pintu keluar!"
+
+Rencana itu begitu absurd, begitu tidak mungkin berhasil, sehingga semua orang langsung setuju. Dengan kerja sama tim yang belum pernah terjadi sebelumnya (biasanya kami terlalu sibuk saling menyabotase), kami dengan hati-hati menurunkan Ban Pirelli keramat itu. Guntur mengangkatnya dengan mudah, sementara aku dan Regina mengarahkannya ke posisi strategis di dekat pintu keluar, sedikit tersembunyi di balik tumpukan ban dalam bekas. Kami menatanya dengan sudut kemiringan yang kami anggap paling "berpotensi menyebabkan tersandung".
+
+Sore pun tiba. Matahari mulai turun, membiaskan cahaya jingga melalui jendela-jendela gudang yang kotor. Nyonya Karburator kembali, kali ini dengan wajah lebih masam dan tim penagihnya tampak siap beraksi.
+
+"Waktunya habis, Mangkrak! Mana uangnya?" tuntutnya, melangkah masuk dengan percaya diri.
+
+Dr. Mangkrak mencoba mengulur waktu dengan pidato menyentuh tentang pentingnya pendidikan alternatif bagi calon-calon pengacau masyarakat, tapi Nyonya Karburator tidak terpengaruh. Dia berjalan melewati kami, menuju pintu keluar, mungkin untuk memberi isyarat pada timnya untuk mulai mengosongkan tempat.
+
+Dan kemudian, itu terjadi. Kakinya mengenai sesuatu. Ban Pirelli Peninggalan Perang Dunia II itu. Sesuai dengan reputasi (atau kebetulan semata), Nyonya Karburator kehilangan keseimbangan. Dengan pekikan kaget, dia terhuyung ke belakang... dan jatuh dengan bunyi 'gedebuk' yang empuk ke atas tumpukan ban dalam yang telah kami siapkan sebagai "bantalan pendaratan darurat" (ide Regina, harus kuakui).
+
+Hening seketika. Tim penagih membeku. Kami semua menahan napas, menunggu ledakan amarah yang dahsyat.
+
+Nyonya Karburator duduk di tengah tumpukan ban dalam, topinya miring, celemeknya sedikit sobek. Dia mengerjap beberapa kali. Lalu, sesuatu yang tak terduga terjadi. Dia mulai tertawa. Bukan tawa jahat seperti yang kami pelajari, tapi tawa geli yang tulus.
+
+"Hahaha! Sudah lama sekali aku tidak jatuh seperti itu!" katanya, masih tertawa. Dia melihat ke sekeliling, pada wajah-wajah kami yang tegang, pada kekacauan ban di mana-mana, pada Ban Pirelli yang kini tergeletak tak berdosa. "Kalian ini benar-benar sekumpulan orang aneh, ya?"
+
+Dia bangkit perlahan, dibantu oleh Dr. Mangkrak yang masih gemetaran. "Baiklah, baiklah," katanya, merapikan celemeknya. "Aku tidak akan mengusir kalian. Melihat kekacauan kreatif ini... entah bagaimana membuatku kasihan. Tapi ada syaratnya!"
+
+Syaratnya? Kami harus membantu merawat dua puluh tujuh kucingnya setiap akhir pekan. Membersihkan kotak pasir, menyisir bulu, bermain dengan bola benang. Sebuah tugas yang jauh dari citra supervillain.
+
+## Epilog Karet
+
+Dan begitulah IKKK selamat. Proyek Akhir Semester dibatalkan, digantikan oleh "Proyek Kemanusiaan Wajib: Manajemen Felinologi Terapan". Piala Pentil Emas tahun ini diberikan kepada Ban Pirelli antik itu, yang kini dipajang dengan lebih terhormat di aula utama.
+
+Aku, Dimas Getas, mencatat semua ini dalam jurnal rahasiaku. Tentu saja, insiden ini adalah bukti nyata kehebatan IKKK. Kami menghadapi krisis eksistensial (meski aku tak boleh memakai kata itu) dan keluar sebagai pemenang, menggunakan kecerdikan, kerja sama tim, dan sebuah artefak ban bersejarah. Fakta bahwa kemenangan kami melibatkan kesepakatan untuk merawat kucing selama sisa masa studi kami hanyalah detail kecil, sebuah manuver strategis jangka panjang yang cerdas untuk mendapatkan simpati pemilik lahan. Jelas sekali, ini adalah langkah pertama kami menuju dominasi—dimulai dari dominasi atas jadwal makan kucing Nyonya Karburator. Masa depan kejahatan tampak cerah, atau setidaknya, berbulu dan sedikit berbau amis. Regina masih kesal karena ide ban truk monsternya tidak digunakan, tapi dia tampak sangat ahli dalam mengayunkan mainan bulu ayam untuk Kucing bernama Baron Von Fluffernutter. Siklus di IKKK terus berputar, seperti ban yang tak pernah benar-benar kempes.
+
+---
+**Illustration:** "An elderly woman wearing a purple knitted hat and a floral apron, mid-fall backwards into a huge, soft pile of inner tubes inside a dilapidated warehouse filled with stacks of old tires. A skinny man in an oversized suit and crooked bow tie looks on in panic. Several awkwardly dressed teenagers, resembling low-budget villains, watch with wide eyes. A single, antique-looking Pirelli tire lies conspicuously on the floor near the woman's feet. The lighting is dim, dusty warehouse light. Absurd, humorous scene."

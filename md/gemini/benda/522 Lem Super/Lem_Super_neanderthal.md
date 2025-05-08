@@ -1,0 +1,58 @@
+# Rekat Erat Zaman Batu Kapak
+
+## Di Mana Ide Cemerlang Bertemu Lumpur Purba
+
+Zorp dari Suku Ngung-Ngung sedang mengalami hari yang, terus terang saja, agak membosankan. Perburuan hari ini menghasilkan satu kelinci prasejarah yang kecepatannya melampaui ekspektasi aerodinamis seekor kelinci, dan sebuah argumen berkepanjangan dengan Grok mengenai metode terbaik mengupas buah beri berduri (Zorp bersikeras metode "lempar ke batu sampai pecah", sementara Grok lebih tradisionalis dengan metode "kunyah hati-hati, ludahkan durinya nanti"). Matahari Pleistosen bersinar terik, memantulkan kilau dari gletser di kejauhan yang, menurut tetua suku, perlahan-lahan mendekat untuk memberikan pelukan dingin yang tidak diinginkan siapa pun.
+
+Kehidupan di Lembah Dengkur, sejujurnya, mulai terasa repetitif. Bangun, geram sedikit pada matahari, coba tangkap sesuatu yang bergerak, gagal, makan akar-akaran, geram lagi pada bulan, tidur. Zorp mendambakan sesuatu yang lebih. Sesuatu yang… berbeda. Mungkin sedikit bumbu petualangan, atau setidaknya, cara yang lebih efisien untuk menempelkan ujung tombak ke gagangnya tanpa harus mengikatnya dengan urat mammoth yang selalu putus di saat paling tidak tepat.
+
+Saat itulah benda itu jatuh dari langit. Bukan meteor, bukan pula burung raksasa yang kehilangan kendali kandung kemihnya (kejadian yang pernah terjadi dan meninggalkan kesan mendalam, terutama pada kepala Tetua Oog). Benda ini berkilau, logamik, dan mendarat dengan bunyi *'KLANG-gedebuk-pelan'* yang aneh di padang rumput tak jauh dari gua suku. Bentuknya seperti peti, tapi tanpa pegangan yang jelas dan dihiasi simbol-simbol aneh yang tidak menyerupai jejak kaki bison maupun lukisan tangan di dinding gua.
+
+Zorp, didorong oleh kombinasi rasa ingin tahu dan kebosanan tingkat lanjut, mendekati objek misterius itu. Grok hanya menggeram dari kejauhan, sibuk dengan buah berinya, mungkin berpikir Zorp akan dimakan oleh peti logam itu, yang mana akan menyelesaikan perdebatan mereka secara definitif. Zorp menepuk peti itu. Dingin. Dia mencoba mengangkatnya. Berat. Dia menendangnya. Kakinya sakit, peti itu tidak bergeming. Akhirnya, dengan menggunakan batu runcing sebagai linggis darurat, dia berhasil membuka salah satu sisi peti.
+
+Di dalamnya, tersusun rapi, adalah puluhan tabung kecil berwarna cerah. Masing-masing berisi cairan bening. Zorp mengambil satu. Ada gambar aneh di tabung itu: dua jari yang saling menempel dengan ekspresi panik di wajah tak kasat mata mereka. Di bawahnya ada tulisan yang bahkan lebih aneh lagi, "Cling-O-Rama: Rekatkan Duniamu! (Peringatan: Jangan Ditelan, Dioleskan ke Mata, atau Digunakan Sebagai Pengganti Akal Sehat)". Tentu saja, Zorp tidak bisa membacanya. Baginya, itu hanyalah cairan bening dalam wadah menarik. Air? Mungkin. Dia membuka tutupnya, sedikit cairan tumpah ke jarinya. Refleks, dia menggaruk hidungnya. Jarinya menempel.
+
+## Sebuah Revolusi Perekat Dimulai (Secara Tidak Sengaja)
+
+Setelah kepanikan singkat dan usaha sia-sia melepaskan jari dari hidungnya (yang melibatkan menarik, memutar, dan akhirnya meminta bantuan Blorg yang mencoba menggigitnya lepas), Zorp menyadari potensi cairan ini. Ini bukan air biasa. Ini… *air ajaib yang membuat benda menempel!*
+
+Penemuan ini disambut dengan skeptisisme oleh Suku Ngung-Ngung. Tetua Oog curiga ini adalah sihir jahat dari gletser yang mendekat. Grok menuduh Zorp mencoba menempelkan semua buah beri untuk dirinya sendiri. Tapi Zorp, dengan semangat seorang penemu (atau setidaknya seseorang yang sangat ingin pamer), mendemonstrasikannya. Dia menempelkan batu ke batu. Dia menempelkan daun ke dahan (yang biasanya membutuhkan ludah dan harapan). Dia bahkan berhasil menempelkan kembali kepala boneka kayu milik anak Blorg yang patah, membuatnya mendapatkan anggukan pertama yang nyaris seperti pujian dari Blorg seumur hidupnya.
+
+Namun, aplikasi terbesar muncul di benak Zorp saat dia melihat jejak kaki mammoth raksasa di lumpur dekat sungai. Mammoth. Besar, berbulu, dan sumber daging, tulang, serta urat pengikat tombak yang sangat dibutuhkan. Tapi menangkapnya adalah mimpi buruk logistik. Biasanya melibatkan banyak teriakan, lari-larian panik, dan seringkali berakhir dengan pemburu yang terinjak atau terlempar.
+
+"Aha!" (atau lebih tepatnya, "Oorgh!"), pikir Zorp. Bagaimana jika... bagaimana jika mereka tidak perlu mengejar mammoth? Bagaimana jika mammoth yang *datang* ke mereka dan... *tidak bisa pergi*?
+
+Rencananya brilian dalam kesederhanaannya yang absurd. Mereka akan mencari jalur yang sering dilalui mammoth. Mereka akan mengolesi tanah di jalur itu dengan cairan ajaib dari tabung-tabung kecil itu. Mammoth lewat, kakinya menempel, dan *voila!* Makan malam berukuran super besar, siap diambil.
+
+Persiapan dilakukan dengan semangat baru. Seluruh suku (kecuali Grok yang masih menggerutu tentang buah beri) dikerahkan untuk mengumpulkan tabung-tabung dari peti logam. Mereka menemukan area berlumpur di dekat sumber air panas kecil, tempat mammoth sering minum. Area ini terkenal licin, tanahnya berwarna coklat kemerahan yang aneh dan sedikit berbau belerang – detail yang dianggap Zorp tidak relevan, hanya menambah tantangan untuk tidak terpeleset saat mengoleskan lem. Puluhan tabung "Cling-O-Rama" dikosongkan ke permukaan lumpur, menciptakan lapisan bening berkilauan yang tampak sangat tidak alami di lanskap Pleistosen. (Narator: Perlu dicatat bahwa lumpur ini, kaya akan senyawa besi oksida terhidrasi dan beberapa mineral vulkanik langka yang tidak akan teridentifikasi hingga ribuan tahun kemudian oleh ahli geologi bernama Dr. Stephanie Puddle, memiliki sifat katalitik yang tidak terduga ketika bertemu dengan *cyanoacrylate*, bahan aktif dalam lem super. Tapi siapa yang peduli geologi saat ada mammoth untuk ditangkap?)
+
+## Ketika Segalanya Menjadi Terlalu Lengket
+
+Seekor mammoth muda yang naif, yang kita sebut saja Manny (karena kurangnya imajinasi evolusioner pada saat itu), adalah korban pertama. Dia berjalan santai menuju sumber air panas, memikirkan betapa indahnya hari itu dan apakah ada rumput yang lebih enak di seberang lembah. Kakinya menyentuh area berlumpur yang berkilauan. Awalnya tidak terasa apa-apa, hanya sedikit lengket. Lalu, saat dia mencoba mengangkat kakinya untuk langkah berikutnya, dia menyadari ada masalah. Kakinya menolak untuk bergerak. Dia menarik lebih keras. Lumpur itu seolah menarik balik.
+
+Suku Ngung-Ngung bersorak dari balik semak-semak. Rencana Zorp berhasil! Mereka berlari keluar, tombak terangkat, siap mengklaim hadiah mereka. Zorp, dalam euforia kemenangannya, berlari paling depan. Dia melompat ke punggung Manny yang panik, mencoba mencari titik lemah.
+
+Di sinilah segalanya mulai berjalan sangat, sangat salah.
+
+Pertama, kaki Zorp sendiri menginjak lumpur lengket saat dia melompat turun. Dia terjebak. Lalu Blorg, yang berlari terlalu dekat, terpeleset dan jatuh. Tangannya mendarat di lem, tepat di sebelah kaki Zorp. Mereka kini menempel bersama. Grok, yang akhirnya memutuskan untuk bergabung (mungkin mencium bau kemenangan, atau hanya ingin melihat Zorp gagal), mencoba menarik Blorg, tetapi malah ikut menempel pada punggung Blorg.
+
+Manny, yang sekarang panik luar biasa karena ada sekelompok Neanderthal berteriak-teriak menempel padanya dan kakinya sendiri menempel di tanah, mulai mengamuk. Dia menarik dengan seluruh kekuatannya. Dan di sinilah efek katalitik lumpur mineral itu benar-benar menunjukkan kekuatannya. Lem itu tidak hanya merekatkan Manny ke tanah; kombinasi lem super dan lumpur aneh itu kini bertindak seperti magnet super absurd.
+
+Batu-batu kecil di dekatnya mulai melayang dan menempel ke kaki Manny. Ranting-ranting pohon terdekat membengkok dan menempel ke bulu Manny. Seekor saber-tooth tiger yang kebetulan lewat, tertarik oleh keributan, terpeleset ke tepi area lengket dan mendapati dirinya menempel pada sisi belakang Manny, mengeluarkan suara geraman kebingungan yang sangat tidak keren.
+
+Situasi berubah dari perburuan sukses menjadi patung hidup kolosal kekacauan prasejarah. Zorp, Blorg, Grok, beberapa anggota suku lainnya, seekor mammoth, seekor saber-tooth, batu-batu, ranting-ranting, dan bahkan beberapa burung sial yang terbang terlalu rendah, semuanya menempel menjadi satu gumpalan besar yang panik dan lengket di tengah lembah. Bulu mammoth beterbangan seperti badai salju lokal, menempel pada semua orang dan segalanya.
+
+Sementara itu, di masa depan yang sangat jauh, di kantor pusat Cling-O-Rama, Agnes Periwinkle, Kepala Departemen Pemasaran yang ambisius, sedang melihat laporan pengiriman yang aneh. "Anomali Adhesif Tak Terjelaskan di Sektor Pleistosen?" gumamnya. "Pasti kesalahan sistem. Kirim saja memo untuk mengabaikannya. Dan siapkan rilis pers untuk produk baru kita: 'Cling-O-Rama: Begitu Kuat, Bisa Merekatkan Masa Lalu!'"
+
+## Dampak Jangka Panjang (dan Sedikit Lengket)
+
+Butuh waktu sangat lama bagi gumpalan lengket di Lembah Dengkur untuk terurai. Hujan deras akhirnya datang beberapa minggu kemudian, perlahan-lahan melarutkan sebagian lem (meskipun tidak seefektif yang diharapkan, berkat lumpur ajaib itu). Manny si Mammoth, setelah berhari-hari menarik, akhirnya berhasil melepaskan kakinya dari lumpur dengan bunyi *'SQUELCH'* yang memuaskan sekaligus menjijikkan, menyeret sebagian besar Suku Ngung-Ngung (dan saber-tooth yang malang) bersamanya dalam pelarian paniknya melintasi lembah.
+
+Zorp, yang secara ajaib hanya menderita beberapa memar dan harga diri yang sedikit penyok (dan bulu mammoth permanen di janggutnya), dianggap sebagai pahlawan sekaligus biang keladi. Dia telah menunjukkan jalan menuju kelimpahan daging mammoth, meskipun metodenya membutuhkan sedikit penyempurnaan (dan mungkin pelarut). Peti logam itu akhirnya terkubur oleh longsoran kecil, membawa sisa tabung Cling-O-Rama bersamanya ke dalam catatan fosil, siap membingungkan arkeolog masa depan.
+
+Narator (yang mungkin adalah keturunan jauh tupai yang menyaksikan kejadian itu dari pohon yang aman, atau mungkin hanya seorang sejarawan dengan imajinasi terlalu aktif) ingin Anda percaya bahwa insiden inilah yang menjelaskan banyak hal tentang manusia modern. Keinginan tak terpuaskan untuk menempelkan stiker di laptop? Sisa ingatan genetik akan Cling-O-Rama. Ketakutan irasional pada lumpur berwarna aneh? Trauma leluhur. Bahkan mungkin kecenderungan birokrasi untuk membuat segalanya menjadi lebih rumit dan lengket dari yang seharusnya adalah warisan dari pertemuan pertama umat manusia dengan perekat super.
+
+Apakah Zorp belajar sesuatu? Mungkin. Dia pasti belajar bahwa tidak semua cairan bening adalah air, dan bahwa lumpur tertentu sebaiknya dihindari. Apakah Suku Ngung-Ngung pernah mencoba menangkap mammoth dengan lem lagi? Catatan sejarah (atau ketiadaannya) tidak jelas. Tapi satu hal yang pasti: untuk waktu yang lama setelah itu, setiap kali ada yang menyebut "ide cemerlang", semua orang di Lembah Dengkur akan secara refleks memeriksa jari-jari mereka dan melihat sekeliling dengan gugup, kalau-kalau ada sesuatu yang mulai terasa sedikit... rekat.
+
+---
+**Illustration:** "A chaotic prehistoric scene: a large woolly mammoth is stuck waist-deep in shimmering, gluey mud. Several confused-looking Neanderthals (like Zorp, Blorg, Grok) are hilariously stuck *to* the mammoth and to each other in awkward positions. A saber-tooth tiger is also stuck to the mammoth's rear end, looking bewildered. Small rocks and twigs are inexplicably stuck floating around the mammoth's legs. Mammoth fur flies everywhere like confetti. The overall style is absurd, slightly cartoonish, reminiscent of vintage sci-fi comedy book covers, set in a Pleistocene landscape."

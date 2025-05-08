@@ -1,0 +1,110 @@
+# Fenomena Spontanitas Busa Memori di Bawah Cahaya Redup
+
+Purbaya Lentikula, seorang pria yang namanya terdengar seperti kombinasi antara nama daerah terpencil dan kelainan lensa mata, memiliki satu ambisi agung dalam hidupnya: tidur. Bukan sekadar tidur ayam atau tidur karena kelelahan setelah seharian menyortir sendok garpu bengkok di Pabrik Perkakas Presisi Paripurna (yang ironisnya terkenal karena ketidakpresisiannya), melainkan Tidur Nyenyak Berkualitas Tinggi™ yang legendaris, jenis tidur yang konon bisa membuat Anda bangun dengan perasaan seperti baru saja berlibur seminggu di nebula yang tenang sambil dipijat oleh malaikat bersayap beludru.
+
+Obsesi ini membawanya pada sebuah pencarian epik melintasi belantara katalog daring dan toko perabot yang remang-remang, sebuah odisei yang berpuncak pada akuisisi mahakarya teknologi peristirahatan: Kasur 'Somnus X-9000 dengan Teknologi Penyelarasan Cakra Kuantum'. Brosurnya menjanjikan surga. Harganya menjanjikan kebangkrutan ringan. Purbaya, dengan semangat seorang penjelajah yang baru menemukan benua berisi bantal empuk, mengabaikan yang kedua demi meraih yang pertama.
+
+Di sudut kamarnya yang sempit, di antara tumpukan majalah "Entomologi Amatir Mingguan" dan koleksi pembungkus permen unik (dia punya ketertarikan khusus pada permen rasa sayuran, favoritnya saat ini adalah permen kenyal rasa brokoli rebus), Somnus X-9000 terpasang megah. Warnanya biru keperakan yang menenangkan, permukaannya terasa seperti awan yang baru dicukur, dan konon bisa menyesuaikan kontur tubuh dengan presisi mikroskopik, menjanjikan dukungan lumbal yang bahkan akan membuat tulang punggung cacing tanah merasa iri. Purbaya memandangnya dengan penuh hormat, sebungkus permen brokoli di sakunya berkeresak pelan seolah ikut bertepuk tangan. Permen itu, harus diakui, adalah satu-satunya penenang sarafnya yang efektif di tengah dunia yang penuh dengan sendok garpu bengkok dan janji tidur nyenyak yang sulit dipenuhi.
+
+## Malam Pertama yang Aneh di Surga Busa
+
+Malam pertama dengan Somnus X-9000 dimulai dengan ritual yang khidmat. Purbaya mengenakan piyama sutra imitasi terbaiknya (diskon 70% karena kesalahan cetak motif flamingo menjadi motif wortel terbang), mematikan lampu, dan merebahkan diri dengan hati-hati di atas mahakarya busa memori itu. Rasanya… luar biasa. Seperti dipeluk oleh gravitasi yang sangat sopan. Purbaya tersenyum dalam gelap, membayangkan cakra-cakranya berputar selaras laksana planet-planet mini yang sedang berdansa waltz.
+
+Namun, sekitar pukul 03:17 dini hari – Purbaya tahu persis waktunya karena jam weker digital model lama di samping tempat tidurnya (hadiah dari bibi buyutnya yang percaya waktu berjalan lebih cepat setelah makan acar timun) punya kebiasaan berkedip tiga kali setiap jam ganjil – sesuatu yang aneh terjadi. Sebuah getaran halus mulai terasa dari dalam kasur. Bukan getaran pijat relaksasi yang dijanjikan dalam brosur (fitur itu memerlukan aplikasi ponsel yang belum berhasil diunduh Purbaya karena masalah kompatibilitas dengan sistem operasi kunonya), melainkan getaran sporadis berfrekuensi rendah, seperti dengungan seekor lebah raksasa yang sedang bermimpi buruk tentang bunga dandelion.
+
+Purbaya membuka mata. Kegelapan kamarnya terasa lebih pekat dari biasanya. Dan ada aroma aneh. Brosur menjanjikan pilihan aroma lavender, chamomile, atau "Kesegaran Embun Pagi di Hutan Pinus Himalaya". Purbaya yakin dia memilih lavender. Tapi yang tercium sekarang lebih mirip… pinus yang sedikit gosong, bercampur dengan bau samar ozon dan mungkin sedikit aroma kaus kaki basah.
+
+"Teknologi baru memang butuh penyesuaian," gumam Purbaya pada langit-langit, mencoba meyakinkan dirinya sendiri sambil mengunyah permen brokoli untuk menenangkan getaran aneh di perutnya (yang mungkin berasal dari kasur, atau mungkin dari permen itu sendiri).
+
+Lalu, dia melihatnya. Sebuah titik cahaya kehijauan kecil melayang pelan di dekat jendela. Kemudian satu lagi. Dan satu lagi. Kunang-kunang. Purbaya mengerutkan dahi. Dia tinggal di lantai 12 sebuah apartemen di tengah kota yang lebih terkenal karena polusi cahaya daripada keajaiban bioluminesensi. Kunang-kunang sama langkanya di sini seperti politisi jujur atau mesin penjual otomatis yang mengembalikan uang kembalian dengan benar.
+
+"Mungkin mereka tersesat," pikir Purbaya, "Atau mungkin ini bagian dari fitur 'Pengalaman Alam Liar Imersif' yang tidak sengaja teraktifkan." Dia tidak ingat membaca fitur seperti itu, tapi brosur Somnus X-9000 setebal buku telepon kota kecil dan ditulis dalam bahasa pemasaran yang begitu berbunga-bunga hingga bisa membuat taman botani merasa minder. Dia menutup mata lagi, mencoba mengabaikan getaran halus, aroma pinus gosong, dan parade cahaya kecil di kamarnya. Tidur nyenyak menanti. Mungkin.
+
+## Invasi Berkelip dan Kepanikan Perlahan
+
+Mungkin tidak. Malam kedua lebih buruk. Getarannya lebih terasa, seperti ada sekumpulan hamster yang sedang latihan aerobik di dalam lapisan busa. Aroma pinus gosong kini bersaing dengan bau samar seperti kabel terbakar. Dan kunang-kunang? Jumlahnya bertambah sepuluh kali lipat. Mereka tidak lagi hanya melayang di dekat jendela, tapi membentuk formasi-formasi aneh di udara, seolah sedang berlatih manuver militer atau mencoba mengeja sesuatu dalam bahasa serangga yang Purbaya tidak kuasai (meskipun dia pelanggan setia "Entomologi Amatir Mingguan").
+
+Yang paling mengganggu, mereka tampak… tertarik pada kasur. Beberapa bahkan mendarat di permukaannya yang biru keperakan, berkedip-kedip seolah sedang menginspeksi kualitas jahitan atau mencari tombol tersembunyi.
+
+Purbaya mulai panik. Tidur nyenyak impiannya kini terasa jauh seperti konsep pajak yang adil. Dia mencoba berbagai taktik pengusiran. Semprotan serangga aroma jeruk nipis hanya membuat kunang-kunang itu bersin serempak (sebuah suara 'cit-cit-cit' kecil yang anehnya terkoordinasi) sebelum melanjutkan parade cahayanya. Menangkap mereka dengan jaring kupu-kupu (warisan dari masa kecilnya yang singkat sebagai calon lepidopteris) terbukti sia-sia; mereka terlalu lincah dan sepertinya bisa memprediksi setiap gerakannya. Memutar musik mars dengan volume penuh dari ponselnya hanya membuat tetangga sebelah menggedor dinding sambil meneriakkan ancaman samar tentang penggunaan alat musik tiup secara ilegal setelah jam sepuluh malam.
+
+"Ini pasti gara-gara kasurnya," Purbaya memutuskan, sambil menatap Somnus X-9000 dengan tatapan curiga. Teknologi Penyelarasan Cakra Kuantum itu pasti mengalami malfungsi parah. Mungkin alih-alih menyelaraskan cakra, ia malah menyiarkan sinyal radio aneh yang menarik serangga bercahaya dari radius lima kilometer. Atau mungkin kasur itu sendiri adalah semacam organisme sibernetik yang sedang mencoba berkomunikasi melalui getaran dan kunang-kunang. Kemungkinan terakhir ini membuatnya sedikit merinding, sekaligus sedikit penasaran. Dia selalu curiga bahwa perabot rumah tangga memiliki kehidupan rahasia saat kita tidak melihat.
+
+Stres membuatnya meraih kantong permen brokolinya lebih sering. Setiap kunyahan kenyal terasa seperti jangkar kecil di tengah badai keanehan yang melanda kamarnya. Dia tidak menyadari, tentu saja, betapa pentingnya kebiasaan kecil ini. Fokusnya sepenuhnya tertuju pada kasur misterius itu. Kasur itulah biang keladinya. Pasti.
+
+## Penyelidikan Amatir dan Teori Konspirasi Tetangga
+
+Berbekal keyakinan bahwa kasurnya adalah sumber masalah, Purbaya memulai apa yang dia sebut sebagai "Investigasi Mendalam tentang Fenomena Nokturnal yang Melibatkan Perabot Tidur dan Arthropoda Bercahaya". Langkah pertama: membaca ulang manual Somnus X-9000. Setelah berjam-jam menelaah diagram rumit tentang lapisan busa adaptif, pegas saku berlapis titanium (yang Purbaya curigai tidak benar-benar ada), dan penjelasan membingungkan tentang "resonansi bio-harmonik", dia tidak menemukan satu pun kata tentang getaran aneh, aroma pinus gosong, atau daya tarik fatal terhadap kunang-kunang. Bagian *troubleshooting* hanya berisi solusi standar seperti "Pastikan kasur terpasang rata" dan "Coba putar kasur 180 derajat" (yang mustahil dilakukan sendirian mengingat berat kasur setara dengan anak gajah).
+
+Langkah kedua: menghubungi layanan pelanggan. Setelah menavigasi labirin menu suara otomatis yang tampaknya dirancang oleh seseorang yang membenci umat manusia, dia akhirnya terhubung dengan sebuah entitas bernama "ChatBot Ceria Chandra". Chandra, dengan antusiasme sintetik yang mengerikan, gagal memahami inti masalahnya.
+
+"Jadi, Anda melaporkan bahwa kasur Somnus X-9000 Anda memberikan pengalaman tidur yang terlalu… *bercahaya*?" tanya Chandra, ikon emoji tersenyum berkedip di layar ponsel Purbaya.
+"Bukan begitu!" Purbaya mengetik dengan frustrasi. "Kasurnya bergetar aneh dan menarik kunang-kunang!"
+"Ah, saya mengerti! Getaran dan cahaya! Apakah Anda sudah mencoba fitur 'Simfoni Tidur Galaksi' kami? Itu mensimulasikan perjalanan lembut melintasi nebula Orion dengan efek cahaya bintang yang menenangkan."
+"Bukan fitur! Ini masalah! Ada KUNANG-KUNANG sungguhan di kamar saya!"
+"Kunang-kunang? Sungguh menarik! Menurut data kami, Somnus X-9000 tidak dirancang untuk menarik fauna lokal. Mungkin Anda bisa mencoba resep sup labu hangat sebelum tidur? Banyak pelanggan kami merasa itu membantu relaksasi." Chandra kemudian mengirim tautan ke blog resep masakan. Purbaya menyerah.
+
+Langkah ketiga: observasi lapangan. Purbaya menghabiskan malam berikutnya duduk di kursi, dibungkus selimut, mengamati interaksi antara kasur dan kunang-kunang. Dia mencatat pola getaran kasur (tidak beraturan, tapi sepertinya lebih intens setiap kali dia mengunyah permen brokoli – korelasi yang dia abaikan sebagai kebetulan belaka). Dia mencatat pola kedipan kunang-kunang (tampak acak, tapi kadang-kadang mereka berkedip serempak seolah merespons sesuatu). Dia bahkan mencoba meletakkan berbagai objek di atas kasur untuk melihat reaksinya: buku "Entomologi Amatir Mingguan" (tidak ada reaksi), kaus kakinya yang beraroma khas (kunang-kunang tampak menghindar sedikit), dan sebuah apel (diabaikan). Kasur itu tetap menjadi enigma biru keperakan yang bergetar dan dikerumuni serangga.
+
+Merasa buntu, Purbaya melakukan langkah keempat yang putus asa: berkonsultasi dengan tetangganya, Bu Tarni Penala. Bu Tarni adalah seorang pensiunan pustakawati yang kini mendedikasikan hidupnya untuk mengungkap konspirasi global dari apartemennya yang penuh dengan diagram alir yang digambar tangan dan tumpukan koran bekas.
+
+"Kasur bergetar dan menarik kunang-kunang?" Bu Tarni bertanya, matanya menyipit penuh analisis setelah mendengar cerita Purbaya. Dia menyesap teh herbalnya yang berbau seperti kaus kaki basah dan tanah kuburan. "Jelas sekali, Purbaya. Itu bukan kasur biasa."
+"Saya juga berpikir begitu, Bu Tarni."
+"Ada dua kemungkinan," lanjut Bu Tarni, menurunkan suaranya seolah dinding punya telinga (dan mungkin di apartemen Bu Tarni, memang punya). "Pertama, kasur itu adalah portal interdimensional yang menyamar. Getarannya adalah fluktuasi energi saat portal membuka celah mikro, dan kunang-kunang itu adalah entitas dari dimensi lain, mungkin pengintai atau turis astral yang penasaran."
+Purbaya menelan ludah. Turis astral di kamarnya terasa lebih mengganggu daripada kunang-kunang biasa.
+"Kemungkinan kedua," Bu Tarni melanjutkan, "Kasur itu adalah perangkat komunikasi alien yang canggih. Mereka menggunakan frekuensi getaran subsonik untuk mengirim pesan, dan kunang-kunang itu adalah drone biologis yang berfungsi sebagai penerima atau penguat sinyal. Mungkin mereka mencoba menghubungi Anda, Purbaya. Apakah Anda punya pesan penting untuk peradaban di gugus bintang Pleiades?"
+
+Purbaya tidak yakin pesan apa yang bisa dia sampaikan kepada alien, selain mungkin keluhan tentang layanan pelanggan Somnus X-9000 atau resep permen brokoli buatannya. Saran Bu Tarni, alih-alih mencerahkan, malah membuat kepalanya semakin pening dan obsesinya pada kasur semakin dalam. Dia benar-benar yakin sekarang, kasur itulah pusat dari semua misteri ini.
+
+## Eksperimen Gagal dan Komunikasi Antarspesies yang Kikuk
+
+Dengan teori Bu Tarni berdengung di kepalanya (bersama dengan getaran samar dari kamar sebelah yang mungkin hanya mesin cuci Bu Tarni, atau mungkin portal dimensi lain), Purbaya memutuskan untuk mencoba pendekatan yang lebih proaktif: berkomunikasi.
+
+Jika kasur itu portal atau alat komunikasi, mungkin dia bisa berinteraksi dengannya. Dia mencoba berbicara pada Somnus X-9000 dengan nada tenang dan rasional. "Halo, Kasur? Apakah kau mendengarku? Jika kau adalah portal, tolong jangan keluarkan apa pun yang lebih besar dari seekor tupai. Aku tidak punya cukup ruang." Kasur itu hanya merespons dengan getaran rendah yang ambigu.
+
+Kemudian dia mencoba berkomunikasi dengan kunang-kunang. Mengingat artikel yang pernah dibacanya di "Entomologi Amatir Mingguan" tentang penggunaan cahaya untuk komunikasi serangga, dia mengambil senter LED-nya dan mulai mengirimkan kode Morse. Dia tidak terlalu hafal kode Morse, jadi dia mengirimkan satu-satunya frasa yang dia ingat dari film perang lama: "SOS. BUTUH KOPI." Kunang-kunang itu tampak tidak terkesan. Beberapa malah terbang mendekat dan berkedip tepat di depan matanya, seolah mengejek usahanya yang kikuk.
+
+Frustrasi, Purbaya mencoba pendekatan yang lebih ilmiah (menurut standarnya). Dia mengunduh aplikasi penganalisis spektrum suara di ponselnya dan mencoba mengukur frekuensi getaran kasur. Hasilnya adalah grafik acak yang lebih mirip goresan cakar ayam daripada data yang bermakna. Dia mencoba memancing kunang-kunang dengan berbagai umpan: sesendok selai kacang (diabaikan), selembar keju (diabaikan), bahkan mencoba menempelkan beberapa permen brokoli di sudut kasur (ini menarik perhatian beberapa kunang-kunang, tapi Purbaya menganggapnya sebagai reaksi acak).
+
+Dia bahkan mencoba memodifikasi kasur, menusuknya dengan jarum di beberapa tempat (berharap menemukan kabel alien atau tombol rahasia), menyemprotnya dengan air suci yang dia dapat dari seorang teman yang agak terlalu religius (hanya membuat kasur sedikit lembab), dan membungkus salah satu sudutnya dengan aluminium foil (terinspirasi oleh topi aluminium foil Bu Tarni). Tidak ada yang berhasil menghentikan getaran atau mengusir kunang-kunang. Kasur itu tetap menjadi benteng misteri yang dikelilingi oleh pasukan kecil bercahaya.
+
+## Insiden Permen Brokoli dan Pencerahan yang Tak Disengaja
+
+Malam demi malam berlalu dalam siklus getaran, aroma aneh, dan parade kunang-kunang yang membingungkan. Purbaya semakin kurang tidur, ironisnya disebabkan oleh alat yang seharusnya memberinya tidur terbaik dalam hidupnya. Lingkaran hitam di bawah matanya kini bisa bersaing dengan cincin Saturnus. Kewarasannya mulai menipis seperti lapisan ozon di atas kota industri. Dia hidup dengan kafein dan permen brokoli.
+
+Suatu malam, dalam puncak keputusasaan dan kelelahan, Purbaya sedang duduk di tepi kasur, menatap kosong ke arah formasi kunang-kunang yang kini tampak membentuk pola spiral logaritmik yang rumit. Sambil menghela napas panjang, dia merogoh sakunya untuk mengambil permen brokoli terakhirnya. Tangannya gemetar karena kurang tidur, dan – celaka! – seluruh bungkus permen itu terlepas dari genggamannya, isinya tumpah berhamburan di atas permukaan biru keperakan Somnus X-9000.
+
+Reaksi yang terjadi seketika itu sungguh di luar dugaan.
+
+Dalam sekejap, SEMUA kunang-kunang di ruangan itu – dan tampaknya beberapa lagi yang baru saja masuk melalui celah jendela – menukik turun menuju kasur. Mereka mengerubungi permen-permen brokoli yang berserakan dengan intensitas yang fanatik, berkedip begitu cepat dan serempak hingga menciptakan efek strobo hijau yang menyilaukan. Getaran kasur tiba-tiba meningkat, mencapai frekuensi yang membuat gigi Purbaya bergemeletuk. Aroma pinus gosong berubah menjadi aroma brokoli panggang yang kuat.
+
+Purbaya ternganga. Selama berminggu-minggu dia fokus pada kasur sebagai sumber masalah. Dia meneliti teknologinya, mencurigai portal dimensi, menyalahkan alien. Dia benar-benar yakin kasur itulah penyebabnya. Tapi sekarang… pemandangan kunang-kunang yang berpesta pora di atas permen brokolinya memicu percikan samar di otaknya yang lelah.
+
+Dia teringat sesuatu dari edisi lama "Entomologi Amatir Mingguan" – sebuah artikel tentang feromon serangga sintetis yang kadang-kadang salah dicampurkan ke dalam produk konsumen karena kesalahan pabrik. Dia teringat bagaimana getaran kasur tampak lebih intens setiap kali dia mengunyah permen itu di dekatnya. Dia teringat bagaimana kunang-kunang tampak tertarik pada permen yang dia letakkan sebagai umpan.
+
+Mungkinkah…?
+
+Dengan tangan gemetar, Purbaya memunguti sisa permen dari kasur. Seketika, sebagian besar kunang-kunang kehilangan minat dan kembali melayang dengan lesu. Getaran kasur mereda kembali ke dengungan rendahnya yang biasa. Aroma brokoli panggang memudar, digantikan lagi oleh pinus gosong yang familiar.
+
+Purbaya menatap permen brokoli di tangannya, lalu ke kasur, lalu ke kunang-kunang yang tersisa. Sebuah teori baru yang absurd namun anehnya masuk akal mulai terbentuk.
+
+Kasur itu sendiri mungkin tidak jahat, atau portal, atau alat komunikasi alien (meskipun Purbaya masih belum sepenuhnya mengesampingkan kemungkinan terakhir, hanya untuk amannya). Kasur itu, dengan Teknologi Penyelarasan Cakra Kuantumnya yang entah bagaimana menghasilkan getaran frekuensi rendah yang aneh, mungkin secara tidak sengaja bertindak sebagai… semacam *amplifier* atau *resonator*.
+
+Dan apa yang diamplifikasi? Feromon. Feromon sintetis aneh yang terkandung dalam permen rasa brokoli kesayangannya. Entah bagaimana, kombinasi antara bahan kimia dalam permen dan getaran spesifik dari kasur menciptakan sinyal yang tak tertahankan bagi populasi kunang-kunang lokal (yang mungkin memiliki selera yang sangat aneh atau sedang mengalami krisis identitas feromon kolektif). Aroma pinus gosong? Mungkin hanya efek samping dari interaksi energi aneh ini, atau mungkin kasurnya memang sedikit cacat produksi.
+
+Selama ini dia mencari jawaban di tempat yang salah. Dia begitu terfokus pada objek besar yang mahal dan berteknologi canggih (kasur), sehingga dia mengabaikan variabel kecil yang tidak signifikan namun selalu ada (permen). Itu adalah pengalihan perhatian klasik, yang dirancang oleh alam semesta yang usil atau mungkin hanya oleh otaknya sendiri yang kurang tidur dan terlalu banyak mengonsumsi gula rasa sayuran.
+
+## Resolusi Brokoli dan Teman Baru Berkelip
+
+Pencerahan ini tidak serta merta membawa kedamaian total. Purbaya kini dihadapkan pada dilema eksistensial (yah, mungkin tidak seekstrem itu, tapi cukup mengganggu): memilih antara kasur Somnus X-9000 impiannya atau kecanduannya pada permen rasa brokoli. Keduanya tampaknya tidak bisa hidup berdampingan secara harmonis di kamarnya.
+
+Malam berikutnya, Purbaya mencoba sebuah eksperimen terakhir. Dia tidak makan permen brokoli sama sekali. Hasilnya? Hanya ada satu atau dua kunang-kunang yang mampir, tampak bingung dan kecewa, sebelum terbang lagi. Getaran kasur masih ada, aroma pinus gosong juga, tapi tanpa pesta feromon, kamarnya kembali relatif normal (jika Anda mengabaikan fakta bahwa kasurnya masih bergetar dan berbau aneh).
+
+Solusinya, ketika dia menemukannya, sama absurdnya dengan masalahnya. Terinspirasi oleh prinsip penyeimbangan aroma (sebuah konsep yang mungkin dia ciptakan sendiri saat itu juga), Purbaya membeli sekantong brokoli segar dari pasar. Sebelum tidur, dia meletakkan beberapa kuntum brokoli asli di piring kecil di meja samping tempat tidurnya.
+
+Ajaibnya, itu berhasil. Entah karena aroma brokoli asli menetralkan efek feromon sintetis dari sisa-sisa permen di sistemnya (atau mungkin di udara kamarnya), atau karena kunang-kunang itu ternyata vegetarian yang lebih memilih sayuran segar daripada permen olahan, sebagian besar serangga itu tidak lagi datang. Hanya satu kunang-kunang yang paling gigih, yang tampaknya telah mengembangkan semacam keterikatan emosional pada Purbaya atau kasurnya, yang masih muncul sesekali. Purbaya menamainya Kliwon, karena selalu muncul di malam Jumat.
+
+Purbaya Lentikula tidak pernah benar-benar mendapatkan Tidur Nyenyak Berkualitas Tinggi™ yang legendaris itu. Somnus X-9000 tetap menjadi entitas yang sedikit bergetar dan beraroma pinus gosong. Tapi setidaknya, invasi kunang-kunang sudah berakhir. Dia belajar untuk hidup dengan keanehan kasurnya, dan bahkan kadang-kadang bertukar kedipan sopan dengan Kliwon. Dia masih menyimpan sebungkus permen brokoli di laci mejanya, tapi hanya untuk keadaan darurat saraf ekstrem, dan dia memastikan untuk memakannya jauh-jauh dari kamar tidur. Hidupnya mungkin tidak sempurna, tidurnya mungkin masih sedikit terganggu oleh dengungan teknologi yang salah kaprah, tapi setidaknya, dia tidak lagi berbagi kamar dengan pasukan serangga bercahaya yang dipicu oleh permen rasa sayuran. Dan dalam buku Purbaya, itu sudah cukup mendekati akhir yang bahagia. Atau setidaknya, akhir yang cukup aneh untuk ditulis dalam sebuah surat keluhan yang sangat panjang kepada produsen permen brokoli itu.
+
+---
+**Illustration:** "A dimly lit, narrow bedroom. A man named Purbaya Lentikula, wearing slightly absurd pajamas with flying carrot patterns, sits on the edge of a sleek, futuristic-looking blue mattress (Somnus X-9000) that is subtly vibrating. He looks utterly bewildered and exhausted. Scattered on the mattress are several bright green, broccoli-shaped gummy candies. Swarming intensely around the candies is a cloud of dozens of glowing green fireflies, blinking erratically. One firefly is attempting to communicate with Purbaya using Morse code blinks right in front of his face. In the background, a digital alarm clock reads 03:17 AM, and a faint, comical wisp of pine-scented smoke rises from the mattress. A single head of fresh broccoli sits forlornly on the bedside table. Absurdist humor style, slightly surreal."

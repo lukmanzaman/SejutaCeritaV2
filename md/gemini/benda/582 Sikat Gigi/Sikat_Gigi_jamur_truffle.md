@@ -1,0 +1,64 @@
+# Fenomena Fungal di Kamar Mandi Nomor Tujuh
+
+## Pagi yang Tidak Biasa di Puddleburg
+
+Barnabas Puddlewick adalah pria yang hidupnya diatur oleh presisi yang membosankan. Jam weker digitalnya berbunyi tepat pukul 06:17 setiap pagi (karena 06:15 terasa terlalu ambisius dan 06:20 terlalu lalai). Sarapannya selalu dua lembar roti gandum utuh, diolesi selai aprikot tanpa tambahan gula (0,7 mm tebalnya, diukur dengan penggaris khusus), ditemani secangkir teh Earl Grey yang diseduh selama tepat 3 menit 45 detik. Rutinitas kamar mandinya pun tak kalah kaku. Tepat pukul 06:48, ia akan berdiri di depan cermin, memegang sikat gigi kesayangannya: sebuah mahakarya teknologi dental bernama "Pearly Perfections Deluxe dengan Bulu Serat Bambu Antimikroba Quantum-Entangled". Sikat gigi itu hadiah dari Bibi Penelope setahun lalu, sebelum beliau menghilang secara misterius saat mencoba memotret anggrek karnivora endemik di pedalaman yang bahkan tidak tercantum di peta mana pun.
+
+Pagi itu, seperti 364 pagi sebelumnya (tidak termasuk tahun kabisat), Barnabas mengoleskan pasta gigi rasa mint standar (merek "Kilau Maksimal, Rasa Minimalis") ke bulu-bulu kuantum sikat giginya. Namun, saat ia mulai menyikat gigi geraham belakang sebelah kiri atas dengan gerakan melingkar berlawanan arah jarum jam (sesuai instruksi manual sikat gigi setebal 8 halaman), sesuatu yang aneh terjadi. Bukan sensasi mint segar yang biasa, melainkan aroma tanah yang kaya, musky, hampir... mewah. Ia meludah ke wastafel. Di antara buih putih pasta gigi, terdapat serpihan-serpihan kecil berwarna hitam keabu-abuan.
+
+Penasaran, Barnabas membilas mulutnya dan mengamati serpihan itu lebih dekat. Bentuknya tidak beraturan, teksturnya sedikit kasar. Ia mengambil satu serpihan dengan ujung jarinya, ragu-ragu mengendusnya. Aroma itu semakin kuat. Aroma yang pernah ia cium sekali seumur hidupnya di sebuah restoran Italia super mahal yang ia kunjungi karena salah membaca kupon diskon. Itu aroma... truffle hitam?
+
+"Tidak mungkin," gumamnya pada bayangannya di cermin, yang tampak sama bingungnya. Ia menyikat giginya lagi, kali ini di bagian depan. Hasilnya sama. Lebih banyak serpihan hitam beraroma surgawi (dan sedikit seperti ruang bawah tanah yang lembap). Sikat gigi "Pearly Perfections Deluxe" miliknya, entah bagaimana, memproduksi jamur truffle.
+
+## Tetangga yang Terlalu Ingin Tahu dan Konsultasi yang Meragukan
+
+Panik adalah reaksi alami Barnabas terhadap segala sesuatu yang menyimpang dari jadwalnya, apalagi jika penyimpangan itu melibatkan jamur mewah yang muncul dari alat kebersihan mulut. Kegembiraan sesaat membayangkan kekayaan mendadak ("Satu gram truffle hitam bisa membeli... yah, banyak selai aprikot!") segera digantikan oleh paranoia akut. Bagaimana jika ini ilegal? Bagaimana jika sikat giginya terkontaminasi spora berbahaya? Bagaimana jika Bibi Penelope sebenarnya adalah agen rahasia jamur internasional?
+
+Ia mulai menyikat gigi secara sembunyi-sembunyi di dalam lemari pakaian, di antara setelan abu-abunya yang kaku, mengumpulkan serpihan truffle dalam wadah selai kosong. Namun, kerahasiaan adalah konsep yang sulit dipahami di kompleks apartemen Puddleburg Gardens, terutama dengan kehadiran Agnes Periwinkle di unit sebelah. Agnes memiliki indra penciuman yang konon bisa mendeteksi gosip dari jarak tiga blok dan rasa ingin tahu yang melampaui batas kesopanan antar tetangga.
+
+"Barnabas, sayang," suara Agnes melengking dari balik pintu suatu sore, "Apakah kau sedang memasak sesuatu yang... eksotis? Apartemenmu baunya seperti kaus kaki atlet yang baru saja memenangkan maraton melintasi hutan Prancis."
+
+Barnabas, yang saat itu sedang mencoba menimbang hasil "panen" paginya dengan timbangan surat digital, hampir menjatuhkan wadah selainya. "Hanya... eh... pengharum ruangan baru, Agnes," jawabnya tergagap. "Aroma 'Petrichor Premium dengan Sedikit Aroma Keju Tua'."
+
+Agnes tidak tampak yakin. "Aneh," gumamnya cukup keras untuk didengar, "Aku bersumpah aku melihat kurir dengan paket berbentuk tabung aneh kemarin malam di dekat pintumu. Jangan-jangan kau terlibat dalam... Jaringan Keju Bawah Tanah?"
+
+Komentar Agnes (yang jelas-jelas salah arah, pikir Barnabas, meski bagian kurir itu membuatnya sedikit bergidik – ia tak ingat memesan apa pun) semakin memicu kepanikan Barnabas. Ia butuh nasihat ahli. Setelah pencarian online yang panik (menggunakan kata kunci "sikat gigi aneh", "jamur misterius", "apakah saya akan ditangkap polisi jamur"), ia menemukan situs web Profesor Quentin Quibble, seorang pria yang mengklaim sebagai "pakar terkemuka di bidang Mikologi Terapan dan Odontologi Eksperimental". Iklannya ada di bagian belakang bungkus permen karet rasa durian yang secara impulsif dibeli Barnabas kemarin.
+
+Pertemuan dengan Profesor Quibble diadakan di laboratoriumnya yang berantakan, terletak di atas toko reparasi mesin faks tua. Ruangan itu berbau campuran aneh antara jamur shiitake, pemutih, dan keputusasaan akademis. Quibble, seorang pria kecil dengan kacamata tebal dan jas lab yang ternoda sesuatu berwarna ungu, menyambut Barnabas dengan antusiasme yang sedikit berlebihan.
+
+"Ah, Tuan Puddlewick! Kasus yang sangat menarik!" seru Quibble setelah Barnabas dengan gugup menjelaskan situasinya dan menunjukkan sikat gigi serta hasil "panen"-nya. "Produksi truffle spontan dari perangkat kebersihan oral! Ini revolusioner! Atau mungkin hanya kontaminasi silang yang sangat beruntung."
+
+Alih-alih fokus pada *mengapa* atau *bagaimana*, Profesor Quibble segera mengeluarkan jangka sorong, timbangan analitik, dan sebuah alat aneh yang tampak seperti pengocok telur yang dimodifikasi. "Kita perlu mengukur output per sikatan, Tuan Puddlewick! Viskositas pasta gigi! Sudut penyikatan optimal! Bayangkan potensinya! Pasta gigi rasa truffle! Obat kumur truffle! Benang gigi truffle!"
+
+Barnabas mulai merasa ini bukan ide bagus. Quibble tampaknya lebih tertarik pada potensi komersial daripada menjelaskan fenomena aneh ini atau meredakan kekhawatiran Barnabas. Profesor bahkan menyarankan agar Barnabas secara diam-diam mengikuti "Kompetisi Truffle Liar Tahunan Puddleburg" (sebuah acara semi-ilegal yang diadakan di hutan belakang pabrik pupuk). "Dengan suplai tak terbatas ini, kau bisa mendominasi kategori 'Temuan Paling Tidak Biasa'!"
+
+## Petunjuk Tersembunyi dan Eskalasi Kekacauan
+
+Sementara Barnabas bergulat dengan saran gila Profesor Quibble dan paranoia yang semakin menjadi, Agnes Periwinkle memulai "investigasi" versinya sendiri. Berbekal teropong opera murahan dan keyakinan bahwa tetangganya terlibat konspirasi besar (kali ini ia curiga Barnabas adalah mata-mata dari industri selai pesaing), Agnes mulai mencatat setiap gerakan Barnabas. Kesaksiannya, yang kemudian ia bagikan dengan antusias (dan sedikit dramatis) kepada siapa saja yang mau mendengarkan di pasar petani lokal, adalah campuran antara fakta yang dipelintir dan imajinasi liar.
+
+"Aku melihatnya! Dia menyelinap keluar tengah malam membawa tas pendingin kecil!" (Barnabas sebenarnya membuang sampah). "Dan ada dengungan aneh dari apartemennya, seperti... seperti lemari es yang mencoba menyanyikan lagu kebangsaan!" (Itu mungkin suara dengung dari sikat gigi kuantumnya saat mengisi daya). Kesaksian Agnes, meskipun tidak akurat, secara tidak sengaja mulai menarik perhatian yang tidak diinginkan. Beberapa orang berpenampilan mencurigakan dengan topi fedora dan jas hujan (meskipun cuaca cerah) terlihat berkeliaran di sekitar Puddleburg Gardens.
+
+Di tengah kekacauan ini, Barnabas teringat sesuatu. Sikat gigi itu. Hadiah dari Bibi Penelope. Ia membongkar kotak surat-surat lamanya dan menemukan kartu pos terakhir dari Bibi Penelope, dikirim dari sebuah lokasi antah berantah dengan cap pos bergambar tapir memakai kacamata hitam. Di baliknya, selain ucapan selamat ulang tahun yang ditulis terburu-buru, ada catatan kecil: *"Barnaby sayang, semoga kau suka sikat gigi barunya! Sedikit eksperimen kecilku dengan mikoriza simbiosis dan polimer bambu yang kuperkuat. Hasilnya sedikit... tak terduga. Oh, dan satu tips kecil: jangan biarkan ia basah terlalu lama di bawah sinar bulan purnama jenis Blood Moon, terutama jika ada badai geomagnetik. Bisa sedikit... rewel. Salam sayang, Bibi P."*
+
+"Rewel?" Barnabas menatap sikat giginya dengan curiga. Ia juga baru menyadari ada ukiran kecil di gagangnya, hampir tak terlihat. Bukan logo "Pearly Perfections", tapi sebuah simbol aneh: spiral ganda di dalam heksagon. Ia pernah melihat logo itu di suatu tempat... Ah ya! Di brosur promosi sebuah perusahaan bioteknologi misterius bernama "FungTech Synergy Solutions" yang pernah terselip di tagihan listriknya. Perusahaan itu mengklaim bergerak di bidang "solusi agrikultural generasi berikutnya", tapi rumor menyebutkan mereka melakukan eksperimen aneh di fasilitas bawah tanah dekat pabrik pupuk tua.
+
+Tiba-tiba, potongan-potongan teka-teki mulai menyatu dalam benak Barnabas, membentuk gambaran yang jauh lebih aneh dan lebih mengkhawatirkan daripada sekadar sikat gigi ajaib penghasil truffle. Sikat gigi ini bukan sekadar produk kebersihan. Mungkin ini... sesuatu yang lain.
+
+## Resolusi yang Tidak Memuaskan (Seperti Biasa)
+
+Malam itu, saat Barnabas sedang merenungkan apakah harus menghubungi FungTech, polisi, atau sekadar pindah ke negara lain dan mengganti namanya menjadi Kevin, pintu apartemennya diketuk keras. Bukan ketukan ramah Agnes, tapi ketukan otoritatif yang membuat giginya (yang baru saja disikat tanpa menghasilkan truffle – aneh!) bergemeletuk.
+
+Di luar berdiri dua orang berjas hujan (masih cerah di luar) dan seorang wanita berambut cepak dengan tatapan setajam pisau bedah. Wanita itu menunjukkan lencana. "Agen Spesial Chlorinda Spore, Divisi Kontaminasi Fungal Lintas Batas, FungTech Synergy Solutions," katanya datar. "Kami datang untuk mengambil kembali properti perusahaan kami, Tuan Puddlewick. Sikat gigi prototipe XG-7 'MycoHarvester'."
+
+Ternyata, Bibi Penelope bukanlah agen rahasia jamur, melainkan seorang ilmuwan brilian (dan sedikit eksentrik) yang bekerja untuk FungTech. Sikat gigi itu adalah prototipe perangkat portabel yang dirancang untuk *mendeteksi dan menarik* spora jamur langka dari atmosfer untuk keperluan penelitian. Entah bagaimana, prototipe itu secara tidak sengaja tercampur dengan hadiah ulang tahun untuk Barnabas. Truffle yang muncul bukanlah hasil produksi, melainkan spora truffle hitam Perigord super langka yang secara misterius melayang di udara Puddleburg (kemungkinan besar karena kebocoran eksperimen bertahun-tahun lalu di pabrik pupuk sebelah, yang diam-diam ditutupi FungTech).
+
+"Jadi... saya tidak kaya?" tanya Barnabas lirih, lebih kecewa daripada takut.
+
+"Kekayaan itu relatif, Tuan Puddlewick," jawab Agen Spore, sambil salah satu bawahannya dengan hati-hati memasukkan sikat gigi itu ke dalam wadah biohazard. "Anda memiliki pengalaman unik. Itu saja sudah merupakan bentuk kekayaan tersendiri, bukan?"
+
+Profesor Quibble, yang muncul entah dari mana (mungkin mengintai di lorong), mencoba memprotes penyitaan itu atas nama "sains dan potensi komersial", namun diabaikan begitu saja. Agnes Periwinkle mengintip dari balik pintunya, matanya melebar, sudah merangkai teori konspirasi baru yang melibatkan pemerintah, alien jamur, dan sikat gigi pengendali pikiran.
+
+Barnabas Puddlewick kembali ke kehidupan monotonnya. Sikat gigi barunya (merek standar dari supermarket) terasa membosankan. Sarapannya terasa hambar. Jadwalnya terasa kosong tanpa paranoia pengumpulan truffle rahasia. Satu-satunya pengingat akan petualangan singkatnya adalah aroma samar tanah lembap yang kadang masih tercium di sudut kamar mandinya, dan fakta bahwa ia sekarang memiliki ketakutan irasional terhadap jamur dan alat kebersihan mulut berteknologi tinggi. Puddleburg kembali normal, kecuali fakta bahwa Agnes sekarang sedang menulis buku terlaris versinya sendiri tentang "Konspirasi Sikat Gigi Puddleburg", dan Profesor Quibble terlihat mencoba mengekstrak "esensi truffle" dari spons cuci piring bekas menggunakan alat pemeras jeruk. Kehidupan, seperti biasa, tetaplah absurd.
+
+---
+**Illustration:** "A middle-aged, slightly panicked man (Barnabas Puddlewick) in pajamas, furtively brushing his teeth inside a dimly lit wardrobe filled with grey suits. Tiny black truffle flakes are flying out of the toothbrush and landing on his suit jackets. His eyes are wide with fear and confusion. Outside the wardrobe door, the shadowy silhouette of a curious neighbor woman (Agnes Periwinkle) with large glasses is peeking through the keyhole. The style should be whimsical, slightly absurd, and cartoonish, reminiscent of humorous book illustrations."

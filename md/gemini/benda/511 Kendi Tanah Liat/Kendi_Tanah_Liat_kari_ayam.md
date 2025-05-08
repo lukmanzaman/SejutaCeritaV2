@@ -1,0 +1,66 @@
+# Maklumat Terbaru Departemen Tembikar Beraroma
+
+## Kendi Keramat dan Kolektor Berkeringat
+
+Gembul Puspawirya bukanlah pria yang mudah terkesan. Ia pernah menyaksikan konvoi bebek menyeberang jalan tol saat jam sibuk tanpa satu pun terlindas (kejadian yang kini menjadi subjek tiga tesis doktoral berbeda di Fakultas Psikologi Unggas Universitas Terbuka Cabang Cikampek), dan reaksinya hanya berupa kedikan bahu ringan serta gumaman tentang perlunya jalur khusus unggas di infrastruktur nasional. Namun, ada satu hal yang bisa membuat jantungnya berdebar lebih kencang dari mesin pemotong rumput yang lepas kendali: kendi tanah liat. Bukan sembarang kendi, tentu saja. Gembul adalah kolektor fanatik Kendi Cap Kaki Tiga dari Desa Gerabah Miring, sebuah desa yang terkenal karena dua hal: tingkat kemiringan geografisnya yang membingungkan para kartografer dan tanah liatnya yang, menurut legenda setempat (dan beberapa laporan geologi yang buru-buru disembunyikan), mengandung jejak mineral langka yang memberikan efek 'menenangkan secara agresif' pada apa pun yang disimpan di dalamnya.
+
+Koleksi Gembul mencakup Kendi Subuh (hanya boleh dibuka saat matahari terbit), Kendi Senja (kebalikannya, tentu saja), Kendi Salah Musim (yang entah kenapa selalu terasa dingin di musim panas dan hangat di musim hujan), dan mahkota koleksinya: Kendi Primadona. Kendi Primadona ini, yang ia dapatkan melalui pertukaran rumit melibatkan tiga karung kapulaga kualitas ekspor, satu set perangko edisi terbatas Ratu Wilhelmina sedang merajut, dan janji untuk tidak pernah lagi menyanyikan lagu keroncong di dekat jendela tetangganya, adalah spesimen yang luar biasa. Warnanya cokelat tanah yang dalam, dengan glasir yang retak seribu menyerupai peta galaksi yang digambar oleh seniman yang sedikit pusing. Yang paling penting, di bagian bawahnya yang sedikit tidak rata, terdapat sebuah retakan halus yang aneh, nyaris tak terlihat, berbentuk seperti tanda tanya terbalik. Detail ini, oleh Gembul, dianggap sebagai 'tanda tangan kosmik dari Sang Pengrajin Agung' (atau mungkin hanya kecerobohan saat pembakaran, tapi Gembul lebih suka versi pertama).
+
+Gembul memperlakukan Kendi Primadona dengan tingkat kekhidmatan yang biasanya hanya diberikan pada relikui suci atau remote TV yang baterainya hampir habis. Kendi itu diletakkan di atas rak mahoni yang dipoles setiap hari dengan minyak cendana dan dilapisi beludru impor dari negara yang namanya sulit diucapkan dan mungkin tidak ada di peta. Tidak ada yang boleh menyentuhnya, bahkan debu pun tampak ragu untuk hinggap terlalu lama.
+
+## Kari Legendaris dalam Krisis Eksistensi (Walau Kita Tidak Boleh Menggunakan Kata Itu)
+
+Di sudut lain kota, di sebuah warung makan sederhana namun selalu ramai bernama "Ayam Menggugat", Chef Renggo sedang mengalami krisis profesional yang membuatnya mempertimbangkan karir alternatif sebagai penata rambut landak laut. Reputasinya, bahkan mungkin kewarasannya, dibangun di atas satu hidangan andalan: Kari Ayam Spesial Renggo. Kari ini bukanlah kari ayam biasa. Warnanya kuning keemasan yang memancar, aromanya bisa membujuk malaikat untuk turun ke bumi dan menukar sayap mereka dengan semangkuk kecil, dan rasanya... ah, rasanya adalah simfoni rempah yang kompleks, perpaduan sempurna antara gurih, pedas, manis, dan sedikit 'sesuatu' yang tak terlukiskan yang membuat pelanggan kembali lagi dan lagi, seringkali dengan tatapan mata sedikit menerawang.
+
+Masalahnya? 'Sesuatu' yang tak terlukiskan itu, kunci kelezatan surgawi karinya, tampaknya hanya bisa muncul jika kari dimasak dalam satu wadah spesifik: Kendi Primadona milik Gembul Puspawirya. Chef Renggo telah mencoba segalanya. Panci stainless steel, wajan besi cor warisan nenek, bahkan guci keramik dari Dinasti Ming (yang ia pinjam secara 'tidak resmi' dari museum lokal saat petugas keamanan sedang tidur siang). Hasilnya selalu sama: kari yang enak, tentu saja, tapi tanpa 'sihir' itu. Tanpa percikan jenius kuliner yang membuatnya legendaris. Ayamnya terasa... kurang menggugat. Lebih seperti 'Ayam Menerima Nasib'.
+
+Maka, dimulailah ritual bulanan yang canggung: Chef Renggo, dengan topi kokinya yang sedikit miring karena stres, akan mendatangi rumah Gembul, membawa sesajen berupa kue lapis legit terbaik di kota, dan memohon dengan suara lirih untuk meminjam Kendi Primadona barang sehari. Gembul, tentu saja, akan menolak dengan berbagai alasan, mulai dari "Energi kosmik kendi sedang tidak selaras dengan siklus bulan" hingga "Saya curiga ada konspirasi global untuk mencuri resep glasirnya". Negosiasi ini biasanya berakhir dengan Chef Renggo pulang dengan tangan hampa dan Gembul memakan kue lapis legit sambil mengelus-elus kendinya.
+
+## Intervensi Birokrasi Beraroma Santan
+
+Ketegangan antara kolektor kendi dan koki kari ini akhirnya mencapai telinga pihak berwenang, dalam hal ini entitas yang paling ditakuti di seluruh Rukun Warga 07: Dinas Per-kendi-an dan Per-kari-an Antar Rukun Warga (DPKPA-RW). Dinas ini, yang dibentuk setelah insiden 'Perang Bubur Ayam' tahun lalu (sebuah kisah tragis melibatkan dua penjual bubur, sendok sayur yang dimodifikasi, dan kesalahpahaman tentang topping cakwe), dipimpin oleh sosok formidabel bernama Ibu Dra. Sri Mulyati Purnamasidhi. Ibu Sri adalah perwujudan birokrasi yang berjalan dan berbicara; rambutnya disanggul dengan presisi geometris, kacamatanya bertengger di hidung dengan otoritas tak terbantahkan, dan ia selalu membawa map tebal berisi formulir untuk setiap kemungkinan situasi, termasuk "Formulir Permohonan Izin Bersin Lebih Dari Tiga Kali di Tempat Umum".
+
+Dipanggil untuk mediasi, Ibu Sri tiba di rumah Gembul dengan langkah tegas yang membuat ubin lantai bergetar pelan. Pertemuan tiga pihak itu berlangsung alot. Gembul bersikeras pada nilai intrinsik dan aura mistis kendinya. Chef Renggo memelas tentang nasib warungnya dan ancaman pelanggan yang mulai menunjukkan gejala putus zat kari. Ibu Sri mendengarkan dengan saksama, sesekali membuat catatan di formulir "Laporan Mediasi Sengketa Properti Berbasis Tembikar dengan Implikasi Kuliner Skala Kecil".
+
+"Menurut Peraturan Daerah No. 17, Ayat 4b, Sub-bagian Zeta," Ibu Sri akhirnya mengumumkan dengan nada datar, "setiap artefak tembikar yang terbukti memiliki pengaruh signifikan terhadap sektor ekonomi mikro, dalam hal ini industri kari ayam lokal, harus menjalani proses Sertifikasi Kelayakan Kendi untuk Pengolahan Unggas Berbumbu Kompleks."
+
+Gembul dan Chef Renggo saling pandang, bingung. "Sertifikasi?" tanya Chef Renggo.
+
+"Tepat," kata Ibu Sri, mengeluarkan formulir baru yang lebih tebal. "Ini melibatkan serangkaian tes, termasuk Uji Resonansi Akustik Terhadap Santan Mendidih, Analisis Spektrografi Uap Rempah, dan tentu saja, Penilaian Dampak Psikologis Pasca-Konsumsi."
+
+## Uji Coba Kari dan Sindrom Bajak Laut Sementara
+
+Setelah melalui negosiasi birokratis yang melibatkan lebih banyak formulir, materai, dan sumpah untuk tidak menggunakan kunyit impor ilegal, kesepakatan akhirnya tercapai. Chef Renggo diizinkan memasak satu batch Kari Ayam Spesial di Kendi Primadona, di bawah pengawasan ketat Ibu Sri dan Gembul yang mondar-mandir seperti singa gelisah di kebun binatang.
+
+Aroma yang memenuhi dapur Gembul saat kari mulai mendidih sungguh luar biasa. Bahkan Ibu Sri, yang biasanya memiliki ekspresi wajah sekeras batu kali, terlihat sedikit melunak di sudut bibirnya. Gembul sesekali mengendus udara dengan curiga, seolah takut aroma itu akan mencuri jiwa kendinya.
+
+Kari pun matang. Porsinya dibagi tiga untuk uji coba awal. Rasanya... persis seperti yang diingat Chef Renggo. Ilahi. Transenden. Membuat orang ingin menulis puisi tentang ayam. Gembul mengakui dengan enggan bahwa rasanya memang "tidak terlalu buruk". Ibu Sri hanya mengangguk singkat, membuat catatan di formulirnya.
+
+Namun, sekitar sepuluh menit setelah mangkuk mereka kosong, sesuatu yang aneh mulai terjadi.
+
+"Arrr, matey! Mana peti harta karun berisi sambal terasinya?" seru Chef Renggo tiba-tiba, menggebrak meja dengan kepalan tangan. Matanya menyipit, dan ia mulai berbicara dengan aksen yang terdengar seperti campuran bajak laut Karibia dan nelayan Pantura.
+
+Gembul, sementara itu, tiba-tiba merasa dorongan kuat untuk menyusun koleksi kerikil di halaman belakangnya berdasarkan gradasi warna abu-abu. Ia meraih sapu dan mulai bekerja dengan intensitas seorang ahli bedah otak.
+
+Ibu Sri, yang paling sedikit makannya, hanya mengalami efek ringan: ia mulai berbicara mundur sesekali. ".boroS id ajrekep naktujnalem ayas surah kinS" ("Senin saya harus melanjutkan pekerjaan di Sorob.") gumamnya, sebelum mengoreksi diri dengan cepat.
+
+Efek ini, untungnya, hanya berlangsung sekitar lima belas menit. Tapi cukup untuk membuat ketiganya terdiam dalam kebingungan yang canggung setelahnya. Jelas ada sesuatu yang lebih dari sekadar rempah biasa dalam kari ini. Fokus penyelidikan pun bergeser. Kelezatan kari menjadi nomor dua; efek sampingnya yang aneh kini menjadi pusat perhatian. Ini adalah pengalihan fokus klasik, meski tak seorang pun di ruangan itu menyadarinya karena mereka terlalu sibuk memikirkan apakah asuransi kesehatan mereka mencakup terapi bicara aksen bajak laut.
+
+## Misteri Retakan Tanda Tanya dan Maklumat Baru
+
+Beberapa hari kemudian, saat Chef Renggo sedang membersihkan Kendi Primadona dengan hati-hati (di bawah tatapan elang Gembul dan Ibu Sri yang kini membawa formulir "Laporan Investigasi Efek Samping Kuliner Non-Standar"), ia tidak sengaja menjatuhkan sendok sayur kecil ke dalamnya. Bunyinya bukan 'टिंग' merdu seperti keramik biasa, melainkan 'プスッ' yang teredam dan sedikit mendesis.
+
+Penasaran, Chef Renggo memeriksa bagian dalam kendi lebih dekat. Matanya tertuju pada retakan halus berbentuk tanda tanya terbalik di bagian bawah. (Ah, detail kecil yang selama ini dianggap Gembul sebagai tanda kosmik!) Dengan bantuan senter ponsel Ibu Sri (yang tentu saja penggunaannya harus dicatat dalam formulir "Penggunaan Alat Bantu Visual Elektronik Selama Investigasi Tembikar"), mereka melihat sesuatu yang aneh. Retakan itu tampak mengeluarkan semacam uap mikro yang nyaris tak terlihat, bahkan saat kendi dingin.
+
+Ibu Sri, dengan pengetahuannya yang ensiklopedis tentang peraturan (dan rupanya, botani terapan), mengajukan hipotesis. "Mungkinkah ini berhubungan dengan *Myristica Psikoaktiva Hutanensis*, spesies pala hutan langka dari Desa Gerabah Miring yang terkenal menghasilkan senyawa volatil ringan saat terkena panas dan lemak tertentu?"
+
+Investigasi lebih lanjut (melibatkan spektrometer massa pinjaman dari laboratorium kimia SMA terdekat dan formulir "Permohonan Peminjaman Alat Laboratorium Lintas Instansi") membenarkan teorinya. Retakan itu, entah bagaimana, memungkinkan sejumlah kecil senyawa dari pala hutan psikoaktif (yang rupanya tercampur dalam tanah liat asli kendi) menguap ketika dipanaskan dengan kombinasi spesifik lemak ayam dan santan dalam kari Chef Renggo. Senyawa inilah yang menyebabkan efek samping neurologis sementara yang aneh itu. Bukan sihir, bukan kutukan, hanya kimiawi tembikar yang sedikit terlalu bersemangat.
+
+Resolusi pun tiba dalam bentuk yang paling birokratis: Ibu Sri mengeluarkan "Maklumat Tambahan No. 42b Ayat C Mengenai Prosedur Standar Operasional Pengolahan Unggas Berkuah dalam Wadah Tembikar Berpotensi Psiko-Volatil". Maklumat ini mewajibkan penggunaan masker respirator industri dan kacamata pelindung saat mengaduk kari dalam Kendi Primadona, serta menyediakan formulir baru: "Formulir Persetujuan Risiko Efek Samping Neurologis Temporer Akibat Konsumsi Kuliner".
+
+Bagi Gembul, semua ini terlalu merepotkan. Aura mistis kendinya kini tercemar oleh prosaisme senyawa kimia dan formulir. Dengan berat hati (tapi juga sedikit lega), ia menukar Kendi Primadona dengan seorang kolektor lain yang menawarkan koleksi lengkap tutup botol limun soda "Cap Badak Ngamuk" edisi 1970-an.
+
+Chef Renggo kembali menggunakan panci stainless steelnya. Karinya tetap enak, pelanggan masih datang, meskipun tidak ada lagi laporan spontan tentang pelayaran mencari harta karun atau penyusunan ulang koleksi perangko. Warungnya pun berganti nama menjadi "Ayam Berdamai". Semuanya kembali normal, atau senormal mungkin di kota yang memiliki Dinas Per-kendi-an dan Per-kari-an Antar Rukun Warga. Narator cerita ini, yang kebetulan mencicipi sedikit sisa kari terakhir dari Kendi Primadona (murni untuk tujuan riset, tentu saja), hanya bisa melaporkan bahwa dunia tiba-tiba tampak jauh lebih... teratur secara alfabetis. Untuk sementara waktu.
+
+---
+**Illustration:** "An eccentric, slightly overweight middle-aged Indonesian man (Gembul) nervously watches a stressed Indonesian chef (Chef Renggo) stirring a bubbling yellow curry inside an ancient, slightly cracked clay pot (the kendi). A stern-looking bureaucratic Indonesian woman in a batik uniform (Ibu Sri) stands beside them, holding a clipboard overflowing with forms, meticulously observing the cooking process with safety goggles on. Steam subtly rises from a crack in the pot. The scene is set in a cluttered, slightly chaotic Indonesian kitchen. Absurdist humor style, detailed."

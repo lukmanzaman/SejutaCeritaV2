@@ -1,0 +1,126 @@
+# Konsekuensi Tak Terduga Sebotol Zat Lengket
+
+Parnoto Wijoyo adalah seorang pria yang mengoleksi takhayul seperti orang lain mengoleksi perangko atau tagihan kartu kredit yang belum dibayar. Baginya, dunia bukanlah panggung sandiwara realitas empiris yang membosankan, melainkan sebuah jaringan rumit pertanda, bisikan nasib, dan potensi keberuntungan yang bersembunyi di balik setiap kucing hitam yang menyeberang jalan (yang harus diludahi tiga kali ke bahu kiri, tentu saja) atau setiap tapal kuda yang tergantung terbalik (yang jelas merupakan undangan terbuka bagi kesialan untuk masuk dan membuat dirinya nyaman di sofa ruang tamu). Koleksi jimatnya legendaris di kalangan orang-orang yang mengenalnya—sebuah kumpulan artefak yang meragukan secara historis dan estetis, mulai dari kuku jempol kaki mumi Firaun palsu yang dibelinya di pasar loak daring hingga sepotong roti bakar yang bentuk gosongnya samar-samar menyerupai wajah seorang selebriti sinetron yang karirnya sudah lama redup.
+
+Namun, penemuan terbarunya, yang ia yakini sebagai Mahkota Permata koleksi keberuntungannya, adalah sebotol kecil madu. Bukan sembarang madu, tentu saja. Ini adalah Madu Kilau Fajar Nebula, begitu ia menamainya dengan penuh khidmat, yang konon berasal dari lebah spesies langka *Apis Mellifera Nebulosa*, lebah yang menurut brosur toko barang antik tempat ia menemukannya (terjepit di antara kaki palsu era Victoria dan koleksi sendok teh bergambar tragedi kapal pesiar terkenal), hanya mengumpulkan nektar dari bunga-bunga yang mekar di bawah cahaya aurora borealis palsu yang dipasang di taman belakang seorang ahli entomologi eksentrik di Swedia Utara. Harganya setara dengan biaya sewa apartemen Parnoto selama tiga bulan, sebuah fakta yang hanya memperkuat keyakinannya akan potensinya.
+
+Toplesnya sendiri cukup menarik perhatian. Terbuat dari kaca berwarna ungu gelap yang tampak menyerap cahaya, dengan tutup gabus rapuh yang disegel lilin berwarna perak kusam. Ada goresan aneh di dekat bagian bawahnya, hampir seperti coretan anak kecil atau mungkin tanda tangan alien purba yang sedang iseng. Parnoto, tentu saja, menganggap goresan itu sebagai segel mistis tambahan. Madu di dalamnya berwarna emas gelap yang pekat, hampir hitam, dan berkilauan samar ketika digoyangkan, seolah mengandung debu bintang atau glitter kosmetik yang tumpah secara tidak sengaja saat proses pembotolan. Aromanya… kompleks. Seperti campuran melati, oli mesin bekas, dan kaus kaki basah yang terlupakan di sudut ruangan. "Aroma keberuntungan murni," gumam Parnoto pada dirinya sendiri, sambil mengendus dalam-dalam hingga matanya sedikit berair.
+
+Parnoto membutuhkan keberuntungan ini lebih dari sebelumnya. Ia telah mendaftarkan diri dalam kompetisi paling bergengsi di wilayahnya: Lomba Memasak Hidangan Berbahan Dasar Debu Rumah Tingkat Kecamatan Padasuka Girang. Sebuah ajang kuliner yang, terus terang, lahir dari kombinasi kebosanan komite festival lokal dan kesalahpahaman fatal mengenai tren makanan dekonstruktivis. Parnoto, dengan keyakinan teguh bahwa Madu Kilau Fajar Nebula akan membimbing tangannya (dan mungkin sendok pengaduknya), bertekad untuk memenangkan piala utama: sebuah penyedot debu berlapis emas imitasi dan kesempatan untuk fotonya dimuat di buletin kecamatan (halaman 7, di bawah iklan obat kutu air).
+
+Kegagalan-kegagalan Parnoto sebelumnya dalam mengejar keberuntungan sangat spektakuler. Usahanya memenangkan lotre dengan nomor berdasarkan tanggal lahir hamster peliharaannya hanya menghasilkan kombinasi yang secara matematis mustahil muncul. Percobaannya menggunakan daun teh keberuntungan untuk meramal hasil pertandingan catur antar kelurahan berakhir dengan ia salah menafsirkan ampas teh sebagai peta menuju diskon besar di toko perkakas, yang ternyata sudah tutup permanen setahun sebelumnya. Madu Kilau Fajar Nebula adalah harapan terakhirnya, benteng pertahanannya melawan arus ketidakberuntungan yang tampaknya telah memutuskan untuk membangun bendungan tepat di depan pintu rumahnya.
+
+## Manifestasi Awal Fenomena Menguntungkan (Versi Parnoto)
+
+Beberapa hari setelah memperoleh Madu Kilau Fajar Nebula yang berharga (dan menyimpannya di dalam brankas mini yang sebelumnya ia gunakan untuk menyimpan koleksi tutup botol langka berbentuk wajah politisi lokal), Parnoto mulai merasakan apa yang ia sebut sebagai "gelombang keberuntungan awal". Ini bukan jenis keberuntungan yang mengubah hidup secara drastis, seperti tiba-tiba mewarisi kerajaan kecil di Eropa Timur atau menemukan obat untuk kebotakan. Tidak, keberuntungan Parnoto jauh lebih… spesifik dan agak aneh.
+
+Saat berjalan ke warung untuk membeli kerupuk udang favoritnya (yang selalu habis tepat sebelum ia tiba), ia menemukan koin Rp 500 perak tergeletak di trotoar. Bukan hal luar biasa, mungkin, tetapi koin itu berkilauan dengan cara yang menurut Parnoto sangat signifikan, seolah-olah alam semesta sedang mengedipkan mata padanya. Lalu, saat ia menyeberang jalan, semua lampu lalu lintas di persimpangan besar secara bersamaan berubah hijau. Hanya untuk pejalan kaki, memang, sementara mobil-mobil terjebak dalam simfoni klakson yang membingungkan. Parnoto menganggap ini sebagai tanda bahwa "jalan hidupnya" kini bebas hambatan.
+
+Kucing tetangganya, seekor makhluk berbulu oranye pemarah bernama Gembul yang biasanya menyambut Parnoto dengan desisan dan cakaran imajiner, tiba-tiba menggesekkan badannya ke kakinya sambil mendengkur seperti traktor mini. Parnoto hampir pingsan karena terkejut dan gembira. "Madu itu bekerja!" serunya pada seekor cicak yang kebetulan sedang berjemur di dinding. Cicak itu, tampaknya tidak terkesan, hanya menjulurkan lidahnya sekilas sebelum menghilang ke celah.
+
+Narator kisah ini, jika ia adalah entitas yang sepenuhnya objektif dan tidak bias, mungkin akan menunjukkan bahwa koin itu mungkin saja jatuh dari saku seseorang beberapa detik sebelumnya, lampu lalu lintas itu memang memiliki siklus pejalan kaki yang panjang pada jam-jam tertentu, dan Gembul mungkin hanya sedang ingin dielus setelah makan ikan asin dalam jumlah besar. Namun, Parnoto, dan narator yang tampaknya terpikat oleh keyakinan Parnoto (atau mungkin hanya menikmati kekonyolannya), melihat ini sebagai bukti tak terbantahkan dari kekuatan kosmik yang terkandung dalam madu ungu gelap itu.
+
+Setiap kejadian kecil diperbesar maknanya. Surat tagihan yang datang terlambat sehari dianggap sebagai "penundaan finansial yang menguntungkan". Keran air yang bocor tiba-tiba berhenti menetes (karena karat akhirnya menyumbat lubangnya sepenuhnya) ditafsirkan sebagai "aliran rezeki yang terkendali". Bahkan ketika ia secara tidak sengaja memakai dua kaus kaki belang yang berbeda, ia menganggapnya sebagai "manifestasi keseimbangan kosmik antara keteraturan dan kekacauan". Madu Kilau Fajar Nebula, dalam pikiran Parnoto, bukan hanya jimat, tetapi juga lensa yang mengubah realitas membosankan menjadi karnaval keberuntungan pribadi.
+
+## Gerombolan Pengikut Bersayap yang Mengganggu
+
+Namun, seiring dengan meningkatnya 'keberuntungan' Parnoto, muncul pula fenomena baru yang agak sulit untuk dimasukkan ke dalam kategori 'menguntungkan' bahkan oleh standar optimisme Parnoto yang paling lentur sekalipun. Ia mulai diikuti. Bukan oleh paparazzi (karirnya belum cukup cemerlang untuk itu) atau penagih utang (setidaknya belum), melainkan oleh lebah.
+
+Bukan hanya satu atau dua lebah yang kebetulan terbang lewat. Ini adalah gerombolan kecil yang terorganisir, sekitar dua lusin lebah yang tampak lebih besar dan lebih… bertekad daripada lebah madu biasa. Mereka tidak berdengung dengan nada malas musim panas, melainkan dengan nada mendesak, hampir seperti sekelompok komuter yang terlambat rapat penting. Dan yang paling aneh, mereka tampak memiliki semacam koordinasi. Mereka akan terbang dalam formasi longgar di atas kepalanya saat ia berjalan di luar, melayang-layang di dekat jendela apartemennya, dan sesekali mendarat di bahunya seolah ingin menyampaikan sesuatu.
+
+Parnoto, dalam puncak keyakinan jimatnya, awalnya menafsirkan ini sebagai pertanda baik lebih lanjut. "Lihat!" serunya pada tukang pos yang tampak bingung, sambil menunjuk ke arah awan lebah di atas kepalanya. "Para pembawa pesan keberuntungan! Mereka datang untuk mengawal saya menuju kemenangan di Lomba Masak Debu!"
+
+Tukang pos itu hanya bergumam sesuatu tentang semprotan serangga dan mempercepat langkahnya.
+
+Lebah-lebah ini, jika diamati lebih dekat (sesuatu yang tidak berani dilakukan Parnoto), memang tampak sedikit berbeda. Garis-garis di tubuh mereka tampak memiliki pola yang sedikit asimetris, dan dengungan mereka memiliki frekuensi yang sedikit lebih rendah, hampir seperti geraman mini. Kadang-kadang, mereka melakukan semacam tarian udara yang rumit, berputar-putar dan menukik dengan cara yang tampak memiliki makna. Parnoto, yang pernah membaca sekilas artikel tentang komunikasi lebah, mencoba menafsirkan tarian itu.
+
+"Ah, lihat!" katanya pada dirinya sendiri saat sekelompok lebah terbang membentuk spiral ketat sebelum menukik ke arah tempat sampah. "Mereka memberitahuku untuk membuang energi negatif dan keraguan! Sungguh bijaksana!"
+
+Kenyataannya, jika ada ahli perilaku lebah *Apis Mellifera Nebulosa* (spesies yang sama dengan madu keramat Parnoto) di sana, ia mungkin akan menjelaskan bahwa tarian itu adalah ekspresi kemarahan teritorial tingkat tinggi, sering kali digunakan untuk mengintimidasi pencuri sarang atau beruang grizzly yang terlalu penasaran. Pesan sebenarnya lebih mirip dengan: "Kembalikan madu kami, dasar primata pencuri, atau rasakan sengatan kolektif kami yang sangat tidak menyenangkan!"
+
+Tapi Parnoto, terbungkus dalam kepompong keyakinan madunya, tetap tidak menyadari. Ia bahkan mulai memberi nama pada beberapa lebah yang paling sering muncul. Ada Si Dengung (yang dengungannya paling keras), Si Zigzag (yang terbangnya paling tidak menentu), dan Ratu Protes (seekor lebah yang tampak sedikit lebih besar dan sering mendarat di topi Parnoto seolah-olah sedang melakukan inspeksi). Kehadiran mereka menjadi bagian dari narasi keberuntungannya, bukti nyata bahwa alam semesta tidak hanya memperhatikannya, tetapi juga mengirimkan delegasi bersayap untuk menyemangatinya.
+
+## Kunjungan Tak Diundang dari Birokrasi Absurditas
+
+Kabar tentang 'keberuntungan' Parnoto yang semakin aneh, ditambah dengan laporan tentang seorang pria yang terus-menerus diikuti oleh segerombolan lebah yang tampak terorganisir, akhirnya sampai ke telinga entitas yang paling ditakuti oleh siapa pun yang berurusan dengan hal-hal di luar kebiasaan: birokrasi. Lebih spesifik lagi, Departemen Regulasi Fenomena Aneh dan Keberuntungan Sporadis (DRFAKS).
+
+Suatu pagi, bel pintu apartemen Parnoto berbunyi dengan nada tegas dan berirama, seolah-olah ditekan oleh jari yang terlatih dalam seni mengisi formulir rangkap tiga. Di depan pintu berdiri seorang wanita paruh baya dengan setelan abu-abu yang kaku, kacamata berbingkai tebal bertengger di hidungnya, dan membawa tas kerja yang tampak lebih berat dari batu nisan kecil. Di dadanya tersemat lencana berkilauan bertuliskan: "Ibu Ratna Puspita Kencana Dewi - Auditor Senior Keberuntungan, Divisi Intervensi Fenomena Minor."
+
+"Selamat pagi, Bapak Wijoyo," kata Ibu Ratna dengan suara datar yang bisa membekukan kopi panas dalam hitungan detik. "Saya dari DRFAKS. Kami menerima beberapa laporan mengenai fluktuasi signifikan dalam indeks keberuntungan lokal di sekitar kediaman Anda."
+
+Parnoto, awalnya terkejut, dengan cepat memulihkan ketenangannya. "Ah, Ibu Auditor! Silakan masuk! Anda pasti datang untuk memverifikasi kekuatan Madu Kilau Fajar Nebula saya!"
+
+Ibu Ratna mengangkat alisnya sedikit, ekspresi maksimal yang tampaknya mampu ia tunjukkan. "Madu… Nebula? Itu tidak tercantum dalam formulir laporan awal 7B-Omega. Yang kami catat adalah: Satu (1) individu, Parnoto W., mengalami serangkaian kebetulan positif tingkat rendah hingga menengah, disertai dengan infestasi *Apidae* yang tidak terjadwal."
+
+"Infestasi? Maksud Anda para pembawa pesan keberuntungan saya?" tanya Parnoto, menunjuk ke arah jendela di mana beberapa lebah sedang menempelkan wajah kecil mereka ke kaca, tampak menguping.
+
+"Bapak Wijoyo," kata Ibu Ratna sambil membuka tas kerjanya dan mengeluarkan setumpuk formulir yang tampak mengintimidasi. "Menurut Peraturan Pemerintah No. 42 Pasal 17 Ayat C tentang Manifestasi Keberuntungan Tidak Terencana, setiap peningkatan keberuntungan di atas rata-rata baseline lokal sebesar 15,7% selama periode 72 jam wajib dilaporkan dan dievaluasi untuk potensi pengenaan Pajak Keberuntungan Tak Terduga atau, dalam kasus ekstrem, realokasi keberuntungan ke sektor yang lebih membutuhkan, seperti tim sepak bola nasional."
+
+Parnoto ternganga. "Pajak Keberuntungan? Realokasi? Tapi ini madu saya! Saya membelinya!"
+
+"Kepemilikan sumber keberuntungan tidak membebaskan pemilik dari kewajiban regulasi, Bapak Wijoyo," jawab Ibu Ratna, kini sibuk menandai kotak-kotak pada formulir dengan pulpen yang mengeluarkan bunyi klik yang memuaskan. "Sekarang, bisakah Anda mendeskripsikan sifat 'keberuntungan' yang Anda alami? Apakah lebih bersifat finansial, sosial, ataukah metafisik-probabilistik? Dan apakah Anda memiliki izin resmi untuk diikuti oleh serangga Hymenoptera dalam jumlah lebih dari lima ekor di wilayah perkotaan?"
+
+Dialog berikutnya adalah pusaran absurditas birokratis. Ibu Ratna menanyakan hal-hal seperti "Apakah keberuntungan Anda dapat ditransfer?", "Sudahkah Anda mengisi formulir Deklarasi Entitas Non-Manusia Pendamping (Formulir Lebah-03)?", dan "Bagaimana Anda mengukur tingkat kebahagiaan subjektif Anda dalam skala Likert tujuh poin, dengan mempertimbangkan potensi bias konfirmasi?". Parnoto mencoba menjelaskan tentang Madu Kilau Fajar Nebula, tetapi Ibu Ratna terus menyela untuk menanyakan nomor seri madu, izin edar dari Badan Pengawas Obat dan Fenomena Aneh (BPOFA), dan apakah lebah-lebah itu memiliki NPWP (Nomor Pokok Wajib Pajak).
+
+Fokus percakapan, dan memang fokus narasi pada titik ini, bergeser dari madu ajaib ke labirin peraturan yang tampaknya dirancang khusus untuk membuat orang waras mempertanyakan kewarasannya sendiri. Keberadaan madu sebagai jimat menjadi sekunder dibandingkan masalah apakah Parnoto telah melanggar Sub-bagian 9 dari Ordonansi Pengendalian Kebisingan Serangga Perkotaan. Ini adalah pengalihan perhatian yang sempurna, sebuah dinding birokrasi yang mengaburkan pertanyaan sebenarnya: apa sebenarnya yang sedang terjadi?
+
+Sementara Parnoto dan Ibu Ratna berdebat tentang definisi hukum 'kerumunan lebah', sebuah lebah dari gerombolan di luar jendela berhasil menyelinap masuk melalui celah ventilasi. Ia mendarat diam-diam di atas meja, dekat dengan toples madu ungu yang tertutup rapat. Lebah itu tampak mengamati goresan aneh di dekat bagian bawah toples dengan penuh minat, seolah-olah sedang membaca peta mini. Namun, perhatian kedua manusia di ruangan itu terlalu terfokus pada formulir dan peraturan untuk menyadarinya.
+
+## Klimaks Berdebu dan Bersengat
+
+Hari Lomba Memasak Hidangan Berbahan Dasar Debu Rumah Tingkat Kecamatan Padasuka Girang akhirnya tiba. Acaranya diadakan di lapangan serbaguna kecamatan, diapit oleh panggung dangdut mini dan stan penjual kembang gula berbentuk organ dalam manusia (sebuah tren lokal yang membingungkan). Udara dipenuhi aroma debu yang khas—campuran tungau mati, serpihan kulit manusia, bulu hewan peliharaan, dan apa pun yang berhasil disapu dari bawah sofa para peserta.
+
+Parnoto, mengenakan celemek putih bersih (yang ironisnya langsung menarik debu seperti magnet), berdiri dengan bangga di stasiun masaknya. Di samping tumpukan bahan utamanya (seember debu yang telah ia kumpulkan dengan cermat dari seluruh penjuru apartemennya, termasuk dari belakang kulkas dan dari dalam speaker radio tua), berdiri dengan megah toples Madu Kilau Fajar Nebula. Di atas kepalanya, seperti aura yang berdengung, melayang-layang gerombolan lebah pengikutnya, kini tampak lebih gelisah dari biasanya.
+
+Tidak jauh dari situ, Ibu Ratna Puspita Kencana Dewi dari DRFAKS berdiri dengan papan klip, mengamati Parnoto dengan tatapan elang birokratis. Ia sedang mengisi "Formulir Pengawasan Aktivitas Berpotensi Menghasilkan Keberuntungan di Ruang Publik (Revisi 4.2b)".
+
+"Bapak Wijoyo," panggil Ibu Ratna, suaranya nyaris tak terdengar di tengah keriuhan lomba. "Harap dicatat bahwa penggunaan bahan-bahan yang tidak terdaftar secara resmi sebagai 'pembawa keberuntungan' dalam kompetisi dapat mengakibatkan penalti keberuntungan kumulatif sesuai Lampiran G."
+
+"Ini bukan bahan, Ibu Auditor," balas Parnoto sambil mengelus toples madunya. "Ini adalah inspirasi ilahi saya!"
+
+Kompetisi dimulai. Para peserta mulai mengolah debu mereka menjadi berbagai hidangan yang tampak… menantang selera. Ada "Sup Debu Bening à la Karpet Persia", "Tumis Debu Langit-langit dengan Saus Jaring Laba-laba", dan "Debu Goreng Tepung Gaya Perpustakaan Tua". Parnoto sendiri sedang mengerjakan mahakaryanya: "Soufflé Debu Ventilasi dengan Garnish Benang Kasur".
+
+Ia bekerja dengan semangat, sesekali melirik madu jimatnya untuk mendapatkan dorongan moral. Para lebah di atas kepalanya berdengung semakin keras, tarian udara mereka menjadi semakin panik dan agresif. Mereka jelas tidak menyukai aroma debu yang dipanaskan, atau mungkin mereka merasakan bahwa madu keramat mereka berada dalam bahaya proksimitas dengan hidangan yang secara fundamental tidak higienis.
+
+Kemudian, bencana kecil terjadi. Saat Parnoto meraih garam (atau mungkin serbuk deterjen, sulit dibedakan dalam wadah berdebu), sikunya secara tidak sengaja menyenggol toples Madu Kilau Fajar Nebula. Toples itu terguling, tutup gabusnya yang rapuh lepas, dan sebagian kecil madu berwarna ungu gelap yang kental itu menetes—bukan ke dalam adonan soufflé debu Parnoto, tetapi ke dalam mangkuk kecil berisi saus misterius yang sedang disiapkan oleh peserta di sebelahnya, seorang wanita tua bernama Nenek Lince yang terkenal dengan hidangan "Asinan Debu Kolong Tempat Tidur".
+
+Nenek Lince, yang penglihatannya tidak terlalu bagus, tidak menyadari kontaminasi kosmik tersebut dan terus mengaduk sausnya. Sementara itu, Parnoto, panik karena madunya tumpah, mencoba membersihkan tetesan dengan jarinya, secara tidak sengaja mengoleskan sedikit zat lengket itu ke celemeknya.
+
+Para lebah, mencium aroma madu keramat mereka yang kini bebas di udara terbuka dan tercemar oleh debu, menjadi gila. Dengungan mereka berubah menjadi raungan perang mini. Dipimpin oleh Ratu Protes, mereka menukik turun dari langit-langit tenda.
+
+Tapi target mereka bukanlah Parnoto. Target mereka adalah sumber aroma madu yang paling kuat: mangkuk saus Nenek Lince.
+
+Kawanan lebah menyerbu stasiun masak Nenek Lince seperti pasukan kavaleri mini yang marah. Nenek Lince menjerit kaget. Para juri, yang sedang mendekat untuk mencicipi hidangan, berhenti dengan ngeri. Ibu Ratna dari DRFAKS langsung sigap.
+
+"Berhenti!" teriak Ibu Ratna pada para lebah. "Anda melanggar Peraturan Keamanan Publik Pasal 11 Ayat F: Larangan Agresi Serangga Tidak Sah di Acara Umum! Saya akan mengeluarkan surat tilang!" Ia mulai merogoh tas kerjanya, mencari "Formulir Denda Serangga Agresif (FSDA-01)".
+
+Kekacauan total meletus. Lebah-lebah mengerubungi mangkuk saus Nenek Lince, beberapa mencoba 'menyelamatkan' madu, yang lain menyengat apa saja yang bergerak di dekatnya, termasuk salah satu juri yang alergi terhadap sengatan lebah (untungnya hanya alergi ringan yang menyebabkan cegukan tak terkendali). Parnoto mencoba menenangkan lebah-lebahnya ("Teman-teman, tenang! Ini hanya kesalahpahaman!"), tetapi usahanya sia-sia.
+
+Di tengah keributan, juri yang tidak tersengat (dan tidak cegukan) secara refleks mencicipi sedikit Soufflé Debu Ventilasi Parnoto yang tidak terkontaminasi madu. Wajahnya langsung berubah masam. "Rasanya… seperti lantai yang belum dipel selama setahun," gumamnya.
+
+## Resolusi Lengket dan Sedikit Mengecewakan
+
+Lomba memasak berakhir prematur akibat apa yang kemudian disebut oleh buletin kecamatan sebagai "Insiden Hymenoptera Tak Terduga". Parnoto didiskualifikasi, bukan karena rasa masakannya yang mengerikan, tetapi karena dianggap "membawa serta pendamping bersayap agresif tanpa izin keramaian". Nenek Lince juga didiskualifikasi karena hidangannya "terkontaminasi secara biologis oleh zat tak dikenal dan serangga", meskipun beberapa saksi mata bersumpah saus asinan debunya yang terkena madu tiba-tiba mengeluarkan aroma surgawi sesaat sebelum diserbu lebah. Piala penyedot debu berlapis emas imitasi akhirnya diberikan kepada peserta yang membuat "Patung Debu Abstrak" yang tidak bisa dimakan sama sekali, sehingga dianggap paling aman.
+
+Parnoto duduk di tepi lapangan, meratapi nasibnya. Madu Kilau Fajar Nebulanya, yang sebagian kecil tumpah, kini disegel kembali dan terasa kurang 'berkilauan'. Para lebah, setelah menyebabkan kekacauan, terbang menjauh dalam formasi yang tampak puas, seolah-olah misi mereka telah selesai (atau setidaknya mereka berhasil menyuarakan protes).
+
+Ibu Ratna mendekatinya, formulir di tangan. "Bapak Wijoyo," katanya datar. "Meskipun Anda gagal dalam kompetisi ini, dan tingkat keberuntungan terukur Anda kembali ke baseline normal setelah insiden madu tumpah, kami di DRFAKS terkesan dengan kemampuan Anda yang tampaknya tidak disengaja untuk berkomunikasi—atau setidaknya menarik perhatian—spesies lebah yang agak sulit diatur ini."
+
+Parnoto mendongak, bingung. "Maksud Ibu?"
+
+"Departemen kami sedang membuka lowongan baru: Spesialis Negosiasi Antar-Spesies, fokus pada Hymenoptera Protes. Mengingat pengalaman Anda, kami ingin menawarkan Anda posisi percobaan. Gajinya tidak besar, tunjangannya rumit, dan Anda harus mengisi formulir laporan harian dalam rangkap lima. Tapi setidaknya ini pekerjaan."
+
+Parnoto terdiam sejenak. Pekerjaan? Dengan lebah? Ini bukan jenis keberuntungan yang ia harapkan dari Madu Kilau Fajar Nebula. Tapi kemudian ia berpikir, mungkin ini adalah bentuk keberuntungan yang lebih subtil, yang menyamar sebagai tawaran pekerjaan birokratis yang membosankan. "Saya… saya terima," katanya perlahan.
+
+Beberapa minggu kemudian, saat Parnoto sedang sibuk mempelajari "Manual Prosedur Standar Komunikasi Lebah Volume III: Mengatasi Keluhan Tentang Kualitas Serbuk Sari", ia secara tidak sengaja menjatuhkan toples Madu Kilau Fajar Nebula yang kini hanya menjadi pajangan meja. Toples itu tidak pecah, tetapi benturan itu menyebabkan sepotong kecil kaca di dekat bagian bawah, tepat di mana goresan aneh itu berada, terkelupas.
+
+Di baliknya, Parnoto melihat sesuatu yang sangat kecil, terukir di lapisan kaca yang lebih dalam. Itu bukan segel mistis atau tanda tangan alien. Itu adalah serangkaian angka dan huruf yang sangat kecil: `L0K4S1 R4H4514: B4W4H P0H0N B3R1NG1N K3C4M4T4N`. Sebuah kode. Kode yang merujuk pada pohon beringin besar di alun-alun kecamatan, tempat yang sering ia lewati.
+
+Ternyata, madu itu sendiri hanyalah madu biasa yang mungkin sedikit unik (dan mungkin sedikit basi). 'Keberuntungan' yang ia alami hanyalah serangkaian kebetulan acak yang ditafsirkan secara berlebihan oleh pikirannya yang terobsesi takhayul. Lebah-lebah itu benar-benar hanya marah karena madu mereka (yang mungkin memang memiliki arti khusus bagi mereka, siapa tahu?) diambil.
+
+Jimat keberuntungan yang sebenarnya, yang tersembunyi di depan mata selama ini, bukanlah madu itu, melainkan *toplesnya*. Goresan aneh itu adalah petunjuk terenkripsi, mungkin ditinggalkan oleh pemilik sebelumnya yang eksentrik (atau mungkin ahli entomologi Swedia Utara itu sendiri). Apa yang ada di bawah pohon beringin itu? Harta karun? Resep rahasia? Atau mungkin hanya sekotak lagi jimat yang meragukan?
+
+Narator kisah ini, yang masih sedikit tidak bisa diandalkan dan menyukai akhir yang rapi (meskipun absurd), ingin sekali mengatakan bahwa Parnoto menemukan peti emas di bawah pohon beringin. Namun, kebenarannya mungkin lebih banal atau lebih aneh. Mungkin ia hanya menemukan catatan lain yang membawanya pada petualangan konyol berikutnya. Yang jelas, Parnoto Wijoyo, kini seorang pegawai DRFAKS tingkat pemula, memiliki misteri baru untuk dipecahkan, membuktikan bahwa keberuntungan, atau setidaknya pencariannya, datang dalam bentuk yang paling tak terduga dan seringkali lengket. Dan mungkin, hanya mungkin, pekerjaan barunya bernegosiasi dengan lebah pemrotes adalah keberuntungan terbesar dari semuanya, meskipun melibatkan banyak sekali formulir.
+
+---
+**Illustration:** "An absurdly bureaucratic scene at an outdoor cooking competition centered around 'house dust'. A flustered man, Parnoto Wijoyo, in a dusty apron, gestures wildly at a swarm of angry-looking bees hovering menacingly over his cooking station. A stern-looking female bureaucrat in a grey suit, Ibu Ratna, ignores the chaos, intently writing on a ridiculously large stack of forms labeled 'DRFAKS'. In the background, other contestants look disgusted by bowls of dust, and one judge is hiccuping uncontrollably after being stung. A small, dark purple, ornate jar of honey lies tipped over near Parnoto, a tiny trickle of dark honey spilling out. The style is humorous, slightly cartoonish, capturing the bureaucratic absurdity amidst the chaotic bee attack and bizarre cooking theme."

@@ -1,0 +1,88 @@
+# Kegemparan Manis Oranye Raksasa
+
+Kabupaten Ngawang-awang bukanlah tempat yang sering masuk berita utama, kecuali mungkin sekali setahun ketika koran lokal memuat foto pemenang Kompetisi Labu Tahunan dengan senyum selebar labu juara itu sendiri. Tahun ini, bagaimanapun, udara terasa berbeda. Ada desas-desus, bisik-bisik di antara pot-pot geranium dan sengatan lebah yang tak sengaja. Sesuatu yang besar, oranye, dan berpotensi lengket sedang terjadi. Dan di pusat semuanya adalah Bejo Kumisgempa, seorang pria yang kumisnya bergetar sinkron dengan dengungan lebah peliharaannya, dan obsesinya pada dua hal: madu murni dan labu kolosal.
+
+Pak Bejo bukanlah peternak lebah biasa. Sarang-sarangnya, yang dicat dengan pola bunga matahari psikedelik, lebih mirip instalasi seni daripada rumah serangga. Lebah-lebahnya, yang dipimpin oleh Ratu Agrapina III yang agung (setidaknya menurut papan nama kecil di sarang utama), dianggap oleh Pak Bejo sebagai kolega, bukan ternak. Ia sering terlihat bercakap-cakap dengan mereka, menjelaskan teori relativitas terbaru atau mengeluhkan harga pupuk kandang. Lebah-lebah itu, tentu saja, hanya berdengung sebagai jawaban, yang oleh Pak Bejo ditafsirkan sebagai persetujuan mendalam atau kritik konstruktif, tergantung pada suasana hatinya dan arah angin.
+
+Namun, tahun ini, ambisi Pak Bejo melampaui sekadar madu berkualitas. Ia mengincar mahkota labu terberat, sebuah gelar yang selama tiga tahun terakhir direbut oleh rival abadinya, Susi Dengkulgetar. Bu Susi, seorang wanita dengan tatapan setajam gunting tanaman dan dengkul yang konon bisa memprediksi cuaca (meskipun seringkali salah), adalah duri dalam daging ambisi hortikultura Pak Bejo.
+
+Ide brilian (atau gila, tergantung siapa yang Anda tanya) datang kepada Pak Bejo suatu sore ketika ia sedang menyeruput teh madu sambil memandangi petak labunya yang baru tumbuh. "Bagaimana jika," gumamnya pada seekor lebah pekerja yang kebetulan mendarat di pinggir cangkirnya, "kita gabungkan kedua kekuatan ini? Madu... dan Labu!" Lebah itu hanya membersihkan antenanya, tampaknya tidak terkesan. Tapi Pak Bejo sudah terbakar semangat.
+
+## Proyek Simbiosis Manis Oranye
+
+Rencananya, dalam segala kerumitan absurdnya, adalah sebagai berikut: Pak Bejo akan menanam varietas labu baru yang ia kembangkan sendiri, Labu Gigantus Kumisgempa (nama tentatif, ia masih mempertimbangkan "Oranye Orbita Optimus"). Bunga dari labu ini akan menjadi sumber nektar eksklusif bagi koloni lebah terpilihnya. Madu yang dihasilkan, yang ia sebut "Madu Labu Emas," diyakini akan mengandung esensi pertumbuhan labu itu sendiri. Madu ini kemudian akan... yah, bagian ini agak kabur. Awalnya ia berpikir untuk menyiramkannya ke akar labu, tapi itu terasa terlalu biasa. Mungkin dicampurkan ke dalam kompos? Atau disuntikkan langsung ke batang? Akhirnya, ia memutuskan pendekatan yang lebih holistik: madu itu akan diberikan kembali kepada lebah-lebah lain sebagai suplemen, menciptakan semacam siklus umpan balik positif yang, menurut perhitungannya yang ditulis di belakang amplop tagihan listrik, akan menghasilkan labu seukuran mobil kecil.
+
+"Ini simbiosis!" serunya pada Ratu Agrapina III suatu pagi, sambil menyajikan sesendok kecil prototipe Madu Labu Emas di atas daun pisang mungil. "Kau bantu labuku, labuku bantu kau, kita semua menang! Terutama aku, di kompetisi nanti!" Sang Ratu, seekor lebah yang tampak sedikit lebih gemuk dan lebih apatis dari rata-rata, hanya menggerakkan kakinya sedikit, yang ditafsirkan Pak Bejo sebagai antusiasme kerajaan.
+
+Proses pembuatan Madu Labu Emas ternyata lebih rumit dari yang dibayangkan. Lebah-lebah awalnya enggan mendekati bunga labu yang besar dan berwarna oranye menyala itu. Mereka lebih menyukai bunga liar di pinggir jalan atau lavender di kebun Bu Susi (sebuah fakta yang membuat Pak Bejo mendengus kesal). Ia harus menggunakan berbagai taktik, termasuk memutar musik klasik lembut di dekat petak labu (Mozart, katanya, merangsang produksi nektar) dan menyemprotkan sedikit air gula beraroma vanila ke kelopak bunga (trik lama peternak lebah, atau mungkin sesuatu yang ia lihat di kartun).
+
+Akhirnya, beberapa lebah pemberani mulai menjelajah. Madu yang dihasilkan memang berwarna keemasan pekat dengan aroma samar labu panggang dan sedikit rasa... tanah? Pak Bejo mencicipinya dengan hati-hati. "Hmm, perlu sedikit penyesuaian," gumamnya. Mungkin Mozart kurang pas? Mungkin Vivaldi?
+
+Sementara itu, di sisi lain desa, Bu Susi Dengkulgetar juga tidak tinggal diam. Labunya, yang ia beri nama "Si Bongsor Berbisa" (nama yang agak mengkhawatirkan), tumbuh dengan kecepatan yang mencurigakan. Tidak ada yang tahu metode apa yang ia gunakan. Rumor beredar di Warung Kopi "Seduh Sengat," tempat gosip mengalir lebih deras daripada kopi itu sendiri. Ada yang bilang ia menggunakan pupuk rahasia dari kawah gunung berapi terdekat. Ada yang bersumpah ia menyanyikan lagu-lagu heavy metal untuk labunya setiap malam. Ada juga teori liar yang melibatkan alien dan sinar gamma, tapi itu biasanya muncul setelah cangkir kopi kelima.
+
+Pak Bejo menjadi semakin paranoid. Ia mulai melihat tanda-tanda sabotase di mana-mana. Seekor siput yang bergerak terlalu lambat di dekat labunya? Pasti mata-mata Bu Susi! Seekor burung yang mematuk atap rumahnya? Jelas pengalih perhatian! Dan yang paling mengganggu, lebah-lebahnya mulai bertingkah aneh.
+
+## Dengungan Kebingungan dan Alat Penyiram Aneh
+
+Lebah-lebah yang mengonsumsi Madu Labu Emas mulai menunjukkan pola terbang yang tidak biasa. Mereka tidak lagi terbang lurus ke sarang, melainkan berkelok-kelok seperti orang mabuk yang mencoba mengingat di mana ia memarkir sepedanya. Tarian mereka, yang biasanya merupakan sistem komunikasi canggih tentang lokasi sumber nektar, kini lebih mirip gerakan breakdance yang kacau. Mereka berdengung dengan nada yang sedikit lebih tinggi, hampir histeris.
+
+"Mereka mencoba memberitahuku sesuatu!" Pak Bejo bersikeras, sambil mengamati sekumpulan lebah yang berputar-putar tanpa tujuan di udara. "Ini pasti pesan penting! Mungkin tentang strategi Bu Susi!"
+
+Keyakinannya ini (yang, harus diakui, sedikit didorong oleh konsumsi Madu Labu Emasnya sendiri – ia mengklaim itu meningkatkan kejernihan mental, meskipun istrinya hanya mengatakan itu membuatnya bicara lebih cepat dan lebih tidak masuk akal) membawanya ke Mas Gepeng Telingalebar. Mas Gepeng adalah figur lokal yang unik, seorang pria kurus dengan telinga yang memang tampak sedikit lebih lebar dari biasanya, yang mengklaim bisa memahami bahasa lebah. Metodenya melibatkan stetoskop dokter hewan yang dimodifikasi dengan corong kuningan antik dan seutas kabel antena TV bekas. Ia akan menempelkan stetoskop ke sarang dan mendengarkan dengan saksama, sesekali mengangguk atau mengerutkan kening.
+
+"Hmm, ya, ya," gumam Mas Gepeng setelah sesi mendengarkan yang panjang di sarang utama Pak Bejo. Telinganya sedikit memerah. "Mereka bilang... ada diskon besar untuk sandal jepit di toko kelontong Mak Erot."
+
+Pak Bejo mengerjap. "Sandal jepit? Itu saja? Tidak ada tentang labu Bu Susi? Atau pupuk rahasia?"
+
+Mas Gepeng menggeleng. "Tidak. Hanya sandal jepit. Dan Ratu Agrapina bertanya apakah Anda punya permen madu rasa jahe. Stoknya habis."
+
+Pak Bejo pulang dengan kecewa, yakin Mas Gepeng telah kehilangan sentuhannya, atau mungkin telinganya tersumbat kotoran lebah. Ia tidak mempertimbangkan kemungkinan bahwa lebah-lebah itu memang hanya membicarakan sandal jepit dan permen, atau lebih mungkin lagi, mereka hanya berdengung secara acak karena efek neurologis tak terduga dari nektar labu eksperimental. Narator cerita ini, yang diam-diam percaya lebah adalah makhluk super cerdas yang menyamar, tentu saja, punya teori lain: lebah-lebah itu sengaja memberikan informasi salah untuk melindungi rencana besar mereka. Rencana apa? Narator belum yakin, tapi itu pasti melibatkan dominasi dunia melalui kontrol pasokan madu dan labu.
+
+Di tengah kebingungan lebah ini, Pak Bejo juga disibukkan dengan perawatan Goliath Gundul, labu kesayangannya yang kini mulai menyerupai bola oranye raksasa yang menggusur sebagian besar halaman belakangnya. Ia menyiraminya setiap hari, memberinya pupuk organik pilihan, dan bahkan membacakan puisi-puisi tentang pertumbuhan dan kebesaran (kebanyakan karyanya sendiri, yang cenderung berima buruk). Ia juga menggunakan sistem penyiraman otomatis antik warisan kakeknya. Alat ini, sebuah konstruksi pipa dan keran yang tampak rumit, punya kebiasaan aneh: kadang-kadang, jika tekanan air sedikit rendah atau jika bulan berada pada fase tertentu (atau mungkin hanya karena iseng), alat itu akan menyedot cairan dari ember terdekat yang kebetulan sering digunakan Pak Bejo untuk menampung sisa minuman bersoda rasa jeruk kesukaannya. Pak Bejo, yang menganut filosofi "toh sama-sama cair dan basah," tidak pernah terlalu ambil pusing. Sedikit soda jeruk tidak akan menyakiti labu, kan? Detail kecil ini, sebuah kebiasaan hemat yang sedikit eksentrik, tampak tidak penting di tengah drama persaingan labu.
+
+## Persaingan Memanas dan Denyutan Misterius
+
+Persaingan antara Pak Bejo dan Bu Susi mencapai puncaknya menjelang hari-H kompetisi. Perang dingin terjadi di antara petak labu mereka. Pak Bejo memasang orang-orangan sawah yang mengenakan topi mirip milik Bu Susi. Bu Susi membalas dengan menanam deretan bunga matahari yang sengaja menghalangi sinar matahari pagi ke arah labu Pak Bejo. Ada insiden misterius hilangnya pupuk kandang terbaik Pak Bejo, yang kemudian ditemukan sebagian tersebar di atap rumah Bu Susi (Bu Susi mengklaim itu ulah angin puting beliung mini yang selektif).
+
+Seluruh desa menahan napas, terbagi menjadi kubu Bejo dan kubu Susi. Taruhan dipasang di Warung Kopi "Seduh Sengat." Peluang lebih condong ke Bu Susi, mengingat rekam jejaknya dan pertumbuhan labunya yang tampak tak terbendung. Fokus semua orang tertuju pada duel dua titan hortikultura ini. Siapa yang akan menang? Metode siapa yang lebih unggul? Akankah ada sabotase di menit-menit terakhir?
+
+Namun, di tengah hiruk-pikuk persaingan ini, sesuatu yang lebih aneh sedang terjadi di halaman belakang Pak Bejo, sesuatu yang luput dari perhatian kebanyakan orang, termasuk Pak Bejo sendiri pada awalnya. Goliath Gundul, selain tumbuh besar, mulai menunjukkan perilaku ganjil. Pada malam hari, terutama saat bulan purnama, permukaannya tampak berdenyut sangat pelan, seperti jantung raksasa yang sedang tidur. Awalnya Pak Bejo mengira itu hanya ilusi optik atau efek samping dari terlalu banyak mencicipi Madu Labu Emas.
+
+Lalu, sulur-sulur labu mulai tumbuh dengan pola yang aneh, membentuk spiral dan lingkaran yang tampak hampir… disengaja? Warnanya juga sedikit berubah, kadang-kadang memunculkan bercak-bercak hijau pucat yang berpendar samar dalam gelap. Dan yang paling aneh, lebah-lebah yang diberi Madu Labu Emas tampak tertarik pada denyutan itu. Mereka akan berkumpul di dekat Goliath Gundul pada malam hari, berdengung dengan nada rendah yang harmonis, seolah-olah sedang berkomunikasi dengan labu itu.
+
+Narator, tentu saja, punya penjelasan. Ini jelas merupakan fase berikutnya dari rencana lebah. Mereka menggunakan madu labu untuk membangunkan kesadaran laten di dalam Goliath Gundul, mengubahnya menjadi semacam bio-komputer organik atau mungkin kendaraan lapis baja nabati untuk invasi mereka. Denyutan itu adalah kode Morse lebah-labu! Spiral sulur adalah diagram sirkuit! Cahaya pendar adalah tanda aktivasi! Pak Bejo, yang terlalu fokus pada Bu Susi, tidak melihat ancaman yang tumbuh di halaman belakangnya sendiri. Ini adalah contoh klasik pengalihan perhatian, sebuah strategi cerdik yang dirancang oleh Ratu Agrapina III yang licik! (Atau mungkin, hanya mungkin, ini adalah hasil tak terduga dari kombinasi nektar labu eksperimental, sedikit soda jeruk dari alat penyiram otomatis, dan mungkin terlalu banyak puisi buruk).
+
+## Hari Penimbangan yang Tak Terlupakan
+
+Hari Kompetisi Labu Tahunan Kabupaten Ngawang-awang tiba dengan langit biru cerah dan aroma labu panggang yang samar-samar dari stan makanan. Lapangan desa dipenuhi warga yang bersemangat, juri dengan pita pengukur dan wajah serius, serta tentu saja, para kontestan labu raksasa yang diangkut dengan hati-hati menggunakan gerobak, forklift kecil, dan dalam kasus Goliath Gundul dan Si Bongsor Berbisa, truk derek mini.
+
+Goliath Gundul milik Pak Bejo memang spektakuler. Besar, bulat sempurna, dengan warna oranye cerah yang hampir menyilaukan. Kumis Pak Bejo bergetar karena bangga dan gugup. Di sebelahnya, Si Bongsor Berbisa milik Bu Susi juga tak kalah mengesankan, meskipun bentuknya sedikit lebih lonjong dan warnanya agak kehijauan kusam. Bu Susi berdiri di sampingnya dengan tangan bersedekap, tatapannya menantang.
+
+Penimbangan dimulai. Satu per satu, labu-labu yang lebih kecil ditimbang, diiringi tepuk tangan sopan. Lalu tibalah giliran dua raksasa. Si Bongsor Berbisa lebih dulu. Dengan susah payah, labu itu diangkat ke timbangan industri raksasa yang disewa khusus untuk acara ini. Angka digital berputar cepat dan berhenti di angka yang mencengangkan: 876 kilogram! Kerumunan bersorak. Bu Susi tersenyum tipis penuh kemenangan.
+
+Kini giliran Goliath Gundul. Pak Bejo menepuk-nepuk labunya dengan sayang. "Ayo, Nak," bisiknya. "Tunjukkan pada mereka." Dengan bantuan beberapa sukarelawan dan banyak erangan, Goliath Gundul diangkat ke timbangan. Angka-angka berputar… 850… 870… 880… 890… dan terus naik! Kerumunan menahan napas. Angka itu akhirnya berhenti di 912 kilogram! Pak Bejo melompat kegirangan, kumisnya bergoyang liar. Ia berhasil!
+
+Tapi kegembiraan itu hanya sesaat. Saat Goliath Gundul masih berada di timbangan, sesuatu yang aneh terjadi. Labu itu mulai berdenyut lagi, kali ini lebih jelas terlihat di bawah sinar matahari. Permukaannya beriak pelan. Lalu, terdengar suara mendesis lembut, seperti membuka botol soda raksasa. Dan perlahan, sangat perlahan, Goliath Gundul mulai… melayang!
+
+Hanya beberapa sentimeter dari platform timbangan, tapi cukup untuk membuat semua orang terdiam, mulut ternganga. Labu raksasa seberat 912 kilogram itu mengambang! Pak Bejo menatap tak percaya. Bu Susi mengerjap, lupa pada kekalahannya. Para juri memeriksa kacamata mereka.
+
+"Soda!" pekik Pak Bejo tiba-tiba, sebuah bohlam imajiner menyala di atas kepalanya. "Alat penyiram itu! Pasti menyedot soda jerukku lagi! Dan Madu Labu Emas… mungkin bereaksi dengannya! Menciptakan semacam gas pengangkat nabati!"
+
+Penjelasannya mungkin terdengar gila, tapi di Kabupaten Ngawang-awang, di mana lebah mungkin mendiskusikan sandal jepit dan dengkul bisa meramal cuaca, itu adalah penjelasan yang paling masuk akal saat itu. Goliath Gundul, sang juara baru, adalah labu berkarbonasi raksasa.
+
+Sementara kerumunan masih terpaku, lebah-lebah Pak Bejo, yang telah mengikuti truk derek, mulai terbang mengelilingi Goliath Gundul yang melayang rendah. Dengungan mereka berubah menjadi nada yang lebih teratur, hampir seperti melodi. Dan yang lebih aneh lagi, pola warna hijau berpendar di kulit labu mulai berkedip-kedip seirama dengan dengungan lebah.
+
+Mas Gepeng Telingalebar, yang kebetulan berada di dekatnya (mungkin mencari stan permen madu jahe), tiba-tiba melebarkan matanya. Ia merogoh sakunya, mengeluarkan stetoskop modifikasinya, dan dengan gemetar menempelkannya ke permukaan Goliath Gundul. Ia mendengarkan sejenak, wajahnya pucat.
+
+"Apa katanya?" tanya Pak Bejo cemas. "Apakah dia… minta maaf karena melayang?"
+
+Mas Gepeng menelan ludah. "Bukan," bisiknya. "Dia bilang… 'Lebih banyak soda, tolong. Dan mungkin sedikit es krim vanila di atasnya?'"
+
+Kompetisi berakhir dengan kebingungan total. Goliath Gundul didiskualifikasi karena "melanggar hukum gravitasi secara tidak sportif," sebuah aturan baru yang dibuat di tempat oleh panitia yang panik. Gelar juara secara otomatis jatuh ke Si Bongsor Berbisa milik Bu Susi, yang menerimanya dengan ekspresi bingung campur puas.
+
+Pak Bejo tidak terlalu kecewa. Ia punya labu melayang pertama di dunia! Dan tampaknya, labu itu bisa memesan makanan penutup. Ini membuka kemungkinan baru yang jauh lebih menarik daripada sekadar piala kompetisi. Mungkin ia bisa membuka kedai es krim labu terbang?
+
+Narator, tentu saja, menolak penjelasan soda jeruk yang dangkal itu. Jelas ini adalah demonstrasi kekuatan lebah-labu! Mereka sengaja membuat labu itu melayang untuk menunjukkan superioritas teknologi bio-organik mereka. Pesan 'minta soda' itu hanyalah kode cerdas yang artinya "Persiapan fase dua telah dimulai." Kabupaten Ngawang-awang, bahkan dunia, tidak menyadari apa yang akan datang. Atau mungkin, ya, itu hanya labu aneh yang kena soda dan madu aneh. Di Ngawang-awang, kedua kemungkinan itu sama-sama masuk akal. Yang pasti, Kompetisi Labu Tahunan berikutnya akan jauh lebih menarik, dan mungkin memerlukan peraturan anti-gravitasi yang lebih ketat.
+
+---
+**Illustration:** "An enormous, perfectly round orange pumpkin, labeled 'Goliath Gundul', floating gently a few inches above a giant industrial weigh scale at a village fair. The pumpkin has faint, glowing green patches blinking rhythmically. A man with a wildly vibrating mustache (Pak Bejo) stares in disbelief. A small crowd, including a woman with a stern look (Bu Susi) next to a slightly smaller, dull green pumpkin, looks on in stunned silence. Tiny bees, some wearing miniature party hats (optional absurdity), are buzzing harmoniously around the floating pumpkin. In the background, a bizarre, jury-rigged automatic sprinkler system made of old pipes and taps is accidentally sucking orange soda from a nearby bucket. The overall style is whimsical, slightly absurd, and brightly colored."

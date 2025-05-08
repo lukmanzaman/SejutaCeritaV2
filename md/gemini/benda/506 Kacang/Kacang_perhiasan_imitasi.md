@@ -1,0 +1,90 @@
+# Balada Tragis Permata Palsu dan Kacang Kedelai
+
+Kota Pulasari, sebuah anomali geografis dan kultural yang terjepit di antara pabrik pengolahan ban bekas dan suaka margasatwa untuk trenggiling pemalu, memiliki satu obsesi kolektif yang melampaui nalar sehat: kacang. Bukan sembarang kacang, tentu saja. Di Pulasari, kacang adalah seni, sains, dan alasan utama mengapa rapat dewan kota seringkali berakhir dengan perdebatan sengit mengenai tingkat kerenyahan optimal kulit ari kacang sangrai. Dan puncak dari kegilaan leguminosa ini adalah Kompetisi Makan Kacang Tahunan ke-73 "Piala Kulit Ari Emas", sebuah ajang yang, menurut brosur pariwisata lokal yang dicetak dengan tinta beraroma kacang, "lebih bergengsi daripada pernikahan kerajaan dan lebih menegangkan daripada menunggu diskon akhir tahun di toko perkakas." Brosur itu, patut dicatat, ditulis oleh keponakan walikota yang baru belajar menggunakan sinonim.
+
+## Gondo dan Seni Mengunyah yang Hilang
+
+Gondo Pangaribuan pernah menjadi seorang akuntan yang menjanjikan, karirnya terbentang lurus seperti grafik penjualan kuartalan yang stabil. Namun, sebuah insiden traumatik yang melibatkan laporan audit yang sangat tidak seimbang dan sebungkus kacang atom pedas mengubah jalan hidupnya selamanya. Kini, ia mengabdikan dirinya pada panggilan yang lebih tinggi: Konsultan Estetika Kacang Tanah. Pekerjaannya melibatkan menatap kacang selama berjam-jam, merenungkan lekuk-lekuknya, simetri belahannya, dan harmoni warnanya. Kliennya? Tidak banyak, sejujurnya, kebanyakan hanya tetangga yang kasihan atau orang iseng.
+
+Namun, Kompetisi Makan Kacang adalah kanvas Gondo. Di sinilah keahlian uniknya bersinar. Ia tidak sekadar makan; ia melakukan *apresiasi kinetik*. Setiap kacang dipilih dengan cermat, dikunyah dengan ritme yang telah diperhitungkan, ditelan dengan sudut elevasi yang presisi. Tahun ini, Gondo merasa berbeda. Ia merasa ini adalah tahunnya. Di dinding apartemennya yang sempit, di atas tumpukan buku berjudul "Zen dan Seni Merawat Kacang Polong" dan "Metafisika Mentega Kacang", tergantung poster buram bergambar hadiah utama: Mahkota Kemilau Imitasi Agung.
+
+Mahkota itu, sejujurnya, adalah sebuah keajaiban estetika yang meragukan. Terbuat dari logam yang tampak seperti aluminium foil bekas yang dilebur, dihiasi dengan apa yang tampak seperti pecahan kaca botol soda berwarna-warnai dan beberapa manik-manik plastik pudar. Namun, di Pulasari, mahkota itu adalah simbol supremasi kacang. Mendapatkannya berarti dihormati, dikagumi, dan mungkin mendapatkan diskon di warung kacang rebus langganan. Bagi Gondo, itu adalah validasi atas jalan hidupnya yang... tidak konvensional.
+
+Persiapannya tahun ini sangat intens. Ia melakukan latihan pernapasan di depan semangkuk kacang mede, melatih otot rahangnya dengan mengunyah permen karet rasa kacang yang sudah kedaluwarsa, dan bermeditasi sambil memvisualisasikan dirinya menelan kacang kenari utuh tanpa tersedak. Ia bahkan mengembangkan teori baru: "Teori Resonansi Kunyah Harmonik", yang menyatakan bahwa frekuensi kunyahan yang tepat dapat memaksimalkan penyerapan nutrisi kacang dan meminimalkan rasa kenyang. Teori ini, tentu saja, tidak memiliki dasar ilmiah apapun, tetapi kedengarannya sangat mengesankan ketika diucapkan dengan cepat sambil memegang grafik pai yang rumit (grafik itu sebenarnya menunjukkan proporsi jenis kacang dalam sebungkus kacang campur).
+
+## Ratu Adelia dan Ambisi Berkilau yang Murah
+
+Di sisi lain spektrum sosialita Pulasari, berdirilah Ratu Adelia Zirconia III. Nama tengahnya bukan warisan bangsawan, melainkan diambil dari jenis batu imitasi favoritnya. Ratu Adelia adalah perwujudan dari kemewahan tiruan. Ia mengenakan begitu banyak perhiasan imitasi sehingga ia sering berbunyi gemerincing seperti toko pernak-pernik yang tertiup angin setiap kali bergerak. Gaunnya selalu berwarna mencolok, rambutnya ditata menjulang tinggi menentang gravitasi, dan anjing pudel miniaturnya, Fifi Bling-Bling, juga sering dihiasi kalung berlian palsu.
+
+Ratu Adelia membenci kacang. Ia menganggapnya makanan rakyat jelata, berdebu, dan tidak fotogenik. Namun, ia sangat *mencintai* kompetisi. Menang adalah segalanya baginya, tidak peduli seberapa absurd atau tidak relevan kompetisinya. Dan Mahkota Kemilau Imitasi Agung, meskipun secara objektif jelek, adalah *mahkota*. Dan mahkota, asli atau tidak, cocok dengan estetika "lebih banyak lebih baik"-nya.
+
+Strategi Ratu Adelia untuk kompetisi sangat berbeda dari Gondo. Ia tidak berlatih makan kacang; ia berlatih *curang*. Ia menyewa seorang mantan pesulap panggung untuk mengajarinya cara menyembunyikan kacang di lengan bajunya yang mengembang. Ia mencoba menyuap juri dengan kupon diskon untuk butik perhiasan imitasi langganannya (juri menolak, bukan karena integritas, tetapi karena mereka lebih suka kupon diskon toko kacang grosir). Ia bahkan menyebarkan gosip bahwa Gondo Pangaribuan sebenarnya diam-diam mengembangkan alergi terhadap protein *Arachis hypogaea*.
+
+"Sayangku," katanya pada Fifi Bling-Bling sambil memoles gelang plastiknya yang besar, "Kompetisi ini bukan tentang siapa yang bisa makan kacang paling banyak. Ini tentang siapa yang *terlihat* paling pantas menang sambil melakukannya. Dan siapa yang lebih pantas dari kita?" Fifi Bling-Bling hanya menggonggong kecil, mungkin setuju, atau mungkin hanya ingin camilan.
+
+Ratu Adelia juga memiliki hubungan yang aneh dengan Profesor Albus Kacangkoro, penyelenggara acara dan satu-satunya orang di Pulasari yang mungkin lebih terobsesi dengan kacang daripada Gondo. Ia sering menghadiri ceramah-ceramah Profesor yang terkenal membosankan, bukan karena tertarik, tetapi karena itu adalah tempat yang baik untuk memamerkan perhiasan imitasi terbarunya dan dilihat oleh "kalangan atas" Pulasari (yang sebagian besar terdiri dari pemilik toko kacang sukses dan pensiunan pegawai pabrik ban).
+
+## Profesor Kacangkoro dan Ceramah yang (Tanpa Sengaja) Krusial
+
+Profesor Albus Kacangkoro adalah seorang pria berperawakan kecil dengan kacamata tebal dan antusiasme yang meluap-luap terhadap segala sesuatu yang berkulit ari dan tumbuh di dalam tanah. Ia adalah pendiri dan satu-satunya anggota "Institut Kajian Kacangologi Komparatif Pulasari", yang beroperasi dari ruang belakang toko kelontongnya. Teorinya berkisar dari yang agak aneh (kacang kedelai adalah bentuk komunikasi alien purba) hingga yang benar-benar tidak masuk akal (manusia berevolusi dari sejenis amuba pemakan kacang).
+
+Setiap tahun sebelum kompetisi, Profesor Kacangkoro memberikan ceramah wajib tentang "Sejarah Agung dan Masa Depan Gemilang Leguminosa". Ceramah ini terkenal sangat panjang, sangat detail, dan sangat, sangat membosankan. Orang-orang menghadirinya lebih karena tradisi (dan karena ada pembagian sampel kacang gratis di akhir) daripada minat tulus.
+
+Tahun ini, ceramahnya berjudul "Dari Fosil Kacang Zaman Kapur hingga Rekayasa Genetika Kacang Pistachio Neon: Sebuah Odisei". Selama tiga jam yang terasa seperti tiga abad, Profesor mengoceh tentang jejak kacang dalam lapisan sedimen, peran kacang dalam diet dinosaurus herbivora (sebuah teori yang ditertawakan oleh komunitas ilmiah global, tetapi dianut teguh di Pulasari), dan upayanya sendiri dalam menciptakan "kacang super".
+
+Di suatu tempat di antara slide ke-147 (tentang pola retakan pada kulit kacang tanah varietas Spanyol) dan slide ke-148 (diagram alir proses ekstraksi minyak kacang macadamia), Profesor membuat komentar sambil lalu. "Dan tentu saja," katanya sambil membersihkan kacamatanya dengan ujung dasi kupu-kupunya yang bermotif kacang, "ketika saya merakit Mahkota Kemilau Imitasi Agung beberapa dekade lalu, saya kehabisan manik-manik biru langit. Jadi, untuk beberapa 'permata' besar di tengah, saya terpaksa menggunakan... yah, sesuatu yang saya temukan saat ekspedisi penggalian amatir saya di belakang pabrik ban. Saya lapisi saja dengan resin epoksi super kuat yang biasa saya pakai untuk mengawetkan spesimen langka. Murah dan efektif! Tidak ada yang akan tahu bedanya, bukan?"
+
+Komentar ini tenggelam dalam dengkuran kolektif penonton. Gondo terlalu sibuk memikirkan sudut optimal untuk mengunyah kacang Brazil. Ratu Adelia sedang memeriksa kilau cincin plastiknya di bawah cahaya proyektor yang redup. Hanya satu orang yang tampak sedikit tersentak mendengar komentar itu: Brenda Bunciswati, asisten Profesor yang selalu tampak lelah dan sinis.
+
+Brenda adalah sosok misterius di Pulasari. Ia muncul entah dari mana beberapa tahun lalu dan melamar pekerjaan sebagai asisten Profesor Kacangkoro. Pekerjaannya sebagian besar melibatkan menyapu kulit kacang, mengetik transkrip ocehan Profesor, dan memastikan Profesor tidak secara tidak sengaja membakar laboratorium daruratnya di ruang belakang. Ia jarang berbicara, selalu membawa buku catatan kecil, dan sering terlihat mengamati Mahkota Kemilau Imitasi Agung dengan ekspresi yang sulit dibaca. Banyak yang mengira dia hanya bosan, atau mungkin diam-diam merencanakan untuk melarikan diri dari Pulasari dengan membawa resep rahasia kacang bawang Profesor.
+
+## Hari Kompetisi: Kekacauan Kulit Ari
+
+Hari Kompetisi Makan Kacang tiba, disambut dengan langit mendung yang anehnya beraroma seperti kacang panggang basi. Alun-alun kota dipenuhi penonton yang membawa spanduk bertuliskan slogan-slogan seperti "Kacang Tanah Jaya!" atau "Mede Sampai Mati!". Udara dipenuhi ketegangan dan aroma berbagai jenis kacang yang disajikan di meja panjang di tengah panggung.
+
+Profesor Kacangkoro, mengenakan jas lab putih di atas setelan cokelatnya, meniup peluit kacang raksasa untuk memulai kompetisi. Para kontestan – campuran antara penggemar kacang hardcore, orang-orang yang kalah taruhan, dan beberapa turis yang jelas tersesat – mulai melahap mangkuk pertama berisi kacang kulit.
+
+Kekacauan segera terjadi. Seorang pria bertubuh besar tersedak kacang almond dan harus diberi manuver Heimlich oleh paramedis yang siaga (yang dengan anehnya juga mengenakan topi berbentuk kacang). Seorang wanita muda menangis tersedu-sedu setelah menyadari dia secara tidak sengaja memakan kacang yang telah digerogoti semut. Beberapa kontestan menyerah setelah mangkuk kedua (kacang polong rebus), mengeluh perut kembung dan "trauma leguminosa".
+
+Gondo Pangaribuan, bagaimanapun, berada di zonanya. Ia mengunyah dengan fokus seorang biksu Shaolin, matanya setengah terpejam, menerapkan Teori Resonansi Kunyah Harmoniknya. Setiap gerakan rahangnya terukur, setiap tegukan disinkronkan dengan tarikan napasnya. Ia tampak damai, menyatu dengan kacang-kacang itu.
+
+Ratu Adelia, di sisi lain, tampak panik tetapi bertekad. Ia menggunakan garpu koktail kecil yang disembunyikan di balik gelang besarnya untuk menusuk kacang dan menelannya utuh, mengabaikan aturan "mengunyah minimal tiga kali". Ia juga sesekali melirik tajam ke arah Gondo, seolah mencoba mengutuknya dengan tatapan penuh kilau imitasi. Brenda Bunciswati berdiri di pinggir panggung, mengamati Ratu Adelia dengan cermat, tangannya menyelip di saku jaketnya. Penonton yang jeli mungkin akan mengira dia sedang mengawasi kecurangan Ratu Adelia.
+
+Putaran demi putaran berlalu. Kacang mete, kacang kenari, kacang Brazil, bahkan semangkuk edamame yang alot secara mengejutkan. Kontestan berguguran seperti kulit kacang di lantai. Akhirnya, hanya tersisa dua: Gondo Pangaribuan, sang estetikus kacang, dan Ratu Adelia Zirconia III, sang ratu imitasi.
+
+## Kacang Mutan dan Permata yang Pecah
+
+Untuk putaran final, Profesor Kacangkoro dengan bangga mempersembahkan mahakaryanya: Kacang Pulasari Prima Mutan. Itu adalah sebiji kacang tanah raksasa, seukuran kepalan tangan orang dewasa, dengan kulit yang berkilauan aneh di bawah lampu panggung. "Hasil rekayasa genetika selama lima belas tahun!" seru Profesor dengan bangga. "Menggabungkan kerenyahan kacang Spanyol, kekayaan rasa Virginia, dan ukuran... yah, ukuran yang belum pernah ada sebelumnya!"
+
+Satu kacang raksasa ini akan menentukan pemenangnya. Gondo menatap kacang itu dengan campuran ngeri dan kekaguman estetika. Bentuknya... hampir sempurna. Ratu Adelia hanya melihatnya sebagai penghalang terakhir antara dirinya dan mahkota jelek yang didambakannya.
+
+Saat peluit final berbunyi, keduanya menerjang kacang itu. Terjadi perebutan sengit. Gondo mencoba menggunakan teknik "Pelukan Lembut Lima Jari" untuk mengangkat kacang itu, sementara Ratu Adelia mencoba menancapkan garpu koktailnya ke kulit kerasnya. Dalam pergulatan itu, siku Ratu Adelia secara tidak sengaja menyenggol penyangga Mahkota Kemilau Imitasi Agung.
+
+Mahkota itu terbang ke udara dalam gerakan lambat yang dramatis, berputar seperti frisbee murahan, sebelum jatuh dengan bunyi *KLANG!* yang memekakkan telinga di atas panggung. Salah satu "permata" biru langit terbesar di bagian tengahnya pecah menjadi dua.
+
+Keheningan menyelimuti alun-alun. Semua mata tertuju pada mahkota yang rusak. Tapi bukan kerusakan logamnya yang menarik perhatian. Melainkan apa yang terlihat di dalam pecahan "permata" itu. Bukan kilau kaca murahan atau plastik pudar. Melainkan tekstur berlapis-lapis, warna coklat kehitaman yang aneh, dan bentuk yang tidak salah lagi... seperti bagian dalam kacang. Tapi kacang yang sangat, sangat tua.
+
+Profesor Kacangkoro ternganga. Gondo mengerjap, bingung. Ratu Adelia tampak kesal karena mahkotanya rusak sebelum dia sempat memakainya.
+
+Saat itulah Brenda Bunciswati melangkah maju. Dengan gerakan cepat dan efisien, ia mengeluarkan sesuatu dari sakunya. Bukan buku catatan. Melainkan sebuah lencana berkilauan. "Brenda Bunciswati," katanya dengan suara datar namun tegas, "Agen Lapangan Divisi Artefak Kuliner Prasejarah, Museum Nasional."
+
+Ia berjongkok di samping mahkota yang pecah, memeriksa pecahan "permata" itu dengan kaca pembesar kecil. "Seperti yang kuduga," gumamnya. "Fosil *Arachis prehistoricus*, spesimen yang sangat langka dari Zaman Kapur Akhir. Terlapisi resin epoksi pengawet."
+
+Pandangan semua orang beralih ke Profesor Kacangkoro, yang kini tampak sekecil kacang polong keriput. "Saya... saya kehabisan manik-manik biru," gagapnya. "Dan fosil itu... pas sekali ukurannya! Saya pikir tidak ada yang akan tahu!"
+
+Ternyata, ceramah Profesor yang membosankan itu mengandung kunci kebenaran. Resin epoksi super kuat yang disebutkannya bukanlah lem biasa, melainkan pengawet fosil. Dan "sesuatu" yang dia temukan di belakang pabrik ban bukanlah batu biasa, melainkan fosil kacang bernilai tak terhingga yang selama ini hilang dari catatan museum. Brenda telah ditugaskan untuk menyelidiki rumor tentang koleksi aneh Profesor dan kecurigaan bahwa dia mungkin menyembunyikan temuan penting. Pengamatannya terhadap mahkota dan Ratu Adelia bukanlah kecurigaan pencurian, melainkan upaya untuk memastikan artefak itu aman dan mencari momen yang tepat untuk mengungkapkannya.
+
+## Aftermath: Kacang, Kekecewaan, dan Kelegaan Imitasi
+
+Kompetisi Makan Kacang Tahunan ke-73 berakhir bukan dengan kemenangan, melainkan dengan penyitaan barang bukti arkeologis. Mahkota Kemilau Imitasi Agung dibungkus dengan hati-hati oleh tim dari museum yang tiba dengan sirene meraung-raung (sirenenya, anehnya, berbunyi seperti suara orang mengunyah kacang).
+
+Gondo Pangaribuan merasa sedikit kecewa. Ia begitu dekat dengan validasi tertinggi bagi seorang estetikus kacang. Namun, saat petugas museum mengangkut Kacang Pulasari Prima Mutan sebagai barang bukti tambahan (karena dianggap sebagai "spesimen biologis yang tidak stabil"), Gondo sempat mengamatinya dari dekat. Simetrinya, teksturnya, lekukan halusnya... itu adalah karya seni alam (atau rekayasa genetika yang ceroboh) yang sempurna. Sebuah senyum tipis tersungging di bibirnya. Mungkin kemenangan sejati bukanlah mahkota, tetapi apresiasi terhadap keindahan kacang itu sendiri. Narator cerita ini, yang cenderung menyukai akhir yang sedikit ironis, menduga Gondo mungkin berhasil menyelipkan sepotong kecil pecahan fosil ke dalam sakunya untuk dijadikan liontin pribadi, tapi siapa yang bisa mempercayai narator sepenuhnya?
+
+Ratu Adelia Zirconia III mengamuk. Ia mengomel tentang ketidakadilan, tentang bagaimana mahkota itu (meskipun jelek) adalah haknya. Kemarahannya mereda hanya ketika asistennya mengingatkannya bahwa replika mahkota yang *jauh lebih berkilau* (dan terbuat seluruhnya dari plastik) dijual di toko suvenir museum dengan diskon khusus untuk "saksi mata insiden arkeologi". Ia segera membeli tiga.
+
+Profesor Albus Kacangkoro dibawa untuk diinterogasi. Ironisnya, ia tidak didakwa atas penyembunyian artefak prasejarah (pihak museum lebih tertarik pada fosilnya daripada menghukum seorang eksentrik tua), melainkan atas serangkaian pelanggaran peraturan keamanan pangan terkait pengembangan dan penyajian kacang mutan tanpa izin edar yang sesuai.
+
+Kota Pulasari sedikit terguncang oleh peristiwa itu, tetapi obsesi mereka terhadap kacang tetap tak tergoyahkan. Tahun depan, mereka berencana mengadakan Kompetisi Makan Kacang ke-74 dengan hadiah baru: sebuah piala berbentuk kacang yang terbuat dari perunggu asli. Kecuali jika mereka kehabisan perunggu, tentu saja. Dalam hal ini, mungkin kaleng bekas yang dipoles akan cukup. Di Pulasari, bagaimanapun juga, substansi seringkali kalah penting dibandingkan semangat (dan ketersediaan bahan murah). Dan kacang, dalam segala bentuknya, terus menjadi raja.
+
+---
+**Illustration:** "An absurdly large, genetically mutated peanut the size of a fist sits on a pedestal. A lanky, nerdy man (Gondo) stares at it with aesthetic appreciation. A gaudy, middle-aged woman (Ratu Adelia) wearing excessive fake jewelry tries to stab the giant peanut with a tiny cocktail fork. A cheap, ugly imitation crown made of foil and fake gems lies broken on the floor nearby, revealing a fossilized texture inside one broken 'gem'. In the background, a bored-looking woman (Brenda) flashes a museum agent badge. The style should be whimsical, slightly cartoonish, capturing the chaotic energy and absurdity, reminiscent of illustrations for humorous British sci-fi novels."

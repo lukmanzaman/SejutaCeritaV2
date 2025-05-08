@@ -1,0 +1,134 @@
+# Dekrit Busa dan Aroma Amarah Birokratis
+
+Kota Kembang Sepatu Berkilau, sebuah metropolis yang namanya lebih mirip slogan deterjen daripada sebuah pusat urban, memiliki satu obsesi kolektif yang mengalahkan kecintaan mereka pada bunga sepatu itu sendiri: sabun. Bukan sembarang sabun, tentu saja. Warga Kota Kembang Sepatu Berkilau adalah para *connoisseur* busa, penikmat aroma yang fanatik, dan kolektor sabun batangan dengan bentuk-bentuk paling mustahil – dari replika mini Menara Miring Pisa hingga ukiran detail wajah Walikota periode sebelumnya (yang ironisnya terkenal jarang mandi). Kehidupan di kota ini berputar di sekitar ritual pembersihan diri yang ditinggikan menjadi bentuk seni, di mana debat sengit tentang superioritas busa lembut versus busa kaku bisa berlangsung berjam-jam di kedai kopi lokal, seringkali mengesampingkan isu-isu sepele seperti ekonomi global atau ancaman nyata invasi semut raksasa dari taman kota sebelah.
+
+Narator cerita ini, yang kebetulan memiliki akses tak terbatas ke arsip catatan kaki yang terlupakan dan gosip antar-departemen di Balai Kota (jangan tanya bagaimana), merasa perlu menggarisbawahi bahwa obsesi ini bukanlah sekadar hobi. Ini adalah fondasi sosial. Pertemuan bisnis sering dimulai dengan pertukaran sampel sabun terbaru, kencan pertama dinilai berdasarkan keselarasan preferensi aroma pasangan, dan status sosial seseorang bisa naik atau turun drastis tergantung pada apakah mereka menggunakan Sabun Edisi Terbatas Berkilau Debu Bintang atau, astaga, sabun generik tanpa merek dari supermarket diskon.
+
+Kehidupan yang harum dan berbusa ini berjalan relatif mulus, hanya sesekali terganggu oleh insiden kecil seperti penemuan jaringan pemalsu sabun aroma melati atau kontroversi tahunan tentang apakah sabun cair bisa dianggap "sabun sejati" oleh kaum puritan. Namun, kedamaian yang licin ini tiba-tiba pecah berkeping-keping seperti sabun batangan murah yang jatuh ke lantai keramik kamar mandi. Penyebabnya? Sebuah kebijakan fiskal baru yang, bahkan menurut standar birokrasi paling imajinatif sekalipun, tergolong… unik. Dikenal secara resmi sebagai "Peraturan Pajak Optimalisasi Sumber Daya Kebersihan Pribadi No. 77/KSB/IV/2024", atau lebih populer di kalangan rakyat jelata yang beraroma panik sebagai "Pajak Busa Mencekik".
+
+## Kegelisahan di Bilik Mandi dan Formulir Tujuh Lapis
+
+Pajak Busa Mencekik (PBM) bukanlah pajak penjualan sederhana. Oh, tidak. Para perancangnya di Departemen Pendapatan dan Aroma Terstandardisasi (DPAT) telah melampaui batas kewajaran fiskal. Pajak ini dihitung berdasarkan kombinasi kompleks dari beberapa faktor: volume busa rata-rata yang dihasilkan per gram sabun (diukur dalam "miliBusa"), intensitas dan ketahanan aroma (diberi skor pada skala "Semerbak hingga Menusuk Hidung"), potensi kelicinan residu pasca-bilas (diukur dengan indeks "Bahaya Jatuh Terpeleset"), dan kategori "Faktor Kegembiraan Mandi" yang sangat subjektif, diduga melibatkan survei acak tentang tingkat kepuasan pengguna saat bersabun ria.
+
+Reaksi pertama warga Kota Kembang Sepatu Berkilau adalah ketidakpercayaan kolektif, diikuti dengan cepat oleh kepanikan massal. Ibu Jumiarti Wangi Sejati, seorang ibu rumah tangga yang koleksi sabun mawarnya bisa menyaingi inventaris toko khusus, hampir pingsan di kamar mandinya saat membaca pamflet pengumuman pajak yang diselipkan di bawah pintu oleh petugas pos yang tampak sama bingungnya.
+
+"Pajak berdasarkan busa?" gumamnya pada pantulan dirinya di cermin berembun. "Bagaimana mereka akan mengukurnya? Apakah akan ada inspektur yang mengintip saat aku mandi dengan penggaris busa? Ini pelanggaran privasi beraroma lavender!"
+
+Kegelisahan Ibu Jumiarti bergema di seluruh kota. Antrean panjang terbentuk di depan kantor DPAT, bukan untuk membayar, tetapi untuk meminta klarifikasi. Namun, para petugas garis depan, yang baru saja menjalani pelatihan kilat selama tiga jam tentang "Seni Menjelaskan yang Tidak Dapat Dijelaskan", hanya bisa menawarkan senyum kaku dan brosur tambahan yang lebih membingungkan, menampilkan diagram alir yang melibatkan gelembung sabun, grafik batang aroma, dan rumus aljabar yang tampaknya mengharuskan seseorang memiliki gelar doktor dalam fisika fluida dan psikologi wewangian.
+
+Puncak kebingungan datang dalam bentuk formulir pajak itu sendiri: Formulir PB-7G (Pajak Busa Tingkat Lanjut Golongan Tujuh Gegap Gempita). Ini bukanlah formulir biasa. Dicetak pada kertas tahan air dengan aroma samar pemutih, formulir ini terdiri dari tujuh lembar, masing-masing membutuhkan detail yang semakin absurd. Lembar pertama meminta data pribadi standar. Lembar kedua menanyakan daftar lengkap semua produk sabun yang digunakan dalam setahun terakhir, termasuk nomor batch dan tanggal kedaluwarsa. Lembar ketiga meminta perkiraan volume busa harian dalam satuan miliBusa, dengan kolom untuk koreksi berdasarkan kesadahan air setempat. Lembar keempat adalah esai singkat tentang "Pengalaman Aroma Paling Berkesan Anda". Lembar kelima membutuhkan sampel fisik residu sabun kering (dalam kantong plastik bersegel yang disediakan). Lembar keenam adalah kuesioner pilihan ganda tentang tingkat kegembiraan saat mandi (dengan pilihan seperti "A. Sedikit Gembira", "B. Cukup Berbusa Gembira", "C. Euforia Aromatik", "D. Lupa Diri dalam Busa").
+
+Dan lembar ketujuh… ah, lembar ketujuh. Bagian ini tampak kosong, hanya berisi satu instruksi samar di bagian bawah: "Untuk penggunaan resmi saja. Jangan ditulis, dilipat, atau digunakan untuk menggosok punggung." Di sudut kanan bawah, tercetak sangat kecil, hampir tak terlihat, adalah serangkaian karakter aneh: `XqZ-Antigrav-Omega`. Tak seorang pun, termasuk petugas pajak, tampaknya tahu apa artinya ini. Kebanyakan orang menganggapnya sebagai kesalahan cetak atau kode internal yang tidak relevan. Narator ini, bagaimanapun, memiliki firasat samar bahwa detail kecil ini mungkin lebih penting daripada tumpukan miliBusa yang coba dihitung oleh warga yang putus asa.
+
+## Laboratorium Aroma Pak Bekti dan Sabun Pemberontak
+
+Di sudut kota yang lebih tenang, di sebuah bengkel yang dipenuhi tabung reaksi bergelembung, cetakan sabun berbentuk aneh, dan aroma yang terus berubah dari melati ke pinus lalu tiba-tiba bau ban terbakar, hiduplah Pak Bekti Busa Menggelegak. Pak Bekti bukanlah sekadar pembuat sabun; ia adalah seorang alkemis busa, seorang filsuf aroma, seorang seniman yang mediumnya adalah lemak dan alkali. Kreasi-kreasinya legendaris di kalangan elite sabun kota: "Sabun Pengubah Warna Sesuai Suasana Hati", "Sabun Berbisik Rahasia Universal (dalam Bahasa yang Belum Ditemukan)", dan mahakaryanya yang paling eksentrik, "Sabun Anti-Gravitasi Pembersih Noda Masa Lalu".
+
+Sabun Anti-Gravitasi ini, sebuah bongkahan ungu berkilauan yang sedikit melayang sekitar satu sentimeter di atas permukaan apa pun tempat ia diletakkan, adalah sumber kebanggaan sekaligus frustrasi Pak Bekti. Secara teoritis, ia dirancang untuk mengangkat kotoran membandel dan, sebagai efek samping yang tidak sepenuhnya dipahami, mungkin menghapus kenangan memalukan ringan dari pengguna. Secara praktis, ia lebih sering menyebabkan benda-benda di dekatnya ikut melayang secara acak dan membuat penggunanya lupa di mana mereka meletakkan kunci mobil. Pak Bekti membuatnya hanya dalam jumlah sangat terbatas, lebih sebagai eksperimen daripada produk komersial. Sabun ini, tergeletak di sudut bengkelnya di atas bantalan beludru khusus, tampak seperti detail aneh yang tidak relevan dalam drama pajak sabun yang sedang berlangsung. (Catatan Narator: Perhatikan sabun ungu ini. Mungkin penting. Atau mungkin juga tidak. Sulit untuk memastikannya dengan Pak Bekti.)
+
+Ketika berita tentang PBM sampai ke telinga Pak Bekti, reaksinya bukanlah kepanikan, melainkan kemarahan artistik yang membara. "Pajak Busa? Pajak Aroma? Ini penghinaan terhadap seni!" serunya kepada toples berisi ekstrak bunga kenanga yang tampak simpatik. "Mereka ingin mengukur jiwa sebuah sabun dengan angka? Mereka ingin menstandarisasi keajaiban busa? Ini… ini birokrasi murni!"
+
+Pak Bekti, yang biasanya lebih suka berkomunikasi dengan molekul aroma daripada manusia, merasa terpanggil untuk bertindak. Dia tidak tertarik mengisi Formulir PB-7G yang dianggapnya sebagai "dokumen penistaan busa". Sebaliknya, dia mulai merencanakan bentuk protesnya sendiri, sebuah mahakarya sabotase sabun yang akan mengguncang fondasi DPAT. Ide-idenya berkisar dari menciptakan "Sabun Pembatal Pajak" (yang secara kimiawi menetralkan tinta pada formulir pajak) hingga "Sabun Aroma Protes" (yang mengeluarkan bau kaus kaki basah yang sangat kuat ketika didekatkan pada petugas pajak).
+
+Namun, di tengah rencana pemberontakannya, perhatiannya terus kembali ke Sabun Anti-Gravitasi yang melayang tenang di sudut. Ada sesuatu tentang sifatnya yang menentang hukum fisika biasa yang terasa relevan dengan situasi absurd ini. Dia mengambilnya, merasakan dengungan aneh di telapak tangannya. "Mungkin," gumamnya pada sabun ungu itu, "gravitasi bukanlah satu-satunya hal yang bisa kau lawan."
+
+## Kedatangan Inspektur Licin Tandas dan Teror Busameter
+
+Pemerintah Kota Kembang Sepatu Berkilau, yang tampaknya benar-benar percaya pada kebijaksanaan PBM, tidak tinggal diam menghadapi ketidakpuasan warga. Mereka membentuk unit khusus di bawah DPAT: Divisi Audit Busa dan Verifikasi Aroma (DABVA). Dan ujung tombak divisi ini adalah seorang pria yang namanya saja sudah cukup untuk membuat para penggemar sabun paling berani sekalipun gemetar di bathtub mereka: Inspektur Licin Tandas.
+
+Inspektur Tandas adalah perwujudan birokrasi yang efisien dan tanpa humor. Selalu mengenakan setelan abu-abu yang disetrika kaku (diduga tahan air dan anti-noda sabun), dengan rambut disisir klimis ke belakang dan kacamata berbingkai tebal yang memantulkan cahaya dengan cara yang mengintimidasi, dia mendekati tugasnya dengan keseriusan seorang ahli bedah saraf yang menangani kasus sulit. Misinya: memastikan setiap miliBusa dihitung, setiap nuansa aroma diklasifikasikan, dan setiap potensi bahaya terpeleset diidentifikasi dan dipajaki sesuai peraturan.
+
+Senjata utamanya adalah perangkat yang dengan cepat menjadi simbol teror di kota: Busameter™ Mark IV. Ini adalah alat yang tampak rumit, kombinasi dari tabung ukur, sensor aroma digital, pengukur viskositas laser, dan lengan mekanis kecil yang dirancang untuk mengambil sampel busa langsung dari sumbernya (yaitu, dari badan orang yang sedang mandi, jika perlu). Inspektur Tandas dan timnya mulai melakukan audit acak dari rumah ke rumah, seringkali tiba pada jam-jam paling tidak nyaman, seperti subuh atau tepat saat seseorang sedang menikmati momen relaksasi berendam air hangat.
+
+"Selamat pagi/siang/malam," sapanya dengan nada monoton yang membuat bulu kuduk berdiri. "Saya Inspektur Tandas dari DABVA. Kami di sini untuk melakukan verifikasi rutin kepatuhan Pajak Busa Mencekik Anda. Mohon kerja samanya. Silakan tunjukkan produk sabun yang biasa Anda gunakan dan bersiaplah untuk demonstrasi pembusaan terkontrol."
+
+Interaksi antara Inspektur Tandas dan warga seringkali berubah menjadi komedi absurd. Ada kasus di mana Busameter salah mengidentifikasi busa sampanye yang tumpah sebagai sabun ilegal dengan potensi busa super tinggi. Ada insiden di mana lengan mekanis Busameter secara tidak sengaja mencabut bulu hidung seorang warga saat mencoba mengambil sampel busa cukur. Dan ada cerita yang belum terverifikasi tentang seorang nenek pemberani yang berhasil menonaktifkan Busameter dengan menyemprotnya menggunakan larutan cuka apel buatannya sendiri.
+
+Fokus publik dengan cepat tertuju pada Inspektur Tandas sebagai penjahat utama dalam drama ini. Dia adalah wajah dari pajak yang dibenci, perwujudan dari intrusi birokrasi ke dalam ruang paling pribadi: kamar mandi. Protes mulai menyebut namanya, poster-poster karikatur dirinya memegang Busameter seperti senjata pemusnah massal muncul di dinding-dinding kota. Semua orang begitu sibuk membenci Inspektur Tandas dan metode auditnya yang invasif, sehingga sedikit yang memperhatikan keanehan lain yang terjadi di latar belakang – atau mempertanyakan *mengapa* pajak serumit dan se-absurd ini diterapkan sejak awal. Perhatian semua orang teralihkan dengan sempurna.
+
+## Pasar Gelap Non-Busa dan Sabun Daur Ulang Misterius
+
+Seperti yang sering terjadi ketika pemerintah mencoba mengatur sesuatu yang sangat disukai (atau dalam hal ini, sangat berbusa), pasar gelap dengan cepat muncul. Di gang-gang belakang yang remang-remang dan melalui jaringan bisik-bisik di ruang uap sauna, perdagangan sabun "ilegal" mulai berkembang.
+
+Namun, ini bukan pasar gelap biasa yang menjual barang selundupan berkualitas tinggi. Sebaliknya, produk yang paling dicari adalah kebalikan dari apa yang dihargai oleh warga Kota Kembang Sepatu Berkilau selama bertahun-tahun: sabun tanpa busa, sabun tanpa aroma, sabun yang membosankan dan murni fungsional. Sabun-sabun ini, yang sebelumnya dianggap sebagai produk kelas bawah yang memalukan, kini menjadi komoditas panas karena mereka secara teknis menghasilkan nol miliBusa dan memiliki skor aroma nol, sehingga secara efektif menghindari PBM.
+
+Muncul pula praktik yang lebih meresahkan: daur ulang sabun bekas. Individu-individu yang giat (dan mungkin sedikit putus asa) mulai mengumpulkan sisa-sisa sabun batangan dari hotel, gym, dan bahkan tempat sampah, melelehkannya kembali, dan membentuknya menjadi bongkahan baru yang tidak menarik. Sabun daur ulang ini seringkali memiliki warna abu-abu kusam yang tidak menyenangkan dan aroma samar yang merupakan campuran membingungkan dari semua sabun asli yang digunakan untuk membuatnya.
+
+Inspektur Tandas dan tim DABVA-nya, tentu saja, tidak tinggal diam. Mereka melancarkan operasi "Busa Bersih", melakukan penggerebekan di lokasi-lokasi yang dicurigai sebagai pusat produksi atau distribusi sabun ilegal. Penggerebekan ini seringkali menghasilkan adegan yang lebih mirip komedi slapstick daripada penegakan hukum yang serius. Bayangkan petugas berseragam lengkap menyelinap ke sebuah ruang bawah tanah hanya untuk menemukan sekelompok orang tua sedang merajut sambil diam-diam menukar sabun batangan tanpa merek. Atau Inspektur Tandas sendiri terpeleset genangan air sabun daur ulang saat mencoba menangkap seorang "bandar" sabun non-busa yang melarikan diri dengan sepeda roda tiga.
+
+Narator ini merasa perlu mencatat bahwa meskipun hiruk-pikuk pasar gelap ini tampak signifikan, ia mungkin berfungsi sebagai pengalih perhatian yang sangat baik. Sementara semua orang fokus pada perburuan sabun non-busa dan Inspektur Tandas yang malang terpeleset, pertanyaan yang lebih besar – seperti tujuan sebenarnya dari pajak ini dan keanehan Formulir PB-7G – tetap tidak terjawab dan sebagian besar tidak diperhatikan.
+
+## Protes Beraroma Lavender dan Kekacauan Sabun Batangan
+
+Ketidakpuasan publik akhirnya mencapai titik didih. Dipimpin oleh tokoh-tokoh seperti Ibu Jumiarti Wangi Sejati (yang telah bertransformasi dari ibu rumah tangga yang panik menjadi aktivis anti-PBM yang berapi-api) dan didukung secara diam-diam oleh Pak Bekti (yang menyumbangkan "Bom Sabun Aroma Bingung" – tidak berbahaya, hanya mengeluarkan aroma berbeda setiap lima detik), protes besar-besaran pun direncanakan.
+
+Hari H tiba. Ribuan warga Kota Kembang Sepatu Berkilau berkumpul di depan gedung DPAT yang megah namun sekarang tampak mengancam. Mereka membawa spanduk-spanduk dengan slogan-slogan seperti: "Bebaskan Busa Kami!", "Jangan Pajaki Aroma Nenekku!", "Inspektur Tandas, Cuci Tanganmu dari Pajak Kami!", dan "Mandi Bersih, Pajak Kotor!". Suasananya tegang, namun juga anehnya meriah, dengan beberapa pengunjuk rasa bahkan membawa bebek karet raksasa sebagai simbol perlawanan.
+
+Pidato-pidato berapi-api disampaikan dari podium darurat (sebuah tumpukan peti sabun kosong). Ibu Jumiarti memberikan orasi yang menggugah tentang hak asasi manusia untuk berbusa tanpa batas. Seorang penyair lokal membacakan puisi epik berjudul "Ode untuk Sabun Batangan yang Tertindas". Bahkan ada kelompok akapela yang menyanyikan lagu protes dengan aransemen ulang lagu anak-anak tentang mandi.
+
+Namun, suasana damai ini tidak bertahan lama. Ketika barisan petugas anti huru-hara (yang ironisnya berbau samar pembersih antiseptik) mencoba membubarkan kerumunan, keadaan menjadi kacau. Dalam momen spontanitas kolektif (atau mungkin keputusasaan), para pengunjuk rasa mulai melakukan sesuatu yang tak terpikirkan: mereka melemparkan sabun batangan ke arah petugas.
+
+Ini bukanlah tindakan kekerasan yang efektif – sabun batangan bukanlah proyektil yang ideal – tetapi efeknya sungguh spektakuler. Ratusan sabun batangan berbagai bentuk dan warna menghujani barisan petugas, menciptakan pemandangan surealis. Lebih penting lagi, sabun-sabun itu, begitu mengenai tanah atau perisai petugas, membuat permukaan menjadi sangat licin. Segera, baik pengunjuk rasa maupun petugas mulai terpeleset dan jatuh dengan cara-cara yang memalukan dan lucu. Alun-alun di depan DPAT berubah menjadi arena seluncur sabun raksasa.
+
+Inspektur Tandas, yang mencoba mengamati situasi dari jendela kantornya di lantai atas, hanya bisa menggelengkan kepala. Kekacauan di bawah adalah mimpi buruk logistik dan potensi klaim asuransi cedera akibat terpeleset. Dia menoleh dari jendela, pandangannya jatuh pada tumpukan Formulir PB-7G yang belum diproses di mejanya. Sesuatu tentang lembar ketujuh yang kosong itu terus mengganggunya. Rasanya seperti ada petunjuk yang terlewatkan, sesuatu yang tersembunyi di depan mata.
+
+(Perspektif Narator: Jumlah pengunjuk rasa yang dilaporkan media sangat bervariasi, dari "beberapa ratus orang yang tidak puas" menurut buletin pemerintah hingga "lima puluh ribu pejuang kebebasan busa" menurut pamflet aktivis bawah tanah. Kebenarannya, seperti biasa, mungkin jauh lebih aneh dan melibatkan setidaknya tiga badut yang tersesat dalam perjalanan ke pesta ulang tahun.)
+
+## Rahasia Formulir PB-7G dan Kode Omega
+
+Sementara kekacauan berlangsung di luar, di dalam bengkelnya yang relatif tenang, Pak Bekti sedang melakukan eksperimen. Bukan dengan sabun baru, melainkan dengan salah satu salinan Formulir PB-7G yang berhasil didapatkannya (melalui cara-cara yang melibatkan seekor merpati terlatih dan sedikit penyuapan dengan sabun aroma roti panggang). Dia merasa terganggu oleh lembar ketujuh yang kosong dan kode aneh di sudutnya: `XqZ-Antigrav-Omega`.
+
+Dia mencoba berbagai hal: memanaskannya, mendinginkannya, menyinarinya dengan cahaya ultraungu, bahkan mencoba membacanya menggunakan kacamata khusus pendeteksi aroma buatannya. Tidak ada hasil. Frustrasi, dia hampir saja meremas formulir itu ketika Sabun Anti-Gravitasi Pembersih Noda Masa Lalunya, yang tergeletak di meja kerja di dekatnya, tiba-tiba berdenyut sedikit lebih kuat.
+
+Sebuah ide gila muncul di benak Pak Bekti. Bagaimana jika...? Dengan hati-hati, dia mengambil sabun ungu yang melayang itu dan mendekatkannya ke lembar ketujuh formulir. Tidak terjadi apa-apa. Kecewa, dia hendak meletakkannya kembali ketika dia secara tidak sengaja menyentuhkan sabun itu langsung ke permukaan kertas, tepat di atas area kosong.
+
+Seketika, sesuatu yang luar biasa terjadi. Kertas formulir di bawah sabun mulai berkilauan samar. Tinta tak terlihat mulai muncul, membentuk baris-baris teks yang rapi. Sabun Anti-Gravitasi itu tampaknya bereaksi dengan lapisan kimia khusus pada lembar ketujuh, mengungkapkan pesan tersembunyi.
+
+Teks itu berbunyi:
+
+*Protokol Omega Aktif. Pajak Busa Mencekik adalah fase pengalihan. Tujuan sebenarnya: Mengumpulkan data komprehensif tentang preferensi aroma dan dinamika fluida busa warga untuk Proyek Patung Sabun Raksasa Nasional (PSRN). Semua dana pajak dialokasikan ke Divisi Seni Aromatik Monumental. Kode `XqZ-Antigrav` mengacu pada spesifikasi lapisan anti-gravitasi yang diperlukan untuk menstabilkan struktur patung setinggi 300 meter. Instruksi lebih lanjut akan dikirim melalui kurir merpati beraroma kapur barus.*
+
+Pak Bekti membaca ulang teks itu, mulutnya ternganga. Jadi, seluruh kekacauan ini – pajak, formulir, Busameter, pasar gelap, protes – hanyalah kedok rumit untuk mendanai dan merancang patung raksasa dari sabun? Patung yang bahkan membutuhkan teknologi anti-gravitasi? Ini tingkat absurditas birokrasi yang bahkan melampaui imajinasinya.
+
+Di saat yang hampir bersamaan, di kantor DPAT, Inspektur Tandas, yang merasa muak dengan kekacauan di luar dan didorong oleh firasatnya yang mengganggu, memutuskan untuk memeriksa ulang spesifikasi Formulir PB-7G di sistem komputer pusat. Dia mengetikkan kode `XqZ-Antigrav-Omega` ke dalam kolom pencarian internal. Layar berkedip, lalu menampilkan dokumen rahasia tingkat tinggi yang merinci Proyek Patung Sabun Raksasa Nasional. Wajah Inspektur Tandas memucat. Dedikasinya pada peraturan dan prosedur kini berkonflik hebat dengan kesadaran bahwa dia telah menjadi pion dalam skema yang luar biasa konyol.
+
+## Sabun Penyelamat (Secara Tidak Sengaja)
+
+Pak Bekti, dengan bukti baru di tangannya (atau lebih tepatnya, di atas kertas yang diaktifkan oleh sabunnya), tahu dia harus melakukan sesuatu. Tapi apa? Mengungkapkan kebenaran kepada publik hanya akan menyebabkan lebih banyak kekacauan, dan mungkin membuatnya ditangkap karena memiliki sabun anti-gravitasi ilegal (dia tidak yakin apakah itu ilegal, tapi lebih baik aman daripada menyesal).
+
+Dia memandang Sabun Anti-Gravitasi itu lagi. Sabun itu sepertinya berdenyut dengan energi antisipasi. Tiba-tiba, dia teringat efek samping lain dari sabun itu: kemampuannya untuk "membersihkan noda masa lalu", yang secara praktis sering berarti menyebabkan kelupaan ringan atau kebingungan sementara pada mereka yang terpapar energinya dalam jarak dekat.
+
+Sebuah rencana yang lebih gila dari sebelumnya mulai terbentuk. Bagaimana jika dia bisa... *membersihkan* ingatan kolektif kota tentang Pajak Busa Mencekik? Bagaimana jika dia bisa membuat semua orang, termasuk para birokrat di DPAT, lupa tentang seluruh episode ini?
+
+Dengan tekad baru, Pak Bekti membungkus Sabun Anti-Gravitasi itu dengan hati-hati dalam kain beludru tebal (untuk meredam efeknya sementara) dan menyelinap keluar dari bengkelnya menuju pusat kekacauan: gedung DPAT. Dia berhasil menyelinap masuk melalui pintu samping yang dibiarkan terbuka oleh petugas kebersihan yang sedang sibuk membersihkan tumpahan sabun di lobi.
+
+Tujuannya adalah ruang server pusat DPAT, tempat dia berasumsi semua data pajak dan detail Proyek Patung Sabun Raksasa disimpan. Setelah serangkaian manuver menghindari penjaga keamanan yang terpeleset dan melewati lorong-lorong yang licin, dia akhirnya menemukan ruang server.
+
+Di dalam, Inspektur Tandas sedang berdiri di depan konsol utama, tampak putus asa. Dia baru saja mencoba menghapus file PSRN, tetapi sistem keamanannya terlalu kuat.
+
+"Pak Bekti?" tanya Inspektur Tandas, terkejut melihat pembuat sabun eksentrik itu muncul di jantung sistem birokrasi.
+
+"Inspektur," kata Pak Bekti, mengangkat sabun ungu yang terbungkus. "Saya pikir saya punya solusi. Mungkin sedikit… tidak konvensional."
+
+Sebelum Inspektur Tandas bisa bertanya lebih lanjut, Pak Bekti membuka bungkusan kain beludru. Sabun Anti-Gravitasi melayang bebas, memancarkan cahaya ungu lembut dan dengungan energi yang aneh. Ruangan itu dipenuhi dengan sensasi disorientasi ringan, seperti baru saja bangun dari mimpi yang sangat aneh tentang pajak dan busa.
+
+Sabun itu melayang perlahan menuju rak server utama. Saat mendekat, layar monitor mulai berkedip liar. Data tampak rusak dan terfragmentasi. Alarm sistem berbunyi sebentar, lalu hening. Seluruh sistem komputer DPAT, termasuk semua catatan tentang PBM dan PSRN, tampak mengalami… amnesia digital.
+
+Inspektur Tandas menatap kosong ke layar yang sekarang menampilkan logo DPAT standar, seolah tidak terjadi apa-apa. Dia mengerjap. "Maaf, Pak... siapa tadi?" tanyanya, tampak bingung. "Mengapa saya ada di ruang server? Dan mengapa ada sabun ungu melayang di sini?"
+
+Pak Bekti tersenyum tipis. "Hanya melakukan inspeksi rutin kualitas udara, Inspektur. Semuanya tampak normal." Dia dengan cepat mengambil kembali sabunnya dan membungkusnya lagi.
+
+## Resolusi yang Licin dan Sedikit Lupa
+
+Efek Sabun Anti-Gravitasi ternyata lebih luas dari yang diperkirakan Pak Bekti. Tidak hanya sistem komputer DPAT yang terpengaruh, tetapi gelombang energi aneh itu tampaknya menyebar ke seluruh gedung dan bahkan ke alun-alun di luarnya.
+
+Para pengunjuk rasa dan petugas yang tadinya terlibat dalam perang sabun batangan yang kacau, tiba-tiba berhenti. Mereka saling memandang dengan bingung, seolah baru saja terbangun di tengah-tengah pesta kostum yang sangat aneh. Mengapa mereka ada di sini? Mengapa begitu banyak sabun berserakan? Dan mengapa Walikota terlihat mencoba berseluncur di atas genangan busa menggunakan nampan saji?
+
+Dalam beberapa jam, kerumunan bubar dalam kebingungan yang tenang. Esok harinya, berita utama di koran lokal bukanlah tentang protes pajak, melainkan tentang "Fenomena Kelupaan Massal Sementara yang Misterius di Pusat Kota". Tidak ada yang bisa mengingat dengan jelas tentang Pajak Busa Mencekik. Formulir PB-7G menghilang dari kantor pos dan rumah-rumah warga, seolah tidak pernah ada. Inspektur Tandas dipindahkan ke departemen arsip bawah tanah, di mana dia menghabiskan hari-harinya mencoba mengingat mengapa dia memiliki firasat samar setiap kali melihat gelembung sabun.
+
+Proyek Patung Sabun Raksasa Nasional dibatalkan secara diam-diam karena "kurangnya dokumentasi pendukung". Pak Bekti kembali ke bengkelnya, menyimpan Sabun Anti-Gravitasi di tempat yang aman, bertanya-tanya apakah dia baru saja menyelamatkan kota atau hanya menunda masalah yang tak terhindarkan. Ibu Jumiarti kembali menikmati koleksi sabun mawarnya tanpa rasa bersalah pajak, meskipun dia kadang-kadang merasa ada sesuatu yang penting yang dia lupakan.
+
+Kota Kembang Sepatu Berkilau kembali pada obsesi sabunnya, mungkin sedikit lebih tenang, sedikit lebih bingung, tetapi tetap harum dan, tentu saja, cukup bersih. Kehidupan kembali normal, atau setidaknya senormal mungkin di kota yang menganggap perdebatan tentang tingkat pH sabun sebagai topik makan malam yang menarik. Dan tidak ada yang pernah membicarakan Pajak Busa Mencekik lagi, kecuali mungkin dalam bisikan samar sebagai legenda urban tentang "tahun ketika sabun hampir menghancurkan kita semua."
+
+---
+**Illustration:** "An eccentric, slightly frazzled soap maker (Pak Bekti) holding a faintly glowing, levitating purple bar of soap inside a chaotic government server room. Computer screens flicker with corrupted data. A stern-looking tax inspector (Inspektur Tandas) in a neat grey suit stands nearby, looking utterly bewildered and confused, scratching his head amidst the blinking lights and floating soap. Style: Whimsical, detailed cartoon reminiscent of Terry Gilliam's animations, slightly absurd."

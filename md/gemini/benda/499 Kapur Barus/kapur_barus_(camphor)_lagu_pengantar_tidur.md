@@ -1,0 +1,54 @@
+# Balada Tidur Beraroma Kamper
+
+## Bab Satu: Di Mana Insomnia Bertemu Keputusasaan Tingkat Lanjut
+
+Barnaby Finch adalah pria yang memahami keheningan malam dengan keintiman yang biasanya hanya dimiliki oleh penjaga mercusuar yang kesepian atau mungkin kelelawar yang sedang introspeksi. Sayangnya, pemahaman ini bukan datang dari pilihan filosofis, melainkan dari ketidakmampuan kronis otaknya untuk menekan tombol 'mati' saat dunia luar sudah melakukannya. Insomnia Barnaby bukan jenis insomnia biasa yang bisa diobati dengan segelas susu hangat atau menghitung domba. Domba-domba imajiner Barnaby sendiri tampaknya menderita insomnia kolektif; mereka sering terlihat mondar-mandir di padang rumput mentalnya, berdebat tentang kualitas wol atau mengeluhkan kurangnya variasi rumput.
+
+Malam itu, seperti ribuan malam sebelumnya, Barnaby terjaga. Jam digital di samping tempat tidurnya menunjukkan angka 3:17 pagi dengan cahaya merah menyala yang terasa mengejek. Dia sudah mencoba segalanya: aplikasi meditasi yang dipandu suara monoton mirip robot yang mencoba meyakinkannya bahwa dia adalah sehelai daun yang mengambang di sungai (Barnaby hanya merasa seperti sehelai daun yang cemas akan terjatuh ke air terjun); teh herbal yang rasanya seperti air bekas merendam kaos kaki tua; bahkan buku setebal batu bata tentang sejarah pembuatan keramik di Eropa Timur abad ke-17, yang secara teori seharusnya cukup membosankan untuk menidurkan seekor cheetah yang baru minum kopi espresso ganda. Nihil.
+
+Keputusasaan Barnaby mencapai level baru minggu ini. Dia harus mengungsi sementara ke rumah Bibi Mildred karena apartemennya sedang mengalami invasi rayap yang, menurut petugas pembasmi hama, "cukup terorganisir untuk ukuran serangga". Rumah Bibi Mildred adalah sebuah kapsul waktu dari era yang berbeda, di mana setiap permukaan datar dihiasi rajutan dan setiap sudut ruangan memancarkan aroma yang menusuk namun familier: kapur barus. Bibi Mildred adalah penganut fanatik kapur barus. Lemari pakaiannya bukan sekadar tempat penyimpanan baju, melainkan sebuah kuil suci yang didedikasikan untuk bola-bola putih kecil berbau tajam itu, sebuah benteng pertahanan melawan ancaman ngengat yang (menurut Bibi Mildred) selalu mengintai di bayang-bayang, menunggu kesempatan menerkam sweter wol kesayangannya.
+
+## Bab Dua: Sebuah Penemuan Tidak Sengaja yang Melibatkan Nada Fals dan Naftalena
+
+Malam ketiga di rumah Bibi Mildred, terjebak di kamar tamu yang aromanya begitu pekat hingga Barnaby curiga bulu hidungnya mulai mengkristal, dia menyerah pada upaya tidur yang sia-sia. Untuk mengusir kebosanan dan aroma kamper yang mulai terasa seperti teman sekamar yang terlalu banyak bicara, dia mulai menyenandungkan lagu pengantar tidur dari masa kecilnya. Lagu itu berjudul "Bintang Kecil di Langit Kelabu", sebuah melodi sederhana yang biasanya dinyanyikan ibunya. Namun, karena hidungnya sedikit tersumbat oleh udara sarat kapur barus (atau mungkin karena bakat musiknya memang terbatas), nada yang keluar sedikit... fals. Terutama pada bagian lirik "...terbang tinggi ke angkasa". Nada G# minornya meleset sepersekian oktaf.
+
+Dan kemudian, sesuatu yang aneh terjadi. Sesuatu yang belum pernah terjadi selama bertahun-tahun. Di tengah senandung falsnya, dikelilingi aura kapur barus yang menusuk, kelopak mata Barnaby terasa berat. Bukan berat karena lelah biasa, tapi berat seolah-olah ada dua pemberat kertas mungil yang terbuat dari antimateri yang diletakkan di atasnya. Detik berikutnya, dia terlelap. Tidur nyenyak, tanpa mimpi (bahkan domba-domba insomnia pun menghilang), tidur yang begitu dalam hingga suara dengkuran Bibi Mildred dari kamar sebelah (yang biasanya bisa menyaingi suara mesin pemotong rumput) terdengar seperti bisikan angin musim panas.
+
+Paginya, Barnaby terbangun dengan perasaan segar yang membingungkan. Dia mencoba mengingat-ingat apa yang berbeda. Kapur barus? Lagu pengantar tidur fals? Kombinasi keduanya? Ini terdengar gila, bahkan untuk standar otaknya yang kurang tidur.
+
+## Bab Tiga: Eksperimen Dini Hari dan Kehadiran Profesor Nyentrik
+
+Kembali ke apartemennya yang (semoga) bebas rayap, Barnaby memutuskan untuk melakukan eksperimen. Dia membeli sekotak kapur barus termurah yang bisa ditemukannya ("Aroma Klasik Abadi," klaim kotaknya) dan meletakkannya di meja samping tempat tidur. Malamnya, dia mencoba menyenandungkan "Bintang Kecil di Langit Kelabu" dengan nada sesempurna mungkin. Hasilnya? Dia tetap terjaga, ditemani aroma kapur barus yang kini terasa kurang magis dan lebih seperti kamper toilet umum.
+
+Dia teringat: nada fals! Dengan susah payah, dia mencoba meniru kondisi hidung tersumbatnya, menyanyikan nada G# minor itu dengan sengaja sedikit meleset. Dia mendekatkan wajahnya ke kotak kapur barus, menghirup aromanya dalam-dalam sambil bersenandung sumbang. Dan *boom!* Kegelapan menyelimuti. Dia baru bangun delapan jam kemudian, dengan bekas air liur di bantal dan perasaan bingung yang menyenangkan.
+
+Penasaran setengah mati, Barnaby menjelajahi sudut-sudut tergelap internet mencari penjelasan. Dia mengabaikan forum konspirasi tentang ngengat pengendali pikiran dan akhirnya menemukan sebuah situs usang bernama "Harmoni Aromatik: Jurnal Spekulasi Sonokimia". Di sanalah dia menemukan satu-satunya orang di planet ini yang mungkin bisa memahami (atau setidaknya berpura-pura memahami) penemuannya: Profesor Alistair Bumble.
+
+Profesor Bumble, yang fotonya di situs menunjukkan seorang pria dengan rambut acak-acakan dan kacamata tebal yang sepertinya lebih sering digunakan untuk mengganjal pintu, adalah penganut teori "resonansi molekuler harmonik". Menurutnya, molekul tertentu, seperti naftalena dalam kapur barus, dapat beresonansi pada frekuensi spesifik jika dirangsang oleh gelombang suara yang tepat (dalam hal ini, G# minor yang dinyanyikan agak fals). Resonansi ini, klaimnya, menciptakan "getaran sub-sonik penenang" yang secara langsung memanipulasi gelombang alfa di otak, memaksanya masuk ke mode tidur REM tingkat-lanjut. "Ini fisika kuantum dasar, anak muda," jelas Profesor Bumble melalui panggilan video yang gambarnya terus-menerus membeku, "dicampur dengan sedikit alkimia akustik dan keberuntungan murni."
+
+## Bab Empat: Penyalahgunaan Tidur Instan dan Munculnya Birokrasi Aroma
+
+Berbekal pengetahuan (pseudo)ilmiah ini, Barnaby mulai melihat penemuannya sebagai solusi akhir untuk masalahnya. Masalahnya, dia mulai sedikit berlebihan. Dia membawa beberapa butir kapur barus dalam kantong plastik kecil ke mana-mana. Merasa mengantuk di bus sepulang kerja? Sedikit senandung G# minor fals sambil mengendus kantongnya, dan dia pun tertidur pulas, kepalanya terkulai di bahu penumpang sebelah yang tampak ngeri. Rapat pagi yang membosankan? Senandung pelan di bawah meja, dan segera seluruh ruangan (termasuk bosnya) tertidur lelap di kursi mereka. Kencan pertama yang canggung? Mungkin bukan ide terbaik untuk tertidur saat pasangan kencan sedang menceritakan tentang koleksi perangko masa kecilnya.
+
+Efeknya tidak terbatas pada Barnaby. Orang-orang di sekitarnya mulai melaporkan serangan kantuk mendadak yang tidak dapat dijelaskan. Seorang kondektur bus tertidur saat sedang memberikan kembalian. Satu bagian penonton di bioskop tertidur serempak saat adegan kejar-kejaran mobil yang paling seru. Laporan-laporan aneh ini akhirnya sampai ke meja Agen Mortimer Grumbles dari Departemen Regulasi Aroma dan Nada Minor (DRANM).
+
+DRANM adalah salah satu lembaga birokrasi paling tidak jelas dan mungkin paling tidak perlu di negara ini, didirikan pada tahun 1978 setelah insiden "Parfum Mawar Pembawa Cegukan Massal". Agen Grumbles, seorang pria dengan wajah permanen seperti baru saja mencium bau telur busuk, ditugaskan untuk menyelidiki "Anomali Narkolepsi Lokal". Dengan alat pengukur kelembaban udara di satu tangan dan formulir laporan rangkap lima di tangan lain, Grumbles mengikuti jejak kantuk, yang secara mencurigakan selalu mengarah pada seorang pria bernama Barnaby Finch dan seorang profesor eksentrik yang terus mengoceh tentang "simfoni naftalena".
+
+## Bab Lima: Konfrontasi, Regulasi, dan Mimpi Ngengat Raksasa
+
+Konfrontasi antara Grumbles, Barnaby, dan Profesor Bumble terjadi di sebuah kafe kecil yang untungnya cukup berventilasi baik. Dialog yang terjadi adalah mahakarya kesalahpahaman. Grumbles menuntut penjelasan logis, Bumble memberikan kuliah dadakan tentang interaksi partikel subatomik yang mengantuk, dan Barnaby hanya ingin menjelaskan bahwa dia hanya ingin tidur.
+
+"Jadi," kata Grumbles, memijat pelipisnya, "Anda ingin saya percaya bahwa kombinasi kapur barus... *kapur barus*... dan lagu pengantar tidur yang dinyanyikan fals menyebabkan separuh kota ini tertidur?"
+
+"Tepat sekali!" seru Profesor Bumble dengan antusias. "Ini adalah terobosan dalam neuro-akustik aromatik! Bayangkan potensinya! Tidur instan sesuai permintaan!"
+
+"Saya membayangkan kekacauan massal," gerutu Grumbles. "Bagaimana jika seorang ahli bedah menyenandungkan nada ini sambil memegang kapur barus di sakunya? Bagaimana jika pilot pesawat melakukannya?"
+
+Akhirnya, setelah perdebatan panjang yang melibatkan diagram serbet yang tidak dapat dipahami dan referensi ke makalah ilmiah yang mungkin tidak pernah ada, solusi birokratis pun tercapai. DRANM mengeluarkan Peraturan Baru 743-B Ayat 4.2a: "Dilarang keras menghasilkan emisi sonik dalam rentang G# minor dengan deviasi frekuensi lebih dari 0.5 Hertz dalam radius lima meter dari produk berbasis naftalena (termasuk, namun tidak terbatas pada, kamper, kapur barus, dan penyegar lemari aroma lavender-kamper) di area publik antara pukul 06:00 dan 22:00."
+
+Barnaby harus belajar mengendalikan senandungnya dan membatasi penggunaan kapur barusnya hanya di kamar tidurnya sendiri. Profesor Bumble, sedikit kecewa karena penemuannya diregulasi, mulai meneliti potensi sonik dari kombinasi deodoran roll-on dan riff gitar death metal. Agen Grumbles, secara ironis, mendapat penghargaan internal karena berhasil "menetralisir ancaman tidur tak terjadwal" dan menciptakan peraturan paling spesifik dan sulit diterapkan dalam sejarah DRANM.
+
+Barnaby Finch akhirnya bisa tidur nyenyak hampir setiap malam. Satu-satunya efek samping adalah mimpinya sekarang sering kali menampilkan ngengat seukuran burung unta yang menyanyikan "Bintang Kecil di Langit Kelabu" dengan nada G# minor yang sempurna, yang entah kenapa, terasa jauh lebih meresahkan daripada insomnia.
+
+---
+**Illustration:** "A man (Barnaby) slumped asleep on a public bus seat, head lolling onto the shoulder of a horrified old lady. He's clutching a small plastic bag emitting a faint 'stink-line' glow towards his nose. Several other passengers around him are also inexplicably asleep in awkward positions, one man face-down in his newspaper, a woman with her head in her shopping bag. The bus interior looks mundane except for the sleeping chaos. The overall mood is absurdly calm despite the situation."

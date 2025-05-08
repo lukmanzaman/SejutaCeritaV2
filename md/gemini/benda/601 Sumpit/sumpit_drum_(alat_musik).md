@@ -1,0 +1,60 @@
+# Harmoni Pedas di Persimpangan Bambu
+
+## Sebuah Pengantar yang Mungkin Tidak Perlu Tapi Tetap Ditulis
+
+Barnabas Blencong adalah pria yang hidupnya diatur oleh irama yang monoton. Bukan irama musik yang menggugah jiwa, melainkan irama ketukan keyboard saat dia menghitung pajak penghasilan orang lain, diselingi desahan panjang setiap pukul 16:59, tepat satu menit sebelum jam pulang kantor. Satu-satunya variasi dalam rutinitasnya adalah pilihan rasa mi instan untuk makan malam. Itu pun biasanya berkisar antara kari ayam dan ayam bawang, sebuah petualangan kuliner yang setara dengan memilih antara dua jenis beige yang berbeda untuk mengecat dinding kamar mandi.
+
+Semua berubah pada suatu Selasa sore yang lembap dan tidak signifikan, ketika Barnabas, dalam upaya mencari distraksi dari formulir pajak nomor 1770-SS yang membingungkan, secara tidak sengaja mengeklik tautan iklan daring yang berkedip-kedip dengan janji kemuliaan yang samar. Tautan itu membawanya ke laman pendaftaran "Kejuaraan Dunia Tahunan ke-37 Seni Makan Mi Berirama Menggunakan Sumpit Kategori Bebas Gaya (Divisi Amatir Perkotaan)". Entah karena kelelahan mental atau efek MSG dari makan siangnya, Barnabas mengisi formulir itu dengan data dirinya, menganggapnya semacam survei kepuasan pelanggan yang aneh. Dia baru menyadarinya seminggu kemudian ketika sebuah paket tiba berisi sepasang sumpit bambu akustik berukir rumit dan buku panduan setebal kamus saku berjudul "Dasar-Dasar Sonoritas Sumpit Sinergis: Dari Allegro Ayam Bawang Hingga Presto Pedas".
+
+Narator cerita ini (yaitu saya, yang kredibilitasnya sama meragukannya dengan politisi yang berjanji memberantas macet) merasa perlu menambahkan bahwa Barnabas sebenarnya tidak sekonyol itu. Mungkin saja ada faktor kosmik yang bermain, semacam gangguan kecil pada matriks realitas yang menyebabkan jari telunjuknya menari di atas tombol 'kirim'. Atau mungkin dia hanya sangat, sangat bosan. Kita takkan pernah tahu pasti, bukan? Yang jelas, Barnabas kini terdaftar.
+
+## Latihan, Peraturan, dan Profesor yang Terlalu Antusias
+
+Awalnya, Barnabas berniat mengabaikan paket itu dan kembali ke zona nyamannya yang beraroma pajak dan mi instan standar. Namun, rasa penasaran, ditambah fakta bahwa dia sudah membayar biaya pendaftaran (yang secara otomatis terdebet dari rekeningnya berkat syarat dan ketentuan sepanjang novel yang tidak dibacanya), mendorongnya untuk mencoba.
+
+Malam itu, dia merebus sebungkus mi goreng favoritnya, lengkap dengan telur mata sapi setengah matang – sebuah kemewahan yang biasanya dia simpan untuk akhir pekan. Dengan buku panduan terbuka di halaman pertama ("Bab 1: Memegang Sumpit Anda Seperti Memegang Takdir Alam Semesta, Tapi Lebih Ringan"), dia mulai makan. Awalnya canggung. Ketukan sumpitnya pada mangkuk porselen terdengar seperti hujan gerimis yang mencoba memainkan solo drum tanpa izin.
+
+Tapi kemudian, sesuatu terjadi. Saat dia mulai menikmati mi-nya, jemarinya bergerak lebih luwes. Sumpit bambu akustik itu – yang konon dibuat dari pohon bambu langka yang hanya tumbuh di lereng gunung berapi aktif saat bulan purnama keempat setelah titik balik musim semi – mulai menghasilkan ritme yang aneh tapi menarik. Ketukan *tuk-tik-tuk* saat mengambil mi, *tak-tak* saat mengaduk bumbu, *klang* lembut saat sumpit menyentuh tepi mangkuk. Tanpa sadar, Barnabas mulai memainkan pola ritmis yang kompleks, sebuah simfoni dadakan yang terinspirasi oleh tekstur mi, kekenyalan telur, dan kepedasan saus sambal merek "Cabe Terbang Meroket" yang selalu dibawanya ke mana-mana dalam botol kecil di saku kemejanya. Dia bahkan tidak sadar telah menghabiskan mi-nya sampai ketukan terakhir bergema di mangkuk kosong.
+
+Latihan berlanjut. Tetangganya mulai mengeluh tentang suara "tukang ketok magic tengah malam", tapi Barnabas, yang kini terobsesi, hanya memasang peredam suara darurat dari karton telur bekas di dinding dapurnya. Dia menemukan bahwa mi kuah menghasilkan resonansi yang berbeda dari mi goreng, dan tingkat kepedasan saus sambal secara signifikan mempengaruhi tempo *allegro*-nya.
+
+Hari kompetisi tiba. Bertempat di sebuah aula serbaguna yang biasanya digunakan untuk resepsi pernikahan atau rapat RT, suasana dipenuhi aroma berbagai macam mi instan dan antisipasi yang hampir sama kentalnya dengan kuah kari kental. Juri utama adalah sosok legendaris (setidaknya di lingkaran sempit penggemar seni makan mi berirama), Profesor Emeritus Dr. Agrapinus Gendangputra. Beliau adalah pria berperawakan kurus dengan kacamata setebal dasar botol soda dan rambut putih yang berdiri seolah-olah terus-menerus terkejut oleh penemuannya sendiri.
+
+"Selamat datang, para maestro mangkuk, para virtuoso sumpit!" sambut Profesor Gendangputra dengan suara melengking yang anehnya cocok dengan suasana. "Ingat peraturan fundamental kita! Peraturan 17b: Dilarang keras menghasilkan ritme Waltz saat menyantap mi varian soto, itu tidak otentik secara sonik! Peraturan 34c: Setiap seruputan yang tidak sinkron dengan ketukan *downbeat* pada birama keempat akan dikenai penalti 0,25 poin! Dan yang paling penting, Peraturan 1a: Nikmatilah mi Anda, tapi jangan terlalu menikmati sampai lupa tempo!"
+
+Barnabas menelan ludah. Ini lebih rumit dari formulir 1770-SS.
+
+## Rivalitas Pedas dan Insiden Sumpit Sumbang
+
+Di antara para peserta, satu sosok menonjol: Brenda Bebek. Dengan rambut dicat ungu terang dan tatapan mata setajam sumpitnya, Brenda adalah mantan pemain perkusi profesional yang, menurut gosip yang beredar (dan mungkin sedikit dibumbui oleh narator ini), banting setir ke dunia makan mi berirama setelah sebuah insiden traumatis melibatkan satu set simbal, puding tapioka, dan kesalahpahaman fatal mengenai konsep *staccato*. Gayanya agresif, ritmenya presisi secara matematis, dan dia memandang Barnabas dengan tatapan yang biasanya diperuntukkan bagi kecoa di dapur restoran bintang lima.
+
+Babak penyisihan dimulai. Para peserta maju satu per satu, memilih mi instan dari sponsor acara (merek "Gema Rasa 3000"), dan mulai beraksi di depan meja juri yang dilengkapi mikrofon sensitif dan alat pengukur desibel. Beberapa peserta gugur karena tempo yang goyah, yang lain karena secara tidak sengaja menumpahkan kuah ke formulir penilaian juri (pelanggaran Peraturan 58f: Menjaga Kebersihan Area Penilaian Adalah Tanggung Jawab Peserta).
+
+Barnabas tampil gugup. Dia memilih mi goreng pedas favoritnya. Saat mulai makan, tangannya gemetar. Ritmenya kacau di awal. Profesor Gendangputra mengerutkan kening. Tapi kemudian, Barnabas mengeluarkan botol kecil saus sambal "Cabe Terbang Meroket" andalannya. Dia menambahkan beberapa tetes ke mi-nya. Kepedasan yang familiar itu seolah menyetrum sistem sarafnya. Jemarinya mulai bergerak dengan percaya diri. Ketukan sumpitnya menjadi tegas, kompleks, membentuk pola poliritmis yang membuat beberapa penonton (terdiri dari keluarga peserta dan beberapa orang yang salah masuk gedung) mengangguk-angguk kagum. Dia lolos ke babak berikutnya.
+
+Brenda Bebek tampil memukau. Ritmenya tanpa cela, setiap ketukan presisi hingga milidetik. Dia menggunakan teknik "Ketukan Silang Ganda dengan Puntiran Pergelangan Internal" yang legendaris. Penonton bertepuk tangan meriah. Dia jelas favorit juara.
+
+Namun, di babak semifinal, sesuatu yang aneh terjadi. Saat Brenda sedang dalam puncak penampilannya, memainkan komposisi kompleks yang dia sebut "Fugue dalam C Mayor untuk Mi Rebus dan Dua Sumpit", tiba-tiba salah satu sumpitnya mengeluarkan suara sumbang yang mengerikan, seperti suara kapur digoreskan di papan tulis oleh kucing yang sedang kesal. Ritmenya buyar. Dia mencoba memperbaiki, tapi suara sumbang itu terus muncul. Wajah Brenda memerah karena marah dan malu. Dia membanting sumpitnya ke meja (pelanggaran Peraturan 22a: Dilarang Menunjukkan Emosi Berlebihan Terhadap Alat Makan) dan didiskualifikasi.
+
+Brenda menatap tajam ke arah Barnabas, yang baru saja selesai tampil sebelum dia. Ada tuduhan tak terucap di matanya. Barnabas, yang terlalu sibuk menyeka keringat pedas di dahinya, hanya mengangkat bahu bingung. Narator ini, tentu saja, tidak melihat apa-apa. Mungkin sumpit Brenda memang sudah cacat produksi. Siapa yang tahu? Bambu akustik memang terkenal temperamental.
+
+## Klimaks Poliritmis dan Wahyu Saus Sambal
+
+Babak final kini hanya menyisakan Barnabas dan seorang peserta lain yang pendiam bernama Koko Klontong, yang gayanya sangat minimalis hingga nyaris tak terdengar. Tekanan ada pada Barnabas. Profesor Gendangputra tampak bersemangat, mungkin karena prospek menemukan bakat baru yang tidak terduga.
+
+Barnabas memilih mi goreng super pedas "Gema Rasa 3000 Edisi Naga Mengamuk". Dia tahu ini berisiko, tapi dia butuh inspirasi tingkat tinggi. Dia mulai makan. Awalnya lambat, tempo *andante*, membangun ketegangan. Lalu, dia mengeluarkan botol "Cabe Terbang Meroket"-nya. Kali ini, dia tidak hanya menambahkan beberapa tetes. Dia menuangkan hampir seperempat botol.
+
+Apa yang terjadi selanjutnya sulit digambarkan dengan kata-kata biasa. Kepedasan ekstrem itu memicu reaksi berantai dalam sistem saraf Barnabas. Matanya sedikit berair, tapi jemarinya bergerak dengan kecepatan dan presisi yang mustahil. Sumpitnya menari di atas mangkuk, menghasilkan rentetan ketukan *prestissimo* yang memukau. Ada *staccato*, *legato*, *crescendo* yang membangun, lalu tiba-tiba jeda dramatis sebelum masuk ke bagian *solo* sumpit yang cepat dan rumit. Dia menggunakan mangkuk, mi, bahkan sesekali mengetuk giginya sendiri (yang secara teknis tidak melanggar peraturan mana pun) untuk menciptakan tekstur suara yang kaya. Aula menjadi hening, terpesona oleh Konkerto Mi Goreng yang dimainkan oleh seorang akuntan pajak yang berkeringat deras.
+
+Saat ketukan terakhir bergema, Barnabas terengah-engah, wajahnya merah padam, tapi matanya berbinar. Profesor Gendangputra berdiri, air mata mengalir di pipinya. "Luar biasa! Fenomenal! Sebuah demonstrasi sempurna dari Ketukan Poliritmis Mioglobinik!" serunya. "Barnabas Blencong, Anda adalah Juara Dunia!"
+
+Hadiahnya? Pasokan mi instan "Gema Rasa 3000" selama setahun (ternyata bukan seumur hidup) dan sepasang sumpit emas yang saat Barnabas pegang terasa sangat ringan dan sedikit berbau seperti kuningan murahan.
+
+Saat Barnabas menerima hadiahnya, dia melihat Brenda Bebek di sudut ruangan, sedang diperiksa oleh petugas keamanan. Di dekat kakinya, tergeletak sumpitnya yang patah. Dan di ujung patahannya, samar-samar terlihat residu kemerahan yang mencurigakan. Sangat mirip dengan warna saus sambal "Cabe Terbang Meroket".
+
+Barnabas mengerutkan kening. Dia menatap botol saus sambalnya. Apakah mungkin? Apakah saus sambalnya, senjata rahasianya, secara tidak sengaja (atau mungkin tidak sengaja?) mengenai sumpit Brenda saat dia meletakkannya di meja sebelum gilirannya? Narator ini tidak bisa memastikannya, tentu saja. Ingatan kadang bisa menipu, terutama setelah menyaksikan pertunjukan kuliner-akustik yang begitu intens. Mungkin saja Brenda alergi terhadap salah satu bahan rahasia dalam saus itu yang menyebabkan resonansi bambu sumpitnya menjadi kacau. Logis, bukan? Dalam konteks ini, setidaknya.
+
+Barnabas mengangkat bahu. Dia lapar lagi. Dia membuka salah satu bungkus mi hadiahnya, siap untuk merayakan kemenangannya dengan cara terbaik yang dia tahu: makan mi lagi. Kali ini, mungkin tanpa irama. Atau mungkin tidak. Siapa tahu? Dunia memang tempat yang aneh dan penuh ritme tak terduga.
+
+---
+**Illustration:** "A slightly sweaty, bewildered-looking office worker (Barnabas Blencong) in a slightly-too-tight shirt intensely playing a complex drum rhythm on a bowl of instant noodles using oversized, intricately carved bamboo chopsticks. Droplets of sweat and maybe spicy sauce fly off him. In the background, three eccentric judges, one wearing thick glasses (Professor Gendangputra), watch with a mixture of awe and clinical focus, holding scorecards. The setting is a mundane multipurpose hall decorated with cheap banners reading 'World Rhythmic Noodle Eating Championship'. The style should be humorous, slightly absurd, and detailed, reminiscent of cartoons in MAD magazine or quirky British comedies."

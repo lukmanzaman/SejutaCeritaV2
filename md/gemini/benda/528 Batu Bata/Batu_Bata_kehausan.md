@@ -1,0 +1,70 @@
+# Elegi Keramik Kering Kerontang
+
+Gamping Prahara adalah pria yang dibangun dari prinsip-prinsip solid, sama seperti benda-benda yang paling ia kagumi di alam semesta: batu bata. Bukan sembarang batu bata, tentu saja. Gamping adalah seorang *connoisseur*, seorang aficionado terakota, seorang peziarah tanah liat bakar. Pensiunan auditor pajak ini telah menukar kolom angka dan kuitansi mencurigakan dengan katalog tekstur, warna, dan komposisi mineral dari batu bata lintas zaman dan geografi. Apartemennya di lantai tujuh sebuah bangunan yang secara ironis lebih banyak menggunakan beton pracetak daripada bata ekspos, adalah kuil pribadinya. Rak-rak logam industri berjejer, masing-masing menampung spesimen bata yang diberi label rapi: "Bata Merah Plered, Cirebon, ca. 1920 (retak sudut kanan atas, kemungkinan akibat benturan dengan gerobak sapi)", "Bata Lumpur Sungai Eufrat, replika era Uruk (dibeli diskon, keaslian diragukan tapi teksturnya menarik)", "Bata Klinker Biru Belanda, sisa pembongkaran Stasiun Kota (bau samar-samar solar)".
+
+Namun, beberapa minggu terakhir, sebuah anomali mulai mengganggu harmoni higroskopis di kediaman Gamping. Dimulai dengan rasa haus. Bukan sekadar haus biasa yang bisa diatasi dengan segelas dua gelas air. Ini adalah kehausan sahara level ekspedisi unta yang tersesat. Kerongkongannya terasa seperti dilapisi amplas grit 80. Bibirnya pecah-pecah menyerupai peta sungai kering di musim kemarau ekstrem. Gamping mencoba segalanya: air mineral dari mata air pegunungan Alpen (terasa hambar), air demineralisasi ultra-murni (terasa seperti kehampaan cair), jus buah tropis (terlalu manis, meninggalkan lapisan lengket yang aneh), bahkan air rebusan kacang hijau (atas saran Bu Semenita Tetangga Sebelah, yang lebih percaya pengobatan herbal daripada data empiris). Hasilnya nihil. Kehausan itu menetap, konstan, sebuah simfoni parau di tenggorokannya.
+
+Pada saat yang sama, Gamping mulai memperhatikan sesuatu yang jauh lebih meresahkan daripada dehidrasi pribadinya. Koleksi batu batanya tampak... berbeda. Mereka terlihat lebih kering. Lebih kusam. Warna merah bata Plered kesayangannya yang biasanya memancarkan kehangatan lembayung senja, kini tampak pucat pasi seperti pasien anemia. Bata klinker birunya kehilangan kilau glasirnya. Bahkan replika bata lumpur Eufrat yang memang seharusnya tampak kering, kini terlihat begitu rapuh seolah bisa hancur menjadi debu hanya dengan tatapan tajam.
+
+"Ini tidak masuk akal," gumam Gamping pada suatu pagi, sambil menatap seonggok bata Romawi kuno (kemungkinan besar palsu, tapi cap Legio IX Hispana-nya cukup meyakinkan). "Kelembapan udara relatif stabil di 65%, sesuai higrometer digital presisi Jermanku. Tidak ada kebocoran pipa. AC bekerja normal." Dia menyentuh permukaan bata itu. Dingin dan kering, seperti tulang belulang yang diputihkan matahari gurun. Ada sensasi aneh, seolah bata itu secara aktif *menarik* kelembapan dari ujung jarinya.
+
+## Diagnosis Dehidrasi Arsitektural
+
+Gamping, dengan otaknya yang terlatih untuk mencari pola dalam kekacauan angka pajak, mulai merumuskan sebuah hipotesis yang semakin hari semakin terdengar masuk akal di telinganya yang berdengung karena kurang cairan: batu bata di sekitarnya, entah bagaimana, telah mengembangkan kemampuan untuk menyerap kelembapan dari lingkungan mereka pada tingkat yang belum pernah terjadi sebelumnya. Dan lingkungan terdekat yang paling kaya akan H2O? Dirinya sendiri.
+
+"Mereka minum," bisiknya pada suatu malam yang gerah, matanya membelalak menatap dinding bata ekspos palsu di ruang tamunya. "Batu bata ini haus. Dan mereka minum... aku."
+
+Tentu saja, hipotesis ini tidak diterima dengan baik oleh dunia luar. Kunjungan ke Dokter Tirta Amerta, seorang pria paruh baya dengan kumis melintang yang tampak lebih tertarik pada koleksi perangko daripada keluhan pasien, berakhir dengan resep standar: "Minum delapan gelas sehari, Pak Gamping. Hindari kafein dan alkohol. Mungkin sedikit stres?" Gamping mencoba menjelaskan teorinya tentang hidrasi keramik yang terganggu, namun Dokter Tirta hanya mengangguk sopan sambil melirik jam dinding berbentuk stetoskop.
+
+Bu Semenita Tetangga Sebelah, seorang janda enerjik yang memimpin komite penghijauan apartemen dan mencurigai setiap suara di atas 40 desibel setelah pukul sembilan malam, lebih blak-blakan. "Gamping, sampeyan itu kurang piknik!" serunya suatu sore ketika Gamping kepergok sedang mencoba menyiram koleksi batanya dengan air embun yang susah payah ia kumpulkan dari daun tanaman lidah mertua di balkon. "Debu bata itu sudah masuk ke otak sampeyan. Minum air kelapa muda sana, biar adem!"
+
+Gamping mengabaikan mereka. Para skeptis tidak akan mengerti penderitaan gabungan antara dehidrasi personal dan kekeringan kolektif artefak kesayangannya. Dia harus bertindak. Dia memulai serangkaian eksperimen yang hanya bisa digambarkan sebagai 'dedikasi ilmiah yang disalahpahami'.
+
+Dia mencoba membungkus beberapa bata dengan plastik kedap udara, berharap mengisolasi mereka dari pengaruh jahat penyerap kelembapan. Hasilnya? Plastik itu tampak mengkerut ke dalam, seolah ditarik oleh kekuatan vakum miniatur. Dia mencoba menyemprot bata dengan berbagai cairan: teh hijau (meninggalkan noda kecoklatan), minuman energi (membuat bata tampak berkilauan aneh selama beberapa jam sebelum kembali kering), bahkan kaldu ayam (menarik perhatian semut dan kecoa, sebuah variabel yang tidak dia perhitungkan).
+
+Di antara koleksinya, ada satu spesimen yang selalu menarik perhatian Gamping, meskipun dia membelinya dengan harga murah di pasar loak barang antik (yang lebih banyak menjual barang 'antik' buatan kemarin sore). Sebuah Batu Bata Merah Delima, konon berasal dari reruntuhan candi era Majapahit, meskipun warnanya terlalu cerah dan ukurannya sedikit tidak standar. Yang membuatnya unik adalah guratan-guratan halus di permukaannya, membentuk pola abstrak yang samar-samar mengingatkannya pada peta jaringan irigasi yang rumit namun mengering. Dia tidak terlalu memikirkannya, menganggapnya cacat produksi atau hasil iseng pengrajin bata zaman dahulu yang bosan. Bata ini diletakkan di sudut rak, agak terlupakan. Sebuah detail minor dalam simfoni terakotanya.
+
+## Konspirasi Aqua Falsa dan Legenda Lokal
+
+Kehausan Gamping semakin parah. Dia mulai mengalami halusinasi ringan: bayangan di sudut matanya tampak seperti siluet tukang bangunan kuno, suara tetesan air dari keran yang sebenarnya tidak bocor, dan terkadang, dia bersumpah mendengar suara kertak samar dari tumpukan batanya, seolah mereka sedang berbisik dalam bahasa tanah liat yang kering.
+
+Pikirannya yang dehidrasi mulai mencari kambing hitam yang lebih konkret daripada sekadar fisika aneh. Perhatiannya tertuju pada iklan-iklan masif yang baru-baru ini memenuhi kota untuk merek air mineral baru: "Aqua Falsa – Kemurnian yang Bisa Anda Rasakan, Sampai ke Tulang!" Tagline itu terasa mengerikan baginya. Iklan mereka menampilkan visualisasi molekul air yang 'digemburkan' oleh teknologi "Hidro-Harmonisasi Resonansi Sub-Molekuler™". Gamping, yang pernah mengaudit perusahaan teknologi abal-abal, mencium bau amis birokrasi pemasaran yang berlebihan.
+
+"Resonansi sub-molekuler," gumamnya sambil menatap layar televisi yang menampilkan air jernih berputar dalam pusaran digital. "Apa efek sampingnya pada material pori? Seperti... batu bata?"
+
+Dia mulai melakukan riset online, menyelami forum-forum konspirasi obskur dan jurnal-jurnal ilmiah pinggiran. Dia menemukan beberapa diskusi aneh tentang 'efek pengeringan medan frekuensi rendah' pada bahan bangunan, namun sebagian besar ditertawakan sebagai pseudosains. Dia juga menemukan legenda urban lokal tentang "Si Bata Ngelak", entitas cerita rakyat yang konon menghuni bangunan-bangunan tua dan menyerap 'saripati' kelembapan dari penghuninya, menyebabkan kelesuan dan nasib buruk. Tentu saja, legenda itu dianggap takhayul, tapi di tengah kabut dehidrasinya, batas antara takhayul dan hipotesis ilmiah yang belum terbukti mulai kabur.
+
+Dia mencoba menghubungi Aqua Falsa, berpura-pura menjadi jurnalis investigasi dari majalah "Arsitektur & Hidrasi Mingguan" (majalah yang tidak ada). Panggilan teleponnya dialihkan melalui labirin sistem suara otomatis yang membingungkan sebelum akhirnya terputus. Upayanya untuk mengunjungi pabrik mereka di pinggiran kota dihadang oleh satpam berwajah datar yang tampaknya dilatih untuk mengusir orang-orang yang bertanya terlalu banyak tentang resonansi sub-molekuler.
+
+Kecurigaan Gamping terhadap Aqua Falsa menguat, meskipun dia tidak punya bukti. Perusahaan itu terasa seperti antagonis yang sempurna: korporasi tak berwajah dengan teknologi misterius dan iklan yang mengganggu. Ini memberinya fokus, musuh yang bisa dilawan, mengalihkan perhatiannya – dan mungkin perhatian pembaca – dari kemungkinan bahwa masalahnya mungkin jauh lebih aneh dan personal.
+
+## Simfoni Sarsaparilla di Sudut Rak
+
+Suatu malam, didorong oleh kombinasi keputusasaan dan rasa ingin tahu yang dipicu dehidrasi, Gamping memutuskan untuk melakukan sesuatu yang benar-benar di luar nalar. Dia mengambil sebotol sarsaparilla dingin dari kulkas – minuman yang jarang disentuhnya, sisa dari kunjungan keponakannya minggu lalu. Dia membawanya ke rak koleksi batanya.
+
+"Baiklah, kalian makhluk keramik kering," katanya pada barisan bata yang diam membisu. "Jika air biasa tidak cukup, bagaimana dengan ini?"
+
+Dia membuka botol itu. Suara desis soda terdengar nyaring di keheningan apartemen. Aroma manis akar-akaran memenuhi udara. Dengan tangan gemetar, dia menuangkan sedikit sarsaparilla ke atas Batu Bata Merah Delima palsu yang teronggok di sudut.
+
+Cairan gelap berbuih itu mengenai permukaan bata. Anehnya, alih-alih langsung meresap seperti cairan lain yang pernah ia coba, sarsaparilla itu tampak membentuk lapisan tipis mengkilap di permukaan bata. Buihnya perlahan mereda, meninggalkan jejak basah yang berkilauan di sepanjang guratan-guratan aneh yang menyerupai peta sungai kering itu.
+
+Dan kemudian, sesuatu yang luar biasa terjadi. Atau mungkin tidak terjadi sama sekali, mungkin hanya imajinasi Gamping yang terlalu aktif. Tapi dia bersumpah, dia merasakan perubahan halus di udara. Sensasi 'tarikan' kelembapan yang konstan itu tampak sedikit mereda. Kerongkongannya, yang biasanya terasa seperti gurun Gobi, tiba-tiba terasa... sedikit kurang kering. Hanya sedikit, tapi perubahan itu nyata baginya.
+
+Dia menatap Batu Bata Merah Delima itu dengan takjub. Guratan-guratan di permukaannya, yang kini basah oleh sarsaparilla, tampak hampir bersinar redup dalam cahaya lampu meja. Apakah ini artefak Majapahit asli yang memiliki sifat aneh? Atau hanya bata biasa yang kebetulan bereaksi aneh terhadap minuman bersoda rasa akar?
+
+Selama beberapa hari berikutnya, Gamping dengan hati-hati 'menyiram' Batu Bata Merah Delima itu dengan sarsaparilla setiap pagi. Dia tidak berani menggunakan terlalu banyak, hanya cukup untuk menjaga permukaannya tetap sedikit lembap. Secara bertahap, kehausannya yang menyiksa mulai surut. Bukan hilang sama sekali, tapi kembali ke tingkat normal yang bisa diatasi dengan beberapa gelas air biasa. Koleksi batu batanya yang lain, meskipun tidak se'segar' dulu, tidak lagi tampak mengering secara aktif.
+
+## Keseimbangan Higroskopis yang Rapuh
+
+Gamping tidak pernah benar-benar mengerti apa yang terjadi. Apakah Aqua Falsa memang penyebabnya, dan sarsaparilla entah bagaimana menetralisir efek teknologi mereka pada bata spesifik itu? Apakah Batu Bata Merah Delima itu semacam 'penangkal' alami atau artefak mistis? Atau apakah semuanya hanya kebetulan psikologis yang rumit, plasebo cair rasa akar untuk pikiran yang terlalu terobsesi dan tubuh yang dehidrasi?
+
+Dokter Tirta Amerta, dalam kunjungan tindak lanjut, menyatakan Gamping sembuh dari "kasus dehidrasi akut yang tidak biasa" dan menasihatinya untuk tetap terhidrasi, mungkin mencoba yoga. Bu Semenita masih yakin Gamping perlu lebih banyak piknik, meskipun dia mengakui Gamping tampak "sedikit lebih waras" akhir-akhir ini.
+
+Cerita tentang Aqua Falsa dan teknologi resonansinya perlahan menghilang dari berita, digantikan oleh skandal selebriti terbaru atau kenaikan harga bawang merah. Tidak ada bukti konklusif yang pernah muncul.
+
+Gamping Prahara kini menjalani hidupnya dengan rutinitas baru. Setiap pagi, setelah menyikat gigi dan sebelum menyeduh kopi paginya, dia dengan khidmat menuangkan sedikit sarsaparilla ke atas Batu Bata Merah Delima di sudut raknya. Dia duduk di kursi favoritnya, dikelilingi oleh koleksi batu batanya yang kini tampak stabil, jika tidak bisa dibilang 'bahagia'. Dia menyeruput air mineral biasa, yang kini terasa cukup memuaskan dahaganya.
+
+Kadang-kadang, ketika dia menatap Batu Bata Merah Delima yang permukaannya sedikit lengket oleh sisa sarsaparilla kering, dia bertanya-tanya apakah guratan-guratan itu benar-benar hanya pola acak. Atau apakah itu semacam diagram sirkuit higroskopis kuno yang hanya bisa ditenangkan oleh minuman soda rasa aneh? Dia tidak tahu pasti. Dan mungkin, pikirnya sambil membelai permukaan bata yang terasa sedikit sejuk itu, lebih baik tidak tahu. Keseimbangan antara dirinya dan koleksi batanya telah tercapai, betapapun rapuh dan absurdnya keseimbangan itu. Kerongkongannya tidak lagi kering, dan batu-batanya tidak lagi tampak meminta minum. Setidaknya, untuk saat ini.
+
+---
+**Illustration:** "A middle-aged man, looking slightly frazzled and dehydrated, meticulously pouring a small amount of dark, fizzy sarsaparilla soda onto a single, oddly bright red brick that sits amongst a vast collection of other labeled bricks on industrial shelving inside a slightly cluttered apartment living room. The red brick has faint, intricate lines resembling dry riverbeds glowing subtly where the soda touches it. The man holds the soda bottle with intense concentration, as if performing a sacred ritual. The overall mood is absurdly serious and slightly bizarre."

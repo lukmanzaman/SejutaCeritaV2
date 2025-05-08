@@ -1,0 +1,98 @@
+# Saga Susu Fermentasi Menuju Puncak Birokrasi
+
+## Di Mana Semuanya Berbau Asam Manis
+
+Purnomo Plintis menatap tumpukan formulir di mejanya dengan ekspresi yang sama seperti seseorang yang baru saja menyadari kaus kakinya terbalik sebelah *dan* warnanya tidak cocok dengan galaksi mana pun yang dikenal. Ini bukan pemandangan baru. Di Departemen Dokumentasi dan Digitalisasi Resep Yoghurt Nenek Moyang (DDDRYNM) NutriNgaruh Gak Sih Corp., formulir adalah ekosistem. Mereka berkembang biak di malam hari, menutupi permukaan datar seperti lumut oportunistik, dan sering kali berbau samar seperti yoghurt rasa leci yang dibiarkan terlalu lama di bawah sinar matahari tidak langsung.
+
+Hari ini, bagaimanapun, tumpukan itu terasa berbeda. Lebih… mengancam. Di puncaknya, bagaikan ceri di atas sundae birokrasi yang meragukan, tergeletak sebuah memo. Bukan sembarang memo, tapi Memo Internal Berkode Warna Lavender Pucat, yang menurut Buku Panduan Perilaku Korporat NutriNgaruh (Edisi ke-7, Revisi Musim Semi), menandakan satu hal: kesempatan atau malapetaka, seringkali keduanya sekaligus. Memo itu mengumumkan pembukaan lowongan untuk posisi prestisius: Pengawas Senior Alur Rasa Yoghurt.
+
+Jantung Purnomo berdebar sedikit lebih cepat, hampir menyamai ritme dengungan aneh yang berasal dari pendingin air di ujung koridor – sebuah mesin yang terkenal hanya mengeluarkan air bersuhu ruangan dengan rasa samar seperti penyesalan dan kaporit. Kenaikan pangkat. Kata-kata itu bergema di benaknya seperti mantra suci, sebuah jalan keluar dari kubangan kategorisasi rasa yoghurt berdasarkan tingkat kekecewaan eksistensial yang ditimbulkannya (tugasnya saat ini). Menjadi Pengawas Senior berarti memiliki meja dekat jendela (meskipun jendelanya menghadap tembok bata pabrik sebelah), tunjangan yoghurt bulanan ganda, dan yang terpenting, hak untuk memakai dasi bermotif paisley pada hari Kamis. Peraturan perusahaan sangat spesifik mengenai pola dasi harian; hari Selasa, misalnya, secara ketat diperuntukkan bagi dasi polos berwarna pastel yang menenangkan, konon untuk mencegah kerusuhan spontan akibat analisis berlebihan terhadap yoghurt rasa durian.
+
+Namun, jalan menuju kemuliaan yoghurt tidak pernah mulus. Saingan utamanya, Gendhis Gula-Batu, sudah pasti mengincar posisi yang sama. Gendhis adalah perwujudan ambisi yang dibalut blazer berwarna magenta menyilaukan dan senyum yang bisa membekukan kefir di tempat. Dia selalu membawa sendok yoghurt perak warisan nenek buyutnya, yang digosoknya secara kompulsif saat merencanakan manuver politik kantor berikutnya. Legenda urban di departemen menyebutkan sendok itu pernah digunakan untuk mengaduk yoghurt pertama yang menyebabkan seseorang mempertanyakan pilihan hidupnya.
+
+"Pagi, Purnomo," suara Gendhis meluncur seperti krim asam dingin di punggung Purnomo. Dia berdiri di ambang pintu kubikel Purnomo, sendok peraknya berkilauan mengancam di bawah lampu neon kantor yang berkedip-kedip. "Sudah lihat memo lavender? Posisi yang *menarik*, bukan? Hampir sama menariknya dengan prospek mengklasifikasikan ulang seluruh arsip yoghurt 'agak muram' menjadi 'benar-benar putus asa'."
+
+Purnomo hanya bisa mengangguk kaku, berusaha menyembunyikan getaran di tangannya yang sedang memegang cangkir kopi paginya – kopi yang ironisnya terasa seperti yoghurt basi yang diseduh. "Ya, Gendhis. Sangat... menarik."
+
+"Aku yakin kandidat terbaiklah yang akan menang," lanjut Gendhis, senyumnya melebar sedikit, memperlihatkan gigi yang putihnya mencurigakan. "Seseorang dengan visi. Seseorang yang memahami nuansa halus antara 'sedikit getir' dan 'pahit menggigit seperti kenyataan pahit'." Dia menepuk tumpukan formulir Purnomo dengan ujung sendoknya. "Semoga berhasil dengan... dokumentasimu."
+
+Dengan itu, Gendhis berputar anggun di tumit sepatunya yang berwarna senada dengan blazernya dan melenggang pergi, meninggalkan Purnomo dengan aroma parfumnya yang samar-samar berbau seperti bunga plastik dan ambisi tak terbatas. Purnomo menghela napas panjang, menghirup udara kantor yang kental dengan aroma fermentasi dan birokrasi. Perlombaan telah dimulai. Perlombaan menuju puncak piramida yoghurt.
+
+## Tes Absurditas dan Aroma Lumut Mistis
+
+Proses seleksi kenaikan pangkat di NutriNgaruh Gak Sih Corp. adalah mahakarya absurditas birokrasi, dirancang oleh komite yang kemungkinan besar berkomunikasi secara eksklusif melalui interpretasi bentuk awan kumulonimbus. Tes pertama diumumkan melalui memo berwarna Oker Pudar (menandakan "Tugas Mendesak yang Mungkin Tidak Masuk Akal"): para kandidat diminta menyusun ulang seluruh arsip digital rasa yoghurt berdasarkan "Potensi Inspirasi Puitis"-nya.
+
+Purnomo menatap layar komputernya dengan nanar. Bagaimana cara mengukur potensi puitis yoghurt rasa sirsak dibandingkan dengan yoghurt rasa mangga kweni? Apakah yoghurt plain memiliki potensi tak terbatas karena merupakan kanvas kosong, atau justru nol karena kurangnya karakter? Dia mencoba mengetik "Ode untuk Yoghurt Kelapa Muda" ke dalam sistem, tapi sistem hanya merespons dengan pesan error: `ERROR 404: RIMA TIDAK DITEMUKAN. COBA LAGI DENGAN METAFORA YANG LEBIH AMBIGU.`
+
+Sementara itu, dari kubikel sebelah terdengar Gendhis Gula-Batu bersenandung riang sambil sesekali mengetik dengan kecepatan kilat. Purnomo yakin dia mendengar Gendhis menggumamkan sesuatu tentang "soneta untuk rasa stroberi yang fana" dan "haiku tentang kegetiran blueberry liar". Bagaimana dia melakukannya? Purnomo curiga Gendhis memiliki akses ke semacam thesaurus emosi yoghurt rahasia, atau mungkin sendok peraknya bisa menerjemahkan asam laktat menjadi bait-bait indah. Dia menghabiskan sisa hari itu dengan putus asa mencoba mengkategorikan yoghurt rasa nangka sebagai 'limerick tropis' dan yoghurt rasa kedelai sebagai 'prosa bebas yang menyehatkan', dengan hasil yang meragukan.
+
+Tes kedua datang seminggu kemudian, diumumkan melalui memo Kuning Kenari (menandakan "Inovasi atau Kemungkinan Besar Ledakan di Laboratorium"): presentasi tentang inovasi produk yoghurt masa depan. Purnomo, setelah berhari-hari memeras otak dan mengonsumsi yoghurt dalam jumlah yang tidak sehat, muncul dengan konsep revolusioner: "Yoghurt Rasa Penyesalan Pagi Hari".
+
+"Bayangkan," Purnomo memulai presentasinya di hadapan Pak Brongkos Kismis, Kepala Departemen DDDRYNM. Pak Brongkos adalah sosok misterius yang berkomunikasi secara eksklusif melalui memo singkat yang ditulis tangan di belakang label yoghurt bekas. Dia duduk diam di kursinya, kacamatanya yang tebal bertengger miring di hidungnya, ekspresinya tak terbaca. "Sebuah yoghurt yang menangkap esensi bangun tidur setelah pesta kantor yang meriah. Rasa kopi basi, sedikit aroma asap rokok kretek yang menempel di tirai, dan aftertaste keputusan buruk yang samar. Ini akan menjadi hit di kalangan profesional muda!"
+
+Pak Brongkos hanya menggaruk dagunya, lalu menulis sesuatu di label yoghurt rasa pisang bekas dan menyerahkannya pada Purnomo. Memo itu berbunyi: `Konsep menarik. Pertimbangkan target pasar: Kucing?`
+
+Kemudian giliran Gendhis. Dengan percaya diri, dia mempresentasikan "Yoghurt Anti-Gravitasi". Dia mengeluarkan sebuah mangkuk berisi yoghurt putih yang tampak biasa saja, lalu dengan dramatis mengangkat sendok peraknya. Yoghurt itu memang tampak sedikit lebih... mengembang dari biasanya.
+
+"Terobosan ilmiah!" seru Gendhis. "Yoghurt yang menentang hukum fisika! Bayangkan kemungkinan pemasarannya! Sarapan di luar angkasa! Diet tanpa beban!"
+
+Pak Brongkos mencondongkan tubuh ke depan, tampak tertarik untuk pertama kalinya. Dia mengambil sedikit yoghurt Gendhis dengan sendok plastik (dia tidak pernah menyentuh sendok perak Gendhis), memeriksanya dengan cermat, lalu menulis memo di label yoghurt vanila: `Banyak gelembung udara. Efisien secara aerodinamis? Perlu riset lebih lanjut oleh Divisi Pengemasan Vakum.`
+
+Meskipun presentasi Gendhis tampak lebih mengesankan (setidaknya secara visual), Purnomo merasa ada yang tidak beres. Dia yakin yoghurt Gendhis hanyalah yoghurt biasa yang dikocok terlalu kuat. Tapi bagaimana membuktikannya?
+
+Di tengah kekalutan kompetisi, sebuah desas-desus mulai menyebar di koridor DDDRYNM seperti spora jamur di roti tawar. Desas-desus tentang Yoghurt Lumut Bulan Purnama. Konon, yoghurt langka ini hanya bisa dibuat saat bulan purnama bersinar langsung ke dalam tong fermentasi khusus yang terletak di atap gedung NutriNgaruh (di sebelah antena parabola yang sering menangkap siaran opera sabun dari planet lain). Yoghurt ini dikatakan memiliki kemampuan mistis untuk meningkatkan "sinergi birokrasi" dan "koherensi antar-departemen" bagi siapa saja yang memakannya. Mendapatkan dan mengonsumsi yoghurt ini sebelum tes terakhir dianggap sebagai kunci pasti untuk meraih kenaikan pangkat.
+
+Tentu saja, Purnomo dan Gendhis langsung terobsesi. Perburuan Yoghurt Lumut Bulan Purnama dimulai. Purnomo mencoba menyelinap ke atap pada malam hari, hanya untuk dihadang oleh petugas keamanan yang sedang asyik bermain catur dengan robot pembersih lantai. Gendhis terlihat sering berkonsultasi dengan Mas Slamet Sentosa, petugas OB kantor yang pendiam namun tampak mengetahui segalanya. Mas Slamet biasanya hanya mengangkat bahu atau memberikan jawaban samar seperti, "Lumut itu tumbuhnya di tempat yang lembap, Mas. Sama kayak ide bagus."
+
+Purnomo menjadi semakin paranoid. Dia mulai mencurigai setiap yoghurt berwarna kehijauan yang dilihatnya. Suatu pagi, dia menemukan secangkir yoghurt matcha di pantry. "Ini dia!" pikirnya. Dia memakannya dengan cepat, berharap merasakan gelombang sinergi birokrasi mengalir dalam dirinya. Yang dia rasakan hanyalah rasa teh hijau yang kuat dan sedikit rasa kecewa. Ternyata itu hanya sisa sarapan dari Departemen Penamaan Rasa Keripik Kentang Puitis.
+
+Kegilaan yoghurt ini mencapai puncaknya ketika Purnomo mencoba "membuat" Yoghurt Lumut Bulan Purnama sendiri di kubikelnya menggunakan lampu meja, yoghurt plain, dan sedikit lumut yang dikeroknya dari pot tanaman hias di lobi. Hasilnya adalah gumpalan hijau berbau aneh yang segera disita oleh Tim Keamanan Hayati Internal (yang terdiri dari satu orang bernama Budi Santoso dengan semprotan disinfektan besar).
+
+Sementara itu, Purnomo sesekali melihat secarik kertas aneh keluar dari mesin fotokopi di sudut ruangan. Mesin ini adalah artefak kantor yang legendaris, terkenal karena satu keanehan: mesin itu hanya bisa dan hanya mau menyalin gambar puding goyang. Tidak ada dokumen lain, tidak peduli seberapa mendesaknya, yang bisa meyakinkannya untuk bekerja sama. Setiap kali Purnomo memeriksanya, kertas itu hanya berisi gambar puding karamel yang sama, bergoyang dengan riang. "Mesin rusak," gumam Purnomo setiap kali, mengabaikan kertas itu dan kembali ke perburuan yoghurt mistisnya. Dia tidak menyadari bahwa di balik gambar puding yang tampak konyol itu, tersembunyi sesuatu yang jauh lebih penting daripada lumut fermentasi di bawah sinar bulan.
+
+## Meditasi Sinkron dan Epifani Puding
+
+Hari tes terakhir tiba, diumumkan melalui memo berwarna Perak Mengkilap (menandakan "Keputusan Final yang Mungkin Dipengaruhi Fase Bulan"): Sesi "Meditasi Yoghurt Sinkron". Tujuannya, menurut memo itu, adalah untuk mencapai "keselarasan rasa transendental" di hadapan dewan direksi. Kandidat yang menunjukkan "resonansi yoghurtik" tertinggi akan dinyatakan sebagai pemenang.
+
+Ruang rapat dewan direksi adalah tempat yang aneh. Alih-alih eksekutif sungguhan, kursi-kursi di sekeliling meja mahoni raksasa diduduki oleh serangkaian manekin berpakaian jas mahal, masing-masing dengan ekspresi kosong yang sama. Di ujung meja, Pak Brongkos Kismis duduk tegak, siap menilai. Udara terasa kental dengan antisipasi dan aroma samar pembersih furnitur lemon.
+
+Purnomo masuk dengan membawa semangkuk kecil yoghurt stroberi biasa. Itu adalah satu-satunya yoghurt yang bisa dia temukan yang tidak tampak mencurigakan atau berpotensi menyebabkan halusinasi ringan. Dia merasa kalah bahkan sebelum dimulai.
+
+Kemudian Gendhis Gula-Batu masuk. Dia melangkah dengan penuh kemenangan, memegang sebuah wadah keramik antik yang dihiasi ukiran rumit. Dari wadah itu memancar cahaya kehijauan lembut. "Yoghurt Lumut Bulan Purnama," bisik Gendhis dengan suara penuh kemenangan, cukup keras untuk didengar Purnomo dan Pak Brongkos. Senyumnya begitu lebar hingga Purnomo khawatir wajahnya akan terbelah dua.
+
+Sesi dimulai. Pak Brongkos membunyikan lonceng kecil (yang terbuat dari tutup yoghurt aluminium). Para kandidat diminta untuk duduk bersila di lantai (yang untungnya baru dibersihkan), memejamkan mata, dan bermeditasi sambil perlahan mengonsumsi yoghurt mereka, berusaha mencapai "kesatuan vibrasi dengan esensi laktat".
+
+Purnomo mencoba yang terbaik. Dia menghirup aroma stroberi sintetis, mencoba merasakan "resonansi". Yang dia rasakan hanyalah perutnya yang sedikit kembung dan kecemasan yang menggerogoti. Dia melirik ke arah Gendhis. Gendhis duduk tegak sempurna, sendok peraknya bergerak anggun ke mulutnya, cahaya kehijauan dari mangkuknya menerangi wajahnya yang penuh konsentrasi palsu.
+
+Tiba-tiba, terjadi kekacauan. Saat Gendhis mencoba menyendok yoghurtnya dengan gerakan yang terlalu teatrikal, sikunya menyenggol wadah keramik itu. Wadah itu jatuh ke lantai dengan bunyi gedebuk yang memuakkan. Isinya tumpah, menyebar di atas karpet krem mahal.
+
+Tapi itu bukan cairan kehijauan mistis. Itu adalah yoghurt vanila biasa, dengan beberapa tetes pewarna makanan hijau terapung canggung di atasnya. Bau vanila yang kuat memenuhi ruangan, menenggelamkan aroma lemon.
+
+Keheningan total menyelimuti ruangan. Manekin-manekin itu tampak menatap Gendhis dengan tatapan menghakimi (atau mungkin hanya tatapan kosong mereka yang biasa). Gendhis membeku, wajahnya pucat pasi di bawah cahaya neon. Sendok peraknya tergeletak menyedihkan di genangan yoghurt vanila.
+
+Dalam kepanikan dan kebingungan momen itu, Purnomo, yang mencoba mundur sedikit dari bencana yoghurt vanila, tidak sengaja menyandarkan punggungnya ke mesin fotokopi puding yang entah bagaimana bisa ada di sudut ruang rapat dewan. Siku Purnomo menekan tombol 'Salin' besar berwarna merah.
+
+Mesin itu berderit hidup, mengeluarkan bunyi dengungan yang familiar. Lampu pemindainya menyala, dan tiba-tiba, alih-alih menyalin gambar puding ke baki kertasnya, mesin itu memproyeksikan gambar puding goyang raksasa ke dinding putih di belakang Pak Brongkos.
+
+Semua orang (kecuali manekin) menatap proyeksi puding itu dengan bingung. Tapi kemudian, sesuatu yang aneh terjadi. Gambar puding itu mulai berkedip, dan di baliknya, seperti hantu digital, muncul diagram alur kerja yang rumit namun sangat efisien. Garis-garis dan kotak-kotak itu menunjukkan solusi elegan untuk masalah birokrasi kronis yang telah menjangkiti DDDRYNM selama bertahun-tahun – masalah kategorisasi yoghurt berdasarkan tingkat kesedihan, masalah pengarsipan rasa puitis, bahkan masalah memo yang hilang di antara departemen. Itu adalah mahakarya efisiensi organisasi. Di sudut kanan bawah diagram, ada inisial kecil: S.S. – Slamet Sentosa.
+
+Gambar puding itu terus bergoyang di atas diagram, seolah-olah menyajikan solusi itu dengan cara yang paling absurd. Kertas-kertas yang sering diabaikan Purnomo bukanlah salinan biasa; itu adalah lapisan luar dari pesan tersembunyi, sebuah petunjuk yang tersembunyi di depan mata.
+
+## Kenaikan Pangkat Beraroma Puding dan Stroberi
+
+Pak Brongkos Kismis menatap proyeksi diagram alur kerja di dinding, lalu ke Purnomo yang masih bersandar canggung di mesin fotokopi, lalu kembali ke diagram. Untuk pertama kalinya, Purnomo melihat secercah emosi di balik kacamata tebal itu – sesuatu yang menyerupai kekaguman, atau mungkin hanya kebingungan mendalam.
+
+Pak Brongkos mengambil label yoghurt stroberi kosong dari sakunya (rupanya dia punya persediaan tak terbatas) dan mulai menulis dengan cepat. Setelah selesai, dia menyerahkan memo itu kepada Purnomo. Tulisannya agak miring karena kegembiraan (atau mungkin karena efek yoghurt vanila Gendhis yang tumpah).
+
+Memo itu berbunyi: `Inovasi visual yang tak terduga. Proyeksi puding mengungkapkan pemahaman intuitif tentang efisiensi proses. Kemampuan menghubungkan dessert dengan solusi birokrasi adalah bakat langka. Selamat, Anda dipromosikan menjadi Pengawas Senior Alur Rasa Yoghurt dan Efisiensi Visual Puding. Segera lapor ke lantai 7 setengah.`
+
+Purnomo membaca memo itu dua kali. Efisiensi Visual Puding? Lantai 7 setengah? Apakah itu typo, atau memang ada lantai tersembunyi di antara lantai 7 dan 8 yang didedikasikan untuk puding? Dia melirik Gendhis, yang sedang berusaha membersihkan yoghurt vanila dari blazernya dengan tisu, ekspresinya campuran antara malu dan marah. Pak Brongkos menulis memo lain di label yoghurt blueberry dan menyerahkannya pada Gendhis: `Tes kekedapan tutup botol saus membutuhkan keahlian Anda. Segera.` Gendhis mengambil memo itu tanpa kata, sendok peraknya terkulai lesu di tangannya.
+
+Jadi, begitulah Purnomo Plintis naik pangkat. Bukan karena kemampuannya memahami puisi yoghurt atau karena menemukan cairan lumut ajaib, tapi karena secara tidak sengaja mengaktifkan mesin fotokopi puding yang ternyata menyimpan cetak biru rahasia efisiensi kantor, yang kemungkinan besar diselipkan oleh Mas Slamet yang misterius.
+
+Sebagai narator kisah ini, Purnomo sendiri tidak pernah sepenuhnya memahami rangkaian peristiwa tersebut. Dia cenderung percaya bahwa kualitas unggul dari yoghurt stroberi sederhananya entah bagaimana menciptakan gelombang positif yang memicu mesin fotokopi. Atau mungkin, hanya keberuntungan semata. Dia tidak pernah benar-benar mempertimbangkan peran Mas Slamet atau sifat asli dari mesin fotokopi aneh itu. Baginya, itu tetaplah mesin fotokopi yang terobsesi dengan puding, yang kebetulan sedang berbaik hati hari itu.
+
+Beberapa minggu kemudian, Purnomo duduk di meja barunya di dekat jendela (yang memang benar menghadap tembok bata). Dia memiliki tunjangan yoghurt ganda (dia mulai bosan dengan rasa leci) dan tanggung jawab baru yang membingungkan terkait "Optimalisasi Diagram Alir Melalui Analogi Dessert". Dia menatap dasi barunya yang bermotif puding karamel (diperbolehkan khusus untuk jabatannya). Dia masih merasa sedikit bingung, sedikit lelah karena yoghurt, tetapi cukup puas. Setidaknya, dia tidak lagi harus mengklasifikasikan yoghurt berdasarkan tingkat kekecewaan eksistensial. Sekarang dia hanya perlu memastikan alur kerja sehalus... yah, sehalus puding sutra. Dan dia bertanya-tanya, apakah dasi warna aprikot benar-benar dilarang pada hari Rabu? Dia harus memeriksa Buku Panduan lagi. Atau mungkin bertanya pada Mas Slamet. Jika dia bisa menemukannya.
+
+---
+**Illustration:** "An absurdly chaotic office scene. In the foreground, a man in a slightly-too-tight suit (Purnomo) leans accidentally against an old photocopier, which is projecting a giant, wobbly pudding image onto the wall. Behind the pudding projection, a complex flowchart diagram is faintly visible. In the middle ground, another executive (Pak Brongkos) with thick, crooked glasses scribbles intensely on a used yogurt lid label. Nearby, a woman in a bright magenta blazer (Gendhis) looks horrified as green-dyed vanilla yogurt spills from an ornate ceramic pot onto the beige carpet, her silver spoon lying sadly in the puddle. In the background, several mannequins in business suits sit around a large boardroom table, staring blankly. The overall atmosphere is brightly lit by fluorescent lights but feels deeply bureaucratic and surreal. Style: Cartoonish, detailed, reminiscent of Terry Gilliam's animations."

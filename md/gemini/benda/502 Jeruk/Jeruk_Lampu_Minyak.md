@@ -1,0 +1,62 @@
+# Iluminasi Sitrun Sang Profesor Plin-Plan
+
+## Di Mana Ada Kemauan, Di Situ Ada Perasan Jeruk
+
+Kota Mendung Kelabu, sebuah tempat yang namanya lebih merupakan pernyataan fakta meteorologis daripada pilihan branding yang cerdas, sedang mengalami krisis energi yang aneh. Bukan jenis krisis yang membuat berita utama global tentang barel minyak atau pipa gas bocor, melainkan krisis yang jauh lebih personal dan menjengkelkan: harga minyak tanah untuk lampu teplok tiba-tiba meroket setinggi cicilan rumah kelas menengah atas. Penyebabnya? Gosip liar beredar mulai dari kartel kunang-kunang yang mogok kerja hingga kebijakan pajak baru yang dikenakan pada setiap benda yang mengeluarkan cahaya lebih terang dari lilin ulang tahun yang sedih.
+
+Di tengah kemuraman (baik secara harfiah maupun kiasan) inilah, Profesor Alkadarus Pipiludin Pepaya, seorang pria yang koleksi gelar akademisnya hanya bisa disaingi oleh koleksi kaus kakinya yang tidak pernah cocok, melihat peluang. Bukan peluang bisnis, tentu saja. Profesor Pipiludin memandang konsep "bisnis" dengan kecurigaan yang sama seperti ia memandang brokoli kukus tanpa garam. Ini adalah peluang untuk inovasi radikal, untuk membuktikan pada dunia (atau setidaknya pada kucing tetangganya yang sering menatapnya dengan pandangan menghakimi) bahwa sains bisa menyelesaikan masalah paling mendesak sekalipun.
+
+"Eureka!" serunya suatu Selasa pagi yang basah kuyup, meskipun ia belum menemukan apa-apa. Ia hanya suka meneriakkan "Eureka!" karena membuatnya merasa penting dan sedikit Italia. "Sumber energi alternatif yang murah, terbarukan, dan... sedikit lengket!"
+
+Idenya sederhana namun, seperti kebanyakan ide Profesor Pipiludin, mengandung tingkat keabsurdan yang mengkhawatirkan: lampu minyak bertenaga jeruk. Bukan sembarang jeruk, tentu saja. Profesor, setelah berjam-jam meneliti (membaca label pada kemasan jus dan sesekali tertidur di atas buku resep kue bolu), menyimpulkan bahwa hanya jenis jeruk tertentu yang memiliki "potensi fotonik laten". Ia bahkan sudah punya nama keren untuknya: *Citrus Lumina Maxima*, atau Jeruk Sinar Senja. Masalahnya, Jeruk Sinar Senja tidak dijual di supermarket atau bahkan pasar induk yang paling kumuh sekalipun. Jeruk langka ini hanya tumbuh subur di satu tempat: halaman belakang rumah Ibu Ronce Merana, tetangga sebelah Profesor Pipiludin yang terkenal memiliki kesabaran setipis kertas tisu dan kecintaan pada privasi setebal tembok benteng.
+
+## Operasi Senyap Beraroma Sitrus
+
+Mendapatkan Jeruk Sinar Senja dari kebun Ibu Ronce bukanlah perkara mudah. Wanita itu menjaga pohon jeruknya seperti naga menjaga harta karun, lengkap dengan tatapan mata laser dan kemampuan melempar sandal jepit dengan akurasi seorang sniper. Profesor Pipiludin, yang kemampuan menyelinapnya setara dengan seekor gajah yang memakai sepatu berhak tinggi di atas lantai keramik, tahu ia butuh rencana.
+
+Rencananya melibatkan penyamaran (jubah mandi dan topi fedora yang jelas-jelas bukan miliknya), pengalih perhatian (melempar bola benang ke arah kucing Ibu Ronce, yang ternyata malah mengabaikannya dan kembali menatap Profesor dengan pandangan menghakimi), dan sebuah galah panjang yang ujungnya dipasangi saringan teh (untuk memetik jeruk dari jarak aman). Operasi dimulai tepat pukul 02:17 dini hari, waktu yang menurut perhitungan Profesor Pipiludin adalah saat "kewaspadaan hortikultura Ibu Ronce berada pada titik terendah".
+
+Ajaibnya, meskipun sempat tersandung pot bunga kaktus (yang membalas dengan menusuk bagian tubuh Profesor yang paling tidak ingin ia sebutkan) dan hampir membangunkan seluruh kompleks perumahan karena bersin akibat alergi debu malam, Profesor Pipiludin berhasil mengamankan tiga buah Jeruk Sinar Senja. Jeruk-jeruk itu memang tampak berbeda. Warnanya oranye menyala, hampir seperti lampu lalu lintas yang terlalu antusias, dan permukaannya terasa hangat saat disentuh.
+
+Kembali ke laboratoriumnya (yang lebih mirip gudang barang bekas yang baru saja mengalami gempa kecil), Profesor Pipiludin mulai bekerja. Ia memeras jeruk-jeruk itu dengan alat pemeras antik yang diwarisinya dari bibi buyutnya yang eksentrik (yang percaya alat itu juga bisa digunakan untuk berkomunikasi dengan arwah penasaran). Jus yang dihasilkan berwarna oranye pekat dan sedikit berpendar. Dengan tangan gemetar karena antisipasi (dan mungkin sedikit kafein dari kopi instan yang diminumnya tiga jam lalu), ia menuangkan jus itu ke dalam wadah lampu minyak tua yang sumbunya sudah diganti dengan serat khusus dari tanaman rambat tak dikenal yang tumbuh di dinding belakang rumahnya.
+
+Namun, jus jeruk itu tidak mau menyala. "Aha!" gumam Profesor, teringat sesuatu yang ia baca – atau mungkin salah baca – di buku resep kue bolu itu. "Stabilisator!" Ia merogoh saku jubah mandinya dan mengeluarkan sejumput bubuk putih halus – soda kue yang ia bawa untuk menetralisir sengatan kaktus tadi. Dengan keyakinan seorang alkemis yang hampir putus asa, ia menaburkan soda kue itu ke dalam jus jeruk. Terdengar desisan lembut, dan jus itu mulai bergolak pelan.
+
+## Cahaya Aneh dan Birokrasi Rumit
+
+Dengan hati-hati, Profesor Pipiludin menyulut sumbu lampu. Awalnya hanya percikan kecil, lalu nyala api oranye terang benderang muncul, jauh lebih terang dari lampu minyak biasa. Cahayanya hangat, sedikit berkedip, dan... aneh. Ruangan laboratorium yang suram seketika terasa lebih ceria, bahkan tumpukan jurnal ilmiah yang belum dibaca selama bertahun-tahun tampak sedikit lebih optimis. Kucing tetangga yang kebetulan mengintip dari jendela tampak menyipitkan mata, lalu mulai mengejar ekornya sendiri dengan semangat yang tidak biasa.
+
+"Berhasil!" pekik Profesor Pipiludin, melakukan tarian kemenangan kecil yang mungkin akan membuatnya masuk nominasi "Gerakan Paling Canggung Sedunia". Ia tidak menyadari bahwa cahaya oranye dari lampunya tidak hanya menerangi ruangan, tetapi juga merembes keluar melalui jendela, menyelimuti sebagian kecil Kota Mendung Kelabu dalam aura jingga yang ganjil.
+
+Keesokan paginya, keanehan mulai terjadi. Pak Pos yang biasanya bermuka masam terlihat bersiul riang sambil melempar surat ke atap rumah. Sekelompok pensiunan yang sedang bermain catur di taman tiba-tiba berdiri dan mulai menari tango dengan penuh gairah. Bahkan patung pendiri kota yang terbuat dari perunggu tampak sedikit lebih tersenyum dari biasanya. Semua orang yang terpapar cahaya oranye itu merasakan gelombang optimisme dan kebahagiaan yang tidak dapat dijelaskan, terkadang diekspresikan dengan cara yang sedikit... berlebihan.
+
+Tentu saja, anomali kebahagiaan massal ini tidak luput dari perhatian Departemen Keamanan Cahaya Sumir (DKCS), sebuah badan birokrasi yang misinya adalah memastikan bahwa semua sumber cahaya di kota mematuhi standar kesuraman yang telah ditetapkan. Seorang inspektur bernama Barnabas Belerang, seorang pria yang senyumnya tampak seperti hasil latihan keras di depan cermin yang retak, dikirim untuk menyelidiki "emisi fotonik non-standar" di kediaman Profesor Pipiludin.
+
+Barnabas tiba dengan membawa clipboard, kacamata berbingkai tebal, dan aura ketidaksetujuan yang begitu pekat hingga bisa diiris dengan pisau tumpul. "Profesor Pipiludin Pepaya?" tanyanya dengan nada datar, matanya menyipit saat melihat lampu jeruk yang menyala riang di atas meja kerja Profesor. "Kami menerima laporan adanya aktivitas iluminasi ilegal yang berpotensi mengganggu stabilitas emosional lingkungan."
+
+"Ilegal?" Profesor Pipiludin mengernyit. "Ini adalah puncak inovasi energi terbarukan, Tuan Belerang! Solusi untuk krisis minyak tanah kita! Lampu ini ditenagai oleh... eh... sitrus!"
+
+Barnabas Belerang mendekati lampu itu, mengendusnya dengan curiga. "Sitrus? Formulir 3B-Lampiran 7, sub-seksi 12a dengan jelas menyatakan bahwa bahan bakar lampu yang disetujui hanyalah minyak tanah bersubsidi, minyak kelapa murni (jika disertai surat keterangan tidak mampu dari kelurahan), dan lemak ikan paus jenis tertentu (dengan izin khusus dari Kementerian Kelautan Absurd)."
+
+Saat Barnabas berbicara, cahaya oranye dari lampu itu menyinari wajahnya. Ekspresinya yang kaku perlahan melunak. Sudut bibirnya sedikit terangkat. "Tapi harus saya akui," lanjutnya, nadanya sedikit lebih ringan, "cahaya ini... cukup menyenangkan. Hangat. Membuat saya ingin... ingin..." Matanya tiba-tiba berbinar. "...ingin menyortir ulang semua formulir di kantor berdasarkan warna!"
+
+## Klimaks yang Tidak Terduga dan Formulir Baru
+
+Profesor Pipiludin menatap Barnabas dengan bingung. Inspektur yang tadinya kaku itu kini mulai mengetuk-ngetukkan jarinya di clipboard mengikuti irama imajiner. "Dan mungkin," tambah Barnabas, senyumnya kini selebar tapal kuda, "saya akan mengusulkan kategori baru untuk formulir berwarna jingga! Khusus untuk inovasi yang... ceria!"
+
+Situasi berubah menjadi semakin absurd. Barnabas, yang jelas-jelas terpengaruh oleh cahaya jeruk, mulai menjelaskan rencananya untuk merevolusi sistem pengarsipan DKCS dengan antusiasme seorang misionaris. Ia bahkan mulai bersenandung kecil sambil sesekali melakukan gerakan seperti sedang merapikan tumpukan kertas imajiner.
+
+Profesor Pipiludin, menyadari bahwa penemuannya memiliki efek samping yang agak tidak terduga (dan berpotensi mengganggu ketertiban birokrasi), memutuskan bahwa mungkin lampu jeruk ini lebih baik tidak diproduksi massal. Ia mencoba memadamkan lampu, tetapi Barnabas, dalam euforia organisasinya, tanpa sengaja menyenggol meja.
+
+Lampu itu terjatuh. Wadahnya pecah, jus jeruk berpendar tumpah ke lantai, dan nyala api oranye padam seketika. Keheningan canggung menyelimuti ruangan, hanya dipecahkan oleh suara desisan terakhir dari soda kue yang bereaksi dengan sisa jus.
+
+Perlahan, efek cahaya oranye pada Barnabas Belerang memudar. Senyum lebarnya kembali menjadi senyum tipis yang dipaksakan. Ia menatap pecahan lampu di lantai, lalu pada Profesor Pipiludin. "Profesor," katanya dengan nada datar seperti semula, namun dengan sedikit sisa kebingungan di matanya, "Anda telah melanggar setidaknya tujuh belas peraturan keselamatan pencahayaan. Namun..." Ia berhenti sejenak, tampak berpikir keras. "...mengingat potensi... *peningkatan mood*... dari perangkat ini, saya akan mempertimbangkan untuk tidak menjatuhkan sanksi maksimal."
+
+Sebagai gantinya, Barnabas mengeluarkan sebuah formulir baru yang tampak sangat rumit dari tasnya. "Ini adalah Formulir 99-Omega: Aplikasi Pendaftaran Sumber Cahaya Eksperimental dengan Potensi Psikoaktif Ringan. Silakan isi dalam rangkap delapan, sertakan tiga sampel bahan bakar asli, denah laboratorium berskala 1:10, dan surat pernyataan tidak akan menyebabkan tarian massal spontan yang ditandatangani oleh minimal dua saksi yang tidak memiliki hubungan darah atau hutang budi dengan Anda."
+
+Profesor Pipiludin menatap formulir setebal kamus itu dengan pandangan nanar. Krisis energi Kota Mendung Kelabu mungkin belum terpecahkan, tetapi ia baru saja menciptakan masalah birokrasi baru untuk dirinya sendiri. Di luar jendela, Pak Pos kembali bermuka masam, para pensiunan melanjutkan permainan catur mereka dengan keseriusan yang muram, dan patung pendiri kota kembali ke ekspresi stoisnya yang biasa. Kehidupan di Kota Mendung Kelabu kembali normal, atau setidaknya senormal kota yang namanya seperti itu.
+
+Profesor Pipiludin menghela napas, melirik sisa Jeruk Sinar Senja yang belum terpakai. Mungkin energi dari semangka lebih menjanjikan. Dan yang pasti, lebih sedikit formulirnya. Sementara itu, Ibu Ronce Merana, setelah mendengar desas-desus tentang "jeruk ajaib pemicu kebahagiaan", mulai memasang papan kecil di depan rumahnya: "Jual Jeruk Sinar Senja - Efek Samping Ditanggung Pembeli".
+
+---
+**Illustration:** "An eccentric, middle-aged professor with wild grey hair (Professor Pipiludin Pepaya) in a stained lab coat and mismatched socks stands amidst a cluttered workshop. In front of him, a stern-looking bureaucrat in a neat but drab suit (Barnabas Belerang) is unexpectedly breaking into a cheerful, awkward dance move, holding a clipboard like a dance partner. An overturned, broken old-fashioned oil lamp lies on the floor, spilling glowing orange liquid. The room is filled with bizarre contraptions, scattered citrus peels, and dusty scientific journals. The overall style is whimsical and absurdly humorous."

@@ -1,0 +1,82 @@
+# Kisah Setrika yang Merindukan Gemericik Air Kolam
+
+Di Kelurahan Suka Mundur, sebuah pemukiman urban yang terkenal karena jadwal aliran sungainya yang seringkali membingungkan (kadang maju, kadang mundur, kadang menyamping pada hari-hari tertentu yang melibatkan gerhana bulan parsial dan diskon besar-besaran di toko material bangunan lokal), hiduplah seorang pria bernama Pak Sobirin. Pak Sobirin adalah pria paruh baya dengan dedikasi tunggal yang hampir bersifat keagamaan: menyetrika. Baginya, lipatan pada kemeja bukan sekadar ketidaksempurnaan; itu adalah affront pribadi, sebuah tantangan terhadap keteraturan alam semesta yang harus segera diberantas dengan uap panas dan tekanan yang terukur presisi. Koleksi setrikanya legendaris, namun permata mahkotanya adalah Setrika Kilat 9000, sebuah perangkat yang lebih mirip artefak alien daripada alat rumah tangga biasa, lengkap dengan lampu LED biru yang berkedip misterius dan kemampuan menghasilkan suara desisan yang menurut Pak Sobirin, memiliki nuansa emosional yang berbeda-beda tergantung tingkat kekusutan kain.
+
+Kehidupan Pak Sobirin berjalan dalam ritme desisan uap dan keharuman pewangi pakaian, hingga suatu Selasa pagi yang aneh. Keanehan dimulai bukan dengan suara ledakan atau penampakan UFO di atas warung Pak Jajang (yang hanya menjual mie instan setengah matang dan trik sulap berbasis kol), melainkan dengan suara *plop* lembut yang diikuti getaran halus di halaman belakang rumahnya. Pak Sobirin, yang sedang berada di puncak konsentrasi menyempurnakan lipatan lengan kemeja batiknya yang ke-17 (dia punya sistem rotasi mingguan yang rumit), awalnya mengabaikannya. Mungkin hanya buah nangka matang yang jatuh dari pohon tetangga, pikirnya, sambil mengagumi hasil kerjanya di bawah cahaya lampu neon 60 watt yang setia.
+
+Namun, suara *plop* itu diikuti oleh suara serak basah, seperti seseorang mencoba membersihkan tenggorokan dengan lumpur. Lalu, suara kunyahan dedaunan yang mantap. Penasaran mengalahkan obsesi setrikanya sesaat, Pak Sobirin mengintip dari jendela dapur. Matanya membelalak. Di tengah halaman belakangnya yang terawat rapi (kecuali area dekat pagar Bu Tumini yang sering dihiasi bendera semaphore misterius), duduk dengan santai seekor kuda nil. Bukan kuda nil mainan. Bukan pula ilusi optik akibat terlalu banyak menghirup uap pewangi "Amilum Angkasa" (yang iklannya mengklaim mengandung "debu meteorit asli" untuk kekakuan ekstra). Ini adalah kuda nil sungguhan, berwarna abu-abu kebasahan, dengan mata kecil yang menatap kosong ke arah rumpun bunga melati kesayangan almarhumah istrinya.
+
+## Humberto dan Aroma Debu Bintang
+
+Kuda nil itu, yang kemudian secara mental dinamai Humberto oleh Pak Sobirin (karena nama itu terdengar cukup bermartabat untuk makhluk seukuran mobil keluarga kecil yang tiba-tiba memutuskan untuk berkemah di halaman belakangnya), tampak sangat nyaman. Ia mengunyah beberapa helai daun pisang hias dengan ekspresi yang bisa diartikan sebagai kepuasan mendalam atau kebosanan absolut. Pak Sobirin panik. Tentu saja. Reaksi normal pertama adalah menghubungi pihak berwenang. Tapi siapa? Polisi? Petugas kebun binatang? Tim SAR khusus evakuasi mamalia air berukuran besar dari halaman belakang pinggiran kota? Opsi terakhir terdengar paling masuk akal tapi kemungkinan besar tidak ada dalam daftar kontak darurat Kelurahan Suka Mundur.
+
+Ia mencoba mengusir Humberto dengan cara-cara konvensional: berteriak (Humberto hanya mengedipkan mata perlahan), menyiram dengan selang air (Humberto tampak menikmatinya, seperti spa gratis), dan melemparkan sandal jepit (sandal itu memantul dari kulit tebalnya tanpa efek sedikit pun). Humberto tetap tak bergeming, sesekali mengeluarkan suara *grunt* rendah yang membuat pot-pot gantung Pak Sobirin bergetar simpatik.
+
+Di tengah keputusasaannya, Pak Sobirin memperhatikan sesuatu yang aneh. Setrika Kilat 9000 miliknya, yang masih menyala di papan setrika dekat jendela, mengeluarkan dengungan yang lebih keras dari biasanya. Lampu LED birunya berkedip dengan pola yang tak menentu, hampir seperti kode Morse yang panik. Dan yang lebih aneh lagi, setiap kali setrika itu mendesiskan uap (Pak Sobirin lupa mematikannya dalam keterkejutan awal), Humberto akan mengangkat kepalanya sedikit, hidungnya bergerak-gerak seolah mencium aroma yang sangat menarik. Mungkinkah? Mungkinkah ada hubungan antara setrika canggihnya dan kehadiran kuda nil ini? Pikiran itu begitu absurd sehingga Pak Sobirin hampir menertawakannya, tapi kemudian Humberto mengunyah bunga melati terakhir dan menatap lurus ke arah jendela dapur, tepat ke arah Setrika Kilat 9000.
+
+Pak Sobirin memutuskan untuk melakukan eksperimen. Dengan hati-hati, ia mendekati papan setrika, memastikan Humberto tidak menunjukkan tanda-tanda agresi (selain agresi pasif berupa pendudukan ilegal halaman belakang). Ia mengambil botol semprotan "Amilum Angkasa" dengan label berkilauan yang menampilkan ilustrasi komet kartun. Ia menyemprotkan sedikit ke udara dekat jendela. Humberto langsung bereaksi. Kuda nil itu berdiri (sebuah proses yang melibatkan banyak goyangan dan suara decitan basah), berjalan beberapa langkah lebih dekat ke rumah, dan mengeluarkan suara *snuffle* panjang penuh penghargaan.
+
+"Jadi... kau suka ini?" gumam Pak Sobirin pada dirinya sendiri, memegang botol Amilum Angkasa seolah itu adalah kunci alam semesta. "Debu meteorit... menarik perhatian kuda nil? Siapa sangka?" Logika mulai menyerah pada absurditas situasi. Mungkin iklan itu tidak sepenuhnya bohong. Mungkin debu meteorit itu benar-benar berasal dari asteroid yang pernah melewati rawa purba tempat nenek moyang Humberto biasa berendam.
+
+## Diplomasi Antarspesies dan Bendera Semaphore
+
+Berita tentang kehadiran Humberto menyebar lebih cepat daripada gosip terbaru tentang siapa yang diam-diam menanam kangkung di taman kota. Para tetangga berkumpul di depan pagar rumah Pak Sobirin, berbisik-bisik dan mengambil foto dengan ponsel mereka. Pak Jajang, sang mantan pesulap, mencoba menghibur Humberto dengan trik kartu menggunakan daun kubis, yang hanya membuat Humberto menatapnya dengan tatapan menghakimi sebelum kembali mengunyah rumput.
+
+Bu Tumini, tetangga sebelah yang berkomunikasi secara eksklusif melalui bendera semaphore dari balkon lantai duanya, mulai mengirimkan serangkaian sinyal yang rumit. Pak Sobirin, yang pernah mencoba mempelajari kode semaphore dari buku bekas perpustakaan keliling (karena penasaran dengan pesan Bu Tumini yang biasanya berkisar antara "harga telur naik lagi" atau "kucing saya mencuri kaus kaki saya"), berusaha menerjemahkannya.
+
+"K... U... D... A... N... I... L... M... I... N... T... A... S... E... L... A... I... R... O... T... I... ?" Pak Sobirin mengerutkan kening. "Kuda nil minta selai roti? Itu tidak mungkin benar." Ia mencoba membaca lagi sinyal bendera yang berkibar-kibar energik. "Atau... K... U... D... A... N... I... L... M... E... N... Y... U... K... A... I... S... E... T... R... I... K... A... M... U... ?"
+
+Yang ini terdengar lebih masuk akal dalam konteks absurd saat ini. Pak Sobirin balas berteriak ke arah Bu Tumini, "Bu! Apa benar dia suka setrika saya?"
+
+Bu Tumini berhenti mengibarkan bendera sejenak, lalu mengangkat bahu dengan gaya semaphore yang khas (kedua bendera diturunkan dengan lesu), sebelum melanjutkan dengan serangkaian kibaran baru yang Pak Sobirin terjemahkan sebagai: "M... U... N... G... K... I... N... A... R... O... M... A... N... Y... A... A... T... A... U... W... A... R... N... A... B... I... R... U... N... Y... A... S... A... N... G... A... T... M... E... N... E... N... A... N... G... K... A... N... ?"
+
+Warna biru? Menenangkan? Untuk kuda nil? Pak Sobirin menatap Setrika Kilat 9000 yang masih berkedip-kedip manja di tempatnya. Lampu LED birunya memang memancarkan cahaya yang stabil dan menenangkan, jika kau adalah penggemar berat estetika fiksi ilmiah tahun 80-an. Mungkin Humberto adalah penggemar berat estetika fiksi ilmiah tahun 80-an. Siapa yang tahu apa yang ada di pikiran seekor kuda nil?
+
+Situasi ini membutuhkan diplomasi tingkat tinggi, atau setidaknya, tingkat absurditas tinggi. Pak Sobirin memutuskan untuk mencoba berkomunikasi langsung. Ia mengambil Setrika Kilat 9000 (yang terasa sedikit hangat dan berdengung puas di tangannya) dan membawanya ke pintu belakang. Humberto langsung memperhatikan. Matanya yang kecil terpaku pada perangkat biru mengkilap itu. Ia mengambil langkah maju lagi, begitu dekat sehingga Pak Sobirin bisa mencium bau lumpur sungai dan rumput yang baru dikunyah.
+
+"Kau... suka ini?" Pak Sobirin bertanya, mengangkat setrika sedikit.
+
+Humberto mengeluarkan suara *grunt* rendah yang terdengar... setuju? Lalu, ia melakukan sesuatu yang tak terduga. Ia menundukkan kepalanya yang besar dan dengan lembut menyenggol Setrika Kilat 9000 dengan moncongnya yang basah. Lampu LED setrika itu tiba-tiba berkedip lebih cepat, hampir gembira, dan mengeluarkan serangkaian bunyi *bip-bup* elektronik yang belum pernah didengar Pak Sobirin sebelumnya.
+
+## Negosiasi Uap dan Kekusutan Eksistensial (Kain)
+
+Ternyata, Humberto si Kuda Nil bukan hanya tertarik pada aroma Amilum Angkasa atau cahaya biru Setrika Kilat 9000. Ia memiliki apresiasi yang mendalam terhadap *konsep* penyetrikaan itu sendiri. Melalui serangkaian interaksi yang semakin aneh – Humberto akan mengarahkan moncongnya ke tumpukan pakaian kotor Pak Sobirin, lalu ke setrika, lalu mengeluarkan *grunt* penuh harap – Pak Sobirin mulai memahami (atau setidaknya, menafsirkan secara kreatif) keinginan sang tamu tak diundang. Humberto ingin... sesuatu disetrika.
+
+Tapi apa? Pak Sobirin mencoba menyetrika sehelai daun pisang besar yang dibawa Humberto dari suatu tempat. Hasilnya kurang memuaskan; daun itu menjadi layu dan sedikit hangus. Ia mencoba menyetrika selembar kain lap tua. Humberto hanya mendengus tak tertarik. Frustrasi mulai merayapi Pak Sobirin. Obsesinya terhadap kerapian kini berbenturan dengan kehadiran makhluk besar yang tampaknya memiliki standar kerapiannya sendiri yang tak terduga.
+
+"Apa maumu sebenarnya?" seru Pak Sobirin pada suatu sore, sambil memegang Setrika Kilat 9000 yang kini terasa seperti tongkat komando dalam negosiasi antarspesies yang absurd ini.
+
+Humberto merespons dengan berjalan ke arah kolam ikan koi kecil (yang ikannya sudah dievakuasi ke dalam ember besar di ruang tamu) dan mencelupkan moncongnya, lalu mengangkatnya, membiarkan air menetes ke tanah. Kemudian ia menatap Pak Sobirin, lalu ke setrika.
+
+Sebuah ide gila melintas di benak Pak Sobirin. "Kau ingin... aku menyetrika air?"
+
+Humberto mengeluarkan suara *rumble* panjang yang terdengar seperti persetujuan antusias. Menyetrika air. Tentu saja. Kenapa tidak terpikirkan sebelumnya? Ini Kelurahan Suka Mundur, tempat sungai kadang mengalir menyamping. Menyetrika air mungkin adalah hal paling normal yang terjadi minggu ini.
+
+Masalahnya adalah, bagaimana cara menyetrika air? Setrika Kilat 9000 dirancang untuk kain, bukan cairan. Pak Sobirin mencoba mendekatkan setrika panas ke permukaan air di kolam. Uap mengepul hebat, dan Humberto tampak sangat senang, berguling-guling kecil di halaman (sebuah pemandangan yang agak merusak petak bunga anyelir). Tapi airnya sendiri tidak tampak lebih "rapi".
+
+Pak Jajang, yang masih mengintai dari balik pagar, menawarkan solusi. "Pak Sobirin, coba gunakan kanvas! Kanvas tahan air! Setrika kanvas yang basah!"
+
+Ide itu cukup gila untuk dicoba. Pak Sobirin menemukan selembar kanvas lukis tua di gudang. Ia merendamnya di kolam, lalu membentangkannya di atas papan setrika darurat yang dibuat dari dua bangku plastik dan selembar triplek. Dengan Setrika Kilat 9000 di pengaturan uap maksimal dan Amilum Angkasa disemprotkan secukupnya (untuk efek dramatis, dan karena Humberto tampak menyukainya), Pak Sobirin mulai "menyetrika air" di atas kanvas.
+
+Uap mengepul seperti di pemandian air panas pribadi. Desisan setrika berpadu dengan *grunt* puas Humberto. Lampu biru Setrika Kilat 9000 bersinar terang, memproyeksikan pola-pola aneh ke langit-langit teras. Anehnya, proses itu terasa... memuaskan. Ada semacam ketenangan dalam melakukan tindakan yang sama sekali tidak berguna namun disaksikan dengan penuh apresiasi oleh seekor kuda nil. Pak Sobirin merasa seperti sedang melakukan ritual kuno yang maknanya telah lama hilang, kecuali bagi partisipan berkulit tebal di halaman belakangnya.
+
+## Kepergian Humberto dan Warisan Setrika
+
+Prosesi "menyetrika air" berlangsung selama tiga hari tiga malam. Pak Sobirin, didorong oleh kombinasi aneh antara kewajiban absurd dan semacam ikatan aneh dengan Humberto (dan mungkin sedikit efek halusinogenik dari menghirup terlalu banyak uap Amilum Angkasa), terus menyetrika kanvas basah tersebut. Para tetangga bergantian membawakan makanan dan minuman, menyaksikan ritual aneh itu dengan campuran antara kebingungan dan kekaguman. Bu Tumini bahkan mengibarkan bendera yang membentuk gambar hati kecil.
+
+Pada pagi hari keempat, saat matahari terbit mewarnai langit Kelurahan Suka Mundur dengan nuansa jingga dan ungu yang surealis, Humberto tampak gelisah. Ia berhenti mengeluarkan *grunt* puasnya. Ia berjalan mondar-mandir di halaman, sesekali menatap ke arah Setrika Kilat 9000, lalu ke arah jalanan di depan rumah. Pak Sobirin menghentikan penyetrikaannya.
+
+"Ada apa, Humberto?" tanyanya lembut. Setrika di tangannya terasa dingin untuk pertama kalinya dalam beberapa hari.
+
+Humberto mendekat, menyenggol Setrika Kilat 9000 sekali lagi dengan moncongnya, lalu mengeluarkan suara *snort* lembut yang terdengar seperti ucapan terima kasih, atau mungkin selamat tinggal. Kemudian, dengan keanggunan yang mengejutkan untuk makhluk seukurannya, ia berbalik dan berjalan keluar dari halaman belakang Pak Sobirin (yang pagarnya entah bagaimana terbuka sedikit), menyusuri jalanan kelurahan yang sepi, dan menghilang di tikungan dekat warung Pak Jajang. Sama misteriusnya dengan kedatangannya.
+
+Keheningan yang ditinggalkan terasa aneh. Halaman belakang tampak terlalu kosong, terlalu rapi (kecuali jejak kaki besar dan beberapa tanaman yang penyet). Pak Sobirin berdiri termangu, memegang Setrika Kilat 9000. Perangkat itu kini sunyi, lampu birunya berkedip dengan ritme normal yang membosankan.
+
+Kehidupan di Kelurahan Suka Mundur perlahan kembali normal, atau setidaknya, kembali ke tingkat keanehan standarnya. Sungai mulai mengalir maju lagi (kebanyakan). Pak Jajang kembali menjual mie setengah matang dan trik kartu kubisnya. Bu Tumini kembali mengirimkan pesan semaphore tentang harga cabai dan perilaku mencurigakan seekor tupai lokal.
+
+Namun, sesuatu telah berubah. Pak Sobirin masih menyetrika, tentu saja. Obsesinya tidak hilang. Tapi kini ada nuansa berbeda dalam rutinitasnya. Ia masih menggunakan Setrika Kilat 9000, namun setrika itu tidak pernah sama lagi. Kadang-kadang, di tengah malam, setrika itu akan mengeluarkan dengungan rendah yang aneh, dan lampu birunya akan berkedip dengan pola yang mengingatkan Pak Sobirin pada *grunt* puas Humberto. Dan setiap kali Pak Sobirin menggunakan Amilum Angkasa, ia bersumpah bisa mencium sedikit aroma lumpur sungai dan kepuasan seekor mamalia air besar.
+
+Ia tidak pernah tahu pasti mengapa Humberto datang atau mengapa ia pergi. Apakah itu karena debu meteorit? Cahaya biru? Kebutuhan mendesak untuk menyaksikan air disetrika? Mungkin tidak ada jawaban yang masuk akal. Mungkin memang tidak perlu ada. Kadang-kadang, seekor kuda nil muncul di halaman belakang Anda karena setrika Anda memancarkan getaran yang tepat, dan itu saja. Di Kelurahan Suka Mundur, itu sudah cukup masuk akal. Pak Sobirin menyimpan sehelai kanvas yang sedikit gosong dan berbau aneh sebagai kenang-kenangan, bukti absurd bahwa persahabatan (atau setidaknya, saling pengertian yang aneh) bisa terjalin antara seorang pria, setrika canggihnya, dan seekor kuda nil yang menghargai kerapian cair. Ia bahkan mulai meninggalkan semangkuk kecil air di dekat jendela setiap malam Selasa, kalau-kalau Humberto memutuskan untuk mampir lagi, mungkin untuk sesi penyetrikaan air berikutnya.
+
+---
+**Illustration:** "A slightly bewildered middle-aged Indonesian man (Pak Sobirin) hesitantly aiming a futuristic, glowing blue steam iron (Setrika Kilat 9000) towards a large, damp canvas spread over makeshift sawhorses in his backyard. A massive, contented hippopotamus (Humberto) sits nearby, watching the steaming canvas with serene focus, surrounded by slightly trampled flowerbeds and curious neighbours peeking over the fence, including one neighbour waving semaphore flags from a balcony."

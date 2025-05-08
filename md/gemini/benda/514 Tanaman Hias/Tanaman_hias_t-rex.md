@@ -1,0 +1,78 @@
+# Ketika Dinosaurus Menjadi Kritikus Flora Kompleks Permata
+
+Di sudut Kota Depok yang biasanya tenang, di mana drama terbesar biasanya berkisar pada siapa yang memarkir mobilnya terlalu mepet pagar atau arisan RT mana yang menyajikan kue lapis paling legit, sebuah peristiwa yang agak janggal—bahkan untuk standar Depok—telah terjadi. Seekor Tyrannosaurus Rex, lengkap dengan gigi-gigi mengesankan dan lengan depan yang tampak kurang berguna secara fungsional, entah bagaimana telah menjadikan Kompleks Permata Indah Lestari sebagai tempat tinggal barunya. Anehnya, alih-alih menimbulkan kepanikan massal dan kehancuran properti yang diharapkan dari makhluk prasejarah sebesar itu, dinosaurus ini, yang kemudian oleh anak-anak kompleks diberi nama tidak resmi "Reksa", tampaknya lebih tertarik pada koleksi tanaman hias warga.
+
+## Babak Pertama: Kedatangan Tamu Tak Diundang (dan Bersisik)
+
+Semua bermula pada suatu Selasa pagi yang cerah, hari di mana biasanya Pak Broto, pensiunan pegawai arsip nasional yang kini mendedikasikan hidupnya pada Aglaonema, sedang melakukan ritual pemupukan mingguannya. Tiba-tiba, bumi bergetar sedikit, bukan getaran gempa tektonik biasa yang kadang menyapa warga Jabodetabek, melainkan getaran ritmis yang diikuti suara "DUK... DUK... DUK..." yang semakin keras. Pak Broto, mengira itu adalah truk pengangkut galon air isi ulang ukuran jumbo yang baru, hanya menggerutu pelan tentang jalanan kompleks yang semakin rusak.
+
+Namun, suara itu berhenti tepat di depan rumahnya. Ketika Pak Broto mendongak dari pot Aglaonema 'Bidadari Senja'-nya, pandangannya bertemu dengan sepasang mata reptil sebesar piring makan, bertengger di atas moncong penuh gigi yang tampak bisa menelan mobil Avanza dalam sekali gigit. Reksa, sang T-Rex, berdiri menjulang di atas pagar betis rumah Pak Broto, kepalanya sedikit miring seolah sedang mengagumi—atau mungkin menilai—koleksi tanaman hiasnya.
+
+Pak Broto, bukannya berteriak atau pingsan seperti yang mungkin diharapkan dalam film-film monster murahan (mungkin seperti sekuel terbaru 'Petualangan Sherina Mencari Godzilla'), malah mengerutkan kening. "Hati-hati, Mas Dino," katanya, secara refleks. "Itu Aglaonema 'Lipstik Siam Aurora' saya lagi sensitif daunnya."
+
+Reksa mengeluarkan suara geraman rendah, yang anehnya tidak terdengar mengancam, melainkan lebih seperti dengkuran seekor kucing raksasa yang sedang mempertimbangkan pilihan menu sarapan—atau dalam kasus ini, estetika hortikultura. Dinosaurus itu kemudian dengan hati-hati (sejauh T-Rex bisa berhati-hati) melangkahi pagar, mendaratkan kakinya yang besar di halaman rumput Pak Broto yang terawat sempurna, nyaris tidak menyenggol pot-pot terakota kesayangannya.
+
+Berita tentang 'tamu baru' ini menyebar lebih cepat daripada gosip terbaru tentang artis yang baru bercerai. Kepanikan awal tentu saja ada. Beberapa warga sempat menelpon nomor darurat, tetapi operator tampaknya mengira itu adalah laporan tentang biawak terlalu besar atau prank dari acara televisi 'Uka-Uka Dunia Lain Versi Reboot'. Satpam kompleks, Pak Ujang, yang biasanya gagah berani menghadapi maling jemuran, hanya bisa bersembunyi di pos satpam sambil gemetar memeluk termos kopinya.
+
+Namun, hari berganti hari, dan Reksa tidak menunjukkan tanda-tanda agresif. Ia hanya berkeliling kompleks dengan langkah beratnya, mengendus-endus berbagai tanaman hias dengan minat yang tampak tulus. Kadang ia akan berhenti lama di depan sebuah pot Sansevieria, mengeluarkan suara geraman apresiatif. Di lain waktu, ia akan mendengus kecewa pada deretan pot Kaktus Koboi yang dianggapnya kurang memiliki 'karakter'.
+
+## Babak Kedua: Selera Sang Tiran Kadal
+
+Warga Kompleks Permata Indah Lestari, yang pada dasarnya adalah orang-orang praktis dan mudah beradaptasi (terutama setelah bertahun-tahun menghadapi banjir tahunan dan kenaikan harga cabai), mulai menerima kehadiran Reksa. Mereka bahkan mulai menafsirkan geraman dan gerakannya. Geraman rendah berarti 'lumayan', dengusan keras berarti 'tidak impresif', dan ayunan ekor lembut (yang harus dihindari jika tidak ingin terlempar ke atap tetangga) dianggap sebagai pujian tertinggi.
+
+Pak Broto, khususnya, mengembangkan semacam hubungan rivalitas-profesional dengan Reksa. Ia merasa tertantang oleh standar estetika dinosaurus tersebut. "Lihat itu," gumamnya pada Bu Retno, tetangga sebelahnya yang sedang menyiram Koleus warna-warni dengan gayung berbentuk kepala bebek. "Dia mendengus pada Anthurium 'Gelombang Cinta' saya! Apa dia tidak tahu betapa sulitnya merawat daunnya agar tetap mengkilap tanpa pestisida kimia?"
+
+Bu Retno, seorang wanita paruh baya yang optimis dan selalu bersemangat mencoba hal baru (termasuk resep 'rendang jengkol kuah santan kelapa muda'), justru melihat peluang. "Mungkin Reksa seleranya unik, Pak Broto. Mungkin dia suka yang aneh-aneh!"
+
+Sejak saat itu, Bu Retno mulai bereksperimen. Ia menanam tanaman karnivora Kantong Semar di pot bekas kaleng biskuit Khong Guan, mencoba menyilangkan bunga Mawar dengan Kembang Sepatu (hasilnya adalah tanaman berduri dengan bunga berwarna lumpur yang agak menyedihkan), dan bahkan mulai menyiram tanamannya dengan air bekas cucian beras yang dicampur sedikit terasi, berharap aroma uniknya akan menarik perhatian Reksa.
+
+Oh, dan Bu Retno memiliki sebuah benda pusaka keluarga yang aneh: sebuah alat penyiram tanaman yang terbuat dari helm astronot bekas (entah bagaimana kakeknya mendapatkannya, ceritanya selalu berubah setiap kali ditanya). Helm itu, dengan visornya yang agak retak dan stiker bendera merah putih kecil di sisinya, diisi air melalui lubang leher dan disiramkan melalui lubang-lubang kecil yang dibor di bagian atasnya. Bu Retno bersumpah bahwa air yang disiramkan dari helm itu memiliki 'energi kosmik' yang membuat tanamannya tumbuh lebih... eksentrik. Pak Broto hanya memutar bola matanya setiap kali Bu Retno muncul dengan 'Gembor Spasi'-nya itu. (Saya sendiri, sebagai narator yang berusaha objektif, merasa perlu mencatat bahwa helm itu memang terlihat mencurigakan, mungkin radiasi sisa atau semacamnya?)
+
+Reksa, sementara itu, mulai menunjukkan preferensi yang lebih spesifik. Ia sering terlihat mondar-mandir di dekat toko tanaman 'Flora Fauna Sentosa' di ujung jalan kompleks, mengendus-endus tumpukan Monstera Deliciosa biasa dengan ekspresi (sejauh wajah T-Rex bisa berekspresi) kerinduan yang mendalam. Ia bahkan pernah meninggalkan jejak kaki raksasa tepat di depan etalase yang memajang foto *Monstera Deliciosa Variegata* yang harganya setara dengan uang muka rumah tipe 36. Para warga mulai berbisik, mungkinkah Reksa sedang mencari sesuatu? Sebuah tanaman legendaris? *The One Plant to Rule Them All*?
+
+## Babak Ketiga: Kompetisi Hortikultura Prasejarah
+
+Gagasan ini tercetus saat rapat RT bulanan, di sela-sela pembahasan iuran sampah dan jadwal ronda malam. "Bagaimana kalau kita adakan lomba tanaman hias?" usul Pak RT Suryadi, seorang pria dengan kumis melintang yang selalu berusaha mencari solusi damai untuk setiap masalah (termasuk keberadaan T-Rex di wilayahnya). "Dan jurinya... ya, Reksa sendiri!"
+
+Usul ini disambut dengan antusiasme yang campur aduk. Ada yang menganggapnya gila, ada yang menganggapnya jenius. Tapi, mengingat Reksa tampaknya adalah satu-satunya makhluk di kompleks yang benar-benar peduli pada kualitas tanaman hias (selain Pak Broto, tentu saja), ide itu akhirnya disetujui.
+
+Maka, dimulailah persiapan 'Kompetisi Tanaman Hias Piala Reksa Ke-1'. Aturannya sederhana: setiap warga boleh mendaftarkan satu tanaman terbaiknya. Penjurian akan dilakukan oleh Reksa di lapangan voli kompleks pada hari Minggu pagi. Kriteria penilaian? Tidak ada yang tahu pasti, tapi semua berasumsi itu ada hubungannya dengan geraman, dengusan, dan ayunan ekor.
+
+Persaingan menjadi sengit. Pak Broto memoles daun-daun Aglaonema 'Ratu Permata'-nya hingga berkilau seperti cermin, menyanyikan lagu keroncong lembut untuknya setiap malam. Bu Retno, dengan 'Gembor Spasi' andalannya, menyiram tanaman hasil silangan anehnya (yang kini mulai menumbuhkan tentakel kecil berwarna ungu) dengan ramuan air beras, terasi, dan sedikit serbuk kopi luwak sisa kemarin. Warga lain tak mau kalah. Ada yang membawa Kaktus Centong raksasa yang dihiasi lampu kelap-kelip, ada yang menampilkan Bonsai Beringin yang dibentuk menyerupai Monas, bahkan ada anak remaja iseng yang mendaftarkan pot berisi rumput liar dengan label 'Tanaman Konsep Minimalis Post-Ironik'.
+
+Pada hari H, lapangan voli dipenuhi warga dan pot tanaman. Reksa tiba tepat waktu, langkah kakinya membuat ring basket bergetar pelan. Ia berjalan di antara barisan pot, mengendus, menggeram, dan sesekali mendengus. Suasana tegang. Pak Broto menahan napas saat Reksa mendekati Aglaonema-nya. Sang T-Rex mengendus dalam-dalam, lalu... mengeluarkan geraman rendah yang panjang dan penuh penghargaan. Pak Broto hampir menangis haru.
+
+Namun, kejutan terjadi ketika Reksa sampai di depan tanaman Bu Retno. Tanaman aneh dengan tentakel ungu itu tampak berdenyut pelan di bawah siraman terakhir dari 'Gembor Spasi'. Reksa mendekat, moncongnya hampir menyentuh daun teratas. Tiba-tiba, ia meraung keras, bukan raungan marah, tapi raungan yang terdengar seperti... penemuan! Ia mengayunkan ekornya dengan gembira (membuat beberapa warga terpaksa melompat menghindar).
+
+Semua orang bingung. Tanaman Bu Retno jelas bukan *Monstera Deliciosa Variegata Ultra Platinum* yang legendaris itu. Bahkan tidak mirip Monstera sama sekali. Lalu apa yang membuat Reksa begitu gembira?
+
+Saat itulah, dari dalam 'Gembor Spasi' Bu Retno yang kini kosong, jatuh selembar daun kering. Daun itu besar, berlubang-lubang khas, dengan pola belang putih kehijauan yang samar namun jelas. Itu adalah daun *Monstera Deliciosa Variegata*. Bukan yang *Ultra Platinum* memang, mungkin hanya varietas biasa yang kebetulan daunnya rontok dan entah bagaimana masuk ke dalam helm astronot itu saat Bu Retno terakhir kali membersihkan gudang.
+
+Reksa melihat daun itu, lalu melihat tanaman Bu Retno, lalu melihat daun itu lagi. Ia tampak berpikir keras (proses yang melibatkan sedikit kedipan mata lambat dan gerakan rahang yang nyaris tak terlihat). Kemudian, ia mengambil daun kering itu dengan ujung giginya yang paling kecil, dengan sangat hati-hati, dan meletakkannya di atas pot tanaman Bu Retno, seolah itu adalah mahkota. Ia kemudian mengeluarkan suara geraman lembut yang panjang, menatap Bu Retno, lalu menatap kerumunan.
+
+Pak RT Suryadi, dengan kepekaan sosialnya yang tinggi, segera mengumumkan, "Dan pemenangnya adalah... Tanaman Eksperimental Ibu Retno, yang telah dianugerahi Daun Kehormatan oleh Juri kita!" Tepuk tangan meriah (dan sedikit bingung) membahana.
+
+## Babak Keempat: Upaya Penangkapan yang Kurang Canggih
+
+Tentu saja, keberadaan T-Rex di tengah pemukiman padat penduduk tidak luput dari perhatian pihak berwenang di luar kompleks. Setelah laporan awal yang dianggap prank, beberapa foto dan video Reksa yang sedang 'menilai' tanaman mulai viral di grup WhatsApp lintas kota. Akhirnya, sebuah tim khusus dibentuk—gabungan antara petugas Balai Konservasi Sumber Daya Alam (BKSDA), beberapa anggota TNI yang tampak bingung harus membawa senjata apa, dan seorang ahli paleontologi paruh baya yang lebih bersemangat untuk mengambil sampel liur daripada menangkap dinosaurusnya.
+
+Rencana penangkapan mereka, sejujurnya, kurang mengesankan. Mereka mencoba memancing Reksa dengan sebuah truk penuh daging sapi mentah (Reksa hanya mengendusnya dengan jijik, tampaknya ia sudah beralih ke diet nabati, atau setidaknya sangat pemilih soal daging). Mereka mencoba menembakkan jaring raksasa dari helikopter (jaringnya tersangkut di antena parabola rumah Pak Haji Lulung dan baru bisa dilepaskan setelah tiga hari). Upaya paling ambisius adalah menggunakan 'senapan bius dosis gajah super', namun pelurunya memantul dari sisik tebal Reksa dan malah mengenai mobil operasional tim, membuat sopirnya tertidur pulas selama delapan jam.
+
+Warga Kompleks Permata Indah Lestari, yang kini sudah menganggap Reksa sebagai bagian dari komunitas (meskipun bagian yang sangat besar dan berpotensi merusak fondasi rumah), merasa tidak tega. Mereka mulai melakukan sabotase kecil-kecilan terhadap upaya penangkapan. Ada yang 'tidak sengaja' menyiram jalanan di depan tim penangkap hingga licin, ada yang memberi informasi arah yang salah ("Reksa tadi lari ke arah Stasiun Depok Baru, Pak! Katanya mau naik KRL!"), dan Bu Retno bahkan mencoba menawarkan 'kopi energi kosmik' (kopi yang diseduh dengan air dari Gembor Spasi) kepada anggota tim, yang untungnya mereka tolak dengan sopan.
+
+Puncak upaya penangkapan terjadi ketika tim memutuskan untuk menggunakan strategi pengepungan. Mereka mengepung lapangan voli tempat Reksa sedang bersantai (tampaknya sedang merenungkan perbedaan tekstur daun Calathea dan Maranta). Saat itulah Reksa, mungkin merasa terganggu dari kontemplasi hortikulturanya, melakukan sesuatu yang tak terduga.
+
+Dengan beberapa geraman komando yang aneh, ia mulai mengais tanah di tepi lapangan dengan cakarnya yang besar. Lalu, ia menunjuk ke arah rumpun bambu kuning yang tumbuh liar di dekat pos satpam. Pak Broto, yang entah kenapa merasa paling memahami 'bahasa' Reksa, berteriak, "Dia... dia mau kita menanam bambu! Cepat, gali rumpunnya!"
+
+Dengan kerja sama warga yang spontan (dan sedikit panik), rumpun-rumpun bambu itu digali dan ditanam membentuk barikade di sekeliling lapangan. Ajaibnya (atau mungkin karena pengaruh 'energi kosmik' dari Gembor Spasi Bu Retno yang kebetulan diletakkan di dekat situ), bambu-bambu itu tumbuh dengan kecepatan luar biasa, membentuk dinding hijau yang tebal dan rapat dalam hitungan menit. Tim penangkap hanya bisa melongo melihat benteng bambu instan yang muncul di depan mata mereka. Upaya penangkapan pun gagal total.
+
+## Babak Kelima: Simbiosis Mutualisme Suburban
+
+Sejak insiden barikade bambu itu, pihak berwenang tampaknya menyerah (atau mungkin kehabisan anggaran). Reksa diterima sepenuhnya sebagai warga kehormatan Kompleks Permata Indah Lestari. Ia tidak pernah menemukan *Monstera Deliciosa Variegata Ultra Platinum* impiannya, tapi ia tampak cukup puas menjadi kurator tidak resmi taman-taman kompleks.
+
+Ia bahkan 'membantu' warga. Jika ada tanaman yang layu, ia akan menggeram sedih di depannya sampai pemiliknya merasa bersalah dan merawatnya lebih baik. Jika ada yang mencoba mencuri pot bunga (sebuah kejahatan serius di kompleks ini), raungan peringatan Reksa sudah cukup untuk membuat pelaku lari tunggang langgang, meninggalkan sandal jepitnya.
+
+Pak Broto masih terus berusaha mengesankan Reksa dengan Aglaonema varietas terbaru. Bu Retno terus bereksperimen dengan tanaman aneh dan Gembor Spasinya, sesekali menghasilkan bunga yang bisa menyala dalam gelap atau daun yang beraroma seperti roti bakar. Hidup di Kompleks Permata Indah Lestari memang menjadi sedikit lebih aneh, tapi juga, entah bagaimana, lebih berwarna. Dan semua setuju, setidaknya Reksa adalah tetangga yang lebih tenang daripada keluarga di Blok C yang suka menyetel karaoke dangdut koplo sampai jam 3 pagi. Mungkin, hanya mungkin, seekor T-Rex kritikus tanaman hias adalah apa yang dibutuhkan Depok selama ini. Atau mungkin juga tidak. Sulit untuk memastikannya.
+
+---
+**Illustration:** "A slightly overweight T-Rex wearing reading glasses perched precariously on its snout, carefully sniffing a prize-winning Aglaonema plant held proudly by a grumpy Indonesian retiree in a batik shirt, set against a backdrop of a typical suburban Indonesian housing complex with mismatched potted plants everywhere. In the background, another neighbor cheerfully waters a bizarre, tentacled purple plant using a watering can made from an old astronaut helmet."

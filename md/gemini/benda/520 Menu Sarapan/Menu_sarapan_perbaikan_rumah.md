@@ -1,0 +1,64 @@
+# Saga Mesin Pembuat Harmoni Dan Omelet Kosmik
+
+Glumbo Fimblewidget menatap Mesin Pembuat Harmoni Sprocket Mark VII dengan tatapan yang biasanya hanya diperuntukkan bagi politisi yang menjelaskan kebijakan pajak baru atau kucing yang baru saja menjatuhkan vas pusaka dari rak paling atas. Mesin itu, sebuah gumpalan logam berwarna ungu pudar dengan lebih banyak kenop, antena berkedip, dan pipa meliuk daripada yang dianggap wajar oleh hukum fisika lokal, mengeluarkan suara dengungan rendah yang tidak menyenangkan. Dengungan itu memiliki kualitas yang membuat gigi geraham bergetar dan gambar-gambar di dinding sedikit miring ke kiri setiap tiga setengah detik. Ini, Glumbo tahu, adalah Tanda Awal Ketidakstabilan Sprocket Fase-Tiga. Manualnya bilang begitu, di suatu tempat antara diagram skematik yang tampak seperti spageti yang dilempar ke dinding dan bab berjudul "Apa yang Harus Dilakukan Jika Mesin Anda Mengembangkan Kesadaran dan Menuntut Hak Pilih".
+
+Pagi itu dimulai seperti biasa di Floompsburg: dengan matahari terbit dalam spektrum warna yang sedikit salah (hari ini nuansa hijau limau dan magenta) dan koran pagi dikirim oleh elang botak pensiunan yang masih berpikir dia bekerja untuk dinas pos rahasia. Masalahnya dimulai ketika Glumbo mencoba membuat secangkir teh. Alih-alih air panas, tekonya mengeluarkan semburan singkat confetti dan suara terompet pesta. Gejala klasik gangguan medan harmoni lokal, disebabkan, tentu saja, oleh Sprocket Harmonizer yang rewel. Tugas utama alat itu, sejauh yang Glumbo pahami dari brosur penjualan yang penuh kata sifat muluk, adalah untuk "menyelaraskan frekuensi vibrasi domestik untuk ketenangan optimal dan pencegahan anomali kuantum minor". Saat ini, ia tampaknya lebih tertarik untuk *menciptakan* anomali kuantum minor, dan mungkin beberapa yang mayor sebagai bonus.
+
+## Sarapan Darurat dan Manual Laknat
+
+Menyadari bahwa memperbaiki Mesin Pembuat Harmoni dengan perut kosong adalah resep bencana (manual halaman 347, sub-bagian D, secara khusus memperingatkan terhadap "operasi sprocket saat hipoglikemik"), Glumbo memutuskan untuk memesan sarapan. Mengingat kondisi dapurnya yang tidak kooperatif (berkat Harmonizer, kulkasnya sekarang hanya mau terbuka jika Anda menyanyikan lagu kebangsaan Mongolia mundur), ia beralih ke aplikasi pengiriman makanan favoritnya: ProntoPangan Kuantum.
+
+ProntoPangan Kuantum terkenal karena dua hal: kecepatan pengiriman yang secara harfiah menentang hukum kausalitas, dan kecenderungan mereka untuk menafsirkan pesanan dengan tingkat presisi yang menakutkan dan seringkali tidak nyaman. Glumbo, masih sedikit terguncang oleh insiden confetti teh, menelusuri menu dengan jari gemetar. Matanya tertuju pada item spesial hari itu: "Omelet Nebula Tiga Warna dengan Taburan Debu Bintang Renyah, disajikan dengan Saus Asteroid Dingin dan Roti Panggang Geometris (Pilih: Segitiga Sama Sisi atau Jajar Genjang Tidak Beraturan)".
+
+"Kedengarannya... substansial," gumam Glumbo. Ia selalu curiga bahwa koki di ProntoPangan Kuantum memiliki akses ke bahan-bahan yang tidak tercantum dalam tabel periodik standar. "Dan 'Saus Asteroid Dingin'? Mungkin rasanya seperti... kekosongan?" Penasaran, dan terlalu lelah untuk berdebat dengan dirinya sendiri tentang implikasi kosmologis dari sarapannya, ia menekan tombol 'Pesan Sekarang'. Aplikasi itu berkedip dengan pesan: "Pesanan Anda sedang diproses melalui lipatan ruang-waktu ke-7. Estimasi kedatangan: 42 detik yang lalu." Glumbo mendesah. Itu normal untuk ProntoPangan Kuantum.
+
+Sambil menunggu sarapannya yang secara teoretis sudah tiba, Glumbo kembali ke musuh bebuyutannya, Sprocket Harmonizer, dan manualnya yang terkenal jahat. Ia membuka halaman acak, berharap mendapatkan pencerahan. Halaman itu berbunyi:
+
+"PERINGATAN: Dalam kasus Ketidakstabilan Sprocket Fase-Tiga, **JANGAN** mencoba menyetel kembali Flange Wobulator Utama menggunakan kunci pas standar. Ini dapat menyebabkan inversi entropi lokal sementara atau, dalam kasus yang jarang terjadi, mengubah semua kaus kaki kiri di rumah menjadi flamingo hidup. Gunakan hanya Pelumas Sinkronisasi Partikel yang Disetujui (Nomor Katalog: GZK-887#b) atau, sebagai alternatif darurat jika terjadi keruntuhan realitas skala kecil, sebuah agen pengikat kental, sangat dingin, dengan asal-usul non-terestrial yang jelas."
+
+Glumbo mengerutkan kening. "Agen pengikat kental, sangat dingin, asal non-terestrial?" gumamnya. "Di mana di Floompsburg aku bisa menemukan itu? Toko 'Perlengkapan Antar Bintang Bob' tutup hari Selasa." Ia membanting manual itu dengan frustrasi, menyebabkan gambar kucing menari hula di dinding miring tiga derajat lagi ke kiri. Dengungan mesin semakin keras, kini disertai suara gemeretak sporadis yang terdengar seperti sekumpulan kelereng dilempar ke dalam mesin cuci berisi kerikil.
+
+## Kedatangan yang Tidak Tepat Waktu (atau Terlalu Tepat?)
+
+Tepat saat Glumbo mempertimbangkan untuk menyerah dan pindah ke dimensi yang hukum fisiknya sedikit lebih bisa diprediksi, bel pintu berbunyi. Bukan bunyi 'ding-dong' yang normal, tentu saja. Berkat Harmonizer, bel pintunya sekarang mengeluarkan suara paus sperma yang sedang bersin. Glumbo membuka pintu dan menemukan sebuah drone pengiriman perak mengambang setinggi mata, dengungan motor antigravitasinya hampir tidak terdengar di atas dengungan Sprocket Harmonizer dari dalam. Di atas drone itu ada sebuah wadah termal besar berlogo ProntoPangan Kuantum.
+
+"Pengiriman untuk Fimblewidget, G.," kata suara mekanis datar dari drone. "Omelet Nebula Tiga Warna. Sesuai spesifikasi temporal. Mohon konfirmasi penerimaan dengan memindai retina Anda pada pemindai ventral drone."
+
+Glumbo membungkuk dan membiarkan sinar laser merah muda lembut memindai matanya. "Diterima," kata drone itu. "Peringatan: Konsumsi Saus Asteroid Dingin dapat menyebabkan efek samping sementara termasuk sensasi ringan terlepas dari garis waktu lokal, keinginan tiba-tiba untuk merajut nebula, atau persepsi warna kesebelas. ProntoPangan Kuantum tidak bertanggung jawab atas paradoks kausalitas yang disebabkan oleh sarapan." Drone itu melesat pergi dengan kecepatan yang membuat udara berdesir.
+
+Glumbo membawa wadah termal itu ke dalam. Aroma aneh namun menggugah selera memenuhi udara – campuran telur gurih, sesuatu yang berbau seperti ozon setelah badai petir, dan aroma dingin yang tak terlukiskan. Ia membuka wadah itu. Di dalamnya, tersaji dengan indah di atas piring keramik berpola quasar, ada sebuah omelet yang memang memiliki tiga warna berbeda – biru kobalt, hijau zamrud, dan kuning matahari – berputar bersama dalam pola spiral yang memukau. Taburan di atasnya berkilauan seperti pecahan kaca kecil. Di sampingnya ada dua potong roti panggang berbentuk jajar genjang yang sempurna, dan sebuah mangkuk kecil berisi cairan kental berwarna biru tua yang memancarkan dingin yang nyata. Saus Asteroid Dingin.
+
+Glumbo menatap saus itu. Kental. Sangat dingin (embun beku terbentuk di sisi mangkuk). Dan mengingat namanya dan reputasi ProntoPangan Kuantum... kemungkinan besar berasal dari luar angkasa. "Agen pengikat kental, sangat dingin, asal non-terestrial," bisiknya, kata-kata dari manual laknat itu bergema di benaknya. Tidak mungkin. Itu terlalu... kebetulan. Terlalu absurd. Bahkan untuk Floompsburg.
+
+## Percobaan Kuliner-Teknis
+
+Mesin Pembuat Harmoni Sprocket memilih momen itu untuk meningkatkan tingkat ancamannya. Dengungannya berubah menjadi raungan bernada tinggi, dan lampu-lampu di rumah mulai berkedip-kedip antara terang benderang dan kegelapan total. Gravitasi lokal juga mulai bertingkah aneh; Glumbo merasa kakinya sesekali terangkat beberapa sentimeter dari lantai sebelum terbanting kembali. Kucing tetangga, Pak Snugglemuffin, yang sedang tidur siang di ambang jendela luar, tiba-tiba melayang naik satu meter, berputar perlahan dengan ekspresi kebingungan murni di wajahnya sebelum jatuh kembali dengan bunyi gedebuk lembut.
+
+"Baiklah, baiklah!" seru Glumbo pada mesin itu. "Tidak perlu dramatis!" Ia menatap Omelet Nebula di tangannya, lalu ke Sprocket Harmonizer yang mengamuk. Pilihan yang mengerikan harus dibuat. Sarapan yang tampak lezat dan berpotensi mengubah persepsi, atau mencoba menggunakan saus salad kosmik untuk memperbaiki alat rumah tangga yang jelas-jelas membenci keberadaannya?
+
+Logika normal akan memilih sarapan. Tapi logika normal sudah lama meninggalkan Floompsburg, mungkin naik bus terakhir menuju Kewarasan dan tidak pernah menoleh ke belakang. Dengan tekad yang lahir dari keputusasaan dan kurang tidur, Glumbo mengambil mangkuk Saus Asteroid Dingin. Dinginnya menusuk menembus sarung tangan oven yang secara naluriah ia pakai.
+
+Ia mendekati Harmonizer yang sekarang bergetar hebat. Manual itu, yang tergeletak terbuka di lantai, sepertinya mengejeknya. Mengabaikan semua naluri bertahan hidup, Glumbo dengan hati-hati menuangkan sedikit saus biru tua yang sangat dingin itu ke celah di dekat Flange Wobulator Utama, tepat di tempat manual menyarankan (atau lebih tepatnya, menyiratkan dalam bahasa teka-teki teknisnya).
+
+Reaksinya seketika dan spektakuler.
+
+Begitu saus menyentuh logam panas mesin, ia tidak mendesis atau menguap. Sebaliknya, ia membeku menjadi lapisan es biru berkilauan yang menyebar dengan cepat, menutupi seluruh Flange Wobulator dalam hitungan detik. Raungan mesin tiba-tiba berhenti, digantikan oleh keheningan yang hampir memekakkan telinga. Lampu-lampu berhenti berkedip dan kembali normal. Gravitasi kembali stabil (Pak Snugglemuffin mendarat dengan selamat di tanah, tampak sedikit kesal). Gambar-gambar di dinding kembali lurus. Bahkan teko di dapur mengeluarkan suara 'klik' yang memuaskan, seolah siap untuk benar-benar merebus air kali ini.
+
+Glumbo berdiri terpaku, mangkuk saus kosong di tangannya. Mesin Pembuat Harmoni Sprocket Mark VII sekarang berdengung lembut, nada yang menenangkan dan harmonis. Lapisan es biru di sekitar Flange Wobulator berkilauan lembut.
+
+"Berhasil," bisik Glumbo tak percaya. "Saus... saus sarapan kosmik... berhasil."
+
+## Epilog: Sarapan yang Tertunda dan Pertanyaan Lebih Lanjut
+
+Dengan krisis yang tampaknya dapat dihindari untuk saat ini, Glumbo akhirnya bisa duduk untuk sarapan. Yah, apa yang tersisa darinya. Omelet Nebula Tiga Warna itu masih tampak mengundang, meskipun sedikit dingin sekarang. Taburan Debu Bintang Renyah ternyata memang renyah, dengan rasa yang mengingatkan pada kayu manis dan lubang hitam mini. Roti panggang jajar genjang itu, anehnya, terasa sangat memuaskan untuk digigit.
+
+Ia mencoba sedikit omelet biru. Rasanya seperti... blueberry dan kemungkinan paralel. Bagian hijau memiliki sedikit rasa mint dan nostalgia untuk masa depan yang tidak pernah terjadi. Kuning terasa seperti lemon dan kepastian matematis. Itu adalah sarapan paling membingungkan dan paling enak yang pernah ia makan.
+
+Saat ia makan, sebuah pikiran mengganggu muncul di benaknya. Manual itu menyebutkan Saus Asteroid Dingin sebagai *alternatif darurat*. Apa Pelumas Sinkronisasi Partikel yang Disetujui (Nomor Katalog: GZK-887#b) itu? Dan yang lebih penting, apakah ProntoPangan Kuantum juga menyediakannya? Mungkin sebagai topping pizza?
+
+Ia juga bertanya-tanya tentang roti panggang geometris itu. Apakah bentuk jajar genjang memiliki sifat aerodinamis yang lebih baik untuk pengiriman kuantum? Atau apakah itu hanya pilihan estetika dari koki antargalaksi? Dan mengapa ia tidak memilih segitiga sama sisi? Apakah itu akan mengubah hasil perbaikan Harmonizer?
+
+Pertanyaan-pertanyaan ini, seperti kebanyakan hal di Floompsburg, mungkin tidak akan pernah terjawab. Glumbo menghabiskan omeletnya, merasa sedikit terlepas dari garis waktu lokal tetapi secara keseluruhan cukup puas. Mesin Pembuat Harmoni berdengung damai di sudut ruangan, lapisan es birunya berkilauan misterius. Untuk saat ini, setidaknya, harmoni telah dipulihkan di rumah Fimblewidget, berkat sarapan paling aneh di alam semesta yang diketahui. Ia hanya berharap efek samping "merajut nebula" tidak muncul saat ia sedang mencoba membayar tagihan listrik. Itu akan sangat canggung.
+
+---
+**Illustration:** "A slightly bewildered man, Glumbo Fimblewidget, wearing oven mitts, cautiously pouring a thick, glowing dark blue sauce from a small bowl onto a complex, bizarre purple machine (the Sprocket Harmonizer) which has blinking lights and pipes. A layer of shimmering blue ice is rapidly forming where the sauce touches the machine. In the background, a cat floats inexplicably outside the window, looking confused. On a nearby table sits a plate with a three-colored swirling omelet (blue, green, yellow) and geometrically shaped toast (parallelograms). The overall style is absurd, slightly retro-sci-fi, and humorous."

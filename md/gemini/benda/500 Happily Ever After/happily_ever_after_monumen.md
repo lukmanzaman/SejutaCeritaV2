@@ -1,0 +1,60 @@
+# Monumen Kebahagiaan Atau Sekadar Sakit Rahang
+
+## Euforia yang Sedikit Berlebihan
+
+Kota Euforia Maksima didirikan di atas sebuah janji—janji yang begitu muluk hingga terasa sedikit lengket jika disentuh terlalu lama: kebahagiaan abadi untuk semua. Ini adalah jenis janji yang biasanya dibuat oleh politisi sebelum pemilihan atau oleh produsen sereal sarapan bergula tinggi. Namun, Euforia Maksima menanggapinya dengan keseriusan yang biasanya hanya diperuntukkan bagi peraturan pajak atau jadwal pembuangan sampah. Puncak dari keseriusan ini adalah peresmian "Monumen Agung Kebahagiaan Abadi", sebuah struktur setinggi gedung pencakar langit yang terbuat dari paduan logam berkilauan yang—menurut brosur resminya—dirancang untuk "memandikan kota dalam aura positif dan senyuman permanen."
+
+Barnaby Quill, seorang pegawai tingkat menengah yang namanya terdengar seperti alat tulis yang sedikit gugup, bekerja di Departemen Pencatatan Kebahagiaan Abadi (DPKA). Pekerjaannya sebagian besar melibatkan formulir. Formulir untuk mendaftarkan tingkat kebahagiaan, formulir untuk melaporkan penurunan kebahagiaan sementara, formulir untuk meminta perpanjangan euforia terjadwal. Monumen baru ini, tentu saja, berarti lebih banyak formulir. Formulir Dampak Monumen Awal, Formulir Penyesuaian Emosi Pasca-Peresmian, dan favorit pribadinya, Formulir Laporan Efek Samping Kebahagiaan Berlebih (FLSEKB).
+
+Sejak Monumen Agung Kebahagiaan Abadi (disingkat MAGKA oleh mereka yang malas atau kehabisan napas) diresmikan dengan pidato berapi-api dari Walikota Prudence Periwinkle—seorang wanita yang senyumnya tampak direkayasa secara struktural—hal-hal aneh mulai terjadi. Bukan aneh dalam artian "alien mendarat dan meminta secangkir teh", tapi aneh dalam artian yang lebih subtil dan mengganggu. Orang-orang mulai tersenyum. Terus-menerus. Bahkan saat membaca berita tentang kenaikan harga properti atau saat ban mobil mereka kempes. Laporan mulai masuk ke DPKA: kasus kram rahang massal, burung-burung kenari bernyanyi dengan volume yang biasanya hanya digunakan oleh penyanyi opera yang sedang marah, dan keluhan bahwa warna merah mawar tetangga tampak "terlalu bersemangat". Di suatu tempat di dasar monumen, tersembunyi di balik panel yang bertuliskan "Jangan disentuh kecuali Anda tahu persis apa yang Anda lakukan, atau setidaknya memiliki firasat yang sangat kuat", terdapat sebuah tombol kecil berlabel "Penyesuaian Tingkat Euforia". Tak seorang pun benar-benar memikirkannya.
+
+## Eskalasi Senyuman dan Misteri Sang Profesor
+
+Seminggu setelah peresmian, Euforia Maksima tidak lagi hanya bahagia; kota itu praktis tenggelam dalam genangan sirup kegembiraan yang lengket. Produktivitas di kantor-kantor anjlok. Sulit untuk berkonsentrasi pada spreadsheet ketika Anda merasa dorongan tak tertahankan untuk memeluk mesin fotokopi dan berterima kasih atas semua salinan yang telah dibuatnya selama bertahun-tahun. Tingkat kecelakaan lalu lintas justru menurun drastis, bukan karena orang lebih berhati-hati, tetapi karena para pengemudi terlalu sibuk melambai riang satu sama lain untuk benar-benar sampai ke tujuan mereka.
+
+Barnaby Quill mendapati tumpukan formulir FLSEKB di mejanya semakin tinggi, membentuk struktur yang secara arsitektural tidak stabil. Laporan-laporan itu semakin aneh: seorang pustakawan dilaporkan tertawa histeris selama tiga jam tanpa henti setelah menemukan kesalahan ketik di kartu katalog; sekelompok akuntan terlihat menari conga spontan di lobi gedung pajak; bahkan kucing-kucing di kota itu tampak mendengkur dengan intensitas yang mengkhawatirkan.
+
+Walikota Periwinkle, dalam konferensi pers harian (yang kini lebih mirip pesta kejutan yang terlalu antusias), meyakinkan publik bahwa ini hanyalah "fase penyesuaian menuju pencerahan emosional kolektif". Di belakang layar, dia menugaskan Barnaby untuk menemukan Profesor Quentin Quibble, otak eksentrik di balik desain monumen. Profesor Quibble, seorang pria yang pakaiannya tampak seperti hasil tabrakan antara lemari pakaian pesulap dan toko barang bekas, telah menghilang tak lama setelah pita peresmian dipotong. Satu-satunya petunjuk adalah serangkaian catatan yang ditinggalkannya di laboratoriumnya yang berantakan: persamaan fisika kuantum yang rumit, diagram gelombang suara, dan coretan-coretan panik tentang "resonansi harmonik tak terduga" dan "kemungkinan efek samping: tawa permanen".
+
+Barnaby, yang tingkat kebahagiaannya sendiri berada pada level "sedikit terganggu tapi masih bisa berfungsi", memulai pencariannya. Dia merasa seperti detektif dalam novel misteri yang ditulis oleh seseorang yang baru saja minum terlalu banyak kopi dan membaca terlalu banyak buku filsafat timur. Dia mewawancarai asisten Profesor Quibble (yang hanya bisa berkomunikasi melalui serangkaian cekikikan), memeriksa cetak biru monumen (yang lebih mirip coretan anak kecil yang sangat berbakat dalam geometri non-Euclidean), dan bahkan mencoba bermeditasi di dekat monumen (yang hanya membuatnya merasa ingin membeli es krim dalam jumlah besar).
+
+## Kebenaran yang Berdengung di Balik Euforia
+
+Pencarian Barnaby akhirnya membawanya ke tempat yang paling tidak terduga: ruang kontrol rahasia di bawah tanah Monumen Agung Kebahagiaan Abadi. Pintu masuknya tersembunyi di balik mesin penjual otomatis yang hanya menjual permen rasa "Optimisme Murni" (yang rasanya mencurigakan seperti jeruk basi). Di dalam, di tengah dengungan rendah dan cahaya berkedip dari panel kontrol yang tampak rumit, duduklah Profesor Quentin Quibble. Dia tidak tampak tercerahkan secara emosional. Dia tampak seperti seseorang yang baru saja menyadari bahwa dia meninggalkan kompor menyala di rumah, dan rumah itu terbuat dari kembang api.
+
+"Ah, Tuan Quill," kata Profesor Quibble, melompat dari kursinya. "Syukurlah Anda di sini! Atau mungkin tidak syukurlah. Tergantung perspektif Anda tentang bencana sonik skala kota."
+
+Dengan serangkaian penjelasan yang campur aduk antara fisika akustik, neurobiologi, dan permintaan maaf yang tulus, Profesor Quibble mengungkapkan kebenaran yang agak kurang muluk di balik "aura positif" monumen. Ternyata, MAGKA bukanlah pemancar energi mistis. Itu adalah generator frekuensi subsonik raksasa. Frekuensi tersebut, yang dirancang dengan cermat (atau begitulah menurutnya), seharusnya merangsang pusat kesenangan di otak, menghasilkan perasaan sejahtera ringan.
+
+"Masalahnya," Quibble melanjutkan, mondar-mandir dengan gugup, "saya... eh... mungkin sedikit salah menghitung amplitudo resonansinya. Dan mungkin lupa memperhitungkan efek gema dari gedung-gedung tinggi. Dan mungkin juga sedikit terlalu bersemangat saat menekan tombol 'Aktifkan' pada hari peresmian."
+
+Intinya: Monumen itu tidak memancarkan kebahagiaan; ia memancarkan gelombang suara tak terdengar yang secara massal memicu pelepasan endorfin, dopamin, dan serotonin dalam dosis yang membuat sebagian besar laboratorium farmasi akan iri. Euforia Maksima tidak sedang mengalami pencerahan; kota itu sedang mengalami overdosis kebahagiaan kolektif yang diinduksi secara sonik.
+
+"Dan tombol 'Penyesuaian Tingkat Euforia' itu?" tanya Barnaby, menunjuk ke arah tombol kecil yang kini tampak jauh lebih signifikan.
+
+"Oh, itu?" Profesor Quibble tampak malu. "Itu bukan untuk *menyesuaikan* tingkat euforia. Itu tombol kalibrasi darurat. Untuk mengembalikan frekuensi ke tingkat aman jika terjadi... yah, jika terjadi *ini*. Saya berencana melakukannya setelah peresmian, tapi saya terganggu oleh parade balon berbentuk emoji tersenyum."
+
+## Mendaki Menara Tawa
+
+Situasinya jelas: mereka harus mencapai tombol kalibrasi itu. Masalahnya, tombol itu tidak terletak di ruang kontrol bawah tanah yang nyaman. Tidak, demi efek dramatis (atau mungkin hanya desain arsitektur yang buruk), tombol itu terletak di puncak menara, di sebelah lampu sorot raksasa yang kini memproyeksikan wajah tersenyum berkedip ke awan.
+
+Perjalanan Barnaby dan Profesor Quibble menuju puncak monumen adalah sebuah epik absurditas. Lift utama macet karena sekelompok warga yang terlalu gembira memutuskan untuk mengadakan pesta dansa dadakan di dalamnya. Tangga darurat dipenuhi orang-orang yang saling berpelukan erat, menciptakan barikade manusia yang penuh kasih sayang namun sangat tidak praktis. Di setiap lantai, mereka menghadapi rintangan baru yang didorong oleh euforia: seorang penjaga keamanan yang mencoba mengajari mereka lagu tentang keindahan formulir birokrasi, sekelompok pemandu sorak yang menyemangati struktur pendukung monumen, dan di satu titik, seekor anjing pudel yang tampaknya sedang mencoba menjelaskan teori relativitas umum kepada pot tanaman.
+
+Sementara itu, di bawah, Walikota Periwinkle, dalam siaran langsung televisi nasional, dengan berani menyatakan bahwa tawa massal dan pelukan spontan adalah "manifestasi tertinggi dari potensi kebahagiaan manusia, sebuah lompatan kuantum dalam evolusi emosional kita!" Kamera menyorot kerumunan yang bergoyang-goyang dengan mata berkaca-kaca.
+
+Akhirnya, dengan napas terengah-engah dan pakaian sedikit acak-acakan (Profesor Quibble kehilangan satu sepatunya karena dipinjam oleh seseorang yang ingin menggunakannya sebagai mikrofon dadakan), mereka mencapai puncak. Di bawah cahaya berkedip dari proyektor wajah tersenyum, tombol kalibrasi itu berkilauan.
+
+Dengan gemetar, Profesor Quibble menekan tombol itu. Dengungan rendah monumen berubah nada, menjadi lebih tenang, lebih lembut.
+
+## Setelah Pesta Kebahagiaan Usai
+
+Perlahan, seperti kabut pagi yang terangkat, gelombang euforia ekstrem mulai surut dari Euforia Maksima. Senyuman-senyuman kaku mulai rileks. Tawa histeris mereda menjadi cekikikan canggung, lalu hening. Orang-orang mulai melihat sekeliling dengan ekspresi bingung, seolah baru saja terbangun dari mimpi yang sangat aneh dan penuh warna. Mesin fotokopi dibiarkan sendiri. Tarian conga para akuntan bubar dengan rasa malu kolektif.
+
+Monumen Agung Kebahagiaan Abadi tidak dihancurkan. Sebagai gantinya, fungsinya diubah. Generator frekuensi subsonik dinonaktifkan secara permanen (setelah Profesor Quibble memastikan tombol kalibrasinya benar-benar berfungsi kali ini). Menara itu kini menjadi menara jam raksasa, yang setiap jam membunyikan rangkaian nada lembut yang menenangkan—semacam permintaan maaf musikal yang halus kepada seluruh kota.
+
+Walikota Periwinkle, dengan kelihaian politik yang mengagumkan, dengan cepat mengubah narasinya. Seluruh insiden itu, katanya, adalah "eksperimen sosial terkontrol yang dirancang untuk mengeksplorasi batas-batas kebahagiaan manusia dan memberikan data berharga untuk kebijakan kesejahteraan masa depan." Tidak ada yang benar-benar percaya padanya, tapi semua orang terlalu lelah untuk membantah. Profesor Quibble, secara ironis, membuka klinik terapi tawa yang sangat sukses.
+
+Barnaby Quill kembali ke mejanya di DPKA. Tumpukan formulir FLSEKB telah digantikan oleh tumpukan baru: Formulir Pemulihan Pasca-Euforia, Formulir Klaim Asuransi Kram Rahang, dan Formulir Permohonan Maaf Resmi kepada Mesin Fotokopi. Dia memandang ke luar jendela ke arah monumen yang kini sunyi, hanya sebuah menara jam biasa. Dia tersenyum kecil. Bukan senyum lebar yang dipaksakan oleh frekuensi subsonik, tapi senyum kecil yang tulus dan sedikit lelah. Mungkin, pikirnya sambil meraih formulir pertama, "cukup puas untuk saat ini dan tidak memeluk perabotan kantor" adalah definisi "happily ever after" yang paling realistis yang bisa diharapkan siapa pun. Dan itu sudah cukup.
+
+---
+**Illustration:** "A slightly disheveled bureaucrat (Barnaby Quill) and an eccentric professor with mismatched socks (Professor Quibble) frantically trying to press a large, glowing red button labeled 'Euphoria Calibration' on top of a ridiculously tall, shiny monument, while below them a city full of people are frozen mid-hysterical laughter, hugging lampposts, and attempting to teach pigeons complex dance routines. The sky has a giant, slightly creepy smiley face projected onto the clouds."

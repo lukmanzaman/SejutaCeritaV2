@@ -1,0 +1,126 @@
+# Gema Sepatu Tap di Tengah Aroma Santan
+
+## Kota yang Sedikit Lembap dan Aturan yang Lebih Lembap Lagi
+
+Kota Parau Pagi memiliki dua ciri khas utama: pertama, kabut paginya yang legendaris, begitu tebal dan persisten sehingga seringkali baru benar-benar lenyap menjelang waktu makan siang, itupun jika matahari sedang berbaik hati (suatu kondisi yang jarang tercatat dalam arsip cuaca kota). Kedua, dan yang jauh lebih membingungkan bagi pendatang baru maupun penduduk lama, adalah sistem birokrasinya yang menyerupai labirin yang dirancang oleh seseorang yang sangat menyukai teka-teki silang tapi membenci solusi yang jelas. Setiap formulir tampaknya membutuhkan formulir pendukung, yang kemudian membutuhkan cap dari departemen yang keberadaannya hanya diketahui oleh petugas arsip semi-pensiun yang berkomunikasi secara eksklusif melalui memo antar-kantor yang ditulis tangan dengan tinta cumi-cumi.
+
+Di tengah pusaran administratif inilah, setiap tahunnya, digelar sebuah acara yang oleh sebagian kecil penduduk dianggap sebagai puncak peradaban lokal: Piala Cendol Emas Abadi. Tahun ini adalah penyelenggaraan yang ke-73, sebuah fakta yang tertera dengan bangga di spanduk-spanduk lusuh yang digantung rendah melintasi jalan utama, seringkali menyangkut di antena mobil atau topi pejalan kaki yang kurang waspada. Reputasi acara ini, seperti kabut Parau Pagi, tebal dan sulit ditembus. Bagi panitia penyelenggara (Komite Tetap Pelestarian Kelezatan Otentik Nusantara Sektor Parau Pagi, atau KTPKONSPP), ini adalah ajang adu gengsi tertinggi, sebuah perayaan mahakarya kuliner lokal. Bagi sebagian besar penduduk lainnya, ini adalah alasan lain untuk mengeluh tentang kemacetan lalu lintas sementara dan harga nangka yang tiba-tiba melonjak secara misterius.
+
+Baskoro Limbung, seorang pria paruh baya dengan kumis yang tampaknya memiliki arah tumbuhnya sendiri dan ekspresi wajah yang permanen antara bingung dan pasrah, sama sekali tidak berniat terlibat dalam kemegahan Piala Cendol Emas Abadi ke-73. Profesinya adalah penjual cendol keliling, sebuah pekerjaan yang ia lakoni dengan gerobak kayu warisan kakek buyutnya – sebuah artefak bergerak yang lebih sering memerlukan perbaikan daripada dorongan. Tujuan utamanya hari itu adalah mengajukan Formulir 7B-Lampiran Zeta/Sub-Seksi Roda mengenai 'Permohonan Izin Perbaikan Minor Struktur Penyangga Beban Non-Permanen Bergerak Bertenaga Dorong Manual Kategori Kuliner Tradisional'. Singkatnya, dia ingin memperbaiki roda gerobaknya yang mulai goyang seperti penari perut kehabisan napas.
+
+Namun, nasib, dalam bentuk seorang petugas loket yang sedang terganggu oleh lalat yang sangat gigih dan tumpukan dokumen setinggi anak balita, memiliki rencana lain. Entah bagaimana, Formulir 7B milik Baskoro tertukar dengan Formulir 12-Omega/Ayat Cendol mengenai 'Pendaftaran Peserta Kompetisi Prestisius Tahunan Tingkat Kotamadya Sub-Kategori Minuman Dingin Berbasis Santan dan Gula Aren'. Sebelum Baskoro sempat menyadari kekeliruan fatal tersebut, namanya sudah terdaftar, cap persetujuan sementara (yang membutuhkan tiga cap lagi untuk menjadi permanen) sudah dibubuhkan, dan dia didorong keluar loket dengan selembar brosur mengkilap tentang 'Keajaiban Cendol: Simfoni Rasa dalam Mangkok'.
+
+"Tapi... roda saya..." gumam Baskoro pada pintu loket yang sudah tertutup rapat, brosur di tangannya terasa seperti surat panggilan wajib militer ke medan perang yang tidak ia pahami. Dia menatap gerobak tuanya yang terparkir miring di seberang jalan. Roda itu jelas-jelas membutuhkan perhatian, bukan pujian atas potensi rasa isinya.
+
+## Formulir Tiga Rangkap dan Impian Sepatu Tap
+
+Di sudut lain kota Parau Pagi, di sebuah kantor yang dicat dengan warna krem membosankan yang tampaknya menyerap semua cahaya dan keceriaan, duduklah Inspektur Ambigua Perdana. Jabatannya, seperti banyak hal di kota itu, terdengar penting namun definisinya agak kabur: Inspektur Senior Bidang Verifikasi Keaslian Bahan Baku dan Kepatuhan Prosedural, Departemen Kejelasan Fenomena Ganjil (DKFG). DKFG sendiri adalah sebuah badan yang tujuan utamanya tampaknya adalah menghasilkan lebih banyak formulir daripada yang bisa diisi oleh populasi kota dalam satu abad.
+
+Tugas Inspektur Ambigua untuk Piala Cendol Emas Abadi ke-73 adalah memastikan bahwa setiap butir nangka, setiap helai daun suji, setiap tetes santan yang digunakan oleh peserta memenuhi standar keabsahan, kesegaran, dan kepatuhan pada setidaknya tujuh belas peraturan berbeda yang tercantum dalam Buku Panduan Standar Operasional Prosedur (SOP) Cendol Edisi Revisi ke-empat (dengan catatan kaki tambahan). Pekerjaan ini ia lakukan dengan ketelitian seorang ahli bedah saraf yang sedang memisahkan atom, dipersenjatai dengan kaca pembesar berkekuatan tinggi, pengukur pH digital, dan formulir tiga rangkap yang tak terhitung jumlahnya.
+
+Namun, di balik fasad birokrat yang kaku dan tatapan mata yang seolah mampu mendeteksi pemanis buatan dari jarak lima puluh meter, tersembunyi sebuah rahasia. Jauh di lubuk hatinya yang terbungkus peraturan dan kertas karbon, Inspektur Ambigua Perdana memendam impian liar: menjadi seorang penari tap. Malam-malam, setelah memastikan semua dokumen hari itu tersusun rapi sesuai abjad dan kode referensi silang, ia akan menyelinap ke ruang arsip yang kosong, melepas sepatu pantofelnya yang kaku, dan berlatih *shuffle-ball-change* dan *flap-heel-toe* di antara lemari-lemari baja yang menyimpan sejarah birokrasi Parau Pagi. Iramanya hanya denting jam dinding dan desah samar pipa-pipa tua gedung kantor.
+
+Persiapan Piala Cendol dari sudut pandangnya adalah serangkaian frustrasi kecil yang menumpuk. "Formulir Deklarasi Asal Usul Nangka belum ditandatangani oleh Kepala Seksi Hortikultura Zona Tiga," keluhnya pada tumpukan kertas di mejanya. "Dan Sertifikat Kadar Kekenyalan Cendol ini... spasinya ganda! Tidak bisa diterima!" Ia mengetuk-ngetukkan pulpennya di meja, irama ketukannya tanpa sadar membentuk ritme dasar tarian tap. "Bagaimana bisa kita menjamin keabsahan rasa jika administrasinya saja sudah amburadul begini?"
+
+Di tengah tumpukan formulir pendaftaran peserta, ia menemukan nama Baskoro Limbung. "Hmm, Baskoro Limbung... belum pernah dengar. Tapi formulirnya... relatif rapi, hanya sedikit noda saus kacang di sudut kanan bawah. Mungkin dia punya potensi," gumamnya, sama sekali tidak menyadari bahwa Baskoro bahkan tidak tahu ia terdaftar, apalagi memiliki ambisi kompetitif. Inspektur Ambigua mencatat dalam agendanya: "Periksa gerobak Tuan Limbung secara menyeluruh. Potensi pelanggaran higienis pada struktur kayu tua."
+
+## Misteri Gerobak Berlumut dan Nangka yang Dipertanyakan
+
+Gerobak Baskoro Limbung bukan sekadar alat kerja; ia adalah pusaka keluarga, saksi bisu pergantian zaman dan selera cendol di Parau Pagi. Dibuat dari kayu jati solid yang kini mulai lapuk di beberapa bagian, gerobak itu memancarkan aura nostalgia... dan sedikit bau apek. Di salah satu sudut bawahnya, tersembunyi di balik tempat penyimpanan es batu, tumbuh sepetak lumut berwarna hijau kebiruan yang aneh. Baskoro sudah beberapa kali mencoba membersihkannya, tapi lumut itu selalu tumbuh kembali, seolah memiliki kemauan sendiri. Akhirnya, ia menyerah dan menganggapnya sebagai bagian dari 'karakter' gerobak, sebuah detail kecil yang tidak penting di tengah perjuangannya yang lebih besar: menjaga agar roda-rodanya tidak copot di tengah jalan. Lumut itu, baginya, hanyalah lumut. Tidak lebih.
+
+Sementara itu, tekanan untuk berpartisipasi dalam kompetisi yang tidak diinginkannya mulai terasa. Jika ia tidak muncul, formulir izin perbaikan rodanya mungkin akan 'tersesat' secara permanen di sistem. Maka, dengan enggan, Baskoro memulai persiapan paling setengah hati dalam sejarah Piala Cendol Emas Abadi. Tantangan pertama: mencari nangka.
+
+Ini bukan perkara mudah di Parau Pagi. Bukan karena nangka langka, tapi karena aturan pembeliannya. Ada Peraturan Daerah No. 42/PNK/VII tentang 'Zonasi Pembelian Buah Bergetah untuk Keperluan Komersial Skala Mikro', yang menetapkan bahwa penjual cendol dari Sektor Barat hanya boleh membeli nangka dari pedagang berlisensi di Sektor Timur Laut pada hari Selasa dan Kamis antara pukul 09:00 dan 11:30, dengan syarat membawa formulir persetujuan dari RT/RW setempat dan sertifikat 'Kebulatan Ideal Buah Nangka' yang dikeluarkan oleh Dinas Pertanian Sub-Unit Pengukuran Presisi.
+
+"Sertifikat Kebulatan Ideal?" tanya Baskoro pada seorang penjual nangka di pasar yang ditunjuk, Pak Gembul namanya, seorang pria besar yang berkeringat deras meskipun kabut masih menggantung tipis.
+
+Pak Gembul menggaruk kepalanya yang plontos. "Wah, kurang tahu saya, Pak. Biasanya sih orang lihat matanya saja, kalau sudah jarang-jarang berarti matang. Soal bulat... ya namanya buah, Pak, mana ada yang bulat sempurna kayak bola pingpong?"
+
+Setelah negosiasi panjang yang melibatkan pertukaran cerita tentang betapa rumitnya hidup dan sedikit 'uang kopi' untuk 'mempercepat proses verifikasi visual kebulatan', Baskoro berhasil mendapatkan beberapa buah nangka yang tampak cukup menjanjikan. Ia tidak terlalu peduli rasanya; yang penting syarat administrasi minimal untuk sekadar hadir terpenuhi. Ia mendorong gerobaknya pulang, tidak menyadari bahwa Inspektur Ambigua sedang mengamatinya dari jauh dengan teropong kecil, mencatat: "Subjek terlihat membeli nangka tanpa menunjukkan sertifikat kebulatan. Potensi pelanggaran serius. Perlu investigasi lebih lanjut pada hari-H."
+
+## Profesor Serat Kayu dan Fanatisme Hijau Kenyal
+
+Dewan juri Piala Cendol Emas Abadi ke-73 adalah campuran individu yang menarik, atau setidaknya, begitulah deskripsi dalam brosur acara. Salah satu juri kehormatan adalah Profesor Agastya Quibble, seorang akademisi terkemuka dari Universitas Lokal Parau Pagi. Gelarnya adalah 'Profesor Emeritus Studi Tekstur Permukaan Lignoselulosa', yang secara sederhana berarti ia adalah pakar serat kayu. Mengapa seorang pakar serat kayu diundang menjadi juri kompetisi cendol adalah pertanyaan yang jawabannya hilang dalam rapat panitia berbulan-bulan lalu, kemungkinan besar tertulis di memo yang tintanya sudah luntur.
+
+Profesor Quibble sendiri tampak tidak terlalu peduli. Ia menerima undangan tersebut karena, menurutnya, acara ini memberinya kesempatan langka untuk mengamati berbagai jenis mangkuk kayu dan bambu dalam kondisi penggunaan aktual. "Fascinating," gumamnya pada dirinya sendiri saat briefing juri, sambil mengelus permukaan meja mahoni tua di ruang rapat. "Perhatikan pola seratnya yang tidak beraturan ini. Indikasi adanya tekanan pertumbuhan asimetris pada fase juvenil pohon..." Para juri lain saling pandang dengan bingung.
+
+Selain juri resmi, ada kelompok lain yang kehadirannya tak kalah penting (setidaknya menurut mereka sendiri): Pecinta Cendol Garis Keras Parau Pagi (PCGKPP). Kelompok ini terdiri dari sekitar dua lusin individu dari berbagai latar belakang yang disatukan oleh kecintaan fanatik mereka pada cendol. Mereka memiliki seragam (kaos hijau dengan tulisan "Cendol Is Lyfe" di bagian belakang), lagu kebangsaan (adaptasi lagu anak-anak populer dengan lirik tentang gula aren), dan ritual pra-kompetisi yang melibatkan berdiri melingkar di alun-alun kota sambil melantunkan daftar bahan cendol tradisional secara berulang-ulang dengan nada monoton.
+
+"Santan kelapa tua pilihan!" seru pemimpin mereka, seorang wanita bernama Ibu Laksmi yang tatapannya setajam parutan kelapa.
+"Gula aren murni kualitas super!" jawab anggota lainnya serempak.
+"Daun suji dan pandan wangi alami!"
+"Nangka matang pohon tanpa pestisida!"
+"Es batu kristal dari mata air pegunungan!" (Ini agak diragukan kebenarannya, tapi terdengar bagus).
+
+Ritual ini, menurut mereka, berfungsi untuk 'mensucikan atmosfer kompetisi' dan 'mengusir energi negatif pemanis buatan'. Bagi orang luar, itu terdengar seperti resep yang dibacakan oleh sekte kuliner yang terlalu bersemangat. Baskoro, yang kebetulan lewat saat ritual berlangsung, hanya bisa menggelengkan kepala dan mempercepat langkahnya, memastikan roda gerobaknya tidak mengeluarkan bunyi decitan yang bisa dianggap sebagai 'nada sumbang' oleh PCGKPP.
+
+## Hari H: Antara Gula Aren dan Kertas Karbon
+
+Hari kompetisi tiba, diselimuti kabut yang lebih tebal dari biasanya, seolah alam semesta sendiri merasa sedikit gugup atau mungkin hanya malas bangun. Arena kompetisi, sebuah lapangan kecil di samping kantor walikota, telah diubah menjadi zona birokrasi kuliner. Ada pita pembatas berwarna kuning bertuliskan "Area Steril Pengadukan Santan - Dilarang Bernapas Terlalu Keras". Ada pos pemeriksaan di mana peserta harus menunjukkan 'Formulir Persetujuan Penggunaan Sendok Kayu' (sendok logam dilarang karena berpotensi mengubah medan magnetik minor gula aren, menurut salah satu sub-pasal yang tidak jelas).
+
+Inspektur Ambigua Perdana berada di elemennya, meskipun elemen itu terasa seperti sup kental peraturan. Ia bergerak dari satu stan peserta ke stan lain dengan langkah tegap, diikuti oleh dua asisten junior yang membawa clipboard dan alat-alat aneh. "Mana sertifikat kalibrasi terbaru untuk pengukur kadar kemanisan optik ini?" tanyanya tajam pada salah satu asisten. "Dan pastikan detektor kesegaran sonik tidak terinterferensi oleh frekuensi rendah dari generator listrik cadangan!"
+
+Ia mendekati stan Baskoro Limbung, yang tampak paling sederhana di antara stan-stan lain yang dihiasi ukiran buah dan lampu kelap-kelip. Baskoro sedang mencoba mengatur mangkuk-mangkuknya sambil terus melirik ke arah gerobak tuanya, berharap ada keajaiban yang bisa memperbaiki rodanya seketika.
+
+"Selamat pagi, Tuan Limbung," sapa Inspektur Ambigua, suaranya datar seperti permukaan meja birokrasi. "Saya di sini untuk melakukan inspeksi pra-kompetisi. Mohon tunjukkan sertifikat asal usul nangka Anda, laporan analisis kadar air santan, dan surat pernyataan bebas gluten untuk tepung beras yang Anda gunakan."
+
+Baskoro mengernyit. "Surat pernyataan bebas gluten? Untuk tepung beras?"
+
+"Peraturan 14-Gamma, ayat 3, sub-ayat iv," jawab Inspektur Ambigua tanpa berkedip. "Menyatakan bahwa semua bahan berbasis pati harus memiliki deklarasi status gluten, terlepas dari sifat inheren bahan tersebut. Ini untuk menghindari kerancuan interpretasi."
+
+Baskoro menghela napas panjang, mengeluarkan setumpuk kertas kusut dari dalam laci gerobaknya. Ia tidak yakin punya semua yang diminta, tapi ia menyerahkannya saja. Sementara Inspektur Ambigua memeriksa dokumen dengan kening berkerut, matanya sesekali melirik ke sudut bawah gerobak tempat lumut hijau kebiruan itu tumbuh subur. Ia membuat catatan kecil di agendanya: "Observasi: Pertumbuhan Fungi/Alga tak teridentifikasi pada struktur kayu. Potensi kontaminasi silang. Perlu sampel untuk analisis laboratorium DKFG." Namun, kesibukan pemeriksaan dokumen lain membuatnya menunda pengambilan sampel. Sebuah penundaan kecil dengan konsekuensi yang tidak terduga.
+
+Profesor Quibble, sementara itu, sudah duduk di meja juri, bukan untuk mempersiapkan penilaian rasa, tapi untuk membuat sketsa detail serat kayu salah satu kaki meja. "Pola medular yang sangat menarik," gumamnya. "Kemungkinan berasal dari pohon yang tumbuh di lereng dengan paparan angin dominan dari barat daya."
+
+## Insiden Lumut Tak Terduga
+
+Kompetisi dimulai dengan serangkaian pidato panjang dari pejabat kota yang isinya sebagian besar terdiri dari kata-kata seperti "sinergi", "berkelanjutan", "warisan leluhur", dan "sesuai prosedur". Para peserta mulai menyajikan cendol kreasi mereka kepada dewan juri. Ada cendol dengan topping kaviar buah naga, cendol rasa matcha dengan boba gula aren, bahkan cendol dekonstruksi yang disajikan dalam tiga gelas terpisah (santan, gula aren, dan butiran hijau kenyal).
+
+Ketika giliran Baskoro tiba, ia menyajikan cendolnya dengan rasa pasrah. Itu hanyalah cendol biasa: butiran hijau dari tepung beras dan daun suji, santan segar, nangka potong dadu, dan gula aren cair. Tidak ada inovasi, tidak ada presentasi mewah. Ia hanya berharap proses ini cepat selesai.
+
+Para juri mulai mencicipi. Ketua juri, seorang pensiunan kepala dinas pariwisata, mengangguk-angguk sopan. Juri lain memberikan komentar standar tentang keseimbangan rasa manis dan gurih. Profesor Quibble mengambil mangkuk kayu yang disajikan Baskoro, memutarnya di tangan, dan berkata, "Hmm, tekstur permukaannya agak kasar. Mungkin hasil amplas dengan grit rendah. Menarik." Ia kemudian mencicipi sedikit cendolnya, lebih karena kewajiban daripada minat.
+
+Lalu tibalah giliran Inspektur Ambigua Perdana. Ia mengambil satu sendok kecil, mengamatinya sejenak seolah mencari mikroba tersembunyi, lalu memasukkannya ke mulut. Ekspresinya tetap datar selama beberapa detik. Kemudian, sesuatu yang aneh terjadi. Sudut bibirnya sedikit berkedut. Matanya yang biasanya setajam elang birokrasi tampak sedikit berkaca-kaca. Kakinya, di bawah meja, mulai mengetuk-ngetuk lantai tanpa sadar.
+
+Ketukan itu semakin cepat, semakin ritmis. *Tap-tap... shuffle-tap... flap-heel...*
+
+"Inspektur?" tanya ketua juri, sedikit khawatir.
+
+Inspektur Ambigua tidak menjawab. Ia bangkit berdiri, tatapannya kosong namun kakinya bergerak lincah. Ia mulai menari tap. Bukan gerakan ragu-ragu seperti yang biasa ia lakukan di ruang arsip, tapi tarian yang penuh percaya diri, kompleks, dan sangat antusias. *Shuffle-ball-change! Cramp roll! Time step!*
+
+Kekagetan melanda meja juri. Profesor Quibble, yang baru saja akan berkomentar tentang potensi jamur pada serat kayu mangkuk, terdiam. Ia mencicipi lagi cendol Baskoro, kali ini sedikit lebih banyak. Tak lama kemudian, ia mulai mengetuk-ngetukkan jarinya di meja mengikuti irama sepatu tap Inspektur Ambigua, kepalanya mengangguk-angguk seolah sedang mendengarkan simfoni terhebat.
+
+Kekacauan tidak berhenti di situ. Beberapa anggota PCGKPP yang berhasil mendapatkan sampel cendol Baskoro dari belakang panggung juga mulai menunjukkan gejala aneh. Ibu Laksmi, pemimpin mereka, tiba-tiba mulai melantunkan daftar bahan cendol, tapi kali ini dengan irama disko yang menghentak. Anggota lain mulai bergerak kaku seperti robot yang sedang mencoba menari cha-cha.
+
+Semua mata tertuju pada Baskoro dan gerobak tuanya. Bukan rasa cendolnya yang luar biasa, bukan pula buah nangkanya yang istimewa. Sesuatu yang lain sedang bekerja di sini. Sesuatu yang hijau kebiruan dan tumbuh subur di sudut gerobak. Entah bagaimana, spora atau zat aktif dari lumut aneh itu berhasil mengkontaminasi batch cendol Baskoro hari itu, mungkin melalui air bilasan atau serpihan kayu kecil yang jatuh saat ia mengambil es batu. Lumut itu, detail kecil yang diabaikan Baskoro, kini menjadi pusat perhatian.
+
+## Kekacauan Berirama dan Birokrasi yang Menari
+
+Lapangan kompetisi berubah menjadi panggung pertunjukan absurd. Inspektur Ambigua Perdana adalah bintang utamanya. Ia menari tap melintasi panggung, di antara stan-stan peserta, gerakannya semakin liar dan ekspresif. Ia bahkan mengambil beberapa bundel formulir tiga rangkap dari tas asistennya dan menggunakannya sebagai properti tari, mengipas-ngipaskannya seperti penari flamenco, melemparkannya ke udara seperti confetti birokrasi. Wajahnya yang biasanya kaku kini berseri-seri dengan kebahagiaan murni yang sedikit menakutkan.
+
+Para juri lain yang sudah terlanjur mencicipi cendol Baskoro ikut terbawa suasana dengan cara mereka sendiri. Ketua juri mulai memberikan pidato tentang 'pentingnya ritme dalam tata kelola pemerintahan daerah'. Juri lain mencoba melakukan gerakan tarian rakyat yang kikuk. Profesor Quibble telah meninggalkan sketsa serat kayunya dan kini sedang mencoba menganalisis 'frekuensi resonansi sonik' dari ketukan sepatu tap Inspektur Ambigua menggunakan garpu tala yang entah didapatnya dari mana.
+
+PCGKPP terpecah. Sebagian yang terkena efek lumut menari atau melantunkan resep dengan irama aneh. Sebagian yang tidak, menatap horor pada pemandangan itu, menganggapnya sebagai 'penyimpangan dari kemurnian tradisi cendol'. Beberapa mencoba melakukan 'ritual pengusiran energi ritmis negatif' dengan membakar daun pandan dan menyanyikan lagu kebangsaan mereka lebih keras, menciptakan kekacauan audio-visual yang membingungkan.
+
+Baskoro Limbung berdiri di samping gerobaknya, tercengang. Ia menatap lumut hijau kebiruan di sudut gerobak dengan pandangan baru. Benda yang selama ini ia anggap gangguan kecil ternyata memiliki kekuatan untuk mengubah acara birokratis paling membosankan menjadi festival tari tap dadakan. Ia tidak tahu harus merasa ngeri atau terkesan. Yang jelas, ia semakin yakin tidak akan memenangkan kompetisi ini. Tapi setidaknya, acaranya jadi tidak membosankan.
+
+Dari sudut pandang Inspektur Ambigua (meskipun kesadarannya saat ini agak terdistorsi oleh keinginan tak terbendung untuk melakukan *pullback* dan *wings*), dunia terasa... benar. Beban formulir dan peraturan seolah lenyap, digantikan oleh kebebasan ritmis yang memabukkan. Setiap ketukan sepatunya di tanah terasa seperti sebuah pernyataan pembebasan pribadi. Ia melihat Baskoro di kejauhan, dan entah mengapa, merasa berterima kasih pada penjual cendol sederhana itu.
+
+## Resolusi yang Tidak Memuaskan Namun Anehnya Logis
+
+Piala Cendol Emas Abadi ke-73 secara resmi dibatalkan beberapa jam kemudian karena 'insiden tak terklasifikasi yang melibatkan respons fisiologis tak terduga terhadap salah satu entri kompetisi'. Kata 'lumut' dan 'tari tap massal' dengan hati-hati dihindari dalam laporan resmi, digantikan dengan frasa birokratis seperti 'manifestasi kinetik spontan' dan 'faktor lingkungan eksternal yang belum teridentifikasi'.
+
+Baskoro Limbung, tentu saja, tidak memenangkan piala emas abadi (yang ternyata hanya piala plastik berlapis cat emas yang mulai mengelupas). Namun, keajaiban kecil terjadi. Keesokan harinya, saat ia dengan ragu-ragu kembali ke kantor DKFG untuk menanyakan nasib Formulir 7B-nya, ia bertemu dengan Inspektur Ambigua Perdana. Sang Inspektur tampak sedikit lelah, lingkaran hitam samar di bawah matanya, tapi ada kilatan aneh di sorot matanya yang tidak ada sebelumnya.
+
+"Ah, Tuan Limbung," sapanya, suaranya masih datar, tapi mungkin sedikit lebih... berirama? "Formulir Anda... ya, yang ini." Ia mengambil Formulir 7B dari tumpukan di mejanya. Tanpa banyak bicara, ia mengambil stempel 'DISETUJUI', membubuhkannya dengan mantap, lalu menandatanganinya dengan gerakan tangan yang agak teatrikal. Saat mengembalikan formulir itu pada Baskoro, kakinya tanpa sadar melakukan gerakan *shuffle-step* kecil. "Semoga perbaikan gerobaknya lancar," katanya, hampir seperti sebuah pantun.
+
+Baskoro menerima formulirnya dengan mulut sedikit terbuka. Akhirnya! Setelah semua kekacauan ini, tujuannya tercapai. Ia berterima kasih dan bergegas keluar sebelum sang Inspektur berubah pikiran atau mulai menari lagi.
+
+Lumut hijau kebiruan di gerobak Baskoro menjadi legenda urban di Parau Pagi. DKFG mengklasifikasikannya sebagai *Muscus rhythmicus inexplicabilis* (Lumut Berirama Tak Terjelaskan) dan mendeklarasikan area radius lima meter di sekitar gerobak Baskoro (saat tidak bergerak) sebagai 'Zona Eksperimen Fenomena Ganjil Sementara'. Baskoro sendiri akhirnya berhasil membersihkan lumut itu setelah menemukan bahwa larutan cuka dan air garam ternyata cukup efektif, meskipun ia kadang merasa sedikit kehilangan 'karakter' gerobaknya.
+
+Profesor Quibble Nangka, terinspirasi oleh peristiwa itu, mengalihkan fokus penelitiannya. Ia menerbitkan sebuah makalah kontroversial di Jurnal Studi Lignoselulosa Tak Biasa berjudul: 'Analisis Awal Potensi Resonansi Psiko-Akustik Serat Kayu Mangkok Arenga Pinnata dalam Memfasilitasi Ekspresi Kinetik Terpendam di Bawah Tekanan Birokratis Akut'. Makalah itu sebagian besar diabaikan oleh komunitas ilmiah, tetapi menjadi bacaan populer di kalangan kelompok tari amatir kota.
+
+Kehidupan di Parau Pagi kembali normal, atau setidaknya, senormal mungkin bagi kota itu. Kabut tetap turun setiap pagi, formulir tetap menumpuk, dan peraturan tetap membingungkan. Namun, kadang-kadang, jika angin bertiup dari arah yang tepat melewati gedung kantor DKFG di malam hari, orang-orang bersumpah bisa mendengar suara ketukan samar sepatu tap, sebuah gema dari hari ketika cendol, birokrasi, dan impian terpendam bertabrakan dalam simfoni absurd yang tak terlupakan. Baskoro sendiri, kini dengan gerobak beroda mulus, terus menjual cendolnya, sesekali tersenyum kecil saat mengingat Inspektur yang menari. Setidaknya, hidupnya tidak pernah membosankan.
+
+---
+**Illustration:** "An absurdly bureaucratic scene inside a dull, beige office in the perpetually foggy city of Parau Pagi. Inspector Ambigua Perdana, a stiff woman in an ill-fitting official uniform, is caught mid-tap-dance move (a flamboyant shuffle-ball-change) behind her desk, scattering triplicate forms. Her eyes have a wild, joyful glint. On her desk, next to stacks of paperwork and strange inspection gadgets (like a sonic freshness detector), sits a half-eaten bowl of Cendol. In the foreground, the bewildered street vendor Baskoro Limbung is receiving his approved wheel repair form (Formulir 7B) from the dancing inspector, looking utterly confused. The overall style should be whimsical, slightly satirical, with a Douglas Adams-esque feel."

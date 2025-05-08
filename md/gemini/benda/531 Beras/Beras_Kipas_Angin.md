@@ -1,0 +1,56 @@
+# Aerodinamika Karbohidrat Tak Terduga
+
+## Babak Satu: Keajaiban Pendingin Ruangan dan Tragedi Lumbung Miniatur
+
+Pungky Perdana adalah pria yang cukup puas dengan hidupnya, terutama sejak kedatangan anggota keluarga terbaru: sebuah Kipas Angin model Sirkulator Udara Dinamis Ultra-Harmonis v.3000. Benda ini bukanlah kipas angin biasa yang dibeli di toko elektronik pinggir jalan sambil tawar-menawar harga dengan penjaga toko yang setengah tertidur. Oh, bukan. Ini adalah puncak teknologi pendinginan personal, dipesan khusus dari katalog obskur yang ditemukan Pungky terselip di antara majalah memancing bekas dan brosur seminar motivasi diri yang menjanjikan kekayaan melalui visualisasi tapir.
+
+Sirkulator Udara Dinamis Ultra-Harmonis v.3000 (atau "Sirkul" begitu Pungky memanggilnya dalam momen-momen keakraban yang canggung) memiliki bilah-bilah titanium yang berputar nyaris tanpa suara, dilapisi senyawa anti-debu yang konon dikembangkan dari lendir siput bulan, dan dilengkapi panel kontrol sentuh yang menyala dengan cahaya biru lembut menenangkan. Manualnya setebal buku telepon kota metropolitan yang sudah punah, ditulis dalam tiga belas bahasa, termasuk Bahasa Isyarat Penguin Antartika (yang, menurut catatan kaki kecil, masih dalam tahap uji coba beta).
+
+Pungky meletakkan Sirkul di sudut ruang tamunya yang menghadap langsung ke dapur mungil. Efeknya instan. Udara di apartemennya yang biasanya terasa seperti sup hangat basi kini berubah segar dan sejuk, seolah-olah ada gletser pribadi yang baru saja pindah ke sebelah. Pungky tersenyum puas. Ini adalah investasi terbaiknya sejak membeli pemanggang roti yang bisa mencetak pola wajah kucing di setiap helai roti tawar.
+
+Namun, kebahagiaan Pungky tidak bertahan lama. Tiga hari setelah Sirkul mulai beroperasi tanpa henti (karena Pungky terlalu terpesona untuk mematikannya), sebuah anomali terjadi di departemen karbohidrat rumah tangganya. Wadah beras plastiknya yang biasanya penuh hingga ke bibir – Pungky sangat teliti soal stok beras, menganggapnya sebagai barometer stabilitas pribadi – terlihat menyusut dengan kecepatan yang mengkhawatirkan.
+
+Awalnya, Pungky mengira itu hanya ilusi optik atau efek samping dari udara sejuk yang membuat otaknya sedikit membeku. Mungkin ia makan lebih banyak dari biasanya? Tidak mungkin. Pungky mencatat setiap butir nasi yang masuk ke piringnya dengan ketelitian seorang akuntan pajak yang curiga.
+
+Hari keempat, wadah berasnya tinggal setengah. Hari kelima, hanya tersisa lapisan tipis di dasar. Kepanikan mulai merayapi Pungky seperti lumut di dinding kamar mandi. Apakah ada pencuri beras profesional yang beroperasi di Kompleks Perumahan Griya Sejuk Asri Damai Sentosa Selalu? Apakah tikus-tikus di lingkungannya telah mengembangkan teknologi teleportasi skala kecil? Atau... mungkinkah... pelakunya adalah benda mengkilap yang berputar tanpa suara di sudut ruangan?
+
+Pungky menatap Sirkul dengan curiga. Kipas angin itu terus berputar dengan anggun, menyebarkan kesejukan yang kini terasa agak sinis. Cahaya biru lembut di panel kontrolnya seolah mengejek Pungky. Saat itulah, dari sudut matanya, Pungky melihat sesuatu bergerak cepat di dekat lemari dapur. Sekilas tampak seperti kecoa, tapi entah kenapa terlihat lebih... bertekad? Lebih terstruktur? Pungky mengabaikannya. Fokusnya tertuju pada tersangka utama: Sirkulator Udara Dinamis Ultra-Harmonis v.3000.
+
+## Babak Dua: Teori Konspirasi Tetangga dan Manual yang Membingungkan
+
+"Jelas kipas anginmu itu, Pung!" seru Bu Menik Manikam, tetangga sebelah Pungky yang memiliki kemampuan mendiagnosis masalah dunia hanya dengan melihat pola awan atau mendengar suara tukang bakso lewat. Pungky telah menumpahkan keluh kesahnya tentang tragedi beras yang menimpanya, berharap mendapat simpati, tapi malah mendapatkan teori konspirasi.
+
+Bu Menik menyeruput teh melatinya dengan gaya seorang detektif film noir yang baru saja memecahkan kasus besar. "Teknologi zaman sekarang itu aneh, Pung. Mereka bilang kipas angin, tapi siapa tahu di dalamnya ada apa? Bisa jadi itu prototipe penyedot materi kuantum yang menyamar! Mereka mulai dari yang kecil, Pung. Berasmu hari ini, mungkin besok kucingmu, lusa tabungan pensiunmu!"
+
+Pungky, yang tidak punya kucing dan tabungan pensiunnya lebih mirip tiren (mati kemarin) daripada dana sejahtera, tetap saja merasa ngeri. "Tapi... bagaimana kipas angin bisa mencuri beras, Bu Menik? Tidak ada selangnya, tidak ada kantongnya."
+
+"Ah, Pungky, Pungky," Bu Menik menggeleng prihatin, seolah Pungky baru saja bertanya apakah matahari terbit dari barat. "Itulah kejeniusan mereka! Mereka menggunakan gelombang sub-sonik, Pung! Atau mungkin vorteks mini tak kasat mata! Berasmu itu tidak dicuri, tapi di-dematerialisasi! Dikirim ke dimensi lain untuk memberi makan makhluk energi murni yang alergi gluten!"
+
+Pikiran tentang makhluk energi murni pemakan beras membuat Pungky semakin pusing. Ia mengucapkan terima kasih (atau gumaman yang mirip ucapan terima kasih) kepada Bu Menik dan kembali ke apartemennya dengan tekad bulat: ia akan mempelajari manual Sirkul.
+
+Manual Sirkulator Udara Dinamis Ultra-Harmonis v.3000 ternyata lebih merupakan teka-teki filosofis daripada panduan pengguna. Bab pertama membahas sejarah singkat pendinginan udara, mulai dari kipas bulu burung unta Firaun hingga sistem ventilasi Stasiun Luar Angkasa Internasional. Bab kedua berisi diagram-diagram rumit yang lebih mirip peta sirkuit otak cumi-cumi daripada komponen kipas angin. Bab ketiga, yang paling menjanjikan, berjudul "Fungsi Lanjutan dan Mode Operasi Khusus," tapi isinya penuh dengan istilah seperti "osilasi harmonik resonan," "kalibrasi medan ion negatif," dan "protokol pembersihan udara berbasis algoritma Schrödinger." Tidak ada satu kata pun tentang beras atau potensi efek samping pencurian karbohidrat.
+
+Ada satu bagian kecil tentang "Mode Aroma Otomatis," yang bisa diatur untuk mengeluarkan wangi-wangian seperti "Embun Pagi Pegunungan Alpen," "Perpustakaan Tua Berdebu," atau "Roti Bakar Baru Matang." Pungky sempat tergoda mencoba mode Roti Bakar, tapi ia menahan diri. Fokus! Masalahnya adalah beras, bukan sarapan imajiner.
+
+Frustrasi, Pungky mencoba mencari informasi tentang penemu kipas angin ini, seorang Profesor Agastya Kribolelono. Hasil pencarian online hanya menampilkan satu foto buram seorang pria dengan rambut menyerupai sarang burung marah dan kutipan wawancara di majalah sains obskur di mana ia menyatakan bahwa "tujuan utama sains adalah membuat kehidupan sehari-hari sedikit lebih membingungkan." Tidak ada nomor kontak, hanya alamat email samar yang terlihat seperti ketukan acak di keyboard: `prof.kribo.invntr@pipmail.pluto`. Pungky mengirim email penuh kepanikan, merinci krisis berasnya dan memohon pencerahan. Balasannya datang tiga hari kemudian, hanya berisi satu kata: "Menarik."
+
+## Babak Tiga: Operasi Pengintaian Tengah Malam dan Wahyu Kecoa
+
+Pungky memutuskan mengambil tindakan drastis. Malam itu, ia menyiapkan posisi pengintaian. Berbekal segelas kopi hitam pekat yang rasanya seperti aspal cair dan sebungkus biskuit kelapa (yang ia jaga ketat), Pungky duduk di kursi paling tidak nyaman di ruang tamunya, menghadap langsung ke wadah beras yang kini hanya berisi beberapa puluh butir menyedihkan. Ia mematikan semua lampu kecuali lampu baca kecil yang diarahkan ke zona target. Sirkul terus berputar dengan tenang di sudut, cahaya birunya berkedip ritmis. Suasananya tegang, seperti adegan penyergapan dalam film mata-mata berbujet rendah.
+
+Jam demi jam berlalu. Kelopak mata Pungky terasa seberat karung goni basah. Kopi sudah habis, hanya menyisakan ampas pahit dan jantung yang berdebar tak karuan. Biskuit kelapa tinggal remah-remah. Pungky hampir menyerah, mulai berpikir bahwa mungkin Bu Menik benar tentang dematerialisasi kuantum, ketika ia melihatnya.
+
+Bukan kipas angin yang bergerak aneh. Bukan vorteks mini tak kasat mata. Tapi seekor kecoa. Kecoa yang sama yang ia lihat sekilas tempo hari, tapi kali ini ia bisa melihatnya dengan jelas di bawah sorot lampu baca. Ukurannya memang sedikit di atas rata-rata, antenanya bergerak-gerak dengan waspada, dan ia membawa sebutir beras.
+
+Tapi bukan itu yang membuat Pungky ternganga. Kecoa itu tidak merayap biasa. Ia berdiri di tepi wadah beras, menunggu saat yang tepat. Ketika bilah Sirkul mengarahkan aliran udara ke arah dapur, kecoa itu dengan cekatan *menjatuhkan* butir beras ke dalam aliran angin. Butir beras itu terangkat, melayang sejenak seperti partikel debu yang kebingungan, lalu terbawa arus udara menuju sebuah celah kecil di dekat sambungan pipa di bawah wastafel dapur. Kecoa itu kemudian dengan tenang mengambil butir beras berikutnya, menunggu embusan angin berikutnya.
+
+Pungky terpaku. Ia menyaksikan pemandangan surealis itu selama hampir lima menit. Seekor kecoa memanfaatkan prinsip-prinsip dasar aerodinamika yang dihasilkan oleh kipas angin super canggihnya untuk melakukan pencurian beras sistematis skala mikro. Ini bukan sekadar kecoa biasa; ini adalah insinyur hama, seorang maestro logistik insektisida. Pungky merasa campuran antara ngeri, kagum, dan sedikit bodoh.
+
+Ia menyalakan lampu utama. Kecoa itu, yang mungkin kita panggil saja Kornelius demi kelengkapan narasi, tampak terkejut sesaat, menjatuhkan butir beras yang sedang dipegangnya, lalu ngacir ke dalam celah di bawah wastafel dengan kecepatan yang memalukan bagi seorang perencana ulung.
+
+Pungky mendekati Sirkul. Kipas angin itu terus berputar tanpa dosa, menyebarkan udara sejuk yang kini tidak lagi terasa sinis, hanya... sejuk. Ia menekan salah satu tombol di panel kontrol secara acak. Tiba-tiba, ruangan itu dipenuhi aroma samar roti panggang yang baru matang.
+
+Pungky tertawa. Tawa lega yang sedikit histeris. Masalahnya terpecahkan, meskipun solusinya jauh lebih absurd dari yang ia bayangkan. Ia tidak jadi mengembalikan Sirkul. Lagipula, siapa yang tidak suka aroma roti panggang di pagi hari, bahkan jika itu dihasilkan oleh kipas angin yang secara tidak sengaja membantu kecoa membangun kerajaan karbohidrat di balik dinding dapurnya? Ia hanya perlu membeli wadah beras yang lebih berat dan mungkin, sekalian, semprotan serangga dengan daya jangkau industri. Narator, yang sedari tadi menahan tawa, hanya bisa menambahkan bahwa Kornelius si kecoa kini sedang mempertimbangkan untuk memperluas operasinya ke komoditas lain, mungkin remah-remah biskuit kelapa Pungky. Rencana bisnisnya melibatkan penggunaan dua kipas angin untuk menciptakan arus lintas yang lebih efisien. Dunia memang tempat yang aneh.
+
+---
+**Illustration:** "A slightly panicked middle-aged Indonesian man (Pungky) sitting in a dimly lit living room at night, wide-eyed, staring in disbelief. In the foreground, near a mostly empty plastic rice container under a small spotlight, a slightly larger-than-average cockroach (Kornelius) is cleverly dropping a single grain of rice into the gentle airflow generated by a sleek, modern, silently spinning fan (Sirkulator 3000) in the corner. The grain of rice is visibly floating mid-air, carried by the fan's breeze towards a crack under the kitchen sink in the background. The fan has a soft blue light on its control panel. The scene should feel absurdly mundane yet hilariously conspiratorial. Style: slightly cartoonish, reminiscent of humorous science fiction illustrations."

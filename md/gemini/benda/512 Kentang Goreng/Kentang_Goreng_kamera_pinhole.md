@@ -1,0 +1,74 @@
+# Optika Pati dan Problematika Garam
+
+## Perkenalan Seorang Visioner (Atau Mungkin Hanya Kelaparan)
+
+Barnabas Blunderbuss bukanlah seorang visioner dalam arti konvensional. Visinya seringkali kabur, terutama sebelum kopi pagi ketiganya, dan cenderung fokus pada hal-hal yang oleh kebanyakan orang dianggap sepele, seperti potensi artistik tersembunyi dalam sepotong roti bakar yang agak gosong atau keindahan geometris dari tumpahan saus tomat di trotoar. Obsesi terbarunya, bagaimanapun, adalah kentang goreng. Bukan memakannya, meskipun ia tak menolak jika ditawari, tetapi menangkap 'jiwa terdalam'-nya melalui medium yang sama obskurnya: kamera lubang jarum rakitannya sendiri, Patato-Opticon 3000.
+
+Patato-Opticon 3000 bukanlah puncak teknologi optik. Ia lebih mirip hasil perkimpoian tak suci antara kaleng biskuit bekas, selotip hitam yang sudah mengelupas, dan sebuah lubang yang ditusuk dengan peniti tumpul milik mendiang neneknya (yang konon pernah digunakan untuk menjahit layar kapal layar milik bajak laut pensiunan). Namun, bagi Barnabas, itu adalah instrumen presisi. "Ini bukan soal lensa mahal atau sensor megapiksel," sering ia bergumam pada dirinya sendiri, atau pada kucing liar yang kebetulan lewat, "Ini soal menangkap... *rasa*-nya. Aura umbinya."
+
+Ambisinya saat ini terfokus pada "Festival Fotografi Kudapan Lokal Tahunan Ke-7", sebuah acara bergengsi (setidaknya di kalangan tiga pesertanya yang reguler) yang menawarkan hadiah utama berupa voucher makan sepuasnya di warung soto paling medioker di kota dan sebuah plakat kayu lapis yang dicat emas imitasi. Lawan terberat Barnabas, seperti biasa, adalah Penelope Pricklepants.
+
+Penelope adalah antitesis Barnabas. Ia menggunakan kamera Hasselblad medium format yang harganya mungkin bisa membeli seluruh persediaan kentang di kota selama setahun. Subjeknya adalah kentang goreng *artisanal* – dipotong tangan dari kentang varietas langka yang hanya tumbuh di lereng gunung berapi pasif, digoreng tiga kali dalam minyak angsa organik, dan disajikan dengan pilihan garam Himalaya merah muda atau garam laut hitam dari pantai pribadi seorang bangsawan Eropa yang terlupakan. "Seni itu butuh investasi, Barnabas," ejek Penelope suatu sore, saat ia melihat Barnabas sedang mengukur intensitas cahaya matahari yang memantul dari genangan air comberan dengan Patato-Opticon-nya. "Bukan sekadar mengintip kentang murah lewat kaleng rombeng."
+
+Barnabas hanya tersenyum simpul. "Kentang murah punya cerita yang lebih jujur, Penelope. Mereka tidak berusaha jadi apa-apa selain kentang goreng. Itulah esensinya." Penelope hanya mendengus, memoles lensa kameranya dengan kain mikrofiber yang ditenun oleh biarawati tunanetra.
+
+## Ritual di Gerobak Kriuk Kiamat
+
+Sumber inspirasi (dan subjek) Barnabas adalah gerobak kentang goreng sederhana di ujung jalan bernama "Kriuk Kiamat". Dikelola oleh Pak Kumis, seorang pria bertubuh gempal dengan kumis melintang yang epik dan senyum penuh rahasia, Kriuk Kiamat menyajikan kentang goreng standar – tidak terlalu tebal, tidak terlalu tipis, digoreng hingga coklat keemasan yang sempurna dalam minyak yang mungkin sudah melihat lebih banyak sejarah daripada buku teks sekolah.
+
+Hari itu, Barnabas mendekati gerobak dengan langkah khidmat, Patato-Opticon terselip di bawah lengannya. "Satu porsi biasa, Pak Kumis," pesannya. "Dengan taburan... *inspirasi*."
+
+Pak Kumis terkekeh. "Inspirasi hari ini datang dalam bentuk garam spesial, Mas Barnabas." Ia meraih sebuah botol garam kaca buram yang isinya berkilauan aneh dengan rona merah muda keperakan. Ini bukan garam Himalaya Penelope yang mewah; ini lebih mirip debu peri yang tersesat di dapur. Dengan gerakan teatrikal, Pak Kumis menaburkan garam itu ke atas kentang goreng panas yang baru diangkat. Setiap butir garam tampak menangkap cahaya sejenak sebelum meleleh samar ke permukaan kentang. *Detail kecil yang menarik*, pikir Barnabas sambil lalu, *mungkin efek dari minyak panas atau sesuatu yang ilmiah*. Pak Kumis mengedipkan sebelah matanya, sebuah gestur yang selalu ia lakukan saat menggunakan garam itu, seolah mereka berbagi lelucon kosmik yang hanya diketahui berdua. Barnabas, terlalu fokus pada komposisi kentang di wadah kertasnya, hanya menganggapnya sebagai keeksentrikan penjual kentang goreng pada umumnya. Ia membayar, mengucapkan terima kasih, dan bergegas mencari lokasi pemotretan idealnya: gang sempit di belakang toko buku bekas, tepat di bawah jendela ventilasi dapur restoran Tiongkok yang mengeluarkan aroma jahe dan konspirasi samar.
+
+Menyiapkan Patato-Opticon adalah sebuah ritual. Barnabas meletakkan wadah kentang goreng di atas tumpukan bata reyot. Ia kemudian mengeluarkan buku catatan kecilnya yang berisi diagram rumit tentang sudut matahari optimal, tingkat kelembaban udara ideal (yang ia ukur dengan menjilat jari telunjuk dan mengangkatnya ke angin), dan daftar mantra pendek berbahasa Latin campur aduk yang ia yakini membantu memfokuskan 'energi kentang'. "O, Solanum tuberosum, revela animam tuam," gumamnya, sambil mengarahkan lubang jarum kameranya ke arah tumpukan kentang goreng. *Ini bukan sekadar fotografi*, Barnabas meyakinkan dirinya sendiri, mengabaikan suara Penelope di kepalanya yang mencibir tentang kaleng rombeng. *Ini adalah alkimia visual*. Ia membuka penutup lubang jarum (sebuah koin Rp 500 yang ditempel selotip) selama tepat tujuh belas detik – angka prima, tentu saja – sebelum menutupnya kembali dengan bunyi 'klik' yang memuaskan.
+
+## Pengembangan Imaji dan Penemuan Tak Terduga
+
+Proses pengembangan 'foto' Barnabas sama tidak konvensionalnya. Ia tidak menggunakan kamar gelap standar. Kamar gelapnya adalah kamar mandinya sendiri, dengan jendela ditutup kain hitam tebal dan handuk basah disumpalkan di celah bawah pintu. Sebagai pengganti cairan kimia fotografi, ia menggunakan ramuan hasil eksperimennya sendiri: larutan pekat dari pati kentang yang direbus, disaring melalui saringan teh bekas, dan dicampur dengan beberapa tetes teh tubruk dingin yang sudah mengendap semalaman. "Resep ini diturunkan dari buyut paman dari pihak sepupu neneknya," ia pernah menjelaskan kepada seorang tukang pos yang tampak bingung, "yang konon belajar seni ini dari seorang pertapa di Himalaya yang hanya makan lumut bercahaya."
+
+Dengan hati-hati, Barnabas memasukkan selembar kertas foto khusus (yang ia temukan di keranjang diskon toko alat tulis, aslinya kertas untuk mencetak sertifikat kehadiran seminar motivasi) ke dalam larutan pati-tehnya. Di bawah cahaya merah redup dari bohlam sepeda yang dimodifikasi, ia menunggu. Biasanya, setelah beberapa menit perendaman dan goyangan lembut, akan muncul siluet buram kentang goreng – sebuah gambar monokromatik kasar yang menurut Barnabas menangkap 'getaran eksistensial' dari subjeknya.
+
+Tapi kali ini berbeda.
+
+Perlahan, di atas kertas, bukan bentuk kentang goreng yang muncul. Yang terbentuk adalah serangkaian garis-garis halus, sudut-sudut tajam, dan lengkungan presisi yang sama sekali tidak menyerupai kudapan gurih itu. Bentuknya lebih mirip... cetak biru arsitektur yang rumit, atau mungkin diagram sirkuit elektronik kuno. Ada juga beberapa simbol aneh yang tampak seperti campuran hieroglif Mesir dan notasi musik avant-garde.
+
+"Aneh," gumam Barnabas. Ia mengangkat kertas itu, meneteskan larutan pati-teh ke lantai kamar mandi yang sudah belang-belang. "Mungkin Patato-Opticon perlu dikalibrasi ulang? Atau... mungkin ini interpretasi artistik yang lebih dalam? Metafora visual tentang struktur molekuler pati?" Ia mencoba meyakinkan dirinya sendiri. *Sebagai narator dalam kisah hidupku sendiri*, pikirnya, *aku harus bisa menjelaskan ini secara logis, meskipun logikanya sedikit... lentur*.
+
+Ia membuat beberapa 'foto' lagi dari kentang goreng yang sama. Hasilnya konsisten: pola-pola geometris aneh, bukan gambar kentang. Salah satu 'foto' bahkan tampak samar-samar menunjukkan denah sebuah bangunan yang familier, lengkap dengan panah kecil menunjuk ke sebuah ruangan bertuliskan "Gudang Pel Kuno & Dokumen Tak Terpakai".
+
+Saat itulah Penelope Pricklepants, yang memiliki bakat mengganggu di saat paling tidak tepat (kemampuan yang mungkin ia asah di sekolah fotografi mahal), muncul di ambang pintu kamar mandi Barnabas yang sedikit terbuka. "Blunderbuss! Sedang merendam kaus kakimu di teh basi lagi?" ejeknya, sebelum matanya menangkap kertas yang dipegang Barnabas.
+
+Ia mendekat, hidungnya sedikit berkerut karena aroma pati dan teh basi. "Apa ini? Upayamu menggambar denah rumah impianmu dari tusuk gigi?" Ia tertawa, tetapi tawanya terhenti saat ia melihat lebih dekat pada salah satu pola geometris di kertas. Matanya menyipit. "Tunggu sebentar... ini kan..." Ia menunjuk sebuah bagian dari diagram aneh itu. "Ini mirip sekali dengan tata letak Departemen Regulasi Bumbu dan Saus Kota! Aku pernah ke sana mengurus izin impor garam truffleku. Ruangan itu," ia menunjuk area yang ditandai "Gudang Pel Kuno", "adalah tempat mereka menyimpan formulir persetujuan warna saus tomat yang hilang tahun lalu!"
+
+Barnabas membeku. Departemen Regulasi Bumbu dan Saus? Formulir hilang? Bagaimana mungkin kameranya—
+
+Dan tiba-tiba, ia teringat. Kilauan aneh. Garam merah muda keperakan. Kedipan mata konspiratif Pak Kumis. *Garam itu!*
+
+## Garam Temporal Pinkington dan Stapler yang Hilang
+
+Dengan pikiran berpacu lebih cepat dari tikus yang dikejar kucing di lorong sempit, Barnabas meninggalkan Penelope yang masih terpaku pada 'denah' itu dan berlari kembali ke gerobak Kriuk Kiamat. Pak Kumis sedang menyenandungkan lagu keroncong sambil membalik kentang.
+
+"Pak Kumis!" seru Barnabas, terengah-engah. "Garam itu! Garam merah muda itu! Apa sebenarnya itu?"
+
+Pak Kumis berhenti menyenandungkan. Senyumnya sedikit memudar. Ia melihat ke kiri dan ke kanan sebelum memberi isyarat agar Barnabas mendekat. "Ssst! Jangan keras-keras," bisiknya. "Itu... warisan keluarga."
+
+Ia menjelaskan dengan suara pelan. Garam itu bernama "Garam Temporal Pinkington", sebuah penemuan gagal dari Paman Buyutnya, Eustace Pinkington, seorang pembuat jam eksentrik yang di masa tuanya beralih ke alkimia rumahan. Tujuannya adalah menciptakan garam yang bisa membuat roti panggang terasa 'seperti baru keluar dari oven' selamanya. Hasilnya, seperti kebanyakan eksperimen Paman Eustace, agak melenceng. Garam itu tidak mengawetkan kesegaran, tetapi secara acak menyerap dan menyimpan 'jejak data krono-spasial' dari lingkungan sekitarnya, terutama jika ada objek kaya pati di dekatnya. Jejak ini, menurut catatan Paman Eustace yang sulit dibaca, bisa 'diproyeksikan' kembali melalui paparan cahaya terfokus intensitas rendah – persis seperti yang terjadi melalui lubang jarum Patato-Opticon 3000 pada kentang goreng yang ditaburi garam itu.
+
+"Saya tidak tahu soal proyeksi itu!" Pak Kumis membela diri. "Saya hanya pakai karena warnanya cantik, pelanggan suka, dan rasanya lumayan enak. Sedikit... ada sengatan statisnya. Paman Eustace bilang itu 'efek samping minor'."
+
+Barnabas tercengang. Kameranya bukan menangkap jiwa kentang, tapi semacam rekaman acak ruang-waktu yang menempel pada kentang via garam aneh! Denah departemen itu pasti terekam saat seseorang makan kentang goreng Kriuk Kiamat di dekat gedung itu. Ini... absurd. Ini... brilian!
+
+Festival Fotografi Kudapan Lokal tinggal dua hari lagi. Penelope, yang kini tahu sebagian rahasianya (meskipun mungkin ia berpikir Barnabas sengaja membuat kamera denah), pasti akan mencoba sesuatu. Barnabas tidak peduli lagi soal voucher soto atau plakat kayu lapis. Ia harus mengambil satu foto lagi. Satu 'Proyeksi Jiwa Umbi Panggang' yang sempurna untuk membuktikan... yah, ia belum yakin apa yang harus dibuktikan, tapi rasanya penting.
+
+Malam festival tiba. Suasana di balai kota kecil itu tegang, setidaknya bagi Barnabas. Penelope memamerkan fotonya: close-up dramatis satu batang kentang goreng artisanal yang berkilauan minyak truffle, begitu detail hingga pori-pori kentangnya terlihat. Para juri (Kepala Dinas Kebersihan, Pustakawan Kota, dan seekor anjing pudel milik istri Walikota yang konon punya 'selera seni') tampak terkesan.
+
+Barnabas menyiapkan Patato-Opticon dan porsi terakhir kentang goreng bergaram temporalnya. Tiba-tiba, Penelope menyenggolnya 'tanpa sengaja', membuat botol Garam Temporal Pinkington terguling. Butiran merah muda berkilauan tumpah di lantai. Terjadi kekacauan singkat saat orang-orang mencoba menghindari menginjak 'debu ajaib' itu. Di tengah keributan, Barnabas berhasil mengarahkan kameranya dan mengambil eksposur cepat ke arah kentang gorengnya yang tersisa.
+
+Hasilnya ia kembangkan di sudut ruangan menggunakan versi portabel larutan pati-tehnya. Fotonya, seperti biasa, bukan gambar kentang. Kali ini, polanya lebih sederhana: sebuah denah kantor kecil, dengan panah tebal menunjuk ke bawah laci meja bertuliskan "STAPLER FAVORITKU - JANGAN SENTUH!".
+
+Foto Penelope memenangkan hadiah utama, tentu saja. Para juri memuji 'tekstur kaya' dan 'kedalaman emosional' kentang gorengnya. Namun, saat Barnabas menunjukkan fotonya kepada Walikota (yang kebetulan sedang mengeluh kehilangan stapler kesayangannya selama seminggu), keajaiban terjadi. Walikota mengenali denah kantornya. Ia bergegas ke kantornya, membuka laci yang ditunjuk, dan menemukan staplernya yang hilang, terselip di belakang setumpuk formulir permohonan izin penebangan pohon bonsai. Rupanya, ia makan kentang goreng Kriuk Kiamat di mejanya minggu lalu.
+
+Barnabas tidak memenangkan festival, tapi ia menjadi pahlawan lokal skala mikro: "Sang Penemu Stapler Hilang Melalui Fotografi Kentang". Penelope marah besar karena karya seninya dikalahkan oleh alat tulis kantor. Pak Kumis melihat peluang bisnis baru dan mulai memasarkan garamnya sebagai "Garam Pelacak Barang Hilang Pinkington (Hasil Tidak Dijamin, Mungkin Hanya Menambah Rasa Asin)". Patato-Opticon 3000, sedikit penyok akibat insiden senggolan Penelope, siap untuk proyek berikutnya. Mungkin menangkap gema percakapan terakhir yang terjadi di dekat sisa kerak pizza semalam? Potensinya tak terbatas, selama persediaan kentang dan garam aneh masih ada. Barnabas tersenyum. Mungkin visinya tidak kabur sama sekali.
+
+---
+**Illustration:** "A dimly lit, slightly messy bathroom doubling as a darkroom. A quirky man (Barnabas) with wild hair and glasses is holding up a photographic paper showing strange geometric blueprints instead of french fries. The paper is dripping a brownish liquid (potato starch & tea solution) onto the floor. In the background, a pinhole camera made from an old biscuit tin sits on a toilet tank next to a plate of french fries sprinkled with shimmering pink salt. The mood is absurdly scientific yet comically makeshift."

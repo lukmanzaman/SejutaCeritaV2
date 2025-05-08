@@ -1,0 +1,74 @@
+# Misteri Aroma Pinus dan Pembasmi Bersayap
+
+## Obsesi di Garasi Berdebu
+
+Agus Purnomo, pria yang rambutnya lebih sering berdiri tegak daripada dirinya sendiri, sedang khusyuk di singgasananya: sebuah garasi yang lebih mirip laboratorium alkemis gila ketimbang tempat menyimpan mobil (yang memang sudah lama dijual untuk mendanai proyek terakhirnya: pemanggang roti bertenaga kentang rebus). Kali ini, ambisinya lebih mulia, atau setidaknya lebih menggigit: menciptakan obat nyamuk pamungkas. Bukan sembarang obat nyamuk, tapi sebuah revolusi dalam dunia pengusiran serangga bersayap. Musuh bebuyutannya bukan nyamuk itu sendiri, melainkan merk populer “Mampus Nyamuk” yang logonya tersenyum sinis dari setiap sudut warung kelontong. Dendam pribadi ini berakar dari insiden traumatik beberapa tahun lalu, ketika seekor nyamuk *Aedes Aegypti* yang diduga kuat disponsori oleh “Mampus Nyamuk” mendarat di hidungnya tepat saat ia mempresentasikan ide briliannya tentang sisir berbahan dasar mi instan kepada calon investor.
+
+Di atas meja kerjanya yang penuh noda aneka warna dan bau tak terdefinisi, terhampar bahan-bahan yang akan membuat ahli kimia manapun mempertanyakan kembali pilihan karirnya. Ada ekstrak bunga sepatu yang dipetik saat bulan purnama (menurut Agus, ini penting untuk “resonansi astral”), air rendaman kulit jengkol (untuk “aroma kejutan”), dan bintang utama hari ini: sekarung penuh serbuk gergaji berwarna kecoklatan pucat dengan semburat hijau lumut tipis.
+
+“Ini bukan serbuk gergaji biasa, oh bukan,” gumam Agus pada dirinya sendiri, atau mungkin pada toples acar timun yang menatapnya kosong dari rak. “Ini dari pohon Pinus *Resinosa Melankolis* yang hanya tumbuh di lereng utara Hutan Pinus Napas Naga. Diberikan oleh seorang pedagang kayu nomaden misterius sebagai… bonus apresiasi atas pembelian gagang cangkul ukir naga saya.” Narator cerita ini, yang kebetulan sedang menguping dari balik tumpukan koran bekas, sedikit ragu apakah pedagang kayu itu benar-benar “misterius” atau hanya bingung bagaimana cara membuang sisa serbuk gergajinya. Tapi, detail kecil seperti itu seringkali hilang dalam narasi besar penemuan ilmiah, bukan?
+
+Dengan gerakan seorang konduktor orkestra yang sedang memimpin simfoni sumbang, Agus mulai mencampur bahan-bahannya. Serbuk gergaji pinus istimewa itu dituang ke dalam sebuah bekas kaleng biskuit bergambar keluarga kerajaan entah dari negara mana. Lalu, ekstrak bunga sepatu diteteskan dengan pipet yang ujungnya sedikit penyok. Terakhir, air rendaman kulit jengkol ditambahkan sambil Agus menahan napas – bukan karena baunya, tapi karena konsentrasi tingkat tinggi yang diperlukan untuk tidak menumpahkannya ke cetak biru mesin pembuat kopi otomatis dari singkong yang tergeletak di dekatnya.
+
+Hasilnya adalah adonan kental berwarna abu-abu keunguan yang mengeluarkan asap tipis beraroma aneh: campuran tajam pinus, manis samar bunga sepatu, dan… yah, aroma khas jengkol yang tak bisa disangkal. Agus menyalakannya dengan korek api panjang, seperti menyalakan dupa di kuil ilmu pengetahuan versinya sendiri. Asap ungu pekat mulai membubung, memenuhi garasi dengan aroma yang, sejujurnya, cukup memusingkan.
+
+“Berhasil!” seru Agus, terbatuk sedikit. “Era baru pengusiran nyamuk telah dimulai!”
+
+## Invasi Fashionista Bersayap
+
+Efek penemuan Agus memang instan, namun sama sekali tidak seperti yang diharapkannya. Bukannya mengusir nyamuk, asap ungu beraroma pinus-jengkol itu justru bertindak seperti panggilan diskon besar-besaran di pusat perbelanjaan bagi para *Culicidae*. Dalam radius satu kilometer dari garasi Agus, setiap nyamuk – dari *Anopheles* malaria yang biasanya murung hingga *Culex* rumahan yang cenderung apatis – mendadak merasakan dorongan aneh yang tak tertahankan.
+
+Bukan dorongan untuk menggigit manusia atau menghisap darah hewan ternak. Bukan pula dorongan untuk terbang ke arah cahaya atau sumber air. Tidak. Mereka merasakan hasrat mendalam yang belum pernah tercatat dalam sejarah entomologi: ketertarikan luar biasa pada kaus kaki bermotif polka dot.
+
+Bu Parmi, tetangga sebelah Agus yang hidupnya didedikasikan untuk merajut kesabaran menghadapi kelakuan Aneh Agus dan memanjakan kucing kesayangannya, Mochi, adalah orang pertama yang menyadari fenomena ganjil ini. Ia baru saja selesai menjemur cuciannya, termasuk koleksi kaus kaki polka dot warna-warni kesayangannya, ketika pemandangan luar biasa itu terjadi.
+
+Sekawanan nyamuk, mungkin berjumlah ratusan, terbang dalam formasi yang mencurigakan mirip bentuk hati (atau mungkin ginjal, perspektif memang penting) tepat di atas jemuran kaus kakinya. Mereka tidak berdengung seperti biasa, melainkan mengeluarkan suara kepakan sayap ritmis yang samar-samar terdengar seperti intro lagu pop era 80-an. Mochi, si kucing oranye gembul yang biasanya hanya tertarik pada tidur siang dan ikan pindang, kini duduk tegak di bawah jemuran, matanya terpaku pada parade nyamuk itu dengan intensitas seorang kritikus seni di pameran avant-garde.
+
+“Agus! Kelakuanmu apa lagi ini?!” Bu Parmi berteriak ke arah garasi sebelah, suaranya nyaris tertelan oleh dengungan kolektif para nyamuk fashionista. “Kucing saya jadi aneh! Dan kenapa nyamuk-nyamuk ini mengagumi kaus kaki saya seolah itu karya seni agung?!”
+
+Tak lama kemudian, laporan serupa mulai bermunculan dari seluruh penjuru Kelurahan Mekar Jaya Sejahtera Sentosa. Pak Bejo, penjual bubur ayam, melaporkan nyamuk-nyamuk mencoba ‘mencuri’ kaus kaki polka dot yang ia pakai saat tidur. Ibu-ibu arisan panik karena nyamuk mengerubungi etalase toko pakaian anak yang memajang setelan tidur bermotif bintik-bintik. Situasi mulai lepas kendali, atau setidaknya, lepas dari logika normal.
+
+## Birokrasi Menghadapi Absurditas
+
+Kabar tentang invasi nyamuk berorientasi fashion ini akhirnya sampai ke telinga Pak RT Wibowo. Sebagai seorang birokrat yang memegang teguh prinsip bahwa setiap masalah, sekecil atau seaneh apapun, pasti memiliki formulir dan prosedur standar untuk menanganinya, Pak Wibowo segera bertindak. Ia mengenakan seragam Linmas kebesarannya, membawa map tebal berisi peraturan kelurahan (yang sebagian besar tentang tata cara pembuangan sampah organik dan larangan memelihara unggas di pekarangan sempit), dan mendatangi pusat kekacauan: rumah Agus Purnomo.
+
+“Selamat siang, Saudara Agus,” sapa Pak RT dengan nada datar yang biasa ia gunakan saat mengumumkan iuran keamanan atau jadwal kerja bakti. “Saya menerima laporan adanya gangguan ketertiban umum yang melibatkan populasi nyamuk dengan preferensi tekstil yang tidak lazim.”
+
+Agus, yang masih sedikit pusing karena asap penemuannya sendiri, mencoba menjelaskan. “Ini bukan gangguan, Pak RT! Ini… ee… demonstrasi teknologi! Obat nyamuk saya bekerja dengan cara… mengalihkan perhatian mereka! Ya, mengalihkan ke objek yang tidak berbahaya seperti… kaus kaki.”
+
+Pak RT Wibowo mengerutkan kening, mencoba mencari pasal yang relevan dalam mapnya. “Pengalihan perhatian nyamuk menggunakan motif polka dot… Hmm, sepertinya belum ada dalam Peraturan Daerah Nomor 7 Tahun 2011 tentang Pengendalian Vektor Penyakit Menular.” Ia membolak-balik halaman dengan serius. “Tapi, yang lebih mendesak sekarang adalah laporan dari Pak Sastro di Blok C. Warna cat pagarnya tidak sesuai dengan standar estetika kelurahan. Harusnya biru langit, dia malah pakai biru laut. Ini bisa merusak harmoni visual lingkungan.”
+
+Dan begitulah, investigasi tentang nyamuk aneh itu teralihkan sejenak oleh urgensi menegakkan palet warna pagar yang seragam. Pak RT menghabiskan dua puluh menit berikutnya menjelaskan perbedaan filosofis antara biru langit dan biru laut kepada Agus yang kebingungan, sementara di luar, nyamuk-nyamuk mulai mencoba menyusun mozaik dari debu di jendela menggunakan pola polka dot sebagai inspirasi. Fokus Pak RT pada masalah sepele ini, entah disengaja atau tidak, memberi Agus sedikit waktu untuk panik dalam diam.
+
+## Serbuk Gergaji Bertuah dan Tarian Serangga
+
+Sementara Pak RT sibuk dengan urusan cat pagar, Agus mulai curiga bahwa ada sesuatu yang lebih dari sekadar aroma pinus dan jengkol dalam penemuannya. Ia teringat pada serbuk gergaji itu. Pedagang kayu nomaden misterius (atau sekadar pelupa) itu memberikannya sambil berbisik, "Ini punya 'karakter' tersendiri, Mas. Hati-hati pakainya." Saat itu Agus mengira itu hanya taktik penjualan. Sekarang, ia tidak begitu yakin.
+
+Rasa penasarannya membawanya kembali ke sisa serbuk gergaji di karung. Dengan kaca pembesar yang biasanya ia gunakan untuk memeriksa kualitas telur rebus, Agus mengamati butiran-butiran kayu itu. Ada kilauan hijau aneh yang samar di beberapa partikel. Dan baunya… selain pinus, ada aroma lain yang sangat tipis, seperti ozon setelah hujan badai atau bau logam terbakar. Detail ini, yang awalnya ia abaikan, kini terasa signifikan. Serbuk gergaji ini jelas bukan sembarang sisa penggergajian.
+
+Di luar, perilaku nyamuk semakin eskalatif. Mereka tidak hanya tertarik pada polka dot, tapi juga mulai menunjukkan kecerdasan kolektif yang meresahkan. Sekelompok nyamuk terlihat mencoba membuka keran air di taman Bu Parmi. Kelompok lain tampak sedang berdebat sengit (terlihat dari kepakan sayap yang cepat dan tak beraturan) di depan poster film romantis yang tertempel di tiang listrik. Puncaknya adalah ketika beberapa warga melaporkan melihat formasi nyamuk yang bergerak ritmis di bawah lampu jalan, menirukan gerakan dasar tarian cha-cha.
+
+“Ini sudah melampaui batas preferensi fashion!” seru Bu Parmi, sambil menggendong Mochi yang kini menatap nyamuk menari dengan ekspresi campuran antara ngeri dan terpesona. “Mereka menari, Agus! MENARI!”
+
+## Klimaks Kaus Kaki dan Belimbing Wuluh
+
+Pak RT Wibowo, setelah akhirnya berhasil meyakinkan Pak Sastro untuk mempertimbangkan ulang pilihan warna birunya, kembali fokus pada masalah nyamuk. Dengan semangat birokrasi yang membara, ia mengumumkan implementasi "Prosedur Standar Pengendalian Nyamuk Non-Konformis Tingkat Kelurahan - Revisi 2.0". Prosedur ini melibatkan pengerahan seluruh anggota Linmas (yang berjumlah tiga orang, termasuk Pak RT sendiri), dipersenjatai dengan jaring kupu-kupu ukuran jumbo yang biasanya digunakan untuk menangkap layangan putus, serta pemutaran lagu dangdut koplo dengan volume maksimal dari pengeras suara masjid (setelah mendapat izin khusus, tentu saja). Teorinya, kombinasi jaring dan musik hingar-bingar akan membingungkan dan melemahkan nyamuk-nyamuk aneh itu.
+
+Sementara itu, Agus, dilanda kepanikan dan rasa bersalah (dicampur sedikit rasa bangga karena penemuannya *memang* berefek, walau salah), mencoba membuat penawar. Ia mencampur segala sesuatu yang ada di garasinya: sisa ekstrak bunga sepatu, cuka apel, bubuk cabai, bahkan sedikit oli bekas. Hasilnya adalah asap berwarna oranye terang yang, alih-alih menetralkan, malah membuat nyamuk-nyamuk itu menjadi lebih pintar. Mereka kini berkomunikasi menggunakan bahasa sandi kompleks yang melibatkan pola kepakan sayap dan sudut pendaratan di dinding. Beberapa bahkan mulai menulis pesan singkat di jendela berdebu menggunakan kaki mereka: "KIRIM LEBIH BANYAK POLKA DOT".
+
+Di tengah kekacauan – Linmas mengejar nyamuk dengan jaring sambil bergoyang mengikuti irama dangdut, Agus batuk-batuk karena asap oranye, Pak RT meneriakkan instruksi melalui megafon – Bu Parmi dan Mochi secara tak sengaja membuat penemuan kunci. Mochi, dalam upayanya menangkap seekor nyamuk yang terbang terlalu rendah, menjatuhkan sekeranjang belimbing wuluh yang baru dipetik Bu Parmi. Beberapa buah terguling dan pecah di dekat tumpahan air dari selang taman, tepat di sebelah kaus kaki polka dot milik Bu Parmi yang terjatuh dari jemuran.
+
+Ajaibnya, nyamuk-nyamuk yang mendekati area itu mendadak limbung, terbang tak tentu arah, dan kehilangan minat pada polka dot. Mereka tampak kembali ke perilaku nyamuk normal: berdengung tak jelas dan mencoba menggigit pergelangan kaki Pak RT.
+
+“Agus! Lihat!” teriak Bu Parmi, menunjuk ke arah belimbing wuluh dan kaus kaki basah.
+
+Sebuah bola lampu imajiner (mungkin ditenagai kentang rebus) menyala di atas kepala Agus. Dengan semangat baru, ia berlari ke dapur Bu Parmi, memeras jus belimbing wuluh, dan mencampurnya dengan air rendaman kaus kaki polka dot bekas yang ia pungut. Campuran hijau keruh itu kemudian ia semprotkan ke udara menggunakan botol bekas parfum istrinya.
+
+Hasilnya dramatis. Nyamuk-nyamuk yang terkena semprotan itu berhenti menari, berhenti berkomunikasi, dan berhenti terobsesi dengan polka dot. Mereka terbang menjauh dengan gaya lesu, seolah baru saja sadar dari mimpi demam yang sangat aneh. Aroma pinus-jengkol perlahan memudar, digantikan bau asam belimbing dan… kaus kaki lembab.
+
+Pak RT Wibowo, meskipun bingung dengan perubahan mendadak itu, segera mengklaim keberhasilan "Prosedur Standar Pengendalian Nyamuk Non-Konformis Tingkat Kelurahan - Revisi 2.0". Ia kemudian menghabiskan seminggu berikutnya menyusun laporan setebal 50 halaman yang menyalahkan kombinasi kompleks antara perubahan iklim mikro lokal, pengaruh tren *fast fashion* global pada serangga, dan kemungkinan adanya medan magnet anomali di bawah Blok C (dekat rumah Pak Sastro yang pagarnya berwarna salah). Laporan itu juga merekomendasikan pembentukan "Satuan Tugas Khusus Pengkajian Dampak Motif Tekstil pada Perilaku Vektor Penyakit".
+
+Agus Purnomo, tentu saja, tidak kapok. Ia menyimpan sisa serbuk gergaji misterius itu baik-baik, kini yakin bahwa itu bukan berasal dari pohon Pinus *Resinosa Melankolis*, melainkan mungkin dari sesuatu yang jauh lebih… luar biasa. Rencana berikutnya: membuat parfum pria dengan aroma dasar serbuk gergaji bertuah, dengan *hint* jengkol dan kaus kaki polka dot. Pasar, menurutnya, pasti siap untuk itu. Narator, sambil menggelengkan kepala, hanya bisa bertanya-tanya tentang nasib masa depan para pedagang kaus kaki dan keamanan motif polka dot di kelurahan tersebut. Misteri serbuk gergaji itu sendiri? Mungkin lebih baik tidak diungkap lebih jauh, demi kewarasan semua pihak yang terlibat.
+
+---
+**Illustration:** "An absurd chaotic scene in a suburban Indonesian neighborhood at dusk. In the center, dozens of mosquitoes wearing tiny imaginary polka dot bow ties are dancing the cha-cha in mid-air under a street lamp. A panicked, wild-haired inventor (Agus Purnomo) is accidentally spraying bright orange smoke from a beaker. A stern-looking local official in an oversized uniform (Pak RT Wibowo) is ineptly trying to catch the dancing mosquitoes with a giant butterfly net while loud dangdut music blares from a nearby mosque speaker. A skeptical middle-aged woman (Bu Parmi) stands nearby, holding a fat orange cat (Mochi), pointing with disbelief at a puddle containing squashed starfruits and a wet polka dot sock, where some mosquitoes are suddenly flying away normally. The overall mood is comical, confusing, and brightly colored."

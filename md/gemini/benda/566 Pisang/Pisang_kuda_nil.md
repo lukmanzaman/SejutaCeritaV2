@@ -1,0 +1,106 @@
+# Manifesto Kuning Sang Kuda Nil Perkotaan
+
+## Kegelisahan Lantai Empat
+
+Pak Probo Pangaribuan adalah pria yang hidupnya ditopang oleh keteraturan sekokoh fondasi gedung arsip nasional dan semembosankan katalog perangko langka terbitan Hindia Belanda tahun 1923. Setiap pagi, tepat pukul 06:17, ia akan menyeduh teh melati dengan dua setengah sendok gula (tidak kurang, tidak lebih), membaca kolom obituari koran lokal (bukan karena morbid, tapi untuk memastikan kenalannya masih eksis), dan menyemir sepatu pantofelnya hingga bisa dipakai bercermin, meskipun hari itu ia tidak berencana keluar rumah sama sekali. Rutinitasnya adalah benteng pertahanan melawan kekacauan alam semesta yang, menurut pengamatannya yang cermat, semakin hari semakin gemar melemparkan kejutan-kejutan tak menyenangkan, seperti kenaikan harga materai atau perubahan jadwal tayang ulang serial detektif favoritnya.
+
+Namun, benteng keteraturan Pak Probo mulai retak sejak kedatangan penghuni baru di unit 5B, tepat di atas apartemennya. Masalahnya bukan pada suara langkah kaki yang berat – itu bisa dimaklumi, mungkin penyewa baru adalah kolektor lemari besi antik atau penggemar olahraga sumo rumahan. Masalahnya juga bukan pada gelegar musik aneh yang sesekali terdengar di malam hari, campuran antara gamelan Sunda, raungan mesin pemotong rumput, dan nyanyian paus bungkuk yang sedang patah hati. Pak Probo, dengan toleransi yang dipaksakan, mencoba menganggapnya sebagai bentuk 'ekspresi seni kontemporer' yang gagal ia pahami.
+
+Masalah utamanya, yang benar-benar menguji batas kesabaran dan kewarasan Pak Probo, adalah aroma. Aroma yang menyengat, manis memabukkan, dan tak salah lagi: bau pisang. Bukan sekadar bau satu-dua buah pisang yang dibiarkan matang di meja makan. Ini adalah bau pisang dalam skala industrial. Bau pisang yang seolah merembes melalui beton, menyusup lewat celah ventilasi, dan menetap di tirai serta lubang hidung Pak Probo dengan intensitas yang membuat pabrik selai pisang terbesar di negeri ini pun akan merasa rendah diri. Ditambah lagi, suara-suara aneh yang menyertai aroma itu: bunyi gedebuk ritmis, desisan seperti panci presto raksasa, dan gelegak cairan dalam jumlah besar.
+
+"Tidak wajar," gumam Pak Probo pada suatu Selasa pagi, sambil mengukur ketebalan debu di bingkai fotonya dengan jangka sorong digital (kebiasaan lama dari masa kerjanya di Departemen Audit Filateli). "Sangat tidak wajar. Siapa yang butuh pisang sebanyak itu? Apakah dia membuka usaha keripik pisang ilegal di apartemen studio? Atau... jangan-jangan..." Pikiran Pak Probo melayang ke skenario-skenario absurd yang melibatkan sekte pemuja dewa pisang atau laboratorium rahasia pengembangan senjata biologis berbasis buah.
+
+Puncaknya terjadi pada hari Rabu, ketika sebuah truk kontainer berpendingin dengan logo mencolok – gambar jempol kaki raksasa menginjak bulan sabit sambil mengedipkan mata, bertuliskan "Pisang Kuantum Cap Jempol Kaki: Rasa dari Dimensi Lain!" – mencoba bermanuver di jalan sempit depan gedung apartemen. Muatannya, tentu saja, adalah peti-peti kayu berisi pisang, yang diturunkan dengan susah payah menggunakan katrol darurat yang tampaknya dioperasikan dari jendela unit 5B. Pak Probo menyaksikan seluruh adegan itu dari balik tirai renda jendela dapurnya, buku catatan kecil dan pensil 2B tergenggam erat di tangannya yang sedikit gemetar. Ia mencatat nomor plat truk, ciri-ciri kuli angkut (satu memakai penutup mata bajak laut, satu lagi bersiul lagu tema serial koboi tahun 70-an), dan yang paling penting, jumlah peti yang berhasil diangkut ke atas: tujuh belas peti besar! Salah satu peti, yang nyaris jatuh menimpa pot geranium kesayangannya, memiliki stiker tambahan berwarna ungu neon yang berkilauan aneh. Pak Probo mencatatnya sebagai "detail mencurigakan nomor 3".
+
+"Ini sudah keterlaluan," desisnya. "Aktivitas kuda nil yang mencurigakan!" Tunggu. Kuda nil? Dari mana pikiran itu datang? Oh ya, beberapa hari lalu, saat pintu unit 5B tak sengaja terbuka sedikit ketika petugas pengantar piza (yang tampak kebingungan dan sedikit trauma) keluar, Pak Probo sempat melihat sekilas ke dalam. Ia bersumpah melihat siluet abu-abu besar memakai topi bowler kecil yang miring sedang sibuk mengaduk sesuatu dalam tong besar. Bentuknya... tidak salah lagi... seperti kuda nil. Kuda nil di apartemen lantai lima? Absurditas situasi itu begitu menusuk logikanya, hingga otaknya secara otomatis mengklasifikasikannya sebagai 'halusinasi akibat paparan aroma pisang berlebih'. Tapi kini, dengan truk kontainer dan peti-peti misterius itu, keraguan muncul kembali.
+
+Mungkin sudah saatnya ia melakukan sesuatu yang di luar kebiasaannya. Sesuatu yang melanggar zona nyamannya. Sesuatu yang melibatkan interaksi dengan otoritas. Pak Probo menarik napas dalam-dalam, merapikan kerah piyamanya, dan meraih telepon. Ada satu departemen pemerintah yang mungkin bisa menangani situasi seaneh ini.
+
+## Departemen dan Formulirnya yang Agung
+
+Agen Rahmawati dari Departemen Pengawasan Fauna Perkotaan yang Tidak Biasa (DPFPTB) tiba satu jam kemudian. Kedatangannya ditandai oleh suara sirene mobil dinasnya yang tidak biasa – alih-alih 'wiu-wiu' standar, sirenenya memainkan nada 'Cicak-Cicak di Dinding' dalam tempo *allegro* yang mengganggu. Agen Rahmawati sendiri adalah perwujudan efisiensi birokrasi yang berjalan: setelan abu-abu kaku yang disetrika sempurna, kacamata berbingkai tebal yang bertengger di hidung mancungnya, dan sebuah tas koper aluminium yang tampak lebih berat dari seekor anak gajah.
+
+"Pak Probo Pangaribuan?" tanyanya dengan nada datar yang menyiratkan bahwa emosi adalah kemewahan yang tidak tercakup dalam anggaran departemennya. "Saya Agen Rahmawati, DPFPTB. Kami menerima laporan Anda mengenai... uhm..." ia melirik catatannya, "...'potensi keberadaan mamalia semi-akuatik non-domestik dengan kecenderungan akumulasi buah tropis berlebih di zona hunian vertikal densitas tinggi'."
+
+Pak Probo, yang terkesan sekaligus ngeri oleh jargon resmi itu, mengangguk kaku. "Benar, Bu Agen. Di atas. Unit 5B. Baunya... dan suaranya... dan kemarin ada truk..."
+
+"Tenang, Pak Probo," potong Agen Rahmawati sambil membuka koper aluminiumnya, memperlihatkan bukan senjata atau alat investigasi canggih, melainkan tumpukan formulir berwarna-warni yang tertata rapi berdasarkan kode alfanumerik. "Prosedur standar mengharuskan kita memulai dengan Formulir Keluhan Awal Warga Terdampak Langsung, kode F-KWL-001a, rangkap lima. Mohon isi bagian identitas pelapor, kronologi singkat kejadian (tidak lebih dari 250 kata, gunakan poin-poin jika perlu), dan skala gangguan aroma pada skala Likert 1 sampai 7, di mana 1 adalah 'aroma samar bunga sepatu layu' dan 7 adalah 'serangan olfaktori skala penuh oleh durian matang yang meledak di ruang tertutup'."
+
+Selama dua puluh menit berikutnya, Pak Probo berjibaku dengan formulir tersebut, dibantu oleh Agen Rahmawati yang dengan sabar menjelaskan perbedaan antara 'gangguan auditori sporadis' dan 'polusi suara ritmis persisten', serta pentingnya memilih warna pulpen yang sesuai (hitam untuk fakta, biru untuk dugaan, merah hanya untuk keadaan darurat tingkat Omega). Perhatian Pak Probo terus-menerus teralih. Ia lebih tertarik pada kualitas kertas formulir (tampaknya 80gsm, sedikit kasar, mungkin daur ulang), jenis penjilidan koper aluminium Agen Rahmawati (engsel ganda, kunci kombinasi empat digit), dan noda kecil berwarna coklat kemerahan di ujung lengan jas sang agen. Noda saus kacang? Bekas insiden sate ayam saat makan siang? Atau... darah? (Otaknya kembali liar).
+
+"Jadi," kata Agen Rahmawati setelah Pak Probo akhirnya menyerahkan formulir yang penuh coretan dan catatan pinggir tentang kualitas staples, "Anda *menduga* pelakunya adalah seekor *Hippopotamus amphibius*?"
+
+"Yah," Pak Probo ragu-ragu, "Saya hanya melihat siluetnya sekilas. Besar, abu-abu, pakai topi bowler. Mungkin saja itu hanya... patung kuda nil yang sangat realistis? Atau seseorang berkostum kuda nil untuk pesta?" Keraguannya muncul kembali. Kesaksiannya terasa goyah bahkan untuk dirinya sendiri.
+
+"Topi bowler, Anda bilang?" Alis Agen Rahmawati terangkat sedikit, nyaris tak terlihat. "Menarik. Tercatat dalam Formulir Observasi Detail Tak Lazim, kode F-ODTL-007b." Ia mengambil formulir lain, kali ini berwarna kuning kenari. "Deskripsikan topinya."
+
+Pak Probo mencoba mengingat. "Kecil. Dibandingkan ukuran kepalanya... eh, siluetnya. Miring ke kiri. Warnanya gelap, mungkin hitam atau biru tua."
+
+"Terima kasih atas kerja samanya, Pak Probo," kata Agen Rahmawati sambil membereskan formulirnya. "Sekarang saya akan melakukan investigasi langsung ke unit 5B. Mohon tetap di unit Anda dan jangan melakukan kontak apa pun dengan subjek investigasi sampai ada instruksi lebih lanjut. Jika terjadi eskalasi situasi – misalnya, terdengar suara gergaji mesin atau muncul tentakel dari bawah pintu – segera hubungi hotline darurat DPFPTB di nomor..." Ia menyerahkan kartu nama dengan nomor telepon 15 digit dan serangkaian simbol aneh.
+
+Saat Agen Rahmawati menaiki tangga menuju lantai lima, Pak Probo hanya bisa berdiri terpaku di ambang pintu apartemennya, memegang kartu nama DPFPTB yang terasa dingin di tangannya. Ia sama sekali tidak merasa lebih tenang. Malah, pertemuannya dengan birokrasi yang absurd itu membuatnya semakin yakin bahwa apa pun yang terjadi di unit 5B, itu pasti jauh lebih aneh dari yang bisa ia bayangkan. Dan entah kenapa, ia punya firasat buruk tentang stiker ungu neon di peti pisang itu. Detail kecil yang mengganggu, seperti koma yang salah tempat dalam sebuah kalimat penting.
+
+## Sang Filosof Kuda Nil dan Proyek Agungnya
+
+Pintu unit 5B tidak diketuk, melainkan didobrak dengan sopan oleh Agen Rahmawati menggunakan alat khusus dari kopernya yang mengeluarkan suara 'plop' lembut seperti membuka botol sampanye murahan. Aroma pisang yang menyengat langsung menyerbu koridor, lebih pekat dari sebelumnya, disertai nada rendah dengungan mesin.
+
+Di dalam, pemandangannya adalah simfoni kekacauan terorganisir. Dinding-dinding dipenuhi diagram-diagram rumit yang digambar dengan spidol warna-warni, menampilkan gambar pisang, gelombang otak, rumus-rumus fisika yang tampak meragukan, dan gambar seekor plankton yang tersenyum bijak. Tumpukan kulit pisang yang sudah menghitam disusun membentuk struktur-struktur mirip pagoda mini di sudut ruangan. Di tengah ruangan, mendominasi pemandangan, berdiri sebuah mesin rakitan yang tampak seperti persilangan antara alat penyulingan alkohol ilegal, organ pipa gereja, dan mesin jahit industri. Tabung-tabung kaca berisi cairan kuning keruh bergelegak, kabel-kabel berwarna pelangi menjalar ke mana-mana, dan di pusatnya terdapat sebuah kursi gigi bekas yang dimodifikasi dengan helm aneh terbuat dari saringan teh dan antena TV model lama.
+
+Dan di samping mesin itu, berdiri sang penghuni: seekor kuda nil. Bukan siluet, bukan kostum. Seekor kuda nil sungguhan, berukuran sedang, berdiri tegak dengan dua kaki belakangnya (yang tampak sedikit dipaksakan), mengenakan celemek koki yang ternoda dan topi bowler kecil yang miring persis seperti deskripsi Pak Probo. Ia sedang sibuk menuangkan cairan kental berwarna coklat dari sebuah jeriken besar ke dalam salah satu corong mesin, sambil bersenandung pelan lagu keroncong dengan logat pesisir utara yang kental.
+
+"Selamat siang," kata Agen Rahmawati, tanpa menunjukkan keterkejutan sedikit pun. Profesionalisme DPFPTB memang legendaris. "Saya Agen Rahmawati dari Departemen Pengawasan Fauna Perkotaan yang Tidak Biasa. Anda diduga adalah... Horatius?"
+
+Kuda nil itu menoleh, matanya yang kecil berkedip ramah di balik bulu matanya yang panjang. "Ah, leres, Mbak Agent," jawabnya dengan suara bariton yang mengejutkan, logatnya campuran antara Tegal dan aksen bangsawan Inggris palsu. "Horatius Pramudya Wiryodiningrat, totok lahir batin, tapi panggil saja Horatius. Nyuwun sewu, lagi repot niki. Proyek Agung hampir mencapai tahap kritis."
+
+"Proyek Agung?" Agen Rahmawati mengeluarkan formulir baru, kali ini berwarna hijau limau. "Formulir Investigasi Aktivitas Non-Standar Fauna Perkotaan, kode F-IANS-011c. Bisa jelaskan sifat 'Proyek Agung' ini, Tuan Horatius?"
+
+Horatius meletakkan jerikennya dan mengelap tangannya yang berselaput di celemek. Wajahnya berseri-seri dengan antusiasme seorang ilmuwan gila yang baru saja menemukan cara mengubah timah menjadi keju cheddar. "Ah, tentu saja, Mbak Agent! Dengan senang hati! Ini adalah puncak karya hidup saya! Sebuah mahakarya rekayasa bio-psiko-kuantum! Saya menyebutnya: Generator Empati Lintas Spesies Bertenaga Fermentasi Pisang!"
+
+Agen Rahmawati menulis dengan cepat. "Generator... Empati... Lintas... Spesies... Bertenaga... Fermentasi... Pisang," ulangnya datar. "Tujuannya?"
+
+"Tujuannya mulia, Mbak Agent!" seru Horatius, melambaikan tangannya yang besar hingga nyaris menyenggol tabung reaksi berisi cairan ungu berpendar. "Untuk menjembatani jurang komunikasi antar makhluk hidup! Bayangkan, manusia akhirnya bisa memahami keluhan eksistensial plankton! Kita bisa tahu apa yang sebenarnya dipikirkan cacing tanah saat hujan! Kita bisa berdiskusi filsafat dengan kecoa! Ini akan merevolusi hubungan kita dengan biosfer!"
+
+"Dan... pisang?" tanya Agen Rahmawati, menunjuk tumpukan peti di sudut ruangan, termasuk peti dengan stiker ungu neon yang berkilauan samar.
+
+"Ah, pisang!" Mata Horatius berbinar. "Bukan sembarang pisang, Mbak Agent. Harus pisang jenis tertentu, dipanen pada fase bulan sabit akhir, difermentasi dengan ragi khusus yang saya kembangkan dari lumut kerak Antartika, lalu disuling untuk mengekstrak... 'resonansi frekuensi gamma'-nya! Hanya energi unik dari pisang yang difermentasi secara tepat yang bisa mengkalibrasi matriks empati generator ini!"
+
+Penjelasan Horatius berlanjut selama lima belas menit berikutnya, melibatkan konsep-konsep seperti 'jaringan miselium psikis', 'konduktivitas emosional klorofil', dan 'efek terowongan kuantum pada neurotransmiter serangga'. Agen Rahmawati mendengarkan dengan saksama, sesekali menyela untuk menanyakan hal-hal teknis terkait prosedur pengisian formulir, seperti apakah 'resonansi frekuensi gamma' termasuk dalam kategori 'emisi energi non-ionisasi' atau 'fenomena parapsikologis buah-buahan'.
+
+Fokus Agen Rahmawati pada prosedur dan formulir, serta penjelasan Horatius yang begitu detail dan terdengar (secara absurd) ilmiah, berhasil mengalihkan perhatian dari pertanyaan mendasar: bagaimana mungkin seekor kuda nil tinggal di apartemen lantai lima, berbicara multi-logat, dan membangun mesin aneh? Situasi itu begitu ganjil sehingga otak rasional cenderung menerimanya sebagai latar belakang yang tidak perlu dipertanyakan, dan fokus pada detail yang lebih 'bisa diproses', seperti formulir dan pisang.
+
+"Jadi, Tuan Horatius," kata Agen Rahmawati akhirnya, setelah mengisi beberapa halaman formulir hijau limau, "berdasarkan Peraturan DPFPTB Pasal 17, Ayat 3b, mengenai 'akumulasi materi organik berpotensi fermentasi di atas batas toleransi struktural bangunan multi-hunian', saya terpaksa harus menyita sementara persediaan pisang Anda ini untuk evaluasi lebih lanjut." Ia menunjuk ke arah tumpukan peti.
+
+"Disita?!" Horatius tampak panik. "Tidak bisa, Mbak Agent! Proyek ini hampir selesai! Saya hanya butuh satu jenis pisang lagi, yang paling krusial! Pisang dari peti itu!" Ia menunjuk peti dengan stiker ungu neon. "Pisang Kuantum Cap Jempol Kaki! Itu katalisator utamanya!"
+
+## Kekacauan Kuning dan Kontrak Penelitian
+
+Saat Agen Rahmawati melangkah menuju tumpukan peti dengan niat menyegelnya menggunakan pita segel resmi DPFPTB (berwarna jingga dengan hologram capung menari), kakinya tak sengaja menyenggol sebuah kabel longgar yang menjuntai dari mesin Horatius. Kabel itu terhubung ke sebuah sensor kecil yang tertempel di peti Pisang Kuantum Cap Jempol Kaki.
+
+Ada percikan api kecil, diikuti dengungan mesin yang meningkat drastis menjadi raungan memekakkan telinga. Tabung-tabung kaca bergetar hebat, cairan di dalamnya berpendar dengan cahaya kuning yang menyilaukan. Topi bowler Horatius terlepas dan melayang sejenak di udara sebelum jatuh kembali ke kepalanya, kini sedikit lebih miring.
+
+"Astaga!" pekik Horatius. "Terpicu terlalu cepat! Belum dikalibrasi!"
+
+Agen Rahmawati, meskipun terkejut, secara refleks meraih formulir baru dari kopernya – Formulir Laporan Insiden Eskalasi Tak Terduga, kode F-LIET-999z, berwarna merah menyala.
+
+Namun, sebelum ia sempat menulis huruf pertama, seluruh ruangan bermandikan cahaya kuning intens. Ada sensasi aneh seperti ditarik ke segala arah sekaligus, diikuti suara 'WHOOOMPH' yang menggema, seolah alam semesta baru saja bersendawa.
+
+Cahaya mereda. Mesin Horatius kembali berdengung pelan, mengeluarkan kepulan asap beraroma pisang gosong. Horatius dan Agen Rahmawati saling pandang, lalu perlahan melihat ke sekeliling. Apartemen itu tampak sama, tetapi juga berbeda secara subtil. Diagram plankton tersenyum di dinding kini mengenakan dasi kupu-kupu kuning. Salah satu pagoda kulit pisang telah digantikan oleh tumpukan bebek karet berwarna kuning cerah. Dan di tempat tumpukan peti Pisang Kuantum Cap Jempol Kaki tadi berada, kini terparkir sebuah... taksi. Taksi kuning khas perkotaan, lengkap dengan argo dan pengharum ruangan beraroma pinus.
+
+Di lantai bawah, Pak Probo Pangaribuan menjerit kaget. Ia sedang berdiri di tengah ruang tamunya, yang kini terasa jauh lebih sempit karena kehadiran sebuah peti kayu besar berstiker ungu neon yang berkilauan. Di atas kepalanya, bertengger dengan nyaman seekor bebek karet kuning. Dan di luar jendela, ia bisa melihat jas hujan kuning kesayangannya yang tadi tergantung di dekat pintu, kini berkibar dengan gagah di tiang bendera gedung balai kota, lima blok jauhnya. Buku catatannya terjatuh, terbuka di halaman berisi daftar keluhan tentang kuda nil, kini dengan tambahan catatan kaki: "Observasi tambahan: potensi teleportasi objek berwarna kuning."
+
+Kembali ke unit 5B. Agen Rahmawati menatap taksi di ruangan itu, lalu menatap Horatius, lalu kembali menatap taksi. Ekspresi datarnya retak sedikit, digantikan oleh kilatan... minat?
+
+"Tuan Horatius," katanya pelan, mengabaikan formulir merah di tangannya. "Generator Empati Lintas Spesies Anda... tampaknya memiliki efek samping yang... tidak terduga."
+
+Horatius menggaruk kepalanya yang besar dengan kaki depannya. "Yah, saya kira ini bisa disebut 'sukses parsial'. Transferensi spasial berbasis kroma kuning. Bukan empati plankton, memang, tapi tetap saja... menarik secara teoretis."
+
+Agen Rahmawati tiba-tiba teringat sebuah memo internal DPFPTB yang baru saja ia terima pagi itu, mengenai 'dorongan inovasi disruptif dari sumber fauna perkotaan yang tidak konvensional'. Memo itu menekankan pentingnya mengidentifikasi dan, jika memungkinkan, mengkomersialkan teknologi aneh yang mungkin muncul dari aktivitas hewan-hewan yang diawasi departemen. Teleportasi objek kuning? Ini jelas masuk kategori 'disruptif'.
+
+"Tuan Horatius," kata Agen Rahmawati, nadanya kini berubah, lebih mirip seorang *venture capitalist* daripada birokrat. "Departemen mungkin tertarik untuk mendanai penelitian lebih lanjut mengenai... 'fenomena transferensi spasial berbasis kroma kuning' ini. Tentu saja, ini akan memerlukan pengajuan proposal yang komprehensif, studi kelayakan, analisis dampak lingkungan... dan pengisian beberapa formulir baru." Ia mengeluarkan setumpuk formulir lagi dari kopernya, kali ini berwarna emas berkilauan. "Kita mulai dengan Formulir Aplikasi Dana Riset Inovasi Fauna, kode F-ADRIF-001α..."
+
+Horatius tampak sedikit kecewa karena gagal mencapai empati plankton, tetapi prospek pendanaan dan pengakuan ilmiah (walaupun untuk hal yang salah) membuatnya kembali bersemangat. "Formulir? Tentu saja! Saya suka formulir! Terutama yang berwarna emas! Apakah ada bagian untuk diagram?"
+
+Sementara itu, di lantai bawah, Pak Probo Pangaribuan sedang panik mencoba mengukur dimensi peti Pisang Kuantum Cap Jempol Kaki dengan meteran gulungnya, sambil sesekali melirik bebek karet di kepalanya dengan curiga. Logikanya berusaha keras memahami bagaimana sebuah peti bisa muncul begitu saja di ruang tamunya. Mungkin ada hubungannya dengan pipa ledeng? Atau medan magnet bumi? Atau mungkin... hanya mungkin... kuda nil di lantai atas benar-benar tahu apa yang dilakukannya. Dan itu adalah pemikiran yang jauh lebih menakutkan daripada sekadar bau pisang. Ia mulai menulis lagi di buku catatannya, kali ini dengan pulpen merah.
+
+---
+**Illustration:** "An absurdly domestic scene inside a cluttered fifth-floor apartment. A medium-sized hippopotamus (Horatius), wearing a stained chef's apron and a small, tilted bowler hat, is enthusiastically showing a stack of shimmering gold-colored government forms to a stern-looking female agent (Agent Rahmawati) in a grey suit. Behind them, a bizarre homemade machine made of pipes, glass tubes bubbling with yellow liquid, and a modified dentist chair hums quietly. In the middle of the room, incongruously parked where a pile of banana crates used to be, sits a bright yellow city taxi cab. Strange diagrams involving bananas, brainwaves, and smiling plankton cover the walls. The overall mood is a blend of bureaucratic absurdity and mad science."

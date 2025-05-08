@@ -1,0 +1,90 @@
+# Riwayat Getir Sebatang Alat Pembersih Halaman
+
+## Prolegomena Seorang Arsiparis yang Terlupakan
+
+Dunia ini, pembaca yang budiman (jika memang ada yang cukup beruntung atau sial menemukan catatan ini), penuh dengan kisah-kisah agung para pahlawan berkuda, penemu bola lampu pijar yang sedikit terlalu sering meledak, dan politisi yang berjanji membangun jembatan bahkan di tempat yang tidak ada sungainya. Namun, sejarah seringkali alpa, atau lebih tepatnya, sengaja memalingkan muka dari para pahlawan tanpa tanda jasa yang sesungguhnya: objek-objek sehari-hari yang dengan tabah menanggung beban eksistensi kita yang berantakan.
+
+Izinkan saya, Ignatius Klompenberg, seorang arsiparis paruh waktu di Perpustakaan Daerah Kelurahan Mekar Jaya (yang koleksinya lebih banyak berisi nota belanjaan bekas daripada buku sastra klasik), mempersembahkan kepada Anda sebuah biografi yang telah lama tertunda. Ini adalah kisah hidup, pergulatan, dan mungkin, hanya mungkin, pencerahan spiritual dari sebuah entitas yang sering Anda injak, lempar ke sudut, atau gunakan untuk mengusir makhluk merayap yang tidak diinginkan. Saya berbicara tentang Sastro. Ya, Sastro si Sapu Lidi.
+
+Jangan mencibir. Saya tahu apa yang Anda pikirkan. "Hanya sapu lidi," gumam Anda dalam hati, sambil menyesap kopi instan yang rasanya seperti harapan yang pupus. Tapi saya katakan pada Anda, Sastro bukan *sekadar* sapu lidi. Dia adalah saksi bisu zaman, metafora kerapuhan eksistensi, dan, pada suatu Selasa sore yang sangat membosankan, satu-satunya benda yang berhasil mengeluarkan seekor marmut percobaan laboratorium yang kabur dari bawah lemari arsip saya. Kisah Sastro perlu diceritakan, bukan hanya sebagai pengingat akan kerendahan hati, tetapi juga sebagai peringatan bahwa bahkan benda paling sederhana pun memiliki narasi yang jauh lebih kompleks daripada yang terlihat di permukaan kulit luarnya yang kasar. Atau, dalam kasus Sastro, di antara lidi-lidinya yang terikat erat oleh seutas tali rafia ungu neon yang mencolok – sebuah detail yang, percayalah, akan menjadi penting nanti.
+
+## Asal Usul yang Berdaun dan Berangin
+
+Sastro tidak dilahirkan dalam pengertian biologis konvensional. Dia 'dirakit'. Kelahirannya dimulai jauh di atas tanah, di pucuk sebatang pohon kelapa yang berdiri dengan angkuh (atau mungkin hanya lelah) di halaman belakang rumah seorang pria bernama Pak Jumadi, yang lebih dikenal karena koleksi perangko bergambar jamurnya daripada kecintaannya pada hortikultura.
+
+Setiap lidi yang kelak akan menjadi bagian dari Sastro dulunya adalah tulang punggung daun kelapa, menikmati hari-harinya dengan berayun malas ditiup angin, menguping percakapan burung gereja yang tidak penting, dan sesekali menjadi tempat pendaratan darurat bagi capung yang mabuk nektar bunga kembang sepatu di dekatnya. Kehidupan itu sederhana, hijau, dan penuh dengan fotosintesis yang memuaskan.
+
+Namun, takdir, dalam wujud Pak Jumadi yang membawa galah bambu panjang dengan pisau arit terikat di ujungnya, punya rencana lain. Dengan beberapa tebasan yang kurang presisi dan seruan "Awas!" yang terlambat, daun-daun kelapa itu berjatuhan ke tanah dengan bunyi *gedebuk* yang tidak elegan. Proses selanjutnya melibatkan pengeringan di bawah sinar matahari tropis yang kejam, pemisahan lidi dari daging daun dengan ketelitian seorang ahli bedah saraf yang sedang bosan, dan akhirnya, pengikatan.
+
+Di sinilah elemen krusial itu masuk: tali rafia ungu neon. Di tengah lautan tali rafia coklat atau hijau kusam yang biasa, entah bagaimana seutas tali berwarna ungu cerah menyelinap masuk ke dalam persediaan Pak Jumadi. Mungkin itu hadiah promosi dari toko pupuk, mungkin istrinya membelinya untuk proyek kerajinan tangan yang tak pernah terwujud. Apapun alasannya, tali inilah yang dipilih untuk mengikat sekumpulan lidi pilihan menjadi satu kesatuan yang kohesif. Sastro pun 'lahir', terikat erat dalam pelukan ungu neon yang sedikit norak tapi tak terlupakan. Ada satu lidi di dekat pusat ikatan yang memiliki bekas goresan aneh, seperti huruf 'Z' yang ditulis oleh anak ayam. Saya, Ignatius, sempat menduga ini adalah semacam tanda kenabian, ramalan sapu lidi purba tentang peran kosmik Sastro. Namun, penyelidikan lebih lanjut (yang melibatkan kaca pembesar dan banyak spekulasi tak berdasar) akhirnya mengarah pada kesimpulan bahwa itu mungkin hanya bekas gigitan tupai yang penasaran. Sebuah petunjuk palsu, tampaknya, yang hanya menambah misteri keberadaan Sastro.
+
+## Periode Kelontong: Penantian dalam Debu dan Aroma Terasi
+
+Sastro, bersama beberapa lusin saudaranya yang baru dirakit, diangkut dengan gerobak reyot ke Toko Kelontong "Sumber Rejeki Tapi Jarang Untung" milik Pak Udin. Toko ini adalah sebuah institusi lokal, terkenal karena menjual hampir semua hal, mulai dari baut ukuran ganjil, obat nyamuk bakar merek kemarin sore, permen jahe yang kerasnya bisa memecahkan gigi palsu, hingga terasi dengan aroma yang mampu membuat hidung paling tebal sekalipun menyerah.
+
+Sastro menghabiskan minggu-minggu awalnya bersandar di sudut berdebu, di antara karung beras yang bocor dan tumpukan kaleng biskuit bergambar keluarga kerajaan antah berantah. Di sinilah dia pertama kali merasakan realitas dunia di luar pohon kelapa: lantai semen yang dingin, bau campuran kapur barus dan bawang goreng yang aneh, serta lalu lalang pelanggan dengan ekspresi wajah yang bervariasi dari putus asa mencari korek api hingga kebingungan memilih antara dua merek mie instan yang identik.
+
+Dia menyaksikan transaksi-transaksi kecil kehidupan: tawar-menawar harga telur ayam kampung, keluhan tentang kenaikan harga minyak goreng, dan gosip terbaru tentang perselingkuhan ketua RT dengan penyanyi dangdut keliling (yang ternyata hanya rumor yang disebarkan oleh penjual jamu gendong yang iri). Sastro hanya berdiri di sana, diam, menyerap atmosfer. Dia belajar tentang kesabaran, tentang ketidakpastian, dan tentang fakta bahwa debu adalah musuh abadi yang selalu kembali, tidak peduli seberapa sering dia (atau saudara-saudaranya) akan digunakan untuk melawannya.
+
+## Era Nyonya Puspita: Ordo Kebersihan dan Konspirasi Debu
+
+Pada suatu pagi yang cerah namun lembap, takdir Sastro berubah. Seorang wanita bertubuh gempal dengan kacamata berbingkai tebal dan tatapan mata setajam elang yang baru saja kehilangan mangsanya memasuki Toko Kelontong Pak Udin. Dialah Nyonya Puspita Wulandari Sastroamidjojo (nama belakangnya murni kebetulan, sumpah!), seorang pensiunan guru tata boga yang kini mendedikasikan hidupnya untuk memerangi entitas kasat mata yang ia sebut sebagai "ancaman debu global".
+
+"Saya perlu sapu lidi," katanya dengan suara nyaring yang membuat kaleng kerupuk udang bergetar. Matanya menyapu deretan sapu lidi dengan intensitas seorang jenderal memilih pasukan untuk misi bunuh diri. Pak Udin, yang sudah hafal dengan standar kebersihan Nyonya Puspita yang melampaui standar ruang operasi, hanya bisa mengangguk pasrah.
+
+Entah karena warna tali rafia ungu neonnya yang menarik perhatian, atau karena posisi berdirinya yang sedikit lebih tegak dari yang lain, Nyonya Puspita memilih Sastro. "Yang ini," putusnya, menunjuk Sastro dengan jari telunjuk yang terawat rapi. "Terlihat... berpotensi."
+
+Maka dimulailah babak baru dalam kehidupan Sastro. Dia dibawa ke kediaman Nyonya Puspita, sebuah rumah mungil bercat putih bersih yang halamannya dipenuhi pot-pot tanaman hias yang tersusun rapi secara geometris. Di sinilah Sastro benar-benar memulai 'karirnya'.
+
+Nyonya Puspita adalah seorang majikan yang menuntut. Setiap pagi pukul enam tepat, Sastro akan 'dibangunkan' dari tempat penyimpanannya di gudang belakang (yang lebih bersih dari dapur kebanyakan orang) untuk memulai ritual pembersihan halaman. Nyonya Puspita percaya bahwa debu tidak hanya kotor, tetapi juga merupakan agen intelijen dari kekuatan jahat tak dikenal yang bertujuan mengumpulkan informasi pribadi melalui partikel-partikel mikroskopis.
+
+"Jangan beri mereka kesempatan, Sastro!" seru Nyonya Puspita setiap pagi, seolah Sastro adalah prajurit setianya. "Sapu bersih! Jangan sisakan satu molekul pun!"
+
+Sastro, tentu saja, hanya melakukan apa yang dirancang untuk dilakukannya: menyapu daun kering, kerikil kecil, dan remah-remah kehidupan lainnya ke dalam tumpukan yang rapi. Namun, di mata Nyonya Puspita, setiap ayunan Sastro adalah pukulan telak terhadap konspirasi debu. Sastro menjadi saksi bisu obsesi Nyonya Puspita, mendengarkan monolog-monolognya tentang bagaimana tetangga sebelah, Pak Bronto si kolektor tutup botol, pasti agen ganda yang sengaja menanam pohon mangga agar daunnya berguguran di halamannya.
+
+"Lihat tutup botolnya itu, Sastro," bisik Nyonya Puspita suatu sore, sambil mengintip dari balik tirai jendela. "Terlalu berkilau. Pasti alat komunikasi rahasia." Sastro, yang saat itu sedang bersandar di dinding, hanya bisa 'menatap' lurus ke depan, tidak memberikan pendapat apa pun tentang teori konspirasi tutup botol.
+
+## Serangkaian Peristiwa Absurd yang Melibatkan Sebatang Sapu
+
+Kehidupan Sastro di bawah Nyonya Puspita tidak melulu tentang debu dan paranoia. Ada momen-momen absurditas murni yang mewarnai hari-harinya.
+
+Suatu kali, seekor bebek milik tetangga tiga rumah jauhnya, yang terkenal suka berjalan-jalan tanpa tujuan, tersesat ke halaman Nyonya Puspita. Nyonya Puspita, yang panik melihat unggas berbulu mengotori wilayah sterilnya, segera meraih Sastro. Bukan untuk memukul bebek itu (Nyonya Puspita anti kekerasan terhadap hewan, kecuali mungkin kecoa), tetapi untuk menggiringnya dengan lembut keluar gerbang. Sastro, dengan lidi-lidinya yang lentur, ternyata cukup efektif sebagai alat penggembala bebek darurat, meskipun bebek itu terlihat sangat bingung mengapa ia diusir oleh seikat ranting.
+
+Di lain waktu, keponakan Nyonya Puspita yang mengaku sebagai seniman konseptual datang berkunjung. Melihat Sastro bersandar di sudut, sang keponakan mendapat 'inspirasi'. Dengan izin yang setengah hati dari Nyonya Puspita, Sastro 'dipinjam' untuk menjadi bagian dari instalasi seni berjudul "Kekosongan Eksistensial dalam Rutinitas Domestik". Instalasi itu pada dasarnya adalah Sastro yang diletakkan di tengah ruangan kosong, disinari satu lampu sorot. Pameran itu gagal total. Hanya tiga orang yang datang (termasuk Nyonya Puspita dan Pak Bronto yang curiga), dan seorang kritikus seni lokal menulis ulasan singkat yang hanya berisi kata: "Sapu." Sastro dikembalikan ke gudang dengan sedikit tambahan debu galeri seni di ujung lidinya.
+
+Insiden paling menegangkan mungkin terjadi ketika Sastro secara tidak sengaja 'terlibat' dalam hilangnya kunci mobil Pak Bronto. Pak Bronto, setelah sesi curhat panjang lebar tentang kelangkaan tutup botol soda merek tertentu dari tahun 1978, lupa di mana ia meletakkan kunci mobil pikap tuanya. Setelah pencarian panik, kunci itu ditemukan tersangkut di antara lidi-lidi Sastro, yang kebetulan diletakkan di dekat pagar tempat Pak Bronto bersandar tadi. Pak Bronto menatap Sastro dengan penuh curiga selama seminggu penuh, seolah sapu lidi itu adalah bagian dari sindikat pencurian kunci internasional.
+
+Lalu ada insiden dengan Bimo, cucu Nyonya Puspita yang berusia lima tahun dan memiliki imajinasi liar serta ketertarikan pada api. Saat berkunjung, Bimo melihat Sastro dan, dengan logika anak-anak yang membingungkan, memutuskan bahwa Sastro adalah tumpukan kayu bakar yang sempurna untuk 'api unggun mini' di halaman belakang. Beruntung, Nyonya Puspita memergokinya tepat sebelum Bimo berhasil menyalakan korek api curiannya. Sastro selamat dari nasib menjadi abu, namun trauma kejadian itu (menurut interpretasi saya, Ignatius) mungkin meninggalkan bekas tak terlihat pada jiwa lidinya.
+
+## Pertarungan Abadi: Sapu Melawan Kucing Oren
+
+Musuh bebuyutan Sastro bukanlah debu atau anak kecil piromania, melainkan seekor kucing oranye gembul bernama Garfield (Nyonya Puspita bersikeras nama itu orisinal dan tidak ada hubungannya dengan komik strip populer). Garfield memiliki kebencian mendalam terhadap semua benda yang bergerak di lantai dan bukan makanan. Sastro, sebagai alat pembersih halaman, seringkali menjadi target serangannya.
+
+Setiap kali Sastro digunakan, Garfield akan mengintai dari balik pot bunga, ekornya berkedut, matanya menyipit. Lalu, dengan kecepatan yang mengejutkan untuk ukurannya, dia akan menerkam ujung lidi Sastro, bergulat dengannya seolah sedang melawan ular kobra berbisa. Nyonya Puspita akan berteriak, "Garfield, jangan! Itu Sastro, teman kita!" Garfield, tentu saja, tidak peduli. Baginya, Sastro adalah penyusup berisik yang mengganggu tidur siangnya.
+
+Pertarungan ini menjadi ritual harian. Sastro, meskipun pasif, menunjukkan ketahanan yang luar biasa. Lidi-lidinya mungkin sedikit bengkok atau tercabut satu-dua, tetapi dia tidak pernah benar-benar 'kalah'. Dia hanya akan terus disapu, mengabaikan cakar dan geraman kucing itu, sampai Nyonya Puspita berhasil mengusir Garfield dengan semprotan air. Saya, Ignatius, sering membayangkan pertarungan ini sebagai duel epik antara keteraturan (Sastro) dan kekacauan (Garfield), sebuah alegori pertempuran kosmik yang terjadi di halaman belakang rumah pinggiran kota. Mungkin saya terlalu banyak membaca filsafat saat jam makan siang.
+
+## Simpul Ungu Takdir
+
+Waktu berlalu. Lidi-lidi Sastro mulai menipis, beberapa patah, yang lain hilang ditelan bumi atau dibawa angin. Tali rafia ungu neonnya mulai memudar, tetapi masih memegang erat sisa-sisa kejayaan Sastro. Nyonya Puspita, meskipun masih setia pada ritual pembersihannya, mulai melirik sapu lidi baru yang lebih tebal dan gagah di toko Pak Udin.
+
+Suatu sore yang berangin kencang, saat Nyonya Puspita sedang menyapu daun-daun mahoni yang berjatuhan seperti konfeti raksasa, angin bertiup sangat kencang. Sastro, yang sudah sedikit rapuh, terlepas dari genggaman Nyonya Puspita dan terbang terbawa angin, berputar-putar di udara seperti penari balet yang kebingungan.
+
+Dia terbang melewati atap rumah Pak Bronto (yang mungkin sedang mengkilapkan tutup botolnya), melintasi jalanan sepi, dan akhirnya tersangkut di dahan pohon beringin tua di taman kota kecil yang jarang dikunjungi. Nyonya Puspita, setelah terdiam sejenak karena terkejut, hanya mengangkat bahu. "Yah, mungkin sudah waktunya pensiun," gumamnya, lalu berjalan kembali ke rumah, mungkin sudah memikirkan sapu lidi baru yang akan dibelinya besok.
+
+Sastro tergantung di dahan beringin selama berhari-hari, bergoyang pelan ditiup angin. Dia melihat dunia dari perspektif baru: anak-anak bermain petak umpet di bawahnya, pasangan muda berbagi es krim di bangku taman, seorang pria tua melatih burung merpatinya. Dia menjadi bagian dari pemandangan, sebuah ornamen aneh di pohon keramat.
+
+Dan di sinilah detail kecil itu kembali berperan. Tali rafia ungu neon yang mengikat Sastro, meskipun pudar, masih cukup kuat. Suatu pagi, sekelompok siswa SD yang sedang melakukan studi lapangan tentang ekosistem perkotaan (atau lebih tepatnya, mencari alasan untuk bolos pelajaran matematika) melihat Sastro tersangkut di pohon. Salah satu anak, yang kebetulan sedang mengerjakan tugas kerajinan tangan membuat layang-layang dan kekurangan tali, melihat tali rafia ungu itu.
+
+Dengan bantuan teman-temannya dan sebuah galah panjang (warisan spiritual dari Pak Jumadi, mungkin?), anak itu berhasil menurunkan Sastro. Bukan untuk menyelamatkannya, tentu saja. Dia dengan hati-hati melepaskan ikatan tali rafia ungu neon yang berharga itu. Lidi-lidi Sastro yang tersisa kini terlepas, berserakan di tanah di bawah pohon beringin. Tali ungu itu kini akan memulai petualangan baru sebagai bagian dari layang-layang berbentuk naga.
+
+## Epilog Seorang Narator yang Mungkin Sedikit Bias
+
+Dan begitulah akhir kisah Sastro, setidaknya sejauh yang bisa saya, Ignatius Klompenberg, rekonstruksi dari serpihan-serpihan informasi dan banyak imajinasi. Lidi-lidinya mungkin telah menyatu kembali dengan tanah, menjadi kompos untuk bunga liar atau tersapu oleh petugas kebersihan taman kota yang tidak menyadari signifikansi historis dari sampah yang mereka kumpulkan.
+
+Apakah ini akhir yang tragis? Mungkin. Tapi mungkin juga tidak. Sastro telah menjalani kehidupan yang penuh, meskipun dalam diam. Dia telah melayani, dia telah menyaksikan, dia telah digiring bebek, dia telah menjadi seni, dia hampir dibakar, dia bertarung dengan kucing, dan akhirnya, bagian terpenting dari dirinya – tali ungu neon itu – melanjutkan perjalanan ke angkasa, meskipun hanya sebagai bagian dari mainan anak-anak.
+
+Beberapa orang mungkin mengatakan saya terlalu berlebihan, memproyeksikan narasi manusia pada benda mati. Mungkin mereka benar. Mungkin Sastro hanyalah sekumpulan lidi mati yang diikat tali plastik. Tapi di sudut berdebu Perpustakaan Daerah Kelurahan Mekar Jaya, sambil menatap tumpukan formulir pengembalian buku yang menggunung, saya lebih suka percaya bahwa bahkan dalam sapu lidi pun terdapat kisah yang layak diceritakan. Dan tali rafia ungu neon itu? Itu bukan sekadar tali. Itu adalah benang takdir, pengingat bahwa detail terkecil pun bisa menjadi penentu akhir sebuah cerita. Atau mungkin itu hanya tali rafia ungu biasa. Siapa yang tahu pasti? Yang jelas, saya perlu sapu baru untuk mengeluarkan marmut percobaan yang kabur lagi. Jangan tanya.
+
+---
+**Illustration:** "An absurdly dramatic scene: a worn-out broom made of coconut leaf ribs, tied with a faded but still noticeable neon purple raffia string, is tangled high in the branches of a large, ancient banyan tree in a quiet city park. Below, a small group of schoolchildren in uniforms are excitedly trying to retrieve the broom using a long pole, not to save the broom, but clearly interested in the neon purple string. One kid already holds a kite frame. In the background, subtly, an orange tabby cat watches the scene with intense suspicion from behind a park bench. The overall style should be quirky, slightly melancholic yet humorous, capturing the mundane absurdity."

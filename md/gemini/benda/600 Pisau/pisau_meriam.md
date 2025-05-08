@@ -1,0 +1,87 @@
+# Duel Definitif Pembelah Semangka Desa Sumbul Melambai
+
+Di Desa Sumbul Melambai, sebuah tempat yang namanya terdengar seperti desahan lembut angin musim kemarau namun menyimpan tingkat persaingan antarwarga yang biasanya hanya ditemukan di bursa saham atau final kontes makan cabai tingkat galaksi, ketenangan pagi itu pecah. Bukan oleh suara kokok ayam jago yang kelewat antusias atau traktor Pak Lurah yang knalpotnya bocor, melainkan oleh denting halus namun tegas dari baja bertemu batu asah, disusul gelegar rendah yang membuat jendela-jendela bergetar simpatik. Ini adalah suara persiapan duel paling absurd dalam sejarah desa: perebutan hak prerogatif untuk membelah semangka raksasa untuk Pesta Panen Raya tahunan.
+
+## Sang Maestro Bilah dan Ratu Ledakan Terkendali
+
+Di sudut biru, kita punya Pak Lumut Pangaribuan. Seorang pria paruh baya dengan kumis yang dipilin rapi hingga menyerupai antena serangga filosofis, Pak Lumut adalah penganut fanatik mazhab presisi. Baginya, memotong sesuatu—apa pun itu, mulai dari kertas kado hingga, tampaknya, buah berkulit keras seukuran bulan purnama mini—adalah sebuah bentuk seni, sebuah tarian antara mata, tangan, dan bilah. Senjata pilihannya hari ini adalah mahakarya terbaru dalam koleksinya: Pisau Dapur Model "Gunting Kertas 9000". Jangan biarkan namanya menipu Anda; menurut brosur (yang ditulis dengan font berukuran mikroskopis dan penuh jargon metalurgi kuantum), pisau ini ditempa dari paduan logam yang ditemukan secara tidak sengaja oleh seorang biksu Tibet saat mencoba membuat teh herbal yang sangat kuat. Bilahnya diklaim memiliki ketajaman sub-atomik, mampu memisahkan molekul udara jika diayunkan dengan niat yang cukup murni. Pagi itu, Pak Lumut sedang melakukan ritual pra-pembelahan: mengasah Gunting Kertas 9000 di atas batu asah yang diimpor dari lereng gunung berapi aktif (untuk "menambahkan elemen bahaya yang esensial," katanya), sambil menggumamkan mantra-mantra presisi yang ia kutip dari manual perakitan furnitur Swedia.
+
+Di sudut merah, atau lebih tepatnya, di halaman belakang rumahnya yang dipenuhi patung-patung taman berbentuk flamingo bersenjata, berdiri Nyonya Seruni Pualam. Janda ceria dengan kecintaan pada segala sesuatu yang meledak (secara terkendali, tentu saja), Nyonya Seruni adalah antitesis dari Pak Lumut. Jika Pak Lumut adalah tentang keanggunan bedah, Nyonya Seruni adalah tentang efisiensi gegar otak ringan. Warisan dari kakek buyutnya yang eksentrik (seorang mantan perompak Laut Jawa yang beralih profesi menjadi penjual es cincau), ia memiliki sebuah meriam perunggu miniatur era Perang Diponegoro. Meriam ini, yang oleh Nyonya Seruni dinamai "Si Centil", telah dimodifikasi secara kreatif. Alih-alih menembakkan bola besi panas yang cenderung merusak pagar tetangga dan membuat marah asosiasi pemilik rumah, Si Centil kini didesain untuk melontarkan proyektil non-letal dengan kecepatan mengagumkan. Pagi itu, proyektil pilihannya adalah bola boling bekas berwarna ungu dengan lubang jari yang sedikit tidak pas, yang ia poles dengan penuh kasih sayang menggunakan semir sepatu kiwi. Laras Si Centil ia bersihkan dengan sikat botol raksasa dan sedikit minyak kelapa murni, sambil menyenandungkan lagu mars yang temponya terlalu cepat.
+
+Perseteruan mereka bermula seminggu sebelumnya di rapat desa. Ketika topik pembelahan semangka raksasa—sebuah tradisi sakral di Sumbul Melambai—diangkat, Pak Lumut langsung mengajukan diri, memaparkan presentasi PowerPoint dua jam tentang keunggulan teknik irisan tipis presisi menggunakan Gunting Kertas 9000. Tepat saat ia mencapai slide ke-78 ("Sudut Optimal Serangan Bilah Terhadap Struktur Selulosa Dinding Buah Citrullus Lanatus"), Nyonya Seruni menyela dengan tawaran tandingan: satu tembakan bersih dari Si Centil akan membelah semangka menjadi dua bagian sempurna (atau setidaknya, menjadi banyak bagian kecil yang mudah dibagikan) dalam sepersekian detik. Debat sengit pun terjadi, melibatkan argumen tentang estetika potongan, integritas struktural daging buah pasca-pembelahan, dan efisiensi waktu versus kepuasan artistik. Akhirnya, diputuskan—melalui pemungutan suara yang hasilnya seri tiga kali dan diputuskan dengan lempar koin menggunakan kepingan genteng—bahwa keduanya akan mendemonstrasikan metode mereka pada hari H. Siapa yang lebih mengesankan (atau kurang destruktif), dialah pemenangnya.
+
+## Intervensi Birokrasi dan Dalang Misterius
+
+Tepat ketika Pak Lumut mencapai tingkat ketajaman bilah yang menurutnya bisa membelah konsep waktu itu sendiri, dan Nyonya Seruni sedang menimbang bubuk mesiu "aman" (merek "Ledakan Lembut", dengan gambar kelinci tersenyum di kemasannya) menggunakan timbangan kue digital, sebuah sosok muncul di antara halaman mereka. Sosok itu adalah Inspektur Jarwo Klepon dari Kantor Regulasi Benda Lancip dan Berdaya Dorong Tinggi (KRBLBDT), sebuah lembaga pemerintah yang keberadaannya saja sudah merupakan monumen birokrasi yang membingungkan. Inspektur Jarwo, pria dengan ekspresi wajah permanen seperti baru saja menelan kamus peraturan, membawa sebuah map tebal berwarna beige kusam yang tampaknya memancarkan aura keputusasaan.
+
+"Selamat pagi, warga yang terhormat," sapanya dengan nada datar yang bisa membekukan lava. "Saya menerima laporan adanya potensi aktivitas penggunaan alat berkategori Lanjut (Lancip) dan/atau Berdaya Dorong Tinggi (BDT) di properti ini. Mohon konfirmasinya."
+
+Pak Lumut menghentikan asahannya. "Hanya pisau dapur, Pak Inspektur. Sangat tajam, memang, tapi tetap dapur."
+"Meriam hias, Pak," timpal Nyonya Seruni, menepuk Si Centil. "Lebih banyak gaya daripada substansi. Tenaga dorongnya mungkin setara dengan bersin orang dewasa."
+
+Inspektur Jarwo mengangkat alisnya sedikit, sebuah ekspresi yang pada skala emosionalnya setara dengan ledakan kembang api. "Ah, ya. Pisau dapur dengan spesifikasi melebihi standar SNI 7331:2009 tentang Ketajaman Minimal Peralatan Rumah Tangga dan meriam, meskipun miniatur dan dimodifikasi, tetap jatuh dalam yurisdiksi KRBLBDT berdasarkan Amandemen Peraturan No. 42-Gamma/Psi tentang Benda Berpotensi Menembus atau Melontar." Ia membuka mapnya. "Saya punya beberapa formulir yang perlu diisi. Formulir P-M/007/alpha-gamma, bagian A sampai Z, lampiran 1 sampai 18. Ini mencakup deklarasi niat penggunaan, analisis dampak lingkungan skala mikro, pernyataan bebas konflik kepentingan dengan industri buah global, dan surat keterangan tidak sedang dalam pengaruh zat halusinogen saat mengoperasikan alat."
+
+Sementara Pak Lumut dan Nyonya Seruni menatap ngeri pada tumpukan kertas yang tampaknya mampu menyerap semua kegembiraan di alam semesta, sesosok pria lain mendekat dari arah jalan desa. Pria ini mengenakan topi fedora yang terlalu besar dan kacamata hitam meskipun hari mendung. Dia membawa sebuah tas koper besar yang tampak berat. Dialah Bapak Komet Halley (bukan nama sebenarnya, tentu saja, tapi nama itu yang ia gunakan di desa), seorang penjual keliling misterius yang muncul entah dari mana beberapa minggu lalu.
+
+"Ah, para maestro! Sedang mempersiapkan pertunjukan besar, saya lihat?" sapanya dengan senyum licin. Bapak Komet Halley-lah yang menjual Gunting Kertas 9000 kepada Pak Lumut ("Investasi dalam presisi, Pak!") dan bubuk mesiu "Ledakan Lembut" kepada Nyonya Seruni ("Aman untuk keluarga, meledak dengan gaya!"). Tanpa sepengetahuan mereka, ia juga yang secara anonim melaporkan aktivitas mereka ke KRBLBDT. Tujuannya? Menciptakan cukup banyak kekacauan dan frustrasi sehingga kedua belah pihak akan putus asa mencari solusi kompromi—solusi yang kebetulan sedang ia kembangkan: "Pisau Meriam Harmoni 5000", sebuah alat hibrida mengerikan yang tampak seperti persilangan antara pisau Swiss Army, peluncur granat, dan alat pembuat kopi.
+
+"Ada masalah, Pak Inspektur?" tanya Komet Halley dengan nada prihatin palsu. "Mungkin saya bisa bantu? Saya kebetulan punya pena multi-warna edisi terbatas yang sangat cocok untuk mengisi formulir birokrasi." Ia melirik Pak Lumut. "Pak Lumut, saya bawa minyak pelumas terbaru dari nebula kepiting, konon bisa mengurangi friksi hingga nol absolut. Menambah kecepatan potong Anda!" Lalu ke Nyonya Seruni, "Nyonya, saya punya sumbu baru, ditenun dari rambut unicorn sintetis, menjamin pembakaran yang rata dan percikan api berwarna pelangi!"
+
+Pak Lumut dan Nyonya Seruni, terganggu oleh Inspektur Jarwo dan tergiur oleh tawaran Komet Halley, tanpa sadar semakin terjerumus dalam persaingan mereka, melupakan sejenak ancaman birokrasi. Inspektur Jarwo, di sisi lain, tampak curiga pada Komet Halley, mungkin karena topinya melanggar peraturan desa tentang ukuran penutup kepala atau karena senyumnya terlalu berkilau untuk standar pegawai negeri.
+
+Di sakunya, tersembunyi di balik dompet dan beberapa remah biskuit jahe, Pak Lumut membawa sebuah benda kecil yang jarang ia perhatikan: pisau lipat mungil warisan kakek buyutnya. Pisau itu tua, gagangnya dari kayu kusam, dan bilahnya terbuat dari logam abu-abu aneh yang tidak pernah berkarat tapi juga tidak terlalu tajam. Ia membawanya lebih karena sentimentalitas daripada fungsi. Benda itu tampak tidak relevan dengan drama besar hari itu. Atau begitulah tampaknya.
+
+## Ritual Absurd dan Persiapan Klimaks
+
+Beberapa jam berikutnya dihabiskan dalam serangkaian ritual absurd yang membuat para tetangga yang mengintip dari balik tirai menggelengkan kepala atau mencatat taruhan. Pak Lumut, setelah berhasil mengusir Inspektur Jarwo untuk sementara waktu dengan janji akan mengisi formulir "nanti setelah semangkanya terbelah", melanjutkan persiapannya. Ia kini melakukan serangkaian latihan peregangan Tai Chi yang dimodifikasi, menggunakan Gunting Kertas 9000 sebagai mitra dansa imajiner. Ia mengukur semangka raksasa (yang kini diletakkan di tengah halaman, di atas alas beludru merah) dari berbagai sudut menggunakan jangka sorong laser dan kalkulator ilmiah.
+
+"Sudut masuk harus tepat 37,4 derajat," gumamnya. "Tekanan konstan 12,8 Newton. Kecepatan ayunan tidak boleh melebihi 0,5 meter per detik untuk menghindari robekan serat seluler yang tidak estetis."
+
+Sementara itu, Nyonya Seruni, dibantu (atau mungkin disabotase halus) oleh Bapak Komet Halley yang terus memberikan 'tips' teknis, sedang memposisikan Si Centil. Ia menggunakan waterpass digital, teodolit mainan, dan aplikasi balistik di ponsel pintarnya (yang biasanya ia gunakan untuk menghitung lintasan keripik kentang yang dilempar ke mulutnya dari seberang ruangan).
+
+"Elevasi 15 derajat," perintahnya pada Komet Halley yang membantunya menyetel kaki meriam. "Azimut... hmm, sedikit ke kiri. Ya, tepat mengarah ke kutub utara semangka. Perhitungkan rotasi bumi... ah, tidak, itu berlebihan. Angin... dari arah dapur Bu Wati, beraroma bawang goreng. Kecepatan sekitar 2 knot. Ini akan mempengaruhi lintasan bola boling ungu itu."
+
+Inspektur Jarwo kembali muncul, kali ini membawa megafon. "PERHATIAN! Penggunaan alat kategori Lanjut dan BDT dalam radius 50 meter dari tanaman hias yang dilindungi (lihat Perda No. 8 tentang Flora Ornamen Sensitif) memerlukan izin tambahan! Formulir FOS/1138!"
+
+Pak Lumut dan Nyonya Seruni mengabaikannya. Momen kebenaran hampir tiba. Komet Halley mundur beberapa langkah, senyumnya semakin lebar, tangannya meraba tas kopernya yang berisi prototipe Pisau Meriam Harmoni 5000. Penduduk desa mulai berkumpul di jarak aman, membawa camilan dan teropong.
+
+## Denting, Ledakan, dan Kekacauan Formulir
+
+"Baiklah!" seru Pak Lumut, mengangkat Gunting Kertas 9000 tinggi-tinggi. Bilahnya berkilauan di bawah cahaya matahari yang tiba-tiba menerobos awan. "Dengan kekuatan presisi dan keanggunan geometris, aku akan membelah buah ini menjadi mahakarya kuliner!"
+
+"Omong kosong!" balas Nyonya Seruni, memegang tali penyulut sumbu unicorn sintetis. "Efisiensi adalah kunci! Satu ledakan terkendali, pekerjaan selesai! Bersiaplah untuk kagum pada kekuatan kinetik!"
+
+Tepat saat Pak Lumut mengambil ancang-ancang untuk ayunan pertamanya, dan Nyonya Seruni mendekatkan api ke sumbu, Inspektur Jarwo, dalam upaya terakhir menegakkan supremasi birokrasi, melangkah maju di antara mereka dan semangka, mengacungkan Formulir P-M/007/alpha-gamma.
+
+"BERHENTI! Demi Hukum Administrasi Negara dan Peraturan Turunannya yang Tak Terhitung Jumlahnya!"
+
+Terlambat.
+
+Nyonya Seruni menarik tali penyulut. Sumbu mendesis dengan percikan pelangi. Pak Lumut, kaget oleh intervensi Jarwo, sedikit goyah dalam ayunannya.
+
+*DUARRR!*
+
+Si Centil melolong seperti anjing basset raksasa yang terkejut, melontarkan bola boling ungu dengan kecepatan yang mengkhawatirkan. Pada saat yang hampir bersamaan, Gunting Kertas 9000 milik Pak Lumut turun menebas udara.
+
+Namun, terjadi sesuatu yang tak terduga. Bola boling itu, akibat perhitungan Nyonya Seruni yang sedikit meleset (mungkin karena pengaruh aroma bawang goreng Bu Wati atau saran 'membantu' dari Komet Halley), tidak terbang lurus ke arah semangka. Ia melenceng beberapa derajat, tepat ke arah Inspektur Jarwo yang malang.
+
+Pak Lumut, melihat proyektil ungu meluncur ke arah pegawai negeri yang berdedikasi (pada formulirnya), bereaksi secara naluriah. Ia tidak punya waktu untuk berpikir. Tangannya merogoh saku, mengeluarkan benda pertama yang ia sentuh: pisau lipat kecil warisan kakek buyutnya. Entah karena panik, kebodohan murni, atau sekilas intuisi gila, ia mengacungkan pisau kecil itu ke arah bola boling yang mendekat.
+
+Terjadi momen hening yang aneh. Bola boling ungu itu menghantam bilah logam abu-abu kusam dari pisau warisan. Alih-alih terjadi benturan keras, atau pisau itu hancur berkeping-keping, terdengar bunyi *'thwump'* yang teredam. Bilah pisau itu bergetar hebat selama sepersekian detik, lalu berhenti. Ajaibnya, energi kinetik bola boling itu tampaknya telah diserap atau dialihkan. Bola boling itu tidak berhenti total, tetapi kecepatannya berkurang drastis dan lintasannya berubah. Ia terpental pelan, hampir seperti dalam gerakan lambat, ke samping.
+
+Tepat ke arah tumpukan Formulir P-M/007/alpha-gamma yang dipegang Inspektur Jarwo.
+
+Hasilnya adalah ledakan... kertas. Ratusan lembar formulir beige beterbangan ke udara seperti konfeti birokrasi, menghujani halaman dengan klausa, pasal, dan kolom tanda tangan. Inspektur Jarwo, terkejut oleh serangan mendadak dari persenjataan bowling dan diliputi oleh badai dokumennya sendiri, mengeluarkan suara pekikan kecil dan pingsan dengan anggun di atas sisa-sisa tumpukan kertas.
+
+Sementara itu, semangka raksasa, yang tidak tersentuh oleh pisau maupun bola boling, terlempar utuh ke udara oleh getaran tanah akibat ledakan meriam. Ia melayang sejenak, seolah merenungkan nasibnya, sebelum jatuh dengan bunyi *'SPLORTCH!'* yang memuaskan tepat di atas tas koper Bapak Komet Halley. Prototipe Pisau Meriam Harmoni 5000 di dalamnya hancur lebur menjadi serpihan logam, plastik, dan biji kopi (rupanya ia benar-benar memiliki fitur pembuat kopi).
+
+Bapak Komet Halley menatap reruntuhan mimpinya, lalu ke arah Pak Lumut dan Nyonya Seruni yang kini saling pandang dengan ekspresi campuran antara kebingungan dan... kepuasan aneh? Ia menggumamkan sesuatu tentang "pasar yang belum siap untuk inovasi" dan "asuransi produk yang tidak mencakup kejatuhan buah raksasa", lalu menyelinap pergi dari desa secepat ia datang.
+
+Pak Lumut menatap pisau warisan di tangannya, lalu ke Inspektur Jarwo yang terbaring di lautan kertas. Nyonya Seruni menatap meriamnya yang berasap, lalu ke sisa-sisa bola boling yang terguling pelan di antara formulir. Keheningan pecah oleh suara Pak Bejo, tukang kebun desa, yang kebetulan lewat sambil membawa gergaji.
+
+"Ada masalah dengan semangkanya, ya?" tanyanya polos. "Mau saya bantu belah?"
+
+Pak Lumut dan Nyonya Seruni saling pandang lagi, lalu tersenyum kecil. Pertarungan sengit itu berakhir bukan dengan kemenangan presisi atau kekuatan, tapi dengan kekacauan birokratis, kehancuran alat hibrida, dan intervensi gergaji biasa. Semangka itu akhirnya dibelah dengan damai, potongannya dibagikan ke penduduk desa yang lebih tertarik pada gosip tentang Inspektur Jarwo dan penjual misterius daripada metode pembelahannya. Pisau Gunting Kertas 9000 dan Meriam Si Centil disimpan kembali, menunggu kesempatan lain untuk bersaing dalam tugas domestik yang tidak sesuai berikutnya. Dan pisau kecil warisan Pak Lumut? Ia kembali ke sakunya, logam anehnya sedikit lebih hangat dari biasanya, menyimpan rahasia anti-getarannya untuk hari lain yang sama absurdnya.
+
+---
+**Illustration:** "An absurd, chaotic scene in a village yard. Center stage: a giant, intact watermelon has just crash-landed onto a large, open briefcase, smashing a bizarre hybrid knife-cannon-coffeemaker device inside. Paperwork flies everywhere like confetti from a massive pile nearby, where a uniformed bureaucrat (Inspector Jarwo Klepon) lies dramatically fainted. To one side, a middle-aged man (Pak Lumut Pangaribuan) holding a ridiculously shiny kitchen knife (Gunting Kertas 9000) stares in confusion at a tiny, dull pocketknife in his other hand. To the other side, a cheerful woman (Nyonya Seruni Pualam) stands beside a smoking miniature cannon (Si Centil), looking bewildered. A purple bowling ball rests amongst the scattered papers. In the background, curious villagers peek over fences, and a shady salesman (Bapak Komet Halley) with a fedora and dark glasses is hastily sneaking away. Style: Whimsical, slightly surreal, detailed cartoon reminiscent of Terry Gilliam's animations but grounded in a village setting."

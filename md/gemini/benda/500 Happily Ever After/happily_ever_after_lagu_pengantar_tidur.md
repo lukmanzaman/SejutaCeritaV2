@@ -1,0 +1,48 @@
+# Melodi Pengunci Pintu Massal
+
+### Obsesi Seorang Pria Biasa dan Mimpi yang Agak Lembab
+
+Barnaby Buttercup, seorang pria yang namanya terdengar seperti merek selai kacang untuk peri, memiliki satu ambisi besar dalam hidupnya yang, sejujurnya, tidak terlalu besar: mencapai kondisi yang oleh para penulis dongeng disebut sebagai "happily ever after". Masalahnya, Barnaby menafsirkan frasa ini dengan sangat, sangat literal. Baginya, "happily ever after" bukanlah tentang kepuasan batin atau cinta sejati, melainkan tentang tidur nyenyak tanpa gangguan mimpi buruk soal tagihan pajak atau kaus kaki yang hilang sebelah. Dan kunci menuju nirwana somnolen ini, menurut teorinya yang didasarkan pada campuran antara membaca terlalu banyak buku anak-anak dan salah menafsirkan label pada botol obat batuk, adalah sebuah artefak sonik legendaris: Lagu Pengantar Tidur Universal.
+
+Lagu ini, konon katanya (kata siapa persisnya tidak pernah jelas, mungkin pamflet dari sekte pemuja bantal), memiliki kekuatan untuk menidurkan makhluk apa saja, dari bayi rewel hingga politisi yang sedang berpidato, dalam sekejap mata. Barnaby membayangkan dunia di mana lagu ini diputar serentak setiap malam pukul sembilan, mengakhiri semua perdebatan, kekhawatiran, dan episode terakhir serial televisi yang mengecewakan. Sebuah utopia horizontal.
+
+Pencariannya berlangsung di Lower Snoddington, sebuah kota yang peta wisatanya lebih banyak menampilkan lokasi genangan air permanen daripada monumen bersejarah. Kota ini terkenal karena dua hal: pertama, tingkat kesalahpahaman komunikatif warganya yang begitu tinggi hingga percakapan sederhana tentang cuaca bisa berakhir dengan perdebatan sengit mengenai hak-hak sipil jamur; kedua, populasi bebeknya yang tampaknya memiliki agenda politik rahasia dan tingkat keorganisasian yang mencurigakan. Barnaby, sebagai narator kisah hidupnya sendiri (dan mungkin sedikit bias oleh keyakinan teguhnya bahwa dunia akan lebih baik jika semua orang tidur lebih lama), memulai misinya dengan semangat yang hanya bisa ditandingi oleh seekor tupai yang baru saja menemukan kafein.
+
+### Ekspedisi Akustik yang Meragukan
+
+Upaya awal Barnaby untuk merekonstruksi melodi keramat ini melibatkan serangkaian eksperimen yang membuat tetangganya mempertimbangkan untuk pindah ke kota lain, atau setidaknya memasang peredam suara di seluruh rumah mereka. Pertama, ia mencoba merekam dengkuran seekor badak cula satu di Kebun Binatang Snoddington Heights. Setelah tiga malam berkemah di dekat kandang dengan mikrofon parabola seukuran tutup tong sampah, satu-satunya hasil yang ia dapatkan adalah rekaman berkualitas tinggi dari suara pipa air ledeng yang bocor dan keluhan penjaga malam tentang sandwich kejunya yang dicuri (pelakunya diduga seekor musang oportunis).
+
+Selanjutnya, terinspirasi oleh gagasan bahwa alam menyimpan kunci melodi tersebut, Barnaby menghabiskan seminggu mencoba menerjemahkan kicauan burung pipit di taman kota. Dengan bantuan aplikasi penerjemah bahasa hewan yang meragukan (ulasannya kebanyakan bintang satu dan berisi keluhan seperti "kucing saya sekarang menuntut pengacara"), ia menyimpulkan bahwa sebagian besar kicauan tersebut berkisar antara keluhan tentang kualitas biji bunga matahari yang menurun dan gosip panas tentang perselingkuhan seekor merpati dengan burung gereja dari blok sebelah. Tidak ada lagu pengantar tidur di sana.
+
+Putus asa, ia bahkan menyewa jasa seorang komposer avant-garde bernama Sibilance F. Croak, yang terkenal karena menciptakan "simfoni keheningan" yang hanya bisa diapresiasi oleh orang-orang yang telinganya tersumbat kapas. Sibilance menghasilkan sebuah komposisi yang melibatkan gesekan dua buah batu bata dan suara tetesan air keran yang tidak sinkron. Barnaby membayarnya mahal, tetapi satu-satunya efek lagu itu adalah membuat kucing tetangga melolong dengan nada yang sangat tidak harmonis.
+
+### Secercah Harapan dari Cangkang Kura-kura
+
+Pencerahan (atau sesuatu yang mendekati itu) datang dalam bentuk Profesor Quentin Quibble. Profesor Quibble adalah seorang akademisi brilian yang karirnya di Universitas Lower Snoddington terhenti secara mendadak setelah ia mempresentasikan makalah setebal 800 halaman yang berargumen bahwa pola kuak bebek lokal sebenarnya adalah bentuk kode Morse terenkripsi yang digunakan untuk mengoordinasikan protes terhadap kebijakan tata ruang kota. Teori ini, meskipun didukung oleh grafik dan diagram yang rumit, tidak diterima dengan baik oleh dewan universitas, terutama karena salah satu anggota dewan adalah pemilik peternakan bebek terbesar di wilayah tersebut.
+
+Barnaby menemukan Profesor Quibble di kediamannya, sebuah rumah yang dipenuhi tumpukan buku, peralatan laboratorium aneh, dan aroma samar kubis rebus. "Lagu Pengantar Tidur Universal?" tanya Quibble, matanya berbinar di balik kacamata setebal dasar botol soda. "Ah, ya! Artefak fonologis yang paling dicari! Kebanyakan orang menganggapnya mitos, seperti politisi jujur atau kaus kaki yang pasangannya tidak hilang di mesin cuci."
+
+Menurut Quibble, ia telah menemukan fragmen melodi tersebut beberapa tahun lalu, bukan di manuskrip kuno atau rekaman suara misterius, tetapi terukir secara mikroskopis di bagian dalam fosil cangkang *Glyptemys profundus*, seekor kura-kura prasejarah yang spesimennya secara keliru disimpan di bagian peralatan dapur Museum Sejarah Alam Lower Snoddington selama hampir satu abad. "Petugas arsip mengira itu mangkuk salad yang sangat keras," jelas Quibble dengan santai.
+
+Dengan gemetar, Barnaby menerima secarik kertas dari Profesor Quibble, berisi serangkaian not balok yang tampak sederhana namun, menurut sang profesor, memiliki "resonansi harmonik interdimensional tingkat rendah". Quibble memperingatkan Barnaby untuk berhati-hati. "Melodi ini," katanya dengan nada serius, "memiliki kekuatan yang tak terduga. Gunakan dengan bijak. Atau setidaknya, jangan menyanyikannya di dekat bebek."
+
+### Festival Genangan Air dan Kekacauan Serentak
+
+Barnaby, yang kemampuan interpretasi peringatannya setara dengan kemampuan seekor lemming dalam menavigasi tebing, mengabaikan nasihat terakhir itu. Dipenuhi antusiasme dan keyakinan bahwa ia selangkah lagi dari mewujudkan mimpinya tentang tidur siang global, ia memutuskan untuk menguji melodi tersebut di tempat paling ramai yang bisa ia pikirkan: Festival Tahunan Apresiasi Genangan Air Lower Snoddington.
+
+Festival ini adalah acara tahunan di mana warga berkumpul di alun-alun kota untuk... yah, mengapresiasi genangan air terbesar yang terbentuk setelah hujan musim semi. Ada lomba perahu kertas, kontes memancing barang hilang, dan puncaknya adalah parade bebek lokal yang mengenakan topi-topi mungil (ini adalah bagian dari agenda politik mereka, menurut Profesor Quibble).
+
+Di tengah kemeriahan (atau setidaknya, di tengah kerumunan orang yang berdiri canggung di sekitar genangan air), Barnaby naik ke atas bangku taman, menarik napas dalam-dalam, dan menyanyikan melodi dari cangkang kura-kura itu dengan suara baritonnya yang agak sumbang tapi penuh semangat.
+
+Selama sepersekian detik, tidak terjadi apa-apa. Kemudian, terdengar serangkaian bunyi *KLIK* yang keras dan serempak dari seluruh penjuru kota. Pintu-pintu rumah terkunci. Jendela-jendela tertutup rapat. Pintu mobil macet. Bahkan pintu lemari es dan oven microwave ikut terkunci. Ternyata, melodi itu bukanlah lagu pengantar tidur. Itu adalah kode aktivasi untuk sistem keamanan darurat super paranoid yang dirancang oleh pendiri kota (seorang pria yang sangat takut pada bebek) untuk mengunci seluruh kota jika terjadi invasi unggas air besar-besaran.
+
+Kekacauan meledak. Warga yang sedang di luar rumah tidak bisa masuk. Warga yang di dalam rumah tidak bisa keluar. Para bebek parade, yang kini terjebak di tengah alun-alun, mulai berkuak dengan panik, yang menurut Profesor Quibble (yang kebetulan berteriak dari dalam toilet umum yang juga terkunci) adalah kode untuk "Mundur! Mundur! Sistem pertahanan anti-bebek telah aktif!" Satu-satunya orang yang tahu kode deaktivasinya adalah Quibble sendiri, yang kini berbagi ruang sempit dengan seekor angsa yang sangat, sangat tidak senang dengan situasi tersebut.
+
+### Sebuah Akhir yang Berantakan, Tapi Mungkin Bahagia?
+
+Barnaby Buttercup berdiri di atas bangku taman, memandangi kekacauan yang baru saja ia ciptakan. Orang-orang berteriak, bebek berkuak, alarm mobil berbunyi entah kenapa, dan dari kejauhan terdengar suara Profesor Quibble mencoba bernegosiasi dengan seekor angsa menggunakan argumen logika formal.
+
+Apakah ini "happily ever after" yang ia impikan? Tentu saja tidak. Tapi, dalam arti yang sangat aneh dan khas Lower Snoddington, mungkin ini adalah sesuatu yang mendekati. Kota itu, untuk pertama kalinya, benar-benar bersatu – dalam kepanikan, kebingungan, dan rasa kesal kolektif terhadap seorang pria bernama Barnaby Buttercup dan obsesinya pada lagu pengantar tidur. Barnaby menghela napas. Mungkin "chaotically ever after" tidak terlalu buruk juga. Setidaknya, malam ini tidak akan ada yang mengganggunya soal tagihan pajak. Mereka terlalu sibuk mencoba mendobrak pintu mereka sendiri. Dan itu, pikir Barnaby sambil tersenyum tipis, adalah semacam kemajuan.
+
+---
+**Illustration:** "A slightly frazzled man named Barnaby Buttercup standing on a park bench in a town square filled with puddles, singing loudly from a sheet of music, while all around him doors and windows on quaint houses are slamming shut simultaneously with comical 'KLIK!' sound effects. A parade of confused ducks wearing tiny hats is stuck mid-march, and in the background, a professor's frantic face is visible through the small window of a locked public toilet, arguing with an angry goose inside."

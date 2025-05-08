@@ -1,0 +1,64 @@
+# Kasus Mangga Kweni dan Teka Teki Kubik Takdir
+
+## Babak Satu: Monotoni, Nyamuk, dan Sebuah Kotak Misterius
+
+Mortimer Pumble adalah mahakarya kebosanan yang terwujud dalam bentuk manusia. Profesinya—jika bisa disebut demikian—adalah Staf Senior Divisi Ketiga Pengarsipan Tambahan di Departemen Pengarsipan, Pengabaian Sementara, dan Reklasifikasi Dokumen Minor yang Mungkin-Penting-Suatu-Saat-Nanti (DPPSTdRMyPSsN). Pekerjaannya melibatkan pemindahan formulir dari map berwarna krem ke map berwarna gading, dan sesekali, keputusan maha penting tentang apakah staples harus dipasang secara vertikal atau horizontal. Hidupnya adalah simfoni sunyi dari kertas HVS dan aroma debu arsip yang membanggakan.
+
+Namun, di kedalaman jiwanya yang berwarna beige, bersemayam sebuah obsesi rahasia, sebuah percikan anomali dalam keteraturannya yang sempurna: pencarian Kubus Nirvana. Legenda urban di kalangan para pemimpi yang terlalu banyak minum kopi instan dan penggemar teka-teki mekanis menyebutkan tentang kubus rubik mistis ini. Konon, ia tidak dibeli, melainkan *muncul*—biasanya di meja orang-orang yang kesehariannya begitu monoton hingga alam semesta merasa kasihan dan memutuskan untuk memberi mereka sesuatu untuk dipikirkan selain tanggal kedaluwarsa susu di kulkas.
+
+Dan suatu Selasa pagi yang sama membosankannya dengan Senin atau Rabu, Kubus Nirvana muncul di meja apartemen Mortimer, terjepit di antara tagihan listrik dan pamflet diskon toko furnitur yang entah bagaimana selalu berhasil menyelinap di bawah pintunya. Kubus itu tampak normal, enam sisi dengan warna-warna standar, tetapi Mortimer bisa merasakannya—aura harapan palsu dan potensi sakit kepala yang luar biasa.
+
+Masalahnya, apartemen Mortimer memiliki masalah hama yang sangat spesifik dan menjengkelkan: invasi *Aedes Ridiculus*. Nyamuk jenis ini tidak hanya mengisap darah; gigitannya menyebabkan efek samping yang sungguh merepotkan. Korban akan merasakan gatal yang begitu hebat hingga rasanya ingin menggaruk lapisan eksistensi mereka sendiri, diikuti dorongan kompulsif yang aneh untuk menata ulang semua benda di sekitar berdasarkan spektrum warna pelangi. Pernah suatu kali, setelah serangan ganas di malam hari, Mortimer terbangun dan menemukan dirinya telah menyusun koleksi kaus kakinya berdasarkan gradasi warna abu-abu, dari 'Arang Mendung' hingga 'Asap Rokok Tetangga'.
+
+Upaya pengusiran standar terbukti sia-sia. Semprotan biasa hanya membuat *Aedes Ridiculus* tertawa (suara tawa mereka mirip gesekan styrofoam, yang menambah tingkat iritasi), sementara raket listrik hanya membuat mereka berdansa disko sesaat sebelum melanjutkan pesta darah mereka. Satu-satunya solusi, yang ditemukan Mortimer setelah berminggu-minggu riset putus asa di forum online pecinta serangga aneh, adalah "NyamukLayu Cair Varian Mangga Kweni".
+
+Produk ini datang dalam botol berbentuk nanas yang secara ergonomis mustahil dipegang tanpa risiko tergelincir dan menyebabkan bencana kecil di dapur. Labelnya menjanjikan pengusiran nyamuk total, namun di bagian bawah, dengan font Comic Sans ukuran 4 yang nyaris tak terbaca, tertera peringatan samar: "Efek samping dapat mencakup perubahan persepsi sensorik ringan hingga sedang, nostalgia game arcade era 80-an, dan keinginan sesaat untuk berbicara dalam kode biner. Gunakan dengan bijak, atau setidaknya, jangan sambil mengoperasikan alat berat atau mencoba memasak souffle."
+
+Mortimer, yang didorong oleh rasa gatal di pergelangan kakinya dan ambisi terpendam untuk menaklukkan Kubus Nirvana, mengabaikan peringatan itu. Dia menyemprotkan cairan beraroma mangga kweni yang menusuk hidung itu ke seluruh penjuru apartemennya. Udara menjadi berat dengan aroma buah tropis yang terlalu matang dan sedikit nuansa kimiawi yang mencurigakan. Nyamuk-nyamuk itu memang tampak mundur, terbang dengan pola zig-zag yang tidak menentu seolah sedang mabuk kepayang. Mortimer tersenyum puas, lalu meraih Kubus Nirvana. Saat itulah dunia mulai terasa… kotak-kotak.
+
+## Babak Dua: Piksel, Klik, dan Kecurigaan Nyonya Gerendel
+
+Perubahan itu halus pada awalnya. Sudut-sudut ruangan tampak sedikit lebih tajam, lebih… terdefinisi. Kemudian, tekstur karpet buluknya mulai terlihat seperti terdiri dari kotak-kotak kecil berwarna cokelat dan krem. Saat Mortimer menggerakkan tangannya untuk memutar lapisan pertama Kubus Nirvana, sebuah suara *klik* mekanis yang jernih terdengar, bukan dari kubus itu, tapi dari… udara di sekitarnya?
+
+"Oh, tidak," gumam Mortimer, menatap tangannya sendiri yang kini tampak seperti versi resolusi rendah dari dirinya. "Langit-langitnya tampak seperti layar Tetris yang sedang kalah."
+
+Efek samping NyamukLayu Cair Varian Mangga Kweni ternyata lebih literal dari yang dia bayangkan. Dunianya kini dirender dalam grafis 8-bit yang gagap. Kucing tetangga yang melintas di jendela tampak seperti sprite dari game platformer jadul. Setiap gerakannya, bahkan kedipan mata, diiringi efek suara *klik*, *klok*, atau *bip* yang monoton. Memecahkan Kubus Nirvana dalam kondisi ini adalah tantangan baru. Warna-warna di kubus itu kini tampak seperti palet warna terbatas dari konsol game kuno. Merah adalah MERAH solid, biru adalah BIRU solid, tanpa gradasi atau nuansa.
+
+Namun, anehnya, gangguan ini tidak sepenuhnya menghambat. Justru, kesederhanaan visual yang dipaksakan ini membuatnya lebih fokus pada pola dan algoritma. Dia mulai memutar kubus dengan ritme yang ditentukan oleh suara *klik-klak-klok* yang memenuhi apartemennya.
+
+Di apartemen sebelah, Nyonya Gerendel menempelkan telinganya ke dinding. Koleksi penutup lubang kunci antiknya bergetar sedikit karena dengungan samar dari apartemen Mortimer. Nyonya Gerendel adalah wanita yang hidup dari kecurigaan dan teh kamomil basi. Dia yakin Mortimer Pumble bukan sekadar pegawai arsip membosankan. Tidak, pria itu pasti menyembunyikan sesuatu. Mungkin dia agen rahasia yang menyamar? Atau pemimpin sekte pemuja kalkulator? Atau, yang paling mungkin menurut analisisnya yang cermat, dia sedang membangun mesin pemindah dimensi yang ditenagai oleh kesunyian dan formulir bekas.
+
+"Dengar itu, Eustace?" bisiknya pada kaktus peliharaannya yang bernama Eustace (yang tidak pernah membalas, menambah keyakinan Nyonya Gerendel bahwa Eustace adalah pendengar yang bijaksana). "Suara *klik-klak-klok* sepanjang malam! Itu bukan suara orang menyusun dokumen! Itu suara komponen mesin waktu sedang dirakit! Atau mungkin dia sedang mencoba menghubungi alien dengan kubus teka-teki raksasa!"
+
+Kecurigaan Nyonya Gerendel diperparah oleh aroma mangga kweni yang merembes melalui ventilasi udara. "Dan bau aneh ini! Pasti bahan bakar eksotis dari planet lain! Atau mungkin… mangga?" Kerutan muncul di dahinya. "Mangga… dimensi… klik… Ini lebih rumit dari yang kukira."
+
+Sementara Nyonya Gerendel sibuk menyusun teori konspirasi yang melibatkan buah tropis dan perjalanan waktu, Mortimer terus berjuang dengan Kubus Nirvana-nya yang berpiksel. Fokusnya kini terbagi antara memecahkan teka-teki warna dan mencoba mengabaikan fakta bahwa potret bibinya di dinding kini terlihat seperti karakter bos terakhir di game RPG 8-bit. Narator cerita ini, yang mungkin juga sedikit terpengaruh oleh uap mangga kweni atau sekadar menikmati kekacauan ini, mulai menggambarkan rutinitas Mortimer dengan detail yang semakin aneh, membuatnya terdengar seperti ilmuwan gila di ambang penemuan besar, bukan sekadar pria kesepian yang mencoba menyusun mainan kotak.
+
+Fokus cerita seolah-olah hanya pada perjuangan Mortimer melawan kubus dan efek samping obat nyamuk. Namun, sesuatu yang lain sedang terjadi. Setiap kali Mortimer menyemprotkan lebih banyak NyamukLayu, Kubus Nirvana di tangannya tampak berdenyut samar, seolah merespons aroma itu. Dan warna kuning di salah satu sisinya, yang tadinya tampak sedikit pudar dan tidak pada tempatnya, mulai bersinar lebih terang, nyaris berpendar dalam dunia 8-bit Mortimer. Detail kecil yang mudah terlewatkan di tengah kekacauan visual dan auditori.
+
+## Babak Tiga: Klimaks Kubik dan Wahyu Formulir 7B-Omega
+
+Berhari-hari Mortimer terjebak dalam siklus memutar kubus, menyemprot obat nyamuk, dan mencoba tidak menabrak perabotan yang tampak seperti blok-blok bangunan raksasa. Dia hampir tidak makan, hanya mengunyah biskuit gandum utuh yang rasanya seperti karton berpiksel. Dia mulai melihat pola kubus di mana-mana: di retakan langit-langit, di susunan awan digital di luar jendela, bahkan di busa sabun saat dia (jarang) mandi.
+
+Suatu malam, ketika bulan tampak seperti cakram kuning 8-bit yang sempurna di langit, Mortimer merasa dia hampir berhasil. Hanya beberapa putaran lagi. Udara di apartemennya begitu kental dengan aroma mangga kweni hingga rasanya dia bisa mengunyahnya. Suara *klik-klak-klok* kini menjadi simfoni mekanis yang memandu tangannya.
+
+Dan saat itulah dia menyadari sesuatu yang krusial. Aroma mangga kweni yang aneh itu, yang telah mengubah dunianya menjadi mimpi demam retro-gaming, tampaknya berinteraksi dengan Kubus Nirvana. Setiap semprotan seolah 'melumasi' mekanisme internal kubus yang tak terlihat, membuatnya lebih mudah diputar. Dan warna kuning itu… sekarang bersinar begitu terang hingga menyilaukan mata 8-bitnya. Ternyata, menurut legenda yang hanya diketahui oleh segelintir kolektor kubus paling eksentrik (dan mungkin narator cerita ini yang baru saja mengingatnya), Kubus Nirvana memiliki 'alergi' frekuensi tertentu yang membuatnya hampir mustahil diselesaikan. Dan entah bagaimana, senyawa kimia volatil dalam NyamukLayu Cair Varian Mangga Kweni adalah satu-satunya penetralisir frekuensi aneh tersebut. Aroma mangga kweni adalah kunci yang tak terduga. Detail kecil yang tersembunyi di balik efek samping yang mencolok.
+
+Dengan kesadaran baru ini, Mortimer melakukan putaran terakhir. *KLIK! KLOK!* Suara terakhir terdengar lebih final, lebih memuaskan dari sebelumnya. Keenam sisi Kubus Nirvana kini tersusun sempurna, masing-masing menampilkan warna solid yang berpendar dalam realitas 8-bitnya.
+
+Mortimer menahan napas, menunggu pencerahan kosmik, ledakan konfeti, atau setidaknya pesan ucapan selamat dari entitas dimensi lain. Sebaliknya, kubus itu bergetar hebat, lalu dengan bunyi *plop* yang antiklimaks, salah satu panel tengahnya terbuka seperti pintu kecil.
+
+Di dalamnya, bukan permata kebijaksanaan atau peta harta karun, melainkan selembar kertas terlipat. Mortimer mengambilnya dengan jari-jari berpikselnya dan membukanya. Itu adalah… Formulir Keluhan Kualitas Kertas Toilet 7B-Omega dari kantornya. Formulir yang sama yang hilang secara misterius seminggu lalu, menyebabkan kepanikan kecil di Divisi Perlengkapan dan Spekulasi tentang sabotase oleh Departemen Pengadaan Stapler.
+
+Saat Mortimer menatap formulir itu, dunianya perlahan kembali normal. Piksel-piksel itu memudar, suara *klik* mereda menjadi keheningan yang canggung. Aroma mangga kweni menipis, meninggalkan hanya jejak samar. Rasa gatal di pergelangan kakinya hilang. Nyamuk *Aedes Ridiculus* tampaknya telah lenyap, mungkin jijik dengan antiklimaks ini atau sekadar pindah ke apartemen lain yang menjanjikan drama lebih baik.
+
+*BRAKK!* Pintu apartemen Mortimer didobrak terbuka. Nyonya Gerendel berdiri di ambang pintu, memegang penggulung adonan sebagai senjata, matanya menyala-nyala dengan semangat penegak hukum amatir. "AHA! Tertangkap kau, Profesor Gila! Mana mesin waktumu? Mana portal manggamu?"
+
+Dia berhenti, terperangah. Tidak ada mesin waktu. Tidak ada alien. Hanya Mortimer Pumble yang duduk di kursi reyotnya, tampak lelah namun anehnya tenang, memegang selembar formulir kantor yang tampak sangat biasa. Bau samar mangga kweni tercium di udara.
+
+"Oh," kata Nyonya Gerendel, menurunkan penggulung adonannya. "Jadi… hanya formulir?"
+
+"Hanya formulir," konfirmasi Mortimer, meskipun saat dia berkedip, masih terdengar suara *klik* yang sangat, sangat samar. Mungkin beberapa efek samping bersifat permanen. Atau mungkin, pikir narator sambil tersenyum tipis, formulir itu bukanlah sekadar formulir. Mungkin itu adalah kunci promosi Mortimer ke Divisi Pemusnahan Dokumen Sangat Rahasia? Atau mungkin, justru alasan pemecatannya karena menyembunyikan properti kantor di dalam teka-teki mistis? Alam semesta, seperti halnya efek samping obat nyamuk, bekerja dengan cara yang misterius dan seringkali sangat, sangat konyol.
+
+---
+**Illustration:** "An exhausted, slightly disheveled man (Mortimer Pumble) sitting in a messy apartment, holding a glowing Rubik's Cube that has popped open to reveal a mundane office form. The world around him is rendered in fuzzy 8-bit graphics, with pixelated mosquitoes buzzing annoyingly. A suspicious old lady (Nyonya Gerendel) is peeking through the doorway, wielding a rolling pin, looking utterly confused. The air shimmers faintly with the scent of overripe mangoes. Style: Absurdist cartoon, reminiscent of retro video games mixed with mundane reality."

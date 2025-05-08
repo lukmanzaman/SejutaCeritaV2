@@ -1,0 +1,94 @@
+# Saga Serabut Emas dari Rak Nomor Tujuh
+
+Pak Gumbreg Kliwon menghabiskan sebagian besar hidupnya dalam nuansa abu-abu yang nyaman. Bukan abu-abu arang yang dramatis atau abu-abu perak yang berkilauan, melainkan abu-abu debu kantor yang menempel di folder manila lusuh, abu-abu aspal jalanan yang sama setiap pagi, dan abu-abu sup miju-miju instan yang menjadi menu makan siangnya selama—yah, dia sudah lupa sejak kapan. Pak Gumbreg adalah Kepala Sub-Bagian Arsip Divisi Kelupaan Spontan di Biro Statistik Hal-Hal Sepele yang Terlupakan (BSHSTT), sebuah lembaga pemerintah yang keberadaannya sering kali dilupakan bahkan oleh pemerintah itu sendiri.
+
+Pekerjaannya melibatkan pengarsipan data yang signifikansinya begitu rendah sehingga hampir negatif. Misalnya, jumlah rata-rata bulu hidung yang rontok per kapita di kecamatan Makmur Sentosa (angka yang secara misterius stabil di 0,003 selama tiga dekade), atau frekuensi kata "anu" yang diucapkan dalam rapat dewan kelurahan se-provinsi (data ini memerlukan formulir setebal 400 halaman dan tidak pernah selesai dianalisis). Pak Gumbreg adalah seorang maestro dalam seni tidak menonjol. Dia bisa duduk di sebuah ruangan penuh orang selama berjam-jam dan baru disadari keberadaannya ketika seseorang secara tidak sengaja menumpahkan kopi ke sepatunya yang berwarna—tentu saja—abu-abu. Dia adalah definisi berjalan dari tokoh figuran dalam narasi agung kehidupan orang lain.
+
+Hidupnya berjalan seperti rel kereta mainan yang lintasannya hanya berbentuk lingkaran sempurna: rumah, kantor, rumah, sesekali mampir ke warung Bu Tum untuk membeli kerupuk udang favoritnya yang rasanya agak seperti kardus lembap. Satu-satunya percikan warna dalam dunianya adalah koleksi tutup botol soda era 70-an yang ia simpan rapi dalam kotak sepatu bekas di bawah tempat tidurnya. Ada Limun Rasa Melon Berdasi, Soda Jeruk Joget, dan favoritnya, Gleguk Nanas Tropis, yang tutup botolnya menampilkan gambar nanas kartun memakai kacamata hitam dan sedang berselancar. Sebuah detail kecil yang tidak signifikan, seperti hampir semua hal dalam hidup Pak Gumbreg.
+
+Namun, seperti hukum universal yang menyatakan bahwa setiap sistem yang terlalu stabil pasti akan diguncang oleh absurditas, ketenangan abu-abu Pak Gumbreg mulai retak pada suatu Selasa pagi yang tidak berbeda dari Selasa pagi lainnya, kecuali satu hal: Kota Kembang Sepatu, tempat tinggalnya, tiba-tiba saja terjangkit wabah aneh yang oleh media lokal dijuluki "Demam Nanas Piña Loca".
+
+## Kegilaan Berduri yang Merajalela
+
+Semua dimulai dengan artikel fitur di koran lokal, "Suara Kembang Sepatu," di kolom gaya hidup yang biasanya membahas tren warna cat kuku atau cara melipat serbet agar mirip angsa. Artikel itu, ditulis oleh seorang jurnalis mode bernama Gendis Maniswati (yang nama aslinya Sumarni tapi merasa Gendis lebih *chic*), mengulas tentang varietas nanas baru yang konon hanya tumbuh di lereng tersembunyi Gunung Gemetar: Nanas Piña Loca.
+
+Menurut Gendis, nanas ini bukan nanas biasa. Daging buahnya berwarna ungu neon, rasanya seperti campuran markisa, durian, dan sengatan listrik ringan, dan yang paling penting, memilikinya dianggap sebagai simbol status sosial tertinggi, melampaui mobil mewah, jam tangan bertabur berlian imitasi, atau bahkan kemampuan untuk parkir paralel dengan sempurna. Artikel itu dilengkapi foto buram sebuah nanas yang tampak biasa saja, namun diberi keterangan foto yang bombastis: "Piña Loca: Mahkota Para Sultan Masa Kini?"
+
+Entah bagaimana, artikel yang seharusnya hanya mengisi halaman kosong itu memicu histeria massal. Dalam semalam, nanas—khususnya yang diklaim sebagai Piña Loca—menjadi komoditas terpanas di Kota Kembang Sepatu. Orang-orang rela mengantre berjam-jam di depan toko buah yang bahkan pemiliknya sendiri tidak tahu apa itu Piña Loca. Harga nanas biasa melonjak 5000%. Muncul pasar gelap nanas di gang-gang belakang, di mana transaksi dilakukan dengan bisik-bisik dan kode rahasia ("Apakah mahkota berduri sudah siap dipetik?" atau "Langit malam ini berwarna ungu neon").
+
+Birokrasi tempat Pak Gumbreg bekerja, tentu saja, tidak mau ketinggalan. BSHSTT segera membentuk Satuan Tugas Khusus Penanggulangan Dampak Statistik Fenomena Nanas (STSKPDSFN), yang tugas pertamanya adalah merancang formulir survei setebal 80 halaman untuk mengukur "Indeks Kebahagiaan Relatif Pemilik Nanas Terduga Piña Loca". Pak Gumbreg, sebagai ahli dalam hal-hal sepele, ditugaskan untuk mengarsipkan semua kliping koran yang menyebut kata "nanas", sebuah tugas yang membuatnya nyaris tenggelam dalam lautan kertas kuning berbau asam.
+
+Di tengah kekacauan inilah, takdir (atau lebih tepatnya, kesalahan pengiriman dari supermarket daring langganannya) memainkan peran absurdnya. Suatu pagi, Pak Gumbreg menemukan sebuah kotak kardus di depan pintunya. Isinya bukan pesanannya yang biasa (satu pak biskuit tawar, sekotak teh celup melati, dan sabun cuci piring aroma jeruk nipis), melainkan sebuah nanas. Nanas yang besar, berduri tajam, dengan jambul hijau lebat yang angkuh, dan—yang paling mencurigakan—memancarkan aura ungu samar jika dilihat dari sudut tertentu di bawah cahaya lampu neon dapur.
+
+Pak Gumbreg menatap nanas itu. Nanas itu seolah balas menatapnya dengan seribu mata durinya. Di label pengiriman yang tertempel asal-asalan, tertulis: "Untuk: Kolektor Barang Langka Sejati. Dari: Sumber Tak Terduga." Pak Gumbreg bukanlah kolektor barang langka, kecuali mungkin tutup botol soda. Dia hanya ingin sabun cuci piringnya. Namun, entah bagaimana, nanas Piña Loca yang legendaris itu kini berada di meja dapurnya yang bernoda kopi. Kehidupan abu-abunya baru saja disiram cat ungu neon.
+
+## Tetangga Kompetitif dan Detektif Eksentrik
+
+Kabar tentang nanas misterius di rumah Pak Gumbreg menyebar lebih cepat daripada gosip di arisan ibu-ibu kompleks. Penyebabnya adalah Bu Parmi Sumbing, tetangga sebelah Pak Gumbreg yang memiliki indra penglihatan setajam elang dan tingkat keingintahuan yang bisa menyaingi lembaga intelijen negara. Bu Parmi, yang selalu merasa perlu menjadi yang terdepan dalam segala hal—mulai dari model gorden terbaru hingga jenis pupuk organik paling efektif untuk tanaman cabainya—langsung mencium adanya peluang status sosial.
+
+"Pak Gumbreg!" seru Bu Parmi suatu pagi, melongok dari balik pagar pembatas yang dihiasi tanaman bougenville palsu. Suaranya melengking seperti rem sepeda yang butuh oli. "Saya dengar Bapak kedatangan tamu agung? Mahkota berduri yang sedang viral itu?"
+
+Pak Gumbreg, yang sedang mencoba menyiram tanaman kaktusnya dengan sisa air teh semalam, hampir tersedak. "Eh, Bu Parmi. Nanas biasa saja, kok. Salah kirim sepertinya."
+
+"Oh, ya? Biasa saja?" Bu Parmi menyipitkan matanya. "Tapi kok dari sini kelihatan agak... ungu? Seperti warna gaun pengantin ketiga keponakan saya yang kawin lari dengan instruktur senam itu?"
+
+Pak Gumbreg buru-buru menutup tirai jendelanya. Sejak saat itu, hidupnya berubah menjadi permainan kucing-dan-tikus yang melelahkan. Bu Parmi mencoba berbagai cara untuk melihat, menyentuh, atau bahkan mencicipi nanas itu. Mulai dari pura-pura meminjam gula (padahal rumahnya penuh gula), menawarkan diri membersihkan talang air Pak Gumbreg (yang anehnya selalu berada tepat di atas jendela dapur), hingga mengirim anaknya, Didit (seorang bocah 10 tahun dengan spesialisasi memecahkan kaca jendela dengan bola sepak), untuk "bermain" di halaman Pak Gumbreg. Semua upaya Bu Parmi gagal total, seringkali dengan cara yang spektakuler dan melibatkan pot bunga pecah atau kucing tetangga yang terjebak di pohon.
+
+Sementara itu, Demam Nanas Piña Loca semakin menggila. Seorang kolektor seni eksentrik bernama Tuan Hartono Berlian (yang kekayaannya berasal dari penemuan tidak sengaja tambang berlian imitasi di halaman belakang rumahnya) menawarkan hadiah besar bagi siapa saja yang bisa membuktikan keaslian dan asal-usul Piña Loca. Untuk tugas ini, ia menyewa seorang detektif swasta legendaris (atau setidaknya, *menganggap dirinya* legendaris): Detektif Rombeng Pikir.
+
+Detektif Rombeng Pikir adalah sosok yang keluar dari novel detektif murah yang terlalu banyak dibaca. Ia selalu memakai topi fedora miring (meskipun cuaca panas terik), jas hujan kumal (meskipun tidak hujan), dan membawa kaca pembesar seukuran piring makan. Metodenya tidak konvensional. Ia percaya bahwa petunjuk terbaik ditemukan bukan di tempat kejadian perkara, melainkan dalam pola awan, bentuk ampas kopi, atau makna tersembunyi dalam lirik lagu dangdut koplo.
+
+"Kasus nanas ini," ujar Detektif Rombeng Pikir kepada Pak Gumbreg suatu sore, setelah berhasil menyelinap masuk ke rumahnya dengan menyamar sebagai petugas sensus meteran air (padahal rumah Pak Gumbreg menggunakan sumur), "memiliki kompleksitas yang mengingatkan saya pada Kasus Hilangnya Kaus Kaki Kiri Walikota tahun '98. Ada aroma konspirasi... aroma nanas... dan sedikit aroma kapur barus."
+
+Pak Gumbreg hanya bisa menghela napas. "Saya hanya ingin sabun cuci piring saya kembali, Pak Detektif."
+
+"Sabun cuci piring?" Detektif Rombeng Pikir mengelus dagunya yang tidak bercukur. "Aha! Mungkin itu kodenya! 'Sabun' berarti 'sembunyi', 'cuci' berarti 'bersihkan jejak', 'piring' adalah metafora untuk 'lingkaran konspirasi'! Brilian!"
+
+Detektif itu kemudian mengeluarkan buku catatannya dan mulai menggambar diagram rumit yang menghubungkan sabun cuci piring, nanas, alien, dan perkumpulan rahasia pecinta acar timun. Pak Gumbreg memutuskan bahwa mungkin lebih mudah menghadapi Bu Parmi daripada detektif ini.
+
+Di tengah kekacauan ini, Profesor Al Gorithm dari Universitas Kembang Sepatu (Fakultas Studi-Studi Tak Relevan) muncul di televisi lokal, menawarkan penjelasan ilmiah. "Fenomena Piña Loca ini," katanya dengan nada serius sambil membetulkan letak kacamatanya yang tebal, "adalah contoh klasik dari *Hysteria Collectiva Fructus*, yang dipicu oleh kombinasi unik antara resonansi Schumann, pergeseran lempeng tektonik minor di bawah pasar induk, dan pengaruh bawah sadar dari iklan deterjen terbaru yang menampilkan warna ungu." Penjelasannya disambut anggukan kepala oleh pembawa acara, meskipun tidak ada yang benar-benar mengerti apa maksudnya.
+
+## Tutup Botol, Peta Taman Bermain, dan Kebenaran di Kolom Resep
+
+Pak Gumbreg merasa semakin terpojok. Nanas ungu itu duduk manis di meja makannya, memancarkan aura absurditas yang mengganggu rutinitas abu-abunya. Ia mencoba menyembunyikannya di lemari pakaian (baunya membuat semua kemejanya beraroma tropis), di bawah tempat tidur (ia takut durinya menusuk kasur), bahkan mencoba menyamarkannya dengan topi fedora tua (yang membuatnya tampak seperti buah eksotis yang sedang menyamar menjadi detektif).
+
+Suatu malam, ketika sedang meratapi nasibnya sambil memandangi koleksi tutup botol sodanya, matanya tertumbuk pada tutup botol Gleguk Nanas Tropis. Nanas kartun berkacamata hitam itu seolah mengejeknya. Tunggu sebentar. Pak Gumbreg mengambil tutup botol itu dan membandingkannya dengan nanas di mejanya. Ada kemiripan yang aneh pada bentuk jambulnya. Dan kacamata hitam di gambar itu... entah kenapa mengingatkannya pada sesuatu.
+
+Sementara itu, Detektif Rombeng Pikir mengklaim telah menemukan petunjuk besar. Ia mengumumkan konferensi pers dadakan di depan warung Bu Tum (karena Tuan Hartono Berlian menolak membiayai sewa ruangan). Dengan dramatis, ia membentangkan sebuah peta tua yang tampak rapuh.
+
+"Ini dia!" serunya, menunjuk sebuah gambar nanas kasar di tengah peta. "Peta kuno yang saya temukan di pasar loak! Menunjukkan lokasi Pulau Nanas Terkutuk, tempat Piña Loca berasal! Sebuah ekspedisi rahasia harus segera diluncurkan!"
+
+Kerumunan wartawan (dan Bu Parmi yang menyelinap di barisan depan) terkesiap. Namun, Didit, anak Bu Parmi, yang kebetulan sedang membeli es lilin, menunjuk peta itu. "Lho? Itu kan peta Taman Bermain Ria Gembira yang sudah tutup dekat rumah Nenek? Itu bukan pulau, itu area mandi bola!"
+
+Detektif Rombeng Pikir membeku. Peta itu memang peta taman bermain tua. Gambar nanas itu adalah maskot taman bermain tersebut, "Si Nanas Ceria". Teorinya tentang pulau terkutuk hancur berkeping-keping seperti kaca jendela yang terkena bola Didit.
+
+Namun, di tengah kekecewaan Detektif Rombeng Pikir dan tawa tertahan dari kerumunan, Pak Gumbreg tiba-tiba mendapat pencerahan. Peta taman bermain... Gleguk Nanas Tropis... kacamata hitam... ungu neon... Semuanya mulai terhubung dalam benaknya seperti potongan puzzle yang aneh. Ia teringat sesuatu yang ia arsipkan beberapa bulan lalu di BSHSTT, sebuah dokumen dari divisi "Kegagalan Komersial Spektakuler".
+
+Ia bergegas kembali ke kantornya yang berdebu, mengabaikan tatapan heran rekan-rekannya (yang jarang melihat Pak Gumbreg bergegas). Ia membongkar rak nomor tujuh, rak yang didedikasikan untuk "Inovasi Minuman yang Lebih Baik Dilupakan". Dan di sana, dalam sebuah folder manila berlabel "Proyek Gleguk Ungu - DIBATALKAN", ia menemukan jawabannya.
+
+Ternyata, Gleguk Nanas Tropis adalah produk gagal dari sebuah perusahaan minuman kecil bernama "Sumber Segar Jaya Abadi" pada tahun 70-an. Mereka mencoba meluncurkan varian baru: Gleguk Nanas Ungu Neon. Eksperimen mereka melibatkan penyuntikan pewarna makanan ungu dan ekstrak kafein dosis tinggi ke dalam nanas biasa. Hasilnya adalah nanas yang berwarna aneh, rasa yang terlalu kuat (seperti "pesta disko liar di mulut Anda," menurut catatan internal), dan efek samping ringan berupa halusinasi visual singkat (melihat warna ungu samar). Proyek itu dibatalkan karena dianggap terlalu aneh dan nanas-nanas eksperimennya seharusnya dimusnahkan.
+
+Tapi bagaimana nanas itu bisa muncul sekarang dan menyebabkan histeria? Pak Gumbreg teringat artikel Gendis Maniswati di koran "Suara Kembang Sepatu". Ia mencari koran edisi hari itu dan membacanya lagi. Di halaman yang sama dengan artikel Piña Loca, tepat di bawahnya, ada kolom resep masakan mingguan. Resep minggu itu adalah "Asinan Nanas Kejutan Nenek Salma". Bahan-bahannya biasa saja, kecuali satu instruksi aneh di akhir: "Untuk sensasi ekstra, rendam nanas dalam larutan air gula dan *sedikit* pewarna makanan ungu selama semalam. Sajikan di bawah lampu neon untuk efek 'Piña Loca'!"
+
+Itu dia! Kebenaran tersembunyi di depan mata semua orang, di kolom resep masakan! Gendis Maniswati, dalam upayanya mencari bahan tulisan, kemungkinan besar salah menafsirkan resep neneknya atau mendengar desas-desus tentang nanas ungu eksperimen lama dan menggabungkannya menjadi cerita Piña Loca yang bombastis. Dan histeria massa, yang dipicu oleh keinginan akan status dan keunikan, melakukan sisanya. Nanas-nanas yang beredar kemungkinan besar adalah nanas biasa yang diberi perlakuan "kreatif" sesuai resep atau nanas sisa eksperimen Gleguk Ungu yang entah bagaimana bocor dari gudang tua.
+
+Peta taman bermain yang ditemukan Detektif Rombeng Pikir? Gudang tua "Sumber Segar Jaya Abadi" kebetulan terletak persis di sebelah bekas Taman Bermain Ria Gembira. Peta itu secara tidak sengaja menunjukkan lokasi yang benar, meskipun alasannya salah total.
+
+## Kembalinya Abu-Abu (dengan Sedikit Ungu)
+
+Pak Gumbreg, sang tokoh figuran, kini memegang kunci untuk mengakhiri kegilaan nanas di Kota Kembang Sepatu. Ia bisa saja mengumumkan temuannya, menjadi pahlawan sesaat, mungkin bahkan diwawancara oleh televisi lokal (sebuah prospek yang membuatnya bergidik ngeri).
+
+Namun, saat ia berdiri di kantornya yang sunyi, dikelilingi tumpukan arsip hal-hal sepele, ia memikirkan hidupnya. Kehidupan abu-abu yang tenang dan dapat diprediksi. Apakah ia benar-benar menginginkan sorotan ungu neon?
+
+Ia mengambil folder "Proyek Gleguk Ungu" dan dengan hati-hati mengembalikannya ke rak nomor tujuh. Ia berjalan pulang, melewati kerumunan orang yang masih berdebat tentang harga nanas dan teori konspirasi Pulau Terkutuk. Ia melihat Bu Parmi sedang mencoba memanjat pohon mangga tetangga untuk mengintip dapurnya. Ia melihat Detektif Rombeng Pikir sedang menginterogasi seekor kucing liar tentang keberadaan "kartel nanas internasional".
+
+Sesampainya di rumah, ia mengambil nanas Piña Loca dari meja makannya. Ia menatapnya lama. Kemudian, dengan pisau dapur biasa, ia mengupasnya. Daging buahnya memang berwarna ungu samar. Ia mencicipi sepotong kecil. Rasanya... aneh. Seperti nanas yang terlalu banyak minum kopi dan begadang semalaman menonton film fiksi ilmiah murahan. Tidak buruk, tapi jelas tidak sepadan dengan semua kekacauan ini.
+
+Pak Gumbreg memotong nanas itu menjadi dadu-dadu kecil. Ia mengambil stoples kosong bekas selai kacang, memasukkan potongan nanas ke dalamnya, menambahkan sedikit gula, dan sejumput pewarna makanan ungu yang entah kenapa ada di laci dapurnya (mungkin sisa dari ulang tahun keponakannya lima tahun lalu). Ia menutup stoples itu rapat-rapat.
+
+Keesokan paginya, Demam Nanas Piña Loca mulai mereda secepat ia muncul. Sebuah skandal kecil tentang korupsi dana desa mengalihkan perhatian media. Harga nanas kembali normal. Orang-orang mulai menyadari bahwa nanas ungu neon itu sebenarnya tidak terlalu enak dan membuat lidah terasa geli. Bu Parmi mengalihkan perhatiannya pada tren baru: menanam bonsai kaktus dalam sepatu bot bekas. Detektif Rombeng Pikir menghilang, meninggalkan tagihan besar di warung Bu Tum dan catatan samar tentang mengejar "konspirasi lobak raksasa" di Antartika.
+
+Pak Gumbreg kembali ke rutinitas abu-abunya di BSHSTT. Tidak ada yang bertanya tentang nanas itu lagi. Namun, ada satu perubahan kecil. Di mejanya, di antara tumpukan folder manila, kini berdiri sebuah stoples kaca berisi potongan nanas berwarna ungu neon. Sesekali, ketika tidak ada yang melihat, Pak Gumbreg akan membuka stoples itu, mengambil sepotong kecil dengan garpu kue, dan memakannya. Sebagai pengingat bahwa bahkan dalam kehidupan yang paling abu-abu sekalipun, selalu ada ruang untuk sedikit absurditas berwarna ungu. Dan koleksi tutup botol sodanya? Ia menambahkan satu tutup botol lagi: sebuah tutup botol polos berwarna ungu yang ia temukan di dasar kotak Gleguk Nanas yang terlupakan. Detail kecil lainnya, namun kali ini, terasa sedikit lebih signifikan. Setidaknya baginya.
+
+---
+**Illustration:** "A comically mundane, grey-clad office worker (Pak Gumbreg) sitting at his incredibly cluttered desk in a drab government archive office. On his desk, amidst stacks of manila folders labeled with absurdly trivial topics, sits a single, large, spiky pineapple glowing with a faint but distinct neon purple light. The worker is cautiously poking the glowing pineapple with a pencil, a look of bewildered resignation on his face. In the background, barely visible through a dusty window, a neighbor (Bu Parmi) is comically attempting to peer in using a pair of binoculars while balancing precariously on a ladder. Style: Absurdist cartoon, reminiscent of bureaucratic satire."

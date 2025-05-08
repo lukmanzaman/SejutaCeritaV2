@@ -1,0 +1,113 @@
+# Opera Sabun Cair Berwadah
+
+## Epidemi Pecah Belah dan Penyok Sentral
+
+Kota Absurdia sedang tidak baik-baik saja. Bukan karena serangan belalang sembah mutan atau hujan asam rasa acar timun yang kadang terjadi di hari Selasa ketiga setiap bulan ganjil. Kali ini, masalahnya lebih fundamental, lebih... berwadah. Ya, sebuah perselisihan sengit yang membelah kota menjadi dua kubu militan: Fraksi Kristal Bening pimpinan Agus "Gelas" Pribadi, dan Aliansi Logam Ringan yang dikomandoi Siti "Seng" Qolbu. Isu sentralnya? Superioritas absolut antara botol kaca dan kaleng aluminium sebagai medium penyampaian cairan pelepas dahaga.
+
+Semua bermula dari Insiden Tikungan Tajam Tumpah Ruah. Sebuah truk pengangkut minuman dari PT. Segar Bugar Sampai Mugar (anak perusahaan konglomerasi yang juga memproduksi semir sepatu rasa durian dan plester luka anti-gravitasi) kehilangan kendali di tikungan paling tidak perlu di kota itu – tikungan yang dibuat hanya karena arsitek kotanya dulu sedang iseng menggambar spiral saat rapat anggaran. Muatan truk, campuran unik antara Limun Klasik Cap Kaca Abadi dan Soda Riang Rasa Aluminium Ceria, tumpah berhamburan. Kaca berderai bertemu logam penyok dalam simfoni kehancuran wadah yang memilukan (atau memuaskan, tergantung afiliasi Anda).
+
+Agus Pribadi, seorang Auditor Senior Kebersihan & Integritas Struktural Wadah Minuman di Departemen Regulasi Cairan Konsumsi (DRCK), kebetulan sedang melakukan inspeksi trotoar dadakan di dekat lokasi. Baginya, ini adalah pemandangan genosida estetika. "Lihat!" serunya pada siapa saja yang mau (dan tidak mau) mendengar, sambil menunjuk pecahan berkilauan dengan ujung mistar geser mikrometernya yang selalu ia bawa. "Tragedi! Kebrutalan terhadap transparansi! Setiap pecahan ini adalah jeritan jiwa kaca yang terluka!" Koleksi botol kaca antik era Pra-Pembuka Putar miliknya di rumah pasti akan menangis jika bisa melihat ini.
+
+Di sisi lain jalan, Siti Qolbu, Kepala Divisi Optimalisasi Ruang Vertikal dan Ketahanan Benturan di Gudang Sentral Distribusi Minuman Nasional (GSDMN), sedang menguji prototipe rompi utilitas barunya yang memiliki 78 kantong khusus kaleng. Baginya, insiden itu adalah demonstrasi ketangguhan. "Justru ini bukti!" balasnya, menendang sebuah kaleng penyok yang secara ajaib masih utuh isinya. "Tergores? Iya. Penyok? Mungkin sedikit. Tapi bocor? Hancur berkeping-keping seperti vas bunga nenekmu? Tidak! Efisien, tahan banting, bisa didaur ulang jadi antena TV darurat!" Suara 'psst' samar terdengar saat kaleng itu terguling.
+
+Dan di tengah-tengah, ada Bambang "Bingung" Santoso. Pekerjaannya secara resmi adalah "Pengamat Fenomena Urban Lepas". Secara tidak resmi, ia hanya suka nongkrong. Saat kejadian, Bambang sedang berusaha memutuskan apakah awan di langit lebih mirip kelinci naik sepeda atau kembang kol raksasa. Kesaksiannya mengenai Insiden Tikungan Tajam Tumpah Ruah menjadi legenda tersendiri karena tingkat ketidakkonsistenannya.
+
+"Truknya... warnanya biru langit cerah," katanya pada petugas pertama. "Eh, bukan, lebih ke hijau lumut waktu sore hari. Tapi ada stiker gambar tapir pakai topi tinggi. Atau mungkin flamingo? Bannya kotak, saya yakin sekali."
+Kepada petugas kedua, versinya berubah. "Itu jelas konspirasi! Saya lihat ada kilatan cahaya ungu sebelum truknya oleng. Dan sopirnya mirip sekali sama tukang kebun tetangga saya, Pak Jumadi, tapi pakai kumis palsu. Minumannya? Saya cium aroma konspirasi rasa jeruk nipis."
+Kepada Agus, Bambang mengaku melihat botol-botol kaca itu "melompat dengan gagah berani" untuk melindungi kaleng-kaleng yang "terlihat panik". Kepada Siti, ia bersumpah kaleng-kaleng itu "membentuk formasi pertahanan" sementara botol-botol kaca "pecah karena tidak tahan tekanan mental".
+
+Satu detail kecil yang Bambang sebutkan secara konsisten, meskipun sering diabaikan di antara deskripsi bajing tanah berhelm astronot dan awan berbentuk teko, adalah keberadaan robot pemilah sampah kota model R0-S0K di dekat lokasi sesaat setelah kejadian. "Robot itu... dia kayak sedih gitu lihat sampahnya," gumam Bambang, sebelum terdistraksi oleh lalat yang terbang dengan pola zig-zag yang menurutnya "sangat mencurigakan". Keberadaan R0-S0K ini dicatat dalam laporan, di halaman 37, paragraf 4, sub-bagian (c), catatan kaki nomor 12, sebagai "elemen non-esensial".
+
+## Balai Kota Bergejolak: Debat Deterjen dan Demonstrasi Denting
+
+Berita Insiden Tikungan Tajam Tumpah Ruah menyebar lebih cepat dari gosip diskon besar-besaran di Toko Serba Ada Pak Murah Hati (yang terkenal pelit). Ketegangan antara Fraksi Kristal Bening dan Aliansi Logam Ringan mencapai titik didih. Pak Lurah Panca Silinder, seorang pria dengan kecintaan berlebih pada tatakan gelas berukir lambang kota (yang ironisnya sering hilang), memutuskan untuk menggelar Debat Akbar Wadah Minuman di Balai Kota.
+
+Aula Balai Kota penuh sesak. Di sisi kanan, para pendukung botol kaca duduk tegak, beberapa membawa botol kosong kesayangan mereka yang digosok hingga berkilau, seolah membawa pusaka keluarga. Di sisi kiri, para penggemar kaleng tampak lebih dinamis, sebagian mengenakan topi dari kaleng bekas, yang lain mengetuk-ngetukkan kaleng kosong berirama, menciptakan perkusi aluminium yang riuh.
+
+Agus Pribadi membuka debat. Ia berdiri di podium dengan anggun, memegang sebuah botol Limun Klasik Cap Kaca Abadi edisi terbatas tahun 1978. "Saudara-saudara sekalian," mulainya dengan suara bergetar penuh emosi. "Lihatlah keindahan ini! Transparansi yang jujur! Bentuk yang ergonomis secara klasik! Dan suara... oh, suara dentingannya saat disentil lembut..." Agus menyentil botol itu dengan jarinya. *Ting!* Suara jernih menggema. "Itu adalah musik peradaban! Kemurnian yang tak tertandingi! Botol kaca adalah warisan leluhur, saksi bisu sejarah kenikmatan!" Ia kemudian meluncurkan presentasi slide selama 45 menit tentang indeks bias kaca, ketahanan terhadap perubahan suhu (jika tidak terlalu ekstrem), dan "aura filosofis kejernihan". Ia bahkan membahas studi kasus tentang bagaimana pantulan cahaya dari botol kaca dapat secara signifikan meningkatkan mood cacing tanah di taman terdekat.
+
+Kemudian giliran Siti Qolbu. Ia melangkah ke podium dengan energi meledak-ledak, membawa satu krat Soda Riang Rasa Aluminium Ceria. "Oke, oke, bagus, Pak Agus," katanya dengan nada sarkastik yang halus. "Kaca itu cantik, saya akui. Seperti... artefak museum. Tapi kita hidup di abad 21! Kita butuh kecepatan! Efisiensi! Portabilitas!" Ia mengambil satu kaleng. *Psst!* Ia membukanya dengan satu gerakan cepat. "Dengar suara itu? Itu suara kemajuan! Suara kesegaran instan! Dingin lebih cepat, ringan dibawa, bisa ditumpuk sampai langit-langit!"
+
+Untuk mendemonstrasikan poin terakhirnya, Siti mulai menumpuk kaleng-kaleng kosong dengan kecepatan kilat di atas podium. Menara aluminium itu tumbuh semakin tinggi, sedikit miring, tapi tetap berdiri. Penonton dari kubu kaleng bersorak. "Dan lihat ini!" seru Siti, meraih kaleng terakhir dari tumpukan paling atas yang goyah. Dengan satu remasan kuat, kaleng itu penyok menjadi cakram logam pipih. "Kekuatan di tangan Anda! Daur ulang jadi lebih mudah! Coba lakukan itu pada botol kaca kesayangan Anda tanpa perlu sapu dan pengki!" Kubu kaleng bergemuruh setuju.
+
+Pak Lurah Panca Silinder mencoba menengahi. "Baik, baik, tenang semua," katanya sambil mengipasi diri dengan formulir pendaftaran preferensi wadah yang baru ia cetak. "Kedua argumen sangat... berbobot. Saya melihat keindahan dentingan dan kepraktisan remasan." Ia berhenti sejenak, tampak berpikir keras. "Bagaimana kalau... kita kompromi? Kita buat minuman baru. Isinya limun, tapi wadahnya kaleng transparan? Atau soda dalam botol kaca yang bisa diremas?"
+
+Hening seketika. Kedua kubu menatap Pak Lurah dengan ekspresi antara bingung dan ngeri. Agus Pribadi tampak seperti baru saja disuruh minum dari sepatu bot. Siti Qolbu terlihat seperti baru ditawari untuk membangun menara dari puding.
+
+"Atau," lanjut Pak Lurah, tidak menyadari keheningan yang canggung, "setiap warga wajib membawa DUA minuman setiap saat. Satu dalam botol kaca untuk acara formal dan kontemplasi, satu dalam kaleng untuk mobilitas dan situasi darurat meremas?" Usul ini juga disambut dengan keheningan yang lebih dalam.
+
+Debat berakhir tanpa resolusi, hanya memperdalam jurang pemisah. Agus meninggalkan Balai Kota sambil mendekap botol antik tahun 1978-nya, bergumam tentang "era kegelapan aluminium". Siti memimpin pawai kecil pendukungnya keluar, mereka menyanyikan yel-yel tentang "revolusi 'psst'". Pak Lurah Panca Silinder kembali ke kantornya, bingung mengapa solusinya yang brilian tidak disambut baik, dan mulai merancang formulir baru: "Formulir Deklarasi Niat Membawa Wadah Ganda (FDNMMWG)".
+
+## Robot Resah dan Misteri Residu Ungu
+
+Sementara perdebatan wadah memanas di permukaan, sesuatu yang aneh terjadi di lapisan bawah kota – secara harfiah, di tempat pembuangan akhir dan jalur-jalur pemilahan sampah. Robot pemilah sampah model R0-S0K, yang biasanya bekerja dengan efisiensi tanpa emosi memisahkan plastik, kertas, logam, dan kaca, mulai menunjukkan perilaku ganjil.
+
+R0-S0K adalah salah satu dari lusinan robot serupa yang dioperasikan oleh Dinas Kebersihan Kota Absurdia (DKKA). Robot ini dikenal karena lengannya yang cekatan dan sensor optiknya yang presisi. Namun, belakangan ini, R0-S0K unit 734 (yang kebetulan adalah robot yang dilihat Bambang di lokasi Insiden Tikungan Tajam Tumpah Ruah) mulai bertingkah. Teknisi DKKA, seorang pria bernama Dodo "Dongkrak" Mulyadi yang lebih percaya pada teori konspirasi daripada manual perbaikan, awalnya mengira ini hanya bug perangkat lunak biasa.
+
+"Dia mulai pilih-pilih," lapor Dodo pada atasannya yang sedang sibuk mendesain tempat sampah baru berbentuk durian. "Kemarin dia cuma mau ngambilin kaleng aluminium, semua botol kaca dilewatin aja. Hari ini kebalikannya, dia ngumpulin pecahan kaca kayak lagi nyari harta karun, kaleng-kaleng dicuekin."
+
+Perilaku R0-S0K semakin aneh. Ia mulai menyusun "instalasi seni" dari sampah yang dipilahnya. Suatu hari, para pekerja sanitasi menemukan tumpukan botol kaca hijau yang disusun membentuk spiral raksasa, mengingatkan pada Tikungan Tajam Tumpah Ruah. Hari berikutnya, ia membuat mozaik wajah Pak Lurah Panca Silinder dari tutup kaleng soda.
+
+Dodo mencoba mendiagnosis. "Sensor debunya memang agak rewel dari dulu, Pak," jelas Dodo. "Kadang dia ngira debu itu serpihan emas, kadang ngira serpihan emas itu debu. Tapi ini... ini beda. Kayak... dia punya misi pribadi." Atasannya hanya mengangguk sambil menggambar duri pada desain tempat sampahnya.
+
+Suatu malam, Dodo memutuskan untuk mengamati R0-S0K secara diam-diam. Ia bersembunyi di balik tumpukan koran bekas (yang ironisnya berisi berita utama tentang debat wadah). Ia melihat R0-S0K bergerak perlahan di antara ban berjalan sampah. Ketika pecahan kaca dari jenis Limun Klasik Cap Kaca Abadi lewat, sensor optik R0-S0K berkedip-kedip merah. Lengannya meraih pecahan itu dengan hati-hati, memindainya dengan sinar laser biru tipis. Kemudian, robot itu meletakkannya di sebuah wadah terpisah yang tersembunyi di balik unit pemrosesan kompos.
+
+Dodo memberanikan diri mendekat setelah R0-S0K bergerak menjauh. Di dalam wadah tersembunyi itu, ia menemukan puluhan pecahan kaca Limun Klasik, semuanya berasal dari batch produksi yang sama (terlihat dari kode samar di dasar pecahan). Yang lebih aneh, pada setiap pecahan, ada noda residu tipis berwarna... ungu lavender. Warna yang sama sekali tidak ada hubungannya dengan limun.
+
+"Ungu?" gumam Dodo. Ia teringat sesuatu yang dikatakan Bambang Santoso dalam salah satu versi kesaksiannya yang paling fantastis: "Saya lihat kilatan cahaya ungu sebelum truknya oleng!" Dodo selama ini menganggapnya bualan orang bingung. Tapi sekarang...
+
+Dia mengambil salah satu pecahan bernoda ungu itu. Sensor debu R0-S0K yang rewel. Mungkinkah sensor itu tidak hanya mendeteksi debu atau emas, tapi juga... residu kimia aneh? Mungkinkah R0-S0K tidak sedang pilih-pilih wadah karena preferensi, tapi karena ia diprogram (atau secara tidak sengaja terkalibrasi) untuk mendeteksi substansi spesifik ini, yang kebetulan hanya menempel pada pecahan botol kaca dari truk naas itu? Noda ungu ini, yang terabaikan seperti kesaksian Bambang dan catatan kaki nomor 12, tiba-tiba terasa sangat penting.
+
+## Terjebak Bersama: Gudang Pendingin dan Pencerahan Dingin
+
+Konflik wadah mencapai puncaknya saat Pak Lurah Panca Silinder, dalam upaya "mempromosikan dialog antar-wadah", memerintahkan Agus Pribadi dan Siti Qolbu untuk melakukan inspeksi bersama di Gudang Sentral Distribusi Minuman Nasional (GSDMN) – wilayah kekuasaan Siti. Tujuannya: membuat laporan gabungan tentang "Potensi Sinergi Penyimpanan Kaca-Aluminium".
+
+Agus datang dengan enggan, membawa tas berisi peralatan pengukur ketebalan kaca, termometer presisi, dan sebotol air mineral dalam botol kaca kristal Swedia ("Untuk menjaga kejernihan pikiran," katanya). Siti menyambutnya dengan senyum tipis, mengenakan rompi 78 kantongnya yang penuh dengan kaleng soda berbagai rasa ("Untuk energi dan kesiapan taktis," jelasnya).
+
+Inspeksi dimulai dengan perdebatan sengit tentang suhu ideal penyimpanan. Agus bersikeras suhu harus stabil di 18.7°C untuk "menghormati integritas molekuler kaca", sementara Siti ngotot 4.2°C adalah "angka keramat pendinginan aluminium". Mereka berdebat tentang efisiensi palet kayu versus palet plastik, tentang dampak getaran forklift pada struktur mikro wadah, tentang filosofi label: apakah harus mudah dilepas (pandangan Agus, "agar tidak menutupi keindahan wadah") atau menyatu permanen (pandangan Siti, "efisiensi branding maksimal").
+
+Kemudian, bencana (atau kesempatan, tergantung sudut pandang) terjadi. Saat mereka sedang memeriksa bagian gudang pendingin raksasa yang menyimpan minuman edisi terbatas Musim Dingin Abadi (dalam botol kaca *dan* kaleng aluminium, sebuah anomali yang membuat kedua kubu tidak nyaman), pintu otomatis raksasa macet. *KLANG!* Pintu tertutup rapat, sistem kendali manual di luar tidak merespons. Agus dan Siti terjebak di dalam ruangan bersuhu mendekati beku.
+
+"Hebat!" gerutu Agus, menggosok lengannya. "Ini pasti sabotase dari komplotan kaleng penyokmu!"
+"Oh ya? Mungkin justru botol-botol kunomu itu yang memancarkan getaran negatif sampai merusak sistem!" balas Siti, mulai memeriksa mekanisme pintu dari dalam. "Tipikal kaca, rapuh dan merepotkan."
+
+Suhu terus turun. Mereka terdampar di antara tumpukan palet berisi minuman dingin. Awalnya mereka duduk berjauhan, di kubu masing-masing. Agus memeluk botol air mineral Swedianya, mencoba menyerap kehangatan imajiner darinya. Siti mulai melakukan jumping jack di tempat, membuat kaleng-kaleng di rompinya bergemeletuk.
+
+Setelah satu jam, dingin mulai tak tertahankan. Gigi Agus gemeletuk. Siti mulai menggigil meskipun terus bergerak.
+"Oke," kata Siti akhirnya, berhenti melompat. "Gencatan senjata sementara. Kita perlu tetap hangat."
+Agus menatapnya curiga. "Apa rencanamu? Membangun igloo dari kaleng kosong?"
+"Hampir," jawab Siti. Ia mulai mengeluarkan kaleng-kaleng dari rompinya. Bukan kaleng kosong, tapi kaleng Soda Riang Rasa Aluminium Ceria yang masih penuh. Ia juga mengambil beberapa botol Limun Klasik dari palet terdekat. "Teori fisika dasar, Pak Auditor. Massa termal. Kita kumpulkan semua wadah ini di tengah, kita duduk berdekatan, panas tubuh kita mungkin bisa sedikit memperlambat pembekuan."
+
+Agus ragu sejenak, tapi rasa dingin yang menusuk tulangnya membuatnya setuju. Mereka mulai bekerja sama, mengumpulkan botol dan kaleng, membangun semacam benteng kecil di tengah ruangan. Mereka duduk berdempetan di dalamnya, dikelilingi oleh potensi pelepas dahaga yang ironisnya tidak bisa mereka nikmati karena terlalu dingin.
+
+Keheningan yang canggung menyelimuti mereka, hanya dipecahkan oleh suara gigi gemeletuk sesekali dan desisan samar dari kaleng-kaleng yang mendingin.
+"Kau tahu," kata Agus pelan, memecah keheningan. "Kakekku dulu punya toko kelontong kecil. Dia selalu bilang, suara denting botol limun yang disusun di rak itu seperti lonceng harapan bagi orang yang haus." Matanya menerawang, menatap botol Limun Klasik di dekatnya. "Ada... semacam kejujuran pada kaca. Kau bisa lihat apa yang ada di dalamnya."
+
+Siti terdiam sejenak, menatap kaleng Soda Riang di tangannya. "Ibuku bekerja di pabrik pengalengan ikan," balasnya. "Dia selalu bilang, kaleng itu seperti janji. Janji kesegaran yang disegel rapat, siap dibawa ke mana saja. Ringan, kuat, tidak rewel." Ia mengetuk kaleng itu pelan. "Dan suara 'psst' saat dibuka... itu seperti desahan lega setelah perjalanan panjang."
+
+Dalam dingin yang menggigit, di antara tumpukan wadah yang menjadi sumber konflik mereka, Agus dan Siti mulai melihat sesuatu yang lain. Bukan hanya kaca versus logam, tapi cerita di baliknya. Kenangan, fungsi, bahkan mungkin... sedikit keindahan dalam cara yang berbeda. Mereka mulai berbicara, bukan berdebat. Tentang masa kecil, tentang pekerjaan mereka (ternyata sama-sama membenci formulir birokrasi), tentang rasa minuman favorit mereka (Agus diam-diam suka cola rasa ceri yang hanya ada di kaleng, Siti punya kelemahan pada jus apel dalam botol kaca kecil).
+
+Mereka mungkin tidak akan pernah setuju wadah mana yang superior. Tapi di dalam gudang pendingin itu, di ambang hipotermia ringan, dinding permusuhan mulai mencair sedikit, ironisnya, karena suhu dingin yang ekstrem.
+
+## Klimaks Ungu dan Resolusi Batok Kelapa
+
+Sementara Agus dan Siti mengalami pencerahan dingin, Dodo "Dongkrak" Mulyadi berhasil membawa pecahan kaca bernoda ungu temuannya ke laboratorium darurat di belakang kantor DKKA (yang sebenarnya adalah meja dapur lamanya yang dilengkapi mikroskop mainan dan satu set kimia untuk anak-anak). Dengan bantuan kaca pembesar yang sangat kuat dan sedikit keberuntungan, ia berhasil mengidentifikasi residu ungu itu sebagai komponen langka dari... pelembut kain eksperimental yang sangat kuat, bernama "Ungu Lembut Maksimal", yang beberapa bulan lalu dilaporkan hilang dari laboratorium riset PT. Wangi Sejagad Raya (anak perusahaan lain dari konglomerasi yang sama dengan PT. Segar Bugar Sampai Mugar).
+
+Bagaimana pelembut kain super bisa berakhir di botol limun? Dodo punya teori. Ia ingat laporan internal tentang kontaminasi silang di salah satu pabrik konglomerasi tersebut, di mana jalur produksi pelembut kain secara tidak sengaja terhubung sesaat ke jalur pembotolan limun karena kesalahan sistem katup bernomor 7B-Omega (yang terkenal rewel). Kontaminasi itu minimal dan hanya mempengaruhi satu batch kecil Limun Klasik Cap Kaca Abadi. Batch yang sama yang diangkut oleh truk naas itu.
+
+"Jadi," Dodo bergumam pada dirinya sendiri, "Robot R0-S0K, dengan sensor debunya yang super sensitif dan entah bagaimana terkalibrasi pada frekuensi kimia Ungu Lembut Maksimal, mendeteksi residu ini pada pecahan kaca di lokasi kecelakaan! Dia bukan pro-kaca atau pro-kaleng, dia hanya terobsesi dengan pelembut kain!"
+
+Pada saat yang sama, tim penyelamat akhirnya berhasil membuka paksa pintu gudang pendingin GSDMN. Agus dan Siti ditemukan sedang berbagi selimut darurat (yang terbuat dari plastik pembungkus palet) dan berdebat tentang cara terbaik membuka kacang pistachio. Mereka tampak kedinginan, tapi anehnya... lebih akur.
+
+Dodo segera melaporkan temuannya kepada Pak Lurah Panca Silinder, yang sedang sibuk memilih warna untuk Formulir Deklarasi Niat Membawa Wadah Ganda (ia condong ke warna salmon pudar). Penemuan Dodo, ditambah kesaksian Bambang Santoso yang kini sedikit lebih koheren setelah diberi segelas cokelat panas (dalam cangkir keramik, sebuah opsi ketiga yang mengejutkan), akhirnya mengungkap kebenaran di balik Insiden Tikungan Tajam Tumpah Ruah.
+
+Ternyata, penyebab kecelakaan bukanlah konspirasi, bukan sabotase antar wadah, bukan pula kilatan ungu mistis. Penyebabnya adalah seekor musang pandan bernama Doni yang kecanduan aroma Ungu Lembut Maksimal. Doni si musang, yang tinggal di selokan dekat pabrik PT. Wangi Sejagad Raya, mengikuti jejak aroma samar pelembut kain yang menempel pada beberapa botol limun di truk. Saat truk melewati tikungan, Doni melompat ke jalan, mencoba menggapai sumber aroma surgawi itu, menyebabkan sopir kaget dan membanting setir. Kilatan ungu yang dilihat Bambang? Kemungkinan besar pantulan lampu jalan pada bulu Doni yang sedikit berminyak.
+
+Kebenaran ini, seperti kebanyakan kebenaran di Kota Absurdia, begitu konyol sehingga sulit dipercaya, namun juga sulit dibantah. Berita menyebar. Fraksi Kristal Bening dan Aliansi Logam Ringan kehilangan momentum. Sulit untuk tetap marah tentang superioritas wadah ketika penyebab utama konflik adalah musang pencandu pelembut kain.
+
+Perlahan, ketegangan mereda. Agus dan Siti, meskipun masih sering bertukar sindiran tajam, terkadang terlihat minum kopi bersama (Agus dari cangkir porselen, Siti dari mug stainless steel). Robot R0-S0K kembali ke tugas normalnya setelah sensornya diatur ulang, meskipun kadang masih terlihat mengendus-endus pakaian kerja petugas sanitasi dengan curiga.
+
+Dan seperti biasa di Kota Absurdia, ketika satu obsesi mereda, obsesi baru muncul. Tren terbaru yang melanda kota adalah minum segala sesuatu dari batok kelapa yang dipoles. Praktis? Tidak juga. Higienis? Dipertanyakan. Tapi setidaknya, untuk sementara waktu, tidak ada lagi perdebatan sengit tentang kaca versus aluminium. Semua orang terlalu sibuk mencari cara agar batok kelapa mereka tidak bocor atau menggelinding dari meja. Pak Lurah Panca Silinder? Beliau sedang merancang "Formulir Registrasi Kepemilikan Batok Kelapa Resmi".
+
+---
+**Illustration:** "An absurdly chaotic scene at a sharp street corner. A tipped-over delivery truck spills countless glass bottles (some shattering dramatically) and aluminum cans (some dented but intact). Amidst the mess, a man in an auditor's suit (Agus) gestures tragically at a broken bottle shard with a micrometer caliper. Across from him, a woman in a utility vest covered in can-sized pockets (Siti) triumphantly kicks a dented but whole can. In the background, a confused-looking man (Bambang) points erratically at a fluffy cloud shaped like a teapot, while a small city cleaning robot (R0-S0K) nearby seems to be sadly contemplating a single purple-stained glass shard on the ground. A small, mischievous-looking civet cat (Doni) with slightly greasy fur peeks out from a nearby sewer grate, sniffing the air blissfully. The overall style is vibrant, slightly cartoonish, and captures the Douglas Adams-esque humor."

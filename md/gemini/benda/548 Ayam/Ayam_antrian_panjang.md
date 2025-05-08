@@ -1,0 +1,91 @@
+# Proklamasi Kemerdekaan Unggas Goreng
+
+Katirangga Jumantara, seorang pria yang hidupnya didedikasikan untuk seni luhur pengumpulan sumpit bekas dari restoran-restoran Asia Tenggara dengan tingkat kebersihan di bawah rata-rata, mendapati dirinya dalam situasi yang sama sekali tidak ada hubungannya dengan obsesi higienisnya yang meragukan. Ia berdiri, terjepit di antara aroma kapur barus dari jaket wanita di depannya dan desahan pasrah pria di belakangnya yang terdengar seperti balon kempes yang sedang mengenang masa jayanya, dalam sebuah antrian.
+
+Ini bukan sembarang antrian. Ini adalah Antrian. Dengan 'A' kapital, mungkin bahkan dicetak miring dan tebal dalam buku catatan kosmik takdir yang entah bagaimana selalu salah mengeja nama Katirangga menjadi "Karitanggi Jumantera" atau kadang-kadang "Ketoprak Nusantara". Antrian ini meliuk-liuk seperti ular kekenyangan yang baru saja menelan seekor tapir, memanjang dari depan sebuah kios sederhana bernama "Ayam Goreng Legendaris Pak Kumis Jenggot", melewati tiga blok pertokoan yang menjual barang-barang esoteris seperti penutup lubang kunci antik dan sisir khusus untuk hamster Anggora, berbelok tajam di tikungan yang terkenal karena sering menjadi tempat pertemuan rahasia para agen penjual asuransi jiwa gadungan, dan menghilang di kejauhan, kemungkinan besar sudah mencapai batas administrasi kecamatan sebelah atau bahkan berpotensi membentuk simpul Möbius di sekitar alun-alun kota Klitihkrajan.
+
+Katirangga tidak berniat untuk bergabung. Ia hanya sedang dalam misi mulianya mencari sepasang sumpit bambu langka yang konon pernah digunakan oleh seorang diplomat Mongolia abad ke-13 saat mencoba makan gudeg untuk pertama kalinya (sebuah peristiwa yang tercatat dalam sejarah sebagai "Insiden Saus Kacang Internasional"). Restoran gudeg yang dicurigai menyimpan artefak ini kebetulan berada tepat di seberang kios ayam goreng Pak Kumis Jenggot. Namun, ketika ia mencoba menyeberang jalan, gelombang manusia yang terorganisir secara longgar namun memiliki momentum kolektif yang mengerikan ini—antrian itu—menelannya bulat-bulat seperti plankton tersedot ikan paus. Upayanya untuk melawan arus hanya menghasilkan sikutan sopan ke tulang rusuk dari seorang nenek berpita pink dan tatapan tajam dari seorang remaja yang membawa sangkar burung kosong seukuran lemari es mini. Jadilah ia, seorang kolektor sumpit, kini menjadi partisipan enggan dalam ziarah kuliner paling absurd di Klitihkrajan.
+
+## Fauna dan Flora Antrian
+
+Berdiri dalam antrian ini selama—Katirangga melirik jam tangannya yang bergambar bebek karet sedang berenang, hadiah dari kompetisi tebak jumlah kacang polong dalam toples—empat puluh tujuh menit, terasa seperti mengikuti seminar tentang sejarah pengering rambut selama seminggu penuh. Waktu meregang dan mengerut secara tidak terduga. Setiap pergeseran maju sejengkal disambut sorak-sorai lirih yang segera diredam oleh kesadaran bahwa masih ada jarak setara dengan panjang lapangan sepak bola (ditambah tribun penonton) yang harus ditempuh.
+
+Orang-orang di sekitarnya adalah spesimen manusia yang tampaknya dikurasi khusus oleh panitia festival keanehan. Wanita di depannya, Bu Parmi Wedges—nama yang ia umumkan dengan bangga kepada siapa saja yang berjarak kurang dari tiga meter—tidak hanya membawa jaket beraroma kapur barus, tetapi juga sebuah jepit rambut berbentuk lobster yang matanya bisa menyala merah jika ditekan capitnya. Ia terus-menerus mengipasi dirinya dengan selembar brosur properti apartemen mewah yang jelas di luar jangkauan finansial siapa pun yang rela antri berjam-jam untuk ayam goreng.
+
+"Ayam ini, Mas," Bu Parmi berbisik kepada Katirangga, meskipun suaranya cukup keras untuk didengar oleh tiga baris di depan dan belakang, "bukan sembarang ayam. Ini ayam penyembuh!" Matanya berbinar fanatik. "Suami saya, Pak Bejo, sudah tiga bulan ini kena kutu air di sela-sela jari manis kaki kirinya. Sudah coba salep cap badak, rendaman air sirih, sampai doa dari dukun spesialis penyakit kulit akibat karma buruk, tidak mempan! Tapi kata tetangga sebelah, ayam Pak Kumis Jenggot ini kalau dimakan sambil menghadap Tenggara pas bulan purnama, bisa bikin kutu air minggat seketika!"
+
+Katirangga hanya bisa mengangguk sopan, mencoba mengabaikan fakta bahwa sekarang bukan bulan purnama dan Tenggara ada di arah yang berlawanan dari kios ayam. Ini adalah contoh pertama dari apa yang kemudian ia sadari sebagai fenomena "Interpretasi Khasiat Ayam Personal" yang merajalela di antrian ini. Setiap orang tampaknya memiliki alasan semi-mistis atau pseudo-ilmiah mereka sendiri untuk rela mengorbankan jam-jam berharga dalam hidup mereka.
+
+Di belakang Katirangga, pria dengan desahan balon kempes memperkenalkan diri sebagai Raden Mas Gepeng Alit, SE, MBA, PhD (honoris causa dari universitas online yang berbasis di kepulauan Pasifik yang tidak terdaftar). Ia mengenakan setelan safari linen berwarna krem yang sedikit kusut dan kacamata hitam bahkan ketika matahari sudah mulai condong ke Barat.
+
+"Saya di sini murni untuk observasi sosiologis," Raden Mas Gepeng Alit menjelaskan dengan nada merendahkan yang dipoles hati-hati. "Mempelajari fenomena *herd mentality* dan delusi kolektif dalam masyarakat konsumeris. Sangat menarik melihat bagaimana sebuah produk pangan biasa bisa diangkat menjadi totem pemujaan urban." Ia berhenti sejenak, lalu menambahkan dengan suara sedikit lebih pelan, sambil melirik ke kiri dan kanan, "Tapi kalau memang seenak itu, ya... tidak ada salahnya mencoba sedikit, bukan? Untuk kelengkapan data penelitian, tentu saja." Katirangga memperhatikan sebuah wadah plastik transparan berukuran mencurigakan besar menyembul dari tas jinjing kulit imitasi Raden Mas. Motif penelitiannya tampak sedikit tercemar oleh potensi kerakusan.
+
+Yang paling aneh, bagaimanapun, adalah sosok yang berdiri sekitar lima orang di depan Bu Parmi. Seorang pria jangkung kurus yang seluruh tubuhnya, dari ujung rambut gondrong acak-acakan hingga mata kaki, terbungkus jubah mandi flanel tebal bermotif kotak-kotak hijau-coklat. Di tengah terik matahari Klitihkrajan yang terkenal ganas, pemandangan ini cukup untuk membuat kaktus di pot terdekat mempertimbangkan untuk bermigrasi. Pria ini tidak berbicara. Sama sekali. Jika ada yang mencoba mengajaknya bicara, ia hanya akan menyodorkan selembar kertas kecil—selalu berupa potongan struk belanjaan lama dari toko kelontong "Sumber Rejeki Lancar"—yang berisi jawaban satu atau dua kata yang ditulis dengan spidol ungu. Contohnya: "Nanti." atau "Arah Angin." atau kadang hanya "?”. Dan yang lebih membingungkan lagi, ia selalu membawa sebuah sekop taman kecil, jenis yang biasa digunakan untuk memindahkan bibit tanaman, namun sekop miliknya dicat warna ungu neon yang menyilaukan. Ia memegangnya seperti tongkat kerajaan mini. Orang-orang di sekitarnya memanggilnya Guntur Pra-Badai, nama yang entah dari mana asalnya tapi terasa pas.
+
+## Peraturan Tak Tertulis dan Birokrasi Mikro
+
+Antrian ini memiliki ekosistemnya sendiri, lengkap dengan hukum rimba dan birokrasi improvisasi. Ada "Penjaga Antrian Tidak Resmi", biasanya pria-pria bertubuh tegap dengan tatapan bosan yang tugasnya memastikan tidak ada yang menyerobot, meskipun metode mereka lebih sering berupa pelototan intens daripada intervensi fisik. Beredar juga rumor tentang "Formulir Pra-Antrian Kualifikasi Pelanggan" (FP-AKP) yang konon harus diisi dengan jawaban esai tentang hubungan pribadi seseorang dengan unggas, tetapi tidak ada yang pernah benar-benar melihat formulir ini, membuatnya menjadi semacam mitos urban di dalam antrian itu sendiri.
+
+Peraturan yang paling sering diperdebatkan adalah Aturan Nomor 37b, yang entah bagaimana tercetak di bagian belakang papan promosi minuman soda lokal yang ditempel di tiang listrik terdekat. Bunyinya: "Hewan pendamping non-mamalia diizinkan masuk area tunggu prioritas dengan syarat dapat menunjukkan sertifikat kepatuhan emosional dari lembaga terakreditasi (fotokopi tidak berlaku)." Ini menyebabkan perdebatan sengit antara seorang pria yang membawa iguana bernama Ignasius di bahunya dan seorang wanita yang bersikeras bahwa ikan mas koki miliknya di dalam kantong plastik juga berhak mendapat prioritas karena ia "secara emosional sangat patuh, terutama saat waktu makan".
+
+Katirangga mencoba mengabaikan semua ini. Fokusnya tetap pada tujuannya yang asli: sumpit diplomat Mongolia. Ia mencoba menghitung berapa lama lagi kira-kira ia akan terjebak. Berdasarkan kecepatan pergerakan saat ini (sekitar satu langkah setiap tujuh menit) dan perkiraan panjang antrian (setara dengan tiga kali keliling lapangan golf mini), ia memperkirakan akan mencapai kios ayam sekitar waktu sarapan pagi lusa. Harapannya untuk mendapatkan sumpit itu hari ini mulai menipis seperti kesabaran seorang guru taman kanak-kanak di akhir semester.
+
+Tiba-tiba, antrian berhenti total. Bukan perlambatan biasa, tapi berhenti mendadak seperti kereta api yang menabrak dinding agar-agar raksasa. Kegemparan kecil menyebar dari depan ke belakang. Bisik-bisik berubah menjadi gumaman, lalu menjadi keluhan terbuka.
+
+"Ada apa lagi ini?" gerutu Bu Parmi, sambil menekan capit lobster jepit rambutnya, membuat matanya menyala merah sekejap.
+
+"Mungkin ayamnya habis?" usul Raden Mas Gepeng Alit, dengan nada yang menyiratkan kekecewaan mendalam atas potensi kegagalan studi sosiologisnya (dan kesempatan mencicipi ayam).
+
+"Jam." Itu adalah suara Guntur Pra-Badai, atau lebih tepatnya, tulisan di struk belanjaan baru yang ia sodorkan ke udara: "JAM."
+
+## Misteri Mesin Nomor dan Konspirasi Unggas
+
+Seorang pria berwajah panik berlari dari arah depan kios, menerobos antrian sambil bergumam, "Rusak! Mesinnya rusak! Nomornya keluar acak! Ada yang dapat nomor Pi, ada yang dapat akar kuadrat dari minus satu!"
+
+Kekacauan pun pecah. Ternyata, sistem antrian di Kios Pak Kumis Jenggot tidak menggunakan metode "siapa cepat dia dapat" yang primitif. Oh, tidak. Pak Kumis Jenggot, dalam kebijaksanaannya yang legendaris (atau mungkin hanya karena iseng), telah menginstal sebuah Mesin Pengambil Nomor Antrian Otomatis (MPNAO) model terbaru, yang diimpor langsung dari negara yang terkenal dengan presisi dan kecintaannya pada aturan yang rumit. Mesin ini seharusnya mengeluarkan nomor urut yang rapi. Namun, hari ini, MPNAO tampaknya mengalami krisis identitas.
+
+Menurut saksi mata di garis depan, mesin itu mulai mengeluarkan nomor-nomor aneh: simbol-simbol alkimia kuno, koordinat GPS lokasi acak di Samudra Pasifik, resep kue bolu pandan dalam bahasa Esperanto, dan, yang paling mengganggu, serangkaian angka yang jika diplot dalam grafik membentuk potret wajah Pak Kumis Jenggot sendiri, tetapi dengan ekspresi sangat terkejut.
+
+Inilah sumber kemacetan total. Tanpa nomor antrian yang valid, tidak ada yang bisa dilayani. Antrian yang tadinya bergerak lambat kini menjadi monumen kesia-siaan yang statis.
+
+"Ini pasti sabotase!" seru seorang pria berkumis lebat yang membawa poster bertuliskan "Ayam Pak Kumis Jenggot = Pencerahan Spiritual". "Ini ulah warung sate kambing sebelah! Mereka iri dengan kesuksesan Pak Kumis!"
+
+"Bukan!" bantah seorang wanita muda dengan rambut dicat warna pelangi. "Ini pesan dari alam semesta! Angka-angka itu adalah kode! Kita harus memecahkannya untuk membuka rahasia ayam legendaris!" Ia segera mengeluarkan laptop dan mulai mengetik dengan panik, mencoba mencari pola dalam urutan nomor Pi dan resep bolu Esperanto.
+
+Bu Parmi punya teori sendiri. "Pasti karena ada yang bawa sial," katanya, melirik tajam ke arah pria dengan iguana. "Hewan melata itu energinya negatif. Mengganggu aliran chi ayam goreng." Ignasius si iguana hanya mengedipkan matanya perlahan, tampak tidak terpengaruh oleh tuduhan metafisik tersebut.
+
+Raden Mas Gepeng Alit mengambil pendekatan yang lebih pragmatis, namun tetap saja aneh. "Secara teknis," ia memulai, menaikkan kacamatanya, "kemungkinan besar ini adalah *glitch* perangkat lunak sederhana. Mungkin akibat lonjakan daya listrik minor yang disebabkan oleh penggunaan pengering rambut berlebihan di salon seberang jalan. Namun," ia membungkuk sedikit, "tidak menutup kemungkinan ini adalah bagian dari eksperimen sosial yang lebih besar yang dirancang oleh Pak Kumis Jenggot sendiri untuk menguji batas kesabaran manusia. Sangat Foucaultian, jika Anda memikirkannya."
+
+Katirangga, di tengah hiruk-pikuk teori konspirasi dan analisis pseudo-intelektual ini, memperhatikan Guntur Pra-Badai. Pria berjubah mandi itu tidak panik. Ia malah berjongkok, mengeluarkan sekop ungu neonnya, dan mulai menggali tanah di pinggir trotoar dengan konsentrasi penuh, tepat di sebelah tiang listrik tempat Aturan Nomor 37b tertempel. Anehnya, tidak ada yang memperhatikannya. Semua orang terlalu sibuk berdebat tentang makna tersembunyi dari nomor antrian berbentuk akar kuadrat minus satu atau menyalahkan energi negatif reptil.
+
+## Penemuan di Bawah Trotoar dan Resolusi yang Menggelikan
+
+Katirangga, didorong oleh rasa ingin tahu yang akhirnya mengalahkan keinginannya untuk segera kabur dari kerumunan gila ini, mendekati Guntur. Pria itu telah menggali lubang kecil sedalam sekitar tiga puluh sentimeter. Dari dalam lubang, ia mengeluarkan sebuah kotak logam kecil yang berkarat. Dengan hati-hati, Guntur membuka kotak itu. Isinya bukan harta karun atau peta rahasia, melainkan sebuah saklar tua bergaya industri dengan label tulisan tangan yang hampir pudar: "MODE NORMAL MPNAO / MODE HIBURAN ACAK". Saklar itu saat ini berada di posisi "MODE HIBURAN ACAK".
+
+Guntur menatap Katirangga, lalu menyodorkan struk belanja baru. Tulisannya: "Iseng."
+
+Katirangga menatap saklar, lalu ke Guntur, lalu ke kerumunan yang masih riuh berdebat. Sebuah kesadaran yang absurd dan lucu menyelimutinya. Seluruh kekacauan ini, antrian yang membeku, teori konspirasi, kepanikan massal, disebabkan oleh seseorang—kemungkinan besar Pak Kumis Jenggot sendiri atau teknisi MPNAO yang bosan—yang iseng membalik saklar tersembunyi di bawah trotoar. Dan Guntur Pra-Badai, entah bagaimana, mengetahuinya. Mungkin dari "Arah Angin" atau petunjuk lain yang hanya bisa dipahami oleh orang yang memakai jubah mandi di tengah hari bolong.
+
+Dengan gerakan lambat, Guntur menggeser saklar ke posisi "MODE NORMAL MPNAO". Di kejauhan, terdengar bunyi *ding* merdu dari arah kios, diikuti oleh suara mesin yang mencetak sesuatu dengan ritme teratur. Beberapa detik kemudian, teriakan gembira terdengar dari depan: "Mesinnya benar lagi! Nomor 067! Siapa nomor 067?"
+
+Antrian mulai bergerak lagi, perlahan tapi pasti. Kegembiraan kolektif terasa nyata, seolah mereka baru saja selamat dari bencana alam minor. Orang-orang mulai merapikan diri, melupakan sejenak teori konspirasi dan pertengkaran tentang energi chi.
+
+Bu Parmi menepuk bahu Katirangga. "Tuh kan, Mas! Pasti doa saya tadi manjur! Energi positif mengalahkan energi negatif iguana!" Ia tersenyum lebar, lobster di jepit rambutnya seolah ikut mengangguk setuju.
+
+Raden Mas Gepeng Alit merapikan setelan safarinya. "Seperti yang saya duga, hanya *glitch* teknis sementara. Fenomena *mass hysteria* yang menarik untuk dicatat dalam disertasi saya nanti." Ia melirik wadah plastiknya, seolah memastikan masih ada cukup ruang.
+
+Guntur Pra-Badai sudah selesai menimbun kembali lubang itu, merapikannya seolah tidak terjadi apa-apa. Ia menatap Katirangga, lalu merogoh saku jubah mandinya yang dalam. Ia mengeluarkan sesuatu dan menyerahkannya kepada Katirangga. Bukan struk belanjaan. Itu adalah sepasang sumpit bambu tua, sedikit menghitam di ujungnya, dengan ukiran naga kecil yang hampir aus.
+
+Katirangga terbelalak. Ini... ini terlihat persis seperti deskripsi sumpit diplomat Mongolia abad ke-13 yang ia cari! Bagaimana bisa Guntur memilikinya?
+
+Guntur hanya menyodorkan struk terakhir. Tulisannya: "Nem
+u. Dekat tempat sampah."
+
+Sebelum Katirangga sempat bertanya lebih lanjut, Guntur Pra-Badai berbalik, melambaikan sekop ungu neonnya sekali sebagai salam perpisahan (atau mungkin hanya mengusir lalat), dan berjalan menjauh dari antrian, menyusuri gang sempit di antara dua toko, menghilang secepat ia muncul, meninggalkan Katirangga memegang sumpit bersejarah (atau mungkin hanya sumpit bekas dari warung mi ayam terdekat) dan sejuta pertanyaan tak terjawab.
+
+Katirangga melihat antrian yang mulai bergerak maju menuju kios ayam. Ia mencium aroma samar minyak panas dan rempah-rempah. Ia melihat wajah-wajah penuh harap para pengantri. Lalu ia melihat sumpit di tangannya. Misinya, secara tak terduga dan absurd, telah selesai. Ia tidak lagi punya alasan untuk berada di antrian ini.
+
+Dengan senyum tipis yang jarang muncul di wajahnya, Katirangga Jumantara menyelipkan sumpit itu dengan hati-hati ke dalam kantong kolektornya, berbalik badan, dan dengan susah payah mulai berenang melawan arus manusia, keluar dari Antrian legendaris itu, menuju kebebasan trotoar yang relatif normal, meninggalkan Bu Parmi, Raden Mas Gepeng Alit, dan ratusan orang lainnya untuk melanjutkan ziarah mereka menuju ayam goreng yang mungkin legendaris, mungkin penyembuh, mungkin hanya ayam goreng biasa yang kebetulan punya tim marketing yang sangat bagus dan saklar rahasia di bawah tanah. Apakah ayamnya benar-benar sepadan dengan semua itu? Katirangga tidak tahu, dan sejujurnya, ia tidak terlalu peduli. Ia sudah mendapatkan apa yang ia (tidak tahu bahwa ia) cari.
+
+---
+**Illustration:** "An absurdly long queue of eccentric people snakes down a tropical city street towards a small fried chicken stall named 'Ayam Goreng Legendaris Pak Kumis Jenggot'. In the foreground, a man named Katirangga looks bewildered holding a pair of ancient-looking chopsticks. Near him, a middle-aged woman (Bu Parmi) wears a flamboyant lobster-shaped hairclip with glowing red eyes. Further ahead, a tall skinny man (Guntur Pra-Badai) wearing a thick flannel bathrobe in the hot sun holds a small, neon purple garden shovel like a scepter, having just refilled a small hole in the pavement next to a lamppost with a sign about non-mammalian pet priority. A slightly pompous man in a safari suit (Raden Mas Gepeng Alit) clutches a large Tupperware container hopefully. The overall atmosphere is chaotic, humorous, and slightly surreal. Style: Whimsical, detailed cartoonish, reminiscent of illustrations for quirky novels."

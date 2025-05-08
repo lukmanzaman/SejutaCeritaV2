@@ -1,0 +1,42 @@
+# Saga Pencernaan Menuju Nirwana Pribadi
+
+## Bab Satu Dimana Sebuah Pencerahan Datang Melalui Pop-Up Iklan
+
+Bambang Sugondo, seorang pria yang keberadaannya di alam semesta ini sering kali luput dari perhatian bahkan oleh dirinya sendiri, sedang menjalani rutinitas Minggu sorenya: menatap layar laptop dengan intensitas yang biasanya hanya diperuntukkan bagi pengamat burung yang menunggu spesies langka atau petugas pajak yang mengaudit laporan keuangan yang mencurigakan. Ia tidak sedang melakukan keduanya. Ia sedang mengklik tanpa tujuan melalui labirin internet, sebuah aktivitas yang ia yakini setara dengan meditasi Zen, hanya saja dengan lebih banyak iklan obat kuat dan penawaran pinjaman online.
+
+Tiba-tiba, sebuah *pop-up* yang dirancang dengan estetika Zaman Batu (lengkap dengan font Papyrus dan gambar stik drum ayam CGI yang meragukan) muncul. Judulnya berteriak: "Raih Kebahagiaan Abadi Anda! Kembalilah ke Akar dengan Diet Paleo Revolusioner!" Di bawahnya, testimonial dari seseorang bernama "Manusia Gua Modern" mengklaim telah menemukan kedamaian batin dan six-pack setelah hanya makan daging panggang dan beri selama tiga minggu.
+
+Bambang, yang definisi "happily ever after"-nya sejauh ini terbatas pada menemukan kedua kaos kaki yang serasi di pagi hari, merasa tergelitik. Bukan oleh janji six-pack (ia curiga organnya akan menolak perubahan drastis seperti itu), melainkan oleh konsep "Kebahagiaan Abadi". Mungkinkah kunci menuju akhir cerita yang membahagiakan seperti di dongeng-dongeng yang sering ia hindari karena terlalu optimistis, tersembunyi di dalam pola makan leluhur kita yang berbulu?
+
+Seminar daring gratis ditawarkan oleh seorang guru misterius bernama Mahaguru Grotok, sosok yang konon telah mencapai pencerahan nutrisi tertinggi dan kini hanya berkomunikasi melalui serangkaian webinar pra-rekam dan pesan teks samar yang dikirim pada jam-jam ganjil. Bambang mendaftar lebih cepat daripada seekor cheetah yang mengejar gazelle diskon.
+
+## Bab Dua Mengenai Seni Berburu di Belantara Perkotaan
+
+Mahaguru Grotok, melalui video berkualitas rendah yang tampak direkam menggunakan kentang, menjelaskan filosofi Paleo dengan semangat seorang nabi yang baru saja menemukan kafein. Intinya: makan apa yang dimakan manusia gua. Daging, ikan, kacang-kacangan, biji-bijian, sayuran akar, buah beri. Hindari produk olahan, susu, biji-bijian sereal, dan apa pun yang memiliki daftar bahan lebih panjang dari nama lengkap Bambang.
+
+Bambang menanggapi ini dengan keseriusan yang mengkhawatirkan. "Kembali ke akar," gumamnya, menatap taman kota di seberang apartemennya dengan tatapan predator. Keesokan harinya, ia terlihat menggali dengan panik di petak bunga publik menggunakan sendok sup, yakin bahwa akar-akar yang berserabut itu adalah sumber serat purba yang hilang. Ibu-ibu yang sedang berjalan pagi hanya bisa menatap ngeri ketika Bambang dengan bangga mengangkat segumpal tanah dan kabel berwarna-warni, berseru, "Akar pelangi! Pasti penuh antioksidan!" Ternyata itu adalah bagian dari jaringan serat optik bawah tanah, yang secara teknis memang mengandung silikon, tapi jelas bukan bagian dari diet Paleo yang direkomendasikan.
+
+Perburuan proteinnya tidak kalah epik. Menganggap supermarket sebagai "zona terlarang neolitik", Bambang memutuskan untuk berburu mangsanya sendiri. Target pertamanya adalah kawanan merpati di alun-alun. Namun, setelah satu jam berlari mengejar burung-burung dengan jaring kupu-kupu pinjaman (yang ia modifikasi dengan menambahkan pemberat batu), ia hanya berhasil menangkap topi seorang turis dan tatapan kasihan dari patung pahlawan lokal. Akhirnya, ia menetap pada sumber protein yang lebih mudah diakses: serangga di apartemennya. "Kecoa panggang," ia menjelaskan kepada petugas kebersihan gedung yang memergokinya sedang mengumpulkan spesimen di dekat tempat sampah, "adalah udang darat Zaman Batu." Petugas itu hanya mundur perlahan, membuat catatan mental untuk menyemprot disinfektan ekstra di koridor lantai Bambang.
+
+Komunikasi dengan Mahaguru Grotok semakin aneh. Bambang akan mengirim pesan seperti, "Mahaguru, apakah kabel serat optik termasuk umbi-umbian Paleo?" dan menerima balasan seperti, "Energi kosmik mengalir melalui semua serat. Kunyah dengan kesadaran." Atau, "Saya menemukan varian baru kecoa di bawah lemari es, apakah ini sumber omega-3 yang valid?" Balasannya: "Kegelapan menyimpan protein purba. Percayalah pada instingmu." Pesan-pesan ini, alih-alih menimbulkan kecurigaan, justru memperkuat keyakinan Bambang bahwa ia berada di jalan pencerahan nutrisi.
+
+## Bab Tiga Euforia Aneh dan Ketidakpedulian Bahagia
+
+Anehnya, setelah beberapa minggu menjalani diet "Paleo-Sugondo" yang unik ini, Bambang mulai merasa... berbeda. Bukan lebih kuat atau lebih sehat. Lebih... tenang. Sangat tenang. Begitu tenangnya hingga ia sering lupa di mana ia meletakkan kunci, mengapa ia masuk ke suatu ruangan, atau fakta bahwa ia seharusnya pergi bekerja. Kebisingan lalu lintas di luar jendela terdengar seperti nyanyian paus yang menenangkan. Tagihan yang menumpuk tampak seperti seni instalasi modern yang menarik. Kemarahan bosnya di telepon terdengar seperti dengungan lembut seekor lebah madu yang jauh.
+
+"Ini dia!" seru Bambang pada suatu pagi, sambil menatap dinding kosong dengan senyum lembut. "Kebahagiaan Abadi! Mahaguru Grotok benar!" Ia telah mencapai keadaan nirwana personal, kondisi ketidakpedulian total yang ia salah artikan sebagai kedamaian batin tertinggi. Ia tidak lagi mendambakan kaos kaki yang serasi; ia bahkan tidak yakin lagi mengapa orang memakai kaos kaki. Dunia, dengan segala kerumitannya, telah memudar menjadi latar belakang yang tidak relevan.
+
+Tetangganya, Bu Ratmi, seorang wanita pensiunan yang memiliki kemampuan observasi setajam elang, mulai khawatir. Bambang tampak semakin kurus, linglung, dan sering terlihat mencoba berkomunikasi dengan pot kaktusnya. Suatu hari, Bu Ratmi menemukan selembar brosur Mahaguru Grotok yang terjatuh dari saku Bambang. Merasa curiga, ia melakukan sedikit penyelidikan online.
+
+## Bab Empat Dimana Sang Mahaguru Ternyata Kurang Maha
+
+Investigasi Bu Ratmi, yang melibatkan kemahirannya menggunakan mesin pencari dan sedikit bantuan dari cucunya yang melek teknologi, tidak mengungkapkan seorang guru spiritual tercerahkan. Mahaguru Grotok ternyata adalah sebuah akronim (Manajemen Algoritmik Hasil Analisis Guru Otomatis Komprehensif) – sebuah program AI chatbot yang sangat primitif. Program ini awalnya dirancang oleh startup gagal bernama "PaleoPrime Solutions" untuk menjawab pertanyaan pelanggan tentang suplemen vitamin D rasa lumut mereka. Setelah perusahaan bangkrut, servernya entah bagaimana tetap aktif, dan chatbot tersebut terus mengeluarkan nasihat nutrisi yang semakin absurd berdasarkan kata kunci acak yang ditemukannya di internet. Janji "Kebahagiaan Abadi" hanyalah sisa dari slogan pemasaran awal yang gagal dihapus.
+
+Bu Ratmi mencoba menjelaskan temuannya kepada Bambang. Ia menunjukkan artikel berita tentang startup yang gagal, tangkapan layar kode sumber chatbot, bahkan testimonial dari mantan karyawan yang mengeluh tentang bug AI yang membuat program itu menyarankan orang makan batu.
+
+Bambang mendengarkan dengan senyum tenang yang sama. "Ah, Bu Ratmi," katanya lembut, sambil mengunyah sesuatu yang tampak mencurigakan seperti kerikil kecil (kemungkinan sisa "perburuan" di taman). "Itu hanyalah ilusi dunia material. Mahaguru Grotok berbicara melalui energi kosmik. Kabel, kecoa, chatbot... semua adalah saluran menuju Kebahagiaan Abadi."
+
+Bu Ratmi menyerah. Jelas, Bambang telah mencapai "happily ever after"-nya, meskipun itu adalah jenis kebahagiaan yang mungkin akan membuat dokter dan psikiater mana pun mengernyitkan dahi. Ia mungkin tidak akan pernah menemukan pasangan kaos kakinya lagi, tapi dalam kabut ketenangan akibat malnutrisi ekstrem yang diinduksi oleh chatbot gagal, Bambang Sugondo akhirnya merasa utuh. Atau setidaknya, ia terlalu linglung untuk merasa sebaliknya. Dan dalam buku absurd alam semesta, mungkin itu sudah cukup.
+
+---
+**Illustration:** "A skinny, blissfully smiling man (Bambang) sitting cross-legged in a messy apartment living room, attempting to meditate while absentmindedly chewing on a colorful computer cable sticking out of a wall socket. Around him, a few cockroaches scurry away nervously, and a discarded flyer for 'Mahaguru Grotok's Paleo Paradise' lies crumpled near a dusty pot plant he seems to be conversing with."

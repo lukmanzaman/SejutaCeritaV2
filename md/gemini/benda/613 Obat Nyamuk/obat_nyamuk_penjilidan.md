@@ -1,0 +1,70 @@
+# Perpustakaan Antimikroba dan Seni Menjilid Jiwa
+
+## Obsesi Sang Penjaga Aksara
+
+Di sudut kota yang terkenal karena trotoarnya yang selalu sedikit miring ke kiri dan patung pendiri kota yang entah kenapa memegang spatula raksasa, berdirilah Perpustakaan Kota Megalitikum Tengah. Ini bukanlah perpustakaan biasa. Tentu, ia memiliki buku, rak, dan keheningan yang sedikit menuduh, tetapi ia juga memiliki Barnabas Pustakawan. Dan Barnabas Pustakawan memiliki Obsesi. Dengan huruf kapital.
+
+Obsesinya bukanlah pada desimal Dewey atau cap tanggal kembali yang presisi. Bukan. Obsesi Barnabas adalah pada penjilidan. Baginya, sampul buku bukanlah sekadar pelindung; itu adalah jiwa kedua dari sebuah teks, cangkang metafisik yang menentukan takdir kata-kata di dalamnya. Buku dengan jilidan yang buruk, menurut filosofi Barnabas yang rumit dan seringkali disampaikan dengan volume suara yang hanya sedikit di bawah teriakan panik, adalah kejahatan terhadap peradaban itu sendiri. "Lihat ini!" serunya suatu Selasa pagi yang lembap kepada seorang pengunjung malang yang hanya ingin mencari resep kue bolu. "Tulang punggungnya lemah! Jahitannya kendur! Ini bukan buku, ini... ini anarki dalam format folio!" Pengunjung itu mundur perlahan, memutuskan bahwa kue bolu bisa menunggu.
+
+Obsesi ini membuat Barnabas menjadi figur yang ditakuti sekaligus dihormati (lebih banyak ditakuti, jujur saja) di kalangan staf perpustakaan yang jumlahnya terus menyusut. Mereka belajar untuk tidak pernah meninggalkan buku tergeletak terbuka dengan punggung menghadap ke atas, atau menggunakan pembatas buku yang terlalu tebal. Pelanggaran semacam itu bisa memicu ceramah berjam-jam tentang tegangan serat kertas dan integritas struktural lem tulang hewan (topik yang secara mengejutkan kurang menarik setelah menit kelima).
+
+Namun, obsesi Barnabas akan segera diuji dengan cara yang tidak pernah ia bayangkan, melibatkan sesuatu yang jauh lebih mengganggu daripada jahitan yang longgar: nyamuk. Bukan sembarang nyamuk, pikiran Anda. Ini adalah nyamuk Generasi Z – atau setidaknya begitulah julukan yang diberikan oleh kolomnis koran lokal yang kehabisan ide. Mereka berdengung dengan nada sarkastik, terbang dalam formasi ironis, dan tampaknya memiliki selera humor yang sangat buruk, lebih memilih menggigit tepat di tempat yang paling gatal dan paling sulit dijangkau.
+
+*Dari sudut pandang kami,*—ah, maaf, maksud saya, dari sudut pandang *objektif* seorang pengamat—situasi nyamuk ini agak dilebih-lebihkan oleh primata-primata kikuk itu. Kami, eh, *mereka*, nyamuk-nyamuk itu, hanya mencoba menjalani hidup, mencari sedikit protein cair untuk keluarga. Apakah salah jika sesekali mengapresiasi simfoni gatal yang bisa dihasilkan pada kanvas kulit manusia? Mereka menyebutnya "gangguan". Kami menyebutnya "kritik seni interaktif". Sungguh kurang apresiasi.
+
+## Warisan Berbau Aneh Doktor Semprot
+
+Di tengah kekacauan berdengung yang melanda kota, Barnabas menemukan sebuah peti kayu reyot di gudang bawah tanah perpustakaan yang paling lembap dan paling jarang dikunjungi – sebuah area yang dijuluki "Zona Jamur Ambigu". Peti itu berlabel samar: "Properti Dr. F. Semprot – JANGAN DIBUKA KECUALI ANDA SUKA KEJUTAN BAU". Tentu saja, bagi Barnabas, label seperti itu sama menariknya dengan diskon besar-besaran untuk mesin press penjilidan antik.
+
+Di dalamnya, terbungkus kain beludru ungu pudar, terdapat serangkaian buku catatan bersampul kulit yang tampak sakit parah. Beberapa halaman lepas, jilidannya compang-camping, dan aromanya… oh, aromanya. Campuran kompleks antara kaus kaki basah, keju gorgonzola yang dibiarkan berlibur terlalu lama di bawah sinar matahari, dan sedikit nada putus asa eksistensial. Ini adalah karya-karya mendiang Dr. Fumigatus Semprot, seorang ilmuwan lokal eksentrik yang menghilang bertahun-tahun lalu setelah mencoba menciptakan parfum rasa roti panggang.
+
+Dengan hati-hati (dan saputangan yang dibasahi cairan pembersih di hidungnya), Barnabas mulai memeriksa buku-buku itu. Isinya adalah campuran rumus kimia yang membingungkan, diagram serangga yang digambar dengan sangat detail hingga tampak menghina, dan puisi-puisi buruk tentang insektisida. Intinya, ini adalah risalah seumur hidup Dr. Semprot tentang cara membasmi (atau setidaknya sangat mengganggu) nyamuk. Formula-formulanya absurd: satu resep membutuhkan ekstrak tawa burung hantu, tiga siung bawang putih yang telah membaca karya filsuf tertentu, dan "esen keputusasaan birokrasi". Resep lain menyarankan penggunaan musik polka yang dimainkan mundur sebagai penolak utama.
+
+"Ini… ini mengerikan!" bisik Barnabas, bukan pada isinya, tetapi pada kondisi fisiknya. "Jilidan ini adalah sebuah tragedi! Sampulnya mengelupas seperti kulit terbakar matahari! Kertasnya rapuh! Ini harus segera diselamatkan!"
+
+Di salah satu halaman depan buku pertama, tertulis catatan tangan yang tergesa-gesa: *"Penting! Penjilidan adalah Kunci! Gunakan Lem Air Mata Badut dan Benang Janggut Filsuf! JANGAN gunakan staples biasa, mereka tersinggung!"* Di sudut halaman, tertempel sebuah penjepit kertas plastik berwarna pink cerah berbentuk flamingo. Terlihat sangat tidak pada tempatnya di antara rumus-rumus aneh dan bau apek. Barnabas mendengus, menganggapnya sebagai sampah acak, lalu melepaskannya dan menyelipkannya ke saku rompinya tanpa berpikir panjang, terlalu fokus pada tantangan penjilidan di depannya. *Detail kecil yang tak berarti,* pikirnya.
+
+## Ritual Penjilidan Supranatural
+
+Barnabas Pustakawan, didorong oleh kombinasi obsesi profesional dan keputusasaan akibat gigitan nyamuk di belakang lututnya, memulai proyek penjilidan paling ambisius dalam karirnya. Mengamankan "Lem Air Mata Badut" ternyata lebih mudah dari yang diperkirakan – ada toko perlengkapan pesta lokal yang menjualnya sebagai produk lelucon, meskipun pemiliknya bersumpah lem itu benar-benar dikumpulkan dari badut-badut yang sedih secara profesional. "Benang Janggut Filsuf" lebih sulit; Barnabas akhirnya berkompromi dengan menggunakan benang wol dari sweter seorang profesor filsafat yang baru saja pensiun, berharap tingkat kontemplasinya cukup meresap.
+
+Proses penjilidan itu sendiri menyerupai ritual mistik daripada pekerjaan kerajinan tangan. Barnabas bekerja di bawah cahaya lampu meja tunggal di ruang penjilidan pribadinya, menyenandungkan lagu-lagu Gregorian sumbang sambil dengan hati-hati merekatkan halaman-halaman dengan lem berbau aneh dan menjahitnya dengan benang filosofis. Dia mengikuti instruksi samar dari catatan Dr. Semprot, yang terkadang lebih mirip teka-teki daripada panduan teknis ("Lipat halaman ketujuh hanya saat bulan purnama sejajar dengan antena TV tetangga," atau "Tekan tulang punggung buku dengan kekuatan setara kekecewaan seorang anak yang diberi brokoli sebagai hadiah ulang tahun").
+
+Sementara itu, di luar perpustakaan, populasi nyamuk kota tampaknya semakin gelisah. Mereka tidak hanya menggigit; mereka mulai menunjukkan perilaku aneh. Sekelompok terlihat mencoba mengeja "BAYAR SEWA" di jendela balai kota dengan formasi terbang mereka. Yang lain terlihat mencuri tutup pentil ban mobil dan menyusunnya menjadi patung abstrak kecil di taman kota. Jelas ada sesuatu yang terjadi.
+
+*Mereka bilang kami gelisah,* sungut narator imajiner kita, sambil membersihkan probosisnya dengan kaki belakang. *Padahal kami hanya bosan. Hiburan di kota ini payah. Dan sejujurnya, bau lem dari perpustakaan itu mulai membuat kami sedikit pusing sekaligus penasaran. Seperti aroma keju tua yang menjanjikan petualangan.*
+
+Kembali di ruang penjilidan, Barnabas hampir menyelesaikan buku pertama. Keringat membasahi dahinya. Udara terasa berat dan berbau seperti sirkus yang ditinggalkan. Tiba-tiba, dengungan di luar jendela perpustakaan meningkat menjadi raungan yang memekakkan telinga. Kaca jendela bergetar. Lampu berkedip-kedip.
+
+## Invasi Miniatur dan Kesalahpahaman Aroma
+
+Pintu ruang penjilidan didobrak terbuka. Bukan oleh manusia, tetapi oleh awan hitam tebal yang terdiri dari ribuan nyamuk Generasi Z yang marah dan mungkin sedikit bingung. Mereka berputar-putar di ruangan itu seperti tornado mini yang sangat gatal, dengungan mereka terdengar seperti paduan suara kritik sastra yang sangat negatif.
+
+"Astaga!" pekik Barnabas, menjatuhkan alat penjilidannya. "Mereka datang untuk buku ini! Formula Dr. Semprot pasti sangat kuat!"
+
+Dia meraih buku pertama yang baru saja selesai dijilid – sampulnya sekarang kaku dan berkilauan aneh karena Lem Air Mata Badut, dijahit rapi dengan Benang Janggut Filsuf. Dengan gemetar, Barnabas membukanya ke halaman acak yang berisi diagram rumit seekor nyamuk yang tampak sedang merenungkan makna kehidupan. "Pergi! Pergi, kalian monster bersayap!" teriaknya, mencoba membacakan sebuah bagian tentang efek mematikan dari kombinasi jus acar dan puisi limerick.
+
+Nyamuk-nyamuk itu berhenti sejenak. Mereka tampak saling memandang (jika nyamuk bisa melakukannya). Lalu, mereka berdengung lebih keras, seolah-olah menertawakan usahanya. Mereka sama sekali tidak tertarik pada *kata-kata* di dalam buku itu. Mereka tertarik pada *sesuatu yang lain*.
+
+*Manusia ini,* pikir koordinator serangan nyamuk (seekor betina gemuk bernama Brenda, yang dikenal karena strateginya yang inovatif dan kecintaannya pada nektar bunga sepatu). *Dia pikir kita peduli dengan ocehan ilmuwan gila itu? Sungguh narsisistik. Jelas-jelas aroma Lem Air Mata Badut itu yang membuat sistem navigasi feromon kolektif kita sedikit korsleting. Baunya seperti... seperti rumah. Rumah yang sangat aneh dan menyedihkan, tapi tetap saja rumah.*
+
+Nyamuk-nyamuk itu mulai mendekat ke arah buku, bukan untuk menyerang Barnabas, tetapi untuk menyelidiki sumber bau yang memabukkan itu. Barnabas, dalam kepanikannya, mengayunkan buku itu seperti senjata pentungan primitif. Beberapa nyamuk terlempar, tetapi jumlah mereka terlalu banyak. Mereka mengerumuni meja kerja, tertarik pada botol lem yang tersisa dan potongan benang.
+
+## Flamingo Penyelamat dan Kebenaran yang Gatal
+
+Dalam keputusasaan, Barnabas mundur, tangannya merogoh saku rompinya mencari sesuatu – apa saja – untuk membela diri. Jarinya menyentuh plastik halus. Dia menariknya keluar. Penjepit kertas flamingo pink.
+
+Saat itulah terjadi. Mungkin karena pantulan cahaya aneh dari lampu meja pada plastik pink cerah itu. Mungkin karena getaran panik tangan Barnabas. Atau mungkin – dan ini teori yang paling masuk akal dalam konteks absurditas ini – flamingo plastik itu, yang entah bagaimana terhubung dengan eksperimen aneh Dr. Semprot, memancarkan frekuensi ultrasonik yang sangat spesifik yang hanya bisa didengar oleh nyamuk Generasi Z dan sangat, sangat mengganggu bagi mereka.
+
+Tiba-tiba, dengungan kolektif nyamuk berubah dari raungan marah menjadi jeritan kesakitan sonik (atau setidaknya, versi nyamuk dari itu). Formasi mereka pecah. Mereka terbang tak menentu, menabrak dinding dan satu sama lain, seolah-olah kepala kecil mereka dipenuhi oleh lagu pop yang paling buruk sedunia yang diputar berulang-ulang dengan kecepatan tinggi. Dalam beberapa detik, seluruh awan nyamuk itu melesat keluar dari ruangan, kembali ke jendela yang pecah, dan menghilang ke dalam malam kota, meninggalkan Barnabas Pustakawan sendirian di tengah kekacauan, terengah-engah sambil memegang penjepit kertas flamingo.
+
+Keheningan turun, hanya dipecahkan oleh suara tetesan Lem Air Mata Badut dari meja. Barnabas menatap penjepit kertas di tangannya, lalu ke buku yang baru dijilid. Dia tidak mengerti apa yang baru saja terjadi. Tapi otaknya yang terobsesi penjilidan dengan cepat merumuskan penjelasan yang memuaskan dirinya sendiri.
+
+"Tentu saja!" gumamnya, matanya berbinar. "Bukan formulanya! Tapi penjilidannya! Kombinasi lem dan benang ini, diaplikasikan dengan teknik yang benar, menciptakan semacam... medan resonansi anti-nyamuk! Dr. Semprot jenius! Dan aku… aku adalah pahlawan penjilidan!"
+
+*Dasar bodoh,* cibir suara kecil di sudut pikiran pembaca (atau mungkin hanya seekor nyamuk yang tertinggal di tirai). *Itu jelas flamingo sialan itu. Kami benci flamingo plastik. Mereka sangat norak. Tapi biarkan saja dia berpikir begitu. Setidaknya dia akan terus membuat lem bau itu, dan mungkin kita bisa beradaptasi lain kali. Atau mungkin tidak. Siapa yang peduli? Ada genangan air bagus di gang sebelah.*
+
+Keesokan paginya, kota terbangun dan mendapati dirinya bebas dari nyamuk secara misterius. Koran lokal memuji kehebatan Barnabas Pustakawan, "Sang Penjilid Pembasmi Nyamuk". Barnabas menerima penghargaan dari walikota (sebuah plakat dan spatula emas kecil). Dia menghabiskan sisa karirnya menjilid ulang seluruh koleksi perpustakaan dengan Lem Air Mata Badut dan Benang Janggut Filsuf, percaya bahwa dia melindungi kota dari ancaman serangga di masa depan. Tak seorang pun pernah mempertanyakan mengapa penjepit kertas flamingo pink kini menjadi bagian wajib dari seragam staf perpustakaan. Dan buku-buku Dr. Semprot? Mereka tetap menjadi misteri yang berbau aneh, formula-formula di dalamnya tidak pernah benar-benar diuji, karena semua orang setuju bahwa penjilidan yang tepat sudah cukup.
+
+---
+**Illustration:** "A frantic, obsessive librarian (Barnabas Pustakawan) wearing a vest stands in a messy bookbinding workshop. He is wildly swinging a newly bound, bizarre-looking book (glowing slightly with an odd aura from 'Clown Tear Glue') at a swirling vortex cloud of cartoonishly annoyed, intelligent-looking mosquitoes. In his other hand, held high like a holy relic, is a bright pink plastic flamingo paperclip, which seems to be emitting invisible sonic waves causing the mosquitoes visible distress. The room is chaotic with scattered bookbinding tools, strange smelling glue pots, and loose pages of chemical formulas and bad poetry. The overall style is whimsical, absurd, and slightly manic, reminiscent of illustrations for quirky British humor novels."

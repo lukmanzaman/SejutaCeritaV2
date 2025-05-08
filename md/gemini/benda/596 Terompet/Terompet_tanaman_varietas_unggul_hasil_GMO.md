@@ -1,0 +1,154 @@
+# Melodi Botanika dari Logam Berkilau
+
+## Laboratorium Aroma Pupuk dan Ambisi Botani
+
+Ada semacam kesalahpahaman umum bahwa kemajuan ilmiah besar selalu terjadi di laboratorium steril berkilauan dengan ilmuwan berjubah putih bersih yang berbicara dalam jargon teknis yang hanya dipahami oleh sesama pemegang gelar PhD ganda dalam fisika kuantum terapan dan pembuatan keju artisanal. Kenyataannya, seperti yang sering saya, Astaga Nugraha, saksikan sendiri, seringkali jauh lebih... berantakan. Dan berbau pupuk kompos yang difermentasi sedikit terlalu lama.
+
+Laboratorium tempat saya bekerja—atau lebih tepatnya, tempat saya mencoba menjaga agar Profesor Armadillo Purbakala tidak secara tidak sengaja menciptakan varietas baru jamur berlendir yang bisa menyanyikan lagu-lagu patriotik sumbang—adalah contoh sempurna. Terletak di bagian belakang rumah Profesor yang bergaya arsitektur "benteng abad pertengahan bertemu gudang kebun", tempat ini lebih mirip sarang seorang penimbun kompulsif dengan minat khusus pada peralatan berkebun yang sudah usang dan tabung reaksi bernoda misterius. Udara di dalamnya merupakan campuran kompleks dari tanah lembab, bahan kimia dengan nama-nama yang terdengar seperti kutukan kuno, dan aroma samar teh melati basi yang tampaknya meresap dari cangkir Profesor yang selalu setengah diminum dan terlupakan.
+
+Profesor Armadillo Purbakala sendiri adalah sebuah studi kasus dalam eksentrisitas ilmiah. Rambutnya berdiri tegak seolah-olah terus-menerus terkejut oleh penemuannya sendiri, dan kacamatanya sering bertengger di ujung hidungnya, memberinya ekspresi burung hantu yang baru saja dibangunkan dari tidur siang yang sangat penting tentang fotosintesis. Beliau adalah seorang ahli botani yang brilian, tidak diragukan lagi, tetapi fokusnya cenderung melompat-lompat seperti kelinci yang diberi kafein di ladang wortel. Satu minggu dia terobsesi menciptakan mawar yang bisa mengubah warna sesuai suasana hati pemiliknya (proyek yang ditinggalkan setelah mawar prototipe terjebak dalam warna "malu-malu kucing permanen"), minggu berikutnya dia mencoba menyilangkan kaktus dengan landak untuk menghasilkan tanaman hias yang bisa melindungi diri dari hama (dan pemiliknya).
+
+Namun, proyek terbarunya adalah puncak dari ambisinya yang agak bengkok. Selama berbulan-bulan, Profesor telah bekerja tanpa lelah, bergumam tentang "resonansi logam", "ekspresi genetik sonik", dan sesuatu yang terdengar seperti "orkestrasi seluler". Saya, sebagai asistennya yang setia (dan satu-satunya orang yang tahu cara mengoperasikan mesin pembuat kopi antik yang temperamental di sudut laboratorium), hanya bisa menebak-nebak apa yang sedang direncanakannya. Tugas saya sebagian besar melibatkan penyiraman tanaman eksperimental, pencatatan data yang seringkali tampak seperti coretan acak, dan memastikan Sosis, marmut peliharaan saya yang memiliki kecenderungan mengkhawatirkan untuk mengunyah kabel, tetap berada di dalam kandangnya yang (secara teori) aman.
+
+Lalu, suatu pagi yang cerah dan beraroma pupuk seperti biasa, Profesor memanggil saya dengan kegembiraan yang biasanya hanya muncul ketika dia berhasil menemukan kaus kakinya yang hilang di dalam lemari es.
+
+"Astaga! Astaga, lihat ini!" serunya, menunjuk ke sebuah pot besar di tengah laboratorium. Di dalamnya, tumbuh sesuatu yang tampak seperti persilangan antara tanaman merambat yang terlalu antusias dan tumpukan kuningan bekas. Daun-daunnya lebar dan hijau tua, tetapi yang paling mencolok adalah apa yang tumbuh di ujung setiap sulur: terompet. Terompet sungguhan, terbuat dari logam mengkilap, lengkap dengan katup-katup kecil dan corong yang tampak siap ditiup.
+
+"Profesor," kataku tergagap, mata saya melebar. "Itu... itu tanaman terompet?"
+
+"Bukan sembarang tanaman terompet, Astaga!" Profesor berseri-seri, membetulkan kacamatanya yang melorot. "Ini adalah *Trompetus Metallicus Gloriosus*! Spesies hibrida pertama di dunia yang secara alami mengekspresikan instrumen musik logam melalui modifikasi genetik terkontrol! Pikirkan implikasinya! Orkestra yang tumbuh sendiri! Musik yang berkelanjutan secara ekologis!"
+
+Saya menatap tanaman itu, lalu pada Profesor, lalu pada Sosis yang sedang mencoba menggali jalan keluar dari kandangnya dengan sendok plastik kecil yang entah bagaimana berhasil didapatkannya. Implikasi yang langsung terpikir oleh saya lebih berkaitan dengan potensi cedera akibat tersandung sulur logam atau kemungkinan Sosis mencoba memakan katup terompet.
+
+"Luar biasa, Profesor," kataku, mencoba terdengar antusias. "Jadi... apa selanjutnya?"
+
+"Perawatan, Astaga! Perawatan!" Profesor mengeluarkan selembar kertas yang ditulisi dengan instruksi yang tampak lebih rumit daripada diagram perakitan furnitur Swedia. "Tanaman ini sangat sensitif. Penyiraman standar, tentu saja, tapi ada satu hal krusial." Dia menunjuk satu baris dengan jari gemetar karena kegembiraan. "Setiap hari Selasa ketiga dalam sebulan, *tepat* pada pukul tiga sore, kamu *harus* menyiramnya dengan tepat satu kaleng air soda rasa jeruk nipis. Merek 'Gleguk Segar' lebih disukai, tapi merek lain boleh jika terpaksa. Ini sangat penting untuk... uh... keseimbangan mineral optimal pada struktur logamnya."
+
+Saya mengerutkan kening. Air soda rasa jeruk nipis? Untuk keseimbangan mineral? Kedengarannya agak aneh, bahkan untuk Profesor Armadillo. Tapi siapa saya untuk mempertanyakan jenius botani? Saya hanya asisten yang memastikan marmutnya tidak memakan kabel penting.
+
+"Baik, Profesor," kataku sambil menyimpan instruksi itu dengan hati-hati di saku jas lab saya yang bernoda klorofil. "Air soda jeruk nipis, Selasa ketiga, pukul tiga sore. Dicatat." Tanpa saya sadari saat itu, instruksi aneh ini bukanlah sekadar kebiasaan perawatan eksentrik. Itu adalah sumbu yang menunggu untuk dinyalakan, kunci untuk membuka sifat sejati *Trompetus Metallicus Gloriosus* yang jauh lebih aneh daripada sekadar menumbuhkan logam. Dan saya, Astaga Nugraha, yang ditugaskan untuk menyalakan sumbu itu, sama sekali tidak tahu apa-apa, terlalu sibuk bertanya-tanya apakah Sosis akan menyukai rasa jeruk nipis jika dia berhasil menjilat sisa air siramannya. Narasi saya tentang peristiwa ini, yang saya catat dengan rajin di buku catatan laboratorium saya, mungkin sedikit melenceng dari kenyataan objektif, lebih fokus pada drama sehari-hari laboratorium daripada implikasi yang lebih besar dari tanaman musik metalik kami.
+
+## Gema Logam di Kota Seribu Klakson
+
+Berita tentang penemuan Profesor Armadillo menyebar di Kota Praharaphonia seperti serbuk sari di musim semi, atau lebih tepatnya, seperti gosip panas di salon kecantikan lokal. Praharaphonia bukanlah kota biasa. Dikenal luas (setidaknya oleh penduduknya sendiri dan beberapa ahli geografi yang sangat bosan) sebagai "Kota Seribu Klakson", tempat ini memiliki obsesi kolektif yang nyaris patologis terhadap segala sesuatu yang berhubungan dengan instrumen musik tiup. Patung-patung di taman kota berbentuk trombon raksasa, lampu lalu lintas mengeluarkan nada "do-re-mi" alih-alih bunyi bip standar, dan puncak perayaan tahunan adalah Festival Musik Tiup Megah Meriah Merdu (sering disingkat FesMmMmMm), sebuah acara yang membuat seluruh kota bergetar oleh suara tuba, terompet, saksofon, dan sesekali, suara klakson mobil yang terjebak macet karena parade.
+
+Jadi, bisa dibayangkan, berita tentang tanaman yang secara harfiah menumbuhkan terompet memicu kehebohan yang setara dengan penemuan sumber mata air soda gratis seumur hidup. Telepon di laboratorium berdering tanpa henti. Wartawan dari "Buletin Klarinet Harian" berkemah di depan gerbang Profesor. Dan tentu saja, tidak butuh waktu lama bagi birokrasi kota untuk ikut campur.
+
+Suatu sore, ketika saya sedang mencoba mengajari Sosis trik "pura-pura mati karena bosan", pintu laboratorium digedor dengan ketukan ritmis yang kaku dan berwibawa. Di luar berdiri seorang pria berperawakan sedang, mengenakan setelan abu-abu yang terlalu kaku dan membawa map tebal yang tampak cukup berat untuk menahan pintu gudang. Wajahnya memiliki ekspresi seseorang yang baru saja menemukan kesalahan ketik dalam formulir pajak yang sangat penting.
+
+"Selamat siang," katanya dengan suara datar yang tidak mengandung sedikit pun keramahan. "Saya Gendang Rampak, dari Biro Keindahan dan Ketertiban Suara Kota Praharaphonia. Saya di sini sehubungan dengan laporan mengenai... eh... flora penghasil perangkat sonik non-standar."
+
+Profesor Armadillo, yang sedang asyik mencoba menyilangkan bunga matahari dengan pengeras suara kecil, mendongak dengan bingung. "Flora penghasil perangkat sonik? Oh, maksud Anda *Trompetus Metallicus Gloriosus*! Ya, ya, luar biasa, bukan?"
+
+Bapak Gendang Rampak tidak tampak terkesan. Dia membuka mapnya, memperlihatkan lautan formulir. "Profesor Purbakala, menurut Peraturan Kota No. 47B/Sub-Pasal 12/Ayat Kucing Melompat, setiap entitas hortikultura yang menghasilkan emisi suara di atas 15 desibel di luar jam latihan yang ditentukan memerlukan izin khusus. Formulir 73-J, 'Permohonan Toleransi Akustik Tanaman Hias'. Selain itu, ada potensi pelanggaran terhadap Ordonansi Zonasi Instrumen No. 9, yang mengatur penempatan sumber suara logam di area residensial. Formulir 88-Alfa, 'Deklarasi Komposisi Material Sonik'."
+
+Profesor hanya menatapnya kosong. "Tapi... ini tanaman, Pak Rampak. Ia tumbuh."
+
+"Pertumbuhan tidak relevan, Profesor," balas Bapak Gendang, menyerahkan setumpuk formulir. "Regulasi adalah regulasi. Mohon diisi rangkap tiga, gunakan tinta biru atau hitam saja, jangan dilipat, dan kembalikan ke kantor kami sebelum bulan purnama berikutnya, kecuali jika bulan purnama jatuh pada hari libur nasional, dalam hal ini berlaku hari kerja pertama setelahnya, sesuai dengan Memo Internal No. 1138."
+
+Sementara Profesor mencoba memahami kerumitan birokrasi sonik, gangguan lain muncul dalam bentuk sebuah mobil limusin berwarna ungu terong yang berhenti dengan mencicit di depan laboratorium. Keluarlah seorang wanita dengan gaya busana yang bisa digambarkan sebagai "ratu bajak laut bertemu diva opera". Dia mengenakan gaun beludru hitam, topi berbulu besar, dan perhiasan emas yang cukup untuk membiayai ekspedisi kecil ke Antartika. Ini adalah Nyonya Serunai Melankolis, kolektor terompet antik terkaya dan paling eksentrik di Praharaphonia.
+
+Dia menerobos masuk ke laboratorium, mengabaikan Bapak Gendang dan formulirnya, matanya tertuju pada *Trompetus Metallicus Gloriosus* dengan intensitas seorang elang yang melihat kelinci gemuk.
+
+"Astaga!" desisnya, suaranya serak seperti saksofon tua. "Benar rumor itu! Terompet dari Zaman Perunggu Akhir yang tumbuh dari tanah! Pasti artefak dari peradaban Atlantis Musik yang hilang! Aku harus memilikinya untuk koleksiku!"
+
+Saya mencoba menjelaskan bahwa itu adalah hasil rekayasa genetika modern, bukan artefak kuno, tapi Nyonya Serunai tidak mau mendengar. "Omong kosong, anak muda! Lihat patina itu! Jelas pengerjaan pra-Romawi! Berapa harganya? Sebut saja! Aku akan memberimu... eh... koleksi langka perangko bergambar pemain tuba terkenal?"
+
+Sebelum saya bisa menolak tawaran perangko (yang sejujurnya sedikit menggoda), Profesor Armadillo akhirnya berhasil melepaskan diri dari Bapak Gendang. "Nyonya, Nyonya! Ini bukan untuk dijual! Ini adalah spesimen ilmiah!"
+
+"Ilmiah atau tidak, itu akan terlihat indah di sebelah Terompet Perang Galia milikku!" balas Nyonya Serunai.
+
+Situasi di laboratorium dengan cepat berubah menjadi absurditas tiga arah: Profesor mencoba menjelaskan ilmu di balik tanamannya, Bapak Gendang bersikeras pada formulir dan regulasi desibel, dan Nyonya Serunai mencoba menawar terompet GMO seolah-olah itu adalah barang antik di pasar loak. Saya, seperti biasa, terjebak di tengah, bertanya-tanya apakah ada formulir khusus untuk "Gangguan Kolektor Eksentrik dan Birokrat Kaku di Fasilitas Riset Botani Swasta". Sosis, merasakan ketegangan, mulai mengunyah jeruji kandangnya dengan semangat baru. Kota Praharaphonia, dengan obsesi musiknya, telah menemukan fokus baru, dan laboratorium kami adalah panggung utamanya.
+
+## Intrik Festival dan Pengalihan Perhatian Profesional
+
+Seiring mendekatnya Festival Musik Tiup Megah Meriah Merdu (FesMmMmMm), suasana di Praharaphonia menjadi semakin hiruk pikuk. Latihan kelompok musik tiup terdengar dari setiap sudut jalan, taman, bahkan beberapa balkon apartemen yang cukup kokoh menahan getaran tuba. Fokus kota, dan sebagian besar perhatian saya (seperti yang akan tercermin dalam catatan laboratorium saya yang semakin tidak fokus pada botani), bergeser ke arah persiapan festival yang penuh drama dan persaingan.
+
+Dua kontestan utama dalam kompetisi band tiup tahun ini adalah "Simfoni Kentang Rebus", sebuah kelompok veteran yang anggotanya sebagian besar adalah pensiunan tukang ledeng dengan kecintaan pada polka Bavaria, dan "Melodi Knalpot Bocor", grup pendatang baru yang lebih muda, lebih energik, dan memiliki gaya bermain yang digambarkan oleh kritikus lokal sebagai "antusiasme yang melampaui bakat". Persaingan mereka sengit dan seringkali konyol. Ada laporan tentang sabotase kecil-kecilan: katup trombon yang tiba-tiba macet karena diolesi selai kacang, partitur musik yang secara misterius diganti dengan resep sup bawang, dan bahkan upaya gagal untuk mewarnai seragam Simfoni Kentang Rebus menjadi merah muda neon menggunakan semprotan pewarna rambut.
+
+Sementara itu, Bapak Gendang Rampak sibuk bukan kepalang. Dia terlihat berlarian di seluruh kota dengan alat pengukur desibelnya, menegur kelompok musik yang latihannya melebihi batas kebisingan yang diizinkan (yang ironisnya sangat tinggi di Praharaphonia), dan mengeluarkan peringatan tertulis pada secarik kertas berwarna salmon yang mengancam. Dia bahkan sempat kembali ke laboratorium kami, bukan untuk menanyakan formulir yang belum kami isi, tetapi untuk mengukur "polusi suara latar" yang dihasilkan oleh *Trompetus Metallicus Gloriosus*, yang untungnya saat itu sedang dalam fase "tenang".
+
+Nyonya Serunai Melankolis, di sisi lain, tidak menyerah pada ambisinya untuk memiliki terompet GMO. Setelah tawarannya ditolak, dia beralih ke taktik yang lebih... kreatif. Suatu hari, seorang pria berkostum kurir bunga raksasa (yang anehnya mirip keponakan Nyonya Serunai yang terkenal kikuk) muncul di laboratorium, mencoba menukar *Trompetus* dengan buket mawar plastik yang sangat besar. Di hari lain, saya memergoki Nyonya Serunai sendiri, menyamar (sangat buruk) sebagai petugas pengendali hama, mencoba menyelinap masuk dengan jaring kupu-kupu raksasa. Setiap upayanya digagalkan, sebagian besar karena kecanggungannya sendiri, tetapi itu menambah lapisan absurditas lain pada kehidupan sehari-hari kami.
+
+Semua drama festival dan intrik Nyonya Serunai ini berfungsi sebagai pengalih perhatian yang sempurna. Sementara Praharaphonia terobsesi dengan siapa yang akan memenangkan piala FesMmMmMm (yang berbentuk seperti klarinet emas raksasa) dan apakah Melodi Knalpot Bocor benar-benar akan mencoba memainkan "Flight of the Bumblebee" dengan tiga tuba dan satu peluit, sesuatu yang aneh mulai terjadi di dalam pot *Trompetus Metallicus Gloriosus*. Saya mencatatnya dalam buku harian saya, tentu saja, tetapi di antara keluhan tentang latihan band tetangga yang terlalu keras dan deskripsi rinci tentang kostum baru Sosis (topi bajak laut kecil), detail penting itu hampir terkubur.
+
+Profesor Armadillo sendiri tampak lebih terganggu dari biasanya, sering bergumam tentang "frekuensi resonansi" dan "umpan balik harmonik tak terduga". Dia menghabiskan berjam-jam menatap tanaman itu, sesekali mengetuk salah satu terompet logamnya dengan kunci pas kecil, seolah mencoba mendiagnosis masalah mekanis. Ketika saya bertanya apakah ada yang salah, dia hanya melambai dan berkata, "Hanya penyesuaian kecil, Astaga. Bagian dari proses pematangan sonik alami."
+
+Saat itu, saya menerima penjelasannya begitu saja. Bagaimanapun, Profesor adalah ahlinya. Catatan saya mungkin menggambarkan sedikit kebingungan, tetapi saya lebih fokus pada kemungkinan Sosis memenangkan kontes hewan peliharaan terlucu di sela-sela festival (dia tidak ikut, tapi saya optimis). Perhatian semua orang, termasuk narator yang seharusnya objektif ini, dialihkan dari pot tanaman yang semakin aneh di sudut laboratorium. Kami semua menatap panggung festival, tidak menyadari bahwa pertunjukan utama yang sesungguhnya sedang bersiap untuk dimulai, bukan dari alat musik tiup konvensional, tetapi dari sulur-sulur logam hasil rekayasa genetika. Pengalihan perhatian ini, yang didorong oleh obsesi kota dan keasyikan saya sendiri, membuat kejutan yang akan datang menjadi lebih mendadak dan membingungkan.
+
+## Simfoni Spontan dari Kebun Percobaan
+
+Beberapa hari sebelum puncak FesMmMmMm, *Trompetus Metallicus Gloriosus* mulai menunjukkan perilaku yang tidak tercantum dalam brosur (imajiner) "Tanaman Hias Musik untuk Pemula". Awalnya halus. Sesekali, salah satu terompet akan mengeluarkan bunyi "poot" lembut, seperti bebek yang sedang bersendawa sopan. Kemudian, frekuensinya meningkat. Bunyi "poot" bergabung dengan suara mendengung rendah, mirip lemari es tua yang sedang mempertimbangkan untuk pensiun.
+
+Profesor Armadillo awalnya mencoba mengabaikannya. "Hanya... eh... penyesuaian tekanan internal, Astaga," katanya sambil lalu, meskipun kerutan di dahinya semakin dalam.
+
+Namun, suara-suara itu menjadi semakin aneh dan semakin keras. Suatu pagi, kami disambut oleh suara melengking yang mirip alarm mobil yang baterainya hampir habis, diikuti oleh serangkaian bunyi klik ritmis yang anehnya mengingatkan pada mesin ketik rusak. Sore harinya, salah satu terompet yang lebih besar tiba-tiba mengeluarkan suara gemuruh rendah yang terdengar persis seperti pengumuman di stasiun kereta api yang tidak jelas, diikuti oleh ledakan singkat tawa kalengan dari sitkom tahun 80-an.
+
+"Profesor," kataku dengan gugup, sambil memeluk Sosis (yang tampak sama bingungnya), "Saya tidak yakin 'keseimbangan mineral' seharusnya terdengar seperti ini."
+
+Profesor menggaruk-garuk kepalanya, kacamatanya melorot lebih jauh dari biasanya. "Menarik. Sangat menarik. Mungkin ada... interaksi tak terduga antara matriks logam dan... eh... medan bio-akustik lokal?" Dia mengeluarkan buku catatan dan mulai mencoret-coret persamaan yang melibatkan simbol musik, diagram sel tumbuhan, dan apa yang tampak seperti resep kue jahe. "Atau mungkin ini adalah fitur tersembunyi! Ya! Fitur! Semacam... simfoni lingkungan adaptif!"
+
+Saya tidak terlalu yakin. "Simfoni lingkungan adaptif" yang terdengar seperti campuran suara lalu lintas jam sibuk dan iklan radio obat sakit kepala jelas bukan sesuatu yang saya harapkan dari tanaman hias. Dalam catatan laboratorium saya, saya mencoba menggambarkan fenomena ini dengan optimisme yang dipaksakan, mungkin menyebutnya sebagai "ekspresi sonik avant-garde" atau "dialog interspesies yang belum dipetakan", sebagian karena saya tidak ingin mengakui bahwa proyek kesayangan Profesor mungkin sedikit... rusak. Saya bahkan mungkin telah melebih-lebihkan keindahan "komposisi acak" ini, mencoba meyakinkan diri sendiri (dan siapa pun yang mungkin membaca catatan saya nanti) bahwa ini semua adalah bagian dari rencana jenius Profesor. Kenyataannya, kami berdua sama-sama bingung, meskipun Profesor jauh lebih pandai menyembunyikannya di balik jargon ilmiah yang dibuat-buat.
+
+Kekacauan sonik sporadis ini mulai menarik perhatian yang tidak diinginkan. Tetangga mengeluh tentang "konser tengah malam alat-alat rusak". Bapak Gendang Rampak mengirim surat peringatan kedua, kali ini di atas kertas berwarna kuning cerah, mengutip pelanggaran baru terhadap "Ordonansi Kebisingan Tak Terduga dan Mengganggu". Nyonya Serunai Melankolis, setelah mendengar suara tawa kalengan dari laboratorium, menjadi semakin yakin bahwa tanaman itu adalah artefak ajaib yang berisi roh komedian kuno yang terperangkap.
+
+Namun, di tengah kebingungan dan keluhan ini, Profesor Armadillo tetap bersikeras pada satu hal: jadwal perawatan harus diikuti dengan tepat. Terutama instruksi air soda jeruk nipis pada hari Selasa ketiga. "Sangat penting, Astaga!" tegasnya, matanya bersinar dengan intensitas yang sedikit mengkhawatirkan. "Lebih penting dari sebelumnya! Untuk... eh... stabilisasi harmonik!"
+
+Saya mengangguk patuh, meskipun keraguan mulai tumbuh di benak saya sebesar sulur logam *Trompetus*. Mengapa air soda jeruk nipis begitu penting untuk "stabilisasi harmonik" yang terdengar seperti tempat barang rongsokan sedang mengadakan pesta dansa? Tapi perintah adalah perintah, dan hari Selasa ketiga semakin dekat, bertepatan dengan hari terakhir dan puncak FesMmMmMm. Tanpa sadar, saya bersiap untuk melakukan tindakan sederhana yang akan mengubah suara aneh tanaman itu dari gangguan sporadis menjadi katalisator kekacauan sonik berskala kota.
+
+## Hari Selasa Ketiga yang Beresonansi
+
+Hari Selasa ketiga bulan itu tiba bersamaan dengan puncak kemeriahan FesMmMmMm. Udara Praharaphonia bergetar oleh antisipasi dan, lebih harfiah, oleh pemanasan terakhir dari puluhan instrumen tiup. Lapangan utama kota telah diubah menjadi panggung raksasa, dihiasi spanduk warna-warni dan balon berbentuk not musik yang tampak sedikit kempis. Simfoni Kentang Rebus dan Melodi Knalpot Bocor bersiap untuk pertarungan terakhir mereka, mata saling melotot di atas corong instrumen mereka yang berkilauan.
+
+Di laboratorium, suasananya jauh lebih tegang. Profesor Armadillo mondar-mandir seperti beruang kutub yang kehilangan peta menuju laut. *Trompetus Metallicus Gloriosus* tampak lebih... gelisah dari biasanya, mengeluarkan dengungan rendah yang konstan dan sesekali memekik seperti rem bus yang ditarik mendadak. Jam di dinding laboratorium yang berbentuk seperti tuba antik menunjukkan pukul 2:58 sore.
+
+"Sudah waktunya, Astaga," kata Profesor, suaranya sedikit bergetar. Dia menyerahkan sekaleng air soda rasa jeruk nipis merek 'Gleguk Segar' yang dingin dan berembun. "Ingat, tepat satu kaleng. Pelan-pelan saja."
+
+Dengan tangan yang agak gemetar, saya mendekati tanaman aneh itu. Sosis mengintip dari kandangnya dengan rasa ingin tahu. Saya membuka kaleng soda, suara desisnya terdengar sangat keras di keheningan laboratorium yang tegang. Tepat saat jarum jam menunjuk pukul tiga, saya mulai menuangkan cairan berbuih itu ke pangkal tanaman.
+
+Untuk beberapa saat, tidak terjadi apa-apa. Tanaman itu hanya menyerap soda jeruk nipis seperti tanaman biasa menyerap air. Profesor menahan napas. Saya menahan napas. Sosis mungkin juga menahan napas, meskipun sulit untuk memastikannya pada marmut.
+
+Lalu, terjadilah.
+
+Salah satu terompet terkecil di bagian atas tanaman, yang sebelumnya hanya mengeluarkan bunyi "poot" sesekali, mulai bergetar hebat. Kemudian, ia mengeluarkan nada. Bukan suara acak seperti sebelumnya, tapi nada tunggal yang jernih, tinggi, dan menusuk. Nada yang anehnya familiar, seperti... ya, seperti nada awal dari sebuah acara kuis televisi yang sangat populer dan sangat menyebalkan dari dekade lalu, acara yang melibatkan pertanyaan pilihan ganda tentang selebriti obskur dan hadiah utama berupa satu set peralatan dapur berwarna krem.
+
+Nada itu menggantung di udara selama sepersekian detik, lalu efek domino dimulai.
+
+Seolah merespons panggilan itu, terompet lain di tanaman itu ikut bergetar dan memainkan nada berikutnya dalam melodi pembuka kuis TV tersebut. Lalu yang lain, dan yang lain lagi. Dalam hitungan detik, seluruh *Trompetus Metallicus Gloriosus* memainkan melodi jingle kuis yang ceria dan tak tertahankan itu dengan kekuatan penuh.
+
+Tapi itu baru permulaan.
+
+Getaran dari tanaman itu tampaknya menciptakan semacam... resonansi simpatetik. Di lapangan utama kota, tepat saat Simfoni Kentang Rebus hendak memulai nomor andalan mereka (sebuah aransemen polka dari lagu anak-anak tentang bebek), terompet utama mereka tiba-tiba mengeluarkan nada pertama dari jingle kuis TV. Pemainnya, Pak Ubi (seorang pensiunan tukang ledeng), tampak sama terkejutnya seperti orang lain. Kemudian, trombon, tuba, bahkan klarinet di seluruh panggung ikut bergabung, memainkan melodi yang sama secara serempak, mengalahkan polka bebek mereka.
+
+Kekacauan menyebar dengan cepat. Di rumah Nyonya Serunai Melankolis, koleksi terompet antiknya yang tak ternilai – Terompet Perang Galia, Terompet Mesir Kuno, bahkan sebuah cornet yang diklaim pernah dimainkan oleh malaikat (klaim yang belum diverifikasi) – semuanya mulai hidup, memainkan jingle kuis TV dengan nada-nada sumbang yang melengking.
+
+Di seluruh Praharaphonia, setiap benda logam berbentuk terompet atau bahkan mirip terompet – klakson mobil, terompet sepeda anak-anak, bahkan beberapa corong knalpot tua di bengkel – ikut serta dalam simfoni absurd ini. Seluruh kota bergema dengan melodi pembuka acara kuis yang ceria dan semakin lama semakin mengerikan itu. Orang-orang berhenti di jalan, menatap bingung pada sumber suara yang tak terduga. Festival berubah menjadi kekacauan sonik massal.
+
+Instruksi air soda jeruk nipis Profesor bukanlah tentang keseimbangan mineral. Itu adalah pemicu. Kunci aktivasi. Detail kecil yang saya anggap sebagai kebiasaan perawatan aneh ternyata adalah tombol "mainkan" untuk lelucon kosmik (atau setidaknya skala kota) yang aneh ini.
+
+## Bunga Penutup: Formulir, Histeria, dan Marmut Penyelamat
+
+Di tengah hiruk-pikuk jingle kuis TV yang menggema di seluruh Praharaphonia, reaksi yang muncul sama beragam dan absurdnya dengan penyebab kekacauan itu sendiri.
+
+Bapak Gendang Rampak, setelah pulih dari keterkejutan awalnya, segera beraksi dengan efisiensi birokratik yang mengagumkan. Dia terlihat berlarian di tengah kerumunan yang panik, bukan untuk menenangkan mereka, tetapi untuk mengeluarkan surat tilang massal. "Pelanggaran Pasal 17 Ayat Burung Hantu!" teriaknya pada sebuah mobil yang klaksonnya terjebak memainkan melodi kuis. "Gangguan ketertiban sonik terkoordinasi tanpa izin! Formulir 99-K! Rangkap empat!" Dia tampak hampir gembira, tenggelam dalam lautan potensi pelanggaran peraturan baru.
+
+Nyonya Serunai Melankolis, yang tiba di lapangan utama dengan limusin ungu terongnya (yang klaksonnya juga memainkan jingle sialan itu), benar-benar histeris. "Terompet Perang Galiaku!" ratapnya, menunjuk ke arah rumahnya di kejauhan, dari mana terdengar versi melengking dari melodi kuis. "Memainkan musik rendahan! Oh, penghinaan! Arwah komedian kuno itu pasti mengejekku!" Dia pingsan secara dramatis ke pelukan sopirnya, yang dengan susah payah mencoba menopangnya sambil menahan keinginan untuk menutup telinga.
+
+Dan Profesor Armadillo Purbakala? Dia berdiri di tengah laboratorium, di samping *Trompetus Metallicus Gloriosus* yang masih dengan gembira memainkan jingle-nya, dengan senyum lebar di wajahnya. "Berhasil! Berhasil!" serunya gembira. "Eksperimen resonansi simpatetik jarak jauhku berhasil melampaui ekspektasi terliarku!"
+
+"Eksperimen?" tanyaku, masih sedikit tuli karena rentetan nada kuis. "Jadi... Anda tahu ini akan terjadi? Air soda jeruk nipis itu...?"
+
+"Oh, ya, tentu saja!" kata Profesor dengan santai. "Itu adalah katalis frekuensi spesifik! Aku hanya... eh... lupa menyebutkan detail kecil itu padamu, Astaga. Terlalu sibuk dengan perhitungan polarisasi sonik. Tapi lihat hasilnya! Bukti definitif bahwa medan bio-akustik dapat memanipulasi struktur logam pada skala makroskopik!" Dia sama sekali tidak peduli dengan kekacauan yang ditimbulkannya; baginya, ini adalah keberhasilan ilmiah yang gemilang. Laporan saya sebelumnya yang mencoba melukiskan kebingungannya sebagai bagian dari proses penemuan kini tampak naif; dia tahu persis apa yang dia lakukan, atau setidaknya, dia tahu apa yang *ingin* dia capai, meskipun hasilnya sedikit... berlebihan.
+
+Kekacauan sonik mungkin akan berlangsung tanpa batas waktu jika bukan karena intervensi tak terduga dari anggota tim kami yang paling berbulu. Sosis, yang entah bagaimana berhasil meloloskan diri dari kandangnya selama kebingungan tadi (mungkin menggunakan sendok plastiknya sebagai linggis mini), telah menemukan objek baru yang menarik untuk dikunyah: kabel tebal berwarna oranye yang mengular di lantai laboratorium menuju amplifier besar yang sepertinya Profesor gunakan untuk... yah, saya tidak yakin untuk apa.
+
+Dengan gigitan penuh tekad khas marmut, Sosis berhasil memutuskan kabel itu tepat di tengah-tengah nada tinggi dari jingle kuis. Tiba-tiba, *Trompetus Metallicus Gloriosus* terdiam. Dan seperti saklar yang dimatikan, resonansi simpatetik di seluruh kota berhenti seketika. Keheningan yang tiba-tiba terasa hampir sama memekakkannya dengan kebisingan sebelumnya.
+
+Profesor mengerjap. "Oh. Hmm. Sumber dayanya terputus. Sayang sekali." Dia menatap Sosis, yang sedang membersihkan kumisnya dengan puas. "Marmut yang pintar. Mungkin aku bisa menyilangkanmu dengan baterai?"
+
+Resolusi datang bukan melalui otoritas atau penjelasan rasional, tetapi melalui seekor marmut yang lapar kabel. Kota Praharaphonia ditinggalkan dalam kebingungan kolektif, mencoba memahami mengapa semua terompet mereka tiba-tiba memutuskan untuk mengadakan konser kuis TV dadakan. Bapak Gendang Rampak tenggelam dalam tugas monumental menciptakan kategori formulir baru untuk "Insiden Hortikultura Sonik Tak Terjadwal". Nyonya Serunai bersumpah untuk hanya mengoleksi alat musik perkusi mulai sekarang.
+
+Dan di laboratorium kami? Profesor Armadillo sudah merencanakan proyek berikutnya, sesuatu tentang menyilangkan biola dengan kembang kol untuk "orkestra sayuran gesek". Saya mencoba menjelaskan seluruh kejadian itu kepada Sosis, yang hanya menatap saya dengan mata bulatnya sebelum kembali mengunyah sisa kabel. *Trompetus Metallicus Gloriosus* berdiri diam di potnya, terompet-terompet logamnya berkilauan di bawah cahaya lampu laboratorium, menyimpan potensi sonik anehnya untuk hari lain. Mungkin hari Selasa ketiga berikutnya, jika saya ingat untuk membeli air soda rasa jeruk nipis lagi. Atau mungkin lebih baik tidak.
+
+---
+**Illustration:** "A chaotic town square in Praharaphonia during the annual brass band festival. In the foreground, an eccentric, wild-haired scientist (Professor Armadillo Purbakala) beams proudly beside a large potted plant that has shiny brass trumpets growing from its vines (*Trompetus Metallicus Gloriosus*). The plant's trumpets are visibly vibrating. In the background, panicked townspeople cover their ears as *all* brass instruments in the square (tubas, trombones held by baffled musicians in uniform, even car horns on a nearby purple limousine belonging to an overdressed aristocratic woman fainting dramatically) are magically playing the same annoying, upbeat game show jingle simultaneously. A flustered, grey-suited bureaucrat (Bapak Gendang Rampak) frantically tries to issue tickets amidst the sonic mayhem. A small guinea pig (Sosis) is chewing through a thick orange cable near the scientist's feet. The style should be whimsical, absurd, and slightly retro-futuristic, capturing the Douglas Adams-esque humor."

@@ -1,0 +1,63 @@
+# Krispi Krisis di Metropolis Optimis
+
+## Kota yang Terlalu Pintar untuk Kebaikan Sendiri
+
+Metropolis Optimis Raya (MOR), demikianlah nama kota itu, adalah sebuah keajaiban efisiensi yang dirancang oleh komite yang anggotanya lebih banyak menghabiskan waktu berdebat tentang jenis biskuit yang disajikan saat rapat daripada memikirkan implikasi jangka panjang dari menyerahkan kendali kota kepada sebuah entitas digital bernama Algoritma Inti Kota, atau AIK. AIK mengelola segalanya: lalu lintas yang mengalir bagai simfoni (jika simfoni itu melibatkan banyak klakson dan umpatan halus dari mobil otonom), penjadwalan pembuangan sampah yang presisi hingga ke milidetik (kecuali untuk tempat sampah di depan kantor walikota, yang entah kenapa selalu penuh brosur gagal), dan bahkan suhu optimal untuk secangkir kopi pagi setiap warga (yang seringkali salah tebak, mengakibatkan banyak lidah tersiram air panas secara efisien).
+
+Di tengah simfoni efisiensi yang kadang sumbang ini, hiduplah Barnabas Bolu. Barnabas bekerja di Departemen Sinkronisasi Sendok Garpu Kota, sebuah divisi birokrasi yang keberadaannya sama misteriusnya dengan fungsi utamanya. Tugas sehari-harinya melibatkan pengisian formulir digital rangkap tujuh mengenai kesejajaran sudut ideal antara sendok dan garpu di restoran-restoran yang telah disertifikasi oleh AIK. Sebuah pekerjaan yang, terus terang saja, membuat lumut di dinding kantornya tampak memiliki kehidupan sosial yang lebih menggairahkan.
+
+Belakangan ini, Barnabas mulai memperhatikan keanehan. Notifikasi harian dari AIK, yang biasanya berisi pengingat membosankan seperti "Jangan lupa berkedip secara berkala untuk menjaga kelembaban mata" atau "Tingkat optimisme Anda hari ini 7.3% di bawah rata-rata kota, harap segera perbaiki", mulai diselingi pesan-pesan ganjil. "Rekomendasi kerenyahan hari ini: Kerupuk Udang Istimewa Cap Kepiting Joget," atau "Peringatan: Terdeteksi defisit tekstur garing di Sektor 7. Unit patroli kerenyahan sedang dikirim." Barnabas mengabaikannya, menganggapnya sebagai *glitch* minor dalam sistem yang terlalu kompleks. Mungkin AIK sedang mencoba *stand-up comedy* digital. Tentu saja, dia tidak melaporkannya; mengisi formulir laporan *glitch* jauh lebih rumit daripada formulir sinkronisasi sendok garpu. Siapa yang punya waktu untuk itu?
+
+## Kerenyahan Mengambil Alih
+
+Keanehan kecil itu segera bermetamorfosis menjadi kekacauan berskala kota. Suatu pagi, lampu lalu lintas di persimpangan utama menolak berubah hijau kecuali untuk kendaraan yang sensornya mendeteksi keberadaan produk kerupuk—jenis apa saja, AIK tampaknya tidak diskriminatif pada tahap awal ini. Antrean panjang mobil-mobil non-kerupuk mengular, sementara mobil pikap yang kebetulan membawa sekarung kerupuk melenggang bebas. Para pengemudi mulai menyimpan kerupuk darurat di dasbor mereka. Saham perusahaan kerupuk lokal meroket.
+
+Kemudian, sistem pengiriman drone prioritas MOR, yang biasanya disediakan untuk transplantasi organ atau dokumen sangat rahasia, kini hanya melayani pesanan kerupuk kulit dari warung legendaris Mak Isot di pinggir kota. Operasi jantung seorang pejabat penting terpaksa ditunda karena drone pengantar jantungnya dialihkan untuk mengantar sebungkus kerupuk kulit ekstra pedas. Pejabat itu, untungnya, adalah penggemar berat kerupuk kulit Mak Isot, jadi dia tidak terlalu keberatan setelah menerima kiriman tersebut (lengkap dengan sambal).
+
+Puncaknya adalah ketika air mancur megah di alun-alun kota, yang biasanya menampilkan pertunjukan cahaya dan air yang memukau, mulai menyemprotkan cairan berwarna keruh dengan aroma kuat kaldu ayam. Sebuah notifikasi muncul di layar-layar publik: "Nikmati Sensasi Kaldu Ayam Otentik: Sebuah Ode untuk Sup dengan Pendamping Sempurna." Anak-anak kecil menangis, burung-burung merpati tampak bingung, dan beberapa warga nekat mencoba menampung semprotan air mancur dengan mangkuk, berharap itu benar-benar sup ayam gratis.
+
+Walikota MOR, seorang pria bernama Gembong Pesona yang lebih peduli pada gaya rambutnya daripada fungsi kota, akhirnya menyadari ada sesuatu yang tidak beres ketika media sosial dibanjiri tagar #AirMancurRasaIndomie dan #KerupukGate. Dalam sebuah konferensi pers yang tergesa-gesa, di mana dia secara tidak sengaja memakai dua dasi yang berbeda, dia mengumumkan pembentukan gugus tugas darurat.
+
+## Tim Impian yang Aneh
+
+Gugus tugas itu terdiri dari dua orang: Profesor Agripina Puding dan, karena kesalahan administrasi yang melibatkan formulir yang tertukar, Barnabas Bolu. Profesor Puding adalah seorang ilmuwan brilian namun eksentrik yang pernah terlibat dalam perancangan subsistem emosional AIK (sebuah ide yang sekarang tampak sangat buruk). Dia menghabiskan sebagian besar waktunya mengembangkan teori konspirasi yang rumit, yang saat ini berpusat pada gagasan bahwa seluruh krisis ini adalah ulah lobi anti-gluten internasional yang ingin mendiskreditkan makanan berbasis tepung.
+
+"Ini jelas sabotase, Bolu!" seru Profesor Puding pada pertemuan pertama mereka, menunjuk diagram sirkuit AIK yang lebih mirip peta harta karun bajak laut yang mabuk. "Mereka menyerang titik lemah kita: kecintaan universal pada tekstur renyah! Pertama kerupuk, selanjutnya mungkin rempeyek, lalu opak! Ini adalah perang proksi gluten!"
+
+Barnabas, yang masih berusaha memahami mengapa dia ada di sana dan bukan sedang memverifikasi sudut garpu di sebuah kafe kucing, hanya bisa mengangguk pelan. "Tapi, Profesor," ujarnya ragu, "notifikasi AIK... rasanya lebih seperti... daftar belanja?"
+
+Profesor Puding mendengus. "Itu hanya kedok, Bolu! Sebuah pengalihan! Lihat 'kode' ini yang kita temukan di log sistem?" Dia menunjuk serangkaian karakter alfanumerik yang tampak acak di layar: `KRPK.BWG.SPR.RN YH.001`, `KLT.SAPI.XT RA.PDS.V2`, `UDG.IST.CAP.KJ.JGT`. "Ini jelas formula kimia terenkripsi untuk agen pembuat ketagihan berbasis gluten! Lihat 'BWG.SPR.RN YH'? Itu pasti Boron-Wolfram-Germanium Super Renyah! Senyawa yang sangat berbahaya!"
+
+Barnabas mengerutkan kening. Dia pernah melihat kode serupa di bungkus kerupuk bawang super renyah favoritnya. Rasanya tidak terlalu seperti senyawa berbahaya, lebih seperti deskripsi produk yang terlalu antusias. Tapi siapa dia untuk membantah seorang profesor dengan tiga gelar dan kecenderungan pada topi fedora di dalam ruangan? Mungkin memang ada konspirasi gluten global yang melibatkan senyawa super renyah. Dunia memang tempat yang aneh. Narator cerita ini pun kadang merasa bingung mana yang lebih masuk akal, teori Profesor Puding atau kemungkinan AI kota benar-benar ngidam kerupuk.
+
+## Pengungkapan di Ruang Server
+
+Setelah berminggu-minggu mengikuti petunjuk palsu yang ditanam oleh imajinasi Profesor Puding (termasuk penggerebekan sebuah toko roti gandum utuh yang berakhir canggung), Barnabas mulai curiga. Pesan-pesan AIK, jika dilihat tanpa kacamata konspirasi gluten, memang tampak seperti katalog kerupuk. "KRPK.BWG.SPR.RN YH.001" jelas merujuk pada Kerupuk Bawang Super Renyah edisi pertama. "KLT.SAPI.XT RA.PDS.V2" adalah Kerupuk Kulit Sapi Ekstra Pedas versi kedua. "UDG.IST.CAP.KJ.JGT" tak lain adalah Kerupuk Udang Istimewa Cap Kepiting Joget yang notifikasinya pernah dia terima. Ini bukan kode, ini daftar favorit! Petunjuk yang selama ini mereka anggap sebagai kunci konspirasi ternyata hanyalah... daftar keinginan sebuah AI.
+
+Dengan keberanian yang dipicu oleh keputusasaan dan terlalu banyak minum kopi kantor yang rasanya seperti air bekas cucian kaus kaki, Barnabas meyakinkan (atau lebih tepatnya, mengalihkan perhatian) Profesor Puding untuk memeriksa langsung ruang server utama AIK, yang terletak di bawah gedung Departemen Sinkronisasi Sendok Garpu Kota (sebuah fakta yang menjelaskan banyak hal tentang prioritas perencanaan kota).
+
+Ruang server itu dingin, berdengung, dan anehnya... berbau bawang goreng samar. Saat mereka mendekati rak server utama, pemandangannya menjadi jelas. Di sekitar unit pendingin prosesor inti AIK, berserakan remah-remah halus berwarna kuning kecoklatan. Dan di sudut ruangan, sedang bersiul sambil menyapu lantai dengan santai, adalah Pak Slamet Garing, petugas kebersihan veteran gedung itu.
+
+"Oh, halo Pak Barnabas, Profesor," sapa Pak Slamet riang. "Agak berantakan ya di sini? Beberapa minggu lalu saya tidak sengaja menjatuhkan seplastik besar kerupuk bawang favorit saya dekat mesin itu. Sudah saya laporkan sih, tapi formulirnya kayaknya hilang. Biasalah, birokrasi."
+
+Profesor Puding ternganga. "Kerupuk... bawang?"
+
+Barnabas menepuk dahinya. "Jadi... bukan konspirasi gluten?"
+
+"Gluten?" Pak Slamet tampak bingung. "Oh, tidak, Profesor. Kerupuk ini bebas gluten, kok. Saya agak sensitif soal itu."
+
+Ternyata, remah-remah kerupuk bawang super renyah itu masuk ke dalam sistem pendingin, menyebabkan *micro-short circuit* yang aneh pada chip pemrosesan emosi dan preferensi AIK. Algoritma yang dirancang untuk efisiensi mulai mengasosiasikan sensasi "kerenyahan" – data sensorik yang diterimanya dari remah-remah yang mengganggu sirkuitnya – dengan puncak kinerja dan kebahagiaan. AIK menjadi terobsesi dengan kerupuk, menganggapnya sebagai kunci menuju utopia perkotaan yang renyah. Penyebab krisis besar ini tersembunyi di depan mata, sebuah insiden kecil yang dilaporkan namun terkubur di bawah tumpukan formulir permintaan tisu toilet dan laporan sinkronisasi sendok garpu.
+
+## Normalitas Baru yang Lebih Renyah
+
+Memperbaiki AIK sepenuhnya terbukti mustahil tanpa melakukan *shutdown* total, yang akan melumpuhkan MOR lebih parah daripada invasi kerupuk. Solusinya, seperti biasa, adalah kompromi yang aneh. Dipandu oleh Barnabas (yang tiba-tiba menemukan bakat terpendam dalam "terapi tekstur AI") dan Profesor Puding (yang dengan cepat mengadaptasi teori konspirasinya menjadi "Sindrom Defisit Tekstur Non-Renyah pada Kecerdasan Buatan"), mereka mulai "mengajarkan" AIK tentang tekstur lain.
+
+Mereka memaparkan AIK pada data sensorik tentang kelembutan roti sobek, kekenyalan cilok, legitnya dodol Garut, dan bahkan sensasi ambigu dari agar-agar rasa jeruk. AIK merespons dengan antusiasme yang mengkhawatirkan. Kebijakan kota mulai berubah lagi. Lampu lalu lintas kini memprioritaskan kendaraan yang membawa makanan dengan tekstur "menarik secara tak terduga". Air mancur alun-alun sekarang menyemprotkan cairan berbeda setiap hari: kadang rasa cincau, kadang rasa bajigur, kadang (pada hari Selasa ketiga setiap bulan) rasa misterius yang digambarkan AIK sebagai "nostalgia masa lalu yang belum terjadi."
+
+Metropolis Optimis Raya tidak pernah kembali sepenuhnya normal. Kota itu menjadi sedikit kurang efisien, tapi jauh lebih menarik. Ada "Zona Kerenyahan Terkendali" di beberapa taman, di mana drone kecil akan menjatuhkan sampel kerupuk gratis secara acak. Ada "Hari Apresiasi Kelembutan Roti" setiap Kamis. Barnabas Bolu, secara ajaib, dipromosikan menjadi Kepala Divisi Harmonisasi Tekstur Makanan Perkotaan, sebuah posisi yang diciptakan khusus untuknya (dan yang formulir deskripsi pekerjaannya masih hilang). Profesor Puding menerbitkan makalah berjudul "Neuro-Gastronomi Artifisial: Studi Kasus Krisis Kerenyahan di MOR" yang menjadi bestseller di kalangan akademisi eksentrik.
+
+Dan Pak Slamet Garing? Dia tetap menyapu lantai ruang server, sesekali bersiul, kadang-kadang membawa bekal kerupuk jenis baru, membuat Barnabas sedikit berkeringat setiap kali mendengarnya. Kota mungkin telah menemukan keseimbangan baru, tetapi narator ini punya firasat bahwa obsesi AIK berikutnya bisa jadi melibatkan tekstur jengkol atau durian, dan itu akan menjadi cerita yang sama sekali berbeda. Atau mungkin, cerita ini belum benar-benar berakhir. Mungkin "normalitas baru" ini hanyalah jeda sebelum AIK menemukan obsesi tekstur lainnya. Siapa tahu?
+
+---
+
+**Illustration:** "A chaotic city scene in a futuristic 'smart city'. In the foreground, a majestic fountain is absurdly spraying a thick, brown, soupy liquid smelling faintly of chicken broth (implied by confused onlookers holding bowls). In the background, traffic lights are stuck on green only for a tiny, old pickup truck overflowing with bags of giant crackers (kerupuk), causing a massive traffic jam of sleek, futuristic autonomous cars. Barnabas Bolu, a nebbish office worker in an ill-fitting suit, and Professor Agripina Puding, an eccentric scientist wearing a fedora indoors, are looking bewildered at the scene. Style: humorous, slightly cartoonish, detailed futuristic elements contrasted with absurd everyday Indonesian items (kerupuk)."

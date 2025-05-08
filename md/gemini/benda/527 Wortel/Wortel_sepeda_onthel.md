@@ -1,0 +1,90 @@
+# Insiden Lobak Oranye di Persimpangan Takdir
+
+Purnomo Adi Nugroho menjalani hidupnya di antara formulir. Bukan sembarang formulir, melainkan Formulir Klasifikasi Awan Berdasarkan Bentuk (FKABB), khususnya sub-varian 7B-Alpha hingga 12C-Gamma, yang merupakan ranah kekuasaannya di Departemen Klasifikasi Awan Berdasarkan Bentuk (DKABB). Baginya, awan kumulonimbus yang mengancam badai jauh lebih tidak menakutkan daripada salah mengisi kolom tanggal di formulir FKABB 9G-Delta (Revisi 4.2). Hidupnya adalah simfoni teratur dari kertas HVS, staples, dan aroma samar mesin fotokopi yang bekerja terlalu keras.
+
+Ketenteraman birokratis ini sedikit terusik pada suatu Selasa pagi yang sama sekali tidak luar biasa. Pertama, datang warisan dari Paman buyutnya, Hardjodikromo, yang Purnomo bahkan tidak yakin pernah ditemuinya. Warisan itu bukan rumah megah atau rekening bank gendut, melainkan sebuah sepeda onthel merek "Gazelle" seri entah-apa-itu yang tampak lebih tua dari konsep roda itu sendiri. Karat menghiasinya seperti medali kehormatan atas perjuangan melawan waktu dan kelembaban tropis. Sepeda itu bersandar canggung di dinding koridor apartemen Purnomo yang sempit, memancarkan aura kepasrahan logam.
+
+Kejutan kedua datang beberapa jam kemudian, diantarkan oleh seorang kurir dari "Kilat Kijang Kurir". Nama layanan ini agak ironis, mengingat kurirnya, Pak Bejo Santoso, bergerak dengan kecepatan glasier yang sedang merenung. Pak Bejo menyerahkan sebuah paket persegi panjang tanpa alamat pengirim, hanya nama Purnomo yang tertulis dengan tulisan tangan yang gelisah. Sebelum Purnomo sempat bertanya, Pak Bejo sudah berkata, "Takdir, Mas Purnomo, kadang berbentuk sayuran akar. Jangan tanya kenapa. Tanya saja, sudahkah Anda menyiram tanaman hias hari ini? Kosmos menghargai perhatian pada detail kecil." Lalu ia berlalu, meninggalkan Purnomo memegang paket dan kebingungan eksistensial ringan (yang untungnya tidak memerlukan pengisian formulir khusus).
+
+Isi paket itu adalah sebuah wortel. Bukan wortel biasa yang bisa ditemukan di pasar swalayan atau gerobak sayur. Wortel ini memiliki warna oranye yang begitu pekat dan bersemangat, seolah-olah ia baru saja memenangkan lotre antar-umbi-umbian. Ukurannya standar, bentuknya cukup wortel-ish, tapi warnanya itu... hampir menyilaukan. Purnomo, yang terbiasa dengan gradasi warna abu-abu pada formulir dan awan stratus, merasa sedikit tidak nyaman menatapnya. Ia meletakkan wortel misterius itu di meja dapur, di sebelah tumpukan formulir FKABB yang belum ditinjau.
+
+## Denting Misterius dan Kecurigaan Tetangga
+
+Hari-hari Purnomo kembali ke ritme biasanya, meskipun kini ada sepeda onthel berkarat di koridor dan wortel hiper-oranye di dapur sebagai pengingat bahwa alam semesta mungkin memiliki selera humor yang aneh. Namun, keanehan baru mulai muncul. Sepeda onthel itu mulai mengeluarkan suara. Bukan derit engsel tua yang wajar, melainkan denting logam halus, *tik... tik... tik...*, yang muncul dan menghilang tanpa pola yang jelas. Awalnya Purnomo mengira itu pipa air atau tetangga sebelah yang sedang memperbaiki jam antik.
+
+Namun, ia segera menyadari pola yang lebih aneh: denting itu hanya terdengar ketika ia berada di dekat sepeda *dan* secara bersamaan memikirkan atau berada di dekat wortel oranye itu. Suatu pagi, saat membawa wortel itu ke tempat sampah (ia mulai curiga wortel itu diawetkan dengan bahan kimia industri), denting dari sepeda di koridor terdengar lebih keras dan cepat, *tik-tik-tik-tik!* Purnomo, yang logikanya terbentuk oleh aturan birokrasi, memutuskan ini pasti halusinasi akibat kurang tidur atau terlalu banyak menghirup tinta stempel. Ia mengembalikan wortel itu ke meja dapur. Denting mereda.
+
+Sementara itu, Bu Retno Wulandari, tetangga sebelah Purnomo yang jendela dapurnya menghadap langsung ke koridor tempat sepeda onthel itu diparkir, mulai mengembangkan teorinya sendiri. Bu Retno adalah ketua RT kehormatan seumur hidup (karena tidak ada orang lain yang mau) dan penjaga moral kompleks apartemen "Graha Tentram Sejahtera Sentosa Abadi". Koleksi patung kurcaci tamannya adalah kebanggaan dan kegembiraannya. Ketika dua kurcaci kesayangannya – Gnorman si pemancing dan Gneville si pembawa lentera – menghilang tanpa jejak, digantikan oleh dua pahatan wortel kecil yang kasar, kecurigaannya langsung tertuju pada Purnomo dan sepeda onthel barunya yang mencurigakan.
+
+"Saya lihat sendiri, Mbak Lastri!" seru Bu Retno kepada tetangga lain di pertemuan darurat Komite Keamanan Kurcaci Taman (yang hanya beranggotakan dirinya dan Mbak Lastri). "Pria itu, si Purnomo itu, setiap malam keluar, mengelus-elus sepeda bututnya sambil bergumam tentang... *sayuran akar*! Dan sepeda itu, saya dengar sendiri, mengeluarkan bunyi-bunyi aneh! Seperti... seperti kode rahasia! Jelas dia menggunakan sepeda itu untuk berkomunikasi dengan jaringan pencuri kurcaci internasional! Mungkin dia menghipnotis kurcaci saya dengan wortel aneh itu!" Mbak Lastri, yang lebih tertarik pada gosip terbaru tentang artis sinetron, hanya mengangguk-angguk sambil mengecek ponselnya. Kesaksian Bu Retno, meski penuh semangat, lebih banyak didorong oleh imajinasi dan kehilangan Gnorman daripada fakta.
+
+## Ziarah ke Bengkel dan Kebijaksanaan Oli Samping
+
+Denting misterius itu semakin mengganggu konsentrasi Purnomo dalam mengklasifikasikan awan sirokumulus undulatus. Ia memutuskan sepeda onthel itu perlu diperbaiki, berharap perbaikan sederhana bisa mengakhiri fenomena akustik aneh tersebut. Satu-satunya bengkel sepeda dalam radius lima kilometer yang masih menangani onthel adalah "Bengkel Pak Slamet Oli Samping". Julukan itu melekat karena obsesi Pak Slamet pada oli samping untuk mesin dua tak, meskipun ia sekarang hanya memperbaiki sepeda tenaga manusia.
+
+Bengkel Pak Slamet adalah sebuah gua Aladdin bagi penggemar barang rongsokan dan mekanik eksentrik. Dindingnya dipenuhi kalender bergambar wanita tahun 1980-an, suku cadang sepeda yang tak teridentifikasi, dan toples-toples berisi cairan berwarna ganjil. Pak Slamet sendiri, seorang pria kurus dengan kacamata tebal dan tangan yang permanen berlumur oli, menyambut Purnomo dengan antusiasme seorang ilmuwan gila yang baru menemukan subjek penelitian baru.
+
+"Ah, Gazelle tua!" seru Pak Slamet, matanya berbinar di balik lensa tebalnya saat melihat onthel Purnomo. "Ini tulang punggung peradaban, Mas! Sebelum ada matic dan injeksi, ada ini! Kuat, jujur, sedikit rewel seperti istri pertama saya."
+
+Purnomo menjelaskan masalah denting misterius itu. Pak Slamet mendengarkan dengan saksama, sesekali mengangguk dan bergumam, "Menarik... frekuensi resonansi... atau mungkin... roh logam?"
+
+Setelah pemeriksaan menyeluruh yang melibatkan ketukan palu karet di berbagai bagian rangka dan penggunaan stetoskop dokter hewan, Pak Slamet menyatakan diagnosisnya. "Bukan masalah mekanis serius, Mas. Hanya... jiwa besinya sedikit gelisah. Biasa terjadi pada sepeda tua yang lama tidak dipakai. Tapi jangan khawatir, saya punya solusinya!"
+
+Solusinya adalah sebotol cairan kental berwarna ungu berpendar samar yang diberi label tulisan tangan: "Oli Super Istimewa Pak Slamet: Campuran Cahaya Bulan Tersuling dan Fermentasi Kubis Pilihan (Versi 3.7 - Beta)".
+
+"Ini ramuan rahasia saya," bisik Pak Slamet, seolah berbagi rahasia negara. "Saya membuatnya saat bulan purnama di atas kebun kubis tetangga. Jangan tanya resepnya. Intinya, ini bukan sekadar pelumas. Ini... membangunkan spirit logam. Membuatnya lebih 'hidup'. Sedikit denting atau bunyi aneh itu bonus, Mas. Tandanya olinya bekerja!"
+
+Purnomo, yang prinsip hidupnya adalah menghindari segala sesuatu yang berlabel "Beta" atau melibatkan "spirit logam," merasa sangat ragu. Tapi pilihan lain hanyalah mendorong onthel berkarat itu pulang. Dengan enggan, ia setuju. Pak Slamet dengan khidmat mengoleskan oli ungu itu ke setiap engsel, rantai, dan bearing, sambil menggumamkan sesuatu yang terdengar seperti mantra dalam bahasa Jawa kuno yang dicampur istilah teknik sepeda. Botol oli ungu itu, yang tampak sepele di tengah kekacauan bengkel, disimpan kembali oleh Pak Slamet di rak khusus bertuliskan "Eksperimen Berbahaya (Jangan Diminum)".
+
+Sepeda itu memang terasa lebih lancar saat didorong pulang. Namun, dentingnya tidak hilang. Malah, kini terdengar lebih jernih, lebih... *bertujuan*. *Tik... tik... tik...* Seolah mencoba mengatakan sesuatu.
+
+## Konsultasi Botani dan Teori Rutabaga Bernyanyi
+
+Merasa buntu dengan penjelasan mekanis (atau spiritual-mekanis ala Pak Slamet), Purnomo memutuskan untuk fokus pada elemen aneh lainnya: wortel hiper-oranye. Mungkin wortel itu adalah sumber masalahnya? Ia teringat sebuah nama yang pernah disebutkan dalam rapat antar-departemen tentang "Anomali Pertumbuhan Vegetasi Tak Terklasifikasi": Profesor Lintang Kejora.
+
+Profesor Lintang adalah seorang akademisi brilian yang karirnya di Institut Botani Terapan dan Hortikultura Meragukan (IBTHM) agak terhambat oleh obsesinya pada "frekuensi bio-sonik sayuran". Teorinya menyatakan bahwa setiap sayuran memiliki "lagu jiwa" unik yang dapat dipetakan dan bahkan dipengaruhi. Ia dipecat setelah insiden di mana ia mencoba membuat sebuah orkestra rutabaga bernyanyi lagu kebangsaan, yang berakhir dengan ledakan kecil beraroma tanah dan kekecewaan universal. Kini ia bekerja mandiri dari laboratorium darurat di garasi rumahnya.
+
+Menemukan Profesor Lintang ternyata lebih mudah dari mengisi Formulir FKABB 11F (Laporan Awan Berbentuk Hewan Mitologis). Garasinya dipenuhi peralatan aneh: osiloskop tua yang disambungkan ke pot-pot berisi kentang, antena parabola kecil yang diarahkan ke seledri, dan sebuah struktur kompleks dari saringan teh dan radio transistor bekas yang ia sebut "Detektor Harmoni Umbi-umbian".
+
+Purnomo menunjukkan wortel oranye itu. Mata Profesor Lintang melebar, bukan karena warnanya, tapi karena sesuatu yang hanya bisa ia rasakan. "Luar biasa!" serunya, merebut wortel itu dari tangan Purnomo. "Vibrasinya! Frekuensinya! Ini... ini bukan wortel biasa! Ini memiliki potensi sonik yang belum pernah saya temui! Apakah ia bersenandung saat fajar? Apakah ia menunjukkan preferensi terhadap musik klasik atau dangdut koplo?"
+
+Purnomo mencoba menjelaskan tentang denting sepeda onthelnya, tentang Bu Retno dan kurcaci yang hilang, tapi Profesor Lintang terlalu asyik menempelkan elektroda kecil ke wortel itu. "Denting sepeda? Tidak relevan!" potongnya. "Ini tentang musik intrinsik sayuran, Nak! Apakah Anda tahu bahwa lobak memiliki kecenderungan politik sayap kiri? Dan brokoli diam-diam membenci kembang kol? Wortel ini... ia bisa jadi kunci untuk memahami simfoni agung alam semesta nabati!"
+
+Profesor Lintang menghabiskan satu jam berikutnya menjelaskan teorinya tentang konspirasi bawang bombay global dan potensi terapeutik dari mendengarkan mentimun bermeditasi. Ia sama sekali tidak tertarik pada hubungan antara wortel dan sepeda, atau kurcaci yang hilang. Ia hanya melihat wortel itu sebagai calon bintang di konser sayuran impiannya. Purnomo meninggalkan garasi Profesor Lintang dengan kepala lebih pusing dari sebelumnya, yakin bahwa ia telah mengambil jalan memutar yang sangat aneh dan tidak membantu sama sekali. Fokus pada Profesor Lintang dan teorinya terasa seperti pengalihan besar-besaran dari masalah sebenarnya, apapun itu.
+
+## Eskalasi di Graha Tentram dan Festival Sayur Mayur Aneh
+
+Sementara Purnomo sibuk dengan oli ungu dan profesor eksentrik, Bu Retno tidak tinggal diam. Kehilangan Gnorman dan Gneville telah membakar semangat juangnya. Ia berhasil meyakinkan (atau lebih tepatnya, mengintimidasi) beberapa penghuni lain untuk membentuk "Patroli Keamanan Lingkungan Anti-Pencurian Ornamen Taman dan Kewaspadaan Terhadap Aktivitas Berbasis Sepeda Onthel Mencurigakan" (disingkat PAKLOPOTAKASOM). Anggotanya termasuk Pak Sastro, pensiunan guru yang selalu membawa penggaris kayu panjang, dan Mbak Yuni, penjual jamu gendong yang bersenjatakan tatapan tajam. Mereka melakukan ronda malam, berpatroli di lorong-lorong Graha Tentram Sejahtera Sentosa Abadi dengan senter dan kecurigaan membara, sering kali hanya berhasil menakut-nakuti kucing liar.
+
+Puncak dari segala keanehan ini bertepatan dengan acara tahunan kota: Festival Sayur Mayur Aneh. Ini adalah ajang di mana para petani dan penggemar hortikultura memamerkan hasil panen mereka yang paling ganjil – labu seukuran mobil kecil, tomat berbentuk wajah selebriti, terong yang tumbuh melingkar seperti ular. Acara ini selalu menarik keramaian, termasuk para pejabat kota, media lokal, dan tentu saja, Profesor Lintang Kejora (yang biasanya diusir karena mencoba "mengukur aura" labu raksasa).
+
+Purnomo awalnya tidak berniat datang. Festival Sayur Mayur Aneh terlalu kacau dan tidak terstruktur untuk seleranya. Namun, ia menerima pesan teks dari nomor tak dikenal: "Datanglah ke Festival Sayur Mayur Aneh. Bawa onthel dan... 'kunci' oranye itu. Jawaban menanti di dekat panggung utama. Salam dari penggemar biji ek." Purnomo curiga ini ulah Pak Bejo si kurir filosofis, tapi pesan itu cukup spesifik untuk membuatnya penasaran.
+
+Di sisi lain, Bu Retno melihat festival ini sebagai panggung yang sempurna. Ia berencana untuk melakukan konfrontasi publik, membeberkan "bukti-bukti" keterlibatan Purnomo dalam Sindikat Kurcaci Internasional di depan walikota dan kamera TV lokal. Ia bahkan sudah menyiapkan poster bertuliskan "TANGKAP PURNOMO SI MALING KURCACI BERSEPEDA!"
+
+Profesor Lintang juga punya agenda. Ia mendengar bahwa hadiah utama festival tahun ini adalah lobak raksasa bernama "Goliath". Ia yakin Goliath memiliki "frekuensi bass fundamental" yang bisa melengkapi orkestra sayurannya. Ia datang membawa Detektor Harmoni Umbi-umbian versi terbarunya, kini dilengkapi dengan corong gramofon antik.
+
+## Klimaks Lobak dan Sindikat Tupai Kelabu
+
+Lapangan kota riuh rendah oleh suara orang, musik dangdut dari pengeras suara, dan sesekali, teriakan kagum melihat bengkuang berbentuk tidak senonoh. Purnomo mendorong onthelnya yang baru diolesi oli ungu melewati kerumunan, sambil memegang wortel oranye di sakunya. Denting dari sepeda itu semakin kencang dan ritmis seiring ia mendekati panggung utama, tempat lobak raksasa Goliath dipamerkan di atas sebuah podium kayu berukir. *Tik-tik-TIK! Tik-tik-TIK!*
+
+Tepat ketika Purnomo tiba di dekat panggung, Bu Retno muncul dari kerumunan, diikuti oleh anggota PAKLOPOTAKASOM yang tampak gugup. "ITU DIA!" teriak Bu Retno, menunjuk Purnomo dengan jari gemetar. "PENJAHATNYA! TANGKAP DIA! DIA MENGGUNAKAN WORTEL ITU UNTUK MENGHIPNOTIS..."
+
+Pada saat yang sama, Profesor Lintang menerobos barisan penonton, mengarahkan Detektor Harmoni Umbi-umbiannya ke arah lobak Goliath. "FREKUENSINYA! SAYA MERASAKANNYA! BASS YANG AGUNG!"
+
+Namun, perhatian Purnomo tertuju pada sepedanya. Denting itu kini begitu keras, hampir seperti alarm. Dan sumbernya bukan dari sepeda itu sendiri, melainkan... dari wortel di sakunya! Wortel itu bergetar hebat, dan denting itu tampaknya merespon sesuatu di dekat podium lobak. Oli ungu Pak Slamet rupanya bukan hanya "membangunkan spirit logam" sepeda, tapi juga bertindak sebagai semacam amplifier atau konduktor untuk getaran halus dari dalam wortel, membuatnya bereaksi kuat terhadap logam tertentu di dekatnya.
+
+Didorong oleh intuisi yang sama sekali tidak birokratis, Purnomo mendekatkan wortel itu ke podium kayu tempat Goliath bertengger. Saat ujung wortel menyentuh sebuah ukiran kecil berbentuk daun di sisi podium, terdengar bunyi *klik* yang jelas. Sebuah panel kecil di podium itu terbuka, memperlihatkan sebuah kompartemen tersembunyi.
+
+Di dalamnya, duduk dengan nyaman, adalah Gnorman si pemancing dan Gneville si pembawa lentera, bersama beberapa kurcaci taman lainnya yang dilaporkan hilang dari kompleks lain. Di samping mereka ada setumpuk kecil biji ek dan sebuah catatan yang ditulis dengan rapi di atas daun kering:
+
+*"Dipinjam untuk keperluan kontemplasi filosofis mengenai eksistensi kurcaci dalam lanskap urban modern. Mohon maaf atas segala keributan. Hormat kami, Sindikat Tupai Kelabu."*
+
+Kerumunan terdiam. Bu Retno membeku dengan mulut ternganga, posternya jatuh lemas. Profesor Lintang menurunkan detektornya, tampak kecewa karena tidak ada ledakan sonik. Pak Sastro tanpa sadar mulai mengukur panjang bayangan podium dengan penggarisnya.
+
+Wortel oranye itu bukanlah artefak mistis atau sumber energi aneh. Ia hanyalah sebuah kunci. Kunci yang sangat spesifik, dibuat entah oleh siapa, yang mekanismenya hanya bisa diaktifkan oleh getaran yang diperkuat oleh kombinasi logam tua onthel Gazelle dan oli cahaya bulan fermentasi kubis Pak Slamet. Pengiriman anonim, denting misterius, festival – semuanya adalah bagian dari rencana rumit... oleh sekelompok tupai.
+
+Purnomo Adi Nugroho menatap kurcaci-kurcaci itu, lalu ke sepeda onthelnya, lalu ke kerumunan yang bingung. Ia menghela napas panjang. Setidaknya, insiden ini mungkin bisa diklasifikasikan di bawah Formulir 14X-Omega: "Gangguan Ketertiban Umum yang Disebabkan oleh Fauna Cerdas dan/atau Sayuran Berperan Ganda". Besok akan menjadi hari yang panjang di kantor. Sindikat Tupai Kelabu, sementara itu, mungkin sudah merencanakan pencurian flamingo plastik berikutnya.
+
+---
+**Illustration:** "An absurdly frantic scene at a bizarre vegetable festival. In the center, a man in a neat but slightly rumpled office shirt (Purnomo) holds a hyper-orange carrot towards a wooden podium holding a giant turnip. The carrot is visibly vibrating. His rusty vintage bicycle next to him seems to hum with purple energy lines, thanks to strange purple oil. An angry middle-aged woman (Bu Retno) is frozen mid-shout, holding a dropped protest sign about gnome theft. An eccentric professor nearby aims a strange contraption made of old radios, colanders, and funnels at the giant turnip. Hidden inside the opened podium compartment are several garden gnomes looking smug, next to a pile of acorns and a note written on a leaf. Squirrels are subtly visible in the background, looking mischievous. Style: Whimsical, detailed, slightly chaotic, reminiscent of intricate European comic art."

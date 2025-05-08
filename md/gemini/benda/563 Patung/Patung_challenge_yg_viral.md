@@ -1,0 +1,58 @@
+# Monumen Kegelisahan Nasional Tak Sengaja
+
+## Awal Mula Sebuah Ketidakjelasan Artistik
+
+Di jantung Taman Entah Berantah, sebuah ruang hijau yang lebih terkenal karena populasi tupai kleptomania-nya daripada keindahan botaninya, berdiri sebuah monumen. Bukan monumen megah penuh elang perkasa atau pahlawan berkuda gagah. Bukan. Ini adalah Patung Pikir Keras Pak Bronto. Pak Bronto sendiri adalah sosok yang sejarahnya hilang ditelan rapat komite perencanaan kota tahun 1978, namun patungnya—seorang pria tambun dengan ekspresi wajah yang bisa diinterpretasikan sebagai kontemplasi mendalam atau sembelit akut, sambil menopang dagu dengan satu tangan—bertahan. Patung itu terbuat dari perunggu imitasi yang mulai menunjukkan bercak-bercak kehijauan mencurigakan, terutama di area lipatan jubah mandi imajinernya. Salah satu detail kecil yang sering luput dari perhatian adalah keretakan halus tepat di bawah ujung jari sang patung yang menempel di dagunya, hasil dari insiden burung merpati yang terlalu antusias beberapa tahun silam.
+
+Kehidupan Pak Bronto versi perunggu ini umumnya tenang. Aktivitas hariannya melibatkan diabaikan oleh para jogger, dijadikan tempat berteduh sementara dari hujan oleh kucing liar, dan sesekali menjadi subjek taruhan remaja mengenai apa sebenarnya yang sedang ia pikirkan ("Pasti mikirin cicilan rumah," tebak seseorang. "Bukan, dia lupa di mana naruh kunci motor," sanggah yang lain). Kedamaian ini, bagaimanapun, seperti banyak kedamaian lainnya, bersifat sementara dan sangat rentan terhadap kebosanan seorang remaja bernama Dimas Aji Pangestu.
+
+Dimas, seorang pemuda yang energinya lebih besar dari daya tahan baterai ponselnya, sedang mengalami fase eks… ah, bukan, maksudnya fase kebosanan akut tingkat kotamadya. Duduk di bangku taman yang lengket secara misterius, ia menggulir linimasa media sosialnya dengan kecepatan yang bisa membuat jari atlet e-sport minder. Tak ada yang menarik. Hanya foto makanan yang difilter berlebihan, kutipan motivasi dari orang yang jelas tak pernah benar-benar termotivasi, dan tentu saja, tantangan-tantangan viral terbaru yang melibatkan menyeimbangkan benda aneh di kepala atau menari dengan gaya yang akan membuat instruktur senam menangis.
+
+"Bosaaan," gumam Dimas pada seekor lalat buah yang kebetulan lewat. Lalat itu tak menjawab, sibuk dengan urusannya sendiri yang mungkin melibatkan mencari buah yang agak terlalu matang. Pandangan Dimas lalu jatuh pada Patung Pak Bronto. Sebuah ide konyol—jenis ide terbaik yang sering lahir dari kebosanan—mulai terbentuk. Ia berdiri, berjalan mendekati patung, lalu meniru posenya. Tapi interpretasi Dimas sedikit melenceng. Alih-alih menopang dagu dengan serius, ia menempelkan kepalan tangannya ke pipi, sedikit mendorongnya ke atas, memberikan ekspresi seperti baru saja menggigit lemon asam sambil mencoba tersenyum sopan. Ia mengambil beberapa foto selfie, memilih yang paling aneh, lalu mengunggahnya dengan tagar impulsif: `#PosePakBrontoNahanKetawa`.
+
+Dimas tak berharap banyak. Mungkin dapat beberapa 'like' dari teman-temannya yang sama bosannya. Ia lalu kembali ke aktivitas menggulir linimasa, tak menyadari bahwa ia baru saja melempar kerikil kecil ke kolam tenang ketidakpedulian publik, yang entah bagaimana akan menciptakan tsunami absurditas digital.
+
+## Wabah Pose dan Kepanikan Birokrasi
+
+Dalam hitungan jam, sesuatu yang aneh terjadi. Tagar `#PosePakBrontoNahanKetawa` mulai menyebar. Bukan karena pose Dimas sangat lucu atau orisinal, tapi karena algoritma media sosial bekerja dengan cara yang hanya dipahami oleh dirinya sendiri dan mungkin beberapa teknisi yang sudah menyerah mencoba memahaminya. Orang-orang mulai meniru pose Dimas, bukan pose asli Pak Bronto. Variasi pun bermunculan: ada yang melakukannya sambil naik sepeda roda satu, ada yang melakukannya di tengah rapat penting (dan dipecat), ada yang mencoba melakukannya bersama kucing peliharaan mereka (dengan hasil cakaran).
+
+Situasi memanas ketika Mbak Seruni Kilau, seorang *influencer* gaya hidup yang spesialisasinya adalah menemukan makna mendalam pada hal-hal sepele, menemukan tagar tersebut. "Teman-teman berkilau!" tulisnya di unggahan terbarunya, disertai foto dirinya melakukan pose Pak Bronto versi Dimas dengan latar belakang air terjun buatan di mal mewah. "Ini bukan sekadar pose, ini adalah *mindful stillness with a cheeky twist*! Sebuah cara untuk merangkul kekikukan batin kita sambil tetap terlihat *fabulous*. Mari kita rayakan ketidaksempurnaan kita dengan #PosePakBrontoNahanKetawa! Jangan lupa pakai serum pencerah terbaru saya, diskon 10% dengan kode SERUNIGLOW!"
+
+Kontribusi Mbak Seruni mengubah tantangan konyol menjadi fenomena budaya pop instan. Tagar itu menjadi trending topic nasional. Berita TV meliputnya. Perusahaan mulai mencoba menggunakannya untuk iklan (sebuah merek obat maag mencoba mengklaim pose itu adalah ekspresi orang yang menahan sakit lambung, sebelum ditarik karena protes publik).
+
+Ketenaran mendadak Patung Pak Bronto ini tidak luput dari perhatian birokrasi kota. Tepatnya, Kantor Dinas Tata Ruang, Pertamanan, dan Urusan Benda-Benda Tak Bergerak Lainnya (DTRP UBTBL). Di dalam kantor yang diterangi lampu neon berdengung itu, duduklah Bapak Purnomo Wibisono, Kepala Seksi Urusan Benda Diam dan Ketenangan Publik. Bapak Purnomo adalah pria yang hidupnya diatur oleh formulir, memo internal, dan ketakutan kronis terhadap penyimpangan prosedur.
+
+"Apa ini?!" seru Bapak Purnomo pada stafnya, Jarwo, sambil menunjuk layar komputernya yang menampilkan kompilasi video orang-orang melakukan Pose Pak Bronto. "Kenapa aset kota kita—Kode Inventaris PK.TBR.001/PB—dijadikan bahan lelucon nasional? Apa kata Peraturan Daerah Nomor 7 Tahun 2003 tentang Ketertiban Umum dan Estetika Lingkungan?"
+
+Jarwo, yang lebih sibuk mencoba memenangkan lelang online miniatur kereta api langka, hanya mengangkat bahu. "Kayaknya cuma viral sesaat, Pak. Nanti juga hilang."
+
+"Hilang? Viral?" Bapak Purnomo menggebrak meja, membuat tumpukan formulir bergetar. "Ini anarki digital! Kita harus bertindak! Siapkan surat edaran! Bentuk tim investigasi! Kita perlu tahu siapa yang memulai ini! Apa motifnya? Apakah ini upaya terselubung untuk mengkritik kebijakan parkir baru?"
+
+Bapak Purnomo menghabiskan tiga hari berikutnya menyusun memo setebal 15 halaman berjudul "Tindakan Penertiban Terhadap Eksploitasi Visual Aset Publik Statis Non-Monetari Melalui Platform Media Digital." Memo itu penuh dengan jargon birokrasi yang rumit dan referensi ke pasal-pasal peraturan yang tidak relevan. Ia mengirimkannya ke semua departemen terkait, yang sebagian besar langsung mengarsipkannya di folder "Baca Nanti (Artinya Tidak Akan Pernah Dibaca)".
+
+Sementara Bapak Purnomo sibuk berperang melawan tren dengan senjata kertas dan tinta, kegilaan di luar terus berlanjut. Orang-orang mulai berziarah ke Taman Entah Berantah untuk berfoto langsung dengan sang inspirator perunggu. Situasi menjadi sedikit tidak terkendali ketika sekelompok mahasiswa seni performans mencoba "berdialog" dengan patung dengan cara membacakan puisi tentang kecemasan eksis… ah, bukan, kecemasan memilih jurusan, sambil melakukan pose itu secara bergantian. Satpam taman, Pak Ujang, yang biasanya hanya berurusan dengan tupai pencuri kacang, mulai merasa stres.
+
+## Dagu yang Jatuh dan Puncak Kegilaan
+
+Puncak absurditas terjadi pada suatu sore yang mendung. Taman dipenuhi pengunjung yang ingin mengabadikan momen bersama Pak Bronto. Di tengah kerumunan itu, Bapak Purnomo Wibisono datang, membawa map tebal berisi salinan Perda dan memo terbarunya, berniat untuk membacakan peringatan resmi kepada kerumunan—atau mungkin kepada patung itu sendiri, ia belum memutuskan.
+
+Tepat ketika Bapak Purnomo mengambil napas untuk memulai pidatonya ("Saudara-saudara sebangsa dan setanah air, dan Anda, Aset Kota PK.TBR.001/PB..."), seekor burung dara dengan koordinasi yang buruk mendarat dengan keras di kepala Pak Bronto. Getarannya, ditambah dengan kelembaban udara dan stres material selama bertahun-tahun, akhirnya membuat bagian kecil dari dagu perunggu imitasi itu—tepat di bawah jari yang retak—patah dan jatuh ke tanah dengan bunyi 'plink' yang nyaris tak terdengar di tengah keriuhan.
+
+Keheningan sesaat menyelimuti kerumunan. Lalu, seseorang—mungkin Dimas yang kebetulan ada di sana lagi, atau mungkin Mbak Seruni yang sedang live-streaming—berteriak, "Lihat! Pak Bronto ganti pose! Dia *drop the chin*!"
+
+Dalam sekejap, interpretasi baru lahir. Pak Bronto tidak hanya menahan tawa, dia sekarang secara aktif *melepaskan* sesuatu. beban? Kecemasan? Atau mungkin hanya sepotong dagu? Tak penting. Lahirlah tagar baru: `#PakBrontoChinDropChallenge`. Tantangan baru ini melibatkan melakukan pose awal, lalu secara dramatis menjatuhkan tangan (atau benda lain) seolah-olah melepaskan beban berat.
+
+Bagi Bapak Purnomo, ini adalah pukulan terakhir. Logika birokrasinya tidak mampu memproses bagaimana sebuah patung yang rusak bisa dianggap sebagai evolusi tantangan viral. Kewarasannya, yang sudah tipis seperti kertas formulir rangkap tiga, akhirnya robek.
+
+"TIDAAAK!" raungnya, menerobos kerumunan menuju patung. "Ini pelanggaran! Pasal 12 Ayat 4b! Modifikasi aset tanpa izin! Akan saya segel!"
+
+Dalam kepanikannya, ia tidak melihat tongkat selfie yang tergeletak di tanah, dijatuhkan oleh seseorang yang terlalu sibuk melakukan Chin Drop Challenge. Kaki Bapak Purnomo tersandung. Ia terhuyung ke depan, mencoba menjaga keseimbangan, tangannya secara refleks terangkat ke pipi dalam posisi yang—oh, ironi kosmik—sangat mirip dengan `#PosePakBrontoNahanKetawa` versi Dimas.
+
+Dan di situlah ia membeku selama sepersekian detik, tepat di depan Patung Pak Bronto yang kini sedikit ompong di bagian dagu. Kilatan kamera dari ponsel dan wartawan yang kebetulan meliput kegilaan itu menyala serempak. Momen itu—seorang birokrat panik yang secara tidak sengaja melakukan pose viral di depan patung yang menjadi sumber kekacauan—terabadikan selamanya.
+
+Foto Bapak Purnomo menjadi meme instan, melampaui popularitas tantangan itu sendiri. Ia dijuluki "Bapak Birokrat Nahan Stres". Karirnya di Dinas Tata Ruang, Pertamanan, dan Urusan Benda-Benda Tak Bergerak Lainnya berakhir tragis (ia dipindahkan ke bagian pengarsipan gudang bawah tanah), tapi ia memperoleh ketenaran internet yang singkat dan membingungkan.
+
+Tren #PakBrontoChinDropChallenge mereda seminggu kemudian, digantikan oleh tantangan baru yang melibatkan menyusun kaos kaki berdasarkan warna dan tingkat kebolongan. Patung Pak Bronto kembali ke ketidakjelasan relatifnya, meskipun kini dengan dagu yang sedikit sumbing, sebuah pengingat permanen akan minggu ketika ia secara tidak sengaja membuat seluruh kota kehilangan akal sehatnya. Taman Entah Berantah kembali tenang, kecuali suara tupai yang masih saja mencuri barang-barang kecil yang berkilau. Dan Pak Bronto? Ia terus berpikir keras, atau mungkin hanya menahan sembelit, tak peduli pada dunia digital yang fana.
+
+---
+**Illustration:** "A slightly panicked, middle-aged Indonesian bureaucrat in a formal shirt, accidentally frozen mid-stumble in the ridiculous '#PosePakBrontoNahanKetawa' (fist pushing cheek up, awkward smile), standing directly in front of a slightly chipped, constipated-looking bronze statue of a man also holding its chin. Flashes from surrounding phone cameras illuminate the scene in a chaotic park setting. The statue has a noticeable small chip on its chin. Whimsical, slightly satirical style."

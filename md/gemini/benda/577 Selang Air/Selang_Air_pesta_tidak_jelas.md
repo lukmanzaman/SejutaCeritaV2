@@ -1,0 +1,90 @@
+# Hari Ketika Aspal Bernyanyi Balada
+
+Renggo Purbawisesa adalah pria yang mendekati usia paruh baya dengan antusiasme seekor siput yang baru saja menerima surat tilang karena parkir di zona fotosintesis terlarang. Hidupnya, sejujurnya, lebih banyak dihabiskan untuk memastikan tumpukan kertas di mejanya tersusun rapi berdasarkan tingkat kebajikannya (kertas memo penting di atas, tagihan di tengah, undangan reuni SMA paling bawah, di bawah tekanan psikologis berat) daripada benar-benar *mengalami* sesuatu yang layak diceritakan ulang tanpa tambahan efek suara dramatis atau kebohongan putih kecil. Pekerjaannya sebagai Penilai Konsistensi Kekenyalan Produk Berbasis Tapioka di PT Tepung Jaya Sentosa jarang sekali menawarkan kejutan, kecuali mungkin hari ketika mesin penggiling tiba-tiba memutuskan untuk memproduksi kerupuk berbentuk peta provinsi Kalimantan Timur secara presisi yang mengkhawatirkan.
+
+Namun, pada suatu Selasa pagi yang kelabunya setara dengan semangat kerja Renggo, sebuah anomali mendarat di kotak suratnya yang sudah reyot dan sedikit miring ke kiri (kemiringan yang, menurut Renggo, mencerminkan kondisi politik negara secara umum). Itu adalah sebuah amplop berwarna ungu terong yang tidak biasa, tanpa perangko, hanya cap lilin berbentuk tanda tanya terbalik. Di dalamnya, secarik kartu tebal dengan tulisan tangan meliuk-liuk yang elegan namun sulit dibaca mengundangnya ke sebuah "Perayaan Momentum Aliran Serentak" di Perumahan Taman Asteroid Blok Z No. π. Waktu: Pukul 14:00 tepat, hari ini. Kode Busana: Kasual Basah (disarankan). Catatan kaki kecil di bagian paling bawah, ditulis dengan tinta yang nyaris tak terlihat, berbunyi: "Diharapkan membawa kontribusi personal berupa aliran kontinu yang signifikan namun terkendali."
+
+Renggo membaca ulang catatan itu lima kali. "Aliran kontinu yang signifikan namun terkendali?" gumamnya pada kucing tetangga yang kebetulan sedang menjilati antena TV-nya dengan ekspresi kritis. Kucing itu hanya mendengus, jelas tidak terkesan dengan dilema semantik Renggo. Apa maksudnya? Apakah ini semacam metafora filosofis? Sumbangan ide? Pidato motivasi tentang pentingnya menjaga saluran pembuangan tetap lancar? Atau... jangan-jangan... harfiah?
+
+Pikiran Renggo berkelana. Dia tidak punya banyak "aliran kontinu" dalam hidupnya, kecuali mungkin aliran keluhan konstan tentang harga bawang merah atau siklus berita televisi yang itu-itu saja. Tapi kata "kontribusi personal" dan "signifikan" membuatnya berpikir lebih keras. Dia melihat ke sudut garasi, tempat sebuah benda pusaka keluarga teronggok, sedikit berdebu namun penuh martabat. Itu adalah selang air taman berwarna jingga menyala sepanjang tiga puluh meter, warisan dari Nenek Buyut Mirna, seorang wanita legendaris yang konon kebunnya menghasilkan terong berbentuk mirip anggota dewan terhormat (lengkap dengan ekspresi sedikit bingung) dan cabai yang tingkat kepedasannya bisa digunakan untuk meluncurkan roket kecil ke orbit rendah Bumi. Selang itu tebal, kokoh, dan memiliki nosel kuningan yang berat dengan ukiran pola geometris aneh yang tidak seorang pun di keluarga bisa mengidentifikasinya.
+
+"Mungkin ini?" pikir Renggo. Selang air jelas menyediakan aliran kontinu. Dan warnanya yang jingga menyala jelas signifikan. Terkendali? Yah, selama kerannya tidak dibuka penuh dan tidak ada anjing liar yang mencoba mengunyahnya, seharusnya terkendali. Keputusan dibuat. Dengan tekad seorang martir yang akan menghadiri rapat komite sukarela, Renggo membersihkan selang jingga itu, menggulungnya dengan hati-hati, dan mengikatnya dengan tali rafia berwarna pelangi (satu-satunya tali yang ia temukan).
+
+## Perjalanan Menuju Ketidakpastian Geometris
+
+Perumahan Taman Asteroid Blok Z No. π bukanlah tempat yang muncul di peta kota standar, atau bahkan di aplikasi peta digital yang paling canggih sekalipun (yang biasanya bisa menemukan warung pecel lele tersembunyi di gang buntu). Renggo harus bertanya pada tiga tukang ojek berbeda, seorang penjual balon gas helium yang berbicara hanya dalam bentuk pantun, dan seorang wanita tua yang sedang menyapu debu kosmik dari trotoar sebelum akhirnya mendapatkan petunjuk arah yang samar-samar masuk akal ("Ikuti saja jalan yang aspalnya bernyanyi balada sumbang, nanti belok kiri di persimpangan tempat lampu lalu lintas menunjukkan warna ultraviolet, lalu cari rumah yang pagarnya terbuat dari garpu tala raksasa").
+
+Anehnya, petunjuk itu akurat. Jalanan menuju perumahan itu memang mengeluarkan melodi lirih yang tidak harmonis, seolah aspalnya sedang mencoba menyanyikan lagu kenangan masa muda yang gagal. Lampu lalu lintas di persimpangan benar-benar memancarkan cahaya ungu gelap yang membuat gigi Renggo terasa sedikit ngilu. Dan benar saja, di ujung jalan buntu yang bentuknya seperti simpul pretzel, berdirilah Perumahan Taman Asteroid.
+
+Tempat itu lebih aneh dari deskripsinya. Rumah-rumah di sana tampaknya menentang hukum fisika dan selera arsitektur yang baik. Ada rumah berbentuk dodekahedron tidak sempurna, yang lain seperti tumpukan kubus yang dilem sembarangan, dan beberapa tampak melengkung dengan cara yang membuat mata pusing. Nomor rumah tidak menggunakan angka biasa, melainkan simbol matematika kompleks, konstanta fisika, atau hieroglif Mesir yang tampak mencurigakan modern. Rumah Blok Z No. π sendiri berbentuk trapesium terbalik dengan atap kerucut yang miring tajam, dicat warna krem membosankan yang kontras dengan keanehan bentuknya. Pagarnya memang terbuat dari garpu tala raksasa yang berdengung lembut jika angin bertiup dari arah yang tepat.
+
+Yang lebih aneh lagi adalah pemandangan di depan rumah No. π. Puluhan, mungkin ratusan, selang air berbagai warna, ukuran, dan bahan menjulur dari segala arah menuju rumah itu. Ada selang hijau klasik, selang biru transparan, selang kuning spiral, bahkan beberapa selang hitam industri yang tebalnya seukuran lengan orang dewasa. Mereka merayap melintasi halaman rumput (yang rumputnya berwarna biru langit), masuk melalui jendela-jendela (yang bentuknya segitiga sama kaki), menyelinap di bawah pintu (yang tidak memiliki gagang), dan bahkan menghilang ke dalam lubang ventilasi atap. Pemandangan itu seperti pesta ulang tahun gurita mekanik yang lepas kendali.
+
+Renggo menelan ludah, memegang gulungan selang jingganya lebih erat. Ini jelas bukan pertemuan klub filateli.
+
+## Di Dalam Labirin Basah Kebingungan
+
+Pintu depan rumah No. π terbuka sedikit dengan derit protes. Renggo menyelinap masuk, dan disambut oleh pemandangan yang lebih membingungkan. Interior rumah itu luas, tapi terasa sesak oleh kerumunan orang yang berdiri canggung, masing-masing memegang ujung selang air mereka sendiri dengan ekspresi campuran antara kebingungan, kewajiban sosial, dan sedikit ketakutan kalau-kalau mereka salah membawa jenis selang. Tidak ada musik, tidak ada makanan ringan di meja (hanya beberapa mangkuk kosong yang tampak curiga), tidak ada minuman selamat datang. Satu-satunya suara adalah simfoni gemericik air yang berasal dari puluhan selang yang terhubung ke berbagai titik di dinding, lantai, dan bahkan langit-langit. Beberapa selang tampak tersambung ke stopkontak listrik (yang semoga saja hanya dekoratif), yang lain ke vas bunga keramik, dan satu selang merah muda bahkan terlihat masuk ke dalam lubang speaker stereo antik.
+
+Udara terasa lembap, beraroma aneh—campuran antara lumut basah, pengharum ruangan lavender murahan, dan ozon samar seperti setelah badai petir dalam ruangan. Lantainya dilapisi ubin berpola geometris kompleks yang membuat Renggo merasa sedikit mual jika menatapnya terlalu lama. Pola itu tampak seperti denah sesuatu, tapi terlalu rumit dan acak untuk dipahami sekilas.
+
+Renggo mencoba mendekati seorang wanita paruh baya berambut ungu terang yang sedang memegang selang berwarna perak berkilauan dengan sikap defensif. "Permisi, Bu," sapa Renggo sehalus mungkin. "Apakah Ibu tahu... eh... inti dari perayaan ini?"
+
+Wanita itu menoleh, matanya menyipit curiga pada selang jingga Renggo. "Inti? Tentu saja menyulam, Nak," jawabnya dengan nada sedikit menghakimi. "Lihat simpul Prancis saya ini?" Dia menunjuk ujung selangnya yang memang diikat dengan simpul rumit. "Butuh tekanan air yang pas agar benang... maksud saya, aliran... tidak kusut. Saya Bu Laksmi, dari Klub Penyulam Selang Dinamis 'Serat Air'. Anda baru?"
+
+Renggo mengerjap. "Penyulam selang?"
+
+"Jangan bilang Anda datang tanpa membawa pola?" Bu Laksmi tampak tersinggung. "Ini pertemuan tingkat lanjut, lho. Kami sedang mencoba teknik *macramé* hidrolik."
+
+Sebelum Renggo bisa mengklarifikasi bahwa dia lebih sering berurusan dengan kekenyalan tapioka daripada *macramé*, seorang pria kurus berkacamata tebal menyela. "Omong kosong, Laksmi! Ini jelas audisi untuk iklan deterjen 'Buih Samudera'! Mereka mencari demonstrasi kekuatan pembersih tekanan tinggi. Saya Joned," katanya sambil mengulurkan tangan yang basah. "Saya membawa selang dengan nosel busa terintegrasi. Inovatif, kan?"
+
+Renggo hanya bisa mengangguk kaku. Dia mulai berkeliling, mencoba mencari petunjuk lain. Setiap orang yang dia ajak bicara memiliki teori berbeda. Ada yang mengira ini adalah eksperimen fisika fluida skala besar, pertemuan rahasia komunitas pemadam kebakaran sukarela, ritual pemanggilan dewa pipa ledeng kuno, atau bahkan (ini dari seorang pemuda berambut hijau neon) peluncuran produk minuman energi terbaru yang disalurkan langsung melalui selang. Tidak ada yang tahu siapa penyelenggaranya. Undangan datang begitu saja, misterius dan mendesak.
+
+Renggo memperhatikan detail-detail kecil. Pola ubin di lantai, jika dilihat dari sudut tertentu, tampak membentuk diagram alir yang sangat kompleks, bercabang ke seluruh ruangan. Ada dengungan listrik frekuensi rendah yang samar datang dari arah yang tidak jelas, mungkin basement. Dan di salah satu dinding, tersembunyi di balik tirai beludru hijau lumut, ada panel kontrol aneh dengan banyak tombol tanpa label dan layar kecil yang hanya menampilkan pesan "Menunggu Inisiasi Aliran Optimal". Ini semua terasa seperti petunjuk, tapi tersembunyi di depan mata, maknanya kabur oleh absurditas situasi.
+
+## Bencana Hidrolik Tak Terhindarkan
+
+Kekacauan dimulai ketika seorang pria bertubuh besar dengan kumis melintang—yang tampaknya percaya ini adalah kompetisi binaraga menggunakan tekanan air—mencoba menyambungkan selang industrinya ke sebuah keran besar berlabel "DARURAT: JANGAN DIPUTAR KECUALI ANDA TAHU BETUL APA YANG ANDA LAKUKAN (DAN KAMI RAGU ANDA TAHU)". Tentu saja, dia memutarnya. Dengan kekuatan penuh.
+
+Hasilnya bisa ditebak, dan sama sekali tidak terkendali.
+
+Terdengar suara gemuruh dari dalam dinding, diikuti oleh lonjakan tekanan air yang masif. Selang-selang di seluruh ruangan mulai menggeliat seperti ular kesetrum. Nosel-nosel lepas, menyemprotkan air ke segala arah dengan kekuatan jet pemotong baja. Bu Laksmi menjerit ketika simpul Prancis hidroliknya meledak, menyemprotkan pola air abstrak ke langit-langit. Selang busa Pak Joned mulai mengeluarkan busa dalam jumlah industrial, dengan cepat mengisi sebagian ruangan dengan gelembung beraroma jeruk nipis palsu.
+
+Orang-orang panik. Ada yang mencoba mematikan keran utama (tidak berhasil, keran itu sekarang macet). Ada yang terpeleset di lantai yang semakin licin. Ada yang menggunakan selang mereka sebagai perisai darurat, menciptakan perang air skala kecil yang tidak disengaja. Furnitur mulai bergeser, didorong oleh arus air yang tak menentu. Mangkuk-mangkuk kosong di meja kini terisi air, meluap, dan mulai berputar-putar seperti wahana taman bermain mini.
+
+Di tengah kekacauan basah itu, Renggo Purbawisesa, penilai kekenyalan tapioka yang biasanya menghindari segala bentuk drama, tiba-tiba merasakan panggilan takdir. Atau mungkin hanya cipratan air dingin di wajahnya yang menyadarkannya. Dia melihat selang jingga pusakanya, yang masih tergulung rapi di tangannya. Dia teringat ukiran aneh di nosel kuningan itu. Pola geometris yang sama persis dengan bagian tengah diagram alir di ubin lantai!
+
+Dan dia teringat catatan di balik undangannya, yang sempat dia abaikan karena tintanya hampir tak terlihat. Ketika beberapa tetes air dari langit-langit jatuh ke kartu itu, tulisan baru muncul: "Target Utama: Reseptor Aliran Sentral Omega. Hanya kompatibel dengan Konduktor Seri M-78 Jingga."
+
+Seri M-78 Jingga? Nenek Buyut Mirna tidak pernah menyebutkan nama seri. Tapi selangnya jelas jingga. Dan ukiran itu...
+
+## Simfoni Aspal dan Origami Rumah
+
+Dengan tekad baru, Renggo mulai bergerak melawan arus (secara harfiah). Dia melihat panel kontrol yang tadi tersembunyi di balik tirai. Di tengah panel itu, ada sebuah lubang bundar seukuran nosel selangnya, dengan ukiran yang cocok. Itulah Reseptor Aliran Sentral Omega.
+
+Dia harus mencapainya. Melewati orang-orang yang panik, genangan air setinggi mata kaki, dan semburan busa deterjen. Dia menggunakan selangnya seperti tali panjat, mengaitkannya ke lampu gantung (yang anehnya sangat kokoh) untuk menyeberangi area yang paling licin. Dia mengarahkan semprotan kecil dari noselnya untuk membubarkan awan busa yang menghalangi pandangan. Dia bahkan sempat melakukan manuver menghindar akrobatik (yang membuatnya terkejut sendiri) dari semprotan liar selang hitam industri.
+
+Akhirnya, basah kuyup dan terengah-engah, dia mencapai panel kontrol. Dengan tangan gemetar, dia memasukkan nosel kuningan selang jingganya ke dalam Reseptor Aliran Sentral Omega. Cocok sempurna.
+
+Dia ragu sejenak. Apa yang akan terjadi? Apakah ini akan menghentikan kekacauan? Atau malah memperburuknya? Dia teringat wajah Nenek Buyut Mirna di foto lama, tersenyum misterius di samping terong berbentuk anggota dewan. Dengan mengangkat bahu filosofis, Renggo membuka keran di pangkal selangnya. Tidak terlalu kencang, hanya aliran kontinu yang signifikan namun terkendali.
+
+Untuk sesaat, tidak terjadi apa-apa. Lalu, dengungan frekuensi rendah di rumah itu meningkat menjadi getaran yang terasa di tulang. Layar kecil di panel kontrol berkedip hidup, menampilkan kata: "Inisiasi Berhasil. Memulai Sekuens Pelipatan Harmonik."
+
+Gemericik air dari selang-selang lain tiba-tiba berhenti. Keheningan yang aneh menyelimuti ruangan, hanya dipecahkan oleh suara aliran air dari selang jingga Renggo yang masuk ke panel. Kemudian, rumah itu mulai bergerak.
+
+Dinding-dinding bergeser. Lantai miring. Langit-langit melipat ke bawah. Bukan dengan kekerasan, tapi dengan presisi mekanis yang anggun, seperti origami raksasa yang sedang dirakit oleh tangan tak terlihat. Rumah trapesium terbalik itu mulai melipat dirinya sendiri mengikuti pola geometris yang rumit. Para tamu yang basah kuyup hanya bisa menatap dengan mulut ternganga, terlalu kaget untuk panik lebih lanjut. Beberapa bagian rumah melipat keluar, beberapa ke dalam, menciptakan bentuk baru yang aneh dan indah, seperti kristal arsitektural yang mustahil.
+
+Ketika proses pelipatan selesai, rumah itu telah berubah menjadi sesuatu yang sama sekali berbeda: sebuah struktur polihedron kompleks yang berkilauan samar di bawah cahaya sore yang mulai redup. Semua selang lain kini menjulur keluar dari struktur baru itu seperti antena aneh. Dan dari puncak struktur itu, terdengar suara... musik. Bukan musik biasa, tapi rangkaian nada harmonik yang dalam dan resonan, mirip dengan balada sumbang yang dinyanyikan aspal di jalan tadi, tapi kini sempurna dan agung.
+
+Aliran air dari selang Renggo melambat dan berhenti. Layar panel kontrol kini menampilkan pesan: "Siklus Selesai. Kalibrasi Ulang dalam 364 Hari Standar."
+
+Pintu (yang sekarang berbentuk jajaran genjang) terbuka dengan desisan lembut. Para tamu, masih basah dan bingung, mulai keluar satu per satu ke halaman rumput biru langit. Mereka saling pandang, tidak yakin harus berkata apa. Bu Laksmi tampak kecewa karena teknik *macramé* hidroliknya terinterupsi. Pak Joned bergumam tentang potensi iklan yang luar biasa jika saja dia membawa kamera tahan air.
+
+Renggo Purbawisesa berdiri di luar, memandang struktur baru yang tadinya adalah rumah No. π, sambil memegang selang jingga pusakanya. Dia tidak tahu apakah dia baru saja menyelamatkan situasi atau hanya menyelesaikan langkah terakhir dari sebuah ritual yang sama sekali tidak dia pahami. Apakah ini semacam proyek seni instalasi interaktif? Eksperimen energi alternatif berbasis tekanan air? Markas rahasia perkumpulan penyuka geometri aneh? Atau memang cara Nenek Buyut Mirna menumbuhkan sayuran berbentuk unik?
+
+Dia melihat ke jalanan. Aspal itu kini diam, tidak lagi bernyanyi. Mungkin musik tadi adalah tujuan sebenarnya? Atau mungkin tujuannya adalah untuk membuat sekelompok orang asing basah kuyup bersama-sama setahun sekali? Jawabannya terasa mengapung di udara lembap, sama sulit dipahaminya seperti ukiran di nosel selangnya.
+
+Sambil menggulung selang jingganya dengan hati-hati, Renggo hanya punya satu pikiran jernih: "Lain kali, aku pasti akan membawa handuk. Dan mungkin pelampung." Dia berjalan pulang, meninggalkan Perumahan Taman Asteroid yang kini sunyi kecuali dengungan lembut garpu tala raksasa di pagarnya, merasa hidupnya mungkin tidak lagi sedatar permukaan triplek yang baru diamplas. Mungkin sedikit lebih... bergelombang. Dan basah.
+
+---
+**Illustration:** "An absurdly chaotic scene inside a strangely shaped house (trapezoidal with a conical roof). Dozens of colorful water hoses snake across the floor, walls, and ceiling, spraying water and foam everywhere. People in damp, mismatched casual clothes are reacting with comical panic and confusion – one woman tries to knit with a water hose, a man slips on a puddle, another shields himself with a lampshade. In the center, a middle-aged man (Renggo) in slightly damp office attire triumphantly connects a bright orange garden hose to a bizarre control panel on the wall labeled 'Ω'. The house itself seems to be subtly vibrating or shifting shape. Style: Whimsical, detailed, slightly cartoonish like a bizarre invention schematic gone wrong, reminiscent of Heath Robinson contraptions."

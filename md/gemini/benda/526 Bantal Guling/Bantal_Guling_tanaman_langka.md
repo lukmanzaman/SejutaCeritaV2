@@ -1,0 +1,76 @@
+# Hikayat Bantal Beraroma Fajar dan Bunga Misterius
+
+Di kota Kembangkepala, sebuah tempat yang letaknya selalu luput dari peta paling detail sekalipun (konon karena kartografernya selalu tertidur saat mencoba menandainya), hiduplah seorang pensiunan pemoles awan bernama Pak Sastro Lunglai. Kehidupannya berjalan lambat, senyap, dan agak miring, mirip menara jam kota yang entah kenapa dibangun dengan kemiringan tiga derajat ke arah barat daya. Satu-satunya Konstanta dalam hidup Pak Sastro adalah Guling Gandrung, sebuah bantal guling pusaka keluarga yang bentuknya sudah tidak silindris lagi, melainkan lebih mirip ubi jalar raksasa yang kelelahan. Guling Gandrung bukan bantal guling biasa; ia memancarkan aroma samar fajar di pegunungan teh dan konon bisa berkomunikasi melalui tingkat keempukannya yang fluktuatif.
+
+## ## Warisan Empuk dan Kegelisahan Sandal
+
+Pak Sastro mewarisi Guling Gandrung dari buyutnya, seorang filsuf tidur siang yang terkenal karena kemampuannya menjelaskan teori relativitas melalui dengkuran. Sejak saat itu, Guling Gandrung menjadi teman setianya. Hubungan mereka begitu erat hingga tetangga sering berbisik, "Pak Sastro itu kalau tidak memeluk Guling Gandrung, jalannya jadi tidak simetris." Tentu saja, ini hiperbola. Pak Sastro memang selalu sedikit tidak simetris, bahkan saat memeluk guling kesayangannya itu.
+
+Namun, ada satu hal yang mengganggu tidur Pak Sastro, sebuah kegelisahan laten yang mencegahnya mencapai nirwana lelap: posisi sandal jepitnya di samping tempat tidur. Baginya, sandal jepit *harus* berada dalam posisi paralel sempurna. Sedikit saja salah satu sandal menjorok ke depan atau miring beberapa derajat, tidurnya akan dipenuhi mimpi tentang trapesium yang mengejar-ngejar atau garis lurus yang menolak bertemu di ujung cakrawala. Kegelisahan sandal ini, meski terdengar sepele bagi penduduk Kembangkepala yang lebih sibuk memikirkan kenapa hujan kadang turun ke atas, adalah drama personal bagi Pak Sastro. Guling Gandrung, dengan keempukannya yang simpatik, hanya bisa menghela napas kapas secara internal.
+
+Guling Gandrung sendiri memiliki sejarah yang, jika ditulis, akan lebih tebal dari buku telepon Kembangkepala (yang hanya berisi tiga nomor: kantor walikota, toko kelontong Bu Rumi, dan nomor darurat untuk konsultasi mimpi buruk). Isiannya konon bukan kapuk biasa, melainkan campuran langka bulu angsa pemalu, serat awan kumulonimbus yang sudah dipensiunkan, dan sedikit debu bintang jatuh yang dikumpulkan saat gerhana bulan parsial. Kombinasi inilah yang memberinya aroma fajar dan kemampuan semi-sadar yang misterius itu. Ia tidak punya mulut, tapi Pak Sastro bersumpah ia bisa merasakan saat Guling Gandrung sedang senang (lebih empuk dan hangat) atau sedikit kesal (agak kaku dan dingin).
+
+## ## Kedatangan Sang Botanis Eksentrik
+
+Suatu hari, kedamaian Kembangkepala yang relatif (jika Anda mengabaikan suara misterius mirip orang meniup trombon dari selokan setiap Selasa ketiga) terusik oleh kedatangan Profesor Agnimaya Pelangi. Beliau adalah seorang botanis ternama—atau setidaknya, *pernah* ternama sebelum insiden "Anggrek Bernyanyi" yang membuatnya dilarang menghadiri konferensi botani internasional selama lima tahun. Profesor Pelangi datang dengan kacamata berlensa tebal yang bisa berubah warna sesuai suasana hatinya (saat itu berwarna jingga antusias), sebuah jaring penangkap kupu-kupu berukuran industrial, dan tekad membara untuk menemukan tanaman paling legendaris: *Kembang Kepompong Senyap*.
+
+Menurut catatan kuno yang ia temukan terselip di dalam buku resep kue lapis (halaman tentang cara membuat adonan paling kenyal), Kembang Kepompong Senyap adalah bunga efemeral yang hanya tumbuh di habitat yang sangat spesifik: sebuah bantal guling dengan aura kedamaian tertentu, dan hanya mekar ketika pemeluk bantal tersebut mencapai kondisi tidur REM fase ketujuh yang sempurna, bebas dari segala bentuk kecemasan—termasuk kecemasan tentang posisi sandal jepit. Bunga ini konon memiliki kelopak transparan yang berkilauan seperti cahaya bulan disaring melalui jeli, dan mengeluarkan aroma ketenangan universal (atau, menurut catatan kaki yang ditulis dengan pensil, aroma teh melati yang baru diseduh).
+
+"Saya menciumnya!" seru Profesor Pelangi saat pertama kali menginjakkan kaki di depan rumah Pak Sastro, hidungnya berkedut-kedut seperti kelinci yang mencium diskon wortel. "Aroma kedamaian primordial... bercampur dengan sedikit aroma kamper dan... sandal jepit?"
+
+Pak Sastro, yang sedang mencoba menyapu daun kering dengan sapu lidi yang lebih mirip karya seni instalasi daripada alat kebersihan, hanya menatap bingung. Guling Gandrung, yang kebetulan sedang dijemur di teras, tampak sedikit mengembang—mungkin karena tersanjung, atau mungkin hanya karena terkena sinar matahari.
+
+## ## Observasi Ilmiah Terhadap Tidur Siang
+
+Profesor Pelangi, dengan pesona eksentrik dan surat izin penelitian yang dicetak di atas daun lontar sintetis, berhasil meyakinkan Pak Sastro untuk menjadi subjek penelitiannya. "Demi ilmu pengetahuan, Pak Sastro! Dan mungkin secangkir teh yang benar-benar menenangkan jiwa!" bujuknya.
+
+Maka dimulailah serangkaian observasi ilmiah yang semakin hari semakin absurd. Profesor Pelangi memasang berbagai sensor di kamar Pak Sastro: alat pengukur gelombang otak yang disamarkan sebagai hiasan dinding berbentuk ikan mas koki, mikrofon super sensitif untuk menangkap frekuensi dengkuran, bahkan kamera termal untuk memetakan distribusi kehangatan Guling Gandrung saat dipeluk.
+
+Setiap pagi, Profesor Pelangi akan menganalisis data semalam suntuk dengan grafik dan diagram yang rumit. "Menarik!" gumamnya suatu pagi. "Tadi malam, pada pukul 02:17, terjadi lonjakan aktivitas otak di lobus parietal kanan Pak Sastro, bersamaan dengan penurunan suhu Guling Gandrung sebesar 0,03 derajat Celcius. Saya curiga ini momen krusial... mungkin berhubungan dengan sandal?"
+
+Pak Sastro hanya bisa pasrah. Ia mencoba berbagai teknik relaksasi yang disarankan Profesor Pelangi: meditasi sambil membayangkan awan berbentuk domba kapas, mendengarkan rekaman suara hujan di hutan bambu (yang anehnya diselingi iklan obat sakit kepala), bahkan mencoba hipnoterapi menggunakan bandul yang terbuat dari sendok teh antik. Namun, setiap kali ia hampir terlelap sempurna, bayangan sandal jepit yang tidak sejajar melintas di benaknya, merusak segalanya.
+
+Guling Gandrung pun seolah ikut merasakan frustrasi. Keempukannya menjadi tidak konsisten. Kadang ia terasa keras seperti batu apung, kadang lembek seperti puding terlalu matang. Aroma fajarnya kadang tergantikan aroma samar kekecewaan. Para Tetangga Julid mulai bergosip lebih kencang. "Kasihan Pak Sastro," kata Bu Rumi sambil menata kaleng biskuit di tokonya, "Sejak ada profesor aneh itu, tidurnya makin tidak nyenyak. Lihat saja kantung matanya, sudah bisa dipakai menampung air hujan."
+
+## ## Filosofi Guling dan Kegagalan Teknologi
+
+Profesor Pelangi tidak menyerah. Ia mulai mendalami "filosofi guling". Ia membaca manuskrip tentang sejarah perbantalan dunia, dari bantal batu Firaun hingga bantal angin modern yang bisa mengatur suhu sendiri. Ia bahkan mencoba mewawancarai Guling Gandrung langsung, menempelkan stetoskop ke permukaannya dan mengajukan pertanyaan-pertanyaan mendalam seperti, "Wahai entitas empuk, apakah esensi keberadaanmu?" Guling Gandrung hanya merespons dengan sedikit pergeseran isian internal, yang oleh Profesor Pelangi diinterpretasikan sebagai "jawaban yang terlalu kompleks untuk dipahami nalar manusia saat ini."
+
+Frustrasi dengan metode kualitatif, Profesor Pelangi beralih ke teknologi. Ia merancang sebuah "Mesin Induksi Tidur Sempurna Mark IV". Mesin ini adalah kombinasi rumit dari lengan-lengan robotik lembut untuk memijat, generator white noise yang bisa menghasilkan suara ombak pantai pribadi, proyektor holografik untuk menampilkan pemandangan menenangkan (seperti padang rumput tempat sapi-sapi bermain catur), dan yang paling penting: sistem laser presisi untuk memastikan sandal jepit Pak Sastro selalu dalam posisi paralel absolut.
+
+Malam uji coba Mesin Induksi Tidur Sempurna Mark IV adalah malam yang menegangkan di Kembangkepala. Para tetangga berkumpul di depan rumah Pak Sastro (pura-pura sedang mencari kucing hilang atau mengagumi pola retakan di trotoar). Di dalam, Pak Sastro berbaring di tempat tidur, terhubung ke berbagai kabel dan sensor, memeluk Guling Gandrung yang tampak sedikit gugup (terlihat dari jahitannya yang sedikit berkerut). Profesor Pelangi duduk di depan panel kontrol, wajahnya diterangi cahaya layar sentuh, tampak seperti kapten kapal selam yang bersiap menyelam ke kedalaman palung tidur.
+
+Mesin dinyalakan. Suara ombak lembut memenuhi ruangan. Pijatan robotik mulai bekerja. Hologram padang rumput muncul di langit-langit. Sensor laser memindai posisi sandal jepit di lantai. "Semua sistem normal!" lapor Profesor Pelangi pada dirinya sendiri. "Tingkat relaksasi subjek meningkat... frekuensi dengkuran stabil... Guling Gandrung memancarkan aura kehangatan optimal..."
+
+Pak Sastro mulai terlelap. Wajahnya damai. Ia bermimpi sedang memoles awan sirrus yang paling halus. Guling Gandrung terasa begitu nyaman, begitu... benar. Tinggal sedikit lagi menuju tidur REM fase ketujuh yang legendaris itu.
+
+Tiba-tiba, alarm berbunyi nyaring! Lampu merah berkedip di panel kontrol. "Anomali terdeteksi!" seru Profesor Pelangi panik. "Sistem laser melaporkan... sandal jepit kiri bergeser 0,8 milimeter ke depan! Paralelisme terganggu!"
+
+Pak Sastro tersentak bangun, matanya langsung tertuju ke sandal jepitnya yang memang sedikit tidak sejajar. Kegelisahan lamanya kembali menderu. Mesin Induksi Tidur Sempurna Mark IV gagal total. Profesor Pelangi menutupi wajahnya dengan kedua tangan. Guling Gandrung mengempis kecewa.
+
+## ## Intervensi Kepik Bernyanyi dan Mekarnya Misteri
+
+Malam berikutnya, suasana terasa muram. Profesor Pelangi sudah hampir berkemas, bergumam tentang kemungkinan Kembang Kepompong Senyap hanyalah mitos, atau mungkin ia salah membaca resep kue lapis itu. Pak Sastro duduk termenung di teras, memandangi sandal jepitnya seolah benda itu adalah teka-teki alam semesta yang tak terpecahkan. Guling Gandrung tergeletak lesu di pangkuannya.
+
+Saat itulah keajaiban absurd Kembangkepala terjadi. Tanpa angin, tanpa sebab yang jelas, jendela kamar Pak Sastro terbuka perlahan. Dari luar, terbang masuk tiga ekor kepik berwarna pelangi yang tidak biasa. Mereka tidak terbang biasa, melainkan melayang-layang dengan pola geometris yang rumit sambil mengeluarkan suara dengungan merdu, mirip paduan suara biksu Gregorian dalam versi miniatur.
+
+Ketiga kepik itu terbang lurus menuju sandal jepit Pak Sastro. Dengan presisi yang mengalahkan sistem laser Profesor Pelangi, mereka mendarat di ujung sandal kiri dan, dengan dorongan kolektif yang nyaris tak terlihat, menggesernya 0,8 milimeter ke belakang. *Klik*. Sandal jepit itu kini paralel sempurna dengan sandal kanan. Setelah menyelesaikan tugas mereka, ketiga kepik itu terbang membentuk formasi segitiga sama sisi, membungkuk hormat (atau setidaknya begitulah kelihatannya), lalu terbang keluar jendela, menghilang ditelan malam Kembangkepala yang selalu penuh kejutan kecil.
+
+Pak Sastro dan Profesor Pelangi (yang kebetulan mengintip dari balik tirai) hanya bisa ternganga. Keheningan pecah oleh suara dengkuran halus. Pak Sastro, tanpa menyadari intervensi kepik kosmik, tiba-tiba merasa sangat damai. Kegelisahan sandalnya lenyap. Ia masuk ke kamar, meraih Guling Gandrung yang kini terasa luar biasa nyaman, dan langsung tertidur lelap.
+
+Profesor Pelangi, dengan naluri ilmiahnya yang kembali menyala, segera mengaktifkan sensor-sensornya (yang belum sempat ia bongkar). Grafik di layarnya melonjak liar. "Gelombang Delta murni! Aktivitas Theta sinkron! Suhu Guling Gandrung stabil pada 36,8 derajat Celcius! Ini dia... ini dia!" bisiknya penuh semangat.
+
+Dan benar saja. Tepat di puncak keempukan Guling Gandrung, di antara benang-benang katunnya yang sudah sedikit memudar, sesuatu mulai terjadi. Perlahan, sebuah kuncup kecil berwarna mutiara muncul. Kuncup itu membuka kelopaknya satu per satu, tanpa suara, melepaskan cahaya lembut berwarna perak kehijauan. Kembang Kepompong Senyap telah mekar. Kelopaknya transparan, berkilauan seperti ditaburi debu intan, dan di tengahnya terdapat benang sari emas halus yang bergetar lembut. Ruangan itu dipenuhi aroma samar yang menenangkan—campuran lavender, buku tua yang baru dibuka, dan secangkir teh melati hangat.
+
+Profesor Pelangi bekerja secepat kilat, mendokumentasikan setiap detail dengan kamera dan buku catatannya, bergumam tentang struktur seluler unik dan emisi foton tingkat rendah. Bunga itu mekar hanya selama beberapa jam. Saat cahaya fajar pertama menyentuh jendela, kelopaknya perlahan menutup kembali, lalu menghilang tanpa jejak, hanya menyisakan aroma samar dan sedikit kilau di permukaan Guling Gandrung.
+
+## ## Pagi yang Cerah dan Guling yang Lebih Ringan
+
+Pak Sastro Lunglai bangun pagi itu dengan perasaan segar yang belum pernah ia rasakan sebelumnya. Ia meregangkan tubuh, merasa sendi-sendinya seperti baru diminyaki. Ia melirik sandal jepitnya—paralel sempurna!—dan tersenyum puas. Ia sama sekali tidak menyadari drama botani yang terjadi semalam suntuk di atas bantal guling kesayangannya.
+
+Profesor Agnimaya Pelangi, meskipun kelelahan, tampak berseri-seri. Ia telah mendapatkan bukti keberadaan Kembang Kepompong Senyap. Dokumentasinya akan mengguncang dunia botani (atau setidaknya membuatnya diundang kembali ke konferensi internasional). Ia berpamitan pada Pak Sastro, memberinya sekotak teh herbal langka sebagai ucapan terima kasih, dan berjanji akan mengirim salinan penelitiannya (jika ia ingat di mana menyimpannya nanti).
+
+Pak Sastro melanjutkan hidupnya yang lambat dan agak miring di Kembangkepala. Tidurnya kini jauh lebih nyenyak, meskipun ia tidak tahu persis mengapa. Ia hanya merasa Guling Gandrung terasa sedikit lebih ringan dari biasanya, dan aroma fajarnya kini memiliki nuansa baru yang sulit dijelaskan—sedikit seperti perpustakaan yang damai di tengah taman bunga lavender. Ia tetap memoles awan sesekali (lebih sebagai hobi sekarang) dan memastikan sandal jepitnya selalu paralel, kini tanpa perlu usaha keras. Kembangkepala kembali ke ritme absurdnya yang biasa, sedikit lebih tenang, seolah Kembang Kepompong Senyap telah meninggalkan jejak kedamaian yang tak terlihat. Dan Guling Gandrung? Ia tetap menjadi bantal guling terbaik di dunia, menyimpan rahasia mekarnya bunga paling misterius dalam keempukan serat awan dan bulu angsa pemalunya.
+
+---
+**Illustration:** "A whimsical nighttime scene inside a cozy but slightly cluttered bedroom. An elderly man, Pak Sastro Lunglai, sleeps peacefully hugging a large, lumpy bolster pillow (Guling Gandrung). On top of the pillow, a small, ethereal, translucent flower with shimmering silver-green petals (Kembang Kepompong Senyap) is in full bloom, glowing softly. Nearby, remnants of a comical scientific contraption with wires and sensors lie dormant. On the floor, a pair of worn slippers sits perfectly parallel. Three tiny, rainbow-colored ladybugs emitting faint musical notes hover near the slippers, caught in a beam of moonlight from the window."

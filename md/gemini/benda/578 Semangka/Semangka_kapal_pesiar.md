@@ -1,0 +1,90 @@
+# Saga Bahari Cucurbitaceae
+
+MS Pelita Bahari IX bukanlah sekadar kapal pesiar. Ia adalah monumen terapung bagi ekses manusia, sebuah kuil baja dan krom yang didedikasikan untuk kemewahan berlebihan dan, yang paling aneh, obsesi terhadap semangka. Di jantung kapal raksasa ini, berkilauan di bawah lampu sorot LED berwarna pelangi, terhampar Kolam Renang Jus Semangka Murni™ yang legendaris. Airnya bukan air, melainkan jus semangka segar (dengan sedikit pengawet yang dirahasiakan dan pewarna merah #40 yang cukup untuk membuat flamingo iri), yang diklaim oleh brosur mengkilap kapal dapat "merevitalisasi sel kulit, meningkatkan optimisme, dan secara signifikan mengurangi kemungkinan Anda tersandung tali sepatu sendiri." Klaim terakhir ini masih dalam proses pembuktian ilmiah independen, yang kemungkinan besar tidak akan pernah selesai.
+
+Di antara para penumpang pelayaran perdana yang naas ini, terdapat konstelasi karakter yang sama eksentriknya dengan konsep kolam jus semangka itu sendiri.
+
+## Anomali di Anjungan dan Antusiasme Botani
+
+Kapten Ignasius Rorotan, seorang pria dengan kumis melintang yang tampaknya memiliki kehidupan sendiri dan kecenderungan untuk memandang cakrawala dengan tatapan seorang penyair yang baru saja kehilangan kamus rimanya, berdiri di anjungan. Di tangannya bukan peta laut modern atau alat navigasi canggih, melainkan sebuah buku berjilid kulit imitasi usang berjudul "Ramalan Biji: Membaca Masa Depan Melalui Pola Semangka." Kapten Rorotan adalah penganut teguh aliran pemikiran maritim yang kurang dikenal, yang menyatakan bahwa arus laut, cuaca, dan bahkan keberuntungan mekanis kapal sangat dipengaruhi oleh *mood* kolektif semangka di planet ini. Koleksi miniatur kapal dalam botolnya, yang tertata rapi di rak khusus anti-guncangan, adalah satu-satunya hal yang tampaknya lebih dia pedulikan daripada nasib kapal atau penumpangnya. Saat ini, dia sedang bergumam tentang pola biji yang "sangat tidak menyenangkan" yang dia lihat pada semangka sarapannya pagi itu.
+
+Sementara itu, di dek kolam renang, Profesor Al Ghozali (yang bersikeras dipanggil "Al" oleh semua orang, termasuk pelayan yang jelas-jelas tidak nyaman melakukannya) sedang mengamati pusaran merah muda di kolam jus dengan intensitas seorang ahli biologi yang menemukan spesies baru. Al, yang secara resmi diundang sebagai pembicara tamu tentang "Keajaiban Tersembunyi Famili Cucurbitaceae," membawa aura ilmuwan brilian yang sedikit gila, atau mungkin hanya sedikit gila. Dia membawa tas ransel usang yang tampak menggembung secara mencurigakan dan sesekali mengeluarkan suara *krotok-krotok* pelan. Brosur kapal, yang menampilkan ilustrasi artistik 'Semangka Berlian Jingga' yang legendaris – varietas yang konon hanya tumbuh di satu pulau vulkanik terpencil – tergenggam erat di tangannya, halamannya penuh coretan dan diagram aneh. Brosur itu sendiri, meskipun tampak sepele, dicetak dengan tinta khusus yang bereaksi terhadap kelembaban tertentu, sebuah detail kecil yang tampaknya luput dari perhatian semua orang kecuali, mungkin, Al sendiri.
+
+Di sisi lain kolam, Brenda Manise, seorang influencer gaya hidup dengan jumlah pengikut yang berbanding terbalik dengan kedalaman kontennya, sedang mengatur pose untuk *selfie* ke-147 hari itu. "Oke, teman-teman Manise," gumamnya pada ponselnya, "vibes jus semangka pagi ini *benar-benar* next level! Kulitku terasa sangat terhidrasi, hampir seperti aku... yah, basah! Jangan lupa pakai kode 'BRENDAJUS15' untuk diskon imajiner di toko online yang belum aku buat! #SemangkaLife #PelitaBahariGlow #JusAwetMuda." Dia sama sekali tidak menyadari getaran aneh yang mulai terasa di bawah kakinya.
+
+## Kegagalan Mekanis atau Kemurkaan Cucurbita?
+
+Jauh di perut kapal, di ruang mesin yang panas, lembap, dan berbau samar-samar seperti logam panas dan… melon matang, Joko Piston, Kepala Teknisi, sedang melakukan ritual hariannya: berbicara dengan mesin. Bukan sekadar memeriksa pengukur atau memutar katup, tetapi benar-benar *berbicara*. "Pagi, Betsy Sayang," katanya sambil menepuk salah satu piston raksasa yang berdenyut dengan irama kuat. "Bagaimana tidurmu? Semalam mimpi indah tentang padang semangka tak berujung?"
+
+Mesin, tentu saja, tidak menjawab, tetapi Joko mengklaim bisa memahami "suasana hati" mesin melalui getaran dan dengungannya. Hari ini, dengungannya terdengar… sumbang. Kurang bersemangat. Hampir seperti… merajuk. Joko adalah penganut teori yang bahkan lebih aneh dari Kapten Rorotan. Dia yakin bahwa MS Pelita Bahari IX tidak berjalan di atas bahan bakar fosil atau fisi nuklir, melainkan pada "energi simpatik" yang dihasilkan dari kedekatannya dengan Semangka Berlian Jingga dalam jumlah besar, yang disimpan di kompartemen kargo khusus berpendingin. Manual operasi kapal, yang tebalnya menyamai tiga volume ensiklopedia dan ditulis dalam campuran bahasa teknis Jerman, Swahili Kuno, dan diagram yang tampak seperti digambar oleh gurita yang sedang mabuk, memang memiliki beberapa bagian ambigu tentang "kebutuhan buah spesifik," yang Joko tafsirkan secara harfiah.
+
+Tiba-tiba, denyut piston raksasa itu melambat. Dengungan mesin berubah menjadi geraman rendah, lalu batuk tersendat, dan akhirnya… hening. Keheningan total yang begitu mendadak dan absolut sehingga terasa lebih keras daripada kebisingan sebelumnya. Lampu darurat berwarna oranye mulai berkedip, memandikan ruang mesin dalam cahaya yang tidak menyenangkan. Di seluruh kapal, dari kolam jus semangka hingga suite penthouse, MS Pelita Bahari IX terhenti. Mati. Mengambang tak berdaya di lautan biru tak berbatas.
+
+## Perspektif Panik dan Prioritas Pribadi
+
+**Sudut Pandang Kapten Rorotan:**
+Di anjungan, Kapten Rorotan menjatuhkan buku ramalan bijinya. "Sudah kuduga!" serunya, matanya melebar. "Pola biji pagi ini! Tiga biji membentuk segitiga terbalik dengan satu biji retak di tengah! Itu pertanda klasik 'Kemurkaan Roh Semangka Laut Dalam'! Kita pasti telah menyinggung sesuatu yang agung dan bulat!"
+"Tapi, Kapten," ujar Mualim Satu, seorang pria muda bernama Budi yang masih naif dan percaya pada hal-hal seperti fisika dan teknik mesin, "Mungkin hanya masalah bahan bakar atau…"
+"Bahan bakar?" Kapten Rorotan mendengus. "Anak muda, kau tidak mengerti. Ini lebih dalam dari sekadar solar atau uranium! Ini tentang keseimbangan kosmik Cucurbitaceae! Cepat, siapkan persembahan! Semangka terbesar yang kita punya! Dan panggil dukun kapal!"
+"Kita tidak punya dukun kapal, Kapten."
+"Kalau begitu… improvisasi! Siapa yang paling terlihat spiritual di antara kru? Suruh dia memakai jubah mandi dan membawa beberapa lilin aromaterapi!"
+
+**Sudut Pandang Brenda Manise:**
+Di dek kolam, ponsel Brenda berdenting dengan notifikasi komentar. Tapi kemudian, musik latar yang ceria tiba-tiba mati. Air mancur jus semangka berhenti menyembur. Getaran lembut kapal menghilang.
+"Ugh, apa-apaan ini?" keluh Brenda, melirik sekeliling dengan kesal. "Apakah Wi-Fi juga mati? Aku sedang live! Ini bencana!" Dia mengabaikan kepanikan yang mulai muncul di antara penumpang lain. Prioritasnya jelas. Dia mulai mengetik dengan panik di ponselnya. "OMG, guys! Kapal berhenti di tengah laut! Drama! Mungkin bajak laut? Atau kehabisan jus semangka? Entahlah, tapi pencahayaannya jadi jelek banget buat selfie. Kirim doa dan data seluler! #SemangkaStuck #PelitaBahariDrama #ButuhFilter."
+
+**Sudut Pandang Profesor Al Ghozali:**
+Ketika kapal berhenti, mata Al berbinar bukan karena panik, tapi karena kesempatan. 'Berhenti tak terduga,' pikirnya. 'Ini sempurna.' Dia melirik ke arah tangga menuju dek bawah, tempat kargo khusus berada. Teori liarnya tentang Semangka Berlian Jingga – bahwa itu bukan sekadar buah, melainkan semacam *bio-komputer organik* atau mungkin *telur* dari spesies laut yang belum terklasifikasi – kini bisa diuji. Keheningan dan kebingungan adalah selimut yang sempurna untuk sedikit 'ekspedisi ilmiah' pribadi. Dia merogoh ranselnya, memastikan alat-alat anehnya (pengukur Geiger yang dimodifikasi untuk mendeteksi 'energi buah', pisau bedah kecil, dan sebuah toples acar kosong) ada di tempatnya. Dia melirik brosur lagi, pada ilustrasi Semangka Berlian Jingga. Pola kulitnya yang unik… itu bukan sekadar dekorasi. Itu adalah kunci. Tapi kunci untuk apa?
+
+**Sudut Pandang Joko Piston:**
+Di ruang mesin yang kini sunyi senyap, Joko Piston berlutut di depan panel kontrol utama, tangannya terkatup. "Betsy, oh Betsy, kenapa kau lakukan ini padaku?" ratapnya. "Apakah semangka kemarin kurang manis? Atau kau marah karena aku lupa menyanyikan lagu nina bobo mesinmu?"
+Seorang teknisi junior yang pucat pasi mendekat. "Pak Joko, semua sistem mati. Tidak ada daya cadangan. Kita benar-benar terdampar."
+"Aku tahu!" bentak Joko. "Ini karena dia ngambek! Dia butuh Semangka Berlian Jingga! Cek persediaan! Berapa banyak yang tersisa?"
+Teknisi itu memeriksa tabletnya. "Tinggal… tiga buah, Pak. Dan satu agak penyok."
+Mata Joko melebar ngeri. "Tiga? Hanya tiga? Itu tidak cukup untuk membujuknya! Ini bencana! Kita harus menghemat! Mungkin kita bisa memberinya setengah dulu?" Dia mulai mondar-mandir, bergumam tentang rasio pulpa-ke-kebahagiaan mesin yang optimal. Di sudut ruang mesin, di bawah tumpukan lap berminyak, tergeletak sebuah benda yang tampak tidak pada tempatnya: sebuah durian utuh, jelas diselundupkan oleh salah satu kru yang merindukan aroma kampung halaman, melanggar peraturan 'Zona Bebas Durian' yang sangat ketat di dekat mesin. Tak seorang pun memperhatikannya.
+
+## Investigasi Absurd dan Benda Tersembunyi
+
+Hari-hari berikutnya di MS Pelita Bahari IX berubah menjadi sirkus absurditas. Kapten Rorotan memimpin ritual harian di dek atas, melibatkan persembahan irisan semangka yang ditata dalam pola rumit dan nyanyian mantra yang terdengar seperti campuran lagu iklan deterjen dan doa kuno. Efektivitasnya, sejauh ini, nol.
+
+Brenda Manise, setelah menyadari sinyal selulernya juga mati, mengalami fase keputusasaan singkat sebelum menemukan tujuan baru: mendokumentasikan 'kehidupan terdampar' dengan kamera polaroid cadangannya, menciptakan estetika 'vintage survivalist chic' yang dia yakini akan menjadi tren besar begitu dia kembali ke peradaban. Dia mulai mengorganisir 'lokakarya fashion darurat' menggunakan tirai kabin dan taplak meja.
+
+Profesor Al, di bawah selubung kegelapan (dan dengan menyuap seorang petugas kebersihan dengan janjijan rumus pupuk super rahasia), berhasil menyelinap ke ruang kargo berpendingin. Di sana, di bawah cahaya redup, terbaring Semangka Berlian Jingga yang legendaris. Bentuknya memang seperti semangka, tetapi kulitnya berpendar samar dengan cahaya jingga lembut, dan polanya… pola itu berdenyut perlahan, hampir seperti detak jantung. Al mengeluarkan alat pengukurnya. Jarumnya berputar liar. "Luar biasa," bisiknya. "Ini bukan sekadar buah. Ini… sesuatu yang lain." Dia dengan hati-hati mengambil sampel kecil dari kulitnya menggunakan pisau bedah, menyimpannya di toples acar kosong.
+
+Sementara itu, Joko Piston semakin putus asa. Dia mencoba segalanya: memutarkan musik klasik untuk mesin (Betsy tampaknya lebih suka dangdut koplo berdasarkan getaran halus yang dia rasakan), membacakan puisi tentang keindahan roda gigi, dan bahkan mencoba menempelkan irisan Semangka Berlian Jingga yang berharga langsung ke badan mesin. Tidak ada hasil. Kapal tetap mati.
+
+Di tengah semua kekacauan ini, detail-detail kecil terus muncul dan diabaikan. Seorang anak kecil terus-menerus mengeluh bahwa 'tuas semangka mainan' di dekat kolam renang terasa aneh saat dia menyentuhnya kemarin. Brosur perjalanan yang dibawa Al, dengan ilustrasi Semangka Berlian Jingga, kadang-kadang tampak berkedip samar ketika didekatkan ke perangkat elektronik tertentu. Dan bau durian samar namun menusuk mulai tercium dari ventilasi di beberapa bagian kapal, menyebabkan beberapa penumpang mengira ada kebocoran gas eksotis.
+
+## Pencerahan Durian dan Brosur Berkedip
+
+Pada hari kelima terdampar, persediaan makanan mulai menipis, kesabaran menipis lebih cepat, dan persediaan Semangka Berlian Jingga Joko tinggal satu setengah buah. Kapten Rorotan sedang mempertimbangkan untuk mengorbankan koleksi miniatur kapalnya ke laut dalam ritual terakhir yang putus asa. Brenda sedang mencoba mengajari sekoci penyelamat cara berpose. Profesor Al sedang membandingkan sampel kulit semangka dengan diagram konstelasi bintang di buku catatannya.
+
+Joko Piston, kelelahan dan hampir menyerah, duduk di ruang mesin yang sunyi ketika bau menyengat itu menghantam hidungnya dengan kekuatan penuh. Durian! Dia melacak sumber bau itu ke tumpukan lap berminyak dan menemukan buah berduri terlarang itu. Kemarahan melandanya, tetapi kemudian, sebuah pikiran aneh muncul. Betsy selalu tampak 'rewel' setiap kali ada bau kuat yang tidak biasa. Bagaimana jika… bagaimana jika dia tidak menginginkan semangka? Bagaimana jika dia *membenci* sesuatu yang lain?
+
+Di sisi lain kapal, Profesor Al sedang frustrasi. Pola pada kulit semangka itu cocok dengan konstelasi Lyra, tetapi apa artinya? Dia secara tidak sengaja meletakkan brosur perjalanan di atas tabletnya yang masih menyala (dayanya dari baterai cadangan pribadinya). Tiba-tiba, ilustrasi Semangka Berlian Jingga di brosur itu mulai berkedip dengan cepat, memancarkan pola titik dan garis yang rumit dalam cahaya jingga. Itu bukan tinta biasa! Itu semacam layar fleksibel tipis, atau teknologi aneh lainnya. Pola kedipannya… itu bukan acak. Itu adalah kode!
+
+Hampir bersamaan, dua penemuan terjadi:
+1.  Joko Piston, dalam tindakan putus asa bercampur keisengan, melemparkan durian itu ke sudut terjauh ruang mesin, sejauh mungkin dari panel kontrol utama.
+2.  Profesor Al, dengan bantuan aplikasi penerjemah kode Morse yang kebetulan ada di tabletnya, mulai menerjemahkan kedipan brosur: "SISTEM. AI. UTAMA. MEMBUTUHKAN. RESET. KATA. SANDI. AUDIO. AKTIFKAN. DENGAN. FREKUENSI. VOKAL. SPESIFIK. PETUNJUK. ADA. DI. LAGU. FAVORIT. KAPAL. NOMOR. 7."
+
+Tepat ketika Joko melemparkan durian, sebuah lampu kecil di panel kontrol yang sebelumnya mati tiba-tiba berkedip hijau. Dengungan lembut kembali terdengar dari dalam mesin. Bukan suara kekuatan penuh, tapi tanda kehidupan. Ternyata, sistem sensor AI kapal, yang diberi nama sandi 'Betsy' oleh Joko, sangat sensitif terhadap senyawa belerang organik tertentu yang ditemukan dalam durian, yang mengganggu sensor halusnya dan memicu mode 'ngambek defensif'. Menjauhkan durian itu seperti mengangkat kutukan.
+
+Tapi kapal belum bergerak. Profesor Al berlari ke anjungan, mengabaikan Kapten Rorotan yang sedang mencoba berkomunikasi dengan lumba-lumba menggunakan peluit anjing. "Kapten! Saya tahu caranya!" teriak Al, melambai-lambaikan brosur yang berkedip. "Kita harus menyanyikan lagu! Lagu favorit kapal nomor 7!"
+
+Kapten Rorotan mengerutkan kening. "Lagu favorit kapal? Maksudmu… 'Semangka Bulat di Laut Biru'?" Itu adalah lagu tema resmi MS Pelita Bahari IX, sebuah melodi ceria namun agak norak yang diputar tanpa henti di seluruh kapal.
+"Mungkin! Coba saja!" desak Al.
+
+Dengan enggan, Kapten Rorotan mengambil mikrofon interkom. "Perhatian, perhatian. Ini Kapten Anda. Atas saran… penasihat ilmiah kami… kita semua akan menyanyikan lagu kebanggaan kita. Satu… dua… tiga…"
+
+Suara canggung namun semakin keras dari ratusan penumpang dan kru yang menyanyikan "Semangka Bulat di Laut Biru" memenuhi udara. Awalnya tidak terjadi apa-apa. Tapi saat mereka mencapai bagian reff *kedua* – nada tinggi yang sangat spesifik pada lirik "…manisnya tak terkira…" – terdengar bunyi *KLIK* keras dari seluruh kapal. Lampu-lampu menyala terang. Mesin bergemuruh kembali hidup dengan kekuatan penuh. Di anjungan, layar navigasi berkedip-kedip sebelum menampilkan pesan: "Sistem AI 'Betsy' Online. Kata Sandi Audio Diterima. Mood: Ceria (sementara). Mohon hindari durian dan nyanyikan lagu ini setidaknya dua kali sehari. Selamat Berlayar Kembali."
+
+## Epilog Lengket
+
+MS Pelita Bahari IX kembali berlayar, meninggalkan insiden aneh itu di belakangnya, atau setidaknya, mencoba. Kapten Rorotan kini menambahkan 'kekuatan vokal kolektif' ke dalam teori maritim semangkanya. Brenda Manise berhasil membuat #SemangkaStuck dan #NyanyiBarengKapten menjadi tren sesaat, meskipun dia sedikit kecewa karena tidak ada bajak laut sungguhan. Joko Piston sekarang memiliki jadwal menyanyi wajib untuk kru ruang mesin dan telah memasang tanda "DILARANG KERAS MEMBAWA BUAH BERDURI ATAU BERAROMA MENYENGAT YANG BUKAN SEMANGKA" dalam 12 bahasa.
+
+Profesor Al Ghozali diam-diam menyimpan sampel kulit Semangka Berlian Jingga dan salinan pola kedipan brosur itu. Dia punya teori baru sekarang, melibatkan frekuensi sonik, kesadaran kolektif buah, dan kemungkinan bahwa kapal itu sendiri, entah bagaimana, adalah semacam semangka mekanis raksasa. Dia memutuskan untuk tidak membagikan teori ini kepada siapa pun untuk saat ini.
+
+Adapun kolam jus semangka, setelah berhari-hari tanpa sirkulasi, kondisinya menjadi… menarik. Beberapa penumpang bersumpah melihat biji-biji semangka di dasar kolam mulai berdenyut mengikuti irama mesin kapal. Tapi itu mungkin hanya efek samping dari terlalu banyak menghirup udara laut dan menyanyikan lagu tentang buah bulat di laut biru. Atau mungkin tidak. Di lautan luas yang penuh misteri, siapa yang tahu pasti? Satu hal yang pasti, pelayaran perdana MS Pelita Bahari IX akan dikenang bukan karena kemewahannya, tetapi karena saat ketika nasib ratusan jiwa bergantung pada sebiji durian, sebuah brosur berkedip, dan kekuatan lagu tema yang sangat, sangat norak.
+
+---
+**Illustration:** "A hyper-realistic yet absurd scene inside a cruise ship's engine room. A sweaty, panicked chief engineer (Joko Piston) is awkwardly offering a slice of bright orange, glowing 'Diamond Watermelon' to a gigantic, complex, slightly anthropomorphic ship engine ('Betsy') that looks sulky. In the shadowy background, a forbidden durian fruit sits conspicuously under oily rags. Emergency lights flash orange. Style: Douglas Adams book cover art, detailed, humorous, slightly grimy."

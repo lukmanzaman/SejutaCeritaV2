@@ -1,0 +1,42 @@
+# Saga Bau Apek Departemen Pembukuan
+
+## Aroma yang Mengguncang Fondasi Kopi Pagi
+
+Kantor Percival Prestise & Perkakas (PPP), sebuah entitas korporat yang keberadaannya lebih terasa di neraca keuangan daripada di benak publik, memiliki sebuah ruang istirahat. Ini fakta. Fakta lain adalah bahwa ruang istirahat ini, seperti kebanyakan ruang istirahat di dunia, adalah sebuah monumen kesedihan berwarna krem pucat, diterangi oleh lampu neon yang berkedip dengan irama yang tampaknya dirancang khusus untuk memicu migrain laten. Ada mesin kopi yang mengeluarkan cairan cokelat panas yang secara teknis bisa disebut kopi, dispenser air yang menggumamkan ancaman samar tentang kekeringan, dan sebuah microwave yang interiornya menyerupai peta topografi sisa makanan yang terlupakan.
+
+Namun, baru-baru ini, sebuah elemen baru telah ditambahkan ke lanskap sensorik yang sudah meragukan ini: bau. Bukan bau kopi basi atau susu yang mendekati tanggal kedaluwarsa. Bukan pula aroma samar keputusasaan yang biasanya menyelimuti tempat kerja seperti itu. Ini adalah bau yang menusuk, antiseptik, dan anehnya mengingatkan pada lemari nenek yang sudah lama meninggal – bau kapur barus. Kuat. Tak terhindarkan. Dan sangat, sangat mengganggu rutinitas minum kopi pagi.
+
+## Investigasi Internal Tingkat Rendah
+
+Masalah ini, yang awalnya hanya berupa bisik-bisik di dekat dispenser air, segera meningkat menjadi Memo Internal Resmi (Nomor Dokumen: PPP-BRI-AR-001, "Perihal: Anomali Olfaktori di Fasilitas Istirahat Karyawan Lantai 3"). Tugas investigasi jatuh ke tangan Cynthia Prattle dari departemen Sumber Daya Manusia. Cynthia adalah wanita yang keyakinannya pada kekuatan formulir dan prosedur hanya bisa disaingi oleh keyakinannya pada warna beige sebagai puncak ekspresi profesional.
+
+Cynthia memulai penyelidikannya dengan mewawancarai saksi mata – atau lebih tepatnya, saksi hidung. Kevin Splodge dari divisi IT, seorang pria yang melihat dunia melalui kacamata yang terus melorot dan metafora komputasi yang meragukan, punya teori. "Ini jelas kebocoran feromon ngengat digital," katanya dengan yakin, sambil mengetuk-ngetuk panel samping mesin kopi. "Server utama mungkin mengalami lonjakan daya kuantum, menyebabkan emisi sisa yang secara keliru ditafsirkan oleh sistem limbik kita sebagai kapur barus. Saya sedang mengerjakan patch firmware untuk udara." Cynthia mencatat ini di formulir Wawancara Saksi Bagian C Ayat 2b, di bawah kategori "Potensi Halusinasi Terkait Teknologi".
+
+Barnaby Finch, manajer menengah yang mengukur harga dirinya dari jumlah rapat yang bisa dia selenggarakan sebelum makan siang, menepis keluhan itu. "Bau? Prattle, kita tidak dibayar untuk mencium. Kita dibayar untuk bersinergi dan memaksimalkan metrik produktivitas. Jika bau ini mengurangi waktu yang dihabiskan karyawan untuk bergosip di ruang istirahat, saya melihatnya sebagai peningkatan efisiensi tak terduga. Mungkin kita harus mempertimbangkan untuk *membotolkannya*." Cynthia memutuskan untuk tidak memasukkan saran ini ke dalam laporan resminya, khawatir hal itu akan memicu Proyek Peningkatan Efisiensi Olfaktori yang hanya akan menghasilkan lebih banyak memo.
+
+Satu-satunya orang yang tampak tidak terpengaruh, bahkan mungkin sedikit terhibur, oleh aroma kapur barus yang menyengat adalah Agnes Periwinkle. Agnes adalah seorang akuntan senior yang telah bekerja di PPP lebih lama dari usia gabungan sebagian besar perabotan kantor. Dia duduk di sudutnya, dikelilingi oleh tumpukan buku besar yang mengancam akan runtuh, dan sesekali terlihat menghirup udara ruang istirahat dalam-dalam dengan senyum tipis di wajahnya. Ketika ditanya oleh Cynthia, dia hanya berkata, "Oh, bau itu? Sedikit mengingatkan saya pada lemari linen Nenek Mildred. Sangat... *awet*." Cynthia mencatat ini sebagai "Respon Emosional Positif yang Tidak Lazim".
+
+## Eskalasi Aroma dan Teori Konspirasi Jamur
+
+Hari-hari berlalu menjadi minggu-minggu. Bau kapur barus tidak menghilang; sebaliknya, ia tampak semakin pekat, meresap ke dalam serat karpet, tirai vertikal, dan bahkan semangat para karyawan. Produktivitas, terlepas dari optimisme Barnaby, mulai menunjukkan tanda-tanda penurunan yang terukur, terutama di sekitar waktu istirahat kopi, di mana orang-orang sekarang memilih untuk meneguk kopi mereka sambil berdiri dengan canggung di lorong.
+
+Teori konspirasi mulai bermunculan seperti jamur di sudut kamar mandi yang lembap (sebuah masalah terpisah yang ditangani oleh Memo Internal PPP-FAS-JAM-004). Beberapa menyalahkan perusahaan saingan yang mencoba menyabotase moral PPP dengan perang aroma. Yang lain curiga pada program penyegar udara eksperimental yang gagal total. Kevin Splodge bersikeras bahwa ngengat digitalnya telah bermutasi dan sekarang mungkin mencoba berkomunikasi melalui kode berbasis kapur barus, sebuah teori yang membuatnya menghabiskan tiga hari mencoba 'memecahkan kode' pola bau menggunakan algoritma yang dia unduh dari forum internet yang meragukan.
+
+Sementara itu, Agnes Periwinkle tampak semakin ceria. Senandungnya menjadi lebih keras, dan dia mulai membawa stoples-stoples kaca buram misterius ke kantor, yang dia sembunyikan dengan cepat setiap kali seseorang mendekat. Dia mengklaim itu adalah "proyek kerajinan pribadi".
+
+## Insiden Selai Plum Antiklimaks
+
+Puncaknya datang bukan dengan ledakan, tetapi dengan suara basah yang memuakkan. Barnaby Finch, dalam upaya putus asa untuk "memulihkan sinergi tim melalui dialog terbuka yang difasilitasi," telah mengumpulkan semua manajer departemen di ruang istirahat untuk rapat darurat tentang "Inisiatif Mitigasi Bau". Saat dia sedang bersemangat menjelaskan diagram lingkaran tentang "Korelasi Antara Kepuasan Olfaktori dan Kinerja Kuartalan," terdengar suara retakan yang tidak menyenangkan dari atas.
+
+Semua mata terangkat ke langit-langit akustik. Sebuah ubin langit-langit, yang tampak sedikit lebih gelap dari yang lain dan sedikit melengkung ke bawah, bergetar hebat. Lalu, dengan suara *plop* yang mengerikan, ubin itu menyerah. Hujan lebat berwarna ungu tua, kental, dan berbau kapur barus yang luar biasa pekat menghujani meja rapat, Barnaby Finch, dan presentasi PowerPoint-nya yang kini ternoda secara permanen.
+
+Di tengah kekacauan lengket itu, Agnes Periwinkle berdiri. "Oh, astaga," katanya, tampak sedikit malu. "Itu pasti selai plum eksperimental Nenek Mildred dari tahun 1953. Beliau selalu bilang kapur barus adalah pengawet yang hebat, meskipun sedikit... *berlebihan*. Saya pikir menyimpannya di atas microwave akan membuatnya tetap hangat dan mengingatkan saya pada rumah."
+
+Ternyata, selama berbulan-bulan, Agnes telah menyelundupkan koleksi selai antik neneknya – sebuah eksperimen kuliner yang gagal total namun diawetkan secara mengerikan dengan dosis kapur barus tingkat industri – dan menyimpannya di ruang kosong di atas langit-langit ruang istirahat. Panas dari microwave di bawahnya perlahan-lahan memanaskan stoples-stoples kaca itu, melepaskan uap kapur barus terkonsentrasi ke dalam sistem ventilasi dan menciptakan anomali olfaktori yang telah membingungkan seluruh kantor.
+
+## Akibat dan Aroma Baru Kekecewaan
+
+Agnes Periwinkle ditawari paket pensiun dini yang murah hati (dan sedikit beraroma kapur barus). Ruang istirahat itu dinyatakan sebagai zona bencana biologis minor dan akhirnya diubah menjadi "Ruang Ketenangan Zen" yang dilengkapi dengan air mancur batu palsu dan diffuser minyak esensial yang mengeluarkan aroma samar yang hanya bisa digambarkan sebagai "kekecewaan lavender". Barnaby Finch memperkenalkan KPI baru untuk "Netralitas Aroma Lingkungan Kerja". Kevin Splodge mengklaim bahwa insiden selai plum telah secara efektif "menetralisir matriks feromon ngengat digital," sebuah kemenangan yang dia catat dalam log sistemnya. Kehidupan di Percival Prestise & Perkakas kembali ke ritme biasanya yang membosankan, hanya saja sekarang dengan sedikit rasa lengket yang samar dan trauma kolektif terhadap selai plum.
+
+---
+**Illustration:** "A chaotic office break room scene. A middle-aged man in a suit (Barnaby) is covered head-to-toe in thick, purple goo raining down from a collapsed ceiling tile. Scattered around him are broken glass jars leaking more purple goo. An elderly woman (Agnes) stands nearby looking mildly embarrassed, clutching another murky jar. An IT guy (Kevin) is trying to 'scan' the falling goo with a laptop. The room has a cheap coffee machine, a sad water dispenser, and beige walls splattered with purple."

@@ -1,0 +1,112 @@
+# Misteri Motif Bebek Berselancar di Atas Awan Kapas
+
+Baskoro Pangaribuan adalah pria yang dibangun di atas fondasi keteraturan, sebuah benteng logika di tengah lautan kemungkinan yang seringkali, menurutnya, sangat tidak efisien. Sebagai auditor junior di firma akuntansi ternama "Teliti Sampai ke Kutu Buku & Rekan", hari-harinya dihabiskan untuk meluruskan angka-angka yang bengkok dan memastikan setiap titik serta koma berada di tempat yang semestinya. Kepindahannya ke apartemen studio mungil di kompleks "Megapolitan Sentosa Raya"—nama yang terdengar seperti diciptakan oleh komite yang terlalu banyak minum kopi instan—seharusnya menjadi langkah menuju kemandirian yang lebih terstruktur. Namun, apartemen itu, beserta isinya, tampaknya memiliki agenda tersendiri.
+
+Masalah dimulai dengan sprei. Bukan sembarang sprei, tentu saja. Baskoro, dalam upaya penghematan yang cermat (sebuah latihan rutin dalam optimalisasi anggaran pribadi), telah membelinya dari sebuah toko bernama "Serba Murah Meriah Jaya Abadi". Nama toko itu sendiri seharusnya sudah menjadi peringatan dini, sebuah bendera merah yang berkibar malas di tengah badai diskon irasional. Sprei itu bermotif, dan di sinilah letak inti permasalahannya, bebek kuning ceria yang sedang berselancar di atas gumpalan awan kapas putih. Bukan sekadar berselancar biasa, bebek-bebek ini mengenakan kacamata hitam kecil dan ekspresi mereka menyiratkan pengetahuan mendalam tentang arus pasang surut metafisika atau setidaknya, diskon terbaru di toko selancar antargalaksi.
+
+Awalnya, Baskoro mencoba mengabaikannya. Itu hanyalah tekstil, kumpulan serat katun-poliester yang ditenun dengan pola absurd. Namun, ketenangan logisnya mulai terkikis ketika ia mulai curiga bahwa bebek-bebek itu... bergerak. Tidak secara terang-terangan, tentu saja. Lebih seperti, ketika ia memalingkan muka sejenak dan melirik kembali, posisi papan selancar seekor bebek tampak sedikit berubah, atau sudut kemiringan kacamata hitamnya tampak lebih angkuh.
+
+"Stres kerja," gumam Baskoro pada pantulan dirinya di jendela yang menghadap tembok bata apartemen seberang. "Terlalu banyak menatap spreadsheet."
+
+Namun, penjelasan rasional itu mulai goyah ketika fenomena kedua muncul: balon udara mainan berwarna merah terang. Ukurannya kecil, tidak lebih besar dari kepalan tangan orang dewasa, tipe yang biasanya didapat dari pesta ulang tahun anak-anak atau sebagai hadiah hiburan di karnaval murahan. Balon pertama muncul secara misterius di atas meja dapurnya suatu pagi, melayang beberapa senti di atas permukaan formika. Baskoro menganggapnya sebagai lelucon aneh dari penghuni sebelumnya atau mungkin produk sampingan tak terduga dari sistem ventilasi gedung yang terkenal rewel. Ia membuangnya ke tempat sampah.
+
+Keesokan harinya, dua balon merah melayang malas di kamar mandinya, satu di dekat shower, satu lagi bertengger manis di atas gulungan tisu toilet. Hari berikutnya, empat balon menyambutnya di ruang tamu, membentuk formasi segitiga yang mencurigakan di dekat rak buku berisi manual perpajakan. Balon-balon itu tidak mengeluarkan suara, tidak mengempis, dan tampaknya menentang hukum fisika dasar dengan mempertahankan ketinggian melayang yang konstan tanpa sumber daya angkat yang jelas.
+
+Apartemen Baskoro, benteng keteraturannya, kini menjadi panggung bagi pertunjukan absurd bebek peselancar dan invasi balon merah senyap. Jiwa auditornya menjerit mencari penjelasan, sebuah neraca saldo yang seimbang untuk keganjilan ini.
+
+## Investigasi Internal dan Eksternal yang Meragukan
+
+Pencarian jawaban Baskoro dimulai dari sumber terdekat: Nyonya Rosalinda Kembangsepatu, pemilik apartemen sekaligus penjaga gerbang kebijaksanaan lokal yang eksentrik. Nyonya Rosalinda adalah wanita paruh baya dengan rambut disanggul ketat seperti sarang burung tekukur dan kegemaran merajut penutup teko berbentuk biota laut yang anatomisnya meragukan. Baskoro menemukannya sedang asyik merajut tentakel gurita berwarna ungu neon untuk sebuah teko bermotif bunga aster.
+
+"Nyonya Rosalinda," Baskoro memulai dengan hati-hati, "apakah Nyonya pernah mendengar... fenomena aneh di unit saya? Mungkin sesuatu tentang sprei... atau balon?"
+
+Nyonya Rosalinda menurunkan kacamata bacanya ke ujung hidung, matanya memicing penuh selidik. "Ah, unit 3B. Tentu saja. Ada sejarahnya, anak muda. Dulu sekali, sebelum pipa-pipa diganti dengan merek 'Tirta Abadi Jaya' yang sekarang sering berbisik di malam hari, unit itu dihuni oleh seorang penjahit. Namanya Pak Bejo. Orangnya baik, tapi sedikit... frustrasi. Katanya, impiannya membuat adibusana, tapi nasib membawanya menjahit seragam satpam."
+
+Baskoro mengerutkan kening. "Apa hubungannya dengan sprei saya?"
+
+"Pak Bejo menghilang secara misterius," lanjut Nyonya Rosalinda, suaranya berbisik konspiratif. "Ada yang bilang dia akhirnya berhasil menjahit setelan yang bisa membuatnya tembus pandang dan kabur dari tagihan listrik. Tapi saya punya teori lain." Ia mendekatkan wajahnya. "Arwahnya mungkin... *menempel* pada benda-benda tekstil di unit itu. Terutama yang motifnya ceria tapi menyiratkan keputusasaan eksistensial, seperti bebek berselancar itu. Bebek 'kan tidak bisa berselancar, anak muda. Itu simbol pemberontakan yang sia-sia!"
+
+Narator cerita ini, yang kebetulan adalah saya sendiri, harus mengakui bahwa pada titik ini, saya mulai meragukan kredibilitas Nyonya Rosalinda. Atau mungkin kredibilitas Baskoro. Atau mungkin kredibilitas bebek itu sendiri. Sulit untuk memastikan ketika logika mulai melentur seperti spageti terlalu matang.
+
+"Jadi," Baskoro mencoba memproses, "Nyonya pikir sprei saya... dirasuki arwah penjahit frustrasi?"
+
+"Bisa jadi!" seru Nyonya Rosalinda penuh semangat. "Dan balon-balon itu? Mungkin manifestasi energi psikis Pak Bejo yang terperangkap, mencoba berkomunikasi! Kita perlu melakukan ritual pembersihan. Saya punya resep ampuh: air garam murni dari Laut Selatan yang saya beli online, ditambah pemutaran nonstop album kompilasi dangdut koplo terbaik tahun 2017. Getarannya bisa mengusir energi negatif kelas menengah ke bawah."
+
+Baskoro mundur perlahan, mengucapkan terima kasih yang kaku, dan memutuskan untuk mencari penjelasan yang sedikit lebih... berbasis fisika kuantum, mungkin? Atau setidaknya, berbasis tetangga sebelah.
+
+Tetangga sebelah, Djoko "Si Jangkrik" Santoso, adalah seorang pria kurus dengan rambut acak-acakan yang tampaknya menentang gravitasi dan antusiasme yang berbanding terbalik dengan tingkat keberhasilan penemuan-penemuannya. Balkon apartemennya adalah laboratorium darurat yang dipenuhi kabel-kabel berseliweran, tabung-tabung reaksi bergelembung mencurigakan, dan sebuah mesin rumit yang tampak seperti persilangan antara pemanggang roti industri dan organ pipa gereja mini. Ini adalah "Mesin Pembuat Awan Pribadi" kebanggaannya.
+
+"Balon merah? Sprei bergerak?" Djoko menggaruk kepalanya ketika Baskoro menjelaskan situasinya. "Wah, aneh juga ya. Bukan dari mesin saya, sih. Mesin Awan Mark IV ini paling banter cuma menghasilkan sedikit kebocoran uap beraroma petrichor sintetis kalau lagi rewel. Atau kadang, kalau salah setel, bisa keluar awan rasa soto babat."
+
+Baskoro menatap ngeri ke arah mesin itu. "Awan rasa soto babat?"
+
+"Eksperimen sampingan," Djoko mengibaskan tangannya. "Tapi soal fenomena di tempatmu, mungkin medan elektromagnetik dari prototipe generator ion negatif saya yang kemarin sempat korslet? Atau..." Matanya berbinar. "Mungkin kamu mengalami peningkatan sensitivitas persepsi! Kebetulan saya baru racik 'Serum Peningkat Imajinasi'. Dosis kecil saja, dan kamu bisa melihat warna oktahedron atau mendengar bisikan dari pola serat kayu di pintu!"
+
+Baskoro, yang konsepnya tentang 'peningkatan persepsi' lebih condong ke arah menemukan kesalahan pembulatan di laporan keuangan, menolak tawaran serum itu dengan sopan namun tegas. Ia kembali ke apartemennya, semakin yakin bahwa ia dikelilingi oleh orang-orang yang kadar kewarasannya perlu diaudit secara mendalam.
+
+Sementara itu, saya, sebagai narator yang berusaha objektif (meskipun kadang tergoda untuk ikut campur atau sekadar memesan pizza), harus mencatat bahwa Baskoro sendiri mulai menunjukkan perilaku ganjil. Ia membuat grafik frekuensi kemunculan balon berdasarkan hari, jam, dan fase bulan (meskipun bulan tidak terlihat dari jendela apartemennya). Ia mencoba berkomunikasi dengan sprei menggunakan kode Morse yang diketuk-ketukkan pada dinding. Ia bahkan mulai meninggalkan catatan kecil untuk balon-balon itu, seperti "Tolong jangan melayang di depan layar TV saat acara berita ekonomi." Responsnya, tentu saja, hanyalah keheningan mengambang yang memerah.
+
+## Eskalasi Bebek, Balon, dan Bau Durian
+
+Keganjilan di apartemen Baskoro tidak menunjukkan tanda-tanda mereda. Sebaliknya, ia memasuki fase eskalasi yang membuat logika semakin terasa seperti konsep teoretis belaka. Sprei bebek berselancar itu mulai mengembangkan bentuk komunikasi baru yang lebih mengganggu: noda. Suatu pagi, setelah tanpa sengaja menumpahkan sedikit kopi instan murahannya (merek "Kopi Semangat 45 Detik"), Baskoro melihat noda itu perlahan menyebar dan membentuk huruf-huruf samar di atas awan kapas. Kata pertama yang terbaca jelas adalah "BANTU".
+
+Baskoro menatap noda itu dengan horor bercampur ketidakpercayaan. Ia mencoba menggosoknya, tapi huruf-huruf itu seolah menolak hilang. Beberapa hari kemudian, noda teh membentuk kata "DISKON?". Lalu, tumpahan saus tomat dari makan malam mi instannya membentuk gambar yang mirip peta menuju "Serba Murah Meriah Jaya Abadi", lengkap dengan tanda panah dan ikon keranjang belanja.
+
+"Ini tidak mungkin," bisik Baskoro, jantungnya berdebar lebih kencang daripada saat menemukan selisih satu rupiah di neraca akhir tahun. "Serat tekstil tidak seharusnya memiliki kemampuan tipografi spontan."
+
+Sementara itu, invasi balon merah mencapai tingkat kritis. Jika sebelumnya hanya muncul beberapa buah per hari, suatu pagi Baskoro membuka mata dan mendapati seluruh ruang tamunya dipenuhi oleh lusinan, mungkin ratusan, balon merah kecil. Mereka melayang-layang dengan tenang, memenuhi ruangan dari lantai hingga langit-langit, menciptakan pemandangan surealis yang tampak seperti instalasi seni avant-garde atau mimpi demam seorang badut pesta. Mereka tidak bertabrakan, hanya bergerak perlahan dalam arus udara yang tak terlihat, memantulkan cahaya pagi dengan keceriaan yang mencekam.
+
+Kekacauan ini tidak luput dari perhatian Nyonya Rosalinda. Meyakini bahwa arwah Pak Bejo sedang mencapai puncak kegelisahannya, ia memutuskan untuk melancarkan serangan spiritual balasan. Ritual pembersihan pun dimulai. Dengan mengenakan ikat kepala dari daun salam dan memegang semprotan berisi air garam online-nya, Nyonya Rosalinda menyetel lagu "Oplosan" dengan volume maksimal dari speaker portabelnya di koridor depan unit 3B. Ia menari-nari sambil menyemprotkan air garam ke pintu Baskoro, dinding koridor, dan sesekali ke arah kucing tetangga yang lewat dengan tatapan bingung.
+
+Protes dari penghuni lain tak terhindarkan. Pak Herman dari unit 3A, seorang pensiunan guru matematika yang menjunjung tinggi ketenangan, keluar dengan penggaris kayu panjang, menuntut agar "polusi suara dan kelembaban artifisial" itu dihentikan. Ibu Leni dari unit 3C, seorang penulis novel roman picisan, mengeluh bahwa getaran bass dangdut mengganggu aliran inspirasinya tentang cinta segitiga antara seorang barista, seorang arsitek misterius, dan seekor anjing golden retriever.
+
+Di tengah keributan ritual dan protes inilah, Djoko "Si Jangkrik" Santoso, di balkonnya yang penuh bahaya, melakukan kesalahan fatal. Dalam upaya menyempurnakan formula "Awan Beraroma Relaksasi Laut Pagi", ia salah mencampur reaktan kimia. Hasilnya bukanlah aroma laut yang menenangkan, melainkan ledakan kecil yang teredam, diikuti oleh kepulan awan kuning kehijauan yang pekat dan—ini bagian terburuknya—beraroma durian matang yang sangat kuat. Awan durian itu, karena hukum aerodinamika apartemen yang aneh, mulai merayap turun dan menyelinap masuk melalui celah bawah pintu apartemen Baskoro.
+
+Baskoro, yang sedang berusaha menavigasi lautan balon merah di ruang tamunya sambil mencoba mengabaikan dentuman "Oplosan" dari luar, tiba-tiba mencium aroma menusuk yang familiar namun sangat tidak pada tempatnya. Apartemennya kini tidak hanya surealis, tapi juga beraroma seperti pesta buah tropis yang salah urus. Bebek-bebek di spreinya tampak semakin gelisah di tengah kabut durian tipis yang mulai memenuhi ruangan.
+
+Perhatian semua orang—Baskoro, Nyonya Rosalinda, Pak Herman, Ibu Leni, bahkan mungkin arwah Pak Bejo jika ia memang ada—untuk sementara waktu teralihkan pada drama multi-indera yang sedang berlangsung: suara dangdut yang memekakkan telinga, aroma durian yang menyengat, dan pemandangan koridor yang basah oleh air garam serta dipenuhi penghuni yang marah. Di tengah pengalihan fokus massal inilah, Baskoro, dalam keputusasaannya, kembali memeriksa sprei terkutuk itu.
+
+## Sudut Kecil Sprei dan Label Balon
+
+Di tengah kabut durian dan gema bass koplo yang mulai mereda (Nyonya Rosalinda kehabisan baterai speaker), Baskoro menatap sprei itu dengan intensitas baru. Ia sudah hafal setiap bebek, setiap lekuk awan kapas. Tapi kali ini, matanya menangkap sesuatu yang sebelumnya terlewatkan, sebuah detail kecil yang tersembunyi di sudut paling bawah, dekat jahitan kelim. Di sana, tercetak dengan huruf sangat kecil, nyaris tak terlihat, sebuah logo: lingkaran dengan siluet otak manusia yang mengeluarkan kilat, di bawahnya tertulis "PT. Imajinasi Liar Tekstil".
+
+Nama itu terdengar samar-samar familiar, seperti sesuatu yang pernah ia baca di bagian berita bisnis halaman belakang koran lokal, di kolom "Startup Ambisius yang Terlalu Cepat Padam".
+
+Pada saat yang hampir bersamaan, salah satu balon merah melayang cukup dekat hingga Baskoro bisa menangkapnya. Entah karena dorongan putus asa atau sisa-sisa insting auditornya, ia memeriksa permukaan balon itu dengan teliti. Dan di sana, dekat katup kecil tempat udara (atau apa pun yang membuatnya melayang) dimasukkan, tertempel label mini yang sudah agak pudar. Tulisannya: *"Produk Uji Coba - Eksperimental Batch #7B - Jangan Diperjualbelikan - Divisi Subliminal Aero-Messaging - PT. Imajinasi Liar Tekstil."*
+
+Sebuah bola lampu metaforis—atau mungkin salah satu balon yang pecah?—meletus di benak Baskoro. Sprei. Balon. Sumber yang sama. Ini bukan hantu penjahit atau medan elektromagnetik liar atau peningkatan persepsi akibat serum aneh. Ini adalah produk cacat dari sebuah perusahaan teknologi yang ambisinya melebihi kendali kualitasnya.
+
+Dengan semangat baru yang didorong oleh penemuan (dan mungkin sedikit sisa euforia dari aroma durian), Baskoro berlari ke komputernya, mengabaikan lapisan tipis residu lengket di keyboardnya. Ia mencari "PT. Imajinasi Liar Tekstil". Hasilnya muncul: sebuah perusahaan rintisan yang didirikan oleh dua mantan mahasiswa teknik fisika dan seorang ahli hipnoterapi panggung, dengan visi menciptakan produk konsumen yang berinteraksi langsung dengan alam bawah sadar.
+
+Proyek andalan mereka: "DreamWeave Fabric", tekstil yang diklaim dapat bereaksi terhadap gelombang otak pemakainya, memvisualisasikan emosi atau bahkan mimpi dalam bentuk pola dinamis dan warna yang berubah. Proyek lainnya: "WhisperFloats", balon mikro yang dirancang untuk mengirimkan pesan promosi atau afirmasi positif langsung ke pikiran target melalui frekuensi infrasonik dan pelepasan feromon sintetis halus.
+
+Kedua proyek tersebut, menurut artikel berita yang ditemukan Baskoro, mengalami "tantangan teknis tak terduga" dan "isu pendanaan fundamental" sebelum perusahaan itu diam-diam gulung tikar enam bulan lalu. Stok produk uji coba mereka, termasuk batch sprei DreamWeave motif bebek berselancar (sebuah upaya untuk menenangkan subjek uji coba yang stres) dan ribuan WhisperFloats merah batch #7B (yang memiliki bug kritis: cenderung memperbanyak diri secara eksponensial ketika mendeteksi tingkat kortisol tinggi pada target), rupanya secara keliru terjual dalam lelang likuidasi kepada distributor barang murah... yang kemudian menyalurkannya ke toko-toko seperti "Serba Murah Meriah Jaya Abadi".
+
+Sprei itu tidak dirasuki; ia hanya membaca stres akut Baskoro sebagai auditor junior di kota besar dan mencoba "membantu" dengan menampilkan visualisasi kecemasannya (keinginan untuk melarikan diri seperti bebek berselancar) dan kebutuhannya akan solusi (peta diskon). Noda kopi dan teh itu hanyalah reaksi kimia tak terduga antara serat pintar dan kafein/tanin di bawah tekanan emosional.
+
+Balon-balon itu bukanlah manifestasi psikis, melainkan sistem pengiriman pesan subliminal yang rusak. Mereka diprogram untuk "menemukan" target berdasarkan profil biometrik samar (mungkin terdeteksi saat Baskoro membayar di kasir toko diskon dengan kartu debitnya?) dan kemudian melepaskan pesan "Beli Lebih Banyak Produk Kami!". Bug dalam batch #7B membuat mereka salah menafsirkan sinyal stres Baskoro sebagai indikator keberhasilan pesan, sehingga memicu protokol replikasi darurat. Semakin Baskoro stres karena balon-balon itu, semakin banyak balon yang muncul. Sebuah lingkaran setan pemasaran yang gagal total.
+
+Penjelasan itu begitu absurd, begitu birokratis, begitu *korporat* dalam kegagalannya, sehingga terasa sangat masuk akal di dunia Baskoro Pangaribuan.
+
+## Penerimaan Absurditas dan Surat Keluhan Epik
+
+Pencerahan teknologi gagal ini membawa semacam kedamaian aneh bagi Baskoro. Bukan kedamaian dari penyelesaian masalah, melainkan kedamaian dari pemahaman—betapapun gilanya pemahaman itu. Jiwa auditornya, yang terlatih untuk mendokumentasikan setiap penyimpangan, segera mengambil alih.
+
+Baskoro menghabiskan dua hari berikutnya menyusun surat keluhan resmi kepada PT. Imajinasi Liar Tekstil. Bukan surat biasa, melainkan sebuah dokumen setebal dua puluh halaman, diketik rapi dengan spasi ganda, lengkap dengan lampiran berupa foto-foto sprei bernoda, grafik kepadatan populasi balon per meter kubik apartemen, analisis kimia spekulatif noda kopi, dan kutipan dari artikel berita tentang kegagalan perusahaan tersebut. Surat itu merinci "kerugian immaterial akibat tekanan psikologis", "gangguan terhadap rutinitas harian", dan "potensi bahaya tersandung balon di kegelapan malam". Tuntutannya: permintaan maaf resmi, penarikan kembali produk cacat (termasuk setiap balon individual), dan kompensasi berupa voucher belanja seumur hidup di toko buku non-fiksi.
+
+Setelah mencetak tiga salinan (satu untuk dikirim, satu untuk arsip pribadi, satu untuk berjaga-jaga jika kantor pos kehilangan yang pertama), Baskoro membawanya ke kantor pos cabang Megapolitan Sentosa Raya terdekat. Di sana, ia disambut oleh pemandangan petugas pos yang sedang duduk bermain kartu di tengah tumpukan surat yang menggunung, di bawah spanduk bertuliskan: "MOGOK KERJA! TUNTUT MESIN SORTIR YANG BISA MEMBEDAKAN TAGIHAN KARTU KREDIT DAN UNDANGAN ARISAN RT!"
+
+Surat keluhan epik Baskoro tidak pernah sampai ke alamat PT. Imajinasi Liar Tekstil yang kantornya sudah berubah menjadi studio yoga panas. Surat itu kemungkinan besar masih terkubur di suatu tempat di kantor pos, menunggu mesin sortir impian yang tak kunjung datang.
+
+Menghadapi kenyataan ini, Baskoro melakukan hal yang paling tidak terduga bagi seorang auditor: ia beradaptasi. Ia memutuskan untuk "berdamai" dengan penghuni barunya yang aneh. Sprei DreamWeave itu kini dianggapnya sebagai semacam papan emosi interaktif. Jika ia merasa kesal setelah seharian berdebat soal amortisasi aset tak berwujud, bebek-bebek di spreinya tampak berselancar di ombak yang lebih ganas dengan awan badai gelap di latar belakang. Jika ia berhasil menyeimbangkan neraca yang rumit, awan kapasnya berubah warna menjadi pelangi lembut dan bebeknya tampak tersenyum (atau setidaknya, tidak terlalu masam).
+
+Balon-balon WhisperFloats dibiarkannya tetap melayang. Jumlah mereka stabil setelah Baskoro mulai bermeditasi singkat setiap pagi (sebuah teknik manajemen stres yang ia baca di brosur kesehatan kantor). Kadang-kadang, ia menggunakan balon itu untuk tujuan praktis. Menempelkan catatan kecil bertuliskan "JANGAN BERISIK, SEDANG AUDIT PAJAK!" pada sebuah balon dan mendorongnya perlahan ke arah pintu apartemen Djoko "Si Jangkrik" terbukti lebih efektif daripada menggedor pintu.
+
+Nyonya Rosalinda, tentu saja, mengklaim kemenangan ritual dangdut koplo dan air garamnya. "Sudah saya bilang, kan? Energi negatif Pak Bejo sudah pergi!" katanya bangga, sambil mulai merajut penutup teko berbentuk ubur-ubur berpendar. Baskoro hanya tersenyum dan mengangguk.
+
+Djoko "Si Jangkrik", setelah membersihkan sisa-sisa awan durian (yang secara mengejutkan disukai oleh beberapa kecoa mutan di lorong ventilasi), berhasil memperbaiki Mesin Pembuat Awan Pribadinya. Kini mesin itu menghasilkan awan kecil beraroma melati segar. Sesekali, sebuah awan melati mungil akan melayang masuk melalui jendela Baskoro yang terbuka, sebuah bentuk permintaan maaf bisu atau mungkin, seperti yang dicurigai Baskoro, cara Djoko menguji stabilitas aroma prototipe terbarunya.
+
+Dan begitulah kehidupan berjalan di unit 3B Apartemen Megapolitan Sentosa Raya. Baskoro Pangaribuan, sang auditor, mungkin tidak pernah benar-benar mengerti sepenuhnya apa yang terjadi. Apakah semua itu nyata? Produk teknologi gagal? Atau manifestasi dari tekanan hidup di kota besar yang absurd? Saya, narator Anda yang (semoga) tidak terlalu bias, cenderung berpikir ini adalah kombinasi dari semuanya. Baskoro mungkin tidak lagi hidup dalam keteraturan penuh, tetapi ia telah menemukan keseimbangan uniknya sendiri di tengah kekacauan bebek berselancar, balon merah senyap, dan aroma awan buatan yang sesekali melintas. Dan kadang-kadang, di dunia yang semakin tidak masuk akal ini, keseimbangan absurd adalah hal terbaik yang bisa diharapkan.
+
+---
+**Illustration:** "An overly neat, slightly anxious man in tidy pajamas (Baskoro) standing in a small apartment living room completely filled with dozens of small, floating red toy balloons. He is staring suspiciously at his bed, where the bedspread features a pattern of cheerful yellow ducks surfing on fluffy white clouds. One of the ducks on the bedspread seems to be winking mischievously. Wisps of greenish-yellow cloud smelling faintly of durian are seeping under the apartment door. The overall mood is surreal, slightly claustrophobic, and comedic."

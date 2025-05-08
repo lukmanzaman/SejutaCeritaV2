@@ -1,0 +1,80 @@
+# Kronik Renyah Penghapus Rasa
+
+Di kota Gompal Gempita, sebuah metropolis yang trotoarnya terbuat dari serbuk penghapus daur ulang dan lampunya berpendar dengan aroma karet sintetis samar, apresiasi terhadap penghapus bukanlah sekadar hobi, melainkan fondasi peradaban. Di sini, orang tidak saling bertanya kabar cuaca, melainkan bertukar pendapat mengenai tekstur penghapus Faber-Castell edisi terbatas tahun 1987 atau meratapi kelangkaan penghapus Pelikan berwarna biru langit yang konon bisa menghapus kenangan pahit—meski belum terbukti secara ilmiah, tapi sangat populer di kalangan penyair galau. Di tengah kultur unik inilah, Pak Blondo Putusasa, seorang penjual biskuit yang namanya ironis mengingat rambutnya hitam legam dan semangatnya seringkali loyo, tanpa sengaja memicu revolusi kuliner yang mengguncang fondasi karet kota itu.
+
+## Bab I: Kecelakaan Adonan dan Aroma Nostalgia
+
+Pak Blondo Putusasa bukanlah pembuat biskuit yang handal. Biskuit jahenya terlalu pedas hingga membuat orang bersin tak terkendali, biskuit cokelatnya sering disangka arang, dan biskuit kejunya memiliki konsistensi yang mengingatkan pada batu apung. Warungnya, "Renyah Meriah (Tapi Jarang)," lebih sering dikunjungi lalat daripada pelanggan. Suatu sore yang lembap, ketika Pak Blondo sedang meratapi nasib sambil mengaduk adonan biskuit vanila hambar andalannya, sebuah insiden kecil terjadi. Serpihan kecil dari penghapus kesayangannya—sebuah "Penghapus Kenangan Pagi" berwarna gading kusam yang selalu ia simpan di saku kemejanya untuk menggosok-gosok hidung saat gugup—terlepas dan jatuh tanpa suara ke dalam mangkuk adonan.
+
+Karena penglihatannya tidak begitu awas dan pikirannya sedang melayang ke daftar tagihan yang belum terbayar, Pak Blondo tidak menyadari adanya kontaminasi karet tersebut. Ia membentuk adonan menjadi bulatan-bulatan kecil yang tidak simetris, memanggangnya dengan suhu yang sedikit terlalu tinggi (seperti biasa), dan mendinginkannya di rak kawat yang salah satu kakinya diganjal buku telepon lama. Aroma yang keluar dari oven kali ini sedikit berbeda. Bukan aroma vanila yang samar, melainkan wangi lembut yang anehnya familier, seperti bau buku baru bercampur ozon setelah hujan dan sedikit aroma melankolis masa lalu.
+
+Iseng, Pak Blondo menggigit salah satu biskuit yang baru matang. Matanya terbelalak. Ini bukan rasa vanila. Ini bukan rasa gosong. Ini… ini adalah simfoni rasa yang kompleks! Ada sedikit rasa manis, gurih yang tipis, dan *aftertaste* yang mengingatkan pada kepuasan setelah berhasil menghapus coretan pensil 2B yang paling bandel dari kertas HVS 80 gram. Teksturnya pun ajaib—renyah di luar, namun saat dikunyah memberikan sensasi kenyal yang samar, mirip… ya, mirip penghapus berkualitas tinggi. Ia menggigit lagi, kali ini dengan penuh perhatian. Tak salah lagi. Biskuit ini terasa persis seperti aroma "Penghapus Kenangan Pagi" yang sering ia hirup dalam-dalam saat merasa putus asa. Sebuah ide gila, absurd, namun berpotensi brilian, mulai terbentuk di benaknya yang biasanya dipenuhi pikiran soal diskon tepung terigu.
+
+## Bab II: Lahirnya Biskuit Rasa Setip dan Kegemparan Publik
+
+Keesokan harinya, papan nama warung Pak Blondo berubah. "Renyah Meriah (Tapi Jarang)" kini berganti menjadi "Sensasi Rasa Setip Pak Blondo: Gigit Masa Lalu Anda!". Ia memajang biskuit barunya dengan label tulisan tangan yang sedikit miring: "Biskuit Rasa Setip Klasik - Edisi Kenangan Pagi". Awalnya, orang-orang yang lewat hanya melirik curiga. Biskuit rasa penghapus? Ide macam apa itu? Bukankah esensi penghapus adalah untuk menghapus, bukan untuk dimakan?
+
+Pelanggan pertama adalah seorang mahasiswa seni rupa bernama Lukito Garis Miring, yang sedang mencari inspirasi untuk tugas akhirnya tentang "Dualisme Fungsi Objek Sehari-hari". Tertarik oleh konsep yang absurd, ia membeli sebungkus kecil. Gigitan pertama membuatnya terdiam. Gigitan kedua membuatnya mengangguk-angguk paham. Gigitan ketiga membuatnya berlari kembali ke warung Pak Blondo dan memborong tiga bungkus lagi sambil bergumam, "Ini dia! Inilah metafora sempurna untuk konsumerisme yang menggerogoti artefak budaya!".
+
+Berita menyebar lebih cepat daripada serbuk penghapus di musim angin. Dari mulut ke mulut, dari studio seni ke kantor arsip, dari forum kolektor penghapus daring hingga grup gosip ibu-ibu kompleks perumahan karet, "Biskuit Rasa Setip" menjadi buah bibir. Orang-orang penasaran. Mereka datang berbondong-bondong, antre di depan warung Pak Blondo yang kini tak lagi sepi. Ada yang datang karena penasaran murni, ada yang ingin bernostalgia dengan aroma penghapus masa sekolah, ada pula kolektor penghapus garis keras yang datang untuk mencemooh tapi akhirnya diam-diam membeli sebungkus untuk dicoba di rumah.
+
+Pak Blondo, yang tadinya hampir menyerah pada profesi pembuat biskuit, kini kewalahan melayani pesanan. Ia harus membeli oven baru (bekas, tapi lebih besar) dan mulai bereksperimen dengan rasa-rasa baru. Muncul varian "Biskuit Rasa Setip Strawberry Wangi" (terinspirasi penghapus murah berbentuk buah), "Biskuit Rasa Setip Hitam Pekat" (meniru penghapus tinta legendaris), dan bahkan edisi terbatas "Biskuit Rasa Setip Ujian Nasional" (dengan rasa sedikit pahit dan aroma kertas LJK). Gompal Gempita gempar. Biskuit, yang tadinya hanya dianggap camilan sampingan, kini menjadi bagian dari diskursus budaya penghapus.
+
+## Bab III: Nyonya Retak Karet dan Ancaman Terhadap Kesucian Penghapus
+
+Kabar fenomena Biskuit Rasa Setip akhirnya sampai ke telinga Nyonya Retak Karet, kurator agung sekaligus penjaga gerbang utama "Arsip Agung Penghapus Gompal Gempita". Nyonya Retak adalah seorang wanita paruh baya dengan tatanan rambut menyerupai penghapus Staedtler besar dan kacamata berbingkai tebal yang lensanya selalu tampak seperti baru digosok dengan penghapus khusus kacamata. Baginya, penghapus adalah artefak suci, medium kontemplasi, bukan bahan makanan. Mendengar ada orang yang menjual biskuit dengan rasa menyerupai penghapus—terutama "Penghapus Kenangan Pagi" yang merupakan salah satu koleksi paling dihormatinya—adalah sebuah penistaan.
+
+"Ini tidak bisa dibiarkan!" desis Nyonya Retak kepada Karetina Gumilang, asistennya yang muda dan sering terlihat bosan. Karetina sedang sibuk mengelap etalase berisi koleksi penghapus berbentuk binatang langka. "Mengkomersialkan aroma sakral penghapus menjadi makanan rendahan? Ini merusak esensi apresiasi! Orang akan lupa bagaimana cara menghargai tekstur, kelenturan, daya hapus! Mereka hanya akan memikirkan rasa manis murahan!"
+
+Nyonya Retak Karet memandang Pak Blondo sebagai ancaman eksponensial terhadap tatanan dunia perhapusan yang telah ia jaga dengan susah payah. Ia tidak percaya bahwa rasa biskuit itu benar-benar bisa meniru kompleksitas aroma penghapus asli. Pasti hanya trik murahan, atau mungkin lidah orang-orang Gompal Gempita yang sudah tumpul karena terlalu sering mengonsumsi minuman bersoda rasa karet gelang.
+
+Maka, dimulailah kampanye Nyonya Retak untuk menghentikan Pak Blondo. Langkah pertama adalah mengirim Inspektur Kebersihan Penghapus—sebuah badan pengawas fiktif yang ia ciptakan sendiri—untuk memeriksa warung Pak Blondo. Dua pria berjas abu-abu kaku (yang sebenarnya adalah petugas kebersihan arsip yang disuruh menyamar) datang membawa alat-alat aneh seperti "Detektor Kontaminasi Rasa Non-Karet" dan "Pengukur Tingkat Kesucian Aroma Penghapus". Tentu saja, mereka tidak menemukan apa pun selain adonan biskuit dan beberapa remah di lantai, tapi mereka berhasil membuat Pak Blondo gugup setengah mati selama tiga jam.
+
+Langkah kedua adalah menyebarkan rumor. Nyonya Retak, melalui jaringan kolektor penghapus konservatif, mulai menyebarkan kabar burung bahwa Biskuit Rasa Setip mengandung zat adiktif yang menyebabkan pengonsumsinya kehilangan kemampuan membedakan antara penghapus asli dan palsu, bahkan bisa menyebabkan amnesia ringan terhadap merek-merek penghapus ternama. Beberapa kolektor fanatik termakan isu ini dan mulai memandang curiga pada siapa saja yang terlihat membawa bungkusan dari warung Pak Blondo.
+
+## Bab IV: Karetina Gumilang, Dilema Rasa, dan Penghapus Melati Khayalan
+
+Sementara Nyonya Retak sibuk dengan strateginya, Karetina Gumilang diam-diam menyimpan rasa penasaran yang besar terhadap Biskuit Rasa Setip. Ia menghabiskan hari-harinya mengelap, mengatalogkan, dan mendengarkan ceramah Nyonya Retak tentang superioritas penghapus Rotring dibandingkan merk lain. Jujur saja, itu membosankan. Suatu sore, setelah jam kerja usai, Karetina menyelinap keluar dan membeli sebungkus Biskuit Rasa Setip Klasik.
+
+Ia memakannya di taman kota, duduk di bangku yang terbuat dari karet ban daur ulang. Gigitan pertama mengubah segalanya. Rasanya persis seperti yang digambarkan orang-orang: manis, gurih, dengan sensasi kenyal samar dan aroma nostalgia yang anehnya menenangkan. Ini jauh lebih menarik daripada sekadar memandangi penghapus di dalam kotak kaca. Karetina merasa bersalah karena mengkhianati Nyonya Retak, tapi lidahnya tidak bisa berbohong. Biskuit ini enak.
+
+Keesokan harinya, ia memberanikan diri mengunjungi warung Pak Blondo lagi, kali ini dengan dalih melakukan "riset pasar kompetitor" untuk Nyonya Retak. Pak Blondo, yang polos dan sedikit naif, menyambutnya dengan ramah. Karetina mulai bertanya tentang proses pembuatan biskuit, mencoba memahami bagaimana Pak Blondo bisa menangkap esensi rasa penghapus.
+
+"Sebenarnya saya juga tidak terlalu yakin, Nona," aku Pak Blondo sambil menggaruk kepalanya yang tidak gatal. "Waktu itu tidak sengaja ada serpihan penghapus jatuh ke adonan. Sejak itu, saya coba-coba saja mencampur bahan-bahan yang wanginya mirip. Kayu manis, pala, sedikit ekstrak pinus, dan… entahlah, mungkin keberuntungan?"
+
+Karetina, yang memiliki pengetahuan ensiklopedis tentang berbagai jenis penghapus berkat pekerjaannya, mulai berpikir. Aroma "Penghapus Kenangan Pagi" memang kompleks. Tapi ada satu penghapus legendaris lain di arsip yang aromanya lebih halus dan memesona: "Penghapus Aroma Melati Khayalan". Penghapus ini sangat langka, berwarna putih susu dengan bintik-bintik perak, dan konon mengeluarkan aroma melati halus yang hanya bisa tercium oleh orang-orang berhati murni (atau yang hidungnya sangat sensitif).
+
+Sebuah ide muncul di benak Karetina. Bagaimana jika ia membantu Pak Blondo menciptakan Biskuit Rasa Setip yang terinspirasi dari Penghapus Aroma Melati Khayalan? Ini bisa menjadi mahakarya Pak Blondo, sekaligus cara Karetina untuk mendamaikan rasa bersalahnya. Ia bisa berdalih ini adalah bagian dari strategi Nyonya Retak untuk "memahami musuh", padahal diam-diam ia ingin mencicipi biskuit rasa melati khayalan itu.
+
+Maka, dimulailah kolaborasi rahasia antara Karetina dan Pak Blondo. Karetina memberikan deskripsi detail tentang aroma halus Melati Khayalan—nuansa bunga putih, sedikit aroma embun pagi, dan sentuhan mineral yang samar. Pak Blondo, dengan semangat baru, mulai bereksperimen lagi, mencoba kombinasi ekstrak melati murni, tepung beras pilihan, sedikit garam Himalaya (karena terdengar mewah), dan sejumput bubuk mutiara imitasi untuk efek visual. Prosesnya penuh coba-coba, menghasilkan biskuit yang kadang terlalu wangi seperti parfum murahan, kadang terlalu hambar seperti kertas.
+
+## Bab V: Gala Apresiasi Penghapus dan Konfrontasi Puncak
+
+Acara tahunan terbesar di Gompal Gempita, "Gala Apresiasi Penghapus Agung," semakin dekat. Ini adalah malam di mana para kolektor, kurator, sejarawan penghapus, dan pejabat kota berkumpul untuk merayakan warisan karet mereka. Nyonya Retak Karet melihat ini sebagai kesempatan emas untuk menghancurkan reputasi Pak Blondo di depan publik. Ia berencana memberikan pidato utama tentang "Kemurnian Apresiasi Penghapus di Era Komodifikasi Rasa" dan secara tersirat (atau mungkin tersurat) menuduh Biskuit Rasa Setip sebagai bentuk penistaan budaya.
+
+Sementara itu, Pak Blondo dan Karetina bekerja keras menyempurnakan resep Biskuit Rasa Melati Khayalan. Akhirnya, setelah berpuluh-puluh percobaan, mereka berhasil. Biskuit itu berwarna putih gading pucat, dengan taburan gula halus yang berkilauan seperti embun. Aromanya lembut, elegan, persis seperti deskripsi Karetina. Rasanya? Ilahi. Manisnya pas, teksturnya renyah namun meninggalkan kesan lembut di lidah, dan *aftertaste*-nya adalah bisikan aroma melati yang menenangkan jiwa.
+
+"Ini dia!" seru Pak Blondo, matanya berbinar untuk pertama kali sejak ia salah membeli ragi kadaluwarsa setahun yang lalu. "Ini mahakarya saya!"
+
+Karetina tersenyum puas. Ia tahu biskuit ini akan menjadi senjata rahasia mereka di Gala.
+
+Malam Gala tiba. Aula utama Balai Kota Gompal Gempita didekorasi dengan untaian penghapus antik dan patung-patung yang terbuat dari karet mentah. Udara dipenuhi aroma penghapus dari berbagai era dan merek, sebuah simfoni olfaktori yang bagi warga Gompal Gempita adalah puncak kenikmatan. Nyonya Retak Karet berdiri di podium, siap menyampaikan pidatonya yang penuh sindiran pedas.
+
+Tepat sebelum Nyonya Retak memulai, Pak Blondo, dengan dorongan Karetina, memberanikan diri maju ke depan. Ia membawa nampan besar berisi Biskuit Rasa Melati Khayalan yang baru dipanggang.
+
+"Permisi, Nyonya Retak, hadirin sekalian," ujar Pak Blondo, suaranya sedikit bergetar. "Saya tahu banyak kontroversi mengenai biskuit saya. Tapi saya hanya ingin berbagi cara baru untuk mengapresiasi… yah, esensi dari apa yang kita semua cintai di sini. Saya mempersembahkan, Biskuit Rasa Setip edisi terbaru: Melati Khayalan."
+
+Keheningan melanda aula. Nyonya Retak memandangnya dengan tatapan membunuh. Namun, beberapa hadirin yang penasaran mulai maju dan mengambil biskuit. Satu gigitan, dua gigitan… ekspresi wajah mereka berubah dari skeptis menjadi terkejut, lalu menjadi kagum. Gumaman apresiasi mulai terdengar.
+
+"Luar biasa…"
+"Aromanya persis seperti Melati Khayalan milik Kakek buyut saya!"
+"Teksturnya… sempurna!"
+
+Bahkan beberapa kolektor konservatif yang tadinya bersekutu dengan Nyonya Retak terlihat mengangguk-angguk setuju sambil mengunyah. Nyonya Retak Karet terperangah. Pidatonya terlupakan. Senjata andalannya, Penghapus Aroma Melati Khayalan, yang ia anggap sebagai puncak kesucian penghapus, kini esensinya telah ditangkap dalam bentuk biskuit—dan orang-orang menyukainya.
+
+Ia menatap tajam ke arah Karetina, yang hanya mengangkat bahu sedikit sambil tersenyum tipis. Nyonya Retak mengambil satu biskuit dengan enggan. Ia mengendusnya dengan hidung terlatihnya. Memang mirip. Ia menggigitnya sedikit. Matanya sedikit melebar. Tidak buruk. Tidak buruk sama sekali.
+
+Malam itu, tidak ada pidato kecaman. Yang ada hanyalah diskusi hangat tentang bagaimana rasa dan aroma bisa saling melengkapi dalam apresiasi penghapus. Pak Blondo menjadi pahlawan kuliner dadakan. Warungnya kini harus mempekerjakan beberapa karyawan (termasuk Lukito Garis Miring sebagai konsultan branding). Karetina dipromosikan menjadi "Kepala Divisi Inovasi Apresiasi Karet" di Arsip Agung, menjembatani tradisi dan tren baru. Nyonya Retak Karet, meskipun masih sedikit masam, diam-diam mulai mempertimbangkan untuk memesan Biskuit Rasa Melati Khayalan untuk acara minum teh sorenya. Gompal Gempita telah memasuki era baru, di mana remah biskuit dan serbuk penghapus bisa hidup berdampingan secara harmonis, atau setidaknya, secara lezat. Pak Blondo sendiri tetap menjadi sosok yang sederhana, sedikit bingung dengan kesuksesannya, tapi setidaknya kini ia bisa membayar tagihan tepung terigunya tepat waktu.
+
+---
+**Illustration:** "A slightly bewildered middle-aged Indonesian man, Pak Blondo, wearing an apron dusted with flour and eraser crumbs, stands behind a stall overflowing with strangely shaped biscuits labeled 'Rasa Setip Klasik' and 'Melati Khayalan'. Customers, including a student clutching canvases and an austere woman resembling a large eraser (Nyonya Retak) peering suspiciously, are eagerly reaching for the biscuits. In the background, the whimsical city of Gompal Gempita features buildings shaped like giant erasers and lampposts emitting a faint rubbery glow."

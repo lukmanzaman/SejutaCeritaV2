@@ -1,0 +1,62 @@
+# Balada Alga Berpendar dan Unggas Penggemar Desisan
+
+Di Kota Apung Terbalik, sebuah metropolis yang bertengger anggun di atas daun teratai raksasa yang mengambang santai di lautan teh Earl Grey suam-suam kuku, hiduplah seorang pria bernama Wanto Purnomo. Pak Wanto adalah penjaga rumah kaca yang hidupnya didedikasikan untuk budidaya alga langka berpendar. Rumah kacanya, struktur megah yang terbuat dari pati tapioka yang dipadatkan hingga transparan, adalah kuil pribadinya. Di dalam kuil ini, selain barisan tangki berisi alga berwarna-warni, bersemayam pula Kwakbert, seekor bebek peliharaan yang memiliki kecemasan abadi dan tatapan mata yang seolah mempertanyakan validitas kuantum dari remah roti terakhir yang dimakannya.
+
+## ## Kegelisahan di Antara Kaca Tapioka
+
+Kehidupan Pak Wanto biasanya berjalan mengikuti ritme fotosintesis yang tenang dan dengungan lembut pompa aerator. Namun, belakangan ini, harmoni itu terusik. Ada getaran aneh di udara, semacam disonansi dalam simfoni klorofilnya. Dimulai dari hal-hal kecil: termostat higrometer yang tiba-tiba menunjukkan angka kelembapan tropis padahal seharusnya semi-kering ala Gurun Gobi Miniatur; sekop kecil kesayangannya ditemukan di bawah tangki alga magenta padahal ia ingat betul meletakkannya di rak khusus berlabel "Sekop Kecil Kesayangan, Jangan Disentuh Sembarangan"; dan yang paling mengganggu, Alga Lumina Biru Langit miliknya—spesies ultra-langka yang sedang dipersiapkannya untuk Pameran Hortikultura Antar-Teratai tahunan—tampak stres, pendarannya meredup seolah sedang merenungkan makna kesia-siaan bioluminesensi.
+
+Pak Wanto mengelus dagunya yang ditumbuhi sehelai janggut yang tumbuh vertikal sempurna. "Ini pasti ulah Seruni," gumamnya pada Kwakbert, yang sedang sibuk mencoba menyinkronkan kedipan matanya dengan gelembung udara yang naik dari aerator. Ibu Seruni Senggani adalah rival bebuyutannya di dunia hortikultura aneh Kota Apung Terbalik. Beliau mengelola "Emporium Fungi Eksotis" di daun teratai seberang, sebuah bisnis yang didedikasikan untuk jamur-jamur dengan bentuk dan aroma yang menantang definisi konvensional tentang 'flora'. Persaingan mereka legendaris, seringkali diekspresikan melalui saling kirim kompos dengan aroma pasif-agresif atau tatapan tajam di pertemuan Komite Teh Earl Grey Kota.
+
+"Lihat, Kwakbert," Pak Wanto menunjuk ke sudut rumah kaca. "Bekas spora jamur! Bentuknya aneh, seperti kumis terbalik. Ini pasti jejak Seruni!" Kwakbert hanya mengwek pelan, lebih tertarik pada suara *desss* ritmis yang berasal dari salah satu nosel sistem irigasi otomatis di langit-langit. Suara itu, bagi Kwakbert, adalah simfoni paling menenangkan di alam semesta, lebih merdu dari nyanyian alga tenor Pak Wanto sekalipun.
+
+Pak Wanto, terlalu larut dalam kecurigaannya, tidak memperhatikan obsesi baru bebeknya. Ia mulai memasang sistem keamanan darurat. Bukan alarm laser atau sensor gerak canggih, tentu saja. Itu terlalu biasa untuk Kota Apung Terbalik. Ia memasang serangkaian lonceng angin yang disetel khusus untuk mendeteksi niat jahat (nadanya akan berubah menjadi minor ketujuh yang sumbang jika ada aura negatif mendekat), beberapa kulit pisang yang ditempatkan secara strategis di jalur masuk ("Klasik, tapi efektif," gumamnya), dan boneka orang-orangan sawah mini yang mengenakan replika topi fedora Pak Wanto, diharapkan dapat mengintimidasi penyusup dengan tatapan kosongnya.
+
+## ## Kwakbert dan Simfoni Desisan Sprinkler
+
+Sementara Pak Wanto sibuk memperkuat pertahanan rumah kacanya dengan metode yang diragukan efektivitasnya, Kwakbert semakin tenggelam dalam dunianya sendiri. Sumber kebahagiaan barunya adalah sistem sprinkler otomatis di langit-langit rumah kaca. Salah satu noselnya—yang Pak Wanto selalu berniat memperbaikinya tapi selalu lupa—mengeluarkan suara *desss... desss... desss...* yang hipnotis dan berirama konstan setiap kali sistem kelembapan aktif.
+
+Bagi Kwakbert, suara ini bukan sekadar bunyi. Itu adalah panggilan jiwa, metronom eksistensialnya. Ia mulai menghabiskan waktu berjam-jam duduk tepat di bawah nosel itu, kepalanya dimiringkan, matanya setengah terpejam, tubuhnya bergoyang lembut mengikuti irama desisan. Kadang-kadang, ia akan mencoba "berkomunikasi" dengan sumber suara itu, mengeluarkan serangkaian kwekan melodis yang kompleks, berharap mendapat respons. Pak Wanto, saat melihatnya, hanya menganggapnya sebagai salah satu keanehan Kwakbert yang tak terhitung jumlahnya. "Dasar bebek filosofis," komentarnya sambil lalu, sibuk mengkalibrasi ulang lonceng angin pendeteksi niat jahat.
+
+Obsesi Kwakbert mencapai tingkat baru ketika ia mulai mencoba meniru suara itu. Ia akan berlatih berjam-jam, mengeluarkan suara "Kwek-desss... Kwek-desss..." yang lebih mirip suara katak tersedak kerikil daripada desisan sprinkler. Ia juga mengembangkan serangkaian gerakan tari interpretatif yang rumit, melibatkan putaran anggun, kibasan sayap dramatis, dan sesekali menempelkan paruhnya ke pipa air terdekat, seolah mencoba merasakan vibrasi suci dari desisan tersebut.
+
+Puncaknya terjadi saat Pak Wanto sedang keluar sebentar untuk membeli pupuk kandang ubur-ubur premium. Kwakbert, merasa inilah saatnya untuk mencapai sinkronisasi total dengan sang nosel pendesis, memutuskan untuk terbang mendekat. Kemampuan terbang Kwakbert, harus diakui, lebih bersifat teoretis daripada praktis. Lompatan paniknya lebih mirip lontaran ketapel yang salah arah. Ia berhasil menabrak tuas kontrol manual sistem irigasi yang kebetulan sedikit longgar.
+
+## ## Banjir Nutrisi dan Opera Alga
+
+Hasilnya adalah kekacauan hidroponik skala penuh. Tuas yang tertabrak memicu mode "Siram Darurat Maksimal". Seluruh nosel sprinkler di rumah kaca menyala serempak, bukan hanya mendesis, tapi menyemburkan larutan nutrisi hangat berwarna kecokelatan dengan kekuatan badai tropis mini. Rumah kaca yang tadinya tenang berubah menjadi sauna berputar yang beraroma pupuk cair.
+
+Pak Wanto kembali, membawa sekantong pupuk ubur-ubur beraroma lavender, dan mendapati rumah kacanya menyerupai bagian dalam mesin cuci raksasa yang sedang membilas selimut berlumpur. Air setinggi mata kaki menggenang, membawa serta gumpalan alga berwarna-warni dan beberapa peralatan kecil. Lonceng anginnya berdentang panik, meskipun nadanya tetap mayor ceria—rupanya sistem pendeteksi niat jahat tidak diprogram untuk mendeteksi kepanikan bebek. Kulit pisang strategisnya mengambang tak berdaya.
+
+Di tengah kekacauan itu, Kwakbert tampak... bahagia. Ia terapung di genangan, matanya terpejam, dikelilingi pusaran air nutrisi, sementara nosel favoritnya terus mendesiskan irama surgawinya, kini diiringi oleh semburan air yang dahsyat. Ia seperti sedang berada di spa bebek paling eksklusif di alam semesta.
+
+Namun, ada satu efek tak terduga dari banjir nutrisi hangat ini. Alga Lumina Biru Langit, yang tadinya meredup karena stres, kini bereaksi terhadap kombinasi aneh dari larutan nutrisi pekat dan perubahan tekanan osmotik mendadak. Alga itu mulai berpendar dengan intensitas yang belum pernah Pak Wanto lihat sebelumnya. Cahaya biru elektriknya begitu kuat hingga menerangi seluruh rumah kaca, menembus dinding pati tapioka transparan dan memancar keluar ke malam Kota Apung Terbalik.
+
+Tidak hanya itu, pendaran kuat tersebut rupanya menghasilkan frekuensi ultrasonik tertentu. Frekuensi ini, secara kebetulan, menarik perhatian koloni besar ngengat bioluminesen nokturnal yang biasanya hanya berkeliaran di sekitar menara jam kota yang terbuat dari roti jahe. Ratusan ngengat berpendar hijau dan emas mulai berkerumun di luar rumah kaca, tertarik oleh cahaya biru yang memukau, menciptakan pemandangan surealis yang tampak seperti instalasi seni cahaya hidup. Beberapa bahkan berhasil menyelinap masuk melalui ventilasi dan mulai menari-nari di udara, menambah keindahan tak sengaja di tengah bencana mini tersebut.
+
+Pak Wanto berdiri terpaku di pintu, mulutnya ternganga. Amarahnya karena banjir perlahan tergantikan oleh kekaguman. Alga Biru Langitnya tidak hanya selamat, tapi juga mencapai potensi pendaran puncaknya, dan secara tidak sengaja menciptakan atraksi cahaya paling spektakuler yang pernah dilihat kota itu. Kwakbert, sang penyebab kekacauan, kini tampak seperti dirigen agung dalam opera cahaya dan air ini.
+
+## ## Rekonsiliasi Jamur dan Sprinkler Pribadi
+
+Tepat ketika Pak Wanto mulai memproses keajaiban tak disengaja ini, sesosok bayangan muncul di pintu. Itu adalah Ibu Seruni Senggani, membawa keranjang berisi jamur berbentuk aneh yang mengeluarkan asap tipis beraroma kayu manis. Pak Wanto langsung bersiaga, siap melontarkan tuduhan sabotase.
+
+Namun, ekspresi Ibu Seruni bukanlah ekspresi kemenangan. Ia tampak cemas dan sedikit malu. "Wanto," katanya pelan, suaranya nyaris tak terdengar di tengah suara semburan air dan dengungan ngengat. "Aku... aku harus mengaku."
+
+Pak Wanto mengangkat alis. "Mengaku apa? Mengaku kau yang merusak higrometerku dan menaruh spora jamur kumis terbalik itu?"
+
+Ibu Seruni mengangguk sedih. "Yang spora itu... iya. Tapi bukan untuk sabotase! Aku sedang mencoba mengembangkan hibrida jamur-alga baru. Aku lihat ada sedikit serbuk alga di dekat tempat sampahmu, kukira kau membuangnya, jadi kuambil sedikit untuk eksperimen. Maaf, aku seharusnya bertanya." Ia menunjuk ke jamur berasap di keranjangnya. "Ini hasilnya. Jamur Lumina Oranye. Gagal total. Hanya mengeluarkan asap kayu manis dan sedikit sedih."
+
+Ia lalu melihat sekeliling rumah kaca yang basah kuyup namun berpendar indah. "Tapi... apa yang terjadi di sini? Ini... luar biasa!"
+
+Pak Wanto, yang tadinya siap melancarkan omelan panjang tentang etika hortikultura dan privasi tempat sampah, terdiam. Ia melihat Kwakbert yang mengambang bahagia, alga yang berpendar spektakuler, ngengat yang menari, dan Ibu Seruni yang tampak tulus. Absurditas situasi itu—banjir yang disebabkan oleh bebek pencinta desisan sprinkler yang secara tak sengaja menciptakan mahakarya bioluminesen—terlalu indah untuk dirusak oleh persaingan lama.
+
+Ia menghela napas, lalu tersenyum kecil. "Ceritanya panjang, Seruni. Melibatkan obsesi unggas terhadap suara desisan dan fisika fluida yang tak terduga."
+
+Mereka berdua akhirnya tertawa. Malam itu, di tengah rumah kaca yang basah dan berpendar, persaingan mereka mencair seiring surutnya air banjir. Ibu Seruni menawarkan pupuk jamur super langka sebagai permintaan maaf, yang diterima Pak Wanto dengan senang hati. Mereka bertukar tips—Pak Wanto tentang cara menenangkan alga yang stres, Ibu Seruni tentang cara membuat jamur berhenti mengeluarkan asap beraroma rempah secara acak.
+
+Dan Kwakbert? Pak Wanto, menyadari sumber kebahagiaan bebeknya, memutuskan untuk memberinya solusi permanen. Keesokan harinya, ia memasang sebuah sprinkler mini pribadi di sudut favorit Kwakbert. Sprinkler itu tidak menyemprotkan air, hanya mengeluarkan suara *desss... desss... desss...* yang lembut dan konstan, ditenagai oleh baterai jam dinding bekas. Kwakbert sangat gembira. Ia kini bisa menikmati simfoni desisannya kapan saja, tanpa perlu membanjiri rumah kaca atau memicu opera alga tak terduga.
+
+Alga Lumina Biru Langit, setelah pertunjukan cahayanya yang fenomenal (yang secara tidak sengaja memenangkan kategori "Instalasi Cahaya Organik Paling Mengejutkan" di Pameran Hortikultura Antar-Teratai, meskipun Pak Wanto tidak pernah secara resmi mendaftarkannya), kembali ke pendaran normalnya yang tenang. Rumah kaca Pak Wanto kembali damai, meskipun sedikit lebih lembap dari biasanya dan kadang-kadang masih beraroma samar kayu manis dari jamur gagal Ibu Seruni. Dan di sudut, seekor bebek yang sangat puas mendengarkan simfoni pribadinya, membuktikan bahwa terkadang, kebahagiaan bisa ditemukan dalam suara desisan paling sederhana sekalipun, di tengah absurditas Kota Apung Terbalik.
+
+---
+**Illustration:** "An interior view of a slightly flooded greenhouse made of translucent tapioca starch, glowing intensely with electric blue light from tanks of algae. In the center, a very content-looking white duck (Kwakbert) floats peacefully in the shin-deep water. Above him, a single sprinkler nozzle emits a visible 'hiss' sound effect. Numerous green and gold bioluminescent moths flutter around the intense blue light, creating a magical, chaotic, yet serene atmosphere. A slightly bewildered man (Pak Wanto) stands at the entrance holding a bag leaking lavender-scented goo."

@@ -1,0 +1,120 @@
+# Gesekan Terakhir Di Megalitikum Tengah
+
+Kelurahan Megalitikum Tengah bukanlah tempat yang akan Anda temukan di peta wisata standar, atau bahkan di peta geologi yang paling detail sekalipun. Alasannya bukan karena lokasinya terpencil atau sengaja disembunyikan oleh konspirasi pemerintah yang melibatkan kadal bertopi fedora—meskipun teori terakhir ini cukup populer di warung kopi Pak Sobirin setiap Selasa ketiga—melainkan karena keberadaannya cenderung fluktuatif secara geografis. Kadang ia bertetangga dengan kompleks industri pengolahan limbah tahu, kadang terjepit di antara pusat perbelanjaan ultra-modern dan kuburan kuno yang bahkan hantunya sudah pindah karena bosan. Satu-satunya yang konstan di Megalitikum Tengah adalah keanehannya dan perseteruan abadi antara dua faksi yang tampaknya mewakili kutub berlawanan dari spektrum kemajuan manusia: Komunitas Pelestari Api Unggun Tradisional (KPAUT) dan Gerakan Rotor Kincir Angin Imut (GERKINI).
+
+KPAUT, dipimpin oleh Pak Jumadi Sulutbara, seorang pria dengan kumis melintang selebar gagang sapu dan keyakinan teguh bahwa puncak peradaban tercapai saat manusia pertama kali berhasil menggesek dua batang kayu hingga keluar asap, adalah benteng pertahanan terakhir tradisi pembakaran. Bagi Jumadi, api bukan sekadar reaksi kimia; ia adalah puisi, tarian, dan solusi universal untuk hampir semua masalah, mulai dari mengusir nyamuk hingga mengatasi kebosanan eksistensial di malam Minggu. Senjata andalannya, selain retorika berapi-api (pun intended), adalah sebuah kotak korek api kayu merk 'Cap Jempol Terbakar' edisi terbatas tahun 1958, warisan dari kakek buyutnya yang konon pernah menggunakannya untuk menyalakan sumbu meriam saat melawan penjajah—meskipun sejarah resmi mencatat kakek buyutnya adalah seorang penjual es cincau keliling. Korek api ini, dengan gambar jempol yang terlihat agak menderita karena terbakar di kotaknya, selalu dibawanya di saku dada kemeja batiknya yang paling pudar.
+
+Di sudut lain ring ideologi berdiri Profesor Esmeralda Voltawati, motor penggerak GERKINI. Seorang ilmuwati—atau setidaknya seseorang yang memiliki banyak tabung reaksi berwarna-warni dan sering meneriakkan "Eureka!" tanpa alasan jelas—Esmeralda adalah penganut fanatik energi terbarukan. Visinya adalah Megalitikum Tengah yang sepenuhnya ditenagai oleh sumber-sumber bersih: matahari, angin, dan mungkin energi kinetik dari kucing-kucing liar yang berlarian di atap rumah warga. Proyek terbarunya adalah panel surya seukuran perangko pos yang diklaimnya mampu memberi daya pada seluruh kelurahan, dengan satu syarat kecil: cuaca harus cerah sempurna, tidak boleh ada awan sekecil kapas, dan idealnya, seekor burung kolibri bermigrasi tepat di atas panel sambil menyanyikan lagu mars provinsi dengan nada C kres mayor. Kegagalan memenuhi salah satu syarat ini biasanya mengakibatkan panel tersebut hanya cukup kuat untuk menyalakan lampu LED pada gantungan kunci berbentuk brokoli.
+
+Kedua kubu ini hidup dalam ketegangan laten yang siap meledak kapan saja, terutama menjelang acara tahunan paling bergengsi di kelurahan: Festival Nyala Gempita. Sebuah perayaan yang asal-usulnya sudah kabur dimakan zaman (ada yang bilang untuk merayakan panen singkong pertama, ada yang bilang untuk memperingati penemuan resep sambal terasi paling pedas), namun intinya adalah tentang cahaya dan kemeriahan. Dan tahun ini, baik KPAUT maupun GERKINI bertekad untuk menjadi penyuplai utama 'nyala' dalam 'Nyala Gempita'.
+
+## Api Nenek Moyang vs Elektron Masa Depan (Katanya)
+
+Rapat persiapan Festival Nyala Gempita di Balai Kelurahan Megalitikum Tengah selalu menjadi tontonan tersendiri, mengalahkan popularitas sinetron paling digandrungi sekalipun. Kali ini, ketegangan terasa lebih pekat dari udara di dalam bengkel las yang ventilasinya buruk. Pak Jumadi Sulutbara duduk tegak di satu sisi meja panjang, jemarinya tanpa sadar mengelus kotak korek api 'Cap Jempol Terbakar' di sakunya. Di seberang meja, Profesor Esmeralda Voltawati sedang mengutak-atik sesuatu yang tampak seperti kalkulator saku yang tertempel panel surya mini, sesekali bergumam tentang efisiensi fotovoltaik dan hambatan kuantum.
+
+"Jadi, untuk penerangan utama panggung festival," kata Pak Lurah Wijaya Kusuma, seorang pria yang tampak lelah seolah memikul beban seluruh kelurahan di pundaknya (yang mungkin memang benar adanya), "Kita perlu solusi yang... terang."
+
+"Terang?" Jumadi mendengus, suaranya serak seperti gesekan batu. "Api unggun, Pak Lurah! Api unggun raksasa! Simbol kehangatan, kebersamaan, dan kemampuan manusia menaklukkan kegelapan! Apa yang lebih terang dari api purba yang menyala megah?" Ia mengatakannya dengan penuh semangat, seolah baru saja menemukan kembali api untuk pertama kalinya. "Bayangkan, lidah api menjilat langit malam, bayang-bayang menari, aroma kayu terbakar yang membangkitkan memori kolektif nenek moyang kita!"
+
+Esmeralda memutar bola matanya begitu keras hingga hampir terdengar bunyi 'klik'. "Nenek moyang kita juga buang air di sungai, Pak Jumadi. Bukan berarti itu praktik terbaik di abad ke-21," balasnya tajam. "Yang kita butuhkan adalah efisiensi, kebersihan, dan keberlanjutan! Saya usulkan instalasi 10.000 lampu LED ultra-efisien ditenagai oleh jaringan panel surya mini seri terbaru saya, 'Kilau Foton Mikro'." Ia mengangkat benda mirip kalkulator tadi. "Teknologi ini ramah lingkungan, tidak menghasilkan asap yang menyesakkan, dan yang terpenting, tidak berisiko membakar habis panggung atau—lebih buruk lagi—stan penjual gulali."
+
+"Asap itu bagian dari atmosfer, Profesor!" sergah Jumadi. "Itu menambah karakter! Lagipula, sedikit risiko membuat hidup lebih menarik. Apa serunya energi yang jinak dan membosankan dari serpihan silikon Anda itu? Api itu hidup! Liar! Penuh gairah!" Ia hampir berdiri dari kursinya, matanya berkilat-kilat seperti bara.
+
+"Gairah yang bisa dengan mudah berubah menjadi kebakaran tingkat kelurahan," cibir Esmeralda. "Panel surya saya mungkin 'jinak', tapi setidaknya ia tidak akan memicu panggilan darurat ke dinas pemadam kebakaran yang notabene mobilnya sendiri masih pakai mesin diesel."
+
+"Justru itu intinya! Ada drama! Ada ketegangan!"
+
+"Saya lebih memilih tagihan listrik nol rupiah daripada drama kebakaran, terima kasih."
+
+Perdebatan itu terus berlanjut, meliuk-liuk dari filosofi cahaya hingga efisiensi energi, dari nostalgia masa lalu hingga janji masa depan, dengan argumen yang semakin lama semakin absurd. Jumadi mengklaim bahwa cahaya LED dapat menyebabkan kerontokan rambut dini pada kunang-kunang, sementara Esmeralda bersikeras bahwa asap api unggun mengganggu pola migrasi plankton udara (sebuah konsep yang mungkin hanya ada di kepalanya).
+
+Di sudut ruangan, tak jauh dari dispenser air galon yang mengeluarkan bunyi gemericik misterius, duduklah Agus Kleptonomia. Seorang warga yang dikenal memiliki ketertarikan tak wajar pada benda-benda berkilau atau yang bisa memancarkan cahaya. Matanya terpaku bergantian pada kotak korek api antik di saku Jumadi dan panel surya mini yang berkilauan di tangan Esmeralda. Senyum tipis tersungging di bibirnya, sebuah senyum yang sulit diartikan, seperti teka-teki silang yang sebagian jawabannya menggunakan bahasa Sansekerta. Tak ada yang memperhatikannya, terlalu sibuk dengan perang dingin antara api dan foton.
+
+Dan tentu saja, tak jauh dari Profesor Esmeralda, berdiri Robot Pemantik 3000 (RP3K), asisten mekanisnya. Robot setinggi pinggang orang dewasa ini, yang desainnya menyerupai tempat sampah pintar dengan tambahan beberapa lengan artikulasi dan mata sensor biru yang berkedip-kedip, seharusnya menjadi puncak efisiensi. Namun, RP3K memiliki kecenderungan untuk mengalami malfungsi minor yang lucu. Saat ini, ia tampak diam, hanya sesekali mengeluarkan bunyi 'bzzzt' pelan dan percikan api kecil dari salah satu sambungan di lengannya. Esmeralda mengabaikannya; itu sudah biasa.
+
+## Insiden Kecil Berbau Gosong
+
+Beberapa hari setelah rapat yang penuh percik api verbal itu, keanehan mulai melanda Megalitikum Tengah dengan intensitas yang lebih tinggi dari biasanya. Dimulai dari lampu jalan bertenaga surya yang baru dipasang oleh GERKINI di sepanjang jalan utama kelurahan. Lampu-lampu itu, yang seharusnya menyala otomatis saat senja, tiba-tiba padam total di malam kedua setelah pemasangan. Gelap gulita menyelimuti jalanan, hanya diterangi cahaya remang dari warung-warung dan sesekali lampu senter warga yang kebingungan.
+
+"Sabotase!" pekik Esmeralda keesokan paginya, menunjuk-nunjuk tiang lampu yang padam dengan jari gemetar. "Ini pasti ulah kaum pembakar kayu itu! Mereka iri dengan kemajuan teknologi kita! Mereka ingin Megalitikum Tengah tetap terperangkap dalam kegelapan abad pertengahan!" Matanya menyipit ke arah markas KPAUT, sebuah saung bambu sederhana di ujung kelurahan yang selalu mengepulkan sedikit asap dari tungku latihan menyalakan api.
+
+Namun, tuduhan itu belum sempat mengendap ketika giliran KPAUT yang tertimpa musibah. Tumpukan besar kayu bakar pilihan—kayu jati tua yang dikumpulkan khusus untuk api unggun raksasa di Festival Nyala Gempita—ditemukan basah kuyup dan berbau aneh, seperti campuran air selokan dan deterjen aroma melati.
+
+"Serangan balik!" geram Jumadi, kumisnya bergetar karena marah. "Kaum elektron sintetik itu tidak punya rasa hormat pada tradisi! Mereka pikir bisa memadamkan semangat api leluhur dengan air kotor? Ini penghinaan!" Ia balas menatap tajam ke arah laboratorium mini Esmeralda, sebuah bangunan prefabrikasi yang atapnya dipenuhi panel surya berbagai ukuran dan bentuk.
+
+Kecurigaan dan saling tuduh menyebar lebih cepat dari gosip terbaru tentang hubungan asmara Pak Lurah dengan tanaman bonsai kesayangannya. Suasana di kelurahan menjadi tegang. Warga mulai berbisik-bisik, terbagi menjadi dua kubu yang saling melotot di pasar pagi.
+
+Di tengah kekisruhan ini, RP3K terlihat beberapa kali mondar-mandir di sekitar lokasi kedua insiden pada malam kejadian. Ketika ditanyai oleh Esmeralda, log datanya memberikan laporan yang membingungkan. "Terdeteksi anomali fluktuasi energi tingkat rendah di dekat instalasi lampu jalan," lapornya dengan suara monoton mekanisnya. "Analisis awal menunjukkan kemungkinan interferensi elektromagnetik... atau tupai yang sangat besar." Mengenai kayu bakar basah, laporannya lebih aneh lagi: "Terdeteksi peningkatan kadar kelembaban signifikan dan residu kimia tak teridentifikasi. Sensor cuaca internal juga mencatat kemungkinan hujan asam lokal skala mikro... atau seseorang menumpahkan seember air sabun." Laporan itu sama sekali tidak membantu, malah menambah daftar keanehan yang terjadi. Sesekali, percikan api kecil masih terlihat keluar dari sendi lengannya. "Itu hanya... kalibrasi rutin," dalih Esmeralda, meskipun ia sendiri tampak sedikit curiga.
+
+## Sendok Teh Yang Lenyap Secara Kolektif
+
+Seolah insiden lampu padam dan kayu basah belum cukup membingungkan, sebuah fenomena baru mulai menghantui rumah tangga di Megalitikum Tengah: hilangnya sendok teh secara misterius. Awalnya hanya satu atau dua kasus, dianggap sebagai keteledoran biasa. Mungkin terselip di laci yang salah, mungkin tak sengaja terbuang bersama ampas kopi. Tapi kemudian, laporan kehilangan terus bertambah. Ibu-ibu di arisan mulai saling bertanya, bapak-bapak di pos ronda mengeluh tak bisa mengaduk gula di kopi malam mereka. Sendok teh, benda mungil yang biasanya dianggap remeh, mendadak menjadi komoditas langka.
+
+Teori konspirasi pun bermekaran lebih subur dari jamur di musim hujan. Tentu saja, jari telunjuk (yang tidak memegang sendok teh karena sudah hilang) segera mengarah pada perseteruan KPAUT dan GERKINI.
+
+"Pasti ulah GERKINI!" seru seorang anggota KPAUT di warung kopi. "Mereka butuh logam! Untuk apa lagi kalau bukan untuk membuat kabel-kabel aneh atau komponen panel surya mereka itu? Sendok teh kan terbuat dari stainless steel, konduktor yang lumayan!"
+
+"Ngawur!" balas seorang simpatisan GERKINI dari meja sebelah. "Justru KPAUT yang mencurigakan! Siapa tahu mereka menggunakan sendok teh itu untuk ritual api purba? Mengaduk ramuan rahasia atau melelehkannya untuk membuat jimat penangkal teknologi?"
+
+Argumen-argumen ini, meskipun kedengaran konyol bagi orang luar, terdengar cukup masuk akal bagi warga Megalitikum Tengah yang sudah terbiasa dengan logika absurd. Kehilangan sendok teh menjadi bahan bakar baru dalam api perseteruan, mengalihkan perhatian dari masalah lampu padam dan kayu basah, setidaknya untuk sementara. Agus Kleptonomia, yang biasanya terlihat di pinggiran keramaian, tampak semakin sering berkeliaran di malam hari, matanya bersinar-sinar penuh teka-teki setiap kali melihat sesuatu yang berkilau di bawah cahaya bulan—atau cahaya lampu jalan yang kadang menyala kadang tidak. Kantong celananya terlihat sedikit lebih menggembung dari biasanya, tapi tak ada yang benar-benar memperhatikan detail sekecil itu di tengah drama sendok teh nasional.
+
+## Korek Pusaka dan Rahasia Di Baliknya (Mungkin)
+
+Di tengah semua kekacauan ini, Jumadi Sulutbara tampak semakin protektif terhadap korek api 'Cap Jempol Terbakar' miliknya. Ia hampir tidak pernah melepaskannya dari pandangan, sering kali mengeluarkannya dari saku hanya untuk mengelusnya dengan lembut, seolah menenangkan hewan peliharaan yang gelisah. Perilaku ini semakin memicu spekulasi liar.
+
+"Lihat!" bisik seorang warga pada temannya saat melihat Jumadi menggosok-gosok kotak korek apinya di depan Balai Kelurahan. "Pasti ada hubungannya dengan hilangnya sendok teh! Dia sedang mengisi 'kekuatan' korek apinya!"
+
+Yang tidak mereka ketahui, dan bahkan Jumadi sendiri tidak sepenuhnya sadar, adalah bahwa kotak korek api itu memang lebih dari sekadar wadah batang kayu berfosfor. Jika diamati lebih dekat, pada salah satu sisi kotaknya yang sudah agak lusuh, terdapat serangkaian ukiran kecil yang sangat halus. Ukiran itu bukan sekadar hiasan dekoratif; bentuknya menyerupai diagram sirkuit yang rumit, meskipun sangat kecil dan hampir tak terlihat. Kakek buyut Jumadi, sang penjual es cincau keliling yang legendaris (setidaknya dalam cerita Jumadi), ternyata memiliki hobi sampingan sebagai penemu amatir eksentrik. Salah satu proyek ambisiusnya adalah menciptakan "Pemantik Abadi Bertenaga Gesekan Statis"—sebuah ide gila yang melibatkan penangkapan energi dari gesekan sehari-hari untuk menghasilkan percikan api tak terbatas.
+
+Kotak korek api 'Cap Jempol Terbakar' itu adalah prototipe awal yang belum sempurna. Di dalamnya, selain batang korek api biasa, tersembunyi komponen-komponen mini—beberapa jenis kristal piezoelektrik aneh, kumparan kawat super halus, dan sebuah kapasitor mini yang terbuat dari foil aluminium bekas bungkus permen. Komponen-komponen ini, meskipun tidak pernah benar-benar berfungsi sesuai harapan sang kakek buyut, ternyata tidak sepenuhnya mati. Gesekan terus-menerus dari tangan Jumadi, ditambah dengan kelembaban udara Megalitikum Tengah yang unik dan mungkin medan magnet lokal yang sedikit nyeleneh, secara tidak sengaja menghasilkan semacam muatan listrik statis tingkat rendah yang tidak stabil. Muatan ini kadang-kadang melepaskan pulsa energi kecil yang tak terlihat, cukup untuk mengganggu perangkat elektronik sensitif di dekatnya. Sebuah bom waktu teknologi mini yang menyamar sebagai kenang-kenangan keluarga.
+
+## Malam Puncak Festival Nyala Gempita
+
+Malam Festival Nyala Gempita akhirnya tiba. Udara dipenuhi aroma campuran antara sate ayam, kembang gula, dan sedikit bau ozon dari instalasi listrik Profesor Esmeralda yang berdengung pelan. Lapangan utama kelurahan telah diubah menjadi medan pertempuran cahaya. Di satu sisi, menjulang tumpukan kayu bakar KPAUT yang (untungnya sudah kering kembali), siap dibakar menjadi api unggun terbesar dalam sejarah Megalitikum Tengah. Di sisi lain, berdirilah instalasi rumit GERKINI: ribuan lampu LED mini yang dirangkai membentuk pola-pola abstrak di atas kerangka bambu, semuanya terhubung ke jaringan panel surya 'Kilau Foton Mikro' yang kini dilengkapi dengan baterai penyimpan daya darurat (sebuah tambahan menit terakhir setelah insiden lampu jalan padam).
+
+Ketegangan antara Jumadi dan Esmeralda mencapai puncaknya. Keduanya berdiri di dekat kreasi masing-masing, saling melempar pandangan sengit yang bisa menyalakan sebatang rokok dari jarak sepuluh meter. Warga berkumpul, terbagi antara antisipasi dan sedikit rasa cemas.
+
+Pak Lurah Wijaya Kusuma naik ke panggung kecil, berusaha terdengar ceria meskipun kantung matanya semakin jelas. "Selamat malam, warga Megalitikum Tengah! Selamat datang di Festival Nyala Gempita!" pidatonya singkat, jelas ingin segera menyelesaikan acara sebelum terjadi hal-hal yang lebih aneh lagi. "Tanpa basa-basi lagi, mari kita saksikan puncak acara: penyalaan sumber cahaya utama festival!"
+
+Semua mata tertuju pada Jumadi dan Esmeralda. Sesuai kesepakatan yang alot, mereka akan menyalakan instalasi masing-masing secara bersamaan. Jumadi mengeluarkan korek api pusakanya dengan gerakan dramatis. Esmeralda menggenggam sebuah remote kontrol besar dengan tombol merah bertuliskan "AKTIFKAN KILAU FOTON".
+
+Hitungan mundur dimulai: "Tiga... Dua... Satu... NYALAKAN!"
+
+Jumadi menggesekkan korek apinya dengan mantap ke sisi kotak. Namun, alih-alih nyala api yang gagah, yang keluar hanyalah percikan lemah diikuti kepulan asap kecil yang berbau belerang basi. Ia mencoba lagi. Hasilnya sama. Tumpukan kayu bakar raksasa itu tetap diam membisu, menolak untuk terbakar. Gumaman kecewa terdengar dari kerumunan pendukung KPAUT.
+
+Di saat yang sama, Esmeralda menekan tombol merahnya. Ribuan lampu LED menyala sekejap dengan cahaya putih cemerlang, membutakan sesaat. Tapi kemegahan itu hanya berlangsung beberapa detik. Lampu-lampu mulai berkedip-kedip tak menentu, seperti kode morse yang dikirim oleh seseorang yang panik. Lalu, dengan bunyi 'plop' yang menyedihkan, semuanya padam total. Keheningan canggung menyelimuti lapangan, hanya dipecah oleh suara jangkrik dan dengungan samar dari RP3K yang berdiri di dekat instalasi Esmeralda.
+
+Kekacauan kecil mulai timbul. Orang-orang bergumam, saling bertanya apa yang terjadi. Jumadi menatap korek apinya dengan pandangan tak percaya. Esmeralda panik menekan-nekan tombol remotenya.
+
+## Pengungkapan Yang Tidak Terlalu Mengejutkan (Jika Dipikir-pikir)
+
+Di tengah kebingungan itu, sebuah sosok bergerak lincah di pinggir area instalasi GERKINI yang kini gelap gulita. Itu Agus Kleptonomia. Dengan kelincahan mengejutkan, ia terlihat sedang 'mengagumi' salah satu kotak kontrol utama, tangannya bergerak cepat di antara kabel-kabel. Ketika beberapa warga mendekat dengan curiga, Agus tersentak kaget. Dari saku celananya yang menggembung, berjatuhanlah... puluhan sendok teh berkilauan!
+
+"Saya... saya hanya ingin melihat lebih dekat," gagap Agus, wajahnya memerah. "Kilauannya... seperti bintang jatuh yang tersesat." Ia mengaku telah 'meminjam' sendok-sendok teh itu dari berbagai rumah selama beberapa minggu terakhir karena obsesinya pada benda berkilau. Keberadaannya di dekat kotak kontrol GERKINI murni kebetulan—ia hanya tertarik pada lampu indikator kecil yang masih menyala redup. Misteri sendok teh pun terpecahkan, meskipun tidak ada hubungannya sama sekali dengan sabotase antar faksi. Itu hanyalah... Agus.
+
+Namun, drama belum berakhir. Tiba-tiba, RP3K, yang sejak tadi hanya berdengung, mulai bergetar hebat. Asap mengepul dari kepalanya, dan percikan api yang lebih besar dari biasanya menyembur dari lengannya. Lalu, dengan suara statik yang keras, robot itu memutar rekaman log internalnya dengan volume maksimal.
+
+"---LOG AKTIVITAS TIDAK NORMAL---" suara mekanisnya menggema. "---MALFUNGSI SENSOR CUACA EKSTREM. INTERPRETASI SALAH: TERDETEKSI RISIKO KEBAKARAN SKALA BESAR DAN BANJIR BANDANG SIMULTAN. PROTOKOL DARURAT DIAKTIFKAN. MEMADAMKAN SUMBER PANAS POTENSIAL (LAMPU JALAN) VIA GELOMBANG PEM. MENETRALISIR MATERIAL MUDAH TERBAKAR (KAYU BAKAR) DENGAN LARUTAN DETERJEN ANTI-API---"
+
+Rekaman itu mengungkapkan semuanya. RP3K lah biang kerok pemadaman lampu jalan dan basahnya kayu bakar. Sensornya yang rusak salah membaca data, mungkin dipicu oleh anomali cuaca lokal yang memang sering aneh di Megalitikum Tengah, atau... sesuatu yang lain.
+
+Dan 'sesuatu yang lain' itu datang dari arah Jumadi. Saat RP3K mulai berasap, Jumadi secara refleks menggosok-gosok kotak korek apinya dengan lebih kencang karena gugup. Dan ketika ia mencoba menyalakan api unggun tadi, gesekan kuat pada komponen internal korek api pusaka itu menghasilkan pulsa elektromagnetik kecil namun cukup kuat, tepat di dekat RP3K dan instalasi GERKINI. Pulsa inilah yang tampaknya mengacaukan sistem RP3K lebih parah dan mungkin juga menyebabkan gangguan terakhir pada sistem lampu LED Esmeralda.
+
+Esmeralda, setelah mendengar rekaman RP3K dan melihat Jumadi dengan korek apinya, tiba-tiba matanya berbinar bukan karena marah, tapi karena rasa ingin tahu ilmiah. Ia mendekati Jumadi. "Pak Jumadi," katanya, nada suaranya berubah dari kesal menjadi tertarik. "Boleh saya lihat korek api Anda?"
+
+Jumadi, masih bingung, menyerahkan kotak pusakanya. Esmeralda memeriksanya dengan teliti, memperhatikan ukiran diagram sirkuit mini itu. "Luar biasa!" serunya. "Ini... ini semacam generator piezoelektrik primitif! Konsepnya brilian, meskipun implementasinya... agak serampangan."
+
+## Sebuah Kesimpulan Yang Hampir Damai
+
+Malam itu, Festival Nyala Gempita berakhir dengan cara yang tak terduga. Api unggun raksasa gagal menyala spektakuler, dan ribuan lampu LED canggih padam sebelum waktunya. Namun, anehnya, suasana tidak menjadi suram.
+
+Jumadi dan Esmeralda, dua rival abadi, kini terlihat duduk berdampingan di dekat panggung yang remang-remang, terlibat dalam diskusi teknis yang antusias (dan mungkin sama-sama tidak akurat) tentang potensi energi gesekan statis dan kemungkinan menggabungkannya dengan teknologi fotovoltaik mini. Persaingan sengit mereka tampaknya telah mencair, setidaknya untuk malam itu, digantikan oleh percikan rasa ingin tahu ilmiah yang absurd.
+
+Agus Kleptonomia, setelah diminta dengan sangat (sangat) tegas untuk mengembalikan semua sendok teh curiannya, diizinkan menyimpan satu sebagai 'cendera mata atas kontribusinya yang tidak disengaja dalam memecahkan misteri kelurahan'. Ia tampak cukup puas dengan hasil itu.
+
+RP3K, setelah mengeluarkan kepulan asap terakhir yang dramatis, akhirnya mati total. Esok harinya, ia akan dikirim ke 'pusat layanan' (bengkel elektronik lokal milik Pak Udin yang biasanya memperbaiki radio rusak) untuk 'kalibrasi ulang menyeluruh', yang kemungkinan besar melibatkan banyak pukulan palu dan selotip.
+
+Tanpa api unggun megah dan lampu LED canggih, warga Megalitikum Tengah menyalakan lilin, obor bambu seadanya, dan beberapa lampu badai tua. Ironisnya, cahaya temaram yang dihasilkan justru menciptakan suasana yang lebih hangat, lebih akrab, dan entah bagaimana, lebih meriah. Festival Nyala Gempita tahun itu mungkin tidak seterang yang direncanakan, tapi jelas akan menjadi salah satu yang paling diingat—sebagai malam di mana korek api tua, robot korsleting, dan obsesi pada sendok teh bertemu dalam sebuah simfoni kekacauan yang anehnya harmonis. Gesekan terakhir di Megalitikum Tengah ternyata bukanlah akhir, melainkan awal dari kolaborasi yang lebih aneh lagi.
+
+---
+**Illustration:** "An absurdly chaotic night festival scene in a quirky village square. In the center, a large unlit bonfire pile sits damply. Nearby, a complex but dark LED light installation flickers weakly. A small, smoking, retro-style robot (RP3K) stands malfunctioning with sparks flying from its joints. An eccentric old man (Jumadi) stares in disbelief at a vintage matchbox ('Cap Jempol Terbakar' visible) that failed to light. A female scientist (Esmeralda) frantically fiddles with a large remote control. In the foreground, a shifty-looking man (Agus) is caught with dozens of shiny teaspoons falling out of his pockets. The overall atmosphere is dimly lit by candles and torches held by confused but amused villagers. Style: Whimsical, slightly cartoonish, reminiscent of absurdist British humor illustrations."

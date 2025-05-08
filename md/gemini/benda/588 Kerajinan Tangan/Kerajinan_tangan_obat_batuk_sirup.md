@@ -1,0 +1,92 @@
+# Senandung Sirup Ungu di Bilik Kerja Empat Kali Lipat
+
+Kembang Wijayakusuma, seorang wanita yang namanya terdengar jauh lebih anggun daripada kepribadiannya yang cenderung panik saat melihat diskon tisu toilet grosiran, sedang mengalami apa yang oleh para filsuf amatir disebut sebagai 'krisis produktivitas tingkat kelurahan'. Bukan karena pekerjaan menumpuk – oh, tidak, pekerjaan di Divisi Optimalisasi Pengarsipan Surat Elektronik Tak Terbaca di PT Gemilang Abadi Sentosa Raya Tbk (yang gedungnya ironisnya terlihat kusam dan hanya semi-sentosa) jarang sekali menumpuk. Pekerjaan di sana lebih mirip endapan lumpur di dasar danau: ada, tapi tak seorang pun benar-benar ingin mengaduknya. Krisis Kembang lebih bersifat internal, semacam pemberontakan sel-sel otak yang menuntut hiburan selain menatap layar yang menampilkan grafik pai tentang persentase email spam yang berhasil difilter per kuartal.
+
+Ditambah lagi, ada rasa gatal samar di tenggorokannya. Bukan batuk yang serius, lebih seperti tenggorokan sedang mencoba mengingat lirik lagu dangdut koplo tapi gagal di bagian reff. Dalam kondisi normal, Kembang akan mengabaikannya atau mungkin menyeruput teh hangat rasa melati-pandan-kemangi dari kantin bawah yang terkenal karena kemampuannya membuat orang mempertanyakan pilihan hidupnya. Namun hari ini berbeda. Kemarin malam, saat menjelajahi lorong-lorong diskon di supermarket dekat apartemennya (sebuah aktivitas yang memberinya sensasi setara ekspedisi ke kutub selatan), ia menemukan sebuah artefak farmasi yang menarik perhatian: sebotol obat batuk sirup dengan merek 'Cap Badak Bersin Bahagia'.
+
+Yang membuatnya istimewa bukanlah nama mereknya yang terdengar seperti judul FTV gagal, melainkan warnanya. Ungu. Bukan ungu lavender yang menenangkan, tapi ungu pekat mengkilap seperti galaksi mini yang terjebak dalam botol plastik murah. Ditambah lagi, labelnya menjanjikan rasa "Anggur Muskatel bertemu Mint Arktik dengan sentuhan akhir Bengkuang Kejutan". Kombinasi rasa yang begitu berani, begitu menantang hukum alam gastronomi, sehingga Kembang merasa wajib membelinya sebagai bentuk dukungan terhadap inovasi kuliner yang sembrono. Ia juga membeli sebungkus besar permen rasa buah-buahan tropis imitasi yang bungkus plastiknya berwarna-warni cerah – diskon 70%, sebuah penawaran yang tidak bisa ditolak oleh jiwa hematnya.
+
+Maka, di tengah kebosanan kantor yang menganga dan tenggorokan yang berdehem ragu, Kembang membuka laci mejanya, mengeluarkan botol ungu berkilauan itu. "Hanya satu sendok takar," gumamnya pada diri sendiri, mengingat dosis yang tertera di label. Label itu juga memuat gambar seekor badak yang, alih-alih bersin, tampak sedang tersenyum lebar dengan ekspresi agak licik, seolah baru saja berhasil menjual asuransi jiwa kepada seekor plankton. Kembang menuang cairan ungu kental itu ke sendok takar plastik yang disertakan – sendok itu sendiri berwarna oranye neon yang menyakitkan mata. Dengan gerakan khidmat, ia menelannya.
+
+Rasanya… luar biasa aneh. Seperti meminum parfum anggur yang dicampur pasta gigi mint, lalu dikejar aftertaste tanah basah (itulah mungkin 'bengkuang kejutan' yang dimaksud). Selama beberapa detik, Kembang hanya bisa terdiam, otaknya mencoba memproses serangan sensorik tersebut. Lalu, sesuatu terjadi. Bukan ledakan energi, bukan kantuk, melainkan semacam… percikan. Ide-ide mulai bermunculan di benaknya seperti popcorn di panci panas. Ide-ide yang aneh, tidak praktis, dan sama sekali tidak relevan dengan pekerjaannya.
+
+Pandangannya jatuh pada tumpukan bungkus permen warna-warni di sudut mejanya, sisa dari pesta ngemil semalam. Tiba-tiba, bungkus-bungkus itu tidak lagi terlihat seperti sampah plastik. Mereka adalah… potensi. Kanvas kosong. Bahan baku untuk sebuah mahakarya.
+
+"Aku tahu!" seru Kembang sedikit terlalu keras, membuat Pak Broto, manajernya yang duduk di bilik seberang dengan gaya rambut klimis yang menentang gravitasi, mendongak dari balik tumpukan formulir berwarna krem pucat. "Aku akan membuat… syal!"
+
+## Kelahiran Sebuah Aksesori Kontroversial
+
+Pak Broto mengerutkan keningnya. "Syal, Bu Kembang? Di tengah musim kemarau dengan suhu rata-rata 34 derajat Celcius di luar dan 28 derajat di dalam berkat AC sentral kita yang performanya setara hamster kelelahan di atas roda?"
+
+"Ini bukan syal biasa, Pak Broto," sahut Kembang dengan mata berbinar-binar, seolah baru saja menemukan obat untuk kebotakan dini atau resep rahasia nasi goreng terenak di galaksi. "Ini syal multifungsi! Dari bahan daur ulang!"
+
+Ia mulai mengumpulkan bungkus-bungkus permen itu dengan semangat seorang arkeolog menemukan kota yang hilang. Ada bungkus merah rasa stroberi palsu, kuning rasa nanas artifisial, hijau rasa melon kimiawi, dan ungu rasa anggur kosmik (mungkin dari pabrik yang sama dengan sirup batuknya). Dengan gunting kantor tumpul yang biasanya hanya digunakan untuk membuka surat tagihan listrik, Kembang mulai memotong bungkus-bungkus itu menjadi strip-strip panjang.
+
+Proses ini menarik perhatian Bu Retno dari bilik sebelah. Bu Retno adalah sosok misterius di kantor; ia jarang bicara, tapi tatapan matanya setajam silet dan ia memiliki kebiasaan aneh mengumpulkan klip kertas bekas dalam berbagai bentuk dan ukuran. Saat ini, Bu Retno sedang mengamati Kembang dengan ekspresi yang sulit diartikan – campuran antara geli, jijik, dan mungkin sedikit rasa iri.
+
+"Sedang berkreasi, Kembang?" tanya Bu Retno dengan nada datar yang bisa membekukan kopi panas.
+
+"Oh, iya, Bu Retno! Membuat syal dari bungkus permen. Inovatif, kan? Ramah lingkungan!" balas Kembang ceria, tangannya sibuk menyambung strip-strip plastik dengan selotip bening yang ia 'pinjam' dari meja resepsionis tiga hari lalu dan belum dikembalikan. Ia bahkan menemukan beberapa glitter emas sisa dekorasi pesta ulang tahun kantor tahun lalu yang terselip di laci dan mulai menaburkannya secara acak pada 'benang' plastiknya. Lem? Tentu saja, lem stik ungu aroma lavender yang sudah setengah kering ia gunakan dengan royal.
+
+Narasi internal Kembang saat itu mungkin berjalan seperti ini: *Ini jenius! Sebuah pernyataan fashion yang berani, sebuah kritik terhadap konsumerisme, sebuah solusi untuk pemanasan global! Warnanya begitu hidup, teksturnya begitu unik! Ini akan merevolusi dunia aksesori! Mungkin aku bisa menjualnya di Etsy? Atau membuka butik sendiri? 'Kreasi Kembang', nama yang bagus!*
+
+Kenyataan di bilik kerja empat kali lipat itu sedikit berbeda. Apa yang sedang Kembang ciptakan lebih mirip ular plastik belang-belang yang baru saja kalah berkelahi dengan toples glitter dan gulungan selotip. Strip-stripnya tersambung secara tidak rata, beberapa bagian menggumpal karena lem berlebih, bagian lain terlepas karena lemnya sudah kering. Glitter menempel di mana-mana: di meja, di keyboard, di rambut Kembang, dan bahkan secara misterius berhasil mendarat di atas kepala botak Pak Broto di seberang bilik.
+
+"Multifungsi bagaimana tepatnya, Bu Kembang?" tanya Pak Broto lagi, berusaha mengabaikan kilauan emas di kepalanya dan bau samar anggur-mint-bengkuang yang mulai menguar dari arah Kembang.
+
+"Oh, banyak!" jawab Kembang tanpa ragu, otaknya yang dibanjiri sirup ungu terus memproduksi ide-ide 'brilian'. "Bisa jadi syal, tentu saja. Bisa jadi ikat kepala darurat. Bisa jadi tali untuk mengikat dokumen yang sangat-sangat penting. Bisa jadi… penghalau lalat! Lihat kilauannya? Lalat pasti silau!"
+
+Pak Broto memijat pelipisnya. Ia memiliki firasat bahwa hari ini akan menjadi salah satu hari di mana ia mempertanyakan keputusannya untuk tidak mengambil pekerjaan sebagai penjaga mercusuar di pulau terpencil.
+
+Sementara Kembang terus merajut 'syal'-nya dengan antusiasme yang mengkhawatirkan, Bu Retno di bilik sebelah mulai bergerak. Ia membuka laci mejanya dan mengeluarkan koleksi klip kertasnya yang mengesankan. Dengan tangkas, jari-jarinya mulai merangkai klip-klip itu menjadi sesuatu. Dari sudut mata Kembang, tampak seperti… patung kecil? Patung apa? Sulit dikatakan. Mungkin seekor tapir yang sedang bermain akordeon? Atau replika abstrak dari mesin fotokopi kantor? Persaingan kreatif tak terucapkan telah dimulai, dipicu oleh atmosfer kantor yang membosankan dan, mungkin, oleh sesuatu yang lain yang mengintai di balik rutinitas harian.
+
+## Sirup Ungu dan Konspirasi Klip Kertas
+
+Beberapa jam berlalu dalam keheningan yang hanya diselingi oleh suara gunting Kembang yang memotong plastik, selotip yang ditarik, dan sesekali bunyi 'klik' lembut dari arah bilik Bu Retno saat ia menyambungkan klip kertas. Syal Kembang semakin panjang, kini mencapai ukuran yang cukup untuk mencekik seekor angsa ukuran sedang, meskipun strukturnya semakin tidak stabil. Glitter emas kini telah menyebar ke separuh lantai kantor, memberikan nuansa disko tragis pada lingkungan kerja yang monoton.
+
+Kembang, yang masih berada di bawah pengaruh 'Cap Badak Bersin Bahagia', merasa pencapaiannya luar biasa. Ia membayangkan syalnya dipajang di galeri seni modern, dikagumi oleh para kritikus berjenggot runcing dan berkacamata tebal. Ia membayangkan wawancara di majalah mode, di mana ia akan menjelaskan filosofi di balik penggunaan bungkus permen sebagai medium artistik.
+
+Tiba-tiba, ia merasa sedikit pusing. Warna ungu pada botol sirup di mejanya tampak berdenyut pelan. Apakah itu normal? Labelnya tidak menyebutkan efek samping denyutan warna atau halusinasi tentang galeri seni. Ia melirik komposisi bahan di bagian belakang botol. Selain ekstrak anggur sintetis, perasa mint buatan, dan 'sari bengkuang misterius', ada satu bahan yang ditulis dengan huruf sangat kecil: *Fluxomiglimabina Hidroklorida*. Nama yang terdengar ilmiah sekaligus mencurigakan, seolah diciptakan oleh komputer yang sedang mabuk. Kembang mengangkat bahu. Mungkin itu semacam vitamin baru.
+
+Sementara itu, Pak Broto, yang tingkat kewaspadaannya terhadap keanehan di kantornya setara dengan radar militer, mulai merasa ada yang tidak beres. Bukan hanya syal plastik Kembang yang membuatnya resah. Ada sesuatu yang lain. Aura kompetisi aneh antara Kembang dan Bu Retno. Dan yang paling mengganggu, aroma samar durian bercampur kunyit yang kadang tercium dari arah bilik Bu Retno setiap kali ia tampak sangat fokus merangkai klip kertasnya. Mungkinkah…?
+
+Pak Broto memutuskan untuk melakukan investigasi senyap. Dengan gerakan yang ia yakini sehalus ninja (meskipun kenyataannya lebih mirip kerbau mencoba berjalan di atas telur), ia beringsut ke arah tempat sampah di dekat meja Bu Retno. Di dalamnya, di antara tisu bekas dan bungkus wafer coklat, ia melihatnya: sebuah botol obat batuk kosong. Mereknya berbeda – 'Cap Tapir Ngantuk Ceria' – dengan rasa 'Durian Montong bertemu Kunyit Emas plus Es Serut Pelangi'. Dan di komposisinya, tertera bahan aktif: *Klipomaniakton Sulfat*.
+
+"Astaga," bisik Pak Broto pada dirinya sendiri. "Ini bukan sekadar hobi aneh. Ini… perang kerajinan tangan yang dimediasi farmasi!"
+
+Ia kembali ke mejanya, otaknya berputar. Situasi ini jauh lebih kompleks dari yang ia duga. Ini bukan hanya soal Kembang membuat syal jelek. Ini adalah manifestasi dari fenomena yang lebih besar. Mungkin semacam epidemi kreativitas paksa yang disebabkan oleh obat batuk dengan nama-nama absurd dan rasa yang menantang akal sehat. Apa yang harus ia lakukan? Melaporkannya ke HRD? Tapi formulir untuk melaporkan 'perang kerajinan tangan akibat obat batuk aneh' tidak ada. Ia harus menanganinya sendiri.
+
+Di sisi lain bilik, Kembang mulai merasakan efek sirup ungunya memudar. Percikan kreativitas liar mulai digantikan oleh sakit kepala ringan dan kesadaran yang menyelinap bahwa syal buatannya mungkin… tidak seindah yang ia bayangkan. Warna-warnanya tampak norak, glitternya berlebihan, dan strukturnya rapuh. Ia melirik ke arah Bu Retno. Patung klip kertasnya kini sudah hampir selesai. Ternyata itu bukan tapir bermain akordeon, melainkan replika detail dari dispenser air galon kantor, lengkap dengan galon cadangan di sebelahnya. Sebuah karya yang membutuhkan kesabaran tingkat dewa dan pasokan klip kertas yang mencurigakan banyaknya.
+
+Kembang merasa tertantang. Tidak! Syalnya harus tetap menjadi pusat perhatian! Ia meraih botol ungu itu lagi. "Mungkin hanya setetes lagi," gumamnya, mengabaikan dosis yang dianjurkan dan akal sehatnya sendiri.
+
+## Klimaks Berkilauan dan Resolusi Lengket
+
+Saat Kembang menenggak dosis kedua 'Cap Badak Bersin Bahagia', Pak Broto memutuskan untuk bertindak. Ia bangkit dari kursinya, merapikan dasinya yang sedikit miring, dan berjalan menuju bilik Kembang dengan otoritas seorang manajer yang gajinya tidak sepadan dengan tingkat stresnya.
+
+"Bu Kembang," katanya dengan nada tegas yang berusaha menyembunyikan kepanikannya. "Dengan segala hormat terhadap semangat daur ulang dan ekspresi artistik Anda, saya harus meminta Anda untuk… mengamankan… karya tersebut. Benda itu, eh, syal itu, tampaknya tidak sesuai dengan kode etik estetika perkantoran kita yang… yah, yang ada."
+
+Kembang, yang otaknya kembali dibanjiri gelombang ungu artifisial, menatap Pak Broto dengan pandangan membela. "Mengamankan? Pak Broto, ini bukan sekadar syal! Ini adalah simbol! Simbol perlawanan terhadap kebosanan! Simbol… eh… penggunaan kembali bungkus permen!"
+
+"Saya mengerti, Bu Kembang, tapi kilauannya sudah mencapai divisi akuntansi di lantai tiga. Dan saya khawatir strukturnya yang… cair… bisa membahayakan jalur evakuasi jika terjadi keadaan darurat," balas Pak Broto, menunjuk pada bagian syal yang mulai melorot dari meja dan membentuk genangan plastik lengket di lantai.
+
+Perdebatan sengit pun terjadi, diwarnai oleh argumen Kembang yang semakin tidak koheren tentang potensi aerodinamis syalnya dan keluhan Pak Broto tentang peraturan keselamatan kerja. Bu Retno menyaksikan drama itu dari biliknya dengan senyum tipis misterius, sambil memoles patung dispenser klip kertasnya dengan kain mikrofiber.
+
+Di puncak perdebatan, ketika Kembang sedang mendemonstrasikan bagaimana syalnya bisa digunakan sebagai 'perisai energi psikis terhadap aura negatif rapat hari Senin', ujung syal yang terbuat dari lem setengah kering dan glitter secara tidak sengaja menyentuh cangkir kopi Pak Broto yang baru diseduh. Terjadi reaksi kimia instan yang tak terduga. Kopi panas, lem lavender, glitter emas, dan sisa-sisa rasa anggur-mint-bengkuang dari tangan Kembang menyatu, menciptakan busa berwarna coklat keunguan yang mendesis dan mengeluarkan asap tipis beraroma seperti kaus kaki basah yang direndam dalam minuman bersoda rasa buah.
+
+Busa itu meluap, mengenai formulir-formulir krem pucat di meja Pak Broto, mengubahnya menjadi gumpalan kertas basah yang berkilauan. Pak Broto ternganga ngeri. Kembang terkesiap. Bu Retno sedikit mengangkat alisnya.
+
+Dalam kekacauan itu, sesuatu yang aneh terjadi. Botol 'Cap Badak Bersin Bahagia' di meja Kembang, yang sedikit terguncang akibat insiden kopi, tiba-tiba mulai bergetar hebat. Tutupnya terlepas dengan bunyi 'plop' yang keras, dan dari dalamnya keluar… bukan sirup, tapi kepulan asap ungu tebal yang berputar-putar membentuk sosok kecil samar-samar. Sosok itu tampak seperti… badak mini bersayap peri? Sebelum Kembang atau Pak Broto sempat bereaksi, sosok asap itu terbang mengitari ruangan sekali, menaburkan debu ungu halus ke mana-mana (termasuk ke patung dispenser Bu Retno, membuatnya tampak seperti baru saja menghadiri pesta cat), lalu menghilang begitu saja melalui ventilasi AC.
+
+Keheningan melanda bilik kerja empat kali lipat itu. Kopi berbuih ungu. Formulir hancur berkilauan. Syal plastik tergeletak menyedihkan. Patung dispenser berdebu ungu. Dan aroma samar ozon bercampur bengkuang tertinggal di udara.
+
+Pak Broto adalah yang pertama memecah kesunyian. "Baiklah," katanya dengan suara serak, menatap botol sirup kosong yang kini tampak sangat biasa. "Saya rasa… kita anggap saja insiden ini tidak pernah terjadi. Bu Kembang, tolong bereskan… ini. Bu Retno, patung Anda… menarik. Mungkin bisa dipertimbangkan untuk lobi?"
+
+Kembang, yang efek sirupnya kini benar-benar hilang digantikan oleh rasa malu dan sakit kepala yang nyata, hanya bisa mengangguk lemah. Ia mulai menggulung syal plastiknya yang lengket. Anehnya, setelah insiden asap ungu, syal itu terasa sedikit lebih… padat? Dan kilauannya tampak lebih redup, seolah energinya telah tersedot.
+
+Beberapa hari kemudian, suasana di Divisi Optimalisasi Pengarsipan Surat Elektronik Tak Terbaca kembali normal, atau senormal mungkin di tempat seperti itu. Syal Kembang menghilang secara misterius (rumor mengatakan petugas kebersihan mengiranya sebagai dekorasi Halloween yang gagal dan membuangnya, namun Kembang bersumpah melihat secuil plastik merah di tempat sampah pribadi Pak Broto). Patung dispenser klip kertas Bu Retno benar-benar dipajang di lobi selama sehari sebelum menghilang juga (rumornya diambil oleh CEO yang mengira itu adalah prototipe produk baru yang inovatif).
+
+Kembang tidak pernah lagi membeli 'Cap Badak Bersin Bahagia', meskipun kadang-kadang ia masih menemukan glitter emas di tempat-tempat tak terduga. Ia kembali menyeruput teh hambar kantin dan menatap grafik pai email spam. Namun, terkadang, saat menatap tumpukan bungkus permen atau klip kertas, secercah percikan aneh muncul di matanya. Mungkin bukan sirupnya. Mungkin memang ada sedikit kegilaan kreatif yang terpendam dalam diri setiap pegawai kantor yang bosan, hanya menunggu pemicu yang tepat – atau yang salah. Dan botol ungu itu? Tidak ada yang pernah melihatnya lagi, tapi kadang-kadang, jika angin bertiup dari arah ventilasi AC, tercium aroma samar anggur, mint, dan sesuatu yang tak terlukiskan seperti harapan yang salah tempat.
+
+---
+**Illustration:** "A chaotic office cubicle scene. A panicked middle-aged woman (Kembang) wearing glasses is holding a ridiculously long, messy, colorful scarf made of candy wrappers, tape, and excessive glitter. The scarf is accidentally dipping into a mug, causing purple foam to spill onto important-looking documents held by a horrified, bald manager (Pak Broto) who has glitter on his head. In the adjacent cubicle, another woman (Bu Retno) calmly polishes a small, intricate statue made entirely of paperclips, shaped like an office water dispenser, ignoring the chaos. An empty, garishly purple cough syrup bottle labeled 'Cap Badak Bersin Bahagia' sits prominently on Kembang's desk, faintly glowing. The style is absurdist and slightly cartoonish."

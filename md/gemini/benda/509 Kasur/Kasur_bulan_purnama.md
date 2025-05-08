@@ -1,0 +1,122 @@
+# Gejolak Nokturnal Perabot Filantropis
+
+## Akuisisi Horizontal yang Meragukan
+
+Jatmiko Purnomo, seorang pria yang profesinya seringkali membutuhkan penjelasan kedua, dan kadang ketiga, yaitu Auditor Sertifikasi Kehalalan Sumpit Bambu Independen, sedang menghadapi krisis eksistensial tingkat domestik. Bukan, bukan tentang makna hidup atau tempatnya di alam semesta – masalahnya jauh lebih mendesak dan, terus terang, lebih mengganggu tidurnya: kasur lamanya telah mencapai tingkat keusangan di mana ia lebih mirip lanskap topografi bulan yang penuh kawah daripada permukaan untuk beristirahat. Setiap malam adalah pertaruhan antara sakit punggung akut atau secara misterius terguling ke salah satu lembah busa yang telah menyerah pada gravitasi dan waktu.
+
+Keputusan untuk mengganti kasur sudah bulat, meski anggaran untuk peremajaan infrastruktur tidur ini setipis lapisan debu di atas sertifikat kehalalan sumpit bambu sekali pakai yang baru saja ia setujui (setelah melalui proses audit tiga hari yang melelahkan melibatkan tes laboratorium pada serpihan bambu dan wawancara mendalam dengan penebang pohon). Dompetnya menjerit protes hanya dengan memikirkan harga kasur baru di toko furnitur berjaringan dengan pramuniaga berseragam yang senyumnya tampak direkayasa secara genetik untuk menjual garansi tambahan.
+
+Maka, nasib membawanya, atau lebih tepatnya, kakinya yang lelah membawanya, ke sebuah tempat bernama "Berkah Jaya Furnitur Bekas & Hal-Hal Ganjil Lainnya". Nama toko itu sendiri seharusnya sudah menjadi bendera merah yang cukup besar, mungkin bahkan spanduk berukuran stadion, tapi Jatmiko sedang dalam mode hemat akut. Toko itu berhimpitan di antara panti pijat refleksi dengan neon berkedip yang menjanjikan "Relaksasi Hingga ke Tulang Sumsum" dan sebuah toko kelontong yang tampaknya berspesialisasi menjual hanya satu jenis biskuit jahe kedaluwarsa.
+
+Di dalamnya, udara terasa berat oleh aroma kamper, debu sejarah, dan kemungkinan samar jamur eksotis. Seorang pria keriput dengan kacamata setebal dasar botol soda, yang memperkenalkan dirinya hanya sebagai Pak Gondo (meski narator ini punya firasat kuat namanya bukan itu, tapi mari kita ikuti saja alurnya), menyambut Jatmiko dengan antusiasme seseorang yang baru saja menemukan spesies jamur baru di lipatan kursi berlengan kulit imitasi.
+
+"Cari apa, Mas? Perabot untuk menopang mimpi? Atau sekadar tempat untuk melupakan tagihan?" tanya Pak Gondo, suaranya berderak seperti radio tua yang mencoba menangkap siaran dari dimensi lain.
+
+"Saya butuh kasur," kata Jatmiko, mencoba terdengar tegas sambil menghindari kontak mata dengan sebuah lampu meja berbentuk flamingo yang mengenakan topi fedora. "Yang… layak. Dan murah. Sangat murah, kalau boleh jujur."
+
+Pak Gondo tersenyum lebar, memperlihatkan beberapa gigi emas dan lebih banyak lagi ruang kosong. "Ah, kasur! Fondasi peradaban! Tempat ide-ide brilian lahir dan kaus kaki hilang secara misterius! Saya punya barang spesial untuk Mas!"
+
+Ia membawa Jatmiko melewati labirin lemari reyot, tumpukan piring porselen retak, dan sebuah manekin penjahit yang mengenakan kostum astronot era Apollo yang sudah menguning. Akhirnya, mereka tiba di sebuah sudut remang-remang di mana sebuah kasur ukuran *queen* teronggok dengan megah, atau setidaknya, dengan keangkuhan yang tidak pada tempatnya.
+
+Kasur itu dibungkus kain pelapis bermotif bunga-bunga tropis yang warnanya sudah agak pudar menjadi palet nostalgia yang samar. Terlihat cukup kokoh, tidak ada lembah busa yang menganga. Harganya? "Harga teman," bisik Pak Gondo, yang ternyata berarti lebih murah dari biaya berlangganan layanan *streaming* selama tiga bulan. Jatmiko, dibutakan oleh prospek penghematan, nyaris tidak memperhatikan beberapa keanehan kecil.
+
+Pertama, ada label peringatan yang dijahit dengan buruk di salah satu sudut, tulisannya hampir pudar, tapi Jatmiko samar-samar bisa membaca sesuatu tentang "…kondisi pencahayaan… stabil… fase non-reflektif… sangat dianjurkan…" Ia mengabaikannya sebagai bahasa hukum standar yang tidak relevan, mungkin terjemahan buruk dari bahasa asing. Siapa pula yang membaca label kasur?
+
+Kedua, ada noda aneh di sudut lain. Bukan noda kopi atau tumpahan misterius yang biasa ditemukan di furnitur bekas. Noda ini berbentuk rumit, seperti jaringan jalan di sebuah kota yang tidak dikenal, lengkap dengan beberapa simbol kecil yang tidak dapat diidentifikasi. "Ah, itu seni abstrak bawaan pabrik," jelas Pak Gondo cepat saat Jatmiko menunjuknya. "Menambah karakter." Jatmiko, yang pengetahuannya tentang seni abstrak terbatas pada coretan keponakannya di dinding, hanya mengangguk.
+
+Transaksi terjadi dengan cepat. Kasur diangkut ke apartemen Jatmiko di Perumahan Griya Fauna Ceria Blok C Nomor 8 (nama perumahan yang ironis mengingat satu-satunya fauna yang terlihat hanyalah kucing liar bermuka masam dan sesekali kecoa berukuran heroik). Malam itu, setelah susah payah menyingkirkan kasur lamanya (yang sekarang berfungsi sebagai instalasi seni modern yang tidak disengaja di tempat sampah umum), Jatmiko merebahkan diri di atas akuisisi barunya. Rasanya… nyaman. Sangat nyaman. Ia tertidur hampir seketika, bermimpi tentang sumpit bambu yang bisa terbang dan membayar tagihan pajaknya. Narator ini, bagaimanapun, punya firasat buruk. Firasat seukuran kasur *queen* itu sendiri.
+
+## Fenomena Kaus Kaki Anomali
+
+Beberapa minggu berlalu dalam kedamaian horizontal yang membahagiakan. Jatmiko bangun setiap pagi dengan perasaan segar, punggungnya berterima kasih, dan dompetnya masih relatif tebal. Ia mulai berpikir bahwa mungkin "Berkah Jaya Furnitur Bekas & Hal-Hal Ganjil Lainnya" adalah permata tersembunyi, bukan sarang keanehan yang harus dihindari. Oh, betapa naifnya seorang auditor sertifikasi kehalalan sumpit bambu.
+
+Lalu, datanglah malam bulan purnama pertama sejak kasur baru itu menghuni kamarnya. Jatmiko, yang tidak terlalu percaya takhayul namun memiliki apresiasi estetika terhadap cahaya bulan yang menerobos jendela, tidur seperti biasa. Namun, pagi harinya, sesuatu terasa… aneh.
+
+Saat ia menginjakkan kaki keluar dari tempat tidur, matanya menangkap pemandangan yang membingungkan di lantai kamarnya. Semua kaus kakinya – yang biasanya berserakan di keranjang cucian kotor, tersembunyi di bawah tempat tidur, atau membentuk pasangan yang tidak serasi di laci – kini tersusun rapi di lantai parket. Tidak hanya rapi, tapi *sangat* rapi. Disusun berdasarkan warna, dari putih pudar hingga hitam pekat. Diurutkan berdasarkan panjang, dari mata kaki hingga betis. Bahkan dikategorikan berdasarkan tingkat kelunturan dan keberadaan lubang kecil di jempol kaki. Itu adalah sebuah katalog kaus kaki yang metodis dan sedikit menyeramkan.
+
+"Aneh," gumam Jatmiko pada dirinya sendiri. "Aku pasti *sleepwalking* semalam. Stres kerja, mungkin. Terlalu banyak memikirkan standar kehalalan serat bambu." Ia mengangkat bahu, membereskan kaus kaki itu kembali ke laci (meski dengan rasa hormat baru pada kerapian susunannya), dan melupakan kejadian itu.
+
+Narator ini, tentu saja, tahu lebih baik. *Sleepwalking* yang menghasilkan katalogisasi tekstil kaki? Sangat tidak mungkin, kecuali Jatmiko diam-diam adalah seorang kurator museum kaus kaki di malam hari. Tapi Jatmiko, seperti kebanyakan manusia yang berhadapan dengan hal yang tidak dapat dijelaskan, memilih penjelasan yang paling nyaman, bukan yang paling mungkin. Ini adalah bentuk penyangkalan diri yang sama yang membuatnya percaya bahwa makan sebungkus keripik kentang rasa rumput laut panggang sambil menonton dokumenter tentang gletser mencair adalah aktivitas yang netral kalori.
+
+Bulan berikutnya, siklus lunar kembali mencapai puncaknya. Bulan purnama bersinar terang, mengubah bayangan di kamar Jatmiko menjadi bentuk-bentuk abstrak yang bisa disalahartikan sebagai monster lemari atau, lebih mungkin, tumpukan pakaian kotor yang belum sempat ia urus. Pagi harinya, fenomena itu terjadi lagi, tetapi kali ini dengan eskalasi yang mengkhawatirkan.
+
+Bukan hanya kaus kaki. Sapu tangan kotak-kotaknya, yang ia kumpulkan dari berbagai acara pernikahan sebagai suvenir, kini terlipat rapi membentuk formasi origami angsa di atas meja nakas. Dasi-dasi sutranya (yang jarang dipakai karena profesinya tidak menuntut formalitas sejauh itu) tergantung di gagang pintu lemari, diurutkan berdasarkan pola dan lebar. Bahkan beberapa lembar struk belanjaan dari supermarket yang tergeletak di meja kini tersusun berdasarkan tanggal dan total pembelanjaan.
+
+Ini bukan *sleepwalking*. Ini adalah intervensi organisasi tingkat lanjut. Jantung Jatmiko mulai berdebar lebih kencang. Ia melihat sekeliling kamarnya, mencari tanda-tanda penyusup. Jendela terkunci. Pintu tertutup rapat. Tidak ada jejak kaki berlumpur, tidak ada surat ancaman yang ditulis dengan huruf dari potongan majalah. Hanya kerapian yang mengganggu dan aroma samar ozon, seperti setelah badai petir kecil di dalam ruangan.
+
+Matanya tertuju pada kasur. Kasur yang nyaman. Kasur yang murah. Kasur dengan noda peta abstrak dan label peringatan aneh. Mungkinkah? Tidak, itu konyol. Kasur hanyalah tumpukan pegas, busa, dan kain. Kasur tidak bisa menyusun kaus kaki. Kasur tidak punya opini tentang kerapian dasi. Ini pasti hal lain. Tetangga iseng? Tikus dengan gangguan obsesif-kompulsif yang luar biasa terorganisir? Radiasi kosmik yang mempengaruhi preferensi penataan barang-barang kecil? (Narator ini cenderung memilih opsi ketiga, hanya karena kedengarannya lebih ilmiah secara absurd).
+
+Namun, benih kecurigaan telah ditanam. Kasur itu, yang tadinya merupakan sumber kenyamanan, kini mulai memancarkan aura misteri yang samar. Jatmiko mulai meliriknya dengan curiga setiap kali melewati kamar tidur. Ia bahkan mulai merasakan getaran halus yang aneh saat mencoba tidur di malam-malam biasa, sesuatu yang sebelumnya ia abaikan sebagai settling rumah atau truk sampah yang lewat di kejauhan.
+
+## Investigasi Matras dan Interogasi Penjaga Malam
+
+Kecurigaan Jatmiko terhadap perabot tidurnya tumbuh seiring dengan tumpukan kaus kaki yang semakin terorganisir setiap bulan purnama. Ia memutuskan sudah waktunya untuk melakukan investigasi. Sebagai seorang auditor, ia terlatih untuk mencari ketidaksesuaian, anomali, dan bukti tersembunyi – meskipun biasanya pada serat bambu, bukan pada pegas kasur.
+
+Ia memulai dengan pemeriksaan fisik kasur yang lebih teliti. Label peringatan itu. Dengan bantuan kaca pembesar (yang biasanya ia gunakan untuk memeriksa kehalusan potongan sumpit) dan cahaya senter ponselnya, ia berhasil menguraikan lebih banyak kata: "PERINGATAN: Operasional optimal hanya di bawah kondisi pencahayaan artifisial stabil. Paparan langsung pada iluminasi siklikal alami fase non-reflektif penuh (terutama >98% visibilitas permukaan) dapat memicu… *fungsi sekunder tak terduga*. Produsen tidak bertanggung jawab atas reorganisasi spontan barang-barang kecil, manifestasi pola berulang, atau keinginan mendadak untuk melipat pakaian dalam dengan presisi geometris."
+
+"Fungsi sekunder tak terduga?" gumam Jatmiko. "Reorganisasi spontan barang-barang kecil?" Ini terdengar persis seperti masalahnya. Dan "iluminasi siklikal alami fase non-reflektif penuh" jelas merupakan cara birokratis yang berbelit-belit untuk mengatakan "bulan purnama".
+
+Lalu, noda peta itu. Ia memeriksanya lagi. Dengan kaca pembesar, ia bisa melihat detail yang lebih halus. Itu bukan sekadar noda acak. Garis-garis itu tampak seperti jalan, sungai, atau mungkin kontur tanah. Simbol-simbol kecil itu… salah satunya tampak seperti menara air mini, yang lain seperti pohon bonsai yang marah. Itu adalah peta. Peta tempat yang tidak ia kenal. Dan anehnya, peta itu tampak sedikit berbeda setiap kali ia melihatnya, seolah-olah garis-garisnya bergerak sangat pelan. (Narator ini ingin menunjukkan bahwa ini mungkin hanya efek kelelahan mata Jatmiko atau imajinasinya yang terlalu aktif, tapi di mana serunya itu?)
+
+Jatmiko mencoba mengingat Pak Gondo dan toko "Berkah Jaya Furnitur Bekas & Hal-Hal Ganjil Lainnya". Ia harus menanyakan asal-usul kasur ini. Mungkin ada buku manualnya? Atau setidaknya penjelasan yang lebih masuk akal daripada label peringatan pudar. Ia kembali ke lokasi toko itu, hanya untuk menemukan bahwa tempat itu sekarang ditempati oleh sebuah studio yoga kambing (sebuah tren kesehatan baru yang melibatkan peregangan di antara hewan-hewan ternak yang mengunyah). Tidak ada jejak Pak Gondo atau furnitur bekasnya. Seolah-olah toko itu hanya muncul saat dibutuhkan oleh seseorang dengan anggaran terbatas dan selera yang meragukan.
+
+Frustrasi, Jatmiko memutuskan untuk mencoba sumber informasi lain: Pak Bronto, petugas keamanan Perumahan Griya Fauna Ceria yang terlalu bersemangat. Pak Bronto dikenal karena mencatat setiap kejadian, sekecil apa pun, di buku log besarnya yang tebal. Dari "Kucing Oranye Terlihat Mencuri Ikan Asin dari Jemuran Blok B No. 3" hingga "Suara Aneh Mirip Terompet Patah Terdengar dari Arah Taman Bermain Pukul 02:15".
+
+Jatmiko menemui Pak Bronto di pos jaganya, sebuah bangunan kecil yang lebih mirip kotak sepatu raksasa daripada pusat keamanan. Pak Bronto sedang asyik menulis di buku lognya dengan pensil yang diraut sangat runcing.
+
+"Pak Bronto," sapa Jatmiko hati-hati. "Ada yang ingin saya tanyakan. Apakah Bapak pernah melihat sesuatu yang… aneh… di sekitar Blok C Nomor 8, terutama pada malam bulan purnama?"
+
+Pak Bronto mendongak, matanya berbinar di balik kacamata tebalnya. "Aneh? Tentu saja, Pak Jatmiko! Saya mencatat semuanya! Mari kita lihat…" Ia membalik-balik halaman buku lognya dengan penuh semangat. "Ah, ini dia! Bulan lalu, tanggal 15, pukul 03:17. Catatan: 'Aktivitas penyusunan tekstil mencurigakan terdeteksi melalui jendela lantai dua Blok C Nomor 8. Pola warna gradasi dari terang ke gelap. Sangat metodis. Pelaku tidak terlihat. Kemungkinan melibatkan kaus kaki.' Saya hampir menelepon unit khusus penanganan anomali tekstil, tapi saya tidak yakin nomornya berapa."
+
+Jatmiko menelan ludah. "Jadi… Bapak melihatnya?"
+
+"Melihat apa, Pak? Saya hanya melihat hasilnya dari kejauhan dengan teropong saya. Terlalu rapi untuk dianggap acak. Saya pikir mungkin ada kompetisi melipat pakaian rahasia antar penghuni. Tapi kaus kaki? Agak spesifik, bukan?" Pak Bronto kembali menulis di lognya. "Menambahkan catatan: 'Penghuni Blok C No. 8 (Pak Jatmiko P.) menunjukkan minat pada anomali tekstil. Mungkin terlibat? Atau korban? Perlu observasi lebih lanjut.'"
+
+Jatmiko mundur perlahan dari pos jaga, merasa lebih bingung dan sedikit lebih paranoid dari sebelumnya. Pak Bronto tidak banyak membantu, selain mengonfirmasi bahwa *sesuatu* memang terjadi dan bahwa ia sekarang mungkin dianggap sebagai tersangka utama dalam kasus Kaus Kaki Tersusun Rapi. Satu-satunya kesimpulan yang tersisa, betapapun absurdnya, adalah bahwa kasurnya memang penyebabnya. Kasur itu, entah bagaimana, adalah mesin penata kaus kaki bertenaga bulan purnama.
+
+## Eskalasi Tekstil dan Tangen Ilmiah Semu
+
+Mengetahui sumber masalah tidak serta merta memberikan solusi. Jatmiko kini terjebak dengan perabot tidur yang memiliki hobi nokturnal yang sangat spesifik dan mengganggu. Ia mencoba berbagai strategi mitigasi, masing-masing lebih putus asa dari sebelumnya.
+
+Pertama, ia mencoba membalik kasur. Mungkin sisi bawahnya tidak memiliki "fungsi sekunder tak terduga". Hasilnya? Pada bulan purnama berikutnya, ia bangun dan menemukan semua buku di raknya telah diatur ulang berdasarkan warna sampul dan tinggi buku. Rupanya, sisi bawah kasur memiliki preferensi organisasi yang berbeda, berfokus pada literatur daripada tekstil kaki. Ini tidak membantu.
+
+Kedua, ia mencoba menutup jendela kamarnya rapat-rapat dengan tirai *blackout* tebal, berharap bisa menghalangi "iluminasi siklikal alami fase non-reflektif penuh". Ini tampaknya berhasil mengurangi intensitas fenomena tersebut – hanya setengah dari kaus kakinya yang tersusun – tetapi sebagai efek samping, kasur itu mulai mengeluarkan suara dengungan rendah yang konstan sepanjang malam, seperti lemari es yang sedang merenungkan makna keberadaannya. Suara itu membuatnya lebih sulit tidur daripada ancaman kaus kaki yang terorganisir.
+
+Ketiga, ia mencoba tidur di sofa di ruang tamu. Sofa itu, yang juga dibeli dari sumber yang kurang bereputasi (lelang barang sitaan kantor pegadaian), ternyata memiliki keanehannya sendiri. Setiap jam ganjil antara pukul 11 malam dan 5 pagi, sofa itu akan mengeluarkan suara keras yang sangat mirip klakson kapal feri. Jatmiko tidak tahu mengapa atau bagaimana, dan ia terlalu lelah untuk menyelidikinya. Antara kasur penata kaus kaki dan sofa berk sirens, ia memilih yang lebih tenang.
+
+Selama periode ini, narator ini merasa perlu menyisipkan sedikit konteks (yang sepenuhnya dibuat-buat dan mungkin tidak akurat secara ilmiah, tapi hei, ini cerita absurd). Ada teori yang beredar di kalangan ahli fisika pinggiran dan desainer furnitur eksentrik bahwa beberapa bahan, terutama busa memori generasi awal yang diproduksi di bawah kondisi medan magnet yang tidak stabil, dapat menyimpan semacam 'resonansi lingkungan'. Teori ini, yang dikenal sebagai Hipotesis Gema Material Kuantum Domestik (atau HGKMKD, karena para ilmuwan suka akronim yang rumit), menyatakan bahwa paparan berulang terhadap pola energi tertentu – seperti, katakanlah, cahaya bulan purnama yang terkonsentrasi – dapat 'membangkitkan' resonansi ini, menyebabkannya berinteraksi dengan medan kuantum lokal dalam cara yang tidak terduga. Interaksi ini, menurut Profesor Quentin Quibble dari Universitas Antah Berantah (yang tesis doktoralnya ditolak karena dianggap 'terlalu imajinatif bahkan untuk fisika teoretis'), dapat bermanifestasi sebagai tindakan organisasi spontan pada objek bermassa rendah di dekatnya, seperti kaus kaki atau struk belanjaan. Tentu saja, teori ini secara luas dianggap omong kosong, tetapi dalam konteks kasur Jatmiko, ia menawarkan penjelasan yang setidaknya terdengar lebih canggih daripada "kasur saya dirasuki roh pustakawan yang sangat rapi".
+
+Jatmiko, yang tidak mengetahui tentang HGKMKD atau Profesor Quibble, hanya merasa semakin putus asa. Kasur itu tidak hanya mengatur barang-barangnya, tetapi juga mulai mempengaruhi mimpinya. Ia bermimpi tentang diagram alir organisasi lemari pakaian, tentang algoritma penyortiran kaus kaki yang efisien, tentang debat filosofis antara kaus kaki katun dan kaus kaki wol mengenai superioritas termal masing-masing. Pekerjaannya sebagai auditor sertifikasi kehalalan sumpit bambu mulai terasa kabur dibandingkan dengan kompleksitas manajemen tekstil nokturnal yang dipaksakan padanya.
+
+## Apogeum Keganjilan Pegas dan Filantropi Serat
+
+Bulan purnama berikutnya menjelang. Jatmiko merasa lelah berkelit. Ia lelah mencoba menipu kasurnya, lelah tidur diiringi dengungan lemari es, dan sangat lelah bangun untuk menemukan koleksi dasinya telah diikat menjadi simpul-simpul pelaut yang rumit. Malam ini, ia memutuskan untuk menghadapinya. Ia akan begadang. Ia akan mengamati. Ia akan menyaksikan "fungsi sekunder tak terduga" itu beraksi.
+
+Ia menyiapkan pos observasi di sudut kamarnya, duduk di kursi belajar yang tidak nyaman, bersenjatakan secangkir kopi kental (yang mungkin akan membuatnya terjaga hingga bulan purnama berikutnya) dan buku catatan (untuk mendokumentasikan temuan, seperti Pak Bronto). Lampu kamar dimatikan, hanya cahaya pucat bulan purnama yang membanjiri ruangan melalui jendela yang sengaja dibiarkan terbuka.
+
+Jam berdetak melewati tengah malam. Udara terasa tegang, atau mungkin itu hanya efek kafein. Kasur itu terbaring diam, tampak polos dan tidak berbahaya. Jatmiko mulai bertanya-tanya apakah ia hanya berhalusinasi selama ini. Mungkin ia benar-benar *sleepwalking*. Mungkin ia hanya perlu liburan.
+
+Tepat ketika keraguan mulai merayap masuk, sesuatu terjadi. Getaran halus dimulai, seperti yang ia rasakan sebelumnya, tetapi kali ini lebih kuat. Kasur itu tampak… bernapas? Tidak, bukan bernapas, lebih seperti berdenyut lembut. Lalu, noda peta di sudut kasur mulai bersinar. Bukan sinar terang, tapi cahaya redup kehijauan yang berdenyut seirama dengan getaran kasur.
+
+Jantung Jatmiko berdegup kencang. Ia mencengkeram buku catatannya. Ini dia. Momen kebenaran.
+
+Tapi kasur itu tidak mulai menyusun kaus kaki yang sudah ada. Sebaliknya, sesuatu yang jauh lebih aneh terjadi. Dari bawah kasur, dari serat-serat debu dan bulu halus yang tak terhindarkan berkumpul di kolong tempat tidur mana pun, materi mulai berkumpul. Debu itu tampak menari-nari, ditarik oleh kekuatan tak terlihat ke arah kasur. Getaran kasur menjadi lebih intens, dan cahaya dari noda peta semakin terang.
+
+Perlahan, seperti printer 3D yang sangat lambat dan terbuat dari bahan organik yang meragukan, bentuk-bentuk mulai muncul dari kumpulan debu itu. Bentuk-bentuk silinder kecil, berpasangan. Kaus kaki. Kasur itu tidak hanya *menyusun* kaus kaki, ia *menciptakan* kaus kaki baru dari debu di bawahnya.
+
+Jatmiko ternganga, kopinya terlupakan. Ia menyaksikan dengan takjub sekaligus ngeri saat sepasang kaus kaki berwarna abu-abu debu selesai terbentuk, lalu dengan lembut didorong keluar dari bawah kasur ke lantai. Dan di pergelangan kaki setiap kaus kaki baru itu, tercetak dengan jelas pola yang sama persis dengan noda peta di kasur.
+
+Kasur itu terus bekerja sepanjang malam. Menciptakan kaus kaki demi kaus kaki, masing-masing dengan peta misterius tercetak di atasnya. Pagi menjelang, lantai kamar Jatmiko dipenuhi lusinan pasang kaus kaki baru, semuanya terbuat dari debu dan serat, semuanya membawa peta ke tempat yang tidak diketahui.
+
+Ini bukan sekadar mesin penata. Ini adalah pabrik kaus kaki mini bertenaga bulan. Sebuah mesin filantropis yang aneh, mencoba memberikan sesuatu kepada pemiliknya – dalam hal ini, petunjuk arah dalam bentuk alas kaki. Ke mana peta itu menunjuk? Mengapa melalui kaus kaki? Pertanyaan-pertanyaan ini berputar di kepala Jatmiko yang kelelahan.
+
+Narator ini (yang sekarang mulai meragukan kewarasannya sendiri setelah menceritakan ini) tidak bisa memberikan jawaban pasti. Mungkin kasur itu adalah artefak dari peradaban kuno yang berkomunikasi melalui tekstil. Mungkin itu adalah prototipe gagal dari Departemen Pariwisata yang mencoba mempromosikan tujuan wisata yang tidak jelas melalui cara yang sangat tidak konvensional. Atau mungkin, hanya mungkin, itu hanyalah kasur yang sangat, sangat aneh.
+
+Jatmiko, setelah beberapa hari merenung (dan mencoba memakai salah satu kaus kaki debu itu, yang ternyata sangat gatal), akhirnya mencapai semacam penerimaan. Ia tidak bisa menghentikan kasurnya. Ia tidak bisa memahaminya. Jadi, ia memutuskan untuk hidup dengannya.
+
+Ia mulai mengumpulkan kaus kaki berpeta itu setiap bulan purnama. Ia mencoba memecahkan kode petanya, membandingkannya dengan peta bumi yang ada, tetapi tidak berhasil. Akhirnya, ia punya ide. Mengikuti 'semangat filantropis' kasurnya, ia mulai menyumbangkan kaus kaki-kaus kaki unik itu ke panti asuhan lokal, dengan catatan kecil: "Semoga ini membawamu ke tempat yang menarik."
+
+Apakah anak-anak panti asuhan itu pernah mengikuti peta di kaus kaki mereka? Apakah peta itu menunjuk ke harta karun, atau hanya ke pabrik kaus kaki lain yang lebih normal? Narator ini, yang merasa ceritanya sudah cukup panjang dan aneh, memilih untuk tidak tahu. Jatmiko Purnomo terus tidur di kasurnya, sesekali terbangun oleh getaran lembut dan cahaya hijau redup, menerima takdirnya sebagai pemilik perabot tidur paling produktif dan membingungkan di Perumahan Griya Fauna Ceria. Dan Pak Bronto terus mencatat, menambahkan entri baru di lognya: "Peningkatan signifikan donasi kaus kaki berpola aneh ke panti asuhan lokal. Sumber tidak diketahui, tapi dicurigai terkait dengan aktivitas tekstil nokturnal di Blok C No. 8. Investigasi mode berlanjut." Hidup, seperti kasur Jatmiko, terus berjalan dengan cara yang aneh dan tidak terduga.
+
+---
+**Illustration:** "A slightly panicked man, Jatmiko Purnomo, peeks from behind a doorway into his dimly moonlit bedroom. In the center, a large queen-sized bed is visibly vibrating with a faint greenish glow emanating from a map-shaped stain on its corner. Wisps of dust from under the bed are coalescing into pairs of socks, which are being gently pushed out onto the floor. Dozens of newly formed, dusty socks, each bearing the same strange map pattern, litter the floor around the bed. The overall mood is absurdly domestic yet bizarrely industrious. Style: Whimsical, slightly surreal cartoon."

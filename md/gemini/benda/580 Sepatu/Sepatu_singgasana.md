@@ -1,0 +1,122 @@
+# Balada Alas Kaki Kerajaan
+
+## Singgasana yang Rewel dan Raja yang Pedih Kaki
+
+Kerajaan Alasraya adalah sebuah anomali geografis dan kultural yang membingungkan para kartografer dan antropolog selama berabad-abad. Bukan karena lokasinya yang terjepit di antara Pegunungan Dengkul Goyah dan Lautan Kaus Kaki Hilang, melainkan karena obsesi nasionalnya yang tunggal dan absolut: sepatu. Di Alasraya, sepatu bukan sekadar alas kaki; ia adalah fondasi peradaban, mata uang sosial, penentu status, dan, yang paling penting, sumber utama sakit kepala bagi penguasanya saat ini, Rajapaduka Sol Agung ke-73.
+
+Rajapaduka Sol Agung bukanlah raja yang jahat. Ia cenderung baik hati, walau sedikit pelupa (seringkali lupa di mana ia meletakkan sepatu kirinya) dan memiliki kecenderungan mengkhawatirkan hal-hal sepele seperti tingkat kekilapan gesper sepatunya atau apakah motif sol sepatunya sudah sesuai dengan pola awan hari itu. Namun, sumber utama penderitaannya bukanlah tanggung jawab kenegaraan atau ancaman dari kerajaan tetangga (Kerajaan Kaus Kaki Bolong, yang secara kronis tidak kompeten dalam invasi karena selalu tersandung tali sepatu mereka sendiri). Tidak, penderitaan terbesar Rajapaduka Sol Agung bersifat sangat harfiah dan terletak tepat di bawah bagian tubuhnya yang paling agung: Singgasana Tapak Suci.
+
+Singgasana Tapak Suci adalah mahakarya sekaligus mimpi buruk ergonomis. Dibangun oleh Pengrajin Legendaris Tumpal Pertama berabad-abad silam, singgasana ini tidak terbuat dari emas, permata, atau kayu langka. Ia tersusun dari ratusan, mungkin ribuan, pasang sepatu bersejarah. Ada sepatu bot kulit milik Jenderal Telapak Perkasa yang menaklukkan Suku Sandal Jepit Kuno, sepatu dansa kaca Ratu Renda Kaki Indah (hanya sebelah kiri, yang kanan konon masih dicari pangeran dari negeri dongeng sebelah), mokasin bulu milik Duta Besar Negeri Salju Abadi yang ditukar dengan resep sup hangat, bahkan sandal kayu sederhana milik Filsuf Alas Bijak yang terkenal karena argumennya bahwa "alam semesta adalah sepatu yang terlalu besar untuk kaki Tuhan". Semuanya dilem dan dipaku menjadi satu kesatuan yang megah, berkilauan, dan luar biasa tidak nyaman.
+
+Setiap pagi, ritual yang sama terulang. Rajapaduka Sol Agung, setelah melalui proses pemilihan sepatu pagi yang memakan waktu rata-rata 47 menit (melibatkan konsultasi dengan Penata Gaya Kaki Kerajaan dan pemeriksaan ramalan cuaca sol sepatu), akan mendekati singgasana dengan langkah ragu. Ia akan mencoba duduk, menggeser sedikit ke kiri, lalu ke kanan, mencoba menemukan posisi di mana tumit sepatu bot kavaleri abad ke-15 tidak menusuk tulang ekornya atau gesper sepatu pesta Ratu Renda tidak menjepit lipatan jubah kerajaannya. Usahanya selalu sia-sia.
+
+"Rekatara," keluh Raja suatu pagi, sambil menggeliat tidak nyaman di atas tumpukan alas kaki bersejarah itu. "Aku bersumpah, singgasana ini semakin membenciku setiap hari. Kemarin, aku yakin sepatu *pantofel* milik Menteri Keuangan Borosono yang terkenal korup itu sengaja menjulurkan lidahnya padaku."
+
+Penasihat Regal Rekatara, seorang pria kurus berkacamata tebal dengan ekspresi wajah permanen seolah-olah baru saja menelan kamus yang tidak enak, menghela napas. Helaan napas Rekatara adalah sebuah bentuk seni tersendiri, mampu menyampaikan berbagai nuansa, mulai dari kekecewaan ringan hingga keputusasaan kosmik. Kali ini, helaan napasnya berada di spektrum "Oh, bukan masalah singgasana *lagi*".
+
+"Paduka," kata Rekatara dengan nada datar, "Singgasana Tapak Suci adalah simbol kesinambungan dan sejarah Alasraya. Ketidaknyamanannya, menurut para pujangga istana, adalah pengingat akan beban tanggung jawab yang Paduka emban."
+
+"Beban tanggung jawab tidak seharusnya terasa seperti diduduki landak laut bersepatu bot," gerutu Raja. "Bagaimana aku bisa fokus memerintah dengan bijak jika bagian belakangku terasa seperti medan perang miniatur Perang Sol Sepatu Seratus Tahun? Kita perlu solusi. Mungkin bantalan? Bantalan yang sangat, sangat tebal?"
+
+Rekatara memijat pelipisnya. "Paduka, menambahkan bantalan pada Singgasana Tapak Suci dianggap sebagai tindakan penghinaan terhadap leluhur. Pasal 37B, ayat 4C dalam Kitab Undang-Undang Hukum Alas Kaki Kerajaan secara spesifik melarang modifikasi kenyamanan singgasana." Ia berhenti sejenak, lalu menambahkan dengan nada sedikit sinis, "Konon, leluhur kita percaya bahwa raja yang terlalu nyaman akan menjadi malas dan lupa mengikat tali sepatunya sendiri."
+
+Raja mendengus. "Leluhur kita jelas tidak pernah harus duduk di atas sepatu bot *hiking* milik Penjelajah Kaki Kapalan selama rapat anggaran tahunan. Omong-omong soal anggaran, bagaimana kabar Departemen Urusan Sol dan Hak Kaki Kerajaan? Aku dengar mereka mengajukan dana tambahan untuk penelitian 'dampak psikologis warna tali sepatu terhadap produktivitas nasional'."
+
+"Proposal tersebut sedang ditinjau oleh Sub-Komite Evaluasi Kelayakan Benang Sepatu, Paduka," jawab Rekatara tanpa ekspresi. "Mereka berjanji akan memberikan laporan awal dalam enam bulan ke depan, setelah menyelesaikan studi banding ke Negeri Sepatu Bot Karet."
+
+Raja hanya bisa mengerang pelan, merasakan ujung sepatu *stiletto* milik bangsawan wanita yang terkenal genit dari abad ke-18 menusuk pahanya. Di antara tumpukan sepatu mewah dan bersejarah itu, ada satu yang selalu menarik perhatiannya, bukan karena kemewahannya, tapi justru karena kesederhanaannya yang mencolok: sepasang sepatu bot karet berwarna kuning cerah, tampak usang dan tidak pada tempatnya, terjepit di antara sepatu dansa perak dan sepatu kulit buaya. Sepatu itu milik siapa, dan mengapa ada di sana, tak ada yang tahu pasti. Legenda istana menyebutnya milik seorang tukang kebun istana pertama yang secara tidak sengaja ikut terpaku saat singgasana dibuat. Raja sering bertanya-tanya apakah sang tukang kebun juga merasa tidak nyaman.
+
+## Isu Sepatu Nasional dan Bisikan Pemberontakan
+
+Ketidaknyamanan personal Rajapaduka Sol Agung segera tersisihkan oleh krisis nasional yang mengguncang Alasraya hingga ke fondasi sol sepatunya. Kabar buruk datang dari kurator Museum Alas Kaki Nasional, seorang pria bernama Tumit Tremolo yang selalu tampak di ambang serangan panik (biasanya karena khawatir ada debu yang hinggap di pajangan sepatu langka). Dengan suara bergetar dan wajah sepucat kaus kaki putih yang baru dicuci, Tumit Tremolo melaporkan bahwa Sepatu Legendaris "Pelangkah Cakrawala" telah hilang dari ruang pamer utamanya.
+
+Kepanikan melanda ibu kota, Kota Tapak Megah. Pelangkah Cakrawala bukan sembarang sepatu. Konon, sepatu bersol tipis berwarna biru langit itu pernah dipakai oleh penjelajah legendaris Kaki Jauh Melangkah saat ia pertama kali memetakan Pegunungan Dengkul Goyah dan (menurut legenda yang kurang populer) secara tidak sengaja menemukan resep rahasia acar lobak terbaik di kerajaan. Kehilangan sepatu itu setara dengan kehilangan mahkota kerajaan, atau bahkan lebih buruk, setara dengan menyadari bahwa kau memakai dua sepatu yang berbeda warna ke pesta dansa terpenting tahun itu.
+
+"Ini semua salah singgasana terkutuk itu!" raung Raja Sol Agung dalam rapat darurat Dewan Penasihat Kaki Kerajaan. "Bagaimana aku bisa berkonsentrasi pada keamanan pusaka nasional jika aku harus terus-menerus khawatir kapan tumit sepatu bot bajak laut Kapten Kaki Besi akan menusuk ginjalku?"
+
+Rekatara, yang sedang mempelajari laporan awal tentang insiden tersebut (yang sebagian besar berisi keluhan Tumit Tremolo tentang sistem alarm museum yang serumit instruksi merakit lemari sepatu dari Swedia), hanya mengangkat alis. "Dengan segala hormat, Paduka, saya ragu ada korelasi langsung antara ergonomi singgasana dengan kemampuan penjaga museum untuk tidak tertidur saat bertugas."
+
+Namun, hilangnya Pelangkah Cakrawala memberikan angin segar bagi kelompok bawah tanah yang selama ini beroperasi di lorong-lorong gelap dan gang-gang becek di mana sol sepatu berkualitas buruk sering menemui ajalnya: Gerakan Kaki Merdeka. Dipimpin oleh sosok karismatik bernama Barukaki Sendiko, seorang mantan filsuf jalanan yang dipecat dari universitas karena tesisnya yang berjudul "Penindasan Ontologis Sol Sepatu Karet terhadap Kebebasan Jari Kaki", gerakan ini mengadvokasi penghapusan tirani sepatu dan kembalinya manusia pada keadaan alaminya: bersandal jepit, atau lebih baik lagi, tidak beralas kaki sama sekali.
+
+"Saudara-saudari seperjuangan tanpa alas kaki!" seru Barukaki Sendiko di markas rahasia mereka (sebuah gudang tua yang berbau campuran kaus kaki basah dan idealisme yang menggebu-gebu). "Lihatlah! Rezim Sol Agung yang korup bahkan tidak bisa menjaga sepatu kesayangan mereka sendiri! Ini adalah bukti bahwa sistem yang dibangun di atas kulit dan karet ini sudah lapuk! Mereka terobsesi dengan sepatu mewah sementara rakyat jelata harus menderita kapalan karena sepatu murah!"
+
+Para pengikutnya, campuran aneh dari kaum intelektual frustrasi, seniman avant-garde yang menganggap sepatu sebagai "belenggu borjuis", dan orang-orang yang sekadar benci mengikat tali sepatu, bersorak setuju.
+
+"Hari pembebasan jari kaki sudah dekat!" lanjut Barukaki, mengacungkan sandal jepit bututnya yang solnya sudah hampir lepas. "Kita akan menggulingkan tirani sepatu ini dan berjalan bebas di atas bumi pertiwi, merasakan rumput, kerikil, dan mungkin sesekali menginjak sesuatu yang lengket, tapi itu adalah harga kecil untuk kebebasan!"
+
+Sementara itu, di istana, Raja Sol Agung, didorong oleh kepanikan publik (dan sedikit keinginan untuk mengalihkan perhatian dari masalah singgasananya), memerintahkan penyelidikan besar-besaran. Tugas berat ini jatuh ke tangan Inspektur Tumit Runcing dari Kepolisian Kerajaan Divisi Kejahatan Alas Kaki. Inspektur Runcing adalah pria berperawakan kecil dengan kumis melintang yang selalu tampak sedikit miring dan kecenderungan untuk tersandung tali sepatunya sendiri pada saat-saat paling krusial. Reputasinya lebih didasarkan pada keberuntungan konyol daripada kehebatan deduktif.
+
+Sebagai *tangent* singkat namun penting, perlu dicatat bahwa sejarah Alasraya memang dipenuhi oleh sepatu. Para arkeolog menemukan fosil jejak kaki hominid purba yang mengenakan sesuatu yang mirip *sneaker* dari kulit mammoth. Teks-teks kuno dipenuhi metafora alas kaki ("Jangan menilai buku dari sampulnya, tapi nilailah pria dari kilap sepatunya"). Bahkan lagu kebangsaan Alasraya, "Maju Tak Gentar Walau Sepatu Kebesaran", adalah pengingat konstan akan pentingnya alas kaki yang pas dalam kehidupan nasional. Obsesi ini, menurut beberapa sejarawan revisionis (yang biasanya segera dibungkam oleh lobi industri semir sepatu), dimulai ketika raja pertama Alasraya secara tidak sengaja menemukan bahwa sepatu bot kulitnya sangat efektif untuk mengusir tikus dari lumbung kerajaan. Sejak saat itu, sepatu menjadi simbol kekuasaan, kemakmuran, dan pengendalian hama.
+
+## Penyelidikan yang Menggelikan dan Petunjuk Tersembunyi
+
+Inspektur Tumit Runcing memulai penyelidikannya dengan semangat yang hanya bisa ditandingi oleh ketidakkompetenannya. Ia tiba di Museum Alas Kaki Nasional dengan membawa perlengkapan yang aneh: kaca pembesar seukuran piring makan, jaring penangkap kupu-kupu (untuk "menangkap petunjuk yang beterbangan", katanya), dan sebuah meteran kain yang biasanya digunakan penjahit.
+
+"Aha!" serunya, mengarahkan kaca pembesar ke lantai di depan etalase kosong tempat Pelangkah Cakrawala seharusnya berada. "Jejak kaki! Ukurannya... sekitar 42! Pelakunya pasti seorang pria dewasa dengan selera sepatu klasik!" Ia kemudian dengan hati-hati mengukur jejak tersebut dengan meteran kainnya, mencatat hasilnya di buku catatan kecil dengan pensil yang ujungnya sudah dikunyah.
+
+Tumit Tremolo, sang kurator, hanya bisa memutar matanya. "Inspektur, itu jejak sepatu saya. Saya mondar-mandir di sini karena panik sepanjang pagi."
+
+"Ah, tentu saja! Kamuflase yang cerdik!" balas Inspektur Runcing tanpa gentar. "Atau mungkin... Anda pelakunya?" Ia menyipitkan mata, mencoba tampak mengintimidasi, tapi efeknya agak berkurang karena kumisnya yang miring membuatnya terlihat seperti sedang mencoba menahan bersin.
+
+Penyelidikan berlanjut dengan serangkaian wawancara yang semakin absurd. Inspektur Runcing menghabiskan dua jam mewawancarai manekin pajangan yang mengenakan replika sepatu gladiator Romawi, menanyakan alibinya pada malam kejadian. Ia menginterogasi petugas kebersihan museum, menuduhnya menggunakan Pelangkah Cakrawala sebagai alat pel karena warnanya yang biru mirip dengan cairan pembersih lantai. Kecurigaan menyebar seperti jamur pada sepatu bot yang disimpan di tempat lembap: pengrajin sepatu saingan yang iri dengan desain Pelangkah Cakrawala, kolektor gelap dari Kerajaan Kaus Kaki Bolong yang ingin melengkapi koleksi "Alas Kaki Biru Langit"-nya, bahkan seekor kucing istana bernama Mochi yang dikenal memiliki ketertarikan aneh pada benda-benda berkilau. Semua jalan buntu, semua petunjuk mengarah pada kesimpulan yang membingungkan atau sekadar konyol.
+
+Sementara Inspektur Runcing sibuk mengejar bayangannya sendiri (dan sesekali tersandung tali sepatunya), Penasihat Rekatara melakukan pendekatan yang lebih metodis. Ia menggali arsip kerajaan, mencari dokumen-dokumen tua yang mungkin relevan. Di antara tumpukan perkamen berdebu yang berbau kapur barus dan kekecewaan birokratis, ia menemukan sebuah catatan kuno yang ditulis oleh Pengrajin Legendaris Tumpal Pertama sendiri. Catatan itu mendeskripsikan filosofi di balik pembuatan Singgasana Tapak Suci.
+
+"Singgasana ini," tulis Tumpal Pertama dengan gaya tulisan tangan yang elegan namun sulit dibaca, "bukanlah tempat peristirahatan, melainkan sebuah cermin kerajaan. Setiap sol, setiap tumit, setiap tali sepatu mewakili aspek yang berbeda dari rakyat Alasraya. Dari sepatu bot petani hingga sandal filsuf, dari sepatu dansa bangsawan hingga... yah, sepatu bot karet kuning cerah milik Gembur si Tukang Kebun yang secara tidak sengaja terjatuh ke dalam adukan lem... Keseimbangan sejati hanya akan tercapai jika penguasa mampu merasakan dan memahami setiap tapak yang menyusun kerajaannya. Ketidaknyamanan adalah pengingat akan keragaman ini. Keseimbangan hanya tercapai jika semua tapak menyatu dalam harmoni, bahkan yang paling sederhana sekalipun."
+
+Rekatara membaca ulang kalimat terakhir itu. "Semua tapak menyatu... sepatu bot karet kuning..." Gumamnya pada diri sendiri. Ia teringat sepatu bot kuning aneh yang terjepit di singgasana. Mungkinkah ada makna tersembunyi di sana? Sesuatu yang terlewatkan selama berabad-abad? Sesuatu yang tersembunyi di depan mata semua orang?
+
+Di sisi lain istana, Raja Sol Agung semakin putus asa. Ia mencoba berbagai solusi untuk masalah singgasananya. Ia mencoba duduk dengan memakai sepatu bot ski (hasilnya bencana, ia meluncur turun dan menabrak lemari pajangan sepatu kehormatan). Ia mencoba memakai sepatu balet (ia merasa konyol dan kakinya kram). Ia bahkan sempat mempertimbangkan untuk memesan sepasang sepatu khusus yang dirancang oleh insinyur penerbangan, dengan suspensi udara dan sistem peredam getaran, tapi Rekatara mengingatkannya tentang Pasal 37B ayat 4C.
+
+Dalam keputusasaannya, Raja teringat akan seorang pengrajin sepatu tua yang tinggal di pinggiran Kota Tapak Megah, di sebuah bengkel kecil yang terjepit di antara toko roti lapis acar dan tempat cuci karpet. Namanya Tumpal Adi Karsa, dan konon ia adalah keturunan langsung dari Tumpal Pertama. Orang-orang bilang ia bisa membuat sepatu apa saja, dari sepatu bot anti-gravitasi (meskipun belum ada yang membuktikannya) hingga sandal yang bisa berbisik ramalan cuaca (yang ini lebih sering terbukti benar). Yang paling menarik, rumor mengatakan Tumpal Adi Karsa selalu mengenakan sepasang sepatu bot karet berwarna kuning cerah, persis seperti yang ada di singgasana.
+
+## Konfrontasi dan Wahyu di Ruang Singgasana
+
+Puncak kekacauan terjadi saat Pameran Sol Tahunan, acara paling bergengsi dalam kalender sosial Alasraya, di mana para bangsawan dan orang kaya baru memamerkan koleksi sepatu terbaru mereka. Di tengah kemeriahan pameran, denting gelas kristal, dan bisik-bisik tentang tren warna sol musim depan, Barukaki Sendiko dan Gerakan Kaki Merdeka melancarkan serangan mereka: "Operasi Bebas Jari Kaki".
+
+Mereka tidak datang dengan senjata, melainkan dengan sandal jepit dan semangat revolusioner. Mereka menyusup ke aula pameran, meneriakkan slogan-slogan seperti "Sol Karet untuk Rakyat!" dan "Hancurkan Penjara Kulit!". Kekacauan pun terjadi. Para bangsawan wanita menjerit (khawatir sandal jepit akan mengotori sepatu hak tinggi mereka yang mahal), para penjaga keamanan kebingungan (protokol mereka tidak mencakup cara menangani pemberontakan sandal jepit), dan beberapa tamu pameran justru bergabung dengan para pemberontak, melepaskan sepatu mereka dan menari tanpa alas kaki di tengah aula.
+
+Di tengah hiruk-pikuk itu, Inspektur Tumit Runcing, yang seharusnya menjaga keamanan acara, malah sedang menyelidiki sudut terpencil istana berdasarkan "firasat tali sepatunya". Firasat itu membawanya ke sebuah gudang penyimpanan semir sepatu yang jarang digunakan. Dan di sana, secara tidak sengaja, ia tersandung sesuatu. Ketika ia bangkit dan membersihkan debu dari celananya, ia melihat benda yang membuatnya tersandung: sepasang sepatu biru langit yang bersinar redup, terjepit di bawah pintu gudang untuk mengganjalnya agar tidak tertutup. Pelangkah Cakrawala. Ternyata sepatu itu tidak dicuri, hanya salah tempat oleh seorang pelayan pelupa yang membutuhkan ganjal pintu darurat saat sedang menyemir sepatu perak milik duta besar.
+
+Kabar penemuan sepatu (dan kekacauan di aula pameran) sampai ke telinga Raja Sol Agung. Dengan geram, ia memerintahkan semua pihak yang terlibat – Barukaki Sendiko yang tertangkap basah sedang mencoba meyakinkan patung marmer untuk melepas sandalnya, Inspektur Runcing yang membawa Pelangkah Cakrawala dengan bangga seolah ia memecahkan kasus pembunuhan berantai, Penasihat Rekatara yang tampak semakin lelah, dan Tumpal Adi Karsa yang baru saja tiba di istana atas panggilan Raja – untuk berkumpul di Ruang Singgasana.
+
+Suasana di Ruang Singgasana tegang. Raja duduk (dengan sangat tidak nyaman) di Singgasana Tapak Suci, menatap tajam ke arah Barukaki. Inspektur Runcing berdiri kaku sambil memegang Pelangkah Cakrawala. Rekatara bersandar di dinding, mempelajari pola rumit pada sepatu bot koboi yang menyusun sandaran tangan singgasana.
+
+"Barukaki Sendiko!" hardik Raja. "Berani-beraninya kau mengacaukan acara paling sakral di kerajaan ini dengan sandal jepitmu itu!"
+
+"Sakral?" balas Barukaki dengan sinis. "Pameran kesombongan dan penindasan alas kaki kau sebut sakral? Kami hanya ingin membebaskan rakyat dari tirani sol!"
+
+Sebelum perdebatan memanas, Tumpal Adi Karsa melangkah maju. Pria tua itu tampak tenang di tengah ketegangan. Ia mengenakan sepatu bot karet kuning cerahnya yang khas. Ia berjalan mendekati singgasana, tatapannya tertuju pada sepatu bot kuning identik yang terjepit di sana.
+
+"Paduka," kata Tumpal Adi Karsa dengan suara lembut namun jelas. "Singgasana ini... ia tidak dirancang untuk kenyamanan."
+
+Semua mata tertuju padanya.
+
+"Leluhur saya, Tumpal Pertama," lanjutnya, "menciptakannya sebagai pelajaran. Pelajaran tentang keragaman Alasraya. Setiap sepatu mewakili suara yang berbeda, kebutuhan yang berbeda, pijakan yang berbeda dalam hidup." Ia menunjuk sepatu bot kuning di singgasana. "Sepatu ini milik Gembur, tukang kebun istana pertama. Leluhur saya sengaja memasukkannya ke dalam singgasana sebagai pengingat bahwa suara rakyat jelata, suara mereka yang bekerja dengan tangan dan kaki mereka di tanah, sama pentingnya dengan suara bangsawan atau cendekiawan."
+
+Rekatara mengangguk perlahan, teringat catatan kuno yang ditemukannya. "Semua tapak menyatu..." gumamnya.
+
+Tumpal Adi Karsa mengangguk pada Rekatara. "Tepat, Penasihat. Keseimbangan kerajaan tidak terletak pada menemukan satu 'sepatu yang pas' untuk penguasa, melainkan pada kemampuan penguasa untuk 'berdiri' di atas semua jenis sepatu, untuk mendengarkan dan mengakomodasi keragaman itu. Ketidaknyamanan singgasana adalah pengingat konstan akan tugas itu. Jika raja merasa nyaman, berarti ia hanya mendengarkan satu jenis 'sepatu', dan kerajaan akan kehilangan keseimbangannya."
+
+## Resolusi yang Aneh dan Masa Depan Alas Kaki
+
+Kata-kata Tumpal Adi Karsa menggema di Ruang Singgasana. Barukaki Sendiko terdiam, sandal jepitnya terkulai lemas di tangannya. Ia menatap singgasana, bukan lagi sebagai simbol penindasan, tapi sebagai representasi rumit dari masyarakat yang ingin ia ubah. Ia menyadari perjuangannya bukan tentang menghapus sepatu, tapi tentang memastikan semua 'jenis sepatu' – semua lapisan masyarakat – memiliki suara dan tempat yang setara.
+
+"Jadi... bukan tentang tidak bersepatu sama sekali?" tanyanya ragu-ragu pada Tumpal.
+
+Tumpal tersenyum bijak. "Bukan. Ini tentang memastikan setiap jenis alas kaki dihargai, dari sepatu bot kulit buaya hingga sandal jepit paling sederhana sekalipun. Keseimbangan, Tuan Sendiko. Keseimbangan."
+
+Rajapaduka Sol Agung, untuk pertama kalinya, merasakan sesuatu selain ketidaknyamanan saat duduk di singgasana. Ia merasakan... pemahaman. Ia tidak perlu mencari sepatu ajaib atau bantalan empuk. Ia hanya perlu belajar bagaimana 'duduk' – bagaimana memerintah – dengan cara yang mengakui dan merangkul kerumitan kerajaannya, ketidaknyamanan yang melekat dalam memimpin begitu banyak 'tapak' yang berbeda. Anehnya, saat ia menerima ketidaknyamanan itu sebagai bagian dari tugasnya, singgasana terasa sedikit... lebih pas. Bukan nyaman, tapi pas.
+
+Inspektur Tumit Runcing, yang sebagian besar tidak memahami nuansa filosofis percakapan itu tapi senang karena berhasil 'menemukan' Pelangkah Cakrawala, dipromosikan menjadi Kepala Departemen Keamanan Alas Kaki. Keputusan ini disambut dengan kebingungan oleh banyak pihak, tapi Raja berpendapat bahwa keberuntungan konyol kadang-kadang sama berharganya dengan kompetensi, terutama di kerajaan seabsurd Alasraya.
+
+Barukaki Sendiko, setelah perdebatan panjang dengan pengikutnya (beberapa masih bersikeras bahwa satu-satunya solusi adalah membakar semua pabrik sepatu), setuju untuk mengubah Gerakan Kaki Merdeka menjadi "Aliansi Alas Kaki Setara", sebuah kelompok lobi yang memperjuangkan hak-hak pemakai sandal jepit dan sepatu non-konvensional lainnya dalam pemerintahan.
+
+Saat semua orang mulai meninggalkan Ruang Singgasana, Tumpal Adi Karsa memberikan anggukan terakhir kepada Raja sebelum berjalan keluar. Di koridor istana yang remang-remang, sesosok figur berjubah gelap yang wajahnya tersembunyi dalam bayangan mendekatinya. Sosok itu menyerahkan sekantong koin emas yang berdenting merdu.
+
+"Fase satu selesai," bisik sosok berjubah itu. "Serikat Sol Sejati berterima kasih atas jasamu, Tuan Karsa. Keseimbangan untuk sementara pulih."
+
+Tumpal Adi Karsa menerima kantong itu dengan senyum tipis yang penuh teka-teki, sepatu bot kuningnya berdecit pelan di lantai marmer saat ia berjalan pergi menuju malam. Di belakangnya, di Ruang Singgasana yang kini kosong, Singgasana Tapak Suci berdiri megah dalam diam. Namun, jika seseorang mengamati dengan sangat teliti, mungkin akan tampak seolah-olah sepasang sepatu bot kulit mahal berwarna hitam legam di bagian paling atas singgasana itu sedikit bergeser, tumitnya mengarah ke pintu keluar, seolah mengawasi dengan sabar. Keseimbangan mungkin telah tercapai untuk saat ini, tetapi di Kerajaan Alasraya, cerita tentang sepatu dan kekuasaan tidak pernah benar-benar berakhir.
+
+---
+**Illustration:** "An absurdly chaotic throne room scene in whimsical, slightly surreal style reminiscent of Terry Gilliam's animations mixed with bureaucratic clutter. An uncomfortable king (Rajapaduka Sol Agung) wearing an overly ornate crown sits awkwardly on a massive, lumpy throne made entirely of hundreds of colorful, mismatched shoes (boots, heels, sneakers, loafers, sandals, including a single prominent yellow rubber boot near the seat). Beside him, a weary, thin advisor in thick spectacles (Rekatara) rolls his eyes heavenward. In front of the throne, a wild-eyed rebel leader (Barukaki Sendiko) in ragged clothes triumphantly waves a worn-out flip-flop like a weapon. A clumsy, small detective in a suit (Inspektur Tumit Runcing) with a crooked mustache trips over his own shoelaces while proudly holding a ridiculously fancy, glowing blue shoe (Pelangkah Cakrawala). An old, serene-looking craftsman (Tumpal Adi Karsa) wearing bright yellow rubber boots stands calmly amidst the pandemonium, observing the scene with a knowing look."

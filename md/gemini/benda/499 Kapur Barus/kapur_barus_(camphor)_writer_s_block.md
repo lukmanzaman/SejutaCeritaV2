@@ -1,0 +1,44 @@
+# Saga Bau Kamper dan Mandeknya Mesin Kata
+
+## Bab Satu: Di Mana Semuanya Berbau Aneh dan Tak Ada yang Tertulis
+
+Barnaby Lumpen sedang menatap layar komputernya dengan intensitas yang biasanya hanya diperuntukkan bagi orang yang mencoba memahami kenapa sendok bisa hilang di laci dapur padahal jelas-jelas baru ditaruh di sana. Layar itu putih bersih, seputih harapan Barnaby untuk menyelesaikan novelnya sebelum batas waktu penerbit (yang, menurut kalender konspirasi Barnaby, bergerak lebih cepat setiap kali dia mendekati tenggat). Sudah tiga minggu kursor itu berkedip-kedip mengejek di halaman kosong, seperti mata digital yang berkata, "Bagaimana, Bung? Masih belum dapat ide? Mungkin coba profesi lain, seperti pemilah kaus kaki profesional?"
+
+Ini bukan sekadar kebuntuan biasa. Ini adalah Kebuntuan Tingkat Everest, jenis kemandekan yang membuat otak terasa seperti sebongkah keju tua yang dilupakan di belakang kulkas – keras, berjamur, dan mengeluarkan aroma samar keputusasaan. Dan bicara soal aroma, ada masalah lain. Seluruh apartemennya, terutama ruang kerja yang merangkap sebagai ruang tamu, ruang makan, dan kadang-kadang tempat menjemur pakaian dalam darurat, berbau kapur barus. Bukan sekadar bau samar. Ini adalah serangan olfaktori skala penuh, seolah sekawanan ngengat raksasa telah mendeklarasikan perang dan satu-satunya pertahanan adalah senjata kimia berbasis naftalena.
+
+Sumber bau terkutuk ini, Barnaby yakin seratus persen (oke, mungkin sembilan puluh delapan persen, menyisakan dua persen untuk kemungkinan invasi alien ngengat), adalah tetangga sebelahnya, Nyonya Esmeralda Periwinkle. Wanita tua itu memiliki obsesi yang nyaris patologis terhadap kapur barus. Dia meletakkannya di mana-mana: di lemari pakaiannya (yang bisa dimaklumi), di bawah karpet (agak aneh), di pot tanaman (sangat mencurigakan), dan, Barnaby curiga, mungkin juga di dalam teko tehnya (tidak terbayangkan, tapi mungkin menjelaskan tatapan matanya yang selalu sedikit liar).
+
+"Dia pikir dia sedang melawan apa? Pasukan ngengat dari dimensi keempat?" gumam Barnaby pada monitornya, seolah benda itu bisa bersimpati. "Atau mungkin dia agen rahasia yang menyamarkan bau konspirasi pemerintah dengan kamper?"
+
+## Bab Dua: Upaya Mengatasi Kebuntuan yang Lebih Absurd dari Plot Novel Fiksi Ilmiah Murahan
+
+Dalam keputusasaannya, Barnaby mencoba segala cara untuk memancing kembali Musai inspirasinya yang tampaknya sedang berlibur panjang di pantai antah berantah. Dia mencoba metode standar: jalan-jalan (hanya membuatnya semakin menyadari betapa banyak orang lain yang produktif), minum kopi (hasilnya hanya jantung berdebar dan kalimat pertama yang lebih buruk dari sebelumnya), dan membaca buku penulis lain (yang hanya membuatnya iri dan merasa tidak kompeten).
+
+Kemudian dia beralih ke metode yang kurang konvensional, yang dia temukan di sudut-sudut gelap internet yang didedikasikan untuk penulis putus asa. Salah satu saran menyuruhnya menulis dengan kaki kirinya sambil mendengarkan rekaman suara paus sperma secara terbalik. Hasilnya adalah kram betis dan keyakinan baru bahwa paus sperma mungkin diam-diam mengumpat dalam bahasa mereka.
+
+Saran lain, dari sebuah forum bernama "Kreativitas Kosmik & Resep Kue Kering", menyarankan untuk "menyelaraskan energi ruangan dengan objek yang paling mengganggu Anda". Dengan enggan, dan sedikit rasa mual, Barnaby membeli sekotak kapur barus. Dia menatanya dalam pola spiral rumit di mejanya, berharap energi negatif kamper entah bagaimana akan bertabrakan dengan energi negatif kebuntuannya, menciptakan ledakan inspirasi. Yang terjadi hanyalah sakit kepala yang lebih parah dan dorongan kuat untuk mulai mengoleksi perangko sebagai karier baru.
+
+Dia bahkan mencoba berkonfrontasi halus dengan Nyonya Periwinkle. Suatu pagi, sambil berpura-pura membuang sampah (yang sebenarnya sudah menumpuk selama seminggu), dia mencegat wanita tua itu di koridor.
+"Selamat pagi, Nyonya Periwinkle," sapanya, mencoba tersenyum ramah sambil menahan napas agar tidak menghirup awan kamper yang mengelilingi wanita itu seperti aura mistis. "Udara pagi ini... segar sekali, ya? Tidak terlalu... *beraroma*?"
+Nyonya Periwinkle menyipitkan matanya, yang bersinar seperti dua kelereng di bawah kacamata tebalnya. "Segar? Anak muda, udara ini penuh ancaman! Ngengat-ngengat itu, mereka licik. Mereka menunggu saat kita lengah. Kapur barus adalah perisai kita, perisai peradaban!" Dia menepuk tas belanjaannya yang menggembung, yang mengeluarkan bunyi gemerincing mencurigakan seperti ratusan bola kapur barus. Percakapan itu berakhir di sana, Barnaby mundur perlahan, yakin bahwa dia baru saja berbicara dengan seorang jenderal dalam perang melawan serangga imajiner.
+
+## Bab Tiga: Di Mana Kebenaran Ternyata Lebih Banal dan Kapur Barus Menemukan Takdirnya
+
+Hari-hari berlalu menjadi minggu, dan novel Barnaby tetap stagnan seperti genangan air di jalan berlubang. Tenggat waktu semakin dekat, mengintai seperti predator lapar di kalender. Penerbitnya mulai mengirim email dengan subjek yang semakin pasif-agresif, dari "Sekadar Mengecek Kabar" hingga "Apakah Semesta Mengalami Keruntuhan Panas Sebelum Novel Anda Selesai?"
+
+Dalam puncak frustrasinya, Barnaby memutuskan untuk melakukan tindakan drastis: membersihkan mejanya. Ini adalah ritual keputusasaan terakhir, setara dengan menyusun ulang koleksi tutup botol berdasarkan warna saat rumah terbakar. Saat dia memilah tumpukan kertas, cangkir kopi kosong, dan remah-remah biskuit misterius, tangannya menyentuh sesuatu yang aneh di bawah keyboardnya. Sebuah benda kecil, keras, berwarna putih.
+
+Dengan jantung berdebar karena penemuan yang tidak terduga (apakah ini petunjuk dari Musai?), dia mengangkat keyboardnya. Di sana, terselip dengan nyaman, adalah sebiji kapur barus. Bukan sembarang kapur barus, tapi satu dari kotak yang dia beli untuk ritual "energi ruangan" konyolnya. Benda itu entah bagaimana terguling dan nyangkut tepat di bawah tombol 'Titik'.
+
+Tombol 'Titik'. Tombol esensial untuk mengakhiri kalimat. Tombol yang tanpanya, setiap paragraf terasa menggantung tanpa akhir, seperti percakapan canggung yang tak kunjung usai. Barnaby menatap kapur barus itu, lalu ke layar komputernya yang kosong. Dia mencoba menekan tombol titik. Tidak ada respons. Kapur barus itu telah mengganjal tombol vital tersebut selama berminggu-minggu.
+
+Selama ini, kebuntuannya bukanlah kebuntuan ide. Itu adalah kebuntuan tanda baca. Otaknya, yang terbiasa mengakhiri pemikiran dengan sebuah titik tegas, secara tidak sadar menolak untuk melanjutkan kalimat jika kalimat sebelumnya tidak bisa diakhiri dengan benar. Dia tidak mengalami *writer's block*, dia mengalami *punctuation impediment* yang disebabkan oleh sebiji kamper sialan.
+
+Dan bau kapur barus yang menyengat dari apartemen Nyonya Periwinkle? Ternyata, minggu lalu pipa pemanas di apartemen wanita tua itu pecah, dan tukang ledeng yang memperbaikinya secara tidak sengaja menumpahkan sebotol cairan pembersih industri beraroma kamper di ventilasi udara bersama. Nyonya Periwinkle sendiri sebenarnya sedang berlibur mengunjungi cucunya di luar kota selama dua minggu terakhir. Perang melawan ngengat imajiner sedang gencatan senjata sementara.
+
+Tiba-tiba, dengan tombol titik yang kembali berfungsi setelah kapur barus pengganggu disingkirkan, kata-kata mulai mengalir. Bukan aliran deras, lebih seperti keran bocor, tapi tetap saja mengalir. Barnaby mulai mengetik, mengakhiri setiap kalimat dengan kepuasan yang baru ditemukan. Novelnya mungkin masih absurd dan plotnya berkelok-kelok seperti jalan pegunungan yang dirancang oleh orang mabuk, tapi setidaknya, kalimat-kalimatnya kini memiliki akhir.
+
+Dia melirik kapur barus yang tergeletak di mejanya, penyebab penderitaannya selama berminggu-minggu. Dengan senyum tipis, dia mengambilnya dan melemparkannya ke tempat sampah. Namun, beberapa menit kemudian, dia mengambilnya lagi, membersihkannya, dan meletakkannya di sudut meja sebagai pengingat. Pengingat bahwa terkadang, masalah terbesar dalam hidup bukanlah konspirasi ngengat antar-dimensi atau kebuntuan kreatif yang agung, melainkan hal sepele seperti sebiji kapur barus di tempat yang salah. Dan pengingat bahwa selalu baik untuk memeriksa bagian bawah keyboard sesekali.
+
+---
+**Illustration:** "A frazzled writer with wild hair staring in disbelief at a single camphor ball (kapur barus) stuck under the period key of his cluttered keyboard. His tiny apartment is overwhelmingly filled with ghostly outlines of giant moths, seemingly emanating from the apartment next door, indicated by a sign saying 'Periwinkle - Ngengat Beware!'. The overall style is cartoonish and absurd, capturing a sense of mundane frustration escalated to cosmic levels."

@@ -1,0 +1,119 @@
+# Elegi Formaldehida Untuk Seekor Herbivora Bertopi
+
+## Prolog: Nomenklatur dan Kertas Karbon Rangkap Tujuh
+
+Institut Penelitian Fauna Terlupakan (IPFT) bukanlah tempat yang sering muncul dalam brosur pariwisata Kota Klutuk, atau bahkan dalam peta kota yang dicetak setelah tahun 1987. Gedungnya terjepit dengan canggung di antara "Kilau Cemerlang Laundry Koin 24 Jam" yang aromanya menusuk hidung seperti nostalgia deterjen yang salah dosis, dan "Martabak Telur Spesial Bang Jampang: Level Pedas Neraka Bocor" yang jendelanya selalu berembun oleh uap cabai dan ambisi kuliner yang membara. IPFT sendiri, sebaliknya, berbau debu tua, keputusasaan birokratis tingkat menengah, dan samar-samar seperti kamper yang sudah menyerah pada nasib.
+
+Di sinilah Bartolomeus Klembak menghabiskan sebagian besar jam sadarnya. Bartolomeus bukanlah seorang peneliti flamboyan yang menemukan spesies baru kadal bernyanyi atau mengungkap misteri migrasi kupu-kupu berbintik ungu. Ia adalah Petugas Arsip Tingkat III-B (Sub-bagian Kertas Lepas dan Pengikat Klip Berwarna), sebuah jabatan yang terdengar lebih mengesankan daripada kenyataannya, yang sebagian besar melibatkan pertarungan tanpa akhir melawan entropi dokumen dan upaya sia-sia meyakinkan Departemen Pengadaan bahwa staples ukuran #10 bukanlah mitos urban.
+
+Bartolomeus menyukai keteraturan. Ia menemukan ketenangan dalam deretan map manila yang diberi label rapi, kepuasan dalam bunyi ‘klik’ perforator yang presisi, dan kegembiraan tersembunyi saat berhasil mengisi formulir permintaan alat tulis (Formulir ATK-04-Rev.9-Biru-Muda) tanpa satu coretan pun. Dunianya adalah dunia kolom, baris, kode referensi, dan memo antar-departemen yang ditulis dengan bahasa formal yang kaku hingga terasa seperti dipahat dari granit. Namun, jauh di lubuk hatinya yang terbungkus lapisan tebal kepatuhan prosedur, ada percikan kecil – sekecil titik di atas huruf ‘i’ pada formulir cuti sakit – yang mendambakan sesuatu yang *lebih*. Sesuatu yang tidak melibatkan klasifikasi ulang bundel kuitansi berdasarkan tanggal terbit atau warna tinta.
+
+Hari itu, sesuatu yang *lebih* itu datang dalam bentuk memo berwarna kuning pucat (warna standar untuk Tugas Khusus Berisiko Rendah Tapi Merepotkan) yang mendarat di mejanya dengan bunyi ‘pluk’ lembut yang nyaris tak terdengar di tengah dengungan samar lampu neon kantor. Memo itu berasal dari Dr. Gendon Prawirokusumo, Direktur IPFT yang legendaris karena koleksi perangko bergambar jamur langka miliknya yang jauh lebih terawat daripada infrastruktur institut itu sendiri. Memo itu, setelah melalui tiga paragraf pembuka yang menjelaskan pentingnya efisiensi arsiparis dalam konteks pencapaian target kuartalan non-spesifik, menugaskan Bartolomeus untuk melakukan inventarisasi total Ruang Penyimpanan Bawah Tanah Sektor Gamma – sebuah area yang, menurut legenda kantor yang beredar di antara mesin fotokopi dan dispenser air galon, belum pernah dimasuki manusia waras sejak era disko masih dianggap keren.
+
+Bartolomeus menelan ludah. Ruang bawah tanah. Tempat di mana formulir-formulir lama pergi untuk mati, di mana cahaya matahari adalah konsep teoretis, dan di mana satu-satunya penanda waktu adalah pertumbuhan lapisan debu yang semakin tebal. Namun, perintah adalah perintah, terutama jika disertai ancaman tersirat pemotongan anggaran untuk pembelian map baru. Dengan helaan napas panjang yang menggerakkan beberapa partikel debu di mejanya, Bartolomeus mengambil papan klipnya (model standar, kayu lapis, sedikit melengkung di sudut kiri atas), segepok formulir Inventarisasi Aset Tak Bergerak (Formulir INV-TB-002-Merah-Jambu), dan senter bertenaga baterai AA yang ia curigai terakhir kali berfungsi saat ponsel masih seukuran batu bata. Ia siap menghadapi ketidakteraturan.
+
+## Penjelajahan ke Perut Bumi (atau Setidaknya, Lantai Bawah IPFT)
+
+Pintu menuju Ruang Penyimpanan Bawah Tanah Sektor Gamma terletak di ujung koridor paling suram di IPFT, tersembunyi di balik lemari arsip baja yang macet dan tampaknya digunakan sebagai tempat peristirahatan terakhir bagi beberapa mug kopi retak dan kalender meja tahun 1999. Pintu itu sendiri terbuat dari kayu tebal yang sudah lapuk, dengan kenop kuningan yang ternoda hijau oleh waktu dan kelalaian. Setelah bergulat sejenak dengan kunci berkarat yang lebih mirip artefak arkeologi daripada alat pengaman, Bartolomeus berhasil membukanya dengan bunyi derit memilukan yang seolah menyuarakan protes dari engsel-engsel yang sudah lama lupa cara bergerak.
+
+Udara yang menyambutnya pengap, berat, dan membawa aroma campuran kertas lapuk, bahan kimia tak dikenal, dan sesuatu yang samar-samar seperti keju basi yang ditinggalkan terlalu lama di bawah sofa. Cahaya dari senternya yang redup menari-nari di atas tumpukan kotak kardus yang menjulang, rak-rak logam reyot yang dipenuhi stoples-stoples kaca berdebu, dan siluet-siluet aneh yang tertutup kain terpal kotor. Ini bukan sekadar ruang penyimpanan; ini adalah museum kekacauan, sebuah monumen bagi proyek-proyek penelitian yang ditinggalkan, ambisi ilmiah yang kandas, dan kebiasaan buruk dalam hal pengarsipan.
+
+Bartolomeus memulai tugasnya dengan metodis, sebagaimana sifatnya. Ia mulai dari sudut terdekat pintu, menyinari setiap objek dengan senternya, mencocokkannya (jika mungkin) dengan daftar aset lama yang lebih mirip teka-teki silang daripada dokumen resmi, dan dengan hati-hati mengisi formulir INV-TB-002-Merah-Jambu dengan pensil 2B kesayangannya. Prosesnya lambat dan melelahkan. Ada kotak berlabel "Sampel Rambut Yeti (?) - Perlu Konfirmasi", sebuah kerangka tak lengkap yang hanya diberi catatan "Mamalia Berukuran Sedang, Agak Gugup", dan serangkaian tabung reaksi berisi cairan berwarna lumpur dengan label tulisan tangan yang memudar menjadi coretan tak berarti.
+
+Setelah berjam-jam yang terasa seperti keabadian arkeologis, di sudut paling jauh dan paling gelap ruangan itu, Bartolomeus menemukan sesuatu yang berbeda. Sebuah peti kayu besar, kokoh, dengan engsel besi tempa yang tampak kuno. Peti itu tidak berlabel, hanya tertutup lapisan debu tebal yang menunjukkan bahwa ia telah beristirahat di sana tanpa gangguan selama beberapa dekade. Rasa ingin tahu yang tidak biasa – perasaan yang biasanya ia tekan demi kepatuhan pada prosedur – mulai menggelitiknya. Dengan sedikit usaha, ia berhasil membuka pengait peti yang berkarat.
+
+Di dalamnya, terbaring dengan khidmat di atas bantalan beludru merah yang sudah pudar dan dimakan ngengat, adalah sebuah toples kaca silinder raksasa. Dan di dalam toples itu, terendam dalam cairan bening kekuningan yang berbau samar seperti acar timun dan penyesalan, adalah seekor kambing. Bukan kambing hidup, tentu saja. Spesimen yang diawetkan dengan sempurna. Kambing gunung jantan, judging by the impressive, spiraling horns.
+
+Namun, bukan kambingnya sendiri yang membuat Bartolomeus terdiam membeku, senternya gemetar di tangannya. Bukan pula label kuningan kecil yang terpasang di dasar toples, yang terukir dengan tulisan elegan namun membingungkan: "Proyeksi Aural Kambing Gunung Guntur No. 7". Yang membuat situasi ini melampaui batas kewajaran arsiparis adalah aksesori yang dikenakan oleh kambing itu. Di kepalanya, terpasang dengan pas di antara tanduknya yang melingkar, adalah sebuah topi bowler kecil berwarna hitam. Topi itu tampak sempurna ukurannya, seolah dibuat khusus untuk herbivora pegunungan tersebut.
+
+Di samping toples kambing, di dalam peti itu juga, tergeletak sebuah buku catatan bersampul kulit lusuh, halamannya menguning dan rapuh, dipenuhi tulisan tangan miring yang nyaris mustahil dibaca. Dan di sebelahnya, sebuah anomali teknologi dari masa lalu: pemutar kaset portabel berwarna krem kusam, model yang mungkin populer saat orang tuanya masih berkencan. Pemutar kaset itu tampak usang, tanpa kaset di dalamnya.
+
+Bartolomeus berdiri di sana, di tengah kesunyian ruang bawah tanah yang pengap, diterangi oleh cahaya senter yang semakin redup, menatap seekor kambing diawetkan yang mengenakan topi bowler. Formulir INV-TB-002-Merah-Jambu terasa sangat tidak memadai untuk mendokumentasikan penemuan ini. Di sudut matanya, ia melihat kilatan putih kecil bergerak cepat melintasi lantai. Reginald, kecoa albino semi-resmi penghuni ruang bawah tanah (setidaknya menurut rumor petugas kebersihan), tampaknya turut menjadi saksi bisu momen absurd ini. Bartolomeus mulai curiga, mungkin udara di bawah sini benar-benar mengandung sesuatu yang aneh. Atau mungkin, ini adalah awal dari petualangan yang ia dambakan, meskipun datang dalam bentuk yang paling tidak terduga dan paling tidak sesuai dengan prosedur standar operasional.
+
+## Misteri Naskah Kuno dan Keajaiban Alat Tulis
+
+Kembali ke permukaan, ke dunia terang benderang lampu neon dan aroma samar kopi instan basi, Bartolomeus mendapati dirinya dalam dilema prosedural yang belum pernah terjadi sebelumnya. Bagaimana cara mengkategorikan "Kambing, diawetkan, satu (1) buah, dilengkapi aksesori kepala jenis bowler, kondisi baik"? Haruskah topi itu dicatat sebagai item terpisah? Apakah memerlukan formulir sendiri (Formulir Aset Tambahan Non-Baku, ATNB-01-Ungu-Tua)? Dan bagaimana dengan buku catatan dan pemutar kaset?
+
+Namun, sebelum ia bisa terjebak dalam labirin birokrasi lebih lanjut, perhatiannya tertuju pada buku catatan lusuh itu. Tulisan tangannya seperti jejak kaki ayam yang mencoba menari salsa di atas kertas basah. Bartolomeus, dengan jiwa arsiparisnya yang terluka oleh ketidakterbacaan ini, memutuskan bahwa menguraikan naskah ini adalah prioritas utama. Ini pasti kunci untuk memahami Proyeksi Aural Kambing Gunung Guntur No. 7 dan pilihan busana kepalanya yang eksentrik.
+
+Ia mencoba berbagai metode. Pertama, kaca pembesar standar kantor (yang lebih sering digunakan untuk memeriksa serat pada karpet atau mencari remah biskuit yang hilang). Hasilnya nihil. Tulisan itu tetap menjadi kumpulan coretan misterius.
+
+Kedua, ia mencoba membandingkannya dengan sampel tulisan tangan para peneliti IPFT yang pernah ada, yang tersimpan dalam arsip personalia (sebuah tugas yang memerlukan pengisian Formulir Permintaan Akses Arsip Personalia Sensitif, FPAAPS-11-Abuabu-Gelap, yang ditandatangani oleh setidaknya dua kepala departemen dan seekor kucing kantor jika tersedia). Setelah berhari-hari membolak-balik dokumen berdebu, ia tidak menemukan kecocokan. Tulisan tangan di buku catatan itu unik, seolah ditulis oleh seseorang yang memegang pena dengan kaki sambil mengendarai unicycle di atas tali jemuran saat gempa bumi.
+
+Ketiga, dalam langkah yang agak putus asa, ia mencoba mengunggah foto halaman buku catatan itu ke beberapa forum online yang didedikasikan untuk kriptografi amatir dan paleografi (ilmu tulisan kuno). Respon yang ia dapatkan berkisar dari "Itu resep rendang nenek saya, tapi dengan lebih banyak cabai" hingga "Jelas kode rahasia dari alien kadal yang menyamar sebagai tukang pos" dan "Apakah Anda sudah mencoba memutarnya terbalik dan membacanya di cermin sambil menyanyikan lagu kebangsaan mundur?" Tak satu pun yang membantu.
+
+Bartolomeus menghabiskan waktu berminggu-minggu terobsesi dengan buku catatan itu. Ia mengabaikan tumpukan memo yang semakin tinggi di mejanya. Ia mulai bergumam sendiri tentang bentuk lengkungan huruf 'g' dan kemiringan titik pada huruf 'i'. Rekan-rekan kerjanya mulai berbisik bahwa tekanan pekerjaan arsip akhirnya merusak kewarasannya – sebuah proses yang mereka anggap tak terhindarkan seperti perubahan warna map manila dari krem menjadi coklat kusam seiring waktu. Dr. Gendon bahkan mengiriminya memo berwarna oranye terang (warna untuk Perhatian Medis Mendesak Atau Tawaran Pertukaran Perangko Langka) yang menyarankan agar Bartolomeus mengambil cuti beberapa hari untuk "mengkalibrasi ulang perspektif arsiparisnya".
+
+Sementara itu, pemutar kaset portabel berwarna krem itu teronggok di sudut mejanya, hampir terlupakan. Benda itu tampak seperti rongsokan elektronik biasa, saksi bisu dari era ketika musik harus dibalik secara manual setiap 30 menit. Bartolomeus hanya mencatatnya dalam formulir sebagai "Perangkat audio, portabel, usang, merek tidak jelas, kondisi meragukan." Ia bahkan tidak terpikir untuk mencari baterai untuk mencobanya. Fokusnya sepenuhnya tertuju pada buku catatan – umpan palsu yang sempurna bagi pikiran yang terobsesi pada teks dan makna tertulis. Misteri sebenarnya mungkin tersembunyi di tempat yang paling tidak ia curigai, menunggu momen yang tepat untuk memainkan melodinya yang absurd.
+
+## Simfoni Statis dan Kedipan Tak Terduga
+
+Suatu sore yang gerimis, ketika suara ketukan hujan di jendela bersaing dengan dengungan monoton AC kantor yang sekarat, Bartolomeus secara tidak sengaja menyenggol pemutar kaset tua itu saat meraih stapler (yang, tentu saja, macet). Pemutar kaset itu jatuh ke lantai dengan bunyi 'gedebuk' yang menyedihkan. Bartolomeus menghela napas, membungkuk untuk mengambilnya, dan saat itulah ia menyadari sesuatu. Tempat baterainya terbuka, dan di dalamnya... kosong.
+
+Entah didorong oleh kebosanan, rasa bersalah karena telah menjatuhkan artefak (meskipun usang), atau sekadar keinginan bawah sadar untuk mengalihkan perhatian dari buku catatan yang membuatnya frustrasi, Bartolomeus mulai mencari baterai. Ia mengobrak-abrik laci mejanya, melewati tumpukan klip kertas beraneka warna, penghapus berbentuk hewan yang tidak jelas spesiesnya, dan beberapa koin kuno dari negara yang mungkin sudah tidak ada lagi. Akhirnya, di bagian paling belakang laci, terselip di antara buku panduan mesin tik manual dan permen mint yang sudah membatu, ia menemukan dua baterai ukuran C merek "Gempita Power: Tahan Lama (Relatif)". Baterai itu tampak tua, sedikit berkarat di ujungnya, tapi mungkin masih menyimpan sedikit sisa daya juang.
+
+Dengan jari-jari yang agak gemetar karena antisipasi yang tidak dapat dijelaskan, Bartolomeus memasukkan baterai ke dalam pemutar kaset. Ia menekan tombol 'Play'.
+
+Tidak ada musik yang keluar. Hanya suara statis yang kasar dan berderak, seperti suara alam semesta yang sedang membersihkan tenggorokannya. Bartolomeus hampir saja menekan tombol 'Stop' karena kecewa, ketika ia menyadari sesuatu yang aneh. Suara statis itu tidak acak. Ada semacam pola di dalamnya, ritme yang naik turun, hampir seperti... denyut nadi? Atau mungkin seperti suara seseorang yang mencoba berkomunikasi melalui radio rusak dari jarak yang sangat, sangat jauh.
+
+Ia mendekatkan pemutar kaset ke telinganya. Suara statis itu tampak semakin intens, berputar-putar dalam pola yang kompleks dan membingungkan. Lampu indikator kecil di pemutar kaset, yang ia kira sudah mati total, tiba-tiba berkedip lemah dengan warna hijau pucat yang tidak wajar.
+
+Dan saat itulah hal yang benar-benar aneh terjadi. Bartolomeus kebetulan melirik ke arah sudut ruangan, di mana ia telah memindahkan toples kambing bertopi bowler itu untuk "pengamatan lebih lanjut" (dan karena ia tidak tahu harus meletakkannya di mana lagi tanpa melanggar setidaknya tujuh peraturan tata letak kantor).
+
+Mata kaca kambing yang diawetkan itu... berkedip.
+
+Hanya sekali. Kedipan lambat dan disengaja, seolah merespons suara statis dari pemutar kaset.
+
+Bartolomeus menjatuhkan pemutar kaset itu lagi. Kali ini, ia tidak membungkuk untuk mengambilnya. Ia mundur perlahan, matanya terpaku pada kambing di dalam toples. Jantungnya berdebar kencang, lebih kencang daripada saat ia menyadari bahwa persediaan formulir INV-TB-002-Merah-Jambu hampir habis.
+
+Apakah ia baru saja melihat kambing diawetkan berkedip? Apakah ini efek dari kurang tidur, terlalu banyak kafein instan, atau paparan berkepanjangan terhadap formaldehida dan debu arsip? Narasi logis yang selama ini menopang kewarasannya mulai retak di bagian tepinya. Ia melirik ke arah Reginald si kecoa albino, yang kebetulan sedang membersihkan antenanya di dekat toples. Apakah Reginald juga melihatnya? Kecoa itu tampak acuh tak acuh, seolah kedipan kambing diawetkan adalah kejadian sehari-hari di IPFT.
+
+Bartolomeus mulai bertanya-tanya. Apakah buku catatan itu benar-benar hanya umpan? Apakah pemutar kaset ini semacam alat kontrol jarak jauh untuk spesimen kambing? Apakah Proyeksi Aural Kambing Gunung Guntur No. 7 lebih dari sekadar pajangan museum yang aneh? Apakah topi bowler itu semacam antena penerima? Pikiran-pikiran ini berputar di kepalanya seperti kaset kusut, semakin absurd dan semakin mengganggu. Ia merasa berada di ambang penemuan besar, atau gangguan saraf total. Kemungkinan besar keduanya.
+
+## Opera Sabun Antar Spesies dan Wahyu Kaset Hilang
+
+Keesokan harinya, Bartolomeus datang ke kantor dengan tekad baru, meskipun dibayangi oleh keraguan yang menggerogoti dan kantung mata yang lebih mirip tas belanjaan. Ia memutuskan untuk mengabaikan buku catatan untuk sementara waktu dan fokus pada hubungan misterius antara pemutar kaset dan kambing bertopi.
+
+Ia mengambil pemutar kaset itu dengan hati-hati, seolah memegang artefak suci yang bisa meledak jika salah penanganan. Ia menekan 'Play' lagi. Suara statis berpola itu kembali terdengar, dan kali ini, ia memperhatikan dengan saksama. Benar saja, saat suara statis mencapai puncak intensitasnya, mata kambing di dalam toples itu bergerak sedikit ke kiri, seolah melirik ke arah pintu.
+
+"Ini tidak mungkin," gumam Bartolomeus pada dirinya sendiri, meskipun sebagian kecil dari dirinya mulai menerima absurditas situasi ini. "Mungkin... mungkin ada kasetnya?"
+
+Ia memeriksa kembali pemutar kaset itu. Tidak ada kaset di dalamnya. Ia memeriksa peti kayu tempat ia menemukannya. Kosong, kecuali sisa-sisa beludru pudar. Ia memeriksa sekeliling ruang bawah tanah lagi (setelah mengisi Formulir Izin Akses Ruang Penyimpanan Darurat, FIARPSD-03-Kuning-Stabilo). Tidak ada kaset yang terlihat.
+
+Frustrasi, ia kembali ke mejanya dan menatap kambing di dalam toples. Kambing itu balas menatapnya dengan tatapan kaca yang kosong, namun kini terasa penuh makna tersembunyi. Topi bowler itu duduk dengan angkuh di kepalanya.
+
+Tunggu sebentar. Topi bowler.
+
+Sebuah ide gila, yang lahir dari keputusasaan dan terlalu banyak menghirup udara kantor yang didaur ulang, muncul di benak Bartolomeus. Dengan sangat hati-hati, menggunakan penggaris logam panjang sebagai alat bantu (karena menyentuh spesimen secara langsung pasti melanggar setidaknya selusin peraturan), ia mencoba menyenggol topi bowler di kepala kambing itu.
+
+Topi itu sedikit terangkat. Dan di bawahnya, terselip rapi di lekukan antara tanduk dan tengkorak kambing, ada sebuah kaset audio standar. Labelnya sudah pudar, tetapi masih terbaca samar: "Tes Suara #12 - Subjek KGG#7 - JANGAN DIHAPUS!!!"
+
+Jantung Bartolomeus serasa melompat ke tenggorokannya. Inikah dia? Kunci dari seluruh misteri ini? Dengan tangan gemetar, ia berhasil mengeluarkan kaset itu menggunakan kombinasi penggaris dan penjepit kertas yang dibengkokkan (sebuah teknik improvisasi yang pasti akan membuat Departemen Kepatuhan Prosedur kejang-kejang).
+
+Ia memasukkan kaset itu ke dalam pemutar, menarik napas dalam-dalam, dan menekan 'Play'.
+
+Suara statis hilang, digantikan oleh bunyi 'klik' dan desisan pita kaset tua. Lalu, sebuah suara terdengar. Bukan suara manusia. Bukan suara musik. Itu adalah suara... mengembik.
+
+Tapi bukan sembarang embikan. Ini adalah embikan yang dalam, resonan, dan terdengar sangat... bosan. Diikuti oleh suara batuk kecil, lalu suara itu berbicara, dalam Bahasa Indonesia yang fasih dengan aksen pegunungan yang kental:
+
+*"Tes, tes... mic satu, dua... Ehem. Baiklah, catatan untuk Profesor Armadillo (atau siapa pun yang menemukan rekaman ini setelah dia pasti lupa menaruhnya di mana), larutan pengawet ini lumayan, tapi sejujurnya sedikit kurang garam. Dan bisakah lain kali kita coba aroma pinus? Formaldehida ini membuat bulu hidungku keriting. Oh, dan topi ini. Serius? Topi bowler? Aku ini kambing gunung yang bermartabat, bukan karakter figuran di film komedi bisu. Setidaknya carikan fedora."*
+
+Rekaman itu berlanjut dengan keluhan monoton sang kambing tentang suhu ruangan, kualitas cahaya, kurangnya rumput segar (meskipun ia mengakui ironi mengeluhkan hal itu dalam keadaan diawetkan), dan analisis mendalam tentang plot sinetron yang samar-samar bisa ia dengar dari kantor sebelah melalui dinding tipis. Ternyata, "Proyeksi Aural" bukanlah istilah ilmiah canggih, melainkan deskripsi harfiah: ini adalah rekaman suara (aural) dari Kambing Gunung Guntur #7. Peneliti yang eksentrik (Profesor Armadillo, tampaknya) entah bagaimana berhasil merekam pikiran atau setidaknya keluhan verbal kambing itu sebelum (atau mungkin selama) proses pengawetan.
+
+Bartolomeus Klembak duduk ternganga, pemutar kaset di tangannya, mendengarkan curhatan seekor kambing diawetkan yang mengkritik pilihan busananya dan kondisi lingkungannya. Buku catatan yang tak terbaca itu? Setelah diperiksa ulang dengan pengetahuan baru ini, ternyata isinya memang sebagian besar resep sambal terasi Profesor Armadillo dan daftar cucian kotor. Pemutar kaset adalah pemutar kaset biasa. Kedipan mata dan gerakan kepala kambing? Mungkin hanya imajinasi Bartolomeus yang terlalu aktif, atau mungkin efek getaran halus dari suara bass dalam rekaman itu yang beresonansi dengan toples kaca.
+
+Misteri besar itu ternyata hanyalah sebuah lelucon kosmik tingkat rendah, sebuah proyek sampingan aneh dari seorang ilmuwan eksentrik yang kini entah berada di mana. Tidak ada konspirasi, tidak ada teknologi alien, hanya seekor kambing cerewet yang diawetkan dan sebuah topi yang tidak modis.
+
+## Epilog: Kembali ke Kertas Karbon dan Secercah Pizza
+
+Bartolomeus dengan hati-hati mengembalikan kaset itu ke tempatnya, di bawah topi bowler sang kambing. Ia memutuskan untuk tidak melaporkan penemuan aneh ini secara detail. Dalam formulir inventarisasinya, ia hanya menulis: "Item #77B: Spesimen Kambing Gunung (Capra Guntur), diawetkan dalam larutan. Dilengkapi aksesori kepala (topi bowler, 1 buah) dan materi audio terkait (kaset, 1 buah, konten: catatan lapangan verbal subjek). Kondisi: Stabil. Rekomendasi: Biarkan saja."
+
+Ia kembali ke mejanya, ke tumpukan memo dan formulir yang menunggunya. Dunia kembali terasa normal, atau setidaknya senormal dunia di IPFT. Namun, sesuatu dalam diri Bartolomeus telah berubah. Ia mungkin tidak menemukan rahasia alam semesta atau konspirasi besar, tetapi ia telah berinteraksi dengan seekor kambing diawetkan yang memiliki opini kuat tentang fashion. Itu sudah cukup menjadi petualangan untuk saat ini.
+
+Beberapa hari kemudian, saat sedang menyortir ulang klip kertas berdasarkan kilau (sebuah sistem klasifikasi baru yang ia ciptakan sendiri), ia menemukan secarik kertas kecil terselip di dalam pemutar kaset tua itu, yang tidak ia perhatikan sebelumnya. Kertas itu berisi tulisan tangan Profesor Armadillo yang sama kacaunya, namun kali ini sedikit lebih terbaca: "P.S. Jika ingin sesuatu yang benar-benar menarik, coba putar tombol volume ke maksimal, lalu tekan 'Rewind' dan 'Fast Forward' bersamaan selama tiga detik tepat saat jam menunjukkan pukul 15:15. Mungkin berhasil, mungkin tidak. Selamat mencoba!"
+
+Bartolomeus ragu sejenak. Lalu, ia melirik jam dinding kantor. Pukul 15:14. Dengan senyum tipis yang jarang terlihat di wajahnya, ia mengambil pemutar kaset itu, memutar volume hingga maksimal, dan menunggu...
+
+---
+
+**Illustration:** "A slightly overwhelmed, nebbish archivist (Bartolomeus Klembak) in a drab office setting, staring in disbelief at an old portable cassette player held in his trembling hands. The cassette player is emitting faint smoke and a low, resonant bleating sound. Next to him, on the desk, is a large glass jar containing a preserved goat wearing a small bowler hat. The goat's glass eye seems to wink conspiratorially. In the background, an albino cockroach is perched on a stack of dusty files, seemingly observing the scene with great interest. The style is whimsically absurd and detailed, capturing the mundane office environment clashing with the bizarre discovery."

@@ -1,0 +1,58 @@
+# Fenomena Frekuensi Folikel
+
+## Epidemi Elektrostatis
+
+Di kota metropolis yang lebih dikenal karena tingkat kelembapannya yang membingungkan daripada pencapaian arsitekturalnya, sebuah fenomena baru sedang mencengkeram populasi dengan kekuatan yang biasanya hanya dimiliki oleh diskon besar-besaran atau episode terakhir serial drama tentang intrik di perkebunan teh. Fenomena ini bukanlah aplikasi kencan baru yang revolusioner atau skandal politik yang melibatkan seekor wombat (meskipun keduanya pernah terjadi minggu lalu), melainkan sesuatu yang jauh lebih mendasar, lebih... berserat. Masyarakat telah menemukan kembali sisir.
+
+Bukan sekadar sebagai alat untuk merapikan surai yang memberontak setelah pertarungan sengit dengan bantal di pagi hari. Oh, tidak. Sisir telah melampaui fungsi utilitariannya yang sederhana dan bermetamorfosis menjadi portal menuju sesuatu yang oleh para penganutnya disebut sebagai "Sisirnet" – sebuah jaringan informasi, emosi, dan gosip acak yang konon dialirkan melalui getaran halus gigi sisir melintasi medan elektrostatis kolektif umat manusia (dan beberapa spesies kucing yang sangat reseptif).
+
+Internet? Itu kuno sekali. Siapa yang butuh layar bercahaya dan kabel kusut ketika Anda bisa mendapatkan dosis harian informasi yang tidak perlu dan opini yang tidak diminta hanya dengan gerakan menyisir yang tepat? Kafe-kafe kini berganti nama menjadi "Gerai Gigi" atau "Simpul Statis", tempat para pelanggan duduk berjam-jam, menyisir rambut mereka (atau rambut orang lain, jika izin tertulis telah diperoleh) dengan ekspresi konsentrasi mendalam, sesekali bergumam, "Ah, jadi harga lobak sedang naik di pasar seberang," atau "Tetangga sebelah ternyata punya koleksi tutup botol soda antik yang mencurigakan."
+
+## Sang Maestro Kusut
+
+Di pusat pusaran keanehan ini adalah Barnaby Plintheng, seorang pria yang deskripsi pekerjaannya – "Konsultan Penataan Rambut Pikiran" – cenderung menimbulkan lebih banyak kerutan di dahi daripada anggukan pemahaman. Barnaby bukanlah penemu Sisirnet, tetapi dia adalah nabi terbesarnya, rasul utamanya, orang yang bersikeras bahwa sisir kayu cendana tua miliknya, yang ia temukan terjepit di antara tumpukan majalah berkebun basi dan sebuah patung porselen angsa yang tampak murung di pasar loak, adalah kunci untuk membuka potensi penuh jaringan frekuensi folikel ini.
+
+"Ini bukan sekadar sisir," Barnaby akan menjelaskan kepada siapa saja yang cukup malang untuk melakukan kontak mata dengannya lebih dari tiga detik, sambil mengacungkan artefak kayunya. "Ini adalah... resonator. Sebuah amplifier kesadaran. Setiap gigi dipahat dengan presisi sub-atomik oleh... yah, saya belum yakin oleh siapa, tapi pasti seseorang yang sangat peduli pada kerapian rambut dan aliran data metafisik."
+
+Sisir Barnaby memang tampak biasa saja, kecuali sedikit aroma samar kapur barus dan kecenderungannya untuk mengeluarkan percikan kecil berwarna ungu jika digesekkan pada jenis kain sintetis tertentu. Namun, di tangan Barnaby, sisir itu menjadi tongkat konduktor simfoni informasi tak terlihat. Dengan serangkaian gerakan yang rumit – sapuan panjang, ketukan pendek, putaran melingkar yang membingungkan – Barnaby mengklaim dapat "menyisir" data dari Sisirnet: mulai dari ramalan cuaca yang akurasinya meragukan hingga resep rahasia acar bawang legendaris Bibi Mildred (yang, sejujurnya, tidak ada yang pernah minta).
+
+Keyakinannya begitu menular, begitu dibumbui dengan jargon pseudo-ilmiah yang terdengar mengesankan ("fluktuasi keratin kuantum", "resonansi medula oblongata", "interferensi gelombang sisir-partikel"), sehingga banyak orang mulai percaya. Pasar sisir meledak. Sisir plastik murahan dari toko serba ada tiba-tiba menjadi barang koleksi. Perdebatan sengit meletus di forum-forum daring (yang ironisnya masih ada, terutama digunakan untuk membahas sisir) tentang keunggulan sisir tulang yak dibandingkan sisir bambu karbonisasi.
+
+## Ambisi Berbasis Aplikasi
+
+Tentu saja, di mana ada tren aneh, di situ ada seseorang yang mencoba memonetisasinya dengan aplikasi. Masuklah Agnes Cepol, CEO "SisirQuik", sebuah perusahaan rintisan teknologi yang namanya terdengar seperti layanan pengiriman ekspres untuk alat penata rambut. Agnes, seorang wanita dengan tatapan mata sekeras baja dan gaya rambut yang dipotong presisi geometris menyerupai pagar tanaman yang terlalu dipikirkan, melihat potensi keuntungan dalam kegilaan Sisirnet.
+
+"Omong kosong metafisik," gerutunya dalam rapat dewan darurat yang diadakan di kantornya yang minimalis, di mana satu-satunya dekorasi adalah diagram alir besar berjudul "Sinergi Optimalisasi Alur Kerja Sisir". "Tapi pasar menyukainya. Kita perlu masuk. Aplikasi SisirQuik – 'Menyisir Masa Depan Anda, Satu Tarikan Sekaligus'."
+
+Tujuannya ambisius: sebuah aplikasi yang, ketika dihubungkan ke "Sisir Pintar" (yang pada dasarnya adalah sisir biasa dengan chip Bluetooth yang tidak berguna dan lampu LED berkedip), dapat menganalisis pola sisiran pengguna dan... yah, Agnes belum begitu yakin apa yang bisa dilakukannya. Prediksi cuaca berdasarkan tingkat kekusutan? Diagnosa suasana hati dari jumlah rambut rontok? Memberi tahu Anda jika kucing Anda diam-diam merencanakan pengambilalihan dunia?
+
+Masalahnya adalah, teknologi SisirQuik tidak benar-benar berfungsi. Prototipe awal cenderung salah mengira ketombe sebagai pesan rahasia dari luar angkasa atau menyebabkan korsleting jika rambut pengguna terlalu berminyak. Agnes tahu dia membutuhkan sesuatu yang lebih. Dia membutuhkan... Sisir Barnaby. Atau setidaknya, rahasia di baliknya. Misinya menjadi jelas: dapatkan sisir itu, atau setidaknya cari tahu bagaimana Barnaby melakukan triknya, lalu kemas dalam antarmuka pengguna yang ramping dan jual dengan biaya berlangganan bulanan. Fokus publik pun dialihkan pada persaingan antara pendekatan 'analog' Barnaby dan solusi 'digital' Agnes.
+
+## Perspektif Akademis dan Felin
+
+Sementara Barnaby dan Agnes terlibat dalam perang dingin berbasis sisir mereka, Profesor Alistair Wimbledong dari Departemen Studi Komparatif Peralatan Rumah Tangga Universitas Lokal (sebuah departemen yang didirikannya sendiri dan saat ini hanya dia satu-satunya anggota fakultas) memiliki teorinya sendiri.
+
+"Sisir!" serunya dalam sebuah kuliah umum yang dihadiri oleh tiga orang pensiunan, seekor anjing liar yang kebingungan, dan Kliwon, seekor kucing belang tiga lokal yang terkenal karena kemampuannya untuk tidur di mana saja. "Bukan sekadar alat, teman-teman! Ini adalah artefak dari peradaban pra-diluvian yang sangat maju! Mungkin alien! Mereka meninggalkan sisir ini sebagai... sebagai ensiklopedia universal, yang diaktifkan oleh frekuensi bio-elektrik unik dari kulit kepala manusia!"
+
+Profesor Wimbledong kemudian melanjutkan dengan presentasi slide yang menampilkan gambar-gambar sisir kuno dari berbagai budaya, diselingi dengan diagram-diagram rumit yang mencoba menghubungkan bentuk gigi sisir dengan konstelasi bintang dan pola migrasi belut. Teorinya, meskipun sangat tidak mungkin, memiliki daya tarik tertentu, terutama bagian tentang alien.
+
+Sementara itu, Kliwon si kucing, yang telah menyelinap ke apartemen Barnaby melalui jendela dapur yang selalu terbuka (Barnaby percaya udara segar membantu "transmisi Sisirnet"), memiliki perspektifnya sendiri, meskipun ia tidak menyadarinya. Bagi Kliwon, sisir Barnaby hanyalah benda kayu yang menarik untuk didorong jatuh dari meja. Getaran statis yang dihasilkannya terasa menyenangkan di kumisnya. Dan tumpukan kaus kaki berwarna-warni yang secara misterius mulai muncul di sudut ruangan setelah Barnaby melakukan sesi "penyisiran mendalam" adalah tempat tidur siang yang sangat nyaman. Kliwon tidak peduli tentang Sisirnet atau aplikasi; dia hanya tahu bahwa dunia manusia baru-baru ini menjadi jauh lebih menarik (dan lebih banyak kaus kaki).
+
+Suatu sore, ketika Barnaby sedang dalam kondisi trans menyisir, mencoba mengunduh informasi tentang keberadaan kunci mobilnya yang hilang, Kliwon, dalam aksi akrobatik khas kucing, melompat ke meja, menyenggol sisir keramat itu. Sisir itu jatuh ke lantai dengan bunyi *klak* yang tidak mengesankan.
+
+Namun, sesuatu yang aneh terjadi. Alih-alih ramalan cuaca atau gosip tetangga, kepala Barnaby tiba-tiba dipenuhi dengan gambar yang sangat jelas: peta jalan-jalan kecil di belakang gedung apartemennya, dengan panah neon berkedip menunjuk ke satu tempat parkir kosong yang sempurna, tepat di bawah pohon rindang.
+
+## Kebenaran yang Merapikan
+
+Ternyata, sisir Barnaby bukanlah kunci ke jaringan kesadaran kosmik. Profesor Wimbledong nyaris benar – itu memang teknologi kuno, tetapi bukan alien. Menurut catatan samar yang kemudian ditemukan terjepit di belakang lapisan pernis sisir (ditemukan ketika Barnaby mencoba memperbaikinya setelah insiden Kliwon), sisir itu adalah peninggalan dari Peradaban Hilang Pembuat Roti Panggang Ulung dari Lembah Sungai Ciliwung Purba, yang terobsesi bukan dengan kosmos, tetapi dengan efisiensi parkir. Sisir itu adalah alat navigasi canggih untuk menemukan tempat parkir kosong terakhir di kota. Getaran statisnya berinteraksi dengan semacam medan energi sisa yang ditinggalkan oleh knalpot mobil (penjelasan ilmiahnya rumit dan melibatkan banyak kata seperti "kronoton" dan "partikel parkironium").
+
+Barnaby, awalnya kecewa karena tidak menjadi nabi Sisirnet, segera menyadari potensi barunya. Dia mengganti papan namanya menjadi "Barnaby Plintheng: Valet Parkir Metafisik - Kami Menemukan Slot Anda, Bahkan Jika Itu Tidak Ada." Bisnisnya berkembang pesat.
+
+Agnes Cepol, setelah upaya spionase industrinya yang kikuk (melibatkan penyamaran sebagai tukang ledeng dan berakhir dengan terjebak di saluran ventilasi udara), akhirnya menyerah untuk meniru Barnaby. Dia meluncurkan aplikasi SisirQuik dengan fitur yang jauh lebih sederhana: aplikasi itu sekarang hanya bisa, dengan akurasi yang lumayan, memprediksi apakah akan turun hujan *di dalam* ruangan pengguna dalam 24 jam ke depan (biasanya karena atap bocor atau seseorang lupa mematikan keran). Anehnya, aplikasi ini menjadi hit di kalangan orang-orang yang sangat pelupa.
+
+Profesor Wimbledong merevisi teorinya, sekarang mengklaim Pembuat Roti Panggang Ulung adalah nenek moyang alien yang mengajari manusia cara membuat roti bakar sempurna dan menemukan tempat parkir. Kuliah umumnya sekarang sedikit lebih ramai.
+
+Dan Kliwon? Dia tetap menjadi Kliwon. Dia tidak pernah tahu bahwa kejenakaannya telah mengungkap salah satu misteri teknologi paling aneh (dan paling tidak berguna secara kosmik) dalam sejarah kota. Dia puas tidur siang di atas tumpukan kaus kaki yang terus bertambah, sesekali bermimpi tentang ikan asin dan sisir yang mengeluarkan percikan ungu. Dunia mungkin tidak mendapatkan alternatif untuk internet, tetapi setidaknya masalah parkir sedikit lebih mudah diatasi, asalkan Anda memiliki sisir yang tepat dan tidak keberatan terlihat sedikit gila saat menggunakannya.
+
+---
+**Illustration:** "A quirky man with messy hair (Barnaby Plintheng) intensely combs his hair with an ancient-looking wooden comb that emits small purple static sparks. Around his feet, a ridiculously large pile of colourful single socks has appeared. A confused calico cat (Kliwon) stares intently at the comb from atop the sock pile. In the background, visible through a window, is a bustling, slightly weird cityscape. The style should be whimsical, slightly cartoonish, reminiscent of quirky science fiction illustrations."

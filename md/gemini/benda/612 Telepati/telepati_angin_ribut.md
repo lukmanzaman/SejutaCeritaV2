@@ -1,0 +1,64 @@
+# Konspirasi Kubis di Perpustakaan Mumbleton
+
+## Awal Mula Kelembapan yang Mencurigakan
+
+Perpustakaan Kotapraja Mumbleton bukanlah tempat yang akan Anda kunjungi dengan sengaja, kecuali jika Anda memiliki ketertarikan khusus pada klasifikasi jamur lendir berdasarkan warna spora, atau mungkin jika Anda secara tidak sengaja tersandung dan jatuh ke dalamnya saat mencoba menghindari penjual asuransi jiwa yang terlalu antusias. Bangunannya sendiri tampak seperti hasil persilangan yang tidak bahagia antara gudang penyimpanan lobak dan sebuah pemikiran arsitektur yang menyerah di tengah jalan. Hari itu, bagaimanapun, perpustakaan ini menjadi tuan rumah bagi tiga jiwa yang agak... unik, ditambah seekor kucing yang memandang dunia dengan tingkat skeptisisme yang biasanya hanya dimiliki oleh auditor pajak.
+
+Pertama, ada Barnabas Plumpet. Seorang pria yang posturnya mengingatkan pada pangsit yang sedikit kurang matang, Barnabas memiliki satu bakat luar biasa: dia bisa, konon, membaca pikiran kucing. Kemampuan ini, sayangnya, seringkali lebih menjadi beban daripada aset, terutama karena interpretasinya cenderung melibatkan konspirasi global dan keinginan tersembunyi untuk menguasai pasokan puding beras dunia. Hari itu, dia berada di perpustakaan mencari edisi langka dari *'Seratus Satu Cara Memasak Puding Beras Tanpa Menggunakan Beras Sebenarnya'*. Sebuah pencarian yang, harus diakui, agak ambisius.
+
+Kedua, Agnes Periwinkle. Wanita sepuh dengan tatapan mata yang bisa membekukan lahar panas (jika lahar panas cukup bodoh untuk menatap balik), Agnes memiliki bentuk telepati yang lebih... aromatik. Dia tidak membaca pikiran; dia memancarkannya. Dalam bentuk bau. Spektrumnya berkisar dari kenangan masa kecil akan padang lavender hingga, yang lebih sering terjadi, aroma samar kubis rebus yang sudah terlalu lama dibiarkan di panci. Dia sedang mencari pola rajutan untuk syal yang rencananya akan cukup panjang untuk mengelilingi bulan sabit dua kali. Ambisi, tampaknya, adalah tema hari itu.
+
+Ketiga, Reginald Widdershins, atau Reg bagi mereka yang tidak punya waktu untuk mengucapkan nama belakangnya yang terdengar seperti instruksi tarian yang rumit. Reg bekerja paruh waktu di perpustakaan, tugas utamanya adalah memastikan buku-buku tetap berada di raknya, sebuah tugas yang seringkali terasa seperti mencoba menggiring ubur-ubur melewati ladang ranjau. Kemampuan mental Reg adalah mendengar "musik latar" emosi orang lain. Bukan pikiran mereka yang sebenarnya, hanya semacam *soundtrack* internal yang seringkali terdengar seperti musik lift generik atau jingle iklan sabun cuci yang sudah dilupakan.
+
+Dan tentu saja, ada Yang Mulia Beludru, kucing perpustakaan berbulu hitam legam dengan kecenderungan untuk tidur di atas kamus paling tebal dan menatap pengunjung seolah-olah mereka baru saja melanggar setidaknya tujuh hukum universal yang hanya diketahui oleh kucing.
+
+Semua berjalan seperti biasa – yang berarti, sangat membosankan – sampai Angin Ribut Besar Melanda Mumbleton. Ini bukan angin ribut biasa yang sekadar meniup topi Anda atau membuat payung Anda berbalik arah dengan cara yang memalukan. Ini adalah jenis angin ribut yang membuat tupai mempertanyakan pilihan karir mereka dan membuat genteng rumah memutuskan untuk memulai kehidupan baru di kota sebelah. Dan, yang paling penting bagi cerita kita, angin ribut ini melakukan sesuatu yang sangat aneh pada medan psionik lokal yang biasanya tenang (atau setidaknya, hanya terganggu oleh pikiran kucing tentang ikan dan tidur siang).
+
+Pintu depan perpustakaan, sebuah konstruksi kayu solid yang mungkin terakhir kali berfungsi dengan baik pada masa pemerintahan Raja Ethelred the Unready, membanting tertutup dengan suara keras dan memutuskan untuk mogok kerja. Mereka terjebak.
+
+## Kekacauan Frekuensi dan Aroma Kubis
+
+Narator, yang kebetulan adalah saya, harus mengakui bahwa fokus pada detail mungkin sedikit melenceng di sini. Sementara angin menderu di luar seperti seribu penyedot debu yang sedang marah dan hujan menghantam jendela seperti kerikil yang dilempar oleh raksasa pemarah, perhatian saya tertuju pada pola debu yang menarik di bawah rak 'Sejarah Peniti Hias Abad ke-18'. Sungguh menakjubkan bagaimana partikel-partikel kecil ini bisa mengatur diri mereka menjadi... ah, maaf. Kembali ke cerita.
+
+Di dalam perpustakaan yang kini terasa semakin sempit dan berbau buku tua serta keputusasaan samar, kekacauan mulai terjadi. Angin ribut tampaknya bertindak seperti amplifier raksasa yang rusak untuk kemampuan mental mereka yang sudah meragukan.
+
+Barnabas Plumpet tiba-tiba mencengkeram kepalanya, matanya melebar ngeri. Topi aluminium foil darurat yang selalu ia siapkan di sakunya (untuk 'keadaan darurat psionik', katanya) kini terpasang erat di kepalanya, membuatnya tampak seperti kentang panggang yang bersiap untuk perjalanan luar angkasa. "Dia merencanakannya!" bisiknya serak, menunjuk jari gemetar ke arah Yang Mulia Beludru, yang sedang asyik menjilati cakarnya seolah-olah tidak ada badai apokaliptik di luar. "Aku mendengarnya! Rencana detail untuk mengganti semua persediaan teh Earl Grey di kota dengan air cucian piring! Dan kemudian... puding beras!"
+
+Agnes Periwinkle mengerutkan kening, bukan karena tuduhan Barnabas yang jelas tidak masuk akal, tetapi karena gelombang bau kubis rebus yang tiba-tiba memenuhi udara begitu pekat hingga hampir bisa diiris dengan pisau tumpul. "Oh, maafkan," gumamnya, pipinya sedikit memerah. "Pikiran tentang pola rajutan nomor 7B tadi... agak terlalu intens." Bau itu begitu kuat hingga Reg Widdershins, yang biasanya hanya mendengar musik latar samar, kini merasa seperti terjebak di tengah konser polka Bavaria yang dimainkan oleh orkestra sayur-sayuran.
+
+"Musik... musiknya!" Reg terhuyung, memegangi pelipisnya. "Pikiran Barnabas terdengar seperti lagu tema sirkus yang dimainkan mundur, pikiran Agnes adalah paduan suara Gregorian yang menyanyikan resep acar, dan kucing itu... kucing itu terdengar seperti white noise yang sangat, sangat menghakimi!"
+
+Di tengah kekacauan sensorik ini, sebuah buku tebal berjudul *'Panduan Lengkap Membasmi Lumut Kerak pada Batu Nisan'* jatuh dari rak paling atas dengan bunyi gedebuk yang mengagetkan. Lalu satu lagi. Dan satu lagi.
+
+"Telekinesis!" seru Barnabas, menatap tajam ke arah Yang Mulia Beludru, yang kini telah memutuskan untuk tidur siang di atas tumpukan buku yang baru jatuh. "Kucing itu menggunakan badai untuk memperkuat kekuatannya! Dia mencoba mengubur kita hidup-hidup di bawah literatur pemakaman!"
+
+"Omong kosong, Barnabas," desis Agnes, meskipun keyakinannya sedikit goyah saat aroma samar minyak pelumas (kenangan tentang sepeda pertamanya) secara tidak sengaja terpancar darinya. "Pasti ada penjelasan logis. Mungkin... mungkin getaran dari angin?"
+
+"Getaran tidak membuat buku terbang secara horizontal!" balas Reg, menghindari *'Ensiklopedia Penyakit Unggas Langka'* yang melayang melewatinya dengan kecepatan yang mengkhawatirkan. "Dan musik latar perpustakaan ini sekarang terdengar seperti soundtrack film horor yang ditulis oleh komposer yang sedang mabuk berat!"
+
+## Investigasi di Lorong Kegelapan (dan Jamur)
+
+Terjebak di antara rak-rak buku yang menjulang, diterpa badai sonik dan olfaktori internal, trio malang ini memutuskan untuk melakukan sesuatu yang sangat jarang dilakukan di Perpustakaan Mumbleton: investigasi.
+
+Barnabas, dengan topi aluminium foilnya yang kini sedikit penyok, mendekati Yang Mulia Beludru dengan hati-hati. "Baiklah, makhluk licik," katanya dengan suara rendah. "Aku tahu rencanamu. Ungkapkan dirimu!" Dia berkonsentrasi keras, mencoba menembus perisai mental kucing itu. Hasilnya? Gambaran mental yang sangat jelas tentang seekor ikan sarden kalengan, diikuti oleh keinginan mendalam untuk tidur di tempat yang hangat dan bebas dari manusia yang mengganggu. "Dia menyembunyikan sesuatu!" simpul Barnabas. "Dia memberiku umpan palsu berupa ikan!"
+
+Agnes, sementara itu, mencoba pendekatan yang lebih halus. Dia mencoba memancarkan gelombang ketenangan dan logika, berharap bisa menenangkan 'entitas' tak terlihat yang melemparkan buku. Sayangnya, konsentrasinya terganggu oleh ingatan mendadak tentang kaus kaki wol basah yang pernah ia jemur di dekat radiator yang bocor. Hasilnya adalah kepulan aroma lembap dan sedikit apek yang membuat Reg semakin mual.
+
+Reg, sebagai satu-satunya 'karyawan' yang hadir, merasa bertanggung jawab. Dia mencoba menggunakan 'pendengarannya' untuk melacak sumber gangguan. Dia berjalan perlahan di antara lorong-lorong, melewati bagian 'Fiksi Romansa Gotik' dan 'Manual Perbaikan Mesin Pemintal Kapas Antik'. Musik latar di kepalanya terus berputar liar – dentingan piano bar yang sedih, diikuti oleh terompet kemenangan militer, lalu suara sitar yang dimainkan dengan sangat buruk. Ketika dia mendekati sudut gelap di dekat bagian 'Risalah Tentang Kebosanan', musiknya tiba-tiba berubah menjadi jingle iklan yang sangat ceria untuk sereal sarapan yang sudah tidak diproduksi lagi sejak tahun 1978. Dan di sana, di sudut itu, tersembunyi di balik tumpukan pamflet tentang bahaya kutu buku, ada sebuah kotak logam tua berkarat dengan kabel-kabel berjuntai. Interkom darurat perpustakaan yang sudah lama mati. Atau begitulah yang mereka kira.
+
+## Penjelasan yang Tidak Terlalu Memuaskan
+
+Saat Reg menunjuk ke arah kotak interkom itu, sesuatu yang aneh terjadi. Topi aluminium foil Barnabas, yang tampaknya diposisikan pada sudut yang sangat presisi, tiba-tiba berdengung pelan. Sebuah percikan kecil melompat dari salah satu lipatan foil ke antena darurat kecil yang mencuat dari atap perpustakaan (yang entah bagaimana masih berfungsi setelah bertahun-tahun diabaikan). Antena itu, yang dirancang untuk menangkap sinyal radio cuaca darurat, kini malah menangkap campuran aneh dari gelombang badai, emisi mental Agnes yang berbau kubis, musik latar kacau Reg, dan 'pikiran' kucing yang membingungkan (menurut Barnabas).
+
+Campuran energi aneh ini, yang difokuskan oleh topi aluminium foil Barnabas (yang ternyata bukan hanya pelindung psionik imajiner, tetapi juga kapasitor/konduktor tak sengaja yang sangat efisien), disalurkan ke sistem interkom tua. Interkom itu, yang tidak pernah benar-benar mati tetapi hanya tertidur sangat lelap, mulai mengeluarkan suara-suara statis dan dengungan bernada rendah pada frekuensi yang secara kebetulan sempurna untuk membuat buku-buku di rak tertentu bergetar dan jatuh. Itu juga menjelaskan jingle sereal – interkom itu terakhir kali digunakan pada tahun 1978 saat pesta perpisahan pustakawan sebelumnya, dan entah bagaimana rekaman itu terjebak dalam loop internalnya.
+
+Jadi, 'entitas' telekinetik itu adalah sistem interkom yang diaktifkan secara tidak sengaja oleh kombinasi badai, telepati yang tidak kompeten, dan topi aluminium foil. Ini adalah penjelasan yang sangat, sangat Mumbleton.
+
+Saat mereka menatap interkom yang kini berdengung puas, angin di luar mulai mereda. Hujan berubah menjadi gerimis lembut. Dan dengan bunyi *klik* yang antiklimaks, gagang pintu depan yang macet itu mengendur. Ternyata tidak pernah benar-benar terkunci, hanya sedikit kendor dan butuh ditarik dengan cara yang benar.
+
+Mereka bertiga, ditambah satu kucing yang tampak bosan, melangkah keluar ke udara Mumbleton yang basah dan segar. Bau kubis rebus telah memudar, musik latar di kepala Reg kembali menjadi melodi lift yang menenangkan, dan Barnabas, setelah melepas topinya, yakin bahwa ancaman puding beras telah berhasil digagalkan untuk saat ini.
+
+Apakah mereka belajar sesuatu? Mungkin tidak. Apakah mereka akan mengingat kejadian ini sebagai bukti adanya konspirasi kucing global atau sekadar sore yang sangat aneh di perpustakaan? Narator ini (yang, harus diakui, sedikit bias terhadap teori konspirasi kucing) cenderung memilih yang pertama. Tapi hei, setidaknya tidak ada yang terluka, kecuali mungkin harga diri beberapa buku tentang jamur. Dan Yang Mulia Beludru? Saat mereka berjalan pergi, kucing itu meregangkan tubuh, menguap lebar, dan mungkin, hanya mungkin, sedikit menyeringai. Atau mungkin hanya bersiap untuk tidur siang lagi. Sulit untuk mengatakannya dengan pasti.
+
+---
+**Illustration:** "An absurd, chaotic scene inside a dim, old library during a storm. A flustered, plump man (Barnabas) wearing a dented tinfoil hat argues frantically with a nonchalant black cat sleeping on a pile of fallen books. An elderly woman (Agnes) wrinkles her nose as invisible green stink lines (representing cabbage smell) emanate from her. A young, awkward man (Reg) clutches his head in pain, surrounded by cartoonish musical notes of conflicting genres (polka, opera, circus). Books are flying off the shelves in the background. The overall style is whimsical, slightly dark humor, reminiscent of quirky British comedy illustrations."

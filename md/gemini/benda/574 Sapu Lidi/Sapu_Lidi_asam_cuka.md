@@ -1,0 +1,88 @@
+# Elegi Sebatang Pembersih Lantai Beraroma Asam
+
+## Kelahiran Sebuah Obsesi di Ronggeng Tujuh Belas
+
+Di kota kecil yang anehnya bernama Ronggeng Tujuh Belas—sebuah nama yang asal-usulnya hilang ditelan rapat komite penamaan kota yang lebih tertarik pada debat sengit tentang jenis biskuit terbaik untuk rapat sore daripada sejarah lokal—tinggallah seorang pensiunan bernama Pak Slamet Gundul. Pak Slamet menghabiskan hari-harinya dalam kebingungan yang tenang, sebuah kondisi yang tampaknya diperparah oleh hobinya yang tak lazim: mengoleksi dan memoles kelereng antik dengan semir lantai beraroma tajam yang mereknya selalu ia lupakan lima menit setelah membacanya. Koleksi kelerengnya, yang disimpan dalam etalase kaca bekas akuarium ikan cupang, berkilauan di bawah sinar matahari sore, memantulkan cahaya ke seluruh ruang tamu dengan cara yang membuat pusing siapa saja yang tidak terbiasa.
+
+Namun, bintang sesungguhnya dari rumah tangga Pak Slamet bukanlah kelereng-kelereng bisu itu, melainkan alat kebersihan halaman belakangnya: sebuah sapu lidi. Tapi ini bukan sembarang sapu lidi. Namanya Lidiwik Ngawi—nama yang ia berikan pada dirinya sendiri suatu Selasa pagi setelah pencerahan singkat saat menyapu tumpukan daun mangga kering. Lidiwik memiliki kesadaran. Bukan kesadaran tingkat tinggi yang membuatnya merenungkan makna kehidupan atau paradoks kuantum, melainkan kesadaran yang sangat spesifik dan terfokus pada satu hal: asam cuka.
+
+Bukan sembarang asam cuka murahan dari warung sebelah yang biasa dipakai Pak Slamet untuk membersihkan kerak kamar mandi. Oh, tidak. Lidiwik adalah seorang *connoisseur*, seorang pencinta sejati, seorang fanatik asam cuka artisanal. Hasratnya tertuju pada satu merek legendaris, nyaris mitos: Cuka Cap Badak Bersin di Hari Selasa. Konon, cuka ini difermentasi menggunakan air mata badak Jawa yang sedang pilek (hanya pada hari Selasa, tentu saja) dan disuling melalui saringan yang terbuat dari janggut filsuf gunung yang telah bermeditasi selama seratus tahun. Atau setidaknya, begitulah brosur promosinya berbunyi, jika Lidiwik bisa membaca. Ia hanya menangkap esensinya melalui getaran lidi-lidinya yang sensitif setiap kali Pak Slamet tanpa sengaja membawa pulang botol kosong bekas merek lain yang aromanya *hampir* mirip, tapi selalu salah.
+
+Obsesi ini dimulai suatu sore yang gerah. Pak Slamet, sambil mengelap kelereng mata kucing kesayangannya dengan kain flanel dan semir lantai beraroma aneh (yang baunya mengingatkan pada campuran kapur barus dan melon terlalu matang), menggerutu pada dirinya sendiri. "Aduh, cuka pembersih habis lagi. Yang biasa itu, yang botolnya hijau lumut. Besok harus beli."
+
+Getaran kata "cuka" merambat melalui gagang kayu Lidiwik, menuruni setiap helai lidinya, dan memicu reaksi berantai di serat-seratnya. Cuka! Tapi bukan cuka biasa! Ia harus mendapatkan Cuka Cap Badak Bersin! Sebuah kebutuhan mendesak, lebih penting daripada menyapu bersih halaman dari guguran bunga kamboja, kini membara dalam inti kayunya. Lidiwik bergetar hebat hingga beberapa helai lidinya rontok. Pak Slamet, yang melihatnya dari jendela, hanya bergumam, "Wah, sapu ini sudah mau rusak rupanya. Perlu diganti."
+
+Kesalahpahaman ini adalah tragedi pertama dalam epos Lidiwik mencari cuka idamannya. Dan ini baru permulaan.
+
+## Upaya-Upaya Awal yang Menyedihkan dan Sedikit Basah
+
+Malam itu, di bawah selubung kegelapan yang hanya diterangi oleh lampu jalan yang berkedip-kedip secara sporadis (lampu tersebut memiliki teorinya sendiri tentang ritme yang tepat untuk menerangi dunia), Lidiwik memulai misinya. Ia tahu Pak Slamet tidak akan mengerti. Manusia, pikir Lidiwik dengan getir (sebuah rasa yang ironisnya mirip cuka murahan), terlalu sibuk dengan kelereng dan semir lantai berbau aneh untuk memahami nuansa asam asetat berkualitas tinggi.
+
+Upaya pertama adalah komunikasi langsung. Saat Pak Slamet menyandarkannya di sudut teras keesokan paginya, Lidiwik mencoba bergetar dengan pola Morse yang rumit, mengeja "B-E-L-I C-U-K-A B-A-D-A-K B-E-R-S-I-N". Sayangnya, getaran itu hanya membuat seekor cicak yang sedang berjemur di dekatnya terjatuh kaget dan lari tunggang langgang. Pak Slamet, yang melihat kejadian itu, menepuk gagang Lidiwik. "Bagus, Wik! Usir hama itu! Mungkin kau belum perlu diganti." Lidiwik hanya bisa merosot pasrah dalam diamnya yang berserat.
+
+Upaya kedua melibatkan teknologi. Lidiwik, dengan susah payah, berhasil mendorong dirinya sendiri ke dekat jendela ruang kerja Pak Slamet yang sedikit terbuka. Di sana, laptop Pak Slamet menyala, menampilkan halaman belanja online yang menjual segala macam barang, dari pupuk kompos hingga topi berbentuk durian. Dengan menggunakan ujung lidinya yang paling kaku, Lidiwik mencoba mengetik nama cuka idamannya di kolom pencarian. Hasilnya adalah serangkaian goresan tak berarti di layar dan pesanan tidak sengaja untuk dua puluh kilogram jengkol mentah. Pak Slamet kemudian menghabiskan seminggu penuh bertanya-tanya mengapa paket jengkol raksasa muncul di depan pintunya, menyalahkan sistem algoritma toko online yang semakin hari semakin aneh.
+
+Merasa frustrasi, Lidiwik memutuskan untuk mengambil tindakan lebih drastis: kabur dari rumah. Menunggu sampai Pak Slamet tertidur pulas di depan televisi yang menayangkan ulang sinetron tahun 90-an, Lidiwik dengan hati-hati menggelindingkan dirinya keluar pintu belakang yang lupa dikunci. Perjalanan di malam hari ternyata lebih sulit dari yang dibayangkan. Kerikil terasa seperti batu besar, genangan air sisa hujan sore seperti danau, dan seekor kucing belang oranye yang berjalan mundur (kebiasaan aneh kucing milik Bu Mirna di ujung jalan, yang hanya terjadi setiap hari Kamis—entah mengapa hari ini Rabu ia melakukannya, mungkin kalendernya rusak) hampir saja membuatnya terguling ke selokan.
+
+Saat itulah ia bertemu dengan saingannya. Di halaman rumah sebelah, bersandar dengan angkuh di dinding, adalah Sapu Ijuk merk "Kilap Abadi". Terbuat dari serat sintetis berkilauan dan gagang aluminium ringan, Kilap Abadi memandang rendah Lidiwik.
+
+"Hmph, lihat siapa yang keluar malam-malam," desis Kilap Abadi, suaranya seperti gesekan plastik pada beton. "Mau mencari daun kering atau sampah organik rendahan lainnya, Tuan Lidi?"
+
+"Aku sedang dalam misi penting," jawab Lidiwik, berusaha menjaga martabatnya meski beberapa lidinya sedikit basah karena genangan. "Mencari Cuka Cap Badak Bersin."
+
+Kilap Abadi tertawa, suara tawanya melengking dan tidak menyenangkan. "Cuka? Hah! Kuno sekali! Pemilikku, Ibu Ratmi, menggunakan cairan pembersih super nano-teknologi terbaru dari Jerman. Wangi lavender pegunungan Alpen! Kau masih saja berkutat dengan asam fermentasi? Menyedihkan."
+
+"Kau tidak mengerti," balas Lidiwik, getarannya penuh keyakinan. "Ini bukan sekadar cuka. Ini adalah... puisi dalam botol. Simfoni rasa asam yang..."
+
+"Yang akan membuat lantai keramikku kusam," potong Kilap Abadi. "Sudahlah, kembali saja ke tumpukan komposmu. Dunia modern tidak punya tempat untuk sapu lidi sentimental sepertimu."
+
+Pertemuan itu meninggalkan Lidiwik dengan rasa pahit di ujung lidinya (lagi-lagi, ironis). Namun, tekadnya justru semakin kuat. Ia *harus* membuktikan bahwa Kilap Abadi salah. Bahwa ada keindahan dalam tradisi, dalam fermentasi alami, dalam... yah, dalam cuka badak bersin.
+
+## Konspirasi Cuka dan Semir Lantai yang Hilang
+
+Perjalanan Lidiwik membawanya ke sudut-sudut Ronggeng Tujuh Belas yang jarang terjamah sapu biasa. Ia melewati taman kota yang ditanami bunga-bunga plastik (karena komite pertamanan berpendapat bunga asli terlalu merepotkan dan sering layu tanpa pemberitahuan), gang sempit di belakang pasar ikan yang baunya bisa melumpuhkan seekor kerbau, dan bahkan bersembunyi di bawah bangku taman tempat seorang pria paruh baya berpakaian aneh (memakai topi aluminium foil dan kacamata renang di malam hari) sedang berceramah kepada patung merpati tentang konspirasi kartel cuka global.
+
+"Mereka mengendalikan semuanya!" seru pria itu, menunjuk-unjuk dengan sendok es krim. "Cuka-cuka terbaik disembunyikan! Hanya cuka encer murahan yang dibiarkan beredar! Mereka takut kita mengetahui kekuatan asam asetat murni! Terutama yang dari badak bersin!"
+
+Lidiwik mendengarkan dengan penuh perhatian. Mungkinkah pria aneh ini tahu sesuatu? Namun, sebelum Lidiwik sempat memikirkan cara berkomunikasi (mungkin dengan menggesek-gesekkan dirinya ke kakinya?), pria itu tiba-tiba berdiri, mengumumkan bahwa ia harus segera pulang karena acara teori konspirasi favoritnya akan segera dimulai di saluran TV kabel lokal, dan berlari pergi sambil menggumamkan sesuatu tentang alien kadal yang menyamar sebagai penjual tahu bulat. Narator cerita ini, yang terkadang ragu akan kewarasannya sendiri setelah mendengar terlalu banyak cerita aneh dari Ronggeng Tujuh Belas, mulai bertanya-tanya apakah seluruh pencarian cuka ini hanyalah halusinasi kolektif yang dipicu oleh polusi udara kota atau konsumsi biskuit rapat komite yang berlebihan.
+
+Sementara Lidiwik berjibaku dengan misteri cuka, Pak Slamet Gundul menghadapi krisisnya sendiri. Semir lantai kesayangannya, yang beraroma kapur barus-melon itu, tiba-tiba menghilang dari pasaran. Toko langganannya mengatakan sudah tidak diproduksi lagi. Toko lain menggelengkan kepala. Pak Slamet panik. Bagaimana ia akan memoles kelereng-kelerengnya? Kilau magis mereka bergantung pada formula unik semir itu! Ia menghabiskan hari-harinya berkeliling kota, mengunjungi toko kelontong, supermarket, bahkan pasar loak, mencari sisa-sisa botol semir berharga itu. Pencariannya sama putus asanya dengan pencarian Lidiwik akan cuka badak.
+
+Suatu sore, saat sedang mengaduk-aduk tumpukan barang bekas di sebuah toko antik kumuh bernama "Kenangan Kemarin Lusa" (yang dijalankan oleh seorang wanita tua dengan mata yang seolah tahu lebih banyak dari yang seharusnya), Pak Slamet menemukan sesuatu yang aneh. Bukan semir lantainya, tetapi secarik kertas catatan kecil yang menempel di sol sepatunya. Catatan itu hanya berisi gambar kasar seekor flamingo taman yang memakai topi bowler dan alamat sebuah gudang tua di pinggir kota. Pak Slamet menganggapnya sampah dan membuangnya ke tempat sampah terdekat, tanpa menyadari bahwa catatan itu adalah petunjuk yang ditakdirkan untuk sapu lidi kesayangannya. Entah bagaimana, catatan itu tertiup angin, melayang-layang di udara seperti daun kering yang kehilangan arah, sebelum akhirnya mendarat tepat di depan Lidiwik yang sedang beristirahat di bawah pohon beringin keramat (yang menurut legenda setempat, dihuni oleh arwah penagih pajak era kolonial).
+
+Lidiwik memeriksa catatan itu dengan seksama. Flamingo? Topi Bowler? Gudang? Ini tidak masuk akal. Tapi kemudian, sebuah ingatan samar muncul. Ibu Ratmi, pemilik si sombong Kilap Abadi, memiliki sebuah patung flamingo taman berwarna merah muda mencolok di halaman depannya. Flamingo itu terkenal agresif dan sering mematuk siapa saja yang mendekat tanpa izin. Dan yang paling aneh, Lidiwik samar-samar ingat pernah melihat Ibu Ratmi iseng meletakkan topi bowler mainan di kepala flamingo itu saat pesta kebun tahun lalu. Mungkinkah ini petunjuk? Sebuah firasat—atau mungkin hanya getaran acak di serat kayunya—mengatakan ya.
+
+## Gudang Misterius dan Aroma Kemenangan (atau Sesuatu yang Mirip)
+
+Mengikuti petunjuk samar pada catatan itu, Lidiwik memulai perjalanan terakhirnya menuju gudang tua di pinggiran Ronggeng Tujuh Belas. Perjalanan ini penuh rintangan: sekawanan bebek yang sedang latihan baris-berbaris tanpa alasan jelas, lubang jalan yang disamarkan dengan cerdik sebagai lukisan pemandangan tiga dimensi (sebuah proyek seni publik yang gagal total), dan perdebatan sengit antara dua siput tentang siapa yang lebih dulu mencapai sehelai daun selada.
+
+Akhirnya, Lidiwik tiba di depan gudang tua berdebu yang alamatnya tertera di catatan. Pintunya sedikit terbuka, mengeluarkan aroma samar yang membuat lidi-lidi Lidiwik bergetar hebat. Itu dia! Aroma kompleks, sedikit pedas, dengan *je ne sais quoi* kebadak-bersin-an yang tak salah lagi! Itu pasti Cuka Cap Badak Bersin di Hari Selasa!
+
+Dengan hati-hati, Lidiwik mendorong pintu dan masuk. Bagian dalam gudang itu remang-remang dan penuh dengan barang-barang aneh: tumpukan majalah gosip tahun 70-an, manekin tanpa kepala yang mengenakan kostum badut, koleksi perangko bergambar sayuran akar, dan di tengah ruangan... sebuah peti kayu besar. Di atas peti itu, berdiri dengan angkuh, adalah flamingo taman merah muda milik Ibu Ratmi, lengkap dengan topi bowler mainan di kepalanya. Dan di samping flamingo itu, berkilauan dalam seberkas cahaya yang menembus atap bocor, ada beberapa botol Cuka Cap Badak Bersin di Hari Selasa.
+
+Tapi tidak hanya itu. Di samping botol-botol cuka, tertata rapi, adalah selusin botol semir lantai beraroma kapur barus-melon yang sangat dicari-cari Pak Slamet!
+
+Flamingo itu menoleh, matanya yang terbuat dari kelereng hitam berkilat galak. Ia mengeluarkan suara pekikan serak, seperti engsel pintu berkarat, dan mulai melangkah maju, siap mematuk penyusup mana pun yang berani mendekati harta karunnya. Lidiwik tahu ia dalam bahaya. Bagaimana mungkin sebatang sapu lidi melawan flamingo taman yang temperamental?
+
+Saat itulah Lidiwik melihatnya. Tergeletak di sudut peti, seolah sengaja diletakkan di sana, adalah sebuah botol semir lantai Pak Slamet yang sudah terbuka. Sebuah ide gila—atau mungkin jenius—terlintas di benak Lidiwik. Ia ingat betapa licinnya lantai teras setelah Pak Slamet selesai memoles kelerengnya. Ia juga ingat aroma tajam semir itu yang tampaknya membuat semua serangga (dan kadang-kadang Pak Slamet sendiri) sedikit pusing.
+
+Dengan sisa tenaganya, Lidiwik mendorong dirinya ke arah botol semir, menumpahkannya ke lantai tepat di jalur flamingo yang sedang menyerang. Flamingo itu, yang tidak menduga adanya jebakan licin beraroma aneh, terpeleset dengan gaya yang sangat tidak anggun. Ia berputar-putar sejenak, berusaha mendapatkan kembali keseimbangannya, sebelum akhirnya terjatuh dengan bunyi gedebuk yang memuaskan, topi bowlernya menggelinding ke sudut gelap gudang. Aroma kapur barus-melon yang kuat tampaknya membuatnya sedikit bingung dan tidak bersemangat untuk bangun.
+
+Jalan menuju cuka kini terbuka. Dengan gemetar karena antisipasi, Lidiwik mendekati botol-botol berharga itu. Ia menyandarkan dirinya pada salah satu botol, membiarkan beberapa tetes cairan ajaib itu meresap ke dalam serat-serat lidinya.
+
+Rasanya... aneh. Tidak seperti yang ia bayangkan. Memang asam, tentu saja, tapi ada sedikit rasa seperti... kaus kaki basah? Dan sedikit aroma... ban bekas? Apakah ini benar Cuka Cap Badak Bersin yang legendaris? Atau apakah ekspektasinya yang terlalu tinggi? Atau mungkin, seperti yang kadang-kadang disiratkan oleh narator yang semakin tidak yakin ini, seluruh konsep "rasa" bagi sapu lidi adalah sesuatu yang sangat subyektif dan mungkin hanya imajinasi belaka?
+
+Lidiwik tidak yakin. Tapi entah bagaimana, itu tidak terlalu penting lagi. Ia telah menyelesaikan misinya. Ia telah menghadapi bahaya, mengalahkan saingan, dan mengatasi rintangan. Ia telah *merasakan* cuka itu.
+
+Dengan hati-hati, menggunakan teknik menggelinding yang sudah sangat ia kuasai, Lidiwik berhasil mendorong satu botol semir lantai keluar dari gudang dan memulai perjalanan pulangnya. Ia meninggalkan botol-botol cuka lainnya. Mungkin petualangan ini lebih tentang pencarian itu sendiri daripada tujuannya. Atau mungkin ia hanya lelah. Menjadi sapu lidi yang tercerahkan ternyata cukup melelahkan.
+
+## Epilog yang Tidak Sepenuhnya Memuaskan
+
+Lidiwik kembali ke rumah Pak Slamet tepat sebelum fajar menyingsing, mendorong botol semir lantai ke depan pintu belakang seolah-olah itu adalah persembahan. Pak Slamet menemukannya pagi itu dengan kebingungan yang sama seperti biasanya. "Lho, dari mana datangnya semir ini? Ajaib sekali! Dan sapu ini... kenapa sedikit bau cuka dan kapur barus?" Ia mengangkat bahu, mengambil semir itu dengan gembira, dan melupakan kejadian aneh itu lima menit kemudian saat ia mulai memoles kelereng naganya.
+
+Lidiwik Ngawi kembali ke tugasnya menyapu halaman, mungkin sedikit lebih bijaksana, mungkin sedikit kecewa, tapi yang pasti sedikit lebih beraroma asam. Ia masih sesekali melirik ke arah rumah Ibu Ratmi, di mana flamingo taman berdiri tegak kembali, meski tanpa topi bowlernya, seolah tidak terjadi apa-apa. Siapa yang menaruh cuka dan semir itu di gudang? Apakah itu pria bertopi aluminium foil? Wanita tua pemilik toko antik? Atau mungkin Ibu Ratmi sendiri, yang diam-diam adalah dalang di balik kelangkaan barang-barang aneh di Ronggeng Tujuh Belas, hanya untuk melihat kekacauan kecil yang terjadi? Misteri itu tetap menggantung di udara yang lembap, sama tak terjawabnya dengan mengapa kucing Bu Mirna kadang-kadang berjalan mundur di hari Rabu.
+
+Di sudut teras, Lidiwik bersandar, membiarkan angin pagi mengeringkan sisa-sisa aroma cuka dan semir dari lidinya. Mungkin, pikirnya, lain kali ia akan terobsesi dengan sesuatu yang lebih mudah didapat. Seperti sabun colek beraroma melati, misalnya. Atau mungkin tidak. Bagaimanapun, kehidupan sebatang sapu lidi sudah cukup rumit.
+
+---
+**Illustration:** "An anthropomorphic, slightly worn-out Indonesian 'sapu lidi' (palm rib broom) named Lidiwik, looking determined, using its stiffest ribs to clumsily type on a glowing laptop screen in a dimly lit room cluttered with antique marbles displayed in a fish tank. On the screen, accidental order confirmation for 20kg of 'jengkol' beans is visible. Style: absurd, humorous, slightly surreal, detailed."

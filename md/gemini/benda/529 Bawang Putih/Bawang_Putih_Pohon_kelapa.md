@@ -1,0 +1,114 @@
+# Pohon Kelapa yang Batuk Siung
+
+Desa Kelaparan Siung adalah salah satu dari sekian banyak tempat di peta yang ada bukan karena penting secara geografis atau strategis, melainkan karena kartografernya kehabisan ide dan merasa kasihan pada hamparan kosong di antara Kota Kabupaten dan jurang tempat truk pengangkut kerupuk sering terjun bebas. Desa ini terkenal karena dua hal: pertama, tingkat kebosanan warganya yang mencapai standar olimpiade, dan kedua, festival layang-layang tahunan yang selalu berakhir dengan setidaknya satu orang tersangkut di menara masjid atau trafo listrik PLN, sambil mengumpat tentang kualitas benang gelasan lokal.
+
+Di tengah lanskap monoton inilah Karyo Sentul menjalani hidupnya. Karyo adalah pria yang definisinya tentang petualangan adalah mencoba merek sabun cuci piring baru. Ia tinggal di sebuah rumah sederhana bercat hijau lumut pudar, dengan halaman belakang yang didominasi oleh satu-satunya aset kebanggaannya yang menjulang tinggi: sebatang pohon kelapa. Pohon ini bukan pohon kelapa biasa. Menurut legenda keluarga yang diwariskan dari kakek buyutnya (yang juga terkenal karena bisa bersiul dengan hidungnya), pohon itu ditanam menggunakan bibit yang dibawa oleh seekor burung camar mabuk tuak yang tersesat dari pantai. Ini, tentu saja, adalah omong kosong, tapi Karyo menyukainya.
+
+Rutinitas Karyo sama teraturnya dengan jadwal kereta komuter yang selalu terlambat: bangun, menyeduh kopi instan yang rasanya seperti harapan yang pupus, menyapu halaman, menggerutu tentang harga cabai, lalu duduk di beranda belakang menatap pohon kelapanya, seolah menunggu pohon itu memberikan wejangan hidup atau setidaknya kupon diskon belanja. Sampai suatu pagi Selasa yang cerah dan sama sekali tidak istimewa, sesuatu yang luar biasa terjadi. Bukan kupon diskon, sayangnya.
+
+Sebuah kelapa jatuh. Ini bukan hal aneh. Yang aneh adalah bunyinya. Bukan bunyi *gedebuk* padat yang memuaskan, melainkan bunyi *krotok-krotok* diikuti desisan lembut, seperti sekantong kerikil yang dijatuhkan di atas tumpukan daun kering oleh seseorang yang mencoba melakukannya diam-diam tapi gagal total. Karyo, yang sedang asyik merenungkan misteri mengapa kaus kakinya selalu hilang sebelah di mesin cuci, mengerutkan kening. Ia mendekati buah kelapa yang tergeletak ganjil di rumput.
+
+Bentuknya normal, cokelat bersabut seperti kelapa pada umumnya. Tapi saat Karyo mengangkatnya, terasa ringan dan... bergetar? Dengan rasa penasaran yang mengalahkan rasa malasnya yang legendaris, Karyo mengambil golok tumpul kesayangannya (yang lebih sering digunakan untuk mengganjal pintu daripada membelah kelapa) dan mulai mengupas sabutnya. Prosesnya lebih mudah dari biasanya, sabutnya terlepas seperti jaket yang kebesaran. Batok kelapanya pun terasa aneh, lebih tipis dan rapuh.
+
+Dengan satu ayunan ragu-ragu, golok itu membelah batok. Tidak ada semburan air kelapa segar. Tidak ada daging buah putih yang menggoda. Yang ada di dalamnya, tersusun rapi seperti pasukan siap apel pagi, adalah... bawang putih. Lusinan siung bawang putih montok, berwarna putih gading dengan semburat ungu pucat, mengeluarkan aroma tajam yang khas namun entah bagaimana ada sedikit nuansa... kelapa?
+
+Karyo Sentul termangu. Otaknya mencoba memproses informasi ini dengan kecepatan modem dial-up tahun 90-an. Pohon kelapa. Berbuah bawang putih. Ini tidak ada dalam buku panduan “Bertanam Kelapa untuk Pemula yang Mudah Bosan” yang dibelinya di pasar loak. Reaksi pertamanya bukanlah kegembiraan atau kebingungan ilmiah, melainkan kepanikan murni ala orang yang baru sadar meninggalkan setrika menyala di atas tumpukan baju kondangan. Ia buru-buru menutup kembali batok kelapa rekayasa alam itu, menyembunyikannya di bawah tumpukan daun kering, dan berlari ke dalam rumah, mengunci pintu, dan bersembunyi di bawah meja makan, bertanya-tanya apakah ini adalah awal dari invasi alien sayuran atau sekadar mimpi buruk akibat makan sambal terasi terlalu banyak tadi malam.
+
+## Gosip Beraroma Allicin
+
+Berita aneh, seperti bau durian di dalam lift, memiliki kemampuan luar biasa untuk menyebar dengan kecepatan yang mengkhawatirkan, terutama di tempat sekecil Desa Kelaparan Siung. Dan katalis utama penyebaran informasi (atau misinformasi) ini adalah Wartini Klepon, tetangga sebelah Karyo. Wartini memiliki sepasang mata yang bisa menyaingi teleskop Hubble dalam hal jangkauan pengawasan lingkungan dan sepasang telinga yang mampu menangkap bisikan dari jarak tiga rumah. Hobinya adalah mengoleksi sendok teh antik dari berbagai negara (meskipun ia belum pernah keluar dari kabupaten) dan mengetahui urusan semua orang.
+
+Pagi itu, Wartini sedang melakukan ritual paginya: mengawasi dunia dari balik tirai jendela dapurnya sambil menyeruput teh melati dan mengomentari gaya menyapu Karyo yang dianggapnya kurang efisien. Ia melihat Karyo berlari panik ke dalam rumah setelah berinteraksi dengan buah kelapa jatuh. Ini saja sudah cukup mencurigakan. Karyo biasanya bergerak dengan kecepatan glasier yang sedang mogok kerja.
+
+“Pasti ada apa-apa,” gumam Wartini pada kucingnya yang obesitas, Si Meong Pemalas. “Kemarin aku lihat dia menyiram pohon kelapanya pakai air bekas cucian ikan asin. Mungkin pohonnya protes.”
+
+Dengan bekal spekulasi minim bukti ini, Wartini memulai turnya. Pertama ke warung Bu Tumpi, lalu ke pertemuan ibu-ibu PKK (Persatuan Kegemaran Klenik), dan akhirnya menelepon adiknya di kota sebelah. Dalam setiap penceritaan, detailnya berubah dan berkembang biak seperti jamur di musim hujan.
+
+“Kau tahu Karyo?” bisiknya pada Bu Tumpi, “Pohon kelapanya kerasukan! Tadi pagi aku dengar sendiri pohonnya nyanyi lagu keroncong sumbang!”
+Kepada ibu-ibu PKK, versinya menjadi, “Buah kelapanya bercahaya dalam gelap! Kata Karyo, itu telur naga yang menyamar!”
+Melalui telepon pada adiknya, ceritanya sudah mencapai tingkat epik, “Ada UFO mendarat di halaman Karyo! Bentuknya kelapa raksasa, dan mengeluarkan bawang putih sebagai senjata biologis! Pemerintah pasti menutup-nutupinya!”
+
+Wartini, dalam kapasitasnya sebagai saksi mata yang sangat tidak bisa diandalkan, berhasil menciptakan lapisan kebingungan dan kekonyolan di atas fenomena yang sudah cukup aneh. Ia tidak sengaja melihat pupuk kompos Karyo yang memang berbau agak aneh (karena campuran sisa makanan dan entah apa lagi), dan menyimpulkan itu adalah ramuan pemanggil makhluk halus. Ia juga bersumpah melihat tikus-tikus di halaman Karyo berjalan mundur sambil membawa bunga kamboja – detail yang dengan cepat menjadi bagian tak terpisahkan dari legenda pohon kelapa bawang putih Karyo Sentul.
+
+Akibatnya, ketika berita ini akhirnya sampai ke telinga pihak yang lebih rasional (atau setidaknya, lebih terstruktur dalam keanehannya), cerita aslinya sudah terkubur di bawah longsoran desas-desus fantastis. Orang-orang mulai berdatangan ke rumah Karyo, bukan karena penasaran ilmiah, tapi karena ingin melihat pohon keroncong, telur naga, atau sekadar berharap kebagian bawang putih alien. Karyo, yang masih trauma, hanya bisa mengintip dari balik jendela, bertanya-tanya kapan hidupnya berubah menjadi episode serial komedi situasi yang ditulis oleh penulis skenario yang sedang mabuk ciu.
+
+## Kedatangan Sang Profesor Eksentrik
+
+Di tengah hiruk-pikuk desa yang mendadak ramai oleh turis dadakan pemburu keanehan dan penjual ‘Es Kelapa Bawang Putih Berkhasiat’ (yang rasanya persis seperti namanya: mengerikan), datanglah secercah harapan ilmiah, atau setidaknya, secercah keanehan yang lebih terorganisir. Berita tentang ‘Alium Kokosindrom’, istilah dadakan yang diciptakan oleh seorang jurnalis lokal yang terlalu banyak membaca komik fiksi ilmiah, akhirnya sampai ke meja Profesor Albinus Umbiwiryo dari Institut Pertanian Paling Tidak Mungkin (IPPTM).
+
+IPPTM bukanlah institusi biasa. Mereka pernah mencoba mengembangkan varietas padi yang bisa menyala dalam gelap (proyek dihentikan setelah sawah mereka menarik terlalu banyak kunang-kunang dan pesawat alien), dan divisi peternakan mereka terkenal karena berhasil menyilangkan ayam dengan kalkun, menghasilkan makhluk yang disebut ‘Aykun’ yang suaranya seperti klakson rusak dan telurnya berbentuk kubus. Profesor Umbiwiryo adalah bintang di departemen Botani Absurd mereka.
+
+Sang Profesor tiba di Desa Kelaparan Siung dengan sebuah van VW Combi berwarna oranye pudar yang dimodifikasi dengan berbagai antena, piringan satelit mini, dan sebuah corong besar di atapnya yang ia klaim bisa ‘mendeteksi aura tanaman’. Ia sendiri adalah perwujudan ilmuwan eksentrik: rambut putih acak-acakan seperti baru tersengat listrik statis, kacamata tebal dengan satu lensa retak yang diikat selotip, jas lab yang ternoda berbagai cairan tak teridentifikasi, dan selalu membawa tas kulit usang yang isinya lebih mirip perlengkapan pesulap gagal daripada alat penelitian ilmiah.
+
+“Ah, Tuan Sentul!” seru Profesor Umbiwiryo ketika Karyo akhirnya memberanikan diri membuka pintu, suaranya menggelegar seperti pengumuman di stasiun kereta api. “Saya Profesor Umbiwiryo dari IPPTM! Saya datang untuk menyelidiki fenomena botanikal anomali yang luar biasa ini! Sungguh menakjubkan! Sebuah *Cocos nucifera* yang menunjukkan karakteristik produksi allium! Ini bisa mengubah pemahaman kita tentang klasifikasi kerajaan Plantae!”
+
+Karyo hanya bisa melongo. “Maaf, Profesor... Alium apa tadi?”
+
+“*Allium sativum*! Bawang putih, Tuan Sentul, bawang putih!” Profesor itu menepuk bahu Karyo dengan antusias, nyaris membuatnya terjengkang. “Jangan khawatir, saya di sini untuk membantu. Mari kita periksa spesimen fenomenal Anda!”
+
+Tanpa menunggu persetujuan lebih lanjut, Profesor Umbiwiryo menyerbu halaman belakang Karyo, diikuti oleh asistennya yang tampak lelah, seorang pemuda bernama Bejo yang tugas utamanya adalah membawa peralatan Profesor dan memastikan beliau tidak sengaja menyiram tanaman langka dengan kopi paginya.
+
+Profesor Umbiwiryo mengeluarkan alat-alatnya. Ada stetoskop yang dimodifikasi untuk ‘mendengarkan detak jantung pohon’, sebuah garpu tala raksasa yang ia getarkan di dekat batang pohon (‘mengukur resonansi seluler!’), dan sebuah alat aneh dengan banyak lampu berkedip yang ia sebut ‘Detektor Simbiosis Interspesies Aneh’.
+
+“Firasat saya mengatakan ini bukan sekadar mutasi genetik biasa, Tuan Sentul,” gumam Profesor sambil menempelkan stetoskop ke batang pohon kelapa. “Hmm, detaknya sedikit aritmia… Mungkin stres karena perhatian media.”
+
+Ia kemudian mengambil sampel tanah di sekitar akar pohon, mengendusnya dalam-dalam. “Ah! Aroma khas geosmin bercampur… jejak samar senyawa organosulfur! Menarik! Sangat menarik!”
+
+Karyo, yang masih bingung harus merasa terhormat atau takut, mencoba menyela. “Profesor, sebenarnya saya pakai pupuk kompos buatan sendiri. Mungkin… mungkin itu penyebabnya? Baunya memang agak… kuat.” Ia teringat tumpukan kompos di sudut halaman, tempat ia membuang sisa makanan, daun kering, dan kadang-kadang, hasil eksperimen gagal pamannya yang seorang alkemis gadungan, yang meninggalkan beberapa botol cairan berwarna aneh saat pindah rumah bertahun-tahun lalu. Pamannya pernah mencoba membuat ‘Pupuk Pertumbuhan Kilat’ dari lumut bulan dan bubuk tanduk badak (yang kemudian diketahui Karyo terbuat dari gipsum).
+
+Profesor Umbiwiryo mengibaskan tangannya. “Pupuk kompos? Ah, kontributor minor, mungkin. Tapi saya curiga ada faktor yang lebih fundamental! Mungkin medan geomagnetik lokal yang unik? Atau interaksi kuantum antara klorofil kelapa dan mikroba tanah yang belum terklasifikasi? Atau,” matanya berbinar, “mungkinkah ini bukti pertama simbiosis flora-fungi trans-dimensi?”
+
+Karyo memutuskan lebih baik diam saja. Ia hanya berharap Profesor tidak akan meminta sampel darahnya untuk dibandingkan dengan DNA pohon kelapa. Sementara itu, Bejo, sang asisten, diam-diam mencatat bau aneh dari kompos Karyo dan memperhatikan beberapa tikus gemuk yang tampak sangat sehat berkeliaran di dekatnya, mengunyah sesuatu yang tidak terlihat jelas. Tidak seperti tikus biasa, tikus-tikus ini memiliki bulu yang sedikit berkilauan di bawah sinar matahari. Detail kecil yang mungkin penting, atau mungkin hanya tikus yang baru saja mandi di genangan oli bekas.
+
+## Bawang Selebriti dan Birokrasi Berbelit
+
+Kehadiran Profesor Umbiwiryo, alih-alih meredakan kehebohan, justru melambungkannya ke stratosfer baru. Liputan media semakin gencar. Stasiun TV nasional mengirimkan tim peliput lengkap dengan presenter bersemangat yang mencoba mewawancarai pohon kelapa itu sendiri. Artikel di koran dan majalah bermunculan dengan judul-judul bombastis seperti "Bawang Ajaib dari Surga Kelapa!" atau "Revolusi Dapur: Ketika Kelapa Bertemu Bawang Putih!".
+
+Desa Kelaparan Siung mendadak menjadi destinasi wisata wajib bagi pencari keanehan, food blogger petualang, dan ahli teori konspirasi. Warung-warung dadakan menjamur, menjual segala macam produk turunan: gantungan kunci berbentuk bawang kelapa, kaus bertuliskan "Saya Selamat dari Alium Kokosindrom", bahkan parfum beraroma 'Eau de Bawang Kelapa' (yang untungnya tidak laku). Fokus publik dengan cepat bergeser dari keajaiban botanikal menjadi potensi komersial dan sensasi belaka. Ini adalah pengalihan perhatian (misdirection) yang sempurna dari pertanyaan mendasar: mengapa dan bagaimana ini terjadi?
+
+Karyo Sentul, dari seorang warga biasa yang damai, kini menjadi selebriti dadakan yang canggung. Ia dikejar-kejar wartawan, diminta berfoto selfie dengan turis, dan bahkan ditawari menjadi bintang iklan obat masuk angin (tawaran yang ia tolak mentah-mentah). Hidupnya menjadi parade wawancara aneh dan permintaan tanda tangan di batok kelapa kosong.
+
+Di tengah kekacauan ini, muncul pula birokrasi. Suatu pagi, sebuah mobil dinas berwarna khaki yang kusam berhenti di depan rumah Karyo. Keluarlah seorang pria berwajah masam mengenakan seragam safari yang sedikit kekecilan, memperkenalkan dirinya sebagai Inspektur Jengkol dari Dinas Pertamanan, Perbumbuan, dan Fenomena Alam Tak Terduga (DPPFPAT).
+
+“Selamat pagi, Bapak Karyo Sentul,” kata Inspektur Jengkol dengan nada datar yang bisa membekukan lahar panas. Ia membawa sebuah map tebal yang tampak mengancam. “Saya di sini sehubungan dengan pohon produktif non-standar di properti Anda.”
+
+“Pohon… produktif non-standar?” Karyo mengulang, merasa istilah itu terdengar seperti diagnosis penyakit langka.
+
+“Tepat sekali,” Inspektur Jengkol membuka mapnya, memperlihatkan tumpukan formulir yang membuat tagihan kartu kredit terlihat seperti catatan singkat. “Sesuai Peraturan Daerah Nomor 17 Ayat 3B tentang Klasifikasi Ulang Hasil Hortikultura Anomali, Anda diwajibkan mengisi Formulir Pendaftaran Pohon Aneh (FPA-001), Formulir Analisis Risiko Kontaminasi Silang Antar-Genus (FARKASAG-002), dan Surat Pernyataan Tidak Akan Menyebabkan Kepanikan Massal atau Gangguan Ekosistem Lokal (SPTAKMPGEL-003), rangkap tujuh, bermaterai cukup, dan dilampiri fotokopi KTP, Kartu Keluarga, IMB rumah, sertifikat tanah, surat keterangan bebas kutu pohon dari RT/RW, dan pas foto terbaru pohon Anda ukuran 4x6 dengan latar belakang biru.”
+
+Karyo menatap tumpukan kertas itu dengan ngeri. “Tapi… ini kan cuma pohon kelapa yang… uh… sedikit berbeda?”
+
+Inspektur Jengkol menatapnya tajam. “Perbedaan adalah awal dari ketidakteraturan, Bapak Karyo. Dan ketidakteraturan adalah musuh utama birokrasi yang efisien. Mohon formulir ini diisi dan dikembalikan ke kantor kami dalam waktu 3x24 jam. Keterlambatan akan dikenakan denda administratif berupa penanaman seratus bibit pohon trembesi di sepanjang jalan tol.” Inspektur itu lalu menyerahkan map tebal itu ke tangan Karyo yang gemetar dan kembali ke mobil dinasnya, meninggalkan Karyo dengan masalah baru yang jauh lebih menakutkan daripada bawang putih alien.
+
+Sementara itu, Profesor Umbiwiryo terus dengan penelitiannya, mengabaikan keramaian dan birokrasi. Teorinya semakin liar. Ia mulai mencurigai adanya hubungan antara siklus bulan purnama dengan produksi bawang putih, dan terlihat memasang penangkal petir mini di setiap dahan pohon. Ia juga mulai mengumpulkan sampel air liur dari tikus-tikus gemuk berkilauan di halaman Karyo, setelah Bejo melaporkan pengamatannya. "Mungkin mereka adalah vektor pembawa mikroorganisme simbiotik!" seru Profesor, sambil mengejar seekor tikus dengan jaring kupu-kupu.
+
+## Puncak Absurditas dan Sandal Jepit Karet
+
+Kegilaan mencapai puncaknya ketika sebuah stasiun TV swasta memutuskan untuk menyelenggarakan acara realitas masak termegah tahun ini: "Bawang Kelapa Chef Supremasi", langsung dari halaman belakang rumah Karyo Sentul. Para chef ternama dari seluruh negeri datang membawa pisau andalan dan ego sebesar buah nangka, siap mengolah 'bawang kelapa' menjadi hidangan adiboga yang akan membuat para juri (termasuk seorang kritikus makanan yang terkenal hanya bisa makan bubur bayi dan Wartini Klepon yang entah bagaimana berhasil menyelinap menjadi juri kehormatan) menitikkan air mata haru.
+
+Acara berlangsung meriah, penuh drama buatan dan musik latar menegangkan. Para chef berlomba menciptakan hidangan seperti 'Sup Krim Bawang Kelapa dengan Buih Air Laut dan Debu Meteorit' atau 'Sate Bawang Kelapa Glasir Madu Hutan Amazon Tabur Emas 24 Karat'. Profesor Umbiwiryo mondar-mandir di lokasi syuting, mengukur tingkat keasaman bawang dengan pH meter digital sambil bergumam tentang ‘denaturasi protein alliinase akibat panas berlebih’.
+
+Karyo sendiri hanya bisa duduk termangu di pojok, menyaksikan halaman belakang rumahnya berubah menjadi studio TV raksasa, sambil mencoba mengisi Formulir FARKASAG-002 yang menanyakan tentang ‘potensi interferensi genetik bawang putih terhadap populasi plankton laut terdekat’.
+
+Saat grand final mencapai klimaks, ketika Chef Antoine Leঁpéh, seorang koki Prancis dengan kumis melintang dramatis, hendak menyajikan mahakaryanya 'Soufflé Bawang Kelapa Elevasi Ganda', tiba-tiba terdengar bunyi *PLOP!* lembut dari arah pohon kelapa. Semua mata tertuju ke sana.
+
+Bukan kelapa atau bawang putih yang jatuh. Melainkan sepasang sandal jepit karet berwarna biru langit, mendarat dengan anggun di atas kepala Inspektur Jengkol yang kebetulan sedang melakukan inspeksi mendadak (karena formulir Karyo terlambat satu jam).
+
+Hening sejenak. Kemudian, *PLOP! PLOP! PLOP!* Sandal jepit berbagai warna dan ukuran mulai berjatuhan dari pohon kelapa, seperti hujan alas kaki tropis. Merah muda, hijau stabilo, kuning kenari, bahkan beberapa dengan motif bunga-bunga norak. Pohon kelapa itu, entah bagaimana, telah beralih profesi dari produsen bawang putih menjadi pabrik sandal jepit.
+
+Kekacauan pecah. Para chef menjerit. Kru TV panik. Wartini Klepon pingsan (atau pura-pura pingsan agar dapat perhatian). Profesor Umbiwiryo justru tampak gembira. “Luar biasa! Transmutasi produk botanikal spontan! Ini melampaui semua teori saya! Mungkin ini ada hubungannya dengan frekuensi suara dari kumis Chef Antoine!”
+
+Di tengah kebingungan itu, Bejo, sang asisten yang selama ini mengamati kompos dan tikus-tikus aneh, mendekati Profesor. “Profesor,” katanya pelan, sambil menunjukkan botol kaca kecil berisi cairan keruh yang ia ambil dari dasar tumpukan kompos Karyo, “Saya rasa saya menemukan sesuatu. Ini tercium seperti campuran belerang, getah karet, dan… pengharum ruangan lavender?”
+
+Dan tikus-tikus itu? Ternyata mereka bukan sekadar tikus gemuk biasa. Bejo berhasil menangkap satu. Di bawah perutnya ada tato kecil bertuliskan: "Properti Eksperimen Lab Zeta - Divisi Polimer Organik". Mereka adalah tikus hasil rekayasa genetik yang kabur dari laboratorium riset swasta di kota sebelah, yang kebetulan sedang mengembangkan biopolimer berbasis getah pohon dan senyawa sulfur (bahan dasar bawang putih dan karet). Tikus-tikus ini, yang tertarik bau aneh dari sisa ramuan alkemis gagal paman Karyo di kompos (yang secara kebetulan mengandung katalis polimerisasi aneh), telah membawa mikroorganisme rekayasa genetika ke akar pohon kelapa.
+
+Mikroorganisme ini awalnya berinteraksi dengan getah kelapa dan sisa belerang di tanah (dari pupuk kompos aneh itu), menghasilkan bawang putih. Namun, paparan terus-menerus terhadap sisa ramuan alkemis dan mungkin getaran ultrasonik dari garpu tala Profesor Umbiwiryo atau teriakan para chef, memicu fase kedua mutasi mikroorganisme itu, mengubahnya menjadi produsen lateks karet alamiah yang secara acak membentuk diri menjadi… sandal jepit. Penjelasan yang sangat masuk akal dalam ketidakmasukakalannya. Pupuk kompos aneh dan tikus lab kabur adalah kunci yang selama ini tersembunyi di depan mata.
+
+Kegemparan bawang kelapa berakhir secepat ia dimulai, digantikan oleh misteri hujan sandal jepit yang untungnya tidak berlangsung lama. Pohon itu akhirnya berhenti berproduksi sama sekali, kembali menjadi pohon kelapa biasa yang membosankan. Profesor Umbiwiryo menulis makalah setebal bantal tentang ‘Fenomena Transmutasi Produk Kokosoid Dipicu Mikroba Rekayasa dan Katalis Alkemis Amatir’, yang ditolak oleh semua jurnal ilmiah terkemuka dengan komentar singkat: “Terlalu Lucu.”
+
+Karyo Sentul akhirnya bisa kembali ke kehidupannya yang tenang, meskipun kini ia memiliki persediaan sandal jepit seumur hidup dalam berbagai ukuran dan warna. Inspektur Jengkol, setelah pulih dari trauma ditimpa sandal jepit, mengirimkan surat denda baru kepada Karyo atas ‘Kepemilikan Pohon yang Mengganggu Ketertiban Umum dengan Alas Kaki’. Wartini Klepon menemukan objek pengawasan baru: koleksi tutup botol limun langka milik Pak RT.
+
+Desa Kelaparan Siung perlahan kembali normal, hanya menyisakan sebuah plakat peringatan sederhana di depan rumah Karyo: "Di Lokasi Ini Pernah Berdiri Pohon Kelapa Yang Sedikit Bingung (2024)". Satu-satunya pengingat lain adalah sebonggol bawang putih terakhir dari pohon itu, yang disimpan Karyo di dalam toples bekas selai sebagai kenang-kenangan. Terkadang, di malam yang sunyi, jika Karyo memperhatikannya baik-baik, ia bersumpah melihat siung bawang itu berkedip samar, seolah sedang mengedipkan mata. Atau mungkin itu hanya efek samping dari terlalu banyak minum kopi instan. Siapa tahu? Di dunia ini, tampaknya, apa saja bisa terjadi, terutama jika melibatkan pohon kelapa, bawang putih, dan tikus lab yang suka kompos.
+
+---
+**Illustration:** "An absurdly chaotic scene in a backyard: a man (Karyo Sentul) nervously clings halfway up a coconut tree that is raining down colorful flip-flops. Below, an eccentric scientist (Professor Umbiwiryo) with wild white hair and thick glasses excitedly measures a fallen flip-flop with a giant caliper. A nosy neighbor woman (Wartini Klepon) peers over the fence with opera glasses, looking shocked. A disgruntled government official (Inspector Jengkol) stands nearby with a flip-flop stuck on his head, holding a thick stack of forms. Genetically modified glowing rats scamper around a compost heap in the background. Style: whimsical, slightly surreal cartoon, vibrant colors."

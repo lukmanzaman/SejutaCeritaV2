@@ -1,0 +1,124 @@
+# Anomali Olesan Sarapan dan Paku Berkarat
+
+Guntur Pilangsari bukanlah sekadar penggemar selai kacang. Baginya, selai kacang adalah kanvas eksistensi, palet rasa tempat semesta menitipkan rahasia-rahasia kecilnya yang paling lengket. Apartemen studionya yang sempit lebih mirip kuil pemujaan daripada tempat tinggal. Rak-rak meluap dengan toples-toples berbagai bentuk dan ukuran, menampilkan spektrum warna cokelat kekuningan hingga nyaris hitam legam. Ada selai kacang impor dari negeri antah berantah yang menjanjikan pencerahan spiritual melalui tekstur *crunchy*-nya, ada produk lokal edisi terbatas yang diklaim dibuat dari kacang yang hanya dipanen saat bulan purnama miring 37 derajat, dan tentu saja, ada favoritnya yang terbaru: Selai Kacang Cap Tapir Menggerutu.
+
+Nama merek itu saja sudah cukup membuat alis terangkat di lingkaran para fanatik olesan roti. Produksinya sporadis, distribusinya misterius, dan rumor tentang bahan-bahannya berkisar dari kacang tanah vulkanik hingga air mata tapir yang sedang kesal (seperti namanya). Guntur mendapatkannya dari sebuah toko kelontong daring yang alamat fisiknya terdaftar sebagai "Belakang Warung Kopi Pak Jenggot, Tanya Saja Sama Kucing Oranye". Rasanya… aneh. Ada sedikit getir logam yang menggelitik di ujung lidah, tersembunyi di balik kekayaan rasa kacang panggang yang pekat. Guntur mencatatnya dengan cermat di *Buku Besar Observasi Selai Kacang*-nya, sebuah jilidan tebal berisi grafik, diagram alir rasa, dan spekulasi filosofis tentang hubungan antara viskositas selai dan kebahagiaan sementara.
+
+"Entri 742," tulisnya dengan pena berujung runcing. "Tapir Menggerutu Batch #003B. Tekstur: Agak menggumpal, mengingatkan pada lumpur pasca hujan gerimis di bulan April. Aroma: Kacang dominan, dengan hint samar pandan yang terbakar dan bau bengkel sepeda tua. Rasa: Kompleks. Manis gurih standar, diikuti kejutan asam ringan, lalu aftertaste besi yang membingungkan. Tingkat Kelekatan pada Langit-langit Mulut: 7.8/10. Potensi Metafisik: Belum terdeteksi, namun ada aura… ganjil."
+
+Di sinilah keanehan dimulai. Guntur memiliki ritual khusus. Setiap pagi, sebelum mengoleskan selai pada roti gandum tujuh rupa kesukaannya, ia akan mengaduk selai di dalam toples menggunakan sebuah benda pusaka pribadi: sebatang paku rel kereta api tua yang berkarat. Ia menemukannya bertahun-tahun lalu saat tersesat dalam perjalanan mencari varian roti tawar paling aerodinamis. Paku itu terasa pas di tangannya, berat dan kokoh, dan Guntur percaya karatnya menambahkan "karakter" pada proses pengadukan. Ia bahkan memberinya nama: "Si Karat Perkasa". Kebanyakan orang mungkin akan ngeri membayangkan karat bercampur sarapan mereka, tapi Guntur menganggapnya semacam suplementasi zat besi alami yang tidak disengaja. Buku panduan kesehatan mana pun pasti akan menjerit histeris, tapi Guntur lebih memercayai intuisinya daripada brosur-brosur glossy penuh gambar buah-buahan tersenyum.
+
+Pada suatu Selasa pagi yang mendung, saat Guntur sedang khusyuk mengaduk Selai Kacang Cap Tapir Menggerutu dengan Si Karat Perkasa, sesuatu yang tidak biasa terjadi. Sendok teh yang tergeletak di meja di sebelahnya tiba-tiba bergetar hebat selama sepersekian detik, lalu melompat kecil seolah kaget. Guntur mengira itu hanya getaran dari truk sampah yang lewat, meskipun ia tinggal di lantai 12. Ia mengangkat bahu, mengoleskan selainya, dan melupakan kejadian itu.
+
+Namun, keesokan harinya, saat ritual pengadukan yang sama dilakukan, lampu gantung di atas kepalanya berayun pelan tanpa sebab. Kompas kecil yang ia gunakan untuk menentukan arah kiblat saat ingin memakan selai kacang dari negara-negara Islam (ia punya aturan untuk itu) mulai berputar liar seperti sedang menari disko. Kucingnya, Puspita Nirmala III (yang pertama kabur setelah insiden selai durian, yang kedua memutuskan menjadi biksu setelah mencicipi selai kacang rasa wasabi), mendadak menunjukkan ketertarikan luar biasa pada kulkas. Bukan pada isinya, tapi pada magnet-magnet tempelan berbentuk sayuran ceria yang menempel di pintunya. Puspita menggesek-gesekkan badannya pada magnet brokoli dengan dengkuran aneh yang lebih mirip suara geiger counter.
+
+Guntur mulai curiga. Ini bukan lagi kebetulan. Ini adalah pola. Pola yang melibatkan selai kacang eksotis, paku rel berkarat, dan fenomena fisika minor yang membingungkan. Awalnya, ia mencoba mengganti variabel. Ia mengaduk selai merek lain dengan Si Karat Perkasa. Tidak terjadi apa-apa. Ia mengaduk Tapir Menggerutu dengan sendok perak warisan neneknya. Hasilnya nihil, hanya selai kacang yang teraduk rata. Hanya kombinasi spesifik Tapir Menggerutu dan Si Karat Perkasa yang tampaknya mampu membangkitkan poltergeist mini di apartemennya.
+
+Sebagai seorang pria yang mendedikasikan hidupnya pada selai kacang, Guntur tidak merasa takut. Ia merasa… tervalidasi. Ini pasti penemuan abad ini! Selai kacang bukan hanya makanan, tapi juga kunci untuk membuka hukum alam yang tersembunyi! Dengan semangat membara, ia menyusun surat panjang, lengkap dengan diagram yang digambar tangan (agak miring) dan teori-teori spekulatif tentang "Energi Kinetik Leguminosa Terinduksi Ferrous Oksida". Surat itu ditujukannya kepada satu-satunya lembaga yang ia yakini mampu memahami signifikansi penemuannya: Departemen Regulasi Pangan Eksotis dan Fenomena Sendok Terbalik (DRPEFST).
+
+## Birokrasi Berlapis dan Ambisi Besi Bengkok
+
+Di jantung kota yang dipenuhi gedung-gedung kaku dan lalu lintas yang lebih padat dari selai kacang kadaluwarsa, berdirilah markas besar DRPEFST. Gedung itu sendiri tampak seperti sebuah kesalahan arsitektur – perpaduan gaya brutalisme Soviet dengan sentuhan atap joglo yang dipaksakan. Interiornya lebih buruk lagi: koridor panjang berwarna krem kusam yang diterangi lampu neon berdengung, karpet tipis bermotif geometris tak jelas yang sepertinya menyerap kebahagiaan, dan aroma samar kertas tua bercampur pembersih lantai beraroma pinus palsu.
+
+Di salah satu kantor sudut yang sedikit lebih besar (tapi tidak lebih ceria), duduklah Ibu Ratna Kusumadewi, Kepala Sub-Direktorat Analisis Risiko Olesan Non-Tradisional dan Insiden Peralatan Makan Melawan Gravitasi. Ibu Ratna adalah perwujudan birokrasi yang sempurna. Rambutnya disanggul ketat, kacamatanya bertengger di ujung hidung, dan setelan batiknya selalu tampak licin dan baru disetrika, seolah menolak untuk berkerut di bawah tekanan dunia. Meja kerjanya bersih tanpa cela, kecuali tumpukan formulir berwarna-warni (masing-masing untuk kategori keluhan yang berbeda) yang tersusun rapi berdasarkan abjad kode referensi.
+
+Surat Guntur Pilangsari mendarat di mejanya pada Kamis pagi, diselipkan di antara laporan tentang ledakan spontan puding tapioka di Kalimantan dan klaim kompensasi dari seorang pria yang bersumpah sendok supnya tiba-tiba memutuskan untuk mengejar karir sebagai bumerang. Ibu Ratna membacanya dengan ekspresi datar yang biasa ia gunakan saat menelaah proposal anggaran atau keluhan tentang rasa yoghurt yang terlalu "ambigu".
+
+"Selai kacang… magnetis?" gumamnya, menyesap teh melati hambar dari cangkir porselen bergambar logo DRPEFST (sendok terbalik di atas setumpuk formulir). "Dengan paku rel berkarat? Absurd." Ia hampir saja mengklasifikasikan surat itu ke dalam map "Korespondensi Halusinasi Terkait Nutrisi - Prioritas Rendah Sekali", ketika sebuah catatan kaki kecil di halaman terakhir menarik perhatiannya. Guntur, dalam upayanya untuk terdengar ilmiah, telah mencantumkan hasil analisis amatir kandungan mineral Tapir Menggerutu yang ia lakukan menggunakan alat tes kualitas air kolam ikan yang dibelinya secara daring. Hasilnya menunjukkan tingkat zat besi yang "mencurigakan tinggi".
+
+Nama "Tapir Menggerutu" membunyikan alarm kecil di benak Ibu Ratna. Departemennya baru-baru ini menerima memo internal dari Divisi Pengawasan Mutu tentang merek tersebut. Bukan karena sifat magnetisnya, tentu saja, tapi karena keluhan konsumen tentang adanya "kontaminan biologis non-spesifik berserabut" yang ditemukan dalam beberapa batch. Memo itu untuk sementara ditunda karena perdebatan sengit di tingkat komite tentang apakah rambut tapir secara teknis dianggap sebagai "eksotis" atau hanya "kurang higienis".
+
+Namun, kombinasi laporan Guntur yang aneh dan memo tentang zat besi tinggi (dan mungkin rambut tapir) menggelitik naluri birokratis Ibu Ratna. Ini bisa menjadi *kasus*. Kasus yang bisa ditulis dalam laporan tahunan, dipresentasikan dalam seminar antar-departemen, dan yang terpenting, digunakan sebagai justifikasi untuk meminta penambahan anggaran tahun depan. Ia memutuskan untuk melakukan "investigasi lapangan pendahuluan". Tentu saja, setelah mengisi Formulir Permintaan Kunjungan Lapangan (Kode: KL-04B/Non-Darurat/Potensi Fenomena Aneh), Formulir Permintaan Kendaraan Dinas (dengan spesifikasi jarak tempuh dan preferensi warna – ia selalu memilih biru dongker), dan Formulir Pernyataan Potensi Paparan Olesan Tidak Stabil (untuk asuransi).
+
+Sementara Ibu Ratna berjibaku dengan labirin kertas kerjanya, di sudut kota yang berbeda, berita tentang selai kacang ajaib mulai menyebar melalui saluran komunikasi yang kurang resmi: gosip di "Klub Pecinta Olesan Roti Nusantara" (KPORN), sebuah kelompok diskusi daring tempat Guntur sesekali membagikan observasinya (dengan nama samaran "PeanutProphet_77"). Deskripsinya yang samar tentang "interaksi energi kacang-logam" menarik perhatian seseorang yang sangat tidak terduga: Probo Sutejo.
+
+Probo adalah seorang pria dengan masa lalu yang penuh liku. Pernah menjadi pandai besi yang cukup disegani di kampungnya, ia mengalami krisis paruh baya setelah palu kesayangannya secara misterius tertukar dengan spatula silikon saat pameran kerajinan lokal. Kejadian itu membuatnya mempertanyakan hakikat logam dan eksistensinya. Setelah bertahun-tahun meditasi intensif (yang seringkali melibatkan memandangi sendok bengkok), ia muncul kembali sebagai "Terapis Besi Holistik". Probo mengembangkan teori anehnya sendiri yang disebut "Ferro-Chi", gagasan bahwa menyeimbangkan medan magnet internal tubuh menggunakan objek besi tertentu dapat menyembuhkan segala penyakit, mulai dari selada layu hingga perasaan bahwa kaus kaki selalu menghilang di mesin cuci.
+
+Ketika Probo membaca postingan samar Guntur, matanya berbinar seperti besi yang baru ditempa. Selai kacang magnetis! Ini adalah bukti nyata teorinya! Jelas, kombinasi kacang (energi bumi) dan besi (konduktor kosmik) telah menciptakan pusaran Ferro-Chi yang kuat. Ia harus mendapatkan selai itu, atau setidaknya paku berkarat yang misterius itu. Benda itu bisa menjadi kunci untuk membuka potensi penuh Ferro-Chi dan, mungkin, membantunya menemukan kembali palu kesayangannya yang hilang (ia punya teori bahwa spatula silikon itu adalah portal dimensi). Obsesinya baru saja menemukan fokus baru yang berbahaya.
+
+## Kunjungan Resmi dan Upaya Pencurian Amatir
+
+Hari kunjungan Ibu Ratna ke apartemen Guntur tiba. Ia datang tepat waktu pukul 10.00 pagi, sesuai jadwal yang tertera di Formulir KL-04B, didampingi oleh seorang staf junior bernama Dodo yang tugas utamanya tampaknya adalah membawa map tebal berisi salinan formulir yang sama dan terlihat bingung.
+
+Guntur menyambut mereka dengan antusiasme berlebihan, hampir menumpahkan segelas air yang disuguhkannya (airnya sedikit keruh, Ibu Ratna curiga itu air rendaman paku). Apartemen Guntur persis seperti yang dibayangkan Ibu Ratna dari suratnya: sempit, penuh toples selai kacang, dan beraroma samar kacang panggang dan… sesuatu yang lain. Mungkin karat? Atau tapir?
+
+"Selamat datang, Ibu Ratna! Sebuah kehormatan dikunjungi oleh perwakilan DRPEFST!" seru Guntur, matanya bersinar ganjil. "Saya sudah menyiapkan demonstrasi!"
+
+Ibu Ratna duduk dengan kaku di satu-satunya kursi yang tidak diduduki tumpukan buku tentang sejarah kacang polong. Dodo berdiri canggung di dekat pintu, memeluk mapnya erat-erat.
+
+"Terima kasih, Pak Guntur," kata Ibu Ratna dengan nada datar. "Sesuai prosedur standar investigasi keluhan Kategori 3-Gamma (Fenomena Pangan Tak Terjelaskan Dengan Potensi Fisika Non-Newtonian Minor), kami perlu mengobservasi fenomena yang Anda laporkan."
+
+Guntur menggosok-gosokkan tangannya dengan gembira. Ia mengambil toples Tapir Menggerutu dan Si Karat Perkasa dari sebuah kotak beludru yang biasanya mungkin digunakan untuk menyimpan perhiasan. "Perhatikan baik-baik, Ibu, Pak Dodo!"
+
+Ia mulai mengaduk selai dengan paku berkarat itu, persis seperti ritual paginya. Ia mengaduk dan mengaduk, matanya terpaku pada peralatan makan di sekitarnya, menunggu keajaiban terjadi. Hening. Hanya suara kikukan selai yang diaduk dan dengung samar lampu neon Guntur yang berkedip-kedip. Sendok teh tetap diam. Lampu gantung tidak bergerak. Puspita Nirmala III tertidur pulas di atas tumpukan majalah selai kacang bekas.
+
+"Hmm," gumam Guntur, dahinya berkerut. "Aneh. Biasanya lebih… responsif." Ia mencoba mengaduk lebih cepat, lalu lebih lambat, lalu dengan pola angka delapan. Tetap tidak ada apa-apa.
+
+Ibu Ratna mengangkat alisnya sedikit. "Pak Guntur, apakah Anda yakin tidak sedang mengalami… kelelahan? Atau mungkin efek plasebo dari ekspektasi Anda?"
+
+Guntur tampak panik. "Tidak, tidak! Ini nyata! Saya bersumpah! Kemarin kompas saya berputar seperti gasing! Mungkin… mungkin fasenya sedang tidak tepat? Atau tekanan udaranya?" Ia melirik Si Karat Perkasa dengan tatapan curiga, seolah paku itu sengaja membuatnya malu.
+
+Ibu Ratna menghela napas pelan. Ini mulai terasa seperti kasus map "Halusinasi Terkait Nutrisi" lagi. Namun, ia tetap profesional. "Boleh saya lihat paku rel ini, Pak Guntur?"
+
+Guntur menyerahkannya dengan enggan. Ibu Ratna memeriksanya dengan hati-hati (menggunakan sarung tangan lateks tipis yang selalu dibawanya – bagian dari Prosedur Penanganan Objek Berpotensi Kontaminasi Karat Non-Standar). Paku itu memang tua, berat, dan sangat berkarat. Tidak ada yang tampak luar biasa, kecuali mungkin tingkat karatnya yang impresif.
+
+"Dan selai kacangnya?" tanya Ibu Ratna. Guntur menyerahkan toples Tapir Menggerutu. Ibu Ratna mengendusnya dengan hati-hati. Memang ada aroma logam samar di baliknya. Ia mencatat dalam buku catatannya: "Objek investigasi: 1 (satu) buah paku rel kereta api, kondisi sangat berkarat. 1 (satu) toples selai kacang merek Tapir Menggerutu, aroma mengandung nuansa ferrous." Ia memutuskan untuk mengambil sampel keduanya untuk dianalisis di lab DRPEFST (setelah mengisi Formulir Permintaan Analisis Laboratorium Lintas Divisi, tentu saja).
+
+Sementara wawancara yang mengecewakan itu berlangsung, di luar gedung apartemen Guntur, Probo Sutejo sedang mempersiapkan misinya. Rencananya sederhana, setidaknya dalam benaknya: menyelinap masuk, menemukan "artefak Ferro-Chi" (paku atau selai, mana saja yang lebih mudah), dan keluar tanpa terdeteksi. Peralatannya: satu set kunci pas universal (yang ironisnya tidak bisa membuka pintu apartemen modern), sebuah magnet tapal kuda besar (untuk "menetralisir aura negatif"), dan sekantong kecil serbuk besi (untuk "meningkatkan konduktivitas Ferro-Chi" di udara).
+
+Probo berhasil melewati lobi dengan berpura-pura menjadi petugas pengantar pupuk organik cair (ia membawa jeriken kosong untuk properti). Namun, usahanya untuk membuka pintu apartemen Guntur dengan kunci pas berakhir dengan kunci pas itu menempel kuat pada kusen pintu logam, berkat magnet tapal kuda yang dibawanya terlalu dekat. Setelah perjuangan bisu yang melibatkan banyak tarikan dan gerutuan, ia akhirnya berhasil melepaskan kunci pasnya, hanya untuk menyadari bahwa pintu Guntur tidak terkunci. Guntur, dalam kegembiraannya menyambut tamu dari DRPEFST, lupa menguncinya.
+
+Dengan langkah mengendap-endap seorang pandai besi yang mencoba menjadi ninja, Probo masuk ke apartemen. Ia langsung terpaku pada pemandangan di ruang tamu: Guntur yang tampak putus asa, Ibu Ratna yang skeptis, Dodo yang membatu, dan yang paling penting, Si Karat Perkasa yang sedang dipegang oleh Ibu Ratna.
+
+"Itu dia!" bisik Probo pada dirinya sendiri. "Sumber kekuatan Ferro-Chi!"
+
+Tanpa pikir panjang, ia melompat ke depan, mengacungkan magnet tapal kudanya. "Berikan artefak itu, agen penekan energi!" serunya dengan suara menggelegar (yang sedikit teredam oleh akustik ruangan penuh selai kacang).
+
+## Kekacauan Kinetik dan Wahyu Berkarat
+
+Kehadiran Probo Sutejo yang tiba-tiba dan dramatis membuat semua orang terkejut. Guntur melompat kaget, hampir menabrak rak toples selai edisi terbatasnya. Dodo menjatuhkan mapnya, menyebarkan formulir-formulir berwarna-warni ke lantai seperti confetti birokrasi. Ibu Ratna, meskipun terkejut, secara naluriah menggenggam Si Karat Perkasa lebih erat.
+
+"Siapa Anda?!" tuntut Ibu Ratna, mencoba mempertahankan ketenangannya. "Ini adalah investigasi resmi DRPEFST!"
+
+"Saya adalah Probo Sutejo, pembebas Ferro-Chi!" balas Probo, mengacungkan magnetnya ke arah paku di tangan Ibu Ratna. "Anda tidak mengerti kekuatan yang Anda pegang! Itu bukan sekadar besi tua, itu adalah konduktor kosmik!"
+
+Saat magnet tapal kuda Probo mendekat ke arah Si Karat Perkasa yang dipegang Ibu Ratna, sesuatu yang spektakuler terjadi. Sesuatu yang membuat getaran sendok teh dan lampu gantung berayun tampak seperti lelucon anak-anak.
+
+Udara di ruangan itu terasa menebal dan berdengung. Paku di tangan Ibu Ratna mulai bergetar hebat, memancarkan panas samar. Toples-toples selai kacang di rak mulai berderak. Kompas Guntur berputar begitu cepat hingga jarumnya hampir lepas. Puspita Nirmala III terbangun dengan kaget, bulunya berdiri tegak, dan ia mendesis ke arah magnet brokoli di kulkas seolah itu adalah musuh bebuyutannya.
+
+Kemudian, efeknya meningkat. Objek-objek logam kecil di ruangan itu – sendok, garpu, klip kertas di formulir Dodo, bahkan ritsleting jaket Probo – mulai melayang perlahan dari tempatnya, tertarik ke arah Si Karat Perkasa seperti ngengat ke api. Yang lebih aneh lagi, beberapa objek non-logam juga ikut terpengaruh: remah roti gandum di piring Guntur menari-nari di udara, sehelai rambut dari sanggul Ibu Ratna berdiri tegak lurus, dan debu di bawah sofa berkumpul membentuk pusaran kecil.
+
+"Lihat! Aku bilang apa!" seru Probo penuh kemenangan, meskipun ia sendiri tampak sedikit ketakutan oleh intensitas fenomena itu. "Ini kekuatan Ferro-Chi yang murni!"
+
+"Ini… ini di luar parameter Kategori 3-Gamma!" seru Ibu Ratna, berusaha menarik tangannya yang memegang paku, tetapi ada semacam tarikan aneh yang menahannya. "Dodo! Catat ini! Fenomena Gravitasi Lokal Tak Terduga, dipicu oleh interaksi medan magnet eksternal dengan kombinasi olesan berbasis legum dan objek ferrous teroksidasi tak dikenal!"
+
+Guntur, di tengah kekacauan itu, justru tampak gembira. "Berhasil! Akhirnya berhasil! Tapi kenapa sekarang?" Ia melihat ke arah toples Tapir Menggerutu yang terbuka di meja. Selai di dalamnya tampak berdenyut samar. "Mungkin… mungkin perlu katalisator eksternal?"
+
+Paku di tangan Ibu Ratna mulai bersinar redup, bukan dengan panas, tapi dengan cahaya biru kehijauan yang aneh. Karat di permukaannya tampak berputar perlahan, memperlihatkan kilatan logam aneh di bawahnya. Itu bukan besi biasa. Warnanya terlalu gelap, teksturnya terlalu… asing.
+
+"Tunggu sebentar," kata Ibu Ratna, matanya menyipit saat memeriksa paku itu lebih dekat di tengah hujan klip kertas yang melayang. "Ini bukan paku rel biasa. Komposisinya aneh. Terlalu padat."
+
+Saat itulah Dodo, yang sedang merangkak mengumpulkan formulirnya yang berserakan, menemukan secarik kertas kecil yang terlipat di bawah sofa, tertutup debu. Kertas itu tampak tua dan rapuh. Ia membukanya dengan hati-hati. Isinya adalah catatan tulisan tangan yang pudar: "Ditemukan di lokasi kawah tumbukan meteorit 'Sendang Biru', 1978. Fragmen inti? Menunjukkan sifat magnetis anomali saat bersentuhan dengan material organik tertentu. Perlu penelitian lebih lanjut. - Prof. H."
+
+Dodo menunjukkannya pada Ibu Ratna. Mata Ibu Ratna melebar di balik kacamatanya. "Meteorit?! Jadi paku ini… terbuat dari besi meteor?"
+
+Kenyataan itu menghantam mereka seperti palu pandai besi (yang mungkin masih dicari Probo). Paku itu bukan sekadar paku rel berkarat. Itu adalah artefak luar angkasa. Dan Selai Kacang Cap Tapir Menggerutu, dengan kandungan mineralnya yang aneh (dan mungkin sedikit DNA tapir kesal), bertindak sebagai semacam katalisator atau amplifier biologis yang tidak sengaja, yang hanya aktif ketika dirangsang oleh medan magnet eksternal yang cukup kuat – seperti magnet tapal kuda Probo. Misteri itu mulai terkuak, bukan sebagai fenomena Ferro-Chi atau keajaiban selai kacang semata, tapi sebagai interaksi fisika eksotis antara material terestrial dan ekstraterestrial.
+
+Efek anomali itu perlahan mereda saat Probo, kewalahan, tanpa sengaja menjatuhkan magnetnya. Objek-objek melayang kembali ke tempatnya (kecuali beberapa klip kertas yang sekarang menempel permanen di langit-langit). Keheningan canggung menyelimuti ruangan, hanya dipecahkan oleh dengkuran Puspita Nirmala III yang sudah kembali tidur.
+
+## Kesimpulan Birokratis dan Pertanyaan Menggantung
+
+Ibu Ratna Kusumadewi, meskipun terguncang, dengan cepat mendapatkan kembali ketenangan birokratisnya. Ini bukan lagi kasus Kategori 3-Gamma. Ini adalah sesuatu yang sama sekali baru, membutuhkan formulir baru, komite baru, dan kemungkinan sub-departemen baru.
+
+"Baiklah," katanya dengan tegas, menyimpan paku meteorit itu ke dalam kantong bukti steril (yang juga selalu dibawanya). "Pak Guntur, penemuan Anda, meskipun tidak disengaja dan metodenya tidak ortodoks, telah mengungkap fenomena yang signifikan. DRPEFST akan mengambil alih investigasi ini. Sampel selai dan artefak ini akan dianalisis lebih lanjut." Ia menatap Probo dengan tajam. "Dan Anda, Pak Sutejo, Anda akan ikut kami ke kantor untuk memberikan keterangan. Percobaan intervensi tidak sah terhadap investigasi resmi adalah pelanggaran serius terhadap Peraturan DRPEFST Pasal 117, Ayat C, Sub-ayat 4b."
+
+Probo, alih-alih takut, tampak tercerahkan. "Jadi… bukan Ferro-Chi? Tapi energi kosmik dari bintang? Ini… ini bahkan lebih baik!" Ia mengikuti Dodo keluar dengan patuh, sudah merencanakan teori baru tentang "Astro-Ferrum Harmonik".
+
+Guntur ditinggal sendirian di apartemennya yang kembali normal, meskipun sedikit lebih berantakan. Ia merasa campur aduk. Di satu sisi, ia senang teorinya tentang potensi tersembunyi selai kacang (semacam) terbukti benar. Di sisi lain, DRPEFST telah menyita artefak kuncinya dan selai Tapir Menggerutu favoritnya. Dan ia masih tidak tahu pasti *apa* sebenarnya yang ia temukan. Apakah itu anti-gravitasi? Telekinesis berbasis kacang? Portal ke dimensi tempat kaus kaki hilang?
+
+Narasi resmi dari DRPEFST, beberapa minggu kemudian, sangat antiklimaks. Laporan akhir menyatakan bahwa Selai Kacang Cap Tapir Menggerutu ditarik dari peredaran karena "kontaminasi logam berat non-spesifik dan potensi interaksi tak terduga dengan medan magnet tertentu". Paku rel kereta api itu diklasifikasikan sebagai "objek tak dikenal asal ekstraterestrial" dan disimpan di fasilitas penyimpanan aman DRPEFST, di dalam sebuah kotak berlabel "Peralatan Dapur Berpotensi Merusak Kontinum Ruang-Waktu (Sementara)". Tidak ada penyebutan tentang levitasi, kompas menari, atau kucing yang terobsesi magnet kulkas. Semuanya disederhanakan menjadi bahasa birokrasi yang aman dan steril.
+
+Guntur kembali ke rutinitasnya, mencoba mereplikasi efek tersebut dengan paku biasa dan selai kacang merek lain, tanpa hasil. *Buku Besar Observasi Selai Kacang*-nya sekarang memiliki bab baru yang penuh dengan spekulasi liar dan diagram yang semakin miring. Ia tidak pernah sepenuhnya yakin apa yang terjadi hari itu. Apakah ia benar-benar menyaksikan hukum fisika dilanggar, atau apakah itu hanya halusinasi massal yang dipicu oleh selai kacang yang sedikit aneh dan antusiasme yang berlebihan? Mungkin hanya Puspita Nirmala III yang tahu kebenarannya, tapi ia terlalu sibuk tidur di atas tumpukan formulir DRPEFST yang tertinggal. Dan pertanyaan tentang mengapa tapir itu menggerutu saat selainya dibuat tetap menjadi misteri yang paling membingungkan.
+
+---
+**Illustration:** "An absurdly cluttered apartment overflowing with peanut butter jars of all shapes and sizes. In the center, a stern-looking woman in a batik suit (Ibu Ratna) holds a very rusty railroad spike that glows faintly green-blue. Around her, small metal objects like spoons, paperclips, and even toast crumbs are levitating chaotically. A man with wild eyes (Guntur) looks on with manic glee. Another man with a large horseshoe magnet (Probo) looks shocked but triumphant. A cat (Puspita) is intensely rubbing itself against a refrigerator magnet shaped like a broccoli. The style should be whimsical, slightly chaotic, and reminiscent of quirky sci-fi comedy illustrations."

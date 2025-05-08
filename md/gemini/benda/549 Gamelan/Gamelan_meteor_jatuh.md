@@ -1,0 +1,140 @@
+# Harmoni Sumbang Batu Angkasa
+
+## Dentuman di Kala Senja yang Terlalu Oranye
+
+Desa Sungsang Raga bukanlah tempat yang akan Anda temukan di peta wisata konvensional. Terletak di lekukan lembah yang seolah dilupakan waktu dan departemen kartografi nasional, desa ini memiliki beberapa keunikan yang membuatnya… yah, Sungsang Raga. Salah satunya adalah kecenderungan ayam-ayamnya untuk berkokok dalam tangga nada pelog yang sedikit fals saat fajar menyingsing, sebuah fenomena yang oleh penduduk setempat dianggap sebagai berkah kesuburan (atau kutukan pendengaran, tergantung siapa yang Anda tanya). Keunikan lainnya adalah keberadaan Sanggar Gamelan Puspa Wiraga, sebuah bangunan joglo reyot yang lebih sering bergetar karena rayap yang berpesta daripada karena alunan musik yang dimainkannya.
+
+Pemimpin sanggar ini adalah Raden Mas Ngabehi Wirokleksono, seorang pria sepuh yang bersikeras dipanggil Pak Klekson – sebuah nama panggilan yang ironis mengingat pendengarannya sudah tidak setajam klakson truk tronton yang kehilangan rem di turunan. Pak Klekson adalah penganut teguh tradisi gamelan, meskipun interpretasinya terhadap tradisi tersebut seringkali melibatkan teori-teori rumit tentang frekuensi sonik yang dapat mempengaruhi rotasi bumi dan harga cabai di pasar induk. Baginya, gamelan bukan sekadar musik, melainkan dialog kosmik yang sayangnya seringkali terinterupsi oleh sinyal ponsel atau suara knalpot motor bebek modifikasi dari desa sebelah.
+
+Sore itu, seperti sore-sore lainnya yang udaranya terasa seperti sup hangat yang ditinggalkan terlalu lama di atas kompor, Sanggar Puspa Wiraga sedang berupaya menghasilkan harmoni. Upaya ini dipimpin oleh Pak Klekson yang duduk bersila di depan bonang barung, matanya setengah terpejam seolah sedang berkomunikasi dengan arwah leluhur penabuh gamelan (atau mungkin hanya menahan kantuk). Di sampingnya, Surtikanti, atau Surti, sinden muda sanggar, lebih sibuk mengutak-atik ponselnya, mencari filter terbaru untuk selfie berikutnya ketimbang menghayati lirik tembang Jawa kuno yang sedang coba dinyanyikannya. Surti adalah representasi generasi baru Sungsang Raga: berakar pada tradisi (karena tidak ada pilihan lain di desa itu), tetapi berdaun dan berbunga di ranah digital.
+
+Di bagian kenong, duduklah Joko Pethakilan, personifikasi energi kinetik yang tak terkendali. Setiap pukulan kenongnya disertai dengan gerakan kepala antusias yang membuat rambut gondrongnya bergoyang seperti rumput ilalang ditiup angin topan. Akurasi pukulannya seringkali menjadi korban antusiasmenya, tetapi Pak Klekson memaklumi – mencari penabuh kenong di Sungsang Raga sama sulitnya dengan mencari sinyal 5G atau restoran sushi otentik. Joko juga memiliki obsesi rahasia yang aneh: mengoleksi tutup botol limun antik, sebuah hobi yang ia yakini memiliki hubungan esoteris dengan peradaban kuno Atlantis.
+
+Di sudut sanggar, tergeletak di atas kain beludru lusuh, adalah sebuah benda yang selalu menarik perhatian, namun jarang dibicarakan: sebuah pemukul bonang yang terbuat dari logam aneh berwarna ungu pudar, permukaannya halus dan dingin disentuh. Pak Klekson menyebutnya "Si Ungu Penggetar Sukma". Setiap hari sebelum latihan, ia akan memolesnya dengan khidmat menggunakan kain sutra dan ramuan minyak kelapa campur serbuk kemenyan, tetapi tak seorang pun pernah melihatnya menggunakan pemukul itu untuk benar-benar memukul bonang. Legenda desa mengatakan pemukul itu terbuat dari "logam langit" yang jatuh berabad-abad lalu, meskipun skeptis lokal (biasanya Pak Lurah yang pragmatis) menduga itu hanyalah besi tua yang kebetulan dicat ungu oleh pemilik sebelumnya yang eksentrik. Keberadaannya lebih mirip jimat daripada alat musik.
+
+Mereka sedang mencoba memainkan komposisi orisinal Pak Klekson berjudul "Gendhing Layu Sebelum Berkembang", sebuah karya yang, sesuai judulnya, memiliki melodi yang cenderung membuat pendengarnya merenungkan kegagalan panen atau cicilan pinjaman online yang jatuh tempo. Surti menyanyikan lirik tentang bunga mawar yang merana dengan nada yang lebih mirip keluhan pelanggan layanan internet daripada ekspresi artistik. Joko, dalam upayanya memberi 'semangat' pada komposisi melankolis itu, memukul kenongnya dengan kekuatan ekstra.
+
+Dan tepat pada saat Joko memukul kenong dengan sebuah dentuman yang *sangat* tidak sesuai dengan notasi – sebuah nada 'D#' yang seharusnya 'G' – alam semesta tampaknya merespons.
+
+Bukan respons berupa kritik musik dari dewa-dewi kahyangan, melainkan sesuatu yang jauh lebih… kinetik. Langit senja yang sudah terlalu oranye itu tiba-tiba dirobek oleh garis cahaya menyilaukan, diikuti oleh suara gemuruh yang membuat genteng sanggar bergetar hebat dan beberapa ekor cicak pingsan di tempat. Beberapa detik kemudian, sebuah dentuman kolosal mengguncang seluruh desa, bunyinya seperti seribu panci presto meledak bersamaan diiringi koor kecebong serak yang sedang konser reuni. Tanah bergetar. Ayam-ayam pelog berhenti berkokok di tengah nada. Pak Klekson terlonjak dari sila meditatifnya. Surti menjatuhkan ponselnya (layarnya retak seribu, tragedi personal di tengah bencana kosmik). Joko Pethakilan membeku, tangannya masih memegang pemukul kenong, matanya melotot ke arah jendela.
+
+Di kejauhan, di atas petak sawah milik Pak Karto yang terkenal pelit, kepulan asap hitam membubung ke angkasa, membawa aroma belerang yang samar-samar bercampur dengan bau petai gosong. Sesuatu yang besar dan sangat tidak diundang baru saja melakukan pendaratan darurat di Desa Sungsang Raga.
+
+## Profesor dan Teori Getaran Antargalaksi
+
+Melompatlah kita ke tiga hari setelah peristiwa yang kemudian dikenal sebagai "Insiden Dentuman Petai Gosong". Debu kosmik (atau mungkin hanya debu sawah biasa yang terlempar ke udara) mulai mengendap, meninggalkan lapisan tipis berwarna kelabu pada atap rumah, daun pisang, dan kepala botak Pak Lurah. Kehidupan di Sungsang Raga mencoba kembali normal, jika 'normal' bisa diartikan sebagai kondisi di mana separuh penduduk desa berkerumun di tepi kawah berasap sambil berspekulasi apakah benda yang jatuh itu utusan ilahi, satelit mata-mata negara adidaya, atau sekadar onderdil pesawat terbang yang sangat, sangat besar dan sial.
+
+Di tengah keramaian inilah muncul sosok Profesor Arundaya Bumiwangsa. Kedatangannya sama mendadaknya dengan objek yang sedang diselidikinya. Ia tiba dengan sebuah mobil jip tua berwarna khaki yang mengeluarkan suara batuk-batuk kronis, diparkir seenaknya di bawah pohon nangka depan balai desa. Profesor Bumiwangsa, perwakilan tunggal (dan mungkin pendiri) dari "Institut Penelitian Fenomena Langit Pinggiran" (IPFLP) – sebuah lembaga yang alamat kantornya tertera di belakang kartu nama sebagai "Nomor 3, Gang Buntu Belakang Pasar Ikan Higienis" – adalah pemandangan yang menarik. Ia mengenakan setelan safari lusuh yang warnanya sudah pudar menjadi semacam kuning kecoklatan yang ambigu, kacamata dengan satu lensa lebih tebal dari yang lain, dan membawa sebuah alat yang tampak seperti persilangan aneh antara penyedot debu era 1970-an dan antena parabola mini.
+
+Dengan langkah bersemangat yang sedikit terhuyung-huyung, Profesor Bumiwangsa langsung menuju pusat perhatian: kawah berasap di sawah Pak Karto. Namun, yang menarik perhatiannya bukanlah kawah itu sendiri, atau sisa-sisa objek misterius di dalamnya. Tidak. Profesor Bumiwangsa terlihat lebih tertarik pada *getaran* di udara, pada *resonansi* yang menurutnya masih tersisa di atmosfer desa. Ia menyalakan alat penyedot debu-parabolanya, yang mengeluarkan suara dengungan rendah dan lampu kedip-kedip berwarna hijau neon.
+
+Tak lama kemudian, ia menemukan jalannya ke Sanggar Puspa Wiraga, tertarik oleh cerita penduduk tentang latihan gamelan yang berlangsung tepat saat dentuman terjadi. Di sanalah ia bertemu Pak Klekson, yang sedang duduk termenung di depan bonangnya, tampak sedikit lebih tuli dari biasanya akibat dentuman tempo hari.
+
+"Raden Mas Ngabehi Wirokleksono, saya presumsi?" sapa Profesor Bumiwangsa, suaranya nyaring dan sedikit sengau. "Saya Profesor Arundaya Bumiwangsa dari IPFLP. Saya di sini untuk menyelidiki anomali akustik yang menyertai insiden jatuhnya objek trans-atmosferik baru-baru ini."
+
+Pak Klekson mengerutkan kening. "Anomali nopo, Profesor? Akustik? Oh, maksudnya suara gluduk kemarin? Itu bukan gluduk biasa, Profesor. Itu… panggilan."
+
+"Panggilan?" Profesor menaikkan alisnya yang lebat. "Panggilan dari siapa? Atau apa?"
+
+"Dari… gamelan ini!" Pak Klekson menepuk bonangnya dengan bangga. "Frekuensi yang kami mainkan kemarin sore, Gendhing Layu Sebelum Berkembang, pasti telah mencapai lapisan ionosfer terluar, beresonansi dengan… yah, dengan *itu*." Ia menunjuk ke arah jendela, ke arah kawah di kejauhan.
+
+Profesor Bumiwangsa tampak berpikir sejenak, mengelus-elus dagunya yang tidak dicukur rapi. "Menarik," gumamnya. "Teori resonansi harmonik trans-dimensional memang sedang populer di kalangan… tertentu. Tapi saya lebih cenderung pada hipotesis interferensi sonik pra-impak. Apakah Anda ingat frekuensi spesifik yang Anda mainkan saat kejadian?"
+
+Narator cerita ini, yang kebetulan sedang minum kopi tubruk di warung sebelah sanggar dan mencuri dengar percakapan mereka (sambil sesekali mengusir lalat yang sama tertariknya dengan kopi), harus mengakui bahwa penjelasan Profesor selanjutnya terdengar sangat ilmiah dan rumit. Ada banyak istilah seperti "gelombang longitudinal", "efek Doppler kosmik", dan "matriks vibrasi kuantum". Namun, jika disaring melalui filter pemahaman orang awam (dan mungkin sedikit bias karena kopi yang terlalu pahit), intinya Profesor menduga bahwa *suara* jatuhnya meteor itu sendiri, atau mungkin suara yang dihasilkannya saat memasuki atmosfer, memiliki pola frekuensi yang unik dan berpotensi memberikan data berharga tentang komposisi objek tersebut. Hubungannya dengan gamelan? Profesor belum yakin, tapi ia sangat tertarik.
+
+"Jadi, bukan gamelan saya yang *memanggil*?" tanya Pak Klekson, sedikit kecewa.
+
+"Secara teknis," kata Profesor hati-hati, "kemungkinan besar tidak. Tapi kemungkinan adanya *korelasi* antara aktivitas sonik lokal – yaitu gamelan Anda – dengan peristiwa tersebut tidak bisa dikesampingkan sepenuhnya tanpa analisis lebih lanjut. Bisakah Anda memainkan kembali Gendhing itu? Saya perlu merekam spektrum frekuensinya dengan alat saya ini." Ia menepuk alat penyedot debu-parabolanya yang masih berdengung pelan.
+
+Pak Klekson tampak ragu. Memainkan lagi Gendhing Layu Sebelum Berkembang? Bagaimana jika malah memanggil meteor *lain*? Atau lebih buruk lagi, memanggil petugas penagih pajak?
+
+## Sungsang Raga Mendadak Viral (dan Sedikit Bau)
+
+Sementara Pak Klekson dan Profesor Bumiwangsa terlibat dalam diskusi metafisika sonik, Desa Sungsang Raga mengalami transformasi yang tak terduga. Kawah berasap di sawah Pak Karto (yang sekarang menuntut ganti rugi bukan hanya kerbau albino tapi juga langganan TV kabel premium selama setahun) telah menjadi magnet. Bukan magnet ilmiah, tentu saja, tapi magnet bagi jenis keingintahuan manusia yang paling purba: keinginan untuk melihat sesuatu yang aneh dan kemudian memotretnya.
+
+Dalam hitungan hari, desa yang tadinya sepi itu dibanjiri oleh apa yang kemudian disebut sebagai "wisatawan bencana". Mereka datang dengan mobil-mobil mengkilap, sepeda motor dengan knalpot brong, bahkan ada yang naik gerobak sapi sewaan. Tujuannya satu: selfie dengan latar belakang kawah. Semakin berasap, semakin eksotis, semakin banyak 'like' yang didapat. Garis polisi darurat yang dipasang Pak Lurah lebih berfungsi sebagai properti foto ketimbang penghalang efektif.
+
+Di tengah hiruk-pikuk ini, Surti menemukan panggilannya. Lupakan lirik tembang Jawa kuno yang melankolis. Inilah saatnya untuk *konten*. Dengan ponselnya yang layarnya kini dihiasi pola retak artistik (yang ia klaim sebagai "efek filter kosmik alami"), Surti meluncurkan #MeteorGamelanChallenge. Tantangannya sederhana namun absurd: menari tarian tradisional (atau yang mirip-mirip begitu) di pinggir kawah sambil menyanyikan lagu pop terbaru yang diaransemen seadanya dengan iringan gamelan digital dari aplikasi ponsel. Videonya, yang menampilkan Surti bergoyang lincah dengan latar belakang asap belerang dan kerumunan orang berfoto, secara mengejutkan menjadi viral di platform berbagi video lokal. Komentar bermunculan, mulai dari pujian atas "kreativitas di tengah musibah" hingga pertanyaan serius apakah asap itu beracun.
+
+Joko Pethakilan, di sisi lain, punya agendanya sendiri. Ia sama sekali tidak tertarik pada ketenaran digital atau dampak ekonomi pariwisata dadakan. Baginya, kawah itu adalah situs arkeologi alien. Setiap hari, dengan berbekal saringan teh dan magnet kecil yang diikat pada seutas tali, ia menyisir tepi kawah. Bukan mencari serpihan meteor untuk ilmu pengetahuan, melainkan mencari bukti pamungkas teorinya: tutup botol. "Mereka pasti minum limun di pesawat mereka," gumamnya pada siapa saja yang mau (atau terpaksa) mendengarkan. "Limun rasa nebula. Tutup botolnya pasti terbuat dari logam antarbintang yang sangat langka. Ini akan melengkapi koleksiku!" Sejauh ini, temuannya hanya berupa beberapa batu biasa, pecahan genteng, dan sekali waktu, gigi palsu Pak Karto yang hilang minggu lalu.
+
+Di tengah kekacauan itu, birokrasi desa mencoba menunjukkan eksistensinya. Pak Lurah, setelah rapat alot yang diwarnai perdebatan sengit tentang jenis konsumsi rapat (pisang goreng atau lemper ayam), akhirnya membentuk "Panitia Penanggulangan Benda Jatuh dari Langit dan Sekitarnya" (PPBJLS). Rapat perdana panitia ini tidak membahas strategi evakuasi atau analisis risiko, melainkan fokus pada isu krusial: desain kaos seragam panitia. Warna apa yang paling 'kosmik'? Apakah perlu ada gambar gamelan dan meteor di logonya? Disertai slogan apa? ("Sungsang Raga Bangkit dari Debu Bintang" atau "Meteor Lewat, Rejeki Mampir"?) Diskusi berlangsung berjam-jam, sementara kawah terus mengeluarkan bau belerang campur petai gosong yang kini mulai membuat mual para wisatawan selfie.
+
+Bau ini, ah ya, bau ini menjadi masalah tersendiri. Awalnya samar, kini semakin menyengat, menusuk hidung, dan tampaknya memiliki efek samping aneh pada fauna lokal. Ayam-ayam pelog yang biasanya bertelur bulat lonjong standar, kini mulai mengeluarkan telur berbentuk… kotak. Kubus sempurna dengan sudut-sudut yang tajam. Fenomena ini menambah daftar keanehan Sungsang Raga dan memicu gelombang baru spekulasi (dan permintaan telur kotak untuk dijadikan suvenir).
+
+## Gendhing yang Salah Pukul dan Misteri Si Ungu
+
+Mari kita putar waktu sedikit, kembali ke beberapa detik *sebelum* dentuman kosmik itu mengguncang Sungsang Raga. Di Sanggar Puspa Wiraga, Joko Pethakilan, dalam semangatnya yang meluap-luap untuk memberi 'tendangan' pada Gendhing Layu Sebelum Berkembang, memang telah melakukan kesalahan fatal (atau mungkin providensial?). Alih-alih memukul kenong pada nada G yang seharusnya mengalun lembut, tangannya terpeleset sepersekian detik, dan pemukulnya mendarat dengan kekuatan penuh pada nada D# yang nyaring dan disonan. Bunyi *TUNG!* yang dihasilkan begitu keras dan sumbang hingga Pak Klekson sempat mengira ada kaleng biskuit raksasa jatuh dari langit-langit.
+
+"Joko!" bentak Pak Klekson setelah dentuman meteor mereda dan telinganya berhenti berdenging (relatif). "Itu tadi nada apa?! Kamu sengaja merusak harmoni kosmik gendhing ini!"
+
+"Ndak sengaja, Pakde!" bela Joko, wajahnya pucat pasi, bukan hanya karena meteor tapi juga karena tatapan tajam Pak Klekson. "Tanganku licin, keringetan!"
+
+Percakapan ini, yang awalnya tampak seperti pertengkaran rutin antara guru dan murid yang terlalu bersemangat, ternyata menarik perhatian Profesor Bumiwangsa ketika ia mendengarnya beberapa hari kemudian. Setelah seharian mengukur getaran di sekitar kawah dan sanggar dengan alat penyedot debu-parabolanya (yang baterainya mulai lemah dan mengeluarkan suara seperti kucing tersedak), Profesor mengajukan teori baru yang lebih aneh dari sebelumnya.
+
+"Pak Klekson," ujarnya sambil menunjukkan grafik bergelombang aneh di layar kecil alatnya. "Saya rasa Anda salah. Bukan Gendhing Anda secara keseluruhan yang 'berinteraksi'. Tapi ada kemungkinan besar… pukulan kenong yang salah itu!"
+
+Pak Klekson dan Joko saling pandang. "Pukulan D# itu?"
+
+"Tepat!" seru Profesor. "Menurut analisis spektral awal saya, frekuensi yang dihasilkan oleh pukulan kenong D# dengan kekuatan seperti yang digambarkan saksi mata," (ia melirik Joko) "menciptakan lonjakan energi sonik pada rentang frekuensi yang sangat spesifik. Hipotesis saya: objek meteorik itu, saat memasuki atmosfer atas, kebetulan memiliki komposisi material yang sangat rentan terhadap resonansi pada frekuensi tersebut. Pukulan kenong itu tidak *memanggil* meteor, tapi bertindak seperti… katakanlah, garpu tala raksasa yang membuat meteor itu *bergetar hebat* secara internal saat melewati area sonik desa ini. Getaran itulah yang mungkin menyebabkan fragmentasi parsial atau perubahan lintasan mendadak, menyebabkannya jatuh di sini, bukan di tempat lain!"
+
+Narator cerita ini, yang kini sudah pindah minum es teh di teras balai desa (karena warung kopi terlalu ramai oleh pemburu berita lokal), merasa perlu menambahkan catatan skeptis. Tentu saja, teori Profesor ini terdengar sangat canggih dan ilmiah bagi penduduk desa yang terbiasa menjelaskan fenomena alam dengan mitos kuno atau primbon Jawa. Namun, bagi pengamat luar yang rasional (seperti narator ini, tentu saja), gagasan bahwa satu pukulan kenong sumbang bisa mengubah lintasan meteor terdengar… yah, sama masuk akalnya dengan gagasan bahwa ayam bisa bertelur kotak. Oh, tunggu.
+
+Sementara itu, masalah bau petai gosong dan telur kotak semakin meresahkan. Tanaman di sekitar kawah juga mulai menunjukkan perilaku aneh. Pohon tomat Pak Karto (yang selamat dari impak) mulai menghasilkan buah berbentuk seperti gong mini, lengkap dengan tonjolan di tengahnya. Rumput liar tumbuh setinggi lutut dalam semalam dengan warna ungu metalik yang mencurigakan. Sesuatu harus dilakukan.
+
+Profesor Bumiwangsa, setelah mencoba berbagai metode ilmiah standar (menyemprotkan pewangi ruangan aroma laut, memutar rekaman suara paus bungkuk) tanpa hasil, akhirnya menyerah pada pendekatan rasional. Ia kembali menemui Pak Klekson.
+
+"Pak Klekson," katanya dengan nada sedikit putus asa. "Ilmu pengetahuan tampaknya menemui jalan buntu. Mungkin… mungkin ada kearifan lokal yang bisa membantu? Apakah dalam tradisi gamelan Anda, ada semacam 'frekuensi penawar'? Nada atau Gendhing yang bisa menetralisir… efek samping kosmik ini?"
+
+Pak Klekson terdiam lama. Matanya menerawang, melewati Profesor, melewati dinding sanggar, menuju ke sudut tempat Si Ungu Penggetar Sukma tergeletak dalam keheningan ungunya. Ia teringat legenda turun-temurun tentang pemukul itu. Dibuat dari logam langit yang jatuh di masa lampau, konon memiliki kekuatan untuk 'menenangkan badai' dan 'mengharmoniskan yang sumbang'. Selama ini ia hanya menganggapnya sebagai pusaka, jimat keberuntungan. Tapi sekarang…
+
+"Ada," jawab Pak Klekson pelan, matanya berbinar dengan keyakinan baru. "Bukan Gendhing. Tapi sebuah nada. Nada spesifik yang harus dipukul pada gong tertentu. Dan… mungkin memerlukan alat yang tepat." Ia bangkit, berjalan mantap menuju Si Ungu Penggetar Sukma. Untuk pertama kalinya dalam beberapa dekade, pemukul bonang keramat itu akan digunakan.
+
+## Konser Kosmik di Pinggir Kawah
+
+Keputusan Pak Klekson untuk menggunakan Si Ungu Penggetar Sukma memicu kehebohan tersendiri. Menggelar 'konser penetralisir' di pinggir kawah yang masih berasap dan berbau aneh? Menggunakan pusaka desa yang sakral? Ini terdengar seperti ide gila, bahkan untuk standar Sungsang Raga. Tapi keputusasaan akibat bau menyengat dan telur kotak telah mencapai puncaknya. Pak Lurah, setelah memastikan tidak ada anggaran desa yang digunakan (dan bahwa acara ini bisa dijadikan konten promosi pariwisata desa), memberikan izin dengan setengah hati.
+
+Maka, pada suatu sore yang langitnya berwarna campuran antara lembayung senja dan asap belerang, Sanggar Gamelan Puspa Wiraga menggelar pertunjukan paling aneh dalam sejarahnya. Perangkat gamelan diangkut dengan susah payah ke tepi kawah, ditempatkan pada jarak yang dianggap aman (berdasarkan perhitungan rumit Profesor Bumiwangsa yang melibatkan arah angin dan kemungkinan lontaran material vulkanik minor).
+
+Pak Klekson berdiri di depan Gong Kyai Samber Gledek, sebuah gong perunggu raksasa yang permukaannya penuh lekukan sejarah dan sedikit penyok di bagian pinggir (akibat insiden dengan traktor beberapa tahun lalu). Di tangannya tergenggam erat Si Ungu Penggetar Sukma, logam ungu pudar itu tampak bersinar redup di bawah cahaya senja yang aneh.
+
+Surti, tak mau ketinggalan momen, sudah siap dengan ponselnya, menyiarkan langsung acara tersebut ke ribuan pengikut barunya (lengkap dengan filter wajah kelinci yang menurutnya menambah kesan 'mistis-imut'). Ia juga didapuk menyanyikan sebuah tembang penenang, meskipun liriknya terdengar agak cemas.
+
+Tugas terberat jatuh pada Joko Pethakilan. Ia diminta oleh Pak Klekson (atas instruksi Profesor Bumiwangsa) untuk mereplikasi *persis* pukulan kenong D# sumbang yang ia lakukan saat meteor jatuh. Ternyata, memukul salah dengan sengaja dan konsisten jauh lebih sulit daripada memukul benar. Joko berkeringat deras, bukan hanya karena panas dari kawah, tapi juga karena tekanan performans.
+
+"Siap?" tanya Pak Klekson, mengangkat Si Ungu. Profesor Bumiwangsa mengacungkan jempol dari balik alat penyedot debu-parabolanya. Surti memastikan koneksi internet stabil. Joko menarik napas dalam-dalam.
+
+Pak Klekson mengayunkan Si Ungu. Pemukul itu menghantam permukaan Gong Kyai Samber Gledek pada titik yang ia 'rasakan' sebagai pusat harmoni. Bunyi yang dihasilkan bukanlah dentuman keras, melainkan getaran rendah yang panjang dan dalam, seolah gong itu sedang mendesah lega. Getaran itu merambat melalui udara, tanah, dan tampaknya, langsung ke dalam kawah.
+
+Pada saat yang hampir bersamaan, Joko, dengan konsentrasi penuh, berhasil memukul kenongnya. *TUNG!* Nada D# yang sumbang dan nyaring itu kembali terdengar, kali ini disengaja, meskipun tetap saja menyakitkan telinga.
+
+Dan kemudian, sesuatu yang benar-benar aneh terjadi.
+
+Asap yang mengepul dari kawah, yang tadinya berwarna kelabu kehitaman, perlahan mulai berubah warna. Merah, jingga, kuning, hijau, biru, nila, ungu… persis seperti urutan warna pelangi, tetapi lebih pekat dan berputar-putar seperti cat minyak yang diaduk dalam air. Bau belerang campur petai gosong yang menyengat tiba-tiba lenyap, digantikan oleh aroma melati segar yang lembut dan menenangkan.
+
+Di kandang-kandang ayam di seluruh desa, terdengar suara kokokan serempak – kali ini dalam nada C mayor yang sempurna – diikuti oleh bunyi 'plop' kolektif. Telur-telur yang baru dikeluarkan kembali berbentuk bulat, meskipun ukurannya sedikit lebih besar dari biasanya dan memiliki kilau mutiara samar. Tanaman tomat berbentuk gong mini berhenti tumbuh, daun-daun ungu metalik di rumput liar perlahan kembali hijau.
+
+Profesor Bumiwangsa mencatat semuanya dengan kecepatan panik di buku catatannya, sambil menggumamkan istilah-istilah seperti "interferensi sonik destruktif", "resonansi balik berbasis material eksotis", dan "efek plasebo auditif berskala masif". Ia tampak sangat gembira, meskipun mungkin tidak sepenuhnya mengerti apa yang baru saja terjadi.
+
+Kerumunan penonton (yang tadinya sibuk selfie) terdiam, terpesona oleh pemandangan pelangi asap dan aroma melati. Bahkan Surti lupa sejenak pada filternya, matanya terpaku pada kawah yang kini tampak lebih tenang dan… harum.
+
+Pak Klekson menurunkan Si Ungu, senyum tipis terukir di wajahnya. Gamelan, sekali lagi, telah berbicara dengan kosmos. Atau setidaknya, telah berhasil menetralisir efek sampingnya.
+
+## Epilog: Normalitas yang Kembali Absurd
+
+Kehidupan di Desa Sungsang Raga perlahan kembali ke jalur normalitasnya yang unik. Kawah bekas meteor, setelah asap pelanginya menghilang dan aromanya menjadi netral, diubah oleh Pak Lurah (bekerja sama dengan Pak Karto yang akhirnya mendapat ganti rugi berupa dua ekor kerbau biasa dan voucher pulsa) menjadi kolam pemancingan ikan lele raksasa. Konon, lele yang dipancing dari sana memiliki rasa yang sedikit… berbintang.
+
+Si Ungu Penggetar Sukma kembali ke tempatnya di sudut sanggar, namun kini disimpan di dalam kotak kaca berbingkai kayu jati ukir (sumbangan dari seorang 'wisatawan bencana' yang merasa tercerahkan oleh konser kosmik). Anehnya, kaca kotak itu seringkali berembun dari dalam, bahkan saat cuaca panas dan kering, dan beberapa orang mengaku pernah melihat cahaya ungu samar berdenyut dari dalamnya di malam hari.
+
+Joko Pethakilan tidak pernah menemukan tutup botol aliennya, tetapi ia tidak putus asa. Ia kini memperluas area pencariannya ke desa sebelah, yakin bahwa Imperium Gargantua mungkin memiliki jaringan distribusi limun nebula yang lebih luas. Pukulan kenongnya masih sering salah, tetapi kini ia melakukannya dengan semacam kebanggaan kosmik.
+
+Surti menikmati lonjakan popularitasnya di media sosial. Ia terus membuat konten #MeteorGamelanChallenge, meskipun kini latarnya adalah kolam lele raksasa. Jumlah pengikutnya bertambah, begitu pula jumlah komentar aneh yang menanyakan apakah ia bisa berkomunikasi dengan alien atau merekomendasikan merek parfum aroma melati kosmik.
+
+Profesor Arundaya Bumiwangsa menulis makalah ilmiah setebal bantal tentang "Analisis Korelasi Sonik antara Instrumen Musik Tradisional Jawa dan Fenomena Impak Meteorik Sporadis di Wilayah Lembah Sungsang Raga". Makalah tersebut, yang penuh dengan grafik rumit, spekulasi berani, dan referensi berulang pada ayam bertelur kotak, dengan sopan (namun tegas) ditolak oleh setiap jurnal ilmiah ternama di planet ini dengan alasan "kurang dapat direplikasi", "metodologi yang dipertanyakan", dan "terlalu banyak menyebut telur unggas non-standar". Profesor tidak berkecil hati, ia kini sedang merencanakan ekspedisi untuk menyelidiki hubungan antara suara mesin jahit dan pola migrasi ubur-ubur di pantai selatan.
+
+Dan begitulah kisahnya, kurang lebih. Beberapa detail mungkin sedikit terdistorsi oleh getaran kosmik yang tersisa, atau mungkin oleh ingatan Pak Klekson yang cenderung selektif dan puitis. Apakah gamelan itu benar-benar berinteraksi dengan meteor? Apakah pukulan salah Joko adalah kunci kosmik? Apakah Si Ungu benar-benar terbuat dari logam langit?
+
+Di suatu malam yang tenang, ketika bulan menggantung seperti koin perak di langit Sungsang Raga, Pak Klekson terlihat duduk sendirian di sanggar yang gelap. Cahaya bulan menyinari kotak kaca tempat Si Ungu disimpan. Dengan kain sutra di tangan, ia membuka kotak itu dan mulai memoles pemukul ungu pudar itu dengan lembut. Saat jemarinya menyentuh logam dingin itu, sebuah dengungan sangat pelan, nyaris tak terdengar, seolah berasal dari kedalaman alam semesta, memenuhi udara sanggar. Dan untuk sesaat, sangat singkat, ujung pemukul itu tampak berpendar dengan cahaya ungu samar. Apakah itu hanya pantulan cahaya bulan, atau sesuatu yang lain? Pak Klekson hanya tersenyum tipis. Mungkin memang lebih baik tidak tahu pasti. Beberapa harmoni sumbang lebih menarik jika misterinya tetap terjaga.
+
+---
+**Illustration:** "An elderly Javanese man (Pak Klekson) with a slightly confused but determined expression, holding a strange, faintly glowing purple mallet (Si Ungu), about to strike a giant, ancient bronze gong (Kyai Samber Gledek) positioned precariously near the edge of a steaming, rainbow-colored crater. Around them, a young woman (Surti) with a rabbit face filter on her phone is live-streaming the event. Another young man (Joko) is nervously preparing to hit a kenong (small gong kettle). In the background, a quirky scientist (Professor Bumiwangsa) wearing a faded safari suit and thick glasses is excitedly taking notes using a bizarre device resembling a vacuum cleaner mixed with a satellite dish. The overall scene is chaotic, absurd, and filled with a strange mix of traditional Javanese elements and cosmic weirdness, set against a twilight sky."

@@ -1,0 +1,62 @@
+# Perlombaan Eksentrik di Gang Tulip Merah Muda
+
+## Terpilihnya Sosok Tak Terduga
+
+Komplek Perumahan Griya Asri Nan Permai Sekali Lagi (nama yang dipilih oleh komite penamaan yang terkenal karena kurangnya imajinasi dan kegemarannya pada rapat maraton berkafein tinggi) memiliki tradisi tahunan yang sama membingungkannya dengan namanya: Perlombaan Komplek. Biasanya, ini melibatkan aktivitas standar seperti balap goni atau tarik tambang antar-RT yang lebih sering berakhir dengan saling tuduh curang daripada perayaan kebersamaan. Namun, tahun ini, sesuatu yang jauh lebih aneh telah terjadi.
+
+Semua bermula dari formulir pendaftaran kepanitiaan. Formulir F-PAN/LOM/GRIYA/ASRI/NAN/PERMAI/SKL/LAGI/VER.3.14b (Revisi C-Minor) tersebut bukanlah sekadar kertas. Ia adalah sebuah mahakarya birokrasi yang membingungkan, sebuah labirin pertanyaan yang dirancang sedemikian rupa sehingga hanya orang yang memiliki gelar gabungan dalam filsafat postmodern, teknik sipil kuantum, dan ilmu perbintangan Zodiak Tiongkok yang mungkin bisa mengisinya dengan benar. Pertanyaan seperti "Jelaskan korelasi antara fase bulan dan preferensi warna cat pagar tetangga sebelah kiri Anda (jika ada, lampirkan bukti foto spektral)" atau "Berikan estimasi probabilitas hujan lokal berdasarkan rata-rata dengkuran kucing liar di radius 50 meter" adalah hal yang lumrah.
+
+Akibatnya, hanya satu formulir yang berhasil dikembalikan sebelum tenggat waktu yang ditentukan secara arbitrer (yaitu, tepat setelah gerhana bulan parsial ketiga tahun itu). Formulir itu, secara teknis, tidak diisi oleh manusia. Ia ditemukan tergeletak di dekat kandang Barnabas "Barnie" Tempurung, seekor kura-kura Sulcata milik Pak Tejo Pelan-Pelan, seorang pria yang menghabiskan sebagian besar waktunya merenungkan makna tersembunyi dalam pola jamur di roti tawar dan mengumpulkan perangko edisi terbatas bergambar lumut kerak.
+
+Formulir itu sendiri tampak seperti telah melalui perjuangan epik. Ada bekas gigitan kecil di sudut (diduga dari Barnie, meskipun secara biologis kemungkinannya kecil), noda yang mencurigakan mirip saus tomat (kemungkinan dari makan siang Pak Tejo), dan, yang paling krusial, sebuah tanda silang yang dibuat dengan sangat lambat dan ragu-ragu tepat di kotak "Bersedia Menjadi Ketua Panitia". Tanda silang itu, menurut Pak Tejo setelah melakukan meditasi mendalam selama dua jam sambil menatap cangkang Barnie, adalah manifestasi persetujuan eksplisit dari sang kura-kura.
+
+"Lihat kedipan matanya?" seru Pak Tejo kepada petugas administrasi komplek yang tampak bingung, seorang pemuda bernama Dodo yang pekerjaan utamanya adalah memastikan mesin fotokopi tidak memberontak. "Kedipan lambat dua kali, jeda, lalu kedipan cepat sekali. Itu kode kuno para filsuf reptil yang berarti 'Ya, dengan segala kerendahan hati dan cangkang, saya menerima amanah ini demi kemaslahatan bersama dan ketersediaan selada segar'."
+
+Dodo, yang tidak dibayar cukup untuk berdebat dengan interpretasi mistis kedipan mata kura-kura, hanya bisa mengangkat bahu dan mencatat: Barnabas Tempurung resmi menjadi Ketua Panitia Perlombaan Tahunan.
+
+## Agenda Absurd Sang Ketua Baru
+
+Kepemimpinan Barnie, yang tentu saja diterjemahkan sepenuhnya oleh Pak Tejo, membawa angin perubahan yang... aneh. Rapat panitia (yang dihadiri Pak Tejo mewakili Barnie, serta Dodo yang bertugas mencatat 'notulensi' getaran cangkang) menghasilkan agenda yang sama sekali baru. Lupakan balap goni. Lupakan tarik tambang. Acara puncak tahun ini, berdasarkan serangkaian kedipan mata kompleks yang diinterpretasikan Pak Tejo sebagai "mandat surgawi bercangkang", adalah "Lomba Keanggunan Menyeberang Jalan Komplek Kategori Fauna Non-Mamalia Berjalan Lambat".
+
+Masalahnya, setelah pengumuman yang ditempel di papan pengumuman komplek (tepat di sebelah pamflet seminar "Memahami Bahasa Batin Pot Bunga Anda"), hanya ada satu pendaftar lain selain Barnie sendiri (yang otomatis menjadi peserta kehormatan sekaligus ketua): Reginald Kwekorius IV.
+
+Reginald bukanlah unggas biasa. Ia adalah bebek peking peliharaan Ibu Agripina Serundeng, pensiunan guru tata boga yang kini menyalurkan seluruh energi didaktiknya untuk melatih Reginald dalam seni berjalan yang anggun dan menatap dunia dengan superioritas dingin. Ibu Agripina yakin seyakin-yakinnya bahwa Reginald memiliki darah biru unggas, mungkin keturunan langsung bebek kekaisaran Dinasti Ming yang secara tragis tersesat di selokan Cipinang.
+
+"Tentu saja Reginald ikut!" seru Ibu Agripina saat mendaftarkan bebeknya, sambil menyerahkan segepok formulir tandingan versinya sendiri (yang berisi silsilah keluarga Reginald sepanjang tiga halaman dan daftar alerginya). "Ini kesempatan emas untuk menunjukkan kepada dunia—atau setidaknya kepada warga Griya Asri Nan Permai Sekali Lagi—keanggunan sejati. Barnabas itu... yah, dia punya daya tahan, saya akui. Tapi *gaya*? Nol besar."
+
+Persiapan lomba pun dimulai. Pak Tejo, atas 'instruksi' kedipan mata Barnie, mulai merancang lintasan lomba di Gang Tulip Merah Muda, jalan utama komplek yang terkenal karena gradiennya yang nyaris datar dan keberadaan satu-satunya polisi tidur yang lebih mirip gundukan tanah daripada penghambat kecepatan. Garis finis ditandai dengan patung taman flamingo plastik berwarna merah muda pudar yang, sesuai 'perintah' Barnie (lagi-lagi, via Pak Tejo), harus dicat ulang setiap jam dengan warna berbeda sesuai "mood astrologi saat itu".
+
+Sementara itu, Ibu Agripina meningkatkan intensitas latihan Reginald. Setiap sore, Gang Tulip Merah Muda akan diisi alunan musik Vivaldi dari tape recorder butut yang diletakkan di atas gerobak dorong. Reginald, dengan topi bowler mini yang dipasang miring di kepalanya (aksesori wajib, menurut Ibu Agripina), akan berlatih berjalan mondar-mandir dengan gaya yang diharapkan anggun, meski lebih sering terlihat seperti sedang menahan keinginan mendesak untuk buang air. Latihannya sering terganggu oleh kebiasaan Reginald yang sulit dihilangkan: mencuri benda-benda mengkilap. Sendok perak antik milik Ibu Agripina adalah korban favoritnya, sering ditemukan tersembunyi di bawah semak bugenvil atau di dalam pot kosong. Ibu Agripina hanya bisa menghela napas. "Jiwa kolektor," gumamnya. "Pasti turunan bangsawan."
+
+## Hari-H Perlombaan dan Misteri Selai Kacang
+
+Hari perlombaan tiba, disambut langit mendung yang seolah ikut merenungkan keabsurdan acara tersebut. Warga komplek berkumpul di sepanjang Gang Tulip Merah Muda, sebagian besar karena penasaran, sebagian lagi karena tidak ada acara televisi yang lebih menarik. Dodo bertugas sebagai komentator, menggunakan megafon yang suaranya lebih mirip kaleng kerupuk diguncang daripada alat pengeras suara.
+
+"Dan... di garis start, kita punya dua kontestan luar biasa!" seru Dodo, berusaha terdengar antusias. "Di jalur satu, sang Ketua Panitia sendiri, maestro langkah lambat dan pasti, Barnabas 'Barnie' Tempurung, didampingi oleh penerjemah setianya, Pak Tejo!" Pak Tejo mengangguk khidmat, sementara Barnie... yah, Barnie hanya diam, mungkin sedang merenungkan filsafat keberadaan kerikil di bawah kakinya.
+
+"Dan di jalur dua, penantang flamboyan, perwujudan keanggunan unggas, Reginald Kwekorius Keempat, bersama manajernya, Ibu Agripina Serundeng!" Ibu Agripina melambaikan saputangan renda, sementara Reginald, dengan topi bowlernya, mengeluarkan suara *kwek* yang terdengar ambigu antara semangat kompetisi dan keluhan karena topinya terlalu kencang.
+
+Bendera start, yang berupa dasi kupu-kupu bekas Pak Tejo yang diikatkan ke ranting, dikibarkan. Lomba dimulai! Atau lebih tepatnya, Reginald mulai berjalan terhuyung-huyung dengan gaya khasnya, sementara Barnie... mulai bergerak maju dengan kecepatan yang hanya bisa dideteksi oleh alat pengukur pergeseran lempeng tektonik.
+
+Perlombaan berlangsung dengan 'ketegangan' yang unik. Reginald sesekali berhenti untuk mematuk sesuatu yang mengkilap di aspal (sebuah tutup botol, selembar bungkus permen), sementara Barnie terus maju dengan konsistensi yang mengagumkan, meski lambatnya minta ampun. Pak Tejo berjalan di samping Barnie, sesekali membungkuk untuk 'mendengarkan' getaran cangkang. "Beliau bilang, 'Nikmati prosesnya, jangan hanya fokus pada tujuan'," lapor Pak Tejo kepada Dodo.
+
+Di tengah 'kegembiraan' ini, ada subplot yang luput dari perhatian banyak orang. Dana komplek yang seharusnya digunakan untuk hadiah lomba (biasanya berupa voucher belanja atau peralatan dapur murah) ternyata habis dibelikan selai kacang kualitas *ultra-premium* impor dari Swiss. Ini terjadi karena salah satu pertanyaan di formulir F-PAN/LOM/GRIYA/ASRI/NAN/PERMAI/SKL/LAGI/VER.3.14b (Revisi C-Minor) adalah "Sebutkan satu jenis makanan yang melambangkan kemenangan abadi (lampirkan justifikasi filosofis minimal 500 kata)". Entah bagaimana, jawaban yang dianggap 'benar' (mungkin karena satu-satunya yang terisi, meski dengan tulisan cakar ayam) adalah "Selai Kacang". Akibatnya, gudang balai RW kini penuh dengan toples-toples selai kacang mahal yang tidak ada yang tahu harus diapakan, terutama karena satu-satunya warga yang sangat menyukai selai kacang, Mbah Sutinah, baru saja didiagnosis alergi kacang parah.
+
+## Klimaks Antiklimaks dan Sendok Perak Penentu
+
+Menjelang garis finis (yang kini dicat warna ungu lavender karena 'fase Jupiter sedang harmonis'), Reginald tampak unggul tipis. Ibu Agripina bersorak memberi semangat. Namun, tiba-tiba, Reginald berhenti mendadak. Matanya terpaku pada sesuatu yang berkilauan tepat di depan patung flamingo. Itu adalah sendok perak antik Ibu Agripina! Salah satu yang hilang beberapa hari lalu.
+
+Naluri kolektornya mengalahkan ambisi juaranya. Reginald melupakan lomba, mendekati sendok itu, mematuknya beberapa kali, lalu dengan susah payah mencoba menyelipkannya di bawah topinya.
+
+Sementara Reginald sibuk dengan harta karun barunya, Barnie, dengan kecepatan glasialnya yang konsisten, akhirnya menyentuh garis finis dengan ujung cangkangnya. Pak Tejo mengangkat tangan penuh kemenangan. "Sebuah demonstrasi fokus dan ketekunan yang luar biasa!" serunya. "Sesuai prediksi beliau!"
+
+Namun, sebelum pemenang bisa diumumkan secara resmi, Dodo menerima pesan radio dari kantor administrasi. "Pak Tejo, Bu Agripina," kata Dodo tergagap. "Ada... ada revisi peraturan lomba. Baru saja disahkan berdasarkan interpretasi ulang formulir awal oleh tim audit internal."
+
+Ternyata, tanda silang di formulir Barnie tidak hanya berarti 'bersedia jadi ketua', tetapi juga, jika dibaca terbalik dan di bawah sinar ultraviolet sambil mendengarkan lagu daerah minor, berarti 'semua peserta yang membawa aksesori kepala atau memiliki kebiasaan mengumpulkan peralatan makan akan otomatis didiskualifikasi'.
+
+Reginald didiskualifikasi karena topinya (dan sendoknya). Barnie, secara teknis, juga didiskualifikasi karena Pak Tejo menginterpretasikan 'getaran cangkang gembira' saat melewati garis finis sebagai bentuk 'perayaan berlebihan yang tidak sportif'.
+
+Lomba Keanggunan Menyeberang Jalan Komplek berakhir tanpa pemenang. Dana selai kacang? Setelah perdebatan panjang (dan beberapa kali interpretasi kedipan mata Barnie lagi), diputuskan untuk digunakan sebagai bahan utama Lomba Membuat Patung Bertema 'Makna Kehidupan Dilihat dari Perspektif Toples Kosong' minggu depan. Ibu Agripina hanya bisa menepuk kepala Reginald. "Tidak apa-apa, Nald," bisiknya. "Setidaknya kita punya sendok perak lagi." Reginald hanya menjawab dengan *kwek* puas, topi bowlernya sedikit miring.
+
+---
+**Illustration:** "A whimsical, slightly chaotic scene in a suburban Indonesian neighborhood street (Gang Tulip Merah Muda). In the foreground, a Peking duck (Reginald) wearing a tiny, askew bowler hat is arrogantly strutting past a very slow-moving Sulcata tortoise (Barnie). The tortoise's owner, an eccentric middle-aged man (Pak Tejo), is bending down next to it, intently 'listening' to its shell. The duck's owner, an elderly lady (Ibu Agripina), stands proudly nearby holding a dilapidated tape recorder playing classical music. In the background, a plastic flamingo garden statue painted an absurd lavender color marks the finish line. Scattered around are ridiculously complex-looking bureaucratic forms (F-PAN/LOM...). The overall style should be humorous, slightly absurd, and reminiscent of quirky illustrations, capturing the mundane setting made strange by the characters and event."

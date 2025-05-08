@@ -1,0 +1,70 @@
+# Kronik Getaran Kaki Serangga
+
+## Babak Pertama: Anomali Unggas dan Kecurigaan yang Berdengung
+
+Semua dimulai pada hari Selasa yang biasa-biasa saja, jika definisi 'biasa' di Desa Suka Mundur mencakup kemungkinan hujan katak beku atau kontes menatap antar batu nisan. Bagi Bambang Pelor, seorang peternak bebek paruh waktu dan kolektor perangko bergambar sayuran akar paruh waktu lainnya, 'biasa' berarti bebek-bebeknya akan berenang dengan antusiasme yang terukur, memperebutkan lumut terbaik, dan sesekali mencoba mencuri sandal jepitnya. Namun, Selasa ini berbeda. Sangat berbeda.
+
+"Mereka... mereka berjalan mundur," gumam Bambang pada dirinya sendiri, mengernyitkan dahi begitu dalam hingga alisnya nyaris bertemu di tengah. Dan bukan sekadar mundur sesekali karena kaget. Tidak. Ini adalah gerakan mundur yang terkoordinasi, sistematis, seolah-olah mereka sedang melakukan koreografi balet terbalik yang rumit dan sangat, sangat buruk. Lebih aneh lagi, suara 'kwek' yang familiar telah digantikan oleh bunyi berderit, berdecit, dan kadang-kadang suara yang sangat mirip dengan mesin faks tua yang sedang mengalami hari yang sangat buruk mencoba mengirim dokumen setebal kamus.
+
+Narator cerita ini, yang kebetulan sedang melintas (atau mungkin sengaja mengintai dari balik rumpun bambu, siapa yang tahu?), bisa bersumpah melihat salah satu bebek, seekor entok jantan gempal bernama Bonifasius, tampak frustrasi sambil menabrak-nabrak pagar kandang dengan bagian belakangnya, seolah sedang mencoba mengirim kode Morse menggunakan pantatnya. Pesannya? Mungkin "SOS - Stok Lumut Menipis" atau "Kirim Lebih Banyak Dedak - Segera". Sulit untuk dipastikan.
+
+Kecurigaan Bambang Pelor segera tertuju pada pendatang baru di ekosistem sawahnya: segerombolan belalang dengan warna yang tidak wajar. Bukan hijau atau cokelat biasa, tapi berkilauan seperti tumpahan oli di genangan air hujan, memancarkan warna pelangi yang psikedelik. Mereka tampak damai, hanya melompat-lompat dari satu batang padi ke batang lain, mengunyah sesuatu yang hanya mereka dan ahli entomologi yang sangat bosan yang tahu apa. Bambang, yang pengetahuannya tentang serangga terbatas pada fakta bahwa beberapa di antaranya renyah jika digoreng (informasi yang dia dapatkan dari acara masak larut malam yang meragukan), merasa ada yang tidak beres. "Pasti belalang ini," putusnya, "Belalang pelangi pembawa sial." Dia tidak tahu betapa benar sekaligus salahnya dia.
+
+Di sudut lain desa, mungkin di sebuah kantor yang terlalu banyak lemari arsip dan terlalu sedikit jendela, Agnia Kwek-Kwek, Presiden Seumur Hidup dari Liga Perlindungan Martabat Bebek dari Serangga Berdengung (LPMDSB), merasakan getaran aneh di antena kecil yang tersembunyi di sanggul rambutnya yang kaku (detail ini, perlu dicatat, mungkin hanya imajinasi liar narator, atau mungkin juga tidak). LPMDSB adalah organisasi yang didedikasikan untuk memastikan bebek tidak pernah, dalam kondisi apa pun, merasa terganggu, terintimidasi, atau secara umum dibuat kesal oleh makhluk bersayap enam kaki. Agnia menganggap belalang, terutama yang mencolok, sebagai ancaman langsung terhadap ketenangan mental unggas air. Mendengar desas-desus (yang menyebar lebih cepat dari flu burung di pasar unggas yang padat) tentang bebek berjalan mundur dan belalang warna-warni, alarm birokrasinya berbunyi nyaring. Dia segera menyiapkan Formulir Keluhan Serangga Tingkat Alpha, dalam rangkap lima, tentu saja.
+
+## Babak Kedua: Pertemuan Para Ahli dan Teori yang Lebih Aneh dari Warna Belalang
+
+Kabar tentang anomali bebek Bambang Pelor menyebar seperti gosip murahan di kedai kopi. Tak butuh waktu lama bagi Barnaby Klepto untuk muncul. Barnaby bukanlah orang biasa. Dia adalah seorang "Konsultan Kesejahteraan Unggas Holistik dan Perintis Diet Berbasis Arthropoda", setidaknya begitu yang tertulis di kartu namanya yang dicetak di atas daun talas kering. Dengan kacamata tebal, jas lab yang sedikit bernoda lumpur, dan antusiasme yang menular seperti penyakit kulit tropis, Barnaby menyerbu peternakan Bambang.
+
+"Fantastis! Luar biasa!" seru Barnaby, matanya berbinar saat melihat Bonifasius melakukan manuver mundur yang kompleks di sekitar tempat minum. "Ini bukan kemunduran, Pak Pelor, ini... ini *lompatan kuantum* dalam evolusi bebek!"
+
+Bambang hanya bisa melongo. "Lompatan? Mereka nabrak pagar, Pak."
+
+"Detail teknis!" balas Barnaby cepat. "Bebek-bebek Anda tidak berjalan mundur, mereka sedang *mengkalibrasi ulang vektor navigasi temporal* mereka! Dan saya yakin seratus persen, ini berkat diet baru mereka!" Dia menunjuk ke arah belalang pelangi yang sedang asyik berjemur. "Itu bukan belalang biasa, itu *Orthoptera iridescens nutricius*, sumber protein bio-aktif dan gelombang psionik tingkat rendah yang merangsang lobus parietal unggas!"
+
+Narator harus mengakui, penjelasan Barnaby terdengar sangat meyakinkan, terutama jika Anda tidak tahu apa arti setengah dari kata-kata itu. Dia bahkan mengeluarkan grafik yang digambar tangan di serbet kertas, menunjukkan bagaimana "matriks energi belalang" berinteraksi dengan "jalur saraf bebek primordial". Sangat ilmiah, atau setidaknya terlihat begitu. Detail kecil yang menarik: salah satu sumbu grafik diberi label "Tingkat Kecebong di Udara", yang agak membingungkan.
+
+Tepat ketika Barnaby menawarkan kontrak eksklusif kepada Bambang untuk memasok belalang pelangi ke "Institut Pikiran Unggas Maju" miliknya (dengan janji bebek-bebek Bambang akan segera bisa membaca filsafat Stoa), sebuah mobil sedan berwarna abu-abu membosankan berhenti dengan decitan rem yang tidak perlu. Keluarlah Agnia Kwek-Kwek, diikuti oleh dua ajudan berseragam cokelat yang membawa jaring kupu-kupu ukuran industri dan tabung penyemprot berlabel "Penolak Serangga Ekstra Kuat - Aroma Lavender Menenangkan (untuk Bebek)".
+
+"Hentikan kegilaan ini!" perintah Agnia, suaranya setajam sudut formulir keluhannya. "Klepto! Anda lagi-lagi mencoba memaksakan agenda pro-serangga Anda pada unggas yang tidak bersalah ini!"
+
+"Agnia, sayang," sahut Barnaby dengan nada merendahkan yang dipoles sempurna, "Anda masih terjebak dalam paradigma lama bahwa serangga adalah musuh. Mereka adalah *katalis*! Belalang ini adalah kunci untuk membuka potensi penuh itik!"
+
+"Potensi untuk apa? Menabrak lumbung dengan kecepatan tinggi secara terbalik?" sinis Agnia. "Saya telah menerima laporan – laporan yang sangat rinci, saya tambahkan – bahwa bebek-bebek ini menunjukkan tanda-tanda stres akut akibat polusi suara frekuensi tinggi yang dipancarkan oleh makhluk-makhluk mengerikan ini!" Dia mengacungkan sebuah formulir. "Lihat? Formulir Keluhan Gangguan Akustik Unggas, bagian C, ayat 4b."
+
+"Polusi suara? Itu bukan polusi, itu *komunikasi*!" bantah Barnaby. "Suara mesin faks itu? Itu adalah upaya mereka untuk menyelaraskan diri dengan frekuensi kosmik! Mereka mencoba menghubungi... sesuatu! Mungkin peradaban bebek maju di konstelasi Cygnus!"
+
+"Omong kosong!" bentak Agnia. "Satu-satunya hal yang mereka hubungi adalah dokter hewan spesialis gegar otak unggas!"
+
+Perdebatan sengit pun terjadi, penuh dengan jargon pseudo-ilmiah dari Barnaby ("resonansi morfik", "entalpi unggas", "paradoks Schrödinger versi bebek") dan bahasa birokrasi kaku dari Agnia ("sesuai dengan peraturan sub-seksi 7", "pelanggaran kode etik antarspesies", "prosedur pembasmian standar"). Bambang Pelor berdiri di tengah, merasa seperti wasit dalam pertandingan catur antara tupai hiperaktif dan lemari arsip yang marah. Dia hanya ingin bebeknya berhenti meniru manuver mundur truk sampah.
+
+Narator, yang kini bersembunyi di balik tumpukan karung dedak (yang baunya, jujur saja, tidak terlalu enak), mulai bertanya-tanya. Apakah Barnaby benar tentang komunikasi kosmik? Atau Agnia yang benar tentang polusi suara? Atau mungkin keduanya salah? Mungkin ada sesuatu yang lain, sesuatu yang terlewatkan oleh kedua fanatik ini. Sesuatu yang tersembunyi di depan mata...
+
+## Babak Ketiga: Lumpur, Frekuensi, dan Solusi yang Lebih Lengket dari Dodol
+
+Di tengah kekacauan perdebatan, Bambang Pelor tiba-tiba teringat sesuatu. Sesuatu yang remeh, yang hampir terlupakan. Gudangnya. Di sudut gudang yang berdebu, di antara alat pancing rusak dan kalender kadaluwarsa bergambar pemandangan gunung yang generik, teronggok koleksi radio amatir tua miliknya. Peninggalan kakek buyutnya, seorang penyiar radio gagal yang legendaris karena pernah secara tidak sengaja menyiarkan resep sambal terasi selama tiga jam non-stop di frekuensi darurat nasional. Sebagian besar radio itu rusak, hanya mengeluarkan desisan statis atau keheningan yang menyedihkan. Tapi ada satu, sebuah unit tabung vakum raksasa bermerek "Gema Nusantara 3000", yang kadang-kadang hidup sendiri, memancarkan dengungan frekuensi rendah yang aneh.
+
+"Radio tua..." gumam Bambang. Ide gila mulai terbentuk di benaknya, lebih gila dari bebek berjalan mundur atau ahli gizi unggas yang percaya pada telepati serangga. Bagaimana jika... bagaimana jika suara mesin faks itu bukan dari bebeknya? Bagaimana jika itu adalah interferensi?
+
+Sementara Barnaby dan Agnia masih sibuk berdebat tentang apakah lavender benar-benar menenangkan bebek atau hanya membuat mereka ingin bersin, Bambang menyelinap ke gudang. Dengan sedikit usaha (dan banyak debu), dia berhasil menyalakan Gema Nusantara 3000. Awalnya hanya desisan, lalu... BZZT... KRRRK... FZZZZT... suara yang *sama persis* dengan yang dikeluarkan bebek-bebeknya. Dan lebih aneh lagi, ketika dia mendekatkan radio itu ke jendela yang menghadap sawah, belalang-belalang pelangi tampak sedikit lebih bersemangat, warna mereka berdenyut selaras dengan dengungan radio.
+
+"Jadi... bukan belalangnya?" tanya Bambang, lebih pada dirinya sendiri. "Atau... bukan *hanya* belalangnya?"
+
+Kembali ke medan pertempuran verba, Bambang mencoba menjelaskan temuannya. Barnaby langsung bersemangat. "Tentu saja! Interferensi resonansi! Belalang ini bertindak sebagai antena biologis pasif, memperkuat sinyal liar dari artefak usang Anda! Ini membuktikan teori saya tentang kepekaan frekuensi unggas!"
+
+Agnia tampak skeptis. "Jadi, Anda ingin mengatakan bahwa bebek-bebek malang ini tidak gila karena serangga, tapi karena radio rusak?" Dia tampak sedikit kecewa, seolah-olah sebuah konspirasi besar yang melibatkan serangga jahat baru saja mengempis. "Tetap saja, ini adalah gangguan terhadap ketenangan unggas. Radio itu harus dimusnahkan sesuai prosedur." Dia sudah meraih formulir baru: Formulir Pemusnahan Perangkat Elektronik Pengganggu Unggas.
+
+Tapi kemudian, Bonifasius, si entok jantan, melakukan sesuatu yang tidak terduga. Dia berhenti berjalan mundur. Dia mendekati tumpukan lumpur di sudut kandang – lumpur yang sama tempat belalang pelangi sering berkumpul – dan mulai mematuk-matuknya dengan intensitas baru, mengeluarkan suara yang sekarang lebih mirip... modem dial-up yang sedang mencoba terhubung ke internet pada tahun 1998.
+
+Barnaby ternganga. "Dia... dia mencoba *memodulasi* sinyal! Dia menggunakan mineral dalam lumpur untuk..."
+
+"Tunggu," potong Bambang, mengingat cerita lama dari kakeknya. Cerita tentang meteor kecil yang pernah jatuh di sawah itu puluhan tahun lalu. Tidak ada yang mempercayainya, dianggap dongeng orang tua. Tapi lumpur di sudut itu memang selalu terasa sedikit... berbeda. Lebih berat, dan kadang berkilauan aneh saat terkena sinar matahari. Lumpur meteorit? Jejak logam tanah jarang? Mungkin itu sebabnya belalang pelangi tertarik ke sana? Mungkin kombinasi radio tua, belalang pelangi *sebagai penguat*, dan mineral langka di lumpur itulah yang menciptakan fenomena aneh ini?
+
+Narator, yang sekarang benar-benar bingung tapi juga sangat terhibur, hanya bisa mengangkat bahu metaforis. Logika di Desa Suka Mundur memang seringkali berkelok-kelok seperti usus dua belas jari yang kusut.
+
+Solusinya, ternyata, bukan memusnahkan belalang atau menghancurkan radio. Solusinya adalah memindahkan tumpukan lumpur meteorit itu ke dekat radio, menciptakan semacam "hotspot komunikasi unggas". Bebek-bebek itu, setelah beberapa saat kebingungan, mulai menggunakan "sinyal faks/modem" itu untuk... memesan pizza. Ya, Anda tidak salah baca. Entah bagaimana, frekuensi aneh itu terhubung ke sistem pemesanan online sebuah warung pizza di kota sebelah yang kebetulan menggunakan sistem radio kuno untuk menerima pesanan dari daerah terpencil. Bonifasius rupanya sangat menginginkan pizza topping ikan teri dan nanas.
+
+Barnaby Klepto, alih-alih kecewa karena teorinya tentang Cygnus salah, malah melihat peluang bisnis baru: "Komunikasi Antarspesies Bebek-Faks". Dia menjadi konsultan teknis. Agnia Kwek-Kwek, setelah dibujuk dengan janji bahwa semua komunikasi akan melalui formulir persetujuan rangkap tujuh (berlapis emas, tentu saja), setuju menjadi Kepala Departemen Etika Komunikasi Unggas dan Pengawasan Topping Pizza. Bambang Pelor? Dia sekarang punya bisnis sampingan paling aneh di dunia, menerjemahkan pesanan pizza dari bahasa faks-bebek. Belalang pelangi menjadi maskot resmi perusahaan, berkilauan bangga di atas logo baru. Dan bebek-bebek? Mereka berhenti berjalan mundur, meskipun sesekali masih terdengar bunyi modem dial-up dari kandang saat ada promo beli satu gratis satu. Desa Suka Mundur kembali 'biasa', setidaknya menurut standar mereka.
+
+---
+**Illustration:** "An absurdist cartoon scene: Barnaby Klepto, a man in a slightly stained lab coat and thick glasses, excitedly points at a complex, hand-drawn chart on a napkin depicting duck brains and radio waves. He's explaining it to Agnia Kwek-Kwek, a stern woman in a stiff suit holding a large stack of bureaucratic forms, looking highly skeptical with a tiny antenna visible in her hair bun. In the background, several ducks are walking backwards, bumping into each other near a patch of shimmering, rainbow-colored mud where equally iridescent grasshoppers are perched. A confused farmer, Bambang Pelor, stands in the middle scratching his head. An old, oversized tube radio sits nearby, emitting crackling sounds. The overall style is whimsical and chaotic."

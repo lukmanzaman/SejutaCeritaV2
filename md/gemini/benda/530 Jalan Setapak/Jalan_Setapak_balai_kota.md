@@ -1,0 +1,92 @@
+# Proyek Trotoar Berperasaan Itu
+
+## Awal Mula Sebuah Jalur Pejalan Kaki yang Terlalu Antusias
+
+Di Kota Gronggong, sebuah entitas urban yang reputasinya lebih banyak dibangun di atas kesalahpahaman administratif daripada prestasi nyata, peresmian sebuah jalan setapak baru biasanya bukanlah peristiwa yang mengguncang pondasi peradaban. Namun, Jalur Pejalan Kaki Estetika Dinamis (disingkat JPED, karena birokrasi Gronggong memiliki alergi akut terhadap nama proyek yang kurang dari tiga akronim) adalah pengecualian. Jalan setapak ini bukan sekadar jalur penghubung antara Halte Bus Aroma Melati dan pintu samping Balai Kota yang jarang digunakan; ia adalah mahakarya, setidaknya menurut brosur promosi berwarna pastel yang dicetak pada kertas yang terasa mencurigakan seperti daur ulang bon belanjaan lama.
+
+JPED membentang sejauh tujuh puluh tiga koma delapan meter (pengukuran presisi adalah obsesi lain birokrasi Gronggong), berkelok lembut melewati taman kota yang tanamannya tampak selalu berada di ambang keputusan untuk layu selamanya. Yang membuatnya istimewa, menurut Bu Agni Merapi, Kepala Dinas Pertamanan dan Perkerikilan Estetis (sebuah jabatan yang diciptakan khusus untuknya setelah insiden penanaman pohon pisang terbalik di alun-alun kota), adalah materialnya. Bukan paving blok biasa, oh tidak. JPED terbuat dari komposit revolusioner: campuran kerikil sungai pilihan, resin akrilik transparan dengan kilau mirip jeli rasa leci, dan—ini bagian penting yang sering dibisikkan dalam rapat-rapat rahasia—sejumlah kecil bubuk mineral yang digerus dari meteorit 'Gonggongan Angkasa'. Meteorit ini jatuh di ladang jagung Pak Sobirin tiga dekade lalu, sempat menjadi pemberitaan lokal selama seminggu sebelum dilupakan, dan kini serpihannya dimanfaatkan untuk proyek infrastruktur dengan alasan 'menambah daya tarik kosmik dan nilai investasi properti di sekitarnya'. Sebagian besar orang menganggapnya ide gila, tapi Bu Agni bersikeras itu adalah "sentuhan inovasi disruptif berbasis kearifan lokal angkasa luar."
+
+Purnomo Kelinci, staf golongan II-B di Bagian Penataan Ulang Hal-Hal Sepele (departemen yang tugas utamanya memastikan staples di kantor selalu menghadap ke arah yang sama), mendapati dirinya ditugaskan menjadi 'Pengamat Harian Efektivitas JPED'. Tugas ini terdengar cukup sepele: duduk di bangku taman terdekat, membawa papan klip, dan mencatat berapa banyak orang yang menggunakan jalan setapak itu, serta mungkin mengukur tingkat kepuasan pejalan kaki melalui metode observasi non-intrusif (alias melamun sambil sesekali mencoret-coret formulir). Purnomo menerima tugas ini dengan campuran pasrah dan sedikit rasa ingin tahu. Setidaknya, ini lebih baik daripada tugas sebelumnya: memastikan semua gagang pintu di Balai Kota memiliki suhu yang konsisten.
+
+Hari-hari pertama berjalan lancar, atau setidaknya, senormal yang bisa diharapkan di Gronggong. Orang-orang berjalan di atas JPED. Beberapa tampak kagum pada kilau aneh kerikil jeli itu, beberapa lainnya hanya ingin cepat sampai ke Balai Kota untuk mengurus surat keterangan tidak mampu membeli perangko. Purnomo dengan tekun mencatat. Pengguna: 37. Tingkat kepuasan: tampak terburu-buru. Pengguna: 52. Tingkat kepuasan: satu orang terpeleset sedikit tapi tidak jatuh, mungkin karena sepatunya licin, mungkin juga karena JPED menyimpan dendam pribadi pada merek alas kaki tertentu. Purnomo juga mencatat kehadiran rutin Pak Bronto Sauru, penjual siomay keliling yang gerobaknya selalu mangkal di ujung JPED dekat Halte Aroma Melati. Pak Bronto adalah pria tambun dengan kumis melintang yang tampaknya menyerap lebih banyak saus kacang daripada informasi akurat.
+
+Di sakunya, Purnomo selalu membawa sebuah garpu tala tua warisan kakeknya, seorang penyetem piano yang percaya bahwa setiap ruangan memiliki 'nada' yang perlu diselaraskan. Purnomo tidak terlalu percaya, tapi membawa garpu tala itu memberinya rasa tenang yang aneh, semacam jimat pribadi melawan absurditas dunia kerja birokrasi. Sesekali, saat tidak ada yang melihat, ia akan mengetukkan garpu tala itu pelan ke lututnya, mendengarkan dengungan lembut nada A yang menenangkan.
+
+## Keluhan-Keluhan Ganjil dan Pembentukan Tim Khusus
+
+Masalah dimulai pada minggu kedua. Bukan masalah struktural yang jelas seperti retak atau amblas. Masalahnya jauh lebih... aneh. Laporan pertama datang dari seorang pensiunan guru senam aerobik yang mengklaim JPED 'menggelitik telapak kakinya dengan sengaja'. Purnomo mencatatnya di bawah kolom 'Observasi Lain-lain', berpikir mungkin si ibu hanya lupa memakai kaos kaki.
+
+Lalu laporan kedua: seorang kurir paket bersumpah bahwa panjang JPED bertambah sekitar dua meter saat ia melewatinya pada pukul 5 sore, membuatnya terlambat mengantar paket berisi koleksi perangko langka bergambar marmut albino. Purnomo mulai mengerutkan kening. Ia memeriksa catatannya. Tujuh puluh tiga koma delapan meter. Selalu begitu.
+
+Kemudian datang laporan ketiga, keempat, dan seterusnya, masing-masing lebih absurd dari sebelumnya. Ada yang merasa JPED sedikit melengkung ke atas saat dilewati orang dengan berat badan di atas rata-rata. Ada yang mengklaim mendengar bisikan samar seperti suara angin melewati dedaunan, padahal hari itu tidak ada angin sama sekali. Seorang remaja gothic melaporkan bahwa warna kerikil jeli berubah menjadi ungu gelap saat ia melintas sambil mendengarkan musik depresif di headphone-nya.
+
+"Ini tidak bisa dibiarkan!" seru Bu Agni Merapi dalam rapat darurat yang diadakan di ruang arsip yang pengap, karena ruang rapat utama sedang digunakan untuk pelatihan 'Teknik Melipat Kertas Menjadi Bentuk Angsa yang Efisien'. Wajahnya memerah, kontras dengan blazernya yang berwarna kuning stabilo. "Reputasi Dinas Pertamanan dan Perkerikilan Estetis dipertaruhkan! Citra Gronggong sebagai kota inovatif bisa tercoreng oleh trotoar yang diduga memiliki preferensi emosional!"
+
+Purnomo, yang duduk di sudut sambil tanpa sadar memutar-mutar garpu talanya, dipanggil ke depan. "Kelinci! Anda Pengamat Harian! Apa analisis mendalam Anda mengenai anomali infrastruktur ini?" tanya Bu Agni, menatapnya tajam seolah Purnomo secara pribadi bertanggung jawab atas perasaan paving blok tersebut.
+
+"Eh, Bu," Purnomo tergagap, "Sejauh ini... laporannya memang agak... bervariasi. Ada yang merasa geli, ada yang merasa jalannya memanjang..."
+
+"Bervariasi? Kelinci, ini bukan pilihan rasa es krim! Ini infrastruktur publik! Kita butuh data kuantitatif, analisis SWOT, kajian dampak lingkungan psikologis trotoar!" Bu Agni menggebrak meja, membuat tumpukan formulir izin mendirikan kandang merpati bergoyang. "Saya putuskan! Kita bentuk Tim Investigasi Khusus Fenomena Trotoar! Disingkat TIKFET!"
+
+Dan begitulah, Purnomo Kelinci, staf rendahan yang keahlian utamanya adalah menyelaraskan staples, mendapati dirinya menjadi anggota kunci TIKFET, bersama beberapa pegawai lain yang tampak sama bingungnya: Pak Tejo dari bagian Pengadaan Sapu Lidi, dan Mbak Rini dari divisi Fotokopi dan Laminating.
+
+## Investigasi Absurd di Bawah Tatapan Kumis Pak Bronto
+
+Investigasi TIKFET dimulai dengan semangat birokrasi yang membara dan metodologi yang dipertanyakan. Rapat pertama mereka dihabiskan untuk mendesain logo TIKFET (akhirnya diputuskan gambar paving blok tersenyum dengan tanda tanya di atasnya) dan menetapkan jadwal piket pengamatan JPED dua puluh empat jam.
+
+Purnomo kebagian piket malam. Berbekal termos berisi kopi instan yang rasanya seperti air cucian kaus kaki dan senter yang cahayanya lebih redup dari kunang-kunang anemia, ia duduk di bangku taman, mencoba mengamati JPED dalam kegelapan. Satu-satunya penerangan berasal dari lampu jalan yang berkedip-kedip dan cahaya remang-remang dari gerobak siomay Pak Bronto di kejauhan, yang ternyata juga berjualan hingga larut malam dengan alasan "menangkap pasar insomnia".
+
+Malam itu, Purnomo bersumpah melihat sesuatu yang aneh. Permukaan JPED tampak beriak lembut, seperti air di kolam yang terusik. Warnanya juga seolah berubah-ubah, dari kilau jeli leci normal menjadi semburat hijau pucat, lalu kembali lagi. Ia mencoba mengukurnya dengan meteran jahit yang dipinjam dari Mbak Rini (karena meteran dinas sedang dipakai untuk mengukur lingkar pohon beringin keramat). Hasilnya? Tetap tujuh puluh tiga koma delapan meter. Atau mungkin tujuh puluh tiga koma sembilan? Sulit memastikan dalam cahaya redup dan dengan meteran yang baunya seperti kapur barus.
+
+"Ada yang aneh, Pak Bronto?" tanya Purnomo ketika ia mampir membeli siomay untuk menghangatkan diri.
+
+Pak Bronto, sambil dengan ahli menyiram siomay dengan saus kacang, mengangguk pelan. Kumisnya bergoyang. "Oh, jalan itu, Mas Purnomo? Aneh dari sananya. Kadang saya dengar kayak ada yang bersenandung, liriknya nggak jelas, kayak... lagu keroncong tapi dibawain sama kulkas." Ia berhenti sejenak, menatap JPED dengan pandangan menerawang. "Terus ya, Mas, kalau pas gerimis, itu kerikilnya kayak nangis. Keluar air mata kecil-kecil gitu. Pernah saya coba lap pakai tisu, eh tisunya jadi wangi melati."
+
+Purnomo mencatat keterangan Pak Bronto dengan hati-hati di buku catatannya, di bawah judul 'Kesaksian Saksi Mata Potensial (Verifikasi Tingkat Kepercayaan: Rendah Sekali)'. Pak Bronto terkenal di kalangan pegawai Balai Kota sebagai sumber informasi yang kreatif namun jarang akurat. Ia pernah mengklaim melihat Walikota berubah menjadi kapibara saat bulan purnama, sebuah klaim yang sulit dibuktikan maupun disangkal.
+
+Investigasi TIKFET lainnya tidak kalah absurd. Pak Tejo mencoba 'berkomunikasi' dengan JPED menggunakan megafon, membacakan Peraturan Daerah tentang Tata Ruang Kota dengan suara lantang, berharap si trotoar akan 'sadar akan kewajibannya'. Mbak Rini mencoba mengambil sampel kerikil untuk dianalisis di laboratorium (yang ternyata hanya mikroskop mainan milik anaknya), namun kerikil itu seolah 'melompat' dari tangannya setiap kali ia mencoba mengambilnya. Seekor kucing belang tiga misterius, yang oleh Purnomo dijuluki Schrödinger karena kemampuannya untuk muncul dan menghilang secara acak, sering terlihat mondar-mandir di sekitar JPED, kadang duduk tenang di tengah jalan seolah menantang, sebelum lenyap begitu saja saat ada yang mendekat. Kucing itu muncul di hampir setiap foto dokumentasi TIKFET, seringkali dalam pose yang tampak mengejek.
+
+Bu Agni, tidak mau kalah dalam hal solusi inovatif, mengundang seorang konsultan 'Feng Shui Infrastruktur Publik'. Seorang pria bernama Master Ki Joko Lelono Pangaribuan, yang datang dengan jubah batik berkilauan dan membawa kompas yang jarumnya berputar liar di dekat JPED. Setelah melakukan ritual berjalan mundur sambil menaburkan bunga tujuh rupa (yang dibeli dari toko perlengkapan pemakaman), Master Ki Joko menyatakan bahwa JPED mengalami 'ketidakseimbangan energi chi akibat pergeseran lempeng tektonik emosional'. Solusinya? Penyiraman rutin dengan air soda rasa sarsaparilla setiap Selasa Kliwon.
+
+## Ritual Sarsaparilla dan Resonansi Garpu Tala
+
+Maka, pada Selasa Kliwon berikutnya, sebuah upacara khidmat namun membingungkan digelar di tepi JPED. Bu Agni, dengan pakaian serba ungu lavender (warna yang katanya menenangkan energi trotoar), memimpin ritual. Pak Tejo dan Mbak Rini memegang selang yang terhubung ke tangki besar berisi air soda sarsaparilla. Purnomo ditugaskan mendokumentasikan acara dengan kamera ponsel dinas yang lensanya retak. Pak Bronto menutup sementara lapak siomaynya untuk menonton, sambil sesekali menawarkan siomay gratis kepada 'roh penunggu trotoar'. Kucing Schrödinger duduk dengan angkuh di dahan pohon terdekat, mengamati dengan ekspresi bosan.
+
+"Dengan rahmat Yang Maha Kuasa dan restu partikel meteorit Gonggongan Angkasa," Bu Agni memulai pidatonya, suaranya menggema aneh dipantulkan oleh paving blok, "Kami persembahkan elixir penyeimbang chi ini, semoga engkau, wahai Jalur Pejalan Kaki Estetika Dinamis, kembali kepada fitrahmu sebagai infrastruktur yang stabil dan tidak terlalu banyak tingkah!"
+
+Dengan isyarat dramatis, keran tangki dibuka. Air soda sarsaparilla menyembur keluar, membasahi JPED dengan buih kecoklatan yang berbau manis menyengat. Untuk sesaat, tidak terjadi apa-apa. JPED hanya tampak basah dan lengket. Penonton yang terdiri dari beberapa pegawai Balai Kota yang penasaran dan tiga orang turis yang tersesat mulai berbisik-bisik.
+
+Tiba-tiba, permukaan JPED mulai bergetar hebat. Bukan riak lembut seperti yang dilihat Purnomo malam itu, tapi getaran kuat yang membuat kerikil-kerikilnya berdenting satu sama lain. Warna jeli akriliknya berkedip-kedip cepat antara merah, kuning, hijau, seperti lampu disko yang kebingungan. Beberapa orang menjerit kecil. Pak Bronto hampir menjatuhkan panci kukusan siomaynya.
+
+Di tengah kekacauan itu, Purnomo, yang mencoba mengambil gambar close-up getaran aneh itu, tersandung kakinya sendiri. Ia terhuyung ke depan, dan dalam refleks untuk menjaga keseimbangan, tangannya menggapai-gapai udara. Sialnya, garpu tala kesayangannya terlepas dari sakunya, melayang sejenak di udara sebelum jatuh dengan bunyi 'ting!' yang nyaring tepat di tengah-tengah JPED yang sedang bergetar hebat.
+
+Keheningan aneh menyelimuti tempat itu seketika. Getaran hebat JPED mendadak berhenti. Buih sarsaparilla mereda. Garpu tala itu tergeletak diam di atas paving blok yang basah.
+
+Lalu, sesuatu yang lebih aneh terjadi. Dari arah JPED, terdengar suara lembut. Bukan bisikan angin, bukan senandung kulkas seperti kata Pak Bronto. Tapi alunan musik gamelan yang jernih dan merdu, seolah dimainkan oleh orkestra tak kasat mata yang bersembunyi di bawah kerikil. Melodi itu mengalir tenang, memenuhi udara dengan nuansa damai yang kontras dengan aroma sarsaparilla yang masih menguar.
+
+Semua orang terpaku. Bu Agni membuka mulutnya, lalu menutupnya lagi, tampak kehilangan kata-kata (sebuah fenomena langka). Pak Tejo dan Mbak Rini saling pandang, selang air soda terkulai lemas di tangan mereka. Pak Bronto menjatuhkan centong saus kacangnya. Bahkan Kucing Schrödinger tampak mengangkat sebelah alisnya (jika kucing punya alis).
+
+Purnomo, perlahan, melangkah maju dan memungut garpu talanya. Saat ia menyentuhnya, alunan gamelan itu sedikit berubah nadanya, menjadi lebih ceria. Ia mengetukkan garpu tala itu lagi ke lututnya, menghasilkan nada A yang jernih. Musik gamelan dari JPED seolah 'menjawab' dengan nada yang sama, sebelum kembali ke melodi awalnya.
+
+## Harmonisasi Infrastruktur dan Akhir yang Musikal
+
+"Eureka!" pekik Purnomo, sebuah kata yang belum pernah ia ucapkan seumur hidupnya. "Ini bukan masalah energi chi atau lempeng tektonik emosional! Ini... frekuensi!"
+
+Ia menoleh ke Bu Agni, matanya berbinar oleh penemuan yang tak disengaja. "Bu! Meteorit Gonggongan Angkasa itu! Mungkin bubuk mineralnya sensitif terhadap frekuensi tertentu! Garpu tala saya... nada A... entah bagaimana ini menenangkannya! Atau mungkin... memicunya dengan cara yang benar?"
+
+Bu Agni terdiam sejenak, otaknya yang birokratis berputar cepat mencari cara mengubah bencana potensial ini menjadi kemenangan humas. Kilatan pemahaman (atau mungkin oportunisme) muncul di matanya.
+
+"Tentu saja! Frekuensi!" seru Bu Agni, nadanya kembali penuh percaya diri. "Purnomo Kelinci, Anda jenius! Ini bukan anomali, ini fitur! Sebuah terobosan dalam infrastruktur interaktif! JPED kita bukan sekadar jalan setapak, tapi sebuah instrumen musik urban raksasa yang merespon harmoni lingkungan!"
+
+Dalam sekejap, narasi berubah. Kepanikan tergantikan oleh decak kagum (yang dipaksakan). Laporan-laporan aneh sebelumnya kini ditafsirkan ulang: 'gelitikan' adalah 'respon sensorik taktil', jalan yang 'memanjang' adalah 'ilusi optik akibat resonansi harmonik', bisikan adalah 'simfoni subtil alam semesta yang diperkuat oleh matriks kristal meteorit'. Ritual sarsaparilla dengan cepat dilupakan, digantikan oleh rencana pemasangan sensor frekuensi dan pembentukan 'Orkestra Trotoar Kota Gronggong'.
+
+Purnomo Kelinci, dari staf rendahan Bagian Penataan Ulang Hal-Hal Sepele, dipromosikan secara kilat menjadi Kepala Seksi Harmonisasi Infrastruktur Sensitif, sebuah jabatan baru yang diciptakan khusus untuknya. Tugas barunya melibatkan pemilihan repertoar musik gamelan untuk JPED dan memastikan frekuensi garpu tala di seluruh kota selaras. Ia masih membawa garpu tala kakeknya, tapi kini dengan rasa tanggung jawab yang baru.
+
+Pak Bronto Sauru mengklaim siomaynya kini memiliki 'cita rasa surgawi' berkat 'vibrasi positif' dari JPED yang kini selalu berdendang lembut. Penjualannya meroket. Ia bahkan mulai menawarkan menu baru: 'Siomay Gamelan Harmoni'.
+
+JPED menjadi atraksi wisata baru di Gronggong. Orang-orang datang dari jauh hanya untuk berjalan di atas trotoar musikal itu, beberapa bahkan membawa instrumen mereka sendiri, mencoba 'berduet' dengan jalan setapak. Balai Kota Gronggong, untuk pertama kalinya, mendapat liputan positif di media nasional, meskipun sebagian besar artikel masih mempertanyakan kewarasan pemerintah kota.
+
+Dan Kucing Schrödinger? Ia sering terlihat tidur siang dengan nyenyak di atas salah satu paving blok JPED, tepat di titik di mana garpu tala Purnomo pernah jatuh. Paving blok di bawahnya terasa hangat dan memancarkan melodi gamelan yang paling lembut, seolah menyanyikan lagu pengantar tidur khusus untuk si kucing misterius. Misteri mengapa jalan setapak itu berperilaku aneh sejak awal tidak pernah benar-benar terpecahkan secara ilmiah, tetapi tidak ada yang terlalu peduli lagi. Selama musiknya bagus dan tidak ada yang terpeleset, semua orang di Gronggong tampak cukup puas. Setidaknya, sampai proyek infrastruktur aneh berikutnya diresmikan.
+
+---
+**Illustration:** "An absurdly formal ceremony beside a shimmering, jelly-like pathway (JPED) made of colorful pebbles. A stern-looking woman in a bright yellow blazer (Bu Agni) is dramatically pouring brown sarsaparilla soda from a large tank onto the pathway via a hose held by two confused-looking assistants. In the foreground, a meek man in office attire (Purnomo) has accidentally dropped a tuning fork onto the vibrating pathway, causing musical notes (gamelan symbols) to magically emanate from the ground. A chubby street food vendor (Pak Bronto) with a large mustache watches in shock, nearly dropping his dumpling steamer. A mysterious calico cat (Schrödinger) sits smugly on a nearby tree branch, observing the chaos. The scene is chaotic yet strangely harmonious, under a slightly gloomy sky. Style: quirky, detailed cartoon, reminiscent of humorous sci-fi illustrations."

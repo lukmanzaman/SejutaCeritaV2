@@ -1,0 +1,186 @@
+# Perhitungan Dingin di Lereng Mustahil
+
+## Audit di Atap Dunia
+
+Barnabas Pundi bukanlah sosok yang lazim ditemui di ketinggian tujuh ribu meter di atas permukaan laut, apalagi dalam kondisi terjebak badai salju yang melolong seperti sekawanan serigala antargalaksi yang baru saja kehilangan kunci pesawat ruang angkasa mereka. Barnabas adalah seorang Akuntan Senior yang berdedikasi di firma akuntansi ternama, "Pundi, Rugi & Rekan". Kantor firma ini, sebuah bangunan dengan cat krem pudar yang secara arsitektural dirancang untuk memancarkan aura kebosanan maksimal, berlokasi strategis di antara gerai donat 24 jam yang aromanya selalu menggoda iman para pelaku diet, dan sebuah kantor pegadaian yang entah mengapa selalu tampak lebih sibuk dari bursa saham utama. Kehidupan profesional Barnabas berputar di sekitar angka, neraca saldo, dan memastikan dengan obsesif bahwa total kolom debit selalu, tanpa kecuali, sama persis dengan total kolom kredit – sebuah tugas yang ia anggap memiliki keindahan simetris nyaris puitis, meskipun sembilan dari sepuluh orang (dan mungkin juga kucing tetangga) akan menggambarkannya dengan istilah klinis "mati rasa akibat monoton".
+
+Namun, pada momen krusial ini, Barnabas tidak sedang menatap layar spreadsheet yang berpendar kehijauan. Ia tengah menatap pusaran salju putih pekat yang secara efektif mengurangi jarak pandangnya menjadi sekitar tiga meter – jarak yang kurang ideal untuk navigasi, apalagi untuk mengagumi pemandangan yang konon spektakuler. Sambil menggigil hebat, ia memeluk erat benda paling berharga dalam hidupnya, bahkan mungkin mengalahkan nilai afeksinya pada koleksi perangko edisi terbatas Ratu Victoria miliknya: Kalkulator Ilmiah Ultra-Presisi "Numericon Gigantus Z-Alpha". Ini bukan sekadar alat hitung; ini adalah puncak pencapaian teknologi komputasi personal, sebuah simfoni silikon dan logika. Dibungkus casing titanium ringan yang diklaim tahan ledakan nuklir skala kecil (klaim yang Barnabas belum berani uji), dengan layar LCD berpendar biru lembut yang mampu menampilkan empat puluh digit pertama konstanta Pi (meskipun Barnabas, dalam seluruh karirnya, belum pernah menemukan situasi audit yang membutuhkan presisi sedemikian rupa), dan dilengkapi deretan tombol yang memberikan sensasi taktil begitu memuaskan saat ditekan, seolah setiap klik mengirimkan gelombang kepastian matematis ke seluruh penjuru kosmos.
+
+Alasan keberadaan Barnabas di jantung Himalaya, di tengah badai salju yang bahkan mampu membuat yak paling berpengalaman mempertimbangkan kembali rencana keluar rumah untuk sekadar mencari rumput kering, adalah, seperti kebanyakan hal dalam hidup Barnabas, terkait pekerjaan. Lebih spesifik lagi, sebuah memo internal dari Kepala Divisi Audit, Bapak Pranoto. Pak Pranoto adalah seorang pria yang dikenal luas di perusahaan karena interpretasinya yang sangat, sangat literal terhadap setiap kata dalam kebijakan perusahaan, seolah-olah setiap koma dan titik memiliki kekuatan hukum mengikat setara konstitusi negara. Memo tersebut, yang kini terlipat rapi (dan sedikit lembap akibat kondensasi napas gugup Barnabas) di saku jaket gunungnya yang harganya setara dengan gaji tahunan seorang guru honorer, menginstruksikan seluruh karyawan untuk melakukan "uji ketahanan ekstrem terhadap peralatan kantor vital di lingkungan operasional non-standar."
+
+Mayoritas rekan kerja Barnabas menafsirkan memo ini sebagai lampu hijau implisit untuk menumpahkan kopi ke keyboard cadangan yang sudah lama tak terpakai, atau mungkin dengan sengaja menjatuhkan stapler dari ketinggian meja untuk menguji hukum gravitasi (dan kesabaran petugas kebersihan). Namun Barnabas, dengan tingkat dedikasi yang oleh beberapa psikolog mungkin akan diklasifikasikan sebagai obsesif-kompulsif tingkat lanjut, melihat ini sebagai sebuah kesempatan emas. Kesempatan untuk membuktikan, sekali dan untuk selamanya, supremasi absolut Numericon Gigantus Z-Alpha miliknya. Lingkungan operasional non-standar mana yang bisa lebih ekstrem, lebih menantang, lebih *non-standar* daripada puncak salah satu gunung tertinggi di planet Bumi? Logika ini, setidaknya di dalam labirin pemikiran Barnabas yang rapi dan terstruktur, terasa kokoh tak terbantahkan, sekuat teorema Pythagoras.
+
+Maka, dengan semangat membara seorang martir demi ilmu akuntansi, Barnabas mengambil cuti panjang, menguras habis dana pensiun dini yang seharusnya ia gunakan untuk membeli rumah mungil di pinggir kota, dan menginvestasikannya pada seperangkat peralatan pendakian gunung tercanggih (yang sebagian besar fiturnya masih menjadi misteri baginya, terutama benda runcing bernama *ice axe* yang tampak terlalu agresif untuk selera seorang akuntan). Ia juga menyewa seorang pemandu Sherpa lokal bernama Tenzing, seorang pria pendiam dengan tatapan mata setajam elang, yang sayangnya menghilang secara misterius dua hari sebelumnya, tak lama setelah Barnabas mencoba menjelaskan keindahan konsep rekonsiliasi bank menggunakan susunan kerikil dan lumut sebagai alat peraga. Tujuan Barnabas: mencapai Puncak Khumbulun-Gok (nama yang ia pilih secara acak dari peta karena terdengar cukup eksotis dan sulit dieja, sehingga menambah kesan 'ekstrem'), melakukan serangkaian perhitungan kompleks pada Numericon di puncak tersebut (misalnya, menghitung akar pangkat tiga dari nomor seri kalkulatornya sendiri, atau mengkalkulasi rasio emas antara ketinggian puncak dan nomor sepatunya), lalu kembali ke peradaban dengan laporan audit setebal direktori telepon kota metropolitan, yang akan merinci secara rinci kinerja kalkulator kesayangannya dalam kondisi beku yang mematikan.
+
+Badai salju ini, sejujurnya, sama sekali tidak tercantum dalam rencana perjalanan Barnabas yang telah ia susun dalam format spreadsheet Excel dengan kode warna dan formula bersyarat. Badai ini adalah variabel pengganggu, anomali statistik yang merusak keindahan matematis ekspedisinya. Ia tersesat, kedinginan menusuk tulang, dan mulai mencurigai bahwa mungkin, hanya mungkin, interpretasi Pak Pranoto terhadap memo "lingkungan operasional non-standar" itu sedikit kurang... literal. Mungkin Pak Pranoto hanya bermaksud agar ia mencoba menggunakan kalkulator di ruang pendingin kantor, bukan di tengah amukan alam Himalaya.
+
+Sambil menggigil tak terkendali, ia mengeluarkan Numericon dari kantong pelindung berbahan kulit yak sintetis (karena Barnabas juga peduli pada hak-hak hewan, setidaknya secara teoritis). Layar birunya bersinar menantang keganasan badai, sebuah suar harapan digital di tengah keputusasaan Arktik. "Baiklah, Numericon," gumamnya pada alat kesayangannya, jari-jarinya kaku dan nyaris mati rasa karena dingin menusuk. "Mari kita mulai dengan yang sederhana. Hitung probabilitas kita selamat dari situasi ini. Data input: kecepatan angin rata-rata, katakanlah, 120 kilometer per jam; suhu sekitar minus 30 derajat Celsius; visibilitas... yah, mari kita masukkan variabel kualitatif 'sangat mengecewakan'."
+
+Ia mulai menekan tombol-tombol dengan presisi seorang ahli bedah saraf yang sedang melakukan operasi mikro pada seekor lalat buah. Klik, klik, klik. Suara mekanis yang renyah itu terdengar anehnya keras dan nyaring di tengah simfoni raungan angin dan desingan partikel es.
+
+"Mungkin," gumamnya lagi pada dirinya sendiri, "aku harus menambahkan faktor 'ketidakmampuan navigasi personal akut' ke dalam persamaan... Hmm, bagaimana mengkuantifikasinya?"
+
+Tiba-tiba, suara klik-klik tombol kalkulator itu bukan lagi satu-satunya suara artifisial yang memecah keheningan alam liar selain deru angin. Terdengar suara lain. Suara langkah kaki yang berat menapak di salju tebal. Sangat berat. Seperti seseorang sedang menjatuhkan serangkaian lemari es antik berulang kali dari ketinggian sedang.
+
+Barnabas membeku seketika, jarinya melayang ragu di atas tombol fungsi akar kuadrat. Ia menelan ludah dengan susah payah, kerongkongannya terasa seperti menelan bongkahan es kerikil. Perlahan, sangat perlahan, seolah takut mengganggu keseimbangan alam semesta (atau lebih tepatnya, keseimbangan makhluk berat yang sedang mendekat), ia mengangkat kepalanya.
+
+Di tengah pusaran salju yang menari-nari seperti hantu gila, sesosok bayangan masif mulai terbentuk. Sangat masif. Dan sangat... berbulu. Berbulu putih bersih, seolah badai salju itu sendiri telah memutuskan untuk mengambil bentuk fisik, berdiri tegak, dan berjalan-jalan santai. Dua mata kecil berwarna gelap, seperti manik-manik obsidian, menatap lurus ke arahnya dengan ekspresi yang sulit diuraikan. Apakah itu rasa ingin tahu? Kelaparan primitif? Atau mungkin hanya kebosanan eksistensial mendalam yang hanya bisa dipahami oleh makhluk yang memilih untuk menghabiskan hidupnya di ketinggian ekstrem tanpa akses Wi-Fi?
+
+Barnabas Pundi, Akuntan Senior, pencinta fanatik angka presisi, dan penguji ketahanan kalkulator yang terlalu bersemangat, baru saja berhadap-hadapan dengan entitas yang oleh legenda setempat disebut sebagai *Migoi*. Atau, seperti yang lebih dikenal oleh dunia luar melalui laporan-laporan sensasional dan film-film kelas B: Yeti. Sang Manusia Salju yang Menakutkan.
+
+Dan pikiran pertama yang melintas di benak Barnabas yang terstruktur secara matematis bukanlah teriakan panik minta tolong, atau penyesalan mendalam atas pilihan jalur kariernya yang membawanya ke situasi absurd ini. Pikiran pertama yang muncul adalah: "Aku penasaran, berapa kira-kira Indeks Massa Tubuh (IMT) makhluk ini? Pasti jauh di atas skala normal. Perlu penyesuaian pada tabel standar."
+
+## Dialog Dingin dan Fungsi Trigonometri
+
+Makhluk raksasa berbulu itu mengambil satu langkah lagi mendekat, menyebabkan lapisan salju di bawah kakinya yang berukuran seperti dua papan selancar salju yang disatukan berderak protes. Barnabas mencengkeram Numericon-nya lebih erat, seolah-olah kalkulator canggih itu adalah semacam artefak suci yang mampu memancarkan medan gaya pelindung terhadap cakar atau taring (ia berasumsi makhluk itu memiliki keduanya, mungkin dalam jumlah yang tidak efisien secara matematis dan berpotensi asimetris).
+
+"Eh... permisi?" kata Barnabas, suaranya bergetar – lebih karena sengatan udara dingin yang menusuk paru-parunya daripada rasa takut murni, meskipun rasa takut jelas merupakan kontributor signifikan dalam getaran vokalnya saat itu. "Apakah... apakah Anda mungkin memerlukan bantuan? Mungkin petunjuk arah ke... eh... pondok peristirahatan terdekat?" Ia sadar betapa konyol pertanyaannya bahkan saat kata-kata itu keluar dari mulutnya.
+
+Yeti itu memiringkan kepalanya yang besar, sebuah gerakan yang menyebabkan beberapa gumpalan salju berjatuhan dari bahunya yang lebar seperti pintu gudang. Ia mengeluarkan suara geraman rendah dari dalam dadanya, sebuah bunyi yang merupakan persilangan sonik aneh antara mesin pemotong rumput tua yang engkolnya macet dan suara dengkuran kucing raksasa yang sedang bermimpi indah, semuanya diperkuat hingga volume konser rock.
+
+Kemudian, dengan suara serak, dalam, dan berdebu, seolah pita suaranya sudah lama tidak digunakan untuk percakapan yang lebih kompleks daripada menggeram pada angin, Yeti itu berbicara. Dalam Bahasa Indonesia yang cukup fasih, meskipun dengan aksen yang ganjil dan sulit ditempatkan – seperti seseorang yang belajar bahasa secara otodidak dari kaset kursus bahasa rusak yang diputar bersamaan dengan siaran radio gelombang pendek dari stasiun antah berantah. "Pondok? Tidak ada pondok di sekitar sini. Terlalu banyak formulir yang harus diisi untuk mendapatkan izin mendirikan bangunan."
+
+Barnabas ternganga, rahangnya nyaris menyentuh lapisan salju di kakinya. Bukan hanya karena fakta mengejutkan bahwa Yeti ini bisa berbicara dalam bahasanya (dan bahkan memahami konsep birokrasi perizinan), tetapi juga karena keluhan spesifiknya yang terdengar begitu... manusiawi. Begitu penuh kepasrahan terhadap sistem administrasi yang rumit.
+
+"Formulir?" ulang Barnabas, otaknya yang biasanya cepat dalam memproses angka kini berjuang keras untuk memproses realitas absurd di hadapannya.
+
+"Ya. Formulir 7B, Lampiran C, sub-bagian 4: 'Permohonan Pendirian Struktur Non-Permanen di Zona Ketinggian Ekstrim dengan Potensi Dampak Visual Minimal'," kata Yeti itu, nadanya terdengar getir seperti teh pahit yang dibiarkan terlalu lama. "Dan jangan membuatku mulai membahas tentang perhitungan pajak properti hipotetis berdasarkan nilai apresiasi lanskap... Itu mimpi buruk logaritmik." Ia menghela napas panjang, kepulan uap tebal membubung dari lubang hidungnya yang besar dan gelap. "Tapi sudahlah, bukan itu intinya. Aku penasaran... Apa... benda berkilau itu?"
+
+Yeti itu menunjuk dengan jari telunjuknya yang tebal dan berbulu lebat – jari yang ukurannya mungkin setara dengan lengan bawah Barnabas – ke arah Numericon Gigantus Z-Alpha yang masih digenggam erat oleh sang akuntan.
+
+"Oh, ini?" Seketika, Barnabas merasa sedikit lebih rileks. Berbicara tentang kalkulator adalah zona nyamannya, benteng pertahanan terakhirnya di dunia yang penuh ketidakpastian (dan makhluk kriptozoologi yang mengeluhkan birokrasi). "Ini adalah Kalkulator Ilmiah Ultra-Presisi Numericon Gigantus Z-Alpha. Model paling mutakhir. Dilengkapi prosesor kuantum-ganda untuk perhitungan probabilistik tingkat lanjut, casing titanium kelas luar angkasa yang tahan suhu hingga minus 200 Celsius, dan..." ia sengaja berhenti sejenak untuk membangun efek dramatis, "...kapasitas memori internal yang sanggup menyimpan hingga 500 konstanta fisika fundamental alam semesta!"
+
+Mata kecil Yeti itu, yang tadinya tampak sayu, kini sedikit melebar karena minat yang tulus. "Konstanta? Maksudmu... seperti... konstanta gravitasi universal? Konstanta Planck?"
+
+"Tentu saja!" seru Barnabas, antusiasmenya kini benar-benar mengalahkan sisa-sisa rasa takutnya. Api semangat seorang geek teknologi telah tersulut. "Dan konstanta Boltzmann, bilangan Avogadro, bahkan konstanta struktur halus! Semuanya sudah terprogram dari pabrik. Sangat berguna untuk... yah, jujur saja, saya belum menemukan kegunaan praktisnya di sini di puncak gunung ini, tapi secara teoritis, ini sangat mengesankan, bukan?"
+
+Yeti itu maju selangkah lagi, kini cukup dekat hingga Barnabas bisa mencium aroma samar lumut basah yang khas, bercampur dengan sesuatu yang anehnya mirip bau ozon setelah badai petir. "Bisakah... bisakah benda itu menghitung... fungsi *kosinus*?"
+
+Barnabas mengerjap beberapa kali, memastikan ia tidak salah dengar di tengah deru angin. "Kosinus? Tentu saja bisa! Dengan mudah! Sinus, kosinus, tangen, kotangen, sekan, kosekan. Bahkan fungsi trigonometri hiperbolik! Apakah Anda... eh... sedang menghadapi masalah yang melibatkan perhitungan sudut?"
+
+Yeti itu mengangguk dengan sungguh-sungguh, bulu-bulu di dagunya bergoyang. "Ya, ada sedikit masalah... teknis. Aku sedang mencoba menentukan sudut luncur optimal untuk melempar bola salju raksasa agar bisa mendarat tepat di puncak tebing seberang sana," ia menunjuk ke arah formasi batu yang samar terlihat di kejauhan, "tanpa secara tidak sengaja memicu longsoran salju kecil yang selalu mengganggu tidur siangku. Aku sudah mencoba menggunakan metode perkiraan visual dan hukum rata-rata, tapi hasilnya seringkali tidak konsisten. Sangat membuat frustrasi."
+
+Barnabas mendapati dirinya benar-benar terserap ke dalam masalah praktis yang dihadapi Yeti tersebut. Ini adalah tantangan matematis yang menarik! "Ah, ya, masalah klasik proyektil dalam medan gravitasi non-uniform dengan hambatan udara signifikan yang dipengaruhi oleh kepadatan partikel es atmosferik... Sangat menarik! Apakah Anda sudah memperhitungkan Efek Coriolis dalam kalkulasi Anda?"
+
+"Efek... apa?" tanya Yeti itu, dahinya yang berbulu mengerut bingung.
+
+"Efek Coriolis. Akibat rotasi planet Bumi," jelas Barnabas dengan sabar, secara naluriah mengeluarkan pensil mekanik 0.5mm favoritnya dari saku jaket bagian dalam (ia selalu membawa setidaknya tiga pensil cadangan untuk situasi audit darurat). "Meskipun harus diakui, pada ketinggian ini dan untuk jarak lemparan yang relatif pendek, pengaruhnya mungkin bisa diabaikan, tapi untuk mencapai tingkat presisi absolut..."
+
+Ia mulai membuat sketsa diagram vektor dan lintasan parabola di selembar kertas tahan air yang selalu dibawanya di dalam buku catatannya – sebuah kebiasaan dari seminar "Audit Lapangan dalam Kondisi Cuaca Buruk". Yeti itu membungkuk dengan hati-hati untuk melihat lebih dekat, napasnya yang hangat menciptakan kabut kecil sementara di atas permukaan kertas.
+
+"Jadi," kata Barnabas, menunjuk diagramnya dengan ujung pensil, "jika kita asumsikan kecepatan awal lemparan (v₀) dapat Anda kontrol agar konstan, dan sudut elevasi lemparan (θ) adalah variabel yang ingin kita optimalkan, dengan target ketinggian vertikal (y) dan jarak horizontal (x) yang sudah diketahui, kita bisa menggunakan serangkaian persamaan gerak parabola yang dimodifikasi untuk..."
+
+Selama dua puluh menit berikutnya, sebuah pemandangan yang sureal dan mungkin unik dalam sejarah pertemuan antarspesies terjadi. Di tengah amukan badai salju Himalaya yang menderu tanpa henti, seorang akuntan manusia yang canggung secara sosial dan seekor Yeti yang ternyata memiliki ketertarikan pada matematika terapan, terlibat dalam diskusi mendalam tentang prinsip-prinsip trigonometri dan fisika dasar. Barnabas dengan sabar menjelaskan konsep dekomposisi vektor, komponen kecepatan horizontal dan vertikal yang independen (dalam vakum ideal), sementara Yeti – yang memperkenalkan dirinya sebagai Gregorius ("Itu nama panggilan saja, tentu saja. Nama asli saya terlalu panjang untuk diucapkan lidah manusia dan melibatkan serangkaian bunyi klik lidah kompleks yang membutuhkan pelatihan khusus") – mengajukan pertanyaan-pertanyaan yang mengejutkan cerdasnya tentang pengaruh variabel angin tak terduga dan variasi kepadatan salju pada lintasan proyektil.
+
+"Luar biasa! Sungguh menakjubkan!" seru Gregorius dengan kekaguman yang tulus ketika Barnabas mendemonstrasikan cara menggunakan fungsi `COS` pada layar biru Numericon. "Selama ini aku hanya mengandalkan perbandingan sisi-sisi segitiga siku-siku imajiner yang aku ukir di dinding es gua tempat tinggalku menggunakan cakarku. Metode ini... jauh lebih efisien! Dan tidak membuat dinding guaku penuh coretan!"
+
+"Tentu saja!" kata Barnabas dengan nada bangga, merasa seperti seorang guru yang berhasil mencerahkan muridnya yang paling berbakat. "Itulah keindahan sejati dari matematika terapan yang didukung oleh keajaiban teknologi komputasi modern!"
+
+Namun, tepat ketika Barnabas sedang bersemangat menjelaskan penggunaan fungsi `ARCTAN` (arc tangent) untuk menghitung sudut balik lintasan secara presisi, sebuah bunyi 'bip' pelan dan bernada sedih terdengar dari Numericon Gigantus Z-Alpha. Sebuah ikon baterai kecil di sudut kanan atas layar mulai berkedip-kedip dengan warna merah yang mengkhawatirkan.
+
+"Oh, tidak," bisik Barnabas, wajahnya yang tadi memerah karena antusiasme kini berubah pucat pasi seperti salju di sekelilingnya.
+
+"Ada masalah apa?" tanya Gregorius, menghentikan sejenak kekagumannya pada keajaiban fungsi trigonometri invers.
+
+"Baterainya... daya baterainya hampir habis!" seru Barnabas dengan nada panik yang nyaris histeris. "Suhu dingin ekstrem ini pasti menguras energinya jauh lebih cepat dari spesifikasi teknisnya! Laporan auditku! Uji ketahananku! Semuanya akan sia-sia!"
+
+Gregorius tampak bingung dengan kepanikan mendadak rekannya. "Baterai? Jadi benda canggih itu perlu... semacam... *jus* energi?"
+
+"Energi! Listrik! Tenaga!" kata Barnabas dengan frustrasi yang meluap. "Dan aku tidak membawa pengisi daya cadangan! Aku benar-benar berpikir baterai lithium-ion-polimer-super-duper-dengan-nanoteknologi-terbaru ini akan bertahan setidaknya selama seminggu penuh dalam kondisi apa pun!"
+
+Tepat pada saat genting itu, suara gemuruh rendah dan berat terdengar dari lereng gunung di atas mereka. Suara itu berbeda dari raungan angin atau geraman percakapan Gregorius. Itu adalah suara khas salju dalam jumlah besar yang mulai kehilangan cengkeramannya pada gravitasi. Longsoran salju kecil – mungkin dipicu oleh getaran langkah kaki Gregorius, atau mungkin oleh frekuensi tinggi suara klik tombol kalkulator Barnabas, atau mungkin hanya karena hukum probabilitas longsoran salju Himalaya yang terkenal kejam dan tidak pandang bulu – mulai bergerak turun.
+
+"Ah," kata Gregorius dengan nada datar yang anehnya tenang. "Itu dia. Tepat seperti yang kubilang. Gangguan tidur siang yang sangat menyebalkan."
+
+Namun, 'gangguan' kecil itu tampaknya memiliki lintasan yang mengarah langsung ke tempat mereka berdua sedang berdiri, berdebat tentang trigonometri.
+
+## Probabilitas dan Tepung Roti
+
+"Kita harus segera bergerak dari sini!" teriak Barnabas, matanya membelalak ngeri saat menyaksikan dinding salju putih yang bergolak mulai meluncur turun lereng dengan kecepatan yang mengkhawatirkan.
+
+"Bergerak ke mana tepatnya?" tanya Gregorius dengan ketenangan yang dalam situasi ini terasa sangat menjengkelkan bagi Barnabas. "Jika kita bergerak ke kiri, ada jurang curam yang kedalamannya tidak terdefinisi secara visual. Jika ke kanan, ada dinding es vertikal yang licin dan tidak menawarkan pijakan. Jika kita mundur, kita hanya akan menempatkan diri kita tepat di jalur utama longsoran yang tampaknya lebih besar di belakang yang ini." Analisis situasinya cepat, akurat, dan sangat tidak membantu.
+
+Barnabas memutar kepalanya dengan panik, matanya menyapu lingkungan sekitar yang serba putih dan mengancam. Gregorius benar. Mereka terjebak di semacam ceruk atau platform kecil di lereng gunung, dengan pilihan evakuasi yang sangat terbatas dan seluruhnya tampak sangat tidak menarik dari sudut pandang kelangsungan hidup. Salju yang longsor kini semakin dekat, membawa serta gemuruh yang semakin keras dan getaran yang terasa hingga ke sol sepatu bot gunungnya.
+
+"Pikir, Barnabas, pikir! Gunakan otak akuntanmu!" dia memarahi dirinya sendiri dalam hati, sambil secara naluriah mencengkeram Numericon yang sekarat itu seolah memegang jimat keberuntungan. Kalkulatornya! Mungkin, hanya mungkin, ada fungsi tersembunyi yang bisa membantu? Ia mulai menelusuri menu-menu pada layar yang mulai meredup dengan jari-jari yang gemetar karena kombinasi dingin dan adrenalin. Konversi mata uang asing? Tidak relevan. Tabel periodik unsur kimia? Sama sekali tidak berguna, kecuali longsoran itu terbuat dari plutonium. Daftar konstanta fisika fundamental? Hanya akan berguna jika mengetahui massa pasti sebuah elektron bisa secara ajaib menghentikan ribuan ton salju yang meluncur.
+
+Indikator baterai berkedip semakin putus asa. Tinggal beberapa titik persentase terakhir. Harapan menipis secepat daya baterai.
+
+Lalu, matanya terpaku pada sebuah tombol yang aneh, tombol yang belum pernah ia perhatikan sebelumnya, apalagi berani menekannya. Tombol itu terletak agak terpisah di sudut kanan bawah papan ketik, jauh dari tombol-tombol numerik dan ilmiah yang familiar. Label di atasnya ditulis dengan huruf kecil yang tampak tidak pada tempatnya, hampir seperti afterthought: "Prob. Ker. Tep. Roti Spon."
+
+"Probabilitas... Keruntuhan... Tepung Roti... Spontan?" Barnabas membacanya keras-keras dengan nada tak percaya bercampur putus asa. "Apa-apaan ini? Fitur macam apa ini?" Ia samar-samar ingat pernah membaca sepintas tentang fitur obskur ini dalam manual pengguna Numericon setebal 800 halaman yang ia lahap dalam satu malam (sebagai bacaan ringan sebelum tidur). Saat itu, ia mengabaikannya sebagai semacam lelucon Paskah (Easter Egg) yang disisipkan oleh para insinyur perangkat lunak yang mungkin terlalu banyak minum kopi, atau kemungkinan lain adalah kesalahan penerjemahan yang fatal dari bahasa Mandarin teknis. Manual itu mendeskripsikannya dengan kalimat bombastis sebagai "fungsi komputasi eksperimental yang dirancang untuk memodelkan kejadian stokastik tingkat lanjut dalam sistem kompleks menggunakan analogi perilaku partikel subatomik dalam matriks karbohidrat terstruktur secara acak". Saat membacanya dulu, Barnabas menganggapnya sebagai omong kosong puitis yang tidak memiliki aplikasi praktis di dunia nyata akuntansi.
+
+"Tepung roti?" tanya Gregorius, hidungnya yang besar bergerak-gerak mengendus udara dingin, seolah-olah tiba-tiba mendeteksi aroma roti panggang segar yang mustahil ada di sana. "Apakah... apakah fitur itu ada hubungannya dengan makanan? Aku agak lapar sebenarnya."
+
+"Aku tidak tahu sama sekali!" seru Barnabas dengan suara melengking karena panik. Longsoran salju itu sekarang hanya berjarak mungkin seratus meter, tampak seperti gelombang tsunami putih raksasa yang siap menelan mereka bulat-bulat. "Tapi ini satu-satunya tombol yang fungsinya tidak jelas dan terdengar aneh! Mungkin... mungkin ini semacam algoritma prediksi pola acak? Mungkin bisa memprediksi sesuatu... apa saja?"
+
+Ia ragu-ragu sejenak. Menekan tombol misterius berlabel aneh pada sebuah kalkulator super canggih yang baterainya hampir habis total saat nyawa terancam oleh longsoran salju bukanlah strategi manajemen risiko yang diajarkan dalam seminar akuntansi mana pun. Tapi di titik ini, pilihan rasional sudah habis. Hanya tersisa pilihan absurd.
+
+Dengan doa singkat yang ditujukan kepada Santo Matius (pelindung para akuntan) dan mungkin juga kepada dewa angka acak, Barnabas Pundi, dengan jari gemetar, menekan tombol berlabel "Prob. Ker. Tep. Roti Spon."
+
+Layar Numericon berkedip-kedip liar selama beberapa detik. Angka-angka, simbol-simbol aneh yang tidak dikenali Barnabas, dan grafik garis acak menari-nari kacau di permukaan LCD biru. Bunyi 'bip' peringatan baterai lemah semakin cepat dan panik, seperti detak jantung mesin yang sekarat. Ikon baterai kini hanya menunjukkan satu batang tipis berwarna merah menyala: 1%.
+
+Tiba-tiba, layar menjadi gelap total sesaat, lalu menyala kembali untuk terakhir kalinya, menampilkan satu pesan tunggal dalam huruf kapital besar yang jelas:
+
+`PERGESERAN PROBABILITAS LOKAL SIGNIFIKAN TERDETEKSI. SARAN TINDAKAN OPTIMAL: MENGHINDAR SEGERA 3.7 METER KE ARAH JAM 2 RELATIF DARI POSISI SAAT INI. SEKARANG.`
+
+Dan kemudian, dengan desisan elektronik terakhir yang menyedihkan, layar itu mati total. Baterai Numericon Gigantus Z-Alpha telah menyerah pada dingin dan perhitungan probabilitas tepung roti yang misterius.
+
+"Apa katanya? Apa yang tertulis di sana?" desak Gregorius, melihat layar yang kini hitam pekat.
+
+"Katanya... menghindar! 3.7 meter! Ke arah jam dua!" teriak Barnabas, tanpa membuang waktu sedetik pun untuk berpikir rasional. Ia tidak tahu pasti di mana arah jam dua dalam kondisi badai salju seperti ini, tapi ia menunjuk secara instingtif ke arah kanan sedikit dari jalur utama longsoran. "Ke sana! Cepat!"
+
+Ia mulai berlari, atau lebih tepatnya, terseok-seok dan terhuyung-huyung menembus salju tebal setinggi lutut ke arah yang ia tunjuk secara acak. Gregorius, setelah ragu sejenak dan mungkin mempertimbangkan kembali keandalan teknologi manusia yang bergantung pada 'jus', mengangkat bahunya (sebuah gerakan seismik kecil yang melibatkan banyak pergeseran lapisan bulu tebal) dan mengikutinya dengan langkah-langkah panjangnya yang tampak kikuk namun ternyata sangat cepat.
+
+Mereka baru saja berhasil mencapai jarak sekitar empat meter – cukup dekat dengan angka 3.7 meter yang disarankan – dari tempat mereka berdiri beberapa detik sebelumnya ketika longsoran salju itu menghantam titik tersebut dengan kekuatan dahsyat. Salju, es, dan bebatuan kecil menderu melewati lokasi awal mereka, mengisinya dengan massa putih yang bergolak dan ganas. Beberapa bongkahan es seukuran mobil sedan kecil meluncur liar melewati mereka, cukup dekat hingga mereka bisa merasakan hembusan angin dingin dan semprotan bubuk salju halus dari lintasannya.
+
+Setelah beberapa saat yang terasa seperti keabadian yang membekukan, gemuruh perlahan mereda, menyisakan keheningan yang nyaris memekakkan telinga setelah hiruk-pikuk sebelumnya. Mereka berdiri di tepi jalur longsoran yang baru terbentuk, terengah-engah, seluruh tubuh tertutup lapisan tipis bubuk salju halus, tetapi secara ajaib dan statistik tidak mungkin, sama sekali tidak terluka.
+
+Barnabas menatap Numericon yang kini menjadi seonggok titanium mati di tangannya, lalu ke jalur longsoran yang menganga, lalu ke Gregorius yang sedang membersihkan salju dari alisnya yang tebal. "Itu... itu benar-benar berhasil?" bisiknya tak percaya.
+
+Gregorius menggaruk kepalanya yang berbulu dengan salah satu cakarnya yang besar. "Aku masih tidak mengerti bagian tentang tepung roti itu, tapi harus kuakui, angka 3.7 meter itu sangat spesifik dan akurat. Kalkulatormu itu... cukup bagus juga ternyata."
+
+"Bagus?" seru Barnabas, campuran antara kelegaan yang luar biasa, ketakjuban murni pada teknologi absurd, dan kekesalan akut karena baterainya habis pada momen paling krusial, kini meluap dalam dirinya seperti neraca yang tidak seimbang. "Ini bukan sekadar bagus! Ini... ini secara acak kuantum probabilistik menyelamatkan nyawa kita berdua! Aku harus mencantumkan ini secara detail di laporan uji ketahananku! Ini akan merevolusi bidang manajemen risiko!"
+
+Namun, momen perayaan dan realisasi ilmiahnya yang mendadak itu terganggu oleh suara dengung mekanis yang semakin keras terdengar dari langit di atas mereka. Suara itu jelas bukan suara angin atau sisa-sisa longsoran. Itu adalah suara baling-baling helikopter yang berputar cepat.
+
+## Penyelamatan yang Meragukan dan Souvenir Berbulu
+
+Sebuah helikopter berwarna oranye terang yang mencolok – warna korporat resmi "Pundi, Rugi & Rekan" – muncul menembus lapisan awan salju, berjuang keras melawan hembusan angin gunung yang ganas. Logo perusahaan terpampang dengan bangga (dan sedikit ironis mengingat situasi) di sisinya, di bawah tulisan: "Divisi Penyelamatan Karyawan Darurat (dan Pengambilan Aset Perusahaan Bernilai Tinggi)". Pintu samping helikopter itu terbuka, dan sesosok pria berjas rapi (yang tampak sangat tidak nyaman dan kedinginan di lingkungan ekstrem tersebut) melambai-lambaikan tangannya dengan panik.
+
+"Barnabas! Barnabas Pundi! Apakah itu benar Anda?" teriak suara yang diperkuat oleh megafon, suaranya terdistorsi oleh angin dan mungkin juga oleh kepanikan si pembicara. "Pak Pranoto di kantor pusat sangat khawatir tentang kondisi Numericon Gigantus Z-Alpha!"
+
+Barnabas mendesah pelan. Tentu saja, prioritas utama mereka adalah kalkulatornya, bukan nyawa akuntan seniornya yang nyaris terkubur longsoran salju. Logika korporat memang terkadang lebih dingin dari puncak Himalaya.
+
+Helikopter perlahan-lahan turun lebih rendah, hembusan angin dari baling-balingnya menerbangkan salju ke segala arah, menciptakan badai mini buatan manusia. Sebuah tangga tali diturunkan dari pintu yang terbuka, bergoyang-goyang ditiup angin.
+
+"Naiklah segera, Pundi!" teriak pria berjas itu lagi melalui megafon. "Dan tolong pastikan aset perusahaan itu aman dan tidak tergores!"
+
+Barnabas menoleh ke arah Gregorius. Yeti itu tampak sedikit murung, mungkin menyadari bahwa sesi belajar trigonometrinya yang menarik akan segera berakhir.
+
+"Yah," kata Barnabas dengan nada canggung, merasa sedikit bersalah karena harus meninggalkan teman barunya yang berbulu. "Sepertinya ini adalah titik perpisahan kita."
+
+Gregorius mengangguk pelan, ekspresinya sulit dibaca di balik lapisan bulu tebal. "Senang bisa berdiskusi tentang keindahan fungsi trigonometri denganmu, Manusia Kalkulator." Ia melirik sedih ke arah Numericon yang mati dan gelap di tangan Barnabas. "Sayang sekali benda canggih itu... kehabisan *jus* energinya."
+
+Tiba-tiba, sebuah ide cemerlang (atau setidaknya, ide yang cukup baik dalam situasi ini) melintas di benak Barnabas. Ia merogoh saku jaketnya yang lain dan mengeluarkan kalkulator cadangannya – sebuah model standar, murah meriah, "Angka Biasa 101" yang biasa ia bawa untuk keadaan darurat tingkat rendah (seperti menghitung pembagian tagihan makan siang dengan rekan kerja yang pelit). Kalkulator ini tidak memiliki layar biru berpendar, casing titanium anti-badai, atau tombol probabilitas tepung roti yang misterius, tetapi ia memiliki fungsi-fungsi aritmatika dasar dan, yang terpenting, baterai bertenaga surya kecil yang masih berfungsi meskipun cahaya matahari sedang tertutup awan badai.
+
+"Ini," kata Barnabas, menyodorkan kalkulator kecil berwarna abu-abu itu kepada Gregorius. "Mungkin tidak secanggih atau sekeren yang tadi, tapi yang ini bisa menghitung kosinus dengan cukup baik. Dan bagian terbaiknya, ia tidak perlu *jus*."
+
+Mata kecil Gregorius berbinar seperti anak kecil yang baru diberi mainan baru. Ia menerima kalkulator kecil itu dengan hati-hati menggunakan jari-jarinya yang besar dan tebal, memperlakukannya seolah-olah itu adalah artefak berharga. "Terima kasih banyak, Manusia Kalkulator! Ini... ini sungguh hadiah yang sangat berarti!" Ia segera mulai menekan tombol-tombol dengan penuh minat dan konsentrasi. "Lihat! Ada tombol persen (%)! Aku selalu bertanya-tanya bagaimana cara menghitung persentase kerontokan bulu musiman di punggungku secara akurat untuk keperluan statistik pribadi!"
+
+"Pundi! Cepatlah naik! Angin semakin kencang!" teriak suara dari helikopter, kini terdengar lebih mendesak.
+
+Barnabas mengangguk sekali lagi pada Gregorius. "Semoga sukses dengan semua perhitunganmu. Jaga dirimu."
+
+Ia meraih tangga tali yang bergoyang dan mulai memanjat naik dengan susah payah, Numericon Gigantus Z-Alpha yang berharga (meskipun kini tak bernyawa) terselip aman di dalam jaketnya, dekat dengan jantungnya. Saat helikopter mulai naik perlahan, ia melihat ke bawah untuk terakhir kalinya. Gregorius berdiri di sana, di tengah hamparan salju putih, melambai dengan satu tangan besarnya yang berbulu, sementara tangan lainnya sibuk menekan tombol-tombol kalkulator bertenaga surya barunya, tampak benar-benar tenggelam dalam kebahagiaan matematis sederhana.
+
+Di dalam kabin helikopter yang berisik, pria berjas (yang memperkenalkan dirinya sebagai Budi Santoso dari Departemen Manajemen Risiko Aset dan Pengendalian Kerugian Korporat) segera mengambil alih Numericon dari tangan Barnabas yang membeku. "Syukurlah aset ini aman," katanya dengan napas lega yang berlebihan. "Pak Pranoto di kantor hampir mengalami serangan panik ringan tadi. Beliau bilang biaya penggantian benda ini setara dengan anggaran operasional kantin perusahaan selama tiga bulan penuh."
+
+Budi kemudian menatap Barnabas dengan tatapan curiga bercampur kebingungan. "Laporan Anda nanti harus sangat detail dan faktual, Pundi. Pak Pranoto ingin tahu persis bagaimana kinerja kalkulator ini dalam menghadapi kondisi operasional ekstrem yang sesungguhnya. Dan tolong, demi kredibilitas laporan, jangan masukkan bagian tentang... eh... percakapan Anda dengan... penduduk lokal berbulu besar tadi. Itu akan membuat laporan terlihat tidak profesional dan cenderung... imajinatif."
+
+Barnabas hanya tersenyum tipis, senyum seseorang yang baru saja mengalami petualangan paling absurd dalam hidupnya. Dia tahu laporannya nanti akan menjadi sebuah epik akuntansi. Sebuah laporan rinci tentang bagaimana sebuah kalkulator canggih, dengan fungsi tersembunyi bernama 'Probabilitas Keruntuhan Tepung Roti Spontan' yang terdengar seperti lelucon, telah secara harfiah menyelamatkan nyawanya dari longsoran salju di atap dunia, dengan sedikit bantuan tak terduga dari seekor Yeti yang ternyata memiliki hasrat terpendam pada trigonometri. Pak Pranoto mungkin tidak akan pernah mempercayainya seratus persen, mungkin akan menganggapnya sebagai efek samping dari hipotermia atau halusinasi ketinggian. Tapi Barnabas tahu kebenarannya. Dan kebenaran, seperti halnya nilai konstanta Pi, seringkali jauh lebih aneh, lebih kompleks, dan lebih tidak terduga daripada yang terlihat di permukaan spreadsheet yang rapi.
+
+Ia bersandar di kursinya yang dingin, membiarkan deru monoton helikopter membawanya kembali ke peradaban, kembali ke dunia angka-angka yang tertata rapi, neraca saldo, dan laporan keuangan kuartalan. Namun, sebagian kecil dari jiwanya terasa tertinggal di lereng gunung yang sunyi itu, bertanya-tanya apakah Gregorius sudah berhasil menghitung sudut lemparan bola salju yang sempurna. Dan sejujurnya, ia tidak sabar menunggu Numericon kesayangannya diisi ulang dayanya, hanya untuk bisa mencoba menekan tombol tepung roti misterius itu sekali lagi. Siapa tahu, mungkin kali ini kalkulator itu bisa memprediksi harga saham teknologi minggu depan, atau hasil pertandingan lotre nasional berikutnya. Matematika, bagaimanapun juga, adalah bahasa alam semesta, penuh dengan kemungkinan tak terbatas dan, tampaknya, sedikit humor absurd.
+
+---
+**Illustration:** "A fluffy white Yeti named Gregorius with surprisingly intelligent small eyes, looking utterly fascinated while carefully pressing buttons on a small, standard solar-powered calculator. He's standing amidst a snowy, windswept Himalayan landscape. Nearby, a nerdy-looking accountant in full, slightly-too-expensive mountain gear (Barnabas Pundi) is awkwardly climbing a rope ladder dangling from an orange corporate helicopter hovering above. The accountant clutches a dead, high-tech calculator protectively. The overall mood is absurdly calm despite the precarious situation. Style: Whimsical, slightly cartoonish, detailed."

@@ -1,0 +1,50 @@
+# Insiden Oranye di Arena Renyah Mentah
+
+## Gong Pembuka dan Aroma Kebingungan
+
+Aula Serbaguna Kelurahan Mekar Jaya Selatan biasanya hanya ramai saat pembagian sembako atau senam lansia yang antusiasmenya kadang melebihi kapasitas sound system kelurahan. Namun hari ini, suasananya berbeda. Spanduk kain murahan bertuliskan "Kontes Inovasi Kuliner Nusantara-Nipon Tahunan ke-7: Harmoni Renyah dan Mentah!" tergantung sedikit miring di atas panggung reyot. Udara dipenuhi aroma campuran minyak goreng panas, cuka beras, dan sesuatu yang samar-samar seperti ambisi yang salah tempat.
+
+Di satu sudut, Bimo Klepon, pria paruh baya dengan kumis melintang yang getarannya bisa digunakan untuk mengukur skala Richter lokal, sedang menatap nanar tumpukan kerupuk udang Sidoarjo kesayangannya. Baginya, kerupuk bukan sekadar makanan pendamping, melainkan puncak peradaban kuliner, artefak kerenyahan yang sempurna. Ide mencampurnya dengan ikan mentah terasa seperti menyuruh Mona Lisa memakai kacamata badut dan kumis palsu. Ia ada di sini bukan karena keinginan, melainkan karena kesalahpahaman birokratis tingkat tinggi yang melibatkan formulir pendaftaran lomba mancing yang tertukar dengan formulir kontes ini di kantor kelurahan. Protesnya hanya dijawab dengan ancaman denda keterlambatan pengembalian formulir yang nominalnya cukup untuk membeli pabrik kerupuk kecil.
+
+Di sudut lain, berdiri Chef Kenzo "Kenny" Watanabe, dengan seragam koki seputih salju Fuji dan rambut ditata J-Pop tahun 90-an yang menentang gravitasi. Kenny adalah maestro fusion kuliner yang baru pindah ke Mekar Jaya Selatan setelah insiden "Sup Miso Rasa Durian" yang membuatnya di-blacklist dari tiga prefektur di Jepang. Baginya, kontes ini adalah panggung penebusan. "Kerupuk," gumamnya pada asistennya yang tampak lelah, seorang pemuda bernama Dodo yang sepertinya sudah pasrah pada nasib, "adalah kanvas tekstural yang belum terjamah! Bayangkan, Dodo-san! *Crunch* bertemu *umami*! Ledakan paradoks di palatum!" Dodo hanya mengangguk pelan, diam-diam bertanya-tanya apakah lowongan kerja sebagai petugas kebersihan stasiun kereta api masih terbuka.
+
+Kontes ini adalah gagasan brilian (atau setidaknya, dianggap brilian oleh penggagasnya) dari Departemen Urusan Makanan Ringan dan Lauk Pauk Internasional (DUMRLPI), sebuah badan pemerintah yang eksistensinya sama membingungkannya dengan tujuan kontes itu sendiri. Dan juri tunggalnya adalah perwujudan birokrasi itu sendiri: Pak Broto Pranoto.
+
+## Opera Sabotase dan Simfoni Kepanikan
+
+Pak Broto Pranoto, seorang pria dengan setelan safari krem yang sedikit kekecilan dan dasi oranye terang yang menyilaukan, naik ke panggung. Dasi itu bukan sekadar aksesori; itu adalah Pernyataan. Sejak muda, Pak Broto memiliki afinitas mendalam terhadap warna oranye, sebuah obsesi yang berakar dari kenangan masa kecilnya saat dihadiahi jeruk sunkist oleh pamannya yang pelaut (sebuah peristiwa yang detailnya sering ia ceritakan dalam rapat-rapat panjang yang membuat koleganya mempertanyakan pilihan karier mereka). Obsesinya ini bahkan tertuang dalam standar operasional prosedur DUMRLPI Bab III Ayat 7b tentang "Estetika Warna Pangan Berstandar Nasional", yang secara kebetulan didominasi oleh berbagai gradasi oranye.
+
+"Selamat pagi, para inovator kuliner!" suara Pak Broto datar seperti kerupuk melempem. "Hari ini, kita akan menyaksikan... eh... persilangan budaya gastronomi yang... sesuai dengan arahan strategis DUMRLPI tahun fiskal ini. Ingat, penilaian akan didasarkan pada... kriteria yang telah ditetapkan." Ia lalu membacakan daftar kriteria selama lima belas menit yang terasa seperti tiga abad, sebagian besar berisi jargon birokrasi seperti "sinergitas tekstural", "optimalisasi presentasi lintas-budaya", dan "tingkat kerenyahan terukur sesuai standar ISO 9001:KR". Tidak ada satu pun kata 'lezat' atau 'enak' disebut.
+
+Saat kontes dimulai, kedua kubu langsung beraksi dengan gaya kontras. Kenny bergerak seperti penari kabuki yang kesurupan, mengiris salmon dengan presisi milimeter, mencampur adonan kerupuk dengan bubuk wasabi ("Untuk *kick* subversif!"), dan menggulung maki sushi yang isinya bukan nasi, melainkan remahan kerupuk bawang. "Ini revolusi, Dodo-san! Kita akan menciptakan 'Krupuk-maki de la Fusion'!" serunya. Dodo hanya bisa menyiapkan alat pemadam api kecil, berjaga-jaga.
+
+Sementara itu, Bimo dilanda kepanikan eksistensial versi penggemar kerupuk. Bagaimana ia bisa 'mengharmonisasikan' kesempurnaan renyah kerupuk udangnya dengan... *lendir* ikan mentah? Ia mencoba menempelkan seiris tipis sashimi tuna ke kerupuknya. Kerupuk itu tampak 'tersinggung', menyerap kelembaban ikan dan menjadi lembek seketika. Bimo hampir menangis. Dalam keputusasaan, ia memutuskan untuk mempertahankan kemurnian kerupuknya. Ia hanya akan menggoreng kerupuk udang terbaiknya. Mungkin, pikirnya, Pak Broto akan menghargai kejujuran klasiknya.
+
+Namun, alam semesta punya rencana lain. Atau lebih tepatnya, kabel listrik di Kelurahan Mekar Jaya Selatan punya reputasi buruk. Tepat saat Bimo memasukkan kerupuk terakhirnya ke wajan, listrik padam sekejap, lalu menyala lagi dengan lonjakan daya yang membuat mesin penggoreng otomatisnya mengeluarkan suara seperti bebek tersedak dan mati total. "Tidaaak! Kerupukku! Belum mencapai potensi renyah maksimal!" ratap Bimo.
+
+Di sisi lain, Kenny sedang menghadapi krisisnya sendiri. Entah bagaimana, pasokan salmon premiumnya tertukar dengan sekantong ikan mas koki hidup yang berwarna oranye cerah, yang sekarang berenang panik di dalam mangkuk berisi cuka beras. "Dodo-san! Apa ini?! Aku pesan salmon, bukan dekorasi akuarium!" Dodo hanya mengangkat bahu. "Tadi ada kurir datang, Pak. Katanya titipan buat Pak Broto, tapi dia buru-buru pergi." Rupanya, kurir salah alamat mengantarkan ikan peliharaan baru Pak Broto.
+
+## Penjurian Oranye yang Menentukan
+
+Waktu habis. Para kontestan harus menyajikan apa pun yang mereka punya. Kenny, dengan kreativitas (atau kepanikan) tingkat tinggi, berhasil membuat "Sashimi Ikan Mas Koki Oranye dengan Saus Kecap Asin Berkilau dan Taburan Kerupuk Pelangi". Tampilannya... mencolok. Ikan mas koki (yang untungnya tidak jadi diiris, hanya diletakkan utuh sebagai hiasan yang tampak sedikit stres) berwarna oranye terang, kontras dengan kerupuk warna-warni hasil eksperimennya.
+
+Bimo, dengan hati hancur, hanya bisa menyajikan sepiring kerupuk udang Sidoarjo yang sebagian agak gosong dan sebagian lagi kurang mekar akibat insiden listrik. Dalam kegugupannya saat menata piring, sikunya tidak sengaja menyenggol botol sambal terasi kesayangannya – satu-satunya 'senjata' yang ia bawa untuk melawan rasa asing – yang muncrat mengenai beberapa kerupuk dan pinggiran piring, menciptakan bercak-bercak berwarna oranye kemerahan yang tidak artistik sama sekali.
+
+Pak Broto mendekati meja Kenny lebih dulu. Ia menatap hidangan itu lama. "Hmm... Oranye," gumamnya, matanya tertuju pada ikan mas koki yang megap-megap. Ia mengambil sepotong kerupuk pelangi, mengunyahnya perlahan. Ekspresinya datar. "Teksturnya... tidak terdefinisi. Warnanya... terlalu banyak." Ia tidak menyentuh ikan mas koki itu.
+
+Kemudian, ia beralih ke meja Bimo. Ia menatap piring kerupuk sederhana itu. Matanya menyipit, bukan pada kerupuknya, tapi pada cipratan sambal terasi yang tidak disengaja. Ia mengambil kerupuk yang terkena sambal paling banyak. Mengunyahnya. Masih datar. Lalu, ia mengambil kartu warna DUMRLPI dari saku setelannya – sebuah kartu berisi lusinan gradasi warna oranye dengan kode masing-masing. Ia membandingkan warna sambal di piring dengan kartu itu.
+
+Keheningan menyelimuti aula. Semua mata tertuju pada Pak Broto dan kartu warnanya. Bahkan ikan mas koki di meja Kenny tampak menahan napas.
+
+Tiba-tiba, wajah Pak Broto bersinar (sesuatu yang belum pernah disaksikan bawahannya seumur hidup mereka bekerja di DUMRLPI). "Ini dia!" serunya, menunjuk cipratan sambal di piring Bimo. "Oranye kemerahan kode #FF4500! Sesuai dengan standar estetika lauk pendamping Bab III Ayat 7b sub-poin 3! Tingkat kecerahan dan saturasi yang... prosedural!"
+
+Ia mengangkat tangannya. "Pemenang Kontes Inovasi Kuliner Nusantara-Nipon Tahunan ke-7 adalah... Peserta Nomor Dua, Bimo Klepon!"
+
+Chef Kenny Watanabe ternganga. Mulutnya membuka dan menutup seperti ikan mas koki di piringnya. Lalu, matanya berputar ke belakang, dan ia ambruk ke lantai dengan gaya dramatis yang mungkin akan membuatnya diterima di sekolah akting kabuki. Dodo menghela napas panjang, akhirnya merasa pekerjaannya sebagai asisten sedikit lebih menarik.
+
+Bimo sendiri berdiri membeku, bingung. Ia menang? Karena sambal terasinya? Bukan karena kerupuknya? Ia menatap piala berbentuk kerupuk udang raksasa yang disodorkan Pak Broto. Rasanya lebih absurd daripada ide sushi kerupuk itu sendiri.
+
+Pak Broto, tak peduli dengan kekacauan itu, tersenyum puas. "Prosedur telah diikuti. Harmoni tercapai. Sesuai target kinerja." Ia lalu berbalik, mengambil mangkuk berisi ikan mas koki dari meja Kenny. "Dan akhirnya, peliharaan baru saya sampai juga." Ia berjalan keluar aula, meninggalkan Bimo yang memeluk piala kerupuknya dengan tatapan kosong, Kenny yang masih pingsan, Dodo yang mulai mencari nomor telepon stasiun kereta api, dan aroma minyak goreng, cuka beras, serta birokrasi yang menggantung di udara Mekar Jaya Selatan.
+
+---
+**Illustration:** "An absurd cooking contest scene. An old bureaucrat in an ill-fitting beige safari suit and a blindingly bright orange tie triumphantly points at a simple plate of Indonesian prawn crackers accidentally splattered with bright orange chili paste. He holds up a color swatch card for comparison. Next to him, a flamboyant Japanese chef in a pristine white uniform and gravity-defying hair lies dramatically fainted on the floor amidst bizarre-looking sushi rolls made with crackers. A confused middle-aged Indonesian man with a large mustache awkwardly holds a giant trophy shaped like a prawn cracker. The setting is a run-down community hall with a slightly crooked banner. Style: quirky cartoon, slightly retro-futuristic, detailed expressions."

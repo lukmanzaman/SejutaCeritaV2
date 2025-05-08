@@ -1,0 +1,100 @@
+# Tragedi Tepung Putih di Bubuk Sentosa
+
+## Insiden Pagi yang Meresahkan
+
+Semuanya dimulai pada hari Selasa yang tampak biasa saja di Kota Bubuk Sentosa, sebuah pemukiman yang eksistensinya, secara ekonomi dan mungkin secara geografis, bergantung sepenuhnya pada keberadaan dua raksasa industri yang berdiri angkuh berseberangan jalan: Pabrik Susu Kaleng 'Lembu Kalengan Supremasi' dan Pabrik Bedak Talkum 'Bedak Wangi Abadi Inc.'. Udara di Bubuk Sentosa selalu terasa sedikit... ambigu. Di sisi jalan tempat 'Lembu Kalengan Supremasi' berdiri, udaranya memiliki aroma samar susu kental manis yang hampir basi, sementara di sisi 'Bedak Wangi Abadi', aroma melati artifisial yang menusuk hidung berpadu dengan sensasi debu halus yang tak terlihat namun terasa di permukaan kulit. Selasa itu, ambiguitas udara mencapai tingkat yang meresahkan.
+
+Keluhan pertama datang dari Nyonya Petunia Periwinkle, seorang pensiunan guru merajut yang memulai harinya dengan secangkir teh susu kental manis dari kaleng 'Lembu Kalengan Supremasi' favoritnya. "Rasanya... aneh," keluhnya kepada petugas layanan pelanggan pabrik susu melalui telepon interkomunal kota (sebuah sistem yang ketinggalan zaman tetapi sangat disukai warga karena tombolnya besar dan mengeluarkan bunyi 'klik' yang memuaskan). "Bukan aneh seperti susu yang sudah mau kedaluwarsa, tapi lebih seperti... seperti aku tidak sengaja menelan sabun mandi beraroma bunga?" Ia juga melaporkan adanya residu putih halus yang tertinggal di dasar cangkir setelah tehnya habis, residu yang, ketika disentuh, terasa lembut dan licin, persis seperti bedak.
+
+Hampir bersamaan, Tuan Ferdinand Fluffernutter, seorang akuntan paruh waktu yang terkenal dengan kebiasaan menggunakan bedak talkum 'Bedak Wangi Abadi' secara berlebihan (terutama di area kerah kemeja untuk mencegah gesekan), menelepon layanan pelanggan pabrik bedak. "Bedak ini... lengket!" serunya, suaranya terdengar teredam seolah ia menelepon dari dalam lemari pakaian. "Biasanya kan halus dan membuat kulit kering. Yang ini malah terasa seperti... seperti aku menaburkan adonan kue yang belum matang ke leherku! Dan ada rasa manis aneh yang tertinggal!"
+
+Dua laporan ini, yang pada awalnya dianggap sebagai keluhan individual dari warga yang mungkin sedikit eksentrik (Bubuk Sentosa memiliki reputasi untuk itu), segera diikuti oleh laporan-laporan serupa lainnya. Dalam beberapa jam, saluran telepon kedua pabrik dibanjiri keluhan. Susu terasa seperti bedak, bedak terasa seperti susu. Kepanikan ringan mulai menyebar seperti... yah, seperti bedak yang tertiup angin atau susu yang tumpah.
+
+## Kedatangan Sang Inspektur Alergi
+
+Di tengah kekacauan yang membayang, datanglah Mortimer 'Mort' Puder, seorang inspektur lapangan dari Agensi Pengawasan Barang Aneh dan Berdebu (APBAB). APBAB adalah badan pemerintah yang tanggung jawabnya seringkali tidak jelas, mencakup segala sesuatu mulai dari standar keamanan mainan yoyo yang dapat menyala dalam gelap hingga regulasi penggunaan glitter pada produk makanan penutup. Mort Puder adalah perwujudan sempurna dari birokrat tingkat menengah: sedikit terlalu bersemangat, sangat terikat pada prosedur, dan menderita serangkaian alergi yang membuatnya menjadi kandidat yang sangat tidak cocok untuk menyelidiki kasus yang melibatkan susu *dan* bedak.
+
+"Baiklah, baiklah, tenang semuanya," ujar Mort kepada kerumunan kecil perwakilan kedua pabrik yang berkumpul di lobi Balai Kota Bubuk Sentosa yang dindingnya dilapisi panel kayu imitasi. Mort sendiri berdiri agak jauh, memegang saputangan ke hidungnya. "Saya di sini untuk sampai ke dasar... eh... ke dasar kaleng dan wadah ini." Ia mencoba tersenyum meyakinkan, tetapi wajahnya sedikit memerah karena kemungkinan reaksi alergi terhadap partikel tak kasat mata di udara.
+
+Klemens Krakatau, CEO 'Lembu Kalengan Supremasi', seorang pria berperawakan besar dengan dasi bergambar sapi perah abstrak yang tampak gelisah, melangkah maju. "Inspektur Puder, ini jelas sabotase! Pasti ulah mereka!" tudingnya sambil menunjuk ke seberang ruangan, ke arah Dr. Silika Van Der Talk, kepala riset 'Bedak Wangi Abadi Inc.'.
+
+Dr. Van Der Talk, seorang wanita kurus dengan kacamata tebal dan rambut putih yang ditata menyerupai awan kumulus, mendengus. "Omong kosong, Klemens! Produk susu kalenganmu itu memang sudah di ambang batas kelayakan konsumsi sejak awal. Mungkin ini hanya proses pembusukan alami yang dipercepat, menghasilkan senyawa mirip bedak." Dr. Van Der Talk memiliki obsesi pribadi yang aneh: menciptakan bedak talkum yang bisa dimakan, sebuah ambisi yang berasal dari trauma masa kecil ketika ia dilarang keras menjilati sisa bedak bayi dari jari-jarinya.
+
+"Bagaimana Anda menjelaskan bedak kami yang terasa lengket dan manis, Dokter?" balas Klemens sinis. "Apakah itu juga proses alami? Mungkin bedak Anda mulai berfermentasi menjadi semacam yogurt bubuk?"
+
+Mort Puder mengangkat tangannya, berusaha menengahi sebelum perdebatan berubah menjadi lempar-lemparan sampel produk. "Prosedur standar mengharuskan saya untuk melakukan inspeksi menyeluruh di kedua fasilitas produksi. Saya ingin melihat jalur produksi, sistem ventilasi, area penyimpanan bahan baku, dan... eh... kantin."
+
+Permintaan terakhir itu disambut dengan keheningan canggung. Kantin bersama adalah sebuah anomali arsitektur dan sosial di Bubuk Sentosa. Dibangun di atas jembatan penyeberangan yang melintasi jalan utama, kantin itu melayani karyawan dari kedua pabrik sebagai upaya efisiensi logistik makan siang yang diprakarsai oleh dewan kota bertahun-tahun lalu. Itu adalah zona netral yang terkenal canggung, tempat para pekerja susu dan pekerja bedak makan dalam keheningan yang tegang, saling melirik curiga ke nampan makanan masing-masing.
+
+"Kantin?" tanya Klemens Krakatau, alisnya terangkat.
+
+"Ya, kantin," tegas Mort. "Kontaminasi bisa terjadi di mana saja. Mungkin ada pertukaran... resep... secara tidak sengaja saat makan siang?" Ide itu terdengar absurd bahkan saat keluar dari mulutnya sendiri, tetapi di Bubuk Sentosa, absurditas seringkali merupakan hipotesis kerja yang paling masuk akal. Dalam benaknya, Mort sudah membayangkan skenario mata-mata industri tingkat rendah yang melibatkan catatan resep rahasia yang tertukar dengan daftar belanjaan atau catatan cinta di atas nampan kantin.
+
+## Penyelidikan di Sarang Debu dan Laktosa
+
+Inspeksi Mort Puder dimulai di 'Lembu Kalengan Supremasi'. Pabrik itu adalah labirin pipa baja tahan karat yang mengkilap, tangki-tangki raksasa yang berdeguk pelan, dan lantai beton yang selalu basah oleh cairan pembersih beraroma lemon yang samar-samar berusaha menutupi bau asam susu. Mort, dengan masker N95 ganda dan kacamata pelindung, berjalan dengan hati-hati, mencatat setiap detail dengan pena digitalnya yang kadang-kadang macet. Ia mencatat suhu pasteurisasi, tekanan homogenisasi, dan kecepatan mesin pengalengan. Semuanya tampak normal, sesuai dengan standar APBAB Bab 3, Sub-bagian 12, Paragraf 7 tentang "Produksi Produk Susu Dalam Wadah Logam Silindris".
+
+Kecuali satu hal. Di salah satu sudut ruang pengemasan, dekat saluran ventilasi besar yang menuju ke sistem pembuangan udara bersama kota (dan, secara kebetulan, juga terhubung ke sistem ventilasi pabrik bedak di seberang jalan), Mort melihat setumpuk kaleng susu yang sedikit penyok. Kaleng-kaleng ini diberi label "Ditolak - Kontrol Kualitas", tetapi yang aneh adalah penyoknya tampak seragam, seolah-olah dibuat dengan sengaja. Dan di sekitar tumpukan kaleng itu, ada jejak kaki kecil yang samar, terlalu kecil untuk ukuran manusia dewasa. Mort mengangkat bahu, menganggapnya sebagai anomali statistik atau mungkin ulah tikus pabrik yang kelewat bersemangat. Alerginya terhadap bulu hewan pengerat membuatnya enggan menyelidiki lebih lanjut. *Detail kecil yang tidak penting*, pikirnya dalam hati, tanpa menyadari betapa salahnya dia.
+
+Kemudian, Mort menyeberang jalan (melalui terowongan bawah tanah khusus pejalan kaki yang dibangun untuk menghindari kontaminasi debu jalanan pada sepatu inspektur APBAB) menuju 'Bedak Wangi Abadi Inc.'. Suasananya sangat kontras. Udara di sini kering dan dipenuhi partikel debu halus yang berkilauan di bawah lampu neon, membuatnya tampak seperti dunia salju abadi yang beraroma melati, lavender, dan "Kesegaran Pegunungan" (aroma sintetis yang ironisnya tidak ada hubungannya dengan gunung). Para pekerja mengenakan pakaian hazmat putih lengkap, bergerak perlahan seperti astronot di bulan yang berdebu.
+
+Mort, yang kini merasa gatal di sekujur tubuh meskipun sudah memakai pakaian pelindung, memeriksa mesin penggilingan talk, alat penyaringan partikel, dan sistem penambahan parfum. Lagi-lagi, semuanya tampak sesuai prosedur. Dr. Van Der Talk dengan bangga menunjukkan laboratorium risetnya, tempat ia menyimpan prototipe "Bedak Makan Rasa Vanila" dan "Bedak Tabur Berkilau Rasa Berry". Mort menolak dengan sopan tawaran untuk mencicipinya, menyebutkan potensi konflik kepentingan (dan fakta bahwa ia mungkin akan mengalami syok anafilaktik).
+
+Namun, di dekat jendela laboratorium yang menghadap ke arah pabrik susu, Mort melihat sesuatu yang menarik perhatiannya. Seekor kucing berbulu abu-abu keperakan, jelas bukan kucing biasa, sedang duduk santai di ambang jendela luar, menjilati cakarnya dengan acuh tak acuh. Kucing itu tampak familier.
+
+"Oh, itu Debu," kata Dr. Van Der Talk sambil lalu. "Maskot tidak resmi kami. Entah bagaimana dia selalu berhasil menyelinap masuk dan keluar pabrik. Kami sudah mencoba mengusirnya, tapi dia selalu kembali. Kucing yang gigih."
+
+Mort mengerutkan kening. Ia seperti pernah melihat kucing itu sebelumnya. Di mana ya? Oh, ya. Di pabrik susu tadi, dekat tumpukan kaleng penyok. Kucing itu tampak sedang mengendus-endus salah satu kaleng sebelum kabur saat Mort mendekat. Mungkinkah? Seekor kucing menjadi kurir kontaminasi antar pabrik? Ide itu konyol. Pasti hanya kebetulan. *Fokus pada fakta, Mort*, batinnya mengingatkan. *Jangan terbawa imajinasi liar.*
+
+## Memo Lavender dan Pipa Belang
+
+Penyelidikan Mort menemui jalan buntu. Tidak ada bukti sabotase yang jelas, tidak ada pelanggaran prosedur yang signifikan. Kedua pabrik tampak beroperasi dengan standar yang (secara mengejutkan) cukup tinggi. Frustrasi mulai merayapi Mort, diperparah oleh rasa gatal yang tak kunjung hilang dan hidung yang terus-menerus meler. Ia memutuskan untuk memeriksa area terakhir yang paling tidak masuk akal: kantin bersama.
+
+Kantin itu persis seperti yang dibayangkannya: steril, canggung, dan diterangi lampu neon yang terlalu terang. Meja-meja Formica berbaris rapi, dipisahkan oleh pembatas tak terlihat antara zona 'susu' dan zona 'bedak'. Di langit-langit, sebuah sistem pipa ventilasi yang rumit berkelok-kelok. Dan di sinilah Mort melihat sesuatu yang aneh lagi. Sebagian besar pipa dicat putih kusam standar industri. Tapi ada satu bagian pipa besar, tepat di tengah ruangan, yang dicat dengan pola belang-belang ungu dan kuning yang mencolok. Warnanya terlalu ceria, terlalu disengaja untuk sebuah kantin pabrik.
+
+"Pipa itu?" tanya Mort kepada petugas kebersihan kantin yang sedang menyeka tumpahan saus tomat dengan gerakan lesu.
+
+Petugas itu, seorang pria bernama Barnabas (bukan Barnaby, nama yang secara statistik mustahil muncul di Bubuk Sentosa) mengangkat bahu. "Oh, pipa ungu-kuning? Itu proyek seni dari dewan kota beberapa tahun lalu. Katanya untuk 'mencerahkan suasana industri'. Tidak ada yang tahu apa fungsinya sebenarnya, selain menyalurkan udara."
+
+Mort mendekati pipa itu. Ada semacam panel akses kecil di sisinya, terkunci. Dan di lantai di bawah panel itu, ia melihat sesuatu yang hampir terlewatkan: secarik kertas tisu berwarna lavender, persis seperti jenis kertas yang digunakan atasannya, Nyonya Serbuk Halus, untuk memo internal APBAB. Mort memungutnya dengan hati-hati menggunakan pinset dari kit investigasinya. Tisu itu sedikit lembap dan beraroma samar... susu? Dan bedak? Di atasnya, hanya ada satu kata yang tercetak dengan tinta ungu khas Nyonya Serbuk Halus: "Prototipe?".
+
+Jantung Mort mulai berdebar lebih kencang, bukan karena alergi kali ini. Nyonya Serbuk Halus, atasannya yang misterius dan hanya berkomunikasi melalui memo lavender, entah bagaimana terlibat dalam hal ini? Tapi bagaimana? Dan mengapa? Ia ingat desas-desus di kantor pusat APBAB tentang investasi pribadi Nyonya Serbuk Halus di sebuah perusahaan rintisan misterius yang bergerak di bidang "produk konsumen inovatif". Mungkinkah...
+
+Tiba-tiba, dari sudut matanya, Mort melihat gerakan. Kucing Debu! Kucing abu-abu itu melesat dari bawah salah satu meja, melompat gesit ke atas kursi, lalu ke atas meja lain, dan akhirnya melompat ke pipa belang ungu-kuning. Dengan kelincahan yang mengejutkan, kucing itu membuka panel akses kecil (yang ternyata tidak terkunci) dan menghilang ke dalam pipa.
+
+Mort ternganga. Pipa itu bukan hanya ventilasi biasa. Itu adalah jalan pintas! Jalan rahasia yang menghubungkan... apa? Kedua pabrik? Dan Nyonya Serbuk Halus? Dan kucing itu?
+
+Narator cerita ini, yang kebetulan adalah Mort Puder sendiri yang sedang menulis laporan akhir insiden ini (dengan banyak penyuntingan untuk membuatnya terdengar lebih heroik dan tidak terlalu bingung), harus mengakui bahwa pada titik ini, ia mulai curiga bahwa alerginya mungkin telah menyebabkan halusinasi ringan. Seekor kucing sebagai agen spionase industri yang dikendalikan oleh atasannya melalui memo lavender dan pipa belang? Kedengarannya seperti plot novel fiksi ilmiah murahan. Namun, bukti-bukti – kaleng penyok, jejak kaki kecil, kucing yang sama di kedua pabrik, pipa aneh, memo lavender – mulai membentuk gambaran yang sangat, sangat aneh.
+
+## Konfrontasi di Pameran Produk Tahunan
+
+Klimaks dari seluruh kekacauan ini terjadi seminggu kemudian, di Pameran Produk Tahunan Kota Bubuk Sentosa, sebuah acara meriah yang biasanya menampilkan inovasi terbaru dalam teknologi pengalengan susu dan formulasi bedak talkum. Tahun ini, suasananya tegang. Klemens Krakatau dan Dr. Silika Van Der Talk berdiri di stan masing-masing di ujung berlawanan aula pameran, saling melotot. Warga kota berkerumun, berbisik-bisik tentang insiden "kontaminasi silang" dan bertanya-tanya produk mana yang aman dikonsumsi atau digunakan.
+
+Mort Puder hadir, bukan sebagai inspektur, tetapi sebagai pengamat yang gelisah. Ia telah mengirimkan laporan awal kepada Nyonya Serbuk Halus, termasuk penemuannya tentang kucing Debu dan pipa belang, tetapi hanya menerima balasan memo lavender kosong, yang menurut kode internal APBAB bisa berarti apa saja mulai dari "lanjutkan investigasi" hingga "jangan ganggu saya, sedang manikur".
+
+Tepat di tengah acara, ketika Walikota Bubuk Sentosa (seorang pria yang wajahnya selalu tampak sedikit berbedak) hendak memberikan pidato pembukaan, sebuah stan baru yang megah tiba-tiba diluncurkan di tengah aula, tepat di bawah pipa belang ungu-kuning yang entah bagaimana replikanya juga dipasang di langit-langit aula pameran. Stan itu didekorasi dengan warna ungu dan kuning, dan di atasnya terpampang nama perusahaan yang belum pernah didengar siapa pun: "SusuBedak Harmoni Global".
+
+Dan yang berdiri di tengah stan, tersenyum penuh kemenangan, adalah Nyonya Serbuk Halus, atasan Mort. Di sampingnya, duduk dengan anggun di atas bantal satin ungu, adalah kucing Debu, mengenakan kalung kecil berhiaskan lonceng emas.
+
+"Warga Bubuk Sentosa!" suara Nyonya Serbuk Halus menggema melalui sistem pengeras suara, mengejutkan semua orang yang terbiasa berkomunikasi dengannya hanya melalui kertas tisu. "Selama bertahun-tahun, kota ini terpecah oleh persaingan yang tidak perlu antara susu dan bedak. Tapi hari ini, saya mempersembahkan solusi! Produk revolusioner yang menggabungkan kelembutan susu terbaik dengan kehalusan bedak termurni! Saya persembahkan... SusuBedak!"
+
+Dia memberi isyarat, dan asisten berjas ungu mulai membagikan sampel produk baru: minuman kental berwarna putih mutiara dalam kemasan kaleng-tabung hibrida yang aneh. Klemens Krakatau dan Dr. Van Der Talk tampak pucat pasi. Ini adalah mimpi terburuk mereka yang menjadi kenyataan.
+
+Nyonya Serbuk Halus melanjutkan, "Melalui riset mendalam dan, harus saya akui, sedikit bantuan logistik dari teman berbulu kita di sini," ia mengelus Debu, "kami berhasil menyempurnakan formula rahasia yang selama ini hanya ada dalam mimpi para ilmuwan. Pipa belang itu? Bukan sekadar dekorasi, tetapi reaktor pencampuran mikro rahasia kami! Dan kaleng penyok serta bedak lengket itu? Itu adalah prototipe awal kami yang tidak sengaja bocor selama uji coba lapangan melalui sistem ventilasi bersama. Terima kasih atas umpan balik Anda yang tidak disengaja!"
+
+Kekacauan pun pecah. Beberapa warga yang mencoba sampel SusuBedak mulai bersin tak terkendali, tetapi bukan bersin biasa. Mereka bersin mengeluarkan serbuk keju parmesan halus. Yang lain melaporkan sensasi geli aneh di kulit mereka, seolah-olah sedang dilapisi lapisan tipis yogurt beku.
+
+Di tengah keributan, Mort Puder hanya bisa berdiri terpaku, alerginya kambuh hebat akibat campuran debu bedak, partikel susu, dan kini serbuk keju di udara. Ia menyadari semuanya. Nyonya Serbuk Halus adalah dalangnya. Ia telah memanipulasi kedua perusahaan, menggunakan kucing sebagai kurir untuk mencuri sampel dan data (mungkin menukar catatan resep di kantin!), dan memanfaatkan sistem ventilasi serta pipa 'dekoratif' untuk eksperimen rahasianya. Memo lavender "Prototipe?" yang ditemukannya adalah instruksi untuk Debu agar mengambil sampel dari pipa. Ini adalah kasus spionase industri paling absurd yang pernah ia tangani.
+
+## Epilog Berdebu
+
+Pada akhirnya, SusuBedak Harmoni Global gagal total di pasaran karena efek samping bersin keju yang tidak terduga (meskipun sempat populer sebentar di kalangan pecinta pasta). Namun, insiden tersebut secara tak terduga menyatukan Klemens Krakatau dan Dr. Silika Van Der Talk. Menyadari bahwa mereka berdua telah dipermainkan, dan melihat potensi (meskipun aneh) dalam menggabungkan teknologi mereka, mereka memutuskan untuk melakukan merger, membentuk perusahaan baru bernama "Konglomerat Laktosa-Silika Sentosa".
+
+Nyonya Serbuk Halus menghilang secara misterius setelah pameran, meninggalkan memo lavender terakhir di meja Mort yang bertuliskan: "Waktunya beralih ke potensi pasar permen karet bekas. Anda dipromosikan. Jangan cari saya." Mort, karena dianggap terlalu kompeten (atau terlalu alergi) untuk menangani kasus susu dan bedak lagi, dipindahkan ke Divisi Pengawasan Permen Karet Bekas APBAB, sebuah posisi yang entah bagaimana terasa seperti penurunan pangkat sekaligus promosi.
+
+Kucing Debu, sang agen ganda berbulu, menjadi selebriti lokal dan maskot resmi Kota Bubuk Sentosa. Ia sering terlihat mondar-mandir di antara dua pabrik yang kini bersatu, kadang-kadang terlihat menyelinap ke dalam pipa belang ungu-kuning yang kini menjadi monumen peringatan "Insiden SusuBedak". Tidak ada yang tahu pasti apa yang dilakukannya di sana, tetapi rumor mengatakan ia sedang mengerjakan formula rahasianya sendiri.
+
+Dan Kota Bubuk Sentosa? Kota itu terus berjalan, udaranya kini menjadi campuran yang lebih kompleks antara bau susu, bedak, dan kadang-kadang, aroma samar keju parmesan saat angin bertiup dari arah yang salah. Sebuah pengingat abadi akan tragedi tepung putih yang pernah mengguncang fondasi laktosa dan silikat mereka.
+
+---
+**Illustration:** "A chaotic scene at a town fair exhibition hall. In the center, a smug woman in a sharp lavender suit (Nyonya Serbuk Halus) stands beside a fluffy grey cat (Debu) wearing a tiny gold bell collar, presenting a bizarre hybrid can-tube product labeled 'SusuBedak'. Confused townspeople around them are sneezing clouds of fine parmesan cheese powder. In the background, a giant pipe painted with garish purple and yellow stripes hangs from the ceiling. The CEOs of a milk canning company (large man in a cow-print tie) and a talcum powder company (thin woman in a lab coat resembling a cloud) look on in horror. Absurdist, humorous, detailed cartoon style."

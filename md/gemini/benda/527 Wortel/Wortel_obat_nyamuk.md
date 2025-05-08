@@ -1,0 +1,136 @@
+# Fenomena Jingga di Langit Senja Perumahan Tapir Sejahtera
+
+## Prolog: Nyamuk yang Terlalu Artistik
+
+Perumahan Tapir Sejahtera, sebuah nama yang dipilih komite pemasaran pengembang properti setelah sesi brainstorming panjang yang melibatkan terlalu banyak kopi dan sedikit sekali inspirasi, adalah jenis tempat di mana kejutan terbesar biasanya adalah tagihan iuran keamanan bulanan yang naik tanpa pemberitahuan. Namun, belakangan ini, kejutan datang dalam bentuk yang jauh lebih kecil, bersayap, dan memiliki selera artistik yang meresahkan: nyamuk.
+
+Bukan sembarang nyamuk pengisap darah biasa yang berdengung mengganggu di telinga saat Anda mencoba tidur atau menonton sinetron favorit. Tidak, nyamuk-nyamuk di Tapir Sejahtera adalah jenis yang berbeda. Mereka terbang dalam formasi. Formasi yang rumit. Kadang membentuk segitiga sama kaki yang presisi, di lain waktu spiral Fibonacci yang membingungkan, dan pada suatu Selasa sore yang gerah, mereka terlihat jelas membentuk siluet tapir yang sedang menguap – sebuah penghormatan yang ironis, atau mungkin hanya kebetulan kosmik yang absurd, terhadap nama perumahan itu sendiri.
+
+Lebih aneh lagi adalah efek gigitan mereka. Alih-alih bentol gatal biasa, gigitan nyamuk geometris ini memicu keinginan yang tak tertahankan dan sangat spesifik pada korbannya: wortel. Bukan sekadar ingin makan wortel dalam sup atau sebagai lalapan. Tidak. Ini adalah hasrat membara, sebuah kebutuhan mendesak untuk mengonsumsi wortel dalam jumlah industrial. Pak Bejo di Blok C dilaporkan mencoba membuat jus satu karung wortel dengan blender tangan istrinya (yang berakhir tragis bagi blender tersebut). Ibu Ratmi di Blok F terlihat menggerogoti wortel mentah seperti kelinci yang sedang terburu-buru mengejar tenggat waktu. Pasar lokal kehabisan stok wortel, memicu kepanikan kecil dan teori konspirasi tentang kartel wortel internasional.
+
+Di tengah kekacauan berwarna oranye ini, hiduplah Profesor Alkadri Rimpang di sebuah rumah pojok yang tamannya lebih mirip laboratorium botani daripada halaman biasa. Profesor Rimpang adalah seorang pria yang dedikasinya pada *Daucus carota subsp. sativus* (atau wortel, bagi Anda dan saya) melampaui batas kewajaran ilmiah dan masuk jauh ke dalam wilayah obsesi tunggal. Dinding rumahnya dipenuhi diagram anatomi wortel, foto-foto varietas wortel langka dari seluruh dunia, dan sebuah poster besar bertuliskan "Wortel: Lebih Dari Sekadar Camilan Kelinci!". Baginya, wabah nyamuk ini bukanlah gangguan, melainkan sebuah teka-teki kosmik yang, entah bagaimana, pasti melibatkan akar tunggang favoritnya.
+
+"Ini bukan sekadar serangga, Jajang!" Profesor Rimpang berseru suatu pagi kepada tetangganya, Jajang Skopel, yang sedang sibuk memoles koleksi tutup botol limunnya di teras. "Pola terbang mereka! Keinginan wortel itu! Ada koneksi umbi-umbian yang jelas di sini!"
+
+Jajang Skopel, seorang pria pragmatis yang masa lalunya sebagai penjual obat nyamuk keliling memberinya pandangan dunia yang sangat anti-serangga dan pro-kimia, hanya mendengus. "Koneksi umbi-umbian, Prof? Yang saya lihat cuma nyamuk sialan yang bikin warga kayak kelinci kurang gizi. Solusinya itu jelas: Semprot Kilat Cap Tapir Ngantuk! Sekali semprot, nyamuk tepar, warga bisa kembali ngidam bakso." Jajang mengacungkan sekaleng obat nyamuk berwarna mencolok dengan gambar tapir yang tampak sangat mengantuk. Di sebelahnya, terselip di kotak peralatan tuanya, ada sebuah kaleng lain, berdebu dan sedikit penyok, dengan label pudar bertuliskan "Anti-Nyamuk Aroma Durian Busuk - Edisi Terbatas Kadaluarsa". Jajang menyimpannya sebagai kenang-kenangan, katanya, dari masa-masa sulit ketika ia harus menjual produk yang bahkan nyamuk pun enggan mendekat karena baunya.
+
+Sementara itu, di ujung jalan, Bu Lilis Karburator, Kepala RT yang baru terpilih (setelah kampanye sengit yang berpusat pada janji standardisasi ukuran pot bunga seragam di seluruh perumahan), sedang menatap tumpukan formulir "Laporan Insiden Gigitan Serangga Berpola dengan Efek Samping Mengidam Umbi-umbian" dengan ekspresi campuran antara kekesalan birokratis dan keputusasaan murni. Formulir itu memiliki empat belas bagian, termasuk kolom untuk mendeskripsikan bentuk formasi nyamuk yang diamati (dengan pilihan ganda: a. Geometris Sederhana, b. Geometris Kompleks, c. Mirip Hewan Tertentu, d. Abstrak Tidak Terdefinisi, e. Lainnya, sebutkan: _______) dan skala intensitas mengidam wortel dari 1 (sedikit ingin) hingga 10 (rela menukar ginjal dengan seikat wortel segar). Situasi di Tapir Sejahtera jelas berada di luar prosedur operasi standar.
+
+Narator, yang saat ini sedang mengamati seekor kucing oranye mencoba menghitung jumlah lalat di jendela dapur Bu Lilis (dan gagal total karena konsep angka lebih dari 'banyak' terlalu rumit baginya), merasa bahwa ini baru permulaan dari sesuatu yang sangat, sangat aneh. Dan mungkin sedikit berbau wortel.
+
+## Teori Konspirasi Umbi-umbian
+
+"Ini bukan sekadar preferensi kuliner acak, Jajang!" Profesor Rimpang menggebrak meja kerjanya yang dipenuhi umbi-umbian berbagai ukuran dan warna. Beberapa wortel tampak normal, yang lain ungu pekat, kuning pucat, bahkan ada satu yang berbentuk seperti tanda tanya kecil. "Nyamuk-nyamuk ini menggunakan frekuensi bio-resonansi yang secara spesifik menargetkan reseptor beta-karoten dalam sistem saraf manusia! Gigitan mereka tidak menyuntikkan racun, tapi *kode*! Kode yang diterjemahkan oleh otak kita sebagai kebutuhan akan wortel!"
+
+Jajang Skopel, yang sedang mencoba menjual sekaleng Semprot Kilat Cap Tapir Ngantuk kepada Profesor (tanpa hasil), hanya bisa memutar bola matanya. "Frekuensi bio-resonansi? Reseptor beta-karoten? Prof, terakhir kali saya dengar istilah serumit itu, sales panci anti-lengket coba yakinkan saya kalau pancinya bisa bikin telur ceplok bentuk peta Indonesia. Ujung-ujungnya tetap saja lengket kalau apinya kegedean." Dia menyemprotkan sedikit obat nyamuknya ke udara. "Ini," katanya sambil menunjuk kepulan asap kimiawi, "solusi simpel. Membunuh nyamuk. Titik."
+
+"Simpel tapi membosankan!" balas Profesor Rimpang, matanya berbinar penuh semangat ilmiah yang agak menyimpang. "Di mana misterinya? Di mana keanggunan solusinya? Aku yakin, Jajang, jawaban terletak pada struktur molekuler unik dari *Daucus carota varietas Flakkee* yang hanya tumbuh di lereng selatan Gunung Ciremai pada bulan purnama kedua setelah titik balik musim semi!"
+
+Jajang menghela napas. Berdebat dengan Profesor Rimpang tentang wortel sama produktifnya dengan mencoba mengajari ikan mas bermain catur. "Ya sudah, Prof. Selamat berburu wortel sakti. Kalau butuh yang pasti-pasti saja, tahu kan cari siapa?" Jajang menepuk kaleng Semprot Kilat-nya sebelum berlalu, meninggalkan Profesor sendirian dengan teori-teorinya dan aroma samar insektisida di udara.
+
+Maka, dimulailah serangkaian eksperimen paling aneh yang pernah terjadi di laboratorium darurat Profesor Rimpang (yang sebenarnya adalah garasi yang diubah fungsi, masih lengkap dengan noda oli di lantai dan kalender bengkel tahun 1998). Eksperimen pertama melibatkan upaya komunikasi antar-spesies. Profesor Rimpang memasang pengeras suara kecil di jendela, memutar rekaman suara orang mengunyah wortel dengan berbagai tingkat kekerasan, berharap nyamuk-nyamuk itu akan merespons. Hasilnya: seekor kucing tetangga yang kebingungan dan laporan keluhan gangguan suara dari Blok Sebelah.
+
+Eksperimen kedua lebih ambisius: menciptakan serum anti-nyamuk berbasis wortel. Profesor menghabiskan berhari-hari mengekstrak, menyuling, dan mencampurkan berbagai jenis jus wortel, menambahkan bahan-bahan seperti bubuk jahe, air mata buaya (sintetis, tentu saja), dan sedikit serbuk gergaji (alasannya tidak jelas, bahkan bagi Profesor sendiri). Hasilnya adalah cairan oranye kental dengan bau yang digambarkan oleh narator (yang kebetulan mengintip dari ventilasi udara, mencari tahu sumber bau aneh yang mengalahkan aroma ikan asin kesukaannya) sebagai "perpaduan antara kaus kaki basah, harapan yang pupus, dan salad buah yang sudah terlalu lama dibiarkan di suhu ruang." Ketika dioleskan ke lengan, serum itu tidak mengusir nyamuk, tapi malah menarik semut dalam jumlah besar.
+
+Narator, dari sudut pandangnya yang terbatas namun cenderung menghakimi, mulai meragukan kewarasan sang Profesor. Tentu, obsesi itu menarik, tapi metode ilmiahnya tampak lebih mirip ritual perdukunan yang melibatkan banyak sekali akar sayuran. Di sisi lain, kepraktisan Jajang Skopel yang monoton juga terasa kurang memuaskan. Mana mungkin solusi untuk nyamuk terbang berpola geometris dan menyebabkan ngidam wortel hanya sekaleng semprotan kimia biasa? Pasti ada sesuatu yang lebih... absurd di balik semua ini. Narator juga mencatat, dengan sedikit kebingungan, bahwa Profesor Rimpang menghabiskan waktu hampir satu jam menjelaskan perbedaan tekstur antara wortel varietas Nantes dan Chantenay kepada pot tanaman kaktusnya, detail yang tampaknya sama sekali tidak relevan dengan krisis nyamuk yang sedang berlangsung.
+
+## Rapat Darurat Tingkat Rukun Tetangga
+
+Bu Lilis Karburator mengetuk-ngetukkan pulpennya ke meja lipat di balai warga, sebuah ruangan serbaguna yang berbau campuran kapur barus, debu arsip, dan samar-samar, kini, wortel. Wajahnya menunjukkan tingkat stres yang biasanya hanya terlihat pada pengendali lalu lintas udara di bandara internasional saat jam sibuk dengan kabut tebal dan sistem radar yang rusak. Rapat darurat tentang "Fenomena Entomologis Berpola dengan Implikasi Umbi-umbian" (nama resmi yang dia tetapkan setelah menolak usulan "Invasi Nyamuk Gila Wortel") akan segera dimulai.
+
+Warga Perumahan Tapir Sejahtera berdatangan, wajah mereka tegang, beberapa membawa contoh formasi nyamuk yang berhasil mereka foto dengan ponsel (hasilnya kebanyakan buram dan lebih mirip noda di lensa), yang lain membawa bukti fisik: seikat wortel yang baru dibeli atau bahkan pot kecil berisi tanaman wortel yang baru tumbuh.
+
+"Baik, Bapak-bapak, Ibu-ibu," Bu Lilis memulai dengan suara yang berusaha terdengar tenang dan berwibawa, meskipun sedikit bergetar. "Kita berkumpul hari ini untuk membahas... situasi. Situasi serangga yang tidak biasa ini." Dia mengangkat setumpuk formulir. "Saya harap semua sudah mengisi Formulir LGINSEB-EUU Versi 2.1. Mohon pastikan kolom 7b tentang 'Deskripsi Pola Terbang' diisi selengkap mungkin. Penggunaan diagram diperbolehkan di halaman belakang."
+
+Suasana langsung ricuh.
+"Formulir lagi, Bu RT?" keluh Pak Bejo, yang matanya sedikit oranye karena terlalu banyak minum jus wortel. "Yang penting itu solusinya! Saya sudah tidak tahan lagi! Kemarin saya hampir menukar motor saya dengan sepeti wortel impor!"
+"Betul!" sahut Ibu Ratmi sambil mengacungkan wortel setengah digerogoti. "Ini semua pasti konspirasi! Jangan-jangan ini senjata biologis dari perumahan sebelah yang iri karena kita menang lomba gapura 17-an tahun lalu!"
+
+Di satu sudut, faksi pro-wortel, dipimpin secara tidak resmi oleh Profesor Rimpang (yang datang membawa bagan besar berisi silsilah keluarga wortel), mulai berargumen bahwa solusi terletak pada pemahaman mendalam tentang sifat mistis wortel. "Kita harus menanam lebih banyak wortel!" seru seorang pengikutnya. "Mungkin nyamuk ini adalah penjaga keseimbangan alam yang mengingatkan kita akan pentingnya beta-karoten!"
+
+Di sudut lain, faksi pro-obat nyamuk, dengan Jajang Skopel sebagai juru bicara utamanya, mencibir. "Omong kosong!" bentak Jajang. "Ini nyamuk! Tugas kita itu basmi, bukan ajak meditasi bareng! Saya sudah siapkan proposal pengadaan massal Semprot Kilat Cap Tapir Ngantuk untuk seluruh perumahan!" Dia melambai-lambaikan proposal setebal buku telepon ukuran kecil.
+
+Bu Lilis mencoba menengahi. "Tenang, tenang! Semua usulan akan dipertimbangkan sesuai prosedur. Pak Rimpang, apakah teori wortel Anda sudah melalui *peer review*?"
+Profesor Rimpang tampak tersinggung. "Pengetahuan sejati tidak butuh *peer review*, Bu RT! Ia datang dari intuisi dan observasi mendalam terhadap akar tunggang!"
+"Pak Jajang," Bu Lilis beralih, "apakah Semprot Kilat Cap Tapir Ngantuk sudah memiliki sertifikat SNI dan izin edar dari Badan Pengawas Obat dan Makanan dan Serangga Mengganggu?"
+Jajang sedikit gelagapan. "Ya... hampir, Bu. Sedang proses. Tapi ini darurat!"
+
+Rapat berubah menjadi debat kusir yang semakin absurd. Ada yang mengusulkan membuat orang-orangan sawah berbentuk kelinci raksasa untuk menakuti nyamuk. Ada yang menyarankan memutar musik dangdut koplo dengan volume maksimal karena konon nyamuk tidak suka getaran bass. Ada yang bertanya apakah BPJS Kesehatan menanggung biaya terapi akibat kecanduan wortel.
+
+Bu Lilis, melihat situasinya semakin tidak terkendali, mengambil keputusan tegas. "Baik! Untuk menjaga ketertiban, semua keluhan dan usulan harus diajukan secara tertulis menggunakan Formulir Keluhan dan Usulan Penanganan Serangga Tak Lazim (FKUPS-TL) rangkap tiga, dilengkapi materai, fotokopi KTP, Kartu Keluarga, dan bukti pembayaran iuran keamanan terakhir! Rapat ditutup!"
+
+Palu diketuk (sebenarnya hanya pulpen yang dipukulkan ke meja). Warga bubar dengan perasaan campur aduk antara frustrasi, kebingungan, dan keinginan kuat untuk mencari penjual rujak buah yang punya banyak stok wortel. Profesor Rimpang bergumam tentang perlunya mendirikan Institut Studi Wortel Lanjutan, sementara Jajang Skopel mengeluh tentang birokrasi yang menghambat pembasmian serangga skala besar. Bu Lilis mulai merancang draf formulir FKUPS-TL. Narator, yang sudah bosan dengan drama manusia, memutuskan untuk tidur siang di bawah tumpukan arsip lama, bermimpi tentang lautan ikan asin.
+
+## Eskalasi Invasi Oranye dan Aroma Menyengat
+
+Minggu-minggu berikutnya, situasi di Perumahan Tapir Sejahtera tidak membaik; malah memburuk dengan gaya yang semakin teatrikal. Formasi terbang nyamuk menjadi lebih ambisius. Mereka tidak lagi sekadar membentuk tapir menguap, tapi juga replika Menara Eiffel mini, diagram alir proses pembuatan tahu bulat, bahkan potret samar wajah ketua RT periode sebelumnya (yang terkenal pelit senyum). Gigitan semakin intens. Warga mulai menanam wortel di mana-mana: di pot bunga ruang tamu, di bekas akuarium, di sepatu bot yang tidak terpakai. Harga saham perusahaan benih wortel lokal meroket secara misterius.
+
+Profesor Alkadri Rimpang berada di ambang keputusasaan ilmiah. Serum wortel supernya terbukti hanya efektif sebagai pemikat semut. Upayanya menerjemahkan pola terbang nyamuk menggunakan kamus sandi Morse kuno hanya menghasilkan rangkaian huruf tak berarti seperti "W-O-R-T-E-L-B-U-K-A-N-S-O-L-U-S-I-N-Y-A-B-O-D-O-H". Dia mulai curiga jangan-jangan nyamuk-nyamuk ini memang sengaja mengejeknya. Laboratorium garasinya kini lebih mirip kuil pemujaan wortel yang gagal, dipenuhi tabung reaksi berisi cairan oranye berjamur dan tumpukan wortel layu yang tampak depresi.
+
+Narator, dalam pengamatannya yang kadang simpatik kadang sinis, merasa bahwa fokus semua orang pada Profesor Rimpang dan wortelnya adalah sebuah pengalihan perhatian yang sempurna. Seperti pesulap yang mengayunkan sapu tangan warna-warni di satu tangan sementara tangan lainnya diam-diam mengambil dompet penonton. Semua mata tertuju pada kegagalan spektakuler sang Profesor dan kepanikan kolektif warga yang semakin oranye, sementara solusi (atau mungkin penyebab masalahnya) bisa jadi tersembunyi di tempat yang paling tidak terduga.
+
+Di tengah kekacauan inilah, Jajang Skopel mengalami momen frustrasi puncaknya. Setelah usulan pengadaan massal Semprot Kilat Cap Tapir Ngantuk ditolak Bu Lilis karena "dokumen lampiran kurang lengkap satu lembar fotokopi denah perumahan skala 1:500", dan setelah melihat segerombolan nyamuk membentuk tulisan "JAJANG BAU KENCUR" di depan jendelanya, kesabarannya habis.
+
+Dengan geraman tertahan, dia meraih kaleng obat nyamuk tua yang berdebu dari kotak peralatannya – kaleng "Anti-Nyamuk Aroma Durian Busuk - Edisi Terbatas Kadaluarsa". "Ah, persetan!" gumamnya. Dia tidak berniat menggunakannya untuk membunuh nyamuk; kaleng itu lebih merupakan simbol pemberontakan pribadinya terhadap birokrasi dan nyamuk-nyamuk sok seniman itu. Dia berdiri di terasnya, yang kebetulan bersebelahan dengan jendela laboratorium Profesor Rimpang yang terbuka, dan menyemprotkan sedikit isinya ke udara. Sekadar untuk melampiaskan kekesalan.
+
+Angin sore yang sepoi-sepoi membawa kepulan asap beraroma aneh – perpaduan menyengat antara durian terlalu matang, kaus kaki pemain bola setelah pertandingan final, dan sedikit nada kimiawi yang tak terlukiskan – ke arah jendela Profesor Rimpang. Itu adalah aroma yang cukup kuat untuk membuat cicak di dinding pingsan sejenak.
+
+## Epifani di Tengah Kepulan Asap Durian
+
+Profesor Rimpang sedang duduk termenung di depan mikroskopnya, menatap irisan tipis wortel varietas *Imperator* dengan ekspresi kalah. Eksperimen terakhirnya, mencoba menghipnotis nyamuk dengan cahaya oranye yang dipantulkan melalui prisma wortel, hanya berhasil membuatnya sakit kepala. Udara di laboratoriumnya terasa pengap, penuh aroma kegagalan dan beta-karoten yang teroksidasi.
+
+Tiba-tiba, sebuah aroma baru yang menusuk hidung menyelinap masuk melalui jendela yang terbuka. Aroma yang sangat tidak biasa, sangat kuat, dan sama sekali tidak berhubungan dengan wortel. Itu adalah... durian? Tapi bukan durian segar yang menggoda selera. Ini lebih seperti durian yang sudah menyerah pada hidup dan memutuskan untuk membusuk dengan cara paling ofensif. Bercampur dengan bau khas logamik samar yang kadang menyertai kehadiran nyamuk-nyamuk berpola.
+
+Profesor Rimpang mengernyit. Indra penciumannya, yang biasanya sangat peka terhadap nuansa aroma tanah dan akar-akaran, kini diserang oleh bau yang benar-benar asing. Dia bangkit dan berjalan ke jendela, lebih karena penasaran daripada apa pun.
+
+Dan saat itulah dia melihatnya.
+
+Segerombolan kecil nyamuk yang tadi sedang berlatih formasi bintang David di atas pot bunga kaktusnya, tiba-tiba menjadi kacau balau saat terkena kepulan asap beraroma durian busuk itu. Formasi mereka hancur. Mereka terbang tak menentu, menabrak satu sama lain, beberapa bahkan tampak pusing dan hinggap di daun jendela dengan cara yang sangat tidak elegan. Mereka kehilangan... *sinkronisasi* mereka.
+
+Otak Profesor Rimpang, yang selama ini terfiksasi pada wortel, tiba-tiba berputar ke arah yang berbeda. Dia melihat ke luar jendela, ke arah teras Jajang Skopel. Dia melihat Jajang berdiri di sana, memegang sebuah kaleng tua yang tampak mencurigakan. Sebuah kaleng berlabel... "Anti-Nyamuk Aroma Durian Busuk". Yang *kadaluarsa*.
+
+Sebuah ide gila, sebuah epifani yang berbau sangat tidak sedap, mulai terbentuk di benaknya. Mungkinkah... mungkinkah aroma mengerikan dari obat nyamuk kadaluarsa itu adalah kunci untuk mengacaukan... apa pun yang membuat nyamuk-nyamuk ini terbang berpola? Mungkinkah solusi untuk masalah paling rumit di Perumahan Tapir Sejahtera justru datang dari produk gagal yang bahkan produsennya mungkin sudah lupakan?
+
+Dia teringat pada kaleng itu. Jajang pernah bilang itu hanya kenang-kenangan. Detail kecil yang selama ini diabaikannya karena terlalu sibuk memikirkan struktur seluler wortel. Kaleng obat nyamuk durian busuk kadaluarsa. Itu dia. Jawaban yang absurd, tidak elegan, dan berbau menyengat. Tapi mungkin, hanya mungkin, itu adalah jawaban yang benar.
+
+## Operasi Semprot Sinkronisasi Tapir
+
+Meyakinkan Jajang Skopel untuk menggunakan 'senjata rahasia' beraroma durian busuknya bukanlah hal mudah.
+"Pakai ini? Yang benar saja, Prof!" protes Jajang, memandangi kaleng kadaluarsa itu seolah-olah itu adalah artefak terkutuk. "Ini baunya bisa bikin tapir pingsan! Warga bisa ngamuk!"
+"Justru itu intinya, Jajang!" balas Profesor Rimpang, matanya bersinar dengan keyakinan baru yang sedikit gila. "Aroma mengerikan inilah yang mengganggu 'frekuensi' mereka! Aku melihatnya sendiri! Mereka kehilangan formasi! Ini bukan tentang membunuh, ini tentang *mengacaukan*!"
+Setelah perdebatan sengit yang melibatkan diagram alir sederhana yang digambar Profesor di tanah menggunakan ranting (menggambarkan 'gelombang bau' mengganggu 'gelombang formasi nyamuk'), dan janji Profesor untuk membeli tiga kaleng Semprot Kilat Cap Tapir Ngantuk (setelah masalah selesai), Jajang akhirnya setuju, meskipun dengan enggan.
+
+Langkah berikutnya adalah melibatkan Bu Lilis Karburator. Awalnya, Bu Lilis skeptis. "Menyemprotkan obat nyamuk kadaluarsa beraroma durian busuk secara massal? Apakah ada preseden hukum untuk ini? Bagaimana dengan dampak lingkungan? Formulir apa yang harus kita gunakan?"
+Profesor Rimpang, dengan bantuan Jajang yang kini (agak) antusias, berhasil meyakinkan Bu Lilis bahwa ini adalah tindakan darurat demi "Kepentingan Umum dan Kestabilan Pasokan Wortel Nasional". Bu Lilis, melihat potensi penyelesaian krisis yang bisa dicatat dalam laporan akhir masa jabatannya (dan mungkin mengurangi tumpukan formulir LGINSEB-EUU di mejanya), akhirnya menyetujui operasi tersebut. Dia segera merancang formulir baru: "Formulir Permohonan Izin Penyemprotan Aroma Tidak Lazim Skala Komunitas (FPIPATL-SK) Versi 1.0", lengkap dengan denah perumahan yang harus ditandai titik-titik penyemprotan strategis.
+
+Maka, pada suatu senja yang aneh, dimulailah "Operasi Semprot Sinkronisasi Tapir". Jajang Skopel, kini didapuk sebagai Eksekutor Aroma Utama, berdiri di titik tertinggi perumahan (atap pos satpam), memegang satu-satunya kaleng Anti-Nyamuk Aroma Durian Busuk yang tersisa. Profesor Rimpang berada di bawahnya, menggunakan 'teropong wortel' buatannya (dua wortel panjang yang dilubangi dan disatukan dengan selotip) untuk mengamati formasi nyamuk dan memberi aba-aba. Bu Lilis Karburator berdiri di samping Profesor, memegang megafon dan stopwatch, memastikan operasi berjalan sesuai jadwal dan denah yang telah disetujui dalam formulir FPIPATL-SK.
+
+"Formasi Delta-Seven terdeteksi di atas Blok G!" seru Profesor Rimpang, mengintip lewat teropong wortelnya. "Arah angin stabil dari Barat Daya! Jajang, siapkan semprotan!"
+"Siap, Prof!" balas Jajang, suaranya sedikit teredam oleh masker gas darurat yang dipinjamnya dari klub pecinta alam SMA sebelah.
+"Tunggu aba-aba saya... Tiga... Dua... Satu... SEMPROT!"
+Jajang menekan nozzle kaleng itu. Kepulan asap beraroma durian busuk yang legendaris menyembur ke udara, terbawa angin menuju formasi nyamuk yang sedang membentuk logo sebuah merek mi instan terkenal.
+
+Efeknya instan dan dramatis. Nyamuk-nyamuk yang terkena asap langsung buyar. Formasi hancur total. Mereka terbang zig-zag tak menentu, beberapa menabrak jendela, yang lain terbang rendah seperti pesawat kehabisan bahan bakar. Kepanikan melanda koloni nyamuk artistik itu.
+"Berhasil! Berhasil!" seru Profesor Rimpang.
+"Lanjutkan penyemprotan sesuai Sektor 3B dalam denah!" perintah Bu Lilis lewat megafon, suaranya sedikit bergetar karena menahan bau.
+
+Selama satu jam berikutnya, pemandangan surealis itu berlanjut. Jajang menyemprotkan sisa-sisa obat nyamuk kadaluarsanya secara strategis, diarahkan oleh Profesor dengan teropong wortelnya, diawasi oleh Bu Lilis dengan stopwatch dan formulirnya. Warga yang penasaran keluar rumah (sambil menutup hidung) menyaksikan operasi aneh tersebut. Nyamuk-nyamuk geometris itu, yang tadinya begitu presisi dan mengintimidasi, kini kocar-kacir seperti pasukan yang kehilangan komandannya dalam kabut asap berbau paling aneh sedunia. Perlahan tapi pasti, mereka menghilang, terbang menjauh dari Perumahan Tapir Sejahtera, mungkin kembali ke sumber mereka yang misterius (beberapa warga berspekulasi itu pabrik keripik wortel di ujung jalan yang sistem ventilasinya rusak, tapi tidak ada yang berani mengecek).
+
+Operasi dinyatakan berhasil tepat saat kaleng obat nyamuk Jajang benar-benar kosong.
+
+## Akibat dan Aroma yang Tertinggal
+
+Perumahan Tapir Sejahtera akhirnya bebas dari invasi nyamuk berpola. Kehidupan perlahan kembali normal, meskipun 'normal' kini memiliki definisi yang sedikit berbeda. Keinginan massal akan wortel mereda, digantikan oleh fenomena baru: banyak warga tiba-tiba mengembangkan hobi mengoleksi tutup botol limun langka, terinspirasi oleh Jajang Skopel. Pasar lokal kini kelebihan stok wortel, memicu perang harga singkat antara pedagang sayur.
+
+Namun, kemenangan itu datang dengan harga: seluruh perumahan kini diselimuti aroma samar tapi persisten dari durian busuk. Baunya menempel di tirai, di bantal sofa, bahkan di bulu kucing-kucing liar. Semprot Kilat Cap Tapir Ngantuk terbukti tidak efektif menghilangkan bau tersebut.
+
+Profesor Alkadri Rimpang, meskipun teorinya tentang bio-resonansi wortel terbukti salah total, tidak sepenuhnya kecewa. Dia mengakui, dengan sedikit enggan, bahwa solusi kimiawi (meskipun kadaluarsa dan berbau aneh) kadang bisa berguna. Namun, dia sudah menemukan proyek penelitian baru: mengembangkan varietas wortel super yang mampu menyerap dan menetralisir bau durian busuk. Laboratorium garasinya kini dipenuhi eksperimen yang melibatkan parutan wortel dan kaus kaki bekas Jajang (sebagai sumber aroma).
+
+Jajang Skopel mendadak menjadi pahlawan lokal. Warga menyalaminya di jalan, mengucapkan terima kasih karena telah mengusir nyamuk neraka itu, meskipun mereka melakukannya sambil sedikit menutup hidung. Sayangnya, ketenaran tidak bisa mengembalikan stok Anti-Nyamuk Aroma Durian Busuk miliknya yang kini habis tak bersisa. Dia mencoba menghubungi produsennya, tapi perusahaan itu ternyata sudah bangkrut sejak lima belas tahun lalu.
+
+Bu Lilis Karburator sibuk bukan main. Dia sedang merancang formulir baru: "Formulir Evaluasi Kepuasan Warga Pasca-Insiden Aroma Tidak Sedap dan Usulan Solusi Penetralisir Bau (FEKWPIA-TSUSB) - Lampirkan Sampel Udara Jika Memungkinkan". Dia juga mempertimbangkan untuk mengusulkan perubahan nama perumahan menjadi "Tapir Sejahtera Beraroma Khas".
+
+Narator, yang kini bisa tidur siang tanpa diganggu nyamuk berpola atau aroma wortel yang menusuk, merenung. Mungkin saja, dalam skema besar alam semesta yang absurd ini, hubungan antara wortel, nyamuk, obat nyamuk kadaluarsa, durian busuk, tutup botol limun, dan birokrasi tingkat RT jauh lebih rumit dan saling terkait daripada yang bisa dibayangkan oleh otak manusia (atau kucing). Mungkin nyamuk itu adalah kritikus seni yang gagal, atau kurir antar-dimensi yang salah alamat. Atau mungkin, hanya mungkin, semua ini hanyalah akibat dari seseorang di pabrik keripik wortel yang tidak sengaja menumpahkan ekstrak durian ke dalam tangki insektisida eksperimental mereka. Siapa tahu? Yang jelas, hidup di Perumahan Tapir Sejahtera tidak akan pernah sama lagi. Dan mungkin sedikit lebih... wangi? Tergantung definisi Anda tentang 'wangi'.
+
+---
+**Illustration:** "An eccentric professor wearing a lab coat adorned with carrot pins, peering intensely through a 'telescope' made of two large carrots taped together, directing a nervous man in a makeshift gas mask who is spraying a foul-smelling green mist from an old, dented aerosol can labeled 'Durian Busuk'. Nearby, a stern-looking woman in official attire holds a megaphone and a stopwatch, consulting a complicated-looking form amidst confused-looking geometric mosquitoes flying chaotically away from the mist. The scene is set on a suburban rooftop at dusk, the neighborhood below subtly smelling of rotten durian. Style: Douglas Adams book cover illustration, absurdist humor."

@@ -1,0 +1,152 @@
+# Keajaiban Berbusa di Lorong Tiga Belas
+
+## Bab Satu: Obsesi Aroma Mawar Palsu
+
+Kompleks Wangi Sejahtera bukanlah tempat tinggal biasa. Ia adalah benteng pertahanan terhadap ketidaksempurnaan dunia luar—terutama ketidaksempurnaan aromatik dan higienis. Dibangun di atas prinsip bahwa kebahagiaan sejati hanya dapat dicapai melalui lantai yang bisa dijilat (meski tak ada yang pernah benar-benar mencobanya, setidaknya tidak secara resmi) dan udara yang disaring hingga molekul debu terakhir gemetar ketakutan, kompleks ini adalah surga bagi mereka yang menganggap sebatang sabun sebagai artefak suci dan cairan pembersih sebagai air kehidupan. Dindingnya dicat putih steril yang memantulkan sinar matahari dengan intensitas yang bisa membuat malaikat sekalipun memakai kacamata hitam. Peraturan kompleks, yang terukir pada plakat perunggu mengkilap di gerbang utama (dan diulang dalam buletin mingguan setebal novel tipis), melarang segala hal mulai dari menjemur pakaian berwarna cerah di hari Selasa hingga memikirkan tentang lumpur.
+
+Di jantung nirwana antiseptik ini, tepatnya di unit 3B Blok Cendana (blok paling obsesif di kompleks), tinggallah Agnes Sabuningsih. Nama belakangnya bukanlah kebetulan; ia lahir dari keluarga yang meyakini bahwa peradaban dimulai bukan dengan api atau roda, melainkan dengan penemuan saponifikasi. Bagi Agnes, hidup adalah perjuangan konstan melawan kuman, noda, dan bau-bauan tak sedap yang berani menyusup dari dunia luar yang barbar. Koleksi sabunnya legendaris, tersusun rapi berdasarkan warna, aroma, tingkat pH, dan—yang paling penting—kemurnian bahan. Ada sabun dari susu keledai Pyrenean yang dimandikan dengan air gletser, sabun minyak zaitun dari pohon yang hanya disiram embun pagi, sabun arang bambu dari hutan terpencil yang dijaga oleh panda-panda bisu.
+
+Namun, permata mahkota koleksinya, benda yang ia simpan dalam kotak beludru berpendingin di lemari paling aman di apartemennya, adalah sebatang sabun batangan berwarna gading pucat dengan tekstur yang aneh. Permukaannya tidak mulus seperti sabun biasa, melainkan sedikit bergelombang, seolah-olah pasir halus terperangkap di dalamnya, namun saat disentuh terasa licin dan hangat secara ganjil. Tidak ada merek, tidak ada kemasan asli. Ia menemukannya bertahun-tahun lalu di sebuah toko barang antik kumuh yang menjual segala macam artefak meragukan, terjepit di antara kaki palsu era Victoria dan koleksi perangko bergambar jamur halusinogen. Penjualnya, seorang pria tua dengan kedipan mata konspiratif, hanya bergumam bahwa sabun itu "bereaksi terhadap ketidakjujuran" sebelum menguap ke balik tirai manik-manik. Agnes, tentu saja, menganggapnya omong kosong eksentrik, tapi ia tak bisa menolak daya tarik sabun aneh itu. Ia belum pernah menggunakannya, takut merusak keunikannya, atau lebih buruk lagi, mengetahui bahwa penjual itu benar. Sabun itu adalah pusaka pribadinya, simbol kesempurnaan higienis yang belum terjamah.
+
+Kedamaian steril Agnes mulai retak pada suatu Selasa pagi yang cerah (hari di mana warna cerah dilarang). Sebuah aroma baru yang mengganggu mulai merayap masuk melalui celah jendela dapurnya yang tertutup rapat. Bukan bau sampah atau polusi biasa, melainkan aroma berat, berminyak, namun... anehnya menggoda. Seperti kentang goreng yang dimasak dengan ambisi kosmik. Sumbernya segera teridentifikasi: sebuah gerobak makanan reyot yang secara ajaib muncul persis di luar gerbang kompleks. Di belakang gerobak itu berdiri seorang pria berperawakan sedang, dengan senyum lebar permanen dan celemek yang tampak membutuhkan perkenalan lebih intim dengan salah satu sabun Agnes. Namanya, menurut papan nama tulisan tangan yang miring, adalah Pak Broto Lemakdadi. Spesialisasinya: Gorengan Aneka Rasa dengan "Lemak Nabati Rahasia Keluarga".
+
+Bagi Agnes, ini lebih dari sekadar gangguan; ini adalah invasi. Minyak! Lemak! Di ambang pintu gerbang surga higienisnya! Ia bisa merasakan partikel-partikel lemak mikroskopis melayang di udara, menodai tirai putihnya, mengendap di permukaan mejanya yang berkilauan, dan yang paling mengerikan, mungkin mengganggu keseimbangan kimiawi koleksi sabunnya yang berharga. Aroma mawar palsu dari penyegar udara otomatisnya berjuang keras melawan serbuan bau gorengan, menciptakan pertempuran olfaktori epik di ruang tamunya. Sesuatu harus dilakukan. Dan Agnes Sabuningsih tahu persis siapa yang harus dihubungi.
+
+## Bab Dua: Kedatangan Inspektur dan Aroma-Meter 9000
+
+Telepon ke Badan Pengawas Aroma dan Sanitasi (BPASI) cabang lokal berdering tepat tujuh kali sebelum diangkat oleh suara yang terdengar seperti kerikil digiling dalam kaleng biskuit. Agnes, dengan napas tertahan dan suara bergetar karena kemarahan higienis, melaporkan pelanggaran berat terhadap Pasal 17 Ayat 4b Peraturan Kompleks Wangi Sejahtera (tentang intrusi aroma non-standar ke dalam zona steril) dan kemungkinan pelanggaran beberapa lusin peraturan BPASI yang bahkan belum ia baca tapi ia yakin pasti ada.
+
+Kurang dari satu jam kemudian—kecepatan yang mencurigakan untuk sebuah badan birokrasi—sebuah mobil van berwarna krem pudar dengan logo BPASI yang sedikit terkelupas berhenti di depan gerbang kompleks. Keluarlah Inspektur Kebersihan Jatmiko. Ia adalah perwujudan berjalan dari formulir yang rumit: kemeja lengan pendek berwarna khaki yang terlalu ketat, celana bahan yang terlalu tinggi di pinggang, dan kacamata berbingkai tebal yang bertengger di hidung seolah takut jatuh ke dalam jurang ketidakbersihan di bawahnya. Di lehernya tergantung sebuah alat yang tampak seperti persilangan antara pengering rambut tahun 70-an dan detektor logam yang terlalu ambisius. Ini adalah Aroma-Meter 9000, kebanggaan dan teror BPASI.
+
+"Inspektur Jatmiko," ia memperkenalkan diri kepada Agnes, yang sudah menunggu di gerbang dengan sapu tangan ditekan ke hidungnya. "Saya di sini untuk menyelidiki laporan... *hirupan udara yang mencurigakan*." Jatmiko berbicara dengan nada datar yang menyiratkan bahwa ia telah melihat (atau lebih tepatnya, mencium) segalanya dan tidak ada yang bisa membuatnya terkesan, meskipun matanya sedikit berkedut saat Aroma-Meter 9000 mengeluarkan bunyi 'bip' pelan ke arah gerobak Pak Broto.
+
+Investigasi dimulai. Jatmiko menghabiskan dua puluh menit pertama untuk mengkalibrasi Aroma-Meter 9000, sebuah proses yang melibatkan gumaman tidak jelas, penyesuaian kenop-kenop kecil, dan sesekali mengarahkannya ke bunga plastik di pos satpam untuk mendapatkan 'pembacaan dasar'. Agnes mengawasinya dengan ketidaksabaran yang membara, sesekali menyela dengan teori-teori tentang bagaimana partikel lemak dapat memutasi menjadi superkuman di bawah sinar matahari tropis.
+
+"Tenang, Bu Agnes," kata Jatmiko, mengelap keringat di dahinya dengan sapu tangan berpola kotak-kotak yang serasi dengan dasi kupu-kupunya (yang juga berpola kotak-kotak). "Prosedur harus diikuti. Kita tidak bisa gegabah dalam urusan aroma." Ia kemudian mendekati gerobak Pak Broto dengan langkah-langkah hati-hati seorang penjinak bom yang mendekati kue ulang tahun yang mencurigakan.
+
+Pak Broto menyambutnya dengan senyum lebar yang sama. "Selamat pagi, Pak Inspektur! Mau coba tempe mendoan super? Hari ini pakai resep baru, lebih *krenyes*!"
+
+Jatmiko mengangkat tangan. "Tidak, terima kasih, Pak... Broto. Saya sedang menjalankan tugas resmi." Ia mengarahkan moncong Aroma-Meter 9000 ke arah wajan penggorengan Pak Broto yang mendesis. Alat itu berputar, berdengung, lalu mengeluarkan serangkaian bunyi 'bip-bop-bip' yang membingungkan sebelum mencetak secarik kertas kecil seperti struk belanja.
+
+Jatmiko mempelajari cetakan itu dengan kening berkerut. "Hmm... menarik. Terdeteksi jejak... *Allium sativum*... *Curcuma longa*... dan... partikel tak dikenal dengan indeks refraksi aroma 7.8 Pi."
+
+"Itu bumbu rahasia keluarga, Pak!" seru Pak Broto riang. "Turun-temurun!"
+
+Agnes mendengus. "Rahasia keluarga atau limbah industri, Pak Inspektur?"
+
+Sebelum Jatmiko bisa menjawab, perhatian mereka teralihkan oleh gerakan di bawah gerobak. Seekor makhluk berbulu coklat kusam, dengan ukuran sebesar anjing kecil tapi bentuk tubuh yang lebih mirip babi air gembul, muncul dari bayang-bayang. Matanya bulat dan tampak penuh perhitungan filosofis yang mendalam tentang alam semesta atau, lebih mungkin, tentang potongan bakwan berikutnya yang mungkin jatuh. Ia mengendus-endus udara, lalu dengan gesit menyambar sepotong kecil adonan gorengan yang jatuh di dekat roda gerobak sebelum menghilang kembali ke semak-semak di seberang jalan.
+
+"Itu... itu kapibara?" tanya Jatmiko, kacamatanya melorot sedikit.
+
+"Oh, itu Si Kumal," kata Pak Broto santai. "Dia sering mampir. Suka gorengan saya."
+
+Agnes tampak ngeri. "Hewan pengerat liar di dekat sumber makanan? Ini pelanggaran sanitasi tingkat akut!"
+
+Jatmiko mencatat sesuatu di buku catatannya yang tebal. "Keberadaan *Hydrochoerus hydrochaeris* di zona peri-urban... perlu studi dampak lingkungan lebih lanjut." Investigasi awal berakhir tanpa kesimpulan jelas, hanya menyisakan lebih banyak pertanyaan, secarik kertas berisi data aroma yang membingungkan, dan seekor kapibara misterius yang kini menjadi bagian dari teka-teki berminyak ini.
+
+## Bab Tiga: Misteri Lemak Nabati Berkilau
+
+Hari-hari berikutnya di Kompleks Wangi Sejahtera diwarnai ketegangan berminyak. Agnes Sabuningsih mengubah apartemennya menjadi pos pengamatan, lengkap dengan teropong yang biasanya ia gunakan untuk memastikan tetangganya menyortir sampah daur ulang dengan benar. Fokusnya kini tertuju pada gerobak Pak Broto dan, khususnya, pada jeriken-jeriken plastik buram berisi 'lemak nabati rahasia' yang ia gunakan. Ada sesuatu yang aneh dengan lemak itu. Di bawah cahaya matahari tertentu, atau saat Pak Broto menuangkannya ke wajan panas, Agnes bersumpah melihat kilauan samar, seperti debu bintang yang terperangkap dalam minyak kelapa sawit.
+
+Pak Broto sendiri tetap menjadi teka-teki ceria. Ia menyapa setiap pelanggan dengan antusiasme yang sama, menggoreng dengan kecepatan yang hampir tak manusiawi, dan sesekali bersenandung lagu-lagu yang nadanya terdengar familiar tapi liriknya sepertinya tentang konstelasi jauh atau resep acar mentimun antarplanet. Ketika ditanya tentang lemaknya, ia hanya tertawa dan berkata, "Oh, ini resep Nenek Buyut. Beliau dapat ilhamnya waktu... uh... bertapa di kawah gunung berapi."
+
+Sementara itu, Si Kumal, sang kapibara filsuf, menjadi pengunjung tetap gerobak Pak Broto. Ia tidak lagi hanya menunggu remah-remah yang jatuh. Beberapa kali, Agnes melihatnya dengan cekatan menjulurkan moncongnya dan 'mencuri' gumpalan kecil lemak beku yang mungkin tercecer, atau bahkan menjilat sedikit minyak sisa dari wajan yang sudah dingin ketika Pak Broto lengah. Kelakuannya mulai menunjukkan keanehan. Suatu sore, setelah sesi 'ngemil' lemak curian, Agnes melihat Si Kumal duduk diam di bawah pohon flamboyan. Yang aneh, bulu di sekitar moncongnya tampak sedikit... bercahaya. Bukan cahaya terang, lebih seperti pendar lembut kehijauan yang hilang saat ia berkedip. Agnes mengucek matanya, menyalahkan pantulan sinar matahari atau mungkin efek samping dari menghirup terlalu banyak pembersih lantai beraroma pinus.
+
+Inspektur Jatmiko kembali beberapa kali, setiap kali dengan formulir baru yang lebih rumit dan pertanyaan yang semakin tidak relevan. "Pak Broto, apakah Anda bisa mengonfirmasi bahwa lemak nabati Anda tidak mengandung isotop Plutonium yang tidak stabil?" tanyanya pada satu kunjungan, sambil mengacungkan Geiger counter yang disetel ke tingkat sensitivitas 'paranoia'. Pak Broto, sambil membalik tahu isi, menjawab dengan riang, "Wah, kurang tahu, Pak Inspektur. Resep Nenek Buyut tidak mencantumkan itu. Tapi rasanya dijamin aman, kok!"
+
+Di lain waktu, Jatmiko mencoba mengambil sampel lemak untuk dianalisis di laboratorium BPASI yang legendaris (dan dirumorkan memiliki tingkat kontaminasi silang tertinggi di belahan bumi selatan). Proses pengambilan sampel itu sendiri adalah sebuah komedi absurditas birokratis, melibatkan tiga jenis tabung steril, formulir persetujuan rangkap lima, dan sumpah di bawah Kitab Peraturan BPASI bahwa sampel tidak akan digunakan untuk tujuan menggoreng pribadi. Pak Broto menyerahkan sampel dengan senang hati, bahkan menawarkan untuk menambahkan sedikit bumbu rahasia agar hasil labnya "lebih seru".
+
+Agnes semakin frustrasi. Investigasi resmi berjalan lambat seperti siput yang berenang di molase. Bau gorengan terus menyusup. Dan kini ada kapibara yang mungkin atau mungkin tidak berpendar secara halus. Ia merasa harus mengambil tindakan sendiri. Dan ia tahu persis senjata apa yang akan ia gunakan.
+
+## Bab Empat: Sabun Antik dan Reaksi Tak Terduga
+
+Dipenuhi tekad suci seorang martir kebersihan, Agnes Sabuningsih mengambil keputusan drastis. Jika otoritas tidak bisa menetralisir ancaman berminyak ini, ia akan melakukannya sendiri. Senjatanya? Tentu saja, sabun. Bukan sembarang sabun, tapi pusaka berharganya: sabun batangan berwarna gading pucat dengan tekstur bergelombang yang aneh. Ia tidak tahu persis apa yang akan dilakukannya, tapi ia memiliki keyakinan buta bahwa kemurnian absolut dari sabun ini entah bagaimana akan melawan efek jahat dari lemak nabati Pak Broto.
+
+Rencananya sederhana, dalam keabsurdannya. Ia akan menunggu hingga larut malam, ketika Pak Broto sudah pulang dan jalanan sepi. Kemudian, ia akan menyelinap keluar dengan membawa seember air hangat dan sabun antik tersebut. Tujuannya: 'mencuci' trotoar di depan bekas lokasi gerobak Pak Broto, membersihkan sisa-sisa minyak yang mungkin tertinggal, dan menciptakan perisai aromatik pelindung.
+
+Malam itu, di bawah cahaya bulan sabit yang tampak curiga, Agnes melaksanakan misinya. Udara terasa dingin dan sunyi, hanya suara jangkrik dan dengung samar lemari es di apartemennya yang menemaninya. Ia berlutut di trotoar, merasakan kembali tekstur aneh sabun itu di tangannya – licin namun berpasir, hangat meski malam dingin. Dengan hati-hati, ia mencelupkan sabun ke dalam ember air hangat.
+
+Saat itulah sesuatu yang tidak terduga terjadi.
+
+Sabun itu tidak langsung berbusa seperti sabun normal. Sebaliknya, air di sekitarnya mulai berputar perlahan, mengeluarkan cahaya kehijauan lembut yang mengingatkan Agnes pada pendaran Si Kumal. Kemudian, terdengar suara mendesis pelan, seperti minuman bersoda yang dibuka di ruang hampa. Agnes memperhatikan, terpesona sekaligus waspada. Ia menggosokkan sabun itu ke permukaan trotoar yang sedikit berminyak (jejak terakhir dari aktivitas Pak Broto hari itu).
+
+Reaksinya instan dan membingungkan. Di tempat sabun menyentuh noda minyak samar, muncul percikan warna-warni kecil, seperti kembang api mini. Udara dipenuhi aroma tajam lavender yang bercampur dengan bau ozon dan, anehnya, sedikit bau roti panggang. Lalu, kejadian paling aneh terjadi. Seekor cicak yang kebetulan merayap di dinding dekat situ tiba-tiba berhenti, berdiri dengan dua kaki belakangnya, melakukan putaran singkat ala balet, lalu jatuh pingsan dengan ekspresi terkejut di wajah reptilnya.
+
+Agnes menarik tangannya seolah tersengat listrik. Apa yang baru saja terjadi? Sabun ini... bereaksi terhadap lemak itu. Bukan hanya membersihkan, tapi melakukan sesuatu yang jauh lebih aneh, sesuatu yang melibatkan fisika partikel cicak dan aroma sarapan pagi. Ia menatap sabun di tangannya dengan pandangan baru. Ini bukan sekadar sabun antik. Ini adalah... sesuatu yang lain.
+
+Keesokan paginya, Inspektur Jatmiko datang lagi untuk "inspeksi lanjutan rutin". Agnes, masih sedikit terguncang oleh kejadian semalam, mencoba menjelaskan tentang reaksi aneh sabun dan cicak penari. Jatmiko mendengarkan dengan ekspresi sabar yang dipaksakan, lalu mengeluarkan buku catatannya.
+
+"Hmm, Bu Agnes," katanya sambil menyesuaikan kacamatanya. "Deskripsi Anda konsisten dengan fenomena 'halusinasi olfaktori akibat stres lingkungan' atau kemungkinan 'pelepasan gas rawa sporadis'. Mengenai *Lacertilia saltans*... mungkin hanya kejang otot biasa. Saya sarankan Anda beristirahat dan mungkin mencoba teh kamomil." Ia menutup buku catatannya dengan bunyi 'klik' final. Penjelasan ilmiah (versi BPASI) telah diberikan. Kasus ditutup (dalam pikirannya). Tapi bagi Agnes, misteri ini baru saja dimulai. Dan sabun antiknya kini terasa jauh lebih penting – dan berpotensi lebih berbahaya.
+
+## Bab Lima: Eskalasi Busa dan Kapibara Bercahaya
+
+Kehidupan di Kompleks Wangi Sejahtera memasuki fase baru yang lebih aneh. Kejadian cicak penari mungkin dianggap Jatmiko sebagai anomali, tapi efek interaksi antara lemak nabati berkilau Pak Broto dan sabun antik Agnes mulai menyebar dengan cara yang halus namun tak terbantahkan.
+
+Si Kumal adalah episentrum keanehan yang paling jelas. Setelah beberapa kali lagi 'kontak' tidak sengaja dengan residu sabun (mungkin dari trotoar yang dicuci Agnes) dan terus mengonsumsi lemak Pak Broto, pendaran hijaunya tidak lagi halus. Kini, di malam hari, ia bersinar cukup terang untuk membaca label pada sekaleng makanan kucing (jika saja ia bisa membaca atau tertarik pada makanan kucing). Lebih aneh lagi, ia mulai menarik benda-benda kecil. Bukan secara magnetis, tapi lebih seperti... benda-benda itu *ingin* berada di dekatnya. Sendok teh yang hilang, tutup botol, bahkan kaus kaki sebelah kiri Pak Satpam ditemukan berkumpul secara misterius di sekitar tempat favorit Si Kumal berjemur. Fenomena paling membingungkan adalah ketika sekawanan kupu-kupu raja mulai mengikutinya ke mana-mana, terbang dalam formasi yang kadang-kadang, jika dilihat dari sudut yang tepat dan dengan imajinasi yang cukup, tampak mengeja slogan iklan deterjen populer.
+
+Sementara itu, Inspektur Jatmiko menerima hasil lab awal dari sampel lemak Pak Broto. Hasilnya adalah mimpi buruk birokratis. Laporan setebal 30 halaman itu penuh dengan jargon ilmiah yang saling bertentangan, grafik pai yang tidak masuk akal, dan kesimpulan yang menyatakan bahwa lemak tersebut "secara kimiawi ambigu" dan menunjukkan "properti kuantum yang tidak terduga pada tingkat molekuler, namun kemungkinan besar tidak berbahaya bagi konsumen yang tidak memiliki alergi terhadap paradoks". Satu-satunya temuan konkret adalah adanya kadar tinggi senyawa tak dikenal yang oleh komputer lab diberi nama sementara "Fatulon-B". Ini cukup untuk membuat Jatmiko semakin pusing dan memutuskan bahwa masalahnya pasti terletak pada *bahan* lemak itu, bukan interaksi aneh yang dilaporkan Agnes. Fokusnya kini adalah membuktikan bahwa Pak Broto menggunakan bahan tambahan ilegal, sebuah umpan merah sempurna yang mengalihkan perhatian dari kebenaran yang jauh lebih berbusa.
+
+Pak Broto, di tengah semua ini, tetap menjadi Oase Ketenangan Berminyak. Ia terus menggoreng, bersenandung lagu-lagu anehnya, dan menanggapi pertanyaan Jatmiko dengan jawaban yang ambigu dan ceria. "Fatulon-B? Wah, mungkin itu dari *kembang turi* yang saya pakai, Pak Inspektur. Biar lebih wangi," katanya suatu kali, sambil mengedipkan mata. Apakah ia tahu lebih banyak daripada yang ia tunjukkan? Apakah kilauan di lemaknya dan lagu-lagu antarplanetnya adalah petunjuk? Agnes mulai curiga bahwa Pak Broto mungkin bukan sekadar penjual gorengan biasa.
+
+Agnes sendiri semakin terobsesi dengan sabun antiknya. Ia menyimpannya lebih rapat, sesekali mengeluarkannya hanya untuk merasakan tekstur berpasir yang hangat itu. Ia yakin sabun itu adalah kunci untuk menghentikan... yah, ia tidak yakin menghentikan apa, tapi ia yakin sabun itulah kuncinya. Ia mulai membaca buku-buku alkimia tua dan jurnal kimia obskur, mencari petunjuk tentang sabun yang bereaksi dengan lemak dengan cara yang melibatkan cicak menari dan kaus kaki yang berkumpul. Hasilnya nihil, hanya membuatnya semakin yakin bahwa ia berurusan dengan sesuatu yang benar-benar unik. Ketegangan di kompleks semakin terasa, seperti gelembung sabun raksasa yang siap meledak.
+
+## Bab Enam: Operasi Pembersihan Besar-besaran
+
+Tekanan terhadap Inspektur Jatmiko mencapai titik didih. Laporan lab yang membingungkan, keluhan Agnes yang tak henti-hentinya (kini disertai diagram rumit tentang vektor pergerakan kaus kaki hilang), peraturan kompleks yang menuntut tindakan tegas terhadap "anomali aromatik dan pengerat berpendar", dan mungkin sedikit rasa malu karena belum bisa memecahkan kasus sederhana ini, akhirnya mendorongnya untuk mengambil langkah drastis. Ia mengumumkan "Operasi Kebersihan Terpadu Skala Penuh" yang ditujukan pada gerobak Pak Broto. Tujuannya: inspeksi menyeluruh, penyitaan sampel dalam jumlah besar, dan penerapan "Protokol Sanitasi Ekstrem BPASI Bab 12".
+
+Persiapan operasi ini menyerupai persiapan peluncuran roket skala kecil, atau setidaknya produksi teater amatir yang terlalu ambisius. Jatmiko merekrut satu-satunya asistennya, seorang pemuda kurus bernama Dodo yang tampak permanentas bingung dan alergi terhadap debu (pekerjaan yang ironis). Mereka dilengkapi dengan seragam hazmat versi kantor (lebih banyak plastik tipis daripada perlindungan nyata), jaring penangkap kupu-kupu ukuran industri (untuk "mengendalikan fauna terbang tak terduga"), dan Aroma-Meter 9000 yang kini telah di-upgrade dengan antena tambahan yang berputar tak menentu.
+
+Agnes mendengar tentang rencana inspeksi ini dengan perasaan campur aduk antara kemenangan dan kegelisahan. Ini adalah kesempatannya. Ia memutuskan untuk membawa sabun antiknya ke lokasi inspeksi. Bukan untuk mencuci lagi, tapi sebagai semacam... jimat? Atau mungkin senjata terakhir jika keadaan menjadi benar-benar aneh (sesuatu yang tampaknya semakin mungkin terjadi). Ia membungkus sabun itu dengan hati-hati menggunakan kain mikrofiber terbaiknya dan menyimpannya di dalam tas tangan yang biasanya hanya berisi tisu basah antiseptik dan semprotan anti-kuman ukuran travel.
+
+Pak Broto, ketika diberitahu tentang inspeksi besar-besaran itu, hanya tersenyum lebih lebar. "Wah, kehormatan besar! Silakan, Pak Inspektur. Mau saya siapkan gorengan spesial untuk tim inspeksi?" tawarannya, yang ditolak Jatmiko dengan gumaman tentang kontaminasi barang bukti.
+
+Pagi hari inspeksi tiba dengan langit cerah yang menipu. Udara terasa berat dengan antisipasi. Jatmiko dan Dodo tiba dengan van BPASI, menurunkan peralatan mereka dengan kikuk. Agnes mengambil posisi strategis di dekat gerbang, tas tangannya digenggam erat. Pak Broto sudah siap di gerobaknya, wajannya mendesis pelan, memancarkan aroma lemak nabati berkilau yang kini terasa seperti pertanda. Di seberang jalan, di bawah pohon flamboyan, sesosok kapibara berpendar samar mengamati dengan mata bulatnya yang bijaksana. Pertunjukan akan segera dimulai.
+
+## Bab Tujuh: Klimaks Berlemak dan Berbusa di Ambang Gerbang
+
+"Baiklah, Pak Broto," Inspektur Jatmiko memulai, suaranya sedikit bergetar meskipun ia berusaha terdengar tegas. Ia mengacungkan salinan Peraturan BPASI setebal bantal. "Berdasarkan Pasal 7 ayat 3 sub-bagian Delta, kami akan melakukan inspeksi mendalam terhadap fasilitas dan bahan baku Anda." Dodo berdiri di belakangnya, memegang jaring kupu-kupu dengan canggung seolah itu adalah ular berbisa.
+
+Pak Broto mengangguk riang. "Silakan, Pak Inspektur. Dapurnya terbuka!"
+
+Inspeksi dimulai dengan Jatmiko mengelilingi gerobak sambil mengarahkan Aroma-Meter 9000 ke segala penjuru. Alat itu mengeluarkan serangkaian bunyi bip, derit, dan sesekali suara mirip peluit kapal uap, tampaknya sama bingungnya dengan penggunanya. Dodo bertugas mengambil sampel, sebuah tugas yang ia lakukan dengan ketakutan yang nyata, menggunakan penjepit sepanjang satu meter untuk mengambil sejumput adonan dan setetes minyak, menjatuhkannya ke dalam tabung reaksi dengan bunyi 'plink' yang menyedihkan.
+
+Agnes maju mendekat, tangannya di dalam tas, menggenggam sabun antiknya. "Pastikan Anda memeriksa kandungan Fatulon-B itu, Inspektur!" serunya. "Saya yakin itu sumber masalahnya!"
+
+Saat itulah Si Kumal memutuskan untuk ikut serta. Mungkin tertarik oleh keributan, atau mungkin oleh aroma gabungan lemak, bumbu, dan kepanikan birokratis, ia berlari menyeberang jalan, bersinar lebih terang dari sebelumnya. Kupu-kupu pengikutnya terbang dalam formasi panik di sekelilingnya.
+
+"Tangkap pengerat itu!" teriak Jatmiko, melupakan sejenak protokol inspeksi. Dodo, terkejut, mengayunkan jaring kupu-kupunya ke arah Si Kumal. Ayunannya meleset jauh, malah mengenai kaki Jatmiko.
+
+Inspektur itu kehilangan keseimbangan. Dalam upaya putus asa untuk tidak jatuh, tangannya menggapai-gapai dan tanpa sengaja menyenggol jeriken besar berisi lemak nabati berkilau milik Pak Broto yang diletakkan di tepi gerobak. Jeriken itu terguling, tutupnya terbuka, dan gelombang minyak keemasan yang berkilauan tumpah ke trotoar.
+
+"Tidaaak!" jerit Agnes, naluri kebersihannya mengambil alih. Tanpa berpikir, ia mengeluarkan sabun antiknya dari tas. "Biar saya bersihkan!"
+
+Ia berlutut dan mulai menggosokkan sabun gading itu ke genangan lemak yang menyebar.
+
+Kali ini, reaksinya tidak main-main.
+
+Kontak antara sabun antik dalam jumlah besar dan lemak nabati berkilau dalam jumlah besar menciptakan efek yang spektakuler dan sama sekali tidak tercantum dalam buku manual BPASI mana pun. Terjadi ledakan tanpa suara, hanya pancaran cahaya hijau kebiruan yang intens. Dari titik kontak, busa mulai terbentuk dengan kecepatan eksponensial. Bukan busa sabun biasa, tapi busa tebal, berkilauan, dengan gelembung-gelembung seukuran bola voli yang memantulkan cahaya seperti disko.
+
+Busa itu mengembang, menelan trotoar, meluap ke jalan. Jatmiko, yang baru saja berhasil berdiri, terperangkap di tengahnya. Ia berteriak, tetapi suaranya teredam oleh dinding busa yang kini menjulang di sekelilingnya, membentuk kubah raksasa yang berkilauan. Dodo hanya bisa melongo, jaringnya terjatuh.
+
+Lebih banyak keanehan terjadi. Lampu jalan di dekatnya mulai berkedip-kedip mengikuti irama musik polka yang entah datang dari mana. Wajan penggorengan Pak Broto terangkat beberapa senti dari kompornya, melayang-layang dengan anggun seolah sedang mempertimbangkan karier di bidang balet peralatan dapur.
+
+Agnes berdiri terpaku, sabun di tangannya kini terasa panas membara dan dengan cepat melarut, menyusut menjadi seukuran kerikil lalu lenyap sama sekali dalam desisan terakhir. Ia menatap kubah busa yang memerangkap Jatmiko, lalu ke wajan terbang, lalu ke Pak Broto yang tampak geli alih-alih panik. Si Kumal duduk tenang di tepi kekacauan berbusa itu, pendarannya perlahan meredup, sementara kupu-kupunya kini terbang membentuk tanda tanya raksasa di udara.
+
+Klimaks telah tercapai. Berlemak, berbusa, dan benar-benar di luar nalar.
+
+## Bab Delapan: Akibat Wangi yang Aneh
+
+Seperti semua fenomena aneh yang tidak dapat dijelaskan oleh birokrasi, busa raksasa itu akhirnya mereda. Ia tidak meletus, melainkan perlahan-lahan menyusut, meninggalkan residu tipis berkilauan di trotoar dan seorang Inspektur Kebersihan yang sangat lepek dan bingung. Jatmiko muncul dari sisa-sisa busa seperti makhluk laut dalam yang terdampar, seragamnya basah kuyup, kacamatanya miring, dan rambutnya berdiri dengan gaya yang menentang gravitasi dan selera mode yang baik.
+
+Ia tergagap sejenak, lalu dengan sisa-sisa martabat birokratisnya, ia merapikan kemejanya (yang sia-sia) dan mengeluarkan buku catatannya yang secara ajaib masih kering. "Baiklah," gumamnya, menghindari tatapan mata semua orang. "Berdasarkan pengamatan... insiden ini kemungkinan disebabkan oleh... kombinasi langka antara listrik statis atmosferik... migrasi burung camar artik... dan... kualitas trotoar di bawah standar." Ia menulis laporannya dengan tangan gemetar, menyalahkan segala hal kecuali sabun antik dan lemak berkilau. Kasus ditutup (secara resmi dan sangat tidak memuaskan).
+
+Pak Broto, wajannya kini kembali mendarat dengan selamat di atas kompor, menepuk-nepuk punggung Jatmiko dengan ramah. "Tidak apa-apa, Pak Inspektur. Mungkin lain kali pakai resep Nenek Buyut yang satunya, yang tidak terlalu... *bersemangat*." Ia mengedip pada Agnes. Untuk menenangkan pihak berwenang (dan mungkin untuk menghindari perhatian lebih lanjut pada Fatulon-B), ia setuju untuk beralih ke pemasok lemak nabati komersial biasa yang membosankan. Gerobaknya tetap ada, tapi kilauan magis (atau alien?) dari gorengannya telah hilang.
+
+Agnes merasa anehnya tenang. Sabun pusakanya hilang, larut menjadi ketiadaan berbusa. Tapi obsesinya yang kaku terhadap kebersihan absolut tampak sedikit melunak, tergantikan oleh rasa heran yang membingungkan. Kompleks Wangi Sejahtera memang terasa berbeda sekarang. Udaranya masih bersih, tapi ada aroma samar yang tersisa – campuran aneh antara lavender, ozon, dan adonan goreng yang sangat enak. Beberapa penghuni melaporkan bahwa tanaman hias mereka tumbuh sedikit lebih cepat dan bersinar redup di malam hari. Yang lain bersumpah mendengar musik polka samar dari saluran air.
+
+Si Kumal menghilang beberapa hari setelah insiden busa. Ia pergi begitu saja, tanpa pamit, meninggalkan hanya sehelai kumisnya yang panjang dan sedikit berkilauan di bawah pohon flamboyan. Mungkin ia pergi mencari sumber lemak aneh lainnya, atau mungkin ia dipanggil kembali ke dimensi kapibara asalnya. Tak ada yang tahu pasti.
+
+Kehidupan di Kompleks Wangi Sejahtera kembali ke rutinitasnya, tetapi dengan lapisan absurditas baru yang tak terucapkan. Apakah lemak Pak Broto berasal dari luar angkasa? Apakah sabun Agnes adalah artefak alkimia kuno? Apakah Si Kumal adalah agen rahasia antarspesies? Cerita ini, seperti busa berkilauan itu, menolak memberikan jawaban mudah, meninggalkan semuanya dalam kabut misteri yang wangi dan sedikit berminyak. Agnes kadang-kadang masih menatap ke arah gerbang, setengah berharap melihat kilauan aneh atau mendengar nada polka samar, sebuah pengingat akan keajaiban berbusa yang pernah terjadi di lorong tiga belas.
+
+---
+**Illustration:** "An absurd scene: A flustered, bespectacled bureaucrat (Inspector Jatmiko) trapped waist-deep inside a giant, shimmering, iridescent soap bubble dome on a suburban sidewalk. Outside the bubble, a woman (Agnes) stares in shock at her empty hand where a strange, dissolving bar of soap was. Nearby, a cheerful food stall vendor (Pak Broto) watches with amusement as his frying pan hovers magically a few inches above its stove. A large, slightly glowing capybara (Si Kumal) sits calmly nearby, surrounded by butterflies forming a question mark formation in the air. The streetlights flicker strangely. Style: quirky, detailed, slightly cartoonish, capturing the Douglas Adams-esque humor."

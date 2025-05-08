@@ -1,0 +1,106 @@
+# Anomali Polong di Pertarungan Pergelangan Tangan
+
+## Kota yang Hidup dari Legum dan Lemparan
+
+Kacanganom bukanlah kota biasa, meskipun penduduknya bersikeras bahwa itu adalah tempat paling normal di belahan bumi yang kebetulan berbentuk agak seperti ginjal jika dilihat dari satelit cuaca yang sedikit miring. Yang membuat Kacanganom sedikit... unik, adalah obsesinya yang mendalam, menyeluruh, dan agak mengganggu terhadap dua hal: kacang-kacangan dalam segala bentuk dan manifestasinya, dan permainan kuno yang melibatkan bola karet kecil serta segenggam biji logam: bekel.
+
+Di Kacanganom, status sosial tidak diukur dari ukuran rumah atau kecepatan koneksi internet (yang terkenal lambat dan seringkali hanya menampilkan gambar kucing yang berbeda setiap hari), melainkan dari kualitas koleksi kacang polong antik seseorang dan kelihaian pergelangan tangan mereka dalam melempar dan menangkap biji bekel. Bursa Efek Kacanganom memperdagangkan futures kacang kedelai dengan semangat yang sama seperti bursa lain memperdagangkan minyak atau emas. Biro Statistik Kacang Nasional (BSKN) mempekerjakan ribuan orang hanya untuk menghitung, mengkategorikan, dan sesekali mencicipi (demi kendali mutu, tentu saja) setiap kacang yang masuk atau keluar batas kota. Jalan utamanya dinamai Jalan Raya Polong Utama, dan lampu lalu lintasnya tidak berwarna merah, kuning, hijau, melainkan merah anggur (seperti kacang merah matang), kuning pucat (seperti kulit ari kacang tanah), dan hijau terang (seperti polong edamame segar).
+
+Di tengah pusaran leguminosa dan logam ini hiduplah Winaryo Kacamargo. Winaryo adalah definisi berjalan dari kata 'biasa-biasa saja', jika kata itu memutuskan untuk memakai kemeja kotak-kotak yang sedikit kusut dan kacamata yang selalu melorot di hidungnya. Ia bekerja sebagai Penyesuai Tingkat Kekusutan Formulir Tingkat Tiga di Departemen Klasifikasi Ulang Sampah Kertas Kacang, sebuah pekerjaan yang bahkan namanya sendiri sudah cukup untuk membuat orang tertidur sebelum kalimatnya selesai. Winaryo mendambakan keteraturan, rutinitas yang dapat diprediksi, dan secangkir teh melati hangat tepat pukul 15:07 setiap sore. Dunia kacang dan bekel yang hiruk pikuk di sekitarnya hanyalah latar belakang bising yang ia coba abaikan sekuat tenaga.
+
+Namun, takdir, seperti yang sering terjadi di Kacanganom, memiliki selera humor yang aneh dan sedikit kejam. Takdir, dalam kasus Winaryo, datang dalam bentuk selembar memo antar-departemen berwarna ungu lavender yang salah alamat, yang seharusnya ditujukan untuk Winarto Kacamata, seorang pemain bekel semi-profesional legendaris di Departemen Pengujian Kekenyalan Bola Bekel. Memo itu berisi undangan—atau lebih tepatnya, panggilan wajib—untuk berpartisipasi dalam Turnamen Bekel Agung Tahunan Kacanganom ke-73.
+
+Winaryo, yang kemampuan bermain bekelnya terbatas pada kenangan samar masa kecil yang melibatkan lebih banyak kehilangan biji bekel di bawah sofa daripada kemenangan gemilang, mencoba menjelaskan kekeliruan ini kepada kurir memo, seorang pria bertubuh gempal dengan kumis melintang yang tampaknya ditenagai oleh listrik statis.
+
+"Maaf, Pak," kata Winaryo, mendorong kacamatanya ke atas. "Saya rasa ini salah alamat. Nama saya Winaryo, bukan Winarto. Dan saya bekerja di bagian formulir kusut, bukan bola kenyal."
+
+Kurir itu mendengus, suara yang mirip karung kacang tanah dijatuhkan dari ketinggian sedang. "Peraturan 3B Ayat 7 Kode Pos Kacanganom menyatakan: 'Setiap memo berwarna ungu lavender yang diterima adalah final dan mengikat, terlepas dari akurasi tipografi nama penerima atau departemen yang dituju, terutama jika bulan sedang dalam fase bungkuk dan ada diskon selai kacang di supermarket lokal'. Hari ini ada diskon 5% untuk selai kacang ekstra renyah. Jadi, selamat bertanding, Tuan... siapapun Anda." Kurir itu berbalik dan berjalan pergi, meninggalkan Winaryo memegang memo ungu yang terasa sedikit hangat dan berbau samar seperti kacang almond panggang.
+
+Dan begitulah, Winaryo Kacamargo, pria yang menganggap mengisi formulir pajak sebagai puncak kegembiraan, tiba-tiba menjadi kontestan dalam acara olahraga paling bergengsi, paling absurd, dan paling berbahaya (jika Anda alergi kacang atau logam berat) di Kacanganom. Di sakunya, tanpa ia sadari sepenuhnya di tengah kepanikannya, terselip sebuah kacang polong biasa—sisa dari bekal makan siangnya kemarin yang entah bagaimana selamat dari pembersihan saku rutinnya. Kacang itu tampak tidak istimewa, sedikit keriput di satu sisi, seolah sedang memikirkan masa lalu yang kelam. Narator cerita ini, yang kebetulan adalah saya, sebuah entitas yang mengamati dari sudut pandang yang sangat objektif (kebanyakan), merasa perlu menunjukkan keberadaan kacang ini, meskipun terus terang, itu tampak seperti detail yang sangat membosankan dan tidak relevan. Mungkin hanya sisa makanan. Ya, pasti begitu.
+
+## Arena Kegilaan dan Peraturan yang Dipelintir
+
+Arena Bekel Agung Kacanganom bukanlah lapangan rumput hijau yang tenang atau gimnasium ber-AC. Itu adalah kawah besar bekas tambang kacang mete purba yang telah diubah fungsinya, dikelilingi oleh tribun penonton curam yang dipenuhi oleh penggemar fanatik yang melambaikan spanduk bertuliskan slogan-slogan seperti "Kacang Tanah Jaya!" atau "Lentilkan Lawanmu!" atau "Hidup Biji Bekel Nomor Tujuh!". Udara dipenuhi aroma campuran aneh dari debu, kacang panggang, minyak pelumas bola bekel, dan antisipasi massa yang tegang.
+
+Di tengah arena, di atas platform marmer berpola rumit yang menyerupai penampang kacang kapri raksasa, berdiri Pak Bambuncis, Wasit Kepala Tertinggi Turnamen Bekel Agung. Pak Bambuncis adalah perwujudan birokrasi yang dibawa ke tingkat kesenian. Dia mengenakan seragam khaki kaku dengan begitu banyak saku sehingga orang curiga dia bisa membawa seluruh arsip peraturan bekel di tubuhnya. Di lehernya tergantung peluit emas murni (berbentuk kacang buncis, tentu saja) dan sebuah mikrometer laser presisi tinggi untuk mengukur jarak jatuhnya biji bekel hingga tingkat nanometer.
+
+"Para Kontestan yang Terhormat, Penonton yang Bersemangat, dan Perwakilan dari Serikat Petani Kedelai!" suara Pak Bambuncis menggema melalui sistem pengeras suara yang ditenagai oleh reaksi kimiawi dari fermentasi kacang lima. "Selamat datang di Turnamen Bekel Agung Tahunan Kacanganom ke-73! Seperti biasa, kita akan mengikuti Peraturan Standar Internasional Federasi Bekel Antar-Galaksi cabang Kacanganom, edisi revisi ke-17, dengan Amandemen Tambahan 42-C tentang Penggunaan Pelumas Berbasis Minyak Kacang Kenari dan Pengecualian Pasal 112 mengenai Interferensi Makhluk Astrabuncis Tak Terduga pada Selasa Ketiga Setiap Bulan Ganjil!"
+
+Winaryo, yang berdiri di antara kontestan lain—sekelompok individu eksentrik yang tampak seperti baru saja keluar dari katalog kostum sirkus yang salah cetak—merasa perutnya bergolak. Di sebelah kanannya berdiri seorang wanita tua dengan rambut ungu terang yang ditata seperti pohon bonsai, matanya bersinar dengan intensitas laser. Di sebelah kirinya, seorang pria berotot besar yang mengenakan singlet bergambar kacang polong tersenyum sedang memoles bola bekelnya dengan kain sutra sambil bersenandung lagu tema opera sabun lokal.
+
+"Dan sekarang," lanjut Pak Bambuncis, "mari kita sambut Juara Bertahan kita, Ratu Bekel yang tak tertandingi, teror bagi semua pergelangan tangan lamban, sang maestro lemparan polong... Agnesia Polongjati!"
+
+Kerumunan meledak dalam sorak-sorai (dan beberapa lemparan kacang ke udara, yang segera ditegur oleh petugas keamanan kacang). Agnesia Polongjati melangkah ke platform dengan keanggunan predator. Dia tinggi, ramping, dengan rambut hitam legam yang dikepang rumit dengan hiasan biji bekel emas asli. Matanya, setajam pecahan kaca, memindai kerumunan dan kontestan lain dengan tatapan dingin penuh perhitungan. Dia mengenakan gaun sutra hijau zamrud yang berkilauan, dan di tangannya tergenggam sebuah bola bekel obsidian yang tampak menyerap cahaya di sekitarnya. Rumor mengatakan itu adalah "Bola Bekel Nebula", artefak legendaris yang konon memberinya kekuatan presisi supranatural (atau setidaknya pegangan yang sangat baik).
+
+Turnamen pun dimulai. Aturannya, seperti yang diduga Winaryo, adalah labirin kekonyolan. Babak pertama disebut "Lemparan Presisi Polong Tunggal", di mana kontestan harus melempar satu biji bekel ke udara, menangkapnya kembali, sambil secara bersamaan menyeimbangkan tiga kacang lentil di ujung hidung mereka dan menyanyikan lagu kebangsaan Kacanganom secara terbalik. Winaryo entah bagaimana berhasil lolos, sebagian besar karena lawannya, pria berotot tadi, terlalu sibuk mengagumi bisepnya sendiri di pantulan bola bekelnya sehingga lupa menangkap bijinya.
+
+Babak kedua, "Ronde Keseimbangan Kapri", mengharuskan pemain mengambil biji bekel satu per satu sambil berdiri dengan satu kaki di atas tumpukan kacang kapri beku yang licin. Winaryo, dengan pusat gravitasinya yang secara alami rendah dan ketakutannya yang akut untuk jatuh, secara tidak sengaja mengembangkan teknik bertahan yang sangat efektif: gemetar tak terkendali. Getarannya membuat tumpukan kapri di bawah kakinya lebih stabil, sementara lawannya, wanita tua berambut bonsai, tergelincir pada genangan air lelehan kapri dan didiskualifikasi karena "penggunaan cairan eksternal yang tidak sah dalam zona permainan kapri", sesuai Pasal 78 Revisi 9.
+
+Selama jeda antar babak, Winaryo mencoba menyelinap keluar dari arena, tetapi jalannya dihadang oleh sosok misterius yang bersembunyi di balik tumpukan karung goni berlogo "Kacang Merah Pilihan Pak Karto". Itu adalah Bu Endokacang, seorang wanita paruh baya dengan senyum penuh rahasia dan mata yang seolah bisa melihat langsung ke dalam dompet Anda (dan mungkin juga ke dalam jiwa Anda, jika harganya cocok). Dia dikenal sebagai informan pasar gelap kacang dan rumor bekel.
+
+"Hei, anak baru," desis Bu Endokacang, suaranya serak seperti kulit kacang kering digesek. "Kau terlihat bingung. Mungkin sedikit... hijau, seperti polong muda?" Dia terkekeh. "Aku melihat permainanmu. Keberuntungan pemula, eh? Tapi keberuntungan tidak akan membawamu melewati Agnesia."
+
+"Saya bahkan tidak ingin berada di sini," keluh Winaryo. "Ini semua karena memo ungu itu."
+
+"Memo ungu?" Mata Bu Endokacang menyipit. "Ah, ya. Itu trik lama Birokrasi Kacang. Selalu mencari korban baru untuk turnamen. Tapi dengar," dia mendekat, napasnya berbau kacang mete panggang dan sedikit konspirasi. "Agnesia itu licik. Bola Bekel Nebula miliknya itu... ada sesuatu yang aneh dengannya. Beberapa orang bilang itu bukan sekadar bola bekel. Dan perhatikan kacang polong di sakumu itu."
+
+Winaryo merogoh sakunya. Kacang polong itu masih ada di sana, terasa sedikit lebih hangat dari sebelumnya. "Ini? Ini hanya sisa makan siang."
+
+Bu Endokacang menggeleng. "Di Kacanganom, 'hanya sisa makan siang' bisa berarti banyak hal. Bisa jadi mata-mata dari Serikat Petani Buncis, atau mungkin penyeimbang kosmik minor. Jaga baik-baik. Dan jika kau butuh... 'informasi' lebih lanjut, atau mungkin bola bekel bekas yang 'sedikit dimodifikasi', kau tahu di mana menemukanku." Dia menghilang kembali ke balik karung goni secepat kemunculannya.
+
+Winaryo menatap kacang polong di tangannya. Tampak sama membosankannya seperti sebelumnya. Mungkin sedikit berkilau di bawah cahaya lampu arena yang redup? Tidak, pasti hanya imajinasinya. Narator ini masih sangat yakin bahwa itu hanyalah produk nabati yang terlupakan. Bu Endokacang mungkin hanya mencoba menjual sesuatu padanya. Ya, itu lebih masuk akal.
+
+## Intrik Leguminosa dan Final yang Tak Terhindarkan
+
+Babak demi babak berlalu dalam kabut kebingungan dan keberuntungan yang semakin tidak masuk akal bagi Winaryo. Di babak "Tangkapan Buta Biji Wijen", dia berhasil menangkap semua biji bekel yang dilempar tinggi hanya karena dia bersin tepat pada saat biji-biji itu turun, dan secara kebetulan, tangannya berada dalam posisi yang sempurna. Lawannya, seorang remaja emo yang menganggap bekel adalah metafora penderitaan urban, terlalu sibuk menulis puisi haiku tentang kesia-siaan untuk fokus.
+
+Di babak perempat final, "Manuver Zigzag Kedelai Edamame", yang melibatkan menggiring bola bekel melewati labirin yang terbuat dari tumpukan edamame rebus sambil menghindari semprotan air garam otomatis, Winaryo menang karena alergi mendadaknya terhadap kedelai membuatnya bergerak tak menentu dan tak terduga, membingungkan lawannya yang bermain dengan strategi matematis sempurna.
+
+Sementara itu, Agnesia Polongjati melaju mulus ke final, mengalahkan lawan-lawannya dengan presisi dingin dan senyum tipis yang membuat bulu kuduk berdiri. Bola Bekel Nebulanya tampak bergerak dengan kemauannya sendiri, mematuhi setiap perintah pergelangan tangannya yang nyaris tak terlihat. Ada bisik-bisik di antara penonton dan kontestan lain. Beberapa mengklaim bola itu ditenagai oleh inti kacang hitam mini yang dimanipulasi secara kuantum. Yang lain bersumpah bola itu bisa berkomunikasi secara telepati dengan Agnesia. Pak Bambuncis, tentu saja, menepis semua rumor itu sebagai "spekulasi tak berdasar yang tidak tercakup dalam Lampiran Z Peraturan Interferensi Psikis Bekel".
+
+Menjelang semifinal, Winaryo mulai memperhatikan hal-hal aneh. Setiap kali dia berada di dekat Agnesia, kacang polong di sakunya terasa berdenyut samar, seolah merespons sesuatu. Dan sekali, ketika dia secara tidak sengaja menjatuhkannya di dekat meja wasit, mikrometer laser Pak Bambuncis tiba-tiba mengeluarkan suara "Bzzzt-Clang-Polong!" dan menampilkan serangkaian angka biner aneh sebelum kembali normal. Pak Bambuncis hanya bergumam tentang perlunya kalibrasi ulang akibat fluktuasi medan magnetik kacang lokal.
+
+Winaryo, yang sekarang secara mengejutkan berada di semifinal melawan seorang mantan akuntan pajak bernama Heru Hitungkacang (yang permainannya didasarkan pada perhitungan probabilitas statistik jatuhnya biji bekel), merasa semakin putus asa. Dia tidak punya strategi, tidak punya keahlian, hanya serangkaian kebetulan konyol dan sebuah kacang polong yang mungkin (atau mungkin tidak) sedikit radioaktif.
+
+Pertandingan semifinal melawan Heru adalah tontonan yang menyiksa. Heru menghitung setiap sudut, setiap pantulan, setiap kemungkinan gesekan udara. Dia bermain dengan efisiensi mesin kasir. Winaryo, di sisi lain, bermain dengan kepanikan murni. Dia menjatuhkan biji, salah melempar bola, dan hampir tersandung kakinya sendiri beberapa kali. Namun, entah bagaimana, dia terus mendapatkan poin. Sekali waktu, bola bekelnya memantul dari sepatunya, mengenai lampu sorot, memantul lagi dari kepala Pak Bambuncis (yang mengeluarkan teguran resmi kepada bola tersebut), dan secara ajaib menjatuhkan biji terakhir Heru. Heru Hitungkacang, yang algoritmanya tidak dapat memproses tingkat keacakan seperti itu, mengalami korsleting mental dan mulai membacakan tabel tarif pajak penghasilan tahun lalu sampai dia harus dievakuasi oleh tim medis kacang.
+
+Winaryo Kacamargo, sang Penyesuai Tingkat Kekusutan Formulir, kini berada di final Turnamen Bekel Agung Kacanganom, melawan Agnesia Polongjati yang legendaris dan Bola Bekel Nebulanya yang menyeramkan. Kerumunan menjadi liar. Taruhan kacang mencapai tingkat astronomis di pasar gelap Bu Endokacang. Pak Bambuncis tampak lebih tegang dari biasanya, terus-menerus menyeka keringat di dahinya dengan saputangan bergambar diagram kacang hijau.
+
+Sebelum final dimulai, Bu Endokacang muncul lagi di sisi Winaryo, kali ini menyamar sebagai petugas kebersihan dengan kemoceng yang mencurigakan. "Dengar, Nak," bisiknya cepat. "Ada yang tidak beres dengan Agnesia dan bola itu. Biro Statistik Kacang Nasional... mereka terlibat. Ada hubungannya dengan formula rahasia selai kacang super-adiktif yang hilang bertahun-tahun lalu. Beberapa orang bilang resepnya disembunyikan... di dalam sesuatu yang sangat biasa." Matanya melirik ke saku Winaryo. "Hati-hati. Ini lebih dari sekadar permainan."
+
+Winaryo menelan ludah. Selai kacang super-adiktif? BSKN? Kacang polong di sakunya? Kepalanya terasa seperti baru saja dilempari sekarung kacang Brazil. Dia hanya ingin secangkir teh melati dan formulir yang rapi.
+
+Final dimulai. Aturannya adalah kombinasi brutal dari semua babak sebelumnya, yang disebut "Penderitaan Polong Pamungkas". Agnesia bermain tanpa cela. Bola Nebulanya menari di udara, biji-biji bekel seolah melompat ke tangannya. Dia memimpin dengan selisih poin yang sangat besar. Winaryo, seperti biasa, berjuang keras.
+
+Di ronde terakhir, Winaryo membutuhkan keajaiban mutlak. Dia harus mengambil tujuh biji bekel sekaligus sambil melompat mundur dengan satu kaki dan meneriakkan nama Latin dari tujuh jenis kacang yang berbeda secara alfabetis. Itu adalah manuver yang bahkan Agnesia sendiri kesulitan melakukannya.
+
+Saat Winaryo bersiap untuk lemparan terakhirnya yang mustahil, Agnesia tersenyum sinis. "Menyerahlah, petugas formulir," desisnya. "Kau tidak punya harapan."
+
+Winaryo menarik napas dalam-dalam. Dia merasakan kacang polong di sakunya bergetar hebat sekarang, hampir panas. Tangannya gemetar saat dia melemparkan bola bekelnya—bola bekel standar pinjaman dari panitia, bukan bola obsidian mewah—ke udara. Saat bola mencapai puncaknya, dia mencoba menyapu tujuh biji bekel itu. Tangannya kikuk, hanya mengenai tiga biji. Dua jatuh ke lantai. Satu terbang ke arah yang salah.
+
+"Gagal!" teriak Pak Bambuncis, hampir lega.
+
+Tapi kemudian, sesuatu yang sangat aneh terjadi. Kacang polong di saku Winaryo, seolah memiliki pikirannya sendiri, tiba-tiba melompat keluar. Kacang itu terbang melintasi arena dalam lintasan melengkung yang mustahil secara fisika, memancarkan cahaya hijau lembut. Narator ini tercengang. Ternyata itu bukan hanya sisa makanan! Sungguh mengejutkan!
+
+Kacang polong itu mengenai bola bekel Winaryo yang sedang turun, mengubah lintasannya sedikit. Kemudian, kacang itu memantul dari bola, mengenai Bola Bekel Nebula milik Agnesia yang tergeletak diam di dekatnya. Ada suara *ping* aneh, seperti bel sepeda kecil yang sangat marah. Bola Nebula itu retak, mengeluarkan kepulan asap berbau seperti kacang gosong dan ambisi yang gagal.
+
+Pada saat yang sama, bola bekel Winaryo yang lintasannya telah diubah, jatuh kembali ke tangannya dengan sempurna, bersama dengan *tujuh* biji bekel yang entah bagaimana sekarang ada di sana.
+
+Keheningan total menyelimuti arena selama beberapa detik, hanya dipecahkan oleh suara *tik-tik-tik* dari mikrometer laser Pak Bambuncis yang tampaknya mengalami krisis perangkat lunak.
+
+"T-t-tujuh biji!" gagap Pak Bambuncis, matanya melebar. "Menurut Pasal 1 Ayat 1, Sub-ayat Kacang Polong Tak Terduga... itu... itu sah! Winaryo Kacamargo adalah Juara Baru!"
+
+Kerumunan meledak. Agnesia menjerit marah, menunjuk kacang polong yang sekarang tergeletak diam di lantai, kilaunya meredup. "Itu curang! Kacang itu ilegal!"
+
+Tapi sudah terlambat. Petugas dari Polisi Moralitas Kacang (sebuah divisi yang keberadaannya selalu diperdebatkan) menyerbu arena. Mereka tidak tertarik pada Winaryo, tetapi langsung memborgol Agnesia dan beberapa pria berjas dari BSKN yang mencoba melarikan diri dari tribun VIP.
+
+"Agnesia Polongjati," kata komandan polisi dengan suara datar, "Anda ditahan atas tuduhan manipulasi bola bekel ilegal, konspirasi selai kacang, dan penggunaan kacang hitam kuantum tanpa izin."
+
+Kacang polong kecil yang menyebabkan semua kekacauan itu diambil sebagai barang bukti. Salah satu petugas memindainya dengan alat aneh. "Positif, Komandan. Ini dia. Mikrocip berisi formula asli Selai Kacang 'Nagih Banget' Pak Karto. Tersembunyi di dalam kacang polong biasa selama ini."
+
+Winaryo berdiri di tengah kekacauan, memegang trofi emas berbentuk kacang raksasa yang baru saja disodorkan Pak Bambuncis kepadanya. Dia adalah pahlawan Kacanganom. Dia telah mengalahkan Ratu Bekel, mengungkap konspirasi, dan secara tidak sengaja menyelamatkan resep selai kacang legendaris. Orang-orang meneriakkan namanya.
+
+Tapi Winaryo hanya menghela napas. Besok Senin. Dia berharap tumpukan formulir kusut di mejanya tidak terlalu tinggi. Dan dia benar-benar membutuhkan secangkir teh melati. Mungkin dua. Menjadi pahlawan ternyata jauh lebih melelahkan daripada menyesuaikan tingkat kekusutan. Dan sejujurnya, narator ini sedikit kecewa. Setelah semua kegembiraan itu, kembali ke formulir? Sungguh antiklimaks. Tapi setidaknya, kacang polong itu akhirnya mendapatkan pengakuan yang layak.
+
+---
+**Illustration:** "An absurdly chaotic scene inside a giant crater-arena. In the center, a bewildered, ordinary man in a crumpled shirt (Winaryo Kacamargo) awkwardly holds a giant golden peanut-shaped trophy. Nearby, a glamorous, enraged woman in a green dress (Agnesia Polongjati) is being handcuffed by peculiar-looking police officers in bean-themed uniforms. A small, slightly glowing green pea sits innocuously on the marble floor. A pedantic referee in a khaki uniform (Pak Bambuncis) stares in disbelief at a handheld laser device emitting smoke. The stadium audience, filled with eccentric characters holding bean-related signs, is in uproar. Style: Cartoonish, detailed, reminiscent of humorous sci-fi illustrations, vibrant colors."

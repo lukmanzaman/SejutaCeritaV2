@@ -1,0 +1,107 @@
+# Pertarungan Sengit Perebutan Resep Acar Timun
+
+## Gudang Aroma Masa Lalu dan Keju Tengik
+
+Gudang Lobak Jaya Abadi adalah sebuah monumen kesalahpahaman arsitektural. Dibangun pada era ketika optimisme terhadap potensi ekspor acar lobak mencapai puncaknya yang absurd, bangunan ini kini berdiri sebagai saksi bisu keruntuhan imperium lobak tersebut. Udara di dalamnya adalah campuran kompleks antara debu milenium, harapan yang mengering, bau samar cuka yang telah menyerah pada hukum entropi, dan, entah mengapa, aroma keju edam yang sudah melewati tanggal kedaluwarsanya sekitar satu dekade lalu. Saya, sebagai narator yang kebetulan berada di lokasi—entah karena undangan salah alamat atau sekadar tersesat saat mencari warung kopi terdekat yang rumornya menyajikan espresso dengan tendangan setara kuda nil—merasa perlu mendokumentasikan peristiwa malam itu. Meskipun, harus saya akui, ingatan saya tentang detail spesifik mungkin sedikit... fleksibel. Terkadang warna celana pendek petinju tampak biru, kadang hijau lumut. Mungkin itu efek pencahayaan, atau mungkin efek samping dari aroma keju tadi.
+
+Malam itu, gudang yang biasanya menjadi surga bagi koloni laba-laba berukuran tak wajar dan tumpukan formulir pajak dari tahun fiskal yang bahkan sudah dilupakan oleh kantor pajak itu sendiri, telah bertransformasi. Di tengah ruangan, di bawah sorotan beberapa lampu bohlam 15 watt yang berayun malas seolah enggan menyaksikan apa yang akan terjadi, terbentang sebuah arena darurat. Bukan ring tinju standar dengan tali elastis dan kanvas empuk, oh tidak. Arena ini ditandai dengan selotip lakban warna kuning pudar yang ditempel membentuk persegi di lantai beton yang retak-retak. Sudut-sudutnya ditandai dengan tumpukan ban bekas, sebuah manekin wanita tanpa kepala yang mengenakan bikini motif macan tutul, lemari arsip reyot berlabel "Rahasia Sukses Bisnis (Jangan Dibuka!)", dan sebuah pendingin air galon yang sudah lama kering kerontang.
+
+Penontonnya pun tak kalah eksentrik. Sekelompok kecil individu—yang jumlahnya mungkin dua digit jika Anda menghitung bayangan mereka—berkerumun di tepi arena darurat. Ada seorang wanita paruh baya yang sibuk merajut sesuatu yang tampak seperti syal tapi dengan ukuran yang lebih cocok untuk seekor jerapah. Ada pria berkumis lebat yang terus-menerus membersihkan kacamata tebalnya dengan sapu tangan bermotif ikan koi. Ada juga sepasang remaja kembar identik yang berkomunikasi hanya melalui kedipan mata sinkron. Suasana terasa seperti pertemuan rahasia klub penggemar teori konspirasi alien reptilian, namun dengan tingkat antusiasme yang lebih rendah dan aroma keju yang lebih kuat.
+
+Konon, acara malam ini adalah puncak dari persaingan sengit yang asal-usulnya sama keruhnya dengan air di pendingin galon tadi. Sebuah pertandingan tinju—atau setidaknya interpretasi yang sangat liberal terhadap konsep tinju—akan segera dimulai. Siapa penyelenggaranya? Itu bagian dari misteri. Sosok yang hanya dikenal sebagai "Pak Tik-Tok" adalah dalangnya, berkomunikasi secara eksklusif melalui pesan-pesan samar yang ditulis di balik label diskon supermarket dan ditinggalkan di tempat-tempat tak terduga, seperti di dalam sepatu bot salah satu penonton atau terselip di antara lembaran buku panduan merakit rak buku Swedia. Pesan terakhir berbunyi: "Pertarungan dimulai saat bohlam ketiga dari kiri berkedip tiga kali. Jangan bawa camilan berbau tajam. Hormat saya, Tik-Tok." Tentu saja, tidak ada yang tahu bohlam mana yang dimaksud 'ketiga dari kiri', tergantung dari sudut mana Anda melihatnya. Ini menambah lapisan ketegangan yang... membingungkan.
+
+## Para Ksatria Ring Lakban
+
+Di sudut yang ditandai tumpukan ban bekas, berdiri Guntur "Palu Karet" Perkasa. Jangan biarkan julukannya menipu Anda. Guntur bukanlah sosok kekar berotot. Ia adalah pria kurus berkacamata tebal, dengan rambut klimis disisir ke samping seolah menentang gravitasi. Profesinya sebelum terjun ke dunia adu jotos yang meragukan ini adalah seorang pustakawan di perpustakaan daerah cabang pembantu kecamatan terpencil. Kariernya di dunia literatur berakhir mendadak setelah insiden traumatis yang melibatkan kesalahan katalogisasi buku "Memasak dengan Micin: 101 Resep Revolusioner" ke dalam seksi fiksi ilmiah. Guntur mengklaim kejadian itu memberinya "perspektif baru tentang agresi terpendam dalam sistem klasifikasi Dewey Decimal". Pelatihnya malam itu adalah seorang wanita bernama Bu Laksmi, yang sehari-hari berprofesi sebagai instruktur senam poco-poco lansia dan tampaknya menganggap pemanasan tinju melibatkan banyak gerakan pinggul dan senyum lebar. Di dekat Guntur, tergeletak sebuah benda yang tampak tidak pada tempatnya: kaleng semprotan pengusir serangga dengan merek "Anti-Gravitasi Semut". Labelnya sudah pudar dan sebagian tertutup noda kecoklatan yang mencurigakan. Entah mengapa Guntur membawanya, mungkin untuk mengusir nyamuk gudang, atau mungkin ada alasan lain yang hanya diketahui oleh pikirannya yang terstruktur seperti rak buku yang baru saja ditata ulang. Saya sendiri tidak terlalu memperhatikannya saat itu; ada terlalu banyak keanehan lain yang berebut atensi.
+
+Di sudut seberang, dekat manekin berbikini, adalah Bonifasius "Si Kutu Loncat" Juminten. Bonifasius memiliki perawakan yang sedikit lebih berisi dari Guntur, dengan senyum lebar permanen yang tampak agak tidak pada tempatnya mengingat situasi. Ia adalah seorang filatelis paruh waktu yang sangat berdedikasi, menghabiskan sebagian besar waktunya membungkuk di atas album prangko dengan kaca pembesar. Rekornya di dunia "olahraga" terbatas pada kemenangan beruntun dalam lomba lari karung tingkat RT selama lima tahun terakhir, sebuah prestasi yang menurut pelatihnya malam itu—seorang pria bernama Pak Sobirin yang juga agen asuransi jiwa paruh waktu—telah memberinya "kelincahan tak terduga dan kemampuan manuver di ruang sempit". Instruksi Pak Sobirin kepada Bonifasius terdengar seperti campuran antara motivasi penjualan polis dan analisis risiko aktuaria. "Ingat, Bonifasius," katanya sambil menepuk pundak Bonifasius dengan canggung, "hindari 'pukulan premi tinggi' dari lawan. Fokus pada 'klaim cepat' poin. Dan jangan lupa, polis asuransi jiwa Anda sudah aktif mulai tengah malam tadi." Bonifasius hanya mengangguk sambil terus tersenyum, matanya melirik gugup ke arah manekin tanpa kepala.
+
+Wasit pertandingan ini adalah figur yang tak kalah menarik: Pak Wiryanto Udara. Seorang pensiunan pengawas lalu lintas udara (ATC) yang konon kehilangan sebagian pendengarannya di telinga kiri akibat ledakan sonik misterius di atas Laut Jawa pada tahun 1987 (kisah yang berubah setiap kali dia menceritakannya). Pak Wiryanto membawa peluit ATC-nya dan sebuah buku catatan kecil berisi "Aturan Tinju Gudang Edisi Revisi Ke-17". Sebelum pertandingan dimulai, ia mengumpulkan kedua petinju (dan pelatih mereka yang sama-sama bingung) di tengah arena lakban.
+
+"Baiklah, dengarkan!" teriak Pak Wiryanto, meskipun semua orang berada dalam jarak bisik. "Aturan malam ini sederhana. Tidak boleh memukul di bawah ikat pinggang imajiner. Tidak boleh menggunakan kata-kata yang mengandung lebih dari empat suku kata berturut-turut. Pelanggaran akan dikenai penalti berupa... pengurangan poin imajiner!" Ia berhenti sejenak, menatap langit-langit gudang yang gelap. "Dan yang terpenting," lanjutnya dengan nada serius, "jika saya melihat formasi awan kumulonimbus di luar sana—melalui lubang ventilasi itu," ia menunjuk ke sebuah celah kecil di dinding yang mengeluarkan hembusan udara beraroma keju, "pertandingan akan dihentikan sementara untuk evaluasi kondisi cuaca internal ring."
+
+Guntur dan Bonifasius saling pandang, lalu menatap pelatih mereka, yang hanya mengangkat bahu. Bu Laksmi mencoba memulai peregangan leher ala poco-poco, sementara Pak Sobirin dengan sigap menawarkan brosur asuransi tambahan kepada Pak Wiryanto. Suasana sudah matang untuk sebuah pertunjukan absurditas tingkat tinggi. Saya sendiri sudah menyiapkan buku catatan kecil (yang saya temukan di dekat tumpukan ban, sepertinya milik pengemudi truk pelupa) untuk mencatat jalannya peristiwa. Atau setidaknya, versi peristiwa yang berhasil saya tangkap di antara aroma keju dan kedipan lampu bohlam yang tidak menentu.
+
+## Ronde Pembuka: Tarian Kupu-Kupu dan Katalogisasi Pukulan
+
+Bel ronde pertama adalah suara denting keras dari seseorang (mungkin salah satu si kembar misterius) yang memukul pipa besi berkarat dengan kunci inggris. Guntur dan Bonifasius maju ke tengah ring lakban dengan langkah yang lebih mirip orang ragu-ragu mencari toilet di gedung asing daripada dua petarung siap bertempur.
+
+Guntur, sesuai latar belakang pustakawannya, tampaknya menerapkan strategi defensif berbasis sistem klasifikasi. Ia bergerak mengelilingi Bonifasius dengan gerakan kaku, sesekali berhenti untuk "mengkatalog" posisi lawannya, menggumamkan sesuatu seperti "Juminten, Bonifasius... Subjek: Ancaman Fisik Minor... Lokasi: Kuadran 796.83..." Pukulannya pun sama metodis dan tidak efektifnya. Ia melontarkan jab-jab pendek yang berhenti beberapa senti di depan wajah Bonifasius, seolah sedang menstempel kartu peminjaman buku dengan sangat hati-hati.
+
+Bonifasius, di sisi lain, mengandalkan kelincahan legendarisnya dari lomba lari karung. Ia melompat-lompat tak menentu, kadang ke kiri, kadang ke kanan, kadang sedikit ke atas, membuat Guntur semakin kesulitan mengkatalogisasinya. Gerakannya lebih mirip orang yang mencoba menghindari ranjau darat imajiner daripada seorang petinju. Pukulannya, ketika akhirnya diluncurkan, adalah ayunan-ayunan liar yang lebih sering mengenai udara kosong atau nyaris menjatuhkan dirinya sendiri. Satu ayunan hook kanannya meleset begitu jauh hingga hampir mengenai pria berkumis yang sedang asyik membersihkan kacamatanya di barisan penonton.
+
+"Gerakan kaki yang kurang aerodinamis!" teriak Pak Wiryanto tiba-tiba, meniup peluitnya keras-keras hingga membuat beberapa laba-laba berjatuhan dari langit-langit. "Peringatan untuk sudut manekin! Kurangi hambatan angin!" Bonifasius tampak bingung, mencoba membuat gerakannya lebih... mengalir? Ia mulai menyisipkan gerakan seperti mengepakkan sayap di antara lompatannya, yang justru membuatnya semakin mudah kehilangan keseimbangan.
+
+Bu Laksmi dari sudut Guntur berteriak, "Ayo, Guntur! Goyang pinggulnya! Satu-dua-cha-cha-cha!" Guntur, yang jelas tidak terbiasa dengan instruksi semacam itu, mencoba mengikutinya, menghasilkan kombinasi aneh antara kuda-kuda tinju dan gerakan dansa ballroom yang kikuk. Pemandangan itu begitu absurd sehingga bahkan manekin tanpa kepala itu pun tampak sedikit miring seolah menahan tawa (meskipun itu mungkin hanya karena lantainya tidak rata).
+
+Sementara itu, saya sebagai narator mulai meragukan kredibilitas sumber informasi saya sendiri. Apakah Guntur benar-benar mantan pustakawan? Atau itu hanya rumor yang disebarkan oleh klub filatelis saingan Bonifasius? Dan Pak Tik-Tok, apakah dia benar-benar ada, atau hanya produk imajinasi kolektif dari orang-orang yang terlalu banyak menghirup udara gudang ini? Semakin lama saya di sini, semakin kabur batas antara kenyataan dan halusinasi beraroma keju. Saya mencatat di buku catatan saya: "Ronde 1: Banyak gerakan, sedikit kontak. Wasit terobsesi dengan aerodinamika. Kemungkinan halusinasi akibat keju meningkat."
+
+## Misteri di Balik Lakban Kuning
+
+Di jeda antara ronde pertama dan kedua, suasana semakin aneh. Bukannya menyeka keringat atau menerima instruksi taktis, kedua petinju malah terlibat dalam perdebatan sengit tentang metode terbaik mengawetkan acar timun.
+
+"Rendaman cuka harus minimal 9%!" seru Guntur, menyeka kacamatanya dengan handuk kecil yang disediakan Bu Laksmi (handuk yang sama yang biasa digunakan untuk mengelap matras senam).
+"Omong kosong!" balas Bonifasius, sambil mencoba meluruskan celana pendeknya yang sedikit melorot akibat lompatannya. "Kuncinya ada pada penambahan sedikit madu dan irisan jahe! Itu rahasia keluarga Juminten turun-temurun!"
+
+Pak Sobirin mencoba menengahi dengan menawarkan solusi kompromi berupa polis asuransi acar, sementara Bu Laksmi menyarankan agar mereka menyelesaikan perbedaan pendapat melalui gerakan poco-poco sinkron. Pertandingan tinju ini jelas bukan sekadar pertandingan tinju biasa. Ada sesuatu yang lebih dalam, lebih... acar, di baliknya.
+
+Saat itulah saya tak sengaja mendengar percakapan lirih antara si kembar misterius di dekat tumpukan ban.
+"Kau yakin Pak Tik-Tok akan menepati janjinya?" bisik kembar pertama.
+"Harus," jawab kembar kedua, matanya melirik ke arah kaleng semprotan Anti-Gravitasi Semut di sudut Guntur. "Resep acar timun Nenek Buyut Sastro harus kembali ke tangan yang benar. Benda itu kuncinya."
+
+Aha! Jadi ini bukan sekadar soal tinju atau bahkan asuransi. Ini perebutan resep acar timun legendaris! Dan entah bagaimana, kaleng semprotan pengusir serangga itu memegang peran penting. Misteri ini mulai membentuk lapisan-lapisan baru, seperti bawang bombay yang dikupas di tengah gudang pengap. Mengapa resep itu begitu penting? Siapa Nenek Buyut Sastro? Dan apa hubungan semua ini dengan semprotan anti-gravitasi untuk semut? Saya mencatat lagi: "Plot twist: Ini semua tentang acar timun. Semprotan serangga = MacGuffin? Perlu investigasi lebih lanjut. Mungkin tanyakan pada pria berkumis." Namun, ketika saya menoleh, pria berkumis itu sedang sibuk mencoba menangkap seekor laba-laba dengan sapu tangannya. Investigasi harus ditunda.
+
+## Ronde Kekacauan dan Intervensi Kosmetik
+
+Ronde kedua dimulai dengan intensitas yang sama rendahnya, namun dengan tingkat kebingungan yang lebih tinggi. Pak Wiryanto, setelah mengamati langit melalui lubang ventilasi selama jeda, mengumumkan aturan baru: "Setiap pukulan yang mendarat harus disertai dengan efek suara vokal yang meyakinkan! 'Buk!', 'Joss!', atau 'Pletak!' diperbolehkan. Suara 'Dhuarrr!' hanya untuk uppercut!"
+
+Guntur dan Bonifasius mencoba mematuhi. Setiap kali jab hati-hati Guntur nyaris mengenai lengan Bonifasius, ia akan bergumam, "...buk?". Bonifasius, saat ayunan liarnya mengenai udara, berteriak "PLETAK!" dengan sangat keras hingga menggema di seluruh gudang.
+
+Pertarungan (jika bisa disebut demikian) berlanjut dengan pola yang sama. Guntur mencoba menyerang secara sistematis, Bonifasius melompat-lompat menghindar. Sampai pada satu momen krusial di pertengahan ronde. Bonifasius, dalam salah satu lompatan menghindarnya yang paling ambisius, tersandung kakinya sendiri dan jatuh terjengkang ke arah sudut Guntur. Dalam kepanikannya untuk menahan jatuh, tangannya secara tidak sengaja menyambar kaleng semprotan Anti-Gravitasi Semut.
+
+*Pssshhhhhhhhhht!*
+
+Awan tipis beraroma lemon aneh menyembur keluar, mengenai tepat sarung tinju kanan Guntur yang sedang tergantung lemas di samping tubuhnya.
+
+Tidak ada yang terjadi... pada awalnya. Guntur hanya menatap sarung tinjunya yang basah dengan ekspresi bingung. Bonifasius bangkit, membersihkan debu dari celananya. Pak Wiryanto meniup peluitnya. "Pelanggaran! Penggunaan properti ring secara tidak sah! Penalti... memindahkan manekin tiga langkah ke kiri!" Dua penonton dengan sukarela memindahkan manekin berbikini itu, yang kini posisinya menjadi lebih janggal, menghadap ke dinding.
+
+Namun kemudian, sesuatu yang aneh mulai terjadi. Sarung tinju kanan Guntur mulai... bergetar. Perlahan, sangat perlahan, sarung tinju itu mulai terangkat dari tangannya, seolah ditarik oleh benang tak terlihat. Beberapa senti, lalu sepuluh senti, lalu melayang setinggi bahu Guntur, menarik lengannya ikut serta.
+
+"Apa... apa ini?" gumam Guntur, mencoba menurunkan lengannya tapi sarung tinjunya menolak.
+Semprotan Anti-Gravitasi Semut itu ternyata benar-benar... anti-gravitasi. Atau setidaknya, cukup anti-gravitasi untuk membuat sarung tinju kulit imitasi murahan melayang.
+
+Kekacauan pun pecah. Guntur kini memiliki satu lengan yang melayang tak terkendali. Ia mencoba memukul Bonifasius, tetapi lengannya yang ringan membuatnya sulit mengarahkan pukulan. Pukulannya melayang melewati kepala Bonifasius seperti balon helium yang lepas. Di sisi lain, Bonifasius mencoba menyerang, tetapi setiap kali ia mengincar tubuh Guntur, lengan melayang Guntur secara tidak sengaja menangkisnya dari bawah.
+
+"Teknik pertahanan yang inovatif!" seru Bu Laksmi dari pinggir ring. "Itu pasti ada di buku panduan senam anti-gravitasi!"
+Pak Sobirin tampak pucat. "Ini... ini tidak ada dalam klausul polis!"
+
+Pak Wiryanto meniup peluitnya berulang kali. "Pelanggaran! Pelanggaran gravitasi lokal! Pertandingan dihentikan sementara! Saya perlu memeriksa pola awan!" Ia berlari ke lubang ventilasi, meninggalkan kedua petarung dalam kebingungan total. Guntur berputar-putar, mencoba mengendalikan lengannya yang melayang, sementara Bonifasius melompat mundur, tampak ketakutan oleh sarung tinju ajaib itu.
+
+## Resolusi Rasa Acar dan Narator yang Meragukan
+
+Saat Pak Wiryanto masih sibuk meneropong langit melalui lubang ventilasi sambil bergumam tentang "gangguan isobar anomali", sesosok figur kecil muncul dari balik lemari arsip "Rahasia Sukses Bisnis". Ia mengenakan topi fedora yang terlalu besar dan jas hujan meskipun di dalam gudang tidak hujan. Di tangannya tergenggam sebuah stoples kaca berisi... acar timun.
+
+"Cukup!" kata figur itu dengan suara melengking yang teredam oleh kerah jas hujannya. "Eksperimen ini selesai."
+Semua mata tertuju padanya. Bahkan lengan Guntur tampak berhenti melayang sejenak.
+"Pak Tik-Tok?" tanya Bonifasius ragu.
+Figur itu mengangguk. "Saya butuh data empiris tentang reaksi manusia terhadap kondisi pertarungan absurd untuk kampanye pemasaran terbaru produk saya."
+
+"Produk?" tanya Guntur, lengannya kembali mulai melayang perlahan.
+"Ya," kata Pak Tik-Tok, mengangkat stoples acar timunnya. "Acar Timun 'Sensasi Melayang'! Dengan formula rahasia Nenek Buyut Sastro... dan sedikit ekstrak dari semprotan itu." Ia mengedikkan dagunya ke arah kaleng Anti-Gravitasi Semut. "Ternyata efek sampingnya pada sarung tinju lebih menarik dari yang saya duga. Kalian berdua," ia menunjuk Guntur dan Bonifasius, "telah memberikan data yang sangat berharga tentang kebingungan dan kepanikan konsumen."
+
+Jadi, tidak ada perebutan resep. Tidak ada konspirasi klub bonsai. Ini semua hanyalah riset pasar yang sangat, sangat aneh untuk produk acar timun dengan efek samping anti-gravitasi ringan. Si kembar misterius ternyata adalah tim riset dan pengembangan Pak Tik-Tok.
+
+Pak Wiryanto kembali dari lubang ventilasi. "Kondisi cuaca internal stabil! Pertandingan bisa..." ia berhenti saat melihat Pak Tik-Tok dan stoples acarnya. "...dilanjutkan dengan sponsor baru?"
+
+Pak Tik-Tok tersenyum kecil. "Tidak perlu. Saya sudah mendapatkan apa yang saya butuhkan." Ia menoleh ke Guntur dan Bonifasius. "Sebagai ucapan terima kasih, ini." Ia menyerahkan stoples acar itu kepada Guntur (yang menerimanya dengan tangan kirinya yang tidak melayang). "Dan untuk Anda," katanya pada Bonifasius, "sebuah kupon diskon 50% untuk pembelian pertama."
+
+Dan begitu saja, Pak Tik-Tok menghilang kembali ke balik lemari arsip, meninggalkan keheningan yang canggung, aroma keju, dan satu lengan yang masih melayang.
+
+Pertandingan dinyatakan... tidak jelas. Pak Wiryanto memutuskan pemenangnya adalah manekin berbikini karena "konsistensi sikap dan tidak melanggar aturan aerodinamika". Para penonton bubar perlahan, bergumam tentang acar dan gravitasi. Guntur meninggalkan gudang sambil memeluk stoples acar, lengannya masih sedikit terangkat. Bonifasius mengikuti, memegang kupon diskonnya dengan ekspresi yang sama bingungnya seperti saat ia datang.
+
+Saya sendiri? Saya menyelinap keluar tak lama setelah Pak Tik-Tok pergi. Apakah semua itu benar-benar terjadi? Apakah saya hanya membayangkan acar melayang dan wasit ATC? Mungkin saja. Gudang itu, aroma kejunya, lampu bohlamnya... semuanya terasa seperti mimpi demam. Tapi saya masih menyimpan buku catatan kecil yang saya temukan. Di halaman terakhir, tertulis dengan gaya cakar ayam (mungkin tulisan saya sendiri, mungkin bukan): "Kesimpulan: Tinju gudang adalah metafora buruk untuk pemasaran acar. Efek anti-gravitasi semut tidak direkomendasikan untuk penggunaan pada alat olahraga. Perlu cari warung kopi lain."
+
+Dan kaleng semprotan itu? Terakhir saya lihat, salah satu si kembar mengambilnya dengan hati-hati, seolah itu adalah artefak suci. Mungkin mereka akan menggunakannya untuk meluncurkan lini produk baru: sandal jepit anti-gravitasi. Siapa tahu? Di dunia ini, sepertinya apa saja bisa terjadi, terutama jika melibatkan gudang tua, acar timun, dan sedikit keju tengik.
+
+---
+**Illustration:** "An absurd, dimly lit warehouse interior. In a makeshift ring marked by yellow tape, a skinny man in glasses (Guntur) has one boxing glove floating uncontrollably upwards, pulling his arm with it. His opponent (Bonifasius) jumps back in bewildered fear. A retired air traffic controller referee consults a tiny notebook labeled 'Warehouse Boxing Rules Rev. 17'. In the background, a headless mannequin in a leopard print bikini stands awkwardly next to a filing cabinet labeled 'Business Secrets (Do Not Open!)'. A small, mysterious figure in an oversized fedora and trench coat (Pak Tik-Tok) holds up a jar of pickles triumphantly. The overall style should be whimsical, slightly chaotic, and humorous, reminiscent of quirky British comedy illustrations."

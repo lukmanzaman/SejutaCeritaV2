@@ -1,0 +1,96 @@
+# Alunan Telapak di Atas Perunggu
+
+## Pendahuluan Meriah di Pendopo Agung (yang Agak Miring)
+
+Di seantero penjuru dunia peradaban yang mengenal konsep meletakkan satu telapak tangan di atas telapak tangan lain dalam gerakan ritmis yang menentukan nasib—sebuah praktik kuno yang oleh beberapa kebudayaan disebut sebagai *Schnick, Schnack, Schnuck*, oleh yang lain *Rock, Paper, Scissors*, namun oleh peradaban paling tercerahkan dikenal sebagai Hompimpa—tidak ada acara yang lebih bergengsi, lebih ditunggu-tunggu, lebih mampu membuat jantung berdebar kencang dan bulu kuduk berdiri (terutama jika pendingin ruangan di pendopo sedang rusak), selain Kejuaraan Hompimpa Dunia. Dan tahun ini, edisi ke-17 yang penuh gengsi ini, diselenggarakan di lokasi yang paling tidak terduga namun paling otentik: Pendopo Agung Kabupaten Nganjuk Darul Absurditas, sebuah bangunan megah yang atapnya sedikit miring ke kiri sejak insiden misterius melibatkan parade traktor dan balon udara berbentuk terong raksasa tahun lalu.
+
+Udara di dalam pendopo terasa tebal, bukan hanya karena campuran aroma keringat dingin para peserta dan bau samar kapur barus dari kostum penonton, tetapi juga karena antisipasi. Ratusan pasang mata tertuju pada panggung utama, tempat sebuah arena melingkar dengan garis-garis rumit berwarna emas terhampar. Di tengah arena, bukan meja atau podium yang berdiri, melainkan seperangkat gamelan perunggu berkilauan, tampak anggun sekaligus sedikit mengintimidasi. Ini bukan gamelan biasa. Ini adalah Gamelan Pusaka "Kyai Getar Jiwa", yang konon hanya mau berbunyi merdu jika disuguhi permainan hompimpa tingkat tinggi. Di sisinya, duduk dengan khidmat namun tegang, adalah Rombongan Pemain Gamelan "Genta Merdu tapi Sensitif", kelompok musisi paling berbakat sekaligus paling mudah tersinggung di Jawa Timur, jika bukan di seluruh khatulistiwa.
+
+Di tepi arena, berdiri sosok yang menjadi pusat gravitasi seluruh acara: Pambudi Legowo, Wasit Agung Hompimpa Profesional, mantan pemain saron virtuoso yang karirnya terhenti mendadak setelah sebuah gong antik secara misterius menolak mengeluarkan suara *'goooong'* yang memuaskan tepat di depan seekor kucing siam kritikus musik terkenal. Sejak saat itu, Pambudi mendedikasikan hidupnya untuk menegakkan hukum dan ketertiban dalam dunia hompimpa. Di tangannya tergenggam erat sebuah buku bersampul kulit imitasi yang tebalnya menyaingi kamus dwibahasa Oxford: *"Peraturan Resmi, Etiket, dan Pelanggaran Tak Termaafkan dalam Seni Hompimpa: Edisi Revisi Keempat dengan Apendiks Khusus Mengenai Getaran Jari Telunjuk Ilegal"*. 743 halaman penuh pasal, ayat, dan catatan kaki yang bahkan lebih membingungkan dari isi utamanya.
+
+"Para hadirin sekalian, penggila hompimpa dari Sabang sampai Merauke, dari Kutub Utara sampai tempat parkir terdekat!" Suara komentator, Bung Jatmiko, menggema dari pengeras suara yang sesekali mengeluarkan bunyi *kresek-kresek* mencurigakan. "Sesaat lagi, kita akan menyaksikan pertarungan telapak tangan terhebat abad ini! Akankah Juara Bertahan dari Mongolia Dalam, Ulan Bator Batu Kertas, mempertahankan gelarnya? Ataukah muncul kuda hitam dari pedalaman Klaten? Mari kita sambut para kontestan!"
+
+## Babak Penyisihan yang Mencengangkan (dan Sedikit Lengket)
+
+Babak penyisihan Kejuaraan Hompimpa Dunia selalu menjadi tontonan tersendiri. Ini adalah ajang di mana teori dan praktik bertemu, di mana strategi brilian beradu dengan keberuntungan murni, dan di mana gaya bermain seunik sidik jari setiap peserta. Ada Kontestan dari Swedia, Bjorn "Tangan Es" Johansson, yang melakukan hompimpa dengan ketenangan seorang filsuf Stoic, gerakannya nyaris tak terlihat. Ada pula Signora Isabella "Kepretan Maut" Bellucci dari Italia, yang setiap gerakannya disertai gestur tangan dramatis seolah sedang menyutradarai opera.
+
+Pambudi Legowo mengawasi setiap pertandingan dengan mata setajam elang yang baru saja minum kopi doppio. Bukunya terbuka di halaman 137, bagian "Gerakan Tipuan yang Mengarah pada Diskualifikasi Instan". Setiap kali seorang peserta melakukan gerakan yang sedikit saja mencurigakan—seperti menggerakkan ibu jari sepersekian milimeter terlalu cepat, atau membalikkan telapak tangan dengan sudut yang menurut Pasal 4 Ayat 2b "kurang tulus"—Pambudi akan meniup peluit peraknya (yang terbuat dari sendok teh bekas) dan memberikan kartu kuning (selembar daun pisang kering).
+
+Rombongan "Genta Merdu tapi Sensitif" memainkan peran krusial. Mereka tidak hanya menyediakan musik latar, tetapi juga bertindak sebagai juri non-verbal. Jika seorang pemain menunjukkan gaya yang *luwes*, ritmis, dan penuh penghayatan, gamelan akan berbunyi merdu, nadanya jernih dan harmonis. Namun, jika ada yang bermain kaku, ragu-ragu, atau—yang paling parah—terlihat bosan, gamelan akan serta-merta mengeluarkan nada sumbang, bunyi *kreng* atau *pyok* yang menyayat hati, seringkali diikuti isak tangis tertahan dari Mas Slamet, pemimpin rombongan yang duduk paling dekat dengan bonang terbesar, sambil memeluk botol minyak tawon ukuran jumbo kesayangannya.
+
+Di tengah hiruk-pikuk inilah muncul sosok yang menarik perhatian. Seorang wanita paruh baya berperawakan kecil, mengenakan kebaya sederhana dan jarik batik motif parang rusak, melangkah ke arena dengan ketenangan yang membingungkan. Namanya Sri Mulyani—dan narator merasa perlu menegaskan, ini *bukan* Sri Mulyani yang itu, melainkan Sri Mulyani dari sebuah desa terpencil di Klaten yang namanya bahkan tidak terdaftar di Google Maps, hanya dikenal melalui legenda dari mulut ke mulut sebagai "Desa Tempat Ayam Berkokok Mundur".
+
+Lawan pertamanya adalah seorang binaragawan Jerman bernama Hans "Otot Baja" Gruber, yang lengannya lebih besar dari batang pohon jati. Hans memulai dengan seringai percaya diri, jelas bermaksud mengintimidasi. Namun, ketika Pambudi memberi aba-aba, Sri Mulyani bergerak. Atau lebih tepatnya, *nyaris* tidak bergerak. Tangannya tampak kabur sesaat, seperti bayangan yang lewat, sebelum mendarat dengan posisi telapak putih menghadap ke atas, tepat ketika tangan raksasa Hans membanting ke bawah dengan telapak hitam. Gamelan berdenting merdu. Hans ternganga. Penonton terkesiap.
+
+"Luar biasa! Teknik 'Telapak Bayangan Bulan Purnama' yang legendaris!" teriak Bung Jatmiko. "Gerakan secepat kilat, sehalus sutra! Hans bahkan tidak sempat melihat apa yang terjadi!"
+
+Pertandingan demi pertandingan, Sri Mulyani melaju mulus. Lawan-lawannya, dari ahli strategi catur Rusia hingga master yoga dari India, semua takluk pada gerakannya yang efemeral dan sulit ditebak. Di sela-sela pertandingan, ia akan duduk tenang di pojok, membuka bekalnya: sebungkus tiwul hangat dan beberapa potong dendeng gepuk yang aromanya membuat beberapa penonton di dekatnya menelan ludah. Tak ada yang tahu pasti apa motivasinya mengikuti kejuaraan ini. Beberapa berbisik ia ingin memenangkan Gamelan Pusaka "Kyai Getar Jiwa" untuk dijadikan penangkal hama tikus di lumbung padinya. Yang lain menduga ia hanya bosan di rumah.
+
+Sementara itu, di barisan kursi VIP (yang sebenarnya hanya kursi plastik biasa dengan taplak meja kotak-kotak), duduk seorang pria eksentrik berkacamata tebal dengan rambut acak-acakan: Professor Hieronymus Pringgodigdo, satu-satunya staf pengajar (dan juga pendiri, dekan, sekaligus petugas kebersihan) Universitas Teknologi Surabaya cabang Zimbabwe, sebuah institusi pendidikan tinggi yang beroperasi dari gudang bekas pabrik kecap di pinggiran Harare. Prof. Hieronymus bukanlah penggemar hompimpa. Ia hadir dengan misi ilmiah: membuktikan teorinya bahwa gamelan adalah teknologi komunikasi alien kuno yang dirancang untuk berbicara dengan populasi penyu laut Antartika yang telah lama hilang. Ia sibuk mengarahkan alat aneh berbentuk corong minyak yang dimodifikasi dengan antena televisi bekas ke arah gamelan, mencatat setiap frekuensi getaran dengan semangat seorang penemu yang di ambang pencerahan atau delusi total.
+
+"Fascinating!" gumamnya pada buku catatannya. "Getaran *gong ageng* saat teknik 'Telapak Bayangan' digunakan menunjukkan pola resonansi sub-harmonik yang identik dengan diagram medan gravitasi lubang hitam mini! Ini pasti pesan untuk Ratu Penyu!"
+
+## Intrik di Balik Layar dan Bau Minyak Tawon yang Menyengat
+
+Seiring turnamen mengerucut menuju babak final, suasana semakin tegang. Sri Mulyani dari Klaten kini menjadi unggulan utama, fenomena yang tak terduga. Namun, kesuksesannya tidak luput dari kontroversi. Muncul desas-desus tentang sabotase. Salah satu lawan Sri Mulyani mengeluh telapak tangannya tiba-tiba terasa lengket seperti terkena lem tikus tepat sebelum pertandingan. Lawan lainnya mengaku merasakan gatal yang tak tertahankan di jari kelingkingnya, membuatnya salah memilih posisi tangan.
+
+Pambudi Legowo menanggapi rumor ini dengan sangat serius. Ia menghabiskan waktu berjam-jam terkunci di ruang wasit (yang sebenarnya adalah gudang sapu di belakang pendopo), membolak-balik buku peraturannya yang keramat. "Pasal 211 Ayat 7c: Penggunaan zat perekat eksogen pada epidermis palmaris adalah pelanggaran tingkat tiga, dapat dihukum dengan skorsing satu putaran bulan purnama atau denda berupa tiga ekor ayam jago," gumamnya sambil menggaruk-garuk dagunya. "Tapi bagaimana membuktikannya? Tidak ada residu!"
+
+Kecurigaan sempat jatuh pada Prof. Hieronymus, yang alat-alat anehnya terlihat mencurigakan. Namun, sang profesor hanya menepisnya. "Sabotase? Konyol! Ini jelas interferensi kuantum dari dimensi ketujuh, kemungkinan besar dikirim oleh spesies kepiting nebula yang iri dengan kemajuan teknologi komunikasi penyu laut kita!"
+
+Di tengah ketidakpastian ini, hanya Mas Slamet dari "Genta Merdu tapi Sensitif" yang tampak semakin gelisah karena alasan yang berbeda. Ia terlihat sering mondar-mandir di dekat perangkat gamelan, terutama bonang kesayangannya. Sesekali, ia akan mengeluarkan botol minyak tawon jumbonya dan dengan penuh kasih sayang mengoleskannya pada permukaan perunggu yang dingin, seolah sedang meminyaki mesin atau menenangkan bayi rewel. Ketika ditanya mengapa, ia hanya menjawab lirih, "Bonang ini... dia sedang tidak enak badan. Agak masuk angin."
+
+Ketegangan mencapai puncaknya saat final akan dimulai. Sri Mulyani akan berhadapan dengan lawan terakhirnya, Pak Sudarsono, seorang birokrat paruh baya dari Dinas Pertanahan Kabupaten sebelah, yang gaya hompimpanya sekaku dan seprosedural mengisi formulir aplikasi IMB. Pak Sudarsono terkenal dengan teknik "Telapak Tangan Tiga Rangkap Bermaterai", di mana ia akan menunjukkan tangannya dengan gerakan presisi yang sama setiap saat, berharap lawannya bingung oleh monotonitasnya.
+
+Penonton menahan napas. Pambudi mengangkat peluit sendok tehnya. Bung Jatmiko siap dengan seruan paling dramatisnya. Mas Slamet dan rombongannya mengangkat tangan, siap memulai *gending* final yang megah, Gending "Gumbregah Telapak Penentu".
+
+Dan kemudian... tidak terjadi apa-apa.
+
+Hening.
+
+Senyap yang begitu total, begitu absolut, sampai-sampai bunyi detak jantung penonton di baris paling belakang terdengar seperti genderang perang. Gamelan itu, Gamelan Pusaka "Kyai Getar Jiwa", diam membisu. Tak ada dentingan, tak ada gaung, tak ada getaran. Mogok.
+
+## Misteri Cicak dalam Kenong dan Keajaiban Minyak Tawon
+
+Kepanikan pecah. Penonton berbisik-bisik, beberapa mulai panik mencari pintu keluar (yang ternyata hanya satu dan dijaga oleh petugas berseragam yang lebih bingung dari penonton). Bung Jatmiko tergagap di mikrofonnya, kehabisan kata-kata untuk pertama kalinya dalam karirnya. Pak Sudarsono tampak lega secara birokratis, seolah penundaan ini memberinya waktu untuk memeriksa ulang kelengkapan dokumen pertandingan.
+
+Pambudi Legowo mencoba mengendalikan situasi. Ia melangkah maju, membuka bukunya dengan gemetar ke Bab 37: "Prosedur Darurat dalam Menghadapi Keadaan Kahar Akibat Instrumen Pendukung yang Merajuk atau Mogok Kerja Tanpa Pemberitahuan Tertulis Tiga Hari Sebelumnya". Ia mulai membacakan Ayat 2 dengan suara lantang: "Dalam kondisi di mana instrumen pengiring utama menunjukkan keengganan beresonansi, panitia wajib membentuk tim investigasi ad hoc yang terdiri dari minimal satu wasit, satu perwakilan peserta (dipilih melalui hompimpa ulang), dan satu ahli getaran independen (jika tersedia, jika tidak, bisa diganti dengan dukun pijat terdekat)..."
+
+"Ini dia! Bukti!" seru Prof. Hieronymus, melompat dari kursinya sambil mengacungkan alat corong minyaknya. "Pembungkaman paksa! Frekuensi nol mutlak! Ini jelas ulah armada Zargonian dari Sektor 7G yang mencoba memblokir transmisi ke Ratu Penyu! Mereka takut kita berhasil!"
+
+Mas Slamet dan rombongannya panik. Mereka mencoba segala cara untuk membujuk gamelan. Mereka menyanyikan lagu nina bobo versi keroncong, membisikkan kata-kata manis ke saron, bahkan mencoba menggelitik kenong dengan bulu ayam. Tidak ada hasil. Gamelan tetap diam seribu bahasa perunggu. Final Kejuaraan Hompimpa Dunia terancam batal. Sri Mulyani, dengan ekspresi pasrah, mulai membungkus kembali sisa tiwulnya, mungkin berpikir lebih baik gamelan pusaka itu diberikan saja pada tikus-tikus di lumbungnya.
+
+Semua orang sibuk mencari penyebabnya. Pambudi memeriksa kemungkinan adanya medan magnet liar yang melanggar Pasal 501 tentang Interferensi Elektromagnetik. Prof. Hieronymus memindai udara mencari jejak tachyon dan partikel chroniton. Pak Sudarsono mulai menyusun notulen rapat darurat.
+
+Dan di sanalah ia berada, tersembunyi di depan mata, diabaikan oleh semua orang yang terlalu sibuk dengan teori-teori rumit dan peraturan birokratis. Di dalam salah satu kenong yang berukuran sedang, seekor cicak kecil terjebak. Cicak malang itu rupanya masuk saat gamelan sedang tidak dijaga, dan kini merasa sangat terganggu oleh semua keributan dan getaran percobaan. Sebagai protes, ia mengeluarkan serangkaian bunyi "ckckck" pelan yang, meskipun tak terdengar oleh telinga manusia, ternyata sangat mengganggu bagi pendengaran supersonik Gamelan Pusaka "Kyai Getar Jiwa" yang supersensitif itu. Gamelan itu mogok bukan karena marah atau dirasuki alien, tapi karena terganggu oleh keluhan seekor reptil kecil.
+
+Masalahnya, tidak ada yang bisa mengeluarkan cicak itu. Lubang kenong terlalu kecil untuk tangan manusia, dan cicak itu terlalu pintar untuk terpancing keluar oleh umpan remah dendeng gepuk Sri Mulyani. Situasi tampak tanpa harapan.
+
+Tiba-tiba, Mas Slamet, yang sedari tadi tampak putus asa sambil memeluk botol minyak tawonnya, mendapat ilham. Matanya berbinar. Ia berlari ke arah kenong yang bermasalah, membuka tutup botol jumbonya, dan dengan hati-hati mulai mengoleskan minyak tawon yang berbau tajam dan menusuk hidung itu di sekitar bibir lubang kenong.
+
+Awalnya tidak terjadi apa-apa. Lalu, bau minyak tawon yang kuat mulai meresap ke dalam kenong. Beberapa detik kemudian, dari dalam lubang, muncul kepala kecil sang cicak, matanya tampak sedikit berkunang-kunang. Dengan gerakan sempoyongan, cicak itu merangkak keluar, terbatuk-batuk (jika cicak bisa terbatuk-batuk), lalu jatuh pingsan (atau mungkin hanya sangat pusing) di lantai panggung.
+
+Seketika itu juga, gamelan bergetar. Sebuah nada *ting* lembut keluar dari kenong yang baru saja ditinggalkan, diikuti oleh dentingan merdu dari instrumen lain. Dalam sekejap, seluruh perangkat gamelan kembali hidup, memainkan melodi riang gembira seolah baru saja terbebas dari siksaan suara "ckckck" yang mengerikan.
+
+## Final yang Berakhir dengan Gambreng dan Kesimpulan yang Membingungkan
+
+Penonton bersorak. Bung Jatmiko menemukan kembali suaranya. Pambudi Legowo buru-buru menutup buku peraturannya, memutuskan insiden cicak dan minyak tawon ini akan memerlukan bab baru, mungkin di antara bab tentang "Pengaruh Kelembaban Udara pada Kecepatan Telapak Tangan" dan "Daftar Serangga yang Dianggap Mengganggu Secara Sonik". Prof. Hieronymus tampak kecewa. "Cicak? Bukan agen alien? Sungguh antiklimaks. Mungkin cicak itu sendiri adalah alien penyamar?"
+
+Final akhirnya bisa dimulai. Sri Mulyani melawan Pak Sudarsono. Gamelan "Kyai Getar Jiwa" kini bermain dengan semangat baru, menghasilkan musik yang begitu indah dan menginspirasi, membuat gerakan hompimpa kedua finalis tampak seperti tarian sakral.
+
+Pertandingan berlangsung alot. Pak Sudarsono dengan teknik "Telapak Tangan Tiga Rangkap Bermaterai"-nya yang monoton namun konsisten, berhasil menahan gempuran "Telapak Bayangan Bulan Purnama" Sri Mulyani. Skor imbang berkali-kali. Penonton tegang. Mas Slamet mengipasi bonangnya dengan kipas sate.
+
+Pada ronde penentuan terakhir, saat kedua tangan hampir bertemu, mata Pak Sudarsono tanpa sengaja menangkap gerakan di sudut panggung. Itu adalah cicak tadi, yang sudah siuman dan kini berjalan terhuyung-huyung melintasi lantai, masih tampak sedikit pusing akibat paparan minyak tawon. Distraksi sekecil itu sudah cukup. Konsentrasi Pak Sudarsono buyar sepersekian detik. Tangannya yang seharusnya membentuk posisi "kertas" malah sedikit menekuk menjadi posisi ambigu antara "kertas lecek" dan "gunting tumpul". Sri Mulyani, dengan instingnya yang tajam, langsung memanfaatkan celah itu. Tangannya membentuk "batu" yang solid dan meyakinkan.
+
+*GONG!*
+
+Bunyi gong ageng menggelegar, menandakan akhir pertandingan. Sri Mulyani dari Klaten dinyatakan sebagai Juara Hompimpa Dunia ke-17!
+
+Penonton riuh rendah. Sri Mulyani menerima trofi—yang ternyata adalah miniatur Gamelan Pusaka "Kyai Getar Jiwa" seukuran kotak korek api, lengkap dengan pemukul sebesar tusuk gigi. "Lumayan," gumamnya sambil tersenyum tipis. "Mungkin semut-semut di lumbung bisa memainkannya untuk menakut-nakuti tikus."
+
+Prof. Hieronymus sudah mengemasi peralatannya, bergumam tentang perlunya merevisi hipotesisnya untuk memasukkan kemungkinan reptil terestrial sebagai mata-mata intergalaksi. Pambudi Legowo sibuk membuat catatan di margin bukunya tentang "Penggunaan Aroma Menyengat sebagai Alat Pengusir Fauna Pengganggu Pertandingan Tingkat Tinggi". Mas Slamet dengan bangga memeluk botol minyak tawonnya, merasa telah menyelamatkan hari.
+
+Dan begitulah Kejuaraan Hompimpa Dunia ke-17 berakhir, bukan dengan dentuman kosmik atau konspirasi antarplanet, tetapi dengan seekor cicak pusing, sebotol minyak tawon, dan kemenangan seorang wanita sederhana dari Klaten yang kini memiliki gamelan terkecil di dunia. Dunia per-hompimpa-an profesional, narator merenung, memang penuh dengan misteri, absurditas, dan aroma yang tak terduga.
+
+---
+**Illustration:** "A highly detailed, slightly surreal cartoon scene inside a Javanese grand hall (Pendopo). In the center foreground, a small, dizzy-looking gecko stumbles out of a medium-sized bronze kenong (part of a gamelan set). A worried-looking man in traditional Javanese attire (Mas Slamet) is carefully applying pungent-smelling oil from a giant, comically oversized bottle of 'Minyak Tawon' to the rim of the kenong. In the background, observing with mixed expressions of bewilderment, seriousness, and mild amusement are: a stern referee (Pambudi) holding a ridiculously thick book, a small, calm woman in kebaya (Sri Mulyani) munching on tiwul, an eccentric professor (Prof. Hieronymus) with a bizarre antenna-like device pointed at the gamelan, and a crowd of stunned onlookers. The gamelan instruments look slightly personified, maybe with subtle worried expressions. The overall mood is absurdly dramatic yet humorous."

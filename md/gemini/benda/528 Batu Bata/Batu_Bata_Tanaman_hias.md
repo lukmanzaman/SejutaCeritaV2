@@ -1,0 +1,98 @@
+# Monolit Merah Marun dan Dendam Hijau Daun
+
+## Audit Batu Bata dan Kegelisahan Hortikultura
+
+Klemensus Kentangpahit bukanlah tipe pria yang Anda harapkan memiliki hobi yang menggairahkan. Profesinya sebagai auditor pajak di Kantor Pelayanan Pajak Pratama Suka Mundur lebih sering membuatnya berurusan dengan kolom angka yang membosankan dan klien yang berkeringat dingin daripada petualangan mendebarkan. Namun, di sudut jiwanya yang paling kering dan terarsip rapi, bersemayam sebuah hasrat yang membara: batu bata. Bukan sembarang batu bata, tentu saja. Klemensus adalah seorang kolektor batu bata bersejarah dengan motif unik, sebuah hobi yang dianggap aneh bahkan oleh standar komunitas filatelis paling eksentrik sekalipun.
+
+Koleksinya, yang disimpan rapi di rak-rak baja yang memenuhi ruang tamunya yang sempit di Perumahan Kenari Terjepit Blok C Nomor 13, mencakup berbagai spesimen. Ada batu bata era kolonial dengan cap dagang pabrik yang sudah bangkrut seabad lalu, batu bata dari reruntuhan candi yang (menurut penjualnya di pasar loak) ditemukan oleh seorang biksu yang tersesat saat mencari resep sambal terasi legendaris, bahkan sebuah batu bata yang konon pernah menjadi bagian dari tembok penjara tempat seorang penyair cinta terkenal menulis puisinya yang paling menyayat hati (meskipun Klemensus curiga itu lebih mungkin berasal dari bekas kandang ayam di belakang rumah penjualnya).
+
+Obsesi terbarunya, yang membuat jantung auditornya berdebar lebih kencang daripada saat menemukan ketidaksesuaian PPN dalam laporan keuangan perusahaan multi-nasional, adalah Batu Bata No. 734. Benda padat berwarna merah marun kusam ini didapatkannya dari seorang pedagang barang antik keliling yang lebih mirip perompak darat pensiunan daripada kurator artefak. Batu bata ini memiliki ukiran spiral yang aneh dan tidak simetris di salah satu sisinya, seolah-olah diukir oleh seseorang yang sedang mencoba menggambar peta galaksi sambil bersin terus-menerus. Harganya? Setara dengan gaji Klemensus selama dua bulan, sebuah fakta yang disimpannya rapat-rapat dari istrinya yang hemat, yang percaya bahwa uang itu digunakan untuk "investasi reksa dana berisiko terkendali".
+
+Masalahnya, kedatangan Batu Bata No. 734 bertepatan dengan serangkaian peristiwa ganjil yang berpusat di tetangga sebelahnya, Ibu Seruni Merambat, penghuni Blok C Nomor 14. Ibu Seruni adalah pensiunan guru botani yang mendedikasikan masa tuanya untuk merawat taman depan rumahnya yang lebih mirip miniatur hutan hujan Amazon daripada halaman perumahan suburban. Koleksi tanaman hiasnya legendaris di seantero Kenari Terjepit, dipenuhi spesies-spesies eksotis dengan nama-nama Latin yang sulit diucapkan dan kebutuhan perawatan yang lebih rumit daripada protokol peluncuran roket luar angkasa.
+
+Primadona taman Ibu Seruni adalah *Filodendron Meradang*, sebuah tanaman merambat dengan daun-daun besar berwarna hijau tua keunguan yang konon berasal dari lembah terpencil di Pegunungan Andes dan hanya bisa disiram dengan air embun pagi yang dikumpulkan menggunakan sendok perak murni pada saat bulan purnama. Belakangan ini, *Filodendron Meradang* kesayangan Ibu Seruni tampak... murung. Daun-daunnya yang dulu gagah perkasa kini terkulai lesu, warnanya memudar, dan pertumbuhannya melambat drastis.
+
+Dan Ibu Seruni, dengan intuisi seorang ahli botani yang telah menghabiskan separuh hidupnya berkomunikasi secara non-verbal dengan klorofil, memiliki satu tersangka utama: Batu Bata No. 734 milik Klemensus.
+
+"Benda itu memancarkan aura negatif, Klemensus!" seru Ibu Seruni suatu pagi, berdiri di batas pagar tanaman mereka yang dipangkas rapi (olehnya, tentu saja). Jemarinya yang keriput menunjuk penuh tuduh ke arah jendela ruang tamu Klemensus, tempat Batu Bata No. 734 dipajang dengan bangga di atas tatakan beludru. "Sejak kau bawa pulang artefak terkutuk itu, Filo-ku jadi sakit-sakitan! Energinya tersedot, Klemensus! Tersedot oleh batu bata busukmu!"
+
+Klemensus, yang sedang menikmati secangkir kopi instan dan mencoba mengabaikan setumpuk formulir pajak yang menatapnya penuh cela dari meja kerjanya, hanya bisa menghela napas. Berdebat dengan Ibu Seruni tentang aura dan energi sama produktifnya dengan mencoba mengaudit laporan keuangan seekor platipus. "Ibu Seruni, dengan segala hormat," ujarnya dengan nada sabar yang dipaksakan, "itu hanya sebongkah tanah liat bakar. Tidak ada aura, hanya sejarah. Mungkin Filodendron Anda hanya butuh pupuk baru? Atau mungkin sedikit curahan hati? Saya dengar tanaman suka diajak bicara."
+
+"Diajak bicara?" desis Ibu Seruni, matanya menyipit. "Saya sudah mencoba segalanya! Saya bacakan puisi Chairil Anwar, saya putarkan simfoni Mozart, bahkan saya nyanyikan lagu 'Bengawan Solo' dengan ukulele! Tapi dia tetap merana! Ini pasti gara-gara batu bata laknat itu!"
+
+Percakapan itu berakhir dengan Ibu Seruni membanting pintu rumahnya dan Klemensus kembali ke kopinya yang mulai dingin, merenungkan betapa rumitnya hubungan antar tetangga di pinggiran kota. Dia melirik Batu Bata No. 734. Tampak biasa saja. Padat, merah marun, dengan ukiran spiral anehnya. Tidak ada aura negatif yang terlihat. Hanya sedikit debu yang menempel.
+
+## Eskalasi Perang Dingin Hortikultura-Bata
+
+Ketegangan antara Blok C Nomor 13 dan 14 meningkat selama beberapa minggu berikutnya. Ibu Seruni menjadi semakin yakin bahwa batu bata Klemensus adalah biang keladi kelesuan *Filodendron Meradang*-nya. Ia mulai melakukan tindakan-tindakan pembalasan pasif-agresif. Suatu pagi, Klemensus menemukan tumpukan kompos beraroma tajam di depan pintu rumahnya, dengan catatan kecil bertuliskan: "Untuk menetralisir energi negatif. Salam Hijau." Keesokan harinya, Klemensus membalas dengan 'tidak sengaja' menyiram petak bunga mawar Ibu Seruni yang paling berharga dengan sisa air soda dari pesta kecil yang diadakannya malam sebelumnya.
+
+Perang dingin ini tidak luput dari perhatian Pak Rekso Pengungkit, ketua RT Perumahan Kenari Terjepit yang selalu waspada dan memiliki gudang teori konspirasi yang lebih luas daripada koleksi perangko Paman Gober. Pak Rekso, seorang pensiunan pegawai kantor pos yang kini mendedikasikan hidupnya untuk memantau setiap gerak-gerik mencurigakan di lingkungannya (yang menurut definisinya, mencakup hampir semua hal), mulai mengembangkan teorinya sendiri.
+
+"Ini bukan sekadar perselisihan tetangga biasa, Jeng Rumi," bisik Pak Rekso kepada istrinya suatu malam, sambil mengamati rumah Klemensus dan Ibu Seruni dari balik tirai jendela mereka menggunakan teropong tua peninggalan ayahnya. "Lihat saja. Si Klemensus itu tiba-tiba punya batu bata antik mahal. Si Seruni tanamannya mendadak aneh. Ini pasti ada hubungannya! Jangan-jangan mereka ini agen rahasia dari 'Megah Jaya Propertindo', pengembang saingan yang dari dulu mengincar lahan perumahan kita! Batu bata itu alat komunikasi terenkripsi, dan tanaman itu bio-sensor untuk mendeteksi sinyal!"
+
+Jeng Rumi hanya mendengus. "Sudahlah, Pak. Mungkin Pak Klemensus cuma suka batu bata, dan tanaman Bu Seruni memang lagi nggak enak badan. Jangan kebanyakan nonton film mata-mata."
+
+Tapi Pak Rekso tidak tergoyahkan. Ia mulai melakukan patroli malam hari, mencatat setiap mobil yang parkir terlalu lama di depan Blok C, mengukur tingkat kelembaban udara di sekitar *Filodendron Meradang* menggunakan higrometer digital yang dibelinya secara online, dan bahkan mencoba 'menyadap' percakapan antara Klemensus dan batu batanya menggunakan mikrofon parabola rakitan sendiri (yang sejauh ini hanya berhasil menangkap suara kucing berkelahi dan dengkuran Klemensus yang mirip gergaji mesin).
+
+Sementara itu, keanehan mulai benar-benar terjadi. Klemensus, saat sedang membersihkan Batu Bata No. 734 menggunakan sikat gigi bekas dan cairan pembersih perhiasan (karena ia percaya batu bata juga butuh perawatan spa), tidak sengaja menyenggolnya dengan sendok garpu yang tergeletak di dekatnya. Anehnya, batu bata itu mengeluarkan kepulan debu tipis berwarna pelangi yang berbau seperti ozon setelah hujan badai. Klemensus tertegun sejenak, lalu menganggapnya sebagai efek samping dari cairan pembersih yang mungkin sudah kedaluwarsa.
+
+Di sisi lain pagar, *Filodendron Meradang* Ibu Seruni menunjukkan perilaku yang semakin aneh. Alih-alih layu, tanaman itu mulai tumbuh dengan kecepatan yang tidak wajar, sulur-sulurnya merambat agresif ke arah pagar pembatas, seolah-olah ingin menjangkau rumah Klemensus. Daun-daunnya kini tampak lebih tebal dan kaku, dan pada malam hari, Ibu Seruni bersumpah mendengar suara dengungan rendah yang berasal dari pot tanaman itu.
+
+"Lihat, Klemensus! Lihat!" pekik Ibu Seruni suatu sore, menunjuk sulur Filodendron yang sudah hampir menyentuh dinding garasi Klemensus. "Dia mencoba melarikan diri dari aura jahat batu batamu! Atau... atau jangan-jangan dia ingin menyerangnya?"
+
+Klemensus mulai sedikit khawatir. Bukan karena aura jahat atau serangan tanaman, tapi karena kemungkinan kerusakan properti. Ia mencoba berbagai cara untuk 'menenangkan' situasi. Terinspirasi oleh klaim Ibu Seruni sebelumnya, ia mencoba memutarkan musik klasik karya Bach untuk Batu Bata No. 734, berharap getaran harmonisnya akan menetralisir energi negatif apa pun. Hasilnya? Batu bata itu mulai mengeluarkan asap tipis yang berbau seperti petai bakar. Eksperimen itu segera dihentikan.
+
+Ibu Seruni, di sisi lain, mencoba pendekatan yang lebih lembut pada tanamannya. Ia duduk di samping pot *Filodendron Meradang* setiap senja, menyanyikan lagu nina bobo Sunda dengan suara seraknya. Anehnya, ini membuat tanaman itu mengeluarkan getah lengket berwarna ungu cerah dari ujung sulurnya, yang menarik perhatian koloni semut rangrang yang sebelumnya tidak pernah terlihat di Perumahan Kenari Terjepit.
+
+Pak Rekso semakin yakin dengan teorinya. Debu pelangi, asap bau petai, pertumbuhan tanaman agresif, getah ungu, semut rangrang? Ini jelas kode-kode rahasia yang kompleks! Ia memutuskan untuk meningkatkan pengawasannya. Ia memasang kamera pengintai mini yang disamarkan sebagai buah mangga palsu di pohon mangga depan rumahnya, yang memiliki sudut pandang sempurna ke arah Blok C Nomor 13 dan 14. Sayangnya, keesokan paginya, kamera itu hilang, hanya menyisakan kabel yang menjuntai. Tersangka utamanya adalah seekor tupai licik yang sering terlihat berkeliaran di sekitar pohon mangga itu, yang tampaknya memiliki ketertarikan aneh pada benda-benda elektronik berkilau.
+
+## Konser Dangdut dan Kebangkitan Akustik Bawah Tanah
+
+Situasi mencapai puncaknya pada hari Minggu sore yang terik. Pak Rekso, merasa memiliki cukup 'bukti' (meskipun sebagian besar hanya berupa catatan tidak jelas dan foto-foto buram hasil teropongnya), memutuskan untuk mengadakan rapat RT darurat di balai pertemuan perumahan. Tujuannya: memaparkan teorinya tentang konspirasi Klemensus-Seruni-Megah Jaya Propertindo dan menggalang dukungan warga untuk melakukan 'investigasi lebih lanjut'.
+
+Secara kebetulan yang sangat tidak menguntungkan (atau mungkin sangat tepat, tergantung sudut pandang), hari itu juga bertepatan dengan acara syukuran khitanan massal putra bungsu Pak Lurah Suka Mundur, yang diadakan di lapangan terbuka tepat di sebelah balai pertemuan RT. Akibatnya, rapat darurat Pak Rekso harus bersaing dengan dentuman musik dangdut koplo dari sound system raksasa yang disewa khusus untuk acara khitanan. Bass-nya begitu kuat hingga membuat gelas-gelas di meja rapat bergetar dan gigi palsu beberapa warga lansia ikut bergoyang mengikuti irama.
+
+Saat Pak Rekso sedang berapi-api menjelaskan tentang 'anomali bio-elektro-magnetik' yang dideteksinya di sekitar Blok C (menggunakan istilah-istilah yang dipungutnya dari film fiksi ilmiah kelas B), musik dangdut mencapai klimaksnya. Lagu "Kereta Malam" versi remix jedag-jedug menggema ke seluruh penjuru perumahan.
+
+Dan saat itulah keajaiban (atau kekacauan, tergantung interpretasi) terjadi.
+
+Di ruang tamu Klemensus, Batu Bata No. 734, yang diletakkan di dekat jendela yang terbuka, mulai bergetar hebat di atas tatakan beludrunya. Getarannya semakin kuat, sinkron dengan hentakan bass dangdut. Ukiran spiral di permukaannya seolah-olah berdenyut pelan. Debu pelangi halus kembali mengepul darinya, kali ini lebih banyak dan lebih berkilauan.
+
+Di halaman Ibu Seruni, *Filodendron Meradang* bereaksi lebih dramatis. Daun-daunnya yang besar bergetar hebat, menghasilkan suara gemerisik keras yang hampir menyaingi musik dangdut. Sulur-sulurnya yang merambat kini bergerak-gerak liar seperti tentakel gurita yang sedang berdisko. Getah ungu menetes deras dari ujung-ujungnya.
+
+Di balai pertemuan, getaran aneh mulai terasa dari lantai. Bukan hanya getaran dari musik dangdut, tapi getaran yang lebih dalam, lebih resonan, seolah-olah ada mesin raksasa yang terbangun di bawah tanah. Pak Rekso menghentikan pidatonya, wajahnya pucat pasi. "Ini dia! Aktivasi! Saya bilang juga apa!"
+
+Getaran semakin kuat. Lantai balai pertemuan retak sedikit. Di luar, tanah di seluruh Perumahan Kenari Terjepit mulai bergetar. Rumput bergoyang meskipun tidak ada angin. Lampu jalan berkedip-kedip. Warga yang sedang menikmati hidangan di acara khitanan mulai panik.
+
+Tiba-tiba, dengan suara mendesis keras seperti ribuan selang taman bocor serempak, dari sela-sela paving block, dari retakan aspal jalan, dan dari setiap petak tanah kosong di perumahan, menyemburlah cairan berwarna hijau neon terang. Cairan itu menyemprot tinggi ke udara, membasahi rumah-rumah, mobil, warga yang berlarian, dan tentu saja, semua tanaman.
+
+Bau pupuk yang sangat kuat namun anehnya tidak terlalu menyengat memenuhi udara. Dalam hitungan detik, pemandangan berubah drastis. Rumput liar tumbuh setinggi lutut. Bunga-bunga di taman warga mekar seketika dengan ukuran dua kali lipat. Pohon-pohon rindang menjadi lebih lebat, cabang-cabangnya merangsek ke segala arah. Dalam waktu kurang dari lima menit, Perumahan Kenari Terjepit yang tadinya tertata rapi berubah menjadi hutan kota mini yang liar dan subur.
+
+## Hutan di Pinggiran Kota dan Batu Bata Komunal
+
+Ketika getaran berhenti dan semburan hijau neon mereda, warga Perumahan Kenari Terjepit keluar dari rumah mereka dengan ragu-ragu, menatap tak percaya pada transformasi lingkungan mereka. Rumah Klemensus dan Ibu Seruni kini hampir tertutup oleh vegetasi yang tumbuh subur. *Filodendron Meradang* Ibu Seruni telah tumbuh menjadi raksasa, sulurnya melilit tiang listrik di depan rumah dan daun-daunnya menutupi sebagian besar atap. Anehnya, tanaman itu tampak 'bahagia', daunnya berkilauan sehat dan tidak lagi terlihat murung.
+
+Klemensus dan Ibu Seruni bertemu di tengah hutan halaman depan mereka yang baru. Mereka saling pandang, lalu memandang kekacauan hijau di sekitar mereka. Alih-alih saling menyalahkan, ekspresi lelah dan pasrah muncul di wajah mereka.
+
+"Yah," kata Klemensus akhirnya, sambil menyingkirkan daun pakis raksasa dari bahunya. "Sepertinya kita punya pekerjaan rumah baru."
+
+"Setidaknya Filo terlihat lebih baik," gumam Ibu Seruni, menepuk lembut sulur raksasa yang melingkar di dekatnya. Sulur itu tampak sedikit bergetar sebagai respons.
+
+Pak Rekso, tentu saja, mengklaim kemenangan. "Saya sudah bilang! Ini ulah Megah Jaya Propertindo! Mereka menggunakan senjata bio-akustik untuk mengambil alih perumahan kita! Batu bata Klemensus adalah pemicunya, tanaman Seruni adalah amplifiernya! Musik dangdut itu hanya kamuflase!"
+
+Namun, beberapa hari kemudian, sebuah surat tua ditemukan di arsip kelurahan saat petugas sedang mencari dokumen terkait kepemilikan tanah perumahan (yang kini menjadi sedikit rumit karena batas-batasnya tertutup tanaman). Surat itu ditulis puluhan tahun lalu oleh seorang ilmuwan eksentrik bernama Profesor Guntur Gemuruh, pemilik asli lahan tempat Perumahan Kenari Terjepit dibangun.
+
+Profesor Gemuruh, ternyata, adalah seorang ahli akustik yang terobsesi dengan gagasan 'pupuk sonik'. Ia percaya bahwa frekuensi suara tertentu dapat merangsang pertumbuhan tanaman secara eksponensial. Ia membangun laboratorium bawah tanah di lahan tersebut dan melakukan berbagai eksperimen. Surat itu menjelaskan tentang sistem irigasi sonik otomatis yang dirancangnya, yang diaktifkan oleh kombinasi resonator frekuensi rendah (sebuah batu bata khusus dengan ukiran sirkuit akustik) dan bio-indikator sensitif (spesies tanaman langka yang bereaksi terhadap frekuensi tertentu). Sistem itu dirancang untuk menyemprotkan larutan pupuk super buatannya jika frekuensi yang tepat terdeteksi. Frekuensi apa? Profesor Gemuruh, dalam catatan kakinya yang ditulis tangan dengan gaya cakar ayam, menyebutkan sesuatu tentang "frekuensi yang paling membangkitkan semangat kehidupan... seperti irama musik rakyat yang menghentak".
+
+Misteri terpecahkan, meskipun dengan cara yang paling absurd. Batu Bata No. 734 adalah resonator kunci sang profesor. *Filodendron Meradang* Ibu Seruni adalah bio-indikatornya (ternyata tanaman itu stres bukan karena aura negatif, tapi karena getaran frekuensi rendah yang konstan dari lingkungan, dan tumbuh agresif untuk 'mendekat' ke sumber getaran yang paling menarik baginya: batu bata Klemensus). Dan musik dangdut koplo dari acara khitanan massal? Itu adalah kunci frekuensi yang sempurna untuk mengaktifkan sistem pupuk sonik Profesor Gemuruh yang telah lama tertidur. Debu pelangi dan asap bau petai hanyalah efek samping minor dari resonansi batu bata tersebut terhadap frekuensi lain yang tidak optimal.
+
+Perumahan Kenari Terjepit tidak pernah sama lagi. Warga harus belajar hidup berdampingan dengan hutan mini mereka. Acara kerja bakti mingguan kini lebih fokus pada pemangkasan massal daripada membersihkan selokan. Batu Bata No. 734 disita oleh RT dan kini dipajang dengan hormat di balai pertemuan, di dalam etalase kaca anti peluru (sumbangan sukarela dari Pak Rekso, yang masih setengah yakin batu bata itu bisa digunakan sebagai senjata). Batu bata itu kini dikenal sebagai "Batu Bata Kesuburan Komunal" dan hanya dikeluarkan setahun sekali saat acara "Festival Dangdut Penyubur Taman" yang baru dibentuk, untuk memastikan taman-taman perumahan tetap hijau dan subur (meskipun sedikit terlalu subur).
+
+Klemensus Kentangpahit kembali ke dunianya yang penuh angka dan formulir pajak, meskipun kini ia sedikit lebih waspada terhadap benda-benda mati yang tampak biasa saja. Ia memutuskan untuk beralih hobi menjadi mengumpulkan tutup botol limun antik, yang dianggapnya jauh lebih tidak merepotkan.
+
+Ibu Seruni Merambat menemukan bakat tersembunyi baru pada *Filodendron Meradang*-nya. Jika disiram dengan air teh melati hangat sambil diperdengarkan lagu dangdut klasik dengan volume rendah, tanaman itu kini bisa mengeluarkan dengungan melodis yang samar-samar mirip intro lagu "Goyang Dombret". Ia bahkan mempertimbangkan untuk mendaftarkannya ke ajang pencarian bakat.
+
+Dan Pak Rekso? Ia tetap pada teorinya, meskipun tidak ada yang mendengarkan. Ia kini fokus pada ancaman baru: tupai pencuri antena yang dicurigainya sebagai mata-mata cyborg kiriman dari pesaing bisnis kebun binatang lokal. Hidup di Perumahan Kenari Terjepit memang tidak pernah membosankan.
+
+---
+**Illustration:** "An absurdly overgrown suburban housing complex, looking like a mini-jungle. In the foreground, a middle-aged man in office attire (Klemensus) and an elderly woman with gardening gloves (Ibu Seruni) stand bewildered amidst giant ferns and flowers. Ibu Seruni is patting a massive, tentacle-like vine of a *Philodendron Meradang* that has engulfed half her house. In the background, a community hall displays a single, ordinary-looking maroon brick (Batu Bata No. 734) inside a ridiculously secure glass case, while faint green neon mist lingers in the air. A squirrel wearing a tiny, makeshift tinfoil hat watches from a nearby oversized tree branch."

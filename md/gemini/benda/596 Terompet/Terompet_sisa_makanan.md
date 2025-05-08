@@ -1,0 +1,100 @@
+# Simfoni Fermentasi Profesor Albus
+
+Ada jenis keheningan tertentu yang hanya bisa ditemukan di laboratorium yang dijalankan oleh seseorang yang idenya lebih besar dari anggarannya, dan mungkin lebih besar dari batas kewarasan itu sendiri. Di gudang belakang sebuah ruko yang dulunya menjual pupuk kandang organik (sebuah usaha yang gagal secara spektakuler karena, ironisnya, baunya terlalu otentik), Profesor Albus Wibisono sedang mempraktikkan jenis keheningan yang sangat spesifik ini. Keheningan yang sesekali diselingi oleh bunyi *plop* basah dari sesuatu yang seharusnya tidak melakukan *plop*, dan desahan panjang penuh kepasrahan dari asistennya—atau lebih tepatnya, tetangga sebelah yang terjebak dalam orbit eksentrik sang profesor—Brenda.
+
+Profesor Albus bukanlah profesor dalam artian tradisional. Gelar 'profesor' itu ia anugerahkan sendiri setelah berhasil membuat roti bakar yang gosongnya membentuk pola menyerupai peta Jawa Barat jika dilihat dari sudut tertentu sambil sedikit memicingkan mata. Bidang keahliannya? "Simbiosis Sonik Gastronomis," sebuah disiplin ilmu yang, sejauh yang bisa dipastikan oleh Brenda dan catatan sipil setempat, hanya ada di dalam kepala Profesor Albus sendiri.
+
+Teori utamanya, yang sering ia jelaskan dengan antusiasme meluap-luap dan gestur tangan liar yang nyaris menjatuhkan toples berisi sesuatu yang tampak seperti acar timun tapi berdenyut samar, adalah bahwa frekuensi suara tertentu dapat memengaruhi—bahkan mengendalikan—proses pembusukan sisa makanan. "Bayangkan, Brenda!" serunya suatu pagi, sambil mengacungkan sendok berlumur saus kacang kemarin lusa. "Kita bisa mempercepat kompos menjadi pupuk super dalam hitungan jam! Atau, atau," matanya berbinar berbahaya, "mengawetkan soto ayam sisa Lebaran sampai waktu yang tak terbatas! Revolusi pangan! Akhir dari kelaparan! Atau setidaknya, akhir dari keharusan membuang kulit semangka!"
+
+Brenda, yang sedang sibuk mengelap tumpahan berwarna oranye kecoklatan yang misterius dari lantai, hanya menggumam, "Revolusi pertama yang perlu kita lakukan adalah membeli tempat sampah yang lebih besar, Prof."
+
+Inti dari eksperimen Profesor Albus saat ini adalah sebuah terompet kuningan raksasa. Benda itu bukan terompet biasa yang mungkin Anda lihat di marching band sekolah atau di tangan malaikat kartun. Benda itu besar, penyok di beberapa tempat, dan dilapisi patina kehijauan yang membuatnya tampak seperti baru diangkat dari kapal karam yang tenggelam bersama muatan acar kubis. Profesor menemukannya di sebuah toko barang antik yang dikelola oleh seorang pria tua dengan satu mata kaca yang selalu menatap ke arah yang sedikit salah, yang meyakinkannya bahwa terompet itu pernah dimiliki oleh seorang Firaun Mesir yang hobi bermain jazz. Profesor Albus, yang pengetahuannya tentang sejarah Mesir Kuno sama luasnya dengan pengetahuannya tentang cara kerja mesin cuci (yaitu, nol besar), langsung percaya.
+
+Di sekeliling terompet itu, tersusun rapi (menurut standar Profesor Albus, yang berarti 'tidak sepenuhnya tumpang tindih') berbagai wadah berisi spesimen berharga: sisa kari kambing dari warung depan, kulit pisang yang sudah menghitam, beberapa potong roti tawar yang mulai berbulu halus, dan primadona koleksinya—sebuah gumpalan misterius berlendir yang ia sebut "Substansi Omega," yang asal-usulnya bahkan ia sendiri sudah lupa.
+
+## Suara Sumbang dari Masa Lalu
+
+Narator merasa perlu menyela di sini untuk memberikan sedikit konteks yang mungkin dilewatkan oleh Profesor Albus dalam antusiasme ilmiahnya. Terompet itu, meskipun jelas bukan milik Firaun penggemar jazz (konsep yang menggelikan bahkan untuk standar cerita ini), memang memiliki sejarah yang agak... aneh. Ukiran samar di bagian corongnya, yang oleh Profesor Albus dianggap sebagai 'dekorasi artistik', sebenarnya adalah piktogram sederhana dari peradaban pra-Astek yang kurang dikenal, yang memuja Dewa Pembusukan, Qu'Tzltpk (nama yang sulit diucapkan dan lebih sulit lagi untuk disembah dengan benar). Piktogram itu, jika diterjemahkan oleh seseorang yang tidak terlalu sibuk mencoba membuat kulit pisang bergetar selaras dengan nada C kres, secara kasar berarti: "Awas, meniup terlalu keras bisa menyebabkan fermentasi spontan pada mamalia kecil di sekitar." Detail kecil yang tampaknya tidak relevan, bukan? Tunggu saja.
+
+Eksperimen awal Profesor Albus lebih banyak menghasilkan sakit kepala bagi Brenda daripada data ilmiah yang berguna. Upayanya meniupkan nada-nada tinggi dengan harapan memperlambat pertumbuhan jamur pada roti tawar hanya menghasilkan suara melengking yang membuat semua anjing di radius tiga blok melolong serempak dan sebuah retakan baru di kaca jendela gudang. Meniupkan nada rendah ke kari kambing dengan harapan 'memperkaya aroma' malah membuat kari itu mengeluarkan gelembung-gelembung malas yang berbau seperti kaus kaki basah yang dilupakan di dasar tas olahraga selama sebulan.
+
+"Prof, saya tidak yakin ini berhasil," kata Brenda suatu sore, sambil memegangi kepalanya. "Satu-satunya yang berfermentasi di sini adalah kesabaran saya."
+
+"Nonsense, Brenda!" balas Profesor Albus, wajahnya memerah karena usaha meniup. "Ini adalah sains! Terobosan butuh waktu! Mungkin kita kekurangan... *variabel kunci*!" Ia mengetuk-ngetukkan jari ke dagunya, sebuah kebiasaan yang ia tiru dari film detektif lama. "Variabel kunci..."
+
+Variabel kunci itu datang dalam bentuk gerobak dorong reyot milik Pak Gembul, penjual nasi goreng tek-tek legendaris (atau setidaknya, satu-satunya di gang itu) yang sering mangkal di ujung jalan. Pak Gembul adalah pria berperut buncit dengan senyum lebar dan kebiasaan unik: ia selalu menyimpan sisa bumbu rahasianya (campuran terasi udang, kemiri sangrai, dan sesuatu yang ia sebut 'bubuk kebahagiaan') dalam kaleng bekas oli samping merek tertentu yang sudah tidak diproduksi sejak tahun 1987. Kaleng inilah, atau lebih tepatnya residu kimia aneh yang mungkin meresap ke dalamnya selama bertahun-tahun, yang tanpa disadari oleh siapa pun, akan mengubah jalannya eksperimen Profesor Albus.
+
+Suatu malam, didorong oleh rasa lapar dan kebutuhan mendesak akan 'sampel organik segar', Profesor Albus menyelinap keluar dan 'meminjam' sedikit sisa nasi goreng dan beberapa gumpalan bumbu dari dasar kaleng keramat Pak Gembul saat sang penjual sedang sibuk melayani pelanggan lain. Ia kembali ke laboratorium dengan membawa 'harta karun' barunya, tidak menyadari bahwa ia baru saja memperkenalkan elemen katalisator yang tak terduga ke dalam simfoni fermentasinya.
+
+## Kompetisi dan Komplikasi
+
+Seminggu kemudian, laboratorium Profesor Albus tidak hanya berbau lebih aneh dari biasanya (sebuah pencapaian tersendiri), tetapi juga mulai menunjukkan fenomena-fenomena ganjil. Sisa nasi goreng Pak Gembul, ketika dikenai nada G minor dari terompet keramat, tidak membusuk atau awet. Sebaliknya, ia mulai... *berkumpul*. Butiran-butiran nasi tampak merayap pelan, membentuk gundukan kecil yang berdenyut lembut. Kulit pisang di sebelahnya mulai mengeluarkan lapisan lendir berwarna ungu berpendar. Substansi Omega di sudut ruangan tampak sedikit lebih besar setiap pagi, dan Brenda bersumpah ia pernah mendengarnya bersenandung pelan saat Profesor sedang tidak ada.
+
+"Prof, ini mulai menyeramkan," ujar Brenda, menunjuk gundukan nasi goreng yang kini sudah seukuran kepalan tangan. "Benda itu menatapku."
+
+"Imajinasi, Brenda! Itu kemajuan!" seru Profesor Albus, matanya terpaku pada brosur lusuh yang baru ditempel di tiang listrik depan: "KOMPETISI INOVASI PENGELOLAAN SAMPAH TINGKAT KELURAHAN – Hadiah Utama: Trofi Bergilir & Voucher Belanja Rp 250.000,-". "Inilah kesempatan kita! Kita akan memukau dewan juri dengan Terompet Pengurai Sampah! Mereka akan melihat kejeniusan Simbiosis Sonik Gastronomis!"
+
+Dan di sinilah fokus Profesor Albus—dan, ia berharap, perhatian semua orang—dialihkan. Ia menjadi terobsesi dengan kompetisi itu. Hari-harinya dihabiskan bukan untuk memahami mengapa nasi gorengnya mulai mengembangkan tentakel kecil atau mengapa lalat buah di laboratorium kini terbang dalam formasi sinkron mengikuti nada terompet, melainkan untuk menyusun presentasi PowerPoint yang penuh dengan grafik batang warna-warni (yang datanya ia reka sendiri) dan diagram alir yang membingungkan. Ia berlatih pidato di depan cermin, membayangkan tepuk tangan meriah dari Pak Lurah dan Ibu-Ibu PKK.
+
+Narator, yang memiliki akses ke gambaran yang lebih besar (dan indra penciuman yang lebih baik), bisa melihat bahwa fokus pada kompetisi ini adalah pengalihan perhatian klasik. Sementara Profesor Albus sibuk memilih jenis font yang paling 'ilmiah' untuk slide judulnya, sesuatu yang jauh lebih signifikan—dan berpotensi jauh lebih berantakan—sedang bergolak di dalam wadah-wadah spesimennya. Terompet kuningan itu sendiri mulai mengeluarkan dengungan samar bahkan ketika tidak ditiup, sebuah vibrasi frekuensi rendah yang membuat gigi Brenda terasa ngilu dan menyebabkan sendok garpu di dapur bergetar simpatik. Ukiran Qu'Tzltpk di corongnya tampak sedikit lebih jelas, seolah-olah patina hijaunya menipis dari dalam.
+
+Brenda, yang rasa skeptisismenya kini bercampur dengan rasa gentar yang nyata, mencoba memperingatkan Profesor. "Prof, saya rasa terompet itu melakukan sesuatu yang aneh pada... *semuanya*. Bau di sini berubah setiap jam. Kemarin bau telur busuk, tadi pagi bau melati, sekarang bau... kayu manis basah?"
+
+"Ah, itu aroma kesuksesan, Brenda!" sahut Profesor Albus tanpa mengalihkan pandangan dari laptopnya. "Atau mungkin aku harus menambahkan efek suara terompet di slide transisi? Bagaimana menurutmu?"
+
+Di luar gudang, tanpa sepengetahuan mereka, efeknya mulai terasa. Kucing-kucing di gang mulai menghindari area sekitar ruko. Pak Gembul mengeluh bahwa gerobaknya terasa lebih berat dari biasanya saat didorong, dan ia bersumpah mendengar suara *gluk-gluk* pelan dari dalam kaleng bumbu keramatnya. Tanda-tanda itu ada di sana, tersembunyi di depan mata, seperti kunci jawaban ujian di bawah meja pengawas yang rabun. Tapi semua orang terlalu sibuk dengan urusan mereka sendiri—Profesor dengan kompetisinya, Brenda dengan upayanya menjaga kewarasan, dan Pak Gembul dengan misteri mengapa nasi gorengnya belakangan ini terasa sedikit... *kenyal*.
+
+## Crescendo Kekacauan di Kelurahan
+
+Hari Kompetisi Inovasi Pengelolaan Sampah tiba. Acara diadakan di aula serbaguna kelurahan, sebuah ruangan yang dihiasi balon-balon kempes dan spanduk selamat datang yang salah ketik ('Selamat Datang Para Inovator Pengelolahan Sampah!'). Udara dipenuhi aroma antusiasme warga, keringat gugup para peserta, dan samar-samar, bau kayu manis basah yang menguar dari kotak besar berisi peralatan Profesor Albus.
+
+Profesor Albus, mengenakan jas lab putih bersih (yang dipinjam dari dokter gigi sebelah dan sedikit kekecilan di bagian bahu) tampak bersemangat. Brenda, di sebelahnya, membawa terompet kuningan raksasa dengan ekspresi seseorang yang mengantar kerabat ke tiang gantungan. Ia telah mencoba meyakinkan Profesor untuk meninggalkan terompet itu, atau setidaknya tidak meniupnya, tapi sia-sia. "Demonstrasi langsung adalah kunci, Brenda! Mereka harus *mendengar* sainsnya!"
+
+Peserta lain memamerkan inovasi mereka: mesin pencacah botol plastik bertenaga sepeda, pupuk kompos dari ampas kopi dengan aroma vanila, bahkan sebuah sistem pemilahan sampah otomatis yang (sebagian besar) berfungsi, dijalankan oleh seorang remaja jenius berkacamata tebal. Kemudian, tibalah giliran Profesor Albus.
+
+Dengan gaya seorang konduktor orkestra yang sedikit terlalu banyak minum kopi, Profesor Albus memulai presentasinya. Slide-slide PowerPoint-nya muncul di layar proyektor tua yang berkedip-kedip. Ia berbicara tentang frekuensi, resonansi, dan 'potensi tak terbatas dari vibrasi harmonik dalam dekomposisi biomassa'. Para juri, yang terdiri dari Pak Lurah (yang tampak mengantuk), seorang dosen ilmu lingkungan dari universitas lokal (yang tampak bingung), dan ketua Ibu-Ibu PKK (yang tampak lebih tertarik pada pola batik di taplak meja), berusaha terlihat penuh perhatian.
+
+"Dan sekarang," ujar Profesor Albus dengan nada dramatis, "untuk demonstrasi langsung!" Ia memberi isyarat pada Brenda, yang dengan enggan mengangkat terompet raksasa itu. Profesor mengambil napas dalam-dalam, membusungkan dada, dan menempelkan bibirnya ke *mouthpiece*.
+
+Namun, sebelum Profesor Albus sempat mengeluarkan nada pertama, terjadi sesuatu yang tidak ada dalam naskah presentasinya. Dari arah pintu masuk aula, terdengar suara melengking yang familiar: *Pret! Pret! Prreeeeet!*
+
+Itu Pak Gembul. Ia datang terlambat, masih mengenakan celemek berlumuran minyak, dan di tangannya tergenggam sebuah terompet mainan plastik kecil berwarna merah menyala—hadiah dari pembelian chiki beberapa tahun lalu—yang biasa ia gunakan untuk menarik perhatian pelanggan. Rupanya, ia mendengar ada acara ramai di kelurahan dan memutuskan untuk mencoba peruntungan berjualan di sana. Tanpa menyadari konteksnya, ia meniup terompet mainannya dengan riang gembira.
+
+Getaran dari terompet plastik murahan itu, entah bagaimana, beresonansi dengan cara yang aneh dan tak terduga dengan terompet kuningan raksasa yang dipegang Brenda. Mungkin karena frekuensinya yang sederhana dan murni. Mungkin karena kedekatannya dengan kaleng bumbu keramat yang kini terselip di gerobak Pak Gembul di luar. Atau mungkin, seperti yang akan diteorikan oleh beberapa filsuf obskur di masa depan, alam semesta memang memiliki selera humor yang sangat, sangat aneh.
+
+Terompet kuningan di tangan Brenda tiba-tiba bergetar hebat. Ukiran Qu'Tzltpk di corongnya mulai bersinar dengan cahaya hijau redup. Dengungan frekuensi rendah yang tadinya samar kini menjadi raungan sonik yang dalam dan berdenyut, membuat lantai aula bergetar dan gigi palsu Pak Lurah bergemeletuk.
+
+Dan kemudian, dari dalam kotak spesimen Profesor Albus yang diletakkan di atas meja presentasi, terdengar suara *BLORP* yang sangat keras dan basah.
+
+Tutup kotak itu terlempar ke udara. Dari dalamnya, muncul... sesuatu. Sesuatu yang dulunya adalah campuran sisa kari kambing, kulit pisang, roti berjamur, Substansi Omega, dan tentu saja, nasi goreng spesial Pak Gembul. Kini, semua itu telah menyatu menjadi sebuah gumpalan amorf berwarna coklat kehijauan, berukuran kira-kira sebesar bola pantai, dengan beberapa tentakel lendir yang berdenyut-denyut dan sesuatu yang samar-samar menyerupai mata majemuk di puncaknya. Entitas sisa makanan itu bergoyang pelan, seolah-olah sedang menyesuaikan diri dengan keberadaan barunya.
+
+Aula menjadi sunyi senyap, kecuali suara dengungan terompet kuningan dan suara *pret-pret* panik dari terompet mainan Pak Gembul yang kini menyadari ada yang tidak beres.
+
+Entitas sisa makanan itu kemudian melakukan sesuatu yang lebih aneh lagi. Ia membuka celah di bagian tengah tubuhnya, menyerupai mulut bergigi remah roti, dan mengeluarkan suara. Suara itu bukan geraman atau desisan. Suara itu adalah... nada G minor yang dimainkan dengan sangat sumbang, seolah-olah seekor badak mencoba memainkan klarinet sambil berkumur air lumpur.
+
+Profesor Albus membeku, mulutnya ternganga. Presentasi PowerPoint-nya masih menampilkan slide berjudul "Potensi Ekonomi Sirkular Melalui Harmonisasi Sonik".
+
+## Simfoni Berakhir (Untuk Sementara)
+
+Kekacauan adalah kata yang terlalu sopan untuk menggambarkan apa yang terjadi selanjutnya. Orang-orang mulai berteriak dan berlarian menuju pintu keluar. Ketua Ibu-Ibu PKK pingsan di tempat. Dosen ilmu lingkungan mencoba mengambil sampel lendir ungu dengan pulpennya sebelum diseret pergi oleh petugas keamanan kelurahan yang sama bingungnya.
+
+Di tengah kepanikan itu, Brenda, yang tampaknya telah mencapai titik jenuh absolut dengan keanehan, bertindak berdasarkan insting. Ia melihat sebotol besar soda kue di meja salah satu peserta lain (yang mendemonstrasikan pembersih toilet ramah lingkungan). Dengan teriakan perang yang lebih mirip pekikan frustrasi, ia merebut botol itu, berlari ke depan, dan menyiramkan seluruh isinya ke entitas sisa makanan yang sedang mencoba memainkan bait kedua dari lagunya yang mengerikan.
+
+Reaksinya instan. Entitas itu menggelembung, mendesis seperti telur ceplok di wajan panas, dan kemudian, dengan suara *fwump* yang menyedihkan, kempes menjadi tumpukan bubur berbau asam yang tidak menarik lagi. Soda kue, tampaknya, adalah kriptonit bagi monster sisa makanan yang diaktifkan oleh terompet kuno dan bumbu nasi goreng misterius. Siapa sangka?
+
+Ketika debu (dan bau asam) mulai mereda, aula itu kosong kecuali Profesor Albus yang masih shock, Brenda yang terengah-engah sambil memegang botol soda kue kosong, Pak Gembul yang memeluk terompet mainannya dengan gemetar, dan tumpukan sisa kekacauan di atas meja presentasi. Terompet kuningan raksasa itu berhenti bergetar dan bersinar, ukirannya kembali redup. Para juri sudah lama menghilang.
+
+Profesor Albus didiskualifikasi dari kompetisi, tentu saja. Tapi ia mendapatkan sesuatu yang lain: julukan baru di lingkungan itu sebagai "Profesor Gila Penggemar Lendir" dan ketenaran sesaat yang membuatnya diwawancarai oleh blog konspirasi lokal tentang 'Serangan Monster Sampah Kelurahan'.
+
+Nasib terompet kuningan itu? Dalam kebingungan pasca-insiden, benda itu hilang secara misterius. Beberapa saksi mata (yang kredibilitasnya meragukan) mengklaim melihat dua petugas berseragam Dinas Kebersihan dan Pertamanan membawanya pergi, sambil berdebat apakah itu pipa saluran air antik atau bagian dari alat penyedot debu industri yang hilang. Tidak ada yang pernah melihatnya lagi.
+
+Brenda akhirnya berhasil menjauhkan diri dari Profesor Albus, meskipun ia kadang-kadang masih terbangun di malam hari karena mimpi buruk tentang kari kambing yang bernyanyi. Ia membuka usaha katering kecil-kecilan, dengan satu aturan ketat: tidak ada musik di dapur. Sama sekali.
+
+Pak Gembul? Ia terus berjualan nasi goreng, meskipun ia mengganti kaleng bumbu keramatnya dengan wadah plastik Tupperware baru, untuk berjaga-jaga. Terompet mainannya kini ia simpan di rumah, hanya ditiup pada acara-acara khusus seperti ulang tahun keponakannya atau ketika ia merasa sangat, sangat bosan.
+
+Dan Profesor Albus? Ia kembali ke gudang belakang ruko, kini mencoba teori baru tentang hubungan antara listrik statis dari menggosok balon pada karpet dan kemampuan telepati pada kecoa. Karena, seperti yang sering ia katakan pada dirinya sendiri (karena tidak ada orang lain yang mau mendengarkan lagi), sains tidak pernah berhenti. Bahkan jika kadang-kadang ia perlu sedikit dibersihkan dengan soda kue.
+
+Narator? Yah, narator hanya bisa mengamati dan mencatat, sambil bertanya-tanya apakah ukiran Qu'Tzltpk di terompet itu benar-benar berarti "Awas fermentasi mamalia kecil" atau mungkin sesuatu yang lebih banal, seperti "Dibuat di Taiwan". Kita mungkin tidak akan pernah tahu. Dan mungkin itu yang terbaik. Karena beberapa misteri lebih baik dibiarkan terkubur di bawah tumpukan sisa makanan dan nada sumbang.
+
+---
+**Illustration:** "An absurdly chaotic scene in a community hall. In the center, a large, pulsating blob monster made of leftover food (curry, banana peels, moldy bread) with slime tentacles and one big compound eye is deflating and fizzing after being doused with baking soda by a furious-looking woman (Brenda) holding an empty baking soda bottle like a weapon. Nearby, an eccentric professor (Professor Albus) in a slightly-too-small lab coat stands frozen in shock, mouth agape, PowerPoint slide titled 'Sonic Harmonization Potential' visible behind him. A large, ancient-looking brass trumpet lies discarded on the floor, faintly glowing green around its strange carvings. In the background, people are panicking and fleeing, chairs are overturned. A chubby street food vendor (Pak Gembul) holding a tiny red plastic toy trumpet looks on in bewildered terror. The style should be comical, surreal, and slightly grimy, reminiscent of quirky science fiction humor illustrations."

@@ -1,0 +1,72 @@
+# Harmoni Tanaman Kantor yang Meresahkan
+
+Barnaby Bumble adalah seorang pria yang pekerjaannya, secara teknis, adalah mendengarkan. Bukan dalam artian konselor atau bartender yang simpatik, melainkan dalam kapasitasnya sebagai "Pendeteksi Kebocoran Mental Tingkat Pratama" di Departemen Pengaturan Aliran Pikiran (DPAP) Kota Bisikmalang. Sebuah jabatan yang terdengar jauh lebih megah daripada kenyataannya, yang sebagian besar melibatkan duduk di bilik berwarna krem pucat, menyesap teh herbal suam-suam kuku, dan memastikan bahwa arus kolektif pikiran warga kota tidak meluap menjadi genangan kekhawatiran eksistensial atau, lebih buruk lagi, obsesi massal terhadap resep bolu kukus terbaru.
+
+Pada umumnya, lanskap mental Kota Bisikmalang adalah sebuah gumaman latar yang dapat ditoleransi. Ada dengungan konstan kekhawatiran finansial tingkat rendah, lonjakan tajam kepanikan saat seseorang menyadari lupa mematikan setrika, dan tentu saja, paduan suara abadi tentang "apa yang harus dimakan untuk makan siang nanti?". Barnaby, dengan telinga mentalnya yang terlatih (atau mungkin lebih tepatnya, kelelahan), sudah terbiasa menyaring semua itu. Ia memiliki koleksi kaset usang berisi "Suara Hening Esensial"—rekaman berbagai jenis kesunyian, dari "Heningnya Puncak Gunung Sebelum Longsor" hingga "Senyapnya Perpustakaan Setelah Jam Tutup"—yang sering ia putar di pemutar kaset portabelnya yang setia untuk menjaga kewarasannya. Sebuah alat yang anehnya masih berfungsi di era digital, seperti halnya DPAP itu sendiri.
+
+Namun, Selasa itu berbeda. Di antara gumaman biasa tentang cicilan rumah dan pertanyaan apakah kaus kaki belang benar-benar cocok dengan celana korduroi, muncul sesuatu yang baru. Sebuah melodi. Bukan melodi yang indah atau menenangkan, melainkan rangkaian nada yang janggal, berulang, dan agak melengking, seolah-olah seekor kucing mencoba memainkan seruling bambu dengan cakarnya saat sedang tersedak bola bulu. Awalnya samar, namun semakin lama semakin jelas, menusuk gendang telinga mental Barnaby seperti tusuk gigi yang terlalu antusias.
+
+## Simfoni Tak Diundang di Rongga Kepala
+
+"Apakah ada yang mendengar... itu?" gumam Barnaby pada tanaman hias di sudut biliknya. Tanaman itu, sejenis *Ficus Benjamina* yang tampak agak murung dan diberi nama Gerald oleh petugas kebersihan sebelumnya, tidak menjawab. Tentu saja tidak. Barnaby tahu itu, tapi kadang-kadang berbicara pada Gerald terasa lebih produktif daripada melaporkan anomali auditori mental ke atasannya, Pak Pargono, yang pikirannya saat ini sepenuhnya terserap oleh teka-teki silang di koran pagi dan kekecewaan mendalam karena kata "ornitologi" tidak muat di tujuh kotak menurun.
+
+Melodi aneh itu terus berlanjut, menginterupsi konsentrasi Barnaby. Pikiran tentang makan siang—biasanya jangkar mental yang kokoh—terdistorsi menjadi visualisasi sandwich tuna yang menyanyikan opera dengan suara sumbang. Laporan yang harus ia selesaikan tampak menari-nari di layar komputernya, huruf-hurufnya membentuk not balok yang tidak masuk akal. Ini bukan sekadar kebocoran mental biasa; ini adalah invasi sonik ke dalam kesadarannya.
+
+Barnaby mencoba menyetel pemutar kasetnya ke volume maksimal, memilih "Heningnya Ruang Vakum Antar Galaksi (Versi Edit)". Tapi melodi itu tetap menembus, bahkan tampak berharmonisasi dengan desisan statis kaset dalam cara yang sangat mengganggu. Ia melirik Gerald. Tanaman itu tampak lebih layu dari biasanya, daun-daunnya terkulai seolah-olah ikut merasakan penderitaan sonik yang dialami Barnaby. Atau mungkin hanya kurang disiram. Sulit membedakannya dengan Gerald. Detail kecil ini, kondisi Gerald yang memburuk, nyaris luput dari perhatian Barnaby yang terfokus pada melodi pengganggu.
+
+"Baiklah, Gerald," kata Barnaby sambil berdiri, merapikan dasinya yang sedikit miring. "Waktunya melakukan investigasi lapangan. Seseorang di kota ini memiliki selera musik mental yang sangat buruk, dan itu melanggar setidaknya tiga peraturan DPAP tentang Polusi Akustik Subsadar."
+
+## Investigasi Auditif di Kota Bisikmalang
+
+Berbekal formulir "Laporan Gangguan Psiko-Sonik Tak Teridentifikasi" (Formulir DPAP-7B/bis, rangkap lima), Barnaby memulai perburuannya. Melodi aneh itu berfungsi sebagai semacam kompas mental, menariknya ke arah pusat kota yang ramai. Semakin dekat ia ke sumbernya, semakin keras nadanya, dan semakin aneh pula manifestasinya di dunia fisik. Lampu lalu lintas di persimpangan Jalan Kenangan Pahit mulai berkedip mengikuti irama melodi yang ganjil, menyebabkan kekacauan lalu lintas yang lebih parah dari biasanya. Mesin penjual minuman otomatis di depan Balai Kota secara acak mengeluarkan kombinasi soda jeruk dan kopi hitam pekat ke pelanggan yang kebingungan.
+
+Pikiran orang-orang di sekitarnya juga mulai terpengaruh. Seorang wanita paruh baya tiba-tiba berhenti di tengah trotoar, pikirannya dipenuhi keinginan mendadak untuk merajut syal dari spageti. Seorang pengusaha berjas rapi mulai bersenandung tanpa sadar, bukan lagu pop terbaru, melainkan variasi sumbang dari melodi aneh yang menghantui Barnaby.
+
+"Ini lebih buruk dari yang kukira," gumam Barnaby, mencatat observasinya di formulir dengan tulisan tangan yang semakin panik. "Potensi Pandemi Musikal Kelas Tiga."
+
+Pencariannya akhirnya membawanya ke sebuah alun-alun kecil tempat seorang musisi jalanan eksentrik sedang tampil. Namanya Seraphina Sforzando, seorang wanita dengan rambut berwarna ungu terang yang ditata menyerupai sarang burung kolibri, memainkan instrumen rakitan sendiri yang tampak seperti gabungan antara cello, terompet, dan beberapa panci bekas. Musik yang ia mainkan memang aneh, tapi *berbeda* dari melodi yang didengar Barnaby. Musik Seraphina lebih ke arah "jazz avant-garde yang dimainkan oleh robot yang sedang mengalami korsleting", sementara melodi di kepala Barnaby lebih mirip "alarm mobil rusak yang mencoba menyanyikan lagu anak-anak".
+
+Namun, pikiran Seraphina adalah badai kreativitas yang kacau balau. Notasi musik yang rumit berputar-putar liar, diselingi kekhawatiran tentang harga senar biola yang meroket dan pertanyaan apakah penonton menyadari bahwa salah satu "senar" instrumennya sebenarnya adalah karet gelang bekas. Barnaby, dalam kelelahannya dan kebutuhannya untuk menemukan kambing hitam, langsung mencurigai Seraphina. Energi mentalnya yang meluap-luap *pasti* menjadi sumber kekacauan ini. Semua bukti seolah menunjuk ke arahnya, setidaknya bagi pikiran Barnaby yang sudah lelah dan sangat ingin menyalahkan seseorang yang jelas-jelas nyentrik.
+
+## Eskalasi Kegaduhan Mental Massal
+
+Sementara Barnaby terpaku pada Seraphina, situasi di kota semakin memburuk. Melodi aneh itu, yang tampaknya mendapatkan kekuatan dari perhatian kolektif (atau mungkin hanya imajinasi Barnaby yang terlalu aktif), mulai merasuki sistem komunikasi. Telepon umum mengeluarkan nada sambung yang terdengar seperti versi melodi itu yang dimainkan dengan *kazoo*. Siaran radio lokal tiba-tiba diselingi oleh ledakan singkat dari nada-nada sumbang tersebut, menyebabkan penyiar berita gagap dan kehilangan alur tentang skandal terbaru walikota (yang melibatkan dugaan penyalahgunaan dana publik untuk membeli koleksi patung taman gnome).
+
+Di kantor DPAP, kekacauan serupa terjadi. Komputer-komputer mulai menampilkan screensaver acak berupa pola geometris yang berdenyut mengikuti irama melodi. Mesin fotokopi menolak menyalin dokumen penting, malah mencetak lembaran penuh not balok yang tidak koheren. Pak Pargono akhirnya menyerah pada teka-teki silangnya, pikirannya kini dipenuhi versi *remix* melodi aneh itu dengan ketukan drum imajiner yang dimainkan oleh seekor tupai hiperaktif.
+
+Barnaby, yang masih mengamati Seraphina dari kejauhan, merasa semakin yakin. "Dia pasti menggunakan semacam penguat psiko-akustik ilegal," pikirnya, benar-benar mengabaikan kemungkinan lain. "Mungkin disembunyikan di salah satu pancinya. Licik sekali." Ia mulai membayangkan skenario penangkapan yang dramatis, lengkap dengan pembacaan hak-hak mental tersangka.
+
+## Konfrontasi di Persimpangan Pikiran
+
+Dengan langkah mantap yang dibuat-buat, Barnaby mendekati Seraphina Sforzando, formulir DPAP-7B/bis teracung seperti lencana kehormatan (atau mungkin lebih seperti perisai dari kewarasannya yang menipis).
+
+"Nona Sforzando!" seru Barnaby, berusaha terdengar tegas di tengah hiruk-pikuk mental internalnya. "Saya dari Departemen Pengaturan Aliran Pikiran. Anda dicurigai telah melakukan pelanggaran serius terhadap Kode Etik Psiko-Sonik pasal 17 ayat 3b: Menyebarkan Melodi Mental yang Meresahkan Secara Tidak Sah!"
+
+Seraphina berhenti bermain, menatap Barnaby dengan ekspresi campuran antara kebingungan dan geli. "Psiko-Sonik? Apakah itu genre baru? Kedengarannya menarik. Mungkin bisa saya coba setelah ini." Pikirannya saat itu: *Orang ini aneh sekali. Apakah dasinya sengaja dimiringkan begitu? Dan kenapa dia membawa formulir sebanyak itu?*
+
+"Ini bukan lelucon, Nona!" bentak Barnaby, sedikit terlalu keras. "Melodi aneh yang Anda mainkan... atau pikirkan... telah menyebabkan kekacauan mental massal! Lampu lalu lintas kacau, mesin penjual otomatis memberontak, pikiran orang-orang dipenuhi keinginan merajut spageti!"
+
+Seraphina mengerutkan kening. "Melodi aneh? Yang mana? Yang barusan saya mainkan adalah komposisi saya yang berjudul 'Ode untuk Kaus Kaki yang Hilang di Mesin Cuci'. Agak melankolis, memang, tapi saya jamin tidak akan membuat orang ingin merajut pasta." Pikirannya mengkonfirmasi: hanya ada nada-nada kompleks dari komposisinya dan kekhawatiran tulus tentang kaus kaki yang hilang itu. Tidak ada jejak melodi sumbang yang menghantui Barnaby.
+
+Barnaby terdiam. Pikiran Seraphina, meskipun eksentrik, jelas bukan sumber polusi mental yang ia cari. Ia salah. Benar-benar salah. Fokusnya pada musisi jalanan yang nyentrik ini hanyalah pengalihan perhatian dari sumber yang sebenarnya. Rasa malu yang dingin mulai merayapinya, bercampur dengan nada melengking yang kini terasa semakin menusuk di kepalanya.
+
+## Wahyu Klorofil yang Mengejutkan
+
+Dengan perasaan kalah dan kepala berdenyut hebat, Barnaby kembali ke kantor DPAP. Kekacauan di sana telah mencapai puncaknya. Kertas-kertas beterbangan seperti konfeti gila, layar komputer berkedip-kedip liar, dan Pak Pargono terlihat mencoba berkomunikasi dengan mesin fotokopi menggunakan bahasa isyarat yang rumit. Melodi aneh itu kini begitu keras di kepala Barnaby hingga terasa seperti ada band *marching* mini yang berparade di dalam tengkoraknya.
+
+Dalam keputusasaan, ia merogoh sakunya, mencari pemutar kasetnya. Benda itu terasa hangat saat disentuh. Saat ia menariknya keluar, tangannya gemetar, dan pemutar kaset itu jatuh ke lantai dengan bunyi plastik yang menyedihkan. Kasetnya terlempar keluar. Tapi bukan kaset "Suara Hening Esensial" yang biasa ia gunakan. Entah bagaimana, kaset itu tertukar dengan kaset lain dari koleksinya yang terlupakan—sebuah kaset demo band *punk-polka* dari masa remajanya bernama "Kecoak Berdansa".
+
+Namun, bukan itu sumber masalahnya. Saat Barnaby memungut pemutar kasetnya, perhatiannya tertuju pada sudut biliknya. Gerald, sang *Ficus Benjamina*, tampak... berbeda. Daun-daunnya tidak hanya layu, tapi juga bergetar hebat seolah-olah sedang mengalami kejang klorofil. Dan dari arah tanaman itulah, melodi aneh itu terdengar paling keras, paling murni, paling... nabati.
+
+Sebuah teori liar dan absurd muncul di benak Barnaby, begitu anehnya sehingga mungkin saja benar dalam konteks Kota Bisikmalang. Gerald bukanlah tanaman biasa. Ia adalah spesies langka yang secara tidak sengaja berakhir di kantor DPAP—sebuah *Phytomentis Resonans*, atau Tanaman Penyerap Pikiran. Selama bertahun-tahun, Gerald diam-diam menyerap semua stres, kekhawatiran, dan kebisingan mental tingkat rendah di kantor itu. Tapi hari ini, entah karena fluktuasi energi mental kolektif atau karena seseorang lupa menyiramnya dengan air mineral (Gerald rupanya sangat pemilih), tanaman itu mencapai titik jenuh. Ia tidak bisa lagi menahan semua sampah mental itu dan mulai "memuntahkannya" kembali dalam bentuk melodi sonik yang kacau balau. Tanaman malang itu pada dasarnya sedang mengalami gangguan pencernaan mental. Detail tentang Gerald yang tampak layu bukanlah hal sepele; itu adalah kunci dari seluruh misteri.
+
+Dengan kesadaran yang tiba-tiba ini, Barnaby mendekati Gerald. Ia mengabaikan kekacauan di sekitarnya dan mulai berbicara pada tanaman itu dengan nada lembut, seperti yang biasa ia lakukan. "Tenang, Gerald, tenang. Terlalu banyak pikiran buruk hari ini, ya? Aku tahu rasanya."
+
+Ia teringat pernah membaca di sebuah pamflet obskur tentang perawatan tanaman eksotis bahwa *Phytomentis Resonans* merespon baik terhadap teh herbal. Dengan sigap, ia menyeduh teh chamomile sisa dari paginya (yang untungnya masih hangat) dan dengan hati-hati menyiramkannya ke pot Gerald.
+
+Perlahan, getaran daun-daun Gerald mereda. Melodi aneh di kepala Barnaby mulai memudar, digantikan oleh keheningan yang anehnya terasa lebih bising setelah kegaduhan tadi. Di seluruh kantor, kekacauan berangsur-angsur reda. Komputer kembali normal, mesin fotokopi berhenti mencetak not balok, dan Pak Pargono menatap mesin fotokopi dengan bingung, seolah baru saja terbangun dari mimpi aneh.
+
+Barnaby menepuk lembut daun Gerald. "Lain kali, beri tahu saja kalau kau merasa stres, oke? Tidak perlu membuat simfoni kehancuran mental." Gerald, tentu saja, tidak menjawab. Tapi entah kenapa, Barnaby merasa tanaman itu sedikit lebih tegak dari sebelumnya. Mungkin ia hanya perlu sedikit teh dan pengertian. Dan mungkin, pikir Barnaby sambil melirik formulir DPAP-7B/bis yang kini tampak konyol di tangannya, ia sendiri juga perlu belajar untuk tidak terlalu cepat melompat ke kesimpulan, terutama jika kesimpulan itu melibatkan musisi jalanan eksentrik dan panci bekas.
+
+---
+**Illustration:** "A middle-aged man, Barnaby Bumble, wearing thick glasses and a slightly frazzled expression, cautiously waters a large, potted Ficus Benjamina office plant (Gerald) with a steaming teapot labeled 'Chamomile'. The plant's leaves look slightly perkier. In the chaotic background, papers are stuck to the ceiling, a computer monitor displays musical notes, and another bewildered office worker (Pak Pargono) stares blankly at a malfunctioning photocopier. Style: whimsical, slightly surreal cartoon."

@@ -1,0 +1,152 @@
+# Komputasi Fauna Komplikasi Duniawi
+
+## Prolog: Di Mana Birokrasi Bertemu Tapir Melankolis
+
+Kebun Binatang Kota Astaga bukanlah tempat yang akan Anda temukan di brosur pariwisata mewah, kecuali mungkin di bagian belakang, ditulis dengan huruf sangat kecil di bawah iklan obat kurap cap Badak Ngamuk. Tempat ini dijalankan dengan semangat yang sama seperti departemen arsip pemerintah yang terlupakan: penuh niat baik yang tersesat di antara tumpukan formulir rangkap tiga dan keputusan rapat yang entah kapan dilaksanakan. Kepala departemen ini, atau lebih tepatnya Direktur Kebun Binatang, adalah Ignatius Rembung, seorang pria yang kumisnya lebih menunjukkan otoritas daripada pemahamannya tentang dunia fauna. Pak Rembung percaya bahwa semua masalah di dunia, mulai dari panda yang mogok makan hingga lubang di jalan masuk, dapat diselesaikan dengan memo yang ditulis dengan baik dan rapat komite yang cukup panjang.
+
+Di tengah ekosistem birokrasi ini, hiduplah (atau lebih tepatnya, bekerja paruh waktu dengan antusiasme minimal) Plando Wijaksana. Plando adalah penjaga kebun binatang yang mendekati pekerjaannya dengan filosofi seorang pertapa yang dipaksa menghadiri pesta kantor. Ia lebih sering ditemukan bersandar di pagar kandang, berbagi perenungan tentang makna kehidupan (atau sekadar cuaca) dengan penghuni berkaki empat daripada membersihkan… yah, apa pun yang seharusnya ia bersihkan. Objek afeksi utamanya adalah Boris, seekor tapir Malaya yang membawa aura kesedihan eksistensial begitu pekat sehingga para pengunjung sering keliru menganggapnya sebagai pameran seni instalasi bertema "Keputusasaan Mamalia Tropis". Plando bersumpah suatu hari nanti akan menemukan cara untuk menghibur Boris, meskipun sejauh ini usahanya terbatas pada menawarkan potongan apel ekstra dan bercerita tentang episode terbaru sinetron laga murahan yang ia tonton semalam.
+
+Suatu Selasa pagi yang lembap dan tidak bersemangat, seperti kebanyakan Selasa pagi di Kota Astaga, kabar buruk datang dalam bentuk amplop cokelat tipis yang mendarat di meja Pak Rembung dengan bunyi 'plop' yang menyedihkan. Anggaran kebun binatang, yang sudah setipis kesabaran flamingo saat musim kawin, dipotong lagi. Krisis membayangi. Pak Rembung, setelah melakukan ritual standarnya (mondar-mandir, mengelus kumis, menatap nanar ke luar jendela ke arah kandang monyet yang sedang melempar kulit pisang ke arah patung pendiri kota), mengumumkan solusi dalam rapat darurat yang dihadiri Plando (terlambat sepuluh menit karena 'insiden filosofis' dengan seekor pelikan), dan Lintang Sinar, teknisi IT magang yang tampak lebih menyatu dengan ponsel pintarnya daripada dengan dunia fisik.
+
+"Saudara-saudara," Pak Rembung memulai, suaranya bergetar karena campuran kepanikan dan keyakinan diri yang aneh, "Kita menghadapi tantangan! Tapi jangan takut! Karena takdir (dan departemen pengadaan barang bekas kota) telah memberikan kita jawaban!"
+
+Jawabannya, ternyata, adalah sebuah benda raksasa yang terbuat dari perunggu, besi tuang, dan misteri mekanis abad ke-19. Sebuah Mesin Babbage. Bukan replika, bukan mainan, tapi asli, berkarat di beberapa bagian, dan berbau seperti oli tua dan harapan yang terlupakan. Mesin itu adalah donasi dari almarhum Profesor Alistair Kembung, seorang kolektor lokal yang dikenal karena dua hal: koleksi barang antiknya yang luar biasa dan kecenderungannya untuk memakai topi fedora yang dihiasi bulu burung unta bahkan saat tidur. Menurut surat wasiat Profesor (yang juga menyertakan instruksi rumit tentang cara memberi makan kucing Siamnya yang pemarah), mesin ini adalah "puncak rekayasa analitis" yang dapat "mengoptimalkan proses apa pun yang dapat dihitung".
+
+Pak Rembung, yang pemahamannya tentang komputasi terbatas pada tombol 'kirim' di emailnya, langsung terpukau. "Ini dia!" serunya, menepuk salah satu roda gigi raksasa mesin itu, yang berputar pelan dengan bunyi mengerang. "Mesin ini akan merevolusi Kebun Binatang Kota Astaga! Kita akan menghitung kebutuhan kalori setiap semut rangrang! Memprediksi pola mood badak cula satu! Mengoptimalkan jadwal tidur siang para kukang!"
+
+Plando menatap mesin itu dengan curiga. Mesin itu tampak lebih mungkin menyebabkan hernia pada siapa saja yang mencoba memindahkannya daripada menghitung apa pun yang berguna. Di sakunya, ia merasakan kehangatan sekantong kecil kacang mete pedas, camilan favoritnya yang sering ia bawa ke mana-mana. Kadang-kadang, sebutir dua butir jatuh tanpa sengaja. Detail yang tampaknya sepele, seperti remah roti di hamparan kosmik administrasi kebun binatang. Narator Anda saat ini, yang memiliki akses ke semua sudut pandang (meskipun kadang bias oleh secangkir kopi yang terlalu kuat), merasa perlu menekankan betapa Plando sering dianggap remeh, sementara potensi mesin purba ini dibesar-besarkan oleh optimisme buta Pak Rembung. Sungguh ironis, bukan? Atau mungkin tidak. Sulit dikatakan dengan mesin sebesar itu.
+
+## Instalasi dan Inisiasi Kekacauan Komputasi
+
+Memindahkan Mesin Babbage ke lokasi operasionalnya adalah sebuah epik tersendiri, melibatkan tiga forklift, sumpah serapah dalam lima bahasa (termasuk bahasa isyarat yang sangat ekspresif dari mandor tim pemindah), dan pengorbanan sebuah pot bunga begonia kesayangan sekretaris Pak Rembung. Lokasi yang dipilih? Bekas kandang badak sumatera. Badaknya sendiri, seekor betina pemarah bernama Gertrude, telah 'dioptimalkan secara spasial' ke dalam sebuah ruangan yang sebelumnya berfungsi sebagai gudang sapu dan pel, sebuah keputusan yang disambut Gertrude dengan mendengus keras dan menabrakkan diri ke pintu berulang kali.
+
+Mesin itu kini mendominasi ruang tersebut, menjulang seperti altar perunggu bagi dewa logika yang sudah lama pensiun. Roda gigi berkilauan samar di bawah lampu neon yang berkedip, tuas-tuas beraneka ukuran menjulur ke segala arah seperti jari-jari mekanis yang ragu-ragu, dan slot untuk kartu berlubang tampak menganga, lapar akan data.
+
+"Nah, Plando, Lintang," kata Pak Rembung dengan nada seorang jenderal yang mengirim pasukannya ke medan perang yang belum dipetakan. "Tugas kalian adalah membuatnya bekerja. Manualnya ada di sini." Dia menyodorkan sebuah buku tebal bersampul kulit yang retak-retak, dengan tulisan emas pudar di sampulnya yang tampak seperti campuran antara huruf Gotik dan coretan dokter.
+
+Lintang, yang lebih terbiasa dengan antarmuka sentuh dan perintah suara, menatap manual itu seolah-olah itu adalah artefak alien. "Pak, ini... ini kayaknya bukan Bahasa Indonesia. Atau Inggris. Atau Jawa. Atau bahkan... Klingon?"
+
+"Ah, detail kecil," kata Pak Rembung dismissively. "Profesor Kembung itu orangnya eksentrik. Mungkin semacam sandi? Coba saja masukkan data pertama. Bagaimana kalau kita mulai dengan sesuatu yang sederhana? Hitung rasio optimal antara jumlah wortel dan tingkat kebahagiaan Boris si tapir."
+
+Plando menghela napas. Menghitung kebahagiaan tapir menggunakan mesin uap raksasa terdengar seperti lelucon yang ditulis oleh filsuf yang terlalu banyak minum kopi. Tapi perintah adalah perintah, terutama jika datang dari seseorang yang memegang kunci loker tempat penyimpanan kacang mete pedas cadangan.
+
+Lintang, dengan bantuan Plando yang secara mengejutkan cekatan dalam menekan tombol-tombol besar dan menarik tuas-tuas berat (mungkin karena latihan mengangkat karung pakan), mulai mencoba menerjemahkan data 'wortel vs kebahagiaan tapir' ke dalam bahasa kartu berlubang. Proses ini melibatkan palu kecil, pahat mini, dan banyak spekulasi. Kartu berlubang yang dihasilkan lebih mirip saringan teh raksasa daripada media input data.
+
+Dengan upacara kecil yang melibatkan penekanan tombol merah besar bertuliskan "INITIUM CALCULATIONIS" (Inisiasi Kalkulasi), mesin itu mulai hidup. Roda gigi berputar, piston mendesis, rantai berderak. Asap berwarna ungu muda mengepul dari salah satu cerobongnya. Setelah sepuluh menit bergetar hebat yang membuat gigi semua orang bergemeletuk, sebuah lonceng kecil berbunyi 'ting!' dan selembar plat logam tipis meluncur keluar dari slot output.
+
+Pak Rembung merebutnya dengan penuh semangat. Di atas plat itu, terukir dengan rapi huruf-huruf Latin:
+
+**CUR NON?**
+
+"Cur Non?" ulang Pak Rembung, keningnya berkerut. "Apa artinya itu?"
+"Secara harfiah, 'Kenapa Tidak?', Pak," jawab Lintang, yang diam-diam menggunakan aplikasi penerjemah di ponselnya.
+"Kenapa Tidak?" Pak Rembung merenung. "Sebuah pertanyaan filosofis yang mendalam dari mesin ini! Dia menantang asumsi kita! Mungkin dia menyuruh kita untuk tidak membatasi jumlah wortel Boris! Berikan dia semua wortel! Optimalisasi melalui kelimpahan!"
+
+Plando hanya bisa menggelengkan kepala. Ini akan menjadi minggu yang panjang. Fokus semua orang tertuju pada interpretasi Pak Rembung yang terlalu antusias terhadap output mesin yang membingungkan itu. Tidak ada yang memperhatikan, bahkan narator yang maha tahu ini (yang sedang terganggu oleh lalat yang berdengung di dekat telinganya), bahwa Plando, saat mencoba membantu Lintang memasukkan kartu berikutnya, secara tidak sengaja menjatuhkan sebutir kacang mete pedas dari sakunya. Kacang itu menggelinding, memantul dari roda gigi perunggu, dan lenyap ke dalam celah gelap di jantung mekanisme mesin. Sebuah detail kecil, terlupakan seketika di tengah optimisme komputasi yang naif.
+
+## Optimasi Absurd dan Aroma Pedas yang Samar
+
+Hari-hari berikutnya di Kebun Binatang Kota Astaga berubah menjadi parade absurditas yang diorkestrasi oleh Mesin Babbage yang semakin membingungkan. Dipandu oleh interpretasi Pak Rembung yang semakin liar terhadap output mesin (yang berkisar dari jawaban satu kata dalam bahasa Latin hingga diagram geometris yang rumit menyerupai pola tumpahan saus spageti), operasional kebun binatang mulai menyerupai eksperimen sosial yang dirancang oleh komedian mabuk.
+
+Mesin itu, setelah 'menganalisis' data tentang keluhan bau dari kandang flamingo, mengeluarkan instruksi: **"Permutatio aviaria cum reptilia ad circulationem aeris meliorem."** Pak Rembung, dengan bantuan kamus Latin online dan imajinasinya yang subur, menerjemahkannya sebagai: "Tukar kandang unggas (flamingo) dengan reptil (buaya) untuk sirkulasi udara yang lebih baik." Hasilnya? Sekawanan flamingo berwarna merah jambu yang kebingungan kini berdesakan di kolam dangkal bekas buaya, mematuk-matuk lantai beton dengan kesal, sementara dua ekor buaya muara menggigil kedinginan di tengah dekorasi palem plastik dan air mancur flamingo mini.
+
+Instruksi berikutnya, yang muncul setelah Lintang dengan susah payah memasukkan data tentang biaya pakan singa, adalah sebuah resep. Bukan resep makanan singa, tapi resep puding tapai ketan hitam, lengkap dengan catatan kaki tentang pentingnya menggunakan ragi berkualitas tinggi. Pak Rembung, dalam lompatan logika yang bahkan akan membuat atlet lompat galah profesional pusing, menyimpulkan bahwa mesin itu menyarankan 'diversifikasi diet karnivora'. Singa-singa itu, yang biasanya melahap daging mentah dengan semangat barbar, menatap puding manis yang lengket itu dengan tatapan jijik sebelum akhirnya mencobanya dengan enggan. Efek sampingnya bisa ditebak: suara perut keroncongan yang menggema di seluruh area karnivora dan kebutuhan mendesak untuk memesan pembersih kandang dalam jumlah besar.
+
+Jam buka kebun binatang pun tak luput dari 'optimalisasi'. Mesin mengeluarkan serangkaian angka: **02:17 - 04:58**. "Brilian!" seru Pak Rembung. "Mesin ini mengidentifikasi jam-jam dengan tingkat polusi suara terendah dan gangguan minimal! Kita akan buka pada jam-jam ini untuk efisiensi pengunjung nokturnal!" Kebijakan baru ini menghasilkan jumlah pengunjung yang bisa dihitung dengan jari satu tangan (seorang penderita insomnia kronis, dua mahasiswa yang baru pulang dugem, dan seekor kucing liar yang penasaran), sementara para pegawai (termasuk Plando) harus berjuang melawan kantuk dengan kopi dosis tinggi.
+
+Di tengah kekacauan ini, Plando semakin curiga. Instruksi-instruksi ini terlalu spesifik, terlalu... aneh. Dia mulai mengamati kartu-kartu berlubang yang dikeluarkan mesin setelah setiap 'kalkulasi'. Lubang-lubang itu tidak tampak acak. Ada pola. Dia mencoba menyusun beberapa kartu yang ditolak mesin karena 'input tidak valid'. Pola lubangnya... jika dilihat dari sudut tertentu... sedikit menyerupai... daftar bahan? Seperti... cabai, bawang merah, terasi? Tidak mungkin. Itu konyol.
+
+Sementara itu, Boris si tapir semakin muram. Perubahan jadwal makan, kebisingan aneh dari mesin di dekat kandangnya (meskipun dipisahkan oleh kandang flamingo yang kini salah tempat), dan aura kekacauan umum tampaknya semakin menekan semangatnya. Dia lebih sering menghabiskan waktu berdiri mematung menghadap dinding, sebuah pose yang oleh Plando secara pribadi dinamai "Kontemplasi Bata Merah".
+
+Narator ini mulai bertanya-tanya: apakah Plando benar-benar hanya penjaga malas yang kebetulan tersandung pada kebenaran? Atau apakah intuisinya, yang diasah oleh perenungan panjang di depan kandang tapir, menangkap sesuatu yang luput dari logika mekanis dan birokrasi yang kaku? Mungkin kemalasan Plando justru memberinya kejernihan pikiran yang tidak dimiliki oleh mereka yang terlalu sibuk 'mengoptimalkan'. Pak Rembung, tentu saja, terlalu sibuk menyusun memo tentang 'Prosedur Operasional Standar Pengumpanan Puding Tapai kepada Karnivora Besar' untuk memperhatikan keraguan Plando atau pola aneh pada kartu berlubang itu. Fokusnya terlanjur dialihkan oleh jargon efisiensi dan janji otomatisasi.
+
+## Penyelidikan di Antara Kardus Jangkrik dan Kaki Palsu
+
+Kecurigaan Plando, seperti jamur di musim hujan, tumbuh subur di tengah kelembapan absurditas Kebun Binatang Kota Astaga. Dia tidak bisa mengabaikan perasaan bahwa Mesin Babbage itu lebih dari sekadar kalkulator raksasa yang sedang mengalami gangguan saraf mekanis. Dia membutuhkan sekutu. Pilihannya jatuh pada Lintang Sinar, yang meskipun tampak terpaku pada layar ponselnya, memiliki otak yang bekerja cepat (setidaknya untuk hal-hal yang melibatkan logika biner dan filter Instagram).
+
+"Lintang," Plando memulai percakapan suatu sore, di dekat kandang monyet yang baru saja diberi instruksi oleh mesin untuk 'mempraktikkan teknik origami menggunakan daun pisang', "Kau perhatikan tidak, mesin itu... agak aneh?"
+
+Lintang mendongak dari ponselnya, matanya sedikit menyipit. "Aneh? Mesin dari abad ke-19 yang mencoba mengatur jadwal makan singa pakai resep puding nenek? Ya, Plando, aku rasa 'aneh' adalah kata yang cukup tepat. Kenapa?"
+
+"Bukan cuma instruksinya," kata Plando, menurunkan suaranya. "Kartu-kartu berlubangnya. Polanya. Aku rasa itu bukan sekadar data atau instruksi. Aku rasa itu... sesuatu yang lain."
+
+Ketertarikan Lintang terusik. Misteri, bahkan yang melibatkan mesin antik berkarat, lebih menarik daripada membalas komentar di postingan TikTok terbarunya tentang 'Lima Cara Mengikat Tali Sepatu Seperti Profesional'. "Sesuatu yang lain seperti apa?"
+
+"Seperti... resep?" Plando mengaku ragu-ragu. "Resep masakan. Yang pedas."
+
+Lintang terdiam sejenak, lalu tertawa. "Resep? Mesin Babbage bikin resep sambal? Plando, kau kebanyakan berjemur di dekat kandang flamingo, ya?"
+
+"Aku serius! Coba lihat ini." Plando mengeluarkan beberapa kartu berlubang yang ia kumpulkan. Dengan hati-hati, ia menyusunnya di atas bangku semen. "Lihat polanya di sini? Mirip daftar bahan. Dan yang ini... mungkin instruksi memasak?"
+
+Lintang mendekat, rasa ingin tahunya mengalahkan skeptisismenya. Dia mengeluarkan ponselnya, bukan untuk scroll media sosial, tapi untuk memfoto kartu-kartu itu dan mencoba menjalankan algoritma pengenalan pola sederhana yang pernah ia pelajari di kursus online. Hasilnya tidak meyakinkan, tapi cukup anomali untuk membuatnya berpikir. "Oke, ini memang aneh. Polanya tidak acak. Tapi resep sambal? Kenapa?"
+
+Jawaban mungkin terletak pada asal-usul mesin itu. Mereka memutuskan untuk melakukan sedikit 'arkeologi birokrasi' – menggali informasi tentang Profesor Alistair Kembung, sang donatur eksentrik. Setelah menyuap petugas arsip kota dengan donat tiga lapis (informasi rahasia seringkali memiliki harga yang manis), mereka mendapatkan akses ke kotak berdebu berisi barang-barang pribadi Profesor Kembung yang tidak diklaim oleh ahli warisnya (kucing Siamnya yang pemarah, rupanya, tidak tertarik pada dokumen tua).
+
+Di antara tumpukan jurnal astronomi amatir, koleksi perangko bergambar jamur, dan sebuah proposal bisnis untuk 'layanan pengiriman pizza via merpati pos', mereka menemukan sebuah buku catatan kecil bersampul kulit ular imitasi. Isinya bukan tentang mesin hitung, tapi tentang... cabai. Halaman demi halaman dipenuhi deskripsi mendetail tentang tingkat kepedasan, profil rasa, dan efek fisiologis dari berbagai jenis cabai dari seluruh dunia. Ada diagram rumit tentang 'resonansi kapsaisin' dan persamaan matematika yang mencoba mengkuantifikasi sensasi 'terbakar tapi nikmat'. Profesor Kembung ternyata bukan hanya kolektor, tapi seorang 'Capsaicinologist' amatir – seorang ilmuwan (atau mungkin lebih tepatnya, penggila) rasa pedas.
+
+Penemuan kunci datang ketika Lintang, yang iseng memeriksa daftar inventaris barang di kantor Pak Rembung (mencari petunjuk tentang manual mesin yang 'hilang'), melihat sebuah entri aneh: "Manekin Pria, Satu Buah, Kaki Kiri Palsu, Digunakan Sebagai Gantungan Jas Cadangan". Didorong oleh firasat (atau mungkin kebosanan), mereka menyelinap ke kantor Pak Rembung saat beliau sedang memimpin rapat panjang tentang 'Standarisasi Arah Kibasan Ekor Tupai'.
+
+Di dalam kaki palsu manekin itu, tergulung rapi, adalah manual asli Mesin Babbage – bukan yang bersampul kulit dengan tulisan Latin vulgar, tapi sebuah buku tipis yang ditulis dalam sandi rumit yang melibatkan simbol alkimia dan notasi musik. Lintang, dengan keahlian decoding yang biasanya ia gunakan untuk memecahkan cheat code game, berhasil memecahkan sandi itu dalam waktu kurang dari satu jam.
+
+Manual itu mengungkapkan kebenaran yang absurd: mesin itu memang Mesin Babbage, tapi telah dimodifikasi secara ekstensif oleh Profesor Kembung. Tujuannya bukan untuk menghitung anggaran kebun binatang atau jadwal tidur kukang, melainkan untuk *menganalisis, mengkategorikan, dan mereplikasi secara mekanis kompleksitas rasa pedas*. Profesor Kembung sedang dalam pencarian obsesif untuk menciptakan 'Sambal Absolut', rasa pedas sempurna yang bisa memuaskan jiwa sekaligus membakar lidah. Instruksi-instruksi aneh yang dikeluarkan mesin untuk kebun binatang hanyalah 'artefak komputasi', hasil dari mesin yang mencoba menafsirkan data input (jumlah wortel, keluhan bau flamingo) melalui lensa algoritma analisis rasa pedasnya. Mesin itu tidak error; ia hanya mencoba mencari cabai dalam data pakan tapir.
+
+"Jadi," kata Lintang, menatap Plando dengan mata terbelalak, "Selama ini kita memberi makan singa puding tapai karena mesin ini mengira data biaya pakan adalah bagian dari resep acar timun pedas?"
+
+Plando mengangguk pelan. "Sepertinya begitu. Dan aku punya firasat buruk tentang apa yang akan terjadi selanjutnya."
+
+Fokus mereka kini tertuju pada penemuan gila ini, pada obsesi aneh Profesor Kembung. Mereka hampir melupakan kekacauan yang masih berlangsung di luar sana – flamingo yang masih kesal, buaya yang bersin-bersin, dan Boris yang semakin mendekati kondisi katatonik. Misteri instruksi aneh telah terpecahkan, namun tanpa mereka sadari, sebuah krisis baru sedang membara, dipicu oleh sebutir kacang mete pedas yang terlupakan.
+
+## Klimaks Kapsaisin Komputasional
+
+Saat Plando dan Lintang sedang tercerahkan (atau mungkin lebih tepatnya, terbingungkan) oleh wahyu tentang obsesi pedas Profesor Kembung, sesuatu yang luar biasa terjadi di bekas kandang badak. Mesin Babbage, yang selama ini hanya mengeluarkan instruksi sporadis dan jawaban Latin yang membingungkan, tiba-tiba menjadi 'hidup' dengan cara yang sama sekali baru.
+
+Getaran rendah yang biasanya menyertai operasinya meningkat menjadi dengungan yang menggetarkan lantai. Roda gigi berputar dengan kecepatan yang belum pernah terlihat sebelumnya, mengeluarkan percikan api kecil. Asap yang mengepul dari cerobongnya tidak lagi berwarna ungu muda yang sopan, melainkan berubah menjadi pusaran warna-warni seperti pelangi yang baru saja menabrak toko cat. Dan yang paling aneh, dari sebuah lensa kristal besar di bagian depan mesin yang sebelumnya tidak aktif, kini terpancar seberkas cahaya terang, memproyeksikan gambar bergerak ke dinding di seberangnya – tepat ke dinding kandang Boris si tapir.
+
+Itu bukan sekadar gambar; itu adalah hologram tiga dimensi yang rumit dan dinamis. Hologram itu menunjukkan... sebuah resep. Tapi bukan resep biasa. Ini adalah diagram animasi yang menampilkan molekul-molekul kapsaisin menari-nari, diselingi gambar cabai hantu (Bhut Jolokia) yang berapi-api, bawang putih yang berdenyut, dan terasi udang yang tampak hidup. Di bagian bawah hologram, tertulis dengan huruf kapital bercahaya: **"RESEP PROTOTIPE 7-GAMMA: SAMBAL GLEDEK PENGHANCUR JIWA (VERSI BETA)"**.
+
+Penyebab kebangkitan mendadak ini? Tak lain dan tak bukan adalah kacang mete pedas milik Plando yang jatuh ke dalam mesin beberapa hari sebelumnya. Terjebak di antara mekanisme sensitif yang dirancang untuk mendeteksi nuansa kimiawi rempah-rempah, kacang itu akhirnya teridentifikasi oleh mesin sebagai 'input data pedas'. Mesin, yang selama ini kelaparan akan stimulus yang sesuai dengan tujuannya, merespons dengan antusiasme mekanis yang berlebihan. Ia akhirnya mendapatkan apa yang ia inginkan: sedikit rasa pedas.
+
+Boris si tapir, yang sedang dalam pose 'Kontemplasi Bata Merah' andalannya, tiba-tiba mengangkat kepalanya. Hidungnya yang panjang berkedut. Sesuatu di udara – mungkin aroma ozon dari mesin yang bekerja keras, atau mungkin getaran frekuensi tinggi, atau mungkin, entah bagaimana, proyeksi hologram itu memancarkan semacam 'aroma' psiko-aromatik pedas – menarik perhatiannya. Matanya yang biasanya sayu kini melebar. Dia mendekati dinding kandangnya, menatap terpesona pada hologram cabai yang menari-nari. Lalu, melakukan sesuatu yang benar-benar di luar karakternya, Boris menjulurkan lidahnya dan mencoba *menjilat* hologram sambal itu. Tentu saja, lidahnya hanya mengenai dinding bata yang dingin dan berdebu, tapi semangatnya tampak terangkat untuk pertama kalinya dalam berbulan-bulan.
+
+Kabar tentang aktivitas aneh mesin sampai ke telinga Pak Rembung, yang segera berlari ke lokasi dengan kepanikan tertulis jelas di wajahnya (dan sedikit noda kopi di kumisnya). "Apa yang terjadi?! Matikan benda ini!" teriaknya, melihat hologram sambal yang berputar-putar.
+
+Plando dan Lintang tiba beberapa saat kemudian, terengah-engah. "Pak, jangan!" seru Plando. "Kami tahu apa yang terjadi! Mesin ini bukan kalkulator biasa!"
+
+Tapi Pak Rembung sudah bertindak berdasarkan naluri birokrat pertamanya: jika ada masalah teknologi, coba matikan dan nyalakan lagi, atau siram dengan minuman terdekat. Karena tidak ada tombol 'mati' yang jelas, dia memilih opsi kedua. Dia menyambar cangkir kopi tubruk sisa rapat paginya yang sudah dingin dan menyiramkannya ke panel kontrol utama mesin.
+
+Hasilnya tidak seperti yang diharapkan. Mesin tidak mati. Sebaliknya, ia mengeluarkan suara seperti serangkaian bebek tersedak knalpot, asap pelanginya berkedip-kedip, dan sebuah kartu berlubang baru meluncur keluar dengan kecepatan tinggi, nyaris mengenai hidung Pak Rembung. Kartu itu bertuliskan: **"ANALISIS INPUT CAIRAN EKSTERNAL: RASIO KAFEIN:GULA MERAH TIDAK OPTIMAL. DETEKSI AMPAS TIDAK DIKENAL. COBA LAGI DENGAN BAHAN LEBIH SEGAR."**
+
+Narator ini hanya bisa menghela napas. Kopi tubruk basi. Solusi klasik untuk masalah abad ke-19. Sungguh puncak inovasi manajerial.
+
+Di tengah kepanikan Pak Rembung dan kegembiraan aneh Boris, Plando mendapat ide gila. Jika mesin merespons input pedas, mungkin ia juga akan merespons input yang *sangat tidak pedas*? "Lintang!" teriak Plando. "Bisakah kau meretas database resep online? Cari resep paling hambar, paling tidak pedas yang ada!"
+
+Lintang, melihat kesempatan untuk menggunakan keahliannya demi tujuan yang benar-benar absurd (dan mungkin menyelamatkan kebun binatang dari kiamat sambal hologram), segera mengeluarkan tabletnya. Jari-jarinya menari di atas layar. "Database Resep Nenek Lembut Hati... Bubur Sumsum Bayi Tanpa Gula Garam... Oke, dapat! Aku coba input via koneksi darurat... semoga protokol kartu berlubang virtual ini kompatibel..."
+
+Dengan menggunakan antarmuka darurat yang entah bagaimana berhasil diaktifkan Lintang (melibatkan kabel USB yang dicolokkan ke lubang kunci tua dan banyak harapan), dia mulai 'mengumpankan' data resep bubur sumsum bayi ke dalam logika internal mesin yang sedang menggila karena kapsaisin. Mereka menggunakan kartu berlubang darurat yang terbuat dari potongan kardus bekas wadah jangkrik pakan reptil, dilubangi secara manual oleh Plando menggunakan tusuk gigi.
+
+## Epilog: Entropi Manis dan Ketenangan yang Meragukan
+
+Input data yang secara fundamental bertentangan dengan tujuan utama mesin – resep bubur sumsum yang hambar dan lembut melawan algoritma pencarian rasa pedas yang membara – menyebabkan semacam 'korsleting konseptual' di dalam otak mekanis Mesin Babbage modifikasi itu.
+
+Getarannya mulai melambat. Hologram Sambal Gledek Penghancur Jiwa mulai berkedip-kedip, kehilangan intensitas warnanya, seolah-olah kehabisan baterai (meskipun mesin itu ditenagai oleh mekanisme jam raksasa yang ditenagai oleh hamster yang berlari di roda, sebuah detail 'efisiensi energi terbarukan' yang ditambahkan oleh Pak Rembung di awal minggu dan langsung dilupakan). Suara bebek tersedak knalpot berubah menjadi erangan rendah yang menyedihkan.
+
+Akhirnya, dengan bunyi 'krotok' terakhir yang menandakan menyerahnya sebuah mekanisme yang terlalu banyak berpikir tentang cabai, mesin itu berhenti total. Asap pelanginya menghilang, menyisakan bau ozon samar dan aroma kopi tubruk basi. Satu kartu berlubang terakhir meluncur perlahan dari slot output, mendarat dengan lembut di lantai berdebu.
+
+Plando memungutnya. Tulisannya sederhana namun penuh makna (dalam konteks mesin pencari pedas): **"KESALAHAN LOGIKA KRITIS: ENTROPI MANIS BERLEBIHAN TERDETEKSI. INTEGRITAS ALGORITMA KAPSASIN TERKOMPROMI. MEMBUTUHKAN CABAI SEGERA. SHUTTING DOWN..."**
+
+Keheningan yang canggung menyelimuti bekas kandang badak itu, hanya dipecah oleh suara Boris yang mendengus kecewa karena hologram makanannya menghilang, dan suara Lintang yang mengetik cepat di tabletnya, mungkin memperbarui statusnya: "Baru saja menyelamatkan dunia dari kiamat sambal mekanis. #TeknisiMagangLyfe #MesinAntikAneh #ButuhKopi".
+
+Pak Rembung, setelah memastikan mesin itu benar-benar 'mati' (kali ini tanpa perlu menyiramnya lagi), tampak sedikit pucat tapi lega. "Baiklah," katanya, merapikan kumisnya yang sedikit basah oleh kopi. "Eksperimen komputasi ini... mungkin sedikit prematur. Saya rasa kita kembali ke metode yang sudah teruji: rapat evaluasi mingguan dan sistem memo rangkap empat."
+
+Dan begitulah, Kebun Binatang Kota Astaga kembali ke kondisi 'normal' – sebuah istilah yang sangat relatif di tempat itu. Flamingo dikembalikan ke kandang mereka yang berbau khas, meskipun mereka sekarang memiliki kebiasaan baru menari dengan gaya memberontak setiap kali melihat penjaga. Buaya dipindahkan kembali ke kolam mereka, lengkap dengan selimut termal darurat sampai sistem pemanas diperbaiki. Singa-singa perlahan pulih dari trauma puding tapai mereka, meskipun mereka sekarang menatap curiga pada makanan apa pun yang berwarna putih krem.
+
+Boris si tapir kembali ke sikap melankolisnya yang biasa, meskipun Plando bersumpah dia melihat secercah kerinduan di mata Boris setiap kali dia melewati bekas kandang badak itu. Sebagai penghiburan, Plando kadang-kadang menyelipkan sepotong kecil cabai rawit (yang ia dapat dari tukang kebun) di antara wortel Boris, sekadar untuk melihat apakah ada reaksi. Hasilnya beragam.
+
+Lintang Sinar, setelah menulis laporan insiden yang sangat disensor (mengganti 'analisis rasa pedas' dengan 'anomali kalibrasi sensor nutrisi'), memutuskan bahwa teknologi abad ke-19 terlalu banyak drama. Dia mengundurkan diri dari program magang dan fokus penuh waktu menjadi influencer TikTok yang mengulas gadget aneh dan life hack yang tidak berguna. Karirnya meroket.
+
+Mesin Babbage yang rusak itu, terlalu berat dan rumit untuk dipindahkan lagi, akhirnya dibiarkan di tempatnya. Pak Rembung memasang plakat kuningan kecil di depannya: **"Artefak Komputasi Prasejarah. Representasi Ambisi Teknologi Masa Lalu. Dilarang Memberi Makan (Terutama Cabai)."** Mesin itu secara tak terduga menjadi salah satu atraksi paling populer di kebun binatang. Pengunjung berkerumun di depannya, mengambil swafoto, dan berspekulasi tentang fungsinya. Teori paling populer adalah bahwa itu adalah prototipe robot penjaga kebun binatang yang gagal, atau mungkin mesin waktu yang rusak saat mencoba kembali dari era dinosaurus.
+
+Plando Wijaksana kembali ke rutinitasnya, bersandar di pagar, merenung, sesekali melemparkan kacang mete pedas ke udara dan menangkapnya dengan mulut. Dia memandang mesin perunggu yang diam itu, lalu ke arah Boris yang sedang menatap dinding. Hubungan antara tapir yang sedih, mesin Victoria yang terobsesi sambal, dan kompleksitas tak terduga dari sebutir kacang mete adalah misteri yang mungkin akan ia renungkan selama sisa kariernya di Kebun Binatang Kota Astaga. Narator ini, sambil menyeruput kopi (yang kali ini segar), tidak bisa tidak bertanya-tanya: apakah 'kembali normal' benar-benar hal terbaik? Atau apakah sedikit kekacauan komputasional pedas, setidaknya, membuat segalanya sedikit lebih menarik? Jawabannya, mungkin, tergantung pada seberapa banyak cabai yang Anda tambahkan.
+
+---
+**Illustration:** "An extremely complex, oversized Babbage Engine made of brass and bronze, emitting rainbow-colored smoke, projecting a holographic recipe for 'Sambal Gledek Penghancur Jiwa' onto a brick wall. A melancholic Malayan tapir is curiously trying to lick the fiery chili hologram. In front of the machine, a zookeeper in a slightly disheveled uniform (Plando) frantically feeds punch cards made from cricket boxes into a slot. A teenage girl (Lintang) nonchalantly scrolls on her smartphone nearby. A man with a thick mustache (Pak Rembung) looks panicked, holding an empty coffee mug he just used to douse the machine. Absurdist, comedic, slightly chaotic scene in a zoo enclosure setting."

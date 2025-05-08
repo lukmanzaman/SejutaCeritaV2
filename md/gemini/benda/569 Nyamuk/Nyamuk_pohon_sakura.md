@@ -1,0 +1,102 @@
+# Simfoni Merah Jambu yang Mendengung Senyap
+
+Kota Kembang Sepatu adalah sebuah anomali geografis dan kultural yang membingungkan. Namanya, tentu saja, adalah ironi pertama dan mungkin yang paling ringan. Kota ini sama sekali tidak terkenal dengan kembang sepatunya. Sebaliknya, ia terobsesi, secara patologis dan mungkin sedikit tidak sehat, dengan pohon sakura. Bukan sembarang sakura, tetapi satu varietas spesifik yang kelopaknya berwarna pink paling norak yang bisa dibayangkan, jenis warna yang biasanya hanya ditemukan pada stabilo atau permen karet rasa buah yang sudah dilarang edar di beberapa negara bagian karena dianggap terlalu provokatif bagi anak-anak.
+
+Setiap musim semi, kota ini meledak dalam sebuah karnaval merah jambu yang hingar-bingar. Dinding dicat pink, tiang lampu dibungkus pita pink, bahkan seragam petugas kebersihan sementara diganti menjadi warna salmon pucat yang meragukan. Puncaknya adalah Festival Sakura Mekar Sempurna, sebuah perayaan yang tingkat kepentingannya bagi warga Kota Kembang Sepatu setara dengan penemuan api, roda, dan diskon besar-besaran di toko sepatu lokal secara bersamaan.
+
+Dan tahun ini, festival tersebut terancam batal. Bukan karena resesi ekonomi, skandal politik, atau bahkan invasi alien berbentuk teko teh antik (meskipun rumor yang terakhir sempat beredar setelah seorang warga mengaku melihat UFO melayang di atas pabrik tahu). Ancaman kali ini datang dari sesuatu yang jauh lebih kecil, lebih banyak, dan jauh lebih… berdengung. Nyamuk.
+
+## Sang Entomologis dan Birokrat Estetika
+
+Di garda terdepan (atau setidaknya, di laboratorium darurat di garasi rumahnya yang berantakan) pertempuran melawan ancaman mungil ini adalah Profesor Koko Wimbeldun. Gelar 'Profesor' ini ia anugerahkan sendiri setelah berhasil mengidentifikasi tiga belas varian baru kutu daun di kebun belakang tetangganya, sebuah pencapaian yang, sejujurnya, lebih banyak menghasilkan surat peringatan dari asosiasi pemilik rumah daripada pengakuan ilmiah. Koko adalah pria paruh baya dengan semangat seorang penjelajah kutub yang tersesat di toko kelontong. Kacamata berbingkai tanduknya begitu tebal sehingga matanya tampak seperti dua telur ceplok yang terperangkap di balik lensa cembung. Obsesinya saat ini: spesies nyamuk baru yang dengungannya, ia bersumpah, memiliki pola ritmis yang kompleks, mirip lagu disko tahun 70-an yang dimainkan secara terbalik oleh orkestra semut.
+
+"Perhatikan ini, Ratna!" seru Koko suatu sore, menyodorkan tabung reaksi berisi seekor nyamuk yang tampak lesu ke arah Ibu Ratna Cempaka. "Dengungannya! Ada pola! Do-re-mi-fa-so-la-ti-dengung!"
+
+Ibu Ratna Cempaka, Kepala Dinas Pariwisata dan Keindahan Lanskap Perkotaan (jabatan yang terdengar jauh lebih megah daripada tugasnya yang sebenarnya, yaitu memastikan pot bunga di depan balai kota tidak layu), mengernyitkan hidung. Ibu Ratna adalah wanita yang mengukur keberhasilan hidup dari kesempurnaan gradasi warna kelopak bunga dan ketepatan waktu penyiraman taman kota. Baginya, nyamuk adalah noda pada kanvas kesempurnaan estetika perkotaan.
+
+"Koko, yang terhormat," ujarnya dengan nada kesabaran yang dibuat-buat, seperti seorang guru taman kanak-kanak yang menjelaskan mengapa menempelkan permen karet di rambut teman itu tidak baik. "Saya tidak punya waktu untuk konser serangga Anda. Pohon sakura kita! Kelopaknya memutih! Ini bencana! Warna pink khas Kota Kembang Sepatu memudar! Sponsor utama kita, produsen cat 'Pink Permanen', mengancam menarik diri!"
+
+Memang benar. Di seluruh kota, kelopak-kelopak sakura yang seharusnya menjadi lautan pink cerah, kini mulai menunjukkan bercak-bercak putih pucat, seolah-olah seseorang telah mencucinya dengan pemutih murahan. Kepanikan mulai merayap di antara warga, lebih cepat daripada diskon di toko sepatu tadi.
+
+"Justru itu intinya, Ratna!" balas Koko, kacamatanya melorot sedikit di hidungnya. "Nyamuk-nyamuk ini! Saya beri nama sementara *Culicipinkus Festivus*. Mereka tidak menghisap darah. Mereka menghisap… pigmen pink!"
+
+Ibu Ratna menatapnya kosong. "Menghisap pigmen pink? Koko, apakah Anda sudah minum kopi pagi ini? Atau mungkin, Anda minum cairan pengawet spesimen Anda lagi?"
+
+"Saya serius!" Koko menunjuk ke arah nyamuk di tabung reaksi. "Lihat perutnya! Agak… kemerahan jambu, bukan? Dan perhatikan dengungannya. Itu bukan sekadar dengungan. Itu frekuensi resonansi! Mungkin mereka berkomunikasi! Atau mungkin… mereka mencerna warna!"
+
+Penjelasan Koko, tentu saja, dianggap sebagai produk sampingan dari terlalu banyak menghirup insektisida di garasinya. Ibu Ratna, didukung oleh dewan kota yang sama bingungnya, lebih memilih teori yang lebih masuk akal (dalam konteks Kota Kembang Sepatu yang absurd): sabotase oleh kota tetangga yang iri, efek samping dari pupuk organik baru yang dibeli dari diskon online, atau mungkin kutukan dari arwah pendiri kota yang tidak suka warna pink.
+
+Di tengah kekacauan ini, hanya satu orang yang tampak tenang, atau setidaknya, terlalu sibuk untuk panik. Bapak Timbul, penjual es cincau keliling legendaris yang gerobaknya telah menjadi inventaris tetap di bawah pohon sakura utama alun-alun selama tiga dekade terakhir. Bapak Timbul telah melihat semuanya: walikota datang dan pergi, tren warna pink berubah dari magenta ke fuchsia lalu kembali lagi, bahkan insiden memalukan ketika patung maskot kota (berbentuk sendok garpu raksasa, entah mengapa) secara tidak sengaja dicat hijau oleh pekerja magang yang buta warna.
+
+"Nyamuknya memang aneh, Pak," kata Timbul kepada Profesor Koko sambil menyerut es batu. "Biasanya 'nginggg'. Sekarang bunyinya kayak radio rusak, tapi nadanya ceria. Kayak lagu dangdut koplo dipercepat."
+
+Narator cerita ini, harus diakui, memiliki bias tertentu terhadap Bapak Timbul. Mungkin karena es cincaunya yang memang enak, atau mungkin karena di tengah hiruk pikuk pejabat panik dan ilmuwan eksentrik, hanya Bapak Timbul yang tampaknya mewakili suara kewarasan – atau setidaknya, suara orang yang lebih peduli pada konsistensi kekentalan santan daripada frekuensi dengungan serangga. Namun, kewarasan adalah konsep yang relatif di Kota Kembang Sepatu.
+
+Profesor Koko, mengabaikan referensi dangdut koplo, mencatat kesaksian Timbul dengan saksama di buku catatannya yang sudah lecek. "Menarik… pola akustik yang tidak terduga. Mungkin ada hubungannya dengan enzim pencernaan mereka?"
+
+Di sudut lain alun-alun, Ibu Ratna sedang memimpin rapat darurat dengan stafnya. Solusi-solusi brilian mulai bermunculan: mengecat ulang setiap kelopak sakura satu per satu dengan kuas halus, menyemprotkan parfum aroma sakura sintetis dosis tinggi ke udara, bahkan menyewa pawang hujan untuk mencoba 'mencuci' nyamuk-nyamuk tersebut (meskipun tidak ada yang yakin bagaimana cara kerjanya). Ada juga usulan untuk memasang pengeras suara raksasa yang memutar suara predator alami nyamuk, seperti tokek atau cicak, meskipun kemudian disadari bahwa suara tokek raksasa yang diputar 24 jam sehari mungkin akan lebih mengganggu daripada nyamuk itu sendiri.
+
+Sebuah detail kecil, yang saat itu tampak tidak penting, sempat terlintas dalam percakapan antara Profesor Koko dan Bapak Timbul. "Saya ingat pernah baca jurnal lama," gumam Koko sambil membolak-balik catatannya, "tentang spesies lalat di Amazon yang liurnya mengandung enzim yang bisa melarutkan jenis polimer tertentu. Sangat spesifik. Hanya bereaksi pada resin berbasis akrilat tipe Z-7. Aneh sekali." Ia mengangkat bahu. "Tapi ini nyamuk, bukan lalat. Dan kita tidak di Amazon." Detail ini, seperti banyak detail menarik lainnya dalam hidup, dengan cepat terkubur di bawah tumpukan kekhawatiran yang lebih mendesak, seperti bagaimana menangkap *Culicipinkus Festivus* tanpa merusak sayapnya yang rapuh.
+
+## Operasi Jaring Permen Kapas
+
+Hari-hari berikutnya di Kota Kembang Sepatu menyerupai adegan dari film komedi slapstick yang ditulis oleh seseorang yang baru saja minum tiga cangkir kopi espresso terlalu banyak. Upaya Ibu Ratna untuk 'memperbaiki' warna sakura berakhir bencana. Cat pink semprot yang digunakan ternyata bereaksi aneh dengan embun pagi, menghasilkan bercak-bercak hijau lumut yang mengerikan. Parfum sakura sintetis hanya berhasil menarik lebih banyak lebah dan tawon, yang kemudian terlibat pertempuran udara sengit dengan *Culicipinkus Festivus* di atas kepala warga yang kebingungan.
+
+Profesor Koko, sementara itu, memulai misinya untuk menangkap spesimen hidup. Menyadari bahwa nyamuk-nyamuk itu tampaknya tertarik pada warna pink dan mungkin sesuatu yang manis (berdasarkan teori 'menghisap pigmen' yang masih belum terbukti), ia merancang perangkap yang jenius sekaligus menggelikan: jaring kupu-kupu standar yang dimodifikasi dengan lapisan tipis permen kapas pink rasa stroberi.
+
+"Logikanya sederhana," jelasnya pada Bapak Timbul, yang dengan enggan setuju untuk menjadi asisten lapangannya (dengan kompensasi pasokan cincau gratis selama sebulan). "Warna pink menarik perhatian visual mereka, aroma manis memicu respons pencarian makanan, dan tekstur lengket permen kapas akan menjebak mereka tanpa merusak struktur halus antena mereka, yang krusial untuk analisis frekuensi dengungan!"
+
+Operasi penangkapan ini berlangsung di taman kota, di bawah tatapan curiga beberapa pensiunan yang sedang bermain catur dan seekor kucing liar yang tampak sangat tidak terkesan. Adegan Profesor Koko berlarian mengejar gerombolan nyamuk kecil dengan jaring berlumur permen kapas, sambil sesekali berteriak "Eureka!" atau "Hampir kena!", sementara Bapak Timbul mencoba menjaga keseimbangan gerobak es cincaunya di trotoar yang tidak rata, adalah pemandangan yang akan terukir dalam memori kolektif kota – jika saja ada yang benar-benar memperhatikannya di tengah kepanikan sakura putih.
+
+Narator, yang saat itu kebetulan sedang menikmati es cincau Bapak Timbul (demi riset jurnalistik, tentu saja), bisa bersaksi bahwa Profesor Koko berhasil menangkap setidaknya tiga ekor nyamuk, meskipun ia juga berhasil menempelkan sejumlah besar permen kapas di rambutnya sendiri, kacamata Bapak Timbul, dan topi seorang pensiunan yang malang.
+
+Sementara itu, sebuah fenomena aneh lainnya mulai teramati, meskipun awalnya terabaikan di tengah drama sakura. Beberapa benda di taman kota, terutama yang terbuat dari bahan plastik atau resin murah, mulai menunjukkan tanda-tanda pelunakan atau sedikit lengket saat disentuh, terutama di area yang sering dilalui gerombolan nyamuk. Ini termasuk beberapa bangku taman sumbangan dari perusahaan daur ulang plastik (yang ironisnya kini tampak sedikit 'meleleh'), mainan ayunan anak-anak, dan yang paling mencolok, ujung salah satu garpu dari patung sendok garpu raksasa di tengah alun-alun. Patung ini, sebuah mahakarya seni modern yang dipertanyakan selera pembuatnya, terbuat dari resin akrilat tipe Z-7 murahan, sumbangan dari 'Sentosa Alat Makan', sponsor festival tahun-tahun sebelumnya. Tentu saja, tidak ada yang menghubungkan ini dengan nyamuk. Kebanyakan orang berasumsi itu karena cuaca panas atau kualitas bahan yang memang buruk. Bukti itu ada di sana, tersembunyi di depan mata, namun terabaikan.
+
+## Konser Nyamuk dan Lelehan Fatal
+
+Malam puncak Festival Sakura Mekar Sempurna (yang kini ironisnya dinamai ulang secara tidak resmi menjadi Festival Sakura Pucat Pasi) tiba dengan suasana yang lebih mirip pemakaman daripada perayaan. Pohon sakura utama di alun-alun, kebanggaan kota, kini hampir sepenuhnya putih, kelopaknya terkulai lesu seolah menyerah pada nasib. Satu-satunya warna pink yang tersisa berasal dari lampu sorot yang dipasang secara panik oleh tim Ibu Ratna dan beberapa balon dekorasi yang tampak sedih.
+
+Di tengah kesuraman itu, satu hal justru mencapai puncaknya: dengungan *Culicipinkus Festivus*. Ribuan, mungkin jutaan, nyamuk berkumpul di sekitar pohon sakura utama dan lampu-lampu pink, menciptakan simfoni dengungan aneh yang kini terdengar jelas, bahkan di atas musik latar festival yang mencoba terdengar ceria. Lagu pop 80-an yang diputar mundur dengan kecepatan tinggi? Dangdut koplo supersonik? Apapun itu, suaranya memenuhi udara, sebuah pengingat konstan akan kegagalan estetika kota.
+
+Ibu Ratna berdiri di panggung kehormatan, wajahnya sepucat kelopak sakura di belakangnya. Karirnya, reputasinya, obsesinya pada warna pink, semuanya tampak hancur berkeping-keping oleh serangga sialan itu. Di kerumunan, Profesor Koko mengamati dengan intensitas seorang ilmuwan di ambang penemuan besar, memegang alat perekam suara modifikasi yang diarahkan ke kerumunan nyamuk. Bapak Timbul, seperti biasa, berdiri di dekat gerobaknya, menghitung potensi kerugian karena penonton yang lebih tertarik pada bencana daripada es cincau.
+
+Dan kemudian, sesuatu terjadi. Sesuatu yang tidak ada dalam skenario kepanikan manapun. Dimulai dari ujung garpu raksasa pada patung maskot kota. Ujung yang sebelumnya hanya terasa sedikit lengket itu kini mulai menetes. Perlahan, tapi pasti, resin akrilat tipe Z-7 itu mulai meleleh, membentuk lelehan kental berwarna krem yang mengalir turun ke dasar patung. Kerumunan nyamuk tampak tertarik pada area tersebut, dengungan mereka semakin intens di sekitar patung yang sekarat itu.
+
+"Enzim! Itu dia!" teriak Profesor Koko, menjatuhkan alat perekamnya. Permen kapas di rambutnya bergoyang-goyang karena antusiasme. "Liur mereka! Seperti lalat Amazon itu! Mereka tidak hanya menghisap pigmen, mereka mengeluarkan enzim pelarut sebagai produk sampingan pencernaan! Dan resin ini... ini pasti tipe Z-7!"
+
+Semua mata kini tertuju pada patung yang meleleh. Lelehan resin itu mengalir semakin deras, membentuk genangan kecil di dasar patung, lalu mulai merembes ke celah-celah paving block alun-alun. Dan di sinilah kebetulan kosmik (atau mungkin hanya pipa ledeng yang buruk) ikut bermain. Tepat di bawah patung sendok garpu raksasa itu terletak katup utama sistem air mancur alun-alun yang sudah tua dan sering bocor. Lelehan resin yang lengket itu, dengan keakuratan yang hanya bisa dicapai oleh takdir yang absurd, mengalir masuk ke dalam mekanisme katup yang retak, menyumbatnya seketika.
+
+Tekanan air yang terperangkap di dalam pipa bawah tanah mulai meningkat drastis. Terdengar suara gemuruh samar dari bawah tanah, diikuti oleh getaran kecil. Paving block di sekitar patung mulai terangkat. Ibu Ratna mencengkeram podium. Warga mulai berbisik panik.
+
+"Pipa utama!" teriak seorang petugas Pekerjaan Umum yang kebetulan sedang menikmati es cincau Timbul. "Kalau ini pecah, fondasi balai kota bisa ambruk!"
+
+Situasi berubah dari bencana estetika menjadi potensi bencana struktural dalam hitungan detik. Patung yang meleleh, yang tadinya hanya tontonan aneh, kini menjadi pemicu krisis nyata.
+
+## Solusi Dengung dan Akhir yang Meragukan
+
+Di tengah kepanikan baru ini, otak Profesor Koko bekerja dengan kecepatan yang biasanya hanya ia gunakan saat mengklasifikasikan tungau debu langka. Enzim pelarut plastik… nyamuk yang tertarik pada frekuensi suara tertentu… masalah sampah plastik ilegal di pinggir kota yang sudah bertahun-tahun tidak teratasi oleh birokrasi…
+
+"Saya punya ide!" serunya, suaranya nyaris tenggelam oleh dengungan nyamuk dan gemuruh pipa air. "Kita bisa… mengarahkan mereka!"
+
+Idenya, seperti semua ide brilian yang lahir dari keputusasaan dan kafein berlebih, sangatlah absurd tapi entah bagaimana terdengar logis dalam konteks Kota Kembang Sepatu. Rencananya adalah menggunakan sistem pengeras suara festival yang sudah terpasang untuk memutar musik yang disukai *Culicipinkus Festivus* (setelah analisis cepat data rekaman Koko, diputuskan bahwa lagu disko tahun 70-an adalah pilihan terbaik) dengan sangat keras, menciptakan 'jalur suara' untuk memancing gerombolan nyamuk menjauh dari alun-alun dan menuju Tempat Pembuangan Akhir (TPA) ilegal di pinggir kota, yang dipenuhi tumpukan botol plastik, kemasan styrofoam, dan berbagai macam sampah polimer lainnya.
+
+Dengan kecepatan yang mengejutkan, rencana itu dilaksanakan. Teknisi suara festival, yang biasanya hanya mengatur volume pidato walikota, kini bertugas menciptakan 'koridor sonik' melintasi kota. Lagu "Stayin' Alive" versi instrumental yang dipercepat tiga kali mulai menggelegar dari pengeras suara di alun-alun, lalu secara bertahap dipindahkan ke speaker berikutnya di sepanjang rute menuju TPA.
+
+Dan ajaibnya, itu berhasil. Atau setidaknya, tampak berhasil.
+
+Gerombolan *Culicipinkus Festivus*, seolah terhipnotis oleh irama disko yang hingar-bingar, perlahan mulai bergerak mengikuti sumber suara. Awan dengungan berwarna pink (karena nyamuk itu sendiri) mulai terbang menjauh dari alun-alun, melintasi jalan-jalan kota, menuju TPA ilegal. Warga kota menyaksikan eksodus massal serangga ini dengan campuran rasa takjub, bingung, dan sedikit lega karena suara bising itu akhirnya menjauh.
+
+Ketika gerombolan nyamuk tiba di TPA, mereka langsung mengerumuni tumpukan sampah plastik, dengungan mereka kini bercampur dengan suara retakan halus saat enzim liur mereka (secara teoretis) mulai bekerja pada polimer-polimer malang itu.
+
+Di alun-alun, tekanan air perlahan menurun setelah petugas PU berhasil melakukan manuver darurat pada katup lain. Balai kota selamat. Patung sendok garpu kini hanyalah gundukan resin setengah meleleh yang tampak menyedihkan. Pohon sakura utama tetap putih pucat.
+
+Ibu Ratna Cempaka, dengan kemampuan adaptasi politik yang mengagumkan, segera naik ke panggung. "Warga Kota Kembang Sepatu yang terhormat!" serunya dengan suara bergetar, bukan karena takut, tapi karena kelegaan dan oportunisme. "Malam ini, kita tidak hanya merayakan keindahan sakura (yang kini hadir dalam varian warna putih elegan yang unik!), tetapi kita juga menyaksikan sebuah terobosan ekologis! Berkat inovasi Profesor Koko Wimbeldun dan respons cepat pemerintah kota, kita telah berhasil memanfaatkan kekuatan alam, dalam hal ini *Culicipinkus Festivus*, untuk mengatasi masalah sampah plastik kita! Ini adalah kemenangan bagi lingkungan, kemenangan bagi Kota Kembang Sepatu!"
+
+Pidatonya disambut tepuk tangan meriah, sebagian besar karena orang-orang lega bencana sudah berakhir dan mereka bisa pulang. Profesor Koko mendapat tepukan di punggung dan janji samar tentang dana penelitian (yang mungkin tidak akan pernah cair). Bapak Timbul berhasil menjual beberapa gelas es cincau lagi kepada petugas PU yang kelelahan.
+
+Kota Kembang Sepatu selamat, meskipun tidak ada yang benar-benar yakin bagaimana caranya. Festival Sakura Pucat Pasi dinyatakan sukses besar. Pohon sakura putih menjadi tren baru, dianggap sebagai simbol 'ketahanan' dan 'inovasi ekologis'. Patung sendok garpu yang meleleh diganti dengan patung baru berbentuk nyamuk raksasa yang terbuat dari logam daur ulang (kali ini, mereka memastikan bahannya tahan enzim).
+
+Apakah nyamuk-nyamuk itu benar-benar 'memakan' semua sampah plastik di TPA? Narator, yang skeptis secara alami (dan sedikit kecewa karena tidak ada invasi alien teko teh), cenderung meragukannya. Mungkin mereka hanya tertarik pada residu gula dari botol soda bekas, atau mungkin mereka hanya lelah setelah terbang jauh dan memutuskan untuk beristirahat di atas tumpukan sampah. Kebenaran, seperti sering terjadi di Kota Kembang Sepatu, menjadi kurang penting dibandingkan cerita yang bagus dan akhir yang (relatif) bahagia. *Culicipinkus Festivus* menjadi legenda lokal, pahlawan tak terduga yang menyelamatkan kota dengan dengungan disko dan liur pelarut plastiknya. Dan Profesor Koko? Ia kembali ke garasinya, kini mencoba menguraikan pola dengungan kecoak di dapurnya, yakin bahwa mereka sedang merencanakan sesuatu.
+
+---
+**Illustration:** "An absurdly chaotic scene at night in a town square under a giant, prematurely white cherry blossom tree. A large, kitschy statue of a giant spoon and fork made of cheap resin is visibly melting into a gooey puddle at its base. Swarms of tiny, pink-glowing mosquitoes (*Culicipinkus Festivus*) hover around the melting statue and the white blossoms. In the foreground, an eccentric, middle-aged professor with thick glasses (Koko Wimbeldun) excitedly points a strange recording device towards the mosquitoes, remnants of pink cotton candy stuck in his hair. Nearby, a panicked-looking woman in a smart pink suit (Ratna Cempaka) gestures wildly towards the melting statue and the white tree. An old-fashioned shaved ice cart (Bapak Timbul's) stands slightly off to the side, its owner looking on with mild confusion. The overall atmosphere is one of bizarre emergency mixed with festival lights. Style: Whimsical, slightly cartoonish, detailed."

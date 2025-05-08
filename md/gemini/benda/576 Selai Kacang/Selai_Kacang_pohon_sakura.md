@@ -1,0 +1,80 @@
+# Aroma Aneh Di Jalan Akasia
+
+Musim semi di Komplek Perumahan Puspita Indah biasanya disambut dengan antusiasme yang terukur dan sopan. Orang-orang akan mengeluarkan kursi lipat mereka, pura-pura tidak melihat tetangga yang rumputnya sedikit lebih tinggi, dan berkomentar tentang cuaca dengan tingkat kepastian yang biasanya hanya dimiliki oleh peramal cuaca yang baru saja kehilangan pekerjaannya. Namun, musim semi kali ini berbeda. Perbedaan itu berpusat, secara agak tidak adil, pada satu pohon sakura tua yang berdiri angkuh di halaman depan rumah Bartholomew "Barty" Grumbles, seorang pria yang keinginannya paling besar dalam hidup adalah ditinggal sendirian dengan koleksi perangko bertema jamurnya.
+
+Pohon itu, seperti biasa, mekar dengan kemegahan warna merah muda pucat yang memesona. Bunga-bunganya berkelompok seperti awan permen kapas yang memutuskan untuk menetap di dahan. Masalahnya bukan pada visualnya, yang tetap sempurna seperti kartu pos. Masalahnya ada pada… aromanya. Alih-alih aroma bunga sakura yang lembut dan puitis, yang biasanya membuat orang ingin menulis haiku atau setidaknya membersihkan selokan, pohon itu mengeluarkan bau yang sangat kuat, tidak salah lagi, dan agak meresahkan: selai kacang. Bukan sekadar aroma kacang panggang, tetapi aroma selai kacang manis, jenis yang lengket di langit-langit mulut dan membuat Anda bertanya-tanya tentang pilihan hidup Anda setelah menghabiskan setengah toples sendirian di depan televisi.
+
+## Kegemparan Kacang dan Keresahan Kompleks
+
+Reaksi awal adalah kebingungan kolektif. Orang-orang yang berjalan pagi berhenti mendadak, hidung mereka berkedut seperti kelinci yang mencium adanya diskon wortel besar-besaran. Anjing-anjing menggonggong dengan nada bertanya, mungkin bingung mengapa sarapan favorit majikan mereka sekarang tumbuh di pohon. Anak-anak kecil, tentu saja, sangat gembira. Mereka berkumpul di bawah pohon, menghirup dalam-dalam seolah-olah itu adalah oksigen murni beraroma kacang, beberapa bahkan mencoba menjilat kelopak bunga yang jatuh (dengan hasil yang mengecewakan dan sedikit berpasir).
+
+Namun, bagi orang dewasa, terutama mereka yang memiliki kecenderungan neurotik atau jadwal yang kaku, fenomena ini dengan cepat berubah dari keingintahuan menjadi sumber kecemasan. Salah satu yang paling terpengaruh adalah Agenor Pumble, seorang pensiunan akuntan dari nomor 12, tepat di seberang jalan dari kediaman Grumbles. Agenor adalah pria yang hidupnya diatur oleh spreadsheet dan keteraturan. Baginya, pohon sakura yang berbau seperti selai kacang bukanlah keajaiban alam; itu adalah pelanggaran fundamental terhadap tatanan botani universal. Itu adalah kesalahan pembukuan kosmik.
+
+"Ini tidak benar," gumam Agenor pada dirinya sendiri suatu pagi, berdiri di trotoar di depan rumah Barty, memegang sebuah alat yang tampak seperti pita pengukur tetapi dengan antena kecil yang aneh dan layar LCD mungil yang berkedip-kedip menampilkan angka-angka yang tidak berarti bagi siapa pun kecuali mungkin bagi Agenor sendiri. Alat itu, yang ia sebut sebagai "Pendeteksi Anomali Atmosfer Portabel Mark III" (meskipun tidak ada Mark I atau II yang pernah terlihat), adalah teman setianya dalam menghadapi ketidakteraturan dunia. "Sakura seharusnya beraroma... sakura! Bukan produk sarapan yang diproses secara berlebihan!"
+
+Di ujung lain spektrum reaksi adalah Seraphina Quibble dari nomor 7. Seraphina adalah seorang wanita dengan banyak jubah berwarna cerah dan lebih banyak teori konspirasi. Dia mendeklarasikan dirinya sebagai "Aroma-Terapis Vibrasional Holistik" dan melihat aroma selai kacang bukan sebagai anomali, tetapi sebagai pesan.
+
+"Ini jelas komunikasi!" serunya kepada siapa saja yang mau (atau tidak mau) mendengarkan, sambil mengacungkan kristal ungu kusam ke arah pohon. "Frekuensi energinya tidak salah lagi! Entitas antar-dimensi, atau mungkin… mungkin ini adalah uji coba rahasia pemerintah untuk mengendalikan pikiran melalui aroma sarapan! Mereka mulai dengan selai kacang, selanjutnya mungkin sereal gandum?" Dia sering terlihat berkeliaran di dekat pohon pada jam-jam aneh, kadang-kadang mencoba menyetel radio transistor tua ke frekuensi yang menurutnya "selaras dengan matriks kacang", menghasilkan tidak lebih dari suara statis yang membuat anjing-anjing semakin bingung.
+
+Sementara itu, Barty Grumbles, pemilik pohon malang itu, hanya ingin semua orang pergi. Halaman depannya telah berubah menjadi semacam kuil dadakan bagi penggemar aroma kacang dan para pencari kebenaran eksentrik. "Saya tidak tahu apa-apa!" geramnya pada Agenor suatu sore, ketika akuntan pensiunan itu mencoba mengambil sampel tanah di dekat akar pohon dengan sendok es krim. "Itu hanya pohon! Mungkin ia hanya sedang… bereksperimen?"
+
+"Pohon tidak bereksperimen, Barty!" balas Agenor, suaranya menegang karena frustrasi. "Pohon mengikuti aturan! Fotosintesis, transpirasi, mengeluarkan aroma bunga yang sesuai dengan spesiesnya! Ini… ini anarki hortikultura!"
+
+"Mungkin dia bosan dengan aroma bunga biasa," celetuk Seraphina, yang muncul entah dari mana, memegang sebuah garpu tala yang bergetar pelan. "Mungkin jiwanya mendambakan sesuatu yang lebih… gurih."
+
+Barty hanya bisa mengerang dan mundur ke dalam rumahnya, membanting pintu cukup keras untuk membuat beberapa kelopak beraroma kacang berjatuhan. Dia menuang segelas jus prune (minuman favoritnya yang lain selain perangko jamur) dan bertanya-tanya apakah pindah ke apartemen bawah tanah tanpa jendela adalah pilihan yang layak. Dia benci selai kacang. Ironisnya sungguh kejam.
+
+## Investigasi Amatir dan Birokrasi Absurd
+
+Berita tentang "Pohon Selai Kacang" dengan cepat menyebar melampaui batas Komplek Perumahan Puspita Indah. Reporter televisi lokal muncul, mewawancarai anak-anak yang bersemangat dan orang dewasa yang bingung. Seorang ahli botani dari universitas terdekat datang, mengendus bunga dengan ekspresi bingung, mengambil beberapa sampel, dan kemudian mengeluarkan pernyataan resmi yang pada dasarnya mengatakan, "Ini aneh, kami tidak tahu mengapa, tapi setidaknya tidak berbahaya. Mungkin." Pernyataan itu, tentu saja, hanya menambah bahan bakar ke api spekulasi.
+
+Agenor Pumble, tidak puas dengan kurangnya penjelasan ilmiah yang konkret, menggandakan usahanya. Dia menghabiskan waktu berjam-jam di bawah pohon, mengayunkan Pendeteksi Anomali Atmosfer Portabel Mark III-nya, mencatat pembacaan di buku catatan kecil dengan kerapian seorang ahli bedah saraf. "Konsentrasi partikulat aromatik kacang meningkat 12.7% antara pukul 08:00 dan 10:00," gumamnya. "Berkorelasi dengan peningkatan suhu ambien, tetapi tidak secara linier. Ada faktor lain yang bermain di sini." Dia mulai mencurigai tupai-tupai lokal, yang tampaknya menjadi hiperaktif dan sedikit terlalu gemuk sejak fenomena dimulai. Dia bahkan mencoba mewawancarai seekor tupai, sebuah usaha yang berakhir dengan tupai tersebut mencuri pensilnya dan Agenor mendapatkan tatapan kasihan dari seorang tukang pos yang lewat.
+
+Sementara itu, Seraphina Quibble mendekati masalah ini dari sudut yang sama sekali berbeda. Dia mendirikan sebuah "lingkaran energi" di sekitar pohon menggunakan koleksi sendok garpu peraknya ("Perak menghantarkan frekuensi kosmik lebih baik," jelasnya kepada seekor kucing liar yang tampak skeptis). Dia juga mulai meninggalkan persembahan kecil di bawah pohon: setoples selai kacang (organik, tentu saja), beberapa biskuit gandum utuh, dan salinan pamflet tentang bahaya fluoride dalam pasta gigi. "Kita harus menunjukkan kepada mereka bahwa kita mengerti pesannya," katanya dengan sungguh-sungguh kepada siapa saja yang bertanya.
+
+Di tengah kekacauan amatir ini, birokrasi akhirnya memutuskan untuk terlibat, dalam bentuk yang paling membingungkan. Sebuah surat resmi tiba di kotak surat Barty Grumbles, terlipat rapi dalam amplop berwarna krem ​​yang mencurigakan. Surat itu berasal dari "Departemen Fenomena Flora Tak Lazim dan Potensi Implikasi Sarapannya" (DFFTLPIS), sebuah badan yang keberadaannya belum pernah didengar siapa pun sebelumnya dan kemungkinan besar diciptakan secara dadakan oleh seorang pegawai negeri sipil yang bosan.
+
+Surat itu, ditulis dalam bahasa birokrasi yang paling berbelit-belit, meminta Barty untuk mengisi formulir setebal dua puluh halaman (Formulir 734-Omega: Laporan Awal Kejadian Aromatik Non-Standar pada Spesies *Prunus*), yang mencakup pertanyaan-pertanyaan seperti "Apakah pohon tersebut sebelumnya menunjukkan preferensi untuk produk olesan tertentu?" dan "Mohon berikan daftar lengkap semua serangga yang pernah terlihat berinteraksi dengan pohon dalam 12 bulan terakhir, beserta perkiraan suasana hati mereka." Ada juga bagian yang meminta diagram detail sistem akar pohon dan analisis komposisi kimia tanah dalam radius lima meter, yang harus disertifikasi oleh ahli geologi terakreditasi DFFTLPIS (daftar ahli terlampir, semuanya berlokasi di pulau terpencil di Pasifik Selatan).
+
+Barty membaca surat itu tiga kali, masing-masing kali dengan tingkat ketidakpercayaan yang meningkat. Akhirnya, dia meremas surat itu menjadi bola, melemparkannya ke tempat sampah daur ulang (setelah ragu-ragu sejenak apakah itu termasuk kertas atau limbah organik yang membingungkan), dan menuang segelas jus prune lagi. Birokrasi, pikirnya getir, lebih aneh daripada pohon yang berbau selai kacang.
+
+## Pengukuran, Pengakuan, dan Misteri Marmalade
+
+Hari-hari berlalu menjadi minggu. Aroma selai kacang tidak memudar; malah sepertinya semakin pekat, meresap ke dalam tirai dan bantal di seluruh kompleks. Perusahaan selai kacang lokal mengeluarkan penyangkalan kedua, kali ini lebih panik, menegaskan bahwa mereka tidak memiliki pipa rahasia yang bocor di bawah Komplek Puspita Indah. Pasar gelap kecil untuk kelopak bunga sakura beraroma kacang muncul di antara anak-anak sekolah dasar. Agenor Pumble semakin kurus dan pucat, lingkaran hitam di bawah matanya menyaingi warna layar LCD di alatnya. Seraphina Quibble mulai mengklaim bahwa dia sekarang bisa mendengar bisikan-bisikan dalam aroma itu, yang menyuruhnya untuk membeli lebih banyak alpukat.
+
+Puncaknya terjadi pada suatu Sabtu sore yang cerah namun pengap. Agenor, didorong oleh keputusasaan dan kurang tidur, memutuskan untuk melakukan "analisis spektral resonansi" terakhir pada pohon itu. Dia berdiri di bawah dahan terendah, mengarahkan antena aneh di Pendeteksi Anomali Atmosfer Portabel Mark III-nya langsung ke batang pohon. Layar kecil itu berkedip-kedip liar, menampilkan serangkaian simbol dan angka yang bahkan lebih tidak masuk akal dari biasanya.
+
+"Eureka!" teriak Agenor tiba-tiba, membuat seekor burung dara terkejut hingga menjatuhkan ranting yang dibawanya. "Aku menemukannya! Ini bukan sekadar aroma! Ini… ini frekuensi!"
+
+Seraphina, yang kebetulan sedang menyusun ulang sendok garpu peraknya, mendongak dengan penuh minat. "Frekuensi katamu? Sudah kubilang! Ini komunikasi!"
+
+"Bukan komunikasi, bodoh!" bentak Agenor, tidak seperti biasanya. "Ini adalah jejak residu! Alat ini… ini bukan hanya pita pengukur biasa! Ayahku, seorang insinyur kimia eksentrik, membuatnya untuk mendeteksi senyawa organik volatil spesifik! Dan ini… ini mendeteksi jejak *Myco-Nutrivitex 7*!"
+
+Nama itu menggantung di udara seperti bau selai kacang itu sendiri. Barty Grumbles, yang baru saja keluar untuk membuang sampah, membeku di tempat. Wajahnya menjadi pucat pasi, kontras dengan warna jus prune yang mungkin baru saja diminumnya.
+
+"Myco… apa?" tanya Seraphina, mengerutkan kening.
+
+"Myco-Nutrivitex 7," ulang Agenor, matanya terpaku pada Barty. "Pupuk jamur eksperimental super-konsentrat yang ditarik dari peredaran sepuluh tahun lalu karena… efek samping aromatik yang tidak terduga. Aku ingat membacanya di jurnal hortikultura obskur!"
+
+Semua mata kini tertuju pada Barty. Pria malang itu tampak seperti seseorang yang baru saja ketahuan menyembunyikan seekor gajah di lemari pakaiannya. Dia menelan ludah dengan susah payah.
+
+"Yah," Barty memulai, suaranya serak. "Waktu itu… ada diskon besar di toko taman. Mereka bilang itu 'pupuk super'. Aku tidak membaca tulisan kecilnya. Aku hanya… menaburkannya di sekitar pangkal pohon sakura itu. Kupikir itu akan membuatnya lebih… berbunga?"
+
+Keheningan menyelimuti kerumunan kecil yang telah berkumpul. Agenor tampak terkejut sekaligus puas. Seraphina tampak kecewa karena itu bukan alien atau pemerintah.
+
+"Jadi," kata Agenor perlahan, memproses informasi itu. "Selama sepuluh tahun, jamur itu tidak aktif, sampai sesuatu—mungkin perubahan pH tanah, atau siklus cuaca musim semi ini—memicunya. Dan bukannya menyuburkan pohon, ia malah… membuatnya memetabolisme sesuatu yang menghasilkan aroma… ini?"
+
+Barty mengangguk sedih. "Sepertinya begitu. Maaf?"
+
+Rasanya seperti anti-klimaks yang monumental. Tidak ada konspirasi, tidak ada pesan antar-dimensi, hanya pupuk diskon yang salah pakai. Orang-orang mulai bubar, sedikit kecewa karena misterinya ternyata begitu… biasa saja, meskipun dalam konteks yang luar biasa aneh. Agenor mematikan alatnya, tampak sedikit kehilangan tujuan sekarang setelah anomali itu terpecahkan (atau setidaknya, diberi penjelasan yang masuk akal secara absurd). Seraphina mulai mengumpulkan sendok garpu peraknya, bergumam tentang bagaimana jamur mungkin masih merupakan agen pemerintah.
+
+Saat matahari mulai terbenam, memancarkan cahaya keemasan pada kelopak bunga yang masih beraroma kuat, sesuatu yang aneh terjadi. Perlahan, hampir tak kentara, aroma selai kacang mulai memudar. Dalam beberapa menit, aroma itu benar-benar hilang, digantikan oleh keheningan penciuman yang hampir mengejutkan. Orang-orang berhenti dan mengendus udara lagi, kali ini dengan kelegaan yang campur aduk dengan sedikit rasa kehilangan yang aneh. Pohon sakura itu kembali menjadi… pohon sakura biasa.
+
+Agenor menghela napas lega. Keteraturan, setidaknya untuk saat ini, telah pulih. Barty merasa beban berat terangkat dari pundaknya, meskipun dia masih harus menghadapi kemungkinan surat tindak lanjut dari DFFTLPIS. Seraphina mengangkat bahu dan pulang untuk bermeditasi tentang alpukat.
+
+Namun, keesokan paginya, ketika Agenor Pumble keluar untuk mengambil korannya, dia berhenti. Ada sesuatu yang berbeda. Dia mendekati pohon sakura Barty dengan hati-hati. Bunga-bunganya masih ada, merah muda dan cantik. Tapi ada aroma baru yang samar, sangat samar, melayang di udara pagi. Bukan selai kacang. Bukan bunga sakura. Itu adalah aroma yang jelas, sedikit asam, dan agak manis dari... selai jeruk.
+
+Agenor menatap pohon itu lama sekali. Lalu dia melihat ke Pendeteksi Anomali Atmosfer Portabel Mark III miliknya yang tergeletak di meja terasnya. Layar LCD kecilnya, entah bagaimana, menyala sendiri, menampilkan satu kata berulang-ulang: "MARMALADE". Agenor tidak yakin apakah harus tertawa atau menangis. Mungkin jamur itu hanya berganti rasa? Atau mungkin, pikirnya sambil berjalan masuk untuk membuat secangkir teh yang sangat kuat, beberapa anomali memang lebih baik dibiarkan begitu saja, terutama sebelum sarapan. Narator, yang diam-diam mengamati dari balik tirai jendela yang sedikit terbuka di seberang jalan, hanya bisa tersenyum simpul. Kompleks Perumahan Puspita Indah tidak pernah benar-benar membosankan, bukan? Dan entah kenapa, sebotol selai jeruk baru yang belum dibuka tiba-tiba muncul di depan pintu rumah Barty pagi itu, tanpa catatan pengirim.
+
+---
+**Illustration:** "An overly anxious, meticulous man in neat clothes (Agenor Pumble) frantically waving a strange measuring tape device with a tiny LCD screen and antenna at a beautiful, blooming cherry blossom tree. Next to him, an eccentric woman in brightly colored robes (Seraphina Quibble) holds up a tuning fork towards the tree with intense concentration, surrounded by a circle of silverware stuck in the ground. The tree's owner (Barty Grumbles) peeks nervously from his house window in the background. Cherry blossom petals falling from the tree look normal but subtly give off a visible brown 'peanut butter' vapor. Absurd, humorous, slightly chaotic scene. Style: Whimsical, detailed cartoon."

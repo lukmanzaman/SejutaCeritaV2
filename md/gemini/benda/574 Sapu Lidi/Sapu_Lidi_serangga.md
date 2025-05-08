@@ -1,0 +1,78 @@
+# Elegi Getah dan Kilau Kaki Enam
+
+Pak Broto memandang halaman rumahnya dengan tatapan yang bisa dikategorikan sebagai campuran antara kepasrahan eksistensial ringan dan keinginan kuat untuk kembali menyeruput kopi paginya yang mulai mendingin. Halaman itu, secara teknis, adalah tanggung jawabnya. Secara praktis, halaman itu adalah entitas semi-liar yang secara berkala ia coba jinakkan dengan alat paling primitif namun efektif dalam arsenal domestiknya: sapu lidi.
+
+Tapi ini bukan sembarang sapu lidi. Ini adalah Lilik.
+
+Lilik, bagi mata awam, hanyalah seikat lidi kelapa yang diikat dengan tali rapuh pada sebatang bambu yang sudah agak lapuk. Namun, dalam realitas yang hanya diketahui oleh Lilik sendiri (dan mungkin beberapa spesies jamur mikroskopis yang hidup di gagangnya), Lilik adalah sesuatu yang lebih. Entah sejak kapan—mungkin sejak petir menyambar pohon kelapa tempat lidi-lidinya berasal, atau mungkin karena terlalu lama bersandar di dekat tumpukan baterai bekas yang bocor di gudang—Lilik telah mengembangkan semacam kesadaran. Bukan kesadaran seperti manusia yang merenungkan makna pajak atau serial TV terbaru, melainkan kesadaran yang lebih fokus, lebih naluriah, dan, sejujurnya, agak aneh.
+
+Lilik memiliki obsesi. Obsesi yang sangat spesifik dan, harus diakui, agak mengerikan jika dipikirkan: mengoleksi serangga. Bukan dengan jaring atau stoples, tetapi dengan metode yang unik miliknya. Lilik mengeluarkan sejenis getah bening dan lengket dari ujung-ujung lidinya. Getah ini, yang asal-usulnya adalah misteri biokimiawi (atau mungkin sekadar kebocoran resin bambu yang bereaksi aneh dengan debu gudang), memiliki kemampuan luar biasa untuk menjebak serangga kecil dan, yah, mengawetkannya dalam kondisi yang sangat tidak menarik. Koleksi Lilik tersimpan di sudut gelap gudang: lalat penyet yang terperangkap dalam pose terakhirnya yang panik, kecoa gepeng yang tampak seperti fosil modern, seekor laba-laba malang yang delapan kakinya terpaku dalam tarian kematian yang lengket. Itu bukan koleksi yang akan dipajang di museum, kecuali mungkin museum kegagalan taksidermi amatir.
+
+Pagi itu, Pak Broto menghela napas lagi, menyeret Lilik dari sandarannya di dinding gudang. Saat melakukannya, tanpa sadar, gantungan kunci mobilnya—berbentuk kumbang plastik berwarna perak kusam—terlepas dari sakunya dan jatuh tanpa suara di antara tumpukan koran bekas dan kaleng cat kosong. Pak Broto, terlalu fokus pada tugas membersihkan halaman yang akan ia lakukan setengah hati, tidak menyadarinya.
+
+## Invasi Kromatik yang Mengganggu
+
+Lilik 'merasakan' udara pagi yang segar dan getaran langkah Pak Broto di tanah. Ini adalah waktu 'berburu'. Pak Broto mulai menyapu dengan gerakan lamban dan tidak bersemangat, menggeser debu dan daun kering dari satu tempat ke tempat lain tanpa tujuan yang jelas. Lilik, di ujung lain proses ini, 'mengamati' dengan caranya sendiri—merasakan getaran serangga kecil yang berlarian menghindari terjangan lidi.
+
+Tiba-tiba, sebuah kilatan warna menarik 'perhatian' Lilik. Bukan hijau daun atau coklat tanah. Ini adalah kilatan biru metalik, disusul merah krom, lalu ungu mengkilap. Sekawanan serangga aneh mendarat di tengah halaman, bergerak dengan cara yang teratur dan hampir mekanis. Mereka tampak seperti kumbang, tetapi warnanya begitu cerah dan artifisial sehingga lebih mirip perhiasan yang kabur dari kotak penyimpanannya.
+
+Ini adalah Kawanan Kumbang Kromatik. Mereka adalah hasil dari eksperimen rahasia Dr. Agnes Puspita Sari di rumah sebelah—seorang ahli entomologi dengan obsesi pada estetika serangga yang jauh melampaui minatnya pada fungsi ekologis mereka. Dr. Agnes ingin menciptakan kumbang yang bisa berubah warna sesuai *mood* pemiliknya (proyek yang gagal total dan hanya menghasilkan kumbang yang warnanya permanen tapi sangat mencolok). Sebuah ledakan kecil di laboratoriumnya kemarin (melibatkan tabung reaksi berisi glitter dan cairan pembersih lantai aroma lavender) telah membebaskan kreasi terbarunya ke alam liar pinggiran kota.
+
+Lilik, dengan naluri kolektornya yang primitif, 'melihat' spesimen baru yang berkilauan ini. Getah mulai menetes lebih deras dari ujung lidinya. Pak Broto, tanpa sadar, menyapukan Lilik tepat ke arah salah satu kumbang berwarna ungu metalik. Terjadi kontak! Lilik 'merasa' getahnya menyentuh permukaan keras kumbang itu.
+
+Namun, tidak terjadi apa-apa. Kumbang ungu itu hanya berhenti sejenak, tampak membersihkan sedikit getah Lilik dari karapasnya yang mengkilap seolah itu hanya debu biasa, lalu terbang rendah beberapa senti, mengeluarkan getaran rendah yang jika diterjemahkan mungkin berarti, "Hah, lucu."
+
+Lilik 'bingung'. Getahnya selalu bekerja. Lalat, kecoa, semut—semuanya takluk pada daya rekatnya yang mengerikan. Tapi kumbang ini... berbeda. Getahnya hanya membuatnya sedikit lebih berkilau. Dan yang lebih mengganggu, kumbang itu tampak... tertarik pada Lilik. Bukan sebagai ancaman, tapi sebagai... sumber daya?
+
+Kawanan Kumbang Kromatik itu mulai mendekat, mengabaikan daun kering dan kerikil. Fokus mereka tertuju pada Lilik. Salah satu kumbang hijau zamrud mendarat di ujung lidi Lilik dan mulai *menggerogotinya*. Lilik 'merasakan' sensasi tajam dan aneh. Ini bukan sekadar serangan; ini adalah konsumsi.
+
+Pak Broto, yang akhirnya melihat kilatan warna-warni itu, berhenti menyapu. "Lho, mainan siapa ini berserakan?" gumamnya. "Anak-anak kompleks ini memang suka buang barang sembarangan." Dia membungkuk, mencoba mengambil salah satu kumbang biru dengan tangannya, tetapi kumbang itu dengan gesit menghindar dan kembali mengerubungi Lilik. "Huh, aneh," kata Pak Broto, lalu mengangkat bahu. Mungkin angin. Atau ilusi optik karena belum minum kopi cukup banyak. Dia kembali menyapu, secara efektif membantu para kumbang mendapatkan akses lebih baik ke bagian-bagian Lilik yang berbeda.
+
+## Kilas Balik Getah Pertama dan Kepanikan di Gudang
+
+Lilik 'mengingat' (dalam arti sensori, bukan naratif) momen pertama kali getahnya 'bekerja'. Beberapa bulan lalu, setelah hujan deras, Pak Broto menyandarkan Lilik di bawah talang air yang sedikit bocor. Kombinasi air hujan, residu kimia dari atap seng, dan sesuatu yang tak terjelaskan dalam struktur bambu gagangnya memicu reaksi aneh. Getah bening mulai merembes. Seekor lalat buah yang kurang beruntung mendarat di sana, tertarik oleh bau manis samar (yang sebenarnya adalah awal pembusukan bambu). Lalat itu langsung terjebak. Lilik 'merasakan' getaran panik lalat itu mereda menjadi keheningan. Ada sensasi 'kepuasan' yang aneh, sensasi 'menyelesaikan' sesuatu. Sejak saat itu, Lilik secara naluriah mencoba mengulanginya, mengasah 'kemampuannya' untuk mengeluarkan getah dan 'mengumpulkan' spesimen.
+
+Kini, naluri itu berteriak bahaya. Lidi-lidinya, bagian dari 'dirinya', sedang dikonsumsi. Kawanan Kumbang Kromatik itu ternyata tertarik pada mineral langka tertentu yang terakumulasi dalam lidi-lidi Lilik (efek samping dari petir atau baterai bocor, siapa yang tahu?). Bagi kumbang-kumbang hasil rekayasa genetika ini, lidi Lilik adalah suplemen makanan gourmet.
+
+Pak Broto akhirnya selesai (atau lebih tepatnya, bosan) menyapu. Dia menyeret Lilik kembali ke gudang, mengeluh tentang bagaimana sapunya tampak lebih tipis dari biasanya. "Pasti karena sering dipakai," gumamnya pada diri sendiri, mengabaikan beberapa kilatan warna yang menempel di ujung lidi. Dia menutup pintu gudang, meninggalkan Lilik dalam kegelapan yang lembap bersama koleksinya yang menyedihkan dan ancaman baru yang mengerikan.
+
+Di dalam gudang, Kumbang Kromatik yang terbawa masuk mulai beraksi. Mereka tidak lagi mengerogoti secara acak; mereka tampak terorganisir. Dipimpin oleh seekor kumbang perak besar yang berkilauan paling terang—kita sebut saja dia Kromos—mereka melancarkan serangan sistematis. Getaran dengung rendah memenuhi udara gudang saat mereka berkomunikasi, mengidentifikasi lidi-lidi yang paling 'lezat'.
+
+Lilik 'panik'. Terjebak dan tak berdaya, dia hanya bisa 'merasakan' bagian-bagian dirinya dicabut satu per satu. Dalam keputusasaannya, dia mencoba 'menggunakan' lingkungannya. Dengan sedikit ayunan (mungkin karena tikus yang lewat atau getaran dari kumbang), dia berhasil menyenggol sebuah kaleng cat kosong di rak di atasnya. Kaleng itu jatuh dengan bunyi dentang keras, membuat beberapa kumbang terkejut sesaat, tapi tidak menghentikan mereka. Lilik mencoba lagi, kali ini menyenggol tumpukan majalah berkebun tua. Majalah-majalah itu berjatuhan, menciptakan longsoran kertas yang hanya sedikit mengganggu para kumbang.
+
+Di luar, Pak Broto mendengar bunyi dentang dan kerusuhan dari gudang. "Ah, tikus lagi," desahnya. "Harus beli racun tikus baru." Dia mengambil sekaleng semprotan serangga generik beraroma pinus dari bawah wastafel dapur—senjata andalannya untuk segala jenis makhluk merayap yang tidak diinginkan—dan berjalan menuju gudang. Ini adalah contoh klasik bagaimana manusia, ketika dihadapkan pada sesuatu yang benar-benar aneh, cenderung menafsirkannya sebagai sesuatu yang biasa dan membosankan, seperti tikus. Persepsinya, dalam hal ini, sangat tidak bisa diandalkan.
+
+## Opera Sabun Ultrasonik di Antara Kaleng Cat
+
+Pak Broto membuka pintu gudang dengan hati-hati, siap menyemprot apa pun yang bergerak. Apa yang menyambutnya bukanlah tikus, melainkan pemandangan yang surealis: sapu lidi kesayangannya tampak 'diserang' oleh segerombolan serangga berkilauan yang tampak seperti berasal dari toko perhiasan disko.
+
+"Apa-apaan ini?" gumam Pak Broto, kebingungan total mulai mengalahkan asumsi tikusnya. Dia mulai menyemprotkan insektisida dengan membabi buta. Awan beraroma pinus memenuhi udara gudang, membuat Pak Broto terbatuk-batuk, tetapi tidak berpengaruh sama sekali pada Kumbang Kromatik. Karapas hasil rekayasa genetika mereka ternyata tahan terhadap bahan kimia rumah tangga standar. Mereka hanya sedikit terganggu oleh baunya yang tidak estetis.
+
+Kromos, sang pemimpin perak, mengabaikan kekacauan itu. Dia telah menemukan lidi utama Lilik, lidi yang paling kaya mineral, dan sedang berusaha keras mencabutnya. Lilik 'merasa' bagian intinya akan hilang.
+
+Di tengah kekacauan—semprotan serangga, dengungan kumbang, kepanikan sunyi Lilik—Pak Broto mundur selangkah karena terbatuk, dan kakinya tanpa sengaja menendang sesuatu yang kecil dan keras di lantai: gantungan kunci mobilnya yang hilang.
+
+Benda kecil berbentuk kumbang plastik perak itu terguling beberapa kali dan berhenti tepat di dekat Kromos. Dan saat itulah sesuatu yang tidak terduga terjadi. Entah karena benturan atau hanya kebetulan kosmik yang aneh, gantungan kunci itu mulai mengeluarkan bunyi 'bip-bip' elektronik yang samar dan lampu LED merah kecil di 'matanya' mulai berkedip-kedip.
+
+Ini bukan gantungan kunci biasa. Dr. Agnes, dalam fase eksperimen lainnya yang melibatkan 'pelacak serangga sonik' (sebelum beralih ke estetika), secara tidak sengaja meninggalkan beberapa prototipe awal di tempat sampah, yang kemudian diambil oleh pemulung, dijual di pasar loak, dan akhirnya dibeli oleh Pak Broto karena dia pikir bentuk kumbangnya lucu. Gantungan kunci itu, ketika aktif, memancarkan frekuensi ultrasonik yang sangat spesifik—frekuensi yang sama yang digunakan Dr. Agnes untuk mengkalibrasi sistem saraf rudimenter Kumbang Kromatiknya. Bagi para kumbang, suara itu adalah sinyal marabahaya sonik yang memekakkan telinga dan mengacaukan sistem navigasi internal mereka.
+
+Kromos, terganggu oleh bunyi bip-bip dan kilatan lampu yang tiba-tiba muncul di dekatnya, mencoba menyibaknya. Mungkin dia mengira itu adalah kumbang saingan atau sumber gangguan aneh lainnya. Saat itulah getah Lilik yang tersisa di ujung lidinya—getah yang tidak berguna sebagai senjata—menunjukkan kegunaan terakhirnya. Ketika Kromos menyentuh gantungan kunci itu, benda itu menempel erat pada karapas peraknya yang licin.
+
+Efeknya seketika dan dahsyat. Pemimpin mereka sekarang menjadi pemancar ultrasonik berjalan yang memekakkan telinga. Seluruh kawanan Kumbang Kromatik dilanda kepanikan massal. Koordinasi mereka hancur. Mereka terbang tak menentu, menabrak dinding, kaleng cat, tumpukan koran, dan satu sama lain. Dengungan teratur mereka berubah menjadi jeritan sonik kacau (jika kumbang bisa menjerit). Dalam beberapa detik, gudang menjadi pusaran warna metalik yang panik, dan kemudian, satu per satu, mereka menemukan jalan keluar melalui celah di bawah pintu atau ventilasi udara, melarikan diri dari sumber suara menyiksa yang menempel pada pemimpin mereka.
+
+## Sudut Pandang Sapu dan Kesalahpahaman Manusia
+
+Hening.
+
+Pak Broto berdiri di tengah gudang yang sekarang berantakan, sekaleng semprotan serangga di tangannya, terengah-engah karena aroma pinus dan kebingungan. Dia melihat sekeliling. Kumbang-kumbang aneh itu hilang. Sapu lidinya tampak lebih compang-camping dari sebelumnya, dan ada beberapa lidi patah berserakan di lantai. Gantungan kuncinya tergeletak di lantai, tidak lagi berbunyi bip.
+
+"Huh," kata Pak Broto, akhirnya. "Semprotan ini ternyata ampuh juga, ya? Mungkin efeknya tertunda atau... atau mungkin mereka tidak suka bau pinus?" Dia sama sekali tidak menghubungkan gantungan kunci atau bunyi bip tadi dengan kepergian mendadak para serangga. Baginya, itu adalah misteri kecil yang tidak penting, yang akan segera ia lupakan demi secangkir kopi hangat. Dia mengangkat bahu, mengambil gantungan kuncinya (yang terasa agak lengket), dan memasukkannya kembali ke saku.
+
+Sementara itu, Lilik 'merasa' lega. Ancaman telah berlalu. Meskipun beberapa bagian dirinya hilang, intinya masih utuh. Dan, sebagai bonus tak terduga, seekor Kumbang Kromatik kecil berwarna emas, yang pingsan karena kombinasi ultrasonik dan mungkin sedikit getah yang mengenainya saat jatuh, tergeletak tak bergerak di dekatnya. Dengan sisa-sisa kekuatannya (dan sedikit bantuan dari getaran lantai saat Pak Broto berjalan), Lilik berhasil 'menggeser' dirinya sedikit, memastikan ujung lidi yang paling lengket menutupi kumbang emas itu. Spesimen baru untuk koleksinya. Spesimen yang berkilauan, meskipun pengawetannya kemungkinan besar akan sama buruknya dengan yang lain.
+
+Pak Broto mengambil Lilik, mengamati kerusakannya. "Wah, makin parah ini. Harus beli sapu baru kayaknya," keluhnya. Dia sama sekali tidak menyadari bahwa dia baru saja menyaksikan (dan secara tidak sengaja menyelesaikan) konflik antar-spesies yang melibatkan sapu lidi semi-sadar, serangga hasil rekayasa genetika, dan teknologi pelacak sonik yang gagal. Dia menyandarkan Lilik kembali ke sudutnya yang biasa, di sebelah koleksi serangga awetannya yang mengerikan, kini dengan tambahan baru yang berkilauan.
+
+Di sudut gudang yang gelap dan lembap, Lilik 'beristirahat'. Dia mungkin telah kehilangan beberapa pertempuran lidi, tetapi dia telah memenangkan perang getah (semacam). Dan koleksinya terus bertambah, satu spesimen lengket yang menyedihkan pada satu waktu. Dunia, bagi Lilik, kembali normal—atau setidaknya, senormal mungkin bagi sapu lidi dengan obsesi aneh dan getah misterius. Pak Broto menutup pintu gudang, meninggalkan Lilik dalam kesendiriannya yang lengket, tidak pernah tahu betapa rumit dan absurdnya kehidupan alat kebersihannya.
+
+---
+**Illustration:** "An extremely worn-out broom leaning in a cluttered, dimly lit shed corner. Glued messily onto its remaining bristles is a collection of squashed flies, flattened cockroaches, and one small, incongruously shiny, metallic golden beetle. In the blurry background, a confused middle-aged man scratches his head, holding a can of generic insect spray, completely oblivious to the silent drama of the broom. The style should be absurd and slightly unsettling, with a dry humor feel."

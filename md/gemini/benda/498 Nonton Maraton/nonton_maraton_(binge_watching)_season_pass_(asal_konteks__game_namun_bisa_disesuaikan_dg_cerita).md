@@ -1,0 +1,38 @@
+# Tiket Terusan Menuju Sofa Abadi
+
+## Awal dari Akhir Pekan yang Sangat Panjang
+
+Barnaby Gruber tidak ingat kapan tepatnya hari Selasa berubah menjadi sesuatu yang menyerupai Kamis-sore-yang-terlupakan-dalam-lipatan-waktu. Yang dia tahu pasti, sofa kesayangannya, yang dulu berwarna krem optimis, kini telah mengadopsi palet warna baru yang terinspirasi dari remah-remah biskuit, noda kopi misterius, dan apa yang hanya bisa digambarkan sebagai kesedihan tekstil murni. Di layar televisi, episode ke-57 dari "Balada Birokrat Bawah Laut" baru saja dimulai. Barnaby menyaksikannya dengan intensitas yang biasanya hanya diperuntukkan bagi negosiator sandera atau orang yang mencoba merakit perabotan Swedia tanpa instruksi.
+
+Semua ini dimulai dengan apa yang tampak seperti keputusan impulsif yang tidak berbahaya: membeli "Season Pass Platinum Plus Ultra" untuk serial tersebut. Tawaran itu muncul di layar tepat setelah episode pertama yang membuatnya kecanduan – sebuah episode di mana protagonis, seekor gurita bernama Gregorius yang bekerja di Departemen Perizinan Terumbu Karang, menghabiskan empat puluh lima menit mencoba memutuskan jenis tinta yang tepat untuk stempel persetujuan (biru laut atau biru tua? Keputusan ini, tentu saja, memiliki implikasi besar pada stabilitas ekosistem laut dangkal). "Akses Tanpa Batas! Petualangan Tanpa Henti! Harga Spesial Hanya Untuk Anda, Penonton Terpilih!" begitu bunyi iklannya, dengan huruf berkelap-kelip yang tampaknya menjanjikan lebih dari sekadar tontonan. Barnaby, merasa sangat terpilih (dan sedikit lapar), mengkliknya tanpa banyak berpikir. Sebuah kesalahan, seperti yang akan segera dia sadari, setara dengan mencoba mengajari kucing bermain catur.
+
+## Misteri di Balik Bantal Sofa
+
+Hari-hari (atau mungkin masih hari yang sama, siapa yang bisa memastikan?) berlalu dalam kabut narasi birokrasi bawah air dan pengiriman makanan yang semakin sering. Barnaby mulai curiga ada sesuatu yang aneh dengan "Season Pass" ini. Bukan hanya karena serialnya terasa tak pernah berakhir (ada *dua belas* musim, masing-masing dengan 80 episode, membahas seluk-beluk administrasi kelautan), tetapi karena hal-hal ganjil mulai terjadi.
+
+Pertama, pengantar pizza terakhirnya, seorang pemuda kurus dengan kacamata tebal bernama Kevin, menatapnya lekat-lekat sebelum menyerahkan pesanan pepperoni-nya. "Anda tahu," kata Kevin, suaranya serak seperti berbisik di perpustakaan, "musim ketujuh, episode empat puluh dua? Ketika Gregorius akhirnya memilih tinta biru tua? Itu metafora, bung. Metafora untuk kepatuhan institusional yang menghancurkan jiwa." Kevin kemudian pergi begitu saja, meninggalkan Barnaby memegang pizza dingin dan perasaan tidak nyaman bahwa petugas pengantar makanannya mungkin lebih memahami plot daripada dirinya.
+
+Kedua, Barnaby mulai merasa bahwa karakter-karakter di layar... *mengenalnya*. Suatu malam, Livia si Lobster, kepala departemen Sumber Daya Keong, tampak menatap langsung ke arahnya melalui layar dan berkata, "Tuan Gruber, apakah Anda sudah mempertimbangkan implikasi jangka panjang dari pilihan camilan Anda terhadap produktivitas kuartal ini?" Barnaby menumpahkan keripik kentangnya ke mana-mana. Mungkin hanya kebetulan. Atau mungkin kurang tidur. Atau mungkin Livia si Lobster benar-benar peduli pada asupan natriumnya.
+
+Tetangganya, Nyonya Periwinkle, seorang wanita tua yang berkomunikasi terutama melalui ketukan keras di dinding, mulai meninggalkan catatan-catatan samar di bawah pintunya. "Apakah ritualnya berjalan lancar?" bunyi salah satu catatan. "Asapnya tidak terlalu mengganggu, tapi nyanyian monotonnya agak..." Barnaby tidak menyanyi. Setidaknya, dia *pikir* dia tidak menyanyi. Dia hanya sesekali mengerang ketika Gregorius si Gurita salah mengisi formulir F-78b (Permohonan Izin Migrasi Ubur-Ubur Tahunan).
+
+## Makna Sebenarnya dari 'Pass'
+
+Obsesinya mencapai puncaknya pada apa yang dia yakini sebagai episode terakhir musim terakhir. Gregorius si Gurita berdiri di depan Dewan Tinggi Kerajaan Laut, siap memberikan pidato akhir tentang pentingnya klasifikasi warna koral yang efisien. Barnaby menahan napas, siap untuk katarsis, untuk resolusi, untuk kebebasan dari cengkeraman birokrasi akuatik.
+
+Layar menjadi hitam. Lalu muncul teks: "Selamat, Subjek Uji 743! Anda telah berhasil menyelesaikan Modul Dasar Program Optimalisasi Persepsi Waktu 'ChronoLeap'. Season Pass Anda kini ditingkatkan ke 'Continuum Commitment'."
+
+Barnaby membeku. Subjek Uji 743? Optimalisasi Persepsi Waktu? Ini bukan serial TV biasa. "Balada Birokrat Bawah Laut" yang membosankan namun adiktif itu, ternyata, adalah alat pelatihan yang dirancang dengan cerdik (atau jahat, tergantung perspektif) oleh sebuah perusahaan efisiensi bernama, ironisnya, "Waktu Luang Inc.". Tujuannya? Untuk melatih pikiran bawah sadar pesertanya agar memandang waktu bukan sebagai aliran linear, tetapi sebagai serangkaian tugas administratif yang harus diselesaikan – persis seperti pekerjaan Gregorius si Gurita. "Season Pass" bukanlah tiket nonton; itu adalah formulir persetujuan yang disamarkan dengan cerdik untuk eksperimen psikologis skala besar. Semua keanehan – komentar Kevin si pengantar pizza, tatapan Livia si Lobster, catatan Nyonya Periwinkle – kemungkinan besar adalah bagian dari umpan balik terkontrol atau sekadar efek samping dari otaknya yang mencoba memahami stimulasi monoton selama berhari-hari.
+
+## Kehidupan Setelah Birokrasi Bawah Laut
+
+Layar kembali menampilkan iklan. Kali ini untuk "ChronoLeap Modul Lanjutan: Sinkronisasi Siklus Sirkadian dengan Pola Migrasi Plankton Antartika". Barnaby mematikan televisi dengan remote yang terasa lengket secara permanen di tangannya.
+
+Dia berdiri, meregangkan badan untuk pertama kalinya dalam waktu yang terasa seperti satu dekade geologis. Apartemennya tampak asing, seperti museum artefak kehidupan yang pernah dia jalani. Dia berjalan ke jendela, membuka tirai. Dunia luar masih ada di sana, bergerak dengan kecepatan yang sekarang terasa anehnya tidak efisien. Sebuah bus kota lewat, dan Barnaby secara naluriah mulai menganalisis jadwalnya, mencari potensi redundansi dalam rutenya. Dia melihat seekor burung dara hinggap di kabel listrik dan bertanya-tanya apakah burung itu sudah mengisi formulir izin hinggap yang benar.
+
+Ponselnya bergetar. Sebuah email dari Waktu Luang Inc. "Terima kasih atas partisipasi Anda, Subjek Uji 743. Sebagai apresiasi, kami menawarkan diskon 15% untuk Modul Lanjutan. Gunakan kode promo: GREGORIUSBENAR."
+
+Barnaby menutup email itu. Dia berjalan ke dapur, berniat membuat secangkir teh – minuman yang paling tidak birokratis yang bisa dia pikirkan. Saat air mendidih, dia menatap teko itu dan bergumam, "Aku ingin tahu apakah ini sudah sesuai dengan prosedur operasi standar untuk pemanasan H2O..." Dia menggelengkan kepalanya, mencoba mengusir pikiran itu. Mungkin perlu waktu lebih lama dari yang dia kira untuk benar-benar meninggalkan dunia bawah laut Gregorius. Atau mungkin, hanya mungkin, dia sekarang memenuhi syarat untuk posisi manajemen menengah di Departemen Perizinan Terumbu Karang. Setidaknya, dia sudah tahu tinta mana yang harus dipilih.
+
+---
+**Illustration:** "A man with extremely tired eyes and snack crumbs all over his shirt, sitting on a dilapidated sofa in a messy apartment, staring blankly at a TV screen showing an octopus in a tie filling out forms. Around him, ghostly images of a pizza delivery guy giving a thumbs up, a lobster wearing glasses peering judgmentally, and cryptic notes stuck to the wall. The overall atmosphere is absurdly bureaucratic yet strangely cozy."

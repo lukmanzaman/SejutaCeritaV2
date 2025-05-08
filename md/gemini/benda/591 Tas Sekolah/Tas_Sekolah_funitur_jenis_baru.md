@@ -1,0 +1,62 @@
+# Manifesto Metabolik Perabotan
+
+## Awal Mula Kegelisahan Tekstil dan Kayu
+
+Barnaby Plump tidak pernah benar-benar mengerti konsep antusiasme pagi hari. Baginya, bangun tidur adalah sebuah proses negosiasi yang rumit antara gravitasi personalnya yang signifikan dan keengganan fundamental alam semesta untuk membiarkannya tetap horizontal. Pagi itu, seperti kebanyakan pagi lainnya, gravitasi menang tipis, menyeretnya keluar dari tempat tidur menuju ritual sarapan sereal basi dan tatapan kosong ke dinding dapur berwarna krem yang membosankan. Satu-satunya penyimpangan dari rutinitas monoton ini adalah kehadiran tas sekolah barunya.
+
+Tas itu, sebuah entitas berwarna biru pudar yang tampak tidak berbahaya, duduk dengan tenang di sudut ruangan. Dari jauh, ia terlihat seperti tas sekolah biasa. Namun, jika Anda mendekat—dan narator ini sangat menyarankan Anda untuk tidak melakukannya, demi kewarasan Anda sendiri—Anda mungkin akan melihat sedikit denyutan halus di bagian bawahnya, seolah-olah tas itu sedang mencerna sarapannya sendiri. Atau mungkin tidak. Sulit untuk memastikan hal-hal seperti ini sebelum secangkir kopi ketiga, dan Barnaby baru saja meneguk seteguk susu yang rasanya mencurigakan.
+
+"Tas ini aneh," gumam Barnaby pada dirinya sendiri, lebih sebagai pengamatan faktual daripada keluhan. Ibunya membelikannya di sebuah toko barang bekas yang dikelola oleh seorang pria dengan satu alis tebal yang menyatu dan kecenderungan untuk berbicara dalam teka-teki tentang konspirasi pemerintah yang melibatkan tupai mutan. "Katanya ini edisi terbatas 'Prototipa Penyimpanan Dinamis'," kenang Barnaby, mengutip brosur lusuh yang menyertainya. Brosur itu juga menampilkan peringatan samar tentang "efek samping pencernaan ringan" dan "interaksi tak terduga dengan serat poliester tertentu". Barnaby mengabaikannya, menganggapnya sebagai bagian dari strategi pemasaran yang aneh. Dia memasukkan buku-bukunya, sebuah apel yang tampak sedih, dan, entah kenapa, sebuah kunci pas tua berkarat yang ditemukannya di bawah sofa. Tas itu menelannya tanpa suara, hanya ada sedikit bunyi *gluk* lembut yang mungkin hanya imajinasinya. Di sisi tas, ada sebuah tombol kecil berwarna ungu mengkilap yang tampak sama sekali tidak pada tempatnya, seperti flamingo di tengah rapat dewan direksi. Barnaby tidak tahu fungsinya dan, sejujurnya, tidak terlalu peduli.
+
+## Ambisi Sang Ahli Perabot dan Mata-Mata Jendela
+
+Sementara Barnaby bergulat dengan eksistensi paginya, beberapa blok jauhnya, Profesor Algenon Quillbottom sedang mengagumi ciptaan terbarunya. Profesor Quillbottom adalah tipe pria yang percaya bahwa solusi untuk semua masalah dunia terletak pada desain furnitur yang lebih baik. Masalah terbarunya: kekacauan rumah tangga. Solusinya: "Kursi Katabolik Kerapian 5000™".
+
+Kursi itu, sebuah monstrositas berlapis kain beludru hijau lumut dengan kaki-kaki kuningan yang dipelintir secara artistik (atau mungkin hanya bengkok), berdiri di tengah ruang tamunya yang sudah berantakan. Menurut Profesor, kursi ini tidak hanya menyediakan tempat duduk yang nyaman (meskipun sedikit bergelombang), tetapi juga secara aktif "mencerna" kekacauan di sekitarnya. "Lihat!" seru Profesor pada kucingnya yang tampak bosan, Schrödinger (nama yang dipilih karena ketidakpastian apakah kucing itu benar-benar mendengarkan atau tidak). Profesor melemparkan setumpuk koran bekas ke arah kursi. Dengan dengungan rendah yang memuaskan, koran-koran itu ditarik ke bawah bantalan kursi dan menghilang. "Teknologi pengurai molekuler yang dipatenkan!" Profesor berseri-seri. "Bayangkan, tidak perlu lagi menyapu atau membereskan! Cukup biarkan Kursi Katabolik yang mengurusnya!"
+
+Tentu saja, ada beberapa peringatan kecil dalam manual pengguna (yang ditulis sendiri oleh Profesor dengan gaya bahasa yang hanya bisa dipahami oleh ahli fisika kuantum yang juga seorang penyair lirik). Peringatan tersebut menyebutkan tentang "preferensi diet" kursi (tampaknya tidak menyukai kaus kaki bergaris dan sendok teh antik) dan potensi "regurgitasi spontan" jika "batas kapasitas metaboliknya" terlampaui. Profesor menganggap ini sebagai detail teknis kecil yang tidak relevan.
+
+Di seberang jalan, Agnes Periwinkle mengintip dari balik tirai renda jendelanya. Agnes adalah wanita yang menjadikan kecurigaan sebagai hobi dan kesalahpahaman sebagai bentuk seni. Dia telah mengamati Profesor Quillbottom selama bertahun-tahun, yakin bahwa dia sedang merencanakan sesuatu yang jahat, mungkin melibatkan laser raksasa atau pasukan penguin terlatih. Hari ini, perhatiannya terbagi antara Profesor yang tampak gila dengan kursi hijaunya dan anak laki-laki tetangga yang baru, Barnaby Plump, yang membawa tas sekolah yang menurut Agnes, tampak "secara fundamental tidak dapat dipercaya". Dia mencatat dalam buku hariannya: *Kamis. Profesor Q. jelas membangun singgasana alien. Anak Plump membawa perangkat penyelundupan intergalaksi. Perlu membeli lebih banyak biskuit jahe untuk berjaga-jaga.*
+
+## Persimpangan Takdir yang Agak Lengket
+
+Perjalanan Barnaby ke sekolah biasanya membosankan. Namun hari ini, tasnya memutuskan untuk menambahkan sedikit bumbu—secara harfiah. Saat dia merogoh pensil, tas itu malah mengeluarkan roti panggang setengah gosong dengan selai stroberi yang berlimpah. Barnaby menatapnya dengan bingung. Dia yakin tidak memasukkan roti panggang ke dalamnya. Tas itu mengeluarkan bunyi *burp* kecil yang sopan.
+
+"Oke, ini baru," gumam Barnaby, memasukkan kembali roti panggang itu ke dalam tas (yang menerimanya dengan bunyi *gluk* lagi). Dia memutuskan untuk mengabaikannya. Mungkin ini bagian dari fitur "Penyimpanan Dinamis" itu. Mungkin tas itu mencoba bersikap proaktif terhadap kebutuhan nutrisinya di tengah pelajaran matematika yang membosankan. Siapa tahu? Narator ini tentu tidak, dan terus terang, mulai curiga dengan keandalan ingatannya sendiri tentang spesifikasi tas tersebut. Mungkin brosur itu menyebutkan sesuatu tentang sintesis makanan ringan spontan? Atau mungkin narator hanya lapar.
+
+Pulang sekolah, jalan Barnaby membawanya melewati rumah Profesor Quillbottom. Profesor sedang berdiri di terasnya, tampak agak panik, sambil memegang remot kontrol yang rumit. Kursi Katabolik Kerapian 5000™ rupanya telah mengembangkan selera yang lebih petualang. Setelah menghabiskan semua koran, debu, dan beberapa hiasan keramik yang tidak beruntung, kursi itu mulai mendengung dengan nada yang lebih mengancam dan tampak melirik karpet Persia milik Profesor dengan penuh minat.
+
+"Anak muda!" panggil Profesor, melihat Barnaby. "Kau! Dengan tas yang tampak... berkapasitas itu! Aku butuh bantuanmu!"
+
+Barnaby, yang kepekaannya terhadap urgensi setara dengan batu bata, hanya menatap. "Bantuan apa?"
+
+"Kursi saya! Kursi Katabolik saya! Dia... dia lapar! Saya pikir saya salah mengatur tingkat metabolismenya!" Profesor menunjuk ke arah kursi yang sekarang bergetar pelan dan mengeluarkan suara geraman rendah dari bawah bantalannya. "Saya perlu sesuatu untuk mengalihkannya! Sesuatu yang... substansial! Apa yang ada di tasmu?"
+
+Sebelum Barnaby bisa menjawab (atau lebih mungkin, hanya mengangkat bahu), dia tersandung akar pohon yang mencuat—salah satu dari banyak bahaya kecil yang membuat trotoar di lingkungan itu menarik bagi para pengacara litigasi. Saat dia jatuh, tangannya secara tidak sengaja menekan tombol ungu kecil di sisi tasnya.
+
+## Kekacauan Katabolik dan Muntahan Multidimensi
+
+Apa yang terjadi selanjutnya sulit digambarkan dengan kata-kata yang sepenuhnya rasional, sebagian karena rasionalitas telah memutuskan untuk mengambil cuti panjang pada saat itu.
+
+Tombol ungu itu, rupanya, bukanlah fitur dekoratif. Itu adalah tombol "Pengosongan Darurat Non-Diskriminatif". Dengan suara robekan kain kosmik yang aneh, tas sekolah Barnaby terbuka dan mulai memuntahkan isinya. Tapi bukan hanya buku, apel sedih, dan kunci pas tua. Tidak, tas itu memuntahkan aliran benda yang tampaknya tak ada habisnya dan sama sekali tidak berhubungan: tiga bola boling berwarna merah muda, satu set lengkap ensiklopedia tentang sejarah perangko Liechtenstein, seekor flamingo plastik ukuran penuh (yang sangat mirip dengan yang ada di rapat dewan direksi imajiner narator), berton-ton kaus kaki bergaris (yang ironisnya tidak disukai Kursi Katabolik), sebuah topi bowler yang pernah hilang milik kakek Barnaby, dan, yang paling membingungkan, replika Menara Eiffel setinggi dua kaki yang terbuat dari keju cheddar.
+
+Sementara Barnaby menatap tumpukan barang aneh yang tumbuh di trotoar dengan ekspresi kebingungan ringan yang biasa, kekacauan di teras Profesor Quillbottom mencapai puncaknya. Diaktifkan oleh frekuensi aneh yang mungkin dipancarkan oleh tas yang sedang mengamuk (atau mungkin hanya karena memang sifatnya yang destruktif), Kursi Katabolik Kerapian 5000™ memutuskan bahwa karpet Persia itu tidak cukup menarik. Ia mulai menyeret dirinya melintasi teras, kaki-kaki kuningan nya berderit, menuju target yang jauh lebih menarik: Agnes Periwinkle, yang masih mengintip dari balik tirainya, sekarang dengan ekspresi ngeri murni.
+
+"Tidak! Kembali, kau perabot busuk!" jerit Profesor, menggedor-gedor remot kontrolnya dengan sia-sia. Kursi itu mengabaikannya, dengungannya kini berubah menjadi suara mengunyah yang basah saat ia mulai "menggigit" tepi tirai jendela Agnes.
+
+Agnes menjerit. Profesor panik. Barnaby memperhatikan seekor tupai mencoba mencuri replika Menara Eiffel dari keju. Narator mulai mempertanyakan pilihan karirnya.
+
+Di tengah hiruk-pikuk itu, salah satu kaus kaki bergaris yang dimuntahkan tas Barnaby melayang tertiup angin dan mendarat tepat di atas bantalan Kursi Katabolik. Kursi itu berhenti. Dengungannya mereda menjadi gerutuan yang tidak puas. Ia tampak "mencium" kaus kaki itu, lalu, dengan suara *plop* yang menjijikkan, memuntahkannya kembali bersama dengan beberapa potongan koran yang setengah tercerna dan hiasan keramik. Rupanya, ketidaksukaannya pada kaus kaki bergaris lebih kuat daripada keinginannya untuk mencerna tetangga yang usil.
+
+Kursi itu kemudian duduk diam, tampak cemberut. Tas Barnaby akhirnya berhenti memuntahkan barang, menyisakan tumpukan sampah surealis di trotoar. Barnaby mengambil kunci pas tua miliknya dari tumpukan itu. "Nah, ini dia," katanya, seolah itulah satu-satunya hal yang penting.
+
+Profesor Quillbottom menatap kursinya, lalu ke tumpukan barang, lalu ke Agnes yang gemetar di jendela. "Saya rasa... saya rasa perlu penyesuaian diet," gumamnya.
+
+Agnes membanting jendelanya hingga tertutup, memutuskan bahwa biskuit jahe tidak akan cukup. Dia membutuhkan sesuatu yang lebih kuat. Mungkin bunker bawah tanah.
+
+Barnaby, setelah memastikan kunci pasnya aman, memasukkannya kembali ke dalam tas (yang sekarang tampak normal kembali, meskipun sedikit kempis). Dia mengangkat bahu pada Profesor dan melanjutkan perjalanannya pulang, melangkahi bola boling dan flamingo plastik seolah itu adalah bagian normal dari lanskap perkotaan. Mungkin baginya, memang begitu.
+
+Narator? Narator memutuskan sudah waktunya untuk minum kopi keempat dan mungkin mempertimbangkan kembali keandalan pengamatannya sendiri. Mungkin tas itu tidak pernah berdenyut. Mungkin kursi itu hanya penyedot debu yang terlalu bersemangat. Mungkin flamingo itu memang milik tupai. Siapa yang bisa benar-benar tahu di dunia yang begitu gigih menolak untuk masuk akal? Yang pasti, lain kali ada yang menawarkan furnitur yang bisa "mencerna kekacauan", sebaiknya tanyakan dulu tentang preferensi dietnya terhadap kaus kaki. Dan jangan pernah menekan tombol ungu misterius. Terutama sebelum makan siang.
+
+---
+**Illustration:** "An absurd scene on a suburban sidewalk. A lumpy green velvet armchair with brass legs is spitting out a striped sock with disgust. In front of it, a mundane-looking blue backpack is violently spewing a bizarre collection of items onto the pavement: bowling balls, encyclopedias, a plastic flamingo, tons of striped socks, and a two-foot-tall Eiffel Tower made of cheese. A bewildered boy, Barnaby Plump, holding an old wrench, watches calmly. In the background, a panicked professor fiddles with a complex remote control, and a horrified woman (Agnes Periwinkle) peeks out from behind a window curtain being slightly 'nibbled' by the armchair. Style: Whimsical, slightly chaotic, cartoonish realism."

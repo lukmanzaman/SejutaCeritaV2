@@ -1,0 +1,56 @@
+# Saga Toples Berkilauan Idulfitri
+
+## Prolog: Nastar Adalah Segalanya, Hampir
+
+Agus Salimun, seorang pria yang hidupnya diatur oleh keseimbangan debit dan kredit bahkan setelah pensiun dari dunia akuntansi yang penuh gejolak (menurut standarnya), memiliki satu konstanta kosmik dalam hidupnya: nastar buatan Mbak Yuyun. Setiap Lebaran, nastar itu bukan sekadar kue; itu adalah jangkar kewarasannya, mercusuar mentega di lautan ketidakpastian pasca-pensiun. Tahun ini, antisipasinya mencapai level kuantum. Ia bisa merasakan molekul nanas dan mentega bergetar harmonis di udara bahkan sebelum toples pertama dibuka.
+
+Namun, alam semesta punya selera humor yang aneh, terutama di sekitar Kompleks Perumahan Griya Tentram Sejahtera III (Blok J saja, Blok K masih dalam sengketa nama). Lebaran kali ini dimulai dengan sedikit... *glitch*. Toples pertama yang dibuka Agus, berisi nastar emas nan menggoda, terasa sedikit... berbeda. Gigitan pertama tidak hanya mengirimkan ledakan rasa nanas-mentega yang familiar, tetapi juga sensasi menggelitik aneh di ujung jarinya, seolah-olah ia baru saja tidak sengaja menyentuh kabel listrik bertegangan rendah yang sopan.
+
+"Hmm," gumam Agus pada kucingnya, Si Item, yang hanya menatapnya dengan tatapan menghakimi khas spesiesnya. "Rasanya seperti... keberuntungan? Tapi juga sedikit ingin membentak tukang pos tanpa alasan jelas." Si Item mengeong, yang dalam bahasa kucing bisa berarti "Berikan aku ikan" atau "Kau mulai kehilangan akal sehatmu, Pak Tua." Agus memilih interpretasi kedua, tapi tetap merasa sedikit lebih beruntung. Ia bahkan menemukan remote TV yang hilang tiga bulan lalu terselip di antara bantal sofa yang sama sekali tidak ia curigai. Aneh.
+
+## Sudut Pandang Seorang Kolektor Item Langka
+
+Di ujung Blok J, di sebuah kamar yang diterangi hanya oleh cahaya monitor dan tumpukan bungkus mi instan, Boris "Borax" Kurniawan sedang mengalami pencerahan. Bukan pencerahan spiritual, tentu saja. Itu terlalu banyak *effort* dan kurang *loot*. Pencerahannya bersifat digital, atau lebih tepatnya, analog yang termanifestasi secara digital di otaknya yang sudah ter-gamifikasi.
+
+Boris baru saja kembali dari 'raid' silaturahmi paksa ke rumah tetangga. Di tangannya tergenggam beberapa sampel 'item' yang baru diperoleh: sebuah putri salju dari Bu RT, sepotong kastengel dari Pak RW, dan tentu saja, nastar legendaris dari Mbak Yuyun. Awalnya ia hanya memakannya karena lapar setelah begadang menyelesaikan *quest* epik mengalahkan Naga Berkepala Tujuh Belas di 'Chronicles of Atheria'.
+
+Tapi kemudian... efeknya terasa. Putri salju itu membuatnya merasa... transparan? Tidak secara harfiah, tapi ia bersumpah bisa menyelinap melewati ibunya yang sedang berjaga di depan kulkas tanpa terdeteksi. Kastengel memberinya dorongan kepercayaan diri yang luar biasa untuk berdebat (ia berhasil meyakinkan adiknya bahwa bumi itu datar selama lima menit penuh), meskipun disertai cegukan ritmis yang mengganggu. Dan nastar itu... oh, nastar itu jelas +5 LUK (Luck) tapi dengan *debuff* -10 PAT (Patience).
+
+"Ini..." Boris terkesiap, matanya melebar. "Ini bukan sekadar kue Lebaran! Ini adalah *consumable items* dengan *stats*!" Otaknya langsung berputar, merancang *build* karakter optimal berbasis kue. "Jika aku bisa menumpuk efek putri salju dengan efek kue semprit dari Bu Susi (+3 Agility), aku bisa jadi *assassin* terhebat di kompleks ini! Atau... kombinasi kastengel dan lidah kucing Pak Budi (+2 Charisma, -5 Dompet) untuk menjadi negosiator ulung saat tawar-menawar diskon game!"
+
+Misi Lebaran Boris berubah seketika. Bukan lagi soal salam-salaman dan minta maaf (meskipun ia tetap melakukannya dengan efisiensi seorang *speedrunner*), tapi tentang mengumpulkan set lengkap 'Kue Lebaran Set: Edisi Griya Tentram Sejahtera III Blok J'. Ia membuat *spreadsheet* di kepalanya, mencatat efek setiap kue dan potensi sinerginya. Ini lebih seru dari *grinding* level di game manapun.
+
+## Kekacauan Parsel dan Efek Samping Tak Terduga
+
+Sementara Boris sibuk dengan 'riset lapangannya', efek kue mulai meresap ke dalam struktur sosial Blok J. Rapat evaluasi panitia Idulfitri yang biasanya berjalan alot tapi damai, berubah menjadi arena debat gladiator verbal. Pak RW, yang tampaknya terlalu banyak mengonsumsi kastengel, berargumen dengan semangat membara bahwa warna spanduk selamat datang seharusnya ungu lavender, bukan hijau toska, karena ungu melambangkan 'martabat birokrasi yang tersembunyi'. Argumennya sangat meyakinkan, meskipun cegukannya membuat pidatonya terdengar seperti kode Morse yang rusak.
+
+Bu RT, setelah menikmati beberapa putri salju, menjadi sangat sulit ditemukan saat dibutuhkan. Beberapa warga melaporkan melihat sosoknya samar-samar di balik tirai atau menyatu dengan pola keramik teras rumahnya. Pengantaran parsel Lebaran menjadi mimpi buruk logistik; beberapa penerima parsel tiba-tiba merasa sangat beruntung (efek nastar) dan memenangkan undian online tepat setelah menerima parsel, sementara yang lain menjadi sangat tidak sabar dan membongkar parsel di depan kurirnya.
+
+Agus Salimun semakin frustrasi. Ia mencoba mendapatkan lebih banyak nastar dari Mbak Yuyun, tapi antreannya kini seperti peluncuran produk teknologi terbaru, dipenuhi orang-orang dengan tatapan penuh perhitungan (dan beberapa cegukan). Ia curiga ada sesuatu yang lebih dari sekadar resep rahasia. Di salah satu kunjungannya yang gagal, ia melihat Mbak Yuyun tersenyum misterius dari balik jendela dapurnya, memegang sebuah toples kaca berbentuk dodekahedron aneh yang berkilauan samar. Toples itu tampak tidak pada tempatnya di antara jajaran toples bulat standar. Agus merasa pernah melihat bentuk itu di suatu tempat, tapi tidak bisa mengingat di mana. Mungkin di sampul buku fisika kuantum yang pernah ia coba baca dan menyerah di halaman ketiga.
+
+## Perspektif Sang Maestro Kue
+
+Di dapur keramatnya, yang aromanya merupakan perpaduan kompleks antara mentega, vanili, dan sesuatu yang samar-samar berbau ozon, Mbak Yuyun mengamati 'eksperimen'-nya melalui kamera CCTV tersembunyi yang disamarkan sebagai hiasan dinding kaligrafi. Ia terkekeh pelan saat melihat Pak RW cegukan sambil berpidato atau Bu RT bersembunyi di balik pot bunga aglonema raksasa.
+
+"Parameter simulasi berjalan sesuai rencana," gumamnya pada sebuah alat perekam suara kecil berbentuk kue sagu keju. Mbak Yuyun, yang dikenal warga sebagai janda ramah pembuat kue terenak se-kecamatan, sebenarnya adalah Dr. Yustina Pratiwi, mantan kepala divisi 'Psikologi Kuliner Terapan' di sebuah lembaga riset swasta yang sangat rahasia (dan sekarang bangkrut karena insiden 'puding anti-gravitasi'). Bosan dengan pensiun dininya, ia memutuskan untuk menerapkan ilmunya dengan cara yang lebih... *hands-on*.
+
+Resep kue Lebarannya tahun ini memang tidak biasa. Selain bahan-bahan premium, ia menambahkan sejumput 'Bumbu X-7' – sebuah senyawa eksperimental hasil sampingan riset puding anti-gravitasi yang gagal, yang secara tak terduga bereaksi aneh dengan gula dan mentega, mengaktifkan potensi psikologis laten dalam skala kecil. Nastar dengan LUK dan PAT, kastengel dengan NEG (Negotiation) dan HIC (Hiccup), putri salju dengan STL (Stealth) dan DUS (Dust Affinity). Semua adalah efek samping yang terdokumentasi (dalam jurnal pribadinya yang terkunci rapat).
+
+Toples dodekahedron berkilauan itu? Itu adalah 'Amplifier Harmonik' yang menyebarkan efek kue secara merata di Blok J melalui resonansi frekuensi rendah yang dipancarkan dari kristal inti toples tersebut – kristal yang ia temukan tertanam di ubi jalar raksasa yang tumbuh di kebun belakangnya tahun lalu. Ia tidak tahu persis cara kerjanya, tapi hei, sains kadang-kadang lebih mirip sihir yang bisa dimakan. Tujuannya? Hanya untuk melihat apa yang terjadi. Sedikit bumbu dalam kehidupan pensiun yang monoton.
+
+## Klimaks di Malam Takbir dan Resolusi yang Renyah
+
+Malam takbiran menjadi puncak kekacauan. Boris, setelah berhasil mengumpulkan hampir semua jenis kue, mencoba melakukan 'stacking buff' maksimal untuk 'raid' terakhir: merebut toples nastar terakhir dari tangan Agus Salimun yang menjaganya seperti artefak suci. Dengan kombinasi efek putri salju, kue semprit, dan sedikit lidah kucing, ia berhasil menyelinap ke teras Agus. Namun, saat hendak melancarkan 'serangan', efek gabungan itu membuatnya bersin hebat, mengeluarkan kepulan debu gula halus yang membutakan dirinya sendiri dan memicu alarm mobil tetangga.
+
+Agus, yang kebetulan sedang menikmati nastar keberuntungannya (dan mencoba menahan dorongan untuk mengkritik desain taman tetangga), mendengar keributan itu. Alih-alih marah, efek LUK nastar membuatnya secara tidak sengaja menendang kaleng bekas di dekat kakinya, yang meluncur dengan presisi balistik dan mengenai kepala Boris, membuatnya pingsan sejenak di tengah kepulan debu manis.
+
+Saat itulah Mbak Yuyun muncul, berjalan tenang seolah baru saja selesai menyiram tanaman. "Oh, ada apa ini ramai-ramai?" tanyanya dengan nada polos. Ia melihat Boris yang terkapar dan Agus yang tampak bingung. Dengan sigap, ia 'menonaktifkan' Amplifier Harmonik (toples dodekahedron itu ternyata punya tombol *off* kecil di bagian bawahnya). Seketika, suasana aneh di Blok J menguap. Pak RW berhenti cegukan, Bu RT muncul dari balik rumpun melati, dan Boris sadar dengan kepala pusing dan ingatan kabur tentang *quest* aneh melibatkan kue dan kaleng terbang.
+
+Mbak Yuyun hanya tersenyum, menawarkan semua orang teh hangat dan sisa kue (yang kini sudah normal kembali). "Mungkin semua orang hanya sedikit lelah karena persiapan Lebaran," katanya menenangkan. Tidak ada yang curiga, kecuali Agus, yang menatap toples dodekahedron yang kini tampak biasa saja di tangan Mbak Yuyun. Ia masih merasa ada yang aneh, tapi sensasi keberuntungan dari nastar terakhirnya membuatnya memutuskan untuk tidak mempermasalahkannya. Yang penting, masih ada nastar.
+
+Boris pulang dengan sedikit sakit kepala dan *quest log* yang kosong, bertanya-tanya apakah semua itu hanya mimpi demam akibat terlalu banyak bermain game. Namun, entah kenapa, ia merasa sedikit lebih lincah dari biasanya.
+
+Agus akhirnya bisa menikmati nastarnya dengan damai, meskipun ia bersumpah remote TV-nya kadang bergerak sendiri beberapa senti saat ia tidak melihat. Blok J kembali normal, atau setidaknya, senormal kompleks perumahan yang penuh dengan orang-orang yang baru saja mengalami efek samping kue Lebaran tanpa menyadarinya. Mbak Yuyun tersenyum puas di dapurnya, sudah merencanakan 'menu' eksperimental untuk Iduladha. Mungkin sate dengan efek teleportasi jarak pendek? Potensinya tak terbatas.
+
+---
+**Illustration:** "An eccentric middle-aged gamer named Boris, wearing a high-tech gaming headset over his traditional Indonesian 'peci' cap, sits cross-legged on a living room floor surrounded by dozens of open plastic jars filled with various Eid cookies (nastar, kastengel, putri salju). He's frantically stuffing three different types of cookies into his mouth simultaneously, eyes wide with manic energy, as faint, colourful digital aura effects (+LUK, -PAT, +NEG) shimmer around him. The room is chaotically decorated for Eid al-Fitr, with ketupat hanging and fairy lights."

@@ -1,0 +1,104 @@
+# Riwayat Runyam Batu dan Perekat
+
+## Kegilaan yang Membatu di Suka Maju Mundur
+
+Kelurahan Suka Maju Mundur, sebuah entitas geografis yang keberadaannya sering diperdebatkan oleh para kartografer yang lebih waras, sedang dilanda demam tahunan. Bukan demam berdarah, bukan pula demam panggung, melainkan demam yang jauh lebih spesifik dan, bisa dibilang, jauh lebih membingungkan: Lomba Kerajinan Fosil Antar-Galaksi Tingkat Kelurahan. Jangan tanya mengapa tingkat kelurahan harus berskala antar-galaksi; Pak Lurah Purnomo, sang penggagas, hanya akan menyodorkan formulir penjelasan setebal direktori telepon kota kecil yang isinya kebanyakan adalah diagram alir birokrasi dan cap stempel basah.
+
+Pusat gempa kegilaan ini, setidaknya secara metaforis, berlokasi di dua rumah yang saling berhadapan di Jalan Kenangan Tersandung. Di satu sisi, tinggallah Pak Bejo Sudarminto, seorang mantan akuntan divisi perhitungan penyusutan aset tak berwujud, yang menemukan panggilan jiwanya setelah secara spektakuler tersandung fosil gigi hiu purba *Megalodon* seukuran batu bata saat sedang merangkak mencari kancing piyamanya yang lepas di halaman belakang. Sejak saat itu, Pak Bejo mendedikasikan hidupnya untuk seni luhur kerajinan fosil, dengan spesialisasi mengubah temuan paleontologis menjadi perhiasan yang secara ergonomis mustahil dan estetis meragukan. Karya andalannya tahun ini: liontin kalung dari gigi *Megalodon* tersebut, yang begitu besar dan berat hingga pemakainya berisiko mengalami skoliosis mendadak atau, paling tidak, menarik perhatian satelit pengintai orbit rendah.
+
+Di seberang jalan, bersemayamlah rival abadinya, Ibu Ratmi Wulandari. Pensiunan guru tata boga dengan reputasi membuat puding yang bisa digunakan sebagai pemberat kertas dalam kondisi angin topan ini menemukan ceruk pasarnya sendiri di dunia per-fosil-an: Fosil Pastry. Ia tidak menggunakan fosil asli (ia menganggap itu "tidak higienis dan kurang beradab"), melainkan menciptakan replika fosil dari adonan kue rahasia yang, menurut rumor yang beredar di antara para kucing liar kelurahan, memiliki tekstur dan rasa yang identik dengan batu kapur asli era Kretaseus. Motonya: "Keindahan Abadi, Kerenyahan Geologis." Tahun ini, Ibu Ratmi menyiapkan diorama ambisius berjudul "Sarang Telur *Pterodactylus* dalam Saus Karamel Fosil", yang baunya saja sudah cukup untuk membuat arkeolog paling tangguh pun mempertanyakan pilihan kariernya.
+
+Menengahi (atau lebih tepatnya, memperkeruh) persaingan ini adalah Doktor Arkeo Linglung, satu-satunya paleontolog bersertifikat (meskipun sertifikatnya dicetak di kertas pembungkus nasi uduk) di kelurahan tersebut. Doktor Linglung mendekati kerajinan fosil dengan ketelitian ilmiah yang salah tempat. Ia bisa menghabiskan tiga jam menganalisis komposisi kimia lem tembak Pak Bejo ("Spektrum emisinya menunjukkan anomali kuantum yang tidak konsisten dengan perekat berbasis polimer termoplastik standar!") atau mencoba melakukan penanggalan karbon pada serpihan kue Ibu Ratmi ("Ada jejak isotop Stronsium-90 yang menarik, mungkin terkontaminasi dari uji coba nuklir atmosferik, atau mungkin Ibu Ratmi menggunakan mentega dari era Perang Dingin?").
+
+Dan mengawasi semuanya, dari balik tumpukan formulir yang menggunung, adalah Pak Lurah Purnomo. Baginya, lomba ini bukan soal seni atau sejarah, melainkan soal prosedur. Setiap paku keling pada diorama, setiap miligram lem, setiap remah kue fosil harus dicatat dalam Formulir Lampiran 7B-Revisi 3-Ayat 12, yang kemudian harus disahkan dengan stempel berbentuk amonit miliknya (yang tintanya terbuat dari campuran jelaga dan ekstrak kopi basi). Piala bergilir kebanggaan lomba, sebuah Amonit Emas Murni seukuran piring makan (yang keaslian emasnya selalu menjadi bahan perdebatan sengit setiap tahun, biasanya berakhir dengan Doktor Linglung mencoba mengujinya dengan menggigitnya), tersimpan aman di lemari kaca kantor kelurahan, dijaga oleh seekor bekicot peliharaan Pak Lurah bernama Koko, yang juga merangkap sebagai juri kehormatan karena kemampuannya yang legendaris dalam "merasakan vibrasi keaslian geologis". Jangan tanya bagaimana cara kerjanya. Itu ada di peraturan halaman 42.
+
+Di tengah persiapan yang hiruk pikuk inilah, Pak Bejo, dalam upayanya menciptakan dudukan yang 'aerodinamis' untuk liontin *Megalodon*-nya, tanpa sengaja menumpahkan sebotol lem eksperimental barunya – 'Perekat Supernova X-9000' – yang dibelinya dari katalog obralan misterius. Lem itu berbau seperti ozon dan kaus kaki basah, dan mengering dalam waktu sepersekian detik, merekatkan ujung jarinya ke meja kerja selama dua jam sebelum ia berhasil membebaskannya dengan kombinasi mentega, doa, dan gergaji besi kecil. Ia mencatat dalam buku hariannya: "Potensi besar, perlu penanganan lebih hati-hati. Mungkin bisa merekatkan kembali Pangea jika dosisnya tepat." Di sisi lain, Ibu Ratmi, sambil menggumamkan mantra tata boga kuno, menambahkan sejumput bubuk misterius berwarna ungu kusam ke dalam adonan batu kapur kuenya. Bubuk itu adalah warisan dari nenek buyutnya, yang konon pernah menjadi juru masak pribadi seorang alkemis eksentrik. Resepnya hanya menyebut: "Tambahkan sejumput Debu Bintang Jatuh (atau lada hitam jika kehabisan)."
+
+## Intrik Batu dan Adonan Mencurigakan
+
+Persaingan antara Pak Bejo dan Ibu Ratmi memasuki fase perang dingin skala mikro. Suatu pagi, Pak Bejo menemukan bahwa lem tembak cadangannya secara misterius telah diganti dengan pasta gigi rasa stroberi. Sorenya, Ibu Ratmi mendapati adonan Fosil Pastry-nya ditaburi sesuatu yang tampak dan terasa seperti serbuk gergaji halus (yang, ironisnya, sedikit meningkatkan rasa adonannya). Tuduhan dilontarkan dalam bisik-bisik tajam di atas pagar tanaman yang memisahkan halaman mereka.
+
+"Saya dengar ada yang mencoba menyabotase karya seni saya dengan produk kebersihan mulut anak-anak!" seru Pak Bejo saat menyiram tanaman kaktus fosilnya (sebenarnya hanya kaktus biasa yang disemen ke batu).
+
+"Oh ya? Setidaknya karya saya tidak berisiko menyebabkan cedera tulang belakang permanen bagi siapa pun yang mencoba memakainya!" balas Ibu Ratmi dari balik jendela dapurnya, sambil mengoleskan glasir berwarna lumpur ke kue berbentuk tulang paha *Diplodocus*.
+
+Sementara itu, Pak Lurah Purnomo tenggelam dalam lautan birokrasi. Ia baru saja menerima memo dari Dinas Perfosilan Antarkelurahan (DPAK) yang mempertanyakan penggunaan kata "Antar-Galaksi" dalam nama lomba. Memo itu setebal 15 halaman, penuh dengan jargon hukum tata ruang kosmik dan referensi silang ke traktat imajiner. Pak Lurah menghabiskan sepanjang pagi menyusun balasan, menjelaskan bahwa "Antar-Galaksi" adalah metafora untuk jangkauan ambisi kelurahan, bukan klaim yurisdiksi literal atas Nebula Andromeda. Ia melampirkan Formulir Klarifikasi Metafora 12C dan meminta stempel persetujuan dari tiga departemen berbeda, termasuk Departemen Penanggulangan Ambigu Semantik.
+
+Di tengah kekacauan administratif dan persaingan sengit ini, sebuah rumor mulai beredar, disebarkan dari mulut ke mulut oleh para penggosip kelurahan yang kecepatannya menyaingi sinyal asap purba. Rumor itu menyebutkan bahwa salah satu fosil yang digunakan oleh peserta lomba – entah yang mana – sebenarnya adalah artefak curian dari Museum Nasional Kegeologian Absurd (MNKA). Gosip ini sampai ke telinga Doktor Arkeo Linglung, yang seketika merasa terpanggil oleh tugas suci investigasi ilmiah (dan kesempatan untuk menggunakan kaca pembesar barunya yang dilengkapi kompas dan pengukur kelembaban).
+
+Doktor Linglung memulai penyelidikannya dengan semangat seorang detektif film noir yang terlalu banyak minum kopi dan membaca jurnal paleontologi. Ia menginterogasi Pak Bejo tentang asal-usul gigi *Megalodon*-nya.
+
+"Pak Bejo," katanya, mencondongkan tubuh dengan tatapan tajam, "apakah spesimen *Carcharodon megalodon* ini menunjukkan tanda-tanda stres pasca-mortem yang konsisten dengan pemindahan paksa dari lingkungan museum? Perhatikan mikro-fraktur di enamel ini! Bisa jadi akibat getaran truk saat melarikan diri, atau... mungkin dia hanya mengalami hari yang buruk sebelum membatu?"
+
+Pak Bejo, yang sedang sibuk mencoba menghaluskan tepi tajam liontinnya dengan amplas industri, hanya menggaruk kepalanya. "Saya menemukannya di halaman belakang, Dok. Mungkin bekas hiu piaraan tetangga sebelah yang kabur?"
+
+Doktor Linglung mencatat: "Subjek menunjukkan delusi atau mencoba mengalihkan perhatian. Kemungkinan keterlibatan: 67.8% (margin error +/- 3% tergantung fase bulan)."
+
+Selanjutnya, ia mengunjungi Ibu Ratmi, membawa spektrometer portabel rakitannya sendiri (yang lebih mirip pengering rambut dimodifikasi dengan antena TV). Ia mengarahkan alat itu ke diorama Sarang Telur *Pterodactylus*.
+
+"Ibu Ratmi," ujarnya serius, "analisis spektral awal dari 'saus karamel fosil' Anda menunjukkan adanya jejak Tellurium yang tidak dapat dijelaskan. Tellurium biasanya diasosiasikan dengan aktivitas vulkanik dalam atau... kue buah yang sangat tua. Apakah Anda bersedia memberikan sampel untuk analisis kromatografi gas?"
+
+Ibu Ratmi, yang sedang membentuk tulang rusuk *Ichthyosaurus* dari adonan kerasnya, mendengus. "Itu resep rahasia keluarga, Dokter. Dan saya jamin tidak ada gunung berapi di dapur saya. Mungkin itu dari panci saya yang sudah agak berkarat."
+
+Doktor Linglung mencatat: "Subjek defensif. Kemungkinan menyembunyikan aktivitas tektonik dapur skala kecil atau menggunakan peralatan masak pra-Pangea. Perlu investigasi lebih lanjut pada panci."
+
+Penyelidikan Doktor Linglung meluas ke peserta lain: Pak Slamet dengan diorama "Trilobita Bermain Catur", Ibu Ida dengan mosaik "Amonit di Bawah Sinar Bulan Purnama" (dibuat dari pecahan tegel kamar mandi), bahkan karya anak-anak TK Tunas Purba yang membuat kolase "Dinosaurus Makan Pelangi" dari makaroni warna-warni dan glitter. Setiap interaksi hanya menghasilkan lebih banyak data aneh dan tidak relevan. Doktor Linglung mulai mengembangkan teori bahwa fosil curian itu mungkin telah menyamar menjadi sesuatu yang lain – mungkin menjadi bagian dari piala itu sendiri? Ia menatap curiga pada Amonit Emas Murni di kantor kelurahan, yang kilaunya tampak sedikit... terlalu bersemangat untuk sebuah fosil.
+
+Pak Lurah Purnomo semakin pusing. Laporan investigasi awal Doktor Linglung setebal 30 halaman, penuh dengan grafik spektrum, diagram filogenetik lem tembak, dan hipotesis tentang kemungkinan telur *Pterodactylus* Ibu Ratmi sebenarnya adalah telur alien yang membatu. Pak Lurah diperintahkan oleh DPAK untuk mengisi Formulir Laporan Insiden Potensial Tingkat Kelurahan (FLIPTK) rangkap dua belas, yang masing-masing salinannya memerlukan tanda tangan saksi dari era geologis yang berbeda (untungnya, peraturan memperbolehkan substitusi dengan tanda tangan dari tiga RT berbeda).
+
+Sementara itu, tanpa sepengetahuan siapa pun, Koko sang bekicot juri, dalam pergerakannya yang lambat namun pasti di dalam akuariumnya, secara tidak sengaja menyenggol sebuah kerikil kecil. Kerikil itu menggelinding dan menekan tombol 'play' pada radio tua di sudut kantor kelurahan, menyiarkan lagu dangdut koplo dengan volume maksimal selama tiga detik sebelum Koko menyenggol kerikil itu lagi hingga kembali sunyi. Tidak ada yang menyadarinya, kecuali mungkin seekor lalat buah yang sedang merenungkan makna hidup di dekat jendela. Detail kecil yang tampak tak berarti, namun siapa sangka... ah, sudahlah.
+
+## Malam Penjurian yang Kacau dan Lengket
+
+Malam penjurian tiba, membawa serta aura ketegangan yang bisa dirasakan bahkan oleh batu-batu di taman kelurahan. Aula serbaguna dihias seadanya dengan ranting-ranting pakis (yang diklaim Doktor Linglung berasal dari periode Karbon) dan balon-balon berbentuk tulang (yang lebih mirip sosis gagal). Para peserta berdiri kaku di samping karya mereka, wajah mereka campuran antara harapan, kecemasan, dan kelelahan akibat lem tembak. Pak Bejo dengan bangga memamerkan liontin *Megalodon*-nya yang tergantung pada manekin leher jerapah sewaan. Ibu Ratmi menyajikan diorama Sarang Telur *Pterodactylus*-nya di atas nampan perak kusam, lengkap dengan garnis daun selada purba (sebenarnya hanya selada biasa yang agak layu).
+
+Doktor Arkeo Linglung, dalam kapasitasnya sebagai konsultan ilmiah juri (dan tersangka utama dalam teorinya sendiri), mondar-mandir dengan membawa alat Geiger counter rakitan, sesekali mengarahkannya pada kue Ibu Ratmi atau lem Pak Bejo, menyebabkan bunyi klik-klik acak yang menambah ketegangan. Pak Lurah Purnomo berdiri di podium, memegang setumpuk formulir penilaian dan mencoba membaca pidato pembukaan dari contekan yang ditulis di belakang tagihan listrik.
+
+Puncak acara adalah penilaian oleh juri kehormatan, Koko si Bekicot Purba. Dengan upacara khidmat (yang melibatkan Pak Lurah membunyikan lonceng kecil tiga kali dan menyemprotkan air embun pegunungan palsu), Koko dikeluarkan dari akuariumnya dan diletakkan di awal jalur penilaian yang ditandai dengan pita merah. Tugas Koko sederhana: merayap perlahan melewati setiap karya, dan karya yang paling lama ia singgahi (atau meninggalkan jejak lendir paling artistik di atasnya, interpretasi aturan ini masih diperdebatkan) akan mendapat poin tertinggi untuk kategori "Keaslian Vibrasi Geologis".
+
+Koko memulai perjalanannya dengan kecepatan yang... yah, seperti bekicot. Penonton menahan napas. Pak Bejo menyeka keringat di dahinya. Ibu Ratmi merapikan saus karamel fosilnya. Doktor Linglung mencatat kecepatan rata-rata Koko (0.00047 meter per detik) dan membandingkannya dengan laju pergeseran lempeng tektonik.
+
+Saat Koko baru mencapai separuh jalan menuju karya Pak Slamet ("Trilobita Bermain Catur"), tiba-tiba... *KLIK!* Lampu aula serbaguna padam total, menjerumuskan semua orang ke dalam kegelapan pekat yang hanya dipecah oleh kilau samar dari beberapa fosil yang kebetulan bersifat fosforesens (atau baru saja dicat dengan cat glow-in-the-dark).
+
+Terdengar suara pekikan, beberapa umpatan tertahan, dan bunyi sesuatu yang berat jatuh diikuti dentingan logam. Ketika petugas keamanan kelurahan (Pak Jono, yang juga merangkap sebagai tukang kebun) berhasil menyalakan lampu darurat beberapa detik kemudian, pemandangan kacau tersaji. Meja piala di sudut ruangan kosong. Amonit Emas Murni yang menjadi rebutan telah lenyap!
+
+Kepanikan massal skala kecil meletus.
+
+"Pialanya hilang!" jerit Pak Lurah, formulir penilaiannya berhamburan.
+
+"Pasti ada hubungannya dengan anomali kuantum lem Pak Bejo!" tuduh Doktor Linglung, mengacungkan Geiger counter-nya yang kini berbunyi histeris (kemungkinan karena baterainya hampir habis). "Lem itu pasti menciptakan lubang cacing temporal mini dan menyedot pialanya ke era Mesozoikum!"
+
+"Omong kosong!" balas Pak Bejo. "Justru adonan Ibu Ratmi itu yang mencurigakan! Mungkin salah satu telur *Pterodactylus*-nya menetas dan memakan pialanya! Rasanya kan memang seperti batu!"
+
+"Berani-beraninya kau menghina Fosil Pastry saya!" sergah Ibu Ratmi, mengacungkan sendok pengaduk adonan. "Ini pasti ulahmu, Bejo! Kau menggunakan lem supermu itu untuk mencuri piala saat gelap!"
+
+Di tengah keributan, tak ada yang memperhatikan Koko sang bekicot. Merasa terganggu oleh kegelapan dan kebisingan mendadak, Koko secara naluriah mencari perlindungan. Dalam gerakannya yang panik (relatif, untuk ukuran bekicot), ia merayap ke arah karya terdekat: sebuah patung *Triceratops* seukuran anjing kecil yang dibuat Pak Bejo dari kayu lapis dan dempul sebagai proyek sampingan. Dan dalam kebetulan kosmik yang hanya mungkin terjadi di Kelurahan Suka Maju Mundur, Koko merayap masuk melalui lubang ventilasi kecil yang sengaja dibuat Pak Bejo di bagian perut patung itu ("Untuk sirkulasi udara internal," alasannya saat itu).
+
+Saat lampu kembali menyala dan tuduhan beterbangan, Doktor Linglung, dalam upaya mencari petunjuk, mulai memeriksa setiap karya dengan kaca pembesarnya. Ketika ia sampai pada patung *Triceratops* kayu lapis Pak Bejo, ia melihat sesuatu yang aneh di dalam lubang ventilasi perutnya. Kilauan emas.
+
+"Eureka minor!" serunya (Eureka Mayor dicadangkan untuk penemuan dinosaurus baru). Ia dengan hati-hati mengorek isi perut *Triceratops* itu. Keluarlah... Koko si bekicot, yang tampak agak bingung, diikuti oleh Amonit Emas Murni yang hilang!
+
+Ternyata, saat lampu padam dan terjadi kepanikan, meja piala tersenggol (kemungkinan oleh Pak Slamet yang tersandung kabel), menyebabkan Amonit Emas itu jatuh dan menggelinding tanpa suara di atas karpet tebal, lalu berhenti tepat di dekat patung *Triceratops*. Koko, dalam pelariannya mencari tempat aman, secara tidak sengaja mendorong piala itu masuk ke dalam lubang perut patung sebelum ia sendiri masuk. Piala itu tidak dicuri, hanya... salah tempat secara spektakuler.
+
+Dan bagaimana dengan fosil curian dari museum? Setelah pemeriksaan lebih lanjut (dan pengakuan malu-malu dari Doktor Linglung setelah ditelepon ibunya), terungkap bahwa 'fosil mencurigakan' yang memicu rumor itu sebenarnya adalah gigi palsu kakek buyut Doktor Linglung sendiri. Sang kakek, seorang mandor bangunan eksentrik, secara tidak sengaja menjatuhkan gigi palsunya ke dalam adukan semen saat membangun fondasi sayap baru MNKA puluhan tahun lalu. Semen yang membatu itu kemudian secara keliru digali dan dikatalogkan oleh seorang kurator magang yang terlalu bersemangat sebagai "Insisivus *Plesiosaurus* dengan anomali struktural".
+
+## Lendir Pelangi dan Kesimpulan yang Lengket
+
+Dengan misteri piala dan fosil curian yang terpecahkan secara antiklimaks, penjurian pun dilanjutkan. Koko, setelah dibersihkan dari serbuk kayu lapis, diletakkan kembali di jalur penilaian. Kali ini, ia merayap dengan mantap menuju karya Ibu Ratmi. Dan di sinilah keajaiban (atau keanehan kimia) terjadi.
+
+Saat Koko mulai merayap di atas salah satu 'telur' *Pterodactylus* buatan Ibu Ratmi, lendir yang dikeluarkannya mulai berubah warna. Dari bening keperakan, menjadi hijau limau, lalu biru langit, ungu lavender, dan akhirnya berkilauan seperti pelangi mini yang tumpah. Rupanya, 'Debu Bintang Jatuh' (atau lada hitam?) dalam resep rahasia Ibu Ratmi adalah mineral langka tak dikenal yang bereaksi secara spektakuler dengan komposisi kimia unik dari lendir bekicot spesies *Helix pomatia* varian Suka Maju Mundur.
+
+Para penonton ternganga. Doktor Linglung menjatuhkan Geiger counter-nya. Pak Lurah buru-buru memeriksa buku peraturan.
+
+"Menurut Buku Peraturan Lomba Kerajinan Fosil Antar-Galaksi Tingkat Kelurahan, Edisi Revisi Keempat, Halaman 27B, Ayat 3, sub-ayat iv..." Pak Lurah membaca dengan suara bergetar, "...'Emisi kromo-lendir spontan dari juri bekicot dianggap sebagai manifestasi apresiasi estetika geologis tertinggi dan secara otomatis memberikan nilai penuh pada kategori Vibrasi Keaslian'."
+
+Dengan demikian, meskipun piala juaranya sekarang secara teknis menjadi bagian dari interior patung *Triceratops* kayu lapis, Ibu Ratmi Wulandari dinyatakan sebagai pemenang Lomba Kerajinan Fosil tahun ini. Ia menerima kemenangannya dengan senyum tipis, sambil diam-diam bertanya-tanya apakah 'Debu Bintang Jatuh' itu bisa digunakan untuk membuat glasir kue yang lebih menarik.
+
+Pak Bejo, secara mengejutkan, menerima kekalahannya dengan lapang dada. "Yah, setidaknya *Triceratops* saya sekarang punya isi perut yang berharga," katanya sambil menepuk-nepuk patung kayu lapisnya. Ia sudah punya ide untuk lomba tahun depan: diorama kiamat asteroid menggunakan batu apung, lampu disko bekas, dan mungkin sedikit lem Supernova X-9000 (jika ia bisa menemukan cara membukanya lagi).
+
+Doktor Arkeo Linglung segera mengumpulkan sampel lendir pelangi Koko untuk dianalisis di 'laboratorium'-nya (sudut meja makannya), berharap bisa mempublikasikan temuan ini di jurnal "Paleontologi Aneh dan Cairan Tubuh Moluska". Pak Lurah Purnomo akhirnya bisa bernapas lega, menandatangani Formulir Penutupan Lomba dan mengarsipkan semua dokumen terkait dalam lemari besi tahan api (yang kuncinya hilang).
+
+Kehidupan di Kelurahan Suka Maju Mundur perlahan kembali ke tingkat absurditas normalnya. Amonit Emas Murni tetap berada di dalam perut *Triceratops* kayu lapis, menjadi pajangan paling aneh di kantor kelurahan. Dan semua orang sudah mulai berbisik-bisik tentang tema lomba tahun depan: "Kerajinan Fosil Makhluk Mitologi: Naga dari Batu Apung, Putri Duyung dari Kerang Purba". Kegilaan membatu itu akan segera dimulai lagi.
+
+---
+**Illustration:** "An absurdly large fossilized Megalodon tooth, the size of a briefcase, hanging as a necklace on a rented giraffe mannequin neck. Next to it, a stern-looking middle-aged woman proudly presents a diorama of Pterodactyl eggs made of grey, rock-like pastry covered in dripping brown 'fossilized caramel' sauce. In the background, a bewildered man in a safari hat is trying to measure a snail with a caliper, while another man in a formal suit is buried under a mountain of paperwork stamped with ammonite symbols. The scene is set in a poorly decorated community hall. Style: Whimsical, slightly chaotic, detailed cartoon."
